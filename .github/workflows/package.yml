@@ -328,7 +328,7 @@ jobs:
         run: |
           python3 - <<'PY'
           from pathlib import Path
-          p = Path('UniXNU/drivers/ShengUfs/RootLayout.h')
+          p = Path('device/drivers/ShengUfs/RootLayout.h')
           s = p.read_text()
           old = '  static const char wanted[] = "userdata";\n  bool found = false;'
           new = '  static const char wantedDual[] = "unixnu";\n  static const char wanted[] = "userdata";\n  bool foundDual = false, found = false;\n  uint64_t dualFirst = 0, dualLast = 0;'
