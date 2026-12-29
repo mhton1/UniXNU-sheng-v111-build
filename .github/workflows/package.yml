@@ -324,6 +324,40 @@ jobs:
               raise SystemExit('No saved seed. Supply the ORIGINAL seed for an existing installation, or select init_data for a FIRST installation')
           PY
 
+      - name: prepare preserved-Data dual-root patch
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path('UniXNU/drivers/ShengUfs/RootLayout.h')
+          s = p.read_text()
+          old = '  static const char wanted[] = "userdata";\n  bool found = false;'
+          new = '  static const char wantedDual[] = "unixnu";\n  static const char wanted[] = "userdata";\n  bool foundDual = false, found = false;\n  uint64_t dualFirst = 0, dualLast = 0;'
+          assert old in s
+          s = s.replace(old, new, 1)
+          old = '    bool match = true;'
+          new = '    bool matchDual = true;\n    for (unsigned c = 0; c < sizeof (wantedDual); c++) {\n      if (entry[56 + 2 * c] != static_cast<uint8_t> (wantedDual[c]) || entry[57 + 2 * c] != 0) {\n        matchDual = false;\n        break;\n      }\n    }\n    if (matchDual) {\n      if (foundDual) { *why = "duplicate unixnu partition"; return false; }\n      dualFirst = le64 (entry + 32);\n      dualLast = le64 (entry + 40);\n      foundDual = true;\n    }\n    bool match = true;'
+          assert old in s
+          s = s.replace(old, new, 1)
+          old = '  if (!found || layout->userdataLast < layout->userdataFirst) {'
+          new = '  if (foundDual) {\n    layout->userdataFirst = dualFirst;\n    layout->userdataLast = dualLast;\n    found = true;\n  }\n  if (!found || layout->userdataLast < layout->userdataFirst) {'
+          assert old in s
+          s = s.replace(old, new, 1)
+          p.write_text(s)
+          print('Patched ShengUfs RootLayout.h to prefer unixnu (fallback userdata)')
+          PY
+
+      - name: enable oc-like menu
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path('device/board.toml')
+          s = p.read_text()
+          if 'boot_menu_theme' not in s:
+              s = s.replace('[payload]', '[payload]\n"boot_menu_theme" = "oc-like"', 1)
+              p.write_text(s)
+          print('board.toml boot_menu_theme set to oc-like')
+          PY
+
       - name: package
         working-directory: device
         env:
