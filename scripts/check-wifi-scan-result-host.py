@@ -1,1 +1,23 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJIb3N0IHRlc3RzIG9mIHRoZSBBcHBsZTgwMjExIHNjYW4gcmVzdWx0IG9mIFdpZmlOZXQuY3BwIChwYWNrYWdlL3Rlc3RzL3dpZmlfc2Nhbl9yZXN1bHRfaG9zdC5jLCBwYWNrYWdlL1dpZmlTY2FuUmVzdWx0LmgpLiIiIgppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgc3lzCmltcG9ydCB0ZW1wZmlsZQpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKClJPT1QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpQQUNLQUdFID0gUk9PVCAvICdraXRzL3NoZW5nJyBpZiAoUk9PVCAvICdraXRzL3NoZW5nJykuaXNfZGlyKCkgZWxzZSBST09UIC8gJ3BhY2thZ2UnCgp3aXRoIHRlbXBmaWxlLlRlbXBvcmFyeURpcmVjdG9yeSgpIGFzIHRtcDoKICAgIGV4ZSA9IFBhdGgodG1wKSAvICd3aWZpLXNjYW4tcmVzdWx0LWhvc3QnCiAgICBidWlsZCA9IHN1YnByb2Nlc3MucnVuKFsnY2MnLCAnLXN0ZD1jMTEnLCAnLVdhbGwnLCAnLVdleHRyYScsICctV2Vycm9yJywgJy1PMScsICctZycsICctZnNhbml0aXplPWFkZHJlc3MsdW5kZWZpbmVkJywKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN0cihQQUNLQUdFIC8gJ3Rlc3RzL3dpZmlfc2Nhbl9yZXN1bHRfaG9zdC5jJyksICctbycsIHN0cihleGUpXSwgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgdGV4dD1UcnVlKQogICAgaWYgYnVpbGQucmV0dXJuY29kZSAhPSAwOgogICAgICAgIHN5cy5zdGRlcnIud3JpdGUoYnVpbGQuc3RkZXJyKQogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoJ0ZBSUw6IHdpZmkgc2NhbiByZXN1bHQgaG9zdCB0ZXN0cyAoYnVpbGQpJykKICAgIHJlc3VsdCA9IHN1YnByb2Nlc3MucnVuKFtzdHIoZXhlKV0sIGNhcHR1cmVfb3V0cHV0PVRydWUsIHRleHQ9VHJ1ZSkKc3lzLnN0ZGVyci53cml0ZShyZXN1bHQuc3RkZXJyKQppZiByZXN1bHQucmV0dXJuY29kZSAhPSAwOgogICAgcmFpc2UgU3lzdGVtRXhpdCgnRkFJTDogd2lmaSBzY2FuIHJlc3VsdCBob3N0IHRlc3RzJykKcHJpbnQocmVzdWx0LnN0ZG91dC5zdHJpcCgpKQpwcmludCgnUEFTUzogd2lmaSBzY2FuIHJlc3VsdCBob3N0IHRlc3RzJykK
+#!/usr/bin/env python3
+"""Host tests of the Apple80211 scan result of WifiNet.cpp (package/tests/wifi_scan_result_host.c, package/WifiScanResult.h)."""
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+PACKAGE = ROOT / 'kits/sheng' if (ROOT / 'kits/sheng').is_dir() else ROOT / 'package'
+
+with tempfile.TemporaryDirectory() as tmp:
+    exe = Path(tmp) / 'wifi-scan-result-host'
+    build = subprocess.run(['cc', '-std=c11', '-Wall', '-Wextra', '-Werror', '-O1', '-g', '-fsanitize=address,undefined',
+                            str(PACKAGE / 'tests/wifi_scan_result_host.c'), '-o', str(exe)], capture_output=True, text=True)
+    if build.returncode != 0:
+        sys.stderr.write(build.stderr)
+        raise SystemExit('FAIL: wifi scan result host tests (build)')
+    result = subprocess.run([str(exe)], capture_output=True, text=True)
+sys.stderr.write(result.stderr)
+if result.returncode != 0:
+    raise SystemExit('FAIL: wifi scan result host tests')
+print(result.stdout.strip())
+print('PASS: wifi scan result host tests')

@@ -1,1 +1,123 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gRXhlcmNpc2UgdGhlIHJlYWwgZWFybHkgYW5kIGFjdGl2YXRlZCBkaXNwbGF5IHB1Ymxpc2hlcnMgd2l0aCBhIHNtYWxsIElPUmVnaXN0cnkgbW9jay4KI2luY2x1ZGUgIk5hdGl2ZURwdUJhY2tlbmQuaCIKI2luY2x1ZGUgPGNhc3NlcnQ+CiNpbmNsdWRlIDxjc3RkaW8+CiNpbmNsdWRlIDxjc3RyaW5nPgojaW5jbHVkZSA8bWFwPgojaW5jbHVkZSA8c3RyaW5nPgoKdXNpbmcgVmFsdWVzID0gc3RkOjptYXA8c3RkOjpzdHJpbmcsdWludDY0X3Q+OwpzdHJ1Y3QgT1NOdW1iZXIgewogICAgdWludDY0X3QgdmFsdWU7CiAgICBzdGF0aWMgT1NOdW1iZXIgKndpdGhOdW1iZXIodWludDY0X3QgdmFsdWUsIHVuc2lnbmVkKSB7IHJldHVybiBuZXcgT1NOdW1iZXJ7dmFsdWV9OyB9CiAgICB2b2lkIHJlbGVhc2UoKSB7IGRlbGV0ZSB0aGlzOyB9Cn07CnN0cnVjdCBPU0RpY3Rpb25hcnkgewogICAgVmFsdWVzIHZhbHVlczsKICAgIHN0YXRpYyBPU0RpY3Rpb25hcnkgKndpdGhDYXBhY2l0eSh1bnNpZ25lZCkgeyByZXR1cm4gbmV3IE9TRGljdGlvbmFyeTsgfQogICAgc3RhdGljIE9TRGljdGlvbmFyeSAqd2l0aERpY3Rpb25hcnkoY29uc3QgT1NEaWN0aW9uYXJ5ICpkKSB7IHJldHVybiBuZXcgT1NEaWN0aW9uYXJ5KCpkKTsgfQogICAgYm9vbCBzZXRPYmplY3QoY29uc3QgY2hhciAqbmFtZSwgT1NOdW1iZXIgKnZhbHVlKSB7IHZhbHVlc1tuYW1lXT12YWx1ZS0+dmFsdWU7IHJldHVybiB0cnVlOyB9CiAgICB2b2lkIHJlbW92ZU9iamVjdChjb25zdCBjaGFyICpuYW1lKSB7IHZhbHVlcy5lcmFzZShuYW1lKTsgfQogICAgdm9pZCByZWxlYXNlKCkgeyBkZWxldGUgdGhpczsgfQp9OwojZGVmaW5lIE9TRHluYW1pY0Nhc3QodHlwZSwgb2JqKSBzdGF0aWNfY2FzdDx0eXBlICo+KG9iaikKI2RlZmluZSBPU1NhZmVSZWxlYXNlTlVMTChvYmopIGRvIHsgaWYgKG9iaikgKG9iaiktPnJlbGVhc2UoKTsgKG9iaik9bnVsbHB0cjsgfSB3aGlsZSAoMCkKI2RlZmluZSBOQVRJVkVfTEVHQUNZX0hBU19QTEFOQVJfSU9TVVJGQUNFIDEKY29uc3RleHByIGJvb2wga09TQm9vbGVhblRydWU9dHJ1ZSwga09TQm9vbGVhbkZhbHNlPWZhbHNlOwpzdGF0aWMgY29uc3QgTmF0aXZlRHB1QmFja2VuZE9wcyAqZ0RwdUJhY2tlbmRPcHM7CnN0YXRpYyBib29sIHBsYW5hcj10cnVlOwpzdGF0aWMgYm9vbCBuYXRpdmVZdXZQbGFuZUJpbmRpbmdzUHJlc2VudCgpIHsgcmV0dXJuIHBsYW5hcjsgfQpzdGF0aWMgYm9vbCBuYXRpdmVfZHB1X3Vid2NfcmVhZHkoKSB7IHJldHVybiB0cnVlOyB9CnN0YXRpYyB1aW50MzJfdCBuYXRpdmVfdWZzX2RwdV9zdGF0ZT0xdTw8MzE7CnN0YXRpYyB2b2lkIG5hdGl2ZV91ZnNfZHB1X21hcCgpIHt9CnN0YXRpYyB1bnNpZ25lZCByZXF1ZXN0ZWQ9MDsKc3RhdGljIGJvb2wgUEVfcGFyc2VfYm9vdF9hcmduKGNvbnN0IGNoYXIgKmFyZywgdW5zaWduZWQgKnZhbHVlLCBzaXplX3QpIHsKICAgIGlmICghcmVxdWVzdGVkIHx8IHN0cmNtcChhcmcsImRwdS1sYXllcnMiKSkgcmV0dXJuIGZhbHNlOwogICAgKnZhbHVlPXJlcXVlc3RlZDsKICAgIHJldHVybiB0cnVlOwp9CnN0cnVjdCBSZWdpc3RyeSB7CiAgICBib29sIHByaW1hcnk9dHJ1ZTsKICAgIHN0cnVjdCBTdGF0ZSB7dW5zaWduZWQgbWF4TGF5ZXJzO2Jvb2wgdWJ3Y0VuYWJsZWQseXV2RW5hYmxlZCxkZWRpY2F0ZWRDdXJzb3I7fSAqbWw9bnVsbHB0cjsKICAgIFZhbHVlcyBmbGFnczsKICAgIHN0ZDo6bWFwPHN0ZDo6c3RyaW5nLE9TRGljdGlvbmFyeT4gZGljdGlvbmFyaWVzOwogICAgc3RkOjpzdHJpbmcgZmFpbDsKICAgIHN0ZDo6c3RyaW5nIGxhc3Q7CiAgICBPU0RpY3Rpb25hcnkgKmdldFByb3BlcnR5KGNvbnN0IGNoYXIgKmtleSkgewogICAgICAgIHJldHVybiBkaWN0aW9uYXJpZXMuY291bnQoa2V5KT8mZGljdGlvbmFyaWVzLmF0KGtleSk6bnVsbHB0cjsKICAgIH0KICAgIHZvaWQgcmVtb3ZlUHJvcGVydHkoY29uc3QgY2hhciAqa2V5KSB7IGZsYWdzLmVyYXNlKGtleSk7IGRpY3Rpb25hcmllcy5lcmFzZShrZXkpOyB9CiAgICBib29sIHNldFByb3BlcnR5KGNvbnN0IGNoYXIgKmtleSwgT1NEaWN0aW9uYXJ5ICp2YWx1ZSkgewogICAgICAgIGlmIChmYWlsPT1rZXkpIHsgZmFpbC5jbGVhcigpO3JldHVybiBmYWxzZTsgfQogICAgICAgIGRpY3Rpb25hcmllc1trZXldPSp2YWx1ZTsKICAgICAgICBsYXN0PWtleTsKICAgICAgICByZXR1cm4gdHJ1ZTsKICAgIH0KICAgIGJvb2wgc2V0UHJvcGVydHkoY29uc3QgY2hhciAqa2V5LCB1aW50NjRfdCB2YWx1ZSwgdW5zaWduZWQ9MCkgewogICAgICAgIGlmIChmYWlsPT1rZXkpIHsgZmFpbC5jbGVhcigpO3JldHVybiBmYWxzZTsgfQogICAgICAgIGZsYWdzW2tleV09dmFsdWU7CiAgICAgICAgbGFzdD1rZXk7CiAgICAgICAgcmV0dXJuIHRydWU7CiAgICB9CiNpbmNsdWRlICJTaGVuZ0RwdTlMYXllcnMuaW5jIgogICAgflJlZ2lzdHJ5KCkgeyBPU1NhZmVSZWxlYXNlTlVMTChzaW5nbGVMYXllckxpbWl0KTsgfQogICAgdWludDY0X3QgY291bnQoKSBjb25zdCB7IHJldHVybiBkaWN0aW9uYXJpZXMuYXQoIklPTUZCTnVtTGF5ZXJzIikudmFsdWVzLmF0KCJNYXhOdW1MYXllcnMiKTsgfQogICAgdm9pZCBjaGVja0ZhbGxiYWNrKCkgY29uc3QgewogICAgICAgIGFzc2VydChjb3VudCgpPT0xICYmIGRpY3Rpb25hcmllcy5hdCgiSU9NRkJOdW1MYXllcnMiKS52YWx1ZXMuYXQoIkZ1bGxGcmFtZVJlcXVpcmVkIik9PTEpOwogICAgICAgIGZvciAoY29uc3QgYXV0byBrZXkgOiB7IkN1cnNvclBsYW5lIiwiSU9NRkJTdXBwb3J0c0dQTGl0ZSIsIklPTUZCRGlzYWJsZUZsaXAiLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIklPTUZCWVVWU3VwcG9ydEtleSIsIklPTUZCQ29tcHJlc3Npb25TdXBwb3J0In0pCiAgICAgICAgICAgIGFzc2VydCghZmxhZ3MuY291bnQoa2V5KSk7CiAgICAgICAgYXNzZXJ0KCFkaWN0aW9uYXJpZXMuYXQoIklPTUZCU2NhbGluZ0xpbWl0cyIpLnZhbHVlcy5jb3VudCgiWVVWTGF5ZXJfTWF4U2NhbGUiKSk7CiAgICAgICAgYXNzZXJ0KCFkaWN0aW9uYXJpZXMuYXQoIklPTUZCTWF4U3JjUGl4ZWxzIikudmFsdWVzLmNvdW50KCJJT01GQkNvbXByZXNzaW9uU3VwcG9ydCIpKTsKICAgIH0KfTsKaW50IG1haW4oKSB7CiAgICB1c2luZyBuYW1lc3BhY2UgbmF0aXZlX2RwdTsKICAgIE5hdGl2ZURwdUJhY2tlbmRPcHMgb3Bze307CiAgICBvcHMuYWJpVmVyc2lvbj1rQmFja2VuZEFiaVZlcnNpb25WMjsKICAgIG9wcy5zdHJ1Y3RTaXplPXNpemVvZihvcHMpOwogICAgb3BzLmNhcGFiaWxpdGllcz1rQ2FwRGVmYXVsdE11bHRpTGF5ZXJ8a0NhcE11bHRpTGF5ZXJ8a0NhcERlZGljYXRlZEN1cnNvcnwKICAgICAgICBrQ2FwWXV2TnYxMlAwMTB8a0NhcFZpZGVvQ3B1U3RvcmV8a0NhcFVid2NEaXJlY3Q7CiAgICBvcHMuZGVmYXVsdE1heExheWVycz00OwogICAgUmVnaXN0cnkgZHt9OwogICAgZC5kaWN0aW9uYXJpZXNbIklPTUZCU2NhbGluZ0xpbWl0cyJdLnZhbHVlc1siUkdCTGF5ZXJfTWF4U2NhbGUiXT0xOwogICAgZC5kaWN0aW9uYXJpZXNbIklPTUZCTWF4U3JjUGl4ZWxzIl0udmFsdWVzWyJwaXhlbHMiXT0xMDI0OwogICAgZC5wdWJsaXNoSW5pdGlhbExheWVyUHJvcGVydGllcygpOwogICAgZC5jaGVja0ZhbGxiYWNrKCk7CiAgICBnRHB1QmFja2VuZE9wcz0mb3BzOwogICAgZC5wdWJsaXNoSW5pdGlhbExheWVyUHJvcGVydGllcygpOwogICAgYXNzZXJ0KGQuY291bnQoKT09NCAmJiBkLmZsYWdzLmF0KCJDdXJzb3JQbGFuZSIpPT0zICYmIGQuZmxhZ3MuYXQoIklPTUZCU3VwcG9ydHNHUExpdGUiKSk7CiAgICBhc3NlcnQoZC5mbGFncy5hdCgiSU9NRkJZVVZTdXBwb3J0S2V5IikgJiYgIWQuZmxhZ3MuYXQoIklPTUZCWVVWNDIwVW5TdXBwb3J0ZWQiKSk7CiAgICBhc3NlcnQoZC5kaWN0aW9uYXJpZXMuYXQoIklPTUZCU2NhbGluZ0xpbWl0cyIpLnZhbHVlcy5hdCgiWVVWTGF5ZXJfTWF4U2NhbGUiKT09NCk7CiAgICBhc3NlcnQoZC5sYXN0PT0iSU9NRkJOdW1MYXllcnMiKTsKICAgIHBsYW5hcj1mYWxzZTsKICAgIGQucHVibGlzaEluaXRpYWxMYXllclByb3BlcnRpZXMoKTsKICAgIGFzc2VydCghZC5mbGFncy5jb3VudCgiSU9NRkJZVVZTdXBwb3J0S2V5IikpOwogICAgcGxhbmFyPXRydWU7CiAgICBvcHMuY2FwYWJpbGl0aWVzICY9IH5rQ2FwVmlkZW9DcHVTdG9yZTsKICAgIGQucHVibGlzaEluaXRpYWxMYXllclByb3BlcnRpZXMoKTsKICAgIGFzc2VydCghZC5mbGFncy5jb3VudCgiSU9NRkJZVVZTdXBwb3J0S2V5IikpOwogICAgb3BzLmNhcGFiaWxpdGllcyB8PSBrQ2FwVmlkZW9DcHVTdG9yZTsKICAgIG9wcy5kZWZhdWx0TWF4TGF5ZXJzPTM7CiAgICByZXF1ZXN0ZWQ9NDsKICAgIGQucHVibGlzaEluaXRpYWxMYXllclByb3BlcnRpZXMoKTsKICAgIGFzc2VydChkLmNvdW50KCk9PTMgJiYgZC5mbGFncy5hdCgiQ3Vyc29yUGxhbmUiKT09MSAmJiAhZC5mbGFncy5jb3VudCgiSU9NRkJTdXBwb3J0c0dQTGl0ZSIpKTsKICAgIHJlcXVlc3RlZD0yOwogICAgZC5wdWJsaXNoSW5pdGlhbExheWVyUHJvcGVydGllcygpOwogICAgYXNzZXJ0KGQuY291bnQoKT09MiAmJiBkLmZsYWdzLmF0KCJDdXJzb3JQbGFuZSIpPT0xKTsKICAgIHJlcXVlc3RlZD0xOwogICAgZC5wdWJsaXNoSW5pdGlhbExheWVyUHJvcGVydGllcygpOwogICAgZC5jaGVja0ZhbGxiYWNrKCk7CiAgICBSZWdpc3RyeTo6U3RhdGUgc3RhdGV7NCx0cnVlLHRydWUsdHJ1ZX07CiAgICBkLm1sPSZzdGF0ZTsKICAgIGQucHVibGlzaE11bHRpTGF5ZXJQcm9wZXJ0aWVzKCk7CiAgICBhc3NlcnQoZC5jb3VudCgpPT00ICYmIGQuZmxhZ3MuYXQoIkN1cnNvclBsYW5lIik9PTMgJiYgZC5mbGFncy5hdCgiSU9NRkJZVVZTdXBwb3J0S2V5IikpOwogICAgZm9yIChhdXRvIGtleSA6IHsiSU9NRkJTdXBwb3J0c0dQTGl0ZSIsIkN1cnNvclBsYW5lIiwiSU9NRkJOdW1MYXllcnMifSkgewogICAgICAgIGQuZmFpbD1rZXk7CiAgICAgICAgZC5wdWJsaXNoTXVsdGlMYXllclByb3BlcnRpZXMoKTsKICAgICAgICBkLmNoZWNrRmFsbGJhY2soKTsKICAgIH0KICAgIGFzc2VydChkLmRpY3Rpb25hcmllcy5hdCgiSU9NRkJTY2FsaW5nTGltaXRzIikudmFsdWVzLmF0KCJSR0JMYXllcl9NYXhTY2FsZSIpPT0xKTsKICAgIHN0ZDo6cHV0cygiUEFTUyBzaGVuZyBlYXJseSBhbmQgbGl2ZSBwcm9wZXJ0aWVzLCBsYXllciBjYXBzLCBleHBsaWNpdCBvcHQtb3V0IGFuZCBmYWlsZWQgcHVibGljYXRpb24iKTsKfQo=
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Exercise the real early and activated display publishers with a small IORegistry mock.
+#include "NativeDpuBackend.h"
+#include <cassert>
+#include <cstdio>
+#include <cstring>
+#include <map>
+#include <string>
+
+using Values = std::map<std::string,uint64_t>;
+struct OSNumber {
+    uint64_t value;
+    static OSNumber *withNumber(uint64_t value, unsigned) { return new OSNumber{value}; }
+    void release() { delete this; }
+};
+struct OSDictionary {
+    Values values;
+    static OSDictionary *withCapacity(unsigned) { return new OSDictionary; }
+    static OSDictionary *withDictionary(const OSDictionary *d) { return new OSDictionary(*d); }
+    bool setObject(const char *name, OSNumber *value) { values[name]=value->value; return true; }
+    void removeObject(const char *name) { values.erase(name); }
+    void release() { delete this; }
+};
+#define OSDynamicCast(type, obj) static_cast<type *>(obj)
+#define OSSafeReleaseNULL(obj) do { if (obj) (obj)->release(); (obj)=nullptr; } while (0)
+#define NATIVE_LEGACY_HAS_PLANAR_IOSURFACE 1
+constexpr bool kOSBooleanTrue=true, kOSBooleanFalse=false;
+static const NativeDpuBackendOps *gDpuBackendOps;
+static bool planar=true;
+static bool nativeYuvPlaneBindingsPresent() { return planar; }
+static bool native_dpu_ubwc_ready() { return true; }
+static uint32_t native_ufs_dpu_state=1u<<31;
+static void native_ufs_dpu_map() {}
+static unsigned requested=0;
+static bool PE_parse_boot_argn(const char *arg, unsigned *value, size_t) {
+    if (!requested || strcmp(arg,"dpu-layers")) return false;
+    *value=requested;
+    return true;
+}
+struct Registry {
+    bool primary=true;
+    struct State {unsigned maxLayers;bool ubwcEnabled,yuvEnabled,dedicatedCursor;} *ml=nullptr;
+    Values flags;
+    std::map<std::string,OSDictionary> dictionaries;
+    std::string fail;
+    std::string last;
+    OSDictionary *getProperty(const char *key) {
+        return dictionaries.count(key)?&dictionaries.at(key):nullptr;
+    }
+    void removeProperty(const char *key) { flags.erase(key); dictionaries.erase(key); }
+    bool setProperty(const char *key, OSDictionary *value) {
+        if (fail==key) { fail.clear();return false; }
+        dictionaries[key]=*value;
+        last=key;
+        return true;
+    }
+    bool setProperty(const char *key, uint64_t value, unsigned=0) {
+        if (fail==key) { fail.clear();return false; }
+        flags[key]=value;
+        last=key;
+        return true;
+    }
+#include "ShengDpu9Layers.inc"
+    ~Registry() { OSSafeReleaseNULL(singleLayerLimit); }
+    uint64_t count() const { return dictionaries.at("IOMFBNumLayers").values.at("MaxNumLayers"); }
+    void checkFallback() const {
+        assert(count()==1 && dictionaries.at("IOMFBNumLayers").values.at("FullFrameRequired")==1);
+        for (const auto key : {"CursorPlane","IOMFBSupportsGPLite","IOMFBDisableFlip",
+                               "IOMFBYUVSupportKey","IOMFBCompressionSupport"})
+            assert(!flags.count(key));
+        assert(!dictionaries.at("IOMFBScalingLimits").values.count("YUVLayer_MaxScale"));
+        assert(!dictionaries.at("IOMFBMaxSrcPixels").values.count("IOMFBCompressionSupport"));
+    }
+};
+int main() {
+    using namespace native_dpu;
+    NativeDpuBackendOps ops{};
+    ops.abiVersion=kBackendAbiVersionV2;
+    ops.structSize=sizeof(ops);
+    ops.capabilities=kCapDefaultMultiLayer|kCapMultiLayer|kCapDedicatedCursor|
+        kCapYuvNv12P010|kCapVideoCpuStore|kCapUbwcDirect;
+    ops.defaultMaxLayers=4;
+    Registry d{};
+    d.dictionaries["IOMFBScalingLimits"].values["RGBLayer_MaxScale"]=1;
+    d.dictionaries["IOMFBMaxSrcPixels"].values["pixels"]=1024;
+    d.publishInitialLayerProperties();
+    d.checkFallback();
+    gDpuBackendOps=&ops;
+    d.publishInitialLayerProperties();
+    assert(d.count()==4 && d.flags.at("CursorPlane")==3 && d.flags.at("IOMFBSupportsGPLite"));
+    assert(d.flags.at("IOMFBYUVSupportKey") && !d.flags.at("IOMFBYUV420UnSupported"));
+    assert(d.dictionaries.at("IOMFBScalingLimits").values.at("YUVLayer_MaxScale")==4);
+    assert(d.last=="IOMFBNumLayers");
+    planar=false;
+    d.publishInitialLayerProperties();
+    assert(!d.flags.count("IOMFBYUVSupportKey"));
+    planar=true;
+    ops.capabilities &= ~kCapVideoCpuStore;
+    d.publishInitialLayerProperties();
+    assert(!d.flags.count("IOMFBYUVSupportKey"));
+    ops.capabilities |= kCapVideoCpuStore;
+    ops.defaultMaxLayers=3;
+    requested=4;
+    d.publishInitialLayerProperties();
+    assert(d.count()==3 && d.flags.at("CursorPlane")==1 && !d.flags.count("IOMFBSupportsGPLite"));
+    requested=2;
+    d.publishInitialLayerProperties();
+    assert(d.count()==2 && d.flags.at("CursorPlane")==1);
+    requested=1;
+    d.publishInitialLayerProperties();
+    d.checkFallback();
+    Registry::State state{4,true,true,true};
+    d.ml=&state;
+    d.publishMultiLayerProperties();
+    assert(d.count()==4 && d.flags.at("CursorPlane")==3 && d.flags.at("IOMFBYUVSupportKey"));
+    for (auto key : {"IOMFBSupportsGPLite","CursorPlane","IOMFBNumLayers"}) {
+        d.fail=key;
+        d.publishMultiLayerProperties();
+        d.checkFallback();
+    }
+    assert(d.dictionaries.at("IOMFBScalingLimits").values.at("RGBLayer_MaxScale")==1);
+    std::puts("PASS sheng early and live properties, layer caps, explicit opt-out and failed publication");
+}

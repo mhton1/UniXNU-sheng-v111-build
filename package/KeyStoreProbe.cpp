@@ -1,1 +1,434 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gTXV0dWFsbHkgZXhjbHVzaXZlIG9mZmxpbmUgcHJvYmVzOiB1bmNoYW5nZWQgdGFyZ2V0IGtleXN0b3JlIGxvYWRpbmcsIG9yCi8vIGVwaGVtZXJhbCBub3RpZmljYXRpb24tb25seSBzZXJ2aWNlLiBOZWl0aGVyIHN1cHBsaWVzIGtleXMgb3IgdW5sb2NrIHN0YXRlLgojaW5jbHVkZSA8SU9LaXQvSU9TZXJ2aWNlLmg+CiNpbmNsdWRlIDxJT0tpdC9JT0RldmljZVRyZWVTdXBwb3J0Lmg+CiNpbmNsdWRlIDxsaWJrZXJuL2MrKy9PU0tleHQuaD4KI2luY2x1ZGUgPGxpYmtlcm4vYysrL09TRGF0YS5oPgojaW5jbHVkZSA8bGlia2Vybi9jKysvT1NTeW1ib2wuaD4KI2luY2x1ZGUgPHBleHBlcnQvcGV4cGVydC5oPgojaW5jbHVkZSA8bWFjaC9rbW9kLmg+CiNpbmNsdWRlICJBa3NEaWFnRXhwb3J0LmgiCiNpZiBkZWZpbmVkKEtFUk5FTCkgJiYgIWRlZmluZWQoTkFUSVZFX0FLU19IT1NUX1RFU1QpICYmIF9faGFzX2luY2x1ZGUoIk5hdGl2ZUtleVN0b3JlSWRlbnRpdHlGaWxlLmgiKQojaW5jbHVkZSAiTmF0aXZlS2V5U3RvcmVJZGVudGl0eUZpbGUuaCIKI2RlZmluZSBTSEVOR19IQVZFX0FLU19JREVOVElUWV9GSUxFIDEKI2VuZGlmCiNpZiBkZWZpbmVkKEtFUk5FTCkgJiYgIWRlZmluZWQoTkFUSVZFX0FLU19IT1NUX1RFU1QpICYmIF9faGFzX2luY2x1ZGUoIk5hdGl2ZUtleVN0b3JlS2V5YmFnRmlsZS5oIikKI2luY2x1ZGUgPElPS2l0L0lPTGliLmg+CiNpbmNsdWRlIDxrZXJuL2Nsb2NrLmg+CiNpbmNsdWRlIDxsaWJrZXJuL09TQXRvbWljLmg+CiNpbmNsdWRlICJOYXRpdmVLZXlTdG9yZUtleWJhZ0ZpbGUuaCIKI2RlZmluZSBTSEVOR19IQVZFX0FLU19LRVlCQUdfRklMRSAxCiNlbmRpZgpleHRlcm4ga21vZF9pbmZvX3QgZ19rZXJuZWxfa21vZF9pbmZvOwpleHRlcm4gIkMiIGludCBwcm9jX3NlbGZwaWQodm9pZCkgX19hdHRyaWJ1dGVfXygod2Vha19pbXBvcnQpKTsKZXh0ZXJuICJDIiB2b2lkIHByb2Nfc2VsZm5hbWUoY2hhciAqYnVmLCBpbnQgc2l6ZSk7CmV4dGVybiAiQyIgdW5zaWduZWQga2F1dGhfZ2V0dWlkKHZvaWQpOwojaWYgZGVmaW5lZChTSEVOR19IQVZFX0FLU19JREVOVElUWV9GSUxFKSB8fCBkZWZpbmVkKFNIRU5HX0hBVkVfQUtTX0tFWUJBR19GSUxFKQpleHRlcm4gIkMiIHZvbGF0aWxlIGRldl90IG5hdGl2ZV9vd25lcl9kYXRhX2RldmljZSBfX2F0dHJpYnV0ZV9fKCh3ZWFrX2ltcG9ydCkpOwpleHRlcm4gIkMiIHZvbGF0aWxlIGludCBuYXRpdmVfb3duZXJfZGF0YV9zdGFnZSBfX2F0dHJpYnV0ZV9fKCh3ZWFrX2ltcG9ydCkpOwpleHRlcm4gIkMiIHZvbGF0aWxlIGludCBuYXRpdmVfb3duZXJfZGF0YV9zdGF0dXMgX19hdHRyaWJ1dGVfXygod2Vha19pbXBvcnQpKTsKI2VuZGlmCmV4dGVybiAiQyIgaW50MzJfdCBuYXRpdmVfYWtzX2tleWJhZ19sb2FkX3Nsb3RzKGNvbnN0IHVpbnQ4X3QgKnNsb3QwLCBjb25zdCB1aW50OF90ICpzbG90MSkgX19hdHRyaWJ1dGVfXygod2Vha19pbXBvcnQpKTsKZXh0ZXJuICJDIiB2b2lkIG5hdGl2ZV9rZXlldmVudHNfc3RhdGljX2luaXQodm9pZCkgX19hc21fXygiX19HTE9CQUxfX3N1Yl9JX05hdGl2ZUtleVN0b3JlRXZlbnRzLmNwcCIpOwpleHRlcm4gIkMiIElPU2VydmljZSAqbmF0aXZlX2tleWV2ZW50c19hbGxvY2F0ZSh2b2lkKTsKZXh0ZXJuICJDIiB7CnZvbGF0aWxlIHVpbnQzMl90IG5hdGl2ZV9rZXlldmVudHNfc3RhZ2UsIG5hdGl2ZV9rZXlldmVudHNfcmVmdXNlZF9vcGVuczsKdm9sYXRpbGUgaW50IG5hdGl2ZV9rZXlldmVudHNfc3RhdHVzID0gLTE7CnZvbGF0aWxlIHVpbnQ2NF90IG5hdGl2ZV9rZXlldmVudHNfc2VydmljZTsKdm9pZCBuYXRpdmVfa2V5ZXZlbnRzX29wZW5fcmVmdXNlZCh2b2lkKSB7CiAgICBfX2F0b21pY19hZGRfZmV0Y2goJm5hdGl2ZV9rZXlldmVudHNfcmVmdXNlZF9vcGVucywgMXUsIF9fQVRPTUlDX1JFTEFYRUQpOwp9Ci8vIGFrcz0xOiB0aGUgb3duZWQgQXBwbGVLZXlTdG9yZSBhbnN3ZXJzIHRoZSBzdGF0ZSBxdWVyaWVzIChubyBwYXNzY29kZSwgbm90aGluZyBsb2NrZWQpOyBjb3VudGVycyBmZWVkIHRoZSBkaWFnbm9zdGljCi8vIHBhZ2UncyBleHRlbnNpb24gcm93cyAoc2xvdHMgMC0xKSBhbmQga2Vybi51bml4bnVfYWtzX2RpYWcgKEFrc0RpYWdFeHBvcnQuaCkuCmV4dGVybiBjaGFyIGJvb3RfcHJvZ3Jlc3NfZXh0WzhdWzQ4XTsKdm9sYXRpbGUgdWludDMyX3QgbmF0aXZlX2Frc19vcGVucywgbmF0aXZlX2Frc19jYWxsczsKdm9sYXRpbGUgdWludDMyX3QgbmF0aXZlX2Frc191c2VyX2NhbGxzLCBuYXRpdmVfYWtzX292ZXJmbG93X2NhbGxzLCBuYXRpdmVfYWtzX2xhc3Rfb3ZlcmZsb3dfc2VsOwp2b2xhdGlsZSB1aW50MzJfdCBuYXRpdmVfYWtzX3NlbF9jb3VudFtTSEVOR19BS1NfRElBR19TRUxFQ1RPUlNdOwp2b2xhdGlsZSBpbnQzMl90IG5hdGl2ZV9ha3Nfc2VsX3JjW1NIRU5HX0FLU19ESUFHX1NFTEVDVE9SU107CnZvbGF0aWxlIHVpbnQzMl90IG5hdGl2ZV9ha3NfdXNlcl9zZWxfY291bnRbU0hFTkdfQUtTX0RJQUdfU0VMRUNUT1JTXTsKdm9sYXRpbGUgaW50MzJfdCBuYXRpdmVfYWtzX3VzZXJfc2VsX3JjW1NIRU5HX0FLU19ESUFHX1NFTEVDVE9SU107CnZvbGF0aWxlIHVpbnQzMl90IG5hdGl2ZV9ha3NfcmluZ19zZXE7CnN0cnVjdCBzaGVuZ19ha3NfcmluZ19lbnRyeSBuYXRpdmVfYWtzX3JpbmdbU0hFTkdfQUtTX0RJQUdfUklOR107CmJvb2wgbmF0aXZlX2Frc19zdGF0ZV9lbmFibGVkKHZvaWQpIHsKICAgIHN0YXRpYyBpbnQgY2FjaGVkID0gLTE7CiAgICBpZiAoY2FjaGVkIDwgMCkgewogICAgICAgIHVuc2lnbmVkIHZhbHVlID0gMDsKICAgICAgICBjYWNoZWQgPSBQRV9wYXJzZV9ib290X2FyZ24oImFrcyIsICZ2YWx1ZSwgc2l6ZW9mKHZhbHVlKSkgJiYgdmFsdWUgPT0gMTsKICAgIH0KICAgIHJldHVybiBjYWNoZWQgPT0gMTsKfQovLyBha3Mtc2xzPTxuPiBvdmVycmlkZXMgdGhlIHJlcG9ydGVkIGxvY2sgc3RhdGUgKGRlZmF1bHQgMCA9IHVubG9ja2VkOyAzID0gTW9iaWxlS2V5QmFnJ3MgIm5vIHBhc3Njb2RlIikuCnVpbnQzMl90IG5hdGl2ZV9ha3NfbG9ja19zdGF0ZSh2b2lkKSB7CiAgICBzdGF0aWMgaW50IGNhY2hlZCA9IC0xOwogICAgaWYgKGNhY2hlZCA8IDApIHsKICAgICAgICB1bnNpZ25lZCB2YWx1ZSA9IDA7CiAgICAgICAgaWYgKCFQRV9wYXJzZV9ib290X2FyZ24oImFrcy1zbHMiLCAmdmFsdWUsIHNpemVvZih2YWx1ZSkpIHx8IHZhbHVlID4gNykgdmFsdWUgPSAwOwogICAgICAgIGNhY2hlZCA9IChpbnQpdmFsdWU7CiAgICB9CiAgICByZXR1cm4gKHVpbnQzMl90KWNhY2hlZDsKfQovLyBPbiBtYWNPUywgcGVyLXVzZXIgYmFnIGhhbmRsZXMgKDwgLTMgZXhjZXB0IEFLU0hhbmRsZS5zeXN0ZW1LZXljaGFpbiA9IC02KSByZXBvcnQga0lPUmV0dXJuTm90Rm91bmQgYnkgZGVmYXVsdCBzbwovLyBMb2NhbEF1dGhlbnRpY2F0aW9uIHZlcmlmaWVzIHRoZSBsb2dpbiBwYXNzd29yZCB2aWEgUEFNL09wZW5EaXJlY3Rvcnk7IGFrcy11c2VyLW5vdGZvdW5kPTAgZGlzYWJsZXMgdGhpcyBvbiBtYWNPUwovLyAoYW5kID0xIGVuYWJsZXMgaXQgZWxzZXdoZXJlKS4KaW50IG5hdGl2ZV9ha3NfcGVyX3VzZXJfbm90X2ZvdW5kKHZvaWQpIHsKICAgIHN0YXRpYyBpbnQgY2FjaGVkID0gLTI7CiAgICBpZiAoY2FjaGVkID09IC0yKSB7CiNpZiBkZWZpbmVkKFhOVV9UQVJHRVRfT1NfT1NYKSAmJiBYTlVfVEFSR0VUX09TX09TWAogICAgICAgIGludCBtb2RlID0gMTsKI2Vsc2UKICAgICAgICBpbnQgbW9kZSA9IDA7CiNlbmRpZgogICAgICAgIHVuc2lnbmVkIHZhbHVlID0gMDsKICAgICAgICBpZiAoUEVfcGFyc2VfYm9vdF9hcmduKCJha3MtdXNlci1ub3Rmb3VuZCIsICZ2YWx1ZSwgc2l6ZW9mKHZhbHVlKSkpCiAgICAgICAgICAgIG1vZGUgPSAodmFsdWUgIT0gMCkgPyAxIDogMDsKICAgICAgICBjYWNoZWQgPSBtb2RlOwogICAgfQogICAgcmV0dXJuIGNhY2hlZDsKfQovLyBQZXItdXNlciBrZXliYWcgaGFuZGxlcyBhbmQgZW50cmllczogb24gYnkgZGVmYXVsdCBvbiBtYWNPUywgb2ZmIG9uIGlQYWRPUy9pT1MgKHdoaWNoIGhhcyBubyB1c2Vycyk7IGluZGVwZW5kZW50IG9mCi8vIHRoZSBha3MtdXNlci1ub3Rmb3VuZCBzdGF0ZS1xdWVyeSB3b3JrYXJvdW5kLiBha3MtcGVyLXVzZXI9MHwxIG92ZXJyaWRlcyBpdCBvbiBlaXRoZXIgcGxhdGZvcm0uCmludCBuYXRpdmVfYWtzX3Blcl91c2VyX2VuYWJsZWQodm9pZCkgewogICAgc3RhdGljIGludCBjYWNoZWQgPSAtMjsKICAgIGlmIChjYWNoZWQgPT0gLTIpIHsKI2lmIGRlZmluZWQoWE5VX1RBUkdFVF9PU19PU1gpICYmIFhOVV9UQVJHRVRfT1NfT1NYCiAgICAgICAgaW50IG1vZGUgPSAxOwojZWxzZQogICAgICAgIGludCBtb2RlID0gMDsKI2VuZGlmCiAgICAgICAgdW5zaWduZWQgdmFsdWUgPSAwOwogICAgICAgIGlmIChQRV9wYXJzZV9ib290X2FyZ24oImFrcy1wZXItdXNlciIsICZ2YWx1ZSwgc2l6ZW9mKHZhbHVlKSkpCiAgICAgICAgICAgIG1vZGUgPSAodmFsdWUgIT0gMCkgPyAxIDogMDsKICAgICAgICBjYWNoZWQgPSBtb2RlOwogICAgfQogICAgcmV0dXJuIGNhY2hlZDsKfQovLyBPbiBtYWNPUywgYWtzX2xvY2tfZGV2aWNlIChzZWwgOC8zMikgbGF0Y2hlcyBhIHNvZnQgc2NyZWVuLWxvY2sgZmxhZyBzbyBsb2dpbndpbmRvdydzIG51bGwtcGFzc2NvZGUgY2hlY2sgb24gd2FrZQovLyBwcmVzZW50cyB0aGUgTG9jayBTY3JlZW4gbG9naW4gVUkgaW5zdGVhZCBvZiBkcm9wcGluZyBzdHJhaWdodCB0byB0aGUgZGVza3RvcDsgYWtzLXNjcmVlbi1sb2NrPTAgZGlzYWJsZXMgaXQuCmludCBuYXRpdmVfYWtzX3NvZnRfc2NyZWVuX2xvY2sodm9pZCkgewogICAgc3RhdGljIGludCBjYWNoZWQgPSAtMjsKICAgIGlmIChjYWNoZWQgPT0gLTIpIHsKI2lmIGRlZmluZWQoWE5VX1RBUkdFVF9PU19PU1gpICYmIFhOVV9UQVJHRVRfT1NfT1NYCiAgICAgICAgaW50IG1vZGUgPSAxOwojZWxzZQogICAgICAgIGludCBtb2RlID0gMDsKI2VuZGlmCiAgICAgICAgdW5zaWduZWQgdmFsdWUgPSAwOwogICAgICAgIGlmIChQRV9wYXJzZV9ib290X2FyZ24oImFrcy1zY3JlZW4tbG9jayIsICZ2YWx1ZSwgc2l6ZW9mKHZhbHVlKSkpCiAgICAgICAgICAgIG1vZGUgPSAodmFsdWUgIT0gMCkgPyAxIDogMDsKICAgICAgICBjYWNoZWQgPSBtb2RlOwogICAgfQogICAgcmV0dXJuIGNhY2hlZDsKfQovLyBTZWxlY3RvciA0MyAoYWtzX3JlZl9rZXlfKikgc3VwcG9ydDogZW5hYmxlZCBieSBkZWZhdWx0IG9uIGlQYWRPUywgb3B0LWluIG9uIG1hY09TIHZpYSBha3MtcmVma2V5PTEuCmludCBuYXRpdmVfYWtzX3JlZl9rZXlfZW5hYmxlZCh2b2lkKSB7CiAgICBzdGF0aWMgaW50IGNhY2hlZCA9IC0yOwogICAgaWYgKGNhY2hlZCA9PSAtMikgewojaWYgZGVmaW5lZChYTlVfVEFSR0VUX09TX09TWCkgJiYgWE5VX1RBUkdFVF9PU19PU1gKICAgICAgICBpbnQgbW9kZSA9IDA7CiNlbHNlCiAgICAgICAgaW50IG1vZGUgPSAxOwojZW5kaWYKICAgICAgICB1bnNpZ25lZCB2YWx1ZSA9IDA7CiAgICAgICAgaWYgKFBFX3BhcnNlX2Jvb3RfYXJnbigiYWtzLXJlZmtleSIsICZ2YWx1ZSwgc2l6ZW9mKHZhbHVlKSkpCiAgICAgICAgICAgIG1vZGUgPSAodmFsdWUgIT0gMCkgPyAxIDogMDsKICAgICAgICBjYWNoZWQgPSBtb2RlOwogICAgfQogICAgcmV0dXJuIGNhY2hlZDsKfQovLyBPcHQtaW4gcHVyZS1pbnRlZ2VyIHNvZnR3YXJlIGtleWJhZyBtb2RlIChha3Mta2V5YmFnPTEpIGFuZCByZWNvdmVyeSB3aXBlIChwYXNzY29kZS1yZXNldD0xKS4KaW50IG5hdGl2ZV9ha3Nfa2V5YmFnX2VuYWJsZWQodm9pZCkgewogICAgc3RhdGljIGludCBjYWNoZWQgPSAtMjsKICAgIGlmIChjYWNoZWQgPT0gLTIpIHsKICAgICAgICBpbnQgbW9kZSA9IDA7CiAgICAgICAgdW5zaWduZWQgdmFsdWUgPSAwOwogICAgICAgIGlmIChQRV9wYXJzZV9ib290X2FyZ24oImFrcy1rZXliYWciLCAmdmFsdWUsIHNpemVvZih2YWx1ZSkpKQogICAgICAgICAgICBtb2RlID0gKHZhbHVlICE9IDApID8gMSA6IDA7CiAgICAgICAgY2FjaGVkID0gbW9kZTsKICAgIH0KICAgIHJldHVybiBjYWNoZWQ7Cn0KaW50IG5hdGl2ZV9ha3NfcGFzc2NvZGVfcmVzZXQodm9pZCkgewogICAgc3RhdGljIGludCBjYWNoZWQgPSAtMjsKICAgIGlmIChjYWNoZWQgPT0gLTIpIHsKICAgICAgICBpbnQgbW9kZSA9IDA7CiAgICAgICAgdW5zaWduZWQgdmFsdWUgPSAwOwogICAgICAgIGlmIChQRV9wYXJzZV9ib290X2FyZ24oInBhc3Njb2RlLXJlc2V0IiwgJnZhbHVlLCBzaXplb2YodmFsdWUpKSkKICAgICAgICAgICAgbW9kZSA9ICh2YWx1ZSAhPSAwKSA/IDEgOiAwOwogICAgICAgIGNhY2hlZCA9IG1vZGU7CiAgICB9CiAgICByZXR1cm4gY2FjaGVkOwp9CiNpZmRlZiBTSEVOR19IQVZFX0FLU19LRVlCQUdfRklMRQpzdGF0aWMgSU9Mb2NrICp2b2xhdGlsZSBnS2V5YmFnTG9jayA9IG51bGxwdHI7CnN0YXRpYyBJT0xvY2sgKmtleWJhZ19sb2NrX2dldCh2b2lkKSB7CiAgICBJT0xvY2sgKmxrID0gX19hdG9taWNfbG9hZF9uKCZnS2V5YmFnTG9jaywgX19BVE9NSUNfQUNRVUlSRSk7CiAgICBpZiAoIWxrKSB7CiAgICAgICAgSU9Mb2NrICpjcmVhdGVkID0gSU9Mb2NrQWxsb2MoKTsKICAgICAgICBpZiAoIWNyZWF0ZWQpIHJldHVybiBudWxscHRyOwogICAgICAgIElPTG9jayAqZXhwZWN0ZWQgPSBudWxscHRyOwogICAgICAgIGlmIChfX2F0b21pY19jb21wYXJlX2V4Y2hhbmdlX24oJmdLZXliYWdMb2NrLCAmZXhwZWN0ZWQsIGNyZWF0ZWQsIGZhbHNlLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgX19BVE9NSUNfQUNRX1JFTCwgX19BVE9NSUNfQUNRVUlSRSkpIHsKICAgICAgICAgICAgbGsgPSBjcmVhdGVkOwogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIElPTG9ja0ZyZWUoY3JlYXRlZCk7CiAgICAgICAgICAgIGxrID0gZXhwZWN0ZWQ7CiAgICAgICAgfQogICAgfQogICAgcmV0dXJuIGxrOwp9CnN0YXRpYyBib29sIGtleWJhZ19kYXRhX3JlYWR5KHZvaWQpIHsKICAgIHJldHVybiAmbmF0aXZlX293bmVyX2RhdGFfZGV2aWNlICYmICZuYXRpdmVfb3duZXJfZGF0YV9zdGFnZSAmJiAmbmF0aXZlX293bmVyX2RhdGFfc3RhdHVzICYmCiAgICAgICAgICAgbmF0aXZlX293bmVyX2RhdGFfc3RhZ2UgPj0gNCAmJiBuYXRpdmVfb3duZXJfZGF0YV9zdGF0dXMgPT0gMCAmJiBuYXRpdmVfb3duZXJfZGF0YV9kZXZpY2UgIT0gTk9ERVY7Cn0Kdm9pZCBuYXRpdmVfYWtzX2tleWJhZ19sb2NrKHZvaWQpIHsKICAgIGlmIChJT0xvY2sgKmxrID0ga2V5YmFnX2xvY2tfZ2V0KCkpIElPTG9ja0xvY2sobGspOwp9CnZvaWQgbmF0aXZlX2Frc19rZXliYWdfdW5sb2NrKHZvaWQpIHsKICAgIGlmIChJT0xvY2sgKmxrID0gX19hdG9taWNfbG9hZF9uKCZnS2V5YmFnTG9jaywgX19BVE9NSUNfQUNRVUlSRSkpIElPTG9ja1VubG9jayhsayk7Cn0KLy8gQmluZCBkaXJlY3RseSB0byBYTlUncyBfY29weWluIHN5bWJvbCB0byBhdm9pZCBjb2xsaWRpbmcgd2l0aCB0aGUgY29weWluKCkgZm9ydGlmeSBtYWNybyBpbiBsaWJrZXJuL2NvcHlpby5oLgpleHRlcm4gIkMiIGludCBzaGVuZ194bnVfY29weWluKHVpbnQ2NF90IHVhZGRyLCB2b2lkICprYWRkciwgc2l6ZV90IGxlbikgX19hc21fXygiX2NvcHlpbiIpIF9fYXR0cmlidXRlX18oKHdlYWtfaW1wb3J0KSk7CmludCBuYXRpdmVfYWtzX2tleWJhZ19jb3B5aW4odWludDY0X3QgdWFkZHIsIHZvaWQgKmRzdCwgc2l6ZV90IGxlbikgewogICAgaWYgKCFkc3QgfHwgbGVuID09IDApIHJldHVybiAwOwogICAgaWYgKCEmc2hlbmdfeG51X2NvcHlpbikgcmV0dXJuIDE0OyAgLy8gRUZBVUxUCiAgICByZXR1cm4gc2hlbmdfeG51X2NvcHlpbih1YWRkciwgZHN0LCBsZW4pOwp9CnVpbnQ2NF90IG5hdGl2ZV9ha3Nfa2V5YmFnX25vd19zZWNvbmRzKHZvaWQpIHsKICAgIGNsb2NrX3NlY190IHNlYyA9IDA7CiAgICBjbG9ja19uc2VjX3QgbnNlYyA9IDA7CiAgICBjbG9ja19nZXRfc3lzdGVtX25hbm90aW1lKCZzZWMsICZuc2VjKTsKICAgIHJldHVybiBzdGF0aWNfY2FzdDx1aW50NjRfdD4oc2VjKTsKfQp2b2lkICpuYXRpdmVfYWtzX2tleWJhZ19hbGxvY19zY3JhdGNoKHNpemVfdCBieXRlcykgewogICAgaWYgKCFieXRlcyB8fCBieXRlcyA+ICgzMnUgKiAxMDI0dSAqIDEwMjR1KSkgcmV0dXJuIG51bGxwdHI7CiAgICByZXR1cm4gSU9NYWxsb2NEYXRhKGJ5dGVzKTsKfQp2b2lkIG5hdGl2ZV9ha3Nfa2V5YmFnX2ZyZWVfc2NyYXRjaCh2b2lkICpwdHIsIHNpemVfdCBieXRlcykgewogICAgaWYgKCFwdHIpIHJldHVybjsKICAgIGlmIChieXRlcykgewogICAgICAgIHZvbGF0aWxlIHVpbnQ4X3QgKnAgPSBzdGF0aWNfY2FzdDx2b2xhdGlsZSB1aW50OF90ICo+KHB0cik7CiAgICAgICAgZm9yIChzaXplX3QgaSA9IDA7IGkgPCBieXRlczsgKytpKSBwW2ldID0gMDsKICAgIH0KICAgIElPRnJlZURhdGEocHRyLCBieXRlcyk7Cn0KYm9vbCBuYXRpdmVfYWtzX2tleWJhZ193cml0ZV9zbG90KHVpbnQzMl90IHNsb3RJbmRleCwgY29uc3QgdWludDhfdCBzbG90RGF0YVs0MDk2XSkgewogICAgaWYgKCFrZXliYWdfZGF0YV9yZWFkeSgpIHx8ICFzbG90RGF0YSB8fCBzbG90SW5kZXggPiAxdSkgcmV0dXJuIGZhbHNlOwogICAgcmV0dXJuIHVuaXhudTo6YWtzX2tleWJhZ19maWxlOjp3cml0ZVNsb3QobmF0aXZlX293bmVyX2RhdGFfZGV2aWNlLCBzbG90SW5kZXgsIHNsb3REYXRhKSA9PSAwOwp9CnN0YXRpYyB2b2lkIG5hdGl2ZV9ha3Nfa2V5YmFnX3RyeV9sb2FkKHZvaWQpIHsKICAgIHN0YXRpYyB2b2xhdGlsZSB1aW50MzJfdCBnS2V5YmFnTG9hZGVkID0gMDsKICAgIGlmIChfX2F0b21pY19sb2FkX24oJmdLZXliYWdMb2FkZWQsIF9fQVRPTUlDX0FDUVVJUkUpICE9IDApIHJldHVybjsKICAgIGlmIChuYXRpdmVfYWtzX2tleWJhZ19lbmFibGVkKCkgPD0gMCB8fCAhJm5hdGl2ZV9ha3Nfa2V5YmFnX2xvYWRfc2xvdHMgfHwgIWtleWJhZ19kYXRhX3JlYWR5KCkpIHJldHVybjsKICAgIHVpbnQzMl90IGV4cGVjdGVkID0gMDsKICAgIGlmICghX19hdG9taWNfY29tcGFyZV9leGNoYW5nZV9uKCZnS2V5YmFnTG9hZGVkLCAmZXhwZWN0ZWQsIDF1LCBmYWxzZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIF9fQVRPTUlDX0FDUV9SRUwsIF9fQVRPTUlDX0FDUVVJUkUpKSByZXR1cm47CiAgICAvLyBBbGxvY2F0ZSB0aGUgOCBLaUIgZHVhbC1zbG90IGJ1ZmZlciBvZmYgdGhlIGtlcm5lbCBzdGFjay4KICAgIGNvbnN0ZXhwciBzaXplX3Qga0R1YWwgPSB1bml4bnU6OmFrc19rZXliYWc6OmtEdWFsU2xvdEJ5dGVzOwogICAgdWludDhfdCAqYnVmID0gc3RhdGljX2Nhc3Q8dWludDhfdCAqPihJT01hbGxvY0RhdGEoa0R1YWwpKTsKICAgIGlmICghYnVmKSB7CiAgICAgICAgX19hdG9taWNfc3RvcmVfbigmZ0tleWJhZ0xvYWRlZCwgMHUsIF9fQVRPTUlDX1JFTEVBU0UpOwogICAgICAgIHJldHVybjsKICAgIH0KICAgIG1lbXNldChidWYsIDAsIGtEdWFsKTsKICAgIGludCBlcnIgPSB1bml4bnU6OmFrc19rZXliYWdfZmlsZTo6bG9hZER1YWxTbG90cyhuYXRpdmVfb3duZXJfZGF0YV9kZXZpY2UsIGJ1Zik7CiAgICBpZiAoZXJyID09IDAgfHwgZXJyID09IEVOT0VOVCkgewogICAgICAgICh2b2lkKW5hdGl2ZV9ha3Nfa2V5YmFnX2xvYWRfc2xvdHMoYnVmLCBidWYgKyB1bml4bnU6OmFrc19rZXliYWc6OmtTbG90U2l6ZSk7CiAgICB9IGVsc2UgewogICAgICAgIC8vIEFueSBub24tRU5PRU5UIGVycm9yIChlLmcuIGJhZCBwZXJtaXNzaW9ucy9kZXZpY2UvcmVhZCBmYWlsdXJlKSBsZWF2ZXMga2V5YmFnIHVuaW5pdGlhbGl6ZWQvY2xvc2VkLgogICAgICAgIF9fYXRvbWljX3N0b3JlX24oJmdLZXliYWdMb2FkZWQsIDJ1LCBfX0FUT01JQ19SRUxFQVNFKTsKICAgIH0KICAgIG5hdGl2ZV9ha3Nfa2V5YmFnX2ZyZWVfc2NyYXRjaChidWYsIGtEdWFsKTsKfQojZW5kaWYKc3RhdGljIHZvaWQgYWtzX3B1Ymxpc2godm9pZCkgewogICAgLy8gU2xvdCAwOiBjb3VudGVyczsgc2xvdCAxOiBzZWxlY3Rvcjpjb3VudCB0b2tlbnMgKCdlJyA9IHRoZSBsYXN0IGFuc3dlciB3YXMgYW4gZXJyb3IpLiBTbG90cyAyLTMgYmVsb25nIHRvIHRoZSBEYXRhIHN0b3JlLgogICAgY2hhciByb3dbNDhdOwogICAgdW5zaWduZWQgdXNlZCA9IDA7CiAgICByb3dbMF0gPSAwOwogICAgZm9yICh1bnNpZ25lZCBzZWwgPSAwOyBzZWwgPCBTSEVOR19BS1NfRElBR19TRUxFQ1RPUlM7ICsrc2VsKSB7CiAgICAgICAgdWludDMyX3QgY291bnQgPSBfX2F0b21pY19sb2FkX24oJm5hdGl2ZV9ha3Nfc2VsX2NvdW50W3NlbF0sIF9fQVRPTUlDX1JFTEFYRUQpOwogICAgICAgIGlmICghY291bnQpIGNvbnRpbnVlOwogICAgICAgIGludDMyX3QgbGFzdF9yYyA9IF9fYXRvbWljX2xvYWRfbigmbmF0aXZlX2Frc19zZWxfcmNbc2VsXSwgX19BVE9NSUNfUkVMQVhFRCk7CiAgICAgICAgY2hhciB0b2tlblsyMF07CiAgICAgICAgaW50IG4gPSBzbnByaW50Zih0b2tlbiwgc2l6ZW9mIHRva2VuLCAiJXU6JXUlcyAiLCBzZWwsIGNvdW50LCBsYXN0X3JjID8gImUiIDogIiIpOwogICAgICAgIGlmIChuIDw9IDAgfHwgdXNlZCArICh1bnNpZ25lZCluID4gNDYpIGJyZWFrOwogICAgICAgIG1lbWNweShyb3cgKyB1c2VkLCB0b2tlbiwgKHNpemVfdCluICsgMSk7CiAgICAgICAgdXNlZCArPSAodW5zaWduZWQpbjsKICAgIH0KICAgIGNoYXIgaGVhZFs0OF07CiAgICBzbnByaW50ZihoZWFkLCBzaXplb2YgaGVhZCwgIkFLUyBvcGVucz0ldSBjYWxscz0ldSIsCiAgICAgICAgICAgICBfX2F0b21pY19sb2FkX24oJm5hdGl2ZV9ha3Nfb3BlbnMsIF9fQVRPTUlDX1JFTEFYRUQpLAogICAgICAgICAgICAgX19hdG9taWNfbG9hZF9uKCZuYXRpdmVfYWtzX2NhbGxzLCBfX0FUT01JQ19SRUxBWEVEKSk7CiAgICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwgNDc7ICsraSkgYm9vdF9wcm9ncmVzc19leHRbMF1baV0gPSBoZWFkW2ldID8gaGVhZFtpXSA6ICcgJzsKICAgIGJvb3RfcHJvZ3Jlc3NfZXh0WzBdWzQ3XSA9IDA7CiAgICB1bnNpZ25lZCBpID0gMDsKICAgIGZvciAoOyBpIDwgNDcgJiYgcm93W2ldOyArK2kpIGJvb3RfcHJvZ3Jlc3NfZXh0WzFdW2ldID0gcm93W2ldOwogICAgZm9yICg7IGkgPCA0NzsgKytpKSBib290X3Byb2dyZXNzX2V4dFsxXVtpXSA9ICcgJzsKICAgIGJvb3RfcHJvZ3Jlc3NfZXh0WzFdWzQ3XSA9IDA7Cn0KLy8gVGhlIGlkZW50aXR5IHRoYXQga2V5cyBzb2Z0d2FyZSB3cmFwcGluZy4gT3B0aW9uYWwgcGVyc2lzdGVudCAvcHJpdmF0ZS92YXIvLnVuaXhudS1ha3MtaWRlbnRpdHktdjEgc2FmZWd1YXJkCi8vIChha3MtZGF0YS1pZGVudGl0eT0xIGxvYWQgcmVhZC1vbmx5LCA9MiBsb2FkLW9yLWNyZWF0ZSBvbiB0aGUgdmVyaWZpZWQgRGF0YSBkZXZpY2UpOyBvdGhlcndpc2UgL2Nob3Nlbi91bmlxdWUtY2hpcC1pZC4Kc2l6ZV90IG5hdGl2ZV9ha3NfZGV2aWNlX2lkKHVpbnQ4X3QgKm91dCwgc2l6ZV90IGNhcGFjaXR5KSB7CiNpZmRlZiBTSEVOR19IQVZFX0FLU19JREVOVElUWV9GSUxFCiAgICBzdGF0aWMgdWludDhfdCBjYWNoZWRGaWxlSWRbdW5peG51Ojpha3NfaWRlbnRpdHk6OmtJZGVudGl0eUJ5dGVzXTsKICAgIHN0YXRpYyBib29sIGNhY2hlZEZpbGVWYWxpZCA9IGZhbHNlOwogICAgdW5zaWduZWQgZmlsZU1vZGUgPSAwOwogICAgaWYgKGNhcGFjaXR5ID49IHVuaXhudTo6YWtzX2lkZW50aXR5OjprSWRlbnRpdHlCeXRlcyAmJgogICAgICAgIFBFX3BhcnNlX2Jvb3RfYXJnbigiYWtzLWRhdGEtaWRlbnRpdHkiLCAmZmlsZU1vZGUsIHNpemVvZihmaWxlTW9kZSkpICYmIGZpbGVNb2RlID49IDF1KSB7CiAgICAgICAgaWYgKCFjYWNoZWRGaWxlVmFsaWQgJiYgJm5hdGl2ZV9vd25lcl9kYXRhX2RldmljZSAmJiAmbmF0aXZlX293bmVyX2RhdGFfc3RhZ2UgJiYgJm5hdGl2ZV9vd25lcl9kYXRhX3N0YXR1cyAmJgogICAgICAgICAgICBuYXRpdmVfb3duZXJfZGF0YV9zdGFnZSA+PSA0ICYmIG5hdGl2ZV9vd25lcl9kYXRhX3N0YXR1cyA9PSAwICYmIG5hdGl2ZV9vd25lcl9kYXRhX2RldmljZSAhPSBOT0RFVikgewogICAgICAgICAgICB1aW50OF90IGxvYWRlZFt1bml4bnU6OmFrc19pZGVudGl0eTo6a0lkZW50aXR5Qnl0ZXNdID0ge307CiAgICAgICAgICAgIGlmICh1bml4bnU6OmFrc19pZGVudGl0eTo6bG9hZE9yQ3JlYXRlRGF0YUlkZW50aXR5KG5hdGl2ZV9vd25lcl9kYXRhX2RldmljZSwgbG9hZGVkLCBmaWxlTW9kZSA+PSAydSkgPT0gMCkgewogICAgICAgICAgICAgICAgbWVtY3B5KGNhY2hlZEZpbGVJZCwgbG9hZGVkLCBzaXplb2YoY2FjaGVkRmlsZUlkKSk7CiAgICAgICAgICAgICAgICBjYWNoZWRGaWxlVmFsaWQgPSB0cnVlOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGlmIChjYWNoZWRGaWxlVmFsaWQpIHsKICAgICAgICAgICAgbWVtY3B5KG91dCwgY2FjaGVkRmlsZUlkLCBzaXplb2YoY2FjaGVkRmlsZUlkKSk7CiAgICAgICAgICAgIHJldHVybiBzaXplb2YoY2FjaGVkRmlsZUlkKTsKICAgICAgICB9CiAgICB9CiNlbmRpZgogICAgSU9SZWdpc3RyeUVudHJ5ICpjaG9zZW4gPSBJT1JlZ2lzdHJ5RW50cnk6OmZyb21QYXRoKCIvY2hvc2VuIiwgZ0lPRFRQbGFuZSk7CiAgICBPU0RhdGEgKmlkID0gY2hvc2VuID8gT1NEeW5hbWljQ2FzdChPU0RhdGEsIGNob3Nlbi0+Z2V0UHJvcGVydHkoInVuaXF1ZS1jaGlwLWlkIikpIDogbnVsbHB0cjsKICAgIHNpemVfdCBuID0gMDsKICAgIGlmIChpZCAmJiBpZC0+Z2V0TGVuZ3RoKCkgPj0gOCAmJiBpZC0+Z2V0TGVuZ3RoKCkgPD0gY2FwYWNpdHkpIHsKICAgICAgICBjb25zdCB1aW50OF90ICpieXRlcyA9IHN0YXRpY19jYXN0PGNvbnN0IHVpbnQ4X3QgKj4oaWQtPmdldEJ5dGVzTm9Db3B5KCkpOwogICAgICAgIGJvb2wgbm9uemVybyA9IGZhbHNlOwogICAgICAgIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCBpZC0+Z2V0TGVuZ3RoKCk7ICsraSkgeyBvdXRbaV0gPSBieXRlc1tpXTsgbm9uemVybyB8PSBieXRlc1tpXSAhPSAwOyB9CiAgICAgICAgaWYgKG5vbnplcm8pIG4gPSBpZC0+Z2V0TGVuZ3RoKCk7CiAgICB9CiAgICBpZiAoY2hvc2VuKSBjaG9zZW4tPnJlbGVhc2UoKTsKICAgIHJldHVybiBuOwp9CnZvaWQgbmF0aXZlX2Frc19vcGVuZWQodm9pZCkgewogICAgX19hdG9taWNfYWRkX2ZldGNoKCZuYXRpdmVfYWtzX29wZW5zLCAxdSwgX19BVE9NSUNfUkVMQVhFRCk7CiNpZmRlZiBTSEVOR19IQVZFX0FLU19LRVlCQUdfRklMRQogICAgLy8gU2FmZSBvdXRzaWRlIEtleWJhZ0xvY2tHdWFyZDogbG9hZHMgL3ByaXZhdGUvdmFyLy51bml4bnUtYWtzLWtleWJhZy12MSBvbmNlIERhdGEgaXMgbW91bnRlZC4KICAgIG5hdGl2ZV9ha3Nfa2V5YmFnX3RyeV9sb2FkKCk7CiNlbmRpZgogICAgYWtzX3B1Ymxpc2goKTsKfQp2b2lkIG5hdGl2ZV9ha3NfY2FsbCh1aW50MzJfdCBzZWxlY3RvciwgaW50MzJfdCByZXN1bHQpIHsKICAgIF9fYXRvbWljX2FkZF9mZXRjaCgmbmF0aXZlX2Frc19jYWxscywgMXUsIF9fQVRPTUlDX1JFTEFYRUQpOwogICAgdWludDMyX3QgY291bnQgPSAwOwogICAgaWYgKHNlbGVjdG9yIDwgU0hFTkdfQUtTX0RJQUdfU0VMRUNUT1JTKSB7CiAgICAgICAgY291bnQgPSBfX2F0b21pY19hZGRfZmV0Y2goJm5hdGl2ZV9ha3Nfc2VsX2NvdW50W3NlbGVjdG9yXSwgMXUsIF9fQVRPTUlDX1JFTEFYRUQpOwogICAgICAgIF9fYXRvbWljX3N0b3JlX24oJm5hdGl2ZV9ha3Nfc2VsX3JjW3NlbGVjdG9yXSwgcmVzdWx0LCBfX0FUT01JQ19SRUxBWEVEKTsKICAgIH0gZWxzZSB7CiAgICAgICAgX19hdG9taWNfYWRkX2ZldGNoKCZuYXRpdmVfYWtzX292ZXJmbG93X2NhbGxzLCAxdSwgX19BVE9NSUNfUkVMQVhFRCk7CiAgICAgICAgX19hdG9taWNfc3RvcmVfbigmbmF0aXZlX2Frc19sYXN0X292ZXJmbG93X3NlbCwgc2VsZWN0b3IsIF9fQVRPTUlDX1JFTEFYRUQpOwogICAgfQogICAgaWYgKChzZWxlY3RvciAhPSAxMHUgJiYgc2VsZWN0b3IgIT0gMTF1KSB8fCBjb3VudCA9PSAxdSB8fCByZXN1bHQgIT0gMCkKICAgICAgICBha3NfcHVibGlzaCgpOwp9CnZvaWQgbmF0aXZlX2Frc19jYWxsX2RldGFpbCh1aW50MzJfdCBzZWxlY3RvciwgdWludDMyX3Qgc2NhbGFyX2luX2NvdW50LCB1aW50NjRfdCBzY2FsYXJfaW4wLCBpbnQzMl90IHJlc3VsdCkgewogICAgaW50MzJfdCBiYWcgPSAwOwogICAgaWYgKHNjYWxhcl9pbl9jb3VudCA+PSAxKSB7CiAgICAgICAgdWludDMyX3QgbG93ID0gc3RhdGljX2Nhc3Q8dWludDMyX3Q+KHNjYWxhcl9pbjApOwogICAgICAgIG1lbWNweSgmYmFnLCAmbG93LCBzaXplb2YgYmFnKTsKICAgICAgICBpZiAoYmFnIDwgLTMgJiYgYmFnICE9IC02KSB7CiAgICAgICAgICAgIF9fYXRvbWljX2FkZF9mZXRjaCgmbmF0aXZlX2Frc191c2VyX2NhbGxzLCAxdSwgX19BVE9NSUNfUkVMQVhFRCk7CiAgICAgICAgICAgIGlmIChzZWxlY3RvciA8IFNIRU5HX0FLU19ESUFHX1NFTEVDVE9SUykgewogICAgICAgICAgICAgICAgX19hdG9taWNfYWRkX2ZldGNoKCZuYXRpdmVfYWtzX3VzZXJfc2VsX2NvdW50W3NlbGVjdG9yXSwgMXUsIF9fQVRPTUlDX1JFTEFYRUQpOwogICAgICAgICAgICAgICAgX19hdG9taWNfc3RvcmVfbigmbmF0aXZlX2Frc191c2VyX3NlbF9yY1tzZWxlY3Rvcl0sIHJlc3VsdCwgX19BVE9NSUNfUkVMQVhFRCk7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CiAgICAvLyBLZWVwIGhpZ2gtZnJlcXVlbmN5IGtleSB3cmFwL3Vud3JhcCB0cmFmZmljICgxMCwgMTEpIG91dCBvZiB0aGUgMzItc2xvdCByZWNlbnQgcmluZyBzbyBzdGF0ZS9hdXRoIGNhbGxzIHN0YXkgdmlzaWJsZS4KICAgIGlmIChzZWxlY3RvciAhPSAxMHUgJiYgc2VsZWN0b3IgIT0gMTF1KSB7CiAgICAgICAgY29uc3QgdWludDMyX3Qgc2VxID0gX19hdG9taWNfYWRkX2ZldGNoKCZuYXRpdmVfYWtzX3Jpbmdfc2VxLCAxdSwgX19BVE9NSUNfUkVMQVhFRCk7CiAgICAgICAgc3RydWN0IHNoZW5nX2Frc19yaW5nX2VudHJ5ICpzbG90ID0gJm5hdGl2ZV9ha3NfcmluZ1soc2VxIC0gMXUpICYgKFNIRU5HX0FLU19ESUFHX1JJTkcgLSAxdSldOwogICAgICAgIF9fYXRvbWljX3N0b3JlX24oJnNsb3QtPnNlcSwgMHUsIF9fQVRPTUlDX1JFTEFYRUQpOwogICAgICAgIF9fYXRvbWljX3RocmVhZF9mZW5jZShfX0FUT01JQ19BQ1FfUkVMKTsKICAgICAgICBjb25zdCBpbnQzMl90IHBpZCA9ICZwcm9jX3NlbGZwaWQgPyBwcm9jX3NlbGZwaWQoKSA6IDA7CiAgICAgICAgX19hdG9taWNfc3RvcmVfbigmc2xvdC0+cGlkLCBwaWQsIF9fQVRPTUlDX1JFTEFYRUQpOwogICAgICAgIF9fYXRvbWljX3N0b3JlX24oJnNsb3QtPnNlbGVjdG9yLCBzZWxlY3RvciwgX19BVE9NSUNfUkVMQVhFRCk7CiAgICAgICAgX19hdG9taWNfc3RvcmVfbigmc2xvdC0+aW5fY291bnQsIHNjYWxhcl9pbl9jb3VudCwgX19BVE9NSUNfUkVMQVhFRCk7CiAgICAgICAgX19hdG9taWNfc3RvcmVfbigmc2xvdC0+aW4wX2kzMiwgc2NhbGFyX2luX2NvdW50ID8gYmFnIDogMCwgX19BVE9NSUNfUkVMQVhFRCk7CiAgICAgICAgX19hdG9taWNfc3RvcmVfbigmc2xvdC0+cmMsIHJlc3VsdCwgX19BVE9NSUNfUkVMQVhFRCk7CiAgICAgICAgX19hdG9taWNfc3RvcmVfbigmc2xvdC0+c2VxLCBzZXEsIF9fQVRPTUlDX1JFTEVBU0UpOwogICAgfQp9CnVpbnQzMl90IG5hdGl2ZV9ha3NfY2FsbGVyX3VpZCh2b2lkKSB7IHJldHVybiBrYXV0aF9nZXR1aWQoKTsgfQppbnQgbmF0aXZlX2Frc19jYWxsZXJfaXNfbGFzdGF0dXModm9pZCkgewogICAgY2hhciBuYW1lWzMyXSA9IHt9OwogICAgcHJvY19zZWxmbmFtZShuYW1lLCBzaXplb2YgbmFtZSk7CiAgICBzdGF0aWMgY29uc3QgY2hhciB3YW50ZWRbXSA9ICJsYXN0YXR1cyI7CiAgICBmb3IgKHNpemVfdCBpID0gMDsgaSA8IHNpemVvZiB3YW50ZWQ7ICsraSkKICAgICAgICBpZiAobmFtZVtpXSAhPSB3YW50ZWRbaV0pIHJldHVybiAwOwogICAgcmV0dXJuIDE7Cn0Kc3RhdGljIHZvaWQgbmF0aXZlX2tleWV2ZW50c19wcm9iZSh2b2lkKSB7CiAgICB1bnNpZ25lZCBlbmFibGVkID0gMCwgb3JpZ2luYWwgPSAwOwogICAgaWYgKCFQRV9wYXJzZV9ib290X2FyZ24oIm9mZmxpbmUta2V5LWV2ZW50cyIsICZlbmFibGVkLCBzaXplb2YoZW5hYmxlZCkpIHx8IGVuYWJsZWQgIT0gMSB8fAogICAgICAgIG5hdGl2ZV9rZXlldmVudHNfc3RhZ2UpIHJldHVybjsKICAgIG5hdGl2ZV9rZXlldmVudHNfc3RhZ2UgPSAxOwogICAgUEVfcGFyc2VfYm9vdF9hcmduKCJvZmZsaW5lLWtleXN0b3JlIiwgJm9yaWdpbmFsLCBzaXplb2Yob3JpZ2luYWwpKTsKICAgIG5hdGl2ZV9rZXlldmVudHNfc3RhdHVzID0ga0lPUmV0dXJuTm90UGVybWl0dGVkOwogICAgLy8gQW4gZXhwbGljaXQgcGxhbmUgcmVxdWlyZXMgYSBwYXRoIHdpdGhvdXQgYSBzZWNvbmQgcGxhbmUgcHJlZml4LgogICAgSU9SZWdpc3RyeUVudHJ5ICpjaG9zZW4gPSBJT1JlZ2lzdHJ5RW50cnk6OmZyb21QYXRoKCIvY2hvc2VuIiwgZ0lPRFRQbGFuZSk7CiAgICBpZiAoIWNob3NlbikgeyBuYXRpdmVfa2V5ZXZlbnRzX3N0YXR1cyA9IGtJT1JldHVybk5vRGV2aWNlOyByZXR1cm47IH0KICAgIE9TRGF0YSAqZGF0YSA9IGNob3NlbiA/IE9TRHluYW1pY0Nhc3QoT1NEYXRhLCBjaG9zZW4tPmdldFByb3BlcnR5KCJlcGhlbWVyYWwtc3RvcmFnZSIpKSA6IG51bGxwdHI7CiAgICB1aW50MzJfdCBlcGhlbWVyYWwgPSAwOwogICAgaWYgKGRhdGEgJiYgZGF0YS0+Z2V0TGVuZ3RoKCkgPT0gc2l6ZW9mKGVwaGVtZXJhbCkpCiAgICAgICAgbWVtY3B5KCZlcGhlbWVyYWwsIGRhdGEtPmdldEJ5dGVzTm9Db3B5KCksIHNpemVvZihlcGhlbWVyYWwpKTsKICAgIE9TU2FmZVJlbGVhc2VOVUxMKGNob3Nlbik7CiAgICAvLyBBIHBlcnNpc3RlbnQgRGF0YSBzdG9yZSAobm8gZXBoZW1lcmFsLXN0b3JhZ2UpIHN0aWxsIGhhcyBubyBTRVA6IGFrcyBrZWVwcyB0aGUgb3duZWQgc2VydmljZSBmb3IgaXQuCiAgICBpZiAoKGVwaGVtZXJhbCAhPSAxICYmICFuYXRpdmVfYWtzX3N0YXRlX2VuYWJsZWQoKSkgfHwgb3JpZ2luYWwpIHJldHVybjsKICAgIGNvbnN0IE9TU3ltYm9sICpuYW1lID0gT1NTeW1ib2w6OndpdGhDU3RyaW5nKCJBcHBsZUtleVN0b3JlIik7CiAgICBib29sIGFic2VudCA9IG5hbWUgJiYgIU9TTWV0YUNsYXNzOjpnZXRNZXRhQ2xhc3NXaXRoTmFtZShuYW1lKTsKICAgIE9TU2FmZVJlbGVhc2VOVUxMKG5hbWUpOwogICAgaWYgKCFhYnNlbnQpIHJldHVybjsKICAgIElPU2VydmljZSAqcHJvdmlkZXIgPSBJT1NlcnZpY2U6OmdldFJlc291cmNlU2VydmljZSgpOwogICAgaWYgKCFwcm92aWRlcikgcmV0dXJuOwogICAgdm9pZCAqaGFuZGxlID0gT1NNZXRhQ2xhc3M6OnByZU1vZExvYWQoZ19rZXJuZWxfa21vZF9pbmZvLm5hbWUpOwogICAgaWYgKCFoYW5kbGUpIHJldHVybjsKICAgIG5hdGl2ZV9rZXlldmVudHNfc3RhdGljX2luaXQoKTsKICAgIG5hdGl2ZV9rZXlldmVudHNfc3RhdHVzID0gT1NNZXRhQ2xhc3M6OnBvc3RNb2RMb2FkKGhhbmRsZSk7CiAgICBpZiAobmF0aXZlX2tleWV2ZW50c19zdGF0dXMpIHJldHVybjsKICAgIG5hdGl2ZV9rZXlldmVudHNfc3RhZ2UgPSAyOwogICAgSU9TZXJ2aWNlICpzZXJ2aWNlID0gbmF0aXZlX2tleWV2ZW50c19hbGxvY2F0ZSgpOwogICAgYm9vbCBpbml0aWFsaXplZCA9IHNlcnZpY2UgJiYgc2VydmljZS0+aW5pdCgpOwogICAgYm9vbCBhdHRhY2hlZCA9IGluaXRpYWxpemVkICYmIHNlcnZpY2UtPmF0dGFjaChwcm92aWRlcik7CiAgICBib29sIHN0YXJ0ZWQgPSBhdHRhY2hlZCAmJiBzZXJ2aWNlLT5zdGFydChwcm92aWRlcik7CiAgICBpZiAoIXN0YXJ0ZWQpIHsKICAgICAgICBpZiAoYXR0YWNoZWQpIHNlcnZpY2UtPmRldGFjaChwcm92aWRlcik7CiAgICAgICAgT1NTYWZlUmVsZWFzZU5VTEwoc2VydmljZSk7CiAgICAgICAgbmF0aXZlX2tleWV2ZW50c19zdGF0dXMgPSBrSU9SZXR1cm5FcnJvcjsKICAgICAgICByZXR1cm47CiAgICB9CiAgICBuYXRpdmVfa2V5ZXZlbnRzX3NlcnZpY2UgPSAodWludHB0cl90KXNlcnZpY2U7CiAgICBuYXRpdmVfa2V5ZXZlbnRzX3N0YXR1cyA9IGtJT1JldHVyblN1Y2Nlc3M7CiAgICBuYXRpdmVfa2V5ZXZlbnRzX3N0YWdlID0gMzsKfQp2b2xhdGlsZSB1aW50MzJfdCBuYXRpdmVfa2V5c3RvcmVfc3RhZ2U7CnZvbGF0aWxlIGludCBuYXRpdmVfa2V5c3RvcmVfbG9hZF9zdGF0dXMgPSAtMTsKdm9sYXRpbGUgdWludDY0X3QgbmF0aXZlX2tleXN0b3JlX3NlcnZpY2U7CnZvbGF0aWxlIHVpbnQzMl90IG5hdGl2ZV9rZXlzdG9yZV9jbGFzc19zaXplOwpfX2F0dHJpYnV0ZV9fKChub2lubGluZSkpIHZvaWQgbmF0aXZlX2tleXN0b3JlX2NoZWNrcG9pbnQodm9pZCkgewogICAgX19hc21fXyB2b2xhdGlsZSgiIiA6OjogIm1lbW9yeSIpOwp9CnZvaWQgbmF0aXZlX2tleXN0b3JlX3Byb2JlKHZvaWQpIHsKICAgIG5hdGl2ZV9rZXlldmVudHNfcHJvYmUoKTsKICAgIHVuc2lnbmVkIGVuYWJsZWQgPSAwOwogICAgaWYgKCFQRV9wYXJzZV9ib290X2FyZ24oIm9mZmxpbmUta2V5c3RvcmUiLCAmZW5hYmxlZCwgc2l6ZW9mKGVuYWJsZWQpKSB8fCBlbmFibGVkICE9IDEgfHwKICAgICAgICBuYXRpdmVfa2V5c3RvcmVfc3RhZ2UpIHJldHVybjsKICAgIG5hdGl2ZV9rZXlzdG9yZV9zdGFnZSA9IDE7CiAgICBuYXRpdmVfa2V5c3RvcmVfbG9hZF9zdGF0dXMgPSBPU0tleHQ6OmxvYWRLZXh0V2l0aElkZW50aWZpZXIoCiAgICAgICAgImNvbS5hcHBsZS5kcml2ZXIuQXBwbGVTRVBLZXlTdG9yZSIsIHRydWUsIGZhbHNlLAogICAgICAgIGtPU0tleHRFeGNsdWRlTm9uZSwga09TS2V4dEV4Y2x1ZGVOb25lLCBudWxscHRyKTsKICAgIG5hdGl2ZV9rZXlzdG9yZV9zdGFnZSA9IDI7CiAgICBpZiAoIW5hdGl2ZV9rZXlzdG9yZV9sb2FkX3N0YXR1cykgewogICAgICAgIE9TRGljdGlvbmFyeSAqbWF0Y2hpbmcgPSBJT1NlcnZpY2U6OnNlcnZpY2VNYXRjaGluZygiQXBwbGVLZXlTdG9yZSIpOwogICAgICAgIElPU2VydmljZSAqc2VydmljZSA9IG1hdGNoaW5nID8gSU9TZXJ2aWNlOjp3YWl0Rm9yTWF0Y2hpbmdTZXJ2aWNlKG1hdGNoaW5nLCA1MDAwMDAwMDAwVUxMKSA6IG51bGxwdHI7CiAgICAgICAgbmF0aXZlX2tleXN0b3JlX3NlcnZpY2UgPSAodWludHB0cl90KXNlcnZpY2U7CiAgICAgICAgaWYgKHNlcnZpY2UpIG5hdGl2ZV9rZXlzdG9yZV9jbGFzc19zaXplID0gc2VydmljZS0+Z2V0TWV0YUNsYXNzKCktPmdldENsYXNzU2l6ZSgpOwogICAgICAgIE9TU2FmZVJlbGVhc2VOVUxMKHNlcnZpY2UpOwogICAgICAgIE9TU2FmZVJlbGVhc2VOVUxMKG1hdGNoaW5nKTsKICAgIH0KICAgIG5hdGl2ZV9rZXlzdG9yZV9zdGFnZSA9IDM7CiAgICBuYXRpdmVfa2V5c3RvcmVfY2hlY2twb2ludCgpOwp9Cn0K
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Mutually exclusive offline probes: unchanged target keystore loading, or
+// ephemeral notification-only service. Neither supplies keys or unlock state.
+#include <IOKit/IOService.h>
+#include <IOKit/IODeviceTreeSupport.h>
+#include <libkern/c++/OSKext.h>
+#include <libkern/c++/OSData.h>
+#include <libkern/c++/OSSymbol.h>
+#include <pexpert/pexpert.h>
+#include <mach/kmod.h>
+#include "AksDiagExport.h"
+#if defined(KERNEL) && !defined(NATIVE_AKS_HOST_TEST) && __has_include("NativeKeyStoreIdentityFile.h")
+#include "NativeKeyStoreIdentityFile.h"
+#define SHENG_HAVE_AKS_IDENTITY_FILE 1
+#endif
+#if defined(KERNEL) && !defined(NATIVE_AKS_HOST_TEST) && __has_include("NativeKeyStoreKeybagFile.h")
+#include <IOKit/IOLib.h>
+#include <kern/clock.h>
+#include <libkern/OSAtomic.h>
+#include "NativeKeyStoreKeybagFile.h"
+#define SHENG_HAVE_AKS_KEYBAG_FILE 1
+#endif
+extern kmod_info_t g_kernel_kmod_info;
+extern "C" int proc_selfpid(void) __attribute__((weak_import));
+extern "C" void proc_selfname(char *buf, int size);
+extern "C" unsigned kauth_getuid(void);
+#if defined(SHENG_HAVE_AKS_IDENTITY_FILE) || defined(SHENG_HAVE_AKS_KEYBAG_FILE)
+extern "C" volatile dev_t native_owner_data_device __attribute__((weak_import));
+extern "C" volatile int native_owner_data_stage __attribute__((weak_import));
+extern "C" volatile int native_owner_data_status __attribute__((weak_import));
+#endif
+extern "C" int32_t native_aks_keybag_load_slots(const uint8_t *slot0, const uint8_t *slot1) __attribute__((weak_import));
+extern "C" void native_keyevents_static_init(void) __asm__("__GLOBAL__sub_I_NativeKeyStoreEvents.cpp");
+extern "C" IOService *native_keyevents_allocate(void);
+extern "C" {
+volatile uint32_t native_keyevents_stage, native_keyevents_refused_opens;
+volatile int native_keyevents_status = -1;
+volatile uint64_t native_keyevents_service;
+void native_keyevents_open_refused(void) {
+    __atomic_add_fetch(&native_keyevents_refused_opens, 1u, __ATOMIC_RELAXED);
+}
+// aks=1: the owned AppleKeyStore answers the state queries (no passcode, nothing locked); counters feed the diagnostic
+// page's extension rows (slots 0-1) and kern.unixnu_aks_diag (AksDiagExport.h).
+extern char boot_progress_ext[8][48];
+volatile uint32_t native_aks_opens, native_aks_calls;
+volatile uint32_t native_aks_user_calls, native_aks_overflow_calls, native_aks_last_overflow_sel;
+volatile uint32_t native_aks_sel_count[SHENG_AKS_DIAG_SELECTORS];
+volatile int32_t native_aks_sel_rc[SHENG_AKS_DIAG_SELECTORS];
+volatile uint32_t native_aks_user_sel_count[SHENG_AKS_DIAG_SELECTORS];
+volatile int32_t native_aks_user_sel_rc[SHENG_AKS_DIAG_SELECTORS];
+volatile uint32_t native_aks_ring_seq;
+struct sheng_aks_ring_entry native_aks_ring[SHENG_AKS_DIAG_RING];
+bool native_aks_state_enabled(void) {
+    static int cached = -1;
+    if (cached < 0) {
+        unsigned value = 0;
+        cached = PE_parse_boot_argn("aks", &value, sizeof(value)) && value == 1;
+    }
+    return cached == 1;
+}
+// aks-sls=<n> overrides the reported lock state (default 0 = unlocked; 3 = MobileKeyBag's "no passcode").
+uint32_t native_aks_lock_state(void) {
+    static int cached = -1;
+    if (cached < 0) {
+        unsigned value = 0;
+        if (!PE_parse_boot_argn("aks-sls", &value, sizeof(value)) || value > 7) value = 0;
+        cached = (int)value;
+    }
+    return (uint32_t)cached;
+}
+// On macOS, per-user bag handles (< -3 except AKSHandle.systemKeychain = -6) report kIOReturnNotFound by default so
+// LocalAuthentication verifies the login password via PAM/OpenDirectory; aks-user-notfound=0 disables this on macOS
+// (and =1 enables it elsewhere).
+int native_aks_per_user_not_found(void) {
+    static int cached = -2;
+    if (cached == -2) {
+#if defined(XNU_TARGET_OS_OSX) && XNU_TARGET_OS_OSX
+        int mode = 1;
+#else
+        int mode = 0;
+#endif
+        unsigned value = 0;
+        if (PE_parse_boot_argn("aks-user-notfound", &value, sizeof(value)))
+            mode = (value != 0) ? 1 : 0;
+        cached = mode;
+    }
+    return cached;
+}
+// Per-user keybag handles and entries: on by default on macOS, off on iPadOS/iOS (which has no users); independent of
+// the aks-user-notfound state-query workaround. aks-per-user=0|1 overrides it on either platform.
+int native_aks_per_user_enabled(void) {
+    static int cached = -2;
+    if (cached == -2) {
+#if defined(XNU_TARGET_OS_OSX) && XNU_TARGET_OS_OSX
+        int mode = 1;
+#else
+        int mode = 0;
+#endif
+        unsigned value = 0;
+        if (PE_parse_boot_argn("aks-per-user", &value, sizeof(value)))
+            mode = (value != 0) ? 1 : 0;
+        cached = mode;
+    }
+    return cached;
+}
+// On macOS, aks_lock_device (sel 8/32) latches a soft screen-lock flag so loginwindow's null-passcode check on wake
+// presents the Lock Screen login UI instead of dropping straight to the desktop; aks-screen-lock=0 disables it.
+int native_aks_soft_screen_lock(void) {
+    static int cached = -2;
+    if (cached == -2) {
+#if defined(XNU_TARGET_OS_OSX) && XNU_TARGET_OS_OSX
+        int mode = 1;
+#else
+        int mode = 0;
+#endif
+        unsigned value = 0;
+        if (PE_parse_boot_argn("aks-screen-lock", &value, sizeof(value)))
+            mode = (value != 0) ? 1 : 0;
+        cached = mode;
+    }
+    return cached;
+}
+// Selector 43 (aks_ref_key_*) support: enabled by default on iPadOS, opt-in on macOS via aks-refkey=1.
+int native_aks_ref_key_enabled(void) {
+    static int cached = -2;
+    if (cached == -2) {
+#if defined(XNU_TARGET_OS_OSX) && XNU_TARGET_OS_OSX
+        int mode = 0;
+#else
+        int mode = 1;
+#endif
+        unsigned value = 0;
+        if (PE_parse_boot_argn("aks-refkey", &value, sizeof(value)))
+            mode = (value != 0) ? 1 : 0;
+        cached = mode;
+    }
+    return cached;
+}
+// Opt-in pure-integer software keybag mode (aks-keybag=1) and recovery wipe (passcode-reset=1).
+int native_aks_keybag_enabled(void) {
+    static int cached = -2;
+    if (cached == -2) {
+        int mode = 0;
+        unsigned value = 0;
+        if (PE_parse_boot_argn("aks-keybag", &value, sizeof(value)))
+            mode = (value != 0) ? 1 : 0;
+        cached = mode;
+    }
+    return cached;
+}
+int native_aks_passcode_reset(void) {
+    static int cached = -2;
+    if (cached == -2) {
+        int mode = 0;
+        unsigned value = 0;
+        if (PE_parse_boot_argn("passcode-reset", &value, sizeof(value)))
+            mode = (value != 0) ? 1 : 0;
+        cached = mode;
+    }
+    return cached;
+}
+#ifdef SHENG_HAVE_AKS_KEYBAG_FILE
+static IOLock *volatile gKeybagLock = nullptr;
+static IOLock *keybag_lock_get(void) {
+    IOLock *lk = __atomic_load_n(&gKeybagLock, __ATOMIC_ACQUIRE);
+    if (!lk) {
+        IOLock *created = IOLockAlloc();
+        if (!created) return nullptr;
+        IOLock *expected = nullptr;
+        if (__atomic_compare_exchange_n(&gKeybagLock, &expected, created, false,
+                                        __ATOMIC_ACQ_REL, __ATOMIC_ACQUIRE)) {
+            lk = created;
+        } else {
+            IOLockFree(created);
+            lk = expected;
+        }
+    }
+    return lk;
+}
+static bool keybag_data_ready(void) {
+    return &native_owner_data_device && &native_owner_data_stage && &native_owner_data_status &&
+           native_owner_data_stage >= 4 && native_owner_data_status == 0 && native_owner_data_device != NODEV;
+}
+void native_aks_keybag_lock(void) {
+    if (IOLock *lk = keybag_lock_get()) IOLockLock(lk);
+}
+void native_aks_keybag_unlock(void) {
+    if (IOLock *lk = __atomic_load_n(&gKeybagLock, __ATOMIC_ACQUIRE)) IOLockUnlock(lk);
+}
+// Bind directly to XNU's _copyin symbol to avoid colliding with the copyin() fortify macro in libkern/copyio.h.
+extern "C" int sheng_xnu_copyin(uint64_t uaddr, void *kaddr, size_t len) __asm__("_copyin") __attribute__((weak_import));
+int native_aks_keybag_copyin(uint64_t uaddr, void *dst, size_t len) {
+    if (!dst || len == 0) return 0;
+    if (!&sheng_xnu_copyin) return 14;  // EFAULT
+    return sheng_xnu_copyin(uaddr, dst, len);
+}
+uint64_t native_aks_keybag_now_seconds(void) {
+    clock_sec_t sec = 0;
+    clock_nsec_t nsec = 0;
+    clock_get_system_nanotime(&sec, &nsec);
+    return static_cast<uint64_t>(sec);
+}
+void *native_aks_keybag_alloc_scratch(size_t bytes) {
+    if (!bytes || bytes > (32u * 1024u * 1024u)) return nullptr;
+    return IOMallocData(bytes);
+}
+void native_aks_keybag_free_scratch(void *ptr, size_t bytes) {
+    if (!ptr) return;
+    if (bytes) {
+        volatile uint8_t *p = static_cast<volatile uint8_t *>(ptr);
+        for (size_t i = 0; i < bytes; ++i) p[i] = 0;
+    }
+    IOFreeData(ptr, bytes);
+}
+bool native_aks_keybag_write_slot(uint32_t slotIndex, const uint8_t slotData[4096]) {
+    if (!keybag_data_ready() || !slotData || slotIndex > 1u) return false;
+    return unixnu::aks_keybag_file::writeSlot(native_owner_data_device, slotIndex, slotData) == 0;
+}
+static void native_aks_keybag_try_load(void) {
+    static volatile uint32_t gKeybagLoaded = 0;
+    if (__atomic_load_n(&gKeybagLoaded, __ATOMIC_ACQUIRE) != 0) return;
+    if (native_aks_keybag_enabled() <= 0 || !&native_aks_keybag_load_slots || !keybag_data_ready()) return;
+    uint32_t expected = 0;
+    if (!__atomic_compare_exchange_n(&gKeybagLoaded, &expected, 1u, false,
+                                     __ATOMIC_ACQ_REL, __ATOMIC_ACQUIRE)) return;
+    // Allocate the 8 KiB dual-slot buffer off the kernel stack.
+    constexpr size_t kDual = unixnu::aks_keybag::kDualSlotBytes;
+    uint8_t *buf = static_cast<uint8_t *>(IOMallocData(kDual));
+    if (!buf) {
+        __atomic_store_n(&gKeybagLoaded, 0u, __ATOMIC_RELEASE);
+        return;
+    }
+    memset(buf, 0, kDual);
+    int err = unixnu::aks_keybag_file::loadDualSlots(native_owner_data_device, buf);
+    if (err == 0 || err == ENOENT) {
+        (void)native_aks_keybag_load_slots(buf, buf + unixnu::aks_keybag::kSlotSize);
+    } else {
+        // Any non-ENOENT error (e.g. bad permissions/device/read failure) leaves keybag uninitialized/closed.
+        __atomic_store_n(&gKeybagLoaded, 2u, __ATOMIC_RELEASE);
+    }
+    native_aks_keybag_free_scratch(buf, kDual);
+}
+#endif
+static void aks_publish(void) {
+    // Slot 0: counters; slot 1: selector:count tokens ('e' = the last answer was an error). Slots 2-3 belong to the Data store.
+    char row[48];
+    unsigned used = 0;
+    row[0] = 0;
+    for (unsigned sel = 0; sel < SHENG_AKS_DIAG_SELECTORS; ++sel) {
+        uint32_t count = __atomic_load_n(&native_aks_sel_count[sel], __ATOMIC_RELAXED);
+        if (!count) continue;
+        int32_t last_rc = __atomic_load_n(&native_aks_sel_rc[sel], __ATOMIC_RELAXED);
+        char token[20];
+        int n = snprintf(token, sizeof token, "%u:%u%s ", sel, count, last_rc ? "e" : "");
+        if (n <= 0 || used + (unsigned)n > 46) break;
+        memcpy(row + used, token, (size_t)n + 1);
+        used += (unsigned)n;
+    }
+    char head[48];
+    snprintf(head, sizeof head, "AKS opens=%u calls=%u",
+             __atomic_load_n(&native_aks_opens, __ATOMIC_RELAXED),
+             __atomic_load_n(&native_aks_calls, __ATOMIC_RELAXED));
+    for (unsigned i = 0; i < 47; ++i) boot_progress_ext[0][i] = head[i] ? head[i] : ' ';
+    boot_progress_ext[0][47] = 0;
+    unsigned i = 0;
+    for (; i < 47 && row[i]; ++i) boot_progress_ext[1][i] = row[i];
+    for (; i < 47; ++i) boot_progress_ext[1][i] = ' ';
+    boot_progress_ext[1][47] = 0;
+}
+// The identity that keys software wrapping. Optional persistent /private/var/.unixnu-aks-identity-v1 safeguard
+// (aks-data-identity=1 load read-only, =2 load-or-create on the verified Data device); otherwise /chosen/unique-chip-id.
+size_t native_aks_device_id(uint8_t *out, size_t capacity) {
+#ifdef SHENG_HAVE_AKS_IDENTITY_FILE
+    static uint8_t cachedFileId[unixnu::aks_identity::kIdentityBytes];
+    static bool cachedFileValid = false;
+    unsigned fileMode = 0;
+    if (capacity >= unixnu::aks_identity::kIdentityBytes &&
+        PE_parse_boot_argn("aks-data-identity", &fileMode, sizeof(fileMode)) && fileMode >= 1u) {
+        if (!cachedFileValid && &native_owner_data_device && &native_owner_data_stage && &native_owner_data_status &&
+            native_owner_data_stage >= 4 && native_owner_data_status == 0 && native_owner_data_device != NODEV) {
+            uint8_t loaded[unixnu::aks_identity::kIdentityBytes] = {};
+            if (unixnu::aks_identity::loadOrCreateDataIdentity(native_owner_data_device, loaded, fileMode >= 2u) == 0) {
+                memcpy(cachedFileId, loaded, sizeof(cachedFileId));
+                cachedFileValid = true;
+            }
+        }
+        if (cachedFileValid) {
+            memcpy(out, cachedFileId, sizeof(cachedFileId));
+            return sizeof(cachedFileId);
+        }
+    }
+#endif
+    IORegistryEntry *chosen = IORegistryEntry::fromPath("/chosen", gIODTPlane);
+    OSData *id = chosen ? OSDynamicCast(OSData, chosen->getProperty("unique-chip-id")) : nullptr;
+    size_t n = 0;
+    if (id && id->getLength() >= 8 && id->getLength() <= capacity) {
+        const uint8_t *bytes = static_cast<const uint8_t *>(id->getBytesNoCopy());
+        bool nonzero = false;
+        for (unsigned i = 0; i < id->getLength(); ++i) { out[i] = bytes[i]; nonzero |= bytes[i] != 0; }
+        if (nonzero) n = id->getLength();
+    }
+    if (chosen) chosen->release();
+    return n;
+}
+void native_aks_opened(void) {
+    __atomic_add_fetch(&native_aks_opens, 1u, __ATOMIC_RELAXED);
+#ifdef SHENG_HAVE_AKS_KEYBAG_FILE
+    // Safe outside KeybagLockGuard: loads /private/var/.unixnu-aks-keybag-v1 once Data is mounted.
+    native_aks_keybag_try_load();
+#endif
+    aks_publish();
+}
+void native_aks_call(uint32_t selector, int32_t result) {
+    __atomic_add_fetch(&native_aks_calls, 1u, __ATOMIC_RELAXED);
+    uint32_t count = 0;
+    if (selector < SHENG_AKS_DIAG_SELECTORS) {
+        count = __atomic_add_fetch(&native_aks_sel_count[selector], 1u, __ATOMIC_RELAXED);
+        __atomic_store_n(&native_aks_sel_rc[selector], result, __ATOMIC_RELAXED);
+    } else {
+        __atomic_add_fetch(&native_aks_overflow_calls, 1u, __ATOMIC_RELAXED);
+        __atomic_store_n(&native_aks_last_overflow_sel, selector, __ATOMIC_RELAXED);
+    }
+    if ((selector != 10u && selector != 11u) || count == 1u || result != 0)
+        aks_publish();
+}
+void native_aks_call_detail(uint32_t selector, uint32_t scalar_in_count, uint64_t scalar_in0, int32_t result) {
+    int32_t bag = 0;
+    if (scalar_in_count >= 1) {
+        uint32_t low = static_cast<uint32_t>(scalar_in0);
+        memcpy(&bag, &low, sizeof bag);
+        if (bag < -3 && bag != -6) {
+            __atomic_add_fetch(&native_aks_user_calls, 1u, __ATOMIC_RELAXED);
+            if (selector < SHENG_AKS_DIAG_SELECTORS) {
+                __atomic_add_fetch(&native_aks_user_sel_count[selector], 1u, __ATOMIC_RELAXED);
+                __atomic_store_n(&native_aks_user_sel_rc[selector], result, __ATOMIC_RELAXED);
+            }
+        }
+    }
+    // Keep high-frequency key wrap/unwrap traffic (10, 11) out of the 32-slot recent ring so state/auth calls stay visible.
+    if (selector != 10u && selector != 11u) {
+        const uint32_t seq = __atomic_add_fetch(&native_aks_ring_seq, 1u, __ATOMIC_RELAXED);
+        struct sheng_aks_ring_entry *slot = &native_aks_ring[(seq - 1u) & (SHENG_AKS_DIAG_RING - 1u)];
+        __atomic_store_n(&slot->seq, 0u, __ATOMIC_RELAXED);
+        __atomic_thread_fence(__ATOMIC_ACQ_REL);
+        const int32_t pid = &proc_selfpid ? proc_selfpid() : 0;
+        __atomic_store_n(&slot->pid, pid, __ATOMIC_RELAXED);
+        __atomic_store_n(&slot->selector, selector, __ATOMIC_RELAXED);
+        __atomic_store_n(&slot->in_count, scalar_in_count, __ATOMIC_RELAXED);
+        __atomic_store_n(&slot->in0_i32, scalar_in_count ? bag : 0, __ATOMIC_RELAXED);
+        __atomic_store_n(&slot->rc, result, __ATOMIC_RELAXED);
+        __atomic_store_n(&slot->seq, seq, __ATOMIC_RELEASE);
+    }
+}
+uint32_t native_aks_caller_uid(void) { return kauth_getuid(); }
+int native_aks_caller_is_lastatus(void) {
+    char name[32] = {};
+    proc_selfname(name, sizeof name);
+    static const char wanted[] = "lastatus";
+    for (size_t i = 0; i < sizeof wanted; ++i)
+        if (name[i] != wanted[i]) return 0;
+    return 1;
+}
+static void native_keyevents_probe(void) {
+    unsigned enabled = 0, original = 0;
+    if (!PE_parse_boot_argn("offline-key-events", &enabled, sizeof(enabled)) || enabled != 1 ||
+        native_keyevents_stage) return;
+    native_keyevents_stage = 1;
+    PE_parse_boot_argn("offline-keystore", &original, sizeof(original));
+    native_keyevents_status = kIOReturnNotPermitted;
+    // An explicit plane requires a path without a second plane prefix.
+    IORegistryEntry *chosen = IORegistryEntry::fromPath("/chosen", gIODTPlane);
+    if (!chosen) { native_keyevents_status = kIOReturnNoDevice; return; }
+    OSData *data = chosen ? OSDynamicCast(OSData, chosen->getProperty("ephemeral-storage")) : nullptr;
+    uint32_t ephemeral = 0;
+    if (data && data->getLength() == sizeof(ephemeral))
+        memcpy(&ephemeral, data->getBytesNoCopy(), sizeof(ephemeral));
+    OSSafeReleaseNULL(chosen);
+    // A persistent Data store (no ephemeral-storage) still has no SEP: aks keeps the owned service for it.
+    if ((ephemeral != 1 && !native_aks_state_enabled()) || original) return;
+    const OSSymbol *name = OSSymbol::withCString("AppleKeyStore");
+    bool absent = name && !OSMetaClass::getMetaClassWithName(name);
+    OSSafeReleaseNULL(name);
+    if (!absent) return;
+    IOService *provider = IOService::getResourceService();
+    if (!provider) return;
+    void *handle = OSMetaClass::preModLoad(g_kernel_kmod_info.name);
+    if (!handle) return;
+    native_keyevents_static_init();
+    native_keyevents_status = OSMetaClass::postModLoad(handle);
+    if (native_keyevents_status) return;
+    native_keyevents_stage = 2;
+    IOService *service = native_keyevents_allocate();
+    bool initialized = service && service->init();
+    bool attached = initialized && service->attach(provider);
+    bool started = attached && service->start(provider);
+    if (!started) {
+        if (attached) service->detach(provider);
+        OSSafeReleaseNULL(service);
+        native_keyevents_status = kIOReturnError;
+        return;
+    }
+    native_keyevents_service = (uintptr_t)service;
+    native_keyevents_status = kIOReturnSuccess;
+    native_keyevents_stage = 3;
+}
+volatile uint32_t native_keystore_stage;
+volatile int native_keystore_load_status = -1;
+volatile uint64_t native_keystore_service;
+volatile uint32_t native_keystore_class_size;
+__attribute__((noinline)) void native_keystore_checkpoint(void) {
+    __asm__ volatile("" ::: "memory");
+}
+void native_keystore_probe(void) {
+    native_keyevents_probe();
+    unsigned enabled = 0;
+    if (!PE_parse_boot_argn("offline-keystore", &enabled, sizeof(enabled)) || enabled != 1 ||
+        native_keystore_stage) return;
+    native_keystore_stage = 1;
+    native_keystore_load_status = OSKext::loadKextWithIdentifier(
+        "com.apple.driver.AppleSEPKeyStore", true, false,
+        kOSKextExcludeNone, kOSKextExcludeNone, nullptr);
+    native_keystore_stage = 2;
+    if (!native_keystore_load_status) {
+        OSDictionary *matching = IOService::serviceMatching("AppleKeyStore");
+        IOService *service = matching ? IOService::waitForMatchingService(matching, 5000000000ULL) : nullptr;
+        native_keystore_service = (uintptr_t)service;
+        if (service) native_keystore_class_size = service->getMetaClass()->getClassSize();
+        OSSafeReleaseNULL(service);
+        OSSafeReleaseNULL(matching);
+    }
+    native_keystore_stage = 3;
+    native_keystore_checkpoint();
+}
+}

@@ -1,1 +1,22 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaAojIFdyaXRlIHRoZSBkaWZmZXJlbmNlIGJldHdlZW4gInBpbm5lZCBYTlUgKyB0aGUgc2VsZWN0ZWQgc2VyaWVzICh3aXRob3V0IHRoZSBkZWx0YSBwYXRjaCBpdHNlbGYpIiBhbmQgdGhlIHhudSB3b3JrIHRyZWUKIyBhcyBVbmlYTlUtc2hlbmcvcGF0Y2hlcy94bnUtMTIzNzcvenp6ei1zaGVuZy1pcGFkb3MyNy1icmluZ3VwLnBhdGNoLCBhbmQgbGlzdCBpdCBsYXN0IGluIHRoYXQgc2VyaWVzLiBSZS1ydW5uYWJsZS4Kc2V0IC1ldW8gcGlwZWZhaWwKUj0kKGNkICIkKGRpcm5hbWUgIiQwIikvLi4vLi4iICYmIHB3ZCkKVD0kUi9VbmlYTlUvb3V0L3NoZW5nL2lwYWRvcy0yNy4wLjEtMjRBNDQ2L3NoZW5nX2lwYWRvczI3Clc9JFQvdHJlZS8uY2FjaGUveG51LXdvcmsKTkFNRT16enp6LXNoZW5nLWlwYWRvczI3LWJyaW5ndXAucGF0Y2gKUD0vdG1wL3hudS1wcmlzdGluZQpybSAtcmYgJFAKZ2l0IGNsb25lIC1xIC0tc2hhcmVkIC0tbm8tY2hlY2tvdXQgIiQocHl0aG9uMyAtYyAiaW1wb3J0IGpzb247cHJpbnQoanNvbi5sb2FkKG9wZW4oJyRUL3hudS1pbnB1dHMuanNvbicpKVsnc291cmNlJ10pIikiICRQCmNkICRQCmdpdCBjaGVja291dCAtcSAtLWRldGFjaCAiJChweXRob24zIC1jICJpbXBvcnQganNvbjtwcmludChqc29uLmxvYWQob3BlbignJFQveG51LWlucHV0cy5qc29uJykpWydjb21taXQnXSkiKSIKd2hpbGUgcmVhZCAtciBwOyBkbyBbICIkKGJhc2VuYW1lICIkcCIpIiA9ICROQU1FIF0gJiYgY29udGludWU7IGdpdCBhcHBseSAiJHAiOyBkb25lIDwgJFQveG51LXBhdGNoZXMubGlzdApnaXQgYWRkIC1BOyBnaXQgLWMgdXNlci5lbWFpbD1hQGIgLWMgdXNlci5uYW1lPW4gY29tbWl0IC1xIC1tIHNlcmllcwpmaWxlcz0kKHsgZGlmZiAtcnEgLS1leGNsdWRlPS5naXQgLS1leGNsdWRlPScqLm9yaWcnIC0tZXhjbHVkZT1UcnVzdENhY2hlIC0tZXhjbHVkZT1Ecml2ZXJLaXQgIiRXIiAkUCAyPi9kZXYvbnVsbCB8fCB0cnVlOyB9IHwgc2VkIC1uICdzI15GaWxlcyAuKi94bnUtd29yay9cKC4qXCkgYW5kIC90bXAveG51LXByaXN0aW5lLy4qIGRpZmZlciQjXDEjcCcpCmZvciBmIGluICRmaWxlczsgZG8gY3AgIiRXLyRmIiAiJFAvJGYiOyBkb25lCm9ubHk9JChkaWZmIC1ycSAtLWV4Y2x1ZGU9LmdpdCAtLWV4Y2x1ZGU9Jyoub3JpZycgLS1leGNsdWRlPVRydXN0Q2FjaGUgLS1leGNsdWRlPURyaXZlcktpdCAiJFciICRQIDI+L2Rldi9udWxsIHwgZ3JlcCAnXk9ubHkgaW4nIHx8IHRydWUpClsgLXogIiRvbmx5IiBdIHx8IHsgZWNobyAiZmlsZXMgb25seSBvbiBvbmUgc2lkZToiOyBlY2hvICIkb25seSI7IH0KZ2l0IGRpZmYgLS1iaW5hcnkgPiAkUi9VbmlYTlUtc2hlbmcvcGF0Y2hlcy94bnUtMTIzNzcvJE5BTUUKZ3JlcCAtcXggJE5BTUUgJFIvVW5pWE5VLXNoZW5nL3BhdGNoZXMveG51LTEyMzc3L3NlcmllcyB8fCBlY2hvICROQU1FID4+ICRSL1VuaVhOVS1zaGVuZy9wYXRjaGVzL3hudS0xMjM3Ny9zZXJpZXMKZWNobyAiJChlY2hvICIkZmlsZXMiIHwgd2MgLXcpIGZpbGVzLCAkKHdjIC1sIDwgJFIvVW5pWE5VLXNoZW5nL3BhdGNoZXMveG51LTEyMzc3LyROQU1FKSBsaW5lcyIK
+#!/usr/bin/env bash
+# Write the difference between "pinned XNU + the selected series (without the delta patch itself)" and the xnu work tree
+# as UniXNU-sheng/patches/xnu-12377/zzzz-sheng-ipados27-bringup.patch, and list it last in that series. Re-runnable.
+set -euo pipefail
+R=$(cd "$(dirname "$0")/../.." && pwd)
+T=$R/UniXNU/out/sheng/ipados-27.0.1-24A446/sheng_ipados27
+W=$T/tree/.cache/xnu-work
+NAME=zzzz-sheng-ipados27-bringup.patch
+P=/tmp/xnu-pristine
+rm -rf $P
+git clone -q --shared --no-checkout "$(python3 -c "import json;print(json.load(open('$T/xnu-inputs.json'))['source'])")" $P
+cd $P
+git checkout -q --detach "$(python3 -c "import json;print(json.load(open('$T/xnu-inputs.json'))['commit'])")"
+while read -r p; do [ "$(basename "$p")" = $NAME ] && continue; git apply "$p"; done < $T/xnu-patches.list
+git add -A; git -c user.email=a@b -c user.name=n commit -q -m series
+files=$({ diff -rq --exclude=.git --exclude='*.orig' --exclude=TrustCache --exclude=DriverKit "$W" $P 2>/dev/null || true; } | sed -n 's#^Files .*/xnu-work/\(.*\) and /tmp/xnu-pristine/.* differ$#\1#p')
+for f in $files; do cp "$W/$f" "$P/$f"; done
+only=$(diff -rq --exclude=.git --exclude='*.orig' --exclude=TrustCache --exclude=DriverKit "$W" $P 2>/dev/null | grep '^Only in' || true)
+[ -z "$only" ] || { echo "files only on one side:"; echo "$only"; }
+git diff --binary > $R/UniXNU-sheng/patches/xnu-12377/$NAME
+grep -qx $NAME $R/UniXNU-sheng/patches/xnu-12377/series || echo $NAME >> $R/UniXNU-sheng/patches/xnu-12377/series
+echo "$(echo "$files" | wc -w) files, $(wc -l < $R/UniXNU-sheng/patches/xnu-12377/$NAME) lines"

@@ -1,1 +1,21 @@
-IyBtYWNPUyAyNy4zIEFCTCBtZW1vcnkgaGFuZG9mZgoKRGV2aWNlOiBYaWFvbWkgUGFkIDZTIFBybywgc2hlbmcsIDggR2lCLiBPUzogbWFjT1MgMjcuMywgYnVpbGQgMjZDNTAzNXIuCgojIyBGaXJtd2FyZQoKVGhlIGNvbXBsZXRlIERFQlVHIENMQU5HUERCIGZpcm13YXJlIGJ1aWxkcyB3aXRoIExMVk0vTExEIDIyLjEuOCBhbmQgYFNIRU5HX0JPT1RfR1VBUkQ9MWA6CgpgYGBzaAouL3VuaXhudSBidWlsZCBmaXJtd2FyZSAtRCAuLi9VbmlYTlUtc2hlbmcgLS11ZWZpIC4uL3VlZmktc2hlbmcKYGBgCgpUaGUgdGVzdGVkIGZpcm13YXJlIHNvdXJjZSBpcyBgNDQwOGM0NWI0M2IxZDMwM2Y5OWQxNzJjZDE1NzE3Y2E4ZjMyMTBmNmAuIEl0IGhhcyB0aGUgc2FtZSBjb21wbGV0ZSBzb3VyY2UgdHJlZSBhcyBbdWVmaS1zaGVuZyBQUiAjNl0oaHR0cHM6Ly9naXRodWIuY29tL1VuaVhOVS91ZWZpLXNoZW5nL3B1bGwvNiksIGA3NjA0MTJhMzFhZWQ2MDdlMzAxNmFhNjNjZTU4NzM3YzhlYjBlZGE0YC4gVGhlIGZpcm13YXJlIGFybXMgcmVjb3ZlcnkgYmVmb3JlIHByZXBhcmluZyB0aGUgQUJMIG1lbW9yeSBtYXAuCgojIyBEZXZpY2Ugb2JzZXJ2YXRpb25zCgpNYXRjaGluZy1maXJtd2FyZSBjYXB0dXJlcyByZXBvcnQgZWlnaHQgQ1BVcyBhbmQgYGh3Lm1lbXNpemVgIGZyb20gNywzODgsOTcxLDAwOCB0byA3LDM4OSwwMzYsNTQ0IGJ5dGVzLiBDYXB0dXJlIGBzMmQzNzMtNjhmNjhlMTkxYCwgYm9vdCBVVUlEIGBCN0NFRUI3OS1FQjI0LTREQUYtQUM1Ri0xNURFRDc5MjZENEVgLCByZWNvcmRzIDI0MywxMjAgb3V0c2lkZS1tZW1vcnkgcGFnZXMgYWRvcHRlZCBhbmQgemVybyByZWZ1c2VkLiBJdHMgdXB0aW1lIHJlYWNoZXMgMzAyIHNlY29uZHMsIHdpdGggMTUxIHBlcnNpc3RlbnQtbG9nIHJvdW5kcyBhbmQgemVybyB3cml0ZSBlcnJvcnMuCgpUaGUgc2FtZSBmaXJtd2FyZSBzdXBwb3J0cyBwZXJzaXN0ZW50IFVGUyBhY2Nlc3MgYW5kIDE2IEdQVSBJT1N1cmZhY2UgQ1BVL0dQVSByb3VuZCB0cmlwcyB3aXRoIHplcm8gbWlzbWF0Y2hlZCBieXRlcy4gQ2FwdHVyZSBgczllZDNiLTcxYzUwZGFkZmAgYWxzbyBjb21wbGV0ZXMgMTIwIG9mIDEyMCBIRVZDIDgtYml0IGZyYW1lcyBhbmQgMTIgb2YgMTIgNEsgSEVWQyAxMC1iaXQgZnJhbWVzLiBTYW1wbGVkIGRlY29kZWQgTlYxMiBhbmQgUDAxMCB2YWx1ZXMgbWF0Y2ggdGhlIHNvZnR3YXJlIHJlZmVyZW5jZS4KCkVhY2ggdGltZWQgYm9vdCByZXR1cm5zIHRocm91Z2ggdGhlIExpbnV4IGxvZyByZWFkZXIgdG8gcmVzcG9uc2l2ZSBmYXN0Ym9vdC4gVGhlIHJ1bnMgcHJlc2VydmUgdGhlIGluc3RhbGxlZCBEYXRhIHZvbHVtZS4K
+# macOS 27.3 ABL memory handoff
+
+Device: Xiaomi Pad 6S Pro, sheng, 8 GiB. OS: macOS 27.3, build 26C5035r.
+
+## Firmware
+
+The complete DEBUG CLANGPDB firmware builds with LLVM/LLD 22.1.8 and `SHENG_BOOT_GUARD=1`:
+
+```sh
+./unixnu build firmware -D ../UniXNU-sheng --uefi ../uefi-sheng
+```
+
+The tested firmware source is `4408c45b43b1d303f99d172cd15717ca8f3210f6`. It has the same complete source tree as [uefi-sheng PR #6](https://github.com/UniXNU/uefi-sheng/pull/6), `760412a31aed607e3016aa63ce58737c8eb0eda4`. The firmware arms recovery before preparing the ABL memory map.
+
+## Device observations
+
+Matching-firmware captures report eight CPUs and `hw.memsize` from 7,388,971,008 to 7,389,036,544 bytes. Capture `s2d373-68f68e191`, boot UUID `B7CEEB79-EB24-4DAF-AC5F-15DED7926D4E`, records 243,120 outside-memory pages adopted and zero refused. Its uptime reaches 302 seconds, with 151 persistent-log rounds and zero write errors.
+
+The same firmware supports persistent UFS access and 16 GPU IOSurface CPU/GPU round trips with zero mismatched bytes. Capture `s9ed3b-71c50dadf` also completes 120 of 120 HEVC 8-bit frames and 12 of 12 4K HEVC 10-bit frames. Sampled decoded NV12 and P010 values match the software reference.
+
+Each timed boot returns through the Linux log reader to responsive fastboot. The runs preserve the installed Data volume.

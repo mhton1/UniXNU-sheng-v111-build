@@ -1,1 +1,55 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVAovLyBCb3VuZGVkLCBhbGxvY2F0aW9uLWZyZWUgZGlhZ25vc3RpYyBzdGF0ZS4gTm8gaGFyZHdhcmUgb3IgdHJ1c3QgZGVjaXNpb25zLgojaWZuZGVmIFNIRU5HX0JPT1RfUFJPR1JFU1NfQ09SRV9ICiNkZWZpbmUgU0hFTkdfQk9PVF9QUk9HUkVTU19DT1JFX0gKI2RlZmluZSBCUF9DT0xTIDEyMAojZGVmaW5lIEJQX0xPR1MgMTQKI2RlZmluZSBCUF9ISVNUT1JZIDYKc3RydWN0IGJwX2hpc3RvcnkgeyB1bnNpZ25lZCBzZWNvbmRzOyBjaGFyIHRleHRbQlBfQ09MU107IH07CnN0cnVjdCBicF9jb3JlIHsKICB1bnNpZ25lZCBzZWNvbmRzLCBhY3Rpdml0eV9hdCwgbGltaXQsIHN0YWxsLCBmcm96ZW4sIHJlYXNvbiwgY29udGludW91czsKICB1bnNpZ25lZCBsb2dfcm93LCBsb2dfY29sLCBsb2dfbGluZXMsIGhpc3RvcnlfY291bnQsIGRyb3BwZWQ7CiAgdW5zaWduZWQgbG9uZyBsb25nIHJlYWRzLCB2ZXJpZmllZCwgZmFpbHVyZXM7CiAgY2hhciBsb2dzW0JQX0xPR1NdW0JQX0NPTFNdOwogIHN0cnVjdCBicF9oaXN0b3J5IGhpc3RvcnlbQlBfSElTVE9SWV07Cn07CnN0YXRpYyB2b2lkIGJwX2NvcHkoY2hhciAqb3V0LCBjb25zdCBjaGFyICppbikgewogIHVuc2lnbmVkIG4gPSAwOwogIHdoaWxlIChuIDwgQlBfQ09MUy0xICYmIGluW25dKSB7IG91dFtuXSA9IGluW25dOyArK247IH0KICBvdXRbbl0gPSAwOwp9CnN0YXRpYyB2b2lkIGJwX3N0YWdlKHN0cnVjdCBicF9jb3JlICpzLCBjb25zdCBjaGFyICp0ZXh0LCB1bnNpZ25lZCBub3cpIHsKICBpZiAocy0+ZnJvemVuKSByZXR1cm47CiAgc3RydWN0IGJwX2hpc3RvcnkgKmggPSAmcy0+aGlzdG9yeVtzLT5oaXN0b3J5X2NvdW50KysgJSBCUF9ISVNUT1JZXTsKICBoLT5zZWNvbmRzID0gbm93OyBicF9jb3B5KGgtPnRleHQsIHRleHQpOyBzLT5hY3Rpdml0eV9hdCA9IG5vdzsKfQpzdGF0aWMgdm9pZCBicF9jaGFyKHN0cnVjdCBicF9jb3JlICpzLCBjaGFyIGMpIHsKICBpZiAocy0+ZnJvemVuIHx8IGMgPT0gJ1xyJykgcmV0dXJuOwogIGlmIChjID09ICdcdCcpIGMgPSAnICc7CiAgaWYgKGMgIT0gJ1xuJyAmJiAoYyA8IDMyIHx8IGMgPiAxMjYpKSByZXR1cm47CiAgaWYgKGMgPT0gJ1xuJyB8fCBzLT5sb2dfY29sID09IEJQX0NPTFMtMSkgewogICAgcy0+bG9nX3JvdyA9IChzLT5sb2dfcm93ICsgMSkgJSBCUF9MT0dTOwogICAgcy0+bG9nX2NvbCA9IDA7IHMtPmxvZ3Nbcy0+bG9nX3Jvd11bMF0gPSAwOyArK3MtPmxvZ19saW5lczsKICAgIGlmIChjID09ICdcbicpIHJldHVybjsKICB9CiAgcy0+bG9nc1tzLT5sb2dfcm93XVtzLT5sb2dfY29sKytdID0gYzsKICBzLT5sb2dzW3MtPmxvZ19yb3ddW3MtPmxvZ19jb2xdID0gMDsKfQovLyBMb2dzL0lSUXMgYWxvbmUgYXJlIG5vdCB1c2VmdWwgcHJvZ3Jlc3MuIFJlcGVhdGVkIEkvTyBpcyBhY3Rpdml0eSwgbm90IHByb29mCi8vIG9mIGZvcndhcmQgcHJvZ3Jlc3MuIERpYWdub3N0aWMgbW9kZSBmcmVlemVzIGF0IGEgYm91bmQ7IGNvbnRpbnVvdXMgYm9vdAovLyBtb2RlIHJlcG9ydHMgdGhlIHNhbWUgZGVhZGxpbmUgd2l0aG91dCBzdXNwZW5kaW5nIHRoZSBPUyBvciBpdHMgcmVjb3JkZXIuCnN0YXRpYyB1bnNpZ25lZCBicF9wb2xsKHN0cnVjdCBicF9jb3JlICpzLCB1bnNpZ25lZCBub3csCiAgICAgICAgICAgICAgICAgICAgICAgICB1bnNpZ25lZCBsb25nIGxvbmcgcmVhZHMsIHVuc2lnbmVkIGxvbmcgbG9uZyB2ZXJpZmllZCwKICAgICAgICAgICAgICAgICAgICAgICAgIHVuc2lnbmVkIGxvbmcgbG9uZyBmYWlsdXJlcykgewogIGlmIChzLT5mcm96ZW4pIHJldHVybiBzLT5yZWFzb247CiAgcy0+c2Vjb25kcyA9IG5vdzsKICBpZiAocmVhZHMgIT0gcy0+cmVhZHMgfHwgdmVyaWZpZWQgIT0gcy0+dmVyaWZpZWQgfHwgZmFpbHVyZXMgIT0gcy0+ZmFpbHVyZXMpCiAgICBzLT5hY3Rpdml0eV9hdCA9IG5vdzsKICBzLT5yZWFkcyA9IHJlYWRzOyBzLT52ZXJpZmllZCA9IHZlcmlmaWVkOyBzLT5mYWlsdXJlcyA9IGZhaWx1cmVzOwogIHMtPnJlYXNvbiA9IDA7CiAgaWYgKG5vdyA+PSBzLT5saW1pdCkgcy0+cmVhc29uID0gMjsgLy8gb2JzZXJ2YXRpb24gZGVhZGxpbmUsIG5vdCBhIGJvb3QgdmVyZGljdAogIGVsc2UgaWYgKG5vdyA+PSBzLT5hY3Rpdml0eV9hdCAmJiBub3cgLSBzLT5hY3Rpdml0eV9hdCA+PSBzLT5zdGFsbCkgcy0+cmVhc29uID0gMTsKICBpZiAocy0+cmVhc29uICYmICFzLT5jb250aW51b3VzKSBzLT5mcm96ZW4gPSAxOwogIHJldHVybiBzLT5yZWFzb247Cn0KI2VuZGlmCg==
+// SPDX-License-Identifier: MIT
+// Bounded, allocation-free diagnostic state. No hardware or trust decisions.
+#ifndef SHENG_BOOT_PROGRESS_CORE_H
+#define SHENG_BOOT_PROGRESS_CORE_H
+#define BP_COLS 120
+#define BP_LOGS 14
+#define BP_HISTORY 6
+struct bp_history { unsigned seconds; char text[BP_COLS]; };
+struct bp_core {
+  unsigned seconds, activity_at, limit, stall, frozen, reason, continuous;
+  unsigned log_row, log_col, log_lines, history_count, dropped;
+  unsigned long long reads, verified, failures;
+  char logs[BP_LOGS][BP_COLS];
+  struct bp_history history[BP_HISTORY];
+};
+static void bp_copy(char *out, const char *in) {
+  unsigned n = 0;
+  while (n < BP_COLS-1 && in[n]) { out[n] = in[n]; ++n; }
+  out[n] = 0;
+}
+static void bp_stage(struct bp_core *s, const char *text, unsigned now) {
+  if (s->frozen) return;
+  struct bp_history *h = &s->history[s->history_count++ % BP_HISTORY];
+  h->seconds = now; bp_copy(h->text, text); s->activity_at = now;
+}
+static void bp_char(struct bp_core *s, char c) {
+  if (s->frozen || c == '\r') return;
+  if (c == '\t') c = ' ';
+  if (c != '\n' && (c < 32 || c > 126)) return;
+  if (c == '\n' || s->log_col == BP_COLS-1) {
+    s->log_row = (s->log_row + 1) % BP_LOGS;
+    s->log_col = 0; s->logs[s->log_row][0] = 0; ++s->log_lines;
+    if (c == '\n') return;
+  }
+  s->logs[s->log_row][s->log_col++] = c;
+  s->logs[s->log_row][s->log_col] = 0;
+}
+// Logs/IRQs alone are not useful progress. Repeated I/O is activity, not proof
+// of forward progress. Diagnostic mode freezes at a bound; continuous boot
+// mode reports the same deadline without suspending the OS or its recorder.
+static unsigned bp_poll(struct bp_core *s, unsigned now,
+                         unsigned long long reads, unsigned long long verified,
+                         unsigned long long failures) {
+  if (s->frozen) return s->reason;
+  s->seconds = now;
+  if (reads != s->reads || verified != s->verified || failures != s->failures)
+    s->activity_at = now;
+  s->reads = reads; s->verified = verified; s->failures = failures;
+  s->reason = 0;
+  if (now >= s->limit) s->reason = 2; // observation deadline, not a boot verdict
+  else if (now >= s->activity_at && now - s->activity_at >= s->stall) s->reason = 1;
+  if (s->reason && !s->continuous) s->frozen = 1;
+  return s->reason;
+}
+#endif

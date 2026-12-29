@@ -1,1 +1,10 @@
-bmFtZTogRGV2aWNlIGRvY3VtZW50YXRpb24KCm9uOiBbcHVzaCwgcHVsbF9yZXF1ZXN0XQoKcGVybWlzc2lvbnM6CiAgY29udGVudHM6IHJlYWQKCmpvYnM6CiAgcG9ydGluZy1yZWNvcmQ6CiAgICB1c2VzOiBVbmlYTlUvVW5pWE5VLy5naXRodWIvd29ya2Zsb3dzL3BvcnRpbmctcmVjb3JkLnltbEBtYWluCg==
+name: Device documentation
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  porting-record:
+    uses: UniXNU/UniXNU/.github/workflows/porting-record.yml@main

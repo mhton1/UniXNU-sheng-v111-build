@@ -1,1 +1,39 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJBZGQgdGhlIHN0b2NrIEFCTCBkaXNwbGF5IGhhbmQtb2ZmIG5vZGUgdG8gdGhlIGFwcGVuZGVkIHNoZW5nIERUQi4KClN0b2NrIEFCTCAoVXBkYXRlU3BsYXNoTWVtSW5mbykgcG93ZXJzIGRvd24gdGhlIHBhbmVsIGFuZCBkaXNwbGF5IGNvbnRyb2xsZXIKd2hlbiAvcmVzZXJ2ZWQtbWVtb3J5L3NwbGFzaF9yZWdpb24gaXMgYWJzZW50LCB3aGljaCBtYWlubGluZSBzaGVuZyBEVHMgb21pdC4KVGhlIG5vZGUgbWlycm9ycyB0aGUgc3RvY2sgc2hlbmcgZHRibyBvdmVybGF5IChkdGJvIGVudHJpZXMgIjg1NTAgc2hlbmciKToKbGFiZWwgImNvbnRfc3BsYXNoX3JlZ2lvbiIsIHJlZyA8MCAweGI4MDAwMDAwIDAgMHgyYjAwMDAwPjsgQUJMIHRoZW4gcGF0Y2hlcwpyZWcgd2l0aCB0aGUgbGl2ZSBzcGxhc2ggYnVmZmVyLiBPdXRwdXQ6IGJ1aWxkL3NoZW5nL3NoZW5nLWFibC5kdGIgKGlnbm9yZWQpLgoiIiIKaW1wb3J0IHNodXRpbAppbXBvcnQgc3VicHJvY2Vzcwpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKClJPT1QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpTT1VSQ0UgPSBST09UIC8gJ2J1aWxkL3NoZW5nL3NoZW5nLmR0YicKT1VUUFVUID0gUk9PVCAvICdidWlsZC9zaGVuZy9zaGVuZy1hYmwuZHRiJwpOT0RFID0gJy9yZXNlcnZlZC1tZW1vcnkvc3BsYXNoX3JlZ2lvbicKUkVHID0gWycweDAnLCAnMHhiODAwMDAwMCcsICcweDAnLCAnMHgyYjAwMDAwJ10KCgpkZWYgbWFpbigpOgogICAgZmR0cHV0ID0gc2h1dGlsLndoaWNoKCdmZHRwdXQnKQogICAgZmR0Z2V0ID0gc2h1dGlsLndoaWNoKCdmZHRnZXQnKQogICAgaWYgbm90IGZkdHB1dCBvciBub3QgZmR0Z2V0OgogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoJ1B1dCBkdGMgdG9vbHMgKGZkdHB1dC9mZHRnZXQpIG9uIFBBVEgnKQogICAgaWYgc3VicHJvY2Vzcy5ydW4oW2ZkdGdldCwgJy1wJywgU09VUkNFLCAnL3Jlc2VydmVkLW1lbW9yeSddLCBjYXB0dXJlX291dHB1dD1UcnVlKS5yZXR1cm5jb2RlOgogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoJ1NvdXJjZSBEVEIgaGFzIG5vIC9yZXNlcnZlZC1tZW1vcnknKQogICAgc2h1dGlsLmNvcHlmaWxlKFNPVVJDRSwgT1VUUFVUKQogICAgc3VicHJvY2Vzcy5ydW4oW2ZkdHB1dCwgJy1jJywgT1VUUFVULCBOT0RFXSwgY2hlY2s9VHJ1ZSkKICAgIHN1YnByb2Nlc3MucnVuKFtmZHRwdXQsICctdCcsICdzJywgT1VUUFVULCBOT0RFLCAnbGFiZWwnLCAnY29udF9zcGxhc2hfcmVnaW9uJ10sIGNoZWNrPVRydWUpCiAgICBzdWJwcm9jZXNzLnJ1bihbZmR0cHV0LCAnLXQnLCAneCcsIE9VVFBVVCwgTk9ERSwgJ3JlZycsICpSRUddLCBjaGVjaz1UcnVlKQogICAgcmVnID0gc3VicHJvY2Vzcy5jaGVja19vdXRwdXQoW2ZkdGdldCwgJy10JywgJ3gnLCBPVVRQVVQsIE5PREUsICdyZWcnXSwgdGV4dD1UcnVlKS5zcGxpdCgpCiAgICBpZiBbaW50KHYsIDE2KSBmb3IgdiBpbiByZWddICE9IFtpbnQodiwgMTYpIGZvciB2IGluIFJFR106CiAgICAgICAgcmFpc2UgU3lzdGVtRXhpdCgnc3BsYXNoX3JlZ2lvbiByb3VuZC10cmlwIGZhaWxlZCcpCiAgICBwcmludChmJ3tPVVRQVVQucmVsYXRpdmVfdG8oUk9PVCl9OiB7Tk9ERX0gcmVnPXsiICIuam9pbihyZWcpfScpCgoKaWYgX19uYW1lX18gPT0gJ19fbWFpbl9fJzoKICAgIG1haW4oKQo=
+#!/usr/bin/env python3
+"""Add the stock ABL display hand-off node to the appended sheng DTB.
+
+Stock ABL (UpdateSplashMemInfo) powers down the panel and display controller
+when /reserved-memory/splash_region is absent, which mainline sheng DTs omit.
+The node mirrors the stock sheng dtbo overlay (dtbo entries "8550 sheng"):
+label "cont_splash_region", reg <0 0xb8000000 0 0x2b00000>; ABL then patches
+reg with the live splash buffer. Output: build/sheng/sheng-abl.dtb (ignored).
+"""
+import shutil
+import subprocess
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SOURCE = ROOT / 'build/sheng/sheng.dtb'
+OUTPUT = ROOT / 'build/sheng/sheng-abl.dtb'
+NODE = '/reserved-memory/splash_region'
+REG = ['0x0', '0xb8000000', '0x0', '0x2b00000']
+
+
+def main():
+    fdtput = shutil.which('fdtput')
+    fdtget = shutil.which('fdtget')
+    if not fdtput or not fdtget:
+        raise SystemExit('Put dtc tools (fdtput/fdtget) on PATH')
+    if subprocess.run([fdtget, '-p', SOURCE, '/reserved-memory'], capture_output=True).returncode:
+        raise SystemExit('Source DTB has no /reserved-memory')
+    shutil.copyfile(SOURCE, OUTPUT)
+    subprocess.run([fdtput, '-c', OUTPUT, NODE], check=True)
+    subprocess.run([fdtput, '-t', 's', OUTPUT, NODE, 'label', 'cont_splash_region'], check=True)
+    subprocess.run([fdtput, '-t', 'x', OUTPUT, NODE, 'reg', *REG], check=True)
+    reg = subprocess.check_output([fdtget, '-t', 'x', OUTPUT, NODE, 'reg'], text=True).split()
+    if [int(v, 16) for v in reg] != [int(v, 16) for v in REG]:
+        raise SystemExit('splash_region round-trip failed')
+    print(f'{OUTPUT.relative_to(ROOT)}: {NODE} reg={" ".join(reg)}')
+
+
+if __name__ == '__main__':
+    main()

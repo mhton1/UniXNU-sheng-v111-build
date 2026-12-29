@@ -1,1 +1,164 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJWZXJpZnkgdGhlIHBhY2tlZCBuYXRpdmUgQmx1ZXRvb3RoIHJ1bnRpbWUgYW5kIGl0cyBzaGFyZWQgbGF1bmNoZC90cnVzdCBpbnB1dHMuIiIiCmltcG9ydCBhcmdwYXJzZQppbXBvcnQgY29weQppbXBvcnQgY3R5cGVzCmltcG9ydCBoYXNobGliCmltcG9ydCBpbXBvcnRsaWIudXRpbAppbXBvcnQganNvbgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKaW1wb3J0IHBsaXN0bGliCmltcG9ydCBzdHJ1Y3QKaW1wb3J0IHN1YnByb2Nlc3MKaW1wb3J0IHN5cwppbXBvcnQgdGVtcGZpbGUKaW1wb3J0IHpsaWIKCnJvb3Q9UGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0KdW5peG51PXJvb3QucGFyZW50LydVbmlYTlUnCnN5cy5wYXRoLmluc2VydCgwLHN0cih1bml4bnUvJ3NjcmlwdHMnKSkKc3lzLnBhdGguaW5zZXJ0KDAsc3RyKHJvb3QvJ2RyaXZlcnMvUWNhQmx1ZXRvb3RoL3Rvb2xzJykpCmZyb20gbmF0aXZlX2lvczI3IGltcG9ydCBfaW5zcGVjdCwgT1JJR0lOQUxfVVVJRCwgTkFUSVZFX0RZTElCCmZyb20gdW5peG51LmRldmljZXRyZWUgaW1wb3J0IGdlbmVyYXRlCmZyb20gdW5peG51LnByb2ZpbGVzIGltcG9ydCBtZXJnZQppbXBvcnQgdG9tbGxpYgpzcGVjPWltcG9ydGxpYi51dGlsLnNwZWNfZnJvbV9maWxlX2xvY2F0aW9uKCdibHVldG9vdGhfYm9vdF9ydW50aW1lJyx1bml4bnUvJ3NjcmlwdHMvYnVpbGQtYm9vdC1ydW50aW1lLnB5JykKYnVpbGRlcj1pbXBvcnRsaWIudXRpbC5tb2R1bGVfZnJvbV9zcGVjKHNwZWMpO3NwZWMubG9hZGVyLmV4ZWNfbW9kdWxlKGJ1aWxkZXIpCgoKZGVmIGRpZ2VzdChwYXRoKTpyZXR1cm4gaGFzaGxpYi5zaGEyNTYocGF0aC5yZWFkX2J5dGVzKCkpLmhleGRpZ2VzdCgpCgpkZWYgYWRkb24ocGF0aCk6CiAgICBkYXRhPXBhdGgucmVhZF9ieXRlcygpCiAgICBhc3NlcnQgZGF0YVs6OF09PWInTkdQVUFERDInIGFuZCBzdHJ1Y3QudW5wYWNrX2Zyb20oJzxRJyxkYXRhLDE2KVswXT09bGVuKGRhdGEpCiAgICBhdD0yNDtyZXN1bHQ9e30KICAgIGZvciBfIGluIHJhbmdlKHN0cnVjdC51bnBhY2tfZnJvbSgnPEknLGRhdGEsOClbMF0pOgogICAgICAgIGxlbmd0aCxtb2RlLHNpemUscGFja2VkPXN0cnVjdC51bnBhY2tfZnJvbSgnPElJUVEnLGRhdGEsYXQpO2F0Kz0yNAogICAgICAgIGFzc2VydCAxPGxlbmd0aDw9MTYwIGFuZCBkYXRhW2F0K2xlbmd0aC0xXT09MAogICAgICAgIG5hbWU9ZGF0YVthdDphdCtsZW5ndGgtMV0uZGVjb2RlKCk7YXQrPShsZW5ndGgrNykmfjcKICAgICAgICBhc3NlcnQgbmFtZSBub3QgaW4gcmVzdWx0IGFuZCBub3QgUGF0aChuYW1lKS5pc19hYnNvbHV0ZSgpIGFuZCAnLi4nIG5vdCBpbiBQYXRoKG5hbWUpLnBhcnRzCiAgICAgICAgYm9keT16bGliLmRlY29tcHJlc3MoZGF0YVthdDphdCtwYWNrZWRdKTthdCs9KHBhY2tlZCs3KSZ+NwogICAgICAgIGFzc2VydCBsZW4oYm9keSk9PXNpemUKICAgICAgICByZXN1bHRbbmFtZV09KG1vZGUsYm9keSkKICAgIGFzc2VydCBhdD09bGVuKGRhdGEpCiAgICByZXR1cm4gcmVzdWx0CgpkZWYgbW9kdWxlcyhwYXRoKToKICAgIGRhdGE9cGF0aC5yZWFkX2J5dGVzKCk7Y291bnQ9c3RydWN0LnVucGFja19mcm9tKCc8SScsZGF0YSlbMF0KICAgIG9mZnNldHM9bGlzdChzdHJ1Y3QudW5wYWNrX2Zyb20oJzwnK2NvdW50KidJJyxkYXRhLDQpKStbbGVuKGRhdGEpXQogICAgYXNzZXJ0IDE8PWNvdW50PD0xMjggYW5kIG9mZnNldHNbMF09PTQrNCpjb3VudCBhbmQgb2Zmc2V0cz09c29ydGVkKHNldChvZmZzZXRzKSkKICAgIHJlc3VsdD1bXTtoYXNoZXM9c2V0KCkKICAgIGZvciBhLGIgaW4gemlwKG9mZnNldHMsb2Zmc2V0c1sxOl0pOgogICAgICAgIGJvZHk9ZGF0YVthOmJdO3ZlcnNpb24sXyxjb3VudD1zdHJ1Y3QudW5wYWNrX2Zyb20oJzxJMTZzSScsYm9keSkKICAgICAgICBzdHJpZGU9ezA6MjAsMToyMiwyOjI0fVt2ZXJzaW9uXTthc3NlcnQgbGVuKGJvZHkpPT0yNCtjb3VudCpzdHJpZGUKICAgICAgICByZXN1bHQuYXBwZW5kKGJvZHkpCiAgICAgICAgaGFzaGVzLnVwZGF0ZShib2R5WzI0K2kqc3RyaWRlOjQ0K2kqc3RyaWRlXS5oZXgoKSBmb3IgaSBpbiByYW5nZShjb3VudCkpCiAgICByZXR1cm4gcmVzdWx0LGhhc2hlcwoKZGVmIGRlY29kZV9hZHQoZGF0YSxhdD0wKToKICAgIHByb3BlcnRpZXMsY2hpbGRyZW49c3RydWN0LnVucGFja19mcm9tKCc8SUknLGRhdGEsYXQpO2F0Kz04O3ZhbHVlcz17fQogICAgZm9yIF8gaW4gcmFuZ2UocHJvcGVydGllcyk6CiAgICAgICAgbmFtZT1kYXRhW2F0OmF0KzMyXS5zcGxpdChiJ1wwJylbMF0uZGVjb2RlKCk7bGVuZ3RoPXN0cnVjdC51bnBhY2tfZnJvbSgnPEknLGRhdGEsYXQrMzIpWzBdJjB4N2ZmZmZmZmY7YXQrPTM2CiAgICAgICAgdmFsdWVzW25hbWVdPWRhdGFbYXQ6YXQrbGVuZ3RoXTthdCs9KGxlbmd0aCszKSZ+MwogICAgbm9kZXM9e30KICAgIGZvciBfIGluIHJhbmdlKGNoaWxkcmVuKToKICAgICAgICB2YWx1ZSxhdD1kZWNvZGVfYWR0KGRhdGEsYXQpO25vZGVzW3ZhbHVlWzBdWyduYW1lJ10ucnN0cmlwKGInXDAnKS5kZWNvZGUoKV09dmFsdWUKICAgIHJldHVybiAodmFsdWVzLG5vZGVzKSxhdAoKZGVmIGhvc3RfeHBjKGRhdGEpOgogICAgeHBjPWN0eXBlcy5DRExMKCcvdXNyL2xpYi9zeXN0ZW0vbGlieHBjLmR5bGliJykKICAgIHhwYy54cGNfY3JlYXRlX2Zyb21fcGxpc3QuYXJndHlwZXM9W2N0eXBlcy5jX3ZvaWRfcCxjdHlwZXMuY19zaXplX3RdO3hwYy54cGNfY3JlYXRlX2Zyb21fcGxpc3QucmVzdHlwZT1jdHlwZXMuY192b2lkX3AKICAgIHhwYy54cGNfZGljdGlvbmFyeV9nZXRfdmFsdWUuYXJndHlwZXM9W2N0eXBlcy5jX3ZvaWRfcCxjdHlwZXMuY19jaGFyX3BdO3hwYy54cGNfZGljdGlvbmFyeV9nZXRfdmFsdWUucmVzdHlwZT1jdHlwZXMuY192b2lkX3AKICAgIHhwYy54cGNfZGljdGlvbmFyeV9nZXRfc3RyaW5nLmFyZ3R5cGVzPVtjdHlwZXMuY192b2lkX3AsY3R5cGVzLmNfY2hhcl9wXTt4cGMueHBjX2RpY3Rpb25hcnlfZ2V0X3N0cmluZy5yZXN0eXBlPWN0eXBlcy5jX2NoYXJfcAogICAgeHBjLnhwY19yZWxlYXNlLmFyZ3R5cGVzPVtjdHlwZXMuY192b2lkX3BdCiAgICBidWY9Y3R5cGVzLmNyZWF0ZV9zdHJpbmdfYnVmZmVyKGRhdGEpO3BhcnNlZD14cGMueHBjX2NyZWF0ZV9mcm9tX3BsaXN0KGJ1ZixsZW4oZGF0YSkpO2Fzc2VydCBwYXJzZWQKICAgIGpvYnM9eHBjLnhwY19kaWN0aW9uYXJ5X2dldF92YWx1ZShwYXJzZWQsYidMYXVuY2hEYWVtb25zJykKICAgIGJsdWU9eHBjLnhwY19kaWN0aW9uYXJ5X2dldF92YWx1ZShqb2JzLGInL1N5c3RlbS9MaWJyYXJ5L0xhdW5jaERhZW1vbnMvY29tLmFwcGxlLkJsdWVUb29sLnBsaXN0Jyk7YXNzZXJ0IGJsdWUKICAgIGFzc2VydCB4cGMueHBjX2RpY3Rpb25hcnlfZ2V0X3N0cmluZyhibHVlLGInVXNlck5hbWUnKT09Yidyb290JwogICAgeHBjLnhwY19yZWxlYXNlKHBhcnNlZCkKCmRlZiBtYWluKCk6CiAgICBwYXJzZXI9YXJncGFyc2UuQXJndW1lbnRQYXJzZXIoZGVzY3JpcHRpb249X19kb2NfXykKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJy0tcnVudGltZScsdHlwZT1QYXRoLHJlcXVpcmVkPVRydWUpCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCctLW9zLXJvb3QnLHR5cGU9UGF0aCxyZXF1aXJlZD1UcnVlKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgnLS1zZWVkLXJlY29yZCcsdHlwZT1QYXRoLGhlbHA9J2V4aXN0aW5nIHJ1bnRpbWUgaW5wdXRzLmpzb24gdGhhdCByZWNvcmRzIHRoZSBwcmVzZXJ2ZWQgRGF0YSBzZWVkJykKICAgIGFyZ3M9cGFyc2VyLnBhcnNlX2FyZ3MoKTtvdXQ9YXJncy5ydW50aW1lLnJlc29sdmUoKQogICAgcmVxdWVzdD1qc29uLmxvYWRzKChvdXQvJ3JlcXVlc3QuanNvbicpLnJlYWRfdGV4dCgpKTtnZW5lcmF0ZWQ9anNvbi5sb2Fkcygob3V0LydnZW5lcmF0ZWQuanNvbicpLnJlYWRfdGV4dCgpKQogICAgc2VydmljZT1qc29uLmxvYWRzKChvdXQvJ2JsdWV0b290aC1zZXJ2aWNlLmpzb24nKS5yZWFkX3RleHQoKSkKICAgIGJlZm9yZT1hZGRvbihQYXRoKHJlcXVlc3RbJ2dwdV9hZGRvbiddKSk7cGFja2VkPWFkZG9uKFBhdGgoZ2VuZXJhdGVkWydncHVfYWRkb24nXSkpCiAgICBjaGFuZ2VkPVtuYW1lIGZvciBuYW1lLHZhbHVlIGluIGJlZm9yZS5pdGVtcygpIGlmIHBhY2tlZC5nZXQobmFtZSkhPXZhbHVlXQogICAgYWxsb3dlZD0oJ2JsdWV0b290aC1iaW4vJywnYmx1ZXRvb3RoLWxpYi8nLCdmaXJtd2FyZS9xY2EvJywnd2lmaS1iaW4vJywnZXRjL3dpZmkvJywneHBjLycsJ2RhZW1vbnMvb3JnLnVuaXhudS53aWZpLicsJ2xpYi8nLCdiaW4vJywnZGFlbW9ucy9vcmcudW5peG51LmFuaXNldHRlZC4nKQogICAgYXNzZXJ0IGFsbChuYW1lLnN0YXJ0c3dpdGgoYWxsb3dlZCkgZm9yIG5hbWUgaW4gY2hhbmdlZCkKICAgIG9sZF9tb2R1bGVzLF89bW9kdWxlcyhQYXRoKHJlcXVlc3RbJ3RydXN0X2NhY2hlJ10pKTtjdXJyZW50X21vZHVsZXMsdHJ1c3RlZD1tb2R1bGVzKFBhdGgoZ2VuZXJhdGVkWyd0cnVzdF9jYWNoZSddKSkKICAgIGFzc2VydCBjdXJyZW50X21vZHVsZXNbOmxlbihvbGRfbW9kdWxlcyldPT1vbGRfbW9kdWxlcwogICAgb2xkX2lucHV0cz1hcmdzLnNlZWRfcmVjb3JkIG9yIHJvb3QucGFyZW50LydVbmlYTlUvb3V0L3NoZW5nL2lwYWRvcy0yNy4wLjEtMjRBNDQ2L3NoZW5nX2lwYWRvczI3L3J1bnRpbWUvaW5wdXRzLmpzb24nCiAgICBwcmlvcj1qc29uLmxvYWRzKG9sZF9pbnB1dHMucmVhZF90ZXh0KCkpWydpbnB1dHMnXVsnZGF0YV9yYW1kaXNrJ10KICAgIHNlZWQ9UGF0aChyZXF1ZXN0WydkYXRhX3JhbWRpc2snXSk7YXNzZXJ0IHN0cihzZWVkKT09cHJpb3JbJ3BhdGgnXSBhbmQgZGlnZXN0KHNlZWQpPT1wcmlvclsnc2hhMjU2J10KICAgIGFzc2VydCBnZW5lcmF0ZWRbJ2RhdGFfcmFtZGlzayddPT1zdHIoc2VlZCkKICAgIHdpdGggdGVtcGZpbGUuVGVtcG9yYXJ5RGlyZWN0b3J5KHByZWZpeD0nYmx1ZXRvb3RoLXZlcmlmeS0nLGRpcj1vdXQpIGFzIHRkOgogICAgICAgIHdvcms9UGF0aCh0ZCkKICAgICAgICBmb3IgcmVsYXRpdmUsaWRlbnRpdHkgaW4gc2VydmljZVsnZmlsZXMnXS5pdGVtcygpOgogICAgICAgICAgICBwcmVmaXgscmVzdD1yZWxhdGl2ZS5zcGxpdCgnLycsMSk7bmFtZT17J2Jpbic6J2JsdWV0b290aC1iaW4nLCdsaWInOidibHVldG9vdGgtbGliJ31bcHJlZml4XSsnLycrcmVzdAogICAgICAgICAgICBtb2RlLGJvZHk9cGFja2VkW25hbWVdO2Fzc2VydCBtb2RlPT0wbzc1NSBhbmQgbGVuKGJvZHkpPT1pZGVudGl0eVsnYnl0ZXMnXQogICAgICAgICAgICBhc3NlcnQgaGFzaGxpYi5zaGEyNTYoYm9keSkuaGV4ZGlnZXN0KCk9PWlkZW50aXR5WydzaGEyNTYnXQogICAgICAgICAgICBwYXRoPXdvcmsvbmFtZTtwYXRoLnBhcmVudC5ta2RpcihwYXJlbnRzPVRydWUsZXhpc3Rfb2s9VHJ1ZSk7cGF0aC53cml0ZV9ieXRlcyhib2R5KQogICAgICAgICAgICBhc3NlcnQgYnVpbGRlci52ZXJpZmllZF9jZGhhc2gocGF0aCk9PWlkZW50aXR5WydjZGhhc2gnXSBhbmQgaWRlbnRpdHlbJ2NkaGFzaCddIGluIHRydXN0ZWQKICAgICAgICAgICAgaW1hZ2U9X2luc3BlY3QuSW1hZ2UocGF0aCk7YXNzZXJ0IGltYWdlLnN1YnR5cGU9PTB4ODAwMDAwMDIKICAgICAgICBuYXRpdmU9d29yay8nYmx1ZXRvb3RoLWJpbi9ibHVldG9vdGhkJwogICAgICAgIG9yaWdpbmFsPWFyZ3Mub3Nfcm9vdC8ndXNyL3NiaW4vYmx1ZXRvb3RoZCcKICAgICAgICBkZWYgZW50aXRsZW1lbnRzKHBhdGgpOgogICAgICAgICAgICByZXR1cm4gcGxpc3RsaWIubG9hZHMoc3VicHJvY2Vzcy5ydW4oWydjb2Rlc2lnbicsJy0tZGlzcGxheScsJy0tZW50aXRsZW1lbnRzJywnOi0nLHN0cihwYXRoKV0sCiAgICAgICAgICAgICAgICBjaGVjaz1UcnVlLGNhcHR1cmVfb3V0cHV0PVRydWUpLnN0ZG91dCkKICAgICAgICBhc3NlcnQgZW50aXRsZW1lbnRzKG5hdGl2ZSk9PWVudGl0bGVtZW50cyhvcmlnaW5hbCkKICAgICAgICBpbWFnZT1faW5zcGVjdC5JbWFnZShuYXRpdmUpO2Fzc2VydCBpbWFnZS51dWlkPT1PUklHSU5BTF9VVUlECiAgICAgICAgYXNzZXJ0IGltYWdlLmRhdGEuY291bnQoTkFUSVZFX0RZTElCK2InXDAnKT09MQogICAgICAgIG1hcmtlcj1qc29uLmxvYWRzKHBhY2tlZFsnYmx1ZXRvb3RoLWJpbi9RY2FCbHVldG9vdGgucnVudGltZSddWzFdKQogICAgICAgIGFzc2VydCBtYXJrZXJbJ2ZpbGVzJ109PXtuYW1lOml0ZW1bJ3NoYTI1NiddIGZvciBuYW1lLGl0ZW0gaW4gc2VydmljZVsnZmlsZXMnXS5pdGVtcygpfQogICAgICAgIG1hbmlmZXN0PXNlcnZpY2VbJ2Zpcm13YXJlJ10KICAgICAgICBmb3IgbmFtZSxpZGVudGl0eSBpbiBtYW5pZmVzdFsnZmlsZXMnXS5pdGVtcygpOgogICAgICAgICAgICBtb2RlLGJvZHk9cGFja2VkW21hbmlmZXN0WydmaXJtd2FyZV9wcmVmaXgnXSsnLycrbmFtZV0KICAgICAgICAgICAgYXNzZXJ0IG1vZGU9PTBvNjQ0IGFuZCBsZW4oYm9keSk9PWlkZW50aXR5WydieXRlcyddIGFuZCBoYXNobGliLnNoYTI1Nihib2R5KS5oZXhkaWdlc3QoKT09aWRlbnRpdHlbJ3NoYTI1NiddCiAgICAgICAgY2FjaGU9d29yay8neHBjL2xhdW5jaGQucGxpc3QnO2NhY2hlLnBhcmVudC5ta2RpcihleGlzdF9vaz1UcnVlKQogICAgICAgIGNhY2hlLndyaXRlX2J5dGVzKHBhY2tlZFsneHBjL2xhdW5jaGQucGxpc3QnXVsxXSk7c2lnbmF0dXJlPWNhY2hlLndpdGhfc3VmZml4KCcucGxpc3Quc2lnJykKICAgICAgICBzaWduYXR1cmUud3JpdGVfYnl0ZXMocGFja2VkWyd4cGMvbGF1bmNoZC5wbGlzdC5zaWcnXVsxXSk7YXNzZXJ0IGJ1aWxkZXIudmVyaWZpZWRfY2RoYXNoKGNhY2hlLHNpZ25hdHVyZSkgaW4gdHJ1c3RlZAogICAgICAgIG9yaWdpbmFsX2NhY2hlPXBsaXN0bGliLmxvYWRzKChhcmdzLm9zX3Jvb3QvJ1N5c3RlbS9MaWJyYXJ5L3hwYy9sYXVuY2hkLnBsaXN0JykucmVhZF9ieXRlcygpKQogICAgICAgIG1lcmdlZD1wbGlzdGxpYi5sb2FkcyhjYWNoZS5yZWFkX2J5dGVzKCkpO2pvYnM9bWVyZ2VkWydMYXVuY2hEYWVtb25zJ107ZXhwZWN0ZWQ9Y29weS5kZWVwY29weShvcmlnaW5hbF9jYWNoZSkKICAgICAgICBmb3Iga2V5LGpvYiBpbiBleHBlY3RlZFsnTGF1bmNoRGFlbW9ucyddLml0ZW1zKCk6CiAgICAgICAgICAgIGlmIGpvYlsnTGFiZWwnXSBpbiBzZXJ2aWNlWydsYXVuY2hkX2pvYl9vdmVycmlkZXMnXTpqb2IudXBkYXRlKHNlcnZpY2VbJ2xhdW5jaGRfam9iX292ZXJyaWRlcyddW2pvYlsnTGFiZWwnXV0pCiAgICAgICAgICAgIGlmIGpvYlsnTGFiZWwnXSBpbiByZXF1ZXN0LmdldCgnbGF1bmNoZF9qb2JfZW52aXJvbm1lbnQnLHt9KToKICAgICAgICAgICAgICAgIGpvYi5zZXRkZWZhdWx0KCdFbnZpcm9ubWVudFZhcmlhYmxlcycse30pLnVwZGF0ZShyZXF1ZXN0WydsYXVuY2hkX2pvYl9lbnZpcm9ubWVudCddW2pvYlsnTGFiZWwnXV0pCiAgICAgICAgZm9yIG5hbWUsKF8sYm9keSkgaW4gcGFja2VkLml0ZW1zKCk6CiAgICAgICAgICAgIGlmIG5hbWUuc3RhcnRzd2l0aCgnZGFlbW9ucy9vcmcudW5peG51LicpIGFuZCBuYW1lLmVuZHN3aXRoKCcucGxpc3QnKToKICAgICAgICAgICAgICAgIGtleT0nL1N5c3RlbS9MaWJyYXJ5L0xhdW5jaERhZW1vbnMvJytQYXRoKG5hbWUpLm5hbWUKICAgICAgICAgICAgICAgIGV4cGVjdGVkWydMYXVuY2hEYWVtb25zJ11ba2V5XT1wbGlzdGxpYi5sb2Fkcyhib2R5KQogICAgICAgIGFzc2VydCBtZXJnZWQ9PWV4cGVjdGVkCiAgICAgICAgYXNzZXJ0IGpvYnNbJy9TeXN0ZW0vTGlicmFyeS9MYXVuY2hEYWVtb25zL2NvbS5hcHBsZS5ibHVldG9vdGhkLnBsaXN0J109PW9yaWdpbmFsX2NhY2hlWydMYXVuY2hEYWVtb25zJ11bJy9TeXN0ZW0vTGlicmFyeS9MYXVuY2hEYWVtb25zL2NvbS5hcHBsZS5ibHVldG9vdGhkLnBsaXN0J10KICAgICAgICBob3N0X3hwYyhjYWNoZS5yZWFkX2J5dGVzKCkpCiAgICAgICAgZW1wdHk9d29yay8nZW1wdHknO2VtcHR5Lm1rZGlyKCkKICAgICAgICBibHVlX29ubHk9d29yay8nYmx1ZS1vbmx5LnBsaXN0JwogICAgICAgIGJ1aWxkZXIubWVyZ2VfbGF1bmNoZF9jYWNoZShhcmdzLm9zX3Jvb3QvJ1N5c3RlbS9MaWJyYXJ5L3hwYy9sYXVuY2hkLnBsaXN0JyxlbXB0eSxibHVlX29ubHksCiAgICAgICAgICAgIGpvYl9vdmVycmlkZXM9c2VydmljZVsnbGF1bmNoZF9qb2Jfb3ZlcnJpZGVzJ10pCiAgICAgICAgYXNzZXJ0IGxlbihwbGlzdGxpYi5sb2FkcyhibHVlX29ubHkucmVhZF9ieXRlcygpKVsnTGF1bmNoRGFlbW9ucyddKT09bGVuKG9yaWdpbmFsX2NhY2hlWydMYXVuY2hEYWVtb25zJ10pCiAgICAgICAgZm9yIGJhZCBpbiAoeydQcm9ncmFtQXJndW1lbnRzJzpbJy9iYWQnXX0seydVc2VyTmFtZSc6Jy4uL3Jvb3QnfSx7J1Rocm90dGxlSW50ZXJ2YWwnOlRydWV9LHsnRW5hYmxlUHJlc3N1cmVkRXhpdCc6MX0pOgogICAgICAgICAgICB0cnk6YnVpbGRlci5tZXJnZV9sYXVuY2hkX2NhY2hlKGFyZ3Mub3Nfcm9vdC8nU3lzdGVtL0xpYnJhcnkveHBjL2xhdW5jaGQucGxpc3QnLGVtcHR5LHdvcmsvJ2JhZC5wbGlzdCcsam9iX292ZXJyaWRlcz17J2NvbS5hcHBsZS5CbHVlVG9vbCc6YmFkfSkKICAgICAgICAgICAgZXhjZXB0IFZhbHVlRXJyb3I6cGFzcwogICAgICAgICAgICBlbHNlOnJhaXNlIEFzc2VydGlvbkVycm9yKCdpbnZhbGlkIGxhdW5jaGQgb3ZlcnJpZGUgYWNjZXB0ZWQnKQogICAgICAgIGR0Yj13b3JrLydoYXJkd2FyZS5kdGInCiAgICAgICAgc3VicHJvY2Vzcy5ydW4oWydkdGMnLCctSScsJ2R0cycsJy1PJywnZHRiJywnLWknLHN0cihyb290LnBhcmVudC8nVW5pWE5VLXNtODU1MC1jb21tb24vZHRzJyksCiAgICAgICAgICAgICAgICAgICAgICAgICctbycsc3RyKGR0Yiksc3RyKHJvb3QvJ2R0cy9zaGVuZy5kdHMnKV0sY2hlY2s9VHJ1ZSxjYXB0dXJlX291dHB1dD1UcnVlKQogICAgICAgIGNvbmZpZz1tZXJnZSh0b21sbGliLmxvYWRzKCh1bml4bnUvJ3Byb2ZpbGVzL29zL2lwYWRvcy0yNy4wLjEtMjRBNDQ2L3Byb2ZpbGUudG9tbCcpLnJlYWRfdGV4dCgpKSx0b21sbGliLmxvYWRzKChyb290Lydib2FyZC50b21sJykucmVhZF90ZXh0KCkpKQogICAgICAgIGVuY29kZWQ9Z2VuZXJhdGUoZHRiLGNvbmZpZyx1bmlxdWVfY2hpcF9pZD0nMTEyMjMzNDQnKQogICAgICAgICh0cmVlLGVuZCk9ZGVjb2RlX2FkdChlbmNvZGVkKTthc3NlcnQgZW5kPT1sZW4oZW5jb2RlZCkKICAgICAgICByYWRpbz10cmVlWzFdWydhcm0taW8nXVsxXVsnYmx1ZXRvb3RoJ11bMF0KICAgICAgICBhc3NlcnQgcmFkaW9bJ2RldmljZV90eXBlJ109PWInYmx1ZXRvb3RoXDAnIGFuZCByYWRpb1sndHJhbnNwb3J0LWVuY29kaW5nJ109PXN0cnVjdC5wYWNrKCc8SScsMSkKICAgICAgICBhc3NlcnQgcmFkaW9bJ3RyYW5zcG9ydC1zcGVlZCddPT1zdHJ1Y3QucGFjaygnPEknLDMyMDAwMDApCiAgICByZXBvcnQ9ZGljdChwYXNzZWQ9VHJ1ZSxoYXJkd2FyZV92ZXJpZmllZD1GYWxzZSxmaWxlcz1sZW4ocGFja2VkKSxzdG9ja19qb2JzPWxlbihvcmlnaW5hbF9jYWNoZVsnTGF1bmNoRGFlbW9ucyddKSwKICAgICAgICBydW50aW1lX2pvYnM9bGVuKGpvYnMpLHNpZ25lZF9ibHVldG9vdGhfZmlsZXM9MyxvcmlnaW5hbF9lbnRpdGxlbWVudHNfcHJlc2VydmVkPVRydWUsCiAgICAgICAgc3RvY2tfYmx1ZXRvb3RoZF9qb2JfcHJlc2VydmVkPVRydWUsYmx1ZV90b29sX3VzZXI9J3Jvb3QnLGhvc3RfbGlieHBjX3BhcnNlZD1UcnVlLAogICAgICAgIG9yaWdpbmFsX3RydXN0X21vZHVsZXNfcHJlc2VydmVkPWxlbihvbGRfbW9kdWxlcyksdHJ1c3RfbW9kdWxlcz1sZW4oY3VycmVudF9tb2R1bGVzKSwKICAgICAgICBkYXRhX3NlZWRfcHJlc2VydmVkPVRydWUsYmx1ZXRvb3RoX2FkdF9lbmNvZGluZz0nSDQgVUFSVC5TSycsYmx1ZXRvb3RoX3VhcnRfcmF0ZT0zMjAwMDAwLAogICAgICAgIGNoYW5nZWRfYmFzZV9maWxlcz1jaGFuZ2VkLGFkZG9uX3NoYTI1Nj1kaWdlc3QoUGF0aChnZW5lcmF0ZWRbJ2dwdV9hZGRvbiddKSksdHJ1c3Rfc2hhMjU2PWRpZ2VzdChQYXRoKGdlbmVyYXRlZFsndHJ1c3RfY2FjaGUnXSkpKQogICAgKG91dC8ndmVyaWZpY2F0aW9uLmpzb24nKS53cml0ZV90ZXh0KGpzb24uZHVtcHMocmVwb3J0LGluZGVudD0yKSsnXG4nKQogICAgcHJpbnQoZiJCbHVldG9vdGggcnVudGltZToge2xlbihwYWNrZWQpfSBwYWNrZWQgZmlsZXMsIHRocmVlIHNpZ25lZCBhcm02NGUgYmluYXJpZXMsIHtsZW4oam9icyl9IGxhdW5jaGQgam9iczsgZmlybXdhcmUsIGVudGl0bGVtZW50cywgdHJ1c3QgbW9kdWxlcywgcHJlc2VydmVkIERhdGEgc2VlZCBhbmQgbGl0dGxlLWVuZGlhbiBBRFQgdmVyaWZpZWQiKQoKaWYgX19uYW1lX189PSdfX21haW5fXyc6bWFpbigpCg==
+#!/usr/bin/env python3
+"""Verify the packed native Bluetooth runtime and its shared launchd/trust inputs."""
+import argparse
+import copy
+import ctypes
+import hashlib
+import importlib.util
+import json
+from pathlib import Path
+import plistlib
+import struct
+import subprocess
+import sys
+import tempfile
+import zlib
+
+root=Path(__file__).resolve().parents[1]
+unixnu=root.parent/'UniXNU'
+sys.path.insert(0,str(unixnu/'scripts'))
+sys.path.insert(0,str(root/'drivers/QcaBluetooth/tools'))
+from native_ios27 import _inspect, ORIGINAL_UUID, NATIVE_DYLIB
+from unixnu.devicetree import generate
+from unixnu.profiles import merge
+import tomllib
+spec=importlib.util.spec_from_file_location('bluetooth_boot_runtime',unixnu/'scripts/build-boot-runtime.py')
+builder=importlib.util.module_from_spec(spec);spec.loader.exec_module(builder)
+
+
+def digest(path):return hashlib.sha256(path.read_bytes()).hexdigest()
+
+def addon(path):
+    data=path.read_bytes()
+    assert data[:8]==b'NGPUADD2' and struct.unpack_from('<Q',data,16)[0]==len(data)
+    at=24;result={}
+    for _ in range(struct.unpack_from('<I',data,8)[0]):
+        length,mode,size,packed=struct.unpack_from('<IIQQ',data,at);at+=24
+        assert 1<length<=160 and data[at+length-1]==0
+        name=data[at:at+length-1].decode();at+=(length+7)&~7
+        assert name not in result and not Path(name).is_absolute() and '..' not in Path(name).parts
+        body=zlib.decompress(data[at:at+packed]);at+=(packed+7)&~7
+        assert len(body)==size
+        result[name]=(mode,body)
+    assert at==len(data)
+    return result
+
+def modules(path):
+    data=path.read_bytes();count=struct.unpack_from('<I',data)[0]
+    offsets=list(struct.unpack_from('<'+count*'I',data,4))+[len(data)]
+    assert 1<=count<=128 and offsets[0]==4+4*count and offsets==sorted(set(offsets))
+    result=[];hashes=set()
+    for a,b in zip(offsets,offsets[1:]):
+        body=data[a:b];version,_,count=struct.unpack_from('<I16sI',body)
+        stride={0:20,1:22,2:24}[version];assert len(body)==24+count*stride
+        result.append(body)
+        hashes.update(body[24+i*stride:44+i*stride].hex() for i in range(count))
+    return result,hashes
+
+def decode_adt(data,at=0):
+    properties,children=struct.unpack_from('<II',data,at);at+=8;values={}
+    for _ in range(properties):
+        name=data[at:at+32].split(b'\0')[0].decode();length=struct.unpack_from('<I',data,at+32)[0]&0x7fffffff;at+=36
+        values[name]=data[at:at+length];at+=(length+3)&~3
+    nodes={}
+    for _ in range(children):
+        value,at=decode_adt(data,at);nodes[value[0]['name'].rstrip(b'\0').decode()]=value
+    return (values,nodes),at
+
+def host_xpc(data):
+    xpc=ctypes.CDLL('/usr/lib/system/libxpc.dylib')
+    xpc.xpc_create_from_plist.argtypes=[ctypes.c_void_p,ctypes.c_size_t];xpc.xpc_create_from_plist.restype=ctypes.c_void_p
+    xpc.xpc_dictionary_get_value.argtypes=[ctypes.c_void_p,ctypes.c_char_p];xpc.xpc_dictionary_get_value.restype=ctypes.c_void_p
+    xpc.xpc_dictionary_get_string.argtypes=[ctypes.c_void_p,ctypes.c_char_p];xpc.xpc_dictionary_get_string.restype=ctypes.c_char_p
+    xpc.xpc_release.argtypes=[ctypes.c_void_p]
+    buf=ctypes.create_string_buffer(data);parsed=xpc.xpc_create_from_plist(buf,len(data));assert parsed
+    jobs=xpc.xpc_dictionary_get_value(parsed,b'LaunchDaemons')
+    blue=xpc.xpc_dictionary_get_value(jobs,b'/System/Library/LaunchDaemons/com.apple.BlueTool.plist');assert blue
+    assert xpc.xpc_dictionary_get_string(blue,b'UserName')==b'root'
+    xpc.xpc_release(parsed)
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--runtime',type=Path,required=True)
+    parser.add_argument('--os-root',type=Path,required=True)
+    parser.add_argument('--seed-record',type=Path,help='existing runtime inputs.json that records the preserved Data seed')
+    args=parser.parse_args();out=args.runtime.resolve()
+    request=json.loads((out/'request.json').read_text());generated=json.loads((out/'generated.json').read_text())
+    service=json.loads((out/'bluetooth-service.json').read_text())
+    before=addon(Path(request['gpu_addon']));packed=addon(Path(generated['gpu_addon']))
+    changed=[name for name,value in before.items() if packed.get(name)!=value]
+    allowed=('bluetooth-bin/','bluetooth-lib/','firmware/qca/','wifi-bin/','etc/wifi/','xpc/','daemons/org.unixnu.wifi.','lib/','bin/','daemons/org.unixnu.anisetted.')
+    assert all(name.startswith(allowed) for name in changed)
+    old_modules,_=modules(Path(request['trust_cache']));current_modules,trusted=modules(Path(generated['trust_cache']))
+    assert current_modules[:len(old_modules)]==old_modules
+    old_inputs=args.seed_record or root.parent/'UniXNU/out/sheng/ipados-27.0.1-24A446/sheng_ipados27/runtime/inputs.json'
+    prior=json.loads(old_inputs.read_text())['inputs']['data_ramdisk']
+    seed=Path(request['data_ramdisk']);assert str(seed)==prior['path'] and digest(seed)==prior['sha256']
+    assert generated['data_ramdisk']==str(seed)
+    with tempfile.TemporaryDirectory(prefix='bluetooth-verify-',dir=out) as td:
+        work=Path(td)
+        for relative,identity in service['files'].items():
+            prefix,rest=relative.split('/',1);name={'bin':'bluetooth-bin','lib':'bluetooth-lib'}[prefix]+'/'+rest
+            mode,body=packed[name];assert mode==0o755 and len(body)==identity['bytes']
+            assert hashlib.sha256(body).hexdigest()==identity['sha256']
+            path=work/name;path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(body)
+            assert builder.verified_cdhash(path)==identity['cdhash'] and identity['cdhash'] in trusted
+            image=_inspect.Image(path);assert image.subtype==0x80000002
+        native=work/'bluetooth-bin/bluetoothd'
+        original=args.os_root/'usr/sbin/bluetoothd'
+        def entitlements(path):
+            return plistlib.loads(subprocess.run(['codesign','--display','--entitlements',':-',str(path)],
+                check=True,capture_output=True).stdout)
+        assert entitlements(native)==entitlements(original)
+        image=_inspect.Image(native);assert image.uuid==ORIGINAL_UUID
+        assert image.data.count(NATIVE_DYLIB+b'\0')==1
+        marker=json.loads(packed['bluetooth-bin/QcaBluetooth.runtime'][1])
+        assert marker['files']=={name:item['sha256'] for name,item in service['files'].items()}
+        manifest=service['firmware']
+        for name,identity in manifest['files'].items():
+            mode,body=packed[manifest['firmware_prefix']+'/'+name]
+            assert mode==0o644 and len(body)==identity['bytes'] and hashlib.sha256(body).hexdigest()==identity['sha256']
+        cache=work/'xpc/launchd.plist';cache.parent.mkdir(exist_ok=True)
+        cache.write_bytes(packed['xpc/launchd.plist'][1]);signature=cache.with_suffix('.plist.sig')
+        signature.write_bytes(packed['xpc/launchd.plist.sig'][1]);assert builder.verified_cdhash(cache,signature) in trusted
+        original_cache=plistlib.loads((args.os_root/'System/Library/xpc/launchd.plist').read_bytes())
+        merged=plistlib.loads(cache.read_bytes());jobs=merged['LaunchDaemons'];expected=copy.deepcopy(original_cache)
+        for key,job in expected['LaunchDaemons'].items():
+            if job['Label'] in service['launchd_job_overrides']:job.update(service['launchd_job_overrides'][job['Label']])
+            if job['Label'] in request.get('launchd_job_environment',{}):
+                job.setdefault('EnvironmentVariables',{}).update(request['launchd_job_environment'][job['Label']])
+        for name,(_,body) in packed.items():
+            if name.startswith('daemons/org.unixnu.') and name.endswith('.plist'):
+                key='/System/Library/LaunchDaemons/'+Path(name).name
+                expected['LaunchDaemons'][key]=plistlib.loads(body)
+        assert merged==expected
+        assert jobs['/System/Library/LaunchDaemons/com.apple.bluetoothd.plist']==original_cache['LaunchDaemons']['/System/Library/LaunchDaemons/com.apple.bluetoothd.plist']
+        host_xpc(cache.read_bytes())
+        empty=work/'empty';empty.mkdir()
+        blue_only=work/'blue-only.plist'
+        builder.merge_launchd_cache(args.os_root/'System/Library/xpc/launchd.plist',empty,blue_only,
+            job_overrides=service['launchd_job_overrides'])
+        assert len(plistlib.loads(blue_only.read_bytes())['LaunchDaemons'])==len(original_cache['LaunchDaemons'])
+        for bad in ({'ProgramArguments':['/bad']},{'UserName':'../root'},{'ThrottleInterval':True},{'EnablePressuredExit':1}):
+            try:builder.merge_launchd_cache(args.os_root/'System/Library/xpc/launchd.plist',empty,work/'bad.plist',job_overrides={'com.apple.BlueTool':bad})
+            except ValueError:pass
+            else:raise AssertionError('invalid launchd override accepted')
+        dtb=work/'hardware.dtb'
+        subprocess.run(['dtc','-I','dts','-O','dtb','-i',str(root.parent/'UniXNU-sm8550-common/dts'),
+                        '-o',str(dtb),str(root/'dts/sheng.dts')],check=True,capture_output=True)
+        config=merge(tomllib.loads((unixnu/'profiles/os/ipados-27.0.1-24A446/profile.toml').read_text()),tomllib.loads((root/'board.toml').read_text()))
+        encoded=generate(dtb,config,unique_chip_id='11223344')
+        (tree,end)=decode_adt(encoded);assert end==len(encoded)
+        radio=tree[1]['arm-io'][1]['bluetooth'][0]
+        assert radio['device_type']==b'bluetooth\0' and radio['transport-encoding']==struct.pack('<I',1)
+        assert radio['transport-speed']==struct.pack('<I',3200000)
+    report=dict(passed=True,hardware_verified=False,files=len(packed),stock_jobs=len(original_cache['LaunchDaemons']),
+        runtime_jobs=len(jobs),signed_bluetooth_files=3,original_entitlements_preserved=True,
+        stock_bluetoothd_job_preserved=True,blue_tool_user='root',host_libxpc_parsed=True,
+        original_trust_modules_preserved=len(old_modules),trust_modules=len(current_modules),
+        data_seed_preserved=True,bluetooth_adt_encoding='H4 UART.SK',bluetooth_uart_rate=3200000,
+        changed_base_files=changed,addon_sha256=digest(Path(generated['gpu_addon'])),trust_sha256=digest(Path(generated['trust_cache'])))
+    (out/'verification.json').write_text(json.dumps(report,indent=2)+'\n')
+    print(f"Bluetooth runtime: {len(packed)} packed files, three signed arm64e binaries, {len(jobs)} launchd jobs; firmware, entitlements, trust modules, preserved Data seed and little-endian ADT verified")
+
+if __name__=='__main__':main()

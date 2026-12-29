@@ -1,1 +1,350 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gVGhlIGJvYXJkJ3MgdGVtcGVyYXR1cmVzIGFzIG1hY09TJ3MgdGhlcm1hbCBwcmVzc3VyZSBsZXZlbCwgb2ZmIGJ5IGRlZmF1bHQuIGB0aGVybWFsLWxldmVsPTFgIHB1Ymxpc2hlcyB0aGUgc2VydmljZQovLyB0aGVybWFsbW9uaXRvcmQgdGFrZXMgaXRzIGxldmVsIGZyb20sIHdpdGggdGhlIG9uZSBrZXkgdGhhdCBjYXJyaWVzIGl0LiBJdCBuZWVkcyB0aGUgdGVtcGVyYXR1cmUgcHJvYmU6IGB0aGVybWFsPTFgCi8vIChUaGVybWFsUHJvYmUuY3BwKSBtdXN0IGJlIHNldCBhcyB3ZWxsLCBvdGhlcndpc2Ugbm90aGluZyBpcyBwdWJsaXNoZWQgYW5kIHRoZSByb3cgc2F5cyBzdD0tMS4KLy8KLy8gbWFjT1MgaGFzIG5vIHRoZXJtYWwgaW5wdXQgb24gdGhpcyBib2FyZCB3aXRob3V0IGl0OiB0aGUgbGV2ZWwgaXMgbmV2ZXIgd3JpdHRlbiBhbmQgc3RheXMgbm9taW5hbCB3aGlsZSB0aGUgZmlybXdhcmUgbG93ZXJzIHRoZQovLyBDUFUgY2x1c3RlcnMuIHRoZXJtYWxtb25pdG9yZCBkb2VzIG5vdCBjb21wdXRlIGEgbGV2ZWw7IGl0IGNvcGllcyB0aGUgdmFsdWUgb2YgdGhlIFNNQyBrZXkgbVRQTCBpbnRvIHRoZSBub3RpZmljYXRpb24KLy8gY29tLmFwcGxlLnN5c3RlbS50aGVybWFscHJlc3N1cmVsZXZlbC4gSXQgZG9lcyBub3QgcmVhZCB0aGF0IGtleSBmcm9tIEFwcGxlU01DIGJ1dCBmcm9tIGEgc2Vjb25kIHNlcnZpY2Ugb2YgdGhlIHNhbWUga2V4dCwKLy8gQXBwbGVTTUNTZW5zb3JEaXNwYXRjaGVyLCB3aGljaCBpdCBwb2xscyBvbmNlIGEgc2Vjb25kIChUaGVybWFsTGV2ZWwuaCBoYXMgdGhlIHByb3RvY29sLCB0aGUgYWRkcmVzc2VzIGl0IHdhcyByZWFkIGZyb20sIHRoZQovLyBtYXBwaW5nIGFuZCB3aHkpLiBUaGlzIGZpbGUgaXMgdGhhdCBzZXJ2aWNlOiBhbiBJT1NlcnZpY2UgYW5kIGEgdXNlciBjbGllbnQgd2l0aCBBcHBsZSdzIGNsYXNzIG5hbWVzLCBiZWNhdXNlIHRoZSBkYWVtb24gbWF0Y2hlcwovLyB0aGUgc2VydmljZSBieSBjbGFzcyBhbmQgaXRzIHNhbmRib3ggZW50aXRsZW1lbnQgbmFtZXMgdGhlIHVzZXIgY2xpZW50IGNsYXNzLiBUaGUgb3JpZ2luYWwga2V4dCBpcyBub3QgcGFydCBvZiB0aGUgaW1hZ2UKLy8gKHRoZSBwcm9maWxlJ3Mgcm9vdHMgbGVhdmUgY29tLmFwcGxlLmRyaXZlci5BcHBsZVNNQyBvdXQpLCBhbmQgdGhlIGNsYXNzZXMgaGVyZSByZWdpc3RlciBvbmx5IHdpdGggdGhlIGJvb3QgYXJndW1lbnQuCi8vCi8vIE9ubHkgdGhlcm1hbG1vbml0b3JkIHVzZXMgdGhpcyBzZXJ2aWNlOiB0aGUgbmFtZSBpcyBpbiBubyBvdGhlciBiaW5hcnkgb2YgdGhlIHN5c3RlbSB2b2x1bWUgb3IgdGhlIHNoYXJlZCBjYWNoZSwgYW5kIG9uIGEgTWFjIHRoZQovLyB1c2VyIGNsaWVudCdzIG9ubHkgY3JlYXRvciBpcyB0aGVybWFsbW9uaXRvcmQuIEFwcGxlU01DIGl0c2VsZiwgd2hpY2ggcG93ZXJkIGFuZCBtYW55IG90aGVycyBvcGVuLCBpcyBub3QgcHVibGlzaGVkOiB0aGVybWFsbW9uaXRvcmQKLy8ga2VlcHMgbG9nZ2luZyAiQ291bGRuJ3QgY29ubmVjdCB0byBzbWMhIiBmb3IgaXRzIHNlbnNvciBleGNoYW5nZSBhbmQgZ29lcyBvbi4KLy8KLy8gV2hhdCBhIGNsaWVudCBnZXRzOiBzZWxlY3RvciAwIHRoZSBudW1iZXIgb2Yga2V5cyAoMSksIHNlbGVjdG9yIDEgdGhlaXIgY29kZXMgKG1UUEwpLCBzZWxlY3RvciAyIHRoZWlyIHZhbHVlcyAodGhlIGxldmVsLCBjb21wdXRlZAovLyBhdCB0aGF0IG1vbWVudCwgYXQgbW9zdCB0d2ljZSBhIHNlY29uZCksIHNlbGVjdG9yIDMgYWNjZXB0cyBhIHdyaXRlIHJlcXVlc3QgYW5kIGRvZXMgbm90aGluZyB3aXRoIGl0LiBBbnkgb3RoZXIga2V5IGlzIHNpbXBseSBub3QgaW4KLy8gdGhlIGxpc3QsIHdoaWNoIHRoZSBkYWVtb24gcmVhZHMgYXMgIm5vIHN1Y2gga2V5IiAoLTEpLiBTZWxlY3RvcnMgNCB0byA2IG9mIHRoZSBvcmlnaW5hbCAodGhyZWUgbW9yZSBTTUMga2V5cykgYW5kIGFueXRoaW5nIGFib3ZlCi8vIGFyZSB1bnN1cHBvcnRlZC4gQSBjYWxsZXIgbXVzdCBob2xkIHRoZSBlbnRpdGxlbWVudCB0aGUgb3JpZ2luYWwgcmVxdWlyZXMsIGNvbS5hcHBsZS5wcml2YXRlLnNtY3NlbnNvci51c2VyLWFjY2Vzcy4KI2luY2x1ZGUgPElPS2l0L0lPU2VydmljZS5oPgojaW5jbHVkZSA8SU9LaXQvSU9Vc2VyQ2xpZW50Lmg+CiNpbmNsdWRlIDxJT0tpdC9JT0tpdEtleXMuaD4KI2luY2x1ZGUgPElPS2l0L0lPTGliLmg+CiNpbmNsdWRlIDxJT0tpdC9JT0xvY2tzLmg+CiNpbmNsdWRlIDxJT0tpdC9JT1BsYXRmb3JtRXhwZXJ0Lmg+CiNpbmNsdWRlIDxsaWJrZXJuL2MrKy9PU1N5bWJvbC5oPgojaW5jbHVkZSA8a2Vybi9jbG9jay5oPgojaW5jbHVkZSA8bWFjaC9rbW9kLmg+CiNpbmNsdWRlIDxtYWNoL21hY2hfdGltZS5oPgojaW5jbHVkZSA8cGV4cGVydC9wZXhwZXJ0Lmg+CiNpZiBkZWZpbmVkKFhOVV9UQVJHRVRfT1NfT1NYKSAmJiBYTlVfVEFSR0VUX09TX09TWAojaW5jbHVkZSA8SU9LaXQvcHdyX21ndC9JT1BNLmg+CiNpbmNsdWRlIDxJT0tpdC9wd3JfbWd0L1Jvb3REb21haW4uaD4KI2VuZGlmCiNpbmNsdWRlICJUaGVybWFsTGV2ZWwuaCIKCmV4dGVybiBrbW9kX2luZm9fdCBnX2tlcm5lbF9rbW9kX2luZm87CmV4dGVybiAiQyIgewovLyBUaGVybWFsUHJvYmUuY3BwOiBbMF0gc3RhZ2UgKDI6IHNhbXBsZWQpLCBbMV0gc2FtcGxlczsgdGhlIGhvdHRlc3Qgc2Vuc29yIG9mIGVhY2ggZ3JvdXAgYXQgdGhlIGxhc3Qgc2FtcGxlLgpleHRlcm4gdm9sYXRpbGUgdWludDMyX3QgbmF0aXZlX3RoZXJtYWxfaW5mb1s5XSBfX2F0dHJpYnV0ZV9fKCh3ZWFrX2ltcG9ydCkpOwpleHRlcm4gdm9sYXRpbGUgaW50MzJfdCBuYXRpdmVfdGhlcm1hbF9ub3dbVEhFUk1BTF9HUk9VUFNdIF9fYXR0cmlidXRlX18oKHdlYWtfaW1wb3J0KSk7CmV4dGVybiB2b2xhdGlsZSBpbnQzMl90IG5hdGl2ZV9iYXR0ZXJ5X3N0YXRzWzE2XSBfX2F0dHJpYnV0ZV9fKCh3ZWFrX2ltcG9ydCkpOwpleHRlcm4gdm9sYXRpbGUgaW50MzJfdCBuYXRpdmVfY2hhcmdlcl9zdGF0c1sxNl0gX19hdHRyaWJ1dGVfXygod2Vha19pbXBvcnQpKTsKLy8gV2VhayBkZWZhdWx0ICgwKSBzbyBzdGF0aWMga2VybmVsIGxpbmtpbmcgc3VjY2VlZHMgd2hlbiBubyBzbGVlcC1zdGF0ZSBwdWJsaXNoZXIgaXMgbGlua2VkOwovLyBvdmVycmlkZGVuIGF1dG9tYXRpY2FsbHkgYnkgYSBzdHJvbmcgZGVmaW5pdGlvbiAoZS5nLiBTaGVuZ1NsZWVwLmNwcCkgd2hlbiBwcmVzZW50Lgp2b2xhdGlsZSB1aW50MzJfdCBzaGVuZ19zeXN0ZW1fc2xlZXBpbmcgX19hdHRyaWJ1dGVfXygod2VhaykpID0gMDsKdm9pZCBzaGVuZ190aGVybWFsX3NhbXBsZSh2b2lkKSBfX2F0dHJpYnV0ZV9fKCh3ZWFrX2ltcG9ydCkpOwppbnQgcHJvY19zZWxmcGlkKHZvaWQpOwovLyBUaGlzIGZpbGUncyBjbGFzc2VzOiB0aGUgYnVpbGQgdGFrZXMgdGhlIGluaXRpYWxpemVyIG91dCBvZiBfX21vZF9pbml0X2Z1bmMsIHRoZSBwcm9iZSBydW5zIGl0Lgp2b2lkIHNoZW5nX3RoZXJtYWxfbGV2ZWxfc3RhdGljX2luaXQodm9pZCkgX19hc21fXygiX19HTE9CQUxfX3N1Yl9JX1RoZXJtYWxMZXZlbC5jcHAiKTsKLy8gMCBvZmYsIG90aGVyd2lzZSB0aGUgcm93J3Mgc3QgKFRoZXJtYWxMZXZlbC5oIHRoZXJtYWxfbGV2ZWxfcm93KS4Kdm9sYXRpbGUgaW50MzJfdCBuYXRpdmVfdGhlcm1hbF9sZXZlbF9zdGF0ZTsKLy8gTGl2ZSBmdXNlZCBPU1RoZXJtYWxQcmVzc3VyZUxldmVsICgwLi40KSBmb3IgdGhlcm1hbCBwcmVzc3VyZSBjb25zdW1lcnMuCnZvbGF0aWxlIHVpbnQzMl90IHNoZW5nX3RoZXJtYWxfcHJlc3N1cmVfbGV2ZWw7CnZvaWQgc2hlbmdfdGhlcm1hbF9sZXZlbF9wcm9iZSh2b2lkKTsKdm9pZCBzaGVuZ190aGVybWFsX2xldmVsX3RpY2sodm9pZCk7CnVuc2lnbmVkIHNoZW5nX3RoZXJtYWxfbGV2ZWxfcm93KGNoYXIgKnJvdywgdW5zaWduZWQgc2l6ZSk7Cn0KCm5hbWVzcGFjZSB7CmNvbnN0ZXhwciB1aW50NjRfdCBrTWluSW50ZXJ2YWxOcyA9IDUwMCAqIDEwMDAgKiAxMDAwdWxsOyAgIC8vIHRoZSBkYWVtb24gYXNrcyBvbmNlIGEgc2Vjb25kOyBub2JvZHkgbWFrZXMgdGhlIHNlbnNvcnMgYmUgcmVhZCBmYXN0ZXIKSU9Mb2NrICpnTG9jazsKdGhlcm1hbF9sZXZlbF9zdGF0ZSBnTGV2ZWw7CnRoZXJtYWxfbGV2ZWxfZXh0X3N0YXRlIGdFeHQ7CnRoZXJtYWxfbGV2ZWxfdXNlIGdVc2U7CnVpbnQ2NF90IGdMYXN0QWJzLCBnTWluSW50ZXJ2YWxBYnM7CiNpZiBkZWZpbmVkKFhOVV9UQVJHRVRfT1NfT1NYKSAmJiBYTlVfVEFSR0VUX09TX09TWApjb25zdGV4cHIgdWludDY0X3Qga0lvcG1DbGVhckhvbGROcyA9IDEwdWxsICogTlNFQ19QRVJfU0VDOwppbnQzMl90IGdJb3BtTm90aWZpZWRWYWwgPSAtMTsKYm9vbCBnSW9wbUNsZWFyUGVuZGluZyA9IGZhbHNlOwp1aW50NjRfdCBnSW9wbUNsZWFyU2luY2VOcyA9IDA7CnZvbGF0aWxlIHVpbnQzMl90IGdPdmVyVGVtcFNlbnQgPSAwOwojZW5kaWYKCnZvaWQgbm90aWZ5VGhlcm1hbFJvb3REb21haW4odW5zaWduZWQgbGV2ZWwpIHsKI2lmIGRlZmluZWQoWE5VX1RBUkdFVF9PU19PU1gpICYmIFhOVV9UQVJHRVRfT1NfT1NYCiAgICBJT1BNcm9vdERvbWFpbiAqcm9vdCA9IElPU2VydmljZTo6Z2V0UE1Sb290RG9tYWluKCk7CiAgICBpZiAoIXJvb3QgfHwgIWdMb2NrKSByZXR1cm47CiAgICBjb25zdCB1aW50MzJfdCByYXdJb3BtID0gdGhlcm1hbF9sZXZlbF9pb3BtX3dhcm5pbmcobGV2ZWwpOwogICAgdWludDY0X3Qgbm93TnMgPSAwOwogICAgYWJzb2x1dGV0aW1lX3RvX25hbm9zZWNvbmRzKG1hY2hfYWJzb2x1dGVfdGltZSgpLCAmbm93TnMpOwoKICAgIGJvb2wgc2hvdWxkTm90aWZ5ID0gZmFsc2U7CiAgICB1aW50MzJfdCBub3RpZnlWYWwgPSAwOwogICAgaW50MzJfdCBwcmV2VmFsID0gLTE7CiAgICBJT0xvY2tMb2NrKGdMb2NrKTsKICAgIHByZXZWYWwgPSBnSW9wbU5vdGlmaWVkVmFsOwogICAgdWludDMyX3QgZWZmZWN0aXZlVmFsID0gcmF3SW9wbTsKICAgIGlmIChyYXdJb3BtID4gMHUpIHsKICAgICAgICBnSW9wbUNsZWFyUGVuZGluZyA9IGZhbHNlOwogICAgICAgIGdJb3BtQ2xlYXJTaW5jZU5zID0gMDsKICAgIH0gZWxzZSBpZiAocHJldlZhbCA+IDApIHsKICAgICAgICBpZiAoIWdJb3BtQ2xlYXJQZW5kaW5nKSB7CiAgICAgICAgICAgIGdJb3BtQ2xlYXJQZW5kaW5nID0gdHJ1ZTsKICAgICAgICAgICAgZ0lvcG1DbGVhclNpbmNlTnMgPSBub3dOczsKICAgICAgICAgICAgZWZmZWN0aXZlVmFsID0gc3RhdGljX2Nhc3Q8dWludDMyX3Q+KHByZXZWYWwpOwogICAgICAgIH0gZWxzZSBpZiAobm93TnMgPj0gZ0lvcG1DbGVhclNpbmNlTnMgJiYgKG5vd05zIC0gZ0lvcG1DbGVhclNpbmNlTnMpID49IGtJb3BtQ2xlYXJIb2xkTnMpIHsKICAgICAgICAgICAgZ0lvcG1DbGVhclBlbmRpbmcgPSBmYWxzZTsKICAgICAgICAgICAgZ0lvcG1DbGVhclNpbmNlTnMgPSAwOwogICAgICAgICAgICBlZmZlY3RpdmVWYWwgPSAwdTsKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBlZmZlY3RpdmVWYWwgPSBzdGF0aWNfY2FzdDx1aW50MzJfdD4ocHJldlZhbCk7CiAgICAgICAgfQogICAgfSBlbHNlIHsKICAgICAgICBnSW9wbUNsZWFyUGVuZGluZyA9IGZhbHNlOwogICAgICAgIGdJb3BtQ2xlYXJTaW5jZU5zID0gMDsKICAgIH0KICAgIGlmIChzdGF0aWNfY2FzdDxpbnQzMl90PihlZmZlY3RpdmVWYWwpICE9IHByZXZWYWwpIHsKICAgICAgICBzaG91bGROb3RpZnkgPSB0cnVlOwogICAgICAgIG5vdGlmeVZhbCA9IGVmZmVjdGl2ZVZhbDsKICAgICAgICBnSW9wbU5vdGlmaWVkVmFsID0gc3RhdGljX2Nhc3Q8aW50MzJfdD4oZWZmZWN0aXZlVmFsKTsKICAgIH0KICAgIElPTG9ja1VubG9jayhnTG9jayk7CgogICAgaWYgKHNob3VsZE5vdGlmeSkgewogICAgICAgIGNvbnN0IE9TU3ltYm9sICpldmVudCA9IE9TU3ltYm9sOjp3aXRoQ1N0cmluZyhrSU9QTVRoZXJtYWxMZXZlbFdhcm5pbmdLZXkpOwogICAgICAgIGlmIChldmVudCkgewogICAgICAgICAgICByb290LT5zeXN0ZW1Qb3dlckV2ZW50T2NjdXJyZWQoZXZlbnQsIG5vdGlmeVZhbCk7CiAgICAgICAgICAgIGV2ZW50LT5yZWxlYXNlKCk7CiAgICAgICAgICAgIElPTG9nKCJzaGVuZyB0aGVybWFsOiBwcmVzc3VyZSBsZXZlbCAldSAoJXMpIC0+IGlvcG0gJXVcbiIsIGxldmVsLAogICAgICAgICAgICAgICAgICBsZXZlbCA8IDUgPyB0aGVybWFsX2xldmVsX25hbWVbbGV2ZWxdIDogIj8iLCBub3RpZnlWYWwpOwogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIElPTG9ja0xvY2soZ0xvY2spOwogICAgICAgICAgICBpZiAoZ0lvcG1Ob3RpZmllZFZhbCA9PSBzdGF0aWNfY2FzdDxpbnQzMl90Pihub3RpZnlWYWwpKSBnSW9wbU5vdGlmaWVkVmFsID0gcHJldlZhbDsKICAgICAgICAgICAgSU9Mb2NrVW5sb2NrKGdMb2NrKTsKICAgICAgICB9CiAgICB9CiAgICBpZiAobGV2ZWwgPT0gVEhFUk1BTF9MRVZFTF9TTEVFUElORykgewogICAgICAgIGlmIChfX2F0b21pY19leGNoYW5nZV9uKCZnT3ZlclRlbXBTZW50LCAxdSwgX19BVE9NSUNfQUNRX1JFTCkgPT0gMHUpIHsKICAgICAgICAgICAgSU9Mb2coInNoZW5nIHRoZXJtYWw6IHN1c3RhaW5lZCBjcml0aWNhbCBvdmVydGVtcCwgcmVxdWVzdGluZyBrSU9QTU92ZXJUZW1wXG4iKTsKICAgICAgICAgICAgcm9vdC0+cmVjZWl2ZVBvd2VyTm90aWZpY2F0aW9uKGtJT1BNT3ZlclRlbXApOwogICAgICAgIH0KICAgIH0gZWxzZSB7CiAgICAgICAgX19hdG9taWNfc3RvcmVfbigmZ092ZXJUZW1wU2VudCwgMHUsIF9fQVRPTUlDX1JFTEVBU0UpOwogICAgfQojZWxzZQogICAgKHZvaWQpbGV2ZWw7CiNlbmRpZgp9CgovLyBUaGUgbGV2ZWwgbm93LiBDYWxsZWQgd2l0aCBnTG9jayBoZWxkLgp1bnNpZ25lZCBjdXJyZW50TGV2ZWwoYm9vbCBzYW1wbGVQcm9iZSkgewogICAgY29uc3QgdWludDY0X3Qgbm93ID0gbWFjaF9hYnNvbHV0ZV90aW1lKCk7CiAgICBpZiAoZ0xldmVsLnJvdW5kcyAmJiBub3cgLSBnTGFzdEFicyA8IGdNaW5JbnRlcnZhbEFicykgcmV0dXJuIGdMZXZlbC5sZXZlbDsKICAgIGdMYXN0QWJzID0gbm93OwogICAgdWludDY0X3Qgbm93TnMgPSAwOwogICAgYWJzb2x1dGV0aW1lX3RvX25hbm9zZWNvbmRzKG5vdywgJm5vd05zKTsKICAgIGludDMyX3QgZ3JvdXBzW1RIRVJNQUxfR1JPVVBTXTsKICAgIGZvciAodW5zaWduZWQgZyA9IDA7IGcgPCBUSEVSTUFMX0dST1VQUzsgKytnKSBncm91cHNbZ10gPSBUSEVSTUFMX05PTkU7CiAgICBib29sIHNhbXBsZWQgPSBmYWxzZTsKICAgIHVpbnQzMl90IHNhbXBsZXMgPSAwOwogICAgaWYgKCZuYXRpdmVfdGhlcm1hbF9pbmZvWzBdICYmICZuYXRpdmVfdGhlcm1hbF9ub3dbMF0pIHsKICAgICAgICBpZiAoc2FtcGxlUHJvYmUgJiYgc2hlbmdfdGhlcm1hbF9zYW1wbGUpIHNoZW5nX3RoZXJtYWxfc2FtcGxlKCk7CiAgICAgICAgc2FtcGxlZCA9IG5hdGl2ZV90aGVybWFsX2luZm9bMF0gPT0gMjsKICAgICAgICBzYW1wbGVzID0gbmF0aXZlX3RoZXJtYWxfaW5mb1sxXTsKICAgICAgICBpZiAoc2FtcGxlZCkgZm9yICh1bnNpZ25lZCBnID0gMDsgZyA8IFRIRVJNQUxfR1JPVVBTOyArK2cpIGdyb3Vwc1tnXSA9IG5hdGl2ZV90aGVybWFsX25vd1tnXTsKICAgIH0KICAgIHRoZXJtYWxfbGV2ZWxfZXh0X2lucHV0IGV4dEluID0ge1RIRVJNQUxfTk9ORSwgVEhFUk1BTF9OT05FLCBub3dOc307CiAgICBpZiAoJm5hdGl2ZV9iYXR0ZXJ5X3N0YXRzWzBdKSB7CiAgICAgICAgZXh0SW4uYmF0dF9tYyA9IHRoZXJtYWxfbGV2ZWxfYmF0dF9tY19mcm9tX3N0YXRzKAogICAgICAgICAgICBuYXRpdmVfYmF0dGVyeV9zdGF0c1swXSwgbmF0aXZlX2JhdHRlcnlfc3RhdHNbNV0sIG5hdGl2ZV9iYXR0ZXJ5X3N0YXRzWzRdKTsKICAgIH0KICAgIGlmICgmbmF0aXZlX2NoYXJnZXJfc3RhdHNbMF0pIHsKICAgICAgICBleHRJbi5jaGFyZ2VyX2xldmVsID0gdGhlcm1hbF9sZXZlbF9jaGFyZ2VyX2Zyb21fc3RhdHMobmF0aXZlX2NoYXJnZXJfc3RhdHNbMTBdKTsKICAgIH0KICAgIGNvbnN0IHVuc2lnbmVkIGxldmVsID0gdGhlcm1hbF9sZXZlbF9zdGVwX211bHRpKCZnTGV2ZWwsICZnRXh0LCBncm91cHMsIHNhbXBsZWQsIHNhbXBsZXMsICZleHRJbik7CiAgICBfX2F0b21pY19zdG9yZV9uKCZzaGVuZ190aGVybWFsX3ByZXNzdXJlX2xldmVsLCBsZXZlbCwgX19BVE9NSUNfUkVMRUFTRSk7CiAgICByZXR1cm4gbGV2ZWw7Cn0KfSAgLy8gbmFtZXNwYWNlCgpjbGFzcyBBcHBsZVNNQ1NlbnNvckRpc3BhdGNoZXIgOiBwdWJsaWMgSU9TZXJ2aWNlIHsKICAgIE9TRGVjbGFyZURlZmF1bHRTdHJ1Y3RvcnMoQXBwbGVTTUNTZW5zb3JEaXNwYXRjaGVyKQpwdWJsaWM6CiAgICBib29sIHB1Ymxpc2goKSB7CiAgICAgICAgc2V0UHJvcGVydHkoIklPVXNlckNsaWVudENsYXNzIiwgIkFwcGxlU01DU2Vuc29yRGlzcGF0Y2hlclVzZXJDbGllbnQiKTsKICAgICAgICByZWdpc3RlclNlcnZpY2UoKTsKICAgICAgICByZXR1cm4gdHJ1ZTsKICAgIH0KfTsKT1NEZWZpbmVNZXRhQ2xhc3NBbmRTdHJ1Y3RvcnMoQXBwbGVTTUNTZW5zb3JEaXNwYXRjaGVyLCBJT1NlcnZpY2UpCgpjbGFzcyBBcHBsZVNNQ1NlbnNvckRpc3BhdGNoZXJVc2VyQ2xpZW50IDogcHVibGljIElPVXNlckNsaWVudCB7CiAgICBPU0RlY2xhcmVEZWZhdWx0U3RydWN0b3JzKEFwcGxlU01DU2Vuc29yRGlzcGF0Y2hlclVzZXJDbGllbnQpCiAgICBpbnQzMl90IHBpZCA9IDA7CgogICAgc3RhdGljIElPUmV0dXJuIHNDb3VudChPU09iamVjdCAqLCB2b2lkICosIElPRXh0ZXJuYWxNZXRob2RBcmd1bWVudHMgKmFyZ3MpIHsKICAgICAgICBhcmdzLT5zY2FsYXJPdXRwdXRbMF0gPSBUSEVSTUFMX0xFVkVMX0tFWVM7CiAgICAgICAgSU9Mb2NrTG9jayhnTG9jayk7CiAgICAgICAgZ1VzZS5jb3VudHMrKzsKICAgICAgICBJT0xvY2tVbmxvY2soZ0xvY2spOwogICAgICAgIHJldHVybiBrSU9SZXR1cm5TdWNjZXNzOwogICAgfQogICAgc3RhdGljIElPUmV0dXJuIHNLZXlzKE9TT2JqZWN0ICosIHZvaWQgKiwgSU9FeHRlcm5hbE1ldGhvZEFyZ3VtZW50cyAqYXJncykgewogICAgICAgIGlmICghYXJncy0+c3RydWN0dXJlT3V0cHV0KSByZXR1cm4ga0lPUmV0dXJuQmFkQXJndW1lbnQ7CiAgICAgICAgdWludDMyX3Qga2V5c1tUSEVSTUFMX0xFVkVMX1NMT1RTXTsKICAgICAgICB0aGVybWFsX2xldmVsX2ZpbGxfa2V5cyhrZXlzKTsKICAgICAgICBtZW1jcHkoYXJncy0+c3RydWN0dXJlT3V0cHV0LCBrZXlzLCBzaXplb2Yga2V5cyk7CiAgICAgICAgSU9Mb2NrTG9jayhnTG9jayk7CiAgICAgICAgZ1VzZS5saXN0cysrOwogICAgICAgIElPTG9ja1VubG9jayhnTG9jayk7CiAgICAgICAgcmV0dXJuIGtJT1JldHVyblN1Y2Nlc3M7CiAgICB9CiAgICBzdGF0aWMgSU9SZXR1cm4gc1ZhbHVlcyhPU09iamVjdCAqdGFyZ2V0LCB2b2lkICosIElPRXh0ZXJuYWxNZXRob2RBcmd1bWVudHMgKmFyZ3MpIHsKICAgICAgICBpZiAoIWFyZ3MtPnN0cnVjdHVyZU91dHB1dCkgcmV0dXJuIGtJT1JldHVybkJhZEFyZ3VtZW50OwogICAgICAgIHVpbnQzMl90IHZhbHVlc1tUSEVSTUFMX0xFVkVMX1NMT1RTXTsKICAgICAgICBJT0xvY2tMb2NrKGdMb2NrKTsKICAgICAgICBjb25zdCB1bnNpZ25lZCBsZXZlbCA9IGN1cnJlbnRMZXZlbCh0cnVlKTsKICAgICAgICB0aGVybWFsX2xldmVsX2ZpbGxfdmFsdWVzKHZhbHVlcywgbGV2ZWwpOwogICAgICAgIHRoZXJtYWxfbGV2ZWxfdXNlX3JlYWQoJmdVc2UsIHN0YXRpY19jYXN0PEFwcGxlU01DU2Vuc29yRGlzcGF0Y2hlclVzZXJDbGllbnQgKj4odGFyZ2V0KS0+cGlkKTsKICAgICAgICBJT0xvY2tVbmxvY2soZ0xvY2spOwogICAgICAgIG5vdGlmeVRoZXJtYWxSb290RG9tYWluKGxldmVsKTsKICAgICAgICBtZW1jcHkoYXJncy0+c3RydWN0dXJlT3V0cHV0LCB2YWx1ZXMsIHNpemVvZiB2YWx1ZXMpOwogICAgICAgIHJldHVybiBrSU9SZXR1cm5TdWNjZXNzOwogICAgfQogICAgLy8gVGhlIG9yaWdpbmFsIHdyaXRlcyB0aGUgcmVxdWVzdCdzIGtleXMgdG8gdGhlIFNNQy4gVGhlcmUgaXMgbm9uZTogdGhlIHJlcXVlc3QgaXMgY2hlY2tlZCwgY291bnRlZCBhbmQgZHJvcHBlZC4KICAgIHN0YXRpYyBJT1JldHVybiBzV3JpdGUoT1NPYmplY3QgKiwgdm9pZCAqLCBJT0V4dGVybmFsTWV0aG9kQXJndW1lbnRzICphcmdzKSB7CiAgICAgICAgaWYgKCFhcmdzLT5zdHJ1Y3R1cmVJbnB1dCkgcmV0dXJuIGtJT1JldHVybkJhZEFyZ3VtZW50OwogICAgICAgIElPTG9ja0xvY2soZ0xvY2spOwogICAgICAgIGNvbnN0IGludCBnb29kID0gdGhlcm1hbF9sZXZlbF91c2Vfd3JpdGUoJmdVc2UsIHN0YXRpY19jYXN0PGNvbnN0IHVpbnQ4X3QgKj4oYXJncy0+c3RydWN0dXJlSW5wdXQpKTsKICAgICAgICBJT0xvY2tVbmxvY2soZ0xvY2spOwogICAgICAgIHJldHVybiBnb29kID8ga0lPUmV0dXJuU3VjY2VzcyA6IGtJT1JldHVybkJhZEFyZ3VtZW50OwogICAgfQoKcHVibGljOgogICAgLy8gVGhlIG9yaWdpbmFsJ3MgY2hlY2sgKEFwcGxlU01DU2Vuc29yRGlzcGF0Y2hlclVzZXJDbGllbnQ6OmluaXRXaXRoVGFzayk6IHRoZSBlbnRpdGxlbWVudCBtdXN0IGJlIHRoZSBib29sZWFuIHRydWUuCiAgICBib29sIGluaXRXaXRoVGFzayh0YXNrX3QgdGFzaywgdm9pZCAqc2VjdXJpdHksIFVJbnQzMiB0eXBlKSBvdmVycmlkZSB7CiAgICAgICAgT1NPYmplY3QgKmVudGl0bGVtZW50ID0gY29weUNsaWVudEVudGl0bGVtZW50KHRhc2ssIFRIRVJNQUxfTEVWRUxfRU5USVRMRU1FTlQpOwogICAgICAgIGNvbnN0IGJvb2wgZW50aXRsZWQgPSBlbnRpdGxlbWVudCA9PSBrT1NCb29sZWFuVHJ1ZTsKICAgICAgICBPU1NhZmVSZWxlYXNlTlVMTChlbnRpdGxlbWVudCk7CiAgICAgICAgaWYgKCFlbnRpdGxlZCkgewogICAgICAgICAgICBJT0xvY2tMb2NrKGdMb2NrKTsKICAgICAgICAgICAgZ1VzZS5yZWZ1c2VkKys7CiAgICAgICAgICAgIElPTG9ja1VubG9jayhnTG9jayk7CiAgICAgICAgICAgIHJldHVybiBmYWxzZTsKICAgICAgICB9CiAgICAgICAgaWYgKCFJT1VzZXJDbGllbnQ6OmluaXRXaXRoVGFzayh0YXNrLCBzZWN1cml0eSwgdHlwZSkpIHJldHVybiBmYWxzZTsKICAgICAgICBwaWQgPSBwcm9jX3NlbGZwaWQoKTsKICAgICAgICByZXR1cm4gdHJ1ZTsKICAgIH0KICAgIGJvb2wgc3RhcnQoSU9TZXJ2aWNlICpwcm92aWRlcikgb3ZlcnJpZGUgewogICAgICAgIGlmICghT1NEeW5hbWljQ2FzdChBcHBsZVNNQ1NlbnNvckRpc3BhdGNoZXIsIHByb3ZpZGVyKSB8fCAhSU9Vc2VyQ2xpZW50OjpzdGFydChwcm92aWRlcikpIHJldHVybiBmYWxzZTsKICAgICAgICBzZXRQcm9wZXJ0eShrSU9Vc2VyQ2xpZW50RGVmYXVsdExvY2tpbmdLZXksIGtPU0Jvb2xlYW5UcnVlKTsgICAvLyBhcyB0aGUgb3JpZ2luYWw6IG9uZSBleHRlcm5hbCBtZXRob2QgYXQgYSB0aW1lCiAgICAgICAgSU9Mb2NrTG9jayhnTG9jayk7CiAgICAgICAgZ1VzZS5vcGVucysrOwogICAgICAgIElPTG9ja1VubG9jayhnTG9jayk7CiAgICAgICAgcmV0dXJuIHRydWU7CiAgICB9CiAgICBJT1JldHVybiBjbGllbnRDbG9zZSgpIG92ZXJyaWRlIHsKICAgICAgICBJT0xvY2tMb2NrKGdMb2NrKTsKICAgICAgICBnVXNlLmNsb3NlcysrOwogICAgICAgIElPTG9ja1VubG9jayhnTG9jayk7CiAgICAgICAgdGVybWluYXRlKCk7CiAgICAgICAgcmV0dXJuIGtJT1JldHVyblN1Y2Nlc3M7CiAgICB9CiAgICAvLyBUaGUgb3JpZ2luYWwncyB0YWJsZSBmb3Igc2VsZWN0b3JzIDAgdG8gMzogdGhlIGV4YWN0IHNjYWxhciBjb3VudHMgYW5kIHN0cnVjdHVyZSBzaXplcywgY2hlY2tlZCBieSBJT1VzZXJDbGllbnQ6OmV4dGVybmFsTWV0aG9kLgogICAgSU9SZXR1cm4gZXh0ZXJuYWxNZXRob2QodWludDMyX3Qgc2VsZWN0b3IsIElPRXh0ZXJuYWxNZXRob2RBcmd1bWVudHMgKmFyZ3MsIElPRXh0ZXJuYWxNZXRob2REaXNwYXRjaCAqLCBPU09iamVjdCAqLCB2b2lkICopIG92ZXJyaWRlIHsKICAgICAgICBzdGF0aWMgY29uc3QgSU9FeHRlcm5hbE1ldGhvZERpc3BhdGNoIG1ldGhvZHNbVEhFUk1BTF9MRVZFTF9TRUxFQ1RPUlNdID0gewogICAgICAgICAgICB7JkFwcGxlU01DU2Vuc29yRGlzcGF0Y2hlclVzZXJDbGllbnQ6OnNDb3VudCwgMCwgMCwgMSwgMH0sCiAgICAgICAgICAgIHsmQXBwbGVTTUNTZW5zb3JEaXNwYXRjaGVyVXNlckNsaWVudDo6c0tleXMsIDAsIDAsIDAsIFRIRVJNQUxfTEVWRUxfQVJSQVlfQllURVN9LAogICAgICAgICAgICB7JkFwcGxlU01DU2Vuc29yRGlzcGF0Y2hlclVzZXJDbGllbnQ6OnNWYWx1ZXMsIDAsIDAsIDAsIFRIRVJNQUxfTEVWRUxfQVJSQVlfQllURVN9LAogICAgICAgICAgICB7JkFwcGxlU01DU2Vuc29yRGlzcGF0Y2hlclVzZXJDbGllbnQ6OnNXcml0ZSwgMCwgVEhFUk1BTF9MRVZFTF9XUklURV9CWVRFUywgMCwgMH0sCiAgICAgICAgfTsKICAgICAgICBpZiAoc2VsZWN0b3IgPj0gVEhFUk1BTF9MRVZFTF9TRUxFQ1RPUlMpIHsKICAgICAgICAgICAgSU9Mb2NrTG9jayhnTG9jayk7CiAgICAgICAgICAgIGdVc2UudW5zdXBwb3J0ZWQrKzsKICAgICAgICAgICAgZ1VzZS5sYXN0X3Vuc3VwcG9ydGVkID0gc2VsZWN0b3I7CiAgICAgICAgICAgIElPTG9ja1VubG9jayhnTG9jayk7CiAgICAgICAgICAgIHJldHVybiBrSU9SZXR1cm5VbnN1cHBvcnRlZDsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIElPVXNlckNsaWVudDo6ZXh0ZXJuYWxNZXRob2Qoc2VsZWN0b3IsIGFyZ3MsIGNvbnN0X2Nhc3Q8SU9FeHRlcm5hbE1ldGhvZERpc3BhdGNoICo+KCZtZXRob2RzW3NlbGVjdG9yXSksIHRoaXMsIG51bGxwdHIpOwogICAgfQp9OwpPU0RlZmluZU1ldGFDbGFzc0FuZFN0cnVjdG9ycyhBcHBsZVNNQ1NlbnNvckRpc3BhdGNoZXJVc2VyQ2xpZW50LCBJT1VzZXJDbGllbnQpCgpleHRlcm4gIkMiIHZvaWQgc2hlbmdfdGhlcm1hbF9sZXZlbF9wcm9iZSh2b2lkKSB7CiAgICB1bnNpZ25lZCBtb2RlID0gMDsKICAgIFBFX3BhcnNlX2Jvb3RfYXJnbigidGhlcm1hbC1sZXZlbCIsICZtb2RlLCBzaXplb2YgbW9kZSk7CiAgICBpZiAobW9kZSAhPSAxIHx8IG5hdGl2ZV90aGVybWFsX2xldmVsX3N0YXRlKSByZXR1cm47CiAgICB0aGVybWFsX2xldmVsX2luaXQoJmdMZXZlbCk7CiAgICB0aGVybWFsX2xldmVsX2V4dF9pbml0KCZnRXh0KTsKI2lmIGRlZmluZWQoWE5VX1RBUkdFVF9PU19PU1gpICYmIFhOVV9UQVJHRVRfT1NfT1NYCiAgICBnSW9wbU5vdGlmaWVkVmFsID0gLTE7CiAgICBnSW9wbUNsZWFyUGVuZGluZyA9IGZhbHNlOwogICAgZ0lvcG1DbGVhclNpbmNlTnMgPSAwOwogICAgX19hdG9taWNfc3RvcmVfbigmZ092ZXJUZW1wU2VudCwgMHUsIF9fQVRPTUlDX1JFTEVBU0UpOwojZW5kaWYKICAgIF9fYXRvbWljX3N0b3JlX24oJnNoZW5nX3RoZXJtYWxfcHJlc3N1cmVfbGV2ZWwsIFRIRVJNQUxfTEVWRUxfTk9NSU5BTCwgX19BVE9NSUNfUkVMRUFTRSk7CiAgICAvLyBXaXRob3V0IHJlYWRpbmdzIHRoZXJlIGlzIG5vdGhpbmcgdG8gc2F5OiB0aGUgbGV2ZWwgc3RheXMgdW53cml0dGVuLCBhcyB3aXRob3V0IHRoaXMgZmlsZS4KICAgIGlmICghc2hlbmdfdGhlcm1hbF9zYW1wbGUgfHwgISZuYXRpdmVfdGhlcm1hbF9pbmZvWzBdIHx8ICEmbmF0aXZlX3RoZXJtYWxfbm93WzBdIHx8IChuYXRpdmVfdGhlcm1hbF9pbmZvWzBdICE9IDEgJiYgbmF0aXZlX3RoZXJtYWxfaW5mb1swXSAhPSAyKSkgewogICAgICAgIG5hdGl2ZV90aGVybWFsX2xldmVsX3N0YXRlID0gLTE7CiAgICAgICAgcmV0dXJuOwogICAgfQogICAgbmFub3NlY29uZHNfdG9fYWJzb2x1dGV0aW1lKGtNaW5JbnRlcnZhbE5zLCAmZ01pbkludGVydmFsQWJzKTsKICAgIGdMb2NrID0gSU9Mb2NrQWxsb2MoKTsKICAgIGlmICghZ0xvY2spIHtuYXRpdmVfdGhlcm1hbF9sZXZlbF9zdGF0ZSA9IC0yOyByZXR1cm47fQogICAgLy8gVGhlIGNsYXNzIG5hbWVzIGFyZSBBcHBsZSdzLiBUaGV5IG11c3QgYmUgZnJlZTogdGhlIG9yaWdpbmFsIGtleHQgaXMgbm90IGluIHRoZSBpbWFnZSwgYW5kIG5vdGhpbmcgcmFuIHRoZSBpbml0aWFsaXplciBiZWZvcmUuCiAgICBzdGF0aWMgY29uc3QgY2hhciAqY29uc3Qga0NsYXNzTmFtZXNbMl0gPSB7IkFwcGxlU01DU2Vuc29yRGlzcGF0Y2hlciIsICJBcHBsZVNNQ1NlbnNvckRpc3BhdGNoZXJVc2VyQ2xpZW50In07CiAgICBmb3IgKGNvbnN0IGNoYXIgKm5hbWUgOiBrQ2xhc3NOYW1lcykgewogICAgICAgIGNvbnN0IE9TU3ltYm9sICpzeW1ib2wgPSBPU1N5bWJvbDo6d2l0aENTdHJpbmcobmFtZSk7CiAgICAgICAgY29uc3QgYm9vbCB0YWtlbiA9IHN5bWJvbCAmJiBPU01ldGFDbGFzczo6Z2V0TWV0YUNsYXNzV2l0aE5hbWUoc3ltYm9sKTsKICAgICAgICBPU1NhZmVSZWxlYXNlTlVMTChzeW1ib2wpOwogICAgICAgIGlmICh0YWtlbikge25hdGl2ZV90aGVybWFsX2xldmVsX3N0YXRlID0gLTEyOyByZXR1cm47fQogICAgfQogICAgdm9pZCAqaGFuZGxlID0gT1NNZXRhQ2xhc3M6OnByZU1vZExvYWQoZ19rZXJuZWxfa21vZF9pbmZvLm5hbWUpOwogICAgaWYgKCFoYW5kbGUpIHtuYXRpdmVfdGhlcm1hbF9sZXZlbF9zdGF0ZSA9IC0xMDsgcmV0dXJuO30KICAgIHNoZW5nX3RoZXJtYWxfbGV2ZWxfc3RhdGljX2luaXQoKTsKICAgIGlmIChPU01ldGFDbGFzczo6cG9zdE1vZExvYWQoaGFuZGxlKSkge25hdGl2ZV90aGVybWFsX2xldmVsX3N0YXRlID0gLTExOyByZXR1cm47fQogICAgSU9Mb2NrTG9jayhnTG9jayk7CiAgICBjb25zdCB1bnNpZ25lZCBpbml0aWFsTGV2ZWwgPSBjdXJyZW50TGV2ZWwodHJ1ZSk7CiAgICBJT0xvY2tVbmxvY2soZ0xvY2spOwogICAgbm90aWZ5VGhlcm1hbFJvb3REb21haW4oaW5pdGlhbExldmVsKTsKICAgIEFwcGxlU01DU2Vuc29yRGlzcGF0Y2hlciAqc2VydmljZSA9IE9TVHlwZUFsbG9jKEFwcGxlU01DU2Vuc29yRGlzcGF0Y2hlcik7CiAgICBpZiAoIXNlcnZpY2UgfHwgIXNlcnZpY2UtPmluaXQoKSkgewogICAgICAgIE9TU2FmZVJlbGVhc2VOVUxMKHNlcnZpY2UpOwogICAgICAgIG5hdGl2ZV90aGVybWFsX2xldmVsX3N0YXRlID0gLTI7CiAgICAgICAgcmV0dXJuOwogICAgfQogICAgaWYgKCFzZXJ2aWNlLT5hdHRhY2goSU9TZXJ2aWNlOjpnZXRQbGF0Zm9ybSgpKSkgewogICAgICAgIHNlcnZpY2UtPnJlbGVhc2UoKTsKICAgICAgICBuYXRpdmVfdGhlcm1hbF9sZXZlbF9zdGF0ZSA9IC0zOwogICAgICAgIHJldHVybjsKICAgIH0KICAgIGlmICghc2VydmljZS0+c3RhcnQoSU9TZXJ2aWNlOjpnZXRQbGF0Zm9ybSgpKSB8fCAhc2VydmljZS0+cHVibGlzaCgpKSB7CiAgICAgICAgc2VydmljZS0+ZGV0YWNoKElPU2VydmljZTo6Z2V0UGxhdGZvcm0oKSk7CiAgICAgICAgc2VydmljZS0+cmVsZWFzZSgpOwogICAgICAgIG5hdGl2ZV90aGVybWFsX2xldmVsX3N0YXRlID0gLTM7CiAgICAgICAgcmV0dXJuOwogICAgfQogICAgbmF0aXZlX3RoZXJtYWxfbGV2ZWxfc3RhdGUgPSAxOwogICAgc2VydmljZS0+cmVsZWFzZSgpOyAgIC8vIHRoZSBwbGF0Zm9ybSdzIGF0dGFjaG1lbnQga2VlcHMgaXQKfQoKZXh0ZXJuICJDIiB2b2lkIHNoZW5nX3RoZXJtYWxfbGV2ZWxfdGljayh2b2lkKSB7CiAgICBpZiAobmF0aXZlX3RoZXJtYWxfbGV2ZWxfc3RhdGUgIT0gMSB8fCAhZ0xvY2spIHJldHVybjsKICAgIGlmIChfX2F0b21pY19sb2FkX24oJnNoZW5nX3N5c3RlbV9zbGVlcGluZywgX19BVE9NSUNfQUNRVUlSRSkpIHJldHVybjsKICAgIElPTG9ja0xvY2soZ0xvY2spOwogICAgY29uc3QgdW5zaWduZWQgbGV2ZWwgPSBjdXJyZW50TGV2ZWwoZmFsc2UpOwogICAgSU9Mb2NrVW5sb2NrKGdMb2NrKTsKICAgIG5vdGlmeVRoZXJtYWxSb290RG9tYWluKGxldmVsKTsKfQoKLy8gVGhlIGJvb3QgbG9nJ3Mgcm93IChUaGVybWFsTGV2ZWwuaCB0aGVybWFsX2xldmVsX3JvdykuIFJldHVybnMgaXRzIGxlbmd0aCwgMCB3aGlsZSB0aGUgZmVhdHVyZSBpcyBvZmYuIFRoZSByb3cgaXMgcmVhZCB3aXRob3V0Ci8vIHRoZSBsb2NrOiBhIG51bWJlciBtYXkgYmUgb25lIHJlcXVlc3QgYmVoaW5kLgpleHRlcm4gIkMiIHVuc2lnbmVkIHNoZW5nX3RoZXJtYWxfbGV2ZWxfcm93KGNoYXIgKnJvdywgdW5zaWduZWQgc2l6ZSkgewogICAgaWYgKCFuYXRpdmVfdGhlcm1hbF9sZXZlbF9zdGF0ZSB8fCAhcm93IHx8IHNpemUgPCAyKSByZXR1cm4gMDsKICAgIHJldHVybiB0aGVybWFsX2xldmVsX3Jvdyhyb3csIHNpemUsIG5hdGl2ZV90aGVybWFsX2xldmVsX3N0YXRlLCAmZ0xldmVsLCAmZ1VzZSk7Cn0K
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// The board's temperatures as macOS's thermal pressure level, off by default. `thermal-level=1` publishes the service
+// thermalmonitord takes its level from, with the one key that carries it. It needs the temperature probe: `thermal=1`
+// (ThermalProbe.cpp) must be set as well, otherwise nothing is published and the row says st=-1.
+//
+// macOS has no thermal input on this board without it: the level is never written and stays nominal while the firmware lowers the
+// CPU clusters. thermalmonitord does not compute a level; it copies the value of the SMC key mTPL into the notification
+// com.apple.system.thermalpressurelevel. It does not read that key from AppleSMC but from a second service of the same kext,
+// AppleSMCSensorDispatcher, which it polls once a second (ThermalLevel.h has the protocol, the addresses it was read from, the
+// mapping and why). This file is that service: an IOService and a user client with Apple's class names, because the daemon matches
+// the service by class and its sandbox entitlement names the user client class. The original kext is not part of the image
+// (the profile's roots leave com.apple.driver.AppleSMC out), and the classes here register only with the boot argument.
+//
+// Only thermalmonitord uses this service: the name is in no other binary of the system volume or the shared cache, and on a Mac the
+// user client's only creator is thermalmonitord. AppleSMC itself, which powerd and many others open, is not published: thermalmonitord
+// keeps logging "Couldn't connect to smc!" for its sensor exchange and goes on.
+//
+// What a client gets: selector 0 the number of keys (1), selector 1 their codes (mTPL), selector 2 their values (the level, computed
+// at that moment, at most twice a second), selector 3 accepts a write request and does nothing with it. Any other key is simply not in
+// the list, which the daemon reads as "no such key" (-1). Selectors 4 to 6 of the original (three more SMC keys) and anything above
+// are unsupported. A caller must hold the entitlement the original requires, com.apple.private.smcsensor.user-access.
+#include <IOKit/IOService.h>
+#include <IOKit/IOUserClient.h>
+#include <IOKit/IOKitKeys.h>
+#include <IOKit/IOLib.h>
+#include <IOKit/IOLocks.h>
+#include <IOKit/IOPlatformExpert.h>
+#include <libkern/c++/OSSymbol.h>
+#include <kern/clock.h>
+#include <mach/kmod.h>
+#include <mach/mach_time.h>
+#include <pexpert/pexpert.h>
+#if defined(XNU_TARGET_OS_OSX) && XNU_TARGET_OS_OSX
+#include <IOKit/pwr_mgt/IOPM.h>
+#include <IOKit/pwr_mgt/RootDomain.h>
+#endif
+#include "ThermalLevel.h"
+
+extern kmod_info_t g_kernel_kmod_info;
+extern "C" {
+// ThermalProbe.cpp: [0] stage (2: sampled), [1] samples; the hottest sensor of each group at the last sample.
+extern volatile uint32_t native_thermal_info[9] __attribute__((weak_import));
+extern volatile int32_t native_thermal_now[THERMAL_GROUPS] __attribute__((weak_import));
+extern volatile int32_t native_battery_stats[16] __attribute__((weak_import));
+extern volatile int32_t native_charger_stats[16] __attribute__((weak_import));
+// Weak default (0) so static kernel linking succeeds when no sleep-state publisher is linked;
+// overridden automatically by a strong definition (e.g. ShengSleep.cpp) when present.
+volatile uint32_t sheng_system_sleeping __attribute__((weak)) = 0;
+void sheng_thermal_sample(void) __attribute__((weak_import));
+int proc_selfpid(void);
+// This file's classes: the build takes the initializer out of __mod_init_func, the probe runs it.
+void sheng_thermal_level_static_init(void) __asm__("__GLOBAL__sub_I_ThermalLevel.cpp");
+// 0 off, otherwise the row's st (ThermalLevel.h thermal_level_row).
+volatile int32_t native_thermal_level_state;
+// Live fused OSThermalPressureLevel (0..4) for thermal pressure consumers.
+volatile uint32_t sheng_thermal_pressure_level;
+void sheng_thermal_level_probe(void);
+void sheng_thermal_level_tick(void);
+unsigned sheng_thermal_level_row(char *row, unsigned size);
+}
+
+namespace {
+constexpr uint64_t kMinIntervalNs = 500 * 1000 * 1000ull;   // the daemon asks once a second; nobody makes the sensors be read faster
+IOLock *gLock;
+thermal_level_state gLevel;
+thermal_level_ext_state gExt;
+thermal_level_use gUse;
+uint64_t gLastAbs, gMinIntervalAbs;
+#if defined(XNU_TARGET_OS_OSX) && XNU_TARGET_OS_OSX
+constexpr uint64_t kIopmClearHoldNs = 10ull * NSEC_PER_SEC;
+int32_t gIopmNotifiedVal = -1;
+bool gIopmClearPending = false;
+uint64_t gIopmClearSinceNs = 0;
+volatile uint32_t gOverTempSent = 0;
+#endif
+
+void notifyThermalRootDomain(unsigned level) {
+#if defined(XNU_TARGET_OS_OSX) && XNU_TARGET_OS_OSX
+    IOPMrootDomain *root = IOService::getPMRootDomain();
+    if (!root || !gLock) return;
+    const uint32_t rawIopm = thermal_level_iopm_warning(level);
+    uint64_t nowNs = 0;
+    absolutetime_to_nanoseconds(mach_absolute_time(), &nowNs);
+
+    bool shouldNotify = false;
+    uint32_t notifyVal = 0;
+    int32_t prevVal = -1;
+    IOLockLock(gLock);
+    prevVal = gIopmNotifiedVal;
+    uint32_t effectiveVal = rawIopm;
+    if (rawIopm > 0u) {
+        gIopmClearPending = false;
+        gIopmClearSinceNs = 0;
+    } else if (prevVal > 0) {
+        if (!gIopmClearPending) {
+            gIopmClearPending = true;
+            gIopmClearSinceNs = nowNs;
+            effectiveVal = static_cast<uint32_t>(prevVal);
+        } else if (nowNs >= gIopmClearSinceNs && (nowNs - gIopmClearSinceNs) >= kIopmClearHoldNs) {
+            gIopmClearPending = false;
+            gIopmClearSinceNs = 0;
+            effectiveVal = 0u;
+        } else {
+            effectiveVal = static_cast<uint32_t>(prevVal);
+        }
+    } else {
+        gIopmClearPending = false;
+        gIopmClearSinceNs = 0;
+    }
+    if (static_cast<int32_t>(effectiveVal) != prevVal) {
+        shouldNotify = true;
+        notifyVal = effectiveVal;
+        gIopmNotifiedVal = static_cast<int32_t>(effectiveVal);
+    }
+    IOLockUnlock(gLock);
+
+    if (shouldNotify) {
+        const OSSymbol *event = OSSymbol::withCString(kIOPMThermalLevelWarningKey);
+        if (event) {
+            root->systemPowerEventOccurred(event, notifyVal);
+            event->release();
+            IOLog("sheng thermal: pressure level %u (%s) -> iopm %u\n", level,
+                  level < 5 ? thermal_level_name[level] : "?", notifyVal);
+        } else {
+            IOLockLock(gLock);
+            if (gIopmNotifiedVal == static_cast<int32_t>(notifyVal)) gIopmNotifiedVal = prevVal;
+            IOLockUnlock(gLock);
+        }
+    }
+    if (level == THERMAL_LEVEL_SLEEPING) {
+        if (__atomic_exchange_n(&gOverTempSent, 1u, __ATOMIC_ACQ_REL) == 0u) {
+            IOLog("sheng thermal: sustained critical overtemp, requesting kIOPMOverTemp\n");
+            root->receivePowerNotification(kIOPMOverTemp);
+        }
+    } else {
+        __atomic_store_n(&gOverTempSent, 0u, __ATOMIC_RELEASE);
+    }
+#else
+    (void)level;
+#endif
+}
+
+// The level now. Called with gLock held.
+unsigned currentLevel(bool sampleProbe) {
+    const uint64_t now = mach_absolute_time();
+    if (gLevel.rounds && now - gLastAbs < gMinIntervalAbs) return gLevel.level;
+    gLastAbs = now;
+    uint64_t nowNs = 0;
+    absolutetime_to_nanoseconds(now, &nowNs);
+    int32_t groups[THERMAL_GROUPS];
+    for (unsigned g = 0; g < THERMAL_GROUPS; ++g) groups[g] = THERMAL_NONE;
+    bool sampled = false;
+    uint32_t samples = 0;
+    if (&native_thermal_info[0] && &native_thermal_now[0]) {
+        if (sampleProbe && sheng_thermal_sample) sheng_thermal_sample();
+        sampled = native_thermal_info[0] == 2;
+        samples = native_thermal_info[1];
+        if (sampled) for (unsigned g = 0; g < THERMAL_GROUPS; ++g) groups[g] = native_thermal_now[g];
+    }
+    thermal_level_ext_input extIn = {THERMAL_NONE, THERMAL_NONE, nowNs};
+    if (&native_battery_stats[0]) {
+        extIn.batt_mc = thermal_level_batt_mc_from_stats(
+            native_battery_stats[0], native_battery_stats[5], native_battery_stats[4]);
+    }
+    if (&native_charger_stats[0]) {
+        extIn.charger_level = thermal_level_charger_from_stats(native_charger_stats[10]);
+    }
+    const unsigned level = thermal_level_step_multi(&gLevel, &gExt, groups, sampled, samples, &extIn);
+    __atomic_store_n(&sheng_thermal_pressure_level, level, __ATOMIC_RELEASE);
+    return level;
+}
+}  // namespace
+
+class AppleSMCSensorDispatcher : public IOService {
+    OSDeclareDefaultStructors(AppleSMCSensorDispatcher)
+public:
+    bool publish() {
+        setProperty("IOUserClientClass", "AppleSMCSensorDispatcherUserClient");
+        registerService();
+        return true;
+    }
+};
+OSDefineMetaClassAndStructors(AppleSMCSensorDispatcher, IOService)
+
+class AppleSMCSensorDispatcherUserClient : public IOUserClient {
+    OSDeclareDefaultStructors(AppleSMCSensorDispatcherUserClient)
+    int32_t pid = 0;
+
+    static IOReturn sCount(OSObject *, void *, IOExternalMethodArguments *args) {
+        args->scalarOutput[0] = THERMAL_LEVEL_KEYS;
+        IOLockLock(gLock);
+        gUse.counts++;
+        IOLockUnlock(gLock);
+        return kIOReturnSuccess;
+    }
+    static IOReturn sKeys(OSObject *, void *, IOExternalMethodArguments *args) {
+        if (!args->structureOutput) return kIOReturnBadArgument;
+        uint32_t keys[THERMAL_LEVEL_SLOTS];
+        thermal_level_fill_keys(keys);
+        memcpy(args->structureOutput, keys, sizeof keys);
+        IOLockLock(gLock);
+        gUse.lists++;
+        IOLockUnlock(gLock);
+        return kIOReturnSuccess;
+    }
+    static IOReturn sValues(OSObject *target, void *, IOExternalMethodArguments *args) {
+        if (!args->structureOutput) return kIOReturnBadArgument;
+        uint32_t values[THERMAL_LEVEL_SLOTS];
+        IOLockLock(gLock);
+        const unsigned level = currentLevel(true);
+        thermal_level_fill_values(values, level);
+        thermal_level_use_read(&gUse, static_cast<AppleSMCSensorDispatcherUserClient *>(target)->pid);
+        IOLockUnlock(gLock);
+        notifyThermalRootDomain(level);
+        memcpy(args->structureOutput, values, sizeof values);
+        return kIOReturnSuccess;
+    }
+    // The original writes the request's keys to the SMC. There is none: the request is checked, counted and dropped.
+    static IOReturn sWrite(OSObject *, void *, IOExternalMethodArguments *args) {
+        if (!args->structureInput) return kIOReturnBadArgument;
+        IOLockLock(gLock);
+        const int good = thermal_level_use_write(&gUse, static_cast<const uint8_t *>(args->structureInput));
+        IOLockUnlock(gLock);
+        return good ? kIOReturnSuccess : kIOReturnBadArgument;
+    }
+
+public:
+    // The original's check (AppleSMCSensorDispatcherUserClient::initWithTask): the entitlement must be the boolean true.
+    bool initWithTask(task_t task, void *security, UInt32 type) override {
+        OSObject *entitlement = copyClientEntitlement(task, THERMAL_LEVEL_ENTITLEMENT);
+        const bool entitled = entitlement == kOSBooleanTrue;
+        OSSafeReleaseNULL(entitlement);
+        if (!entitled) {
+            IOLockLock(gLock);
+            gUse.refused++;
+            IOLockUnlock(gLock);
+            return false;
+        }
+        if (!IOUserClient::initWithTask(task, security, type)) return false;
+        pid = proc_selfpid();
+        return true;
+    }
+    bool start(IOService *provider) override {
+        if (!OSDynamicCast(AppleSMCSensorDispatcher, provider) || !IOUserClient::start(provider)) return false;
+        setProperty(kIOUserClientDefaultLockingKey, kOSBooleanTrue);   // as the original: one external method at a time
+        IOLockLock(gLock);
+        gUse.opens++;
+        IOLockUnlock(gLock);
+        return true;
+    }
+    IOReturn clientClose() override {
+        IOLockLock(gLock);
+        gUse.closes++;
+        IOLockUnlock(gLock);
+        terminate();
+        return kIOReturnSuccess;
+    }
+    // The original's table for selectors 0 to 3: the exact scalar counts and structure sizes, checked by IOUserClient::externalMethod.
+    IOReturn externalMethod(uint32_t selector, IOExternalMethodArguments *args, IOExternalMethodDispatch *, OSObject *, void *) override {
+        static const IOExternalMethodDispatch methods[THERMAL_LEVEL_SELECTORS] = {
+            {&AppleSMCSensorDispatcherUserClient::sCount, 0, 0, 1, 0},
+            {&AppleSMCSensorDispatcherUserClient::sKeys, 0, 0, 0, THERMAL_LEVEL_ARRAY_BYTES},
+            {&AppleSMCSensorDispatcherUserClient::sValues, 0, 0, 0, THERMAL_LEVEL_ARRAY_BYTES},
+            {&AppleSMCSensorDispatcherUserClient::sWrite, 0, THERMAL_LEVEL_WRITE_BYTES, 0, 0},
+        };
+        if (selector >= THERMAL_LEVEL_SELECTORS) {
+            IOLockLock(gLock);
+            gUse.unsupported++;
+            gUse.last_unsupported = selector;
+            IOLockUnlock(gLock);
+            return kIOReturnUnsupported;
+        }
+        return IOUserClient::externalMethod(selector, args, const_cast<IOExternalMethodDispatch *>(&methods[selector]), this, nullptr);
+    }
+};
+OSDefineMetaClassAndStructors(AppleSMCSensorDispatcherUserClient, IOUserClient)
+
+extern "C" void sheng_thermal_level_probe(void) {
+    unsigned mode = 0;
+    PE_parse_boot_argn("thermal-level", &mode, sizeof mode);
+    if (mode != 1 || native_thermal_level_state) return;
+    thermal_level_init(&gLevel);
+    thermal_level_ext_init(&gExt);
+#if defined(XNU_TARGET_OS_OSX) && XNU_TARGET_OS_OSX
+    gIopmNotifiedVal = -1;
+    gIopmClearPending = false;
+    gIopmClearSinceNs = 0;
+    __atomic_store_n(&gOverTempSent, 0u, __ATOMIC_RELEASE);
+#endif
+    __atomic_store_n(&sheng_thermal_pressure_level, THERMAL_LEVEL_NOMINAL, __ATOMIC_RELEASE);
+    // Without readings there is nothing to say: the level stays unwritten, as without this file.
+    if (!sheng_thermal_sample || !&native_thermal_info[0] || !&native_thermal_now[0] || (native_thermal_info[0] != 1 && native_thermal_info[0] != 2)) {
+        native_thermal_level_state = -1;
+        return;
+    }
+    nanoseconds_to_absolutetime(kMinIntervalNs, &gMinIntervalAbs);
+    gLock = IOLockAlloc();
+    if (!gLock) {native_thermal_level_state = -2; return;}
+    // The class names are Apple's. They must be free: the original kext is not in the image, and nothing ran the initializer before.
+    static const char *const kClassNames[2] = {"AppleSMCSensorDispatcher", "AppleSMCSensorDispatcherUserClient"};
+    for (const char *name : kClassNames) {
+        const OSSymbol *symbol = OSSymbol::withCString(name);
+        const bool taken = symbol && OSMetaClass::getMetaClassWithName(symbol);
+        OSSafeReleaseNULL(symbol);
+        if (taken) {native_thermal_level_state = -12; return;}
+    }
+    void *handle = OSMetaClass::preModLoad(g_kernel_kmod_info.name);
+    if (!handle) {native_thermal_level_state = -10; return;}
+    sheng_thermal_level_static_init();
+    if (OSMetaClass::postModLoad(handle)) {native_thermal_level_state = -11; return;}
+    IOLockLock(gLock);
+    const unsigned initialLevel = currentLevel(true);
+    IOLockUnlock(gLock);
+    notifyThermalRootDomain(initialLevel);
+    AppleSMCSensorDispatcher *service = OSTypeAlloc(AppleSMCSensorDispatcher);
+    if (!service || !service->init()) {
+        OSSafeReleaseNULL(service);
+        native_thermal_level_state = -2;
+        return;
+    }
+    if (!service->attach(IOService::getPlatform())) {
+        service->release();
+        native_thermal_level_state = -3;
+        return;
+    }
+    if (!service->start(IOService::getPlatform()) || !service->publish()) {
+        service->detach(IOService::getPlatform());
+        service->release();
+        native_thermal_level_state = -3;
+        return;
+    }
+    native_thermal_level_state = 1;
+    service->release();   // the platform's attachment keeps it
+}
+
+extern "C" void sheng_thermal_level_tick(void) {
+    if (native_thermal_level_state != 1 || !gLock) return;
+    if (__atomic_load_n(&sheng_system_sleeping, __ATOMIC_ACQUIRE)) return;
+    IOLockLock(gLock);
+    const unsigned level = currentLevel(false);
+    IOLockUnlock(gLock);
+    notifyThermalRootDomain(level);
+}
+
+// The boot log's row (ThermalLevel.h thermal_level_row). Returns its length, 0 while the feature is off. The row is read without
+// the lock: a number may be one request behind.
+extern "C" unsigned sheng_thermal_level_row(char *row, unsigned size) {
+    if (!native_thermal_level_state || !row || size < 2) return 0;
+    return thermal_level_row(row, size, native_thermal_level_state, &gLevel, &gUse);
+}

@@ -1,1 +1,45 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJTdGFnZSBzaWduZWQgQmx1ZXRvb3RoIHNlcnZpY2VzIGFuZCBwaW5uZWQgZmlybXdhcmUgZm9yIHRoZSBleGlzdGluZyBEYXRhIGFkZG9uLiIiIgppbXBvcnQgYXJncGFyc2UKaW1wb3J0IGhhc2hsaWIKaW1wb3J0IGpzb24KaW1wb3J0IG9zCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgc3lzCgpyb290PVBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdCnBhcnNlcj1hcmdwYXJzZS5Bcmd1bWVudFBhcnNlcihkZXNjcmlwdGlvbj1fX2RvY19fKQpwYXJzZXIuYWRkX2FyZ3VtZW50KCdvdXRwdXQnLHR5cGU9UGF0aCkKcGFyc2VyLmFkZF9hcmd1bWVudCgndGFyZ2V0JyxjaG9pY2VzPSgnaW9zMjcnLCdtYWNvczI3JykpCnBhcnNlci5hZGRfYXJndW1lbnQoJy0tb3Mtcm9vdCcsdHlwZT1QYXRoLHJlcXVpcmVkPVRydWUpCnBhcnNlci5hZGRfYXJndW1lbnQoJy0tY29tcG9uZW50Jyx0eXBlPVBhdGgsaGVscD0ncmVzb2x2ZWQgUWNhQmx1ZXRvb3RoIGNoZWNrb3V0JykKcGFyc2VyLmFkZF9hcmd1bWVudCgnLS1maXJtd2FyZS1zb3VyY2UnLHR5cGU9UGF0aCxkZWZhdWx0PXJvb3QvJy5jYWNoZS9maXJtd2FyZS9xY2EnKQpwYXJzZXIuYWRkX2FyZ3VtZW50KCctLXBhZ2VzaXplJyxjaG9pY2VzPSgnNDA5NicsJzE2Mzg0JyksZGVmYXVsdD1vcy5lbnZpcm9uLmdldCgnVU5JWE5VX1BBR0VfU0laRScsJzE2Mzg0JykpCmFyZ3M9cGFyc2VyLnBhcnNlX2FyZ3MoKQpvdXQ9YXJncy5vdXRwdXQucmVzb2x2ZSgpO291dC5ta2RpcihwYXJlbnRzPVRydWUsZXhpc3Rfb2s9VHJ1ZSkKKG91dC8ncmVwb3J0Lmpzb24nKS51bmxpbmsobWlzc2luZ19vaz1UcnVlKQpjb21wb25lbnQ9KGFyZ3MuY29tcG9uZW50IG9yIFBhdGgob3MuZW52aXJvbi5nZXQoJ1FDQV9CTFVFVE9PVEhfRElSJyxyb290Lydkcml2ZXJzL1FjYUJsdWV0b290aCcpKSkucmVzb2x2ZSgpCmlmIG5vdCAoY29tcG9uZW50LydpbmNsdWRlL3FidC5oJykuaXNfZmlsZSgpOgogICAgcGFyc2VyLmVycm9yKCdRY2FCbHVldG9vdGggbW9kdWxlIGRpcmVjdG9yeSBtaXNzaW5nOiAnK3N0cihjb21wb25lbnQpKQp1c2VybGFuZD1vdXQvJ3VzZXJsYW5kJwpzdWJwcm9jZXNzLnJ1bihbc3lzLmV4ZWN1dGFibGUsY29tcG9uZW50Lyd0b29scy9idWlsZC11c2VybGFuZC5weScsdXNlcmxhbmQsCiAgICAgICAgICAgICAgICAnLS1ibHVldG9vdGhkJyxhcmdzLm9zX3Jvb3QvJ3Vzci9zYmluL2JsdWV0b290aGQnLCctLW9zJyxhcmdzLnRhcmdldCwKICAgICAgICAgICAgICAgICctLXBhZ2VzaXplJyxhcmdzLnBhZ2VzaXplXSxjaGVjaz1UcnVlKQpzdWJwcm9jZXNzLnJ1bihbc3lzLmV4ZWN1dGFibGUscm9vdC8nc2NyaXB0cy9zdGFnZS1ibHVldG9vdGgtZmlybXdhcmUucHknLG91dCwKICAgICAgICAgICAgICAgICctLXNvdXJjZScsYXJncy5maXJtd2FyZV9zb3VyY2UsJy0tZmV0Y2gnXSxjaGVjaz1UcnVlKQpmaXJtd2FyZT1qc29uLmxvYWRzKChvdXQvJ2JsdWV0b290aC1maXJtd2FyZS5qc29uJykucmVhZF90ZXh0KCkpCnJlcG9ydD1qc29uLmxvYWRzKCh1c2VybGFuZC8ncmVwb3J0Lmpzb24nKS5yZWFkX3RleHQoKSkKIyBUaGUga2VybmVsIHNob3dzIHRoZSB0d28gZGlyZWN0b3JpZXMgb3ZlciAvdXNyL3NiaW4gYW5kIC91c3IvbGliOiB0aGUgc3lzdGVtJ3Mgb3duIGxhdW5jaGQgam9icyBzdGFydCB0aGUgZGFlbW9uIGFuZCBCbHVlVG9vbAojIHRoZXJlLCBhbmQgdGhlIGRhZW1vbiBsb2FkcyB0aGUgbGlicmFyeSBmcm9tIGEgcGxhY2UgaXRzIHNhbmRib3ggbGV0cyBpdCBtYXAgY29kZSBmcm9tLgpuYW1lcz0oJ3NiaW4nLCdsaWInKSBpZiBhcmdzLnRhcmdldD09J21hY29zMjcnIGVsc2UgKCdibHVldG9vdGgtYmluJywnYmx1ZXRvb3RoLWxpYicpCnJlcG9ydFsnZGlyZWN0b3JpZXMnXT17bmFtZXNbMF06J3VzZXJsYW5kL2JpbicsbmFtZXNbMV06J3VzZXJsYW5kL2xpYicsCiAgICAgICAgICAgICAgICAgICAgICAgZmlybXdhcmVbJ2Zpcm13YXJlX3ByZWZpeCddOmZpcm13YXJlWydmaXJtd2FyZV9wcmVmaXgnXX0KcmVwb3J0WydmaXJtd2FyZSddPWZpcm13YXJlCiMgQSB1bmlxdWUgdXBwZXIgZW50cnkgbGV0cyB0aGUga2VybmVsIHZlcmlmeSB0aGUgZXhlY3V0YWJsZSB1bmlvbiBtb3VudC4KbWFya2VyPWRpY3QobmF0aXZlX2lucHV0X3NoYTI1Nj1yZXBvcnRbJ25hdGl2ZV9pbnB1dF9zaGEyNTYnXSwKICAgICAgICAgICAgZmlsZXM9e25hbWU6aXRlbVsnc2hhMjU2J10gZm9yIG5hbWUsaXRlbSBpbiByZXBvcnRbJ2ZpbGVzJ10uaXRlbXMoKX0pCih1c2VybGFuZC8nYmluL1FjYUJsdWV0b290aC5ydW50aW1lJykud3JpdGVfdGV4dChqc29uLmR1bXBzKG1hcmtlcixzb3J0X2tleXM9VHJ1ZSkrJ1xuJykKcmVwb3J0WydydW50aW1lX21hcmtlcl9zaGEyNTYnXT1oYXNobGliLnNoYTI1NigodXNlcmxhbmQvJ2Jpbi9RY2FCbHVldG9vdGgucnVudGltZScpLnJlYWRfYnl0ZXMoKSkuaGV4ZGlnZXN0KCkKKG91dC8ncmVwb3J0Lmpzb24nKS53cml0ZV90ZXh0KGpzb24uZHVtcHMocmVwb3J0LGluZGVudD0yKSsnXG4nKQpwcmludCgnU3RhZ2VkIEJsdWV0b290aCBydW50aW1lOiAnK3N0cihvdXQpKQo=
+#!/usr/bin/env python3
+"""Stage signed Bluetooth services and pinned firmware for the existing Data addon."""
+import argparse
+import hashlib
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+
+root=Path(__file__).resolve().parents[1]
+parser=argparse.ArgumentParser(description=__doc__)
+parser.add_argument('output',type=Path)
+parser.add_argument('target',choices=('ios27','macos27'))
+parser.add_argument('--os-root',type=Path,required=True)
+parser.add_argument('--component',type=Path,help='resolved QcaBluetooth checkout')
+parser.add_argument('--firmware-source',type=Path,default=root/'.cache/firmware/qca')
+parser.add_argument('--pagesize',choices=('4096','16384'),default=os.environ.get('UNIXNU_PAGE_SIZE','16384'))
+args=parser.parse_args()
+out=args.output.resolve();out.mkdir(parents=True,exist_ok=True)
+(out/'report.json').unlink(missing_ok=True)
+component=(args.component or Path(os.environ.get('QCA_BLUETOOTH_DIR',root/'drivers/QcaBluetooth'))).resolve()
+if not (component/'include/qbt.h').is_file():
+    parser.error('QcaBluetooth module directory missing: '+str(component))
+userland=out/'userland'
+subprocess.run([sys.executable,component/'tools/build-userland.py',userland,
+                '--bluetoothd',args.os_root/'usr/sbin/bluetoothd','--os',args.target,
+                '--pagesize',args.pagesize],check=True)
+subprocess.run([sys.executable,root/'scripts/stage-bluetooth-firmware.py',out,
+                '--source',args.firmware_source,'--fetch'],check=True)
+firmware=json.loads((out/'bluetooth-firmware.json').read_text())
+report=json.loads((userland/'report.json').read_text())
+# The kernel shows the two directories over /usr/sbin and /usr/lib: the system's own launchd jobs start the daemon and BlueTool
+# there, and the daemon loads the library from a place its sandbox lets it map code from.
+names=('sbin','lib') if args.target=='macos27' else ('bluetooth-bin','bluetooth-lib')
+report['directories']={names[0]:'userland/bin',names[1]:'userland/lib',
+                       firmware['firmware_prefix']:firmware['firmware_prefix']}
+report['firmware']=firmware
+# A unique upper entry lets the kernel verify the executable union mount.
+marker=dict(native_input_sha256=report['native_input_sha256'],
+            files={name:item['sha256'] for name,item in report['files'].items()})
+(userland/'bin/QcaBluetooth.runtime').write_text(json.dumps(marker,sort_keys=True)+'\n')
+report['runtime_marker_sha256']=hashlib.sha256((userland/'bin/QcaBluetooth.runtime').read_bytes()).hexdigest()
+(out/'report.json').write_text(json.dumps(report,indent=2)+'\n')
+print('Staged Bluetooth runtime: '+str(out))

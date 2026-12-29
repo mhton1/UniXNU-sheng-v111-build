@@ -1,1 +1,157 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8ga2Vybi51bml4bnVfdG91Y2hfZGlhZyAoQm9vdERpYWdFeHBvcnQuYyk6IHdoYXQgdGhlIHRvdWNoIHRocmVhZCAoVG91Y2hQcm9iZS5jcHApIHNhdyBpbiBvbmUgZnJhbWUsIGFzIHRleHQ6IGl0cyBjb3VudGVycywgdGhlCi8vIGZpbmdlcnMgaXQgdHJhY2tzLCBhbmQgdGhlIGZyYW1lJ3MgZGlmZmVyZW5jZSBmcm9tIHRoZSByZWZlcmVuY2UsIG5vZGUgYnkgbm9kZS4gQSByZWFkZXIgYXNrcywgdGhlIHRvdWNoIHRocmVhZCBmaWxscyBhIHNuYXBzaG90Ci8vIGFmdGVyIHRoZSBuZXh0IGZyYW1lIGl0IHByb2Nlc3NlcywgYW5kIHRoZSByZWFkZXIgdHVybnMgaXQgaW50byB0ZXh0IGhlcmUuIEhvc3QtdGVzdGVkIGJ5IHRlc3RzL3RvdWNoX2RpYWdfZXhwb3J0X2hvc3QuYy4KI2lmbmRlZiBTSEVOR19UT1VDSF9ESUFHX0VYUE9SVF9ICiNkZWZpbmUgU0hFTkdfVE9VQ0hfRElBR19FWFBPUlRfSAojaW5jbHVkZSA8c3RkZGVmLmg+CiNpbmNsdWRlIDxzdGRpbnQuaD4KCiNkZWZpbmUgU0hFTkdfVE9VQ0hfRElBR19ST1dTIDQwCiNkZWZpbmUgU0hFTkdfVE9VQ0hfRElBR19DT0xVTU5TIDYwCiNkZWZpbmUgU0hFTkdfVE9VQ0hfRElBR19OT0RFUyAoU0hFTkdfVE9VQ0hfRElBR19ST1dTICogU0hFTkdfVE9VQ0hfRElBR19DT0xVTU5TKQojZGVmaW5lIFNIRU5HX1RPVUNIX0RJQUdfU0xPVFMgMTIKI2RlZmluZSBTSEVOR19UT1VDSF9ESUFHX0VORFMgNQovLyBSb29tIGZvciBldmVyeSBub2RlIGF0IHNldmVuIGNoYXJhY3RlcnMgYW5kIHRoZSBsaW5lcyBiZWZvcmUgdGhlbS4KI2RlZmluZSBTSEVOR19UT1VDSF9ESUFHX1RFWFQgMjA0ODB1CgpzdHJ1Y3Qgc2hlbmdfdG91Y2hfc25hcHNob3QgewogICAgdWludDMyX3QgZnJhbWVzOyAgICAgICAgICAgICAgLy8gZnJhbWVzIHByb2Nlc3NlZCBzbyBmYXIsIHRoaXMgb25lIGluY2x1ZGVkCiAgICB1aW50MzJfdCB0eXBlOyAgICAgICAgICAgICAgICAvLyB0aGlzIGZyYW1lJ3MgdHlwZSwgMiBvciA0CiAgICBpbnQzMl90IGNvbnRhY3RzOyAgICAgICAgICAgICAvLyBjb250YWN0cyByZXBvcnRlZCBmb3IgaXQ7IC0xIHdoaWxlIHRoZSBzdGFydHVwIHJlZmVyZW5jZSBpcyBjb2xsZWN0ZWQKICAgIHVpbnQzMl90IGhhdmVfcmVmZXJlbmNlOwogICAgdWludDMyX3QgcXVpZXRfZnJhbWVzOyAgICAgICAgLy8gcXVpZXQgc2NhbnMgYWNjdW11bGF0ZWQgdG93YXJkIHRoZSBuZXh0IHJlZmVyZW5jZSB1cGRhdGUKICAgIHVpbnQzMl90IHJlZmVyZW5jZV9mcmFtZXM7ICAgIC8vIGZyYW1lcyB0aGF0IG1vdmVkIHRoZSByZWZlcmVuY2UKICAgIHVpbnQzMl90IGZyYW1lc19ieV90eXBlWzJdOyAgIC8vIHR5cGUgMiwgdHlwZSA0CiAgICB1aW50MzJfdCBob2xkc19icmlkZ2VkLCBlbmRzW1NIRU5HX1RPVUNIX0RJQUdfRU5EU10sIG1lcmdlcywgcGVha3NfbWF4LCBwZWFrX292ZXJmbG93czsKICAgIHVpbnQzMl90IHJlYnVpbGRzX2xpZCwgcmVidWlsZHNfaGVhbDsgICAvLyByZWZlcmVuY2UgcmVidWlsZHMgYWZ0ZXIgdGhlIGxpZCBvcGVuZWQsIGFuZCBhZnRlciBhYm5vcm1hbCBmcmFtZXMKICAgIHVpbnQzMl90IGFibm9ybWFsX2ZyYW1lcywgc3R5bHVzX2ZyYW1lcywgbGlkX3NraXBwZWQsIGxpZF9zdHlsdXM7ICAgLy8gdGhlIGN1cnJlbnQgcnVuIG9mIGNvbnNlY3V0aXZlIGFibm9ybWFsIGZyYW1lcywgc3R5bHVzIGZyYW1lcywgZnJhbWVzIG5vdCByZWFkIHdoaWxlIHRoZSBsaWQgd2FzIGNsb3NlZCwgYW5kIHN0eWx1cyBmcmFtZXMgYW1vbmcgdGhvc2UKICAgIHN0cnVjdCB7aW50MzJfdCB0cmFja2luZ19pZCwgYWdlLCBtaXNzZWQsIHgsIHk7fSBzbG90c1tTSEVOR19UT1VDSF9ESUFHX1NMT1RTXTsgICAvLyB0cmFja2luZ19pZCAwOiBubyBmaW5nZXIKICAgIGludDE2X3QgcmVmZXJlbmNlW1NIRU5HX1RPVUNIX0RJQUdfTk9ERVNdOwogICAgaW50MTZfdCBtYXRyaXhbU0hFTkdfVE9VQ0hfRElBR19OT0RFU107Cn07CgpzdGF0aWMgaW5saW5lIHNpemVfdCBzaGVuZ190b3VjaF9kaWFnX3N0cihjaGFyICpsaW5lLCBzaXplX3QgYXQsIHNpemVfdCBjYXAsIGNvbnN0IGNoYXIgKnRleHQpCnsKICAgIHdoaWxlICgqdGV4dCAmJiBhdCA8IGNhcCkgbGluZVthdCsrXSA9ICp0ZXh0Kys7CiAgICByZXR1cm4gYXQ7Cn0KCi8vIGBuYW1lYCAoaXRzIHNlcGFyYXRvciBhbmQgJz0nIGluY2x1ZGVkKSBhbmQgdGhlIHZhbHVlIGluIGRlY2ltYWwuCnN0YXRpYyBpbmxpbmUgc2l6ZV90IHNoZW5nX3RvdWNoX2RpYWdfZmllbGQoY2hhciAqbGluZSwgc2l6ZV90IGF0LCBzaXplX3QgY2FwLCBjb25zdCBjaGFyICpuYW1lLCBsb25nIHZhbHVlKQp7CiAgICBjaGFyIGRpZ2l0c1syNF07CiAgICB1bnNpZ25lZCBjb3VudCA9IDA7CiAgICB1bnNpZ25lZCBsb25nIHJlc3QgPSB2YWx1ZSA8IDAgPyAwdWwgLSAodW5zaWduZWQgbG9uZyl2YWx1ZSA6ICh1bnNpZ25lZCBsb25nKXZhbHVlOwogICAgYXQgPSBzaGVuZ190b3VjaF9kaWFnX3N0cihsaW5lLCBhdCwgY2FwLCBuYW1lKTsKICAgIGRvIHtkaWdpdHNbY291bnQrK10gPSAoY2hhcikoJzAnICsgcmVzdCAlIDEwKTsgcmVzdCAvPSAxMDt9IHdoaWxlIChyZXN0KTsKICAgIGlmICh2YWx1ZSA8IDAgJiYgYXQgPCBjYXApIGxpbmVbYXQrK10gPSAnLSc7CiAgICB3aGlsZSAoY291bnQgJiYgYXQgPCBjYXApIGxpbmVbYXQrK10gPSBkaWdpdHNbLS1jb3VudF07CiAgICByZXR1cm4gYXQ7Cn0KCi8vIEFkZHMgdGhlIGxpbmUgYW5kIGl0cyBuZXdsaW5lIHRvIG91dCB3aGVuIGJvdGggZml0OyAwIHdoZW4gdGhleSBkbyBub3QuCnN0YXRpYyBpbmxpbmUgaW50IHNoZW5nX3RvdWNoX2RpYWdfbGluZShjaGFyICpvdXQsIHNpemVfdCAqdG90YWwsIHNpemVfdCBjYXAsIGNvbnN0IGNoYXIgKmxpbmUsIHNpemVfdCBsZW5ndGgpCnsKICAgIGlmICgqdG90YWwgKyBsZW5ndGggKyAxID4gY2FwKSByZXR1cm4gMDsKICAgIGZvciAoc2l6ZV90IGkgPSAwOyBpIDwgbGVuZ3RoOyArK2kpIG91dFsqdG90YWwgKyBpXSA9IGxpbmVbaV07CiAgICAqdG90YWwgKz0gbGVuZ3RoOwogICAgb3V0WygqdG90YWwpKytdID0gJ1xuJzsKICAgIHJldHVybiAxOwp9CgovLyBUaGUgc25hcHNob3QgYXMgdGV4dCBpbiBvdXQsIHdob2xlIGxpbmVzIG9ubHk7IHRoZSBieXRlcyB3cml0dGVuIChhdCBtb3N0IGNhcCkuIGRvemU6IHJlcXVlc3RzLCByZXF1ZXN0cyB0aGUgZmlybXdhcmUgcmVmdXNlZCwKLy8gd2FrZXMgc2luY2UgdGhlIGxhc3QgcmVxdWVzdCwgdGhlIHR5cGUgb2YgdGhlIGxhc3QgZnJhbWUgYW5ub3VuY2VkLiBmcmVzaDogdGhlIHNuYXBzaG90IGlzIG9mIGEgZnJhbWUgdGhhdCBjYW1lIGFmdGVyIHRoZSByZWFkZXIKLy8gYXNrZWQuIExpbmVzOiAidG91Y2ggZnJhbWUiLCAidG91Y2ggZW5kcyIsICJ0b3VjaCByZWJ1aWxkcyIsICJ0b3VjaCBkb3plIiwgInRvdWNoIGRlbHRhIiAodGhlIGZyYW1lIG1pbnVzIHRoZSByZWZlcmVuY2U6IGl0cyBleHRyZW1lcyBhcwovLyB2YWx1ZUByb3csY29sdW1uIGFuZCB0aGUgbm9kZXMgYXQgb3IgYmV5b25kIHRoZSBub2lzZSwgcGVhayBhbmQgZG93biB0aHJlc2hvbGRzIGluIGVpdGhlciBkaXJlY3Rpb24pLCAic2xvdCBOIiBmb3IgZWFjaCB0cmFja2VkCi8vIGZpbmdlciAoMC4xIHB4KSwgdGhlbiAicm93IE46IiB3aXRoIHRoZSBkZWx0YSBvZiBlYWNoIG9mIGl0cyBzaXh0eSBub2Rlcy4Kc3RhdGljIGlubGluZSBzaXplX3Qgc2hlbmdfdG91Y2hfZGlhZ190ZXh0KGNvbnN0IHN0cnVjdCBzaGVuZ190b3VjaF9zbmFwc2hvdCAqc25hcHNob3QsIGNvbnN0IHVpbnQzMl90IGRvemVbNF0sIGludCBmcmVzaCwgY2hhciAqb3V0LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc2l6ZV90IGNhcCkKewogICAgc3RhdGljIGNvbnN0IGNoYXIgKmNvbnN0IGVuZHNbU0hFTkdfVE9VQ0hfRElBR19FTkRTXSA9IHsidG91Y2ggZW5kcyBub25lPSIsICIgZmFyPSIsICIgd2Vhaz0iLCAiIHBhbG09IiwgIiB0YWtlbj0ifTsKICAgIHN0YXRpYyBjb25zdCBpbnQgdGhyZXNob2xkc1szXSA9IHsxMDAsIDIyMCwgMzAwfTsKICAgIGNoYXIgbGluZVs1MTJdOwogICAgc2l6ZV90IHRvdGFsID0gMCwgYXQ7CiAgICBpZiAoIXNuYXBzaG90IHx8ICFkb3plIHx8ICFvdXQpIHJldHVybiAwOwoKICAgIGF0ID0gc2hlbmdfdG91Y2hfZGlhZ19maWVsZChsaW5lLCAwLCBzaXplb2YgbGluZSwgInRvdWNoIGZyYW1lIGZyZXNoPSIsIGZyZXNoID8gMSA6IDApOwogICAgYXQgPSBzaGVuZ190b3VjaF9kaWFnX2ZpZWxkKGxpbmUsIGF0LCBzaXplb2YgbGluZSwgIiBmcmFtZXM9Iiwgc25hcHNob3QtPmZyYW1lcyk7CiAgICBhdCA9IHNoZW5nX3RvdWNoX2RpYWdfZmllbGQobGluZSwgYXQsIHNpemVvZiBsaW5lLCAiIHR5cGU9Iiwgc25hcHNob3QtPnR5cGUpOwogICAgYXQgPSBzaGVuZ190b3VjaF9kaWFnX2ZpZWxkKGxpbmUsIGF0LCBzaXplb2YgbGluZSwgIiBjb250YWN0cz0iLCBzbmFwc2hvdC0+Y29udGFjdHMpOwogICAgYXQgPSBzaGVuZ190b3VjaF9kaWFnX2ZpZWxkKGxpbmUsIGF0LCBzaXplb2YgbGluZSwgIiByZWZlcmVuY2U9Iiwgc25hcHNob3QtPmhhdmVfcmVmZXJlbmNlKTsKICAgIGF0ID0gc2hlbmdfdG91Y2hfZGlhZ19maWVsZChsaW5lLCBhdCwgc2l6ZW9mIGxpbmUsICIgcXVpZXQ9Iiwgc25hcHNob3QtPnF1aWV0X2ZyYW1lcyk7CiAgICBhdCA9IHNoZW5nX3RvdWNoX2RpYWdfZmllbGQobGluZSwgYXQsIHNpemVvZiBsaW5lLCAiIHJlZmVyZW5jZS1mcmFtZXM9Iiwgc25hcHNob3QtPnJlZmVyZW5jZV9mcmFtZXMpOwogICAgYXQgPSBzaGVuZ190b3VjaF9kaWFnX2ZpZWxkKGxpbmUsIGF0LCBzaXplb2YgbGluZSwgIiB0eXBlMj0iLCBzbmFwc2hvdC0+ZnJhbWVzX2J5X3R5cGVbMF0pOwogICAgYXQgPSBzaGVuZ190b3VjaF9kaWFnX2ZpZWxkKGxpbmUsIGF0LCBzaXplb2YgbGluZSwgIiB0eXBlND0iLCBzbmFwc2hvdC0+ZnJhbWVzX2J5X3R5cGVbMV0pOwogICAgaWYgKCFzaGVuZ190b3VjaF9kaWFnX2xpbmUob3V0LCAmdG90YWwsIGNhcCwgbGluZSwgYXQpKSByZXR1cm4gdG90YWw7CgogICAgYXQgPSAwOwogICAgZm9yICh1bnNpZ25lZCBpID0gMDsgaSA8IFNIRU5HX1RPVUNIX0RJQUdfRU5EUzsgKytpKSBhdCA9IHNoZW5nX3RvdWNoX2RpYWdfZmllbGQobGluZSwgYXQsIHNpemVvZiBsaW5lLCBlbmRzW2ldLCBzbmFwc2hvdC0+ZW5kc1tpXSk7CiAgICBhdCA9IHNoZW5nX3RvdWNoX2RpYWdfZmllbGQobGluZSwgYXQsIHNpemVvZiBsaW5lLCAiIGJyaWRnZWQ9Iiwgc25hcHNob3QtPmhvbGRzX2JyaWRnZWQpOwogICAgYXQgPSBzaGVuZ190b3VjaF9kaWFnX2ZpZWxkKGxpbmUsIGF0LCBzaXplb2YgbGluZSwgIiBtZXJnZXM9Iiwgc25hcHNob3QtPm1lcmdlcyk7CiAgICBhdCA9IHNoZW5nX3RvdWNoX2RpYWdfZmllbGQobGluZSwgYXQsIHNpemVvZiBsaW5lLCAiIHBlYWtzLW1heD0iLCBzbmFwc2hvdC0+cGVha3NfbWF4KTsKICAgIGF0ID0gc2hlbmdfdG91Y2hfZGlhZ19maWVsZChsaW5lLCBhdCwgc2l6ZW9mIGxpbmUsICIgb3ZlcmZsb3dzPSIsIHNuYXBzaG90LT5wZWFrX292ZXJmbG93cyk7CiAgICBpZiAoIXNoZW5nX3RvdWNoX2RpYWdfbGluZShvdXQsICZ0b3RhbCwgY2FwLCBsaW5lLCBhdCkpIHJldHVybiB0b3RhbDsKCiAgICBhdCA9IHNoZW5nX3RvdWNoX2RpYWdfZmllbGQobGluZSwgMCwgc2l6ZW9mIGxpbmUsICJ0b3VjaCByZWJ1aWxkcyBsaWQ9Iiwgc25hcHNob3QtPnJlYnVpbGRzX2xpZCk7CiAgICBhdCA9IHNoZW5nX3RvdWNoX2RpYWdfZmllbGQobGluZSwgYXQsIHNpemVvZiBsaW5lLCAiIGhlYWw9Iiwgc25hcHNob3QtPnJlYnVpbGRzX2hlYWwpOwogICAgYXQgPSBzaGVuZ190b3VjaF9kaWFnX2ZpZWxkKGxpbmUsIGF0LCBzaXplb2YgbGluZSwgIiBhYm5vcm1hbC1ydW49Iiwgc25hcHNob3QtPmFibm9ybWFsX2ZyYW1lcyk7CiAgICBhdCA9IHNoZW5nX3RvdWNoX2RpYWdfZmllbGQobGluZSwgYXQsIHNpemVvZiBsaW5lLCAiIHN0eWx1cz0iLCBzbmFwc2hvdC0+c3R5bHVzX2ZyYW1lcyk7CiAgICBhdCA9IHNoZW5nX3RvdWNoX2RpYWdfZmllbGQobGluZSwgYXQsIHNpemVvZiBsaW5lLCAiIGxpZC1za2lwcGVkPSIsIHNuYXBzaG90LT5saWRfc2tpcHBlZCk7CiAgICBhdCA9IHNoZW5nX3RvdWNoX2RpYWdfZmllbGQobGluZSwgYXQsIHNpemVvZiBsaW5lLCAiIGxpZC1zdHlsdXM9Iiwgc25hcHNob3QtPmxpZF9zdHlsdXMpOwogICAgaWYgKCFzaGVuZ190b3VjaF9kaWFnX2xpbmUob3V0LCAmdG90YWwsIGNhcCwgbGluZSwgYXQpKSByZXR1cm4gdG90YWw7CgogICAgYXQgPSBzaGVuZ190b3VjaF9kaWFnX2ZpZWxkKGxpbmUsIDAsIHNpemVvZiBsaW5lLCAidG91Y2ggZG96ZSByZXF1ZXN0cz0iLCBkb3plWzBdKTsKICAgIGF0ID0gc2hlbmdfdG91Y2hfZGlhZ19maWVsZChsaW5lLCBhdCwgc2l6ZW9mIGxpbmUsICIgcmVmdXNlZD0iLCBkb3plWzFdKTsKICAgIGF0ID0gc2hlbmdfdG91Y2hfZGlhZ19maWVsZChsaW5lLCBhdCwgc2l6ZW9mIGxpbmUsICIgd2FrZXM9IiwgZG96ZVsyXSk7CiAgICBhdCA9IHNoZW5nX3RvdWNoX2RpYWdfZmllbGQobGluZSwgYXQsIHNpemVvZiBsaW5lLCAiIGFubm91bmNlZD0iLCBkb3plWzNdKTsKICAgIGlmICghc2hlbmdfdG91Y2hfZGlhZ19saW5lKG91dCwgJnRvdGFsLCBjYXAsIGxpbmUsIGF0KSkgcmV0dXJuIHRvdGFsOwoKICAgIGludCBsb3cgPSAwLCBoaWdoID0gMCwgbG93X2F0ID0gMCwgaGlnaF9hdCA9IDA7CiAgICB1bnNpZ25lZCBvdmVyWzNdID0gezAsIDAsIDB9LCB1bmRlclszXSA9IHswLCAwLCAwfTsKICAgIGZvciAoaW50IGkgPSAwOyBpIDwgU0hFTkdfVE9VQ0hfRElBR19OT0RFUzsgKytpKSB7CiAgICAgICAgY29uc3QgaW50IGRlbHRhID0gKGludClzbmFwc2hvdC0+bWF0cml4W2ldIC0gKGludClzbmFwc2hvdC0+cmVmZXJlbmNlW2ldOwogICAgICAgIGlmICghaSB8fCBkZWx0YSA8IGxvdykge2xvdyA9IGRlbHRhOyBsb3dfYXQgPSBpO30KICAgICAgICBpZiAoIWkgfHwgZGVsdGEgPiBoaWdoKSB7aGlnaCA9IGRlbHRhOyBoaWdoX2F0ID0gaTt9CiAgICAgICAgZm9yICh1bnNpZ25lZCB0ID0gMDsgdCA8IDM7ICsrdCkgewogICAgICAgICAgICBpZiAoZGVsdGEgPj0gdGhyZXNob2xkc1t0XSkgKytvdmVyW3RdOwogICAgICAgICAgICBpZiAoZGVsdGEgPD0gLXRocmVzaG9sZHNbdF0pICsrdW5kZXJbdF07CiAgICAgICAgfQogICAgfQogICAgYXQgPSBzaGVuZ190b3VjaF9kaWFnX2ZpZWxkKGxpbmUsIDAsIHNpemVvZiBsaW5lLCAidG91Y2ggZGVsdGEgbWluPSIsIGxvdyk7CiAgICBhdCA9IHNoZW5nX3RvdWNoX2RpYWdfZmllbGQobGluZSwgYXQsIHNpemVvZiBsaW5lLCAiQCIsIGxvd19hdCAvIFNIRU5HX1RPVUNIX0RJQUdfQ09MVU1OUyk7CiAgICBhdCA9IHNoZW5nX3RvdWNoX2RpYWdfZmllbGQobGluZSwgYXQsIHNpemVvZiBsaW5lLCAiLCIsIGxvd19hdCAlIFNIRU5HX1RPVUNIX0RJQUdfQ09MVU1OUyk7CiAgICBhdCA9IHNoZW5nX3RvdWNoX2RpYWdfZmllbGQobGluZSwgYXQsIHNpemVvZiBsaW5lLCAiIG1heD0iLCBoaWdoKTsKICAgIGF0ID0gc2hlbmdfdG91Y2hfZGlhZ19maWVsZChsaW5lLCBhdCwgc2l6ZW9mIGxpbmUsICJAIiwgaGlnaF9hdCAvIFNIRU5HX1RPVUNIX0RJQUdfQ09MVU1OUyk7CiAgICBhdCA9IHNoZW5nX3RvdWNoX2RpYWdfZmllbGQobGluZSwgYXQsIHNpemVvZiBsaW5lLCAiLCIsIGhpZ2hfYXQgJSBTSEVOR19UT1VDSF9ESUFHX0NPTFVNTlMpOwogICAgYXQgPSBzaGVuZ190b3VjaF9kaWFnX2ZpZWxkKGxpbmUsIGF0LCBzaXplb2YgbGluZSwgIiBvdmVyMTAwPSIsIG92ZXJbMF0pOwogICAgYXQgPSBzaGVuZ190b3VjaF9kaWFnX2ZpZWxkKGxpbmUsIGF0LCBzaXplb2YgbGluZSwgIiBvdmVyMjIwPSIsIG92ZXJbMV0pOwogICAgYXQgPSBzaGVuZ190b3VjaF9kaWFnX2ZpZWxkKGxpbmUsIGF0LCBzaXplb2YgbGluZSwgIiBvdmVyMzAwPSIsIG92ZXJbMl0pOwogICAgYXQgPSBzaGVuZ190b3VjaF9kaWFnX2ZpZWxkKGxpbmUsIGF0LCBzaXplb2YgbGluZSwgIiB1bmRlcjEwMD0iLCB1bmRlclswXSk7CiAgICBhdCA9IHNoZW5nX3RvdWNoX2RpYWdfZmllbGQobGluZSwgYXQsIHNpemVvZiBsaW5lLCAiIHVuZGVyMjIwPSIsIHVuZGVyWzFdKTsKICAgIGF0ID0gc2hlbmdfdG91Y2hfZGlhZ19maWVsZChsaW5lLCBhdCwgc2l6ZW9mIGxpbmUsICIgdW5kZXIzMDA9IiwgdW5kZXJbMl0pOwogICAgaWYgKCFzaGVuZ190b3VjaF9kaWFnX2xpbmUob3V0LCAmdG90YWwsIGNhcCwgbGluZSwgYXQpKSByZXR1cm4gdG90YWw7CgogICAgZm9yIChpbnQgc2xvdCA9IDA7IHNsb3QgPCBTSEVOR19UT1VDSF9ESUFHX1NMT1RTOyArK3Nsb3QpIHsKICAgICAgICBpZiAoIXNuYXBzaG90LT5zbG90c1tzbG90XS50cmFja2luZ19pZCkgY29udGludWU7CiAgICAgICAgYXQgPSBzaGVuZ190b3VjaF9kaWFnX2ZpZWxkKGxpbmUsIDAsIHNpemVvZiBsaW5lLCAic2xvdCAiLCBzbG90KTsKICAgICAgICBhdCA9IHNoZW5nX3RvdWNoX2RpYWdfZmllbGQobGluZSwgYXQsIHNpemVvZiBsaW5lLCAiIGlkPSIsIHNuYXBzaG90LT5zbG90c1tzbG90XS50cmFja2luZ19pZCk7CiAgICAgICAgYXQgPSBzaGVuZ190b3VjaF9kaWFnX2ZpZWxkKGxpbmUsIGF0LCBzaXplb2YgbGluZSwgIiBhZ2U9Iiwgc25hcHNob3QtPnNsb3RzW3Nsb3RdLmFnZSk7CiAgICAgICAgYXQgPSBzaGVuZ190b3VjaF9kaWFnX2ZpZWxkKGxpbmUsIGF0LCBzaXplb2YgbGluZSwgIiBtaXNzZWQ9Iiwgc25hcHNob3QtPnNsb3RzW3Nsb3RdLm1pc3NlZCk7CiAgICAgICAgYXQgPSBzaGVuZ190b3VjaF9kaWFnX2ZpZWxkKGxpbmUsIGF0LCBzaXplb2YgbGluZSwgIiB4PSIsIHNuYXBzaG90LT5zbG90c1tzbG90XS54KTsKICAgICAgICBhdCA9IHNoZW5nX3RvdWNoX2RpYWdfZmllbGQobGluZSwgYXQsIHNpemVvZiBsaW5lLCAiIHk9Iiwgc25hcHNob3QtPnNsb3RzW3Nsb3RdLnkpOwogICAgICAgIGlmICghc2hlbmdfdG91Y2hfZGlhZ19saW5lKG91dCwgJnRvdGFsLCBjYXAsIGxpbmUsIGF0KSkgcmV0dXJuIHRvdGFsOwogICAgfQogICAgZm9yIChpbnQgcm93ID0gMDsgcm93IDwgU0hFTkdfVE9VQ0hfRElBR19ST1dTOyArK3JvdykgewogICAgICAgIGF0ID0gc2hlbmdfdG91Y2hfZGlhZ19maWVsZChsaW5lLCAwLCBzaXplb2YgbGluZSwgInJvdyAiLCByb3cpOwogICAgICAgIGF0ID0gc2hlbmdfdG91Y2hfZGlhZ19zdHIobGluZSwgYXQsIHNpemVvZiBsaW5lLCAiOiIpOwogICAgICAgIGZvciAoaW50IGNvbHVtbiA9IDA7IGNvbHVtbiA8IFNIRU5HX1RPVUNIX0RJQUdfQ09MVU1OUzsgKytjb2x1bW4pIHsKICAgICAgICAgICAgY29uc3QgaW50IG5vZGUgPSByb3cgKiBTSEVOR19UT1VDSF9ESUFHX0NPTFVNTlMgKyBjb2x1bW47CiAgICAgICAgICAgIGF0ID0gc2hlbmdfdG91Y2hfZGlhZ19maWVsZChsaW5lLCBhdCwgc2l6ZW9mIGxpbmUsICIgIiwgKGludClzbmFwc2hvdC0+bWF0cml4W25vZGVdIC0gKGludClzbmFwc2hvdC0+cmVmZXJlbmNlW25vZGVdKTsKICAgICAgICB9CiAgICAgICAgaWYgKCFzaGVuZ190b3VjaF9kaWFnX2xpbmUob3V0LCAmdG90YWwsIGNhcCwgbGluZSwgYXQpKSByZXR1cm4gdG90YWw7CiAgICB9CiAgICByZXR1cm4gdG90YWw7Cn0KCiNlbmRpZgo=
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// kern.unixnu_touch_diag (BootDiagExport.c): what the touch thread (TouchProbe.cpp) saw in one frame, as text: its counters, the
+// fingers it tracks, and the frame's difference from the reference, node by node. A reader asks, the touch thread fills a snapshot
+// after the next frame it processes, and the reader turns it into text here. Host-tested by tests/touch_diag_export_host.c.
+#ifndef SHENG_TOUCH_DIAG_EXPORT_H
+#define SHENG_TOUCH_DIAG_EXPORT_H
+#include <stddef.h>
+#include <stdint.h>
+
+#define SHENG_TOUCH_DIAG_ROWS 40
+#define SHENG_TOUCH_DIAG_COLUMNS 60
+#define SHENG_TOUCH_DIAG_NODES (SHENG_TOUCH_DIAG_ROWS * SHENG_TOUCH_DIAG_COLUMNS)
+#define SHENG_TOUCH_DIAG_SLOTS 12
+#define SHENG_TOUCH_DIAG_ENDS 5
+// Room for every node at seven characters and the lines before them.
+#define SHENG_TOUCH_DIAG_TEXT 20480u
+
+struct sheng_touch_snapshot {
+    uint32_t frames;              // frames processed so far, this one included
+    uint32_t type;                // this frame's type, 2 or 4
+    int32_t contacts;             // contacts reported for it; -1 while the startup reference is collected
+    uint32_t have_reference;
+    uint32_t quiet_frames;        // quiet scans accumulated toward the next reference update
+    uint32_t reference_frames;    // frames that moved the reference
+    uint32_t frames_by_type[2];   // type 2, type 4
+    uint32_t holds_bridged, ends[SHENG_TOUCH_DIAG_ENDS], merges, peaks_max, peak_overflows;
+    uint32_t rebuilds_lid, rebuilds_heal;   // reference rebuilds after the lid opened, and after abnormal frames
+    uint32_t abnormal_frames, stylus_frames, lid_skipped, lid_stylus;   // the current run of consecutive abnormal frames, stylus frames, frames not read while the lid was closed, and stylus frames among those
+    struct {int32_t tracking_id, age, missed, x, y;} slots[SHENG_TOUCH_DIAG_SLOTS];   // tracking_id 0: no finger
+    int16_t reference[SHENG_TOUCH_DIAG_NODES];
+    int16_t matrix[SHENG_TOUCH_DIAG_NODES];
+};
+
+static inline size_t sheng_touch_diag_str(char *line, size_t at, size_t cap, const char *text)
+{
+    while (*text && at < cap) line[at++] = *text++;
+    return at;
+}
+
+// `name` (its separator and '=' included) and the value in decimal.
+static inline size_t sheng_touch_diag_field(char *line, size_t at, size_t cap, const char *name, long value)
+{
+    char digits[24];
+    unsigned count = 0;
+    unsigned long rest = value < 0 ? 0ul - (unsigned long)value : (unsigned long)value;
+    at = sheng_touch_diag_str(line, at, cap, name);
+    do {digits[count++] = (char)('0' + rest % 10); rest /= 10;} while (rest);
+    if (value < 0 && at < cap) line[at++] = '-';
+    while (count && at < cap) line[at++] = digits[--count];
+    return at;
+}
+
+// Adds the line and its newline to out when both fit; 0 when they do not.
+static inline int sheng_touch_diag_line(char *out, size_t *total, size_t cap, const char *line, size_t length)
+{
+    if (*total + length + 1 > cap) return 0;
+    for (size_t i = 0; i < length; ++i) out[*total + i] = line[i];
+    *total += length;
+    out[(*total)++] = '\n';
+    return 1;
+}
+
+// The snapshot as text in out, whole lines only; the bytes written (at most cap). doze: requests, requests the firmware refused,
+// wakes since the last request, the type of the last frame announced. fresh: the snapshot is of a frame that came after the reader
+// asked. Lines: "touch frame", "touch ends", "touch rebuilds", "touch doze", "touch delta" (the frame minus the reference: its extremes as
+// value@row,column and the nodes at or beyond the noise, peak and down thresholds in either direction), "slot N" for each tracked
+// finger (0.1 px), then "row N:" with the delta of each of its sixty nodes.
+static inline size_t sheng_touch_diag_text(const struct sheng_touch_snapshot *snapshot, const uint32_t doze[4], int fresh, char *out,
+                                           size_t cap)
+{
+    static const char *const ends[SHENG_TOUCH_DIAG_ENDS] = {"touch ends none=", " far=", " weak=", " palm=", " taken="};
+    static const int thresholds[3] = {100, 220, 300};
+    char line[512];
+    size_t total = 0, at;
+    if (!snapshot || !doze || !out) return 0;
+
+    at = sheng_touch_diag_field(line, 0, sizeof line, "touch frame fresh=", fresh ? 1 : 0);
+    at = sheng_touch_diag_field(line, at, sizeof line, " frames=", snapshot->frames);
+    at = sheng_touch_diag_field(line, at, sizeof line, " type=", snapshot->type);
+    at = sheng_touch_diag_field(line, at, sizeof line, " contacts=", snapshot->contacts);
+    at = sheng_touch_diag_field(line, at, sizeof line, " reference=", snapshot->have_reference);
+    at = sheng_touch_diag_field(line, at, sizeof line, " quiet=", snapshot->quiet_frames);
+    at = sheng_touch_diag_field(line, at, sizeof line, " reference-frames=", snapshot->reference_frames);
+    at = sheng_touch_diag_field(line, at, sizeof line, " type2=", snapshot->frames_by_type[0]);
+    at = sheng_touch_diag_field(line, at, sizeof line, " type4=", snapshot->frames_by_type[1]);
+    if (!sheng_touch_diag_line(out, &total, cap, line, at)) return total;
+
+    at = 0;
+    for (unsigned i = 0; i < SHENG_TOUCH_DIAG_ENDS; ++i) at = sheng_touch_diag_field(line, at, sizeof line, ends[i], snapshot->ends[i]);
+    at = sheng_touch_diag_field(line, at, sizeof line, " bridged=", snapshot->holds_bridged);
+    at = sheng_touch_diag_field(line, at, sizeof line, " merges=", snapshot->merges);
+    at = sheng_touch_diag_field(line, at, sizeof line, " peaks-max=", snapshot->peaks_max);
+    at = sheng_touch_diag_field(line, at, sizeof line, " overflows=", snapshot->peak_overflows);
+    if (!sheng_touch_diag_line(out, &total, cap, line, at)) return total;
+
+    at = sheng_touch_diag_field(line, 0, sizeof line, "touch rebuilds lid=", snapshot->rebuilds_lid);
+    at = sheng_touch_diag_field(line, at, sizeof line, " heal=", snapshot->rebuilds_heal);
+    at = sheng_touch_diag_field(line, at, sizeof line, " abnormal-run=", snapshot->abnormal_frames);
+    at = sheng_touch_diag_field(line, at, sizeof line, " stylus=", snapshot->stylus_frames);
+    at = sheng_touch_diag_field(line, at, sizeof line, " lid-skipped=", snapshot->lid_skipped);
+    at = sheng_touch_diag_field(line, at, sizeof line, " lid-stylus=", snapshot->lid_stylus);
+    if (!sheng_touch_diag_line(out, &total, cap, line, at)) return total;
+
+    at = sheng_touch_diag_field(line, 0, sizeof line, "touch doze requests=", doze[0]);
+    at = sheng_touch_diag_field(line, at, sizeof line, " refused=", doze[1]);
+    at = sheng_touch_diag_field(line, at, sizeof line, " wakes=", doze[2]);
+    at = sheng_touch_diag_field(line, at, sizeof line, " announced=", doze[3]);
+    if (!sheng_touch_diag_line(out, &total, cap, line, at)) return total;
+
+    int low = 0, high = 0, low_at = 0, high_at = 0;
+    unsigned over[3] = {0, 0, 0}, under[3] = {0, 0, 0};
+    for (int i = 0; i < SHENG_TOUCH_DIAG_NODES; ++i) {
+        const int delta = (int)snapshot->matrix[i] - (int)snapshot->reference[i];
+        if (!i || delta < low) {low = delta; low_at = i;}
+        if (!i || delta > high) {high = delta; high_at = i;}
+        for (unsigned t = 0; t < 3; ++t) {
+            if (delta >= thresholds[t]) ++over[t];
+            if (delta <= -thresholds[t]) ++under[t];
+        }
+    }
+    at = sheng_touch_diag_field(line, 0, sizeof line, "touch delta min=", low);
+    at = sheng_touch_diag_field(line, at, sizeof line, "@", low_at / SHENG_TOUCH_DIAG_COLUMNS);
+    at = sheng_touch_diag_field(line, at, sizeof line, ",", low_at % SHENG_TOUCH_DIAG_COLUMNS);
+    at = sheng_touch_diag_field(line, at, sizeof line, " max=", high);
+    at = sheng_touch_diag_field(line, at, sizeof line, "@", high_at / SHENG_TOUCH_DIAG_COLUMNS);
+    at = sheng_touch_diag_field(line, at, sizeof line, ",", high_at % SHENG_TOUCH_DIAG_COLUMNS);
+    at = sheng_touch_diag_field(line, at, sizeof line, " over100=", over[0]);
+    at = sheng_touch_diag_field(line, at, sizeof line, " over220=", over[1]);
+    at = sheng_touch_diag_field(line, at, sizeof line, " over300=", over[2]);
+    at = sheng_touch_diag_field(line, at, sizeof line, " under100=", under[0]);
+    at = sheng_touch_diag_field(line, at, sizeof line, " under220=", under[1]);
+    at = sheng_touch_diag_field(line, at, sizeof line, " under300=", under[2]);
+    if (!sheng_touch_diag_line(out, &total, cap, line, at)) return total;
+
+    for (int slot = 0; slot < SHENG_TOUCH_DIAG_SLOTS; ++slot) {
+        if (!snapshot->slots[slot].tracking_id) continue;
+        at = sheng_touch_diag_field(line, 0, sizeof line, "slot ", slot);
+        at = sheng_touch_diag_field(line, at, sizeof line, " id=", snapshot->slots[slot].tracking_id);
+        at = sheng_touch_diag_field(line, at, sizeof line, " age=", snapshot->slots[slot].age);
+        at = sheng_touch_diag_field(line, at, sizeof line, " missed=", snapshot->slots[slot].missed);
+        at = sheng_touch_diag_field(line, at, sizeof line, " x=", snapshot->slots[slot].x);
+        at = sheng_touch_diag_field(line, at, sizeof line, " y=", snapshot->slots[slot].y);
+        if (!sheng_touch_diag_line(out, &total, cap, line, at)) return total;
+    }
+    for (int row = 0; row < SHENG_TOUCH_DIAG_ROWS; ++row) {
+        at = sheng_touch_diag_field(line, 0, sizeof line, "row ", row);
+        at = sheng_touch_diag_str(line, at, sizeof line, ":");
+        for (int column = 0; column < SHENG_TOUCH_DIAG_COLUMNS; ++column) {
+            const int node = row * SHENG_TOUCH_DIAG_COLUMNS + column;
+            at = sheng_touch_diag_field(line, at, sizeof line, " ", (int)snapshot->matrix[node] - (int)snapshot->reference[node]);
+        }
+        if (!sheng_touch_diag_line(out, &total, cap, line, at)) return total;
+    }
+    return total;
+}
+
+#endif

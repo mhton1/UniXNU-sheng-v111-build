@@ -1,1 +1,187 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gQ2VudHJhbGl6ZWQgbWFjT1MgcG93ZXItcG9saWN5IGNvbnRyb2xsZXIgZm9yIHNoZW5nLiBSZWdpc3RlcnMgd2l0aCBJT1BNcm9vdERvbWFpbiBmb3Igc3RhbmRhcmQKLy8gUE0gc2V0dGluZ3MgKGNsYW1zaGVsbCB3YWtlLCBBQyB3YWtlLCBkaXNwbGF5IGRpbSwgU2lsZW50UnVubmluZywgUHJvTW9kZSksCi8vIG1haW50YWlucyBzaGFyZWQgYXRvbWljIHBvbGljeSBzdGF0ZSBjb25zdW1lZCBieSBib2FyZCBkcml2ZXJzLCBhbmQgYnJpZGdlcyByb290LW9ubHkgc3lzY3Rscy4KI2luY2x1ZGUgPElPS2l0L0lPTGliLmg+CiNpbmNsdWRlIDxJT0tpdC9JT1NlcnZpY2UuaD4KI2luY2x1ZGUgPGtlcm4vdGhyZWFkLmg+CiNpbmNsdWRlIDxsaWJrZXJuL2MrKy9PU0Jvb2xlYW4uaD4KI2luY2x1ZGUgPGxpYmtlcm4vYysrL09TTnVtYmVyLmg+CiNpbmNsdWRlIDxsaWJrZXJuL2MrKy9PU1N5bWJvbC5oPgojaW5jbHVkZSA8c3RyaW5nLmg+CiNpZiBkZWZpbmVkKFhOVV9UQVJHRVRfT1NfT1NYKSAmJiBYTlVfVEFSR0VUX09TX09TWAojaW5jbHVkZSA8SU9LaXQvcHdyX21ndC9JT1BNLmg+CiNpbmNsdWRlIDxJT0tpdC9wd3JfbWd0L0lPUE1Qcml2YXRlLmg+CiNpbmNsdWRlIDxJT0tpdC9wd3JfbWd0L1Jvb3REb21haW4uaD4KI2VuZGlmCgojZGVmaW5lIFNIRU5HX1BPV0VSX1BPTElDWV9JTVBMIDEKI2luY2x1ZGUgIlNoZW5nUG93ZXJQb2xpY3kuaCIKCmV4dGVybiAiQyIgewp2b2xhdGlsZSB1aW50MzJfdCBzaGVuZ19wb3dlcl9tb2RlID0gU0hFTkdfUE1fQVVUTzsKdm9sYXRpbGUgdWludDMyX3Qgc2hlbmdfcG1fc2V0dGluZ3NfbWFzayA9IFNIRU5HX1BNX1NFVFRJTkdTX0RFRkFVTFQ7CnZvbGF0aWxlIHVpbnQzMl90IHNoZW5nX2NoYXJnZV9saW1pdF9wY3QgPSBTSEVOR19DSEFSR0VfTElNSVRfT0ZGOwp2b2xhdGlsZSB1aW50MzJfdCBzaGVuZ19rYl9iYWNrbGlnaHRfbGV2ZWwgPSAwdTsKdm9sYXRpbGUgdWludDMyX3Qgc2hlbmdfbGVkX21vZGUgPSBTSEVOR19MRURfTU9ERV9BVVRPOwp2b2xhdGlsZSBpbnQzMl90IHNoZW5nX3Bvd2VyX3BvbGljeV9zdGF0c1s0XTsKfQoKbmFtZXNwYWNlIHsKdm9sYXRpbGUgdWludDMyX3QgZ1VzZXJNb2RlT3ZlcnJpZGUgPSAwdTsKdm9sYXRpbGUgdWludDMyX3QgZ1VzZXJNb2RlVmFsdWUgPSBTSEVOR19QTV9BVVRPOwoKI2lmIGRlZmluZWQoWE5VX1RBUkdFVF9PU19PU1gpICYmIFhOVV9UQVJHRVRfT1NfT1NYCnN0cnVjdCBTZXR0aW5nRW50cnkgewogICAgY2hhciBrZXlbMjRdOwogICAgdWludDMyX3QgYml0Owp9OwoKLy8gUG9ydGFibGUgbWFjT1MgbG9naW53aW5kb3cgbWFuYWdlcyBQQlNsZWVwc01hY2hpbmUgZGlyZWN0bHk7IHBvd2VyZCBjbGVhcnMKLy8gU2xlZXAgT24gUG93ZXIgQnV0dG9uIG9uIElPUE1yb290RG9tYWluIG9uIEFwcGxlIFNpbGljb24gcG9ydGFibGVzLCBzbyBsZWF2ZSBpdCB1bnJlZ2lzdGVyZWQuCnN0YXRpYyBjb25zdCBTZXR0aW5nRW50cnkga0VudHJpZXNbXSBfX2F0dHJpYnV0ZV9fKChzZWN0aW9uKCJfX0RBVEFfQ09OU1QsX19jb25zdCIpKSkgPSB7CiAgICB7a0lPUE1TZXR0aW5nV2FrZU9uQ2xhbXNoZWxsS2V5LCBTSEVOR19QTV9CSVRfV0FLRV9PTl9DTEFNU0hFTEx9LAogICAge2tJT1BNU2V0dGluZ1dha2VPbkFDQ2hhbmdlS2V5LCBTSEVOR19QTV9CSVRfV0FLRV9PTl9BQ30sCiAgICB7a0lPUE1TZXR0aW5nRGlzcGxheVNsZWVwVXNlc0RpbUtleSwgU0hFTkdfUE1fQklUX0RJU1BMQVlfRElNfSwKICAgIHtrSU9QTVNldHRpbmdTaWxlbnRSdW5uaW5nS2V5LCBTSEVOR19QTV9CSVRfU0lMRU5UX1JVTk5JTkd9LAogICAge2tJT1BNU2V0dGluZ1Byb01vZGVDb250cm9sLCBTSEVOR19QTV9CSVRfUFJPX01PREV9LAp9Owpjb25zdGV4cHIgdW5zaWduZWQga0VudHJ5Q291bnQgPSBzdGF0aWNfY2FzdDx1bnNpZ25lZD4oc2l6ZW9mIGtFbnRyaWVzIC8gc2l6ZW9mIGtFbnRyaWVzWzBdKTsKCk9TT2JqZWN0ICpnU2V0dGluZ0hhbmRsZSA9IG51bGxwdHI7Cgpib29sIHBhcnNlU2V0dGluZ0Jvb2woT1NPYmplY3QgKnZhbCwgYm9vbCAmb3V0KSB7CiAgICBpZiAoIXZhbCkgcmV0dXJuIGZhbHNlOwogICAgaWYgKE9TTnVtYmVyICpudW0gPSBPU0R5bmFtaWNDYXN0KE9TTnVtYmVyLCB2YWwpKSB7CiAgICAgICAgb3V0ID0gbnVtLT51bnNpZ25lZDMyQml0VmFsdWUoKSAhPSAwdTsKICAgICAgICByZXR1cm4gdHJ1ZTsKICAgIH0KICAgIGlmIChPU0Jvb2xlYW4gKmZsYWcgPSBPU0R5bmFtaWNDYXN0KE9TQm9vbGVhbiwgdmFsKSkgewogICAgICAgIG91dCA9IGZsYWctPmlzVHJ1ZSgpOwogICAgICAgIHJldHVybiB0cnVlOwogICAgfQogICAgcmV0dXJuIGZhbHNlOwp9Cgp2b2lkIGFwcGx5U2V0dGluZyh1aW50MzJfdCBiaXQsIE9TT2JqZWN0ICp2YWwpIHsKICAgIGJvb2wgZW5hYmxlZCA9IGZhbHNlOwogICAgaWYgKCFwYXJzZVNldHRpbmdCb29sKHZhbCwgZW5hYmxlZCkpIHJldHVybjsKICAgIGNvbnN0IHVpbnQzMl90IG1hc2sgPSBlbmFibGVkCiAgICAgICAgPyAoX19hdG9taWNfZmV0Y2hfb3IoJnNoZW5nX3BtX3NldHRpbmdzX21hc2ssIGJpdCwgX19BVE9NSUNfQUNRX1JFTCkgfCBiaXQpCiAgICAgICAgOiAoX19hdG9taWNfZmV0Y2hfYW5kKCZzaGVuZ19wbV9zZXR0aW5nc19tYXNrLCB+Yml0LCBfX0FUT01JQ19BQ1FfUkVMKSAmIH5iaXQpOwogICAgaWYgKGJpdCA9PSBTSEVOR19QTV9CSVRfU0lMRU5UX1JVTk5JTkcgfHwgYml0ID09IFNIRU5HX1BNX0JJVF9QUk9fTU9ERSkgewogICAgICAgIGNvbnN0IGJvb2wgdXNlck92ZXJyaWRlID0gX19hdG9taWNfbG9hZF9uKCZnVXNlck1vZGVPdmVycmlkZSwgX19BVE9NSUNfQUNRVUlSRSkgIT0gMHU7CiAgICAgICAgaWYgKCF1c2VyT3ZlcnJpZGUpIHsKICAgICAgICAgICAgY29uc3QgdWludDMyX3QgdXNlck1vZGUgPSBfX2F0b21pY19sb2FkX24oJmdVc2VyTW9kZVZhbHVlLCBfX0FUT01JQ19BQ1FVSVJFKTsKICAgICAgICAgICAgY29uc3QgdWludDMyX3QgbmV4dCA9IHNoZW5nX3Bvd2VyX2VmZmVjdGl2ZV9tb2RlKHVzZXJNb2RlLCBmYWxzZSwgbWFzayk7CiAgICAgICAgICAgIHNoZW5nX3Bvd2VyX3BvbGljeV9zZXRfbW9kZShuZXh0LCAwKTsKICAgICAgICB9CiAgICB9Cn0KCklPUmV0dXJuIHNldHRpbmdDYWxsYmFjayhPU09iamVjdCAqLCBjb25zdCBPU1N5bWJvbCAqdHlwZSwgT1NPYmplY3QgKnZhbCwgdWludHB0cl90KSB7CiAgICBpZiAoIXR5cGUpIHJldHVybiBrSU9SZXR1cm5TdWNjZXNzOwogICAgY29uc3QgY2hhciAqbmFtZSA9IHR5cGUtPmdldENTdHJpbmdOb0NvcHkoKTsKICAgIGlmICghbmFtZSkgcmV0dXJuIGtJT1JldHVyblN1Y2Nlc3M7CiAgICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwga0VudHJ5Q291bnQ7ICsraSkgewogICAgICAgIGlmIChzdHJjbXAobmFtZSwga0VudHJpZXNbaV0ua2V5KSA9PSAwKSB7CiAgICAgICAgICAgIGFwcGx5U2V0dGluZyhrRW50cmllc1tpXS5iaXQsIHZhbCk7CiAgICAgICAgICAgIF9fYXRvbWljX2ZldGNoX2FkZCgmc2hlbmdfcG93ZXJfcG9saWN5X3N0YXRzWzFdLCAxLCBfX0FUT01JQ19SRUxBWEVEKTsKICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgfQogICAgfQogICAgcmV0dXJuIGtJT1JldHVyblN1Y2Nlc3M7Cn0KCnZvaWQgcG9saWN5VGhyZWFkKHZvaWQgKiwgd2FpdF9yZXN1bHRfdCkgewogICAgdGhyZWFkX3NldF90aHJlYWRfbmFtZShjdXJyZW50X3RocmVhZCgpLCAic2hlbmcgcG0gcG9saWN5Iik7CiAgICBJT1BNcm9vdERvbWFpbiAqcm9vdCA9IG51bGxwdHI7CiAgICBmb3IgKHVuc2lnbmVkIHRyaWVzID0gMDsgdHJpZXMgPD0gMjQwICYmICFyb290OyArK3RyaWVzKSB7CiAgICAgICAgcm9vdCA9IElPU2VydmljZTo6Z2V0UE1Sb290RG9tYWluKCk7CiAgICAgICAgaWYgKCFyb290KSBJT1NsZWVwKDI1MCk7CiAgICB9CiAgICBpZiAoIXJvb3QpIHsKICAgICAgICBzaGVuZ19wb3dlcl9wb2xpY3lfc3RhdHNbMF0gPSAtMTsKICAgICAgICBJT0xvZygic2hlbmcgcG0gcG9saWN5OiBubyBJT1BNcm9vdERvbWFpblxuIik7CiAgICAgICAgcmV0dXJuOwogICAgfQogICAgY29uc3QgT1NTeW1ib2wgKnN5bXNba0VudHJ5Q291bnQgKyAxXSA9IHt9OwogICAgYm9vbCBhbGxvY09rID0gdHJ1ZTsKICAgIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCBrRW50cnlDb3VudDsgKytpKSB7CiAgICAgICAgc3ltc1tpXSA9IE9TU3ltYm9sOjp3aXRoQ1N0cmluZyhrRW50cmllc1tpXS5rZXkpOwogICAgICAgIGlmICghc3ltc1tpXSkgYWxsb2NPayA9IGZhbHNlOwogICAgfQogICAgSU9SZXR1cm4gcmMgPSBrSU9SZXR1cm5Ob01lbW9yeTsKICAgIGlmIChhbGxvY09rKSB7CiAgICAgICAgcmMgPSByb290LT5yZWdpc3RlclBNU2V0dGluZ0NvbnRyb2xsZXIoCiAgICAgICAgICAgIHN5bXMsIGtJT1BNU3VwcG9ydGVkT25BQyB8IGtJT1BNU3VwcG9ydGVkT25CYXR0LCBzZXR0aW5nQ2FsbGJhY2ssIG51bGxwdHIsIDAsICZnU2V0dGluZ0hhbmRsZSk7CiAgICB9CiAgICBpZiAocmMgPT0ga0lPUmV0dXJuU3VjY2VzcykgewogICAgICAgIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCBrRW50cnlDb3VudDsgKytpKSB7CiAgICAgICAgICAgIE9TU3ltYm9sICprZXkgPSBjb25zdF9jYXN0PE9TU3ltYm9sICo+KHN5bXNbaV0pOwojaWYgZGVmaW5lZChJT0tJVF9FTkFCTEVfU0hBUkVEX1BUUikKICAgICAgICAgICAgaWYgKE9TU2hhcmVkUHRyPE9TT2JqZWN0PiBjdXJyZW50ID0gcm9vdC0+Y29weVBNU2V0dGluZyhrZXkpKSB7CiAgICAgICAgICAgICAgICBhcHBseVNldHRpbmcoa0VudHJpZXNbaV0uYml0LCBjdXJyZW50LmdldCgpKTsKICAgICAgICAgICAgfQojZWxzZQogICAgICAgICAgICBpZiAoT1NPYmplY3QgKmN1cnJlbnQgPSByb290LT5jb3B5UE1TZXR0aW5nKGtleSkpIHsKICAgICAgICAgICAgICAgIGFwcGx5U2V0dGluZyhrRW50cmllc1tpXS5iaXQsIGN1cnJlbnQpOwogICAgICAgICAgICAgICAgY3VycmVudC0+cmVsZWFzZSgpOwogICAgICAgICAgICB9CiNlbmRpZgogICAgICAgIH0KICAgICAgICBzaGVuZ19wb3dlcl9wb2xpY3lfc3RhdHNbMF0gPSAyOwogICAgICAgIElPTG9nKCJzaGVuZyBwbSBwb2xpY3k6IHJlZ2lzdGVyZWQgJXUgc2V0dGluZ3MgKG1hc2s9MHgleCBtb2RlPSV1KVxuIiwga0VudHJ5Q291bnQsCiAgICAgICAgICAgICAgX19hdG9taWNfbG9hZF9uKCZzaGVuZ19wbV9zZXR0aW5nc19tYXNrLCBfX0FUT01JQ19BQ1FVSVJFKSwKICAgICAgICAgICAgICBfX2F0b21pY19sb2FkX24oJnNoZW5nX3Bvd2VyX21vZGUsIF9fQVRPTUlDX0FDUVVJUkUpKTsKICAgIH0gZWxzZSB7CiAgICAgICAgc2hlbmdfcG93ZXJfcG9saWN5X3N0YXRzWzBdID0gLTM7CiAgICAgICAgSU9Mb2coInNoZW5nIHBtIHBvbGljeTogcmVnaXN0ZXJQTVNldHRpbmdDb250cm9sbGVyIGZhaWxlZCAoMHgleClcbiIsICh1bnNpZ25lZClyYyk7CiAgICB9CiAgICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwga0VudHJ5Q291bnQ7ICsraSkgewogICAgICAgIGlmIChzeW1zW2ldKSBzeW1zW2ldLT5yZWxlYXNlKCk7CiAgICB9Cn0KI2VuZGlmCn0gIC8vIG5hbWVzcGFjZQoKZXh0ZXJuICJDIiB2b2lkIHNoZW5nX3Bvd2VyX3BvbGljeV9zZXRfbW9kZSh1aW50MzJfdCBtb2RlLCBpbnQgZnJvbV91c2Vyc3BhY2UpIHsKICAgIGlmICghc2hlbmdfcG93ZXJfbW9kZV92YWxpZChtb2RlKSkgcmV0dXJuOwogICAgaWYgKGZyb21fdXNlcnNwYWNlKSB7CiAgICAgICAgX19hdG9taWNfc3RvcmVfbigmZ1VzZXJNb2RlVmFsdWUsIG1vZGUsIF9fQVRPTUlDX1JFTEVBU0UpOwogICAgICAgIF9fYXRvbWljX3N0b3JlX24oJmdVc2VyTW9kZU92ZXJyaWRlLCAxdSwgX19BVE9NSUNfUkVMRUFTRSk7CiAgICAgICAgX19hdG9taWNfZmV0Y2hfYWRkKCZzaGVuZ19wb3dlcl9wb2xpY3lfc3RhdHNbMl0sIDEsIF9fQVRPTUlDX1JFTEFYRUQpOwogICAgfQogICAgY29uc3QgdWludDMyX3QgcHJldiA9IF9fYXRvbWljX2V4Y2hhbmdlX24oJnNoZW5nX3Bvd2VyX21vZGUsIG1vZGUsIF9fQVRPTUlDX0FDUV9SRUwpOwogICAgaWYgKHByZXYgIT0gbW9kZSkgewogICAgICAgIElPTG9nKCJzaGVuZyBwbSBwb2xpY3k6IG1vZGUgJXUgLT4gJXUgKCVzKVxuIiwgcHJldiwgbW9kZSwgZnJvbV91c2Vyc3BhY2UgPyAidXNlcnNwYWNlIiA6ICJwbXNldHRpbmciKTsKICAgICAgICBpZiAoc2hlbmdfYmFja2xpZ2h0X3BvbGljeV9yZWZyZXNoKSBzaGVuZ19iYWNrbGlnaHRfcG9saWN5X3JlZnJlc2goKTsKICAgIH0KfQoKZXh0ZXJuICJDIiB2b2lkIHNoZW5nX3Bvd2VyX3BvbGljeV9zZXRfYWMoaW50IGNvbm5lY3RlZCkgewogICAgY29uc3QgdWludDMyX3QgcHJldiA9IGNvbm5lY3RlZAogICAgICAgID8gX19hdG9taWNfZmV0Y2hfb3IoJnNoZW5nX3BtX3NldHRpbmdzX21hc2ssIFNIRU5HX1BNX0JJVF9BQ19DT05ORUNURUQsIF9fQVRPTUlDX0FDUV9SRUwpCiAgICAgICAgOiBfX2F0b21pY19mZXRjaF9hbmQoJnNoZW5nX3BtX3NldHRpbmdzX21hc2ssIH5TSEVOR19QTV9CSVRfQUNfQ09OTkVDVEVELCBfX0FUT01JQ19BQ1FfUkVMKTsKICAgIGNvbnN0IGJvb2wgd2FzID0gKHByZXYgJiBTSEVOR19QTV9CSVRfQUNfQ09OTkVDVEVEKSAhPSAwdTsKICAgIGNvbnN0IGJvb2wgbm93ID0gY29ubmVjdGVkICE9IDA7CiAgICBpZiAod2FzICE9IG5vdykgX19hdG9taWNfZmV0Y2hfYWRkKCZzaGVuZ19wb3dlcl9wb2xpY3lfc3RhdHNbM10sIDEsIF9fQVRPTUlDX1JFTEFYRUQpOwp9CgpleHRlcm4gIkMiIHZvaWQgc2hlbmdfcG93ZXJfcG9saWN5X3Byb2JlKHZvaWQpIHsKICAgIGludDMyX3QgZXhwZWN0ZWQgPSAwOwogICAgaWYgKCFfX2F0b21pY19jb21wYXJlX2V4Y2hhbmdlX24oJnNoZW5nX3Bvd2VyX3BvbGljeV9zdGF0c1swXSwgJmV4cGVjdGVkLCAxLCBmYWxzZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIF9fQVRPTUlDX0FDUV9SRUwsIF9fQVRPTUlDX0FDUVVJUkUpKSB7CiAgICAgICAgcmV0dXJuOwogICAgfQojaWYgZGVmaW5lZChYTlVfVEFSR0VUX09TX09TWCkgJiYgWE5VX1RBUkdFVF9PU19PU1gKICAgIHRocmVhZF90IHRocmVhZCA9IG51bGxwdHI7CiAgICBpZiAoa2VybmVsX3RocmVhZF9zdGFydChwb2xpY3lUaHJlYWQsIG51bGxwdHIsICZ0aHJlYWQpID09IEtFUk5fU1VDQ0VTUykgewogICAgICAgIHRocmVhZF9kZWFsbG9jYXRlKHRocmVhZCk7CiAgICB9IGVsc2UgewogICAgICAgIHNoZW5nX3Bvd2VyX3BvbGljeV9zdGF0c1swXSA9IC0yOwogICAgfQojZWxzZQogICAgc2hlbmdfcG93ZXJfcG9saWN5X3N0YXRzWzBdID0gMjsKI2VuZGlmCn0K
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Centralized macOS power-policy controller for sheng. Registers with IOPMrootDomain for standard
+// PM settings (clamshell wake, AC wake, display dim, SilentRunning, ProMode),
+// maintains shared atomic policy state consumed by board drivers, and bridges root-only sysctls.
+#include <IOKit/IOLib.h>
+#include <IOKit/IOService.h>
+#include <kern/thread.h>
+#include <libkern/c++/OSBoolean.h>
+#include <libkern/c++/OSNumber.h>
+#include <libkern/c++/OSSymbol.h>
+#include <string.h>
+#if defined(XNU_TARGET_OS_OSX) && XNU_TARGET_OS_OSX
+#include <IOKit/pwr_mgt/IOPM.h>
+#include <IOKit/pwr_mgt/IOPMPrivate.h>
+#include <IOKit/pwr_mgt/RootDomain.h>
+#endif
+
+#define SHENG_POWER_POLICY_IMPL 1
+#include "ShengPowerPolicy.h"
+
+extern "C" {
+volatile uint32_t sheng_power_mode = SHENG_PM_AUTO;
+volatile uint32_t sheng_pm_settings_mask = SHENG_PM_SETTINGS_DEFAULT;
+volatile uint32_t sheng_charge_limit_pct = SHENG_CHARGE_LIMIT_OFF;
+volatile uint32_t sheng_kb_backlight_level = 0u;
+volatile uint32_t sheng_led_mode = SHENG_LED_MODE_AUTO;
+volatile int32_t sheng_power_policy_stats[4];
+}
+
+namespace {
+volatile uint32_t gUserModeOverride = 0u;
+volatile uint32_t gUserModeValue = SHENG_PM_AUTO;
+
+#if defined(XNU_TARGET_OS_OSX) && XNU_TARGET_OS_OSX
+struct SettingEntry {
+    char key[24];
+    uint32_t bit;
+};
+
+// Portable macOS loginwindow manages PBSleepsMachine directly; powerd clears
+// Sleep On Power Button on IOPMrootDomain on Apple Silicon portables, so leave it unregistered.
+static const SettingEntry kEntries[] __attribute__((section("__DATA_CONST,__const"))) = {
+    {kIOPMSettingWakeOnClamshellKey, SHENG_PM_BIT_WAKE_ON_CLAMSHELL},
+    {kIOPMSettingWakeOnACChangeKey, SHENG_PM_BIT_WAKE_ON_AC},
+    {kIOPMSettingDisplaySleepUsesDimKey, SHENG_PM_BIT_DISPLAY_DIM},
+    {kIOPMSettingSilentRunningKey, SHENG_PM_BIT_SILENT_RUNNING},
+    {kIOPMSettingProModeControl, SHENG_PM_BIT_PRO_MODE},
+};
+constexpr unsigned kEntryCount = static_cast<unsigned>(sizeof kEntries / sizeof kEntries[0]);
+
+OSObject *gSettingHandle = nullptr;
+
+bool parseSettingBool(OSObject *val, bool &out) {
+    if (!val) return false;
+    if (OSNumber *num = OSDynamicCast(OSNumber, val)) {
+        out = num->unsigned32BitValue() != 0u;
+        return true;
+    }
+    if (OSBoolean *flag = OSDynamicCast(OSBoolean, val)) {
+        out = flag->isTrue();
+        return true;
+    }
+    return false;
+}
+
+void applySetting(uint32_t bit, OSObject *val) {
+    bool enabled = false;
+    if (!parseSettingBool(val, enabled)) return;
+    const uint32_t mask = enabled
+        ? (__atomic_fetch_or(&sheng_pm_settings_mask, bit, __ATOMIC_ACQ_REL) | bit)
+        : (__atomic_fetch_and(&sheng_pm_settings_mask, ~bit, __ATOMIC_ACQ_REL) & ~bit);
+    if (bit == SHENG_PM_BIT_SILENT_RUNNING || bit == SHENG_PM_BIT_PRO_MODE) {
+        const bool userOverride = __atomic_load_n(&gUserModeOverride, __ATOMIC_ACQUIRE) != 0u;
+        if (!userOverride) {
+            const uint32_t userMode = __atomic_load_n(&gUserModeValue, __ATOMIC_ACQUIRE);
+            const uint32_t next = sheng_power_effective_mode(userMode, false, mask);
+            sheng_power_policy_set_mode(next, 0);
+        }
+    }
+}
+
+IOReturn settingCallback(OSObject *, const OSSymbol *type, OSObject *val, uintptr_t) {
+    if (!type) return kIOReturnSuccess;
+    const char *name = type->getCStringNoCopy();
+    if (!name) return kIOReturnSuccess;
+    for (unsigned i = 0; i < kEntryCount; ++i) {
+        if (strcmp(name, kEntries[i].key) == 0) {
+            applySetting(kEntries[i].bit, val);
+            __atomic_fetch_add(&sheng_power_policy_stats[1], 1, __ATOMIC_RELAXED);
+            break;
+        }
+    }
+    return kIOReturnSuccess;
+}
+
+void policyThread(void *, wait_result_t) {
+    thread_set_thread_name(current_thread(), "sheng pm policy");
+    IOPMrootDomain *root = nullptr;
+    for (unsigned tries = 0; tries <= 240 && !root; ++tries) {
+        root = IOService::getPMRootDomain();
+        if (!root) IOSleep(250);
+    }
+    if (!root) {
+        sheng_power_policy_stats[0] = -1;
+        IOLog("sheng pm policy: no IOPMrootDomain\n");
+        return;
+    }
+    const OSSymbol *syms[kEntryCount + 1] = {};
+    bool allocOk = true;
+    for (unsigned i = 0; i < kEntryCount; ++i) {
+        syms[i] = OSSymbol::withCString(kEntries[i].key);
+        if (!syms[i]) allocOk = false;
+    }
+    IOReturn rc = kIOReturnNoMemory;
+    if (allocOk) {
+        rc = root->registerPMSettingController(
+            syms, kIOPMSupportedOnAC | kIOPMSupportedOnBatt, settingCallback, nullptr, 0, &gSettingHandle);
+    }
+    if (rc == kIOReturnSuccess) {
+        for (unsigned i = 0; i < kEntryCount; ++i) {
+            OSSymbol *key = const_cast<OSSymbol *>(syms[i]);
+#if defined(IOKIT_ENABLE_SHARED_PTR)
+            if (OSSharedPtr<OSObject> current = root->copyPMSetting(key)) {
+                applySetting(kEntries[i].bit, current.get());
+            }
+#else
+            if (OSObject *current = root->copyPMSetting(key)) {
+                applySetting(kEntries[i].bit, current);
+                current->release();
+            }
+#endif
+        }
+        sheng_power_policy_stats[0] = 2;
+        IOLog("sheng pm policy: registered %u settings (mask=0x%x mode=%u)\n", kEntryCount,
+              __atomic_load_n(&sheng_pm_settings_mask, __ATOMIC_ACQUIRE),
+              __atomic_load_n(&sheng_power_mode, __ATOMIC_ACQUIRE));
+    } else {
+        sheng_power_policy_stats[0] = -3;
+        IOLog("sheng pm policy: registerPMSettingController failed (0x%x)\n", (unsigned)rc);
+    }
+    for (unsigned i = 0; i < kEntryCount; ++i) {
+        if (syms[i]) syms[i]->release();
+    }
+}
+#endif
+}  // namespace
+
+extern "C" void sheng_power_policy_set_mode(uint32_t mode, int from_userspace) {
+    if (!sheng_power_mode_valid(mode)) return;
+    if (from_userspace) {
+        __atomic_store_n(&gUserModeValue, mode, __ATOMIC_RELEASE);
+        __atomic_store_n(&gUserModeOverride, 1u, __ATOMIC_RELEASE);
+        __atomic_fetch_add(&sheng_power_policy_stats[2], 1, __ATOMIC_RELAXED);
+    }
+    const uint32_t prev = __atomic_exchange_n(&sheng_power_mode, mode, __ATOMIC_ACQ_REL);
+    if (prev != mode) {
+        IOLog("sheng pm policy: mode %u -> %u (%s)\n", prev, mode, from_userspace ? "userspace" : "pmsetting");
+        if (sheng_backlight_policy_refresh) sheng_backlight_policy_refresh();
+    }
+}
+
+extern "C" void sheng_power_policy_set_ac(int connected) {
+    const uint32_t prev = connected
+        ? __atomic_fetch_or(&sheng_pm_settings_mask, SHENG_PM_BIT_AC_CONNECTED, __ATOMIC_ACQ_REL)
+        : __atomic_fetch_and(&sheng_pm_settings_mask, ~SHENG_PM_BIT_AC_CONNECTED, __ATOMIC_ACQ_REL);
+    const bool was = (prev & SHENG_PM_BIT_AC_CONNECTED) != 0u;
+    const bool now = connected != 0;
+    if (was != now) __atomic_fetch_add(&sheng_power_policy_stats[3], 1, __ATOMIC_RELAXED);
+}
+
+extern "C" void sheng_power_policy_probe(void) {
+    int32_t expected = 0;
+    if (!__atomic_compare_exchange_n(&sheng_power_policy_stats[0], &expected, 1, false,
+                                     __ATOMIC_ACQ_REL, __ATOMIC_ACQUIRE)) {
+        return;
+    }
+#if defined(XNU_TARGET_OS_OSX) && XNU_TARGET_OS_OSX
+    thread_t thread = nullptr;
+    if (kernel_thread_start(policyThread, nullptr, &thread) == KERN_SUCCESS) {
+        thread_deallocate(thread);
+    } else {
+        sheng_power_policy_stats[0] = -2;
+    }
+#else
+    sheng_power_policy_stats[0] = 2;
+#endif
+}

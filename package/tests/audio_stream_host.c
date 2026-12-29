@@ -1,1 +1,69 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KI2luY2x1ZGUgPHN0ZGlvLmg+CiNpbmNsdWRlIDxzdGRsaWIuaD4KI2luY2x1ZGUgPHN0cmluZy5oPgojaW5jbHVkZSAiLi4vU2hlbmdBdWRpb1N0cmVhbS5oIgpzdGF0aWMgdW5zaWduZWQgY2hlY2tzOwojZGVmaW5lIENIRUNLKHgpIGRvIHsrK2NoZWNrczsgaWYgKCEoeCkpIHtmcHJpbnRmKHN0ZGVyciwiRkFJTCAldTogJXNcbiIsX19MSU5FX18sI3gpOyBleGl0KDEpO319IHdoaWxlICgwKQpzdGF0aWMgQXJBbnN3ZXIgYW5zd2VyKGNvbnN0IEFyU3RyZWFtICpzLCB1bnNpZ25lZCBzbG90LCB1bnNpZ25lZCB0b2tlbikgewogICAgQXJBbnN3ZXIgYSA9IHswfTsKICAgIGEub3Bjb2RlID0gcy0+Y2FwdHVyZSA/IEFSX09QX1JFQURfRE9ORSA6IEFSX09QX1dSSVRFX0RPTkU7CiAgICBhLmtpbmQgPSBzLT5jYXB0dXJlID8gQXJSZWFkRG9uZSA6IEFyV3JpdGVEb25lOwogICAgYS5zcmNfZG9tYWluID0gR1BSX0RPTUFJTl9BRFNQOyBhLmRzdF9kb21haW4gPSBHUFJfRE9NQUlOX0FQUFM7CiAgICBhLnNyY19wb3J0ID0gcy0+ZW5kcG9pbnQ7IGEuZHN0X3BvcnQgPSBzLT5wb3J0OyBhLnRva2VuID0gdG9rZW47CiAgICBhLmFkZHJlc3MgPSBzLT5iYXNlICsgc2xvdCAqIHMtPmJ5dGVzOyBhLmhhbmRsZSA9IHMtPmhhbmRsZTsKICAgIGEuZGF0YV9ieXRlcyA9IHMtPmNhcHR1cmUgPyBzLT5ieXRlcyA6IDA7CiAgICByZXR1cm4gYTsKfQppbnQgbWFpbih2b2lkKSB7CiAgICBmb3IgKHVuc2lnbmVkIGNhcHR1cmUgPSAwOyBjYXB0dXJlIDwgMjsgKytjYXB0dXJlKSB7CiAgICAgICAgQXJTdHJlYW0gcyA9IHswfTsgdW5zaWduZWQgc2xvdCA9IDk5LCByZXN1bHQgPSA5OTsKICAgICAgICBDSEVDSyghYXJfc3RyZWFtX2JlZ2luKCZzLCBVSU5UNjRfTUFYLTgsIDk2MCwgOCwgNCwgMHgyMDAxLCAweDYwMDEsIGNhcHR1cmUpKTsKICAgICAgICBDSEVDSyghYXJfc3RyZWFtX2JlZ2luKCZzLCAweDFkMDAwMDAwMFVMTCwgOTYwLCA5LCA0LCAweDIwMDEsIDB4NjAwMSwgY2FwdHVyZSkpOwogICAgICAgIENIRUNLKGFyX3N0cmVhbV9iZWdpbigmcywgMHgxZDAwMDAwMDBVTEwsIDk2MCwgOCwgNCwgMHgyMDAxLCAweDYwMDEsIGNhcHR1cmUpKTsKICAgICAgICBDSEVDSyghYXJfc3RyZWFtX3Jlc2VydmUoJnMsIDAsICZzbG90KSk7CiAgICAgICAgZm9yICh1bnNpZ25lZCBuID0gMTsgbiA8PSA4OyArK24pIHtDSEVDSyhhcl9zdHJlYW1fcmVzZXJ2ZSgmcyxuLCZzbG90KSk7IENIRUNLKHNsb3Q9PW4tMSk7fQogICAgICAgIENIRUNLKHMucGVuZGluZz09OCAmJiAhYXJfc3RyZWFtX3Jlc2VydmUoJnMsOSwmc2xvdCkpOwogICAgICAgIEFyQW5zd2VyIHZhbGlkID0gYW5zd2VyKCZzLCAzLCA0KSwgYTsKICAgICAgICBmb3IgKHVuc2lnbmVkIG4gPSAwOyBuIDwgMTM7ICsrbikgewogICAgICAgICAgICBhID0gdmFsaWQ7CiAgICAgICAgICAgIHN3aXRjaCAobikgewogICAgICAgICAgICBjYXNlIDA6IGEudG9rZW4rKzsgYnJlYWs7IGNhc2UgMTogYS5oYW5kbGUrKzsgYnJlYWs7CiAgICAgICAgICAgIGNhc2UgMjogYS5hZGRyZXNzLS07IGJyZWFrOyBjYXNlIDM6IGEuYWRkcmVzcz1zLmJhc2UtMTsgYnJlYWs7CiAgICAgICAgICAgIGNhc2UgNDogYS5hZGRyZXNzPXMuYmFzZSs4Kjk2MDsgYnJlYWs7IGNhc2UgNTogYS5hZGRyZXNzPVVJTlQ2NF9NQVg7IGJyZWFrOwogICAgICAgICAgICBjYXNlIDY6IGEuc3JjX2RvbWFpbisrOyBicmVhazsgY2FzZSA3OiBhLmRzdF9kb21haW4rKzsgYnJlYWs7CiAgICAgICAgICAgIGNhc2UgODogYS5zcmNfcG9ydCsrOyBicmVhazsgY2FzZSA5OiBhLmRzdF9wb3J0Kys7IGJyZWFrOwogICAgICAgICAgICBjYXNlIDEwOiBhLmtpbmQ9QXJVbmtub3duOyBicmVhazsgY2FzZSAxMTogYS5vcGNvZGUrKzsgYnJlYWs7IGRlZmF1bHQ6IGEudG9rZW49MDsKICAgICAgICAgICAgfQogICAgICAgICAgICBDSEVDSyhhcl9zdHJlYW1fY29tcGxldGUoJnMsJmEsJnJlc3VsdCk9PTApOyBDSEVDSyhzLnBlbmRpbmc9PTgpOwogICAgICAgIH0KICAgICAgICBpZiAoY2FwdHVyZSkgewogICAgICAgICAgICBmb3IgKHVuc2lnbmVkIG49MDsgbjw2OyArK24pIHsKICAgICAgICAgICAgICAgIGE9dmFsaWQ7CiAgICAgICAgICAgICAgICBzd2l0Y2gobikgewogICAgICAgICAgICAgICAgY2FzZSAwOiBhLm9mZnNldD0xOyBicmVhazsgY2FzZSAxOiBhLmRhdGFfYnl0ZXM9MzsgYnJlYWs7CiAgICAgICAgICAgICAgICBjYXNlIDI6IGEub2Zmc2V0PTk2MjsgYnJlYWs7IGNhc2UgMzogYS5kYXRhX2J5dGVzPTk2MjsgYnJlYWs7CiAgICAgICAgICAgICAgICBjYXNlIDQ6IGEub2Zmc2V0PTk2MDsgYS5kYXRhX2J5dGVzPTI7IGJyZWFrOwogICAgICAgICAgICAgICAgZGVmYXVsdDogYS5vZmZzZXQ9VUlOVDMyX01BWDsgYS5kYXRhX2J5dGVzPVVJTlQzMl9NQVg7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBDSEVDSyghYXJfc3RyZWFtX2NvbXBsZXRlKCZzLCZhLCZyZXN1bHQpKTsgQ0hFQ0socy5wZW5kaW5nPT04KTsKICAgICAgICAgICAgfQogICAgICAgICAgICBhPXZhbGlkOyBhLm9mZnNldD05NjA7IGEuZGF0YV9ieXRlcz0wOwogICAgICAgICAgICBDSEVDSyhhcl9zdHJlYW1fY29tcGxldGUoJnMsJmEsJnJlc3VsdCk9PTEpOyBDSEVDSyhyZXN1bHQ9PTMgJiYgcy5wZW5kaW5nPT03KTsKICAgICAgICB9IGVsc2UgQ0hFQ0soYXJfc3RyZWFtX2NvbXBsZXRlKCZzLCZ2YWxpZCwmcmVzdWx0KT09MSk7CiAgICAgICAgQ0hFQ0soIWFyX3N0cmVhbV9jb21wbGV0ZSgmcywmdmFsaWQsJnJlc3VsdCkpOyBDSEVDSyhzLnBlbmRpbmc9PTcpOwogICAgICAgIENIRUNLKGFyX3N0cmVhbV9yZXNlcnZlKCZzLDksJnNsb3QpICYmIHNsb3Q9PTMpOwogICAgICAgIENIRUNLKCFhcl9zdHJlYW1fY29tcGxldGUoJnMsJnZhbGlkLCZyZXN1bHQpKTsKICAgICAgICBhPWFuc3dlcigmcywzLDkpOyBhLnN0YXR1cz0xOwogICAgICAgIENIRUNLKGFyX3N0cmVhbV9jb21wbGV0ZSgmcywmYSwmcmVzdWx0KT09LTEgJiYgcy5wZW5kaW5nPT03KTsKICAgICAgICBhcl9zdHJlYW1fcmV0aXJlKCZzKTsgQ0hFQ0socy5wZW5kaW5nPT0wICYmICFzLmFjdGl2ZSk7CiAgICAgICAgQ0hFQ0soIWFyX3N0cmVhbV9jb21wbGV0ZSgmcywmYSwmcmVzdWx0KSk7CiAgICAgICAgQ0hFQ0soYXJfc3RyZWFtX2JlZ2luKCZzLHMuYmFzZSw5NjAsOCw0LDB4MjAwMSwweDYwMDEsY2FwdHVyZSkpOwogICAgICAgIENIRUNLKGFyX3N0cmVhbV9yZXNlcnZlKCZzLDEwMCwmc2xvdCkpOwogICAgICAgIENIRUNLKCFhcl9zdHJlYW1fY29tcGxldGUoJnMsJnZhbGlkLCZyZXN1bHQpKTsKICAgICAgICBhPWFuc3dlcigmcyxzbG90LDEwMCk7IENIRUNLKGFyX3N0cmVhbV9jb21wbGV0ZSgmcywmYSwmcmVzdWx0KT09MSk7CiAgICAgICAgcy5wb2lzb25lZD0xOyBDSEVDSyghYXJfc3RyZWFtX2JlZ2luKCZzLHMuYmFzZSw5NjAsOCw0LDB4MjAwMSwweDYwMDEsY2FwdHVyZSkpOwogICAgfQogICAgcHJpbnRmKCJQQVNTIGF1ZGlvLXN0cmVhbTogJXUgY2hlY2tzXG4iLGNoZWNrcyk7CiAgICByZXR1cm4gMDsKfQo=
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include "../ShengAudioStream.h"
+static unsigned checks;
+#define CHECK(x) do {++checks; if (!(x)) {fprintf(stderr,"FAIL %u: %s\n",__LINE__,#x); exit(1);}} while (0)
+static ArAnswer answer(const ArStream *s, unsigned slot, unsigned token) {
+    ArAnswer a = {0};
+    a.opcode = s->capture ? AR_OP_READ_DONE : AR_OP_WRITE_DONE;
+    a.kind = s->capture ? ArReadDone : ArWriteDone;
+    a.src_domain = GPR_DOMAIN_ADSP; a.dst_domain = GPR_DOMAIN_APPS;
+    a.src_port = s->endpoint; a.dst_port = s->port; a.token = token;
+    a.address = s->base + slot * s->bytes; a.handle = s->handle;
+    a.data_bytes = s->capture ? s->bytes : 0;
+    return a;
+}
+int main(void) {
+    for (unsigned capture = 0; capture < 2; ++capture) {
+        ArStream s = {0}; unsigned slot = 99, result = 99;
+        CHECK(!ar_stream_begin(&s, UINT64_MAX-8, 960, 8, 4, 0x2001, 0x6001, capture));
+        CHECK(!ar_stream_begin(&s, 0x1d0000000ULL, 960, 9, 4, 0x2001, 0x6001, capture));
+        CHECK(ar_stream_begin(&s, 0x1d0000000ULL, 960, 8, 4, 0x2001, 0x6001, capture));
+        CHECK(!ar_stream_reserve(&s, 0, &slot));
+        for (unsigned n = 1; n <= 8; ++n) {CHECK(ar_stream_reserve(&s,n,&slot)); CHECK(slot==n-1);}
+        CHECK(s.pending==8 && !ar_stream_reserve(&s,9,&slot));
+        ArAnswer valid = answer(&s, 3, 4), a;
+        for (unsigned n = 0; n < 13; ++n) {
+            a = valid;
+            switch (n) {
+            case 0: a.token++; break; case 1: a.handle++; break;
+            case 2: a.address--; break; case 3: a.address=s.base-1; break;
+            case 4: a.address=s.base+8*960; break; case 5: a.address=UINT64_MAX; break;
+            case 6: a.src_domain++; break; case 7: a.dst_domain++; break;
+            case 8: a.src_port++; break; case 9: a.dst_port++; break;
+            case 10: a.kind=ArUnknown; break; case 11: a.opcode++; break; default: a.token=0;
+            }
+            CHECK(ar_stream_complete(&s,&a,&result)==0); CHECK(s.pending==8);
+        }
+        if (capture) {
+            for (unsigned n=0; n<6; ++n) {
+                a=valid;
+                switch(n) {
+                case 0: a.offset=1; break; case 1: a.data_bytes=3; break;
+                case 2: a.offset=962; break; case 3: a.data_bytes=962; break;
+                case 4: a.offset=960; a.data_bytes=2; break;
+                default: a.offset=UINT32_MAX; a.data_bytes=UINT32_MAX;
+                }
+                CHECK(!ar_stream_complete(&s,&a,&result)); CHECK(s.pending==8);
+            }
+            a=valid; a.offset=960; a.data_bytes=0;
+            CHECK(ar_stream_complete(&s,&a,&result)==1); CHECK(result==3 && s.pending==7);
+        } else CHECK(ar_stream_complete(&s,&valid,&result)==1);
+        CHECK(!ar_stream_complete(&s,&valid,&result)); CHECK(s.pending==7);
+        CHECK(ar_stream_reserve(&s,9,&slot) && slot==3);
+        CHECK(!ar_stream_complete(&s,&valid,&result));
+        a=answer(&s,3,9); a.status=1;
+        CHECK(ar_stream_complete(&s,&a,&result)==-1 && s.pending==7);
+        ar_stream_retire(&s); CHECK(s.pending==0 && !s.active);
+        CHECK(!ar_stream_complete(&s,&a,&result));
+        CHECK(ar_stream_begin(&s,s.base,960,8,4,0x2001,0x6001,capture));
+        CHECK(ar_stream_reserve(&s,100,&slot));
+        CHECK(!ar_stream_complete(&s,&valid,&result));
+        a=answer(&s,slot,100); CHECK(ar_stream_complete(&s,&a,&result)==1);
+        s.poisoned=1; CHECK(!ar_stream_begin(&s,s.base,960,8,4,0x2001,0x6001,capture));
+    }
+    printf("PASS audio-stream: %u checks\n",checks);
+    return 0;
+}

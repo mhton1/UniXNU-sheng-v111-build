@@ -1,1 +1,67 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVAovLyBJbnNwZWN0IHRoZSBvcmlnaW5hbCBmcmFtZXdvcmsuIE5ldmVyIHB1Ymxpc2ggYSBkZXZpY2Ugb3IgZmFrZSBpdHMgbWV0aG9kcy4KI2luY2x1ZGUgPGNzdGRsaWI+CiNpbmNsdWRlIDxjc3RyaW5nPgojaW5jbHVkZSA8Y3N0ZGludD4KI2luY2x1ZGUgPHVuaXN0ZC5oPgojaW5jbHVkZSA8ZGxmY24uaD4KI2luY2x1ZGUgPG9iamMvcnVudGltZS5oPgojaW5jbHVkZSAiTWV0YWxSdW50aW1lRGlhZ25vc3RpY0lucHV0cy5oIgpzdGF0aWMgdm9pZCBuYXRpdmVfbWV0YWxfcnVudGltZV9kaWFnbm9zdGljKCkgewogICAgdm9pZCAqbWV0YWwgPSBkbG9wZW4oIi9TeXN0ZW0vTGlicmFyeS9GcmFtZXdvcmtzL01ldGFsLmZyYW1ld29yay9NZXRhbCIsIFJUTERfTk9XIHwgUlRMRF9MT0NBTCk7CiAgICBpZiAoIW1ldGFsKSBfZXhpdCg3NSk7CiNkZWZpbmUgT1JJR0lOQUwobmFtZSkgYXV0byBuYW1lID0gcmVpbnRlcnByZXRfY2FzdDxkZWNsdHlwZSgmOjpuYW1lKT4oZGxzeW0oUlRMRF9ERUZBVUxULCAjbmFtZSkpOyBpZiAoIW5hbWUpIF9leGl0KDc2KQogICAgT1JJR0lOQUwob2JqY19nZXRDbGFzcyk7CiAgICBPUklHSU5BTChvYmpjX2dldE1ldGFDbGFzcyk7CiAgICBPUklHSU5BTChjbGFzc19nZXRJbnN0YW5jZVNpemUpOwogICAgT1JJR0lOQUwoY2xhc3NfZ2V0SW5zdGFuY2VNZXRob2QpOwogICAgT1JJR0lOQUwoY2xhc3NfZ2V0U3VwZXJjbGFzcyk7CiAgICBPUklHSU5BTChjbGFzc19nZXROYW1lKTsKICAgIE9SSUdJTkFMKHNlbF9yZWdpc3Rlck5hbWUpOwogICAgT1JJR0lOQUwobWV0aG9kX2dldFR5cGVFbmNvZGluZyk7CiAgICBPUklHSU5BTChtZXRob2RfZ2V0SW1wbGVtZW50YXRpb24pOwojdW5kZWYgT1JJR0lOQUwKICAgIGF1dG8gY3JlYXRlID0gcmVpbnRlcnByZXRfY2FzdDx2b2lkICooKikoKT4oZGxzeW0obWV0YWwsICJNVExDcmVhdGVTeXN0ZW1EZWZhdWx0RGV2aWNlIikpOwogICAgaWYgKCFjcmVhdGUpIF9leGl0KDc3KTsKICAgIENsYXNzIGJhc2UgPSBvYmpjX2dldENsYXNzKCJfTVRMRGV2aWNlIiksIG1ldGEgPSBvYmpjX2dldE1ldGFDbGFzcygiX01UTERldmljZSIpOwogICAgaWYgKCFiYXNlIHx8ICFtZXRhIHx8IGNsYXNzX2dldEluc3RhbmNlU2l6ZShiYXNlKSAhPSBleHBlY3RlZF9tZXRhbF9pbnN0YW5jZV9ieXRlcyB8fAogICAgICAgIHN0cmNtcChjbGFzc19nZXROYW1lKGNsYXNzX2dldFN1cGVyY2xhc3MoYmFzZSkpLCAiTlNPYmplY3QiKSkgX2V4aXQoNzgpOwogICAgdWludHB0cl90IHNsaWRlID0gcmVpbnRlcnByZXRfY2FzdDx1aW50cHRyX3Q+KGNyZWF0ZSkgLSBleHBlY3RlZF9tZXRhbF9jcmVhdGVfYWRkcmVzczsKICAgIHVuc2lnbmVkIGluZGV4ID0gMDsKICAgIGZvciAoY29uc3QgYXV0byAmdGVzdCA6IGV4cGVjdGVkX21ldGFsX21ldGhvZHMpIHsKICAgICAgICBDbGFzcyBjbHMgPSB0ZXN0Lm1ldGEgPyBtZXRhIDogYmFzZTsKICAgICAgICBNZXRob2QgbWV0aG9kID0gY2xhc3NfZ2V0SW5zdGFuY2VNZXRob2QoY2xzLCBzZWxfcmVnaXN0ZXJOYW1lKHRlc3Quc2VsZWN0b3IpKTsKICAgICAgICBpZiAoIW1ldGhvZCB8fCBzdHJjbXAobWV0aG9kX2dldFR5cGVFbmNvZGluZyhtZXRob2QpLCB0ZXN0LmVuY29kaW5nKSB8fAogICAgICAgICAgICByZWludGVycHJldF9jYXN0PHVpbnRwdHJfdD4obWV0aG9kX2dldEltcGxlbWVudGF0aW9uKG1ldGhvZCkpICE9IHRlc3QuaW1wbGVtZW50YXRpb24gKyBzbGlkZSkKICAgICAgICAgICAgX2V4aXQoMHg0ZDAwMDAwMCB8IGluZGV4KTsKICAgICAgICArK2luZGV4OwogICAgfQogICAgLy8gQ2hlY2sgdGhlIGFjdHVhbCBJT0tpdCBzZXJ2aWNlIGludmVudG9yeSBiZWZvcmUgY2FsbGluZyBvcmlnaW5hbCBNZXRhbC4KICAgIGF1dG8gbWF0Y2hpbmcgPSByZWludGVycHJldF9jYXN0PHZvaWQgKigqKShjb25zdCBjaGFyICopPihkbHN5bShSVExEX0RFRkFVTFQsICJJT1NlcnZpY2VNYXRjaGluZyIpKTsKICAgIGF1dG8gc2VydmljZXMgPSByZWludGVycHJldF9jYXN0PGludCAoKikodW5zaWduZWQsIHZvaWQgKiwgdW5zaWduZWQgKik+KGRsc3ltKFJUTERfREVGQVVMVCwgIklPU2VydmljZUdldE1hdGNoaW5nU2VydmljZXMiKSk7CiAgICBhdXRvIG5leHQgPSByZWludGVycHJldF9jYXN0PHVuc2lnbmVkICgqKSh1bnNpZ25lZCk+KGRsc3ltKFJUTERfREVGQVVMVCwgIklPSXRlcmF0b3JOZXh0IikpOwogICAgYXV0byByZWxlYXNlID0gcmVpbnRlcnByZXRfY2FzdDxpbnQgKCopKHVuc2lnbmVkKT4oZGxzeW0oUlRMRF9ERUZBVUxULCAiSU9PYmplY3RSZWxlYXNlIikpOwogICAgaWYgKCFtYXRjaGluZyB8fCAhc2VydmljZXMgfHwgIW5leHQgfHwgIXJlbGVhc2UpIF9leGl0KDc5KTsKICAgIHZvaWQgKmRpY3Rpb25hcnkgPSBtYXRjaGluZygiSU9BY2NlbGVyYXRvckVTIik7CiAgICBpZiAoIWRpY3Rpb25hcnkpIF9leGl0KDgwKTsKICAgIHVuc2lnbmVkIGl0ZXJhdG9yID0gMDsKICAgIGludCBxdWVyeV9yZXN1bHQgPSBzZXJ2aWNlcygwLCBkaWN0aW9uYXJ5LCAmaXRlcmF0b3IpOwogICAgaWYgKHF1ZXJ5X3Jlc3VsdCkgX2V4aXQocXVlcnlfcmVzdWx0KTsKICAgIC8vIFhOVSdzIGFjdHVhbCBtYXRjaGluZyBwYXRoIHJldHVybnMgS0VSTl9TVUNDRVNTIHdpdGggYSBudWxsIGl0ZXJhdG9yCiAgICAvLyB3aGVuIElPU2VydmljZTo6Z2V0TWF0Y2hpbmdTZXJ2aWNlcyBoYXMgbm8gbWF0Y2hpbmcgb2JqZWN0cy4KICAgIGlmIChpdGVyYXRvcikgewogICAgICAgIHVuc2lnbmVkIHNlcnZpY2UgPSBuZXh0KGl0ZXJhdG9yKTsKICAgICAgICBpZiAoc2VydmljZSkgeyByZWxlYXNlKHNlcnZpY2UpOyByZWxlYXNlKGl0ZXJhdG9yKTsgX2V4aXQoODIpOyB9CiAgICAgICAgaWYgKHJlbGVhc2UoaXRlcmF0b3IpKSBfZXhpdCg4Myk7CiAgICB9CiAgICBpZiAoY3JlYXRlKCkgIT0gbnVsbHB0cikgX2V4aXQoODQpOwogICAgLy8gVGhlIG9ic2VydmVkIG5pbCBkZXZpY2UgaXMgYW4gZXhwbGljaXQgbWlzc2luZy1wcm92aWRlciByZXN1bHQsIG5ldmVyCiAgICAvLyBzdWNjZXNzIGZvciBBZHJlbm8vTWV0YWwgcmVuZGVyaW5nLiBBbGwgb3JpZ2luYWwgY29kZSByZW1haW5zIHVudG91Y2hlZC4KICAgIF9leGl0KDc0KTsKfQoKaW50IG1haW4oKSB7CiAgICBpZiAoZ2V0cGlkKCkgIT0gMSB8fCBnZXRwYWdlc2l6ZSgpICE9IDQwOTYgfHwgc3lzY29uZihfU0NfUEFHRVNJWkUpICE9IDQwOTYpIF9leGl0KDYxKTsKICAgIG5hdGl2ZV9tZXRhbF9ydW50aW1lX2RpYWdub3N0aWMoKTsKICAgIF9leGl0KDg1KTsKfQo=
+// SPDX-License-Identifier: MIT
+// Inspect the original framework. Never publish a device or fake its methods.
+#include <cstdlib>
+#include <cstring>
+#include <cstdint>
+#include <unistd.h>
+#include <dlfcn.h>
+#include <objc/runtime.h>
+#include "MetalRuntimeDiagnosticInputs.h"
+static void native_metal_runtime_diagnostic() {
+    void *metal = dlopen("/System/Library/Frameworks/Metal.framework/Metal", RTLD_NOW | RTLD_LOCAL);
+    if (!metal) _exit(75);
+#define ORIGINAL(name) auto name = reinterpret_cast<decltype(&::name)>(dlsym(RTLD_DEFAULT, #name)); if (!name) _exit(76)
+    ORIGINAL(objc_getClass);
+    ORIGINAL(objc_getMetaClass);
+    ORIGINAL(class_getInstanceSize);
+    ORIGINAL(class_getInstanceMethod);
+    ORIGINAL(class_getSuperclass);
+    ORIGINAL(class_getName);
+    ORIGINAL(sel_registerName);
+    ORIGINAL(method_getTypeEncoding);
+    ORIGINAL(method_getImplementation);
+#undef ORIGINAL
+    auto create = reinterpret_cast<void *(*)()>(dlsym(metal, "MTLCreateSystemDefaultDevice"));
+    if (!create) _exit(77);
+    Class base = objc_getClass("_MTLDevice"), meta = objc_getMetaClass("_MTLDevice");
+    if (!base || !meta || class_getInstanceSize(base) != expected_metal_instance_bytes ||
+        strcmp(class_getName(class_getSuperclass(base)), "NSObject")) _exit(78);
+    uintptr_t slide = reinterpret_cast<uintptr_t>(create) - expected_metal_create_address;
+    unsigned index = 0;
+    for (const auto &test : expected_metal_methods) {
+        Class cls = test.meta ? meta : base;
+        Method method = class_getInstanceMethod(cls, sel_registerName(test.selector));
+        if (!method || strcmp(method_getTypeEncoding(method), test.encoding) ||
+            reinterpret_cast<uintptr_t>(method_getImplementation(method)) != test.implementation + slide)
+            _exit(0x4d000000 | index);
+        ++index;
+    }
+    // Check the actual IOKit service inventory before calling original Metal.
+    auto matching = reinterpret_cast<void *(*)(const char *)>(dlsym(RTLD_DEFAULT, "IOServiceMatching"));
+    auto services = reinterpret_cast<int (*)(unsigned, void *, unsigned *)>(dlsym(RTLD_DEFAULT, "IOServiceGetMatchingServices"));
+    auto next = reinterpret_cast<unsigned (*)(unsigned)>(dlsym(RTLD_DEFAULT, "IOIteratorNext"));
+    auto release = reinterpret_cast<int (*)(unsigned)>(dlsym(RTLD_DEFAULT, "IOObjectRelease"));
+    if (!matching || !services || !next || !release) _exit(79);
+    void *dictionary = matching("IOAcceleratorES");
+    if (!dictionary) _exit(80);
+    unsigned iterator = 0;
+    int query_result = services(0, dictionary, &iterator);
+    if (query_result) _exit(query_result);
+    // XNU's actual matching path returns KERN_SUCCESS with a null iterator
+    // when IOService::getMatchingServices has no matching objects.
+    if (iterator) {
+        unsigned service = next(iterator);
+        if (service) { release(service); release(iterator); _exit(82); }
+        if (release(iterator)) _exit(83);
+    }
+    if (create() != nullptr) _exit(84);
+    // The observed nil device is an explicit missing-provider result, never
+    // success for Adreno/Metal rendering. All original code remains untouched.
+    _exit(74);
+}
+
+int main() {
+    if (getpid() != 1 || getpagesize() != 4096 || sysconf(_SC_PAGESIZE) != 4096) _exit(61);
+    native_metal_runtime_diagnostic();
+    _exit(85);
+}

@@ -1,1 +1,87 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVAovLyBCb3VuZGVkIHN0YWNrIHNsaWNlcywgbm90IGEgc3RvcHBlZC10YXNrIG9yIGF0b21pYyBzdGFjayBzbmFwc2hvdC4KI2lmbmRlZiBTSEVOR19CT09UX1VJX1RSQUNFX0NPUkVfSAojZGVmaW5lIFNIRU5HX0JPT1RfVUlfVFJBQ0VfQ09SRV9ICiNkZWZpbmUgQlRfTUFYX1RIUkVBRFMgNjQKI2RlZmluZSBCVF9NQVhfR1JPVVBTICgyKkJUX01BWF9USFJFQURTKQojZGVmaW5lIEJUX0ZSQU1FUyAxOCAgIC8qIHRoZSBiYW5uZXIgc2hvd3MgODsgdGhlIGJvb3QgbG9nJ3MgZGVlcCByb3dzIHRoZSByZXN0IChhIGJsb2NrZWQgdGhyZWFkJ3MgY2FsbGVyIG5hbWVzIHdoYXQgaXQgd2FpdHMgZm9yKSAqLwojZGVmaW5lIEJUX1JPV1MgMTQKI2RlZmluZSBCVF9IQUxGIDYwCiNpZm5kZWYgQlRfVVNFUl9BRERSRVNTX0JJVFMKI2RlZmluZSBCVF9VU0VSX0FERFJFU1NfQklUUyAzOQojZW5kaWYKI2lmbmRlZiBCVF9TVFJJUF9VU0VSX1BDCiNkZWZpbmUgQlRfU1RSSVBfVVNFUl9QQyh2YWx1ZSkgKHZhbHVlKQojZW5kaWYKc3RydWN0IGJ0X2VudHJ5IHsKIHVpbnQ2NF90IHBjLGxyLGZwLGZyYW1lc1tCVF9GUkFNRVNdLHJlZ3NbOF0sdHJhcDsKIGludCBwZWVyO3Vuc2lnbmVkIHBlZXJfY29kZTsKIHVuc2lnbmVkIGluZGV4LGNvdW50LGVycm9yOwogY2hhciByb2xlOwp9OwpzdHJ1Y3QgYnRfZ3JvdXBzIHtzdHJ1Y3QgYnRfZW50cnkgZW50cmllc1tCVF9NQVhfR1JPVVBTXTt1bnNpZ25lZCBjb3VudCx0aHJlYWRzLHJlYWRfZmFpbHVyZXM7fTsKdHlwZWRlZiBpbnQgKCpidF9yZWFkZXIpKHZvaWQgKix1aW50NjRfdCx2b2lkICosdW5zaWduZWQpOwpzdGF0aWMgaW50IGJ0X3VzZXIodWludDY0X3QgYWRkcmVzcyx1bnNpZ25lZCBzaXplKSB7CiByZXR1cm4gYWRkcmVzcz49NDA5NiAmJiBhZGRyZXNzPChVSU5UNjRfQygxKTw8QlRfVVNFUl9BRERSRVNTX0JJVFMpICYmIHNpemU8PShVSU5UNjRfQygxKTw8QlRfVVNFUl9BRERSRVNTX0JJVFMpLWFkZHJlc3M7Cn0Kc3RhdGljIHZvaWQgYnRfd2Fsa19uKHN0cnVjdCBidF9lbnRyeSAqZSxidF9yZWFkZXIgcmVhZCx2b2lkICpjb250ZXh0LHVpbnQ2NF90ICpmcmFtZXMsdW5zaWduZWQgbGltaXQpIHsKIHVpbnQ2NF90IGZwPWUtPmZwOwogZm9yKHVuc2lnbmVkIGk9MDtpPGxpbWl0ICYmIGZwOysraSkgewogIHVpbnQ2NF90IHBhaXJbMl09ezB9OwogIGlmKCFidF91c2VyKGZwLHNpemVvZihwYWlyKSkgfHwgKGZwJjE1KSl7ZS0+ZXJyb3I9MjticmVhazt9CiAgaWYocmVhZChjb250ZXh0LGZwLHBhaXIsc2l6ZW9mKHBhaXIpKSl7ZS0+ZXJyb3I9MTticmVhazt9CiAgcGFpclsxXT1CVF9TVFJJUF9VU0VSX1BDKHBhaXJbMV0pOwogIGlmKHBhaXJbMV0gJiYgIWJ0X3VzZXIocGFpclsxXSw0KSl7ZS0+ZXJyb3I9MjticmVhazt9CiAgZnJhbWVzW2ldPXBhaXJbMV07CiAgaWYoIXBhaXJbMF0pYnJlYWs7CiAgaWYocGFpclswXTw9ZnAgfHwgcGFpclswXS1mcD4xMDQ4NTc2KXtlLT5lcnJvcj0zO2JyZWFrO30KICBmcD1wYWlyWzBdOwogfQp9CnN0YXRpYyB2b2lkIGJ0X3dhbGsoc3RydWN0IGJ0X2VudHJ5ICplLGJ0X3JlYWRlciByZWFkLHZvaWQgKmNvbnRleHQpIHsKIGJ0X3dhbGtfbihlLHJlYWQsY29udGV4dCxlLT5mcmFtZXMsQlRfRlJBTUVTKTsKfQovLyBFeGFjdCBpbnRlZ2VyIGVuY29kaW5nLCBub3QgdHJ1bmNhdGVkIHBvaW50ZXJzLiBTZXZlbiByYWRpeC02NCBkaWdpdHMgY292ZXIKLy8gYWxsIG5hdGl2ZSAzOS1iaXQgdXNlciBhZGRyZXNzZXMuIFRoaXMgYWxwaGFiZXQgYXZvaWRzIHB1bmN0dWF0aW9uIHNlcGFyYXRvcnMuCnN0YXRpYyB2b2lkIGJ0X2FkZHJlc3MoY2hhciBvdXRbOV0sdWludDY0X3QgdmFsdWUpIHsKIHN0YXRpYyBjb25zdCBjaGFyIGRpZ2l0c1tdPSIwMTIzNDU2Nzg5QUJDREVGR0hJSktMTU5PUFFSU1RVVldYWVphYmNkZWZnaGlqa2xtbm9wcXJzdHV2d3h5ei1fIjsKIGNoYXIgcmV2ZXJzZVsxMV07dW5zaWduZWQgbj0wOwogZG97cmV2ZXJzZVtuKytdPWRpZ2l0c1t2YWx1ZSY2M107dmFsdWU+Pj02O313aGlsZSh2YWx1ZSAmJiBuPHNpemVvZihyZXZlcnNlKSk7CiBpZihuPjgpe291dFswXT0nPyc7b3V0WzFdPTA7cmV0dXJuO30KIGZvcih1bnNpZ25lZCBpPTA7aTxuOysraSlvdXRbaV09cmV2ZXJzZVtuLWktMV07b3V0W25dPTA7Cn0Kc3RhdGljIGludCBidF9zYW1lKGNvbnN0IHN0cnVjdCBidF9lbnRyeSAqYSxjb25zdCBzdHJ1Y3QgYnRfZW50cnkgKmIpIHsKIHJldHVybiBhLT5yb2xlPT1iLT5yb2xlICYmIGEtPnBjPT1iLT5wYyAmJiBhLT5scj09Yi0+bHIgJiYgYS0+ZXJyb3I9PWItPmVycm9yICYmIGEtPnBlZXI9PWItPnBlZXIgJiYgYS0+cGVlcl9jb2RlPT1iLT5wZWVyX2NvZGUgJiYKICAhbWVtY21wKGEtPmZyYW1lcyxiLT5mcmFtZXMsc2l6ZW9mKGEtPmZyYW1lcykpOwp9CnN0YXRpYyB2b2lkIGJ0X2FkZChzdHJ1Y3QgYnRfZ3JvdXBzICpnLGNvbnN0IHN0cnVjdCBidF9lbnRyeSAqZW50cnkpIHsKICsrZy0+dGhyZWFkcztnLT5yZWFkX2ZhaWx1cmVzKz1lbnRyeS0+ZXJyb3I9PTE7CiBmb3IodW5zaWduZWQgaT0wO2k8Zy0+Y291bnQ7KytpKWlmKGJ0X3NhbWUoJmctPmVudHJpZXNbaV0sZW50cnkpKXsrK2ctPmVudHJpZXNbaV0uY291bnQ7cmV0dXJuO30KIGlmKGctPmNvdW50PEJUX01BWF9HUk9VUFMpe2ctPmVudHJpZXNbZy0+Y291bnRdPSplbnRyeTtnLT5lbnRyaWVzW2ctPmNvdW50KytdLmNvdW50PTE7fQp9CnN0YXRpYyB2b2lkIGJ0X2Zvcm1hdChjb25zdCBzdHJ1Y3QgYnRfZW50cnkgKmUsdW5zaWduZWQgaGFsZixjaGFyIG91dFtCVF9IQUxGXSkgewogY2hhciBhWzZdWzldOwogaWYoIWhhbGYpIHsKICBidF9hZGRyZXNzKGFbMF0sZS0+cGMpO2J0X2FkZHJlc3MoYVsxXSxlLT5scik7CiAgZm9yKHVuc2lnbmVkIGk9MDtpPDQ7KytpKWJ0X2FkZHJlc3MoYVtpKzJdLGUtPmZyYW1lc1tpXSk7CiAgc25wcmludGYob3V0LEJUX0hBTEYsIiVjJTAydXgldSAlcyAlcyAlcyAlcyAlcyAlcyAhJXUiLAogICBlLT5yb2xlLGUtPmluZGV4LGUtPmNvdW50LGFbMF0sYVsxXSxhWzJdLGFbM10sYVs0XSxhWzVdLGUtPmVycm9yKTsKIH0gZWxzZSB7CiAgZm9yKHVuc2lnbmVkIGk9MDtpPDQ7KytpKWJ0X2FkZHJlc3MoYVtpXSxlLT5mcmFtZXNbaSs0XSk7CiAgc25wcmludGYob3V0LEJUX0hBTEYsIiVjJTAydXgldSBmNSAlcyAlcyAlcyAlcyBwJWQvZSV1IiwKICAgZS0+cm9sZSxlLT5pbmRleCxlLT5jb3VudCxhWzBdLGFbMV0sYVsyXSxhWzNdLGUtPnBlZXIsZS0+cGVlcl9jb2RlKTsKIH0KfQpzdGF0aWMgdm9pZCBidF9yb3dzKGNvbnN0IHN0cnVjdCBidF9ncm91cHMgKmcsdW5zaWduZWQgcGFnZSxjaGFyIHJvd3NbQlRfUk9XU11bMTIwXSkgewogdW5zaWduZWQgc3RhcnQ9cGFnZSpCVF9ST1dTOwogZm9yKHVuc2lnbmVkIHJvdz0wO3JvdzxCVF9ST1dTOysrcm93KSB7CiAgbWVtc2V0KHJvd3Nbcm93XSwnICcsMTE5KTtyb3dzW3Jvd11bMTE5XT0wOwogIGZvcih1bnNpZ25lZCBjb2x1bW49MDtjb2x1bW48MjsrK2NvbHVtbikgewogICB1bnNpZ25lZCBuPXN0YXJ0Kyhyb3cvMikqMitjb2x1bW47CiAgIGlmKG4+PWctPmNvdW50KWNvbnRpbnVlOwogICBjaGFyIHRleHRbQlRfSEFMRl07YnRfZm9ybWF0KCZnLT5lbnRyaWVzW25dLHJvdyUyLHRleHQpOwogICBtZW1jcHkocm93c1tyb3ddK2NvbHVtbipCVF9IQUxGLHRleHQsc3RybGVuKHRleHQpKTsKICB9CiB9Cn0KI2VuZGlmCg==
+// SPDX-License-Identifier: MIT
+// Bounded stack slices, not a stopped-task or atomic stack snapshot.
+#ifndef SHENG_BOOT_UI_TRACE_CORE_H
+#define SHENG_BOOT_UI_TRACE_CORE_H
+#define BT_MAX_THREADS 64
+#define BT_MAX_GROUPS (2*BT_MAX_THREADS)
+#define BT_FRAMES 18   /* the banner shows 8; the boot log's deep rows the rest (a blocked thread's caller names what it waits for) */
+#define BT_ROWS 14
+#define BT_HALF 60
+#ifndef BT_USER_ADDRESS_BITS
+#define BT_USER_ADDRESS_BITS 39
+#endif
+#ifndef BT_STRIP_USER_PC
+#define BT_STRIP_USER_PC(value) (value)
+#endif
+struct bt_entry {
+ uint64_t pc,lr,fp,frames[BT_FRAMES],regs[8],trap;
+ int peer;unsigned peer_code;
+ unsigned index,count,error;
+ char role;
+};
+struct bt_groups {struct bt_entry entries[BT_MAX_GROUPS];unsigned count,threads,read_failures;};
+typedef int (*bt_reader)(void *,uint64_t,void *,unsigned);
+static int bt_user(uint64_t address,unsigned size) {
+ return address>=4096 && address<(UINT64_C(1)<<BT_USER_ADDRESS_BITS) && size<=(UINT64_C(1)<<BT_USER_ADDRESS_BITS)-address;
+}
+static void bt_walk_n(struct bt_entry *e,bt_reader read,void *context,uint64_t *frames,unsigned limit) {
+ uint64_t fp=e->fp;
+ for(unsigned i=0;i<limit && fp;++i) {
+  uint64_t pair[2]={0};
+  if(!bt_user(fp,sizeof(pair)) || (fp&15)){e->error=2;break;}
+  if(read(context,fp,pair,sizeof(pair))){e->error=1;break;}
+  pair[1]=BT_STRIP_USER_PC(pair[1]);
+  if(pair[1] && !bt_user(pair[1],4)){e->error=2;break;}
+  frames[i]=pair[1];
+  if(!pair[0])break;
+  if(pair[0]<=fp || pair[0]-fp>1048576){e->error=3;break;}
+  fp=pair[0];
+ }
+}
+static void bt_walk(struct bt_entry *e,bt_reader read,void *context) {
+ bt_walk_n(e,read,context,e->frames,BT_FRAMES);
+}
+// Exact integer encoding, not truncated pointers. Seven radix-64 digits cover
+// all native 39-bit user addresses. This alphabet avoids punctuation separators.
+static void bt_address(char out[9],uint64_t value) {
+ static const char digits[]="0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz-_";
+ char reverse[11];unsigned n=0;
+ do{reverse[n++]=digits[value&63];value>>=6;}while(value && n<sizeof(reverse));
+ if(n>8){out[0]='?';out[1]=0;return;}
+ for(unsigned i=0;i<n;++i)out[i]=reverse[n-i-1];out[n]=0;
+}
+static int bt_same(const struct bt_entry *a,const struct bt_entry *b) {
+ return a->role==b->role && a->pc==b->pc && a->lr==b->lr && a->error==b->error && a->peer==b->peer && a->peer_code==b->peer_code &&
+  !memcmp(a->frames,b->frames,sizeof(a->frames));
+}
+static void bt_add(struct bt_groups *g,const struct bt_entry *entry) {
+ ++g->threads;g->read_failures+=entry->error==1;
+ for(unsigned i=0;i<g->count;++i)if(bt_same(&g->entries[i],entry)){++g->entries[i].count;return;}
+ if(g->count<BT_MAX_GROUPS){g->entries[g->count]=*entry;g->entries[g->count++].count=1;}
+}
+static void bt_format(const struct bt_entry *e,unsigned half,char out[BT_HALF]) {
+ char a[6][9];
+ if(!half) {
+  bt_address(a[0],e->pc);bt_address(a[1],e->lr);
+  for(unsigned i=0;i<4;++i)bt_address(a[i+2],e->frames[i]);
+  snprintf(out,BT_HALF,"%c%02ux%u %s %s %s %s %s %s !%u",
+   e->role,e->index,e->count,a[0],a[1],a[2],a[3],a[4],a[5],e->error);
+ } else {
+  for(unsigned i=0;i<4;++i)bt_address(a[i],e->frames[i+4]);
+  snprintf(out,BT_HALF,"%c%02ux%u f5 %s %s %s %s p%d/e%u",
+   e->role,e->index,e->count,a[0],a[1],a[2],a[3],e->peer,e->peer_code);
+ }
+}
+static void bt_rows(const struct bt_groups *g,unsigned page,char rows[BT_ROWS][120]) {
+ unsigned start=page*BT_ROWS;
+ for(unsigned row=0;row<BT_ROWS;++row) {
+  memset(rows[row],' ',119);rows[row][119]=0;
+  for(unsigned column=0;column<2;++column) {
+   unsigned n=start+(row/2)*2+column;
+   if(n>=g->count)continue;
+   char text[BT_HALF];bt_format(&g->entries[n],row%2,text);
+   memcpy(rows[row]+column*BT_HALF,text,strlen(text));
+  }
+ }
+}
+#endif

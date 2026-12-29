@@ -1,1 +1,40 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVAovLyBUaGUgYm9hcmQgcmV0YWlucyB0aGlzIGFjdHVhbCBzY2Fub3V0IG1hcHBpbmcgZm9yIHRoZSByZXN0IG9mIHRoZSBib290LgovLyBPd25lcnNoaXAgb3BlcmF0aW9ucyB0cnkgb25jZSwgd2l0aG91dCBhbGxvY2F0aW9uLCByZWdpc3RlciBJL08gb3Igd2FpdGluZy4KI2lmbmRlZiBTSEVOR19CT09UX1BST0dSRVNTX1BVTFNFX0gKI2RlZmluZSBTSEVOR19CT09UX1BST0dSRVNTX1BVTFNFX0gKc3RydWN0IGJwX3B1bHNlIHsgc3RydWN0IGJwX2Rpc3BsYXkgc2NyZWVuOyB1bnNpZ25lZCBidXN5LHJlYWR5LGNsb3NlZDsgfTsKLy8gRXhhY3QgcHJlZml4IGNvbnN1bWVkIGJ5IHRoZSBmcmVlc3RhbmRpbmcgcGFuaWMgcmVuZGVyZXIuIFRoZSBrZXJuZWwgYnVpbGQKLy8gY2hlY2tzIHRoZXNlIG9mZnNldHMgYWdhaW5zdCBpdHMgcmVhbCB2Y19pbmZvIGRlZmluaXRpb24uCnN0cnVjdCBicF9wYW5pY19pbmZvIHsgdW5zaWduZWQgaGVpZ2h0LHdpZHRoLGRlcHRoLHN0cmlkZTsgdWludHB0cl90IGZyYW1lOyB9OwpzdGF0aWMgdm9pZCBicF9wYW5pY19iaW5kKHN0cnVjdCBicF9wYW5pY19pbmZvICpwLHVpbnRwdHJfdCBiYXNlLHVuc2lnbmVkIHcsdW5zaWduZWQgaCx1bnNpZ25lZCByYikgewogIHAtPmhlaWdodD1oO3AtPndpZHRoPXc7cC0+ZGVwdGg9MzI7cC0+c3RyaWRlPXJiOwogIF9fYXRvbWljX3N0b3JlX24oJnAtPmZyYW1lLGJhc2UsX19BVE9NSUNfUkVMRUFTRSk7Cn0Kc3RhdGljIGludCBicF9wdWxzZV9lbnRlcihzdHJ1Y3QgYnBfcHVsc2UgKnApIHsKICByZXR1cm4gIV9fYXRvbWljX2V4Y2hhbmdlX24oJnAtPmJ1c3ksMSxfX0FUT01JQ19BQ1FVSVJFKTsKfQpzdGF0aWMgdm9pZCBicF9wdWxzZV9sZWF2ZShzdHJ1Y3QgYnBfcHVsc2UgKnApIHsKICBfX2F0b21pY19zdG9yZV9uKCZwLT5idXN5LDAsX19BVE9NSUNfUkVMRUFTRSk7Cn0Kc3RhdGljIGludCBicF9wdWxzZV9yZWdpc3RlcihzdHJ1Y3QgYnBfcHVsc2UgKnAsdWludHB0cl90IGJhc2UsdWludDY0X3QgYnl0ZXMsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdW5zaWduZWQgdyx1bnNpZ25lZCBoLHVuc2lnbmVkIHJiKSB7CiAgaWYoIWJhc2UgfHwgKGJhc2UmMykgfHwgdzw3MjAgfHwgdz40MDk2IHx8IGg8NTYwIHx8IGg+NDA5NiB8fAogICAgIHJiPHcqNCB8fCAocmImMykgfHwgcmI+NjU1MzYgfHwgYnl0ZXM8KHVpbnQ2NF90KWgqcmIgfHwKICAgICBiYXNlPlVJTlRQVFJfTUFYLSh1aW50NjRfdCloKnJiIHx8ICFicF9wdWxzZV9lbnRlcihwKSlyZXR1cm4gMDsKICBpbnQgYWNjZXB0ZWQ9IXAtPnJlYWR5ICYmICFwLT5jbG9zZWQ7CiAgaWYoYWNjZXB0ZWQpIHsKICAgIHAtPnNjcmVlbi5mcmFtZT1iYXNlKyh1aW50cHRyX3QpKGgtMzIpKnJiOwogICAgcC0+c2NyZWVuLndpZHRoPXc7cC0+c2NyZWVuLmhlaWdodD0zMjtwLT5zY3JlZW4uc3RyaWRlPXJiOwogICAgcC0+c2NyZWVuLnNjYWxlPTI7cC0+c2NyZWVuLmJvdW5kPTE7CiAgICBtZW1zZXQocC0+c2NyZWVuLnByZXZpb3VzLDB4ZmYsc2l6ZW9mKHAtPnNjcmVlbi5wcmV2aW91cykpOwogICAgZm9yKHVuc2lnbmVkIGk9MDtpPDQ4OysraSlwLT5zY3JlZW4ucHJldmlvdXNbaV1bQlBfQ09MUy0xXT0wOwogICAgX19hdG9taWNfc3RvcmVfbigmcC0+cmVhZHksMSxfX0FUT01JQ19SRUxFQVNFKTsKICB9CiAgYnBfcHVsc2VfbGVhdmUocCk7cmV0dXJuIGFjY2VwdGVkOwp9Ci8vIENhbGxlciBvd25zIGJ1c3kuIENsb3NlIHBlcm1hbmVudGx5IGJlZm9yZSBhbnkgc3lzdGVtLWZyYW1lIHN0b3Jlcy4Kc3RhdGljIHZvaWQgYnBfcHVsc2VfY2xvc2Uoc3RydWN0IGJwX3B1bHNlICpwKSB7CiAgcC0+Y2xvc2VkPTE7X19hdG9taWNfc3RvcmVfbigmcC0+cmVhZHksMCxfX0FUT01JQ19SRUxFQVNFKTtwLT5zY3JlZW4uYm91bmQ9MDsKfQojZW5kaWYK
+// SPDX-License-Identifier: MIT
+// The board retains this actual scanout mapping for the rest of the boot.
+// Ownership operations try once, without allocation, register I/O or waiting.
+#ifndef SHENG_BOOT_PROGRESS_PULSE_H
+#define SHENG_BOOT_PROGRESS_PULSE_H
+struct bp_pulse { struct bp_display screen; unsigned busy,ready,closed; };
+// Exact prefix consumed by the freestanding panic renderer. The kernel build
+// checks these offsets against its real vc_info definition.
+struct bp_panic_info { unsigned height,width,depth,stride; uintptr_t frame; };
+static void bp_panic_bind(struct bp_panic_info *p,uintptr_t base,unsigned w,unsigned h,unsigned rb) {
+  p->height=h;p->width=w;p->depth=32;p->stride=rb;
+  __atomic_store_n(&p->frame,base,__ATOMIC_RELEASE);
+}
+static int bp_pulse_enter(struct bp_pulse *p) {
+  return !__atomic_exchange_n(&p->busy,1,__ATOMIC_ACQUIRE);
+}
+static void bp_pulse_leave(struct bp_pulse *p) {
+  __atomic_store_n(&p->busy,0,__ATOMIC_RELEASE);
+}
+static int bp_pulse_register(struct bp_pulse *p,uintptr_t base,uint64_t bytes,
+                             unsigned w,unsigned h,unsigned rb) {
+  if(!base || (base&3) || w<720 || w>4096 || h<560 || h>4096 ||
+     rb<w*4 || (rb&3) || rb>65536 || bytes<(uint64_t)h*rb ||
+     base>UINTPTR_MAX-(uint64_t)h*rb || !bp_pulse_enter(p))return 0;
+  int accepted=!p->ready && !p->closed;
+  if(accepted) {
+    p->screen.frame=base+(uintptr_t)(h-32)*rb;
+    p->screen.width=w;p->screen.height=32;p->screen.stride=rb;
+    p->screen.scale=2;p->screen.bound=1;
+    memset(p->screen.previous,0xff,sizeof(p->screen.previous));
+    for(unsigned i=0;i<48;++i)p->screen.previous[i][BP_COLS-1]=0;
+    __atomic_store_n(&p->ready,1,__ATOMIC_RELEASE);
+  }
+  bp_pulse_leave(p);return accepted;
+}
+// Caller owns busy. Close permanently before any system-frame stores.
+static void bp_pulse_close(struct bp_pulse *p) {
+  p->closed=1;__atomic_store_n(&p->ready,0,__ATOMIC_RELEASE);p->screen.bound=0;
+}
+#endif

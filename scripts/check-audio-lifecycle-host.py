@@ -1,1 +1,48 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJFeGVyY2lzZSB0aGUgcHJvZHVjdGlvbiBzdHJlYW0gbWV0aG9kcyB3aXRoIGEgZGV0ZXJtaW5pc3RpYyBETUEgYW5kIEFQTSBwZWVyLiIiIgppbXBvcnQgb3MKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCB0ZW1wZmlsZQoKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdClBBQ0tBR0UgPSBST09UIC8gJ3BhY2thZ2UnCnNvdXJjZSA9IChQQUNLQUdFIC8gJ0F1ZGlvUHJvYmUuY3BwJykucmVhZF90ZXh0KCkKCmRlZiBmdW5jdGlvbihzaWduYXR1cmUpOgogICAgc3RhcnQgPSBzb3VyY2UuaW5kZXgoc2lnbmF0dXJlKQogICAgb3BlbmluZyA9IHNvdXJjZS5pbmRleCgneycsIHN0YXJ0KQogICAgZGVwdGgsIGVuZCA9IDEsIG9wZW5pbmcgKyAxCiAgICB3aGlsZSBkZXB0aDoKICAgICAgICBkZXB0aCArPSAoc291cmNlW2VuZF0gPT0gJ3snKSAtIChzb3VyY2VbZW5kXSA9PSAnfScpCiAgICAgICAgZW5kICs9IDEKICAgIHJldHVybiBzb3VyY2Vbc3RhcnQ6ZW5kXQoKc2lnbmF0dXJlcyA9ICgndWludDMyX3QgbmV4dFRva2VuKCcsICd1aW50MzJfdCBjYXB0dXJlTWFwSGFuZGxlKCcsICdib29sIG1hcENhcHR1cmVCdWZmZXIoJywKICAgICAgICAgICAgICAndm9pZCBwdW1wU3RvY2tQbGF5YmFjaygpIHsnLCAnYm9vbCBzaHV0ZG93blN0b2NrQW1wcygnLCAnYm9vbCBwcmVwYXJlU3RvY2tBbXBzKCcsCiAgICAgICAgICAgICAgJ2Jvb2wgc2V0dXBBbXBzKCcsICdib29sIHBsYXlTdG9ja0FtcHMoJywgJ2Jvb2wgb3V0cHV0U3RvY2tBbXBzKCcsICdib29sIG11dGVTdG9ja0FtcHMoJywKICAgICAgICAgICAgICAnYm9vbCB1bm11dGVTdG9ja0FtcHMoJywgJ2Jvb2wgcGF1c2VTdG9ja0FtcHMoJywgJ2Jvb2wgY2hlY2tTdG9ja0FtcHMoJywKICAgICAgICAgICAgICAnYm9vbCBzdWJtaXQoJywgJ2Jvb2wgZ3JhcGhzKCcsICdib29sIHBvd2VyVXBBbXBzKCcsICd2b2lkIHN0YXJ0T3V0cHV0KCcsICd2b2lkIHN0b3BPdXRwdXQoKSB7JywKICAgICAgICAgICAgICAndm9pZCBzeW5jT3V0cHV0TXV0ZSgnLAogICAgICAgICAgICAgICdib29sIGFza0NhcHR1cmUoJywgJ3ZvaWQgc3RhcnRJbnB1dCgnLCAndm9pZCBzdG9wSW5wdXQoKSB7JywgJ3ZvaWQgY2FwdHVyZWQoJywKICAgICAgICAgICAgICAndm9pZCBoYW5kbGUoY29uc3QgQXJBbnN3ZXIgJmEpIHsnLCAndm9pZCBvYnNlcnZlU3RvY2tEc3BTdGF0ZSgnLCAnYm9vbCBvcGVuR3JhcGhzKCcsICdib29sIHN0b2NrRGFwUG9saWN5KCcsCiAgICAgICAgICAgICAgJ2Jvb2wgc3RhZ2VTdG9ja0dyYXBoKCcsICdib29sIHJlc2V0U3RvY2tBbXBzKCcsICdib29sIHJlY292ZXJTdG9ja091dHB1dCgpIHsnLAogICAgICAgICAgICAgICdib29sIGNsb3NlTWljR3JhcGhzKCcsICdib29sIG9wZW5NaWNHcmFwaHMoJywgJ2Jvb2wgcmVjb3ZlclN0b2NrSW5wdXQoKSB7JykKd2l0aCB0ZW1wZmlsZS5UZW1wb3JhcnlEaXJlY3RvcnkoKSBhcyB0bXA6CiAgICBvdXQgPSBQYXRoKHRtcCkKICAgIChvdXQgLyAnYXVkaW8tbGlmZWN5Y2xlLXByb2R1Y3Rpb24uaW5jJykud3JpdGVfdGV4dCgnXG5cbicuam9pbihmdW5jdGlvbihzKSBmb3IgcyBpbiBzaWduYXR1cmVzKSArICdcbicpCiAgICBjb21tb24gPSBbJy1XYWxsJywgJy1XZXh0cmEnLCAnLVdlcnJvcicsICctTzEnLCAnLWcnLCAnLWZzYW5pdGl6ZT1hZGRyZXNzLHVuZGVmaW5lZCcsICctSScsIHN0cihQQUNLQUdFKV0KICAgIG9iamVjdHMgPSBbXQogICAgZm9yIG5hbWUgaW4gKCdTaGVuZ0dwcicsICdTaGVuZ0F1ZGlvUmVhY2gnLCAnU2hlbmdDczM1bDQzJyk6CiAgICAgICAgb2JqID0gb3V0IC8gKG5hbWUgKyAnLm8nKQogICAgICAgIHN1YnByb2Nlc3MucnVuKFsnY2MnLCAnLXN0ZD1jMTEnLCAqY29tbW9uLCAnLWMnLCBzdHIoUEFDS0FHRSAvIChuYW1lICsgJy5jJykpLCAnLW8nLCBzdHIob2JqKV0sIGNoZWNrPVRydWUpCiAgICAgICAgb2JqZWN0cy5hcHBlbmQoc3RyKG9iaikpCiAgICBleGUgPSBvdXQgLyAnYXVkaW8tbGlmZWN5Y2xlLWhvc3QnCiAgICBzdWJwcm9jZXNzLnJ1bihbJ2MrKycsICctc3RkPWMrKzE3JywgKmNvbW1vbiwgJy1JJywgc3RyKG91dCksIHN0cihQQUNLQUdFIC8gJ3Rlc3RzL2F1ZGlvX2xpZmVjeWNsZV9ob3N0LmNwcCcpLAogICAgICAgICAgICAgICAgICAgICpvYmplY3RzLCAnLW8nLCBzdHIoZXhlKV0sIGNoZWNrPVRydWUpCiAgICByZXN1bHQgPSBzdWJwcm9jZXNzLnJ1bihbc3RyKGV4ZSldLCBjYXB0dXJlX291dHB1dD1UcnVlLCB0ZXh0PVRydWUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBlbnY9eyoqb3MuZW52aXJvbiwgJ0FTQU5fT1BUSU9OUyc6ICdkZXRlY3RfbGVha3M9MCcsICdVQlNBTl9PUFRJT05TJzogJ2hhbHRfb25fZXJyb3I9MSd9KQpwcmludChyZXN1bHQuc3Rkb3V0LnN0cmlwKCkpCmlmIHJlc3VsdC5zdGRlcnI6CiAgICBwcmludChyZXN1bHQuc3RkZXJyLCBlbmQ9JycpCnJhaXNlIFN5c3RlbUV4aXQoMCBpZiByZXN1bHQucmV0dXJuY29kZSA9PSAwIGFuZCByZXN1bHQuc3Rkb3V0LnN0YXJ0c3dpdGgoJ1BBU1MnKSBlbHNlIDEpCg==
+#!/usr/bin/env python3
+"""Exercise the production stream methods with a deterministic DMA and APM peer."""
+import os
+from pathlib import Path
+import subprocess
+import tempfile
+
+ROOT = Path(__file__).resolve().parents[1]
+PACKAGE = ROOT / 'package'
+source = (PACKAGE / 'AudioProbe.cpp').read_text()
+
+def function(signature):
+    start = source.index(signature)
+    opening = source.index('{', start)
+    depth, end = 1, opening + 1
+    while depth:
+        depth += (source[end] == '{') - (source[end] == '}')
+        end += 1
+    return source[start:end]
+
+signatures = ('uint32_t nextToken(', 'uint32_t captureMapHandle(', 'bool mapCaptureBuffer(',
+              'void pumpStockPlayback() {', 'bool shutdownStockAmps(', 'bool prepareStockAmps(',
+              'bool setupAmps(', 'bool playStockAmps(', 'bool outputStockAmps(', 'bool muteStockAmps(',
+              'bool unmuteStockAmps(', 'bool pauseStockAmps(', 'bool checkStockAmps(',
+              'bool submit(', 'bool graphs(', 'bool powerUpAmps(', 'void startOutput(', 'void stopOutput() {',
+              'void syncOutputMute(',
+              'bool askCapture(', 'void startInput(', 'void stopInput() {', 'void captured(',
+              'void handle(const ArAnswer &a) {', 'void observeStockDspState(', 'bool openGraphs(', 'bool stockDapPolicy(',
+              'bool stageStockGraph(', 'bool resetStockAmps(', 'bool recoverStockOutput() {',
+              'bool closeMicGraphs(', 'bool openMicGraphs(', 'bool recoverStockInput() {')
+with tempfile.TemporaryDirectory() as tmp:
+    out = Path(tmp)
+    (out / 'audio-lifecycle-production.inc').write_text('\n\n'.join(function(s) for s in signatures) + '\n')
+    common = ['-Wall', '-Wextra', '-Werror', '-O1', '-g', '-fsanitize=address,undefined', '-I', str(PACKAGE)]
+    objects = []
+    for name in ('ShengGpr', 'ShengAudioReach', 'ShengCs35l43'):
+        obj = out / (name + '.o')
+        subprocess.run(['cc', '-std=c11', *common, '-c', str(PACKAGE / (name + '.c')), '-o', str(obj)], check=True)
+        objects.append(str(obj))
+    exe = out / 'audio-lifecycle-host'
+    subprocess.run(['c++', '-std=c++17', *common, '-I', str(out), str(PACKAGE / 'tests/audio_lifecycle_host.cpp'),
+                    *objects, '-o', str(exe)], check=True)
+    result = subprocess.run([str(exe)], capture_output=True, text=True,
+                            env={**os.environ, 'ASAN_OPTIONS': 'detect_leaks=0', 'UBSAN_OPTIONS': 'halt_on_error=1'})
+print(result.stdout.strip())
+if result.stderr:
+    print(result.stderr, end='')
+raise SystemExit(0 if result.returncode == 0 and result.stdout.startswith('PASS') else 1)

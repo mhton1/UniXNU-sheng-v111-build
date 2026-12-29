@@ -1,1 +1,50 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJDaGVjayB0aGF0IGV2ZXJ5IGVudHJ5IHBvaW50IHRoZSBib2FyZCB0YWtlcyBmcm9tIHRoZSBXaS1GaSBtb2R1bGUga2VlcHMgaXRzIG5hbWUgaW4gdGhlIGtlcm5lbCAoc2NyaXB0cy9idWlsZC1hdGgxMmstd2lmaS5weSkuCgpidWlsZC1hdGgxMmstd2lmaS5weSBnaXZlcyBlYWNoIGdsb2JhbCBuYW1lIG9mIHRoZSBBdGgxMmtXaWZpIG9iamVjdHMgdGhlIHByZWZpeCBud2tfIGV4Y2VwdCB0aG9zZSBpbiBpdHMgYGtlZXBgIHNldCwgc28gdGhhdCB0aGUKbW9kdWxlJ3MgTGludXggbmFtZXMgKHNvY2tfcmVsZWFzZSwga2VybmVsX3NlbmRtc2csIC4uLikgY2Fubm90IGNsYXNoIGluIHRoZSBrZXJuZWwuIEEgZnVuY3Rpb24gdGhlIGJvYXJkIGNhbGxzIHRocm91Z2gKaW5jbHVkZS9ud19hYmkuaCBidXQgbWlzc2luZyBmcm9tIHRoYXQgc2V0IGlzIHJlbmFtZWQgdG9vLCBhbmQgdGhlIGtlcm5lbCBsaW5rIGZhaWxzOiBud193aWZpX3NjYW5fZnJlcXVlbmNpZXMgZGlkCihgVW5kZWZpbmVkIHN5bWJvbHM6IF9ud193aWZpX3NjYW5fZnJlcXVlbmNpZXMsIHJlZmVyZW5jZWQgZnJvbSBXaWZpTmV0LmxhdGUub2ApLgoiIiIKaW1wb3J0IGFzdAppbXBvcnQgcmUKaW1wb3J0IHN5cwpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKClJPT1QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQoKCmRlZiBkZWNsYXJlZChoZWFkZXIpOgogICAgdGV4dCA9IHJlLnN1YihyJy9cKi4qP1wqLycsICcnLCBoZWFkZXIucmVhZF90ZXh0KCksIGZsYWdzPXJlLlMpCiAgICByZXR1cm4gc29ydGVkKHNldChyZS5maW5kYWxsKHInXGIobndfd2lmaV9bYS16MC05X10rKVxzKlwoJywgdGV4dCkpKQoKCmRlZiBrZXB0KHNjcmlwdCk6CiAgICBzb3VyY2UgPSBzY3JpcHQucmVhZF90ZXh0KCkKICAgIG5hbWVzID0gc2V0KCkKICAgIGZvciBtYXRjaCBpbiByZS5maW5kaXRlcihyJ15rZWVwXHMqPVxzKihcey4qP1x9KScsIHNvdXJjZSwgcmUuUyB8IHJlLk0pOgogICAgICAgIG5hbWVzIHw9IGFzdC5saXRlcmFsX2V2YWwobWF0Y2guZ3JvdXAoMSkpCiAgICBmb3IgbWF0Y2ggaW4gcmUuZmluZGl0ZXIocidea2VlcFwudXBkYXRlXCgoXHsuKj9cfSlcKScsIHNvdXJjZSwgcmUuUyB8IHJlLk0pOgogICAgICAgIG5hbWVzIHw9IGFzdC5saXRlcmFsX2V2YWwobWF0Y2guZ3JvdXAoMSkpCiAgICBmb3IgbWF0Y2ggaW4gcmUuZmluZGl0ZXIociJea2VlcFwuYWRkXCgnKFteJ10rKSdcKSIsIHNvdXJjZSwgcmUuTSk6CiAgICAgICAgbmFtZXMuYWRkKG1hdGNoLmdyb3VwKDEpKQogICAgcmV0dXJuIG5hbWVzCgoKZGVmIG1haW4oKToKICAgIGhlYWRlciA9IFJPT1QgLyAnZHJpdmVycy9BdGgxMmtXaWZpL2luY2x1ZGUvbndfYWJpLmgnCiAgICBpZiBub3QgaGVhZGVyLmlzX2ZpbGUoKToKICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KGYne2hlYWRlcn06IG1pc3NpbmcgKGRyaXZlcnMvQXRoMTJrV2lmaSBpcyBub3QgY2hlY2tlZCBvdXQpJykKICAgIG5hbWVzID0ga2VwdChST09UIC8gJ3NjcmlwdHMvYnVpbGQtYXRoMTJrLXdpZmkucHknKQogICAgaWYgbm90IG5hbWVzOgogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoJ0ZBSUw6IG5vIGtlZXAgc2V0IGZvdW5kIGluIHNjcmlwdHMvYnVpbGQtYXRoMTJrLXdpZmkucHknKQogICAgZnVuY3Rpb25zID0gZGVjbGFyZWQoaGVhZGVyKQogICAgbWlzc2luZyA9IFtmIGZvciBmIGluIGZ1bmN0aW9ucyBpZiAnXycgKyBmIG5vdCBpbiBuYW1lc10KICAgIGlmIG1pc3Npbmc6CiAgICAgICAgc3lzLnN0ZGVyci53cml0ZSgncmVuYW1lZCB0byBud2tfIGFsdGhvdWdoIG53X2FiaS5oIGRlY2xhcmVzIHRoZW06ICcgKyAnLCAnLmpvaW4obWlzc2luZykgKyAnXG4nKQogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoJ0ZBSUw6IEF0aDEya1dpZmkgZXhwb3J0cycpCiAgICBwcmludChmJ1BBU1M6IEF0aDEya1dpZmkgZXhwb3J0czogYWxsIHtsZW4oZnVuY3Rpb25zKX0gbndfYWJpLmggZnVuY3Rpb25zIGtlZXAgdGhlaXIgbmFtZXMnKQoKCmlmIF9fbmFtZV9fID09ICdfX21haW5fXyc6CiAgICBtYWluKCkK
+#!/usr/bin/env python3
+"""Check that every entry point the board takes from the Wi-Fi module keeps its name in the kernel (scripts/build-ath12k-wifi.py).
+
+build-ath12k-wifi.py gives each global name of the Ath12kWifi objects the prefix nwk_ except those in its `keep` set, so that the
+module's Linux names (sock_release, kernel_sendmsg, ...) cannot clash in the kernel. A function the board calls through
+include/nw_abi.h but missing from that set is renamed too, and the kernel link fails: nw_wifi_scan_frequencies did
+(`Undefined symbols: _nw_wifi_scan_frequencies, referenced from WifiNet.late.o`).
+"""
+import ast
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def declared(header):
+    text = re.sub(r'/\*.*?\*/', '', header.read_text(), flags=re.S)
+    return sorted(set(re.findall(r'\b(nw_wifi_[a-z0-9_]+)\s*\(', text)))
+
+
+def kept(script):
+    source = script.read_text()
+    names = set()
+    for match in re.finditer(r'^keep\s*=\s*(\{.*?\})', source, re.S | re.M):
+        names |= ast.literal_eval(match.group(1))
+    for match in re.finditer(r'^keep\.update\((\{.*?\})\)', source, re.S | re.M):
+        names |= ast.literal_eval(match.group(1))
+    for match in re.finditer(r"^keep\.add\('([^']+)'\)", source, re.M):
+        names.add(match.group(1))
+    return names
+
+
+def main():
+    header = ROOT / 'drivers/Ath12kWifi/include/nw_abi.h'
+    if not header.is_file():
+        raise SystemExit(f'{header}: missing (drivers/Ath12kWifi is not checked out)')
+    names = kept(ROOT / 'scripts/build-ath12k-wifi.py')
+    if not names:
+        raise SystemExit('FAIL: no keep set found in scripts/build-ath12k-wifi.py')
+    functions = declared(header)
+    missing = [f for f in functions if '_' + f not in names]
+    if missing:
+        sys.stderr.write('renamed to nwk_ although nw_abi.h declares them: ' + ', '.join(missing) + '\n')
+        raise SystemExit('FAIL: Ath12kWifi exports')
+    print(f'PASS: Ath12kWifi exports: all {len(functions)} nw_abi.h functions keep their names')
+
+
+if __name__ == '__main__':
+    main()

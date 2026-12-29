@@ -1,1 +1,133 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJRdWFsaWZ5IHVuY2hhbmdlZCB0YXJnZXQgYmx1ciBHUFUgb3V0cHV0IGFuZCB0aHJlZSBjb2xkIGNhY2hlIGNvbmZpZ3VyYXRpb25zLgoKVGhlIHdob2xlIHNvdXJjZSBsaWJyYXJ5IGlzIGhhc2gtcGlubmVkLiBUaGUgYXV0aG9yZWQgZGVzY3JpcHRvcnMgY292ZXIgbmFtZWQKcGFpcnMgYW5kIHR3byBibHVyIHZhcmlhbnRzLCBub3QgZXZlcnkgVUkgY29uc3RhbnQvZm9ybWF0L3N0YXRlIGNvbWJpbmF0aW9uLgpBbGwgYXJjaGl2ZXMvY2FjaGVzL2xvZ3Mgc3RheSBpZ25vcmVkLiBObyBwaHlzaWNhbCBkZXZpY2UgaXMgY29udGFjdGVkLgoiIiIKaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBoYXNobGliCmltcG9ydCBqc29uCmltcG9ydCBvcwpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKaW1wb3J0IHJlCmltcG9ydCBzaHV0aWwKaW1wb3J0IHN0cnVjdAppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgc3lzCmltcG9ydCB0ZW1wZmlsZQoKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdCktJVCA9IFJPT1QgLyAnZHJpdmVycy9BZHJlbm9NZXRhbCcKTElCUkFSWSA9IFJPT1QgLyAnLmNhY2hlL2Zpcm13YXJlL3RhcmdldC12b2x1bWVzL29zLW1vdW50L1N5c3RlbS9MaWJyYXJ5L0ZyYW1ld29ya3MvUXVhcnR6Q29yZS5mcmFtZXdvcmsvZGVmYXVsdC5tZXRhbGxpYicKTElCUkFSWV9TSEEgPSAnNjA2ZjkxM2FkZjUyMDQyMGY5YjRiYjY2NmVmYjc4MmE2OGM4MzBmMDgyZjFlNTU5ZTE3YjIwZDBkMTNhZGJjOScKcGFyc2VyID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoZGVzY3JpcHRpb249X19kb2NfXykKcGFyc2VyLmFkZF9hcmd1bWVudCgnLS1vdXRwdXQnLCB0eXBlPVBhdGgsIGhlbHA9J0ZyZXNoIGRpcmVjdG9yeSB0byBwcmVzZXJ2ZSB0aGUgZXhhY3QgY29udHJvbHM7IG90aGVyd2lzZSB1c2UgYSB0ZW1wb3JhcnkgZGlyZWN0b3J5JykKYXJncyA9IHBhcnNlci5wYXJzZV9hcmdzKCkKCgpkZWYgcmVxdWlyZSh2YWx1ZSwgcmVhc29uKToKICAgIGlmIG5vdCB2YWx1ZToKICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KHJlYXNvbikKCgpkZWYgc2hhKHBhdGgpOgogICAgcmV0dXJuIGhhc2hsaWIuc2hhMjU2KHBhdGgucmVhZF9ieXRlcygpKS5oZXhkaWdlc3QoKQoKCnJlcXVpcmUoTElCUkFSWS5pc19maWxlKCkgYW5kIHNoYShMSUJSQVJZKSA9PSBMSUJSQVJZX1NIQSwgJ0V4YWN0IHN1cHBsaWVkIHRhcmdldCBRdWFydHpDb3JlIGxpYnJhcnkgcmVxdWlyZWQnKQpyZXF1aXJlKHNodXRpbC5kaXNrX3VzYWdlKFJPT1QpLmZyZWUgPiA1ICogMTAyNCoqMyArIDI1NiAqIDEwMjQqKjIsICdQcmVzZXJ2ZSA1IEdpQiBhbmQgYm91bmRlZCBidWlsZC9jYWNoZSBhbGxvd2FuY2UnKQpsb2FkZXIgPSBvcy5lbnZpcm9uLmdldCgnTk1CX0hPU1RfTE9BREVSJykKaWYgbm90IGxvYWRlcjoKICAgIGJyZXcgPSBzaHV0aWwud2hpY2goJ2JyZXcnKQogICAgcmVxdWlyZShicmV3LCAnU2V0IE5NQl9IT1NUX0xPQURFUiB0byBhbiBhY3R1YWwgaG9zdCBWdWxrYW4gbG9hZGVyJykKICAgIHByZWZpeCA9IHN1YnByb2Nlc3MuY2hlY2tfb3V0cHV0KFticmV3LCAnLS1wcmVmaXgnLCAnbW9sdGVuLXZrJ10sIHRleHQ9VHJ1ZSwgdGltZW91dD0xMCkuc3RyaXAoKQogICAgbG9hZGVyID0gc3RyKFBhdGgocHJlZml4KSAvICdsaWIvbGliTW9sdGVuVksuZHlsaWInKQpyZXF1aXJlKFBhdGgobG9hZGVyKS5pc19maWxlKCksICdBY3R1YWwgaG9zdCBWdWxrYW4gZHJpdmVyIHJlcXVpcmVkJykKb3V0ID0gUk9PVCAvICdidWlsZC91aS1zaGFkZXItY292ZXJhZ2UnCm91dC5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCmJyaWRnZSA9IFJPT1QgLyAnYnVpbGQvYWRyZW5vLW1ldGFsLWJyaWRnZS9ob3N0L2xpYmFkcmVub19tZXRhbF9icmlkZ2UuYScKcmVxdWlyZShicmlkZ2UuaXNfZmlsZSgpLCAnQnVpbGQgdGhlIGN1cnJlbnQgaG9zdCBicmlkZ2UgZmlyc3QnKQpmbGFncyA9IFsnLXN0ZD1jKysxNycsICctZm9iamMtYXJjJywgJy1PMScsICctV2FsbCcsICctV2V4dHJhJywgJy1XZXJyb3InLCAnLVduby11bnVzZWQtcGFyYW1ldGVyJywgJy1Xbm8tZGVwcmVjYXRlZC1kZWNsYXJhdGlvbnMnLCAnLUknLCBLSVRdCnByb2dyYW0gPSBvdXQgLyAncXVhcnR6Y29yZV9ibHVyX2hvc3QnCnN1YnByb2Nlc3MucnVuKFsneGNydW4nLCAnY2xhbmcrKycsICpmbGFncywgS0lUIC8gJ05hdGl2ZUJyaWRnZU1ldGFsRnJvbnRlbmQubW0nLCBLSVQgLyAnYnJpZGdlL3F1YXJ0emNvcmVfYmx1cl9ob3N0Lm1tJywgYnJpZGdlLAogICAgICAgICAgICAgICAgJy1mcmFtZXdvcmsnLCAnRm91bmRhdGlvbicsICctZnJhbWV3b3JrJywgJ01ldGFsJywgJy1mcmFtZXdvcmsnLCAnSU9TdXJmYWNlJywgJy1mcmFtZXdvcmsnLCAnQ29yZUZvdW5kYXRpb24nLAogICAgICAgICAgICAgICAgJy1vJywgcHJvZ3JhbV0sIGNoZWNrPVRydWUsIHRpbWVvdXQ9OTApCnNkayA9IHN1YnByb2Nlc3MuY2hlY2tfb3V0cHV0KFsneGNydW4nLCAnLS1zZGsnLCAnaXBob25lb3MnLCAnLS1zaG93LXNkay1wYXRoJ10sIHRleHQ9VHJ1ZSwgdGltZW91dD0xMCkuc3RyaXAoKQppb3Nfb2JqZWN0ID0gb3V0IC8gJ3F1YXJ0emNvcmUtYmx1ci1pb3MubycKc3VicHJvY2Vzcy5ydW4oWyd4Y3J1bicsICdjbGFuZysrJywgJy10YXJnZXQnLCAnYXJtNjQtYXBwbGUtaW9zMTcuMCcsICctaXN5c3Jvb3QnLCBzZGssICpmbGFncywKICAgICAgICAgICAgICAgICctYycsIEtJVCAvICdicmlkZ2UvcXVhcnR6Y29yZV9ibHVyX2hvc3QubW0nLCAnLW8nLCBpb3Nfb2JqZWN0XSwgY2hlY2s9VHJ1ZSwgdGltZW91dD02MCkKcmVxdWlyZShzdHJ1Y3QudW5wYWNrX2Zyb20oJzwzSScsIGlvc19vYmplY3QucmVhZF9ieXRlcygpKSA9PSAoMHhmZWVkZmFjZiwgMHgxMDAwMDBjLCAwKSwgJ0FjdHVhbCBvcmRpbmFyeSBBUk02NCBvYmplY3QnKQp0ZW1wb3JhcnkgPSBOb25lCmlmIGFyZ3Mub3V0cHV0OgogICAgd29yayA9IGFyZ3Mub3V0cHV0LnJlc29sdmUoKQogICAgcmVxdWlyZShub3Qgd29yay5leGlzdHMoKSwgJ1ByZXNlcnZlIHRoZSBleGlzdGluZyBjYWNoZSBjb250cm9sOyBzZWxlY3QgYSBmcmVzaCBvdXRwdXQgZGlyZWN0b3J5JykKICAgIHdvcmsubWtkaXIocGFyZW50cz1UcnVlKQplbHNlOgogICAgdGVtcG9yYXJ5ID0gdGVtcGZpbGUuVGVtcG9yYXJ5RGlyZWN0b3J5KHByZWZpeD0ncXVhcnR6Y29yZS1jYWNoZS0nLCBkaXI9b3V0KQogICAgd29yayA9IFBhdGgodGVtcG9yYXJ5Lm5hbWUpCmFyY2hpdmUgPSB3b3JrIC8gJ3VpLWFyY2hpdmUuYmluJwpjYXNlcyA9IHt9CnRyeToKICAgIGludmVudG9yeSA9IHN1YnByb2Nlc3MucnVuKFtzdHIocHJvZ3JhbSksIGxvYWRlciwgc3RyKHdvcmsgLyAnaW52ZW50b3J5LWNhY2hlJyksIHN0cihMSUJSQVJZKSwgc3RyKGFyY2hpdmUpLCAnaW52ZW50b3J5J10sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBjYXB0dXJlX291dHB1dD1UcnVlLCB0ZXh0PVRydWUsIHRpbWVvdXQ9MTgwKQogICAgKHdvcmsgLyAnaW52ZW50b3J5LmxvZycpLndyaXRlX3RleHQoaW52ZW50b3J5LnN0ZG91dCArIGludmVudG9yeS5zdGRlcnIpCiAgICBzaHV0aWwuY29weWZpbGUod29yayAvICdpbnZlbnRvcnkubG9nJywgb3V0IC8gJ2xhc3QtaW52ZW50b3J5LmxvZycpCiAgICByZXF1aXJlKGludmVudG9yeS5yZXR1cm5jb2RlID09IDAgYW5kICdvcmRpbmFyeT00IHRpbGVfcmVxdWlyZXM9MTEgcGFpcnM9MjIgYmFyZV9vaz0xNCBtaXNzaW5nX3ZlcnRleD02IG1pc3NpbmdfYXR0YWNobWVudD0yJyBpbiBpbnZlbnRvcnkuc3Rkb3V0LAogICAgICAgICAgICAnRXhhY3QgYmFyZS1kZXNjcmlwdG9yIGZhaWx1cmVzIG11c3QgaGF2ZSB0eXBlZCBpbnB1dC9kZXNjcmlwdG9yIGNhdXNlcycpCiAgICBmb3IgbGFiZWwsIG1vZGUgaW4gWygncHJvZHVjZXInLCAncHJvZHVjZScpLCAoJ2FyY2hpdmUtb25seScsICdjb25zdW1lJyksICgncHJvdmlzaW9uZWQnLCAnY29uc3VtZScpXToKICAgICAgICBjYWNoZSA9IHdvcmsgLyAobGFiZWwgKyAnLWNhY2hlJykKICAgICAgICBpZiBsYWJlbCA9PSAncHJvdmlzaW9uZWQnOgogICAgICAgICAgICBzaHV0aWwuY29weXRyZWUod29yayAvICdwcm9kdWNlci1jYWNoZScsIGNhY2hlKQogICAgICAgIHJ1biA9IHN1YnByb2Nlc3MucnVuKFtzdHIocHJvZ3JhbSksIGxvYWRlciwgc3RyKGNhY2hlKSwgc3RyKExJQlJBUlkpLCBzdHIoYXJjaGl2ZSksIG1vZGVdLCBjYXB0dXJlX291dHB1dD1UcnVlLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRleHQ9VHJ1ZSwgdGltZW91dD0xODApCiAgICAgICAgbG9nID0gd29yayAvIChsYWJlbCArICcubG9nJykKICAgICAgICBsb2cud3JpdGVfdGV4dChydW4uc3Rkb3V0ICsgcnVuLnN0ZGVycikKICAgICAgICBzaHV0aWwuY29weWZpbGUobG9nLCBvdXQgLyAoJ2xhc3QtJyArIGxhYmVsICsgJy5sb2cnKSkKICAgICAgICByZXF1aXJlKHJ1bi5yZXR1cm5jb2RlID09IDAgYW5kICd2YWxpZCBkZXNjcmlwdG9yIHBhaXJzPTIyIHN0cmljdCBhcmNoaXZlPXBhc3MnIGluIHJ1bi5zdGRvdXQgYW5kCiAgICAgICAgICAgICAgICAnUEFTUzogdW5jaGFuZ2VkIHRhcmdldCBibHVyIGZ1bmN0aW9ucycgaW4gcnVuLnN0ZG91dCwgJ0FjdHVhbCB0YXJnZXQgYmx1ci9hcmNoaXZlIGNvbnRyb2wgZmFpbGVkOiAnICsgbGFiZWwpCiAgICAgICAgcm93cyA9IHJlLmZpbmRhbGwocidecm91bmQgKGZsb2F0fGhhbGYpIChcZCspIHZrX21ha2luZ3M9KFxkKykgYXJ0aWZhY3RfaGl0PShcZCspIG1pc3M9KFxkKykgZHJpdmVyX2xvYWQ9KFxkKykgaGl0PShcZCspIG1pc3M9KFxkKykkJywgcnVuLnN0ZG91dCwgcmUuTSkKICAgICAgICByZXF1aXJlKGxlbihyb3dzKSA9PSAxMiBhbmQgYWxsKGFsbChpbnQodikgPT0gMCBmb3IgdiBpbiByWzI6XSkgZm9yIHIgaW4gcm93cyksICdFdmVyeSByZXBlYXRlZCBHUFUgZHJhdyBtdXN0IGhhdmUgbm8gbmV3IHBpcGVsaW5lL2NhY2hlIHdvcmsnKQogICAgICAgIHBpeGVscyA9IHJlLmZpbmRhbGwocideYmx1ciAoZmxvYXR8aGFsZikgcm91bmRzPTYgcGFzc2VzPTEyIHRleGVscz03NjggbWF4X2Vycm9yPShbMC05LmUrLV0rKSBHUFU9cGFzcyQnLCBydW4uc3Rkb3V0LCByZS5NKQogICAgICAgIHJlcXVpcmUoW3BbMF0gZm9yIHAgaW4gcGl4ZWxzXSA9PSBbJ2Zsb2F0JywgJ2hhbGYnXSBhbmQgYWxsKGZsb2F0KHBbMV0pIDw9IC4wMDMgZm9yIHAgaW4gcGl4ZWxzKSwgJ0NvbXBsZXRlIGFjdHVhbCBHUFUvcmVmZXJlbmNlIHJlc3VsdHMnKQogICAgICAgIGVuZCA9IHJlLnNlYXJjaChyJ15jYWNoZSBmaW5pc2hlZCBhcnRpZmFjdF9oaXQ9KFxkKykgbWlzcz0oXGQrKSB3cml0ZT0oXGQrKSBkcml2ZXJfbG9hZD0oXGQrKSBoaXQ9KFxkKykgbWlzcz0oXGQrKSBzYXZlPShcZCspIHNhbWU9KFxkKykgdmtfbWFraW5ncz0oXGQrKSQnLCBydW4uc3Rkb3V0LCByZS5NKQogICAgICAgIHJlcXVpcmUoZW5kLCAnQ29tcGxldGUgY3VtdWxhdGl2ZSBjb21waWxlci9jYWNoZSBzdGF0aXN0aWNzJykKICAgICAgICBoaXRzLCBtaXNzZXMsIHdyaXRlcywgbG9hZHMsIGRyaXZlcl9oaXRzLCBkcml2ZXJfbWlzc2VzLCBzYXZlcywgc2FtZSwgbWFraW5ncyA9IG1hcChpbnQsIGVuZC5ncm91cHMoKSkKICAgICAgICByZXF1aXJlKG1ha2luZ3MgPT0gMjQsICdFeGFjdGx5IDI0IHJlYWwgbG9nZ2VkIHBpcGVsaW5lIGNyZWF0aW9uczsgZGlhZ25vc3RpY3MgbXVzdCBiZSBlbmFibGVkJykKICAgICAgICBpZiBsYWJlbCA9PSAncHJvZHVjZXInOgogICAgICAgICAgICByZXF1aXJlKG1pc3NlcyA+IDAgYW5kIHdyaXRlcyA+IDAgYW5kIGRyaXZlcl9taXNzZXMgPiAwIGFuZCBzYXZlcyA+IDAsICdHZW51aW5lIGNvbGQgcHJvZHVjZXIgY29tcGlsYXRpb24nKQogICAgICAgIGVsaWYgbGFiZWwgPT0gJ2FyY2hpdmUtb25seSc6CiAgICAgICAgICAgIHJlcXVpcmUobWlzc2VzID09IHdyaXRlcyA9PSAwIGFuZCBkcml2ZXJfbWlzc2VzID4gMCwgJ0FyY2hpdmUgYWxvbmUgc2tpcHMgdHJhbnNsYXRpb24gYnV0IHN0aWxsIG1pc3NlcyBkcml2ZXIgcGlwZWxpbmVzJykKICAgICAgICBlbHNlOgogICAgICAgICAgICByZXF1aXJlKG1pc3NlcyA9PSB3cml0ZXMgPT0gZHJpdmVyX21pc3NlcyA9PSAwIGFuZCBsb2FkcyA9PSBkcml2ZXJfaGl0cyA9PSAyNCwgJ0FjdHVhbCBwcm92aXNpb25lZCBkcml2ZXIgZmVlZGJhY2sgaGl0cyB3aXRoIG5vIHRyYW5zbGF0aW9uL2RyaXZlciBtaXNzJykKICAgICAgICBjYXNlc1tsYWJlbF0gPSBkaWN0KGFydGlmYWN0X2hpdHM9aGl0cywgYXJ0aWZhY3RfbWlzc2VzPW1pc3NlcywgYXJ0aWZhY3Rfd3JpdGVzPXdyaXRlcywgZHJpdmVyX2xvYWRzPWxvYWRzLAogICAgICAgICAgICBkcml2ZXJfaGl0cz1kcml2ZXJfaGl0cywgZHJpdmVyX21pc3Nlcz1kcml2ZXJfbWlzc2VzLCBkcml2ZXJfc2F2ZXM9c2F2ZXMsIGRyaXZlcl91bmNoYW5nZWQ9c2FtZSwKICAgICAgICAgICAgcGlwZWxpbmVfY3JlYXRpb25zPW1ha2luZ3MsIHJlcGVhdGVkX2RyYXdfcGlwZWxpbmVfY3JlYXRpb25zPTAsIG1heF9mbG9hdF9lcnJvcj1mbG9hdChwaXhlbHNbMF1bMV0pLAogICAgICAgICAgICBtYXhfaGFsZl9lcnJvcj1mbG9hdChwaXhlbHNbMV1bMV0pLCBsb2dfc2hhMjU2PXNoYShsb2cpKQogICAgcmVxdWlyZShzaGEoTElCUkFSWSkgPT0gTElCUkFSWV9TSEEsICdPcmlnaW5hbCB0YXJnZXQgbGlicmFyeSByZW1haW5zIHVuY2hhbmdlZCcpCiAgICBpbnB1dHMgPSBbS0lUIC8gJ05hdGl2ZUJyaWRnZU1ldGFsRnJvbnRlbmQuaCcsIEtJVCAvICdOYXRpdmVCcmlkZ2VNZXRhbEZyb250ZW5kLm1tJywgS0lUIC8gJ2JyaWRnZS9xdWFydHpjb3JlX2JsdXJfaG9zdC5tbScsCiAgICAgICAgICAgICAgS0lUIC8gJ2JyaWRnZS9OYXRpdmVNZXRhbE9iamVjdHMucnMnLCBLSVQgLyAnYnJpZGdlL05hdGl2ZU1ldGFsT2JqZWN0cy5oJ10KICAgIHJlcG9ydCA9IGRpY3QoZXZpZGVuY2U9J2FjdHVhbCBob3N0IEdQVSB3aXRoIHVuY2hhbmdlZCB0YXJnZXQgc2hhZGVyczsgY29sZCBwcm9jZXNzZXMgYW5kIHJlYWwgY2FjaGUgZmVlZGJhY2snLAogICAgICAgIG5hdGl2ZV9tZXRhbF9iYXNlX3JldmlzaW9uPXN1YnByb2Nlc3MuY2hlY2tfb3V0cHV0KFsnZ2l0JywgJy1DJywgc3RyKEtJVCksICdyZXYtcGFyc2UnLCAnSEVBRCddLCB0ZXh0PVRydWUpLnN0cmlwKCksCiAgICAgICAgY2hlY2tlcl9zaGEyNTY9c2hhKFBhdGgoX19maWxlX18pKSwKICAgICAgICBpbnB1dF9saWJyYXJ5X3NoYTI1Nj1MSUJSQVJZX1NIQSwgc291cmNlX3NoYTI1Nj17c3RyKHAucmVsYXRpdmVfdG8oUk9PVCkpOiBzaGEocCkgZm9yIHAgaW4gaW5wdXRzfSwKICAgICAgICBob3N0X2JyaWRnZV9zaGEyNTY9c2hhKGJyaWRnZSksIHByb2Nlc3Nfc2hhMjU2PXNoYShwcm9ncmFtKSwgaW9zX29iamVjdF9zaGEyNTY9c2hhKGlvc19vYmplY3QpLAogICAgICAgIGhvc3RfZHJpdmVyX3NoYTI1Nj1zaGEoUGF0aChsb2FkZXIpKSwgYXJjaGl2ZV9zaGEyNTY9c2hhKGFyY2hpdmUpLCBhcmNoaXZlX2J5dGVzPWFyY2hpdmUuc3RhdCgpLnN0X3NpemUsCiAgICAgICAgaW52ZW50b3J5X2xvZ19zaGEyNTY9c2hhKHdvcmsgLyAnaW52ZW50b3J5LmxvZycpLCBmdW5jdGlvbnM9MTY3LCB2ZXJ0ZXhfZnVuY3Rpb25zPTQxLCBmcmFnbWVudF9mdW5jdGlvbnM9MTExLAogICAgICAgIGtlcm5lbF9mdW5jdGlvbnM9MTUsIG9yZGluYXJ5X2NvbXB1dGVfcGlwZWxpbmVzPTQsIHRpbGVfYXR0YWNobWVudF9yZXF1aXJlbWVudHM9MTEsCiAgICAgICAgYmFyZV9wYWlyc19zdWNjZXNzPTE0LCBiYXJlX3BhaXJzX21pc3NpbmdfdmVydGV4PTYsIGJhcmVfcGFpcnNfbWlzc2luZ19hdHRhY2htZW50cz0yLAogICAgICAgIGNvbXBhdGlibGVfbmFtZWRfcmVuZGVyX3BhaXJzPTIyLCBhZGRpdGlvbmFsX2JsdXJfdmFyaWFudHM9MiwgZ3B1X3JlZmVyZW5jZV90ZXhlbHM9NzY4LAogICAgICAgIGdhdXNzaWFuX3JvdW5kc19wZXJfcHJlY2lzaW9uX3Blcl9wcm9jZXNzPTYsIHByZWNpc2lvbl92YXJpYW50cz1bJ2Zsb2F0JywgJ2hhbGYnXSwgY2FzZXM9Y2FzZXMsCiAgICAgICAgY29lZmZpY2llbnRfcmVmZXJlbmNlPVsxLCA2LCAxNSwgMjAsIDE1LCA2LCAxXSwgbm9ybWFsaXphdGlvbj02NCwgdG9sZXJhbmNlPS4wMDMsCiAgICAgICAgdGlsZV9zaGFkZXJzX3F1YWxpZmllZD1GYWxzZSwgdGFyZ2V0X3VpX2Rlc2NyaXB0b3JzX29ic2VydmVkPUZhbHNlLCBjb21wbGV0ZV91aV92YXJpYW50X2NvdmVyYWdlPUZhbHNlLAogICAgICAgIGlvc19zaGFkZXJfZXhlY3V0aW9uPUZhbHNlLCBhZHJlbm9fZXhlY3V0aW9uPUZhbHNlLCBhY3RpdmVfbmF0aXZlX2FkcmVub180az1GYWxzZSwKICAgICAgICBoYXJkd2FyZV90aW1pbmdfcXVhbGlmaWVkPUZhbHNlLCBoYXJkd2FyZV9yZWFkeT1GYWxzZSwgc3RhYmxlXzEyMF9mcHNfcXVhbGlmaWVkPUZhbHNlKQogICAgKG91dCAvICdxdWFydHpjb3JlLWJsdXItY2hlY2twb2ludC5qc29uJykud3JpdGVfdGV4dChqc29uLmR1bXBzKHJlcG9ydCwgaW5kZW50PTIpICsgJ1xuJykKICAgIGlmIGFyZ3Mub3V0cHV0OgogICAgICAgICh3b3JrIC8gJ2NoZWNrcG9pbnQuanNvbicpLndyaXRlX3RleHQoanNvbi5kdW1wcyhyZXBvcnQsIGluZGVudD0yKSArICdcbicpCiAgICBwcmludCgnUEFTUzogMjIgY29tcGF0aWJsZSB0YXJnZXQgcGFpcnMsIHR3byBvcmlnaW5hbCBHUFUgYmx1ciB2YXJpYW50cyBhbmQgY29sZCBhcmNoaXZlL3Byb3Zpc2lvbmVkLWNhY2hlIGNvbnRyb2xzJykKICAgIHByaW50KCdBcmNoaXZlLW9ubHkgc3RpbGwgbWlzc2VzIHRoZSBkcml2ZXI7IHNhbWUtaG9zdCBwcm92aXNpb25lZCBjYWNoZSByZXBvcnRzIDI0LzI0IGhpdHMsIHplcm8gdHJhbnNsYXRpb24vZHJpdmVyIG1pc3NlcycpCiAgICBwcmludCgnTm8gY29tcGxldGUgVUkgdmFyaWFudCBwYWNrLCBpT1MvQWRyZW5vIGV4ZWN1dGlvbiBvciBzdGFibGUgMTIwIEZQUyBpcyBxdWFsaWZpZWQnKQpmaW5hbGx5OgogICAgaWYgdGVtcG9yYXJ5OgogICAgICAgIHRlbXBvcmFyeS5jbGVhbnVwKCkK
+#!/usr/bin/env python3
+"""Qualify unchanged target blur GPU output and three cold cache configurations.
+
+The whole source library is hash-pinned. The authored descriptors cover named
+pairs and two blur variants, not every UI constant/format/state combination.
+All archives/caches/logs stay ignored. No physical device is contacted.
+"""
+import argparse
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+import shutil
+import struct
+import subprocess
+import sys
+import tempfile
+
+ROOT = Path(__file__).resolve().parents[1]
+KIT = ROOT / 'drivers/AdrenoMetal'
+LIBRARY = ROOT / '.cache/firmware/target-volumes/os-mount/System/Library/Frameworks/QuartzCore.framework/default.metallib'
+LIBRARY_SHA = '606f913adf520420f9b4bb666efb782a68c830f082f1e559e17b20d0d13adbc9'
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--output', type=Path, help='Fresh directory to preserve the exact controls; otherwise use a temporary directory')
+args = parser.parse_args()
+
+
+def require(value, reason):
+    if not value:
+        raise SystemExit(reason)
+
+
+def sha(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+require(LIBRARY.is_file() and sha(LIBRARY) == LIBRARY_SHA, 'Exact supplied target QuartzCore library required')
+require(shutil.disk_usage(ROOT).free > 5 * 1024**3 + 256 * 1024**2, 'Preserve 5 GiB and bounded build/cache allowance')
+loader = os.environ.get('NMB_HOST_LOADER')
+if not loader:
+    brew = shutil.which('brew')
+    require(brew, 'Set NMB_HOST_LOADER to an actual host Vulkan loader')
+    prefix = subprocess.check_output([brew, '--prefix', 'molten-vk'], text=True, timeout=10).strip()
+    loader = str(Path(prefix) / 'lib/libMoltenVK.dylib')
+require(Path(loader).is_file(), 'Actual host Vulkan driver required')
+out = ROOT / 'build/ui-shader-coverage'
+out.mkdir(parents=True, exist_ok=True)
+bridge = ROOT / 'build/adreno-metal-bridge/host/libadreno_metal_bridge.a'
+require(bridge.is_file(), 'Build the current host bridge first')
+flags = ['-std=c++17', '-fobjc-arc', '-O1', '-Wall', '-Wextra', '-Werror', '-Wno-unused-parameter', '-Wno-deprecated-declarations', '-I', KIT]
+program = out / 'quartzcore_blur_host'
+subprocess.run(['xcrun', 'clang++', *flags, KIT / 'NativeBridgeMetalFrontend.mm', KIT / 'bridge/quartzcore_blur_host.mm', bridge,
+                '-framework', 'Foundation', '-framework', 'Metal', '-framework', 'IOSurface', '-framework', 'CoreFoundation',
+                '-o', program], check=True, timeout=90)
+sdk = subprocess.check_output(['xcrun', '--sdk', 'iphoneos', '--show-sdk-path'], text=True, timeout=10).strip()
+ios_object = out / 'quartzcore-blur-ios.o'
+subprocess.run(['xcrun', 'clang++', '-target', 'arm64-apple-ios17.0', '-isysroot', sdk, *flags,
+                '-c', KIT / 'bridge/quartzcore_blur_host.mm', '-o', ios_object], check=True, timeout=60)
+require(struct.unpack_from('<3I', ios_object.read_bytes()) == (0xfeedfacf, 0x100000c, 0), 'Actual ordinary ARM64 object')
+temporary = None
+if args.output:
+    work = args.output.resolve()
+    require(not work.exists(), 'Preserve the existing cache control; select a fresh output directory')
+    work.mkdir(parents=True)
+else:
+    temporary = tempfile.TemporaryDirectory(prefix='quartzcore-cache-', dir=out)
+    work = Path(temporary.name)
+archive = work / 'ui-archive.bin'
+cases = {}
+try:
+    inventory = subprocess.run([str(program), loader, str(work / 'inventory-cache'), str(LIBRARY), str(archive), 'inventory'],
+                               capture_output=True, text=True, timeout=180)
+    (work / 'inventory.log').write_text(inventory.stdout + inventory.stderr)
+    shutil.copyfile(work / 'inventory.log', out / 'last-inventory.log')
+    require(inventory.returncode == 0 and 'ordinary=4 tile_requires=11 pairs=22 bare_ok=14 missing_vertex=6 missing_attachment=2' in inventory.stdout,
+            'Exact bare-descriptor failures must have typed input/descriptor causes')
+    for label, mode in [('producer', 'produce'), ('archive-only', 'consume'), ('provisioned', 'consume')]:
+        cache = work / (label + '-cache')
+        if label == 'provisioned':
+            shutil.copytree(work / 'producer-cache', cache)
+        run = subprocess.run([str(program), loader, str(cache), str(LIBRARY), str(archive), mode], capture_output=True,
+                             text=True, timeout=180)
+        log = work / (label + '.log')
+        log.write_text(run.stdout + run.stderr)
+        shutil.copyfile(log, out / ('last-' + label + '.log'))
+        require(run.returncode == 0 and 'valid descriptor pairs=22 strict archive=pass' in run.stdout and
+                'PASS: unchanged target blur functions' in run.stdout, 'Actual target blur/archive control failed: ' + label)
+        rows = re.findall(r'^round (float|half) (\d+) vk_makings=(\d+) artifact_hit=(\d+) miss=(\d+) driver_load=(\d+) hit=(\d+) miss=(\d+)$', run.stdout, re.M)
+        require(len(rows) == 12 and all(all(int(v) == 0 for v in r[2:]) for r in rows), 'Every repeated GPU draw must have no new pipeline/cache work')
+        pixels = re.findall(r'^blur (float|half) rounds=6 passes=12 texels=768 max_error=([0-9.e+-]+) GPU=pass$', run.stdout, re.M)
+        require([p[0] for p in pixels] == ['float', 'half'] and all(float(p[1]) <= .003 for p in pixels), 'Complete actual GPU/reference results')
+        end = re.search(r'^cache finished artifact_hit=(\d+) miss=(\d+) write=(\d+) driver_load=(\d+) hit=(\d+) miss=(\d+) save=(\d+) same=(\d+) vk_makings=(\d+)$', run.stdout, re.M)
+        require(end, 'Complete cumulative compiler/cache statistics')
+        hits, misses, writes, loads, driver_hits, driver_misses, saves, same, makings = map(int, end.groups())
+        require(makings == 24, 'Exactly 24 real logged pipeline creations; diagnostics must be enabled')
+        if label == 'producer':
+            require(misses > 0 and writes > 0 and driver_misses > 0 and saves > 0, 'Genuine cold producer compilation')
+        elif label == 'archive-only':
+            require(misses == writes == 0 and driver_misses > 0, 'Archive alone skips translation but still misses driver pipelines')
+        else:
+            require(misses == writes == driver_misses == 0 and loads == driver_hits == 24, 'Actual provisioned driver feedback hits with no translation/driver miss')
+        cases[label] = dict(artifact_hits=hits, artifact_misses=misses, artifact_writes=writes, driver_loads=loads,
+            driver_hits=driver_hits, driver_misses=driver_misses, driver_saves=saves, driver_unchanged=same,
+            pipeline_creations=makings, repeated_draw_pipeline_creations=0, max_float_error=float(pixels[0][1]),
+            max_half_error=float(pixels[1][1]), log_sha256=sha(log))
+    require(sha(LIBRARY) == LIBRARY_SHA, 'Original target library remains unchanged')
+    inputs = [KIT / 'NativeBridgeMetalFrontend.h', KIT / 'NativeBridgeMetalFrontend.mm', KIT / 'bridge/quartzcore_blur_host.mm',
+              KIT / 'bridge/NativeMetalObjects.rs', KIT / 'bridge/NativeMetalObjects.h']
+    report = dict(evidence='actual host GPU with unchanged target shaders; cold processes and real cache feedback',
+        native_metal_base_revision=subprocess.check_output(['git', '-C', str(KIT), 'rev-parse', 'HEAD'], text=True).strip(),
+        checker_sha256=sha(Path(__file__)),
+        input_library_sha256=LIBRARY_SHA, source_sha256={str(p.relative_to(ROOT)): sha(p) for p in inputs},
+        host_bridge_sha256=sha(bridge), process_sha256=sha(program), ios_object_sha256=sha(ios_object),
+        host_driver_sha256=sha(Path(loader)), archive_sha256=sha(archive), archive_bytes=archive.stat().st_size,
+        inventory_log_sha256=sha(work / 'inventory.log'), functions=167, vertex_functions=41, fragment_functions=111,
+        kernel_functions=15, ordinary_compute_pipelines=4, tile_attachment_requirements=11,
+        bare_pairs_success=14, bare_pairs_missing_vertex=6, bare_pairs_missing_attachments=2,
+        compatible_named_render_pairs=22, additional_blur_variants=2, gpu_reference_texels=768,
+        gaussian_rounds_per_precision_per_process=6, precision_variants=['float', 'half'], cases=cases,
+        coefficient_reference=[1, 6, 15, 20, 15, 6, 1], normalization=64, tolerance=.003,
+        tile_shaders_qualified=False, target_ui_descriptors_observed=False, complete_ui_variant_coverage=False,
+        ios_shader_execution=False, adreno_execution=False, active_native_adreno_4k=False,
+        hardware_timing_qualified=False, hardware_ready=False, stable_120_fps_qualified=False)
+    (out / 'quartzcore-blur-checkpoint.json').write_text(json.dumps(report, indent=2) + '\n')
+    if args.output:
+        (work / 'checkpoint.json').write_text(json.dumps(report, indent=2) + '\n')
+    print('PASS: 22 compatible target pairs, two original GPU blur variants and cold archive/provisioned-cache controls')
+    print('Archive-only still misses the driver; same-host provisioned cache reports 24/24 hits, zero translation/driver misses')
+    print('No complete UI variant pack, iOS/Adreno execution or stable 120 FPS is qualified')
+finally:
+    if temporary:
+        temporary.cleanup()

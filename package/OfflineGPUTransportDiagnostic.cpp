@@ -1,1 +1,69 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVAovLyBPd24gc2lnbmVkIFBJRCAxIGluc3RydW1lbnQuIFJlYWwgSU9LaXQvRE1BL2hvc3QgR1BVIHJvdW5kLXRyaXAgb25seS4KI2luY2x1ZGUgPGNzdGRpbnQ+CiNpbmNsdWRlIDxjc3RyaW5nPgojaW5jbHVkZSA8Y3N0ZGxpYj4KI2luY2x1ZGUgPGNzdGRpbz4KI2luY2x1ZGUgPHVuaXN0ZC5oPgojaW5jbHVkZSA8ZGxmY24uaD4KI2luY2x1ZGUgPG1hY2gvbWFjaC5oPgojaW5jbHVkZSA8Q29tbW9uQ3J5cHRvL0NvbW1vbkRpZ2VzdC5oPgojaW5jbHVkZSAiT2ZmbGluZUdQVVdpcmUuaCIKdXNpbmcgQ2FsbD1pbnQgKCopKHVuc2lnbmVkLHVuc2lnbmVkLGNvbnN0IHVpbnQ2NF90ICosdW5zaWduZWQsY29uc3Qgdm9pZCAqLHNpemVfdCx1aW50NjRfdCAqLHVuc2lnbmVkICosdm9pZCAqLHNpemVfdCAqKTsKc3RhdGljIENhbGwgbWV0aG9kOwpzdGF0aWMgdW5zaWduZWQgY29ubmVjdGlvbjsKc3RhdGljIHZvaWQgcmVjZWl2ZSh2b2lkICpkYXRhLHNpemVfdCBieXRlcykgewogYXV0byAqcD1zdGF0aWNfY2FzdDx1bnNpZ25lZCBjaGFyICo+KGRhdGEpOwogd2hpbGUoYnl0ZXMpIHsKICBzaXplX3QgY291bnQ9Ynl0ZXM8NDA5Nj9ieXRlczo0MDk2OwogIGlmKG1ldGhvZChjb25uZWN0aW9uLDEsbnVsbHB0ciwwLG51bGxwdHIsMCxudWxscHRyLG51bGxwdHIscCwmY291bnQpIHx8ICFjb3VudCB8fCBjb3VudD5ieXRlcylfZXhpdCgxMDIpOwogIGJ5dGVzLT1jb3VudDtwKz1jb3VudDsKIH0KfQppbnQgbWFpbigpIHsKIGlmKGdldHBpZCgpIT0xIHx8IGdldHBhZ2VzaXplKCkhPTQwOTYgfHwgc3lzY29uZihfU0NfUEFHRVNJWkUpIT00MDk2KV9leGl0KDYxKTsKIHZvaWQgKmlva2l0PWRsb3BlbigiL1N5c3RlbS9MaWJyYXJ5L0ZyYW1ld29ya3MvSU9LaXQuZnJhbWV3b3JrL0lPS2l0IixSVExEX05PV3xSVExEX0xPQ0FMKTsKIGlmKCFpb2tpdClfZXhpdCg5NSk7CiBhdXRvIG1hdGNoaW5nPXJlaW50ZXJwcmV0X2Nhc3Q8dm9pZCAqKCopKGNvbnN0IGNoYXIgKik+KGRsc3ltKGlva2l0LCJJT1NlcnZpY2VNYXRjaGluZyIpKTsKIGF1dG8gc2VydmljZXM9cmVpbnRlcnByZXRfY2FzdDxpbnQgKCopKHVuc2lnbmVkLHZvaWQgKix1bnNpZ25lZCAqKT4oZGxzeW0oaW9raXQsIklPU2VydmljZUdldE1hdGNoaW5nU2VydmljZXMiKSk7CiBhdXRvIG5leHQ9cmVpbnRlcnByZXRfY2FzdDx1bnNpZ25lZCAoKikodW5zaWduZWQpPihkbHN5bShpb2tpdCwiSU9JdGVyYXRvck5leHQiKSk7CiBhdXRvIHJlbGVhc2U9cmVpbnRlcnByZXRfY2FzdDxpbnQgKCopKHVuc2lnbmVkKT4oZGxzeW0oaW9raXQsIklPT2JqZWN0UmVsZWFzZSIpKTsKIGF1dG8gb3Blbj1yZWludGVycHJldF9jYXN0PGludCAoKikodW5zaWduZWQsdW5zaWduZWQsdW5zaWduZWQsdW5zaWduZWQgKik+KGRsc3ltKGlva2l0LCJJT1NlcnZpY2VPcGVuIikpOwogYXV0byBjbG9zZT1yZWludGVycHJldF9jYXN0PGludCAoKikodW5zaWduZWQpPihkbHN5bShpb2tpdCwiSU9TZXJ2aWNlQ2xvc2UiKSk7CiBtZXRob2Q9cmVpbnRlcnByZXRfY2FzdDxDYWxsPihkbHN5bShpb2tpdCwiSU9Db25uZWN0Q2FsbE1ldGhvZCIpKTsKIGlmKCFtYXRjaGluZyB8fCAhc2VydmljZXMgfHwgIW5leHQgfHwgIXJlbGVhc2UgfHwgIW9wZW4gfHwgIWNsb3NlIHx8ICFtZXRob2QpX2V4aXQoOTYpOwogdW5zaWduZWQgaXRlcmF0b3I9MDtpZihzZXJ2aWNlcygwLG1hdGNoaW5nKCJOYXRpdmVWaXJ0aW9Db25zb2xlIiksJml0ZXJhdG9yKSB8fCAhaXRlcmF0b3IpX2V4aXQoOTcpOwogdW5zaWduZWQgc2VydmljZT1uZXh0KGl0ZXJhdG9yKTtpZighc2VydmljZSB8fCBuZXh0KGl0ZXJhdG9yKSlfZXhpdCg5OCk7CiBpZihvcGVuKHNlcnZpY2UsbWFjaF90YXNrX3NlbGYoKSwwLCZjb25uZWN0aW9uKSB8fCAhY29ubmVjdGlvbilfZXhpdCg5OSk7CiBpZihyZWxlYXNlKHNlcnZpY2UpIHx8IHJlbGVhc2UoaXRlcmF0b3IpKV9leGl0KDEwMCk7CiAvLyBFeGVyY2lzZSByZWFsIHB1YmxpYyB1c2VyLWNsaWVudCByZWZ1c2FscyBiZWZvcmUgYWR2ZXJ0aXNpbmcgYW55IHJlcXVlc3QKIC8vIHRvIHRoZSBkZXZpY2UuIFRoZSBvYnNlcnZhdGlvbiBtdXN0IHN0aWxsIHNob3cgZXhhY3RseSB0d28gVFggZGVzY3JpcHRvcnMuCiB1bnNpZ25lZCBjaGFyIG92ZXJzaXplZFs0MDk3XT17fTtzaXplX3QgY291bnQ9c2l6ZW9mKG92ZXJzaXplZCk7CiBpZighbWV0aG9kKGNvbm5lY3Rpb24sMixudWxscHRyLDAsbnVsbHB0ciwwLG51bGxwdHIsbnVsbHB0cixudWxscHRyLG51bGxwdHIpCiAgICB8fCAhbWV0aG9kKGNvbm5lY3Rpb24sMCxudWxscHRyLDAsbnVsbHB0ciwwLG51bGxwdHIsbnVsbHB0cixudWxscHRyLG51bGxwdHIpCiAgICB8fCAhbWV0aG9kKGNvbm5lY3Rpb24sMCxudWxscHRyLDAsb3ZlcnNpemVkLHNpemVvZihvdmVyc2l6ZWQpLG51bGxwdHIsbnVsbHB0cixudWxscHRyLG51bGxwdHIpCiAgICB8fCAhbWV0aG9kKGNvbm5lY3Rpb24sMSxudWxscHRyLDAsbnVsbHB0ciwwLG51bGxwdHIsbnVsbHB0cixvdmVyc2l6ZWQsJmNvdW50KSlfZXhpdCgxMDgpOwogRklMRSAqcmVwb3J0PWZvcGVuKCIvcHJpdmF0ZS92YXIvdG1wL29mZmxpbmUtZ3B1LXJlcG9ydC50eHQiLCJ3YiIpO2lmKCFyZXBvcnQpX2V4aXQoMTA2KTsKIGZvcih1aW50MzJfdCByZXF1ZXN0PTE7cmVxdWVzdDw9MjtyZXF1ZXN0KyspIHsKICB1aW50MTZfdCBvcD1yZXF1ZXN0PT0xP0dQVV9XSVJFX0NMRUFSOkdQVV9XSVJFX09SSUdJTkFMX0RSQVc7CiAgR1BVV2lyZUhlYWRlciBoZWFkZXI9e0dQVV9XSVJFX01BR0lDLEdQVV9XSVJFX1ZFUlNJT04sb3AsMCxyZXF1ZXN0fTsKICBpZihtZXRob2QoY29ubmVjdGlvbiwwLG51bGxwdHIsMCwmaGVhZGVyLHNpemVvZihoZWFkZXIpLG51bGxwdHIsbnVsbHB0cixudWxscHRyLG51bGxwdHIpKV9leGl0KDEwMSk7CiAgR1BVV2lyZUhlYWRlciByZXNwb25zZT17fTtyZWNlaXZlKCZyZXNwb25zZSxzaXplb2YocmVzcG9uc2UpKTsKICBpZihyZXNwb25zZS5tYWdpYyE9R1BVX1dJUkVfTUFHSUMgfHwgcmVzcG9uc2UudmVyc2lvbiE9R1BVX1dJUkVfVkVSU0lPTiB8fCByZXNwb25zZS5vcGVyYXRpb24hPShvcHxHUFVfV0lSRV9SRVNQT05TRSkKICAgICB8fCByZXNwb25zZS5yZXF1ZXN0IT1yZXF1ZXN0IHx8IHJlc3BvbnNlLmJ5dGVzIT1zaXplb2YoR1BVV2lyZVJlc3VsdCkrR1BVX1dJUkVfUElYRUxfQllURVMpX2V4aXQoMTAzKTsKICBHUFVXaXJlUmVzdWx0IHJlc3VsdD17fTtyZWNlaXZlKCZyZXN1bHQsc2l6ZW9mKHJlc3VsdCkpOwogIGlmKHJlc3VsdC53aWR0aCE9NjQgfHwgcmVzdWx0LmhlaWdodCE9NjQgfHwgcmVzdWx0LmZvcm1hdCE9R1BVX1dJUkVfUjMyX0ZMT0FUIHx8IHJlc3VsdC5zdGF0dXMhPTQKICAgICB8fCAhcmVzdWx0LnN0YXJ0X25zIHx8IHJlc3VsdC5lbmRfbnM8PXJlc3VsdC5zdGFydF9ucylfZXhpdCgxMDQpOwogIHVpbnQzMl90IHBpeGVsc1s0MDk2XTtyZWNlaXZlKHBpeGVscyxzaXplb2YocGl4ZWxzKSk7CiAgdWludDMyX3QgZXhwZWN0ZWQ9cmVxdWVzdD09MT8weDNmODAwMDAwOjA7CiAgZm9yKHVpbnQzMl90IHBpeGVsOnBpeGVscylpZihwaXhlbCE9ZXhwZWN0ZWQpX2V4aXQoMTA1KTsKICB1bnNpZ25lZCBjaGFyIGhhc2hbMzJdO0NDX1NIQTI1NihwaXhlbHMsc2l6ZW9mKHBpeGVscyksaGFzaCk7CiAgLy8gUmV0dXJuIGFjdHVhbCBHUFUgYnl0ZXMsIHRpbWluZyBhbmQgZnVsbCBkaWdlc3QgaW4gdGhlIGNhcHR1cmVkIHVzZXIgbG9nLgogIGNoYXIgbGluZVsyNTZdO2ludCBuPXNucHJpbnRmKGxpbmUsc2l6ZW9mKGxpbmUpLCJPRkZMSU5FX0dQVSByZXF1ZXN0PSV1IGJ5dGVzPSV6dSBncHVfbnM9JWxsdS4uJWxsdSBzaGEyNTY9IixyZXF1ZXN0LHNpemVvZihwaXhlbHMpLHJlc3VsdC5zdGFydF9ucyxyZXN1bHQuZW5kX25zKTsKICBmb3IodW5zaWduZWQgaj0wO2o8MzI7aisrKW4rPXNucHJpbnRmKGxpbmUrbixzaXplb2YobGluZSktKHNpemVfdCluLCIlMDJ4IixoYXNoW2pdKTsKICBsaW5lW24rK109J1xuJztpZihmd3JpdGUobGluZSwxLChzaXplX3QpbixyZXBvcnQpIT0oc2l6ZV90KW4pX2V4aXQoMTA2KTsKIH0KIGlmKGZjbG9zZShyZXBvcnQpKV9leGl0KDEwNik7CiBpZihjbG9zZShjb25uZWN0aW9uKSlfZXhpdCgxMDcpOwogX2V4aXQoOTQpOwp9Cg==
+// SPDX-License-Identifier: MIT
+// Own signed PID 1 instrument. Real IOKit/DMA/host GPU round-trip only.
+#include <cstdint>
+#include <cstring>
+#include <cstdlib>
+#include <cstdio>
+#include <unistd.h>
+#include <dlfcn.h>
+#include <mach/mach.h>
+#include <CommonCrypto/CommonDigest.h>
+#include "OfflineGPUWire.h"
+using Call=int (*)(unsigned,unsigned,const uint64_t *,unsigned,const void *,size_t,uint64_t *,unsigned *,void *,size_t *);
+static Call method;
+static unsigned connection;
+static void receive(void *data,size_t bytes) {
+ auto *p=static_cast<unsigned char *>(data);
+ while(bytes) {
+  size_t count=bytes<4096?bytes:4096;
+  if(method(connection,1,nullptr,0,nullptr,0,nullptr,nullptr,p,&count) || !count || count>bytes)_exit(102);
+  bytes-=count;p+=count;
+ }
+}
+int main() {
+ if(getpid()!=1 || getpagesize()!=4096 || sysconf(_SC_PAGESIZE)!=4096)_exit(61);
+ void *iokit=dlopen("/System/Library/Frameworks/IOKit.framework/IOKit",RTLD_NOW|RTLD_LOCAL);
+ if(!iokit)_exit(95);
+ auto matching=reinterpret_cast<void *(*)(const char *)>(dlsym(iokit,"IOServiceMatching"));
+ auto services=reinterpret_cast<int (*)(unsigned,void *,unsigned *)>(dlsym(iokit,"IOServiceGetMatchingServices"));
+ auto next=reinterpret_cast<unsigned (*)(unsigned)>(dlsym(iokit,"IOIteratorNext"));
+ auto release=reinterpret_cast<int (*)(unsigned)>(dlsym(iokit,"IOObjectRelease"));
+ auto open=reinterpret_cast<int (*)(unsigned,unsigned,unsigned,unsigned *)>(dlsym(iokit,"IOServiceOpen"));
+ auto close=reinterpret_cast<int (*)(unsigned)>(dlsym(iokit,"IOServiceClose"));
+ method=reinterpret_cast<Call>(dlsym(iokit,"IOConnectCallMethod"));
+ if(!matching || !services || !next || !release || !open || !close || !method)_exit(96);
+ unsigned iterator=0;if(services(0,matching("NativeVirtioConsole"),&iterator) || !iterator)_exit(97);
+ unsigned service=next(iterator);if(!service || next(iterator))_exit(98);
+ if(open(service,mach_task_self(),0,&connection) || !connection)_exit(99);
+ if(release(service) || release(iterator))_exit(100);
+ // Exercise real public user-client refusals before advertising any request
+ // to the device. The observation must still show exactly two TX descriptors.
+ unsigned char oversized[4097]={};size_t count=sizeof(oversized);
+ if(!method(connection,2,nullptr,0,nullptr,0,nullptr,nullptr,nullptr,nullptr)
+    || !method(connection,0,nullptr,0,nullptr,0,nullptr,nullptr,nullptr,nullptr)
+    || !method(connection,0,nullptr,0,oversized,sizeof(oversized),nullptr,nullptr,nullptr,nullptr)
+    || !method(connection,1,nullptr,0,nullptr,0,nullptr,nullptr,oversized,&count))_exit(108);
+ FILE *report=fopen("/private/var/tmp/offline-gpu-report.txt","wb");if(!report)_exit(106);
+ for(uint32_t request=1;request<=2;request++) {
+  uint16_t op=request==1?GPU_WIRE_CLEAR:GPU_WIRE_ORIGINAL_DRAW;
+  GPUWireHeader header={GPU_WIRE_MAGIC,GPU_WIRE_VERSION,op,0,request};
+  if(method(connection,0,nullptr,0,&header,sizeof(header),nullptr,nullptr,nullptr,nullptr))_exit(101);
+  GPUWireHeader response={};receive(&response,sizeof(response));
+  if(response.magic!=GPU_WIRE_MAGIC || response.version!=GPU_WIRE_VERSION || response.operation!=(op|GPU_WIRE_RESPONSE)
+     || response.request!=request || response.bytes!=sizeof(GPUWireResult)+GPU_WIRE_PIXEL_BYTES)_exit(103);
+  GPUWireResult result={};receive(&result,sizeof(result));
+  if(result.width!=64 || result.height!=64 || result.format!=GPU_WIRE_R32_FLOAT || result.status!=4
+     || !result.start_ns || result.end_ns<=result.start_ns)_exit(104);
+  uint32_t pixels[4096];receive(pixels,sizeof(pixels));
+  uint32_t expected=request==1?0x3f800000:0;
+  for(uint32_t pixel:pixels)if(pixel!=expected)_exit(105);
+  unsigned char hash[32];CC_SHA256(pixels,sizeof(pixels),hash);
+  // Return actual GPU bytes, timing and full digest in the captured user log.
+  char line[256];int n=snprintf(line,sizeof(line),"OFFLINE_GPU request=%u bytes=%zu gpu_ns=%llu..%llu sha256=",request,sizeof(pixels),result.start_ns,result.end_ns);
+  for(unsigned j=0;j<32;j++)n+=snprintf(line+n,sizeof(line)-(size_t)n,"%02x",hash[j]);
+  line[n++]='\n';if(fwrite(line,1,(size_t)n,report)!=(size_t)n)_exit(106);
+ }
+ if(fclose(report))_exit(106);
+ if(close(connection))_exit(107);
+ _exit(94);
+}

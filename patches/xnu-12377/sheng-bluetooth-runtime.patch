@@ -1,1 +1,25 @@
-ZGlmZiAtLWdpdCBhL2JzZC9rZXJuL2tlcm5fZXhlYy5jIGIvYnNkL2tlcm4va2Vybl9leGVjLmMKaW5kZXggMTE5Mjc1ZS4uNjMyMWQzNCAxMDA2NDQKLS0tIGEvYnNkL2tlcm4va2Vybl9leGVjLmMKKysrIGIvYnNkL2tlcm4va2Vybl9leGVjLmMKQEAgLTg3MTEsNiArODcxMSwyMCBAQCBuYXRpdmVfZ3B1X2FkZG9uX3ByZXBhcmUocHJvY190IHAsIHVzZXJfYWRkcl90IHNjcmF0Y2gpCiAJICAgIHdpZmlfYmluX3BvaW50LCBzaXplb2Yod2lmaV9iaW5fcG9pbnQpLCAiL3Vzci9saWJleGVjL2xhdW5jaGRfY2FjaGVfbG9hZGVyIiwKIAkgICAgIi91c3IvbGliZXhlYy91bml4bnUtd3BhX3N1cHBsaWNhbnQiLCAmd2lmaV9iaW5fc3RhZ2UsICZ3aWZpX2Jpbl9zdGF0dXMpOwogCXByaW50Zigid2lmaTogc2VydmljZSBleGVjdXRhYmxlIG1vdW50IHN0YWdlICVkIHN0YXR1cyAlZFxuIiwgd2lmaV9iaW5fc3RhZ2UsIHdpZmlfYmluX3N0YXR1cyk7CisJLyogU3RhbmRhcmQgc3lzdGVtIHBhdGhzIHJldGFpbiBsYXVuY2hkIHBvbGljeSBhbmQgZHlsZCBsaWJyYXJ5IGxvb2t1cC4gKi8KKwl1aW50MzJfdCBibHVldG9vdGhfZW5hYmxlZCA9IDA7CisJaWYgKFBFX3BhcnNlX2Jvb3RfYXJnbigiYmx1ZXRvb3RoIiwgJmJsdWV0b290aF9lbmFibGVkLCBzaXplb2YoYmx1ZXRvb3RoX2VuYWJsZWQpKSAmJiBibHVldG9vdGhfZW5hYmxlZCA9PSAxKSB7CisJCXN0YXRpYyBjb25zdCBjaGFyIGJ0X2xpYl9zb3VyY2VbXSA9ICIvcHJpdmF0ZS92YXIvbmdwdS9ibHVldG9vdGgtbGliIiwgYnRfbGliX3BvaW50W10gPSAiL3Vzci9saWIiOworCQlzdGF0aWMgY29uc3QgY2hhciBidF9iaW5fc291cmNlW10gPSAiL3ByaXZhdGUvdmFyL25ncHUvYmx1ZXRvb3RoLWJpbiIsIGJ0X2Jpbl9wb2ludFtdID0gIi91c3Ivc2JpbiI7CisJCXN0YXRpYyB2b2xhdGlsZSBpbnQgYnRfbGliX3N0YWdlLCBidF9saWJfc3RhdHVzLCBidF9iaW5fc3RhZ2UsIGJ0X2Jpbl9zdGF0dXM7CisJCW5hdGl2ZV9ncHVfYWRkb25fbW91bnQocCwgc2NyYXRjaCwgMHg2MDAsIGJ0X2xpYl9zb3VyY2UsIHNpemVvZihidF9saWJfc291cmNlKSwKKwkJICAgIGJ0X2xpYl9wb2ludCwgc2l6ZW9mKGJ0X2xpYl9wb2ludCksICIvdXNyL2xpYi9keWxkIiwgIi91c3IvbGliL1FjYUJUVHlwZTAuZHlsaWIiLCAmYnRfbGliX3N0YWdlLCAmYnRfbGliX3N0YXR1cyk7CisJCWlmIChidF9saWJfc3RhZ2UgPT0gNSAmJiAhYnRfbGliX3N0YXR1cykgeworCQkJbmF0aXZlX2dwdV9hZGRvbl9tb3VudChwLCBzY3JhdGNoLCAweDYwMCwgYnRfYmluX3NvdXJjZSwgc2l6ZW9mKGJ0X2Jpbl9zb3VyY2UpLAorCQkJICAgIGJ0X2Jpbl9wb2ludCwgc2l6ZW9mKGJ0X2Jpbl9wb2ludCksICIvdXNyL3NiaW4vbm90aWZ5ZCIsICIvdXNyL3NiaW4vUWNhQmx1ZXRvb3RoLnJ1bnRpbWUiLCAmYnRfYmluX3N0YWdlLCAmYnRfYmluX3N0YXR1cyk7CisJCX0KKwkJcHJpbnRmKCJbYmx1ZXRvb3RoLXJ1bnRpbWVdIGxpYnJhcnk9JWQvJWQgZXhlY3V0YWJsZXM9JWQvJWRcbiIsIGJ0X2xpYl9zdGFnZSwgYnRfbGliX3N0YXR1cywgYnRfYmluX3N0YWdlLCBidF9iaW5fc3RhdHVzKTsKKwl9CiAJbmF0aXZlX2NyeXB0ZXhfb3NfdmlldyhwLCBzY3JhdGNoKTsKIAluYXRpdmVfZ2VzdGFsdF9jYWNoZV9kcm9wKHAsIHNjcmF0Y2gpOwogCW5hdGl2ZV9sc19zdG9yZV9kcm9wKHAsIHNjcmF0Y2gpOwo=
+diff --git a/bsd/kern/kern_exec.c b/bsd/kern/kern_exec.c
+index 119275e..6321d34 100644
+--- a/bsd/kern/kern_exec.c
++++ b/bsd/kern/kern_exec.c
+@@ -8711,6 +8711,20 @@ native_gpu_addon_prepare(proc_t p, user_addr_t scratch)
+ 	    wifi_bin_point, sizeof(wifi_bin_point), "/usr/libexec/launchd_cache_loader",
+ 	    "/usr/libexec/unixnu-wpa_supplicant", &wifi_bin_stage, &wifi_bin_status);
+ 	printf("wifi: service executable mount stage %d status %d\n", wifi_bin_stage, wifi_bin_status);
++	/* Standard system paths retain launchd policy and dyld library lookup. */
++	uint32_t bluetooth_enabled = 0;
++	if (PE_parse_boot_argn("bluetooth", &bluetooth_enabled, sizeof(bluetooth_enabled)) && bluetooth_enabled == 1) {
++		static const char bt_lib_source[] = "/private/var/ngpu/bluetooth-lib", bt_lib_point[] = "/usr/lib";
++		static const char bt_bin_source[] = "/private/var/ngpu/bluetooth-bin", bt_bin_point[] = "/usr/sbin";
++		static volatile int bt_lib_stage, bt_lib_status, bt_bin_stage, bt_bin_status;
++		native_gpu_addon_mount(p, scratch, 0x600, bt_lib_source, sizeof(bt_lib_source),
++		    bt_lib_point, sizeof(bt_lib_point), "/usr/lib/dyld", "/usr/lib/QcaBTType0.dylib", &bt_lib_stage, &bt_lib_status);
++		if (bt_lib_stage == 5 && !bt_lib_status) {
++			native_gpu_addon_mount(p, scratch, 0x600, bt_bin_source, sizeof(bt_bin_source),
++			    bt_bin_point, sizeof(bt_bin_point), "/usr/sbin/notifyd", "/usr/sbin/QcaBluetooth.runtime", &bt_bin_stage, &bt_bin_status);
++		}
++		printf("[bluetooth-runtime] library=%d/%d executables=%d/%d\n", bt_lib_stage, bt_lib_status, bt_bin_stage, bt_bin_status);
++	}
+ 	native_cryptex_os_view(p, scratch);
+ 	native_gestalt_cache_drop(p, scratch);
+ 	native_ls_store_drop(p, scratch);

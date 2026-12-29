@@ -1,1 +1,48 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KI2luY2x1ZGUgIi4uL0JsdWV0b290aEhjaVRyYWNlLmgiCiNpbmNsdWRlIDxhc3NlcnQuaD4KI2luY2x1ZGUgPHN0ZGxpYi5oPgoKaW50IG1haW4odm9pZCkgewogICAgc3RydWN0IGJ0X2hjaV90cmFjZSAqdHJhY2UgPSBjYWxsb2MoMSwgc2l6ZW9mKCp0cmFjZSkpOwogICAgYXNzZXJ0KHRyYWNlKTsKICAgIGNoYXIgb3V0W0J0SGNpVHJhY2VSZXNlcnZlXSwgcmV0cnlbQnRIY2lUcmFjZVJlc2VydmVdOwogICAgdWludDhfdCBpbnF1aXJ5W10gPSB7MSwgNCwgNSwgMHgzMywgMHg4YiwgMHg5ZSwgMTAsIDI1NX07CiAgICBidF9oY2lfcmVjb3JkKHRyYWNlLCAxMjMsIDEsIDEsIGlucXVpcnksIHNpemVvZihpbnF1aXJ5KSk7CiAgICB1aW50NjRfdCBjdXJzb3IgPSAwOwogICAgYXNzZXJ0KCFidF9oY2lfZHVtcCh0cmFjZSwgb3V0LCA2NCwgJmN1cnNvcikgJiYgIWN1cnNvcik7CiAgICBzaXplX3QgbiA9IGJ0X2hjaV9kdW1wKHRyYWNlLCBvdXQsIHNpemVvZihvdXQpLCAmY3Vyc29yKTsKICAgIGFzc2VydChuICYmIG4gPT0gc3RybGVuKG91dCkgJiYgY3Vyc29yID09IDEpOwogICAgYXNzZXJ0KHN0cnN0cihvdXQsICJzZXE9MSBucz0xMjMgVFhfVUFSVCBoND0wMSBieXRlcz04IGRhdGE9MDEwNDA1MzM4YjllMGFmZlxuIikpOwogICAgLyogQSBmYWlsZWQgZGlzayB3cml0ZSByZXRyaWVzIGZyb20gdGhlIGxhc3QgY29tbWl0dGVkIGN1cnNvci4gKi8KICAgIHVpbnQ2NF90IGNvbW1pdHRlZCA9IDA7CiAgICBhc3NlcnQoYnRfaGNpX2R1bXAodHJhY2UsIHJldHJ5LCBzaXplb2YocmV0cnkpLCAmY29tbWl0dGVkKSA9PSBuKTsKICAgIGFzc2VydCghc3RyY21wKG91dCwgcmV0cnkpICYmIGNvbW1pdHRlZCA9PSBjdXJzb3IpOwogICAgdWludDhfdCBtYXhpbXVtW0J0SGNpVHJhY2VCeXRlc107IG1lbXNldChtYXhpbXVtLCAweGFiLCBzaXplb2YobWF4aW11bSkpOwogICAgYnRfaGNpX3JlY29yZCh0cmFjZSwgMTI0LCAwLCA0LCBtYXhpbXVtLCBzaXplb2YobWF4aW11bSkpOwogICAgYXNzZXJ0KGJ0X2hjaV9kdW1wKHRyYWNlLCBvdXQsIHNpemVvZihvdXQpLCAmY3Vyc29yKSAmJiBjdXJzb3IgPT0gMik7CiAgICBhc3NlcnQoc3Ryc3RyKG91dCwgImJ5dGVzPTI1OCBkYXRhPSIpICYmIHN0cmxlbihvdXQpIDwgc2l6ZW9mKG91dCkpOwogICAgZm9yICh1bnNpZ25lZCBpID0gMDsgaSA8IEJ0SGNpVHJhY2VFbnRyaWVzICsgNDsgKytpKQogICAgICAgIGJ0X2hjaV9yZWNvcmQodHJhY2UsIDIwMCArIGksIDAsIDQsIGlucXVpcnksIHNpemVvZihpbnF1aXJ5KSk7CiAgICBjdXJzb3IgPSAwOwogICAgYXNzZXJ0KGJ0X2hjaV9kdW1wKHRyYWNlLCBvdXQsIHNpemVvZihvdXQpLCAmY3Vyc29yKSk7CiAgICBhc3NlcnQoc3Ryc3RyKG91dCwgIm1pc3NlZD02IGRyb3BwZWQ9MCIpICYmIGN1cnNvciA8IHRyYWNlLT5oZWFkKTsKICAgIHdoaWxlIChjdXJzb3IgPCB0cmFjZS0+aGVhZCkgYXNzZXJ0KGJ0X2hjaV9kdW1wKHRyYWNlLCBvdXQsIHNpemVvZihvdXQpLCAmY3Vyc29yKSk7CiAgICB1aW50NjRfdCBwYW5pYyA9IFVJTlQ2NF9NQVg7CiAgICBhc3NlcnQoYnRfaGNpX2R1bXAodHJhY2UsIG91dCwgc2l6ZW9mKG91dCksICZwYW5pYykgJiYgcGFuaWMgPT0gdHJhY2UtPmhlYWQpOwogICAgdW5zaWduZWQgcm93cyA9IDA7CiAgICBmb3IgKGNoYXIgKnAgPSBvdXQ7IChwID0gc3Ryc3RyKHAsICJzZXE9IikpOyArK3ApIHJvd3MrKzsKICAgIGFzc2VydChyb3dzID09IDE2KTsKICAgIHRyYWNlLT5sb2NrID0gMTsKICAgIGJ0X2hjaV9yZWNvcmQodHJhY2UsIDAsIDAsIDQsIGlucXVpcnksIHNpemVvZihpbnF1aXJ5KSk7CiAgICBhc3NlcnQoIWJ0X2hjaV9kdW1wKHRyYWNlLCBvdXQsIHNpemVvZihvdXQpLCAmY3Vyc29yKSk7CiAgICB0cmFjZS0+bG9jayA9IDA7CiAgICBhc3NlcnQoYnRfaGNpX2R1bXAodHJhY2UsIG91dCwgc2l6ZW9mKG91dCksICZjdXJzb3IpKTsKICAgIGFzc2VydChzdHJzdHIob3V0LCAiZHJvcHBlZD0xIikpOwogICAgdHJhY2UtPmhlYWQgPSBVSU5UNjRfTUFYIC0gMTsKICAgIGJ0X2hjaV9yZWNvcmQodHJhY2UsIDAsIDAsIDQsIGlucXVpcnksIHNpemVvZihpbnF1aXJ5KSk7CiAgICBhc3NlcnQodHJhY2UtPmhlYWQgPT0gVUlOVDY0X01BWCAtIDEgJiYgdHJhY2UtPmRyb3BwZWQgPT0gMik7CiAgICBmcmVlKHRyYWNlKTsKICAgIHB1dHMoIlBBU1MgLSBIQ0kgcmluZywgZnVsbCBwYWNrZXRzLCByZXRyeSBjdXJzb3IsIG92ZXJ3cml0ZSBhY2NvdW50aW5nIGFuZCBub25ibG9ja2luZyBwYW5pYyBzbmFwc2hvdCIpOwogICAgcmV0dXJuIDA7Cn0K
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+#include "../BluetoothHciTrace.h"
+#include <assert.h>
+#include <stdlib.h>
+
+int main(void) {
+    struct bt_hci_trace *trace = calloc(1, sizeof(*trace));
+    assert(trace);
+    char out[BtHciTraceReserve], retry[BtHciTraceReserve];
+    uint8_t inquiry[] = {1, 4, 5, 0x33, 0x8b, 0x9e, 10, 255};
+    bt_hci_record(trace, 123, 1, 1, inquiry, sizeof(inquiry));
+    uint64_t cursor = 0;
+    assert(!bt_hci_dump(trace, out, 64, &cursor) && !cursor);
+    size_t n = bt_hci_dump(trace, out, sizeof(out), &cursor);
+    assert(n && n == strlen(out) && cursor == 1);
+    assert(strstr(out, "seq=1 ns=123 TX_UART h4=01 bytes=8 data=010405338b9e0aff\n"));
+    /* A failed disk write retries from the last committed cursor. */
+    uint64_t committed = 0;
+    assert(bt_hci_dump(trace, retry, sizeof(retry), &committed) == n);
+    assert(!strcmp(out, retry) && committed == cursor);
+    uint8_t maximum[BtHciTraceBytes]; memset(maximum, 0xab, sizeof(maximum));
+    bt_hci_record(trace, 124, 0, 4, maximum, sizeof(maximum));
+    assert(bt_hci_dump(trace, out, sizeof(out), &cursor) && cursor == 2);
+    assert(strstr(out, "bytes=258 data=") && strlen(out) < sizeof(out));
+    for (unsigned i = 0; i < BtHciTraceEntries + 4; ++i)
+        bt_hci_record(trace, 200 + i, 0, 4, inquiry, sizeof(inquiry));
+    cursor = 0;
+    assert(bt_hci_dump(trace, out, sizeof(out), &cursor));
+    assert(strstr(out, "missed=6 dropped=0") && cursor < trace->head);
+    while (cursor < trace->head) assert(bt_hci_dump(trace, out, sizeof(out), &cursor));
+    uint64_t panic = UINT64_MAX;
+    assert(bt_hci_dump(trace, out, sizeof(out), &panic) && panic == trace->head);
+    unsigned rows = 0;
+    for (char *p = out; (p = strstr(p, "seq=")); ++p) rows++;
+    assert(rows == 16);
+    trace->lock = 1;
+    bt_hci_record(trace, 0, 0, 4, inquiry, sizeof(inquiry));
+    assert(!bt_hci_dump(trace, out, sizeof(out), &cursor));
+    trace->lock = 0;
+    assert(bt_hci_dump(trace, out, sizeof(out), &cursor));
+    assert(strstr(out, "dropped=1"));
+    trace->head = UINT64_MAX - 1;
+    bt_hci_record(trace, 0, 0, 4, inquiry, sizeof(inquiry));
+    assert(trace->head == UINT64_MAX - 1 && trace->dropped == 2);
+    free(trace);
+    puts("PASS - HCI ring, full packets, retry cursor, overwrite accounting and nonblocking panic snapshot");
+    return 0;
+}

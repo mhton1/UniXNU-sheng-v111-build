@@ -1,1 +1,62 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJCb3VuZGVkIFFFTVUtb25seSBpT1MgVHVybmlwIGNvbXBpbGF0aW9uL2NhY2hlIG9ic2VydmF0aW9uOyBuZXZlciBoYXJkd2FyZS4iIiIKaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBoYXNobGliCmltcG9ydCBqc29uCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgc2h1dGlsCmltcG9ydCBzdWJwcm9jZXNzCgpST09UID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0KT1VUID0gUk9PVCAvICdidWlsZC90dXJuaXAtaW9zLWNvbXBpbGVyLXBlZXInCnBhcnNlciA9IGFyZ3BhcnNlLkFyZ3VtZW50UGFyc2VyKGRlc2NyaXB0aW9uPV9fZG9jX18pCnBhcnNlci5hZGRfYXJndW1lbnQoJy0tb3V0cHV0JywgdHlwZT1QYXRoLCBkZWZhdWx0PVJPT1QgLyAnYnVpbGQvZGFyd2luYm9vdC1vd25lci1odmYtdHVybmlwLWNvbXBpbGVyLWNhY2hlJykKYXJncyA9IHBhcnNlci5wYXJzZV9hcmdzKCkKZml4dHVyZSA9IGFyZ3Mub3V0cHV0LnJlc29sdmUoKQppZiBmaXh0dXJlLmV4aXN0cygpOgogICAgcmFpc2UgU3lzdGVtRXhpdCgnUHJlc2VydmUgdGhlIGV4aXN0aW5nIFFFTVUgb2JzZXJ2YXRpb247IHNlbGVjdCBhIGZyZXNoIG91dHB1dCBkaXJlY3RvcnknKQppZiBzdWJwcm9jZXNzLnJ1bihbJ3BncmVwJywgJy1mJywgJ3FlbXUtc3lzdGVtLWFhcmNoNjQnXSwgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSkucmV0dXJuY29kZSA9PSAwOgogICAgcmFpc2UgU3lzdGVtRXhpdCgnQW5vdGhlciBRRU1VIGlzIHJ1bm5pbmcnKQppZiBzaHV0aWwuZGlza191c2FnZShST09UKS5mcmVlIDwgNSAqIDEwMjQqKjMgKyAyNTYgKiAxMDI0KioyOgogICAgcmFpc2UgU3lzdGVtRXhpdCgnUHJlc2VydmUgNSBHaUIgYW5kIHRoZSBib3VuZGVkIFFFTVUgZml4dHVyZSBhbGxvd2FuY2UnKQoKCmRlZiBzaGEocGF0aCk6CiAgICByZXR1cm4gaGFzaGxpYi5zaGEyNTYocGF0aC5yZWFkX2J5dGVzKCkpLmhleGRpZ2VzdCgpCgoKYnVpbGQgPSBqc29uLmxvYWRzKChPVVQgLyAnYnVpbGQtcmVwb3J0Lmpzb24nKS5yZWFkX3RleHQoKSkKZGF0YSA9IGpzb24ubG9hZHMoKE9VVCAvICdkYXRhLXJlcG9ydC5qc29uJykucmVhZF90ZXh0KCkpCmZvciBuYW1lLCBkaWdlc3QgaW4gYnVpbGRbJ3NvdXJjZXMnXS5pdGVtcygpOgogICAgaWYgc2hhKFJPT1QgLyBuYW1lKSAhPSBkaWdlc3Q6CiAgICAgICAgcmFpc2UgU3lzdGVtRXhpdCgnRXhhY3QgY29tcGlsZWQgc291cmNlIHJlcXVpcmVkOiAnICsgbmFtZSkKaWYgc2hhKE9VVCAvICdidWlsZC1yZXBvcnQuanNvbicpICE9IGRhdGFbJ2Nyb3NzX2J1aWxkX3JlcG9ydF9zaGEyNTYnXSBvciBzaGEoT1VUIC8gJ2NvbXBpbGVyLWRhdGEtMzIuY2RyJykgIT0gZGF0YVsnc2hhMjU2J106CiAgICByYWlzZSBTeXN0ZW1FeGl0KCdFeGFjdCBzdGFnZWQgb3duIGNvbXBpbGVyIGZpeHR1cmUgcmVxdWlyZWQnKQppZiBzaGEoT1VUIC8gJ29mZmxpbmUtdHJ1c3QuYnVuZGxlJykgIT0gZGF0YVsndHJ1c3RfYnVuZGxlX3NoYTI1NiddOgogICAgcmFpc2UgU3lzdGVtRXhpdCgnRXhhY3QgY29tYmluZWQgb3duL29yaWdpbmFsIHRydXN0IGJ1bmRsZSByZXF1aXJlZCcpCmJhc2UgPSBST09UIC8gJ2J1aWxkL3hudS1wcmVsaW5rL25hdGl2ZS1vd25lci10dXJuaXAtY29tcGlsZXItcWVtdS1jYW5kaWRhdGUnCnBsYW4gPSBqc29uLmxvYWRzKGJhc2Uud2l0aF9zdWZmaXgoJy5qc29uJykucmVhZF90ZXh0KCkpCmlmIHNoYShiYXNlLndpdGhfc3VmZml4KCcubWFjaG8nKSkgIT0gcGxhblsnY2FuZGlkYXRlX3NoYTI1NiddIG9yIHBsYW5bJ29yaWdpbmFsX3NoYTI1NiddICE9ICdmMThiNGRmODY1NDA1ZjJhMjg3Yjg0OTc3ZDdhY2E3NDVlMDU2ZDY1NmQ5ZmM5ZGYxNjYyOTcwY2UyOTY5ZGU3JzoKICAgIHJhaXNlIFN5c3RlbUV4aXQoJ0V4YWN0IHN1cHBsaWVkIG9yZGluYXJ5IEFSTTY0IHNvdXJjZSBhbmQgUUVNVSBjYW5kaWRhdGUgcmVxdWlyZWQnKQpjb21tYW5kID0gWydweXRob24zJywgUk9PVCAvICdzY3JpcHRzL3Byb2JlLWRhcndpbmJvb3QteG51LnB5JywgJy0ta2VybmVsJywgYmFzZS53aXRoX3N1ZmZpeCgnLm1hY2hvJyksCiAgICAnLS1wcmVsaW5rLXJlcG9ydCcsIGJhc2Uud2l0aF9zdWZmaXgoJy5qc29uJyksICctLW91dHB1dCcsIGZpeHR1cmUsCiAgICAnLS12aXJ0aW8tdWRpZi1pbWFnZScsIFJPT1QgLyAnLmNhY2hlL2Zpcm13YXJlL3RhcmdldC12b2x1bWVzLzA0NC03NjA0MC0wMzguZG1nJywKICAgICctLXZpcnRpby1leHRyYS1ibG9jay1pbWFnZScsIFJPT1QgLyAnLmNhY2hlL2Zpcm13YXJlL3RhcmdldC12b2x1bWVzLzA0NC03NjAzNC0wMzguZG1nJywKICAgICctLXZpcnRpby1tbWlvLWZkdCcsIFJPT1QgLyAnYnVpbGQvdmlydGlvLWJsb2NrLWZpeHR1cmUvcWVtdS12aXJ0LmR0YicsCiAgICAnLS1yb290LW1hdGNoLXZvbHVtZS11dWlkJywgJzA0NzY5RDI2LTJDQTAtNDgyNS1CNDQzLUUyRTVGODgzMDBGMicsCiAgICAnLS10cnVzdC1jYWNoZScsIE9VVCAvICdvZmZsaW5lLXRydXN0LmJ1bmRsZScsICctLWFybXZpcnQnLCAnLS1hcm1jcHUnLCAnLS1xZW11LXZtbS1wcmVzZW50JywgJy0tcWVtdS1hY2NlbCcsICdodmYnLAogICAgJy0tb3duZWQtbWVtb3J5LXNpemUnLCAnMHgyMDAwMDAwMCcsICctLW52cmFtLXByb3h5JywgJy0tY3J5cHRvLWhhc2gtbWV0aG9kJywgJ3NoYTItMzg0JywKICAgICctLWFtZmktcGxhdGZvcm0tb25seScsICctLWxvYWQtYXBmcycsICctLWluc3BlY3Qtb3duZXItcm9vdCcsICctLWluc3BlY3QtZHlsZC1mbGFncycsICctLWNoZWNrLWNvbW1wYWdlJywKICAgICctLXNraXAtaW5pdGlhbGl6ZXItdHJhY2VzJywgJy0tdGltZW91dCcsICc2MCcsICctLWRhdGEtcmFtZGlzaycsIE9VVCAvICdjb21waWxlci1kYXRhLTMyLmNkcicsCiAgICAnLS1xZW11LXJhbWZiJywgJy0taW5zcGVjdC1ib290LXZpZGVvJywgJy0tbmF0aXZlLWFpci1pbml0JywgJy0tYnJlYWstc3ltYm9sJywgJ19leGNlcHRpb25fdHJpYWdlJywKICAgICctLWVudHJ5LXByb2Nlc3MtbmFtZScsICdhaXItbmF0aXZlJywgJy0tZW50cnktcmVnaXN0ZXItZXF1YWxzJywgJzA6NicsICctLWluc3BlY3QtY3VycmVudC1wcm9jZXNzJywKICAgICctLWluc3BlY3QtZW50cnktdXNlci1zdGF0ZScsICctLXJlYWQtc2F2ZWQtdXNlci1yZWdpc3RlcicsICdkOjE4MCcsICctLXJlYWQtc2F2ZWQtdXNlci1yZWdpc3RlcicsICdlOjEwMDAnLAogICAgJy0tcmVhZC1zYXZlZC11c2VyLXJlZ2lzdGVyJywgJ2Y6MTAwMCddCihPVVQgLyAncWVtdS1jb21tYW5kLmpzb24nKS53cml0ZV90ZXh0KGpzb24uZHVtcHMoW3N0cih4KSBmb3IgeCBpbiBjb21tYW5kXSwgaW5kZW50PTIpICsgJ1xuJykKd2l0aCAoT1VUIC8gKGZpeHR1cmUubmFtZSArICcucHJvYmUubG9nJykpLm9wZW4oJ3cnKSBhcyBsb2c6CiAgICBydW4gPSBzdWJwcm9jZXNzLnJ1bihbc3RyKHgpIGZvciB4IGluIGNvbW1hbmRdLCBjd2Q9Uk9PVCwgc3Rkb3V0PWxvZywgc3RkZXJyPXN1YnByb2Nlc3MuU1RET1VULCB0aW1lb3V0PTE4MCkKKE9VVCAvIChmaXh0dXJlLm5hbWUgKyAnLmF0dGVtcHQuanNvbicpKS53cml0ZV90ZXh0KGpzb24uZHVtcHMoZGljdChleGl0X2NvZGU9cnVuLnJldHVybmNvZGUsIGZpeHR1cmU9c3RyKGZpeHR1cmUucmVsYXRpdmVfdG8oUk9PVCkpLAogICAgY2FuZGlkYXRlX3NoYTI1Nj1wbGFuWydjYW5kaWRhdGVfc2hhMjU2J10sIGRhdGFfc2hhMjU2PWRhdGFbJ3NoYTI1NiddLAogICAgb3JpZ2luYWxfb3NfbW9kaWZpZWQ9RmFsc2UsIHBoeXNpY2FsX2RldmljZV90ZXN0ZWQ9RmFsc2UsIGNhY2hlX2ltcG9ydF9xdWFsaWZpZWQ9RmFsc2UpLCBpbmRlbnQ9MikgKyAnXG4nKQpwcmludCgnQm91bmRlZCBRRU1VIHByb2JlIGV4aXQnLCBydW4ucmV0dXJuY29kZSwgJzsgaW5zcGVjdCBhY3R1YWwgc2F2ZWQgc3RhdGU7IG5vIHBoeXNpY2FsIGRldmljZSBvcGVyYXRpb24nKQpyYWlzZSBTeXN0ZW1FeGl0KHJ1bi5yZXR1cm5jb2RlKQo=
+#!/usr/bin/env python3
+"""Bounded QEMU-only iOS Turnip compilation/cache observation; never hardware."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import shutil
+import subprocess
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / 'build/turnip-ios-compiler-peer'
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--output', type=Path, default=ROOT / 'build/darwinboot-owner-hvf-turnip-compiler-cache')
+args = parser.parse_args()
+fixture = args.output.resolve()
+if fixture.exists():
+    raise SystemExit('Preserve the existing QEMU observation; select a fresh output directory')
+if subprocess.run(['pgrep', '-f', 'qemu-system-aarch64'], capture_output=True).returncode == 0:
+    raise SystemExit('Another QEMU is running')
+if shutil.disk_usage(ROOT).free < 5 * 1024**3 + 256 * 1024**2:
+    raise SystemExit('Preserve 5 GiB and the bounded QEMU fixture allowance')
+
+
+def sha(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+build = json.loads((OUT / 'build-report.json').read_text())
+data = json.loads((OUT / 'data-report.json').read_text())
+for name, digest in build['sources'].items():
+    if sha(ROOT / name) != digest:
+        raise SystemExit('Exact compiled source required: ' + name)
+if sha(OUT / 'build-report.json') != data['cross_build_report_sha256'] or sha(OUT / 'compiler-data-32.cdr') != data['sha256']:
+    raise SystemExit('Exact staged own compiler fixture required')
+if sha(OUT / 'offline-trust.bundle') != data['trust_bundle_sha256']:
+    raise SystemExit('Exact combined own/original trust bundle required')
+base = ROOT / 'build/xnu-prelink/native-owner-turnip-compiler-qemu-candidate'
+plan = json.loads(base.with_suffix('.json').read_text())
+if sha(base.with_suffix('.macho')) != plan['candidate_sha256'] or plan['original_sha256'] != 'f18b4df865405f2a287b84977d7aca745e056d656d9fc9df1662970ce2969de7':
+    raise SystemExit('Exact supplied ordinary ARM64 source and QEMU candidate required')
+command = ['python3', ROOT / 'scripts/probe-darwinboot-xnu.py', '--kernel', base.with_suffix('.macho'),
+    '--prelink-report', base.with_suffix('.json'), '--output', fixture,
+    '--virtio-udif-image', ROOT / '.cache/firmware/target-volumes/044-76040-038.dmg',
+    '--virtio-extra-block-image', ROOT / '.cache/firmware/target-volumes/044-76034-038.dmg',
+    '--virtio-mmio-fdt', ROOT / 'build/virtio-block-fixture/qemu-virt.dtb',
+    '--root-match-volume-uuid', '04769D26-2CA0-4825-B443-E2E5F88300F2',
+    '--trust-cache', OUT / 'offline-trust.bundle', '--armvirt', '--armcpu', '--qemu-vmm-present', '--qemu-accel', 'hvf',
+    '--owned-memory-size', '0x20000000', '--nvram-proxy', '--crypto-hash-method', 'sha2-384',
+    '--amfi-platform-only', '--load-apfs', '--inspect-owner-root', '--inspect-dyld-flags', '--check-commpage',
+    '--skip-initializer-traces', '--timeout', '60', '--data-ramdisk', OUT / 'compiler-data-32.cdr',
+    '--qemu-ramfb', '--inspect-boot-video', '--native-air-init', '--break-symbol', '_exception_triage',
+    '--entry-process-name', 'air-native', '--entry-register-equals', '0:6', '--inspect-current-process',
+    '--inspect-entry-user-state', '--read-saved-user-register', 'd:180', '--read-saved-user-register', 'e:1000',
+    '--read-saved-user-register', 'f:1000']
+(OUT / 'qemu-command.json').write_text(json.dumps([str(x) for x in command], indent=2) + '\n')
+with (OUT / (fixture.name + '.probe.log')).open('w') as log:
+    run = subprocess.run([str(x) for x in command], cwd=ROOT, stdout=log, stderr=subprocess.STDOUT, timeout=180)
+(OUT / (fixture.name + '.attempt.json')).write_text(json.dumps(dict(exit_code=run.returncode, fixture=str(fixture.relative_to(ROOT)),
+    candidate_sha256=plan['candidate_sha256'], data_sha256=data['sha256'],
+    original_os_modified=False, physical_device_tested=False, cache_import_qualified=False), indent=2) + '\n')
+print('Bounded QEMU probe exit', run.returncode, '; inspect actual saved state; no physical device operation')
+raise SystemExit(run.returncode)

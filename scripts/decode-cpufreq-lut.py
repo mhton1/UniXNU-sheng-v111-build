@@ -1,1 +1,112 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJEZWNvZGUgdGhlIHZlcnNpb25lZCBiaW5hcnkgc25hcHNob3QgZnJvbSBrZXJuLnVuaXhudV9jcHVmcmVxX2x1dC4iIiIKaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBzdHJ1Y3QKaW1wb3J0IHN5cwpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKCgpWRVJTSU9OID0gMgpET01BSU5TID0gMwpFTlRSSUVTID0gNDAKSEVBREVSID0gc3RydWN0LlN0cnVjdCgiPDRJIikKRE9NQUlOID0gc3RydWN0LlN0cnVjdCgiPDRJUVFJNDBJNHgiKQpGTEFHX0NBUFRVUkVEID0gMSA8PCAwCkZMQUdfRU5BQkxFRCA9IDEgPDwgMQpGTEFHX0RVUExJQ0FURV9GUkVRVUVOQ1kgPSAxIDw8IDIKTk9fRFVQTElDQVRFX0lOREVYID0gMHhGRkZGRkZGRgpET01BSU5fSU5GTyA9ICgoMHgxN0Q5MTAwMCwgIjAtMiIsIDAsIDMpLCAoMHgxN0Q5MjAwMCwgIjMtNiIsIDMsIDQpLCAoMHgxN0Q5MzAwMCwgIjciLCA3LCAxKSkKCgpkZWYgcGFyc2UoZGF0YTogYnl0ZXMpOgogICAgZXhwZWN0ZWRfc2l6ZSA9IEhFQURFUi5zaXplICsgRE9NQUlOUyAqIERPTUFJTi5zaXplCiAgICBpZiBsZW4oZGF0YSkgIT0gZXhwZWN0ZWRfc2l6ZToKICAgICAgICByYWlzZSBWYWx1ZUVycm9yKGYiZXhwZWN0ZWQge2V4cGVjdGVkX3NpemV9IGJ5dGVzLCBnb3Qge2xlbihkYXRhKX0iKQogICAgdmVyc2lvbiwgYnl0ZV9zaXplLCBkb21haW5fY291bnQsIGVudHJpZXNfcGVyX2RvbWFpbiA9IEhFQURFUi51bnBhY2tfZnJvbShkYXRhKQogICAgaWYgKHZlcnNpb24sIGJ5dGVfc2l6ZSwgZG9tYWluX2NvdW50LCBlbnRyaWVzX3Blcl9kb21haW4pICE9IChWRVJTSU9OLCBleHBlY3RlZF9zaXplLCBET01BSU5TLCBFTlRSSUVTKToKICAgICAgICByYWlzZSBWYWx1ZUVycm9yKAogICAgICAgICAgICAidW5zdXBwb3J0ZWQgb3IgbWFsZm9ybWVkIHNuYXBzaG90IGhlYWRlcjogIgogICAgICAgICAgICBmInZlcnNpb249e3ZlcnNpb259IHNpemU9e2J5dGVfc2l6ZX0gZG9tYWlucz17ZG9tYWluX2NvdW50fSBlbnRyaWVzPXtlbnRyaWVzX3Blcl9kb21haW59IgogICAgICAgICkKICAgIHJlc3VsdCA9IFtdCiAgICBvZmZzZXQgPSBIRUFERVIuc2l6ZQogICAgZm9yIGluZGV4IGluIHJhbmdlKERPTUFJTlMpOgogICAgICAgIHZhbHVlcyA9IERPTUFJTi51bnBhY2tfZnJvbShkYXRhLCBvZmZzZXQpCiAgICAgICAgb2Zmc2V0ICs9IERPTUFJTi5zaXplCiAgICAgICAgZmxhZ3MsIHJvd19jb3VudCwgZmlyc3RfY3B1LCBjcHVfY291bnQsIGJhc2UsIHNhbXBsZV9ucywgZHVwbGljYXRlX2luZGV4LCAqcm93cyA9IHZhbHVlcwogICAgICAgIGlmIHJvd19jb3VudCA+IEVOVFJJRVM6CiAgICAgICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoZiJkb21haW4ge2luZGV4fTogcm93X2NvdW50IHtyb3dfY291bnR9IGV4Y2VlZHMge0VOVFJJRVN9IikKICAgICAgICBpZiBmbGFncyAmIH4oRkxBR19DQVBUVVJFRCB8IEZMQUdfRU5BQkxFRCB8IEZMQUdfRFVQTElDQVRFX0ZSRVFVRU5DWSk6CiAgICAgICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoZiJkb21haW4ge2luZGV4fTogdW5rbm93biBmbGFncyAweHtmbGFnczp4fSIpCiAgICAgICAgaWYgYm9vbChmbGFncyAmIEZMQUdfQ0FQVFVSRUQpICE9IGJvb2wocm93X2NvdW50KToKICAgICAgICAgICAgcmFpc2UgVmFsdWVFcnJvcihmImRvbWFpbiB7aW5kZXh9OiBjYXB0dXJlZCBmbGFnIGFuZCByb3dfY291bnQgZGlzYWdyZWUiKQogICAgICAgIGNhcHR1cmVkID0gYm9vbChmbGFncyAmIEZMQUdfQ0FQVFVSRUQpCiAgICAgICAgaWYgY2FwdHVyZWQgYW5kIChub3QgZmxhZ3MgJiBGTEFHX0VOQUJMRUQgb3Igcm93X2NvdW50ICE9IEVOVFJJRVMpOgogICAgICAgICAgICByYWlzZSBWYWx1ZUVycm9yKGYiZG9tYWluIHtpbmRleH06IGNhcHR1cmVkIExVVCBtdXN0IGNvbnRhaW4gYWxsIHtFTlRSSUVTfSBlbmFibGVkIHJvd3MiKQogICAgICAgIGhhc19jYW5kaWRhdGUgPSBkdXBsaWNhdGVfaW5kZXggIT0gTk9fRFVQTElDQVRFX0lOREVYCiAgICAgICAgaWYgYm9vbChmbGFncyAmIEZMQUdfRFVQTElDQVRFX0ZSRVFVRU5DWSkgIT0gaGFzX2NhbmRpZGF0ZToKICAgICAgICAgICAgcmFpc2UgVmFsdWVFcnJvcihmImRvbWFpbiB7aW5kZXh9OiBkdXBsaWNhdGUtZnJlcXVlbmN5IGZsYWcgYW5kIGNhbmRpZGF0ZSBpbmRleCBkaXNhZ3JlZSIpCiAgICAgICAgaWYgaGFzX2NhbmRpZGF0ZSBhbmQgKG5vdCBjYXB0dXJlZCBvciBkdXBsaWNhdGVfaW5kZXggPT0gMCBvciBkdXBsaWNhdGVfaW5kZXggPj0gcm93X2NvdW50KToKICAgICAgICAgICAgcmFpc2UgVmFsdWVFcnJvcihmImRvbWFpbiB7aW5kZXh9OiBpbnZhbGlkIGR1cGxpY2F0ZS1mcmVxdWVuY3kgY2FuZGlkYXRlIGluZGV4IHtkdXBsaWNhdGVfaW5kZXh9IikKICAgICAgICBpZiBub3QgY2FwdHVyZWQgYW5kIGR1cGxpY2F0ZV9pbmRleCAhPSBOT19EVVBMSUNBVEVfSU5ERVg6CiAgICAgICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoZiJkb21haW4ge2luZGV4fTogdW5jYXB0dXJlZCBMVVQgaGFzIGEgZHVwbGljYXRlLWZyZXF1ZW5jeSBjYW5kaWRhdGUiKQogICAgICAgIGV4cGVjdGVkX2Jhc2UsIF8sIGV4cGVjdGVkX2ZpcnN0X2NwdSwgZXhwZWN0ZWRfY3B1X2NvdW50ID0gRE9NQUlOX0lORk9baW5kZXhdCiAgICAgICAgaWYgYmFzZSBub3QgaW4gKDAsIGV4cGVjdGVkX2Jhc2UpOgogICAgICAgICAgICByYWlzZSBWYWx1ZUVycm9yKGYiZG9tYWluIHtpbmRleH06IHVuZXhwZWN0ZWQgcmVnaXN0ZXIgYmFzZSAweHtiYXNlOnh9IikKICAgICAgICBpZiBjYXB0dXJlZCBhbmQgKGZpcnN0X2NwdSwgY3B1X2NvdW50LCBiYXNlKSAhPSAoZXhwZWN0ZWRfZmlyc3RfY3B1LCBleHBlY3RlZF9jcHVfY291bnQsIGV4cGVjdGVkX2Jhc2UpOgogICAgICAgICAgICByYWlzZSBWYWx1ZUVycm9yKGYiZG9tYWluIHtpbmRleH06IENQVSByYW5nZSBvciByZWdpc3RlciBiYXNlIGRvZXMgbm90IG1hdGNoIHRoZSBTTTg1NTAgZG9tYWluIikKICAgICAgICByZXN1bHQuYXBwZW5kKHsKICAgICAgICAgICAgImluZGV4IjogaW5kZXgsCiAgICAgICAgICAgICJmbGFncyI6IGZsYWdzLAogICAgICAgICAgICAicm93X2NvdW50Ijogcm93X2NvdW50LAogICAgICAgICAgICAiZmlyc3RfY3B1IjogZmlyc3RfY3B1LAogICAgICAgICAgICAiY3B1X2NvdW50IjogY3B1X2NvdW50LAogICAgICAgICAgICAiYmFzZSI6IGJhc2UsCiAgICAgICAgICAgICJzYW1wbGVfbnMiOiBzYW1wbGVfbnMsCiAgICAgICAgICAgICJkdXBsaWNhdGVfZnJlcXVlbmN5X2luZGV4IjogZHVwbGljYXRlX2luZGV4IGlmIGhhc19jYW5kaWRhdGUgZWxzZSBOb25lLAogICAgICAgICAgICAicm93cyI6IHJvd3NbOnJvd19jb3VudF0sCiAgICAgICAgfSkKICAgIHJldHVybiByZXN1bHQKCgpkZWYgZnJlcXVlbmN5X2toeihyYXc6IGludCkgLT4gaW50OgogICAgc291cmNlID0gKHJhdyA+PiAzMCkgJiAweDMKICAgIGxfdmFsdWUgPSByYXcgJiAweEZGCiAgICByZXR1cm4gMzAwXzAwMCBpZiBzb3VyY2UgPT0gMCBlbHNlIDE5XzIwMCAqIGxfdmFsdWUKCgpkZWYgbWFpbigpIC0+IGludDoKICAgIHBhcnNlciA9IGFyZ3BhcnNlLkFyZ3VtZW50UGFyc2VyKGRlc2NyaXB0aW9uPV9fZG9jX18pCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCJzbmFwc2hvdCIsIHR5cGU9UGF0aCwgaGVscD0icmF3IGJ5dGVzIHNhdmVkIHdpdGggc3lzY3RsIC1iIikKICAgIGFyZ3MgPSBwYXJzZXIucGFyc2VfYXJncygpCiAgICB0cnk6CiAgICAgICAgZG9tYWlucyA9IHBhcnNlKGFyZ3Muc25hcHNob3QucmVhZF9ieXRlcygpKQogICAgZXhjZXB0IChPU0Vycm9yLCBWYWx1ZUVycm9yKSBhcyBlcnJvcjoKICAgICAgICBwcmludChmImVycm9yOiB7ZXJyb3J9IiwgZmlsZT1zeXMuc3RkZXJyKQogICAgICAgIHJldHVybiAyCgogICAgcHJpbnQoZiJ2ZXJzaW9uPXtWRVJTSU9OfSBkb21haW5zPXtET01BSU5TfSBlbnRyaWVzX3Blcl9kb21haW49e0VOVFJJRVN9IikKICAgIHByaW50KCJkb21haW4gaW5kZXggcmF3X2hleCBzb3VyY2UgY29yZV9jb3VudCBsX3ZhbHVlIGRlY29kZWRfa2h6IGR1cGxpY2F0ZV9mcmVxdWVuY3lfY2FuZGlkYXRlIikKICAgIGZvciBkb21haW4gaW4gZG9tYWluczoKICAgICAgICBpbmRleCA9IGRvbWFpblsiaW5kZXgiXQogICAgICAgIGZsYWdzID0gZG9tYWluWyJmbGFncyJdCiAgICAgICAgYmFzZSwgY3B1cywgXywgXyA9IERPTUFJTl9JTkZPW2luZGV4XQogICAgICAgIHByaW50KAogICAgICAgICAgICBmImR7aW5kZXh9IGNwdXM9e2NwdXN9IGJhc2U9MHh7YmFzZTowOHh9IGNhcHR1cmVkPXtpbnQoYm9vbChmbGFncyAmIEZMQUdfQ0FQVFVSRUQpKX0gIgogICAgICAgICAgICBmImVuYWJsZWQ9e2ludChib29sKGZsYWdzICYgRkxBR19FTkFCTEVEKSl9IHJvd3M9e2RvbWFpblsncm93X2NvdW50J119ICIKICAgICAgICAgICAgZiJkdXBsaWNhdGVfZnJlcXVlbmN5X2luZGV4PXtkb21haW5bJ2R1cGxpY2F0ZV9mcmVxdWVuY3lfaW5kZXgnXX0gc2FtcGxlX25zPXtkb21haW5bJ3NhbXBsZV9ucyddfSIKICAgICAgICApCiAgICAgICAgZm9yIHJvd19pbmRleCwgcmF3IGluIGVudW1lcmF0ZShkb21haW5bInJvd3MiXSk6CiAgICAgICAgICAgIHNvdXJjZSA9IChyYXcgPj4gMzApICYgMHgzCiAgICAgICAgICAgIGNvcmVfY291bnQgPSAocmF3ID4+IDE2KSAmIDB4NwogICAgICAgICAgICBsX3ZhbHVlID0gcmF3ICYgMHhGRgogICAgICAgICAgICBjYW5kaWRhdGUgPSByb3dfaW5kZXggPT0gZG9tYWluWyJkdXBsaWNhdGVfZnJlcXVlbmN5X2luZGV4Il0KICAgICAgICAgICAgcHJpbnQoCiAgICAgICAgICAgICAgICBmIntpbmRleH0ge3Jvd19pbmRleH0ge3JhdzowOHh9IHtzb3VyY2V9IHtjb3JlX2NvdW50fSB7bF92YWx1ZX0gIgogICAgICAgICAgICAgICAgZiJ7ZnJlcXVlbmN5X2toeihyYXcpfSB7aW50KGNhbmRpZGF0ZSl9IgogICAgICAgICAgICApCiAgICByZXR1cm4gMAoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICByYWlzZSBTeXN0ZW1FeGl0KG1haW4oKSkK
+#!/usr/bin/env python3
+"""Decode the versioned binary snapshot from kern.unixnu_cpufreq_lut."""
+import argparse
+import struct
+import sys
+from pathlib import Path
+
+
+VERSION = 2
+DOMAINS = 3
+ENTRIES = 40
+HEADER = struct.Struct("<4I")
+DOMAIN = struct.Struct("<4IQQI40I4x")
+FLAG_CAPTURED = 1 << 0
+FLAG_ENABLED = 1 << 1
+FLAG_DUPLICATE_FREQUENCY = 1 << 2
+NO_DUPLICATE_INDEX = 0xFFFFFFFF
+DOMAIN_INFO = ((0x17D91000, "0-2", 0, 3), (0x17D92000, "3-6", 3, 4), (0x17D93000, "7", 7, 1))
+
+
+def parse(data: bytes):
+    expected_size = HEADER.size + DOMAINS * DOMAIN.size
+    if len(data) != expected_size:
+        raise ValueError(f"expected {expected_size} bytes, got {len(data)}")
+    version, byte_size, domain_count, entries_per_domain = HEADER.unpack_from(data)
+    if (version, byte_size, domain_count, entries_per_domain) != (VERSION, expected_size, DOMAINS, ENTRIES):
+        raise ValueError(
+            "unsupported or malformed snapshot header: "
+            f"version={version} size={byte_size} domains={domain_count} entries={entries_per_domain}"
+        )
+    result = []
+    offset = HEADER.size
+    for index in range(DOMAINS):
+        values = DOMAIN.unpack_from(data, offset)
+        offset += DOMAIN.size
+        flags, row_count, first_cpu, cpu_count, base, sample_ns, duplicate_index, *rows = values
+        if row_count > ENTRIES:
+            raise ValueError(f"domain {index}: row_count {row_count} exceeds {ENTRIES}")
+        if flags & ~(FLAG_CAPTURED | FLAG_ENABLED | FLAG_DUPLICATE_FREQUENCY):
+            raise ValueError(f"domain {index}: unknown flags 0x{flags:x}")
+        if bool(flags & FLAG_CAPTURED) != bool(row_count):
+            raise ValueError(f"domain {index}: captured flag and row_count disagree")
+        captured = bool(flags & FLAG_CAPTURED)
+        if captured and (not flags & FLAG_ENABLED or row_count != ENTRIES):
+            raise ValueError(f"domain {index}: captured LUT must contain all {ENTRIES} enabled rows")
+        has_candidate = duplicate_index != NO_DUPLICATE_INDEX
+        if bool(flags & FLAG_DUPLICATE_FREQUENCY) != has_candidate:
+            raise ValueError(f"domain {index}: duplicate-frequency flag and candidate index disagree")
+        if has_candidate and (not captured or duplicate_index == 0 or duplicate_index >= row_count):
+            raise ValueError(f"domain {index}: invalid duplicate-frequency candidate index {duplicate_index}")
+        if not captured and duplicate_index != NO_DUPLICATE_INDEX:
+            raise ValueError(f"domain {index}: uncaptured LUT has a duplicate-frequency candidate")
+        expected_base, _, expected_first_cpu, expected_cpu_count = DOMAIN_INFO[index]
+        if base not in (0, expected_base):
+            raise ValueError(f"domain {index}: unexpected register base 0x{base:x}")
+        if captured and (first_cpu, cpu_count, base) != (expected_first_cpu, expected_cpu_count, expected_base):
+            raise ValueError(f"domain {index}: CPU range or register base does not match the SM8550 domain")
+        result.append({
+            "index": index,
+            "flags": flags,
+            "row_count": row_count,
+            "first_cpu": first_cpu,
+            "cpu_count": cpu_count,
+            "base": base,
+            "sample_ns": sample_ns,
+            "duplicate_frequency_index": duplicate_index if has_candidate else None,
+            "rows": rows[:row_count],
+        })
+    return result
+
+
+def frequency_khz(raw: int) -> int:
+    source = (raw >> 30) & 0x3
+    l_value = raw & 0xFF
+    return 300_000 if source == 0 else 19_200 * l_value
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("snapshot", type=Path, help="raw bytes saved with sysctl -b")
+    args = parser.parse_args()
+    try:
+        domains = parse(args.snapshot.read_bytes())
+    except (OSError, ValueError) as error:
+        print(f"error: {error}", file=sys.stderr)
+        return 2
+
+    print(f"version={VERSION} domains={DOMAINS} entries_per_domain={ENTRIES}")
+    print("domain index raw_hex source core_count l_value decoded_khz duplicate_frequency_candidate")
+    for domain in domains:
+        index = domain["index"]
+        flags = domain["flags"]
+        base, cpus, _, _ = DOMAIN_INFO[index]
+        print(
+            f"d{index} cpus={cpus} base=0x{base:08x} captured={int(bool(flags & FLAG_CAPTURED))} "
+            f"enabled={int(bool(flags & FLAG_ENABLED))} rows={domain['row_count']} "
+            f"duplicate_frequency_index={domain['duplicate_frequency_index']} sample_ns={domain['sample_ns']}"
+        )
+        for row_index, raw in enumerate(domain["rows"]):
+            source = (raw >> 30) & 0x3
+            core_count = (raw >> 16) & 0x7
+            l_value = raw & 0xFF
+            candidate = row_index == domain["duplicate_frequency_index"]
+            print(
+                f"{index} {row_index} {raw:08x} {source} {core_count} {l_value} "
+                f"{frequency_khz(raw)} {int(candidate)}"
+            )
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

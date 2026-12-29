@@ -1,1 +1,250 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVAovLyBCb2FyZCBwb3dlciB0cmFuc2l0aW9ucyBhbmQgb3B0LWluIHJlc2V0IGRpYWdub3N0aWNzLiBOb3JtYWwgbWFjT1Mgc2h1dGRvd24KLy8gdXNlcyB0aGUgcGxhdGZvcm0gY2FsbGJhY2s7IEJvb3RMb2cgYXJndW1lbnRzIGNvbnRyb2wgZGlhZ25vc3RpYyByZXNldCBwYXRocy4KI2luY2x1ZGUgPGtlcm4vdGhyZWFkLmg+CiNpbmNsdWRlIDxtYWNoaW5lL21hY2hpbmVfcm91dGluZXMuaD4KI2luY2x1ZGUgPHN0cmluZy5oPgojaW5jbHVkZSA8SU9LaXQvSU9MaWIuaD4KI2luY2x1ZGUgPElPS2l0L0lPUGxhdGZvcm1FeHBlcnQuaD4KI2luY2x1ZGUgPGtlcm4vc2NoZWQuaD4KI2luY2x1ZGUgPHBleHBlcnQvcGV4cGVydC5oPgojaW5jbHVkZSAiQm9vdFJlc2V0Q29yZS5oIgojaWYgZGVmaW5lZChYTlVfVEFSR0VUX09TX09TWCkgJiYgWE5VX1RBUkdFVF9PU19PU1gKI2luY2x1ZGUgIkJvb3RQb3dlci5oIgojZW5kaWYKCi8vIFBoeXNpY2FsIHdpbmRvd3MgZnJvbSB0aGUgc2hlbmcgZGV2aWNldHJlZSAoc3BtaUBjNDAwMDAwIHJlZywgcmVnLW5hbWVzIGNvcmUvY2hubHMvb2JzcnZyL2NuZmcpLgplbnVtIHtTcG1pQ29yZSA9IDB4YzQwMDAwMCwgU3BtaUNvcmVTaXplID0gMHgzMDAwLCBTcG1pT2JzcnZyID0gMHhjNDQwMDAwLCBTcG1pQ2hubHMgPSAweGM1MDAwMDAsIFNwbWlDbmZnID0gMHhjNDJkMDAwLCBTcG1pQ25mZ1NpemUgPSAweDQwMDB9OwpzdGF0aWMgdWludDY0X3QgYm9vdF9yZXNldF9wYWdlX3NpemUodm9pZCkge3JldHVybiAodWludDY0X3QpUEFHRV9TSVpFO30Kc3RhdGljIHVpbnQ2NF90IGJvb3RfcmVzZXRfcGFnZV9yb3VuZCh1aW50NjRfdCBzaXplKSB7CiAgY29uc3QgdWludDY0X3QgbWFzayA9IGJvb3RfcmVzZXRfcGFnZV9zaXplKCkgLSAxdTsKICByZXR1cm4gKHNpemUgKyBtYXNrKSAmIH5tYXNrOwp9CmVudW0ge1BzY2lWZXJzaW9uID0gMHg4NDAwMDAwMHUsIFBzY2lGZWF0dXJlcyA9IDB4ODQwMDAwMGF1LCBQc2NpU3lzdGVtUmVzZXQgPSAweDg0MDAwMDA5dSwgUHNjaVN5c3RlbVJlc2V0Ml8zMiA9IDB4ODQwMDAwMTJ1LAogICAgICBQc2NpU3lzdGVtUmVzZXQyXzY0ID0gMHhjNDAwMDAxMnV9OwoKLy8gU01DQ0MgY2FsbCB3aXRoIHR3byBhcmd1bWVudHM7IHgwIGFuZCB4MiBjb21lIGJhY2sgKHRoZSBHdW55YWggd2F0Y2hkb2cncyBzdGF0dXMgcmVwb3J0cyB0aGUgdGltZSBzaW5jZSB0aGUgbGFzdCBwaW5nIGluIHgyKS4Kc3RhdGljIHVpbnQ2NF90IHNtYzIodWludDY0X3QgZmlkLCB1aW50NjRfdCBhMSwgdWludDY0X3QgYTIsIHVpbnQ2NF90ICpyMikgewogIHJlZ2lzdGVyIHVpbnQ2NF90IHgwIF9fYXNtX18oIngwIikgPSBmaWQsIHgxIF9fYXNtX18oIngxIikgPSBhMSwgeDIgX19hc21fXygieDIiKSA9IGEyLCB4MyBfX2FzbV9fKCJ4MyIpID0gMDsKICBfX2FzbV9fIHZvbGF0aWxlKCJzbWMgIzAiIDogIityIih4MCksICIrciIoeDEpLCAiK3IiKHgyKSwgIityIih4MykgOjogIm1lbW9yeSIsICJ4NCIsICJ4NSIsICJ4NiIsICJ4NyIsICJ4OCIsICJ4OSIsICJ4MTAiLCAieDExIiwgIngxMiIsICJ4MTMiLAogICAgICAgICAgICAgICAgICAgIngxNCIsICJ4MTUiLCAieDE2IiwgIngxNyIpOwogIGlmIChyMikgKnIyID0geDI7CiAgcmV0dXJuIHgwOwp9CgpzdGF0aWMgdWludDY0X3QgcHNjaSh1aW50NjRfdCBmaWQsIHVpbnQ2NF90IGExKSB7CiAgcmVnaXN0ZXIgdWludDY0X3QgeDAgX19hc21fXygieDAiKSA9IGZpZCwgeDEgX19hc21fXygieDEiKSA9IGExLCB4MiBfX2FzbV9fKCJ4MiIpID0gMCwgeDMgX19hc21fXygieDMiKSA9IDA7CiAgX19hc21fXyB2b2xhdGlsZSgic21jICMwIiA6ICIrciIoeDApLCAiK3IiKHgxKSwgIityIih4MiksICIrciIoeDMpIDo6ICJtZW1vcnkiLCAieDQiLCAieDUiLCAieDYiLCAieDciLCAieDgiLCAieDkiLCAieDEwIiwgIngxMSIsICJ4MTIiLCAieDEzIiwKICAgICAgICAgICAgICAgICAgICJ4MTQiLCAieDE1IiwgIngxNiIsICJ4MTciKTsKICByZXR1cm4geDA7Cn0KCiNpZiBkZWZpbmVkKFhOVV9UQVJHRVRfT1NfT1NYKSAmJiBYTlVfVEFSR0VUX09TX09TWApzdGF0aWMgaW50IHBsYXRmb3JtX29mZl9hdmFpbGFibGUsIHBsYXRmb3JtX3Jlc2V0X2F2YWlsYWJsZTsKc3RhdGljIGludCBwbGF0Zm9ybV9wb3dlcl9pbnZva2UodWludDMyX3QgZmlkKSB7CiAgY29uc3QgaW50NjRfdCBzdGF0dXMgPSAoaW50NjRfdClwc2NpKGZpZCwgMCk7CiAgLy8gQSBjb21wbGV0ZWQgUFNDSSB0cmFuc2l0aW9uIG5ldmVyIHJldHVybnMgdG8gdGhpcyBrZXJuZWwuCiAgSU9Mb2coIltwb3dlcl0gUFNDSSAleCByZXR1cm5lZCAlbGxkXG4iLCBmaWQsIChsb25nIGxvbmcpc3RhdHVzKTsKICByZXR1cm4gLTE7Cn0Kc3RhdGljIGludCBwbGF0Zm9ybV9oYWx0X3Jlc3RhcnQodW5zaWduZWQgdHlwZSkgewogIElPTG9nKCJbcG93ZXJdIHBsYXRmb3JtIHJlcXVlc3QgJXUgb2ZmPSVkIHJlc2V0PSVkXG4iLCB0eXBlLAogICAgICAgIHBsYXRmb3JtX29mZl9hdmFpbGFibGUsIHBsYXRmb3JtX3Jlc2V0X2F2YWlsYWJsZSk7CiAgcmV0dXJuIGJvb3RfcG93ZXJfZGlzcGF0Y2godHlwZSwgcGxhdGZvcm1fb2ZmX2F2YWlsYWJsZSwgcGxhdGZvcm1fcmVzZXRfYXZhaWxhYmxlLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgIHBsYXRmb3JtX3Bvd2VyX2ludm9rZSk7Cn0Kdm9pZCBib290X3Jlc2V0X2luc3RhbGxfcGxhdGZvcm0odm9pZCkgewogIHBsYXRmb3JtX29mZl9hdmFpbGFibGUgPSAoaW50MzJfdClwc2NpKFBzY2lGZWF0dXJlcywgQm9vdFBvd2VyT2ZmKSA+PSAwOwogIHBsYXRmb3JtX3Jlc2V0X2F2YWlsYWJsZSA9IChpbnQzMl90KXBzY2koUHNjaUZlYXR1cmVzLCBCb290UG93ZXJSZXNldCkgPj0gMDsKICBpbnQgKCpleHBlY3RlZCkodW5zaWduZWQpID0gTlVMTDsKICBjb25zdCBpbnQgaW5zdGFsbGVkID0gX19hdG9taWNfY29tcGFyZV9leGNoYW5nZV9uKCZQRV9oYWx0X3Jlc3RhcnQsICZleHBlY3RlZCwKICAgICAgcGxhdGZvcm1faGFsdF9yZXN0YXJ0LCAwLCBfX0FUT01JQ19BQ1FfUkVMLCBfX0FUT01JQ19BQ1FVSVJFKTsKICBJT0xvZygiW3Bvd2VyXSBwbGF0Zm9ybSBoYW5kbGVyICVzIG9mZj0lZCByZXNldD0lZFxuIiwKICAgICAgICBpbnN0YWxsZWQgPyAiaW5zdGFsbGVkIiA6ICJyZXRhaW5lZCIsIHBsYXRmb3JtX29mZl9hdmFpbGFibGUsIHBsYXRmb3JtX3Jlc2V0X2F2YWlsYWJsZSk7Cn0KI2VuZGlmCgovLyBtbF9pb19tYXAgaGFuZHMgb3V0IHBlcm1hbmVudCBtYXBwaW5ncyAoaW9fc3VibWFwLCBLTUFfUEVSTUFORU5UKSB0aGF0IG1sX2lvX3VubWFwIGNhbm5vdCBmcmVlOiBpdHMga21lbV9mcmVlIG9uIGtlcm5lbF9tYXAgcGFuaWNzIHdpdGggdGhlCi8vIG1hcCBsb2NrIGhlbGQgKGludC0xMDUgaHVuZyBsYXVuY2hkIHRoYXQgd2F5KS4gTWFwcGluZ3MgdGhhdCBhcmUgdW5tYXBwZWQgYWdhaW4gbXVzdCBiZSB1bm1hcHBhYmxlIG9uZXMgKGZsYWdzIDcgPSBWTV9XSU1HX0lPKS4KZXh0ZXJuIHZtX29mZnNldF90IG1sX2lvX21hcF91bm1hcHBhYmxlKHZtX29mZnNldF90IHBoeXNfYWRkciwgdm1fc2l6ZV90IHNpemUsIHVpbnQzMl90IGZsYWdzKTsKc3RhdGljIHZvbGF0aWxlIHVpbnQzMl90ICptYXAodWludDY0X3QgcGh5cywgdWludDY0X3Qgc2l6ZSkge3JldHVybiAodm9sYXRpbGUgdWludDMyX3QgKiltbF9pb19tYXBfdW5tYXBwYWJsZSgodm1fb2Zmc2V0X3QpcGh5cywgKHZtX3NpemVfdClzaXplLCA3KTt9CgpzdHJ1Y3QgcmVzZXRfbWFwcyB7CiAgc3RydWN0IGJyX2FyYml0ZXIgYTsKICBzdHJ1Y3QgYnJfZm91bmQgZjsKICB2b2xhdGlsZSB1aW50MzJfdCAqY29yZV9tYXAsICpjbmZnX21hcCwgKm9icywgKmNobjsKICB1aW50NjRfdCBjb3JlX3NpemUsIGNuZmdfc2l6ZSwgb2JzX3NpemUsIGNobl9zaXplOwogIGludCBmaW5kOyAgIC8vIGJyX2ZpbmQncyByZXN1bHQsIC0xIGJlZm9yZSBpdCByYW4KfTsKc3RhdGljIHZvaWQgdW5tYXBfYWxsKHN0cnVjdCByZXNldF9tYXBzICptKSB7CiAgaWYgKG0tPmNvcmVfbWFwKSBtbF9pb191bm1hcCgodm1fb2Zmc2V0X3QpbS0+Y29yZV9tYXAsICh2bV9zaXplX3QpbS0+Y29yZV9zaXplKTsKICBpZiAobS0+Y25mZ19tYXApIG1sX2lvX3VubWFwKCh2bV9vZmZzZXRfdCltLT5jbmZnX21hcCwgKHZtX3NpemVfdCltLT5jbmZnX3NpemUpOwogIGlmIChtLT5vYnMpIG1sX2lvX3VubWFwKCh2bV9vZmZzZXRfdCltLT5vYnMsICh2bV9zaXplX3QpbS0+b2JzX3NpemUpOwogIGlmIChtLT5jaG4pIG1sX2lvX3VubWFwKCh2bV9vZmZzZXRfdCltLT5jaG4sICh2bV9zaXplX3QpbS0+Y2huX3NpemUpOwogIG1lbXNldChtLCAwLCBzaXplb2YgKm0pOwp9Ci8vIE1hcHMgdGhlIGFyYml0ZXIsIGZpbmRzIHRoZSBTREFNJ3MgQVBJRCBhbmQgbWFwcyBpdHMgb2JzZXJ2ZXIgKGFuZCwgd2hlbiBhc2tlZCwgcmVhZC93cml0ZSkgY2hhbm5lbHMuIDAgPSByZWFkeS4Kc3RhdGljIGludCBvcGVuX21hcHMoc3RydWN0IHJlc2V0X21hcHMgKm0sIGludCB3YW50X3dyaXRlKSB7CiAgY29uc3QgdWludDY0X3QgbWFzayA9IGJvb3RfcmVzZXRfcGFnZV9zaXplKCkgLSAxdTsKICBjb25zdCB1aW50NjRfdCBjbmZnX29mZiA9ICh1aW50NjRfdClTcG1pQ25mZyAmIG1hc2s7CiAgY29uc3QgdWludDY0X3QgY25mZ19iYXNlID0gKHVpbnQ2NF90KVNwbWlDbmZnICYgfm1hc2s7CiAgbWVtc2V0KG0sIDAsIHNpemVvZiAqbSk7CiAgbS0+ZmluZCA9IC0xOwogIG0tPmEuZWUgPSAwOyAgIC8vIHFjb20sZWUgPSA8MD4KICBtLT5jb3JlX3NpemUgPSBib290X3Jlc2V0X3BhZ2Vfcm91bmQoU3BtaUNvcmVTaXplKTsKICBtLT5jbmZnX3NpemUgPSBib290X3Jlc2V0X3BhZ2Vfcm91bmQoY25mZ19vZmYgKyBTcG1pQ25mZ1NpemUpOwogIG0tPmNvcmVfbWFwID0gbWFwKFNwbWlDb3JlLCBtLT5jb3JlX3NpemUpOwogIG0tPmNuZmdfbWFwID0gbWFwKGNuZmdfYmFzZSwgbS0+Y25mZ19zaXplKTsKICBpZiAoIW0tPmNvcmVfbWFwIHx8ICFtLT5jbmZnX21hcCkgcmV0dXJuIDE7CiAgbS0+YS5jb3JlID0gbS0+Y29yZV9tYXA7CiAgbS0+YS5jbmZnID0gKHZvbGF0aWxlIHVpbnQzMl90ICopKCh2b2xhdGlsZSB1aW50OF90ICopbS0+Y25mZ19tYXAgKyBjbmZnX29mZik7CiAgbS0+ZmluZCA9IGJyX2ZpbmQoJm0tPmEsICZtLT5mKTsKICBpZiAobS0+ZmluZCkgcmV0dXJuIDI7CiAgbS0+b2JzX3NpemUgPSBib290X3Jlc2V0X3BhZ2Vfcm91bmQoKHVpbnQ2NF90KUJSX09CU19BUElEX1NUUklERSAqICgodWludDY0X3QpbS0+Zi5hcGlkICsgMSkpOwogIG0tPm9icyA9IG1hcChTcG1pT2JzcnZyLCBtLT5vYnNfc2l6ZSk7CiAgaWYgKCFtLT5vYnMpIHJldHVybiAzOwogIGlmICh3YW50X3dyaXRlKSB7CiAgICBtLT5jaG5fc2l6ZSA9IGJvb3RfcmVzZXRfcGFnZV9yb3VuZCgodWludDY0X3QpQlJfQ0hOTF9BUElEX1NUUklERSAqICgodWludDY0X3QpbS0+Zi5hcGlkICsgMSkpOwogICAgbS0+Y2huID0gbWFwKFNwbWlDaG5scywgbS0+Y2huX3NpemUpOwogICAgaWYgKCFtLT5jaG4pIHJldHVybiA0OwogIH0KICByZXR1cm4gMDsKfQoKLy8gVGhlIGFyYml0ZXIgYW5kIHRoZSBTREFNIGNlbGwsIHJlYWQgb25seS4gRmlsbHMgdGV4dDsgcmV0dXJucyAwIHdoZW4gdGhlIGNlbGwgY2FuIGJlIHdyaXR0ZW4gKHZlcnNpb24ga25vd24sIEFQSUQgZm91bmQsIG93bmVkIGJ5IHRoaXMgRUUpLgppbnQgYm9vdF9yZXNldF9wcm9iZShjaGFyICp0ZXh0LCB1bnNpZ25lZCBjYXApIHsKICBjb25zdCB1aW50NjRfdCB2ZXIgPSBwc2NpKFBzY2lWZXJzaW9uLCAwKTsKICBjb25zdCBpbnQ2NF90IGZfcmVzZXQgPSAoaW50NjRfdClwc2NpKFBzY2lGZWF0dXJlcywgUHNjaVN5c3RlbVJlc2V0KSwgZjJfMzIgPSAoaW50NjRfdClwc2NpKFBzY2lGZWF0dXJlcywgUHNjaVN5c3RlbVJlc2V0Ml8zMiksCiAgICAgICAgICAgICAgICBmMl82NCA9IChpbnQ2NF90KXBzY2koUHNjaUZlYXR1cmVzLCBQc2NpU3lzdGVtUmVzZXQyXzY0KTsKICBzdHJ1Y3QgcmVzZXRfbWFwcyBtOwogIHVpbnQ4X3QgY2VsbCA9IDB4ZmY7CiAgaW50IG9wZW5fcmMgPSBvcGVuX21hcHMoJm0sIDApLCByZWFkX3JjID0gLTE7CiAgaWYgKCFvcGVuX3JjKSByZWFkX3JjID0gYnJfcmVhZDgobS5vYnMsICZtLmEsIG0uZi5hcGlkLCBCUl9SRUJPT1RfQ0VMTCwgJmNlbGwpOwogIGNvbnN0IGludCB3cml0YWJsZSA9ICFvcGVuX3JjICYmICFyZWFkX3JjICYmIG0uZi5vd25lciA9PSBtLmEuZWU7CiAgc25wcmludGYodGV4dCwgY2FwLCAicHNjaSB2JXggcmVzZXQ9JWxsZCByZXNldDJfMzI9JWxsZCByZXNldDJfNjQ9JWxsZCB8IHNwbWkgdiUwOHggYXBpZHM9JXUgb3Blbj0lZCBmaW5kPSVkIGFwaWQ9JWQgb3duZXI9JWQgc2RhbTQ4PSUwMnggcmVhZD0lZCBvaz0lZCIsCiAgICAgICAgICAgKHVuc2lnbmVkKXZlciwgKGxvbmcgbG9uZylmX3Jlc2V0LCAobG9uZyBsb25nKWYyXzMyLCAobG9uZyBsb25nKWYyXzY0LCBtLmEuY29yZSA/IG0uZi52ZXJzaW9uIDogMCwgbS5hLmNvcmUgPyBtLmYuYXBpZHMgOiAwLCBvcGVuX3JjLAogICAgICAgICAgIG0uZmluZCwgbS5maW5kID8gLTEgOiBtLmYuYXBpZCwgbS5maW5kID8gLTEgOiBtLmYub3duZXIsIGNlbGwsIHJlYWRfcmMsIHdyaXRhYmxlKTsKICB1bm1hcF9hbGwoJm0pOwogIHJldHVybiB3cml0YWJsZSA/IDAgOiAxOwp9CgovLyBXcml0ZXMgImJvb3Rsb2FkZXIiIGludG8gdGhlIHJlYm9vdC1yZWFzb24gY2VsbCBhbmQgdmVyaWZpZXMgaXQsIHdpdGhvdXQgcmVzdGFydGluZy4gRG9uZSBvbmNlIGVhcmx5IGluIGFuIHVuYXR0ZW5kZWQgcnVuLCBpdCBzZW5kcyBldmVyeQovLyBsYXRlciByZXN0YXJ0IHRvIGZhc3Rib290OiB0aGUgdGltZWQgb25lIGJlbG93LCBhIHdhdGNoZG9nIGJpdGUsIG9yIGEgbG9uZyBwcmVzcyBvZiB0aGUgcG93ZXIga2V5LgppbnQgYm9vdF9yZXNldF9tYXJrX2Jvb3Rsb2FkZXIoY2hhciAqdGV4dCwgdW5zaWduZWQgY2FwKSB7CiAgc3RydWN0IHJlc2V0X21hcHMgbTsKICB1aW50OF90IGJlZm9yZSA9IDB4ZmYsIGFmdGVyID0gMHhmZjsKICBpbnQgcmMgPSBvcGVuX21hcHMoJm0sIDEpOwogIGlmIChyYykge3NucHJpbnRmKHRleHQsIGNhcCwgIm1hcmsgcmVmdXNlZDogb3Blbj0lZCBmaW5kPSVkIiwgcmMsIG0uZmluZCk7IHVubWFwX2FsbCgmbSk7IHJldHVybiByYzt9CiAgaWYgKG0uZi5vd25lciAhPSBtLmEuZWUpIHtzbnByaW50Zih0ZXh0LCBjYXAsICJtYXJrIHJlZnVzZWQ6IGFwaWQgJWQgaXMgb3duZWQgYnkgRUUgJWQiLCBtLmYuYXBpZCwgbS5mLm93bmVyKTsgdW5tYXBfYWxsKCZtKTsgcmV0dXJuIDU7fQogIHJjID0gYnJfc2V0X2Jvb3Rsb2FkZXIobS5vYnMsIG0uY2huLCAmbS5hLCBtLmYuYXBpZCwgJmJlZm9yZSwgJmFmdGVyKTsKICBzbnByaW50Zih0ZXh0LCBjYXAsICJtYXJrOiBjZWxsICUwMnggLT4gJTAyeCByYz0lZCIsIGJlZm9yZSwgYWZ0ZXIsIHJjKTsKICB1bm1hcF9hbGwoJm0pOwogIHJldHVybiByYyA/IDEwICsgcmMgOiAwOwp9CgovLyBHdW55YWggYWNjZXB0cyB3YXRjaGRvZyB0aW1lb3V0cyB1cCB0byAzMjAwMCBtcy4gRmlybXdhcmUgaGFuZHMgb3ZlciBhbiBhcm1lZCAzMDAwMCBtcyB0aW1lcjsKLy8gdGhpcyBrZXJuZWwgcGluZ3MgaXQgZXZlcnkgMTAgcyB1bnRpbCB0aGUgdW5hdHRlbmRlZCBkZWFkbGluZS4gQSB6ZXJvIGRlYWRsaW5lIGtlZXBzIGl0IHJ1bm5pbmcuCl9TdGF0aWNfYXNzZXJ0KEJSX1dEVF9USU1FT1VUX01TIDw9IDMyMDAwLCAiR3VueWFoIHdhdGNoZG9nIHRpbWVvdXQgZXhjZWVkcyB0aGUgaHlwZXJ2aXNvciBsaW1pdCIpOwp2b2xhdGlsZSBpbnQzMl90IGJvb3RfcmVzZXRfd2R0X3N0YXRzWzRdOyAgIC8vIFswXSBzdGF0dXMgY2FsbCByZXN1bHQsIFsxXSBzZXQtdGltZSByZXN1bHQsIFsyXSBlbmFibGUgcmVzdWx0LCBbM10gcGluZ3Mgc2VudApzdGF0aWMgdWludDMyX3Qgd2R0X2RlYWRsaW5lOwpzdGF0aWMgdW5zaWduZWQgd2R0X3N0b3BwZWQ7CnN0YXRpYyB1bnNpZ25lZCB3ZHRfcGluZ2luZzsgICAvLyAxIHdoaWxlIHdkdF90aHJlYWQgcGluZ3MKdm9pZCBib290X3Jlc2V0X3dhdGNoZG9nX3N0b3Aodm9pZCkgewogIF9fYXRvbWljX3N0b3JlX24oJndkdF9zdG9wcGVkLCAxLCBfX0FUT01JQ19SRUxFQVNFKTsKfQpzdGF0aWMgdWludDY0X3Qgd2F0Y2hkb2dfdGlja3Modm9pZCkgewogIHVpbnQ2NF90IHZhbHVlOwogIF9fYXNtX18gdm9sYXRpbGUoImlzYlxuXHRtcnMgJTAsIGNudHBjdF9lbDAiIDogIj1yIih2YWx1ZSkpOwogIHJldHVybiB2YWx1ZTsKfQpzdGF0aWMgdm9pZCB3ZHRfdGhyZWFkKHZvaWQgKmFyZywgd2FpdF9yZXN1bHRfdCB3cikgewogICh2b2lkKWFyZzsgKHZvaWQpd3I7CiAgdGhyZWFkX3NldF90aHJlYWRfbmFtZShjdXJyZW50X3RocmVhZCgpLCAiYm9vdF93YXRjaGRvZyIpOwogIHVpbnQ2NF90IGYgPSAwOyBfX2FzbV9fIHZvbGF0aWxlKCJtcnMgJTAsIGNudGZycV9lbDAiIDogIj1yIihmKSk7IGlmICghZikgZiA9IDE5MjAwMDAwOwogIGNvbnN0IHVpbnQ2NF90IHN0YXJ0ID0gd2F0Y2hkb2dfdGlja3MoKTsKICBfX2F0b21pY19zdG9yZV9uKCZ3ZHRfcGluZ2luZywgMSwgX19BVE9NSUNfUkVMRUFTRSk7CiAgd2hpbGUgKCFfX2F0b21pY19sb2FkX24oJndkdF9zdG9wcGVkLCBfX0FUT01JQ19BQ1FVSVJFKSAmJgogICAgICAgICAoIXdkdF9kZWFkbGluZSB8fCAod2F0Y2hkb2dfdGlja3MoKSAtIHN0YXJ0KSAvIGYgPCB3ZHRfZGVhZGxpbmUpKSB7CiAgICBzbWMyKEJSX1dEVF9QSU5HLCAwLCAwLCBOVUxMKTsKICAgIGJvb3RfcmVzZXRfd2R0X3N0YXRzWzNdID0gYm9vdF9yZXNldF93ZHRfc3RhdHNbM10gKyAxOwogICAgSU9TbGVlcCgxMDAwMCk7CiAgfQogIF9fYXRvbWljX3N0b3JlX24oJndkdF9waW5naW5nLCAwLCBfX0FUT01JQ19SRUxFQVNFKTsKfQovLyBQbGF0Zm9ybSBzbGVlcCAoU2hlbmdTbGVlcC5jcHAsIHRocm91Z2ggQXJtQ3B1J3MgYm9hcmQgdGljayBldmVyeSAxMCBzKTogdGhlIHBpbmcgd2R0X3RocmVhZCBjYW5ub3Qgc2VuZCB3aGlsZSB0aGUgc3lzdGVtIHNsZWVwcywgc2VudAovLyBmcm9tIHRoZSBib290IGNvcmUgd2l0aCBpbnRlcnJ1cHRzIG1hc2tlZC4gTm90aGluZyB1bmxlc3MgdGhhdCB0aHJlYWQgaXMgcGluZ2luZyAodGhlIHdhdGNoZG9nIHRha2VuIG92ZXIsIG5vdCBzdG9wcGVkLCBpdHMgZGVhZGxpbmUKLy8gbm90IHBhc3NlZCkuCnZvaWQgYm9vdF9yZXNldF93YXRjaGRvZ19waW5nKHZvaWQpIHsKICBpZiAoIV9fYXRvbWljX2xvYWRfbigmd2R0X3BpbmdpbmcsIF9fQVRPTUlDX0FDUVVJUkUpIHx8IF9fYXRvbWljX2xvYWRfbigmd2R0X3N0b3BwZWQsIF9fQVRPTUlDX0FDUVVJUkUpKSByZXR1cm47CiAgc21jMihCUl9XRFRfUElORywgMCwgMCwgTlVMTCk7CiAgYm9vdF9yZXNldF93ZHRfc3RhdHNbM10gPSBib290X3Jlc2V0X3dkdF9zdGF0c1szXSArIDE7Cn0KLy8gUGxhdGZvcm0gc2xlZXAncyBkZWVwIHdhaXQgKEFybUNwdSBwbGF0Zm9ybS1zbGVlcC1wc2NpKTogdGhlIGJvb3QgY29yZSBtYXkgbG9zZSBwb3dlciwgYW5kIGFmdGVyIGEgcG93ZXItZG93biBldmVyeSB0aW1lciB3YWtlIGlzIGEgZnVsbAovLyBzeXN0ZW0gd2FrZSwgc28gdGhlIDEwIHMgcGluZyBjYW5ub3QgY29udGludWUuIFRoZSBoeXBlcnZpc29yIHdhdGNoZG9nIGlzIHR1cm5lZCBvZmYgZm9yIHRoZSBzbGVlcCBhbmQgYmFjayBvbiwgcGluZ2VkLCBhZnRlciBpdC4KLy8gUmV0dXJucyAwIHdoZW4gbm90aGluZyBuZWVkcyBwaW5naW5nIHVudGlsIHRoZSByZXN1bWUgKGFsc28gd2hlbiB0aGlzIGtlcm5lbCBkb2VzIG5vdCBwaW5nIHRoZSB3YXRjaGRvZyksIGVsc2UgdGhlIHJlZnVzYWwuCnZvbGF0aWxlIGludDMyX3QgYm9vdF9yZXNldF93ZHRfc2xlZXBbM107ICAgLy8gWzBdIHR1cm5lZCBvZmYgZm9yIGEgc2xlZXAsIFsxXSB0dXJuZWQgYmFjayBvbiwgWzJdIGxhc3QgY29udHJvbCByZXN1bHQKc3RhdGljIHVuc2lnbmVkIHdkdF9zbGVlcF9vZmY7CmludCBib290X3Jlc2V0X3dhdGNoZG9nX3NsZWVwX3N1c3BlbmQodm9pZCkgewogIGlmICghX19hdG9taWNfbG9hZF9uKCZ3ZHRfcGluZ2luZywgX19BVE9NSUNfQUNRVUlSRSkgfHwgX19hdG9taWNfbG9hZF9uKCZ3ZHRfc3RvcHBlZCwgX19BVE9NSUNfQUNRVUlSRSkpIHJldHVybiAwOwogIGNvbnN0IGludDMyX3QgcmMgPSAoaW50MzJfdClzbWMyKEJSX1dEVF9DT05UUk9MLCBCUl9XRFRfRElTQUJMRSwgMCwgTlVMTCk7CiAgYm9vdF9yZXNldF93ZHRfc2xlZXBbMl0gPSByYzsKICBpZiAocmMgIT0gMCkgcmV0dXJuIHJjOwogIHdkdF9zbGVlcF9vZmYgPSAxOwogIGJvb3RfcmVzZXRfd2R0X3NsZWVwWzBdID0gYm9vdF9yZXNldF93ZHRfc2xlZXBbMF0gKyAxOwogIHJldHVybiAwOwp9CnZvaWQgYm9vdF9yZXNldF93YXRjaGRvZ19zbGVlcF9yZXN1bWUodm9pZCkgewogIGlmICghd2R0X3NsZWVwX29mZikgcmV0dXJuOwogIHdkdF9zbGVlcF9vZmYgPSAwOwogIGJvb3RfcmVzZXRfd2R0X3NsZWVwWzJdID0gKGludDMyX3Qpc21jMihCUl9XRFRfQ09OVFJPTCwgQlJfV0RUX0VOQUJMRSwgMCwgTlVMTCk7CiAgc21jMihCUl9XRFRfUElORywgMCwgMCwgTlVMTCk7CiAgYm9vdF9yZXNldF93ZHRfc2xlZXBbMV0gPSBib290X3Jlc2V0X3dkdF9zbGVlcFsxXSArIDE7Cn0KaW50IGJvb3RfcmVzZXRfd2F0Y2hkb2codWludDMyX3QgZGVhZGxpbmUsIGNoYXIgKnRleHQsIHVuc2lnbmVkIGNhcCkgewogIHVpbnQ2NF90IHNpbmNlID0gMDsKICBjb25zdCBpbnQ2NF90IHN0YXR1cyA9IChpbnQ2NF90KXNtYzIoQlJfV0RUX1NUQVRVUywgMCwgMCwgJnNpbmNlKTsKICBib290X3Jlc2V0X3dkdF9zdGF0c1swXSA9IChpbnQzMl90KXN0YXR1czsKICBpZiAoc3RhdHVzICE9IDApIHtzbnByaW50Zih0ZXh0LCBjYXAsICJ3YXRjaGRvZzogc3RhdHVzICVsbGQsIG5vdCBhcm1lZCIsIChsb25nIGxvbmcpc3RhdHVzKTsgcmV0dXJuIDE7fQogIHVpbnQzMl90IGluaGVyaXRlZCA9IDA7CiAgUEVfcGFyc2VfYm9vdF9hcmduKCJ1ZWZpLXdhdGNoZG9nIiwgJmluaGVyaXRlZCwgc2l6ZW9mIGluaGVyaXRlZCk7CiAgaWYgKGluaGVyaXRlZCkgewogICAgYm9vdF9yZXNldF93ZHRfc3RhdHNbMV0gPSAoaW50MzJfdClzbWMyKEJSX1dEVF9QSU5HLCAwLCAwLCBOVUxMKTsKICB9IGVsc2UgewogICAgc21jMihCUl9XRFRfQ09OVFJPTCwgQlJfV0RUX0RJU0FCTEUsIDAsIE5VTEwpOwogICAgYm9vdF9yZXNldF93ZHRfc3RhdHNbMV0gPSAoaW50MzJfdClzbWMyKEJSX1dEVF9TRVRfVElNRSwgQlJfV0RUX1RJTUVPVVRfTVMsIEJSX1dEVF9USU1FT1VUX01TLCBOVUxMKTsKICB9CiAgaWYgKGJvb3RfcmVzZXRfd2R0X3N0YXRzWzFdKSB7c25wcmludGYodGV4dCwgY2FwLCAid2F0Y2hkb2c6IHByZXBhcmUgJWQiLCBib290X3Jlc2V0X3dkdF9zdGF0c1sxXSk7IHJldHVybiAyO30KICBib290X3Jlc2V0X3dkdF9zdGF0c1syXSA9IGluaGVyaXRlZCA/IDAgOiAoaW50MzJfdClzbWMyKEJSX1dEVF9DT05UUk9MLCBCUl9XRFRfRU5BQkxFLCAwLCBOVUxMKTsKICBpZiAoYm9vdF9yZXNldF93ZHRfc3RhdHNbMl0pIHtzbnByaW50Zih0ZXh0LCBjYXAsICJ3YXRjaGRvZzogZW5hYmxlICVkIiwgYm9vdF9yZXNldF93ZHRfc3RhdHNbMl0pOyByZXR1cm4gNDt9CiAgd2R0X2RlYWRsaW5lID0gZGVhZGxpbmU7CiAgdGhyZWFkX3QgdGhyZWFkOwogIGlmIChrZXJuZWxfdGhyZWFkX3N0YXJ0X3ByaW9yaXR5KHdkdF90aHJlYWQsIE5VTEwsIE1BWFBSSV9LRVJORUwsICZ0aHJlYWQpICE9IEtFUk5fU1VDQ0VTUykge3NucHJpbnRmKHRleHQsIGNhcCwgIndhdGNoZG9nOiBubyB0aHJlYWQiKTsgcmV0dXJuIDM7fQogIHRocmVhZF9kZWFsbG9jYXRlKHRocmVhZCk7CiAgc25wcmludGYodGV4dCwgY2FwLCAid2F0Y2hkb2c6IGFybWVkPTEgaW5oZXJpdGVkPSV1IHRpbWVvdXQ9JXUgbXMgZGVhZGxpbmU9JXVzIGxhc3QtcGluZz0lbGx1IG1zIiwgaW5oZXJpdGVkLAogICAgICAgICAgIEJSX1dEVF9USU1FT1VUX01TLCBkZWFkbGluZSwgKHVuc2lnbmVkIGxvbmcgbG9uZylzaW5jZSk7CiAgcmV0dXJuIDA7Cn0KCi8vIFdyaXRlcyAiYm9vdGxvYWRlciIgaW50byB0aGUgcmVib290LXJlYXNvbiBjZWxsLCB2ZXJpZmllcyBpdCwgdGhlbiBQU0NJIFNZU1RFTV9SRVNFVC4gUmV0dXJucyBvbmx5IHdoZW4gc29tZXRoaW5nIHJlZnVzZWQgKHRleHQgc2F5cyB3aGF0KTsKLy8gdGhlIGNlbGwgaXMgbGVmdCBhcyBpdCB3YXMgaW4gZXZlcnkgcmVmdXNhbCBiZWZvcmUgdGhlIHdyaXRlLgppbnQgYm9vdF9yZXNldF9ib290bG9hZGVyKGNoYXIgKnRleHQsIHVuc2lnbmVkIGNhcCkgewogIHN0cnVjdCByZXNldF9tYXBzIG07CiAgdWludDhfdCBiZWZvcmUgPSAweGZmLCBhZnRlciA9IDB4ZmY7CiAgaW50IHJjID0gb3Blbl9tYXBzKCZtLCAxKTsKICBpZiAocmMpIHsKICAgIHNucHJpbnRmKHRleHQsIGNhcCwgInJlc2V0IHJlZnVzZWQ6IG9wZW49JWQgZmluZD0lZCIsIHJjLCBtLmZpbmQpOwogICAgdW5tYXBfYWxsKCZtKTsKICAgIHJldHVybiByYzsKICB9CiAgaWYgKG0uZi5vd25lciAhPSBtLmEuZWUpIHsKICAgIHNucHJpbnRmKHRleHQsIGNhcCwgInJlc2V0IHJlZnVzZWQ6IGFwaWQgJWQgaXMgb3duZWQgYnkgRUUgJWQiLCBtLmYuYXBpZCwgbS5mLm93bmVyKTsKICAgIHVubWFwX2FsbCgmbSk7CiAgICByZXR1cm4gNTsKICB9CiAgcmMgPSBicl9zZXRfYm9vdGxvYWRlcihtLm9icywgbS5jaG4sICZtLmEsIG0uZi5hcGlkLCAmYmVmb3JlLCAmYWZ0ZXIpOwogIHNucHJpbnRmKHRleHQsIGNhcCwgInJlc2V0OiBjZWxsICUwMnggLT4gJTAyeCByYz0lZCIsIGJlZm9yZSwgYWZ0ZXIsIHJjKTsKICB1bm1hcF9hbGwoJm0pOwogIGlmIChyYykgcmV0dXJuIDEwICsgcmM7CiAgcHNjaShQc2NpU3lzdGVtUmVzZXQsIDApOwogIHJldHVybiA5OTsgICAvLyBTWVNURU1fUkVTRVQgcmV0dXJuZWQKfQo=
+// SPDX-License-Identifier: MIT
+// Board power transitions and opt-in reset diagnostics. Normal macOS shutdown
+// uses the platform callback; BootLog arguments control diagnostic reset paths.
+#include <kern/thread.h>
+#include <machine/machine_routines.h>
+#include <string.h>
+#include <IOKit/IOLib.h>
+#include <IOKit/IOPlatformExpert.h>
+#include <kern/sched.h>
+#include <pexpert/pexpert.h>
+#include "BootResetCore.h"
+#if defined(XNU_TARGET_OS_OSX) && XNU_TARGET_OS_OSX
+#include "BootPower.h"
+#endif
+
+// Physical windows from the sheng devicetree (spmi@c400000 reg, reg-names core/chnls/obsrvr/cnfg).
+enum {SpmiCore = 0xc400000, SpmiCoreSize = 0x3000, SpmiObsrvr = 0xc440000, SpmiChnls = 0xc500000, SpmiCnfg = 0xc42d000, SpmiCnfgSize = 0x4000};
+static uint64_t boot_reset_page_size(void) {return (uint64_t)PAGE_SIZE;}
+static uint64_t boot_reset_page_round(uint64_t size) {
+  const uint64_t mask = boot_reset_page_size() - 1u;
+  return (size + mask) & ~mask;
+}
+enum {PsciVersion = 0x84000000u, PsciFeatures = 0x8400000au, PsciSystemReset = 0x84000009u, PsciSystemReset2_32 = 0x84000012u,
+      PsciSystemReset2_64 = 0xc4000012u};
+
+// SMCCC call with two arguments; x0 and x2 come back (the Gunyah watchdog's status reports the time since the last ping in x2).
+static uint64_t smc2(uint64_t fid, uint64_t a1, uint64_t a2, uint64_t *r2) {
+  register uint64_t x0 __asm__("x0") = fid, x1 __asm__("x1") = a1, x2 __asm__("x2") = a2, x3 __asm__("x3") = 0;
+  __asm__ volatile("smc #0" : "+r"(x0), "+r"(x1), "+r"(x2), "+r"(x3) :: "memory", "x4", "x5", "x6", "x7", "x8", "x9", "x10", "x11", "x12", "x13",
+                   "x14", "x15", "x16", "x17");
+  if (r2) *r2 = x2;
+  return x0;
+}
+
+static uint64_t psci(uint64_t fid, uint64_t a1) {
+  register uint64_t x0 __asm__("x0") = fid, x1 __asm__("x1") = a1, x2 __asm__("x2") = 0, x3 __asm__("x3") = 0;
+  __asm__ volatile("smc #0" : "+r"(x0), "+r"(x1), "+r"(x2), "+r"(x3) :: "memory", "x4", "x5", "x6", "x7", "x8", "x9", "x10", "x11", "x12", "x13",
+                   "x14", "x15", "x16", "x17");
+  return x0;
+}
+
+#if defined(XNU_TARGET_OS_OSX) && XNU_TARGET_OS_OSX
+static int platform_off_available, platform_reset_available;
+static int platform_power_invoke(uint32_t fid) {
+  const int64_t status = (int64_t)psci(fid, 0);
+  // A completed PSCI transition never returns to this kernel.
+  IOLog("[power] PSCI %x returned %lld\n", fid, (long long)status);
+  return -1;
+}
+static int platform_halt_restart(unsigned type) {
+  IOLog("[power] platform request %u off=%d reset=%d\n", type,
+        platform_off_available, platform_reset_available);
+  return boot_power_dispatch(type, platform_off_available, platform_reset_available,
+                             platform_power_invoke);
+}
+void boot_reset_install_platform(void) {
+  platform_off_available = (int32_t)psci(PsciFeatures, BootPowerOff) >= 0;
+  platform_reset_available = (int32_t)psci(PsciFeatures, BootPowerReset) >= 0;
+  int (*expected)(unsigned) = NULL;
+  const int installed = __atomic_compare_exchange_n(&PE_halt_restart, &expected,
+      platform_halt_restart, 0, __ATOMIC_ACQ_REL, __ATOMIC_ACQUIRE);
+  IOLog("[power] platform handler %s off=%d reset=%d\n",
+        installed ? "installed" : "retained", platform_off_available, platform_reset_available);
+}
+#endif
+
+// ml_io_map hands out permanent mappings (io_submap, KMA_PERMANENT) that ml_io_unmap cannot free: its kmem_free on kernel_map panics with the
+// map lock held (int-105 hung launchd that way). Mappings that are unmapped again must be unmappable ones (flags 7 = VM_WIMG_IO).
+extern vm_offset_t ml_io_map_unmappable(vm_offset_t phys_addr, vm_size_t size, uint32_t flags);
+static volatile uint32_t *map(uint64_t phys, uint64_t size) {return (volatile uint32_t *)ml_io_map_unmappable((vm_offset_t)phys, (vm_size_t)size, 7);}
+
+struct reset_maps {
+  struct br_arbiter a;
+  struct br_found f;
+  volatile uint32_t *core_map, *cnfg_map, *obs, *chn;
+  uint64_t core_size, cnfg_size, obs_size, chn_size;
+  int find;   // br_find's result, -1 before it ran
+};
+static void unmap_all(struct reset_maps *m) {
+  if (m->core_map) ml_io_unmap((vm_offset_t)m->core_map, (vm_size_t)m->core_size);
+  if (m->cnfg_map) ml_io_unmap((vm_offset_t)m->cnfg_map, (vm_size_t)m->cnfg_size);
+  if (m->obs) ml_io_unmap((vm_offset_t)m->obs, (vm_size_t)m->obs_size);
+  if (m->chn) ml_io_unmap((vm_offset_t)m->chn, (vm_size_t)m->chn_size);
+  memset(m, 0, sizeof *m);
+}
+// Maps the arbiter, finds the SDAM's APID and maps its observer (and, when asked, read/write) channels. 0 = ready.
+static int open_maps(struct reset_maps *m, int want_write) {
+  const uint64_t mask = boot_reset_page_size() - 1u;
+  const uint64_t cnfg_off = (uint64_t)SpmiCnfg & mask;
+  const uint64_t cnfg_base = (uint64_t)SpmiCnfg & ~mask;
+  memset(m, 0, sizeof *m);
+  m->find = -1;
+  m->a.ee = 0;   // qcom,ee = <0>
+  m->core_size = boot_reset_page_round(SpmiCoreSize);
+  m->cnfg_size = boot_reset_page_round(cnfg_off + SpmiCnfgSize);
+  m->core_map = map(SpmiCore, m->core_size);
+  m->cnfg_map = map(cnfg_base, m->cnfg_size);
+  if (!m->core_map || !m->cnfg_map) return 1;
+  m->a.core = m->core_map;
+  m->a.cnfg = (volatile uint32_t *)((volatile uint8_t *)m->cnfg_map + cnfg_off);
+  m->find = br_find(&m->a, &m->f);
+  if (m->find) return 2;
+  m->obs_size = boot_reset_page_round((uint64_t)BR_OBS_APID_STRIDE * ((uint64_t)m->f.apid + 1));
+  m->obs = map(SpmiObsrvr, m->obs_size);
+  if (!m->obs) return 3;
+  if (want_write) {
+    m->chn_size = boot_reset_page_round((uint64_t)BR_CHNL_APID_STRIDE * ((uint64_t)m->f.apid + 1));
+    m->chn = map(SpmiChnls, m->chn_size);
+    if (!m->chn) return 4;
+  }
+  return 0;
+}
+
+// The arbiter and the SDAM cell, read only. Fills text; returns 0 when the cell can be written (version known, APID found, owned by this EE).
+int boot_reset_probe(char *text, unsigned cap) {
+  const uint64_t ver = psci(PsciVersion, 0);
+  const int64_t f_reset = (int64_t)psci(PsciFeatures, PsciSystemReset), f2_32 = (int64_t)psci(PsciFeatures, PsciSystemReset2_32),
+                f2_64 = (int64_t)psci(PsciFeatures, PsciSystemReset2_64);
+  struct reset_maps m;
+  uint8_t cell = 0xff;
+  int open_rc = open_maps(&m, 0), read_rc = -1;
+  if (!open_rc) read_rc = br_read8(m.obs, &m.a, m.f.apid, BR_REBOOT_CELL, &cell);
+  const int writable = !open_rc && !read_rc && m.f.owner == m.a.ee;
+  snprintf(text, cap, "psci v%x reset=%lld reset2_32=%lld reset2_64=%lld | spmi v%08x apids=%u open=%d find=%d apid=%d owner=%d sdam48=%02x read=%d ok=%d",
+           (unsigned)ver, (long long)f_reset, (long long)f2_32, (long long)f2_64, m.a.core ? m.f.version : 0, m.a.core ? m.f.apids : 0, open_rc,
+           m.find, m.find ? -1 : m.f.apid, m.find ? -1 : m.f.owner, cell, read_rc, writable);
+  unmap_all(&m);
+  return writable ? 0 : 1;
+}
+
+// Writes "bootloader" into the reboot-reason cell and verifies it, without restarting. Done once early in an unattended run, it sends every
+// later restart to fastboot: the timed one below, a watchdog bite, or a long press of the power key.
+int boot_reset_mark_bootloader(char *text, unsigned cap) {
+  struct reset_maps m;
+  uint8_t before = 0xff, after = 0xff;
+  int rc = open_maps(&m, 1);
+  if (rc) {snprintf(text, cap, "mark refused: open=%d find=%d", rc, m.find); unmap_all(&m); return rc;}
+  if (m.f.owner != m.a.ee) {snprintf(text, cap, "mark refused: apid %d is owned by EE %d", m.f.apid, m.f.owner); unmap_all(&m); return 5;}
+  rc = br_set_bootloader(m.obs, m.chn, &m.a, m.f.apid, &before, &after);
+  snprintf(text, cap, "mark: cell %02x -> %02x rc=%d", before, after, rc);
+  unmap_all(&m);
+  return rc ? 10 + rc : 0;
+}
+
+// Gunyah accepts watchdog timeouts up to 32000 ms. Firmware hands over an armed 30000 ms timer;
+// this kernel pings it every 10 s until the unattended deadline. A zero deadline keeps it running.
+_Static_assert(BR_WDT_TIMEOUT_MS <= 32000, "Gunyah watchdog timeout exceeds the hypervisor limit");
+volatile int32_t boot_reset_wdt_stats[4];   // [0] status call result, [1] set-time result, [2] enable result, [3] pings sent
+static uint32_t wdt_deadline;
+static unsigned wdt_stopped;
+static unsigned wdt_pinging;   // 1 while wdt_thread pings
+void boot_reset_watchdog_stop(void) {
+  __atomic_store_n(&wdt_stopped, 1, __ATOMIC_RELEASE);
+}
+static uint64_t watchdog_ticks(void) {
+  uint64_t value;
+  __asm__ volatile("isb\n\tmrs %0, cntpct_el0" : "=r"(value));
+  return value;
+}
+static void wdt_thread(void *arg, wait_result_t wr) {
+  (void)arg; (void)wr;
+  thread_set_thread_name(current_thread(), "boot_watchdog");
+  uint64_t f = 0; __asm__ volatile("mrs %0, cntfrq_el0" : "=r"(f)); if (!f) f = 19200000;
+  const uint64_t start = watchdog_ticks();
+  __atomic_store_n(&wdt_pinging, 1, __ATOMIC_RELEASE);
+  while (!__atomic_load_n(&wdt_stopped, __ATOMIC_ACQUIRE) &&
+         (!wdt_deadline || (watchdog_ticks() - start) / f < wdt_deadline)) {
+    smc2(BR_WDT_PING, 0, 0, NULL);
+    boot_reset_wdt_stats[3] = boot_reset_wdt_stats[3] + 1;
+    IOSleep(10000);
+  }
+  __atomic_store_n(&wdt_pinging, 0, __ATOMIC_RELEASE);
+}
+// Platform sleep (ShengSleep.cpp, through ArmCpu's board tick every 10 s): the ping wdt_thread cannot send while the system sleeps, sent
+// from the boot core with interrupts masked. Nothing unless that thread is pinging (the watchdog taken over, not stopped, its deadline
+// not passed).
+void boot_reset_watchdog_ping(void) {
+  if (!__atomic_load_n(&wdt_pinging, __ATOMIC_ACQUIRE) || __atomic_load_n(&wdt_stopped, __ATOMIC_ACQUIRE)) return;
+  smc2(BR_WDT_PING, 0, 0, NULL);
+  boot_reset_wdt_stats[3] = boot_reset_wdt_stats[3] + 1;
+}
+// Platform sleep's deep wait (ArmCpu platform-sleep-psci): the boot core may lose power, and after a power-down every timer wake is a full
+// system wake, so the 10 s ping cannot continue. The hypervisor watchdog is turned off for the sleep and back on, pinged, after it.
+// Returns 0 when nothing needs pinging until the resume (also when this kernel does not ping the watchdog), else the refusal.
+volatile int32_t boot_reset_wdt_sleep[3];   // [0] turned off for a sleep, [1] turned back on, [2] last control result
+static unsigned wdt_sleep_off;
+int boot_reset_watchdog_sleep_suspend(void) {
+  if (!__atomic_load_n(&wdt_pinging, __ATOMIC_ACQUIRE) || __atomic_load_n(&wdt_stopped, __ATOMIC_ACQUIRE)) return 0;
+  const int32_t rc = (int32_t)smc2(BR_WDT_CONTROL, BR_WDT_DISABLE, 0, NULL);
+  boot_reset_wdt_sleep[2] = rc;
+  if (rc != 0) return rc;
+  wdt_sleep_off = 1;
+  boot_reset_wdt_sleep[0] = boot_reset_wdt_sleep[0] + 1;
+  return 0;
+}
+void boot_reset_watchdog_sleep_resume(void) {
+  if (!wdt_sleep_off) return;
+  wdt_sleep_off = 0;
+  boot_reset_wdt_sleep[2] = (int32_t)smc2(BR_WDT_CONTROL, BR_WDT_ENABLE, 0, NULL);
+  smc2(BR_WDT_PING, 0, 0, NULL);
+  boot_reset_wdt_sleep[1] = boot_reset_wdt_sleep[1] + 1;
+}
+int boot_reset_watchdog(uint32_t deadline, char *text, unsigned cap) {
+  uint64_t since = 0;
+  const int64_t status = (int64_t)smc2(BR_WDT_STATUS, 0, 0, &since);
+  boot_reset_wdt_stats[0] = (int32_t)status;
+  if (status != 0) {snprintf(text, cap, "watchdog: status %lld, not armed", (long long)status); return 1;}
+  uint32_t inherited = 0;
+  PE_parse_boot_argn("uefi-watchdog", &inherited, sizeof inherited);
+  if (inherited) {
+    boot_reset_wdt_stats[1] = (int32_t)smc2(BR_WDT_PING, 0, 0, NULL);
+  } else {
+    smc2(BR_WDT_CONTROL, BR_WDT_DISABLE, 0, NULL);
+    boot_reset_wdt_stats[1] = (int32_t)smc2(BR_WDT_SET_TIME, BR_WDT_TIMEOUT_MS, BR_WDT_TIMEOUT_MS, NULL);
+  }
+  if (boot_reset_wdt_stats[1]) {snprintf(text, cap, "watchdog: prepare %d", boot_reset_wdt_stats[1]); return 2;}
+  boot_reset_wdt_stats[2] = inherited ? 0 : (int32_t)smc2(BR_WDT_CONTROL, BR_WDT_ENABLE, 0, NULL);
+  if (boot_reset_wdt_stats[2]) {snprintf(text, cap, "watchdog: enable %d", boot_reset_wdt_stats[2]); return 4;}
+  wdt_deadline = deadline;
+  thread_t thread;
+  if (kernel_thread_start_priority(wdt_thread, NULL, MAXPRI_KERNEL, &thread) != KERN_SUCCESS) {snprintf(text, cap, "watchdog: no thread"); return 3;}
+  thread_deallocate(thread);
+  snprintf(text, cap, "watchdog: armed=1 inherited=%u timeout=%u ms deadline=%us last-ping=%llu ms", inherited,
+           BR_WDT_TIMEOUT_MS, deadline, (unsigned long long)since);
+  return 0;
+}
+
+// Writes "bootloader" into the reboot-reason cell, verifies it, then PSCI SYSTEM_RESET. Returns only when something refused (text says what);
+// the cell is left as it was in every refusal before the write.
+int boot_reset_bootloader(char *text, unsigned cap) {
+  struct reset_maps m;
+  uint8_t before = 0xff, after = 0xff;
+  int rc = open_maps(&m, 1);
+  if (rc) {
+    snprintf(text, cap, "reset refused: open=%d find=%d", rc, m.find);
+    unmap_all(&m);
+    return rc;
+  }
+  if (m.f.owner != m.a.ee) {
+    snprintf(text, cap, "reset refused: apid %d is owned by EE %d", m.f.apid, m.f.owner);
+    unmap_all(&m);
+    return 5;
+  }
+  rc = br_set_bootloader(m.obs, m.chn, &m.a, m.f.apid, &before, &after);
+  snprintf(text, cap, "reset: cell %02x -> %02x rc=%d", before, after, rc);
+  unmap_all(&m);
+  if (rc) return 10 + rc;
+  psci(PsciSystemReset, 0);
+  return 99;   // SYSTEM_RESET returned
+}

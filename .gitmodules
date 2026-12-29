@@ -1,1 +1,30 @@
-W3N1Ym1vZHVsZSAiZHJpdmVycy9TaGVuZ05vdmF0ZWtUb3VjaCJdCglwYXRoID0gZHJpdmVycy9TaGVuZ05vdmF0ZWtUb3VjaAoJdXJsID0gaHR0cHM6Ly9naXRodWIuY29tL1VuaVhOVS9TaGVuZ05vdmF0ZWtUb3VjaC5naXQKW3N1Ym1vZHVsZSAiZHJpdmVycy9TaGVuZ1ByZWZsaWdodCJdCglwYXRoID0gZHJpdmVycy9TaGVuZ1ByZWZsaWdodAoJdXJsID0gaHR0cHM6Ly9naXRodWIuY29tL1VuaVhOVS9TaGVuZ1ByZWZsaWdodC5naXQKW3N1Ym1vZHVsZSAiZHJpdmVycy9BdGgxMmtXaWZpIl0KCXBhdGggPSBkcml2ZXJzL0F0aDEya1dpZmkKCXVybCA9IGh0dHBzOi8vZ2l0aHViLmNvbS9VbmlYTlUvQXRoMTJrV2lmaS5naXQKW3N1Ym1vZHVsZSAiZHJpdmVycy9TaGVuZ1VmcyJdCglwYXRoID0gZHJpdmVycy9TaGVuZ1VmcwoJdXJsID0gaHR0cHM6Ly9naXRodWIuY29tL1VuaVhOVS9TaGVuZ1Vmcy5naXQKW3N1Ym1vZHVsZSAiZHJpdmVycy9TaGVuZ0hpZElucHV0Il0KCXBhdGggPSBkcml2ZXJzL1NoZW5nSGlkSW5wdXQKCXVybCA9IGh0dHBzOi8vZ2l0aHViLmNvbS9VbmlYTlUvU2hlbmdIaWRJbnB1dC5naXQKW3N1Ym1vZHVsZSAiZHJpdmVycy9RY2FCbHVldG9vdGgiXQoJcGF0aCA9IGRyaXZlcnMvUWNhQmx1ZXRvb3RoCgl1cmwgPSBodHRwczovL2dpdGh1Yi5jb20vVW5pWE5VL1FjYUJsdWV0b290aC5naXQKW3N1Ym1vZHVsZSAiZHJpdmVycy9RY29tRHdjMyJdCglwYXRoID0gZHJpdmVycy9RY29tRHdjMwoJdXJsID0gaHR0cHM6Ly9naXRodWIuY29tL1VuaVhOVS9RY29tRHdjMy5naXQKW3N1Ym1vZHVsZSAiZHJpdmVycy9RY29tSXJpcyJdCglwYXRoID0gZHJpdmVycy9RY29tSXJpcwoJdXJsID0gaHR0cHM6Ly9naXRodWIuY29tL1VuaVhOVS9RY29tSXJpcy5naXQKW3N1Ym1vZHVsZSAiZHJpdmVycy9RY29tQ2FtZXJhIl0KCXBhdGggPSBkcml2ZXJzL1Fjb21DYW1lcmEKCXVybCA9IGh0dHBzOi8vZ2l0aHViLmNvbS9VbmlYTlUvUWNvbUNhbWVyYS5naXQKW3N1Ym1vZHVsZSAiZHJpdmVycy9OYXRpdmVUb3VjaElEIl0KCXBhdGggPSBkcml2ZXJzL05hdGl2ZVRvdWNoSUQKCXVybCA9IGh0dHBzOi8vZ2l0aHViLmNvbS9VbmlYTlUvTmF0aXZlVG91Y2hJRC5naXQK
+[submodule "drivers/ShengNovatekTouch"]
+	path = drivers/ShengNovatekTouch
+	url = https://github.com/UniXNU/ShengNovatekTouch.git
+[submodule "drivers/ShengPreflight"]
+	path = drivers/ShengPreflight
+	url = https://github.com/UniXNU/ShengPreflight.git
+[submodule "drivers/Ath12kWifi"]
+	path = drivers/Ath12kWifi
+	url = https://github.com/UniXNU/Ath12kWifi.git
+[submodule "drivers/ShengUfs"]
+	path = drivers/ShengUfs
+	url = https://github.com/UniXNU/ShengUfs.git
+[submodule "drivers/ShengHidInput"]
+	path = drivers/ShengHidInput
+	url = https://github.com/UniXNU/ShengHidInput.git
+[submodule "drivers/QcaBluetooth"]
+	path = drivers/QcaBluetooth
+	url = https://github.com/UniXNU/QcaBluetooth.git
+[submodule "drivers/QcomDwc3"]
+	path = drivers/QcomDwc3
+	url = https://github.com/UniXNU/QcomDwc3.git
+[submodule "drivers/QcomIris"]
+	path = drivers/QcomIris
+	url = https://github.com/UniXNU/QcomIris.git
+[submodule "drivers/QcomCamera"]
+	path = drivers/QcomCamera
+	url = https://github.com/UniXNU/QcomCamera.git
+[submodule "drivers/NativeTouchID"]
+	path = drivers/NativeTouchID
+	url = https://github.com/UniXNU/NativeTouchID.git

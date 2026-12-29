@@ -1,1 +1,38 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KI2luY2x1ZGUgPGFzc2VydC5oPgojaW5jbHVkZSA8c3RkaW50Lmg+CiNpbmNsdWRlIDxzdGRpby5oPgojaW5jbHVkZSA8c3RkbGliLmg+CiNpbmNsdWRlIDxzdHJpbmcuaD4KI2luY2x1ZGUgPHN5cy9zdGF0Lmg+CiNpbmNsdWRlIDxzeXMvc3lzY3RsLmg+CiNpbmNsdWRlIDxmY250bC5oPgojaW5jbHVkZSA8dW5pc3RkLmg+CiNpbmNsdWRlIDxlcnJuby5oPgojaW5jbHVkZSAiLi4vU2hlbmdGaW5nZXJwcmludC5oIgojaW5jbHVkZSAiLi4vLi4vZHJpdmVycy9OYXRpdmVUb3VjaElEL0ZpbmdlcnByaW50RGIuaCIKc3RhdGljIGNoYXIgcmVjZWlwdFsxMDI0XTsKc3RhdGljIGNvbnN0IGNoYXIgKmJvb3Q9ImJvb3QtYSI7CnN0YXRpYyBpbnQgY2FsbHMsIGZhaWx1cmU7CnN0YXRpYyBpbnQgZmFrZV9zeXNjdGwoY29uc3QgY2hhciAqbix2b2lkICp2LHNpemVfdCAqcyx2b2lkICpudixzaXplX3QgbnMpIHsKICh2b2lkKW47KHZvaWQpbnY7KHZvaWQpbnM7YXNzZXJ0KCpzPnN0cmxlbihib290KSk7c3RyY3B5KHYsYm9vdCk7cmV0dXJuIDA7Cn0KI2RlZmluZSBzeXNjdGxieW5hbWUgZmFrZV9zeXNjdGwKI2RlZmluZSBTSEVOR19GUF9CSU9fU1RBVEVfUEFUSCByZWNlaXB0CiNkZWZpbmUgU0hFTkdfRlBfQklPX09XTkVSX1VJRCBnZXR1aWQoKQojaW5jbHVkZSAiLi4vLi4vZHJpdmVycy9OYXRpdmVUb3VjaElEL0ZpbmdlcnByaW50QmlvLmgiCnN0YXRpYyBpbnQgc2VuZF90YShpbnQgZmQsdWludDhfdCAqYix1aW50MzJfdCBuLGludDMyX3QgKnN0KSB7CiAodm9pZClmZDthc3NlcnQobj09U0hFTkdfRlBfVEFfQklPX01JTl9TSVpFKTthc3NlcnQoc2hlbmdfZnBfZ2V0X2xlMzIoYis0KT09U0hFTkdfRlBfVEFfQklPX0lOSVQpOysrY2FsbHM7KnN0PWZhaWx1cmU7cmV0dXJuIDA7Cn0KaW50IG1haW4odm9pZCkgewogY2hhciBkaXJbXT0iL3RtcC9mcC1iaW8uWFhYWFhYIjthc3NlcnQobWtkdGVtcChkaXIpKTtzbnByaW50ZihyZWNlaXB0LHNpemVvZihyZWNlaXB0KSwiJXMvc3RhdGUiLGRpcik7CiBhc3NlcnQoIXNoZW5nX2ZwX2Jpb19yZWFkeSgxLHNlbmRfdGEpKTthc3NlcnQoY2FsbHM9PTEpOwogZm9yKGludCBpPTA7aTwzMDtpKyspYXNzZXJ0KCFzaGVuZ19mcF9iaW9fcmVhZHkoMixzZW5kX3RhKSk7YXNzZXJ0KGNhbGxzPT0xKTsKIGJvb3Q9ImJvb3QtYiI7YXNzZXJ0KCFzaGVuZ19mcF9iaW9fcmVhZHkoMSxzZW5kX3RhKSk7YXNzZXJ0KGNhbGxzPT0yKTsKIGJvb3Q9ImJvb3QtYyI7ZmFpbHVyZT0tMjQzMjg1OTEyO2Fzc2VydChzaGVuZ19mcF9iaW9fcmVhZHkoMSxzZW5kX3RhKSk7YXNzZXJ0KGNhbGxzPT0zKTsKIGFzc2VydChzaGVuZ19mcF9iaW9fcmVhZHkoMSxzZW5kX3RhKSk7YXNzZXJ0KGNhbGxzPT0zKTsKIGJvb3Q9ImJvb3QtZCI7ZmFpbHVyZT0wO2Fzc2VydCghc2hlbmdfZnBfYmlvX3JlYWR5KDEsc2VuZF90YSkpO2Fzc2VydChjYWxscz09NCk7CiBhc3NlcnQoIWNobW9kKHJlY2VpcHQsMDY2NikpO2Fzc2VydChzaGVuZ19mcF9iaW9fcmVhZHkoMSxzZW5kX3RhKSk7YXNzZXJ0KGNhbGxzPT00KTsKIHVubGluayhyZWNlaXB0KTthc3NlcnQoIXN5bWxpbmsoIi9kZXYvbnVsbCIscmVjZWlwdCkpO2Fzc2VydChzaGVuZ19mcF9iaW9fcmVhZHkoMSxzZW5kX3RhKSk7YXNzZXJ0KGNhbGxzPT00KTsKIHVubGluayhyZWNlaXB0KTtybWRpcihkaXIpO3B1dHMoIlBBU1MgQklPX0lOSVQgb25jZSBwZXIgYm9vdCwgc2hhcmVkIHJldXNlLCByZWJvb3QsIGZhaWxlZCByZWNlaXB0IGFuZCB1bnNhZmUgcGF0aHMiKTtyZXR1cm4gMDsKfQo=
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+#include <assert.h>
+#include <stdint.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <sys/stat.h>
+#include <sys/sysctl.h>
+#include <fcntl.h>
+#include <unistd.h>
+#include <errno.h>
+#include "../ShengFingerprint.h"
+#include "../../drivers/NativeTouchID/FingerprintDb.h"
+static char receipt[1024];
+static const char *boot="boot-a";
+static int calls, failure;
+static int fake_sysctl(const char *n,void *v,size_t *s,void *nv,size_t ns) {
+ (void)n;(void)nv;(void)ns;assert(*s>strlen(boot));strcpy(v,boot);return 0;
+}
+#define sysctlbyname fake_sysctl
+#define SHENG_FP_BIO_STATE_PATH receipt
+#define SHENG_FP_BIO_OWNER_UID getuid()
+#include "../../drivers/NativeTouchID/FingerprintBio.h"
+static int send_ta(int fd,uint8_t *b,uint32_t n,int32_t *st) {
+ (void)fd;assert(n==SHENG_FP_TA_BIO_MIN_SIZE);assert(sheng_fp_get_le32(b+4)==SHENG_FP_TA_BIO_INIT);++calls;*st=failure;return 0;
+}
+int main(void) {
+ char dir[]="/tmp/fp-bio.XXXXXX";assert(mkdtemp(dir));snprintf(receipt,sizeof(receipt),"%s/state",dir);
+ assert(!sheng_fp_bio_ready(1,send_ta));assert(calls==1);
+ for(int i=0;i<30;i++)assert(!sheng_fp_bio_ready(2,send_ta));assert(calls==1);
+ boot="boot-b";assert(!sheng_fp_bio_ready(1,send_ta));assert(calls==2);
+ boot="boot-c";failure=-243285912;assert(sheng_fp_bio_ready(1,send_ta));assert(calls==3);
+ assert(sheng_fp_bio_ready(1,send_ta));assert(calls==3);
+ boot="boot-d";failure=0;assert(!sheng_fp_bio_ready(1,send_ta));assert(calls==4);
+ assert(!chmod(receipt,0666));assert(sheng_fp_bio_ready(1,send_ta));assert(calls==4);
+ unlink(receipt);assert(!symlink("/dev/null",receipt));assert(sheng_fp_bio_ready(1,send_ta));assert(calls==4);
+ unlink(receipt);rmdir(dir);puts("PASS BIO_INIT once per boot, shared reuse, reboot, failed receipt and unsafe paths");return 0;
+}

@@ -1,1 +1,64 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KI2luY2x1ZGUgIlNoZW5nR211Vm90ZXMuaCIKI2luY2x1ZGUgIlNoZW5nR211Vm90ZXNTb3VyY2UuaCIKI2luY2x1ZGUgPHN0ZGlvLmg+CiNpbmNsdWRlIDxzdGRsaWIuaD4KI2luY2x1ZGUgPHN0cmluZy5oPgojZGVmaW5lIENIRUNLKHgpIGRvIHtpZighKHgpKXtmcHJpbnRmKHN0ZGVyciwidm90ZSBsaW5lICVkOiAlc1xuIixfX0xJTkVfXywjeCk7ZXhpdCgxKTt9fXdoaWxlKDApCiNpZmRlZiBWT1RFU19TT1VSQ0VfT1JBQ0xFCmV4dGVybiBpbnQgc291cmNlX2FyYyhjb25zdCB1aW50MzJfdCAqLHVuc2lnbmVkLGNvbnN0IHVpbnQ4X3QgKixzaXplX3QsY29uc3QgdWludDhfdCAqLHNpemVfdCx1aW50MzJfdCAqKTsKZXh0ZXJuIGludCBzb3VyY2VfYmFuZHdpZHRoKGNvbnN0IHVpbnQzMl90ICosdW5zaWduZWQsY29uc3QgQWRyZW5vSGZpQmNtICosdW5zaWduZWQsdWludDMyX3QsdWludDMyX3QgWzE1OV0pOwojZW5kaWYKdm9pZCB0ZXN0X3NoZW5nX3ZvdGVzKEFkcmVub0hmaVN0YXJ0dXBDb25maWcgKmZ1bGwpCnsKICAgIC8qIFN5bnRoZXRpYyByYWlsL0JDTSBkYXRhIGZvciBzb2Z0d2FyZSBvbmx5LCBuZXZlciBwaHlzaWNhbCBhZGRyZXNzZXMuICovCiAgICB1aW50OF90IGdmeFtdPXswLDAsNjQsMCwxMjgsMCwxOTIsMCwwLDEsNjQsMSwxMjgsMSwxOTIsMSwwLDJ9OwogICAgdWludDhfdCBteFtdPXswLDAsNjQsMCwwLDEsMTI4LDEsMCwyfSxnbXhjW109ezAsMCwxMjgsMCwxMjgsMX07CiAgICB1aW50OF90IHNoMFtdPXsweGU4LDMsMCwwLDE2LDAsMCwwfSxtYzBbXT17MHhlOCwzLDAsMCw0LDAsMSwwfSxhY3ZbXT17MCwwLDAsMCwwLDAsMSwwfTsKICAgIFNoZW5nR211Vm90ZUlucHV0cyBpbj17LmNoaXBfaWQ9U0hFTkdfR01VX1ZPVEVTX0NISVBfSUQsLmdmeD17Z2Z4LHNpemVvZihnZngpfSwuY3g9e2dmeCxzaXplb2YoZ2Z4KX0sLm14PXtteCxzaXplb2YobXgpfSwKICAgICAgICAuc2gwPXsweDEwMDAse3NoMCw4fX0sLm1jMD17MHgxMDA0LHttYzAsOH19LC5hY3Y9ezB4MTAwOCx7YWN2LDh9fSwuY24wX2FkZHJlc3M9MHgyMDAwLC5lbmFibGVfYWNkPTEsLmVuYWJsZV9pZnBjPTF9OwogICAgQWRyZW5vSGZpU3RhcnR1cENvbmZpZyBjOwogICAgZm9yKHVuc2lnbmVkIHByZXNlbnQ9MDtwcmVzZW50PDI7KytwcmVzZW50KWZvcih1bnNpZ25lZCBhY2RfZW5hYmxlZD0wO2FjZF9lbmFibGVkPDI7KythY2RfZW5hYmxlZClmb3IodW5zaWduZWQgaWZwYz0wO2lmcGM8MjsrK2lmcGMpIHsKICAgICAgICBpbi5nbXhjX3ByZXNlbnQ9cHJlc2VudDtpbi5nbXhjPXByZXNlbnQ/KFNoZW5nR211QXV4KXtnbXhjLHNpemVvZihnbXhjKX06KFNoZW5nR211QXV4KXswfTsKICAgICAgICBpbi5lbmFibGVfYWNkPWFjZF9lbmFibGVkO2luLmVuYWJsZV9pZnBjPWlmcGM7CiAgICAgICAge3Vuc2lnbmVkIGJ3PTk5O0NIRUNLKFNoZW5nR211UGVyZlZvdGUoMCwmYncpPT0xICYmIHNoZW5nX2dwdV9iYW5kd2lkdGhzW2J3XT09c2hlbmdfZ3B1X29wcHNbMV0ua2Jwcyk7CiAgICAgICAgIENIRUNLKFNoZW5nR211UGVyZlZvdGUoOTksJmJ3KT09U0hFTkdfR1BVX09QUFMtMSAmJiBzaGVuZ19ncHVfYmFuZHdpZHRoc1tid109PXNoZW5nX2dwdV9vcHBzW1NIRU5HX0dQVV9PUFBTLTFdLmticHMpOwogICAgICAgICBmb3IodW5zaWduZWQgcD0xO3A8U0hFTkdfR1BVX09QUFM7KytwKXtDSEVDSyhTaGVuZ0dtdVBlcmZWb3RlKHAsJmJ3KT09cCAmJiBidzxTSEVOR19HUFVfQkFORFdJRFRIUyAmJiBzaGVuZ19ncHVfYmFuZHdpZHRoc1tid109PXNoZW5nX2dwdV9vcHBzW3BdLmticHMpO319CiAgICAgICAgQ0hFQ0soU2hlbmdHbXVCdWlsZFN0YXJ0dXAoJmluLCZjKT09QWRyZW5vSGZpU3RhcnR1cFN1Y2Nlc3MpOwogICAgICAgIENIRUNLKGMuZ3B1X2NvdW50PT1TSEVOR19HUFVfT1BQUyAmJiBjLmdtdV9jb3VudD09U0hFTkdfR01VX09QUFMgJiYgYy5iYW5kd2lkdGhfY291bnQ9PVNIRU5HX0dQVV9CQU5EV0lEVEhTICYmIGMuZW5hYmxlX2lmcGM9PWlmcGMpOwogICAgICAgIHVuc2lnbmVkIHBhY2tlZD0wLG1hc2s9MDsKICAgICAgICBmb3IodW5zaWduZWQgaT0wO2k8Yy5ncHVfY291bnQ7KytpKSB7CiAgICAgICAgICAgIENIRUNLKGMuZ3B1W2ldLmh6PT1zaGVuZ19ncHVfb3Bwc1tpXS5oeik7CiAgICAgICAgICAgIGlmKGFjZF9lbmFibGVkICYmIHNoZW5nX2dwdV9vcHBzW2ldLmFjZF9wcmVzZW50KXtDSEVDSyhjLmFjZF9kYXRhW3BhY2tlZCsrXT09c2hlbmdfZ3B1X29wcHNbaV0uYWNkKTttYXNrfD0xdTw8aTt9CiAgICAgICAgfQogICAgICAgIENIRUNLKGMuYWNkX2NvdW50PT1wYWNrZWQgJiYgYy5hY2RfZW5hYmxlX21hc2s9PW1hc2spOwojaWZkZWYgVk9URVNfU09VUkNFX09SQUNMRQogICAgICAgIHVpbnQzMl90IGxldmVsc1sxNl0sZXhwZWN0ZWRbMTZdLHdpcmVbMTU5XSxhY3R1YWxbMTU5XSxpZDtzaXplX3Qgd29yZHM7CiAgICAgICAgZm9yKHVuc2lnbmVkIGk9MDtpPGMuZ3B1X2NvdW50OysraSlsZXZlbHNbaV09c2hlbmdfZ3B1X29wcHNbaV0ubGV2ZWw7CiAgICAgICAgY29uc3QgU2hlbmdHbXVBdXggKnNlY29uZGFyeT1wcmVzZW50PyZpbi5nbXhjOiZpbi5teDsKICAgICAgICBDSEVDSyghc291cmNlX2FyYyhsZXZlbHMsYy5ncHVfY291bnQsaW4uZ2Z4LmRhdGEsaW4uZ2Z4LmJ5dGVzLHNlY29uZGFyeS0+ZGF0YSxzZWNvbmRhcnktPmJ5dGVzLGV4cGVjdGVkKSk7CiAgICAgICAgZm9yKHVuc2lnbmVkIGk9MDtpPGMuZ3B1X2NvdW50OysraSlDSEVDSyhjLmdwdVtpXS52b3RlPT1leHBlY3RlZFtpXSk7CiAgICAgICAgZm9yKHVuc2lnbmVkIGk9MDtpPGMuZ211X2NvdW50OysraSlsZXZlbHNbaV09c2hlbmdfZ211X29wcHNbaV0ubGV2ZWw7CiAgICAgICAgQ0hFQ0soIXNvdXJjZV9hcmMobGV2ZWxzLGMuZ211X2NvdW50LGluLmN4LmRhdGEsaW4uY3guYnl0ZXMsaW4ubXguZGF0YSxpbi5teC5ieXRlcyxleHBlY3RlZCkpOwogICAgICAgIGZvcih1bnNpZ25lZCBpPTA7aTxjLmdtdV9jb3VudDsrK2kpQ0hFQ0soYy5nbXVbaV0udm90ZT09ZXhwZWN0ZWRbaV0gJiYgYy5nbXVbaV0uaHo9PXNoZW5nX2dtdV9vcHBzW2ldLmh6KTsKICAgICAgICBBZHJlbm9IZmlCY20gYmNtc1szXTtjb25zdCBTaGVuZ0dtdUJjbUlucHV0ICpiW109eyZpbi5zaDAsJmluLm1jMCwmaW4uYWN2fTsKICAgICAgICBmb3IodW5zaWduZWQgaT0wO2k8MzsrK2kpe2JjbXNbaV09c2hlbmdfYmNtX3BvbGljeVtpXTtiY21zW2ldLmFkZHJlc3M9YltpXS0+YWRkcmVzcztDSEVDSyghQWRyZW5vSGZpQmNtQXV4KGJjbXMraSxiW2ldLT5hdXguZGF0YSxiW2ldLT5hdXguYnl0ZXMpKTt9CiAgICAgICAgQ0hFQ0soIXNvdXJjZV9iYW5kd2lkdGgoc2hlbmdfZ3B1X2JhbmR3aWR0aHMsU0hFTkdfR1BVX0JBTkRXSURUSFMsYmNtcywzLGluLmNuMF9hZGRyZXNzLHdpcmUpKTsKICAgICAgICBDSEVDSyghQWRyZW5vSGZpU3RhcnR1cEVuY29kZSgmYyxBZHJlbm9IZmlTdGFnZUJhbmR3aWR0aCwmaWQsYWN0dWFsLDE1OSwmd29yZHMpICYmIHdvcmRzPT0xNTkgJiYgIW1lbWNtcCh3aXJlLGFjdHVhbCxzaXplb2Yod2lyZSkpKTsKI2VuZGlmCiAgICB9CiAgICAqZnVsbD1jOyAvKiBMYXN0IHByb2ZpbGUgaGFzIEdNeEMsIEFDRCBhbmQgSUZQQyBlbmFibGVkLiAqLwogICAgU2hlbmdHbXVWb3RlSW5wdXRzIGdvb2Q9aW47CiAgICBmb3IodW5zaWduZWQgY29udHJvbD0wO2NvbnRyb2w8MTM7Kytjb250cm9sKSB7CiAgICAgICAgaW49Z29vZDsKICAgICAgICBzd2l0Y2goY29udHJvbCkgewogICAgICAgIGNhc2UgMDppbi5jaGlwX2lkPTA7YnJlYWs7Y2FzZSAxOmluLmdmeC5ieXRlcz0wO2JyZWFrO2Nhc2UgMjppbi5jeC5kYXRhPU5VTEw7YnJlYWs7CiAgICAgICAgY2FzZSAzOmluLm14LmJ5dGVzPTE7YnJlYWs7Y2FzZSA0OmluLmdteGNfcHJlc2VudD0yO2JyZWFrO2Nhc2UgNTppbi5nbXhjX3ByZXNlbnQ9MDticmVhazsKICAgICAgICBjYXNlIDY6aW4uZ214Yy5kYXRhPU5VTEw7YnJlYWs7Y2FzZSA3OmluLnNoMC5hdXguYnl0ZXM9NzticmVhaztjYXNlIDg6aW4ubWMwLmFkZHJlc3M9aW4uc2gwLmFkZHJlc3M7YnJlYWs7CiAgICAgICAgY2FzZSA5OmluLmFjdi5hZGRyZXNzPTA7YnJlYWs7Y2FzZSAxMDppbi5jbjBfYWRkcmVzcz0wO2JyZWFrO2Nhc2UgMTE6aW4uZW5hYmxlX2FjZD0yO2JyZWFrO2Nhc2UgMTI6aW4uZW5hYmxlX2lmcGM9MjticmVhazsKICAgICAgICB9CiAgICAgICAgbWVtc2V0KCZjLDB4YTUsc2l6ZW9mKGMpKTtBZHJlbm9IZmlTdGFydHVwQ29uZmlnIGJlZm9yZTttZW1jcHkoJmJlZm9yZSwmYyxzaXplb2YoYykpOwogICAgICAgIENIRUNLKFNoZW5nR211QnVpbGRTdGFydHVwKCZpbiwmYyk9PUFkcmVub0hmaVN0YXJ0dXBJbnZhbGlkICYmICFtZW1jbXAoJmJlZm9yZSwmYyxzaXplb2YoYykpKTsKICAgIH0KICAgIHB1dHMoIlBBU1M6IHBpbm5lZCBib2FyZCBPUFAvQkNNIGJpbmRpbmcsIDggR014Qy9BQ0QvSUZQQyBwcm9maWxlcywgMTMgYWxsLW9yLW5vdGhpbmcgcmVmdXNhbHM7IGNvbW1hbmQtZGIgdmFsdWVzIGFyZSBzb2Z0d2FyZSBmaXh0dXJlcyBvbmx5Iik7Cn0K
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+#include "ShengGmuVotes.h"
+#include "ShengGmuVotesSource.h"
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#define CHECK(x) do {if(!(x)){fprintf(stderr,"vote line %d: %s\n",__LINE__,#x);exit(1);}}while(0)
+#ifdef VOTES_SOURCE_ORACLE
+extern int source_arc(const uint32_t *,unsigned,const uint8_t *,size_t,const uint8_t *,size_t,uint32_t *);
+extern int source_bandwidth(const uint32_t *,unsigned,const AdrenoHfiBcm *,unsigned,uint32_t,uint32_t [159]);
+#endif
+void test_sheng_votes(AdrenoHfiStartupConfig *full)
+{
+    /* Synthetic rail/BCM data for software only, never physical addresses. */
+    uint8_t gfx[]={0,0,64,0,128,0,192,0,0,1,64,1,128,1,192,1,0,2};
+    uint8_t mx[]={0,0,64,0,0,1,128,1,0,2},gmxc[]={0,0,128,0,128,1};
+    uint8_t sh0[]={0xe8,3,0,0,16,0,0,0},mc0[]={0xe8,3,0,0,4,0,1,0},acv[]={0,0,0,0,0,0,1,0};
+    ShengGmuVoteInputs in={.chip_id=SHENG_GMU_VOTES_CHIP_ID,.gfx={gfx,sizeof(gfx)},.cx={gfx,sizeof(gfx)},.mx={mx,sizeof(mx)},
+        .sh0={0x1000,{sh0,8}},.mc0={0x1004,{mc0,8}},.acv={0x1008,{acv,8}},.cn0_address=0x2000,.enable_acd=1,.enable_ifpc=1};
+    AdrenoHfiStartupConfig c;
+    for(unsigned present=0;present<2;++present)for(unsigned acd_enabled=0;acd_enabled<2;++acd_enabled)for(unsigned ifpc=0;ifpc<2;++ifpc) {
+        in.gmxc_present=present;in.gmxc=present?(ShengGmuAux){gmxc,sizeof(gmxc)}:(ShengGmuAux){0};
+        in.enable_acd=acd_enabled;in.enable_ifpc=ifpc;
+        {unsigned bw=99;CHECK(ShengGmuPerfVote(0,&bw)==1 && sheng_gpu_bandwidths[bw]==sheng_gpu_opps[1].kbps);
+         CHECK(ShengGmuPerfVote(99,&bw)==SHENG_GPU_OPPS-1 && sheng_gpu_bandwidths[bw]==sheng_gpu_opps[SHENG_GPU_OPPS-1].kbps);
+         for(unsigned p=1;p<SHENG_GPU_OPPS;++p){CHECK(ShengGmuPerfVote(p,&bw)==p && bw<SHENG_GPU_BANDWIDTHS && sheng_gpu_bandwidths[bw]==sheng_gpu_opps[p].kbps);}}
+        CHECK(ShengGmuBuildStartup(&in,&c)==AdrenoHfiStartupSuccess);
+        CHECK(c.gpu_count==SHENG_GPU_OPPS && c.gmu_count==SHENG_GMU_OPPS && c.bandwidth_count==SHENG_GPU_BANDWIDTHS && c.enable_ifpc==ifpc);
+        unsigned packed=0,mask=0;
+        for(unsigned i=0;i<c.gpu_count;++i) {
+            CHECK(c.gpu[i].hz==sheng_gpu_opps[i].hz);
+            if(acd_enabled && sheng_gpu_opps[i].acd_present){CHECK(c.acd_data[packed++]==sheng_gpu_opps[i].acd);mask|=1u<<i;}
+        }
+        CHECK(c.acd_count==packed && c.acd_enable_mask==mask);
+#ifdef VOTES_SOURCE_ORACLE
+        uint32_t levels[16],expected[16],wire[159],actual[159],id;size_t words;
+        for(unsigned i=0;i<c.gpu_count;++i)levels[i]=sheng_gpu_opps[i].level;
+        const ShengGmuAux *secondary=present?&in.gmxc:&in.mx;
+        CHECK(!source_arc(levels,c.gpu_count,in.gfx.data,in.gfx.bytes,secondary->data,secondary->bytes,expected));
+        for(unsigned i=0;i<c.gpu_count;++i)CHECK(c.gpu[i].vote==expected[i]);
+        for(unsigned i=0;i<c.gmu_count;++i)levels[i]=sheng_gmu_opps[i].level;
+        CHECK(!source_arc(levels,c.gmu_count,in.cx.data,in.cx.bytes,in.mx.data,in.mx.bytes,expected));
+        for(unsigned i=0;i<c.gmu_count;++i)CHECK(c.gmu[i].vote==expected[i] && c.gmu[i].hz==sheng_gmu_opps[i].hz);
+        AdrenoHfiBcm bcms[3];const ShengGmuBcmInput *b[]={&in.sh0,&in.mc0,&in.acv};
+        for(unsigned i=0;i<3;++i){bcms[i]=sheng_bcm_policy[i];bcms[i].address=b[i]->address;CHECK(!AdrenoHfiBcmAux(bcms+i,b[i]->aux.data,b[i]->aux.bytes));}
+        CHECK(!source_bandwidth(sheng_gpu_bandwidths,SHENG_GPU_BANDWIDTHS,bcms,3,in.cn0_address,wire));
+        CHECK(!AdrenoHfiStartupEncode(&c,AdrenoHfiStageBandwidth,&id,actual,159,&words) && words==159 && !memcmp(wire,actual,sizeof(wire)));
+#endif
+    }
+    *full=c; /* Last profile has GMxC, ACD and IFPC enabled. */
+    ShengGmuVoteInputs good=in;
+    for(unsigned control=0;control<13;++control) {
+        in=good;
+        switch(control) {
+        case 0:in.chip_id=0;break;case 1:in.gfx.bytes=0;break;case 2:in.cx.data=NULL;break;
+        case 3:in.mx.bytes=1;break;case 4:in.gmxc_present=2;break;case 5:in.gmxc_present=0;break;
+        case 6:in.gmxc.data=NULL;break;case 7:in.sh0.aux.bytes=7;break;case 8:in.mc0.address=in.sh0.address;break;
+        case 9:in.acv.address=0;break;case 10:in.cn0_address=0;break;case 11:in.enable_acd=2;break;case 12:in.enable_ifpc=2;break;
+        }
+        memset(&c,0xa5,sizeof(c));AdrenoHfiStartupConfig before;memcpy(&before,&c,sizeof(c));
+        CHECK(ShengGmuBuildStartup(&in,&c)==AdrenoHfiStartupInvalid && !memcmp(&before,&c,sizeof(c)));
+    }
+    puts("PASS: pinned board OPP/BCM binding, 8 GMxC/ACD/IFPC profiles, 13 all-or-nothing refusals; command-db values are software fixtures only");
+}

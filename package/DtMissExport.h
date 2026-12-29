@@ -1,1 +1,129 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8ga2Vybi51bml4bnVfZHRfbWlzcyAoQm9vdERpYWdFeHBvcnQuYyk6IHRoZSBsYXN0IDY0IHByb3BlcnRpZXMgYSBjYWxsZXIgYXNrZWQgYSBkZXZpY2UtdHJlZSBlbnRyeSBmb3IgYnkgbmFtZQovLyAoSU9SZWdpc3RyeUVudHJ5OjpnZXRQcm9wZXJ0eShjb25zdCBjaGFyICopKSBhbmQgZGlkIG5vdCBmaW5kLiBUaGUgWE5VIHBhdGNoIGlva2l0LWR0LXByb3BlcnR5LW1pc3MtcmVwb3J0LnBhdGNoIHJlY29yZHMKLy8gdGhlbSBpbiB1bml4bnVfZHRfbWlzc2VzOyB0aGlzIGZvcm1hdHMgb25lIGxpbmUgcGVyIGVudHJ5LCBvbGRlc3QgZmlyc3Q6Ci8vICAgPHNlcT4gdD08bWFjaF9hYnNvbHV0ZV90aW1lPiBpZD0weDxyZWdpc3RyeSBlbnRyeSBJRD4gY2FsbGVyPTB4PHVuc2xpZCByZXR1cm4gYWRkcmVzcz4ga2V5PTxwcm9wZXJ0eSBuYW1lPgovLyBIb3N0LXRlc3RlZCBieSBzY3JpcHRzL2NoZWNrLWR0LW1pc3MtZXhwb3J0LWhvc3QucHkuCiNpZm5kZWYgU0hFTkdfRFRfTUlTU19FWFBPUlRfSAojZGVmaW5lIFNIRU5HX0RUX01JU1NfRVhQT1JUX0gKI2luY2x1ZGUgPHN0ZGRlZi5oPgojaW5jbHVkZSA8c3RkaW50Lmg+CgplbnVtIHsKICAgIFNIRU5HX0RUX01JU1NfUklORyA9IDY0LAogICAgLy8gVGhlIHdpZGVzdCB0ZXh0IChldmVyeSBmaWVsZCBhdCBpdHMgbWF4aW11bSwgNjQga2V5cyBvZiAzMSBieXRlcykgaXMgYWJvdXQgNy42IEtCLgogICAgU0hFTkdfRFRfTUlTU19URVhUID0gODE5MiwKfTsKCi8vIFNhbWUgbGF5b3V0IGFzIHN0cnVjdCB1bml4bnVfZHRfbWlzcyBpbiB0aGUgWE5VIHBhdGNoICg2NCBieXRlczsgc2VxIGlzIDAgd2hpbGUgYSBzbG90IGlzIGJlaW5nIHdyaXR0ZW4pLgpzdHJ1Y3Qgc2hlbmdfZHRfbWlzcyB7CiAgICB1aW50MzJfdCBzZXE7CiAgICB1aW50MzJfdCByZXNlcnZlZDsKICAgIHVpbnQ2NF90IGVudHJ5X2lkOwogICAgdWludDY0X3QgY2FsbGVyOwogICAgdWludDY0X3QgdGltZTsKICAgIGNoYXIga2V5WzMyXTsKfTsKCnN0cnVjdCBzaGVuZ19kdF9taXNzX2RpYWcgewogICAgdWludDMyX3Qgc2VxOyAgIC8vIG1pc3NlcyByZWNvcmRlZCBzaW5jZSBib290CiAgICB1aW50NjRfdCBub3c7ICAgLy8gbWFjaF9hYnNvbHV0ZV90aW1lKCkgd2hlbiByZWFkCiAgICBzdHJ1Y3Qgc2hlbmdfZHRfbWlzcyByaW5nW1NIRU5HX0RUX01JU1NfUklOR107Cn07CgpzdGF0aWMgaW5saW5lIHZvaWQgc2hlbmdfZHRfbWlzc19wdXRzKGNoYXIgKm91dCwgc2l6ZV90IGxpbWl0LCBzaXplX3QgKmF0LCBjb25zdCBjaGFyICpzKQp7CiAgICB3aGlsZSAoKnMgJiYgKmF0IDwgbGltaXQpIHsKICAgICAgICBvdXRbKCphdCkrK10gPSAqcysrOwogICAgfQp9CgpzdGF0aWMgaW5saW5lIHZvaWQgc2hlbmdfZHRfbWlzc19wdXR1KGNoYXIgKm91dCwgc2l6ZV90IGxpbWl0LCBzaXplX3QgKmF0LCB1aW50NjRfdCB2YWx1ZSkKewogICAgY2hhciBkaWdpdHNbMjRdOwogICAgdW5zaWduZWQgY291bnQgPSAwOwogICAgZG8gewogICAgICAgIGRpZ2l0c1tjb3VudCsrXSA9IChjaGFyKSgnMCcgKyAodmFsdWUgJSAxMHUpKTsKICAgICAgICB2YWx1ZSAvPSAxMHU7CiAgICB9IHdoaWxlICh2YWx1ZSAhPSAwdSk7CiAgICB3aGlsZSAoY291bnQgPiAwICYmICphdCA8IGxpbWl0KSB7CiAgICAgICAgb3V0WygqYXQpKytdID0gZGlnaXRzWy0tY291bnRdOwogICAgfQp9CgpzdGF0aWMgaW5saW5lIHZvaWQgc2hlbmdfZHRfbWlzc19wdXR4KGNoYXIgKm91dCwgc2l6ZV90IGxpbWl0LCBzaXplX3QgKmF0LCB1aW50NjRfdCB2YWx1ZSkKewogICAgc3RhdGljIGNvbnN0IGNoYXIgaGV4W10gPSAiMDEyMzQ1Njc4OWFiY2RlZiI7CiAgICBjaGFyIGRpZ2l0c1sxNl07CiAgICB1bnNpZ25lZCBjb3VudCA9IDA7CiAgICBzaGVuZ19kdF9taXNzX3B1dHMob3V0LCBsaW1pdCwgYXQsICIweCIpOwogICAgZG8gewogICAgICAgIGRpZ2l0c1tjb3VudCsrXSA9IGhleFt2YWx1ZSAmIDB4ZnVdOwogICAgICAgIHZhbHVlID4+PSA0OwogICAgfSB3aGlsZSAodmFsdWUgIT0gMHUpOwogICAgd2hpbGUgKGNvdW50ID4gMCAmJiAqYXQgPCBsaW1pdCkgewogICAgICAgIG91dFsoKmF0KSsrXSA9IGRpZ2l0c1stLWNvdW50XTsKICAgIH0KfQoKc3RhdGljIGlubGluZSBzaXplX3Qgc2hlbmdfZHRfbWlzc190ZXh0KGNvbnN0IHN0cnVjdCBzaGVuZ19kdF9taXNzX2RpYWcgKmRpYWcsIGNoYXIgKm91dCwgc2l6ZV90IGNhcGFjaXR5KQp7CiNpZmRlZiBfX2NwbHVzcGx1cwogICAgc3RhdGljIGNvbnN0IHN0cnVjdCBzaGVuZ19kdF9taXNzX2RpYWcgbm9uZXt9OwojZWxzZQogICAgc3RhdGljIGNvbnN0IHN0cnVjdCBzaGVuZ19kdF9taXNzX2RpYWcgbm9uZTsKI2VuZGlmCiAgICBjb25zdCBzdHJ1Y3Qgc2hlbmdfZHRfbWlzc19kaWFnICpkID0gZGlhZyA/IGRpYWcgOiAmbm9uZTsKICAgIGlmICghb3V0IHx8IGNhcGFjaXR5ID09IDApIHsKICAgICAgICByZXR1cm4gMDsKICAgIH0KICAgIGlmIChjYXBhY2l0eSA9PSAxKSB7CiAgICAgICAgb3V0WzBdID0gJ1wwJzsKICAgICAgICByZXR1cm4gMDsKICAgIH0KICAgIGNvbnN0IHNpemVfdCBsaW1pdCA9IGNhcGFjaXR5IC0gMjsKICAgIHNpemVfdCBhdCA9IDA7CiAgICAvLyBUaGUgZW50cmllcyBzdGlsbCBpbiB0aGUgcmluZzogdGhlIGxhc3QgbWluKHNlcSwgNjQpLCBjb3VudGVkLCBzbyBhIHNlcXVlbmNlIG5lYXIgVUlOVDMyX01BWCBlbmRzLgogICAgY29uc3QgdWludDMyX3Qgc3BhbiA9IGQtPnNlcSA8IFNIRU5HX0RUX01JU1NfUklORyA/IGQtPnNlcSA6ICh1aW50MzJfdClTSEVOR19EVF9NSVNTX1JJTkc7CiAgICB1aW50MzJfdCByZWNvcmRlZCA9IDA7CiAgICBmb3IgKHVpbnQzMl90IGkgPSAwOyBpIDwgc3BhbjsgKytpKSB7CiAgICAgICAgY29uc3QgdWludDMyX3QgcyA9IGQtPnNlcSAtIHNwYW4gKyAxdSArIGk7CiAgICAgICAgaWYgKGQtPnJpbmdbKHMgLSAxdSkgJiAoU0hFTkdfRFRfTUlTU19SSU5HIC0gMXUpXS5zZXEgPT0gcykgewogICAgICAgICAgICArK3JlY29yZGVkOwogICAgICAgIH0KICAgIH0KICAgIHNoZW5nX2R0X21pc3NfcHV0cyhvdXQsIGxpbWl0LCAmYXQsICJzZXE9Iik7CiAgICBzaGVuZ19kdF9taXNzX3B1dHUob3V0LCBsaW1pdCwgJmF0LCBkLT5zZXEpOwogICAgc2hlbmdfZHRfbWlzc19wdXRzKG91dCwgbGltaXQsICZhdCwgIiBub3c9Iik7CiAgICBzaGVuZ19kdF9taXNzX3B1dHUob3V0LCBsaW1pdCwgJmF0LCBkLT5ub3cpOwogICAgc2hlbmdfZHRfbWlzc19wdXRzKG91dCwgbGltaXQsICZhdCwgIiByZWNvcmRlZD0iKTsKICAgIHNoZW5nX2R0X21pc3NfcHV0dShvdXQsIGxpbWl0LCAmYXQsIHJlY29yZGVkKTsKICAgIGlmICghcmVjb3JkZWQpIHsKICAgICAgICBzaGVuZ19kdF9taXNzX3B1dHMob3V0LCBsaW1pdCwgJmF0LCAiXG5ub25lIik7CiAgICB9CiAgICBmb3IgKHVpbnQzMl90IGkgPSAwOyBpIDwgc3BhbjsgKytpKSB7CiAgICAgICAgY29uc3QgdWludDMyX3QgcyA9IGQtPnNlcSAtIHNwYW4gKyAxdSArIGk7CiAgICAgICAgY29uc3Qgc3RydWN0IHNoZW5nX2R0X21pc3MgKmUgPSAmZC0+cmluZ1socyAtIDF1KSAmIChTSEVOR19EVF9NSVNTX1JJTkcgLSAxdSldOwogICAgICAgIGlmIChlLT5zZXEgIT0gcykgewogICAgICAgICAgICBjb250aW51ZTsKICAgICAgICB9CiAgICAgICAgc2hlbmdfZHRfbWlzc19wdXRzKG91dCwgbGltaXQsICZhdCwgIlxuIik7CiAgICAgICAgc2hlbmdfZHRfbWlzc19wdXR1KG91dCwgbGltaXQsICZhdCwgZS0+c2VxKTsKICAgICAgICBzaGVuZ19kdF9taXNzX3B1dHMob3V0LCBsaW1pdCwgJmF0LCAiIHQ9Iik7CiAgICAgICAgc2hlbmdfZHRfbWlzc19wdXR1KG91dCwgbGltaXQsICZhdCwgZS0+dGltZSk7CiAgICAgICAgc2hlbmdfZHRfbWlzc19wdXRzKG91dCwgbGltaXQsICZhdCwgIiBpZD0iKTsKICAgICAgICBzaGVuZ19kdF9taXNzX3B1dHgob3V0LCBsaW1pdCwgJmF0LCBlLT5lbnRyeV9pZCk7CiAgICAgICAgc2hlbmdfZHRfbWlzc19wdXRzKG91dCwgbGltaXQsICZhdCwgIiBjYWxsZXI9Iik7CiAgICAgICAgc2hlbmdfZHRfbWlzc19wdXR4KG91dCwgbGltaXQsICZhdCwgZS0+Y2FsbGVyKTsKICAgICAgICBzaGVuZ19kdF9taXNzX3B1dHMob3V0LCBsaW1pdCwgJmF0LCAiIGtleT0iKTsKICAgICAgICBmb3IgKHNpemVfdCBrID0gMDsgayArIDEgPCBzaXplb2YgZS0+a2V5ICYmIGUtPmtleVtrXSAmJiBhdCA8IGxpbWl0OyArK2spIHsKICAgICAgICAgICAgY29uc3QgdW5zaWduZWQgY2hhciBjID0gKHVuc2lnbmVkIGNoYXIpZS0+a2V5W2tdOwogICAgICAgICAgICBvdXRbYXQrK10gPSAoYyA+PSAweDIwICYmIGMgPCAweDdmKSA/IChjaGFyKWMgOiAnPyc7CiAgICAgICAgfQogICAgfQogICAgb3V0W2F0KytdID0gJ1xuJzsKICAgIG91dFthdF0gPSAnXDAnOwogICAgcmV0dXJuIGF0Owp9CgojZW5kaWYK
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// kern.unixnu_dt_miss (BootDiagExport.c): the last 64 properties a caller asked a device-tree entry for by name
+// (IORegistryEntry::getProperty(const char *)) and did not find. The XNU patch iokit-dt-property-miss-report.patch records
+// them in unixnu_dt_misses; this formats one line per entry, oldest first:
+//   <seq> t=<mach_absolute_time> id=0x<registry entry ID> caller=0x<unslid return address> key=<property name>
+// Host-tested by scripts/check-dt-miss-export-host.py.
+#ifndef SHENG_DT_MISS_EXPORT_H
+#define SHENG_DT_MISS_EXPORT_H
+#include <stddef.h>
+#include <stdint.h>
+
+enum {
+    SHENG_DT_MISS_RING = 64,
+    // The widest text (every field at its maximum, 64 keys of 31 bytes) is about 7.6 KB.
+    SHENG_DT_MISS_TEXT = 8192,
+};
+
+// Same layout as struct unixnu_dt_miss in the XNU patch (64 bytes; seq is 0 while a slot is being written).
+struct sheng_dt_miss {
+    uint32_t seq;
+    uint32_t reserved;
+    uint64_t entry_id;
+    uint64_t caller;
+    uint64_t time;
+    char key[32];
+};
+
+struct sheng_dt_miss_diag {
+    uint32_t seq;   // misses recorded since boot
+    uint64_t now;   // mach_absolute_time() when read
+    struct sheng_dt_miss ring[SHENG_DT_MISS_RING];
+};
+
+static inline void sheng_dt_miss_puts(char *out, size_t limit, size_t *at, const char *s)
+{
+    while (*s && *at < limit) {
+        out[(*at)++] = *s++;
+    }
+}
+
+static inline void sheng_dt_miss_putu(char *out, size_t limit, size_t *at, uint64_t value)
+{
+    char digits[24];
+    unsigned count = 0;
+    do {
+        digits[count++] = (char)('0' + (value % 10u));
+        value /= 10u;
+    } while (value != 0u);
+    while (count > 0 && *at < limit) {
+        out[(*at)++] = digits[--count];
+    }
+}
+
+static inline void sheng_dt_miss_putx(char *out, size_t limit, size_t *at, uint64_t value)
+{
+    static const char hex[] = "0123456789abcdef";
+    char digits[16];
+    unsigned count = 0;
+    sheng_dt_miss_puts(out, limit, at, "0x");
+    do {
+        digits[count++] = hex[value & 0xfu];
+        value >>= 4;
+    } while (value != 0u);
+    while (count > 0 && *at < limit) {
+        out[(*at)++] = digits[--count];
+    }
+}
+
+static inline size_t sheng_dt_miss_text(const struct sheng_dt_miss_diag *diag, char *out, size_t capacity)
+{
+#ifdef __cplusplus
+    static const struct sheng_dt_miss_diag none{};
+#else
+    static const struct sheng_dt_miss_diag none;
+#endif
+    const struct sheng_dt_miss_diag *d = diag ? diag : &none;
+    if (!out || capacity == 0) {
+        return 0;
+    }
+    if (capacity == 1) {
+        out[0] = '\0';
+        return 0;
+    }
+    const size_t limit = capacity - 2;
+    size_t at = 0;
+    // The entries still in the ring: the last min(seq, 64), counted, so a sequence near UINT32_MAX ends.
+    const uint32_t span = d->seq < SHENG_DT_MISS_RING ? d->seq : (uint32_t)SHENG_DT_MISS_RING;
+    uint32_t recorded = 0;
+    for (uint32_t i = 0; i < span; ++i) {
+        const uint32_t s = d->seq - span + 1u + i;
+        if (d->ring[(s - 1u) & (SHENG_DT_MISS_RING - 1u)].seq == s) {
+            ++recorded;
+        }
+    }
+    sheng_dt_miss_puts(out, limit, &at, "seq=");
+    sheng_dt_miss_putu(out, limit, &at, d->seq);
+    sheng_dt_miss_puts(out, limit, &at, " now=");
+    sheng_dt_miss_putu(out, limit, &at, d->now);
+    sheng_dt_miss_puts(out, limit, &at, " recorded=");
+    sheng_dt_miss_putu(out, limit, &at, recorded);
+    if (!recorded) {
+        sheng_dt_miss_puts(out, limit, &at, "\nnone");
+    }
+    for (uint32_t i = 0; i < span; ++i) {
+        const uint32_t s = d->seq - span + 1u + i;
+        const struct sheng_dt_miss *e = &d->ring[(s - 1u) & (SHENG_DT_MISS_RING - 1u)];
+        if (e->seq != s) {
+            continue;
+        }
+        sheng_dt_miss_puts(out, limit, &at, "\n");
+        sheng_dt_miss_putu(out, limit, &at, e->seq);
+        sheng_dt_miss_puts(out, limit, &at, " t=");
+        sheng_dt_miss_putu(out, limit, &at, e->time);
+        sheng_dt_miss_puts(out, limit, &at, " id=");
+        sheng_dt_miss_putx(out, limit, &at, e->entry_id);
+        sheng_dt_miss_puts(out, limit, &at, " caller=");
+        sheng_dt_miss_putx(out, limit, &at, e->caller);
+        sheng_dt_miss_puts(out, limit, &at, " key=");
+        for (size_t k = 0; k + 1 < sizeof e->key && e->key[k] && at < limit; ++k) {
+            const unsigned char c = (unsigned char)e->key[k];
+            out[at++] = (c >= 0x20 && c < 0x7f) ? (char)c : '?';
+        }
+    }
+    out[at++] = '\n';
+    out[at] = '\0';
+    return at;
+}
+
+#endif

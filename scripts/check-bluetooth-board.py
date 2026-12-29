@@ -1,1 +1,51 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJDb21waWxlIEJsdWV0b290aCBib2FyZCBpbnRlZ3JhdGlvbiB3aXRoIHRoZSBzZWxlY3RlZCBrZXJuZWwncyBDKysgY29tbWFuZC4iIiIKaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBoYXNobGliCmltcG9ydCBqc29uCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgc3VicHJvY2VzcwoKcm9vdD1QYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpwPWFyZ3BhcnNlLkFyZ3VtZW50UGFyc2VyKGRlc2NyaXB0aW9uPV9fZG9jX18pCnAuYWRkX2FyZ3VtZW50KCd0cmVlJyx0eXBlPVBhdGgpCnAuYWRkX2FyZ3VtZW50KCctLWV4dHJhLXNvdXJjZScsdHlwZT1QYXRoLGFjdGlvbj0nYXBwZW5kJyxkZWZhdWx0PVtdKQphPXAucGFyc2VfYXJncygpO3RyZWU9YS50cmVlLnJlc29sdmUoKTtvdXQ9cm9vdC8nZHJpdmVycy9RY2FCbHVldG9vdGgvb3V0L2JvYXJkLWNoZWNrJztvdXQubWtkaXIocGFyZW50cz1UcnVlLGV4aXN0X29rPVRydWUpCnBhdGg9dHJlZS8nYnVpbGQveG51L2lvcy1vYmovREVWRUxPUE1FTlRfQVJNNjRfQkNNMjgzNy9pb2tpdC9ERVZFTE9QTUVOVC9JT1BsYXRmb3JtRXhwZXJ0LmNwby5qc29uJwpyPWpzb24ubG9hZHMocGF0aC5yZWFkX3RleHQoKS5zdHJpcCgpLnJzdHJpcCgnLCcpKQpzb3VyY2VzPVtyb290LydwYWNrYWdlL1dpZmlQcm9iZS5jcHAnXQpmb3Igc3RlbSBpbiAoJ0JsdWV0b290aFByb2JlLmNwcCcsKToKICAgIGlmIChyb290LydwYWNrYWdlJy9zdGVtKS5leGlzdHMoKTpzb3VyY2VzLmFwcGVuZChyb290LydwYWNrYWdlJy9zdGVtKQpzb3VyY2VzICs9IFtzLnJlc29sdmUoKSBmb3IgcyBpbiBhLmV4dHJhX3NvdXJjZV0KcmVwb3J0PXt9CmZvciBzb3VyY2UgaW4gc291cmNlczoKICAgIG5hbWU9c291cmNlLm5hbWU7b2JqPW91dC8oc291cmNlLnN0ZW0rJy5vJyk7Y2M9W107YXJncz1yWydhcmd1bWVudHMnXTtpPTAKICAgIGlmIHNvdXJjZS5zdWZmaXg9PScuYyc6CiAgICAgICAgcmVjb3JkZWQ9dHJlZS8nYnVpbGQvc2hlbmctc291cmNlLXN0b3JhZ2UnLyhzb3VyY2Uuc3RlbSsnLmNvbW1hbmQuanNvbicpCiAgICAgICAgaWYgbm90IHJlY29yZGVkLmV4aXN0cygpOnJlY29yZGVkPXRyZWUvJ2J1aWxkL3NoZW5nLXNvdXJjZS1zdG9yYWdlL0Jvb3REaWFnRXhwb3J0LmNvbW1hbmQuanNvbicKICAgICAgICBjYz1qc29uLmxvYWRzKHJlY29yZGVkLnJlYWRfdGV4dCgpKTtjY1tjYy5pbmRleCgnLXhjJykrMV09c3RyKHNvdXJjZSk7Y2NbY2MuaW5kZXgoJy1vJykrMV09c3RyKG9iaikKICAgICAgICBpZiAnLU1GJyBpbiBjYzpjY1tjYy5pbmRleCgnLU1GJykrMV09c3RyKG9iai53aXRoX3N1ZmZpeCgnLmQnKSkKICAgICAgICBic2Q9dHJlZS8nYnVpbGQveG51L2lvcy1vYmovREVWRUxPUE1FTlRfQVJNNjRfQkNNMjgzNy9ic2QvREVWRUxPUE1FTlQva2Vybl9leGVjLm8uanNvbicKICAgICAgICBjd2Q9anNvbi5sb2FkcygnWycrYnNkLnJlYWRfdGV4dCgpLnN0cmlwKCkucnN0cmlwKCcsJykrJ10nKVswXVsnZGlyZWN0b3J5J107aT1sZW4oYXJncykKICAgIGVsc2U6Y3dkPXJbJ2RpcmVjdG9yeSddCiAgICB3aGlsZSBpPGxlbihhcmdzKToKICAgICAgICB2PWFyZ3NbaV0KICAgICAgICBpZiB2PT1yWydmaWxlJ106Y2MuYXBwZW5kKHN0cihzb3VyY2UpKQogICAgICAgIGVsaWYgdj09Jy1vJzpjYys9Wyctbycsc3RyKG9iaildO2krPTEKICAgICAgICBlbGlmIHYgaW4gKCctTUYnLCctTVQnLCctTUonKTppKz0xCiAgICAgICAgZWxpZiB2PT0nLVhjbGFuZycgYW5kIGFyZ3NbaSsxXS5zdGFydHN3aXRoKCctVycpOmkrPTEKICAgICAgICBlbGlmIG5vdCB2LnN0YXJ0c3dpdGgoJy1XJyk6Y2MuYXBwZW5kKHYpCiAgICAgICAgaSs9MQogICAgY2MrPVsnLVdhbGwnLCctV2V4dHJhJywnLVdlcnJvcicsJy1Xbm8tdW51c2VkLXBhcmFtZXRlcicsJy1Xbm8tdW5uZWNlc3NhcnktdmlydHVhbC1zcGVjaWZpZXInLCctV25vLWM5OS1kZXNpZ25hdG9yJywKICAgICAgICAgJy1Xbm8tcmVvcmRlci1pbml0LWxpc3QnLCctV25vLWRlcHJlY2F0ZWQtZW51bS1lbnVtLWNvbnZlcnNpb24nXQogICAgZm9yIGQgaW4gKHNvdXJjZS5wYXJlbnQscm9vdC8ncGFja2FnZScscm9vdC8nZHJpdmVycy9BdGgxMmtXaWZpL2luY2x1ZGUnLHJvb3QvJ2RyaXZlcnMvUWNhQmx1ZXRvb3RoL2luY2x1ZGUnLAogICAgICAgICAgICAgIHJvb3QucGFyZW50LydVbmlYTlUvZHJpdmVycy9RY29tR2VuaVNwaScscm9vdC8nZHJpdmVycy9TaGVuZ05vdmF0ZWtUb3VjaCcsCiAgICAgICAgICAgICAgcm9vdC5wYXJlbnQvJ1VuaVhOVS1zbTg1NTAtY29tbW9uL2tpdHMvU204NTUwUGxhdGZvcm0nLHJvb3QucGFyZW50LydVbmlYTlUva2l0cy9Bcm1TbW11NEsnLHRyZWUvJy5jYWNoZS94bnUtd29yay9vc2ZtaycpOgogICAgICAgIGNjKz1bJy1JJyxzdHIoZCldCiAgICAob3V0Lyhzb3VyY2Uuc3RlbSsnLmNvbW1hbmQuanNvbicpKS53cml0ZV90ZXh0KGpzb24uZHVtcHMoY2MsaW5kZW50PTIpKydcbicpCiAgICByZXN1bHQ9c3VicHJvY2Vzcy5ydW4oY2MsY3dkPWN3ZCxjYXB0dXJlX291dHB1dD1UcnVlLHRleHQ9VHJ1ZSkKICAgIChvdXQvKHNvdXJjZS5zdGVtKycubG9nJykpLndyaXRlX3RleHQocmVzdWx0LnN0ZG91dCtyZXN1bHQuc3RkZXJyKQogICAgaWYgcmVzdWx0LnJldHVybmNvZGU6cmFpc2UgU3lzdGVtRXhpdChyZXN1bHQuc3Rkb3V0K3Jlc3VsdC5zdGRlcnIpCiAgICByZXBvcnRbbmFtZV09ZGljdChzb3VyY2Vfc2hhMjU2PWhhc2hsaWIuc2hhMjU2KHNvdXJjZS5yZWFkX2J5dGVzKCkpLmhleGRpZ2VzdCgpLG9iamVjdF9zaGEyNTY9aGFzaGxpYi5zaGEyNTYob2JqLnJlYWRfYnl0ZXMoKSkuaGV4ZGlnZXN0KCkpCihvdXQvJ3JlcG9ydC5qc29uJykud3JpdGVfdGV4dChqc29uLmR1bXBzKGRpY3QocGFzc2VkPVRydWUsaGFyZHdhcmVfdmVyaWZpZWQ9RmFsc2UscmVjb3JkPXN0cihwYXRoKSxzb3VyY2VzPXJlcG9ydCksaW5kZW50PTIpKydcbicpCnByaW50KCdQQVNTOiBCbHVldG9vdGggYm9hcmQgYW5kIFdpLUZpIHNoYXJlZC1wb3dlciBhcm02NGUgY29tcGlsZScpCg==
+#!/usr/bin/env python3
+"""Compile Bluetooth board integration with the selected kernel's C++ command."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import subprocess
+
+root=Path(__file__).resolve().parents[1]
+p=argparse.ArgumentParser(description=__doc__)
+p.add_argument('tree',type=Path)
+p.add_argument('--extra-source',type=Path,action='append',default=[])
+a=p.parse_args();tree=a.tree.resolve();out=root/'drivers/QcaBluetooth/out/board-check';out.mkdir(parents=True,exist_ok=True)
+path=tree/'build/xnu/ios-obj/DEVELOPMENT_ARM64_BCM2837/iokit/DEVELOPMENT/IOPlatformExpert.cpo.json'
+r=json.loads(path.read_text().strip().rstrip(','))
+sources=[root/'package/WifiProbe.cpp']
+for stem in ('BluetoothProbe.cpp',):
+    if (root/'package'/stem).exists():sources.append(root/'package'/stem)
+sources += [s.resolve() for s in a.extra_source]
+report={}
+for source in sources:
+    name=source.name;obj=out/(source.stem+'.o');cc=[];args=r['arguments'];i=0
+    if source.suffix=='.c':
+        recorded=tree/'build/sheng-source-storage'/(source.stem+'.command.json')
+        if not recorded.exists():recorded=tree/'build/sheng-source-storage/BootDiagExport.command.json'
+        cc=json.loads(recorded.read_text());cc[cc.index('-xc')+1]=str(source);cc[cc.index('-o')+1]=str(obj)
+        if '-MF' in cc:cc[cc.index('-MF')+1]=str(obj.with_suffix('.d'))
+        bsd=tree/'build/xnu/ios-obj/DEVELOPMENT_ARM64_BCM2837/bsd/DEVELOPMENT/kern_exec.o.json'
+        cwd=json.loads('['+bsd.read_text().strip().rstrip(',')+']')[0]['directory'];i=len(args)
+    else:cwd=r['directory']
+    while i<len(args):
+        v=args[i]
+        if v==r['file']:cc.append(str(source))
+        elif v=='-o':cc+=['-o',str(obj)];i+=1
+        elif v in ('-MF','-MT','-MJ'):i+=1
+        elif v=='-Xclang' and args[i+1].startswith('-W'):i+=1
+        elif not v.startswith('-W'):cc.append(v)
+        i+=1
+    cc+=['-Wall','-Wextra','-Werror','-Wno-unused-parameter','-Wno-unnecessary-virtual-specifier','-Wno-c99-designator',
+         '-Wno-reorder-init-list','-Wno-deprecated-enum-enum-conversion']
+    for d in (source.parent,root/'package',root/'drivers/Ath12kWifi/include',root/'drivers/QcaBluetooth/include',
+              root.parent/'UniXNU/drivers/QcomGeniSpi',root/'drivers/ShengNovatekTouch',
+              root.parent/'UniXNU-sm8550-common/kits/Sm8550Platform',root.parent/'UniXNU/kits/ArmSmmu4K',tree/'.cache/xnu-work/osfmk'):
+        cc+=['-I',str(d)]
+    (out/(source.stem+'.command.json')).write_text(json.dumps(cc,indent=2)+'\n')
+    result=subprocess.run(cc,cwd=cwd,capture_output=True,text=True)
+    (out/(source.stem+'.log')).write_text(result.stdout+result.stderr)
+    if result.returncode:raise SystemExit(result.stdout+result.stderr)
+    report[name]=dict(source_sha256=hashlib.sha256(source.read_bytes()).hexdigest(),object_sha256=hashlib.sha256(obj.read_bytes()).hexdigest())
+(out/'report.json').write_text(json.dumps(dict(passed=True,hardware_verified=False,record=str(path),sources=report),indent=2)+'\n')
+print('PASS: Bluetooth board and Wi-Fi shared-power arm64e compile')

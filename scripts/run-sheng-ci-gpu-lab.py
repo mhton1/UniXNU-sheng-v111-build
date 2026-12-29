@@ -1,1 +1,106 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJXYWl0IGZvciBhIGtlcm5lbCBidWlsZCwgY29tYmluZSBpdCB3aXRoIGEgcHJlcGFyZWQgR1BVIGxhYiwgdGhlbiBjb2xsZWN0IHRoZSB0aW1lZCBkZXZpY2UgcnVuLiIiIgppbXBvcnQgYXJncGFyc2UKaW1wb3J0IGpzb24KaW1wb3J0IG9zCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgc3RydWN0CmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCBzeXMKaW1wb3J0IHRlbXBmaWxlCmltcG9ydCB0aW1lCmltcG9ydCB0b21sbGliCgpERVZJQ0UgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpDT1JFID0gKERFVklDRSAvIHRvbWxsaWIubG9hZHMoKERFVklDRSAvICdib2FyZC50b21sJykucmVhZF90ZXh0KCkpWydwYWNrYWdlJ11bJ3VuaXhudSddKS5yZXNvbHZlKCkKCgpkZWYgcnVuKCpjb21tYW5kLCAqKmt3YXJncyk6CiAgICByZXR1cm4gc3VicHJvY2Vzcy5ydW4oW3N0cih2YWx1ZSkgZm9yIHZhbHVlIGluIGNvbW1hbmRdLCBjaGVjaz1UcnVlLCAqKmt3YXJncykKCgpkZWYgZXh0cmFjdF9rZXJuZWwoaW1hZ2UsIG91dHB1dCwgd29yaywgcG9saWN5PU5vbmUpOgogICAgc3lzLnBhdGguaW5zZXJ0KDAsIHN0cihDT1JFIC8gJ3NjcmlwdHMnKSkKICAgIGZyb20gdW5peG51IGltcG9ydCByYW1kaXNrCiAgICB3aXRoIGltYWdlLm9wZW4oJ3JiJykgYXMgc291cmNlOgogICAgICAgIGhlYWRlciA9IHNvdXJjZS5yZWFkKDQ4KQogICAgICAgIGlmIGxlbihoZWFkZXIpICE9IDQ4IG9yIGhlYWRlcls6OF0gIT0gYidBTkRST0lEISc6CiAgICAgICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoJ3JlcXVpcmUgYW4gQW5kcm9pZCBib290IGltYWdlJykKICAgICAgICBrZXJuZWwsIF8sIHNpemUsIF8sIF8sIF8sIF8sIHBhZ2UsIHZlcnNpb24sIF8gPSBzdHJ1Y3QudW5wYWNrX2Zyb20oJzwxMEknLCBoZWFkZXIsIDgpCiAgICAgICAgaWYgdmVyc2lvbiBvciBwYWdlIDwgMjA0OCBvciBwYWdlICYgKHBhZ2UgLSAxKToKICAgICAgICAgICAgcmFpc2UgVmFsdWVFcnJvcigncmVxdWlyZSBhIGhlYWRlci12MCBzaGVuZyBpbWFnZScpCiAgICAgICAgc291cmNlLnNlZWsocGFnZSArIChrZXJuZWwgKyBwYWdlIC0gMSkgLy8gcGFnZSAqIHBhZ2UpCiAgICAgICAgcGF5bG9hZCA9IHdvcmsgLyAncGF5bG9hZC5pbWcnCiAgICAgICAgd2l0aCBwYXlsb2FkLm9wZW4oJ3diJykgYXMgdGFyZ2V0OgogICAgICAgICAgICBsZWZ0ID0gc2l6ZQogICAgICAgICAgICB3aGlsZSBsZWZ0OgogICAgICAgICAgICAgICAgZGF0YSA9IHNvdXJjZS5yZWFkKG1pbihsZWZ0LCA4ICogMTAyNCAqIDEwMjQpKQogICAgICAgICAgICAgICAgaWYgbm90IGRhdGE6CiAgICAgICAgICAgICAgICAgICAgcmFpc2UgVmFsdWVFcnJvcigndHJ1bmNhdGVkIHBheWxvYWQnKQogICAgICAgICAgICAgICAgdGFyZ2V0LndyaXRlKGRhdGEpCiAgICAgICAgICAgICAgICBsZWZ0IC09IGxlbihkYXRhKQogICAgaWYgcmFtZGlzay5wYWNrZWQocGF5bG9hZCk6CiAgICAgICAgZGVjb2RlZCA9IHdvcmsgLyAnZGVjb2RlZC5pbWcnCiAgICAgICAgcmFtZGlzay5kZWNvZGUocGF5bG9hZCwgZGVjb2RlZCwgQ09SRSkKICAgICAgICBwYXlsb2FkID0gZGVjb2RlZAogICAgcnVuKCdtY29weScsICctaScsIHBheWxvYWQsICc6Oi9FRkkvVW5pWE5VL1BheWxvYWRzL2tlcm5lbC5tYWNobycsIG91dHB1dCkKICAgIGlmIHBvbGljeSBpcyBub3QgTm9uZToKICAgICAgICBydW4oJ21jb3B5JywgJy1pJywgcGF5bG9hZCwgJzo6L0VGSS9VbmlYTlUvUGF5bG9hZHMva2VybmVsLm1hY2hvLnZyb290JywgcG9saWN5KQoKCmRlZiBtYWluKCk6CiAgICBwYXJzZXIgPSBhcmdwYXJzZS5Bcmd1bWVudFBhcnNlcihkZXNjcmlwdGlvbj1fX2RvY19fKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgncnVuJywgdHlwZT1pbnQpCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCctLXJlcG9zaXRvcnknLCBkZWZhdWx0PSdycG9uZWF3YS9VbmlYTlUtc2hlbmcnKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgnLS1iYXNlJywgdHlwZT1QYXRoLCByZXF1aXJlZD1UcnVlLCBoZWxwPSdwcmVwYXJlZCBHUFUgaW1hZ2Ugd2l0aCB0aGUgc2VsZWN0ZWQgcGx1Z2luLCB0b29scyBhbmQgcHJlc2VydmVkIERhdGEnKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgnLS1yZWFkZXInLCB0eXBlPVBhdGgsIHJlcXVpcmVkPVRydWUpCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCctLW91dHB1dCcsIHR5cGU9UGF0aCwgcmVxdWlyZWQ9VHJ1ZSkKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJy0tYnVpbGQtdGltZW91dCcsIHR5cGU9aW50LCBkZWZhdWx0PTIxNjAwKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgnLS1kZXZpY2UtdGltZW91dCcsIHR5cGU9aW50LCBkZWZhdWx0PTc1MDApCiAgICBhcmdzID0gcGFyc2VyLnBhcnNlX2FyZ3MoKQogICAgaWYgbm90IGFyZ3MuYmFzZS5pc19maWxlKCkgb3Igbm90IGFyZ3MucmVhZGVyLmlzX2ZpbGUoKSBvciBhcmdzLmJ1aWxkX3RpbWVvdXQgPD0gMCBvciBhcmdzLmRldmljZV90aW1lb3V0IDw9IDA6CiAgICAgICAgcGFyc2VyLmVycm9yKCdyZXF1aXJlIGV4aXN0aW5nIGJhc2UgYW5kIHJlYWRlciBpbWFnZXMgYW5kIHBvc2l0aXZlIHRpbWVvdXRzJykKICAgIGFyZ3Mub3V0cHV0Lm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSwgbW9kZT0wbzcwMCkKICAgIGlmIGFyZ3Mub3V0cHV0LnN0YXQoKS5zdF9tb2RlICYgMG8wNzc6CiAgICAgICAgcGFyc2VyLmVycm9yKCdvdXRwdXQgZGlyZWN0b3J5IG11c3QgYmUgcHJpdmF0ZSwgbW9kZSAwNzAwJykKICAgIGVuZCwgcHJldmlvdXMgPSB0aW1lLm1vbm90b25pYygpICsgYXJncy5idWlsZF90aW1lb3V0LCBOb25lCiAgICB3aGlsZSBUcnVlOgogICAgICAgIHN0YXR1cyA9IGpzb24ubG9hZHMoc3VicHJvY2Vzcy5jaGVja19vdXRwdXQoWydnaCcsICdydW4nLCAndmlldycsIHN0cihhcmdzLnJ1biksICctLXJlcG8nLCBhcmdzLnJlcG9zaXRvcnksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAnLS1qc29uJywgJ3N0YXR1cyxjb25jbHVzaW9uLGhlYWRTaGEnXSkpCiAgICAgICAgaWYgc3RhdHVzICE9IHByZXZpb3VzOgogICAgICAgICAgICBwcmludChqc29uLmR1bXBzKHN0YXR1cyksIGZsdXNoPVRydWUpCiAgICAgICAgICAgIHByZXZpb3VzID0gc3RhdHVzCiAgICAgICAgaWYgc3RhdHVzWydzdGF0dXMnXSA9PSAnY29tcGxldGVkJzoKICAgICAgICAgICAgaWYgc3RhdHVzWydjb25jbHVzaW9uJ10gIT0gJ3N1Y2Nlc3MnOgogICAgICAgICAgICAgICAgcmFpc2UgU3lzdGVtRXhpdCgna2VybmVsIGJ1aWxkIGVuZGVkOiAnICsgc3RhdHVzWydjb25jbHVzaW9uJ10pCiAgICAgICAgICAgIGJyZWFrCiAgICAgICAgaWYgdGltZS5tb25vdG9uaWMoKSA+PSBlbmQ6CiAgICAgICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoJ2tlcm5lbCBidWlsZCB3YWl0IHRpbWVkIG91dCcpCiAgICAgICAgdGltZS5zbGVlcCgzMCkKICAgIGlucHV0cyA9IGFyZ3Mub3V0cHV0IC8gJ2NpJwogICAgY29tbWFuZCA9IFtzeXMuZXhlY3V0YWJsZSwgQ09SRSAvICdzY3JpcHRzL2ZldGNoLWFjdGlvbnMtYXJ0aWZhY3QucHknLCBhcmdzLnJlcG9zaXRvcnksIGFyZ3MucnVuLAogICAgICAgICAgICAgICAnc2hlbmctbWFjb3MtMjcnLCBpbnB1dHNdCiAgICBmb3IgbmFtZSBpbiAoJ2Jvb3QuaW1nJywgJ3BhY2thZ2UubWFuaWZlc3QuanNvbicpOgogICAgICAgIGlmIG5vdCAoaW5wdXRzIC8gbmFtZSkuZXhpc3RzKCk6CiAgICAgICAgICAgIGNvbW1hbmQgKz0gWyctLWZpbGUnLCBuYW1lXQogICAgaWYgJy0tZmlsZScgaW4gY29tbWFuZDoKICAgICAgICBydW4oKmNvbW1hbmQpCiAgICBpbWFnZSA9IGFyZ3Mub3V0cHV0IC8gJ2Jvb3QuaW1nJwogICAgaWYgbm90IGltYWdlLmV4aXN0cygpOgogICAgICAgIHdpdGggdGVtcGZpbGUuVGVtcG9yYXJ5RGlyZWN0b3J5KHByZWZpeD0na2VybmVsLScsIGRpcj1hcmdzLm91dHB1dCkgYXMgZGlyZWN0b3J5OgogICAgICAgICAgICB3b3JrID0gUGF0aChkaXJlY3RvcnkpCiAgICAgICAgICAgIGtlcm5lbCA9IHdvcmsgLyAna2VybmVsLm1hY2hvJwogICAgICAgICAgICBwb2xpY3kgPSB3b3JrIC8gJ3Jvb3QtcG9saWNpZXMuYmluJwogICAgICAgICAgICBleHRyYWN0X2tlcm5lbChpbnB1dHMgLyAnYm9vdC5pbWcnLCBrZXJuZWwsIHdvcmssIHBvbGljeSkKICAgICAgICAgICAgcnVuKHN5cy5leGVjdXRhYmxlLCBERVZJQ0UgLyAnc2NyaXB0cy9yZXBhY2stc2hlbmctYm9vdC5weScsIGFyZ3MuYmFzZSwgaW1hZ2UsCiAgICAgICAgICAgICAgICAnLS1wYXlsb2FkLWZpbGUnLCBzdHIoa2VybmVsKSArICc9RUZJL1VuaVhOVS9QYXlsb2Fkcy9rZXJuZWwubWFjaG8nLAogICAgICAgICAgICAgICAgJy0tcGF5bG9hZC1maWxlJywgc3RyKHBvbGljeSkgKyAnPUVGSS9VbmlYTlUvUGF5bG9hZHMva2VybmVsLm1hY2hvLnZyb290JywgJy0tcmVtb3ZlLWFyZycsICdkYXRhLXJlc2V0JykKICAgIChhcmdzLm91dHB1dCAvICdzb3VyY2VzLmpzb24nKS53cml0ZV90ZXh0KGpzb24uZHVtcHMoZGljdChyZXBvc2l0b3J5PWFyZ3MucmVwb3NpdG9yeSwgcnVuPWFyZ3MucnVuLAogICAgICAgIGRldmljZV9jb21taXQ9c3RhdHVzWydoZWFkU2hhJ10sIGdwdV9iYXNlPXN0cihhcmdzLmJhc2UucmVzb2x2ZSgpKSwgcHJlc2VydmVfZGF0YT1UcnVlKSwgaW5kZW50PTIpICsgJ1xuJykKICAgIGVudmlyb25tZW50ID0gZGljdChvcy5lbnZpcm9uLCBSRUFERVI9c3RyKGFyZ3MucmVhZGVyLnJlc29sdmUoKSksIE9VVD1zdHIoKGFyZ3Mub3V0cHV0IC8gJ2xvZ3MnKS5yZXNvbHZlKCkpKQogICAgZW52aXJvbm1lbnQucG9wKCdVU0VSREFUQScsIE5vbmUpCiAgICBydW4oREVWSUNFIC8gJ3NjcmlwdHMvcnVuLXNoZW5nLXVuYXR0ZW5kZWQuc2gnLCBpbWFnZSwgYXJncy5kZXZpY2VfdGltZW91dCwgZW52PWVudmlyb25tZW50KQoKCmlmIF9fbmFtZV9fID09ICdfX21haW5fXyc6CiAgICBtYWluKCkK
+#!/usr/bin/env python3
+"""Wait for a kernel build, combine it with a prepared GPU lab, then collect the timed device run."""
+import argparse
+import json
+import os
+from pathlib import Path
+import struct
+import subprocess
+import sys
+import tempfile
+import time
+import tomllib
+
+DEVICE = Path(__file__).resolve().parents[1]
+CORE = (DEVICE / tomllib.loads((DEVICE / 'board.toml').read_text())['package']['unixnu']).resolve()
+
+
+def run(*command, **kwargs):
+    return subprocess.run([str(value) for value in command], check=True, **kwargs)
+
+
+def extract_kernel(image, output, work, policy=None):
+    sys.path.insert(0, str(CORE / 'scripts'))
+    from unixnu import ramdisk
+    with image.open('rb') as source:
+        header = source.read(48)
+        if len(header) != 48 or header[:8] != b'ANDROID!':
+            raise ValueError('require an Android boot image')
+        kernel, _, size, _, _, _, _, page, version, _ = struct.unpack_from('<10I', header, 8)
+        if version or page < 2048 or page & (page - 1):
+            raise ValueError('require a header-v0 sheng image')
+        source.seek(page + (kernel + page - 1) // page * page)
+        payload = work / 'payload.img'
+        with payload.open('wb') as target:
+            left = size
+            while left:
+                data = source.read(min(left, 8 * 1024 * 1024))
+                if not data:
+                    raise ValueError('truncated payload')
+                target.write(data)
+                left -= len(data)
+    if ramdisk.packed(payload):
+        decoded = work / 'decoded.img'
+        ramdisk.decode(payload, decoded, CORE)
+        payload = decoded
+    run('mcopy', '-i', payload, '::/EFI/UniXNU/Payloads/kernel.macho', output)
+    if policy is not None:
+        run('mcopy', '-i', payload, '::/EFI/UniXNU/Payloads/kernel.macho.vroot', policy)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('run', type=int)
+    parser.add_argument('--repository', default='rponeawa/UniXNU-sheng')
+    parser.add_argument('--base', type=Path, required=True, help='prepared GPU image with the selected plugin, tools and preserved Data')
+    parser.add_argument('--reader', type=Path, required=True)
+    parser.add_argument('--output', type=Path, required=True)
+    parser.add_argument('--build-timeout', type=int, default=21600)
+    parser.add_argument('--device-timeout', type=int, default=7500)
+    args = parser.parse_args()
+    if not args.base.is_file() or not args.reader.is_file() or args.build_timeout <= 0 or args.device_timeout <= 0:
+        parser.error('require existing base and reader images and positive timeouts')
+    args.output.mkdir(parents=True, exist_ok=True, mode=0o700)
+    if args.output.stat().st_mode & 0o077:
+        parser.error('output directory must be private, mode 0700')
+    end, previous = time.monotonic() + args.build_timeout, None
+    while True:
+        status = json.loads(subprocess.check_output(['gh', 'run', 'view', str(args.run), '--repo', args.repository,
+                                                    '--json', 'status,conclusion,headSha']))
+        if status != previous:
+            print(json.dumps(status), flush=True)
+            previous = status
+        if status['status'] == 'completed':
+            if status['conclusion'] != 'success':
+                raise SystemExit('kernel build ended: ' + status['conclusion'])
+            break
+        if time.monotonic() >= end:
+            raise SystemExit('kernel build wait timed out')
+        time.sleep(30)
+    inputs = args.output / 'ci'
+    command = [sys.executable, CORE / 'scripts/fetch-actions-artifact.py', args.repository, args.run,
+               'sheng-macos-27', inputs]
+    for name in ('boot.img', 'package.manifest.json'):
+        if not (inputs / name).exists():
+            command += ['--file', name]
+    if '--file' in command:
+        run(*command)
+    image = args.output / 'boot.img'
+    if not image.exists():
+        with tempfile.TemporaryDirectory(prefix='kernel-', dir=args.output) as directory:
+            work = Path(directory)
+            kernel = work / 'kernel.macho'
+            policy = work / 'root-policies.bin'
+            extract_kernel(inputs / 'boot.img', kernel, work, policy)
+            run(sys.executable, DEVICE / 'scripts/repack-sheng-boot.py', args.base, image,
+                '--payload-file', str(kernel) + '=EFI/UniXNU/Payloads/kernel.macho',
+                '--payload-file', str(policy) + '=EFI/UniXNU/Payloads/kernel.macho.vroot', '--remove-arg', 'data-reset')
+    (args.output / 'sources.json').write_text(json.dumps(dict(repository=args.repository, run=args.run,
+        device_commit=status['headSha'], gpu_base=str(args.base.resolve()), preserve_data=True), indent=2) + '\n')
+    environment = dict(os.environ, READER=str(args.reader.resolve()), OUT=str((args.output / 'logs').resolve()))
+    environment.pop('USERDATA', None)
+    run(DEVICE / 'scripts/run-sheng-unattended.sh', image, args.device_timeout, env=environment)
+
+
+if __name__ == '__main__':
+    main()

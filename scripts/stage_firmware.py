@@ -1,1 +1,56 @@
-IyBTUERYLUxpY2Vuc2UtSWRlbnRpZmllcjogQlNELTItQ2xhdXNlLVBhdGVudAoiIiJTdGFnZSBvbmUgZGV2aWNlIGZpcm13YXJlIGZpbGUgZm9yIHRoZSBEYXRhIGFkZG9uLCB1bmRlciB0aGUgcGF0aCBhIGtlcm5lbCBwcm9iZSByZWFkcyBpdCBmcm9tLiBUaGUgZmlsZSBpcyBhbiBlbnRyeSBvZgpwcm9wcmlldGFyeS1maWxlcy50eHQsIGV4dHJhY3RlZCBiZWZvcmVoYW5kIGJ5IHNjcmlwdHMvZXh0cmFjdC1maWxlcy5weSBpbnRvIC5jYWNoZS9maXJtd2FyZS8gKGl0IG5ldmVyIGVudGVycyBhIHJlcG9zaXRvcnkpOyBzdGFnZQpvbmx5IGNoZWNrcyBpdCBhZ2FpbnN0IGl0cyBTSEEtMjU2IGFuZCBjb3BpZXMgaXQuIFRoZSBwcm9iZSBuYW1lcyBpdHMgcGF0aCBpbiBvbmUgbGluZSBvZiB0aGUgZm9ybQpjb25zdCBjaGFyIE5BTUVbXSA9ICIvcHJpdmF0ZS92YXIvbmdwdS88cHJlZml4Pi88ZmlsZT4iOyBhbmQgdGhlIERhdGEgYWRkb24gaXMgbW91bnRlZCBhdCAvcHJpdmF0ZS92YXIvbmdwdS4gT1VUUFVUIGdldHMgPHByZWZpeD4vCmFuZCByZXBvcnQuanNvbi4gVGhlIGNhbGxlcnMgYXJlIHRoZSBzdGFnZS0qLWZpcm13YXJlLnB5IHNjcmlwdHMgb2YgYm9hcmQudG9tbCdzIGZpcm13YXJlX3Rvb2xzLiIiIgppbXBvcnQgaGFzaGxpYgppbXBvcnQganNvbgppbXBvcnQgb3MKaW1wb3J0IHJlCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdCgoKZGVmIHN0YWdlKHNlY3Rpb24sIHByb2JlLCBjb25zdGFudCwgb3V0cHV0LCBzb3VyY2U9Tm9uZSwgbGFiZWw9J2Zpcm13YXJlJyk6CiAgICAiIiJTdGFnZXMgdGhlIHNpbmdsZSBlbnRyeSBvZiBwcm9wcmlldGFyeS1maWxlcy50eHQncyBzZWN0aW9uIHdob3NlIGZpbGUgbmFtZSBpcyB0aGUgb25lIGNvbnN0YW50IG5hbWVzIGluIHByb2JlIChhIHBhdGgKICAgIHJlbGF0aXZlIHRvIHRoZSByZXBvc2l0b3J5KSBpbnRvIG91dHB1dCwgZnJvbSBzb3VyY2UgKGRlZmF1bHQgLmNhY2hlL2Zpcm13YXJlKSwgYW5kIHByaW50cyAnU3RhZ2VkIDxsYWJlbD46IDxmaWxlPicuIiIiCiAgICBzb3VyY2UgPSBQYXRoKHNvdXJjZSkgaWYgc291cmNlIGVsc2UgUk9PVCAvICcuY2FjaGUvZmlybXdhcmUnCiAgICBmb3VuZCA9IHJlLnNlYXJjaChyJ15jb25zdCBjaGFyICcgKyByZS5lc2NhcGUoY29uc3RhbnQpICsgcidcW1xdID0gIi9wcml2YXRlL3Zhci9uZ3B1LyhbXiJdKykiOyQnLCAoUk9PVCAvIHByb2JlKS5yZWFkX3RleHQoKSwgcmUuTSkKICAgIGlmIG5vdCBmb3VuZDoKICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KGYne3Byb2JlfSBoYXMgbm8gbGluZSBjb25zdCBjaGFyIHtjb25zdGFudH1bXSA9ICIvcHJpdmF0ZS92YXIvbmdwdS8uLi4iOycpCiAgICBwcmVmaXgsIG5hbWUgPSBmb3VuZC5ncm91cCgxKS5yc3BsaXQoJy8nLCAxKQogICAgaGVhZGluZywgZW50cmllcyA9ICcnLCB7fQogICAgZm9yIGxpbmUgaW4gKFJPT1QgLyAncHJvcHJpZXRhcnktZmlsZXMudHh0JykucmVhZF90ZXh0KCkuc3BsaXRsaW5lcygpOgogICAgICAgIHRleHQgPSBsaW5lLnN0cmlwKCkKICAgICAgICBpZiB0ZXh0LnN0YXJ0c3dpdGgoJyMnKToKICAgICAgICAgICAgaGVhZGluZyA9IHRleHQubHN0cmlwKCcjICcpLnN0cmlwKCkgb3IgaGVhZGluZwogICAgICAgIGVsaWYgdGV4dCBhbmQgbm90IHRleHQuc3RhcnRzd2l0aCgnQCcpIGFuZCBoZWFkaW5nID09IHNlY3Rpb246CiAgICAgICAgICAgIGtleSwgXywgZGlnZXN0ID0gdGV4dC5wYXJ0aXRpb24oJ3wnKQogICAgICAgICAgICBlbnRyaWVzW2tleS5sc3RyaXAoJy0nKV0gPSBkaWdlc3QKICAgIG1hdGNoZXMgPSBba2V5IGZvciBrZXkgaW4gZW50cmllcyBpZiBrZXkucnNwbGl0KCcvJywgMSlbLTFdID09IG5hbWVdCiAgICBpZiBsZW4obWF0Y2hlcykgIT0gMToKICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KGYncHJvcHJpZXRhcnktZmlsZXMudHh0IGhhcyBubyBzaW5nbGUge3NlY3Rpb259IGVudHJ5IGZvciB7bmFtZX0nKQogICAga2V5ID0gbWF0Y2hlc1swXQogICAgZXh0cmFjdGVkID0gc291cmNlIC8ga2V5CiAgICBvdXQgPSBQYXRoKG91dHB1dCkucmVzb2x2ZSgpCiAgICAob3V0IC8gJ3JlcG9ydC5qc29uJykudW5saW5rKG1pc3Npbmdfb2s9VHJ1ZSkKICAgIGRlc3RpbmF0aW9uID0gb3V0IC8gcHJlZml4CiAgICBkZXN0aW5hdGlvbi5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCiAgICBpZiBub3QgZXh0cmFjdGVkLmlzX2ZpbGUoKToKICAgICAgICBpZiBvcy5lbnZpcm9uLmdldCgnVU5JWE5VX0FMTE9XX01JU1NJTkdfRklSTVdBUkUnKSA9PSAnMSc6CiAgICAgICAgICAgIChvdXQgLyAncmVwb3J0Lmpzb24nKS53cml0ZV90ZXh0KGpzb24uZHVtcHMoZGljdCgKICAgICAgICAgICAgICAgIHN0YWdlZD1GYWxzZSwgc2tpcHBlZF9yZWFzb249J3Byb3ByaWV0YXJ5IGZpcm13YXJlIG5vdCBwcm92aWRlZCcsCiAgICAgICAgICAgICAgICBmaXJtd2FyZV9wcmVmaXg9cHJlZml4LCBkaXJlY3Rvcnk9cHJlZml4LCBmaWxlPWtleSwgYnl0ZXM9MCwKICAgICAgICAgICAgICAgIHNoYTI1Nj1lbnRyaWVzW2tleV0sIGhhcmR3YXJlX3ZlcmlmaWVkPUZhbHNlKSwgaW5kZW50PTIpICsgJ1xuJykKICAgICAgICAgICAgcHJpbnQoZidTa2lwcGVkIG9wdGlvbmFsIHtsYWJlbH0gKG1pc3Npbmcge2V4dHJhY3RlZH07IFVOSVhOVV9BTExPV19NSVNTSU5HX0ZJUk1XQVJFPTEpJykKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgcmFpc2UgU3lzdGVtRXhpdChmJ3tleHRyYWN0ZWR9IGlzIG1pc3Npbmc6IGV4dHJhY3QgaXQgZmlyc3Qgd2l0aCBzY3JpcHRzL2V4dHJhY3QtZmlsZXMucHkgW1NPVVJDRV0gLS1zZWN0aW9uIHtzZWN0aW9ufScpCiAgICBkYXRhID0gZXh0cmFjdGVkLnJlYWRfYnl0ZXMoKQogICAgaWYgaGFzaGxpYi5zaGEyNTYoZGF0YSkuaGV4ZGlnZXN0KCkgIT0gZW50cmllc1trZXldOgogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoZid7ZXh0cmFjdGVkfTogU0hBLTI1NiBkaWZmZXJzIGZyb20gcHJvcHJpZXRhcnktZmlsZXMudHh0JykKICAgIChkZXN0aW5hdGlvbiAvIG5hbWUpLndyaXRlX2J5dGVzKGRhdGEpCiAgICAob3V0IC8gJ3JlcG9ydC5qc29uJykud3JpdGVfdGV4dChqc29uLmR1bXBzKGRpY3Qoc3RhZ2VkPVRydWUsIGZpcm13YXJlX3ByZWZpeD1wcmVmaXgsIGRpcmVjdG9yeT1wcmVmaXgsCiAgICAgICAgZmlsZT1rZXksIGJ5dGVzPWxlbihkYXRhKSwgc2hhMjU2PWVudHJpZXNba2V5XSwgaGFyZHdhcmVfdmVyaWZpZWQ9RmFsc2UpLCBpbmRlbnQ9MikgKyAnXG4nKQogICAgcHJpbnQoZidTdGFnZWQge2xhYmVsfTogJyArIHN0cihkZXN0aW5hdGlvbiAvIG5hbWUpKQo=
+# SPDX-License-Identifier: BSD-2-Clause-Patent
+"""Stage one device firmware file for the Data addon, under the path a kernel probe reads it from. The file is an entry of
+proprietary-files.txt, extracted beforehand by scripts/extract-files.py into .cache/firmware/ (it never enters a repository); stage
+only checks it against its SHA-256 and copies it. The probe names its path in one line of the form
+const char NAME[] = "/private/var/ngpu/<prefix>/<file>"; and the Data addon is mounted at /private/var/ngpu. OUTPUT gets <prefix>/
+and report.json. The callers are the stage-*-firmware.py scripts of board.toml's firmware_tools."""
+import hashlib
+import json
+import os
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def stage(section, probe, constant, output, source=None, label='firmware'):
+    """Stages the single entry of proprietary-files.txt's section whose file name is the one constant names in probe (a path
+    relative to the repository) into output, from source (default .cache/firmware), and prints 'Staged <label>: <file>'."""
+    source = Path(source) if source else ROOT / '.cache/firmware'
+    found = re.search(r'^const char ' + re.escape(constant) + r'\[\] = "/private/var/ngpu/([^"]+)";$', (ROOT / probe).read_text(), re.M)
+    if not found:
+        raise SystemExit(f'{probe} has no line const char {constant}[] = "/private/var/ngpu/...";')
+    prefix, name = found.group(1).rsplit('/', 1)
+    heading, entries = '', {}
+    for line in (ROOT / 'proprietary-files.txt').read_text().splitlines():
+        text = line.strip()
+        if text.startswith('#'):
+            heading = text.lstrip('# ').strip() or heading
+        elif text and not text.startswith('@') and heading == section:
+            key, _, digest = text.partition('|')
+            entries[key.lstrip('-')] = digest
+    matches = [key for key in entries if key.rsplit('/', 1)[-1] == name]
+    if len(matches) != 1:
+        raise SystemExit(f'proprietary-files.txt has no single {section} entry for {name}')
+    key = matches[0]
+    extracted = source / key
+    out = Path(output).resolve()
+    (out / 'report.json').unlink(missing_ok=True)
+    destination = out / prefix
+    destination.mkdir(parents=True, exist_ok=True)
+    if not extracted.is_file():
+        if os.environ.get('UNIXNU_ALLOW_MISSING_FIRMWARE') == '1':
+            (out / 'report.json').write_text(json.dumps(dict(
+                staged=False, skipped_reason='proprietary firmware not provided',
+                firmware_prefix=prefix, directory=prefix, file=key, bytes=0,
+                sha256=entries[key], hardware_verified=False), indent=2) + '\n')
+            print(f'Skipped optional {label} (missing {extracted}; UNIXNU_ALLOW_MISSING_FIRMWARE=1)')
+            return
+        raise SystemExit(f'{extracted} is missing: extract it first with scripts/extract-files.py [SOURCE] --section {section}')
+    data = extracted.read_bytes()
+    if hashlib.sha256(data).hexdigest() != entries[key]:
+        raise SystemExit(f'{extracted}: SHA-256 differs from proprietary-files.txt')
+    (destination / name).write_bytes(data)
+    (out / 'report.json').write_text(json.dumps(dict(staged=True, firmware_prefix=prefix, directory=prefix,
+        file=key, bytes=len(data), sha256=entries[key], hardware_verified=False), indent=2) + '\n')
+    print(f'Staged {label}: ' + str(destination / name))

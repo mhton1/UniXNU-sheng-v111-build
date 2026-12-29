@@ -1,1 +1,44 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KI2lmbmRlZiBTSEVOR19BVURJT19DTElFTlRfSAojZGVmaW5lIFNIRU5HX0FVRElPX0NMSUVOVF9ICiNpbmNsdWRlICJTaGVuZ0F1ZGlvQWJpLmgiCgovKiBUaGUgc2VydmljZSBzZXJpYWxpemVzIHRoZXNlIG9wZXJhdGlvbnMuIEVhY2ggY29ubmVjdGlvbiBvd25zIGF0IG1vc3Qgb25lCiAqIHJlZmVyZW5jZSBwZXIgZGlyZWN0aW9uLiBNYXBwaW5nIGRpYWdub3N0aWNzIGRvZXMgbm90IGFjcXVpcmUgYSByZWZlcmVuY2UuICovCnR5cGVkZWYgc3RydWN0IHt1aW50MzJfdCB1c2Vyc1syXTt9IFNoZW5nQXVkaW9Vc2VyczsKdHlwZWRlZiBzdHJ1Y3Qge3VpbnQzMl90IGRpcmVjdGlvbnMsIGNsb3NlZDt9IFNoZW5nQXVkaW9DbGllbnQ7CnR5cGVkZWYgaW50ICgqU2hlbmdBdWRpb1JlcXVlc3QpKHVpbnQzMl90IHNlbGVjdG9yKTsKCnN0YXRpYyBpbmxpbmUgaW50IHNoZW5nX2F1ZGlvX2NsaWVudF9yZXF1ZXN0KFNoZW5nQXVkaW9Vc2VycyAqdXNlcnMsIFNoZW5nQXVkaW9DbGllbnQgKmNsaWVudCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB1aW50MzJfdCBzZWxlY3RvciwgU2hlbmdBdWRpb1JlcXVlc3QgcmVxdWVzdCkgewogICAgaWYgKGNsaWVudC0+Y2xvc2VkIHx8IHNlbGVjdG9yPlNoZW5nQXVkaW9TdG9wSW5wdXQpIHJldHVybiAtMTsKICAgIGNvbnN0IHVuc2lnbmVkIGRpcmVjdGlvbj1zZWxlY3Rvcj4+MTsKICAgIGNvbnN0IHVpbnQzMl90IGJpdD0xdTw8ZGlyZWN0aW9uOwogICAgaWYgKCEoc2VsZWN0b3ImMSkpIHsKICAgICAgICBpZiAoY2xpZW50LT5kaXJlY3Rpb25zJmJpdCkgcmV0dXJuIDA7CiAgICAgICAgaWYgKHVzZXJzLT51c2Vyc1tkaXJlY3Rpb25dPT1VSU5UMzJfTUFYKSByZXR1cm4gLTE7CiAgICAgICAgaWYgKCF1c2Vycy0+dXNlcnNbZGlyZWN0aW9uXSAmJiByZXF1ZXN0KHNlbGVjdG9yKSkgcmV0dXJuIC0xOwogICAgICAgICsrdXNlcnMtPnVzZXJzW2RpcmVjdGlvbl07CiAgICAgICAgY2xpZW50LT5kaXJlY3Rpb25zfD1iaXQ7CiAgICB9IGVsc2UgewogICAgICAgIGlmICghKGNsaWVudC0+ZGlyZWN0aW9ucyZiaXQpKSByZXR1cm4gMDsKICAgICAgICBpZiAoIXVzZXJzLT51c2Vyc1tkaXJlY3Rpb25dKSByZXR1cm4gLTE7CiAgICAgICAgaWYgKHVzZXJzLT51c2Vyc1tkaXJlY3Rpb25dPT0xICYmIHJlcXVlc3Qoc2VsZWN0b3IpKSByZXR1cm4gLTE7CiAgICAgICAgLS11c2Vycy0+dXNlcnNbZGlyZWN0aW9uXTsKICAgICAgICBjbGllbnQtPmRpcmVjdGlvbnMmPX5iaXQ7CiAgICB9CiAgICByZXR1cm4gMDsKfQoKc3RhdGljIGlubGluZSB2b2lkIHNoZW5nX2F1ZGlvX2NsaWVudF9jbG9zZShTaGVuZ0F1ZGlvVXNlcnMgKnVzZXJzLCBTaGVuZ0F1ZGlvQ2xpZW50ICpjbGllbnQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBTaGVuZ0F1ZGlvUmVxdWVzdCByZXF1ZXN0KSB7CiAgICBpZiAoY2xpZW50LT5jbG9zZWQpIHJldHVybjsKICAgIGNsaWVudC0+Y2xvc2VkPTE7CiAgICBmb3IgKHVuc2lnbmVkIGRpcmVjdGlvbj0wO2RpcmVjdGlvbjwyOysrZGlyZWN0aW9uKSB7CiAgICAgICAgaWYgKCEoY2xpZW50LT5kaXJlY3Rpb25zJigxdTw8ZGlyZWN0aW9uKSkpIGNvbnRpbnVlOwogICAgICAgIGlmICh1c2Vycy0+dXNlcnNbZGlyZWN0aW9uXSAmJiAhLS11c2Vycy0+dXNlcnNbZGlyZWN0aW9uXSkKICAgICAgICAgICAgKHZvaWQpcmVxdWVzdChkaXJlY3Rpb24gPyBTaGVuZ0F1ZGlvU3RvcElucHV0IDogU2hlbmdBdWRpb1N0b3BPdXRwdXQpOwogICAgfQogICAgY2xpZW50LT5kaXJlY3Rpb25zPTA7Cn0KI2VuZGlmCg==
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+#ifndef SHENG_AUDIO_CLIENT_H
+#define SHENG_AUDIO_CLIENT_H
+#include "ShengAudioAbi.h"
+
+/* The service serializes these operations. Each connection owns at most one
+ * reference per direction. Mapping diagnostics does not acquire a reference. */
+typedef struct {uint32_t users[2];} ShengAudioUsers;
+typedef struct {uint32_t directions, closed;} ShengAudioClient;
+typedef int (*ShengAudioRequest)(uint32_t selector);
+
+static inline int sheng_audio_client_request(ShengAudioUsers *users, ShengAudioClient *client,
+                                            uint32_t selector, ShengAudioRequest request) {
+    if (client->closed || selector>ShengAudioStopInput) return -1;
+    const unsigned direction=selector>>1;
+    const uint32_t bit=1u<<direction;
+    if (!(selector&1)) {
+        if (client->directions&bit) return 0;
+        if (users->users[direction]==UINT32_MAX) return -1;
+        if (!users->users[direction] && request(selector)) return -1;
+        ++users->users[direction];
+        client->directions|=bit;
+    } else {
+        if (!(client->directions&bit)) return 0;
+        if (!users->users[direction]) return -1;
+        if (users->users[direction]==1 && request(selector)) return -1;
+        --users->users[direction];
+        client->directions&=~bit;
+    }
+    return 0;
+}
+
+static inline void sheng_audio_client_close(ShengAudioUsers *users, ShengAudioClient *client,
+                                           ShengAudioRequest request) {
+    if (client->closed) return;
+    client->closed=1;
+    for (unsigned direction=0;direction<2;++direction) {
+        if (!(client->directions&(1u<<direction))) continue;
+        if (users->users[direction] && !--users->users[direction])
+            (void)request(direction ? ShengAudioStopInput : ShengAudioStopOutput);
+    }
+    client->directions=0;
+}
+#endif

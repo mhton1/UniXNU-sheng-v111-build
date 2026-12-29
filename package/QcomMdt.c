@@ -1,1 +1,157 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KI2luY2x1ZGUgIlFjb21NZHQuaCIKCiNkZWZpbmUgUFRfTE9BRF8gMXUKCnN0YXRpYyB1aW50MTZfdCBsZTE2KGNvbnN0IHVpbnQ4X3QgKnApIHtyZXR1cm4gKHVpbnQxNl90KShwWzBdIHwgKHVpbnQxNl90KXBbMV0gPDwgOCk7fQpzdGF0aWMgdWludDMyX3QgbGUzMihjb25zdCB1aW50OF90ICpwKSB7cmV0dXJuICh1aW50MzJfdClsZTE2KHApIHwgKHVpbnQzMl90KWxlMTYocCArIDIpIDw8IDE2O30Kc3RhdGljIHVpbnQ2NF90IGxlNjQoY29uc3QgdWludDhfdCAqcCkge3JldHVybiAodWludDY0X3QpbGUzMihwKSB8ICh1aW50NjRfdClsZTMyKHAgKyA0KSA8PCAzMjt9CnN0YXRpYyBpbnQgZml0cyh1aW50NjRfdCBhdCwgdWludDY0X3QgbGVuZ3RoLCB1aW50NjRfdCBzaXplKSB7cmV0dXJuIGF0IDw9IHNpemUgJiYgbGVuZ3RoIDw9IHNpemUgLSBhdDt9CgppbnQgcWNvbV9tZHRfcGFyc2UoUWNvbU1kdEltYWdlICppbWFnZSwgdWludDY0X3QgZmlsZV9zaXplLCBRY29tTWR0UmVhZCByZWFkLCB2b2lkICpjb250ZXh0KQp7CiAgICB1aW50OF90IGVbNjRdOwogICAgaWYgKCFpbWFnZSB8fCAhcmVhZCkgcmV0dXJuIFFjb21NZHRSZWFkRXJyb3I7CiAgICAqaW1hZ2UgPSAoUWNvbU1kdEltYWdlKXswfTsKICAgIGltYWdlLT5oYXNoID0gLTE7CiAgICBpbWFnZS0+ZmlsZV9zaXplID0gZmlsZV9zaXplOwogICAgaWYgKGZpbGVfc2l6ZSA8IDUyIHx8IHJlYWQoY29udGV4dCwgMCwgZSwgZmlsZV9zaXplIDwgNjQgPyA1MiA6IDY0KSkgcmV0dXJuIGZpbGVfc2l6ZSA8IDUyID8gUWNvbU1kdFRvb1NtYWxsIDogUWNvbU1kdFJlYWRFcnJvcjsKICAgIGlmIChlWzBdICE9IDB4N2YgfHwgZVsxXSAhPSAnRScgfHwgZVsyXSAhPSAnTCcgfHwgZVszXSAhPSAnRicgfHwgZVs1XSAhPSAxIC8qIGxpdHRsZSBlbmRpYW4gKi8pIHJldHVybiBRY29tTWR0Tm90RWxmOwogICAgY29uc3QgaW50IGVsZjY0ID0gZVs0XSA9PSAyOwogICAgaWYgKCFlbGY2NCAmJiBlWzRdICE9IDEpIHJldHVybiBRY29tTWR0Tm90RWxmOwogICAgaWYgKGVsZjY0ICYmIGZpbGVfc2l6ZSA8IDY0KSByZXR1cm4gUWNvbU1kdFRvb1NtYWxsOwogICAgY29uc3QgdWludDY0X3QgcGhvZmYgPSBlbGY2NCA/IGxlNjQoZSArIDMyKSA6IGxlMzIoZSArIDI4KTsKICAgIGNvbnN0IHVuc2lnbmVkIHBoZW50c2l6ZSA9IGVsZjY0ID8gbGUxNihlICsgNTQpIDogbGUxNihlICsgNDIpLCBwaG51bSA9IGVsZjY0ID8gbGUxNihlICsgNTYpIDogbGUxNihlICsgNDQpOwogICAgaWYgKHBoZW50c2l6ZSAhPSAoZWxmNjQgPyA1NnUgOiAzMnUpIHx8ICFwaG51bSkgcmV0dXJuIFFjb21NZHRCYWRIZWFkZXJzOwogICAgaWYgKHBobnVtID4gUUNPTV9NRFRfTUFYX1NFR01FTlRTKSByZXR1cm4gUWNvbU1kdFRvb01hbnk7CiAgICBpZiAoIWZpdHMocGhvZmYsICh1aW50NjRfdClwaGVudHNpemUgKiBwaG51bSwgZmlsZV9zaXplKSkgcmV0dXJuIFFjb21NZHRCYWRIZWFkZXJzOwogICAgaW1hZ2UtPmVsZjY0ID0gKHVpbnQ4X3QpZWxmNjQ7CiAgICBpbWFnZS0+Y291bnQgPSBwaG51bTsKICAgIHVpbnQ2NF90IGxvID0gVUlOVDY0X01BWCwgaGkgPSAwOwogICAgZm9yICh1bnNpZ25lZCBpID0gMDsgaSA8IHBobnVtOyArK2kpIHsKICAgICAgICB1aW50OF90IHBbNTZdOwogICAgICAgIGlmIChyZWFkKGNvbnRleHQsIHBob2ZmICsgKHVpbnQ2NF90KWkgKiBwaGVudHNpemUsIHAsIHBoZW50c2l6ZSkpIHJldHVybiBRY29tTWR0UmVhZEVycm9yOwogICAgICAgIFFjb21NZHRTZWdtZW50ICpzID0gJmltYWdlLT5zZWdtZW50W2ldOwogICAgICAgIGNvbnN0IHVpbnQzMl90IHR5cGUgPSBsZTMyKHApOwogICAgICAgIGlmIChlbGY2NCkgewogICAgICAgICAgICBzLT5mbGFncyA9IGxlMzIocCArIDQpOyBzLT5maWxlX29mZnNldCA9IGxlNjQocCArIDgpOyBzLT5hZGRyZXNzID0gbGU2NChwICsgMjQpOwogICAgICAgICAgICBzLT5maWxlX3NpemUgPSBsZTY0KHAgKyAzMik7IHMtPm1lbW9yeV9zaXplID0gbGU2NChwICsgNDApOwogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHMtPmZpbGVfb2Zmc2V0ID0gbGUzMihwICsgNCk7IHMtPmFkZHJlc3MgPSBsZTMyKHAgKyAxMik7IHMtPmZpbGVfc2l6ZSA9IGxlMzIocCArIDE2KTsKICAgICAgICAgICAgcy0+bWVtb3J5X3NpemUgPSBsZTMyKHAgKyAyMCk7IHMtPmZsYWdzID0gbGUzMihwICsgMjQpOwogICAgICAgIH0KICAgICAgICBpZiAoKHMtPmZsYWdzICYgUUNPTV9NRFRfVFlQRV9NQVNLKSA9PSBRQ09NX01EVF9UWVBFX0hBU0gpIHsKICAgICAgICAgICAgaWYgKGltYWdlLT5oYXNoIDwgMCkgaW1hZ2UtPmhhc2ggPSAoaW50KWk7CiAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgIH0KICAgICAgICBpZiAodHlwZSAhPSBQVF9MT0FEXyB8fCAhcy0+bWVtb3J5X3NpemUpIGNvbnRpbnVlOwogICAgICAgIGlmIChzLT5maWxlX3NpemUgPiBzLT5tZW1vcnlfc2l6ZSkgcmV0dXJuIFFjb21NZHRCYWRIZWFkZXJzOwogICAgICAgIGlmIChzLT5hZGRyZXNzICsgcy0+bWVtb3J5X3NpemUgPCBzLT5hZGRyZXNzKSByZXR1cm4gUWNvbU1kdEJhZEhlYWRlcnM7CiAgICAgICAgcy0+bG9hZCA9IDE7CiAgICAgICAgaWYgKHMtPmZsYWdzICYgUUNPTV9NRFRfUkVMT0NBVEFCTEUpIGltYWdlLT5yZWxvY2F0YWJsZSA9IDE7CiAgICAgICAgaWYgKHMtPmFkZHJlc3MgPCBsbykgbG8gPSBzLT5hZGRyZXNzOwogICAgICAgIGlmIChzLT5hZGRyZXNzICsgcy0+bWVtb3J5X3NpemUgPiBoaSkgaGkgPSBzLT5hZGRyZXNzICsgcy0+bWVtb3J5X3NpemU7CiAgICB9CiAgICBpZiAoaW1hZ2UtPmhhc2ggPCAwKSByZXR1cm4gUWNvbU1kdE5vSGFzaDsKICAgIGlmIChoaSA9PSAwKSByZXR1cm4gUWNvbU1kdE5vU2VnbWVudHM7CiAgICBpbWFnZS0+aGVhZGVyX3NpemUgPSBpbWFnZS0+c2VnbWVudFswXS5maWxlX3NpemU7CiAgICAvKiBUaGUgZmlyc3QgcHJvZ3JhbSBoZWFkZXIgKFBUX05VTEwpIGNvdmVycyB0aGUgRUxGIGhlYWRlciBhbmQgdGhlIHByb2dyYW0gaGVhZGVycyB0aGVtc2VsdmVzLiAqLwogICAgaWYgKCFpbWFnZS0+aGVhZGVyX3NpemUgfHwgIWZpdHMoMCwgaW1hZ2UtPmhlYWRlcl9zaXplLCBmaWxlX3NpemUpIHx8IGltYWdlLT5oZWFkZXJfc2l6ZSA8IHBob2ZmICsgKHVpbnQ2NF90KXBoZW50c2l6ZSAqIHBobnVtKQogICAgICAgIHJldHVybiBRY29tTWR0QmFkSGVhZGVyczsKICAgIGltYWdlLT5taW5fYWRkcmVzcyA9IGxvOwogICAgaW1hZ2UtPm1heF9hZGRyZXNzID0gaGk7CiAgICByZXR1cm4gUWNvbU1kdE9rOwp9Cgp1aW50NjRfdCBxY29tX21kdF9tZXRhZGF0YV9zaXplKGNvbnN0IFFjb21NZHRJbWFnZSAqaW1hZ2UpCnsKICAgIHJldHVybiBpbWFnZS0+aGVhZGVyX3NpemUgKyBpbWFnZS0+c2VnbWVudFtpbWFnZS0+aGFzaF0uZmlsZV9zaXplOwp9CgppbnQgcWNvbV9tZHRfbWV0YWRhdGEoY29uc3QgUWNvbU1kdEltYWdlICppbWFnZSwgUWNvbU1kdFJlYWQgcmVhZCwgdm9pZCAqY29udGV4dCwgdWludDhfdCAqdG8sIHVpbnQ2NF90IGNhcGFjaXR5KQp7CiAgICBjb25zdCBRY29tTWR0U2VnbWVudCAqaGFzaCA9ICZpbWFnZS0+c2VnbWVudFtpbWFnZS0+aGFzaF07CiAgICBpZiAoY2FwYWNpdHkgPCBxY29tX21kdF9tZXRhZGF0YV9zaXplKGltYWdlKSkgcmV0dXJuIFFjb21NZHRUb29TbWFsbDsKICAgIHVpbnQ2NF90IGhhc2hfb2Zmc2V0OwogICAgLyogQSBoYXNoIHBhY2tlZCByaWdodCBiZWhpbmQgdGhlIGhlYWRlcnMgKHRoZSBzcGxpdCAubWR0IGZvcm0pIG9yIGEgaGFzaCBzZWdtZW50IGluc2lkZSB0aGUgZmlsZS4gKi8KICAgIGlmIChpbWFnZS0+aGVhZGVyX3NpemUgKyBoYXNoLT5maWxlX3NpemUgPT0gaW1hZ2UtPmZpbGVfc2l6ZSkgaGFzaF9vZmZzZXQgPSBpbWFnZS0+aGVhZGVyX3NpemU7CiAgICBlbHNlIGlmIChmaXRzKGhhc2gtPmZpbGVfb2Zmc2V0LCBoYXNoLT5maWxlX3NpemUsIGltYWdlLT5maWxlX3NpemUpKSBoYXNoX29mZnNldCA9IGhhc2gtPmZpbGVfb2Zmc2V0OwogICAgZWxzZSByZXR1cm4gUWNvbU1kdE91dHNpZGU7CiAgICBpZiAocmVhZChjb250ZXh0LCAwLCB0bywgKHNpemVfdClpbWFnZS0+aGVhZGVyX3NpemUpKSByZXR1cm4gUWNvbU1kdFJlYWRFcnJvcjsKICAgIGlmIChyZWFkKGNvbnRleHQsIGhhc2hfb2Zmc2V0LCB0byArIGltYWdlLT5oZWFkZXJfc2l6ZSwgKHNpemVfdCloYXNoLT5maWxlX3NpemUpKSByZXR1cm4gUWNvbU1kdFJlYWRFcnJvcjsKICAgIHJldHVybiBRY29tTWR0T2s7Cn0KCi8qIFRoZSBzZWN1cmUgd29ybGQgdGFrZXMgdGhlIHNwYW4gd2l0aCBpdHMgZW5kIHJvdW5kZWQgdXAgdG8gYSA0IEtpQiBwYWdlIGFuZCByZWZ1c2VzIGFuIHVuYWxpZ25lZCBvbmUuICovCnVpbnQ2NF90IHFjb21fbWR0X3NwYW4oY29uc3QgUWNvbU1kdEltYWdlICppbWFnZSkge3JldHVybiAoKGltYWdlLT5tYXhfYWRkcmVzcyArIDB4ZmZmKSAmIH4weGZmZnVsbCkgLSBpbWFnZS0+bWluX2FkZHJlc3M7fQoKaW50IHFjb21fbWR0X3BsYWNlKGNvbnN0IFFjb21NZHRJbWFnZSAqaW1hZ2UsIHVuc2lnbmVkIGluZGV4LCB1aW50NjRfdCByZWdpb25fYmFzZSwgdWludDY0X3QgcmVnaW9uX3NpemUsIHVpbnQ2NF90ICpvZmZzZXQpCnsKICAgIGlmIChpbmRleCA+PSBpbWFnZS0+Y291bnQgfHwgIWltYWdlLT5zZWdtZW50W2luZGV4XS5sb2FkKSByZXR1cm4gUWNvbU1kdE91dHNpZGU7CiAgICBjb25zdCBRY29tTWR0U2VnbWVudCAqcyA9ICZpbWFnZS0+c2VnbWVudFtpbmRleF07CiAgICB1aW50NjRfdCBhdDsKICAgIGlmIChpbWFnZS0+cmVsb2NhdGFibGUpIGF0ID0gcy0+YWRkcmVzcyAtIGltYWdlLT5taW5fYWRkcmVzczsKICAgIGVsc2UgaWYgKHMtPmFkZHJlc3MgPj0gcmVnaW9uX2Jhc2UpIGF0ID0gcy0+YWRkcmVzcyAtIHJlZ2lvbl9iYXNlOwogICAgZWxzZSByZXR1cm4gUWNvbU1kdE91dHNpZGU7CiAgICBpZiAoIWZpdHMoYXQsIHMtPm1lbW9yeV9zaXplLCByZWdpb25fc2l6ZSkpIHJldHVybiBRY29tTWR0T3V0c2lkZTsKICAgIGlmIChzLT5maWxlX3NpemUgJiYgIWZpdHMocy0+ZmlsZV9vZmZzZXQsIHMtPmZpbGVfc2l6ZSwgaW1hZ2UtPmZpbGVfc2l6ZSkpIHJldHVybiBRY29tTWR0T3V0c2lkZTsKICAgICpvZmZzZXQgPSBhdDsKICAgIHJldHVybiBRY29tTWR0T2s7Cn0KCmludCBxY29tX21kdF9zcGxpdChRY29tTWR0U3BsaXQgKnNwbGl0LCBjb25zdCB1aW50OF90ICpoZWFkZXJzLCBzaXplX3QgbGVuZ3RoKQp7CiAgICBpZiAoIXNwbGl0IHx8ICFoZWFkZXJzKSByZXR1cm4gUWNvbU1kdFJlYWRFcnJvcjsKICAgICpzcGxpdCA9IChRY29tTWR0U3BsaXQpezB9OwogICAgaWYgKGxlbmd0aCA8IDUyKSByZXR1cm4gUWNvbU1kdFRvb1NtYWxsOwogICAgY29uc3QgdWludDhfdCAqZSA9IGhlYWRlcnM7CiAgICBpZiAoZVswXSAhPSAweDdmIHx8IGVbMV0gIT0gJ0UnIHx8IGVbMl0gIT0gJ0wnIHx8IGVbM10gIT0gJ0YnIHx8IGVbNV0gIT0gMSB8fCAoZVs0XSAhPSAxICYmIGVbNF0gIT0gMikpIHJldHVybiBRY29tTWR0Tm90RWxmOwogICAgY29uc3QgaW50IGVsZjY0ID0gZVs0XSA9PSAyOwogICAgaWYgKGVsZjY0ICYmIGxlbmd0aCA8IDY0KSByZXR1cm4gUWNvbU1kdFRvb1NtYWxsOwogICAgY29uc3QgdWludDY0X3QgcGhvZmYgPSBlbGY2NCA/IGxlNjQoZSArIDMyKSA6IGxlMzIoZSArIDI4KTsKICAgIGNvbnN0IHVuc2lnbmVkIHBoZW50c2l6ZSA9IGVsZjY0ID8gbGUxNihlICsgNTQpIDogbGUxNihlICsgNDIpLCBwaG51bSA9IGVsZjY0ID8gbGUxNihlICsgNTYpIDogbGUxNihlICsgNDQpOwogICAgaWYgKHBoZW50c2l6ZSAhPSAoZWxmNjQgPyA1NnUgOiAzMnUpIHx8ICFwaG51bSkgcmV0dXJuIFFjb21NZHRCYWRIZWFkZXJzOwogICAgaWYgKHBobnVtID4gUUNPTV9NRFRfTUFYX1NFR01FTlRTKSByZXR1cm4gUWNvbU1kdFRvb01hbnk7CiAgICBpZiAoIWZpdHMocGhvZmYsICh1aW50NjRfdClwaGVudHNpemUgKiBwaG51bSwgbGVuZ3RoKSkgcmV0dXJuIFFjb21NZHRCYWRIZWFkZXJzOwogICAgc3BsaXQtPmNvdW50ID0gcGhudW07CiAgICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwgcGhudW07ICsraSkgewogICAgICAgIGNvbnN0IHVpbnQ4X3QgKnAgPSBlICsgcGhvZmYgKyAodWludDY0X3QpaSAqIHBoZW50c2l6ZTsKICAgICAgICBjb25zdCB1aW50NjRfdCBvZmZzZXQgPSBlbGY2NCA/IGxlNjQocCArIDgpIDogbGUzMihwICsgNCksIHNpemUgPSBlbGY2NCA/IGxlNjQocCArIDMyKSA6IGxlMzIocCArIDE2KTsKICAgICAgICBpZiAob2Zmc2V0ICsgc2l6ZSA8IG9mZnNldCkgcmV0dXJuIFFjb21NZHRCYWRIZWFkZXJzOwogICAgICAgIHNwbGl0LT5waWVjZVtpXS5vZmZzZXQgPSBvZmZzZXQ7CiAgICAgICAgc3BsaXQtPnBpZWNlW2ldLnNpemUgPSBzaXplOwogICAgICAgIGlmIChzaXplICYmIG9mZnNldCArIHNpemUgPiBzcGxpdC0+c2l6ZSkgc3BsaXQtPnNpemUgPSBvZmZzZXQgKyBzaXplOwogICAgfQogICAgLyogcGllY2UgMCBtdXN0IGJlIHRoZSBoZWFkZXJzIHRoZW1zZWx2ZXMgKi8KICAgIGlmIChzcGxpdC0+cGllY2VbMF0ub2Zmc2V0IHx8IHNwbGl0LT5waWVjZVswXS5zaXplIDwgcGhvZmYgKyAodWludDY0X3QpcGhlbnRzaXplICogcGhudW0pIHJldHVybiBRY29tTWR0QmFkSGVhZGVyczsKICAgIHJldHVybiBRY29tTWR0T2s7Cn0KCmludCBxY29tX21kdF9zcGxpdF9yZWFkKGNvbnN0IFFjb21NZHRTcGxpdCAqc3BsaXQsIFFjb21NZHRQaWVjZVJlYWQgcmVhZCwgdm9pZCAqY29udGV4dCwgdWludDY0X3Qgb2Zmc2V0LCB2b2lkICp0bywgc2l6ZV90IGxlbmd0aCkKewogICAgdWludDhfdCAqb3V0ID0gdG87CiAgICBpZiAoIXNwbGl0IHx8ICFyZWFkIHx8ICF0byB8fCAhZml0cyhvZmZzZXQsIGxlbmd0aCwgc3BsaXQtPnNpemUpKSByZXR1cm4gUWNvbU1kdE91dHNpZGU7CiAgICB3aGlsZSAobGVuZ3RoKSB7CiAgICAgICAgLyogdGhlIHBpZWNlIGhvbGRpbmcgb2Zmc2V0LCBvciBlbHNlIHRoZSBkaXN0YW5jZSB0byB0aGUgbmV4dCBwaWVjZSAqLwogICAgICAgIHVpbnQ2NF90IHRha2UgPSBsZW5ndGgsIGdhcF9lbmQgPSBzcGxpdC0+c2l6ZTsKICAgICAgICBpbnQgaGl0ID0gLTE7CiAgICAgICAgZm9yICh1bnNpZ25lZCBpID0gMDsgaSA8IHNwbGl0LT5jb3VudDsgKytpKSB7CiAgICAgICAgICAgIGNvbnN0IHVpbnQ2NF90IGF0ID0gc3BsaXQtPnBpZWNlW2ldLm9mZnNldCwgc2l6ZSA9IHNwbGl0LT5waWVjZVtpXS5zaXplOwogICAgICAgICAgICBpZiAoIXNpemUpIGNvbnRpbnVlOwogICAgICAgICAgICBpZiAob2Zmc2V0ID49IGF0ICYmIG9mZnNldCAtIGF0IDwgc2l6ZSkge2hpdCA9IChpbnQpaTsgYnJlYWs7fQogICAgICAgICAgICBpZiAoYXQgPiBvZmZzZXQgJiYgYXQgPCBnYXBfZW5kKSBnYXBfZW5kID0gYXQ7CiAgICAgICAgfQogICAgICAgIGlmIChoaXQgPj0gMCkgewogICAgICAgICAgICBjb25zdCB1aW50NjRfdCBsZWZ0ID0gc3BsaXQtPnBpZWNlW2hpdF0ub2Zmc2V0ICsgc3BsaXQtPnBpZWNlW2hpdF0uc2l6ZSAtIG9mZnNldDsKICAgICAgICAgICAgaWYgKHRha2UgPiBsZWZ0KSB0YWtlID0gbGVmdDsKICAgICAgICAgICAgaWYgKHJlYWQoY29udGV4dCwgKHVuc2lnbmVkKWhpdCwgb2Zmc2V0IC0gc3BsaXQtPnBpZWNlW2hpdF0ub2Zmc2V0LCBvdXQsIChzaXplX3QpdGFrZSkpIHJldHVybiBRY29tTWR0UmVhZEVycm9yOwogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIGlmICh0YWtlID4gZ2FwX2VuZCAtIG9mZnNldCkgdGFrZSA9IGdhcF9lbmQgLSBvZmZzZXQ7CiAgICAgICAgICAgIGZvciAodWludDY0X3QgaSA9IDA7IGkgPCB0YWtlOyArK2kpIG91dFtpXSA9IDA7CiAgICAgICAgfQogICAgICAgIG91dCArPSB0YWtlOwogICAgICAgIG9mZnNldCArPSB0YWtlOwogICAgICAgIGxlbmd0aCAtPSAoc2l6ZV90KXRha2U7CiAgICB9CiAgICByZXR1cm4gUWNvbU1kdE9rOwp9Cg==
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+#include "QcomMdt.h"
+
+#define PT_LOAD_ 1u
+
+static uint16_t le16(const uint8_t *p) {return (uint16_t)(p[0] | (uint16_t)p[1] << 8);}
+static uint32_t le32(const uint8_t *p) {return (uint32_t)le16(p) | (uint32_t)le16(p + 2) << 16;}
+static uint64_t le64(const uint8_t *p) {return (uint64_t)le32(p) | (uint64_t)le32(p + 4) << 32;}
+static int fits(uint64_t at, uint64_t length, uint64_t size) {return at <= size && length <= size - at;}
+
+int qcom_mdt_parse(QcomMdtImage *image, uint64_t file_size, QcomMdtRead read, void *context)
+{
+    uint8_t e[64];
+    if (!image || !read) return QcomMdtReadError;
+    *image = (QcomMdtImage){0};
+    image->hash = -1;
+    image->file_size = file_size;
+    if (file_size < 52 || read(context, 0, e, file_size < 64 ? 52 : 64)) return file_size < 52 ? QcomMdtTooSmall : QcomMdtReadError;
+    if (e[0] != 0x7f || e[1] != 'E' || e[2] != 'L' || e[3] != 'F' || e[5] != 1 /* little endian */) return QcomMdtNotElf;
+    const int elf64 = e[4] == 2;
+    if (!elf64 && e[4] != 1) return QcomMdtNotElf;
+    if (elf64 && file_size < 64) return QcomMdtTooSmall;
+    const uint64_t phoff = elf64 ? le64(e + 32) : le32(e + 28);
+    const unsigned phentsize = elf64 ? le16(e + 54) : le16(e + 42), phnum = elf64 ? le16(e + 56) : le16(e + 44);
+    if (phentsize != (elf64 ? 56u : 32u) || !phnum) return QcomMdtBadHeaders;
+    if (phnum > QCOM_MDT_MAX_SEGMENTS) return QcomMdtTooMany;
+    if (!fits(phoff, (uint64_t)phentsize * phnum, file_size)) return QcomMdtBadHeaders;
+    image->elf64 = (uint8_t)elf64;
+    image->count = phnum;
+    uint64_t lo = UINT64_MAX, hi = 0;
+    for (unsigned i = 0; i < phnum; ++i) {
+        uint8_t p[56];
+        if (read(context, phoff + (uint64_t)i * phentsize, p, phentsize)) return QcomMdtReadError;
+        QcomMdtSegment *s = &image->segment[i];
+        const uint32_t type = le32(p);
+        if (elf64) {
+            s->flags = le32(p + 4); s->file_offset = le64(p + 8); s->address = le64(p + 24);
+            s->file_size = le64(p + 32); s->memory_size = le64(p + 40);
+        } else {
+            s->file_offset = le32(p + 4); s->address = le32(p + 12); s->file_size = le32(p + 16);
+            s->memory_size = le32(p + 20); s->flags = le32(p + 24);
+        }
+        if ((s->flags & QCOM_MDT_TYPE_MASK) == QCOM_MDT_TYPE_HASH) {
+            if (image->hash < 0) image->hash = (int)i;
+            continue;
+        }
+        if (type != PT_LOAD_ || !s->memory_size) continue;
+        if (s->file_size > s->memory_size) return QcomMdtBadHeaders;
+        if (s->address + s->memory_size < s->address) return QcomMdtBadHeaders;
+        s->load = 1;
+        if (s->flags & QCOM_MDT_RELOCATABLE) image->relocatable = 1;
+        if (s->address < lo) lo = s->address;
+        if (s->address + s->memory_size > hi) hi = s->address + s->memory_size;
+    }
+    if (image->hash < 0) return QcomMdtNoHash;
+    if (hi == 0) return QcomMdtNoSegments;
+    image->header_size = image->segment[0].file_size;
+    /* The first program header (PT_NULL) covers the ELF header and the program headers themselves. */
+    if (!image->header_size || !fits(0, image->header_size, file_size) || image->header_size < phoff + (uint64_t)phentsize * phnum)
+        return QcomMdtBadHeaders;
+    image->min_address = lo;
+    image->max_address = hi;
+    return QcomMdtOk;
+}
+
+uint64_t qcom_mdt_metadata_size(const QcomMdtImage *image)
+{
+    return image->header_size + image->segment[image->hash].file_size;
+}
+
+int qcom_mdt_metadata(const QcomMdtImage *image, QcomMdtRead read, void *context, uint8_t *to, uint64_t capacity)
+{
+    const QcomMdtSegment *hash = &image->segment[image->hash];
+    if (capacity < qcom_mdt_metadata_size(image)) return QcomMdtTooSmall;
+    uint64_t hash_offset;
+    /* A hash packed right behind the headers (the split .mdt form) or a hash segment inside the file. */
+    if (image->header_size + hash->file_size == image->file_size) hash_offset = image->header_size;
+    else if (fits(hash->file_offset, hash->file_size, image->file_size)) hash_offset = hash->file_offset;
+    else return QcomMdtOutside;
+    if (read(context, 0, to, (size_t)image->header_size)) return QcomMdtReadError;
+    if (read(context, hash_offset, to + image->header_size, (size_t)hash->file_size)) return QcomMdtReadError;
+    return QcomMdtOk;
+}
+
+/* The secure world takes the span with its end rounded up to a 4 KiB page and refuses an unaligned one. */
+uint64_t qcom_mdt_span(const QcomMdtImage *image) {return ((image->max_address + 0xfff) & ~0xfffull) - image->min_address;}
+
+int qcom_mdt_place(const QcomMdtImage *image, unsigned index, uint64_t region_base, uint64_t region_size, uint64_t *offset)
+{
+    if (index >= image->count || !image->segment[index].load) return QcomMdtOutside;
+    const QcomMdtSegment *s = &image->segment[index];
+    uint64_t at;
+    if (image->relocatable) at = s->address - image->min_address;
+    else if (s->address >= region_base) at = s->address - region_base;
+    else return QcomMdtOutside;
+    if (!fits(at, s->memory_size, region_size)) return QcomMdtOutside;
+    if (s->file_size && !fits(s->file_offset, s->file_size, image->file_size)) return QcomMdtOutside;
+    *offset = at;
+    return QcomMdtOk;
+}
+
+int qcom_mdt_split(QcomMdtSplit *split, const uint8_t *headers, size_t length)
+{
+    if (!split || !headers) return QcomMdtReadError;
+    *split = (QcomMdtSplit){0};
+    if (length < 52) return QcomMdtTooSmall;
+    const uint8_t *e = headers;
+    if (e[0] != 0x7f || e[1] != 'E' || e[2] != 'L' || e[3] != 'F' || e[5] != 1 || (e[4] != 1 && e[4] != 2)) return QcomMdtNotElf;
+    const int elf64 = e[4] == 2;
+    if (elf64 && length < 64) return QcomMdtTooSmall;
+    const uint64_t phoff = elf64 ? le64(e + 32) : le32(e + 28);
+    const unsigned phentsize = elf64 ? le16(e + 54) : le16(e + 42), phnum = elf64 ? le16(e + 56) : le16(e + 44);
+    if (phentsize != (elf64 ? 56u : 32u) || !phnum) return QcomMdtBadHeaders;
+    if (phnum > QCOM_MDT_MAX_SEGMENTS) return QcomMdtTooMany;
+    if (!fits(phoff, (uint64_t)phentsize * phnum, length)) return QcomMdtBadHeaders;
+    split->count = phnum;
+    for (unsigned i = 0; i < phnum; ++i) {
+        const uint8_t *p = e + phoff + (uint64_t)i * phentsize;
+        const uint64_t offset = elf64 ? le64(p + 8) : le32(p + 4), size = elf64 ? le64(p + 32) : le32(p + 16);
+        if (offset + size < offset) return QcomMdtBadHeaders;
+        split->piece[i].offset = offset;
+        split->piece[i].size = size;
+        if (size && offset + size > split->size) split->size = offset + size;
+    }
+    /* piece 0 must be the headers themselves */
+    if (split->piece[0].offset || split->piece[0].size < phoff + (uint64_t)phentsize * phnum) return QcomMdtBadHeaders;
+    return QcomMdtOk;
+}
+
+int qcom_mdt_split_read(const QcomMdtSplit *split, QcomMdtPieceRead read, void *context, uint64_t offset, void *to, size_t length)
+{
+    uint8_t *out = to;
+    if (!split || !read || !to || !fits(offset, length, split->size)) return QcomMdtOutside;
+    while (length) {
+        /* the piece holding offset, or else the distance to the next piece */
+        uint64_t take = length, gap_end = split->size;
+        int hit = -1;
+        for (unsigned i = 0; i < split->count; ++i) {
+            const uint64_t at = split->piece[i].offset, size = split->piece[i].size;
+            if (!size) continue;
+            if (offset >= at && offset - at < size) {hit = (int)i; break;}
+            if (at > offset && at < gap_end) gap_end = at;
+        }
+        if (hit >= 0) {
+            const uint64_t left = split->piece[hit].offset + split->piece[hit].size - offset;
+            if (take > left) take = left;
+            if (read(context, (unsigned)hit, offset - split->piece[hit].offset, out, (size_t)take)) return QcomMdtReadError;
+        } else {
+            if (take > gap_end - offset) take = gap_end - offset;
+            for (uint64_t i = 0; i < take; ++i) out[i] = 0;
+        }
+        out += take;
+        offset += take;
+        length -= (size_t)take;
+    }
+    return QcomMdtOk;
+}

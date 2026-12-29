@@ -1,1 +1,58 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJDcm9zcy1idWlsZCB0aGUgc3RhdGljIGFhcmNoNjQgY2hhcmdlIHV0aWxpdHkgd2l0aCBMTFZNIGFuZCB0aGUgc2hhcmVkIGJvYXJkIGNvZGVjLiIiIgppbXBvcnQgYXJncGFyc2UKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCBzaHV0aWwKaW1wb3J0IHN1YnByb2Nlc3MKaW1wb3J0IHRlbXBmaWxlCgpST09UID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0KCgpkZWYgbWFpbigpOgogICAgcGFyc2VyID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoZGVzY3JpcHRpb249X19kb2NfXykKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJy0tdW5peG51JywgdHlwZT1QYXRoLCBkZWZhdWx0PVJPT1QucGFyZW50IC8gJ1VuaVhOVScpCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCctLW91dCcsIHR5cGU9UGF0aCwgZGVmYXVsdD1ST09UIC8gJ2J1aWxkL2xpbnV4LWNoYXJnZS9zaGVuZy1jaGFyZ2UnKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgnLS1sbHZtJywgdHlwZT1QYXRoLCBkZWZhdWx0PVBhdGgoJy9vcHQvaG9tZWJyZXcvb3B0L2xsdm0vYmluJykpCiAgICBhcmdzID0gcGFyc2VyLnBhcnNlX2FyZ3MoKQogICAgY2xhbmcgPSBhcmdzLmxsdm0gLyAnY2xhbmcnCiAgICBpZiBub3QgY2xhbmcuaXNfZmlsZSgpOgogICAgICAgIGZvdW5kID0gc2h1dGlsLndoaWNoKCdjbGFuZycpCiAgICAgICAgaWYgbm90IGZvdW5kOgogICAgICAgICAgICBwYXJzZXIuZXJyb3IoJ2NsYW5nIGlzIHJlcXVpcmVkJykKICAgICAgICBjbGFuZyA9IFBhdGgoZm91bmQpCiAgICBsbGQgPSBzaHV0aWwud2hpY2goJ2xkLmxsZCcpIG9yICcvb3B0L2hvbWVicmV3L29wdC9sbGQvYmluL2xkLmxsZCcKICAgIHNoYSA9IGFyZ3MudW5peG51LnJlc29sdmUoKSAvICdkcml2ZXJzL0FkcmVubzc0MCcKICAgIGlmIG5vdCAoc2hhIC8gJ05hdGl2ZUFkcmVub1NoYTI1Ni5jcHAnKS5pc19maWxlKCk6CiAgICAgICAgcGFyc2VyLmVycm9yKCctLXVuaXhudSBuZWVkcyBpdHMgQWRyZW5vNzQwIHN1Ym1vZHVsZScpCiAgICByZXNvdXJjZSA9IHN1YnByb2Nlc3MuY2hlY2tfb3V0cHV0KFtzdHIoY2xhbmcpLCAnLXByaW50LXJlc291cmNlLWRpciddLCB0ZXh0PVRydWUpLnN0cmlwKCkKICAgIHBhY2thZ2UgPSBST09UIC8gJ3BhY2thZ2UnCiAgICBhcmdzLm91dC5wYXJlbnQubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQogICAgd2l0aCB0ZW1wZmlsZS5UZW1wb3JhcnlEaXJlY3RvcnkocHJlZml4PSdzaGVuZy1jaGFyZ2UtJykgYXMgZGlyZWN0b3J5OgogICAgICAgIHRlbXBvcmFyeSA9IFBhdGgoZGlyZWN0b3J5KQogICAgICAgICh0ZW1wb3JhcnkgLyAnc3RyaW5nLmgnKS53cml0ZV90ZXh0KCcnJyNpbmNsdWRlIDxzdGRkZWYuaD4KI2lmZGVmIF9fY3BsdXNwbHVzCmV4dGVybiAiQyIgewojZW5kaWYKdm9pZCAqbWVtY3B5KHZvaWQgKiwgY29uc3Qgdm9pZCAqLCBzaXplX3QpOwp2b2lkICptZW1zZXQodm9pZCAqLCBpbnQsIHNpemVfdCk7CiNpZmRlZiBfX2NwbHVzcGx1cwp9CiNlbmRpZgonJycpCiAgICAgICAgZmxhZ3MgPSBbJy0tdGFyZ2V0PWFhcmNoNjQtbGludXgtZ251JywgJy1mZnJlZXN0YW5kaW5nJywgJy1mbm8tYnVpbHRpbicsICctZm5vLXN0YWNrLXByb3RlY3RvcicsCiAgICAgICAgICAgICAgICAgJy1mbm8tcGllJywgJy1ub3N0ZGluYycsICctaXN5c3RlbScsIHN0cihQYXRoKHJlc291cmNlKSAvICdpbmNsdWRlJyksICctSScsIHN0cih0ZW1wb3JhcnkpLAogICAgICAgICAgICAgICAgICctSScsIHN0cihwYWNrYWdlKSwgJy1JJywgc3RyKHNoYSksICctTzInLCAnLVdhbGwnLCAnLVdleHRyYScsICctV2Vycm9yJ10KICAgICAgICBvYmplY3RzID0gW10KICAgICAgICBmb3Igc291cmNlIGluIChwYWNrYWdlIC8gJ1NoZW5nQ2hhcmdlQXV0aC5jJywgc2hhIC8gJ05hdGl2ZUFkcmVub1NoYTI1Ni5jcHAnLCBwYWNrYWdlIC8gJ2xpbnV4LWxvZy9jaGFyZ2UuY3BwJyk6CiAgICAgICAgICAgIG9iaiA9IHRlbXBvcmFyeSAvIChzb3VyY2Uuc3RlbSArICcubycpCiAgICAgICAgICAgIGV4dHJhID0gWyctc3RkPWMxMSddIGlmIHNvdXJjZS5zdWZmaXggPT0gJy5jJyBlbHNlIFsnLXN0ZD1jKysxNycsICctZm5vLWV4Y2VwdGlvbnMnLCAnLWZuby1ydHRpJ10KICAgICAgICAgICAgc3VicHJvY2Vzcy5ydW4oW3N0cihjbGFuZyksICpmbGFncywgKmV4dHJhLCAnLWMnLCBzdHIoc291cmNlKSwgJy1vJywgc3RyKG9iaildLCBjaGVjaz1UcnVlKQogICAgICAgICAgICBvYmplY3RzLmFwcGVuZChzdHIob2JqKSkKICAgICAgICBzdWJwcm9jZXNzLnJ1bihbc3RyKGxsZCksICctc3RhdGljJywgJy1lJywgJ19zdGFydCcsICpvYmplY3RzLCAnLW8nLCBzdHIoYXJncy5vdXQpXSwgY2hlY2s9VHJ1ZSkKICAgIGFyZ3Mub3V0LmNobW9kKDBvNzU1KQogICAgcHJpbnQoZid7YXJncy5vdXR9OiBzdGF0aWMgYWFyY2g2NCBMaW51eCBleGVjdXRhYmxlLCB7YXJncy5vdXQuc3RhdCgpLnN0X3NpemV9IGJ5dGVzJykKCgppZiBfX25hbWVfXyA9PSAnX19tYWluX18nOgogICAgbWFpbigpCg==
+#!/usr/bin/env python3
+"""Cross-build the static aarch64 charge utility with LLVM and the shared board codec."""
+import argparse
+from pathlib import Path
+import shutil
+import subprocess
+import tempfile
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--unixnu', type=Path, default=ROOT.parent / 'UniXNU')
+    parser.add_argument('--out', type=Path, default=ROOT / 'build/linux-charge/sheng-charge')
+    parser.add_argument('--llvm', type=Path, default=Path('/opt/homebrew/opt/llvm/bin'))
+    args = parser.parse_args()
+    clang = args.llvm / 'clang'
+    if not clang.is_file():
+        found = shutil.which('clang')
+        if not found:
+            parser.error('clang is required')
+        clang = Path(found)
+    lld = shutil.which('ld.lld') or '/opt/homebrew/opt/lld/bin/ld.lld'
+    sha = args.unixnu.resolve() / 'drivers/Adreno740'
+    if not (sha / 'NativeAdrenoSha256.cpp').is_file():
+        parser.error('--unixnu needs its Adreno740 submodule')
+    resource = subprocess.check_output([str(clang), '-print-resource-dir'], text=True).strip()
+    package = ROOT / 'package'
+    args.out.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(prefix='sheng-charge-') as directory:
+        temporary = Path(directory)
+        (temporary / 'string.h').write_text('''#include <stddef.h>
+#ifdef __cplusplus
+extern "C" {
+#endif
+void *memcpy(void *, const void *, size_t);
+void *memset(void *, int, size_t);
+#ifdef __cplusplus
+}
+#endif
+''')
+        flags = ['--target=aarch64-linux-gnu', '-ffreestanding', '-fno-builtin', '-fno-stack-protector',
+                 '-fno-pie', '-nostdinc', '-isystem', str(Path(resource) / 'include'), '-I', str(temporary),
+                 '-I', str(package), '-I', str(sha), '-O2', '-Wall', '-Wextra', '-Werror']
+        objects = []
+        for source in (package / 'ShengChargeAuth.c', sha / 'NativeAdrenoSha256.cpp', package / 'linux-log/charge.cpp'):
+            obj = temporary / (source.stem + '.o')
+            extra = ['-std=c11'] if source.suffix == '.c' else ['-std=c++17', '-fno-exceptions', '-fno-rtti']
+            subprocess.run([str(clang), *flags, *extra, '-c', str(source), '-o', str(obj)], check=True)
+            objects.append(str(obj))
+        subprocess.run([str(lld), '-static', '-e', '_start', *objects, '-o', str(args.out)], check=True)
+    args.out.chmod(0o755)
+    print(f'{args.out}: static aarch64 Linux executable, {args.out.stat().st_size} bytes')
+
+
+if __name__ == '__main__':
+    main()

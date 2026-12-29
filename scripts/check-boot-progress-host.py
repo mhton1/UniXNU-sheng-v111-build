@@ -1,1 +1,21 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJBU0FOL1VCU0FOIGNoZWNrcyBvZiB0aGUgcHJvZHVjdGlvbiBib3VuZGVkIHJlY29yZGVyIGFuZCBwaXhlbCB3cml0ZXIuIiIiCmltcG9ydCBoYXNobGliCmltcG9ydCBqc29uCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgc3VicHJvY2VzcwoKcm9vdD1QYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpvdXQ9cm9vdC8nYnVpbGQvdWZzLXJvb3QtZGlhZ25vc3RpY3MvcHJvZ3Jlc3MvaG9zdCcKb3V0Lm1rZGlyKHBhcmVudHM9VHJ1ZSxleGlzdF9vaz1UcnVlKQoob3V0LydyZXBvcnQuanNvbicpLnVubGluayhtaXNzaW5nX29rPVRydWUpCnNvdXJjZT1yb290LydraXRzL3NoZW5nL0Jvb3RQcm9ncmVzc1Rlc3RzLmMnCnN1YnByb2Nlc3MucnVuKFsnY2xhbmcnLCctc3RkPWMxMScsJy1PMScsJy1nJywnLVdhbGwnLCctV2V4dHJhJywnLVdlcnJvcicsJy1mc2FuaXRpemU9YWRkcmVzcyx1bmRlZmluZWQnLAogICctSScrc3RyKHJvb3QvJ3VlZmktc2hlbmcvU2lsaWNvbi9TaWxpY2l1bS9TaWxpY2l1bVBrZy9MaWJyYXJ5L0ZyYW1lQnVmZmVyU2VyaWFsUG9ydExpYicpLAogIHN0cihzb3VyY2UpLCctbycsc3RyKG91dC8ndGVzdCcpXSxjaGVjaz1UcnVlLHRpbWVvdXQ9NjApCnI9c3VicHJvY2Vzcy5ydW4oW3N0cihvdXQvJ3Rlc3QnKV0sY2hlY2s9VHJ1ZSxjYXB0dXJlX291dHB1dD1UcnVlLHRleHQ9VHJ1ZSx0aW1lb3V0PTMwKQoob3V0LydyZXBvcnQuanNvbicpLndyaXRlX3RleHQoanNvbi5kdW1wcyh7J3Bhc3NlZCc6VHJ1ZSwnb3V0cHV0JzpyLnN0ZG91dCwKICAnc291cmNlcyc6e3N0cihwLnJlbGF0aXZlX3RvKHJvb3QpKTpoYXNobGliLnNoYTI1NihwLnJlYWRfYnl0ZXMoKSkuaGV4ZGlnZXN0KCkgZm9yIHAgaW4KICAgW3NvdXJjZSxzb3VyY2Uud2l0aF9uYW1lKCdCb290UHJvZ3Jlc3NDb3JlLmgnKSxzb3VyY2Uud2l0aF9uYW1lKCdCb290UHJvZ3Jlc3NEaXNwbGF5LmgnKV19LAogICdoYXJkd2FyZV9vYnNlcnZlZCc6RmFsc2V9LGluZGVudD0yKSsnXG4nKQpwcmludChyLnN0ZG91dCxlbmQ9JycpCg==
+#!/usr/bin/env python3
+"""ASAN/UBSAN checks of the production bounded recorder and pixel writer."""
+import hashlib
+import json
+from pathlib import Path
+import subprocess
+
+root=Path(__file__).resolve().parents[1]
+out=root/'build/ufs-root-diagnostics/progress/host'
+out.mkdir(parents=True,exist_ok=True)
+(out/'report.json').unlink(missing_ok=True)
+source=root/'kits/sheng/BootProgressTests.c'
+subprocess.run(['clang','-std=c11','-O1','-g','-Wall','-Wextra','-Werror','-fsanitize=address,undefined',
+  '-I'+str(root/'uefi-sheng/Silicon/Silicium/SiliciumPkg/Library/FrameBufferSerialPortLib'),
+  str(source),'-o',str(out/'test')],check=True,timeout=60)
+r=subprocess.run([str(out/'test')],check=True,capture_output=True,text=True,timeout=30)
+(out/'report.json').write_text(json.dumps({'passed':True,'output':r.stdout,
+  'sources':{str(p.relative_to(root)):hashlib.sha256(p.read_bytes()).hexdigest() for p in
+   [source,source.with_name('BootProgressCore.h'),source.with_name('BootProgressDisplay.h')]},
+  'hardware_observed':False},indent=2)+'\n')
+print(r.stdout,end='')

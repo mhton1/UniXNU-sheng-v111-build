@@ -1,1 +1,134 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gUlBNQiBsaXN0ZW5lciBjb21tYW5kIGRpc3BhdGNoZXI7IHNlZSBTaGVuZ1JwbWIuaC4gRmllbGQgb3JkZXIgYW5kIGZyYW1pbmcgZm9sbG93IHRoZSBRVEVFIFJQTUIgbGlzdGVuZXIgcHJvdG9jb2wuCiNpbmNsdWRlIDxzdHJpbmcuaD4KI2luY2x1ZGUgIlNoZW5nUnBtYi5oIgoKZW51bSB7Q01EX0lOSVQgPSAweDEwMSwgQ01EX1JFQUQgPSAweDEwMiwgQ01EX1dSSVRFID0gMHgxMDMsIENNRF9QQVJUSVRJT04gPSAweDEwNH07CmVudW0ge1JTUF9IRFIgPSAyMCwgUldfUkVRX0hEUiA9IDI0LCBERVZfVFlQRV9VRlMgPSA5LCBERVZfVFlQRV9OT05FID0gMHg3ZmZmZmZmZn07CgpzdGF0aWMgdWludDMyX3QgZ2V0MzIoY29uc3QgdWludDhfdCAqcCwgdWludDMyX3Qgb2ZmKSB7dWludDMyX3QgdjsgbWVtY3B5KCZ2LCBwICsgb2ZmLCA0KTsgcmV0dXJuIHY7fQpzdGF0aWMgdm9pZCBwdXQzMih1aW50OF90ICpwLCB1aW50MzJfdCBvZmYsIHVpbnQzMl90IHYpIHttZW1jcHkocCArIG9mZiwgJnYsIDQpO30KCnN0YXRpYyB2b2lkIGluaXRfcmVzcG9uc2UoY29uc3Qgc3RydWN0IHNoZW5nX3JwbWJfc3RvcmFnZSAqc3QsIHVpbnQ4X3QgKmJ1Ziwgc3RydWN0IHNoZW5nX3JwbWJfc3RhdHMgKnN0YXRzKQp7CiAgICB1aW50MzJfdCB2ZXJzaW9uID0gZ2V0MzIoYnVmLCA0KSwgc2VjdG9ycyA9IDAsIHJlbCA9IDA7CiAgICBpbnQzMl90IHN0YXR1cyA9IDA7CiAgICBpZiAodmVyc2lvbiA9PSAwIHx8IHN0LT5pbmZvKHN0LT5jdHgsICZzZWN0b3JzLCAmcmVsKSAhPSAwKSB7c3RhdHVzID0gLTE7IHNlY3RvcnMgPSByZWwgPSAwO30KICAgIHVpbnQzMl90IG91dF92ZXJzaW9uID0gdmVyc2lvbiA+PSAyID8gMiA6IDE7CiAgICB1aW50MzJfdCBzaXplID0gdmVyc2lvbiA+PSAyID8gNDAgOiAyMDsKICAgIG1lbXNldChidWYsIDAsIHNpemUpOwogICAgcHV0MzIoYnVmLCAwLCBDTURfSU5JVCk7CiAgICBwdXQzMihidWYsIDQsIG91dF92ZXJzaW9uKTsKICAgIHB1dDMyKGJ1ZiwgOCwgKHVpbnQzMl90KXN0YXR1cyk7CiAgICBwdXQzMihidWYsIDEyLCBzZWN0b3JzKTsKICAgIHB1dDMyKGJ1ZiwgMTYsIHJlbCk7CiAgICBpZiAodmVyc2lvbiA+PSAyKSBwdXQzMihidWYsIDIwLCBzdGF0dXMgPT0gMCA/IERFVl9UWVBFX1VGUyA6IERFVl9UWVBFX05PTkUpOwogICAgc3RhdHMtPmxhc3Rfc3RhdHVzID0gc3RhdHVzOwp9CgpzdGF0aWMgdm9pZCByd19yZXNwb25zZSh1aW50OF90ICpidWYsIHVpbnQzMl90IGNtZCwgdWludDMyX3QgdmVyc2lvbiwgaW50MzJfdCBzdGF0dXMsIHVpbnQzMl90IHJlc19sZW4sIHN0cnVjdCBzaGVuZ19ycG1iX3N0YXRzICpzdGF0cykKewogICAgcHV0MzIoYnVmLCAwLCBjbWQpOwogICAgcHV0MzIoYnVmLCA0LCAodWludDMyX3Qpc3RhdHVzKTsKICAgIHB1dDMyKGJ1ZiwgOCwgc3RhdHVzID09IDAgPyByZXNfbGVuIDogMCk7CiAgICBwdXQzMihidWYsIDEyLCBSU1BfSERSKTsKICAgIHB1dDMyKGJ1ZiwgMTYsIHZlcnNpb24pOwogICAgc3RhdHMtPmxhc3Rfc3RhdHVzID0gc3RhdHVzOwp9CgovKiBSZXF1ZXN0IGZyYW1lcyBvZiBhIG11bHRpLWJhdGNoIFJFQUQgd2hvc2UgcmVxdWVzdCBhcmVhIG92ZXJsYXBzIHRoZSByZXNwb25zZSBkYXRhLiBGaWxlIHNjb3BlOiB0aGUga2VybmVsIHRocmVhZCdzIHN0YWNrIGlzIHNtYWxsLiAqLwpzdGF0aWMgdWludDhfdCByZXFfY2FjaGVbKFNIRU5HX1JQTUJfQlVGX0xFTiAtIFJTUF9IRFIpIC8gU0hFTkdfUlBNQl9GUkFNRSAqIFNIRU5HX1JQTUJfRlJBTUVdOwojaWZkZWYgX19BUFBMRV9fCiNkZWZpbmUgU0hFTkdfUlBNQl9ST19DT05TVCBfX2F0dHJpYnV0ZV9fKChzZWN0aW9uKCJfX0RBVEFfQ09OU1QsX19jb25zdCIpKSkKI2Vsc2UKI2RlZmluZSBTSEVOR19SUE1CX1JPX0NPTlNUCiNlbmRpZgpzdGF0aWMgY29uc3QgdWludDhfdCByZWFkX3Jlc3VsdF9yZWdbU0hFTkdfUlBNQl9GUkFNRV0gU0hFTkdfUlBNQl9ST19DT05TVCA9IHtbNTEwXSA9IDB4MDAsIFs1MTFdID0gMHgwNX07CgovKiBSRUFEOiB0aGUgc2VjdXJlIHdvcmxkIHN1cHBsaWVzIG9uZSByZXF1ZXN0IGZyYW1lIHBlciBiYXRjaCwgYmFjayB0byBiYWNrIGF0IHJlcV9idWZmX29mZnNldCAoYXMgdGhlIExpbnV4IGxpc3RlbmVyIGNvbnN1bWVzIHRoZW0pOwogKiBlYWNoIGJhdGNoIGlzIFNQTyBvZiB0aGF0IGZyYW1lIHRoZW4gU1BJIG9mIHVwIHRvIHJlbCBmcmFtZXMgaW50byB0aGUgcmVzcG9uc2UgZGF0YS4gKi8Kc3RhdGljIGludDMyX3QgZG9fcmVhZChjb25zdCBzdHJ1Y3Qgc2hlbmdfcnBtYl9zdG9yYWdlICpzdCwgdWludDhfdCAqYnVmLCB1aW50MzJfdCBsZW4sIHVpbnQzMl90IG51bSwgdWludDMyX3Qgb2ZmKQp7CiAgICB1aW50MzJfdCBzZWN0b3JzLCByZWw7CiAgICBpZiAobnVtID09IDAgfHwgb2ZmIDwgUldfUkVRX0hEUiB8fCBzdC0+aW5mbyhzdC0+Y3R4LCAmc2VjdG9ycywgJnJlbCkgIT0gMCB8fCByZWwgPT0gMCkgcmV0dXJuIC0xOwogICAgaWYgKG51bSA+IGxlbiAvIFNIRU5HX1JQTUJfRlJBTUUpIHJldHVybiAtMTsKICAgIHVpbnQzMl90IGJhdGNoZXMgPSBudW0gLyByZWwgKyAobnVtICUgcmVsICE9IDApOwogICAgdWludDY0X3QgcmVxX2VuZCA9ICh1aW50NjRfdClvZmYgKyAodWludDY0X3QpYmF0Y2hlcyAqIFNIRU5HX1JQTUJfRlJBTUU7CiAgICB1aW50NjRfdCByc3BfZW5kID0gKHVpbnQ2NF90KVJTUF9IRFIgKyAodWludDY0X3QpbnVtICogU0hFTkdfUlBNQl9GUkFNRTsKICAgIGlmIChyZXFfZW5kID4gbGVuIHx8IHJzcF9lbmQgPiBsZW4pIHJldHVybiAtMTsKCiAgICAvKiBUaGUgcmVzcG9uc2Ugb3ZlcndyaXRlcyB0aGUgcmVxdWVzdCBpbiBwbGFjZS4gV2l0aGluIGEgYmF0Y2ggdGhlIFNQTyBwcmVjZWRlcyB0aGUgU1BJLCBzbyBvbmx5IGxhdGVyIGJhdGNoZXMnIGZyYW1lcyBhcmUgYXQgcmlzay4gKi8KICAgIGNvbnN0IHVpbnQ4X3QgKnJlcSA9IGJ1ZiArIG9mZjsKICAgIGlmIChiYXRjaGVzID4gMSAmJiBvZmYgPCByc3BfZW5kICYmIFJTUF9IRFIgPCByZXFfZW5kKSB7CiAgICAgICAgaWYgKChzaXplX3QpYmF0Y2hlcyAqIFNIRU5HX1JQTUJfRlJBTUUgPiBzaXplb2YgcmVxX2NhY2hlKSByZXR1cm4gLTE7CiAgICAgICAgbWVtY3B5KHJlcV9jYWNoZSwgcmVxLCAoc2l6ZV90KWJhdGNoZXMgKiBTSEVOR19SUE1CX0ZSQU1FKTsKICAgICAgICByZXEgPSByZXFfY2FjaGU7CiAgICB9CgogICAgdWludDMyX3QgZG9uZSA9IDA7CiAgICBmb3IgKHVpbnQzMl90IGkgPSAwOyBpIDwgYmF0Y2hlczsgKytpKSB7CiAgICAgICAgdWludDMyX3QgbiA9IG51bSAtIGRvbmUgPCByZWwgPyBudW0gLSBkb25lIDogcmVsOwogICAgICAgIGlmIChzdC0+dHJhbnNmZXIoc3QtPmN0eCwgMSwgKHZvaWQgKikodWludHB0cl90KShyZXEgKyAoc2l6ZV90KWkgKiBTSEVOR19SUE1CX0ZSQU1FKSwgMSkgIT0gMCkgcmV0dXJuIC0xOwogICAgICAgIGlmIChzdC0+dHJhbnNmZXIoc3QtPmN0eCwgMCwgYnVmICsgUlNQX0hEUiArIChzaXplX3QpZG9uZSAqIFNIRU5HX1JQTUJfRlJBTUUsIG4pICE9IDApIHJldHVybiAtMTsKICAgICAgICBkb25lICs9IG47CiAgICB9CiAgICByZXR1cm4gMDsKfQoKLyogV1JJVEU6IHBlciBiYXRjaCBTUE8gb2YgbiBkYXRhIGZyYW1lcywgU1BPIG9mIGEgUkVBRF9SRVNVTFRfUkVHIGZyYW1lLCBTUEkgb2YgdGhlIHJlc3VsdCBmcmFtZSBzdHJhaWdodCBpbnRvIHRoZSByZXNwb25zZS4gKi8Kc3RhdGljIGludDMyX3QgZG9fd3JpdGUoY29uc3Qgc3RydWN0IHNoZW5nX3JwbWJfc3RvcmFnZSAqc3QsIHVpbnQ4X3QgKmJ1ZiwgdWludDMyX3QgbGVuLCB1aW50MzJfdCBudW0sIHVpbnQzMl90IG9mZiwgdWludDMyX3QgZnJhbWVzKQp7CiAgICB1aW50MzJfdCBzZWN0b3JzLCByZWw7CiAgICBpZiAobnVtID09IDAgfHwgZnJhbWVzID09IDAgfHwgb2ZmIDwgUldfUkVRX0hEUiB8fCBzdC0+aW5mbyhzdC0+Y3R4LCAmc2VjdG9ycywgJnJlbCkgIT0gMCB8fCBmcmFtZXMgPiByZWwpIHJldHVybiAtMTsKICAgIGlmIChudW0gPiBsZW4gLyBTSEVOR19SUE1CX0ZSQU1FKSByZXR1cm4gLTE7CiAgICBpZiAoKHVpbnQ2NF90KW9mZiArICh1aW50NjRfdCludW0gKiBTSEVOR19SUE1CX0ZSQU1FID4gbGVuIHx8ICh1aW50NjRfdClSU1BfSERSICsgU0hFTkdfUlBNQl9GUkFNRSA+IGxlbikgcmV0dXJuIC0xOwogICAgLyogb2ZmID49IDI0IHB1dHMgdGhlIGVuZCBvZiB0aGUgZmlyc3QgYmF0Y2ggcGFzdCB0aGUgcmVzdWx0IGZyYW1lIGF0IFsyMCwgNTMyKSwgc28gYSByZXN1bHQgbmV2ZXIgb3ZlcndyaXRlcyBhIGxhdGVyIGJhdGNoJ3MgZnJhbWVzLiAqLwogICAgZm9yICh1aW50MzJfdCBkb25lID0gMDsgZG9uZSA8IG51bTspIHsKICAgICAgICB1aW50MzJfdCBuID0gbnVtIC0gZG9uZSA8IGZyYW1lcyA/IG51bSAtIGRvbmUgOiBmcmFtZXM7CiAgICAgICAgaWYgKHN0LT50cmFuc2ZlcihzdC0+Y3R4LCAxLCBidWYgKyBvZmYgKyAoc2l6ZV90KWRvbmUgKiBTSEVOR19SUE1CX0ZSQU1FLCBuKSAhPSAwKSByZXR1cm4gLTE7CiAgICAgICAgaWYgKHN0LT50cmFuc2ZlcihzdC0+Y3R4LCAxLCAodm9pZCAqKSh1aW50cHRyX3QpcmVhZF9yZXN1bHRfcmVnLCAxKSAhPSAwKSByZXR1cm4gLTE7CiAgICAgICAgaWYgKHN0LT50cmFuc2ZlcihzdC0+Y3R4LCAwLCBidWYgKyBSU1BfSERSLCAxKSAhPSAwKSByZXR1cm4gLTE7CiAgICAgICAgZG9uZSArPSBuOwogICAgfQogICAgcmV0dXJuIDA7Cn0KCmludCBzaGVuZ19ycG1iX2Rpc3BhdGNoKGNvbnN0IHN0cnVjdCBzaGVuZ19ycG1iX3N0b3JhZ2UgKnN0LCB1aW50OF90ICpidWYsIHVpbnQzMl90IGxlbiwgc3RydWN0IHNoZW5nX3JwbWJfc3RhdHMgKnN0YXRzKQp7CiAgICBpZiAoIXN0IHx8ICFzdC0+aW5mbyB8fCAhc3QtPnRyYW5zZmVyIHx8ICFidWYgfHwgIXN0YXRzIHx8IGxlbiA8IFNIRU5HX1JQTUJfQlVGX0xFTikgcmV0dXJuIC0xOwogICAgdWludDMyX3QgY21kID0gZ2V0MzIoYnVmLCAwKTsKICAgIHN3aXRjaCAoY21kKSB7CiAgICBjYXNlIENNRF9JTklUOgogICAgICAgICsrc3RhdHMtPmluaXRzOwogICAgICAgIHN0YXRzLT5sYXN0X2NtZCA9IGNtZDsKICAgICAgICBpbml0X3Jlc3BvbnNlKHN0LCBidWYsIHN0YXRzKTsKICAgICAgICBpZiAoc3RhdHMtPmxhc3Rfc3RhdHVzICE9IDApICsrc3RhdHMtPmVycm9yczsKICAgICAgICByZXR1cm4gMDsKICAgIGNhc2UgQ01EX1JFQUQ6CiAgICBjYXNlIENNRF9XUklURTogewogICAgICAgIHVpbnQzMl90IG51bSA9IGdldDMyKGJ1ZiwgNCksIG9mZiA9IGdldDMyKGJ1ZiwgMTIpLCB2ZXJzaW9uID0gZ2V0MzIoYnVmLCAxNiksIHJlbCA9IGdldDMyKGJ1ZiwgMjApOwogICAgICAgIHN0YXRzLT5sYXN0X2NtZCA9IGNtZDsKICAgICAgICBpbnQzMl90IHN0YXR1czsKICAgICAgICBpZiAoY21kID09IENNRF9SRUFEKSB7KytzdGF0cy0+cmVhZHM7IHN0YXR1cyA9IGRvX3JlYWQoc3QsIGJ1ZiwgbGVuLCBudW0sIG9mZik7fQogICAgICAgIGVsc2Ugeysrc3RhdHMtPndyaXRlczsgc3RhdHVzID0gZG9fd3JpdGUoc3QsIGJ1ZiwgbGVuLCBudW0sIG9mZiwgcmVsKTt9CiAgICAgICAgdWludDMyX3QgcmVzX2xlbiA9IGNtZCA9PSBDTURfUkVBRCA/IG51bSAqIFNIRU5HX1JQTUJfRlJBTUUgOiBTSEVOR19SUE1CX0ZSQU1FOwogICAgICAgIHJ3X3Jlc3BvbnNlKGJ1ZiwgY21kLCB2ZXJzaW9uLCBzdGF0dXMsIHJlc19sZW4sIHN0YXRzKTsKICAgICAgICBpZiAoc3RhdHVzICE9IDApICsrc3RhdHMtPmVycm9yczsKICAgICAgICByZXR1cm4gMDsKICAgIH0KICAgIGNhc2UgQ01EX1BBUlRJVElPTjoKICAgICAgICArK3N0YXRzLT5wYXJ0aXRpb25zOwogICAgICAgIHN0YXRzLT5sYXN0X2NtZCA9IGNtZDsKICAgICAgICBwdXQzMihidWYsIDAsIENNRF9QQVJUSVRJT04pOwogICAgICAgIHB1dDMyKGJ1ZiwgNCwgKHVpbnQzMl90KS0xKTsKICAgICAgICBwdXQzMihidWYsIDgsIDApOwogICAgICAgIHB1dDMyKGJ1ZiwgMTIsIDE2KTsKICAgICAgICBzdGF0cy0+bGFzdF9zdGF0dXMgPSAtMTsKICAgICAgICByZXR1cm4gMDsKICAgIGRlZmF1bHQ6CiAgICAgICAgc3RhdHMtPmxhc3RfY21kID0gY21kOwogICAgICAgIHN0YXRzLT5sYXN0X3N0YXR1cyA9IC0xOwogICAgICAgICsrc3RhdHMtPmVycm9yczsKICAgICAgICByZXR1cm4gLTE7CiAgICB9Cn0K
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// RPMB listener command dispatcher; see ShengRpmb.h. Field order and framing follow the QTEE RPMB listener protocol.
+#include <string.h>
+#include "ShengRpmb.h"
+
+enum {CMD_INIT = 0x101, CMD_READ = 0x102, CMD_WRITE = 0x103, CMD_PARTITION = 0x104};
+enum {RSP_HDR = 20, RW_REQ_HDR = 24, DEV_TYPE_UFS = 9, DEV_TYPE_NONE = 0x7fffffff};
+
+static uint32_t get32(const uint8_t *p, uint32_t off) {uint32_t v; memcpy(&v, p + off, 4); return v;}
+static void put32(uint8_t *p, uint32_t off, uint32_t v) {memcpy(p + off, &v, 4);}
+
+static void init_response(const struct sheng_rpmb_storage *st, uint8_t *buf, struct sheng_rpmb_stats *stats)
+{
+    uint32_t version = get32(buf, 4), sectors = 0, rel = 0;
+    int32_t status = 0;
+    if (version == 0 || st->info(st->ctx, &sectors, &rel) != 0) {status = -1; sectors = rel = 0;}
+    uint32_t out_version = version >= 2 ? 2 : 1;
+    uint32_t size = version >= 2 ? 40 : 20;
+    memset(buf, 0, size);
+    put32(buf, 0, CMD_INIT);
+    put32(buf, 4, out_version);
+    put32(buf, 8, (uint32_t)status);
+    put32(buf, 12, sectors);
+    put32(buf, 16, rel);
+    if (version >= 2) put32(buf, 20, status == 0 ? DEV_TYPE_UFS : DEV_TYPE_NONE);
+    stats->last_status = status;
+}
+
+static void rw_response(uint8_t *buf, uint32_t cmd, uint32_t version, int32_t status, uint32_t res_len, struct sheng_rpmb_stats *stats)
+{
+    put32(buf, 0, cmd);
+    put32(buf, 4, (uint32_t)status);
+    put32(buf, 8, status == 0 ? res_len : 0);
+    put32(buf, 12, RSP_HDR);
+    put32(buf, 16, version);
+    stats->last_status = status;
+}
+
+/* Request frames of a multi-batch READ whose request area overlaps the response data. File scope: the kernel thread's stack is small. */
+static uint8_t req_cache[(SHENG_RPMB_BUF_LEN - RSP_HDR) / SHENG_RPMB_FRAME * SHENG_RPMB_FRAME];
+#ifdef __APPLE__
+#define SHENG_RPMB_RO_CONST __attribute__((section("__DATA_CONST,__const")))
+#else
+#define SHENG_RPMB_RO_CONST
+#endif
+static const uint8_t read_result_reg[SHENG_RPMB_FRAME] SHENG_RPMB_RO_CONST = {[510] = 0x00, [511] = 0x05};
+
+/* READ: the secure world supplies one request frame per batch, back to back at req_buff_offset (as the Linux listener consumes them);
+ * each batch is SPO of that frame then SPI of up to rel frames into the response data. */
+static int32_t do_read(const struct sheng_rpmb_storage *st, uint8_t *buf, uint32_t len, uint32_t num, uint32_t off)
+{
+    uint32_t sectors, rel;
+    if (num == 0 || off < RW_REQ_HDR || st->info(st->ctx, &sectors, &rel) != 0 || rel == 0) return -1;
+    if (num > len / SHENG_RPMB_FRAME) return -1;
+    uint32_t batches = num / rel + (num % rel != 0);
+    uint64_t req_end = (uint64_t)off + (uint64_t)batches * SHENG_RPMB_FRAME;
+    uint64_t rsp_end = (uint64_t)RSP_HDR + (uint64_t)num * SHENG_RPMB_FRAME;
+    if (req_end > len || rsp_end > len) return -1;
+
+    /* The response overwrites the request in place. Within a batch the SPO precedes the SPI, so only later batches' frames are at risk. */
+    const uint8_t *req = buf + off;
+    if (batches > 1 && off < rsp_end && RSP_HDR < req_end) {
+        if ((size_t)batches * SHENG_RPMB_FRAME > sizeof req_cache) return -1;
+        memcpy(req_cache, req, (size_t)batches * SHENG_RPMB_FRAME);
+        req = req_cache;
+    }
+
+    uint32_t done = 0;
+    for (uint32_t i = 0; i < batches; ++i) {
+        uint32_t n = num - done < rel ? num - done : rel;
+        if (st->transfer(st->ctx, 1, (void *)(uintptr_t)(req + (size_t)i * SHENG_RPMB_FRAME), 1) != 0) return -1;
+        if (st->transfer(st->ctx, 0, buf + RSP_HDR + (size_t)done * SHENG_RPMB_FRAME, n) != 0) return -1;
+        done += n;
+    }
+    return 0;
+}
+
+/* WRITE: per batch SPO of n data frames, SPO of a READ_RESULT_REG frame, SPI of the result frame straight into the response. */
+static int32_t do_write(const struct sheng_rpmb_storage *st, uint8_t *buf, uint32_t len, uint32_t num, uint32_t off, uint32_t frames)
+{
+    uint32_t sectors, rel;
+    if (num == 0 || frames == 0 || off < RW_REQ_HDR || st->info(st->ctx, &sectors, &rel) != 0 || frames > rel) return -1;
+    if (num > len / SHENG_RPMB_FRAME) return -1;
+    if ((uint64_t)off + (uint64_t)num * SHENG_RPMB_FRAME > len || (uint64_t)RSP_HDR + SHENG_RPMB_FRAME > len) return -1;
+    /* off >= 24 puts the end of the first batch past the result frame at [20, 532), so a result never overwrites a later batch's frames. */
+    for (uint32_t done = 0; done < num;) {
+        uint32_t n = num - done < frames ? num - done : frames;
+        if (st->transfer(st->ctx, 1, buf + off + (size_t)done * SHENG_RPMB_FRAME, n) != 0) return -1;
+        if (st->transfer(st->ctx, 1, (void *)(uintptr_t)read_result_reg, 1) != 0) return -1;
+        if (st->transfer(st->ctx, 0, buf + RSP_HDR, 1) != 0) return -1;
+        done += n;
+    }
+    return 0;
+}
+
+int sheng_rpmb_dispatch(const struct sheng_rpmb_storage *st, uint8_t *buf, uint32_t len, struct sheng_rpmb_stats *stats)
+{
+    if (!st || !st->info || !st->transfer || !buf || !stats || len < SHENG_RPMB_BUF_LEN) return -1;
+    uint32_t cmd = get32(buf, 0);
+    switch (cmd) {
+    case CMD_INIT:
+        ++stats->inits;
+        stats->last_cmd = cmd;
+        init_response(st, buf, stats);
+        if (stats->last_status != 0) ++stats->errors;
+        return 0;
+    case CMD_READ:
+    case CMD_WRITE: {
+        uint32_t num = get32(buf, 4), off = get32(buf, 12), version = get32(buf, 16), rel = get32(buf, 20);
+        stats->last_cmd = cmd;
+        int32_t status;
+        if (cmd == CMD_READ) {++stats->reads; status = do_read(st, buf, len, num, off);}
+        else {++stats->writes; status = do_write(st, buf, len, num, off, rel);}
+        uint32_t res_len = cmd == CMD_READ ? num * SHENG_RPMB_FRAME : SHENG_RPMB_FRAME;
+        rw_response(buf, cmd, version, status, res_len, stats);
+        if (status != 0) ++stats->errors;
+        return 0;
+    }
+    case CMD_PARTITION:
+        ++stats->partitions;
+        stats->last_cmd = cmd;
+        put32(buf, 0, CMD_PARTITION);
+        put32(buf, 4, (uint32_t)-1);
+        put32(buf, 8, 0);
+        put32(buf, 12, 16);
+        stats->last_status = -1;
+        return 0;
+    default:
+        stats->last_cmd = cmd;
+        stats->last_status = -1;
+        ++stats->errors;
+        return -1;
+    }
+}

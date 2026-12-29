@@ -1,1 +1,34 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJEZXJpdmUgc2hlbmcgYzcgQkRGcyBmcm9tIHRoZSBwaW5uZWQgdXBzdHJlYW0gYm9hcmQtMi5iaW4sIHdpdGhvdXQgdmVuZG9yIGJsb2JzLiIiIgppbXBvcnQgaGFzaGxpYgppbXBvcnQgc3RydWN0ClNPVVJDRV9TSEEyNTYgPSAnNmE5ODIzN2M3NDNkODY0NzczYTU0N2U4MWUyM2YwYzZkYzcyMWRjZDczMzE5MjZiZWU3MzgxZTIxNTJlMDBmZCcKZGVmIHJlY29yZHMoZGF0YSk6CiAgICBhdCA9IDAKICAgIHdoaWxlIGF0IDwgbGVuKGRhdGEpOgogICAgICAgIGlmIGxlbihkYXRhKS1hdCA8IDg6IHJhaXNlIFZhbHVlRXJyb3IoJ3RydW5jYXRlZCBCREYgVExWJykKICAgICAgICB0YWcsIHNpemUgPSBzdHJ1Y3QudW5wYWNrX2Zyb20oJzxJSScsIGRhdGEsIGF0KQogICAgICAgIGVuZCA9IGF0ICsgOCArIHNpemUKICAgICAgICBwYWRkZWQgPSAoZW5kICsgMykgJiB+MwogICAgICAgIGlmIHBhZGRlZCA+IGxlbihkYXRhKTogcmFpc2UgVmFsdWVFcnJvcignQkRGIFRMViBvdXQgb2YgYm91bmRzJykKICAgICAgICB5aWVsZCB0YWcsIGRhdGFbYXQrODplbmRdLCBkYXRhW2VuZDpwYWRkZWRdCiAgICAgICAgYXQgPSBwYWRkZWQKCmRlZiBwYWNrKHRhZywgZGF0YSwgcGFkZGluZz1iJycpOgogICAgY291bnQgPSAoLWxlbihkYXRhKSkgJiAzCiAgICByZXR1cm4gc3RydWN0LnBhY2soJzxJSScsIHRhZywgbGVuKGRhdGEpKSArIGRhdGEgKyBiJ1wwJypjb3VudAoKZGVmIGRlcml2ZShzb3VyY2UpOgogICAgaWYgaGFzaGxpYi5zaGEyNTYoc291cmNlKS5oZXhkaWdlc3QoKSAhPSBTT1VSQ0VfU0hBMjU2OiByYWlzZSBWYWx1ZUVycm9yKCd1bmV4cGVjdGVkIHVwc3RyZWFtIEJERiBTSEEtMjU2JykKICAgIG91dGVyID0gbGlzdChyZWNvcmRzKHNvdXJjZVsyMDpdKSk7IGJvYXJkcyA9IFtpIGZvciBpLHIgaW4gZW51bWVyYXRlKG91dGVyKSBpZiByWzBdID09IDBdCiAgICBkZWYgcGF5bG9hZChpbmRleCk6CiAgICAgICAgcmV0dXJuIG5leHQodiBmb3Igayx2LF8gaW4gcmVjb3JkcyhvdXRlcltib2FyZHNbaW5kZXhdXVsxXSkgaWYgayA9PSAxKQogICAgbW9iaWxlLCBmYWxsYmFjayA9IHBheWxvYWQoNyksIHBheWxvYWQoMjApCiAgICBmb3IgaW5kZXggaW4gKDYsMjApOgogICAgICAgIGF0PWJvYXJkc1tpbmRleF07IHRhZyxkYXRhLHBhZGRpbmc9b3V0ZXJbYXRdCiAgICAgICAgZGF0YT1iJycuam9pbihwYWNrKGssbW9iaWxlIGlmIGs9PTEgZWxzZSB2LHBhZCkgZm9yIGssdixwYWQgaW4gcmVjb3JkcyhkYXRhKSkKICAgICAgICBvdXRlclthdF09KHRhZyxkYXRhLHBhZGRpbmcpCiAgICBmb3IgYXQgaW4gYm9hcmRzOgogICAgICAgIHRhZyxkYXRhLHBhZGRpbmc9b3V0ZXJbYXRdCiAgICAgICAgb3V0ZXJbYXRdPSh0YWcsYicnLmpvaW4ocGFjayhrLHYscGFkKSBmb3Igayx2LHBhZCBpbiByZWNvcmRzKGRhdGEpKSxwYWRkaW5nKQogICAgcmV0dXJuIHsnYm9hcmQtMi5iaW4nOnNvdXJjZVs6MjBdK2InJy5qb2luKHBhY2soKnIpIGZvciByIGluIG91dGVyKSwnYm9hcmQuYmluJzpmYWxsYmFja30K
+#!/usr/bin/env python3
+"""Derive sheng c7 BDFs from the pinned upstream board-2.bin, without vendor blobs."""
+import hashlib
+import struct
+SOURCE_SHA256 = '6a98237c743d864773a547e81e23f0c6dc721dcd7331926bee7381e2152e00fd'
+def records(data):
+    at = 0
+    while at < len(data):
+        if len(data)-at < 8: raise ValueError('truncated BDF TLV')
+        tag, size = struct.unpack_from('<II', data, at)
+        end = at + 8 + size
+        padded = (end + 3) & ~3
+        if padded > len(data): raise ValueError('BDF TLV out of bounds')
+        yield tag, data[at+8:end], data[end:padded]
+        at = padded
+
+def pack(tag, data, padding=b''):
+    count = (-len(data)) & 3
+    return struct.pack('<II', tag, len(data)) + data + b'\0'*count
+
+def derive(source):
+    if hashlib.sha256(source).hexdigest() != SOURCE_SHA256: raise ValueError('unexpected upstream BDF SHA-256')
+    outer = list(records(source[20:])); boards = [i for i,r in enumerate(outer) if r[0] == 0]
+    def payload(index):
+        return next(v for k,v,_ in records(outer[boards[index]][1]) if k == 1)
+    mobile, fallback = payload(7), payload(20)
+    for index in (6,20):
+        at=boards[index]; tag,data,padding=outer[at]
+        data=b''.join(pack(k,mobile if k==1 else v,pad) for k,v,pad in records(data))
+        outer[at]=(tag,data,padding)
+    for at in boards:
+        tag,data,padding=outer[at]
+        outer[at]=(tag,b''.join(pack(k,v,pad) for k,v,pad in records(data)),padding)
+    return {'board-2.bin':source[:20]+b''.join(pack(*r) for r in outer),'board.bin':fallback}

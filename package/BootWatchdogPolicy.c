@@ -1,1 +1,247 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVAovLyBFeHBsaWNpdCB0ZW1wb3JhcnkgYnJpbmctdXAgcG9saWN5IGZvciBhbiB1bmF2YWlsYWJsZSB3YXRjaGRvZyBiYWNrZW5kLgovLyBSdW5zIGFmdGVyIHdyaXRhYmxlIHNjcmF0Y2ggRGF0YSBtb3VudHMsIGJlZm9yZSB0aGUgdW5jaGFuZ2VkIGxhdW5jaGQgZXhlYy4KI2luY2x1ZGUgPHN5cy9wYXJhbS5oPgojaW5jbHVkZSA8c3lzL3N5c3RtLmg+CiNpbmNsdWRlIDxzeXMvcHJvYy5oPgojaW5jbHVkZSA8c3lzL3N5c3Byb3RvLmg+CiNpbmNsdWRlIDxzeXMvZmNudGwuaD4KI2luY2x1ZGUgPHN5cy9zdGF0Lmg+CiNpbmNsdWRlIDxwZXhwZXJ0L3BleHBlcnQuaD4KCmV4dGVybiB2b2lkIGJvb3RfbG9nX3N0YXJ0dXBfcmVzdWx0KGNvbnN0IGNoYXIgKiwgaW50KSBfX2F0dHJpYnV0ZV9fKCh3ZWFrX2ltcG9ydCkpOwpzdGF0aWMgaW50IHBvbGljeV9zdGVwKGNvbnN0IGNoYXIgKnN0YWdlLCBpbnQgcmVzdWx0KSB7CiBpZiAoJmJvb3RfbG9nX3N0YXJ0dXBfcmVzdWx0KSBib290X2xvZ19zdGFydHVwX3Jlc3VsdChzdGFnZSwgcmVzdWx0KTsKIHJldHVybiByZXN1bHQ7Cn0KI2RlZmluZSBQT0xJQ1lfQ0FMTChzdGFnZSwgZXhwcmVzc2lvbikgKHBvbGljeV9zdGVwKHN0YWdlICIgZW50ZXIiLCAwKSwgcG9saWN5X3N0ZXAoc3RhZ2UgIiByZXR1cm5lZCIsIChleHByZXNzaW9uKSkpCgpzdGF0aWMgY29uc3QgY2hhciBwb2xpY3lfaGVhZFtdIF9fYXR0cmlidXRlX18oKHNlY3Rpb24oIl9fREFUQV9DT05TVCxfX2NvbnN0IikpKSA9CiAiPD94bWwgdmVyc2lvbj1cIjEuMFwiIGVuY29kaW5nPVwiVVRGLThcIj8+XG4iCiAiPCFET0NUWVBFIHBsaXN0IFBVQkxJQyBcIi0vL0FwcGxlLy9EVEQgUExJU1QgMS4wLy9FTlwiIFwiaHR0cDovL3d3dy5hcHBsZS5jb20vRFREcy9Qcm9wZXJ0eUxpc3QtMS4wLmR0ZFwiPlxuIgogIjxwbGlzdCB2ZXJzaW9uPVwiMS4wXCI+PGRpY3Q+IjsKc3RhdGljIGNvbnN0IGNoYXIgcG9saWN5X3dhdGNoZG9nZFtdIF9fYXR0cmlidXRlX18oKHNlY3Rpb24oIl9fREFUQV9DT05TVCxfX2NvbnN0IikpKSA9ICI8a2V5PmNvbS5hcHBsZS53YXRjaGRvZ2Q8L2tleT48dHJ1ZS8+IjsKLy8gQnJpbmctdXAgaXNvbGF0aW9uOiBoYXJkd2FyZSBzdGFja3Mgc2hvdyBpZGVudGl0eXNlcnZpY2VzZCwgY29udGV4dHN0b3JlZCBhbmQgbG9jYXRpb25kIGluIGEKLy8gY3ljbGUgb2Ygc3luY2hyb25vdXMgWFBDIHdhaXRzLiBBIGRpc2FibGVkIGpvYiBtYWtlcyBpdHMgTWFjaCBzZXJ2aWNlIGxvb2t1cHMgZmFpbCBpbnN0ZWFkIG9mIGhhbmcuCi8vIGRpc2FibGUtam9icz08bGFiZWw+Wyw8bGFiZWw+Li4uXSAocmVzdHJpY3RlZCBsYWJlbCBjaGFyYWN0ZXJzLCBib3VuZGVkIGxlbmd0aCkuCnN0YXRpYyBjb25zdCBjaGFyIHBvbGljeV90YWlsW10gX19hdHRyaWJ1dGVfXygoc2VjdGlvbigiX19EQVRBX0NPTlNULF9fY29uc3QiKSkpID0gIjwvZGljdD48L3BsaXN0PlxuIjsKLy8gbGl0ZT0xOiBqb2JzIHRoYXQgb25seSByZWFjaCBmb3IgdGhlIG5ldHdvcmssIGlDbG91ZCBvciB0aGUgcGhvdG8gbGlicmFyeSBhbmQgaGF2ZSBub3RoaW5nIHRvIGRvIG9uIHRoaXMgdGFibGV0IChubyByYWRpb3MsIG5vIGFjY291bnRzKSwKLy8gYWxsIG9mIHdoaWNoIHN0YXJ0IGF0IHRoZSBmaXJzdCBib290IG9mIGEgZnJlc2ggRGF0YSBhbmQgY29tcGV0ZSB3aXRoIFNwcmluZ0JvYXJkIGZvciB0aGUgQ1BVIGFuZCBmb3IgbWVtb3J5LiBUaGUgZmlyc3QgdGhyZWUgYXJlIHRoZQovLyBjeWNsZSBvZiBzeW5jaHJvbm91cyBYUEMgd2FpdHMgdGhlIGlzb2xhdGlvbiB3b3JrIGZvdW5kLiBMYWJlbHMgYXJlIHRoZSBvbmVzIGluIHRoZSB0YXJnZXQncyBvd24gTGF1bmNoRGFlbW9ucy4Kc3RhdGljIGNvbnN0IGNoYXIgbGl0ZV9qb2JzW10gX19hdHRyaWJ1dGVfXygoc2VjdGlvbigiX19EQVRBX0NPTlNULF9fY29uc3QiKSkpID0KICJjb20uYXBwbGUuaWRlbnRpdHlzZXJ2aWNlc2QsY29tLmFwcGxlLmxvY2F0aW9uZCxjb20uYXBwbGUuQ29tbUNlbnRlciwiCiAiY29tLmFwcGxlLnBob3RvYW5hbHlzaXNkLGNvbS5hcHBsZS5tZWRpYWFuYWx5c2lzZCxjb20uYXBwbGUubWVkaWFzdHJlYW0ubXN0cmVhbWQsY29tLmFwcGxlLmljbG91ZC5zZWFyY2hwYXJ0eWQsIgogImNvbS5hcHBsZS5maW5kbXkuZmluZG15YmVhY29uaW5nZCxjb20uYXBwbGUuZmluYW5jZWQsY29tLmFwcGxlLnNvZnR3YXJldXBkYXRlc2VydmljZXNkLCIKICJjb20uYXBwbGUubmRvYWdlbnQsY29tLmFwcGxlLmJpb21lc3luY2QsY29tLmFwcGxlLmVtYWlsLm1haWxkLGNvbS5hcHBsZS5hbXNlbmdhZ2VtZW50ZCxjb20uYXBwbGUuYWRpZCxjb20uYXBwbGUuZXllcmVsaWVmZCwiCiAvLyBDcmFzaCBvciByZXNwYXduIGxvb3BzIHNlZW4gb24gaGFyZHdhcmUgKGludC0xNzYpOiBmYWlycGxheWQuQTIgaXMgS2VlcEFsaXZlIGFuZCBleGl0cyBhdCBvbmNlICgyMiBsYXVuY2hlcyBpbiA2IG1pbnV0ZXMpLCBwYXNzZCBjcmFzaGVzLAogLy8gb2JsaXRlcmF0aW9uIGlzIGEgZGF0YS13aXBlIGRhZW1vbiB3aXRoIG5vdGhpbmcgdG8gZG8gaGVyZS4gaWNvbnNlcnZpY2VzYWdlbnQgYWxzbyBkaWVzIGluIENJOjpHTENvbnRleHQ6OmluaXQsIGJ1dCBkaXNhYmxpbmcgaXQgbGVhdmVzCiAvLyB0aGUgaWNvbnMgbWlzc2luZyAoc2VlbiBvbiBoYXJkd2FyZSksIHNvIHRoZSB1c3VhbCBsaXRlIHBvbGljeSBrZWVwcyBpdCBlbmFibGVkLiBjb3JlZHVldGQga2VlcHMgb25lIHRocmVhZCBhYm92ZSA1MCAlIG9mIGEgY29yZSBmb3IgdGhlIHdob2xlIGJvb3QKIC8vICh0aGUga2VybmVsJ3MgImJ1cm5pbmcgQ1BVIiByZXBvcnQgaW4gaTQ4MCB0byBpNTU2KSwgaG9sZGluZyBhIGJpZyBjb3JlIGFuZCB0aGUgUCBkb21haW4gYXQgaXRzIHRvcCBjbG9jay4KICJjb20uYXBwbGUuZmFpcnBsYXlkLkEyLGNvbS5hcHBsZS5wYXNzZCxjb20uYXBwbGUubW9iaWxlLm9ibGl0ZXJhdGlvbixjb20uYXBwbGUuY29yZWR1ZXRkLCIKIC8vIEFkdmljZSBhbmQgc3RhdGlzdGljcyBzZXJ2aWNlcyB3aXRoIG5vdGhpbmcgdG8gYWR2aXNlIG9uIGhlcmUgKHVudGFnZ2VkLTNmMmJkNjgwOiBQZXJmUG93ZXJTZXJ2aWNlcyBhbG9uZSBoZWxkIDEuOCBvZiA3IENQVXMgd2hpbGUgaXQKIC8vIHdyb3RlIGl0cyBwb3dlciBkYXRhYmFzZSwgQmFja2dyb3VuZFNob3J0Y3V0UnVubmVyIDAuMyB0byAwLjUgYWxsIGJvb3QsIGR1ZXRleHBlcnRkIDAuMTcgaW4gU2FmYXJpKS4gVGVtcG9yYXJpbHkgZGlzYWJsZWQgdG8gbWVhc3VyZS4KICJjb20uYXBwbGUuUGVyZlBvd2VyU2VydmljZXMsY29tLmFwcGxlLlBlcmZQb3dlclNlcnZpY2VzRXh0ZW5kZWQsY29tLmFwcGxlLnBlcmZwb3dlcm1ldHJpY2QsY29tLmFwcGxlLnNpcmlpbmZlcmVuY2VkLCIKICJjb20uYXBwbGUuc2lyaWtub3dsZWRnZWQsY29tLmFwcGxlLnNpcmlhY3Rpb25zZCxjb20uYXBwbGUuZHVldGV4cGVydGQsY29tLmFwcGxlLm1vZGVsY2F0YWxvZ2QiOwovLyBUaGUgYm9hcmQncyBhbHdheXMtb24gc3dpdGNoZXMgKHBleHBlcnQvZ2VuL2Jvb3RhcmdzLmMgcmVhZHMgdGhlbSBhZnRlciB0aGUgY29tbWFuZCBsaW5lLCB3aGljaCB3aW5zKSwgc28gdGhlIGJvb3QgbG9hZGVyJ3MgbGluZSwKLy8gYXQgbW9zdCAxMDAwIGJ5dGVzLCBjYXJyaWVzIG9ubHkgd2hhdCBjaGFuZ2VzIGJldHdlZW4gaW1hZ2VzOiB0aGUgc3RhZ2VkIHN5c3RlbSBhcHBzJyB2aWV3IG92ZXIgL0FwcGxpY2F0aW9ucyAodGhlaXIgaWNvbnMpLCB0aGUKLy8gZGF0YS1wcm90ZWN0aW9uIGNsYXNzIGtlcHQgb24gdGhlIHVuZW5jcnlwdGVkIERhdGEgdm9sdW1lIChQb3N0ZXJCb2FyZCdzIHdhbGxwYXBlciBzdG9yZSksIGFuZCB0aGUgY2FtZXJhIGRhZW1vbiBvZmYgKG5vIGNhbWVyYToKLy8gaXQgaGVsZCBhIEdQVSBjbGllbnQgYW5kIHdyb3RlIGRlbmllZCB0cmFjZSBmaWxlcyBldmVyeSA1IHMpLgovLyBUaGUgc2NoZWR1bGVyIGh5Z2llbmUgY2hlY2tzIG9mIGEgZGV2ZWxvcG1lbnQga2VybmVsIGFyZSBvZmYsIGFzIGEgc2hpcHBpbmcgKHJlbGVhc2UpIGtlcm5lbCBoYXMgbm9uZS4gVGhlaXIgZGVmYXVsdCBtb2RlICgyKQovLyBwYW5pY3M6IGFuIGludGVycnVwdHMtb2ZmIHdpbmRvdyBvZiA3ODYgdXMgaW4gYSB3b3JrIHF1ZXVlIHRocmVhZCdzIHByaW9yaXR5IGNoYW5nZSBwYW5pY2tlZCB0aGUgYm9hcmQgKHVudGFnZ2VkLTIwM2ZkNDViZikuCi8vIE1vZGUgMSAodHJhY2UpIHJlcG9ydHMgb25seSB0byBrZGVidWcgYW5kIERUcmFjZSwgd2hpY2ggbm90aGluZyBvbiB0aGlzIGJvYXJkIHJlY29yZHMsIGFuZCBrZWVwcyB0aGUgd2hvbGUgbWVhc3VyZW1lbnQ6IGV2ZXJ5IG91dGVybW9zdAovLyBwcmVlbXB0aW9uIGRpc2FibGUgbWFza3MgaW50ZXJydXB0cyBhbmQgdGFrZXMgYSB0aHJlZS1mcmFtZSBiYWNrdHJhY2UgYW5kIGEgdGltZXN0YW1wLCBldmVyeSBtYXRjaGluZyBlbmFibGUgYW5vdGhlciB0aW1lc3RhbXAKLy8gKG9zZm1rL2FybS9wcmVlbXB0aW9uX2Rpc2FibGUuYykuIFRoZSBpbnRlcnJ1cHQgY2hlY2sgb2YgeG51LTEyMzc3IHRha2VzIGEgdGltZXN0YW1wIGF0IGV2ZXJ5IGludGVycnVwdCBtYXNrIGFuZCB1bm1hc2sgaW4gYW55Ci8vIG1vZGUsIGFzIGxvbmcgYXMgaXRzIHN0YXRpYyBrZXkgaXMgb24gKG9zZm1rL2FybS9tYWNoaW5lX3JvdXRpbmVzX2NvbW1vbi5jOyB4bnUtMTAwNjMgdGFrZXMgaXQgb25seSB3aGlsZSBhIG1vZGUgaXMgb24pLiBTbyBib3RoCi8vIG1vZGVzIGFyZSAwIGFuZCB2YWxpZGF0aW9uX2Rpc2FibGVzIHR1cm5zIHRoZSB0d28gc3RhdGljIGtleXMgb2ZmICgweDEwMDAwIHByZWVtcHRpb24sIDB4NDAgaW50ZXJydXB0czsgdGhpcyB0YWtlcyBhIGtlcm5lbCB3aG9zZQovLyBzdGF0aWMga2V5cyByZWFkIHRoZSBidWlsdC1pbiBhcmd1bWVudHMsIG90aGVyd2lzZSBvbmx5IHRoZSBtb2RlcyBhcHBseSkuIEl0cyBiaXQgMHgxMDAwIHN0b3BzIHRoZSBkZXZlbG9wbWVudCBrZXJuZWwgZnJvbQovLyB6ZXJvLWZpbGxpbmcgZXZlcnkgb3RoZXIgcGFnZSBhIHByb2Nlc3MgcmVsZWFzZXMgd2l0aCBtYWR2aXNlIChtYWR2aXNlX2ZyZWVfZGVidWdfc29tZXRpbWVzLCBvc2Ztay92bS92bV9vYmplY3QuYyksIHdoaWNoIGEKLy8gcmVsZWFzZSBrZXJuZWwgbmV2ZXIgZG9lcy4gVGhlIGNoZWNrcyB0aGF0IGZpbmQga2VybmVsIGRlZmVjdHMgKGFzc2VydGlvbnMgMHg4MDAsIG1hcHBpbmcgbGlzdCAweDQsIHByb2Nlc3MgcmVmZXJlbmNlIHRyYWNraW5nCi8vIDB4MjAwMDApIHN0YXkgb24uCi8vIFRoZSBjb21tYW5kIGxpbmUgd2luczogdmFsaWRhdGlvbl9kaXNhYmxlcz0wIHNjaGVkX3ByZWVtcHRpb25fZGlzYWJsZV9kZWJ1Z19tb2RlPTEgaW50ZXJydXB0LW1hc2tlZC1kZWJ1Zy1tb2RlPTEgdHJhY2VzIGFnYWluLgovLyBtYWNPUyAyNy4zIGFsc28gdGFrZXMgaGVyZSB0aGUgc3dpdGNoZXMgb25seSBpdHMga2VybmVsIHJlYWRzLCB3aGljaCBkbyBub3QgZml0IHRoZSBjb21tYW5kIGxpbmUgYW55IG1vcmU6IHVzZXJzcGFjZSByZWFkcyB0aGUKLy8gc2NhbGVkIHRpbWViYXNlIGl0c2VsZiwgc2lnbmF0dXJlcyBhcmUgYXV0aGVudGljYXRlZCBwZXIgYmxvY2sgYXQgZmlyc3QgdXNlLCB0aGUgY292ZXIgdG91Y2hwYWQgdGFrZXMgYSBsb25lIGNvbnRhY3QsIHRoZQovLyBzY2hlZHVsZXIncyB0d28tY2x1c3RlciBtYXRyaXgsIHRoZSBib290IHBheWxvYWQncyBtZW1vcnkgcmV0dXJuZWQsIHRoZSB0aGVybWFsIHByb2JlIChzYW1wbGVkIGV2ZXJ5IDEwMCBtcykgYW5kIHRoZSBsZXZlbCBtYWNPUwovLyByZWFkcyBmcm9tIGl0LCB0aGUgYm9hcmQgY2xvY2ssIGFuZCBDSV9FTkFCTEVfTVBTPTAgaW5qZWN0ZWQgaW50byBpY29uc2VydmljZXNhZ2VudCBhdCBleGVjdmUgYmVmb3JlIENvcmUgSW1hZ2UgbGF0Y2hlcyBNUFMuCi8vIFRoZSBNZXRhbCBwbHVnaW4gcmVhZHMgaXRzIG93biBzd2l0Y2hlcyBmcm9tIGtlcm4uYm9vdGFyZ3MsIHNvIHRoZXkgc3RheSBvbiB0aGUgY29tbWFuZCBsaW5lLgovLyBncHUtb3duZWQtY29oZXJlbnQ9MSBtYXBzIHRoZSBHUFUncyBvd24gYnVmZmVycyBvbiB0aGUgSU8tY29oZXJlbnQgcGF0aCBvbmNlIHRoZSBib290J3MgY29oZXJlbmNlIHByb29mIHBhc3NlcyAoR3B1UG93ZXJQcm9iZS5jcHApLAovLyBhbmQgb25seSB0aGVuIGRvZXMgdGhlIGtlcm5lbCByZXBvcnQgTmF0aXZlQWRyZW5vUGFyYW1zT3duZWRDb2hlcmVudC4gVHVybmlwIG9mZmVycyBpdHMgY2FjaGVkIGNvaGVyZW50IG1lbW9yeSB0eXBlIG9uIHRoYXQgZmxhZwovLyBhbG9uZSwgYW5kIHRoZSBtZXRhbDJ2dWxrYW4gcnVudGltZSByZWZ1c2VzIGEgZGV2aWNlIHdpdGhvdXQgYSBIT1NUX1ZJU0lCTEUsIEhPU1RfQ09IRVJFTlQgYW5kIEhPU1RfQ0FDSEVEIHR5cGU6IHdpdGhvdXQgdGhlIHN3aXRjaAovLyB0aGUgcGx1Z2luIGhhcyBubyBkZXZpY2UgYW5kIFdpbmRvd1NlcnZlciBhYm9ydHMgYWZ0ZXIgd2FpdGluZyAzMCBzIGZvciBvbmUuIGdwdS1vd25lZC1jb2hlcmVudD0wIHR1cm5zIGl0IG9mZi4KLy8gdm1tLWhpZGUgbmFtZXMgdGhlIHByb2Nlc3NlcyB0aGF0IHJlYWQga2Vybi5odl92bW1fcHJlc2VudCBhcyAwIChVbmlYTlUncyBtYWNvcy12bW0tcHJlc2VudC1wcm9jLWZpbHRlciBwYXRjaDsgQU1GSSBhbmQgZXZlcnkKLy8gb3RoZXIgcmVhZGVyIHN0aWxsIHNlZSAvZGVmYXVsdHMvdm1tLXByZXNlbnQpOiB0aGUgQXBwbGUgSUQsIHB1c2gvSURTL2lNZXNzYWdlLCBBaXJQbGF5IGFuZCBDb250aW51aXR5IGRhZW1vbnMgdGhlbiB0YWtlIHRoZQovLyBwaHlzaWNhbC1NYWMgRmFpclBsYXlJT0tpdCwgQW5pc2V0dGUsIEFQTlMsIElEUyBhbmQgbmV0d29yay1wcm9maWxlIG1vbml0b3JpbmcgcGF0aHMuIEEga2VybmVsIHdpdGhvdXQgdGhlIHBhdGNoIGlnbm9yZXMgaXQuCi8vIENvbnRyb2xDZW50ZXIgaG9zdHMgdGhlIEFpclBsYXkgcmVjZWl2ZXI6IC1bQVBSS1N0cmVhbVJlbmRlcmluZ01hbmFnZXIgaXNBaXJQbGF5UmVjZWl2ZXJTdXBwb3J0ZWRdIHJldHVybnMKLy8gSXNBcHBsZUludGVybmFsQnVpbGQoKSB3aGVuIEFQU0lzVmlydHVhbE1hY2hpbmUoKSByZWFkcyBrZXJuLmh2X3ZtbV9wcmVzZW50IGFzIDEsIHNvIHRoZSByZWNlaXZlciBuZXZlciBiaW5kcyBwb3J0IDcwMDAKLy8gb3IgYWR2ZXJ0aXNlcyBfYWlycGxheS5fdGNwL19yYW9wLl90Y3AuIHdpZmlwMnBkIGNoZWNrcyBrZXJuLmh2X3ZtbV9wcmVzZW50IGRpcmVjdGx5IGFuZCByZWplY3RzIGFsbCBYUEMgY2xpZW50cwovLyAoImJlY2F1c2UgdmlydHVhbCBtYWNoaW5lIGRvZXMgbm90IHN1cHBvcnQgV2ktRmkiKSwgcHJldmVudGluZyBBaXJEcm9wL21ETlMvc2hhcmluZ2QgZnJvbSBhY3RpdmF0aW5nIGF3ZGwwIGV2ZW4gd2hlbgovLyBhd2RsPTEgZXhwb3NlcyB0aGUgcmVhbCBkYWVtb24uIFdlYXRoZXIgYW5kIFdlYXRoZXJXaWRnZXQgbG9hZCBWRlguZnJhbWV3b3JrLCB3aGljaCByZWFkcyBrZXJuLmh2X3ZtbV9wcmVzZW50IG9uY2UKLy8gZHVyaW5nIGluaXRpYWxpemF0aW9uIGFuZCBkaXNhYmxlcyBNZXRhbCBUaWVyLTIgYXJndW1lbnQtYnVmZmVyIGVuY29kaW5nIChuZXdBcmd1bWVudEVuY29kZXJXaXRoQnVmZmVyQmluZGluZzopCi8vIHdoZW5ldmVyIGl0IHJlYWRzIDEgKHZlcmlmaWVkIG9uIGJvdGggQXBwbGUgc2lsaWNvbiBzdG9jayBtYWNPUyBhbmQgQWRyZW5vIDc0MCksIGxlYXZpbmcgV2VhdGhlcidzIGFuaW1hdGVkIDNEIHNreQovLyBiYWNrZ3JvdW5kIGFzIGEgZmxhdCBncmFkaWVudCB3aXRoIHplcm8gY2xvdWRzIG9yIHBhcnRpY2xlcy4gVGhlIGtlcm5lbCBjb21wYXJlcyBlYWNoIG5hbWUgd2l0aCBwcm9jX2Jlc3RfbmFtZSBhbmQKLy8ga2VlcHMgMjU1IGJ5dGVzIG9mIHRoZSBsaXN0OyBhIG5hbWUgd2l0aCBhIHNwYWNlICh0aGUgIkFpclBsYXkgUmVjZWl2ZXIiIGFwcCkgY2Fubm90IGJlIGxpc3RlZCwgYXMgdGhlIGJvb3QgYXJndW1lbnRzCi8vIGFyZSBzcGxpdCBhdCBzcGFjZXMuCi8vIFJlcG9ydE1lbW9yeUV4Y2VwdGlvbiBpcyBvZmY6IHNtYWxsIGRhZW1vbnMgY3Jvc3MgdGhlaXIgYWR2aXNvcnkgbWVtb3J5IGxpbWl0cyBoZXJlLCBhbmQgaXQgd3JvdGUgYSBkaWFnbm9zdGljIGZvciBlYWNoCi8vIGNyb3NzaW5nIGF0IHVwIHRvIDYyJSBvZiBhIENQVSAobWFjT1MgY2Q0My9jZDQ0KS4KY2hhciBQRV9idWlsdGluX2Jvb3RfYXJnc1tdPSJvd25lci1zdGFnZWQtYXBwcz0xIG93bmVyLWRhdGFwcm90ZWN0PTEgdWVmaS13YXRjaGRvZz0xICIKI2lmIGRlZmluZWQoWE5VX1RBUkdFVF9PU19PU1gpICYmIFhOVV9UQVJHRVRfT1NfT1NYCiAgICAiZGlzYWJsZS1qb2JzPWNvbS5hcHBsZS5SZXBvcnRNZW1vcnlFeGNlcHRpb24gIgojZWxzZQogICAgImRpc2FibGUtam9icz1jb20uYXBwbGUuY2FtZXJhY2FwdHVyZWQsY29tLmFwcGxlLlJlcG9ydE1lbW9yeUV4Y2VwdGlvbiAiCiNlbmRpZgogICAgInNjaGVkX3ByZWVtcHRpb25fZGlzYWJsZV9kZWJ1Z19tb2RlPTAgaW50ZXJydXB0LW1hc2tlZC1kZWJ1Zy1tb2RlPTAgdmFsaWRhdGlvbl9kaXNhYmxlcz0weDExMDQwIgojaWYgWE5VX1RBUkdFVF9PU19PU1gKICAgICIgdGltZWJhc2UtdXNlcj0xIGNzLWxhenk9MSBrZXlib2FyZC1sb25lPTEgYXJtY3B1LWVkZ2U9MSBib290LXBheWxvYWQtcmVsZWFzZT0xIHRoZXJtYWw9MSB0aGVybWFsLW1zPTEwMCB0aGVybWFsLWxldmVsPTEgY3B1ZnJlcS1ib29zdD0xIGJvYXJkLWNsb2NrPTcgZ3B1LXBvb2w9MCBhY21fZmFzdHNpbT0xIGV4ZWMtZW52PWljb25zZXJ2aWNlc2FnZW50OkNJX0VOQUJMRV9NUFM9MCB2bW0taGlkZT1hZGlkLGZhaXJwbGF5ZCxmYWlycGxheWRldmljZWlkZW50aXR5ZCxha2QsY29yZWJyaWdodG5lc3NkLGFwc2QsaWRlbnRpdHlzZXJ2aWNlc2QsaW1hZ2VudCxBaXJQbGF5WFBDSGVscGVyLEFpclBsYXlVSUFnZW50LHNoYXJpbmdkLHJhcHBvcnRkLENvbnRyb2xDZW50ZXIsd2lmaXAycGQsV2VhdGhlcixXZWF0aGVyV2lkZ2V0IgogICAgLy8gVGhlIHBoeXNpY2FsIHBhbmVsIHVzZXMgdGhlIG1hY09TIEdQTGl0ZSBwYXRoIGZvciBpbmRlcGVuZGVudCB2aWRlbyBhbmQgY3Vyc29yIHBsYW5lcy4KICAgICIsV2luZG93U2VydmVyIgogICAgIiBncHUtb3duZWQtY29oZXJlbnQ9MSBncHUtYnVuZGxlLXN5c3RlbT0xIGRpc2FibGUtd2F0Y2hkb2dkPTEgb2ZmbGluZS1sZWdhY3ktY3B1LXByZXNlbnQ9MSBwbGF0Zm9ybS1zbGVlcD0xIGdvcC10aW1lZC1wcmVzZW50PTEga2VybmVsX3N0YWNrX3BhZ2VzPTIiCiNlbmRpZgogICAgOwojaWYgZGVmaW5lZChYTlVfVEFSR0VUX09TX09TWCkgJiYgWE5VX1RBUkdFVF9PU19PU1gKc3RhdGljIGNvbnN0IGNoYXIgbWFjb3NfZGlzYWJsZWRfam9ic1tdIF9fYXR0cmlidXRlX18oKHNlY3Rpb24oIl9fREFUQV9DT05TVCxfX2NvbnN0IikpKSA9CiAiY29tLmFwcGxlLlJlcG9ydE1lbW9yeUV4Y2VwdGlvbiI7CiNlbmRpZgpzdGF0aWMgY2hhciBwb2xpY3lbNjE0NF0sam9ic1syMDBdLGVuYWJsZV9qb2JzWzIwMF07CnZvbGF0aWxlIGludCBzaGVuZ193YXRjaGRvZ19wb2xpY3lfc3RhdHVzPS0xOwoKLy8gc2V0dXA9MSBvciBkYXRhLXJlc2V0PTIgKHRoZSBpbnN0YWxsIGVudHJ5J3MgInNob3cgSGVsbG8iIGNob2ljZSk6IHJlbW92ZSBTZXR1cCdzIGNvbXBsZXRpb24gZmxhZ3Mgb25jZSwgc28gdGhpcyBib290IHNob3dzIHRoZSBIZWxsbyBwYWdlLgovLyBpUGFkT1Mgd3JpdGVzIHRoZW0gYWdhaW4gd2hlbiBTZXR1cCBmaW5pc2hlcywgc28gbGF0ZXIgYm9vdHMgZG8gbm90IHNob3cgaXQuIEFic2VudCBmaWxlcyBhcmUgZmluZS4Kc3RhdGljIGludCBzaGVuZ19ib290X3NldHVwX3Jlc2V0KHByb2NfdCBwLHVpbnQ2NF90IHNjcmF0Y2gpIHsKIHN0YXRpYyBjb25zdCBjaGFyICpjb25zdCBmaWxlc1tdPXsKICAiL3ByaXZhdGUvdmFyL21vYmlsZS9MaWJyYXJ5L1ByZWZlcmVuY2VzL2NvbS5hcHBsZS5wdXJwbGVidWRkeS5wbGlzdCIsCiAgIi9wcml2YXRlL3Zhci9tb2JpbGUvTGlicmFyeS9QcmVmZXJlbmNlcy9jb20uYXBwbGUucHVycGxlYnVkZHkubm90YmFja2VkdXAucGxpc3QifTsKIGZvcih1bnNpZ25lZCBpPTA7aTxzaXplb2YoZmlsZXMpL3NpemVvZihmaWxlc1swXSk7KytpKSB7CiAgaW50MzJfdCByZXN1bHQ9MDsKICBpbnQgZXJyb3I9Y29weW91dChmaWxlc1tpXSxzY3JhdGNoLHN0cmxlbihmaWxlc1tpXSkrMSk7CiAgaWYoZXJyb3IpcmV0dXJuIGVycm9yOwogIHN0cnVjdCB1bmxpbmtfYXJncyBybT17LnBhdGg9c2NyYXRjaH07CiAgZXJyb3I9dW5saW5rKHAsJnJtLCZyZXN1bHQpOwogIGlmKGVycm9yICYmIGVycm9yIT1FTk9FTlQpcmV0dXJuIGVycm9yOwogfQogcmV0dXJuIDA7Cn0KCi8vIEFwcGVuZCBvbmUgbGFiZWwgd2l0aCBpdHMgbGF1bmNoZCBkaXNhYmxlZCBzdGF0ZSBhbmQgYWR2YW5jZSBwYXN0IHRoZSBjb21tYS4Kc3RhdGljIGludCBhcHBlbmRfam9iX3N0YXRlKGNvbnN0IGNoYXIgKipjdXJzb3IsaW50IGRpc2FibGVkKSB7CiBjb25zdCBjaGFyICpjPSpjdXJzb3IsKmU9Yzt3aGlsZSgqZSAmJiAqZSE9JywnKSsrZTsKIGlmKGU+YykgewogIGlmKHN0cmxjYXQocG9saWN5LCI8a2V5PiIsc2l6ZW9mKHBvbGljeSkpPj1zaXplb2YocG9saWN5KSlyZXR1cm4gRUlOVkFMOwogIHNpemVfdCBhdD1zdHJsZW4ocG9saWN5KTtpZihhdCsoc2l6ZV90KShlLWMpKzE+PXNpemVvZihwb2xpY3kpKXJldHVybiBFSU5WQUw7CiAgbWVtY3B5KHBvbGljeSthdCxjLChzaXplX3QpKGUtYykpO3BvbGljeVthdCsoc2l6ZV90KShlLWMpXT0wOwogIGlmKHN0cmxjYXQocG9saWN5LGRpc2FibGVkPyI8L2tleT48dHJ1ZS8+IjoiPC9rZXk+PGZhbHNlLz4iLHNpemVvZihwb2xpY3kpKT49c2l6ZW9mKHBvbGljeSkpcmV0dXJuIEVJTlZBTDsKIH0KICpjdXJzb3I9KmU/ZSsxOmU7cmV0dXJuIDA7Cn0KCnN0YXRpYyBpbnQgYXBwZW5kX2pvYihjb25zdCBjaGFyICoqY3Vyc29yKSB7cmV0dXJuIGFwcGVuZF9qb2Jfc3RhdGUoY3Vyc29yLDEpO30KCnN0YXRpYyBpbnQgam9iX2luX2xpc3QoY29uc3QgY2hhciAqbGlzdCxjb25zdCBjaGFyICpzdGFydCxzaXplX3QgbGVuKSB7CiBmb3IoY29uc3QgY2hhciAqcD1saXN0OypwOykgewogIGNvbnN0IGNoYXIgKnE9cDt3aGlsZSgqcSAmJiAqcSE9JywnKSsrcTsKICBpZigoc2l6ZV90KShxLXApPT1sZW4gJiYgIW1lbWNtcChwLHN0YXJ0LGxlbikpcmV0dXJuIDE7CiAgcD0qcT9xKzE6cTsKIH0KIHJldHVybiAwOwp9CgppbnQgc2hlbmdfYm9vdF93YXRjaGRvZ19wb2xpY3kodm9pZCAqcHJvY2VzcywgdWludDY0X3Qgc2NyYXRjaCkgewojaWZkZWYgS0VSTkVMCiBleHRlcm4gdm9pZCBzaGVuZ193YWl0X2Rpc3BsYXlfcmVhZHkodWludDMyX3QgdGltZW91dF9tcykgX19hdHRyaWJ1dGVfXygod2Vha19pbXBvcnQpKTsKIGlmICgmc2hlbmdfd2FpdF9kaXNwbGF5X3JlYWR5KSBzaGVuZ193YWl0X2Rpc3BsYXlfcmVhZHkoMzAwMHUpOwojZW5kaWYKIHByb2NfdCBwPXByb2Nlc3M7CiBpbnQgZW5hYmxlZD0wLGVycm9yPTAsZmQ9LTE7aW50MzJfdCByZXN1bHQ9MDsKIFBFX3BhcnNlX2Jvb3RfYXJnbigiZGlzYWJsZS13YXRjaGRvZ2QiLCZlbmFibGVkLHNpemVvZihlbmFibGVkKSk7CiBpZighUEVfcGFyc2VfYm9vdF9hcmduKCJkaXNhYmxlLWpvYnMiLGpvYnMsc2l6ZW9mKGpvYnMpKSlqb2JzWzBdPTA7am9ic1tzaXplb2Yoam9icyktMV09MDsKIGlmKCFQRV9wYXJzZV9ib290X2FyZ24oImVuYWJsZS1qb2JzIixlbmFibGVfam9icyxzaXplb2YoZW5hYmxlX2pvYnMpKSllbmFibGVfam9ic1swXT0wO2VuYWJsZV9qb2JzW3NpemVvZihlbmFibGVfam9icyktMV09MDsKIGludCBsaXRlPTA7UEVfcGFyc2VfYm9vdF9hcmduKCJsaXRlIiwmbGl0ZSxzaXplb2YobGl0ZSkpO2lmKGxpdGUhPTEgJiYgbGl0ZSE9MilsaXRlPTA7CiBpZihlbmFibGVkIT0xKWVuYWJsZWQ9MDsKIGZvcihjb25zdCBjaGFyICpjPWVuYWJsZV9qb2JzOypjOysrYylpZighKCgqYz49J2EnJiYqYzw9J3onKXx8KCpjPj0nQScmJipjPD0nWicpfHwoKmM+PScwJyYmKmM8PSc5Jyl8fCpjPT0nLid8fCpjPT0nLSd8fCpjPT0nLCcpKXJldHVybiBFSU5WQUw7CiBmb3IoY29uc3QgY2hhciAqYz1qb2JzOypjOysrYylpZighKCgqYz49J2EnJiYqYzw9J3onKXx8KCpjPj0nQScmJipjPD0nWicpfHwoKmM+PScwJyYmKmM8PSc5Jyl8fCpjPT0nLid8fCpjPT0nLSd8fCpjPT0nLCcpKXJldHVybiBFSU5WQUw7CiBpbnQgc2V0dXA9MCxyZXNldD0wOwogUEVfcGFyc2VfYm9vdF9hcmduKCJzZXR1cCIsJnNldHVwLHNpemVvZihzZXR1cCkpOwogUEVfcGFyc2VfYm9vdF9hcmduKCJkYXRhLXJlc2V0IiwmcmVzZXQsc2l6ZW9mKHJlc2V0KSk7ICAgLy8gMiA9IGVyYXNlIERhdGEgYW5kIHNob3cgdGhlIEhlbGxvIHBhZ2U7IDEgPSBlcmFzZSBEYXRhLCBTZXR1cCBzdGF5cyBza2lwcGVkCiBpZihyZXNldD09MilzZXR1cD0xOwogaWYoc2V0dXA9PTEgJiYgKGVycm9yPXNoZW5nX2Jvb3Rfc2V0dXBfcmVzZXQocCxzY3JhdGNoKSkpIHsKICBzaGVuZ193YXRjaGRvZ19wb2xpY3lfc3RhdHVzPWVycm9yOwogIHByaW50Zigic2hlbmcgc2V0dXAgZmxhZ3MgcmVzZXQgZmFpbGVkOiAlZFxuIixlcnJvcik7CiAgcmV0dXJuIGVycm9yOwogfQogaWYoc2V0dXA9PTEpcHJpbnRmKCJzaGVuZyBzZXR1cCBmbGFncyByZXNldDogSGVsbG8gcGFnZSBvbiB0aGlzIGJvb3RcbiIpOwojaWYgZGVmaW5lZChYTlVfVEFSR0VUX09TX09TWCkgJiYgWE5VX1RBUkdFVF9PU19PU1gKIGNvbnN0IGludCBoYXNfbWFjb3NfZGVmYXVsdHM9MTsKI2Vsc2UKIGNvbnN0IGludCBoYXNfbWFjb3NfZGVmYXVsdHM9MDsKI2VuZGlmCiBpZighZW5hYmxlZCAmJiAham9ic1swXSAmJiAhZW5hYmxlX2pvYnNbMF0gJiYgIWxpdGUgJiYgIWhhc19tYWNvc19kZWZhdWx0cylyZXR1cm4gMDsKIHBvbGljeVswXT0wO2lmKHN0cmxjYXQocG9saWN5LHBvbGljeV9oZWFkLHNpemVvZihwb2xpY3kpKT49c2l6ZW9mKHBvbGljeSkpcmV0dXJuIEVJTlZBTDsKIGlmKGVuYWJsZWQgJiYgc3RybGNhdChwb2xpY3kscG9saWN5X3dhdGNoZG9nZCxzaXplb2YocG9saWN5KSk+PXNpemVvZihwb2xpY3kpKXJldHVybiBFSU5WQUw7CiBpZihsaXRlKWZvcihjb25zdCBjaGFyICpjPWxpdGVfam9iczsqYzspIHtpZigoZXJyb3I9YXBwZW5kX2pvYigmYykpKXJldHVybiBlcnJvcjt9CiBpZihsaXRlPT0yKSB7CiAgY29uc3QgY2hhciAqaWNvbl9hZ2VudD0iY29tLmFwcGxlLmljb25zZXJ2aWNlcy5pY29uc2VydmljZXNhZ2VudCI7CiAgaWYoKGVycm9yPWFwcGVuZF9qb2IoJmljb25fYWdlbnQpKSlyZXR1cm4gZXJyb3I7CiB9CiNpZiBkZWZpbmVkKFhOVV9UQVJHRVRfT1NfT1NYKSAmJiBYTlVfVEFSR0VUX09TX09TWAogZm9yKGNvbnN0IGNoYXIgKmM9bWFjb3NfZGlzYWJsZWRfam9iczsqYzspIHsKICBjb25zdCBjaGFyICplPWM7d2hpbGUoKmUgJiYgKmUhPScsJykrK2U7CiAgaWYoZT5jICYmIChqb2JfaW5fbGlzdChqb2JzLGMsKHNpemVfdCkoZS1jKSkgfHwgam9iX2luX2xpc3QoZW5hYmxlX2pvYnMsYywoc2l6ZV90KShlLWMpKSkpIHtjPSplP2UrMTplO2NvbnRpbnVlO30KICBpZigoZXJyb3I9YXBwZW5kX2pvYigmYykpKXJldHVybiBlcnJvcjsKIH0KI2VuZGlmCiBmb3IoY29uc3QgY2hhciAqYz1qb2JzOypjOykgewogIGNvbnN0IGNoYXIgKmU9Yzt3aGlsZSgqZSAmJiAqZSE9JywnKSsrZTsKICBpZihlPmMgJiYgam9iX2luX2xpc3QoZW5hYmxlX2pvYnMsYywoc2l6ZV90KShlLWMpKSkge2M9KmU/ZSsxOmU7Y29udGludWU7fQogIGlmKChlcnJvcj1hcHBlbmRfam9iKCZjKSkpcmV0dXJuIGVycm9yOwogfQogZm9yKGNvbnN0IGNoYXIgKmM9ZW5hYmxlX2pvYnM7KmM7KSB7aWYoKGVycm9yPWFwcGVuZF9qb2Jfc3RhdGUoJmMsMCkpKXJldHVybiBlcnJvcjt9CiBpZihzdHJsY2F0KHBvbGljeSxwb2xpY3lfdGFpbCxzaXplb2YocG9saWN5KSk+PXNpemVvZihwb2xpY3kpKXJldHVybiBFSU5WQUw7CiBjb25zdCBjaGFyICpkaXJlY3Rvcnk9Ii9wcml2YXRlL3Zhci9kYi9jb20uYXBwbGUueHBjLmxhdW5jaGQiOwogY29uc3QgY2hhciAqcGF0aD0iL3ByaXZhdGUvdmFyL2RiL2NvbS5hcHBsZS54cGMubGF1bmNoZC9kaXNhYmxlZC5wbGlzdCI7CiBpZigoZXJyb3I9Y29weW91dChkaXJlY3Rvcnksc2NyYXRjaCxzdHJsZW4oZGlyZWN0b3J5KSsxKSkpZ290byBkb25lOwogc3RydWN0IG1rZGlyX2FyZ3MgbWQ9ey5wYXRoPXNjcmF0Y2gsLm1vZGU9MDc1NX07CiBlcnJvcj1QT0xJQ1lfQ0FMTCgibGF1bmNoIHBvbGljeSBta2RpciIsIG1rZGlyKHAsJm1kLCZyZXN1bHQpKTsKIGlmKGVycm9yICYmIGVycm9yIT1FRVhJU1QpZ290byBkb25lOwogaWYoKGVycm9yPWNvcHlvdXQocGF0aCxzY3JhdGNoLHN0cmxlbihwYXRoKSsxKSkpZ290byBkb25lOwogLy8gV2l0aCBwZXJzaXN0ZW50IERhdGEgdGhlIHByZXZpb3VzIGJvb3QncyBmaWxlIGlzIHRoZXJlOiB0aGlzIHBvbGljeSBpcyByZXdyaXR0ZW4gaW4gcGxhY2Ugb24gZXZlcnkgYm9vdCAoaXQgbXVzdCBmb2xsb3cgdGhlCiAvLyBib290IGFyZ3VtZW50cykuIFN5bWxpbmtzIGFyZSBzdGlsbCByZWZ1c2VkIChPX05PRk9MTE9XKSBhbmQgdGhlIGZzdGF0IGNoZWNrIGJlbG93IGluc2lzdHMgb24gYSByb290LW93bmVkIHJlZ3VsYXIgZmlsZS4KIHN0cnVjdCBvcGVuX2FyZ3Mgb3A9ey5wYXRoPXNjcmF0Y2gsLmZsYWdzPU9fV1JPTkxZfE9fQ1JFQVR8T19UUlVOQ3xPX05PRk9MTE9XLC5tb2RlPTA2NDR9OwogaWYoKGVycm9yPVBPTElDWV9DQUxMKCJsYXVuY2ggcG9saWN5IG9wZW4iLCBvcGVuKHAsJm9wLCZyZXN1bHQpKSkpZ290byBkb25lOwogZmQ9cmVzdWx0OwogLy8gVGhlIHNjcmF0Y2ggcGFnZSBrZWVwcyB0aGUgY2FjaGUtbW91bnQgZW52aXJvbm1lbnQgc2xvdHMgYXQgKzB4NDAwLCBzbyB0aGUgcG9saWN5ICh0aGUgbGl0ZSBsaXN0IG1ha2VzIGl0IGxvbmdlciB0aGFuIDB4MjAwIGJ5dGVzKSBnb2VzCiAvLyBvdXQgaW4gcGllY2VzIHRocm91Z2ggdGhlIDB4MjAwIGJ5dGVzIGF0ICsweDIwMC4KIGZvcihzaXplX3Qgc2VudD0wLHRvdGFsPXN0cmxlbihwb2xpY3kpO3NlbnQ8dG90YWw7KSB7CiAgc2l6ZV90IHBpZWNlPXRvdGFsLXNlbnQ8MHgxZjA/dG90YWwtc2VudDoweDFmMDsKICBpZigoZXJyb3I9Y29weW91dChwb2xpY3krc2VudCxzY3JhdGNoKzB4MjAwLHBpZWNlKSkpZ290byBkb25lOwogIHN0cnVjdCB3cml0ZV9hcmdzIHdyPXsuZmQ9ZmQsLmNidWY9c2NyYXRjaCsweDIwMCwubmJ5dGU9cGllY2V9OwogIHVzZXJfc3NpemVfdCB3cml0dGVuPTA7CiAgaWYoKGVycm9yPVBPTElDWV9DQUxMKCJsYXVuY2ggcG9saWN5IHdyaXRlIiwgd3JpdGUocCwmd3IsJndyaXR0ZW4pKSkpZ290byBkb25lOwogIGlmKHdyaXR0ZW4hPSh1c2VyX3NzaXplX3QpcGllY2Upe2Vycm9yPUVJTztnb3RvIGRvbmU7fQogIHNlbnQrPXBpZWNlOwogfQogc3RydWN0IGZjaG93bl9hcmdzIG93bmVyPXsuZmQ9ZmQsLnVpZD0wLC5naWQ9MH07CiBpZigoZXJyb3I9UE9MSUNZX0NBTEwoImxhdW5jaCBwb2xpY3kgY2hvd24iLCBmY2hvd24ocCwmb3duZXIsJnJlc3VsdCkpKSlnb3RvIGRvbmU7CiBzdHJ1Y3QgZmNobW9kX2FyZ3MgbW9kZT17LmZkPWZkLC5tb2RlPTA2NDR9OwogaWYoKGVycm9yPVBPTElDWV9DQUxMKCJsYXVuY2ggcG9saWN5IGNobW9kIiwgZmNobW9kKHAsJm1vZGUsJnJlc3VsdCkpKSlnb3RvIGRvbmU7CiBzdHJ1Y3QgZnN5bmNfYXJncyBzeW5jPXsuZmQ9ZmR9OwogaWYoKGVycm9yPVBPTElDWV9DQUxMKCJsYXVuY2ggcG9saWN5IGZzeW5jIiwgZnN5bmMocCwmc3luYywmcmVzdWx0KSkpKWdvdG8gZG9uZTsKIC8vIFByZXNlcnZlIHRoZSBjYWNoZS1tb3VudCBlbnZpcm9ubWVudCBzbG90cyBhdCArMHg0MDAsICsweDUwMCwgKzB4NjAwLgogc3RydWN0IGZzdGF0NjRfYXJncyBzYT17LmZkPWZkLC51Yj1zY3JhdGNoKzB4ODAwfTtzdHJ1Y3Qgc3RhdDY0IHN0PXswfTsKIGlmKChlcnJvcj1QT0xJQ1lfQ0FMTCgibGF1bmNoIHBvbGljeSBzdGF0Iiwgc3lzX2ZzdGF0NjQocCwmc2EsJnJlc3VsdCkpKSB8fCAoZXJyb3I9Y29weWluKHNhLnViLCZzdCxzaXplb2Yoc3QpKSkpZ290byBkb25lOwogaWYoc3Quc3RfdWlkIT0wIHx8IHN0LnN0X2dpZCE9MCB8fCAhU19JU1JFRyhzdC5zdF9tb2RlKSB8fCAoc3Quc3RfbW9kZSYwNzc3KSE9MDY0NCB8fCBzdC5zdF9zaXplIT0ob2ZmX3QpKHN0cmxlbihwb2xpY3kpKSllcnJvcj1FSU5WQUw7CiBkb25lOgogaWYoZmQ+PTApe3N0cnVjdCBjbG9zZV9hcmdzIGNsPXsuZmQ9ZmR9O2ludCBlPVBPTElDWV9DQUxMKCJsYXVuY2ggcG9saWN5IGNsb3NlIiwgc3lzX2Nsb3NlKHAsJmNsLCZyZXN1bHQpKTtpZighZXJyb3IpZXJyb3I9ZTt9CiAvLyBBIHJlYWwgZW1wdHkgbWlncmF0aW9uIG1hcmtlciBzZWxlY3RzIHRoZSBxdWFsaWZpZWQgbW9kZXJuIG92ZXJyaWRlIGxvYWRlci4KIGlmKCFlcnJvcikgewogIGNvbnN0IGNoYXIgKm1hcmtlcj0iL3ByaXZhdGUvdmFyL2RiL2NvbS5hcHBsZS54cGMubGF1bmNoZC9kaXNhYmxlZC5taWdyYXRlZCI7CiAgZXJyb3I9Y29weW91dChtYXJrZXIsc2NyYXRjaCxzdHJsZW4obWFya2VyKSsxKTsKICBpZighZXJyb3IpIHsKICAgc3RydWN0IG9wZW5fYXJncyBtYXJrPXsucGF0aD1zY3JhdGNoLC5mbGFncz1PX1dST05MWXxPX0NSRUFUfE9fRVhDTHxPX05PRk9MTE9XLC5tb2RlPTA2NDR9OwogICBlcnJvcj1QT0xJQ1lfQ0FMTCgibGF1bmNoIHBvbGljeSBtYXJrZXIgb3BlbiIsIG9wZW4ocCwmbWFyaywmcmVzdWx0KSk7CiAgIGlmKCFlcnJvcil7c3RydWN0IGNsb3NlX2FyZ3MgY2w9ey5mZD1yZXN1bHR9O2Vycm9yPVBPTElDWV9DQUxMKCJsYXVuY2ggcG9saWN5IGNsb3NlIiwgc3lzX2Nsb3NlKHAsJmNsLCZyZXN1bHQpKTt9CiAgIGVsc2UgaWYoZXJyb3I9PUVFWElTVCllcnJvcj0wOwogIH0KIH0KIHNoZW5nX3dhdGNoZG9nX3BvbGljeV9zdGF0dXM9ZXJyb3I7CiBpZihsaXRlPT0yICYmICFlcnJvcilwcmludGYoInNoZW5nIGxhdW5jaCBwb2xpY3k6IGRpc2FibGVkIGNvbS5hcHBsZS5pY29uc2VydmljZXMuaWNvbnNlcnZpY2VzYWdlbnRcbiIpOwogcHJpbnRmKCJzaGVuZyBicmluZy11cCB3YXRjaGRvZ2QgbGF1bmNoIHBvbGljeTogJWQgKGhhcmR3YXJlIHdhdGNoZG9nIG5vdCBpbXBsZW1lbnRlZClcbiIsZXJyb3IpOwogcmV0dXJuIGVycm9yOwp9Cg==
+// SPDX-License-Identifier: MIT
+// Explicit temporary bring-up policy for an unavailable watchdog backend.
+// Runs after writable scratch Data mounts, before the unchanged launchd exec.
+#include <sys/param.h>
+#include <sys/systm.h>
+#include <sys/proc.h>
+#include <sys/sysproto.h>
+#include <sys/fcntl.h>
+#include <sys/stat.h>
+#include <pexpert/pexpert.h>
+
+extern void boot_log_startup_result(const char *, int) __attribute__((weak_import));
+static int policy_step(const char *stage, int result) {
+ if (&boot_log_startup_result) boot_log_startup_result(stage, result);
+ return result;
+}
+#define POLICY_CALL(stage, expression) (policy_step(stage " enter", 0), policy_step(stage " returned", (expression)))
+
+static const char policy_head[] __attribute__((section("__DATA_CONST,__const"))) =
+ "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n"
+ "<!DOCTYPE plist PUBLIC \"-//Apple//DTD PLIST 1.0//EN\" \"http://www.apple.com/DTDs/PropertyList-1.0.dtd\">\n"
+ "<plist version=\"1.0\"><dict>";
+static const char policy_watchdogd[] __attribute__((section("__DATA_CONST,__const"))) = "<key>com.apple.watchdogd</key><true/>";
+// Bring-up isolation: hardware stacks show identityservicesd, contextstored and locationd in a
+// cycle of synchronous XPC waits. A disabled job makes its Mach service lookups fail instead of hang.
+// disable-jobs=<label>[,<label>...] (restricted label characters, bounded length).
+static const char policy_tail[] __attribute__((section("__DATA_CONST,__const"))) = "</dict></plist>\n";
+// lite=1: jobs that only reach for the network, iCloud or the photo library and have nothing to do on this tablet (no radios, no accounts),
+// all of which start at the first boot of a fresh Data and compete with SpringBoard for the CPU and for memory. The first three are the
+// cycle of synchronous XPC waits the isolation work found. Labels are the ones in the target's own LaunchDaemons.
+static const char lite_jobs[] __attribute__((section("__DATA_CONST,__const"))) =
+ "com.apple.identityservicesd,com.apple.locationd,com.apple.CommCenter,"
+ "com.apple.photoanalysisd,com.apple.mediaanalysisd,com.apple.mediastream.mstreamd,com.apple.icloud.searchpartyd,"
+ "com.apple.findmy.findmybeaconingd,com.apple.financed,com.apple.softwareupdateservicesd,"
+ "com.apple.ndoagent,com.apple.biomesyncd,com.apple.email.maild,com.apple.amsengagementd,com.apple.adid,com.apple.eyereliefd,"
+ // Crash or respawn loops seen on hardware (int-176): fairplayd.A2 is KeepAlive and exits at once (22 launches in 6 minutes), passd crashes,
+ // obliteration is a data-wipe daemon with nothing to do here. iconservicesagent also dies in CI::GLContext::init, but disabling it leaves
+ // the icons missing (seen on hardware), so the usual lite policy keeps it enabled. coreduetd keeps one thread above 50 % of a core for the whole boot
+ // (the kernel's "burning CPU" report in i480 to i556), holding a big core and the P domain at its top clock.
+ "com.apple.fairplayd.A2,com.apple.passd,com.apple.mobile.obliteration,com.apple.coreduetd,"
+ // Advice and statistics services with nothing to advise on here (untagged-3f2bd680: PerfPowerServices alone held 1.8 of 7 CPUs while it
+ // wrote its power database, BackgroundShortcutRunner 0.3 to 0.5 all boot, duetexpertd 0.17 in Safari). Temporarily disabled to measure.
+ "com.apple.PerfPowerServices,com.apple.PerfPowerServicesExtended,com.apple.perfpowermetricd,com.apple.siriinferenced,"
+ "com.apple.siriknowledged,com.apple.siriactionsd,com.apple.duetexpertd,com.apple.modelcatalogd";
+// The board's always-on switches (pexpert/gen/bootargs.c reads them after the command line, which wins), so the boot loader's line,
+// at most 1000 bytes, carries only what changes between images: the staged system apps' view over /Applications (their icons), the
+// data-protection class kept on the unencrypted Data volume (PosterBoard's wallpaper store), and the camera daemon off (no camera:
+// it held a GPU client and wrote denied trace files every 5 s).
+// The scheduler hygiene checks of a development kernel are off, as a shipping (release) kernel has none. Their default mode (2)
+// panics: an interrupts-off window of 786 us in a work queue thread's priority change panicked the board (untagged-203fd45bf).
+// Mode 1 (trace) reports only to kdebug and DTrace, which nothing on this board records, and keeps the whole measurement: every outermost
+// preemption disable masks interrupts and takes a three-frame backtrace and a timestamp, every matching enable another timestamp
+// (osfmk/arm/preemption_disable.c). The interrupt check of xnu-12377 takes a timestamp at every interrupt mask and unmask in any
+// mode, as long as its static key is on (osfmk/arm/machine_routines_common.c; xnu-10063 takes it only while a mode is on). So both
+// modes are 0 and validation_disables turns the two static keys off (0x10000 preemption, 0x40 interrupts; this takes a kernel whose
+// static keys read the built-in arguments, otherwise only the modes apply). Its bit 0x1000 stops the development kernel from
+// zero-filling every other page a process releases with madvise (madvise_free_debug_sometimes, osfmk/vm/vm_object.c), which a
+// release kernel never does. The checks that find kernel defects (assertions 0x800, mapping list 0x4, process reference tracking
+// 0x20000) stay on.
+// The command line wins: validation_disables=0 sched_preemption_disable_debug_mode=1 interrupt-masked-debug-mode=1 traces again.
+// macOS 27.3 also takes here the switches only its kernel reads, which do not fit the command line any more: userspace reads the
+// scaled timebase itself, signatures are authenticated per block at first use, the cover touchpad takes a lone contact, the
+// scheduler's two-cluster matrix, the boot payload's memory returned, the thermal probe (sampled every 100 ms) and the level macOS
+// reads from it, the board clock, and CI_ENABLE_MPS=0 injected into iconservicesagent at execve before Core Image latches MPS.
+// The Metal plugin reads its own switches from kern.bootargs, so they stay on the command line.
+// gpu-owned-coherent=1 maps the GPU's own buffers on the IO-coherent path once the boot's coherence proof passes (GpuPowerProbe.cpp),
+// and only then does the kernel report NativeAdrenoParamsOwnedCoherent. Turnip offers its cached coherent memory type on that flag
+// alone, and the metal2vulkan runtime refuses a device without a HOST_VISIBLE, HOST_COHERENT and HOST_CACHED type: without the switch
+// the plugin has no device and WindowServer aborts after waiting 30 s for one. gpu-owned-coherent=0 turns it off.
+// vmm-hide names the processes that read kern.hv_vmm_present as 0 (UniXNU's macos-vmm-present-proc-filter patch; AMFI and every
+// other reader still see /defaults/vmm-present): the Apple ID, push/IDS/iMessage, AirPlay and Continuity daemons then take the
+// physical-Mac FairPlayIOKit, Anisette, APNS, IDS and network-profile monitoring paths. A kernel without the patch ignores it.
+// ControlCenter hosts the AirPlay receiver: -[APRKStreamRenderingManager isAirPlayReceiverSupported] returns
+// IsAppleInternalBuild() when APSIsVirtualMachine() reads kern.hv_vmm_present as 1, so the receiver never binds port 7000
+// or advertises _airplay._tcp/_raop._tcp. wifip2pd checks kern.hv_vmm_present directly and rejects all XPC clients
+// ("because virtual machine does not support Wi-Fi"), preventing AirDrop/mDNS/sharingd from activating awdl0 even when
+// awdl=1 exposes the real daemon. Weather and WeatherWidget load VFX.framework, which reads kern.hv_vmm_present once
+// during initialization and disables Metal Tier-2 argument-buffer encoding (newArgumentEncoderWithBufferBinding:)
+// whenever it reads 1 (verified on both Apple silicon stock macOS and Adreno 740), leaving Weather's animated 3D sky
+// background as a flat gradient with zero clouds or particles. The kernel compares each name with proc_best_name and
+// keeps 255 bytes of the list; a name with a space (the "AirPlay Receiver" app) cannot be listed, as the boot arguments
+// are split at spaces.
+// ReportMemoryException is off: small daemons cross their advisory memory limits here, and it wrote a diagnostic for each
+// crossing at up to 62% of a CPU (macOS cd43/cd44).
+char PE_builtin_boot_args[]="owner-staged-apps=1 owner-dataprotect=1 uefi-watchdog=1 "
+#if defined(XNU_TARGET_OS_OSX) && XNU_TARGET_OS_OSX
+    "disable-jobs=com.apple.ReportMemoryException "
+#else
+    "disable-jobs=com.apple.cameracaptured,com.apple.ReportMemoryException "
+#endif
+    "sched_preemption_disable_debug_mode=0 interrupt-masked-debug-mode=0 validation_disables=0x11040"
+#if XNU_TARGET_OS_OSX
+    " timebase-user=1 cs-lazy=1 keyboard-lone=1 armcpu-edge=1 boot-payload-release=1 thermal=1 thermal-ms=100 thermal-level=1 cpufreq-boost=1 board-clock=7 gpu-pool=0 acm_fastsim=1 exec-env=iconservicesagent:CI_ENABLE_MPS=0 vmm-hide=adid,fairplayd,fairplaydeviceidentityd,akd,corebrightnessd,apsd,identityservicesd,imagent,AirPlayXPCHelper,AirPlayUIAgent,sharingd,rapportd,ControlCenter,wifip2pd,Weather,WeatherWidget"
+    // The physical panel uses the macOS GPLite path for independent video and cursor planes.
+    ",WindowServer"
+    " gpu-owned-coherent=1 gpu-bundle-system=1 disable-watchdogd=1 offline-legacy-cpu-present=1 platform-sleep=1 gop-timed-present=1 kernel_stack_pages=2"
+#endif
+    ;
+#if defined(XNU_TARGET_OS_OSX) && XNU_TARGET_OS_OSX
+static const char macos_disabled_jobs[] __attribute__((section("__DATA_CONST,__const"))) =
+ "com.apple.ReportMemoryException";
+#endif
+static char policy[6144],jobs[200],enable_jobs[200];
+volatile int sheng_watchdog_policy_status=-1;
+
+// setup=1 or data-reset=2 (the install entry's "show Hello" choice): remove Setup's completion flags once, so this boot shows the Hello page.
+// iPadOS writes them again when Setup finishes, so later boots do not show it. Absent files are fine.
+static int sheng_boot_setup_reset(proc_t p,uint64_t scratch) {
+ static const char *const files[]={
+  "/private/var/mobile/Library/Preferences/com.apple.purplebuddy.plist",
+  "/private/var/mobile/Library/Preferences/com.apple.purplebuddy.notbackedup.plist"};
+ for(unsigned i=0;i<sizeof(files)/sizeof(files[0]);++i) {
+  int32_t result=0;
+  int error=copyout(files[i],scratch,strlen(files[i])+1);
+  if(error)return error;
+  struct unlink_args rm={.path=scratch};
+  error=unlink(p,&rm,&result);
+  if(error && error!=ENOENT)return error;
+ }
+ return 0;
+}
+
+// Append one label with its launchd disabled state and advance past the comma.
+static int append_job_state(const char **cursor,int disabled) {
+ const char *c=*cursor,*e=c;while(*e && *e!=',')++e;
+ if(e>c) {
+  if(strlcat(policy,"<key>",sizeof(policy))>=sizeof(policy))return EINVAL;
+  size_t at=strlen(policy);if(at+(size_t)(e-c)+1>=sizeof(policy))return EINVAL;
+  memcpy(policy+at,c,(size_t)(e-c));policy[at+(size_t)(e-c)]=0;
+  if(strlcat(policy,disabled?"</key><true/>":"</key><false/>",sizeof(policy))>=sizeof(policy))return EINVAL;
+ }
+ *cursor=*e?e+1:e;return 0;
+}
+
+static int append_job(const char **cursor) {return append_job_state(cursor,1);}
+
+static int job_in_list(const char *list,const char *start,size_t len) {
+ for(const char *p=list;*p;) {
+  const char *q=p;while(*q && *q!=',')++q;
+  if((size_t)(q-p)==len && !memcmp(p,start,len))return 1;
+  p=*q?q+1:q;
+ }
+ return 0;
+}
+
+int sheng_boot_watchdog_policy(void *process, uint64_t scratch) {
+#ifdef KERNEL
+ extern void sheng_wait_display_ready(uint32_t timeout_ms) __attribute__((weak_import));
+ if (&sheng_wait_display_ready) sheng_wait_display_ready(3000u);
+#endif
+ proc_t p=process;
+ int enabled=0,error=0,fd=-1;int32_t result=0;
+ PE_parse_boot_argn("disable-watchdogd",&enabled,sizeof(enabled));
+ if(!PE_parse_boot_argn("disable-jobs",jobs,sizeof(jobs)))jobs[0]=0;jobs[sizeof(jobs)-1]=0;
+ if(!PE_parse_boot_argn("enable-jobs",enable_jobs,sizeof(enable_jobs)))enable_jobs[0]=0;enable_jobs[sizeof(enable_jobs)-1]=0;
+ int lite=0;PE_parse_boot_argn("lite",&lite,sizeof(lite));if(lite!=1 && lite!=2)lite=0;
+ if(enabled!=1)enabled=0;
+ for(const char *c=enable_jobs;*c;++c)if(!((*c>='a'&&*c<='z')||(*c>='A'&&*c<='Z')||(*c>='0'&&*c<='9')||*c=='.'||*c=='-'||*c==','))return EINVAL;
+ for(const char *c=jobs;*c;++c)if(!((*c>='a'&&*c<='z')||(*c>='A'&&*c<='Z')||(*c>='0'&&*c<='9')||*c=='.'||*c=='-'||*c==','))return EINVAL;
+ int setup=0,reset=0;
+ PE_parse_boot_argn("setup",&setup,sizeof(setup));
+ PE_parse_boot_argn("data-reset",&reset,sizeof(reset));   // 2 = erase Data and show the Hello page; 1 = erase Data, Setup stays skipped
+ if(reset==2)setup=1;
+ if(setup==1 && (error=sheng_boot_setup_reset(p,scratch))) {
+  sheng_watchdog_policy_status=error;
+  printf("sheng setup flags reset failed: %d\n",error);
+  return error;
+ }
+ if(setup==1)printf("sheng setup flags reset: Hello page on this boot\n");
+#if defined(XNU_TARGET_OS_OSX) && XNU_TARGET_OS_OSX
+ const int has_macos_defaults=1;
+#else
+ const int has_macos_defaults=0;
+#endif
+ if(!enabled && !jobs[0] && !enable_jobs[0] && !lite && !has_macos_defaults)return 0;
+ policy[0]=0;if(strlcat(policy,policy_head,sizeof(policy))>=sizeof(policy))return EINVAL;
+ if(enabled && strlcat(policy,policy_watchdogd,sizeof(policy))>=sizeof(policy))return EINVAL;
+ if(lite)for(const char *c=lite_jobs;*c;) {if((error=append_job(&c)))return error;}
+ if(lite==2) {
+  const char *icon_agent="com.apple.iconservices.iconservicesagent";
+  if((error=append_job(&icon_agent)))return error;
+ }
+#if defined(XNU_TARGET_OS_OSX) && XNU_TARGET_OS_OSX
+ for(const char *c=macos_disabled_jobs;*c;) {
+  const char *e=c;while(*e && *e!=',')++e;
+  if(e>c && (job_in_list(jobs,c,(size_t)(e-c)) || job_in_list(enable_jobs,c,(size_t)(e-c)))) {c=*e?e+1:e;continue;}
+  if((error=append_job(&c)))return error;
+ }
+#endif
+ for(const char *c=jobs;*c;) {
+  const char *e=c;while(*e && *e!=',')++e;
+  if(e>c && job_in_list(enable_jobs,c,(size_t)(e-c))) {c=*e?e+1:e;continue;}
+  if((error=append_job(&c)))return error;
+ }
+ for(const char *c=enable_jobs;*c;) {if((error=append_job_state(&c,0)))return error;}
+ if(strlcat(policy,policy_tail,sizeof(policy))>=sizeof(policy))return EINVAL;
+ const char *directory="/private/var/db/com.apple.xpc.launchd";
+ const char *path="/private/var/db/com.apple.xpc.launchd/disabled.plist";
+ if((error=copyout(directory,scratch,strlen(directory)+1)))goto done;
+ struct mkdir_args md={.path=scratch,.mode=0755};
+ error=POLICY_CALL("launch policy mkdir", mkdir(p,&md,&result));
+ if(error && error!=EEXIST)goto done;
+ if((error=copyout(path,scratch,strlen(path)+1)))goto done;
+ // With persistent Data the previous boot's file is there: this policy is rewritten in place on every boot (it must follow the
+ // boot arguments). Symlinks are still refused (O_NOFOLLOW) and the fstat check below insists on a root-owned regular file.
+ struct open_args op={.path=scratch,.flags=O_WRONLY|O_CREAT|O_TRUNC|O_NOFOLLOW,.mode=0644};
+ if((error=POLICY_CALL("launch policy open", open(p,&op,&result))))goto done;
+ fd=result;
+ // The scratch page keeps the cache-mount environment slots at +0x400, so the policy (the lite list makes it longer than 0x200 bytes) goes
+ // out in pieces through the 0x200 bytes at +0x200.
+ for(size_t sent=0,total=strlen(policy);sent<total;) {
+  size_t piece=total-sent<0x1f0?total-sent:0x1f0;
+  if((error=copyout(policy+sent,scratch+0x200,piece)))goto done;
+  struct write_args wr={.fd=fd,.cbuf=scratch+0x200,.nbyte=piece};
+  user_ssize_t written=0;
+  if((error=POLICY_CALL("launch policy write", write(p,&wr,&written))))goto done;
+  if(written!=(user_ssize_t)piece){error=EIO;goto done;}
+  sent+=piece;
+ }
+ struct fchown_args owner={.fd=fd,.uid=0,.gid=0};
+ if((error=POLICY_CALL("launch policy chown", fchown(p,&owner,&result))))goto done;
+ struct fchmod_args mode={.fd=fd,.mode=0644};
+ if((error=POLICY_CALL("launch policy chmod", fchmod(p,&mode,&result))))goto done;
+ struct fsync_args sync={.fd=fd};
+ if((error=POLICY_CALL("launch policy fsync", fsync(p,&sync,&result))))goto done;
+ // Preserve the cache-mount environment slots at +0x400, +0x500, +0x600.
+ struct fstat64_args sa={.fd=fd,.ub=scratch+0x800};struct stat64 st={0};
+ if((error=POLICY_CALL("launch policy stat", sys_fstat64(p,&sa,&result))) || (error=copyin(sa.ub,&st,sizeof(st))))goto done;
+ if(st.st_uid!=0 || st.st_gid!=0 || !S_ISREG(st.st_mode) || (st.st_mode&0777)!=0644 || st.st_size!=(off_t)(strlen(policy)))error=EINVAL;
+ done:
+ if(fd>=0){struct close_args cl={.fd=fd};int e=POLICY_CALL("launch policy close", sys_close(p,&cl,&result));if(!error)error=e;}
+ // A real empty migration marker selects the qualified modern override loader.
+ if(!error) {
+  const char *marker="/private/var/db/com.apple.xpc.launchd/disabled.migrated";
+  error=copyout(marker,scratch,strlen(marker)+1);
+  if(!error) {
+   struct open_args mark={.path=scratch,.flags=O_WRONLY|O_CREAT|O_EXCL|O_NOFOLLOW,.mode=0644};
+   error=POLICY_CALL("launch policy marker open", open(p,&mark,&result));
+   if(!error){struct close_args cl={.fd=result};error=POLICY_CALL("launch policy close", sys_close(p,&cl,&result));}
+   else if(error==EEXIST)error=0;
+  }
+ }
+ sheng_watchdog_policy_status=error;
+ if(lite==2 && !error)printf("sheng launch policy: disabled com.apple.iconservices.iconservicesagent\n");
+ printf("sheng bring-up watchdogd launch policy: %d (hardware watchdog not implemented)\n",error);
+ return error;
+}

@@ -1,1 +1,78 @@
-Ly8gVGhlIEdQVSdzIG1lbW9yeSBwb29sIG91dHNpZGUgdGhlIGtlcm5lbCdzIHdpbmRvdy4gRGFyd2luQm9vdCBsaXN0cyB0aGUgbGFyZ2VzdCBydW5zIG9mIGZyZWUgbWVtb3J5IHRoYXQgbGllIG91dHNpZGUgdGhlIHdpbmRvdyBpbgovLyAvY2hvc2VuL2RhcndpbmJvb3QtbWVtb3J5LW91dHNpZGUgKChiYXNlLCBzaXplKSBwYWlycyBvZiA2NC1iaXQgdmFsdWVzLCB1bnVzZWQgcGFpcnMgemVybyk6IG9uIHNoZW5nIHRoZSBmcmVlIHBhcnQgb2YgdGhlIGxvdyBEUkFNCi8vIGJhbmssIHdoaWNoIGlzIHRvbyBmYXIgZnJvbSB0aGUgd2luZG93IGZvciB0aGUga2VybmVsJ3MgcGFnZSBhcnJheS4gRWFjaCBydW4gaXMgaGFuZGVkIHRvIHRoZSBHUFUgZHJpdmVyLCB3aGljaCBzZXJ2ZXMgYnVmZmVyCi8vIG9iamVjdHMgZnJvbSBpdCBiZWZvcmUgaXQgdGFrZXMgcGFnZWFibGUgbWVtb3J5IG9mIHRoZSB3aW5kb3cgKEFkcmVubzc0MCBOYXRpdmVBZHJlbm9Qb29sKS4gVGhlIHRyZWUgaGFzIHRoZSB0YWJsZSBvbmx5IGZvciBhbgovLyBPUyBwcm9maWxlIHRoYXQgYXNrcyBmb3IgaXQgKHBheWxvYWQuYWR0IG93bmVkX21lbW9yeV9vdXRzaWRlX3Jhbmdlcyk7IGBncHUtcG9vbD0wYCBtYWtlcyB0aGUgZHJpdmVyIGlnbm9yZSB0aGUgcnVucy4KI2luY2x1ZGUgPElPS2l0L0lPTGliLmg+CiNpbmNsdWRlIDxJT0tpdC9JT1JlZ2lzdHJ5RW50cnkuaD4KI2luY2x1ZGUgPElPS2l0L0lPRGV2aWNlVHJlZVN1cHBvcnQuaD4KI2luY2x1ZGUgPGxpYmtlcm4vYysrL09TRGF0YS5oPgojaW5jbHVkZSA8c3RyaW5nLmg+CgpleHRlcm4gIkMiIElPUmV0dXJuIG5hdGl2ZV9hZHJlbm9fcG9vbF9hZGQodWludDY0X3QgcGh5c2ljYWwsIHVpbnQ2NF90IGJ5dGVzKSBfX2F0dHJpYnV0ZV9fKCh3ZWFrKSk7ICAgLy8gQWRyZW5vNzQwIE5hdGl2ZUFkcmVub1Bvb2wuY3BwCi8vIEZvciB0aGUgYm9vdCBsb2c6IFswXSBydW5zIGluIHRoZSB0YWJsZSwgWzFdIHJ1bnMgdGhlIGRyaXZlciB0b29rLCBbMl0gS2lCIHRoZSBkcml2ZXIgdG9vaywgWzNdIHRoZSBsYXN0IHJlZnVzYWwuCmV4dGVybiAiQyIge3ZvbGF0aWxlIHVpbnQzMl90IG5hdGl2ZV9ncHVfcG9vbF9ib2FyZFs0XTt9CgovLyBNZW1vcnkgdGhlIHN0b2NrIGZpcm13YXJlIGtlZXBzIGZyb20gdGhlIEhMT1MgYWx0aG91Z2ggdGhlIG1haW5saW5lIGJvYXJkIHRyZWUgbGlzdHMgbm9uZSBvZiBpdDogdGhlIG1vZGVtJ3MgRFNNIHJlZ2lvbiBhbmQgdGhlCi8vIHRydXN0ZWQgVUkgYW5kIE9FTSB2aXJ0dWFsIG1hY2hpbmVzIHdpdGggdGhlaXIgcmluZ3MgYW5kIGJvdW5jZSBidWZmZXJzIChzdG9jayB2ZW5kb3JfYm9vdCByZXNlcnZlZC1tZW1vcnksIG5vLW1hcDsgdGhlIE9FTSBWTSdzCi8vIHNpemUgaXMgS2FsYW1hJ3MpLCBhbmQgdGhlIHJ1biBhYm92ZSB0aGUgaGFyZHdhcmUgZmVuY2UgYnVmZmVyIHVwIHRvIHRoZSBMTENDIHJlZ2lvbiwgd2hlcmUgYSBzdG9yZSBmYXVsdGVkIG9uIHRoZSBmaXJzdCBwYWdlCi8vIChydW43MzogMHhlNjcyMDAwMCkuIEEgQ1BVIHN0b3JlIGludG8gc3VjaCBtZW1vcnkgaXMgYSBzeW5jaHJvbm91cyBleHRlcm5hbCBhYm9ydCAodGhlIHBvb2wncyB6ZXJvIGZpbGwgcGFuaWNrZWQgd2l0aCAiVW5oYW5kbGVkCi8vIGltcGxlbWVudGF0aW9uIHNwZWNpZmljIGVycm9yIiksIHNvIHRoZXNlIHBhcnRzIG9mIHRoZSBydW5zIG5ldmVyIHJlYWNoIHRoZSBkcml2ZXIuCnN0YXRpYyBjb25zdCBzdHJ1Y3Qge3VpbnQ2NF90IGJhc2UsIGVuZDt9IGtTdG9ja1Jlc2VydmVkW10gPSB7CiAgICB7MHg4YTgwMDAwMHVsbCwgMHg5YjAwMDAwMHVsbH0sICAgLy8gbXBzcwogICAgezB4ZDRkMDAwMDB1bGwsIDB4ZDgwMDAwMDB1bGx9LCAgIC8vIG1wc3NfZHNtCiAgICB7MHhkODAwMDAwMHVsbCwgMHhlMzk0MDAwMHVsbH0sICAgLy8gdHogcmVzZXJ2ZWQsIHhibF9zYywgY3B1Y3AsIHF0ZWUsIHRhLCB0eiB0YWdzCiAgICB7MHhlNjcyMDAwMHVsbCwgMHhmMzgwMDAwMHVsbH0sICAgLy8gYWZ0ZXIgdGhlIGhhcmR3YXJlIGZlbmNlIGJ1ZmZlcjogcnVuNzMgZmF1bHRlZCBvbiBpdHMgZmlyc3QgcGFnZSAoMHhlNjcyMDAwMCkgaW4gdGhlIHBvb2wncyBmaWxsCiAgICB7MHhmMzgwMDAwMHVsbCwgMHhmYzgwMDAwMHVsbH0sICAgLy8gdHJ1c3RfdWlfdm0gKGR1bXAsIHFydHIsIHZibGsgcmluZ3MsIHN3aW90bGIpLCBvZW1fdm0gcmluZ3MsIHN3aW90bGIgYW5kIHJlZ2lvbgogICAgezB4ZmM4MDAwMDB1bGwsIDB4ZmY4MDAwMDB1bGx9LCAgIC8vIHVwIHRvIGxsY2NfbHBpOiB0aGUgcmVzdCBvZiB0aGUgc2FtZSBmaXJtd2FyZS1oZWxkIHJ1biAocnVuNzMpLCBuZXZlciBzaG93biBhY2Nlc3NpYmxlCiAgICB7MHhmZjgwMDAwMHVsbCwgMHhmZmUwMDAwMHVsbH0sICAgLy8gbGxjY19scGkKfTsKLy8gS2lCIG9mIHRoZSBydW5zIGxlZnQgb3V0IGFzIHN0b2NrIHJlc2VydmVkIG1lbW9yeSwgZm9yIHRoZSBib290IGxvZy4KZXh0ZXJuICJDIiB7dm9sYXRpbGUgdWludDMyX3QgbmF0aXZlX2dwdV9wb29sX3Jlc2VydmVkX2tpYjt9CgpzdGF0aWMgdm9pZCBhZGRSdW4odWludDY0X3QgYmFzZSwgdWludDY0X3QgZW5kLCBJT1JldHVybiAqbGFzdCkKewogICAgZm9yIChjb25zdCBhdXRvICZyIDoga1N0b2NrUmVzZXJ2ZWQpIHsKICAgICAgICBpZiAoZW5kIDw9IHIuYmFzZSB8fCBiYXNlID49IHIuZW5kKSBjb250aW51ZTsKICAgICAgICBuYXRpdmVfZ3B1X3Bvb2xfcmVzZXJ2ZWRfa2liID0gbmF0aXZlX2dwdV9wb29sX3Jlc2VydmVkX2tpYiArICh1aW50MzJfdCkoKChlbmQgPCByLmVuZCA/IGVuZCA6IHIuZW5kKSAtIChiYXNlID4gci5iYXNlID8gYmFzZSA6IHIuYmFzZSkpID4+IDEwKTsKICAgICAgICBpZiAoYmFzZSA8IHIuYmFzZSkgYWRkUnVuKGJhc2UsIHIuYmFzZSwgbGFzdCk7CiAgICAgICAgaWYgKGVuZCA+IHIuZW5kKSBhZGRSdW4oci5lbmQsIGVuZCwgbGFzdCk7CiAgICAgICAgcmV0dXJuOwogICAgfQogICAgaWYgKGVuZCAtIGJhc2UgPCAoMXVsbCA8PCAyMCkpIHJldHVybjsKICAgIG5hdGl2ZV9ncHVfcG9vbF9ib2FyZFswXSA9IG5hdGl2ZV9ncHVfcG9vbF9ib2FyZFswXSArIDE7CiAgICBjb25zdCBJT1JldHVybiBzdGF0dXMgPSBuYXRpdmVfYWRyZW5vX3Bvb2xfYWRkKGJhc2UsIGVuZCAtIGJhc2UpOwogICAgaWYgKHN0YXR1cyA9PSBrSU9SZXR1cm5TdWNjZXNzKSB7CiAgICAgICAgbmF0aXZlX2dwdV9wb29sX2JvYXJkWzFdID0gbmF0aXZlX2dwdV9wb29sX2JvYXJkWzFdICsgMTsKICAgICAgICBuYXRpdmVfZ3B1X3Bvb2xfYm9hcmRbMl0gPSBuYXRpdmVfZ3B1X3Bvb2xfYm9hcmRbMl0gKyAodWludDMyX3QpKChlbmQgLSBiYXNlKSA+PiAxMCk7CiAgICB9IGVsc2UgewogICAgICAgIG5hdGl2ZV9ncHVfcG9vbF9ib2FyZFszXSA9ICh1aW50MzJfdClzdGF0dXM7CiAgICAgICAgKmxhc3QgPSBzdGF0dXM7CiAgICB9CiAgICBJT0xvZygic2hlbmcgZ3B1IHBvb2w6IDB4JWxseCArIDB4JWxseDogJXhcbiIsICh1bnNpZ25lZCBsb25nIGxvbmcpYmFzZSwgKHVuc2lnbmVkIGxvbmcgbG9uZykoZW5kIC0gYmFzZSksIHN0YXR1cyk7Cn0KCi8vIEEga2VybmVsIHRoYXQgYWRvcHRzIHRoZSBtZW1vcnkgb3V0c2lkZSBpdHMgd2luZG93IGFzIFZNIG1lbW9yeSAod2luZG93LW91dHNpZGUtbWVtb3J5LWFkb3B0aW9uLnBhdGNoKSBvd25zIHRoZXNlIHJ1bnM6IHRoZQovLyBkcml2ZXIgZ2V0cyBub25lIG9mIHRoZW0gYW5kIHRha2VzIGl0cyBidWZmZXIgb2JqZWN0cyBmcm9tIHRoZSBWTSBhcyBldmVyeXRoaW5nIGVsc2UgZG9lcy4KZXh0ZXJuICJDIiB7ZXh0ZXJuIHVpbnQzMl90IG1sX291dHNpZGVfbWVtb3J5X3BhZ2VzIF9fYXR0cmlidXRlX18oKHdlYWtfaW1wb3J0KSk7fQoKZXh0ZXJuICJDIiB2b2lkIHNoZW5nX2dwdV9wb29sX3Byb2JlKHZvaWQpCnsKICAgIGlmICghbmF0aXZlX2FkcmVub19wb29sX2FkZCkgcmV0dXJuOwogICAgaWYgKCZtbF9vdXRzaWRlX21lbW9yeV9wYWdlcyAmJiBtbF9vdXRzaWRlX21lbW9yeV9wYWdlcykgcmV0dXJuOwogICAgSU9SZWdpc3RyeUVudHJ5ICpjaG9zZW4gPSBJT1JlZ2lzdHJ5RW50cnk6OmZyb21QYXRoKCIvY2hvc2VuIiwgZ0lPRFRQbGFuZSk7CiAgICBpZiAoIWNob3NlbikgcmV0dXJuOwogICAgT1NEYXRhICp0YWJsZSA9IE9TRHluYW1pY0Nhc3QoT1NEYXRhLCBjaG9zZW4tPmdldFByb3BlcnR5KCJkYXJ3aW5ib290LW1lbW9yeS1vdXRzaWRlIikpOwogICAgaWYgKHRhYmxlICYmIHRhYmxlLT5nZXRMZW5ndGgoKSA+PSAxNikgewogICAgICAgIGNvbnN0IHVpbnQ4X3QgKmJ5dGVzID0gc3RhdGljX2Nhc3Q8Y29uc3QgdWludDhfdCAqPih0YWJsZS0+Z2V0Qnl0ZXNOb0NvcHkoKSk7CiAgICAgICAgZm9yICh1bnNpZ25lZCBpID0gMDsgaSArIDE2IDw9IHRhYmxlLT5nZXRMZW5ndGgoKTsgaSArPSAxNikgewogICAgICAgICAgICB1aW50NjRfdCBiYXNlID0gMCwgc2l6ZSA9IDA7CiAgICAgICAgICAgIG1lbWNweSgmYmFzZSwgYnl0ZXMgKyBpLCA4KTsKICAgICAgICAgICAgbWVtY3B5KCZzaXplLCBieXRlcyArIGkgKyA4LCA4KTsKICAgICAgICAgICAgaWYgKCFzaXplKSBjb250aW51ZTsKICAgICAgICAgICAgSU9SZXR1cm4gbGFzdCA9IGtJT1JldHVyblN1Y2Nlc3M7CiAgICAgICAgICAgIGFkZFJ1bihiYXNlLCBiYXNlICsgc2l6ZSwgJmxhc3QpOwogICAgICAgIH0KICAgIH0KICAgIGNob3Nlbi0+cmVsZWFzZSgpOwp9Cg==
+// The GPU's memory pool outside the kernel's window. DarwinBoot lists the largest runs of free memory that lie outside the window in
+// /chosen/darwinboot-memory-outside ((base, size) pairs of 64-bit values, unused pairs zero): on sheng the free part of the low DRAM
+// bank, which is too far from the window for the kernel's page array. Each run is handed to the GPU driver, which serves buffer
+// objects from it before it takes pageable memory of the window (Adreno740 NativeAdrenoPool). The tree has the table only for an
+// OS profile that asks for it (payload.adt owned_memory_outside_ranges); `gpu-pool=0` makes the driver ignore the runs.
+#include <IOKit/IOLib.h>
+#include <IOKit/IORegistryEntry.h>
+#include <IOKit/IODeviceTreeSupport.h>
+#include <libkern/c++/OSData.h>
+#include <string.h>
+
+extern "C" IOReturn native_adreno_pool_add(uint64_t physical, uint64_t bytes) __attribute__((weak));   // Adreno740 NativeAdrenoPool.cpp
+// For the boot log: [0] runs in the table, [1] runs the driver took, [2] KiB the driver took, [3] the last refusal.
+extern "C" {volatile uint32_t native_gpu_pool_board[4];}
+
+// Memory the stock firmware keeps from the HLOS although the mainline board tree lists none of it: the modem's DSM region and the
+// trusted UI and OEM virtual machines with their rings and bounce buffers (stock vendor_boot reserved-memory, no-map; the OEM VM's
+// size is Kalama's), and the run above the hardware fence buffer up to the LLCC region, where a store faulted on the first page
+// (run73: 0xe6720000). A CPU store into such memory is a synchronous external abort (the pool's zero fill panicked with "Unhandled
+// implementation specific error"), so these parts of the runs never reach the driver.
+static const struct {uint64_t base, end;} kStockReserved[] = {
+    {0x8a800000ull, 0x9b000000ull},   // mpss
+    {0xd4d00000ull, 0xd8000000ull},   // mpss_dsm
+    {0xd8000000ull, 0xe3940000ull},   // tz reserved, xbl_sc, cpucp, qtee, ta, tz tags
+    {0xe6720000ull, 0xf3800000ull},   // after the hardware fence buffer: run73 faulted on its first page (0xe6720000) in the pool's fill
+    {0xf3800000ull, 0xfc800000ull},   // trust_ui_vm (dump, qrtr, vblk rings, swiotlb), oem_vm rings, swiotlb and region
+    {0xfc800000ull, 0xff800000ull},   // up to llcc_lpi: the rest of the same firmware-held run (run73), never shown accessible
+    {0xff800000ull, 0xffe00000ull},   // llcc_lpi
+};
+// KiB of the runs left out as stock reserved memory, for the boot log.
+extern "C" {volatile uint32_t native_gpu_pool_reserved_kib;}
+
+static void addRun(uint64_t base, uint64_t end, IOReturn *last)
+{
+    for (const auto &r : kStockReserved) {
+        if (end <= r.base || base >= r.end) continue;
+        native_gpu_pool_reserved_kib = native_gpu_pool_reserved_kib + (uint32_t)(((end < r.end ? end : r.end) - (base > r.base ? base : r.base)) >> 10);
+        if (base < r.base) addRun(base, r.base, last);
+        if (end > r.end) addRun(r.end, end, last);
+        return;
+    }
+    if (end - base < (1ull << 20)) return;
+    native_gpu_pool_board[0] = native_gpu_pool_board[0] + 1;
+    const IOReturn status = native_adreno_pool_add(base, end - base);
+    if (status == kIOReturnSuccess) {
+        native_gpu_pool_board[1] = native_gpu_pool_board[1] + 1;
+        native_gpu_pool_board[2] = native_gpu_pool_board[2] + (uint32_t)((end - base) >> 10);
+    } else {
+        native_gpu_pool_board[3] = (uint32_t)status;
+        *last = status;
+    }
+    IOLog("sheng gpu pool: 0x%llx + 0x%llx: %x\n", (unsigned long long)base, (unsigned long long)(end - base), status);
+}
+
+// A kernel that adopts the memory outside its window as VM memory (window-outside-memory-adoption.patch) owns these runs: the
+// driver gets none of them and takes its buffer objects from the VM as everything else does.
+extern "C" {extern uint32_t ml_outside_memory_pages __attribute__((weak_import));}
+
+extern "C" void sheng_gpu_pool_probe(void)
+{
+    if (!native_adreno_pool_add) return;
+    if (&ml_outside_memory_pages && ml_outside_memory_pages) return;
+    IORegistryEntry *chosen = IORegistryEntry::fromPath("/chosen", gIODTPlane);
+    if (!chosen) return;
+    OSData *table = OSDynamicCast(OSData, chosen->getProperty("darwinboot-memory-outside"));
+    if (table && table->getLength() >= 16) {
+        const uint8_t *bytes = static_cast<const uint8_t *>(table->getBytesNoCopy());
+        for (unsigned i = 0; i + 16 <= table->getLength(); i += 16) {
+            uint64_t base = 0, size = 0;
+            memcpy(&base, bytes + i, 8);
+            memcpy(&size, bytes + i + 8, 8);
+            if (!size) continue;
+            IOReturn last = kIOReturnSuccess;
+            addRun(base, base + size, &last);
+        }
+    }
+    chosen->release();
+}

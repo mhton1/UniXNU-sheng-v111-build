@@ -1,1 +1,65 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVAojaW1wb3J0IDxBcHBLaXQvQXBwS2l0Lmg+CiNpbXBvcnQgPFF1YXJ0ekNvcmUvUXVhcnR6Q29yZS5oPgojaW5jbHVkZSA8c3RkaW8uaD4KI2luY2x1ZGUgPHN0cmluZy5oPgoKaW50IG1haW4oaW50IGFyZ2MsIGNvbnN0IGNoYXIgKiphcmd2KSB7CiAgICBAYXV0b3JlbGVhc2Vwb29sIHsKICAgICAgICBpZiAoYXJnYyA9PSAyICYmIHN0cmNtcChhcmd2WzFdLCAiLS1yZXNldC1zZXNzaW9uIikgPT0gMCkgewogICAgICAgICAgICBOU011dGFibGVBcnJheTxOU1J1bm5pbmdBcHBsaWNhdGlvbiAqPiAqY2xvc2luZyA9IFtOU011dGFibGVBcnJheSBhcnJheV07CiAgICAgICAgICAgIGZvciAoTlNSdW5uaW5nQXBwbGljYXRpb24gKmFwcGxpY2F0aW9uIGluIE5TV29ya3NwYWNlLnNoYXJlZFdvcmtzcGFjZS5ydW5uaW5nQXBwbGljYXRpb25zKSB7CiAgICAgICAgICAgICAgICBpZiAoYXBwbGljYXRpb24uYWN0aXZhdGlvblBvbGljeSAhPSBOU0FwcGxpY2F0aW9uQWN0aXZhdGlvblBvbGljeVJlZ3VsYXIgfHwKICAgICAgICAgICAgICAgICAgICBhcHBsaWNhdGlvbi5wcm9jZXNzSWRlbnRpZmllciA9PSBOU1Byb2Nlc3NJbmZvLnByb2Nlc3NJbmZvLnByb2Nlc3NJZGVudGlmaWVyIHx8CiAgICAgICAgICAgICAgICAgICAgW2FwcGxpY2F0aW9uLmJ1bmRsZUlkZW50aWZpZXIgaXNFcXVhbFRvU3RyaW5nOkAiY29tLmFwcGxlLmxvZ2lud2luZG93Il0pIGNvbnRpbnVlOwogICAgICAgICAgICAgICAgcHJpbnRmKCJzZXNzaW9uIGNsb3NpbmcgcGlkPSVkIGJ1bmRsZT0lc1xuIiwgYXBwbGljYXRpb24ucHJvY2Vzc0lkZW50aWZpZXIsIGFwcGxpY2F0aW9uLmJ1bmRsZUlkZW50aWZpZXIuVVRGOFN0cmluZyA/OiAidW5rbm93biIpOwogICAgICAgICAgICAgICAgW2FwcGxpY2F0aW9uIHRlcm1pbmF0ZV07W2Nsb3NpbmcgYWRkT2JqZWN0OmFwcGxpY2F0aW9uXTsKICAgICAgICAgICAgfQogICAgICAgICAgICBbTlNSdW5Mb29wLmN1cnJlbnRSdW5Mb29wIHJ1blVudGlsRGF0ZTpbTlNEYXRlIGRhdGVXaXRoVGltZUludGVydmFsU2luY2VOb3c6Ml1dOwogICAgICAgICAgICBmb3IgKE5TUnVubmluZ0FwcGxpY2F0aW9uICphcHBsaWNhdGlvbiBpbiBjbG9zaW5nKSBpZiAoIWFwcGxpY2F0aW9uLnRlcm1pbmF0ZWQpIFthcHBsaWNhdGlvbiBmb3JjZVRlcm1pbmF0ZV07CiAgICAgICAgICAgIHJldHVybiAwOwogICAgICAgIH0KICAgICAgICBDQUZyYW1lUmF0ZVJhbmdlIHJhdGUgPSBDQUZyYW1lUmF0ZVJhbmdlTWFrZSgxMjAsIDEyMCwgMTIwKTsKICAgICAgICBpZiAoYXJnYyA9PSAyICYmIHN0cmNtcChhcmd2WzFdLCAiLS1kZXNjcmliZSIpID09IDApIHsKICAgICAgICAgICAgQ0FCYXNpY0FuaW1hdGlvbiAqYW5pbWF0aW9uID0gW0NBQmFzaWNBbmltYXRpb24gYW5pbWF0aW9uV2l0aEtleVBhdGg6QCJ0cmFuc2Zvcm0udHJhbnNsYXRpb24ueCJdOwogICAgICAgICAgICBhbmltYXRpb24ucHJlZmVycmVkRnJhbWVSYXRlUmFuZ2UgPSByYXRlOwogICAgICAgICAgICByYXRlID0gYW5pbWF0aW9uLnByZWZlcnJlZEZyYW1lUmF0ZVJhbmdlOwogICAgICAgICAgICBwcmludGYoInNjZW5lIGxheWVycz0yMCBkdXJhdGlvbj0zNjAgZnJhbWUtcmF0ZT0lLjBmLyUuMGYvJS4wZlxuIiwgcmF0ZS5taW5pbXVtLCByYXRlLm1heGltdW0sIHJhdGUucHJlZmVycmVkKTsKICAgICAgICAgICAgcmV0dXJuIDA7CiAgICAgICAgfQogICAgICAgIE5TQXBwbGljYXRpb24gKmFwcCA9IE5TQXBwbGljYXRpb24uc2hhcmVkQXBwbGljYXRpb247CiAgICAgICAgW2FwcCBzZXRBY3RpdmF0aW9uUG9saWN5Ok5TQXBwbGljYXRpb25BY3RpdmF0aW9uUG9saWN5QWNjZXNzb3J5XTsKICAgICAgICBOU1dpbmRvdyAqd2luZG93ID0gW1tOU1dpbmRvdyBhbGxvY10KICAgICAgICAgICAgaW5pdFdpdGhDb250ZW50UmVjdDpOU01ha2VSZWN0KDgwLCA4MCwgMTA1MCwgNzAwKQogICAgICAgICAgICBzdHlsZU1hc2s6TlNXaW5kb3dTdHlsZU1hc2tUaXRsZWQgfCBOU1dpbmRvd1N0eWxlTWFza0Nsb3NhYmxlIHwKICAgICAgICAgICAgICAgICAgICAgIE5TV2luZG93U3R5bGVNYXNrTWluaWF0dXJpemFibGUgfCBOU1dpbmRvd1N0eWxlTWFza1Jlc2l6YWJsZQogICAgICAgICAgICBiYWNraW5nOk5TQmFja2luZ1N0b3JlQnVmZmVyZWQgZGVmZXI6Tk9dOwogICAgICAgIHdpbmRvdy50aXRsZSA9IEAiVW5pWE5VIEdQVSBmcmFtZSB3b3JrbG9hZCI7CiAgICAgICAgd2luZG93LnJlbGVhc2VkV2hlbkNsb3NlZCA9IE5POwogICAgICAgIHdpbmRvdy5jb250ZW50Vmlldy53YW50c0xheWVyID0gWUVTOwogICAgICAgIENBTGF5ZXIgKnJvb3QgPSB3aW5kb3cuY29udGVudFZpZXcubGF5ZXI7CiAgICAgICAgcm9vdC5iYWNrZ3JvdW5kQ29sb3IgPSBbTlNDb2xvciBjb2xvcldpdGhDYWxpYnJhdGVkUmVkOjAuMDggZ3JlZW46MC4xMCBibHVlOjAuMTQgYWxwaGE6MV0uQ0dDb2xvcjsKICAgICAgICBmb3IgKHVuc2lnbmVkIGluZGV4ID0gMDsgaW5kZXggPCAyMDsgaW5kZXgrKykgewogICAgICAgICAgICBDQUxheWVyICpsYXllciA9IFtDQUxheWVyIGxheWVyXTsKICAgICAgICAgICAgbGF5ZXIuZnJhbWUgPSBOU01ha2VSZWN0KDMwICsgKGluZGV4ICUgNSkgKiAxMzAsIDM1ICsgKGluZGV4IC8gNSkgKiAxNDUsIDEwMCwgMTAwKTsKICAgICAgICAgICAgbGF5ZXIuYmFja2dyb3VuZENvbG9yID0gW05TQ29sb3IgY29sb3JXaXRoQ2FsaWJyYXRlZFJlZDowLjE1ICsgaW5kZXggKiAwLjAyNSBncmVlbjowLjU1IGJsdWU6MC43NSBhbHBoYTowLjhdLkNHQ29sb3I7CiAgICAgICAgICAgIFtyb290IGFkZFN1YmxheWVyOmxheWVyXTsKICAgICAgICAgICAgQ0FCYXNpY0FuaW1hdGlvbiAqbW90aW9uID0gW0NBQmFzaWNBbmltYXRpb24gYW5pbWF0aW9uV2l0aEtleVBhdGg6QCJ0cmFuc2Zvcm0udHJhbnNsYXRpb24ueCJdOwogICAgICAgICAgICBtb3Rpb24uZnJvbVZhbHVlID0gQDA7CiAgICAgICAgICAgIG1vdGlvbi50b1ZhbHVlID0gQDI2MDsKICAgICAgICAgICAgbW90aW9uLmR1cmF0aW9uID0gMjsKICAgICAgICAgICAgbW90aW9uLmF1dG9yZXZlcnNlcyA9IFlFUzsKICAgICAgICAgICAgbW90aW9uLnJlcGVhdENvdW50ID0gMTAwMDsKICAgICAgICAgICAgbW90aW9uLnByZWZlcnJlZEZyYW1lUmF0ZVJhbmdlID0gcmF0ZTsKICAgICAgICAgICAgW2xheWVyIGFkZEFuaW1hdGlvbjptb3Rpb24gZm9yS2V5OkAidHJhbnNsYXRpb24iXTsKICAgICAgICB9CiAgICAgICAgW2FwcCBmaW5pc2hMYXVuY2hpbmddOwogICAgICAgIFt3aW5kb3cgb3JkZXJCYWNrOm5pbF07CiAgICAgICAgcHJpbnRmKCJzY2VuZSBzdGFydCBsYXllcnM9MjAgZHVyYXRpb249MzYwIHByZWZlcnJlZC1mcHM9MTIwXG4iKTsKICAgICAgICBmZmx1c2goc3Rkb3V0KTsKICAgICAgICBbTlNSdW5Mb29wLmN1cnJlbnRSdW5Mb29wIHJ1blVudGlsRGF0ZTpbTlNEYXRlIGRhdGVXaXRoVGltZUludGVydmFsU2luY2VOb3c6MzYwXV07CiAgICAgICAgW3dpbmRvdyBjbG9zZV07CiAgICAgICAgcHJpbnRmKCJzY2VuZSBjb21wbGV0ZVxuIik7CiAgICB9CiAgICByZXR1cm4gMDsKfQo=
+// SPDX-License-Identifier: MIT
+#import <AppKit/AppKit.h>
+#import <QuartzCore/QuartzCore.h>
+#include <stdio.h>
+#include <string.h>
+
+int main(int argc, const char **argv) {
+    @autoreleasepool {
+        if (argc == 2 && strcmp(argv[1], "--reset-session") == 0) {
+            NSMutableArray<NSRunningApplication *> *closing = [NSMutableArray array];
+            for (NSRunningApplication *application in NSWorkspace.sharedWorkspace.runningApplications) {
+                if (application.activationPolicy != NSApplicationActivationPolicyRegular ||
+                    application.processIdentifier == NSProcessInfo.processInfo.processIdentifier ||
+                    [application.bundleIdentifier isEqualToString:@"com.apple.loginwindow"]) continue;
+                printf("session closing pid=%d bundle=%s\n", application.processIdentifier, application.bundleIdentifier.UTF8String ?: "unknown");
+                [application terminate];[closing addObject:application];
+            }
+            [NSRunLoop.currentRunLoop runUntilDate:[NSDate dateWithTimeIntervalSinceNow:2]];
+            for (NSRunningApplication *application in closing) if (!application.terminated) [application forceTerminate];
+            return 0;
+        }
+        CAFrameRateRange rate = CAFrameRateRangeMake(120, 120, 120);
+        if (argc == 2 && strcmp(argv[1], "--describe") == 0) {
+            CABasicAnimation *animation = [CABasicAnimation animationWithKeyPath:@"transform.translation.x"];
+            animation.preferredFrameRateRange = rate;
+            rate = animation.preferredFrameRateRange;
+            printf("scene layers=20 duration=360 frame-rate=%.0f/%.0f/%.0f\n", rate.minimum, rate.maximum, rate.preferred);
+            return 0;
+        }
+        NSApplication *app = NSApplication.sharedApplication;
+        [app setActivationPolicy:NSApplicationActivationPolicyAccessory];
+        NSWindow *window = [[NSWindow alloc]
+            initWithContentRect:NSMakeRect(80, 80, 1050, 700)
+            styleMask:NSWindowStyleMaskTitled | NSWindowStyleMaskClosable |
+                      NSWindowStyleMaskMiniaturizable | NSWindowStyleMaskResizable
+            backing:NSBackingStoreBuffered defer:NO];
+        window.title = @"UniXNU GPU frame workload";
+        window.releasedWhenClosed = NO;
+        window.contentView.wantsLayer = YES;
+        CALayer *root = window.contentView.layer;
+        root.backgroundColor = [NSColor colorWithCalibratedRed:0.08 green:0.10 blue:0.14 alpha:1].CGColor;
+        for (unsigned index = 0; index < 20; index++) {
+            CALayer *layer = [CALayer layer];
+            layer.frame = NSMakeRect(30 + (index % 5) * 130, 35 + (index / 5) * 145, 100, 100);
+            layer.backgroundColor = [NSColor colorWithCalibratedRed:0.15 + index * 0.025 green:0.55 blue:0.75 alpha:0.8].CGColor;
+            [root addSublayer:layer];
+            CABasicAnimation *motion = [CABasicAnimation animationWithKeyPath:@"transform.translation.x"];
+            motion.fromValue = @0;
+            motion.toValue = @260;
+            motion.duration = 2;
+            motion.autoreverses = YES;
+            motion.repeatCount = 1000;
+            motion.preferredFrameRateRange = rate;
+            [layer addAnimation:motion forKey:@"translation"];
+        }
+        [app finishLaunching];
+        [window orderBack:nil];
+        printf("scene start layers=20 duration=360 preferred-fps=120\n");
+        fflush(stdout);
+        [NSRunLoop.currentRunLoop runUntilDate:[NSDate dateWithTimeIntervalSinceNow:360]];
+        [window close];
+        printf("scene complete\n");
+    }
+    return 0;
+}

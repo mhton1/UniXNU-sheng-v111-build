@@ -1,1 +1,37 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVAojaW5jbHVkZSA8YXNzZXJ0Lmg+CiNpbmNsdWRlIDxzdGRpby5oPgplbnVtIHsKICBrUEVIYWx0Q1BVLCBrUEVSZXN0YXJ0Q1BVLCBrUEVIYW5nQ1BVLCBrUEVVUFNEZWxheUhhbHRDUFUsCiAga1BFUGFuaWNSZXN0YXJ0Q1BVLCBrUEVQYW5pY1N5bmMsIGtQRVBhZ2luZ09mZiwga1BFUGFuaWNCZWdpbiwKICBrUEVQYW5pY0VuZCwga1BFUGFuaWNSZXN0YXJ0Q1BVTm9DYWxsb3V0cywga1BFUGFuaWNEaWFnbm9zdGljc0RvbmUsCiAga1BFUGFuaWNEaWFnbm9zdGljc0luUHJvZ3Jlc3MKfTsKI2luY2x1ZGUgIi4uL0Jvb3RQb3dlci5oIgpzdGF0aWMgdW5zaWduZWQgY2FsbHM7CnN0YXRpYyB1aW50MzJfdCBsYXN0OwpzdGF0aWMgaW50IGludm9rZSh1aW50MzJfdCBmaWQpIHsgKytjYWxsczsgbGFzdCA9IGZpZDsgcmV0dXJuIC03OyB9CmludCBtYWluKHZvaWQpIHsKICBjb25zdCB1bnNpZ25lZCBvZmZbXSA9IHtrUEVIYWx0Q1BVLCBrUEVVUFNEZWxheUhhbHRDUFV9OwogIGNvbnN0IHVuc2lnbmVkIHJlc2V0W10gPSB7a1BFUmVzdGFydENQVSwga1BFUGFuaWNSZXN0YXJ0Q1BVLCBrUEVQYW5pY1Jlc3RhcnRDUFVOb0NhbGxvdXRzfTsKICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwgc2l6ZW9mIG9mZiAvIHNpemVvZiBvZmZbMF07ICsraSkgewogICAgdW5zaWduZWQgYmVmb3JlID0gY2FsbHM7CiAgICBhc3NlcnQoYm9vdF9wb3dlcl9kaXNwYXRjaChvZmZbaV0sIDAsIDEsIGludm9rZSkgPT0gLTEgJiYgY2FsbHMgPT0gYmVmb3JlKTsKICAgIGFzc2VydChib290X3Bvd2VyX2Rpc3BhdGNoKG9mZltpXSwgMSwgMCwgaW52b2tlKSA9PSAtNyAmJiBjYWxscyA9PSBiZWZvcmUgKyAxKTsKICAgIGFzc2VydChsYXN0ID09IDB4ODQwMDAwMDh1KTsKICB9CiAgZm9yICh1bnNpZ25lZCBpID0gMDsgaSA8IHNpemVvZiByZXNldCAvIHNpemVvZiByZXNldFswXTsgKytpKSB7CiAgICB1bnNpZ25lZCBiZWZvcmUgPSBjYWxsczsKICAgIGFzc2VydChib290X3Bvd2VyX2Rpc3BhdGNoKHJlc2V0W2ldLCAxLCAwLCBpbnZva2UpID09IC0xICYmIGNhbGxzID09IGJlZm9yZSk7CiAgICBhc3NlcnQoYm9vdF9wb3dlcl9kaXNwYXRjaChyZXNldFtpXSwgMCwgMSwgaW52b2tlKSA9PSAtNyAmJiBjYWxscyA9PSBiZWZvcmUgKyAxKTsKICAgIGFzc2VydChsYXN0ID09IDB4ODQwMDAwMDl1KTsKICB9CiAgY29uc3QgdW5zaWduZWQgbm90aWZpY2F0aW9uc1tdID0ge2tQRVBhbmljU3luYywga1BFUGFnaW5nT2ZmLCBrUEVQYW5pY0JlZ2luLCBrUEVQYW5pY0VuZCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAga1BFUGFuaWNEaWFnbm9zdGljc0RvbmUsIGtQRVBhbmljRGlhZ25vc3RpY3NJblByb2dyZXNzfTsKICB1bnNpZ25lZCBiZWZvcmUgPSBjYWxsczsKICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwgc2l6ZW9mIG5vdGlmaWNhdGlvbnMgLyBzaXplb2Ygbm90aWZpY2F0aW9uc1swXTsgKytpKQogICAgYXNzZXJ0KGJvb3RfcG93ZXJfZGlzcGF0Y2gobm90aWZpY2F0aW9uc1tpXSwgMSwgMSwgaW52b2tlKSA9PSAwKTsKICBhc3NlcnQoYm9vdF9wb3dlcl9kaXNwYXRjaChrUEVIYW5nQ1BVLCAxLCAxLCBpbnZva2UpID09IC0xKTsKICBhc3NlcnQoYm9vdF9wb3dlcl9kaXNwYXRjaCg5OTksIDEsIDEsIGludm9rZSkgPT0gLTEgJiYgY2FsbHMgPT0gYmVmb3JlKTsKICBwdXRzKCJQQVNTOiBwbGF0Zm9ybSBwb3dlciBkaXNwYXRjaCwgdW5zdXBwb3J0ZWQgY2FsbHMgYW5kIG5vdGlmaWNhdGlvbiBpc29sYXRpb24iKTsKfQo=
+// SPDX-License-Identifier: MIT
+#include <assert.h>
+#include <stdio.h>
+enum {
+  kPEHaltCPU, kPERestartCPU, kPEHangCPU, kPEUPSDelayHaltCPU,
+  kPEPanicRestartCPU, kPEPanicSync, kPEPagingOff, kPEPanicBegin,
+  kPEPanicEnd, kPEPanicRestartCPUNoCallouts, kPEPanicDiagnosticsDone,
+  kPEPanicDiagnosticsInProgress
+};
+#include "../BootPower.h"
+static unsigned calls;
+static uint32_t last;
+static int invoke(uint32_t fid) { ++calls; last = fid; return -7; }
+int main(void) {
+  const unsigned off[] = {kPEHaltCPU, kPEUPSDelayHaltCPU};
+  const unsigned reset[] = {kPERestartCPU, kPEPanicRestartCPU, kPEPanicRestartCPUNoCallouts};
+  for (unsigned i = 0; i < sizeof off / sizeof off[0]; ++i) {
+    unsigned before = calls;
+    assert(boot_power_dispatch(off[i], 0, 1, invoke) == -1 && calls == before);
+    assert(boot_power_dispatch(off[i], 1, 0, invoke) == -7 && calls == before + 1);
+    assert(last == 0x84000008u);
+  }
+  for (unsigned i = 0; i < sizeof reset / sizeof reset[0]; ++i) {
+    unsigned before = calls;
+    assert(boot_power_dispatch(reset[i], 1, 0, invoke) == -1 && calls == before);
+    assert(boot_power_dispatch(reset[i], 0, 1, invoke) == -7 && calls == before + 1);
+    assert(last == 0x84000009u);
+  }
+  const unsigned notifications[] = {kPEPanicSync, kPEPagingOff, kPEPanicBegin, kPEPanicEnd,
+                                    kPEPanicDiagnosticsDone, kPEPanicDiagnosticsInProgress};
+  unsigned before = calls;
+  for (unsigned i = 0; i < sizeof notifications / sizeof notifications[0]; ++i)
+    assert(boot_power_dispatch(notifications[i], 1, 1, invoke) == 0);
+  assert(boot_power_dispatch(kPEHangCPU, 1, 1, invoke) == -1);
+  assert(boot_power_dispatch(999, 1, 1, invoke) == -1 && calls == before);
+  puts("PASS: platform power dispatch, unsupported calls and notification isolation");
+}

@@ -1,1 +1,16 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KI2lmbmRlZiBTSEVOR19XSUZJX0ZJUk1XQVJFX0gKI2RlZmluZSBTSEVOR19XSUZJX0ZJUk1XQVJFX0gKI2luY2x1ZGUgPHN0ZGRlZi5oPgojaW5jbHVkZSA8c3RkaW50Lmg+Ci8qIGJ1aWxkLXdpZmktdXNlcnNwYWNlLnB5IHJlYWRzIHRoaXMgc2FtZSBwcmVmaXggd2hlbiBzdGFnaW5nIHRoZSBhZGRvbi4gKi8KI2RlZmluZSBTSEVOR19XSUZJX0ZJUk1XQVJFX1BSRUZJWCAiZmlybXdhcmUvYXRoMTJrL1dDTjc4NTAvaHcyLjAiCiNkZWZpbmUgU0hFTkdfV0lGSV9GSVJNV0FSRV9ST09UICIvcHJpdmF0ZS92YXIvbmdwdS8iIFNIRU5HX1dJRklfRklSTVdBUkVfUFJFRklYCiNpZmRlZiBfX2NwbHVzcGx1cwpleHRlcm4gIkMiIHsKI2VuZGlmCmludCBzaGVuZ193aWZpX2Zpcm13YXJlX3JlYWQoY29uc3QgY2hhciAqbmFtZSwgdWludDhfdCAqKmRhdGEsIHNpemVfdCAqc2l6ZSk7CiNpZmRlZiBfX2NwbHVzcGx1cwp9CiNlbmRpZgojZW5kaWYK
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+#ifndef SHENG_WIFI_FIRMWARE_H
+#define SHENG_WIFI_FIRMWARE_H
+#include <stddef.h>
+#include <stdint.h>
+/* build-wifi-userspace.py reads this same prefix when staging the addon. */
+#define SHENG_WIFI_FIRMWARE_PREFIX "firmware/ath12k/WCN7850/hw2.0"
+#define SHENG_WIFI_FIRMWARE_ROOT "/private/var/ngpu/" SHENG_WIFI_FIRMWARE_PREFIX
+#ifdef __cplusplus
+extern "C" {
+#endif
+int sheng_wifi_firmware_read(const char *name, uint8_t **data, size_t *size);
+#ifdef __cplusplus
+}
+#endif
+#endif

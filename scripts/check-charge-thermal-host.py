@@ -1,1 +1,64 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJIb3N0IEFTYW4vVUJTYW4gdGVzdCBzdWl0ZSBmb3IgUE1LODU1MCBBREM1X0dFTjMsIFhpYW9taSBzaGVuZyBjaGFyZ2luZyB0aGVybWFsIHBvbGljeSwgYW5kIEFEU1AgT1BfQkFUVEVSWV9TRVQuIiIiCmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCBzeXMKaW1wb3J0IHRlbXBmaWxlCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdClBBQ0tBR0UgPSBST09UIC8gJ2tpdHMvc2hlbmcnIGlmIChST09UIC8gJ2tpdHMvc2hlbmcnKS5pc19kaXIoKSBlbHNlIFJPT1QgLyAncGFja2FnZScKClJFUVVJUkVEX0JBVFRFUllfVE9LRU5TID0gKAogICAgJ1NoZW5nQWRjNUdlbjMuaCcsCiAgICAnU2hlbmdDaGFyZ2VUaGVybWFsLmgnLAogICAgJ25hdGl2ZV9jaGFyZ2VfdGhlcm1hbF9zdGF0cycsCiAgICAnc2hlbmdfYWRjNV9maW5kJywKICAgICdzaGVuZ19hZGM1X3Byb2JlJywKICAgICdzaGVuZ19hZGM1X3JlYWRfYm9hcmRfdGhlcm1zJywKICAgICdzaGVuZ19jdF9zdGVwJywKICAgICdzaGVuZ19iYXR0bWdyX3NldF90aGVybWFsX2xldmVsJywKICAgICdzaGVuZ19iYXR0bWdyX3NldF9mY2NfdWEnLAogICAgJ3NoZW5nX2JhdHRlcnlfdGhlcm1hbF9ieXBhc3Nfc3RlcF92MicsCiAgICAnY2hhcmdlLXRoZXJtYWwnLAogICAgJ2NoYXJnZVRoZXJtYWxUaW1lcicsCiAgICAna0lPTWVzc2FnZVN5c3RlbVdpbGxTbGVlcCcsCikKCmJhdHRlcnlfc3JjID0gKFBBQ0tBR0UgLyAnU2hlbmdCYXR0ZXJ5LmNwcCcpLnJlYWRfdGV4dCgpCm1pc3NpbmcgPSBbdG9rIGZvciB0b2sgaW4gUkVRVUlSRURfQkFUVEVSWV9UT0tFTlMgaWYgdG9rIG5vdCBpbiBiYXR0ZXJ5X3NyY10KaWYgbWlzc2luZzoKICAgIHJhaXNlIFN5c3RlbUV4aXQoZidGQUlMIGNoYXJnZS10aGVybWFsIGNvbnRyYWN0OiBtaXNzaW5nIHttaXNzaW5nfSBpbiBTaGVuZ0JhdHRlcnkuY3BwJykKCmRpYWdfc3JjID0gKFBBQ0tBR0UgLyAnQm9vdERpYWdFeHBvcnQuYycpLnJlYWRfdGV4dCgpCmlmICduYXRpdmVfY2hhcmdlX3RoZXJtYWxfc3RhdHMnIG5vdCBpbiBkaWFnX3NyYyBvciAnY2hhcmdlci10aGVybWFsOicgbm90IGluIGRpYWdfc3JjOgogICAgcmFpc2UgU3lzdGVtRXhpdCgnRkFJTCBjaGFyZ2UtdGhlcm1hbCBjb250cmFjdDogbWlzc2luZyBjaGFyZ2VyLXRoZXJtYWwgZXhwb3J0IGluIEJvb3REaWFnRXhwb3J0LmMnKQoKd2l0aCB0ZW1wZmlsZS5UZW1wb3JhcnlEaXJlY3RvcnkoKSBhcyB0bXA6CiAgICBleGVfYyA9IFBhdGgodG1wKSAvICdjaGFyZ2UtdGhlcm1hbC1ob3N0LWMnCiAgICBleGVfY3BwID0gUGF0aCh0bXApIC8gJ2NoYXJnZS10aGVybWFsLWhvc3QtY3BwJwogICAgc3VicHJvY2Vzcy5ydW4oWwogICAgICAgICdjYycsICctc3RkPWMxMScsICctV2FsbCcsICctV2V4dHJhJywgJy1XZXJyb3InLCAnLU8xJywgJy1nJywgJy1mc2FuaXRpemU9YWRkcmVzcyx1bmRlZmluZWQnLAogICAgICAgIHN0cihQQUNLQUdFIC8gJ3Rlc3RzL2NoYXJnZV90aGVybWFsX2hvc3QuYycpLCBzdHIoUEFDS0FHRSAvICdTaGVuZ0JhdHRtZ3IuYycpLCAnLW8nLCBzdHIoZXhlX2MpCiAgICBdLCBjaGVjaz1UcnVlKQogICAgb3V0X2MgPSBzdWJwcm9jZXNzLnJ1bihbc3RyKGV4ZV9jKV0sIGNoZWNrPVRydWUsIGNhcHR1cmVfb3V0cHV0PVRydWUsIHRleHQ9VHJ1ZSkuc3Rkb3V0LnN0cmlwKCkKCiAgICAjIEFsc28gdmVyaWZ5IGhlYWRlciBDKysxNyBjbGVhbmxpbmVzcyB3aXRoIC1XYWxsIC1XZXh0cmEgLVdlcnJvciAobWF0Y2hpbmcga2VybmVsIEMrKyBmbGFncykuCiAgICBjcHBfY2hlY2sgPSBQYXRoKHRtcCkgLyAnaGVhZGVyc19jaGVjay5jcHAnCiAgICBjcHBfY2hlY2sud3JpdGVfdGV4dCgKICAgICAgICAnI2luY2x1ZGUgIlNoZW5nQWRjNUdlbjMuaCJcbicKICAgICAgICAnI2luY2x1ZGUgIlNoZW5nQ2hhcmdlVGhlcm1hbC5oIlxuJwogICAgICAgICcjaW5jbHVkZSAiU2hlbmdCYXR0bWdyLmgiXG4nCiAgICAgICAgJyNpbmNsdWRlICJUaGVybWFsUG9saWN5LmgiXG4nCiAgICAgICAgJ2ludCBtYWluKCkge1xuJwogICAgICAgICcgICAgU2hlbmdDaGFyZ2VUaGVybWFsIHN0e307IHNoZW5nX2N0X2luaXQoJnN0KTtcbicKICAgICAgICAnICAgIGludDMyX3QgbWMgPSAwOyByZXR1cm4gc2hlbmdfYWRjNV9jb2RlX3RvX3RlbXBfbWMoODE5MnUsICZtYykgPT0gMCAmJiBtYyA9PSAyNTYwMCA/IDAgOiAxO1xuJwogICAgICAgICd9XG4nCiAgICApCiAgICBzdWJwcm9jZXNzLnJ1bihbCiAgICAgICAgJ2MrKycsICctc3RkPWMrKzE3JywgJy1XYWxsJywgJy1XZXh0cmEnLCAnLVdlcnJvcicsICctSScsIHN0cihQQUNLQUdFKSwKICAgICAgICBzdHIoY3BwX2NoZWNrKSwgJy1vJywgc3RyKGV4ZV9jcHApCiAgICBdLCBjaGVjaz1UcnVlKQogICAgc3VicHJvY2Vzcy5ydW4oW3N0cihleGVfY3BwKV0sIGNoZWNrPVRydWUpCgpwcmludChmJ3tvdXRfY30gKCsgQysrMTcgaGVhZGVyIGNoZWNrICsge2xlbihSRVFVSVJFRF9CQVRURVJZX1RPS0VOUyl9IFNoZW5nQmF0dGVyeS5jcHAgY29udHJhY3QgY2hlY2tzKScpCnN5cy5leGl0KDAgaWYgb3V0X2Muc3RhcnRzd2l0aCgnUEFTUycpIGVsc2UgMSkK
+#!/usr/bin/env python3
+"""Host ASan/UBSan test suite for PMK8550 ADC5_GEN3, Xiaomi sheng charging thermal policy, and ADSP OP_BATTERY_SET."""
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+PACKAGE = ROOT / 'kits/sheng' if (ROOT / 'kits/sheng').is_dir() else ROOT / 'package'
+
+REQUIRED_BATTERY_TOKENS = (
+    'ShengAdc5Gen3.h',
+    'ShengChargeThermal.h',
+    'native_charge_thermal_stats',
+    'sheng_adc5_find',
+    'sheng_adc5_probe',
+    'sheng_adc5_read_board_therms',
+    'sheng_ct_step',
+    'sheng_battmgr_set_thermal_level',
+    'sheng_battmgr_set_fcc_ua',
+    'sheng_battery_thermal_bypass_step_v2',
+    'charge-thermal',
+    'chargeThermalTimer',
+    'kIOMessageSystemWillSleep',
+)
+
+battery_src = (PACKAGE / 'ShengBattery.cpp').read_text()
+missing = [tok for tok in REQUIRED_BATTERY_TOKENS if tok not in battery_src]
+if missing:
+    raise SystemExit(f'FAIL charge-thermal contract: missing {missing} in ShengBattery.cpp')
+
+diag_src = (PACKAGE / 'BootDiagExport.c').read_text()
+if 'native_charge_thermal_stats' not in diag_src or 'charger-thermal:' not in diag_src:
+    raise SystemExit('FAIL charge-thermal contract: missing charger-thermal export in BootDiagExport.c')
+
+with tempfile.TemporaryDirectory() as tmp:
+    exe_c = Path(tmp) / 'charge-thermal-host-c'
+    exe_cpp = Path(tmp) / 'charge-thermal-host-cpp'
+    subprocess.run([
+        'cc', '-std=c11', '-Wall', '-Wextra', '-Werror', '-O1', '-g', '-fsanitize=address,undefined',
+        str(PACKAGE / 'tests/charge_thermal_host.c'), str(PACKAGE / 'ShengBattmgr.c'), '-o', str(exe_c)
+    ], check=True)
+    out_c = subprocess.run([str(exe_c)], check=True, capture_output=True, text=True).stdout.strip()
+
+    # Also verify header C++17 cleanliness with -Wall -Wextra -Werror (matching kernel C++ flags).
+    cpp_check = Path(tmp) / 'headers_check.cpp'
+    cpp_check.write_text(
+        '#include "ShengAdc5Gen3.h"\n'
+        '#include "ShengChargeThermal.h"\n'
+        '#include "ShengBattmgr.h"\n'
+        '#include "ThermalPolicy.h"\n'
+        'int main() {\n'
+        '    ShengChargeThermal st{}; sheng_ct_init(&st);\n'
+        '    int32_t mc = 0; return sheng_adc5_code_to_temp_mc(8192u, &mc) == 0 && mc == 25600 ? 0 : 1;\n'
+        '}\n'
+    )
+    subprocess.run([
+        'c++', '-std=c++17', '-Wall', '-Wextra', '-Werror', '-I', str(PACKAGE),
+        str(cpp_check), '-o', str(exe_cpp)
+    ], check=True)
+    subprocess.run([str(exe_cpp)], check=True)
+
+print(f'{out_c} (+ C++17 header check + {len(REQUIRED_BATTERY_TOKENS)} ShengBattery.cpp contract checks)')
+sys.exit(0 if out_c.startswith('PASS') else 1)

@@ -1,1 +1,151 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJDaGVjayB0aGUgY29weSBvZiB0aGUgcHJldmlvdXMgcnVuJ3MgVUZTIGxvZyAocGFja2FnZS9Cb290TG9nLmMgcHJldl9sb2dfY29weSwga2Vybi51bml4bnVfcHJldl9sb2cpIGFuZCBpdHMgZGVjb2Rlcgooc2NyaXB0cy9yZWFkLXNoZW5nLWxvZy5weSAtLXByZXYpLgoKcHJldl9sb2dfY29weSBpcyBjb21waWxlZCBvbiB0aGUgaG9zdCBhZ2FpbnN0IGEgc2ltdWxhdGVkIGxvZyB3aW5kb3cuIEEgcHJldmlvdXMgcnVuIHRoYXQgd3JhcHBlZCBpdHMgc2xvdCByaW5nIG11c3QgY29tZSBiYWNrIGFzIGl0cwpoZWFkZXIsIG1lc3NhZ2UgYXJlYSwgbmV3ZXN0IHNsb3RzIGFuZCBzdGFydHVwIGNoZWNrcG9pbnRzOyByZWFkLXNoZW5nLWxvZy5weSBwdXRzIHRoZW0gYmFjayBpbiBwbGFjZSBhbmQgZGVjb2RlcyB0aGUgc2FtZSBtZXNzYWdlcyBhbmQKdGhlIHNhbWUgbmV3ZXN0IHNsb3QgYXMgYSBmdWxsIHdpbmRvdy4gQSB3aW5kb3cgdGhlIGhlYWRlciBkb2VzIG5vdCBkZXNjcmliZSwgYSBydW4gd2l0aCBmZXcgc2xvdHMgYW5kIGEgZmFpbGVkIHJlYWQgYXJlIGNvdmVyZWQuIiIiCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgaW1wb3J0bGliLnV0aWwKaW1wb3J0IHJlCmltcG9ydCBzdHJ1Y3QKaW1wb3J0IHN1YnByb2Nlc3MKaW1wb3J0IHRlbXBmaWxlCgpyb290ID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0Kc291cmNlID0gKHJvb3QgLyAncGFja2FnZS9Cb290TG9nLmMnKS5yZWFkX3RleHQoKQpzZWN0aW9uID0gc291cmNlLnNwbGl0KCcvLyBUaGUgcHJldmlvdXMgcnVuXCdzIGxvZyAoa2Vybi51bml4bnVfcHJldl9sb2cnLCAxKVsxXS5zcGxpdCgnLy8gRW5kIG9mIHRoZSBwcmV2aW91cyBydW5cJ3MgbG9nLicsIDEpWzBdCnNlY3Rpb24gPSAnLy8gVGhlIHByZXZpb3VzIHJ1blwncyBsb2cgKGtlcm4udW5peG51X3ByZXZfbG9nJyArIHNlY3Rpb24KaGVhZGVyX3N0cnVjdCA9IHJlLnNlYXJjaChyJ3N0cnVjdCBib290X2xvZ19oZWFkZXIgXHsuKj9cblx9OycsIHNvdXJjZSwgcmUuUykuZ3JvdXAoMCkKaGFybmVzcyA9IHInJycKI2luY2x1ZGUgPGFzc2VydC5oPgojaW5jbHVkZSA8c3RkaW50Lmg+CiNpbmNsdWRlIDxzdGRpby5oPgojaW5jbHVkZSA8c3RkbGliLmg+CiNpbmNsdWRlIDxzdHJpbmcuaD4KZW51bSB7TG9nQmxvY2sgPSA0MDk2LCBMb2dNc2dGaXJzdCA9IDEsIExvZ01zZ0Jsb2NrcyA9IDMyLCBMb2dTbG90Rmlyc3QgPSAzMywgTG9nU2xvdEJsb2NrcyA9IDE2fTsKJycnICsgaGVhZGVyX3N0cnVjdCArICdcbicgKyBzZWN0aW9uICsgcicnJwplbnVtIHtCbG9ja3MgPSA4MTkyfTsKc3RhdGljIHVpbnQ4X3QgKm1lZGl1bTsKc3RhdGljIGludCBmYWlsX2F0ID0gLTEsIHJlYWRzOwpzdGF0aWMgaW50IGZha2VfcmVhZCh1aW50NjRfdCByZWwsIHVpbnQzMl90IG4sIHZvaWQgKmRzdCkgewogIGFzc2VydChyZWwgKyBuIDw9IEJsb2NrcyAmJiBuKTsKICBpZiAocmVhZHMrKyA9PSBmYWlsX2F0KSByZXR1cm4gMDsKICBtZW1jcHkoZHN0LCBtZWRpdW0gKyByZWwgKiBMb2dCbG9jaywgKHNpemVfdCluICogTG9nQmxvY2spOwogIHJldHVybiAxOwp9CnN0YXRpYyBzaXplX3QgbGl2ZTsKc3RhdGljIHZvaWQgKmZha2VfYWxsb2Moc2l6ZV90IG4pIHt2b2lkICpwID0gTlVMTDsgaWYgKHBvc2l4X21lbWFsaWduKCZwLCBMb2dCbG9jaywgbikpIHJldHVybiBOVUxMOyBsaXZlICs9IG47IHJldHVybiBwO30Kc3RhdGljIHZvaWQgZmFrZV9yZWxlYXNlKHZvaWQgKnAsIHNpemVfdCBuKSB7bGl2ZSAtPSBuOyBmcmVlKHApO30Kc3RhdGljIHZvaWQgcHV0KGNvbnN0IGNoYXIgKnBhdGgsIGNvbnN0IHZvaWQgKmRhdGEsIHNpemVfdCBzaXplKSB7RklMRSAqZiA9IGZvcGVuKHBhdGgsICJ3YiIpOyBhc3NlcnQoZik7IGZ3cml0ZShkYXRhLCAxLCBzaXplLCBmKTsgZmNsb3NlKGYpO30Kc3RhdGljIHVpbnQ4X3QgKmNvcHkodWludDMyX3QgKmJ5dGVzKSB7cmVhZHMgPSAwOyByZXR1cm4gcHJldl9sb2dfY29weSgweDNkMDAwMDAsIEJsb2NrcywgZmFrZV9yZWFkLCBmYWtlX2FsbG9jLCBmYWtlX3JlbGVhc2UsIGJ5dGVzKTt9CmludCBtYWluKGludCBhcmdjLCBjaGFyICoqYXJndikgewogIGFzc2VydChhcmdjID09IDIpOwogIGNvbnN0IGNoYXIgKmRpciA9IGFyZ3ZbMV07CiAgY2hhciBwYXRoWzUxMl07CiAgbWVkaXVtID0gY2FsbG9jKEJsb2NrcywgTG9nQmxvY2spOwogIHNucHJpbnRmKHBhdGgsIHNpemVvZiBwYXRoLCAiJXMvd2luZG93LmJpbiIsIGRpcik7CiAgRklMRSAqZiA9IGZvcGVuKHBhdGgsICJyYiIpOyBhc3NlcnQoZik7IGFzc2VydChmcmVhZChtZWRpdW0sIExvZ0Jsb2NrLCBCbG9ja3MsIGYpID09IEJsb2Nrcyk7IGZjbG9zZShmKTsKICB1aW50MzJfdCBieXRlcyA9IDA7CiAgdWludDhfdCAqYmxvYiA9IGNvcHkoJmJ5dGVzKTsKICBhc3NlcnQoYmxvYiAmJiBieXRlcyk7CiAgc25wcmludGYocGF0aCwgc2l6ZW9mIHBhdGgsICIlcy9wcmV2LmJpbiIsIGRpcik7IHB1dChwYXRoLCBibG9iLCBieXRlcyk7CiAgZmFrZV9yZWxlYXNlKGJsb2IsIGJ5dGVzKTsKICAvLyBBbm90aGVyIHdpbmRvdyAodGhlIHJvb3QgbGF5b3V0IG1vdmVkKTogbm90aGluZyBpcyBrZXB0LgogIHN0cnVjdCBib290X2xvZ19oZWFkZXIgKmggPSAoc3RydWN0IGJvb3RfbG9nX2hlYWRlciAqKW1lZGl1bTsKICBoLT5maXJzdF9sYmEgKz0gMTsKICBhc3NlcnQoIWNvcHkoJmJ5dGVzKSk7CiAgaC0+Zmlyc3RfbGJhIC09IDE7CiAgLy8gTm8gbG9nIG9uIHRoZSBtZWRpdW0gKGFuIGVyYXNlZCBoZWFkZXIpLgogIG1lbWNweShoLT5tYWdpYywgIlwwXDBcMFwwXDBcMFwwXDAiLCA4KTsKICBhc3NlcnQoIWNvcHkoJmJ5dGVzKSk7CiAgbWVtY3B5KGgtPm1hZ2ljLCAiU0hMT0cwMDEiLCA4KTsKICAvLyBBIHJ1biB0aGF0IHdyb3RlIHRocmVlIHNsb3RzLgogIGNvbnN0IHVpbnQzMl90IHdyaXR0ZW4gPSBoLT5zbG90c193cml0dGVuOwogIGgtPnNsb3RzX3dyaXR0ZW4gPSAzOwogIGJsb2IgPSBjb3B5KCZieXRlcyk7IGFzc2VydChibG9iKTsKICBzbnByaW50ZihwYXRoLCBzaXplb2YgcGF0aCwgIiVzL3ByZXYzLmJpbiIsIGRpcik7IHB1dChwYXRoLCBibG9iLCBieXRlcyk7CiAgZmFrZV9yZWxlYXNlKGJsb2IsIGJ5dGVzKTsKICBoLT5zbG90c193cml0dGVuID0gd3JpdHRlbjsKICAvLyBBIHJlYWQgdGhhdCBmYWlscyBoYWxmIHdheTogbm90aGluZyBpcyBrZXB0IGFuZCBub3RoaW5nIGxlYWtzLgogIGZhaWxfYXQgPSA1OwogIGFzc2VydCghY29weSgmYnl0ZXMpKTsKICBmYWlsX2F0ID0gLTE7CiAgYXNzZXJ0KGxpdmUgPT0gMCk7CiAgcmV0dXJuIDA7Cn0KJycnCgoKZGVmIHdpbmRvdyhyZWFkZXIsIHdyaXR0ZW4pOgogICAgYmxvYiA9IGJ5dGVhcnJheSg0MDk2ICogODE5MikKICAgIHNsb3RfY291bnQgPSAoODE5MiAtIDMzKSAvLyAxNgogICAgZmllbGRzID0gKGInU0hMT0cwMDEnLCA1LCAxNjgsIDB4YWJjZGVmLCAweDNkMDAwMDAsIDgxOTIsIDEsIDMyLCAzMiAqIDQwOTYsIDMzLCAxNiwgc2xvdF9jb3VudCwgd3JpdHRlbiwgMTIwMCwgd3JpdHRlbiwgMCwgMCwgMCwgMiwKICAgICAgICAgICAgICBiJ2NkMTEtc2xlZXAnKQogICAgYXQgPSByZWFkZXIuSEVBREVSLnNpemUKICAgIGJsb2JbMDphdF0gPSByZWFkZXIuSEVBREVSLnBhY2soKmZpZWxkcykKICAgIGJsb2JbYXQ6YXQgKyByZWFkZXIuRVhQT1JULnNpemVdID0gcmVhZGVyLkVYUE9SVC5wYWNrKDAsIDY1NTM2LCAwLCAwKTsgYXQgKz0gcmVhZGVyLkVYUE9SVC5zaXplCiAgICBibG9iW2F0OmF0ICsgNF0gPSBzdHJ1Y3QucGFjaygnPEknLCA2NTUzNik7IGF0ICs9IDQKICAgIGJsb2JbYXQ6YXQgKyA4XSA9IHJlYWRlci5ESUFHNC5wYWNrKDAsIDApOyBhdCArPSA4CiAgICBoZWFkID0gMyAqIDMyICogNDA5NiArIDc3NwogICAgYmxvYlthdDphdCArIDE2XSA9IHJlYWRlci5NU0c1LnBhY2soMSwgMCwgaGVhZCAmIDB4ZmZmZmZmZmYsIGhlYWQgPj4gMzIpCiAgICBhcmVhID0gYnl0ZXMoKGkgKiA3ICsgMykgJSAyNTEgZm9yIGkgaW4gcmFuZ2UoMzIgKiA0MDk2KSkKICAgIGJsb2JbNDA5Njo0MDk2ICogMzNdID0gYXJlYQogICAgZm9yIG4gaW4gcmFuZ2Uod3JpdHRlbik6CiAgICAgICAgc3RhcnQgPSAoMzMgKyAobiAlIHNsb3RfY291bnQpICogMTYpICogNDA5NgogICAgICAgIHRleHQgPSBmJyNzbG90IHtufSB0PXsyICogbn1zIHRhZz1jZDExLXNsZWVwXG5bcGFnZV1cblNMIHN0PTIgbj17bn1cbicuZW5jb2RlKCkKICAgICAgICBibG9iW3N0YXJ0OnN0YXJ0ICsgMTYgKiA0MDk2XSA9IHRleHQubGp1c3QoMTYgKiA0MDk2LCBiJ1wwJykKICAgIHRhaWwgPSAzMyArIHNsb3RfY291bnQgKiAxNgogICAgYmxvYlt0YWlsICogNDA5NjoodGFpbCArIDEpICogNDA5Nl0gPSBiJ1NIU1RHMDAxXG50YWc9Y2QxMS1zbGVlcFxuc2VxdWVuY2U9N1xuc3RhZ2U9bGF0ZVxuJy5sanVzdCg0MDk2LCBiJ1wwJykKICAgIHJldHVybiBieXRlcyhibG9iKQoKCmRlZiBtYWluKCk6CiAgICBzcGVjID0gaW1wb3J0bGliLnV0aWwuc3BlY19mcm9tX2ZpbGVfbG9jYXRpb24oJ3JlYWRlcicsIHJvb3QgLyAnc2NyaXB0cy9yZWFkLXNoZW5nLWxvZy5weScpCiAgICByZWFkZXIgPSBpbXBvcnRsaWIudXRpbC5tb2R1bGVfZnJvbV9zcGVjKHNwZWMpCiAgICBzcGVjLmxvYWRlci5leGVjX21vZHVsZShyZWFkZXIpCiAgICB3aXRoIHRlbXBmaWxlLlRlbXBvcmFyeURpcmVjdG9yeSgpIGFzIHRtcDoKICAgICAgICB0bXAgPSBQYXRoKHRtcCkKICAgICAgICB3cml0dGVuID0gNjAwICAgICAgICAgICAgICAgICAgICAgICAjIG1vcmUgdGhhbiB0aGUgNTA5IHNsb3RzOiB0aGUgcmluZyB3cmFwcGVkCiAgICAgICAgZnVsbCA9IHdpbmRvdyhyZWFkZXIsIHdyaXR0ZW4pCiAgICAgICAgKHRtcCAvICd3aW5kb3cuYmluJykud3JpdGVfYnl0ZXMoZnVsbCkKICAgICAgICAodG1wIC8gJ3ByZXYuYycpLndyaXRlX3RleHQoaGFybmVzcykKICAgICAgICBzdWJwcm9jZXNzLnJ1bihbJ2NjJywgJy1zdGQ9YzExJywgJy1PMScsICctV2FsbCcsICctV2V4dHJhJywgJy1XZXJyb3InLCAnLWZzYW5pdGl6ZT1hZGRyZXNzLHVuZGVmaW5lZCcsIHN0cih0bXAgLyAncHJldi5jJyksCiAgICAgICAgICAgICAgICAgICAgICAgICctbycsIHN0cih0bXAgLyAncHJldicpXSwgY2hlY2s9VHJ1ZSkKICAgICAgICBzdWJwcm9jZXNzLnJ1bihbc3RyKHRtcCAvICdwcmV2JyksIHN0cih0bXApXSwgY2hlY2s9VHJ1ZSkKICAgICAgICBwcmV2ID0gKHRtcCAvICdwcmV2LmJpbicpLnJlYWRfYnl0ZXMoKQogICAgICAgIGFzc2VydCBsZW4ocHJldikgPT0gNDA5NiArICgzMyArIDY0ICogMTYgKyAxNSkgKiA0MDk2LCBsZW4ocHJldikKICAgICAgICByZWJ1aWx0ID0gcmVhZGVyLnByZXZfd2luZG93KHByZXYpCiAgICAgICAgYXNzZXJ0IGxlbihyZWJ1aWx0KSA9PSBsZW4oZnVsbCkKICAgICAgICBhc3NlcnQgcmVidWlsdFs6MzMgKiA0MDk2XSA9PSBmdWxsWzozMyAqIDQwOTZdLCAnaGVhZGVyIGFuZCBtZXNzYWdlIGFyZWEnCiAgICAgICAgc2xvdF9jb3VudCA9ICg4MTkyIC0gMzMpIC8vIDE2CiAgICAgICAgZm9yIG4gaW4gcmFuZ2Uod3JpdHRlbiAtIDY0LCB3cml0dGVuKToKICAgICAgICAgICAgYXQgPSAoMzMgKyAobiAlIHNsb3RfY291bnQpICogMTYpICogNDA5NgogICAgICAgICAgICBhc3NlcnQgcmVidWlsdFthdDphdCArIDE2ICogNDA5Nl0gPT0gZnVsbFthdDphdCArIDE2ICogNDA5Nl0sIG4KICAgICAgICBvbGRlciA9ICgzMyArICgod3JpdHRlbiAtIDY1KSAlIHNsb3RfY291bnQpICogMTYpICogNDA5NgogICAgICAgIGFzc2VydCByZWJ1aWx0W29sZGVyOm9sZGVyICsgMTYgKiA0MDk2XSA9PSBieXRlcygxNiAqIDQwOTYpLCAnb25seSB0aGUgbmV3ZXN0IDY0IHNsb3RzJwogICAgICAgIHRhaWwgPSAoMzMgKyBzbG90X2NvdW50ICogMTYpICogNDA5NgogICAgICAgIGFzc2VydCByZWJ1aWx0W3RhaWw6XSA9PSBmdWxsW3RhaWw6XSwgJ3N0YXJ0dXAgY2hlY2twb2ludHMnCiAgICAgICAgcnVuX2Z1bGwgPSByZWFkZXIuZGVjb2RlKGZ1bGwsIHRtcCAvICdmdWxsJykKICAgICAgICBydW5fcHJldiA9IHJlYWRlci5kZWNvZGUocmVidWlsdCwgdG1wIC8gJ3ByZXYtb3V0JykKICAgICAgICBhc3NlcnQgKHJ1bl9wcmV2IC8gJ21zZ2J1Zi50eHQnKS5yZWFkX2J5dGVzKCkgPT0gKHJ1bl9mdWxsIC8gJ21zZ2J1Zi50eHQnKS5yZWFkX2J5dGVzKCkKICAgICAgICBhc3NlcnQgKHJ1bl9wcmV2IC8gJ2xhdGVzdC50eHQnKS5yZWFkX3RleHQoKSA9PSAocnVuX2Z1bGwgLyAnbGF0ZXN0LnR4dCcpLnJlYWRfdGV4dCgpCiAgICAgICAgYXNzZXJ0IChydW5fcHJldiAvICdsYXRlc3QudHh0JykucmVhZF90ZXh0KCkuc3RhcnRzd2l0aChmJyNzbG90IHt3cml0dGVuIC0gMX0gJykKICAgICAgICBhc3NlcnQgKHJ1bl9wcmV2IC8gJ3N0YXJ0dXAtY2hlY2twb2ludC50eHQnKS5yZWFkX3RleHQoKS5zdGFydHN3aXRoKCdTSFNURzAwMScpCiAgICAgICAgbmV3ZXN0ID0gW3MgZm9yIHMgaW4gKHJ1bl9wcmV2IC8gJ3Nsb3RzLnR4dCcpLnJlYWRfdGV4dCgpLnNwbGl0KCdcbiMnKSBpZiAnc2xvdCcgaW4gc10KICAgICAgICBhc3NlcnQgbGVuKG5ld2VzdCkgPT0gNjQsIGxlbihuZXdlc3QpCiAgICAgICAgdGhyZWUgPSByZWFkZXIucHJldl93aW5kb3coKHRtcCAvICdwcmV2My5iaW4nKS5yZWFkX2J5dGVzKCkpCiAgICAgICAgcnVuMyA9IHJlYWRlci5kZWNvZGUodGhyZWUsIHRtcCAvICd0aHJlZScpCiAgICAgICAgYXNzZXJ0IChydW4zIC8gJ3Nsb3RzLnR4dCcpLnJlYWRfdGV4dCgpLmNvdW50KCcjc2xvdCAnKSA9PSAzCiAgICAgICAgdHJ5OgogICAgICAgICAgICByZWFkZXIucHJldl93aW5kb3coYidTSExPRzAwMScgKyBieXRlcyg0MDg4KSkKICAgICAgICBleGNlcHQgU3lzdGVtRXhpdDoKICAgICAgICAgICAgcGFzcwogICAgICAgIGVsc2U6CiAgICAgICAgICAgIHJhaXNlIEFzc2VydGlvbkVycm9yKCdhIGZ1bGwgd2luZG93IGlzIG5vdCBhIHByZXZpb3VzLXJ1biBjb3B5JykKICAgIHByaW50KGYnUEFTUzogcHJldmlvdXMgcnVuIHdpdGgge3dyaXR0ZW59IHNsb3RzIGtlcHQgYXMge2xlbihwcmV2KX0gYnl0ZXMgKGhlYWRlciwgbWVzc2FnZXMsIDY0IHNsb3RzLCBjaGVja3BvaW50cyk7ICcKICAgICAgICAgICdkZWNvZGVkIGFzIHRoZSBmdWxsIHdpbmRvdyBkZWNvZGVzOyBvdGhlciB3aW5kb3csIG5vIGxvZywgdGhyZWUgc2xvdHMsIGZhaWxlZCByZWFkJykKCgppZiBfX25hbWVfXyA9PSAnX19tYWluX18nOgogICAgbWFpbigpCg==
+#!/usr/bin/env python3
+"""Check the copy of the previous run's UFS log (package/BootLog.c prev_log_copy, kern.unixnu_prev_log) and its decoder
+(scripts/read-sheng-log.py --prev).
+
+prev_log_copy is compiled on the host against a simulated log window. A previous run that wrapped its slot ring must come back as its
+header, message area, newest slots and startup checkpoints; read-sheng-log.py puts them back in place and decodes the same messages and
+the same newest slot as a full window. A window the header does not describe, a run with few slots and a failed read are covered."""
+from pathlib import Path
+import importlib.util
+import re
+import struct
+import subprocess
+import tempfile
+
+root = Path(__file__).resolve().parents[1]
+source = (root / 'package/BootLog.c').read_text()
+section = source.split('// The previous run\'s log (kern.unixnu_prev_log', 1)[1].split('// End of the previous run\'s log.', 1)[0]
+section = '// The previous run\'s log (kern.unixnu_prev_log' + section
+header_struct = re.search(r'struct boot_log_header \{.*?\n\};', source, re.S).group(0)
+harness = r'''
+#include <assert.h>
+#include <stdint.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+enum {LogBlock = 4096, LogMsgFirst = 1, LogMsgBlocks = 32, LogSlotFirst = 33, LogSlotBlocks = 16};
+''' + header_struct + '\n' + section + r'''
+enum {Blocks = 8192};
+static uint8_t *medium;
+static int fail_at = -1, reads;
+static int fake_read(uint64_t rel, uint32_t n, void *dst) {
+  assert(rel + n <= Blocks && n);
+  if (reads++ == fail_at) return 0;
+  memcpy(dst, medium + rel * LogBlock, (size_t)n * LogBlock);
+  return 1;
+}
+static size_t live;
+static void *fake_alloc(size_t n) {void *p = NULL; if (posix_memalign(&p, LogBlock, n)) return NULL; live += n; return p;}
+static void fake_release(void *p, size_t n) {live -= n; free(p);}
+static void put(const char *path, const void *data, size_t size) {FILE *f = fopen(path, "wb"); assert(f); fwrite(data, 1, size, f); fclose(f);}
+static uint8_t *copy(uint32_t *bytes) {reads = 0; return prev_log_copy(0x3d00000, Blocks, fake_read, fake_alloc, fake_release, bytes);}
+int main(int argc, char **argv) {
+  assert(argc == 2);
+  const char *dir = argv[1];
+  char path[512];
+  medium = calloc(Blocks, LogBlock);
+  snprintf(path, sizeof path, "%s/window.bin", dir);
+  FILE *f = fopen(path, "rb"); assert(f); assert(fread(medium, LogBlock, Blocks, f) == Blocks); fclose(f);
+  uint32_t bytes = 0;
+  uint8_t *blob = copy(&bytes);
+  assert(blob && bytes);
+  snprintf(path, sizeof path, "%s/prev.bin", dir); put(path, blob, bytes);
+  fake_release(blob, bytes);
+  // Another window (the root layout moved): nothing is kept.
+  struct boot_log_header *h = (struct boot_log_header *)medium;
+  h->first_lba += 1;
+  assert(!copy(&bytes));
+  h->first_lba -= 1;
+  // No log on the medium (an erased header).
+  memcpy(h->magic, "\0\0\0\0\0\0\0\0", 8);
+  assert(!copy(&bytes));
+  memcpy(h->magic, "SHLOG001", 8);
+  // A run that wrote three slots.
+  const uint32_t written = h->slots_written;
+  h->slots_written = 3;
+  blob = copy(&bytes); assert(blob);
+  snprintf(path, sizeof path, "%s/prev3.bin", dir); put(path, blob, bytes);
+  fake_release(blob, bytes);
+  h->slots_written = written;
+  // A read that fails half way: nothing is kept and nothing leaks.
+  fail_at = 5;
+  assert(!copy(&bytes));
+  fail_at = -1;
+  assert(live == 0);
+  return 0;
+}
+'''
+
+
+def window(reader, written):
+    blob = bytearray(4096 * 8192)
+    slot_count = (8192 - 33) // 16
+    fields = (b'SHLOG001', 5, 168, 0xabcdef, 0x3d00000, 8192, 1, 32, 32 * 4096, 33, 16, slot_count, written, 1200, written, 0, 0, 0, 2,
+              b'cd11-sleep')
+    at = reader.HEADER.size
+    blob[0:at] = reader.HEADER.pack(*fields)
+    blob[at:at + reader.EXPORT.size] = reader.EXPORT.pack(0, 65536, 0, 0); at += reader.EXPORT.size
+    blob[at:at + 4] = struct.pack('<I', 65536); at += 4
+    blob[at:at + 8] = reader.DIAG4.pack(0, 0); at += 8
+    head = 3 * 32 * 4096 + 777
+    blob[at:at + 16] = reader.MSG5.pack(1, 0, head & 0xffffffff, head >> 32)
+    area = bytes((i * 7 + 3) % 251 for i in range(32 * 4096))
+    blob[4096:4096 * 33] = area
+    for n in range(written):
+        start = (33 + (n % slot_count) * 16) * 4096
+        text = f'#slot {n} t={2 * n}s tag=cd11-sleep\n[page]\nSL st=2 n={n}\n'.encode()
+        blob[start:start + 16 * 4096] = text.ljust(16 * 4096, b'\0')
+    tail = 33 + slot_count * 16
+    blob[tail * 4096:(tail + 1) * 4096] = b'SHSTG001\ntag=cd11-sleep\nsequence=7\nstage=late\n'.ljust(4096, b'\0')
+    return bytes(blob)
+
+
+def main():
+    spec = importlib.util.spec_from_file_location('reader', root / 'scripts/read-sheng-log.py')
+    reader = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(reader)
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp = Path(tmp)
+        written = 600                       # more than the 509 slots: the ring wrapped
+        full = window(reader, written)
+        (tmp / 'window.bin').write_bytes(full)
+        (tmp / 'prev.c').write_text(harness)
+        subprocess.run(['cc', '-std=c11', '-O1', '-Wall', '-Wextra', '-Werror', '-fsanitize=address,undefined', str(tmp / 'prev.c'),
+                        '-o', str(tmp / 'prev')], check=True)
+        subprocess.run([str(tmp / 'prev'), str(tmp)], check=True)
+        prev = (tmp / 'prev.bin').read_bytes()
+        assert len(prev) == 4096 + (33 + 64 * 16 + 15) * 4096, len(prev)
+        rebuilt = reader.prev_window(prev)
+        assert len(rebuilt) == len(full)
+        assert rebuilt[:33 * 4096] == full[:33 * 4096], 'header and message area'
+        slot_count = (8192 - 33) // 16
+        for n in range(written - 64, written):
+            at = (33 + (n % slot_count) * 16) * 4096
+            assert rebuilt[at:at + 16 * 4096] == full[at:at + 16 * 4096], n
+        older = (33 + ((written - 65) % slot_count) * 16) * 4096
+        assert rebuilt[older:older + 16 * 4096] == bytes(16 * 4096), 'only the newest 64 slots'
+        tail = (33 + slot_count * 16) * 4096
+        assert rebuilt[tail:] == full[tail:], 'startup checkpoints'
+        run_full = reader.decode(full, tmp / 'full')
+        run_prev = reader.decode(rebuilt, tmp / 'prev-out')
+        assert (run_prev / 'msgbuf.txt').read_bytes() == (run_full / 'msgbuf.txt').read_bytes()
+        assert (run_prev / 'latest.txt').read_text() == (run_full / 'latest.txt').read_text()
+        assert (run_prev / 'latest.txt').read_text().startswith(f'#slot {written - 1} ')
+        assert (run_prev / 'startup-checkpoint.txt').read_text().startswith('SHSTG001')
+        newest = [s for s in (run_prev / 'slots.txt').read_text().split('\n#') if 'slot' in s]
+        assert len(newest) == 64, len(newest)
+        three = reader.prev_window((tmp / 'prev3.bin').read_bytes())
+        run3 = reader.decode(three, tmp / 'three')
+        assert (run3 / 'slots.txt').read_text().count('#slot ') == 3
+        try:
+            reader.prev_window(b'SHLOG001' + bytes(4088))
+        except SystemExit:
+            pass
+        else:
+            raise AssertionError('a full window is not a previous-run copy')
+    print(f'PASS: previous run with {written} slots kept as {len(prev)} bytes (header, messages, 64 slots, checkpoints); '
+          'decoded as the full window decodes; other window, no log, three slots, failed read')
+
+
+if __name__ == '__main__':
+    main()

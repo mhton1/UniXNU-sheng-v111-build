@@ -1,1 +1,66 @@
-VGhlIGR5bGQgcGFnZXIgcmVsZWFzZXMgaXRzIHNvdXJjZSBwYWdlIGJlZm9yZSBpdCByZWFkcyB0aGUgb3RoZXIgcGFydHMgb2YgYSAxNiBLaUIgZml4dXAgcGFnZS4KCk9uIGEgNCBLaUIga2VybmVsIGEgMTYgS2lCIGNoYWluZWQtZml4dXAgcGFnZSBpcyBhc3NlbWJsZWQgZnJvbSBmb3VyIHNvdXJjZSBwYWdlczogdGhlIHBhcnQgYmVpbmcgcGFnZWQgaW4sIGFscmVhZHkKZmF1bHRlZCwgYW5kIHRoZSB0aHJlZSBvdGhlcnMsIHJlYWQgd2l0aCBkeWxkX3BhZ2VyX3BlZWsgKGJvdGggY29tZSBmcm9tIHp6enotc2hlbmctaXBhZG9zMjctYnJpbmd1cC5wYXRjaCBvZiB0aGUgc2hlbmcKZGV2aWNlIHJlcG9zaXRvcnksIHdoaWNoIHRoaXMgcGF0Y2ggbXVzdCBmb2xsb3cpLiBUaGUgc291cmNlIHBhZ2Ugb2YgdGhlIHBhcnQgYmVpbmcgcGFnZWQgaW4gc3RheWVkIGJ1c3ksIHdpdGggaXRzIHBhZ2luZwpyZWZlcmVuY2Ugb24gdGhlIGZpbGUncyBWTSBvYmplY3QgYW5kIHRoZSBwbGFjZWhvbGRlciBwYWdlIGluIHRoZSBjb3B5IG9iamVjdCwgd2hpbGUgdGhlIG90aGVycyB3ZXJlIHJlYWQuIEEgcGFydCB0aGF0IGlzCm5vdCByZXNpZGVudCBpcyBwYWdlZCBpbiBmcm9tIHRoZSBmaWxlLCBhbmQgQVBGUyBwYWdlcyBhIGZpbGUgd2l0aCBpbnRlZ3JpdHkgdmVyaWZpY2F0aW9uIGluIGJ5IHRoZSB3aG9sZSB2ZXJpZmljYXRpb24KYmxvY2ssIHdpdGggYSBVUEwgb3ZlciBhbGwgb2YgaXRzIHBhZ2VzIHRoYXQgd2FpdHMgdW5pbnRlcnJ1cHRpYmx5IGZvciBldmVyeSBidXN5IHBhZ2Ugb2YgdGhlIGJsb2NrLiBUaGUgYnVzeSBzb3VyY2UgcGFnZQppcyBpbiB0aGF0IGJsb2NrLCBzbyB0aGUgdGhyZWFkIHdhaXRlZCBmb3IgaXRzZWxmIGluIHZtX29iamVjdF91cGxfcmVxdWVzdCAoYmxvY2sgaGludCAweDE2KSwgb3IgZm9yIGEgdGhyZWFkIHdob3NlIHBhZ2UtaW4Kd2FpdGVkIGZvciB0aGUgcGFnZTsgdGhlIHdhaXQgY2Fubm90IGJlIGludGVycnVwdGVkLCBzbyB0aGUgcHJvY2VzcyBjb3VsZCBub3QgZXZlbiBleGl0LiBUaGUgcGFnaW5nIHJlZmVyZW5jZSBpdCBrZXB0IG9uCnRoZSBmaWxlJ3Mgb2JqZWN0IHRoZW4gaGVsZCBldmVyeSBsYXRlciBwcml2YXRlIG1hcHBpbmcgb2YgdGhhdCBmaWxlIGluIHZtX29iamVjdF9jb3B5X2RlbGF5ZWQgKGJsb2NrIGhpbnQgMHgxOSk6IG1hY09TCmtlcm5lbHMgd2FpdCB0aGVyZSBmb3IgcGFnaW5nIHRvIGVuZC4KClRoZSBzb3VyY2UgcGFnZSBhbmQgdGhlIHBsYWNlaG9sZGVyIGFyZSBub3cgcmVsZWFzZWQgcmlnaHQgYWZ0ZXIgdGhlIHBhcnQgaXMgY29waWVkIGludG8gdGhlIGZpeHVwIGJ1ZmZlciwgdGhlIHdheSB0aGUKZW5kIG9mIHRoZSBsb29wIHJlbGVhc2VzIHRoZW0sIGFuZCB0aGUgbG9vcCBza2lwcyBpdHMgcmVsZWFzZSBmb3Igc3VjaCBhIHBhcnQuIFRoZSBzYW1lIHJlbGVhc2UsIGZvciB0aGUgc2FtZSByZWFzb24sIGlzCmluIHRoZSBzaGFyZWQgcmVnaW9uIHBhZ2VyIChuYXRpdmUtNGstc2hhcmVkLXJlZ2lvbi1zbGlkZS5wYXRjaCkuCgpOb3QgcnVuIG9uIGhhcmR3YXJlLgotLS0gYS9vc2Ztay92bS92bV9keWxkX3BhZ2VyLmMKKysrIGIvb3NmbWsvdm0vdm1fZHlsZF9wYWdlci5jCkBAIC0xMzMwLDggKzEzMzAsMzIgQEAKIAkJCXVpbnQzMl90IHBhcnQgPSAodWludDMyX3QpKChwYWdlX29mZiAtIGJhc2Vfb2ZmKSAvIFBBR0VfU0laRSk7CiAJCQl1aW50NjRfdCBiYXNlX3VzZXJWQSA9IHVzZXJWQSAtICh1aW50NjRfdCkocGFnZV9vZmYgLSBiYXNlX29mZik7CiAKLQkJCS8qIFRoZSBjdXJyZW50IHBhZ2UncyBzb3VyY2UgaXMgYWxyZWFkeSBmYXVsdGVkIGFuZCBzdGlsbCBtYXBwZWQ7IGZpbGwgdGhlIHJlc3QgYnkgcGVla2luZy4gKi8KKwkJCS8qIFRoZSBjdXJyZW50IHBhZ2UncyBzb3VyY2UgaXMgYWxyZWFkeSBmYXVsdGVkIGFuZCBzdGlsbCBtYXBwZWQ6IGNvcHkgaXQsIHRoZW4gcmVhZCB0aGUgb3RoZXIgcGFydHMuICovCiAJCQliY29weSgoY29uc3QgY2hhciAqKXNyY192YWRkciwgKGNoYXIgKilmaXh1cF9idWZmZXIgKyAodm1fb2Zmc2V0X3QpcGFydCAqIFBBR0VfU0laRSwgUEFHRV9TSVpFKTsKKworCQkJLyoKKwkJCSAqIFRoZSBzb3VyY2UgcGFnZSBhbmQgaXRzIHBsYWNlaG9sZGVyIGluIHRoZSB0b3Agb2JqZWN0IGFyZSByZWxlYXNlZCBiZWZvcmUgdGhlIG90aGVyIHBhcnRzIGFyZSByZWFkLAorCQkJICogdGhlIHdheSB0aGUgZW5kIG9mIHRoaXMgbG9vcCByZWxlYXNlcyB0aGVtLiBBIHBhcnQgdGhhdCBpcyBub3QgcmVzaWRlbnQgaXMgcGFnZWQgaW4gZnJvbSB0aGUgZmlsZSwgYW5kCisJCQkgKiBBUEZTIHBhZ2VzIGEgZmlsZSB3aXRoIGludGVncml0eSB2ZXJpZmljYXRpb24gaW4gYnkgdGhlIHdob2xlIHZlcmlmaWNhdGlvbiBibG9jaywgd2l0aCBhIFVQTCBvdmVyIGFsbAorCQkJICogb2YgaXRzIHBhZ2VzIHRoYXQgd2FpdHMsIHVuaW50ZXJydXB0aWJseSwgZm9yIGV2ZXJ5IGJ1c3kgcGFnZSBvZiB0aGUgYmxvY2suIEEgc291cmNlIHBhZ2UgaGVsZCBidXN5CisJCQkgKiBhY3Jvc3MgdGhlIHJlYWRzIGlzIHN1Y2ggYSBwYWdlOiB0aGUgdGhyZWFkIHdvdWxkIHdhaXQgaW4gdm1fb2JqZWN0X3VwbF9yZXF1ZXN0IGZvciBpdHNlbGYgKG9yIGZvciBhCisJCQkgKiB0aHJlYWQgd2hvc2UgcGFnZS1pbiB3YWl0cyBmb3IgdGhpcyBwYWdlKSwgYW5kIGl0cyBwYWdpbmcgcmVmZXJlbmNlIG9uIHRoZSBmaWxlJ3Mgb2JqZWN0IHdvdWxkIGtlZXAKKwkJCSAqIGV2ZXJ5IGxhdGVyIHByaXZhdGUgbWFwcGluZyBvZiB0aGUgZmlsZSB3YWl0aW5nIGluIHZtX29iamVjdF9jb3B5X2RlbGF5ZWQuCisJCQkgKi8KKwkJCXZtX29iamVjdF9sb2NrKHNyY19wYWdlX29iamVjdCk7CisJCQl2bV9wYWdlX3dha2V1cF9kb25lKHNyY19wYWdlX29iamVjdCwgc3JjX3BhZ2UpOworCQkJc3JjX3BhZ2UgPSBWTV9QQUdFX05VTEw7CisJCQl2bV9vYmplY3RfcGFnaW5nX2VuZChzcmNfcGFnZV9vYmplY3QpOworCQkJdm1fb2JqZWN0X3VubG9jayhzcmNfcGFnZV9vYmplY3QpOworCQkJaWYgKHRvcF9wYWdlICE9IFZNX1BBR0VfTlVMTCkgeworCQkJCWFzc2VydChWTV9QQUdFX09CSkVDVCh0b3BfcGFnZSkgPT0gc3JjX3RvcF9vYmplY3QpOworCQkJCXZtX29iamVjdF9sb2NrKHNyY190b3Bfb2JqZWN0KTsKKwkJCQlWTV9QQUdFX0ZSRUUodG9wX3BhZ2UpOworCQkJCXZtX29iamVjdF9wYWdpbmdfZW5kKHNyY190b3Bfb2JqZWN0KTsKKwkJCQl2bV9vYmplY3RfdW5sb2NrKHNyY190b3Bfb2JqZWN0KTsKKwkJCQl0b3BfcGFnZSA9IFZNX1BBR0VfTlVMTDsKKwkJCX0KKwogCQkJcmV0dmFsID0gS0VSTl9TVUNDRVNTOwogCQkJZm9yIChpID0gMDsgaSA8IG13bGlfcGFnZV9zaXplIC8gUEFHRV9TSVpFOyArK2kpIHsKIAkJCQlpZiAoaSA9PSBwYXJ0KSB7CkBAIC0xMzYyLDYgKzEzODYsMTEgQEAKIAkJCX0KIAkJfQogCisJCWlmIChzcmNfcGFnZSA9PSBWTV9QQUdFX05VTEwpIHsKKwkJCS8qIGEgZml4dXAgcGFnZSBsYXJnZXIgdGhhbiBhIHBhZ2U6IGl0cyBzb3VyY2UgcGFnZSBpcyBhbHJlYWR5IHJlbGVhc2VkIChhYm92ZSkgKi8KKwkJCWNvbnRpbnVlOworCQl9CisKIAkJYXNzZXJ0KFZNX1BBR0VfT0JKRUNUKHNyY19wYWdlKSA9PSBzcmNfcGFnZV9vYmplY3QpOwogCQlhc3NlcnQoc3JjX3BhZ2UtPnZtcF9idXN5KTsKIAkJYXNzZXJ0KHNyY19wYWdlX29iamVjdC0+cGFnaW5nX2luX3Byb2dyZXNzID4gMCk7Cg==
+The dyld pager releases its source page before it reads the other parts of a 16 KiB fixup page.
+
+On a 4 KiB kernel a 16 KiB chained-fixup page is assembled from four source pages: the part being paged in, already
+faulted, and the three others, read with dyld_pager_peek (both come from zzzz-sheng-ipados27-bringup.patch of the sheng
+device repository, which this patch must follow). The source page of the part being paged in stayed busy, with its paging
+reference on the file's VM object and the placeholder page in the copy object, while the others were read. A part that is
+not resident is paged in from the file, and APFS pages a file with integrity verification in by the whole verification
+block, with a UPL over all of its pages that waits uninterruptibly for every busy page of the block. The busy source page
+is in that block, so the thread waited for itself in vm_object_upl_request (block hint 0x16), or for a thread whose page-in
+waited for the page; the wait cannot be interrupted, so the process could not even exit. The paging reference it kept on
+the file's object then held every later private mapping of that file in vm_object_copy_delayed (block hint 0x19): macOS
+kernels wait there for paging to end.
+
+The source page and the placeholder are now released right after the part is copied into the fixup buffer, the way the
+end of the loop releases them, and the loop skips its release for such a part. The same release, for the same reason, is
+in the shared region pager (native-4k-shared-region-slide.patch).
+
+Not run on hardware.
+--- a/osfmk/vm/vm_dyld_pager.c
++++ b/osfmk/vm/vm_dyld_pager.c
+@@ -1330,8 +1330,32 @@
+ 			uint32_t part = (uint32_t)((page_off - base_off) / PAGE_SIZE);
+ 			uint64_t base_userVA = userVA - (uint64_t)(page_off - base_off);
+ 
+-			/* The current page's source is already faulted and still mapped; fill the rest by peeking. */
++			/* The current page's source is already faulted and still mapped: copy it, then read the other parts. */
+ 			bcopy((const char *)src_vaddr, (char *)fixup_buffer + (vm_offset_t)part * PAGE_SIZE, PAGE_SIZE);
++
++			/*
++			 * The source page and its placeholder in the top object are released before the other parts are read,
++			 * the way the end of this loop releases them. A part that is not resident is paged in from the file, and
++			 * APFS pages a file with integrity verification in by the whole verification block, with a UPL over all
++			 * of its pages that waits, uninterruptibly, for every busy page of the block. A source page held busy
++			 * across the reads is such a page: the thread would wait in vm_object_upl_request for itself (or for a
++			 * thread whose page-in waits for this page), and its paging reference on the file's object would keep
++			 * every later private mapping of the file waiting in vm_object_copy_delayed.
++			 */
++			vm_object_lock(src_page_object);
++			vm_page_wakeup_done(src_page_object, src_page);
++			src_page = VM_PAGE_NULL;
++			vm_object_paging_end(src_page_object);
++			vm_object_unlock(src_page_object);
++			if (top_page != VM_PAGE_NULL) {
++				assert(VM_PAGE_OBJECT(top_page) == src_top_object);
++				vm_object_lock(src_top_object);
++				VM_PAGE_FREE(top_page);
++				vm_object_paging_end(src_top_object);
++				vm_object_unlock(src_top_object);
++				top_page = VM_PAGE_NULL;
++			}
++
+ 			retval = KERN_SUCCESS;
+ 			for (i = 0; i < mwli_page_size / PAGE_SIZE; ++i) {
+ 				if (i == part) {
+@@ -1362,6 +1386,11 @@
+ 			}
+ 		}
+ 
++		if (src_page == VM_PAGE_NULL) {
++			/* a fixup page larger than a page: its source page is already released (above) */
++			continue;
++		}
++
+ 		assert(VM_PAGE_OBJECT(src_page) == src_page_object);
+ 		assert(src_page->vmp_busy);
+ 		assert(src_page_object->paging_in_progress > 0);

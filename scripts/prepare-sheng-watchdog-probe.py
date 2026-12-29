@@ -1,1 +1,70 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJQYWNrIGEgZmlybXdhcmUgd2F0Y2hkb2cgcHJvYmUgdGhhdCB3YWl0cyBpbiBYTlUgYmVmb3JlIEVBUkxZX0JPT1QuIiIiCmltcG9ydCBhcmdwYXJzZQpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKaW1wb3J0IHNodXRpbAppbXBvcnQgc3RydWN0CmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCBzeXMKaW1wb3J0IHRlbXBmaWxlCmZyb20gdHlwZXMgaW1wb3J0IFNpbXBsZU5hbWVzcGFjZQppbXBvcnQgdG9tbGxpYgoKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdCgoKZGVmIG1haW4oKToKICAgIHBhcnNlciA9IGFyZ3BhcnNlLkFyZ3VtZW50UGFyc2VyKGRlc2NyaXB0aW9uPV9fZG9jX18pCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCdpbnB1dCcsIHR5cGU9UGF0aCwgaGVscD0na25vd24gc2hlbmcgaGVhZGVyLXYwIFhOVSBib290IGltYWdlJykKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJ291dHB1dCcsIHR5cGU9UGF0aCkKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJy0tdWVmaScsIHJlcXVpcmVkPVRydWUsIHR5cGU9UGF0aCkKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJy0tZmQnLCByZXF1aXJlZD1UcnVlLCB0eXBlPVBhdGgpCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCctLWR0YicsIHJlcXVpcmVkPVRydWUsIHR5cGU9UGF0aCkKICAgIGFyZ3MgPSBwYXJzZXIucGFyc2VfYXJncygpCiAgICBpZiBhcmdzLm91dHB1dC5leGlzdHMoKToKICAgICAgICBwYXJzZXIuZXJyb3IoJ2Nob29zZSBhIG5ldyBvdXRwdXQgaW1hZ2UnKQogICAgYm9hcmQgPSB0b21sbGliLmxvYWRzKChST09UIC8gJ2JvYXJkLnRvbWwnKS5yZWFkX3RleHQoKSkKICAgIGNvcmUgPSAoUk9PVCAvIGJvYXJkWydwYWNrYWdlJ11bJ3VuaXhudSddKS5yZXNvbHZlKCkKICAgIHN5cy5wYXRoLmluc2VydCgwLCBzdHIoY29yZSAvICdzY3JpcHRzJykpCiAgICBmcm9tIHVuaXhudSBpbXBvcnQgYm9vdGltZwogICAgZnJvbSB1bml4bnUgaW1wb3J0IHJhbWRpc2sgYXMgY29kZWMKICAgIGFyZ3Mub3V0cHV0LnBhcmVudC5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCiAgICB3aXRoIHRlbXBmaWxlLlRlbXBvcmFyeURpcmVjdG9yeShwcmVmaXg9J3NoZW5nLXdhdGNoZG9nLScsIGRpcj1hcmdzLm91dHB1dC5wYXJlbnQpIGFzIGRpcmVjdG9yeToKICAgICAgICB3b3JrID0gUGF0aChkaXJlY3RvcnkpCiAgICAgICAgcGF5bG9hZCA9IHdvcmsgLyAncGF5bG9hZC5pbWcnCiAgICAgICAgd2l0aCBhcmdzLmlucHV0Lm9wZW4oJ3JiJykgYXMgc291cmNlOgogICAgICAgICAgICBoZWFkZXIgPSBzb3VyY2UucmVhZCg0MDk2KQogICAgICAgICAgICBpZiBoZWFkZXJbOjhdICE9IGInQU5EUk9JRCEnOgogICAgICAgICAgICAgICAgcGFyc2VyLmVycm9yKCdyZXF1aXJlIGEgc2hlbmcgQW5kcm9pZCBib290IGltYWdlJykKICAgICAgICAgICAga2VybmVsX3NpemUsIF8sIHJhbWRpc2tfc2l6ZSwgXywgXywgXywgXywgcGFnZSwgdmVyc2lvbiwgXyA9IHN0cnVjdC51bnBhY2tfZnJvbSgnPDEwSScsIGhlYWRlciwgOCkKICAgICAgICAgICAgaWYgdmVyc2lvbiAhPSAwIG9yIHBhZ2UgPCAyMDQ4IG9yIHBhZ2UgJiAocGFnZSAtIDEpOgogICAgICAgICAgICAgICAgcGFyc2VyLmVycm9yKCdyZXF1aXJlIGEgc2hlbmcgaGVhZGVyLXYwIGltYWdlJykKICAgICAgICAgICAgc291cmNlLnNlZWsocGFnZSArIChrZXJuZWxfc2l6ZSArIHBhZ2UgLSAxKSAvLyBwYWdlICogcGFnZSkKICAgICAgICAgICAgd2l0aCBwYXlsb2FkLm9wZW4oJ3diJykgYXMgdGFyZ2V0OgogICAgICAgICAgICAgICAgbGVmdCA9IHJhbWRpc2tfc2l6ZQogICAgICAgICAgICAgICAgd2hpbGUgbGVmdDoKICAgICAgICAgICAgICAgICAgICBkYXRhID0gc291cmNlLnJlYWQobWluKGxlZnQsIDggKiAxMDI0ICogMTAyNCkpCiAgICAgICAgICAgICAgICAgICAgaWYgbm90IGRhdGE6CiAgICAgICAgICAgICAgICAgICAgICAgIHBhcnNlci5lcnJvcigndHJ1bmNhdGVkIHBheWxvYWQnKQogICAgICAgICAgICAgICAgICAgIHRhcmdldC53cml0ZShkYXRhKQogICAgICAgICAgICAgICAgICAgIGxlZnQgLT0gbGVuKGRhdGEpCiAgICAgICAgaWYgY29kZWMucGFja2VkKHBheWxvYWQpOgogICAgICAgICAgICBkZWNvZGVkID0gd29yayAvICdkZWNvZGVkLmltZycKICAgICAgICAgICAgY29kZWMuZGVjb2RlKHBheWxvYWQsIGRlY29kZWQsIGNvcmUpCiAgICAgICAgICAgIHBheWxvYWQgPSBkZWNvZGVkCiAgICAgICAga2VybmVsID0gd29yayAvICdrZXJuZWwubWFjaG8nCiAgICAgICAgcGF0aCA9ICc6Oi9FRkkvVW5pWE5VL1BheWxvYWRzL2tlcm5lbC5tYWNobycKICAgICAgICBzdWJwcm9jZXNzLnJ1bihbJ21jb3B5JywgJy1pJywgc3RyKHBheWxvYWQpLCBwYXRoLCBzdHIoa2VybmVsKV0sIGNoZWNrPVRydWUpCiAgICAgICAgc3VicHJvY2Vzcy5ydW4oW3N5cy5leGVjdXRhYmxlLCBzdHIoY29yZSAvICdzY3JpcHRzL3BhdGNoLXhudS1lbnRyeS1wcm9iZS5weScpLAogICAgICAgICAgICAgICAgICAgICAgICBzdHIoa2VybmVsKSwgJy0td2F0Y2hkb2ctd2FpdCcsICctLXJlc2V0LWRlbGF5JywgJzEyMCddLCBjaGVjaz1UcnVlKQogICAgICAgIHN1YnByb2Nlc3MucnVuKFsnbWNvcHknLCAnLW8nLCAnLWknLCBzdHIocGF5bG9hZCksIHN0cihrZXJuZWwpLCBwYXRoXSwgY2hlY2s9VHJ1ZSkKICAgICAgICBjb250ZXh0ID0gU2ltcGxlTmFtZXNwYWNlKGJvYXJkPWJvYXJkLCB3b3JrPXdvcmspCiAgICAgICAgYnVpbHQgPSBib290aW1nLmJ1aWxkKGNvbnRleHQsIGFyZ3MudWVmaS5yZXNvbHZlKCksIGFyZ3MuZmQucmVzb2x2ZSgpLCBhcmdzLmR0Yi5yZXNvbHZlKCksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJhbWRpc2s9cGF5bG9hZCwgb3V0cHV0PXdvcmsgLyAncHJvYmUuaW1nJykKICAgICAgICBzaHV0aWwubW92ZShidWlsdCwgYXJncy5vdXRwdXQucmVzb2x2ZSgpKQogICAgICAgIHNodXRpbC5tb3ZlKHdvcmsgLyAnYm9vdC5qc29uJywgYXJncy5vdXRwdXQucmVzb2x2ZSgpLndpdGhfc3VmZml4KCcuanNvbicpKQogICAgcHJpbnQoZidXYXRjaGRvZyBwcm9iZToge2FyZ3Mub3V0cHV0fTsga2VybmVsIHJlc2V0IGZhbGxiYWNrPTEyMHMnKQoKCmlmIF9fbmFtZV9fID09ICdfX21haW5fXyc6CiAgICBtYWluKCkK
+#!/usr/bin/env python3
+"""Pack a firmware watchdog probe that waits in XNU before EARLY_BOOT."""
+import argparse
+from pathlib import Path
+import shutil
+import struct
+import subprocess
+import sys
+import tempfile
+from types import SimpleNamespace
+import tomllib
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('input', type=Path, help='known sheng header-v0 XNU boot image')
+    parser.add_argument('output', type=Path)
+    parser.add_argument('--uefi', required=True, type=Path)
+    parser.add_argument('--fd', required=True, type=Path)
+    parser.add_argument('--dtb', required=True, type=Path)
+    args = parser.parse_args()
+    if args.output.exists():
+        parser.error('choose a new output image')
+    board = tomllib.loads((ROOT / 'board.toml').read_text())
+    core = (ROOT / board['package']['unixnu']).resolve()
+    sys.path.insert(0, str(core / 'scripts'))
+    from unixnu import bootimg
+    from unixnu import ramdisk as codec
+    args.output.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(prefix='sheng-watchdog-', dir=args.output.parent) as directory:
+        work = Path(directory)
+        payload = work / 'payload.img'
+        with args.input.open('rb') as source:
+            header = source.read(4096)
+            if header[:8] != b'ANDROID!':
+                parser.error('require a sheng Android boot image')
+            kernel_size, _, ramdisk_size, _, _, _, _, page, version, _ = struct.unpack_from('<10I', header, 8)
+            if version != 0 or page < 2048 or page & (page - 1):
+                parser.error('require a sheng header-v0 image')
+            source.seek(page + (kernel_size + page - 1) // page * page)
+            with payload.open('wb') as target:
+                left = ramdisk_size
+                while left:
+                    data = source.read(min(left, 8 * 1024 * 1024))
+                    if not data:
+                        parser.error('truncated payload')
+                    target.write(data)
+                    left -= len(data)
+        if codec.packed(payload):
+            decoded = work / 'decoded.img'
+            codec.decode(payload, decoded, core)
+            payload = decoded
+        kernel = work / 'kernel.macho'
+        path = '::/EFI/UniXNU/Payloads/kernel.macho'
+        subprocess.run(['mcopy', '-i', str(payload), path, str(kernel)], check=True)
+        subprocess.run([sys.executable, str(core / 'scripts/patch-xnu-entry-probe.py'),
+                        str(kernel), '--watchdog-wait', '--reset-delay', '120'], check=True)
+        subprocess.run(['mcopy', '-o', '-i', str(payload), str(kernel), path], check=True)
+        context = SimpleNamespace(board=board, work=work)
+        built = bootimg.build(context, args.uefi.resolve(), args.fd.resolve(), args.dtb.resolve(),
+                              ramdisk=payload, output=work / 'probe.img')
+        shutil.move(built, args.output.resolve())
+        shutil.move(work / 'boot.json', args.output.resolve().with_suffix('.json'))
+    print(f'Watchdog probe: {args.output}; kernel reset fallback=120s')
+
+
+if __name__ == '__main__':
+    main()

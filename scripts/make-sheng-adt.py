@@ -1,1 +1,225 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJHZW5lcmF0ZSB0aGUgbWluaW1hbCBzaGVuZyBoYXJkd2FyZSBBcHBsZS1mb3JtYXQgRFQgZm9yIHRoZSBmaXJzdCBib290LgoKVGhlIHRyZWUgbWlycm9ycyB0aGUgcHJvdmVuIFFFTVUgZW50cnkgZml4dHVyZSBzdHJ1Y3R1cmUgKHNhbWUgcmVxdWlyZWQKbm9kZXMgYW5kIHByb3BlcnRpZXMgdGhlIHNvdXJjZSBYTlUgYm9vdCBjb252ZXJnZWQgb24pIHdpdGggcmVhbCBwaW5uZWQKc2hlbmcgU004NTUwIHZhbHVlcyB0YWtlbiBmcm9tIHRoZSBjb21waWxlZCBib2FyZCBEVDoKCiAgLSBHSUN2MyBkaXN0cmlidXRvciAweDE3MTAwMDAwLzB4MTAwMDAsIHJlZGlzdHJpYnV0b3IgMHgxNzE4MDAwMC8weDIwMDAwMAogICAgKGFybS1pbyBjaGlsZCBvZmZzZXRzIHVuZGVyIGFuIEFQU1MgcmFuZ2UgYXQgMHgxNzAwMDAwMCksIHN0cmlkZSAweDQwMDAwCiAgLSBDUFUgdGltZWJhc2UgMTkyMDAwMDAgSHogKFF1YWxjb21tIFNNOHh4eCBhcmNoaXRlY3R1cmFsIGNvdW50ZXIpCiAgLSBEUkFNIGJhc2UgMHg4MDAwMDAwMDsgc2l6ZSBjb21lcyBmcm9tIHRoZSBhY3R1YWwgZGV2aWNlIG9ic2VydmF0aW9uIGFuZAogICAgaXMgY3Jvc3MtY2hlY2tlZCBhdCBidWlsZCB0aW1lLgoKVGhpcyBpcyBmaXJzdC1ib290IGJyaW5nLXVwIGRhdGE6IHRoZSBwbGF0Zm9ybSBoYXMgbm8gbWF0Y2hpbmcgcGxhdGZvcm0KZXhwZXJ0IHlldCwgc28gdGhlIGtlcm5lbCBpcyBleHBlY3RlZCB0byByZWFjaCB0aGUgdmlkZW8gY29uc29sZSBhbmQgcmVwb3J0CnRoZSBnZW51aW5lIG1pc3NpbmctZHJpdmVyIHBhbmljIG9uIHNjcmVlbi4gTm8gQXBwbGUgZGV2aWNlIGlkZW50aXR5IGlzCmNsYWltZWQgYW5kIG5vIHByb3BlcnR5IGlzIGludmVudGVkIGJleW9uZCB0aGVzZSBwaW5uZWQgc291cmNlcy4KIiIiCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgYXJncGFyc2UKaW1wb3J0IG9zCmltcG9ydCBzdHJ1Y3QKaW1wb3J0IHpsaWIKClJPT1QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQoKRFJBTV9CQVNFID0gMHg4MDAwMDAwMApBUk1JT19CQVNFID0gMHgxNzAwMDAwMCAgICAgICAgICAjIEFQU1MgcGVyaXBoZXJhbCBibG9jayBjb250YWluaW5nIHRoZSBHSUMKR0lDX0RJU1QgPSAweDE3MTAwMDAwCkdJQ19ESVNUX1NJWkUgPSAweDEwMDAwCkdJQ19SRURJU1QgPSAweDE3MTgwMDAwCkdJQ19SRURJU1RfU0laRSA9IDB4MjAwMDAwClRJTUVCQVNFID0gMTkyMDAwMDAKVUZTX0hDID0gMHgxZDg0MDAwClVGU19IQ19TSVpFID0gMHgzMDAwClVGU19QSFkgPSAweDFkODAwMDAKVUZTX1BIWV9TSVpFID0gMHgyMDAwCgoKZGVmIG5vZGUobmFtZSwgcHJvcGVydGllcz0oKSwgY2hpbGRyZW49KCkpOgogICAgcHJvcGVydGllcyA9IFsoJ25hbWUnLCBuYW1lLmVuY29kZSgpICsgYidcMCcpLCAqcHJvcGVydGllc10KICAgIHJlc3VsdCA9IHN0cnVjdC5wYWNrKCc8SUknLCBsZW4ocHJvcGVydGllcyksIGxlbihjaGlsZHJlbikpCiAgICBmb3Iga2V5LCBkYXRhIGluIHByb3BlcnRpZXM6CiAgICAgICAgcmVzdWx0ICs9IHN0cnVjdC5wYWNrKCc8MzJzSScsIGtleS5lbmNvZGUoKSwgbGVuKGRhdGEpKQogICAgICAgIHJlc3VsdCArPSBkYXRhICsgYnl0ZXMoLWxlbihkYXRhKSAlIDQpCiAgICByZXR1cm4gcmVzdWx0ICsgYicnLmpvaW4oY2hpbGRyZW4pCgoKZGVmIGVtcHR5X252cmFtX3Byb3h5KCk6CiAgICAiIiJBIGZyZXNoIHZvbGF0aWxlIENIUlAgYmFuayBmb3IgdXBzdHJlYW0gSU9EVE5WUkFNLCB3aXRoIG5vIGNvbnRyb2xsZXIuIiIiCiAgICBkZWYgaGVhZGVyKG5hbWUsIHNpemUpOgogICAgICAgIHJhdyA9IGJ5dGVhcnJheShzdHJ1Y3QucGFjaygnPEJCSDEycycsIDB4NzAsIDAsIHNpemUgLy8gMTYsIG5hbWUpKQogICAgICAgIGNoZWNrc3VtID0gc3VtKHJhdykKICAgICAgICB3aGlsZSBjaGVja3N1bSA+IDI1NToKICAgICAgICAgICAgY2hlY2tzdW0gPSAoY2hlY2tzdW0gJiAyNTUpICsgKGNoZWNrc3VtID4+IDgpCiAgICAgICAgcmF3WzFdID0gY2hlY2tzdW0KICAgICAgICByZXR1cm4gcmF3CgogICAgaW1hZ2UgPSBieXRlYXJyYXkoODE5MikKICAgIGltYWdlWzoxNl0gPSBoZWFkZXIoYidudnJhbScsIDMyKQogICAgaW1hZ2VbMzI6NDhdID0gaGVhZGVyKGInY29tbW9uJywgMTYgKyAyMDQ4KQogICAgZnJlZV9hdCA9IDMyICsgMTYgKyAyMDQ4CiAgICBpbWFnZVtmcmVlX2F0OmZyZWVfYXQgKyAxNl0gPSBoZWFkZXIoYidmcmVlJywgbGVuKGltYWdlKSAtIGZyZWVfYXQpCiAgICBzdHJ1Y3QucGFja19pbnRvKCc8SScsIGltYWdlLCAxNiwgemxpYi5hZGxlcjMyKGltYWdlWzIwOl0pKQogICAgcmV0dXJuIFsoJ252cmFtLWJhbmstc2l6ZScsIHN0cnVjdC5wYWNrKCc8SScsIGxlbihpbWFnZSkpKSwKICAgICAgICAgICAgKCdudnJhbS1iYW5rLWNvdW50Jywgc3RydWN0LnBhY2soJzxJJywgMSkpLAogICAgICAgICAgICAoJ252cmFtLWN1cnJlbnQtYmFuaycsIHN0cnVjdC5wYWNrKCc8SScsIDApKSwKICAgICAgICAgICAgKCdudnJhbS1wcm94eS1kYXRhJywgYnl0ZXMoaW1hZ2UpKV0KCgpkZWYgbWFpbigpOgogICAgcGFyc2VyID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoZGVzY3JpcHRpb249X19kb2NfXykKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJy0tb3V0cHV0JywgdHlwZT1QYXRoLAogICAgICAgICAgICAgICAgICAgICAgICBkZWZhdWx0PVJPT1QgLyAnYnVpbGQvc2hlbmcvYm9vdC9rZXJuZWwubWFjaG8uYWR0JykKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJy0tZHJhbS1zaXplJywgdHlwZT1sYW1iZGEgdmFsdWU6IGludCh2YWx1ZSwgMCksIHJlcXVpcmVkPVRydWUsCiAgICAgICAgICAgICAgICAgICAgICAgIGhlbHA9J0FjdHVhbCBvYnNlcnZlZCBEUkFNIHNpemUsIGUuZy4gMHgyMzAwMDAwMDAnKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgnLS1vd25lZC1tZW1vcnktc2l6ZScsIHR5cGU9bGFtYmRhIHZhbHVlOiBpbnQodmFsdWUsIDApLCBkZWZhdWx0PU5vbmUsCiAgICAgICAgICAgICAgICAgICAgICAgIGhlbHA9J0V4cGxpY2l0IERhcndpbkJvb3QgY29udGlndW91cyB3aW5kb3cgcmVxdWVzdCwgMjU2IE1pQi4uOCBHaUIgaW4gMiBNaUIgc3RlcHMnKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgnLS1vd25lZC1tZW1vcnktZXhjbHVkZWQtcmFuZ2VzJywgdHlwZT1pbnQsIGRlZmF1bHQ9Tm9uZSwKICAgICAgICAgICAgICAgICAgICAgICAgaGVscD0nU2l6ZSwgaW4gcmFuZ2VzLCBvZiB0aGUgL2Nob3Nlbi9kYXJ3aW5ib290LW1lbW9yeS1leGNsdWRlZCB0YWJsZSBEYXJ3aW5Cb290IGZpbGxzIHdpdGggdGhlIHBhcnRzIG9mIHRoZSAnCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgJ3dpbmRvdyB0aGUga2VybmVsIG11c3Qgbm90IHVzZTsgdGhlIHdpbmRvdyBtYXkgdGhlbiBzcGFuIGdhcHMgYmV0d2VlbiBEUkFNIGJhbmtzLiBPbmx5IGZvciBhIGtlcm5lbCB0aGF0IHJlYWRzIGl0JykKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJy0tcm9vdC1tYXRjaC12b2x1bWUtdXVpZCcsIGRlZmF1bHQ9Tm9uZSwKICAgICAgICAgICAgICAgICAgICAgICAgaGVscD0nL2Nob3Nlbi9yb290LW1hdGNoaW5nOiBzZWxlY3QgdGhlIHJvb3QgYnkgdGhlIFVVSUQgb2YgYW4gSU9NZWRpYSAodGhlIHN0YW5kYXJkIHNvdXJjZSBtZWNoYW5pc20pJykKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJy0tdW5pcXVlLWNoaXAtaWQnLCB0eXBlPWxhbWJkYSB2YWx1ZTogaW50KHZhbHVlLCAxNiksIGRlZmF1bHQ9Tm9uZSwKICAgICAgICAgICAgICAgICAgICAgICAgaGVscD0nL2Nob3Nlbi91bmlxdWUtY2hpcC1pZCAoOCBieXRlcykgYW5kIC0tY2hpcC1pZCAoNCBieXRlcykgc2VlZCBYTlUgSU9QbGF0Zm9ybVVVSUQ7IHNvZnR3YXJlIGlkZW50aXR5IHNlZWRzLCBub3QgQXBwbGUgc2lsaWNvbiBJRHMnKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgnLS1jaGlwLWlkJywgdHlwZT1sYW1iZGEgdmFsdWU6IGludCh2YWx1ZSwgMTYpLCBkZWZhdWx0PU5vbmUpCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCctLWlwYWQtaWRlbnRpdHknLCBhY3Rpb249J3N0b3JlX3RydWUnLAogICAgICAgICAgICAgICAgICAgICAgICBoZWxwPScvcHJvZHVjdCBhbmQgL2J1dHRvbnMgZGVzY3JpYmUgYW4gaVBhZC1jbGFzcyBkZXZpY2Ugd2l0aG91dCBhIEhvbWUgYnV0dG9uIChNb2JpbGVHZXN0YWx0IHJlYWRzIHRoZXNlIGZyb20gdGhlIHRyZWUpOyAnCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgJ3ZhbHVlcyBmb2xsb3cgdGhlIHVuY2hhbmdlZCBpUGFkNywxIHRyZWUsIHRoZSBwYW5lbCBnZW9tZXRyeSBhbmQgYnV0dG9uIHNldCBhcmUgc2hlbmdcJ3MnKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgnLS1jcHUtcmVncycsIGRlZmF1bHQ9JzAnLAogICAgICAgICAgICAgICAgICAgICAgICBoZWxwPSdDb21tYS1zZXBhcmF0ZWQgQ1BVIE1QSURSIGFmZmluaXR5IHZhbHVlcyAodGhlIC9jcHVzIHJlZyBvZiBlYWNoIGNvcmUpOyB0aGUgZmlyc3QgaXMgdGhlIHJ1bm5pbmcgYm9vdCBDUFUuICcKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAnU004NTUwIG51bWJlcnMgaXRzIGNvcmVzIDB4MDAwLi4weDcwMCBpbiBBZmZpbml0eTEgKHNtODU1MC5kdHNpKS4gTW9yZSB0aGFuIG9uZSBhZGRzIC9wc2NpJykKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJy0tcHNjaS1tZXRob2QnLCBjaG9pY2VzPVsnc21jJywgJ2h2YyddLCBkZWZhdWx0PSdzbWMnLAogICAgICAgICAgICAgICAgICAgICAgICBoZWxwPScvcHNjaSBtZXRob2QgdXNlZCBieSB0aGUgc2Vjb25kYXJ5LUNQVSBzdGFydCAodGhlIGJvYXJkIERUIGRlY2xhcmVzIHNtYyknKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgnLS1wYWNrZWQtZGF0YS1yYW1kaXNrJywgYWN0aW9uPSdzdG9yZV90cnVlJywgaGVscD0nSGFuZCBvZmYgdmFsaWRhdGVkIERCUkRJU0sxIGJ5dGVzIHRvIHRoZSBuYXRpdmUgc3BhcnNlIGJsb2NrIGRyaXZlciwgd2l0aG91dCBhIGRlbnNlIG1lbWRldiBhbGlhcycpCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCctLWRhdGEtcmFtZGlzaycsIGFjdGlvbj0nc3RvcmVfdHJ1ZScsCiAgICAgICAgICAgICAgICAgICAgICAgIGhlbHA9Jy9jaG9zZW4vbWVtb3J5LW1hcCBSQU1EaXNrIHBsYWNlaG9sZGVyOyB0aGUgbG9hZGVyIGZpbGxzIGluIHRoZSByZWFsIHJhbmdlIGZvciBhIHNjcmF0Y2ggRGF0YSBzZWVkJykKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJy0tcGVyc2lzdGVudC1kYXRhJywgYWN0aW9uPSdzdG9yZV90cnVlJywKICAgICAgICAgICAgICAgICAgICAgICAgaGVscD0nVGhlIERhdGEgZGlzayBrZWVwcyBpdHMgd3JpdGVzIGFjcm9zcyBib290cyAoZGF0YS1wZXJzaXN0KTogbm8gZXBoZW1lcmFsLXN0b3JhZ2UsIHNvIGZpcnN0LWJvb3QgZGF0YSBtaWdyYXRpb24gcnVucycpCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCctLXRydXN0LWNhY2hlJywgYWN0aW9uPSdzdG9yZV90cnVlJywgaGVscD0nWmVyb2VkIFRydXN0Q2FjaGUgc2lkZWNhciBoYW5kb2ZmIHBsYWNlaG9sZGVyJykKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJy0tZ3B1LWFkZG9uJywgYWN0aW9uPSdzdG9yZV90cnVlJywgaGVscD0nWmVyb2VkIEdwdUFkZG9uIHNpZGVjYXIgaGFuZG9mZiBwbGFjZWhvbGRlciAodGhlIGxvYWRlciBmaWxscyBpbiBrZXJuZWwubWFjaG8uZ3B1YWRkb24pJykKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJy0tdGV4dC1maXh1cCcsIGFjdGlvbj0nYXBwZW5kJywgZGVmYXVsdD1bXSwKICAgICAgICAgICAgICAgICAgICAgICAgaGVscD0nL2Nob3Nlbi90ZXh0LWZpeHVwcyBlbnRyeSA8ZmlsZSBuYW1lPiw8ZmlsZSBvZmZzZXQ+LDxvcmlnaW5hbD4sPHJlcGxhY2VtZW50PiBmb3IgdGhlIGtlcm5lbFwncyBzaWduZWQtdGV4dCBmaXh1cHMnKQogICAgYXJncyA9IHBhcnNlci5wYXJzZV9hcmdzKCkKICAgIGlmIChhcmdzLnVuaXF1ZV9jaGlwX2lkIGlzIE5vbmUpICE9IChhcmdzLmNoaXBfaWQgaXMgTm9uZSk6CiAgICAgICAgcGFyc2VyLmVycm9yKCctLXVuaXF1ZS1jaGlwLWlkIGFuZCAtLWNoaXAtaWQgbXVzdCBiZSBzdXBwbGllZCB0b2dldGhlcicpCiAgICBpZiBhcmdzLnVuaXF1ZV9jaGlwX2lkIGlzIG5vdCBOb25lIGFuZCBub3QgKDAgPCBhcmdzLnVuaXF1ZV9jaGlwX2lkIDwgMSA8PCA2NCBhbmQgMCA8IGFyZ3MuY2hpcF9pZCA8IDEgPDwgMzIpOgogICAgICAgIHBhcnNlci5lcnJvcignLS11bmlxdWUtY2hpcC1pZCBtdXN0IGZpdCA4IGJ5dGVzIGFuZCAtLWNoaXAtaWQgNCBieXRlcywgYm90aCBub256ZXJvJykKICAgIGlmIGFyZ3Mub3duZWRfbWVtb3J5X3NpemUgaXMgbm90IE5vbmUgYW5kICgKICAgICAgICAgICAgbm90IDB4MTAwMDAwMDAgPD0gYXJncy5vd25lZF9tZW1vcnlfc2l6ZSA8PSAweDIwMDAwMDAwMAogICAgICAgICAgICBvciBhcmdzLm93bmVkX21lbW9yeV9zaXplICUgMHgyMDAwMDApOgogICAgICAgIHBhcnNlci5lcnJvcignT3duZWQgbWVtb3J5IG11c3QgYmUgMjU2IE1pQiB0byA4IEdpQiwgYWxpZ25lZCB0byAyIE1pQicpCiAgICBpZiBhcmdzLm93bmVkX21lbW9yeV9leGNsdWRlZF9yYW5nZXMgaXMgbm90IE5vbmUgYW5kIG5vdCAxIDw9IGFyZ3Mub3duZWRfbWVtb3J5X2V4Y2x1ZGVkX3JhbmdlcyA8PSA0MDk2OgogICAgICAgIHBhcnNlci5lcnJvcignLS1vd25lZC1tZW1vcnktZXhjbHVkZWQtcmFuZ2VzOiBhIHRhYmxlIHNpemUgb2YgMSB0byA0MDk2IHJhbmdlcycpCgogICAgdHJ5OgogICAgICAgIGNwdV9yZWdzID0gW2ludCh2YWx1ZSwgMCkgZm9yIHZhbHVlIGluIGFyZ3MuY3B1X3JlZ3Muc3BsaXQoJywnKV0KICAgIGV4Y2VwdCBWYWx1ZUVycm9yOgogICAgICAgIHBhcnNlci5lcnJvcignLS1jcHUtcmVncyBtdXN0IGJlIGludGVnZXJzJykKICAgIGlmIChub3QgY3B1X3JlZ3Mgb3IgY3B1X3JlZ3NbMF0gIT0gMCBvciBsZW4oc2V0KGNwdV9yZWdzKSkgIT0gbGVuKGNwdV9yZWdzKSBvciBsZW4oY3B1X3JlZ3MpID4gOAogICAgICAgICAgICBvciBhbnkocmVnIDwgMCBvciByZWcgPiAweGZmZmYgb3IgcmVnICYgMHhmZiBmb3IgcmVnIGluIGNwdV9yZWdzKSk6CiAgICAgICAgcGFyc2VyLmVycm9yKCctLWNwdS1yZWdzOiB1cCB0byBlaWdodCBkaXN0aW5jdCBBZmZpbml0eTEtbnVtYmVyZWQgY29yZXMsIGJvb3QgQ1BVIDAgZmlyc3QnKQogICAgY3B1cyA9IFtub2RlKCdjcHUlZCcgJSBpbmRleCwgWygnc3RhdGUnLCBiJ3J1bm5pbmdcMCcgaWYgaW5kZXggPT0gMCBlbHNlIGInd2FpdGluZ1wwJyksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKCdyZWcnLCBzdHJ1Y3QucGFjaygnPEknLCByZWcpKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAoJ2RldmljZV90eXBlJywgYidjcHVcMCcpLCAoJ2NvbXBhdGlibGUnLCBiJ2FybSxjb3J0ZXgtYTcxNVwwJyksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKCd0aW1lYmFzZS1mcmVxdWVuY3knLCBzdHJ1Y3QucGFjaygnPEknLCBUSU1FQkFTRSkpXSkKICAgICAgICAgICAgZm9yIGluZGV4LCByZWcgaW4gZW51bWVyYXRlKGNwdV9yZWdzKV0KICAgIHRyZWUgPSBub2RlKCdkZXZpY2UtdHJlZScsIFsKICAgICAgICAjIGh3LnByb2R1Y3QvaHcubWFjaGluZS9ody50YXJnZXQgY29tZSBmcm9tIHRoZSByb290ICdtb2RlbCcvJ3RhcmdldC10eXBlJyAoSU9EVFBsYXRmb3JtRXhwZXJ0KTsKICAgICAgICAjIGxpYk1vYmlsZUdlc3RhbHQgcHJlZml4LW1hdGNoZXMgaHcucHJvZHVjdCBhZ2FpbnN0IGlQaG9uZS9pUG9kL2lQYWQsIHNvIHRoZSBpUGFkIGlkZW50aXR5IG5lZWRzIGJvdGggaGVyZS4KICAgICAgICAoJ21vZGVsJywgYidpUGFkNywxXDAnIGlmIGFyZ3MuaXBhZF9pZGVudGl0eSBlbHNlIGInc2hlbmctZmlyc3QtYm9vdFwwJyksCiAgICAgICAgKihbKCd0YXJnZXQtdHlwZScsIGInSjEyMFwwJyldIGlmIGFyZ3MuaXBhZF9pZGVudGl0eSBlbHNlIFtdKSwKICAgICAgICAjIFJvb3QgY29tcGF0aWJsZSBzdHJpbmdzIG9mIHRoZSBjb21waWxlZCBib2FyZCBEVCAoeGlhb21pLHNoZW5nIC8gcWNvbSxzbTg1NTApLgogICAgICAgICgnY29tcGF0aWJsZScsIGIneGlhb21pLHNoZW5nXDBxY29tLHNtODU1MFwwJyksCiAgICAgICAgKCcjYWRkcmVzcy1jZWxscycsIHN0cnVjdC5wYWNrKCc8SScsIDIpKSwKICAgICAgICAoJyNzaXplLWNlbGxzJywgc3RydWN0LnBhY2soJzxJJywgMikpLAogICAgXSwgWwogICAgICAgIG5vZGUoJ2Nob3NlbicsIFsoJ3JhbmRvbS1zZWVkJywgb3MudXJhbmRvbSgyNTYpKSwKICAgICAgICAgICAgICAgICAgICAgICAgIyBXaXRob3V0IHRoZXNlIFhOVSBuZXZlciBwdWJsaXNoZXMgSU9QbGF0Zm9ybVVVSUQgYW5kIGdldGhvc3R1dWlkKCkgYmxvY2tzIGZvcmV2ZXIKICAgICAgICAgICAgICAgICAgICAgICAgIyBmb3IgY2FsbGVycyAoY29uZmlnZCkgdGhhdCBwYXNzIGEgemVybyB0aW1lb3V0LgogICAgICAgICAgICAgICAgICAgICAgICAqKFsoJ3VuaXF1ZS1jaGlwLWlkJywgc3RydWN0LnBhY2soJzxRJywgYXJncy51bmlxdWVfY2hpcF9pZCkpLCAoJ2NoaXAtaWQnLCBzdHJ1Y3QucGFjaygnPEknLCBhcmdzLmNoaXBfaWQpKV0KICAgICAgICAgICAgICAgICAgICAgICAgICBpZiBhcmdzLnVuaXF1ZV9jaGlwX2lkIGlzIG5vdCBOb25lIGVsc2UgW10pLAogICAgICAgICAgICAgICAgICAgICAgICAjIFRoaXMgYm9vdHMgdGhlIG5vcm1hbCB0YXJnZXQgT1MuIFZvbGF0aWxlIERhdGEgaXMKICAgICAgICAgICAgICAgICAgICAgICAgIyBkZXNjcmliZWQgc2VwYXJhdGVseSBieSBlcGhlbWVyYWwtc3RvcmFnZSBiZWxvdy4KICAgICAgICAgICAgICAgICAgICAgICAgKCdvc2Vudmlyb25tZW50JywgYidtYWluXDAnKSwKICAgICAgICAgICAgICAgICAgICAgICAgIyBTZWN1cml0eSBzdGF0dXMgYXMgb24gYSBkZXYtZnVzZWQsIHVuZGVtb3RlZCBib2FyZCAodHVwbGUgMCwwLDEsMSksIGFzIHJlYWQgYnkgTW9iaWxlR2VzdGFsdDogbW9iaWxlYWN0aXZhdGlvbmQncwogICAgICAgICAgICAgICAgICAgICAgICAjIERldmljZVR5cGUgdGhlbiB0YWtlcyBpdHMgbmF0aXZlICJIYWN0aXZhdGlvbiIgYnJhbmNoIChBY3RpdmF0ZWQgd2l0aG91dCBhbiBhY3RpdmF0aW9uIHJlY29yZDsgbm8gU0VQIG9yCiAgICAgICAgICAgICAgICAgICAgICAgICMgYmFzZWJhbmQpLiBWYWx1ZXMgZXN0YWJsaXNoZWQgb24gaGFyZHdhcmUgYnkgZ2l0aHViLmNvbS9kaXBhLXN0dWRpby9pb3Mtc3dlZXQgKHRvb2xzL21rYWR0LnB5KS4KICAgICAgICAgICAgICAgICAgICAgICAgKihbKCdjZXJ0aWZpY2F0ZS1wcm9kdWN0aW9uLXN0YXR1cycsIHN0cnVjdC5wYWNrKCc8SScsIDApKSwgKCdlZmZlY3RpdmUtcHJvZHVjdGlvbi1zdGF0dXMtYXAnLCBzdHJ1Y3QucGFjaygnPEknLCAwKSksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICgnY2VydGlmaWNhdGUtc2VjdXJpdHktbW9kZScsIHN0cnVjdC5wYWNrKCc8SScsIDEpKSwgKCdlZmZlY3RpdmUtc2VjdXJpdHktbW9kZS1zZXAnLCBzdHJ1Y3QucGFjaygnPEknLCAxKSldCiAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgYXJncy5pcGFkX2lkZW50aXR5IGVsc2UgW10pLAogICAgICAgICAgICAgICAgICAgICAgICAjIFRoaXMgcHJvcGVydHkgZGVzY3JpYmVzIHRoZSBhY3R1YWwgdm9sYXRpbGUgRGF0YSBSQU0gZGlzay4gQSBwZXJzaXN0ZW50IG9uZSBpcyBub3QgZXBoZW1lcmFsOiB3aXRoIHRoZSBwcm9wZXJ0eQogICAgICAgICAgICAgICAgICAgICAgICAjIGRhdGFtaWdyYXRvciBza2lwcyBldmVyeSBtaWdyYXRpb24gKG9zX3ZhcmlhbnRfdXNlc19lcGhlbWVyYWxfc3RvcmFnZSksIHNvIHRoZSBzdGFnZWQgc3lzdGVtIGFwcHMgbmV2ZXIgaW5zdGFsbC4KICAgICAgICAgICAgICAgICAgICAgICAgKihbKCdlcGhlbWVyYWwtc3RvcmFnZScsIHN0cnVjdC5wYWNrKCc8SScsIDEpKV0KICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAoYXJncy5kYXRhX3JhbWRpc2sgb3IgYXJncy5wYWNrZWRfZGF0YV9yYW1kaXNrKSBhbmQgbm90IGFyZ3MucGVyc2lzdGVudF9kYXRhIGVsc2UgW10pLAogICAgICAgICAgICAgICAgICAgICAgICAqKCBbKCdkYXJ3aW5ib290LW1lbW9yeS1zaXplJywgc3RydWN0LnBhY2soJzxRJywgYXJncy5vd25lZF9tZW1vcnlfc2l6ZSkpXQogICAgICAgICAgICAgICAgICAgICAgICAgICBpZiBhcmdzLm93bmVkX21lbW9yeV9zaXplIGVsc2UgW10gKSwKICAgICAgICAgICAgICAgICAgICAgICAgKiggWygnZGFyd2luYm9vdC1tZW1vcnktZXhjbHVkZWQnLCBieXRlcygxNiAqIGFyZ3Mub3duZWRfbWVtb3J5X2V4Y2x1ZGVkX3JhbmdlcykpXQogICAgICAgICAgICAgICAgICAgICAgICAgICBpZiBhcmdzLm93bmVkX21lbW9yeV9leGNsdWRlZF9yYW5nZXMgZWxzZSBbXSApLAogICAgICAgICAgICAgICAgICAgICAgICAoJ2RyYW0tYmFzZScsIHN0cnVjdC5wYWNrKCc8UScsIERSQU1fQkFTRSkpLAogICAgICAgICAgICAgICAgICAgICAgICAoJ2RyYW0tc2l6ZScsIHN0cnVjdC5wYWNrKCc8UScsIGFyZ3MuZHJhbV9zaXplKSksCiAgICAgICAgICAgICAgICAgICAgICAgICMgSW1hZ2U0IGhhc2ggYWxnb3JpdGhtLiBUaGUgdGFyZ2V0IGlQYWQncyBEVCBzcGVjaWZpZXMgc2hhMi0zODQgaW4gL2Nob3NlbjsgdGhpcwogICAgICAgICAgICAgICAgICAgICAgICAjIHNlbGVjdHMgdGhlIGFsZ29yaXRobSBvbmx5IGFuZCBhc3NlcnRzIG5vdGhpbmcgYWJvdXQgQXBwbGUgc2lsaWNvbiBvciBmdXNlcy4KICAgICAgICAgICAgICAgICAgICAgICAgKCdjcnlwdG8taGFzaC1tZXRob2QnLCBiJ3NoYTItMzg0XDAnKSwKICAgICAgICAgICAgICAgICAgICAgICAgKiggWygncm9vdC1tYXRjaGluZycsICgnPGRpY3Q+PGtleT5JT1Byb3ZpZGVyQ2xhc3M8L2tleT48c3RyaW5nPklPTWVkaWE8L3N0cmluZz4nCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgJzxrZXk+SU9Qcm9wZXJ0eU1hdGNoPC9rZXk+PGRpY3Q+PGtleT5VVUlEPC9rZXk+PHN0cmluZz4nICsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBhcmdzLnJvb3RfbWF0Y2hfdm9sdW1lX3V1aWQudXBwZXIoKSArICc8L3N0cmluZz48L2RpY3Q+PC9kaWN0PlwwJykuZW5jb2RlKCkpXQogICAgICAgICAgICAgICAgICAgICAgICAgICBpZiBhcmdzLnJvb3RfbWF0Y2hfdm9sdW1lX3V1aWQgZWxzZSBbXSApLAogICAgICAgICAgICAgICAgICAgICAgICAjIFN0cmljdCBwb2xpY3kgZm9yIHRoZSBvcmlnaW5hbCBBTUZJOiBwbGF0Zm9ybSBjb2RlIG9ubHkuIFRoaXMga2VlcHMgQU1GSQogICAgICAgICAgICAgICAgICAgICAgICAjIGVuZm9yY2luZzsgaXQgZG9lcyBub3QgcmVsYXggaXQuCiAgICAgICAgICAgICAgICAgICAgICAgICgnYW1maS1vbmx5LXBsYXRmb3JtLWNvZGUnLCBzdHJ1Y3QucGFjaygnPEknLCAxKSksCiAgICAgICAgICAgICAgICAgICAgICAgICooWygndGV4dC1maXh1cHMnLCBiJycuam9pbihmLmVuY29kZSgpICsgYidcMCcgZm9yIGYgaW4gYXJncy50ZXh0X2ZpeHVwKSldIGlmIGFyZ3MudGV4dF9maXh1cCBlbHNlIFtdKSwKICAgICAgICAgICAgICAgICAgICAgICAgKmVtcHR5X252cmFtX3Byb3h5KCldLAogICAgICAgICAgICAgW25vZGUoJ21lbW9yeS1tYXAnLCAoWygiUGFja2VkUkFNRGlzayIgaWYgYXJncy5wYWNrZWRfZGF0YV9yYW1kaXNrIGVsc2UgIlJBTURpc2siLCBieXRlcygxNikpXSBpZiAoYXJncy5kYXRhX3JhbWRpc2sgb3IgYXJncy5wYWNrZWRfZGF0YV9yYW1kaXNrKSBlbHNlIFtdKSArCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIChbKCdUcnVzdENhY2hlJywgYnl0ZXMoMTYpKV0gaWYgYXJncy50cnVzdF9jYWNoZSBlbHNlIFtdKSArCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIChbKCdHcHVBZGRvbicsIGJ5dGVzKDE2KSldIGlmIGFyZ3MuZ3B1X2FkZG9uIGVsc2UgW10pKSwKICAgICAgICAgICAgICAjIFJlYWQgYnkgdGhlIG9yaWdpbmFsIEFwcGxlSW1hZ2U0IGF0IHN0YXJ0LXVwOyBwcmVzZW50IGFuZCBlbXB0eSBoZXJlLgogICAgICAgICAgICAgIG5vZGUoJ21hbmlmZXN0LXByb3BlcnRpZXMnKV0pLAogICAgICAgIG5vZGUoJ2NwdXMnLCBjaGlsZHJlbj1jcHVzKSwKICAgICAgICAqKFtub2RlKCdwc2NpJywgWygnY29tcGF0aWJsZScsIGInYXJtLHBzY2ktMS4wXDAnKSwgKCdtZXRob2QnLCBhcmdzLnBzY2lfbWV0aG9kLmVuY29kZSgpICsgYidcMCcpXSldIGlmIGxlbihjcHVzKSA+IDEgZWxzZSBbXSksCiAgICAgICAgIyBTdXNwZW5kL3Jlc3VtZSBpcyBub3QgaW1wbGVtZW50ZWQgZm9yIHRoaXMgYm9hcmQuIFVzZSB0aGUgb3JpZ2luYWwKICAgICAgICAjIHJvb3QtZG9tYWluIHBvbGljeSBpbnB1dCByYXRoZXIgdGhhbiBhbGxvd2luZyB0aGUgQ1BVIHRvIHBhcmsgZm9yZXZlci4KICAgICAgICAjIGtlcm4ubWF4dm5vZGVzOiB0aGlzIGtlcm5lbCBpcyBidWlsdCB3aXRoIENPTkZJR19WTk9ERVM9MTAyNCAoeHNtYWxsKSwgc28gZGVzaXJlZHZub2RlcyBjbGlwcyB0byAxMDI0IGFuZCB0aGUgZGVza3RvcCdzCiAgICAgICAgIyB+MTk1MCBsaXZlIHZub2RlcyBtYWRlIHZub2RlIGpldHNhbSBraWxsIGlkbGUgZGFlbW9ucyBhYm91dCBvbmNlIGEgc2Vjb25kIChpbnQtMTAyIGxvZykuIFhOVSByZWFkcyB0aGUgdmFsdWUgZnJvbSAvZGVmYXVsdHMKICAgICAgICAjIGJlZm9yZSBpdCBjbGlwczsgdGhpcyBpcyBpdHMgb3duIGZvcm11bGEsIG1lbW9yeS82NEsgKyAxMDI0LCBmb3IgdGhlIGlQYWQ3LDEncyA0IEdpQi4KICAgICAgICBub2RlKCdkZWZhdWx0cycsIFsoJ3NsZWVwLWRpc2FibGVkJywgc3RydWN0LnBhY2soJzxJJywgMSkpLCAoJ2tlcm4ubWF4dm5vZGVzJywgc3RydWN0LnBhY2soJzxJJywgNjY1NjApKV0pLAogICAgICAgIG5vZGUoJ29wdGlvbnMnLCBbXSksCiAgICAgICAgIyBUaGUgb3JpZ2luYWwgQXBwbGVJbWFnZTQgcGFuaWNzIHdpdGhvdXQgYSBwcm9kdWN0IG5vZGUuIE5hbWUgYW5kIG1vZGVsIGFyZSB0aGUKICAgICAgICAjIGJvYXJkIERUJ3Mgb3duIHN0cmluZ3MuCiAgICAgICAgKiggW25vZGUoJ2J1dHRvbnMnLCBbKCdjb21wYXRpYmxlJywgYididXR0b25zXDAnKSwgKCdkZXZpY2VfdHlwZScsIGInYnV0dG9uc1wwJyksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIyBObyAnbWVudScgZW50cnk6IHNoZW5nIGhhcyBubyBIb21lIGJ1dHRvbi4gMiA9IHRoZSBub24tbWVjaGFuaWNhbCBhbnN3ZXIgQlNQbGF0Zm9ybSBwYXNzZXMgdGhyb3VnaC4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAoJ2J1dHRvbi1uYW1lcycsIGInaG9sZFwwdm9sZG93blwwdm9sdXBcMCcpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICgnaG9tZS1idXR0b24tdHlwZScsIHN0cnVjdC5wYWNrKCc8SScsIDIpKV0pXSBpZiBhcmdzLmlwYWRfaWRlbnRpdHkgZWxzZSBbXSApLAogICAgICAgIG5vZGUoJ3Byb2R1Y3QnLCBbKCdwcm9kdWN0LW5hbWUnLCBiJ2lQYWQgUHJvICgxMi45LWluY2gpICgybmQgZ2VuZXJhdGlvbilcMCcgaWYgYXJncy5pcGFkX2lkZW50aXR5IGVsc2UgYidYaWFvbWkgUGFkIDZTIFBybyAxMi40XDAnKSwKICAgICAgICAgICAgICAgICAgICAgICAgICgnbW9kZWwnLCBiJ3hpYW9taSxzaGVuZ1wwJyksCiAgICAgICAgICAgICAgICAgICAgICAgICAqKCBbKCdwcm9kdWN0LWRlc2NyaXB0aW9uJywgYidpUGFkIFBybyAoMTIuOS1pbmNoKSAoMm5kIGdlbmVyYXRpb24pXDAnKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAoJ2FydHdvcmstZGV2aWNlLWlkaW9tJywgYidwYWRcMCcpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICgnYXJ0d29yay1kZXZpY2Utc3VidHlwZScsIHN0cnVjdC5wYWNrKCc8SScsIDI3MzIpKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAoJ2FydHdvcmstc2NhbGUtZmFjdG9yJywgc3RydWN0LnBhY2soJzxJJywgMikpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICMgc1JHQjogdGhlIHBhbmVsIGlzIHNjYW5uZWQgb3V0IGFzIDgtYml0IEJHUlg7IHdpdGggUDMsIGFwcHMgYW5kIFdlYktpdCBkcmV3IGxheWVycyBpbnRvIHdpZGUtY29sb3Igc3VyZmFjZXMKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAjIHRoYXQgQ29yZUdyYXBoaWNzIGZpbGxzIG9ubHkgb24gdGhlIEdQVSwgYW5kIFdlYktpdCdzIHByb2Nlc3NlcyBoYXZlIG5vIEdQVSBkZXZpY2UgaGVyZQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICgnYXJ0d29yay1kaXNwbGF5LWdhbXV0JywgYidzUkdCXDAnKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAoJ2NvbXBhdGlibGUtZGV2aWNlLWZhbGxiYWNrJywgYidpUGFkNiw3XDAnKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAoJ3RoaW4tYmV6ZWwnLCBzdHJ1Y3QucGFjaygnPEknLCAxKSldIGlmIGFyZ3MuaXBhZF9pZGVudGl0eSBlbHNlIFtdICldKSwKICAgICAgICBub2RlKCdhcm0taW8nLCBbKCdkZXZpY2VfdHlwZScsIGInYXJtLWlvXDAnKSwKICAgICAgICAgICAgICAgICAgICAgICAgKCcjYWRkcmVzcy1jZWxscycsIHN0cnVjdC5wYWNrKCc8SScsIDIpKSwKICAgICAgICAgICAgICAgICAgICAgICAgKCcjc2l6ZS1jZWxscycsIHN0cnVjdC5wYWNrKCc8SScsIDIpKSwKICAgICAgICAgICAgICAgICAgICAgICAgKCdyYW5nZXMnLCBzdHJ1Y3QucGFjaygnPFFRUScsIDAsIEFSTUlPX0JBU0UsIDB4MDgwMDAwMDApKV0sCiAgICAgICAgICAgICBbbm9kZSgnaW50YycsIFsoJ2NvbXBhdGlibGUnLCBiJ2FybSxnaWMtdjNcMCcpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgKCdyZWcnLCBzdHJ1Y3QucGFjaygnPDRRJywKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgR0lDX0RJU1QgLSBBUk1JT19CQVNFLCBHSUNfRElTVF9TSVpFLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBHSUNfUkVESVNUIC0gQVJNSU9fQkFTRSwgR0lDX1JFRElTVF9TSVpFKSksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAoJ3JlZGlzdHJpYnV0b3Itc3RyaWRlJywgc3RydWN0LnBhY2soJzxRJywgMHg0MDAwMCkpXSksCiAgICAgICAgICAgICAgIyBVRlMgKDB4MWQ4NDAwMCkgbGllcyBiZWxvdyB0aGUgYXJtLWlvIHdpbmRvdywgc28gYSBjaGlsZCByZWcgb2Zmc2V0IHdvdWxkIGJlCiAgICAgICAgICAgICAgIyBuZWdhdGl2ZS4gVGhlIG5vZGUgZXhpc3RzIG9ubHkgZm9yIGNsYXNzIG1hdGNoaW5nOyBOYXRpdmVVZnMgdGFrZXMgaXRzCiAgICAgICAgICAgICAgIyBwaHlzaWNhbCB3aW5kb3dzIGZyb20gdGhlIGJvYXJkIERUIGNvbnN0YW50cyBpbiBHY2NVZnMuaC4KICAgICAgICAgICAgICBub2RlKCd1ZnNoYycsIFsoJ2NvbXBhdGlibGUnLCBiJ3Fjb20sc204NTUwLXVmc2hjXDAnKV0pXSksCiAgICBdKQogICAgYXJncy5vdXRwdXQucGFyZW50Lm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKICAgIGFyZ3Mub3V0cHV0LndyaXRlX2J5dGVzKHRyZWUpCiAgICBwcmludChmJ3NoZW5nIEFEVDoge2xlbih0cmVlKX0gYnl0ZXMsIGRyYW0ge2FyZ3MuZHJhbV9zaXplOiN4fSwgdGltZWJhc2Uge1RJTUVCQVNFfScpCgoKaWYgX19uYW1lX18gPT0gJ19fbWFpbl9fJzoKICAgIG1haW4oKQo=
+#!/usr/bin/env python3
+"""Generate the minimal sheng hardware Apple-format DT for the first boot.
+
+The tree mirrors the proven QEMU entry fixture structure (same required
+nodes and properties the source XNU boot converged on) with real pinned
+sheng SM8550 values taken from the compiled board DT:
+
+  - GICv3 distributor 0x17100000/0x10000, redistributor 0x17180000/0x200000
+    (arm-io child offsets under an APSS range at 0x17000000), stride 0x40000
+  - CPU timebase 19200000 Hz (Qualcomm SM8xxx architectural counter)
+  - DRAM base 0x80000000; size comes from the actual device observation and
+    is cross-checked at build time.
+
+This is first-boot bring-up data: the platform has no matching platform
+expert yet, so the kernel is expected to reach the video console and report
+the genuine missing-driver panic on screen. No Apple device identity is
+claimed and no property is invented beyond these pinned sources.
+"""
+from pathlib import Path
+import argparse
+import os
+import struct
+import zlib
+
+ROOT = Path(__file__).resolve().parents[1]
+
+DRAM_BASE = 0x80000000
+ARMIO_BASE = 0x17000000          # APSS peripheral block containing the GIC
+GIC_DIST = 0x17100000
+GIC_DIST_SIZE = 0x10000
+GIC_REDIST = 0x17180000
+GIC_REDIST_SIZE = 0x200000
+TIMEBASE = 19200000
+UFS_HC = 0x1d84000
+UFS_HC_SIZE = 0x3000
+UFS_PHY = 0x1d80000
+UFS_PHY_SIZE = 0x2000
+
+
+def node(name, properties=(), children=()):
+    properties = [('name', name.encode() + b'\0'), *properties]
+    result = struct.pack('<II', len(properties), len(children))
+    for key, data in properties:
+        result += struct.pack('<32sI', key.encode(), len(data))
+        result += data + bytes(-len(data) % 4)
+    return result + b''.join(children)
+
+
+def empty_nvram_proxy():
+    """A fresh volatile CHRP bank for upstream IODTNVRAM, with no controller."""
+    def header(name, size):
+        raw = bytearray(struct.pack('<BBH12s', 0x70, 0, size // 16, name))
+        checksum = sum(raw)
+        while checksum > 255:
+            checksum = (checksum & 255) + (checksum >> 8)
+        raw[1] = checksum
+        return raw
+
+    image = bytearray(8192)
+    image[:16] = header(b'nvram', 32)
+    image[32:48] = header(b'common', 16 + 2048)
+    free_at = 32 + 16 + 2048
+    image[free_at:free_at + 16] = header(b'free', len(image) - free_at)
+    struct.pack_into('<I', image, 16, zlib.adler32(image[20:]))
+    return [('nvram-bank-size', struct.pack('<I', len(image))),
+            ('nvram-bank-count', struct.pack('<I', 1)),
+            ('nvram-current-bank', struct.pack('<I', 0)),
+            ('nvram-proxy-data', bytes(image))]
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--output', type=Path,
+                        default=ROOT / 'build/sheng/boot/kernel.macho.adt')
+    parser.add_argument('--dram-size', type=lambda value: int(value, 0), required=True,
+                        help='Actual observed DRAM size, e.g. 0x230000000')
+    parser.add_argument('--owned-memory-size', type=lambda value: int(value, 0), default=None,
+                        help='Explicit DarwinBoot contiguous window request, 256 MiB..8 GiB in 2 MiB steps')
+    parser.add_argument('--owned-memory-excluded-ranges', type=int, default=None,
+                        help='Size, in ranges, of the /chosen/darwinboot-memory-excluded table DarwinBoot fills with the parts of the '
+                             'window the kernel must not use; the window may then span gaps between DRAM banks. Only for a kernel that reads it')
+    parser.add_argument('--root-match-volume-uuid', default=None,
+                        help='/chosen/root-matching: select the root by the UUID of an IOMedia (the standard source mechanism)')
+    parser.add_argument('--unique-chip-id', type=lambda value: int(value, 16), default=None,
+                        help='/chosen/unique-chip-id (8 bytes) and --chip-id (4 bytes) seed XNU IOPlatformUUID; software identity seeds, not Apple silicon IDs')
+    parser.add_argument('--chip-id', type=lambda value: int(value, 16), default=None)
+    parser.add_argument('--ipad-identity', action='store_true',
+                        help='/product and /buttons describe an iPad-class device without a Home button (MobileGestalt reads these from the tree); '
+                             'values follow the unchanged iPad7,1 tree, the panel geometry and button set are sheng\'s')
+    parser.add_argument('--cpu-regs', default='0',
+                        help='Comma-separated CPU MPIDR affinity values (the /cpus reg of each core); the first is the running boot CPU. '
+                             'SM8550 numbers its cores 0x000..0x700 in Affinity1 (sm8550.dtsi). More than one adds /psci')
+    parser.add_argument('--psci-method', choices=['smc', 'hvc'], default='smc',
+                        help='/psci method used by the secondary-CPU start (the board DT declares smc)')
+    parser.add_argument('--packed-data-ramdisk', action='store_true', help='Hand off validated DBRDISK1 bytes to the native sparse block driver, without a dense memdev alias')
+    parser.add_argument('--data-ramdisk', action='store_true',
+                        help='/chosen/memory-map RAMDisk placeholder; the loader fills in the real range for a scratch Data seed')
+    parser.add_argument('--persistent-data', action='store_true',
+                        help='The Data disk keeps its writes across boots (data-persist): no ephemeral-storage, so first-boot data migration runs')
+    parser.add_argument('--trust-cache', action='store_true', help='Zeroed TrustCache sidecar handoff placeholder')
+    parser.add_argument('--gpu-addon', action='store_true', help='Zeroed GpuAddon sidecar handoff placeholder (the loader fills in kernel.macho.gpuaddon)')
+    parser.add_argument('--text-fixup', action='append', default=[],
+                        help='/chosen/text-fixups entry <file name>,<file offset>,<original>,<replacement> for the kernel\'s signed-text fixups')
+    args = parser.parse_args()
+    if (args.unique_chip_id is None) != (args.chip_id is None):
+        parser.error('--unique-chip-id and --chip-id must be supplied together')
+    if args.unique_chip_id is not None and not (0 < args.unique_chip_id < 1 << 64 and 0 < args.chip_id < 1 << 32):
+        parser.error('--unique-chip-id must fit 8 bytes and --chip-id 4 bytes, both nonzero')
+    if args.owned_memory_size is not None and (
+            not 0x10000000 <= args.owned_memory_size <= 0x200000000
+            or args.owned_memory_size % 0x200000):
+        parser.error('Owned memory must be 256 MiB to 8 GiB, aligned to 2 MiB')
+    if args.owned_memory_excluded_ranges is not None and not 1 <= args.owned_memory_excluded_ranges <= 4096:
+        parser.error('--owned-memory-excluded-ranges: a table size of 1 to 4096 ranges')
+
+    try:
+        cpu_regs = [int(value, 0) for value in args.cpu_regs.split(',')]
+    except ValueError:
+        parser.error('--cpu-regs must be integers')
+    if (not cpu_regs or cpu_regs[0] != 0 or len(set(cpu_regs)) != len(cpu_regs) or len(cpu_regs) > 8
+            or any(reg < 0 or reg > 0xffff or reg & 0xff for reg in cpu_regs)):
+        parser.error('--cpu-regs: up to eight distinct Affinity1-numbered cores, boot CPU 0 first')
+    cpus = [node('cpu%d' % index, [('state', b'running\0' if index == 0 else b'waiting\0'),
+                                   ('reg', struct.pack('<I', reg)),
+                                   ('device_type', b'cpu\0'), ('compatible', b'arm,cortex-a715\0'),
+                                   ('timebase-frequency', struct.pack('<I', TIMEBASE))])
+            for index, reg in enumerate(cpu_regs)]
+    tree = node('device-tree', [
+        # hw.product/hw.machine/hw.target come from the root 'model'/'target-type' (IODTPlatformExpert);
+        # libMobileGestalt prefix-matches hw.product against iPhone/iPod/iPad, so the iPad identity needs both here.
+        ('model', b'iPad7,1\0' if args.ipad_identity else b'sheng-first-boot\0'),
+        *([('target-type', b'J120\0')] if args.ipad_identity else []),
+        # Root compatible strings of the compiled board DT (xiaomi,sheng / qcom,sm8550).
+        ('compatible', b'xiaomi,sheng\0qcom,sm8550\0'),
+        ('#address-cells', struct.pack('<I', 2)),
+        ('#size-cells', struct.pack('<I', 2)),
+    ], [
+        node('chosen', [('random-seed', os.urandom(256)),
+                        # Without these XNU never publishes IOPlatformUUID and gethostuuid() blocks forever
+                        # for callers (configd) that pass a zero timeout.
+                        *([('unique-chip-id', struct.pack('<Q', args.unique_chip_id)), ('chip-id', struct.pack('<I', args.chip_id))]
+                          if args.unique_chip_id is not None else []),
+                        # This boots the normal target OS. Volatile Data is
+                        # described separately by ephemeral-storage below.
+                        ('osenvironment', b'main\0'),
+                        # Security status as on a dev-fused, undemoted board (tuple 0,0,1,1), as read by MobileGestalt: mobileactivationd's
+                        # DeviceType then takes its native "Hactivation" branch (Activated without an activation record; no SEP or
+                        # baseband). Values established on hardware by github.com/dipa-studio/ios-sweet (tools/mkadt.py).
+                        *([('certificate-production-status', struct.pack('<I', 0)), ('effective-production-status-ap', struct.pack('<I', 0)),
+                           ('certificate-security-mode', struct.pack('<I', 1)), ('effective-security-mode-sep', struct.pack('<I', 1))]
+                          if args.ipad_identity else []),
+                        # This property describes the actual volatile Data RAM disk. A persistent one is not ephemeral: with the property
+                        # datamigrator skips every migration (os_variant_uses_ephemeral_storage), so the staged system apps never install.
+                        *([('ephemeral-storage', struct.pack('<I', 1))]
+                          if (args.data_ramdisk or args.packed_data_ramdisk) and not args.persistent_data else []),
+                        *( [('darwinboot-memory-size', struct.pack('<Q', args.owned_memory_size))]
+                           if args.owned_memory_size else [] ),
+                        *( [('darwinboot-memory-excluded', bytes(16 * args.owned_memory_excluded_ranges))]
+                           if args.owned_memory_excluded_ranges else [] ),
+                        ('dram-base', struct.pack('<Q', DRAM_BASE)),
+                        ('dram-size', struct.pack('<Q', args.dram_size)),
+                        # Image4 hash algorithm. The target iPad's DT specifies sha2-384 in /chosen; this
+                        # selects the algorithm only and asserts nothing about Apple silicon or fuses.
+                        ('crypto-hash-method', b'sha2-384\0'),
+                        *( [('root-matching', ('<dict><key>IOProviderClass</key><string>IOMedia</string>'
+                                               '<key>IOPropertyMatch</key><dict><key>UUID</key><string>' +
+                                               args.root_match_volume_uuid.upper() + '</string></dict></dict>\0').encode())]
+                           if args.root_match_volume_uuid else [] ),
+                        # Strict policy for the original AMFI: platform code only. This keeps AMFI
+                        # enforcing; it does not relax it.
+                        ('amfi-only-platform-code', struct.pack('<I', 1)),
+                        *([('text-fixups', b''.join(f.encode() + b'\0' for f in args.text_fixup))] if args.text_fixup else []),
+                        *empty_nvram_proxy()],
+             [node('memory-map', ([("PackedRAMDisk" if args.packed_data_ramdisk else "RAMDisk", bytes(16))] if (args.data_ramdisk or args.packed_data_ramdisk) else []) +
+                                 ([('TrustCache', bytes(16))] if args.trust_cache else []) +
+                                 ([('GpuAddon', bytes(16))] if args.gpu_addon else [])),
+              # Read by the original AppleImage4 at start-up; present and empty here.
+              node('manifest-properties')]),
+        node('cpus', children=cpus),
+        *([node('psci', [('compatible', b'arm,psci-1.0\0'), ('method', args.psci_method.encode() + b'\0')])] if len(cpus) > 1 else []),
+        # Suspend/resume is not implemented for this board. Use the original
+        # root-domain policy input rather than allowing the CPU to park forever.
+        # kern.maxvnodes: this kernel is built with CONFIG_VNODES=1024 (xsmall), so desiredvnodes clips to 1024 and the desktop's
+        # ~1950 live vnodes made vnode jetsam kill idle daemons about once a second (int-102 log). XNU reads the value from /defaults
+        # before it clips; this is its own formula, memory/64K + 1024, for the iPad7,1's 4 GiB.
+        node('defaults', [('sleep-disabled', struct.pack('<I', 1)), ('kern.maxvnodes', struct.pack('<I', 66560))]),
+        node('options', []),
+        # The original AppleImage4 panics without a product node. Name and model are the
+        # board DT's own strings.
+        *( [node('buttons', [('compatible', b'buttons\0'), ('device_type', b'buttons\0'),
+                             # No 'menu' entry: sheng has no Home button. 2 = the non-mechanical answer BSPlatform passes through.
+                             ('button-names', b'hold\0voldown\0volup\0'),
+                             ('home-button-type', struct.pack('<I', 2))])] if args.ipad_identity else [] ),
+        node('product', [('product-name', b'iPad Pro (12.9-inch) (2nd generation)\0' if args.ipad_identity else b'Xiaomi Pad 6S Pro 12.4\0'),
+                         ('model', b'xiaomi,sheng\0'),
+                         *( [('product-description', b'iPad Pro (12.9-inch) (2nd generation)\0'),
+                             ('artwork-device-idiom', b'pad\0'),
+                             ('artwork-device-subtype', struct.pack('<I', 2732)),
+                             ('artwork-scale-factor', struct.pack('<I', 2)),
+                             # sRGB: the panel is scanned out as 8-bit BGRX; with P3, apps and WebKit drew layers into wide-color surfaces
+                             # that CoreGraphics fills only on the GPU, and WebKit's processes have no GPU device here
+                             ('artwork-display-gamut', b'sRGB\0'),
+                             ('compatible-device-fallback', b'iPad6,7\0'),
+                             ('thin-bezel', struct.pack('<I', 1))] if args.ipad_identity else [] )]),
+        node('arm-io', [('device_type', b'arm-io\0'),
+                        ('#address-cells', struct.pack('<I', 2)),
+                        ('#size-cells', struct.pack('<I', 2)),
+                        ('ranges', struct.pack('<QQQ', 0, ARMIO_BASE, 0x08000000))],
+             [node('intc', [('compatible', b'arm,gic-v3\0'),
+                            ('reg', struct.pack('<4Q',
+                                                GIC_DIST - ARMIO_BASE, GIC_DIST_SIZE,
+                                                GIC_REDIST - ARMIO_BASE, GIC_REDIST_SIZE)),
+                            ('redistributor-stride', struct.pack('<Q', 0x40000))]),
+              # UFS (0x1d84000) lies below the arm-io window, so a child reg offset would be
+              # negative. The node exists only for class matching; NativeUfs takes its
+              # physical windows from the board DT constants in GccUfs.h.
+              node('ufshc', [('compatible', b'qcom,sm8550-ufshc\0')])]),
+    ])
+    args.output.parent.mkdir(parents=True, exist_ok=True)
+    args.output.write_bytes(tree)
+    print(f'sheng ADT: {len(tree)} bytes, dram {args.dram_size:#x}, timebase {TIMEBASE}')
+
+
+if __name__ == '__main__':
+    main()

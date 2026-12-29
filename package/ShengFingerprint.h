@@ -1,1 +1,418 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KLyogWGlhb21pIFBhZCA2UyBQcm8gKHNoZW5nLCBTTTg1NTApIHNpZGUtbW91bnRlZCBGUEMxMDIwIGZpbmdlcnByaW50IHNlbnNvciBib2FyZCBmYWN0cyBhbmQgcHVyZSBzdGF0ZSBtYWNoaW5lLgogKgogKiBIYXJkd2FyZSBwYXJhbWV0ZXJzIGV4dHJhY3RlZCBmcm9tIHN0b2NrIGZpcm13YXJlIE9TMy4wLjMwNi4wLldOWENOWE0gZHRiby5pbWcgZW50cnkgNDcKICogKC9mcmFnbWVudEAyOC9fX292ZXJsYXlfXy9maW5nZXJwcmludF9mcGMgYW5kIC9mcmFnbWVudEAzMik6CiAqICAgLSBTZW5zb3I6IGNvbXBhdGlibGUgPSAiZnBjLGZwYzEwMjAiICgieGlhb21pLWZpbmdlcnByaW50IikKICogICAtIFN1cHBseTogZnBfdmRkX3ZyZWctc3VwcGx5ID0gPCZMOUI+ICgibGRvYjkiIGluIFJQTWggY21kLWRiKSwgMzMwMDAwMCB1ViAoMHgzMjVhYTApCiAqICAgLSBSZXNldCBHUElPOiBUTE1NIEdQSU8gNDEgKDB4MjkpLCBhY3RpdmUgbG93IHB1bHNlID49IDMgbXMgdGhlbiByZWxlYXNlIGhpZ2ggPj0gMyBtcwogKiAgIC0gSVJRIEdQSU86ICAgVExNTSBHUElPIDQwICgweDI4KSwgaW5wdXQsIHJpc2luZy1lZGdlIC8gYWN0aXZlLWhpZ2ggc2Vuc29yIGludGVycnVwdAogKgogKiBTY29wZSBib3VuZGFyeTogb24gU004NTUwLCBTUEkgaW1hZ2UgdHJhbnNmZXIgYW5kIHRlbXBsYXRlIG1hdGNoaW5nIGV4ZWN1dGUgaW5zaWRlIFFTRUUgVHJ1c3Rab25lIChmcGN0emFwcCksCiAqIGFuZCBtYWNPUyBuYXRpdmUgVG91Y2ggSUQgKEFwcGxlTWVzYS9CaW9tZXRyaWNLaXQpIHJlcXVpcmVzIEFwcGxlIFNFUC4gVGhpcyBtb2R1bGUgb3ducyBvbmx5IHRoZSBSRUUtc2lkZQogKiBwb3dlciByYWlsLCByZXNldCB0aW1pbmcsIElSUSBvYnNlcnZhdGlvbiwgYW5kIHJlYWQtb25seSBzdGF0dXMgcmVwb3J0aW5nLiBIb3N0LXRlc3RlZCBieSBmaW5nZXJwcmludF9ob3N0LmMuICovCiNpZm5kZWYgU0hFTkdfRklOR0VSUFJJTlRfSAojZGVmaW5lIFNIRU5HX0ZJTkdFUlBSSU5UX0gKI2luY2x1ZGUgPHN0ZGRlZi5oPgojaW5jbHVkZSA8c3RkaW50Lmg+CiNpZmRlZiBLRVJORUwKI2luY2x1ZGUgPGxpYmtlcm4vbGlia2Vybi5oPgojZWxzZQojaW5jbHVkZSA8c3RkaW8uaD4KI2VuZGlmCiNpbmNsdWRlIDxzdHJpbmcuaD4KCiNkZWZpbmUgU0hFTkdfRlBfU1VQUExZX05BTUUgICAgImxkb2I5IgojZGVmaW5lIFNIRU5HX0ZQX1NVUFBMWV9NViAgICAgIDMzMDB1ICAgLyogZHRiby5pbWcgZW50cnkgNDcgL2ZyYWdtZW50QDMyOiAweDMyNWFhMCB1ViAqLwojZGVmaW5lIFNIRU5HX0ZQX1NVUFBMWV9NT0RFICAgIDd1ICAgICAgLyogUlBNaCBMRE8gSFBNICovCiNkZWZpbmUgU0hFTkdfRlBfR1BJT19JUlEgICAgICAgNDB1ICAgICAvKiBkdGJvLmltZyBlbnRyeSA0NzogZnBjLGdwaW9faXJxID0gPCZ0bG1tIDB4MjggMD4gKi8KI2RlZmluZSBTSEVOR19GUF9HUElPX1JFU0VUICAgICA0MXUgICAgIC8qIGR0Ym8uaW1nIGVudHJ5IDQ3OiBmcGMsZ3Bpb19yc3QgPSA8JnRsbW0gMHgyOSAwPiAqLwojZGVmaW5lIFNIRU5HX0ZQX1BPV0VSX1NFVFRMRV9NUyAzdQojZGVmaW5lIFNIRU5HX0ZQX1JFU0VUX0xPV19NUyAgICAzdQojZGVmaW5lIFNIRU5HX0ZQX1JFU0VUX0hJR0hfTVMgICAzdQojZGVmaW5lIFNIRU5HX0ZQX0lSUV9ERUJPVU5DRV9NUyAyMHUKCmVudW0gewogICAgU2hlbmdGcFN0YWdlT2ZmID0gMCwKICAgIFNoZW5nRnBTdGFnZVJhaWxSZWFkeSA9IDEsCiAgICBTaGVuZ0ZwU3RhZ2VQaW5zUmVhZHkgPSAyLAogICAgU2hlbmdGcFN0YWdlUmVzZXREb25lID0gMywKICAgIFNoZW5nRnBTdGFnZVJlYWR5ID0gNCwKfTsKCmVudW0gewogICAgU2hlbmdGcFFzZWVJZGxlID0gMCwKICAgIFNoZW5nRnBRc2VlU2htUmVhZHkgPSAxLAogICAgU2hlbmdGcFFzZWVDbGllbnRFbnYgPSAyLAogICAgU2hlbmdGcFFzZWVMb2FkZXJSZWFkeSA9IDMsCiAgICBTaGVuZ0ZwUXNlZUZ3TWlzc2luZyA9IDQsCiAgICBTaGVuZ0ZwUXNlZVRhTG9hZGVkID0gNSwKICAgIFNoZW5nRnBRc2VlQ21kUmVhZHkgPSA2LAogICAgU2hlbmdGcFFzZWVTZW5zb3JJbml0ID0gNywKfTsKCi8qIGZwY3NoZW5nLm1ibiBRU0VFIGNvbW1hbmQgcm91dGVyIHByb3RvY29sICh2ZXJpZmllZCBmcm9tIHN0b2NrIGZwY3NoZW5nLm1ibiBQVF9MT0FEIzEgZGlzYXNzZW1ibHkpOgogKiAgIE91dGVyIHNlbmRfcmVxICgxMiBieXRlcyk6IHVpbnQzMl90IHNpemUgKDw9IDB4MTAwMDAwKSArIHVpbnQ2NF90IHNobV9wYWRkcgogKiAgIE91dGVyIHNlbmRfcnNwICg0IGJ5dGVzKTogIGludDMyX3QgIHRhX3N0YXR1cyAoMCA9PSBPSykKICogICBJbm5lciBTSE0gcGF5bG9hZDogICAgICAgICB1aW50MzJfdCB0YXJnZXRfaWQgKCsweDAwKSwgdWludDMyX3QgY21kX2lkICgrMHgwNCksIG1vZHVsZS1zcGVjaWZpYyBmaWVsZHMuICovCiNkZWZpbmUgU0hFTkdfRlBfUVNFRV9SRVFfQllURVMgICAgIDEydQojZGVmaW5lIFNIRU5HX0ZQX1FTRUVfUlNQX0JZVEVTICAgICA0dQojZGVmaW5lIFNIRU5HX0ZQX1FTRUVfQ01EX0JVRl9CWVRFUyA0MDk2dQojZGVmaW5lIFNIRU5HX0ZQX0NUTF9OQU1FICAgICAgICAgICAib3JnLnVuaXhudS5maW5nZXJwcmludCIKI2RlZmluZSBTSEVOR19GUF9DVExfVkVSU0lPTiAgICAgICAgMXUKI2RlZmluZSBTSEVOR19GUF9DVExfR0VUX1NUQVRVUyAgICAgMQojZGVmaW5lIFNIRU5HX0ZQX0NUTF9SRVNFVCAgICAgICAgICAyCiNkZWZpbmUgU0hFTkdfRlBfQ1RMX0xPQURfS00gICAgICAgIDMKI2RlZmluZSBTSEVOR19GUF9DVExfU0VMRUNUX1RBICAgICAgNAojZGVmaW5lIFNIRU5HX0ZQX0NUTF9CSU9fVU5MT0NLRUQgICA1CiNkZWZpbmUgU0hFTkdfRlBfVEFfU0VMX0ZQQyAgICAgICAgIDB1CiNkZWZpbmUgU0hFTkdfRlBfVEFfU0VMX0tNICAgICAgICAgIDF1CiNkZWZpbmUgU0hFTkdfRlBfQ1RMX01JTl9DTURfQllURVMgIDR1CiNkZWZpbmUgU0hFTkdfRlBfQ1RMX01BWF9DTURfQllURVMgICgyNTZ1ICogMTAyNHUpCiNkZWZpbmUgU0hFTkdfRlBfS01fTUFYX0NNRF9CWVRFUyAgICg2NHUgKiAxMDI0dSkKI2RlZmluZSBTSEVOR19GUF9DVExfUkVRX0hEUl9CWVRFUyAgNHUKI2RlZmluZSBTSEVOR19GUF9DVExfUlNQX0hEUl9CWVRFUyAgOHUKI2RlZmluZSBTSEVOR19GUF9DVExfQUNNX01BVENIICAgICAgNgoKI2RlZmluZSBTSEVOR19GUF9BQ01fTUFYX0NUWCAgICAgICAgMjU2dQojZGVmaW5lIFNIRU5HX0ZQX0FDTV9DUkVEX1RZUEVfQklPTUVUUllfTUFUQ0hFRCAzdQojZGVmaW5lIFNIRU5HX0ZQX0FDTV9CSU9fRkxBR19UT1VDSElEIDB4MDR1CiNkZWZpbmUgU0hFTkdfRlBfQUNNX1NDT1BFX0NPTlRFWFQgIDF1CiNkZWZpbmUgU0hFTkdfRlBfQUNNX1BST1BfQklPX0ZMQUdTIDB4MDA2NXUKI2RlZmluZSBTSEVOR19GUF9BQ01fUFJPUF9LRVlCQUdfVVVJRCAweDAwNjR1CiNkZWZpbmUgU0hFTkdfRlBfQUNNX1BST1BfQklPX0lERU5USVRZX1VVSUQgMHgwMTJDdQojZGVmaW5lIFNIRU5HX0ZQX0FDTV9QUk9QX0JJT19EQl9IQVNIIDB4MDEyRHUKI2RlZmluZSBTSEVOR19GUF9BQ01fUFJPUF9CSU9fQ0FUQUNPTUJfVVVJRCAweDAxMkV1CiNkZWZpbmUgU0hFTkdfRlBfQUNNX1BST1BfQklPX1VTRVJfSUQgMHgwMTMxdQoKdHlwZWRlZiBzdHJ1Y3QgewogICAgdWludDMyX3QgdXNlcl9pZDsKICAgIHVpbnQzMl90IGFjbV9zY29wZTsKICAgIHVpbnQzMl90IGFjbV9jb250ZXh0X2xlbjsKICAgIHVpbnQ4X3QgYWNtX2NvbnRleHRbU0hFTkdfRlBfQUNNX01BWF9DVFhdOwogICAgdWludDhfdCBpZGVudGl0eV91dWlkWzE2XTsKICAgIHVpbnQ4X3QgY2F0YWNvbWJfdXVpZFsxNl07CiAgICB1aW50OF90IGRiX2hhc2hbMzJdOwogICAgdWludDhfdCBrZXliYWdfdXVpZFsxNl07Cn0gU2hlbmdGcEFjbU1hdGNoOwoKI2RlZmluZSBTSEVOR19GUF9UQV9UQVJHRVRfREIgICAgICAgNHUKI2RlZmluZSBTSEVOR19GUF9UQV9UQVJHRVRfVEVTVCAgICAgNXUKI2RlZmluZSBTSEVOR19GUF9UQV9UQVJHRVRfU0VOU09SICAgMTB1IC8qIDB4MGE6IGZwY190YV9zZW5zb3JfbW9kdWxlICovCiNkZWZpbmUgU0hFTkdfRlBfVEFfVEFSR0VUX0JJTyAgICAgIDExdSAvKiAweDBiOiBmcGNfdGFfYmlvX21vZHVsZSAqLwojZGVmaW5lIFNIRU5HX0ZQX1RBX1RBUkdFVF9DT01NT04gICAxMnUgLyogMHgwYzogZnBjX3RhX2NvbW1vbl9tb2R1bGUgKi8KCiNkZWZpbmUgU0hFTkdfRlBfVEFfQ09NTU9OX1BJTkcgICAgIDB1CiNkZWZpbmUgU0hFTkdfRlBfVEFfQ09NTU9OX0dFVF9WRVIgIDF1CiNkZWZpbmUgU0hFTkdfRlBfVEFfQ09NTU9OX1ZFUl9TSVpFIDB4NDIwdQojZGVmaW5lIFNIRU5HX0ZQX1RBX0NPTU1PTl9WRVJfTUFYICAweDQwMHUKCiNkZWZpbmUgU0hFTkdfRlBfVEFfU0VOU09SX0lOSVQgICAgICAgICAgICAgMHUKI2RlZmluZSBTSEVOR19GUF9UQV9TRU5TT1JfQ0hFQ0tfTE9TVCAgICAgICAxdQojZGVmaW5lIFNIRU5HX0ZQX1RBX1NFTlNPUl9MT1NUX1dBS0VVUCAgICAgIDJ1CiNkZWZpbmUgU0hFTkdfRlBfVEFfU0VOU09SX1dBS0VVUF9TRVRVUCAgICAgM3UKI2RlZmluZSBTSEVOR19GUF9UQV9TRU5TT1JfQ0FQVFVSRV9JTUFHRSAgICA0dQojZGVmaW5lIFNIRU5HX0ZQX1RBX1NFTlNPUl9ERUVQX1NMRUVQICAgICAgIDV1CiNkZWZpbmUgU0hFTkdfRlBfVEFfU0VOU09SX0dFVF9PVFBfSU5GTyAgICAgNnUKI2RlZmluZSBTSEVOR19GUF9UQV9TRU5TT1JfUVVBTElGWV9JTlQgICAgICAxMXUKI2RlZmluZSBTSEVOR19GUF9UQV9TRU5TT1JfTUlOX1NJWkUgICAgICAgICAweDgwdQoKI2RlZmluZSBTSEVOR19GUF9UQV9CSU9fSU5JVCAgICAgICAgICAgICAgICAwdQojZGVmaW5lIFNIRU5HX0ZQX1RBX0JJT19CRUdJTl9FTlJPTEwgICAgICAgIDF1CiNkZWZpbmUgU0hFTkdfRlBfVEFfQklPX0VOUk9MTCAgICAgICAgICAgICAgMnUKI2RlZmluZSBTSEVOR19GUF9UQV9CSU9fRU5EX0VOUk9MTCAgICAgICAgICAzdQojZGVmaW5lIFNIRU5HX0ZQX1RBX0JJT19JREVOVElGWSAgICAgICAgICAgIDR1CiNkZWZpbmUgU0hFTkdfRlBfVEFfQklPX0lERU5USUZZX1VQREFURSAgICAgNXUKI2RlZmluZSBTSEVOR19GUF9UQV9CSU9fREJfUkVDUkVBVEUgICAgICAgICA3dQojZGVmaW5lIFNIRU5HX0ZQX1RBX0JJT19ERUxFVEVfRlAgICAgICAgICAgIDl1CiNkZWZpbmUgU0hFTkdfRlBfVEFfQklPX1NUT1JFX0lORElDRVMgICAgICAgMTB1CiNkZWZpbmUgU0hFTkdfRlBfVEFfQklPX0dFVF9EQl9JRCAgICAgICAgICAgMTF1CiNkZWZpbmUgU0hFTkdfRlBfVEFfQklPX0dFVF9BTExfVEVNUExBVEVTICAgMjB1CiNkZWZpbmUgU0hFTkdfRlBfVEFfQklPX0JFR0lOX0lERU5USUZZICAgICAgMjF1CiNkZWZpbmUgU0hFTkdfRlBfVEFfQklPX01JTl9TSVpFICAgICAgICAgICAgMHg4MHUKCiNkZWZpbmUgU0hFTkdfRlBfVEFfREJfR0VUX1dSQVBQRURfU0laRSAgICAgNnUKI2RlZmluZSBTSEVOR19GUF9UQV9EQl9NSU5fU0laRSAgICAgICAgICAgICAweDgwdQoKZW51bSB7CiAgICBTaGVuZ0ZwT3BSYWlsT24gPSAxLAogICAgU2hlbmdGcE9wUmFpbE9mZiA9IDIsCiAgICBTaGVuZ0ZwT3BSZXNldExvdyA9IDMsCiAgICBTaGVuZ0ZwT3BSZXNldEhpZ2ggPSA0LAogICAgU2hlbmdGcE9wRGVsYXlNcyA9IDUsCiAgICBTaGVuZ0ZwT3BSZWFkSXJxID0gNiwKfTsKCnR5cGVkZWYgc3RydWN0IHsKICAgIHVpbnQ4X3Qgb3A7CiAgICB1aW50MzJfdCBhcmc7Cn0gU2hlbmdGcFN0ZXA7Cgp0eXBlZGVmIHN0cnVjdCB7CiAgICBpbnQzMl90IHN0YWdlOwogICAgdWludDMyX3QgcG93ZXJlZDsKICAgIHVpbnQzMl90IHJlc2V0X2NvdW50OwogICAgdWludDMyX3QgaXJxX2xldmVsOwogICAgdWludDMyX3QgaXJxX2VkZ2VzOwogICAgdWludDMyX3QgbGFzdF9lcnJvcjsKICAgIHVpbnQ2NF90IGxhc3RfaXJxX21zOwogICAgaW50MzJfdCBxc2VlX3N0YWdlOwogICAgaW50MzJfdCBxc2VlX2VycjsKICAgIHVpbnQzMl90IHFzZWVfcmVzOwogICAgdWludDMyX3QgcXNlZV90YV9vYmo7CiAgICB1aW50MzJfdCBxc2VlX2Z3X2J5dGVzOwogICAgaW50MzJfdCB0YV92ZXJfcmM7CiAgICBpbnQzMl90IHRhX3NlbnNvcl9yYzsKICAgIGNoYXIgdGFfdmVyWzQ4XTsKfSBTaGVuZ0ZwU3RhdGU7Cgp0eXBlZGVmIHN0cnVjdCB7CiAgICB1aW50MzJfdCB2ZXJzaW9uOwogICAgaW50MzJfdCBzdGFnZTsKICAgIGludDMyX3QgcXNlZV9zdGFnZTsKICAgIHVpbnQzMl90IHBvd2VyZWQ7CiAgICB1aW50MzJfdCByZXNldF9jb3VudDsKICAgIHVpbnQzMl90IGlycV9sZXZlbDsKICAgIHVpbnQzMl90IGlycV9lZGdlczsKICAgIHVpbnQzMl90IGxhc3RfZXJyb3I7CiAgICBpbnQzMl90IHFzZWVfZXJyOwogICAgdWludDMyX3QgcXNlZV9yZXM7CiAgICB1aW50MzJfdCBxc2VlX3RhX29iajsKICAgIHVpbnQzMl90IHFzZWVfZndfYnl0ZXM7CiAgICBpbnQzMl90IHRhX3Zlcl9yYzsKICAgIGludDMyX3QgdGFfc2Vuc29yX3JjOwogICAgdWludDMyX3QgY21kX2J1Zl9ieXRlczsKICAgIHVpbnQzMl90IHJlc2VydmVkOwogICAgY2hhciB0YV92ZXJbNDhdOwp9IFNoZW5nRnBDdGxTdGF0dXM7Cgp0eXBlZGVmIHN0cnVjdCB7CiAgICB2b2lkICpjdHg7CiAgICBpbnQgKCpyYWlsX3NldCkodm9pZCAqY3R4LCB1aW50MzJfdCBtdiwgdWludDMyX3QgZW5hYmxlKTsKICAgIGludCAoKnJlc2V0X3NldCkodm9pZCAqY3R4LCB1aW50MzJfdCBoaWdoKTsKICAgIGludCAoKmlycV9yZWFkKSh2b2lkICpjdHgsIHVpbnQzMl90ICpsZXZlbCk7CiAgICB2b2lkICgqZGVsYXlfbXMpKHZvaWQgKmN0eCwgdWludDMyX3QgbXMpOwp9IFNoZW5nRnBJbzsKCnN0YXRpYyBpbmxpbmUgdm9pZCBzaGVuZ19mcF9wdXRfbGUzMih1aW50OF90ICpkc3QsIHVpbnQzMl90IHYpCnsKICAgIGRzdFswXSA9ICh1aW50OF90KSh2ICYgMHhmZnUpOwogICAgZHN0WzFdID0gKHVpbnQ4X3QpKCh2ID4+IDgpICYgMHhmZnUpOwogICAgZHN0WzJdID0gKHVpbnQ4X3QpKCh2ID4+IDE2KSAmIDB4ZmZ1KTsKICAgIGRzdFszXSA9ICh1aW50OF90KSgodiA+PiAyNCkgJiAweGZmdSk7Cn0KCnN0YXRpYyBpbmxpbmUgdWludDMyX3Qgc2hlbmdfZnBfZ2V0X2xlMzIoY29uc3QgdWludDhfdCAqc3JjKQp7CiAgICByZXR1cm4gKHVpbnQzMl90KXNyY1swXSB8ICgodWludDMyX3Qpc3JjWzFdIDw8IDgpIHwgKCh1aW50MzJfdClzcmNbMl0gPDwgMTYpIHwgKCh1aW50MzJfdClzcmNbM10gPDwgMjQpOwp9CgpzdGF0aWMgaW5saW5lIHZvaWQgc2hlbmdfZnBfcGFja19xc2VlX3JlcSh1aW50OF90IG91dFtTSEVOR19GUF9RU0VFX1JFUV9CWVRFU10sIHVpbnQzMl90IHNpemUsIHVpbnQ2NF90IHNobV9wYWRkcikKewogICAgc2hlbmdfZnBfcHV0X2xlMzIob3V0ICsgMCwgc2l6ZSk7CiAgICBzaGVuZ19mcF9wdXRfbGUzMihvdXQgKyA0LCAodWludDMyX3QpKHNobV9wYWRkciAmIDB4ZmZmZmZmZmZVTEwpKTsKICAgIHNoZW5nX2ZwX3B1dF9sZTMyKG91dCArIDgsICh1aW50MzJfdCkoc2htX3BhZGRyID4+IDMyKSk7Cn0KCnN0YXRpYyBpbmxpbmUgdWludDMyX3Qgc2hlbmdfZnBfcGFja190YV9jbWQodWludDhfdCAqYnVmLCB1aW50MzJfdCBjYXAsIHVpbnQzMl90IHRhcmdldCwgdWludDMyX3QgY21kLCB1aW50MzJfdCBzaXplKQp7CiAgICBpZiAoIWJ1ZiB8fCBzaXplIDwgU0hFTkdfRlBfQ1RMX01JTl9DTURfQllURVMgfHwgc2l6ZSA+IGNhcCkgcmV0dXJuIDA7CiAgICBtZW1zZXQoYnVmLCAwLCBzaXplKTsKICAgIHNoZW5nX2ZwX3B1dF9sZTMyKGJ1ZiArIDB4MDAsIHRhcmdldCk7CiAgICBzaGVuZ19mcF9wdXRfbGUzMihidWYgKyAweDA0LCBjbWQpOwogICAgcmV0dXJuIHNpemU7Cn0KCnN0YXRpYyBpbmxpbmUgdWludDMyX3Qgc2hlbmdfZnBfcGFja190YV9jb21tb25fdmVyKHVpbnQ4X3QgKmJ1ZiwgdWludDMyX3QgY2FwKQp7CiAgICBpZiAoIXNoZW5nX2ZwX3BhY2tfdGFfY21kKGJ1ZiwgY2FwLCBTSEVOR19GUF9UQV9UQVJHRVRfQ09NTU9OLCBTSEVOR19GUF9UQV9DT01NT05fR0VUX1ZFUiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgU0hFTkdfRlBfVEFfQ09NTU9OX1ZFUl9TSVpFKSkKICAgICAgICByZXR1cm4gMDsKICAgIHNoZW5nX2ZwX3B1dF9sZTMyKGJ1ZiArIDB4MWMsIFNIRU5HX0ZQX1RBX0NPTU1PTl9WRVJfTUFYKTsKICAgIHJldHVybiBTSEVOR19GUF9UQV9DT01NT05fVkVSX1NJWkU7Cn0KCnN0YXRpYyBpbmxpbmUgdWludDMyX3Qgc2hlbmdfZnBfcGFja190YV9zZW5zb3JfaW5pdCh1aW50OF90ICpidWYsIHVpbnQzMl90IGNhcCkKewogICAgcmV0dXJuIHNoZW5nX2ZwX3BhY2tfdGFfY21kKGJ1ZiwgY2FwLCBTSEVOR19GUF9UQV9UQVJHRVRfU0VOU09SLCBTSEVOR19GUF9UQV9TRU5TT1JfSU5JVCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBTSEVOR19GUF9UQV9TRU5TT1JfTUlOX1NJWkUpOwp9CgpzdGF0aWMgaW5saW5lIGludCBzaGVuZ19mcF9jdGxfcGFyc2VfcmVxKGNvbnN0IHVpbnQ4X3QgKmhkciwgc2l6ZV90IGZyYW1lX2xlbiwgdWludDMyX3QgbWF4X2NtZF9ieXRlcywKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB1aW50MzJfdCAqcGF5bG9hZF9sZW5fb3V0KQp7CiAgICBpZiAoIWhkciB8fCAhcGF5bG9hZF9sZW5fb3V0IHx8IGZyYW1lX2xlbiA8IFNIRU5HX0ZQX0NUTF9SRVFfSERSX0JZVEVTKSByZXR1cm4gLTE7CiAgICBjb25zdCB1aW50MzJfdCBwYXlsb2FkX2xlbiA9IHNoZW5nX2ZwX2dldF9sZTMyKGhkcik7CiAgICBpZiAocGF5bG9hZF9sZW4gPCBTSEVOR19GUF9DVExfTUlOX0NNRF9CWVRFUyB8fCBwYXlsb2FkX2xlbiA+IG1heF9jbWRfYnl0ZXMpIHJldHVybiAtMTsKICAgIGlmIChmcmFtZV9sZW4gIT0gKHNpemVfdClTSEVOR19GUF9DVExfUkVRX0hEUl9CWVRFUyArIChzaXplX3QpcGF5bG9hZF9sZW4pIHJldHVybiAtMTsKICAgICpwYXlsb2FkX2xlbl9vdXQgPSBwYXlsb2FkX2xlbjsKICAgIHJldHVybiAwOwp9CgpzdGF0aWMgaW5saW5lIHZvaWQgc2hlbmdfZnBfY3RsX3BhY2tfcnNwX2hkcih1aW50OF90IG91dFtTSEVOR19GUF9DVExfUlNQX0hEUl9CWVRFU10sIGludDMyX3QgdGFfc3RhdHVzLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB1aW50MzJfdCBwYXlsb2FkX2xlbikKewogICAgc2hlbmdfZnBfcHV0X2xlMzIob3V0ICsgMCwgKHVpbnQzMl90KXRhX3N0YXR1cyk7CiAgICBzaGVuZ19mcF9wdXRfbGUzMihvdXQgKyA0LCBwYXlsb2FkX2xlbik7Cn0KCnN0YXRpYyBpbmxpbmUgaW50IHNoZW5nX2ZwX2N0bF9wYXJzZV9yc3BfaGRyKGNvbnN0IHVpbnQ4X3QgKmhkciwgc2l6ZV90IGZyYW1lX2xlbiwgaW50MzJfdCAqdGFfc3RhdHVzX291dCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdWludDMyX3QgKnBheWxvYWRfbGVuX291dCkKewogICAgaWYgKCFoZHIgfHwgIXRhX3N0YXR1c19vdXQgfHwgIXBheWxvYWRfbGVuX291dCB8fCBmcmFtZV9sZW4gPCBTSEVOR19GUF9DVExfUlNQX0hEUl9CWVRFUykgcmV0dXJuIC0xOwogICAgY29uc3QgaW50MzJfdCBzdGF0dXMgPSAoaW50MzJfdClzaGVuZ19mcF9nZXRfbGUzMihoZHIgKyAwKTsKICAgIGNvbnN0IHVpbnQzMl90IHBheWxvYWRfbGVuID0gc2hlbmdfZnBfZ2V0X2xlMzIoaGRyICsgNCk7CiAgICBpZiAoZnJhbWVfbGVuICE9IChzaXplX3QpU0hFTkdfRlBfQ1RMX1JTUF9IRFJfQllURVMgKyAoc2l6ZV90KXBheWxvYWRfbGVuKSByZXR1cm4gLTE7CiAgICAqdGFfc3RhdHVzX291dCA9IHN0YXR1czsKICAgICpwYXlsb2FkX2xlbl9vdXQgPSBwYXlsb2FkX2xlbjsKICAgIHJldHVybiAwOwp9CgpzdGF0aWMgaW5saW5lIHZvaWQgc2hlbmdfZnBfZmlsbF9jdGxfc3RhdHVzKGNvbnN0IFNoZW5nRnBTdGF0ZSAqc3QsIHVpbnQzMl90IGNtZF9idWZfYnl0ZXMsIFNoZW5nRnBDdGxTdGF0dXMgKm91dCkKewogICAgaWYgKCFvdXQpIHJldHVybjsKICAgIG1lbXNldChvdXQsIDAsIHNpemVvZigqb3V0KSk7CiAgICBvdXQtPnZlcnNpb24gPSBTSEVOR19GUF9DVExfVkVSU0lPTjsKICAgIGlmICghc3QpIHJldHVybjsKICAgIG91dC0+c3RhZ2UgPSBzdC0+c3RhZ2U7CiAgICBvdXQtPnFzZWVfc3RhZ2UgPSBzdC0+cXNlZV9zdGFnZTsKICAgIG91dC0+cG93ZXJlZCA9IHN0LT5wb3dlcmVkOwogICAgb3V0LT5yZXNldF9jb3VudCA9IHN0LT5yZXNldF9jb3VudDsKICAgIG91dC0+aXJxX2xldmVsID0gc3QtPmlycV9sZXZlbDsKICAgIG91dC0+aXJxX2VkZ2VzID0gc3QtPmlycV9lZGdlczsKICAgIG91dC0+bGFzdF9lcnJvciA9IHN0LT5sYXN0X2Vycm9yOwogICAgb3V0LT5xc2VlX2VyciA9IHN0LT5xc2VlX2VycjsKICAgIG91dC0+cXNlZV9yZXMgPSBzdC0+cXNlZV9yZXM7CiAgICBvdXQtPnFzZWVfdGFfb2JqID0gc3QtPnFzZWVfdGFfb2JqOwogICAgb3V0LT5xc2VlX2Z3X2J5dGVzID0gc3QtPnFzZWVfZndfYnl0ZXM7CiAgICBvdXQtPnRhX3Zlcl9yYyA9IHN0LT50YV92ZXJfcmM7CiAgICBvdXQtPnRhX3NlbnNvcl9yYyA9IHN0LT50YV9zZW5zb3JfcmM7CiAgICBvdXQtPmNtZF9idWZfYnl0ZXMgPSBjbWRfYnVmX2J5dGVzOwogICAgbWVtY3B5KG91dC0+dGFfdmVyLCBzdC0+dGFfdmVyLCBzaXplb2Yob3V0LT50YV92ZXIpKTsKICAgIG91dC0+dGFfdmVyW3NpemVvZihvdXQtPnRhX3ZlcikgLSAxXSA9ICdcMCc7Cn0KCnN0YXRpYyBpbmxpbmUgc2l6ZV90IHNoZW5nX2ZwX3BhcnNlX3RhX2NvbW1vbl92ZXIoY29uc3QgdWludDhfdCAqYnVmLCB1aW50MzJfdCBjYXAsIGNoYXIgKm91dCwgc2l6ZV90IG91dF9jYXApCnsKICAgIGlmICghb3V0IHx8IG91dF9jYXAgPT0gMCkgcmV0dXJuIDA7CiAgICBvdXRbMF0gPSAnXDAnOwogICAgaWYgKCFidWYgfHwgY2FwIDwgU0hFTkdfRlBfVEFfQ09NTU9OX1ZFUl9TSVpFKSByZXR1cm4gMDsKICAgIHVpbnQzMl90IHJhd19sZW4gPSBzaGVuZ19mcF9nZXRfbGUzMihidWYgKyAweDFjKTsKICAgIGlmIChyYXdfbGVuID4gU0hFTkdfRlBfVEFfQ09NTU9OX1ZFUl9NQVgpIHJhd19sZW4gPSBTSEVOR19GUF9UQV9DT01NT05fVkVSX01BWDsKICAgIHNpemVfdCB3ID0gMDsKICAgIGZvciAodWludDMyX3QgaSA9IDA7IGkgPCByYXdfbGVuICYmIHcgKyAxIDwgb3V0X2NhcDsgKytpKSB7CiAgICAgICAgY29uc3QgdWludDhfdCBjID0gYnVmWzB4MjAgKyBpXTsKICAgICAgICBpZiAoYyA9PSAwKSBicmVhazsKICAgICAgICBpZiAoYyA+PSAweDIwICYmIGMgPCAweDdmKSBvdXRbdysrXSA9IChjaGFyKWM7CiAgICB9CiAgICBvdXRbd10gPSAnXDAnOwogICAgcmV0dXJuIHc7Cn0KCnN0YXRpYyBpbmxpbmUgdW5zaWduZWQgc2hlbmdfZnBfcG93ZXJfb25fcHJvZ3JhbShTaGVuZ0ZwU3RlcCBvdXRbOF0pCnsKICAgIHVuc2lnbmVkIG4gPSAwOwogICAgb3V0W24rK10gPSAoU2hlbmdGcFN0ZXApe1NoZW5nRnBPcFJlc2V0TG93LCAwfTsKICAgIG91dFtuKytdID0gKFNoZW5nRnBTdGVwKXtTaGVuZ0ZwT3BSYWlsT24sIFNIRU5HX0ZQX1NVUFBMWV9NVn07CiAgICBvdXRbbisrXSA9IChTaGVuZ0ZwU3RlcCl7U2hlbmdGcE9wRGVsYXlNcywgU0hFTkdfRlBfUE9XRVJfU0VUVExFX01TfTsKICAgIG91dFtuKytdID0gKFNoZW5nRnBTdGVwKXtTaGVuZ0ZwT3BSZXNldExvdywgMH07CiAgICBvdXRbbisrXSA9IChTaGVuZ0ZwU3RlcCl7U2hlbmdGcE9wRGVsYXlNcywgU0hFTkdfRlBfUkVTRVRfTE9XX01TfTsKICAgIG91dFtuKytdID0gKFNoZW5nRnBTdGVwKXtTaGVuZ0ZwT3BSZXNldEhpZ2gsIDB9OwogICAgb3V0W24rK10gPSAoU2hlbmdGcFN0ZXApe1NoZW5nRnBPcERlbGF5TXMsIFNIRU5HX0ZQX1JFU0VUX0hJR0hfTVN9OwogICAgb3V0W24rK10gPSAoU2hlbmdGcFN0ZXApe1NoZW5nRnBPcFJlYWRJcnEsIDB9OwogICAgcmV0dXJuIG47Cn0KCnN0YXRpYyBpbmxpbmUgdW5zaWduZWQgc2hlbmdfZnBfcG93ZXJfb2ZmX3Byb2dyYW0oU2hlbmdGcFN0ZXAgb3V0WzNdKQp7CiAgICB1bnNpZ25lZCBuID0gMDsKICAgIG91dFtuKytdID0gKFNoZW5nRnBTdGVwKXtTaGVuZ0ZwT3BSZXNldExvdywgMH07CiAgICBvdXRbbisrXSA9IChTaGVuZ0ZwU3RlcCl7U2hlbmdGcE9wRGVsYXlNcywgMX07CiAgICBvdXRbbisrXSA9IChTaGVuZ0ZwU3RlcCl7U2hlbmdGcE9wUmFpbE9mZiwgMH07CiAgICByZXR1cm4gbjsKfQoKc3RhdGljIGlubGluZSBpbnQgc2hlbmdfZnBfcnVuKGNvbnN0IFNoZW5nRnBJbyAqaW8sIFNoZW5nRnBTdGF0ZSAqc3QsIGNvbnN0IFNoZW5nRnBTdGVwICpzdGVwcywgdW5zaWduZWQgY291bnQpCnsKICAgIGlmICghaW8gfHwgIXN0IHx8ICFzdGVwcyB8fCAhaW8tPnJhaWxfc2V0IHx8ICFpby0+cmVzZXRfc2V0IHx8ICFpby0+aXJxX3JlYWQgfHwgIWlvLT5kZWxheV9tcykgcmV0dXJuIC0xOwogICAgZm9yICh1bnNpZ25lZCBpID0gMDsgaSA8IGNvdW50OyArK2kpIHsKICAgICAgICBpbnQgcmMgPSAwOwogICAgICAgIHN3aXRjaCAoc3RlcHNbaV0ub3ApIHsKICAgICAgICBjYXNlIFNoZW5nRnBPcFJhaWxPbjoKICAgICAgICAgICAgcmMgPSBpby0+cmFpbF9zZXQoaW8tPmN0eCwgc3RlcHNbaV0uYXJnLCAxKTsKICAgICAgICAgICAgaWYgKCFyYykgeyBzdC0+cG93ZXJlZCA9IDE7IHN0LT5zdGFnZSA9IFNoZW5nRnBTdGFnZVJhaWxSZWFkeTsgfQogICAgICAgICAgICBicmVhazsKICAgICAgICBjYXNlIFNoZW5nRnBPcFJhaWxPZmY6CiAgICAgICAgICAgIHJjID0gaW8tPnJhaWxfc2V0KGlvLT5jdHgsIDAsIDApOwogICAgICAgICAgICBpZiAoIXJjKSB7IHN0LT5wb3dlcmVkID0gMDsgc3QtPnN0YWdlID0gU2hlbmdGcFN0YWdlT2ZmOyB9CiAgICAgICAgICAgIGJyZWFrOwogICAgICAgIGNhc2UgU2hlbmdGcE9wUmVzZXRMb3c6CiAgICAgICAgICAgIHJjID0gaW8tPnJlc2V0X3NldChpby0+Y3R4LCAwKTsKICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgY2FzZSBTaGVuZ0ZwT3BSZXNldEhpZ2g6CiAgICAgICAgICAgIHJjID0gaW8tPnJlc2V0X3NldChpby0+Y3R4LCAxKTsKICAgICAgICAgICAgaWYgKCFyYykgeyBzdC0+cmVzZXRfY291bnQrKzsgc3QtPnN0YWdlID0gU2hlbmdGcFN0YWdlUmVzZXREb25lOyB9CiAgICAgICAgICAgIGJyZWFrOwogICAgICAgIGNhc2UgU2hlbmdGcE9wRGVsYXlNczoKICAgICAgICAgICAgaW8tPmRlbGF5X21zKGlvLT5jdHgsIHN0ZXBzW2ldLmFyZyk7CiAgICAgICAgICAgIGJyZWFrOwogICAgICAgIGNhc2UgU2hlbmdGcE9wUmVhZElycTogewogICAgICAgICAgICB1aW50MzJfdCBsdmwgPSAwOwogICAgICAgICAgICByYyA9IGlvLT5pcnFfcmVhZChpby0+Y3R4LCAmbHZsKTsKICAgICAgICAgICAgaWYgKCFyYykgeyBzdC0+aXJxX2xldmVsID0gbHZsID8gMXUgOiAwdTsgc3QtPnN0YWdlID0gU2hlbmdGcFN0YWdlUmVhZHk7IH0KICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgfQogICAgICAgIGRlZmF1bHQ6CiAgICAgICAgICAgIHJldHVybiAtMTsKICAgICAgICB9CiAgICAgICAgaWYgKHJjKSB7CiAgICAgICAgICAgIHN0LT5sYXN0X2Vycm9yID0gKHVpbnQzMl90KShpICsgMXUpOwogICAgICAgICAgICBpZiAoc3QtPnBvd2VyZWQpIHsKICAgICAgICAgICAgICAgICh2b2lkKWlvLT5yZXNldF9zZXQoaW8tPmN0eCwgMCk7CiAgICAgICAgICAgICAgICAodm9pZClpby0+cmFpbF9zZXQoaW8tPmN0eCwgMCwgMCk7CiAgICAgICAgICAgICAgICBzdC0+cG93ZXJlZCA9IDA7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgc3QtPnN0YWdlID0gLShpbnQzMl90KShpICsgMXUpOwogICAgICAgICAgICByZXR1cm4gcmM7CiAgICAgICAgfQogICAgfQogICAgcmV0dXJuIDA7Cn0KCi8qIE9ic2VydmUgcG9sbGVkIG9yIGludGVycnVwdC1kcml2ZW4gSVJRIHBpbiB0cmFuc2l0aW9ucyB3aXRoIGJvdW5kZWQgZGVib3VuY2UuIFJldHVybnMgMSBvbiBhIG5ldyByaXNpbmcgZWRnZS4gKi8Kc3RhdGljIGlubGluZSBpbnQgc2hlbmdfZnBfb2JzZXJ2ZV9pcnEoU2hlbmdGcFN0YXRlICpzdCwgdWludDMyX3QgcmF3X2xldmVsLCB1aW50NjRfdCBub3dfbXMpCnsKICAgIGlmICghc3QgfHwgc3QtPnN0YWdlICE9IFNoZW5nRnBTdGFnZVJlYWR5KSByZXR1cm4gMDsKICAgIGNvbnN0IHVpbnQzMl90IGxldmVsID0gcmF3X2xldmVsID8gMXUgOiAwdTsKICAgIGNvbnN0IHVpbnQzMl90IHByZXYgPSBzdC0+aXJxX2xldmVsOwogICAgc3QtPmlycV9sZXZlbCA9IGxldmVsOwogICAgaWYgKCFwcmV2ICYmIGxldmVsKSB7CiAgICAgICAgaWYgKCFzdC0+bGFzdF9pcnFfbXMgfHwgbm93X21zID49IHN0LT5sYXN0X2lycV9tcyArIFNIRU5HX0ZQX0lSUV9ERUJPVU5DRV9NUykgewogICAgICAgICAgICBzdC0+aXJxX2VkZ2VzKys7CiAgICAgICAgICAgIHN0LT5sYXN0X2lycV9tcyA9IG5vd19tczsKICAgICAgICAgICAgcmV0dXJuIDE7CiAgICAgICAgfQogICAgfQogICAgcmV0dXJuIDA7Cn0KCnN0YXRpYyBpbmxpbmUgaW50IHNoZW5nX2ZwX2Zvcm1hdF9zdGF0dXMoY29uc3QgU2hlbmdGcFN0YXRlICpzdCwgY2hhciAqYnVmLCBzaXplX3QgY2FwKQp7CiAgICBpZiAoIXN0IHx8ICFidWYgfHwgY2FwID09IDApIHJldHVybiAtMTsKICAgIGlmIChzdC0+cXNlZV9zdGFnZSA+PSBTaGVuZ0ZwUXNlZVRhTG9hZGVkKSB7CiAgICAgICAgcmV0dXJuIHNucHJpbnRmKGJ1ZiwgY2FwLAogICAgICAgICAgICAgICAgICAgICAgICAic2Vuc29yPWZwYzEwMjAgcmFpbD0lcygldW1WKSByc3Q9JXUgaXJxPSV1IHN0YWdlPSVkIHBvd2VyZWQ9JXUgcmVzZXRzPSV1IGlycV9sdmw9JXUgZWRnZXM9JXUgZXJyPSV1IHFzZWU9JWQgdGE9MHgleCBmdz0ldSBxZXJyPSVkIHFyZXM9MHgleCB2cmM9MHgleCBzcmM9MHgleCB2ZXI9JXMiLAogICAgICAgICAgICAgICAgICAgICAgICBTSEVOR19GUF9TVVBQTFlfTkFNRSwgU0hFTkdfRlBfU1VQUExZX01WLCBTSEVOR19GUF9HUElPX1JFU0VULCBTSEVOR19GUF9HUElPX0lSUSwKICAgICAgICAgICAgICAgICAgICAgICAgc3QtPnN0YWdlLCBzdC0+cG93ZXJlZCwgc3QtPnJlc2V0X2NvdW50LCBzdC0+aXJxX2xldmVsLCBzdC0+aXJxX2VkZ2VzLCBzdC0+bGFzdF9lcnJvciwKICAgICAgICAgICAgICAgICAgICAgICAgc3QtPnFzZWVfc3RhZ2UsIHN0LT5xc2VlX3RhX29iaiwgc3QtPnFzZWVfZndfYnl0ZXMsIHN0LT5xc2VlX2Vyciwgc3QtPnFzZWVfcmVzLAogICAgICAgICAgICAgICAgICAgICAgICAodWludDMyX3Qpc3QtPnRhX3Zlcl9yYywgKHVpbnQzMl90KXN0LT50YV9zZW5zb3JfcmMsCiAgICAgICAgICAgICAgICAgICAgICAgIHN0LT50YV92ZXJbMF0gPyBzdC0+dGFfdmVyIDogIi0iKTsKICAgIH0KICAgIHJldHVybiBzbnByaW50ZihidWYsIGNhcCwKICAgICAgICAgICAgICAgICAgICAic2Vuc29yPWZwYzEwMjAgcmFpbD0lcygldW1WKSByc3Q9JXUgaXJxPSV1IHN0YWdlPSVkIHBvd2VyZWQ9JXUgcmVzZXRzPSV1IGlycV9sdmw9JXUgZWRnZXM9JXUgZXJyPSV1IHFzZWU9JWQgdGE9MHgleCBmdz0ldSBxZXJyPSVkIHFyZXM9MHgleCIsCiAgICAgICAgICAgICAgICAgICAgU0hFTkdfRlBfU1VQUExZX05BTUUsIFNIRU5HX0ZQX1NVUFBMWV9NViwgU0hFTkdfRlBfR1BJT19SRVNFVCwgU0hFTkdfRlBfR1BJT19JUlEsCiAgICAgICAgICAgICAgICAgICAgc3QtPnN0YWdlLCBzdC0+cG93ZXJlZCwgc3QtPnJlc2V0X2NvdW50LCBzdC0+aXJxX2xldmVsLCBzdC0+aXJxX2VkZ2VzLCBzdC0+bGFzdF9lcnJvciwKICAgICAgICAgICAgICAgICAgICBzdC0+cXNlZV9zdGFnZSwgc3QtPnFzZWVfdGFfb2JqLCBzdC0+cXNlZV9md19ieXRlcywgc3QtPnFzZWVfZXJyLCBzdC0+cXNlZV9yZXMpOwp9CgojZW5kaWYK
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+/* Xiaomi Pad 6S Pro (sheng, SM8550) side-mounted FPC1020 fingerprint sensor board facts and pure state machine.
+ *
+ * Hardware parameters extracted from stock firmware OS3.0.306.0.WNXCNXM dtbo.img entry 47
+ * (/fragment@28/__overlay__/fingerprint_fpc and /fragment@32):
+ *   - Sensor: compatible = "fpc,fpc1020" ("xiaomi-fingerprint")
+ *   - Supply: fp_vdd_vreg-supply = <&L9B> ("ldob9" in RPMh cmd-db), 3300000 uV (0x325aa0)
+ *   - Reset GPIO: TLMM GPIO 41 (0x29), active low pulse >= 3 ms then release high >= 3 ms
+ *   - IRQ GPIO:   TLMM GPIO 40 (0x28), input, rising-edge / active-high sensor interrupt
+ *
+ * Scope boundary: on SM8550, SPI image transfer and template matching execute inside QSEE TrustZone (fpctzapp),
+ * and macOS native Touch ID (AppleMesa/BiometricKit) requires Apple SEP. This module owns only the REE-side
+ * power rail, reset timing, IRQ observation, and read-only status reporting. Host-tested by fingerprint_host.c. */
+#ifndef SHENG_FINGERPRINT_H
+#define SHENG_FINGERPRINT_H
+#include <stddef.h>
+#include <stdint.h>
+#ifdef KERNEL
+#include <libkern/libkern.h>
+#else
+#include <stdio.h>
+#endif
+#include <string.h>
+
+#define SHENG_FP_SUPPLY_NAME    "ldob9"
+#define SHENG_FP_SUPPLY_MV      3300u   /* dtbo.img entry 47 /fragment@32: 0x325aa0 uV */
+#define SHENG_FP_SUPPLY_MODE    7u      /* RPMh LDO HPM */
+#define SHENG_FP_GPIO_IRQ       40u     /* dtbo.img entry 47: fpc,gpio_irq = <&tlmm 0x28 0> */
+#define SHENG_FP_GPIO_RESET     41u     /* dtbo.img entry 47: fpc,gpio_rst = <&tlmm 0x29 0> */
+#define SHENG_FP_POWER_SETTLE_MS 3u
+#define SHENG_FP_RESET_LOW_MS    3u
+#define SHENG_FP_RESET_HIGH_MS   3u
+#define SHENG_FP_IRQ_DEBOUNCE_MS 20u
+
+enum {
+    ShengFpStageOff = 0,
+    ShengFpStageRailReady = 1,
+    ShengFpStagePinsReady = 2,
+    ShengFpStageResetDone = 3,
+    ShengFpStageReady = 4,
+};
+
+enum {
+    ShengFpQseeIdle = 0,
+    ShengFpQseeShmReady = 1,
+    ShengFpQseeClientEnv = 2,
+    ShengFpQseeLoaderReady = 3,
+    ShengFpQseeFwMissing = 4,
+    ShengFpQseeTaLoaded = 5,
+    ShengFpQseeCmdReady = 6,
+    ShengFpQseeSensorInit = 7,
+};
+
+/* fpcsheng.mbn QSEE command router protocol (verified from stock fpcsheng.mbn PT_LOAD#1 disassembly):
+ *   Outer send_req (12 bytes): uint32_t size (<= 0x100000) + uint64_t shm_paddr
+ *   Outer send_rsp (4 bytes):  int32_t  ta_status (0 == OK)
+ *   Inner SHM payload:         uint32_t target_id (+0x00), uint32_t cmd_id (+0x04), module-specific fields. */
+#define SHENG_FP_QSEE_REQ_BYTES     12u
+#define SHENG_FP_QSEE_RSP_BYTES     4u
+#define SHENG_FP_QSEE_CMD_BUF_BYTES 4096u
+#define SHENG_FP_CTL_NAME           "org.unixnu.fingerprint"
+#define SHENG_FP_CTL_VERSION        1u
+#define SHENG_FP_CTL_GET_STATUS     1
+#define SHENG_FP_CTL_RESET          2
+#define SHENG_FP_CTL_LOAD_KM        3
+#define SHENG_FP_CTL_SELECT_TA      4
+#define SHENG_FP_CTL_BIO_UNLOCKED   5
+#define SHENG_FP_TA_SEL_FPC         0u
+#define SHENG_FP_TA_SEL_KM          1u
+#define SHENG_FP_CTL_MIN_CMD_BYTES  4u
+#define SHENG_FP_CTL_MAX_CMD_BYTES  (256u * 1024u)
+#define SHENG_FP_KM_MAX_CMD_BYTES   (64u * 1024u)
+#define SHENG_FP_CTL_REQ_HDR_BYTES  4u
+#define SHENG_FP_CTL_RSP_HDR_BYTES  8u
+#define SHENG_FP_CTL_ACM_MATCH      6
+
+#define SHENG_FP_ACM_MAX_CTX        256u
+#define SHENG_FP_ACM_CRED_TYPE_BIOMETRY_MATCHED 3u
+#define SHENG_FP_ACM_BIO_FLAG_TOUCHID 0x04u
+#define SHENG_FP_ACM_SCOPE_CONTEXT  1u
+#define SHENG_FP_ACM_PROP_BIO_FLAGS 0x0065u
+#define SHENG_FP_ACM_PROP_KEYBAG_UUID 0x0064u
+#define SHENG_FP_ACM_PROP_BIO_IDENTITY_UUID 0x012Cu
+#define SHENG_FP_ACM_PROP_BIO_DB_HASH 0x012Du
+#define SHENG_FP_ACM_PROP_BIO_CATACOMB_UUID 0x012Eu
+#define SHENG_FP_ACM_PROP_BIO_USER_ID 0x0131u
+
+typedef struct {
+    uint32_t user_id;
+    uint32_t acm_scope;
+    uint32_t acm_context_len;
+    uint8_t acm_context[SHENG_FP_ACM_MAX_CTX];
+    uint8_t identity_uuid[16];
+    uint8_t catacomb_uuid[16];
+    uint8_t db_hash[32];
+    uint8_t keybag_uuid[16];
+} ShengFpAcmMatch;
+
+#define SHENG_FP_TA_TARGET_DB       4u
+#define SHENG_FP_TA_TARGET_TEST     5u
+#define SHENG_FP_TA_TARGET_SENSOR   10u /* 0x0a: fpc_ta_sensor_module */
+#define SHENG_FP_TA_TARGET_BIO      11u /* 0x0b: fpc_ta_bio_module */
+#define SHENG_FP_TA_TARGET_COMMON   12u /* 0x0c: fpc_ta_common_module */
+
+#define SHENG_FP_TA_COMMON_PING     0u
+#define SHENG_FP_TA_COMMON_GET_VER  1u
+#define SHENG_FP_TA_COMMON_VER_SIZE 0x420u
+#define SHENG_FP_TA_COMMON_VER_MAX  0x400u
+
+#define SHENG_FP_TA_SENSOR_INIT             0u
+#define SHENG_FP_TA_SENSOR_CHECK_LOST       1u
+#define SHENG_FP_TA_SENSOR_LOST_WAKEUP      2u
+#define SHENG_FP_TA_SENSOR_WAKEUP_SETUP     3u
+#define SHENG_FP_TA_SENSOR_CAPTURE_IMAGE    4u
+#define SHENG_FP_TA_SENSOR_DEEP_SLEEP       5u
+#define SHENG_FP_TA_SENSOR_GET_OTP_INFO     6u
+#define SHENG_FP_TA_SENSOR_QUALIFY_INT      11u
+#define SHENG_FP_TA_SENSOR_MIN_SIZE         0x80u
+
+#define SHENG_FP_TA_BIO_INIT                0u
+#define SHENG_FP_TA_BIO_BEGIN_ENROLL        1u
+#define SHENG_FP_TA_BIO_ENROLL              2u
+#define SHENG_FP_TA_BIO_END_ENROLL          3u
+#define SHENG_FP_TA_BIO_IDENTIFY            4u
+#define SHENG_FP_TA_BIO_IDENTIFY_UPDATE     5u
+#define SHENG_FP_TA_BIO_DB_RECREATE         7u
+#define SHENG_FP_TA_BIO_DELETE_FP           9u
+#define SHENG_FP_TA_BIO_STORE_INDICES       10u
+#define SHENG_FP_TA_BIO_GET_DB_ID           11u
+#define SHENG_FP_TA_BIO_GET_ALL_TEMPLATES   20u
+#define SHENG_FP_TA_BIO_BEGIN_IDENTIFY      21u
+#define SHENG_FP_TA_BIO_MIN_SIZE            0x80u
+
+#define SHENG_FP_TA_DB_GET_WRAPPED_SIZE     6u
+#define SHENG_FP_TA_DB_MIN_SIZE             0x80u
+
+enum {
+    ShengFpOpRailOn = 1,
+    ShengFpOpRailOff = 2,
+    ShengFpOpResetLow = 3,
+    ShengFpOpResetHigh = 4,
+    ShengFpOpDelayMs = 5,
+    ShengFpOpReadIrq = 6,
+};
+
+typedef struct {
+    uint8_t op;
+    uint32_t arg;
+} ShengFpStep;
+
+typedef struct {
+    int32_t stage;
+    uint32_t powered;
+    uint32_t reset_count;
+    uint32_t irq_level;
+    uint32_t irq_edges;
+    uint32_t last_error;
+    uint64_t last_irq_ms;
+    int32_t qsee_stage;
+    int32_t qsee_err;
+    uint32_t qsee_res;
+    uint32_t qsee_ta_obj;
+    uint32_t qsee_fw_bytes;
+    int32_t ta_ver_rc;
+    int32_t ta_sensor_rc;
+    char ta_ver[48];
+} ShengFpState;
+
+typedef struct {
+    uint32_t version;
+    int32_t stage;
+    int32_t qsee_stage;
+    uint32_t powered;
+    uint32_t reset_count;
+    uint32_t irq_level;
+    uint32_t irq_edges;
+    uint32_t last_error;
+    int32_t qsee_err;
+    uint32_t qsee_res;
+    uint32_t qsee_ta_obj;
+    uint32_t qsee_fw_bytes;
+    int32_t ta_ver_rc;
+    int32_t ta_sensor_rc;
+    uint32_t cmd_buf_bytes;
+    uint32_t reserved;
+    char ta_ver[48];
+} ShengFpCtlStatus;
+
+typedef struct {
+    void *ctx;
+    int (*rail_set)(void *ctx, uint32_t mv, uint32_t enable);
+    int (*reset_set)(void *ctx, uint32_t high);
+    int (*irq_read)(void *ctx, uint32_t *level);
+    void (*delay_ms)(void *ctx, uint32_t ms);
+} ShengFpIo;
+
+static inline void sheng_fp_put_le32(uint8_t *dst, uint32_t v)
+{
+    dst[0] = (uint8_t)(v & 0xffu);
+    dst[1] = (uint8_t)((v >> 8) & 0xffu);
+    dst[2] = (uint8_t)((v >> 16) & 0xffu);
+    dst[3] = (uint8_t)((v >> 24) & 0xffu);
+}
+
+static inline uint32_t sheng_fp_get_le32(const uint8_t *src)
+{
+    return (uint32_t)src[0] | ((uint32_t)src[1] << 8) | ((uint32_t)src[2] << 16) | ((uint32_t)src[3] << 24);
+}
+
+static inline void sheng_fp_pack_qsee_req(uint8_t out[SHENG_FP_QSEE_REQ_BYTES], uint32_t size, uint64_t shm_paddr)
+{
+    sheng_fp_put_le32(out + 0, size);
+    sheng_fp_put_le32(out + 4, (uint32_t)(shm_paddr & 0xffffffffULL));
+    sheng_fp_put_le32(out + 8, (uint32_t)(shm_paddr >> 32));
+}
+
+static inline uint32_t sheng_fp_pack_ta_cmd(uint8_t *buf, uint32_t cap, uint32_t target, uint32_t cmd, uint32_t size)
+{
+    if (!buf || size < SHENG_FP_CTL_MIN_CMD_BYTES || size > cap) return 0;
+    memset(buf, 0, size);
+    sheng_fp_put_le32(buf + 0x00, target);
+    sheng_fp_put_le32(buf + 0x04, cmd);
+    return size;
+}
+
+static inline uint32_t sheng_fp_pack_ta_common_ver(uint8_t *buf, uint32_t cap)
+{
+    if (!sheng_fp_pack_ta_cmd(buf, cap, SHENG_FP_TA_TARGET_COMMON, SHENG_FP_TA_COMMON_GET_VER,
+                              SHENG_FP_TA_COMMON_VER_SIZE))
+        return 0;
+    sheng_fp_put_le32(buf + 0x1c, SHENG_FP_TA_COMMON_VER_MAX);
+    return SHENG_FP_TA_COMMON_VER_SIZE;
+}
+
+static inline uint32_t sheng_fp_pack_ta_sensor_init(uint8_t *buf, uint32_t cap)
+{
+    return sheng_fp_pack_ta_cmd(buf, cap, SHENG_FP_TA_TARGET_SENSOR, SHENG_FP_TA_SENSOR_INIT,
+                                SHENG_FP_TA_SENSOR_MIN_SIZE);
+}
+
+static inline int sheng_fp_ctl_parse_req(const uint8_t *hdr, size_t frame_len, uint32_t max_cmd_bytes,
+                                         uint32_t *payload_len_out)
+{
+    if (!hdr || !payload_len_out || frame_len < SHENG_FP_CTL_REQ_HDR_BYTES) return -1;
+    const uint32_t payload_len = sheng_fp_get_le32(hdr);
+    if (payload_len < SHENG_FP_CTL_MIN_CMD_BYTES || payload_len > max_cmd_bytes) return -1;
+    if (frame_len != (size_t)SHENG_FP_CTL_REQ_HDR_BYTES + (size_t)payload_len) return -1;
+    *payload_len_out = payload_len;
+    return 0;
+}
+
+static inline void sheng_fp_ctl_pack_rsp_hdr(uint8_t out[SHENG_FP_CTL_RSP_HDR_BYTES], int32_t ta_status,
+                                             uint32_t payload_len)
+{
+    sheng_fp_put_le32(out + 0, (uint32_t)ta_status);
+    sheng_fp_put_le32(out + 4, payload_len);
+}
+
+static inline int sheng_fp_ctl_parse_rsp_hdr(const uint8_t *hdr, size_t frame_len, int32_t *ta_status_out,
+                                             uint32_t *payload_len_out)
+{
+    if (!hdr || !ta_status_out || !payload_len_out || frame_len < SHENG_FP_CTL_RSP_HDR_BYTES) return -1;
+    const int32_t status = (int32_t)sheng_fp_get_le32(hdr + 0);
+    const uint32_t payload_len = sheng_fp_get_le32(hdr + 4);
+    if (frame_len != (size_t)SHENG_FP_CTL_RSP_HDR_BYTES + (size_t)payload_len) return -1;
+    *ta_status_out = status;
+    *payload_len_out = payload_len;
+    return 0;
+}
+
+static inline void sheng_fp_fill_ctl_status(const ShengFpState *st, uint32_t cmd_buf_bytes, ShengFpCtlStatus *out)
+{
+    if (!out) return;
+    memset(out, 0, sizeof(*out));
+    out->version = SHENG_FP_CTL_VERSION;
+    if (!st) return;
+    out->stage = st->stage;
+    out->qsee_stage = st->qsee_stage;
+    out->powered = st->powered;
+    out->reset_count = st->reset_count;
+    out->irq_level = st->irq_level;
+    out->irq_edges = st->irq_edges;
+    out->last_error = st->last_error;
+    out->qsee_err = st->qsee_err;
+    out->qsee_res = st->qsee_res;
+    out->qsee_ta_obj = st->qsee_ta_obj;
+    out->qsee_fw_bytes = st->qsee_fw_bytes;
+    out->ta_ver_rc = st->ta_ver_rc;
+    out->ta_sensor_rc = st->ta_sensor_rc;
+    out->cmd_buf_bytes = cmd_buf_bytes;
+    memcpy(out->ta_ver, st->ta_ver, sizeof(out->ta_ver));
+    out->ta_ver[sizeof(out->ta_ver) - 1] = '\0';
+}
+
+static inline size_t sheng_fp_parse_ta_common_ver(const uint8_t *buf, uint32_t cap, char *out, size_t out_cap)
+{
+    if (!out || out_cap == 0) return 0;
+    out[0] = '\0';
+    if (!buf || cap < SHENG_FP_TA_COMMON_VER_SIZE) return 0;
+    uint32_t raw_len = sheng_fp_get_le32(buf + 0x1c);
+    if (raw_len > SHENG_FP_TA_COMMON_VER_MAX) raw_len = SHENG_FP_TA_COMMON_VER_MAX;
+    size_t w = 0;
+    for (uint32_t i = 0; i < raw_len && w + 1 < out_cap; ++i) {
+        const uint8_t c = buf[0x20 + i];
+        if (c == 0) break;
+        if (c >= 0x20 && c < 0x7f) out[w++] = (char)c;
+    }
+    out[w] = '\0';
+    return w;
+}
+
+static inline unsigned sheng_fp_power_on_program(ShengFpStep out[8])
+{
+    unsigned n = 0;
+    out[n++] = (ShengFpStep){ShengFpOpResetLow, 0};
+    out[n++] = (ShengFpStep){ShengFpOpRailOn, SHENG_FP_SUPPLY_MV};
+    out[n++] = (ShengFpStep){ShengFpOpDelayMs, SHENG_FP_POWER_SETTLE_MS};
+    out[n++] = (ShengFpStep){ShengFpOpResetLow, 0};
+    out[n++] = (ShengFpStep){ShengFpOpDelayMs, SHENG_FP_RESET_LOW_MS};
+    out[n++] = (ShengFpStep){ShengFpOpResetHigh, 0};
+    out[n++] = (ShengFpStep){ShengFpOpDelayMs, SHENG_FP_RESET_HIGH_MS};
+    out[n++] = (ShengFpStep){ShengFpOpReadIrq, 0};
+    return n;
+}
+
+static inline unsigned sheng_fp_power_off_program(ShengFpStep out[3])
+{
+    unsigned n = 0;
+    out[n++] = (ShengFpStep){ShengFpOpResetLow, 0};
+    out[n++] = (ShengFpStep){ShengFpOpDelayMs, 1};
+    out[n++] = (ShengFpStep){ShengFpOpRailOff, 0};
+    return n;
+}
+
+static inline int sheng_fp_run(const ShengFpIo *io, ShengFpState *st, const ShengFpStep *steps, unsigned count)
+{
+    if (!io || !st || !steps || !io->rail_set || !io->reset_set || !io->irq_read || !io->delay_ms) return -1;
+    for (unsigned i = 0; i < count; ++i) {
+        int rc = 0;
+        switch (steps[i].op) {
+        case ShengFpOpRailOn:
+            rc = io->rail_set(io->ctx, steps[i].arg, 1);
+            if (!rc) { st->powered = 1; st->stage = ShengFpStageRailReady; }
+            break;
+        case ShengFpOpRailOff:
+            rc = io->rail_set(io->ctx, 0, 0);
+            if (!rc) { st->powered = 0; st->stage = ShengFpStageOff; }
+            break;
+        case ShengFpOpResetLow:
+            rc = io->reset_set(io->ctx, 0);
+            break;
+        case ShengFpOpResetHigh:
+            rc = io->reset_set(io->ctx, 1);
+            if (!rc) { st->reset_count++; st->stage = ShengFpStageResetDone; }
+            break;
+        case ShengFpOpDelayMs:
+            io->delay_ms(io->ctx, steps[i].arg);
+            break;
+        case ShengFpOpReadIrq: {
+            uint32_t lvl = 0;
+            rc = io->irq_read(io->ctx, &lvl);
+            if (!rc) { st->irq_level = lvl ? 1u : 0u; st->stage = ShengFpStageReady; }
+            break;
+        }
+        default:
+            return -1;
+        }
+        if (rc) {
+            st->last_error = (uint32_t)(i + 1u);
+            if (st->powered) {
+                (void)io->reset_set(io->ctx, 0);
+                (void)io->rail_set(io->ctx, 0, 0);
+                st->powered = 0;
+            }
+            st->stage = -(int32_t)(i + 1u);
+            return rc;
+        }
+    }
+    return 0;
+}
+
+/* Observe polled or interrupt-driven IRQ pin transitions with bounded debounce. Returns 1 on a new rising edge. */
+static inline int sheng_fp_observe_irq(ShengFpState *st, uint32_t raw_level, uint64_t now_ms)
+{
+    if (!st || st->stage != ShengFpStageReady) return 0;
+    const uint32_t level = raw_level ? 1u : 0u;
+    const uint32_t prev = st->irq_level;
+    st->irq_level = level;
+    if (!prev && level) {
+        if (!st->last_irq_ms || now_ms >= st->last_irq_ms + SHENG_FP_IRQ_DEBOUNCE_MS) {
+            st->irq_edges++;
+            st->last_irq_ms = now_ms;
+            return 1;
+        }
+    }
+    return 0;
+}
+
+static inline int sheng_fp_format_status(const ShengFpState *st, char *buf, size_t cap)
+{
+    if (!st || !buf || cap == 0) return -1;
+    if (st->qsee_stage >= ShengFpQseeTaLoaded) {
+        return snprintf(buf, cap,
+                        "sensor=fpc1020 rail=%s(%umV) rst=%u irq=%u stage=%d powered=%u resets=%u irq_lvl=%u edges=%u err=%u qsee=%d ta=0x%x fw=%u qerr=%d qres=0x%x vrc=0x%x src=0x%x ver=%s",
+                        SHENG_FP_SUPPLY_NAME, SHENG_FP_SUPPLY_MV, SHENG_FP_GPIO_RESET, SHENG_FP_GPIO_IRQ,
+                        st->stage, st->powered, st->reset_count, st->irq_level, st->irq_edges, st->last_error,
+                        st->qsee_stage, st->qsee_ta_obj, st->qsee_fw_bytes, st->qsee_err, st->qsee_res,
+                        (uint32_t)st->ta_ver_rc, (uint32_t)st->ta_sensor_rc,
+                        st->ta_ver[0] ? st->ta_ver : "-");
+    }
+    return snprintf(buf, cap,
+                    "sensor=fpc1020 rail=%s(%umV) rst=%u irq=%u stage=%d powered=%u resets=%u irq_lvl=%u edges=%u err=%u qsee=%d ta=0x%x fw=%u qerr=%d qres=0x%x",
+                    SHENG_FP_SUPPLY_NAME, SHENG_FP_SUPPLY_MV, SHENG_FP_GPIO_RESET, SHENG_FP_GPIO_IRQ,
+                    st->stage, st->powered, st->reset_count, st->irq_level, st->irq_edges, st->last_error,
+                    st->qsee_stage, st->qsee_ta_obj, st->qsee_fw_bytes, st->qsee_err, st->qsee_res);
+}
+
+#endif

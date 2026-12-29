@@ -1,1 +1,453 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KI2luY2x1ZGUgIlFjb21HbGluay5oIgoKLyogVGhlIHNlbmRlciBrZWVwcyA4IGJ5dGVzIHNvIGEgZnVsbCBGSUZPIG5ldmVyIGxvb2tzIGVtcHR5LCBhbmQgMTYgbW9yZSBmb3IgYSBSRUFEX05PVElGIHdoZW4gaXQgcnVucyBvdXQgb2Ygcm9vbS4gKi8KI2RlZmluZSBGVUxMX1JFU0VSVkUgOHUKI2RlZmluZSBCTE9DS0VEX1JFU0VSVkUgMTZ1CiNkZWZpbmUgR0xJTktfVkVSU0lPTl8xIDF1CgpzdGF0aWMgdm9pZCBiYXJyaWVyKHZvaWQpCnsKI2lmIGRlZmluZWQoX19hYXJjaDY0X18pICYmIGRlZmluZWQoS0VSTkVMKQogICAgX19hc21fXyB2b2xhdGlsZSgiZG1iIG9zaCIgOjo6ICJtZW1vcnkiKTsKI2VuZGlmCn0Kc3RhdGljIHVpbnQzMl90IGFsaWduOCh1aW50MzJfdCB2KSB7cmV0dXJuICh2ICsgN3UpICYgfjd1O30Kc3RhdGljIHVpbnQzMl90IGxlMzIoY29uc3QgdWludDhfdCAqcCkge3JldHVybiAodWludDMyX3QpcFswXSB8ICh1aW50MzJfdClwWzFdIDw8IDggfCAodWludDMyX3QpcFsyXSA8PCAxNiB8ICh1aW50MzJfdClwWzNdIDw8IDI0O30Kc3RhdGljIHZvaWQgcHV0MzIodWludDhfdCAqcCwgdWludDMyX3Qgdikge3BbMF0gPSAodWludDhfdCl2OyBwWzFdID0gKHVpbnQ4X3QpKHYgPj4gOCk7IHBbMl0gPSAodWludDhfdCkodiA+PiAxNik7IHBbM10gPSAodWludDhfdCkodiA+PiAyNCk7fQpzdGF0aWMgc2l6ZV90IG5hbWVfbGVuZ3RoKGNvbnN0IGNoYXIgKnMpIHtzaXplX3QgbiA9IDA7IHdoaWxlIChuIDwgUUNPTV9HTElOS19OQU1FIC0gMSAmJiBzW25dKSArK247IHJldHVybiBuO30KCnVpbnQzMl90IHFjb21fZ2xpbmtfcnhfYXZhaWwoY29uc3QgUWNvbUdsaW5rRmlmbyAqZikKewogICAgaWYgKCFmLT5kYXRhIHx8ICFmLT5sZW5ndGgpIHJldHVybiAwOwogICAgY29uc3QgdWludDMyX3QgaGVhZCA9ICpmLT5oZWFkLCB0YWlsID0gKmYtPnRhaWw7CiAgICBpZiAoaGVhZCA+PSBmLT5sZW5ndGggfHwgdGFpbCA+PSBmLT5sZW5ndGgpIHJldHVybiAwOwogICAgcmV0dXJuIGhlYWQgPj0gdGFpbCA/IGhlYWQgLSB0YWlsIDogZi0+bGVuZ3RoIC0gdGFpbCArIGhlYWQ7Cn0KCnVpbnQzMl90IHFjb21fZ2xpbmtfdHhfYXZhaWwoY29uc3QgUWNvbUdsaW5rRmlmbyAqZikKewogICAgY29uc3QgdWludDMyX3QgaGVhZCA9ICpmLT5oZWFkLCB0YWlsID0gKmYtPnRhaWw7CiAgICBpZiAoaGVhZCA+PSBmLT5sZW5ndGggfHwgdGFpbCA+PSBmLT5sZW5ndGgpIHJldHVybiAwOwogICAgY29uc3QgdWludDMyX3QgYXZhaWwgPSB0YWlsIDw9IGhlYWQgPyBmLT5sZW5ndGggLSBoZWFkICsgdGFpbCA6IHRhaWwgLSBoZWFkOwogICAgcmV0dXJuIGF2YWlsIDwgRlVMTF9SRVNFUlZFICsgQkxPQ0tFRF9SRVNFUlZFID8gMCA6IGF2YWlsIC0gRlVMTF9SRVNFUlZFIC0gQkxPQ0tFRF9SRVNFUlZFOwp9CgpzdGF0aWMgdm9pZCByeF9wZWVrKGNvbnN0IFFjb21HbGlua0ZpZm8gKmYsIHVpbnQzMl90IG9mZnNldCwgdWludDhfdCAqdG8sIHVpbnQzMl90IGNvdW50KQp7CiAgICB1aW50MzJfdCBhdCA9ICpmLT50YWlsICsgb2Zmc2V0OwogICAgaWYgKGF0ID49IGYtPmxlbmd0aCkgYXQgLT0gZi0+bGVuZ3RoOwogICAgZm9yICh1aW50MzJfdCBpID0gMDsgaSA8IGNvdW50OyArK2kpIHsKICAgICAgICB0b1tpXSA9IGYtPmRhdGFbYXRdOwogICAgICAgIGlmICgrK2F0ID09IGYtPmxlbmd0aCkgYXQgPSAwOwogICAgfQp9CgpzdGF0aWMgdm9pZCByeF9hZHZhbmNlKFFjb21HbGlua0ZpZm8gKmYsIHVpbnQzMl90IGNvdW50KQp7CiAgICB1aW50MzJfdCB0YWlsID0gKmYtPnRhaWwgKyBjb3VudDsKICAgIGlmICh0YWlsID49IGYtPmxlbmd0aCkgdGFpbCAtPSBmLT5sZW5ndGg7CiAgICBiYXJyaWVyKCk7CiAgICAqZi0+dGFpbCA9IHRhaWw7Cn0KCi8qIFdyaXRlcyBoZWFkZXIgYW5kIHBheWxvYWQgYXMgb25lIG1lc3NhZ2UgKHBhZGRlZCB0byA4IGJ5dGVzKTsgdGhlIGNhbGxlciBjaGVja2VkIHRoZSByb29tLiAqLwpzdGF0aWMgdm9pZCB0eF93cml0ZShRY29tR2xpbmsgKmcsIGNvbnN0IHVpbnQ4X3QgKmhlYWRlciwgdWludDMyX3QgaGVhZGVyX2xlbmd0aCwgY29uc3QgdWludDhfdCAqZGF0YSwgdWludDMyX3QgZGF0YV9sZW5ndGgpCnsKICAgIFFjb21HbGlua0ZpZm8gKmYgPSAmZy0+dHg7CiAgICB1aW50MzJfdCBoZWFkID0gKmYtPmhlYWQ7CiAgICBmb3IgKHVpbnQzMl90IGkgPSAwOyBpIDwgaGVhZGVyX2xlbmd0aDsgKytpKSB7Zi0+ZGF0YVtoZWFkXSA9IGhlYWRlcltpXTsgaWYgKCsraGVhZCA9PSBmLT5sZW5ndGgpIGhlYWQgPSAwO30KICAgIGZvciAodWludDMyX3QgaSA9IDA7IGkgPCBkYXRhX2xlbmd0aDsgKytpKSB7Zi0+ZGF0YVtoZWFkXSA9IGRhdGFbaV07IGlmICgrK2hlYWQgPT0gZi0+bGVuZ3RoKSBoZWFkID0gMDt9CiAgICBoZWFkID0gYWxpZ244KGhlYWQpOwogICAgaWYgKGhlYWQgPj0gZi0+bGVuZ3RoKSBoZWFkIC09IGYtPmxlbmd0aDsKICAgIGJhcnJpZXIoKTsKICAgICpmLT5oZWFkID0gaGVhZDsKICAgIGctPnR4X21lc3NhZ2VzKys7CiAgICBnLT5raWNrX3BlbmRpbmcgPSAxOwp9CgpzdGF0aWMgaW50IHR4KFFjb21HbGluayAqZywgY29uc3QgdWludDhfdCAqaGVhZGVyLCB1aW50MzJfdCBoZWFkZXJfbGVuZ3RoLCBjb25zdCB1aW50OF90ICpkYXRhLCB1aW50MzJfdCBkYXRhX2xlbmd0aCkKewogICAgaWYgKGFsaWduOChoZWFkZXJfbGVuZ3RoICsgZGF0YV9sZW5ndGgpID4gcWNvbV9nbGlua190eF9hdmFpbCgmZy0+dHgpKSByZXR1cm4gUWNvbUdsaW5rQWdhaW47CiAgICB0eF93cml0ZShnLCBoZWFkZXIsIGhlYWRlcl9sZW5ndGgsIGRhdGEsIGRhdGFfbGVuZ3RoKTsKICAgIHJldHVybiBRY29tR2xpbmtPazsKfQoKc3RhdGljIGludCBjb21tYW5kKFFjb21HbGluayAqZywgdWludDE2X3QgY21kLCB1aW50MTZfdCBwYXJhbTEsIHVpbnQzMl90IHBhcmFtMikKewogICAgdWludDhfdCBtWzhdOwogICAgbVswXSA9ICh1aW50OF90KWNtZDsgbVsxXSA9ICh1aW50OF90KShjbWQgPj4gOCk7IG1bMl0gPSAodWludDhfdClwYXJhbTE7IG1bM10gPSAodWludDhfdCkocGFyYW0xID4+IDgpOwogICAgcHV0MzIobSArIDQsIHBhcmFtMik7CiAgICByZXR1cm4gdHgoZywgbSwgOCwgMCwgMCk7Cn0KCnZvaWQgcWNvbV9nbGlua19pbml0KFFjb21HbGluayAqZywgUWNvbUdsaW5rRmlmbyB0eGYsIFFjb21HbGlua0ZpZm8gcnhmLCB2b2lkICgqa2ljaykodm9pZCAqKSwgdm9pZCAqa2lja19jb250ZXh0KQp7CiAgICBmb3IgKHNpemVfdCBpID0gMDsgaSA8IHNpemVvZiAqZzsgKytpKSAoKHVpbnQ4X3QgKilnKVtpXSA9IDA7CiAgICBnLT50eCA9IHR4ZjsKICAgIGctPnJ4ID0gcnhmOwogICAgZy0+a2ljayA9IGtpY2s7CiAgICBnLT5raWNrX2NvbnRleHQgPSBraWNrX2NvbnRleHQ7CiAgICBnLT5mZWF0dXJlcyA9IFFDT01fR0xJTktfRkVBVFVSRV9JTlRFTlRfUkVVU0U7CiAgICBnLT5uZXh0X2xjaWQgPSAxOwogICAgKmctPnR4LmhlYWQgPSAwOwogICAgKmctPnJ4LnRhaWwgPSAwOwogICAgYmFycmllcigpOwp9Cgp2b2lkIHFjb21fZ2xpbmtfc2V0X3J4KFFjb21HbGluayAqZywgdm9sYXRpbGUgdWludDhfdCAqZGF0YSwgdWludDMyX3QgbGVuZ3RoKQp7CiAgICBnLT5yeC5kYXRhID0gZGF0YTsKICAgIGctPnJ4Lmxlbmd0aCA9IGxlbmd0aDsKfQoKUWNvbUdsaW5rQ2hhbm5lbCAqcWNvbV9nbGlua19jaGFubmVsKFFjb21HbGluayAqZywgY29uc3QgY2hhciAqbmFtZSwgdWludDMyX3QgaW50ZW50X3NpemUsIHVpbnQzMl90IGludGVudF9jb3VudCwgdWludDhfdCAqc3RvcmFnZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbnN0IFFjb21HbGlua0NsaWVudCAqY2xpZW50LCB2b2lkICpjb250ZXh0LCBpbnQgb3Blbl9ub3cpCnsKICAgIGlmICghbmFtZSB8fCAhY2xpZW50IHx8IGludGVudF9jb3VudCA+IFFDT01fR0xJTktfTUFYX0xPQ0FMX0lOVEVOVFMgfHwgKGludGVudF9jb3VudCAmJiAoIXN0b3JhZ2UgfHwgIWludGVudF9zaXplKSkpIHJldHVybiAwOwogICAgZm9yICh1bnNpZ25lZCBpID0gMDsgaSA8IFFDT01fR0xJTktfTUFYX0NIQU5ORUxTOyArK2kpIHsKICAgICAgICBRY29tR2xpbmtDaGFubmVsICpjID0gJmctPmNoYW5uZWxbaV07CiAgICAgICAgaWYgKGMtPnVzZWQpIGNvbnRpbnVlOwogICAgICAgIGZvciAoc2l6ZV90IGIgPSAwOyBiIDwgc2l6ZW9mICpjOyArK2IpICgodWludDhfdCAqKWMpW2JdID0gMDsKICAgICAgICBjb25zdCBzaXplX3QgbiA9IG5hbWVfbGVuZ3RoKG5hbWUpOwogICAgICAgIGZvciAoc2l6ZV90IGIgPSAwOyBiIDwgbjsgKytiKSBjLT5uYW1lW2JdID0gbmFtZVtiXTsKICAgICAgICBjLT51c2VkID0gMTsKICAgICAgICBjLT5sY2lkID0gZy0+bmV4dF9sY2lkKys7CiAgICAgICAgYy0+Y2xpZW50ID0gKmNsaWVudDsKICAgICAgICBjLT5jb250ZXh0ID0gY29udGV4dDsKICAgICAgICBjLT5zdG9yYWdlID0gc3RvcmFnZTsKICAgICAgICBjLT5pbnRlbnRfc2l6ZSA9IGludGVudF9zaXplOwogICAgICAgIGMtPmludGVudF9jb3VudCA9IGludGVudF9jb3VudDsKICAgICAgICBjLT5pbml0aWF0b3IgPSBvcGVuX25vdyAhPSAwOwogICAgICAgIGMtPm9wZW5fc2VudCA9IG9wZW5fbm93ID8gMCA6IDI7ICAvKiAyOiB3YWl0IGZvciB0aGUgcmVtb3RlJ3MgT1BFTiBiZWZvcmUgc2VuZGluZyBvdXJzICovCiAgICAgICAgcmV0dXJuIGM7CiAgICB9CiAgICByZXR1cm4gMDsKfQoKc3RhdGljIFFjb21HbGlua0NoYW5uZWwgKmJ5X2xjaWQoUWNvbUdsaW5rICpnLCB1aW50MzJfdCBsY2lkKQp7CiAgICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwgUUNPTV9HTElOS19NQVhfQ0hBTk5FTFM7ICsraSkKICAgICAgICBpZiAoZy0+Y2hhbm5lbFtpXS51c2VkICYmIGctPmNoYW5uZWxbaV0ubGNpZCA9PSBsY2lkKSByZXR1cm4gJmctPmNoYW5uZWxbaV07CiAgICByZXR1cm4gMDsKfQpzdGF0aWMgUWNvbUdsaW5rQ2hhbm5lbCAqYnlfcmNpZChRY29tR2xpbmsgKmcsIHVpbnQzMl90IHJjaWQpCnsKICAgIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCBRQ09NX0dMSU5LX01BWF9DSEFOTkVMUzsgKytpKQogICAgICAgIGlmIChnLT5jaGFubmVsW2ldLnVzZWQgJiYgZy0+Y2hhbm5lbFtpXS5yZW1vdGVfb3BlbiAmJiBnLT5jaGFubmVsW2ldLnJjaWQgPT0gcmNpZCkgcmV0dXJuICZnLT5jaGFubmVsW2ldOwogICAgcmV0dXJuIDA7Cn0KCnN0YXRpYyBpbnQgc2VuZF9vcGVuKFFjb21HbGluayAqZywgUWNvbUdsaW5rQ2hhbm5lbCAqYykKewogICAgdWludDhfdCBtWzhdOwogICAgY29uc3QgdWludDMyX3QgbiA9ICh1aW50MzJfdCluYW1lX2xlbmd0aChjLT5uYW1lKSArIDE7CiAgICBtWzBdID0gUUNPTV9HTElOS19PUEVOOyBtWzFdID0gMDsgbVsyXSA9ICh1aW50OF90KWMtPmxjaWQ7IG1bM10gPSAodWludDhfdCkoYy0+bGNpZCA+PiA4KTsKICAgIHB1dDMyKG0gKyA0LCBuKTsKICAgIGlmIChhbGlnbjgoOCArIG4pID4gcWNvbV9nbGlua190eF9hdmFpbCgmZy0+dHgpKSByZXR1cm4gUWNvbUdsaW5rQWdhaW47CiAgICB0eF93cml0ZShnLCBtLCA4LCAoY29uc3QgdWludDhfdCAqKWMtPm5hbWUsIG4pOwogICAgYy0+b3Blbl9zZW50ID0gMTsKICAgIHJldHVybiBRY29tR2xpbmtPazsKfQoKc3RhdGljIGludCBhZHZlcnRpc2UoUWNvbUdsaW5rICpnLCBRY29tR2xpbmtDaGFubmVsICpjLCB1bnNpZ25lZCBpbmRleCkKewogICAgdWludDhfdCBtWzE2XTsKICAgIG1bMF0gPSBRQ09NX0dMSU5LX0lOVEVOVDsgbVsxXSA9IDA7IG1bMl0gPSAodWludDhfdCljLT5sY2lkOyBtWzNdID0gKHVpbnQ4X3QpKGMtPmxjaWQgPj4gOCk7CiAgICBwdXQzMihtICsgNCwgMSk7CiAgICBwdXQzMihtICsgOCwgYy0+aW50ZW50X3NpemUpOwogICAgcHV0MzIobSArIDEyLCBpbmRleCArIDEpOwogICAgY29uc3QgaW50IHJjID0gdHgoZywgbSwgMTYsIDAsIDApOwogICAgaWYgKCFyYykge2MtPmxvY2FsW2luZGV4XS5hZHZlcnRpc2VkID0gMTsgYy0+bG9jYWxbaW5kZXhdLmZpbGwgPSAwO30KICAgIHJldHVybiByYzsKfQoKc3RhdGljIHZvaWQgcmVzZXRfY2hhbm5lbChRY29tR2xpbmtDaGFubmVsICpjKQp7CiAgICBjLT5vcGVuX2Fja2VkID0gYy0+cmVtb3RlX29wZW4gPSBjLT51cCA9IGMtPmludGVudF9hc2tlZCA9IDA7CiAgICBjLT5vcGVuX3NlbnQgPSBjLT5pbml0aWF0b3IgPyAwIDogMjsKICAgIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCBRQ09NX0dMSU5LX01BWF9MT0NBTF9JTlRFTlRTOyArK2kpIGMtPmxvY2FsW2ldLmFkdmVydGlzZWQgPSBjLT5sb2NhbFtpXS5idXN5ID0gMCwgYy0+bG9jYWxbaV0uZmlsbCA9IDA7CiAgICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwgUUNPTV9HTElOS19NQVhfUkVNT1RFX0lOVEVOVFM7ICsraSkgYy0+cmVtb3RlW2ldLnZhbGlkID0gMDsKfQoKLyogQ2hhbm5lbCBicmluZy11cCBhbmQgb3VyIGludGVudHM6IHdoYXRldmVyIGlzIGR1ZSBhbmQgZml0cyBpbiB0aGUgRklGTyBub3cuICovCnN0YXRpYyB2b2lkIHByb2dyZXNzKFFjb21HbGluayAqZykKewogICAgaWYgKCFnLT52ZXJzaW9uX3NlbnQpIHsKICAgICAgICBpZiAoY29tbWFuZChnLCBRQ09NX0dMSU5LX1ZFUlNJT04sIEdMSU5LX1ZFUlNJT05fMSwgZy0+ZmVhdHVyZXMpKSByZXR1cm47CiAgICAgICAgZy0+dmVyc2lvbl9zZW50ID0gMTsKICAgIH0KICAgIGlmICghZy0+dmVyc2lvbl9hZ3JlZWQpIHJldHVybjsKICAgIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCBRQ09NX0dMSU5LX01BWF9DSEFOTkVMUzsgKytpKSB7CiAgICAgICAgUWNvbUdsaW5rQ2hhbm5lbCAqYyA9ICZnLT5jaGFubmVsW2ldOwogICAgICAgIGlmICghYy0+dXNlZCkgY29udGludWU7CiAgICAgICAgaWYgKGMtPm9wZW5fc2VudCA9PSAwIHx8IChjLT5vcGVuX3NlbnQgPT0gMiAmJiBjLT5yZW1vdGVfb3BlbikpIHsKICAgICAgICAgICAgaWYgKHNlbmRfb3BlbihnLCBjKSkgcmV0dXJuOwogICAgICAgIH0KICAgICAgICBpZiAoYy0+b3Blbl9zZW50ID09IDEgJiYgYy0+b3Blbl9hY2tlZCAmJiBjLT5yZW1vdGVfb3BlbiAmJiAhYy0+dXApIHsKICAgICAgICAgICAgZm9yICh1bnNpZ25lZCBrID0gMDsgayA8IGMtPmludGVudF9jb3VudDsgKytrKQogICAgICAgICAgICAgICAgaWYgKCFjLT5sb2NhbFtrXS5hZHZlcnRpc2VkICYmIGFkdmVydGlzZShnLCBjLCBrKSkgcmV0dXJuOwogICAgICAgICAgICBjLT51cCA9IDE7CiAgICAgICAgICAgIGlmIChjLT5jbGllbnQuc3RhdGUpIGMtPmNsaWVudC5zdGF0ZShjLT5jb250ZXh0LCBjLCAxKTsKICAgICAgICB9CiAgICAgICAgaWYgKGMtPnVwKQogICAgICAgICAgICBmb3IgKHVuc2lnbmVkIGsgPSAwOyBrIDwgYy0+aW50ZW50X2NvdW50OyArK2spCiAgICAgICAgICAgICAgICBpZiAoIWMtPmxvY2FsW2tdLmFkdmVydGlzZWQgJiYgIWMtPmxvY2FsW2tdLmJ1c3kgJiYgYWR2ZXJ0aXNlKGcsIGMsIGspKSByZXR1cm47CiAgICB9Cn0KCnN0YXRpYyBpbnQgaGFuZGxlX2RhdGEoUWNvbUdsaW5rICpnLCB1aW50MTZfdCBjbWQsIHVpbnQzMl90IHJjaWQsIHVpbnQzMl90IGxpaWQsIHVpbnQzMl90IGF2YWlsKQp7CiAgICB1aW50OF90IGhbMTZdOwogICAgaWYgKGF2YWlsIDwgMTYpIHJldHVybiAwOwogICAgcnhfcGVlaygmZy0+cngsIDAsIGgsIDE2KTsKICAgIGNvbnN0IHVpbnQzMl90IGNodW5rID0gbGUzMihoICsgOCksIGxlZnQgPSBsZTMyKGggKyAxMik7CiAgICBpZiAoY2h1bmsgPiBnLT5yeC5sZW5ndGggfHwgYWxpZ244KDE2ICsgY2h1bmspIDwgY2h1bmspIHJldHVybiBRY29tR2xpbmtDb3JydXB0OwogICAgaWYgKGF2YWlsIDwgMTYgKyBjaHVuaykgcmV0dXJuIDA7ICAvKiBub3QgYWxsIHRoZXJlIHlldCAqLwogICAgUWNvbUdsaW5rQ2hhbm5lbCAqYyA9IGJ5X3JjaWQoZywgcmNpZCk7CiAgICBjb25zdCB1bnNpZ25lZCBpbmRleCA9IGxpaWQgLSAxOwogICAgaWYgKCFjIHx8ICFsaWlkIHx8IGluZGV4ID49IGMtPmludGVudF9jb3VudCB8fCAhYy0+bG9jYWxbaW5kZXhdLmFkdmVydGlzZWQpIHsKICAgICAgICBnLT5kcm9wcGVkKys7CiAgICB9IGVsc2UgewogICAgICAgIHVpbnQzMl90IGZpbGwgPSBjbWQgPT0gUUNPTV9HTElOS19UWF9EQVRBID8gMCA6IGMtPmxvY2FsW2luZGV4XS5maWxsOwogICAgICAgIGlmICgodWludDY0X3QpZmlsbCArIGNodW5rICsgbGVmdCA+IGMtPmludGVudF9zaXplKSB7CiAgICAgICAgICAgIGctPmRyb3BwZWQrKzsKICAgICAgICAgICAgZmlsbCA9IDA7CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgcnhfcGVlaygmZy0+cngsIDE2LCBjLT5zdG9yYWdlICsgKHNpemVfdClpbmRleCAqIGMtPmludGVudF9zaXplICsgZmlsbCwgY2h1bmspOwogICAgICAgICAgICBmaWxsICs9IGNodW5rOwogICAgICAgICAgICBpZiAoIWxlZnQpIHsKICAgICAgICAgICAgICAgIGMtPmxvY2FsW2luZGV4XS5idXN5ID0gMTsKICAgICAgICAgICAgICAgIGctPnJ4X2RhdGErKzsKICAgICAgICAgICAgICAgIGlmIChjLT5jbGllbnQucmVjZWl2ZSkgYy0+Y2xpZW50LnJlY2VpdmUoYy0+Y29udGV4dCwgYywgYy0+c3RvcmFnZSArIChzaXplX3QpaW5kZXggKiBjLT5pbnRlbnRfc2l6ZSwgZmlsbCk7CiAgICAgICAgICAgICAgICBjLT5sb2NhbFtpbmRleF0uYnVzeSA9IDA7CiAgICAgICAgICAgICAgICBmaWxsID0gMDsKICAgICAgICAgICAgICAgIC8qIFRoZSBpbnRlbnQgaXMgb3VycyBhZ2FpbiBvbmNlIHRoZSByZW1vdGUga25vd3MgaXQgaXMgZG9uZTsgd2l0aCByZXVzZSBpdCBzdGF5cyBhZHZlcnRpc2VkLiAqLwogICAgICAgICAgICAgICAgY29uc3QgaW50IHJldXNlID0gKGctPmZlYXR1cmVzICYgUUNPTV9HTElOS19GRUFUVVJFX0lOVEVOVF9SRVVTRSkgIT0gMDsKICAgICAgICAgICAgICAgIGlmIChjb21tYW5kKGcsIHJldXNlID8gUUNPTV9HTElOS19SWF9ET05FX1dfUkVVU0UgOiBRQ09NX0dMSU5LX1JYX0RPTkUsIGMtPmxjaWQsIGxpaWQpID09IFFjb21HbGlua09rICYmICFyZXVzZSkKICAgICAgICAgICAgICAgICAgICBjLT5sb2NhbFtpbmRleF0uYWR2ZXJ0aXNlZCA9IDA7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgYy0+bG9jYWxbaW5kZXhdLmZpbGwgPSBmaWxsOwogICAgfQogICAgcnhfYWR2YW5jZSgmZy0+cngsIGFsaWduOCgxNiArIGNodW5rKSk7CiAgICByZXR1cm4gMTsKfQoKLyogT25lIG1lc3NhZ2UgYXQgdGhlIEZJRk8gdGFpbDogMSBoYW5kbGVkLCAwIGluY29tcGxldGUgKHdhaXQgZm9yIG1vcmUpLCBuZWdhdGl2ZSBvbiBhIGJyb2tlbiBzdHJlYW0uICovCgovKiBBZGRzIG5hbWUgdG8gdGhlIGxpc3Qgb2Ygb3BlbnMgbm9ib2R5IHNlcnZlcyB1bmxlc3MgaXQgaXMgdGhlcmUgYWxyZWFkeSBvciBkb2VzIG5vdCBmaXQuICovCnN0YXRpYyB2b2lkIG5vdGVfdW5rbm93bihRY29tR2xpbmsgKmcsIGNvbnN0IGNoYXIgKm5hbWUpCnsKICAgIGNoYXIgKmxpc3QgPSBnLT51bmtub3duX25hbWVzOwogICAgY29uc3QgdW5zaWduZWQgY2FwID0gc2l6ZW9mIGctPnVua25vd25fbmFtZXM7CiAgICB1bnNpZ25lZCBuID0gMCwgdXNlZCA9IDA7CiAgICB3aGlsZSAobiA8IFFDT01fR0xJTktfTkFNRSAmJiBuYW1lW25dKSArK247CiAgICB3aGlsZSAodXNlZCA8IGNhcCAmJiBsaXN0W3VzZWRdKSArK3VzZWQ7CiAgICBmb3IgKHVuc2lnbmVkIGF0ID0gMDsgYXQgPCB1c2VkOykgewogICAgICAgIHVuc2lnbmVkIGVuZCA9IGF0OwogICAgICAgIHdoaWxlIChlbmQgPCB1c2VkICYmIGxpc3RbZW5kXSAhPSAnICcpICsrZW5kOwogICAgICAgIHVuc2lnbmVkIHNhbWUgPSBlbmQgLSBhdCA9PSBuOwogICAgICAgIGZvciAodW5zaWduZWQgYiA9IDA7IHNhbWUgJiYgYiA8IG47ICsrYikgc2FtZSA9IGxpc3RbYXQgKyBiXSA9PSBuYW1lW2JdOwogICAgICAgIGlmIChzYW1lKSByZXR1cm47CiAgICAgICAgYXQgPSBlbmQgKyAxOwogICAgfQogICAgaWYgKCFuIHx8IHVzZWQgKyAodXNlZCA/IDEgOiAwKSArIG4gKyAxID4gY2FwKSByZXR1cm47CiAgICBpZiAodXNlZCkgbGlzdFt1c2VkKytdID0gJyAnOwogICAgZm9yICh1bnNpZ25lZCBiID0gMDsgYiA8IG47ICsrYikgbGlzdFt1c2VkKytdID0gbmFtZVtiXTsKICAgIGxpc3RbdXNlZF0gPSAwOwp9CnN0YXRpYyBpbnQgcmVjZWl2ZV9vbmUoUWNvbUdsaW5rICpnKQp7CiAgICBjb25zdCB1aW50MzJfdCBhdmFpbCA9IHFjb21fZ2xpbmtfcnhfYXZhaWwoJmctPnJ4KTsKICAgIHVpbnQ4X3QgbVs4XTsKICAgIGlmIChhdmFpbCA8IDgpIHJldHVybiAwOwogICAgcnhfcGVlaygmZy0+cngsIDAsIG0sIDgpOwogICAgY29uc3QgdWludDE2X3QgY21kID0gKHVpbnQxNl90KShtWzBdIHwgbVsxXSA8PCA4KSwgcGFyYW0xID0gKHVpbnQxNl90KShtWzJdIHwgbVszXSA8PCA4KTsKICAgIGNvbnN0IHVpbnQzMl90IHBhcmFtMiA9IGxlMzIobSArIDQpOwogICAgUWNvbUdsaW5rQ2hhbm5lbCAqYzsKICAgIHN3aXRjaCAoY21kKSB7CiAgICBjYXNlIFFDT01fR0xJTktfVkVSU0lPTjoKICAgICAgICBpZiAocGFyYW0xID09IEdMSU5LX1ZFUlNJT05fMSkgZy0+ZmVhdHVyZXMgJj0gcGFyYW0yOwogICAgICAgIGlmIChwYXJhbTEgJiYgY29tbWFuZChnLCBRQ09NX0dMSU5LX1ZFUlNJT05fQUNLLCBHTElOS19WRVJTSU9OXzEsIGctPmZlYXR1cmVzKSkgcmV0dXJuIDA7CiAgICAgICAgZy0+dmVyc2lvbl9hZ3JlZWQgPSBwYXJhbTEgIT0gMDsKICAgICAgICBicmVhazsKICAgIGNhc2UgUUNPTV9HTElOS19WRVJTSU9OX0FDSzoKICAgICAgICBpZiAocGFyYW0xID09IEdMSU5LX1ZFUlNJT05fMSAmJiBwYXJhbTIgIT0gZy0+ZmVhdHVyZXMpIHsKICAgICAgICAgICAgZy0+ZmVhdHVyZXMgJj0gcGFyYW0yOwogICAgICAgICAgICBpZiAoY29tbWFuZChnLCBRQ09NX0dMSU5LX1ZFUlNJT04sIEdMSU5LX1ZFUlNJT05fMSwgZy0+ZmVhdHVyZXMpKSByZXR1cm4gMDsKICAgICAgICB9CiAgICAgICAgZy0+dmVyc2lvbl9hZ3JlZWQgPSBwYXJhbTEgIT0gMDsKICAgICAgICBicmVhazsKICAgIGNhc2UgUUNPTV9HTElOS19PUEVOOiB7CiAgICAgICAgY29uc3QgdWludDMyX3QgbiA9IHBhcmFtMiAmIDB4ZmZmZjsKICAgICAgICBpZiAobiA+IGctPnJ4Lmxlbmd0aCB8fCBuID09IDApIHJldHVybiBRY29tR2xpbmtDb3JydXB0OwogICAgICAgIGlmIChhdmFpbCA8IDggKyBuKSByZXR1cm4gMDsKICAgICAgICBjaGFyIG5hbWVbUUNPTV9HTElOS19OQU1FXSA9IHswfTsKICAgICAgICByeF9wZWVrKCZnLT5yeCwgOCwgKHVpbnQ4X3QgKiluYW1lLCBuIDwgUUNPTV9HTElOS19OQU1FID8gbiA6IFFDT01fR0xJTktfTkFNRSAtIDEpOwogICAgICAgIG5hbWVbUUNPTV9HTElOS19OQU1FIC0gMV0gPSAwOwogICAgICAgIGMgPSAwOwogICAgICAgIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCBRQ09NX0dMSU5LX01BWF9DSEFOTkVMUyAmJiAhYzsgKytpKSB7CiAgICAgICAgICAgIFFjb21HbGlua0NoYW5uZWwgKmsgPSAmZy0+Y2hhbm5lbFtpXTsKICAgICAgICAgICAgdW5zaWduZWQgc2FtZSA9IGstPnVzZWQ7CiAgICAgICAgICAgIGZvciAodW5zaWduZWQgYiA9IDA7IHNhbWUgJiYgYiA8IFFDT01fR0xJTktfTkFNRTsgKytiKSB7CiAgICAgICAgICAgICAgICBpZiAoay0+bmFtZVtiXSAhPSBuYW1lW2JdKSBzYW1lID0gMDsKICAgICAgICAgICAgICAgIGlmICghbmFtZVtiXSkgYnJlYWs7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKHNhbWUpIGMgPSBrOwogICAgICAgIH0KICAgICAgICBpZiAoIWMpIHsKICAgICAgICAgICAgZy0+dW5rbm93bl9vcGVucysrOwogICAgICAgICAgICBmb3IgKHVuc2lnbmVkIGIgPSAwOyBiIDwgUUNPTV9HTElOS19OQU1FOyArK2IpIGctPmxhc3RfdW5rbm93bltiXSA9IG5hbWVbYl07CiAgICAgICAgICAgIG5vdGVfdW5rbm93bihnLCBuYW1lKTsKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBpZiAoYy0+cmVtb3RlX29wZW4gJiYgYy0+dXAgJiYgYy0+Y2xpZW50LnN0YXRlKSBjLT5jbGllbnQuc3RhdGUoYy0+Y29udGV4dCwgYywgMCk7CiAgICAgICAgICAgIGlmIChjLT5yZW1vdGVfb3BlbikgcmVzZXRfY2hhbm5lbChjKTsKICAgICAgICAgICAgaWYgKGNvbW1hbmQoZywgUUNPTV9HTElOS19PUEVOX0FDSywgcGFyYW0xLCAwKSkgcmV0dXJuIDA7CiAgICAgICAgICAgIGMtPnJjaWQgPSBwYXJhbTE7CiAgICAgICAgICAgIGMtPnJlbW90ZV9vcGVuID0gMTsKICAgICAgICB9CiAgICAgICAgcnhfYWR2YW5jZSgmZy0+cngsIGFsaWduOCg4ICsgbikpOwogICAgICAgIGctPnJ4X21lc3NhZ2VzKys7CiAgICAgICAgcmV0dXJuIDE7CiAgICB9CiAgICBjYXNlIFFDT01fR0xJTktfT1BFTl9BQ0s6CiAgICAgICAgaWYgKChjID0gYnlfbGNpZChnLCBwYXJhbTEpKSAmJiBjLT5vcGVuX3NlbnQgPT0gMSkgYy0+b3Blbl9hY2tlZCA9IDE7CiAgICAgICAgYnJlYWs7CiAgICBjYXNlIFFDT01fR0xJTktfQ0xPU0U6CiAgICAgICAgaWYgKGNvbW1hbmQoZywgUUNPTV9HTElOS19DTE9TRV9BQ0ssIHBhcmFtMSwgMCkpIHJldHVybiAwOwogICAgICAgIGlmICgoYyA9IGJ5X3JjaWQoZywgcGFyYW0xKSkpIHsKICAgICAgICAgICAgY29uc3QgaW50IHdhcyA9IGMtPnVwOwogICAgICAgICAgICBpZiAoYy0+b3Blbl9zZW50ID09IDEgJiYgY29tbWFuZChnLCBRQ09NX0dMSU5LX0NMT1NFLCBjLT5sY2lkLCAwKSkgcmV0dXJuIDA7CiAgICAgICAgICAgIHJlc2V0X2NoYW5uZWwoYyk7CiAgICAgICAgICAgIGlmICh3YXMgJiYgYy0+Y2xpZW50LnN0YXRlKSBjLT5jbGllbnQuc3RhdGUoYy0+Y29udGV4dCwgYywgMCk7CiAgICAgICAgfQogICAgICAgIGJyZWFrOwogICAgY2FzZSBRQ09NX0dMSU5LX0NMT1NFX0FDSzoKICAgICAgICBicmVhazsKICAgIGNhc2UgUUNPTV9HTElOS19JTlRFTlQ6IHsKICAgICAgICBpZiAocGFyYW0yID4gKGctPnJ4Lmxlbmd0aCAtIDgpIC8gOCkgcmV0dXJuIFFjb21HbGlua0NvcnJ1cHQ7CiAgICAgICAgY29uc3QgdWludDMyX3QgYnl0ZXMgPSA4ICsgOCAqIHBhcmFtMjsKICAgICAgICBpZiAoYXZhaWwgPCBieXRlcykgcmV0dXJuIDA7CiAgICAgICAgYyA9IGJ5X3JjaWQoZywgcGFyYW0xKTsKICAgICAgICBmb3IgKHVpbnQzMl90IGkgPSAwOyBpIDwgcGFyYW0yOyArK2kpIHsKICAgICAgICAgICAgdWludDhfdCBwYWlyWzhdOwogICAgICAgICAgICByeF9wZWVrKCZnLT5yeCwgOCArIDggKiBpLCBwYWlyLCA4KTsKICAgICAgICAgICAgaWYgKCFjKSBjb250aW51ZTsKICAgICAgICAgICAgdW5zaWduZWQgc2xvdCA9IFFDT01fR0xJTktfTUFYX1JFTU9URV9JTlRFTlRTOwogICAgICAgICAgICBmb3IgKHVuc2lnbmVkIGsgPSAwOyBrIDwgUUNPTV9HTElOS19NQVhfUkVNT1RFX0lOVEVOVFM7ICsraykKICAgICAgICAgICAgICAgIGlmICghYy0+cmVtb3RlW2tdLnZhbGlkKSB7c2xvdCA9IGs7IGJyZWFrO30KICAgICAgICAgICAgLyogRnVsbDogYSBsYXJnZXIgaW50ZW50ICh0aGUgb25lIGEgc2VuZCBhc2tlZCBmb3IpIHJlcGxhY2VzIHRoZSBzbWFsbGVzdCBpZGxlIG9uZSwgc28gaXQgaXMgbmV2ZXIgbG9zdC4gKi8KICAgICAgICAgICAgaWYgKHNsb3QgPT0gUUNPTV9HTElOS19NQVhfUkVNT1RFX0lOVEVOVFMpCiAgICAgICAgICAgICAgICBmb3IgKHVuc2lnbmVkIGsgPSAwOyBrIDwgUUNPTV9HTElOS19NQVhfUkVNT1RFX0lOVEVOVFM7ICsraykKICAgICAgICAgICAgICAgICAgICBpZiAoIWMtPnJlbW90ZVtrXS5idXN5ICYmIGMtPnJlbW90ZVtrXS5zaXplIDwgbGUzMihwYWlyKSAmJgogICAgICAgICAgICAgICAgICAgICAgICAoc2xvdCA9PSBRQ09NX0dMSU5LX01BWF9SRU1PVEVfSU5URU5UUyB8fCBjLT5yZW1vdGVba10uc2l6ZSA8IGMtPnJlbW90ZVtzbG90XS5zaXplKSkgc2xvdCA9IGs7CiAgICAgICAgICAgIGlmIChzbG90ID09IFFDT01fR0xJTktfTUFYX1JFTU9URV9JTlRFTlRTKSB7Zy0+ZHJvcHBlZCsrOyBjb250aW51ZTt9CiAgICAgICAgICAgIGMtPnJlbW90ZVtzbG90XS5zaXplID0gbGUzMihwYWlyKTsKICAgICAgICAgICAgYy0+cmVtb3RlW3Nsb3RdLmlkID0gbGUzMihwYWlyICsgNCk7CiAgICAgICAgICAgIGMtPnJlbW90ZVtzbG90XS52YWxpZCA9IDE7CiAgICAgICAgICAgIGMtPnJlbW90ZVtzbG90XS5idXN5ID0gMDsKICAgICAgICB9CiAgICAgICAgaWYgKGMpIGMtPmludGVudF9hc2tlZCA9IDA7CiAgICAgICAgcnhfYWR2YW5jZSgmZy0+cngsIGFsaWduOChieXRlcykpOwogICAgICAgIGctPnJ4X21lc3NhZ2VzKys7CiAgICAgICAgcmV0dXJuIDE7CiAgICB9CiAgICBjYXNlIFFDT01fR0xJTktfUlhfRE9ORToKICAgIGNhc2UgUUNPTV9HTElOS19SWF9ET05FX1dfUkVVU0U6CiAgICAgICAgaWYgKChjID0gYnlfcmNpZChnLCBwYXJhbTEpKSkKICAgICAgICAgICAgZm9yICh1bnNpZ25lZCBrID0gMDsgayA8IFFDT01fR0xJTktfTUFYX1JFTU9URV9JTlRFTlRTOyArK2spCiAgICAgICAgICAgICAgICBpZiAoYy0+cmVtb3RlW2tdLnZhbGlkICYmIGMtPnJlbW90ZVtrXS5pZCA9PSBwYXJhbTIpIHsKICAgICAgICAgICAgICAgICAgICBjLT5yZW1vdGVba10uYnVzeSA9IDA7CiAgICAgICAgICAgICAgICAgICAgaWYgKGNtZCA9PSBRQ09NX0dMSU5LX1JYX0RPTkUpIGMtPnJlbW90ZVtrXS52YWxpZCA9IDA7CiAgICAgICAgICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgYnJlYWs7CiAgICBjYXNlIFFDT01fR0xJTktfUlhfSU5URU5UX1JFUTogewogICAgICAgIC8qIEdyYW50IGl0IGlmIGEgYnVmZmVyIG9mIG91cnMgdGhhdCBpcyBiaWcgZW5vdWdoIGlzIG5vdCBhZHZlcnRpc2VkIChhbGwgYXJlLCBub3JtYWxseTogdGhlbiByZWZ1c2UpLiAqLwogICAgICAgIGludCBncmFudGVkID0gMDsKICAgICAgICBpZiAoKGMgPSBieV9yY2lkKGcsIHBhcmFtMSkpICYmIGMtPnVwICYmIHBhcmFtMiA8PSBjLT5pbnRlbnRfc2l6ZSkKICAgICAgICAgICAgZm9yICh1bnNpZ25lZCBrID0gMDsgayA8IGMtPmludGVudF9jb3VudDsgKytrKQogICAgICAgICAgICAgICAgaWYgKCFjLT5sb2NhbFtrXS5hZHZlcnRpc2VkICYmICFjLT5sb2NhbFtrXS5idXN5KSB7CiAgICAgICAgICAgICAgICAgICAgaWYgKGFkdmVydGlzZShnLCBjLCBrKSkgcmV0dXJuIDA7CiAgICAgICAgICAgICAgICAgICAgZ3JhbnRlZCA9IDE7CiAgICAgICAgICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgaWYgKGNvbW1hbmQoZywgUUNPTV9HTElOS19SWF9JTlRFTlRfUkVRX0FDSywgYyA/IGMtPmxjaWQgOiBwYXJhbTEsICh1aW50MzJfdClncmFudGVkKSkgcmV0dXJuIDA7CiAgICAgICAgYnJlYWs7CiAgICB9CiAgICBjYXNlIFFDT01fR0xJTktfUlhfSU5URU5UX1JFUV9BQ0s6CiAgICAgICAgaWYgKChjID0gYnlfcmNpZChnLCBwYXJhbTEpKSAmJiAhcGFyYW0yKSBjLT5pbnRlbnRfYXNrZWQgPSAwOwogICAgICAgIGJyZWFrOwogICAgY2FzZSBRQ09NX0dMSU5LX1RYX0RBVEE6CiAgICBjYXNlIFFDT01fR0xJTktfVFhfREFUQV9DT05UOiB7CiAgICAgICAgY29uc3QgaW50IHJjID0gaGFuZGxlX2RhdGEoZywgY21kLCBwYXJhbTEsIHBhcmFtMiwgYXZhaWwpOwogICAgICAgIGlmIChyYyA9PSAxKSBnLT5yeF9tZXNzYWdlcysrOwogICAgICAgIHJldHVybiByYzsKICAgIH0KICAgIGNhc2UgUUNPTV9HTElOS19SRUFEX05PVElGOgogICAgICAgIGctPmtpY2tfcGVuZGluZyA9IDE7CiAgICAgICAgYnJlYWs7CiAgICBjYXNlIFFDT01fR0xJTktfU0lHTkFMUzoKICAgICAgICBicmVhazsKICAgIGRlZmF1bHQ6CiAgICAgICAgcmV0dXJuIFFjb21HbGlua0NvcnJ1cHQ7CiAgICB9CiAgICByeF9hZHZhbmNlKCZnLT5yeCwgOCk7CiAgICBnLT5yeF9tZXNzYWdlcysrOwogICAgcmV0dXJuIDE7Cn0KCmludCBxY29tX2dsaW5rX3BvbGwoUWNvbUdsaW5rICpnKQp7CiAgICBpZiAoZy0+YnJva2VuKSByZXR1cm4gUWNvbUdsaW5rQ29ycnVwdDsKICAgIGludCBoYW5kbGVkID0gMDsKICAgIGctPm5vdGlmeV9zZW50ID0gMDsKICAgIHByb2dyZXNzKGcpOwogICAgLyogQm91bmRlZDogYXQgbW9zdCBvbmUgRklGTydzIHdvcnRoIG9mIG1pbmltYWwgbWVzc2FnZXMgcGVyIGNhbGwuICovCiAgICBmb3IgKHVpbnQzMl90IGJ1ZGdldCA9IGctPnJ4Lmxlbmd0aCAvIDggKyAxOyBnLT5yeC5kYXRhICYmIGJ1ZGdldDsgLS1idWRnZXQpIHsKICAgICAgICBjb25zdCBpbnQgcmMgPSByZWNlaXZlX29uZShnKTsKICAgICAgICBpZiAocmMgPCAwKSB7Zy0+YnJva2VuID0gMTsgaGFuZGxlZCA9IHJjOyBicmVhazt9CiAgICAgICAgaWYgKCFyYykgYnJlYWs7CiAgICAgICAgKytoYW5kbGVkOwogICAgfQogICAgaWYgKCFnLT5icm9rZW4pIHByb2dyZXNzKGcpOwogICAgaWYgKGctPmtpY2tfcGVuZGluZyAmJiBnLT5raWNrKSB7Zy0+a2lja19wZW5kaW5nID0gMDsgZy0+a2ljayhnLT5raWNrX2NvbnRleHQpO30KICAgIHJldHVybiBoYW5kbGVkOwp9CgppbnQgcWNvbV9nbGlua19zZW5kKFFjb21HbGluayAqZywgUWNvbUdsaW5rQ2hhbm5lbCAqYywgY29uc3Qgdm9pZCAqZGF0YSwgdWludDMyX3QgbGVuZ3RoKQp7CiAgICBpZiAoIWcgfHwgIWMgfHwgKCFkYXRhICYmIGxlbmd0aCkpIHJldHVybiBRY29tR2xpbmtBcmd1bWVudDsKICAgIGlmIChnLT5icm9rZW4gfHwgIWMtPnVwKSByZXR1cm4gUWNvbUdsaW5rTm90T3BlbjsKICAgIGlmIChhbGlnbjgoMTYgKyBsZW5ndGgpID4gZy0+dHgubGVuZ3RoIC8gMikgcmV0dXJuIFFjb21HbGlua1Rvb0JpZzsKICAgIHVuc2lnbmVkIGJlc3QgPSBRQ09NX0dMSU5LX01BWF9SRU1PVEVfSU5URU5UUzsKICAgIGZvciAodW5zaWduZWQgayA9IDA7IGsgPCBRQ09NX0dMSU5LX01BWF9SRU1PVEVfSU5URU5UUzsgKytrKQogICAgICAgIGlmIChjLT5yZW1vdGVba10udmFsaWQgJiYgIWMtPnJlbW90ZVtrXS5idXN5ICYmIGMtPnJlbW90ZVtrXS5zaXplID49IGxlbmd0aCAmJgogICAgICAgICAgICAoYmVzdCA9PSBRQ09NX0dMSU5LX01BWF9SRU1PVEVfSU5URU5UUyB8fCBjLT5yZW1vdGVba10uc2l6ZSA8IGMtPnJlbW90ZVtiZXN0XS5zaXplKSkKICAgICAgICAgICAgYmVzdCA9IGs7CiAgICBpZiAoYmVzdCA9PSBRQ09NX0dMSU5LX01BWF9SRU1PVEVfSU5URU5UUykgewogICAgICAgIGlmICghYy0+aW50ZW50X2Fza2VkICYmIGNvbW1hbmQoZywgUUNPTV9HTElOS19SWF9JTlRFTlRfUkVRLCBjLT5sY2lkLCBsZW5ndGgpID09IFFjb21HbGlua09rKSBjLT5pbnRlbnRfYXNrZWQgPSAxOwogICAgICAgIGlmIChnLT5raWNrX3BlbmRpbmcgJiYgZy0+a2ljaykge2ctPmtpY2tfcGVuZGluZyA9IDA7IGctPmtpY2soZy0+a2lja19jb250ZXh0KTt9CiAgICAgICAgcmV0dXJuIFFjb21HbGlua0FnYWluOwogICAgfQogICAgdWludDhfdCBoWzE2XTsKICAgIGhbMF0gPSBRQ09NX0dMSU5LX1RYX0RBVEE7IGhbMV0gPSAwOyBoWzJdID0gKHVpbnQ4X3QpYy0+bGNpZDsgaFszXSA9ICh1aW50OF90KShjLT5sY2lkID4+IDgpOwogICAgcHV0MzIoaCArIDQsIGMtPnJlbW90ZVtiZXN0XS5pZCk7CiAgICBwdXQzMihoICsgOCwgbGVuZ3RoKTsKICAgIHB1dDMyKGggKyAxMiwgMCk7CiAgICBpZiAodHgoZywgaCwgMTYsIChjb25zdCB1aW50OF90ICopZGF0YSwgbGVuZ3RoKSkgewogICAgICAgIC8qIEFzayB0aGUgcmVtb3RlIHRvIHJpbmcgdXMgb25jZSBpdCBoYXMgcmVhZCwgc28gdGhlIG93bmVyIHJldHJpZXMgdGhlbi4gKi8KICAgICAgICBjb25zdCB1aW50MzJfdCBoZWFkID0gKmctPnR4LmhlYWQsIHRhaWwgPSAqZy0+dHgudGFpbDsKICAgICAgICBpZiAoIWctPm5vdGlmeV9zZW50ICYmIGhlYWQgPCBnLT50eC5sZW5ndGggJiYgdGFpbCA8IGctPnR4Lmxlbmd0aCkgewogICAgICAgICAgICB1aW50OF90IG1bOF0gPSB7UUNPTV9HTElOS19SRUFEX05PVElGLCAwLCAwLCAwLCAwLCAwLCAwLCAwfTsKICAgICAgICAgICAgY29uc3QgdWludDMyX3QgcmF3ID0gdGFpbCA8PSBoZWFkID8gZy0+dHgubGVuZ3RoIC0gaGVhZCArIHRhaWwgOiB0YWlsIC0gaGVhZDsKICAgICAgICAgICAgaWYgKHJhdyA+PSBGVUxMX1JFU0VSVkUgKyA4KSB7dHhfd3JpdGUoZywgbSwgOCwgMCwgMCk7IGctPm5vdGlmeV9zZW50ID0gMTt9CiAgICAgICAgfQogICAgICAgIGlmIChnLT5raWNrX3BlbmRpbmcgJiYgZy0+a2ljaykge2ctPmtpY2tfcGVuZGluZyA9IDA7IGctPmtpY2soZy0+a2lja19jb250ZXh0KTt9CiAgICAgICAgcmV0dXJuIFFjb21HbGlua0FnYWluOwogICAgfQogICAgYy0+cmVtb3RlW2Jlc3RdLmJ1c3kgPSAxOwogICAgaWYgKGctPmtpY2spIHtnLT5raWNrX3BlbmRpbmcgPSAwOyBnLT5raWNrKGctPmtpY2tfY29udGV4dCk7fQogICAgcmV0dXJuIFFjb21HbGlua09rOwp9Cg==
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+#include "QcomGlink.h"
+
+/* The sender keeps 8 bytes so a full FIFO never looks empty, and 16 more for a READ_NOTIF when it runs out of room. */
+#define FULL_RESERVE 8u
+#define BLOCKED_RESERVE 16u
+#define GLINK_VERSION_1 1u
+
+static void barrier(void)
+{
+#if defined(__aarch64__) && defined(KERNEL)
+    __asm__ volatile("dmb osh" ::: "memory");
+#endif
+}
+static uint32_t align8(uint32_t v) {return (v + 7u) & ~7u;}
+static uint32_t le32(const uint8_t *p) {return (uint32_t)p[0] | (uint32_t)p[1] << 8 | (uint32_t)p[2] << 16 | (uint32_t)p[3] << 24;}
+static void put32(uint8_t *p, uint32_t v) {p[0] = (uint8_t)v; p[1] = (uint8_t)(v >> 8); p[2] = (uint8_t)(v >> 16); p[3] = (uint8_t)(v >> 24);}
+static size_t name_length(const char *s) {size_t n = 0; while (n < QCOM_GLINK_NAME - 1 && s[n]) ++n; return n;}
+
+uint32_t qcom_glink_rx_avail(const QcomGlinkFifo *f)
+{
+    if (!f->data || !f->length) return 0;
+    const uint32_t head = *f->head, tail = *f->tail;
+    if (head >= f->length || tail >= f->length) return 0;
+    return head >= tail ? head - tail : f->length - tail + head;
+}
+
+uint32_t qcom_glink_tx_avail(const QcomGlinkFifo *f)
+{
+    const uint32_t head = *f->head, tail = *f->tail;
+    if (head >= f->length || tail >= f->length) return 0;
+    const uint32_t avail = tail <= head ? f->length - head + tail : tail - head;
+    return avail < FULL_RESERVE + BLOCKED_RESERVE ? 0 : avail - FULL_RESERVE - BLOCKED_RESERVE;
+}
+
+static void rx_peek(const QcomGlinkFifo *f, uint32_t offset, uint8_t *to, uint32_t count)
+{
+    uint32_t at = *f->tail + offset;
+    if (at >= f->length) at -= f->length;
+    for (uint32_t i = 0; i < count; ++i) {
+        to[i] = f->data[at];
+        if (++at == f->length) at = 0;
+    }
+}
+
+static void rx_advance(QcomGlinkFifo *f, uint32_t count)
+{
+    uint32_t tail = *f->tail + count;
+    if (tail >= f->length) tail -= f->length;
+    barrier();
+    *f->tail = tail;
+}
+
+/* Writes header and payload as one message (padded to 8 bytes); the caller checked the room. */
+static void tx_write(QcomGlink *g, const uint8_t *header, uint32_t header_length, const uint8_t *data, uint32_t data_length)
+{
+    QcomGlinkFifo *f = &g->tx;
+    uint32_t head = *f->head;
+    for (uint32_t i = 0; i < header_length; ++i) {f->data[head] = header[i]; if (++head == f->length) head = 0;}
+    for (uint32_t i = 0; i < data_length; ++i) {f->data[head] = data[i]; if (++head == f->length) head = 0;}
+    head = align8(head);
+    if (head >= f->length) head -= f->length;
+    barrier();
+    *f->head = head;
+    g->tx_messages++;
+    g->kick_pending = 1;
+}
+
+static int tx(QcomGlink *g, const uint8_t *header, uint32_t header_length, const uint8_t *data, uint32_t data_length)
+{
+    if (align8(header_length + data_length) > qcom_glink_tx_avail(&g->tx)) return QcomGlinkAgain;
+    tx_write(g, header, header_length, data, data_length);
+    return QcomGlinkOk;
+}
+
+static int command(QcomGlink *g, uint16_t cmd, uint16_t param1, uint32_t param2)
+{
+    uint8_t m[8];
+    m[0] = (uint8_t)cmd; m[1] = (uint8_t)(cmd >> 8); m[2] = (uint8_t)param1; m[3] = (uint8_t)(param1 >> 8);
+    put32(m + 4, param2);
+    return tx(g, m, 8, 0, 0);
+}
+
+void qcom_glink_init(QcomGlink *g, QcomGlinkFifo txf, QcomGlinkFifo rxf, void (*kick)(void *), void *kick_context)
+{
+    for (size_t i = 0; i < sizeof *g; ++i) ((uint8_t *)g)[i] = 0;
+    g->tx = txf;
+    g->rx = rxf;
+    g->kick = kick;
+    g->kick_context = kick_context;
+    g->features = QCOM_GLINK_FEATURE_INTENT_REUSE;
+    g->next_lcid = 1;
+    *g->tx.head = 0;
+    *g->rx.tail = 0;
+    barrier();
+}
+
+void qcom_glink_set_rx(QcomGlink *g, volatile uint8_t *data, uint32_t length)
+{
+    g->rx.data = data;
+    g->rx.length = length;
+}
+
+QcomGlinkChannel *qcom_glink_channel(QcomGlink *g, const char *name, uint32_t intent_size, uint32_t intent_count, uint8_t *storage,
+                                     const QcomGlinkClient *client, void *context, int open_now)
+{
+    if (!name || !client || intent_count > QCOM_GLINK_MAX_LOCAL_INTENTS || (intent_count && (!storage || !intent_size))) return 0;
+    for (unsigned i = 0; i < QCOM_GLINK_MAX_CHANNELS; ++i) {
+        QcomGlinkChannel *c = &g->channel[i];
+        if (c->used) continue;
+        for (size_t b = 0; b < sizeof *c; ++b) ((uint8_t *)c)[b] = 0;
+        const size_t n = name_length(name);
+        for (size_t b = 0; b < n; ++b) c->name[b] = name[b];
+        c->used = 1;
+        c->lcid = g->next_lcid++;
+        c->client = *client;
+        c->context = context;
+        c->storage = storage;
+        c->intent_size = intent_size;
+        c->intent_count = intent_count;
+        c->initiator = open_now != 0;
+        c->open_sent = open_now ? 0 : 2;  /* 2: wait for the remote's OPEN before sending ours */
+        return c;
+    }
+    return 0;
+}
+
+static QcomGlinkChannel *by_lcid(QcomGlink *g, uint32_t lcid)
+{
+    for (unsigned i = 0; i < QCOM_GLINK_MAX_CHANNELS; ++i)
+        if (g->channel[i].used && g->channel[i].lcid == lcid) return &g->channel[i];
+    return 0;
+}
+static QcomGlinkChannel *by_rcid(QcomGlink *g, uint32_t rcid)
+{
+    for (unsigned i = 0; i < QCOM_GLINK_MAX_CHANNELS; ++i)
+        if (g->channel[i].used && g->channel[i].remote_open && g->channel[i].rcid == rcid) return &g->channel[i];
+    return 0;
+}
+
+static int send_open(QcomGlink *g, QcomGlinkChannel *c)
+{
+    uint8_t m[8];
+    const uint32_t n = (uint32_t)name_length(c->name) + 1;
+    m[0] = QCOM_GLINK_OPEN; m[1] = 0; m[2] = (uint8_t)c->lcid; m[3] = (uint8_t)(c->lcid >> 8);
+    put32(m + 4, n);
+    if (align8(8 + n) > qcom_glink_tx_avail(&g->tx)) return QcomGlinkAgain;
+    tx_write(g, m, 8, (const uint8_t *)c->name, n);
+    c->open_sent = 1;
+    return QcomGlinkOk;
+}
+
+static int advertise(QcomGlink *g, QcomGlinkChannel *c, unsigned index)
+{
+    uint8_t m[16];
+    m[0] = QCOM_GLINK_INTENT; m[1] = 0; m[2] = (uint8_t)c->lcid; m[3] = (uint8_t)(c->lcid >> 8);
+    put32(m + 4, 1);
+    put32(m + 8, c->intent_size);
+    put32(m + 12, index + 1);
+    const int rc = tx(g, m, 16, 0, 0);
+    if (!rc) {c->local[index].advertised = 1; c->local[index].fill = 0;}
+    return rc;
+}
+
+static void reset_channel(QcomGlinkChannel *c)
+{
+    c->open_acked = c->remote_open = c->up = c->intent_asked = 0;
+    c->open_sent = c->initiator ? 0 : 2;
+    for (unsigned i = 0; i < QCOM_GLINK_MAX_LOCAL_INTENTS; ++i) c->local[i].advertised = c->local[i].busy = 0, c->local[i].fill = 0;
+    for (unsigned i = 0; i < QCOM_GLINK_MAX_REMOTE_INTENTS; ++i) c->remote[i].valid = 0;
+}
+
+/* Channel bring-up and our intents: whatever is due and fits in the FIFO now. */
+static void progress(QcomGlink *g)
+{
+    if (!g->version_sent) {
+        if (command(g, QCOM_GLINK_VERSION, GLINK_VERSION_1, g->features)) return;
+        g->version_sent = 1;
+    }
+    if (!g->version_agreed) return;
+    for (unsigned i = 0; i < QCOM_GLINK_MAX_CHANNELS; ++i) {
+        QcomGlinkChannel *c = &g->channel[i];
+        if (!c->used) continue;
+        if (c->open_sent == 0 || (c->open_sent == 2 && c->remote_open)) {
+            if (send_open(g, c)) return;
+        }
+        if (c->open_sent == 1 && c->open_acked && c->remote_open && !c->up) {
+            for (unsigned k = 0; k < c->intent_count; ++k)
+                if (!c->local[k].advertised && advertise(g, c, k)) return;
+            c->up = 1;
+            if (c->client.state) c->client.state(c->context, c, 1);
+        }
+        if (c->up)
+            for (unsigned k = 0; k < c->intent_count; ++k)
+                if (!c->local[k].advertised && !c->local[k].busy && advertise(g, c, k)) return;
+    }
+}
+
+static int handle_data(QcomGlink *g, uint16_t cmd, uint32_t rcid, uint32_t liid, uint32_t avail)
+{
+    uint8_t h[16];
+    if (avail < 16) return 0;
+    rx_peek(&g->rx, 0, h, 16);
+    const uint32_t chunk = le32(h + 8), left = le32(h + 12);
+    if (chunk > g->rx.length || align8(16 + chunk) < chunk) return QcomGlinkCorrupt;
+    if (avail < 16 + chunk) return 0;  /* not all there yet */
+    QcomGlinkChannel *c = by_rcid(g, rcid);
+    const unsigned index = liid - 1;
+    if (!c || !liid || index >= c->intent_count || !c->local[index].advertised) {
+        g->dropped++;
+    } else {
+        uint32_t fill = cmd == QCOM_GLINK_TX_DATA ? 0 : c->local[index].fill;
+        if ((uint64_t)fill + chunk + left > c->intent_size) {
+            g->dropped++;
+            fill = 0;
+        } else {
+            rx_peek(&g->rx, 16, c->storage + (size_t)index * c->intent_size + fill, chunk);
+            fill += chunk;
+            if (!left) {
+                c->local[index].busy = 1;
+                g->rx_data++;
+                if (c->client.receive) c->client.receive(c->context, c, c->storage + (size_t)index * c->intent_size, fill);
+                c->local[index].busy = 0;
+                fill = 0;
+                /* The intent is ours again once the remote knows it is done; with reuse it stays advertised. */
+                const int reuse = (g->features & QCOM_GLINK_FEATURE_INTENT_REUSE) != 0;
+                if (command(g, reuse ? QCOM_GLINK_RX_DONE_W_REUSE : QCOM_GLINK_RX_DONE, c->lcid, liid) == QcomGlinkOk && !reuse)
+                    c->local[index].advertised = 0;
+            }
+        }
+        c->local[index].fill = fill;
+    }
+    rx_advance(&g->rx, align8(16 + chunk));
+    return 1;
+}
+
+/* One message at the FIFO tail: 1 handled, 0 incomplete (wait for more), negative on a broken stream. */
+
+/* Adds name to the list of opens nobody serves unless it is there already or does not fit. */
+static void note_unknown(QcomGlink *g, const char *name)
+{
+    char *list = g->unknown_names;
+    const unsigned cap = sizeof g->unknown_names;
+    unsigned n = 0, used = 0;
+    while (n < QCOM_GLINK_NAME && name[n]) ++n;
+    while (used < cap && list[used]) ++used;
+    for (unsigned at = 0; at < used;) {
+        unsigned end = at;
+        while (end < used && list[end] != ' ') ++end;
+        unsigned same = end - at == n;
+        for (unsigned b = 0; same && b < n; ++b) same = list[at + b] == name[b];
+        if (same) return;
+        at = end + 1;
+    }
+    if (!n || used + (used ? 1 : 0) + n + 1 > cap) return;
+    if (used) list[used++] = ' ';
+    for (unsigned b = 0; b < n; ++b) list[used++] = name[b];
+    list[used] = 0;
+}
+static int receive_one(QcomGlink *g)
+{
+    const uint32_t avail = qcom_glink_rx_avail(&g->rx);
+    uint8_t m[8];
+    if (avail < 8) return 0;
+    rx_peek(&g->rx, 0, m, 8);
+    const uint16_t cmd = (uint16_t)(m[0] | m[1] << 8), param1 = (uint16_t)(m[2] | m[3] << 8);
+    const uint32_t param2 = le32(m + 4);
+    QcomGlinkChannel *c;
+    switch (cmd) {
+    case QCOM_GLINK_VERSION:
+        if (param1 == GLINK_VERSION_1) g->features &= param2;
+        if (param1 && command(g, QCOM_GLINK_VERSION_ACK, GLINK_VERSION_1, g->features)) return 0;
+        g->version_agreed = param1 != 0;
+        break;
+    case QCOM_GLINK_VERSION_ACK:
+        if (param1 == GLINK_VERSION_1 && param2 != g->features) {
+            g->features &= param2;
+            if (command(g, QCOM_GLINK_VERSION, GLINK_VERSION_1, g->features)) return 0;
+        }
+        g->version_agreed = param1 != 0;
+        break;
+    case QCOM_GLINK_OPEN: {
+        const uint32_t n = param2 & 0xffff;
+        if (n > g->rx.length || n == 0) return QcomGlinkCorrupt;
+        if (avail < 8 + n) return 0;
+        char name[QCOM_GLINK_NAME] = {0};
+        rx_peek(&g->rx, 8, (uint8_t *)name, n < QCOM_GLINK_NAME ? n : QCOM_GLINK_NAME - 1);
+        name[QCOM_GLINK_NAME - 1] = 0;
+        c = 0;
+        for (unsigned i = 0; i < QCOM_GLINK_MAX_CHANNELS && !c; ++i) {
+            QcomGlinkChannel *k = &g->channel[i];
+            unsigned same = k->used;
+            for (unsigned b = 0; same && b < QCOM_GLINK_NAME; ++b) {
+                if (k->name[b] != name[b]) same = 0;
+                if (!name[b]) break;
+            }
+            if (same) c = k;
+        }
+        if (!c) {
+            g->unknown_opens++;
+            for (unsigned b = 0; b < QCOM_GLINK_NAME; ++b) g->last_unknown[b] = name[b];
+            note_unknown(g, name);
+        } else {
+            if (c->remote_open && c->up && c->client.state) c->client.state(c->context, c, 0);
+            if (c->remote_open) reset_channel(c);
+            if (command(g, QCOM_GLINK_OPEN_ACK, param1, 0)) return 0;
+            c->rcid = param1;
+            c->remote_open = 1;
+        }
+        rx_advance(&g->rx, align8(8 + n));
+        g->rx_messages++;
+        return 1;
+    }
+    case QCOM_GLINK_OPEN_ACK:
+        if ((c = by_lcid(g, param1)) && c->open_sent == 1) c->open_acked = 1;
+        break;
+    case QCOM_GLINK_CLOSE:
+        if (command(g, QCOM_GLINK_CLOSE_ACK, param1, 0)) return 0;
+        if ((c = by_rcid(g, param1))) {
+            const int was = c->up;
+            if (c->open_sent == 1 && command(g, QCOM_GLINK_CLOSE, c->lcid, 0)) return 0;
+            reset_channel(c);
+            if (was && c->client.state) c->client.state(c->context, c, 0);
+        }
+        break;
+    case QCOM_GLINK_CLOSE_ACK:
+        break;
+    case QCOM_GLINK_INTENT: {
+        if (param2 > (g->rx.length - 8) / 8) return QcomGlinkCorrupt;
+        const uint32_t bytes = 8 + 8 * param2;
+        if (avail < bytes) return 0;
+        c = by_rcid(g, param1);
+        for (uint32_t i = 0; i < param2; ++i) {
+            uint8_t pair[8];
+            rx_peek(&g->rx, 8 + 8 * i, pair, 8);
+            if (!c) continue;
+            unsigned slot = QCOM_GLINK_MAX_REMOTE_INTENTS;
+            for (unsigned k = 0; k < QCOM_GLINK_MAX_REMOTE_INTENTS; ++k)
+                if (!c->remote[k].valid) {slot = k; break;}
+            /* Full: a larger intent (the one a send asked for) replaces the smallest idle one, so it is never lost. */
+            if (slot == QCOM_GLINK_MAX_REMOTE_INTENTS)
+                for (unsigned k = 0; k < QCOM_GLINK_MAX_REMOTE_INTENTS; ++k)
+                    if (!c->remote[k].busy && c->remote[k].size < le32(pair) &&
+                        (slot == QCOM_GLINK_MAX_REMOTE_INTENTS || c->remote[k].size < c->remote[slot].size)) slot = k;
+            if (slot == QCOM_GLINK_MAX_REMOTE_INTENTS) {g->dropped++; continue;}
+            c->remote[slot].size = le32(pair);
+            c->remote[slot].id = le32(pair + 4);
+            c->remote[slot].valid = 1;
+            c->remote[slot].busy = 0;
+        }
+        if (c) c->intent_asked = 0;
+        rx_advance(&g->rx, align8(bytes));
+        g->rx_messages++;
+        return 1;
+    }
+    case QCOM_GLINK_RX_DONE:
+    case QCOM_GLINK_RX_DONE_W_REUSE:
+        if ((c = by_rcid(g, param1)))
+            for (unsigned k = 0; k < QCOM_GLINK_MAX_REMOTE_INTENTS; ++k)
+                if (c->remote[k].valid && c->remote[k].id == param2) {
+                    c->remote[k].busy = 0;
+                    if (cmd == QCOM_GLINK_RX_DONE) c->remote[k].valid = 0;
+                    break;
+                }
+        break;
+    case QCOM_GLINK_RX_INTENT_REQ: {
+        /* Grant it if a buffer of ours that is big enough is not advertised (all are, normally: then refuse). */
+        int granted = 0;
+        if ((c = by_rcid(g, param1)) && c->up && param2 <= c->intent_size)
+            for (unsigned k = 0; k < c->intent_count; ++k)
+                if (!c->local[k].advertised && !c->local[k].busy) {
+                    if (advertise(g, c, k)) return 0;
+                    granted = 1;
+                    break;
+                }
+        if (command(g, QCOM_GLINK_RX_INTENT_REQ_ACK, c ? c->lcid : param1, (uint32_t)granted)) return 0;
+        break;
+    }
+    case QCOM_GLINK_RX_INTENT_REQ_ACK:
+        if ((c = by_rcid(g, param1)) && !param2) c->intent_asked = 0;
+        break;
+    case QCOM_GLINK_TX_DATA:
+    case QCOM_GLINK_TX_DATA_CONT: {
+        const int rc = handle_data(g, cmd, param1, param2, avail);
+        if (rc == 1) g->rx_messages++;
+        return rc;
+    }
+    case QCOM_GLINK_READ_NOTIF:
+        g->kick_pending = 1;
+        break;
+    case QCOM_GLINK_SIGNALS:
+        break;
+    default:
+        return QcomGlinkCorrupt;
+    }
+    rx_advance(&g->rx, 8);
+    g->rx_messages++;
+    return 1;
+}
+
+int qcom_glink_poll(QcomGlink *g)
+{
+    if (g->broken) return QcomGlinkCorrupt;
+    int handled = 0;
+    g->notify_sent = 0;
+    progress(g);
+    /* Bounded: at most one FIFO's worth of minimal messages per call. */
+    for (uint32_t budget = g->rx.length / 8 + 1; g->rx.data && budget; --budget) {
+        const int rc = receive_one(g);
+        if (rc < 0) {g->broken = 1; handled = rc; break;}
+        if (!rc) break;
+        ++handled;
+    }
+    if (!g->broken) progress(g);
+    if (g->kick_pending && g->kick) {g->kick_pending = 0; g->kick(g->kick_context);}
+    return handled;
+}
+
+int qcom_glink_send(QcomGlink *g, QcomGlinkChannel *c, const void *data, uint32_t length)
+{
+    if (!g || !c || (!data && length)) return QcomGlinkArgument;
+    if (g->broken || !c->up) return QcomGlinkNotOpen;
+    if (align8(16 + length) > g->tx.length / 2) return QcomGlinkTooBig;
+    unsigned best = QCOM_GLINK_MAX_REMOTE_INTENTS;
+    for (unsigned k = 0; k < QCOM_GLINK_MAX_REMOTE_INTENTS; ++k)
+        if (c->remote[k].valid && !c->remote[k].busy && c->remote[k].size >= length &&
+            (best == QCOM_GLINK_MAX_REMOTE_INTENTS || c->remote[k].size < c->remote[best].size))
+            best = k;
+    if (best == QCOM_GLINK_MAX_REMOTE_INTENTS) {
+        if (!c->intent_asked && command(g, QCOM_GLINK_RX_INTENT_REQ, c->lcid, length) == QcomGlinkOk) c->intent_asked = 1;
+        if (g->kick_pending && g->kick) {g->kick_pending = 0; g->kick(g->kick_context);}
+        return QcomGlinkAgain;
+    }
+    uint8_t h[16];
+    h[0] = QCOM_GLINK_TX_DATA; h[1] = 0; h[2] = (uint8_t)c->lcid; h[3] = (uint8_t)(c->lcid >> 8);
+    put32(h + 4, c->remote[best].id);
+    put32(h + 8, length);
+    put32(h + 12, 0);
+    if (tx(g, h, 16, (const uint8_t *)data, length)) {
+        /* Ask the remote to ring us once it has read, so the owner retries then. */
+        const uint32_t head = *g->tx.head, tail = *g->tx.tail;
+        if (!g->notify_sent && head < g->tx.length && tail < g->tx.length) {
+            uint8_t m[8] = {QCOM_GLINK_READ_NOTIF, 0, 0, 0, 0, 0, 0, 0};
+            const uint32_t raw = tail <= head ? g->tx.length - head + tail : tail - head;
+            if (raw >= FULL_RESERVE + 8) {tx_write(g, m, 8, 0, 0); g->notify_sent = 1;}
+        }
+        if (g->kick_pending && g->kick) {g->kick_pending = 0; g->kick(g->kick_context);}
+        return QcomGlinkAgain;
+    }
+    c->remote[best].busy = 1;
+    if (g->kick) {g->kick_pending = 0; g->kick(g->kick_context);}
+    return QcomGlinkOk;
+}

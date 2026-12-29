@@ -1,1 +1,370 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KLyogWmVyby1hbGxvY2F0aW9uIHByb3RvYnVmIHdpcmUtZm9ybWF0IGVuY29kZXIvZGVjb2RlciAoQzExLCBmcmVlc3RhbmRpbmcgPHN0ZGludC5oPi88c3RkZGVmLmg+IG9ubHkpLgogKiBQb3J0ZWQgZnJvbSBTaGFya3lXT0EgcXNoX3BiLmggZm9yIFF1YWxjb21tIFNFRS9RU0ggc2Vuc29yIG1lc3NhZ2VzIG9uIFNNODU1MCBBRFNQLgogKiBQdXJlIGludGVnZXIgb3BlcmF0aW9ucyBvbmx5IChubyBmbG9hdGluZy1wb2ludCByZWdpc3RlciB1c2FnZSBpbnNpZGUga2VybmVsIGNvbnRleHQpLiAqLwojaWZuZGVmIFFDT01fUVNIX1BCX0gKI2RlZmluZSBRQ09NX1FTSF9QQl9ICgojaW5jbHVkZSA8c3RkZGVmLmg+CiNpbmNsdWRlIDxzdGRpbnQuaD4KCiNkZWZpbmUgUVNIUEJfT0sgICAgICAgICAgIDAKI2RlZmluZSBRU0hQQl9FTkQgICAgICAgICAgMQojZGVmaW5lIFFTSFBCX0VfVFJVTkMgICAgKC0xKQojZGVmaW5lIFFTSFBCX0VfT1ZFUkZMT1cgKC0yKQojZGVmaW5lIFFTSFBCX0VfQkFES0VZICAgKC0zKQojZGVmaW5lIFFTSFBCX0VfQkFEV0lSRSAgKC00KQojZGVmaW5lIFFTSFBCX0VfR1JPVVAgICAgKC01KQojZGVmaW5lIFFTSFBCX0VfTEVOICAgICAgKC02KQojZGVmaW5lIFFTSFBCX0VfTk9TUEFDRSAgKC03KQojZGVmaW5lIFFTSFBCX0VfQVJHICAgICAgKC04KQojZGVmaW5lIFFTSFBCX0VfV0lSRVRZUEUgKC05KQoKI2RlZmluZSBRU0hQQl9XVF9WQVJJTlQgMHUKI2RlZmluZSBRU0hQQl9XVF9JNjQgICAgMXUKI2RlZmluZSBRU0hQQl9XVF9MRU4gICAgMnUKI2RlZmluZSBRU0hQQl9XVF9TR1JPVVAgM3UKI2RlZmluZSBRU0hQQl9XVF9FR1JPVVAgNHUKI2RlZmluZSBRU0hQQl9XVF9JMzIgICAgNXUKCiNkZWZpbmUgUVNIUEJfRklFTERfTUlOICAgICAgICAxdQojZGVmaW5lIFFTSFBCX0ZJRUxEX01BWCAgICAgICAgNTM2ODcwOTExdQojZGVmaW5lIFFTSFBCX1ZBUklOVF9NQVhfQllURVMgMTB1CgpzdGF0aWMgaW5saW5lIGludCBxc2hwYl93aXJlX3ZhbGlkKHVpbnQzMl90IHdpcmUpCnsKICAgIHJldHVybiB3aXJlID09IFFTSFBCX1dUX1ZBUklOVCB8fCB3aXJlID09IFFTSFBCX1dUX0k2NCB8fCB3aXJlID09IFFTSFBCX1dUX0xFTiB8fCB3aXJlID09IFFTSFBCX1dUX0kzMjsKfQoKdHlwZWRlZiBzdHJ1Y3QgewogICAgY29uc3QgdWludDhfdCAqYnVmOwogICAgc2l6ZV90IGxlbjsKICAgIHNpemVfdCBwb3M7Cn0gcXNocGJfcmVhZGVyOwoKc3RhdGljIGlubGluZSB2b2lkIHFzaHBiX3JlYWRlcl9pbml0KHFzaHBiX3JlYWRlciAqciwgY29uc3QgdWludDhfdCAqYnVmLCBzaXplX3QgbGVuKQp7CiAgICByLT5idWYgPSBidWY7CiAgICByLT5sZW4gPSBidWYgPyBsZW4gOiAwdTsKICAgIHItPnBvcyA9IDB1Owp9CgpzdGF0aWMgaW5saW5lIHNpemVfdCBxc2hwYl9yZW1haW5pbmcoY29uc3QgcXNocGJfcmVhZGVyICpyKQp7CiAgICByZXR1cm4gKHItPnBvcyA8PSByLT5sZW4pID8gci0+bGVuIC0gci0+cG9zIDogMHU7Cn0KCnN0YXRpYyBpbmxpbmUgaW50IHFzaHBiX3JlYWRfdmFyaW50KHFzaHBiX3JlYWRlciAqciwgdWludDY0X3QgKm91dCkKewogICAgdWludDY0X3QgdiA9IDA7CiAgICBzaXplX3QgcDsKICAgIHVuc2lnbmVkIGk7CiAgICBpZiAoIXIgfHwgIW91dCB8fCByLT5wb3MgPiByLT5sZW4pIHJldHVybiBRU0hQQl9FX0FSRzsKICAgIHAgPSByLT5wb3M7CiAgICBmb3IgKGkgPSAwOyBpIDwgUVNIUEJfVkFSSU5UX01BWF9CWVRFUzsgaSsrKSB7CiAgICAgICAgdWludDhfdCBiOwogICAgICAgIGlmIChwID49IHItPmxlbikgcmV0dXJuIFFTSFBCX0VfVFJVTkM7CiAgICAgICAgYiA9IHItPmJ1ZltwKytdOwogICAgICAgIGlmIChpID09IFFTSFBCX1ZBUklOVF9NQVhfQllURVMgLSAxdSAmJiBiID4gMHgwMXUpIHJldHVybiBRU0hQQl9FX09WRVJGTE9XOwogICAgICAgIHYgfD0gKHVpbnQ2NF90KShiICYgMHg3RnUpIDw8ICg3dSAqIGkpOwogICAgICAgIGlmICgoYiAmIDB4ODB1KSA9PSAwdSkgewogICAgICAgICAgICAqb3V0ID0gdjsKICAgICAgICAgICAgci0+cG9zID0gcDsKICAgICAgICAgICAgcmV0dXJuIFFTSFBCX09LOwogICAgICAgIH0KICAgIH0KICAgIHJldHVybiBRU0hQQl9FX09WRVJGTE9XOwp9CgpzdGF0aWMgaW5saW5lIGludCBxc2hwYl9yZWFkX2tleShxc2hwYl9yZWFkZXIgKnIsIHVpbnQzMl90ICpmaWVsZCwgdWludDMyX3QgKndpcmUpCnsKICAgIHFzaHBiX3JlYWRlciB0OwogICAgdWludDY0X3Qga2V5OwogICAgdWludDMyX3QgZiwgdzsKICAgIGludCByYzsKICAgIGlmICghciB8fCAhZmllbGQgfHwgIXdpcmUpIHJldHVybiBRU0hQQl9FX0FSRzsKICAgIHQgPSAqcjsKICAgIHJjID0gcXNocGJfcmVhZF92YXJpbnQoJnQsICZrZXkpOwogICAgaWYgKHJjICE9IFFTSFBCX09LKSByZXR1cm4gcmM7CiAgICBpZiAoa2V5ID4gMHhGRkZGRkZGRnVsbCkgcmV0dXJuIFFTSFBCX0VfQkFES0VZOwogICAgZiA9ICh1aW50MzJfdCkoa2V5ID4+IDMpOwogICAgdyA9ICh1aW50MzJfdCkoa2V5ICYgN3UpOwogICAgaWYgKGYgPCBRU0hQQl9GSUVMRF9NSU4pIHJldHVybiBRU0hQQl9FX0JBREtFWTsKICAgIGlmICh3ID09IFFTSFBCX1dUX1NHUk9VUCB8fCB3ID09IFFTSFBCX1dUX0VHUk9VUCkgcmV0dXJuIFFTSFBCX0VfR1JPVVA7CiAgICBpZiAoIXFzaHBiX3dpcmVfdmFsaWQodykpIHJldHVybiBRU0hQQl9FX0JBRFdJUkU7CiAgICAqZmllbGQgPSBmOwogICAgKndpcmUgPSB3OwogICAgci0+cG9zID0gdC5wb3M7CiAgICByZXR1cm4gUVNIUEJfT0s7Cn0KCnN0YXRpYyBpbmxpbmUgaW50IHFzaHBiX25leHRfZmllbGQocXNocGJfcmVhZGVyICpyLCB1aW50MzJfdCAqZmllbGQsIHVpbnQzMl90ICp3aXJlKQp7CiAgICBpZiAoIXIpIHJldHVybiBRU0hQQl9FX0FSRzsKICAgIGlmIChyLT5wb3MgPT0gci0+bGVuKSByZXR1cm4gUVNIUEJfRU5EOwogICAgcmV0dXJuIHFzaHBiX3JlYWRfa2V5KHIsIGZpZWxkLCB3aXJlKTsKfQoKc3RhdGljIGlubGluZSBpbnQgcXNocGJfcmVhZF9maXhlZDMyKHFzaHBiX3JlYWRlciAqciwgdWludDMyX3QgKm91dCkKewogICAgY29uc3QgdWludDhfdCAqYjsKICAgIGlmICghciB8fCAhb3V0IHx8IHItPnBvcyA+IHItPmxlbikgcmV0dXJuIFFTSFBCX0VfQVJHOwogICAgaWYgKHFzaHBiX3JlbWFpbmluZyhyKSA8IDR1KSByZXR1cm4gUVNIUEJfRV9UUlVOQzsKICAgIGIgPSByLT5idWYgKyByLT5wb3M7CiAgICAqb3V0ID0gKHVpbnQzMl90KWJbMF0gfCAoKHVpbnQzMl90KWJbMV0gPDwgOCkgfCAoKHVpbnQzMl90KWJbMl0gPDwgMTYpIHwgKCh1aW50MzJfdCliWzNdIDw8IDI0KTsKICAgIHItPnBvcyArPSA0dTsKICAgIHJldHVybiBRU0hQQl9PSzsKfQoKc3RhdGljIGlubGluZSBpbnQgcXNocGJfcmVhZF9maXhlZDY0KHFzaHBiX3JlYWRlciAqciwgdWludDY0X3QgKm91dCkKewogICAgY29uc3QgdWludDhfdCAqYjsKICAgIHVpbnQ2NF90IHYgPSAwOwogICAgdW5zaWduZWQgaTsKICAgIGlmICghciB8fCAhb3V0IHx8IHItPnBvcyA+IHItPmxlbikgcmV0dXJuIFFTSFBCX0VfQVJHOwogICAgaWYgKHFzaHBiX3JlbWFpbmluZyhyKSA8IDh1KSByZXR1cm4gUVNIUEJfRV9UUlVOQzsKICAgIGIgPSByLT5idWYgKyByLT5wb3M7CiAgICBmb3IgKGkgPSAwOyBpIDwgOHU7IGkrKykgdiB8PSAodWludDY0X3QpYltpXSA8PCAoOHUgKiBpKTsKICAgICpvdXQgPSB2OwogICAgci0+cG9zICs9IDh1OwogICAgcmV0dXJuIFFTSFBCX09LOwp9CgpzdGF0aWMgaW5saW5lIGludCBxc2hwYl9yZWFkX2J5dGVzKHFzaHBiX3JlYWRlciAqciwgY29uc3QgdWludDhfdCAqKmRhdGEsIHNpemVfdCAqbikKewogICAgcXNocGJfcmVhZGVyIHQ7CiAgICB1aW50NjRfdCBsOwogICAgaW50IHJjOwogICAgaWYgKCFyIHx8ICFkYXRhIHx8ICFuKSByZXR1cm4gUVNIUEJfRV9BUkc7CiAgICB0ID0gKnI7CiAgICByYyA9IHFzaHBiX3JlYWRfdmFyaW50KCZ0LCAmbCk7CiAgICBpZiAocmMgIT0gUVNIUEJfT0spIHJldHVybiByYzsKICAgIGlmIChsID4gKHVpbnQ2NF90KXFzaHBiX3JlbWFpbmluZygmdCkpIHJldHVybiBRU0hQQl9FX0xFTjsKICAgICpkYXRhID0gdC5idWYgKyB0LnBvczsKICAgICpuID0gKHNpemVfdClsOwogICAgci0+cG9zID0gdC5wb3MgKyAoc2l6ZV90KWw7CiAgICByZXR1cm4gUVNIUEJfT0s7Cn0KCnN0YXRpYyBpbmxpbmUgaW50IHFzaHBiX3JlYWRfc3VibXNnKHFzaHBiX3JlYWRlciAqciwgcXNocGJfcmVhZGVyICpzdWIpCnsKICAgIGNvbnN0IHVpbnQ4X3QgKmQgPSBOVUxMOwogICAgc2l6ZV90IG4gPSAwOwogICAgaW50IHJjOwogICAgaWYgKCFzdWIpIHJldHVybiBRU0hQQl9FX0FSRzsKICAgIHJjID0gcXNocGJfcmVhZF9ieXRlcyhyLCAmZCwgJm4pOwogICAgaWYgKHJjICE9IFFTSFBCX09LKSByZXR1cm4gcmM7CiAgICBzdWItPmJ1ZiA9IGQ7CiAgICBzdWItPmxlbiA9IG47CiAgICBzdWItPnBvcyA9IDB1OwogICAgcmV0dXJuIFFTSFBCX09LOwp9CgpzdGF0aWMgaW5saW5lIGludCBxc2hwYl9za2lwKHFzaHBiX3JlYWRlciAqciwgdWludDMyX3Qgd2lyZSkKewogICAgdWludDY0X3QgdjY0OwogICAgdWludDMyX3QgdjMyOwogICAgY29uc3QgdWludDhfdCAqZDsKICAgIHNpemVfdCBuOwogICAgc3dpdGNoICh3aXJlKSB7CiAgICBjYXNlIFFTSFBCX1dUX1ZBUklOVDogcmV0dXJuIHFzaHBiX3JlYWRfdmFyaW50KHIsICZ2NjQpOwogICAgY2FzZSBRU0hQQl9XVF9JNjQ6ICAgIHJldHVybiBxc2hwYl9yZWFkX2ZpeGVkNjQociwgJnY2NCk7CiAgICBjYXNlIFFTSFBCX1dUX0xFTjogICAgcmV0dXJuIHFzaHBiX3JlYWRfYnl0ZXMociwgJmQsICZuKTsKICAgIGNhc2UgUVNIUEJfV1RfSTMyOiAgICByZXR1cm4gcXNocGJfcmVhZF9maXhlZDMyKHIsICZ2MzIpOwogICAgY2FzZSBRU0hQQl9XVF9TR1JPVVA6CiAgICBjYXNlIFFTSFBCX1dUX0VHUk9VUDogcmV0dXJuIFFTSFBCX0VfR1JPVVA7CiAgICBkZWZhdWx0OiAgICAgICAgICAgICAgcmV0dXJuIFFTSFBCX0VfQkFEV0lSRTsKICAgIH0KfQoKc3RhdGljIGlubGluZSBpbnQgcXNocGJfZ2V0X3VpbnQ2NChxc2hwYl9yZWFkZXIgKnIsIHVpbnQzMl90IHdpcmUsIHVpbnQ2NF90ICpvdXQpCnsKICAgIGlmICh3aXJlICE9IFFTSFBCX1dUX1ZBUklOVCkgcmV0dXJuIFFTSFBCX0VfV0lSRVRZUEU7CiAgICByZXR1cm4gcXNocGJfcmVhZF92YXJpbnQociwgb3V0KTsKfQoKc3RhdGljIGlubGluZSBpbnQgcXNocGJfZ2V0X2ZpeGVkMzIocXNocGJfcmVhZGVyICpyLCB1aW50MzJfdCB3aXJlLCB1aW50MzJfdCAqb3V0KQp7CiAgICBpZiAod2lyZSAhPSBRU0hQQl9XVF9JMzIpIHJldHVybiBRU0hQQl9FX1dJUkVUWVBFOwogICAgcmV0dXJuIHFzaHBiX3JlYWRfZml4ZWQzMihyLCBvdXQpOwp9CgpzdGF0aWMgaW5saW5lIGludCBxc2hwYl9nZXRfZml4ZWQ2NChxc2hwYl9yZWFkZXIgKnIsIHVpbnQzMl90IHdpcmUsIHVpbnQ2NF90ICpvdXQpCnsKICAgIGlmICh3aXJlICE9IFFTSFBCX1dUX0k2NCkgcmV0dXJuIFFTSFBCX0VfV0lSRVRZUEU7CiAgICByZXR1cm4gcXNocGJfcmVhZF9maXhlZDY0KHIsIG91dCk7Cn0KCnN0YXRpYyBpbmxpbmUgaW50IHFzaHBiX2dldF9ieXRlcyhxc2hwYl9yZWFkZXIgKnIsIHVpbnQzMl90IHdpcmUsIGNvbnN0IHVpbnQ4X3QgKipkYXRhLCBzaXplX3QgKm4pCnsKICAgIGlmICh3aXJlICE9IFFTSFBCX1dUX0xFTikgcmV0dXJuIFFTSFBCX0VfV0lSRVRZUEU7CiAgICByZXR1cm4gcXNocGJfcmVhZF9ieXRlcyhyLCBkYXRhLCBuKTsKfQoKc3RhdGljIGlubGluZSBpbnQgcXNocGJfZ2V0X3N1Ym1zZyhxc2hwYl9yZWFkZXIgKnIsIHVpbnQzMl90IHdpcmUsIHFzaHBiX3JlYWRlciAqc3ViKQp7CiAgICBpZiAod2lyZSAhPSBRU0hQQl9XVF9MRU4pIHJldHVybiBRU0hQQl9FX1dJUkVUWVBFOwogICAgcmV0dXJuIHFzaHBiX3JlYWRfc3VibXNnKHIsIHN1Yik7Cn0KCi8qIC0tLS0gZW5jb2RlciAtLS0tICovCnR5cGVkZWYgc3RydWN0IHsKICAgIHVpbnQ4X3QgKmJ1ZjsKICAgIHNpemVfdCBjYXA7CiAgICBzaXplX3QgcG9zOwogICAgaW50IGVycjsKfSBxc2hwYl93cml0ZXI7CgpzdGF0aWMgaW5saW5lIHZvaWQgcXNocGJfd3JpdGVyX2luaXQocXNocGJfd3JpdGVyICp3LCB1aW50OF90ICpidWYsIHNpemVfdCBjYXApCnsKICAgIHctPmJ1ZiA9IGJ1ZjsKICAgIHctPmNhcCA9IGJ1ZiA/IGNhcCA6IDB1OwogICAgdy0+cG9zID0gMHU7CiAgICB3LT5lcnIgPSBRU0hQQl9PSzsKfQoKc3RhdGljIGlubGluZSBpbnQgcXNocGJfcHV0X3Jhdyhxc2hwYl93cml0ZXIgKncsIGNvbnN0IHVpbnQ4X3QgKnNyYywgc2l6ZV90IG4pCnsKICAgIHNpemVfdCBpOwogICAgaWYgKCF3KSByZXR1cm4gUVNIUEJfRV9BUkc7CiAgICBpZiAody0+ZXJyICE9IFFTSFBCX09LKSByZXR1cm4gdy0+ZXJyOwogICAgaWYgKG4gPT0gMHUpIHJldHVybiBRU0hQQl9PSzsKICAgIGlmICghc3JjIHx8IHctPnBvcyA+IHctPmNhcCkgcmV0dXJuIHctPmVyciA9IFFTSFBCX0VfQVJHOwogICAgaWYgKG4gPiB3LT5jYXAgLSB3LT5wb3MpIHJldHVybiB3LT5lcnIgPSBRU0hQQl9FX05PU1BBQ0U7CiAgICBmb3IgKGkgPSAwOyBpIDwgbjsgaSsrKSB3LT5idWZbdy0+cG9zICsgaV0gPSBzcmNbaV07CiAgICB3LT5wb3MgKz0gbjsKICAgIHJldHVybiBRU0hQQl9PSzsKfQoKc3RhdGljIGlubGluZSBzaXplX3QgcXNocGJfdmFyaW50X2VuY29kZSh1aW50NjRfdCB2LCB1aW50OF90IG91dFtRU0hQQl9WQVJJTlRfTUFYX0JZVEVTXSkKewogICAgc2l6ZV90IG4gPSAwOwogICAgd2hpbGUgKHYgPj0gMHg4MHUpIHsKICAgICAgICBvdXRbbisrXSA9ICh1aW50OF90KSgodiAmIDB4N0Z1KSB8IDB4ODB1KTsKICAgICAgICB2ID4+PSA3OwogICAgfQogICAgb3V0W24rK10gPSAodWludDhfdCl2OwogICAgcmV0dXJuIG47Cn0KCnN0YXRpYyBpbmxpbmUgaW50IHFzaHBiX3dyaXRlX3ZhcmludChxc2hwYl93cml0ZXIgKncsIHVpbnQ2NF90IHYpCnsKICAgIHVpbnQ4X3QgdG1wW1FTSFBCX1ZBUklOVF9NQVhfQllURVNdOwogICAgc2l6ZV90IG4gPSBxc2hwYl92YXJpbnRfZW5jb2RlKHYsIHRtcCk7CiAgICByZXR1cm4gcXNocGJfcHV0X3Jhdyh3LCB0bXAsIG4pOwp9CgpzdGF0aWMgaW5saW5lIGludCBxc2hwYl93cml0ZV9rZXkocXNocGJfd3JpdGVyICp3LCB1aW50MzJfdCBmaWVsZCwgdWludDMyX3Qgd2lyZSkKewogICAgaWYgKCF3KSByZXR1cm4gUVNIUEJfRV9BUkc7CiAgICBpZiAody0+ZXJyICE9IFFTSFBCX09LKSByZXR1cm4gdy0+ZXJyOwogICAgaWYgKGZpZWxkIDwgUVNIUEJfRklFTERfTUlOIHx8IGZpZWxkID4gUVNIUEJfRklFTERfTUFYIHx8ICFxc2hwYl93aXJlX3ZhbGlkKHdpcmUpKSByZXR1cm4gdy0+ZXJyID0gUVNIUEJfRV9BUkc7CiAgICByZXR1cm4gcXNocGJfd3JpdGVfdmFyaW50KHcsICgodWludDY0X3QpZmllbGQgPDwgMykgfCB3aXJlKTsKfQoKc3RhdGljIGlubGluZSBpbnQgcXNocGJfd3JpdGVfZml4ZWQzMihxc2hwYl93cml0ZXIgKncsIHVpbnQzMl90IHYpCnsKICAgIHVpbnQ4X3QgYls0XTsKICAgIGJbMF0gPSAodWludDhfdCl2OwogICAgYlsxXSA9ICh1aW50OF90KSh2ID4+IDgpOwogICAgYlsyXSA9ICh1aW50OF90KSh2ID4+IDE2KTsKICAgIGJbM10gPSAodWludDhfdCkodiA+PiAyNCk7CiAgICByZXR1cm4gcXNocGJfcHV0X3Jhdyh3LCBiLCA0dSk7Cn0KCnN0YXRpYyBpbmxpbmUgaW50IHFzaHBiX3dyaXRlX2ZpeGVkNjQocXNocGJfd3JpdGVyICp3LCB1aW50NjRfdCB2KQp7CiAgICB1aW50OF90IGJbOF07CiAgICB1bnNpZ25lZCBpOwogICAgZm9yIChpID0gMDsgaSA8IDh1OyBpKyspIGJbaV0gPSAodWludDhfdCkodiA+PiAoOHUgKiBpKSk7CiAgICByZXR1cm4gcXNocGJfcHV0X3Jhdyh3LCBiLCA4dSk7Cn0KCnN0YXRpYyBpbmxpbmUgaW50IHFzaHBiX19maWVsZF9iZWdpbihxc2hwYl93cml0ZXIgKncsIHVpbnQzMl90IGZpZWxkLCB1aW50MzJfdCB3aXJlLCBzaXplX3QgKm1hcmspCnsKICAgIGlmICghdykgcmV0dXJuIFFTSFBCX0VfQVJHOwogICAgaWYgKHctPmVyciAhPSBRU0hQQl9PSykgcmV0dXJuIHctPmVycjsKICAgICptYXJrID0gdy0+cG9zOwogICAgcmV0dXJuIHFzaHBiX3dyaXRlX2tleSh3LCBmaWVsZCwgd2lyZSk7Cn0KCnN0YXRpYyBpbmxpbmUgaW50IHFzaHBiX19maWVsZF9lbmQocXNocGJfd3JpdGVyICp3LCBzaXplX3QgbWFyaywgaW50IHJjKQp7CiAgICBpZiAocmMgIT0gUVNIUEJfT0spIHctPnBvcyA9IG1hcms7CiAgICByZXR1cm4gcmM7Cn0KCnN0YXRpYyBpbmxpbmUgaW50IHFzaHBiX3B1dF91aW50NjQocXNocGJfd3JpdGVyICp3LCB1aW50MzJfdCBmaWVsZCwgdWludDY0X3QgdikKewogICAgc2l6ZV90IG1hcmsgPSAwOwogICAgaW50IHJjID0gcXNocGJfX2ZpZWxkX2JlZ2luKHcsIGZpZWxkLCBRU0hQQl9XVF9WQVJJTlQsICZtYXJrKTsKICAgIGlmIChyYyA9PSBRU0hQQl9PSykgcmMgPSBxc2hwYl93cml0ZV92YXJpbnQodywgdik7CiAgICByZXR1cm4gdyA/IHFzaHBiX19maWVsZF9lbmQodywgbWFyaywgcmMpIDogcmM7Cn0KCnN0YXRpYyBpbmxpbmUgaW50IHFzaHBiX3B1dF9ib29sKHFzaHBiX3dyaXRlciAqdywgdWludDMyX3QgZmllbGQsIGludCB2KQp7CiAgICByZXR1cm4gcXNocGJfcHV0X3VpbnQ2NCh3LCBmaWVsZCwgdiA/IDF1IDogMHUpOwp9CgpzdGF0aWMgaW5saW5lIGludCBxc2hwYl9wdXRfZml4ZWQzMihxc2hwYl93cml0ZXIgKncsIHVpbnQzMl90IGZpZWxkLCB1aW50MzJfdCB2KQp7CiAgICBzaXplX3QgbWFyayA9IDA7CiAgICBpbnQgcmMgPSBxc2hwYl9fZmllbGRfYmVnaW4odywgZmllbGQsIFFTSFBCX1dUX0kzMiwgJm1hcmspOwogICAgaWYgKHJjID09IFFTSFBCX09LKSByYyA9IHFzaHBiX3dyaXRlX2ZpeGVkMzIodywgdik7CiAgICByZXR1cm4gdyA/IHFzaHBiX19maWVsZF9lbmQodywgbWFyaywgcmMpIDogcmM7Cn0KCnN0YXRpYyBpbmxpbmUgaW50IHFzaHBiX3B1dF9maXhlZDY0KHFzaHBiX3dyaXRlciAqdywgdWludDMyX3QgZmllbGQsIHVpbnQ2NF90IHYpCnsKICAgIHNpemVfdCBtYXJrID0gMDsKICAgIGludCByYyA9IHFzaHBiX19maWVsZF9iZWdpbih3LCBmaWVsZCwgUVNIUEJfV1RfSTY0LCAmbWFyayk7CiAgICBpZiAocmMgPT0gUVNIUEJfT0spIHJjID0gcXNocGJfd3JpdGVfZml4ZWQ2NCh3LCB2KTsKICAgIHJldHVybiB3ID8gcXNocGJfX2ZpZWxkX2VuZCh3LCBtYXJrLCByYykgOiByYzsKfQoKc3RhdGljIGlubGluZSBpbnQgcXNocGJfcHV0X2J5dGVzKHFzaHBiX3dyaXRlciAqdywgdWludDMyX3QgZmllbGQsIGNvbnN0IHVpbnQ4X3QgKmRhdGEsIHNpemVfdCBuKQp7CiAgICBzaXplX3QgbWFyayA9IDA7CiAgICBpbnQgcmM7CiAgICBpZiAoIWRhdGEgJiYgbikgewogICAgICAgIGlmICh3ICYmIHctPmVyciA9PSBRU0hQQl9PSykgdy0+ZXJyID0gUVNIUEJfRV9BUkc7CiAgICAgICAgcmV0dXJuIFFTSFBCX0VfQVJHOwogICAgfQogICAgcmMgPSBxc2hwYl9fZmllbGRfYmVnaW4odywgZmllbGQsIFFTSFBCX1dUX0xFTiwgJm1hcmspOwogICAgaWYgKHJjID09IFFTSFBCX09LKSByYyA9IHFzaHBiX3dyaXRlX3ZhcmludCh3LCAodWludDY0X3Qpbik7CiAgICBpZiAocmMgPT0gUVNIUEJfT0spIHJjID0gcXNocGJfcHV0X3Jhdyh3LCBkYXRhLCBuKTsKICAgIHJldHVybiB3ID8gcXNocGJfX2ZpZWxkX2VuZCh3LCBtYXJrLCByYykgOiByYzsKfQoKc3RhdGljIGlubGluZSBpbnQgcXNocGJfc3VibXNnX2JlZ2luKHFzaHBiX3dyaXRlciAqdywgdWludDMyX3QgZmllbGQsIHNpemVfdCAqcGF5bG9hZF9tYXJrKQp7CiAgICBzaXplX3Qga2V5X21hcmsgPSAwOwogICAgaW50IHJjOwogICAgaWYgKCFwYXlsb2FkX21hcmspIHsKICAgICAgICBpZiAodyAmJiB3LT5lcnIgPT0gUVNIUEJfT0spIHctPmVyciA9IFFTSFBCX0VfQVJHOwogICAgICAgIHJldHVybiBRU0hQQl9FX0FSRzsKICAgIH0KICAgIHJjID0gcXNocGJfX2ZpZWxkX2JlZ2luKHcsIGZpZWxkLCBRU0hQQl9XVF9MRU4sICZrZXlfbWFyayk7CiAgICBpZiAocmMgIT0gUVNIUEJfT0spIHJldHVybiB3ID8gcXNocGJfX2ZpZWxkX2VuZCh3LCBrZXlfbWFyaywgcmMpIDogcmM7CiAgICAqcGF5bG9hZF9tYXJrID0gdy0+cG9zOwogICAgcmV0dXJuIFFTSFBCX09LOwp9CgpzdGF0aWMgaW5saW5lIGludCBxc2hwYl9zdWJtc2dfZW5kKHFzaHBiX3dyaXRlciAqdywgc2l6ZV90IHBheWxvYWRfbWFyaykKewogICAgdWludDhfdCB0bXBbUVNIUEJfVkFSSU5UX01BWF9CWVRFU107CiAgICBzaXplX3QgcGxlbiwgdnMsIGk7CiAgICBpZiAoIXcpIHJldHVybiBRU0hQQl9FX0FSRzsKICAgIGlmICh3LT5lcnIgIT0gUVNIUEJfT0spIHJldHVybiB3LT5lcnI7CiAgICBpZiAocGF5bG9hZF9tYXJrID4gdy0+cG9zIHx8IHctPnBvcyA+IHctPmNhcCkgcmV0dXJuIHctPmVyciA9IFFTSFBCX0VfQVJHOwogICAgcGxlbiA9IHctPnBvcyAtIHBheWxvYWRfbWFyazsKICAgIHZzID0gcXNocGJfdmFyaW50X2VuY29kZSgodWludDY0X3QpcGxlbiwgdG1wKTsKICAgIGlmICh2cyA+IHctPmNhcCAtIHctPnBvcykgcmV0dXJuIHctPmVyciA9IFFTSFBCX0VfTk9TUEFDRTsKICAgIGZvciAoaSA9IHBsZW47IGkgPiAwOyBpLS0pIHctPmJ1ZltwYXlsb2FkX21hcmsgKyB2cyArIGkgLSAxdV0gPSB3LT5idWZbcGF5bG9hZF9tYXJrICsgaSAtIDF1XTsKICAgIGZvciAoaSA9IDA7IGkgPCB2czsgaSsrKSB3LT5idWZbcGF5bG9hZF9tYXJrICsgaV0gPSB0bXBbaV07CiAgICB3LT5wb3MgKz0gdnM7CiAgICByZXR1cm4gUVNIUEJfT0s7Cn0KCiNlbmRpZiAvKiBRQ09NX1FTSF9QQl9IICovCg==
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+/* Zero-allocation protobuf wire-format encoder/decoder (C11, freestanding <stdint.h>/<stddef.h> only).
+ * Ported from SharkyWOA qsh_pb.h for Qualcomm SEE/QSH sensor messages on SM8550 ADSP.
+ * Pure integer operations only (no floating-point register usage inside kernel context). */
+#ifndef QCOM_QSH_PB_H
+#define QCOM_QSH_PB_H
+
+#include <stddef.h>
+#include <stdint.h>
+
+#define QSHPB_OK           0
+#define QSHPB_END          1
+#define QSHPB_E_TRUNC    (-1)
+#define QSHPB_E_OVERFLOW (-2)
+#define QSHPB_E_BADKEY   (-3)
+#define QSHPB_E_BADWIRE  (-4)
+#define QSHPB_E_GROUP    (-5)
+#define QSHPB_E_LEN      (-6)
+#define QSHPB_E_NOSPACE  (-7)
+#define QSHPB_E_ARG      (-8)
+#define QSHPB_E_WIRETYPE (-9)
+
+#define QSHPB_WT_VARINT 0u
+#define QSHPB_WT_I64    1u
+#define QSHPB_WT_LEN    2u
+#define QSHPB_WT_SGROUP 3u
+#define QSHPB_WT_EGROUP 4u
+#define QSHPB_WT_I32    5u
+
+#define QSHPB_FIELD_MIN        1u
+#define QSHPB_FIELD_MAX        536870911u
+#define QSHPB_VARINT_MAX_BYTES 10u
+
+static inline int qshpb_wire_valid(uint32_t wire)
+{
+    return wire == QSHPB_WT_VARINT || wire == QSHPB_WT_I64 || wire == QSHPB_WT_LEN || wire == QSHPB_WT_I32;
+}
+
+typedef struct {
+    const uint8_t *buf;
+    size_t len;
+    size_t pos;
+} qshpb_reader;
+
+static inline void qshpb_reader_init(qshpb_reader *r, const uint8_t *buf, size_t len)
+{
+    r->buf = buf;
+    r->len = buf ? len : 0u;
+    r->pos = 0u;
+}
+
+static inline size_t qshpb_remaining(const qshpb_reader *r)
+{
+    return (r->pos <= r->len) ? r->len - r->pos : 0u;
+}
+
+static inline int qshpb_read_varint(qshpb_reader *r, uint64_t *out)
+{
+    uint64_t v = 0;
+    size_t p;
+    unsigned i;
+    if (!r || !out || r->pos > r->len) return QSHPB_E_ARG;
+    p = r->pos;
+    for (i = 0; i < QSHPB_VARINT_MAX_BYTES; i++) {
+        uint8_t b;
+        if (p >= r->len) return QSHPB_E_TRUNC;
+        b = r->buf[p++];
+        if (i == QSHPB_VARINT_MAX_BYTES - 1u && b > 0x01u) return QSHPB_E_OVERFLOW;
+        v |= (uint64_t)(b & 0x7Fu) << (7u * i);
+        if ((b & 0x80u) == 0u) {
+            *out = v;
+            r->pos = p;
+            return QSHPB_OK;
+        }
+    }
+    return QSHPB_E_OVERFLOW;
+}
+
+static inline int qshpb_read_key(qshpb_reader *r, uint32_t *field, uint32_t *wire)
+{
+    qshpb_reader t;
+    uint64_t key;
+    uint32_t f, w;
+    int rc;
+    if (!r || !field || !wire) return QSHPB_E_ARG;
+    t = *r;
+    rc = qshpb_read_varint(&t, &key);
+    if (rc != QSHPB_OK) return rc;
+    if (key > 0xFFFFFFFFull) return QSHPB_E_BADKEY;
+    f = (uint32_t)(key >> 3);
+    w = (uint32_t)(key & 7u);
+    if (f < QSHPB_FIELD_MIN) return QSHPB_E_BADKEY;
+    if (w == QSHPB_WT_SGROUP || w == QSHPB_WT_EGROUP) return QSHPB_E_GROUP;
+    if (!qshpb_wire_valid(w)) return QSHPB_E_BADWIRE;
+    *field = f;
+    *wire = w;
+    r->pos = t.pos;
+    return QSHPB_OK;
+}
+
+static inline int qshpb_next_field(qshpb_reader *r, uint32_t *field, uint32_t *wire)
+{
+    if (!r) return QSHPB_E_ARG;
+    if (r->pos == r->len) return QSHPB_END;
+    return qshpb_read_key(r, field, wire);
+}
+
+static inline int qshpb_read_fixed32(qshpb_reader *r, uint32_t *out)
+{
+    const uint8_t *b;
+    if (!r || !out || r->pos > r->len) return QSHPB_E_ARG;
+    if (qshpb_remaining(r) < 4u) return QSHPB_E_TRUNC;
+    b = r->buf + r->pos;
+    *out = (uint32_t)b[0] | ((uint32_t)b[1] << 8) | ((uint32_t)b[2] << 16) | ((uint32_t)b[3] << 24);
+    r->pos += 4u;
+    return QSHPB_OK;
+}
+
+static inline int qshpb_read_fixed64(qshpb_reader *r, uint64_t *out)
+{
+    const uint8_t *b;
+    uint64_t v = 0;
+    unsigned i;
+    if (!r || !out || r->pos > r->len) return QSHPB_E_ARG;
+    if (qshpb_remaining(r) < 8u) return QSHPB_E_TRUNC;
+    b = r->buf + r->pos;
+    for (i = 0; i < 8u; i++) v |= (uint64_t)b[i] << (8u * i);
+    *out = v;
+    r->pos += 8u;
+    return QSHPB_OK;
+}
+
+static inline int qshpb_read_bytes(qshpb_reader *r, const uint8_t **data, size_t *n)
+{
+    qshpb_reader t;
+    uint64_t l;
+    int rc;
+    if (!r || !data || !n) return QSHPB_E_ARG;
+    t = *r;
+    rc = qshpb_read_varint(&t, &l);
+    if (rc != QSHPB_OK) return rc;
+    if (l > (uint64_t)qshpb_remaining(&t)) return QSHPB_E_LEN;
+    *data = t.buf + t.pos;
+    *n = (size_t)l;
+    r->pos = t.pos + (size_t)l;
+    return QSHPB_OK;
+}
+
+static inline int qshpb_read_submsg(qshpb_reader *r, qshpb_reader *sub)
+{
+    const uint8_t *d = NULL;
+    size_t n = 0;
+    int rc;
+    if (!sub) return QSHPB_E_ARG;
+    rc = qshpb_read_bytes(r, &d, &n);
+    if (rc != QSHPB_OK) return rc;
+    sub->buf = d;
+    sub->len = n;
+    sub->pos = 0u;
+    return QSHPB_OK;
+}
+
+static inline int qshpb_skip(qshpb_reader *r, uint32_t wire)
+{
+    uint64_t v64;
+    uint32_t v32;
+    const uint8_t *d;
+    size_t n;
+    switch (wire) {
+    case QSHPB_WT_VARINT: return qshpb_read_varint(r, &v64);
+    case QSHPB_WT_I64:    return qshpb_read_fixed64(r, &v64);
+    case QSHPB_WT_LEN:    return qshpb_read_bytes(r, &d, &n);
+    case QSHPB_WT_I32:    return qshpb_read_fixed32(r, &v32);
+    case QSHPB_WT_SGROUP:
+    case QSHPB_WT_EGROUP: return QSHPB_E_GROUP;
+    default:              return QSHPB_E_BADWIRE;
+    }
+}
+
+static inline int qshpb_get_uint64(qshpb_reader *r, uint32_t wire, uint64_t *out)
+{
+    if (wire != QSHPB_WT_VARINT) return QSHPB_E_WIRETYPE;
+    return qshpb_read_varint(r, out);
+}
+
+static inline int qshpb_get_fixed32(qshpb_reader *r, uint32_t wire, uint32_t *out)
+{
+    if (wire != QSHPB_WT_I32) return QSHPB_E_WIRETYPE;
+    return qshpb_read_fixed32(r, out);
+}
+
+static inline int qshpb_get_fixed64(qshpb_reader *r, uint32_t wire, uint64_t *out)
+{
+    if (wire != QSHPB_WT_I64) return QSHPB_E_WIRETYPE;
+    return qshpb_read_fixed64(r, out);
+}
+
+static inline int qshpb_get_bytes(qshpb_reader *r, uint32_t wire, const uint8_t **data, size_t *n)
+{
+    if (wire != QSHPB_WT_LEN) return QSHPB_E_WIRETYPE;
+    return qshpb_read_bytes(r, data, n);
+}
+
+static inline int qshpb_get_submsg(qshpb_reader *r, uint32_t wire, qshpb_reader *sub)
+{
+    if (wire != QSHPB_WT_LEN) return QSHPB_E_WIRETYPE;
+    return qshpb_read_submsg(r, sub);
+}
+
+/* ---- encoder ---- */
+typedef struct {
+    uint8_t *buf;
+    size_t cap;
+    size_t pos;
+    int err;
+} qshpb_writer;
+
+static inline void qshpb_writer_init(qshpb_writer *w, uint8_t *buf, size_t cap)
+{
+    w->buf = buf;
+    w->cap = buf ? cap : 0u;
+    w->pos = 0u;
+    w->err = QSHPB_OK;
+}
+
+static inline int qshpb_put_raw(qshpb_writer *w, const uint8_t *src, size_t n)
+{
+    size_t i;
+    if (!w) return QSHPB_E_ARG;
+    if (w->err != QSHPB_OK) return w->err;
+    if (n == 0u) return QSHPB_OK;
+    if (!src || w->pos > w->cap) return w->err = QSHPB_E_ARG;
+    if (n > w->cap - w->pos) return w->err = QSHPB_E_NOSPACE;
+    for (i = 0; i < n; i++) w->buf[w->pos + i] = src[i];
+    w->pos += n;
+    return QSHPB_OK;
+}
+
+static inline size_t qshpb_varint_encode(uint64_t v, uint8_t out[QSHPB_VARINT_MAX_BYTES])
+{
+    size_t n = 0;
+    while (v >= 0x80u) {
+        out[n++] = (uint8_t)((v & 0x7Fu) | 0x80u);
+        v >>= 7;
+    }
+    out[n++] = (uint8_t)v;
+    return n;
+}
+
+static inline int qshpb_write_varint(qshpb_writer *w, uint64_t v)
+{
+    uint8_t tmp[QSHPB_VARINT_MAX_BYTES];
+    size_t n = qshpb_varint_encode(v, tmp);
+    return qshpb_put_raw(w, tmp, n);
+}
+
+static inline int qshpb_write_key(qshpb_writer *w, uint32_t field, uint32_t wire)
+{
+    if (!w) return QSHPB_E_ARG;
+    if (w->err != QSHPB_OK) return w->err;
+    if (field < QSHPB_FIELD_MIN || field > QSHPB_FIELD_MAX || !qshpb_wire_valid(wire)) return w->err = QSHPB_E_ARG;
+    return qshpb_write_varint(w, ((uint64_t)field << 3) | wire);
+}
+
+static inline int qshpb_write_fixed32(qshpb_writer *w, uint32_t v)
+{
+    uint8_t b[4];
+    b[0] = (uint8_t)v;
+    b[1] = (uint8_t)(v >> 8);
+    b[2] = (uint8_t)(v >> 16);
+    b[3] = (uint8_t)(v >> 24);
+    return qshpb_put_raw(w, b, 4u);
+}
+
+static inline int qshpb_write_fixed64(qshpb_writer *w, uint64_t v)
+{
+    uint8_t b[8];
+    unsigned i;
+    for (i = 0; i < 8u; i++) b[i] = (uint8_t)(v >> (8u * i));
+    return qshpb_put_raw(w, b, 8u);
+}
+
+static inline int qshpb__field_begin(qshpb_writer *w, uint32_t field, uint32_t wire, size_t *mark)
+{
+    if (!w) return QSHPB_E_ARG;
+    if (w->err != QSHPB_OK) return w->err;
+    *mark = w->pos;
+    return qshpb_write_key(w, field, wire);
+}
+
+static inline int qshpb__field_end(qshpb_writer *w, size_t mark, int rc)
+{
+    if (rc != QSHPB_OK) w->pos = mark;
+    return rc;
+}
+
+static inline int qshpb_put_uint64(qshpb_writer *w, uint32_t field, uint64_t v)
+{
+    size_t mark = 0;
+    int rc = qshpb__field_begin(w, field, QSHPB_WT_VARINT, &mark);
+    if (rc == QSHPB_OK) rc = qshpb_write_varint(w, v);
+    return w ? qshpb__field_end(w, mark, rc) : rc;
+}
+
+static inline int qshpb_put_bool(qshpb_writer *w, uint32_t field, int v)
+{
+    return qshpb_put_uint64(w, field, v ? 1u : 0u);
+}
+
+static inline int qshpb_put_fixed32(qshpb_writer *w, uint32_t field, uint32_t v)
+{
+    size_t mark = 0;
+    int rc = qshpb__field_begin(w, field, QSHPB_WT_I32, &mark);
+    if (rc == QSHPB_OK) rc = qshpb_write_fixed32(w, v);
+    return w ? qshpb__field_end(w, mark, rc) : rc;
+}
+
+static inline int qshpb_put_fixed64(qshpb_writer *w, uint32_t field, uint64_t v)
+{
+    size_t mark = 0;
+    int rc = qshpb__field_begin(w, field, QSHPB_WT_I64, &mark);
+    if (rc == QSHPB_OK) rc = qshpb_write_fixed64(w, v);
+    return w ? qshpb__field_end(w, mark, rc) : rc;
+}
+
+static inline int qshpb_put_bytes(qshpb_writer *w, uint32_t field, const uint8_t *data, size_t n)
+{
+    size_t mark = 0;
+    int rc;
+    if (!data && n) {
+        if (w && w->err == QSHPB_OK) w->err = QSHPB_E_ARG;
+        return QSHPB_E_ARG;
+    }
+    rc = qshpb__field_begin(w, field, QSHPB_WT_LEN, &mark);
+    if (rc == QSHPB_OK) rc = qshpb_write_varint(w, (uint64_t)n);
+    if (rc == QSHPB_OK) rc = qshpb_put_raw(w, data, n);
+    return w ? qshpb__field_end(w, mark, rc) : rc;
+}
+
+static inline int qshpb_submsg_begin(qshpb_writer *w, uint32_t field, size_t *payload_mark)
+{
+    size_t key_mark = 0;
+    int rc;
+    if (!payload_mark) {
+        if (w && w->err == QSHPB_OK) w->err = QSHPB_E_ARG;
+        return QSHPB_E_ARG;
+    }
+    rc = qshpb__field_begin(w, field, QSHPB_WT_LEN, &key_mark);
+    if (rc != QSHPB_OK) return w ? qshpb__field_end(w, key_mark, rc) : rc;
+    *payload_mark = w->pos;
+    return QSHPB_OK;
+}
+
+static inline int qshpb_submsg_end(qshpb_writer *w, size_t payload_mark)
+{
+    uint8_t tmp[QSHPB_VARINT_MAX_BYTES];
+    size_t plen, vs, i;
+    if (!w) return QSHPB_E_ARG;
+    if (w->err != QSHPB_OK) return w->err;
+    if (payload_mark > w->pos || w->pos > w->cap) return w->err = QSHPB_E_ARG;
+    plen = w->pos - payload_mark;
+    vs = qshpb_varint_encode((uint64_t)plen, tmp);
+    if (vs > w->cap - w->pos) return w->err = QSHPB_E_NOSPACE;
+    for (i = plen; i > 0; i--) w->buf[payload_mark + vs + i - 1u] = w->buf[payload_mark + i - 1u];
+    for (i = 0; i < vs; i++) w->buf[payload_mark + i] = tmp[i];
+    w->pos += vs;
+    return QSHPB_OK;
+}
+
+#endif /* QCOM_QSH_PB_H */

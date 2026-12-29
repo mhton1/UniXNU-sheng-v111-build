@@ -1,1 +1,51 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gSU84MDIxMSAyNkM1MDM1ciBzY2FuIHJlc3VsdHMgdXNlIGEgMHg4ZTgtYnl0ZSByZWNvcmQsIDIwNDggaW5mb3JtYXRpb24tZWxlbWVudCBieXRlcyBhdCAweDhjLAovLyBhbmQgYSBjb250aW51b3VzLWNsb2NrIHRpbWVzdGFtcCBhdCAweDhkMC4gQ29yZVdpRmkgdXNlcyB0aGUgdGltZXN0YW1wIHRvIGFnZSByZXN1bHRzLgovLyBTaG9ydCByZXF1ZXN0cyByZWNlaXZlIHRoZSByZWNvcmQgcHJlZml4IGFuZCB0aGUgaW5mb3JtYXRpb24gZWxlbWVudHMgdGhhdCBmaXQuCiNpZm5kZWYgU0hFTkdfV0lGSV9TQ0FOX1JFU1VMVF9ICiNkZWZpbmUgU0hFTkdfV0lGSV9TQ0FOX1JFU1VMVF9ICiNpbmNsdWRlIDxzdGRkZWYuaD4KI2luY2x1ZGUgPHN0ZGludC5oPgojaW5jbHVkZSA8c3RyaW5nLmg+CgojZGVmaW5lIFNIRU5HX1dJRklfU0NBTl9SRVNVTFRfQllURVMgMHg4ZTh1CiNkZWZpbmUgU0hFTkdfV0lGSV9TQ0FOX0VMRU1FTlRTIDB4OGN1ICAgICAgICAgIC8vIHdoZXJlIHRoZSBlbGVtZW50cyBzdGFydAojZGVmaW5lIFNIRU5HX1dJRklfU0NBTl9FTEVNRU5UU19CWVRFUyAyMDQ4dQojZGVmaW5lIFNIRU5HX1dJRklfU0NBTl9USU1FU1RBTVAgMHg4ZDB1CgpzdHJ1Y3Qgc2hlbmdfd2lmaV9jaGFubmVsIHsgdWludDMyX3QgdmVyc2lvbiwgY2hhbm5lbCwgZmxhZ3M7IH07CnN0cnVjdCBzaGVuZ193aWZpX3NjYW5fcmVzdWx0IHsKICAgIHVpbnQzMl90IHZlcnNpb247IHN0cnVjdCBzaGVuZ193aWZpX2NoYW5uZWwgY2g7IHVpbnQxNl90IG5vaXNlX2tub3duOyBpbnQxNl90IG5vaXNlLCBzbnIsIHJzc2k7IHVpbnQxNl90IGJlYWNvbl9pbnRlcnZhbCwgY2FwYWJpbGl0eTsKICAgIHVpbnQ4X3QgYnNzaWRbNl07IHVpbnQ4X3QgcmF0ZV9jb3VudCwgdW51c2VkMDsgdWludDMyX3QgcmF0ZXNbMTVdOyB1aW50OF90IHNzaWRfbGVuZ3RoLCBzc2lkWzMyXSwgdW51c2VkMVszXTsgdWludDMyX3QgYWdlX21zOwogICAgdWludDhfdCBmbGFncywgdW51c2VkMjsgdWludDE2X3QgZWxlbWVudHNfbGVuZ3RoOyB1aW50OF90IGVsZW1lbnRzW1NIRU5HX1dJRklfU0NBTl9FTEVNRU5UU19CWVRFU107CiAgICB1aW50OF90IHVudXNlZDNbNjhdOwogICAgdWludDY0X3QgdGltZXN0YW1wOwogICAgdWludDhfdCB1bnVzZWQ0WzE2XTsKfTsKCi8vIFdoZW4gYSBuZXR3b3JrIGhlYXJkIGFnZV9tcyBhZ28gd2FzIGhlYXJkOyBub3dfbnMgaXMgdGhlIGNsb2NrIHRoYXQgY291bnRzIHNsZWVwLCByZWFkIGF0IHRoZSBoYW5kLW91dC4Kc3RhdGljIGlubGluZSB1aW50NjRfdCBzaGVuZ193aWZpX3NjYW5fdGltZXN0YW1wKHVpbnQ2NF90IG5vd19ucywgdWludDMyX3QgYWdlX21zKQp7CiAgICBjb25zdCB1aW50NjRfdCBhZ2VfbnMgPSAodWludDY0X3QpYWdlX21zICogMTAwMDAwMHU7CiAgICByZXR1cm4gbm93X25zID4gYWdlX25zID8gbm93X25zIC0gYWdlX25zIDogMDsKfQoKLy8gVGhlIGVsZW1lbnRzIGEgcmVxdWVzdCBvZiByZXF1ZXN0X2J5dGVzIGhhcyByb29tIGZvci4Kc3RhdGljIGlubGluZSB1aW50MTZfdCBzaGVuZ193aWZpX3NjYW5fZWxlbWVudHNfcm9vbSh1aW50MzJfdCByZXF1ZXN0X2J5dGVzKQp7CiAgICBpZiAocmVxdWVzdF9ieXRlcyA8PSBTSEVOR19XSUZJX1NDQU5fRUxFTUVOVFMpIHJldHVybiAwOwogICAgY29uc3QgdWludDMyX3Qgcm9vbSA9IHJlcXVlc3RfYnl0ZXMgLSBTSEVOR19XSUZJX1NDQU5fRUxFTUVOVFM7CiAgICByZXR1cm4gKHVpbnQxNl90KShyb29tIDwgU0hFTkdfV0lGSV9TQ0FOX0VMRU1FTlRTX0JZVEVTID8gcm9vbSA6IFNIRU5HX1dJRklfU0NBTl9FTEVNRU5UU19CWVRFUyk7Cn0KCi8vIFRoZSBwYXJ0IG9mIGEgcmVjb3JkIHRoYXQgZGVwZW5kcyBvbiB0aGUgaGFuZC1vdXQ6IHRoZSBhZ2UgYW5kIHRoZSB0aW1lIGhlYXJkLCBhbmQgdGhlIGVsZW1lbnRzIHRoZSByZXF1ZXN0IGhhcyByb29tIGZvci4Kc3RhdGljIGlubGluZSB2b2lkIHNoZW5nX3dpZmlfc2Nhbl9yZXN1bHRfc3RhbXAoc3RydWN0IHNoZW5nX3dpZmlfc2Nhbl9yZXN1bHQgKnIsIGNvbnN0IHVpbnQ4X3QgKmVsZW1lbnRzLCBzaXplX3QgbGVuZ3RoLCB1aW50MzJfdCBhZ2VfbXMsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHVpbnQ2NF90IG5vd19ucywgdWludDMyX3QgcmVxdWVzdF9ieXRlcykKewogICAgY29uc3QgdWludDE2X3Qgcm9vbSA9IHNoZW5nX3dpZmlfc2Nhbl9lbGVtZW50c19yb29tKHJlcXVlc3RfYnl0ZXMpOwogICAgci0+YWdlX21zID0gYWdlX21zOwogICAgci0+dGltZXN0YW1wID0gc2hlbmdfd2lmaV9zY2FuX3RpbWVzdGFtcChub3dfbnMsIGFnZV9tcyk7CiAgICByLT5lbGVtZW50c19sZW5ndGggPSAodWludDE2X3QpKGxlbmd0aCA8IHJvb20gPyBsZW5ndGggOiByb29tKTsKICAgIG1lbWNweShyLT5lbGVtZW50cywgZWxlbWVudHMsIHItPmVsZW1lbnRzX2xlbmd0aCk7Cn0KI2VuZGlmCg==
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// IO80211 26C5035r scan results use a 0x8e8-byte record, 2048 information-element bytes at 0x8c,
+// and a continuous-clock timestamp at 0x8d0. CoreWiFi uses the timestamp to age results.
+// Short requests receive the record prefix and the information elements that fit.
+#ifndef SHENG_WIFI_SCAN_RESULT_H
+#define SHENG_WIFI_SCAN_RESULT_H
+#include <stddef.h>
+#include <stdint.h>
+#include <string.h>
+
+#define SHENG_WIFI_SCAN_RESULT_BYTES 0x8e8u
+#define SHENG_WIFI_SCAN_ELEMENTS 0x8cu          // where the elements start
+#define SHENG_WIFI_SCAN_ELEMENTS_BYTES 2048u
+#define SHENG_WIFI_SCAN_TIMESTAMP 0x8d0u
+
+struct sheng_wifi_channel { uint32_t version, channel, flags; };
+struct sheng_wifi_scan_result {
+    uint32_t version; struct sheng_wifi_channel ch; uint16_t noise_known; int16_t noise, snr, rssi; uint16_t beacon_interval, capability;
+    uint8_t bssid[6]; uint8_t rate_count, unused0; uint32_t rates[15]; uint8_t ssid_length, ssid[32], unused1[3]; uint32_t age_ms;
+    uint8_t flags, unused2; uint16_t elements_length; uint8_t elements[SHENG_WIFI_SCAN_ELEMENTS_BYTES];
+    uint8_t unused3[68];
+    uint64_t timestamp;
+    uint8_t unused4[16];
+};
+
+// When a network heard age_ms ago was heard; now_ns is the clock that counts sleep, read at the hand-out.
+static inline uint64_t sheng_wifi_scan_timestamp(uint64_t now_ns, uint32_t age_ms)
+{
+    const uint64_t age_ns = (uint64_t)age_ms * 1000000u;
+    return now_ns > age_ns ? now_ns - age_ns : 0;
+}
+
+// The elements a request of request_bytes has room for.
+static inline uint16_t sheng_wifi_scan_elements_room(uint32_t request_bytes)
+{
+    if (request_bytes <= SHENG_WIFI_SCAN_ELEMENTS) return 0;
+    const uint32_t room = request_bytes - SHENG_WIFI_SCAN_ELEMENTS;
+    return (uint16_t)(room < SHENG_WIFI_SCAN_ELEMENTS_BYTES ? room : SHENG_WIFI_SCAN_ELEMENTS_BYTES);
+}
+
+// The part of a record that depends on the hand-out: the age and the time heard, and the elements the request has room for.
+static inline void sheng_wifi_scan_result_stamp(struct sheng_wifi_scan_result *r, const uint8_t *elements, size_t length, uint32_t age_ms,
+                                                uint64_t now_ns, uint32_t request_bytes)
+{
+    const uint16_t room = sheng_wifi_scan_elements_room(request_bytes);
+    r->age_ms = age_ms;
+    r->timestamp = sheng_wifi_scan_timestamp(now_ns, age_ms);
+    r->elements_length = (uint16_t)(length < room ? length : room);
+    memcpy(r->elements, elements, r->elements_length);
+}
+#endif

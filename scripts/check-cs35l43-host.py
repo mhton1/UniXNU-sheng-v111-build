@@ -1,1 +1,18 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJIb3N0IHRlc3RzIG9mIHRoZSBDUzM1TDQzIGFtcGxpZmllciBwcm9ncmFtcyAocGFja2FnZS90ZXN0cy9jczM1bDQzX2hvc3QuYykuIE1vZGVsIHRlc3RzIG9ubHkuIiIiCmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCBzeXMKaW1wb3J0IHRlbXBmaWxlCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdClBBQ0tBR0UgPSBST09UIC8gJ2tpdHMvc2hlbmcnIGlmIChST09UIC8gJ2tpdHMvc2hlbmcnKS5pc19kaXIoKSBlbHNlIFJPT1QgLyAncGFja2FnZScKCndpdGggdGVtcGZpbGUuVGVtcG9yYXJ5RGlyZWN0b3J5KCkgYXMgdG1wOgogICAgZXhlID0gUGF0aCh0bXApIC8gJ2NzMzVsNDMtaG9zdCcKICAgIHN1YnByb2Nlc3MucnVuKFsnY2MnLCAnLXN0ZD1jMTEnLCAnLVdhbGwnLCAnLVdleHRyYScsICctV2Vycm9yJywgJy1PMScsICctZycsICctZnNhbml0aXplPWFkZHJlc3MsdW5kZWZpbmVkJywKICAgICAgICAgICAgICAgICAgICBzdHIoUEFDS0FHRSAvICd0ZXN0cy9jczM1bDQzX2hvc3QuYycpLCBzdHIoUEFDS0FHRSAvICdTaGVuZ0NzMzVsNDMuYycpLCAnLW8nLCBzdHIoZXhlKV0sIGNoZWNrPVRydWUpCiAgICByZXN1bHQgPSBzdWJwcm9jZXNzLnJ1bihbc3RyKGV4ZSldLCBjYXB0dXJlX291dHB1dD1UcnVlLCB0ZXh0PVRydWUpCnN5cy5zdGRlcnIud3JpdGUocmVzdWx0LnN0ZGVycikKcHJpbnQocmVzdWx0LnN0ZG91dC5zdHJpcCgpKQpzeXMuZXhpdCgwIGlmIHJlc3VsdC5yZXR1cm5jb2RlID09IDAgYW5kIHJlc3VsdC5zdGRvdXQuc3RhcnRzd2l0aCgnUEFTUycpIGVsc2UgMSkK
+#!/usr/bin/env python3
+"""Host tests of the CS35L43 amplifier programs (package/tests/cs35l43_host.c). Model tests only."""
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+PACKAGE = ROOT / 'kits/sheng' if (ROOT / 'kits/sheng').is_dir() else ROOT / 'package'
+
+with tempfile.TemporaryDirectory() as tmp:
+    exe = Path(tmp) / 'cs35l43-host'
+    subprocess.run(['cc', '-std=c11', '-Wall', '-Wextra', '-Werror', '-O1', '-g', '-fsanitize=address,undefined',
+                    str(PACKAGE / 'tests/cs35l43_host.c'), str(PACKAGE / 'ShengCs35l43.c'), '-o', str(exe)], check=True)
+    result = subprocess.run([str(exe)], capture_output=True, text=True)
+sys.stderr.write(result.stderr)
+print(result.stdout.strip())
+sys.exit(0 if result.returncode == 0 and result.stdout.startswith('PASS') else 1)

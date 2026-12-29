@@ -1,1 +1,30 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gUmVxdWVzdCB0aGUgb3JpZ2luYWwgT24gc3RhdGUgdGhyb3VnaCB0aGUgdW5jaGFuZ2VkIHB1YmxpYyBBUEksIG9mZmxpbmUgb25seS4KI2luY2x1ZGUgPGRsZmNuLmg+CiNpbmNsdWRlIDxzdGRpbnQuaD4KI2luY2x1ZGUgPHVuaXN0ZC5oPgpzdGF0aWMgdWludDY0X3QgcmVzdWx0WzE2XTsKaW50IG1haW4oKSB7CiAgICByZXN1bHRbMF09MHg0NjQyNTA1NztyZXN1bHRbMV09MTtyZXN1bHRbMl09Z2V0cGFnZXNpemUoKTtyZXN1bHRbM109c3lzY29uZihfU0NfUEFHRVNJWkUpOwogICAgcmVzdWx0WzZdPXJlc3VsdFs4XT1VSU5UNjRfTUFYOwogICAgdm9pZCAqbGlicmFyeT1kbG9wZW4oIi9TeXN0ZW0vTGlicmFyeS9Qcml2YXRlRnJhbWV3b3Jrcy9JT01vYmlsZUZyYW1lYnVmZmVyLmZyYW1ld29yay9JT01vYmlsZUZyYW1lYnVmZmVyIixSVExEX05PV3xSVExEX0xPQ0FMKTsKICAgIHJlc3VsdFs0XT1saWJyYXJ5IT1udWxscHRyOwogICAgYXV0byBnZXQ9bGlicmFyeT9yZWludGVycHJldF9jYXN0PGludCAoKikodm9pZCAqKik+KGRsc3ltKGxpYnJhcnksIklPTW9iaWxlRnJhbWVidWZmZXJHZXRNYWluRGlzcGxheSIpKTpudWxscHRyOwogICAgYXV0byByZXF1ZXN0PWxpYnJhcnk/cmVpbnRlcnByZXRfY2FzdDxpbnQgKCopKHZvaWQgKix1aW50MzJfdCk+KGRsc3ltKGxpYnJhcnksIklPTW9iaWxlRnJhbWVidWZmZXJSZXF1ZXN0UG93ZXJDaGFuZ2UiKSk6bnVsbHB0cjsKICAgIHJlc3VsdFs1XT1nZXQgJiYgcmVxdWVzdDsKICAgIGlmKHJlc3VsdFs1XSkgewogICAgICAgIHZvaWQgKmRpc3BsYXk9bnVsbHB0cjtyZXN1bHRbNl09KHVpbnQzMl90KWdldCgmZGlzcGxheSk7cmVzdWx0WzddPSh1aW50cHRyX3QpZGlzcGxheTsKICAgICAgICBpZighcmVzdWx0WzZdICYmIGRpc3BsYXkpIHsKICAgICAgICAgICAgcmVzdWx0WzldPTE7cmVzdWx0WzEwXT0xOwogICAgICAgICAgICByZXN1bHRbOF09KHVpbnQzMl90KXJlcXVlc3QoZGlzcGxheSwxKTtyZXN1bHRbMTBdPTI7CiAgICAgICAgICAgIHVpbnQ2NF90IGJlZm9yZT0wLGFmdGVyPTA7CiAgICAgICAgICAgIF9fYXNtX18gdm9sYXRpbGUoIm1ycyAlMCwgY250dmN0X2VsMCIgOiAiPXIiKGJlZm9yZSkpOwogICAgICAgICAgICByZXN1bHRbMTFdPSh1aW50MzJfdCl1c2xlZXAoMTAwMDAwMCk7CiAgICAgICAgICAgIF9fYXNtX18gdm9sYXRpbGUoIm1ycyAlMCwgY250dmN0X2VsMCIgOiAiPXIiKGFmdGVyKSk7CiAgICAgICAgICAgIHJlc3VsdFsxMl09YWZ0ZXItYmVmb3JlO3Jlc3VsdFsxMF09MzsKICAgICAgICB9CiAgICB9CiAgICByZWdpc3RlciBjb25zdCB1aW50NjRfdCAqcG9pbnRlciBfX2FzbV9fKCJ4MTkiKT1yZXN1bHQ7CiAgICBfX2FzbV9fIHZvbGF0aWxlKCJicmsgIzAiIDogOiAiciIocG9pbnRlcikgOiAibWVtb3J5Iik7CiAgICBfX2J1aWx0aW5fdW5yZWFjaGFibGUoKTsKfQo=
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Request the original On state through the unchanged public API, offline only.
+#include <dlfcn.h>
+#include <stdint.h>
+#include <unistd.h>
+static uint64_t result[16];
+int main() {
+    result[0]=0x46425057;result[1]=1;result[2]=getpagesize();result[3]=sysconf(_SC_PAGESIZE);
+    result[6]=result[8]=UINT64_MAX;
+    void *library=dlopen("/System/Library/PrivateFrameworks/IOMobileFramebuffer.framework/IOMobileFramebuffer",RTLD_NOW|RTLD_LOCAL);
+    result[4]=library!=nullptr;
+    auto get=library?reinterpret_cast<int (*)(void **)>(dlsym(library,"IOMobileFramebufferGetMainDisplay")):nullptr;
+    auto request=library?reinterpret_cast<int (*)(void *,uint32_t)>(dlsym(library,"IOMobileFramebufferRequestPowerChange")):nullptr;
+    result[5]=get && request;
+    if(result[5]) {
+        void *display=nullptr;result[6]=(uint32_t)get(&display);result[7]=(uintptr_t)display;
+        if(!result[6] && display) {
+            result[9]=1;result[10]=1;
+            result[8]=(uint32_t)request(display,1);result[10]=2;
+            uint64_t before=0,after=0;
+            __asm__ volatile("mrs %0, cntvct_el0" : "=r"(before));
+            result[11]=(uint32_t)usleep(1000000);
+            __asm__ volatile("mrs %0, cntvct_el0" : "=r"(after));
+            result[12]=after-before;result[10]=3;
+        }
+    }
+    register const uint64_t *pointer __asm__("x19")=result;
+    __asm__ volatile("brk #0" : : "r"(pointer) : "memory");
+    __builtin_unreachable();
+}

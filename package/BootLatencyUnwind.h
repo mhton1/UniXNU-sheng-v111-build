@@ -1,1 +1,21 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVCAqLwojaWZuZGVmIEJPT1RfTEFURU5DWV9VTldJTkRfSAojZGVmaW5lIEJPT1RfTEFURU5DWV9VTldJTkRfSAojaW5jbHVkZSA8c3RkaW50Lmg+CnN0cnVjdCBibF91bndpbmRfcmVzdWx0IHt1bnNpZ25lZCBjb3VudCxmbGFncztpbnQgZXJyb3I7fTsKdHlwZWRlZiBpbnQgKCpibF9yZWFkX2ZyYW1lKSh2b2lkICosdWludDY0X3QsdWludDY0X3RbMl0pOwpzdGF0aWMgaW5saW5lIHN0cnVjdCBibF91bndpbmRfcmVzdWx0IGJsX3Vud2luZCh1aW50NjRfdCBmcCx1aW50NjRfdCBzcCx1aW50NjRfdCBwYyx1aW50NjRfdCBsciwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB1aW50NjRfdCAqZnJhbWVzLHVuc2lnbmVkIGNhcGFjaXR5LGJsX3JlYWRfZnJhbWUgcmVhZCx2b2lkICpjb250ZXh0KSB7CiBzdHJ1Y3QgYmxfdW53aW5kX3Jlc3VsdCBvdXQ9ezAsMCwwfTsKIGlmKGNhcGFjaXR5PDIpe291dC5mbGFncz00O3JldHVybiBvdXQ7fQogZnJhbWVzWzBdPXBjO2ZyYW1lc1sxXT1scjtvdXQuY291bnQ9MjtmcCY9MHgwMDAwN2ZmZmZmZmZmZmZmVUxMO3NwJj0weDAwMDA3ZmZmZmZmZmZmZmZVTEw7CiB3aGlsZShmcCAmJiBvdXQuY291bnQ8Y2FwYWNpdHkpIHsKICBpZigoZnAmMTUpIHx8IGZwPHNwIHx8IGZwPjB4MDAwMDdmZmZmZmZmZmZmMFVMTCl7b3V0LmZsYWdzfD0yO2JyZWFrO30KICB1aW50NjRfdCBwYWlyWzJdPXswfTtvdXQuZXJyb3I9cmVhZChjb250ZXh0LGZwLHBhaXIpO2lmKG91dC5lcnJvcil7b3V0LmZsYWdzfD0xO2JyZWFrO30KICBmcmFtZXNbb3V0LmNvdW50KytdPXBhaXJbMV07dWludDY0X3QgbmV4dD1wYWlyWzBdJjB4MDAwMDdmZmZmZmZmZmZmZlVMTDsKICBpZihuZXh0ICYmIChuZXh0PD1mcCB8fCBuZXh0LWZwPjEwNDg1NzYpKXtvdXQuZmxhZ3N8PTI7YnJlYWs7fWZwPW5leHQ7CiB9CiBpZihvdXQuY291bnQ9PWNhcGFjaXR5ICYmIGZwKW91dC5mbGFnc3w9NDsKIHJldHVybiBvdXQ7Cn0KI2VuZGlmCg==
+/* SPDX-License-Identifier: MIT */
+#ifndef BOOT_LATENCY_UNWIND_H
+#define BOOT_LATENCY_UNWIND_H
+#include <stdint.h>
+struct bl_unwind_result {unsigned count,flags;int error;};
+typedef int (*bl_read_frame)(void *,uint64_t,uint64_t[2]);
+static inline struct bl_unwind_result bl_unwind(uint64_t fp,uint64_t sp,uint64_t pc,uint64_t lr,
+                                               uint64_t *frames,unsigned capacity,bl_read_frame read,void *context) {
+ struct bl_unwind_result out={0,0,0};
+ if(capacity<2){out.flags=4;return out;}
+ frames[0]=pc;frames[1]=lr;out.count=2;fp&=0x00007fffffffffffULL;sp&=0x00007fffffffffffULL;
+ while(fp && out.count<capacity) {
+  if((fp&15) || fp<sp || fp>0x00007ffffffffff0ULL){out.flags|=2;break;}
+  uint64_t pair[2]={0};out.error=read(context,fp,pair);if(out.error){out.flags|=1;break;}
+  frames[out.count++]=pair[1];uint64_t next=pair[0]&0x00007fffffffffffULL;
+  if(next && (next<=fp || next-fp>1048576)){out.flags|=2;break;}fp=next;
+ }
+ if(out.count==capacity && fp)out.flags|=4;
+ return out;
+}
+#endif

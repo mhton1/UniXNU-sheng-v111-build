@@ -1,1 +1,13 @@
-IyBXQ043ODUwIGZpcm13YXJlIGlucHV0cwoKUGxhY2UgYW1zcy5iaW4sIG0zLmJpbiBhbmQgYm9hcmQtMi5iaW4gdW5kZXIgYHdjbjc4NTAvYC4KYHdjbjc4NTAvbWFuaWZlc3QuanNvbmAgcGlucyB0aGVpciBzaXplcyBhbmQgU0hBLTI1NiBoYXNoZXMuIEZpcm13YXJlIGJpbmFyaWVzCnN0YXkgbG9jYWw7IHRoZSByZXBvc2l0b3J5IGNvbnRhaW5zIHRoZSBtYW5pZmVzdCBhbmQgcGFja2FnaW5nIGNvZGUuCgpgc2NyaXB0cy9idWlsZC13aWZpLXVzZXJzcGFjZS5weSBPVVQgaW9zMjdgIHZhbGlkYXRlcyB0aGUgaW5wdXRzIGFuZCBzdGFnZXMKdGhlbSBmb3IgdGhlIERhdGEgYWRkb24uIGBwYWNrYWdlL1dpZmlGaXJtd2FyZS5oYCBkZWZpbmVzIHRoZSBzaGFyZWQgbG9hZGVyCmFuZCBwYWNrZXIgcGF0aDogYC9wcml2YXRlL3Zhci9uZ3B1L2Zpcm13YXJlL2F0aDEyay9XQ043ODUwL2h3Mi4wL2AuCgpBZnRlciBhZGRvbiBpbnN0YWxsYXRpb24sIHRoZSBWRlMgcmVhZGVyIHZhbGlkYXRlcyByZWd1bGFyLWZpbGUgdHlwZSBhbmQKc2l6ZSwgcmVhZHMgZWFjaCBmaWxlIGFuZCByZXRhaW5zIHN1Y2Nlc3NmdWwgcmVzdWx0cyBmb3IgdGhlIGJvb3QgbGlmZXRpbWUuClRoZSBwYXlsb2FkIGJ1aWxkIHByZXNlcnZlcyB0aGUgRGF0YSBzZWVkIGFuZCBPUy1zYXZlZCBjcmVkZW50aWFscy4K
+# WCN7850 firmware inputs
+
+Place amss.bin, m3.bin and board-2.bin under `wcn7850/`.
+`wcn7850/manifest.json` pins their sizes and SHA-256 hashes. Firmware binaries
+stay local; the repository contains the manifest and packaging code.
+
+`scripts/build-wifi-userspace.py OUT ios27` validates the inputs and stages
+them for the Data addon. `package/WifiFirmware.h` defines the shared loader
+and packer path: `/private/var/ngpu/firmware/ath12k/WCN7850/hw2.0/`.
+
+After addon installation, the VFS reader validates regular-file type and
+size, reads each file and retains successful results for the boot lifetime.
+The payload build preserves the Data seed and OS-saved credentials.

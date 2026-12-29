@@ -1,1 +1,26 @@
-ZGlmZiAtLWdpdCBhL29zZm1rL2tlcm4vcHJvY2Vzc29yLmMgYi9vc2Ztay9rZXJuL3Byb2Nlc3Nvci5jCmluZGV4IDNlMzUwODVmLi4zMGNmOTY2NiAxMDA2NDQKLS0tIGEvb3NmbWsva2Vybi9wcm9jZXNzb3IuYworKysgYi9vc2Ztay9rZXJuL3Byb2Nlc3Nvci5jCkBAIC0yMDMyLDMgKzIwMzIsMjEgQEAgc2NoZWRfcGVyZmNvbnRyb2xfaW5oZXJpdF9yZWNvbW1lbmRhdGlvbl9mcm9tX3RnKF9fdW51c2VkIHBlcmZjb250cm9sX2NsYXNzX3QgcGUKIH0KIAogI2VuZGlmIC8qIGRlZmluZWQoX19hcm02NF9fKSAqLworCisvKgorICogQm9hcmQgQ1BVIGdvdmVybm9yIGhlbHBlcjogYSBDUFUncyBpZGxlIHRpbWUgc28gZmFyIGluIG1hY2ggYWJzb2x1dGUgdGltZSB1bml0cyAocmVjb3VudCBicmluZ3MgaXQgdXAgdG8gbm93CisgKiB3aGlsZSB0aGUgQ1BVIGlkbGVzKSwgZm9yIGJvYXJkIGNvZGUgdGhhdCBjYW5ub3Qgc2VlIHN0cnVjdCBwcm9jZXNzb3IuIDAgZm9yIGEgQ1BVIG51bWJlciB3aXRob3V0IGEgcHJvY2Vzc29yLgorICovCit1aW50NjRfdCBzaGVuZ19jcHVfaWRsZV9tYWNoKGludCBjcHUpOwordWludDY0X3QKK3NoZW5nX2NwdV9pZGxlX21hY2goaW50IGNwdSkKK3sKKwlwcm9jZXNzb3JfdCBwID0gY3B1X3RvX3Byb2Nlc3NvcihjcHUpOworCWlmIChwID09IFBST0NFU1NPUl9OVUxMKSB7CisJCXJldHVybiAwOworCX0KKwlzdHJ1Y3QgcmVjb3VudF91c2FnZSB1c2FnZSA9IHt9OworCXVpbnQ2NF90IGlkbGUgPSAwOworCXJlY291bnRfcHJvY2Vzc29yX3VzYWdlKCZwLT5wcl9yZWNvdW50LCAmdXNhZ2UsICZpZGxlKTsKKwlyZXR1cm4gaWRsZTsKK30K
+diff --git a/osfmk/kern/processor.c b/osfmk/kern/processor.c
+index 3e35085f..30cf9666 100644
+--- a/osfmk/kern/processor.c
++++ b/osfmk/kern/processor.c
+@@ -2032,3 +2032,21 @@ sched_perfcontrol_inherit_recommendation_from_tg(__unused perfcontrol_class_t pe
+ }
+ 
+ #endif /* defined(__arm64__) */
++
++/*
++ * Board CPU governor helper: a CPU's idle time so far in mach absolute time units (recount brings it up to now
++ * while the CPU idles), for board code that cannot see struct processor. 0 for a CPU number without a processor.
++ */
++uint64_t sheng_cpu_idle_mach(int cpu);
++uint64_t
++sheng_cpu_idle_mach(int cpu)
++{
++	processor_t p = cpu_to_processor(cpu);
++	if (p == PROCESSOR_NULL) {
++		return 0;
++	}
++	struct recount_usage usage = {};
++	uint64_t idle = 0;
++	recount_processor_usage(&p->pr_recount, &usage, &idle);
++	return idle;
++}

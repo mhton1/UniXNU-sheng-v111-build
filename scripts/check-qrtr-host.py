@@ -1,1 +1,18 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJIb3N0IHRlc3RzIG9mIHRoZSBhdWRpbyBEU1Agc2VydmljZXMgKHBhY2thZ2UvdGVzdHMvcXJ0cl9ob3N0LmMpOiB0aGUgSVBDIHJvdXRlciBzaWRlIGFuZCB0aGUgc2VydmljZSBsb2NhdG9yLiIiIgppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgc3lzCmltcG9ydCB0ZW1wZmlsZQpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKClJPT1QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpQQUNLQUdFID0gUk9PVCAvICdraXRzL3NoZW5nJyBpZiAoUk9PVCAvICdraXRzL3NoZW5nJykuaXNfZGlyKCkgZWxzZSBST09UIC8gJ3BhY2thZ2UnClNPVVJDRVMgPSBbJ3Rlc3RzL3FydHJfaG9zdC5jJywgJ1Fjb21RcnRyLmMnXQoKd2l0aCB0ZW1wZmlsZS5UZW1wb3JhcnlEaXJlY3RvcnkoKSBhcyB0bXA6CiAgICBleGUgPSBQYXRoKHRtcCkgLyAncXJ0ci1ob3N0JwogICAgc3VicHJvY2Vzcy5ydW4oWydjYycsICctc3RkPWMxMScsICctV2FsbCcsICctV2V4dHJhJywgJy1XZXJyb3InLCAnLU8xJywgJy1nJywgJy1mc2FuaXRpemU9YWRkcmVzcyx1bmRlZmluZWQnLAogICAgICAgICAgICAgICAgICAgICpbc3RyKFBBQ0tBR0UgLyBzKSBmb3IgcyBpbiBTT1VSQ0VTXSwgJy1vJywgc3RyKGV4ZSldLCBjaGVjaz1UcnVlKQogICAgb3V0ID0gc3VicHJvY2Vzcy5ydW4oW3N0cihleGUpXSwgY2hlY2s9VHJ1ZSwgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgdGV4dD1UcnVlKS5zdGRvdXQuc3RyaXAoKQpwcmludChvdXQpCnN5cy5leGl0KDAgaWYgb3V0LnN0YXJ0c3dpdGgoJ1BBU1MnKSBlbHNlIDEpCg==
+#!/usr/bin/env python3
+"""Host tests of the audio DSP services (package/tests/qrtr_host.c): the IPC router side and the service locator."""
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+PACKAGE = ROOT / 'kits/sheng' if (ROOT / 'kits/sheng').is_dir() else ROOT / 'package'
+SOURCES = ['tests/qrtr_host.c', 'QcomQrtr.c']
+
+with tempfile.TemporaryDirectory() as tmp:
+    exe = Path(tmp) / 'qrtr-host'
+    subprocess.run(['cc', '-std=c11', '-Wall', '-Wextra', '-Werror', '-O1', '-g', '-fsanitize=address,undefined',
+                    *[str(PACKAGE / s) for s in SOURCES], '-o', str(exe)], check=True)
+    out = subprocess.run([str(exe)], check=True, capture_output=True, text=True).stdout.strip()
+print(out)
+sys.exit(0 if out.startswith('PASS') else 1)

@@ -1,1 +1,15 @@
-ewogICJmYXN0Ym9vdF9jb21tYW5kX3JlYWR5IjogdHJ1ZSwKICAiZWxhcHNlZF9zZWNvbmRzIjogNzYuMjIxLAogICJlbmNvZGVkX3JhbWRpc2tfYnl0ZXMiOiA3MjkzNTExMiwKICAiZmlybXdhcmVfZ3VhcmRfc2Vjb25kcyI6IDMwLAogICJrZXJuZWxfcmVzZXRfZmFsbGJhY2tfc2Vjb25kcyI6IDEyMCwKICAic2NoZW1hX3ZlcnNpb24iOiAxLAogICJjb3JlX3JldmlzaW9uIjogIjkxMTM1OTBjOTM4NGQ3NWQ2M2UwMTI0NGUyNjRjYTdhOWQ5MTc5YmYiLAogICJmaXJtd2FyZV9yZXZpc2lvbiI6ICJmYjJiMmFlMWQyZjhjODU1Y2M3NmJiMjRlZTNiY2QyOGUzZWNhY2JiIiwKICAiZmlybXdhcmVfc2hhMjU2IjogIjk5YzUyYTBmMjAzNGFmMzQ5NGJhODY1OTYxODk1NzIwMTE3YjM4ZDIzYWQ0YzY4MDRkMmZhNDM5ZGU2NjgzODAiLAogICJyYW1kaXNrX2VuY29kaW5nIjogInVlZmktY2h1bmtzIiwKICAicmFtZGlza19kZWNvZGVkX2J5dGVzIjogMTk5MjI5NDQwLAogICJpbWFnZV9zaGEyNTYiOiAiODdlYzU4ZWJkMzU4NGZiMWNjYTlmODZmNDNkNDM0ODA0Yzg1YmY2NWFjZmE0NzFjZTQxZTBiY2ZhMDlhZTYyOSIsCiAgImltYWdlX2J5dGVzIjogNzQxMDQ4MzIKfQo=
+{
+  "fastboot_command_ready": true,
+  "elapsed_seconds": 76.221,
+  "encoded_ramdisk_bytes": 72935112,
+  "firmware_guard_seconds": 30,
+  "kernel_reset_fallback_seconds": 120,
+  "schema_version": 1,
+  "core_revision": "9113590c9384d75d63e01244e264ca7a9d9179bf",
+  "firmware_revision": "fb2b2ae1d2f8c855cc76bb24ee3bcd28e3ecacbb",
+  "firmware_sha256": "99c52a0f2034af3494ba865961895720117b38d23ad4c6804d2fa439de668380",
+  "ramdisk_encoding": "uefi-chunks",
+  "ramdisk_decoded_bytes": 199229440,
+  "image_sha256": "87ec58ebd3584fb1cca9f86f43d434804c85bf65acfa471ce41e0bcfa09ae629",
+  "image_bytes": 74104832
+}

@@ -1,1 +1,110 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKI2luY2x1ZGUgPGNhc3NlcnQ+CiNpbmNsdWRlIDxjc3RkaW8+CiNpbmNsdWRlIDxtdXRleD4KI2luY2x1ZGUgPHRocmVhZD4KI2luY2x1ZGUgIlNoZW5nQXVkaW9DbGllbnQuaCIKCnVzaW5nIElPUmV0dXJuPWludDsKdXNpbmcgSU9Mb2NrPXN0ZDo6bXV0ZXg7CmNvbnN0ZXhwciBpbnQga0lPUmV0dXJuU3VjY2Vzcz0wLCBrSU9SZXR1cm5Ob3RSZWFkeT0tMSwga0lPUmV0dXJuQmFkQXJndW1lbnQ9LTI7CnN0YXRpYyB2b2lkIElPTG9ja0xvY2soSU9Mb2NrICpsb2NrKSB7bG9jay0+bG9jaygpO30Kc3RhdGljIHZvaWQgSU9Mb2NrVW5sb2NrKElPTG9jayAqbG9jaykge2xvY2stPnVubG9jaygpO30Kc3RhdGljIGludCBuYXRpdmVfYXVkaW9fc2VydmljZVs4XTsKc3RhdGljIHVpbnQzMl90IGxpdmUsIGNhbGxzWzRdOwpzdGF0aWMgaW50IHJlamVjdGVkPS0xOwpzdGF0aWMgaW50IHNoZW5nX2F1ZGlvX3JlcXVlc3QodWludDMyX3Qgc2VsZWN0b3IpIHsKICAgIGFzc2VydChzZWxlY3Rvcjw0KTsKICAgIGlmIChpbnQoc2VsZWN0b3IpPT1yZWplY3RlZCkgcmV0dXJuIC0xOwogICAgKytjYWxsc1tzZWxlY3Rvcl07CiAgICBpZiAoc2VsZWN0b3ImMSkgbGl2ZSY9figxdTw8KHNlbGVjdG9yPj4xKSk7CiAgICBlbHNlIGxpdmV8PTF1PDwoc2VsZWN0b3I+PjEpOwogICAgcmV0dXJuIDA7Cn0Kc3RydWN0IEF1ZGlvIHsKICAgIHN0ZDo6bXV0ZXggbG9jazsKICAgIElPTG9jayAqcmVxdWVzdExvY2s9JmxvY2s7CiAgICBTaGVuZ0F1ZGlvVXNlcnMgdXNlcnM9e307CiAgICAjaW5jbHVkZSAiYXVkaW8tb3duZXItcHJvZHVjdGlvbi5pbmMiCn07CnN0cnVjdCBJT0V4dGVybmFsTWV0aG9kRGlzcGF0Y2gge307CnN0cnVjdCBPU09iamVjdCB7fTsKc3RydWN0IElPRXh0ZXJuYWxNZXRob2RBcmd1bWVudHMgewogICAgdWludDMyX3Qgc2NhbGFySW5wdXRDb3VudD0wLCBzdHJ1Y3R1cmVJbnB1dFNpemU9MDsKICAgIHVpbnQ2NF90ICpzY2FsYXJJbnB1dD1udWxscHRyOwp9OwpzdGF0aWMgSU9SZXR1cm4gc2V0SG9zdENsb2NrKGludCwgdWludDY0X3QpIHtyZXR1cm4gMDt9CnN0cnVjdCBDbGllbnQgewogICAgQXVkaW8gKmF1ZGlvOwogICAgU2hlbmdBdWRpb0NsaWVudCBjbGllbnQ9e307CiAgICBpbnQgb3duZXI9MDsKICAgIGJvb2wgdGVybWluYXRlZD1mYWxzZTsKICAgIGV4cGxpY2l0IENsaWVudChBdWRpbyAmYSk6YXVkaW8oJmEpIHt9CiAgICB2b2lkIHRlcm1pbmF0ZSgpIHt0ZXJtaW5hdGVkPXRydWU7fQogICAgI2luY2x1ZGUgImF1ZGlvLWNsaWVudC1wcm9kdWN0aW9uLmluYyIKICAgIGludCByZXF1ZXN0KHVpbnQzMl90IHNlbGVjdG9yKSB7CiAgICAgICAgSU9FeHRlcm5hbE1ldGhvZEFyZ3VtZW50cyBhcmdzOwogICAgICAgIHJldHVybiBleHRlcm5hbE1ldGhvZChzZWxlY3RvciwmYXJncyxudWxscHRyLG51bGxwdHIsbnVsbHB0cik7CiAgICB9Cn07CmludCBtYWluKCkgewogICAgQXVkaW8gYXVkaW87CiAgICBDbGllbnQgaGFsKGF1ZGlvKSwgb2JzZXJ2ZXIoYXVkaW8pLCBzZWNvbmQoYXVkaW8pLCBpbnB1dChhdWRpbyk7CiAgICBhc3NlcnQoaGFsLnJlcXVlc3QoU2hlbmdBdWRpb1N0YXJ0T3V0cHV0KT09MCAmJiBsaXZlPT0xICYmIGNhbGxzWzBdPT0xKTsKICAgIGFzc2VydChvYnNlcnZlci5yZXF1ZXN0KFNoZW5nQXVkaW9TdG9wT3V0cHV0KT09MCAmJiBsaXZlPT0xICYmICFjYWxsc1sxXSk7CiAgICBvYnNlcnZlci5jbGllbnRDbG9zZSgpOwogICAgYXNzZXJ0KG9ic2VydmVyLnRlcm1pbmF0ZWQgJiYgbGl2ZT09MSAmJiAhY2FsbHNbMV0gJiYgIWNhbGxzWzNdKTsKICAgIGFzc2VydChoYWwucmVxdWVzdChTaGVuZ0F1ZGlvU3RhcnRPdXRwdXQpPT0wICYmIGF1ZGlvLnVzZXJzLnVzZXJzWzBdPT0xICYmIGNhbGxzWzBdPT0xKTsKICAgIGFzc2VydChzZWNvbmQucmVxdWVzdChTaGVuZ0F1ZGlvU3RhcnRPdXRwdXQpPT0wICYmIGF1ZGlvLnVzZXJzLnVzZXJzWzBdPT0yICYmIGNhbGxzWzBdPT0xKTsKICAgIGFzc2VydChpbnB1dC5yZXF1ZXN0KFNoZW5nQXVkaW9TdGFydElucHV0KT09MCAmJiBsaXZlPT0zICYmIGNhbGxzWzJdPT0xKTsKICAgIHNlY29uZC5jbGllbnRDbG9zZSgpOwogICAgYXNzZXJ0KGxpdmU9PTMgJiYgYXVkaW8udXNlcnMudXNlcnNbMF09PTEgJiYgIWNhbGxzWzFdKTsKICAgIHNlY29uZC5jbGllbnRDbG9zZSgpOwogICAgYXNzZXJ0KHNlY29uZC5yZXF1ZXN0KFNoZW5nQXVkaW9TdGFydE91dHB1dCk9PWtJT1JldHVybk5vdFJlYWR5ICYmIGF1ZGlvLnVzZXJzLnVzZXJzWzBdPT0xKTsKICAgIGFzc2VydChoYWwucmVxdWVzdChTaGVuZ0F1ZGlvU3RvcElucHV0KT09MCAmJiBsaXZlPT0zICYmICFjYWxsc1szXSk7CiAgICBoYWwuY2xpZW50Q2xvc2UoKTsKICAgIGFzc2VydChsaXZlPT0yICYmIGNhbGxzWzFdPT0xICYmIGF1ZGlvLnVzZXJzLnVzZXJzWzBdPT0wKTsKICAgIGlucHV0LmNsaWVudENsb3NlKCk7CiAgICBhc3NlcnQoIWxpdmUgJiYgY2FsbHNbM109PTEgJiYgIWF1ZGlvLnVzZXJzLnVzZXJzWzFdKTsKICAgIENsaWVudCBmYWlsZWQoYXVkaW8pOwogICAgcmVqZWN0ZWQ9U2hlbmdBdWRpb1N0YXJ0T3V0cHV0OwogICAgYXNzZXJ0KGZhaWxlZC5yZXF1ZXN0KFNoZW5nQXVkaW9TdGFydE91dHB1dCk9PWtJT1JldHVybk5vdFJlYWR5ICYmICFmYWlsZWQuY2xpZW50LmRpcmVjdGlvbnMgJiYgIWF1ZGlvLnVzZXJzLnVzZXJzWzBdKTsKICAgIHJlamVjdGVkPS0xOwogICAgYXNzZXJ0KGZhaWxlZC5yZXF1ZXN0KFNoZW5nQXVkaW9TdGFydE91dHB1dCk9PTApOwogICAgcmVqZWN0ZWQ9U2hlbmdBdWRpb1N0b3BPdXRwdXQ7CiAgICBhc3NlcnQoZmFpbGVkLnJlcXVlc3QoU2hlbmdBdWRpb1N0b3BPdXRwdXQpPT1rSU9SZXR1cm5Ob3RSZWFkeSAmJiBmYWlsZWQuY2xpZW50LmRpcmVjdGlvbnM9PTEgJiYgYXVkaW8udXNlcnMudXNlcnNbMF09PTEpOwogICAgcmVqZWN0ZWQ9LTE7CiAgICBhc3NlcnQoZmFpbGVkLnJlcXVlc3QoU2hlbmdBdWRpb1N0b3BPdXRwdXQpPT0wICYmICFsaXZlICYmICFhdWRpby51c2Vycy51c2Vyc1swXSk7CiAgICBhc3NlcnQoZmFpbGVkLnJlcXVlc3QoU2hlbmdBdWRpb1N0b3BPdXRwdXQpPT0wICYmICFhdWRpby51c2Vycy51c2Vyc1swXSk7CiAgICBhc3NlcnQoZmFpbGVkLnJlcXVlc3QoOTkpPT1rSU9SZXR1cm5CYWRBcmd1bWVudCk7CiAgICBhc3NlcnQoZmFpbGVkLmV4dGVybmFsTWV0aG9kKDAsbnVsbHB0cixudWxscHRyLG51bGxwdHIsbnVsbHB0cik9PWtJT1JldHVybkJhZEFyZ3VtZW50KTsKICAgIElPRXh0ZXJuYWxNZXRob2RBcmd1bWVudHMgaW52YWxpZDsgaW52YWxpZC5zdHJ1Y3R1cmVJbnB1dFNpemU9MTsKICAgIGFzc2VydChmYWlsZWQuZXh0ZXJuYWxNZXRob2QoMCwmaW52YWxpZCxudWxscHRyLG51bGxwdHIsbnVsbHB0cik9PWtJT1JldHVybkJhZEFyZ3VtZW50KTsKICAgIGZhaWxlZC5jbGllbnRDbG9zZSgpOwogICAgLy8gTGFzdC1vd25lciBwcm9jZXNzIGRlYXRoIGRyb3BzIGJvdGggZGlyZWN0aW9uczsgb2JzZXJ2ZXIgZGVhdGggZHJvcHMgbm9uZS4KICAgIENsaWVudCBib3RoKGF1ZGlvKTsKICAgIGFzc2VydCghYm90aC5yZXF1ZXN0KDApICYmICFib3RoLnJlcXVlc3QoMikgJiYgbGl2ZT09Myk7CiAgICBib3RoLmNsaWVudENsb3NlKCk7CiAgICBhc3NlcnQoIWxpdmUgJiYgIWF1ZGlvLnVzZXJzLnVzZXJzWzBdICYmICFhdWRpby51c2Vycy51c2Vyc1sxXSk7CiAgICBTaGVuZ0F1ZGlvQ2xpZW50IG92ZXJmbG93PXt9OwogICAgYXVkaW8udXNlcnMudXNlcnNbMF09VUlOVDMyX01BWDsKICAgIGFzc2VydChhdWRpby5yZXF1ZXN0KG92ZXJmbG93LDApPT1rSU9SZXR1cm5Ob3RSZWFkeSAmJiAhb3ZlcmZsb3cuZGlyZWN0aW9ucyk7CiAgICBhdWRpby51c2Vycy51c2Vyc1swXT0wOwogICAgLy8gRXhlcmNpc2UgdGhlIGFjdHVhbCBzZXJ2aWNlIGxvY2sgd2l0aCBzaW11bHRhbmVvdXMgaW5kZXBlbmRlbnQgb3duZXJzLgogICAgYXV0byB3b3JrPVsmYXVkaW9dKCkgewogICAgICAgIGZvciAodW5zaWduZWQgaT0wO2k8MTAwMDsrK2kpIHsKICAgICAgICAgICAgU2hlbmdBdWRpb0NsaWVudCBvd25lcj17fSxyZWFkZXI9e307CiAgICAgICAgICAgIGFzc2VydCghYXVkaW8ucmVxdWVzdChvd25lciwwKSAmJiAhYXVkaW8ucmVxdWVzdChvd25lciwyKSk7CiAgICAgICAgICAgIGF1ZGlvLmNsb3NlKHJlYWRlcik7CiAgICAgICAgICAgIGFzc2VydCghYXVkaW8ucmVxdWVzdChvd25lciwwKSk7CiAgICAgICAgICAgIGlmIChpJjEpIGFzc2VydCghYXVkaW8ucmVxdWVzdChvd25lciwxKSk7CiAgICAgICAgICAgIGF1ZGlvLmNsb3NlKG93bmVyKTsKICAgICAgICAgICAgYXVkaW8uY2xvc2Uob3duZXIpOwogICAgICAgIH0KICAgIH07CiAgICBzdGQ6OnRocmVhZCBhKHdvcmspLGIod29yayksYyh3b3JrKTsKICAgIGEuam9pbigpO2Iuam9pbigpO2Muam9pbigpOwogICAgYXNzZXJ0KCFsaXZlICYmICFhdWRpby51c2Vycy51c2Vyc1swXSAmJiAhYXVkaW8udXNlcnMudXNlcnNbMV0pOwogICAgYXNzZXJ0KGNhbGxzWzBdPT1jYWxsc1sxXSAmJiBjYWxsc1syXT09Y2FsbHNbM10pOwogICAgcHV0cygiUEFTUyBwcm9kdWN0aW9uIGF1ZGlvIGNsaWVudCBjbG9zZS9yZXF1ZXN0IGFkYXB0ZXJzOiBvYnNlcnZlcnMsIG11bHRpcGxlIG93bmVycywgaW5kZXBlbmRlbnQgZGlyZWN0aW9ucywgcmV0cmllcywgZHVwbGljYXRlL2ludmFsaWQgcmVxdWVzdHMsIGRlYXRoL2Nsb3NlLCBvdmVyZmxvdyBhbmQgMzAwMCBjb25jdXJyZW50IGxpZmV0aW1lczsgbm8gZGV2aWNlIG9wZW5lZCIpOwp9Cg==
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+#include <cassert>
+#include <cstdio>
+#include <mutex>
+#include <thread>
+#include "ShengAudioClient.h"
+
+using IOReturn=int;
+using IOLock=std::mutex;
+constexpr int kIOReturnSuccess=0, kIOReturnNotReady=-1, kIOReturnBadArgument=-2;
+static void IOLockLock(IOLock *lock) {lock->lock();}
+static void IOLockUnlock(IOLock *lock) {lock->unlock();}
+static int native_audio_service[8];
+static uint32_t live, calls[4];
+static int rejected=-1;
+static int sheng_audio_request(uint32_t selector) {
+    assert(selector<4);
+    if (int(selector)==rejected) return -1;
+    ++calls[selector];
+    if (selector&1) live&=~(1u<<(selector>>1));
+    else live|=1u<<(selector>>1);
+    return 0;
+}
+struct Audio {
+    std::mutex lock;
+    IOLock *requestLock=&lock;
+    ShengAudioUsers users={};
+    #include "audio-owner-production.inc"
+};
+struct IOExternalMethodDispatch {};
+struct OSObject {};
+struct IOExternalMethodArguments {
+    uint32_t scalarInputCount=0, structureInputSize=0;
+    uint64_t *scalarInput=nullptr;
+};
+static IOReturn setHostClock(int, uint64_t) {return 0;}
+struct Client {
+    Audio *audio;
+    ShengAudioClient client={};
+    int owner=0;
+    bool terminated=false;
+    explicit Client(Audio &a):audio(&a) {}
+    void terminate() {terminated=true;}
+    #include "audio-client-production.inc"
+    int request(uint32_t selector) {
+        IOExternalMethodArguments args;
+        return externalMethod(selector,&args,nullptr,nullptr,nullptr);
+    }
+};
+int main() {
+    Audio audio;
+    Client hal(audio), observer(audio), second(audio), input(audio);
+    assert(hal.request(ShengAudioStartOutput)==0 && live==1 && calls[0]==1);
+    assert(observer.request(ShengAudioStopOutput)==0 && live==1 && !calls[1]);
+    observer.clientClose();
+    assert(observer.terminated && live==1 && !calls[1] && !calls[3]);
+    assert(hal.request(ShengAudioStartOutput)==0 && audio.users.users[0]==1 && calls[0]==1);
+    assert(second.request(ShengAudioStartOutput)==0 && audio.users.users[0]==2 && calls[0]==1);
+    assert(input.request(ShengAudioStartInput)==0 && live==3 && calls[2]==1);
+    second.clientClose();
+    assert(live==3 && audio.users.users[0]==1 && !calls[1]);
+    second.clientClose();
+    assert(second.request(ShengAudioStartOutput)==kIOReturnNotReady && audio.users.users[0]==1);
+    assert(hal.request(ShengAudioStopInput)==0 && live==3 && !calls[3]);
+    hal.clientClose();
+    assert(live==2 && calls[1]==1 && audio.users.users[0]==0);
+    input.clientClose();
+    assert(!live && calls[3]==1 && !audio.users.users[1]);
+    Client failed(audio);
+    rejected=ShengAudioStartOutput;
+    assert(failed.request(ShengAudioStartOutput)==kIOReturnNotReady && !failed.client.directions && !audio.users.users[0]);
+    rejected=-1;
+    assert(failed.request(ShengAudioStartOutput)==0);
+    rejected=ShengAudioStopOutput;
+    assert(failed.request(ShengAudioStopOutput)==kIOReturnNotReady && failed.client.directions==1 && audio.users.users[0]==1);
+    rejected=-1;
+    assert(failed.request(ShengAudioStopOutput)==0 && !live && !audio.users.users[0]);
+    assert(failed.request(ShengAudioStopOutput)==0 && !audio.users.users[0]);
+    assert(failed.request(99)==kIOReturnBadArgument);
+    assert(failed.externalMethod(0,nullptr,nullptr,nullptr,nullptr)==kIOReturnBadArgument);
+    IOExternalMethodArguments invalid; invalid.structureInputSize=1;
+    assert(failed.externalMethod(0,&invalid,nullptr,nullptr,nullptr)==kIOReturnBadArgument);
+    failed.clientClose();
+    // Last-owner process death drops both directions; observer death drops none.
+    Client both(audio);
+    assert(!both.request(0) && !both.request(2) && live==3);
+    both.clientClose();
+    assert(!live && !audio.users.users[0] && !audio.users.users[1]);
+    ShengAudioClient overflow={};
+    audio.users.users[0]=UINT32_MAX;
+    assert(audio.request(overflow,0)==kIOReturnNotReady && !overflow.directions);
+    audio.users.users[0]=0;
+    // Exercise the actual service lock with simultaneous independent owners.
+    auto work=[&audio]() {
+        for (unsigned i=0;i<1000;++i) {
+            ShengAudioClient owner={},reader={};
+            assert(!audio.request(owner,0) && !audio.request(owner,2));
+            audio.close(reader);
+            assert(!audio.request(owner,0));
+            if (i&1) assert(!audio.request(owner,1));
+            audio.close(owner);
+            audio.close(owner);
+        }
+    };
+    std::thread a(work),b(work),c(work);
+    a.join();b.join();c.join();
+    assert(!live && !audio.users.users[0] && !audio.users.users[1]);
+    assert(calls[0]==calls[1] && calls[2]==calls[3]);
+    puts("PASS production audio client close/request adapters: observers, multiple owners, independent directions, retries, duplicate/invalid requests, death/close, overflow and 3000 concurrent lifetimes; no device opened");
+}

@@ -1,1 +1,171 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJRdWFsaWZ5IGEgY29uc29sZSBkaXNwYXRjaCByb3V0ZSBhbmQgcmVwcm9kdWNlIG9ic2VydmVyIHJlYmluZGluZyBvbiBob3N0LgoKTm8gVk0sIGRldmljZSBvcGVyYXRpb24sIHByaXZpbGVnZWQgaW5zdHJ1Y3Rpb24gb3IgZnJhbWVidWZmZXIgd3JpdGUuIFRoZSBob3N0CmV4ZWN1dGVzIHRoZSBwcm9kdWN0aW9uIGJpbmRpbmcgZnVuY3Rpb24gd2l0aCBkcmF3aW5nIHJlcGxhY2VkIGJ5IGFkZHJlc3Mgc2lua3MKYW5kIHNpbmdsZS10aHJlYWRlZCBzdHVicyBmb3IgdGhlIHJlY29yZGVyIGxvY2sgYW5kIGNsb2NrIGRlcGVuZGVuY2llcy4KVGhpcyBkZW1vbnN0cmF0ZXMgYSBtZWNoYW5pc207IGl0IGNhbm5vdCBpZGVudGlmeSBhIHBhc3QgcGh5c2ljYWwgaW52b2NhdGlvbi4KIiIiCmltcG9ydCBhcmdwYXJzZQppbXBvcnQgaGFzaGxpYgppbXBvcnQganNvbgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKaW1wb3J0IHN0cnVjdAppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgc3lzCmltcG9ydCB0ZW1wZmlsZQoKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdCnN5cy5wYXRoLmluc2VydCgwLCBzdHIoUk9PVCAvICdraXRzL1hudVByZWxpbmsnKSkKZnJvbSBuYXRpdmVfcHJlbGluayBpbXBvcnQgbWFjaG8sIGJhY2tlZF9vZmZzZXQsIGV4cG9ydHMKCgpkZWYgcmVxdWlyZShjb25kaXRpb24sIG1lc3NhZ2UpOgogICAgaWYgbm90IGNvbmRpdGlvbjoKICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KG1lc3NhZ2UpCgoKZGVmIG1haW4oKToKICAgIHBhcnNlciA9IGFyZ3BhcnNlLkFyZ3VtZW50UGFyc2VyKGRlc2NyaXB0aW9uPV9fZG9jX18pCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCctLWtlcm5lbCcsIHR5cGU9UGF0aCwgcmVxdWlyZWQ9VHJ1ZSkKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJy0tcmVwb3J0JywgdHlwZT1QYXRoLCByZXF1aXJlZD1UcnVlKQogICAgYXJncyA9IHBhcnNlci5wYXJzZV9hcmdzKCkKICAgIHJhdyA9IGFyZ3Mua2VybmVsLnJlYWRfYnl0ZXMoKQogICAgaW1hZ2UgPSBtYWNobyhyYXcpCiAgICBzeW1ib2xzID0ge25hbWU6IHZhIGZvciB2YSwgbmFtZXMgaW4gZXhwb3J0cyhyYXcsIGltYWdlKS5pdGVtcygpIGZvciBuYW1lIGluIG5hbWVzfQoKICAgIGRlZiByZWFkKGFkZHJlc3MsIHNpemUpOgogICAgICAgIGF0ID0gYmFja2VkX29mZnNldChpbWFnZVsnc2VnbWVudHMnXSwgYWRkcmVzcywgc2l6ZSwgbGVuKHJhdykpCiAgICAgICAgcmV0dXJuIHJhd1thdDphdCArIHNpemVdCgogICAgZGVmIGJyYW5jaChhZGRyZXNzKToKICAgICAgICB3b3JkLCA9IHN0cnVjdC51bnBhY2soJzxJJywgcmVhZChhZGRyZXNzLCA0KSkKICAgICAgICByZXF1aXJlKHdvcmQgJiAweDdjMDAwMDAwID09IDB4MTQwMDAwMDAsICdFeHBlY3RlZCBpbW1lZGlhdGUgQi9CTCcpCiAgICAgICAgaW1tID0gd29yZCAmIDB4M2ZmZmZmZgogICAgICAgIHJldHVybiBhZGRyZXNzICsgNCAqIChpbW0gLSAoMSA8PCAyNikgaWYgaW1tICYgKDEgPDwgMjUpIGVsc2UgaW1tKQoKICAgIHdyYXBwZXIgPSBzeW1ib2xzWydfX1pOMTZJT1BsYXRmb3JtRXhwZXJ0MTRzZXRDb25zb2xlSW5mb0VQOFBFX1ZpZGVvaiddCiAgICByZXF1aXJlKHJlYWQod3JhcHBlciwgOCkuaGV4KCkgPT0gJ2UwMDMwMWFhZTEwMzAyYWEnLCAnQ29uc29sZSB3cmFwcGVyIGFyZ3VtZW50IG1vdmVzIGNoYW5nZWQnKQogICAgcmVxdWlyZShicmFuY2god3JhcHBlciArIDgpID09IHN5bWJvbHNbJ19QRV9pbml0aWFsaXplX2NvbnNvbGUnXSwgJ0NvbnNvbGUgdGFpbCB0YXJnZXQgY2hhbmdlZCcpCiAgICB2dGFibGUgPSBzeW1ib2xzWydfX1pUVjE2SU9QbGF0Zm9ybUV4cGVydCddCiAgICByZXF1aXJlKHN0cnVjdC51bnBhY2soJzxRJywgcmVhZCh2dGFibGUgKyAxNiArIDE4OCAqIDgsIDgpKVswXSA9PSB3cmFwcGVyLAogICAgICAgICAgICAnUGxhdGZvcm0gZXhwZXJ0IHNsb3QgMTg4IG5vIGxvbmdlciBoYXMgdGhlIHF1YWxpZmllZCBjb25zb2xlIHRhcmdldCcpCgogICAgIyBRdWFsaWZ5IHRoZSBhY3R1YWwgb3JpZ2luYWwgTGVnYWN5IGJvZHksIHJhdGhlciB0aGFuIGlkZW50aWZ5aW5nIGFyYml0cmFyeQogICAgIyB2aXJ0dWFsIGNhbGxzIHNvbGVseSBieSB0aGVpciBjb2luY2lkZW50YWxseSBlcXVhbCBzbG90IG51bWJlcnMuCiAgICBjaGVja3MgPSBbCiAgICAgICAgKDB4ZmZmZmZmZjAwNTc4YzhjOCwgJ2EzNTgwMDk0MDgwMDQwZjkwOGYxNDJmOWUxYTMwMjkxMjIwMDgwNTIwMDAxM2ZkNicpLAogICAgICAgICgweGZmZmZmZmYwMDU3OGM4ZTgsICc5YjU4MDA5NGU4OWY0MTM5MGEwMTAwMTJhOTAwODA1Mjg4MDA4MDUyNGEwMTAwNzIwMjExODkxYTA4MDA0MGY5MDhmMTQyZjkwMTAwODBkMjAwMDEzZmQ2JyksCiAgICAgICAgIyBPbmUgYnJhbmNoIGNhbGxzIGEgbWV0aG9kIG9uIElPU3VyZmFjZSdzICsweDI4IG9iamVjdCBhbmQgYWRkcyB0aGUKICAgICAgICAjIHN1cmZhY2Ugb2Zmc2V0LiBUaGF0IG9iamVjdCdzIGR5bmFtaWMgdHlwZSBpcyBub3QgcXVhbGlmaWVkIGhlcmUuCiAgICAgICAgKDB4ZmZmZmZmZjAwNTc4YzYyYywgJ2UwMmI0MGY5MDgwMDQwZjkwODU1NDBmOTAwMDEzZmQ2ZTAxNzAwZjllMDJmNDBmOWI2NTkwMDk0ZTgwMzAwYWFlMDE3NDBmOTA4NDAyODhiZTg1NzAwZjknKSwKICAgICAgICAjIFRoZSBhbHRlcm5hdGl2ZSBkZXNjcmlwdG9yIG1hcHBpbmcgcGF0aCBhbHNvIGluc3RhbGxzIGEgdmlydHVhbCBiYXNlLgogICAgICAgICgweGZmZmZmZmYwMDU3OGM3NDQsICdlMDI3NDBmOTA4MDA0MGY5MDgzZDQwZjkwMDAxM2ZkNmUwNTcwMGY5JyksCiAgICAgICAgIyBEbyBub3Qgb21pdCB0aGUgZW50cnkgZ3VhcmQ6ICsweDE3ODIgbXVzdCBiZSBub256ZXJvLiBJdHMgY2hlY2tlZAogICAgICAgICMgaW5pdGlhbGl6ZXIgZXhwbGljaXRseSBjbGVhcnMgaXQ7IGEgbGF0ZXIgcGh5c2ljYWwgdmFsdWUgaXMgdW5rbm93bi4KICAgICAgICAoMHhmZmZmZmZmMDA1NzhjNDg0LCAnNDlmMDgyZDIwODAxMDk4YjA4MDE0MDM5YzgwMTAwMzYwMTAwMDAxNCcpLAogICAgICAgICgweGZmZmZmZmYwMDU3ODdjYTgsICc0YWYwODJkMmU5MDMwOGFhMjkwMTBhOGIzZjAxMDAzOScpLAogICAgICAgICMgQm90aCBJT1N1cmZhY2UgY2hvaWNlcyBiZWluZyBudWxsIGV4aXRzIGJlZm9yZSBjb25zdHJ1Y3RpbmcgUEVfVmlkZW8uCiAgICAgICAgKDB4ZmZmZmZmZjAwNTc4YzU5NCwgJ2U4MmY0MGY5MDgwMTAwZjFlODA3OWYxYTY4MDAwMDM3MDEwMDAwMTRlZjAwMDAxNCcpLAogICAgXQogICAgZm9yIGFkZHJlc3MsIGV4cGVjdGVkIGluIGNoZWNrczoKICAgICAgICByZXF1aXJlKHJlYWQoYWRkcmVzcywgbGVuKGV4cGVjdGVkKSAvLyAyKS5oZXgoKSA9PSBleHBlY3RlZCwKICAgICAgICAgICAgICAgIGYnT3JpZ2luYWwgY29uc29sZS1yb3V0ZSBieXRlcyBjaGFuZ2VkIGF0IHthZGRyZXNzOiN4fScpCiAgICBnZXR0ZXJfc3R1YiA9IGJyYW5jaCgweGZmZmZmZmYwMDU3OGM4YzgpCiAgICByZXF1aXJlKGdldHRlcl9zdHViID09IDB4ZmZmZmZmZjAwNTdhMmI1NCwgJ1BsYXRmb3JtIGdldHRlciBzdHViIGNoYW5nZWQnKQogICAgcmVxdWlyZShyZWFkKGdldHRlcl9zdHViLCAxMikuaGV4KCkgPT0gJzkwM2MwMGIwMTBlZTQ1ZjkwMDAyMWZkNicsCiAgICAgICAgICAgICdQbGF0Zm9ybSBnZXR0ZXIgc3R1YiBpbnN0cnVjdGlvbnMgY2hhbmdlZCcpCiAgICByZXF1aXJlKHN0cnVjdC51bnBhY2soJzxRJywgcmVhZCgweGZmZmZmZmYwMDVmMzNiZDgsIDgpKVswXSA9PQogICAgICAgICAgICBzeW1ib2xzWydfX1pOOUlPU2VydmljZTExZ2V0UGxhdGZvcm1FdiddLCAnUmVjZWl2ZXIgaXMgbm90IHRoZSBxdWFsaWZpZWQgcGxhdGZvcm0gZ2V0dGVyJykKCiAgICBzb3VyY2UgPSAoUk9PVCAvICdraXRzL3NoZW5nL0Jvb3RQcm9ncmVzcy5jJykucmVhZF90ZXh0KCkKICAgIGJlZ2luID0gc291cmNlLmluZGV4KCd2b2lkIGJvb3RfcHJvZ3Jlc3NfYmluZCgnKQogICAgZW5kID0gc291cmNlLmluZGV4KCdcbnZvaWQgYm9vdF9wcm9ncmVzc19wdXRjKCcsIGJlZ2luKQogICAgYmluZGluZyA9IHNvdXJjZVtiZWdpbjplbmRdCiAgICAjIEFkZHJlc3Mgc2lua3MgcmVwbGFjZSBwaXhlbC1wcm9kdWNpbmcgZGVwZW5kZW5jaWVzOyByZWNvcmRlci1sb2NrIGFuZAogICAgIyBjbG9jayBzdHVicyBtb2RlbCBhbiB1bmNvbnRlbmRlZCBpbnZvY2F0aW9uLCBub3QgYWN0dWFsIHN5bmNocm9uaXphdGlvbi4KICAgICMgS2VlcCBwcm9kdWN0aW9uIGFkZHJlc3MgdmFsaWRhdGlvbiwgc3RhdGUgdHJhbnNpdGlvbnMgYW5kIG93bmVyc2hpcCBnYXRlcy4KICAgIGhhcm5lc3MgPSByJycnCiNpbmNsdWRlIDxhc3NlcnQuaD4KI2luY2x1ZGUgPHN0ZGludC5oPgojaW5jbHVkZSA8c3RkZGVmLmg+CiNpbmNsdWRlIDxzdHJpbmcuaD4KI2luY2x1ZGUgPHN0ZGlvLmg+CicnJwogICAgaGFybmVzcyArPSAnI2luY2x1ZGUgIkJvb3RQcm9ncmVzc0NvcmUuaCJcbicKICAgIGRpc3BsYXlfaGVhZGVyID0gKFJPT1QgLyAna2l0cy9zaGVuZy9Cb290UHJvZ3Jlc3NEaXNwbGF5LmgnKS5yZWFkX3RleHQoKQogICAgaGFybmVzcyArPSBkaXNwbGF5X2hlYWRlcltkaXNwbGF5X2hlYWRlci5pbmRleCgnc3RydWN0IGJwX2Rpc3BsYXkgeycpOgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICBkaXNwbGF5X2hlYWRlci5pbmRleCgnc3RhdGljIHZvaWQgYnBfY2xlYXInKV0KICAgIGhhcm5lc3MgKz0gJyNpbmNsdWRlICJCb290UHJvZ3Jlc3NQdWxzZS5oIlxuc3RhdGljIHN0cnVjdCBicF9wdWxzZSBwdWxzZTtcbnN0YXRpYyBzdHJ1Y3QgYnBfcGFuaWNfaW5mbyBib290X3Byb2dyZXNzX3BhbmljX3ZpbmZvO1xuJwogICAgaGFybmVzcyArPSByJycnCnN0YXRpYyBzdHJ1Y3QgYnBfZGlzcGxheSBkaXNwbGF5OwpzdGF0aWMgdW5zaWduZWQgZW5hYmxlZD0yLCBib290X3Byb2dyZXNzX2Rpc3BsYXlfb3duZWQ7CnN0YXRpYyB1bnNpZ25lZCBiaW5kX2NvdW50LGJpbmRfcmVzdWx0LGJpbmRfZGVwdGg7CnN0YXRpYyB1aW50cHRyX3QgYmluZF9iYXNlOwpzdGF0aWMgdWludHB0cl90IGNsZWFyZWQsIGRyYXduOwpzdGF0aWMgdW5zaWduZWQgZHJhd3M7CnN0YXRpYyBpbnQgdGFrZSh2b2lkKSB7IHJldHVybiAxOyB9CnN0YXRpYyB2b2lkIHJlbGVhc2Uodm9pZCkge30Kc3RhdGljIHVuc2lnbmVkIHNlY29uZHModm9pZCkgeyByZXR1cm4gNzQ7IH0Kc3RhdGljIHZvaWQgYnBfY2xlYXIoc3RydWN0IGJwX2Rpc3BsYXkgKmQpIHsgaWYoZC0+Ym91bmQpIGNsZWFyZWQ9ZC0+ZnJhbWU7IH0Kc3RhdGljIHZvaWQgZHJhdyh1bnNpZ25lZCBub3cpIHsgKHZvaWQpbm93OyBpZihkaXNwbGF5LmJvdW5kKXtkcmF3bj1kaXNwbGF5LmZyYW1lOysrZHJhd3M7fSB9CicnJwogICAgaGFybmVzcyArPSBiaW5kaW5nCiAgICBoYXJuZXNzICs9IHInJycKaW50IG1haW4odm9pZCkgewogIGNvbnN0IHVpbnRwdHJfdCBzY2Fub3V0PVVJTlQ2NF9DKDB4ZmZmZmZmZjEwMDAwMDAwMCk7CiAgY29uc3QgdWludHB0cl90IHN1cmZhY2U9VUlOVDY0X0MoMHhmZmZmZmZmMjAwMDAwMDAwKTsKICBib290X3Byb2dyZXNzX2JpbmQoc2Nhbm91dCwzMDQ4LDIwMzIsMTIxOTIsMzIpOwogIGFzc2VydChkaXNwbGF5LmJvdW5kICYmIGNsZWFyZWQ9PXNjYW5vdXQgJiYgZHJhd249PXNjYW5vdXQgJiYgZHJhd3M9PTEpOwogIGFzc2VydChib290X3Byb2dyZXNzX3BhbmljX3ZpbmZvLmZyYW1lPT1zY2Fub3V0KTsKICBwdWxzZS5yZWFkeT0xOyAvLyBBIHJldGFpbmVkIGFuY2hvciBpcyBzZXBhcmF0ZWx5IHF1YWxpZmllZCBieSBjaGVjay1ib290LXB1bHNlLgogIGJvb3RfcHJvZ3Jlc3NfYmluZChzdXJmYWNlLDMwNDgsMjAzMiwxMjE5MiwzMik7CiAgYXNzZXJ0KGRpc3BsYXkuYm91bmQgJiYgY2xlYXJlZD09c3VyZmFjZSAmJiBkcmF3bj09c3VyZmFjZSAmJiBkcmF3cz09Mik7CiAgYXNzZXJ0KGJvb3RfcHJvZ3Jlc3NfcGFuaWNfdmluZm8uZnJhbWU9PXNjYW5vdXQpOwogIGRyYXcoNzUpOwogIGFzc2VydChkcmF3bj09c3VyZmFjZSAmJiBkcmF3cz09MyAmJiAhYm9vdF9wcm9ncmVzc19kaXNwbGF5X293bmVkKTsKICBib290X3Byb2dyZXNzX2JpbmQoc3VyZmFjZSwzMDQ4LDIwMzIsMTIxOTIsMzApOwogIGFzc2VydCghZGlzcGxheS5ib3VuZCAmJiAhYm9vdF9wcm9ncmVzc19kaXNwbGF5X293bmVkKTsKICBkcmF3KDc2KTsgYXNzZXJ0KGRyYXdzPT0zKTsKICBib290X3Byb2dyZXNzX2JpbmQoc2Nhbm91dCwzMDQ4LDIwMzIsMTIxOTIsMzIpOwogIGJvb3RfcHJvZ3Jlc3NfZGlzcGxheV9vd25lZD0xOwogIGJvb3RfcHJvZ3Jlc3NfYmluZChzdXJmYWNlLDMwNDgsMjAzMiwxMjE5MiwzMik7CiAgYXNzZXJ0KGRpc3BsYXkuZnJhbWU9PXNjYW5vdXQpOyAvLyBBIGNvbXBsZXRlZCBleHBsaWNpdCBoYW5kb2ZmIGJsb2NrcyByZWJpbmRpbmcuCiAgcHV0cygiUEFTUzogYWN0dWFsIGJpbmQgcmVkaXJlY3RzIHdyaXRlcyB0byBhIG5ldyB2YWxpZCBiYXNlOyBkZXB0aCAzMCBkaXNhYmxlcyBkcmF3aW5nOyBuZWl0aGVyIG5lZWRzIGhhbmRvZmYiKTsKfQonJycKICAgIHdpdGggdGVtcGZpbGUuVGVtcG9yYXJ5RGlyZWN0b3J5KHByZWZpeD0nY29uc29sZS1iaW5kLScpIGFzIHRtcDoKICAgICAgICBjID0gUGF0aCh0bXApIC8gJ2JpbmRpbmcuYycKICAgICAgICBleGUgPSBQYXRoKHRtcCkgLyAnYmluZGluZycKICAgICAgICBjLndyaXRlX3RleHQoaGFybmVzcykKICAgICAgICBzdWJwcm9jZXNzLnJ1bihbJ2NjJywgJy1zdGQ9YzExJywgJy1XYWxsJywgJy1XZXh0cmEnLCAnLVdlcnJvcicsCiAgICAgICAgICAgICAgICAgICAgICAgICctV25vLXVudXNlZC1mdW5jdGlvbicsICctSScsIHN0cihST09UIC8gJ2tpdHMvc2hlbmcnKSwgc3RyKGMpLCAnLW8nLCBzdHIoZXhlKV0sCiAgICAgICAgICAgICAgICAgICAgICAgY2hlY2s9VHJ1ZSwgdGltZW91dD0zMCkKICAgICAgICByZXN1bHQgPSBzdWJwcm9jZXNzLnJ1bihbc3RyKGV4ZSldLCBjaGVjaz1UcnVlLCB0ZXh0PVRydWUsIGNhcHR1cmVfb3V0cHV0PVRydWUsIHRpbWVvdXQ9MTApCiAgICByZXBvcnQgPSB7CiAgICAgICAgJ2tlcm5lbF9zaGEyNTYnOiBoYXNobGliLnNoYTI1NihyYXcpLmhleGRpZ2VzdCgpLAogICAgICAgICdiaW5kaW5nX3NvdXJjZV9zaGEyNTYnOiBoYXNobGliLnNoYTI1NihiaW5kaW5nLmVuY29kZSgpKS5oZXhkaWdlc3QoKSwKICAgICAgICAncXVhbGlmaWVkX29yaWdpbmFsX2Z1bmN0aW9uJzogaGV4KDB4ZmZmZmZmZjAwNTc4YzQ0YyksCiAgICAgICAgJ3BsYXRmb3JtX2V4cGVydF9jb25zb2xlX3Nsb3QnOiAxODgsCiAgICAgICAgJ25vbl9udWxsX3ZpZGVvX29wZXJhdGlvbic6IDEsCiAgICAgICAgJ251bGxfdmlkZW9fb3BlcmF0aW9ucyc6IFs0LCA1XSwKICAgICAgICAnZW50cnlfZ3VhcmRfZmllbGRfb2Zmc2V0JzogJzB4MTc4MicsCiAgICAgICAgJ2VudHJ5X2d1YXJkX2luaXRpYWxpemVkX3RvJzogMCwKICAgICAgICAnZW50cnlfZ3VhcmRfcmVxdWlyZWRfZm9yX3JvdXRlJzogJ25vbnplcm8nLAogICAgICAgICdwaHlzaWNhbF9lbnRyeV9ndWFyZF92YWx1ZSc6IE5vbmUsCiAgICAgICAgJ3N1cmZhY2VfcGx1c18weDI4X2R5bmFtaWNfY2xhc3NfcXVhbGlmaWVkJzogRmFsc2UsCiAgICAgICAgJ2hvc3RfcmVzdWx0JzogcmVzdWx0LnN0ZG91dC5zdHJpcCgpLAogICAgICAgICdwaXhlbF93cml0ZXNfZXhlY3V0ZWQnOiBGYWxzZSwKICAgICAgICAncGh5c2ljYWxfaW52b2NhdGlvbl9vYnNlcnZlZCc6IEZhbHNlLAogICAgICAgICdwaHlzaWNhbF9yb290X2NhdXNlX3Byb3Zlbic6IEZhbHNlLAogICAgICAgICd2bV9leGVjdXRlZCc6IEZhbHNlLAogICAgICAgICdkZXZpY2Vfb3BlcmF0aW9uJzogRmFsc2UsCiAgICB9CiAgICBhcmdzLnJlcG9ydC5wYXJlbnQubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQogICAgYXJncy5yZXBvcnQud3JpdGVfdGV4dChqc29uLmR1bXBzKHJlcG9ydCwgaW5kZW50PTIpICsgJ1xuJykKICAgIHByaW50KHJlc3VsdC5zdGRvdXQuc3RyaXAoKSkKICAgIHByaW50KCdQaHlzaWNhbCB0cmlnZ2VyIHJlbWFpbnMgdW5vYnNlcnZlZDsgdGhpcyByZXN1bHQgZG9lcyBub3QgcHJvdmUgdGhlIHBoeXNpY2FsIHJvb3QgY2F1c2UuJykKCgppZiBfX25hbWVfXyA9PSAnX19tYWluX18nOgogICAgbWFpbigpCg==
+#!/usr/bin/env python3
+"""Qualify a console dispatch route and reproduce observer rebinding on host.
+
+No VM, device operation, privileged instruction or framebuffer write. The host
+executes the production binding function with drawing replaced by address sinks
+and single-threaded stubs for the recorder lock and clock dependencies.
+This demonstrates a mechanism; it cannot identify a past physical invocation.
+"""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import struct
+import subprocess
+import sys
+import tempfile
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'kits/XnuPrelink'))
+from native_prelink import macho, backed_offset, exports
+
+
+def require(condition, message):
+    if not condition:
+        raise SystemExit(message)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--kernel', type=Path, required=True)
+    parser.add_argument('--report', type=Path, required=True)
+    args = parser.parse_args()
+    raw = args.kernel.read_bytes()
+    image = macho(raw)
+    symbols = {name: va for va, names in exports(raw, image).items() for name in names}
+
+    def read(address, size):
+        at = backed_offset(image['segments'], address, size, len(raw))
+        return raw[at:at + size]
+
+    def branch(address):
+        word, = struct.unpack('<I', read(address, 4))
+        require(word & 0x7c000000 == 0x14000000, 'Expected immediate B/BL')
+        imm = word & 0x3ffffff
+        return address + 4 * (imm - (1 << 26) if imm & (1 << 25) else imm)
+
+    wrapper = symbols['__ZN16IOPlatformExpert14setConsoleInfoEP8PE_Videoj']
+    require(read(wrapper, 8).hex() == 'e00301aae10302aa', 'Console wrapper argument moves changed')
+    require(branch(wrapper + 8) == symbols['_PE_initialize_console'], 'Console tail target changed')
+    vtable = symbols['__ZTV16IOPlatformExpert']
+    require(struct.unpack('<Q', read(vtable + 16 + 188 * 8, 8))[0] == wrapper,
+            'Platform expert slot 188 no longer has the qualified console target')
+
+    # Qualify the actual original Legacy body, rather than identifying arbitrary
+    # virtual calls solely by their coincidentally equal slot numbers.
+    checks = [
+        (0xfffffff00578c8c8, 'a3580094080040f908f142f9e1a302912200805200013fd6'),
+        (0xfffffff00578c8e8, '9b580094e89f41390a010012a9008052880080524a0100720211891a080040f908f142f9010080d200013fd6'),
+        # One branch calls a method on IOSurface's +0x28 object and adds the
+        # surface offset. That object's dynamic type is not qualified here.
+        (0xfffffff00578c62c, 'e02b40f9080040f9085540f900013fd6e01700f9e02f40f9b6590094e80300aae01740f90840288be85700f9'),
+        # The alternative descriptor mapping path also installs a virtual base.
+        (0xfffffff00578c744, 'e02740f9080040f9083d40f900013fd6e05700f9'),
+        # Do not omit the entry guard: +0x1782 must be nonzero. Its checked
+        # initializer explicitly clears it; a later physical value is unknown.
+        (0xfffffff00578c484, '49f082d20801098b08014039c801003601000014'),
+        (0xfffffff005787ca8, '4af082d2e90308aa29010a8b3f010039'),
+        # Both IOSurface choices being null exits before constructing PE_Video.
+        (0xfffffff00578c594, 'e82f40f9080100f1e8079f1a6800003701000014ef000014'),
+    ]
+    for address, expected in checks:
+        require(read(address, len(expected) // 2).hex() == expected,
+                f'Original console-route bytes changed at {address:#x}')
+    getter_stub = branch(0xfffffff00578c8c8)
+    require(getter_stub == 0xfffffff0057a2b54, 'Platform getter stub changed')
+    require(read(getter_stub, 12).hex() == '903c00b010ee45f900021fd6',
+            'Platform getter stub instructions changed')
+    require(struct.unpack('<Q', read(0xfffffff005f33bd8, 8))[0] ==
+            symbols['__ZN9IOService11getPlatformEv'], 'Receiver is not the qualified platform getter')
+
+    source = (ROOT / 'kits/sheng/BootProgress.c').read_text()
+    begin = source.index('void boot_progress_bind(')
+    end = source.index('\nvoid boot_progress_putc(', begin)
+    binding = source[begin:end]
+    # Address sinks replace pixel-producing dependencies; recorder-lock and
+    # clock stubs model an uncontended invocation, not actual synchronization.
+    # Keep production address validation, state transitions and ownership gates.
+    harness = r'''
+#include <assert.h>
+#include <stdint.h>
+#include <stddef.h>
+#include <string.h>
+#include <stdio.h>
+'''
+    harness += '#include "BootProgressCore.h"\n'
+    display_header = (ROOT / 'kits/sheng/BootProgressDisplay.h').read_text()
+    harness += display_header[display_header.index('struct bp_display {'):
+                              display_header.index('static void bp_clear')]
+    harness += '#include "BootProgressPulse.h"\nstatic struct bp_pulse pulse;\nstatic struct bp_panic_info boot_progress_panic_vinfo;\n'
+    harness += r'''
+static struct bp_display display;
+static unsigned enabled=2, boot_progress_display_owned;
+static unsigned bind_count,bind_result,bind_depth;
+static uintptr_t bind_base;
+static uintptr_t cleared, drawn;
+static unsigned draws;
+static int take(void) { return 1; }
+static void release(void) {}
+static unsigned seconds(void) { return 74; }
+static void bp_clear(struct bp_display *d) { if(d->bound) cleared=d->frame; }
+static void draw(unsigned now) { (void)now; if(display.bound){drawn=display.frame;++draws;} }
+'''
+    harness += binding
+    harness += r'''
+int main(void) {
+  const uintptr_t scanout=UINT64_C(0xfffffff100000000);
+  const uintptr_t surface=UINT64_C(0xfffffff200000000);
+  boot_progress_bind(scanout,3048,2032,12192,32);
+  assert(display.bound && cleared==scanout && drawn==scanout && draws==1);
+  assert(boot_progress_panic_vinfo.frame==scanout);
+  pulse.ready=1; // A retained anchor is separately qualified by check-boot-pulse.
+  boot_progress_bind(surface,3048,2032,12192,32);
+  assert(display.bound && cleared==surface && drawn==surface && draws==2);
+  assert(boot_progress_panic_vinfo.frame==scanout);
+  draw(75);
+  assert(drawn==surface && draws==3 && !boot_progress_display_owned);
+  boot_progress_bind(surface,3048,2032,12192,30);
+  assert(!display.bound && !boot_progress_display_owned);
+  draw(76); assert(draws==3);
+  boot_progress_bind(scanout,3048,2032,12192,32);
+  boot_progress_display_owned=1;
+  boot_progress_bind(surface,3048,2032,12192,32);
+  assert(display.frame==scanout); // A completed explicit handoff blocks rebinding.
+  puts("PASS: actual bind redirects writes to a new valid base; depth 30 disables drawing; neither needs handoff");
+}
+'''
+    with tempfile.TemporaryDirectory(prefix='console-bind-') as tmp:
+        c = Path(tmp) / 'binding.c'
+        exe = Path(tmp) / 'binding'
+        c.write_text(harness)
+        subprocess.run(['cc', '-std=c11', '-Wall', '-Wextra', '-Werror',
+                        '-Wno-unused-function', '-I', str(ROOT / 'kits/sheng'), str(c), '-o', str(exe)],
+                       check=True, timeout=30)
+        result = subprocess.run([str(exe)], check=True, text=True, capture_output=True, timeout=10)
+    report = {
+        'kernel_sha256': hashlib.sha256(raw).hexdigest(),
+        'binding_source_sha256': hashlib.sha256(binding.encode()).hexdigest(),
+        'qualified_original_function': hex(0xfffffff00578c44c),
+        'platform_expert_console_slot': 188,
+        'non_null_video_operation': 1,
+        'null_video_operations': [4, 5],
+        'entry_guard_field_offset': '0x1782',
+        'entry_guard_initialized_to': 0,
+        'entry_guard_required_for_route': 'nonzero',
+        'physical_entry_guard_value': None,
+        'surface_plus_0x28_dynamic_class_qualified': False,
+        'host_result': result.stdout.strip(),
+        'pixel_writes_executed': False,
+        'physical_invocation_observed': False,
+        'physical_root_cause_proven': False,
+        'vm_executed': False,
+        'device_operation': False,
+    }
+    args.report.parent.mkdir(parents=True, exist_ok=True)
+    args.report.write_text(json.dumps(report, indent=2) + '\n')
+    print(result.stdout.strip())
+    print('Physical trigger remains unobserved; this result does not prove the physical root cause.')
+
+
+if __name__ == '__main__':
+    main()

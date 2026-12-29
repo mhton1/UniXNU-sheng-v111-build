@@ -1,1 +1,101 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJFeGVjdXRlIHRoZSBwcm9kdWN0aW9uIHB1bHNlIGxvb3AsIHBpeGVsIHdyaXRlciBhbmQgaGFuZG9mZiBvbiBBUk02NCBob3N0LgoKQ2xvY2ssIHNjaGVkdWxlciBhbmQgcmVjb3JkZXIgZGVwZW5kZW5jaWVzIGFyZSBzdWJzdGl0dXRlZC4gVGhlIERTQiBiYXJyaWVyCmluIHRoZSBhY3R1YWwgaGFuZG9mZiBpcyBsZWdhbCBhdCBFTDA7IG5vIHByaXZpbGVnZWQgcmVnaXN0ZXIgYWNjZXNzIGV4ZWN1dGVzLgoiIiIKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCBoYXNobGliCmltcG9ydCBqc29uCmltcG9ydCBwbGF0Zm9ybQppbXBvcnQgc3VicHJvY2VzcwoKcm9vdD1QYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQphc3NlcnQgcGxhdGZvcm0uc3lzdGVtKCk9PSdEYXJ3aW4nIGFuZCBwbGF0Zm9ybS5tYWNoaW5lKCk9PSdhcm02NCcKb3V0PXJvb3QvJ2J1aWxkL2NwdS1kZXNrdG9wL3B1bHNlLWhvc3QnO291dC5ta2RpcihwYXJlbnRzPVRydWUsZXhpc3Rfb2s9VHJ1ZSkKc291cmNlPShyb290LydraXRzL3NoZW5nL0Jvb3RQcm9ncmVzcy5jJykucmVhZF90ZXh0KCkKaGFuZG9mZj1zb3VyY2Vbc291cmNlLmluZGV4KCdpbnQgYm9vdF9wcm9ncmVzc19hY3RpdmUoJyk6c291cmNlLmluZGV4KCdcbnZvaWQgYm9vdF9wcm9ncmVzc19jYW5jZWxfc2Nhbm91dCgnKV0Kd29ya2VyPXNvdXJjZVtzb3VyY2UuaW5kZXgoJ3N0YXRpYyB2b2lkIHB1bHNlX21vbml0b3IoJyk6c291cmNlLmluZGV4KCdcbnN0YXRpYyB2b2lkIHByb2Nlc3NfbW9uaXRvcignKV0KcHJlZml4PXInJycKI2luY2x1ZGUgPGFzc2VydC5oPgojaW5jbHVkZSA8c3RkaW50Lmg+CiNpbmNsdWRlIDxzdGRsaWIuaD4KI2luY2x1ZGUgPHN0cmluZy5oPgojaW5jbHVkZSA8c3RkaW8uaD4KI2luY2x1ZGUgPHNldGptcC5oPgojaW5jbHVkZSAiQm9vdFByb2dyZXNzQ29yZS5oIgojaW5jbHVkZSAiQm9vdFByb2dyZXNzRGlzcGxheS5oIgojaW5jbHVkZSAiQm9vdFByb2dyZXNzUHVsc2UuaCIKc3RhdGljIHN0cnVjdCBicF9kaXNwbGF5IGRpc3BsYXk7CnN0YXRpYyBzdHJ1Y3QgYnBfcHVsc2UgcHVsc2U7CnN0YXRpYyBzdHJ1Y3QgYnBfcGFuaWNfaW5mbyBib290X3Byb2dyZXNzX3BhbmljX3ZpbmZvOwpzdGF0aWMgdW5zaWduZWQgZW5hYmxlZD0yLGJ1c3kscmVuZGVyX2J1c3ksYm9vdF9wcm9ncmVzc19kaXNwbGF5X293bmVkLGxhc3Rfc2Nhbm91dF9hdDsKc3RhdGljIHVuc2lnbmVkIHB1bHNlX3dvcmtlcl9zdGF0dXMsYmluZF9jb3VudCxiaW5kX3Jlc3VsdD0zLGJpbmRfZGVwdGg7CnN0YXRpYyB1aW50cHRyX3QgYmluZF9iYXNlOwpzdGF0aWMgdWludDY0X3QgaXJxX2VudHJpZXM9MTE2MDAwLGlycV9lbnRyeV9wYz0weGZmZmZmZmYwMGJmNzAwMDBVTEwsdGhyZWFkX2NvdW50PTY1OwpzdGF0aWMgdW5zaWduZWQgbm93LHJvdW5kczsKc3RhdGljIGptcF9idWYgZG9uZTsKdHlwZWRlZiBpbnQgd2FpdF9yZXN1bHRfdDsKdHlwZWRlZiB2b2lkICpldmVudF90OwojZGVmaW5lIFRIUkVBRF9VTklOVCAwCiNkZWZpbmUgTlNFQ19QRVJfTVNFQyAxMDAwMDAwCiNkZWZpbmUgVEhSRUFEX0NPTlRJTlVFX05VTEwgMApzdGF0aWMgaW50IHRha2Uodm9pZCl7cmV0dXJuICFfX2F0b21pY19leGNoYW5nZV9uKCZidXN5LDEsX19BVE9NSUNfQUNRVUlSRSk7fQpzdGF0aWMgdm9pZCByZWxlYXNlKHZvaWQpe19fYXRvbWljX3N0b3JlX24oJmJ1c3ksMCxfX0FUT01JQ19SRUxFQVNFKTt9CnN0YXRpYyB1bnNpZ25lZCBzZWNvbmRzKHZvaWQpe3JldHVybiBub3c7fQpzdGF0aWMgdm9pZCAqY3VycmVudF90aHJlYWQodm9pZCl7cmV0dXJuIE5VTEw7fQpzdGF0aWMgdm9pZCB0aHJlYWRfc2V0X3RocmVhZF9uYW1lKHZvaWQgKnQsY29uc3QgY2hhciAqbil7KHZvaWQpdDthc3NlcnQoIXN0cmNtcChuLCJib290X3NjYW5vdXRfcHVsc2UiKSk7fQpzdGF0aWMgdm9pZCBhc3NlcnRfd2FpdF90aW1lb3V0KGV2ZW50X3QgZSxpbnQgbW9kZSxpbnQgY291bnQsaW50IHVuaXQpewogYXNzZXJ0KGU9PSZwdWxzZV93b3JrZXJfc3RhdHVzICYmIG1vZGU9PVRIUkVBRF9VTklOVCAmJiBjb3VudD09MTAwMCAmJiB1bml0PT1OU0VDX1BFUl9NU0VDKTsKfQpzdGF0aWMgdm9pZCB0aHJlYWRfYmxvY2soaW50IGMpe2Fzc2VydChjPT1USFJFQURfQ09OVElOVUVfTlVMTCk7Kytub3c7aXJxX2VudHJpZXMrPTEwMDtpZigrK3JvdW5kcz09NClsb25nam1wKGRvbmUsMSk7fQpzdGF0aWMgdm9pZCBsaW5lKHVuc2lnbmVkIHJvdyxjb25zdCBjaGFyICp0ZXh0LHVpbnQzMl90IGNvbG9yKXticF9saW5lKCZkaXNwbGF5LHJvdyx0ZXh0LGNvbG9yKTt9CicnJwptYWluPXInJycKaW50IG1haW4odm9pZCl7CiBjb25zdCB1bnNpZ25lZCB3PTMwNDgsaD0yMDMyLHJiPXcqNCs2NDsKIGNvbnN0IHNpemVfdCBieXRlcz0oc2l6ZV90KWgqcmI7CiB1bnNpZ25lZCBjaGFyICptZW1vcnk9bWFsbG9jKGJ5dGVzKzI1NiksKmNvcHk9bWFsbG9jKGJ5dGVzKzI1Nik7YXNzZXJ0KG1lbW9yeSYmY29weSk7CiBtZW1zZXQobWVtb3J5LDB4NWEsYnl0ZXMrMjU2KTttZW1jcHkoY29weSxtZW1vcnksYnl0ZXMrMjU2KTsKIHVpbnRwdHJfdCBiYXNlPSh1aW50cHRyX3QpKG1lbW9yeSsxMjgpOwogYXNzZXJ0KCFib290X3Byb2dyZXNzX3B1bHNlX2FuY2hvcihiYXNlLGJ5dGVzLTEsdyxoLHJiKSk7CiBhc3NlcnQoIWJvb3RfcHJvZ3Jlc3NfcHVsc2VfYW5jaG9yKGJhc2UrMSxieXRlcyx3LGgscmIpKTsKIGFzc2VydCghYm9vdF9wcm9ncmVzc19wdWxzZV9hbmNob3IoVUlOVFBUUl9NQVgtMyxieXRlcyx3LGgscmIpKTsKIGFzc2VydChib290X3Byb2dyZXNzX3B1bHNlX2FuY2hvcihiYXNlLGJ5dGVzLHcsaCxyYikpOwogYXNzZXJ0KGJvb3RfcHJvZ3Jlc3NfcGFuaWNfdmluZm8uZnJhbWU9PWJhc2UgJiYgYm9vdF9wcm9ncmVzc19wYW5pY192aW5mby5oZWlnaHQ9PWggJiYKICAgICAgICBib290X3Byb2dyZXNzX3BhbmljX3ZpbmZvLndpZHRoPT13ICYmIGJvb3RfcHJvZ3Jlc3NfcGFuaWNfdmluZm8uc3RyaWRlPT1yYiAmJiBib290X3Byb2dyZXNzX3BhbmljX3ZpbmZvLmRlcHRoPT0zMik7CiBhc3NlcnQoIWJvb3RfcHJvZ3Jlc3NfcHVsc2VfYW5jaG9yKGJhc2UsYnl0ZXMsdyxoLHJiKSk7CiBhc3NlcnQoIW1lbWNtcChjb3B5LG1lbW9yeSxieXRlcysyNTYpKTsgLy8gUmVnaXN0cmF0aW9uIG5ldmVyIGNsZWFycyB0aGUgZnJhbWUuCiBkaXNwbGF5PShzdHJ1Y3QgYnBfZGlzcGxheSl7LmZyYW1lPWJhc2UsLmJvdW5kPTEsLndpZHRoPXcsLmhlaWdodD1oLC5zdHJpZGU9cmIsLnNjYWxlPTN9OwogLy8gRnJlZXplIHRoZSByZWNvcmRlciwgbm9ybWFsIHJlbmRlcmVyIGFuZCBub3JtYWwgbW9uaXRvci4gVGhlIGFjdHVhbCBwdWxzZQogLy8gc3RpbGwgcnVucyB1c2luZyBpdHMgcmV0YWluZWQgbWFwcGluZyBhbmQgc3ludGhldGljIGFkdmFuY2luZyBJUlEgY291bnQuCiBidXN5PXJlbmRlcl9idXN5PTE7CiBpZighc2V0am1wKGRvbmUpKXB1bHNlX21vbml0b3IoTlVMTCwwKTsKIGFzc2VydChwdWxzZV93b3JrZXJfc3RhdHVzPT0yICYmIHN0cnN0cihwdWxzZS5zY3JlZW4ucHJldmlvdXNbMF0sIlA0IEkxMTYzMDAgTTY1LzNzIikpOwogYXNzZXJ0KHN0cnN0cihwdWxzZS5zY3JlZW4ucHJldmlvdXNbMF0sIkIwOjMiKSAmJiBzdHJzdHIocHVsc2Uuc2NyZWVuLnByZXZpb3VzWzBdLCJsb2NrMS8xIikpOwogYXNzZXJ0KCFtZW1jbXAobWVtb3J5LGNvcHksMTI4KyhzaXplX3QpKGgtMzIpKnJiKSk7CiBmb3IodW5zaWduZWQgaT0wO2k8MTI4OysraSlhc3NlcnQobWVtb3J5WzEyOCtieXRlcytpXT09MHg1YSk7CiBmb3IodW5zaWduZWQgeT1oLTMyO3k8aDsrK3kpZm9yKHVuc2lnbmVkIHg9dyo0O3g8cmI7Kyt4KWFzc2VydChtZW1vcnlbMTI4KyhzaXplX3QpeSpyYit4XT09MHg1YSk7CiBhc3NlcnQoIWJvb3RfcHJvZ3Jlc3NfcHJlcGFyZV9zY2Fub3V0KCkgJiYgIXB1bHNlLmNsb3NlZCAmJiAhYm9vdF9wcm9ncmVzc19kaXNwbGF5X293bmVkKTsKIHJlbmRlcl9idXN5PTA7YXNzZXJ0KGJwX3B1bHNlX2VudGVyKCZwdWxzZSkpOwogYXNzZXJ0KCFib290X3Byb2dyZXNzX3ByZXBhcmVfc2Nhbm91dCgpICYmICFyZW5kZXJfYnVzeSAmJiAhcHVsc2UuY2xvc2VkKTsKIGJwX3B1bHNlX2xlYXZlKCZwdWxzZSk7CiBhc3NlcnQoYm9vdF9wcm9ncmVzc19wcmVwYXJlX3NjYW5vdXQoKSAmJiBwdWxzZS5jbG9zZWQgJiYgIXB1bHNlLnJlYWR5ICYmICFkaXNwbGF5LmJvdW5kKTsKIGFzc2VydChib290X3Byb2dyZXNzX2Rpc3BsYXlfb3duZWQgJiYgIXJlbmRlcl9idXN5ICYmICFwdWxzZS5idXN5KTsKIG1lbWNweShjb3B5LG1lbW9yeSxieXRlcysyNTYpOwogYnBfbGluZSgmcHVsc2Uuc2NyZWVuLDAsIm11c3Qgbm90IG92ZXJ3cml0ZSB0aGUgVUkiLDB4ZmZmZmZmZmYpOwogYXNzZXJ0KCFib290X3Byb2dyZXNzX3B1bHNlX2FuY2hvcihiYXNlLGJ5dGVzLHcsaCxyYikgJiYgIW1lbWNtcChjb3B5LG1lbW9yeSxieXRlcysyNTYpKTsKIGVuYWJsZWQ9MDthc3NlcnQoYm9vdF9wcm9ncmVzc19wcmVwYXJlX3NjYW5vdXQoKSk7CiBmcmVlKGNvcHkpO2ZyZWUobWVtb3J5KTsKIHB1dHMoIlBBU1M6IGFjdHVhbCBpbmRlcGVuZGVudCBwdWxzZSBsb29wIHN1cnZpdmVzIHJlY29yZGVyL3JlbmRlciBzdGFsbHM7IGJvdW5kZWQgcmVhbCBnbHlwaCBzdG9yZXMsIHBhZGRlZCByb3dzLCBjb250ZW50aW9uIHJlZnVzYWwgYW5kIHBlcm1hbmVudCBoYW5kb2ZmIGNsb3N1cmUiKTsKfQonJycKYz1vdXQvJ3Rlc3QuYyc7ZXhlPW91dC8ndGVzdCc7Yy53cml0ZV90ZXh0KHByZWZpeCtoYW5kb2ZmK3dvcmtlcittYWluKQpzdWJwcm9jZXNzLnJ1bihbJ2NsYW5nJywnLXN0ZD1jMTEnLCctTzEnLCctZycsJy1XYWxsJywnLVdleHRyYScsJy1XZXJyb3InLCctV25vLXVudXNlZC1mdW5jdGlvbicsCiAnLWZzYW5pdGl6ZT1hZGRyZXNzLHVuZGVmaW5lZCcsJy1JJytzdHIocm9vdC8na2l0cy9zaGVuZycpLAogJy1JJytzdHIocm9vdC8ndWVmaS1zaGVuZy9TaWxpY29uL1NpbGljaXVtL1NpbGljaXVtUGtnL0xpYnJhcnkvRnJhbWVCdWZmZXJTZXJpYWxQb3J0TGliJyksCiBzdHIoYyksJy1vJyxzdHIoZXhlKV0sY2hlY2s9VHJ1ZSx0aW1lb3V0PTMwKQpyPXN1YnByb2Nlc3MucnVuKFtzdHIoZXhlKV0sY2FwdHVyZV9vdXRwdXQ9VHJ1ZSx0ZXh0PVRydWUsY2hlY2s9VHJ1ZSx0aW1lb3V0PTE1KTtwcmludChyLnN0ZG91dCxlbmQ9JycpCihvdXQvJ3JlcG9ydC5qc29uJykud3JpdGVfdGV4dChqc29uLmR1bXBzKHsncGFzc2VkJzpUcnVlLCdoYW5kb2ZmX3NoYTI1Nic6aGFzaGxpYi5zaGEyNTYoaGFuZG9mZi5lbmNvZGUoKSkuaGV4ZGlnZXN0KCksCiAncHVsc2Vfd29ya2VyX3NoYTI1Nic6aGFzaGxpYi5zaGEyNTYod29ya2VyLmVuY29kZSgpKS5oZXhkaWdlc3QoKSwnZGVwZW5kZW5jaWVzX3N1YnN0aXR1dGVkJzpUcnVlLAogJ3JlYWxfZ2x5cGhfc3RvcmVzJzpUcnVlLCdoYXJkd2FyZV9vYnNlcnZlZCc6RmFsc2UsJ2RldmljZV9vcGVyYXRpb24nOkZhbHNlfSxpbmRlbnQ9MikrJ1xuJykK
+#!/usr/bin/env python3
+"""Execute the production pulse loop, pixel writer and handoff on ARM64 host.
+
+Clock, scheduler and recorder dependencies are substituted. The DSB barrier
+in the actual handoff is legal at EL0; no privileged register access executes.
+"""
+from pathlib import Path
+import hashlib
+import json
+import platform
+import subprocess
+
+root=Path(__file__).resolve().parents[1]
+assert platform.system()=='Darwin' and platform.machine()=='arm64'
+out=root/'build/cpu-desktop/pulse-host';out.mkdir(parents=True,exist_ok=True)
+source=(root/'kits/sheng/BootProgress.c').read_text()
+handoff=source[source.index('int boot_progress_active('):source.index('\nvoid boot_progress_cancel_scanout(')]
+worker=source[source.index('static void pulse_monitor('):source.index('\nstatic void process_monitor(')]
+prefix=r'''
+#include <assert.h>
+#include <stdint.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <setjmp.h>
+#include "BootProgressCore.h"
+#include "BootProgressDisplay.h"
+#include "BootProgressPulse.h"
+static struct bp_display display;
+static struct bp_pulse pulse;
+static struct bp_panic_info boot_progress_panic_vinfo;
+static unsigned enabled=2,busy,render_busy,boot_progress_display_owned,last_scanout_at;
+static unsigned pulse_worker_status,bind_count,bind_result=3,bind_depth;
+static uintptr_t bind_base;
+static uint64_t irq_entries=116000,irq_entry_pc=0xfffffff00bf70000ULL,thread_count=65;
+static unsigned now,rounds;
+static jmp_buf done;
+typedef int wait_result_t;
+typedef void *event_t;
+#define THREAD_UNINT 0
+#define NSEC_PER_MSEC 1000000
+#define THREAD_CONTINUE_NULL 0
+static int take(void){return !__atomic_exchange_n(&busy,1,__ATOMIC_ACQUIRE);}
+static void release(void){__atomic_store_n(&busy,0,__ATOMIC_RELEASE);}
+static unsigned seconds(void){return now;}
+static void *current_thread(void){return NULL;}
+static void thread_set_thread_name(void *t,const char *n){(void)t;assert(!strcmp(n,"boot_scanout_pulse"));}
+static void assert_wait_timeout(event_t e,int mode,int count,int unit){
+ assert(e==&pulse_worker_status && mode==THREAD_UNINT && count==1000 && unit==NSEC_PER_MSEC);
+}
+static void thread_block(int c){assert(c==THREAD_CONTINUE_NULL);++now;irq_entries+=100;if(++rounds==4)longjmp(done,1);}
+static void line(unsigned row,const char *text,uint32_t color){bp_line(&display,row,text,color);}
+'''
+main=r'''
+int main(void){
+ const unsigned w=3048,h=2032,rb=w*4+64;
+ const size_t bytes=(size_t)h*rb;
+ unsigned char *memory=malloc(bytes+256),*copy=malloc(bytes+256);assert(memory&&copy);
+ memset(memory,0x5a,bytes+256);memcpy(copy,memory,bytes+256);
+ uintptr_t base=(uintptr_t)(memory+128);
+ assert(!boot_progress_pulse_anchor(base,bytes-1,w,h,rb));
+ assert(!boot_progress_pulse_anchor(base+1,bytes,w,h,rb));
+ assert(!boot_progress_pulse_anchor(UINTPTR_MAX-3,bytes,w,h,rb));
+ assert(boot_progress_pulse_anchor(base,bytes,w,h,rb));
+ assert(boot_progress_panic_vinfo.frame==base && boot_progress_panic_vinfo.height==h &&
+        boot_progress_panic_vinfo.width==w && boot_progress_panic_vinfo.stride==rb && boot_progress_panic_vinfo.depth==32);
+ assert(!boot_progress_pulse_anchor(base,bytes,w,h,rb));
+ assert(!memcmp(copy,memory,bytes+256)); // Registration never clears the frame.
+ display=(struct bp_display){.frame=base,.bound=1,.width=w,.height=h,.stride=rb,.scale=3};
+ // Freeze the recorder, normal renderer and normal monitor. The actual pulse
+ // still runs using its retained mapping and synthetic advancing IRQ count.
+ busy=render_busy=1;
+ if(!setjmp(done))pulse_monitor(NULL,0);
+ assert(pulse_worker_status==2 && strstr(pulse.screen.previous[0],"P4 I116300 M65/3s"));
+ assert(strstr(pulse.screen.previous[0],"B0:3") && strstr(pulse.screen.previous[0],"lock1/1"));
+ assert(!memcmp(memory,copy,128+(size_t)(h-32)*rb));
+ for(unsigned i=0;i<128;++i)assert(memory[128+bytes+i]==0x5a);
+ for(unsigned y=h-32;y<h;++y)for(unsigned x=w*4;x<rb;++x)assert(memory[128+(size_t)y*rb+x]==0x5a);
+ assert(!boot_progress_prepare_scanout() && !pulse.closed && !boot_progress_display_owned);
+ render_busy=0;assert(bp_pulse_enter(&pulse));
+ assert(!boot_progress_prepare_scanout() && !render_busy && !pulse.closed);
+ bp_pulse_leave(&pulse);
+ assert(boot_progress_prepare_scanout() && pulse.closed && !pulse.ready && !display.bound);
+ assert(boot_progress_display_owned && !render_busy && !pulse.busy);
+ memcpy(copy,memory,bytes+256);
+ bp_line(&pulse.screen,0,"must not overwrite the UI",0xffffffff);
+ assert(!boot_progress_pulse_anchor(base,bytes,w,h,rb) && !memcmp(copy,memory,bytes+256));
+ enabled=0;assert(boot_progress_prepare_scanout());
+ free(copy);free(memory);
+ puts("PASS: actual independent pulse loop survives recorder/render stalls; bounded real glyph stores, padded rows, contention refusal and permanent handoff closure");
+}
+'''
+c=out/'test.c';exe=out/'test';c.write_text(prefix+handoff+worker+main)
+subprocess.run(['clang','-std=c11','-O1','-g','-Wall','-Wextra','-Werror','-Wno-unused-function',
+ '-fsanitize=address,undefined','-I'+str(root/'kits/sheng'),
+ '-I'+str(root/'uefi-sheng/Silicon/Silicium/SiliciumPkg/Library/FrameBufferSerialPortLib'),
+ str(c),'-o',str(exe)],check=True,timeout=30)
+r=subprocess.run([str(exe)],capture_output=True,text=True,check=True,timeout=15);print(r.stdout,end='')
+(out/'report.json').write_text(json.dumps({'passed':True,'handoff_sha256':hashlib.sha256(handoff.encode()).hexdigest(),
+ 'pulse_worker_sha256':hashlib.sha256(worker.encode()).hexdigest(),'dependencies_substituted':True,
+ 'real_glyph_stores':True,'hardware_observed':False,'device_operation':False},indent=2)+'\n')

@@ -1,1 +1,50 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVAovLyBFeHBsaWNpdCBvZmZsaW5lIHJlYWQtb25seSBiaW5kZnMgdmlldyBvZiBvd24gY29kZSBvbiBtdXRhYmxlIHRlc3QgRGF0YS4KLy8gVGhpcyBpcyBub3QgYW4gaW1tdXRhYmxlIGFkZG9uIHZvbHVtZSBvciBwcm9kdWN0aW9uIHJvb3QgYXV0aG9yaXphdGlvbi4KI2luY2x1ZGUgPHN5cy9tb3VudC5oPgojaW5jbHVkZSA8c3lzL3N0YXQuaD4Kc3RhdGljIHZvaWQgbW91bnRPd25NZXRhbEFkZG9uKCkgewogTlNEaWN0aW9uYXJ5ICptZXRhZGF0YT1bTlNEaWN0aW9uYXJ5IGRpY3Rpb25hcnlXaXRoQ29udGVudHNPZkZpbGU6QCIvcHJpdmF0ZS92YXIvdG1wL25hdGl2ZS1tZXRhbC1hZGRvbi5wbGlzdCJdOwogTlNTdHJpbmcgKnV1aWQ9bWV0YWRhdGFbQCJ2b2x1bWVfdXVpZCJdO3JlcXVpcmUoW3V1aWQgaXNLaW5kT2ZDbGFzczpbTlNTdHJpbmcgY2xhc3NdXSAmJiB1dWlkLmxlbmd0aD09MzYsMjcwKTsKIHZvaWQgKmlva2l0PWRsb3BlbigiL1N5c3RlbS9MaWJyYXJ5L0ZyYW1ld29ya3MvSU9LaXQuZnJhbWV3b3JrL0lPS2l0IixSVExEX05PV3xSVExEX0xPQ0FMKTtyZXF1aXJlKGlva2l0IT1udWxscHRyLDI3MSk7CiBhdXRvIG1hdGNoaW5nPShDRk11dGFibGVEaWN0aW9uYXJ5UmVmICgqKShjb25zdCBjaGFyICopKWRsc3ltKGlva2l0LCJJT1NlcnZpY2VNYXRjaGluZyIpOwogYXV0byBzZXJ2aWNlcz0oaW50ICgqKSh1bnNpZ25lZCxDRkRpY3Rpb25hcnlSZWYsdW5zaWduZWQgKikpZGxzeW0oaW9raXQsIklPU2VydmljZUdldE1hdGNoaW5nU2VydmljZXMiKTsKIGF1dG8gbmV4dD0odW5zaWduZWQgKCopKHVuc2lnbmVkKSlkbHN5bShpb2tpdCwiSU9JdGVyYXRvck5leHQiKTthdXRvIHJlbGVhc2U9KGludCAoKikodW5zaWduZWQpKWRsc3ltKGlva2l0LCJJT09iamVjdFJlbGVhc2UiKTsKIGF1dG8gcHJvcGVydHk9KENGVHlwZVJlZiAoKikodW5zaWduZWQsQ0ZTdHJpbmdSZWYsQ0ZBbGxvY2F0b3JSZWYsdW5zaWduZWQpKWRsc3ltKGlva2l0LCJJT1JlZ2lzdHJ5RW50cnlDcmVhdGVDRlByb3BlcnR5Iik7CiBhdXRvIHBhcmVudD0oaW50ICgqKSh1bnNpZ25lZCxjb25zdCBjaGFyICosdW5zaWduZWQgKikpZGxzeW0oaW9raXQsIklPUmVnaXN0cnlFbnRyeUdldFBhcmVudEVudHJ5Iik7CiBhdXRvIGNvbmZvcm1zPShpbnQgKCopKHVuc2lnbmVkLGNvbnN0IGNoYXIgKikpZGxzeW0oaW9raXQsIklPT2JqZWN0Q29uZm9ybXNUbyIpOwogcmVxdWlyZShtYXRjaGluZyAmJiBzZXJ2aWNlcyAmJiBuZXh0ICYmIHJlbGVhc2UgJiYgcHJvcGVydHkgJiYgcGFyZW50ICYmIGNvbmZvcm1zLDI3Mik7CiBDRk11dGFibGVEaWN0aW9uYXJ5UmVmIG1hdGNoPW1hdGNoaW5nKCJJT01lZGlhIik7cmVxdWlyZShtYXRjaCE9bnVsbHB0ciwyNzMpOwogTlNEaWN0aW9uYXJ5ICpwcm9wZXJ0aWVzPUB7QCJVVUlEIjp1dWlkfTtDRkRpY3Rpb25hcnlTZXRWYWx1ZShtYXRjaCxDRlNUUigiSU9Qcm9wZXJ0eU1hdGNoIiksKF9fYnJpZGdlIENGRGljdGlvbmFyeVJlZilwcm9wZXJ0aWVzKTsKIHVuc2lnbmVkIGl0ZXJhdG9yPTA7cmVxdWlyZSghc2VydmljZXMoMCxtYXRjaCwmaXRlcmF0b3IpICYmIGl0ZXJhdG9yLDI3NCk7CiBjaGFyIGRldmljZVs2NF09e307dW5zaWduZWQgbWF0Y2hlcz0wOwogd2hpbGUodW5zaWduZWQgbWVkaWE9bmV4dChpdGVyYXRvcikpIHsKICBtYXRjaGVzKys7Q0ZUeXBlUmVmIGlkZW50aXR5PXByb3BlcnR5KG1lZGlhLENGU1RSKCJVVUlEIiksa0NGQWxsb2NhdG9yRGVmYXVsdCwwKSxuYW1lPXByb3BlcnR5KG1lZGlhLENGU1RSKCJCU0QgTmFtZSIpLGtDRkFsbG9jYXRvckRlZmF1bHQsMCk7CiAgcmVxdWlyZShpZGVudGl0eSAmJiBDRkdldFR5cGVJRChpZGVudGl0eSk9PUNGU3RyaW5nR2V0VHlwZUlEKCkgJiYgQ0ZFcXVhbChpZGVudGl0eSwoX19icmlkZ2UgQ0ZTdHJpbmdSZWYpdXVpZCkgJiYKICAgICAgICAgIG5hbWUgJiYgQ0ZHZXRUeXBlSUQobmFtZSk9PUNGU3RyaW5nR2V0VHlwZUlEKCksMjc1KTsKICBjaGFyIGJzZFs1Nl09e307cmVxdWlyZShDRlN0cmluZ0dldENTdHJpbmcoKENGU3RyaW5nUmVmKW5hbWUsYnNkLHNpemVvZihic2QpLGtDRlN0cmluZ0VuY29kaW5nQVNDSUkpICYmICFzdHJuY21wKGJzZCwiZGlzayIsNCksMjc2KTsKICBmb3IoY29uc3QgY2hhciAqcD1ic2Q7KnA7cCsrKXJlcXVpcmUoKCpwPj0nYScgJiYgKnA8PSd6JykgfHwgKCpwPj0nMCcgJiYgKnA8PSc5JyksMjc3KTsKICBib29sIGJhY2tlZD1mYWxzZTt1bnNpZ25lZCBub2RlPW1lZGlhOwogIGZvcih1bnNpZ25lZCBkZXB0aD0wO25vZGUgJiYgZGVwdGg8NjQ7ZGVwdGgrKykgewogICBpZihjb25mb3Jtcyhub2RlLCJOYXRpdmVSYW1CbG9jayIpKXtiYWNrZWQ9dHJ1ZTticmVhazt9CiAgIHVuc2lnbmVkIGFib3ZlPTA7aW50IHN0YXR1cz1wYXJlbnQobm9kZSwiSU9TZXJ2aWNlIiwmYWJvdmUpO2lmKG5vZGUhPW1lZGlhKXJlbGVhc2Uobm9kZSk7bm9kZT1zdGF0dXM/MDphYm92ZTsKICB9CiAgaWYobm9kZSAmJiBub2RlIT1tZWRpYSlyZWxlYXNlKG5vZGUpOwogIHJlcXVpcmUoYmFja2VkLDI3OCk7c25wcmludGYoZGV2aWNlLHNpemVvZihkZXZpY2UpLCIvZGV2LyVzIixic2QpOwogIENGUmVsZWFzZShpZGVudGl0eSk7Q0ZSZWxlYXNlKG5hbWUpO3JlbGVhc2UobWVkaWEpOwogfQogcmVsZWFzZShpdGVyYXRvcik7cmVxdWlyZShtYXRjaGVzPT0xICYmIGRldmljZVswXSwyNzkpOwogc3RydWN0IHN0YXQgYmxvY2s9e30sc291cmNlPXt9LGJlZm9yZT17fSxhZnRlcj17fSxvcmlnaW5hbD17fTtzdHJ1Y3Qgc3RhdGZzIGZpbGVzeXN0ZW09e307CiBjb25zdCBjaGFyICpwb2ludD0iL1N5c3RlbS9MaWJyYXJ5L0V4dGVuc2lvbnMiOwogY29uc3QgY2hhciAqZGlyZWN0b3J5PSIvcHJpdmF0ZS92YXIvdG1wL25hdGl2ZS1tZXRhbC1hZGRvbnMiOwogcmVxdWlyZSghc3RhdChkZXZpY2UsJmJsb2NrKSAmJiBTX0lTQkxLKGJsb2NrLnN0X21vZGUpICYmICFzdGF0KHBvaW50LCZiZWZvcmUpICYmICFzdGF0KGRpcmVjdG9yeSwmc291cmNlKSAmJiBzb3VyY2Uuc3RfZGV2PT1ibG9jay5zdF9yZGV2LDI4MCk7CiAvLyBFeGlzdGluZyBzb3VyY2UtYnVpbHQgWE5VIGJpbmRmcyBhY2NlcHRzIGEgcGF0aCBzdHJpbmcgYW5kIGluZGVwZW5kZW50bHkKIC8vIHJlcXVpcmVzIGl0cyByZWFsIGJpbmRmcy1hbGxvdyBlbnRpdGxlbWVudC4gSXRzIG93biBtb3VudCBpbXBsZW1lbnRhdGlvbgogLy8gZm9yY2VzIGEgcmVhZC1vbmx5IHZpZXcuIFRoZSBjb3ZlcmVkIG9yaWdpbmFsIGRpcmVjdG9yeSByZW1haW5zIHVudG91Y2hlZC4KIHJlcXVpcmUoIW1vdW50KCJiaW5kZnMiLHBvaW50LE1OVF9SRE9OTFl8TU5UX1VOSU9OLCh2b2lkICopZGlyZWN0b3J5KSwyODEpOwogcmVxdWlyZSghc3RhdGZzKHBvaW50LCZmaWxlc3lzdGVtKSAmJiAoZmlsZXN5c3RlbS5mX2ZsYWdzJihNTlRfUkRPTkxZfE1OVF9VTklPTikpPT0oTU5UX1JET05MWXxNTlRfVU5JT04pICYmCiAgICAgICAgICFzdHJjbXAoZmlsZXN5c3RlbS5mX21udGZyb21uYW1lLGRpcmVjdG9yeSkgJiYgIXN0cmNtcChmaWxlc3lzdGVtLmZfZnN0eXBlbmFtZSwiYmluZGZzIikgJiYgIXN0YXQocG9pbnQsJmFmdGVyKSAmJiBhZnRlci5zdF9kZXYhPWJlZm9yZS5zdF9kZXYsMjgyKTsKIHJlcXVpcmUoIXN0YXQoIi9TeXN0ZW0vTGlicmFyeS9FeHRlbnNpb25zL05hdGl2ZU9mZmxpbmVNZXRhbC5idW5kbGUvTmF0aXZlT2ZmbGluZU1ldGFsIiwmb3JpZ2luYWwpICYmIG9yaWdpbmFsLnN0X2Rldj09YWZ0ZXIuc3RfZGV2LDI4Myk7CiByZXF1aXJlKCFzdGF0KCIvU3lzdGVtL0xpYnJhcnkvRXh0ZW5zaW9ucy9BR1hNZXRhbEExMC5idW5kbGUvSW5mby5wbGlzdCIsJm9yaWdpbmFsKSAmJiBvcmlnaW5hbC5zdF9kZXY9PWJlZm9yZS5zdF9kZXYsMjg0KTsKIHJlc3VsdFsyOV09ZmlsZXN5c3RlbS5mX2ZsYWdzO3Jlc3VsdFszMF09KHVpbnQzMl90KWFmdGVyLnN0X2RldjtyZXN1bHRbMzFdPSh1aW50MzJfdClvcmlnaW5hbC5zdF9kZXY7Cn0K
+// SPDX-License-Identifier: MIT
+// Explicit offline read-only bindfs view of own code on mutable test Data.
+// This is not an immutable addon volume or production root authorization.
+#include <sys/mount.h>
+#include <sys/stat.h>
+static void mountOwnMetalAddon() {
+ NSDictionary *metadata=[NSDictionary dictionaryWithContentsOfFile:@"/private/var/tmp/native-metal-addon.plist"];
+ NSString *uuid=metadata[@"volume_uuid"];require([uuid isKindOfClass:[NSString class]] && uuid.length==36,270);
+ void *iokit=dlopen("/System/Library/Frameworks/IOKit.framework/IOKit",RTLD_NOW|RTLD_LOCAL);require(iokit!=nullptr,271);
+ auto matching=(CFMutableDictionaryRef (*)(const char *))dlsym(iokit,"IOServiceMatching");
+ auto services=(int (*)(unsigned,CFDictionaryRef,unsigned *))dlsym(iokit,"IOServiceGetMatchingServices");
+ auto next=(unsigned (*)(unsigned))dlsym(iokit,"IOIteratorNext");auto release=(int (*)(unsigned))dlsym(iokit,"IOObjectRelease");
+ auto property=(CFTypeRef (*)(unsigned,CFStringRef,CFAllocatorRef,unsigned))dlsym(iokit,"IORegistryEntryCreateCFProperty");
+ auto parent=(int (*)(unsigned,const char *,unsigned *))dlsym(iokit,"IORegistryEntryGetParentEntry");
+ auto conforms=(int (*)(unsigned,const char *))dlsym(iokit,"IOObjectConformsTo");
+ require(matching && services && next && release && property && parent && conforms,272);
+ CFMutableDictionaryRef match=matching("IOMedia");require(match!=nullptr,273);
+ NSDictionary *properties=@{@"UUID":uuid};CFDictionarySetValue(match,CFSTR("IOPropertyMatch"),(__bridge CFDictionaryRef)properties);
+ unsigned iterator=0;require(!services(0,match,&iterator) && iterator,274);
+ char device[64]={};unsigned matches=0;
+ while(unsigned media=next(iterator)) {
+  matches++;CFTypeRef identity=property(media,CFSTR("UUID"),kCFAllocatorDefault,0),name=property(media,CFSTR("BSD Name"),kCFAllocatorDefault,0);
+  require(identity && CFGetTypeID(identity)==CFStringGetTypeID() && CFEqual(identity,(__bridge CFStringRef)uuid) &&
+          name && CFGetTypeID(name)==CFStringGetTypeID(),275);
+  char bsd[56]={};require(CFStringGetCString((CFStringRef)name,bsd,sizeof(bsd),kCFStringEncodingASCII) && !strncmp(bsd,"disk",4),276);
+  for(const char *p=bsd;*p;p++)require((*p>='a' && *p<='z') || (*p>='0' && *p<='9'),277);
+  bool backed=false;unsigned node=media;
+  for(unsigned depth=0;node && depth<64;depth++) {
+   if(conforms(node,"NativeRamBlock")){backed=true;break;}
+   unsigned above=0;int status=parent(node,"IOService",&above);if(node!=media)release(node);node=status?0:above;
+  }
+  if(node && node!=media)release(node);
+  require(backed,278);snprintf(device,sizeof(device),"/dev/%s",bsd);
+  CFRelease(identity);CFRelease(name);release(media);
+ }
+ release(iterator);require(matches==1 && device[0],279);
+ struct stat block={},source={},before={},after={},original={};struct statfs filesystem={};
+ const char *point="/System/Library/Extensions";
+ const char *directory="/private/var/tmp/native-metal-addons";
+ require(!stat(device,&block) && S_ISBLK(block.st_mode) && !stat(point,&before) && !stat(directory,&source) && source.st_dev==block.st_rdev,280);
+ // Existing source-built XNU bindfs accepts a path string and independently
+ // requires its real bindfs-allow entitlement. Its own mount implementation
+ // forces a read-only view. The covered original directory remains untouched.
+ require(!mount("bindfs",point,MNT_RDONLY|MNT_UNION,(void *)directory),281);
+ require(!statfs(point,&filesystem) && (filesystem.f_flags&(MNT_RDONLY|MNT_UNION))==(MNT_RDONLY|MNT_UNION) &&
+         !strcmp(filesystem.f_mntfromname,directory) && !strcmp(filesystem.f_fstypename,"bindfs") && !stat(point,&after) && after.st_dev!=before.st_dev,282);
+ require(!stat("/System/Library/Extensions/NativeOfflineMetal.bundle/NativeOfflineMetal",&original) && original.st_dev==after.st_dev,283);
+ require(!stat("/System/Library/Extensions/AGXMetalA10.bundle/Info.plist",&original) && original.st_dev==before.st_dev,284);
+ result[29]=filesystem.f_flags;result[30]=(uint32_t)after.st_dev;result[31]=(uint32_t)original.st_dev;
+}

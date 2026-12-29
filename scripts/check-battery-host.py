@@ -1,1 +1,56 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJIb3N0IHRlc3RzIG9mIHRoZSBiYXR0ZXJ5IG1hbmFnZXIgY29kZWMsIHJlZnJlc2ggY3ljbGUsIEFDIHN5bmMvZGVib3VuY2UsIGhlYWx0aCBtZXRhZGF0YSBhbmQgY2hhcmdlIGxpbWl0LiIiIgppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgc3lzCmltcG9ydCB0ZW1wZmlsZQpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKClJPT1QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpQQUNLQUdFID0gUk9PVCAvICdraXRzL3NoZW5nJyBpZiAoUk9PVCAvICdraXRzL3NoZW5nJykuaXNfZGlyKCkgZWxzZSBST09UIC8gJ3BhY2thZ2UnCgpSRVFVSVJFRF9CQVRURVJZX1RPS0VOUyA9ICgKICAgICdrSU9QTVNldEFDQWRhcHRvckNvbm5lY3RlZCcsCiAgICAna0lPUE1TZXRWYWx1ZScsCiAgICAnc2hlbmdfYmF0dG1ncl9yb290X2FjX3N5bmMnLAogICAgJ3NoZW5nX2JhdHRtZ3JfYWNfZGVib3VuY2UnLAogICAgJ3NoZW5nX2JhdHRtZ3Jfc2hvdWxkX3JlcXVlc3RfdXNlcl9hY3RpdmUnLAogICAgJ1NIRU5HX1BNX0JJVF9XQUtFX09OX0FDJywKICAgICdTSEVOR19QTV9CSVRfQUNfQ09OTkVDVEVEJywKICAgICdzaGVuZ19wb3dlcl9wb2xpY3lfc2V0X2FjJywKICAgICdzaGVuZ19iYXR0ZXJ5X2FjX2Nvbm5lY3RlZCcsCiAgICAnc2hlbmdfcG93ZXJfcmVhZF9jaGFyZ2VfbGltaXQnLAogICAgJ2JtLnN1c3BlbmRfaW5fZmxpZ2h0ID49IDAnLAogICAgJ3NldEF0V2FybkxldmVsKCcsCiAgICAnc2V0QWRhcHRlckluZm8oJywKICAgICdzZXRTZXJpYWwoJywKICAgICdrSU9QTVBTQmF0dGVyeUhlYWx0aEtleScsCiAgICAnIlBlcm1hbmVudEZhaWx1cmVTdGF0dXMiJywKICAgICciTWF4aW11bUNhcGFjaXR5UGVyY2VudCInLAogICAgJyJCYXR0ZXJ5RGF0YSInLAogICAgJyJDaGFyZ2VyRGF0YSInLAogICAgJyJOb3RDaGFyZ2luZ1JlYXNvbiInLAogICAgJyJTbG93Q2hhcmdpbmdSZWFzb24iJywKICAgICcweDQwMDAwMHUnLAogICAgJ3NldEV4dGVybmFsQ2hhcmdlQ2FwYWJsZShzLmV4dGVybmFsICYmICFzLmNoYXJnZV9pbmhpYml0ZWQpJywKICAgICdCbVNtYXJ0Q2hnJywKICAgICdibS5zbWFydF9jaGdfbW9kZScsCikKCmJhdHRlcnlfc3JjID0gKFBBQ0tBR0UgLyAnU2hlbmdCYXR0ZXJ5LmNwcCcpLnJlYWRfdGV4dCgpCm1pc3NpbmcgPSBbdG9rIGZvciB0b2sgaW4gUkVRVUlSRURfQkFUVEVSWV9UT0tFTlMgaWYgdG9rIG5vdCBpbiBiYXR0ZXJ5X3NyY10KaWYgbWlzc2luZzoKICAgIHJhaXNlIFN5c3RlbUV4aXQoZidGQUlMIGJhdHRlcnkgY29udHJhY3Q6IG1pc3Npbmcge21pc3Npbmd9IGluIFNoZW5nQmF0dGVyeS5jcHAnKQoKYmF0dG1ncl9zcmMgPSAoUEFDS0FHRSAvICdTaGVuZ0JhdHRtZ3IuYycpLnJlYWRfdGV4dCgpCmlmICdwdXQzMihvdXQgKyAxNiwgU0hFTkdfQkFUVE1HUl9JTlBVVF9TVVNQRU5EKScgaW4gYmF0dG1ncl9zcmMgb3IgJ3Byb3AgPT0gU0hFTkdfQkFUVE1HUl9JTlBVVF9TVVNQRU5EJyBpbiBiYXR0bWdyX3NyYzoKICAgIHJhaXNlIFN5c3RlbUV4aXQoJ0ZBSUwgYmF0dG1nciBjb250cmFjdDogMHgyYSAoU0hFTkdfQkFUVE1HUl9JTlBVVF9TVVNQRU5EKSBtdXN0IGJlIHJlYWQtb25seSwgbmV2ZXIgd3JpdHRlbicpCmlmICdwdXQzMihvdXQgKyAxNiwgU0hFTkdfQkFUVE1HUl9TTUFSVF9DSEcpJyBub3QgaW4gYmF0dG1ncl9zcmM6CiAgICByYWlzZSBTeXN0ZW1FeGl0KCdGQUlMIGJhdHRtZ3IgY29udHJhY3Q6IG1pc3NpbmcgT1BfQk9BUkRfU0VUIHdyaXRlIHRvIFNIRU5HX0JBVFRNR1JfU01BUlRfQ0hHICgweDcwKScpCgp3aXRoIHRlbXBmaWxlLlRlbXBvcmFyeURpcmVjdG9yeSgpIGFzIHRtcDoKICAgIGV4ZSA9IFBhdGgodG1wKSAvICdiYXR0bWdyLWhvc3QnCiAgICBzdWJwcm9jZXNzLnJ1bihbJ2NjJywgJy1zdGQ9YzExJywgJy1XYWxsJywgJy1XZXh0cmEnLCAnLVdlcnJvcicsICctTzEnLCAnLWcnLCAnLWZzYW5pdGl6ZT1hZGRyZXNzLHVuZGVmaW5lZCcsCiAgICAgICAgICAgICAgICAgICAgc3RyKFBBQ0tBR0UgLyAndGVzdHMvYmF0dG1ncl9ob3N0LmMnKSwgc3RyKFBBQ0tBR0UgLyAnU2hlbmdCYXR0bWdyLmMnKSwgJy1vJywgc3RyKGV4ZSldLCBjaGVjaz1UcnVlKQogICAgb3V0ID0gc3VicHJvY2Vzcy5ydW4oW3N0cihleGUpXSwgY2hlY2s9VHJ1ZSwgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgdGV4dD1UcnVlKS5zdGRvdXQuc3RyaXAoKQpwcmludChmJ3tvdXR9ICgrIHtsZW4oUkVRVUlSRURfQkFUVEVSWV9UT0tFTlMpfSBTaGVuZ0JhdHRlcnkuY3BwIGNvbnRyYWN0IGNoZWNrcyknKQpzeXMuZXhpdCgwIGlmIG91dC5zdGFydHN3aXRoKCdQQVNTJykgZWxzZSAxKQo=
+#!/usr/bin/env python3
+"""Host tests of the battery manager codec, refresh cycle, AC sync/debounce, health metadata and charge limit."""
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+PACKAGE = ROOT / 'kits/sheng' if (ROOT / 'kits/sheng').is_dir() else ROOT / 'package'
+
+REQUIRED_BATTERY_TOKENS = (
+    'kIOPMSetACAdaptorConnected',
+    'kIOPMSetValue',
+    'sheng_battmgr_root_ac_sync',
+    'sheng_battmgr_ac_debounce',
+    'sheng_battmgr_should_request_user_active',
+    'SHENG_PM_BIT_WAKE_ON_AC',
+    'SHENG_PM_BIT_AC_CONNECTED',
+    'sheng_power_policy_set_ac',
+    'sheng_battery_ac_connected',
+    'sheng_power_read_charge_limit',
+    'bm.suspend_in_flight >= 0',
+    'setAtWarnLevel(',
+    'setAdapterInfo(',
+    'setSerial(',
+    'kIOPMPSBatteryHealthKey',
+    '"PermanentFailureStatus"',
+    '"MaximumCapacityPercent"',
+    '"BatteryData"',
+    '"ChargerData"',
+    '"NotChargingReason"',
+    '"SlowChargingReason"',
+    '0x400000u',
+    'setExternalChargeCapable(s.external && !s.charge_inhibited)',
+    'BmSmartChg',
+    'bm.smart_chg_mode',
+)
+
+battery_src = (PACKAGE / 'ShengBattery.cpp').read_text()
+missing = [tok for tok in REQUIRED_BATTERY_TOKENS if tok not in battery_src]
+if missing:
+    raise SystemExit(f'FAIL battery contract: missing {missing} in ShengBattery.cpp')
+
+battmgr_src = (PACKAGE / 'ShengBattmgr.c').read_text()
+if 'put32(out + 16, SHENG_BATTMGR_INPUT_SUSPEND)' in battmgr_src or 'prop == SHENG_BATTMGR_INPUT_SUSPEND' in battmgr_src:
+    raise SystemExit('FAIL battmgr contract: 0x2a (SHENG_BATTMGR_INPUT_SUSPEND) must be read-only, never written')
+if 'put32(out + 16, SHENG_BATTMGR_SMART_CHG)' not in battmgr_src:
+    raise SystemExit('FAIL battmgr contract: missing OP_BOARD_SET write to SHENG_BATTMGR_SMART_CHG (0x70)')
+
+with tempfile.TemporaryDirectory() as tmp:
+    exe = Path(tmp) / 'battmgr-host'
+    subprocess.run(['cc', '-std=c11', '-Wall', '-Wextra', '-Werror', '-O1', '-g', '-fsanitize=address,undefined',
+                    str(PACKAGE / 'tests/battmgr_host.c'), str(PACKAGE / 'ShengBattmgr.c'), '-o', str(exe)], check=True)
+    out = subprocess.run([str(exe)], check=True, capture_output=True, text=True).stdout.strip()
+print(f'{out} (+ {len(REQUIRED_BATTERY_TOKENS)} ShengBattery.cpp contract checks)')
+sys.exit(0 if out.startswith('PASS') else 1)

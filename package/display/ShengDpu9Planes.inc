@@ -1,1 +1,72 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gSW5jbHVkZWQgaW5zaWRlIHRoZSBzaGVuZyBtYWNPUyBidWlsZCBvZiBOYXRpdmVMZWdhY3lEaXNwbGF5LgoKICAgIC8vIFN0YWNrLWxvY2FsIGV2aWRlbmNlIGZvciBvbmUgdmFsaWRhdGlvbiwgbmV2ZXIgcmV0YWluZWQgYnkgdGhlIHF1ZXVlLgogICAgc3RydWN0IFBsYW5lT2JzZXJ2YXRpb24gewogICAgICAgIHVpbnQzMl90IHVwZGF0ZXM9MCx2aWRlbz0wLGRldGFpbD0wOwogICAgICAgIHZvaWQgcmVjb3JkKGJvb2wgYWNjZXB0ZWQsdW5zaWduZWQgcmVhc29uLHVpbnQzMl90IGFjdGl2ZSkgY29uc3QgewogICAgICAgICAgICBhdXRvIGluYz1bXSh1bnNpZ25lZCBuKXtfX2F0b21pY19mZXRjaF9hZGQoJm5hdGl2ZV9sZWdhY3lfcGxhbmVfc3RhdHNbbl0sMXUsX19BVE9NSUNfUkVMQVhFRCk7fTsKICAgICAgICAgICAgZm9yKHVuc2lnbmVkIGk9MDtpPG5hdGl2ZV9kcHU6OmtNYXhMYXllcnM7KytpKSB7CiAgICAgICAgICAgICAgICBpZih1cGRhdGVzICYgKDF1PDxpKSlpbmMoaSk7CiAgICAgICAgICAgICAgICBpZih2aWRlbyAmICgxdTw8aSkpaW5jKDR1K2kpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmKHZpZGVvKWluYyhhY2NlcHRlZD84dTo5dSk7CiAgICAgICAgICAgIGlmKCFhY2NlcHRlZCkgewogICAgICAgICAgICAgICAgaWYocmVhc29uPj0xdSAmJiByZWFzb248PTR1KWluYyg5dStyZWFzb24pOwogICAgICAgICAgICAgICAgaWYoZGV0YWlsPj0xNHUgJiYgZGV0YWlsPD0xOHUpaW5jKGRldGFpbCk7CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBjb25zdCB1bnNpZ25lZCBjb3VudD1zdGF0aWNfY2FzdDx1bnNpZ25lZD4oX19idWlsdGluX3BvcGNvdW50KGFjdGl2ZSkpOwogICAgICAgICAgICAgICAgaWYoY291bnQ9PTN1IHx8IGNvdW50PT00dSlpbmMoMTZ1K2NvdW50KTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH07CgogICAgLy8gTm8gaWRlbnRpZmllcnMgbGVhdmUgdGhlIGRyaXZlci4gQ291bnQgdGhlIGFjdHVhbCBpbmhlcml0ZWQgbGF5b3V0IG9ubHkKICAgIC8vIHdoZW4gYm90aCBoYXJkd2FyZSBhbmQgZnJvbnRlbmQgaGF2ZSBwcm9tb3RlZCB0aGlzIGV4YWN0IGZyYW1lLgogICAgdm9pZCBvYnNlcnZlU2hlbmdMYXRjaCgpIHsKICAgICAgICB1aW50MzJfdCBhY3RpdmU9MCx2aWRlbz0wOwogICAgICAgIGludCBmaXJzdD0tMTsKICAgICAgICBib29sIGRpc3RpbmN0PWZhbHNlOwogICAgICAgIGZvcih1bnNpZ25lZCBpPTA7aTxuYXRpdmVfZHB1OjprTWF4TGF5ZXJzOysraSkgewogICAgICAgICAgICBjb25zdCBhdXRvICZsYXllcj1tbC0+Y3VyTGF5ZXJTdGF0ZVtpXTsKICAgICAgICAgICAgaWYoIWxheWVyLmFjdGl2ZSljb250aW51ZTsKICAgICAgICAgICAgYWN0aXZlfD0xdTw8aTsKICAgICAgICAgICAgaWYoIWxheWVyLnZpZGVvLmVuYWJsZWQoKSljb250aW51ZTsKICAgICAgICAgICAgdmlkZW98PTF1PDxpOwogICAgICAgICAgICBjb25zdCBpbnQgc2xvdD1tbC0+c2hvd25TbG90c1tpXTsKICAgICAgICAgICAgaWYoc2xvdDwwIHx8IHVuc2lnbmVkKHNsb3QpPj1NdWx0aUxheWVyU3RhdGU6OmtNYXhTbG90cyljb250aW51ZTsKICAgICAgICAgICAgY29uc3QgYXV0byAmdj1tbC0+c2xvdHNbc2xvdF07CiAgICAgICAgICAgIGlmKCF2LnN1cmZhY2UgfHwgIXYubWVtb3J5IHx8ICF2LnBoeXNpY2FsKWNvbnRpbnVlOwogICAgICAgICAgICBpZihmaXJzdDwwKWZpcnN0PXNsb3Q7CiAgICAgICAgICAgIGVsc2UgewogICAgICAgICAgICAgICAgY29uc3QgYXV0byAmYT1tbC0+c2xvdHNbZmlyc3RdOwogICAgICAgICAgICAgICAgaWYoYS5zdXJmYWNlIT12LnN1cmZhY2UgJiYgYS5tZW1vcnkhPXYubWVtb3J5ICYmIGEucGh5c2ljYWwhPXYucGh5c2ljYWwpZGlzdGluY3Q9dHJ1ZTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBhdXRvICpwbGFuZXM9bmF0aXZlX2xlZ2FjeV9wbGFuZV9zdGF0czsKICAgICAgICBpZih2aWRlbykgewogICAgICAgICAgICBpZihkaXN0aW5jdClfX2F0b21pY19mZXRjaF9hZGQoJnBsYW5lc1syMV0sMXUsX19BVE9NSUNfUkVMQVhFRCk7CiAgICAgICAgICAgIGlmKF9fYnVpbHRpbl9wb3Bjb3VudChhY3RpdmUpPT0zKV9fYXRvbWljX2ZldGNoX2FkZCgmcGxhbmVzWzIyXSwxdSxfX0FUT01JQ19SRUxBWEVEKTsKICAgICAgICAgICAgaWYoYWN0aXZlPT0xNXUpIHsKICAgICAgICAgICAgICAgIF9fYXRvbWljX2ZldGNoX2FkZCgmcGxhbmVzWzIzXSwxdSxfX0FUT01JQ19SRUxBWEVEKTsKICAgICAgICAgICAgICAgIGlmKGRpc3RpbmN0KV9fYXRvbWljX2ZldGNoX2FkZCgmcGxhbmVzWzI0XSwxdSxfX0FUT01JQ19SRUxBWEVEKTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBfX2F0b21pY19zdG9yZV9uKCZwbGFuZXNbMjVdLG1sLT5jdXJzb3JJbmRleCgpIHwgKGFjdGl2ZTw8NCkgfCAodmlkZW88PDgpLF9fQVRPTUlDX1JFTEFYRUQpOwogICAgICAgIGNvbnN0IHVuc2lnbmVkIGlkeD1tbC0+Y3Vyc29ySW5kZXgoKTsKICAgICAgICBjb25zdCBhdXRvICZjPW1sLT5jdXJMYXllclN0YXRlW2lkeF07CiAgICAgICAgY29uc3QgYm9vbCBzbWFsbD1jLmFjdGl2ZSAmJiBjLmZvcm1hdD09bmF0aXZlX2RwdTo6a0ZtdEJncmE4ICYmICFjLnZpZGVvLmVuYWJsZWQoKSAmJgogICAgICAgICAgICAhYy51YndjLmFjdGl2ZSAmJiAhYy5nZW9tLnNjYWxlZCgpICYmIGMuZ2VvbS5zdzw9MjU2ICYmIGMuZ2VvbS5zaDw9MjU2OwogICAgICAgIC8vIFJlcXVpcmUgYSBmdWxsLXBhbmVsIFJHQiBkZXN0aW5hdGlvbiBhbmQgdHdvIGRpc3RpbmN0IHZpZGVvCiAgICAgICAgLy8gYmFja2luZ3MgaW4gdGhlIHNhbWUgY29uZmlybWVkIGZyYW1lLiBBbGxvdyB2aWRlbyBiZWxvdyB0aGUgVUkuCiAgICAgICAgaWYoZGlzdGluY3QgJiYgYWN0aXZlPT0xNXUgJiYgaWR4PT0zdSAmJiBfX2J1aWx0aW5fcG9wY291bnQodmlkZW8pPT0yICYmCiAgICAgICAgICAgKHNtYWxsIHx8IChjLmFjdGl2ZSAmJiBjLmZvcm1hdD09MHgyNjQyNDc0MXUgJiYgIWMudmlkZW8uZW5hYmxlZCgpICYmCiAgICAgICAgICAgICFjLnVid2MuYWN0aXZlICYmICFjLmdlb20uc2NhbGVkKCkgJiYgYy5nZW9tLnN3PD0yNTYgJiYgYy5nZW9tLnNoPD0yNTYpKSkgewogICAgICAgICAgICBjb25zdCB1bnNpZ25lZCB1aT1zdGF0aWNfY2FzdDx1bnNpZ25lZD4oX19idWlsdGluX2N0eig3dSAmIH52aWRlbykpOwogICAgICAgICAgICBjb25zdCBhdXRvICZyPW1sLT5jdXJMYXllclN0YXRlW3VpXS5nZW9tOwogICAgICAgICAgICB1aW50MzJfdCB3PTAsaD0wOwogICAgICAgICAgICBnZXREaXNwbGF5RGltZW5zaW9ucygmdywmaCk7CiAgICAgICAgICAgIGlmKHcgJiYgaCAmJiAhci5keCAmJiAhci5keSAmJiByLmR3PT13ICYmIHIuZGg9PWgpCiAgICAgICAgICAgICAgICBfX2F0b21pY19mZXRjaF9hZGQoJnBsYW5lc1syNl0sMXUsX19BVE9NSUNfUkVMQVhFRCk7CiAgICAgICAgfQogICAgfQo=
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Included inside the sheng macOS build of NativeLegacyDisplay.
+
+    // Stack-local evidence for one validation, never retained by the queue.
+    struct PlaneObservation {
+        uint32_t updates=0,video=0,detail=0;
+        void record(bool accepted,unsigned reason,uint32_t active) const {
+            auto inc=[](unsigned n){__atomic_fetch_add(&native_legacy_plane_stats[n],1u,__ATOMIC_RELAXED);};
+            for(unsigned i=0;i<native_dpu::kMaxLayers;++i) {
+                if(updates & (1u<<i))inc(i);
+                if(video & (1u<<i))inc(4u+i);
+            }
+            if(video)inc(accepted?8u:9u);
+            if(!accepted) {
+                if(reason>=1u && reason<=4u)inc(9u+reason);
+                if(detail>=14u && detail<=18u)inc(detail);
+            } else {
+                const unsigned count=static_cast<unsigned>(__builtin_popcount(active));
+                if(count==3u || count==4u)inc(16u+count);
+            }
+        }
+    };
+
+    // No identifiers leave the driver. Count the actual inherited layout only
+    // when both hardware and frontend have promoted this exact frame.
+    void observeShengLatch() {
+        uint32_t active=0,video=0;
+        int first=-1;
+        bool distinct=false;
+        for(unsigned i=0;i<native_dpu::kMaxLayers;++i) {
+            const auto &layer=ml->curLayerState[i];
+            if(!layer.active)continue;
+            active|=1u<<i;
+            if(!layer.video.enabled())continue;
+            video|=1u<<i;
+            const int slot=ml->shownSlots[i];
+            if(slot<0 || unsigned(slot)>=MultiLayerState::kMaxSlots)continue;
+            const auto &v=ml->slots[slot];
+            if(!v.surface || !v.memory || !v.physical)continue;
+            if(first<0)first=slot;
+            else {
+                const auto &a=ml->slots[first];
+                if(a.surface!=v.surface && a.memory!=v.memory && a.physical!=v.physical)distinct=true;
+            }
+        }
+        auto *planes=native_legacy_plane_stats;
+        if(video) {
+            if(distinct)__atomic_fetch_add(&planes[21],1u,__ATOMIC_RELAXED);
+            if(__builtin_popcount(active)==3)__atomic_fetch_add(&planes[22],1u,__ATOMIC_RELAXED);
+            if(active==15u) {
+                __atomic_fetch_add(&planes[23],1u,__ATOMIC_RELAXED);
+                if(distinct)__atomic_fetch_add(&planes[24],1u,__ATOMIC_RELAXED);
+            }
+        }
+        __atomic_store_n(&planes[25],ml->cursorIndex() | (active<<4) | (video<<8),__ATOMIC_RELAXED);
+        const unsigned idx=ml->cursorIndex();
+        const auto &c=ml->curLayerState[idx];
+        const bool small=c.active && c.format==native_dpu::kFmtBgra8 && !c.video.enabled() &&
+            !c.ubwc.active && !c.geom.scaled() && c.geom.sw<=256 && c.geom.sh<=256;
+        // Require a full-panel RGB destination and two distinct video
+        // backings in the same confirmed frame. Allow video below the UI.
+        if(distinct && active==15u && idx==3u && __builtin_popcount(video)==2 &&
+           (small || (c.active && c.format==0x26424741u && !c.video.enabled() &&
+            !c.ubwc.active && !c.geom.scaled() && c.geom.sw<=256 && c.geom.sh<=256))) {
+            const unsigned ui=static_cast<unsigned>(__builtin_ctz(7u & ~video));
+            const auto &r=ml->curLayerState[ui].geom;
+            uint32_t w=0,h=0;
+            getDisplayDimensions(&w,&h);
+            if(w && h && !r.dx && !r.dy && r.dw==w && r.dh==h)
+                __atomic_fetch_add(&planes[26],1u,__ATOMIC_RELAXED);
+        }
+    }

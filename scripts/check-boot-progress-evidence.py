@@ -1,1 +1,132 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJDbG9zZSBvdXQgb25lIGJvdW5kZWQgZGlhZ25vc3RpYyByZWxlYXNlOyBuZXZlciBvcGVyYXRlcyB0aGUgZGV2aWNlLgoKVGhlIHNjb3BlIGlzIHByb2dyZXNzL3RpbWVvdXQgaW5zdHJ1bWVudGF0aW9uIHBsdXMgcmV0YWluZWQgdXBwZXItdXNlcmxhbmQKcmVncmVzc2lvbiBldmlkZW5jZS4gSXQgaXMgbm90IGFuIGFsbC1oYXJkd2FyZSwgR1BVLCBvciBpUGFkT1MgcmVhZGluZXNzIGdhdGUuCiIiIgppbXBvcnQgYXJncGFyc2UKaW1wb3J0IGhhc2hsaWIKaW1wb3J0IGpzb24KZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCBzaHV0aWwKaW1wb3J0IHN1YnByb2Nlc3MKClJPT1QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpCQVNFID0gUk9PVCAvICdidWlsZC91ZnMtcm9vdC1kaWFnbm9zdGljcy9wcm9ncmVzcycKVFJVU1QgPSAnNzQxNmNhNGY4Mzc3MTQ2NjI2YmIyODRlMjEzM2M3NmJlZTZjYjRlM2VlMGFmNWQ2NDhiMTg2MjM1YTczMjNhNycKCgpkZWYgcmVxdWlyZSh2YWx1ZSwgcmVhc29uKToKICAgIGlmIG5vdCB2YWx1ZToKICAgICAgICByYWlzZSBWYWx1ZUVycm9yKHJlYXNvbikKCgpkZWYgbG9hZChwYXRoKToKICAgIHJldHVybiBqc29uLmxvYWRzKHBhdGgucmVhZF90ZXh0KCkpCgoKZGVmIHNoYShwYXRoKToKICAgIHdpdGggcGF0aC5vcGVuKCdyYicpIGFzIGY6CiAgICAgICAgcmV0dXJuIGhhc2hsaWIuZmlsZV9kaWdlc3QoZiwgJ3NoYTI1NicpLmhleGRpZ2VzdCgpCgoKZGVmIG1haW4oKToKICAgIHAgPSBhcmdwYXJzZS5Bcmd1bWVudFBhcnNlcihkZXNjcmlwdGlvbj1fX2RvY19fKQogICAgcC5hZGRfYXJndW1lbnQoJy0tcmVsZWFzZScsIHR5cGU9UGF0aCwgZGVmYXVsdD1CQVNFLydyZWxlYXNlLmpzb24nKQogICAgcC5hZGRfYXJndW1lbnQoJy0tb3V0cHV0JywgdHlwZT1QYXRoLCBkZWZhdWx0PUJBU0UvJ2RlY2lzaW9uLmpzb24nKQogICAgYXJncyA9IHAucGFyc2VfYXJncygpCiAgICBhcmdzLm91dHB1dC5wYXJlbnQubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQogICAgYXJncy5vdXRwdXQudW5saW5rKG1pc3Npbmdfb2s9VHJ1ZSkKICAgIHIgPSBsb2FkKGFyZ3MucmVsZWFzZSkKICAgIGZvciBmaWVsZCBpbiAoJ3NvdXJjZV9zaGEyNTYnLCAnZXZpZGVuY2Vfc2hhMjU2Jyk6CiAgICAgICAgZm9yIG5hbWUsIGRpZ2VzdCBpbiByW2ZpZWxkXS5pdGVtcygpOgogICAgICAgICAgICByZXF1aXJlKHNoYShST09UL25hbWUpID09IGRpZ2VzdCwgJ0NoYW5nZWQgJytmaWVsZCsnOiAnK25hbWUpCiAgICByZXF1aXJlKHNoYShST09UL3JbJ2NhbmRpZGF0ZSddKSA9PSByWydjYW5kaWRhdGVfc2hhMjU2J10sICdDYW5kaWRhdGUgY2hhbmdlZCcpCiAgICByZXF1aXJlKHNoYShST09UL3JbJ2ltYWdlJ10pID09IHJbJ2ltYWdlX3NoYTI1NiddLCAnQm9vdCBpbWFnZSBjaGFuZ2VkJykKICAgIHJlcXVpcmUoc3VicHJvY2Vzcy5jaGVja19vdXRwdXQoWydnaXQnLCctQycsc3RyKFJPT1QvJ2RyaXZlcnMvU2hlbmdVZnMnKSwncmV2LXBhcnNlJywnSEVBRCddLHRleHQ9VHJ1ZSkuc3RyaXAoKQogICAgICAgICAgICA9PSByWyduYXRpdmVfdWZzX2NvbW1pdCddLCAnVUZTIHJldmlzaW9uIGNoYW5nZWQnKQogICAgcGFja2FnZSA9IGxvYWQoQkFTRS8ncGFja2FnZS1hdWRpdC9yZXBvcnQuanNvbicpCiAgICBmb3IgbmFtZSBpbiAoJ2NhbmRpZGF0ZV9zaGEyNTYnLCdpbWFnZV9zaGEyNTYnLCdkYXRhX3NlZWRfc2hhMjU2JywnZW1iZWRkZWRfa2VybmVsX3NoYTI1NicpOgogICAgICAgIHJlcXVpcmUocGFja2FnZVtuYW1lXSA9PSByW25hbWVdLCAnUGFja2FnZSBtaXNtYXRjaDogJytuYW1lKQogICAgcmVxdWlyZShwYWNrYWdlWydvcmlnaW5hbF90cnVzdF9jYWNoZV9zaGEyNTYnXSA9PSBUUlVTVCBhbmQKICAgICAgICAgICAgcGFja2FnZVsncGF0Y2hfcmVwcm9kdWN0aW9uJ10gPT0gJ2J5dGUtZm9yLWJ5dGUgbWF0Y2gnLCAnT3JpZ2luYWwgdHJ1c3QvcmVuZGVyZXIgbWlzbWF0Y2gnKQogICAgcmVxdWlyZShwYWNrYWdlWydib290X2FyZ3MnXVstMjpdID09IFsnYm9vdC1wcm9ncmVzcz0xJywnLWFwZnNfc2hhcmVkX2RhdGF2b2x1bWUnXSwgJ01pc3NpbmcgZGlhZ25vc3RpYy9EYXRhIGFyZ3VtZW50cycpCiAgICByZXF1aXJlKGxvYWQoQkFTRS8naG9zdC9yZXBvcnQuanNvbicpWydwYXNzZWQnXSBhbmQgbG9hZChCQVNFLydjb2RlL3JlcG9ydC5qc29uJylbJ3Bhc3NlZCddLCAnSG9zdC9jb2RlIGNoZWNrcyBmYWlsZWQnKQogICAgYnVpbGQgPSBsb2FkKFJPT1QvJ2J1aWxkL2Jvb3QtcHJvZ3Jlc3MvYnVpbGQtcmVwb3J0Lmpzb24nKQogICAgcmVxdWlyZShidWlsZFsnc291cmNlX3NoYTI1NiddID09IHNoYShST09ULydraXRzL3NoZW5nL0Jvb3RQcm9ncmVzcy5jJykgYW5kCiAgICAgICAgICAgIGJ1aWxkWydjb3JlX3NoYTI1NiddID09IHNoYShST09ULydraXRzL3NoZW5nL0Jvb3RQcm9ncmVzc0NvcmUuaCcpLCAnU3RhbGUgZGlhZ25vc3RpYyBidWlsZCcpCiAgICBmb3IgbmFtZSwgZGlnZXN0IGluIGxvYWQoQkFTRS8nY29kZS9yZXBvcnQuanNvbicpWydvYmplY3RzJ10uaXRlbXMoKToKICAgICAgICByZXF1aXJlKHNoYShST09UL25hbWUpID09IGRpZ2VzdCwgJ0NoYW5nZWQgY29tcGlsZWQgb2JqZWN0OiAnK25hbWUpCiAgICByZXN1bHRzID0ge30KICAgIGZvciBuYW1lIGluICgnZmluYWwtbGl2ZScsJ2ZpbmFsLWlkbGUnLCdmaW5hbC1saW1pdCcsJ2ZpbmFsLW9mZicsJ2ZpbmFsLXVzZXJsYW5kJywnZmluYWwtdXNlcmxhbmQtaGVhZGxlc3MnKToKICAgICAgICBkID0gbG9hZChCQVNFL25hbWUvJ2dkYi1zdG9wLmpzb24nKTsgcmVzdWx0c1tuYW1lXSA9IGQKICAgICAgICByZXF1aXJlKGRbJ2tlcm5lbF9zaGEyNTYnXSA9PSByWydjYW5kaWRhdGVfc2hhMjU2J10gYW5kIGRbJ25hdGl2ZV80a19tbXVfb2JzZXJ2ZWQnXSwgbmFtZSsnOiBjYW5kaWRhdGUvbmF0aXZlNEsgbWlzbWF0Y2gnKQogICAgICAgIHJlcXVpcmUoZFsndHJ1c3RfY2FjaGVfYnVuZGxlX3NoYTI1NiddID09IFRSVVNULCBuYW1lKyc6IGNoYW5nZWQgdHJ1c3QgY2FjaGUnKQogICAgICAgIHJlcXVpcmUoZFsnb2ZmbGluZV9xZW11X3ZtbV9wcmVzZW50X2RlY2xhcmVkJ10gPT0gbmFtZS5zdGFydHN3aXRoKCdmaW5hbC11c2VybGFuZCcpLCBuYW1lKyc6IFZNTSBzY29wZSBtaXNtYXRjaCcpCiAgICAgICAgcmVxdWlyZShkWydxZW11X2FjY2VsZXJhdG9yJ10gPT0gKCdodmYnIGlmIG5hbWUuc3RhcnRzd2l0aCgnZmluYWwtdXNlcmxhbmQnKSBlbHNlICd0Y2cnKSwgbmFtZSsnOiBhY2NlbGVyYXRvciBtaXNtYXRjaCcpCiAgICAgICAgaWYgbmFtZSBpbiAoJ2ZpbmFsLWxpdmUnLCdmaW5hbC1pZGxlJywnZmluYWwtbGltaXQnKToKICAgICAgICAgICAgYiA9IGRbJ2Jvb3RfcHJvZ3Jlc3MnXTsgcmVhc29uID0gMSBpZiBuYW1lID09ICdmaW5hbC1pZGxlJyBlbHNlIDIKICAgICAgICAgICAgcmVxdWlyZShiWydlbmFibGVkJ10gPT0gMSBhbmQgYlsnYm91bmQnXSA9PSAxIGFuZCBiWydmcm96ZW4nXSA9PSAxIGFuZCBiWydyZWFzb24nXSA9PSByZWFzb24sCiAgICAgICAgICAgICAgICAgICAgbmFtZSsnOiBtaXNzaW5nIGFjdHVhbCBmcm96ZW4gY2hlY2twb2ludCcpCiAgICAgICAgICAgIHJlcXVpcmUoZFsnc3RvcF9zeW1ib2wnXSA9PSAnX2Jvb3RfcHJvZ3Jlc3Nfc3RvcF9jaGVja3BvaW50JywgbmFtZSsnOiB3cm9uZyBzdG9wJykKICAgICAgICAgICAgaWYgbmFtZSA9PSAnZmluYWwtbGl2ZSc6CiAgICAgICAgICAgICAgICByZXF1aXJlKGJbJ3NlY29uZHMnXSA+PSAxMjAgYW5kIGJbJ2lycXMnXSA+IDEwMCBhbmQgYlsnbW9uaXRvcl90aWNrcyddID4gMTAgYW5kIGJbJ3ZlcmlmaWVkJ10gPiAxMDAwIGFuZAogICAgICAgICAgICAgICAgICAgICAgICBiWydmYWlsdXJlcyddID09IDAgYW5kIGJbJ2xvZ19saW5lcyddID4gMTAsICdDb250aW51b3VzIHJlYWwtY291bnRlciBydW4gaW5jb21wbGV0ZScpCiAgICAgICAgICAgICAgICByZXF1aXJlKG5vdCBkLmdldCgnYm9vdF9wcm9ncmVzc19jbG9ja19maXh0dXJlJyksICdSZWFsLWNvdW50ZXIgcnVuIHVzZWQgYSBzeW50aGV0aWMgZXBvY2gnKQogICAgICAgICAgICBlbHNlOgogICAgICAgICAgICAgICAgcmVxdWlyZShkLmdldCgnYm9vdF9wcm9ncmVzc19jbG9ja19maXh0dXJlJyksIG5hbWUrJzogY2xvY2sgZml4dHVyZSBub3QgZGlzY2xvc2VkJykKICAgICAgICBlbHNlOgogICAgICAgICAgICByZXF1aXJlKGRbJ2Jvb3RfcHJvZ3Jlc3MnXVsnZW5hYmxlZCddID09IDAsIG5hbWUrJzogZGlhZ25vc3RpYyB1bmV4cGVjdGVkbHkgYWN0aXZlJykKICAgICAgICBpZiBuYW1lIGluICgnZmluYWwtbGl2ZScsJ2ZpbmFsLW9mZicsJ2ZpbmFsLXVzZXJsYW5kJywnZmluYWwtdXNlcmxhbmQtaGVhZGxlc3MnKToKICAgICAgICAgICAgcmVxdWlyZShkWydvd25lcl9yb290X2JpbmRpbmdfYXVkaXQnXVsnYm9vdF9yb290X2FjY2VwdGVkJ10gYW5kIGRbJ29yaWdpbmFsX2FtZmlfdGFibGVfb3duZXJfb2JzZXJ2ZWQnXSBhbmQKICAgICAgICAgICAgICAgICAgICBkWyduYXRpdmVfdmlydGlvX2ludGVncml0eSddWydfbmF0aXZlX3ZpcnRpb19pbnRlZ3JpdHlfZmFpbHVyZXMnXSA9PSAwLCBuYW1lKyc6IHJvb3QvQU1GSS9pbnRlZ3JpdHknKQogICAgICAgICAgICByZXF1aXJlKGRbJ3NjcmF0Y2hfZGF0YSddWydpbnB1dCddWydzaGEyNTYnXSA9PSByWydkYXRhX3NlZWRfc2hhMjU2J10sIG5hbWUrJzogd3JvbmcgRGF0YSBmaXh0dXJlJykKICAgIGVudHJ5ID0gcmVzdWx0c1snZmluYWwtb2ZmJ11bJ2ZvbGxvd2VkX3VzZXJfZW50cnknXQogICAgcmVxdWlyZShlbnRyeVsnb2JzZXJ2ZWQnXSBhbmQgaW50KGVudHJ5Wydwc3RhdGUnXSwxNikmMzEgPT0gMCwgJ09yaWdpbmFsIGR5bGQgRUwwIG1pc3Npbmcgd2l0aCBkaWFnbm9zdGljcyBvZmYnKQogICAgIyBSZWNvcmQgdGhlIGFjdHVhbCBkZWVwZXIgcmVzdWx0LCBuZXZlciByZXF1aXJlL2NsYWltIGEgZGVza3RvcCBmcm9tIGEgcHJvY2VzcyB0YWJsZS4KICAgIHByb2Nlc3NlcyA9IHJlc3VsdHNbJ2ZpbmFsLXVzZXJsYW5kJ10uZ2V0KCdwcm9jZXNzX2xpc3QnKSBvciBbXQogICAgbmFtZXMgPSB7cFsnbmFtZSddIGZvciBwIGluIHByb2Nlc3Nlc30KICAgIHJlYnVpbGQgPSBsb2FkKEJBU0UvJ3JlYnVpbGQtZXF1aXZhbGVuY2UuanNvbicpCiAgICByZXF1aXJlKHJlYnVpbGRbJ3Bhc3NlZCddIGFuZCByZWJ1aWxkWydxdWFsaWZpZWRfc2hhMjU2J10gPT0gclsnY2FuZGlkYXRlX3NoYTI1NiddLCAnUmVidWlsZCBldmlkZW5jZSBtaXNtYXRjaCcpCiAgICBleGNlcHRpb24gPSBsb2FkKEJBU0UvJ2ZpbmFsLXNwcmluZ2JvYXJkLWV4Y2VwdGlvbi9nZGItc3RvcC5qc29uJykKICAgIHN5bWJvbHMgPSBsb2FkKEJBU0UvJ3NwcmluZ2JvYXJkLWV4Y2VwdGlvbi1zeW1ib2xzLmpzb24nKQogICAgcmVxdWlyZShleGNlcHRpb25bJ2tlcm5lbF9zaGEyNTYnXSA9PSByZWJ1aWxkWydyZWJ1aWx0X3NoYTI1NiddIGFuZAogICAgICAgICAgICBleGNlcHRpb25bJ3N0b3Bfc3ltYm9sJ10gPT0gJ19leGNlcHRpb25fdHJpYWdlJyBhbmQgbm90IGV4Y2VwdGlvblsnYm91bmRlZF90aW1lb3V0X2ludGVycnVwdGVkJ10gYW5kCiAgICAgICAgICAgIGFueShlWydtYXRjaGVkJ10gYW5kIGVbJ3Byb2Nlc3MnXVsnbmFtZSddID09ICdTcHJpbmdCb2FyZCcgZm9yIGUgaW4gZXhjZXB0aW9uWydlbnRyeV9wcm9jZXNzX2V2ZW50cyddKSwKICAgICAgICAgICAgJ01pc3NpbmcgYWN0dWFsIFNwcmluZ0JvYXJkIGV4Y2VwdGlvbicpCiAgICByZXF1aXJlKHN5bWJvbHNbJ2xvY2FsX3N5bWJvbHNfdXVpZF9tYXRjaGVzJ10gYW5kIHN5bWJvbHNbJ2FjdHVhbF9leGNlcHRpb24nXSA9PSAnRVhDX0JSRUFLUE9JTlQnIGFuZAogICAgICAgICAgICBzeW1ib2xzWydzdGF0aWNfb3JpZ2luYWxfYXNzZXJ0aW9uJ11bJ3RleHQnXSA9PSAnZmFpbGVkIHRvIGZpbmQgdGhlIG1haW4gQ0FEaXNwbGF5JyBhbmQKICAgICAgICAgICAgbm90IHN5bWJvbHNbJ29yaWdpbmFsX2ZpbGVzX21vZGlmaWVkJ10sICdFeGNlcHRpb24gYXR0cmlidXRpb24gZmFpbGVkJykKICAgIG9sZCA9IGxvYWQoUk9PVC8nYnVpbGQveG51LXByZWxpbmsvbmF0aXZlLW93bmVyLXN0YWdlNS1jYW5kaWRhdGUuanNvbicpCiAgICBuZXcgPSBsb2FkKFBhdGgoc3RyKFJPT1QvclsnY2FuZGlkYXRlJ10pLnJlcGxhY2UoJy5tYWNobycsJy5qc29uJykpKQogICAgcmVxdWlyZShvbGRbJ2NvbXBvbmVudHMnXSA9PSBuZXdbJ2NvbXBvbmVudHMnXSBhbmQgb2xkWydvcmlnaW5hbF9leGVjdXRhYmxlX3NoYTI1NiddID09IG5ld1snb3JpZ2luYWxfZXhlY3V0YWJsZV9zaGEyNTYnXSwgJ09yaWdpbmFsIGV4ZWN1dGFibGUgY29tcG9uZW50cyBjaGFuZ2VkJykKICAgIHBpeGVscyA9IGxvYWQoQkFTRS8nbGl2ZS1waXhlbHMuanNvbicpCiAgICByZXF1aXJlKHBpeGVsc1snY29uc29sZV92aXNpYmxlX2FmdGVyX3JlYmluZCddIGFuZCBwaXhlbHNbJ2NvbnNvbGVfdGFpbF93aGl0ZV9waXhlbHMnXSA+IDEwMDAgYW5kCiAgICAgICAgICAgIHBpeGVsc1snZmluYWxfY29uc29sZV90YWlsX2VxdWFsc19saXZlJ10gYW5kIHBpeGVsc1snZmluYWxfY29uc29sZV90YWlsX3doaXRlX3BpeGVscyddID4gMTAwMCwKICAgICAgICAgICAgJ0NvbnNvbGUgZXJhc2VkIGJ5IGxhdGVyIGluaXRpYWxpemF0aW9uJykKICAgIGRhdGEgPSBsb2FkKEJBU0UvJ2RhdGEtcHJvdmlzaW9uLmpzb24nKQogICAgcmVxdWlyZShkYXRhWydvcmlnaW5hbF9maWxlX3N5bWxpbmtfaW52ZW50b3J5X3VuY2hhbmdlZCddIGFuZCBub3QgZGF0YVsnYWRkZWRfa2V5c19vcl91c2VyX3JlY29yZHMnXSBhbmQKICAgICAgICAgICAgZGF0YVsnZml4dHVyZV9zaGEyNTYnXSA9PSByWydkYXRhX3NlZWRfc2hhMjU2J10sICdEYXRhIHByZXBhcmF0aW9uIGNoYW5nZWQgc291cmNlIGNvbnRlbnRzJykKICAgIGZvciBuYW1lLCBjb3VudCBpbiBbKCdyZW5kZXJlci1leGVjJywxMCksKCdyZW5kZXJlci11ZnMnLDI4KV06CiAgICAgICAgZCA9IGxvYWQoQkFTRS9uYW1lLydyZXBvcnQuanNvbicpCiAgICAgICAgcmVxdWlyZShsZW4oZFsnbWF0Y2hlZF9saW5lcyddKSA9PSBjb3VudCBhbmQgZFsncmVuZGVyZXJfYnl0ZXMnXSA8PSAyNjA4IGFuZAogICAgICAgICAgICAgICAgbm90IGRbJ2hhcmR3YXJlX29yX3hudV9ib290X3F1YWxpZmllZCddLCAnUGFuaWMgc2NyZWVuIGluY29tcGxldGUnKQogICAgYXJncy5vdXRwdXQud3JpdGVfdGV4dChqc29uLmR1bXBzKGRpY3QoCiAgICAgICAgZGlhZ25vc3RpY19iYXRjaF9vZmZsaW5lX2NvbXBsZXRlPVRydWUsIHJlcXVpcmVkX2NoZWNrc19yZW1haW5pbmdfaW5fdGhpc19iYXRjaD1bXSwKICAgICAgICByZWxlYXNlX3NoYTI1Nj1zaGEoYXJncy5yZWxlYXNlKSwgaW1hZ2Vfc2hhMjU2PXJbJ2ltYWdlX3NoYTI1NiddLAogICAgICAgIG5vcm1hbF9jb3VudGVyX2xpbWl0X3NlY29uZHM9cmVzdWx0c1snZmluYWwtbGl2ZSddWydib290X3Byb2dyZXNzJ11bJ3NlY29uZHMnXSwKICAgICAgICB1cHBlcl91c2VybGFuZF9wcm9jZXNzX2NvdW50PWxlbihwcm9jZXNzZXMpLAogICAgICAgIGhlYWRsZXNzX3VzZXJsYW5kX3Byb2Nlc3NfY291bnQ9bGVuKHJlc3VsdHNbJ2ZpbmFsLXVzZXJsYW5kLWhlYWRsZXNzJ10uZ2V0KCdwcm9jZXNzX2xpc3QnKSBvciBbXSksIHNwcmluZ2JvYXJkX2FsaXZlX2F0X2ZpbmFsX3NhbXBsZT0nU3ByaW5nQm9hcmQnIGluIG5hbWVzLAogICAgICAgIHNwcmluZ2JvYXJkX2V4ZWN1dGlvbl9vYnNlcnZlZF9pbl9mb3JlbnNpY19ydW49VHJ1ZSwKICAgICAgICBzcHJpbmdib2FyZF9kaXNwbGF5X2luaXRpYWxpemF0aW9uX2V4Y2VwdGlvbj0nZmFpbGVkIHRvIGZpbmQgdGhlIG1haW4gQ0FEaXNwbGF5JywKICAgICAgICB1cHBlcl91c2VybGFuZF91c2VzX2V4cGxpY2l0X29mZmxpbmVfdm1tPVRydWUsCiAgICAgICAgaGFyZHdhcmVfdGVzdGVkPUZhbHNlLCBib290X3NlbnQ9RmFsc2UsIGRldmljZV9hY3Rpb25fYXV0aG9yaXplZD1GYWxzZSwKICAgICAgICBjcHVfaGFyZHdhcmVfNGtfcXVhbGlmaWVkPUZhbHNlLCBncHVfaGFyZHdhcmVfNGtfcXVhbGlmaWVkPUZhbHNlLAogICAgICAgIGZ1bmN0aW9uYWxfaXBhZG9zX3VpX3F1YWxpZmllZD1GYWxzZSwgYWxsX2hhcmR3YXJlX2NoZWNrc19jb21wbGV0ZT1GYWxzZSwKICAgICAgICBsaW1pdGF0aW9uPSdJUlEtb2ZmL0NQVSBoYXJkIGxvY2sgY2FuIHN0b3Agc29mdHdhcmUgcmVmcmVzaCBhbmQgdGltZW91dDsgcGh5c2ljYWwgVUZTL0dQVS9kaXNwbGF5IHJlcXVpcmUgaGFyZHdhcmUgZXZpZGVuY2UuJwogICAgKSwgaW5kZW50PTIpKydcbicpCiAgICBwcmludCgnUEFTUzogYm91bmRlZCBwcm9ncmVzcyByZWxlYXNlIHF1YWxpZmllZCBvZmZsaW5lOyBubyBkZXZpY2Ugb3BlcmF0aW9uIG9yIGNvbXBsZXRlLWlQYWRPUyBjbGFpbScpCgoKaWYgX19uYW1lX18gPT0gJ19fbWFpbl9fJzoKICAgIG1haW4oKQo=
+#!/usr/bin/env python3
+"""Close out one bounded diagnostic release; never operates the device.
+
+The scope is progress/timeout instrumentation plus retained upper-userland
+regression evidence. It is not an all-hardware, GPU, or iPadOS readiness gate.
+"""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import shutil
+import subprocess
+
+ROOT = Path(__file__).resolve().parents[1]
+BASE = ROOT / 'build/ufs-root-diagnostics/progress'
+TRUST = '7416ca4f8377146626bb284e2133c76bee6cb4e3ee0af5d648b186235a7323a7'
+
+
+def require(value, reason):
+    if not value:
+        raise ValueError(reason)
+
+
+def load(path):
+    return json.loads(path.read_text())
+
+
+def sha(path):
+    with path.open('rb') as f:
+        return hashlib.file_digest(f, 'sha256').hexdigest()
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--release', type=Path, default=BASE/'release.json')
+    p.add_argument('--output', type=Path, default=BASE/'decision.json')
+    args = p.parse_args()
+    args.output.parent.mkdir(parents=True, exist_ok=True)
+    args.output.unlink(missing_ok=True)
+    r = load(args.release)
+    for field in ('source_sha256', 'evidence_sha256'):
+        for name, digest in r[field].items():
+            require(sha(ROOT/name) == digest, 'Changed '+field+': '+name)
+    require(sha(ROOT/r['candidate']) == r['candidate_sha256'], 'Candidate changed')
+    require(sha(ROOT/r['image']) == r['image_sha256'], 'Boot image changed')
+    require(subprocess.check_output(['git','-C',str(ROOT/'drivers/ShengUfs'),'rev-parse','HEAD'],text=True).strip()
+            == r['native_ufs_commit'], 'UFS revision changed')
+    package = load(BASE/'package-audit/report.json')
+    for name in ('candidate_sha256','image_sha256','data_seed_sha256','embedded_kernel_sha256'):
+        require(package[name] == r[name], 'Package mismatch: '+name)
+    require(package['original_trust_cache_sha256'] == TRUST and
+            package['patch_reproduction'] == 'byte-for-byte match', 'Original trust/renderer mismatch')
+    require(package['boot_args'][-2:] == ['boot-progress=1','-apfs_shared_datavolume'], 'Missing diagnostic/Data arguments')
+    require(load(BASE/'host/report.json')['passed'] and load(BASE/'code/report.json')['passed'], 'Host/code checks failed')
+    build = load(ROOT/'build/boot-progress/build-report.json')
+    require(build['source_sha256'] == sha(ROOT/'kits/sheng/BootProgress.c') and
+            build['core_sha256'] == sha(ROOT/'kits/sheng/BootProgressCore.h'), 'Stale diagnostic build')
+    for name, digest in load(BASE/'code/report.json')['objects'].items():
+        require(sha(ROOT/name) == digest, 'Changed compiled object: '+name)
+    results = {}
+    for name in ('final-live','final-idle','final-limit','final-off','final-userland','final-userland-headless'):
+        d = load(BASE/name/'gdb-stop.json'); results[name] = d
+        require(d['kernel_sha256'] == r['candidate_sha256'] and d['native_4k_mmu_observed'], name+': candidate/native4K mismatch')
+        require(d['trust_cache_bundle_sha256'] == TRUST, name+': changed trust cache')
+        require(d['offline_qemu_vmm_present_declared'] == name.startswith('final-userland'), name+': VMM scope mismatch')
+        require(d['qemu_accelerator'] == ('hvf' if name.startswith('final-userland') else 'tcg'), name+': accelerator mismatch')
+        if name in ('final-live','final-idle','final-limit'):
+            b = d['boot_progress']; reason = 1 if name == 'final-idle' else 2
+            require(b['enabled'] == 1 and b['bound'] == 1 and b['frozen'] == 1 and b['reason'] == reason,
+                    name+': missing actual frozen checkpoint')
+            require(d['stop_symbol'] == '_boot_progress_stop_checkpoint', name+': wrong stop')
+            if name == 'final-live':
+                require(b['seconds'] >= 120 and b['irqs'] > 100 and b['monitor_ticks'] > 10 and b['verified'] > 1000 and
+                        b['failures'] == 0 and b['log_lines'] > 10, 'Continuous real-counter run incomplete')
+                require(not d.get('boot_progress_clock_fixture'), 'Real-counter run used a synthetic epoch')
+            else:
+                require(d.get('boot_progress_clock_fixture'), name+': clock fixture not disclosed')
+        else:
+            require(d['boot_progress']['enabled'] == 0, name+': diagnostic unexpectedly active')
+        if name in ('final-live','final-off','final-userland','final-userland-headless'):
+            require(d['owner_root_binding_audit']['boot_root_accepted'] and d['original_amfi_table_owner_observed'] and
+                    d['native_virtio_integrity']['_native_virtio_integrity_failures'] == 0, name+': root/AMFI/integrity')
+            require(d['scratch_data']['input']['sha256'] == r['data_seed_sha256'], name+': wrong Data fixture')
+    entry = results['final-off']['followed_user_entry']
+    require(entry['observed'] and int(entry['pstate'],16)&31 == 0, 'Original dyld EL0 missing with diagnostics off')
+    # Record the actual deeper result, never require/claim a desktop from a process table.
+    processes = results['final-userland'].get('process_list') or []
+    names = {p['name'] for p in processes}
+    rebuild = load(BASE/'rebuild-equivalence.json')
+    require(rebuild['passed'] and rebuild['qualified_sha256'] == r['candidate_sha256'], 'Rebuild evidence mismatch')
+    exception = load(BASE/'final-springboard-exception/gdb-stop.json')
+    symbols = load(BASE/'springboard-exception-symbols.json')
+    require(exception['kernel_sha256'] == rebuild['rebuilt_sha256'] and
+            exception['stop_symbol'] == '_exception_triage' and not exception['bounded_timeout_interrupted'] and
+            any(e['matched'] and e['process']['name'] == 'SpringBoard' for e in exception['entry_process_events']),
+            'Missing actual SpringBoard exception')
+    require(symbols['local_symbols_uuid_matches'] and symbols['actual_exception'] == 'EXC_BREAKPOINT' and
+            symbols['static_original_assertion']['text'] == 'failed to find the main CADisplay' and
+            not symbols['original_files_modified'], 'Exception attribution failed')
+    old = load(ROOT/'build/xnu-prelink/native-owner-stage5-candidate.json')
+    new = load(Path(str(ROOT/r['candidate']).replace('.macho','.json')))
+    require(old['components'] == new['components'] and old['original_executable_sha256'] == new['original_executable_sha256'], 'Original executable components changed')
+    pixels = load(BASE/'live-pixels.json')
+    require(pixels['console_visible_after_rebind'] and pixels['console_tail_white_pixels'] > 1000 and
+            pixels['final_console_tail_equals_live'] and pixels['final_console_tail_white_pixels'] > 1000,
+            'Console erased by later initialization')
+    data = load(BASE/'data-provision.json')
+    require(data['original_file_symlink_inventory_unchanged'] and not data['added_keys_or_user_records'] and
+            data['fixture_sha256'] == r['data_seed_sha256'], 'Data preparation changed source contents')
+    for name, count in [('renderer-exec',10),('renderer-ufs',28)]:
+        d = load(BASE/name/'report.json')
+        require(len(d['matched_lines']) == count and d['renderer_bytes'] <= 2608 and
+                not d['hardware_or_xnu_boot_qualified'], 'Panic screen incomplete')
+    args.output.write_text(json.dumps(dict(
+        diagnostic_batch_offline_complete=True, required_checks_remaining_in_this_batch=[],
+        release_sha256=sha(args.release), image_sha256=r['image_sha256'],
+        normal_counter_limit_seconds=results['final-live']['boot_progress']['seconds'],
+        upper_userland_process_count=len(processes),
+        headless_userland_process_count=len(results['final-userland-headless'].get('process_list') or []), springboard_alive_at_final_sample='SpringBoard' in names,
+        springboard_execution_observed_in_forensic_run=True,
+        springboard_display_initialization_exception='failed to find the main CADisplay',
+        upper_userland_uses_explicit_offline_vmm=True,
+        hardware_tested=False, boot_sent=False, device_action_authorized=False,
+        cpu_hardware_4k_qualified=False, gpu_hardware_4k_qualified=False,
+        functional_ipados_ui_qualified=False, all_hardware_checks_complete=False,
+        limitation='IRQ-off/CPU hard lock can stop software refresh and timeout; physical UFS/GPU/display require hardware evidence.'
+    ), indent=2)+'\n')
+    print('PASS: bounded progress release qualified offline; no device operation or complete-iPadOS claim')
+
+
+if __name__ == '__main__':
+    main()

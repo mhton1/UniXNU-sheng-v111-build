@@ -1,1 +1,200 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJIb3N0IGNoZWNrcyBmb3IgdGhlIHRyYWNlIEFCSSBib3VuZHMsIHRoZSBsYXRlbmN5IHN0b3JlIGFuZCB0aGUgZGVjb2RlcnMuIiIiCmltcG9ydCBpbXBvcnRsaWIudXRpbApmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKaW1wb3J0IHN0cnVjdAppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgdGVtcGZpbGUKaW1wb3J0IHVuaXR0ZXN0CnNwZWMgPSBpbXBvcnRsaWIudXRpbC5zcGVjX2Zyb21fZmlsZV9sb2NhdGlvbigndHJhY2UnLCBQYXRoKF9fZmlsZV9fKS53aXRoX25hbWUoJ2RlY29kZS1ncHUtdHJhY2UucHknKSkKdHJhY2UgPSBpbXBvcnRsaWIudXRpbC5tb2R1bGVfZnJvbV9zcGVjKHNwZWMpOyBzcGVjLmxvYWRlci5leGVjX21vZHVsZSh0cmFjZSkKCmNsYXNzIFRyYWNlVGVzdHModW5pdHRlc3QuVGVzdENhc2UpOgogICAgZGVmIHRlc3Rfa2VybmVsX3N0b3JlX2FuZF9hYmlfY29waWVzKHNlbGYpOgogICAgICAgIHJvb3QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQogICAgICAgIGlmIG5vdCAocm9vdCAvICdkcml2ZXJzL0FkcmVubzc0MCcpLmlzX2RpcigpOgogICAgICAgICAgICByb290ID0gcm9vdC5wYXJlbnQgLyAnVW5pWE5VJwogICAgICAgIGRyaXZlciA9IHJvb3QgLyAnZHJpdmVycy9BZHJlbm83NDAnCiAgICAgICAgZm9yIG90aGVyIGluICgnR29wRnJhbWVidWZmZXInLCAnQWRyZW5vTWV0YWwnKToKICAgICAgICAgICAgc2VsZi5hc3NlcnRFcXVhbCgoZHJpdmVyIC8gJ05hdGl2ZUdwdVRyYWNlLmgnKS5yZWFkX2J5dGVzKCksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKHJvb3QgLyAnZHJpdmVycycgLyBvdGhlciAvICdOYXRpdmVHcHVUcmFjZS5oJykucmVhZF9ieXRlcygpKQogICAgICAgIHdpdGggdGVtcGZpbGUuVGVtcG9yYXJ5RGlyZWN0b3J5KCkgYXMgZGlyZWN0b3J5OgogICAgICAgICAgICBleGUgPSBzdHIoUGF0aChkaXJlY3RvcnkpIC8gJ3N0b3JlJykKICAgICAgICAgICAgc3VicHJvY2Vzcy5ydW4oWyd4Y3J1bicsJ2NsYW5nKysnLCctc3RkPWMrKzE3JywnLU8xJywnLWcnLCctZnNhbml0aXplPWFkZHJlc3MsdW5kZWZpbmVkJywKICAgICAgICAgICAgICAgICAgICAgICAgICAgICctcHRocmVhZCcsc3RyKGRyaXZlciAvICdOYXRpdmVHcHVUcmFjZVRlc3QuY3BwJyksJy1vJyxleGVdLGNoZWNrPVRydWUpCiAgICAgICAgICAgIHN1YnByb2Nlc3MucnVuKFtleGVdLGNoZWNrPVRydWUpCgogICAgZGVmIHRlc3RfcHJvYmxlbV90ZXh0KHNlbGYpOgogICAgICAgIHRleHQ9YiduYXRpdmUtbWV0YWw6IGxpYnJhcnkgcmVmdXNlZDogY29tcGlsZXIgbWlzc2luZycKICAgICAgICByYXc9dHJhY2UuUkVDT1JELnBhY2soMSw1LDY1LDc3LDAsKnN0cnVjdC51bnBhY2soJzwxMVEnLHRleHQubGp1c3QoODgsYidcMCcpKSkKICAgICAgICBoZWFkPXRyYWNlLkhFQURFUi5wYWNrKDB4MzE1NDUwNDcsMSwxMjAsMSwxLDApCiAgICAgICAgXyxyb3dzPXRyYWNlLnJlY29yZHMoaGVhZCtyYXcpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbCgocm93c1swXVsnbmFtZSddLHJvd3NbMF1bJ3RleHQnXSksKCdwcm9ibGVtJyx0ZXh0LmRlY29kZSgpKSkKCiAgICBkZWYgdGVzdF9sYXRlbmN5X3N0b3JlX2FuZF9kZWNvZGVyKHNlbGYpOgogICAgICAgIHJvb3Q9UGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0KICAgICAgICBzb3VyY2U9cm9vdC8ncGFja2FnZS9Cb290TGF0ZW5jeVN0b3JlVGVzdHMuY3BwJwogICAgICAgIGlmIG5vdCBzb3VyY2UuZXhpc3RzKCk6c291cmNlPXJvb3QvJ2tpdHMvc2hlbmcvQm9vdExhdGVuY3lTdG9yZVRlc3RzLmNwcCcKICAgICAgICB3aXRoIHRlbXBmaWxlLlRlbXBvcmFyeURpcmVjdG9yeSgpIGFzIGRpcmVjdG9yeToKICAgICAgICAgICAgZXhlPXN0cihQYXRoKGRpcmVjdG9yeSkvJ2xhdGVuY3knKQogICAgICAgICAgICBzdWJwcm9jZXNzLnJ1bihbJ3hjcnVuJywnY2xhbmcrKycsJy1zdGQ9YysrMTcnLCctTzEnLCctZycsJy1XYWxsJywnLVdleHRyYScsJy1XZXJyb3InLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgJy1mc2FuaXRpemU9YWRkcmVzcyx1bmRlZmluZWQnLCctcHRocmVhZCcsc3RyKHNvdXJjZSksJy1vJyxleGVdLGNoZWNrPVRydWUpCiAgICAgICAgICAgIHN1YnByb2Nlc3MucnVuKFtleGVdLGNoZWNrPVRydWUpCiAgICAgICAgcmF3PXN0cnVjdC5wYWNrKCc8NEknLDB4MzE1NDQxNGMsMSwxLDApK3RyYWNlLkxBVEVOQ1lfUkVDT1JELnBhY2soOTksMTIzLDM1LDYxLDQ1NiwweDFlMDIwMDAwMCwweDFlMjIwMDAwMCw3LDgsOSkKICAgICAgICBoZWFkLHJvd3M9dHJhY2UubGF0ZW5jeV9yZWNvcmRzKHJhdykKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKGhlYWRbJ2tlcHQnXSwxKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwocm93c1swXVsnZmllbGRzJ11bJ3N0YXJ0J10sMHgxZTAyMDAwMDApCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChyb3dzWzBdWyduYW1lJ10sJ3VubmVzdCcpCiAgICAgICAgd2l0aCBzZWxmLmFzc2VydFJhaXNlcyhWYWx1ZUVycm9yKTp0cmFjZS5sYXRlbmN5X3JlY29yZHMocmF3WzotMV0pCiAgICAgICAgd2l0aCBzZWxmLmFzc2VydFJhaXNlcyhWYWx1ZUVycm9yKTp0cmFjZS5sYXRlbmN5X3JlY29yZHMoYicnKQoKICAgIGRlZiB0ZXN0X2ZhdWx0X3Vud2luZChzZWxmKToKICAgICAgICByb290PVBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdCiAgICAgICAgcGFja2FnZT1yb290LydwYWNrYWdlJwogICAgICAgIGlmIG5vdCBwYWNrYWdlLmV4aXN0cygpOnBhY2thZ2U9cm9vdC8na2l0cy9zaGVuZycKICAgICAgICB3aXRoIHRlbXBmaWxlLlRlbXBvcmFyeURpcmVjdG9yeSgpIGFzIGRpcmVjdG9yeToKICAgICAgICAgICAgdW53aW5kPXN0cihQYXRoKGRpcmVjdG9yeSkvJ3Vud2luZCcpCiAgICAgICAgICAgIHN1YnByb2Nlc3MucnVuKFsneGNydW4nLCdjbGFuZycsJy1zdGQ9YzExJywnLVdhbGwnLCctV2V4dHJhJywnLVdlcnJvcicsJy1mc2FuaXRpemU9YWRkcmVzcyx1bmRlZmluZWQnLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3RyKHBhY2thZ2UvJ0Jvb3RMYXRlbmN5VW53aW5kVGVzdHMuYycpLCctbycsdW53aW5kXSxjaGVjaz1UcnVlKQogICAgICAgICAgICBzdWJwcm9jZXNzLnJ1bihbdW53aW5kXSxjaGVjaz1UcnVlKQoKICAgIGRlZiB0ZXN0X2NvdW50ZXJfcGxhbl9tYXRjaGVzX3Bpbm5lZF9tZXNhKHNlbGYpOgogICAgICAgIGltcG9ydCByZSx4bWwuZXRyZWUuRWxlbWVudFRyZWUgYXMgRVQKICAgICAgICByb290PVBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdCiAgICAgICAgaWYgbm90IChyb290Lydkcml2ZXJzL0FkcmVubzc0MCcpLmV4aXN0cygpOnJvb3Q9cm9vdC5wYXJlbnQvJ1VuaVhOVScKICAgICAgICBjYW5kaWRhdGVzPVtyb290LycuY2FjaGUvbWVzYS13b3JrJywqcm9vdC5nbG9iKCdvdXQvc2hlbmcvKi8qL3RyZWUvLmNhY2hlL21lc2Etd29yaycpXQogICAgICAgIG1lc2E9bmV4dCgocCBmb3IgcCBpbiBjYW5kaWRhdGVzIGlmIHAuaXNfZGlyKCkpLE5vbmUpCiAgICAgICAgaWYgbWVzYSBpcyBOb25lOnNlbGYuc2tpcFRlc3QoJ3Bpbm5lZCBNZXNhIHNvdXJjZXMgYXJlIG5vdCBwcmVwYXJlZCcpCiAgICAgICAgeG1sPUVULnBhcnNlKG1lc2EvJ3NyYy9mcmVlZHJlbm8vcmVnaXN0ZXJzL2FkcmVuby9hNnh4LnhtbCcpCiAgICAgICAgdmFsdWVzPXtlLmdldCgnbmFtZScpOmludChlLmdldCgndmFsdWUnKSwwKSBmb3IgZSBpbiBFVC5wYXJzZShtZXNhLydzcmMvZnJlZWRyZW5vL3JlZ2lzdGVycy9hZHJlbm8vYTd4eF9wZXJmY250cnMueG1sJykuaXRlcigpIGlmIGUudGFnLmVuZHN3aXRoKCd2YWx1ZScpIGFuZCBlLmdldCgnbmFtZScpIGFuZCBlLmdldCgndmFsdWUnKX0KICAgICAgICBkZWYgcmVnaXN0ZXIobmFtZSk6CiAgICAgICAgICAgIGNob2ljZXM9W2UgZm9yIGUgaW4geG1sLml0ZXIoKSBpZiBlLmdldCgnbmFtZScpPT1uYW1lIGFuZCAobm90IGUuZ2V0KCd2YXJpYW50cycpIG9yICdBN1hYJyBpbiBlLmdldCgndmFyaWFudHMnKSldCiAgICAgICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwobGVuKGNob2ljZXMpLDEsbmFtZSkKICAgICAgICAgICAgcmV0dXJuIGludChjaG9pY2VzWzBdLmdldCgnb2Zmc2V0JyksMCksaW50KGNob2ljZXNbMF0uZ2V0KCdzdHJpZGUnLCcxJyksMCkKICAgICAgICBncm91cHM9WygnQ1BfUEVSRkNUUl9DUF9TRUwnLCdSQkJNX1BFUkZDVFJfQ1AnLDEzLFsnQ1BfQUxXQVlTX0NPVU5UJ10pLAogICAgICAgICAgICAgICAgKCdVQ0hFX1BFUkZDVFJfVUNIRV9TRUwnLCdSQkJNX1BFUkZDVFJfVUNIRScsNixbJ1VDSEVfU1RBTExfQ1lDTEVTX0FSQklURVInLCdVQ0hFX1ZCSUZfTEFURU5DWV9DWUNMRVMnLCdVQ0hFX1ZCSUZfTEFURU5DWV9TQU1QTEVTJywnVUNIRV9WQklGX1JFQURfQkVBVFNfVFAnLCdVQ0hFX1ZCSUZfUkVBRF9CRUFUU19TUCcsJ1VDSEVfUkVBRF9SRVFVRVNUU19UUCddKSwKICAgICAgICAgICAgICAgICgnVFBMMV9QRVJGQ1RSX1RQX1NFTCcsJ1JCQk1fUEVSRkNUUl9UUCcsOSxbJ1RQX0JVU1lfQ1lDTEVTJywnVFBfTDFfQ0FDSEVMSU5FX1JFUVVFU1RTJywnVFBfTDFfQ0FDSEVMSU5FX01JU1NFUyddKSwKICAgICAgICAgICAgICAgICgnU1BfUEVSRkNUUl9TUF9TRUwnLCdSQkJNX1BFUkZDVFJfU1AnLDE3LFsnU1BfQlVTWV9DWUNMRVMnLCdTUF9BTFVfV09SS0lOR19DWUNMRVMnLCdTUF9TVEFMTF9DWUNMRVNfVFAnLCdTUF9GU19TVEFHRV9GVUxMX0FMVV9JTlNUUlVDVElPTlMnLCdTUF9JQ0wxX1JFUVVFU1RTJywnU1BfSUNMMV9NSVNTRVMnLCdTUF9QSVhFTFMnXSksCiAgICAgICAgICAgICAgICAoJ1JCX1BFUkZDVFJfQ01QX1NFTCcsJ1JCQk1fUEVSRkNUUl9DTVAnLDIsWydDTVBERUNNUF9WQklGX1JFQURfREFUQScsJ0NNUERFQ01QX1ZCSUZfV1JJVEVfREFUQSddKV0KICAgICAgICBleHBlY3RlZD1bXQogICAgICAgIGZvciBzZWxlY3QsY291bnRlcixzdGFydCxuYW1lcyBpbiBncm91cHM6CiAgICAgICAgICAgIHNlbCxzZWxfc3RyaWRlPXJlZ2lzdGVyKHNlbGVjdCk7bG93LHN0cmlkZT1yZWdpc3Rlcihjb3VudGVyKQogICAgICAgICAgICBleHBlY3RlZC5leHRlbmQoKHNlbCsoc3RhcnQraSkqc2VsX3N0cmlkZSx2YWx1ZXNbJ0E3WFhfUEVSRl8nK25hbWVdLGxvdysoc3RhcnQraSkqc3RyaWRlKSBmb3IgaSxuYW1lIGluIGVudW1lcmF0ZShuYW1lcykpCiAgICAgICAgaGVhZGVyPShyb290Lydkcml2ZXJzL0FkcmVubzc0MC9OYXRpdmVHcHVQZXJmQ291bnRlcnMuaCcpLnJlYWRfdGV4dCgpCiAgICAgICAgYWN0dWFsPVt0dXBsZShpbnQodiwwKSBmb3IgdiBpbiB0cmlwbGUpIGZvciB0cmlwbGUgaW4gcmUuZmluZGFsbChyJ1x7KDB4WzAtOWEtZl0rKSwoXGQrKSwoMHhbMC05YS1mXSspXH0nLGhlYWRlcildCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChhY3R1YWwsZXhwZWN0ZWQpCgogICAgZGVmIHRlc3RfY291bnRlcl9pbnRlcnZhbHNfcmVqZWN0X3ByZWVtcHRpb24oc2VsZik6CiAgICAgICAgcm93cz1bXQogICAgICAgIGRlZiBhZGQoa2luZCxmaWVsZHMpOnJvd3MuYXBwZW5kKGRpY3Qoa2luZD1raW5kLHBpZD0wLHVzPWxlbihyb3dzKSx0aHJlYWQ9MCxmaWVsZHM9ZmllbGRzKSkKICAgICAgICBmb3Igc2FtcGxlLGVwb2NoIGluICgoMSwwKSwoMiwwKSwoMywxKSk6CiAgICAgICAgICAgIGZvciBmaXJzdCBpbiByYW5nZSgwLGxlbih0cmFjZS5HUFVfQ09VTlRFUl9OQU1FUyksNCk6CiAgICAgICAgICAgICAgICBhZGQoMTcsZGljdChzYW1wbGU9c2FtcGxlLGZpcnN0PWZpcnN0LCoqeyd2JytzdHIoaSk6c2FtcGxlKjEwMCtmaXJzdCtpIGZvciBpIGluIHJhbmdlKDQpfSkpCiAgICAgICAgICAgIGFkZCgxOCxkaWN0KHNhbXBsZT1zYW1wbGUsYmVnYW5fdXM9c2FtcGxlKjEwMC0xLGVuZGVkX3VzPXNhbXBsZSoxMDAsYnVzeV90aWNrcz0xMCxmbGFncz0xIGlmIHNhbXBsZT09MSBlbHNlIDAsZXBvY2g9ZXBvY2gpKQogICAgICAgICAgICBhZGQoMTksZGljdChzYW1wbGU9c2FtcGxlLHNlbGVjdG9yX21pc21hdGNoPTAsdW5zdGFibGU9MCxyZXNldD0wLGVwb2NoX2JlZm9yZT1lcG9jaCxlcG9jaF9hZnRlcj1lcG9jaCkpCiAgICAgICAgdmFsdWVzPXRyYWNlLmxhdGVuY3lfYW5hbHlzaXMocm93cylbJ2dwdV9jb3VudGVycyddCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChbclsndmFsaWQnXSBmb3IgciBpbiB2YWx1ZXNdLFtGYWxzZSxUcnVlLEZhbHNlXSkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHZhbHVlc1sxXVsnZGVsdGEnXVsnY3BfY2xvY2tzJ10sMTAwKQogICAgICAgIHJlc3VsdD10cmFjZS5sYXRlbmN5X2FuYWx5c2lzKFtkaWN0KGtpbmQ9MjYscGlkPTUsdXM9MSx0aHJlYWQ9NyxuYW1lPSdmYXVsdF9pbWFnZV91dWlkJyx1dWlkPSdhYWJiJywKICAgICAgICAgICAgZmllbGRzPWRpY3QoZmF1bHQ9OCxpbWFnZT05LHV1aWQwPTAsdXVpZDE9MCxpbmRleD0wLHVudXNlZD0wKSksCiAgICAgICAgICAgIGRpY3Qoa2luZD0yOCxwaWQ9NSx1cz0yLHRocmVhZD03LG5hbWU9J3RocmVhZF93YWl0JyxmaWVsZHM9ZGljdChjYXB0dXJlPTEwLHN0YXRlPTEsd2FpdD0yMCxwYz0zMCxscj00MCxzd2l0Y2hlcz01MCkpXSkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHJlc3VsdFsnZmF1bHRzJ11bMF1bJ2ltYWdlcyddWzBdWyd1dWlkJ10sJ2FhYmInKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwocmVzdWx0Wyd3YWl0cyddWzBdWyd0aHJlYWRfd2FpdCddWyd3YWl0J10sMjApCgogICAgZGVmIHRlc3RfZGV0YWlsX3NjaGVtYV9hbmRfY291bnRlcnMoc2VsZik6CiAgICAgICAgcm9vdD1QYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQogICAgICAgIGlmIG5vdCAocm9vdC8nZHJpdmVycy9BZHJlbm83NDAnKS5leGlzdHMoKTpyb290PXJvb3QucGFyZW50LydVbmlYTlUnCiAgICAgICAgd2l0aCB0ZW1wZmlsZS5UZW1wb3JhcnlEaXJlY3RvcnkoKSBhcyBkaXJlY3Rvcnk6CiAgICAgICAgICAgIGZvciBuYW1lIGluICgnTmF0aXZlR3B1UGVyZkNvdW50ZXJzVGVzdC5jcHAnLCk6CiAgICAgICAgICAgICAgICBleGU9c3RyKFBhdGgoZGlyZWN0b3J5KS8ncGVyZicpCiAgICAgICAgICAgICAgICBzdWJwcm9jZXNzLnJ1bihbJ3hjcnVuJywnY2xhbmcrKycsJy1zdGQ9YysrMTcnLCctV2FsbCcsJy1XZXh0cmEnLCctV2Vycm9yJywKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAnLWZzYW5pdGl6ZT1hZGRyZXNzLHVuZGVmaW5lZCcsc3RyKHJvb3QvJ2RyaXZlcnMvQWRyZW5vNzQwJy9uYW1lKSwnLW8nLGV4ZV0sY2hlY2s9VHJ1ZSkKICAgICAgICAgICAgICAgIHN1YnByb2Nlc3MucnVuKFtleGVdLGNoZWNrPVRydWUpCiAgICAgICAgYmxvYj10cmFjZS5GUkFNRV9SRUNPUkQucGFjaygxNyw5LDEwMCwyMiwzMyw0NCwzfCgyPDwxNiksMTIzLDB4ODc2NTQzMjEsMSwwLDUwMCw3NywwKQogICAgICAgIHJvdz10cmFjZS5mcm9udGVuZF9kZXRhaWxzKGJsb2IpWzBdCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbCgocm93WydvcGVyYXRpb24nXSxyb3dbJ2tpbmQnXSxyb3dbJ3BoYXNlJ10scm93WydmdW5jdGlvbiddKSwoMjIsMywyLDB4MTg3NjU0MzIxKSkKICAgICAgICB3aXRoIHNlbGYuYXNzZXJ0UmFpc2VzKFZhbHVlRXJyb3IpOnRyYWNlLmZyb250ZW5kX2RldGFpbHMoYmxvYls6LTFdKQogICAgICAgIHdpZGU9dHJhY2UuRlJBTUVfUkVDT1JELnBhY2soMjIsMSwxMDAsOTksMCwwLDQyLDY1NTM2LDAsMCwwLDAsMCwwKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwodHJhY2UuZnJvbnRlbmRfZGV0YWlscyh3aWRlKVswXVsnYXJndW1lbnQnXSw2NTUzNikKCiAgICBkZWYgdGVzdF90dXJuaXBfZmlsdGVyc19iZWZvcmVfdHJhbnNwb3J0KHNlbGYpOgogICAgICAgIHJvb3Q9UGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0KICAgICAgICBpZiBub3QgKHJvb3QvJ3BhdGNoZXMvbWVzYScpLmV4aXN0cygpOnJvb3Q9cm9vdC5wYXJlbnQvJ1VuaVhOVScKICAgICAgICBwYXRjaD0ocm9vdC8ncGF0Y2hlcy9tZXNhL3R1cm5pcC1mcmFtZS1kaWFnbm9zdGljcy5wYXRjaCcpLnJlYWRfdGV4dCgpLnNwbGl0KCdkaWZmIC0tZ2l0JylbMV0KICAgICAgICBoZWFkZXI9J1xuJy5qb2luKGxpbmVbMTpdIGZvciBsaW5lIGluIHBhdGNoLnNwbGl0bGluZXMoKSBpZiBsaW5lLnN0YXJ0c3dpdGgoJysnKSBhbmQgbm90IGxpbmUuc3RhcnRzd2l0aCgnKysrJykpCiAgICAgICAgd2l0aCB0ZW1wZmlsZS5UZW1wb3JhcnlEaXJlY3RvcnkoKSBhcyBkaXJlY3Rvcnk6CiAgICAgICAgICAgIHNvdXJjZT1QYXRoKGRpcmVjdG9yeSkvJ3RyYW5zcG9ydC5jcHAnO2V4ZT1QYXRoKGRpcmVjdG9yeSkvJ3RyYW5zcG9ydCcKICAgICAgICAgICAgKFBhdGgoZGlyZWN0b3J5KS8ndHVfZnJhbWVfZGlhZ25vc3RpYy5oJykud3JpdGVfdGV4dChoZWFkZXIpCiAgICAgICAgICAgIHNvdXJjZS53cml0ZV90ZXh0KCcjaW5jbHVkZSA8Y2Fzc2VydD5cbiNpbmNsdWRlICJ0dV9mcmFtZV9kaWFnbm9zdGljLmgiXG4nKwogICAgICAgICAgICAgICAgJ3N0YXRpYyBpbnQgY2FsbHM7IGV4dGVybiAiQyIgYm9vbCB0dV9kYXJ3aW5fZnJhbWVfZGlhZ25vc3RpYyh1aW50MzJfdCxjb25zdCB2b2lkICosdWludDMyX3QpeysrY2FsbHM7cmV0dXJuIHRydWU7fVxuJysKICAgICAgICAgICAgICAgICdpbnQgbWFpbigpe3NldGVudigiU0hFTkdfR1BVX1RSQUNFIiwiMSIsMSk7Zm9yKGludCBpPTA7aTwxMDAwMDA7aSsrKXR1X2ZyYW1lX2V2ZW50KDM3KTthc3NlcnQoY2FsbHM9PTApOycrCiAgICAgICAgICAgICAgICAndHVfZnJhbWVfZXZlbnQoMzYpO3R1X2ZyYW1lX2V2ZW50KDM4KTt0dV9mcmFtZV9ldmVudCg0Myk7YXNzZXJ0KGNhbGxzPT0wKTt9JykKICAgICAgICAgICAgc3VicHJvY2Vzcy5ydW4oWyd4Y3J1bicsJ2NsYW5nKysnLCctc3RkPWMrKzE3JywnLVdhbGwnLCctV2V4dHJhJywnLVdlcnJvcicsJy1mc2FuaXRpemU9YWRkcmVzcyx1bmRlZmluZWQnLHN0cihzb3VyY2UpLCctbycsc3RyKGV4ZSldLGNoZWNrPVRydWUpCiAgICAgICAgICAgIHN1YnByb2Nlc3MucnVuKFtzdHIoZXhlKV0sY2hlY2s9VHJ1ZSkKCiAgICBkZWYgdGVzdF90dXJuaXBfc3dhcF90cmFjZV90cmFuc3BvcnQoc2VsZik6CiAgICAgICAgIyBUaGUgR01FTSBzd2FwIHRyYWNlIHBhdGNoOiBvbmx5IHRoZSByZW5kZXIgc2VydmVyIHNlbmRzLCBhbmQgb25seSBwYXNzZXMgKDM2KSwgdHJhbnNmZXJzICgzNykgYW5kIGF0dGFjaG1lbnRzICg0NCkuCiAgICAgICAgcm9vdD1QYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQogICAgICAgIGlmIG5vdCAocm9vdC8ncGF0Y2hlcy9tZXNhJykuZXhpc3RzKCk6cm9vdD1yb290LnBhcmVudC8nVW5pWE5VJwogICAgICAgIHBhdGNoPShyb290LydwYXRjaGVzL21lc2EvdHVybmlwLWdtZW0tc3dhcC10cmFjZS5wYXRjaCcpLnJlYWRfdGV4dCgpCiAgICAgICAgcGFydD1bcCBmb3IgcCBpbiBwYXRjaC5zcGxpdCgnZGlmZiAtLWdpdCcpIGlmIHAuc3RyaXAoKSBhbmQgJ3R1X2ZyYW1lX2RpYWdub3N0aWMuaCBiLycgaW4gcC5zcGxpdGxpbmVzKClbMF1dWzBdCiAgICAgICAgYmFzZT0ocm9vdC8ncGF0Y2hlcy9tZXNhL3R1cm5pcC1mcmFtZS1kaWFnbm9zdGljcy5wYXRjaCcpLnJlYWRfdGV4dCgpLnNwbGl0KCdkaWZmIC0tZ2l0JylbMV0KICAgICAgICBoZWFkZXI9J1xuJy5qb2luKGxpbmVbMTpdIGZvciBsaW5lIGluIGJhc2Uuc3BsaXRsaW5lcygpIGlmIGxpbmUuc3RhcnRzd2l0aCgnKycpIGFuZCBub3QgbGluZS5zdGFydHN3aXRoKCcrKysnKSkKICAgICAgICB3aXRoIHRlbXBmaWxlLlRlbXBvcmFyeURpcmVjdG9yeSgpIGFzIGRpcmVjdG9yeToKICAgICAgICAgICAgd29yaz1QYXRoKGRpcmVjdG9yeSk7KHdvcmsvJ3NyYy9mcmVlZHJlbm8vdnVsa2FuJykubWtkaXIocGFyZW50cz1UcnVlKQogICAgICAgICAgICAod29yay8nc3JjL2ZyZWVkcmVuby92dWxrYW4vdHVfZnJhbWVfZGlhZ25vc3RpYy5oJykud3JpdGVfdGV4dChoZWFkZXIrJ1xuJykKICAgICAgICAgICAgKHdvcmsvJ3N3YXAucGF0Y2gnKS53cml0ZV90ZXh0KCdkaWZmIC0tZ2l0JytwYXJ0KQogICAgICAgICAgICBzdWJwcm9jZXNzLnJ1bihbJ2dpdCcsJ2FwcGx5Jywnc3dhcC5wYXRjaCddLGN3ZD13b3JrLGNoZWNrPVRydWUpCiAgICAgICAgICAgIHNvdXJjZT13b3JrLyd0cmFuc3BvcnQuY3BwJztleGU9d29yay8ndHJhbnNwb3J0JwogICAgICAgICAgICBzb3VyY2Uud3JpdGVfdGV4dCgnI2luY2x1ZGUgPGNhc3NlcnQ+XG4jaW5jbHVkZSAic3JjL2ZyZWVkcmVuby92dWxrYW4vdHVfZnJhbWVfZGlhZ25vc3RpYy5oIlxuJysKICAgICAgICAgICAgICAgICdzdGF0aWMgaW50IGNhbGxzOyBleHRlcm4gIkMiIGJvb2wgdHVfZGFyd2luX2ZyYW1lX2RpYWdub3N0aWModWludDMyX3QsY29uc3Qgdm9pZCAqLHVpbnQzMl90KXsrK2NhbGxzO3JldHVybiB0cnVlO31cbicrCiAgICAgICAgICAgICAgICAnaW50IG1haW4oaW50IGFyZ2MsY2hhciAqKil7c2V0ZW52KCJTSEVOR19HUFVfVFJBQ0UiLCIxIiwxKTtpZihhcmdjPjEpc2V0cHJvZ25hbWUoImJhY2tib2FyZGQiKTsnKwogICAgICAgICAgICAgICAgJ3R1X2ZyYW1lX2V2ZW50KDM4KTt0dV9mcmFtZV9ldmVudCg0Myk7dHVfZnJhbWVfZXZlbnQoNDIpO2ludCBiZWZvcmU9Y2FsbHM7JysKICAgICAgICAgICAgICAgICd0dV9mcmFtZV9ldmVudCgzNik7dHVfZnJhbWVfZXZlbnQoMzcpO3R1X2ZyYW1lX2V2ZW50KDQ0KTthc3NlcnQoYmVmb3JlPT0wKTtyZXR1cm4gY2FsbHM7fScpCiAgICAgICAgICAgIHN1YnByb2Nlc3MucnVuKFsneGNydW4nLCdjbGFuZysrJywnLXN0ZD1jKysxNycsJy1XYWxsJywnLVdleHRyYScsJy1XZXJyb3InLCctV25vLXVudXNlZC1wYXJhbWV0ZXInLCctZnNhbml0aXplPWFkZHJlc3MsdW5kZWZpbmVkJyxzdHIoc291cmNlKSwnLW8nLHN0cihleGUpXSxjaGVjaz1UcnVlKQogICAgICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHN1YnByb2Nlc3MucnVuKFtzdHIoZXhlKV0pLnJldHVybmNvZGUsMCkKICAgICAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChzdWJwcm9jZXNzLnJ1bihbc3RyKGV4ZSksJ3NlcnZlciddKS5yZXR1cm5jb2RlLDMpCgogICAgZGVmIHRlc3RfcnVudGltZV9pZGxlX3N0YWdlX2ZpbHRlcihzZWxmKToKICAgICAgICBpbXBvcnQgc2h1dGlsCiAgICAgICAgcm9vdD1QYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQogICAgICAgIGlmIG5vdCAocm9vdC8nZHJpdmVycy9BZHJlbm9NZXRhbCcpLmV4aXN0cygpOnJvb3Q9cm9vdC5wYXJlbnQvJ1VuaVhOVScKICAgICAgICBjYW5kaWRhdGVzPWxpc3Qocm9vdC5nbG9iKCdvdXQvc2hlbmcvKi8qL3RyZWUvLmNhY2hlL2dwdS1yZWZlcmVuY2UvbWV0YWwydnVsa2FuJykpCiAgICAgICAgaWYgbm90IGNhbmRpZGF0ZXMgb3Igbm90IHNodXRpbC53aGljaCgncnVzdGMnKTpzZWxmLnNraXBUZXN0KCdwcmVwYXJlZCBydW50aW1lIGFuZCBydXN0YyBhcmUgcmVxdWlyZWQnKQogICAgICAgIHJlbGF0aXZlPVBhdGgoJ2NyYXRlcy9tZXRhbDJ2dWxrYW4tcnVudGltZS9zcmMvc3RhZ2VfdHJhY2UucnMnKQogICAgICAgIHBhdGNoPXJvb3QvJ2RyaXZlcnMvQWRyZW5vTWV0YWwvYnJpZGdlL3BhdGNoZXMvMDAyOS1sYXRlbmN5LXN0YWdlLXNlbGVjdGlvbi5wYXRjaCcKICAgICAgICB3aXRoIHRlbXBmaWxlLlRlbXBvcmFyeURpcmVjdG9yeSgpIGFzIGRpcmVjdG9yeToKICAgICAgICAgICAgZGlyZWN0b3J5PVBhdGgoZGlyZWN0b3J5KTtzb3VyY2U9ZGlyZWN0b3J5L3JlbGF0aXZlO3NvdXJjZS5wYXJlbnQubWtkaXIocGFyZW50cz1UcnVlKQogICAgICAgICAgICBzb3VyY2Uud3JpdGVfYnl0ZXMoKGNhbmRpZGF0ZXNbMF0vcmVsYXRpdmUpLnJlYWRfYnl0ZXMoKSkKICAgICAgICAgICAgc3VicHJvY2Vzcy5ydW4oWydnaXQnLCdpbml0JywnLXEnLHN0cihkaXJlY3RvcnkpXSxjaGVjaz1UcnVlKQogICAgICAgICAgICAjIFRoZSBwcmVwYXJlZCBzb3VyY2UgbWF5IGFscmVhZHkgY2FycnkgdGhlIHBhdGNoOyBhcHBseSBpdCBvbmx5IHRvIHRoZSBwaW5uZWQgZm9ybS4KICAgICAgICAgICAgaWYgc3VicHJvY2Vzcy5ydW4oWydnaXQnLCdhcHBseScsJy0tcmV2ZXJzZScsJy0tY2hlY2snLHN0cihwYXRjaCldLGN3ZD1kaXJlY3RvcnksY2FwdHVyZV9vdXRwdXQ9VHJ1ZSkucmV0dXJuY29kZToKICAgICAgICAgICAgICAgIHN1YnByb2Nlc3MucnVuKFsnZ2l0JywnYXBwbHknLHN0cihwYXRjaCldLGN3ZD1kaXJlY3RvcnksY2hlY2s9VHJ1ZSkKICAgICAgICAgICAgdGV4dD1zb3VyY2UucmVhZF90ZXh0KCk7YT10ZXh0LmluZGV4KCdwdWIgZm4gbm93X25hbm9zKCknKTtiPXRleHQuaW5kZXgoJy8vLyBXaGV0aGVyIHRoZSBob3N0IGFza2VkJyxhKQogICAgICAgICAgICB0ZXh0PXRleHRbOmFdKydwdWIgZm4gbm93X25hbm9zKCkgLT4gdTY0IHsxfVxuJyt0ZXh0W2I6XQogICAgICAgICAgICB0ZXh0Kz0nXG4jW2NmZyh0ZXN0KV0gbW9kIGZvY3VzIHtcbiB1c2Ugc3VwZXI6Oio7XG4gI1t0ZXN0XSBmbiBpZGxlX2Nhbm5vdF9ldmljdF9jb21tYW5kcygpIHtcbiAgc3RkOjplbnY6OnNldF92YXIoIlNIRU5HX0RJQUciLCIxIik7XG4gIGZvciBfIGluIDAuLjEwMDAwMCB7bWFyaygwLFN0YWdlOjpTY2hlZHVsZXJTbGVlcCwwKTttYXJrKDAsU3RhZ2U6OlNjaGVkdWxlclJlc3VtZWQsMSk7fVxuICBsZXQgbXV0IHJvd3M9W1N0YWdlUmVjb3JkOjpkZWZhdWx0KCk7NF07YXNzZXJ0X2VxIShyZWFkKDAsJm11dCByb3dzKS4wLDApO1xuICBtYXJrKDUsU3RhZ2U6OkNvbW1pdENhbGwsMCk7bWFyayg1LFN0YWdlOjpDb21wbGV0ZUJlZ2luLDApO21hcmsoNSxTdGFnZTo6Q29tcGxldGVFbmQsMCk7XG4gIGFzc2VydF9lcSEocmVhZCgwLCZtdXQgcm93cykuMCwzKTthc3NlcnRfZXEhKHJvd3NbMF0uaWQsNSk7XG4gfVxufVxuJwogICAgICAgICAgICBzb3VyY2Uud3JpdGVfdGV4dCh0ZXh0KTtleGU9ZGlyZWN0b3J5LydzdGFnZS10ZXN0JwogICAgICAgICAgICBzdWJwcm9jZXNzLnJ1bihbJ3J1c3RjJywnLS1lZGl0aW9uPTIwMjEnLCctLXRlc3QnLHN0cihzb3VyY2UpLCctbycsc3RyKGV4ZSldLGNoZWNrPVRydWUpCiAgICAgICAgICAgIHN1YnByb2Nlc3MucnVuKFtzdHIoZXhlKV0sY2hlY2s9VHJ1ZSkKCiAgICBkZWYgdGVzdF9mb2N1c2VkX2NhcHR1cmVfc2NoZW1hKHNlbGYpOgogICAgICAgIHZhbHVlcz1bKDM1LFs0LDB4MWUwMjAwMDAwLDB4MWUyMjAwMDAwLDEsMiwzXSksKDM2LFs0LDB8KDk8PDgpLDExLDEyLDEzLDE0XSksKDgsWzQsMCwyMSwyMiwyMywyNF0pLAogICAgICAgICAgICAgICAgKDM0LFsxMDAwMDAwLDEwMCwyMCwyMCwwLDBdKV0KICAgICAgICByYXc9c3RydWN0LnBhY2soJzw0SScsMHgzMTU0NDE0YywxMDAwMDIxLGxlbih2YWx1ZXMpLDApCiAgICAgICAgcmF3Kz1iJycuam9pbih0cmFjZS5MQVRFTkNZX1JFQ09SRC5wYWNrKGksNyxrLDYxLCp2KSBmb3IgaSwoayx2KSBpbiBlbnVtZXJhdGUodmFsdWVzKSkKICAgICAgICBoZWFkLHJvd3M9dHJhY2UubGF0ZW5jeV9yZWNvcmRzKHJhdykKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKGhlYWRbJ292ZXJ3cml0dGVuJ10sMTAwMDAwMC00OTE1MTkpCiAgICAgICAgdW5uZXN0PXRyYWNlLmxhdGVuY3lfYW5hbHlzaXMocm93cylbJ3VubmVzdHMnXVswXQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoKHVubmVzdFsnc3RhcnQnXSx1bm5lc3RbJ2tlcm5lbF9kZXB0aCddLHVubmVzdFsna2VybmVsJ11bMF0sdW5uZXN0WydmcmFtZXMnXVswXSksKDB4MWUwMjAwMDAwLDksMTEsMjEpKQogICAgICAgIHRvdWNoPXN0cnVjdC5wYWNrKCc8NEknLDB4MzE0ODQzNTQsNCw0LDApK3N0cnVjdC5wYWNrKCc8NFEnLDEwMCwyMDAsMjAwMDAwMCwyMTAwMDAwKQogICAgICAgIHdpbmRvd3M9dHJhY2UudG91Y2hfd2luZG93cyh0b3VjaClbJ3dpbmRvd3MnXQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoWyh3WydiZWdpbl91cyddLHdbJ2VuZF91cyddKSBmb3IgdyBpbiB3aW5kb3dzXSxbKDEwMCw1MDAyMDApLCgyMDAwMDAwLDI2MDAwMDApXSkKICAgICAgICBzZWxmLmFzc2VydFRydWUodHJhY2UuaW5fd2luZG93cyg1MDAwMDAsd2luZG93cykgYW5kIG5vdCB0cmFjZS5pbl93aW5kb3dzKDEwMDAwMDAsd2luZG93cykpCiAgICAgICAgYmxvYj10cmFjZS5GUkFNRV9SRUNPUkQucGFjaygxLDE3LDEwMCwxMTAsMTIwLDEzMCwyLDMsNDAwMCwwLDUsMjAsMjQsNikKICAgICAgICBmcmFtZT10cmFjZS5mcm9udGVuZF9kZXRhaWxzKGJsb2IpWzBdCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbCgoZnJhbWVbJ2NyZWF0ZWRfdXMnXSxmcmFtZVsnY29tbWl0dGVkX3VzJ10sZnJhbWVbJ2NvbXBsZXRlZF91cyddKSwoMTAwLDExMCwxMzApKQogICAgICAgIGJsb2I9dHJhY2UuRlJBTUVfUkVDT1JELnBhY2soNywwLDUwMCwzLDEwMDAsMTAxMCwzMDQ4fCgyMDMyPDwxNiksMiw0NCw2MTkzLDAsMCwwLDApCiAgICAgICAgZnJhbWU9dHJhY2UuZnJvbnRlbmRfZGV0YWlscyhibG9iKVswXQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoKGZyYW1lWyd3aWR0aCddLGZyYW1lWydoZWlnaHQnXSxmcmFtZVsnZ3B1X2VsYXBzZWRfdXMnXSksKDMwNDgsMjAzMiwxMCkpCgppZiBfX25hbWVfXz09J19fbWFpbl9fJzp1bml0dGVzdC5tYWluKCkK
+#!/usr/bin/env python3
+"""Host checks for the trace ABI bounds, the latency store and the decoders."""
+import importlib.util
+from pathlib import Path
+import struct
+import subprocess
+import tempfile
+import unittest
+spec = importlib.util.spec_from_file_location('trace', Path(__file__).with_name('decode-gpu-trace.py'))
+trace = importlib.util.module_from_spec(spec); spec.loader.exec_module(trace)
+
+class TraceTests(unittest.TestCase):
+    def test_kernel_store_and_abi_copies(self):
+        root = Path(__file__).resolve().parents[1]
+        if not (root / 'drivers/Adreno740').is_dir():
+            root = root.parent / 'UniXNU'
+        driver = root / 'drivers/Adreno740'
+        for other in ('GopFramebuffer', 'AdrenoMetal'):
+            self.assertEqual((driver / 'NativeGpuTrace.h').read_bytes(),
+                             (root / 'drivers' / other / 'NativeGpuTrace.h').read_bytes())
+        with tempfile.TemporaryDirectory() as directory:
+            exe = str(Path(directory) / 'store')
+            subprocess.run(['xcrun','clang++','-std=c++17','-O1','-g','-fsanitize=address,undefined',
+                            '-pthread',str(driver / 'NativeGpuTraceTest.cpp'),'-o',exe],check=True)
+            subprocess.run([exe],check=True)
+
+    def test_problem_text(self):
+        text=b'native-metal: library refused: compiler missing'
+        raw=trace.RECORD.pack(1,5,65,77,0,*struct.unpack('<11Q',text.ljust(88,b'\0')))
+        head=trace.HEADER.pack(0x31545047,1,120,1,1,0)
+        _,rows=trace.records(head+raw)
+        self.assertEqual((rows[0]['name'],rows[0]['text']),('problem',text.decode()))
+
+    def test_latency_store_and_decoder(self):
+        root=Path(__file__).resolve().parents[1]
+        source=root/'package/BootLatencyStoreTests.cpp'
+        if not source.exists():source=root/'kits/sheng/BootLatencyStoreTests.cpp'
+        with tempfile.TemporaryDirectory() as directory:
+            exe=str(Path(directory)/'latency')
+            subprocess.run(['xcrun','clang++','-std=c++17','-O1','-g','-Wall','-Wextra','-Werror',
+                            '-fsanitize=address,undefined','-pthread',str(source),'-o',exe],check=True)
+            subprocess.run([exe],check=True)
+        raw=struct.pack('<4I',0x3154414c,1,1,0)+trace.LATENCY_RECORD.pack(99,123,35,61,456,0x1e0200000,0x1e2200000,7,8,9)
+        head,rows=trace.latency_records(raw)
+        self.assertEqual(head['kept'],1)
+        self.assertEqual(rows[0]['fields']['start'],0x1e0200000)
+        self.assertEqual(rows[0]['name'],'unnest')
+        with self.assertRaises(ValueError):trace.latency_records(raw[:-1])
+        with self.assertRaises(ValueError):trace.latency_records(b'')
+
+    def test_fault_unwind(self):
+        root=Path(__file__).resolve().parents[1]
+        package=root/'package'
+        if not package.exists():package=root/'kits/sheng'
+        with tempfile.TemporaryDirectory() as directory:
+            unwind=str(Path(directory)/'unwind')
+            subprocess.run(['xcrun','clang','-std=c11','-Wall','-Wextra','-Werror','-fsanitize=address,undefined',
+                            str(package/'BootLatencyUnwindTests.c'),'-o',unwind],check=True)
+            subprocess.run([unwind],check=True)
+
+    def test_counter_plan_matches_pinned_mesa(self):
+        import re,xml.etree.ElementTree as ET
+        root=Path(__file__).resolve().parents[1]
+        if not (root/'drivers/Adreno740').exists():root=root.parent/'UniXNU'
+        candidates=[root/'.cache/mesa-work',*root.glob('out/sheng/*/*/tree/.cache/mesa-work')]
+        mesa=next((p for p in candidates if p.is_dir()),None)
+        if mesa is None:self.skipTest('pinned Mesa sources are not prepared')
+        xml=ET.parse(mesa/'src/freedreno/registers/adreno/a6xx.xml')
+        values={e.get('name'):int(e.get('value'),0) for e in ET.parse(mesa/'src/freedreno/registers/adreno/a7xx_perfcntrs.xml').iter() if e.tag.endswith('value') and e.get('name') and e.get('value')}
+        def register(name):
+            choices=[e for e in xml.iter() if e.get('name')==name and (not e.get('variants') or 'A7XX' in e.get('variants'))]
+            self.assertEqual(len(choices),1,name)
+            return int(choices[0].get('offset'),0),int(choices[0].get('stride','1'),0)
+        groups=[('CP_PERFCTR_CP_SEL','RBBM_PERFCTR_CP',13,['CP_ALWAYS_COUNT']),
+                ('UCHE_PERFCTR_UCHE_SEL','RBBM_PERFCTR_UCHE',6,['UCHE_STALL_CYCLES_ARBITER','UCHE_VBIF_LATENCY_CYCLES','UCHE_VBIF_LATENCY_SAMPLES','UCHE_VBIF_READ_BEATS_TP','UCHE_VBIF_READ_BEATS_SP','UCHE_READ_REQUESTS_TP']),
+                ('TPL1_PERFCTR_TP_SEL','RBBM_PERFCTR_TP',9,['TP_BUSY_CYCLES','TP_L1_CACHELINE_REQUESTS','TP_L1_CACHELINE_MISSES']),
+                ('SP_PERFCTR_SP_SEL','RBBM_PERFCTR_SP',17,['SP_BUSY_CYCLES','SP_ALU_WORKING_CYCLES','SP_STALL_CYCLES_TP','SP_FS_STAGE_FULL_ALU_INSTRUCTIONS','SP_ICL1_REQUESTS','SP_ICL1_MISSES','SP_PIXELS']),
+                ('RB_PERFCTR_CMP_SEL','RBBM_PERFCTR_CMP',2,['CMPDECMP_VBIF_READ_DATA','CMPDECMP_VBIF_WRITE_DATA'])]
+        expected=[]
+        for select,counter,start,names in groups:
+            sel,sel_stride=register(select);low,stride=register(counter)
+            expected.extend((sel+(start+i)*sel_stride,values['A7XX_PERF_'+name],low+(start+i)*stride) for i,name in enumerate(names))
+        header=(root/'drivers/Adreno740/NativeGpuPerfCounters.h').read_text()
+        actual=[tuple(int(v,0) for v in triple) for triple in re.findall(r'\{(0x[0-9a-f]+),(\d+),(0x[0-9a-f]+)\}',header)]
+        self.assertEqual(actual,expected)
+
+    def test_counter_intervals_reject_preemption(self):
+        rows=[]
+        def add(kind,fields):rows.append(dict(kind=kind,pid=0,us=len(rows),thread=0,fields=fields))
+        for sample,epoch in ((1,0),(2,0),(3,1)):
+            for first in range(0,len(trace.GPU_COUNTER_NAMES),4):
+                add(17,dict(sample=sample,first=first,**{'v'+str(i):sample*100+first+i for i in range(4)}))
+            add(18,dict(sample=sample,began_us=sample*100-1,ended_us=sample*100,busy_ticks=10,flags=1 if sample==1 else 0,epoch=epoch))
+            add(19,dict(sample=sample,selector_mismatch=0,unstable=0,reset=0,epoch_before=epoch,epoch_after=epoch))
+        values=trace.latency_analysis(rows)['gpu_counters']
+        self.assertEqual([r['valid'] for r in values],[False,True,False])
+        self.assertEqual(values[1]['delta']['cp_clocks'],100)
+        result=trace.latency_analysis([dict(kind=26,pid=5,us=1,thread=7,name='fault_image_uuid',uuid='aabb',
+            fields=dict(fault=8,image=9,uuid0=0,uuid1=0,index=0,unused=0)),
+            dict(kind=28,pid=5,us=2,thread=7,name='thread_wait',fields=dict(capture=10,state=1,wait=20,pc=30,lr=40,switches=50))])
+        self.assertEqual(result['faults'][0]['images'][0]['uuid'],'aabb')
+        self.assertEqual(result['waits'][0]['thread_wait']['wait'],20)
+
+    def test_detail_schema_and_counters(self):
+        root=Path(__file__).resolve().parents[1]
+        if not (root/'drivers/Adreno740').exists():root=root.parent/'UniXNU'
+        with tempfile.TemporaryDirectory() as directory:
+            for name in ('NativeGpuPerfCountersTest.cpp',):
+                exe=str(Path(directory)/'perf')
+                subprocess.run(['xcrun','clang++','-std=c++17','-Wall','-Wextra','-Werror',
+                                '-fsanitize=address,undefined',str(root/'drivers/Adreno740'/name),'-o',exe],check=True)
+                subprocess.run([exe],check=True)
+        blob=trace.FRAME_RECORD.pack(17,9,100,22,33,44,3|(2<<16),123,0x87654321,1,0,500,77,0)
+        row=trace.frontend_details(blob)[0]
+        self.assertEqual((row['operation'],row['kind'],row['phase'],row['function']),(22,3,2,0x187654321))
+        with self.assertRaises(ValueError):trace.frontend_details(blob[:-1])
+        wide=trace.FRAME_RECORD.pack(22,1,100,99,0,0,42,65536,0,0,0,0,0,0)
+        self.assertEqual(trace.frontend_details(wide)[0]['argument'],65536)
+
+    def test_turnip_filters_before_transport(self):
+        root=Path(__file__).resolve().parents[1]
+        if not (root/'patches/mesa').exists():root=root.parent/'UniXNU'
+        patch=(root/'patches/mesa/turnip-frame-diagnostics.patch').read_text().split('diff --git')[1]
+        header='\n'.join(line[1:] for line in patch.splitlines() if line.startswith('+') and not line.startswith('+++'))
+        with tempfile.TemporaryDirectory() as directory:
+            source=Path(directory)/'transport.cpp';exe=Path(directory)/'transport'
+            (Path(directory)/'tu_frame_diagnostic.h').write_text(header)
+            source.write_text('#include <cassert>\n#include "tu_frame_diagnostic.h"\n'+
+                'static int calls; extern "C" bool tu_darwin_frame_diagnostic(uint32_t,const void *,uint32_t){++calls;return true;}\n'+
+                'int main(){setenv("SHENG_GPU_TRACE","1",1);for(int i=0;i<100000;i++)tu_frame_event(37);assert(calls==0);'+
+                'tu_frame_event(36);tu_frame_event(38);tu_frame_event(43);assert(calls==0);}')
+            subprocess.run(['xcrun','clang++','-std=c++17','-Wall','-Wextra','-Werror','-fsanitize=address,undefined',str(source),'-o',str(exe)],check=True)
+            subprocess.run([str(exe)],check=True)
+
+    def test_turnip_swap_trace_transport(self):
+        # The GMEM swap trace patch: only the render server sends, and only passes (36), transfers (37) and attachments (44).
+        root=Path(__file__).resolve().parents[1]
+        if not (root/'patches/mesa').exists():root=root.parent/'UniXNU'
+        patch=(root/'patches/mesa/turnip-gmem-swap-trace.patch').read_text()
+        part=[p for p in patch.split('diff --git') if p.strip() and 'tu_frame_diagnostic.h b/' in p.splitlines()[0]][0]
+        base=(root/'patches/mesa/turnip-frame-diagnostics.patch').read_text().split('diff --git')[1]
+        header='\n'.join(line[1:] for line in base.splitlines() if line.startswith('+') and not line.startswith('+++'))
+        with tempfile.TemporaryDirectory() as directory:
+            work=Path(directory);(work/'src/freedreno/vulkan').mkdir(parents=True)
+            (work/'src/freedreno/vulkan/tu_frame_diagnostic.h').write_text(header+'\n')
+            (work/'swap.patch').write_text('diff --git'+part)
+            subprocess.run(['git','apply','swap.patch'],cwd=work,check=True)
+            source=work/'transport.cpp';exe=work/'transport'
+            source.write_text('#include <cassert>\n#include "src/freedreno/vulkan/tu_frame_diagnostic.h"\n'+
+                'static int calls; extern "C" bool tu_darwin_frame_diagnostic(uint32_t,const void *,uint32_t){++calls;return true;}\n'+
+                'int main(int argc,char **){setenv("SHENG_GPU_TRACE","1",1);if(argc>1)setprogname("backboardd");'+
+                'tu_frame_event(38);tu_frame_event(43);tu_frame_event(42);int before=calls;'+
+                'tu_frame_event(36);tu_frame_event(37);tu_frame_event(44);assert(before==0);return calls;}')
+            subprocess.run(['xcrun','clang++','-std=c++17','-Wall','-Wextra','-Werror','-Wno-unused-parameter','-fsanitize=address,undefined',str(source),'-o',str(exe)],check=True)
+            self.assertEqual(subprocess.run([str(exe)]).returncode,0)
+            self.assertEqual(subprocess.run([str(exe),'server']).returncode,3)
+
+    def test_runtime_idle_stage_filter(self):
+        import shutil
+        root=Path(__file__).resolve().parents[1]
+        if not (root/'drivers/AdrenoMetal').exists():root=root.parent/'UniXNU'
+        candidates=list(root.glob('out/sheng/*/*/tree/.cache/gpu-reference/metal2vulkan'))
+        if not candidates or not shutil.which('rustc'):self.skipTest('prepared runtime and rustc are required')
+        relative=Path('crates/metal2vulkan-runtime/src/stage_trace.rs')
+        patch=root/'drivers/AdrenoMetal/bridge/patches/0029-latency-stage-selection.patch'
+        with tempfile.TemporaryDirectory() as directory:
+            directory=Path(directory);source=directory/relative;source.parent.mkdir(parents=True)
+            source.write_bytes((candidates[0]/relative).read_bytes())
+            subprocess.run(['git','init','-q',str(directory)],check=True)
+            # The prepared source may already carry the patch; apply it only to the pinned form.
+            if subprocess.run(['git','apply','--reverse','--check',str(patch)],cwd=directory,capture_output=True).returncode:
+                subprocess.run(['git','apply',str(patch)],cwd=directory,check=True)
+            text=source.read_text();a=text.index('pub fn now_nanos()');b=text.index('/// Whether the host asked',a)
+            text=text[:a]+'pub fn now_nanos() -> u64 {1}\n'+text[b:]
+            text+='\n#[cfg(test)] mod focus {\n use super::*;\n #[test] fn idle_cannot_evict_commands() {\n  std::env::set_var("SHENG_DIAG","1");\n  for _ in 0..100000 {mark(0,Stage::SchedulerSleep,0);mark(0,Stage::SchedulerResumed,1);}\n  let mut rows=[StageRecord::default();4];assert_eq!(read(0,&mut rows).0,0);\n  mark(5,Stage::CommitCall,0);mark(5,Stage::CompleteBegin,0);mark(5,Stage::CompleteEnd,0);\n  assert_eq!(read(0,&mut rows).0,3);assert_eq!(rows[0].id,5);\n }\n}\n'
+            source.write_text(text);exe=directory/'stage-test'
+            subprocess.run(['rustc','--edition=2021','--test',str(source),'-o',str(exe)],check=True)
+            subprocess.run([str(exe)],check=True)
+
+    def test_focused_capture_schema(self):
+        values=[(35,[4,0x1e0200000,0x1e2200000,1,2,3]),(36,[4,0|(9<<8),11,12,13,14]),(8,[4,0,21,22,23,24]),
+                (34,[1000000,100,20,20,0,0])]
+        raw=struct.pack('<4I',0x3154414c,1000021,len(values),0)
+        raw+=b''.join(trace.LATENCY_RECORD.pack(i,7,k,61,*v) for i,(k,v) in enumerate(values))
+        head,rows=trace.latency_records(raw)
+        self.assertEqual(head['overwritten'],1000000-491519)
+        unnest=trace.latency_analysis(rows)['unnests'][0]
+        self.assertEqual((unnest['start'],unnest['kernel_depth'],unnest['kernel'][0],unnest['frames'][0]),(0x1e0200000,9,11,21))
+        touch=struct.pack('<4I',0x31484354,4,4,0)+struct.pack('<4Q',100,200,2000000,2100000)
+        windows=trace.touch_windows(touch)['windows']
+        self.assertEqual([(w['begin_us'],w['end_us']) for w in windows],[(100,500200),(2000000,2600000)])
+        self.assertTrue(trace.in_windows(500000,windows) and not trace.in_windows(1000000,windows))
+        blob=trace.FRAME_RECORD.pack(1,17,100,110,120,130,2,3,4000,0,5,20,24,6)
+        frame=trace.frontend_details(blob)[0]
+        self.assertEqual((frame['created_us'],frame['committed_us'],frame['completed_us']),(100,110,130))
+        blob=trace.FRAME_RECORD.pack(7,0,500,3,1000,1010,3048|(2032<<16),2,44,6193,0,0,0,0)
+        frame=trace.frontend_details(blob)[0]
+        self.assertEqual((frame['width'],frame['height'],frame['gpu_elapsed_us']),(3048,2032,10))
+
+if __name__=='__main__':unittest.main()

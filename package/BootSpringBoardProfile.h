@@ -1,1 +1,57 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVCAqLwojaWZuZGVmIFNIRU5HX1NQUklOR0JPQVJEX1BST0ZJTEVfSAojZGVmaW5lIFNIRU5HX1NQUklOR0JPQVJEX1BST0ZJTEVfSAoKLyogVXNlZCBvbmx5IGluIGFuIG9wdC1pbiBleGFjdCBzYW1wbGUgb2YgU3ByaW5nQm9hcmQncyBtYWluIHRocmVhZC4gVGhlIGZpcnN0CiAqIGFjY2VzcyBvbiBhIENQVSBjb25maWd1cmVzIGZyZWUgY291bnRlcnMgMCBhbmQgMSBmb3IgRUwwIElOU1RfUkVUSVJFRCBhbmQKICogQ1BVX0NZQ0xFUy4gTm8gb3ZlcmZsb3cgaW50ZXJydXB0LCBwZXJpb2RpYyB0aW1lciBvciBzY2hlZHVsZXIgaG9vay4gKi8KZW51bSB7IFNiUG11UmVhZHkgPSAxLCBTYlBtdUFic2VudCwgU2JQbXVUcmFwLCBTYlBtdUJ1c3ksIFNiUG11RXZlbnRzLCBTYlBtdUxvc3QgfTsKZXh0ZXJuIHVuc2lnbmVkIHNoZW5nX3BtdV9hY2Nlc3ModW5zaWduZWQgc2V0dXAsIHVpbnQzMl90IHZhbHVlc1syXSk7CmV4dGVybiBjb25zdCBjaGFyIHNoZW5nX3BtdV9iZWdpbltdLCBzaGVuZ19wbXVfZW5kW10sIHNoZW5nX3BtdV90cmFwcGVkW107CmV4dGVybiBib29sICgqc2hlbmdfcG11X2ZpeHVwKShhcm1fc2F2ZWRfc3RhdGVfdCAqKSBfX2F0dHJpYnV0ZV9fKCh3ZWFrX2ltcG9ydCkpOwoKX19hc21fXygKIi50ZXh0XG4ucDJhbGlnbiAyXG4uZ2xvYmwgX3NoZW5nX3BtdV9hY2Nlc3Ncbl9zaGVuZ19wbXVfYWNjZXNzOlxuIgoiICBidGkgY1xuIgoiX3NoZW5nX3BtdV9iZWdpbjpcbiIKIiAgY2J6IHcwLCAxZlxuIgoiICBtcnMgeDIsIElEX0FBNjRERlIwX0VMMVxuICB1YmZ4IHgyLCB4MiwgIzgsICM0XG4iCiIgIGNieiB4MiwgMmZcbiAgY21wIHgyLCAjMTVcbiAgYi5lcSAyZlxuIgoiICBtcnMgeDMsIFBNQ1JfRUwwXG4gIHViZnggeDIsIHgzLCAjMTEsICM1XG4gIGNtcCB4MiwgIzJcbiAgYi5sbyA1ZlxuIgoiICBtcnMgeDIsIFBNQ0VJRDBfRUwwXG4gIHRieiB4MiwgIzgsIDVmXG4gIHRieiB4MiwgIzE3LCA1ZlxuIgoiICBtcnMgeDIsIFBNQ05URU5TRVRfRUwwXG4gIGNibnogeDIsIDRmXG4iCiIgIG1ycyB4MiwgUE1JTlRFTlNFVF9FTDFcbiAgdHN0IHgyLCAjM1xuICBiLm5lIDRmXG4iCiIgIG1vdiB4NCwgIzB4ODAwMDAwMDBcbiAgb3JyIHg1LCB4NCwgIzhcbiAgbXNyIFBNRVZUWVBFUjBfRUwwLCB4NVxuIgoiICBhZGQgeDUsIHg0LCAjMTdcbiAgbXNyIFBNRVZUWVBFUjFfRUwwLCB4NVxuICBpc2JcbiIKIiAgbW92IHgyLCAjM1xuICBtc3IgUE1DTlRFTlNFVF9FTDAsIHgyXG4iCiIgIGJpYyB4MywgeDMsICM2XG4gIG9yciB4MywgeDMsICMxXG4gIG1zciBQTUNSX0VMMCwgeDNcbiAgaXNiXG4iCiIxOiBtcnMgeDIsIFBNQ1JfRUwwXG4gIHRieiB4MiwgIzAsIDZmXG4iCiIgIG1ycyB4MiwgUE1DTlRFTlNFVF9FTDBcbiAgYW5kIHgyLCB4MiwgIzNcbiAgY21wIHgyLCAjM1xuICBiLm5lIDZmXG4iCiIgIG1vdiB4NCwgIzB4ODAwMDAwMDBcbiAgYWRkIHg1LCB4NCwgIzhcbiAgbXJzIHgyLCBQTUVWVFlQRVIwX0VMMFxuICBjbXAgeDIsIHg1XG4gIGIubmUgNmZcbiIKIiAgYWRkIHg1LCB4NCwgIzE3XG4gIG1ycyB4MiwgUE1FVlRZUEVSMV9FTDBcbiAgY21wIHgyLCB4NVxuICBiLm5lIDZmXG4iCiIgIG1ycyB4MiwgUE1FVkNOVFIwX0VMMFxuICBtcnMgeDMsIFBNRVZDTlRSMV9FTDBcbiIKIl9zaGVuZ19wbXVfZW5kOlxuICBzdHAgdzIsIHczLCBbeDFdXG4gIG1vdiB3MCwgIzFcbiAgcmV0XG4iCiIyOiBtb3YgdzAsICMyXG4gIHJldFxuIgoiX3NoZW5nX3BtdV90cmFwcGVkOlxuICBtb3YgdzAsICMzXG4gIHJldFxuIgoiNDogbW92IHcwLCAjNFxuICByZXRcbiIKIjU6IG1vdiB3MCwgIzVcbiAgcmV0XG4iCiI2OiBtb3YgdzAsICM2XG4gIHJldFxuIik7CgpzdGF0aWMgYm9vbCBzYl9wbXVfZml4dXAoYXJtX3NhdmVkX3N0YXRlX3QgKnN0YXRlKSB7CiAgICB1aW50cHRyX3QgcGMgPSAodWludHB0cl90KWdldF9zYXZlZF9zdGF0ZV9wYyhzdGF0ZSk7CiAgICBpZiAocGMgPCAodWludHB0cl90KXNoZW5nX3BtdV9iZWdpbiB8fCBwYyA+PSAodWludHB0cl90KXNoZW5nX3BtdV9lbmQpCiAgICAgICAgcmV0dXJuIGZhbHNlOwogICAgc2V0X3NhdmVkX3N0YXRlX3BjKHN0YXRlLCAocmVnaXN0ZXJfdCkodWludHB0cl90KXNoZW5nX3BtdV90cmFwcGVkKTsKICAgIHJldHVybiB0cnVlOwp9CgpzdGF0aWMgdW5zaWduZWQgc2JfcG11X3JlYWQodW5zaWduZWQgY3B1LCB1aW50MzJfdCB2YWx1ZXNbMl0pIHsKICAgIC8qIE9ubHkgdGhlIG93bmluZyBDUFUgdG91Y2hlcyB0aGUgZW50cnksIHdpdGggaW50ZXJydXB0cyBtYXNrZWQuICovCiAgICBzdGF0aWMgdW5zaWduZWQgc3RhdHVzWzhdOwogICAgaWYgKGNwdSA+PSA4KSByZXR1cm4gU2JQbXVBYnNlbnQ7CiAgICB1bnNpZ25lZCBwcmlvciA9IHN0YXR1c1tjcHVdOwogICAgaWYgKCFwcmlvciB8fCBwcmlvciA9PSBTYlBtdVJlYWR5IHx8IHByaW9yID09IFNiUG11TG9zdCkKICAgICAgICBzdGF0dXNbY3B1XSA9IHNoZW5nX3BtdV9hY2Nlc3MocHJpb3IgIT0gU2JQbXVSZWFkeSwgdmFsdWVzKTsKICAgIHJldHVybiBzdGF0dXNbY3B1XTsKfQojZW5kaWYK
+/* SPDX-License-Identifier: MIT */
+#ifndef SHENG_SPRINGBOARD_PROFILE_H
+#define SHENG_SPRINGBOARD_PROFILE_H
+
+/* Used only in an opt-in exact sample of SpringBoard's main thread. The first
+ * access on a CPU configures free counters 0 and 1 for EL0 INST_RETIRED and
+ * CPU_CYCLES. No overflow interrupt, periodic timer or scheduler hook. */
+enum { SbPmuReady = 1, SbPmuAbsent, SbPmuTrap, SbPmuBusy, SbPmuEvents, SbPmuLost };
+extern unsigned sheng_pmu_access(unsigned setup, uint32_t values[2]);
+extern const char sheng_pmu_begin[], sheng_pmu_end[], sheng_pmu_trapped[];
+extern bool (*sheng_pmu_fixup)(arm_saved_state_t *) __attribute__((weak_import));
+
+__asm__(
+".text\n.p2align 2\n.globl _sheng_pmu_access\n_sheng_pmu_access:\n"
+"  bti c\n"
+"_sheng_pmu_begin:\n"
+"  cbz w0, 1f\n"
+"  mrs x2, ID_AA64DFR0_EL1\n  ubfx x2, x2, #8, #4\n"
+"  cbz x2, 2f\n  cmp x2, #15\n  b.eq 2f\n"
+"  mrs x3, PMCR_EL0\n  ubfx x2, x3, #11, #5\n  cmp x2, #2\n  b.lo 5f\n"
+"  mrs x2, PMCEID0_EL0\n  tbz x2, #8, 5f\n  tbz x2, #17, 5f\n"
+"  mrs x2, PMCNTENSET_EL0\n  cbnz x2, 4f\n"
+"  mrs x2, PMINTENSET_EL1\n  tst x2, #3\n  b.ne 4f\n"
+"  mov x4, #0x80000000\n  orr x5, x4, #8\n  msr PMEVTYPER0_EL0, x5\n"
+"  add x5, x4, #17\n  msr PMEVTYPER1_EL0, x5\n  isb\n"
+"  mov x2, #3\n  msr PMCNTENSET_EL0, x2\n"
+"  bic x3, x3, #6\n  orr x3, x3, #1\n  msr PMCR_EL0, x3\n  isb\n"
+"1: mrs x2, PMCR_EL0\n  tbz x2, #0, 6f\n"
+"  mrs x2, PMCNTENSET_EL0\n  and x2, x2, #3\n  cmp x2, #3\n  b.ne 6f\n"
+"  mov x4, #0x80000000\n  add x5, x4, #8\n  mrs x2, PMEVTYPER0_EL0\n  cmp x2, x5\n  b.ne 6f\n"
+"  add x5, x4, #17\n  mrs x2, PMEVTYPER1_EL0\n  cmp x2, x5\n  b.ne 6f\n"
+"  mrs x2, PMEVCNTR0_EL0\n  mrs x3, PMEVCNTR1_EL0\n"
+"_sheng_pmu_end:\n  stp w2, w3, [x1]\n  mov w0, #1\n  ret\n"
+"2: mov w0, #2\n  ret\n"
+"_sheng_pmu_trapped:\n  mov w0, #3\n  ret\n"
+"4: mov w0, #4\n  ret\n"
+"5: mov w0, #5\n  ret\n"
+"6: mov w0, #6\n  ret\n");
+
+static bool sb_pmu_fixup(arm_saved_state_t *state) {
+    uintptr_t pc = (uintptr_t)get_saved_state_pc(state);
+    if (pc < (uintptr_t)sheng_pmu_begin || pc >= (uintptr_t)sheng_pmu_end)
+        return false;
+    set_saved_state_pc(state, (register_t)(uintptr_t)sheng_pmu_trapped);
+    return true;
+}
+
+static unsigned sb_pmu_read(unsigned cpu, uint32_t values[2]) {
+    /* Only the owning CPU touches the entry, with interrupts masked. */
+    static unsigned status[8];
+    if (cpu >= 8) return SbPmuAbsent;
+    unsigned prior = status[cpu];
+    if (!prior || prior == SbPmuReady || prior == SbPmuLost)
+        status[cpu] = sheng_pmu_access(prior != SbPmuReady, values);
+    return status[cpu];
+}
+#endif

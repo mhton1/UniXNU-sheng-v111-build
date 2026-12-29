@@ -1,1 +1,255 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KLyogVGhlIE5hbm9zaWMgV044MDMwIGtleWJvYXJkIGNvbnRyb2xsZXIgb2YgdGhlIHNoZW5nIGtleWJvYXJkIGNvdmVyOiBJMkMgY2xpZW50IDB4NGMgb24gUVVQMiBTRTEuIEl0cyBib290IFJPTSB0YWtlcyBhIFJBTSBpbWFnZSBvdmVyIEkyQywKICogdGhlbiB0aGUgZmlybXdhcmUgcmFpc2VzIEdQSU8gNjIgZm9yIGV2ZXJ5IDY4LWJ5dGUgZnJhbWUgaXQgaGFzOyB0aGUgaG9zdCByZWFkcyB0aGUgZnJhbWUgd2l0aCByZWdpc3RlciAweDRjLiBGcmFtZXMgY2FycnkgdGhlIGtleWJvYXJkCiAqIChyZXBvcnQgNSksIGNvbnN1bWVyIChyZXBvcnQgNikgYW5kIHRvdWNocGFkIChyZXBvcnQgMHgxOSkgaW5wdXQgcmVwb3J0cyBvZiB0aGUgY292ZXIsIGFuZCB2ZW5kb3IgbWVzc2FnZXMgKGF0dGFjaCBzdGF0ZSwgdGhlIGNvdmVyJ3MKICogYWNjZWxlcm9tZXRlciwgYXV0aGVudGljYXRpb24pLiBIb3N0IGNvbW1hbmRzIGFyZSA2Ni1ieXRlIHdyaXRlcyB0byByZWdpc3RlciAweDVjLiBUaGlzIGlzIHRoZSBtZXNzYWdlIGNvZGVjIG9ubHk6IG5vIEkvTywgbm8gd2FpdHMuICovCiNpZm5kZWYgV044MDMwX0gKI2RlZmluZSBXTjgwMzBfSAojaW5jbHVkZSA8c3RkaW50Lmg+CiNpZmRlZiBfX2NwbHVzcGx1cwpleHRlcm4gIkMiIHsKI2VuZGlmCgojZGVmaW5lIFdOODAzMF9BRERSRVNTIDB4NGN1CiNkZWZpbmUgV044MDMwX1JFR19XUklURSAweDVjdQojZGVmaW5lIFdOODAzMF9SRUdfUkVBRCAweDRjdQojZGVmaW5lIFdOODAzMF9GUkFNRV9CWVRFUyA2OHUKI2RlZmluZSBXTjgwMzBfQ09NTUFORF9CWVRFUyA2NnUgICAgICAgIC8qIGFmdGVyIHRoZSByZWdpc3RlciBieXRlICovCiNkZWZpbmUgV044MDMwX0JPT1RfSUQgMHhjOHUKLyogQm9vdCBST00gY29tbWFuZHMsIHdyaXR0ZW4gYXMgezB4NWMsIGNvbW1hbmR9OyB0aGUgc3RhdGUgaXMgcmVhZCBiYWNrIGFzIHJlZ2lzdGVyIDB4NWMgYWZ0ZXIgezB4NWMsIDB4MDV9LiAqLwojZGVmaW5lIFdOODAzMF9ST01fSUQgMHgwNHUKI2RlZmluZSBXTjgwMzBfUk9NX1NUQVRFIDB4MDV1CiNkZWZpbmUgV044MDMwX1JPTV9WRVJJRlkgMHgwOHUKI2RlZmluZSBXTjgwMzBfUk9NX0JPT1QgMHgwOXUKZW51bSB7V244MDMwUm9tSWRsZSA9IDAsIFduODAzMFJvbUhlYWRlciA9IDEsIFduODAzMFJvbVZlcmlmaWVkID0gM307CgovKiBUaGUgUkFNIGltYWdlOiBhIDY0LWJ5dGUgaGVhZGVyIGF0IDB4N2ZjMCAoIk5BTk8gSUMiKSwgdGhlIGNvZGUgZnJvbSAweDgwMDAuICovCiNkZWZpbmUgV044MDMwX0lNQUdFX0hFQURFUiAweDdmYzB1CiNkZWZpbmUgV044MDMwX0lNQUdFX0NPREUgMHg4MDAwdQojZGVmaW5lIFdOODAzMF9JTUFHRV9NSU4gMHhhMDAwdQojZGVmaW5lIFdOODAzMF9IRUFERVJfQ09NTUFORF9CWVRFUyA2NXUKI2RlZmluZSBXTjgwMzBfREFUQV9DT01NQU5EX0JZVEVTIDUxMnUKI2RlZmluZSBXTjgwMzBfREFUQV9DSFVOSyA1MDN1CgovKiBDb250cm9sIGNvbW1hbmRzICg2Ni1ieXRlIGZyYW1lcyB7MHgzMiwgMCwgMHg0ZSwgMHgzMSwgMHg4MCwgMHgzOCwgY29tbWFuZCwgbGVuZ3RoLCBwYXlsb2FkLCBjaGVja3N1bX0pLiAqLwojZGVmaW5lIFdOODAzMF9DTURfVE9VQ0hQQUQgMHgyMXUgICAgICAgLyogMSBlbmFibGVzIHRoZSB0b3VjaHBhZCByZXBvcnRzICovCiNkZWZpbmUgV044MDMwX0NNRF9CQUNLTElHSFQgMHgyM3UgICAgICAvKiAwLi4xMDAgKi8KI2RlZmluZSBXTjgwMzBfQ01EX0tFWUJPQVJEX1BPV0VSIDB4MjV1IC8qIDEga2VlcHMgdGhlIGNvdmVyJ3Mgb3duIGNvbnRyb2xsZXIgYXdha2UgKi8KI2RlZmluZSBXTjgwMzBfQ01EX0lORElDQVRPUiAweDJldSAgICAgIC8qIG9uZSBvZiB0aGUgaW5kaWNhdG9yIHZhbHVlcyBiZWxvdyAqLwojZGVmaW5lIFdOODAzMF9MRURfQ0FQU19PTiAweGZkdQojZGVmaW5lIFdOODAzMF9MRURfQ0FQU19PRkYgMHhmY3UKI2RlZmluZSBXTjgwMzBfTEVEX01JQ19PTiAweGY3dQojZGVmaW5lIFdOODAzMF9MRURfTUlDX09GRiAweGYzdQojZGVmaW5lIFdOODAzMF9CQUNLTElHSFRfTUFYIDEwMHUKCi8qIElucHV0IHJlcG9ydCBzaXplcywgcmVwb3J0IElEIGluY2x1ZGVkLiAqLwojZGVmaW5lIFdOODAzMF9LRVlCT0FSRF9SRVBPUlQgOXUKI2RlZmluZSBXTjgwMzBfQ09OU1VNRVJfUkVQT1JUIDN1CiNkZWZpbmUgV044MDMwX1RPVUNIUEFEX1JFUE9SVCAyMXUKLyogVG91Y2hwYWQgcmVwb3J0OiBidXR0b25zLCB0aHJlZSBmaW5nZXJzIG9mIHtmbGFncyAoYml0IDAgdGlwLCAxIGluIHJhbmdlLCAyIGNvbmZpZGVuY2UpLCBjb250YWN0IGlkLCBYLCBZIChsaXR0bGUtZW5kaWFuKX0sIGNvdW50LiAqLwojZGVmaW5lIFdOODAzMF9UT1VDSFBBRF9GSU5HRVJTIDN1CiNkZWZpbmUgV044MDMwX1RPVUNIUEFEX1hfTUFYIDMwNDd1CiNkZWZpbmUgV044MDMwX1RPVUNIUEFEX1lfTUFYIDIwMzF1CiNkZWZpbmUgV044MDMwX0tFWUJPQVJEX0lEIDB4MDV1CiNkZWZpbmUgV044MDMwX0NPTlNVTUVSX0lEIDB4MDZ1CiNkZWZpbmUgV044MDMwX1RPVUNIUEFEX0lEIDB4MTl1CgplbnVtIHsKICAgIFduODAzMEludmFsaWQgPSAwLCAgICAgIC8qIG5vIGZyYW1lIChiYWQgbWFnaWMgb3IgZW1wdHkpICovCiAgICBXbjgwMzBLZXlib2FyZCwgICAgICAgICAvKiByZXBvcnQgcG9pbnRzIGF0IFdOODAzMF9LRVlCT0FSRF9SRVBPUlQgYnl0ZXMgKi8KICAgIFduODAzMENvbnN1bWVyLAogICAgV244MDMwVG91Y2hwYWQsCiAgICBXbjgwMzBBdHRhY2gsICAgICAgICAgICAvKiBhdHRhY2hlZDogMSB0aGUgY292ZXIgaXMgb24sIDAgaXQgaXMgb2ZmLCAtMSBhIHN0YXRlIGNoYW5nZSBpbiBwcm9ncmVzcyAqLwogICAgV244MDMwQWNjZWwsICAgICAgICAgICAgLyogdGhlIGNvdmVyJ3MgYWNjZWxlcm9tZXRlcjogeCwgeSwgeiBpbiAxLzI1NiBnLCBheGVzIG9mIHRoZSB0YWJsZXQgKi8KICAgIFduODAzMEF1dGhSZXF1ZXN0LCAgICAgIC8qIHRoZSBjb3ZlciBhc2tzIGZvciBhdXRoZW50aWNhdGlvbiAqLwogICAgV244MDMwQXV0aEluaXQsCiAgICBXbjgwMzBBdXRoQ2hhbGxlbmdlLAogICAgV244MDMwT3RoZXIKfTsKCnR5cGVkZWYgc3RydWN0IHsKICAgIGludCBraW5kOwogICAgY29uc3QgdWludDhfdCAqcmVwb3J0OwogICAgdWludDMyX3QgbGVuZ3RoOwogICAgaW50IGF0dGFjaGVkOwogICAgaW50MTZfdCB4LCB5LCB6OwogICAgdWludDhfdCBhdXRoX3BhcmFtOyAgICAgICAgIC8qIEF1dGhSZXF1ZXN0OiBmcmFtZSBieXRlIDkgKi8KICAgIGNvbnN0IHVpbnQ4X3QgKnVpZDsgICAgICAgICAvKiBBdXRoSW5pdDogdGhlIGNvdmVyJ3MgMTYtYnl0ZSB1aWQgKGluc2lkZSB0aGUgZnJhbWUpICovCiAgICBjb25zdCB1aW50OF90ICpjaGFsbGVuZ2U7ICAgLyogQXV0aENoYWxsZW5nZTogdGhlIGNvdmVyJ3MgMTYtYnl0ZSBjaGFsbGVuZ2UgKGluc2lkZSB0aGUgZnJhbWUpICovCn0gV244MDMwRnJhbWU7Cgp1aW50OF90IHduODAzMF9zdW04KGNvbnN0IHVpbnQ4X3QgKmJ5dGVzLCB1aW50MzJfdCBsZW5ndGgpOwovKiBUaGUgc3VtIG9mIGxpdHRsZS1lbmRpYW4gMzItYml0IHdvcmRzIG92ZXIgbGVuZ3RoIGJ5dGVzIChieXRlcyBwYXN0IHRoZSBlbmQgcmVhZCBhcyB6ZXJvKS4gKi8KdWludDMyX3Qgd244MDMwX3N1bTMyKGNvbnN0IHVpbnQ4X3QgKmJ5dGVzLCB1aW50MzJfdCBsZW5ndGgpOwoKLyogQSBjb250cm9sIGNvbW1hbmQgd2l0aCBpdHMgcmVnaXN0ZXIgYnl0ZTogb3V0WzBdID0gMHg1YywgdGhlbiB0aGUgNjYtYnl0ZSBmcmFtZS4gUmV0dXJucyB0aGUgYnl0ZXMgdG8gd3JpdGUgKDY3KSwgMCBmb3IgYSBwYXlsb2FkCiAqIG92ZXIgNTcgYnl0ZXMuICovCnVpbnQzMl90IHduODAzMF9jb250cm9sKHVpbnQ4X3Qgb3V0WzEgKyBXTjgwMzBfQ09NTUFORF9CWVRFU10sIHVpbnQ4X3QgY29tbWFuZCwgY29uc3QgdWludDhfdCAqcGF5bG9hZCwgdWludDhfdCBsZW5ndGgpOwoKLyogQXV0aGVudGljYXRpb24gKHRoZSBjb3ZlciBsb2NrcyBpdHMgaW5wdXQgYWZ0ZXIgNyByZXF1ZXN0cyB0aGF0IGdvIHVuYW5zd2VyZWQpLiBBIHJvdW5kOiB0aGUgY292ZXIgYXNrcyAoMHgyNCksIHRoZSBob3N0IHNlbmRzIDB4MzEKICogIk1JQVVUSCIsIHRoZSBjb3ZlciBhbnN3ZXJzIHdpdGggaXRzIHVpZCAoMHgzMSksIHRoZSBob3N0IHNlbmRzIDB4MzIgd2l0aCB0aGUga2V5IHNsb3QgYW5kIGEgZml4ZWQgY2hhbGxlbmdlLCB0aGUgY292ZXIgYW5zd2VycyB3aXRoCiAqIGl0cyBjaGFsbGVuZ2UgKDB4MzIpLCB0aGUgaG9zdCBzZW5kcyAweDMzIHdpdGggdGhlIDE2LWJ5dGUgdG9rZW4gY29tcHV0ZWQgZnJvbSBib3RoLiAqLwojZGVmaW5lIFdOODAzMF9BVVRIX0lOSVQgMHgzMXUKI2RlZmluZSBXTjgwMzBfQVVUSF9TM1QxIDB4MzJ1CiNkZWZpbmUgV044MDMwX0FVVEhfUzVUMSAweDMzdQojZGVmaW5lIFdOODAzMF9BVVRIX0JZVEVTIDE2dQojZGVmaW5lIFdOODAzMF9BVVRIX1RJTUVPVVRfTVMgNTAwMHUKLyogQXV0aGVudGljYXRpb24gY29tbWFuZHMgd2l0aCB0aGUgcmVnaXN0ZXIgYnl0ZSAoNjcgYnl0ZXMpOiB0aGUgY29udHJvbCBsYXlvdXQsIGJ1dCBmcmFtZSBieXRlIDIgaXMgMHg0Ziwgbm90IDB4NGUuICovCnVpbnQzMl90IHduODAzMF9hdXRoX2luaXQodWludDhfdCBvdXRbMSArIFdOODAzMF9DT01NQU5EX0JZVEVTXSk7CnVpbnQzMl90IHduODAzMF9hdXRoX3MzdDEodWludDhfdCBvdXRbMSArIFdOODAzMF9DT01NQU5EX0JZVEVTXSk7CnVpbnQzMl90IHduODAzMF9hdXRoX3M1dDEodWludDhfdCBvdXRbMSArIFdOODAzMF9DT01NQU5EX0JZVEVTXSwgY29uc3QgdWludDhfdCB0b2tlbltXTjgwMzBfQVVUSF9CWVRFU10pOwplbnVtIHduODAzMF9hdXRoX3N0YWdlIHtXbjgwMzBBdXRoSWRsZSwgV244MDMwQXV0aFNlbnRJbml0LCBXbjgwMzBBdXRoU2VudENoYWxsZW5nZSwgV244MDMwQXV0aFdhaXRpbmdUb2tlbiwgV244MDMwQXV0aERvbmV9OwplbnVtIHduODAzMF9hdXRoX2FjdGlvbiB7V244MDMwQXV0aE5vdGhpbmcsIFduODAzMEF1dGhTZW5kSW5pdCwgV244MDMwQXV0aFNlbmRTM3QxLCBXbjgwMzBBdXRoQXNrVG9rZW4sIFduODAzMEF1dGhTZW5kVG9rZW59OwpzdHJ1Y3Qgd244MDMwX2F1dGggewogICAgdWludDMyX3QgZ2VuOyAgICAgICAgICAgICAgICAgICAgICAgICAvKiBidW1wZWQgd2hlbiBhIHJvdW5kIHN0YXJ0cywgdGltZXMgb3V0LCBvciB0aGUgY292ZXIgZ29lcyBhd2F5OiBhIHRva2VuIGZvciBhbiBvbGRlciBnZW4gaXMgZHJvcHBlZCAqLwogICAgdWludDhfdCBzdGFnZTsgICAgICAgICAgICAgICAgICAgICAgICAvKiBlbnVtIHduODAzMF9hdXRoX3N0YWdlICovCiAgICB1aW50MzJfdCBzaW5jZV9tczsgICAgICAgICAgICAgICAgICAgIC8qIHdoZW4gdGhlIGN1cnJlbnQgc3RhZ2UgYmVnYW4gKi8KICAgIHVpbnQ4X3QgdWlkW1dOODAzMF9BVVRIX0JZVEVTXSwgY2hhbGxlbmdlW1dOODAzMF9BVVRIX0JZVEVTXSwgdG9rZW5bV044MDMwX0FVVEhfQllURVNdOwogICAgdWludDMyX3QgcmVxdWVzdHMsIHVuYW5zd2VyZWQsIHJvdW5kcywgZG9uZSwgdGltZW91dHMsIHN0YWxlLCBmYWlsZWQ7ICAgLyogY291bnRlcnMgZm9yIHRoZSBsb2cgYW5kIGlvcmVnICovCn07Ci8qIE9uZSBjb3ZlciBmcmFtZSAoa2luZCBBdXRoUmVxdWVzdC9BdXRoSW5pdC9BdXRoQ2hhbGxlbmdlOyBvdGhlcnMgcmV0dXJuIE5vdGhpbmcpLiByZWFkeTogdGhlIHRva2VuIHNlcnZpY2UgY2FuIHRha2UgYSByZXF1ZXN0LiAqLwplbnVtIHduODAzMF9hdXRoX2FjdGlvbiB3bjgwMzBfYXV0aF9mcmFtZShzdHJ1Y3Qgd244MDMwX2F1dGggKmEsIGNvbnN0IFduODAzMEZyYW1lICpmLCB1aW50MzJfdCBub3dfbXMsIGludCByZWFkeSk7Ci8qIFRoZSB0b2tlbiBzZXJ2aWNlIGFuc3dlcmVkIGZvciBnZW47IHJldHVybnMgU2VuZFRva2VuIChhLT50b2tlbiBob2xkcyBpdCkgb25seSBmb3IgdGhlIGN1cnJlbnQgZ2VuIHdoaWxlIFdhaXRpbmdUb2tlbiBhbmQgc3RhdHVzIDAuCiAqIEl0IGtlZXBzIHJldHVybmluZyBTZW5kVG9rZW4gdW50aWwgd244MDMwX2F1dGhfc2VudF90b2tlbiBpcyBjYWxsZWQgKHRoZSBjYWxsZXIgaXMgc2VyaWFsKS4gQSB0b2tlbiB0aGF0IGlzIG5vdCB0YWtlbiBmb3IgZ2VuIG9yCiAqIHN0YWdlIGNvdW50cyBhcyBzdGFsZTsgYSBmYWlsZWQgb25lIChzdGF0dXMgbm90IDAgb3Igbm8gdG9rZW4pIGNvdW50cyBhcyBmYWlsZWQgYW5kIGVuZHMgdGhlIHJvdW5kLiAqLwplbnVtIHduODAzMF9hdXRoX2FjdGlvbiB3bjgwMzBfYXV0aF90b2tlbihzdHJ1Y3Qgd244MDMwX2F1dGggKmEsIHVpbnQzMl90IGdlbiwgaW50IHN0YXR1cywgY29uc3QgdWludDhfdCB0b2tlbltXTjgwMzBfQVVUSF9CWVRFU10sIHVpbnQzMl90IG5vd19tcyk7CnZvaWQgd244MDMwX2F1dGhfc2VudF90b2tlbihzdHJ1Y3Qgd244MDMwX2F1dGggKmEsIHVpbnQzMl90IG5vd19tcyk7ICAgLyogc3RhZ2UgRG9uZSwgKytkb25lICovCnZvaWQgd244MDMwX2F1dGhfcmVzZXQoc3RydWN0IHduODAzMF9hdXRoICphKTsgICAgICAgICAgICAgICAgICAgICAgICAgIC8qIGRldGFjaCAvIGxpbmsgaW50ZXJydXB0ZWQ6ICsrZ2VuLCBzdGFnZSBJZGxlOyBzaW5jZV9tcyBhbmQgdGhlIGNvdW50ZXJzIHN0YXkgKi8Kdm9pZCB3bjgwMzBfYXV0aF90aWNrKHN0cnVjdCB3bjgwMzBfYXV0aCAqYSwgdWludDMyX3Qgbm93X21zKTsgICAgICAgICAvKiBhIHN0YWdlIG90aGVyIHRoYW4gSWRsZS9Eb25lIG9sZGVyIHRoYW4gdGhlIHRpbWVvdXQ6IElkbGUsICsrdGltZW91dHMgKi8KCi8qIENoZWNrcyBhIFJBTSBpbWFnZSAoc2l6ZSwgaGVhZGVyIG1hZ2ljLCBjb2RlIGluc2lkZSB0aGUgZmlsZSwgdGhlIGhlYWRlcidzIGJ5dGUgc3VtIG9mIHRoZSBjb2RlKTsgcmV0dXJucyAwIGFuZCB0aGUgY29kZSBzaXplLCBvciBhCiAqIG5lZ2F0aXZlIHN0ZXA6IC0xIHNpemUsIC0yIG1hZ2ljLCAtMyBjb2RlIHNpemUsIC00IGNvZGUgY2hlY2tzdW0uICovCmludCB3bjgwMzBfaW1hZ2VfY2hlY2soY29uc3QgdWludDhfdCAqaW1hZ2UsIHVpbnQzMl90IHNpemUsIHVpbnQzMl90ICpjb2RlX3NpemUpOwovKiBUaGUgaGVhZGVyIGNvbW1hbmQgd2l0aCBpdHMgcmVnaXN0ZXIgYnl0ZSAoNjYgYnl0ZXMpLiAqLwp1aW50MzJfdCB3bjgwMzBfaGVhZGVyX2NvbW1hbmQodWludDhfdCBvdXRbMSArIFdOODAzMF9IRUFERVJfQ09NTUFORF9CWVRFU10sIGNvbnN0IHVpbnQ4X3QgKmltYWdlLCB1aW50MzJfdCBjb2RlX3NpemUpOwovKiBUaGUgZGF0YSBjb21tYW5kIGZvciB0aGUgY29kZSBhdCBvZmZzZXQgd2l0aCBpdHMgcmVnaXN0ZXIgYnl0ZSAoNTEzIGJ5dGVzKTsgKm5leHQgaXMgdGhlIG9mZnNldCBvZiB0aGUgZm9sbG93aW5nIGNodW5rLiAqLwp1aW50MzJfdCB3bjgwMzBfZGF0YV9jb21tYW5kKHVpbnQ4X3Qgb3V0WzEgKyBXTjgwMzBfREFUQV9DT01NQU5EX0JZVEVTXSwgY29uc3QgdWludDhfdCAqaW1hZ2UsIHVpbnQzMl90IGNvZGVfc2l6ZSwgdWludDMyX3Qgb2Zmc2V0LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgIHVpbnQzMl90ICpuZXh0KTsKCi8qIENsYXNzaWZpZXMgb25lIGZyYW1lIHJlYWQgZnJvbSByZWdpc3RlciAweDRjLiAqLwppbnQgd244MDMwX3BhcnNlKGNvbnN0IHVpbnQ4X3QgZnJhbWVbV044MDMwX0ZSQU1FX0JZVEVTXSwgV244MDMwRnJhbWUgKm91dCk7CgovKiBUaGUgdG91Y2hwYWQgcmVwb3J0IGFzIHRoZSBob3N0J3MgZGV2aWNlIHRha2VzIGl0OiBZIGNvdW50ZWQgZnJvbSB0aGUgb3RoZXIgZWRnZSAodGhlIGNvbnRyb2xsZXIncyBZIGdyb3dzIHRvd2FyZCB0aGUgaGluZ2UpIGFuZCBhCiAqIHRvdWNoaW5nIGNvbnRhY3Qgd2l0aG91dCBjb25maWRlbmNlIChhIHBhbG0pIHNlbnQgYXMgbGlmdGVkLCBzaW5jZSBpUGFkT1MncyB0cmFja3BhZCBmaWx0ZXIgZmFpbHMgb24gYSB0b3VjaGluZyBwYWxtIHRoYXQgaXMgdGhlIGxhc3QKICogY29udGFjdCBvZiBhIGZyYW1lLiBSZXR1cm5zIHRoZSBudW1iZXIgb2YgY29udGFjdHMgc2VudCBhcyBsaWZ0ZWQuIEVhY2ggcmVwb3J0IGlzIGFsc28gY291bnRlZCBpbiBuYXRpdmVfa2V5Ym9hcmRfY2Vuc3VzLiAqLwp1bnNpZ25lZCB3bjgwMzBfdG91Y2hwYWRfcmVwb3J0KGNvbnN0IHVpbnQ4X3QgaW5bV044MDMwX1RPVUNIUEFEX1JFUE9SVF0sIHVpbnQ4X3Qgb3V0W1dOODAzMF9UT1VDSFBBRF9SRVBPUlRdKTsKZXh0ZXJuIGludCB3bjgwMzBfa2VlcF9sb25lX2NvbnRhY3Q7ICAgLyogMToga2VlcCBhIHJlcG9ydCdzIG9ubHkgdG91Y2hpbmcgY29udGFjdCB3aXRob3V0IGNvbmZpZGVuY2UgKGJvb3QgYXJndW1lbnQga2V5Ym9hcmQtbG9uZT0xKSAqLwoKLyogV2hhdCB0aGUgdG91Y2hwYWQncyByZXBvcnRzIGNhcnJpZWQsIGZvciB0aGUgYm9vdCBsb2cuIEEgdG91Y2hpbmcgY29udGFjdCB3aXRob3V0IGNvbmZpZGVuY2UgaXMgb25lIHRoZSBjb250cm9sbGVyIGl0c2VsZiB0YWtlcyBmb3IKICogYSBwYWxtLCBzbyBhIHJlcG9ydCB3aG9zZSB0b3VjaGluZyBjb250YWN0cyBhbGwgbGFjayBjb25maWRlbmNlIG1vdmVzIG5vdGhpbmcgb24gdGhlIGhvc3Q6IHdoZXRoZXIgdGhvc2UgY29udGFjdHMgbGllIHN0aWxsIChhIGhhbmQKICogYXQgcmVzdCkgb3IgdHJhdmVsIGxpa2UgYSBmaW5nZXIgaXMgd2hhdCB0aGUgcGFpcnMsIHRoZWlyIHRyYXZlbCBhbmQgdGhlIGtlcHQgcmVwb3J0cyBzaG93LiAqLwojZGVmaW5lIFdOODAzMF9QQUxNX1NBTVBMRVMgNnUKc3RydWN0IHduODAzMF9jZW5zdXMgewogICAgdWludDMyX3QgcmVwb3J0czsgICAgICAgICAgICAgICAgICAgICAgICAgIC8qIHRvdWNocGFkIHJlcG9ydHMgKi8KICAgIHVpbnQzMl90IGlkbGU7ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvKiBub3RoaW5nIHRvdWNoaW5nICovCiAgICB1aW50MzJfdCBmaW5nZXJzOyAgICAgICAgICAgICAgICAgICAgICAgICAgLyogdG91Y2hpbmcgY29udGFjdHMsIGFsbCB3aXRoIGNvbmZpZGVuY2UgKi8KICAgIHVpbnQzMl90IG1peGVkOyAgICAgICAgICAgICAgICAgICAgICAgICAgICAvKiB0b3VjaGluZyBjb250YWN0cyB3aXRoIGFuZCB3aXRob3V0IGNvbmZpZGVuY2UgKi8KICAgIHVpbnQzMl90IHBhbG1zW1dOODAzMF9UT1VDSFBBRF9GSU5HRVJTXTsgICAvKiB0b3VjaGluZyBjb250YWN0cywgbm9uZSB3aXRoIGNvbmZpZGVuY2U6IG9uZSwgdHdvLCB0aHJlZSBvZiB0aGVtICovCiAgICB1aW50MzJfdCBiZXlvbmQ7ICAgICAgICAgICAgICAgICAgICAgICAgICAgLyogcmVwb3J0cyB3aXRoIGEgdG91Y2hpbmcgY29udGFjdCBpbiBhIHNsb3QgcGFzdCB0aGUgcmVwb3J0J3Mgb3duIGNvbnRhY3QgY291bnQgKi8KICAgIHVpbnQzMl90IG1vcmU7ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvKiByZXBvcnRzIHdob3NlIGNvbnRhY3QgY291bnQgaXMgYWJvdmUgdGhlIHRocmVlIGNvbnRhY3RzIGEgcmVwb3J0IGhvbGRzOiBhIGZyYW1lCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICogb2YgbW9yZSBjb250YWN0cyB0aGFuIG9uZSByZXBvcnQgY2Fycmllcywgd2hpbGUgdGhpcyBkcml2ZXIgdGFrZXMgZXZlcnkgcmVwb3J0CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICogZm9yIGEgd2hvbGUgZnJhbWUgKi8KICAgIHVpbnQzMl90IHBhbG1fcGFpcnM7ICAgICAgICAgICAgICAgICAgICAgICAvKiBhIHBhbG0gd2l0aCB0aGUgc2FtZSBjb250YWN0IGlkIGluIHRoZSBzYW1lIHNsb3Qgb2YgdGhlIHJlcG9ydCBiZWZvcmUgKi8KICAgIHVpbnQzMl90IHBhbG1fdHJhdmVsOyAgICAgICAgICAgICAgICAgICAgICAvKiB0aGUgY291bnRzIHRob3NlIHBhbG1zIG1vdmVkIGJldHdlZW4gdGhlIHR3byByZXBvcnRzLCBYIGFuZCBZIHN1bW1lZCAqLwogICAgaW50MzJfdCBwYWxtX3hbMl0sIHBhbG1feVsyXTsgICAgICAgICAgICAgIC8qIHRoZSBwYWxtcycgcmFuZ2UgYXMgdGhlIGNvbnRyb2xsZXIgc2VudCB0aGVtOiBtaW5pbXVtLCBtYXhpbXVtICgtMSBiZWZvcmUgdGhlIGZpcnN0KSAqLwogICAgdWludDMyX3Qgc2FtcGxlczsgICAgICAgICAgICAgICAgICAgICAgICAgIC8qIHJlcG9ydHMga2VwdCBpbiBzYW1wbGVbXSAqLwogICAgdWludDhfdCBzYW1wbGVbV044MDMwX1BBTE1fU0FNUExFU11bV044MDMwX1RPVUNIUEFEX1JFUE9SVF07ICAgLyogdGhlIDFzdCwgNHRoLCAxNnRoLCA2NHRoLCAyNTZ0aCBhbmQgMTAyNHRoIHJlcG9ydCB3aXRoIHBhbG1zIG9ubHkgKi8KICAgIHVpbnQ4X3QgbGFzdF9wYWxtczsgICAgICAgICAgICAgICAgICAgICAgICAvKiBiaXQgcGVyIHNsb3Q6IGEgcGFsbSBpbiB0aGUgcmVwb3J0IGJlZm9yZSwgd2hpY2ggaGFkIHBhbG1zIG9ubHkgKi8KICAgIHVpbnQ4X3QgbGFzdF9pZFtXTjgwMzBfVE9VQ0hQQURfRklOR0VSU107CiAgICB1aW50MTZfdCBsYXN0X3hbV044MDMwX1RPVUNIUEFEX0ZJTkdFUlNdLCBsYXN0X3lbV044MDMwX1RPVUNIUEFEX0ZJTkdFUlNdOwp9Owp2b2lkIHduODAzMF90b3VjaHBhZF9jZW5zdXMoc3RydWN0IHduODAzMF9jZW5zdXMgKmNlbnN1cywgY29uc3QgdWludDhfdCBpbltXTjgwMzBfVE9VQ0hQQURfUkVQT1JUXSk7Ci8qIFRoZSBjZW5zdXMgb2YgZXZlcnkgcmVwb3J0IHduODAzMF90b3VjaHBhZF9yZXBvcnQgaGFzIHByb2Nlc3NlZCAob25lIGNhbGxlciB0aHJlYWQ7IHRoZSBib290IGxvZyByZWFkcyBpdCB3aXRob3V0IGEgbG9jaykuICovCmV4dGVybiBzdHJ1Y3Qgd244MDMwX2NlbnN1cyBuYXRpdmVfa2V5Ym9hcmRfY2Vuc3VzOwoKLyogVGhlIGJ1Y2tldCBvZiBhIGdhcCBiZXR3ZWVuIHR3byB0b3VjaHBhZCByZXBvcnRzICh3bjgwMzBfZ2FwX2J1Y2tldCk6IHVuZGVyIDEwLCAyMCwgMzAsIDQ1LCA2MCwgMTAwLCAyNTAgbXMsIHRoZW4gdGhlIHJlc3QuICovCiNkZWZpbmUgV044MDMwX0dBUF9CVUNLRVRTIDh1CiNkZWZpbmUgV044MDMwX1BPSU5URVJfR0FQX01TIDYwdQp1bnNpZ25lZCB3bjgwMzBfZ2FwX2J1Y2tldCh1aW50MzJfdCBtcyk7CgovKiBUaGUgcmVwb3J0cyB0aGF0IHJlbGVhc2UgZXZlcnkga2V5LCBjb25zdW1lciB1c2FnZSBhbmQgZmluZ2VyIChpbnB1dCBnYXRlZCBvZmYpLiAqLwp2b2lkIHduODAzMF9yZWxlYXNlX3JlcG9ydHModWludDhfdCBrZXlib2FyZFtXTjgwMzBfS0VZQk9BUkRfUkVQT1JUXSwgdWludDhfdCBjb25zdW1lcltXTjgwMzBfQ09OU1VNRVJfUkVQT1JUXSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHVpbnQ4X3QgdG91Y2hwYWRbV044MDMwX1RPVUNIUEFEX1JFUE9SVF0pOwoKLyogTmF0aXZlIEFwcGxlIE11bHRpdG91Y2ggdHJhY2twYWQgZnJhbWluZyAoTVRDb21wYWN0VjcsIHJlcG9ydCBJRCAweDMxKSBmb3IgbWFjT1M6IGFzc2VtYmxlcyAxLi44LWZpbmdlciBQVFAgaHlicmlkIHBhY2tldHMsCiAqIG1hcHMgY29udHJvbGxlciBjb250YWN0cyBvbnRvIHNsb3QgSURzIDEuLjE1LCByZXRpcmVzIGNvbnRhY3RzIHRoYXQganVtcCBhY3Jvc3MgdGhlIHBhZCBhZnRlciA+IDYwIG1zLCBhbmQgYXBwZW5kcyBhIDQtYnl0ZQogKiBlbXB0eSBjb252ZXJnZW5jZSBmcmFtZSB3aGVuZXZlciB0aGUgbGFzdCB0b3VjaGluZyBjb250YWN0IGxpZnRzIHdpdGggbm8gYnV0dG9uIGhlbGQuICovCiNkZWZpbmUgV044MDMwX01UX0lEIDB4MzF1CiNkZWZpbmUgV044MDMwX01UX1NMT1RTIDE1dQojZGVmaW5lIFdOODAzMF9NVF9NQVhfRklOR0VSUyA4dQojZGVmaW5lIFdOODAzMF9NVF9NQVhfUkVQT1JUIDE0NHUKI2RlZmluZSBXTjgwMzBfTVRfTUFYX09VVCAzdQojZGVmaW5lIFdOODAzMF9NVF9KVU1QX0NPVU5UUyAzMDAKI2RlZmluZSBXTjgwMzBfTVRfU1RBR0VfVElNRU9VVF9NUyA4dQoKc3RydWN0IHduODAzMF9tdF9zbG90IHsKICAgIHVpbnQ4X3QgYWN0aXZlLCBjb250YWN0X2lkLCB0b3VjaGluZzsKICAgIHVpbnQxNl90IHgsIHk7Cn07CnN0cnVjdCB3bjgwMzBfbXRfZmluZ2VyIHsKICAgIHVpbnQ4X3QgY29udGFjdF9pZDsKICAgIHVpbnQxNl90IHgsIHk7Cn07CnN0cnVjdCB3bjgwMzBfbXQgewogICAgc3RydWN0IHduODAzMF9tdF9zbG90IHNsb3RzW1dOODAzMF9NVF9TTE9UU107CiAgICBzdHJ1Y3Qgd244MDMwX210X2ZpbmdlciBzdGFnZWRbV044MDMwX01UX01BWF9GSU5HRVJTXTsKICAgIHVpbnQ4X3Qgc3RhZ2VkX2NvdW50LCBzdGFnZWRfcGFja2V0c19sZWZ0LCBzdGFnZWRfYnV0dG9uczsKICAgIHVpbnQzMl90IHN0YWdlZF9hdF9tczsKICAgIHVpbnQ4X3QgYnV0dG9ucywgZmluZ2Vyc19kb3duLCB0c19zdGFydGVkOwogICAgLyogVGhlIHNsb3RzIHRoZSBsYXN0IGZyYW1lIHNlbnQgbGlmdGVkIChzdGF0ZSA3KTogYSBsYW5kaW5nIGNvbnRhY3QgdGFrZXMgYW5vdGhlciB3aGlsZSBvbmUgaXMgZnJlZS4gKi8KICAgIHVpbnQxNl90IHJldGlyZWRfbGFzdDsKICAgIHVpbnQzMl90IGF0X21zLCBsYXN0X3RzMjE7CiAgICB1aW50MzJfdCByZXBvcnRzLCBzZW50LCByZXN0YXJ0cywgd2lkZTsKICAgIHVpbnQzMl90IGdhcHNbV044MDMwX0dBUF9CVUNLRVRTXTsKfTsKc3RydWN0IHduODAzMF9tdF9iYXRjaCB7CiAgICB1bnNpZ25lZCBjb3VudDsKICAgIHVpbnQzMl90IGxlbmd0aFtXTjgwMzBfTVRfTUFYX09VVF07CiAgICB1aW50OF90IGRhdGFbV044MDMwX01UX01BWF9PVVRdW1dOODAzMF9NVF9NQVhfUkVQT1JUXTsKfTsKdW5zaWduZWQgd244MDMwX210X3JlcG9ydChzdHJ1Y3Qgd244MDMwX210ICpzdGF0ZSwgY29uc3QgdWludDhfdCB0b3VjaHBhZFtXTjgwMzBfVE9VQ0hQQURfUkVQT1JUXSwgdWludDMyX3Qgbm93X21zLAogICAgICAgICAgICAgICAgICAgICAgICAgIHN0cnVjdCB3bjgwMzBfbXRfYmF0Y2ggKm91dCk7CgovKiBLZXlib2FyZCBiYWNrbGlnaHQgaWRsZSBhdXRvLW9mZiwgbWljIGluZGljYXRvciBMRUQsIHR5cGluZyBwYWxtIHdpbmRvdywgYW5kIHVzZXItYWN0aXZpdHkgcmF0ZS1saW1pdCBwb2xpY2llcy4gKi8KI2RlZmluZSBXTjgwMzBfQkFDS0xJR0hUX0lETEVfTVMgMzAwMDB1CiNkZWZpbmUgV044MDMwX1RZUElOR19QQUxNX01TIDI1MHUKI2RlZmluZSBXTjgwMzBfVVNFUl9BQ1RJVklUWV9NSU5fTVMgMzAwMHUKCnN0YXRpYyBpbmxpbmUgdWludDhfdCB3bjgwMzBfZWZmZWN0aXZlX2JhY2tsaWdodCh1aW50MzJfdCBsZXZlbCwgaW50IGlucHV0X2VuYWJsZWQsIGludCBkaXNwbGF5X29mZiwgaW50IHNsZWVwaW5nLCBpbnQgaWRsZV9vZmYpCnsKICAgIGlmICghaW5wdXRfZW5hYmxlZCB8fCBkaXNwbGF5X29mZiB8fCBzbGVlcGluZyB8fCBpZGxlX29mZikgcmV0dXJuIDB1OwogICAgcmV0dXJuICh1aW50OF90KShsZXZlbCA+IFdOODAzMF9CQUNLTElHSFRfTUFYID8gV044MDMwX0JBQ0tMSUdIVF9NQVggOiBsZXZlbCk7Cn0KCnN0YXRpYyBpbmxpbmUgaW50IHduODAzMF9iYWNrbGlnaHRfaWRsZV9leHBpcmVkKHVpbnQzMl90IGxldmVsLCB1aW50NjRfdCBsYXN0X2lucHV0X21zLCB1aW50NjRfdCBub3dfbXMpCnsKICAgIGlmIChsZXZlbCA9PSAwdSB8fCBub3dfbXMgPCBsYXN0X2lucHV0X21zKSByZXR1cm4gMDsKICAgIHJldHVybiAobm93X21zIC0gbGFzdF9pbnB1dF9tcykgPj0gV044MDMwX0JBQ0tMSUdIVF9JRExFX01TID8gMSA6IDA7Cn0KCnN0YXRpYyBpbmxpbmUgdWludDhfdCB3bjgwMzBfZWZmZWN0aXZlX21pY19sZWQoaW50IGlucHV0X2VuYWJsZWQsIGludCBkaXNwbGF5X29mZiwgaW50IHNsZWVwaW5nLCB1aW50MzJfdCBtaWNfYWN0aXZlKQp7CiAgICByZXR1cm4gKGlucHV0X2VuYWJsZWQgJiYgIWRpc3BsYXlfb2ZmICYmICFzbGVlcGluZyAmJiBtaWNfYWN0aXZlICE9IDB1KSA/IFdOODAzMF9MRURfTUlDX09OIDogV044MDMwX0xFRF9NSUNfT0ZGOwp9CgpzdGF0aWMgaW5saW5lIGludCB3bjgwMzBfcmF0ZV9saW1pdF9lbGFwc2VkKHVpbnQ2NF90IGxhc3RfbXMsIHVpbnQ2NF90IG5vd19tcywgdWludDMyX3QgaW50ZXJ2YWxfbXMpCnsKICAgIGlmIChsYXN0X21zID09IDB1KSByZXR1cm4gMTsKICAgIGlmIChub3dfbXMgPCBsYXN0X21zKSByZXR1cm4gMDsKICAgIHJldHVybiAobm93X21zIC0gbGFzdF9tcykgPj0gaW50ZXJ2YWxfbXMgPyAxIDogMDsKfQoKLyogUmV0dXJucyAxIHdoZW4gYSBrZXlib2FyZCByZXBvcnQgaGFzIGFueSBub24tbW9kaWZpZXIga2V5IHByZXNzZWQgKGJ5dGVzIDMuLjgpLCBsZWF2aW5nIHB1cmUgbW9kaWZpZXIgaG9sZHMgYWxvbmUgZm9yIENtZCtjbGljay4gKi8Kc3RhdGljIGlubGluZSBpbnQgd244MDMwX2lzX3R5cGluZ19rZXkoY29uc3QgdWludDhfdCByZXBvcnRbV044MDMwX0tFWUJPQVJEX1JFUE9SVF0pCnsKICAgIGlmICghcmVwb3J0IHx8IHJlcG9ydFswXSAhPSBXTjgwMzBfS0VZQk9BUkRfSUQpIHJldHVybiAwOwogICAgZm9yICh1bnNpZ25lZCBpID0gM3U7IGkgPCBXTjgwMzBfS0VZQk9BUkRfUkVQT1JUOyArK2kpIHsKICAgICAgICBpZiAocmVwb3J0W2ldICE9IDB1KSByZXR1cm4gMTsKICAgIH0KICAgIHJldHVybiAwOwp9CgojaWZkZWYgX19jcGx1c3BsdXMKfQojZW5kaWYKI2VuZGlmCg==
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+/* The Nanosic WN8030 keyboard controller of the sheng keyboard cover: I2C client 0x4c on QUP2 SE1. Its boot ROM takes a RAM image over I2C,
+ * then the firmware raises GPIO 62 for every 68-byte frame it has; the host reads the frame with register 0x4c. Frames carry the keyboard
+ * (report 5), consumer (report 6) and touchpad (report 0x19) input reports of the cover, and vendor messages (attach state, the cover's
+ * accelerometer, authentication). Host commands are 66-byte writes to register 0x5c. This is the message codec only: no I/O, no waits. */
+#ifndef WN8030_H
+#define WN8030_H
+#include <stdint.h>
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+#define WN8030_ADDRESS 0x4cu
+#define WN8030_REG_WRITE 0x5cu
+#define WN8030_REG_READ 0x4cu
+#define WN8030_FRAME_BYTES 68u
+#define WN8030_COMMAND_BYTES 66u        /* after the register byte */
+#define WN8030_BOOT_ID 0xc8u
+/* Boot ROM commands, written as {0x5c, command}; the state is read back as register 0x5c after {0x5c, 0x05}. */
+#define WN8030_ROM_ID 0x04u
+#define WN8030_ROM_STATE 0x05u
+#define WN8030_ROM_VERIFY 0x08u
+#define WN8030_ROM_BOOT 0x09u
+enum {Wn8030RomIdle = 0, Wn8030RomHeader = 1, Wn8030RomVerified = 3};
+
+/* The RAM image: a 64-byte header at 0x7fc0 ("NANO IC"), the code from 0x8000. */
+#define WN8030_IMAGE_HEADER 0x7fc0u
+#define WN8030_IMAGE_CODE 0x8000u
+#define WN8030_IMAGE_MIN 0xa000u
+#define WN8030_HEADER_COMMAND_BYTES 65u
+#define WN8030_DATA_COMMAND_BYTES 512u
+#define WN8030_DATA_CHUNK 503u
+
+/* Control commands (66-byte frames {0x32, 0, 0x4e, 0x31, 0x80, 0x38, command, length, payload, checksum}). */
+#define WN8030_CMD_TOUCHPAD 0x21u       /* 1 enables the touchpad reports */
+#define WN8030_CMD_BACKLIGHT 0x23u      /* 0..100 */
+#define WN8030_CMD_KEYBOARD_POWER 0x25u /* 1 keeps the cover's own controller awake */
+#define WN8030_CMD_INDICATOR 0x2eu      /* one of the indicator values below */
+#define WN8030_LED_CAPS_ON 0xfdu
+#define WN8030_LED_CAPS_OFF 0xfcu
+#define WN8030_LED_MIC_ON 0xf7u
+#define WN8030_LED_MIC_OFF 0xf3u
+#define WN8030_BACKLIGHT_MAX 100u
+
+/* Input report sizes, report ID included. */
+#define WN8030_KEYBOARD_REPORT 9u
+#define WN8030_CONSUMER_REPORT 3u
+#define WN8030_TOUCHPAD_REPORT 21u
+/* Touchpad report: buttons, three fingers of {flags (bit 0 tip, 1 in range, 2 confidence), contact id, X, Y (little-endian)}, count. */
+#define WN8030_TOUCHPAD_FINGERS 3u
+#define WN8030_TOUCHPAD_X_MAX 3047u
+#define WN8030_TOUCHPAD_Y_MAX 2031u
+#define WN8030_KEYBOARD_ID 0x05u
+#define WN8030_CONSUMER_ID 0x06u
+#define WN8030_TOUCHPAD_ID 0x19u
+
+enum {
+    Wn8030Invalid = 0,      /* no frame (bad magic or empty) */
+    Wn8030Keyboard,         /* report points at WN8030_KEYBOARD_REPORT bytes */
+    Wn8030Consumer,
+    Wn8030Touchpad,
+    Wn8030Attach,           /* attached: 1 the cover is on, 0 it is off, -1 a state change in progress */
+    Wn8030Accel,            /* the cover's accelerometer: x, y, z in 1/256 g, axes of the tablet */
+    Wn8030AuthRequest,      /* the cover asks for authentication */
+    Wn8030AuthInit,
+    Wn8030AuthChallenge,
+    Wn8030Other
+};
+
+typedef struct {
+    int kind;
+    const uint8_t *report;
+    uint32_t length;
+    int attached;
+    int16_t x, y, z;
+    uint8_t auth_param;         /* AuthRequest: frame byte 9 */
+    const uint8_t *uid;         /* AuthInit: the cover's 16-byte uid (inside the frame) */
+    const uint8_t *challenge;   /* AuthChallenge: the cover's 16-byte challenge (inside the frame) */
+} Wn8030Frame;
+
+uint8_t wn8030_sum8(const uint8_t *bytes, uint32_t length);
+/* The sum of little-endian 32-bit words over length bytes (bytes past the end read as zero). */
+uint32_t wn8030_sum32(const uint8_t *bytes, uint32_t length);
+
+/* A control command with its register byte: out[0] = 0x5c, then the 66-byte frame. Returns the bytes to write (67), 0 for a payload
+ * over 57 bytes. */
+uint32_t wn8030_control(uint8_t out[1 + WN8030_COMMAND_BYTES], uint8_t command, const uint8_t *payload, uint8_t length);
+
+/* Authentication (the cover locks its input after 7 requests that go unanswered). A round: the cover asks (0x24), the host sends 0x31
+ * "MIAUTH", the cover answers with its uid (0x31), the host sends 0x32 with the key slot and a fixed challenge, the cover answers with
+ * its challenge (0x32), the host sends 0x33 with the 16-byte token computed from both. */
+#define WN8030_AUTH_INIT 0x31u
+#define WN8030_AUTH_S3T1 0x32u
+#define WN8030_AUTH_S5T1 0x33u
+#define WN8030_AUTH_BYTES 16u
+#define WN8030_AUTH_TIMEOUT_MS 5000u
+/* Authentication commands with the register byte (67 bytes): the control layout, but frame byte 2 is 0x4f, not 0x4e. */
+uint32_t wn8030_auth_init(uint8_t out[1 + WN8030_COMMAND_BYTES]);
+uint32_t wn8030_auth_s3t1(uint8_t out[1 + WN8030_COMMAND_BYTES]);
+uint32_t wn8030_auth_s5t1(uint8_t out[1 + WN8030_COMMAND_BYTES], const uint8_t token[WN8030_AUTH_BYTES]);
+enum wn8030_auth_stage {Wn8030AuthIdle, Wn8030AuthSentInit, Wn8030AuthSentChallenge, Wn8030AuthWaitingToken, Wn8030AuthDone};
+enum wn8030_auth_action {Wn8030AuthNothing, Wn8030AuthSendInit, Wn8030AuthSendS3t1, Wn8030AuthAskToken, Wn8030AuthSendToken};
+struct wn8030_auth {
+    uint32_t gen;                         /* bumped when a round starts, times out, or the cover goes away: a token for an older gen is dropped */
+    uint8_t stage;                        /* enum wn8030_auth_stage */
+    uint32_t since_ms;                    /* when the current stage began */
+    uint8_t uid[WN8030_AUTH_BYTES], challenge[WN8030_AUTH_BYTES], token[WN8030_AUTH_BYTES];
+    uint32_t requests, unanswered, rounds, done, timeouts, stale, failed;   /* counters for the log and ioreg */
+};
+/* One cover frame (kind AuthRequest/AuthInit/AuthChallenge; others return Nothing). ready: the token service can take a request. */
+enum wn8030_auth_action wn8030_auth_frame(struct wn8030_auth *a, const Wn8030Frame *f, uint32_t now_ms, int ready);
+/* The token service answered for gen; returns SendToken (a->token holds it) only for the current gen while WaitingToken and status 0.
+ * It keeps returning SendToken until wn8030_auth_sent_token is called (the caller is serial). A token that is not taken for gen or
+ * stage counts as stale; a failed one (status not 0 or no token) counts as failed and ends the round. */
+enum wn8030_auth_action wn8030_auth_token(struct wn8030_auth *a, uint32_t gen, int status, const uint8_t token[WN8030_AUTH_BYTES], uint32_t now_ms);
+void wn8030_auth_sent_token(struct wn8030_auth *a, uint32_t now_ms);   /* stage Done, ++done */
+void wn8030_auth_reset(struct wn8030_auth *a);                          /* detach / link interrupted: ++gen, stage Idle; since_ms and the counters stay */
+void wn8030_auth_tick(struct wn8030_auth *a, uint32_t now_ms);         /* a stage other than Idle/Done older than the timeout: Idle, ++timeouts */
+
+/* Checks a RAM image (size, header magic, code inside the file, the header's byte sum of the code); returns 0 and the code size, or a
+ * negative step: -1 size, -2 magic, -3 code size, -4 code checksum. */
+int wn8030_image_check(const uint8_t *image, uint32_t size, uint32_t *code_size);
+/* The header command with its register byte (66 bytes). */
+uint32_t wn8030_header_command(uint8_t out[1 + WN8030_HEADER_COMMAND_BYTES], const uint8_t *image, uint32_t code_size);
+/* The data command for the code at offset with its register byte (513 bytes); *next is the offset of the following chunk. */
+uint32_t wn8030_data_command(uint8_t out[1 + WN8030_DATA_COMMAND_BYTES], const uint8_t *image, uint32_t code_size, uint32_t offset,
+                             uint32_t *next);
+
+/* Classifies one frame read from register 0x4c. */
+int wn8030_parse(const uint8_t frame[WN8030_FRAME_BYTES], Wn8030Frame *out);
+
+/* The touchpad report as the host's device takes it: Y counted from the other edge (the controller's Y grows toward the hinge) and a
+ * touching contact without confidence (a palm) sent as lifted, since iPadOS's trackpad filter fails on a touching palm that is the last
+ * contact of a frame. Returns the number of contacts sent as lifted. Each report is also counted in native_keyboard_census. */
+unsigned wn8030_touchpad_report(const uint8_t in[WN8030_TOUCHPAD_REPORT], uint8_t out[WN8030_TOUCHPAD_REPORT]);
+extern int wn8030_keep_lone_contact;   /* 1: keep a report's only touching contact without confidence (boot argument keyboard-lone=1) */
+
+/* What the touchpad's reports carried, for the boot log. A touching contact without confidence is one the controller itself takes for
+ * a palm, so a report whose touching contacts all lack confidence moves nothing on the host: whether those contacts lie still (a hand
+ * at rest) or travel like a finger is what the pairs, their travel and the kept reports show. */
+#define WN8030_PALM_SAMPLES 6u
+struct wn8030_census {
+    uint32_t reports;                          /* touchpad reports */
+    uint32_t idle;                             /* nothing touching */
+    uint32_t fingers;                          /* touching contacts, all with confidence */
+    uint32_t mixed;                            /* touching contacts with and without confidence */
+    uint32_t palms[WN8030_TOUCHPAD_FINGERS];   /* touching contacts, none with confidence: one, two, three of them */
+    uint32_t beyond;                           /* reports with a touching contact in a slot past the report's own contact count */
+    uint32_t more;                             /* reports whose contact count is above the three contacts a report holds: a frame
+                                                * of more contacts than one report carries, while this driver takes every report
+                                                * for a whole frame */
+    uint32_t palm_pairs;                       /* a palm with the same contact id in the same slot of the report before */
+    uint32_t palm_travel;                      /* the counts those palms moved between the two reports, X and Y summed */
+    int32_t palm_x[2], palm_y[2];              /* the palms' range as the controller sent them: minimum, maximum (-1 before the first) */
+    uint32_t samples;                          /* reports kept in sample[] */
+    uint8_t sample[WN8030_PALM_SAMPLES][WN8030_TOUCHPAD_REPORT];   /* the 1st, 4th, 16th, 64th, 256th and 1024th report with palms only */
+    uint8_t last_palms;                        /* bit per slot: a palm in the report before, which had palms only */
+    uint8_t last_id[WN8030_TOUCHPAD_FINGERS];
+    uint16_t last_x[WN8030_TOUCHPAD_FINGERS], last_y[WN8030_TOUCHPAD_FINGERS];
+};
+void wn8030_touchpad_census(struct wn8030_census *census, const uint8_t in[WN8030_TOUCHPAD_REPORT]);
+/* The census of every report wn8030_touchpad_report has processed (one caller thread; the boot log reads it without a lock). */
+extern struct wn8030_census native_keyboard_census;
+
+/* The bucket of a gap between two touchpad reports (wn8030_gap_bucket): under 10, 20, 30, 45, 60, 100, 250 ms, then the rest. */
+#define WN8030_GAP_BUCKETS 8u
+#define WN8030_POINTER_GAP_MS 60u
+unsigned wn8030_gap_bucket(uint32_t ms);
+
+/* The reports that release every key, consumer usage and finger (input gated off). */
+void wn8030_release_reports(uint8_t keyboard[WN8030_KEYBOARD_REPORT], uint8_t consumer[WN8030_CONSUMER_REPORT],
+                            uint8_t touchpad[WN8030_TOUCHPAD_REPORT]);
+
+/* Native Apple Multitouch trackpad framing (MTCompactV7, report ID 0x31) for macOS: assembles 1..8-finger PTP hybrid packets,
+ * maps controller contacts onto slot IDs 1..15, retires contacts that jump across the pad after > 60 ms, and appends a 4-byte
+ * empty convergence frame whenever the last touching contact lifts with no button held. */
+#define WN8030_MT_ID 0x31u
+#define WN8030_MT_SLOTS 15u
+#define WN8030_MT_MAX_FINGERS 8u
+#define WN8030_MT_MAX_REPORT 144u
+#define WN8030_MT_MAX_OUT 3u
+#define WN8030_MT_JUMP_COUNTS 300
+#define WN8030_MT_STAGE_TIMEOUT_MS 8u
+
+struct wn8030_mt_slot {
+    uint8_t active, contact_id, touching;
+    uint16_t x, y;
+};
+struct wn8030_mt_finger {
+    uint8_t contact_id;
+    uint16_t x, y;
+};
+struct wn8030_mt {
+    struct wn8030_mt_slot slots[WN8030_MT_SLOTS];
+    struct wn8030_mt_finger staged[WN8030_MT_MAX_FINGERS];
+    uint8_t staged_count, staged_packets_left, staged_buttons;
+    uint32_t staged_at_ms;
+    uint8_t buttons, fingers_down, ts_started;
+    /* The slots the last frame sent lifted (state 7): a landing contact takes another while one is free. */
+    uint16_t retired_last;
+    uint32_t at_ms, last_ts21;
+    uint32_t reports, sent, restarts, wide;
+    uint32_t gaps[WN8030_GAP_BUCKETS];
+};
+struct wn8030_mt_batch {
+    unsigned count;
+    uint32_t length[WN8030_MT_MAX_OUT];
+    uint8_t data[WN8030_MT_MAX_OUT][WN8030_MT_MAX_REPORT];
+};
+unsigned wn8030_mt_report(struct wn8030_mt *state, const uint8_t touchpad[WN8030_TOUCHPAD_REPORT], uint32_t now_ms,
+                          struct wn8030_mt_batch *out);
+
+/* Keyboard backlight idle auto-off, mic indicator LED, typing palm window, and user-activity rate-limit policies. */
+#define WN8030_BACKLIGHT_IDLE_MS 30000u
+#define WN8030_TYPING_PALM_MS 250u
+#define WN8030_USER_ACTIVITY_MIN_MS 3000u
+
+static inline uint8_t wn8030_effective_backlight(uint32_t level, int input_enabled, int display_off, int sleeping, int idle_off)
+{
+    if (!input_enabled || display_off || sleeping || idle_off) return 0u;
+    return (uint8_t)(level > WN8030_BACKLIGHT_MAX ? WN8030_BACKLIGHT_MAX : level);
+}
+
+static inline int wn8030_backlight_idle_expired(uint32_t level, uint64_t last_input_ms, uint64_t now_ms)
+{
+    if (level == 0u || now_ms < last_input_ms) return 0;
+    return (now_ms - last_input_ms) >= WN8030_BACKLIGHT_IDLE_MS ? 1 : 0;
+}
+
+static inline uint8_t wn8030_effective_mic_led(int input_enabled, int display_off, int sleeping, uint32_t mic_active)
+{
+    return (input_enabled && !display_off && !sleeping && mic_active != 0u) ? WN8030_LED_MIC_ON : WN8030_LED_MIC_OFF;
+}
+
+static inline int wn8030_rate_limit_elapsed(uint64_t last_ms, uint64_t now_ms, uint32_t interval_ms)
+{
+    if (last_ms == 0u) return 1;
+    if (now_ms < last_ms) return 0;
+    return (now_ms - last_ms) >= interval_ms ? 1 : 0;
+}
+
+/* Returns 1 when a keyboard report has any non-modifier key pressed (bytes 3..8), leaving pure modifier holds alone for Cmd+click. */
+static inline int wn8030_is_typing_key(const uint8_t report[WN8030_KEYBOARD_REPORT])
+{
+    if (!report || report[0] != WN8030_KEYBOARD_ID) return 0;
+    for (unsigned i = 3u; i < WN8030_KEYBOARD_REPORT; ++i) {
+        if (report[i] != 0u) return 1;
+    }
+    return 0;
+}
+
+#ifdef __cplusplus
+}
+#endif
+#endif

@@ -1,1 +1,252 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gRnJvbnQgcHJpdmFjeSBncmVlbiBMRUQgY29udHJvbGxlciBmb3IgdGhlIHNoZW5nIGJvYXJkIChQTTg1NTAgTFBHIGNoYW5uZWwgMiArIFRSSUxFRCBncmVlbiBzaW5rKS4KLy8gRmFpbC1jbG9zZWQgb3ZlciBTUE1JIGFyYml0ZXIgdjc6IHZlcmlmaWVzIHBlcmlwaGVyYWwgdHlwZS9zdWJ0eXBlIGFuZCBFRSBvd25lcnNoaXAgcmVhZC1vbmx5IGJlZm9yZSBhbnkgd3JpdGUuCi8vIERyaXZlbiBieSBhIHNpbmdsZSBkZWRpY2F0ZWQgd29ya2VyIHRocmVhZCByZWFjdGluZyB0byBtaWMtYWN0aXZlIGVkZ2VzLCBrZXJuLnVuaXhudV9sZWRfbW9kZSwgYW5kIHNsZWVwL3dha2UuCiNpbmNsdWRlIDxJT0tpdC9JT0xpYi5oPgojaW5jbHVkZSA8SU9LaXQvSU9TZXJ2aWNlLmg+CiNpbmNsdWRlIDxJT0tpdC9JT01lbW9yeURlc2NyaXB0b3IuaD4KI2luY2x1ZGUgPElPS2l0L0lPRGV2aWNlTWVtb3J5Lmg+CiNpbmNsdWRlIDxJT0tpdC9JT01lc3NhZ2UuaD4KI2luY2x1ZGUgPElPS2l0L0lPTG9ja3MuaD4KI2luY2x1ZGUgPGtlcm4vdGhyZWFkLmg+CiNpbmNsdWRlIDxrZXJuL2Nsb2NrLmg+CiNpbmNsdWRlIDxzdGRpbnQuaD4KI2lmIGRlZmluZWQoWE5VX1RBUkdFVF9PU19PU1gpICYmIFhOVV9UQVJHRVRfT1NfT1NYCiNpbmNsdWRlIDxJT0tpdC9wd3JfbWd0L1Jvb3REb21haW4uaD4KI2VuZGlmCiNpbmNsdWRlICJTaGVuZ0xlZC5oIgojaW5jbHVkZSAiU2hlbmdQb3dlclBvbGljeS5oIgoKZXh0ZXJuICJDIiB7CmV4dGVybiB2b2xhdGlsZSB1aW50MzJfdCBzaGVuZ19hdWRpb19taWNfYWN0aXZlIF9fYXR0cmlidXRlX18oKHdlYWtfaW1wb3J0KSk7CmV4dGVybiB2b2xhdGlsZSB1aW50MzJfdCBzaGVuZ19zeXN0ZW1fc2xlZXBpbmcgX19hdHRyaWJ1dGVfXygod2Vha19pbXBvcnQpKTsKLy8gWzBdIHN0YWdlICgxIHByb2JpbmcsIDIgcmVhZHksIC0xIG1hcCBmYWlsZWQsIC0yIHZlcmlmeSByZWZ1c2VkLCAtMyB0aHJlYWQgZmFpbGVkKQovLyBbMV0gcHJvYmUgcmMgKDAgb2ssIDEuLjEwIHJlZnVzYWwgY29kZSBmcm9tIHNoZW5nX2xlZF9wcm9iZV9pZHMpCi8vIFsyXSBMUEcgYXBpZCB8IHR5cGU8PDE2IHwgc3VidHlwZTw8MjQKLy8gWzNdIFRSSUxFRCBhcGlkIHwgdHlwZTw8MTYgfCBzdWJ0eXBlPDwyNAovLyBbNF0gY3VycmVudCBzdGF0ZSAoMCBvZmYsIDEgb24pCi8vIFs1XSBhcHBseSBjb3VudCwgWzZdIGFwcGx5IGVycm9yIGNvdW50Ci8vIFs3XSBsYXN0IGRlc2lyZWQgKG1vZGU8PDggfCBtaWM8PDQgfCBzbGVlcDw8MiB8IHdhbnRPbikKdm9sYXRpbGUgaW50MzJfdCBuYXRpdmVfbGVkX3N0YXRzWzhdOwp9CgpuYW1lc3BhY2UgewpzdHJ1Y3QgV2luZG93IHsKICAgIElPTWVtb3J5TWFwICptYXA7CiAgICB2b2xhdGlsZSB1aW50MzJfdCAqdmE7Cn07Cgpib29sIG1hcFdpbmRvdyhXaW5kb3cgJncsIHVpbnQ2NF90IGJhc2UsIHVpbnQ2NF90IHNpemUpCnsKICAgIElPRGV2aWNlTWVtb3J5ICptZW1vcnkgPSBJT0RldmljZU1lbW9yeTo6d2l0aFJhbmdlKGJhc2UsIHNpemUpOwogICAgdy5tYXAgPSBtZW1vcnkgPyBtZW1vcnktPm1hcChrSU9NYXBBbnl3aGVyZSB8IGtJT01hcEluaGliaXRDYWNoZSkgOiBudWxscHRyOwogICAgaWYgKG1lbW9yeSkgbWVtb3J5LT5yZWxlYXNlKCk7CiAgICB3LnZhID0gdy5tYXAgPyByZWludGVycHJldF9jYXN0PHZvbGF0aWxlIHVpbnQzMl90ICo+KHcubWFwLT5nZXRWaXJ0dWFsQWRkcmVzcygpKSA6IG51bGxwdHI7CiAgICByZXR1cm4gdy52YSAhPSBudWxscHRyOwp9Cgp2b2lkIHJlbGVhc2VXaW5kb3coV2luZG93ICZ3KQp7CiAgICBpZiAody5tYXApIHcubWFwLT5yZWxlYXNlKCk7CiAgICB3ID0ge307Cn0KCnZvbGF0aWxlIHVpbnQzMl90IGdTdGFydGVkOwp2b2xhdGlsZSB1aW50MzJfdCBnUmVhZHk7CnZvbGF0aWxlIHVpbnQzMl90IGdXYWtlU2VxOwp2b2xhdGlsZSB1aW50MzJfdCBnRG9uZVNlcTsKdm9sYXRpbGUgdWludDMyX3QgZ0xvY2FsU2xlZXBpbmc7CmludCBnV2FrZUV2ZW50OwoKdWludDMyX3QgcmVhZE1pY0FjdGl2ZSgpCnsKICAgIHJldHVybiAmc2hlbmdfYXVkaW9fbWljX2FjdGl2ZSA/IF9fYXRvbWljX2xvYWRfbigmc2hlbmdfYXVkaW9fbWljX2FjdGl2ZSwgX19BVE9NSUNfQUNRVUlSRSkgOiAwdTsKfQoKdWludDMyX3QgcmVhZFNsZWVwaW5nKCkKewogICAgY29uc3QgdWludDMyX3QgbG9jYWwgPSBfX2F0b21pY19sb2FkX24oJmdMb2NhbFNsZWVwaW5nLCBfX0FUT01JQ19BQ1FVSVJFKTsKICAgIGNvbnN0IHVpbnQzMl90IHN5cyA9ICZzaGVuZ19zeXN0ZW1fc2xlZXBpbmcgPyBfX2F0b21pY19sb2FkX24oJnNoZW5nX3N5c3RlbV9zbGVlcGluZywgX19BVE9NSUNfQUNRVUlSRSkgOiAwdTsKICAgIHJldHVybiAobG9jYWwgfHwgc3lzKSA/IDF1IDogMHU7Cn0KCnZvaWQgd2FrZVdvcmtlcigpCnsKICAgIF9fYXRvbWljX2FkZF9mZXRjaCgmZ1dha2VTZXEsIDF1LCBfX0FUT01JQ19BQ1FfUkVMKTsKICAgIHRocmVhZF93YWtldXAoJmdXYWtlRXZlbnQpOwp9CgojaWYgZGVmaW5lZChYTlVfVEFSR0VUX09TX09TWCkgJiYgWE5VX1RBUkdFVF9PU19PU1gKSU9SZXR1cm4gbGVkU2xlZXBXYWtlKHZvaWQgKiwgdm9pZCAqLCBuYXR1cmFsX3QgbWVzc2FnZSwgSU9TZXJ2aWNlICosIHZvaWQgKiwgdm1fc2l6ZV90KQp7CiAgICBzd2l0Y2ggKG1lc3NhZ2UpIHsKICAgIGNhc2Uga0lPTWVzc2FnZVN5c3RlbVdpbGxTbGVlcDogewogICAgICAgIF9fYXRvbWljX3N0b3JlX24oJmdMb2NhbFNsZWVwaW5nLCAxdSwgX19BVE9NSUNfUkVMRUFTRSk7CiAgICAgICAgaWYgKF9fYXRvbWljX2xvYWRfbigmZ1JlYWR5LCBfX0FUT01JQ19BQ1FVSVJFKSkgewogICAgICAgICAgICBjb25zdCB1aW50MzJfdCB0YXJnZXQgPSBfX2F0b21pY19hZGRfZmV0Y2goJmdXYWtlU2VxLCAxdSwgX19BVE9NSUNfQUNRX1JFTCk7CiAgICAgICAgICAgIHRocmVhZF93YWtldXAoJmdXYWtlRXZlbnQpOwogICAgICAgICAgICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwgMjU7ICsraSkgewogICAgICAgICAgICAgICAgaWYgKChpbnQzMl90KShfX2F0b21pY19sb2FkX24oJmdEb25lU2VxLCBfX0FUT01JQ19BQ1FVSVJFKSAtIHRhcmdldCkgPj0gMCkgYnJlYWs7CiAgICAgICAgICAgICAgICBJT1NsZWVwKDIpOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGJyZWFrOwogICAgfQogICAgY2FzZSBrSU9NZXNzYWdlU3lzdGVtV2lsbE5vdFNsZWVwOgogICAgY2FzZSBrSU9NZXNzYWdlU3lzdGVtSGFzUG93ZXJlZE9uOgogICAgICAgIF9fYXRvbWljX3N0b3JlX24oJmdMb2NhbFNsZWVwaW5nLCAwdSwgX19BVE9NSUNfUkVMRUFTRSk7CiAgICAgICAgaWYgKF9fYXRvbWljX2xvYWRfbigmZ1JlYWR5LCBfX0FUT01JQ19BQ1FVSVJFKSkgd2FrZVdvcmtlcigpOwogICAgICAgIGJyZWFrOwogICAgZGVmYXVsdDoKICAgICAgICBicmVhazsKICAgIH0KICAgIHJldHVybiBrSU9SZXR1cm5TdWNjZXNzOwp9CiNlbmRpZgoKdm9pZCBsZWRUaHJlYWQodm9pZCAqLCB3YWl0X3Jlc3VsdF90KQp7CiAgICB0aHJlYWRfc2V0X3RocmVhZF9uYW1lKGN1cnJlbnRfdGhyZWFkKCksICJzaGVuZyBsZWQiKTsKCiAgICBXaW5kb3cgY29yZSA9IHt9LCBjbmZnID0ge30sIG9icyA9IHt9LCBjaG4gPSB7fTsKICAgIGlmICghbWFwV2luZG93KGNvcmUsIFNIRU5HX0xFRF9TUE1JX0NPUkUsIFNIRU5HX0xFRF9TUE1JX0NPUkVfQllURVMpIHx8CiAgICAgICAgIW1hcFdpbmRvdyhjbmZnLCBTSEVOR19MRURfU1BNSV9DTkZHLCBTSEVOR19MRURfU1BNSV9DTkZHX0JZVEVTKSkgewogICAgICAgIHJlbGVhc2VXaW5kb3coY29yZSk7CiAgICAgICAgcmVsZWFzZVdpbmRvdyhjbmZnKTsKICAgICAgICBuYXRpdmVfbGVkX3N0YXRzWzBdID0gLTE7CiAgICAgICAgSU9Mb2coInNoZW5nIGxlZDogc3BtaSBtYXAgZmFpbGVkXG4iKTsKICAgICAgICByZXR1cm47CiAgICB9CgogICAgYnJfYXJiaXRlciBhcmIgPSB7Y29yZS52YSwgY25mZy52YSwgU0hFTkdfTEVEX1NQTUlfRUV9OwogICAgdWludDMyX3QgdmVyID0gMCwgYXBpZHMgPSAwOwogICAgaW50IHJjID0gc2hlbmdfbGVkX2NoZWNrX2FyYml0ZXIoJmFyYiwgJnZlciwgJmFwaWRzKTsKICAgIGlmIChyYyAhPSBTSEVOR19MRURfT0spIHsKICAgICAgICByZWxlYXNlV2luZG93KGNvcmUpOwogICAgICAgIHJlbGVhc2VXaW5kb3coY25mZyk7CiAgICAgICAgbmF0aXZlX2xlZF9zdGF0c1sxXSA9IHJjOwogICAgICAgIG5hdGl2ZV9sZWRfc3RhdHNbMF0gPSAtMjsKICAgICAgICBJT0xvZygic2hlbmcgbGVkOiBhcmJpdGVyIGNoZWNrIHJlZnVzZWQgcmM9JWQgdmVyPTB4JXggYXBpZHM9JXVcbiIsIHJjLCB2ZXIsIGFwaWRzKTsKICAgICAgICByZXR1cm47CiAgICB9CgogICAgY29uc3QgdWludDY0X3Qgb2JzQnl0ZXMgPSAoKHVpbnQ2NF90KUJSX09CU19BUElEX1NUUklERSAqIGFwaWRzICsgMHhmZmZ1KSAmIH4weGZmZnVsbDsKICAgIGNvbnN0IHVpbnQ2NF90IGNobkJ5dGVzID0gKHVpbnQ2NF90KUJSX0NITkxfQVBJRF9TVFJJREUgKiBhcGlkczsKICAgIGlmICghbWFwV2luZG93KG9icywgU0hFTkdfTEVEX1NQTUlfT0JTLCBvYnNCeXRlcykgfHwKICAgICAgICAhbWFwV2luZG93KGNobiwgU0hFTkdfTEVEX1NQTUlfQ0hOLCBjaG5CeXRlcykpIHsKICAgICAgICByZWxlYXNlV2luZG93KG9icyk7CiAgICAgICAgcmVsZWFzZVdpbmRvdyhjaG4pOwogICAgICAgIHJlbGVhc2VXaW5kb3coY29yZSk7CiAgICAgICAgcmVsZWFzZVdpbmRvdyhjbmZnKTsKICAgICAgICBuYXRpdmVfbGVkX3N0YXRzWzBdID0gLTE7CiAgICAgICAgSU9Mb2coInNoZW5nIGxlZDogc3BtaSBjaGFubmVsIG1hcCBmYWlsZWRcbiIpOwogICAgICAgIHJldHVybjsKICAgIH0KCiAgICBzaGVuZ19sZWRfaHcgaHcgPSB7fTsKICAgIHJjID0gc2hlbmdfbGVkX3Byb2JlX2lkcyhvYnMudmEsICZhcmIsICZodyk7CiAgICBuYXRpdmVfbGVkX3N0YXRzWzFdID0gcmM7CiAgICBuYXRpdmVfbGVkX3N0YXRzWzJdID0gKGh3LmxwZ19hcGlkID49IDAgPyAoaHcubHBnX2FwaWQgJiAweGZmZmYpIDogMHhmZmZmKSB8CiAgICAgICAgICAgICAgICAgICAgICAgICAgKChpbnQzMl90KWh3LmxwZ190eXBlIDw8IDE2KSB8ICgoaW50MzJfdClody5scGdfc3VidHlwZSA8PCAyNCk7CiAgICBuYXRpdmVfbGVkX3N0YXRzWzNdID0gKGh3LnRyaWxlZF9hcGlkID49IDAgPyAoaHcudHJpbGVkX2FwaWQgJiAweGZmZmYpIDogMHhmZmZmKSB8CiAgICAgICAgICAgICAgICAgICAgICAgICAgKChpbnQzMl90KWh3LnRyaWxlZF90eXBlIDw8IDE2KSB8ICgoaW50MzJfdClody50cmlsZWRfc3VidHlwZSA8PCAyNCk7CiAgICBpZiAocmMgIT0gU0hFTkdfTEVEX09LIHx8ICFody52ZXJpZmllZCkgewogICAgICAgIHJlbGVhc2VXaW5kb3cob2JzKTsKICAgICAgICByZWxlYXNlV2luZG93KGNobik7CiAgICAgICAgcmVsZWFzZVdpbmRvdyhjb3JlKTsKICAgICAgICByZWxlYXNlV2luZG93KGNuZmcpOwogICAgICAgIG5hdGl2ZV9sZWRfc3RhdHNbMF0gPSAtMjsKICAgICAgICBJT0xvZygic2hlbmcgbGVkOiByZWZ1c2VkIHdyaXRlcyByYz0lZCBscGc9JWQoMHglMDJ4LzB4JTAyeCkgdHJpbGVkPSVkKDB4JTAyeC8weCUwMngpXG4iLAogICAgICAgICAgICAgIHJjLCBody5scGdfYXBpZCwgaHcubHBnX3R5cGUsIGh3LmxwZ19zdWJ0eXBlLCBody50cmlsZWRfYXBpZCwgaHcudHJpbGVkX3R5cGUsIGh3LnRyaWxlZF9zdWJ0eXBlKTsKICAgICAgICByZXR1cm47CiAgICB9CgogICAgYm9vbCBjdXJyZW50T24gPSBmYWxzZTsKICAgIGJvb2wgaGF2ZVN0YXRlID0gKHNoZW5nX2xlZF9yZWFkX2dyZWVuX2VuYWJsZWQob2JzLnZhLCAmYXJiLCAmaHcsICZjdXJyZW50T24pID09IDApOwogICAgbmF0aXZlX2xlZF9zdGF0c1s0XSA9IGN1cnJlbnRPbiA/IDEgOiAwOwogICAgX19hdG9taWNfc3RvcmVfbigmZ1JlYWR5LCAxdSwgX19BVE9NSUNfUkVMRUFTRSk7CiAgICBuYXRpdmVfbGVkX3N0YXRzWzBdID0gMjsKICAgIElPTG9nKCJzaGVuZyBsZWQ6IHZlcmlmaWVkIGxwZyBhcGlkPSVkKDB4JTAyeC8weCUwMngpIHRyaWxlZCBhcGlkPSVkKDB4JTAyeC8weCUwMngpIG9uPSVkXG4iLAogICAgICAgICAgaHcubHBnX2FwaWQsIGh3LmxwZ190eXBlLCBody5scGdfc3VidHlwZSwgaHcudHJpbGVkX2FwaWQsIGh3LnRyaWxlZF90eXBlLCBody50cmlsZWRfc3VidHlwZSwKICAgICAgICAgIGN1cnJlbnRPbiA/IDEgOiAwKTsKCiNpZiBkZWZpbmVkKFhOVV9UQVJHRVRfT1NfT1NYKSAmJiBYTlVfVEFSR0VUX09TX09TWAogICAgSU9Ob3RpZmllciAqc2xlZXBOb3RpZmllciA9IG51bGxwdHI7CiAgICB1bnNpZ25lZCBub3RpZmllclRyaWVzID0gMDsKI2VuZGlmCgogICAgdWludDMyX3Qgc2VlblNlcSA9IDA7CiAgICBmb3IgKDs7KSB7CiNpZiBkZWZpbmVkKFhOVV9UQVJHRVRfT1NfT1NYKSAmJiBYTlVfVEFSR0VUX09TX09TWAogICAgICAgIGlmICghc2xlZXBOb3RpZmllciAmJiBub3RpZmllclRyaWVzIDwgMjQwdSkgewogICAgICAgICAgICBpZiAoSU9TZXJ2aWNlOjpnZXRQTVJvb3REb21haW4oKSkgewogICAgICAgICAgICAgICAgc2xlZXBOb3RpZmllciA9IHJlZ2lzdGVyU2xlZXBXYWtlSW50ZXJlc3QobGVkU2xlZXBXYWtlLCBudWxscHRyLCBudWxscHRyKTsKICAgICAgICAgICAgfQogICAgICAgICAgICArK25vdGlmaWVyVHJpZXM7CiAgICAgICAgfQojZW5kaWYKICAgICAgICBjb25zdCB1aW50MzJfdCBzZXEgPSBfX2F0b21pY19sb2FkX24oJmdXYWtlU2VxLCBfX0FUT01JQ19BQ1FVSVJFKTsKICAgICAgICBjb25zdCB1aW50MzJfdCBtb2RlID0gc2hlbmdfcG93ZXJfcmVhZF9sZWRfbW9kZSgpOwogICAgICAgIGNvbnN0IHVpbnQzMl90IG1pYyA9IHJlYWRNaWNBY3RpdmUoKTsKICAgICAgICBjb25zdCB1aW50MzJfdCBzbGVlcGluZyA9IHJlYWRTbGVlcGluZygpOwogICAgICAgIGNvbnN0IGJvb2wgd2FudE9uID0gc2hlbmdfbGVkX3Nob3VsZF9saWdodChtb2RlLCBtaWMsIHNsZWVwaW5nKTsKICAgICAgICBuYXRpdmVfbGVkX3N0YXRzWzddID0gKGludDMyX3QpKCgobW9kZSAmIDB4ZnUpIDw8IDgpIHwgKChtaWMgPyAxdSA6IDB1KSA8PCA0KSB8CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAoKHNsZWVwaW5nID8gMXUgOiAwdSkgPDwgMikgfCAod2FudE9uID8gMXUgOiAwdSkpOwoKICAgICAgICBpZiAoIWhhdmVTdGF0ZSB8fCB3YW50T24gIT0gY3VycmVudE9uKSB7CiAgICAgICAgICAgIGNvbnN0IHVpbnQzMl90IGxldmVsID0gd2FudE9uID8gU0hFTkdfTEVEX1NPRlRfQlJJR0hUTkVTUyA6IDB1OwogICAgICAgICAgICBjb25zdCBpbnQgYXJjID0gc2hlbmdfbGVkX2FwcGx5KG9icy52YSwgY2huLnZhLCAmYXJiLCAmaHcsIGxldmVsKTsKICAgICAgICAgICAgaWYgKGFyYyA9PSAwKSB7CiAgICAgICAgICAgICAgICBjdXJyZW50T24gPSB3YW50T247CiAgICAgICAgICAgICAgICBoYXZlU3RhdGUgPSB0cnVlOwogICAgICAgICAgICAgICAgbmF0aXZlX2xlZF9zdGF0c1s0XSA9IGN1cnJlbnRPbiA/IDEgOiAwOwogICAgICAgICAgICAgICAgbmF0aXZlX2xlZF9zdGF0c1s1XSA9IG5hdGl2ZV9sZWRfc3RhdHNbNV0gKyAxOwogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgbmF0aXZlX2xlZF9zdGF0c1s2XSA9IG5hdGl2ZV9sZWRfc3RhdHNbNl0gKyAxOwogICAgICAgICAgICAgICAgSU9Mb2coInNoZW5nIGxlZDogYXBwbHkoJXUpIGZhaWxlZCByYz0lZFxuIiwgbGV2ZWwsIGFyYyk7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgc2VlblNlcSA9IHNlcTsKICAgICAgICBfX2F0b21pY19zdG9yZV9uKCZnRG9uZVNlcSwgc2VlblNlcSwgX19BVE9NSUNfUkVMRUFTRSk7CgogICAgICAgIGlmIChfX2F0b21pY19sb2FkX24oJmdXYWtlU2VxLCBfX0FUT01JQ19BQ1FVSVJFKSAhPSBzZWVuU2VxKSBjb250aW51ZTsKCiAgICAgICAgLy8gUG9sbCBvbmx5IHdoaWxlIHdhaXRpbmcgZm9yIFBNUm9vdERvbWFpbiBzbGVlcCBub3RpZmllcjsgYWZ0ZXJ3YXJkIHNsZWVwIHVudGlsIGV4cGxpY2l0bHkgd29rZW4uCiNpZiBkZWZpbmVkKFhOVV9UQVJHRVRfT1NfT1NYKSAmJiBYTlVfVEFSR0VUX09TX09TWAogICAgICAgIGNvbnN0IGJvb2wgd2FpdEZvcmV2ZXIgPSBzbGVlcE5vdGlmaWVyIHx8IG5vdGlmaWVyVHJpZXMgPj0gMjQwdTsKI2Vsc2UKICAgICAgICBjb25zdCBib29sIHdhaXRGb3JldmVyID0gdHJ1ZTsKI2VuZGlmCiAgICAgICAgaWYgKHdhaXRGb3JldmVyKSB7CiAgICAgICAgICAgIGFzc2VydF93YWl0KCZnV2FrZUV2ZW50LCBUSFJFQURfVU5JTlQpOwogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHVpbnQ2NF90IGRlYWRsaW5lID0gMDsKICAgICAgICAgICAgY2xvY2tfaW50ZXJ2YWxfdG9fZGVhZGxpbmUoMjUwdSwga01pbGxpc2Vjb25kU2NhbGUsICZkZWFkbGluZSk7CiAgICAgICAgICAgIGFzc2VydF93YWl0X2RlYWRsaW5lKCZnV2FrZUV2ZW50LCBUSFJFQURfVU5JTlQsIGRlYWRsaW5lKTsKICAgICAgICB9CiAgICAgICAgaWYgKF9fYXRvbWljX2xvYWRfbigmZ1dha2VTZXEsIF9fQVRPTUlDX0FDUVVJUkUpICE9IHNlZW5TZXEpIHsKICAgICAgICAgICAgY2xlYXJfd2FpdChjdXJyZW50X3RocmVhZCgpLCBUSFJFQURfQVdBS0VORUQpOwogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHRocmVhZF9ibG9jayhUSFJFQURfQ09OVElOVUVfTlVMTCk7CiAgICAgICAgfQogICAgfQp9Cn0gIC8vIG5hbWVzcGFjZQoKZXh0ZXJuICJDIiB2b2lkIHNoZW5nX2xlZF9yZWZyZXNoKHZvaWQpCnsKICAgIGlmIChfX2F0b21pY19sb2FkX24oJmdSZWFkeSwgX19BVE9NSUNfQUNRVUlSRSkpIHdha2VXb3JrZXIoKTsKfQoKZXh0ZXJuICJDIiB2b2lkIHNoZW5nX2xlZF9wcm9iZSh2b2lkKQp7CiAgICBpZiAoX19hdG9taWNfZXhjaGFuZ2VfbigmZ1N0YXJ0ZWQsIDF1LCBfX0FUT01JQ19BQ1FfUkVMKSAhPSAwdSkgcmV0dXJuOwogICAgbmF0aXZlX2xlZF9zdGF0c1swXSA9IDE7CiAgICB0aHJlYWRfdCB0aHJlYWQgPSBudWxscHRyOwogICAgaWYgKGtlcm5lbF90aHJlYWRfc3RhcnQobGVkVGhyZWFkLCBudWxscHRyLCAmdGhyZWFkKSA9PSBLRVJOX1NVQ0NFU1MpIHsKICAgICAgICB0aHJlYWRfZGVhbGxvY2F0ZSh0aHJlYWQpOwogICAgfSBlbHNlIHsKICAgICAgICBuYXRpdmVfbGVkX3N0YXRzWzBdID0gLTM7CiAgICAgICAgSU9Mb2coInNoZW5nIGxlZDogdGhyZWFkIHN0YXJ0IGZhaWxlZFxuIik7CiAgICB9Cn0K
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Front privacy green LED controller for the sheng board (PM8550 LPG channel 2 + TRILED green sink).
+// Fail-closed over SPMI arbiter v7: verifies peripheral type/subtype and EE ownership read-only before any write.
+// Driven by a single dedicated worker thread reacting to mic-active edges, kern.unixnu_led_mode, and sleep/wake.
+#include <IOKit/IOLib.h>
+#include <IOKit/IOService.h>
+#include <IOKit/IOMemoryDescriptor.h>
+#include <IOKit/IODeviceMemory.h>
+#include <IOKit/IOMessage.h>
+#include <IOKit/IOLocks.h>
+#include <kern/thread.h>
+#include <kern/clock.h>
+#include <stdint.h>
+#if defined(XNU_TARGET_OS_OSX) && XNU_TARGET_OS_OSX
+#include <IOKit/pwr_mgt/RootDomain.h>
+#endif
+#include "ShengLed.h"
+#include "ShengPowerPolicy.h"
+
+extern "C" {
+extern volatile uint32_t sheng_audio_mic_active __attribute__((weak_import));
+extern volatile uint32_t sheng_system_sleeping __attribute__((weak_import));
+// [0] stage (1 probing, 2 ready, -1 map failed, -2 verify refused, -3 thread failed)
+// [1] probe rc (0 ok, 1..10 refusal code from sheng_led_probe_ids)
+// [2] LPG apid | type<<16 | subtype<<24
+// [3] TRILED apid | type<<16 | subtype<<24
+// [4] current state (0 off, 1 on)
+// [5] apply count, [6] apply error count
+// [7] last desired (mode<<8 | mic<<4 | sleep<<2 | wantOn)
+volatile int32_t native_led_stats[8];
+}
+
+namespace {
+struct Window {
+    IOMemoryMap *map;
+    volatile uint32_t *va;
+};
+
+bool mapWindow(Window &w, uint64_t base, uint64_t size)
+{
+    IODeviceMemory *memory = IODeviceMemory::withRange(base, size);
+    w.map = memory ? memory->map(kIOMapAnywhere | kIOMapInhibitCache) : nullptr;
+    if (memory) memory->release();
+    w.va = w.map ? reinterpret_cast<volatile uint32_t *>(w.map->getVirtualAddress()) : nullptr;
+    return w.va != nullptr;
+}
+
+void releaseWindow(Window &w)
+{
+    if (w.map) w.map->release();
+    w = {};
+}
+
+volatile uint32_t gStarted;
+volatile uint32_t gReady;
+volatile uint32_t gWakeSeq;
+volatile uint32_t gDoneSeq;
+volatile uint32_t gLocalSleeping;
+int gWakeEvent;
+
+uint32_t readMicActive()
+{
+    return &sheng_audio_mic_active ? __atomic_load_n(&sheng_audio_mic_active, __ATOMIC_ACQUIRE) : 0u;
+}
+
+uint32_t readSleeping()
+{
+    const uint32_t local = __atomic_load_n(&gLocalSleeping, __ATOMIC_ACQUIRE);
+    const uint32_t sys = &sheng_system_sleeping ? __atomic_load_n(&sheng_system_sleeping, __ATOMIC_ACQUIRE) : 0u;
+    return (local || sys) ? 1u : 0u;
+}
+
+void wakeWorker()
+{
+    __atomic_add_fetch(&gWakeSeq, 1u, __ATOMIC_ACQ_REL);
+    thread_wakeup(&gWakeEvent);
+}
+
+#if defined(XNU_TARGET_OS_OSX) && XNU_TARGET_OS_OSX
+IOReturn ledSleepWake(void *, void *, natural_t message, IOService *, void *, vm_size_t)
+{
+    switch (message) {
+    case kIOMessageSystemWillSleep: {
+        __atomic_store_n(&gLocalSleeping, 1u, __ATOMIC_RELEASE);
+        if (__atomic_load_n(&gReady, __ATOMIC_ACQUIRE)) {
+            const uint32_t target = __atomic_add_fetch(&gWakeSeq, 1u, __ATOMIC_ACQ_REL);
+            thread_wakeup(&gWakeEvent);
+            for (unsigned i = 0; i < 25; ++i) {
+                if ((int32_t)(__atomic_load_n(&gDoneSeq, __ATOMIC_ACQUIRE) - target) >= 0) break;
+                IOSleep(2);
+            }
+        }
+        break;
+    }
+    case kIOMessageSystemWillNotSleep:
+    case kIOMessageSystemHasPoweredOn:
+        __atomic_store_n(&gLocalSleeping, 0u, __ATOMIC_RELEASE);
+        if (__atomic_load_n(&gReady, __ATOMIC_ACQUIRE)) wakeWorker();
+        break;
+    default:
+        break;
+    }
+    return kIOReturnSuccess;
+}
+#endif
+
+void ledThread(void *, wait_result_t)
+{
+    thread_set_thread_name(current_thread(), "sheng led");
+
+    Window core = {}, cnfg = {}, obs = {}, chn = {};
+    if (!mapWindow(core, SHENG_LED_SPMI_CORE, SHENG_LED_SPMI_CORE_BYTES) ||
+        !mapWindow(cnfg, SHENG_LED_SPMI_CNFG, SHENG_LED_SPMI_CNFG_BYTES)) {
+        releaseWindow(core);
+        releaseWindow(cnfg);
+        native_led_stats[0] = -1;
+        IOLog("sheng led: spmi map failed\n");
+        return;
+    }
+
+    br_arbiter arb = {core.va, cnfg.va, SHENG_LED_SPMI_EE};
+    uint32_t ver = 0, apids = 0;
+    int rc = sheng_led_check_arbiter(&arb, &ver, &apids);
+    if (rc != SHENG_LED_OK) {
+        releaseWindow(core);
+        releaseWindow(cnfg);
+        native_led_stats[1] = rc;
+        native_led_stats[0] = -2;
+        IOLog("sheng led: arbiter check refused rc=%d ver=0x%x apids=%u\n", rc, ver, apids);
+        return;
+    }
+
+    const uint64_t obsBytes = ((uint64_t)BR_OBS_APID_STRIDE * apids + 0xfffu) & ~0xfffull;
+    const uint64_t chnBytes = (uint64_t)BR_CHNL_APID_STRIDE * apids;
+    if (!mapWindow(obs, SHENG_LED_SPMI_OBS, obsBytes) ||
+        !mapWindow(chn, SHENG_LED_SPMI_CHN, chnBytes)) {
+        releaseWindow(obs);
+        releaseWindow(chn);
+        releaseWindow(core);
+        releaseWindow(cnfg);
+        native_led_stats[0] = -1;
+        IOLog("sheng led: spmi channel map failed\n");
+        return;
+    }
+
+    sheng_led_hw hw = {};
+    rc = sheng_led_probe_ids(obs.va, &arb, &hw);
+    native_led_stats[1] = rc;
+    native_led_stats[2] = (hw.lpg_apid >= 0 ? (hw.lpg_apid & 0xffff) : 0xffff) |
+                          ((int32_t)hw.lpg_type << 16) | ((int32_t)hw.lpg_subtype << 24);
+    native_led_stats[3] = (hw.triled_apid >= 0 ? (hw.triled_apid & 0xffff) : 0xffff) |
+                          ((int32_t)hw.triled_type << 16) | ((int32_t)hw.triled_subtype << 24);
+    if (rc != SHENG_LED_OK || !hw.verified) {
+        releaseWindow(obs);
+        releaseWindow(chn);
+        releaseWindow(core);
+        releaseWindow(cnfg);
+        native_led_stats[0] = -2;
+        IOLog("sheng led: refused writes rc=%d lpg=%d(0x%02x/0x%02x) triled=%d(0x%02x/0x%02x)\n",
+              rc, hw.lpg_apid, hw.lpg_type, hw.lpg_subtype, hw.triled_apid, hw.triled_type, hw.triled_subtype);
+        return;
+    }
+
+    bool currentOn = false;
+    bool haveState = (sheng_led_read_green_enabled(obs.va, &arb, &hw, &currentOn) == 0);
+    native_led_stats[4] = currentOn ? 1 : 0;
+    __atomic_store_n(&gReady, 1u, __ATOMIC_RELEASE);
+    native_led_stats[0] = 2;
+    IOLog("sheng led: verified lpg apid=%d(0x%02x/0x%02x) triled apid=%d(0x%02x/0x%02x) on=%d\n",
+          hw.lpg_apid, hw.lpg_type, hw.lpg_subtype, hw.triled_apid, hw.triled_type, hw.triled_subtype,
+          currentOn ? 1 : 0);
+
+#if defined(XNU_TARGET_OS_OSX) && XNU_TARGET_OS_OSX
+    IONotifier *sleepNotifier = nullptr;
+    unsigned notifierTries = 0;
+#endif
+
+    uint32_t seenSeq = 0;
+    for (;;) {
+#if defined(XNU_TARGET_OS_OSX) && XNU_TARGET_OS_OSX
+        if (!sleepNotifier && notifierTries < 240u) {
+            if (IOService::getPMRootDomain()) {
+                sleepNotifier = registerSleepWakeInterest(ledSleepWake, nullptr, nullptr);
+            }
+            ++notifierTries;
+        }
+#endif
+        const uint32_t seq = __atomic_load_n(&gWakeSeq, __ATOMIC_ACQUIRE);
+        const uint32_t mode = sheng_power_read_led_mode();
+        const uint32_t mic = readMicActive();
+        const uint32_t sleeping = readSleeping();
+        const bool wantOn = sheng_led_should_light(mode, mic, sleeping);
+        native_led_stats[7] = (int32_t)(((mode & 0xfu) << 8) | ((mic ? 1u : 0u) << 4) |
+                                        ((sleeping ? 1u : 0u) << 2) | (wantOn ? 1u : 0u));
+
+        if (!haveState || wantOn != currentOn) {
+            const uint32_t level = wantOn ? SHENG_LED_SOFT_BRIGHTNESS : 0u;
+            const int arc = sheng_led_apply(obs.va, chn.va, &arb, &hw, level);
+            if (arc == 0) {
+                currentOn = wantOn;
+                haveState = true;
+                native_led_stats[4] = currentOn ? 1 : 0;
+                native_led_stats[5] = native_led_stats[5] + 1;
+            } else {
+                native_led_stats[6] = native_led_stats[6] + 1;
+                IOLog("sheng led: apply(%u) failed rc=%d\n", level, arc);
+            }
+        }
+        seenSeq = seq;
+        __atomic_store_n(&gDoneSeq, seenSeq, __ATOMIC_RELEASE);
+
+        if (__atomic_load_n(&gWakeSeq, __ATOMIC_ACQUIRE) != seenSeq) continue;
+
+        // Poll only while waiting for PMRootDomain sleep notifier; afterward sleep until explicitly woken.
+#if defined(XNU_TARGET_OS_OSX) && XNU_TARGET_OS_OSX
+        const bool waitForever = sleepNotifier || notifierTries >= 240u;
+#else
+        const bool waitForever = true;
+#endif
+        if (waitForever) {
+            assert_wait(&gWakeEvent, THREAD_UNINT);
+        } else {
+            uint64_t deadline = 0;
+            clock_interval_to_deadline(250u, kMillisecondScale, &deadline);
+            assert_wait_deadline(&gWakeEvent, THREAD_UNINT, deadline);
+        }
+        if (__atomic_load_n(&gWakeSeq, __ATOMIC_ACQUIRE) != seenSeq) {
+            clear_wait(current_thread(), THREAD_AWAKENED);
+        } else {
+            thread_block(THREAD_CONTINUE_NULL);
+        }
+    }
+}
+}  // namespace
+
+extern "C" void sheng_led_refresh(void)
+{
+    if (__atomic_load_n(&gReady, __ATOMIC_ACQUIRE)) wakeWorker();
+}
+
+extern "C" void sheng_led_probe(void)
+{
+    if (__atomic_exchange_n(&gStarted, 1u, __ATOMIC_ACQ_REL) != 0u) return;
+    native_led_stats[0] = 1;
+    thread_t thread = nullptr;
+    if (kernel_thread_start(ledThread, nullptr, &thread) == KERN_SUCCESS) {
+        thread_deallocate(thread);
+    } else {
+        native_led_stats[0] = -3;
+        IOLog("sheng led: thread start failed\n");
+    }
+}

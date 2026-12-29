@@ -1,1 +1,133 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwojIFNQRFgtTGljZW5zZS1JZGVudGlmaWVyOiBCU0QtMi1DbGF1c2UtUGF0ZW50CiIiIlZhbGlkYXRlIGNvbmZpZ3MvY29tcGFuaW9uLXBpbnMudG9tbCBhbmQgQ0kgd29ya2Zsb3cgcmVwcm9kdWNpYmlsaXR5IGludmFyaWFudHMuIiIiCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCByZQppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgc3lzCmltcG9ydCB0b21sbGliCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdClNIQV9SRSA9IHJlLmNvbXBpbGUocideWzAtOWEtZl17NDB9JCcpCgoKZGVmIHBhcnNlX2ZhbGxiYWNrKHRleHQ6IHN0cikgLT4gZGljdFtzdHIsIHN0cl06CiAgICBwaW5zOiBkaWN0W3N0ciwgc3RyXSA9IHt9CiAgICBzZWMgPSBOb25lCiAgICBmb3IgcmF3IGluIHRleHQuc3BsaXRsaW5lcygpOgogICAgICAgIGxpbmUgPSByYXcuc3BsaXQoJyMnLCAxKVswXS5zdHJpcCgpCiAgICAgICAgaWYgbm90IGxpbmU6CiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgbSA9IHJlLm1hdGNoKHInXlxbY29tcGFuaW9uXC4oW2EtejAtOV9dKylcXSQnLCBsaW5lKQogICAgICAgIGlmIG06CiAgICAgICAgICAgIHNlYyA9IG0uZ3JvdXAoMSkKICAgICAgICAgICAgY29udGludWUKICAgICAgICBtID0gcmUubWF0Y2gocideY29tbWl0XHMqPVxzKiIoWzAtOWEtZkEtRl17NDB9KSIkJywgbGluZSkKICAgICAgICBpZiBzZWMgYW5kIG06CiAgICAgICAgICAgIHBpbnNbc2VjXSA9IG0uZ3JvdXAoMSkKICAgIHJldHVybiBwaW5zCgoKZGVmIG1haW4oKSAtPiBpbnQ6CiAgICBwaW5zX3BhdGggPSBST09UIC8gJ2NvbmZpZ3MvY29tcGFuaW9uLXBpbnMudG9tbCcKICAgIHRleHQgPSBwaW5zX3BhdGgucmVhZF90ZXh0KGVuY29kaW5nPSd1dGYtOCcpCiAgICBkYXRhID0gdG9tbGxpYi5sb2Fkcyh0ZXh0KQogICAgY29tcCA9IGRhdGEuZ2V0KCdjb21wYW5pb24nLCB7fSkKICAgIGV4cGVjdGVkID0gewogICAgICAgICd1bml4bnUnOiAnVW5pWE5VL1VuaVhOVScsCiAgICAgICAgJ25hdGl2ZW1ldGFsJzogJ1VuaVhOVS9OYXRpdmVNZXRhbCcsCiAgICAgICAgJ3VlZmknOiAnVW5pWE5VL3VlZmktc2hlbmcnLAogICAgfQogICAgZmFsbGJhY2sgPSBwYXJzZV9mYWxsYmFjayh0ZXh0KQogICAgcGluczogZGljdFtzdHIsIHN0cl0gPSB7fQogICAgZm9yIGtleSwgcmVwbyBpbiBleHBlY3RlZC5pdGVtcygpOgogICAgICAgIGVudHJ5ID0gY29tcC5nZXQoa2V5KQogICAgICAgIGFzc2VydCBpc2luc3RhbmNlKGVudHJ5LCBkaWN0KSwgZidtaXNzaW5nIFtjb21wYW5pb24ue2tleX1dJwogICAgICAgIGFzc2VydCBlbnRyeS5nZXQoJ3JlcG9zaXRvcnknKSA9PSByZXBvLCBmJ2NvbXBhbmlvbi57a2V5fS5yZXBvc2l0b3J5ICE9IHtyZXBvfScKICAgICAgICBzaGEgPSBlbnRyeS5nZXQoJ2NvbW1pdCcsICcnKQogICAgICAgIGFzc2VydCBTSEFfUkUuZnVsbG1hdGNoKHNoYSksIGYnY29tcGFuaW9uLntrZXl9LmNvbW1pdCBpcyBub3QgNDAtaGV4IGxvd2VyY2FzZToge3NoYSFyfScKICAgICAgICBhc3NlcnQgZmFsbGJhY2suZ2V0KGtleSkgPT0gc2hhLCBmJ1B5dGhvbiAzLjkgZmFsbGJhY2sgcGFyc2VyIG1pc21hdGNoIGZvciB7a2V5fScKICAgICAgICBwaW5zW2tleV0gPSBzaGEKCiAgICAjIFZlcmlmeSBzbTg1NTAgZmVlZCBwaW4gbWF0Y2hlcyB1bml4bnUubG9jay4KICAgIGZlZWRzID0gdG9tbGxpYi5sb2FkcygoUk9PVCAvICdmZWVkcy50b21sJykucmVhZF90ZXh0KGVuY29kaW5nPSd1dGYtOCcpKQogICAgbG9jayA9IHRvbWxsaWIubG9hZHMoKFJPT1QgLyAndW5peG51LmxvY2snKS5yZWFkX3RleHQoZW5jb2Rpbmc9J3V0Zi04JykpCiAgICBzbTg1NTBfZmVlZCA9IFtzWydjb21taXQnXSBmb3IgcyBpbiBmZWVkc1snc291cmNlJ10gaWYgcy5nZXQoJ25hbWUnKSA9PSAnc204NTUwJ10KICAgIGFzc2VydCBsZW4oc204NTUwX2ZlZWQpID09IDEgYW5kIFNIQV9SRS5mdWxsbWF0Y2goc204NTUwX2ZlZWRbMF0pLCAnaW52YWxpZCBmZWVkcy50b21sIHNtODU1MCBjb21taXQnCiAgICBhc3NlcnQgbG9ja1snc291cmNlJ11bJ3NtODU1MCddWydjb21taXQnXSA9PSBzbTg1NTBfZmVlZFswXSwgJ2ZlZWRzLnRvbWwgYW5kIHVuaXhudS5sb2NrIHNtODU1MCBtaXNtYXRjaCcKCiAgICAjIFZlcmlmeSBib3RoIHdvcmtmbG93cyBjaGVjayBvdXQgZGV2aWNlIGJlZm9yZSByZWZzLCByZWFkIGNvbXBhbmlvbi1waW5zLnRvbWwsCiAgICAjIG5ldmVyIGZhbGwgYmFjayB0byBmbG9hdGluZyAibWFpbiIsIGFuZCB3aXJlIHVlZmlfcmVmIGR5bmFtaWNhbGx5LgogICAgZm9yIHdmX3JlbCBpbiAoJy5naXRodWIvd29ya2Zsb3dzL3BhY2thZ2UueW1sJywgJy5naXRodWIvd29ya2Zsb3dzL21hY29zLWxhYi55bWwnKToKICAgICAgICB3ZiA9IChST09UIC8gd2ZfcmVsKS5yZWFkX3RleHQoZW5jb2Rpbmc9J3V0Zi04JykKICAgICAgICBhc3NlcnQgJ2RldmljZS9jb25maWdzL2NvbXBhbmlvbi1waW5zLnRvbWwnIGluIHdmLCBmJ3t3Zl9yZWx9OiBtaXNzaW5nIGNvbXBhbmlvbi1waW5zLnRvbWwgcmVhZCcKICAgICAgICBhc3NlcnQgJ2VjaG8gIm1haW4iJyBub3QgaW4gd2YsIGYne3dmX3JlbH06IG11c3Qgbm90IGZhbGwgYmFjayB0byBmbG9hdGluZyBtYWluJwogICAgICAgIGFzc2VydCAncmVmOiAke3sgc3RlcHMucmVmcy5vdXRwdXRzLnVlZmlfcmVmIH19JyBpbiB3ZiwgZid7d2ZfcmVsfTogdWVmaS1zaGVuZyBtdXN0IHVzZSBzdGVwcy5yZWZzLm91dHB1dHMudWVmaV9yZWYnCiAgICAgICAgaWR4X2RldiA9IHdmLmluZGV4KCdwYXRoOiBkZXZpY2UnKQogICAgICAgIGlkeF9yZWZzID0gd2YuaW5kZXgoJ2lkOiByZWZzJykKICAgICAgICBhc3NlcnQgaWR4X2RldiA8IGlkeF9yZWZzLCBmJ3t3Zl9yZWx9OiBkZXZpY2UgY2hlY2tvdXQgbXVzdCBwcmVjZWRlIHJlZnMgc3RlcCcKICAgICAgICBhc3NlcnQgJ1JFRl9UWVBFOiAke3sgZ2l0aHViLnJlZl90eXBlIH19JyBpbiB3ZiwgZid7d2ZfcmVsfTogbWlzc2luZyBnaXRodWIucmVmX3R5cGUgZ3VhcmQnCgogICAgIyBFeGVyY2lzZSBleGFjdCBiYXNoIHJlc29sdXRpb24gbG9naWMgYWNyb3NzIGFsbCA1IHNjZW5hcmlvcyAodGFnLCBtYWluLCBwYWlyZWQgYnJhbmNoLAogICAgIyB1bm1hdGNoZWQgYnJhbmNoLCBhbmQgZXhwbGljaXQgb3ZlcnJpZGUpIHVzaW5nIGEgbW9ja2VkIGdpdCBscy1yZW1vdGUuCiAgICBzY3JpcHQgPSBmIiIiCnNldCAtZXVvIHBpcGVmYWlsClBJTl9VTklYTlU9e3BpbnNbJ3VuaXhudSddfQpQSU5fTkFUSVZFTUVUQUw9e3BpbnNbJ25hdGl2ZW1ldGFsJ119CmdpdCgpIHt7CiAgIyBNb2NrOiBvbmx5IGZlYXQvcGFpcmVkIGV4aXN0cyBvbiBVbmlYTlUvVW5pWE5VOyBub3RoaW5nIGV4aXN0cyBvbiBOYXRpdmVNZXRhbC4KICBpZiBbICIkMSIgPSAibHMtcmVtb3RlIiBdICYmIFsgIiQ0IiA9ICJodHRwczovL2dpdGh1Yi5jb20vVW5pWE5VL1VuaVhOVS5naXQiIF0gJiYgWyAiJDUiID0gImZlYXQvcGFpcmVkIiBdOyB0aGVuCiAgICByZXR1cm4gMAogIGZpCiAgcmV0dXJuIDIKfX0KcmVzb2x2ZV9yZWYoKSB7ewogIGxvY2FsIHJlcG89IiQxIgogIGxvY2FsIG92ZXJyaWRlPSIkMiIKICBsb2NhbCBwaW5uZWQ9IiQzIgogIGlmIFsgLW4gIiRvdmVycmlkZSIgXTsgdGhlbgogICAgZWNobyAiJG92ZXJyaWRlIgogICAgcmV0dXJuCiAgZmkKICBpZiBbICIkUkVGX1RZUEUiID0gImJyYW5jaCIgXSAmJiBbIC1uICIkUkVGX05BTUUiIF0gJiYgWyAiJFJFRl9OQU1FIiAhPSAibWFpbiIgXSAmJiBcCiAgICAgZ2l0IGxzLXJlbW90ZSAtLWV4aXQtY29kZSAtLWhlYWRzICJodHRwczovL2dpdGh1Yi5jb20vJHJlcG8uZ2l0IiAiJFJFRl9OQU1FIiA+L2Rldi9udWxsIDI+JjE7IHRoZW4KICAgIGVjaG8gIiRSRUZfTkFNRSIKICBlbHNlCiAgICBlY2hvICIkcGlubmVkIgogIGZpCn19CgojIDEuIFJlbGVhc2UgdGFnIChldmVuIGlmIGEgYnJhbmNoIHdpdGggdGhlIHNhbWUgbmFtZSBleGlzdGVkKSAtPiBhbHdheXMgcGlubmVkIFNIQQpSRUZfVFlQRT10YWcgUkVGX05BTUU9ZmVhdC9wYWlyZWQKWyAiJChyZXNvbHZlX3JlZiBVbmlYTlUvVW5pWE5VICIiICIkUElOX1VOSVhOVSIpIiA9ICIkUElOX1VOSVhOVSIgXQpbICIkKHJlc29sdmVfcmVmIFVuaVhOVS9OYXRpdmVNZXRhbCAiIiAiJFBJTl9OQVRJVkVNRVRBTCIpIiA9ICIkUElOX05BVElWRU1FVEFMIiBdCgojIDIuIG1haW4gYnJhbmNoIC0+IGFsd2F5cyBwaW5uZWQgU0hBClJFRl9UWVBFPWJyYW5jaCBSRUZfTkFNRT1tYWluClsgIiQocmVzb2x2ZV9yZWYgVW5pWE5VL1VuaVhOVSAiIiAiJFBJTl9VTklYTlUiKSIgPSAiJFBJTl9VTklYTlUiIF0KWyAiJChyZXNvbHZlX3JlZiBVbmlYTlUvTmF0aXZlTWV0YWwgIiIgIiRQSU5fTkFUSVZFTUVUQUwiKSIgPSAiJFBJTl9OQVRJVkVNRVRBTCIgXQoKIyAzLiBQYWlyZWQgZmVhdHVyZSBicmFuY2ggLT4gbWF0Y2hlcyBVbmlYTlUgYnJhbmNoLCBmYWxscyBiYWNrIHRvIHBpbm5lZCBOYXRpdmVNZXRhbApSRUZfVFlQRT1icmFuY2ggUkVGX05BTUU9ZmVhdC9wYWlyZWQKWyAiJChyZXNvbHZlX3JlZiBVbmlYTlUvVW5pWE5VICIiICIkUElOX1VOSVhOVSIpIiA9ICJmZWF0L3BhaXJlZCIgXQpbICIkKHJlc29sdmVfcmVmIFVuaVhOVS9OYXRpdmVNZXRhbCAiIiAiJFBJTl9OQVRJVkVNRVRBTCIpIiA9ICIkUElOX05BVElWRU1FVEFMIiBdCgojIDQuIFVubWF0Y2hlZCBmb3JrL2ZlYXR1cmUgYnJhbmNoIC0+IHBpbm5lZCBTSEFzClJFRl9UWVBFPWJyYW5jaCBSRUZfTkFNRT1teS1mb3JrLWJyYW5jaApbICIkKHJlc29sdmVfcmVmIFVuaVhOVS9VbmlYTlUgIiIgIiRQSU5fVU5JWE5VIikiID0gIiRQSU5fVU5JWE5VIiBdClsgIiQocmVzb2x2ZV9yZWYgVW5pWE5VL05hdGl2ZU1ldGFsICIiICIkUElOX05BVElWRU1FVEFMIikiID0gIiRQSU5fTkFUSVZFTUVUQUwiIF0KCiMgNS4gRXhwbGljaXQgb3ZlcnJpZGUgLT4gd2lucyBvbiB0YWcgb3IgYnJhbmNoClJFRl9UWVBFPXRhZyBSRUZfTkFNRT12MS4wLjEKWyAiJChyZXNvbHZlX3JlZiBVbmlYTlUvVW5pWE5VICJtYWluIiAiJFBJTl9VTklYTlUiKSIgPSAibWFpbiIgXQpbICIkKHJlc29sdmVfcmVmIFVuaVhOVS9OYXRpdmVNZXRhbCAiZGVhZGJlZWYiICIkUElOX05BVElWRU1FVEFMIikiID0gImRlYWRiZWVmIiBdCiIiIgogICAgc3VicHJvY2Vzcy5ydW4oWydiYXNoJywgJy1jJywgc2NyaXB0XSwgY2hlY2s9VHJ1ZSkKICAgIHByaW50KGYnUEFTUzogY29tcGFuaW9uLXBpbnMudG9tbCArIHdvcmtmbG93IHBpbiBpbnZhcmlhbnRzICh7cGluc1sidW5peG51Il1bOjddfSwge3BpbnNbIm5hdGl2ZW1ldGFsIl1bOjddfSwge3BpbnNbInVlZmkiXVs6N119KScpCiAgICByZXR1cm4gMAoKCmlmIF9fbmFtZV9fID09ICdfX21haW5fXyc6CiAgICBzeXMuZXhpdChtYWluKCkpCg==
+#!/usr/bin/env python3
+# SPDX-License-Identifier: BSD-2-Clause-Patent
+"""Validate configs/companion-pins.toml and CI workflow reproducibility invariants."""
+from __future__ import annotations
+
+import re
+import subprocess
+import sys
+import tomllib
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SHA_RE = re.compile(r'^[0-9a-f]{40}$')
+
+
+def parse_fallback(text: str) -> dict[str, str]:
+    pins: dict[str, str] = {}
+    sec = None
+    for raw in text.splitlines():
+        line = raw.split('#', 1)[0].strip()
+        if not line:
+            continue
+        m = re.match(r'^\[companion\.([a-z0-9_]+)\]$', line)
+        if m:
+            sec = m.group(1)
+            continue
+        m = re.match(r'^commit\s*=\s*"([0-9a-fA-F]{40})"$', line)
+        if sec and m:
+            pins[sec] = m.group(1)
+    return pins
+
+
+def main() -> int:
+    pins_path = ROOT / 'configs/companion-pins.toml'
+    text = pins_path.read_text(encoding='utf-8')
+    data = tomllib.loads(text)
+    comp = data.get('companion', {})
+    expected = {
+        'unixnu': 'UniXNU/UniXNU',
+        'nativemetal': 'UniXNU/NativeMetal',
+        'uefi': 'UniXNU/uefi-sheng',
+    }
+    fallback = parse_fallback(text)
+    pins: dict[str, str] = {}
+    for key, repo in expected.items():
+        entry = comp.get(key)
+        assert isinstance(entry, dict), f'missing [companion.{key}]'
+        assert entry.get('repository') == repo, f'companion.{key}.repository != {repo}'
+        sha = entry.get('commit', '')
+        assert SHA_RE.fullmatch(sha), f'companion.{key}.commit is not 40-hex lowercase: {sha!r}'
+        assert fallback.get(key) == sha, f'Python 3.9 fallback parser mismatch for {key}'
+        pins[key] = sha
+
+    # Verify sm8550 feed pin matches unixnu.lock.
+    feeds = tomllib.loads((ROOT / 'feeds.toml').read_text(encoding='utf-8'))
+    lock = tomllib.loads((ROOT / 'unixnu.lock').read_text(encoding='utf-8'))
+    sm8550_feed = [s['commit'] for s in feeds['source'] if s.get('name') == 'sm8550']
+    assert len(sm8550_feed) == 1 and SHA_RE.fullmatch(sm8550_feed[0]), 'invalid feeds.toml sm8550 commit'
+    assert lock['source']['sm8550']['commit'] == sm8550_feed[0], 'feeds.toml and unixnu.lock sm8550 mismatch'
+
+    # Verify both workflows check out device before refs, read companion-pins.toml,
+    # never fall back to floating "main", and wire uefi_ref dynamically.
+    for wf_rel in ('.github/workflows/package.yml', '.github/workflows/macos-lab.yml'):
+        wf = (ROOT / wf_rel).read_text(encoding='utf-8')
+        assert 'device/configs/companion-pins.toml' in wf, f'{wf_rel}: missing companion-pins.toml read'
+        assert 'echo "main"' not in wf, f'{wf_rel}: must not fall back to floating main'
+        assert 'ref: ${{ steps.refs.outputs.uefi_ref }}' in wf, f'{wf_rel}: uefi-sheng must use steps.refs.outputs.uefi_ref'
+        idx_dev = wf.index('path: device')
+        idx_refs = wf.index('id: refs')
+        assert idx_dev < idx_refs, f'{wf_rel}: device checkout must precede refs step'
+        assert 'REF_TYPE: ${{ github.ref_type }}' in wf, f'{wf_rel}: missing github.ref_type guard'
+
+    # Exercise exact bash resolution logic across all 5 scenarios (tag, main, paired branch,
+    # unmatched branch, and explicit override) using a mocked git ls-remote.
+    script = f"""
+set -euo pipefail
+PIN_UNIXNU={pins['unixnu']}
+PIN_NATIVEMETAL={pins['nativemetal']}
+git() {{
+  # Mock: only feat/paired exists on UniXNU/UniXNU; nothing exists on NativeMetal.
+  if [ "$1" = "ls-remote" ] && [ "$4" = "https://github.com/UniXNU/UniXNU.git" ] && [ "$5" = "feat/paired" ]; then
+    return 0
+  fi
+  return 2
+}}
+resolve_ref() {{
+  local repo="$1"
+  local override="$2"
+  local pinned="$3"
+  if [ -n "$override" ]; then
+    echo "$override"
+    return
+  fi
+  if [ "$REF_TYPE" = "branch" ] && [ -n "$REF_NAME" ] && [ "$REF_NAME" != "main" ] && \
+     git ls-remote --exit-code --heads "https://github.com/$repo.git" "$REF_NAME" >/dev/null 2>&1; then
+    echo "$REF_NAME"
+  else
+    echo "$pinned"
+  fi
+}}
+
+# 1. Release tag (even if a branch with the same name existed) -> always pinned SHA
+REF_TYPE=tag REF_NAME=feat/paired
+[ "$(resolve_ref UniXNU/UniXNU "" "$PIN_UNIXNU")" = "$PIN_UNIXNU" ]
+[ "$(resolve_ref UniXNU/NativeMetal "" "$PIN_NATIVEMETAL")" = "$PIN_NATIVEMETAL" ]
+
+# 2. main branch -> always pinned SHA
+REF_TYPE=branch REF_NAME=main
+[ "$(resolve_ref UniXNU/UniXNU "" "$PIN_UNIXNU")" = "$PIN_UNIXNU" ]
+[ "$(resolve_ref UniXNU/NativeMetal "" "$PIN_NATIVEMETAL")" = "$PIN_NATIVEMETAL" ]
+
+# 3. Paired feature branch -> matches UniXNU branch, falls back to pinned NativeMetal
+REF_TYPE=branch REF_NAME=feat/paired
+[ "$(resolve_ref UniXNU/UniXNU "" "$PIN_UNIXNU")" = "feat/paired" ]
+[ "$(resolve_ref UniXNU/NativeMetal "" "$PIN_NATIVEMETAL")" = "$PIN_NATIVEMETAL" ]
+
+# 4. Unmatched fork/feature branch -> pinned SHAs
+REF_TYPE=branch REF_NAME=my-fork-branch
+[ "$(resolve_ref UniXNU/UniXNU "" "$PIN_UNIXNU")" = "$PIN_UNIXNU" ]
+[ "$(resolve_ref UniXNU/NativeMetal "" "$PIN_NATIVEMETAL")" = "$PIN_NATIVEMETAL" ]
+
+# 5. Explicit override -> wins on tag or branch
+REF_TYPE=tag REF_NAME=v1.0.1
+[ "$(resolve_ref UniXNU/UniXNU "main" "$PIN_UNIXNU")" = "main" ]
+[ "$(resolve_ref UniXNU/NativeMetal "deadbeef" "$PIN_NATIVEMETAL")" = "deadbeef" ]
+"""
+    subprocess.run(['bash', '-c', script], check=True)
+    print(f'PASS: companion-pins.toml + workflow pin invariants ({pins["unixnu"][:7]}, {pins["nativemetal"][:7]}, {pins["uefi"][:7]})')
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())

@@ -1,1 +1,83 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJSdW4gdGhlIHJlYWwgYm9hcmQgYnVpbGRlcidzIGxvY2FsIHN0b2NrLWlucHV0IGhvb2sgd2l0aG91dCBhbiBpbWFnZSBidWlsZC4iIiIKaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBhc3QKaW1wb3J0IGpzb24KaW1wb3J0IG9zCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgc3lzCmltcG9ydCB0ZW1wZmlsZQoKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdCnNvdXJjZSA9IChST09UIC8gJ3NjcmlwdHMvYnVpbGQtZ29wLWxlZ2FjeS1kaXNwbGF5LTI3LnB5JykucmVhZF90ZXh0KCkKbW9kdWxlID0gYXN0LnBhcnNlKHNvdXJjZSkKc3RhcnQgPSBuZXh0KGkgZm9yIGksIG5vZGUgaW4gZW51bWVyYXRlKG1vZHVsZS5ib2R5KSBpZiBpc2luc3RhbmNlKG5vZGUsIGFzdC5Bc3NpZ24pIGFuZAogICAgICAgICAgICAgYW55KGlzaW5zdGFuY2UodCwgYXN0Lk5hbWUpIGFuZCB0LmlkID09ICdzdG9ja19nZW5lcmF0b3InIGZvciB0IGluIG5vZGUudGFyZ2V0cykpCmVuZCA9IG5leHQoaSBmb3IgaSBpbiByYW5nZShzdGFydCwgbGVuKG1vZHVsZS5ib2R5KSkgaWYgaXNpbnN0YW5jZShtb2R1bGUuYm9keVtpXSwgYXN0LkFzc2lnbikgYW5kCiAgICAgICAgICAgYW55KGlzaW5zdGFuY2UodCwgYXN0Lk5hbWUpIGFuZCB0LmlkID09ICdrZXlib2FyZF9maXJtd2FyZScgZm9yIHQgaW4gbW9kdWxlLmJvZHlbaV0udGFyZ2V0cykpCmhvb2sgPSBjb21waWxlKGFzdC5Nb2R1bGUoYm9keT1tb2R1bGUuYm9keVtzdGFydDplbmRdLCB0eXBlX2lnbm9yZXM9W10pLCAnPHByb2R1Y3Rpb24gc3RvY2sgYnVpbGQgaG9vaz4nLCAnZXhlYycpCnBhcnNlciA9IGFyZ3BhcnNlLkFyZ3VtZW50UGFyc2VyKGRlc2NyaXB0aW9uPV9fZG9jX18pCnBhcnNlci5hZGRfYXJndW1lbnQoJy0tbWFuaWZlc3QnLCB0eXBlPVBhdGgpCmFyZ3MgPSBwYXJzZXIucGFyc2VfYXJncygpCgp3aXRoIHRlbXBmaWxlLlRlbXBvcmFyeURpcmVjdG9yeSgpIGFzIHRtcDoKICAgIHJvb3QgPSBQYXRoKHRtcCkKICAgIGRlZiBydW5fY2FzZShuYW1lLCBtYW5pZmVzdCk6CiAgICAgICAgYm9hcmQgPSByb290IC8gbmFtZQogICAgICAgIGJvYXJkLm1rZGlyKCkKICAgICAgICBjb21waWxlZCA9IFtdCiAgICAgICAgZGVmIGNvbXBpbGVfYyhzcmMsIGRzdCk6CiAgICAgICAgICAgIHN1YnByb2Nlc3MucnVuKFsnY2MnLCAnLXN0ZD1jMTEnLCAnLVdhbGwnLCAnLVdleHRyYScsICctV2Vycm9yJywgJy1JJywgc3RyKFJPT1QgLyAncGFja2FnZScpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgJy1jJywgc3RyKHNyYyksICctbycsIHN0cihkc3QpXSwgY2hlY2s9VHJ1ZSkKICAgICAgICAgICAgY29tcGlsZWQuYXBwZW5kKGRzdCkKICAgICAgICBlbnYgPSB7Kipvcy5lbnZpcm9ufQogICAgICAgIGVudi5wb3AoJ1NIRU5HX1NUT0NLX0FVRElPX01BTklGRVNUJywgTm9uZSkKICAgICAgICBpZiBtYW5pZmVzdDoKICAgICAgICAgICAgZW52WydTSEVOR19TVE9DS19BVURJT19NQU5JRkVTVCddID0gc3RyKG1hbmlmZXN0KQogICAgICAgIG5hbWVzcGFjZSA9IGRpY3QoREVWSUNFPVJPT1QsIFBhdGg9UGF0aCwgb3M9dHlwZSgnRW52aXJvbm1lbnQnLCAoKSwgeydlbnZpcm9uJzogZW52fSksIGpzb249anNvbiwKICAgICAgICAgICAgICAgICAgICAgICAgIGJvYXJkX2Rpcj1ib2FyZCwgYm9hcmRfb2JqZWN0cz1bXSwgY29tcGlsZV9jPWNvbXBpbGVfYywKICAgICAgICAgICAgICAgICAgICAgICAgIHJ1bj1sYW1iZGEgY21kOiBzdWJwcm9jZXNzLmNoZWNrX291dHB1dChbc3RyKHgpIGZvciB4IGluIGNtZF0pKQogICAgICAgIGV4ZWMoaG9vaywgbmFtZXNwYWNlKQogICAgICAgIHJlcG9ydCA9IGpzb24ubG9hZHMoKGJvYXJkIC8gJ3N0b2NrLWF1ZGlvL3N0b2NrLWF1ZGlvLmpzb24nKS5yZWFkX3RleHQoKSkKICAgICAgICBhc3NlcnQgbGVuKGNvbXBpbGVkKSA9PSAxIGFuZCBuYW1lc3BhY2VbJ2JvYXJkX29iamVjdHMnXSA9PSBjb21waWxlZAogICAgICAgIHN5bWJvbHMgPSBzdWJwcm9jZXNzLmNoZWNrX291dHB1dChbJ25tJywgc3RyKGNvbXBpbGVkWzBdKV0sIHRleHQ9VHJ1ZSkKICAgICAgICBhc3NlcnQgJ19uYXRpdmVfc3RvY2tfYXVkaW8nIGluIHN5bWJvbHMKICAgICAgICBpZiBtYW5pZmVzdDoKICAgICAgICAgICAgZ2VuZXJhdGVkID0gKGJvYXJkIC8gJ3N0b2NrLWF1ZGlvL1NoZW5nU3RvY2tBdWRpb0RhdGEuYycpLnJlYWRfdGV4dCgpCiAgICAgICAgICAgIHJvX2F0dHIgPSAnX19hdHRyaWJ1dGVfXygoc2VjdGlvbigiX19EQVRBX0NPTlNULF9fY29uc3QiKSkpJwogICAgICAgICAgICBmb3IgZGVjbCBpbiAoCiAgICAgICAgICAgICAgICBmJ3N0YXRpYyBjb25zdCBjaGFyIHN0b2NrX3N0cl8wW10ge3JvX2F0dHJ9JywKICAgICAgICAgICAgICAgIGYnc3RhdGljIGNvbnN0IENzMzVGaXJtd2FyZVNlZ21lbnQgc3RvY2tfZmlybXdhcmVbXSB7cm9fYXR0cn0nLAogICAgICAgICAgICAgICAgZidzdGF0aWMgY29uc3QgQ3MzNUNvbnRyb2wgc3RvY2tfY29udHJvbHNbXSB7cm9fYXR0cn0nLAogICAgICAgICAgICAgICAgZidzdGF0aWMgY29uc3QgdWludDMyX3Qgc3RvY2tfc3ViZ3JhcGhzW10ge3JvX2F0dHJ9JywKICAgICAgICAgICAgICAgIGYnY29uc3QgU2hlbmdTdG9ja0F1ZGlvIG5hdGl2ZV9zdG9ja19hdWRpbyB7cm9fYXR0cn0nLAogICAgICAgICAgICApOgogICAgICAgICAgICAgICAgYXNzZXJ0IGRlY2wgaW4gZ2VuZXJhdGVkLCBmJ21pc3NpbmcgX19EQVRBX0NPTlNUIHBsYWNlbWVudDoge2RlY2x9JwogICAgICAgICAgICBpZiBzeXMucGxhdGZvcm0gPT0gJ2Rhcndpbic6CiAgICAgICAgICAgICAgICBzZWN0aW9ucyA9IHN1YnByb2Nlc3MuY2hlY2tfb3V0cHV0KFsnc2l6ZScsICctbScsIHN0cihjb21waWxlZFswXSldLCB0ZXh0PVRydWUpCiAgICAgICAgICAgICAgICBzYXdfZGF0YV9jb25zdCA9IEZhbHNlCiAgICAgICAgICAgICAgICBmb3IgbGluZSBpbiBzZWN0aW9ucy5zcGxpdGxpbmVzKCk6CiAgICAgICAgICAgICAgICAgICAgc3RyaXBwZWQgPSBsaW5lLnN0cmlwKCkKICAgICAgICAgICAgICAgICAgICBpZiBub3Qgc3RyaXBwZWQuc3RhcnRzd2l0aCgnU2VjdGlvbiAoJyk6CiAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgICAgICAgICAgc2VjX25hbWUsIHNpemVfc3RyID0gc3RyaXBwZWQucnNwbGl0KCc6JywgMSkKICAgICAgICAgICAgICAgICAgICBzaXplX3ZhbCA9IGludChzaXplX3N0ci5zdHJpcCgpKQogICAgICAgICAgICAgICAgICAgIGlmIHNlY19uYW1lID09ICdTZWN0aW9uIChfX0RBVEFfQ09OU1QsIF9fY29uc3QpJzoKICAgICAgICAgICAgICAgICAgICAgICAgYXNzZXJ0IHNpemVfdmFsID4gMCwgc2VjdGlvbnMKICAgICAgICAgICAgICAgICAgICAgICAgc2F3X2RhdGFfY29uc3QgPSBUcnVlCiAgICAgICAgICAgICAgICAgICAgZWxzZToKICAgICAgICAgICAgICAgICAgICAgICAgYXNzZXJ0IHNpemVfdmFsID09IDAsIGYndW5leHBlY3RlZCBub24tREFUQV9DT05TVCBzZWN0aW9uOiB7c3RyaXBwZWR9JwogICAgICAgICAgICAgICAgYXNzZXJ0IHNhd19kYXRhX2NvbnN0LCBzZWN0aW9ucwogICAgICAgIHJldHVybiByZXBvcnQKICAgIGFzc2VydCBydW5fY2FzZSgnZW1wdHknLCBOb25lKVsnYXZhaWxhYmxlJ10gaXMgRmFsc2UKICAgIGlmIGFyZ3MubWFuaWZlc3Q6CiAgICAgICAgZmlyc3QgPSBydW5fY2FzZSgnc3RvY2sxJywgYXJncy5tYW5pZmVzdC5yZXNvbHZlKCkpCiAgICAgICAgc2Vjb25kID0gcnVuX2Nhc2UoJ3N0b2NrMicsIGFyZ3MubWFuaWZlc3QucmVzb2x2ZSgpKQogICAgICAgIGFzc2VydCBmaXJzdFsnYXZhaWxhYmxlJ10gYW5kIGZpcnN0WydnZW5lcmF0ZWRfc2hhMjU2J10gPT0gc2Vjb25kWydnZW5lcmF0ZWRfc2hhMjU2J10KICAgICAgICBhc3NlcnQgZmlyc3RbJ2JhY2tlbmQnXVsnY2hhbm5lbHMnXSA9PSA0IGFuZCBmaXJzdFsnYmFja2VuZCddWydiaXRzJ10gPT0gMjQKICAgICAgICBhc3NlcnQgZmlyc3RbJ2Zpcm13YXJlX3NlZ21lbnRzJ10gPT0gNTUgYW5kIGxlbihmaXJzdFsnY29lZmZpY2llbnRzJ10pID09IDYKICAgICAgICBhc3NlcnQgbGVuKGZpcnN0WydkZWZlcnJlZF9jb25uZWN0aW9ucyddKSA9PSAzCiAgICAgICAgcHJpbnQoJ1BBU1MgcHJvZHVjdGlvbiBzdG9jayBidWlsZCBob29rOiBlbXB0eSArIHBpbm5lZCBpbnB1dHMgKyBkZXRlcm1pbmlzdGljIHJlZ2VuZXJhdGlvbicpCiAgICBlbHNlOgogICAgICAgIHByaW50KCdQQVNTIHByb2R1Y3Rpb24gc3RvY2sgYnVpbGQgaG9vazogZW1wdHkgaW5wdXQgZGVzY3JpcHRvcicpCg==
+#!/usr/bin/env python3
+"""Run the real board builder's local stock-input hook without an image build."""
+import argparse
+import ast
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+
+ROOT = Path(__file__).resolve().parents[1]
+source = (ROOT / 'scripts/build-gop-legacy-display-27.py').read_text()
+module = ast.parse(source)
+start = next(i for i, node in enumerate(module.body) if isinstance(node, ast.Assign) and
+             any(isinstance(t, ast.Name) and t.id == 'stock_generator' for t in node.targets))
+end = next(i for i in range(start, len(module.body)) if isinstance(module.body[i], ast.Assign) and
+           any(isinstance(t, ast.Name) and t.id == 'keyboard_firmware' for t in module.body[i].targets))
+hook = compile(ast.Module(body=module.body[start:end], type_ignores=[]), '<production stock build hook>', 'exec')
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--manifest', type=Path)
+args = parser.parse_args()
+
+with tempfile.TemporaryDirectory() as tmp:
+    root = Path(tmp)
+    def run_case(name, manifest):
+        board = root / name
+        board.mkdir()
+        compiled = []
+        def compile_c(src, dst):
+            subprocess.run(['cc', '-std=c11', '-Wall', '-Wextra', '-Werror', '-I', str(ROOT / 'package'),
+                            '-c', str(src), '-o', str(dst)], check=True)
+            compiled.append(dst)
+        env = {**os.environ}
+        env.pop('SHENG_STOCK_AUDIO_MANIFEST', None)
+        if manifest:
+            env['SHENG_STOCK_AUDIO_MANIFEST'] = str(manifest)
+        namespace = dict(DEVICE=ROOT, Path=Path, os=type('Environment', (), {'environ': env}), json=json,
+                         board_dir=board, board_objects=[], compile_c=compile_c,
+                         run=lambda cmd: subprocess.check_output([str(x) for x in cmd]))
+        exec(hook, namespace)
+        report = json.loads((board / 'stock-audio/stock-audio.json').read_text())
+        assert len(compiled) == 1 and namespace['board_objects'] == compiled
+        symbols = subprocess.check_output(['nm', str(compiled[0])], text=True)
+        assert '_native_stock_audio' in symbols
+        if manifest:
+            generated = (board / 'stock-audio/ShengStockAudioData.c').read_text()
+            ro_attr = '__attribute__((section("__DATA_CONST,__const")))'
+            for decl in (
+                f'static const char stock_str_0[] {ro_attr}',
+                f'static const Cs35FirmwareSegment stock_firmware[] {ro_attr}',
+                f'static const Cs35Control stock_controls[] {ro_attr}',
+                f'static const uint32_t stock_subgraphs[] {ro_attr}',
+                f'const ShengStockAudio native_stock_audio {ro_attr}',
+            ):
+                assert decl in generated, f'missing __DATA_CONST placement: {decl}'
+            if sys.platform == 'darwin':
+                sections = subprocess.check_output(['size', '-m', str(compiled[0])], text=True)
+                saw_data_const = False
+                for line in sections.splitlines():
+                    stripped = line.strip()
+                    if not stripped.startswith('Section ('):
+                        continue
+                    sec_name, size_str = stripped.rsplit(':', 1)
+                    size_val = int(size_str.strip())
+                    if sec_name == 'Section (__DATA_CONST, __const)':
+                        assert size_val > 0, sections
+                        saw_data_const = True
+                    else:
+                        assert size_val == 0, f'unexpected non-DATA_CONST section: {stripped}'
+                assert saw_data_const, sections
+        return report
+    assert run_case('empty', None)['available'] is False
+    if args.manifest:
+        first = run_case('stock1', args.manifest.resolve())
+        second = run_case('stock2', args.manifest.resolve())
+        assert first['available'] and first['generated_sha256'] == second['generated_sha256']
+        assert first['backend']['channels'] == 4 and first['backend']['bits'] == 24
+        assert first['firmware_segments'] == 55 and len(first['coefficients']) == 6
+        assert len(first['deferred_connections']) == 3
+        print('PASS production stock build hook: empty + pinned inputs + deterministic regeneration')
+    else:
+        print('PASS production stock build hook: empty input descriptor')

@@ -1,1 +1,45 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KLyoKICogQ2FtZXJhUHJvYmUuY3BwIC0gQm9hcmQgZW50cnkgcG9pbnQgZm9yIFNNODU1MCBkdWFsIGNhbWVyYXMgKGRyaXZlcnMvUWNvbUNhbWVyYSkuCiAqCiAqIE9uIG1hY09TIDI3LjMsIGVuYWJsZWQgYnkgZGVmYXVsdCAocGFzcyBjYW09MCB0byBkaXNhYmxlKSBhbmQgc3RhcnRlZCBhc3luY2hyb25vdXNseQogKiBhZnRlciBVU0IgaG9zdCBmYW1pbHkgaW5pdGlhbGl6YXRpb24gc28gYm9vdCBpcyBuZXZlciBibG9ja2VkLiBFeHBvc2VzIHBoeXNpY2FsbHkKICogcHJvYmVkIHNlbnNvcnMgdGhyb3VnaCB0aGUgcHVyZS1rZXJuZWwgVmlydHVhbCBVVkMgMS4xIGhvc3QgY29udHJvbGxlci4KICogT24gb3RoZXIgdGFyZ2V0cywgcmVtYWlucyBnYXRlZCBiZWhpbmQgY2FtPTEuCiAqLwojaW5jbHVkZSA8SU9LaXQvSU9MaWIuaD4KI2luY2x1ZGUgPGtlcm4vdGhyZWFkLmg+CiNpbmNsdWRlIDxwZXhwZXJ0L3BleHBlcnQuaD4KI2luY2x1ZGUgIlFjb21DYW1lcmFEYXJ3aW4uaCIKCiNpZiBkZWZpbmVkKFhOVV9UQVJHRVRfT1NfT1NYKSAmJiBYTlVfVEFSR0VUX09TX09TWApleHRlcm4gIkMiIHZvaWQgc2hlbmdfdXZjX3N0YXJ0KHZvaWQpIF9fYXR0cmlidXRlX18oKHdlYWtfaW1wb3J0KSk7CgpzdGF0aWMgdm9pZCBjYW1lcmFXb3JrZXIodm9pZCAqLCB3YWl0X3Jlc3VsdF90KQp7CiAgICAvKiBXYWl0IGZvciBRY29tRHdjMyAvIElPVVNCSG9zdEZhbWlseSBpbml0aWFsIGxvYWQgdG8gc2V0dGxlIGJlZm9yZSBhdHRhY2hpbmcgdmlydHVhbCBVVkMuICovCiAgICBJT1NsZWVwKDQ1MDApOwogICAgaWYgKHFjb21fY2FtZXJhX3Byb2JlKCkgPT0gMCAmJiAmc2hlbmdfdXZjX3N0YXJ0KSB7CiAgICAgICAgc2hlbmdfdXZjX3N0YXJ0KCk7CiAgICB9CiAgICB0aHJlYWRfdGVybWluYXRlKGN1cnJlbnRfdGhyZWFkKCkpOwp9CiNlbmRpZgoKZXh0ZXJuICJDIiB2b2lkIHNoZW5nX2NhbWVyYV9wcm9iZSh2b2lkKQp7CiNpZiBkZWZpbmVkKFhOVV9UQVJHRVRfT1NfT1NYKSAmJiBYTlVfVEFSR0VUX09TX09TWAogICAgdW5zaWduZWQgZW5hYmxlZCA9IDE7CiAgICBQRV9wYXJzZV9ib290X2FyZ24oImNhbSIsICZlbmFibGVkLCBzaXplb2YoZW5hYmxlZCkpOwogICAgaWYgKCFlbmFibGVkKSByZXR1cm47CiAgICB0aHJlYWRfdCB0aHJlYWQgPSBudWxscHRyOwogICAgaWYgKGtlcm5lbF90aHJlYWRfc3RhcnQoY2FtZXJhV29ya2VyLCBudWxscHRyLCAmdGhyZWFkKSA9PSBLRVJOX1NVQ0NFU1MpIHsKICAgICAgICB0aHJlYWRfZGVhbGxvY2F0ZSh0aHJlYWQpOwogICAgfQojZWxzZQogICAgdW5zaWduZWQgZW5hYmxlZCA9IDA7CiAgICBQRV9wYXJzZV9ib290X2FyZ24oImNhbSIsICZlbmFibGVkLCBzaXplb2YoZW5hYmxlZCkpOwogICAgaWYgKCFlbmFibGVkKSByZXR1cm47CiAgICAodm9pZClxY29tX2NhbWVyYV9wcm9iZSgpOwojZW5kaWYKfQo=
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+/*
+ * CameraProbe.cpp - Board entry point for SM8550 dual cameras (drivers/QcomCamera).
+ *
+ * On macOS 27.3, enabled by default (pass cam=0 to disable) and started asynchronously
+ * after USB host family initialization so boot is never blocked. Exposes physically
+ * probed sensors through the pure-kernel Virtual UVC 1.1 host controller.
+ * On other targets, remains gated behind cam=1.
+ */
+#include <IOKit/IOLib.h>
+#include <kern/thread.h>
+#include <pexpert/pexpert.h>
+#include "QcomCameraDarwin.h"
+
+#if defined(XNU_TARGET_OS_OSX) && XNU_TARGET_OS_OSX
+extern "C" void sheng_uvc_start(void) __attribute__((weak_import));
+
+static void cameraWorker(void *, wait_result_t)
+{
+    /* Wait for QcomDwc3 / IOUSBHostFamily initial load to settle before attaching virtual UVC. */
+    IOSleep(4500);
+    if (qcom_camera_probe() == 0 && &sheng_uvc_start) {
+        sheng_uvc_start();
+    }
+    thread_terminate(current_thread());
+}
+#endif
+
+extern "C" void sheng_camera_probe(void)
+{
+#if defined(XNU_TARGET_OS_OSX) && XNU_TARGET_OS_OSX
+    unsigned enabled = 1;
+    PE_parse_boot_argn("cam", &enabled, sizeof(enabled));
+    if (!enabled) return;
+    thread_t thread = nullptr;
+    if (kernel_thread_start(cameraWorker, nullptr, &thread) == KERN_SUCCESS) {
+        thread_deallocate(thread);
+    }
+#else
+    unsigned enabled = 0;
+    PE_parse_boot_argn("cam", &enabled, sizeof(enabled));
+    if (!enabled) return;
+    (void)qcom_camera_probe();
+#endif
+}

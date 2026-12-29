@@ -1,1 +1,36 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVAovLyBSZXBvcnQgdGhlIGNvdW50ZXIgYW5kIERhcndpbiBjbG9ja3MgYXJvdW5kIG9uZSBib3VuZGVkIHNsZWVwLgojaW5jbHVkZSA8aW50dHlwZXMuaD4KI2luY2x1ZGUgPG1hY2gvbWFjaF90aW1lLmg+CiNpbmNsdWRlIDxzdGRpby5oPgojaW5jbHVkZSA8dGltZS5oPgojaW5jbHVkZSA8dW5pc3RkLmg+CgpzdGF0aWMgdWludDY0X3QgY291bnRlcih2b2lkKSB7CiAgICB1aW50NjRfdCB0aWNrczsKICAgIF9fYXNtX18gdm9sYXRpbGUoImlzYlxuXHRtcnMgJTAsIGNudHZjdF9lbDAiIDogIj1yIih0aWNrcykpOwogICAgcmV0dXJuIHRpY2tzOwp9CnN0YXRpYyB1aW50NjRfdCBjbG9ja19ucyhjbG9ja2lkX3QgY2xvY2spIHsKICAgIHN0cnVjdCB0aW1lc3BlYyB0aW1lOwogICAgaWYgKGNsb2NrX2dldHRpbWUoY2xvY2ssICZ0aW1lKSkgcmV0dXJuIDA7CiAgICByZXR1cm4gKHVpbnQ2NF90KXRpbWUudHZfc2VjICogMTAwMDAwMDAwMCArICh1aW50NjRfdCl0aW1lLnR2X25zZWM7Cn0KaW50IG1haW4odm9pZCkgewogICAgbWFjaF90aW1lYmFzZV9pbmZvX2RhdGFfdCB0aW1lYmFzZTsKICAgIGlmIChtYWNoX3RpbWViYXNlX2luZm8oJnRpbWViYXNlKSAhPSBLRVJOX1NVQ0NFU1MpIHJldHVybiAxOwogICAgdWludDY0X3QgZnJlcXVlbmN5OwogICAgX19hc21fXyB2b2xhdGlsZSgibXJzICUwLCBjbnRmcnFfZWwwIiA6ICI9ciIoZnJlcXVlbmN5KSk7CiAgICBjb25zdCB1aW50NjRfdCB0aWNrcyA9IGNvdW50ZXIoKSwgYWJzb2x1dGUgPSBtYWNoX2Fic29sdXRlX3RpbWUoKSwgY29udGludW91cyA9IG1hY2hfY29udGludW91c190aW1lKCk7CiAgICBjb25zdCB1aW50NjRfdCBtb25vdG9uaWMgPSBjbG9ja19ucyhDTE9DS19NT05PVE9OSUMpLCByYXcgPSBjbG9ja19nZXR0aW1lX25zZWNfbnAoQ0xPQ0tfVVBUSU1FX1JBVyk7CiAgICBjb25zdCB1aW50NjRfdCByZWFsdGltZSA9IGNsb2NrX25zKENMT0NLX1JFQUxUSU1FKTsKICAgIHNsZWVwKDEpOwogICAgcHJpbnRmKCJjbG9jay1wcm9iZSBjbnRmcnE9JSIgUFJJdTY0ICIgbnVtZXI9JXUgZGVub209JXUgY291bnRlcj0lIiBQUkl1NjQKICAgICAgICAgICAiIGFic29sdXRlPSUiIFBSSXU2NCAiIGNvbnRpbnVvdXM9JSIgUFJJdTY0ICIgbW9ub3RvbmljLW5zPSUiIFBSSXU2NAogICAgICAgICAgICIgdXB0aW1lLXJhdy1ucz0lIiBQUkl1NjQgIiByZWFsdGltZS1ucz0lIiBQUkl1NjQgIlxuIiwKICAgICAgICAgICBmcmVxdWVuY3ksIHRpbWViYXNlLm51bWVyLCB0aW1lYmFzZS5kZW5vbSwgY291bnRlcigpIC0gdGlja3MsCiAgICAgICAgICAgbWFjaF9hYnNvbHV0ZV90aW1lKCkgLSBhYnNvbHV0ZSwgbWFjaF9jb250aW51b3VzX3RpbWUoKSAtIGNvbnRpbnVvdXMsCiAgICAgICAgICAgY2xvY2tfbnMoQ0xPQ0tfTU9OT1RPTklDKSAtIG1vbm90b25pYywgY2xvY2tfZ2V0dGltZV9uc2VjX25wKENMT0NLX1VQVElNRV9SQVcpIC0gcmF3LAogICAgICAgICAgIGNsb2NrX25zKENMT0NLX1JFQUxUSU1FKSAtIHJlYWx0aW1lKTsKICAgIHJldHVybiAwOwp9Cg==
+// SPDX-License-Identifier: MIT
+// Report the counter and Darwin clocks around one bounded sleep.
+#include <inttypes.h>
+#include <mach/mach_time.h>
+#include <stdio.h>
+#include <time.h>
+#include <unistd.h>
+
+static uint64_t counter(void) {
+    uint64_t ticks;
+    __asm__ volatile("isb\n\tmrs %0, cntvct_el0" : "=r"(ticks));
+    return ticks;
+}
+static uint64_t clock_ns(clockid_t clock) {
+    struct timespec time;
+    if (clock_gettime(clock, &time)) return 0;
+    return (uint64_t)time.tv_sec * 1000000000 + (uint64_t)time.tv_nsec;
+}
+int main(void) {
+    mach_timebase_info_data_t timebase;
+    if (mach_timebase_info(&timebase) != KERN_SUCCESS) return 1;
+    uint64_t frequency;
+    __asm__ volatile("mrs %0, cntfrq_el0" : "=r"(frequency));
+    const uint64_t ticks = counter(), absolute = mach_absolute_time(), continuous = mach_continuous_time();
+    const uint64_t monotonic = clock_ns(CLOCK_MONOTONIC), raw = clock_gettime_nsec_np(CLOCK_UPTIME_RAW);
+    const uint64_t realtime = clock_ns(CLOCK_REALTIME);
+    sleep(1);
+    printf("clock-probe cntfrq=%" PRIu64 " numer=%u denom=%u counter=%" PRIu64
+           " absolute=%" PRIu64 " continuous=%" PRIu64 " monotonic-ns=%" PRIu64
+           " uptime-raw-ns=%" PRIu64 " realtime-ns=%" PRIu64 "\n",
+           frequency, timebase.numer, timebase.denom, counter() - ticks,
+           mach_absolute_time() - absolute, mach_continuous_time() - continuous,
+           clock_ns(CLOCK_MONOTONIC) - monotonic, clock_gettime_nsec_np(CLOCK_UPTIME_RAW) - raw,
+           clock_ns(CLOCK_REALTIME) - realtime);
+    return 0;
+}

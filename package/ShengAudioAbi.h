@@ -1,1 +1,112 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KLyogVGhlIGludGVyZmFjZSBiZXR3ZWVuIHRoZSBzaGVuZyBhdWRpbyBzZXJ2aWNlIChBdWRpb1Byb2JlLmNwcCwgSU9LaXQgY2xhc3MgU2hlbmdBdWRpbykgYW5kIHRoZSBhdWRpbyBzZXJ2ZXIgcGx1Zy1pbiB0aGF0IGlPUyBsb2FkcwogKiAoaGFsL1NoZW5nQXVkaW9QbHVnSW4uYykuIFRoZSBwbHVnLWluIG9wZW5zIHRoZSBzZXJ2aWNlLCBtYXBzIHRocmVlIG1lbW9yeSB0eXBlcyBhbmQgc3RhcnRzIGFuZCBzdG9wcyBlYWNoIGRpcmVjdGlvbi4KICoKICogTWVtb3J5IHR5cGUgMCBpcyB0aGUgY29udHJvbCBwYWdlOyAxIHRoZSBwbGF5YmFjayByaW5nOyAyIHRoZSBjYXB0dXJlIHJpbmcuIFJpbmdzIGhvbGQgMTYtYml0IGxpdHRsZS1lbmRpYW4gaW50ZXJsZWF2ZWQgc2FtcGxlcywKICogcmluZ19mcmFtZXMgZnJhbWVzIGVhY2guIFNhbXBsZSB0aW1lIHQgbGl2ZXMgYXQgZnJhbWUgdCAlIHJpbmdfZnJhbWVzLiBTYW1wbGUgdGltZSAwIG9mIGEgZGlyZWN0aW9uIGlzIHRoZSBmcmFtZSB0aGUgRFNQIHBsYXlzIChvcgogKiBjYXB0dXJlcykgYXQgaG9zdCB0aW1lIGFuY2hvcl9ob3N0IG9mIHRoYXQgZGlyZWN0aW9uOyBvbmUgZnJhbWUgbGFzdHMgdGlja3NfcGVyX2ZyYW1lX3EzMiAvIDJeMzIgaG9zdCB0aWNrcy4gVGhlIGFuY2hvcnMgYXJlIHNldAogKiBvbmNlLCB3aGVuIHRoZSBzZXJ2aWNlIHN0YXJ0cywgc28gb25lIHRpbWVsaW5lIGhvbGRzIGZvciB0aGUgd2hvbGUgYm9vdDsgdGhlIHNlcnZpY2UgY2xlYXJzIGVhY2ggcGxheWJhY2sgcGVyaW9kIG9uY2UgaXQgaGFzIHRha2VuIGl0LiBUaGUgc2VydmljZSBjb25zdW1lcwogKiBwbGF5YmFjayBmcmFtZXMgbGVhZF9mcmFtZXMgYWhlYWQgb2YgdGhlIHBsYXkgcG9zaXRpb24gYW5kIGZpbGxzIGNhcHR1cmUgZnJhbWVzIGxlYWRfZnJhbWVzIGJlaGluZCBpdCwgc28gdGhlIHBsdWctaW4gd3JpdGVzIGF0IGxlYXN0CiAqIGxlYWRfZnJhbWVzIGFoZWFkIGFuZCByZWFkcyBhdCBsZWFzdCBsZWFkX2ZyYW1lcyBiZWhpbmQuICovCiNpZm5kZWYgU0hFTkdfQVVESU9fQUJJX0gKI2RlZmluZSBTSEVOR19BVURJT19BQklfSAojaW5jbHVkZSA8c3RkaW50Lmg+CgojZGVmaW5lIFNIRU5HX0FVRElPX0NMQVNTICJTaGVuZ0F1ZGlvIgojZGVmaW5lIFNIRU5HX0FVRElPX01BR0lDIDB4NTM0ODQxNTV1ICAgICAgICAvKiAnU0hBVScgKi8KI2RlZmluZSBTSEVOR19BVURJT19WRVJTSU9OIDJ1CiNkZWZpbmUgU0hFTkdfQVVESU9fRUZGRUNUU19QUk9QRVJUWSAweDc4NzM2NTcxdSAvKiB4c2VxLCBsZWdhY3kgQ0ZQcm9wZXJ0eUxpc3QvQ0ZOdW1iZXI6IHJlYWQtb25seSAwIChnZW5lcmljIGVmZmVjdHMgYnlwYXNzZWQpLCBub3QgRG9sYnkgKi8KI2RlZmluZSBTSEVOR19BVURJT19SQVRFIDQ4MDAwdQojZGVmaW5lIFNIRU5HX0FVRElPX09VVF9DSEFOTkVMUyAydQojZGVmaW5lIFNIRU5HX0FVRElPX0lOX0NIQU5ORUxTIDF1CiNkZWZpbmUgU0hFTkdfQVVESU9fUEVSSU9EX0ZSQU1FUyA0ODB1ICAgICAgICAvKiAxMCBtcyAqLwojZGVmaW5lIFNIRU5HX0FVRElPX1JJTkdfRlJBTUVTIDY1NTM2dSAgICAgICAgLyogMS4zNyBzOiByb29tIGZvciB0aGUgMzAwIG1zIGxlYWQgYW5kIHRoZSBhdWRpbyBzZXJ2ZXIncyBsYXRlIElPIGN5Y2xlcyAqLwoKZW51bSB7U2hlbmdBdWRpb01lbW9yeUNvbnRyb2wgPSAwLCBTaGVuZ0F1ZGlvTWVtb3J5T3V0cHV0ID0gMSwgU2hlbmdBdWRpb01lbW9yeUlucHV0ID0gMn07CmVudW0ge1NoZW5nQXVkaW9TdGFydE91dHB1dCA9IDAsIFNoZW5nQXVkaW9TdG9wT3V0cHV0ID0gMSwgU2hlbmdBdWRpb1N0YXJ0SW5wdXQgPSAyLCBTaGVuZ0F1ZGlvU3RvcElucHV0ID0gM307Ci8qIFNjYWxhciBpbnB1dDogdGhlIGFkZHJlc3Mgb2YgQ29yZUF1ZGlvJ3MgaG9zdCBjbG9jayBmcmVxdWVuY3kgY29uc3RhbnQgaW4gdGhlIGNhbGxlciAoMjQgTUh6LCB0aGUgdGltZXIgb2YgQXBwbGUncyBjaGlwcyk7IHRoZSBzZXJ2aWNlCiAqIHNldHMgaXQgdG8gdGhpcyBib2FyZCdzIHRpbWVyIGZyZXF1ZW5jeS4gKi8KZW51bSB7U2hlbmdBdWRpb1NldEhvc3RDbG9jayA9IDR9OwplbnVtIHtTaGVuZ0F1ZGlvT3V0cHV0UnVubmluZyA9IDF1IDw8IDAsIFNoZW5nQXVkaW9JbnB1dFJ1bm5pbmcgPSAxdSA8PCAxLCBTaGVuZ0F1ZGlvT3V0cHV0UmVhZHkgPSAxdSA8PCAyLCBTaGVuZ0F1ZGlvSW5wdXRSZWFkeSA9IDF1IDw8IDN9OwoKdHlwZWRlZiBzdHJ1Y3QgewogICAgdWludDMyX3QgbWFnaWMsIHZlcnNpb247CiAgICB1aW50MzJfdCByYXRlLCBvdXRfY2hhbm5lbHMsIGluX2NoYW5uZWxzLCBwZXJpb2RfZnJhbWVzLCByaW5nX2ZyYW1lcywgbGVhZF9mcmFtZXM7CiAgICB2b2xhdGlsZSB1aW50MzJfdCBzdGF0ZTsgICAgICAgICAgICAgICAgIC8qIFNoZW5nQXVkaW8qUnVubmluZyAvICpSZWFkeSBiaXRzICovCiAgICB2b2xhdGlsZSB1aW50MzJfdCBlZmZlY3RzX21vZGU7ICAgICAgICAgLyogUmV0aXJlZCBnZW5lcmljIGNvbnRyb2w6IGtlZXAgMCwgaWdub3JlIG5vbnplcm87IEFCSSBzbG90IGZvcm1lcmx5IHJlc2VydmVkMCAqLwogICAgdWludDY0X3QgdGlja3NfcGVyX2ZyYW1lX3EzMjsgICAgICAgICAgICAvKiBob3N0IHRpY2tzIHBlciBmcmFtZSwgMzIuMzIgZml4ZWQgcG9pbnQgKi8KICAgIHZvbGF0aWxlIHVpbnQ2NF90IG91dF9hbmNob3JfaG9zdCwgaW5fYW5jaG9yX2hvc3Q7CiAgICB2b2xhdGlsZSB1aW50NjRfdCBvdXRfZnJhbWVzLCBpbl9mcmFtZXM7IC8qIGZyYW1lcyB0aGUgc2VydmljZSBjb25zdW1lZCAvIHByb2R1Y2VkIHNvIGZhciAqLwogICAgdm9sYXRpbGUgdWludDMyX3Qgb3V0X2xhdGUsIGluX2xhdGU7ICAgICAvKiBwZXJpb2RzIHRoZSBzZXJ2aWNlIGhhZCB0byBzZW5kIG9yIGRlbGl2ZXIgd2l0aG91dCBmcmVzaCBkYXRhICovCiAgICB2b2xhdGlsZSB1aW50MzJfdCBvdXRfc2VxLCBpbl9zZXE7ICAgICAgIC8qIGluY3JlbWVudGVkIGFyb3VuZCBhbmNob3IgdXBkYXRlcyAob2RkIHdoaWxlIHdyaXRpbmcpICovCiAgICB2b2xhdGlsZSB1aW50NjRfdCBvdXRfd3JpdHRlbjsgICAgICAgICAgIC8qIHRoZSBwbHVnLWluOiB0aGUgc2FtcGxlIHRpbWUgYWZ0ZXIgdGhlIGxhc3QgZnJhbWUgaXQgd3JvdGUgKi8KICAgIHZvbGF0aWxlIHVpbnQ2NF90IGluX3dyaXR0ZW47ICAgICAgICAgICAgLyogdGhlIHNlcnZpY2U6IHRoZSBzYW1wbGUgdGltZSBhZnRlciB0aGUgbGFzdCBjYXB0dXJlZCBmcmFtZSBpbiB0aGUgcmluZyAqLwogICAgdm9sYXRpbGUgdWludDY0X3Qgb3V0X3dyaXR0ZW5faG9zdDsgICAgICAvKiB0aGUgcGx1Zy1pbjogaG9zdCB0aW1lIG9mIGl0cyBsYXN0IHdyaXRlICovCiAgICB2b2xhdGlsZSB1aW50MzJfdCBvdXRfaG9sZXM7ICAgICAgICAgICAgIC8qIHRoZSBzZXJ2aWNlOiB3cml0dGVuIHBlcmlvZHMgdGhhdCBoZWxkIGEgcnVuIG9mIDY0IG9yIG1vcmUgc2lsZW50IGZyYW1lcyAqLwogICAgdm9sYXRpbGUgdWludDMyX3Qgdm9sdW1lX2dhaW5fcTI0OyAgICAgICAvKiBIQUwgbGluZWFyIGdhaW4sIGZvciBsZXZlbC1pbmRlcGVuZGVudCBkeW5hbWljcyB0aHJlc2hvbGRzICovCiAgICB2b2xhdGlsZSB1aW50MzJfdCBpbl9sZWFkX2ZyYW1lczsgICAgICAgIC8qIGNhcHR1cmUgc2FmZXR5IGxlYWQgZnJhbWVzICgwOiBwbHVnLWluIGZhbGxiYWNrKSAqLwogICAgdm9sYXRpbGUgdWludDMyX3QgemVyb19wZXJpb2RfZnJhbWVzOyAgICAvKiBmaXhlZCBaZXJvVGltZVN0YW1wUGVyaW9kIGNob3NlbiBvbmNlIGF0IHNlcnZpY2UgaW5pdCAqLwogICAgdm9sYXRpbGUgdWludDY0X3Qgb3V0X2NvbnN1bWVkOyAgICAgICAgICAvKiB0aGUgc2VydmljZTogdGltZWxpbmUgc2FtcGxlIHRpbWUgcGFzdCB0aGUgbGFzdCBwZXJpb2QgY29uc3VtZWQgJiBjbGVhcmVkICovCiAgICB2b2xhdGlsZSBpbnQzMl90IGJhc2VfbGVhZCwgZHJpZnRfbWluLCBkcmlmdF9tYXgsIHBsYXlfcmVzeW5jczsKICAgIHZvbGF0aWxlIGludDMyX3QgYmFzZV9jYXB0dXJlLCBjYXBfcmVzeW5jcywgZHNwX3N0YXR1czsKICAgIHZvbGF0aWxlIHVpbnQzMl90IHBlcmlvZHNfc2VudCwgcGVyaW9kc19kb25lLCBsYXRlX2Ryb3BzOwp9IFNoZW5nQXVkaW9Db250cm9sOwoKLyogU2Vjb25kIGhhbGYgb2YgdGhlIGNvbnRyb2wgcGFnZTogdGhlIHBsdWctaW4gcmVjb3JkcyB3aGF0IHRoZSBhdWRpbyBzZXJ2ZXIgYXNrZWQgZm9yIGFuZCBpdCBkb2VzIG5vdCBhbnN3ZXIgKHNlbGVjdG9yLCBvYmplY3QgaWQKICogPDwgMjQgfCBzY29wZSBmb3VyY2MncyBmaXJzdCBieXRlKSwgc28gdGhlIGtlcm5lbCBsb2cgbmFtZXMgdGhlbSB3aXRob3V0IHRoZSB1bmlmaWVkIGxvZy4gKi8KI2RlZmluZSBTSEVOR19BVURJT19ESUFHX09GRlNFVCAyMDQ4dQojZGVmaW5lIFNIRU5HX0FVRElPX0RJQUdfU0xPVFMgMzJ1CnR5cGVkZWYgc3RydWN0IHsKICAgIHZvbGF0aWxlIHVpbnQzMl90IGNvdW50LCBsb2FkczsKICAgIHZvbGF0aWxlIHVpbnQzMl90IHNlbGVjdG9yW1NIRU5HX0FVRElPX0RJQUdfU0xPVFNdLCB3aGVyZVtTSEVOR19BVURJT19ESUFHX1NMT1RTXTsKICAgIHZvbGF0aWxlIHVpbnQzMl90IHZvbHVtZV9taWxsaSwgdm9sdW1lX3NldHM7ICAvKiB0aGUgb3V0cHV0IHZvbHVtZSAoc2NhbGFyIHggMTAwMCkgYW5kIGhvdyBvZnRlbiB0aGUgYXVkaW8gc2VydmVyIHNldCBpdCAqLwogICAgdm9sYXRpbGUgdWludDMyX3QgbWl4X3BlYWs7ICAgICAgICAgICAgICAgICAgIC8qIHRoZSBsYXJnZXN0IG91dHB1dCBzYW1wbGUgYmVmb3JlIHRoZSB2b2x1bWUsIHggMzI3NjcgKi8KICAgIHZvbGF0aWxlIHVpbnQzMl90IGluX21pc3NlczsgICAgICAgICAgICAgICAgICAvKiBpbnB1dCByZWFkcyB0aGF0IGFza2VkIGZvciBmcmFtZXMgdGhlIHNlcnZpY2UgaGFkIG5vdCBjYXB0dXJlZCB5ZXQgKi8KICAgIC8qIEhvdyBmYXIgYWhlYWQgb2YgdGhlIHBsYXkgcG9zaXRpb24gdGhlIGF1ZGlvIHNlcnZlciB3cml0ZXMgKG91dHB1dCB0aW1lIG1pbnVzIG5vdywgZnJhbWVzKSBhbmQgaG93IGZhciBiZWhpbmQgaXQgcmVhZHMsIHRoZQogICAgICogbGVhc3QgYW5kIG1vc3Qgb2YgZWFjaCwgYW5kIHRoZSBmcmFtZXMgb2YgdGhlIGxhc3Qgd3JpdGUuICovCiAgICB2b2xhdGlsZSBpbnQzMl90IGFoZWFkX21pbiwgYWhlYWRfbWF4LCBiZWhpbmRfbWluLCBiZWhpbmRfbWF4OwogICAgdm9sYXRpbGUgdWludDMyX3QgaW9fZnJhbWVzLCB3cml0ZXM7CiAgICAvKiBXcml0ZXMgdGhhdCBiZWdhbiBpbnNpZGUgZnJhbWVzIGFscmVhZHkgd3JpdHRlbiAoYW5vdGhlciBJTyBjb250ZXh0IG9mIHRoZSBhdWRpbyBzZXJ2ZXIgbWl4aW5nIGludG8gdGhlIHNhbWUgcmluZyksIGFuZCB0aGUgbW9zdAogICAgICogZnJhbWVzIHN1Y2ggYSB3cml0ZSB3ZW50IGJhY2suICovCiAgICB2b2xhdGlsZSB1aW50MzJfdCBvdmVybGFwcywgb3ZlcmxhcF9tYXg7CiAgICAvKiBFdmVyeSBmcmFtZSB3cml0dGVuOyB3cml0ZXMgdGhhdCBiZWdhbiBwYXN0IHRoZSBlbmQgb2YgdGhlIG9uZSBiZWZvcmUgKGEgc2tpcHBlZCBzdHJldGNoKSBhbmQgdGhlIGZyYW1lcyBza2lwcGVkOyB0aGUgdGltZSBmcm9tCiAgICAgKiBvbmUgd3JpdGUgdG8gdGhlIG5leHQgaW4gYnVja2V0cyBiZWxvdyAxNSwgMjUsIDQwLCA4MCBhbmQgMTYwIG1zIGFuZCBhYm92ZSAob25lIElPIGN5Y2xlIG9mIDEwMjQgZnJhbWVzIGlzIDIxLjMgbXMpLiAqLwogICAgdm9sYXRpbGUgdWludDMyX3QgZnJhbWVzX3RvdGFsLCBnYXBzLCBnYXBfZnJhbWVzOwogICAgdm9sYXRpbGUgdWludDMyX3QgaW50ZXJ2YWxbNl07CiAgICB2b2xhdGlsZSB1aW50NjRfdCBsYXN0X2VuZCwgbGFzdF9ob3N0OwogICAgdm9sYXRpbGUgaW50MzJfdCBza2V3X21pbiwgc2tld19tYXg7ICAgICAgICAgIC8qIHRoZSBhdWRpbyBzZXJ2ZXIncyBjdXJyZW50IHNhbXBsZSB0aW1lIG1pbnVzIHRoZSB0aW1lbGluZSdzLCBsZWFzdCBhbmQgbW9zdCAqLwogICAgLyogVGhlIGF1ZGlvIHNlcnZlcidzIElPIHRocmVhZCBhcyB0aGUgcGx1Zy1pbiBzZWVzIGl0OiBjdXJyZW50IGFuZCBiYXNlIHByaW9yaXR5LCBzY2hlZHVsaW5nIHBvbGljeSwgd2hldGhlciBpdCBoYXMgYSB0aW1lIGNvbnN0cmFpbnQKICAgICAqIGFuZCB0aGF0IGNvbnN0cmFpbnQncyBwZXJpb2QsIGNvbXB1dGF0aW9uIGFuZCBjb25zdHJhaW50IChob3N0IHRpY2tzKTsgdGhlIGxvd2VzdCBjdXJyZW50IHByaW9yaXR5IHNlZW4uICovCiAgICB2b2xhdGlsZSBpbnQzMl90IGlvX3ByaSwgaW9fYmFzZSwgaW9fcG9saWN5LCBpb190YywgaW9fcHJpX21pbjsKICAgIHZvbGF0aWxlIHVpbnQzMl90IGlvX3BlcmlvZCwgaW9fY29tcHV0YXRpb24sIGlvX2NvbnN0cmFpbnQ7CiAgICAvKiBDb3JlQXVkaW8ncyBob3N0IGNsb2NrIGZyZXF1ZW5jeSAoSHopIGFmdGVyIHRoZSBwbHVnLWluIGFza2VkIHRoZSBzZXJ2aWNlIHRvIHNldCBpdCwgYW5kIHRoYXQgcmVxdWVzdCdzIHJlc3VsdCAoMCBkb25lLCAtMSB0aGUKICAgICAqIGNvbnN0YW50IHdhcyBub3QgZm91bmQsIGVsc2UgdGhlIGtlcm5lbCdzIHJldHVybikuICovCiAgICB2b2xhdGlsZSB1aW50MzJfdCBob3N0X2Nsb2NrOwogICAgdm9sYXRpbGUgaW50MzJfdCBob3N0X2Nsb2NrX3Jlc3VsdDsKfSBTaGVuZ0F1ZGlvRGlhZzsKLyogQWZ0ZXIgaXQsIGV2ZXJ5IGRpc3RpbmN0IHByb3BlcnR5IGFjY2VzcyBpbiB0aGUgb3JkZXIgdGhlIGF1ZGlvIHNlcnZlciBtYWRlIGl0OiBzZWxlY3RvciwgdGhlbiBvYmplY3QgPDwgMjQgfCBzY29wZSdzIGZpcnN0IGJ5dGUgPDwgMTYgfAogKiBraW5kICgxIHNldCwgMCBnZXQpIHwgMiBpZiBpdCBmYWlsZWQuICovCiNkZWZpbmUgU0hFTkdfQVVESU9fVFJBQ0VfT0ZGU0VUIDI1NjB1CiNkZWZpbmUgU0hFTkdfQVVESU9fVFJBQ0VfU0xPVFMgMTI4dQp0eXBlZGVmIHN0cnVjdCB7CiAgICB2b2xhdGlsZSB1aW50MzJfdCBjb3VudDsKICAgIHZvbGF0aWxlIHVpbnQzMl90IGVudHJ5W1NIRU5HX0FVRElPX1RSQUNFX1NMT1RTXVsyXTsKfSBTaGVuZ0F1ZGlvVHJhY2U7CgovKiBGaXJzdCBvdXRwdXQgZmFpbHVyZSBvZiB0aGlzIGJvb3QsIGluIHRoZSB1bnVzZWQgdGFpbCBvZiB0aGUgY29udHJvbCBwYWdlLgogKiBtYWdpYyBpcyBwdWJsaXNoZWQgbGFzdDsgbm8gcmVhZGVyIHBlcmZvcm1zIGhhcmR3YXJlIEkvTy4gKi8KI2RlZmluZSBTSEVOR19BVURJT19GQVVMVF9PRkZTRVQgMzY0OHUKI2RlZmluZSBTSEVOR19BVURJT19GQVVMVF9NQUdJQyAweDUzNDE0NjMxdQovKiBzdGFnZXM6IDEgYW1wcy9lbmFibGUsIDIgUFJFUEFSRSwgMyBTVEFSVCwgNCBzdHJlYW0sIDUgcXVldWUsCiAqIDYgSEFMTyBzdGFydC9wbGF5LCA3IHByaW1pbmcsIDggb3V0cHV0LCA5IGhlYWx0aCwgMTAgV1JJVEVfRE9ORSwKICogMTEgYXN5bmMgRFNQIGVycm9yLCAxMiBzdGFsbC9kb3duLiBhbXA9VUlOVDMyX01BWCBtZWFucyBubyBzaW5nbGUgYW1wLiAqLwp0eXBlZGVmIHN0cnVjdCB7CiAgICB1aW50MzJfdCBtYWdpYywgc3RhZ2UsIGFtcCwgcGhhc2UsIHJlZywgdmFsdWUsIGlvLCBkc3Bfc3RhdHVzOwogICAgdWludDMyX3QgZG9uZV9wZXJpb2RzLCBpbl9mbGlnaHQsIGRzcF91cCwgcmVjb3Zlcnk7CiAgICB1aW50MzJfdCBoYXJkd2FyZVsyNF07IC8qIG11dGVkIHN0YXJ0dXAgZmFpbHVyZSBvbmx5OyBzZWUgSEFMTyBhZGFwdGVyICovCn0gU2hlbmdBdWRpb0ZhdWx0OwojaWYgZGVmaW5lZChfX2NwbHVzcGx1cykKc3RhdGljX2Fzc2VydChTSEVOR19BVURJT19UUkFDRV9PRkZTRVQgKyBzaXplb2YoU2hlbmdBdWRpb1RyYWNlKSA8PSBTSEVOR19BVURJT19GQVVMVF9PRkZTRVQpOwpzdGF0aWNfYXNzZXJ0KFNIRU5HX0FVRElPX0ZBVUxUX09GRlNFVCArIHNpemVvZihTaGVuZ0F1ZGlvRmF1bHQpIDw9IDQwOTYpOwojZW5kaWYKI2VuZGlmCg==
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+/* The interface between the sheng audio service (AudioProbe.cpp, IOKit class ShengAudio) and the audio server plug-in that iOS loads
+ * (hal/ShengAudioPlugIn.c). The plug-in opens the service, maps three memory types and starts and stops each direction.
+ *
+ * Memory type 0 is the control page; 1 the playback ring; 2 the capture ring. Rings hold 16-bit little-endian interleaved samples,
+ * ring_frames frames each. Sample time t lives at frame t % ring_frames. Sample time 0 of a direction is the frame the DSP plays (or
+ * captures) at host time anchor_host of that direction; one frame lasts ticks_per_frame_q32 / 2^32 host ticks. The anchors are set
+ * once, when the service starts, so one timeline holds for the whole boot; the service clears each playback period once it has taken it. The service consumes
+ * playback frames lead_frames ahead of the play position and fills capture frames lead_frames behind it, so the plug-in writes at least
+ * lead_frames ahead and reads at least lead_frames behind. */
+#ifndef SHENG_AUDIO_ABI_H
+#define SHENG_AUDIO_ABI_H
+#include <stdint.h>
+
+#define SHENG_AUDIO_CLASS "ShengAudio"
+#define SHENG_AUDIO_MAGIC 0x53484155u        /* 'SHAU' */
+#define SHENG_AUDIO_VERSION 2u
+#define SHENG_AUDIO_EFFECTS_PROPERTY 0x78736571u /* xseq, legacy CFPropertyList/CFNumber: read-only 0 (generic effects bypassed), not Dolby */
+#define SHENG_AUDIO_RATE 48000u
+#define SHENG_AUDIO_OUT_CHANNELS 2u
+#define SHENG_AUDIO_IN_CHANNELS 1u
+#define SHENG_AUDIO_PERIOD_FRAMES 480u        /* 10 ms */
+#define SHENG_AUDIO_RING_FRAMES 65536u        /* 1.37 s: room for the 300 ms lead and the audio server's late IO cycles */
+
+enum {ShengAudioMemoryControl = 0, ShengAudioMemoryOutput = 1, ShengAudioMemoryInput = 2};
+enum {ShengAudioStartOutput = 0, ShengAudioStopOutput = 1, ShengAudioStartInput = 2, ShengAudioStopInput = 3};
+/* Scalar input: the address of CoreAudio's host clock frequency constant in the caller (24 MHz, the timer of Apple's chips); the service
+ * sets it to this board's timer frequency. */
+enum {ShengAudioSetHostClock = 4};
+enum {ShengAudioOutputRunning = 1u << 0, ShengAudioInputRunning = 1u << 1, ShengAudioOutputReady = 1u << 2, ShengAudioInputReady = 1u << 3};
+
+typedef struct {
+    uint32_t magic, version;
+    uint32_t rate, out_channels, in_channels, period_frames, ring_frames, lead_frames;
+    volatile uint32_t state;                 /* ShengAudio*Running / *Ready bits */
+    volatile uint32_t effects_mode;         /* Retired generic control: keep 0, ignore nonzero; ABI slot formerly reserved0 */
+    uint64_t ticks_per_frame_q32;            /* host ticks per frame, 32.32 fixed point */
+    volatile uint64_t out_anchor_host, in_anchor_host;
+    volatile uint64_t out_frames, in_frames; /* frames the service consumed / produced so far */
+    volatile uint32_t out_late, in_late;     /* periods the service had to send or deliver without fresh data */
+    volatile uint32_t out_seq, in_seq;       /* incremented around anchor updates (odd while writing) */
+    volatile uint64_t out_written;           /* the plug-in: the sample time after the last frame it wrote */
+    volatile uint64_t in_written;            /* the service: the sample time after the last captured frame in the ring */
+    volatile uint64_t out_written_host;      /* the plug-in: host time of its last write */
+    volatile uint32_t out_holes;             /* the service: written periods that held a run of 64 or more silent frames */
+    volatile uint32_t volume_gain_q24;       /* HAL linear gain, for level-independent dynamics thresholds */
+    volatile uint32_t in_lead_frames;        /* capture safety lead frames (0: plug-in fallback) */
+    volatile uint32_t zero_period_frames;    /* fixed ZeroTimeStampPeriod chosen once at service init */
+    volatile uint64_t out_consumed;          /* the service: timeline sample time past the last period consumed & cleared */
+    volatile int32_t base_lead, drift_min, drift_max, play_resyncs;
+    volatile int32_t base_capture, cap_resyncs, dsp_status;
+    volatile uint32_t periods_sent, periods_done, late_drops;
+} ShengAudioControl;
+
+/* Second half of the control page: the plug-in records what the audio server asked for and it does not answer (selector, object id
+ * << 24 | scope fourcc's first byte), so the kernel log names them without the unified log. */
+#define SHENG_AUDIO_DIAG_OFFSET 2048u
+#define SHENG_AUDIO_DIAG_SLOTS 32u
+typedef struct {
+    volatile uint32_t count, loads;
+    volatile uint32_t selector[SHENG_AUDIO_DIAG_SLOTS], where[SHENG_AUDIO_DIAG_SLOTS];
+    volatile uint32_t volume_milli, volume_sets;  /* the output volume (scalar x 1000) and how often the audio server set it */
+    volatile uint32_t mix_peak;                   /* the largest output sample before the volume, x 32767 */
+    volatile uint32_t in_misses;                  /* input reads that asked for frames the service had not captured yet */
+    /* How far ahead of the play position the audio server writes (output time minus now, frames) and how far behind it reads, the
+     * least and most of each, and the frames of the last write. */
+    volatile int32_t ahead_min, ahead_max, behind_min, behind_max;
+    volatile uint32_t io_frames, writes;
+    /* Writes that began inside frames already written (another IO context of the audio server mixing into the same ring), and the most
+     * frames such a write went back. */
+    volatile uint32_t overlaps, overlap_max;
+    /* Every frame written; writes that began past the end of the one before (a skipped stretch) and the frames skipped; the time from
+     * one write to the next in buckets below 15, 25, 40, 80 and 160 ms and above (one IO cycle of 1024 frames is 21.3 ms). */
+    volatile uint32_t frames_total, gaps, gap_frames;
+    volatile uint32_t interval[6];
+    volatile uint64_t last_end, last_host;
+    volatile int32_t skew_min, skew_max;          /* the audio server's current sample time minus the timeline's, least and most */
+    /* The audio server's IO thread as the plug-in sees it: current and base priority, scheduling policy, whether it has a time constraint
+     * and that constraint's period, computation and constraint (host ticks); the lowest current priority seen. */
+    volatile int32_t io_pri, io_base, io_policy, io_tc, io_pri_min;
+    volatile uint32_t io_period, io_computation, io_constraint;
+    /* CoreAudio's host clock frequency (Hz) after the plug-in asked the service to set it, and that request's result (0 done, -1 the
+     * constant was not found, else the kernel's return). */
+    volatile uint32_t host_clock;
+    volatile int32_t host_clock_result;
+} ShengAudioDiag;
+/* After it, every distinct property access in the order the audio server made it: selector, then object << 24 | scope's first byte << 16 |
+ * kind (1 set, 0 get) | 2 if it failed. */
+#define SHENG_AUDIO_TRACE_OFFSET 2560u
+#define SHENG_AUDIO_TRACE_SLOTS 128u
+typedef struct {
+    volatile uint32_t count;
+    volatile uint32_t entry[SHENG_AUDIO_TRACE_SLOTS][2];
+} ShengAudioTrace;
+
+/* First output failure of this boot, in the unused tail of the control page.
+ * magic is published last; no reader performs hardware I/O. */
+#define SHENG_AUDIO_FAULT_OFFSET 3648u
+#define SHENG_AUDIO_FAULT_MAGIC 0x53414631u
+/* stages: 1 amps/enable, 2 PREPARE, 3 START, 4 stream, 5 queue,
+ * 6 HALO start/play, 7 priming, 8 output, 9 health, 10 WRITE_DONE,
+ * 11 async DSP error, 12 stall/down. amp=UINT32_MAX means no single amp. */
+typedef struct {
+    uint32_t magic, stage, amp, phase, reg, value, io, dsp_status;
+    uint32_t done_periods, in_flight, dsp_up, recovery;
+    uint32_t hardware[24]; /* muted startup failure only; see HALO adapter */
+} ShengAudioFault;
+#if defined(__cplusplus)
+static_assert(SHENG_AUDIO_TRACE_OFFSET + sizeof(ShengAudioTrace) <= SHENG_AUDIO_FAULT_OFFSET);
+static_assert(SHENG_AUDIO_FAULT_OFFSET + sizeof(ShengAudioFault) <= 4096);
+#endif
+#endif

@@ -1,1 +1,77 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVCAqLwojaW5jbHVkZSAiU2hlbmdEcHVPYnNlcnZhdGlvbi5oIgojaW5jbHVkZSA8c3RyaW5nLmg+Ci8qIFJlZ2lzdGVyIGZhY3RzIGZyb20gdGhlIHBpbm5lZCBzb3VyY2UgbWFuaWZlc3QgaW4gc2hlbmctZGlzcGxheS1pbnB1dHMuanNvbi4KICogTm8gb3JpZ2luYWwvdmVuZG9yIGltcGxlbWVudGF0aW9uIGlzIGNvcGllZC4gUGh5c2ljYWwgcmVzb3VyY2VzIGFyZSBib3VuZCBieQogKiB0aGUgcGxhdGZvcm0sIG5vdCBndWVzc2VkIGhlcmUuIE9mZnNldHMgYXJlIHJlbGF0aXZlIHRvIGVhY2ggbmFtZWQgcmVnaW9uLiAqLwplbnVtIHtNZHNzQnl0ZXM9MHgxMDAwLE1kcEJ5dGVzPTB4OGYwMDAsRHNpMEludGZCYXNlPTB4MzUwMDAsRHNpSW50ZlN0cmlkZT0weDEwMDB9OwpzdGF0aWMgaW50IHJlYWRfcmVnKGNvbnN0IFNoZW5nRHB1T2JzZXJ2YXRpb25JbyAqaW8sdW5zaWduZWQgcmVnaW9uLHNpemVfdCBvZmZzZXQsdWludDMyX3QgKm91dCxTaGVuZ0RwdU9ic2VydmF0aW9uUmVzdWx0ICpyKQp7CiAgICArK3ItPnJlYWRzOwogICAgaWYoKG9mZnNldCYzKSB8fCBvZmZzZXQ+aW8tPnJlZ2lvbl9ieXRlc1tyZWdpb25dIHx8IDQ+aW8tPnJlZ2lvbl9ieXRlc1tyZWdpb25dLW9mZnNldCB8fAogICAgICAgaW8tPnJlYWQzMihpby0+Y29va2llLHJlZ2lvbixvZmZzZXQsb3V0KSkgewogICAgICAgIHItPmZhaWxlZF9yZWdpb249cmVnaW9uO3ItPmZhaWxlZF9vZmZzZXQ9b2Zmc2V0O3JldHVybiAxOwogICAgfQogICAgcmV0dXJuIDA7Cn0Kc3RhdGljIGludCBzYW1wbGUoY29uc3QgU2hlbmdEcHVPYnNlcnZhdGlvbklvICppbyxTaGVuZ0RwdU9ic2VydmF0aW9uICpzLFNoZW5nRHB1T2JzZXJ2YXRpb25SZXN1bHQgKnIpCnsKICAgIGlmKHJlYWRfcmVnKGlvLFNoZW5nRHB1TWRwUmVnaW9uLDAsJnMtPm1kcF92ZXJzaW9uLHIpIHx8CiAgICAgICByZWFkX3JlZyhpbyxTaGVuZ0RwdU1kc3NSZWdpb24sMCwmcy0+bWRzc192ZXJzaW9uLHIpIHx8CiAgICAgICByZWFkX3JlZyhpbyxTaGVuZ0RwdU1kc3NSZWdpb24sMHgxMCwmcy0+bWRzc19pcnFfc3RhdHVzLHIpIHx8CiAgICAgICByZWFkX3JlZyhpbyxTaGVuZ0RwdU1kcFJlZ2lvbiwweDEwLCZzLT5tZHBfaXJxX2VuYWJsZSxyKSB8fAogICAgICAgcmVhZF9yZWcoaW8sU2hlbmdEcHVNZHBSZWdpb24sMHgxNCwmcy0+bWRwX2lycV9zdGF0dXMscikpcmV0dXJuIDE7CiAgICBmb3IodW5zaWduZWQgaT0wO2k8MjsrK2kpIHsKICAgICAgICBjb25zdCBzaXplX3QgYmFzZT1Ec2kwSW50ZkJhc2UraSpEc2lJbnRmU3RyaWRlOwogICAgICAgIFNoZW5nRHB1SW50ZXJmYWNlT2JzZXJ2YXRpb24gKnY9JnMtPmludGVyZmFjZXNbaV07CiAgICAgICAgaWYocmVhZF9yZWcoaW8sU2hlbmdEcHVNZHBSZWdpb24sYmFzZSsweDI2Yywmdi0+c3RhdHVzLHIpIHx8CiAgICAgICAgICAgcmVhZF9yZWcoaW8sU2hlbmdEcHVNZHBSZWdpb24sYmFzZSwmdi0+dGltaW5nX2VuYWJsZSxyKSB8fAogICAgICAgICAgIHJlYWRfcmVnKGlvLFNoZW5nRHB1TWRwUmVnaW9uLGJhc2UrMHhhOCwmdi0+Y291bnRfZW5hYmxlLHIpIHx8CiAgICAgICAgICAgcmVhZF9yZWcoaW8sU2hlbmdEcHVNZHBSZWdpb24sYmFzZSsweDg0LCZ2LT5jb21tYW5kX3RyaWdnZXIscikgfHwKICAgICAgICAgICByZWFkX3JlZyhpbyxTaGVuZ0RwdU1kcFJlZ2lvbixiYXNlKzB4YWMsJnYtPmZyYW1lLHIpIHx8CiAgICAgICAgICAgcmVhZF9yZWcoaW8sU2hlbmdEcHVNZHBSZWdpb24sYmFzZSsweGIwLCZ2LT5saW5lLHIpIHx8CiAgICAgICAgICAgcmVhZF9yZWcoaW8sU2hlbmdEcHVNZHBSZWdpb24sYmFzZSsweDA4LCZ2LT5oc3luYyxyKSB8fAogICAgICAgICAgIHJlYWRfcmVnKGlvLFNoZW5nRHB1TWRwUmVnaW9uLGJhc2UrMHgwYywmdi0+dnN5bmNfcGVyaW9kLHIpKXJldHVybiAxOwogICAgfQogICAgcmV0dXJuIDA7Cn0Kc3RhdGljIGludCBzYW1lKGNvbnN0IFNoZW5nRHB1T2JzZXJ2YXRpb24gKmEsY29uc3QgU2hlbmdEcHVPYnNlcnZhdGlvbiAqYikKewogICAgaWYoYS0+bWRwX3ZlcnNpb24hPWItPm1kcF92ZXJzaW9uIHx8IGEtPm1kc3NfdmVyc2lvbiE9Yi0+bWRzc192ZXJzaW9uIHx8IGEtPm1kcF9pcnFfZW5hYmxlIT1iLT5tZHBfaXJxX2VuYWJsZSlyZXR1cm4gMDsKICAgIGZvcih1bnNpZ25lZCBpPTA7aTwyOysraSkgewogICAgICAgIGNvbnN0IFNoZW5nRHB1SW50ZXJmYWNlT2JzZXJ2YXRpb24gKng9JmEtPmludGVyZmFjZXNbaV0sKnk9JmItPmludGVyZmFjZXNbaV07CiAgICAgICAgLyogT25seSB0aGUgc291cmNlLWRlZmluZWQgYWN0aXZlIGJpdCBpcyBpbnRlcnByZXRlZCBpbiBJTlRGX1NUQVRVUy4KICAgICAgICAgKiBMaW5lIGNvdW50ZXJzIGFuZCBwZW5kaW5nIElSUSBiaXRzIGNhbiBuYXR1cmFsbHkgY2hhbmdlIGJldHdlZW4gcmVhZHMuICovCiAgICAgICAgaWYoKCh4LT5zdGF0dXNeeS0+c3RhdHVzKSYxKSB8fCB4LT50aW1pbmdfZW5hYmxlIT15LT50aW1pbmdfZW5hYmxlIHx8IHgtPmNvdW50X2VuYWJsZSE9eS0+Y291bnRfZW5hYmxlIHx8CiAgICAgICAgICAgeC0+Y29tbWFuZF90cmlnZ2VyIT15LT5jb21tYW5kX3RyaWdnZXIgfHwgeC0+ZnJhbWUhPXktPmZyYW1lIHx8IHgtPmhzeW5jIT15LT5oc3luYyB8fCB4LT52c3luY19wZXJpb2QhPXktPnZzeW5jX3BlcmlvZClyZXR1cm4gMDsKICAgIH0KICAgIHJldHVybiAxOwp9ClNoZW5nRHB1T2JzZXJ2YXRpb25TdGF0dXMgU2hlbmdEcHVPYnNlcnZlKGNvbnN0IFNoZW5nRHB1T2JzZXJ2YXRpb25JbyAqaW8sU2hlbmdEcHVPYnNlcnZhdGlvbiAqb3V0LFNoZW5nRHB1T2JzZXJ2YXRpb25SZXN1bHQgKnIpCnsKICAgIGlmKG91dCltZW1zZXQob3V0LDAsc2l6ZW9mICpvdXQpO2lmKHIpbWVtc2V0KHIsMCxzaXplb2YgKnIpOwogICAgaWYoIWlvIHx8ICFvdXQgfHwgIXIgfHwgIWlvLT5yZWFkMzIgfHwgIWlvLT5ub3dfbnMgfHwgaW8tPnJlZ2lvbl9ieXRlc1swXTxNZHNzQnl0ZXMgfHwgaW8tPnJlZ2lvbl9ieXRlc1sxXTxNZHBCeXRlcykKICAgICAgICByZXR1cm4gU2hlbmdEcHVPYnNlcnZhdGlvbkFyZ3VtZW50OwogICAgZm9yKHVuc2lnbmVkIGF0dGVtcHQ9MTthdHRlbXB0PD1TaGVuZ0RwdU9ic2VydmF0aW9uTWF4QXR0ZW1wdHM7KythdHRlbXB0KSB7CiAgICAgICAgci0+YXR0ZW1wdHM9YXR0ZW1wdDsKICAgICAgICBTaGVuZ0RwdU9ic2VydmF0aW9uIGEsYjttZW1zZXQoJmEsMCxzaXplb2YgYSk7bWVtc2V0KCZiLDAsc2l6ZW9mIGIpOwogICAgICAgIHVpbnQ2NF90IGJlZ2FuPWlvLT5ub3dfbnMoaW8tPmNvb2tpZSk7CiAgICAgICAgaWYoc2FtcGxlKGlvLCZhLHIpIHx8IHNhbXBsZShpbywmYixyKSlyZXR1cm4gU2hlbmdEcHVPYnNlcnZhdGlvbklvRXJyb3I7CiAgICAgICAgdWludDY0X3QgZW5kZWQ9aW8tPm5vd19ucyhpby0+Y29va2llKTsKICAgICAgICBpZihlbmRlZDxiZWdhbilyZXR1cm4gU2hlbmdEcHVPYnNlcnZhdGlvbkNsb2NrRXJyb3I7CiAgICAgICAgaWYoIXNhbWUoJmEsJmIpKWNvbnRpbnVlOwogICAgICAgIGIuYmVnYW5fbnM9YmVnYW47Yi5lbmRlZF9ucz1lbmRlZDsKICAgICAgICBmb3IodW5zaWduZWQgaT0wO2k8MjsrK2kpIHsKICAgICAgICAgICAgY29uc3QgU2hlbmdEcHVJbnRlcmZhY2VPYnNlcnZhdGlvbiAqdj0mYi5pbnRlcmZhY2VzW2ldOwogICAgICAgICAgICBpZih2LT5zdGF0dXMmMSliLmFjdGl2ZV9tYXNrfD0xdTw8aTsKICAgICAgICAgICAgaWYoKHYtPmNvdW50X2VuYWJsZSYzKT09MyliLmNvdW50ZXJzX2VuYWJsZWRfbWFza3w9MXU8PGk7CiAgICAgICAgICAgIGlmKHYtPmNvbW1hbmRfdHJpZ2dlciliLmNvbW1hbmRfdHJpZ2dlcl9tYXNrfD0xdTw8aTsKICAgICAgICAgICAgLyogRFBVIGNhdGFsb2c6IHRvcDAgZ3JvdXAgYml0cyAyNy8yOSwgbm90IERTSSBjb250cm9sbGVyIElSUXMuICovCiAgICAgICAgICAgIGNvbnN0IHVpbnQzMl90IGJpdD1VSU5UMzJfQygxKTw8KDI3KzIqaSk7CiAgICAgICAgICAgIGlmKGIubWRwX2lycV9lbmFibGUmYml0KWIudnN5bmNfZW5hYmxlZF9tYXNrfD0xdTw8aTsKICAgICAgICAgICAgaWYoYi5tZHBfaXJxX3N0YXR1cyZiaXQpYi52c3luY19wZW5kaW5nX21hc2t8PTF1PDxpOwogICAgICAgIH0KICAgICAgICBtZW1jcHkob3V0LCZiLHNpemVvZiBiKTtyZXR1cm4gU2hlbmdEcHVPYnNlcnZhdGlvbkNvbXBsZXRlOwogICAgfQogICAgcmV0dXJuIFNoZW5nRHB1T2JzZXJ2YXRpb25VbnN0YWJsZTsKfQo=
+/* SPDX-License-Identifier: MIT */
+#include "ShengDpuObservation.h"
+#include <string.h>
+/* Register facts from the pinned source manifest in sheng-display-inputs.json.
+ * No original/vendor implementation is copied. Physical resources are bound by
+ * the platform, not guessed here. Offsets are relative to each named region. */
+enum {MdssBytes=0x1000,MdpBytes=0x8f000,Dsi0IntfBase=0x35000,DsiIntfStride=0x1000};
+static int read_reg(const ShengDpuObservationIo *io,unsigned region,size_t offset,uint32_t *out,ShengDpuObservationResult *r)
+{
+    ++r->reads;
+    if((offset&3) || offset>io->region_bytes[region] || 4>io->region_bytes[region]-offset ||
+       io->read32(io->cookie,region,offset,out)) {
+        r->failed_region=region;r->failed_offset=offset;return 1;
+    }
+    return 0;
+}
+static int sample(const ShengDpuObservationIo *io,ShengDpuObservation *s,ShengDpuObservationResult *r)
+{
+    if(read_reg(io,ShengDpuMdpRegion,0,&s->mdp_version,r) ||
+       read_reg(io,ShengDpuMdssRegion,0,&s->mdss_version,r) ||
+       read_reg(io,ShengDpuMdssRegion,0x10,&s->mdss_irq_status,r) ||
+       read_reg(io,ShengDpuMdpRegion,0x10,&s->mdp_irq_enable,r) ||
+       read_reg(io,ShengDpuMdpRegion,0x14,&s->mdp_irq_status,r))return 1;
+    for(unsigned i=0;i<2;++i) {
+        const size_t base=Dsi0IntfBase+i*DsiIntfStride;
+        ShengDpuInterfaceObservation *v=&s->interfaces[i];
+        if(read_reg(io,ShengDpuMdpRegion,base+0x26c,&v->status,r) ||
+           read_reg(io,ShengDpuMdpRegion,base,&v->timing_enable,r) ||
+           read_reg(io,ShengDpuMdpRegion,base+0xa8,&v->count_enable,r) ||
+           read_reg(io,ShengDpuMdpRegion,base+0x84,&v->command_trigger,r) ||
+           read_reg(io,ShengDpuMdpRegion,base+0xac,&v->frame,r) ||
+           read_reg(io,ShengDpuMdpRegion,base+0xb0,&v->line,r) ||
+           read_reg(io,ShengDpuMdpRegion,base+0x08,&v->hsync,r) ||
+           read_reg(io,ShengDpuMdpRegion,base+0x0c,&v->vsync_period,r))return 1;
+    }
+    return 0;
+}
+static int same(const ShengDpuObservation *a,const ShengDpuObservation *b)
+{
+    if(a->mdp_version!=b->mdp_version || a->mdss_version!=b->mdss_version || a->mdp_irq_enable!=b->mdp_irq_enable)return 0;
+    for(unsigned i=0;i<2;++i) {
+        const ShengDpuInterfaceObservation *x=&a->interfaces[i],*y=&b->interfaces[i];
+        /* Only the source-defined active bit is interpreted in INTF_STATUS.
+         * Line counters and pending IRQ bits can naturally change between reads. */
+        if(((x->status^y->status)&1) || x->timing_enable!=y->timing_enable || x->count_enable!=y->count_enable ||
+           x->command_trigger!=y->command_trigger || x->frame!=y->frame || x->hsync!=y->hsync || x->vsync_period!=y->vsync_period)return 0;
+    }
+    return 1;
+}
+ShengDpuObservationStatus ShengDpuObserve(const ShengDpuObservationIo *io,ShengDpuObservation *out,ShengDpuObservationResult *r)
+{
+    if(out)memset(out,0,sizeof *out);if(r)memset(r,0,sizeof *r);
+    if(!io || !out || !r || !io->read32 || !io->now_ns || io->region_bytes[0]<MdssBytes || io->region_bytes[1]<MdpBytes)
+        return ShengDpuObservationArgument;
+    for(unsigned attempt=1;attempt<=ShengDpuObservationMaxAttempts;++attempt) {
+        r->attempts=attempt;
+        ShengDpuObservation a,b;memset(&a,0,sizeof a);memset(&b,0,sizeof b);
+        uint64_t began=io->now_ns(io->cookie);
+        if(sample(io,&a,r) || sample(io,&b,r))return ShengDpuObservationIoError;
+        uint64_t ended=io->now_ns(io->cookie);
+        if(ended<began)return ShengDpuObservationClockError;
+        if(!same(&a,&b))continue;
+        b.began_ns=began;b.ended_ns=ended;
+        for(unsigned i=0;i<2;++i) {
+            const ShengDpuInterfaceObservation *v=&b.interfaces[i];
+            if(v->status&1)b.active_mask|=1u<<i;
+            if((v->count_enable&3)==3)b.counters_enabled_mask|=1u<<i;
+            if(v->command_trigger)b.command_trigger_mask|=1u<<i;
+            /* DPU catalog: top0 group bits 27/29, not DSI controller IRQs. */
+            const uint32_t bit=UINT32_C(1)<<(27+2*i);
+            if(b.mdp_irq_enable&bit)b.vsync_enabled_mask|=1u<<i;
+            if(b.mdp_irq_status&bit)b.vsync_pending_mask|=1u<<i;
+        }
+        memcpy(out,&b,sizeof b);return ShengDpuObservationComplete;
+    }
+    return ShengDpuObservationUnstable;
+}

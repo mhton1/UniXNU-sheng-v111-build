@@ -1,1 +1,45 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJCdWlsZCB0aGUgZGVmYXVsdC1vZmYgbmF0aXZlLVhOVSBjb25zdGFudC1wYXJhbWV0ZXIgZml4dHVyZS4iIiIKaW1wb3J0IGhhc2hsaWIKaW1wb3J0IGpzb24KZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCBzdWJwcm9jZXNzClJPT1QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpvdXQgPSBST09UIC8gJ2J1aWxkL2NvbnN0YW50LXVwbG9hZHMtcHJvYmUnCm91dC5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCnJlY29yZCA9IGpzb24ubG9hZHMoKFJPT1QgLyAnYnVpbGQveG51L2lvcy1vYmovREVWRUxPUE1FTlRfQVJNNjRfQkNNMjgzNy9vc2Ztay9ERVZFTE9QTUVOVC92bV9rZXJuLm8uanNvbicpLnJlYWRfdGV4dCgpLnN0cmlwKCkucnN0cmlwKCcsJykpCm9iamVjdHMgPSBbXQpzb3VyY2VfaGFzaGVzID0ge30KZm9yIHNvdXJjZSBpbiAoUk9PVCAvICdraXRzL0Fpck5pci9Db25zdGFudFVwbG9hZHMuYycsIFJPT1QgLyAna2l0cy9zaGVuZy9Db25zdGFudFVwbG9hZHNQcm9iZS5jJyk6CiAgICBzb3VyY2VfaGFzaGVzW3N0cihzb3VyY2UucmVsYXRpdmVfdG8oUk9PVCkpXSA9IGhhc2hsaWIuc2hhMjU2KHNvdXJjZS5yZWFkX2J5dGVzKCkpLmhleGRpZ2VzdCgpCiAgICBvYmogPSBvdXQgLyAoc291cmNlLnN0ZW0gKyAnLm8nKQogICAgY29tbWFuZCA9IFtdCiAgICBpID0gMAogICAgd2hpbGUgaSA8IGxlbihyZWNvcmRbJ2FyZ3VtZW50cyddKToKICAgICAgICB2YWx1ZSA9IHJlY29yZFsnYXJndW1lbnRzJ11baV0KICAgICAgICBpZiB2YWx1ZSA9PSByZWNvcmRbJ2ZpbGUnXToKICAgICAgICAgICAgY29tbWFuZC5hcHBlbmQoc3RyKHNvdXJjZSkpCiAgICAgICAgZWxpZiB2YWx1ZSA9PSAnLW8nOgogICAgICAgICAgICBjb21tYW5kICs9IFsnLW8nLCBzdHIob2JqKV0KICAgICAgICAgICAgaSArPSAxCiAgICAgICAgZWxpZiB2YWx1ZSBpbiAoJy1NRicsICctTUonKToKICAgICAgICAgICAgaSArPSAxCiAgICAgICAgZWxpZiB2YWx1ZSA9PSAnLVhjbGFuZycgYW5kIHJlY29yZFsnYXJndW1lbnRzJ11baSArIDFdLnN0YXJ0c3dpdGgoJy1XJyk6CiAgICAgICAgICAgIGkgKz0gMQogICAgICAgIGVsaWYgbm90IHZhbHVlLnN0YXJ0c3dpdGgoJy1XJykgYW5kIHZhbHVlIG5vdCBpbiAoJy1NRCcsICctTVAnKToKICAgICAgICAgICAgY29tbWFuZC5hcHBlbmQodmFsdWUpCiAgICAgICAgaSArPSAxCiAgICBjb21tYW5kICs9IFsnLUknLCBzdHIob3V0KSwgJy1JJywgc3RyKFJPT1QgLyAnLmNhY2hlL3hudS13b3JrL29zZm1rJyksICctSScsIHN0cihST09UIC8gJ2tpdHMvQWlyTmlyJyksICctV2FsbCcsICctV2V4dHJhJywgJy1XZXJyb3InLCAnLVduby11bnVzZWQtcGFyYW1ldGVyJ10KICAgIHN1YnByb2Nlc3MucnVuKGNvbW1hbmQsIGN3ZD1yZWNvcmRbJ2RpcmVjdG9yeSddLCBjaGVjaz1UcnVlKQogICAgb2JqZWN0cy5hcHBlbmQob2JqKQphcmNoaXZlID0gb3V0IC8gJ2xpYkNvbnN0YW50VXBsb2Fkc1Byb2JlLmEnCmFyY2hpdmUudW5saW5rKG1pc3Npbmdfb2s9VHJ1ZSkKc3VicHJvY2Vzcy5ydW4oWyd4Y3J1bicsICdhcicsICdyY3MnLCBhcmNoaXZlLCAqb2JqZWN0c10sIGNoZWNrPVRydWUpCihvdXQgLyAnYnVpbGQtcmVwb3J0Lmpzb24nKS53cml0ZV90ZXh0KGpzb24uZHVtcHMoZGljdCgKICAgIGtpdF9yZXZpc2lvbj1zdWJwcm9jZXNzLmNoZWNrX291dHB1dChbJ2dpdCcsICctQycsIFJPT1QgLyAna2l0cy9BaXJOaXInLCAncmV2LXBhcnNlJywgJ0hFQUQnXSwgdGV4dD1UcnVlKS5zdHJpcCgpLAogICAgc291cmNlX3NoYTI1Nj1zb3VyY2VfaGFzaGVzLAogICAgaGVhZGVyX3NoYTI1Nj1oYXNobGliLnNoYTI1NigoUk9PVCAvICdraXRzL0Fpck5pci9Db25zdGFudFVwbG9hZHMuaCcpLnJlYWRfYnl0ZXMoKSkuaGV4ZGlnZXN0KCksCiAgICBhcmNoaXZlX3NoYTI1Nj1oYXNobGliLnNoYTI1NihhcmNoaXZlLnJlYWRfYnl0ZXMoKSkuaGV4ZGlnZXN0KCksCiAgICBvYmplY3Rfc2hhMjU2PXtwLm5hbWU6IGhhc2hsaWIuc2hhMjU2KHAucmVhZF9ieXRlcygpKS5oZXhkaWdlc3QoKSBmb3IgcCBpbiBvYmplY3RzfSwKICAgIGdwdV9leGVjdXRpb249RmFsc2UsIHN1Ym1pc3Npb25fYXV0aG9yaXplZD1GYWxzZSksIGluZGVudD0yKSArICdcbicpCnByaW50KCdQQVNTOiBuYXRpdmUgY29uc3RhbnQgdXBsb2FkIGRpYWdub3N0aWMgYXJjaGl2ZSBidWlsdDsgbm8gR1BVIGFjY2VzcyBvciBzaGFkZXIgZXhlY3V0aW9uJykK
+#!/usr/bin/env python3
+"""Build the default-off native-XNU constant-parameter fixture."""
+import hashlib
+import json
+from pathlib import Path
+import subprocess
+ROOT = Path(__file__).resolve().parents[1]
+out = ROOT / 'build/constant-uploads-probe'
+out.mkdir(parents=True, exist_ok=True)
+record = json.loads((ROOT / 'build/xnu/ios-obj/DEVELOPMENT_ARM64_BCM2837/osfmk/DEVELOPMENT/vm_kern.o.json').read_text().strip().rstrip(','))
+objects = []
+source_hashes = {}
+for source in (ROOT / 'kits/AirNir/ConstantUploads.c', ROOT / 'kits/sheng/ConstantUploadsProbe.c'):
+    source_hashes[str(source.relative_to(ROOT))] = hashlib.sha256(source.read_bytes()).hexdigest()
+    obj = out / (source.stem + '.o')
+    command = []
+    i = 0
+    while i < len(record['arguments']):
+        value = record['arguments'][i]
+        if value == record['file']:
+            command.append(str(source))
+        elif value == '-o':
+            command += ['-o', str(obj)]
+            i += 1
+        elif value in ('-MF', '-MJ'):
+            i += 1
+        elif value == '-Xclang' and record['arguments'][i + 1].startswith('-W'):
+            i += 1
+        elif not value.startswith('-W') and value not in ('-MD', '-MP'):
+            command.append(value)
+        i += 1
+    command += ['-I', str(out), '-I', str(ROOT / '.cache/xnu-work/osfmk'), '-I', str(ROOT / 'kits/AirNir'), '-Wall', '-Wextra', '-Werror', '-Wno-unused-parameter']
+    subprocess.run(command, cwd=record['directory'], check=True)
+    objects.append(obj)
+archive = out / 'libConstantUploadsProbe.a'
+archive.unlink(missing_ok=True)
+subprocess.run(['xcrun', 'ar', 'rcs', archive, *objects], check=True)
+(out / 'build-report.json').write_text(json.dumps(dict(
+    kit_revision=subprocess.check_output(['git', '-C', ROOT / 'kits/AirNir', 'rev-parse', 'HEAD'], text=True).strip(),
+    source_sha256=source_hashes,
+    header_sha256=hashlib.sha256((ROOT / 'kits/AirNir/ConstantUploads.h').read_bytes()).hexdigest(),
+    archive_sha256=hashlib.sha256(archive.read_bytes()).hexdigest(),
+    object_sha256={p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in objects},
+    gpu_execution=False, submission_authorized=False), indent=2) + '\n')
+print('PASS: native constant upload diagnostic archive built; no GPU access or shader execution')

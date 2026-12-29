@@ -1,1 +1,50 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KLyogUlBNaCBmb3IgYSByZW1vdGUgcHJvY2Vzc29yJ3MgcHJveHkgdm90ZXM6IGZpbmQgYSByZXNvdXJjZSBpbiB0aGUgQU9QIGNvbW1hbmQgZGF0YWJhc2UgKGNtZC1kYikgYW5kIHR1cm4gYSBsZXZlbCBpbnRvIHRoZSBpbmRleCB0aGUKICogQVJDIHJlc291cmNlIHRha2VzLCBhbmQgZGVzY3JpYmUgdGhlIHJlZ2lzdGVyIHdyaXRlcyBvZiBvbmUgYWN0aXZlLW9ubHkgcmVxdWVzdCBpbiBhIFRDUyBvZiB0aGUgYXBwbGljYXRpb24gcHJvY2Vzc29yJ3MgUlNDLCBmb3IKICogYm90aCByZWdpc3RlciBsYXlvdXRzICh0aGUgUlNDJ3MgbWFqb3IgdmVyc2lvbiAzIG1vdmVkIHRoZSBUQ1MgcmVnaXN0ZXJzKS4gTm90aGluZyBoZXJlIHRvdWNoZXMgaGFyZHdhcmU6IHRoZSBvd25lciBhcHBsaWVzIHRoZQogKiB3cml0ZXMgYW5kIHdhaXRzIGZvciB0aGUgVENTIGRvbmUgaW50ZXJydXB0LiAqLwojaWZuZGVmIFFDT01fUlBNSF9ICiNkZWZpbmUgUUNPTV9SUE1IX0gKI2luY2x1ZGUgPHN0ZGRlZi5oPgojaW5jbHVkZSA8c3RkaW50Lmg+CiNpZmRlZiBfX2NwbHVzcGx1cwpleHRlcm4gIkMiIHsKI2VuZGlmCgojZGVmaW5lIFFDT01fQ01EX0RCX01BR0lDIDB4MGMwMzMwZGJ1CiNkZWZpbmUgUUNPTV9SUE1IX01BWF9MRVZFTFMgMTZ1Cgp0eXBlZGVmIHN0cnVjdCB7CiAgICB1aW50MzJfdCBhZGRyZXNzOwogICAgdWludDE2X3QgbGV2ZWxzW1FDT01fUlBNSF9NQVhfTEVWRUxTXTsKICAgIHVuc2lnbmVkIGxldmVsX2NvdW50Owp9IFFjb21ScG1oUmVzb3VyY2U7CgplbnVtIHtRY29tUnBtaE9rID0gMCwgUWNvbVJwbWhOb0RiID0gLTEsIFFjb21ScG1oTWlzc2luZyA9IC0yLCBRY29tUnBtaENvcnJ1cHQgPSAtMywgUWNvbVJwbWhOb0xldmVsID0gLTQsIFFjb21ScG1oQXJndW1lbnQgPSAtNX07CgovKiBMb29rcyBuYW1lICh1cCB0byA4IGNoYXJhY3RlcnMpIHVwIGluIGEgY29weSBvZiB0aGUgY29tbWFuZCBkYXRhYmFzZTsgbGV2ZWxzIGFyZSB0aGUgQVJDJ3Mgdm9sdGFnZSBsZXZlbHMgKGF1eCBkYXRhKSB3aGVuIGl0IGhhcwogKiB0aGVtLiAqLwppbnQgcWNvbV9jbWRfZGJfZmluZChjb25zdCB1aW50OF90ICpkYiwgc2l6ZV90IGJ5dGVzLCBjb25zdCBjaGFyICpuYW1lLCBRY29tUnBtaFJlc291cmNlICpvdXQpOwovKiBUaGUgQVJDIGxldmVsIGluZGV4IGZvciBhIHJlcXVlc3Qgb2YgYXQgbGVhc3QgbGV2ZWwgKHRoZSBoaWdoZXN0IGluZGV4IHdoZW4gbGV2ZWwgaXMgYWJvdmUgYWxsIG9mIHRoZW07IDAgdHVybnMgdGhlIHZvdGUgb2ZmKS4gKi8KaW50IHFjb21fcnBtaF9sZXZlbF9pbmRleChjb25zdCBRY29tUnBtaFJlc291cmNlICpyLCB1aW50MzJfdCBsZXZlbCwgdWludDMyX3QgKmluZGV4KTsKCnR5cGVkZWYgc3RydWN0IHt1aW50MzJfdCBvZmZzZXQsIHZhbHVlO30gUWNvbVJwbWhXcml0ZTsKCi8qIFRoZSByZWdpc3RlciBsYXlvdXQgb2YgYW4gUlNDIERSVjsgb2Zmc2V0cyBhcmUgcmVsYXRpdmUgdG8gdGhlIFRDUyBibG9jayAoRFJWIGJhc2UgKyB0Y3Mtb2Zmc2V0KS4gKi8KdHlwZWRlZiBzdHJ1Y3QgewogICAgdWludDMyX3QgdGNzX3N0cmlkZSwgY21kX3N0cmlkZSwgaXJxX3N0YXR1cywgaXJxX2NsZWFyLCB3YWl0X2Zvcl9jbXBsLCBjb250cm9sLCBzdGF0dXMsIGNtZF9lbmFibGUsIGNtZF9tc2dpZCwgY21kX2FkZHIsIGNtZF9kYXRhOwp9IFFjb21Sc2NMYXlvdXQ7CgovKiBUaGUgbGF5b3V0IGZvciBhIERSViB3aG9zZSBpZCByZWdpc3RlciByZWFkcyBkcnZfaWQgKG1ham9yIHZlcnNpb24gaW4gYml0cyAyMzoxNikuICovClFjb21Sc2NMYXlvdXQgcWNvbV9yc2NfbGF5b3V0KHVpbnQzMl90IGRydl9pZCk7Ci8qIFRoZSB3cml0ZXMgb2YgYW4gYWN0aXZlIHJlcXVlc3Qgb2YgY291bnQgKDw9IDQpIGRhdGEgY29tbWFuZHMgaW4gVENTIHRjcywgaW4gb3JkZXIsIGVuZGluZyB3aXRoIHRoZSB0cmlnZ2VyLiBSZXR1cm5zIHRoZSBudW1iZXIgb2YKICogd3JpdGVzLCAwIG9uIGJhZCBhcmd1bWVudHMuICovCnVuc2lnbmVkIHFjb21fcnBtaF9hY3RpdmVfcmVxdWVzdChjb25zdCBRY29tUnNjTGF5b3V0ICpsLCB1bnNpZ25lZCB0Y3MsIGNvbnN0IHVpbnQzMl90ICphZGRyZXNzZXMsIGNvbnN0IHVpbnQzMl90ICp2YWx1ZXMsIHVuc2lnbmVkIGNvdW50LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgUWNvbVJwbWhXcml0ZSAqd3JpdGVzLCB1bnNpZ25lZCBjYXBhY2l0eSk7Ci8qIFRoZSB3cml0ZXMgdGhhdCByZXR1cm4gdGhlIFRDUyB0byBpZGxlIGFmdGVyIGl0cyBkb25lIGludGVycnVwdC4gKi8KdW5zaWduZWQgcWNvbV9ycG1oX2ZpbmlzaChjb25zdCBRY29tUnNjTGF5b3V0ICpsLCB1bnNpZ25lZCB0Y3MsIFFjb21ScG1oV3JpdGUgKndyaXRlcywgdW5zaWduZWQgY2FwYWNpdHkpOwoKI2lmZGVmIF9fY3BsdXNwbHVzCn0KI2VuZGlmCiNlbmRpZgo=
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+/* RPMh for a remote processor's proxy votes: find a resource in the AOP command database (cmd-db) and turn a level into the index the
+ * ARC resource takes, and describe the register writes of one active-only request in a TCS of the application processor's RSC, for
+ * both register layouts (the RSC's major version 3 moved the TCS registers). Nothing here touches hardware: the owner applies the
+ * writes and waits for the TCS done interrupt. */
+#ifndef QCOM_RPMH_H
+#define QCOM_RPMH_H
+#include <stddef.h>
+#include <stdint.h>
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+#define QCOM_CMD_DB_MAGIC 0x0c0330dbu
+#define QCOM_RPMH_MAX_LEVELS 16u
+
+typedef struct {
+    uint32_t address;
+    uint16_t levels[QCOM_RPMH_MAX_LEVELS];
+    unsigned level_count;
+} QcomRpmhResource;
+
+enum {QcomRpmhOk = 0, QcomRpmhNoDb = -1, QcomRpmhMissing = -2, QcomRpmhCorrupt = -3, QcomRpmhNoLevel = -4, QcomRpmhArgument = -5};
+
+/* Looks name (up to 8 characters) up in a copy of the command database; levels are the ARC's voltage levels (aux data) when it has
+ * them. */
+int qcom_cmd_db_find(const uint8_t *db, size_t bytes, const char *name, QcomRpmhResource *out);
+/* The ARC level index for a request of at least level (the highest index when level is above all of them; 0 turns the vote off). */
+int qcom_rpmh_level_index(const QcomRpmhResource *r, uint32_t level, uint32_t *index);
+
+typedef struct {uint32_t offset, value;} QcomRpmhWrite;
+
+/* The register layout of an RSC DRV; offsets are relative to the TCS block (DRV base + tcs-offset). */
+typedef struct {
+    uint32_t tcs_stride, cmd_stride, irq_status, irq_clear, wait_for_cmpl, control, status, cmd_enable, cmd_msgid, cmd_addr, cmd_data;
+} QcomRscLayout;
+
+/* The layout for a DRV whose id register reads drv_id (major version in bits 23:16). */
+QcomRscLayout qcom_rsc_layout(uint32_t drv_id);
+/* The writes of an active request of count (<= 4) data commands in TCS tcs, in order, ending with the trigger. Returns the number of
+ * writes, 0 on bad arguments. */
+unsigned qcom_rpmh_active_request(const QcomRscLayout *l, unsigned tcs, const uint32_t *addresses, const uint32_t *values, unsigned count,
+                                  QcomRpmhWrite *writes, unsigned capacity);
+/* The writes that return the TCS to idle after its done interrupt. */
+unsigned qcom_rpmh_finish(const QcomRscLayout *l, unsigned tcs, QcomRpmhWrite *writes, unsigned capacity);
+
+#ifdef __cplusplus
+}
+#endif
+#endif

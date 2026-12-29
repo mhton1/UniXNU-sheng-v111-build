@@ -1,1 +1,55 @@
-IyBBZ2VudCBpbnN0cnVjdGlvbnMKClRoaXMgcmVwb3NpdG9yeSBvd25zIHNoZW5nIGJvYXJkIGNvbmZpZ3VyYXRpb24sIHBlcmlwaGVyYWxzLCBmaXJtd2FyZQpzZWxlY3Rpb24sIHBhcnRpdGlvbiBsYXlvdXQsIHBvd2VyIHBvbGljeSwgYW5kIHBhY2thZ2luZy4gU2hhcmVkIFNNODU1MApyZXNvdXJjZXMgYW5kIG9wZXJhdGlvbnMgYmVsb25nIHRvIGBVbmlYTlUtc204NTUwLWNvbW1vbmAuIFRoZSBkb2N1bWVudGF0aW9uCnNpdGUsIGNvbXBvbmVudCBjYXRhbG9nLCBhbmQgY29tbW9uIGJ1aWxkIHRvb2xzIGJlbG9uZyB0byBgVW5pWE5VYC4KClJlYWQgdGhlIGZvbGxvd2luZyBiZWZvcmUgZWRpdGluZzoKCnwgVGFzayB8IFJlcXVpcmVkIHJlYWRpbmcgfAp8IC0tLSB8IC0tLSB8CnwgRXZlcnkgcG9ydCB8IFtQb3J0aW5nXShodHRwczovL3VuaXhudS5jb20vcG9ydGluZy8pLCBbcmVwb3NpdG9yeSBmb3JtYXRdKGh0dHBzOi8vdW5peG51LmNvbS9wb3J0aW5nL2RldmljZS1yZXBvc2l0b3J5KSwgW2NvbXBvbmVudCBjYXRhbG9nXShodHRwczovL3VuaXhudS5jb20vcmVmZXJlbmNlL2NvbXBvbmVudHMpIHwKfCBIYXJkd2FyZSB8IFtEZXZpY2UgdHJlZXNdKGh0dHBzOi8vdW5peG51LmNvbS9wb3J0aW5nL2RldmljZS10cmVlKSwgW21hdGNoaW5nXShodHRwczovL3VuaXhudS5jb20vZHJpdmVycy9kZXZpY2UtdHJlZS1tYXRjaGluZyksIHNlbGVjdGVkIFNvQyBSRUFETUUgYW5kIERUU0kgfAp8IENvbXBvbmVudHMgfCBTZWxlY3RlZCBjb21wb25lbnQgUkVBRE1FLCBjYXRhbG9nIG1ldGFkYXRhLCBidWlsZCBpbnRlcmZhY2UsIHJlbGV2YW50IHNvdXJjZSB8CnwgS2VybmVsIHwgU2VsZWN0ZWQgT1MgcHJvZmlsZSwgWE5VIHNvdXJjZSwgW3BhdGNoIHJlZmVyZW5jZV0oaHR0cHM6Ly91bml4bnUuY29tL3hudS9zb3VyY2UtYW5kLXBhdGNoZXMpLCBvcmRlcmVkIHBhdGNoIHNlcmllcyB8CnwgSW1hZ2VzIHwgW1ByZWxpbmtdKGh0dHBzOi8vdW5peG51LmNvbS9jb25jZXB0cy9wcmVsaW5rKSwgW3BheWxvYWRdKGh0dHBzOi8vdW5peG51LmNvbS9jb25jZXB0cy9wYXlsb2FkKSwgW1VFRkkgZmlybXdhcmVdKGh0dHBzOi8vdW5peG51LmNvbS9wb3J0aW5nL3VlZmktZmlybXdhcmUpIHwKfCBWZXJpZmljYXRpb24gfCBbQnVpbGRpbmddKGh0dHBzOi8vdW5peG51LmNvbS9idWlsZGluZyksIFticmluZy11cF0oaHR0cHM6Ly91bml4bnUuY29tL3BvcnRpbmcvYnJpbmctdXApIHwKfCBNaWdyYXRpb24gfCBbTWlncmF0aW9uIGd1aWRlXShodHRwczovL3VuaXhudS5jb20vcG9ydGluZy9taWdyYXRpb24pIHwKClNlYXJjaCBVbmlYTlUncyBgY29tcG9uZW50cy50b21sYCBhbmQgcmVhZCBleGlzdGluZyBpbXBsZW1lbnRhdGlvbnMgYmVmb3JlCmFkZGluZyBhIGNhcGFiaWxpdHkuIFNlbGVjdCBjb21wb25lbnRzIGJ5IGludGVyZmFjZSwgaGFyZHdhcmUgc2NvcGUsIE9TCkFCSSwgYW5kIGJvYXJkIGRlcGVuZGVuY2llcy4gVXNlIGNhbm9uaWNhbCBjb21wb25lbnQgbmFtZXMgaW4gc291cmNlcywKcGF0aHMsIGJ1aWxkIGNvbW1hbmRzLCBhbmQgZGVwZW5kZW5jaWVzLiBQcmVzZXJ2ZSBzb3VyY2UgZmlsZW5hbWVzLApydW50aW1lIGNsYXNzZXMsIGJ1bmRsZSBJRHMsIHBsdWdpbiBmaWxlbmFtZXMsIHN5bWJvbHMsIGFuZCBwcm90b2NvbCBJRHMuCgpVc2UgYGR0cy9zaGVuZy5kdHNgIGZvciBib2FyZCBoYXJkd2FyZSBhbmQgaW5jbHVkZSB0aGUgc2VsZWN0ZWQgU29DIERUU0kuCktlZXAgR1BVIHZvdGVzIGFuZCBzaWduZWQgWkFQIGZpcm13YXJlIGlucHV0cyB3aXRoIHRoZSBib2FyZC4gSW5zcGVjdApgbG9jYWwudG9tbGAgYW5kIENMSSBvdmVycmlkZXMgYmVmb3JlIGNoYW5naW5nIHNvdXJjZSBwaW5zLgoKUnVuIGZyb20gdGhlIFVuaVhOVSBjaGVja291dDoKCmBgYHNoCi4vdW5peG51IGRlZmNvbmZpZyBzaGVuZ19kZWZjb25maWcgLS1kZXZpY2UgLi4vVW5pWE5VLXNoZW5nCi4vdW5peG51IHN0YXR1cyAtLWRldmljZSAuLi9VbmlYTlUtc2hlbmcgLS1qc29uCi4vdW5peG51IHRyZWUgLS1kZXZpY2UgLi4vVW5pWE5VLXNoZW5nCi4vdW5peG51IGJ1aWxkIGtlcm5lbCAtLWRldmljZSAuLi9VbmlYTlUtc2hlbmcKYGBgCgpVc2UgdGhlIFJFQURNRSBmb3IgZmlybXdhcmUgYW5kIHBheWxvYWQgaW5wdXRzLiBSdW4gZXhpc3RpbmcgY2hlY2tzCnJlbGV2YW50IHRvIHRoZSBjaGFuZ2UuIFJlcG9ydCBjb21tYW5kcywgb3V0cHV0cywgbWlzc2luZyBpbnB1dHMsIGFuZApoYXJkd2FyZSBvYnNlcnZhdGlvbnMgc2VwYXJhdGVseS4gUmVjb3JkIGRldmljZSBib290LCBzdG9yYWdlLCBkaXNwbGF5LAppbnB1dCwgYW5kIEdQVSBjaGVja3BvaW50cy4KClVwZGF0ZSByZWxldmFudCBFbmdsaXNoIGFuZCBDaGluZXNlIHNpdGUgcGFnZXMgaW4gVW5pWE5VLiBXcml0ZSBjb25jaXNlCkVuZ2xpc2ggZm9yIHRoaXMgcmVwb3NpdG9yeS4gRGVzY3JpYmUgY3VycmVudCBiZWhhdmlvciB3aXRoIGRpcmVjdApzdGF0ZW1lbnRzIGFuZCBvcmRpbmFyeSBwdW5jdHVhdGlvbi4KCiMjIFBvcnRpbmcgcmVjb3JkCgpSZWFkIHRoZSBkZXZpY2UncyBgcG9ydGluZy50b21sYCBhbmQgdGhlCltyZWNvcmQgZ3VpZGVdKGh0dHBzOi8vdW5peG51LmNvbS9wb3J0aW5nL3JlY29yZHMpIGJlZm9yZSBpbXBsZW1lbnRhdGlvbi4KRm9yIHN0b3JhZ2UsIGFsc28gcmVhZCB0aGUgW1VGUyBndWlkZV0oaHR0cHM6Ly91bml4bnUuY29tL3BvcnRpbmcvdWZzKS4KVXBkYXRlIGVhY2ggYWZmZWN0ZWQgYXJlYSdzIGZpbmRpbmdzIG9yIGV2aWRlbmNlIHdpdGggaXRzIGNvZGUgY2hhbmdlLgpUaGUgZG9jdW1lbnRhdGlvbiBzaXRlIHJlbmRlcnMgdGhpcyBzYW1lIHJlY29yZC4gRm9sbG93IGl0cyBzY2hlbWEgYW5kCmNvbXBsZXRpb24gbGV2ZWxzIGZvciBib3RoIG1haW50YWluZXIgYW5kIGFnZW50IHdvcmsuCg==
+# Agent instructions
+
+This repository owns sheng board configuration, peripherals, firmware
+selection, partition layout, power policy, and packaging. Shared SM8550
+resources and operations belong to `UniXNU-sm8550-common`. The documentation
+site, component catalog, and common build tools belong to `UniXNU`.
+
+Read the following before editing:
+
+| Task | Required reading |
+| --- | --- |
+| Every port | [Porting](https://unixnu.com/porting/), [repository format](https://unixnu.com/porting/device-repository), [component catalog](https://unixnu.com/reference/components) |
+| Hardware | [Device trees](https://unixnu.com/porting/device-tree), [matching](https://unixnu.com/drivers/device-tree-matching), selected SoC README and DTSI |
+| Components | Selected component README, catalog metadata, build interface, relevant source |
+| Kernel | Selected OS profile, XNU source, [patch reference](https://unixnu.com/xnu/source-and-patches), ordered patch series |
+| Images | [Prelink](https://unixnu.com/concepts/prelink), [payload](https://unixnu.com/concepts/payload), [UEFI firmware](https://unixnu.com/porting/uefi-firmware) |
+| Verification | [Building](https://unixnu.com/building), [bring-up](https://unixnu.com/porting/bring-up) |
+| Migration | [Migration guide](https://unixnu.com/porting/migration) |
+
+Search UniXNU's `components.toml` and read existing implementations before
+adding a capability. Select components by interface, hardware scope, OS
+ABI, and board dependencies. Use canonical component names in sources,
+paths, build commands, and dependencies. Preserve source filenames,
+runtime classes, bundle IDs, plugin filenames, symbols, and protocol IDs.
+
+Use `dts/sheng.dts` for board hardware and include the selected SoC DTSI.
+Keep GPU votes and signed ZAP firmware inputs with the board. Inspect
+`local.toml` and CLI overrides before changing source pins.
+
+Run from the UniXNU checkout:
+
+```sh
+./unixnu defconfig sheng_defconfig --device ../UniXNU-sheng
+./unixnu status --device ../UniXNU-sheng --json
+./unixnu tree --device ../UniXNU-sheng
+./unixnu build kernel --device ../UniXNU-sheng
+```
+
+Use the README for firmware and payload inputs. Run existing checks
+relevant to the change. Report commands, outputs, missing inputs, and
+hardware observations separately. Record device boot, storage, display,
+input, and GPU checkpoints.
+
+Update relevant English and Chinese site pages in UniXNU. Write concise
+English for this repository. Describe current behavior with direct
+statements and ordinary punctuation.
+
+## Porting record
+
+Read the device's `porting.toml` and the
+[record guide](https://unixnu.com/porting/records) before implementation.
+For storage, also read the [UFS guide](https://unixnu.com/porting/ufs).
+Update each affected area's findings or evidence with its code change.
+The documentation site renders this same record. Follow its schema and
+completion levels for both maintainer and agent work.

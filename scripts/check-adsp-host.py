@@ -1,1 +1,19 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJIb3N0IHRlc3RzIG9mIHRoZSBhdWRpbyBEU1AgYnJpbmctdXAgY29yZXMgKHBhY2thZ2UvdGVzdHMvcWNvbV9hZHNwX2hvc3QuYyk6IGZpcm13YXJlIGltYWdlIHBhcnNpbmcsIFNNRU0sIFNNUDJQLCBHTElOSywgdGhlCkFPU1MgbWFpbGJveCwgY21kLWRiIGFuZCBSU0MgcmVxdWVzdCBlbmNvZGluZywgU0NNIGlkcy4gTW9kZWwgdGVzdHMgb25seTsgbm90aGluZyBoZXJlIHRvdWNoZXMgaGFyZHdhcmUuIiIiCmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCBzeXMKaW1wb3J0IHRlbXBmaWxlCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdClBBQ0tBR0UgPSBST09UIC8gJ2tpdHMvc2hlbmcnIGlmIChST09UIC8gJ2tpdHMvc2hlbmcnKS5pc19kaXIoKSBlbHNlIFJPT1QgLyAncGFja2FnZScKU09VUkNFUyA9IFsndGVzdHMvcWNvbV9hZHNwX2hvc3QuYycsICdRY29tTWR0LmMnLCAnUWNvbVNtZW0uYycsICdRY29tU21wMnAuYycsICdRY29tR2xpbmsuYycsICdRY29tUW1wLmMnLCAnUWNvbVJwbWguYyddCgp3aXRoIHRlbXBmaWxlLlRlbXBvcmFyeURpcmVjdG9yeSgpIGFzIHRtcDoKICAgIGV4ZSA9IFBhdGgodG1wKSAvICdxY29tLWFkc3AtaG9zdCcKICAgIHN1YnByb2Nlc3MucnVuKFsnY2MnLCAnLXN0ZD1jMTEnLCAnLVdhbGwnLCAnLVdleHRyYScsICctV2Vycm9yJywgJy1PMScsICctZycsICctZnNhbml0aXplPWFkZHJlc3MsdW5kZWZpbmVkJywKICAgICAgICAgICAgICAgICAgICAqW3N0cihQQUNLQUdFIC8gcykgZm9yIHMgaW4gU09VUkNFU10sICctbycsIHN0cihleGUpXSwgY2hlY2s9VHJ1ZSkKICAgIG91dCA9IHN1YnByb2Nlc3MucnVuKFtzdHIoZXhlKV0sIGNoZWNrPVRydWUsIGNhcHR1cmVfb3V0cHV0PVRydWUsIHRleHQ9VHJ1ZSkuc3Rkb3V0LnN0cmlwKCkKcHJpbnQob3V0KQpzeXMuZXhpdCgwIGlmIG91dC5zdGFydHN3aXRoKCdQQVNTJykgZWxzZSAxKQo=
+#!/usr/bin/env python3
+"""Host tests of the audio DSP bring-up cores (package/tests/qcom_adsp_host.c): firmware image parsing, SMEM, SMP2P, GLINK, the
+AOSS mailbox, cmd-db and RSC request encoding, SCM ids. Model tests only; nothing here touches hardware."""
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+PACKAGE = ROOT / 'kits/sheng' if (ROOT / 'kits/sheng').is_dir() else ROOT / 'package'
+SOURCES = ['tests/qcom_adsp_host.c', 'QcomMdt.c', 'QcomSmem.c', 'QcomSmp2p.c', 'QcomGlink.c', 'QcomQmp.c', 'QcomRpmh.c']
+
+with tempfile.TemporaryDirectory() as tmp:
+    exe = Path(tmp) / 'qcom-adsp-host'
+    subprocess.run(['cc', '-std=c11', '-Wall', '-Wextra', '-Werror', '-O1', '-g', '-fsanitize=address,undefined',
+                    *[str(PACKAGE / s) for s in SOURCES], '-o', str(exe)], check=True)
+    out = subprocess.run([str(exe)], check=True, capture_output=True, text=True).stdout.strip()
+print(out)
+sys.exit(0 if out.startswith('PASS') else 1)

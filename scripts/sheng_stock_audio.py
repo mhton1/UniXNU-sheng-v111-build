@@ -1,1 +1,483 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJDaGVja2VkIHN0b2NrIEFDREIgaW1wb3J0LiBObyBkZXZpY2UgSS9PLCBkb3dubG9hZHMgb3IgcHJvcHJpZXRhcnkgc291cmNlIGRhdGEuCgpTY2hlbWEgcmVmZXJlbmNlczogQXVkaW9SZWFjaCBncmFwaHNlcnZpY2VzIDdlNGUxZGMyIChCdWlsZFN1YmdyYXBoRGF0YVJzcCwKQWNkYkdldFN1YmdyYXBoQ29ubmVjdGlvbkRhdGEsIEFjZGJGaW5kTW9kdWxlQ0tWKSBhbmQgZW5naW5lIGQ0MTYwNDZjLgpJbnB1dCBieXRlcyByZW1haW4gbG9jYWw7IEFQTSBoZWFkZXJzIGFyZSBnZW5lcmF0ZWQgcmF0aGVyIHRoYW4gY29weWluZyB0aGUKQUNEQidzIDEyLWJ5dGUgc3RvcmFnZSBoZWFkZXJzLiBFdmVyeSBvZmZzZXQgaXMgcmVsYXRpdmUgdG8gaXRzIG93bmluZyBjaHVuay4KIiIiCmltcG9ydCBoYXNobGliCmltcG9ydCBzdHJ1Y3QKaW1wb3J0IHhtbC5ldHJlZS5FbGVtZW50VHJlZSBhcyBFVApmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKCgpjbGFzcyBJbnZhbGlkKFZhbHVlRXJyb3IpOgogICAgcGFzcwoKCmRlZiByZXF1aXJlKGNvbmRpdGlvbiwgbWVzc2FnZSk6CiAgICBpZiBub3QgY29uZGl0aW9uOgogICAgICAgIHJhaXNlIEludmFsaWQobWVzc2FnZSkKCgpjbGFzcyBSZWFkZXI6CiAgICBkZWYgX19pbml0X18oc2VsZiwgZGF0YSk6CiAgICAgICAgc2VsZi5kYXRhLCBzZWxmLnBvcyA9IGRhdGEsIDAKCiAgICBkZWYgdGFrZShzZWxmLCBzaXplKToKICAgICAgICByZXF1aXJlKDAgPD0gc2l6ZSA8PSBsZW4oc2VsZi5kYXRhKSAtIHNlbGYucG9zLCAndHJ1bmNhdGVkIHJlY29yZCcpCiAgICAgICAgZGF0YSA9IHNlbGYuZGF0YVtzZWxmLnBvczpzZWxmLnBvcyArIHNpemVdCiAgICAgICAgc2VsZi5wb3MgKz0gc2l6ZQogICAgICAgIHJldHVybiBkYXRhCgogICAgZGVmIHdvcmRzKHNlbGYsIGNvdW50PTEpOgogICAgICAgIHJlcXVpcmUoMCA8PSBjb3VudCA8PSA2NTUzNiwgJ2V4Y2Vzc2l2ZSBjb3VudCcpCiAgICAgICAgcmV0dXJuIHN0cnVjdC51bnBhY2soJzwnICsgJ0knICogY291bnQsIHNlbGYudGFrZSg0ICogY291bnQpKQoKICAgIGRlZiBkb25lKHNlbGYpOgogICAgICAgIHJlcXVpcmUoc2VsZi5wb3MgPT0gbGVuKHNlbGYuZGF0YSksICd1bmNvbnN1bWVkIGJ5dGVzJykKCgpkZWYgc2hhKGRhdGEpOgogICAgcmV0dXJuIGhhc2hsaWIuc2hhMjU2KGRhdGEpLmhleGRpZ2VzdCgpCgoKZGVmIGFwbShpaWQsIHBpZCwgZGF0YSk6CiAgICByZXF1aXJlKGlpZCBhbmQgcGlkIGFuZCBkYXRhLCAnaW52YWxpZCBBUE0gcGFyYW1ldGVyJykKICAgIHJldHVybiBzdHJ1Y3QucGFjaygnPDRJJywgaWlkLCBwaWQsIGxlbihkYXRhKSwgMCkgKyBkYXRhICsgYnl0ZXMoLWxlbihkYXRhKSAlIDgpCgoKY2xhc3MgQWNkYjoKICAgIGRlZiBfX2luaXRfXyhzZWxmLCBkYXRhKToKICAgICAgICByZXF1aXJlKDEyIDw9IGxlbihkYXRhKSA8PSAxNiAqIDEwMjQgKiAxMDI0LCAnQUNEQiBzaXplJykKICAgICAgICByID0gUmVhZGVyKGRhdGEpCiAgICAgICAgcmVxdWlyZShyLnRha2UoNCkgPT0gYidBQ0RCJywgJ0FDREIgbWFnaWMnKQogICAgICAgIHNlbGYudmVyc2lvbiwgc2l6ZSA9IHIud29yZHMoMikKICAgICAgICByZXF1aXJlKHNpemUgPT0gbGVuKGRhdGEpIC0gMTIsICdBQ0RCIGVudmVsb3BlIHNpemUnKQogICAgICAgIHNlbGYuY2h1bmtzID0ge30KICAgICAgICB3aGlsZSByLnBvcyA8IGxlbihkYXRhKToKICAgICAgICAgICAgdGFnLCBzaXplID0gci50YWtlKDQpLCByLndvcmRzKClbMF0KICAgICAgICAgICAgcmVxdWlyZSh0YWcgbm90IGluIHNlbGYuY2h1bmtzLCAnZHVwbGljYXRlIGNodW5rJykKICAgICAgICAgICAgc2VsZi5jaHVua3NbdGFnXSA9IHIudGFrZShzaXplKQogICAgICAgIHIuZG9uZSgpCgogICAgZGVmIGF0KHNlbGYsIHRhZywgb2Zmc2V0PTApOgogICAgICAgIHJlcXVpcmUodGFnIGluIHNlbGYuY2h1bmtzLCAnbWlzc2luZyAnICsgcmVwcih0YWcpKQogICAgICAgIGNodW5rID0gc2VsZi5jaHVua3NbdGFnXQogICAgICAgIHJlcXVpcmUoMCA8PSBvZmZzZXQgPCBsZW4oY2h1bmspLCAnY2h1bmsgb2Zmc2V0ICcgKyByZXByKHRhZykpCiAgICAgICAgcmV0dXJuIFJlYWRlcihjaHVua1tvZmZzZXQ6XSkKCiAgICBkZWYgcm93cyhzZWxmLCB0YWcsIG9mZnNldCwgc3RyaWRlKToKICAgICAgICByID0gc2VsZi5hdCh0YWcsIG9mZnNldCkKICAgICAgICBjb3VudCwgPSByLndvcmRzKCkKICAgICAgICByZXF1aXJlKGNvdW50IDw9IDY1NTM2LCAndGFibGUgY291bnQnKQogICAgICAgIHJldHVybiBbci53b3JkcyhzdHJpZGUpIGZvciBfIGluIHJhbmdlKGNvdW50KV0KCiAgICBkZWYgcG9vbChzZWxmLCBvZmZzZXQpOgogICAgICAgIHIgPSBzZWxmLmF0KGInUE9PTCcsIG9mZnNldCkKICAgICAgICByZXR1cm4gci50YWtlKHIud29yZHMoKVswXSkKCiAgICBkZWYgZ3JhcGhzKHNlbGYpOgogICAgICAgIHIsIGdyYXBocyA9IHNlbGYuYXQoYidHS1ZUJyksIFtdCiAgICAgICAgY291bnQsID0gci53b3JkcygpCiAgICAgICAgcmVxdWlyZShjb3VudCA8PSA2NTUzNiwgJ2dyYXBoIHRhYmxlIGNvdW50JykKICAgICAgICBmb3IgXyBpbiByYW5nZShjb3VudCk6CiAgICAgICAgICAgIG5rLCBlbnRyaWVzID0gci53b3JkcygyKQogICAgICAgICAgICByZXF1aXJlKDAgPCBuayA8PSAzMiBhbmQgZW50cmllcyA8PSA2NTUzNiwgJ2dyYXBoIGtleSBjb3VudCcpCiAgICAgICAgICAgIGZvciBfIGluIHJhbmdlKGVudHJpZXMpOgogICAgICAgICAgICAgICAga2V5cywgb2Zmc2V0ID0gci53b3JkcyhuayksIHIud29yZHMoKVswXQogICAgICAgICAgICAgICAgcmVxdWlyZShsZW4oc2V0KGtleXMpKSA9PSBuaywgJ2R1cGxpY2F0ZSBncmFwaCBrZXknKQogICAgICAgICAgICAgICAgbHV0ID0gc2VsZi5hdChiJ0dLVkwnLCBvZmZzZXQpCiAgICAgICAgICAgICAgICBrZXlfY291bnQsIHJvd3MgPSBsdXQud29yZHMoMikKICAgICAgICAgICAgICAgIHJlcXVpcmUoa2V5X2NvdW50ID09IG5rIGFuZCByb3dzIDw9IDY1NTM2LCAnZ3JhcGggTFVUJykKICAgICAgICAgICAgICAgIGZvciBfIGluIHJhbmdlKHJvd3MpOgogICAgICAgICAgICAgICAgICAgIHZhbHVlcywgZGVwLCBwcm9wID0gbHV0LndvcmRzKG5rKSwgKmx1dC53b3JkcygyKQogICAgICAgICAgICAgICAgICAgIHJlcXVpcmUobGVuKGdyYXBocykgPCA2NTUzNiwgJ3RvdGFsIGdyYXBoIHJvdyBjb3VudCcpCiAgICAgICAgICAgICAgICAgICAgZ3JhcGhzLmFwcGVuZCgoZGljdCh6aXAoa2V5cywgdmFsdWVzKSksIGRlcCwgcHJvcCkpCiAgICAgICAgci5kb25lKCkKICAgICAgICByZXR1cm4gZ3JhcGhzCgogICAgZGVmIG93bmVycyhzZWxmKToKICAgICAgICByLCByZXN1bHQgPSBzZWxmLmF0KGInU0dJVCcpLCB7fQogICAgICAgIGNvdW50LCA9IHIud29yZHMoKQogICAgICAgIHJlcXVpcmUoY291bnQgPD0gNjU1MzYsICdTR0lUIGNvdW50JykKICAgICAgICBmb3IgXyBpbiByYW5nZShjb3VudCk6CiAgICAgICAgICAgIHNnLCBwcm9jZXNzb3JzLCBzaXplID0gci53b3JkcygzKQogICAgICAgICAgICByZXF1aXJlKDAgPCBwcm9jZXNzb3JzIDw9IDgsICdTR0lUIHByb2Nlc3NvciBjb3VudCcpCiAgICAgICAgICAgIGVudHJ5ID0gUmVhZGVyKHIudGFrZShzaXplKSkKICAgICAgICAgICAgZm9yIF8gaW4gcmFuZ2UocHJvY2Vzc29ycyk6CiAgICAgICAgICAgICAgICBkb21haW4sIG1vZHVsZXMgPSBlbnRyeS53b3JkcygyKQogICAgICAgICAgICAgICAgZm9yIF8gaW4gcmFuZ2UobW9kdWxlcyk6CiAgICAgICAgICAgICAgICAgICAgbWlkLCBpaWQgPSBlbnRyeS53b3JkcygyKQogICAgICAgICAgICAgICAgICAgIHJlcXVpcmUoaWlkIGFuZCBtaWQgYW5kIGlpZCBub3QgaW4gcmVzdWx0LCAnU0dJVCBkdXBsaWNhdGUgaW5zdGFuY2UnKQogICAgICAgICAgICAgICAgICAgIHJlc3VsdFtpaWRdID0gZGljdChzZz1zZywgbWlkPW1pZCwgZG9tYWluPWRvbWFpbikKICAgICAgICAgICAgZW50cnkuZG9uZSgpCiAgICAgICAgci5kb25lKCkKICAgICAgICByZXR1cm4gcmVzdWx0CgogICAgZGVmIHRhZ2dlZChzZWxmLCBzZywgdGFnLCBrZXlzKToKICAgICAgICBrZXlfcm93cyA9IFtvZmYgZm9yIHQsIG9mZiBpbiBzZWxmLnJvd3MoYidNVEtMJywgMCwgMikgaWYgdCA9PSB0YWddCiAgICAgICAgcmVxdWlyZShsZW4oa2V5X3Jvd3MpID09IDEsICd0YWcga2V5IGRlZmluaXRpb24nKQogICAgICAgIGsgPSBSZWFkZXIoc2VsZi5wb29sKGtleV9yb3dzWzBdKSkKICAgICAgICBpZHMgPSBrLndvcmRzKGsud29yZHMoKVswXSkKICAgICAgICBrLmRvbmUoKQogICAgICAgIHJlcXVpcmUoMCA8IGxlbihpZHMpIDw9IDMyIGFuZCB0dXBsZShzb3J0ZWQoa2V5cykpID09IGlkcywgJ2Z1bGwgVEtWIHJlcXVpcmVkJykKICAgICAgICBvZmZzZXRzID0gW29mZiBmb3IgcywgdCwgb2ZmIGluIHNlbGYucm93cyhiJ01US1QnLCAwLCAzKSBpZiBzID09IHNnIGFuZCB0ID09IHRhZ10KICAgICAgICByZXF1aXJlKGxlbihvZmZzZXRzKSA9PSAxLCAndGFnIGxvb2t1cCBpZGVudGl0eScpCiAgICAgICAgciA9IHNlbGYuYXQoYidNVExVJywgb2Zmc2V0c1swXSkKICAgICAgICBuaywgY291bnQgPSByLndvcmRzKDIpCiAgICAgICAgcmVxdWlyZShuayA9PSBsZW4oaWRzKSBhbmQgY291bnQgPD0gNjU1MzYsICd0YWcgTFVUIGNvdW50JykKICAgICAgICBtYXRjaGVzID0gW10KICAgICAgICBmb3IgXyBpbiByYW5nZShjb3VudCk6CiAgICAgICAgICAgIHZhbHVlcywgZGVmaW5pdGlvbiwgb2Zmc2V0cyA9IHIud29yZHMobmspLCAqci53b3JkcygyKQogICAgICAgICAgICBpZiB2YWx1ZXMgPT0gdHVwbGUoa2V5c1t4XSBmb3IgeCBpbiBpZHMpOgogICAgICAgICAgICAgICAgZGVmcywgZG90cyA9IHNlbGYucm93cyhiJ01UREUnLCBkZWZpbml0aW9uLCAyKSwgc2VsZi5yb3dzKGInTVRETycsIG9mZnNldHMsIDEpCiAgICAgICAgICAgICAgICByZXF1aXJlKGxlbihkZWZzKSA9PSBsZW4oZG90cyksICd0YWcgREVGL0RPVCBjb3VudCcpCiAgICAgICAgICAgICAgICBtYXRjaGVzLmFwcGVuZChbKGlpZCwgcGlkLCBzZWxmLnBvb2wob2ZmKSkgZm9yIChpaWQsIHBpZCksIChvZmYsKSBpbiB6aXAoZGVmcywgZG90cyldKQogICAgICAgIHJlcXVpcmUobGVuKG1hdGNoZXMpID09IDEsICdUS1YgbXVzdCBtYXRjaCBleGFjdGx5IG9uZSBlbnRyeScpCiAgICAgICAgcmV0dXJuIG1hdGNoZXNbMF0KCiAgICBkZWYgZGVwZW5kZW5jaWVzKHNlbGYsIG9mZnNldCk6CiAgICAgICAgciwgZGVwcyA9IFJlYWRlcihzZWxmLnBvb2wob2Zmc2V0KSksIHt9CiAgICAgICAgY291bnQsID0gci53b3JkcygpCiAgICAgICAgcmVxdWlyZSgwIDwgY291bnQgPD0gMzIsICdzdWJncmFwaCBjb3VudCcpCiAgICAgICAgZm9yIF8gaW4gcmFuZ2UoY291bnQpOgogICAgICAgICAgICBzZywgbiA9IHIud29yZHMoMikKICAgICAgICAgICAgcmVxdWlyZShzZyBhbmQgc2cgbm90IGluIGRlcHMgYW5kIG4gPD0gY291bnQsICdzdWJncmFwaCBkZXBlbmRlbmN5JykKICAgICAgICAgICAgZGVwc1tzZ10gPSBsaXN0KHIud29yZHMobikpCiAgICAgICAgICAgIHJlcXVpcmUobGVuKHNldChkZXBzW3NnXSkpID09IG4sICdkdXBsaWNhdGUgZGVwZW5kZW5jeScpCiAgICAgICAgci5kb25lKCkKICAgICAgICBvcmRlciwgdmlzaXRpbmcgPSBbXSwgc2V0KCkKCiAgICAgICAgZGVmIHZpc2l0KHNnKToKICAgICAgICAgICAgcmVxdWlyZShzZyBpbiBkZXBzLCAnbWlzc2luZyBkZXBlbmRlbnQgc3ViZ3JhcGgnKQogICAgICAgICAgICByZXF1aXJlKHNnIG5vdCBpbiB2aXNpdGluZywgJ2RlcGVuZGVuY3kgY3ljbGUnKQogICAgICAgICAgICBpZiBzZyBpbiBvcmRlcjoKICAgICAgICAgICAgICAgIHJldHVybgogICAgICAgICAgICB2aXNpdGluZy5hZGQoc2cpCiAgICAgICAgICAgIGZvciBkZXAgaW4gZGVwc1tzZ106CiAgICAgICAgICAgICAgICB2aXNpdChkZXApCiAgICAgICAgICAgIHZpc2l0aW5nLnJlbW92ZShzZykKICAgICAgICAgICAgb3JkZXIuYXBwZW5kKHNnKQoKICAgICAgICBmb3Igc2cgaW4gZGVwczoKICAgICAgICAgICAgdmlzaXQoc2cpCiAgICAgICAgcmV0dXJuIGRlcHMsIG9yZGVyCgogICAgZGVmIHByb3BlcnRpZXMoc2VsZiwgb2Zmc2V0LCBkZXBzKToKICAgICAgICByLCByZXN1bHQgPSBSZWFkZXIoc2VsZi5wb29sKG9mZnNldCkpLCB7fQogICAgICAgIGNvdW50LCA9IHIud29yZHMoKQogICAgICAgIHJlcXVpcmUoY291bnQgPT0gbGVuKGRlcHMpLCAncHJvcGVydHkgc3ViZ3JhcGggY291bnQnKQogICAgICAgIGZvciBfIGluIHJhbmdlKGNvdW50KToKICAgICAgICAgICAgc2csIHNpemUgPSByLndvcmRzKDIpCiAgICAgICAgICAgIHJlcXVpcmUoc2cgaW4gZGVwcyBhbmQgc2cgbm90IGluIHJlc3VsdCwgJ3Byb3BlcnR5IHN1YmdyYXBoIGlkZW50aXR5JykKICAgICAgICAgICAgZW50cnkgPSBSZWFkZXIoci50YWtlKHNpemUpKQogICAgICAgICAgICBkcml2ZXIgPSBlbnRyeS50YWtlKGVudHJ5LndvcmRzKClbMF0pCiAgICAgICAgICAgIHNwZiA9IFJlYWRlcihlbnRyeS50YWtlKGVudHJ5LndvcmRzKClbMF0pKQogICAgICAgICAgICBlbnRyeS5kb25lKCkKICAgICAgICAgICAgcGFyYW1zID0gW10KICAgICAgICAgICAgd2hpbGUgc3BmLnBvcyA8IGxlbihzcGYuZGF0YSk6CiAgICAgICAgICAgICAgICBpaWQsIHBpZCwgbiA9IHNwZi53b3JkcygzKQogICAgICAgICAgICAgICAgYm9keSA9IHNwZi50YWtlKG4pCiAgICAgICAgICAgICAgICByZXF1aXJlKG5vdCBhbnkoc3BmLnRha2UoLW4gJSA4KSksICdub256ZXJvIHN0b3JhZ2UgcGFkZGluZycpCiAgICAgICAgICAgICAgICByZXF1aXJlKGlpZCA9PSAxIGFuZCBwaWQgaW4gcmFuZ2UoMHgwODAwMTAwMCwgMHgwODAwMTAwNSksICd1bnN1cHBvcnRlZCBncmFwaCBwcm9wZXJ0eScpCiAgICAgICAgICAgICAgICByZXF1aXJlKHBpZCBub3QgaW4gW3BbMV0gZm9yIHAgaW4gcGFyYW1zXSwgJ2R1cGxpY2F0ZSBncmFwaCBwcm9wZXJ0eScpCiAgICAgICAgICAgICAgICBhcG0oaWlkLCBwaWQsIGJvZHkpICAjIHZhbGlkYXRlIHNpemUgYmVmb3JlIGFsbG93aW5nIGEgcGxhbgogICAgICAgICAgICAgICAgcGFyYW1zLmFwcGVuZCgoaWlkLCBwaWQsIGJvZHkpKQogICAgICAgICAgICBzcGYuZG9uZSgpCiAgICAgICAgICAgIHJlc3VsdFtzZ10gPSBkaWN0KGRyaXZlcl9zaGEyNTY9c2hhKGRyaXZlciksIGRyaXZlcl9ieXRlcz1sZW4oZHJpdmVyKSwgcGFyYW1zPXBhcmFtcykKICAgICAgICByLmRvbmUoKQogICAgICAgIHJldHVybiByZXN1bHQKCiAgICBkZWYgY29ubmVjdGlvbnMoc2VsZiwgZGVwcyk6CiAgICAgICAgcmVzdWx0ID0gW10KICAgICAgICBmb3Igc3JjLCBkc3QsIGRlZmluaXRpb24sIG9mZnNldHMgaW4gc2VsZi5yb3dzKGInU0NMVScsIDAsIDQpOgogICAgICAgICAgICBpZiBzcmMgaW4gZGVwcyBhbmQgZHN0IGluIGRlcHM6CiAgICAgICAgICAgICAgICBkZWZzLCBkb3RzID0gc2VsZi5yb3dzKGInU0NERScsIGRlZmluaXRpb24sIDIpLCBzZWxmLnJvd3MoYidTQ0RPJywgb2Zmc2V0cywgMSkKICAgICAgICAgICAgICAgIHJlcXVpcmUobGVuKGRlZnMpID09IGxlbihkb3RzKSwgJ2Nvbm5lY3Rpb24gREVGL0RPVCBtaXNtYXRjaCcpCiAgICAgICAgICAgICAgICBmb3IgKGlpZCwgcGlkKSwgKG9mZnNldCwpIGluIHppcChkZWZzLCBkb3RzKToKICAgICAgICAgICAgICAgICAgICByZXF1aXJlKGlpZCA9PSAxIGFuZCBwaWQgPT0gMHgwODAwMTAwNCwgJ3Vuc3VwcG9ydGVkIGNyb3NzLXN1YmdyYXBoIHBhcmFtZXRlcicpCiAgICAgICAgICAgICAgICAgICAgcmVzdWx0LmFwcGVuZCgoaWlkLCBwaWQsIHNlbGYucG9vbChvZmZzZXQpKSkKICAgICAgICByZXR1cm4gcmVzdWx0CgogICAgZGVmIGNhbGlicmF0aW9uKHNlbGYsIGRlcHMpOgogICAgICAgIHIsIGRlZmF1bHRzID0gc2VsZi5hdChiJ0NTTFUnKSwge30KICAgICAgICBjb3VudCwgPSByLndvcmRzKCkKICAgICAgICByZXF1aXJlKGNvdW50IDw9IDY1NTM2LCAnY2FsaWJyYXRpb24gU0cgY291bnQnKQogICAgICAgIGZvciBfIGluIHJhbmdlKGNvdW50KToKICAgICAgICAgICAgc2csIGVudHJpZXMgPSByLndvcmRzKDIpCiAgICAgICAgICAgIHJlcXVpcmUoZW50cmllcyA8PSA2NTUzNiwgJ2NhbGlicmF0aW9uIGtleSBjb3VudCcpCiAgICAgICAgICAgIGZvciBfIGluIHJhbmdlKGVudHJpZXMpOgogICAgICAgICAgICAgICAga2V5cywgbHV0ID0gci53b3JkcygyKQogICAgICAgICAgICAgICAgaWYgc2cgbm90IGluIGRlcHM6CiAgICAgICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgICAgIGtleV9pZHMgPSBzZWxmLmF0KGInQ0FLVCcsIGtleXMpCiAgICAgICAgICAgICAgICBuaywgPSBrZXlfaWRzLndvcmRzKCkKICAgICAgICAgICAgICAgIGtleV9pZHMud29yZHMobmspCiAgICAgICAgICAgICAgICBsID0gc2VsZi5hdChiJ0NETFUnLCBsdXQpCiAgICAgICAgICAgICAgICBuazIsIHJvd3MgPSBsLndvcmRzKDIpCiAgICAgICAgICAgICAgICByZXF1aXJlKG5rID09IG5rMiBhbmQgbmsgPD0gMzIgYW5kIHJvd3MgPD0gNjU1MzYsICdjYWxpYnJhdGlvbiBMVVQnKQogICAgICAgICAgICAgICAgZm9yIF8gaW4gcmFuZ2Uocm93cyk6CiAgICAgICAgICAgICAgICAgICAgbC53b3JkcyhuaykKICAgICAgICAgICAgICAgICAgICBkZWZpbml0aW9uLCBvZmZzZXRzLCBfZG90MiA9IGwud29yZHMoMykKICAgICAgICAgICAgICAgICAgICBpZiBuazoKICAgICAgICAgICAgICAgICAgICAgICAgY29udGludWUgICMga2V5ZWQgb3ZlcnJpZGVzIHJlcXVpcmUgZXhwbGljaXQgc2VsZWN0aW9uLCBuZXZlciByb3cgemVybwogICAgICAgICAgICAgICAgICAgIHJlcXVpcmUoc2cgbm90IGluIGRlZmF1bHRzLCAnYW1iaWd1b3VzIGRlZmF1bHQgQ0tWJykKICAgICAgICAgICAgICAgICAgICBkZWZzLCBkb3RzID0gc2VsZi5yb3dzKGInQ0RERScsIGRlZmluaXRpb24sIDIpLCBzZWxmLnJvd3MoYidDRERPJywgb2Zmc2V0cywgMSkKICAgICAgICAgICAgICAgICAgICByZXF1aXJlKGxlbihkZWZzKSA9PSBsZW4oZG90cyksICdjYWxpYnJhdGlvbiBERUYvRE9UIG1pc21hdGNoJykKICAgICAgICAgICAgICAgICAgICBkZWZhdWx0c1tzZ10gPSBbKGlpZCwgcGlkLCBzZWxmLnBvb2wob2ZmKSkgZm9yIChpaWQsIHBpZCksIChvZmYsKSBpbiB6aXAoZGVmcywgZG90cyldCiAgICAgICAgci5kb25lKCkKICAgICAgICByZXF1aXJlKHNldChkZWZhdWx0cykgPT0gc2V0KGRlcHMpLCAnbWlzc2luZyBkZWZhdWx0IENLVicpCiAgICAgICAgcmV0dXJuIGRlZmF1bHRzCgoKZGVmIGdyYXBoX2ludmVudG9yeShwcm9wZXJ0aWVzLCBjcm9zcyk6CiAgICBtb2R1bGVzLCBjb250YWluZXJzLCBsaW5rcywgcG9ydHMgPSB7fSwge30sIFtdLCB7fQogICAgZm9yIHNnLCBlbnRyeSBpbiBwcm9wZXJ0aWVzLml0ZW1zKCk6CiAgICAgICAgZm9yIF9paWQsIHBpZCwgZGF0YSBpbiBlbnRyeVsncGFyYW1zJ106CiAgICAgICAgICAgIHIgPSBSZWFkZXIoZGF0YSkKICAgICAgICAgICAgY291bnQsID0gci53b3JkcygpCiAgICAgICAgICAgIGlmIHBpZCA9PSAweDA4MDAxMDAyOgogICAgICAgICAgICAgICAgZm9yIF8gaW4gcmFuZ2UoY291bnQpOgogICAgICAgICAgICAgICAgICAgIG93bmVyLCBjb250YWluZXIsIG4gPSByLndvcmRzKDMpCiAgICAgICAgICAgICAgICAgICAgcmVxdWlyZShvd25lciA9PSBzZyBhbmQgY29udGFpbmVyIGluIGNvbnRhaW5lcnMsICdtb2R1bGUgb3duZXIvY29udGFpbmVyJykKICAgICAgICAgICAgICAgICAgICBmb3IgXyBpbiByYW5nZShuKToKICAgICAgICAgICAgICAgICAgICAgICAgbWlkLCBpaWQgPSByLndvcmRzKDIpCiAgICAgICAgICAgICAgICAgICAgICAgIHJlcXVpcmUobWlkIGFuZCBpaWQgYW5kIGlpZCBub3QgaW4gbW9kdWxlcywgJ21vZHVsZSBpZGVudGl0eSBjb2xsaXNpb24nKQogICAgICAgICAgICAgICAgICAgICAgICBtb2R1bGVzW2lpZF0gPSBkaWN0KG1pZD1taWQsIHNnPXNnLCBjb250YWluZXI9Y29udGFpbmVyKQogICAgICAgICAgICBlbGlmIHBpZCA9PSAweDA4MDAxMDAwOgogICAgICAgICAgICAgICAgZm9yIF8gaW4gcmFuZ2UoY291bnQpOgogICAgICAgICAgICAgICAgICAgIGNvbnRhaW5lciwgbiA9IHIud29yZHMoMikKICAgICAgICAgICAgICAgICAgICBwcm9wcyA9IFtdCiAgICAgICAgICAgICAgICAgICAgZm9yIF8gaW4gcmFuZ2Uobik6CiAgICAgICAgICAgICAgICAgICAgICAgIHByb3AsIHNpemUgPSByLndvcmRzKDIpCiAgICAgICAgICAgICAgICAgICAgICAgIHByb3BzLmFwcGVuZCgocHJvcCwgci50YWtlKHNpemUpKSkKICAgICAgICAgICAgICAgICAgICByZXF1aXJlKGNvbnRhaW5lciBub3QgaW4gY29udGFpbmVycywgJ2R1cGxpY2F0ZSBjb250YWluZXInKQogICAgICAgICAgICAgICAgICAgIGNvbnRhaW5lcnNbY29udGFpbmVyXSA9IHByb3BzCiAgICAgICAgICAgIGVsaWYgcGlkID09IDB4MDgwMDEwMDM6CiAgICAgICAgICAgICAgICBmb3IgXyBpbiByYW5nZShjb3VudCk6CiAgICAgICAgICAgICAgICAgICAgaWlkLCBuID0gci53b3JkcygyKQogICAgICAgICAgICAgICAgICAgIGZvciBfIGluIHJhbmdlKG4pOgogICAgICAgICAgICAgICAgICAgICAgICBwcm9wLCBzaXplID0gci53b3JkcygyKQogICAgICAgICAgICAgICAgICAgICAgICBib2R5ID0gci50YWtlKHNpemUpCiAgICAgICAgICAgICAgICAgICAgICAgIGlmIHByb3AgPT0gMHgwODAwMTAxNToKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJlcXVpcmUoc2l6ZSA9PSA4IGFuZCBpaWQgbm90IGluIHBvcnRzLCAncG9ydCBpbmZvJykKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHBvcnRzW2lpZF0gPSBzdHJ1Y3QudW5wYWNrKCc8SUknLCBib2R5KQogICAgICAgICAgICBlbGlmIHBpZCA9PSAweDA4MDAxMDA0OgogICAgICAgICAgICAgICAgbGlua3MuZXh0ZW5kKHIud29yZHMoNCkgZm9yIF8gaW4gcmFuZ2UoY291bnQpKQogICAgICAgICAgICBlbGlmIHBpZCA9PSAweDA4MDAxMDAxOgogICAgICAgICAgICAgICAgZm9yIF8gaW4gcmFuZ2UoY291bnQpOgogICAgICAgICAgICAgICAgICAgIG93bmVyLCBuID0gci53b3JkcygyKQogICAgICAgICAgICAgICAgICAgIHJlcXVpcmUob3duZXIgPT0gc2csICdzdWJncmFwaCBwcm9wZXJ0eSBvd25lcicpCiAgICAgICAgICAgICAgICAgICAgZm9yIF8gaW4gcmFuZ2Uobik6CiAgICAgICAgICAgICAgICAgICAgICAgIF9wcm9wLCBzaXplID0gci53b3JkcygyKQogICAgICAgICAgICAgICAgICAgICAgICByLnRha2Uoc2l6ZSkKICAgICAgICAgICAgci5kb25lKCkKICAgIGZvciBfaWlkLCBfcGlkLCBkYXRhIGluIGNyb3NzOgogICAgICAgIHIgPSBSZWFkZXIoZGF0YSkKICAgICAgICBsaW5rcy5leHRlbmQoci53b3Jkcyg0KSBmb3IgXyBpbiByYW5nZShyLndvcmRzKClbMF0pKQogICAgICAgIHIuZG9uZSgpCiAgICByZXF1aXJlKHNldChwb3J0cykgPT0gc2V0KG1vZHVsZXMpLCAnbWlzc2luZyBtb2R1bGUgcG9ydCBpbmZvJykKICAgIHJlcXVpcmUobGVuKHNldChsaW5rcykpID09IGxlbihsaW5rcyksICdkdXBsaWNhdGUgY29ubmVjdGlvbicpCiAgICBkZWZlcnJlZCA9IFtsaW5rIGZvciBsaW5rIGluIGxpbmtzIGlmIGxpbmtbMF0gbm90IGluIG1vZHVsZXMgb3IgbGlua1syXSBub3QgaW4gbW9kdWxlc10KICAgIGZvciBzcmMsIG9wLCBkc3QsIGlwIGluIGxpbmtzOgogICAgICAgIGlmIChzcmMsIG9wLCBkc3QsIGlwKSBpbiBkZWZlcnJlZDoKICAgICAgICAgICAgY29udGludWUgICMgc3RvY2sgc2hhcmVkIGRldmljZSBTRyBhbHNvIGhhcyBob29rcyBpbnRvIGluYWN0aXZlIGdyYXBocwogICAgICAgIHJlcXVpcmUocG9ydHNbc3JjXVsxXSBhbmQgcG9ydHNbZHN0XVswXSBhbmQgb3AgYW5kIGlwIGFuZCBvcCAmIDEgYW5kIG5vdCBpcCAmIDEsCiAgICAgICAgICAgICAgICAnaW52YWxpZCBjb25uZWN0aW9uIHBvcnQgZGlyZWN0aW9uJykKICAgIHJldHVybiBtb2R1bGVzLCBsaW5rcywgZGVmZXJyZWQKCgpkZWYgYmFja2VuZChyZXNvdXJjZSwgbWl4ZXIpOgogICAgcmVxdWlyZShiJ1wwJyBub3QgaW4gcmVzb3VyY2UgYW5kIGInPCFFTlRJVFknIG5vdCBpbiByZXNvdXJjZSBhbmQgYic8IURPQ1RZUEUnIG5vdCBpbiByZXNvdXJjZSwgJ1hNTCBlbnRpdGllcy9lbmNvZGluZycpCiAgICB0cmVlID0gRVQuZnJvbXN0cmluZyhyZXNvdXJjZSkKICAgIHNwZWFrZXJzID0gW24gZm9yIG4gaW4gdHJlZS5pdGVyKCdvdXQtZGV2aWNlJykgaWYgbi5maW5kdGV4dCgnaWQnKSA9PSAnUEFMX0RFVklDRV9PVVRfU1BFQUtFUiddCiAgICByZXF1aXJlKGxlbihzcGVha2VycykgPT0gMSwgJ2FtYmlndW91cyBzcGVha2VyIGJhY2tlbmQnKQogICAgZGV2aWNlID0gc3BlYWtlcnNbMF0KICAgIGRlZiB2YWx1ZShuYW1lKToKICAgICAgICByZXR1cm4gZGV2aWNlLmZpbmR0ZXh0KG5hbWUpCiAgICByZXN1bHQgPSBkaWN0KHJhdGU9aW50KHZhbHVlKCdzYW1wbGVyYXRlJykpLCBiaXRzPWludCh2YWx1ZSgnYml0X3dpZHRoJykpLCBjaGFubmVscz1pbnQodmFsdWUoJ2NoYW5uZWxzJykpLAogICAgICAgICAgICAgICAgICBuYW1lPXZhbHVlKCdiYWNrX2VuZF9uYW1lJyksIHNhbXBsZV9mb3JtYXQ9dmFsdWUoJ3N1cHBvcnRlZF9iaXRfZm9ybWF0JykpCiAgICByZXF1aXJlKHJlc3VsdFsncmF0ZSddID09IDQ4MDAwIGFuZCByZXN1bHRbJ2JpdHMnXSA9PSAyNCBhbmQgcmVzdWx0WydjaGFubmVscyddID09IDQgYW5kCiAgICAgICAgICAgIHJlc3VsdFsnbmFtZSddID09ICdURE0tTFBBSUYtUlgtU0VDT05EQVJZJyBhbmQgcmVzdWx0WydzYW1wbGVfZm9ybWF0J10gPT0gJ1BBTF9BVURJT19GTVRfUENNX1MyNF9MRScsCiAgICAgICAgICAgICd1bmV4cGVjdGVkIHNwZWFrZXIgdHJhbnNwb3J0JykKICAgIHJlcXVpcmUoYidcMCcgbm90IGluIG1peGVyIGFuZCBiJzwhRU5USVRZJyBub3QgaW4gbWl4ZXIgYW5kIGInPCFET0NUWVBFJyBub3QgaW4gbWl4ZXIsICdYTUwgZW50aXRpZXMvZW5jb2RpbmcnKQogICAgcm9vdCA9IEVULmZyb21zdHJpbmcobWl4ZXIpCiAgICBjb250cm9scyA9IHt4LmF0dHJpYlsnbmFtZSddOiB4LmF0dHJpYlsndmFsdWUnXSBmb3IgeCBpbiByb290LmZpbmRhbGwoJ2N0bCcpfQogICAgcmVxdWlyZShsZW4oY29udHJvbHMpID09IGxlbihyb290LmZpbmRhbGwoJ2N0bCcpKSwgJ2R1cGxpY2F0ZSBtaXhlciBkZWZhdWx0cycpCiAgICBwYXRoID0gW3ggZm9yIHggaW4gcm9vdC5maW5kYWxsKCdwYXRoJykgaWYgeC5hdHRyaWIuZ2V0KCduYW1lJykgPT0gJ3NwZWFrZXInXQogICAgcmVxdWlyZShsZW4ocGF0aCkgPT0gMSwgJ3NwZWFrZXIgbWl4ZXIgcGF0aCcpCiAgICBhY3RpdmUgPSB7eC5hdHRyaWJbJ25hbWUnXTogeC5hdHRyaWJbJ3ZhbHVlJ10gZm9yIHggaW4gcGF0aFswXS5maW5kYWxsKCdjdGwnKX0KICAgIHJlcXVpcmUobGVuKGFjdGl2ZSkgPT0gbGVuKHBhdGhbMF0uZmluZGFsbCgnY3RsJykpLCAnZHVwbGljYXRlIGFjdGl2ZSBtaXhlciBjb250cm9sJykKICAgIGFtcHMgPSBbXQogICAgZm9yIG5hbWUgaW4gKCdUUkwnLCAnVExIJywgJ1RMTCcsICdCTEgnLCAnQkxMJywgJ0JSTCcpOgogICAgICAgIHJlcXVpcmUoY29udHJvbHNbbmFtZSArICcgRFNQMSBGaXJtd2FyZSddID09ICdQcm90ZWN0aW9uJyBhbmQKICAgICAgICAgICAgICAgIGNvbnRyb2xzW25hbWUgKyAnIERTUDEgUHJlbG9hZCBTd2l0Y2gnXSA9PSAnMScgYW5kCiAgICAgICAgICAgICAgICBjb250cm9sc1tuYW1lICsgJyBEU1AgUlgxIFNvdXJjZSddID09ICdBU1BSWDEnIGFuZAogICAgICAgICAgICAgICAgY29udHJvbHNbbmFtZSArICcgRFNQIFJYMiBTb3VyY2UnXSA9PSAnQVNQUlgyJyBhbmQKICAgICAgICAgICAgICAgIGFjdGl2ZVtuYW1lICsgJyBQQ00gU291cmNlJ10gPT0gJ0RTUCcsICdhbXBsaWZpZXIgRFNQIHJvdXRlJykKICAgICAgICBhbXBzLmFwcGVuZChkaWN0KG5hbWU9bmFtZSwgcngxPWludChjb250cm9sc1tuYW1lICsgJyBBU1BSWDEgU2xvdCBQb3NpdGlvbiddKSwKICAgICAgICAgICAgICAgICAgICAgICAgIHJ4Mj1pbnQoY29udHJvbHNbbmFtZSArICcgQVNQUlgyIFNsb3QgUG9zaXRpb24nXSksCiAgICAgICAgICAgICAgICAgICAgICAgICBnYWluPWludChjb250cm9sc1tuYW1lICsgJyBBbXAgR2FpbiddKSwKICAgICAgICAgICAgICAgICAgICAgICAgIGRlbHRhPWNvbnRyb2xzLmdldChuYW1lICsgJyBGYXN0IFVzZSBDYXNlIERlbHRhIEZpbGUnKSkpCiAgICAgICAgYW1wID0gYW1wc1stMV0KICAgICAgICBzZWxlY3RlZCA9IHsqKmNvbnRyb2xzLCAqKmFjdGl2ZX0KICAgICAgICAjIERlbHRhIFNlbGVjdCBpcyB0aGUgYWN0dWFsIHNoaXBwZWQgZHJpdmVyJ3MgY29uc3VtZXIuIFRoZSBvbGQgRmFzdAogICAgICAgICMgVXNlIENhc2UgdGV4dCBuYW1lcyBhcmUgcmVjb3JkZWQsIG5ldmVyIGludGVycHJldGVkIGFzIFdNRFIgaW5wdXRzLgogICAgICAgIHJlcXVpcmUoaW50KHNlbGVjdGVkLmdldChuYW1lICsgJyBEZWx0YSBTZWxlY3QnLCAnMCcpKSA9PSAwLCAnbm9uemVybyBEZWx0YSBTZWxlY3QgbmVlZHMgcGlubmVkIGNvZWZmaWNpZW50cycpCiAgICAgICAgcmVxdWlyZShzZWxlY3RlZC5nZXQobmFtZSArICcgRFJFIFN3aXRjaCcpID09ICcwJyBhbmQKICAgICAgICAgICAgICAgIHNlbGVjdGVkLmdldChuYW1lICsgJyBQQ00gU29mdCBSYW1wJykgPT0gJzRtcycgYW5kCiAgICAgICAgICAgICAgICBzZWxlY3RlZC5nZXQobmFtZSArICcgQVNQVFggUmVmJykgPT0gJ1JlZicgYW5kCiAgICAgICAgICAgICAgICBzZWxlY3RlZC5nZXQobmFtZSArICcgQ2hhbm5lbCBTd2FwJykgPT0gJ09mZicsICd1bnN1cHBvcnRlZCBhbXAgcnVudGltZSBwb2xpY3knKQogICAgICAgIHNvdXJjZV9jb2RlcyA9IHsnWmVybyc6IDAsICdEU1AnOiAweDM2fQogICAgICAgIGFtcFsndHhfc291cmNlcyddID0gW3NvdXJjZV9jb2Rlc1tzZWxlY3RlZFtuYW1lICsgZicgQVNQIFRYe2l9IFNvdXJjZSddXSBmb3IgaSBpbiByYW5nZSgxLCA1KV0KICAgICAgICBhbXBbJ3R4X3Nsb3RzJ10gPSBbaW50KHNlbGVjdGVkW25hbWUgKyBmJyBBU1BUWHtpfSBTbG90IFBvc2l0aW9uJ10pIGZvciBpIGluIHJhbmdlKDEsIDUpXQogICAgICAgIHJlcXVpcmUoYWxsKDAgPD0gcyA8PSA3IGZvciBzIGluIGFtcFsndHhfc2xvdHMnXSksICdhbXAgVFggc2xvdCcpCiAgICAgICAgYW1wWyd0eF9tYXNrJ10gPSBzdW0oMSA8PCBpIGZvciBpLCBzb3VyY2UgaW4gZW51bWVyYXRlKGFtcFsndHhfc291cmNlcyddKSBpZiBzb3VyY2UpCiAgICAgICAgYW1wWydub2lzZV9nYXRlJ10gPSBpbnQoc2VsZWN0ZWRbbmFtZSArICcgTm9pc2UgR2F0ZSddKQogICAgICAgIGFtcFsnZHJlJ10gPSAwCiAgICAgICAgcmVxdWlyZShhbXBbJ25vaXNlX2dhdGUnXSA9PSAxNjI0NSwgJ2FtcCBzcGVha2VyIG5vaXNlIGdhdGUnKQogICAgcmVxdWlyZShbKHhbJ3J4MSddLCB4WydyeDInXSkgZm9yIHggaW4gYW1wc10gPT0gWygwLDQpLCgyLDYpLCgyLDYpLCgzLDcpLCgzLDcpLCgxLDUpXSwgJ3Nsb3QgZGlzdHJpYnV0aW9uJykKICAgIHJlcXVpcmUoYWxsKHhbJ2dhaW4nXSA9PSAxOCBmb3IgeCBpbiBhbXBzKSwgJ3Vuc3VwcG9ydGVkIGFtcGxpZmllciBnYWluJykKICAgIHJlcXVpcmUoW3hbJ3R4X21hc2snXSBmb3IgeCBpbiBhbXBzXSA9PSBbMCwgMSwgMSwgMSwgMCwgMV0gYW5kCiAgICAgICAgICAgIFt4Wyd0eF9zbG90cyddWzBdIGZvciB4IGluIGFtcHNdID09IFswLCAxLCAwLCAzLCAwLCAyXSwgJ2FtcCByZWZlcmVuY2UgZGlzdHJpYnV0aW9uJykKICAgIHJlc3VsdFsnYW1wcyddID0gYW1wcwogICAgcmV0dXJuIHJlc3VsdAoKCmRlZiB0ZG1fY29uZmlnKGRhdGEpOgogICAgIiIicGFyYW1faWRfdGRtX2ludGZfY2ZnX3QsIHBhY2tlZCwgZnJvbSB0aGUgcGlubmVkIHBjbV90ZG1fYXBpLmguIiIiCiAgICByZXF1aXJlKGxlbihkYXRhKSA9PSAyOCwgJ1RETSBwYXlsb2FkIHNpemUnKQogICAgbmFtZXMgPSAoJ2xwYWlmJywgJ2ludGVyZmFjZScsICdzeW5jX3NvdXJjZScsICdkYXRhX291dHB1dF9lbmFibGUnLAogICAgICAgICAgICAgJ3Nsb3RfbWFzaycsICdzbG90cycsICdzbG90X3dpZHRoJywgJ3N5bmNfbW9kZScsICdpbnZlcnRfc3luYycsCiAgICAgICAgICAgICAnZGF0YV9kZWxheScsICdyZXNlcnZlZCcpCiAgICByZXN1bHQgPSBkaWN0KHppcChuYW1lcywgc3RydWN0LnVucGFjaygnPElJSEhJSEhISEhIJywgZGF0YSkpKQogICAgZXhwZWN0ZWQgPSAoMCwgMSwgMSwgMSwgMTUsIDQsIDMyLCAwLCAwLCAxLCAwKQogICAgcmVxdWlyZSh0dXBsZShyZXN1bHQudmFsdWVzKCkpID09IGV4cGVjdGVkLCAndW5zdXBwb3J0ZWQgb3JpZ2luYWwgVERNIGNvbmZpZ3VyYXRpb24nKQogICAgcmVzdWx0WydiaXRfY2xvY2tfaHonXSA9IDQ4MDAwICogcmVzdWx0WydzbG90cyddICogcmVzdWx0WydzbG90X3dpZHRoJ10KICAgIHJldHVybiByZXN1bHQKCgpkZWYgcm91dGVfYm91bmRhcmllcyhtb2R1bGVzLCBsaW5rcywgZGVmZXJyZWQsIGNhbGlicmF0aW9uLCBkYXApOgogICAgIiIiQ2xvc2UgdGhlIHNlbGVjdGVkIHJvdXRlLCB3aXRob3V0IGltcG9ydGluZyB1bnJlbGF0ZWQgZWNoby92b2ljZSBncmFwaHMuCgogICAgQWxsIG9taXR0ZWQgbGlua3MgbXVzdCBiZSBvdXRnb2luZyBmYW5vdXRzLiBBbiBleHRlcm5hbCBzb3VyY2UgaXMgYSByZWFsCiAgICBkZXBlbmRlbmN5LCBuZXZlciBhbiBvcHRpb25hbCBob29rLiBFdmVyeSByZXRhaW5lZCBlZGdlIGhhcyBsb2NhbCBvd25lcnMuCiAgICAiIiIKICAgIGZvciBzcmMsIF9vcCwgZHN0LCBfaXAgaW4gZGVmZXJyZWQ6CiAgICAgICAgcmVxdWlyZShzcmMgaW4gbW9kdWxlcyBhbmQgZHN0IG5vdCBpbiBtb2R1bGVzLCAnZXh0ZXJuYWwgaW5wdXQgZGVwZW5kZW5jeScpCiAgICBhY3RpdmUgPSBbeCBmb3IgeCBpbiBsaW5rcyBpZiB4IG5vdCBpbiBkZWZlcnJlZF0KICAgIHJlcXVpcmUobW9kdWxlcy5nZXQoMHg0NDMzLCB7fSkuZ2V0KCdtaWQnKSA9PSAweDA3MDAxMDBlLCAnc3RvY2sgVERNIHNpbmsnKQogICAgZGVmIHJlYWNoYWJsZShzdGFydCwgc2tpcD1Ob25lKToKICAgICAgICBzZWVuLCB0b2RvID0gc2V0KCksIFtzdGFydF0KICAgICAgICB3aGlsZSB0b2RvOgogICAgICAgICAgICBpaWQgPSB0b2RvLnBvcCgpCiAgICAgICAgICAgIGlmIGlpZCA9PSBza2lwIG9yIGlpZCBpbiBzZWVuOgogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgc2Vlbi5hZGQoaWlkKQogICAgICAgICAgICB0b2RvLmV4dGVuZCh4WzJdIGZvciB4IGluIGFjdGl2ZSBpZiB4WzBdID09IGlpZCkKICAgICAgICByZXR1cm4gc2VlbgogICAgcmVxdWlyZShkYXAgaW4gcmVhY2hhYmxlKDB4NDAwMSkgYW5kIDB4NDQzMyBpbiByZWFjaGFibGUoZGFwKSwgJ2Rpc2Nvbm5lY3RlZCBEQVAgcm91dGUnKQogICAgcmVxdWlyZSgweDQ0MzMgbm90IGluIHJlYWNoYWJsZSgweDQwMDEsIGRhcCksICd1bnByb3RlY3RlZCBEQVAgYnlwYXNzJykKICAgIHBhcmFtcyA9IHsoaWlkLCBwaWQpOiBkYXRhIGZvciBpdGVtcyBpbiBjYWxpYnJhdGlvbi52YWx1ZXMoKSBmb3IgaWlkLCBwaWQsIGRhdGEgaW4gaXRlbXN9CiAgICByZXF1aXJlKHBhcmFtcy5nZXQoKDB4NDQzMywgMHgwODAwMTAxNykpID09IHN0cnVjdC5wYWNrKCc8SUhISScsIDQ4MDAwLCAyNCwgNCwgMSksICdURE0gaGFyZHdhcmUgbWVkaWEgZm9ybWF0JykKICAgICMgUGh5c2ljYWwgbGFuZSAxLCBub3QgYSBzZWNvbmQgc2V0IG9mIGZvdXIgcHJvZ3JhbW1lIGNoYW5uZWxzLgogICAgcmVxdWlyZShwYXJhbXMuZ2V0KCgweDQ0MzMsIDB4MDgwMDEwNmEpKSA9PSBzdHJ1Y3QucGFjaygnPEhIJywgMiwgMCksICdURE0gbGFuZSBjb25maWd1cmF0aW9uJykKICAgIHJlcXVpcmUocGFyYW1zLmdldCgoMHg0NDMzLCAweDA4MDAxMTNjKSkgPT0gc3RydWN0LnBhY2soJzw0SScsIDAsIDAsIDQsIDApLCAnVERNIGNsb2NrIGNvbmZpZ3VyYXRpb24nKQogICAgcmVxdWlyZShwYXJhbXMuZ2V0KCgweDQ0NzQsIDB4MDgwMDEwMjQpKSA9PSBzdHJ1Y3QucGFjaygnPElISDRIJywgNDgwMDAsIDI0LCA0LCAxLCAyLCA0LCA1KSwgJ2JhY2tlbmQgTUZDIG1lZGlhIGZvcm1hdCcpCiAgICByZXR1cm4gZGljdChzb3VyY2U9MHg0MDAxLCBkYXA9ZGFwLCBzaW5rPTB4NDQzMywgbGFuZV9tYXNrPTIsCiAgICAgICAgICAgICAgICByYXRlPTQ4MDAwLCBiaXRzPTI0LCBjaGFubmVscz00LCBjaGFubmVsX21hcD1bMSwgMiwgNCwgNV0sCiAgICAgICAgICAgICAgICBpbnRlcm5hbF9tZWRpYT0naW5oZXJpdGVkOyBuZWdvdGlhdGVkIGJ5IEFEU1AgR1JBUEhfUFJFUEFSRScsCiAgICAgICAgICAgICAgICBvbWl0dGVkX291dGdvaW5nX2Zhbm91dHM9bGVuKGRlZmVycmVkKSkKCgojIEhBTCBhcHBsaWVzIHN5c3RlbSB2b2x1bWUgYXR0ZW51YXRpb24gYmVmb3JlIEFEU1AvREFQIHdpdGhvdXQgZHluYW1pYyBwcmVnYWluCiMgc3luYyAocHJlZz0wKS4gU3RvY2sgQUNEQiBkZWZhdWx0IENLViBsZWF2ZXMgRG9sYnkgVm9sdW1lIExldmVsZXIsIE1lZGlhCiMgSW50ZWxsaWdlbmNlIHN0ZWVyaW5nIGFuZCBEaWFsb2d1ZSBFbmhhbmNlciBlbmFibGVkLCBjYXVzaW5nIGF1dG9tYXRpYyBnYWluCiMgcHVtcGluZyB3aGlsZSB0aGUgc3lzdGVtIHZvbHVtZSBzbGlkZXIgaXMgdW5jaGFuZ2VkLiBaZXJvIHRoZXNlIHNldmVuIDQtYnl0ZQojIERBUCBwYXJhbWV0ZXJzIChtYXRjaGluZyBYaWFvbWkgb2RtX2EgZGF4LWRlZmF1bHQueG1sIE11c2ljIHNwZWFrZXIgcG9saWN5KQojIHdoaWxlIHByZXNlcnZpbmcgc3RhdGljIHNwZWFrZXIgdHVuaW5nIChhb29uL2dlb24vdmJvbi9hcm9uKSwgVERNIGFuZCBzaXgtYW1wCiMgcHJvdGVjdGlvbi4gRXZlcnkgUElEIG11c3QgZXhpc3QgYXMgYSA0LWJ5dGUgcGFyYW1ldGVyIGluIHRoZSBzdG9jayBBQ0RCLgpEQVBfU1RBQkxFX1ZPTFVNRV9PVkVSUklERVMgPSB7CiAgICAweDEwNzM4OiAwLCAgIyBkZW9uOiBkaWFsb2ctZW5oYW5jZXItZW5hYmxlIC0+IDAKICAgIDB4MTA3M2M6IDAsICAjIGR2bGU6IHZvbHVtZS1sZXZlbGVyLWVuYWJsZSAtPiAwCiAgICAweDEwNzNkOiAwLCAgIyBkdmxhOiB2b2x1bWUtbGV2ZWxlci1hbW91bnQgLT4gMAogICAgMHgxMDhlNTogMCwgICMgbWllZTogbWktaWVxLXN0ZWVyaW5nLWVuYWJsZSAtPiAwCiAgICAweDEwOGU2OiAwLCAgIyBtZGxlOiBtaS1kdi1sZXZlbGVyLXN0ZWVyaW5nLWVuYWJsZSAtPiAwCiAgICAweDEwOGU3OiAwLCAgIyBtZGVlOiBtaS1kaWFsb2ctZW5oYW5jZXItc3RlZXJpbmctZW5hYmxlIC0+IDAKICAgIDB4MTA4ZTg6IDAsICAjIG1zY2U6IG1pLXN1cnJvdW5kLWNvbXByZXNzb3Itc3RlZXJpbmctZW5hYmxlIC0+IDAKfQoKCmRlZiBhcHBseV9kYXBfb3ZlcnJpZGUocGlkLCBkYXRhLCBhcHBsaWVkKToKICAgIGlmIHBpZCBub3QgaW4gREFQX1NUQUJMRV9WT0xVTUVfT1ZFUlJJREVTOgogICAgICAgIHJldHVybiBkYXRhCiAgICByZXF1aXJlKGxlbihkYXRhKSA9PSA0LCAndW5leHBlY3RlZCBEQVAgb3ZlcnJpZGUgcGFyYW1ldGVyIHNpemUnKQogICAgcHJldmlvdXMgPSBzdHJ1Y3QudW5wYWNrKCc8aScsIGRhdGEpWzBdCiAgICB0YXJnZXQgPSBEQVBfU1RBQkxFX1ZPTFVNRV9PVkVSUklERVNbcGlkXQogICAgYXBwbGllZFtoZXgocGlkKV0gPSBkaWN0KHN0b2NrPXByZXZpb3VzLCBhcHBsaWVkPXRhcmdldCkKICAgIHJldHVybiBzdHJ1Y3QucGFjaygnPGknLCB0YXJnZXQpCgoKZGVmIG1ha2VfcGxhbihhY2RiLCBrZXlzKToKICAgIGRiID0gQWNkYihhY2RiKQogICAgbWF0Y2hlcyA9IFsoZCwgcCkgZm9yIGssIGQsIHAgaW4gZGIuZ3JhcGhzKCkgaWYgayA9PSBrZXlzXQogICAgcmVxdWlyZShsZW4obWF0Y2hlcykgPT0gMSwgJ2dyYXBoIHNlbGVjdGlvbiBtdXN0IG1hdGNoIGV4YWN0bHkgb25lIGZ1bGwgR0tWJykKICAgIGRlcCwgcHJvcCA9IG1hdGNoZXNbMF0KICAgIGRlcHMsIG9yZGVyID0gZGIuZGVwZW5kZW5jaWVzKGRlcCkKICAgIHByb3BzID0gZGIucHJvcGVydGllcyhwcm9wLCBkZXBzKQogICAgY3Jvc3MgPSBkYi5jb25uZWN0aW9ucyhkZXBzKQogICAgbW9kdWxlcywgbGlua3MsIGRlZmVycmVkID0gZ3JhcGhfaW52ZW50b3J5KHByb3BzLCBjcm9zcykKICAgIG93bmVycyA9IGRiLm93bmVycygpCiAgICBmb3IgaWlkLCBtb2R1bGUgaW4gbW9kdWxlcy5pdGVtcygpOgogICAgICAgIHJlcXVpcmUob3duZXJzLmdldChpaWQpID09IGRpY3Qoc2c9bW9kdWxlWydzZyddLCBtaWQ9bW9kdWxlWydtaWQnXSwgZG9tYWluPTIpLCAnU0dJVCBncmFwaCBtaXNtYXRjaCcpCiAgICBmb3Igc3JjLCBfb3AsIGRzdCwgX2lwIGluIGRlZmVycmVkOgogICAgICAgIHJlcXVpcmUoKHNyYyBpbiBtb2R1bGVzKSAhPSAoZHN0IGluIG1vZHVsZXMpLCAnY29ubmVjdGlvbiBoYXMgbm8gc2VsZWN0ZWQgZW5kcG9pbnQnKQogICAgICAgIG90aGVyID0gZHN0IGlmIHNyYyBpbiBtb2R1bGVzIGVsc2Ugc3JjCiAgICAgICAgcmVxdWlyZShvdGhlciBpbiBvd25lcnMgYW5kIG93bmVyc1tvdGhlcl1bJ3NnJ10gbm90IGluIGRlcHMgYW5kIG93bmVyc1tvdGhlcl1bJ2RvbWFpbiddID09IDIsCiAgICAgICAgICAgICAgICAndW5yZXNvbHZlZCBleHRlcm5hbCBjb25uZWN0aW9uIG93bmVyJykKICAgIGNhbGlicmF0aW9uID0gZGIuY2FsaWJyYXRpb24oZGVwcykKICAgIGRhcCA9IFtpaWQgZm9yIGlpZCwgbSBpbiBtb2R1bGVzLml0ZW1zKCkgaWYgbVsnbWlkJ10gPT0gMHgxMDAxMDhkYl0KICAgIHJlcXVpcmUobGVuKGRhcCkgPT0gMSwgJ0RBUCBpbnN0YW5jZSBtdXN0IGJlIHVuaXF1ZScpCiAgICBib3VuZGFyaWVzID0gcm91dGVfYm91bmRhcmllcyhtb2R1bGVzLCBsaW5rcywgZGVmZXJyZWQsIGNhbGlicmF0aW9uLCBkYXBbMF0pCiAgICAjIFByZXNlcnZlIHRoZSBzdG9jayBpZGVudGl0aWVzIGFzIG9uZSBpc29sYXRlZCBjb21wbGV0ZSBncmFwaC4gVGhlc2UgSURzIG1heQogICAgIyBub3QgY29leGlzdCB3aXRoIGFub3RoZXIgc3RvY2sgZ3JhcGg7IG9ubHkgZXhwbGljaXRseSBhdWRpdGVkIGR5bmFtaWMtZ2FpbgogICAgIyBEQVAgc3dpdGNoZXMgYXJlIG92ZXJyaWRkZW4gYWJvdmUsIG5ldmVyIG9wYXF1ZSB0dW5pbmcgdGFibGVzLgogICAgZGVmIGFjdGl2ZV9wYXJhbWV0ZXIocCk6CiAgICAgICAgaWlkLCBwaWQsIGJvZHkgPSBwCiAgICAgICAgaWYgcGlkID09IDB4MDgwMDEwMDQ6CiAgICAgICAgICAgIHIgPSBSZWFkZXIoYm9keSkKICAgICAgICAgICAgY29ubmVjdGlvbnMgPSBbci53b3Jkcyg0KSBmb3IgXyBpbiByYW5nZShyLndvcmRzKClbMF0pXQogICAgICAgICAgICByLmRvbmUoKQogICAgICAgICAgICBjb25uZWN0aW9ucyA9IFt4IGZvciB4IGluIGNvbm5lY3Rpb25zIGlmIHggbm90IGluIGRlZmVycmVkXQogICAgICAgICAgICBpZiBub3QgY29ubmVjdGlvbnM6CiAgICAgICAgICAgICAgICByZXR1cm4gYicnCiAgICAgICAgICAgIGJvZHkgPSBzdHJ1Y3QucGFjaygnPEknLCBsZW4oY29ubmVjdGlvbnMpKSArIGInJy5qb2luKHN0cnVjdC5wYWNrKCc8NEknLCAqeCkgZm9yIHggaW4gY29ubmVjdGlvbnMpCiAgICAgICAgcmV0dXJuIGFwbShpaWQsIHBpZCwgYm9keSkKICAgIG9wZW5fZGF0YSA9IGInJy5qb2luKGFjdGl2ZV9wYXJhbWV0ZXIocCkgZm9yIHNnIGluIG9yZGVyIGZvciBwIGluIHByb3BzW3NnXVsncGFyYW1zJ10pICsgYicnLmpvaW4oYWN0aXZlX3BhcmFtZXRlcihwKSBmb3IgcCBpbiBjcm9zcykKICAgIHBhcmFtcywgZW5hYmxlLCBkYXBfb3ZlcnJpZGVzID0gW10sIE5vbmUsIHt9CiAgICBmb3Igc2cgaW4gb3JkZXI6CiAgICAgICAgc2VlbiA9IHNldCgpCiAgICAgICAgZm9yIGlpZCwgcGlkLCBkYXRhIGluIGNhbGlicmF0aW9uW3NnXToKICAgICAgICAgICAgcmVxdWlyZShpaWQgaW4gbW9kdWxlcyBhbmQgbW9kdWxlc1tpaWRdWydzZyddID09IHNnLCAnY2FsaWJyYXRpb24gaW5zdGFuY2Uvb3duZXInKQogICAgICAgICAgICByZXF1aXJlKChpaWQsIHBpZCkgbm90IGluIHNlZW4sICdkdXBsaWNhdGUgY2FsaWJyYXRpb24gcGFyYW1ldGVyJykKICAgICAgICAgICAgc2Vlbi5hZGQoKGlpZCwgcGlkKSkKICAgICAgICAgICAgaWYgaWlkID09IGRhcFswXToKICAgICAgICAgICAgICAgIGRhdGEgPSBhcHBseV9kYXBfb3ZlcnJpZGUocGlkLCBkYXRhLCBkYXBfb3ZlcnJpZGVzKQogICAgICAgICAgICBibG9jayA9IGFwbShpaWQsIHBpZCwgZGF0YSkKICAgICAgICAgICAgaWYgaWlkID09IGRhcFswXSBhbmQgcGlkID09IDB4MTA5MDQ6CiAgICAgICAgICAgICAgICByZXF1aXJlKGRhdGEgPT0gc3RydWN0LnBhY2soJzxJJywgMSksICd1bmV4cGVjdGVkIGRlZmF1bHQgREFQIGVuYWJsZScpCiAgICAgICAgICAgICAgICBlbmFibGUgPSBibG9jawogICAgICAgICAgICBlbHNlOgogICAgICAgICAgICAgICAgcGFyYW1zLmFwcGVuZChibG9jaykKICAgIHJlcXVpcmUoZW5hYmxlIGlzIG5vdCBOb25lLCAnbWlzc2luZyBkZWZhdWx0IERBUCBwb2xpY3knKQogICAgcmVxdWlyZShsZW4oZGFwX292ZXJyaWRlcykgPT0gbGVuKERBUF9TVEFCTEVfVk9MVU1FX09WRVJSSURFUyksICdtaXNzaW5nIGV4cGVjdGVkIERBUCBvdmVycmlkZSBQSUQnKQogICAgdGRtID0gZGIudGFnZ2VkKDB4YjAwMDAwMDIsIDB4YzAwMDAwMDQsIHsweGE5MDAwMDAwOiA0fSkKICAgIHJlcXVpcmUobGVuKHRkbSkgPT0gMSBhbmQgdGRtWzBdWzoyXSA9PSAoMHg0NDMzLCAweDA4MDAxMDFiKSwgJ1RETSBlbmRwb2ludCBpZGVudGl0eScpCiAgICB0cmFuc3BvcnQgPSB0ZG1fY29uZmlnKHRkbVswXVsyXSkKICAgIHBhcmFtcy5hcHBlbmQoYXBtKCp0ZG1bMF0pKQogICAgcmV0dXJuIGRpY3Qoa2V5cz1rZXlzLCBkZXBlbmRlbmNpZXM9ZGVwcywgb3JkZXI9b3JkZXIsIHByb3BlcnRpZXM9cHJvcHMsIG1vZHVsZXM9bW9kdWxlcywKICAgICAgICAgICAgICAgIG93bmVycz1vd25lcnMsIGxpbmtzPWxpbmtzLCBkZWZlcnJlZF9jb25uZWN0aW9ucz1kZWZlcnJlZCwgZGFwX2lpZD1kYXBbMF0sCiAgICAgICAgICAgICAgICBkYXBfb3ZlcnJpZGVzPWRhcF9vdmVycmlkZXMsIG9wZW49b3Blbl9kYXRhLCBjYWxpYnJhdGlvbj1wYXJhbXMsIGVuYWJsZT1lbmFibGUsCiAgICAgICAgICAgICAgICB0ZG09dHJhbnNwb3J0LCBib3VuZGFyaWVzPWJvdW5kYXJpZXMpCg==
+#!/usr/bin/env python3
+"""Checked stock ACDB import. No device I/O, downloads or proprietary source data.
+
+Schema references: AudioReach graphservices 7e4e1dc2 (BuildSubgraphDataRsp,
+AcdbGetSubgraphConnectionData, AcdbFindModuleCKV) and engine d416046c.
+Input bytes remain local; APM headers are generated rather than copying the
+ACDB's 12-byte storage headers. Every offset is relative to its owning chunk.
+"""
+import hashlib
+import struct
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+
+class Invalid(ValueError):
+    pass
+
+
+def require(condition, message):
+    if not condition:
+        raise Invalid(message)
+
+
+class Reader:
+    def __init__(self, data):
+        self.data, self.pos = data, 0
+
+    def take(self, size):
+        require(0 <= size <= len(self.data) - self.pos, 'truncated record')
+        data = self.data[self.pos:self.pos + size]
+        self.pos += size
+        return data
+
+    def words(self, count=1):
+        require(0 <= count <= 65536, 'excessive count')
+        return struct.unpack('<' + 'I' * count, self.take(4 * count))
+
+    def done(self):
+        require(self.pos == len(self.data), 'unconsumed bytes')
+
+
+def sha(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def apm(iid, pid, data):
+    require(iid and pid and data, 'invalid APM parameter')
+    return struct.pack('<4I', iid, pid, len(data), 0) + data + bytes(-len(data) % 8)
+
+
+class Acdb:
+    def __init__(self, data):
+        require(12 <= len(data) <= 16 * 1024 * 1024, 'ACDB size')
+        r = Reader(data)
+        require(r.take(4) == b'ACDB', 'ACDB magic')
+        self.version, size = r.words(2)
+        require(size == len(data) - 12, 'ACDB envelope size')
+        self.chunks = {}
+        while r.pos < len(data):
+            tag, size = r.take(4), r.words()[0]
+            require(tag not in self.chunks, 'duplicate chunk')
+            self.chunks[tag] = r.take(size)
+        r.done()
+
+    def at(self, tag, offset=0):
+        require(tag in self.chunks, 'missing ' + repr(tag))
+        chunk = self.chunks[tag]
+        require(0 <= offset < len(chunk), 'chunk offset ' + repr(tag))
+        return Reader(chunk[offset:])
+
+    def rows(self, tag, offset, stride):
+        r = self.at(tag, offset)
+        count, = r.words()
+        require(count <= 65536, 'table count')
+        return [r.words(stride) for _ in range(count)]
+
+    def pool(self, offset):
+        r = self.at(b'POOL', offset)
+        return r.take(r.words()[0])
+
+    def graphs(self):
+        r, graphs = self.at(b'GKVT'), []
+        count, = r.words()
+        require(count <= 65536, 'graph table count')
+        for _ in range(count):
+            nk, entries = r.words(2)
+            require(0 < nk <= 32 and entries <= 65536, 'graph key count')
+            for _ in range(entries):
+                keys, offset = r.words(nk), r.words()[0]
+                require(len(set(keys)) == nk, 'duplicate graph key')
+                lut = self.at(b'GKVL', offset)
+                key_count, rows = lut.words(2)
+                require(key_count == nk and rows <= 65536, 'graph LUT')
+                for _ in range(rows):
+                    values, dep, prop = lut.words(nk), *lut.words(2)
+                    require(len(graphs) < 65536, 'total graph row count')
+                    graphs.append((dict(zip(keys, values)), dep, prop))
+        r.done()
+        return graphs
+
+    def owners(self):
+        r, result = self.at(b'SGIT'), {}
+        count, = r.words()
+        require(count <= 65536, 'SGIT count')
+        for _ in range(count):
+            sg, processors, size = r.words(3)
+            require(0 < processors <= 8, 'SGIT processor count')
+            entry = Reader(r.take(size))
+            for _ in range(processors):
+                domain, modules = entry.words(2)
+                for _ in range(modules):
+                    mid, iid = entry.words(2)
+                    require(iid and mid and iid not in result, 'SGIT duplicate instance')
+                    result[iid] = dict(sg=sg, mid=mid, domain=domain)
+            entry.done()
+        r.done()
+        return result
+
+    def tagged(self, sg, tag, keys):
+        key_rows = [off for t, off in self.rows(b'MTKL', 0, 2) if t == tag]
+        require(len(key_rows) == 1, 'tag key definition')
+        k = Reader(self.pool(key_rows[0]))
+        ids = k.words(k.words()[0])
+        k.done()
+        require(0 < len(ids) <= 32 and tuple(sorted(keys)) == ids, 'full TKV required')
+        offsets = [off for s, t, off in self.rows(b'MTKT', 0, 3) if s == sg and t == tag]
+        require(len(offsets) == 1, 'tag lookup identity')
+        r = self.at(b'MTLU', offsets[0])
+        nk, count = r.words(2)
+        require(nk == len(ids) and count <= 65536, 'tag LUT count')
+        matches = []
+        for _ in range(count):
+            values, definition, offsets = r.words(nk), *r.words(2)
+            if values == tuple(keys[x] for x in ids):
+                defs, dots = self.rows(b'MTDE', definition, 2), self.rows(b'MTDO', offsets, 1)
+                require(len(defs) == len(dots), 'tag DEF/DOT count')
+                matches.append([(iid, pid, self.pool(off)) for (iid, pid), (off,) in zip(defs, dots)])
+        require(len(matches) == 1, 'TKV must match exactly one entry')
+        return matches[0]
+
+    def dependencies(self, offset):
+        r, deps = Reader(self.pool(offset)), {}
+        count, = r.words()
+        require(0 < count <= 32, 'subgraph count')
+        for _ in range(count):
+            sg, n = r.words(2)
+            require(sg and sg not in deps and n <= count, 'subgraph dependency')
+            deps[sg] = list(r.words(n))
+            require(len(set(deps[sg])) == n, 'duplicate dependency')
+        r.done()
+        order, visiting = [], set()
+
+        def visit(sg):
+            require(sg in deps, 'missing dependent subgraph')
+            require(sg not in visiting, 'dependency cycle')
+            if sg in order:
+                return
+            visiting.add(sg)
+            for dep in deps[sg]:
+                visit(dep)
+            visiting.remove(sg)
+            order.append(sg)
+
+        for sg in deps:
+            visit(sg)
+        return deps, order
+
+    def properties(self, offset, deps):
+        r, result = Reader(self.pool(offset)), {}
+        count, = r.words()
+        require(count == len(deps), 'property subgraph count')
+        for _ in range(count):
+            sg, size = r.words(2)
+            require(sg in deps and sg not in result, 'property subgraph identity')
+            entry = Reader(r.take(size))
+            driver = entry.take(entry.words()[0])
+            spf = Reader(entry.take(entry.words()[0]))
+            entry.done()
+            params = []
+            while spf.pos < len(spf.data):
+                iid, pid, n = spf.words(3)
+                body = spf.take(n)
+                require(not any(spf.take(-n % 8)), 'nonzero storage padding')
+                require(iid == 1 and pid in range(0x08001000, 0x08001005), 'unsupported graph property')
+                require(pid not in [p[1] for p in params], 'duplicate graph property')
+                apm(iid, pid, body)  # validate size before allowing a plan
+                params.append((iid, pid, body))
+            spf.done()
+            result[sg] = dict(driver_sha256=sha(driver), driver_bytes=len(driver), params=params)
+        r.done()
+        return result
+
+    def connections(self, deps):
+        result = []
+        for src, dst, definition, offsets in self.rows(b'SCLU', 0, 4):
+            if src in deps and dst in deps:
+                defs, dots = self.rows(b'SCDE', definition, 2), self.rows(b'SCDO', offsets, 1)
+                require(len(defs) == len(dots), 'connection DEF/DOT mismatch')
+                for (iid, pid), (offset,) in zip(defs, dots):
+                    require(iid == 1 and pid == 0x08001004, 'unsupported cross-subgraph parameter')
+                    result.append((iid, pid, self.pool(offset)))
+        return result
+
+    def calibration(self, deps):
+        r, defaults = self.at(b'CSLU'), {}
+        count, = r.words()
+        require(count <= 65536, 'calibration SG count')
+        for _ in range(count):
+            sg, entries = r.words(2)
+            require(entries <= 65536, 'calibration key count')
+            for _ in range(entries):
+                keys, lut = r.words(2)
+                if sg not in deps:
+                    continue
+                key_ids = self.at(b'CAKT', keys)
+                nk, = key_ids.words()
+                key_ids.words(nk)
+                l = self.at(b'CDLU', lut)
+                nk2, rows = l.words(2)
+                require(nk == nk2 and nk <= 32 and rows <= 65536, 'calibration LUT')
+                for _ in range(rows):
+                    l.words(nk)
+                    definition, offsets, _dot2 = l.words(3)
+                    if nk:
+                        continue  # keyed overrides require explicit selection, never row zero
+                    require(sg not in defaults, 'ambiguous default CKV')
+                    defs, dots = self.rows(b'CDDE', definition, 2), self.rows(b'CDDO', offsets, 1)
+                    require(len(defs) == len(dots), 'calibration DEF/DOT mismatch')
+                    defaults[sg] = [(iid, pid, self.pool(off)) for (iid, pid), (off,) in zip(defs, dots)]
+        r.done()
+        require(set(defaults) == set(deps), 'missing default CKV')
+        return defaults
+
+
+def graph_inventory(properties, cross):
+    modules, containers, links, ports = {}, {}, [], {}
+    for sg, entry in properties.items():
+        for _iid, pid, data in entry['params']:
+            r = Reader(data)
+            count, = r.words()
+            if pid == 0x08001002:
+                for _ in range(count):
+                    owner, container, n = r.words(3)
+                    require(owner == sg and container in containers, 'module owner/container')
+                    for _ in range(n):
+                        mid, iid = r.words(2)
+                        require(mid and iid and iid not in modules, 'module identity collision')
+                        modules[iid] = dict(mid=mid, sg=sg, container=container)
+            elif pid == 0x08001000:
+                for _ in range(count):
+                    container, n = r.words(2)
+                    props = []
+                    for _ in range(n):
+                        prop, size = r.words(2)
+                        props.append((prop, r.take(size)))
+                    require(container not in containers, 'duplicate container')
+                    containers[container] = props
+            elif pid == 0x08001003:
+                for _ in range(count):
+                    iid, n = r.words(2)
+                    for _ in range(n):
+                        prop, size = r.words(2)
+                        body = r.take(size)
+                        if prop == 0x08001015:
+                            require(size == 8 and iid not in ports, 'port info')
+                            ports[iid] = struct.unpack('<II', body)
+            elif pid == 0x08001004:
+                links.extend(r.words(4) for _ in range(count))
+            elif pid == 0x08001001:
+                for _ in range(count):
+                    owner, n = r.words(2)
+                    require(owner == sg, 'subgraph property owner')
+                    for _ in range(n):
+                        _prop, size = r.words(2)
+                        r.take(size)
+            r.done()
+    for _iid, _pid, data in cross:
+        r = Reader(data)
+        links.extend(r.words(4) for _ in range(r.words()[0]))
+        r.done()
+    require(set(ports) == set(modules), 'missing module port info')
+    require(len(set(links)) == len(links), 'duplicate connection')
+    deferred = [link for link in links if link[0] not in modules or link[2] not in modules]
+    for src, op, dst, ip in links:
+        if (src, op, dst, ip) in deferred:
+            continue  # stock shared device SG also has hooks into inactive graphs
+        require(ports[src][1] and ports[dst][0] and op and ip and op & 1 and not ip & 1,
+                'invalid connection port direction')
+    return modules, links, deferred
+
+
+def backend(resource, mixer):
+    require(b'\0' not in resource and b'<!ENTITY' not in resource and b'<!DOCTYPE' not in resource, 'XML entities/encoding')
+    tree = ET.fromstring(resource)
+    speakers = [n for n in tree.iter('out-device') if n.findtext('id') == 'PAL_DEVICE_OUT_SPEAKER']
+    require(len(speakers) == 1, 'ambiguous speaker backend')
+    device = speakers[0]
+    def value(name):
+        return device.findtext(name)
+    result = dict(rate=int(value('samplerate')), bits=int(value('bit_width')), channels=int(value('channels')),
+                  name=value('back_end_name'), sample_format=value('supported_bit_format'))
+    require(result['rate'] == 48000 and result['bits'] == 24 and result['channels'] == 4 and
+            result['name'] == 'TDM-LPAIF-RX-SECONDARY' and result['sample_format'] == 'PAL_AUDIO_FMT_PCM_S24_LE',
+            'unexpected speaker transport')
+    require(b'\0' not in mixer and b'<!ENTITY' not in mixer and b'<!DOCTYPE' not in mixer, 'XML entities/encoding')
+    root = ET.fromstring(mixer)
+    controls = {x.attrib['name']: x.attrib['value'] for x in root.findall('ctl')}
+    require(len(controls) == len(root.findall('ctl')), 'duplicate mixer defaults')
+    path = [x for x in root.findall('path') if x.attrib.get('name') == 'speaker']
+    require(len(path) == 1, 'speaker mixer path')
+    active = {x.attrib['name']: x.attrib['value'] for x in path[0].findall('ctl')}
+    require(len(active) == len(path[0].findall('ctl')), 'duplicate active mixer control')
+    amps = []
+    for name in ('TRL', 'TLH', 'TLL', 'BLH', 'BLL', 'BRL'):
+        require(controls[name + ' DSP1 Firmware'] == 'Protection' and
+                controls[name + ' DSP1 Preload Switch'] == '1' and
+                controls[name + ' DSP RX1 Source'] == 'ASPRX1' and
+                controls[name + ' DSP RX2 Source'] == 'ASPRX2' and
+                active[name + ' PCM Source'] == 'DSP', 'amplifier DSP route')
+        amps.append(dict(name=name, rx1=int(controls[name + ' ASPRX1 Slot Position']),
+                         rx2=int(controls[name + ' ASPRX2 Slot Position']),
+                         gain=int(controls[name + ' Amp Gain']),
+                         delta=controls.get(name + ' Fast Use Case Delta File')))
+        amp = amps[-1]
+        selected = {**controls, **active}
+        # Delta Select is the actual shipped driver's consumer. The old Fast
+        # Use Case text names are recorded, never interpreted as WMDR inputs.
+        require(int(selected.get(name + ' Delta Select', '0')) == 0, 'nonzero Delta Select needs pinned coefficients')
+        require(selected.get(name + ' DRE Switch') == '0' and
+                selected.get(name + ' PCM Soft Ramp') == '4ms' and
+                selected.get(name + ' ASPTX Ref') == 'Ref' and
+                selected.get(name + ' Channel Swap') == 'Off', 'unsupported amp runtime policy')
+        source_codes = {'Zero': 0, 'DSP': 0x36}
+        amp['tx_sources'] = [source_codes[selected[name + f' ASP TX{i} Source']] for i in range(1, 5)]
+        amp['tx_slots'] = [int(selected[name + f' ASPTX{i} Slot Position']) for i in range(1, 5)]
+        require(all(0 <= s <= 7 for s in amp['tx_slots']), 'amp TX slot')
+        amp['tx_mask'] = sum(1 << i for i, source in enumerate(amp['tx_sources']) if source)
+        amp['noise_gate'] = int(selected[name + ' Noise Gate'])
+        amp['dre'] = 0
+        require(amp['noise_gate'] == 16245, 'amp speaker noise gate')
+    require([(x['rx1'], x['rx2']) for x in amps] == [(0,4),(2,6),(2,6),(3,7),(3,7),(1,5)], 'slot distribution')
+    require(all(x['gain'] == 18 for x in amps), 'unsupported amplifier gain')
+    require([x['tx_mask'] for x in amps] == [0, 1, 1, 1, 0, 1] and
+            [x['tx_slots'][0] for x in amps] == [0, 1, 0, 3, 0, 2], 'amp reference distribution')
+    result['amps'] = amps
+    return result
+
+
+def tdm_config(data):
+    """param_id_tdm_intf_cfg_t, packed, from the pinned pcm_tdm_api.h."""
+    require(len(data) == 28, 'TDM payload size')
+    names = ('lpaif', 'interface', 'sync_source', 'data_output_enable',
+             'slot_mask', 'slots', 'slot_width', 'sync_mode', 'invert_sync',
+             'data_delay', 'reserved')
+    result = dict(zip(names, struct.unpack('<IIHHIHHHHHH', data)))
+    expected = (0, 1, 1, 1, 15, 4, 32, 0, 0, 1, 0)
+    require(tuple(result.values()) == expected, 'unsupported original TDM configuration')
+    result['bit_clock_hz'] = 48000 * result['slots'] * result['slot_width']
+    return result
+
+
+def route_boundaries(modules, links, deferred, calibration, dap):
+    """Close the selected route, without importing unrelated echo/voice graphs.
+
+    All omitted links must be outgoing fanouts. An external source is a real
+    dependency, never an optional hook. Every retained edge has local owners.
+    """
+    for src, _op, dst, _ip in deferred:
+        require(src in modules and dst not in modules, 'external input dependency')
+    active = [x for x in links if x not in deferred]
+    require(modules.get(0x4433, {}).get('mid') == 0x0700100e, 'stock TDM sink')
+    def reachable(start, skip=None):
+        seen, todo = set(), [start]
+        while todo:
+            iid = todo.pop()
+            if iid == skip or iid in seen:
+                continue
+            seen.add(iid)
+            todo.extend(x[2] for x in active if x[0] == iid)
+        return seen
+    require(dap in reachable(0x4001) and 0x4433 in reachable(dap), 'disconnected DAP route')
+    require(0x4433 not in reachable(0x4001, dap), 'unprotected DAP bypass')
+    params = {(iid, pid): data for items in calibration.values() for iid, pid, data in items}
+    require(params.get((0x4433, 0x08001017)) == struct.pack('<IHHI', 48000, 24, 4, 1), 'TDM hardware media format')
+    # Physical lane 1, not a second set of four programme channels.
+    require(params.get((0x4433, 0x0800106a)) == struct.pack('<HH', 2, 0), 'TDM lane configuration')
+    require(params.get((0x4433, 0x0800113c)) == struct.pack('<4I', 0, 0, 4, 0), 'TDM clock configuration')
+    require(params.get((0x4474, 0x08001024)) == struct.pack('<IHH4H', 48000, 24, 4, 1, 2, 4, 5), 'backend MFC media format')
+    return dict(source=0x4001, dap=dap, sink=0x4433, lane_mask=2,
+                rate=48000, bits=24, channels=4, channel_map=[1, 2, 4, 5],
+                internal_media='inherited; negotiated by ADSP GRAPH_PREPARE',
+                omitted_outgoing_fanouts=len(deferred))
+
+
+# HAL applies system volume attenuation before ADSP/DAP without dynamic pregain
+# sync (preg=0). Stock ACDB default CKV leaves Dolby Volume Leveler, Media
+# Intelligence steering and Dialogue Enhancer enabled, causing automatic gain
+# pumping while the system volume slider is unchanged. Zero these seven 4-byte
+# DAP parameters (matching Xiaomi odm_a dax-default.xml Music speaker policy)
+# while preserving static speaker tuning (aoon/geon/vbon/aron), TDM and six-amp
+# protection. Every PID must exist as a 4-byte parameter in the stock ACDB.
+DAP_STABLE_VOLUME_OVERRIDES = {
+    0x10738: 0,  # deon: dialog-enhancer-enable -> 0
+    0x1073c: 0,  # dvle: volume-leveler-enable -> 0
+    0x1073d: 0,  # dvla: volume-leveler-amount -> 0
+    0x108e5: 0,  # miee: mi-ieq-steering-enable -> 0
+    0x108e6: 0,  # mdle: mi-dv-leveler-steering-enable -> 0
+    0x108e7: 0,  # mdee: mi-dialog-enhancer-steering-enable -> 0
+    0x108e8: 0,  # msce: mi-surround-compressor-steering-enable -> 0
+}
+
+
+def apply_dap_override(pid, data, applied):
+    if pid not in DAP_STABLE_VOLUME_OVERRIDES:
+        return data
+    require(len(data) == 4, 'unexpected DAP override parameter size')
+    previous = struct.unpack('<i', data)[0]
+    target = DAP_STABLE_VOLUME_OVERRIDES[pid]
+    applied[hex(pid)] = dict(stock=previous, applied=target)
+    return struct.pack('<i', target)
+
+
+def make_plan(acdb, keys):
+    db = Acdb(acdb)
+    matches = [(d, p) for k, d, p in db.graphs() if k == keys]
+    require(len(matches) == 1, 'graph selection must match exactly one full GKV')
+    dep, prop = matches[0]
+    deps, order = db.dependencies(dep)
+    props = db.properties(prop, deps)
+    cross = db.connections(deps)
+    modules, links, deferred = graph_inventory(props, cross)
+    owners = db.owners()
+    for iid, module in modules.items():
+        require(owners.get(iid) == dict(sg=module['sg'], mid=module['mid'], domain=2), 'SGIT graph mismatch')
+    for src, _op, dst, _ip in deferred:
+        require((src in modules) != (dst in modules), 'connection has no selected endpoint')
+        other = dst if src in modules else src
+        require(other in owners and owners[other]['sg'] not in deps and owners[other]['domain'] == 2,
+                'unresolved external connection owner')
+    calibration = db.calibration(deps)
+    dap = [iid for iid, m in modules.items() if m['mid'] == 0x100108db]
+    require(len(dap) == 1, 'DAP instance must be unique')
+    boundaries = route_boundaries(modules, links, deferred, calibration, dap[0])
+    # Preserve the stock identities as one isolated complete graph. These IDs may
+    # not coexist with another stock graph; only explicitly audited dynamic-gain
+    # DAP switches are overridden above, never opaque tuning tables.
+    def active_parameter(p):
+        iid, pid, body = p
+        if pid == 0x08001004:
+            r = Reader(body)
+            connections = [r.words(4) for _ in range(r.words()[0])]
+            r.done()
+            connections = [x for x in connections if x not in deferred]
+            if not connections:
+                return b''
+            body = struct.pack('<I', len(connections)) + b''.join(struct.pack('<4I', *x) for x in connections)
+        return apm(iid, pid, body)
+    open_data = b''.join(active_parameter(p) for sg in order for p in props[sg]['params']) + b''.join(active_parameter(p) for p in cross)
+    params, enable, dap_overrides = [], None, {}
+    for sg in order:
+        seen = set()
+        for iid, pid, data in calibration[sg]:
+            require(iid in modules and modules[iid]['sg'] == sg, 'calibration instance/owner')
+            require((iid, pid) not in seen, 'duplicate calibration parameter')
+            seen.add((iid, pid))
+            if iid == dap[0]:
+                data = apply_dap_override(pid, data, dap_overrides)
+            block = apm(iid, pid, data)
+            if iid == dap[0] and pid == 0x10904:
+                require(data == struct.pack('<I', 1), 'unexpected default DAP enable')
+                enable = block
+            else:
+                params.append(block)
+    require(enable is not None, 'missing default DAP policy')
+    require(len(dap_overrides) == len(DAP_STABLE_VOLUME_OVERRIDES), 'missing expected DAP override PID')
+    tdm = db.tagged(0xb0000002, 0xc0000004, {0xa9000000: 4})
+    require(len(tdm) == 1 and tdm[0][:2] == (0x4433, 0x0800101b), 'TDM endpoint identity')
+    transport = tdm_config(tdm[0][2])
+    params.append(apm(*tdm[0]))
+    return dict(keys=keys, dependencies=deps, order=order, properties=props, modules=modules,
+                owners=owners, links=links, deferred_connections=deferred, dap_iid=dap[0],
+                dap_overrides=dap_overrides, open=open_data, calibration=params, enable=enable,
+                tdm=transport, boundaries=boundaries)

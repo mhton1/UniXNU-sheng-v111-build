@@ -1,1 +1,37 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KLyogQnVpbGQtdGltZSBzdG9jayBpbnB1dHMuIERlZmluaXRpb25zIGNvbnRhaW4gbm8gcHJvcHJpZXRhcnkgYnl0ZXM7IGdlbmVyYXRlZAogKiBvYmplY3RzIGxpdmUgaW4gdGhlIG9mZmljaWFsIGJvYXJkIGJ1aWxkIG91dHB1dC4gUHJlc2VuY2UgaXMgbm90IHF1YWxpZmljYXRpb24uICovCiNpZm5kZWYgU0hFTkdfU1RPQ0tfQVVESU9fSAojZGVmaW5lIFNIRU5HX1NUT0NLX0FVRElPX0gKI2luY2x1ZGUgPHN0ZGludC5oPgojaWZkZWYgX19jcGx1c3BsdXMKZXh0ZXJuICJDIiB7CiNlbmRpZgp0eXBlZGVmIHN0cnVjdCB7Y29uc3QgdWludDhfdCAqZGF0YTsgdWludDMyX3QgYnl0ZXM7fSBBclN0b2NrQnl0ZXM7CnR5cGVkZWYgc3RydWN0IHt1aW50MzJfdCByZWcsIGJ5dGVzOyBjb25zdCB1aW50OF90ICpkYXRhO30gQ3MzNUZpcm13YXJlU2VnbWVudDsKdHlwZWRlZiBzdHJ1Y3QgewogICAgdWludDMyX3Qga2luZCwgb2Zmc2V0LCBhbGdvcml0aG0sIHZlcnNpb24sIGJ5dGVzOwogICAgY29uc3QgdWludDhfdCAqZGF0YTsKfSBDczM1Q29lZmZpY2llbnQ7CnR5cGVkZWYgc3RydWN0IHsKICAgIHVpbnQzMl90IGFsZ29yaXRobSwga2luZCwgd29yZHMsIGJ5dGVzOwogICAgY29uc3QgY2hhciAqbmFtZTsKfSBDczM1Q29udHJvbDsKdHlwZWRlZiBzdHJ1Y3QgewogICAgY29uc3QgQ3MzNUNvZWZmaWNpZW50ICpjb2VmZmljaWVudHM7IHVpbnQzMl90IGNvdW50OwogICAgdWludDMyX3QgcngxLCByeDIsIGdhaW47CiAgICB1aW50MzJfdCB0eF9zb3VyY2VzWzRdLCB0eF9zbG90c1s0XSwgdHhfbWFzaywgbm9pc2VfZ2F0ZSwgZHJlOwp9IENzMzVTdG9ja0FtcDsKdHlwZWRlZiBzdHJ1Y3QgewogICAgdWludDMyX3QgYXZhaWxhYmxlOwogICAgQXJTdG9ja0J5dGVzIGdyYXBoLCBjYWxpYnJhdGlvbiwgZW5hYmxlOwogICAgY29uc3QgdWludDMyX3QgKnN1YmdyYXBoczsgdWludDMyX3Qgc3ViZ3JhcGhfY291bnQsIGRhcF9paWQsIHdyaXRlX2lpZCwgZGVjb2Rlcl9paWQsIGNvbnZlcnRlcl9paWQ7CiAgICBjb25zdCBDczM1RmlybXdhcmVTZWdtZW50ICpmaXJtd2FyZTsgdWludDMyX3QgZmlybXdhcmVfY291bnQ7CiAgICBjb25zdCBDczM1Q29udHJvbCAqY29udHJvbHM7IHVpbnQzMl90IGNvbnRyb2xfY291bnQ7CiAgICBDczM1U3RvY2tBbXAgYW1wc1s2XTsKfSBTaGVuZ1N0b2NrQXVkaW87CmV4dGVybiBjb25zdCBTaGVuZ1N0b2NrQXVkaW8gbmF0aXZlX3N0b2NrX2F1ZGlvOwojaWZkZWYgX19jcGx1c3BsdXMKfQojZW5kaWYKI2VuZGlmCg==
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+/* Build-time stock inputs. Definitions contain no proprietary bytes; generated
+ * objects live in the official board build output. Presence is not qualification. */
+#ifndef SHENG_STOCK_AUDIO_H
+#define SHENG_STOCK_AUDIO_H
+#include <stdint.h>
+#ifdef __cplusplus
+extern "C" {
+#endif
+typedef struct {const uint8_t *data; uint32_t bytes;} ArStockBytes;
+typedef struct {uint32_t reg, bytes; const uint8_t *data;} Cs35FirmwareSegment;
+typedef struct {
+    uint32_t kind, offset, algorithm, version, bytes;
+    const uint8_t *data;
+} Cs35Coefficient;
+typedef struct {
+    uint32_t algorithm, kind, words, bytes;
+    const char *name;
+} Cs35Control;
+typedef struct {
+    const Cs35Coefficient *coefficients; uint32_t count;
+    uint32_t rx1, rx2, gain;
+    uint32_t tx_sources[4], tx_slots[4], tx_mask, noise_gate, dre;
+} Cs35StockAmp;
+typedef struct {
+    uint32_t available;
+    ArStockBytes graph, calibration, enable;
+    const uint32_t *subgraphs; uint32_t subgraph_count, dap_iid, write_iid, decoder_iid, converter_iid;
+    const Cs35FirmwareSegment *firmware; uint32_t firmware_count;
+    const Cs35Control *controls; uint32_t control_count;
+    Cs35StockAmp amps[6];
+} ShengStockAudio;
+extern const ShengStockAudio native_stock_audio;
+#ifdef __cplusplus
+}
+#endif
+#endif

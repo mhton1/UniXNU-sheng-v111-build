@@ -1,1 +1,16 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KI2lmbmRlZiBTSEVOR19BUFBTX1NNTVVfTE9DS19ICiNkZWZpbmUgU0hFTkdfQVBQU19TTU1VX0xPQ0tfSApleHRlcm4gIkMiIGJvb2wgc204NTUwX2FwcHNfc21tdV9sb2NrKHZvaWQpIF9fYXR0cmlidXRlX18oKHdlYWtfaW1wb3J0KSk7CmV4dGVybiAiQyIgdm9pZCBzbTg1NTBfYXBwc19zbW11X3VubG9jayh2b2lkKSBfX2F0dHJpYnV0ZV9fKCh3ZWFrX2ltcG9ydCkpOwpjbGFzcyBBcHBzU21tdUxvY2sgewogICAgYm9vbCBoZWxkOwpwdWJsaWM6CiAgICBBcHBzU21tdUxvY2soKTpoZWxkKHNtODU1MF9hcHBzX3NtbXVfbG9jayAmJiBzbTg1NTBfYXBwc19zbW11X3VubG9jayAmJiBzbTg1NTBfYXBwc19zbW11X2xvY2soKSkge30KICAgIH5BcHBzU21tdUxvY2soKXtpZihoZWxkKXNtODU1MF9hcHBzX3NtbXVfdW5sb2NrKCk7fQogICAgYm9vbCB0cmFuc2ZlcigpIHtib29sIG93bmVkID0gaGVsZDsgaGVsZCA9IGZhbHNlOyByZXR1cm4gb3duZWQ7fQogICAgYm9vbCByZWFkeSgpIGNvbnN0IHtyZXR1cm4gaGVsZCB8fCAhc204NTUwX2FwcHNfc21tdV9sb2NrO30KICAgIEFwcHNTbW11TG9jayhjb25zdCBBcHBzU21tdUxvY2smKT1kZWxldGU7CiAgICBBcHBzU21tdUxvY2smIG9wZXJhdG9yPShjb25zdCBBcHBzU21tdUxvY2smKT1kZWxldGU7Cn07CiNlbmRpZgo=
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+#ifndef SHENG_APPS_SMMU_LOCK_H
+#define SHENG_APPS_SMMU_LOCK_H
+extern "C" bool sm8550_apps_smmu_lock(void) __attribute__((weak_import));
+extern "C" void sm8550_apps_smmu_unlock(void) __attribute__((weak_import));
+class AppsSmmuLock {
+    bool held;
+public:
+    AppsSmmuLock():held(sm8550_apps_smmu_lock && sm8550_apps_smmu_unlock && sm8550_apps_smmu_lock()) {}
+    ~AppsSmmuLock(){if(held)sm8550_apps_smmu_unlock();}
+    bool transfer() {bool owned = held; held = false; return owned;}
+    bool ready() const {return held || !sm8550_apps_smmu_lock;}
+    AppsSmmuLock(const AppsSmmuLock&)=delete;
+    AppsSmmuLock& operator=(const AppsSmmuLock&)=delete;
+};
+#endif

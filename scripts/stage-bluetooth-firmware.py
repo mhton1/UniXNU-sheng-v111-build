@@ -1,1 +1,53 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJTdGFnZSBwaW5uZWQgc2hlbmcgQmx1ZXRvb3RoIGZpcm13YXJlIHVuZGVyIHRoZSBrZXJuZWwncyBEYXRhIGFkZG9uIHByZWZpeC4iIiIKaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBoYXNobGliCmltcG9ydCBqc29uCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgcmUKaW1wb3J0IG9zCmltcG9ydCB0ZW1wZmlsZQppbXBvcnQgdXJsbGliLnJlcXVlc3QKCnJvb3QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpwID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoZGVzY3JpcHRpb249X19kb2NfXykKcC5hZGRfYXJndW1lbnQoJ291dHB1dCcsIHR5cGU9UGF0aCkKcC5hZGRfYXJndW1lbnQoJy0tc291cmNlJywgdHlwZT1QYXRoLCBkZWZhdWx0PXJvb3QvJy5jYWNoZS9maXJtd2FyZS9xY2EnKQpwLmFkZF9hcmd1bWVudCgnLS1mZXRjaCcsIGFjdGlvbj0nc3RvcmVfdHJ1ZScsIGhlbHA9J2ZldGNoIG1pc3NpbmcgaW5wdXRzIGZyb20gdGhlIHBpbm5lZCBmaXJtd2FyZSByZXBvc2l0b3J5JykKYSA9IHAucGFyc2VfYXJncygpCm1hbmlmZXN0ID0ganNvbi5sb2Fkcygocm9vdC8nZmlybXdhcmUvYmx1ZXRvb3RoL21hbmlmZXN0Lmpzb24nKS5yZWFkX3RleHQoKSkKcHJlZml4ID0gcmUuc2VhcmNoKHInXiNkZWZpbmUgU0hFTkdfQlRfRklSTVdBUkVfUFJFRklYICIoW14iXSspIiQnLAogICAgKHJvb3QvJ3BhY2thZ2UvQmx1ZXRvb3RoRmlybXdhcmUuaCcpLnJlYWRfdGV4dCgpLCByZS5NKS5ncm91cCgxKQpzdGFnZWQgPSB7fQpmb3IgbmFtZSwgZXhwZWN0ZWQgaW4gbWFuaWZlc3RbJ2ZpbGVzJ10uaXRlbXMoKToKICAgIGlmIG5vdCByZS5mdWxsbWF0Y2gocidobXRidGZ3WzAtOWEtZl17Mn1cLnRsdnxobXRudlswLTlhLWZdezJ9XC4oYmlufGJbMC05YS1mXXsyLDR9KScsIG5hbWUpOgogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoJ1Vuc3VwcG9ydGVkIEJsdWV0b290aCBmaXJtd2FyZSBuYW1lOiAnK25hbWUpCiAgICBzb3VyY2UgPSBhLnNvdXJjZS9uYW1lCiAgICBmZXRjaGVkID0gRmFsc2UKICAgIGlmIG5vdCBzb3VyY2UuZXhpc3RzKCkgYW5kIGEuZmV0Y2g6CiAgICAgICAgdXJsID0gbWFuaWZlc3RbJ3JlcG9zaXRvcnknXS5yZXBsYWNlKCdnaXRodWIuY29tJywgJ3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20nKSsnLycrbWFuaWZlc3RbJ2NvbW1pdCddKycvcWNhLycrbmFtZQogICAgICAgIHdpdGggdXJsbGliLnJlcXVlc3QudXJsb3Blbih1cmwsIHRpbWVvdXQ9MzApIGFzIHJlc3BvbnNlOgogICAgICAgICAgICBkYXRhID0gcmVzcG9uc2UucmVhZCgpCiAgICAgICAgZmV0Y2hlZCA9IFRydWUKICAgIGVsc2U6CiAgICAgICAgZGF0YSA9IHNvdXJjZS5yZWFkX2J5dGVzKCkKICAgIGlmIGxlbihkYXRhKSAhPSBleHBlY3RlZFsnYnl0ZXMnXSBvciBoYXNobGliLnNoYTI1NihkYXRhKS5oZXhkaWdlc3QoKSAhPSBleHBlY3RlZFsnc2hhMjU2J106CiAgICAgICAgcmFpc2UgU3lzdGVtRXhpdCgnQmx1ZXRvb3RoIGZpcm13YXJlIGlkZW50aXR5IG1pc21hdGNoOiAnK25hbWUpCiAgICBpZiBmZXRjaGVkOgogICAgICAgIHNvdXJjZS5wYXJlbnQubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQogICAgICAgIHdpdGggdGVtcGZpbGUuTmFtZWRUZW1wb3JhcnlGaWxlKGRpcj1zb3VyY2UucGFyZW50LCBwcmVmaXg9bmFtZSsnLicsIGRlbGV0ZT1GYWxzZSkgYXMgY2FjaGU6CiAgICAgICAgICAgIHRlbXBvcmFyeSA9IFBhdGgoY2FjaGUubmFtZSkKICAgICAgICAgICAgY2FjaGUud3JpdGUoZGF0YSkKICAgICAgICB0cnk6CiAgICAgICAgICAgIG9zLnJlcGxhY2UodGVtcG9yYXJ5LCBzb3VyY2UpCiAgICAgICAgZmluYWxseToKICAgICAgICAgICAgdGVtcG9yYXJ5LnVubGluayhtaXNzaW5nX29rPVRydWUpCiAgICBzdGFnZWRbbmFtZV0gPSBkYXRhCmRlc3RpbmF0aW9uID0gYS5vdXRwdXQucmVzb2x2ZSgpL3ByZWZpeApkZXN0aW5hdGlvbi5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCmZvciBuYW1lLCBkYXRhIGluIHN0YWdlZC5pdGVtcygpOgogICAgKGRlc3RpbmF0aW9uL25hbWUpLndyaXRlX2J5dGVzKGRhdGEpCnJlcG9ydCA9IGRpY3Qoc3RhZ2VkPVRydWUsIGZpcm13YXJlX3ByZWZpeD1wcmVmaXgsIGZpbGVzPW1hbmlmZXN0WydmaWxlcyddLAogICAgICAgICAgICAgIHJlcG9zaXRvcnk9bWFuaWZlc3RbJ3JlcG9zaXRvcnknXSwgY29tbWl0PW1hbmlmZXN0Wydjb21taXQnXSwgaGFyZHdhcmVfdmVyaWZpZWQ9RmFsc2UpCihhLm91dHB1dC8nYmx1ZXRvb3RoLWZpcm13YXJlLmpzb24nKS53cml0ZV90ZXh0KGpzb24uZHVtcHMocmVwb3J0LCBpbmRlbnQ9MikrJ1xuJykKcHJpbnQoJ1N0YWdlZCBCbHVldG9vdGggZmlybXdhcmU6ICcrc3RyKGRlc3RpbmF0aW9uKSkK
+#!/usr/bin/env python3
+"""Stage pinned sheng Bluetooth firmware under the kernel's Data addon prefix."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import re
+import os
+import tempfile
+import urllib.request
+
+root = Path(__file__).resolve().parents[1]
+p = argparse.ArgumentParser(description=__doc__)
+p.add_argument('output', type=Path)
+p.add_argument('--source', type=Path, default=root/'.cache/firmware/qca')
+p.add_argument('--fetch', action='store_true', help='fetch missing inputs from the pinned firmware repository')
+a = p.parse_args()
+manifest = json.loads((root/'firmware/bluetooth/manifest.json').read_text())
+prefix = re.search(r'^#define SHENG_BT_FIRMWARE_PREFIX "([^"]+)"$',
+    (root/'package/BluetoothFirmware.h').read_text(), re.M).group(1)
+staged = {}
+for name, expected in manifest['files'].items():
+    if not re.fullmatch(r'hmtbtfw[0-9a-f]{2}\.tlv|hmtnv[0-9a-f]{2}\.(bin|b[0-9a-f]{2,4})', name):
+        raise SystemExit('Unsupported Bluetooth firmware name: '+name)
+    source = a.source/name
+    fetched = False
+    if not source.exists() and a.fetch:
+        url = manifest['repository'].replace('github.com', 'raw.githubusercontent.com')+'/'+manifest['commit']+'/qca/'+name
+        with urllib.request.urlopen(url, timeout=30) as response:
+            data = response.read()
+        fetched = True
+    else:
+        data = source.read_bytes()
+    if len(data) != expected['bytes'] or hashlib.sha256(data).hexdigest() != expected['sha256']:
+        raise SystemExit('Bluetooth firmware identity mismatch: '+name)
+    if fetched:
+        source.parent.mkdir(parents=True, exist_ok=True)
+        with tempfile.NamedTemporaryFile(dir=source.parent, prefix=name+'.', delete=False) as cache:
+            temporary = Path(cache.name)
+            cache.write(data)
+        try:
+            os.replace(temporary, source)
+        finally:
+            temporary.unlink(missing_ok=True)
+    staged[name] = data
+destination = a.output.resolve()/prefix
+destination.mkdir(parents=True, exist_ok=True)
+for name, data in staged.items():
+    (destination/name).write_bytes(data)
+report = dict(staged=True, firmware_prefix=prefix, files=manifest['files'],
+              repository=manifest['repository'], commit=manifest['commit'], hardware_verified=False)
+(a.output/'bluetooth-firmware.json').write_text(json.dumps(report, indent=2)+'\n')
+print('Staged Bluetooth firmware: '+str(destination))

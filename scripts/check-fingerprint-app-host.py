@@ -1,1 +1,28 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJIb3N0LW9ubHkgVG91Y2ggSUQgcG9saWN5L2JpbyBjaGVja3MgYW5kIHNoZW5nLWJpb21ldHJpY2QgYnVpbGQgdmVyaWZpY2F0aW9uLiIiIgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKaW1wb3J0IHN1YnByb2Nlc3MsIHN5cywgdGVtcGZpbGUKCnJvb3QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQp3aXRoIHRlbXBmaWxlLlRlbXBvcmFyeURpcmVjdG9yeSgpIGFzIHRtcDoKICAgIGV4ZSA9IFBhdGgodG1wKSAvICdwb2xpY3knCiAgICBzdWJwcm9jZXNzLnJ1bihbCiAgICAgICAgJ2NsYW5nJywgJy1zdGQ9Z251MTEnLCAnLVdhbGwnLCAnLVdleHRyYScsICctV2Vycm9yJywgJy1PMScsICctZycsCiAgICAgICAgJy1mc2FuaXRpemU9YWRkcmVzcyx1bmRlZmluZWQnLAogICAgICAgIHN0cihyb290IC8gJ3BhY2thZ2UvdGVzdHMvZmluZ2VycHJpbnRfcG9saWN5X2hvc3QuYycpLCAnLW8nLCBzdHIoZXhlKSwKICAgIF0sIGNoZWNrPVRydWUpCiAgICBzdWJwcm9jZXNzLnJ1bihbc3RyKGV4ZSldLCBjaGVjaz1UcnVlKQp3aXRoIHRlbXBmaWxlLlRlbXBvcmFyeURpcmVjdG9yeSgpIGFzIHRtcDoKICAgIGV4ZSA9IFBhdGgodG1wKSAvICdiaW8nCiAgICBzdWJwcm9jZXNzLnJ1bihbCiAgICAgICAgJ2NsYW5nJywgJy1zdGQ9Z251MTEnLCAnLVdhbGwnLCAnLVdleHRyYScsICctV2Vycm9yJywgJy1PMScsICctZycsCiAgICAgICAgJy1mc2FuaXRpemU9YWRkcmVzcyx1bmRlZmluZWQnLCAnLUknICsgc3RyKHJvb3QgLyAncGFja2FnZScpLAogICAgICAgIHN0cihyb290IC8gJ3BhY2thZ2UvdGVzdHMvZmluZ2VycHJpbnRfYmlvX2hvc3QuYycpLCAnLW8nLCBzdHIoZXhlKSwKICAgIF0sIGNoZWNrPVRydWUpCiAgICBzdWJwcm9jZXNzLnJ1bihbc3RyKGV4ZSldLCBjaGVjaz1UcnVlKQp3aXRoIHRlbXBmaWxlLlRlbXBvcmFyeURpcmVjdG9yeSgpIGFzIHRtcDoKICAgIG91dCA9IFBhdGgodG1wKSAvICdvdXQnCiAgICBzdWJwcm9jZXNzLnJ1bihbc3lzLmV4ZWN1dGFibGUsIHN0cihyb290IC8gJ3NjcmlwdHMvYnVpbGQtZmluZ2VycHJpbnQtYXBwLnB5JyksIHN0cihvdXQpXSwgY2hlY2s9VHJ1ZSkKICAgIGFzc2VydCAob3V0IC8gJ3NoZW5nLWJpb21ldHJpY2QnKS5pc19maWxlKCkKICAgIGFzc2VydCAob3V0IC8gJ1NIQTI1NlNVTVMnKS5pc19maWxlKCkKcHJpbnQoJ1BBU1MgTmF0aXZlVG91Y2hJRCBwb2xpY3kvYmlvIGhvc3QgY2hlY2tzIGFuZCBzaGVuZy1iaW9tZXRyaWNkIGJ1aWxkJykK
+#!/usr/bin/env python3
+"""Host-only Touch ID policy/bio checks and sheng-biometricd build verification."""
+from pathlib import Path
+import subprocess, sys, tempfile
+
+root = Path(__file__).resolve().parents[1]
+with tempfile.TemporaryDirectory() as tmp:
+    exe = Path(tmp) / 'policy'
+    subprocess.run([
+        'clang', '-std=gnu11', '-Wall', '-Wextra', '-Werror', '-O1', '-g',
+        '-fsanitize=address,undefined',
+        str(root / 'package/tests/fingerprint_policy_host.c'), '-o', str(exe),
+    ], check=True)
+    subprocess.run([str(exe)], check=True)
+with tempfile.TemporaryDirectory() as tmp:
+    exe = Path(tmp) / 'bio'
+    subprocess.run([
+        'clang', '-std=gnu11', '-Wall', '-Wextra', '-Werror', '-O1', '-g',
+        '-fsanitize=address,undefined', '-I' + str(root / 'package'),
+        str(root / 'package/tests/fingerprint_bio_host.c'), '-o', str(exe),
+    ], check=True)
+    subprocess.run([str(exe)], check=True)
+with tempfile.TemporaryDirectory() as tmp:
+    out = Path(tmp) / 'out'
+    subprocess.run([sys.executable, str(root / 'scripts/build-fingerprint-app.py'), str(out)], check=True)
+    assert (out / 'sheng-biometricd').is_file()
+    assert (out / 'SHA256SUMS').is_file()
+print('PASS NativeTouchID policy/bio host checks and sheng-biometricd build')

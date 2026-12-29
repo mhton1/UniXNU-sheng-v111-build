@@ -1,1 +1,182 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJIb3N0IGNoZWNrcyBvZiB0aGUgcHJvZHVjdGlvbiBuaXRzL2xldmVsIG1hcHBpbmcgaW4gQXBwbGVBUk1CYWNrbGlnaHQuY3BwLiIiIgppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgc3lzCmltcG9ydCB0ZW1wZmlsZQpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKClJPT1QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpQQUNLQUdFID0gUk9PVCAvICdraXRzL3NoZW5nJyBpZiAoUk9PVCAvICdraXRzL3NoZW5nJykuaXNfZGlyKCkgZWxzZSBST09UIC8gJ3BhY2thZ2UnCnNvdXJjZSA9IChQQUNLQUdFIC8gJ0FwcGxlQVJNQmFja2xpZ2h0LmNwcCcpLnJlYWRfdGV4dCgpCgoKZGVmIGZ1bmN0aW9uKG5hbWUpOgogICAgc3RhcnQgPSBzb3VyY2UuaW5kZXgoJyAgICBzdGF0aWMgdWludDMyX3QgJyArIG5hbWUgKyAnKCcpCiAgICBvcGVuaW5nID0gc291cmNlLmluZGV4KCd7Jywgc3RhcnQpCiAgICBkZXB0aCA9IDEKICAgIGVuZCA9IG9wZW5pbmcgKyAxCiAgICB3aGlsZSBkZXB0aDoKICAgICAgICBkZXB0aCArPSAoc291cmNlW2VuZF0gPT0gJ3snKSAtIChzb3VyY2VbZW5kXSA9PSAnfScpCiAgICAgICAgZW5kICs9IDEKICAgIHJldHVybiBzb3VyY2Vbc3RhcnQ6ZW5kXQoKCmNvbnN0X3N0YXJ0ID0gc291cmNlLmluZGV4KCcjaWYgZGVmaW5lZChYTlVfVEFSR0VUX09TX09TWCkgJiYgWE5VX1RBUkdFVF9PU19PU1hcbmNvbnN0ZXhwciB1aW50MzJfdCBrTWluTml0cycpCmNvbnN0X2VuZCA9IHNvdXJjZS5pbmRleCgnXG5jb25zdGV4cHIgdWludDMyX3Qga1N0ZXBNcycsIGNvbnN0X3N0YXJ0KQpjb25zdGFudHMgPSBzb3VyY2VbY29uc3Rfc3RhcnQ6Y29uc3RfZW5kXQoKcHJvZ3JhbSA9IHInJycKI2luY2x1ZGUgPHN0ZGludC5oPgojaW5jbHVkZSA8bGltaXRzLmg+CiNpbmNsdWRlIDxtYXRoLmg+CiNpbmNsdWRlIDxzdGRpby5oPgojaW5jbHVkZSA8c3RkbGliLmg+CiNpbmNsdWRlICJMaWRDbGFtc2hlbGwuaCIKI2luY2x1ZGUgIlNoZW5nUG93ZXJQb2xpY3kuaCIKQ09OU1RBTlRTCkZVTkNUSU9OUwpzdGF0aWMgdW5zaWduZWQgY2hlY2tzOwpzdGF0aWMgdm9pZCBjaGVjayhib29sIG9rLCBjb25zdCBjaGFyICptZXNzYWdlKSB7CiAgICArK2NoZWNrczsKICAgIGlmICghb2spIHsgZnByaW50ZihzdGRlcnIsICJGQUlMOiAlc1xuIiwgbWVzc2FnZSk7IGV4aXQoMSk7IH0KfQppbnQgbWFpbigpIHsKI2lmIGRlZmluZWQoWE5VX1RBUkdFVF9PU19PU1gpICYmIFhOVV9UQVJHRVRfT1NfT1NYCiAgICBjaGVjayhrTWluTml0cyA9PSAxICYmIGtNaW5NaWxsaU5pdHMgPT0gMTM1NSAmJiBrTWlkTml0cyA9PSAxMTQgJiYga01heE5pdHMgPT0gNTAwICYmIGtNaW5MZXZlbCA9PSAxMDAgJiYga01heExldmVsID09IDIwNDcsCiAgICAgICAgICAibWFjT1MgMTctc3RlcCBTaGFya3lXb0EtYWxpZ25lZCBjdXJ2ZSBlbmRwb2ludHMiKTsKICAgIC8vIDE3LWVudHJ5IG1hcmtldGluZyB0YWJsZSBhbGlnbmVkIDE6MSB3aXRoIFNoYXJreVdvQSBnX1BjdFRvRGJ2WzEwMV0gKGxpbmVhciBEQlYgMTAwLi4yMDQ3KS4KICAgIHN0YXRpYyBjb25zdCB1aW50MzJfdCBrU2hhcmt5RGJ2WzE3XSA9IHsKICAgICAgICAxMDAsIDIyMiwgMzQzLCA0NjUsIDU4NywgNzA4LCA4MzAsIDk1MiwgMTA3NCwgMTE5NSwgMTMxNywgMTQzOSwgMTU2MCwgMTY4MiwgMTgwNCwgMTkyNSwgMjA0NwogICAgfTsKICAgIGNoZWNrKHNpemVvZihrTWFjTWFya2V0aW5nVGFibGUpIC8gc2l6ZW9mKGtNYWNNYXJrZXRpbmdUYWJsZVswXSkgPT0gMTcsICIxNy1lbnRyeSBtYXJrZXRpbmcgdGFibGUiKTsKICAgIGZvciAodW5zaWduZWQgaWR4ID0gMDsgaWR4IDwgMTc7ICsraWR4KSB7CiAgICAgICAgY2hlY2soa01hY01hcmtldGluZ1RhYmxlW2lkeF0gPiAwLCAibm8gc2xpZGVyIGJhciB0dXJucyBiYWNrbGlnaHQgb2ZmIik7CiAgICAgICAgY2hlY2sobGV2ZWxGb3JOaXRzKGtNYWNNYXJrZXRpbmdUYWJsZVtpZHhdKSA9PSBrU2hhcmt5RGJ2W2lkeF0sCiAgICAgICAgICAgICAgIm1hcmtldGluZyB0YWJsZSBtYXBzIGJpdC1leGFjdGx5IHRvIFNoYXJreVdvQSBnX1BjdFRvRGJ2Iik7CiAgICAgICAgaWYgKGlkeCA+IDApIHsKICAgICAgICAgICAgY2hlY2soa01hY01hcmtldGluZ1RhYmxlW2lkeF0gPiBrTWFjTWFya2V0aW5nVGFibGVbaWR4IC0gMV0sICJtYXJrZXRpbmcgdGFibGUgc3RyaWN0bHkgaW5jcmVhc2luZyIpOwogICAgICAgICAgICBjaGVjayhsZXZlbEZvck5pdHMoa01hY01hcmtldGluZ1RhYmxlW2lkeF0pID4gbGV2ZWxGb3JOaXRzKGtNYWNNYXJrZXRpbmdUYWJsZVtpZHggLSAxXSksCiAgICAgICAgICAgICAgICAgICJtYXJrZXRpbmcgdGFibGUgaGFyZHdhcmUgbGV2ZWxzIHN0cmljdGx5IGluY3JlYXNpbmciKTsKICAgICAgICB9CiAgICB9CiAgICAvLyBFeHBsaWNpdCAwL25lZ2F0aXZlIChkaXNwbGF5LW9mZiwgc2xlZXAsIGxpZCBjbG9zZSkgc3RpbGwgdHVybnMgcGFuZWwgY29tcGxldGVseSBvZmYgKDApOwogICAgLy8gYW55IHBvc2l0aXZlIHJlcXVlc3QgbWFwcyBvbnRvIFsxMDAuLjIwNDddIHNvIHNsaWRlciBiYXIgMCAoMS4zNTUgbml0cyA9IERCViAxMDApIHN0YXlzIGRpbS1yZWFkYWJsZS4KICAgIGNoZWNrKGxldmVsRm9yTml0cyhJTlQzMl9NSU4pID09IDAsICJuZWdhdGl2ZSByZXF1ZXN0IGJsYW5rcyBwYW5lbCB0byAwIik7CiAgICBjaGVjayhsZXZlbEZvck5pdHMoMCkgPT0gMCwgInplcm8gcmVxdWVzdCBibGFua3MgcGFuZWwgdG8gMCIpOwogICAgY2hlY2sobGV2ZWxGb3JOaXRzKDEpID09IDEwMCwgInNtYWxsZXN0IHBvc2l0aXZlIHJlcXVlc3QgbWFwcyB0byBrTWluTGV2ZWwgKDEwMCkiKTsKICAgIGNoZWNrKGxldmVsRm9yTml0cyhrTWFjTWFya2V0aW5nVGFibGVbMF0pID09IDEwMCwgIjAgYmFycyAoREJWIDEwMCkgc3RheXMgZGltLXJlYWRhYmxlIik7CiAgICBjaGVjayhsZXZlbEZvck5pdHMoa01hY01hcmtldGluZ1RhYmxlWzBdICsgMSkgPT0gMTAwLCAianVzdCBhYm92ZSBiYXIgMCBzdGF5cyBhdCBrTWluTGV2ZWwiKTsKICAgIGNoZWNrKGxldmVsRm9yTml0cygzIDw8IDE2KSA+IDMwMCAmJiBsZXZlbEZvck5pdHMoMyA8PCAxNikgPCA0MDAsICIzIG5pdHMgaXMgc29mdGx5IHZpc2libGUiKTsKICAgIGNoZWNrKGxldmVsRm9yTml0cygxNSA8PCAxNikgPT0gODkyLCAiMTUgbml0cyBtYXBzIHRvIDg5MiIpOwogICAgY2hlY2sobGV2ZWxGb3JOaXRzKDUwMCA8PCAxNikgPT0gMjA0NywgIm1heGltdW0gZW5kcG9pbnQiKTsKICAgIGNoZWNrKGxldmVsRm9yTml0cyhJTlQzMl9NQVgpID09IDIwNDcsICJvdmVyc2l6ZWQgcmVxdWVzdCBjbGFtcHMiKTsKICAgIGNoZWNrKG1pbGxpTml0c0ZvckxldmVsKDApID09IDAsICJvZmYgbGV2ZWwgcmVwb3J0cyAwIG1OaXRzIik7CiAgICBjaGVjayhtaWxsaU5pdHNGb3JMZXZlbCgxKSA9PSAxMzU1LCAibG93IG5vbi16ZXJvIHJlYWRiYWNrIGNsYW1wcyB0byBrTWluTWlsbGlOaXRzIik7CiAgICBjaGVjayhtaWxsaU5pdHNGb3JMZXZlbCgxMDApID09IDEzNTUsICJmbG9vciByZWFkYmFjayBtYXRjaGVzIGtNaW5NaWxsaU5pdHMgKDEzNTUgbU5pdHMpIik7CiAgICBjaGVjayhtaWxsaU5pdHNGb3JMZXZlbCgyMDQ3KSA9PSA1MDAwMDAsICJtYXggcmVhZGJhY2sgbWF0Y2hlcyBrTWF4Tml0cyIpOwogICAgY2hlY2sobWlsbGlOaXRzRm9yTGV2ZWwoVUlOVDMyX01BWCkgPT0gNTAwMDAwLCAiaGlnaCByZWFkYmFjayBjbGFtcHMiKTsKICAgIC8vIERpc3BsYXktb2ZmLCBzbGVlcCBhbmQgbGlkLWNsb3NlIHN0aWxsIGZvcmNlIGhhcmR3YXJlIGxldmVsIDAuCiAgICBjaGVjayhsaWRfYmFja2xpZ2h0X2xldmVsKGxldmVsRm9yTml0cygxNDAgPDwgMTYpLCBsaWRfYmFja2xpZ2h0X2RhcmsoZmFsc2UsIGZhbHNlLCB0cnVlKSkgPT0gMCwKICAgICAgICAgICJkaXNwbGF5LW9mZiBibGFua3MgcGFuZWwgdG8gMCIpOwogICAgY2hlY2sobGlkX2JhY2tsaWdodF9sZXZlbChsZXZlbEZvck5pdHMoMTQwIDw8IDE2KSwgbGlkX2JhY2tsaWdodF9kYXJrKGZhbHNlLCB0cnVlLCBmYWxzZSkpID09IDAsCiAgICAgICAgICAic3lzdGVtIHNsZWVwIGJsYW5rcyBwYW5lbCB0byAwIik7CiAgICBjaGVjayhsaWRfYmFja2xpZ2h0X2xldmVsKGxldmVsRm9yTml0cyg1MDAgPDwgMTYpLCBsaWRfYmFja2xpZ2h0X2RhcmsodHJ1ZSwgZmFsc2UsIGZhbHNlKSkgPT0gMCwKICAgICAgICAgICJsaWQgY2xvc2VkIGJsYW5rcyBwYW5lbCB0byAwIik7CiAgICBjaGVjayhsaWRfYmFja2xpZ2h0X2xldmVsKGxldmVsRm9yTml0cygwKSwgbGlkX2JhY2tsaWdodF9kYXJrKGZhbHNlLCBmYWxzZSwgZmFsc2UpKSA9PSAwLAogICAgICAgICAgImV4cGxpY2l0IDAgYmxhbmtzIHBhbmVsIHRvIDAiKTsKICAgIGNoZWNrKGxpZF9iYWNrbGlnaHRfbGV2ZWwobGV2ZWxGb3JOaXRzKGtNYWNNYXJrZXRpbmdUYWJsZVswXSksIGxpZF9iYWNrbGlnaHRfZGFyayhmYWxzZSwgZmFsc2UsIGZhbHNlKSkgPT0gMTAwLAogICAgICAgICAgImF3YWtlIDAgYmFycyBzdGF5cyBkaW0tcmVhZGFibGUgYXQgREJWIDEwMCIpOwogICAgLy8gQmFsYW5jZWQgTG93IFBvd2VyIE1vZGUgc2NhbGluZyAofjg1JSBwaHlzaWNhbCBuaXRzLCBmbG9vcmVkIGF0IERCViAxMDAsIDAgc3RheXMgMCkuCiAgICBjaGVjayhzaGVuZ19iYWNrbGlnaHRfbHBtX3NjYWxlKDAsIFNIRU5HX1BNX0xPV19QT1dFUikgPT0gMCwgIkxQTSBrZWVwcyAwIGJsYWNrIik7CiAgICBjaGVjayhzaGVuZ19iYWNrbGlnaHRfbHBtX3NjYWxlKDEwMCwgU0hFTkdfUE1fQVVUTykgPT0gMTAwLCAiQXV0byBwcmVzZXJ2ZXMga01pbkxldmVsIik7CiAgICBjaGVjayhzaGVuZ19iYWNrbGlnaHRfbHBtX3NjYWxlKDIwNDcsIFNIRU5HX1BNX0hJR0hfUE9XRVIpID09IDIwNDcsICJIaWdoIFBvd2VyIHByZXNlcnZlcyBsZXZlbCIpOwogICAgY2hlY2soc2hlbmdfYmFja2xpZ2h0X2xwbV9zY2FsZSgxMDAsIFNIRU5HX1BNX0xPV19QT1dFUikgPT0gMTAwLCAiTFBNIGtlZXBzIGtNaW5MZXZlbCAoMTAwKSByZWFkYWJsZSIpOwogICAgY2hlY2soc2hlbmdfYmFja2xpZ2h0X2xwbV9zY2FsZSgyMjgsIFNIRU5HX1BNX0xPV19QT1dFUikgPT0gMTc0LCAiTFBNIGRpbXMgMjI4LT4xNzQiKTsKICAgIGNoZWNrKHNoZW5nX2JhY2tsaWdodF9scG1fc2NhbGUoODkyLCBTSEVOR19QTV9MT1dfUE9XRVIpID09IDgzOCwgIkxQTSBkaW1zIDE1LW5pdCBsZXZlbCB+ODUlIG5pdHMiKTsKICAgIGNoZWNrKHNoZW5nX2JhY2tsaWdodF9scG1fc2NhbGUoMTYyNywgU0hFTkdfUE1fTE9XX1BPV0VSKSA9PSAxNTczLCAiTFBNIGRpbXMgbWlkIGxldmVsIH44NSUgbml0cyIpOwogICAgY2hlY2soc2hlbmdfYmFja2xpZ2h0X2xwbV9zY2FsZSgyMDQ3LCBTSEVOR19QTV9MT1dfUE9XRVIpID09IDE5OTMsICJMUE0gZGltcyBtYXggbGV2ZWwgfjg1JSBuaXRzIik7CiAgICB1aW50MzJfdCBwcmV2THBtID0gMDsKICAgIGZvciAodWludDMyX3QgbHYgPSAwOyBsdiA8PSAyMDQ3OyArK2x2KSB7CiAgICAgICAgY29uc3QgdWludDMyX3QgcyA9IHNoZW5nX2JhY2tsaWdodF9scG1fc2NhbGUobHYsIFNIRU5HX1BNX0xPV19QT1dFUik7CiAgICAgICAgY2hlY2socyA8PSBsdiAmJiBzID49IHByZXZMcG0sICJMUE0gc2NhbGUgaXMgYm91bmRlZCBhbmQgbW9ub3RvbmljIik7CiAgICAgICAgaWYgKGx2ID4gMCkgY2hlY2socyA+IDAsICJMUE0gbmV2ZXIgdHVybnMgbm9uLXplcm8gYnJpZ2h0bmVzcyBpbnRvIDAiKTsKICAgICAgICBwcmV2THBtID0gczsKICAgIH0KICAgIHVpbnQzMl90IHByZXZpb3VzID0gMDsKICAgIGZvciAoaW50MzJfdCBmaXhlZCA9IDA7IGZpeGVkIDw9ICg1MDEgPDwgMTYpOyBmaXhlZCArPSAyNTYpIHsKICAgICAgICBjb25zdCB1aW50MzJfdCBsZXZlbCA9IGxldmVsRm9yTml0cyhmaXhlZCk7CiAgICAgICAgaWYgKGZpeGVkIDw9IDApIHsKICAgICAgICAgICAgY2hlY2sobGV2ZWwgPT0gMCwgInplcm8gcmVxdWVzdCBpcyBvZmYgKDApIik7CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgY2hlY2sobGV2ZWwgPj0gMTAwICYmIGxldmVsIDw9IDIwNDcsICJ2aXNpYmxlIG91dHB1dCBib3VuZGVkIHRvIFsxMDAuLjIwNDddIik7CiAgICAgICAgfQogICAgICAgIGNoZWNrKGxldmVsID49IHByZXZpb3VzLCAibW9ub3RvbmljIHJlcXVlc3QgbWFwcGluZyIpOwogICAgICAgIHByZXZpb3VzID0gbGV2ZWw7CiAgICAgICAgaWYgKGZpeGVkID4ga01hY01hcmtldGluZ1RhYmxlWzBdICYmIGZpeGVkIDwgKDUwMCA8PCAxNikpIHsKICAgICAgICAgICAgY29uc3QgbG9uZyBkb3VibGUgbml0cyA9IGZpeGVkIC8gNjU1MzYuMEw7CiAgICAgICAgICAgIGNvbnN0IGxvbmcgZG91YmxlIGlkZWFsID0gbG9nbChuaXRzKSAvIGxvZ2woMS4wMDMwNDA1NzJMKTsKICAgICAgICAgICAgY2hlY2soZmFic2woKGxvbmcgZG91YmxlKWxldmVsIC0gaWRlYWwpIDwgMS41TCwgImludGVnZXIgY3VydmUgbWF0Y2hlcyBpbmRlcGVuZGVudCBleHBvbmVudGlhbCBpbnZlcnNlIik7CiAgICAgICAgfQogICAgfQogICAgcHJldmlvdXMgPSAwOwogICAgZm9yICh1aW50MzJfdCBsZXZlbCA9IDEwMDsgbGV2ZWwgPD0gMjA0NzsgKytsZXZlbCkgewogICAgICAgIGNvbnN0IHVpbnQzMl90IG1pbGxpID0gbWlsbGlOaXRzRm9yTGV2ZWwobGV2ZWwpOwogICAgICAgIGNoZWNrKG1pbGxpID49IHByZXZpb3VzLCAibW9ub3RvbmljIHJlYWRiYWNrIik7CiAgICAgICAgcHJldmlvdXMgPSBtaWxsaTsKICAgICAgICBjb25zdCB1aW50MzJfdCByb3VuZHRyaXAgPSBsZXZlbEZvck5pdHMoKGludDMyX3QpKCgodWludDY0X3QpbWlsbGkgPDwgMTYpIC8gMTAwMCkpOwogICAgICAgIGNoZWNrKGFicygoaW50KXJvdW5kdHJpcCAtIChpbnQpbGV2ZWwpIDw9IDEsICJyb3VuZHRyaXAgd2l0aGluIG9uZSBoYXJkd2FyZSBsZXZlbCIpOwogICAgICAgIGNvbnN0IGxvbmcgZG91YmxlIGlkZWFsTWlsbGkgPSAxMDAwLjBMICogcG93bCgxLjAwMzA0MDU3MkwsIChsb25nIGRvdWJsZSlsZXZlbCk7CiAgICAgICAgY29uc3QgbG9uZyBkb3VibGUgY2xhbXBlZElkZWFsID0gaWRlYWxNaWxsaSA8IDEzNTUuMEwgPyAxMzU1LjBMIDogaWRlYWxNaWxsaSA+IDUwMDAwMC4wTCA/IDUwMDAwMC4wTCA6IGlkZWFsTWlsbGk7CiAgICAgICAgY2hlY2soZmFic2woKGxvbmcgZG91YmxlKW1pbGxpIC0gY2xhbXBlZElkZWFsKSA8PSAxLjBMLAogICAgICAgICAgICAgICJyZWFkYmFjayBtYXRjaGVzIGV4cG9uZW50aWFsIHJlc3BvbnNlIHdpdGhpbiBvbmUgbWlsbGluaXQiKTsKICAgIH0KICAgIGNvbnN0IHVpbnQzMl90IHEwID0gbGV2ZWxGb3JOaXRzKGtNYWNNYXJrZXRpbmdUYWJsZVswXSksIHExID0gbGV2ZWxGb3JOaXRzKCgyIDw8IDE2KSArICg0OTggPDwgMTQpKTsKICAgIGNvbnN0IHVpbnQzMl90IHEyID0gbGV2ZWxGb3JOaXRzKCgyIDw8IDE2KSArICg0OTggPDwgMTUpKTsKICAgIGNvbnN0IHVpbnQzMl90IHEzID0gbGV2ZWxGb3JOaXRzKCgyIDw8IDE2KSArIDMgKiAoNDk4IDw8IDE0KSksIHE0ID0gbGV2ZWxGb3JOaXRzKDUwMCA8PCAxNik7CiAgICBjaGVjayhxMSAtIHEwID4gcTIgLSBxMSAmJiBxMiAtIHExID4gcTMgLSBxMiAmJiBxMyAtIHEyID4gcTQgLSBxMywKICAgICAgICAgICJ1cHBlciBxdWFydGVycyBpbmNyZWFzZSBtb3JlIGdyYWR1YWxseSB0aGFuIGxvd2VyIHF1YXJ0ZXJzIik7CiAgICBjaGVjayhsZXZlbEZvck5pdHMoMTQwIDw8IDE2KSA+PSAxNjI1ICYmIGxldmVsRm9yTml0cygxNDAgPDwgMTYpIDw9IDE2MzAsICIxNDAgbml0cyBtYXBzIHRvIH4xNjI4IGluIGV4cG9uZW50aWFsIG1vZGUiKTsKICAgIC8vIEV4YWN0IGhhcmR3YXJlIGNoZWNrcG9pbnRzIChEQlYgMTAwID0gMTM1NSBtTml0cyArIGJsYzIgNS1wb2ludCAxNTAwMCwgMzkwMzMsIDEzOTcwMSwgMjY0MjkyLCA1MDAwMDAgbU5pdHMpLgogICAgY2hlY2sobWlsbGlOaXRzRm9yTGV2ZWwoMTAwKSA9PSAxMzU1ICYmIG1pbGxpTml0c0ZvckxldmVsKDg5MikgPT0gMTUwMDAgJiYgbWlsbGlOaXRzRm9yTGV2ZWwoMTIwNykgPT0gMzkwMzMgJiYKICAgICAgICAgIG1pbGxpTml0c0ZvckxldmVsKDE2MjcpID09IDEzOTcwMSAmJiBtaWxsaU5pdHNGb3JMZXZlbCgxODM3KSA9PSAyNjQyOTIgJiYKICAgICAgICAgIG1pbGxpTml0c0ZvckxldmVsKDIwNDcpID09IDUwMDAwMCwgImV4YWN0IDEwMCArIGJsYzIgNS1wb2ludCBtaWxsaW5pdHMiKTsKICAgIGNvbnN0IGludCBuaXRzW10gPSB7MCwgMiwgMTUsIDM5LCAxMDAsIDE0MCwgMjY1LCA1MDB9OwogICAgZm9yIChpbnQgdmFsdWUgOiBuaXRzKSBwcmludGYoIiVkIG5pdHMgLT4gbGV2ZWwgJXVcbiIsIHZhbHVlLCBsZXZlbEZvck5pdHModmFsdWUgPDwgMTYpKTsKI2Vsc2UKICAgIGNoZWNrKGtNaW5OaXRzID09IDIgJiYga01pZE5pdHMgPT0gMTQwICYmIGtNYXhOaXRzID09IDUwMCAmJiBrTWF4TGV2ZWwgPT0gMjA0NywKICAgICAgICAgICJwcmVzZXJ2ZWQgaVBhZE9TIGN1cnZlIGVuZHBvaW50cyIpOwogICAgY2hlY2sobGV2ZWxGb3JOaXRzKElOVDMyX01JTikgPT0gMCwgImlQYWRPUyBuZWdhdGl2ZSByZXF1ZXN0IHN0YXlzIG9mZiIpOwogICAgY2hlY2sobGV2ZWxGb3JOaXRzKDApID09IDAsICJpUGFkT1MgemVybyByZXF1ZXN0IHN0YXlzIG9mZiIpOwogICAgY2hlY2sobGV2ZWxGb3JOaXRzKElOVDMyX01BWCkgPT0gMjA0NywgImlQYWRPUyBvdmVyc2l6ZWQgcmVxdWVzdCBjbGFtcHMiKTsKICAgIGZvciAoaW50MzJfdCBmaXhlZCA9IDE7IGZpeGVkIDw9ICg1MDEgPDwgMTYpOyBmaXhlZCArPSAyNTcpIHsKICAgICAgICBjb25zdCB1aW50NjRfdCBzY2FsZSA9IDUwMFVMTCA8PCAxNjsKICAgICAgICBjb25zdCB1aW50NjRfdCBzY2FsZWQgPSAoKHVpbnQ2NF90KWZpeGVkICogMjA0NyArIHNjYWxlIC8gMikgLyBzY2FsZTsKICAgICAgICBjb25zdCB1aW50MzJfdCBvcmlnaW5hbCA9IHNjYWxlZCA8IDEgPyAxIDogc2NhbGVkID4gMjA0NyA/IDIwNDcgOiAodWludDMyX3Qpc2NhbGVkOwogICAgICAgIGNoZWNrKGxldmVsRm9yTml0cyhmaXhlZCkgPT0gb3JpZ2luYWwsICJpUGFkT1MgcmVxdWVzdCBtYXRjaGVzIHByZXZpb3VzIHByb3BvcnRpb25hbCBtYXBwaW5nIik7CiAgICB9CiAgICBmb3IgKHVpbnQzMl90IGxldmVsID0gMDsgbGV2ZWwgPD0gMjA0NzsgKytsZXZlbCkKICAgICAgICBjaGVjayhtaWxsaU5pdHNGb3JMZXZlbChsZXZlbCkgPT0gKHVpbnQ2NF90KWxldmVsICogNTAwMDAwIC8gMjA0NywKICAgICAgICAgICAgICAiaVBhZE9TIHJlYWRiYWNrIHN0YXlzIHVuY2hhbmdlZCIpOwojZW5kaWYKICAgIHByaW50ZigiUEFTUzogJXUgYmFja2xpZ2h0IGN1cnZlIGNoZWNrc1xuIiwgY2hlY2tzKTsKfQonJycucmVwbGFjZSgnQ09OU1RBTlRTJywgY29uc3RhbnRzKS5yZXBsYWNlKCdGVU5DVElPTlMnLCBmdW5jdGlvbignbWlsbGlOaXRzRm9yTGV2ZWwnKSArICdcbicgKyBmdW5jdGlvbignbGV2ZWxGb3JOaXRzJykpCgpmb3IgbWFya2VyIGluICgna0lPTWVzc2FnZVN5c3RlbVdpbGxOb3RTbGVlcCcsICdzaGVuZ19iYWNrbGlnaHRfbHBtX3NjYWxlJywgJ3NoZW5nX2JhY2tsaWdodF9wb2xpY3lfcmVmcmVzaCcsCiAgICAgICAgICAgICAgICdrTWFjTWFya2V0aW5nVGFibGUnLCAnX19EQVRBX0NPTlNULF9fY29uc3QnLCAnJmtNYWNNYXJrZXRpbmdUYWJsZVsxNl0nKToKICAgIGlmIG1hcmtlciBub3QgaW4gc291cmNlOgogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoZidGQUlMOiBBcHBsZUFSTUJhY2tsaWdodC5jcHAgbGFja3Mge21hcmtlciFyfScpCgp3aXRoIHRlbXBmaWxlLlRlbXBvcmFyeURpcmVjdG9yeSgpIGFzIHRtcDoKICAgIHRlc3QgPSBQYXRoKHRtcCkgLyAnYmFja2xpZ2h0LWN1cnZlLWhvc3QuY3BwJwogICAgdGVzdC53cml0ZV90ZXh0KHByb2dyYW0pCiAgICBmb3IgbmFtZSwgZmxhZ3MgaW4gWygnbWFjb3MnLCBbJy1EWE5VX1RBUkdFVF9PU19PU1g9MSddKSwgKCdpcGFkb3MnLCBbJy1EWE5VX1RBUkdFVF9PU19PU1g9MCddKSwgKCd1bnNldCcsIFtdKV06CiAgICAgICAgZXhlID0gUGF0aCh0bXApIC8gKCdiYWNrbGlnaHQtY3VydmUtJyArIG5hbWUpCiAgICAgICAgc3VicHJvY2Vzcy5ydW4oWydjKysnLCAnLXN0ZD1jKysxNycsICctV2FsbCcsICctV2V4dHJhJywgJy1XZXJyb3InLCAnLU8xJywgJy1nJywKICAgICAgICAgICAgICAgICAgICAgICAgJy1mc2FuaXRpemU9YWRkcmVzcyx1bmRlZmluZWQnLCAnLUknLCBzdHIoUEFDS0FHRSksICpmbGFncywgc3RyKHRlc3QpLCAnLW8nLCBzdHIoZXhlKV0sIGNoZWNrPVRydWUpCiAgICAgICAgcmVzdWx0ID0gc3VicHJvY2Vzcy5ydW4oW3N0cihleGUpXSwgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgdGV4dD1UcnVlKQogICAgICAgIHN5cy5zdGRlcnIud3JpdGUocmVzdWx0LnN0ZGVycikKICAgICAgICBwcmludChuYW1lICsgJzpcbicgKyByZXN1bHQuc3Rkb3V0LnN0cmlwKCkpCiAgICAgICAgaWYgcmVzdWx0LnJldHVybmNvZGU6CiAgICAgICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoJ0ZBSUw6IGJhY2tsaWdodCBjdXJ2ZSBob3N0IHRlc3RzICgnICsgbmFtZSArICcpJykKcHJpbnQoJ1BBU1M6IGJhY2tsaWdodCBjdXJ2ZSBob3N0IHRlc3RzJykK
+#!/usr/bin/env python3
+"""Host checks of the production nits/level mapping in AppleARMBacklight.cpp."""
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+PACKAGE = ROOT / 'kits/sheng' if (ROOT / 'kits/sheng').is_dir() else ROOT / 'package'
+source = (PACKAGE / 'AppleARMBacklight.cpp').read_text()
+
+
+def function(name):
+    start = source.index('    static uint32_t ' + name + '(')
+    opening = source.index('{', start)
+    depth = 1
+    end = opening + 1
+    while depth:
+        depth += (source[end] == '{') - (source[end] == '}')
+        end += 1
+    return source[start:end]
+
+
+const_start = source.index('#if defined(XNU_TARGET_OS_OSX) && XNU_TARGET_OS_OSX\nconstexpr uint32_t kMinNits')
+const_end = source.index('\nconstexpr uint32_t kStepMs', const_start)
+constants = source[const_start:const_end]
+
+program = r'''
+#include <stdint.h>
+#include <limits.h>
+#include <math.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include "LidClamshell.h"
+#include "ShengPowerPolicy.h"
+CONSTANTS
+FUNCTIONS
+static unsigned checks;
+static void check(bool ok, const char *message) {
+    ++checks;
+    if (!ok) { fprintf(stderr, "FAIL: %s\n", message); exit(1); }
+}
+int main() {
+#if defined(XNU_TARGET_OS_OSX) && XNU_TARGET_OS_OSX
+    check(kMinNits == 1 && kMinMilliNits == 1355 && kMidNits == 114 && kMaxNits == 500 && kMinLevel == 100 && kMaxLevel == 2047,
+          "macOS 17-step SharkyWoA-aligned curve endpoints");
+    // 17-entry marketing table aligned 1:1 with SharkyWoA g_PctToDbv[101] (linear DBV 100..2047).
+    static const uint32_t kSharkyDbv[17] = {
+        100, 222, 343, 465, 587, 708, 830, 952, 1074, 1195, 1317, 1439, 1560, 1682, 1804, 1925, 2047
+    };
+    check(sizeof(kMacMarketingTable) / sizeof(kMacMarketingTable[0]) == 17, "17-entry marketing table");
+    for (unsigned idx = 0; idx < 17; ++idx) {
+        check(kMacMarketingTable[idx] > 0, "no slider bar turns backlight off");
+        check(levelForNits(kMacMarketingTable[idx]) == kSharkyDbv[idx],
+              "marketing table maps bit-exactly to SharkyWoA g_PctToDbv");
+        if (idx > 0) {
+            check(kMacMarketingTable[idx] > kMacMarketingTable[idx - 1], "marketing table strictly increasing");
+            check(levelForNits(kMacMarketingTable[idx]) > levelForNits(kMacMarketingTable[idx - 1]),
+                  "marketing table hardware levels strictly increasing");
+        }
+    }
+    // Explicit 0/negative (display-off, sleep, lid close) still turns panel completely off (0);
+    // any positive request maps onto [100..2047] so slider bar 0 (1.355 nits = DBV 100) stays dim-readable.
+    check(levelForNits(INT32_MIN) == 0, "negative request blanks panel to 0");
+    check(levelForNits(0) == 0, "zero request blanks panel to 0");
+    check(levelForNits(1) == 100, "smallest positive request maps to kMinLevel (100)");
+    check(levelForNits(kMacMarketingTable[0]) == 100, "0 bars (DBV 100) stays dim-readable");
+    check(levelForNits(kMacMarketingTable[0] + 1) == 100, "just above bar 0 stays at kMinLevel");
+    check(levelForNits(3 << 16) > 300 && levelForNits(3 << 16) < 400, "3 nits is softly visible");
+    check(levelForNits(15 << 16) == 892, "15 nits maps to 892");
+    check(levelForNits(500 << 16) == 2047, "maximum endpoint");
+    check(levelForNits(INT32_MAX) == 2047, "oversized request clamps");
+    check(milliNitsForLevel(0) == 0, "off level reports 0 mNits");
+    check(milliNitsForLevel(1) == 1355, "low non-zero readback clamps to kMinMilliNits");
+    check(milliNitsForLevel(100) == 1355, "floor readback matches kMinMilliNits (1355 mNits)");
+    check(milliNitsForLevel(2047) == 500000, "max readback matches kMaxNits");
+    check(milliNitsForLevel(UINT32_MAX) == 500000, "high readback clamps");
+    // Display-off, sleep and lid-close still force hardware level 0.
+    check(lid_backlight_level(levelForNits(140 << 16), lid_backlight_dark(false, false, true)) == 0,
+          "display-off blanks panel to 0");
+    check(lid_backlight_level(levelForNits(140 << 16), lid_backlight_dark(false, true, false)) == 0,
+          "system sleep blanks panel to 0");
+    check(lid_backlight_level(levelForNits(500 << 16), lid_backlight_dark(true, false, false)) == 0,
+          "lid closed blanks panel to 0");
+    check(lid_backlight_level(levelForNits(0), lid_backlight_dark(false, false, false)) == 0,
+          "explicit 0 blanks panel to 0");
+    check(lid_backlight_level(levelForNits(kMacMarketingTable[0]), lid_backlight_dark(false, false, false)) == 100,
+          "awake 0 bars stays dim-readable at DBV 100");
+    // Balanced Low Power Mode scaling (~85% physical nits, floored at DBV 100, 0 stays 0).
+    check(sheng_backlight_lpm_scale(0, SHENG_PM_LOW_POWER) == 0, "LPM keeps 0 black");
+    check(sheng_backlight_lpm_scale(100, SHENG_PM_AUTO) == 100, "Auto preserves kMinLevel");
+    check(sheng_backlight_lpm_scale(2047, SHENG_PM_HIGH_POWER) == 2047, "High Power preserves level");
+    check(sheng_backlight_lpm_scale(100, SHENG_PM_LOW_POWER) == 100, "LPM keeps kMinLevel (100) readable");
+    check(sheng_backlight_lpm_scale(228, SHENG_PM_LOW_POWER) == 174, "LPM dims 228->174");
+    check(sheng_backlight_lpm_scale(892, SHENG_PM_LOW_POWER) == 838, "LPM dims 15-nit level ~85% nits");
+    check(sheng_backlight_lpm_scale(1627, SHENG_PM_LOW_POWER) == 1573, "LPM dims mid level ~85% nits");
+    check(sheng_backlight_lpm_scale(2047, SHENG_PM_LOW_POWER) == 1993, "LPM dims max level ~85% nits");
+    uint32_t prevLpm = 0;
+    for (uint32_t lv = 0; lv <= 2047; ++lv) {
+        const uint32_t s = sheng_backlight_lpm_scale(lv, SHENG_PM_LOW_POWER);
+        check(s <= lv && s >= prevLpm, "LPM scale is bounded and monotonic");
+        if (lv > 0) check(s > 0, "LPM never turns non-zero brightness into 0");
+        prevLpm = s;
+    }
+    uint32_t previous = 0;
+    for (int32_t fixed = 0; fixed <= (501 << 16); fixed += 256) {
+        const uint32_t level = levelForNits(fixed);
+        if (fixed <= 0) {
+            check(level == 0, "zero request is off (0)");
+        } else {
+            check(level >= 100 && level <= 2047, "visible output bounded to [100..2047]");
+        }
+        check(level >= previous, "monotonic request mapping");
+        previous = level;
+        if (fixed > kMacMarketingTable[0] && fixed < (500 << 16)) {
+            const long double nits = fixed / 65536.0L;
+            const long double ideal = logl(nits) / logl(1.003040572L);
+            check(fabsl((long double)level - ideal) < 1.5L, "integer curve matches independent exponential inverse");
+        }
+    }
+    previous = 0;
+    for (uint32_t level = 100; level <= 2047; ++level) {
+        const uint32_t milli = milliNitsForLevel(level);
+        check(milli >= previous, "monotonic readback");
+        previous = milli;
+        const uint32_t roundtrip = levelForNits((int32_t)(((uint64_t)milli << 16) / 1000));
+        check(abs((int)roundtrip - (int)level) <= 1, "roundtrip within one hardware level");
+        const long double idealMilli = 1000.0L * powl(1.003040572L, (long double)level);
+        const long double clampedIdeal = idealMilli < 1355.0L ? 1355.0L : idealMilli > 500000.0L ? 500000.0L : idealMilli;
+        check(fabsl((long double)milli - clampedIdeal) <= 1.0L,
+              "readback matches exponential response within one millinit");
+    }
+    const uint32_t q0 = levelForNits(kMacMarketingTable[0]), q1 = levelForNits((2 << 16) + (498 << 14));
+    const uint32_t q2 = levelForNits((2 << 16) + (498 << 15));
+    const uint32_t q3 = levelForNits((2 << 16) + 3 * (498 << 14)), q4 = levelForNits(500 << 16);
+    check(q1 - q0 > q2 - q1 && q2 - q1 > q3 - q2 && q3 - q2 > q4 - q3,
+          "upper quarters increase more gradually than lower quarters");
+    check(levelForNits(140 << 16) >= 1625 && levelForNits(140 << 16) <= 1630, "140 nits maps to ~1628 in exponential mode");
+    // Exact hardware checkpoints (DBV 100 = 1355 mNits + blc2 5-point 15000, 39033, 139701, 264292, 500000 mNits).
+    check(milliNitsForLevel(100) == 1355 && milliNitsForLevel(892) == 15000 && milliNitsForLevel(1207) == 39033 &&
+          milliNitsForLevel(1627) == 139701 && milliNitsForLevel(1837) == 264292 &&
+          milliNitsForLevel(2047) == 500000, "exact 100 + blc2 5-point millinits");
+    const int nits[] = {0, 2, 15, 39, 100, 140, 265, 500};
+    for (int value : nits) printf("%d nits -> level %u\n", value, levelForNits(value << 16));
+#else
+    check(kMinNits == 2 && kMidNits == 140 && kMaxNits == 500 && kMaxLevel == 2047,
+          "preserved iPadOS curve endpoints");
+    check(levelForNits(INT32_MIN) == 0, "iPadOS negative request stays off");
+    check(levelForNits(0) == 0, "iPadOS zero request stays off");
+    check(levelForNits(INT32_MAX) == 2047, "iPadOS oversized request clamps");
+    for (int32_t fixed = 1; fixed <= (501 << 16); fixed += 257) {
+        const uint64_t scale = 500ULL << 16;
+        const uint64_t scaled = ((uint64_t)fixed * 2047 + scale / 2) / scale;
+        const uint32_t original = scaled < 1 ? 1 : scaled > 2047 ? 2047 : (uint32_t)scaled;
+        check(levelForNits(fixed) == original, "iPadOS request matches previous proportional mapping");
+    }
+    for (uint32_t level = 0; level <= 2047; ++level)
+        check(milliNitsForLevel(level) == (uint64_t)level * 500000 / 2047,
+              "iPadOS readback stays unchanged");
+#endif
+    printf("PASS: %u backlight curve checks\n", checks);
+}
+'''.replace('CONSTANTS', constants).replace('FUNCTIONS', function('milliNitsForLevel') + '\n' + function('levelForNits'))
+
+for marker in ('kIOMessageSystemWillNotSleep', 'sheng_backlight_lpm_scale', 'sheng_backlight_policy_refresh',
+               'kMacMarketingTable', '__DATA_CONST,__const', '&kMacMarketingTable[16]'):
+    if marker not in source:
+        raise SystemExit(f'FAIL: AppleARMBacklight.cpp lacks {marker!r}')
+
+with tempfile.TemporaryDirectory() as tmp:
+    test = Path(tmp) / 'backlight-curve-host.cpp'
+    test.write_text(program)
+    for name, flags in [('macos', ['-DXNU_TARGET_OS_OSX=1']), ('ipados', ['-DXNU_TARGET_OS_OSX=0']), ('unset', [])]:
+        exe = Path(tmp) / ('backlight-curve-' + name)
+        subprocess.run(['c++', '-std=c++17', '-Wall', '-Wextra', '-Werror', '-O1', '-g',
+                        '-fsanitize=address,undefined', '-I', str(PACKAGE), *flags, str(test), '-o', str(exe)], check=True)
+        result = subprocess.run([str(exe)], capture_output=True, text=True)
+        sys.stderr.write(result.stderr)
+        print(name + ':\n' + result.stdout.strip())
+        if result.returncode:
+            raise SystemExit('FAIL: backlight curve host tests (' + name + ')')
+print('PASS: backlight curve host tests')

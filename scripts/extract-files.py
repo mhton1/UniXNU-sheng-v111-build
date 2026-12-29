@@ -1,1 +1,96 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJQdXQgdGhlIHByb3ByaWV0YXJ5IGZpbGVzIG9mIHByb3ByaWV0YXJ5LWZpbGVzLnR4dCBpbnRvIC5jYWNoZS9maXJtd2FyZS8sIGNoZWNrZWQgYWdhaW5zdCB0aGVpciBTSEEtMjU2LgoKdXNhZ2U6IGV4dHJhY3QtZmlsZXMucHkgW1NPVVJDRV0gWy0tc2VjdGlvbiBOQU1FXSBbLS1jaGVja10gWy0tZGV2aWNlIERJUl0KClNPVVJDRSBpcywgaW4gdGhlIG1hbm5lciBvZiBMaW5lYWdlT1MgZXh0cmFjdC1maWxlczoKICBESVIgICAgICAgICAgICBhIGR1bXAsIGEgbW91bnRlZCBwYXJ0aXRpb24gb3IgYSBjaGVja291dCBob2xkaW5nIHRoZSBsaXN0ZWQgcGF0aHMKICBIT1NUOkRJUiAgICAgICBhIHJ1bm5pbmcgc3lzdGVtLCByZWFkIHdpdGggInNzaCBIT1NUIGNhdCI7IG5vdGhpbmcgb24gaXQgaXMgY2hhbmdlZAogIChub25lKSAgICAgICAgIHRoZSBwdWJsaWMgbWlycm9yIG5hbWVkIGJ5ICJAZmV0Y2giIGluIHByb3ByaWV0YXJ5LWZpbGVzLnR4dAotLWNoZWNrIG9ubHkgdmVyaWZpZXMgd2hhdCBpcyBpbiAuY2FjaGUvZmlybXdhcmUgYW5kIGV4aXRzIDEgd2hlbiBhIHJlcXVpcmVkIGZpbGUgaXMgbWlzc2luZyBvciB3cm9uZy4KRmlsZXMgYWxyZWFkeSBwcmVzZW50IHdpdGggdGhlIHJpZ2h0IGhhc2ggYXJlIGxlZnQgYWxvbmU7IGEgZmlsZSB3aXRoIGEgd3JvbmcgaGFzaCBpcyBuZXZlciBrZXB0LgoiIiIKaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBoYXNobGliCmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCBzeXMKaW1wb3J0IHVybGxpYi5yZXF1ZXN0CmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKCmRlZiBkZXZpY2Vfcm9vdChhcmd1bWVudCk6CiAgICBpZiBhcmd1bWVudDoKICAgICAgICByZXR1cm4gUGF0aChhcmd1bWVudCkucmVzb2x2ZSgpCiAgICBoZXJlID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0KICAgICMgUnVuIGZyb20gdGhlIGJ1aWxkIHRyZWUsIHRoZSBkZXZpY2UgcmVwb3NpdG9yeSBpcyB0aGUgb25lIHRoYXQgInVuaXhudSB0cmVlIiBsaW5rZWQgLmNhY2hlL2Zpcm13YXJlIHRvLgogICAgbGluayA9IGhlcmUgLyAnLmNhY2hlL2Zpcm13YXJlJwogICAgcmV0dXJuIGxpbmsucmVzb2x2ZSgpLnBhcmVudHNbMV0gaWYgbGluay5pc19zeW1saW5rKCkgZWxzZSBoZXJlCgoKZGVmIGVudHJpZXMocGF0aCk6CiAgICBiYXNlLCBzZWN0aW9uLCByb3dzID0gTm9uZSwgJycsIFtdCiAgICBmb3IgbnVtYmVyLCBsaW5lIGluIGVudW1lcmF0ZShwYXRoLnJlYWRfdGV4dCgpLnNwbGl0bGluZXMoKSwgMSk6CiAgICAgICAgdGV4dCA9IGxpbmUuc3RyaXAoKQogICAgICAgIGlmIHRleHQuc3RhcnRzd2l0aCgnQGZldGNoICcpOgogICAgICAgICAgICBiYXNlID0gdGV4dC5zcGxpdChOb25lLCAxKVsxXS5yc3RyaXAoJy8nKSArICcvJwogICAgICAgIGVsaWYgdGV4dC5zdGFydHN3aXRoKCcjJyk6CiAgICAgICAgICAgIHNlY3Rpb24gPSB0ZXh0LmxzdHJpcCgnIyAnKS5zdHJpcCgpIG9yIHNlY3Rpb24KICAgICAgICBlbGlmIHRleHQ6CiAgICAgICAgICAgIG5hbWUsIF8sIGRpZ2VzdCA9IHRleHQucGFydGl0aW9uKCd8JykKICAgICAgICAgICAgaWYgbGVuKGRpZ2VzdCkgIT0gNjQ6CiAgICAgICAgICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KGYne3BhdGgubmFtZX06e251bWJlcn06IGV4cGVjdGVkIHBhdGh8c2hhMjU2JykKICAgICAgICAgICAgcm93cy5hcHBlbmQoKG5hbWUubHN0cmlwKCctJyksIGRpZ2VzdCwgbmFtZS5zdGFydHN3aXRoKCctJyksIHNlY3Rpb24pKQogICAgcmV0dXJuIGJhc2UsIHJvd3MKCgpkZWYgcmVhZF9zb3VyY2Uoc291cmNlLCBiYXNlLCBuYW1lKToKICAgIGlmIHNvdXJjZSBpcyBOb25lOgogICAgICAgIGlmIG5vdCBiYXNlOgogICAgICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KCdubyBTT1VSQ0UgZ2l2ZW4gYW5kIHByb3ByaWV0YXJ5LWZpbGVzLnR4dCBoYXMgbm8gQGZldGNoJykKICAgICAgICB3aXRoIHVybGxpYi5yZXF1ZXN0LnVybG9wZW4odXJsbGliLnJlcXVlc3QuUmVxdWVzdChiYXNlICsgbmFtZSwgaGVhZGVycz17J1VzZXItQWdlbnQnOiAndW5peG51LWV4dHJhY3QtZmlsZXMnfSksIHRpbWVvdXQ9NjApIGFzIHJlcGx5OgogICAgICAgICAgICByZXR1cm4gcmVwbHkucmVhZCgpCiAgICBpZiAnOicgaW4gc291cmNlIGFuZCBub3QgUGF0aChzb3VyY2UpLmV4aXN0cygpOgogICAgICAgIGhvc3QsIF8sIGRpcmVjdG9yeSA9IHNvdXJjZS5wYXJ0aXRpb24oJzonKQogICAgICAgIHJldHVybiBzdWJwcm9jZXNzLnJ1bihbJ3NzaCcsICctbycsICdCYXRjaE1vZGU9eWVzJywgaG9zdCwgJ2NhdCcsIGYne2RpcmVjdG9yeS5yc3RyaXAoIi8iKX0ve25hbWV9J10sIGNoZWNrPVRydWUsIGNhcHR1cmVfb3V0cHV0PVRydWUpLnN0ZG91dAogICAgcmV0dXJuIChQYXRoKHNvdXJjZSkgLyBuYW1lKS5yZWFkX2J5dGVzKCkKCgpkZWYgbWFpbigpOgogICAgcGFyc2VyID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoZGVzY3JpcHRpb249X19kb2NfXywgZm9ybWF0dGVyX2NsYXNzPWFyZ3BhcnNlLlJhd0Rlc2NyaXB0aW9uSGVscEZvcm1hdHRlcikKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJ3NvdXJjZScsIG5hcmdzPSc/JykKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJy0tc2VjdGlvbicsIGhlbHA9J29ubHkgdGhlIGVudHJpZXMgdW5kZXIgdGhpcyBoZWFkaW5nIG9mIHByb3ByaWV0YXJ5LWZpbGVzLnR4dCcpCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCctLWNoZWNrJywgYWN0aW9uPSdzdG9yZV90cnVlJykKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJy0tZGV2aWNlJywgaGVscD0nZGV2aWNlIHJlcG9zaXRvcnkgKGRlZmF1bHQ6IHRoaXMgb25lKScpCiAgICBhcmdzID0gcGFyc2VyLnBhcnNlX2FyZ3MoKQogICAgcm9vdCA9IGRldmljZV9yb290KGFyZ3MuZGV2aWNlKQogICAgYmFzZSwgcm93cyA9IGVudHJpZXMocm9vdCAvICdwcm9wcmlldGFyeS1maWxlcy50eHQnKQogICAgb3V0ID0gcm9vdCAvICcuY2FjaGUvZmlybXdhcmUnCiAgICBmYWlsZWQgPSAwCiAgICBmb3IgbmFtZSwgZGlnZXN0LCBvcHRpb25hbCwgc2VjdGlvbiBpbiByb3dzOgogICAgICAgIGlmIGFyZ3Muc2VjdGlvbiBhbmQgYXJncy5zZWN0aW9uLmxvd2VyKCkgbm90IGluIHNlY3Rpb24ubG93ZXIoKToKICAgICAgICAgICAgY29udGludWUKICAgICAgICB0YXJnZXQgPSBvdXQgLyBuYW1lCiAgICAgICAgaWYgdGFyZ2V0LmlzX2ZpbGUoKSBhbmQgaGFzaGxpYi5zaGEyNTYodGFyZ2V0LnJlYWRfYnl0ZXMoKSkuaGV4ZGlnZXN0KCkgPT0gZGlnZXN0OgogICAgICAgICAgICBwcmludChmJ29rICAgICAgIHtuYW1lfScpCiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgaWYgYXJncy5jaGVjazoKICAgICAgICAgICAgcHJpbnQoZid7Im9wdGlvbmFsICIgaWYgb3B0aW9uYWwgZWxzZSAiTUlTU0lORyAgIn17bmFtZX0nKQogICAgICAgICAgICBmYWlsZWQgKz0gbm90IG9wdGlvbmFsCiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgdHJ5OgogICAgICAgICAgICBkYXRhID0gcmVhZF9zb3VyY2UoYXJncy5zb3VyY2UsIGJhc2UsIG5hbWUpCiAgICAgICAgZXhjZXB0IChPU0Vycm9yLCBzdWJwcm9jZXNzLkNhbGxlZFByb2Nlc3NFcnJvciwgVmFsdWVFcnJvcikgYXMgZXJyb3I6CiAgICAgICAgICAgIHByaW50KGYneyJvcHRpb25hbCAiIGlmIG9wdGlvbmFsIGVsc2UgIkZBSUxFRCAgICJ9e25hbWV9OiB7ZXJyb3J9JykKICAgICAgICAgICAgZmFpbGVkICs9IG5vdCBvcHRpb25hbAogICAgICAgICAgICBjb250aW51ZQogICAgICAgIGlmIGhhc2hsaWIuc2hhMjU2KGRhdGEpLmhleGRpZ2VzdCgpICE9IGRpZ2VzdDoKICAgICAgICAgICAgcHJpbnQoZidGQUlMRUQgICB7bmFtZX06IHNoYTI1NiBkaWZmZXJzLCBub3Qga2VwdCcpCiAgICAgICAgICAgIGZhaWxlZCArPSAxCiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgdGFyZ2V0LnBhcmVudC5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCiAgICAgICAgdGFyZ2V0LndyaXRlX2J5dGVzKGRhdGEpCiAgICAgICAgcHJpbnQoZidleHRyYWN0ZWQge25hbWV9ICh7bGVuKGRhdGEpfSBieXRlcyknKQogICAgcmV0dXJuIDEgaWYgZmFpbGVkIGVsc2UgMAoKCnN5cy5leGl0KG1haW4oKSkK
+#!/usr/bin/env python3
+"""Put the proprietary files of proprietary-files.txt into .cache/firmware/, checked against their SHA-256.
+
+usage: extract-files.py [SOURCE] [--section NAME] [--check] [--device DIR]
+
+SOURCE is, in the manner of LineageOS extract-files:
+  DIR            a dump, a mounted partition or a checkout holding the listed paths
+  HOST:DIR       a running system, read with "ssh HOST cat"; nothing on it is changed
+  (none)         the public mirror named by "@fetch" in proprietary-files.txt
+--check only verifies what is in .cache/firmware and exits 1 when a required file is missing or wrong.
+Files already present with the right hash are left alone; a file with a wrong hash is never kept.
+"""
+import argparse
+import hashlib
+import subprocess
+import sys
+import urllib.request
+from pathlib import Path
+
+
+def device_root(argument):
+    if argument:
+        return Path(argument).resolve()
+    here = Path(__file__).resolve().parents[1]
+    # Run from the build tree, the device repository is the one that "unixnu tree" linked .cache/firmware to.
+    link = here / '.cache/firmware'
+    return link.resolve().parents[1] if link.is_symlink() else here
+
+
+def entries(path):
+    base, section, rows = None, '', []
+    for number, line in enumerate(path.read_text().splitlines(), 1):
+        text = line.strip()
+        if text.startswith('@fetch '):
+            base = text.split(None, 1)[1].rstrip('/') + '/'
+        elif text.startswith('#'):
+            section = text.lstrip('# ').strip() or section
+        elif text:
+            name, _, digest = text.partition('|')
+            if len(digest) != 64:
+                raise SystemExit(f'{path.name}:{number}: expected path|sha256')
+            rows.append((name.lstrip('-'), digest, name.startswith('-'), section))
+    return base, rows
+
+
+def read_source(source, base, name):
+    if source is None:
+        if not base:
+            raise SystemExit('no SOURCE given and proprietary-files.txt has no @fetch')
+        with urllib.request.urlopen(urllib.request.Request(base + name, headers={'User-Agent': 'unixnu-extract-files'}), timeout=60) as reply:
+            return reply.read()
+    if ':' in source and not Path(source).exists():
+        host, _, directory = source.partition(':')
+        return subprocess.run(['ssh', '-o', 'BatchMode=yes', host, 'cat', f'{directory.rstrip("/")}/{name}'], check=True, capture_output=True).stdout
+    return (Path(source) / name).read_bytes()
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument('source', nargs='?')
+    parser.add_argument('--section', help='only the entries under this heading of proprietary-files.txt')
+    parser.add_argument('--check', action='store_true')
+    parser.add_argument('--device', help='device repository (default: this one)')
+    args = parser.parse_args()
+    root = device_root(args.device)
+    base, rows = entries(root / 'proprietary-files.txt')
+    out = root / '.cache/firmware'
+    failed = 0
+    for name, digest, optional, section in rows:
+        if args.section and args.section.lower() not in section.lower():
+            continue
+        target = out / name
+        if target.is_file() and hashlib.sha256(target.read_bytes()).hexdigest() == digest:
+            print(f'ok       {name}')
+            continue
+        if args.check:
+            print(f'{"optional " if optional else "MISSING  "}{name}')
+            failed += not optional
+            continue
+        try:
+            data = read_source(args.source, base, name)
+        except (OSError, subprocess.CalledProcessError, ValueError) as error:
+            print(f'{"optional " if optional else "FAILED   "}{name}: {error}')
+            failed += not optional
+            continue
+        if hashlib.sha256(data).hexdigest() != digest:
+            print(f'FAILED   {name}: sha256 differs, not kept')
+            failed += 1
+            continue
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes(data)
+        print(f'extracted {name} ({len(data)} bytes)')
+    return 1 if failed else 0
+
+
+sys.exit(main())

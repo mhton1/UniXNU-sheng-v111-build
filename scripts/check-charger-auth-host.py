@@ -1,1 +1,14 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJFeGVyY2lzZSBjaGFyZ2VyIGNoYWxsZW5nZSByZXNwb25zZXMgd2l0aCBtYWNPUyBDb21tb25DcnlwdG8gYXMgdGhlIHBlZXIuIiIiCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgdGVtcGZpbGUKClJPT1QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpQQUNLQUdFID0gUk9PVCAvICdraXRzL3NoZW5nJyBpZiAoUk9PVCAvICdraXRzL3NoZW5nJykuaXNfZGlyKCkgZWxzZSBST09UIC8gJ3BhY2thZ2UnCndpdGggdGVtcGZpbGUuVGVtcG9yYXJ5RGlyZWN0b3J5KCkgYXMgZGlyZWN0b3J5OgogICAgZXhlY3V0YWJsZSA9IFBhdGgoZGlyZWN0b3J5KSAvICdjaGFyZ2UtYXV0aCcKICAgIHN1YnByb2Nlc3MucnVuKFsnY2MnLCAnLXN0ZD1jMTEnLCAnLVdhbGwnLCAnLVdleHRyYScsICctV2Vycm9yJywgJy1PMScsICctZycsCiAgICAgICAgICAgICAgICAgICAgJy1mc2FuaXRpemU9YWRkcmVzcyx1bmRlZmluZWQnLCBzdHIoUEFDS0FHRSAvICd0ZXN0cy9jaGFyZ2VfYXV0aF9ob3N0LmMnKSwKICAgICAgICAgICAgICAgICAgICBzdHIoUEFDS0FHRSAvICdTaGVuZ0NoYXJnZUF1dGguYycpLCAnLW8nLCBzdHIoZXhlY3V0YWJsZSldLCBjaGVjaz1UcnVlKQogICAgc3VicHJvY2Vzcy5ydW4oW3N0cihleGVjdXRhYmxlKV0sIGNoZWNrPVRydWUpCg==
+#!/usr/bin/env python3
+"""Exercise charger challenge responses with macOS CommonCrypto as the peer."""
+from pathlib import Path
+import subprocess
+import tempfile
+
+ROOT = Path(__file__).resolve().parents[1]
+PACKAGE = ROOT / 'kits/sheng' if (ROOT / 'kits/sheng').is_dir() else ROOT / 'package'
+with tempfile.TemporaryDirectory() as directory:
+    executable = Path(directory) / 'charge-auth'
+    subprocess.run(['cc', '-std=c11', '-Wall', '-Wextra', '-Werror', '-O1', '-g',
+                    '-fsanitize=address,undefined', str(PACKAGE / 'tests/charge_auth_host.c'),
+                    str(PACKAGE / 'ShengChargeAuth.c'), '-o', str(executable)], check=True)
+    subprocess.run([str(executable)], check=True)

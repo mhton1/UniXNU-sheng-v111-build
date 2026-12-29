@@ -1,1 +1,19 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaAojIEtlZXAgdGhlIGxhdGVzdCBjYW1lcmEgZnJhbWUgZm9yIGFuIHVuYXR0ZW5kZWQgZGV2aWNlIHRlc3QuCnNldCAtZXVvIHBpcGVmYWlsCmlmIFtbICQjIC1sdCAxIHx8ICQjIC1ndCAzIF1dOyB0aGVuCiAgICBlY2hvICd1c2FnZTogY2FwdHVyZS1zaGVuZy1jYW1lcmEuc2ggT1VUUFVULmpwZyBbaW50ZXJ2YWxfc2Vjb25kcz0xNV0gW2R1cmF0aW9uX3NlY29uZHM9MTgwMF0nID4mMgogICAgZXhpdCAyCmZpCm91dHB1dD0kMQppbnRlcnZhbD0kezI6LTE1fQpkdXJhdGlvbj0kezM6LTE4MDB9CmlmIFtbICEgJGludGVydmFsID1+IF5bMS05XVswLTldKiQgfHwgISAkZHVyYXRpb24gPX4gXlsxLTldWzAtOV0qJCBdXTsgdGhlbgogICAgZWNobyAnaW50ZXJ2YWwgYW5kIGR1cmF0aW9uIG11c3QgYmUgcG9zaXRpdmUgaW50ZWdlciBzZWNvbmRzJyA+JjIKICAgIGV4aXQgMgpmaQpta2RpciAtcCAiJChkaXJuYW1lICIkb3V0cHV0IikiCmV4ZWMgZmZtcGVnIC1ub3N0ZGluIC1oaWRlX2Jhbm5lciAtbG9nbGV2ZWwgZXJyb3IgXAogICAgLWYgYXZmb3VuZGF0aW9uIC1waXhlbF9mb3JtYXQgdXl2eTQyMiAtZnJhbWVyYXRlIDMwIC12aWRlb19zaXplIDEyODB4NzIwIFwKICAgIC1pICIke0NBTUVSQV9ERVZJQ0U6LTB9Om5vbmUiIC12ZiAiZnBzPTEvJGludGVydmFsIiAtcTp2IDIgXAogICAgLXVwZGF0ZSAxIC1hdG9taWNfd3JpdGluZyAxIC10ICIkZHVyYXRpb24iIC15ICIkb3V0cHV0Igo=
+#!/usr/bin/env bash
+# Keep the latest camera frame for an unattended device test.
+set -euo pipefail
+if [[ $# -lt 1 || $# -gt 3 ]]; then
+    echo 'usage: capture-sheng-camera.sh OUTPUT.jpg [interval_seconds=15] [duration_seconds=1800]' >&2
+    exit 2
+fi
+output=$1
+interval=${2:-15}
+duration=${3:-1800}
+if [[ ! $interval =~ ^[1-9][0-9]*$ || ! $duration =~ ^[1-9][0-9]*$ ]]; then
+    echo 'interval and duration must be positive integer seconds' >&2
+    exit 2
+fi
+mkdir -p "$(dirname "$output")"
+exec ffmpeg -nostdin -hide_banner -loglevel error \
+    -f avfoundation -pixel_format uyvy422 -framerate 30 -video_size 1280x720 \
+    -i "${CAMERA_DEVICE:-0}:none" -vf "fps=1/$interval" -q:v 2 \
+    -update 1 -atomic_writing 1 -t "$duration" -y "$output"

@@ -1,1 +1,114 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVCAqLwojaW5jbHVkZSAiQ29uc3RhbnRVcGxvYWRzLmgiCiNpbmNsdWRlIDxrZXJuL2NwdV9kYXRhLmg+CiNpbmNsdWRlIDxhcm0vcG1hcC5oPgojaW5jbHVkZSA8cGV4cGVydC9wZXhwZXJ0Lmg+CiNpbmNsdWRlIDx2bS92bV9rZXJuLmg+CiNpbmNsdWRlIDx2bS92bV9tYXAuaD4KI2luY2x1ZGUgPHN0cmluZy5oPgojaWYgREVWRUxPUE1FTlQgfHwgREVCVUcKdm9sYXRpbGUgaW50IG5hdGl2ZV9jb25zdGFudHNfc3RhdHVzID0gLTE7CnZvbGF0aWxlIHVpbnQzMl90IG5hdGl2ZV9jb25zdGFudHNfcmVmdXNhbF9tYXNrOwp2b2xhdGlsZSB1aW50MzJfdCBuYXRpdmVfY29uc3RhbnRzX291dHB1dF9wcmVzZXJ2ZWQ7CnZvbGF0aWxlIHVpbnQzMl90IG5hdGl2ZV9jb25zdGFudHNfd3JpdHRlbl9ieXRlczsKdm9sYXRpbGUgdWludDMyX3QgbmF0aXZlX2NvbnN0YW50c19wYWRkZWRfYnl0ZXM7CnZvbGF0aWxlIHVpbnQzMl90IG5hdGl2ZV9jb25zdGFudHNfYWxsb2NhdGlvbnNfcmVsZWFzZWQ7CnZvbGF0aWxlIHVpbnQ2NF90IG5hdGl2ZV9jb25zdGFudHNfYV9wb2ludGVyOwp2b2xhdGlsZSB1aW50NjRfdCBuYXRpdmVfY29uc3RhbnRzX2JfcG9pbnRlcjsKdm9sYXRpbGUgdWludDY0X3QgbmF0aXZlX2NvbnN0YW50c19vdXRwdXRfcG9pbnRlcjsKdWludDY0X3QgbmF0aXZlX2NvbnN0YW50c19waHlzaWNhbFs2XTsKCl9fYXR0cmlidXRlX18oKG5vaW5saW5lKSkgdm9pZCBuYXRpdmVfY29uc3RhbnRzX2NoZWNrcG9pbnQodm9pZCkKewogICAgX19hc21fXyB2b2xhdGlsZSgiIiA6OjogIm1lbW9yeSIpOwp9CnN0YXRpYyBpbnQgc2VudGluZWwoY29uc3QgdWludDhfdCAqZHN0KQp7CiAgICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwgNDA5NjsgKytpKSBpZiAoZHN0W2ldICE9IDB4NmIpIHJldHVybiAwOwogICAgcmV0dXJuIDE7Cn0Kdm9pZCBuYXRpdmVfY29uc3RhbnRzX3Byb2JlKHZvaWQpCnsKICAgIGludCBlbmFibGVkID0gMDsKICAgIGlmICghUEVfcGFyc2VfYm9vdF9hcmduKCJvZmZsaW5lLWNvbnN0YW50cyIsICZlbmFibGVkLCBzaXplb2YoZW5hYmxlZCkpIHx8ICFlbmFibGVkKSByZXR1cm47CiAgICB2bV9vZmZzZXRfdCBhbGxvY2F0aW9uc1szXSA9IHswfTsKICAgIG5hdGl2ZV9jb25zdGFudHNfc3RhdHVzID0gMTsKICAgIGlmIChQQUdFX1NJWkUgIT0gNDA5NiB8fCBwYWdlX3NpemUgIT0gNDA5NiB8fCBWTV9NQVBfUEFHRV9TSVpFKGtlcm5lbF9tYXApICE9IDQwOTYpIGdvdG8gZG9uZTsKICAgIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCAzOyArK2kpIHsKICAgICAgICAvKiBTaXplIGluY2x1ZGVzIGEgcmVhbCBmaW5hbCBndWFyZCBwYWdlLCBuZXZlciBhIGxvZ2ljYWwgbWFwcGVkIHRhaWwuICovCiAgICAgICAgaWYgKGtlcm5lbF9tZW1vcnlfYWxsb2NhdGUoa2VybmVsX21hcCwgJmFsbG9jYXRpb25zW2ldLCA4MTkyLCA0MDk1LAogICAgICAgICAgICBLTUFfTk9QQUdFV0FJVCB8IEtNQV9LT0JKRUNUIHwgS01BX0RBVEEgfCBLTUFfR1VBUkRfTEFTVCwKICAgICAgICAgICAgVk1fS0VSTl9NRU1PUllfRElBRykpIGdvdG8gZG9uZTsKICAgICAgICBuYXRpdmVfY29uc3RhbnRzX3BoeXNpY2FsWzIqaV0gPSBrdnRvcGh5cyhhbGxvY2F0aW9uc1tpXSk7CiAgICAgICAgbmF0aXZlX2NvbnN0YW50c19waHlzaWNhbFsyKmkrMV0gPSBrdnRvcGh5cyhhbGxvY2F0aW9uc1tpXSArIDQwOTYpOwogICAgICAgIGlmICghbmF0aXZlX2NvbnN0YW50c19waHlzaWNhbFsyKmldIHx8IG5hdGl2ZV9jb25zdGFudHNfcGh5c2ljYWxbMippKzFdKSBnb3RvIGRvbmU7CiAgICB9CiAgICBuYXRpdmVfY29uc3RhbnRzX2FfcG9pbnRlciA9IGFsbG9jYXRpb25zWzBdOwogICAgbmF0aXZlX2NvbnN0YW50c19iX3BvaW50ZXIgPSBhbGxvY2F0aW9uc1sxXTsKICAgIG5hdGl2ZV9jb25zdGFudHNfb3V0cHV0X3BvaW50ZXIgPSBhbGxvY2F0aW9uc1syXTsKICAgIHVpbnQ4X3QgKmEgPSAodWludDhfdCAqKShhbGxvY2F0aW9uc1swXSArIDQwOTYgLSA4KTsKICAgIHVpbnQ4X3QgKmIgPSAodWludDhfdCAqKShhbGxvY2F0aW9uc1sxXSArIDQwOTYgLSA4MCk7CiAgICB1aW50OF90ICpwYWdlID0gKHVpbnQ4X3QgKilhbGxvY2F0aW9uc1syXTsKICAgIHVpbnQ4X3QgKmRzdCA9IHBhZ2UgKyA0MDk2IC0gMjU2OwogICAgbWVtc2V0KCh2b2lkICopYWxsb2NhdGlvbnNbMF0sIDB4MzksIDQwOTYpOwogICAgbWVtc2V0KCh2b2lkICopYWxsb2NhdGlvbnNbMV0sIDB4NDksIDQwOTYpOwogICAgZm9yICh1bnNpZ25lZCBpID0gMDsgaSA8IDg7ICsraSkgYVtpXSA9ICh1aW50OF90KShpICsgMSk7CiAgICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwgODA7ICsraSkgYltpXSA9ICh1aW50OF90KShpICsgMTcpOwogICAgc3RydWN0IGFpcl9jb25zdGFudF9iaW5kaW5nIGJpbmRpbmdzWzE2XSA9IHswfTsKICAgIGJpbmRpbmdzWzNdID0gKHN0cnVjdCBhaXJfY29uc3RhbnRfYmluZGluZyl7YSwgOCwgOH07CiAgICBiaW5kaW5nc1s3XSA9IChzdHJ1Y3QgYWlyX2NvbnN0YW50X2JpbmRpbmcpe2IsIDgwLCA4MH07CiAgICBzdHJ1Y3QgYWlyX2NvbnN0YW50X3JhbmdlIHJhbmdlc1syXSA9IHt7MywgMCwgNjQsIDY0fSwgezcsIDY0LCAxMjgsIDEyOH19OwogICAgc3RydWN0IGFpcl9jb25zdGFudF9yZWFkIHJlYWRzWzJdID0ge3szLCAwLCA4fSwgezcsIDY0LCAxNn19OwogICAgdWludDMyX3QgaW1tZWRpYXRlc1s0XSA9IHsweDExMjIzMzQ0LCAweDg5YWJjZGVmLCAwLCAweGZmZmZmZmZmfTsKICAgIHN0cnVjdCBhaXJfY29uc3RhbnRfbGF5b3V0IGxheW91dCA9IHsyNTYsIDY0LCA2NCwgMTI4LCByYW5nZXMsIDIsIHJlYWRzLCAyLCAyMDgsIDQsIGltbWVkaWF0ZXN9OwogICAgbmF0aXZlX2NvbnN0YW50c19vdXRwdXRfcHJlc2VydmVkID0gMTsKICAgIG5hdGl2ZV9jb25zdGFudHNfc3RhdHVzID0gMjsKICAgIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCAxMDsgKytpKSB7CiAgICAgICAgc3RydWN0IGFpcl9jb25zdGFudF9sYXlvdXQgYmFkID0gbGF5b3V0OwogICAgICAgIHN0cnVjdCBhaXJfY29uc3RhbnRfYmluZGluZyBzYXZlZCA9IGJpbmRpbmdzWzNdOwogICAgICAgIHN0cnVjdCBhaXJfY29uc3RhbnRfcmVhZCByZWFkX3NhdmVkID0gcmVhZHNbMF07CiAgICAgICAgc3RydWN0IGFpcl9jb25zdGFudF9yYW5nZSByYW5nZV9zYXZlZCA9IHJhbmdlc1sxXTsKICAgICAgICBzaXplX3QgY2FwYWNpdHkgPSAyNTY7CiAgICAgICAgdWludDMyX3QgZXhwZWN0ZWQ7CiAgICAgICAgaWYgKGkgPT0gMCkgeyBjYXBhY2l0eSA9IDI1NTsgZXhwZWN0ZWQgPSBBSVJfQ09OU1RBTlRfQ0FQQUNJVFk7IH0KICAgICAgICBlbHNlIGlmIChpID09IDEpIHsgYmFkLnVwbG9hZF9hbGlnbm1lbnQgPSA0ODsgZXhwZWN0ZWQgPSBBSVJfQ09OU1RBTlRfTEFZT1VUOyB9CiAgICAgICAgZWxzZSBpZiAoaSA9PSAyKSB7IGJpbmRpbmdzWzNdLmJ5dGVzID0gNzsgZXhwZWN0ZWQgPSBBSVJfQ09OU1RBTlRfQklORElORzsgfQogICAgICAgIGVsc2UgaWYgKGkgPT0gMykgeyBiaW5kaW5nc1szXS5kYXRhID0gTlVMTDsgZXhwZWN0ZWQgPSBBSVJfQ09OU1RBTlRfQklORElORzsgfQogICAgICAgIGVsc2UgaWYgKGkgPT0gNCkgeyByZWFkc1swXS5ieXRlcyA9IDEyOyBleHBlY3RlZCA9IEFJUl9DT05TVEFOVF9SRUFEOyB9CiAgICAgICAgZWxzZSBpZiAoaSA9PSA1KSB7IHJhbmdlc1sxXS5kZXN0aW5hdGlvbl9iZWdpbiA9IDY0OyBleHBlY3RlZCA9IEFJUl9DT05TVEFOVF9MQVlPVVQ7IH0KICAgICAgICBlbHNlIGlmIChpID09IDYpIHsgYmluZGluZ3NbM10uZGF0YSA9IGRzdDsgZXhwZWN0ZWQgPSBBSVJfQ09OU1RBTlRfQUxJQVM7IH0KICAgICAgICBlbHNlIGlmIChpID09IDcpIHsgYmFkLmltbWVkaWF0ZXMgPSAoY29uc3QgdWludDMyX3QgKilkc3Q7IGV4cGVjdGVkID0gQUlSX0NPTlNUQU5UX0FMSUFTOyB9CiAgICAgICAgZWxzZSBpZiAoaSA9PSA4KSB7IGJhZC5yYW5nZXMgPSAoY29uc3Qgc3RydWN0IGFpcl9jb25zdGFudF9yYW5nZSAqKWRzdDsgZXhwZWN0ZWQgPSBBSVJfQ09OU1RBTlRfQUxJQVM7IH0KICAgICAgICBlbHNlIHsgYmFkLmltbWVkaWF0ZV9iZWdpbiA9IDY0OyBleHBlY3RlZCA9IEFJUl9DT05TVEFOVF9MQVlPVVQ7IH0KICAgICAgICBtZW1zZXQocGFnZSwgMHg2YiwgNDA5Nik7CiAgICAgICAgc3RydWN0IGFpcl9jb25zdGFudF9yZXN1bHQgciA9IGFpcl9wYWNrX2NvbnN0YW50cygmYmFkLCBiaW5kaW5ncywgZHN0LCBjYXBhY2l0eSk7CiAgICAgICAgaWYgKHIuc3RhdHVzID09IGV4cGVjdGVkICYmICFyLndyaXR0ZW5fYnl0ZXMgJiYgIXIucGFkZGVkX2J5dGVzKQogICAgICAgICAgICBuYXRpdmVfY29uc3RhbnRzX3JlZnVzYWxfbWFzayB8PSAxdSA8PCBpOwogICAgICAgIGlmICghc2VudGluZWwocGFnZSkpIG5hdGl2ZV9jb25zdGFudHNfb3V0cHV0X3ByZXNlcnZlZCA9IDA7CiAgICAgICAgYmluZGluZ3NbM10gPSBzYXZlZDsKICAgICAgICByZWFkc1swXSA9IHJlYWRfc2F2ZWQ7CiAgICAgICAgcmFuZ2VzWzFdID0gcmFuZ2Vfc2F2ZWQ7CiAgICB9CiAgICBuYXRpdmVfY29uc3RhbnRzX3N0YXR1cyA9IDM7CiAgICBzdHJ1Y3QgYWlyX2NvbnN0YW50X3Jlc3VsdCByID0gYWlyX3BhY2tfY29uc3RhbnRzKCZsYXlvdXQsIGJpbmRpbmdzLCBkc3QsIDI1Nik7CiAgICBuYXRpdmVfY29uc3RhbnRzX3dyaXR0ZW5fYnl0ZXMgPSByLndyaXR0ZW5fYnl0ZXM7CiAgICBuYXRpdmVfY29uc3RhbnRzX3BhZGRlZF9ieXRlcyA9IHIucGFkZGVkX2J5dGVzOwogICAgaWYgKHIuc3RhdHVzIHx8IHIud3JpdHRlbl9ieXRlcyAhPSAxNDQgfHwgci5wYWRkZWRfYnl0ZXMgIT0gMTA0KSBnb3RvIGRvbmU7CiAgICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwgNDA5NjsgKytpKSB7CiAgICAgICAgdWludDhfdCBleHBlY3RlZCA9IDB4NmI7CiAgICAgICAgaWYgKGkgPj0gMzg0MCArIDY0ICYmIGkgPCAzODQwICsgMTI4KSBleHBlY3RlZCA9IGkgPCAzODQwICsgNzIgPyBhW2kgLSAzODQwIC0gNjRdIDogMDsKICAgICAgICBpZiAoaSA+PSAzODQwICsgMTI4ICYmIGkgPCAzODQwICsgMTkyKSBleHBlY3RlZCA9IGkgPCAzODQwICsgMTQ0ID8gYltpIC0gMzg0MCAtIDY0XSA6IDA7CiAgICAgICAgaWYgKGkgPj0gMzg0MCArIDIwOCAmJiBpIDwgMzg0MCArIDIyNCkgewogICAgICAgICAgICB1bnNpZ25lZCBvZmZzZXQgPSBpIC0gMzg0MCAtIDIwODsKICAgICAgICAgICAgZXhwZWN0ZWQgPSAodWludDhfdCkoaW1tZWRpYXRlc1tvZmZzZXQgLyA0XSA+PiAoKG9mZnNldCAlIDQpICogOCkpOwogICAgICAgIH0KICAgICAgICBpZiAocGFnZVtpXSAhPSBleHBlY3RlZCkgZ290byBkb25lOwogICAgfQogICAgbmF0aXZlX2NvbnN0YW50c19zdGF0dXMgPSBuYXRpdmVfY29uc3RhbnRzX3JlZnVzYWxfbWFzayA9PSAxMDIzICYmIG5hdGl2ZV9jb25zdGFudHNfb3V0cHV0X3ByZXNlcnZlZCA/IDAgOiA0Owpkb25lOgogICAgbmF0aXZlX2NvbnN0YW50c19jaGVja3BvaW50KCk7CiAgICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwgMzsgKytpKSBpZiAoYWxsb2NhdGlvbnNbaV0pIGttZW1fZnJlZShrZXJuZWxfbWFwLCBhbGxvY2F0aW9uc1tpXSwgODE5Mik7CiAgICBuYXRpdmVfY29uc3RhbnRzX2FfcG9pbnRlciA9IG5hdGl2ZV9jb25zdGFudHNfYl9wb2ludGVyID0gbmF0aXZlX2NvbnN0YW50c19vdXRwdXRfcG9pbnRlciA9IDA7CiAgICBuYXRpdmVfY29uc3RhbnRzX2FsbG9jYXRpb25zX3JlbGVhc2VkID0gMTsKfQojZW5kaWYK
+/* SPDX-License-Identifier: MIT */
+#include "ConstantUploads.h"
+#include <kern/cpu_data.h>
+#include <arm/pmap.h>
+#include <pexpert/pexpert.h>
+#include <vm/vm_kern.h>
+#include <vm/vm_map.h>
+#include <string.h>
+#if DEVELOPMENT || DEBUG
+volatile int native_constants_status = -1;
+volatile uint32_t native_constants_refusal_mask;
+volatile uint32_t native_constants_output_preserved;
+volatile uint32_t native_constants_written_bytes;
+volatile uint32_t native_constants_padded_bytes;
+volatile uint32_t native_constants_allocations_released;
+volatile uint64_t native_constants_a_pointer;
+volatile uint64_t native_constants_b_pointer;
+volatile uint64_t native_constants_output_pointer;
+uint64_t native_constants_physical[6];
+
+__attribute__((noinline)) void native_constants_checkpoint(void)
+{
+    __asm__ volatile("" ::: "memory");
+}
+static int sentinel(const uint8_t *dst)
+{
+    for (unsigned i = 0; i < 4096; ++i) if (dst[i] != 0x6b) return 0;
+    return 1;
+}
+void native_constants_probe(void)
+{
+    int enabled = 0;
+    if (!PE_parse_boot_argn("offline-constants", &enabled, sizeof(enabled)) || !enabled) return;
+    vm_offset_t allocations[3] = {0};
+    native_constants_status = 1;
+    if (PAGE_SIZE != 4096 || page_size != 4096 || VM_MAP_PAGE_SIZE(kernel_map) != 4096) goto done;
+    for (unsigned i = 0; i < 3; ++i) {
+        /* Size includes a real final guard page, never a logical mapped tail. */
+        if (kernel_memory_allocate(kernel_map, &allocations[i], 8192, 4095,
+            KMA_NOPAGEWAIT | KMA_KOBJECT | KMA_DATA | KMA_GUARD_LAST,
+            VM_KERN_MEMORY_DIAG)) goto done;
+        native_constants_physical[2*i] = kvtophys(allocations[i]);
+        native_constants_physical[2*i+1] = kvtophys(allocations[i] + 4096);
+        if (!native_constants_physical[2*i] || native_constants_physical[2*i+1]) goto done;
+    }
+    native_constants_a_pointer = allocations[0];
+    native_constants_b_pointer = allocations[1];
+    native_constants_output_pointer = allocations[2];
+    uint8_t *a = (uint8_t *)(allocations[0] + 4096 - 8);
+    uint8_t *b = (uint8_t *)(allocations[1] + 4096 - 80);
+    uint8_t *page = (uint8_t *)allocations[2];
+    uint8_t *dst = page + 4096 - 256;
+    memset((void *)allocations[0], 0x39, 4096);
+    memset((void *)allocations[1], 0x49, 4096);
+    for (unsigned i = 0; i < 8; ++i) a[i] = (uint8_t)(i + 1);
+    for (unsigned i = 0; i < 80; ++i) b[i] = (uint8_t)(i + 17);
+    struct air_constant_binding bindings[16] = {0};
+    bindings[3] = (struct air_constant_binding){a, 8, 8};
+    bindings[7] = (struct air_constant_binding){b, 80, 80};
+    struct air_constant_range ranges[2] = {{3, 0, 64, 64}, {7, 64, 128, 128}};
+    struct air_constant_read reads[2] = {{3, 0, 8}, {7, 64, 16}};
+    uint32_t immediates[4] = {0x11223344, 0x89abcdef, 0, 0xffffffff};
+    struct air_constant_layout layout = {256, 64, 64, 128, ranges, 2, reads, 2, 208, 4, immediates};
+    native_constants_output_preserved = 1;
+    native_constants_status = 2;
+    for (unsigned i = 0; i < 10; ++i) {
+        struct air_constant_layout bad = layout;
+        struct air_constant_binding saved = bindings[3];
+        struct air_constant_read read_saved = reads[0];
+        struct air_constant_range range_saved = ranges[1];
+        size_t capacity = 256;
+        uint32_t expected;
+        if (i == 0) { capacity = 255; expected = AIR_CONSTANT_CAPACITY; }
+        else if (i == 1) { bad.upload_alignment = 48; expected = AIR_CONSTANT_LAYOUT; }
+        else if (i == 2) { bindings[3].bytes = 7; expected = AIR_CONSTANT_BINDING; }
+        else if (i == 3) { bindings[3].data = NULL; expected = AIR_CONSTANT_BINDING; }
+        else if (i == 4) { reads[0].bytes = 12; expected = AIR_CONSTANT_READ; }
+        else if (i == 5) { ranges[1].destination_begin = 64; expected = AIR_CONSTANT_LAYOUT; }
+        else if (i == 6) { bindings[3].data = dst; expected = AIR_CONSTANT_ALIAS; }
+        else if (i == 7) { bad.immediates = (const uint32_t *)dst; expected = AIR_CONSTANT_ALIAS; }
+        else if (i == 8) { bad.ranges = (const struct air_constant_range *)dst; expected = AIR_CONSTANT_ALIAS; }
+        else { bad.immediate_begin = 64; expected = AIR_CONSTANT_LAYOUT; }
+        memset(page, 0x6b, 4096);
+        struct air_constant_result r = air_pack_constants(&bad, bindings, dst, capacity);
+        if (r.status == expected && !r.written_bytes && !r.padded_bytes)
+            native_constants_refusal_mask |= 1u << i;
+        if (!sentinel(page)) native_constants_output_preserved = 0;
+        bindings[3] = saved;
+        reads[0] = read_saved;
+        ranges[1] = range_saved;
+    }
+    native_constants_status = 3;
+    struct air_constant_result r = air_pack_constants(&layout, bindings, dst, 256);
+    native_constants_written_bytes = r.written_bytes;
+    native_constants_padded_bytes = r.padded_bytes;
+    if (r.status || r.written_bytes != 144 || r.padded_bytes != 104) goto done;
+    for (unsigned i = 0; i < 4096; ++i) {
+        uint8_t expected = 0x6b;
+        if (i >= 3840 + 64 && i < 3840 + 128) expected = i < 3840 + 72 ? a[i - 3840 - 64] : 0;
+        if (i >= 3840 + 128 && i < 3840 + 192) expected = i < 3840 + 144 ? b[i - 3840 - 64] : 0;
+        if (i >= 3840 + 208 && i < 3840 + 224) {
+            unsigned offset = i - 3840 - 208;
+            expected = (uint8_t)(immediates[offset / 4] >> ((offset % 4) * 8));
+        }
+        if (page[i] != expected) goto done;
+    }
+    native_constants_status = native_constants_refusal_mask == 1023 && native_constants_output_preserved ? 0 : 4;
+done:
+    native_constants_checkpoint();
+    for (unsigned i = 0; i < 3; ++i) if (allocations[i]) kmem_free(kernel_map, allocations[i], 8192);
+    native_constants_a_pointer = native_constants_b_pointer = native_constants_output_pointer = 0;
+    native_constants_allocations_released = 1;
+}
+#endif

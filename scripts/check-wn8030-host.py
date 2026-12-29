@@ -1,1 +1,50 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJIb3N0IHRlc3RzIG9mIHRoZSBXTjgwMzAga2V5Ym9hcmQgY29udHJvbGxlciBjb2RlYyAocGFja2FnZS90ZXN0cy93bjgwMzBfaG9zdC5jKS4gV2l0aCB0aGUgZXh0cmFjdGVkIGNvbnRyb2xsZXIgZmlybXdhcmUgaW4KLmNhY2hlL2Zpcm13YXJlLCBpdHMgYm9vdCBST00gY29tbWFuZHMgYXJlIGFsc28gY29tcGFyZWQgd2l0aCBhbiBlbmNvZGluZyBvZiB0aGUgYm9vdCBST00gc3RydWN0dXJlcyB3cml0dGVuIGhlcmUuIE1vZGVsIHRlc3RzIG9ubHkuIiIiCmltcG9ydCBzdHJ1Y3QKaW1wb3J0IHN1YnByb2Nlc3MKaW1wb3J0IHN5cwppbXBvcnQgdGVtcGZpbGUKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpST09UID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0KUEFDS0FHRSA9IFJPT1QgLyAna2l0cy9zaGVuZycgaWYgKFJPT1QgLyAna2l0cy9zaGVuZycpLmlzX2RpcigpIGVsc2UgUk9PVCAvICdwYWNrYWdlJwpGSVJNV0FSRSA9IFJPT1QgLyAnLmNhY2hlL2Zpcm13YXJlL25hbm9zaWMvTUNVX1VwZ3JhZGUuYmluJwoKCmRlZiBleHBlY3RlZChpbWFnZSk6CiAgICAiIiJUaGUgaGVhZGVyIGNvbW1hbmQgYW5kIHRoZSBmaXJzdCBhbmQgbGFzdCBkYXRhIGNvbW1hbmRzLCBlYWNoIHdpdGggdGhlIHJlZ2lzdGVyIGJ5dGUgMHg1Yy4iIiIKICAgIGggPSBpbWFnZVsweDdmYzA6MHg4MDAwXQogICAgY29kZSA9IHN0cnVjdC51bnBhY2tfZnJvbSgnPEknLCBoLCA0OClbMF0KICAgIGJvZHkgPSBpbWFnZVsweDgwMDA6MHg4MDAwICsgY29kZV0KICAgIHdvcmRzID0gc3VtKHN0cnVjdC51bnBhY2tfZnJvbSgnPEknLCBib2R5LmxqdXN0KChsZW4oYm9keSkgKyAzKSAmIH4zLCBiJ1wwJyksIGkpWzBdIGZvciBpIGluIHJhbmdlKDAsIGxlbihib2R5KSwgNCkpICYgMHhmZmZmZmZmZgogICAgaGVhZGVyID0gYnl0ZWFycmF5KHN0cnVjdC5wYWNrKCc8QjdzSElJSUlISEJCMTdzSUlJQkJCQicsIDYsIGhbOjddLCAweDgxNDAsIDB4MjM0NSwgMHg0MCwgY29kZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdHJ1Y3QudW5wYWNrX2Zyb20oJzxJJywgaCwgMjEpWzBdLCBzdHJ1Y3QudW5wYWNrX2Zyb20oJzxIJywgaCwgMjUpWzBdLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN0cnVjdC51bnBhY2tfZnJvbSgnPEgnLCBoLCAyNylbMF0sIGhbMjldLCBoWzMwXSwgYicnLCAwLCB3b3JkcywgMCwgMCwgMCwgMCwgMCkpCiAgICBhc3NlcnQgbGVuKGhlYWRlcikgPT0gNjUKICAgIGhlYWRlcls2NF0gPSBzdW0oaGVhZGVyWzE6NjRdKSAmIDB4ZmYKCiAgICBkZWYgZGF0YShvZmZzZXQpOgogICAgICAgIG4gPSBtaW4oNTAzLCBjb2RlIC0gb2Zmc2V0KQogICAgICAgIHJldHVybiBiJ1x4NWNceDA3JyArIHN0cnVjdC5wYWNrKCc+SUknLCBvZmZzZXQsIG4pICsgYm9keVtvZmZzZXQ6b2Zmc2V0ICsgbl0ubGp1c3QoNTAzLCBiJ1wwJykKICAgIGxhc3QgPSAoY29kZSAtIDEpIC8vIDUwMyAqIDUwMwogICAgcmV0dXJuIGInXHg1YycgKyBieXRlcyhoZWFkZXIpLCBkYXRhKDApLCBkYXRhKGxhc3QpLCAtKC1jb2RlIC8vIDUwMyksIGNvZGUKCgp3aXRoIHRlbXBmaWxlLlRlbXBvcmFyeURpcmVjdG9yeSgpIGFzIHRtcDoKICAgIGV4ZSA9IFBhdGgodG1wKSAvICd3bjgwMzAtaG9zdCcKICAgIHN1YnByb2Nlc3MucnVuKFsnY2MnLCAnLXN0ZD1jMTEnLCAnLVdhbGwnLCAnLVdleHRyYScsICctV2Vycm9yJywgJy1PMScsICctZycsICctZnNhbml0aXplPWFkZHJlc3MsdW5kZWZpbmVkJywKICAgICAgICAgICAgICAgICAgICBzdHIoUEFDS0FHRSAvICd0ZXN0cy93bjgwMzBfaG9zdC5jJyksIHN0cihQQUNLQUdFIC8gJ1duODAzMC5jJyksICctbycsIHN0cihleGUpXSwgY2hlY2s9VHJ1ZSkKICAgIHJlc3VsdCA9IHN1YnByb2Nlc3MucnVuKFtzdHIoZXhlKV0gKyAoW3N0cihGSVJNV0FSRSldIGlmIEZJUk1XQVJFLmlzX2ZpbGUoKSBlbHNlIFtdKSwgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgdGV4dD1UcnVlKQpzeXMuc3RkZXJyLndyaXRlKHJlc3VsdC5zdGRlcnIpCmxpbmVzID0gZGljdChsaW5lLnNwbGl0KCcgJywgMSkgZm9yIGxpbmUgaW4gcmVzdWx0LnN0ZG91dC5zcGxpdGxpbmVzKCkgaWYgJyAnIGluIGxpbmUpCm9rID0gcmVzdWx0LnJldHVybmNvZGUgPT0gMCBhbmQgcmVzdWx0LnN0ZG91dC5yc3RyaXAoKS5zcGxpdGxpbmVzKClbLTFdLnN0YXJ0c3dpdGgoJ1BBU1MnKQppZiBvayBhbmQgRklSTVdBUkUuaXNfZmlsZSgpOgogICAgaGVhZGVyLCBmaXJzdCwgbGFzdCwgY2h1bmtzLCBjb2RlID0gZXhwZWN0ZWQoRklSTVdBUkUucmVhZF9ieXRlcygpKQogICAgb2sgPSAoYnl0ZXMuZnJvbWhleChsaW5lc1snSEVBREVSJ10pID09IGhlYWRlciBhbmQgYnl0ZXMuZnJvbWhleChsaW5lc1snRklSU1QnXSkgPT0gZmlyc3QgYW5kCiAgICAgICAgICBieXRlcy5mcm9taGV4KGxpbmVzWydMQVNUJ10pID09IGxhc3QgYW5kIGxpbmVzWydDSFVOS1MnXSA9PSBmJ3tjaHVua3N9IENPREUge2NvZGV9JykKICAgIHByaW50KGYneyJQQVNTIiBpZiBvayBlbHNlICJGQUlMIn0gV044MDMwIGZpcm13YXJlIGNvbW1hbmRzOiB7Y2h1bmtzfSBjaHVua3MsIHtjb2RlfSBjb2RlIGJ5dGVzJykKZWxpZiBvazoKICAgIHByaW50KCdTS0lQIFdOODAzMCBmaXJtd2FyZSBjb21tYW5kczogcnVuIHNjcmlwdHMvZXh0cmFjdC1maWxlcy5weSAtLXNlY3Rpb24gS2V5Ym9hcmQnKQpwcmludChyZXN1bHQuc3Rkb3V0LnJzdHJpcCgpLnNwbGl0bGluZXMoKVstMV0gaWYgcmVzdWx0LnN0ZG91dCBlbHNlICdubyBvdXRwdXQnKQpzeXMuZXhpdCgwIGlmIG9rIGVsc2UgMSkK
+#!/usr/bin/env python3
+"""Host tests of the WN8030 keyboard controller codec (package/tests/wn8030_host.c). With the extracted controller firmware in
+.cache/firmware, its boot ROM commands are also compared with an encoding of the boot ROM structures written here. Model tests only."""
+import struct
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+PACKAGE = ROOT / 'kits/sheng' if (ROOT / 'kits/sheng').is_dir() else ROOT / 'package'
+FIRMWARE = ROOT / '.cache/firmware/nanosic/MCU_Upgrade.bin'
+
+
+def expected(image):
+    """The header command and the first and last data commands, each with the register byte 0x5c."""
+    h = image[0x7fc0:0x8000]
+    code = struct.unpack_from('<I', h, 48)[0]
+    body = image[0x8000:0x8000 + code]
+    words = sum(struct.unpack_from('<I', body.ljust((len(body) + 3) & ~3, b'\0'), i)[0] for i in range(0, len(body), 4)) & 0xffffffff
+    header = bytearray(struct.pack('<B7sHIIIIHHBB17sIIIBBBB', 6, h[:7], 0x8140, 0x2345, 0x40, code,
+                                   struct.unpack_from('<I', h, 21)[0], struct.unpack_from('<H', h, 25)[0],
+                                   struct.unpack_from('<H', h, 27)[0], h[29], h[30], b'', 0, words, 0, 0, 0, 0, 0))
+    assert len(header) == 65
+    header[64] = sum(header[1:64]) & 0xff
+
+    def data(offset):
+        n = min(503, code - offset)
+        return b'\x5c\x07' + struct.pack('>II', offset, n) + body[offset:offset + n].ljust(503, b'\0')
+    last = (code - 1) // 503 * 503
+    return b'\x5c' + bytes(header), data(0), data(last), -(-code // 503), code
+
+
+with tempfile.TemporaryDirectory() as tmp:
+    exe = Path(tmp) / 'wn8030-host'
+    subprocess.run(['cc', '-std=c11', '-Wall', '-Wextra', '-Werror', '-O1', '-g', '-fsanitize=address,undefined',
+                    str(PACKAGE / 'tests/wn8030_host.c'), str(PACKAGE / 'Wn8030.c'), '-o', str(exe)], check=True)
+    result = subprocess.run([str(exe)] + ([str(FIRMWARE)] if FIRMWARE.is_file() else []), capture_output=True, text=True)
+sys.stderr.write(result.stderr)
+lines = dict(line.split(' ', 1) for line in result.stdout.splitlines() if ' ' in line)
+ok = result.returncode == 0 and result.stdout.rstrip().splitlines()[-1].startswith('PASS')
+if ok and FIRMWARE.is_file():
+    header, first, last, chunks, code = expected(FIRMWARE.read_bytes())
+    ok = (bytes.fromhex(lines['HEADER']) == header and bytes.fromhex(lines['FIRST']) == first and
+          bytes.fromhex(lines['LAST']) == last and lines['CHUNKS'] == f'{chunks} CODE {code}')
+    print(f'{"PASS" if ok else "FAIL"} WN8030 firmware commands: {chunks} chunks, {code} code bytes')
+elif ok:
+    print('SKIP WN8030 firmware commands: run scripts/extract-files.py --section Keyboard')
+print(result.stdout.rstrip().splitlines()[-1] if result.stdout else 'no output')
+sys.exit(0 if ok else 1)

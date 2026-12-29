@@ -1,1 +1,77 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gVGhlIHRvdWNoc2NyZWVuIGZvbGxvd3MgdGhlIGtleWJvYXJkIGNvdmVyJ3MgbGlkIChtYWNPUykuIENsb3NlZCBvdmVyIHRoZSBzY3JlZW4sIHRoZSBjb3ZlciBsaWVzIG9uIHRoZSBnbGFzcyBhbmQgdGhlIHBhbmVsIHJlcG9ydHMKLy8gdXAgdG8gdGVuIGNvbnRhY3RzIHRoYXQgY29tZSBhbmQgZ28gYWJvdXQgMTIwIHRpbWVzIGEgc2Vjb25kOyBtYWNPUydzIFdpbmRvd1NlcnZlciB0YWtlcyBubyB0b3VjaHNjcmVlbiBldmVudHMgKCJJbnZhbGlkIGV2ZW50Ci8vIHR5cGU6IDExIikgYW5kIGl0cyBnZXN0dXJlIGhhbmRsaW5nIHN0b3BzIGFuc3dlcmluZyB1bmRlciBzdWNoIGEgc3RyZWFtLiBXaGlsZSB0aGUgbGlkIGlzIGNsb3NlZCB0aGUgZmlyc3QgZnJhbWUgaXMgcHVibGlzaGVkIHdpdGgKLy8gbm8gY29udGFjdHMsIHNvIGV2ZXJ5IGNvbnRhY3QgbGlmdHMsIGFuZCBsYXRlciBmcmFtZXMgYXJlIGRyb3BwZWQ7IG9wZW5pbmcgdGhlIGNvdmVyIHBhc3NlcyBmcmFtZXMgYWdhaW4uIFRoZSB0b3VjaCB0aHJlYWQgZ29lcwovLyBmdXJ0aGVyIHdpdGggdG91Y2hfbGlkX2ZlZWRfc3RlcDogd2hpbGUgdGhlIGxpZCBpcyBjbG9zZWQgaXQgZG9lcyBub3QgcmVhZCBvciBwcm9jZXNzIGZyYW1lcyBhdCBhbGwgKHRoZSBjb3ZlciBhbmQgdGhlIHN0eWx1cy1tb2RlCi8vIGZyYW1lcyB3b3VsZCBwb2lzb24gdGhlIHJlZmVyZW5jZSksIGFuZCB0aGUgZmlyc3QgZnJhbWUgYWZ0ZXIgb3BlbmluZyByZWJ1aWxkcyB0aGUgcmVmZXJlbmNlLiBLZXlib2FyZFByb2JlLmNwcCBvd25zIHRoZQovLyBsaWQncyBoYWxsIHNlbnNvciAoR1BJTyAxNzEpIGFuZCBwdWJsaXNoZXMgaXQgaW4gbmF0aXZlX2tleWJvYXJkX2xpZF9jbG9zZWQgb25jZSBpdHMgdGhyZWFkIHNlcnZlcyB0aGUgY292ZXIsIHNvIGEgY292ZXIgdGhhdCBuZXZlcgovLyBjb21lcyB1cCBsZWF2ZXMgdGhlIHRvdWNoc2NyZWVuIGFzIGl0IHdhcy4gSG9zdC10ZXN0ZWQgYnkgdGVzdHMvdG91Y2hfbGlkX2hvc3QuYy4KI2lmbmRlZiBTSEVOR19UT1VDSF9MSURfSAojZGVmaW5lIFNIRU5HX1RPVUNIX0xJRF9ICiNpbmNsdWRlIDxzdGRpbnQuaD4KI2lmbmRlZiBfX2NwbHVzcGx1cwojaW5jbHVkZSA8c3RkYm9vbC5oPgojZW5kaWYKCmVudW0gdG91Y2hfbGlkX2FjdGlvbiB7VG91Y2hMaWRQYXNzLCBUb3VjaExpZFJlbGVhc2UsIFRvdWNoTGlkRHJvcH07CnN0cnVjdCB0b3VjaF9saWRfZ2F0ZSB7Ym9vbCByZWxlYXNlZDt9OwojZGVmaW5lIFRPVUNIX0xJRF9HQVRFX0lOSVQge2ZhbHNlfQoKZW51bSB0b3VjaF9saWRfZmVlZF9hY3Rpb24ge1RvdWNoTGlkRmVlZCwgVG91Y2hMaWRMaWZ0LCBUb3VjaExpZFNraXAsIFRvdWNoTGlkUmVidWlsZH07CnN0cnVjdCB0b3VjaF9saWRfZmVlZCB7Ym9vbCBsaWZ0ZWQ7fTsKI2RlZmluZSBUT1VDSF9MSURfRkVFRF9JTklUIHtmYWxzZX0KCi8vIFRoZSBrZXlib2FyZCBwcm9iZSdzIHdvcmQ6IDEgd2hpbGUgdGhlIGxpZCBzZW5zb3Igc2VlcyB0aGUgY292ZXIgY2xvc2VkIG92ZXIgdGhlIHNjcmVlbi4Kc3RhdGljIGlubGluZSBib29sIHRvdWNoX2xpZF9jbG9zZWRfd29yZCh1aW50MzJfdCB3b3JkKSB7cmV0dXJuIHdvcmQgPT0gMTt9CgovLyBUaGUgZGlzcGxheSBkcml2ZXIncyBwYW5lbC1vZmYgd29yZCAoTmF0aXZlTGVnYWN5RGlzcGxheS5jcHApOiBub24temVybyB3aGlsZSB0aGUgcGFuZWwgaXMgcG93ZXJlZCBvZmYgb3IgYmxhbmtlZC4Kc3RhdGljIGlubGluZSBib29sIHRvdWNoX3BhbmVsX29mZl93b3JkKHVpbnQzMl90IHdvcmQpIHtyZXR1cm4gd29yZCAhPSAwO30KCi8vIE9uZSB0b3VjaCBmcmFtZTogd2hldGhlciB0byBwdWJsaXNoIGl0IHRvIEhJRC4gQWN0aXZlIGNvbnRhY3RzIGFsd2F5cyBwdWJsaXNoOyB0aGUgZmlyc3QgemVyby1jb250YWN0IGZyYW1lIGFmdGVyCi8vIGFjdGl2ZSBjb250YWN0cyBwdWJsaXNoZXMgb25jZSB0byBkZWxpdmVyIFRpcC1VcDsgc3Vic2VxdWVudCBpZGxlIHplcm8tY29udGFjdCBmcmFtZXMgYXJlIHN1cHByZXNzZWQuCnN0YXRpYyBpbmxpbmUgYm9vbCB0b3VjaF9zaG91bGRfcHVibGlzaChpbnQgY29udGFjdHMsIGJvb2wgKmhhZF9jb250YWN0cykKewogICAgaWYgKGNvbnRhY3RzID4gMCkgewogICAgICAgICpoYWRfY29udGFjdHMgPSB0cnVlOwogICAgICAgIHJldHVybiB0cnVlOwogICAgfQogICAgaWYgKCpoYWRfY29udGFjdHMpIHsKICAgICAgICAqaGFkX2NvbnRhY3RzID0gZmFsc2U7CiAgICAgICAgcmV0dXJuIHRydWU7CiAgICB9CiAgICByZXR1cm4gZmFsc2U7Cn0KCi8vIE9uZSB0b3VjaCBmcmFtZTogd2hhdCB0byBkbyB3aXRoIGl0IGdpdmVuIHRoZSBsaWQgbm93LgpzdGF0aWMgaW5saW5lIGVudW0gdG91Y2hfbGlkX2FjdGlvbiB0b3VjaF9saWRfZ2F0ZV9zdGVwKHN0cnVjdCB0b3VjaF9saWRfZ2F0ZSAqZ2F0ZSwgYm9vbCBjbG9zZWQpCnsKICAgIGlmICghY2xvc2VkKSB7CiAgICAgICAgZ2F0ZS0+cmVsZWFzZWQgPSBmYWxzZTsKICAgICAgICByZXR1cm4gVG91Y2hMaWRQYXNzOwogICAgfQogICAgaWYgKCFnYXRlLT5yZWxlYXNlZCkgewogICAgICAgIGdhdGUtPnJlbGVhc2VkID0gdHJ1ZTsKICAgICAgICByZXR1cm4gVG91Y2hMaWRSZWxlYXNlOwogICAgfQogICAgcmV0dXJuIFRvdWNoTGlkRHJvcDsKfQoKLy8gT25lIG5ldyB0b3VjaCBmcmFtZSwgYmVmb3JlIGl0IGlzIHJlYWQgaW4gZnVsbC4gQ2xvc2VkOiB0aGUgZmlyc3QgZnJhbWUgbGlmdHMgZXZlcnkgY29udGFjdCAoVG91Y2hMaWRMaWZ0OiBwdWJsaXNoIG5vIGNvbnRhY3RzLAovLyBkbyBub3QgcmVhZCBvciBwcm9jZXNzIGl0KSwgbGF0ZXIgb25lcyBhcmUgc2tpcHBlZC4gVGhlIGZpcnN0IGZyYW1lIGFmdGVyIG9wZW5pbmcgcmVidWlsZHMgdGhlIHJlZmVyZW5jZSAoVG91Y2hMaWRSZWJ1aWxkOgovLyBudnRfdG91Y2hfcmVidWlsZCwgdGhlbiBwcm9jZXNzIGl0KTsgbGF0ZXIgb25lcyBhcmUgZmVkLgpzdGF0aWMgaW5saW5lIGVudW0gdG91Y2hfbGlkX2ZlZWRfYWN0aW9uIHRvdWNoX2xpZF9mZWVkX3N0ZXAoc3RydWN0IHRvdWNoX2xpZF9mZWVkICpmZWVkLCBib29sIGNsb3NlZCkKewogICAgaWYgKGNsb3NlZCkgewogICAgICAgIGlmIChmZWVkLT5saWZ0ZWQpIHJldHVybiBUb3VjaExpZFNraXA7CiAgICAgICAgZmVlZC0+bGlmdGVkID0gdHJ1ZTsKICAgICAgICByZXR1cm4gVG91Y2hMaWRMaWZ0OwogICAgfQogICAgaWYgKGZlZWQtPmxpZnRlZCkgewogICAgICAgIGZlZWQtPmxpZnRlZCA9IGZhbHNlOwogICAgICAgIHJldHVybiBUb3VjaExpZFJlYnVpbGQ7CiAgICB9CiAgICByZXR1cm4gVG91Y2hMaWRGZWVkOwp9CgojZW5kaWYK
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// The touchscreen follows the keyboard cover's lid (macOS). Closed over the screen, the cover lies on the glass and the panel reports
+// up to ten contacts that come and go about 120 times a second; macOS's WindowServer takes no touchscreen events ("Invalid event
+// type: 11") and its gesture handling stops answering under such a stream. While the lid is closed the first frame is published with
+// no contacts, so every contact lifts, and later frames are dropped; opening the cover passes frames again. The touch thread goes
+// further with touch_lid_feed_step: while the lid is closed it does not read or process frames at all (the cover and the stylus-mode
+// frames would poison the reference), and the first frame after opening rebuilds the reference. KeyboardProbe.cpp owns the
+// lid's hall sensor (GPIO 171) and publishes it in native_keyboard_lid_closed once its thread serves the cover, so a cover that never
+// comes up leaves the touchscreen as it was. Host-tested by tests/touch_lid_host.c.
+#ifndef SHENG_TOUCH_LID_H
+#define SHENG_TOUCH_LID_H
+#include <stdint.h>
+#ifndef __cplusplus
+#include <stdbool.h>
+#endif
+
+enum touch_lid_action {TouchLidPass, TouchLidRelease, TouchLidDrop};
+struct touch_lid_gate {bool released;};
+#define TOUCH_LID_GATE_INIT {false}
+
+enum touch_lid_feed_action {TouchLidFeed, TouchLidLift, TouchLidSkip, TouchLidRebuild};
+struct touch_lid_feed {bool lifted;};
+#define TOUCH_LID_FEED_INIT {false}
+
+// The keyboard probe's word: 1 while the lid sensor sees the cover closed over the screen.
+static inline bool touch_lid_closed_word(uint32_t word) {return word == 1;}
+
+// The display driver's panel-off word (NativeLegacyDisplay.cpp): non-zero while the panel is powered off or blanked.
+static inline bool touch_panel_off_word(uint32_t word) {return word != 0;}
+
+// One touch frame: whether to publish it to HID. Active contacts always publish; the first zero-contact frame after
+// active contacts publishes once to deliver Tip-Up; subsequent idle zero-contact frames are suppressed.
+static inline bool touch_should_publish(int contacts, bool *had_contacts)
+{
+    if (contacts > 0) {
+        *had_contacts = true;
+        return true;
+    }
+    if (*had_contacts) {
+        *had_contacts = false;
+        return true;
+    }
+    return false;
+}
+
+// One touch frame: what to do with it given the lid now.
+static inline enum touch_lid_action touch_lid_gate_step(struct touch_lid_gate *gate, bool closed)
+{
+    if (!closed) {
+        gate->released = false;
+        return TouchLidPass;
+    }
+    if (!gate->released) {
+        gate->released = true;
+        return TouchLidRelease;
+    }
+    return TouchLidDrop;
+}
+
+// One new touch frame, before it is read in full. Closed: the first frame lifts every contact (TouchLidLift: publish no contacts,
+// do not read or process it), later ones are skipped. The first frame after opening rebuilds the reference (TouchLidRebuild:
+// nvt_touch_rebuild, then process it); later ones are fed.
+static inline enum touch_lid_feed_action touch_lid_feed_step(struct touch_lid_feed *feed, bool closed)
+{
+    if (closed) {
+        if (feed->lifted) return TouchLidSkip;
+        feed->lifted = true;
+        return TouchLidLift;
+    }
+    if (feed->lifted) {
+        feed->lifted = false;
+        return TouchLidRebuild;
+    }
+    return TouchLidFeed;
+}
+
+#endif

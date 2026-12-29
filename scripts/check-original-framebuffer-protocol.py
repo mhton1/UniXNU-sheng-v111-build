@@ -1,1 +1,59 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJRdWFsaWZ5IGdlbnVpbmUgb3JpZ2luYWwgQmVnaW4gYW5kIGVtcHR5IEVuZDsgbmVpdGhlciBpcyBhIHJlbmRlcmVkIGZyYW1lLiIiIgppbXBvcnQgaGFzaGxpYgppbXBvcnQganNvbgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKaW1wb3J0IHN0cnVjdAoKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdCmRlZiByZXF1aXJlKHZhbHVlLCByZWFzb24pOgogICAgaWYgbm90IHZhbHVlOgogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQocmVhc29uKQpkZWYgc2hhKHBhdGgpOgogICAgcmV0dXJuIGhhc2hsaWIuc2hhMjU2KHBhdGgucmVhZF9ieXRlcygpKS5oZXhkaWdlc3QoKQoKb2JzZXJ2YXRpb25zID0gW10KZm9yIGVtcHR5IGluIChGYWxzZSwgVHJ1ZSk6CiAgICBraW5kID0gJ2ZyYW1lYnVmZmVyLScgKyAoJ2VtcHR5LScgaWYgZW1wdHkgZWxzZSAnJykgKyAncHJvdG9jb2wtZGlhZ25vc3RpYycKICAgIG91dCA9IFJPT1QgLyAnYnVpbGQnIC8ga2luZAogICAgYnVpbGQgPSBqc29uLmxvYWRzKChvdXQgLyAnYnVpbGQtcmVwb3J0Lmpzb24nKS5yZWFkX3RleHQoKSkKICAgIGRhdGEgPSBqc29uLmxvYWRzKChvdXQgLyAnZGF0YS1yZXBvcnQuanNvbicpLnJlYWRfdGV4dCgpKQogICAgbWFuaWZlc3QgPSBqc29uLmxvYWRzKChvdXQgLyAndGVzdC1pbnB1dHMuanNvbicpLnJlYWRfdGV4dCgpKQogICAgcGF0aCA9IFJPT1QgLyAoJ2J1aWxkL2RhcndpbmJvb3Qtb3duZXItaHZmLWxlZ2FjeS1kaXNwbGF5LXN0YXJ0LXNjYWxlLScgKwogICAgICAgICAgICAgICAgICAgKCdlbXB0eS1wcm90b2NvbCcgaWYgZW1wdHkgZWxzZSAncHJvdG9jb2wnKSArICcvZ2RiLXN0b3AuanNvbicpCiAgICBkID0ganNvbi5sb2FkcyhwYXRoLnJlYWRfdGV4dCgpKQogICAgcmVxdWlyZShzaGEoUk9PVCAvICdraXRzL3NoZW5nL0ZyYW1lYnVmZmVyUHJvdG9jb2xEaWFnbm9zdGljLmNwcCcpID09IGJ1aWxkWydzb3VyY2Vfc2hhMjU2J10gYW5kCiAgICAgICAgICAgIHNoYShvdXQgLyAnYWlyLW5hdGl2ZScpID09IGJ1aWxkWydwcm9jZXNzX3NoYTI1NiddID09IGRhdGFbJ3Byb2Nlc3Nfc2hhMjU2J10gYW5kCiAgICAgICAgICAgIHNoYShvdXQgLyAndGVzdC1pbnB1dHMuanNvbicpID09IGJ1aWxkWydtYW5pZmVzdF9zaGEyNTYnXSA9PSBkYXRhWydtYW5pZmVzdF9zaGEyNTYnXSBhbmQKICAgICAgICAgICAgbWFuaWZlc3RbJ2ZyYW1lYnVmZmVyX3Byb3RvY29sJ10gYW5kIG1hbmlmZXN0WydlbXB0eV90cmFuc2FjdGlvbl9lbmQnXSA9PSBlbXB0eSwKICAgICAgICAgICAgJ0V4YWN0IGluZGVwZW5kZW50bHkgc2lnbmVkIGluc3RydW1lbnQgYW5kIHByb3RvY29sIHZhcmlhbnQnKQogICAgcmVxdWlyZShzaGEob3V0IC8gJ2NvbXBpbGVyLWRhdGEtMzIuY2RyJykgPT0gZGF0YVsnc2hhMjU2J10gPT0gZFsnc2NyYXRjaF9kYXRhJ11bJ2FjdHVhbF9zZWVkX3NoYTI1NiddIGFuZAogICAgICAgICAgICBzaGEob3V0IC8gJ29mZmxpbmUtdHJ1c3QuYnVuZGxlJykgPT0gYnVpbGRbJ3RydXN0X2J1bmRsZV9zaGEyNTYnXSA9PSBkWyd0cnVzdF9jYWNoZV9idW5kbGVfc2hhMjU2J10sCiAgICAgICAgICAgICdBY3R1YWwgc3RhZ2VkIG93biBEYXRhIGFuZCB0cnVzdCBpZGVudGl0eScpCiAgICBvcmlnaW5hbCA9IChST09UIC8gJ2J1aWxkL29yaWdpbmFsLXN0YXRpYy1zeXN0ZW0tdHJ1c3Qvb3JpZ2luYWwtc3RhdGljLXN5c3RlbS5idW5kbGUnKS5yZWFkX2J5dGVzKCkKICAgIHRydXN0ID0gKG91dCAvICdvZmZsaW5lLXRydXN0LmJ1bmRsZScpLnJlYWRfYnl0ZXMoKQogICAgb2xkID0gc3RydWN0LnVucGFja19mcm9tKCc8MkknLCBvcmlnaW5hbCwgNCkKICAgIG5ldyA9IHN0cnVjdC51bnBhY2tfZnJvbSgnPDNJJywgdHJ1c3QsIDQpCiAgICByZXF1aXJlKHN0cnVjdC51bnBhY2tfZnJvbSgnPEknLCB0cnVzdClbMF0gPT0gMyBhbmQKICAgICAgICAgICAgW29yaWdpbmFsW29sZFswXTpvbGRbMV1dLCBvcmlnaW5hbFtvbGRbMV06XV0gPT0gW3RydXN0W25ld1sxXTpuZXdbMl1dLCB0cnVzdFtuZXdbMl06XV0sCiAgICAgICAgICAgICdCb3RoIG9yaWdpbmFsIHRydXN0IG1vZHVsZXMgdW5jaGFuZ2VkJykKICAgIHJlcXVpcmUobm90IGRbJ2JvdW5kZWRfdGltZW91dF9pbnRlcnJ1cHRlZCddIGFuZCBkWydzdG9wX3N5bWJvbCddID09ICdfZXhjZXB0aW9uX3RyaWFnZScgYW5kCiAgICAgICAgICAgIGRbJ2FjdHVhbF9wcm9jZXNzJ11bJ25hbWUnXSA9PSAnYWlyLW5hdGl2ZScgYW5kIGRbJ2FjdHVhbF9wcm9jZXNzJ11bJ3BpZCddID09IDEgYW5kCiAgICAgICAgICAgIGxlbihkWydlbnRyeV91c2VyX3N0YXRlX2NhbmRpZGF0ZXMnXSkgPT0gMSwgJ0FjdHVhbCBvd24gaW5zdHJ1bWVudCBib3VuZGFyeScpCiAgICB1ID0gZFsnZW50cnlfdXNlcl9zdGF0ZV9jYW5kaWRhdGVzJ11bMF0KICAgIHZhbHVlcyA9IHN0cnVjdC51bnBhY2soJzwxNlEnLCBieXRlcy5mcm9taGV4KHVbJ3JlZ2lzdGVyX21lbW9yeSddWycxMzo4MCddWydieXRlcyddKSkKICAgIHJlcXVpcmUoaW50KHVbJ2Nwc3InXSwgMTYpICYgMzEgPT0gMCBhbmQgdVsnaW5zdHJ1Y3Rpb25fYnl0ZXMnXS5zdGFydHN3aXRoKCcwMDAwMjBkNCcpIGFuZAogICAgICAgICAgICB2YWx1ZXNbOjddID09ICgweDQ2NDI1MDU0LCAxLCA0MDk2LCA0MDk2LCAxLCAxLCAwKSBhbmQgdmFsdWVzWzddIGFuZCB2YWx1ZXNbOF0gPT0gMCBhbmQKICAgICAgICAgICAgc3RydWN0LnVucGFjaygnPDJkJywgc3RydWN0LnBhY2soJzwyUScsICp2YWx1ZXNbOToxMV0pKSA9PSAoODAwLCA2MDApIGFuZAogICAgICAgICAgICB2YWx1ZXNbMTE6MTNdID09ICgwLCAxKSBhbmQgdmFsdWVzWzEzOl0gPT0gKCgwLCA1LCAwKSBpZiBlbXB0eSBlbHNlICgyKio2NC0xLCA0LCAwKSksCiAgICAgICAgICAgICdSZWFsIG9yaWdpbmFsIGRpc3BsYXkgZGlzY292ZXJ5L2dlb21ldHJ5L0JlZ2luIGdlbmVyYXRpb24gYW5kIG9wdGlvbmFsIGVtcHR5IEVuZCcpCiAgICByZXF1aXJlKGRbJ25hdGl2ZV80a19tbXVfb2JzZXJ2ZWQnXSBhbmQgZFsnb3JpZ2luYWxfYW1maV90YWJsZV9vd25lcl9vYnNlcnZlZCddIGFuZAogICAgICAgICAgICBkWydvd25lcl9yb290X2JpbmRpbmdfYXVkaXQnXVsnYm9vdF9yb290X2FjY2VwdGVkJ10gYW5kCiAgICAgICAgICAgIGRbJ2FjdHVhbF9zaWduYXR1cmVfZmFpbHVyZXMnXSA9PSBkaWN0KF9jc192YWxpZGF0ZV9wYWdlX2JhZF9oYXNoPTAsIF9jc192YWxpZGF0ZV9wYWdlX25vX2hhc2g9MCksCiAgICAgICAgICAgICdOYXRpdmUgQ1BVL3VzZXIgNEsgYW5kIG9yaWdpbmFsIEFNRkkvcm9vdCByZW1haW4gaW50YWN0JykKICAgIG9ic2VydmF0aW9ucy5hcHBlbmQoZGljdChyZXBvcnRfc2hhMjU2PXNoYShwYXRoKSwgZW1wdHlfZW5kPWVtcHR5LCB0b2tlbj12YWx1ZXNbMTJdLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJlbmRlcmVkX2ZyYW1lPUZhbHNlLCBncHVfZmVuY2U9RmFsc2UpKQooUk9PVCAvICdidWlsZC9mcmFtZWJ1ZmZlci1wcm90b2NvbC1kaWFnbm9zdGljL2NoZWNrcG9pbnQuanNvbicpLndyaXRlX3RleHQoCiAgICBqc29uLmR1bXBzKGRpY3Qob2JzZXJ2YXRpb25zPW9ic2VydmF0aW9ucywgb3JpZ2luYWxfZGVza3RvcD1GYWxzZSwgaGFyZHdhcmVfdGVzdGVkPUZhbHNlKSwgaW5kZW50PTIpKydcbicpCnByaW50KCdQQVNTOiBnZW51aW5lIG9yaWdpbmFsIGRpc3BsYXkgZGlzY292ZXJ5LCBnZW9tZXRyeSBhbmQgQmVnaW47IHNlcGFyYXRlIGVtcHR5IEVuZCByZXR1cm5zIHN1Y2Nlc3MnKQpwcmludCgnVG9rZW4gaXMgYSB0cmFuc2FjdGlvbiBnZW5lcmF0aW9uLCBub3QgYSBHUFUgZmVuY2U7IGVtcHR5IEVuZCBwcmVzZW50cyBubyByZW5kZXJlZCBmcmFtZScpCg==
+#!/usr/bin/env python3
+"""Qualify genuine original Begin and empty End; neither is a rendered frame."""
+import hashlib
+import json
+from pathlib import Path
+import struct
+
+ROOT = Path(__file__).resolve().parents[1]
+def require(value, reason):
+    if not value:
+        raise SystemExit(reason)
+def sha(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+observations = []
+for empty in (False, True):
+    kind = 'framebuffer-' + ('empty-' if empty else '') + 'protocol-diagnostic'
+    out = ROOT / 'build' / kind
+    build = json.loads((out / 'build-report.json').read_text())
+    data = json.loads((out / 'data-report.json').read_text())
+    manifest = json.loads((out / 'test-inputs.json').read_text())
+    path = ROOT / ('build/darwinboot-owner-hvf-legacy-display-start-scale-' +
+                   ('empty-protocol' if empty else 'protocol') + '/gdb-stop.json')
+    d = json.loads(path.read_text())
+    require(sha(ROOT / 'kits/sheng/FramebufferProtocolDiagnostic.cpp') == build['source_sha256'] and
+            sha(out / 'air-native') == build['process_sha256'] == data['process_sha256'] and
+            sha(out / 'test-inputs.json') == build['manifest_sha256'] == data['manifest_sha256'] and
+            manifest['framebuffer_protocol'] and manifest['empty_transaction_end'] == empty,
+            'Exact independently signed instrument and protocol variant')
+    require(sha(out / 'compiler-data-32.cdr') == data['sha256'] == d['scratch_data']['actual_seed_sha256'] and
+            sha(out / 'offline-trust.bundle') == build['trust_bundle_sha256'] == d['trust_cache_bundle_sha256'],
+            'Actual staged own Data and trust identity')
+    original = (ROOT / 'build/original-static-system-trust/original-static-system.bundle').read_bytes()
+    trust = (out / 'offline-trust.bundle').read_bytes()
+    old = struct.unpack_from('<2I', original, 4)
+    new = struct.unpack_from('<3I', trust, 4)
+    require(struct.unpack_from('<I', trust)[0] == 3 and
+            [original[old[0]:old[1]], original[old[1]:]] == [trust[new[1]:new[2]], trust[new[2]:]],
+            'Both original trust modules unchanged')
+    require(not d['bounded_timeout_interrupted'] and d['stop_symbol'] == '_exception_triage' and
+            d['actual_process']['name'] == 'air-native' and d['actual_process']['pid'] == 1 and
+            len(d['entry_user_state_candidates']) == 1, 'Actual own instrument boundary')
+    u = d['entry_user_state_candidates'][0]
+    values = struct.unpack('<16Q', bytes.fromhex(u['register_memory']['13:80']['bytes']))
+    require(int(u['cpsr'], 16) & 31 == 0 and u['instruction_bytes'].startswith('000020d4') and
+            values[:7] == (0x46425054, 1, 4096, 4096, 1, 1, 0) and values[7] and values[8] == 0 and
+            struct.unpack('<2d', struct.pack('<2Q', *values[9:11])) == (800, 600) and
+            values[11:13] == (0, 1) and values[13:] == ((0, 5, 0) if empty else (2**64-1, 4, 0)),
+            'Real original display discovery/geometry/Begin generation and optional empty End')
+    require(d['native_4k_mmu_observed'] and d['original_amfi_table_owner_observed'] and
+            d['owner_root_binding_audit']['boot_root_accepted'] and
+            d['actual_signature_failures'] == dict(_cs_validate_page_bad_hash=0, _cs_validate_page_no_hash=0),
+            'Native CPU/user 4K and original AMFI/root remain intact')
+    observations.append(dict(report_sha256=sha(path), empty_end=empty, token=values[12],
+                             rendered_frame=False, gpu_fence=False))
+(ROOT / 'build/framebuffer-protocol-diagnostic/checkpoint.json').write_text(
+    json.dumps(dict(observations=observations, original_desktop=False, hardware_tested=False), indent=2)+'\n')
+print('PASS: genuine original display discovery, geometry and Begin; separate empty End returns success')
+print('Token is a transaction generation, not a GPU fence; empty End presents no rendered frame')

@@ -1,1 +1,115 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gSG9zdCB0ZXN0cyBvZiB0aGUgQ1MzNUw0MyBwcm9ncmFtcyBhbmQgdGhlaXIgcnVubmVyIChwYWNrYWdlL1NoZW5nQ3MzNWw0My5jKSBhZ2FpbnN0IGEgcmVnaXN0ZXIgbW9kZWwuCiNpbmNsdWRlIDxzdGRpby5oPgojaW5jbHVkZSA8c3RkbGliLmg+CiNpbmNsdWRlIDxzdHJpbmcuaD4KI2luY2x1ZGUgIi4uL1NoZW5nQ3MzNWw0My5oIgoKc3RhdGljIHVuc2lnbmVkIGNoZWNrczsKI2RlZmluZSBDSEVDSyh4KSBkbyB7aWYgKCEoeCkpIHtmcHJpbnRmKHN0ZGVyciwgIiVzOiVkOiAlc1xuIiwgX19GSUxFX18sIF9fTElORV9fLCAjeCk7IGV4aXQoMSk7fSArK2NoZWNrczt9IHdoaWxlICgwKQoKdHlwZWRlZiBzdHJ1Y3Qge3VpbnQzMl90IHJlZ1sweDIwMDAwIC8gNF07IHVuc2lnbmVkIHdyaXRlcywgcmVhZHMsIHdhaXRzOyB1aW50MzJfdCBrZXlbOF07IHVuc2lnbmVkIGtleXM7fSBBbXA7CnN0YXRpYyB1aW50MzJfdCBiZShjb25zdCB1aW50OF90ICpiKSB7cmV0dXJuICh1aW50MzJfdCliWzBdIDw8IDI0IHwgKHVpbnQzMl90KWJbMV0gPDwgMTYgfCAodWludDMyX3QpYlsyXSA8PCA4IHwgYlszXTt9CgovKiBSdW5zIGEgcHJvZ3JhbSB0byB0aGUgZW5kIGFnYWluc3QgdGhlIG1vZGVsOyByZXR1cm5zIHRoZSB0cmFuc2ZlciBjb3VudC4gKi8Kc3RhdGljIHVuc2lnbmVkIHBsYXkoQW1wICptLCBDczM1UnVuICpyKQp7CiAgICBDczM1QWN0aW9uIGE7CiAgICB1bnNpZ25lZCB0cmFuc2ZlcnMgPSAwOwogICAgZm9yIChpbnQgZ3VhcmQgPSAwOyBndWFyZCA8IDIwMDsgKytndWFyZCkgewogICAgICAgIGNvbnN0IGludCBrID0gY3MzNV9ydW5fbmV4dChyLCAmYSk7CiAgICAgICAgaWYgKGsgPT0gQ3MzNUZpbmlzaGVkKSByZXR1cm4gdHJhbnNmZXJzOwogICAgICAgIGlmIChrID09IENzMzVXYWl0KSB7bS0+d2FpdHMgKz0gYS5kZWxheV9tczsgY29udGludWU7fQogICAgICAgIENIRUNLKGsgPT0gQ3MzNVRyYW5zZmVyKTsKICAgICAgICArK3RyYW5zZmVyczsKICAgICAgICBjb25zdCB1aW50MzJfdCByZWcgPSBiZShhLmJ5dGVzKTsKICAgICAgICBDSEVDSyhyZWcgPCBzaXplb2YgbS0+cmVnICYmICEocmVnICYgMykpOwogICAgICAgIGlmIChhLnJlYWRfbGVuZ3RoKSB7CiAgICAgICAgICAgIENIRUNLKGEubGVuZ3RoID09IDQgJiYgYS5yZWFkX2xlbmd0aCA9PSA0KTsKICAgICAgICAgICAgbS0+cmVhZHMrKzsKICAgICAgICAgICAgLyogdGhlIG93bmVyIGNvbnZlcnRzIHRoZSB3aXJlIGJ5dGVzIHdpdGggY3MzNV93aXJlX3ZhbHVlIGJlZm9yZSBmZWVkaW5nIHRoZW0gYmFjayAqLwogICAgICAgICAgICBjb25zdCB1aW50MzJfdCB2ID0gbS0+cmVnW3JlZyAvIDRdOwogICAgICAgICAgICBjczM1X3J1bl9yZXN1bHQociwgdik7CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgQ0hFQ0soYS5sZW5ndGggPT0gOCk7CiAgICAgICAgICAgIG0tPndyaXRlcysrOwogICAgICAgICAgICBpZiAocmVnID09IENTMzVfVEVTVF9LRVkgJiYgbS0+a2V5cyA8IDgpIG0tPmtleVttLT5rZXlzKytdID0gYmUoYS5ieXRlcyArIDQpOwogICAgICAgICAgICBtLT5yZWdbcmVnIC8gNF0gPSBiZShhLmJ5dGVzICsgNCk7CiAgICAgICAgICAgIGNzMzVfcnVuX3Jlc3VsdChyLCAwKTsKICAgICAgICB9CiAgICB9CiAgICBDSEVDSygwKTsKICAgIHJldHVybiAwOwp9CgppbnQgbWFpbih2b2lkKQp7CiAgICBzdGF0aWMgQW1wIG07CiAgICBDczM1U3RlcCBzdGVwc1tDUzM1X01BWF9TVEVQU107CiAgICBDczM1UnVuIHI7CiAgICBDSEVDSyhjczM1X3dpcmVfdmFsdWUoMHg3ODU2MzQxMnUpID09IDB4MTIzNDU2Nzh1KTsKCiAgICBtZW1zZXQoJm0sIDAsIHNpemVvZiBtKTsKICAgIG0ucmVnW0NTMzVfREVWSUQgLyA0XSA9IDB4MzVhNDM7IG0ucmVnW0NTMzVfUkVWSUQgLyA0XSA9IDB4YjA7CiAgICBtLnJlZ1tDUzM1X0FTUF9DT05UUk9MMiAvIDRdID0gMHgyMDIwMDIwMHU7ICAgICAgICAgIC8qIHJlc2V0IHZhbHVlOiAzMi1iaXQgc2xvdHMsIERTUCBBICovCiAgICBtLnJlZ1tDUzM1X0FNUF9HQUlOIC8gNF0gPSAweDIzM3U7ICAgICAgICAgICAgICAgICAgICAvKiBvdGhlciBnYWluIGZpZWxkcyBhcmUga2VwdCAqLwogICAgdW5zaWduZWQgbiA9IGNzMzVfaW5pdF9wcm9ncmFtKHN0ZXBzLCAxKTsKICAgIENIRUNLKG4gPiAxMCAmJiBuIDw9IENTMzVfTUFYX1NURVBTKTsKICAgIGNzMzVfcnVuX3N0YXJ0KCZyLCBzdGVwcywgbik7CiAgICBwbGF5KCZtLCAmcik7CiAgICBDSEVDSyhyLnJlYWRfY291bnQgPT0gMiAmJiByLnJlYWRzWzBdID09IDB4MzVhNDMgJiYgci5yZWFkc1sxXSA9PSAweGIwKTsKICAgIENIRUNLKG0ucmVnW0NTMzVfVFNUX0RBQ19NU01fQ09ORklHIC8gNF0gPT0gMHgxMTMzMDAwMHUgJiYgbS5yZWdbQ1MzNV9CU1RfUlNWRF8xIC8gNF0gPT0gMHg1MDAwMDgwMnUpOwogICAgQ0hFQ0soKG0ucmVnW0NTMzVfQVNQX0NPTlRST0wyIC8gNF0gJiAweGZmMDAwNzAwdSkgPT0gKDE2dSA8PCAyNCB8IDJ1IDw8IDgpICYmIChtLnJlZ1tDUzM1X0FTUF9DT05UUk9MMiAvIDRdICYgMHgwMDIwMDAwMHUpKTsKICAgIENIRUNLKG0ucmVnW0NTMzVfQVNQX0RBVEFfQ09OVFJPTDUgLyA0XSA9PSAxNiAmJiBtLnJlZ1tDUzM1X0dMT0JBTF9TQU1QTEVfUkFURSAvIDRdID09IDMpOwogICAgQ0hFQ0sobS5yZWdbQ1MzNV9SRUZDTEtfSU5QVVQgLyA0XSA9PSAoMHgxYnUgPDwgNSB8IDB4MTB1KSk7ICAgLyogY2xvc2VkIGxvb3AsIGVuYWJsZWQsIGJpdCBjbG9jayAqLwogICAgQ0hFQ0sobS5yZWdbQ1MzNV9EQUNQQ00xX0lOUFVUIC8gNF0gPT0gMHgwOCAmJiBtLnJlZ1tDUzM1X0FTUF9GUkFNRV9DT05UUk9MNSAvIDRdID09IDEpOwogICAgQ0hFQ0sobS5yZWdbQ1MzNV9BTVBfR0FJTiAvIDRdID09ICgoMHgyMzN1ICYgfjB4M2UwdSkgfCBDUzM1X0FNUF9HQUlOX1pDIHwgMTh1IDw8IDUpICYmCiAgICAgICAgICAobS5yZWdbQ1MzNV9BTVBfQ1RSTCAvIDRdICYgKENTMzVfQU1QX0hQRl9FTiB8IDd1KSkgPT0gKENTMzVfQU1QX0hQRl9FTiB8IDR1KSk7CiAgICBDSEVDSygobS5yZWdbQ1MzNV9WQlNUX0NUTF8yIC8gNF0gJiAweDA0dSkgPT0gMHUpOwogICAgQ0hFQ0sobS5yZWdbQ1MzNV9CU1RfSVBLX0NUTCAvIDRdID09IDB4NDAgJiYgbS5yZWdbQ1MzNV9GU19NT05fMCAvIDRdID09ICg3MXUgfCAxMTV1IDw8IDEyKSk7CiAgICBDSEVDSyhtLnJlZ1tDUzM1X0lSUTFfTUFTS18xIC8gNF0gPT0gMHhmZmZmZmZmZnUgJiYgKG0ucmVnW0NTMzVfQkxPQ0tfRU5BQkxFUzIgLyA0XSAmIDB4MTAwMHUpKTsKICAgIENIRUNLKChtLnJlZ1tDUzM1X1ZQQlJfQ09ORklHIC8gNF0gJiAweDAwZmZmZjFmdSkgPT0gKDV1IDw8IDEyIHwgM3UgPDwgOCB8IDh1KSk7CgogICAgLyogQSByZWFkLW1vZGlmeS13cml0ZSB3aG9zZSBiaXRzIGFyZSBhbHJlYWR5IHNldCBjb3N0cyBvbmUgdHJhbnNmZXIuICovCiAgICB1bnNpZ25lZCBiZWZvcmUgPSBtLndyaXRlczsKICAgIENzMzVTdGVwIG9uZVsxXSA9IHt7Q3MzNVVwZGF0ZSwgQ1MzNV9HTE9CQUxfU0FNUExFX1JBVEUsIDB4MWYsIDN9fTsKICAgIGNzMzVfcnVuX3N0YXJ0KCZyLCBvbmUsIDEpOwogICAgQ0hFQ0socGxheSgmbSwgJnIpID09IDEgJiYgbS53cml0ZXMgPT0gYmVmb3JlKTsKCiAgICAvKiBQb3dlciB1cDogc2VyaWFsIHBvcnQgUlgxLCB0aGUgdW5sb2NrLWd1YXJkZWQgcGF0Y2gsIHRoZW4gdGhlIGVuYWJsZXMuICovCiAgICBuID0gY3MzNV9wb3dlcl91cF9wcm9ncmFtKHN0ZXBzKTsKICAgIGNzMzVfcnVuX3N0YXJ0KCZyLCBzdGVwcywgbik7CiAgICBwbGF5KCZtLCAmcik7CiAgICBDSEVDSyhtLmtleXMgPT0gNCAmJiBtLmtleVswXSA9PSAweDU1ICYmIG0ua2V5WzFdID09IDB4YWEgJiYgbS5rZXlbMl0gPT0gMHhjYyAmJiBtLmtleVszXSA9PSAweDMzICYmIG0ucmVnWzB4MjA4NCAvIDRdID09IDB4MDAwZjFhYTB1KTsKICAgIENIRUNLKChtLnJlZ1tDUzM1X0FTUF9FTkFCTEVTMSAvIDRdICYgMHgxMDAwMHUpICYmIG0ucmVnW0NTMzVfR0xPQkFMX0VOQUJMRVMgLyA0XSA9PSAxICYmIChtLnJlZ1tDUzM1X0JMT0NLX0VOQUJMRVMgLyA0XSAmIDEpKTsKCiAgICAvKiBTdGF0dXM6IGJvdGggaW50ZXJydXB0IHJlZ2lzdGVycyByZWFkLCB0aGVuIGFja25vd2xlZGdlZC4gKi8KICAgIG0ucmVnW0NTMzVfSVJRMV9FSU5UXzIgLyA0XSA9IENTMzVfRUlOVDJfUExMX0xPQ0s7CiAgICBuID0gY3MzNV9zdGF0dXNfcHJvZ3JhbShzdGVwcyk7CiAgICBjczM1X3J1bl9zdGFydCgmciwgc3RlcHMsIG4pOwogICAgcGxheSgmbSwgJnIpOwogICAgQ0hFQ0soci5yZWFkX2NvdW50ID09IDIgJiYgci5yZWFkc1sxXSA9PSBDUzM1X0VJTlQyX1BMTF9MT0NLKTsKCiAgICAvKiBQb3dlciBkb3duIHdhaXRzIDIgbXMgYmVmb3JlIHRoZSBnbG9iYWwgZGlzYWJsZS4gKi8KICAgIG4gPSBjczM1X3Bvd2VyX2Rvd25fcHJvZ3JhbShzdGVwcyk7CiAgICBjczM1X3J1bl9zdGFydCgmciwgc3RlcHMsIG4pOwogICAgcGxheSgmbSwgJnIpOwogICAgQ0hFQ0sobS53YWl0cyA9PSAyICYmIG0ucmVnW0NTMzVfR0xPQkFMX0VOQUJMRVMgLyA0XSA9PSAwICYmICEobS5yZWdbQ1MzNV9CTE9DS19FTkFCTEVTIC8gNF0gJiAxKSAmJiBtLnJlZ1sweDIwODQgLyA0XSA9PSAweDAwMGYxYWEzdSk7CgogICAgQ0hFQ0soY3MzNV9zbG90KDApID09IDAgJiYgY3MzNV9zbG90KDIpID09IDAgJiYgY3MzNV9zbG90KDMpID09IDEgJiYgY3MzNV9zbG90KDUpID09IDEpOwogICAgQ0hFQ0soIWNzMzVfaXNfdHdlZXRlcigwKSAmJiBjczM1X2lzX3R3ZWV0ZXIoMSkgJiYgIWNzMzVfaXNfdHdlZXRlcigyKSAmJiBjczM1X2lzX3R3ZWV0ZXIoMykgJiYgIWNzMzVfaXNfdHdlZXRlcig0KSAmJiAhY3MzNV9pc190d2VldGVyKDUpKTsKICAgIGZvciAodW5zaWduZWQgYW1wID0gMDsgYW1wIDwgQ1MzNV9BTVBTOyArK2FtcCkgewogICAgICAgIG1lbXNldCgmbSwgMCwgc2l6ZW9mIG0pOwogICAgICAgIG0ucmVnW0NTMzVfVkJTVF9DVExfMiAvIDRdID0gMHgwNHU7CiAgICAgICAgbiA9IGNzMzVfaW5pdF9wcm9ncmFtX2FtcChzdGVwcywgY3MzNV9zbG90KGFtcCksIGFtcCk7CiAgICAgICAgQ0hFQ0sobiA+IDEwICYmIG4gPD0gQ1MzNV9NQVhfU1RFUFMpOwogICAgICAgIGNzMzVfcnVuX3N0YXJ0KCZyLCBzdGVwcywgbik7CiAgICAgICAgcGxheSgmbSwgJnIpOwogICAgICAgIGNvbnN0IHVuc2lnbmVkIGV4cGVjdF9nYWluID0gY3MzNV9pc190d2VldGVyKGFtcCkgPyBDUzM1X0xFR0FDWV9UV0VFVEVSX0dBSU5fREIgOiBDUzM1X0dBSU5fREI7CiAgICAgICAgQ0hFQ0soKG0ucmVnW0NTMzVfVkJTVF9DVExfMiAvIDRdICYgMHgwNHUpID09IDB1KTsKICAgICAgICBDSEVDSygobS5yZWdbQ1MzNV9BTVBfR0FJTiAvIDRdICYgKENTMzVfQU1QX0dBSU5fWkMgfCAweDNlMHUpKSA9PSAoQ1MzNV9BTVBfR0FJTl9aQyB8IChleHBlY3RfZ2FpbiA8PCA1KSkpOwogICAgICAgIENIRUNLKChtLnJlZ1tDUzM1X0FNUF9DVFJMIC8gNF0gJiAoQ1MzNV9BTVBfSFBGX0VOIHwgN3UpKSA9PSAoQ1MzNV9BTVBfSFBGX0VOIHwgNHUpKTsKICAgIH0KICAgIHByaW50ZigiUEFTUyBjczM1bDQzOiAldSBjaGVja3NcbiIsIGNoZWNrcyk7CiAgICByZXR1cm4gMDsKfQo=
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Host tests of the CS35L43 programs and their runner (package/ShengCs35l43.c) against a register model.
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include "../ShengCs35l43.h"
+
+static unsigned checks;
+#define CHECK(x) do {if (!(x)) {fprintf(stderr, "%s:%d: %s\n", __FILE__, __LINE__, #x); exit(1);} ++checks;} while (0)
+
+typedef struct {uint32_t reg[0x20000 / 4]; unsigned writes, reads, waits; uint32_t key[8]; unsigned keys;} Amp;
+static uint32_t be(const uint8_t *b) {return (uint32_t)b[0] << 24 | (uint32_t)b[1] << 16 | (uint32_t)b[2] << 8 | b[3];}
+
+/* Runs a program to the end against the model; returns the transfer count. */
+static unsigned play(Amp *m, Cs35Run *r)
+{
+    Cs35Action a;
+    unsigned transfers = 0;
+    for (int guard = 0; guard < 200; ++guard) {
+        const int k = cs35_run_next(r, &a);
+        if (k == Cs35Finished) return transfers;
+        if (k == Cs35Wait) {m->waits += a.delay_ms; continue;}
+        CHECK(k == Cs35Transfer);
+        ++transfers;
+        const uint32_t reg = be(a.bytes);
+        CHECK(reg < sizeof m->reg && !(reg & 3));
+        if (a.read_length) {
+            CHECK(a.length == 4 && a.read_length == 4);
+            m->reads++;
+            /* the owner converts the wire bytes with cs35_wire_value before feeding them back */
+            const uint32_t v = m->reg[reg / 4];
+            cs35_run_result(r, v);
+        } else {
+            CHECK(a.length == 8);
+            m->writes++;
+            if (reg == CS35_TEST_KEY && m->keys < 8) m->key[m->keys++] = be(a.bytes + 4);
+            m->reg[reg / 4] = be(a.bytes + 4);
+            cs35_run_result(r, 0);
+        }
+    }
+    CHECK(0);
+    return 0;
+}
+
+int main(void)
+{
+    static Amp m;
+    Cs35Step steps[CS35_MAX_STEPS];
+    Cs35Run r;
+    CHECK(cs35_wire_value(0x78563412u) == 0x12345678u);
+
+    memset(&m, 0, sizeof m);
+    m.reg[CS35_DEVID / 4] = 0x35a43; m.reg[CS35_REVID / 4] = 0xb0;
+    m.reg[CS35_ASP_CONTROL2 / 4] = 0x20200200u;          /* reset value: 32-bit slots, DSP A */
+    m.reg[CS35_AMP_GAIN / 4] = 0x233u;                    /* other gain fields are kept */
+    unsigned n = cs35_init_program(steps, 1);
+    CHECK(n > 10 && n <= CS35_MAX_STEPS);
+    cs35_run_start(&r, steps, n);
+    play(&m, &r);
+    CHECK(r.read_count == 2 && r.reads[0] == 0x35a43 && r.reads[1] == 0xb0);
+    CHECK(m.reg[CS35_TST_DAC_MSM_CONFIG / 4] == 0x11330000u && m.reg[CS35_BST_RSVD_1 / 4] == 0x50000802u);
+    CHECK((m.reg[CS35_ASP_CONTROL2 / 4] & 0xff000700u) == (16u << 24 | 2u << 8) && (m.reg[CS35_ASP_CONTROL2 / 4] & 0x00200000u));
+    CHECK(m.reg[CS35_ASP_DATA_CONTROL5 / 4] == 16 && m.reg[CS35_GLOBAL_SAMPLE_RATE / 4] == 3);
+    CHECK(m.reg[CS35_REFCLK_INPUT / 4] == (0x1bu << 5 | 0x10u));   /* closed loop, enabled, bit clock */
+    CHECK(m.reg[CS35_DACPCM1_INPUT / 4] == 0x08 && m.reg[CS35_ASP_FRAME_CONTROL5 / 4] == 1);
+    CHECK(m.reg[CS35_AMP_GAIN / 4] == ((0x233u & ~0x3e0u) | CS35_AMP_GAIN_ZC | 18u << 5) &&
+          (m.reg[CS35_AMP_CTRL / 4] & (CS35_AMP_HPF_EN | 7u)) == (CS35_AMP_HPF_EN | 4u));
+    CHECK((m.reg[CS35_VBST_CTL_2 / 4] & 0x04u) == 0u);
+    CHECK(m.reg[CS35_BST_IPK_CTL / 4] == 0x40 && m.reg[CS35_FS_MON_0 / 4] == (71u | 115u << 12));
+    CHECK(m.reg[CS35_IRQ1_MASK_1 / 4] == 0xffffffffu && (m.reg[CS35_BLOCK_ENABLES2 / 4] & 0x1000u));
+    CHECK((m.reg[CS35_VPBR_CONFIG / 4] & 0x00ffff1fu) == (5u << 12 | 3u << 8 | 8u));
+
+    /* A read-modify-write whose bits are already set costs one transfer. */
+    unsigned before = m.writes;
+    Cs35Step one[1] = {{Cs35Update, CS35_GLOBAL_SAMPLE_RATE, 0x1f, 3}};
+    cs35_run_start(&r, one, 1);
+    CHECK(play(&m, &r) == 1 && m.writes == before);
+
+    /* Power up: serial port RX1, the unlock-guarded patch, then the enables. */
+    n = cs35_power_up_program(steps);
+    cs35_run_start(&r, steps, n);
+    play(&m, &r);
+    CHECK(m.keys == 4 && m.key[0] == 0x55 && m.key[1] == 0xaa && m.key[2] == 0xcc && m.key[3] == 0x33 && m.reg[0x2084 / 4] == 0x000f1aa0u);
+    CHECK((m.reg[CS35_ASP_ENABLES1 / 4] & 0x10000u) && m.reg[CS35_GLOBAL_ENABLES / 4] == 1 && (m.reg[CS35_BLOCK_ENABLES / 4] & 1));
+
+    /* Status: both interrupt registers read, then acknowledged. */
+    m.reg[CS35_IRQ1_EINT_2 / 4] = CS35_EINT2_PLL_LOCK;
+    n = cs35_status_program(steps);
+    cs35_run_start(&r, steps, n);
+    play(&m, &r);
+    CHECK(r.read_count == 2 && r.reads[1] == CS35_EINT2_PLL_LOCK);
+
+    /* Power down waits 2 ms before the global disable. */
+    n = cs35_power_down_program(steps);
+    cs35_run_start(&r, steps, n);
+    play(&m, &r);
+    CHECK(m.waits == 2 && m.reg[CS35_GLOBAL_ENABLES / 4] == 0 && !(m.reg[CS35_BLOCK_ENABLES / 4] & 1) && m.reg[0x2084 / 4] == 0x000f1aa3u);
+
+    CHECK(cs35_slot(0) == 0 && cs35_slot(2) == 0 && cs35_slot(3) == 1 && cs35_slot(5) == 1);
+    CHECK(!cs35_is_tweeter(0) && cs35_is_tweeter(1) && !cs35_is_tweeter(2) && cs35_is_tweeter(3) && !cs35_is_tweeter(4) && !cs35_is_tweeter(5));
+    for (unsigned amp = 0; amp < CS35_AMPS; ++amp) {
+        memset(&m, 0, sizeof m);
+        m.reg[CS35_VBST_CTL_2 / 4] = 0x04u;
+        n = cs35_init_program_amp(steps, cs35_slot(amp), amp);
+        CHECK(n > 10 && n <= CS35_MAX_STEPS);
+        cs35_run_start(&r, steps, n);
+        play(&m, &r);
+        const unsigned expect_gain = cs35_is_tweeter(amp) ? CS35_LEGACY_TWEETER_GAIN_DB : CS35_GAIN_DB;
+        CHECK((m.reg[CS35_VBST_CTL_2 / 4] & 0x04u) == 0u);
+        CHECK((m.reg[CS35_AMP_GAIN / 4] & (CS35_AMP_GAIN_ZC | 0x3e0u)) == (CS35_AMP_GAIN_ZC | (expect_gain << 5)));
+        CHECK((m.reg[CS35_AMP_CTRL / 4] & (CS35_AMP_HPF_EN | 7u)) == (CS35_AMP_HPF_EN | 4u));
+    }
+    printf("PASS cs35l43: %u checks\n", checks);
+    return 0;
+}

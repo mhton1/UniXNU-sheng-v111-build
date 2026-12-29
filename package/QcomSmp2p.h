@@ -1,1 +1,51 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KLyogU2hhcmVkIG1lbW9yeSBwb2ludC10by1wb2ludCBzdGF0ZSAoU01QMlApOiBlYWNoIHNpZGUgb3ducyBvbmUgU01FTSBpdGVtIGhvbGRpbmcgbmFtZWQgMzItYml0IGVudHJpZXMgdGhlIG90aGVyIHNpZGUgd2F0Y2hlczsgYSBjaGFuZ2UKICogaXMgc2lnbmFsbGVkIHdpdGggYSBkb29yYmVsbC4gVGhpcyBpcyB0aGUgaXRlbSBsYXlvdXQgYW5kIHRoZSBib29ra2VlcGluZyBmb3IgYm90aCBkaXJlY3Rpb25zOiBvdXIgb3V0Ym91bmQgaXRlbSAoZW50cmllcyB3ZSBzZXQgYml0cwogKiBpbikgYW5kIHRoZSByZW1vdGUncyBpbmJvdW5kIGl0ZW0gKGVudHJpZXMgd2hvc2UgYml0IGNoYW5nZXMgYmVjb21lIGV2ZW50cykuIERvb3JiZWxscyBhbmQgU01FTSBwbGFjZW1lbnQgYmVsb25nIHRvIHRoZSBjYWxsZXIuICovCiNpZm5kZWYgUUNPTV9TTVAyUF9ICiNkZWZpbmUgUUNPTV9TTVAyUF9ICiNpbmNsdWRlIDxzdGRpbnQuaD4KI2lmZGVmIF9fY3BsdXNwbHVzCmV4dGVybiAiQyIgewojZW5kaWYKCiNkZWZpbmUgUUNPTV9TTVAyUF9NQUdJQyAweDUwNGQ1MzI0dSAgLyogIiRTTVAiICovCiNkZWZpbmUgUUNPTV9TTVAyUF9WRVJTSU9OIDF1CiNkZWZpbmUgUUNPTV9TTVAyUF9GRUFUVVJFX1NTUl9BQ0sgMXUKI2RlZmluZSBRQ09NX1NNUDJQX0ZMQUdfUkVTVEFSVF9ET05FIDF1CiNkZWZpbmUgUUNPTV9TTVAyUF9GTEFHX1JFU1RBUlRfQUNLIDJ1CiNkZWZpbmUgUUNPTV9TTVAyUF9NQVhfRU5UUklFUyAxNnUKI2RlZmluZSBRQ09NX1NNUDJQX0lURU1fQllURVMgKDIwdSArIDIwdSAqIFFDT01fU01QMlBfTUFYX0VOVFJJRVMpCgovKiBUaGUgdHdvIGl0ZW1zJyBzdG9yYWdlOiAzMi1iaXQgYWxpZ25lZCwgcG9zc2libHkgZGV2aWNlIG1lbW9yeS4gKi8KdHlwZWRlZiBzdHJ1Y3QgewogICAgdm9sYXRpbGUgdWludDMyX3QgKm91dCwgKmluOyAgLyogaW4gbWF5IGJlIG51bGwgdW50aWwgdGhlIHJlbW90ZSBoYXMgbWFkZSBpdCAqLwogICAgdWludDE2X3QgbG9jYWxfcGlkLCByZW1vdGVfcGlkOwogICAgdWludDhfdCBuZWdvdGlhdGVkLCBzc3JfYWNrX2VuYWJsZWQsIHNzcl9hY2tlZDsKICAgIHVpbnQzMl90IGxhc3RbUUNPTV9TTVAyUF9NQVhfRU5UUklFU107ICAvKiBpbmJvdW5kIHZhbHVlcyBsYXN0IHNlZW4sIGJ5IGluYm91bmQgZW50cnkgaW5kZXggKi8KICAgIHVpbnQzMl90IHNlZW5fZW50cmllczsKfSBRY29tU21wMnA7CgovKiBXcml0ZXMgYSBmcmVzaCBvdXRib3VuZCBpdGVtICh6ZXJvZXMsIGhlYWRlciwgdGhlbiB0aGUgdmVyc2lvbiB3b3JkIGxhc3Qgc28gdGhlIHJlbW90ZSBuZXZlciBzZWVzIGEgaGFsZi1tYWRlIGl0ZW0pLiAqLwp2b2lkIHFjb21fc21wMnBfaW5pdF9vdXQoUWNvbVNtcDJwICpzLCB2b2xhdGlsZSB1aW50MzJfdCAqb3V0LCB1aW50MTZfdCBsb2NhbF9waWQsIHVpbnQxNl90IHJlbW90ZV9waWQpOwovKiBBZGRzIGEgbmFtZWQgb3V0Ym91bmQgZW50cnkgYW5kIHJldHVybnMgaXRzIGluZGV4LCBvciAtMSB3aGVuIGZ1bGwuICovCmludCBxY29tX3NtcDJwX2FkZF9lbnRyeShRY29tU21wMnAgKnMsIGNvbnN0IGNoYXIgKm5hbWUpOwovKiBTZXRzIHRoZSBiaXRzIGluIG1hc2sgb2Ygb3V0Ym91bmQgZW50cnkgaW5kZXggdG8gdmFsdWU7IHJldHVybnMgMSB3aGVuIHRoZSB2YWx1ZSBjaGFuZ2VkIChyaW5nIHRoZSBkb29yYmVsbCkuICovCmludCBxY29tX3NtcDJwX3VwZGF0ZShRY29tU21wMnAgKnMsIGludCBpbmRleCwgdWludDMyX3QgbWFzaywgdWludDMyX3QgdmFsdWUpOwp1aW50MzJfdCBxY29tX3NtcDJwX291dF92YWx1ZShjb25zdCBRY29tU21wMnAgKnMsIGludCBpbmRleCk7CgovKiBWYWxpZGF0ZXMgYW4gaW5ib3VuZCBpdGVtIChtYWdpYywgdmVyc2lvbiwgdGhlIHBpZHMgc2VlbiBmcm9tIHRoZSBvdGhlciBzaWRlKTsgMCB3aGVuIHVzYWJsZS4gKi8KaW50IHFjb21fc21wMnBfY2hlY2tfaW4oY29uc3Qgdm9sYXRpbGUgdWludDMyX3QgKmluLCB1aW50MTZfdCBsb2NhbF9waWQsIHVpbnQxNl90IHJlbW90ZV9waWQpOwovKiBJbmRleCBvZiB0aGUgbmFtZWQgaW5ib3VuZCBlbnRyeSwgLTEgd2hlbiB0aGUgcmVtb3RlIGhhcyBub3QgYWRkZWQgaXQuICovCmludCBxY29tX3NtcDJwX2ZpbmRfaW4oY29uc3QgUWNvbVNtcDJwICpzLCBjb25zdCBjaGFyICpuYW1lKTsKdWludDMyX3QgcWNvbV9zbXAycF9pbl92YWx1ZShjb25zdCBRY29tU21wMnAgKnMsIGludCBpbmRleCk7CgovKiBDYWxsZWQgb24gZXZlcnkgZG9vcmJlbGwgZnJvbSB0aGUgcmVtb3RlLiBBZ3JlZXMgb24gdGhlIGZlYXR1cmVzIG9uY2UsIGFuc3dlcnMgYSByZXN0YXJ0IHdpdGggdGhlIHJlc3RhcnQgYWNrIGZsYWcsIGFuZCByZXBvcnRzIHRoZQogKiBiaXRzIG9mIHRoZSBuYW1lZCBpbmJvdW5kIGVudHJ5IHRoYXQgY2hhbmdlZCBzaW5jZSB0aGUgbGFzdCBjYWxsIChjaGFuZ2VkKSBhbmQgaXRzIGN1cnJlbnQgdmFsdWUgKHZhbHVlKS4gUmV0dXJucyAxIHdoZW4gb3VyIGl0ZW0KICogY2hhbmdlZCBzbyB0aGUgcmVtb3RlIGhhcyB0byBiZSBydW5nLiAqLwppbnQgcWNvbV9zbXAycF9zZXJ2aWNlKFFjb21TbXAycCAqcywgY29uc3QgY2hhciAqZW50cnksIHVpbnQzMl90ICp2YWx1ZSwgdWludDMyX3QgKmNoYW5nZWQpOwoKI2lmZGVmIF9fY3BsdXNwbHVzCn0KI2VuZGlmCiNlbmRpZgo=
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+/* Shared memory point-to-point state (SMP2P): each side owns one SMEM item holding named 32-bit entries the other side watches; a change
+ * is signalled with a doorbell. This is the item layout and the bookkeeping for both directions: our outbound item (entries we set bits
+ * in) and the remote's inbound item (entries whose bit changes become events). Doorbells and SMEM placement belong to the caller. */
+#ifndef QCOM_SMP2P_H
+#define QCOM_SMP2P_H
+#include <stdint.h>
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+#define QCOM_SMP2P_MAGIC 0x504d5324u  /* "$SMP" */
+#define QCOM_SMP2P_VERSION 1u
+#define QCOM_SMP2P_FEATURE_SSR_ACK 1u
+#define QCOM_SMP2P_FLAG_RESTART_DONE 1u
+#define QCOM_SMP2P_FLAG_RESTART_ACK 2u
+#define QCOM_SMP2P_MAX_ENTRIES 16u
+#define QCOM_SMP2P_ITEM_BYTES (20u + 20u * QCOM_SMP2P_MAX_ENTRIES)
+
+/* The two items' storage: 32-bit aligned, possibly device memory. */
+typedef struct {
+    volatile uint32_t *out, *in;  /* in may be null until the remote has made it */
+    uint16_t local_pid, remote_pid;
+    uint8_t negotiated, ssr_ack_enabled, ssr_acked;
+    uint32_t last[QCOM_SMP2P_MAX_ENTRIES];  /* inbound values last seen, by inbound entry index */
+    uint32_t seen_entries;
+} QcomSmp2p;
+
+/* Writes a fresh outbound item (zeroes, header, then the version word last so the remote never sees a half-made item). */
+void qcom_smp2p_init_out(QcomSmp2p *s, volatile uint32_t *out, uint16_t local_pid, uint16_t remote_pid);
+/* Adds a named outbound entry and returns its index, or -1 when full. */
+int qcom_smp2p_add_entry(QcomSmp2p *s, const char *name);
+/* Sets the bits in mask of outbound entry index to value; returns 1 when the value changed (ring the doorbell). */
+int qcom_smp2p_update(QcomSmp2p *s, int index, uint32_t mask, uint32_t value);
+uint32_t qcom_smp2p_out_value(const QcomSmp2p *s, int index);
+
+/* Validates an inbound item (magic, version, the pids seen from the other side); 0 when usable. */
+int qcom_smp2p_check_in(const volatile uint32_t *in, uint16_t local_pid, uint16_t remote_pid);
+/* Index of the named inbound entry, -1 when the remote has not added it. */
+int qcom_smp2p_find_in(const QcomSmp2p *s, const char *name);
+uint32_t qcom_smp2p_in_value(const QcomSmp2p *s, int index);
+
+/* Called on every doorbell from the remote. Agrees on the features once, answers a restart with the restart ack flag, and reports the
+ * bits of the named inbound entry that changed since the last call (changed) and its current value (value). Returns 1 when our item
+ * changed so the remote has to be rung. */
+int qcom_smp2p_service(QcomSmp2p *s, const char *entry, uint32_t *value, uint32_t *changed);
+
+#ifdef __cplusplus
+}
+#endif
+#endif

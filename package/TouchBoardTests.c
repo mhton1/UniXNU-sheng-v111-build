@@ -1,1 +1,91 @@
-Ly8gSG9zdCB0ZXN0IGZvciBUb3VjaEJvYXJkLmggaGVscGVycyBhZ2FpbnN0IGhhbmQtY29tcHV0ZWQgdmFsdWVzIGZyb20gdGhlIGNpdGVkIExpbnV4IHRhYmxlcy4KI2luY2x1ZGUgIlRvdWNoQm9hcmQuaCIKI2luY2x1ZGUgIlNtbXVCeXBhc3MuaCIKI2luY2x1ZGUgPHN0cmluZy5oPgojaW5jbHVkZSA8c3RkaW8uaD4KI2luY2x1ZGUgPHN0ZGxpYi5oPgojZGVmaW5lIENIRUNLKGMpIGRve2lmKCEoYykpe3ByaW50ZigiRkFJTCAlczolZCAlc1xuIixfX0ZJTEVfXyxfX0xJTkVfXywjYyk7ZXhpdCgxKTt9fXdoaWxlKDApCi8vIFJlZ2lzdGVyIGZpbGUgc3RhbmRpbmcgaW4gZm9yIHRoZSBhcHBzIFNNTVU6IElEUjAgc3RhZ2UtMStBQXJjaDY0IHdpdGggOCBncm91cHMsIElEUjEgZ2VvbWV0cnkgZm9yIDQgS2lCIHBhZ2VzIGFuZCA0IGJhbmtzCi8vIChwYWdlIGNvdW50IGZpZWxkIDEgLT4gNCBwYWdlcyksIElEUjIgYWRkcmVzcyB3aWR0aHMgMzYgYml0cyBldmVyeXdoZXJlIHdpdGggVkE2NC4Kc3RydWN0IGZha2Uge3VpbnQzMl90IHJlZ1sweGQwMDAwIC8gNF07IHVuc2lnbmVkIHdyaXRlczt9OwpzdGF0aWMgdWludDMyX3QgZnJkKHZvaWQgKmMsIHVuc2lnbmVkIG8pIHtyZXR1cm4gKChzdHJ1Y3QgZmFrZSAqKWMpLT5yZWdbbyAvIDRdO30Kc3RhdGljIHZvaWQgZndyKHZvaWQgKmMsIHVuc2lnbmVkIG8sIHVpbnQzMl90IHYpIHsoKHN0cnVjdCBmYWtlICopYyktPnJlZ1tvIC8gNF0gPSB2OyAoKHN0cnVjdCBmYWtlICopYyktPndyaXRlcysrO30Kc3RhdGljIHZvaWQgZndyX2Ryb3BfczJjcih2b2lkICpjLCB1bnNpZ25lZCBvLCB1aW50MzJfdCB2KSB7aWYgKG8gPj0gMHhjMDAgJiYgbyA8IDB4MTAwMCkgcmV0dXJuOyAoKHN0cnVjdCBmYWtlICopYyktPnJlZ1tvIC8gNF0gPSB2O30Kc3RhdGljIHZvaWQgZnJlc2goc3RydWN0IGZha2UgKmYpIHsKICAgIG1lbXNldChmLCAwLCBzaXplb2YgKmYpOwogICAgZi0+cmVnWzB4MjAgLyA0XSA9ICgxdSA8PCAzMCkgfCA4OwogICAgZi0+cmVnWzB4MjQgLyA0XSA9ICgxdSA8PCAyOCkgfCA0OwogICAgZi0+cmVnWzB4MjggLyA0XSA9ICgxdSA8PCAxMikgfCAweDExMTsKfQpzdGF0aWMgdm9pZCBzbW11X3Rlc3RzKHZvaWQpIHsKICAgIHN0cnVjdCBmYWtlIGY7IHN0cnVjdCBzbW11X2lvIGlvID0geyZmLCBmcmQsIGZ3cn07CiAgICAvLyBmcmVzaCBieXBhc3M6IGJhbmsgMyAobGFzdCksIHBhZ2VzID0gNCAtPiBiYW5rIHBhZ2UgYXQgKDQrMykqNDA5NgogICAgZnJlc2goJmYpOwogICAgc3RydWN0IHNtbXVfcGxhbiBwID0gc21tdV9wbGFuX2J5cGFzcygmaW8sIDB4YTMsIDB4YzgwMDAwMDBVTEwsIDB4MjAwMDApOwogICAgQ0hFQ0soIXAuZXJyb3IgJiYgcC5zbG90ID09IDAgJiYgcC5iYW5rID09IDMgJiYgcC5wYWdlcyA9PSA0ICYmICFwLnJldXNlICYmICFwLmJhbmtfcmVhZHkpOwogICAgQ0hFQ0soIXNtbXVfY29uZmlndXJlX2J5cGFzcygmaW8sICZwLCAweGEzKSk7CiAgICBDSEVDSyhmLnJlZ1sweDgwMCAvIDRdID09ICgweDgwMDAwMDAwdSB8IDB4YTMpICYmIGYucmVnWzB4YzAwIC8gNF0gPT0gMyAmJiBmLnJlZ1sweDEwMDAgLyA0ICsgM10gPT0gMHgxMDAwMCAmJiBmLnJlZ1sweDE4MDAgLyA0ICsgM10gPT0gMSk7CiAgICAvLyBzZWNvbmQgc3RyZWFtIChVRlMgMHg2MCkgc2hhcmVzIHRoZSBjb25maWd1cmVkIGJhbmsgYW5kIHRha2VzIHRoZSBuZXh0IGdyb3VwCiAgICBwID0gc21tdV9wbGFuX2J5cGFzcygmaW8sIDB4NjAsIDB4YzgwMDAwMDBVTEwsIDB4MTAwMCk7CiAgICBDSEVDSyghcC5lcnJvciAmJiBwLnNsb3QgPT0gMSAmJiBwLmJhbmtfcmVhZHkgJiYgIXAucmV1c2UpOwogICAgQ0hFQ0soIXNtbXVfY29uZmlndXJlX2J5cGFzcygmaW8sICZwLCAweDYwKSAmJiBmLnJlZ1sweDgwNCAvIDRdID09ICgweDgwMDAwMDAwdSB8IDB4NjApKTsKICAgIC8vIGlkZW1wb3RlbnQ6IHRoZSBmaXJzdCBzdHJlYW0gZmluZHMgaXRzZWxmLCBubyB3cml0ZSBuZWVkZWQgYmV5b25kIHZlcmlmaWNhdGlvbgogICAgcCA9IHNtbXVfcGxhbl9ieXBhc3MoJmlvLCAweGEzLCAweGM4MDAwMDAwVUxMLCAweDEwMDApOwogICAgQ0hFQ0soIXAuZXJyb3IgJiYgcC5yZXVzZSAmJiBwLnNsb3QgPT0gMCk7CiAgICB1bnNpZ25lZCB3ID0gZi53cml0ZXM7IENIRUNLKCFzbW11X2NvbmZpZ3VyZV9ieXBhc3MoJmlvLCAmcCwgMHhhMykgJiYgZi53cml0ZXMgPT0gdyk7CiAgICAvLyBjb25mbGljdHM6IGEgbWFza2VkIGVudHJ5IG1hdGNoaW5nIHRoZSBzdHJlYW0sIG9yIHRoZSBzYW1lIHN0cmVhbSBwb2ludGluZyBhdCBhbm90aGVyIGJhbmsKICAgIGZyZXNoKCZmKTsgZi5yZWdbMHg4MDAgLyA0XSA9IDB4ODAwMDAwMDB1IHwgKDB4N2Z1IDw8IDE2KTsgZi5yZWdbMHhjMDAgLyA0XSA9IDM7CiAgICBwID0gc21tdV9wbGFuX2J5cGFzcygmaW8sIDB4YTMsIDB4YzgwMDAwMDBVTEwsIDB4MTAwMCk7IENIRUNLKHAuZXJyb3IpOwogICAgZnJlc2goJmYpOyBmLnJlZ1sweDgwMCAvIDRdID0gMHg4MDAwMDAwMHUgfCAweGEzOyBmLnJlZ1sweGMwMCAvIDRdID0gMTsKICAgIHAgPSBzbW11X3BsYW5fYnlwYXNzKCZpbywgMHhhMywgMHhjODAwMDAwMFVMTCwgMHgxMDAwKTsgQ0hFQ0socC5lcnJvcik7CiAgICAvLyBVQVJUMTQgam9pbnMgdGhlIHNhbWUgZmlybXdhcmUgYnlwYXNzIGJhbmsgd2l0aCBhIDY0LWJpdCBETUEgYWRkcmVzcy4KICAgIGZyZXNoKCZmKTsKICAgIHAgPSBzbW11X3BsYW5fYnlwYXNzKCZpbywgMHhhMywgMHhjODAwMDAwMFVMTCwgMHgyMDAwMCk7CiAgICBDSEVDSyghcC5lcnJvciAmJiAhc21tdV9jb25maWd1cmVfYnlwYXNzKCZpbywgJnAsIDB4YTMpKTsKICAgIHVuc2lnbmVkIHNoYXJlZF9iYW5rPXAuYmFuaywgYmVmb3JlPWYud3JpdGVzOwogICAgcCA9IHNtbXVfcGxhbl9ieXBhc3MoJmlvLCAweDQyMywgMHgxMDMwMDAwMDBVTEwsIDMyNzY4KTsKICAgIENIRUNLKCFwLmVycm9yICYmIHAuYmFuaz09c2hhcmVkX2JhbmsgJiYgcC5iYW5rX3JlYWR5ICYmICFwLnJldXNlKTsKICAgIENIRUNLKCFzbW11X2NvbmZpZ3VyZV9ieXBhc3MoJmlvLCZwLDB4NDIzKSAmJiBmLndyaXRlcz09YmVmb3JlKzIpOwogICAgQ0hFQ0soZi5yZWdbMHg4MDAvNF09PSgweDgwMDAwMDAwdXwweGEzKSAmJiBmLnJlZ1soMHg4MDArNCpwLnNsb3QpLzRdPT0oMHg4MDAwMDAwMHV8MHg0MjMpKTsKICAgIC8vIGFub3RoZXIgc3RyZWFtIGFscmVhZHkgdXNlcyB0aGUgYmFuayBidXQgdGhlIGJhbmsgaXMgbm90IGEgYnlwYXNzIGJhbms6IHJlZnVzZWQsIG5vdGhpbmcgd3JpdHRlbgogICAgZnJlc2goJmYpOyBmLnJlZ1sweDgwMCAvIDRdID0gMHg4MDAwMDAwMHUgfCAweDYwOyBmLnJlZ1sweGMwMCAvIDRdID0gMzsgZi5yZWdbMHgxMDAwIC8gNCArIDNdID0gMDsKICAgIHAgPSBzbW11X3BsYW5fYnlwYXNzKCZpbywgMHhhMywgMHhjODAwMDAwMFVMTCwgMHgxMDAwKTsgQ0hFQ0socC5lcnJvciAmJiBmLndyaXRlcyA9PSAwKTsKICAgIC8vIHRyYW5zbGF0aW9uIGVuYWJsZWQgb24gdGhlIGJhbmsKICAgIGZyZXNoKCZmKTsgZi5yZWdbKDQgKyAzKSAqIDEwMjRdID0gMTsKICAgIHAgPSBzbW11X3BsYW5fYnlwYXNzKCZpbywgMHhhMywgMHhjODAwMDAwMFVMTCwgMHgxMDAwKTsgQ0hFQ0socC5lcnJvcik7CiAgICAvLyBhbGwgZ3JvdXBzIHVzZWQKICAgIGZyZXNoKCZmKTsgZm9yICh1bnNpZ25lZCBpID0gMDsgaSA8IDg7IGkrKykge2YucmVnWzB4ODAwIC8gNCArIGldID0gMHg4MDAwMDAwMHUgfCAoMHgxMCArIGkpOyBmLnJlZ1sweGMwMCAvIDQgKyBpXSA9IDA7fQogICAgcCA9IHNtbXVfcGxhbl9ieXBhc3MoJmlvLCAweGEzLCAweGM4MDAwMDAwVUxMLCAweDEwMDApOyBDSEVDSyhwLmVycm9yKTsKICAgIC8vIERNQSBiZXlvbmQgMzYgYml0cwogICAgZnJlc2goJmYpOyBwID0gc21tdV9wbGFuX2J5cGFzcygmaW8sIDB4YTMsIDFVTEwgPDwgMzYsIDB4MTAwMCk7IENIRUNLKHAuZXJyb3IpOwogICAgLy8gbm8gc3RhZ2UtMSAvIG5vIFZBNjQKICAgIGZyZXNoKCZmKTsgZi5yZWdbMHgyMCAvIDRdID0gODsgcCA9IHNtbXVfcGxhbl9ieXBhc3MoJmlvLCAweGEzLCAweGM4MDAwMDAwVUxMLCAweDEwMDApOyBDSEVDSyhwLmVycm9yKTsKICAgIC8vIGEgd3JpdGUgdGhhdCBkb2VzIG5vdCByZWFkIGJhY2sgaXMgcmVwb3J0ZWQKICAgIGZyZXNoKCZmKTsgcCA9IHNtbXVfcGxhbl9ieXBhc3MoJmlvLCAweGEzLCAweGM4MDAwMDAwVUxMLCAweDEwMDApOwogICAgc3RydWN0IHNtbXVfaW8gYmFkID0geyZmLCBmcmQsIGZ3cl9kcm9wX3MyY3J9OwogICAgQ0hFQ0soc21tdV9jb25maWd1cmVfYnlwYXNzKCZiYWQsICZwLCAweGEzKSk7Cn0KCmludCBtYWluKHZvaWQpIHsKICAgIHNtbXVfdGVzdHMoKTsKICAgIC8vIFRMTU0gYWRkcmVzcyBvZiBncGlvNDQgY29udHJvbCBhbmQgdGhlIGNvbmZpZ3VyZWQgdmFsdWUgZm9yIHF1cDFfc2U0IGF0IDYgbUEuCiAgICBDSEVDSyh0Yl90bG1tX2N0bCg0NCk9PTB4MmMwMDAgJiYgdGJfdGxtbV9pbygyNSk9PTB4MTkwMDQpOwogICAgQ0hFQ0sodGJfcGluX2NmZyhUQl9GVU5DX1FVUDFfU0U0LFRCX0RSSVZFXzZNQSk9PTB4ODQpOwogICAgLy8gRnJlcXVlbmN5IHRhYmxlIGVudHJpZXMgZnJvbSBmdGJsX2djY19xdXB2M193cmFwMV9zMF9jbGtfc3JjOiAxMDAgTUh6ID0gR1BMTDAgbWFpbiAoc3JjIDEpLCBoaWQgZGl2IDYgLT4gZmllbGQgMTEuCiAgICBDSEVDSyh0Yl9kZnNfbGV2ZWxfaHooKDF1PDw4KXwxMSwwLDApPT0xMDAwMDAwMDBVTEwpOwogICAgLy8gNzUgTUh6ID0gR1BMTDAgZXZlbiAoc3JjIDYpIC8gNCAtPiBmaWVsZCA3LgogICAgQ0hFQ0sodGJfZGZzX2xldmVsX2h6KCg2dTw8OCl8NywwLDApPT03NTAwMDAwMFVMTCk7CiAgICAvLyAxOS4yIE1IeiBUQ1hPLCBieXBhc3MuCiAgICBDSEVDSyh0Yl9kZnNfbGV2ZWxfaHooMCwwLDApPT0xOTIwMDAwMFVMTCk7CiAgICAvLyA0OCBNSHogPSBldmVuLCBNL04gNC8yNTogbW9kZSBkdWFsIGVkZ2UgKDIpLCBoaWQgMSBmaWVsZCAwIC0+IE4gcmVnaXN0ZXIgc3RvcmVzIH4obi1tKSA9IH4yMS4KICAgIENIRUNLKHRiX2Rmc19sZXZlbF9oeigoNnU8PDgpfCgydTw8MTIpfDAsNCwofjIxdSkmMHhmZmZmKT09NDgwMDAwMDBVTEwpOwogICAgdWludDY0X3QgbHZbVEJfREZTX0xFVkVMU109ezE5MjAwMDAwVUxMLDEwMDAwMDAwMFVMTCw3NTAwMDAwMFVMTCwwLDAsMCwwLDB9OwogICAgc3RydWN0IHRiX2Nsb2NrX2Nob2ljZSBjOwogICAgQ0hFQ0soIXRiX2Nob29zZV9jbG9jayhsdixUQl9ERlNfTEVWRUxTLDEsMTkyMDAwMDAsJmMpICYmIGMubGV2ZWw9PTAgJiYgYy5kaXY9PTEgJiYgYy5hY3R1YWxfaHo9PTE5MjAwMDAwVUxMKTsKICAgIENIRUNLKCF0Yl9jaG9vc2VfY2xvY2sobHYsVEJfREZTX0xFVkVMUywxLDk2MDAwMDAsJmMpICYmIGMuYWN0dWFsX2h6PT05NjAwMDAwVUxMKTsgICAvLyAxOS4yLzIgb3IgMTAwLzExIC0+IDkuMDk7IHBpY2tzIDkuNgogICAgQ0hFQ0soIXRiX2Nob29zZV9jbG9jayhsdixUQl9ERlNfTEVWRUxTLDEsMTUwMDAwMDAsJmMpICYmIGMuYWN0dWFsX2h6PD0xNTAwMDAwMFVMTCAmJiBjLmFjdHVhbF9oej49MTQyODU3MTRVTEwpOyAgIC8vIDEwMC83CiAgICBDSEVDSyghdGJfY2hvb3NlX2Nsb2NrKGx2LFRCX0RGU19MRVZFTFMsMiwxOTIwMDAwMCwmYykgJiYgYy5hY3R1YWxfaHo8PTE5MjAwMDAwVUxMKTsKICAgIHVpbnQ2NF90IG5vbmVbVEJfREZTX0xFVkVMU109ezB9OwogICAgQ0hFQ0sodGJfY2hvb3NlX2Nsb2NrKG5vbmUsVEJfREZTX0xFVkVMUywxLDk2MDAwMDAsJmMpPDApOwogICAgcHV0cygiUEFTUzogVG91Y2hCb2FyZCBhZGRyZXNzLCBwaW4gYW5kIERGUyBjbG9jayBoZWxwZXJzOyBTTU1VIGJ5cGFzcyBwbGFubmluZyBhZ2FpbnN0IGEgcmVnaXN0ZXIgZml4dHVyZSIpO3JldHVybiAwOwp9Cg==
+// Host test for TouchBoard.h helpers against hand-computed values from the cited Linux tables.
+#include "TouchBoard.h"
+#include "SmmuBypass.h"
+#include <string.h>
+#include <stdio.h>
+#include <stdlib.h>
+#define CHECK(c) do{if(!(c)){printf("FAIL %s:%d %s\n",__FILE__,__LINE__,#c);exit(1);}}while(0)
+// Register file standing in for the apps SMMU: IDR0 stage-1+AArch64 with 8 groups, IDR1 geometry for 4 KiB pages and 4 banks
+// (page count field 1 -> 4 pages), IDR2 address widths 36 bits everywhere with VA64.
+struct fake {uint32_t reg[0xd0000 / 4]; unsigned writes;};
+static uint32_t frd(void *c, unsigned o) {return ((struct fake *)c)->reg[o / 4];}
+static void fwr(void *c, unsigned o, uint32_t v) {((struct fake *)c)->reg[o / 4] = v; ((struct fake *)c)->writes++;}
+static void fwr_drop_s2cr(void *c, unsigned o, uint32_t v) {if (o >= 0xc00 && o < 0x1000) return; ((struct fake *)c)->reg[o / 4] = v;}
+static void fresh(struct fake *f) {
+    memset(f, 0, sizeof *f);
+    f->reg[0x20 / 4] = (1u << 30) | 8;
+    f->reg[0x24 / 4] = (1u << 28) | 4;
+    f->reg[0x28 / 4] = (1u << 12) | 0x111;
+}
+static void smmu_tests(void) {
+    struct fake f; struct smmu_io io = {&f, frd, fwr};
+    // fresh bypass: bank 3 (last), pages = 4 -> bank page at (4+3)*4096
+    fresh(&f);
+    struct smmu_plan p = smmu_plan_bypass(&io, 0xa3, 0xc8000000ULL, 0x20000);
+    CHECK(!p.error && p.slot == 0 && p.bank == 3 && p.pages == 4 && !p.reuse && !p.bank_ready);
+    CHECK(!smmu_configure_bypass(&io, &p, 0xa3));
+    CHECK(f.reg[0x800 / 4] == (0x80000000u | 0xa3) && f.reg[0xc00 / 4] == 3 && f.reg[0x1000 / 4 + 3] == 0x10000 && f.reg[0x1800 / 4 + 3] == 1);
+    // second stream (UFS 0x60) shares the configured bank and takes the next group
+    p = smmu_plan_bypass(&io, 0x60, 0xc8000000ULL, 0x1000);
+    CHECK(!p.error && p.slot == 1 && p.bank_ready && !p.reuse);
+    CHECK(!smmu_configure_bypass(&io, &p, 0x60) && f.reg[0x804 / 4] == (0x80000000u | 0x60));
+    // idempotent: the first stream finds itself, no write needed beyond verification
+    p = smmu_plan_bypass(&io, 0xa3, 0xc8000000ULL, 0x1000);
+    CHECK(!p.error && p.reuse && p.slot == 0);
+    unsigned w = f.writes; CHECK(!smmu_configure_bypass(&io, &p, 0xa3) && f.writes == w);
+    // conflicts: a masked entry matching the stream, or the same stream pointing at another bank
+    fresh(&f); f.reg[0x800 / 4] = 0x80000000u | (0x7fu << 16); f.reg[0xc00 / 4] = 3;
+    p = smmu_plan_bypass(&io, 0xa3, 0xc8000000ULL, 0x1000); CHECK(p.error);
+    fresh(&f); f.reg[0x800 / 4] = 0x80000000u | 0xa3; f.reg[0xc00 / 4] = 1;
+    p = smmu_plan_bypass(&io, 0xa3, 0xc8000000ULL, 0x1000); CHECK(p.error);
+    // UART14 joins the same firmware bypass bank with a 64-bit DMA address.
+    fresh(&f);
+    p = smmu_plan_bypass(&io, 0xa3, 0xc8000000ULL, 0x20000);
+    CHECK(!p.error && !smmu_configure_bypass(&io, &p, 0xa3));
+    unsigned shared_bank=p.bank, before=f.writes;
+    p = smmu_plan_bypass(&io, 0x423, 0x103000000ULL, 32768);
+    CHECK(!p.error && p.bank==shared_bank && p.bank_ready && !p.reuse);
+    CHECK(!smmu_configure_bypass(&io,&p,0x423) && f.writes==before+2);
+    CHECK(f.reg[0x800/4]==(0x80000000u|0xa3) && f.reg[(0x800+4*p.slot)/4]==(0x80000000u|0x423));
+    // another stream already uses the bank but the bank is not a bypass bank: refused, nothing written
+    fresh(&f); f.reg[0x800 / 4] = 0x80000000u | 0x60; f.reg[0xc00 / 4] = 3; f.reg[0x1000 / 4 + 3] = 0;
+    p = smmu_plan_bypass(&io, 0xa3, 0xc8000000ULL, 0x1000); CHECK(p.error && f.writes == 0);
+    // translation enabled on the bank
+    fresh(&f); f.reg[(4 + 3) * 1024] = 1;
+    p = smmu_plan_bypass(&io, 0xa3, 0xc8000000ULL, 0x1000); CHECK(p.error);
+    // all groups used
+    fresh(&f); for (unsigned i = 0; i < 8; i++) {f.reg[0x800 / 4 + i] = 0x80000000u | (0x10 + i); f.reg[0xc00 / 4 + i] = 0;}
+    p = smmu_plan_bypass(&io, 0xa3, 0xc8000000ULL, 0x1000); CHECK(p.error);
+    // DMA beyond 36 bits
+    fresh(&f); p = smmu_plan_bypass(&io, 0xa3, 1ULL << 36, 0x1000); CHECK(p.error);
+    // no stage-1 / no VA64
+    fresh(&f); f.reg[0x20 / 4] = 8; p = smmu_plan_bypass(&io, 0xa3, 0xc8000000ULL, 0x1000); CHECK(p.error);
+    // a write that does not read back is reported
+    fresh(&f); p = smmu_plan_bypass(&io, 0xa3, 0xc8000000ULL, 0x1000);
+    struct smmu_io bad = {&f, frd, fwr_drop_s2cr};
+    CHECK(smmu_configure_bypass(&bad, &p, 0xa3));
+}
+
+int main(void) {
+    smmu_tests();
+    // TLMM address of gpio44 control and the configured value for qup1_se4 at 6 mA.
+    CHECK(tb_tlmm_ctl(44)==0x2c000 && tb_tlmm_io(25)==0x19004);
+    CHECK(tb_pin_cfg(TB_FUNC_QUP1_SE4,TB_DRIVE_6MA)==0x84);
+    // Frequency table entries from ftbl_gcc_qupv3_wrap1_s0_clk_src: 100 MHz = GPLL0 main (src 1), hid div 6 -> field 11.
+    CHECK(tb_dfs_level_hz((1u<<8)|11,0,0)==100000000ULL);
+    // 75 MHz = GPLL0 even (src 6) / 4 -> field 7.
+    CHECK(tb_dfs_level_hz((6u<<8)|7,0,0)==75000000ULL);
+    // 19.2 MHz TCXO, bypass.
+    CHECK(tb_dfs_level_hz(0,0,0)==19200000ULL);
+    // 48 MHz = even, M/N 4/25: mode dual edge (2), hid 1 field 0 -> N register stores ~(n-m) = ~21.
+    CHECK(tb_dfs_level_hz((6u<<8)|(2u<<12)|0,4,(~21u)&0xffff)==48000000ULL);
+    uint64_t lv[TB_DFS_LEVELS]={19200000ULL,100000000ULL,75000000ULL,0,0,0,0,0};
+    struct tb_clock_choice c;
+    CHECK(!tb_choose_clock(lv,TB_DFS_LEVELS,1,19200000,&c) && c.level==0 && c.div==1 && c.actual_hz==19200000ULL);
+    CHECK(!tb_choose_clock(lv,TB_DFS_LEVELS,1,9600000,&c) && c.actual_hz==9600000ULL);   // 19.2/2 or 100/11 -> 9.09; picks 9.6
+    CHECK(!tb_choose_clock(lv,TB_DFS_LEVELS,1,15000000,&c) && c.actual_hz<=15000000ULL && c.actual_hz>=14285714ULL);   // 100/7
+    CHECK(!tb_choose_clock(lv,TB_DFS_LEVELS,2,19200000,&c) && c.actual_hz<=19200000ULL);
+    uint64_t none[TB_DFS_LEVELS]={0};
+    CHECK(tb_choose_clock(none,TB_DFS_LEVELS,1,9600000,&c)<0);
+    puts("PASS: TouchBoard address, pin and DFS clock helpers; SMMU bypass planning against a register fixture");return 0;
+}

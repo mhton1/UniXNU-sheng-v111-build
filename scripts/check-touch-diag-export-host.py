@@ -1,1 +1,23 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJIb3N0IHRlc3RzIG9mIGtlcm4udW5peG51X3RvdWNoX2RpYWcncyB0ZXh0IChwYWNrYWdlL3Rlc3RzL3RvdWNoX2RpYWdfZXhwb3J0X2hvc3QuYywgcGFja2FnZS9Ub3VjaERpYWdFeHBvcnQuaCkuIiIiCmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCBzeXMKaW1wb3J0IHRlbXBmaWxlCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdClBBQ0tBR0UgPSBST09UIC8gJ2tpdHMvc2hlbmcnIGlmIChST09UIC8gJ2tpdHMvc2hlbmcnKS5pc19kaXIoKSBlbHNlIFJPT1QgLyAncGFja2FnZScKCndpdGggdGVtcGZpbGUuVGVtcG9yYXJ5RGlyZWN0b3J5KCkgYXMgdG1wOgogICAgZXhlID0gUGF0aCh0bXApIC8gJ3RvdWNoLWRpYWctZXhwb3J0LWhvc3QnCiAgICBidWlsZCA9IHN1YnByb2Nlc3MucnVuKFsnY2MnLCAnLXN0ZD1jMTEnLCAnLVdhbGwnLCAnLVdleHRyYScsICctV2Vycm9yJywgJy1PMScsICctZycsICctZnNhbml0aXplPWFkZHJlc3MsdW5kZWZpbmVkJywKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN0cihQQUNLQUdFIC8gJ3Rlc3RzL3RvdWNoX2RpYWdfZXhwb3J0X2hvc3QuYycpLCAnLW8nLCBzdHIoZXhlKV0sIGNhcHR1cmVfb3V0cHV0PVRydWUsIHRleHQ9VHJ1ZSkKICAgIGlmIGJ1aWxkLnJldHVybmNvZGUgIT0gMDoKICAgICAgICBzeXMuc3RkZXJyLndyaXRlKGJ1aWxkLnN0ZGVycikKICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KCdGQUlMOiB0b3VjaCBkaWFnIGV4cG9ydCBob3N0IHRlc3RzIChidWlsZCknKQogICAgcmVzdWx0ID0gc3VicHJvY2Vzcy5ydW4oW3N0cihleGUpXSwgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgdGV4dD1UcnVlKQpzeXMuc3RkZXJyLndyaXRlKHJlc3VsdC5zdGRlcnIpCmlmIHJlc3VsdC5yZXR1cm5jb2RlICE9IDA6CiAgICByYWlzZSBTeXN0ZW1FeGl0KCdGQUlMOiB0b3VjaCBkaWFnIGV4cG9ydCBob3N0IHRlc3RzJykKcHJpbnQocmVzdWx0LnN0ZG91dC5zdHJpcCgpKQpwcmludCgnUEFTUzogdG91Y2ggZGlhZyBleHBvcnQgaG9zdCB0ZXN0cycpCg==
+#!/usr/bin/env python3
+"""Host tests of kern.unixnu_touch_diag's text (package/tests/touch_diag_export_host.c, package/TouchDiagExport.h)."""
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+PACKAGE = ROOT / 'kits/sheng' if (ROOT / 'kits/sheng').is_dir() else ROOT / 'package'
+
+with tempfile.TemporaryDirectory() as tmp:
+    exe = Path(tmp) / 'touch-diag-export-host'
+    build = subprocess.run(['cc', '-std=c11', '-Wall', '-Wextra', '-Werror', '-O1', '-g', '-fsanitize=address,undefined',
+                            str(PACKAGE / 'tests/touch_diag_export_host.c'), '-o', str(exe)], capture_output=True, text=True)
+    if build.returncode != 0:
+        sys.stderr.write(build.stderr)
+        raise SystemExit('FAIL: touch diag export host tests (build)')
+    result = subprocess.run([str(exe)], capture_output=True, text=True)
+sys.stderr.write(result.stderr)
+if result.returncode != 0:
+    raise SystemExit('FAIL: touch diag export host tests')
+print(result.stdout.strip())
+print('PASS: touch diag export host tests')

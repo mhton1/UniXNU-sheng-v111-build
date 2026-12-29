@@ -1,1 +1,23 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJIb3N0IHRlc3RzIG9mIHRoZSBrZXlib2FyZC1jb3ZlciBkZXZhdXRoIHBpZWNlcyAocGFja2FnZS90ZXN0cy9kZXZhdXRoX2hvc3QuYyk6IHRoZSBSUE1CIGxpc3RlbmVyIGRpc3BhdGNoZXIgKHBhY2thZ2UvU2hlbmdScG1iLmMpCmFuZCB0aGUgZGV2YXV0aCBzZXNzaW9uIChwYWNrYWdlL1NoZW5nRGV2YXV0aC5jIG92ZXIgcGFja2FnZS9RY29tVGVlTXNnLmMpLiBNb2RlbCB0ZXN0cyBvbmx5OyBhIGZha2UgUlBNQiBzdG9yYWdlIHN0YW5kcyBpbiBmb3IgdGhlIFVGUwpSUE1CIHBhcnRpdGlvbiBhbmQgYSBmYWtlIFFURUUgZm9yIHRoZSBzZWN1cmUgd29ybGQuIiIiCmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCBzeXMKaW1wb3J0IHRlbXBmaWxlCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdClBBQ0tBR0UgPSBST09UIC8gJ2tpdHMvc2hlbmcnIGlmIChST09UIC8gJ2tpdHMvc2hlbmcnKS5pc19kaXIoKSBlbHNlIFJPT1QgLyAncGFja2FnZScKU09VUkNFUyA9IFsndGVzdHMvZGV2YXV0aF9ob3N0LmMnLCAnU2hlbmdScG1iLmMnLCAnU2hlbmdEZXZhdXRoLmMnLCAnUWNvbVRlZU1zZy5jJ10KCndpdGggdGVtcGZpbGUuVGVtcG9yYXJ5RGlyZWN0b3J5KCkgYXMgdG1wOgogICAgZXhlID0gUGF0aCh0bXApIC8gJ2RldmF1dGgtaG9zdCcKICAgIHN1YnByb2Nlc3MucnVuKFsnY2MnLCAnLXN0ZD1jMTEnLCAnLVdhbGwnLCAnLVdleHRyYScsICctV2Vycm9yJywgJy1PMScsICctZycsICctV2ZyYW1lLWxhcmdlci10aGFuPTEwMjQnLCAnLWZzYW5pdGl6ZT1hZGRyZXNzLHVuZGVmaW5lZCcsCiAgICAgICAgICAgICAgICAgICAgKltzdHIoUEFDS0FHRSAvIHMpIGZvciBzIGluIFNPVVJDRVNdLCAnLW8nLCBzdHIoZXhlKV0sIGNoZWNrPVRydWUpCiAgICByZXN1bHQgPSBzdWJwcm9jZXNzLnJ1bihbc3RyKGV4ZSldLCBjYXB0dXJlX291dHB1dD1UcnVlLCB0ZXh0PVRydWUpCnN5cy5zdGRlcnIud3JpdGUocmVzdWx0LnN0ZGVycikKaWYgcmVzdWx0LnJldHVybmNvZGUgIT0gMDoKICAgIHJhaXNlIFN5c3RlbUV4aXQoJ0ZBSUw6IGRldmF1dGggaG9zdCB0ZXN0cycpCnByaW50KHJlc3VsdC5zdGRvdXQuc3RyaXAoKSkKcHJpbnQoJ1BBU1M6IGRldmF1dGggaG9zdCB0ZXN0cyAobW9kZWwgb25seSknKQo=
+#!/usr/bin/env python3
+"""Host tests of the keyboard-cover devauth pieces (package/tests/devauth_host.c): the RPMB listener dispatcher (package/ShengRpmb.c)
+and the devauth session (package/ShengDevauth.c over package/QcomTeeMsg.c). Model tests only; a fake RPMB storage stands in for the UFS
+RPMB partition and a fake QTEE for the secure world."""
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+PACKAGE = ROOT / 'kits/sheng' if (ROOT / 'kits/sheng').is_dir() else ROOT / 'package'
+SOURCES = ['tests/devauth_host.c', 'ShengRpmb.c', 'ShengDevauth.c', 'QcomTeeMsg.c']
+
+with tempfile.TemporaryDirectory() as tmp:
+    exe = Path(tmp) / 'devauth-host'
+    subprocess.run(['cc', '-std=c11', '-Wall', '-Wextra', '-Werror', '-O1', '-g', '-Wframe-larger-than=1024', '-fsanitize=address,undefined',
+                    *[str(PACKAGE / s) for s in SOURCES], '-o', str(exe)], check=True)
+    result = subprocess.run([str(exe)], capture_output=True, text=True)
+sys.stderr.write(result.stderr)
+if result.returncode != 0:
+    raise SystemExit('FAIL: devauth host tests')
+print(result.stdout.strip())
+print('PASS: devauth host tests (model only)')

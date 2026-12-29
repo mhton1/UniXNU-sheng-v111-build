@@ -1,1 +1,112 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8ga2Vybi51bml4bnVfZmFpcnBsYXlfZGlhZyAoQm9vdERpYWdFeHBvcnQuYyk6IHJlYWQtb25seSBzdW1tYXJ5IG9mIFNvZnR3YXJlQUVTIHJlZ2lzdHJhdGlvbiwKLy8gc2VsZWN0b3IgdXNhZ2UgY291bnRlcnMgKDB4ODk5LCAweDg5YywgMHg4YTQpLCB0aGUgbGFzdCB1bnN1cHBvcnRlZCBoYXJkd2FyZSBrZXkgc2VsZWN0b3IgYW5kIGl0cyBrZXkgbGVuZ3RoLCB0aGUgcXVlc3Rpb25zCi8vIHRvIGlzS2V5U3VwcG9ydGVkKCkgKGFsbCwgcmVmdXNlZCwgdGhlIGxhc3QgcmVmdXNlZCBzZWxlY3RvciksIG1hbGZvcm1lZCByZXF1ZXN0cywgYW5kIGFjdGl2ZSB2bW0taGlkZSBib290LWFyZ3MuCi8vIEhvc3QtdGVzdGVkIGJ5IHNjcmlwdHMvY2hlY2stZmFpcnBsYXktZGlhZy1leHBvcnQtaG9zdC5weS4KI2lmbmRlZiBTSEVOR19GQUlSUExBWV9ESUFHX0VYUE9SVF9ICiNkZWZpbmUgU0hFTkdfRkFJUlBMQVlfRElBR19FWFBPUlRfSAojaW5jbHVkZSA8c3RkZGVmLmg+CiNpbmNsdWRlIDxzdGRpbnQuaD4KCi8vIFRoZSB3aWRlc3QgbGluZSAoZXZlcnkgY291bnRlciBhdCAweGZmZmZmZmZmLCBhIDI1NS1ieXRlIHZtbS1oaWRlKSBpcyA2MDkgYnl0ZXMuCmVudW0geyBTSEVOR19GQUlSUExBWV9ESUFHX1RFWFQgPSA3NjggfTsKCnN0cnVjdCBzaGVuZ19mYWlycGxheV9kaWFnIHsKICAgIHVpbnQzMl90IGFlc19yZWdpc3RlcmVkOwogICAgdWludDMyX3Qgdm1tX2hpZGVfaGl0czsKICAgIHVpbnQzMl90IGZhaXJwbGF5X3VzZXM7CiAgICB1aW50MzJfdCBmYWlycGxheV84OWNfdXNlczsKICAgIHVpbnQzMl90IG5vbmNlX3VzZXM7CiAgICB1aW50MzJfdCB1bnN1cHBvcnRlZF91c2VzOwogICAgdWludDMyX3QgbGFzdF91bnN1cHBvcnRlZF9zZWxlY3RvcjsKICAgIHVpbnQzMl90IGxhc3RfdW5zdXBwb3J0ZWRfYml0czsKICAgIHVpbnQzMl90IGtleV9xdWVyaWVzOwogICAgdWludDMyX3QgcmVmdXNlZF9xdWVyaWVzOwogICAgdWludDMyX3QgbGFzdF9yZWZ1c2VkX3F1ZXJ5OwogICAgdWludDMyX3QgYmFkX3JlcXVlc3RzOwp9OwoKc3RhdGljIGlubGluZSB2b2lkIHNoZW5nX2ZhaXJwbGF5X2RpYWdfcHV0cyhjaGFyICpvdXQsIHNpemVfdCBsaW1pdCwgc2l6ZV90ICphdCwgY29uc3QgY2hhciAqcykKewogICAgd2hpbGUgKCpzICYmICphdCA8IGxpbWl0KSB7CiAgICAgICAgb3V0WygqYXQpKytdID0gKnMrKzsKICAgIH0KfQoKc3RhdGljIGlubGluZSB2b2lkIHNoZW5nX2ZhaXJwbGF5X2RpYWdfcHV0dShjaGFyICpvdXQsIHNpemVfdCBsaW1pdCwgc2l6ZV90ICphdCwgdWludDMyX3QgdmFsdWUpCnsKICAgIGNoYXIgZGlnaXRzWzE2XTsKICAgIHVuc2lnbmVkIGNvdW50ID0gMDsKICAgIGRvIHsKICAgICAgICBkaWdpdHNbY291bnQrK10gPSAoY2hhcikoJzAnICsgKHZhbHVlICUgMTB1KSk7CiAgICAgICAgdmFsdWUgLz0gMTB1OwogICAgfSB3aGlsZSAodmFsdWUgIT0gMHUpOwogICAgd2hpbGUgKGNvdW50ID4gMCAmJiAqYXQgPCBsaW1pdCkgewogICAgICAgIG91dFsoKmF0KSsrXSA9IGRpZ2l0c1stLWNvdW50XTsKICAgIH0KfQoKc3RhdGljIGlubGluZSB2b2lkIHNoZW5nX2ZhaXJwbGF5X2RpYWdfcHV0eChjaGFyICpvdXQsIHNpemVfdCBsaW1pdCwgc2l6ZV90ICphdCwgdWludDMyX3QgdmFsdWUpCnsKICAgIHN0YXRpYyBjb25zdCBjaGFyIGhleFtdID0gIjAxMjM0NTY3ODlhYmNkZWYiOwogICAgY2hhciBkaWdpdHNbMTZdOwogICAgdW5zaWduZWQgY291bnQgPSAwOwogICAgc2hlbmdfZmFpcnBsYXlfZGlhZ19wdXRzKG91dCwgbGltaXQsIGF0LCAiMHgiKTsKICAgIGRvIHsKICAgICAgICBkaWdpdHNbY291bnQrK10gPSBoZXhbdmFsdWUgJiAweGZ1XTsKICAgICAgICB2YWx1ZSA+Pj0gNDsKICAgIH0gd2hpbGUgKHZhbHVlICE9IDB1KTsKICAgIHdoaWxlIChjb3VudCA+IDAgJiYgKmF0IDwgbGltaXQpIHsKICAgICAgICBvdXRbKCphdCkrK10gPSBkaWdpdHNbLS1jb3VudF07CiAgICB9Cn0KCnN0YXRpYyBpbmxpbmUgc2l6ZV90IHNoZW5nX2ZhaXJwbGF5X2RpYWdfdGV4dCgKICAgIGNvbnN0IHN0cnVjdCBzaGVuZ19mYWlycGxheV9kaWFnICpkaWFnLAogICAgY29uc3QgY2hhciAqdm1tX2hpZGUsCiAgICBjaGFyICpvdXQsCiAgICBzaXplX3QgY2FwYWNpdHkpCnsKICAgIHN0YXRpYyBjb25zdCBzdHJ1Y3Qgc2hlbmdfZmFpcnBsYXlfZGlhZyBub25lOwogICAgY29uc3Qgc3RydWN0IHNoZW5nX2ZhaXJwbGF5X2RpYWcgKmQgPSBkaWFnID8gZGlhZyA6ICZub25lOwogICAgaWYgKCFvdXQgfHwgY2FwYWNpdHkgPT0gMCkgewogICAgICAgIHJldHVybiAwOwogICAgfQogICAgaWYgKGNhcGFjaXR5ID09IDEpIHsKICAgICAgICBvdXRbMF0gPSAnXDAnOwogICAgICAgIHJldHVybiAwOwogICAgfQogICAgY29uc3Qgc2l6ZV90IGxpbWl0ID0gY2FwYWNpdHkgLSAyOwogICAgc2l6ZV90IGF0ID0gMDsKICAgIHNoZW5nX2ZhaXJwbGF5X2RpYWdfcHV0cyhvdXQsIGxpbWl0LCAmYXQsICJhZXNfcmVnaXN0ZXJlZD0iKTsKICAgIHNoZW5nX2ZhaXJwbGF5X2RpYWdfcHV0dShvdXQsIGxpbWl0LCAmYXQsIGQtPmFlc19yZWdpc3RlcmVkKTsKICAgIHNoZW5nX2ZhaXJwbGF5X2RpYWdfcHV0cyhvdXQsIGxpbWl0LCAmYXQsICIgdm1tX2hpZGVfaGl0cz0iKTsKICAgIHNoZW5nX2ZhaXJwbGF5X2RpYWdfcHV0dShvdXQsIGxpbWl0LCAmYXQsIGQtPnZtbV9oaWRlX2hpdHMpOwogICAgc2hlbmdfZmFpcnBsYXlfZGlhZ19wdXRzKG91dCwgbGltaXQsICZhdCwgIiBmYWlycGxheV8weDg5OV91c2VzPSIpOwogICAgc2hlbmdfZmFpcnBsYXlfZGlhZ19wdXR1KG91dCwgbGltaXQsICZhdCwgZC0+ZmFpcnBsYXlfdXNlcyk7CiAgICBzaGVuZ19mYWlycGxheV9kaWFnX3B1dHMob3V0LCBsaW1pdCwgJmF0LCAiIGZhaXJwbGF5XzB4ODljX3VzZXM9Iik7CiAgICBzaGVuZ19mYWlycGxheV9kaWFnX3B1dHUob3V0LCBsaW1pdCwgJmF0LCBkLT5mYWlycGxheV84OWNfdXNlcyk7CiAgICBzaGVuZ19mYWlycGxheV9kaWFnX3B1dHMob3V0LCBsaW1pdCwgJmF0LCAiIG5vbmNlXzB4OGE0X3VzZXM9Iik7CiAgICBzaGVuZ19mYWlycGxheV9kaWFnX3B1dHUob3V0LCBsaW1pdCwgJmF0LCBkLT5ub25jZV91c2VzKTsKICAgIHNoZW5nX2ZhaXJwbGF5X2RpYWdfcHV0cyhvdXQsIGxpbWl0LCAmYXQsICIgdW5zdXBwb3J0ZWRfdXNlcz0iKTsKICAgIHNoZW5nX2ZhaXJwbGF5X2RpYWdfcHV0dShvdXQsIGxpbWl0LCAmYXQsIGQtPnVuc3VwcG9ydGVkX3VzZXMpOwogICAgc2hlbmdfZmFpcnBsYXlfZGlhZ19wdXRzKG91dCwgbGltaXQsICZhdCwgIiBsYXN0X3Vuc3VwcG9ydGVkX3NlbGVjdG9yPSIpOwogICAgc2hlbmdfZmFpcnBsYXlfZGlhZ19wdXR4KG91dCwgbGltaXQsICZhdCwgZC0+bGFzdF91bnN1cHBvcnRlZF9zZWxlY3Rvcik7CiAgICBzaGVuZ19mYWlycGxheV9kaWFnX3B1dHMob3V0LCBsaW1pdCwgJmF0LCAiIGxhc3RfdW5zdXBwb3J0ZWRfYml0cz0iKTsKICAgIHNoZW5nX2ZhaXJwbGF5X2RpYWdfcHV0dShvdXQsIGxpbWl0LCAmYXQsIGQtPmxhc3RfdW5zdXBwb3J0ZWRfYml0cyk7CiAgICBzaGVuZ19mYWlycGxheV9kaWFnX3B1dHMob3V0LCBsaW1pdCwgJmF0LCAiIGtleV9xdWVyaWVzPSIpOwogICAgc2hlbmdfZmFpcnBsYXlfZGlhZ19wdXR1KG91dCwgbGltaXQsICZhdCwgZC0+a2V5X3F1ZXJpZXMpOwogICAgc2hlbmdfZmFpcnBsYXlfZGlhZ19wdXRzKG91dCwgbGltaXQsICZhdCwgIiByZWZ1c2VkX3F1ZXJpZXM9Iik7CiAgICBzaGVuZ19mYWlycGxheV9kaWFnX3B1dHUob3V0LCBsaW1pdCwgJmF0LCBkLT5yZWZ1c2VkX3F1ZXJpZXMpOwogICAgc2hlbmdfZmFpcnBsYXlfZGlhZ19wdXRzKG91dCwgbGltaXQsICZhdCwgIiBsYXN0X3JlZnVzZWRfcXVlcnk9Iik7CiAgICBzaGVuZ19mYWlycGxheV9kaWFnX3B1dHgob3V0LCBsaW1pdCwgJmF0LCBkLT5sYXN0X3JlZnVzZWRfcXVlcnkpOwogICAgc2hlbmdfZmFpcnBsYXlfZGlhZ19wdXRzKG91dCwgbGltaXQsICZhdCwgIiBiYWRfcmVxdWVzdHM9Iik7CiAgICBzaGVuZ19mYWlycGxheV9kaWFnX3B1dHUob3V0LCBsaW1pdCwgJmF0LCBkLT5iYWRfcmVxdWVzdHMpOwogICAgc2hlbmdfZmFpcnBsYXlfZGlhZ19wdXRzKG91dCwgbGltaXQsICZhdCwgIiB2bW1faGlkZT0iKTsKICAgIHNoZW5nX2ZhaXJwbGF5X2RpYWdfcHV0cyhvdXQsIGxpbWl0LCAmYXQsICh2bW1faGlkZSAmJiB2bW1faGlkZVswXSkgPyB2bW1faGlkZSA6ICJub25lIik7CiAgICBvdXRbYXQrK10gPSAnXG4nOwogICAgb3V0W2F0XSA9ICdcMCc7CiAgICByZXR1cm4gYXQ7Cn0KCiNlbmRpZgo=
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// kern.unixnu_fairplay_diag (BootDiagExport.c): read-only summary of SoftwareAES registration,
+// selector usage counters (0x899, 0x89c, 0x8a4), the last unsupported hardware key selector and its key length, the questions
+// to isKeySupported() (all, refused, the last refused selector), malformed requests, and active vmm-hide boot-args.
+// Host-tested by scripts/check-fairplay-diag-export-host.py.
+#ifndef SHENG_FAIRPLAY_DIAG_EXPORT_H
+#define SHENG_FAIRPLAY_DIAG_EXPORT_H
+#include <stddef.h>
+#include <stdint.h>
+
+// The widest line (every counter at 0xffffffff, a 255-byte vmm-hide) is 609 bytes.
+enum { SHENG_FAIRPLAY_DIAG_TEXT = 768 };
+
+struct sheng_fairplay_diag {
+    uint32_t aes_registered;
+    uint32_t vmm_hide_hits;
+    uint32_t fairplay_uses;
+    uint32_t fairplay_89c_uses;
+    uint32_t nonce_uses;
+    uint32_t unsupported_uses;
+    uint32_t last_unsupported_selector;
+    uint32_t last_unsupported_bits;
+    uint32_t key_queries;
+    uint32_t refused_queries;
+    uint32_t last_refused_query;
+    uint32_t bad_requests;
+};
+
+static inline void sheng_fairplay_diag_puts(char *out, size_t limit, size_t *at, const char *s)
+{
+    while (*s && *at < limit) {
+        out[(*at)++] = *s++;
+    }
+}
+
+static inline void sheng_fairplay_diag_putu(char *out, size_t limit, size_t *at, uint32_t value)
+{
+    char digits[16];
+    unsigned count = 0;
+    do {
+        digits[count++] = (char)('0' + (value % 10u));
+        value /= 10u;
+    } while (value != 0u);
+    while (count > 0 && *at < limit) {
+        out[(*at)++] = digits[--count];
+    }
+}
+
+static inline void sheng_fairplay_diag_putx(char *out, size_t limit, size_t *at, uint32_t value)
+{
+    static const char hex[] = "0123456789abcdef";
+    char digits[16];
+    unsigned count = 0;
+    sheng_fairplay_diag_puts(out, limit, at, "0x");
+    do {
+        digits[count++] = hex[value & 0xfu];
+        value >>= 4;
+    } while (value != 0u);
+    while (count > 0 && *at < limit) {
+        out[(*at)++] = digits[--count];
+    }
+}
+
+static inline size_t sheng_fairplay_diag_text(
+    const struct sheng_fairplay_diag *diag,
+    const char *vmm_hide,
+    char *out,
+    size_t capacity)
+{
+    static const struct sheng_fairplay_diag none;
+    const struct sheng_fairplay_diag *d = diag ? diag : &none;
+    if (!out || capacity == 0) {
+        return 0;
+    }
+    if (capacity == 1) {
+        out[0] = '\0';
+        return 0;
+    }
+    const size_t limit = capacity - 2;
+    size_t at = 0;
+    sheng_fairplay_diag_puts(out, limit, &at, "aes_registered=");
+    sheng_fairplay_diag_putu(out, limit, &at, d->aes_registered);
+    sheng_fairplay_diag_puts(out, limit, &at, " vmm_hide_hits=");
+    sheng_fairplay_diag_putu(out, limit, &at, d->vmm_hide_hits);
+    sheng_fairplay_diag_puts(out, limit, &at, " fairplay_0x899_uses=");
+    sheng_fairplay_diag_putu(out, limit, &at, d->fairplay_uses);
+    sheng_fairplay_diag_puts(out, limit, &at, " fairplay_0x89c_uses=");
+    sheng_fairplay_diag_putu(out, limit, &at, d->fairplay_89c_uses);
+    sheng_fairplay_diag_puts(out, limit, &at, " nonce_0x8a4_uses=");
+    sheng_fairplay_diag_putu(out, limit, &at, d->nonce_uses);
+    sheng_fairplay_diag_puts(out, limit, &at, " unsupported_uses=");
+    sheng_fairplay_diag_putu(out, limit, &at, d->unsupported_uses);
+    sheng_fairplay_diag_puts(out, limit, &at, " last_unsupported_selector=");
+    sheng_fairplay_diag_putx(out, limit, &at, d->last_unsupported_selector);
+    sheng_fairplay_diag_puts(out, limit, &at, " last_unsupported_bits=");
+    sheng_fairplay_diag_putu(out, limit, &at, d->last_unsupported_bits);
+    sheng_fairplay_diag_puts(out, limit, &at, " key_queries=");
+    sheng_fairplay_diag_putu(out, limit, &at, d->key_queries);
+    sheng_fairplay_diag_puts(out, limit, &at, " refused_queries=");
+    sheng_fairplay_diag_putu(out, limit, &at, d->refused_queries);
+    sheng_fairplay_diag_puts(out, limit, &at, " last_refused_query=");
+    sheng_fairplay_diag_putx(out, limit, &at, d->last_refused_query);
+    sheng_fairplay_diag_puts(out, limit, &at, " bad_requests=");
+    sheng_fairplay_diag_putu(out, limit, &at, d->bad_requests);
+    sheng_fairplay_diag_puts(out, limit, &at, " vmm_hide=");
+    sheng_fairplay_diag_puts(out, limit, &at, (vmm_hide && vmm_hide[0]) ? vmm_hide : "none");
+    out[at++] = '\n';
+    out[at] = '\0';
+    return at;
+}
+
+#endif

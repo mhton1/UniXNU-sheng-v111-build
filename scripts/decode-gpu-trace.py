@@ -1,1 +1,261 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJEZWNvZGUgZ3B1LnRyYWNlLmJpbiwga2VybmVsLmxhdGVuY3kuYmluIGFuZCBmcmFtZXMudHJhY2UgZnJvbSByZWFkLXNoZW5nLWxvZy5weSdzIGRpYWcvZmlsZXMuCgpUaW1lcyBhcmUga2VybmVsIHVwdGltZSBtaWNyb3NlY29uZHMuIFRoZSBrZXJuZWwgR1BVIHJpbmcgaG9sZHMgc3VibWlzc2lvbiwKcmV0aXJlbWVudCwgZGlzcGxheSBhcnJpdmFsLCBmZW5jZSBhbmQgbGF0Y2gsIGJ1aWxkIGlkZW50aXR5IGFuZCB0aGUgcmVuZGVyCnNlcnZlcidzIHNhbXBsZWQgdGhyZWFkIGlkZW50aXRpZXM7IHRoZSBmcmFtZSB0cmFjZSBob2xkcyB0aGUgcmVzdC4KIiIiCmltcG9ydCBhcmdwYXJzZQppbXBvcnQganNvbgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKaW1wb3J0IHN0cnVjdAoKSEVBREVSID0gc3RydWN0LlN0cnVjdCgnPElJSUlRUScpClJFQ09SRCA9IHN0cnVjdC5TdHJ1Y3QoJzxRUUlJMTJRJykKRklFTERTID0gewogMTogKCdjb25maWcnLCAna2luZCB0YWJsZV9tb2RlIHByZWVtcHRpb24gaW5wdXRfYml0cyBvdXRwdXRfYml0cyBwcmlvcml0eV9tb2RlJyksCiAzOiAoJ2tlcm5lbF9idWlsZCcsICdzb3VyY2VfaWQnKSwKIDEwOiAoJ3N1Ym1pdCcsICdmZW5jZSBxdWV1ZSByaW5nIHByaW9yaXR5IHJvbGUgbG9hZGVkIHN3aXRjaGluZyBjb250ZXh0IHN1Ym1pdHRlZF91cyBidWZmZXJzJyksCiAxMTogKCdyZXRpcmUnLCAnZmVuY2UgcXVldWUgcmluZyBzdWJtaXR0ZWRfdXMgZ3B1X3N0YXJ0X3RpY2tzIGdwdV9lbmRfdGlja3Mgc3RhbXBlZCByZXBsYXlzJyksCiAyMDogKCdkaXNwbGF5JywgJ3JlcXVlc3QgcGhhc2UgcG9pbnRlciBzdXJmYWNlX29iamVjdCBwaHlzaWNhbCBzbG90IHNob3duIHBlbmRpbmcgcXVldWVkJyksCiAyMTogKCdkaXNwbGF5X3N1cmZhY2UnLCAncmVxdWVzdCBwaHlzaWNhbCB3aWR0aCBoZWlnaHQgc3RyaWRlIGZvcm1hdCBhbGxvY2F0aW9uIG1hcHBlZF9ieXRlcycpLAogMjI6ICgnZGlzcGxheV9mZW5jZScsICdyZXF1ZXN0IHJlYXNvbiB0YXJnZXQgc3VibWl0dGVkIHJldGlyZWQgZWxhcHNlZF9ucyByaW5nMCByaW5nMSBxdWVyeV9yZWFzb24gcmVwZWF0ZWRfcXVlcmllcycpLAogMjM6ICgnZGlzcGxheV9sYXRjaCcsICdyZXF1ZXN0IGZsdXNoIGVsYXBzZWRfbnMgc2hvd24gcGVuZGluZycpLAogMzY6ICgndHVybmlwX3Bhc3MnLCAnY29tbWFuZCBwYXNzIG1vZGUgd2lkdGggaGVpZ2h0IGNvbG9ycyBzYW1wbGVzIGZsYWdzIGZvcm1hdCBzd2FwIGRyYXdzIG5zJyksCiAzNzogKCd0dXJuaXBfZ21lbV9zaWRlJywgJ2NvdW50IHNpdGUgaW1hZ2UgZm9ybWF0IGxpbmVhciBtdXRhYmxlZW4gdGlsZV9zd2FwIHZpZXdfc3dhcCB2aWV3X211dGFibGUgbXJ0X2J1Zl9pbmZvIGEyZF9kZXN0X2luZm8gcmVzb2x2ZV9kZXN0X2luZm8nKSwKIDQ0OiAoJ3R1cm5pcF9hdHRhY2htZW50JywgJ3Bhc3MgaW5kZXggbW9kZSBpbWFnZSBmb3JtYXQgdmlld19zd2FwIHZpZXdfbXV0YWJsZSB0aWxlX21vZGUgbG9hZF9zdG9yZV91bnBhZGRlZCBzYW1wbGVzIG1ydF9idWZfaW5mbycpLAogNjM6ICgndGhyZWFkJywgJ3RocmVhZCByb2xlIG5hbWUwIG5hbWUxIG5hbWUyIG5hbWUzJyksCiA2NTogKCdwcm9ibGVtJywgJ3BhcnQnKSwKIDcwOiAoJ3JlY292ZXJ5JywgJ2ZlbmNlIGNvbXBsZXRlZCByZXBsYXllZCBmbGFncyBkZWFkX3JlYXNvbiBndWlsdHlfcmluZyBsb2FkZWQgc3RhdHVzIGZzciBmYXIgZnN5bnIgdHRicjAnKSwKfQpMQVRFTkNZX1JFQ09SRCA9IHN0cnVjdC5TdHJ1Y3QoJzxRUUlJNlEnKQpMQVRFTkNZX0ZJRUxEUyA9IHsKIDM6ICgndXNlcl9leGNlcHRpb24nLCAnZXhjZXB0aW9uIGNvZGUgc3ViY29kZSBwYyBsciBzcCcpLAogNDogKCdncHVfdm90ZScsICdwcmV2aW91c19sZXZlbCByZXF1ZXN0ZWRfbGV2ZWwgcmVhc29uIGJ1c3lfcGVyY2VudCBuZWVkZWRfbWh6IGFjY2VwdGVkX2xldmVsJyksCiA2OiAoJ2ZhdWx0X3N0YXRlJywnZmF1bHQgZnAgc3AgZmFyIGVzciBzaGFyZWRfY2FjaGVfc2xpZGUnKSwKIDc6ICgnZmF1bHRfcmVnaXN0ZXJzJywnZmF1bHQgZmlyc3QgeDAgeDEgeDIgeDMnKSwKIDg6ICgnZmF1bHRfZnJhbWVzJywnZmF1bHQgZmlyc3QgcGMwIHBjMSBwYzIgcGMzJyksCiA5OiAoJ2ZhdWx0X2ltYWdlcycsJ2ZhdWx0IHNoYXJlZF9jYWNoZV9zbGlkZSBkeWxkX2luZm8gdmVyc2lvbiBpbWFnZXMgbWFpbl9pbWFnZScpLAogMTA6ICgnZmF1bHRfc3RhY2snLCdmYXVsdCBmaXJzdCB3b3JkMCB3b3JkMSB3b3JkMiB3b3JkMycpLAogMTE6ICgnZmF1bHRfY29kZXMnLCdmYXVsdCBleGNlcHRpb24gY29kZSBzdWJjb2RlIHBjIGxyJyksCiAxMjogKCdmYXVsdF9yZXN1bHQnLCdmYXVsdCBmbGFncyBlcnJvciBmcmFtZXMgZGVsYXlfdXMgc3RhY2tfZXJyb3InKSwKIDE0OiAoJ3Rhc2tfaWRlbnRpdHknLCd0YXNrIHRhc2tfcGlkIG5hbWUwIG5hbWUxIG5hbWUyIG5hbWUzJyksCiAxNjogKCdncHVfY291bnRlcl9jb25maWcnLCdjb3VudGVyIHNlbGVjdF9yZWcgY291bnRhYmxlIGxvd19yZWcgZ2VuZXJhdGlvbiBzZWxlY3Rvcl9yZWFkYmFjaycpLAogMTc6ICgnZ3B1X2NvdW50ZXJfdmFsdWVzJywnc2FtcGxlIGZpcnN0IHYwIHYxIHYyIHYzJyksCiAxODogKCdncHVfY291bnRlcl9pbnRlcnZhbCcsJ3NhbXBsZSBiZWdhbl91cyBlbmRlZF91cyBidXN5X3RpY2tzIGZsYWdzIGVwb2NoJyksCiAxOTogKCdncHVfY291bnRlcl92YWxpZGl0eScsJ3NhbXBsZSBzZWxlY3Rvcl9taXNtYXRjaCB1bnN0YWJsZSByZXNldCBlcG9jaF9iZWZvcmUgZXBvY2hfYWZ0ZXInKSwKIDIyOiAoJ3NpZ25hbF9leGl0Jywnc3ViamVjdF9waWQgc3RhdHVzIHJlYXNvbl9uYW1lc3BhY2UgcmVhc29uX2NvZGUgY3VycmVudF90aHJlYWRfb3duZXIgdW51c2VkJyksCiAyMzogKCdzaWduYWxfZGVzY3JpcHRpb24nLCdzdWJqZWN0X3BpZCBzdGF0dXMgcGFydCB0ZXh0MCB0ZXh0MSB0ZXh0MicpLAogMjQ6ICgnZXhpdF9wcm9jZXNzX25hbWUnLCdzdWJqZWN0X3BpZCB1bnVzZWQwIHVudXNlZDEgdGV4dDAgdGV4dDEgdGV4dDInKSwKIDI1OiAoJ2ZhdWx0X2NhY2hlX3V1aWQnLCdmYXVsdCBjYWNoZV9iYXNlIHV1aWQwIHV1aWQxIG1haW5faW1hZ2UgdW51c2VkJyksCiAyNjogKCdmYXVsdF9pbWFnZV91dWlkJywnZmF1bHQgaW1hZ2UgdXVpZDAgdXVpZDEgaW5kZXggdW51c2VkJyksCiAyNzogKCdmYXVsdF91dWlkX3Jlc3VsdCcsJ2ZhdWx0IHRvdGFsIGNhcHR1cmVkIGVycm9yIGxpbWl0IHVudXNlZCcpLAogMjg6ICgndGhyZWFkX3dhaXQnLCdjYXB0dXJlIHN0YXRlIHdhaXQgcGMgbHIgc3dpdGNoZXMnKSwKIDI5OiAoJ3RocmVhZF93YWl0X2ZyYW1lcycsJ2NhcHR1cmUgZmlyc3QgcGMwIHBjMSBwYzIgcGMzJyksCiAzMDogKCd0aHJlYWRfd2FpdF9wZWVyJywnY2FwdHVyZSBwZWVyX3BpZCBwZWVyX3N0YXR1cyBzdGFja19lcnJvciB1bnVzZWQwIHVudXNlZDEnKSwKIDMxOiAoJ3RocmVhZF93YWl0X2NvdmVyYWdlJywnc3ViamVjdF9waWQgdmlzaXRlZCByZWNvcmRlZCBvbWl0dGVkIGxvY2tfYnVzeSBjYXBhY2l0eScpLAogMzI6ICgndGhyZWFkX3dhaXRfa2VybmVsJywnY2FwdHVyZSBmaXJzdCBwYzAgcGMxIHBjMiBwYzMnKSwKIDM0OiAoJ2NhcHR1cmVfYnVkZ2V0Jywnbm9ybWFsX3RvdGFsIG5vcm1hbF9rZXB0IGNyaXRpY2FsX3RvdGFsIGNyaXRpY2FsX2tlcHQgdW51c2VkMCB1bnVzZWQxJyksCiAzNTogKCd1bm5lc3QnLCd1bm5lc3Qgc3RhcnQgZW5kIHBjIGxyIHNwJyksCiAzNjogKCd1bm5lc3Rfa2VybmVsJywndW5uZXN0IGZpcnN0X2RlcHRoIHBjMCBwYzEgcGMyIHBjMycpLAogMzc6ICgnc3ByaW5nYm9hcmRfbWFjaF93YWl0JywnYmVnaW5fdXMgcmVjZWl2ZV91cyBlbmRfdXMga2luZF9hbmRfcGVlciBtZXNzYWdlX2lkIHJlc3VsdCcpLAogMzg6ICgnc3ByaW5nYm9hcmRfcG11JywnaW50ZXJydXB0X3VzIGNwdSBzd2l0Y2hlcyBzdGF0dXMgaW5zdHJ1Y3Rpb25zMzIgY3ljbGVzMzInKSwKIDM5OiAoJ3NwcmluZ2JvYXJkX3Byb2ZpbGUnLCd0YXJnZXRfdGlkIG1pbmltdW1fd2FpdF91cyB4bnVfY3B1X2NvdW50ZXJzIGV4YWN0X3Byb2ZpbGUgaW5zdHJ1Y3Rpb25fZXZlbnQgY3ljbGVfZXZlbnQnKSwKIDQwOiAoJ3NwcmluZ2JvYXJkX21hY2hfcGVuZGluZycsJ2JlZ2luX3VzIHJlY2VpdmVfdXMgb2JzZXJ2ZWRfdXMga2luZF9hbmRfcGVlciBtZXNzYWdlX2lkIHJlc2VydmVkJyksCiA0MTogKCdzcHJpbmdib2FyZF9wcm9iZV9jb3N0JywnYmVnaW5fdXMgZW5kX3VzIGF0dGVtcHRzIGV4YWN0IHRvdGFsX25zIG1heF9ucycpLAp9ClJVTlRJTUVfU1RBR0VTID0gezQwOidtZW1vcnlfYmVnaW4nLDQxOidtZW1vcnlfcG9vbCcsNDI6J21lbW9yeV9raWInLDQzOidhdmFpbGFibGVfa2liJywKIDQ0OidhbGxvY2F0ZWQnLDQ1OidyZXVzZWQnLDQ2OidtZW1vcnlfbG93Jyw0NzonbWVtb3J5X2hpZ2gnLDQ4OidjYWNoZWRfa2liJyw0OTonZGVmZXJyZWRfa2liJywKIDUwOidmcmVlX2JlZ2luJyw1MTonZnJlZV9lbmQnLDUyOidyZWxlYXNlX3F1ZXVlX2Z1bGwnLDUzOidjb21wbGV0ZV9iZWdpbicsNTQ6J2NvbXBsZXRlX3N0YXRlJywKIDU1Oidjb21wbGV0ZV9oYW5kbGVycycsNTY6J2NvbXBsZXRlX3JldGFpbmVkJyw1NzonY29tcGxldGVfZW5kJ30KCkNQVV9ERVRBSUxfS0lORFM9ZGljdChlbnVtZXJhdGUoKCdlbmNvZGluZycsJ2Nsb3N1cmVfcmVsZWFzZScsJ2NvbXBsZXRlZF9jYWxsYmFjaycsJ2J1ZmZlcicsJ3RleHR1cmUnLCdvd25lcl9kZWFsbG9jYXRvcicsJ3N1cmZhY2VfcmVsZWFzZScsJ2Z1bmN0aW9uJywnbGlicmFyeScsJ2NvbXB1dGVfcGlwZWxpbmUnLCdyZW5kZXJfcGlwZWxpbmUnLCdzYW1wbGVyJywnZGVwdGhfc3RlbmNpbCcsJ2V2ZW50JywnZmVuY2UnLCdlbmNvZGVyJywnY29tbWFuZF9idWZmZXInLCdxdWV1ZScsJ2hlYXAnLCdiaW5hcnlfYXJjaGl2ZScsJ21lbW9yeV9vd25lcicpLDEpKQpGUkFNRV9SRUNPUkQ9c3RydWN0LlN0cnVjdCgnPElJNFE4SScpCmRlZiBmcm9udGVuZF9kZXRhaWxzKGJsb2IpOgogICAgaWYgbGVuKGJsb2IpJUZSQU1FX1JFQ09SRC5zaXplOnJhaXNlIFZhbHVlRXJyb3IoJ3RydW5jYXRlZCBmcm9udGVuZCBzdHJlYW0nKQogICAgcm93cz1bXQogICAgZm9yIGF0IGluIHJhbmdlKDAsbGVuKGJsb2IpLEZSQU1FX1JFQ09SRC5zaXplKToKICAgICAgICBraW5kLHNlcSx0MCx0MSx0Mix0MyxhLGIsYyxkLHRpZCxjcHUwLGNwdTEsdGlkMj1GUkFNRV9SRUNPUkQudW5wYWNrX2Zyb20oYmxvYixhdCkKICAgICAgICBpZiBraW5kPT0xOgogICAgICAgICAgICByb3dzLmFwcGVuZChkaWN0KG5hbWU9J2NvbW1hbmRfc3VtbWFyeScsc2VxdWVuY2U9c2VxLGNyZWF0ZWRfdXM9dDAsY29tbWl0dGVkX3VzPXQxLHNjaGVkdWxlZF91cz10Mixjb21wbGV0ZWRfdXM9dDMsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcGFzc2VzPWEsZHJhd3M9YixrcHg9YyxibGl0cz1kLGNyZWF0b3JfdGhyZWFkPXRpZCxjcmVhdG9yX2NwdV9iZWdpbj1jcHUwLGNyZWF0b3JfY3B1X2NvbW1pdD1jcHUxLGNvbW1pdF90aHJlYWQ9dGlkMikpCiAgICAgICAgZWxpZiBraW5kPT03OgogICAgICAgICAgICByb3dzLmFwcGVuZChkaWN0KG5hbWU9J2dwdV9wYXNzJyx1cz10MCxzZXF1ZW5jZT10MSx3aWR0aD1hJjY1NTM1LGhlaWdodD1hPj4xNixtb2RlPWImMjU1LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbG9ycz0oYj4+OCkmMjU1LGZsYWdzPShiPj4xNikmMjU1LGRyYXdzPWMmNjU1MzUsZm9ybWF0PWM+PjE2LGtweD1kLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgIGdwdV9iZWdpbl91cz10MixncHVfZW5kX3VzPXQzLGdwdV9lbGFwc2VkX3VzPXQzLXQyIGlmIHQzPj10MiBhbmQgdDIgZWxzZSBOb25lLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgIGdwdV9jbG9jaz0naGFyZHdhcmUgY291bnRlcjsgQ1BVIGFsaWdubWVudCByZXF1aXJlcyBjYWxpYnJhdGlvbicpKQogICAgICAgIGVsaWYga2luZD09ODoKICAgICAgICAgICAgcm93cy5hcHBlbmQoZGljdChuYW1lPSdrZXJuZWxfc3VibWl0Jyx1cz10MCxzZXF1ZW5jZT10MSxmZW5jZT1hLHN5bmNfd2FpdF91cz1iLGNhbGxfdXM9YyxzcGFjZV93YWl0X3VzPWQsYnVzeT1jcHUwJjY1NTM1KSkKICAgICAgICBlbGlmIGtpbmQ9PTEyOgogICAgICAgICAgICByb3dzLmFwcGVuZChkaWN0KG5hbWU9J3J1bnRpbWVfc3RhZ2UnLHVzPXQwLHJ1bnRpbWU9dDEsc3RhZ2U9YSxhcmd1bWVudD1iLHN0YWdlX3NlcXVlbmNlPWMpKQogICAgICAgIGVsaWYga2luZD09MTQ6CiAgICAgICAgICAgIHJvd3MuYXBwZW5kKGRpY3QobmFtZT0nZW5jb2RlX2JhdGNoJyx1cz10MCxiYXRjaD10MSxxdWV1ZWRfdXM9dDIscGhhc2U9YSx0YXNrcz1iLGRlcHRoPWMsdGhyZWFkPXRpZCkpCiAgICAgICAgZWxpZiBraW5kPT0xNToKICAgICAgICAgICAgcm93cy5hcHBlbmQoZGljdChuYW1lPSdmcm9udGVuZF9zdGFnZScsdXM9dDAsY29tbWFuZD10MSxjb21taXQ9dDIsYmF0Y2g9dDMscGhhc2U9YSx0aHJlYWQ9YixzdXJmYWNlcz1jLGtpYj1kKSkKICAgICAgICBlbGlmIGtpbmQ9PTE3OgogICAgICAgICAgICByb3dzLmFwcGVuZChkaWN0KG5hbWU9J2NwdV9kZXRhaWwnLHNlcXVlbmNlPXNlcSx1cz10MCxvcGVyYXRpb249dDEsY29tbWFuZD10MixvYmplY3Q9dDMsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAga2luZD1hJjY1NTM1LGRldGFpbF9uYW1lPUNQVV9ERVRBSUxfS0lORFMuZ2V0KGEmNjU1MzUsJ3Vua25vd24nKSxwaGFzZT1hPj4xNix0aHJlYWQ9YixmdW5jdGlvbj1jfChkPDwzMiksZWxhcHNlZF91cz1jcHUwLGxpbmU9Y3B1MSkpCiAgICAgICAgZWxpZiBraW5kPT0xODpyb3dzLmFwcGVuZChkaWN0KG5hbWU9J2NwdV9kZXRhaWxfbGluaycsdXM9dDAsb3BlcmF0aW9uPXQxLHBhcmVudD10MixxdWV1ZWRfdXM9dDMsYmVnYW5fdXM9YXwoYjw8MzIpKSkKICAgICAgICBlbGlmIGtpbmQ9PTIyOnJvd3MuYXBwZW5kKGRpY3QobmFtZT0ncnVudGltZV9zdGFnZV93aWRlJyx1cz10MCxydW50aW1lPXQxLHN0YWdlPWEsYXJndW1lbnQ9YikpCiAgICAgICAgZWxpZiBraW5kPT0xMzoKICAgICAgICAgICAgcm93cy5hcHBlbmQoZGljdChuYW1lPSdncHVfcGFzc19kZXRhaWwnLHVzPXQwLHNlcXVlbmNlPXQxLGZzX2luc3RydWN0aW9ucz1hJjY1NTM1LGZzX3RleHR1cmU9YT4+MTYsZnNfc3k9YiY2NTUzNSxmc19zcz1iPj4xNiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICBmc193YXZlcz1jJjI1NSxmc19ncHJzPShjPj44KSYyNTUsc2FtcGxlcz0oYz4+MTYpJjI1NSxkZXB0aF9zdGVuY2lsPWM+PjI0LGJhbmR3aWR0aD1kLHZlcnRpY2VzPXRpZCxmc19oYXNoPWNwdTApKQogICAgICAgIGVsaWYga2luZD09MTY6CiAgICAgICAgICAgIHJvd3MuYXBwZW5kKGRpY3QobmFtZT0nYXR0YWNobWVudCcsdXM9dDAsY29tbWFuZD10MSx0ZXh0dXJlPXQyLHJlc29sdmU9dDMscGFzc19pbmRleD1hLGF0dGFjaG1lbnQ9Yixsb2FkPWMmMjU1LHN0b3JlPShjPj44KSYyNTUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc2FtcGxlcz1jPj4xNixwaXhlbF9mb3JtYXQ9ZCx3aWR0aD10aWQsaGVpZ2h0PWNwdTAsc3VyZmFjZT1jcHUxLG9yaWdpbmFsX3NhbXBsZXM9dGlkMikpCiAgICAgICAgZWxpZiBraW5kPT0xOToKICAgICAgICAgICAgcmF3PXN0cnVjdC5wYWNrKCc8M1EySScsdDEsdDIsdDMsYixjKQogICAgICAgICAgICByb3dzLmFwcGVuZChkaWN0KG5hbWU9J2NwdV9kZWZpbml0aW9uJyxrZXk9dDAscGFydD1hLHRleHQ9cmF3LnNwbGl0KGInXDAnKVswXS5kZWNvZGUoJ3V0Zi04JyxlcnJvcnM9J3JlcGxhY2UnKSkpCiAgICByZXR1cm4gcm93cwoKR1BVX0NPVU5URVJfTkFNRVM9KCdjcF9jbG9ja3MnLCd1Y2hlX2FyYml0ZXJfc3RhbGwnLCd1Y2hlX2xhdGVuY3lfY3ljbGVzJywndWNoZV9sYXRlbmN5X3NhbXBsZXMnLAogJ3VjaGVfdHBfcmVhZF9iZWF0cycsJ3VjaGVfc3BfcmVhZF9iZWF0cycsJ3VjaGVfdHBfcmVxdWVzdHMnLCd0cF9idXN5JywndHBfbDFfcmVxdWVzdHMnLCd0cF9sMV9taXNzZXMnLAogJ3NwX2J1c3knLCdzcF9hbHVfd29ya2luZycsJ3NwX3RwX3N0YWxsJywnc3BfZnNfZnVsbF9hbHUnLCdzcF9pY2FjaGVfcmVxdWVzdHMnLCdzcF9pY2FjaGVfbWlzc2VzJywKICdzcF9waXhlbHMnLCdjbXBfcmVhZF9kYXRhJywnY21wX3dyaXRlX2RhdGEnKQoKZGVmIGxhdGVuY3lfYW5hbHlzaXMocm93cyk6CiAgICBjb3VudGVyX3BhcnRzLHByZXZpb3VzLGNvdW50ZXJzPXt9LE5vbmUsW10KICAgIGZhdWx0cz17fTt3YWl0cz17fTtjb3ZlcmFnZT1bXTt1bm5lc3RzPXt9CiAgICBmb3Igcm93IGluIHJvd3M6CiAgICAgICAga2luZCxwaWQsdXMsZj1yb3dbJ2tpbmQnXSxyb3dbJ3BpZCddLHJvd1sndXMnXSxyb3dbJ2ZpZWxkcyddCiAgICAgICAgaWYga2luZCBpbiAoMzUsMzYpOgogICAgICAgICAgICB1bm5lc3Q9dW5uZXN0cy5zZXRkZWZhdWx0KChwaWQsZlsndW5uZXN0J10pLGRpY3QocGlkPXBpZCx0aHJlYWQ9cm93Wyd0aHJlYWQnXSx1bm5lc3Q9ZlsndW5uZXN0J10sa2VybmVsPXt9KSkKICAgICAgICAgICAgaWYga2luZD09MzU6dW5uZXN0LnVwZGF0ZSh1cz11cywqKntrOnYgZm9yIGssdiBpbiBmLml0ZW1zKCkgaWYgayE9J3VubmVzdCd9KQogICAgICAgICAgICBlbHNlOgogICAgICAgICAgICAgICAgZmlyc3Q9ZlsnZmlyc3RfZGVwdGgnXSYyNTU7dW5uZXN0WydrZXJuZWxfZGVwdGgnXT1mWydmaXJzdF9kZXB0aCddPj44CiAgICAgICAgICAgICAgICB1bm5lc3RbJ2tlcm5lbCddLnVwZGF0ZSgoZmlyc3QraSxmWydwYycrc3RyKGkpXSkgZm9yIGkgaW4gcmFuZ2UoNCkpCiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgaWYga2luZD09MTc6CiAgICAgICAgICAgIHBhcnQ9Y291bnRlcl9wYXJ0cy5zZXRkZWZhdWx0KGZbJ3NhbXBsZSddLGRpY3QodmFsdWVzPXt9KSkKICAgICAgICAgICAgcGFydFsndmFsdWVzJ10udXBkYXRlKChmWydmaXJzdCddK2ksZlsndicrc3RyKGkpXSkgZm9yIGkgaW4gcmFuZ2UoNCkgaWYgZlsnZmlyc3QnXStpPGxlbihHUFVfQ09VTlRFUl9OQU1FUykpCiAgICAgICAgZWxpZiBraW5kPT0xODpjb3VudGVyX3BhcnRzLnNldGRlZmF1bHQoZlsnc2FtcGxlJ10sZGljdCh2YWx1ZXM9e30pKVsnaW50ZXJ2YWwnXT1mCiAgICAgICAgZWxpZiBraW5kPT0xOToKICAgICAgICAgICAgcGFydD1jb3VudGVyX3BhcnRzLnBvcChmWydzYW1wbGUnXSxkaWN0KHZhbHVlcz17fSkpO2ludGVydmFsPXBhcnQuZ2V0KCdpbnRlcnZhbCcpCiAgICAgICAgICAgIGNvbXBsZXRlPWludGVydmFsIGFuZCBsZW4ocGFydFsndmFsdWVzJ10pPT1sZW4oR1BVX0NPVU5URVJfTkFNRVMpCiAgICAgICAgICAgIHJlc3VsdD1kaWN0KHNhbXBsZT1mWydzYW1wbGUnXSxzY29wZT0nZ2xvYmFsX2JyJyx2YWxpZD1GYWxzZSx2YWxpZGl0eT1mLGludGVydmFsPWludGVydmFsKQogICAgICAgICAgICBpZiBjb21wbGV0ZSBhbmQgcHJldmlvdXMgYW5kIHByZXZpb3VzWyd2YWxpZF9lbmQnXToKICAgICAgICAgICAgICAgIHZhbGlkPShub3QgaW50ZXJ2YWxbJ2ZsYWdzJ10gYW5kIG5vdCAoZlsnc2VsZWN0b3JfbWlzbWF0Y2gnXXxmWyd1bnN0YWJsZSddfGZbJ3Jlc2V0J10pIGFuZAogICAgICAgICAgICAgICAgICAgICAgIGZbJ2Vwb2NoX2JlZm9yZSddPT1wcmV2aW91c1snZXBvY2gnXSBhbmQgZlsnZXBvY2hfYWZ0ZXInXT09ZlsnZXBvY2hfYmVmb3JlJ10pCiAgICAgICAgICAgICAgICBlbGFwc2VkPWludGVydmFsWydlbmRlZF91cyddLXByZXZpb3VzWydlbmRlZF91cyddCiAgICAgICAgICAgICAgICBkZWx0YXM9W3BhcnRbJ3ZhbHVlcyddW2ldLXByZXZpb3VzWyd2YWx1ZXMnXVtpXSBmb3IgaSBpbiByYW5nZShsZW4oR1BVX0NPVU5URVJfTkFNRVMpKV0KICAgICAgICAgICAgICAgIHZhbGlkPXZhbGlkIGFuZCBlbGFwc2VkPjAgYW5kIG1pbihkZWx0YXMpPj0wCiAgICAgICAgICAgICAgICBpZiB2YWxpZDoKICAgICAgICAgICAgICAgICAgICBkPWRpY3QoemlwKEdQVV9DT1VOVEVSX05BTUVTLGRlbHRhcykpO3Jlc3VsdC51cGRhdGUodmFsaWQ9VHJ1ZSxlbGFwc2VkX3VzPWVsYXBzZWQsZGVsdGE9ZCwKICAgICAgICAgICAgICAgICAgICAgICAgY3BfY2xvY2tzX3Blcl91cz1kWydjcF9jbG9ja3MnXS9lbGFwc2VkLHRwX3NwX3JlYWRfYnl0ZXM9MzIqKGRbJ3VjaGVfdHBfcmVhZF9iZWF0cyddK2RbJ3VjaGVfc3BfcmVhZF9iZWF0cyddKSkKICAgICAgICAgICAgaWYgY29tcGxldGU6cHJldmlvdXM9ZGljdCh2YWx1ZXM9cGFydFsndmFsdWVzJ10sZXBvY2g9ZlsnZXBvY2hfYWZ0ZXInXSxlbmRlZF91cz1pbnRlcnZhbFsnZW5kZWRfdXMnXSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWxpZF9lbmQ9bm90KGludGVydmFsWydmbGFncyddJn4xKSBhbmQgbm90KGZbJ3NlbGVjdG9yX21pc21hdGNoJ118ZlsndW5zdGFibGUnXSkpCiAgICAgICAgICAgIGVsc2U6cHJldmlvdXM9Tm9uZQogICAgICAgICAgICBjb3VudGVycy5hcHBlbmQocmVzdWx0KQogICAgICAgIGVsaWYga2luZCBpbiAoNiw3LDgsOSwxMCwxMSwxMiwyNSwyNiwyNyk6CiAgICAgICAgICAgIGlmIChwaWQsZlsnZmF1bHQnXSkgaW4gdW5uZXN0cyBhbmQga2luZCBpbiAoOCw5LDEyLDI1LDI2LDI3KToKICAgICAgICAgICAgICAgIHVubmVzdD11bm5lc3RzW3BpZCxmWydmYXVsdCddXQogICAgICAgICAgICAgICAgaWYga2luZD09ODp1bm5lc3Quc2V0ZGVmYXVsdCgnZnJhbWVzJyx7fSkudXBkYXRlKChmWydmaXJzdCddK2ksZlsncGMnK3N0cihpKV0pIGZvciBpIGluIHJhbmdlKDQpKQogICAgICAgICAgICAgICAgZWxpZiBraW5kPT0yNjp1bm5lc3Quc2V0ZGVmYXVsdCgnaW1hZ2VzJyxbXSkuYXBwZW5kKGRpY3QoKipmLHV1aWQ9cm93LmdldCgndXVpZCcpKSkKICAgICAgICAgICAgICAgIGVsc2U6dW5uZXN0W3Jvd1snbmFtZSddXT1kaWN0KCoqZix1dWlkPXJvd1sndXVpZCddKSBpZiAndXVpZCcgaW4gcm93IGVsc2UgZgogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgZmF1bHQ9ZmF1bHRzLnNldGRlZmF1bHQoKHBpZCxmWydmYXVsdCddKSxkaWN0KHBpZD1waWQsZmF1bHQ9ZlsnZmF1bHQnXSxyZWdpc3RlcnM9e30sZnJhbWVzPXt9LHN0YWNrPXt9KSkKICAgICAgICAgICAgaWYga2luZCBpbiAoNyw4LDEwKToKICAgICAgICAgICAgICAgIHRhcmdldD0gZmF1bHRbJ3JlZ2lzdGVycycgaWYga2luZD09NyBlbHNlICdmcmFtZXMnIGlmIGtpbmQ9PTggZWxzZSAnc3RhY2snXQogICAgICAgICAgICAgICAgcHJlZml4PSd4JyBpZiBraW5kPT03IGVsc2UgJ3BjJyBpZiBraW5kPT04IGVsc2UgJ3dvcmQnCiAgICAgICAgICAgICAgICB0YXJnZXQudXBkYXRlKChmWydmaXJzdCddK2ksZltwcmVmaXgrc3RyKGkpXSkgZm9yIGkgaW4gcmFuZ2UoNCkpCiAgICAgICAgICAgIGVsaWYga2luZD09MjY6ZmF1bHQuc2V0ZGVmYXVsdCgnaW1hZ2VzJyxbXSkuYXBwZW5kKGRpY3QoKipmLHV1aWQ9cm93LmdldCgndXVpZCcpKSkKICAgICAgICAgICAgZWxpZiBraW5kPT0yNTpmYXVsdFtyb3dbJ25hbWUnXV09ZGljdCgqKmYsdXVpZD1yb3cuZ2V0KCd1dWlkJykpCiAgICAgICAgICAgIGVsc2U6ZmF1bHRbcm93WyduYW1lJ11dPWYKICAgICAgICBlbGlmIGtpbmQgaW4gKDI4LDI5LDMwLDMyKToKICAgICAgICAgICAgd2FpdD13YWl0cy5zZXRkZWZhdWx0KChwaWQsZlsnY2FwdHVyZSddKSxkaWN0KHBpZD1waWQsdGhyZWFkPXJvd1sndGhyZWFkJ10sY2FwdHVyZT1mWydjYXB0dXJlJ10sZnJhbWVzPXt9LGtlcm5lbD17fSkpCiAgICAgICAgICAgIGlmIGtpbmQgaW4gKDI5LDMyKTp3YWl0WydmcmFtZXMnIGlmIGtpbmQ9PTI5IGVsc2UgJ2tlcm5lbCddLnVwZGF0ZSgoZlsnZmlyc3QnXStpLGZbJ3BjJytzdHIoaSldKSBmb3IgaSBpbiByYW5nZSg0KSkKICAgICAgICAgICAgZWxzZTp3YWl0W3Jvd1snbmFtZSddXT1mCiAgICAgICAgZWxpZiBraW5kPT0zMTpjb3ZlcmFnZS5hcHBlbmQoZGljdCh1cz11cywqKmYpKQogICAgcmV0dXJuIGRpY3QoZ3B1X2NvdW50ZXJzPWNvdW50ZXJzLGZhdWx0cz1saXN0KGZhdWx0cy52YWx1ZXMoKSksdW5uZXN0cz1saXN0KHVubmVzdHMudmFsdWVzKCkpLAogICAgICAgICAgICAgICAgd2FpdHM9bGlzdCh3YWl0cy52YWx1ZXMoKSksd2FpdF9jb3ZlcmFnZT1jb3ZlcmFnZSkKCmRlZiB0b3VjaF93aW5kb3dzKGJsb2IsZ2FwX3VzPTI1MDAwMCx0YWlsX3VzPTUwMDAwMCk6CiAgICAiIiJXaW5kb3dzIG9mIHRvdWNoIGFjdGl2aXR5IGZyb20ga2VybmVsLnRvdWNoLmJpbjogcmVwb3J0cyBjbG9zZXIgdGhhbiBnYXBfdXMgKG9yIHRoZSB0YWlsKSBqb2luLCBlYWNoIHdpbmRvdyBydW5zIHRhaWxfdXMgcGFzdCBpdHMgbGFzdCByZXBvcnQuCiAgICBUaGUgbGF0ZW5jeSBhbmFseXNpcyBjb3ZlcnMgdGhlc2Ugd2luZG93cyBvbmx5LiIiIgogICAgaWYgbGVuKGJsb2IpPDE2OnJhaXNlIFZhbHVlRXJyb3IoJ3Nob3J0IHRvdWNoIGhlYWRlcicpCiAgICBtYWdpYyx0b3RhbCxrZXB0LF89c3RydWN0LnVucGFja19mcm9tKCc8NEknLGJsb2IpCiAgICBpZiBtYWdpYyE9MHgzMTQ4NDM1NCBvciBsZW4oYmxvYikhPTE2K2tlcHQqODpyYWlzZSBWYWx1ZUVycm9yKCdpbnZhbGlkIHRvdWNoIHN0cmVhbScpCiAgICB0aW1lcz1bdCBmb3IgKHQsKSBpbiBzdHJ1Y3QuaXRlcl91bnBhY2soJzxRJyxibG9iWzE2Ol0pXQogICAgd2luZG93cz1bXQogICAgZm9yIHQgaW4gdGltZXM6CiAgICAgICAgaWYgd2luZG93cyBhbmQgdC13aW5kb3dzWy0xXVsxXTxtYXgoZ2FwX3VzLHRhaWxfdXMpOndpbmRvd3NbLTFdWzFdPXQKICAgICAgICBlbHNlOndpbmRvd3MuYXBwZW5kKFt0LHRdKQogICAgcmV0dXJuIGRpY3QodG90YWw9dG90YWwsa2VwdD1rZXB0LGZpcnN0X3VzPXRpbWVzWzBdIGlmIHRpbWVzIGVsc2UgTm9uZSwKICAgICAgICAgICAgICAgIHdpbmRvd3M9W2RpY3QoYmVnaW5fdXM9YixlbmRfdXM9ZSt0YWlsX3VzKSBmb3IgYixlIGluIHdpbmRvd3NdKQoKZGVmIGluX3dpbmRvd3ModXMsd2luZG93cyk6CiAgICByZXR1cm4gYW55KHdbJ2JlZ2luX3VzJ108PXVzPD13WydlbmRfdXMnXSBmb3IgdyBpbiB3aW5kb3dzKQoKZGVmIGxhdGVuY3lfcmVjb3JkcyhibG9iKToKICAgIGlmIGxlbihibG9iKTwxNjpyYWlzZSBWYWx1ZUVycm9yKCdzaG9ydCBsYXRlbmN5IGhlYWRlcicpCiAgICBtYWdpYyx0b3RhbCxrZXB0LGRyb3BwZWQ9c3RydWN0LnVucGFja19mcm9tKCc8NEknLGJsb2IpCiAgICBpZiBtYWdpYyE9MHgzMTU0NDE0YyBvciBrZXB0PjUyNDI4OCBvciBsZW4oYmxvYikhPTE2K2tlcHQqTEFURU5DWV9SRUNPUkQuc2l6ZToKICAgICAgICByYWlzZSBWYWx1ZUVycm9yKCdpbnZhbGlkIGxhdGVuY3kgc3RyZWFtJykKICAgIHJvd3M9W10KICAgIGZvciBhdCBpbiByYW5nZSgxNixsZW4oYmxvYiksTEFURU5DWV9SRUNPUkQuc2l6ZSk6CiAgICAgICAgdXMsdGlkLGtpbmQscGlkLCp2YWx1ZXM9TEFURU5DWV9SRUNPUkQudW5wYWNrX2Zyb20oYmxvYixhdCkKICAgICAgICBuYW1lLG5hbWVzPUxBVEVOQ1lfRklFTERTLmdldChraW5kLCgndW5rbm93bicsJycpKQogICAgICAgIHJvdz1kaWN0KHVzPXVzLHRocmVhZD10aWQsa2luZD1raW5kLHBpZD1waWQsbmFtZT1uYW1lLGZpZWxkcz1kaWN0KHppcChuYW1lcy5zcGxpdCgpLHZhbHVlcykpKQogICAgICAgIGlmIGtpbmQgbm90IGluIExBVEVOQ1lfRklFTERTOnJvd1sncmF3J109dmFsdWVzCiAgICAgICAgaWYga2luZCBpbiAoMjMsMjQpOnJvd1sndGV4dCddPXN0cnVjdC5wYWNrKCc8M1EnLCp2YWx1ZXNbMzpdKS5zcGxpdChiJ1wwJylbMF0uZGVjb2RlKCd1dGYtOCcsZXJyb3JzPSdyZXBsYWNlJykKICAgICAgICBpZiBraW5kIGluICgyNSwyNik6cm93Wyd1dWlkJ109c3RydWN0LnBhY2soJzwyUScsKnZhbHVlc1syOjRdKS5oZXgoKQogICAgICAgIGlmIGtpbmQ9PTE0OnJvd1sndGV4dCddPXN0cnVjdC5wYWNrKCc8NFEnLCp2YWx1ZXNbMjpdKS5zcGxpdChiJ1wwJylbMF0uZGVjb2RlKCd1dGYtOCcsZXJyb3JzPSdyZXBsYWNlJykKICAgICAgICByb3dzLmFwcGVuZChyb3cpCiAgICByb3dzLnNvcnQoa2V5PWxhbWJkYSByOnJbJ3VzJ10pCiAgICByZXN1bHQ9ZGljdCh0b3RhbD10b3RhbCxrZXB0PWtlcHQsZHJvcHBlZD1kcm9wcGVkLG92ZXJ3cml0dGVuPW1heCgwLHRvdGFsLTUyNDI4OCkpCiAgICBzdW1tYXJ5PW5leHQoKHJbJ2ZpZWxkcyddIGZvciByIGluIHJldmVyc2VkKHJvd3MpIGlmIHJbJ2tpbmQnXT09MzQpLE5vbmUpCiAgICBpZiBzdW1tYXJ5OgogICAgICAgIHJlc3VsdC51cGRhdGUoY2FwdHVyZV9idWRnZXQ9c3VtbWFyeSwKICAgICAgICAgICAgICAgICAgICAgIG92ZXJ3cml0dGVuPW1heCgwLHN1bW1hcnlbJ25vcm1hbF90b3RhbCddLTQ5MTUxOSkrbWF4KDAsc3VtbWFyeVsnY3JpdGljYWxfdG90YWwnXS0zMjc2OCksCiAgICAgICAgICAgICAgICAgICAgICBub3RfcmV0YWluZWQ9c3VtbWFyeVsnbm9ybWFsX3RvdGFsJ10rc3VtbWFyeVsnY3JpdGljYWxfdG90YWwnXS1zdW1tYXJ5Wydub3JtYWxfa2VwdCddLXN1bW1hcnlbJ2NyaXRpY2FsX2tlcHQnXSkKICAgIHJldHVybiByZXN1bHQscm93cwoKCgpkZWYgcmVjb3JkcyhibG9iKToKICAgIGlmIGxlbihibG9iKSA8IEhFQURFUi5zaXplOgogICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoJ3RydW5jYXRlZCBHUFUgdHJhY2UgaGVhZGVyJykKICAgIG1hZ2ljLCB2ZXJzaW9uLCBzaXplLCBjb3VudCwgaXNzdWVkLCBkcm9wcGVkID0gSEVBREVSLnVucGFja19mcm9tKGJsb2IpCiAgICBpZiAobWFnaWMsIHZlcnNpb24sIHNpemUpICE9ICgweDMxNTQ1MDQ3LCAxLCBSRUNPUkQuc2l6ZSk6CiAgICAgICAgcmFpc2UgVmFsdWVFcnJvcigndW5zdXBwb3J0ZWQgR1BVIHRyYWNlIEFCSScpCiAgICBpZiBjb3VudCA+IDY1NTM2ICsgNDA5NiBvciBsZW4oYmxvYikgIT0gSEVBREVSLnNpemUgKyBjb3VudCAqIHNpemU6CiAgICAgICAgcmFpc2UgVmFsdWVFcnJvcignaW52YWxpZCBHUFUgdHJhY2UgbGVuZ3RoJykKICAgIHNlZW4gPSBzZXQoKQogICAgcm93cyA9IFtdCiAgICBmb3Igb2Zmc2V0IGluIHJhbmdlKEhFQURFUi5zaXplLCBsZW4oYmxvYiksIHNpemUpOgogICAgICAgIHNlcSwgdXMsIGV2ZW50LCBwaWQsICp2YWx1ZXMgPSBSRUNPUkQudW5wYWNrX2Zyb20oYmxvYiwgb2Zmc2V0KQogICAgICAgIGtleSA9IChzZXEsIHVzLCBldmVudCwgcGlkLCAqdmFsdWVzKQogICAgICAgIGlmIGtleSBpbiBzZWVuOgogICAgICAgICAgICBjb250aW51ZQogICAgICAgIHNlZW4uYWRkKGtleSkKICAgICAgICBuYW1lLCBuYW1lcyA9IEZJRUxEUy5nZXQoZXZlbnQsICgndW5rbm93bicsICcnKSkKICAgICAgICByb3cgPSBkaWN0KHNlcXVlbmNlPXNlcSwgdXM9dXMsIGV2ZW50PWV2ZW50LCBuYW1lPW5hbWUsIHBpZD1waWQsCiAgICAgICAgICAgICAgICAgICBmaWVsZHM9ZGljdCh6aXAobmFtZXMuc3BsaXQoKSwgdmFsdWVzKSksIHJhdz12YWx1ZXMpCiAgICAgICAgaWYgZXZlbnQgPT0gNjM6CiAgICAgICAgICAgIHJvd1sndGV4dCddID0gc3RydWN0LnBhY2soJzw0UScsICp2YWx1ZXNbMjo2XSkuc3BsaXQoYidcMCcpWzBdLmRlY29kZSgndXRmLTgnLCBlcnJvcnM9J3JlcGxhY2UnKQogICAgICAgIGlmIGV2ZW50ID09IDY1OgogICAgICAgICAgICByb3dbJ3RleHQnXSA9IHN0cnVjdC5wYWNrKCc8MTFRJywgKnZhbHVlc1sxOjEyXSkuc3BsaXQoYidcMCcpWzBdLmRlY29kZSgndXRmLTgnLCBlcnJvcnM9J3JlcGxhY2UnKQogICAgICAgIHJvd3MuYXBwZW5kKHJvdykKICAgIHJvd3Muc29ydChrZXk9bGFtYmRhIHJvdzogKHJvd1sndXMnXSwgcm93WydzZXF1ZW5jZSddKSkKICAgIHJldHVybiBkaWN0KGlzc3VlZD1pc3N1ZWQsIGRyb3BwZWQ9ZHJvcHBlZCwgcmVjb3Jkcz1sZW4ocm93cykpLCByb3dzCgoKZGVmIGRlY29kZShkaXJlY3RvcnksIG91dCk6CiAgICBvdXQubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQogICAgc3VtbWFyeSA9IHt9CiAgICByb3dzID0gW10KICAgIHRyYWNlID0gZGlyZWN0b3J5IC8gJ2dwdS50cmFjZS5iaW4nCiAgICBpZiB0cmFjZS5leGlzdHMoKToKICAgICAgICBzdW1tYXJ5Wyd0cmFjZSddLCByb3dzID0gcmVjb3Jkcyh0cmFjZS5yZWFkX2J5dGVzKCkpCiAgICAgICAgKG91dCAvICdldmVudHMuanNvbmwnKS53cml0ZV90ZXh0KCcnLmpvaW4oanNvbi5kdW1wcyhyb3cpKydcbicgZm9yIHJvdyBpbiByb3dzKSkKICAgIChvdXQgLyAnc3VtbWFyeS5qc29uJykud3JpdGVfdGV4dChqc29uLmR1bXBzKHN1bW1hcnksIGluZGVudD0yKSsnXG4nKQogICAgcmV0dXJuIHN1bW1hcnkKCgppZiBfX25hbWVfXyA9PSAnX19tYWluX18nOgogICAgcGFyc2VyID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoZGVzY3JpcHRpb249X19kb2NfXykKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJ2RpcmVjdG9yeScsIHR5cGU9UGF0aCkKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJy0tb3V0JywgdHlwZT1QYXRoKQogICAgYXJncyA9IHBhcnNlci5wYXJzZV9hcmdzKCkKICAgIHJlc3VsdCA9IGRlY29kZShhcmdzLmRpcmVjdG9yeSwgYXJncy5vdXQgb3IgYXJncy5kaXJlY3RvcnkucGFyZW50IC8gJ2dwdScpCiAgICBwcmludChqc29uLmR1bXBzKHJlc3VsdC5nZXQoJ3RyYWNlJywge30pKSkK
+#!/usr/bin/env python3
+"""Decode gpu.trace.bin, kernel.latency.bin and frames.trace from read-sheng-log.py's diag/files.
+
+Times are kernel uptime microseconds. The kernel GPU ring holds submission,
+retirement, display arrival, fence and latch, build identity and the render
+server's sampled thread identities; the frame trace holds the rest.
+"""
+import argparse
+import json
+from pathlib import Path
+import struct
+
+HEADER = struct.Struct('<IIIIQQ')
+RECORD = struct.Struct('<QQII12Q')
+FIELDS = {
+ 1: ('config', 'kind table_mode preemption input_bits output_bits priority_mode'),
+ 3: ('kernel_build', 'source_id'),
+ 10: ('submit', 'fence queue ring priority role loaded switching context submitted_us buffers'),
+ 11: ('retire', 'fence queue ring submitted_us gpu_start_ticks gpu_end_ticks stamped replays'),
+ 20: ('display', 'request phase pointer surface_object physical slot shown pending queued'),
+ 21: ('display_surface', 'request physical width height stride format allocation mapped_bytes'),
+ 22: ('display_fence', 'request reason target submitted retired elapsed_ns ring0 ring1 query_reason repeated_queries'),
+ 23: ('display_latch', 'request flush elapsed_ns shown pending'),
+ 36: ('turnip_pass', 'command pass mode width height colors samples flags format swap draws ns'),
+ 37: ('turnip_gmem_side', 'count site image format linear mutableen tile_swap view_swap view_mutable mrt_buf_info a2d_dest_info resolve_dest_info'),
+ 44: ('turnip_attachment', 'pass index mode image format view_swap view_mutable tile_mode load_store_unpadded samples mrt_buf_info'),
+ 63: ('thread', 'thread role name0 name1 name2 name3'),
+ 65: ('problem', 'part'),
+ 70: ('recovery', 'fence completed replayed flags dead_reason guilty_ring loaded status fsr far fsynr ttbr0'),
+}
+LATENCY_RECORD = struct.Struct('<QQII6Q')
+LATENCY_FIELDS = {
+ 3: ('user_exception', 'exception code subcode pc lr sp'),
+ 4: ('gpu_vote', 'previous_level requested_level reason busy_percent needed_mhz accepted_level'),
+ 6: ('fault_state','fault fp sp far esr shared_cache_slide'),
+ 7: ('fault_registers','fault first x0 x1 x2 x3'),
+ 8: ('fault_frames','fault first pc0 pc1 pc2 pc3'),
+ 9: ('fault_images','fault shared_cache_slide dyld_info version images main_image'),
+ 10: ('fault_stack','fault first word0 word1 word2 word3'),
+ 11: ('fault_codes','fault exception code subcode pc lr'),
+ 12: ('fault_result','fault flags error frames delay_us stack_error'),
+ 14: ('task_identity','task task_pid name0 name1 name2 name3'),
+ 16: ('gpu_counter_config','counter select_reg countable low_reg generation selector_readback'),
+ 17: ('gpu_counter_values','sample first v0 v1 v2 v3'),
+ 18: ('gpu_counter_interval','sample began_us ended_us busy_ticks flags epoch'),
+ 19: ('gpu_counter_validity','sample selector_mismatch unstable reset epoch_before epoch_after'),
+ 22: ('signal_exit','subject_pid status reason_namespace reason_code current_thread_owner unused'),
+ 23: ('signal_description','subject_pid status part text0 text1 text2'),
+ 24: ('exit_process_name','subject_pid unused0 unused1 text0 text1 text2'),
+ 25: ('fault_cache_uuid','fault cache_base uuid0 uuid1 main_image unused'),
+ 26: ('fault_image_uuid','fault image uuid0 uuid1 index unused'),
+ 27: ('fault_uuid_result','fault total captured error limit unused'),
+ 28: ('thread_wait','capture state wait pc lr switches'),
+ 29: ('thread_wait_frames','capture first pc0 pc1 pc2 pc3'),
+ 30: ('thread_wait_peer','capture peer_pid peer_status stack_error unused0 unused1'),
+ 31: ('thread_wait_coverage','subject_pid visited recorded omitted lock_busy capacity'),
+ 32: ('thread_wait_kernel','capture first pc0 pc1 pc2 pc3'),
+ 34: ('capture_budget','normal_total normal_kept critical_total critical_kept unused0 unused1'),
+ 35: ('unnest','unnest start end pc lr sp'),
+ 36: ('unnest_kernel','unnest first_depth pc0 pc1 pc2 pc3'),
+ 37: ('springboard_mach_wait','begin_us receive_us end_us kind_and_peer message_id result'),
+ 38: ('springboard_pmu','interrupt_us cpu switches status instructions32 cycles32'),
+ 39: ('springboard_profile','target_tid minimum_wait_us xnu_cpu_counters exact_profile instruction_event cycle_event'),
+ 40: ('springboard_mach_pending','begin_us receive_us observed_us kind_and_peer message_id reserved'),
+ 41: ('springboard_probe_cost','begin_us end_us attempts exact total_ns max_ns'),
+}
+RUNTIME_STAGES = {40:'memory_begin',41:'memory_pool',42:'memory_kib',43:'available_kib',
+ 44:'allocated',45:'reused',46:'memory_low',47:'memory_high',48:'cached_kib',49:'deferred_kib',
+ 50:'free_begin',51:'free_end',52:'release_queue_full',53:'complete_begin',54:'complete_state',
+ 55:'complete_handlers',56:'complete_retained',57:'complete_end'}
+
+CPU_DETAIL_KINDS=dict(enumerate(('encoding','closure_release','completed_callback','buffer','texture','owner_deallocator','surface_release','function','library','compute_pipeline','render_pipeline','sampler','depth_stencil','event','fence','encoder','command_buffer','queue','heap','binary_archive','memory_owner'),1))
+FRAME_RECORD=struct.Struct('<II4Q8I')
+def frontend_details(blob):
+    if len(blob)%FRAME_RECORD.size:raise ValueError('truncated frontend stream')
+    rows=[]
+    for at in range(0,len(blob),FRAME_RECORD.size):
+        kind,seq,t0,t1,t2,t3,a,b,c,d,tid,cpu0,cpu1,tid2=FRAME_RECORD.unpack_from(blob,at)
+        if kind==1:
+            rows.append(dict(name='command_summary',sequence=seq,created_us=t0,committed_us=t1,scheduled_us=t2,completed_us=t3,
+                             passes=a,draws=b,kpx=c,blits=d,creator_thread=tid,creator_cpu_begin=cpu0,creator_cpu_commit=cpu1,commit_thread=tid2))
+        elif kind==7:
+            rows.append(dict(name='gpu_pass',us=t0,sequence=t1,width=a&65535,height=a>>16,mode=b&255,
+                             colors=(b>>8)&255,flags=(b>>16)&255,draws=c&65535,format=c>>16,kpx=d,
+                             gpu_begin_us=t2,gpu_end_us=t3,gpu_elapsed_us=t3-t2 if t3>=t2 and t2 else None,
+                             gpu_clock='hardware counter; CPU alignment requires calibration'))
+        elif kind==8:
+            rows.append(dict(name='kernel_submit',us=t0,sequence=t1,fence=a,sync_wait_us=b,call_us=c,space_wait_us=d,busy=cpu0&65535))
+        elif kind==12:
+            rows.append(dict(name='runtime_stage',us=t0,runtime=t1,stage=a,argument=b,stage_sequence=c))
+        elif kind==14:
+            rows.append(dict(name='encode_batch',us=t0,batch=t1,queued_us=t2,phase=a,tasks=b,depth=c,thread=tid))
+        elif kind==15:
+            rows.append(dict(name='frontend_stage',us=t0,command=t1,commit=t2,batch=t3,phase=a,thread=b,surfaces=c,kib=d))
+        elif kind==17:
+            rows.append(dict(name='cpu_detail',sequence=seq,us=t0,operation=t1,command=t2,object=t3,
+                             kind=a&65535,detail_name=CPU_DETAIL_KINDS.get(a&65535,'unknown'),phase=a>>16,thread=b,function=c|(d<<32),elapsed_us=cpu0,line=cpu1))
+        elif kind==18:rows.append(dict(name='cpu_detail_link',us=t0,operation=t1,parent=t2,queued_us=t3,began_us=a|(b<<32)))
+        elif kind==22:rows.append(dict(name='runtime_stage_wide',us=t0,runtime=t1,stage=a,argument=b))
+        elif kind==13:
+            rows.append(dict(name='gpu_pass_detail',us=t0,sequence=t1,fs_instructions=a&65535,fs_texture=a>>16,fs_sy=b&65535,fs_ss=b>>16,
+                             fs_waves=c&255,fs_gprs=(c>>8)&255,samples=(c>>16)&255,depth_stencil=c>>24,bandwidth=d,vertices=tid,fs_hash=cpu0))
+        elif kind==16:
+            rows.append(dict(name='attachment',us=t0,command=t1,texture=t2,resolve=t3,pass_index=a,attachment=b,load=c&255,store=(c>>8)&255,
+                             samples=c>>16,pixel_format=d,width=tid,height=cpu0,surface=cpu1,original_samples=tid2))
+        elif kind==19:
+            raw=struct.pack('<3Q2I',t1,t2,t3,b,c)
+            rows.append(dict(name='cpu_definition',key=t0,part=a,text=raw.split(b'\0')[0].decode('utf-8',errors='replace')))
+    return rows
+
+GPU_COUNTER_NAMES=('cp_clocks','uche_arbiter_stall','uche_latency_cycles','uche_latency_samples',
+ 'uche_tp_read_beats','uche_sp_read_beats','uche_tp_requests','tp_busy','tp_l1_requests','tp_l1_misses',
+ 'sp_busy','sp_alu_working','sp_tp_stall','sp_fs_full_alu','sp_icache_requests','sp_icache_misses',
+ 'sp_pixels','cmp_read_data','cmp_write_data')
+
+def latency_analysis(rows):
+    counter_parts,previous,counters={},None,[]
+    faults={};waits={};coverage=[];unnests={}
+    for row in rows:
+        kind,pid,us,f=row['kind'],row['pid'],row['us'],row['fields']
+        if kind in (35,36):
+            unnest=unnests.setdefault((pid,f['unnest']),dict(pid=pid,thread=row['thread'],unnest=f['unnest'],kernel={}))
+            if kind==35:unnest.update(us=us,**{k:v for k,v in f.items() if k!='unnest'})
+            else:
+                first=f['first_depth']&255;unnest['kernel_depth']=f['first_depth']>>8
+                unnest['kernel'].update((first+i,f['pc'+str(i)]) for i in range(4))
+            continue
+        if kind==17:
+            part=counter_parts.setdefault(f['sample'],dict(values={}))
+            part['values'].update((f['first']+i,f['v'+str(i)]) for i in range(4) if f['first']+i<len(GPU_COUNTER_NAMES))
+        elif kind==18:counter_parts.setdefault(f['sample'],dict(values={}))['interval']=f
+        elif kind==19:
+            part=counter_parts.pop(f['sample'],dict(values={}));interval=part.get('interval')
+            complete=interval and len(part['values'])==len(GPU_COUNTER_NAMES)
+            result=dict(sample=f['sample'],scope='global_br',valid=False,validity=f,interval=interval)
+            if complete and previous and previous['valid_end']:
+                valid=(not interval['flags'] and not (f['selector_mismatch']|f['unstable']|f['reset']) and
+                       f['epoch_before']==previous['epoch'] and f['epoch_after']==f['epoch_before'])
+                elapsed=interval['ended_us']-previous['ended_us']
+                deltas=[part['values'][i]-previous['values'][i] for i in range(len(GPU_COUNTER_NAMES))]
+                valid=valid and elapsed>0 and min(deltas)>=0
+                if valid:
+                    d=dict(zip(GPU_COUNTER_NAMES,deltas));result.update(valid=True,elapsed_us=elapsed,delta=d,
+                        cp_clocks_per_us=d['cp_clocks']/elapsed,tp_sp_read_bytes=32*(d['uche_tp_read_beats']+d['uche_sp_read_beats']))
+            if complete:previous=dict(values=part['values'],epoch=f['epoch_after'],ended_us=interval['ended_us'],
+                                      valid_end=not(interval['flags']&~1) and not(f['selector_mismatch']|f['unstable']))
+            else:previous=None
+            counters.append(result)
+        elif kind in (6,7,8,9,10,11,12,25,26,27):
+            if (pid,f['fault']) in unnests and kind in (8,9,12,25,26,27):
+                unnest=unnests[pid,f['fault']]
+                if kind==8:unnest.setdefault('frames',{}).update((f['first']+i,f['pc'+str(i)]) for i in range(4))
+                elif kind==26:unnest.setdefault('images',[]).append(dict(**f,uuid=row.get('uuid')))
+                else:unnest[row['name']]=dict(**f,uuid=row['uuid']) if 'uuid' in row else f
+                continue
+            fault=faults.setdefault((pid,f['fault']),dict(pid=pid,fault=f['fault'],registers={},frames={},stack={}))
+            if kind in (7,8,10):
+                target= fault['registers' if kind==7 else 'frames' if kind==8 else 'stack']
+                prefix='x' if kind==7 else 'pc' if kind==8 else 'word'
+                target.update((f['first']+i,f[prefix+str(i)]) for i in range(4))
+            elif kind==26:fault.setdefault('images',[]).append(dict(**f,uuid=row.get('uuid')))
+            elif kind==25:fault[row['name']]=dict(**f,uuid=row.get('uuid'))
+            else:fault[row['name']]=f
+        elif kind in (28,29,30,32):
+            wait=waits.setdefault((pid,f['capture']),dict(pid=pid,thread=row['thread'],capture=f['capture'],frames={},kernel={}))
+            if kind in (29,32):wait['frames' if kind==29 else 'kernel'].update((f['first']+i,f['pc'+str(i)]) for i in range(4))
+            else:wait[row['name']]=f
+        elif kind==31:coverage.append(dict(us=us,**f))
+    return dict(gpu_counters=counters,faults=list(faults.values()),unnests=list(unnests.values()),
+                waits=list(waits.values()),wait_coverage=coverage)
+
+def touch_windows(blob,gap_us=250000,tail_us=500000):
+    """Windows of touch activity from kernel.touch.bin: reports closer than gap_us (or the tail) join, each window runs tail_us past its last report.
+    The latency analysis covers these windows only."""
+    if len(blob)<16:raise ValueError('short touch header')
+    magic,total,kept,_=struct.unpack_from('<4I',blob)
+    if magic!=0x31484354 or len(blob)!=16+kept*8:raise ValueError('invalid touch stream')
+    times=[t for (t,) in struct.iter_unpack('<Q',blob[16:])]
+    windows=[]
+    for t in times:
+        if windows and t-windows[-1][1]<max(gap_us,tail_us):windows[-1][1]=t
+        else:windows.append([t,t])
+    return dict(total=total,kept=kept,first_us=times[0] if times else None,
+                windows=[dict(begin_us=b,end_us=e+tail_us) for b,e in windows])
+
+def in_windows(us,windows):
+    return any(w['begin_us']<=us<=w['end_us'] for w in windows)
+
+def latency_records(blob):
+    if len(blob)<16:raise ValueError('short latency header')
+    magic,total,kept,dropped=struct.unpack_from('<4I',blob)
+    if magic!=0x3154414c or kept>524288 or len(blob)!=16+kept*LATENCY_RECORD.size:
+        raise ValueError('invalid latency stream')
+    rows=[]
+    for at in range(16,len(blob),LATENCY_RECORD.size):
+        us,tid,kind,pid,*values=LATENCY_RECORD.unpack_from(blob,at)
+        name,names=LATENCY_FIELDS.get(kind,('unknown',''))
+        row=dict(us=us,thread=tid,kind=kind,pid=pid,name=name,fields=dict(zip(names.split(),values)))
+        if kind not in LATENCY_FIELDS:row['raw']=values
+        if kind in (23,24):row['text']=struct.pack('<3Q',*values[3:]).split(b'\0')[0].decode('utf-8',errors='replace')
+        if kind in (25,26):row['uuid']=struct.pack('<2Q',*values[2:4]).hex()
+        if kind==14:row['text']=struct.pack('<4Q',*values[2:]).split(b'\0')[0].decode('utf-8',errors='replace')
+        rows.append(row)
+    rows.sort(key=lambda r:r['us'])
+    result=dict(total=total,kept=kept,dropped=dropped,overwritten=max(0,total-524288))
+    summary=next((r['fields'] for r in reversed(rows) if r['kind']==34),None)
+    if summary:
+        result.update(capture_budget=summary,
+                      overwritten=max(0,summary['normal_total']-491519)+max(0,summary['critical_total']-32768),
+                      not_retained=summary['normal_total']+summary['critical_total']-summary['normal_kept']-summary['critical_kept'])
+    return result,rows
+
+
+
+def records(blob):
+    if len(blob) < HEADER.size:
+        raise ValueError('truncated GPU trace header')
+    magic, version, size, count, issued, dropped = HEADER.unpack_from(blob)
+    if (magic, version, size) != (0x31545047, 1, RECORD.size):
+        raise ValueError('unsupported GPU trace ABI')
+    if count > 65536 + 4096 or len(blob) != HEADER.size + count * size:
+        raise ValueError('invalid GPU trace length')
+    seen = set()
+    rows = []
+    for offset in range(HEADER.size, len(blob), size):
+        seq, us, event, pid, *values = RECORD.unpack_from(blob, offset)
+        key = (seq, us, event, pid, *values)
+        if key in seen:
+            continue
+        seen.add(key)
+        name, names = FIELDS.get(event, ('unknown', ''))
+        row = dict(sequence=seq, us=us, event=event, name=name, pid=pid,
+                   fields=dict(zip(names.split(), values)), raw=values)
+        if event == 63:
+            row['text'] = struct.pack('<4Q', *values[2:6]).split(b'\0')[0].decode('utf-8', errors='replace')
+        if event == 65:
+            row['text'] = struct.pack('<11Q', *values[1:12]).split(b'\0')[0].decode('utf-8', errors='replace')
+        rows.append(row)
+    rows.sort(key=lambda row: (row['us'], row['sequence']))
+    return dict(issued=issued, dropped=dropped, records=len(rows)), rows
+
+
+def decode(directory, out):
+    out.mkdir(parents=True, exist_ok=True)
+    summary = {}
+    rows = []
+    trace = directory / 'gpu.trace.bin'
+    if trace.exists():
+        summary['trace'], rows = records(trace.read_bytes())
+        (out / 'events.jsonl').write_text(''.join(json.dumps(row)+'\n' for row in rows))
+    (out / 'summary.json').write_text(json.dumps(summary, indent=2)+'\n')
+    return summary
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('directory', type=Path)
+    parser.add_argument('--out', type=Path)
+    args = parser.parse_args()
+    result = decode(args.directory, args.out or args.directory.parent / 'gpu')
+    print(json.dumps(result.get('trace', {})))

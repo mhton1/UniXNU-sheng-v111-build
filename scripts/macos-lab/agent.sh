@@ -1,1 +1,170 @@
-IyEvYmluL3NoCiMgRml4ZWQgZGVza3RvcCBpbnRlcmFjdGlvbiBhbmQgbWFudWFsIGluc3BlY3Rpb24gdmlld3MuCnNldCAtdQppZiBbICIkKC9iaW4vY2F0IC9wcml2YXRlL3Zhci9uZ3B1L3Rlc3Qvc2hhcmUvbWFudWFsLXNlc3Npb24gMj4vZGV2L251bGwpIiA9IDEgXTsgdGhlbgogICAgL2Jpbi9lY2hvICJtYW51YWwgc2Vzc2lvbiBib290PSQoL3Vzci9zYmluL3N5c2N0bCAtbiBrZXJuLmJvb3RzZXNzaW9udXVpZCkiCiAgICBleGl0IDAKZmkKL2Jpbi9ybSAtZiAvVXNlcnMvU2hhcmVkL3VuaXhudS10ZXN0L2Rlc2t0b3AtMTgwLnBuZyAvVXNlcnMvU2hhcmVkL3VuaXhudS10ZXN0L2Rlc2t0b3AtMjcwLnBuZwooCiAgICAvYmluL3NsZWVwIDE4MAogICAgL3Vzci9zYmluL3NjcmVlbmNhcHR1cmUgLXggLXQgcG5nIC9Vc2Vycy9TaGFyZWQvdW5peG51LXRlc3QvZGVza3RvcC0xODAucG5nCiAgICAvYmluL3NsZWVwIDkwCiAgICAvdXNyL3NiaW4vc2NyZWVuY2FwdHVyZSAteCAtdCBwbmcgL1VzZXJzL1NoYXJlZC91bml4bnUtdGVzdC9kZXNrdG9wLTI3MC5wbmcKKSAmCi91c3IvYmluL2RlZmF1bHRzIHdyaXRlIE5TR2xvYmFsRG9tYWluIE5TUXVpdEFsd2F5c0tlZXBzV2luZG93cyAtYm9vbCBmYWxzZQovdXNyL2Jpbi9kZWZhdWx0cyB3cml0ZSBjb20uYXBwbGUubG9naW53aW5kb3cgVEFMTG9nb3V0U2F2ZXNTdGF0ZSAtYm9vbCBmYWxzZQovdXNyL2Jpbi9kZWZhdWx0cyAtY3VycmVudEhvc3Qgd3JpdGUgY29tLmFwcGxlLmxvZ2lud2luZG93IFRBTExvZ291dFNhdmVzU3RhdGUgLWJvb2wgZmFsc2UKL3Vzci9iaW4vZGVmYXVsdHMgd3JpdGUgY29tLmFwcGxlLmZpbmRlciBBcHBsZVBlcnNpc3RlbmNlSWdub3JlU3RhdGUgLWJvb2wgdHJ1ZQovdXNyL2Jpbi9kZWZhdWx0cyB3cml0ZSBjb20uYXBwbGUuc3lzdGVtcHJlZmVyZW5jZXMgQXBwbGVQZXJzaXN0ZW5jZUlnbm9yZVN0YXRlIC1ib29sIHRydWUKL3Vzci9iaW4vcGtpbGwgLXUgIiQoL3Vzci9iaW4vaWQgLXUpIiAteCBLZXlib2FyZFNldHVwQXNzaXN0YW50IDI+L2Rldi9udWxsIHx8IDoKL3Vzci9iaW4vcGtpbGwgLXUgIiQoL3Vzci9iaW4vaWQgLXUpIiAteCAnU3lzdGVtIFNldHRpbmdzJyAyPi9kZXYvbnVsbCB8fCA6Ci91c3IvYmluL3BraWxsIC11ICIkKC91c3IvYmluL2lkIC11KSIgLXggRmluZGVyIDI+L2Rldi9udWxsIHx8IDoKL2Jpbi9ybSAtcmYgJy9Vc2Vycy91bml4bnUvTGlicmFyeS9TYXZlZCBBcHBsaWNhdGlvbiBTdGF0ZS9jb20uYXBwbGUuZmluZGVyLnNhdmVkU3RhdGUnIFwKICAgICcvVXNlcnMvdW5peG51L0xpYnJhcnkvU2F2ZWQgQXBwbGljYXRpb24gU3RhdGUvY29tLmFwcGxlLnN5c3RlbXByZWZlcmVuY2VzLnNhdmVkU3RhdGUnCmlmIFsgLXMgL3ByaXZhdGUvdmFyL25ncHUvdGVzdC9zaGFyZS9ncmFwaGljcy1jb21wYXJpc29uIF07IHRoZW4KICAgIC91c3IvYmluL2NhZmZlaW5hdGUgLWR1IC10IDkwMCAmCiAgICAvcHJpdmF0ZS92YXIvbmdwdS90ZXN0L2Jpbi9ncHUtc2NlbmUgLS1yZXNldC1zZXNzaW9uCiAgICAvYmluL3NsZWVwIDE1CiAgICBpZiBbICIkKC9iaW4vY2F0IC9wcml2YXRlL3Zhci9uZ3B1L3Rlc3Qvc2hhcmUvZ3JhcGhpY3MtY29tcGFyaXNvbikiID0gc2hhZGVyLWNhY2hlIF07IHRoZW4KICAgICAgICBpZiBbIC1kICcvU3lzdGVtL0xpYnJhcnkvRXh0ZW5zaW9ucy9TaGFkZXIgQ2FjaGUuYXBwJyBdOyB0aGVuCiAgICAgICAgICAgIC91c3IvYmluL29wZW4gJy9TeXN0ZW0vTGlicmFyeS9FeHRlbnNpb25zL1NoYWRlciBDYWNoZS5hcHAnCiAgICAgICAgZWxzZQogICAgICAgICAgICAvdXNyL2Jpbi9vcGVuICcvTGlicmFyeS9HUFVCdW5kbGVzL1NoYWRlciBDYWNoZS5hcHAnCiAgICAgICAgZmkKICAgICAgICAvYmluL3NsZWVwIDkwMAogICAgICAgIGV4aXQgMAogICAgZmkKICAgIGlmIFsgIiQoL2Jpbi9jYXQgL3ByaXZhdGUvdmFyL25ncHUvdGVzdC9zaGFyZS9ncmFwaGljcy1jb21wYXJpc29uKSIgPSB2aWV3IF07IHRoZW4KICAgICAgICAvYmluL2VjaG8gImluc3BlY3Rpb24gc3RhcnQgYm9vdD0kKC91c3Ivc2Jpbi9zeXNjdGwgLW4ga2Vybi5ib290c2Vzc2lvbnV1aWQpIHRpbWU9JCgvYmluL2RhdGUgLXUgJyslWS0lbS0lZFQlSDolTTolU1onKSIKICAgICAgICAvdXNyL2Jpbi9vcGVuICd4LWFwcGxlLnN5c3RlbXByZWZlcmVuY2VzOmNvbS5hcHBsZS5zeXN0ZW1wcmVmZXJlbmNlcy5HZW5lcmFsU2V0dGluZ3MnCiAgICAgICAgL2Jpbi9zbGVlcCA5MDAKICAgICAgICBleGl0IDAKICAgIGZpCiAgICAvcHJpdmF0ZS92YXIvbmdwdS90ZXN0L2Jpbi9ncHUtc2NlbmUgJgogICAgYW5pbWF0aW9uPSQhCiAgICAvYmluL2VjaG8gImNvbXBhcmlzb24gc3RhcnQgYm9vdD0kKC91c3Ivc2Jpbi9zeXNjdGwgLW4ga2Vybi5ib290c2Vzc2lvbnV1aWQpIgogICAgcm91bmRzPTIKICAgIHBhbmVfc2Vjb25kcz0yMAogICAgc2V0dGxlX3NlY29uZHM9MzAKICAgIGlmIFsgLXIgL3ByaXZhdGUvdmFyL25ncHUvdGVzdC9zaGFyZS9ncmFwaGljcy10aW1pbmcgXTsgdGhlbgogICAgICAgIHJlYWQgLXIgcm91bmRzIHBhbmVfc2Vjb25kcyBzZXR0bGVfc2Vjb25kcyA8IC9wcml2YXRlL3Zhci9uZ3B1L3Rlc3Qvc2hhcmUvZ3JhcGhpY3MtdGltaW5nCiAgICBmaQogICAgL2Jpbi9lY2hvICJjb21wYXJpc29uIHRpbWluZyByb3VuZHM9JHJvdW5kcyBwYW5lX3NlY29uZHM9JHBhbmVfc2Vjb25kcyBzZXR0bGVfc2Vjb25kcz0kc2V0dGxlX3NlY29uZHMiCiAgICBmb3Igcm91bmQgaW4gJCgvdXNyL2Jpbi9zZXEgMSAiJHJvdW5kcyIpOyBkbwogICAgICAgIGZvciBwYW5lIGluIGNvbS5hcHBsZS5zeXN0ZW1wcmVmZXJlbmNlcy5HZW5lcmFsU2V0dGluZ3MgY29tLmFwcGxlLk5ldHdvcmstU2V0dGluZ3MuZXh0ZW5zaW9uIGNvbS5hcHBsZS5EaXNwbGF5cy1TZXR0aW5ncy5leHRlbnNpb24gY29tLmFwcGxlLnN5c3RlbXByZWZlcmVuY2VzLkdlbmVyYWxTZXR0aW5nczsgZG8KICAgICAgICAgICAgL2Jpbi9lY2hvICJjb21wYXJpc29uIHJvdW5kPSRyb3VuZCBwYW5lPSRwYW5lIHRpbWU9JCgvYmluL2RhdGUgLXUgJyslWS0lbS0lZFQlSDolTTolU1onKSIKICAgICAgICAgICAgL3Vzci9iaW4vb3BlbiAieC1hcHBsZS5zeXN0ZW1wcmVmZXJlbmNlczokcGFuZSIKICAgICAgICAgICAgL2Jpbi9zbGVlcCAiJHBhbmVfc2Vjb25kcyIKICAgICAgICBkb25lCiAgICBkb25lCiAgICAvYmluL3NsZWVwICIkc2V0dGxlX3NlY29uZHMiCiAgICAvYmluL2tpbGwgLVRFUk0gIiRhbmltYXRpb24iIDI+L2Rldi9udWxsIHx8IDoKICAgIC9iaW4vZWNobyAiY29tcGFyaXNvbiBjb21wbGV0ZSB0aW1lPSQoL2Jpbi9kYXRlIC11ICcrJVktJW0tJWRUJUg6JU06JVNaJykiCiAgICAvdXNyL2Jpbi90b3VjaCAvVXNlcnMvU2hhcmVkL3VuaXhudS10ZXN0L2JlbmNobWFyay5kb25lCiAgICBleGl0IDAKZmkKKAogICAgL2Jpbi9zbGVlcCAzMAogICAgdG9vbD0vcHJpdmF0ZS92YXIvbmdwdS90ZXN0L2Jpbi9pY29uLXByb2JlCiAgICBsb2c9L1VzZXJzL1NoYXJlZC91bml4bnUtdGVzdC9pY29uLXByb2JlLmxvZwogICAgL2Jpbi9lY2hvICJpY29uIHByb2JlIGJvb3Q9JCgvdXNyL3NiaW4vc3lzY3RsIC1uIGtlcm4uYm9vdHNlc3Npb251dWlkKSIgPiAiJGxvZyIKICAgIGlmIFsgISAtcyAvcHJpdmF0ZS92YXIvbmdwdS90ZXN0L3NoYXJlL2ljb24tcHJvYmUtcGF0aCBdOyB0aGVuCiAgICAgICAgL3ByaXZhdGUvdmFyL25ncHUvdGVzdC9iaW4vZ3B1LWNvcnJlY3RuZXNzLXByb2JlIC0tYWxsID4+ICIkbG9nIiAyPiYxICYKICAgICAgICBwcm9iZT0kIQogICAgICAgICggL2Jpbi9zbGVlcCA5MDsgL2Jpbi9raWxsIC1LSUxMICIkcHJvYmUiIDI+L2Rldi9udWxsICkgJgogICAgICAgIGFsYXJtPSQhCiAgICAgICAgd2FpdCAiJHByb2JlIgogICAgICAgIC9iaW4vZWNobyAiY29ycmVjdG5lc3MgZXhpdD0kPyIgPj4gIiRsb2ciCiAgICAgICAgL2Jpbi9raWxsICIkYWxhcm0iIDI+L2Rldi9udWxsIHx8IDoKICAgICAgICByZXBsYXk9L3ByaXZhdGUvdmFyL25ncHUvdGVzdC9iaW4vcmVuZGVyYm94LWFscGhhLXByb2JlCiAgICAgICAgaWYgWyAteCAiJHJlcGxheSIgXTsgdGhlbgogICAgICAgICAgICBpbnB1dHM9L3ByaXZhdGUvdmFyL25ncHUvdGVzdC9zaGFyZS9yZW5kZXJib3gtYWxwaGEKICAgICAgICAgICAgIiRyZXBsYXkiICIkaW5wdXRzL3ZlcnRleC5haXIiICIkaW5wdXRzL2ZyYWdtZW50LmFpciIgIiRpbnB1dHMvZ2xvYmFscy5iaW4iICIkaW5wdXRzL2dyYWRpZW50LmJpbiIgPj4gIiRsb2ciIDI+JjEgJgogICAgICAgICAgICBwcm9iZT0kIQogICAgICAgICAgICAoIC9iaW4vc2xlZXAgMzA7IC9iaW4va2lsbCAtS0lMTCAiJHByb2JlIiAyPi9kZXYvbnVsbCApICYKICAgICAgICAgICAgYWxhcm09JCEKICAgICAgICAgICAgd2FpdCAiJHByb2JlIgogICAgICAgICAgICAvYmluL2VjaG8gIlJlbmRlckJveCBhbHBoYSByZXBsYXkgZXhpdD0kPyIgPj4gIiRsb2ciCiAgICAgICAgICAgIC9iaW4va2lsbCAiJGFsYXJtIiAyPi9kZXYvbnVsbCB8fCA6CiAgICAgICAgZmkKICAgICAgICBmb3IgbXBzIGluIDEgMDsgZG8KICAgICAgICAgICAgQ0lfRU5BQkxFX01QUz0iJG1wcyIgIiR0b29sIiA+PiAiJGxvZyIgMj4mMSAmCiAgICAgICAgICAgIHByb2JlPSQhCiAgICAgICAgICAgICggL2Jpbi9zbGVlcCA5MDsgL2Jpbi9raWxsIC1LSUxMICIkcHJvYmUiIDI+L2Rldi9udWxsICkgJgogICAgICAgICAgICBhbGFybT0kIQogICAgICAgICAgICB3YWl0ICIkcHJvYmUiCiAgICAgICAgICAgIC9iaW4vZWNobyAiYmx1ciBtcHM9JG1wcyBleGl0PSQ/IiA+PiAiJGxvZyIKICAgICAgICAgICAgL2Jpbi9raWxsICIkYWxhcm0iIDI+L2Rldi9udWxsIHx8IDoKICAgICAgICBkb25lCiAgICBmaQogICAgaWYgWyAtcyAvcHJpdmF0ZS92YXIvbmdwdS90ZXN0L3NoYXJlL2ljb24tcHJvYmUtcGF0aCBdOyB0aGVuCiAgICAgICAgb3duZXI9JCgvdXNyL2Jpbi9pZCAtdSkKICAgICAgICAvYmluL2VjaG8gImljb24gc2VydmljZSByZXN0YXJ0IG9sZD0kKC91c3IvYmluL3BncmVwIC11ICIkb3duZXIiIC14IGljb25zZXJ2aWNlc2FnZW50IHwgL3Vzci9iaW4vdHIgJ1xuJyAnLCcpIiA+PiAiJGxvZyIKICAgICAgICAvdXNyL2Jpbi9wa2lsbCAtS0lMTCAtdSAiJG93bmVyIiAteCBpY29uc2VydmljZXNhZ2VudCAyPi9kZXYvbnVsbCB8fCA6CiAgICAgICAgL2Jpbi9zbGVlcCAxCiAgICAgICAgc2luZ2xlPSQoL2Jpbi9jYXQgL3ByaXZhdGUvdmFyL25ncHUvdGVzdC9zaGFyZS9pY29uLXByb2JlLXBhdGgpCiAgICAgICAgdGlsaW5nX2Nvc3RfY2hlY2s9MAogICAgICAgIGlmIFsgIiQoL2Jpbi9jYXQgL3ByaXZhdGUvdmFyL25ncHUvdGVzdC9zaGFyZS90aWxpbmctY29zdC1jaGVjayAyPi9kZXYvbnVsbCkiID0gMSBdOyB0aGVuCiAgICAgICAgICAgIHRpbGluZ19jb3N0X2NoZWNrPTEKICAgICAgICBmaQogICAgICAgIGlmIFsgIiRzaW5nbGUiID0gc2V0dGluZ3MgXTsgdGhlbgogICAgICAgICAgICBDSV9FTkFCTEVfTVBTPTAgTkFUSVZFX01FVEFMX1RJTElOR19DSEVDSz0iJHRpbGluZ19jb3N0X2NoZWNrIiAiJHRvb2wiIC0tc2V0dGluZ3MtaWNvbnMgL1VzZXJzL1NoYXJlZC91bml4bnUtdGVzdC9pY29ucy5wbmcgPj4gIiRsb2ciIDI+JjEgJgogICAgICAgIGVsc2UKICAgICAgICAgICAgQ0lfRU5BQkxFX01QUz0wIE5BVElWRV9NRVRBTF9USUxJTkdfQ0hFQ0s9IiR0aWxpbmdfY29zdF9jaGVjayIgIiR0b29sIiAtLWljb24tc3ltYm9scyAiJHNpbmdsZSIgL1VzZXJzL1NoYXJlZC91bml4bnUtdGVzdC9pY29ucy5wbmcgPj4gIiRsb2ciIDI+JjEgJgogICAgICAgIGZpCiAgICBlbHNlCiAgICAgICAgQ0lfRU5BQkxFX01QUz0wICIkdG9vbCIgL1VzZXJzL1NoYXJlZC91bml4bnUtdGVzdC9pY29ucy5wbmcgPj4gIiRsb2ciIDI+JjEgJgogICAgZmkKICAgIHByb2JlPSQhCiAgICAoIC9iaW4vc2xlZXAgMTIwOyAvYmluL2tpbGwgLUtJTEwgIiRwcm9iZSIgMj4vZGV2L251bGwgKSAmCiAgICBhbGFybT0kIQogICAgd2FpdCAiJHByb2JlIgogICAgL2Jpbi9lY2hvICJpY29ucyBleGl0PSQ/IiA+PiAiJGxvZyIKICAgIC9iaW4vZWNobyAiaWNvbiBzZXJ2aWNlIGN1cnJlbnQ9JCgvdXNyL2Jpbi9wZ3JlcCAtdSAiJCgvdXNyL2Jpbi9pZCAtdSkiIC14IGljb25zZXJ2aWNlc2FnZW50IHwgL3Vzci9iaW4vdHIgJ1xuJyAnLCcpIiA+PiAiJGxvZyIKICAgIC9iaW4va2lsbCAiJGFsYXJtIiAyPi9kZXYvbnVsbCB8fCA6CiAgICAvdXNyL2Jpbi9vcGVuIC1hICdTeXN0ZW0gU2V0dGluZ3MnCikgJgppY29ucz0kIQppZiBbIC1zIC9wcml2YXRlL3Zhci9uZ3B1L3Rlc3Qvc2hhcmUvaWNvbi1wcm9iZS1wYXRoIF07IHRoZW4KICAgIHdhaXQgIiRpY29ucyIKICAgIGV4aXQgJD8KZmkKY2FjaGU9L3ByaXZhdGUvdmFyL3RtcC9OYXRpdmVBZHJlbm9NZXRhbC5jYWNoZS9wcmltZS5sb2cKL2Jpbi9kYXRlIC11CnRvb2w9L3ByaXZhdGUvdmFyL25ncHUvdGVzdApleHBvcnQgVktfTEFZRVJfUEFUSD0iJHRvb2wvZXRjL3Z1bGthbi9leHBsaWNpdF9sYXllci5kIgpleHBvcnQgVktfRFJJVkVSX0ZJTEVTPSIkdG9vbC9ldGMvdnVsa2FuL2ljZC5kL3R1cm5pcC5qc29uIgpleHBvcnQgRFlMRF9MSUJSQVJZX1BBVEg9IiR0b29sL2xpYiIKIiR0b29sL2Jpbi9ncHUtYWNjZXB0YW5jZSIgLS1sb2FkZXIgIiR0b29sL2xpYi9saWJ2dWxrYW4uMS5keWxpYiIgXAogICAgLS1jYWNoZSAvVXNlcnMvU2hhcmVkL3VuaXhudS10ZXN0L2dwdS1jYWNoZSAtLXByaW1lLWxvZyAiJGNhY2hlIiAtLW1vZGUgYWxsICYKcHJvYmU9JCEKKAogICAgL2Jpbi9zbGVlcCAxODAKICAgIC9iaW4va2lsbCAtVEVSTSAiJHByb2JlIiAyPi9kZXYvbnVsbAogICAgL2Jpbi9zbGVlcCA1CiAgICAvYmluL2tpbGwgLUtJTEwgIiRwcm9iZSIgMj4vZGV2L251bGwKKSAmCmFsYXJtPSQhCndhaXQgIiRwcm9iZSIKcmVzdWx0PSQ/Ci9iaW4va2lsbCAtVEVSTSAiJGFsYXJtIiAyPi9kZXYvbnVsbAppZiBbICIkcmVzdWx0IiAhPSAwIF07IHRoZW4KICAgIC9iaW4vZWNobyAiR1BVIGFjY2VwdGFuY2UgcmV0dXJuZWQgJHJlc3VsdCIKICAgIC91c3IvYmluL3RvdWNoIC9Vc2Vycy9TaGFyZWQvdW5peG51LXRlc3QvcmVib290LXJlcXVlc3RlZAogICAgZXhpdCAiJHJlc3VsdCIKZmkKL2Jpbi9zbGVlcCAxNQovdXNyL2Jpbi9vcGVuIC1hIEZpbmRlciAvVXNlcnMvdW5peG51Ci9iaW4vc2xlZXAgMTUKL3Vzci9iaW4vb3BlbiAtYSAnU3lzdGVtIFNldHRpbmdzJwoiJHRvb2wvYmluL2dwdS1zY2VuZSIgJgphbmltYXRpb249JCEKL2Jpbi9zbGVlcCA0NQovdXNyL3NiaW4vc2NyZWVuY2FwdHVyZSAteCAtdCBwbmcgL1VzZXJzL1NoYXJlZC91bml4bnUtdGVzdC9kZXNrdG9wLTE4MC5wbmcKL2Jpbi9kYXRlIC11Ci9iaW4vc2xlZXAgOTAKL3Vzci9zYmluL3NjcmVlbmNhcHR1cmUgLXggLXQgcG5nIC9Vc2Vycy9TaGFyZWQvdW5peG51LXRlc3QvZGVza3RvcC0yNzAucG5nCi9iaW4vZGF0ZSAtdQovdXNyL2Jpbi90b3VjaCAvVXNlcnMvU2hhcmVkL3VuaXhudS10ZXN0L2JlbmNobWFyay5kb25lCndhaXQgIiRhbmltYXRpb24iCg==
+#!/bin/sh
+# Fixed desktop interaction and manual inspection views.
+set -u
+if [ "$(/bin/cat /private/var/ngpu/test/share/manual-session 2>/dev/null)" = 1 ]; then
+    /bin/echo "manual session boot=$(/usr/sbin/sysctl -n kern.bootsessionuuid)"
+    exit 0
+fi
+/bin/rm -f /Users/Shared/unixnu-test/desktop-180.png /Users/Shared/unixnu-test/desktop-270.png
+(
+    /bin/sleep 180
+    /usr/sbin/screencapture -x -t png /Users/Shared/unixnu-test/desktop-180.png
+    /bin/sleep 90
+    /usr/sbin/screencapture -x -t png /Users/Shared/unixnu-test/desktop-270.png
+) &
+/usr/bin/defaults write NSGlobalDomain NSQuitAlwaysKeepsWindows -bool false
+/usr/bin/defaults write com.apple.loginwindow TALLogoutSavesState -bool false
+/usr/bin/defaults -currentHost write com.apple.loginwindow TALLogoutSavesState -bool false
+/usr/bin/defaults write com.apple.finder ApplePersistenceIgnoreState -bool true
+/usr/bin/defaults write com.apple.systempreferences ApplePersistenceIgnoreState -bool true
+/usr/bin/pkill -u "$(/usr/bin/id -u)" -x KeyboardSetupAssistant 2>/dev/null || :
+/usr/bin/pkill -u "$(/usr/bin/id -u)" -x 'System Settings' 2>/dev/null || :
+/usr/bin/pkill -u "$(/usr/bin/id -u)" -x Finder 2>/dev/null || :
+/bin/rm -rf '/Users/unixnu/Library/Saved Application State/com.apple.finder.savedState' \
+    '/Users/unixnu/Library/Saved Application State/com.apple.systempreferences.savedState'
+if [ -s /private/var/ngpu/test/share/graphics-comparison ]; then
+    /usr/bin/caffeinate -du -t 900 &
+    /private/var/ngpu/test/bin/gpu-scene --reset-session
+    /bin/sleep 15
+    if [ "$(/bin/cat /private/var/ngpu/test/share/graphics-comparison)" = shader-cache ]; then
+        if [ -d '/System/Library/Extensions/Shader Cache.app' ]; then
+            /usr/bin/open '/System/Library/Extensions/Shader Cache.app'
+        else
+            /usr/bin/open '/Library/GPUBundles/Shader Cache.app'
+        fi
+        /bin/sleep 900
+        exit 0
+    fi
+    if [ "$(/bin/cat /private/var/ngpu/test/share/graphics-comparison)" = view ]; then
+        /bin/echo "inspection start boot=$(/usr/sbin/sysctl -n kern.bootsessionuuid) time=$(/bin/date -u '+%Y-%m-%dT%H:%M:%SZ')"
+        /usr/bin/open 'x-apple.systempreferences:com.apple.systempreferences.GeneralSettings'
+        /bin/sleep 900
+        exit 0
+    fi
+    /private/var/ngpu/test/bin/gpu-scene &
+    animation=$!
+    /bin/echo "comparison start boot=$(/usr/sbin/sysctl -n kern.bootsessionuuid)"
+    rounds=2
+    pane_seconds=20
+    settle_seconds=30
+    if [ -r /private/var/ngpu/test/share/graphics-timing ]; then
+        read -r rounds pane_seconds settle_seconds < /private/var/ngpu/test/share/graphics-timing
+    fi
+    /bin/echo "comparison timing rounds=$rounds pane_seconds=$pane_seconds settle_seconds=$settle_seconds"
+    for round in $(/usr/bin/seq 1 "$rounds"); do
+        for pane in com.apple.systempreferences.GeneralSettings com.apple.Network-Settings.extension com.apple.Displays-Settings.extension com.apple.systempreferences.GeneralSettings; do
+            /bin/echo "comparison round=$round pane=$pane time=$(/bin/date -u '+%Y-%m-%dT%H:%M:%SZ')"
+            /usr/bin/open "x-apple.systempreferences:$pane"
+            /bin/sleep "$pane_seconds"
+        done
+    done
+    /bin/sleep "$settle_seconds"
+    /bin/kill -TERM "$animation" 2>/dev/null || :
+    /bin/echo "comparison complete time=$(/bin/date -u '+%Y-%m-%dT%H:%M:%SZ')"
+    /usr/bin/touch /Users/Shared/unixnu-test/benchmark.done
+    exit 0
+fi
+(
+    /bin/sleep 30
+    tool=/private/var/ngpu/test/bin/icon-probe
+    log=/Users/Shared/unixnu-test/icon-probe.log
+    /bin/echo "icon probe boot=$(/usr/sbin/sysctl -n kern.bootsessionuuid)" > "$log"
+    if [ ! -s /private/var/ngpu/test/share/icon-probe-path ]; then
+        /private/var/ngpu/test/bin/gpu-correctness-probe --all >> "$log" 2>&1 &
+        probe=$!
+        ( /bin/sleep 90; /bin/kill -KILL "$probe" 2>/dev/null ) &
+        alarm=$!
+        wait "$probe"
+        /bin/echo "correctness exit=$?" >> "$log"
+        /bin/kill "$alarm" 2>/dev/null || :
+        replay=/private/var/ngpu/test/bin/renderbox-alpha-probe
+        if [ -x "$replay" ]; then
+            inputs=/private/var/ngpu/test/share/renderbox-alpha
+            "$replay" "$inputs/vertex.air" "$inputs/fragment.air" "$inputs/globals.bin" "$inputs/gradient.bin" >> "$log" 2>&1 &
+            probe=$!
+            ( /bin/sleep 30; /bin/kill -KILL "$probe" 2>/dev/null ) &
+            alarm=$!
+            wait "$probe"
+            /bin/echo "RenderBox alpha replay exit=$?" >> "$log"
+            /bin/kill "$alarm" 2>/dev/null || :
+        fi
+        for mps in 1 0; do
+            CI_ENABLE_MPS="$mps" "$tool" >> "$log" 2>&1 &
+            probe=$!
+            ( /bin/sleep 90; /bin/kill -KILL "$probe" 2>/dev/null ) &
+            alarm=$!
+            wait "$probe"
+            /bin/echo "blur mps=$mps exit=$?" >> "$log"
+            /bin/kill "$alarm" 2>/dev/null || :
+        done
+    fi
+    if [ -s /private/var/ngpu/test/share/icon-probe-path ]; then
+        owner=$(/usr/bin/id -u)
+        /bin/echo "icon service restart old=$(/usr/bin/pgrep -u "$owner" -x iconservicesagent | /usr/bin/tr '\n' ',')" >> "$log"
+        /usr/bin/pkill -KILL -u "$owner" -x iconservicesagent 2>/dev/null || :
+        /bin/sleep 1
+        single=$(/bin/cat /private/var/ngpu/test/share/icon-probe-path)
+        tiling_cost_check=0
+        if [ "$(/bin/cat /private/var/ngpu/test/share/tiling-cost-check 2>/dev/null)" = 1 ]; then
+            tiling_cost_check=1
+        fi
+        if [ "$single" = settings ]; then
+            CI_ENABLE_MPS=0 NATIVE_METAL_TILING_CHECK="$tiling_cost_check" "$tool" --settings-icons /Users/Shared/unixnu-test/icons.png >> "$log" 2>&1 &
+        else
+            CI_ENABLE_MPS=0 NATIVE_METAL_TILING_CHECK="$tiling_cost_check" "$tool" --icon-symbols "$single" /Users/Shared/unixnu-test/icons.png >> "$log" 2>&1 &
+        fi
+    else
+        CI_ENABLE_MPS=0 "$tool" /Users/Shared/unixnu-test/icons.png >> "$log" 2>&1 &
+    fi
+    probe=$!
+    ( /bin/sleep 120; /bin/kill -KILL "$probe" 2>/dev/null ) &
+    alarm=$!
+    wait "$probe"
+    /bin/echo "icons exit=$?" >> "$log"
+    /bin/echo "icon service current=$(/usr/bin/pgrep -u "$(/usr/bin/id -u)" -x iconservicesagent | /usr/bin/tr '\n' ',')" >> "$log"
+    /bin/kill "$alarm" 2>/dev/null || :
+    /usr/bin/open -a 'System Settings'
+) &
+icons=$!
+if [ -s /private/var/ngpu/test/share/icon-probe-path ]; then
+    wait "$icons"
+    exit $?
+fi
+cache=/private/var/tmp/NativeAdrenoMetal.cache/prime.log
+/bin/date -u
+tool=/private/var/ngpu/test
+export VK_LAYER_PATH="$tool/etc/vulkan/explicit_layer.d"
+export VK_DRIVER_FILES="$tool/etc/vulkan/icd.d/turnip.json"
+export DYLD_LIBRARY_PATH="$tool/lib"
+"$tool/bin/gpu-acceptance" --loader "$tool/lib/libvulkan.1.dylib" \
+    --cache /Users/Shared/unixnu-test/gpu-cache --prime-log "$cache" --mode all &
+probe=$!
+(
+    /bin/sleep 180
+    /bin/kill -TERM "$probe" 2>/dev/null
+    /bin/sleep 5
+    /bin/kill -KILL "$probe" 2>/dev/null
+) &
+alarm=$!
+wait "$probe"
+result=$?
+/bin/kill -TERM "$alarm" 2>/dev/null
+if [ "$result" != 0 ]; then
+    /bin/echo "GPU acceptance returned $result"
+    /usr/bin/touch /Users/Shared/unixnu-test/reboot-requested
+    exit "$result"
+fi
+/bin/sleep 15
+/usr/bin/open -a Finder /Users/unixnu
+/bin/sleep 15
+/usr/bin/open -a 'System Settings'
+"$tool/bin/gpu-scene" &
+animation=$!
+/bin/sleep 45
+/usr/sbin/screencapture -x -t png /Users/Shared/unixnu-test/desktop-180.png
+/bin/date -u
+/bin/sleep 90
+/usr/sbin/screencapture -x -t png /Users/Shared/unixnu-test/desktop-270.png
+/bin/date -u
+/usr/bin/touch /Users/Shared/unixnu-test/benchmark.done
+wait "$animation"

@@ -1,1 +1,161 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJIb3N0IEFTYW4vVUJTYW4gdmVyaWZpY2F0aW9uIGZvciBGYWlyUGxheURpYWdFeHBvcnQuaCBhbmQgbWFjT1MgYnVpbHQtaW4gdm1tLWhpZGUgYm9vdC1hcmdzLiIiIgppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgdGVtcGZpbGUKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpST09UID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0KUEFDS0FHRSA9IFJPT1QgLyAncGFja2FnZScKCgpkZWYgbWFpbigpIC0+IE5vbmU6CiAgICB3YXRjaGRvZ19zcmMgPSAoUEFDS0FHRSAvICdCb290V2F0Y2hkb2dQb2xpY3kuYycpLnJlYWRfdGV4dCgpCiAgICBzdGFydCA9IHdhdGNoZG9nX3NyYy5pbmRleCgnY2hhciBQRV9idWlsdGluX2Jvb3RfYXJnc1tdJykKICAgIGVuZCA9IHdhdGNoZG9nX3NyYy5pbmRleCgnc3RhdGljIGNoYXIgcG9saWN5JykKICAgIGJvb3RfYXJnc19kZWNsID0gd2F0Y2hkb2dfc3JjW3N0YXJ0OmVuZF0KCiAgICB3aXRoIHRlbXBmaWxlLlRlbXBvcmFyeURpcmVjdG9yeShwcmVmaXg9J3NoZW5nLWZhaXJwbGF5LWRpYWctJykgYXMgdG1wX3M6CiAgICAgICAgdG1wID0gUGF0aCh0bXBfcykKICAgICAgICBkaWFnX2MgPSB0bXAgLyAnZmFpcnBsYXlfZGlhZ190ZXN0LmMnCiAgICAgICAgZGlhZ19iaW4gPSB0bXAgLyAnZmFpcnBsYXlfZGlhZ190ZXN0JwogICAgICAgIGRpYWdfYy53cml0ZV90ZXh0KHInJycKI2luY2x1ZGUgPGFzc2VydC5oPgojaW5jbHVkZSA8c3RkbGliLmg+CiNpbmNsdWRlIDxzdHJpbmcuaD4KI2luY2x1ZGUgIkZhaXJQbGF5RGlhZ0V4cG9ydC5oIgoKc3RhdGljIGNvbnN0IHN0cnVjdCBzaGVuZ19mYWlycGxheV9kaWFnIGtCdXN5ID0gewogICAgLmFlc19yZWdpc3RlcmVkID0gMSwgLnZtbV9oaWRlX2hpdHMgPSA3LCAuZmFpcnBsYXlfdXNlcyA9IDIsIC5mYWlycGxheV84OWNfdXNlcyA9IDQsIC5ub25jZV91c2VzID0gMSwKICAgIC51bnN1cHBvcnRlZF91c2VzID0gMywgLmxhc3RfdW5zdXBwb3J0ZWRfc2VsZWN0b3IgPSAyMjA5LCAubGFzdF91bnN1cHBvcnRlZF9iaXRzID0gMTI4LAogICAgLmtleV9xdWVyaWVzID0gNDI5NDk2NzI5NXUsIC5yZWZ1c2VkX3F1ZXJpZXMgPSA0Mjk0OTY3Mjk1dSwgLmxhc3RfcmVmdXNlZF9xdWVyeSA9IDB4ZmZmZmZmZmZ1LCAuYmFkX3JlcXVlc3RzID0gNDI5NDk2NzI5NXUsCn07CgpzdGF0aWMgdm9pZCBjaGVja19ib3VuZGVkKGNvbnN0IGNoYXIgKnZtbV9oaWRlLCBzaXplX3QgY2FwKSB7CiAgICBjaGFyICpidWYgPSAoY2hhciAqKW1hbGxvYyhjYXApOwogICAgYXNzZXJ0KGJ1ZiAhPSBOVUxMKTsKICAgIG1lbXNldChidWYsIDB4NWEsIGNhcCk7CiAgICBzaXplX3QgbiA9IHNoZW5nX2ZhaXJwbGF5X2RpYWdfdGV4dCgma0J1c3ksIHZtbV9oaWRlLCBidWYsIGNhcCk7CiAgICBpZiAoY2FwIDwgMikgewogICAgICAgIGFzc2VydChuID09IDApOwogICAgICAgIGlmIChjYXAgPT0gMSkgewogICAgICAgICAgICBhc3NlcnQoYnVmWzBdID09ICdcMCcpOwogICAgICAgIH0KICAgIH0gZWxzZSB7CiAgICAgICAgYXNzZXJ0KG4gPiAwICYmIG4gPCBjYXApOwogICAgICAgIGFzc2VydChzdHJsZW4oYnVmKSA9PSBuKTsKICAgICAgICBhc3NlcnQoYnVmW25dID09ICdcMCcpOwogICAgICAgIGFzc2VydChidWZbbiAtIDFdID09ICdcbicpOwogICAgfQogICAgZnJlZShidWYpOwp9CgppbnQgbWFpbih2b2lkKSB7CiAgICBjaGFyIG91dFtTSEVOR19GQUlSUExBWV9ESUFHX1RFWFRdOwogICAgbWVtc2V0KG91dCwgMHg3Ziwgc2l6ZW9mKG91dCkpOwogICAgY29uc3Qgc3RydWN0IHNoZW5nX2ZhaXJwbGF5X2RpYWcgY291bnRzID0gewogICAgICAgIC5hZXNfcmVnaXN0ZXJlZCA9IDEsIC52bW1faGlkZV9oaXRzID0gMTQsIC5mYWlycGxheV91c2VzID0gMywgLmZhaXJwbGF5Xzg5Y191c2VzID0gNSwgLm5vbmNlX3VzZXMgPSAyLAogICAgICAgIC5rZXlfcXVlcmllcyA9IDksIC5yZWZ1c2VkX3F1ZXJpZXMgPSAyLCAubGFzdF9yZWZ1c2VkX3F1ZXJ5ID0gMHg4YTEsIC5iYWRfcmVxdWVzdHMgPSA2LAogICAgfTsKICAgIHNpemVfdCBuID0gc2hlbmdfZmFpcnBsYXlfZGlhZ190ZXh0KCZjb3VudHMsICJhZGlkLGZhaXJwbGF5ZCxmYWlycGxheWRldmljZWlkZW50aXR5ZCxha2QiLCBvdXQsIHNpemVvZihvdXQpKTsKICAgIC8qIFRoZSBmaWVsZHMgYmVmb3JlIGtleV9xdWVyaWVzIGtlZXAgdGhlaXIgb3JkZXIgYW5kIHNwZWxsaW5nLCBzbyBvbGRlciByZWFkZXJzIHN0aWxsIG1hdGNoLiAqLwogICAgY29uc3QgY2hhciAqZXhwZWN0ZWQgPQogICAgICAgICJhZXNfcmVnaXN0ZXJlZD0xIHZtbV9oaWRlX2hpdHM9MTQgZmFpcnBsYXlfMHg4OTlfdXNlcz0zIGZhaXJwbGF5XzB4ODljX3VzZXM9NSAiCiAgICAgICAgIm5vbmNlXzB4OGE0X3VzZXM9MiB1bnN1cHBvcnRlZF91c2VzPTAgbGFzdF91bnN1cHBvcnRlZF9zZWxlY3Rvcj0weDAgbGFzdF91bnN1cHBvcnRlZF9iaXRzPTAgIgogICAgICAgICJrZXlfcXVlcmllcz05IHJlZnVzZWRfcXVlcmllcz0yIGxhc3RfcmVmdXNlZF9xdWVyeT0weDhhMSBiYWRfcmVxdWVzdHM9NiAiCiAgICAgICAgInZtbV9oaWRlPWFkaWQsZmFpcnBsYXlkLGZhaXJwbGF5ZGV2aWNlaWRlbnRpdHlkLGFrZFxuIjsKICAgIGFzc2VydChuID09IHN0cmxlbihleHBlY3RlZCkpOwogICAgYXNzZXJ0KHN0cmNtcChvdXQsIGV4cGVjdGVkKSA9PSAwKTsKCiAgICAvKiBFbXB0eSBhbmQgTlVMTCB2bW1faGlkZSBmYWxsIGJhY2sgdG8gIm5vbmUiOyAyMjA5IGZvcm1hdHMgYXMgMHg4YTEuICovCiAgICBjb25zdCBzdHJ1Y3Qgc2hlbmdfZmFpcnBsYXlfZGlhZyByZWZ1c2VkID0gewogICAgICAgIC5hZXNfcmVnaXN0ZXJlZCA9IDEsIC5ub25jZV91c2VzID0gNCwgLnVuc3VwcG9ydGVkX3VzZXMgPSAxLCAubGFzdF91bnN1cHBvcnRlZF9zZWxlY3RvciA9IDIyMDksIC5sYXN0X3Vuc3VwcG9ydGVkX2JpdHMgPSAyNTYsCiAgICB9OwogICAgbiA9IHNoZW5nX2ZhaXJwbGF5X2RpYWdfdGV4dCgmcmVmdXNlZCwgIiIsIG91dCwgc2l6ZW9mKG91dCkpOwogICAgYXNzZXJ0KG4gPT0gc3RybGVuKG91dCkpOwogICAgYXNzZXJ0KHN0cnN0cihvdXQsICJsYXN0X3Vuc3VwcG9ydGVkX3NlbGVjdG9yPTB4OGExIGxhc3RfdW5zdXBwb3J0ZWRfYml0cz0yNTYgIikgIT0gTlVMTCk7CiAgICBhc3NlcnQoc3Ryc3RyKG91dCwgImtleV9xdWVyaWVzPTAgcmVmdXNlZF9xdWVyaWVzPTAgbGFzdF9yZWZ1c2VkX3F1ZXJ5PTB4MCBiYWRfcmVxdWVzdHM9MCAiKSAhPSBOVUxMKTsKICAgIGFzc2VydChzdHJzdHIob3V0LCAidm1tX2hpZGU9bm9uZVxuIikgIT0gTlVMTCk7CgogICAgLyogTm8gY291bnRlcnMgYXQgYWxsICh0aGUgcHJvdmlkZXIgaXMgbWlzc2luZykgcmVhZHMgYXMgemVyb3MuICovCiAgICBuID0gc2hlbmdfZmFpcnBsYXlfZGlhZ190ZXh0KE5VTEwsIE5VTEwsIG91dCwgc2l6ZW9mKG91dCkpOwogICAgYXNzZXJ0KG4gPT0gc3RybGVuKG91dCkpOwogICAgYXNzZXJ0KHN0cnN0cihvdXQsICJhZXNfcmVnaXN0ZXJlZD0wICIpID09IG91dCk7CiAgICBhc3NlcnQoc3Ryc3RyKG91dCwgIiBiYWRfcmVxdWVzdHM9MCB2bW1faGlkZT1ub25lXG4iKSAhPSBOVUxMKTsKCiAgICAvKiBUaGUgd2lkZXN0IGNvdW50ZXJzIHdpdGggdGhlIGxvbmdlc3Qgdm1tLWhpZGUgdGhlIGtlcm5lbCByZWFkcyAoMjU1IGJ5dGVzKSBmaXQgd2hvbGUuICovCiAgICBjaGFyIGxvbmcyNTVbMjU2XTsKICAgIG1lbXNldChsb25nMjU1LCAnaCcsIDI1NSk7CiAgICBsb25nMjU1WzI1NV0gPSAnXDAnOwogICAgbiA9IHNoZW5nX2ZhaXJwbGF5X2RpYWdfdGV4dCgma0J1c3ksIGxvbmcyNTUsIG91dCwgc2l6ZW9mKG91dCkpOwogICAgYXNzZXJ0KG4gPT0gc3RybGVuKG91dCkpOwogICAgYXNzZXJ0KHN0cnN0cihvdXQsIGxvbmcyNTUpICE9IE5VTEwgJiYgb3V0W24gLSAxXSA9PSAnXG4nKTsKCiAgICAvKiAzMDAtYnl0ZSBhbmQgNDgwLWJ5dGUgbG9uZyBzdHJpbmdzIGFjcm9zcyB0aWdodCBhbmQgZnVsbCBjYXBhY2l0aWVzLiAqLwogICAgY2hhciBsb25nMzAwWzMwMV07CiAgICBtZW1zZXQobG9uZzMwMCwgJ2EnLCAzMDApOwogICAgbG9uZzMwMFszMDBdID0gJ1wwJzsKICAgIGNoZWNrX2JvdW5kZWQobG9uZzMwMCwgMTI4KTsKICAgIGNoZWNrX2JvdW5kZWQobG9uZzMwMCwgU0hFTkdfRkFJUlBMQVlfRElBR19URVhUKTsKCiAgICBjaGFyIGxvbmc0ODBbNDgxXTsKICAgIG1lbXNldChsb25nNDgwLCAnYicsIDQ4MCk7CiAgICBsb25nNDgwWzQ4MF0gPSAnXDAnOwogICAgY2hlY2tfYm91bmRlZChsb25nNDgwLCBTSEVOR19GQUlSUExBWV9ESUFHX1RFWFQpOwogICAgY2hlY2tfYm91bmRlZChsb25nNDgwLCA2NCk7CiAgICBjaGVja19ib3VuZGVkKGxvbmc0ODAsIDIpOwogICAgY2hlY2tfYm91bmRlZChsb25nNDgwLCAxKTsKICAgIGNvbnN0IHN0cnVjdCBzaGVuZ19mYWlycGxheV9kaWFnIG9uZSA9IHsuYWVzX3JlZ2lzdGVyZWQgPSAxLCAudm1tX2hpZGVfaGl0cyA9IDEsIC5mYWlycGxheV91c2VzID0gMSwgLmZhaXJwbGF5Xzg5Y191c2VzID0gMSwgLm5vbmNlX3VzZXMgPSAxfTsKICAgIGFzc2VydChzaGVuZ19mYWlycGxheV9kaWFnX3RleHQoJm9uZSwgImFrZCIsIE5VTEwsIDY0KSA9PSAwKTsKICAgIHJldHVybiAwOwp9CicnJykKICAgICAgICBzdWJwcm9jZXNzLnJ1bigKICAgICAgICAgICAgWydjbGFuZycsICctc3RkPWMxMScsICctV2FsbCcsICctV2V4dHJhJywgJy1XZXJyb3InLCAnLU8xJywgJy1nJywKICAgICAgICAgICAgICctZnNhbml0aXplPWFkZHJlc3MsdW5kZWZpbmVkJywgJy1JJywgc3RyKFBBQ0tBR0UpLAogICAgICAgICAgICAgc3RyKGRpYWdfYyksICctbycsIHN0cihkaWFnX2JpbildLAogICAgICAgICAgICBjaGVjaz1UcnVlLCB0aW1lb3V0PTQ1LAogICAgICAgICkKICAgICAgICBzdWJwcm9jZXNzLnJ1bihbc3RyKGRpYWdfYmluKV0sIGNoZWNrPVRydWUsIHRpbWVvdXQ9MTUpCgogICAgICAgIGZvciBvc3hfZmxhZyBpbiAoMSwgMCk6CiAgICAgICAgICAgIGJhX2MgPSB0bXAgLyBmJ2Jvb3RfYXJnc197b3N4X2ZsYWd9LmMnCiAgICAgICAgICAgIGJhX2JpbiA9IHRtcCAvIGYnYm9vdF9hcmdzX3tvc3hfZmxhZ30nCiAgICAgICAgICAgIGJhX2Mud3JpdGVfdGV4dCgKICAgICAgICAgICAgICAgICcjaW5jbHVkZSA8YXNzZXJ0Lmg+XG4jaW5jbHVkZSA8c3RyaW5nLmg+XG4nCiAgICAgICAgICAgICAgICArIGJvb3RfYXJnc19kZWNsICsgcicnJwppbnQgbWFpbih2b2lkKSB7CiAgICAvKiBSZXBvcnRNZW1vcnlFeGNlcHRpb24gd3JpdGVzIGEgZGlhZ25vc3RpYyBmb3IgZXZlcnkgYWR2aXNvcnkgbWVtb3J5LWxpbWl0IGNyb3NzaW5nIChjZDQzOiA2MiUgQ1BVKTsgb2ZmIG9uIGJvdGggT1Nlcy4KICAgICAqIG1hY09TIGxlYXZlcyBjYW1lcmFjYXB0dXJlZCBlbmFibGVkIGZvciB0aGUgcHVyZS1rZXJuZWwgVmlydHVhbCBVVkMgMS4xIGNhbWVyYSBzdGFjay4gKi8KI2lmIFhOVV9UQVJHRVRfT1NfT1NYCiAgICBhc3NlcnQoc3Ryc3RyKFBFX2J1aWx0aW5fYm9vdF9hcmdzLCAiIGRpc2FibGUtam9icz1jb20uYXBwbGUuUmVwb3J0TWVtb3J5RXhjZXB0aW9uICIpICE9IE5VTEwpOwogICAgYXNzZXJ0KHN0cnN0cihQRV9idWlsdGluX2Jvb3RfYXJncywgImNhbWVyYWNhcHR1cmVkIikgPT0gTlVMTCk7CiAgICBhc3NlcnQoc3Ryc3RyKG1hY29zX2Rpc2FibGVkX2pvYnMsICJjb20uYXBwbGUuUmVwb3J0TWVtb3J5RXhjZXB0aW9uIikgIT0gTlVMTCk7CiAgICBhc3NlcnQoc3Ryc3RyKG1hY29zX2Rpc2FibGVkX2pvYnMsICJjYW1lcmFjYXB0dXJlZCIpID09IE5VTEwpOwogICAgY29uc3QgY2hhciAqdmggPSBzdHJzdHIoUEVfYnVpbHRpbl9ib290X2FyZ3MsICIgdm1tLWhpZGU9YWRpZCxmYWlycGxheWQsZmFpcnBsYXlkZXZpY2VpZGVudGl0eWQsYWtkLGNvcmVicmlnaHRuZXNzZCxhcHNkLGlkZW50aXR5c2VydmljZXNkLGltYWdlbnQsQWlyUGxheVhQQ0hlbHBlcixBaXJQbGF5VUlBZ2VudCxzaGFyaW5nZCxyYXBwb3J0ZCIpOwogICAgYXNzZXJ0KHZoICE9IE5VTEwpOwogICAgY29uc3QgY2hhciAqdmhfdmFsID0gdmggKyBzdHJsZW4oIiB2bW0taGlkZT0iKTsKICAgIGNvbnN0IGNoYXIgKnZoX2VuZCA9IHN0cmNocih2aF92YWwsICcgJyk7CiAgICBzaXplX3QgdmhfbGVuID0gdmhfZW5kID8gKHNpemVfdCkodmhfZW5kIC0gdmhfdmFsKSA6IHN0cmxlbih2aF92YWwpOwogICAgYXNzZXJ0KHZoX2xlbiA+IDAgJiYgdmhfbGVuIDwgMjU2KTsKICAgIGFzc2VydChzdHJzdHIoUEVfYnVpbHRpbl9ib290X2FyZ3MsICJNdXNpYyIpID09IE5VTEwpOwogICAgYXNzZXJ0KHNpemVvZihQRV9idWlsdGluX2Jvb3RfYXJncykgPCAxMDI0KTsKI2Vsc2UKICAgIGFzc2VydChzdHJzdHIoUEVfYnVpbHRpbl9ib290X2FyZ3MsICIgZGlzYWJsZS1qb2JzPWNvbS5hcHBsZS5jYW1lcmFjYXB0dXJlZCxjb20uYXBwbGUuUmVwb3J0TWVtb3J5RXhjZXB0aW9uICIpICE9IE5VTEwpOwogICAgYXNzZXJ0KHN0cnN0cihQRV9idWlsdGluX2Jvb3RfYXJncywgInZtbS1oaWRlIikgPT0gTlVMTCk7CiNlbmRpZgogICAgcmV0dXJuIDA7Cn0KJycnKQogICAgICAgICAgICBzdWJwcm9jZXNzLnJ1bigKICAgICAgICAgICAgICAgIFsnY2xhbmcnLCAnLXN0ZD1jMTEnLCAnLVdhbGwnLCAnLVdleHRyYScsICctV2Vycm9yJywgJy1PMScsICctZycsCiAgICAgICAgICAgICAgICAgJy1mc2FuaXRpemU9YWRkcmVzcyx1bmRlZmluZWQnLCBmJy1EWE5VX1RBUkdFVF9PU19PU1g9e29zeF9mbGFnfScsCiAgICAgICAgICAgICAgICAgc3RyKGJhX2MpLCAnLW8nLCBzdHIoYmFfYmluKV0sCiAgICAgICAgICAgICAgICBjaGVjaz1UcnVlLCB0aW1lb3V0PTQ1LAogICAgICAgICAgICApCiAgICAgICAgICAgIHN1YnByb2Nlc3MucnVuKFtzdHIoYmFfYmluKV0sIGNoZWNrPVRydWUsIHRpbWVvdXQ9MTUpCgogICAgcHJpbnQoJ1BBU1M6IEZhaXJQbGF5RGlhZ0V4cG9ydC5oIGZvcm1hdHRpbmcgKHdpdGggcXVlc3Rpb24gYW5kIG1hbGZvcm1lZC1yZXF1ZXN0IGNvdW50ZXJzKSwgdHJ1bmNhdGlvbiBib3VuZHMgYW5kIG1hY09TIFBFX2J1aWx0aW5fYm9vdF9hcmdzIHZtbS1oaWRlIHBvbGljeScpCgoKaWYgX19uYW1lX18gPT0gJ19fbWFpbl9fJzoKICAgIG1haW4oKQo=
+#!/usr/bin/env python3
+"""Host ASan/UBSan verification for FairPlayDiagExport.h and macOS built-in vmm-hide boot-args."""
+import subprocess
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+PACKAGE = ROOT / 'package'
+
+
+def main() -> None:
+    watchdog_src = (PACKAGE / 'BootWatchdogPolicy.c').read_text()
+    start = watchdog_src.index('char PE_builtin_boot_args[]')
+    end = watchdog_src.index('static char policy')
+    boot_args_decl = watchdog_src[start:end]
+
+    with tempfile.TemporaryDirectory(prefix='sheng-fairplay-diag-') as tmp_s:
+        tmp = Path(tmp_s)
+        diag_c = tmp / 'fairplay_diag_test.c'
+        diag_bin = tmp / 'fairplay_diag_test'
+        diag_c.write_text(r'''
+#include <assert.h>
+#include <stdlib.h>
+#include <string.h>
+#include "FairPlayDiagExport.h"
+
+static const struct sheng_fairplay_diag kBusy = {
+    .aes_registered = 1, .vmm_hide_hits = 7, .fairplay_uses = 2, .fairplay_89c_uses = 4, .nonce_uses = 1,
+    .unsupported_uses = 3, .last_unsupported_selector = 2209, .last_unsupported_bits = 128,
+    .key_queries = 4294967295u, .refused_queries = 4294967295u, .last_refused_query = 0xffffffffu, .bad_requests = 4294967295u,
+};
+
+static void check_bounded(const char *vmm_hide, size_t cap) {
+    char *buf = (char *)malloc(cap);
+    assert(buf != NULL);
+    memset(buf, 0x5a, cap);
+    size_t n = sheng_fairplay_diag_text(&kBusy, vmm_hide, buf, cap);
+    if (cap < 2) {
+        assert(n == 0);
+        if (cap == 1) {
+            assert(buf[0] == '\0');
+        }
+    } else {
+        assert(n > 0 && n < cap);
+        assert(strlen(buf) == n);
+        assert(buf[n] == '\0');
+        assert(buf[n - 1] == '\n');
+    }
+    free(buf);
+}
+
+int main(void) {
+    char out[SHENG_FAIRPLAY_DIAG_TEXT];
+    memset(out, 0x7f, sizeof(out));
+    const struct sheng_fairplay_diag counts = {
+        .aes_registered = 1, .vmm_hide_hits = 14, .fairplay_uses = 3, .fairplay_89c_uses = 5, .nonce_uses = 2,
+        .key_queries = 9, .refused_queries = 2, .last_refused_query = 0x8a1, .bad_requests = 6,
+    };
+    size_t n = sheng_fairplay_diag_text(&counts, "adid,fairplayd,fairplaydeviceidentityd,akd", out, sizeof(out));
+    /* The fields before key_queries keep their order and spelling, so older readers still match. */
+    const char *expected =
+        "aes_registered=1 vmm_hide_hits=14 fairplay_0x899_uses=3 fairplay_0x89c_uses=5 "
+        "nonce_0x8a4_uses=2 unsupported_uses=0 last_unsupported_selector=0x0 last_unsupported_bits=0 "
+        "key_queries=9 refused_queries=2 last_refused_query=0x8a1 bad_requests=6 "
+        "vmm_hide=adid,fairplayd,fairplaydeviceidentityd,akd\n";
+    assert(n == strlen(expected));
+    assert(strcmp(out, expected) == 0);
+
+    /* Empty and NULL vmm_hide fall back to "none"; 2209 formats as 0x8a1. */
+    const struct sheng_fairplay_diag refused = {
+        .aes_registered = 1, .nonce_uses = 4, .unsupported_uses = 1, .last_unsupported_selector = 2209, .last_unsupported_bits = 256,
+    };
+    n = sheng_fairplay_diag_text(&refused, "", out, sizeof(out));
+    assert(n == strlen(out));
+    assert(strstr(out, "last_unsupported_selector=0x8a1 last_unsupported_bits=256 ") != NULL);
+    assert(strstr(out, "key_queries=0 refused_queries=0 last_refused_query=0x0 bad_requests=0 ") != NULL);
+    assert(strstr(out, "vmm_hide=none\n") != NULL);
+
+    /* No counters at all (the provider is missing) reads as zeros. */
+    n = sheng_fairplay_diag_text(NULL, NULL, out, sizeof(out));
+    assert(n == strlen(out));
+    assert(strstr(out, "aes_registered=0 ") == out);
+    assert(strstr(out, " bad_requests=0 vmm_hide=none\n") != NULL);
+
+    /* The widest counters with the longest vmm-hide the kernel reads (255 bytes) fit whole. */
+    char long255[256];
+    memset(long255, 'h', 255);
+    long255[255] = '\0';
+    n = sheng_fairplay_diag_text(&kBusy, long255, out, sizeof(out));
+    assert(n == strlen(out));
+    assert(strstr(out, long255) != NULL && out[n - 1] == '\n');
+
+    /* 300-byte and 480-byte long strings across tight and full capacities. */
+    char long300[301];
+    memset(long300, 'a', 300);
+    long300[300] = '\0';
+    check_bounded(long300, 128);
+    check_bounded(long300, SHENG_FAIRPLAY_DIAG_TEXT);
+
+    char long480[481];
+    memset(long480, 'b', 480);
+    long480[480] = '\0';
+    check_bounded(long480, SHENG_FAIRPLAY_DIAG_TEXT);
+    check_bounded(long480, 64);
+    check_bounded(long480, 2);
+    check_bounded(long480, 1);
+    const struct sheng_fairplay_diag one = {.aes_registered = 1, .vmm_hide_hits = 1, .fairplay_uses = 1, .fairplay_89c_uses = 1, .nonce_uses = 1};
+    assert(sheng_fairplay_diag_text(&one, "akd", NULL, 64) == 0);
+    return 0;
+}
+''')
+        subprocess.run(
+            ['clang', '-std=c11', '-Wall', '-Wextra', '-Werror', '-O1', '-g',
+             '-fsanitize=address,undefined', '-I', str(PACKAGE),
+             str(diag_c), '-o', str(diag_bin)],
+            check=True, timeout=45,
+        )
+        subprocess.run([str(diag_bin)], check=True, timeout=15)
+
+        for osx_flag in (1, 0):
+            ba_c = tmp / f'boot_args_{osx_flag}.c'
+            ba_bin = tmp / f'boot_args_{osx_flag}'
+            ba_c.write_text(
+                '#include <assert.h>\n#include <string.h>\n'
+                + boot_args_decl + r'''
+int main(void) {
+    /* ReportMemoryException writes a diagnostic for every advisory memory-limit crossing (cd43: 62% CPU); off on both OSes.
+     * macOS leaves cameracaptured enabled for the pure-kernel Virtual UVC 1.1 camera stack. */
+#if XNU_TARGET_OS_OSX
+    assert(strstr(PE_builtin_boot_args, " disable-jobs=com.apple.ReportMemoryException ") != NULL);
+    assert(strstr(PE_builtin_boot_args, "cameracaptured") == NULL);
+    assert(strstr(macos_disabled_jobs, "com.apple.ReportMemoryException") != NULL);
+    assert(strstr(macos_disabled_jobs, "cameracaptured") == NULL);
+    const char *vh = strstr(PE_builtin_boot_args, " vmm-hide=adid,fairplayd,fairplaydeviceidentityd,akd,corebrightnessd,apsd,identityservicesd,imagent,AirPlayXPCHelper,AirPlayUIAgent,sharingd,rapportd");
+    assert(vh != NULL);
+    const char *vh_val = vh + strlen(" vmm-hide=");
+    const char *vh_end = strchr(vh_val, ' ');
+    size_t vh_len = vh_end ? (size_t)(vh_end - vh_val) : strlen(vh_val);
+    assert(vh_len > 0 && vh_len < 256);
+    assert(strstr(PE_builtin_boot_args, "Music") == NULL);
+    assert(sizeof(PE_builtin_boot_args) < 1024);
+#else
+    assert(strstr(PE_builtin_boot_args, " disable-jobs=com.apple.cameracaptured,com.apple.ReportMemoryException ") != NULL);
+    assert(strstr(PE_builtin_boot_args, "vmm-hide") == NULL);
+#endif
+    return 0;
+}
+''')
+            subprocess.run(
+                ['clang', '-std=c11', '-Wall', '-Wextra', '-Werror', '-O1', '-g',
+                 '-fsanitize=address,undefined', f'-DXNU_TARGET_OS_OSX={osx_flag}',
+                 str(ba_c), '-o', str(ba_bin)],
+                check=True, timeout=45,
+            )
+            subprocess.run([str(ba_bin)], check=True, timeout=15)
+
+    print('PASS: FairPlayDiagExport.h formatting (with question and malformed-request counters), truncation bounds and macOS PE_builtin_boot_args vmm-hide policy')
+
+
+if __name__ == '__main__':
+    main()

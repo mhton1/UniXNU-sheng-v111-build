@@ -1,1 +1,46 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KI2luY2x1ZGUgPHN5cy9wYXJhbS5oPgojaW5jbHVkZSA8c3lzL3N5c3RtLmg+CiNpbmNsdWRlIDxzeXMvcHJvYy5oPgojaW5jbHVkZSA8c3lzL3Zub2RlLmg+CiNpbmNsdWRlIDxzeXMvdWlvLmg+CiNpbmNsdWRlIDxzeXMvZmNudGwuaD4KI2luY2x1ZGUgPHN5cy9rYXV0aC5oPgojaW5jbHVkZSA8SU9LaXQvSU9MaWIuaD4KI2luY2x1ZGUgIldpZmlGaXJtd2FyZS5oIgoKLyogU2V0IGJ5IHRoZSBmaXJzdCBvdmVybGF5IG1vdW50LCBhZnRlciBldmVyeSBEYXRhIGFkZG9uIGZpbGUgaXMgaW5zdGFsbGVkLiAqLwpleHRlcm4gdm9sYXRpbGUgaW50IG5hdGl2ZV9ncHVfYWRkb25fc3RhZ2U7CgovKiBDYWxsZWQgb24gdGhlIHdpcmVsZXNzIHdvcmtlciBhZnRlciB0aGUgRGF0YSBhZGRvbiBiZWNvbWVzIGF2YWlsYWJsZS4KICogU3VjY2Vzc2Z1bCBvd25lcnNoaXAgaXMgdHJhbnNmZXJyZWQgdG8gaXRzIGJvb3QtbGlmZXRpbWUgZmlybXdhcmUgY2FjaGUuICovCmludCBzaGVuZ193aWZpX2Zpcm13YXJlX3JlYWQoY29uc3QgY2hhciAqbmFtZSwgdWludDhfdCAqKmRhdGEsIHNpemVfdCAqc2l6ZSkgewogICpkYXRhID0gTlVMTDsgKnNpemUgPSAwOwogIC8qIGpvaW4udHh0OiB0aGUgdW5hdHRlbmRlZC10ZXN0IG5ldHdvcmsgZmlsZSwgcHJlc2VudCBvbmx5IGluIGEgYnVpbGQgbWFkZSB3aXRoIFVOSVhOVV9XSUZJX0pPSU4gYW5kIHJlYWQgb25seSB3aXRoIHdpZmktYWo9MS4gKi8KICBpZiAoc3RyY21wKG5hbWUsICJhbXNzLmJpbiIpICYmIHN0cmNtcChuYW1lLCAiYW1zczIuYmluIikgJiYKICAgICAgc3RyY21wKG5hbWUsICJtMy5iaW4iKSAmJiBzdHJjbXAobmFtZSwgImJvYXJkLTIuYmluIikgJiYKICAgICAgc3RyY21wKG5hbWUsICJib2FyZC5iaW4iKSAmJiBzdHJjbXAobmFtZSwgImpvaW4udHh0IikpIHJldHVybiBFTk9FTlQ7CiAgaWYgKG5hdGl2ZV9ncHVfYWRkb25fc3RhZ2UgPCAxKSByZXR1cm4gRUFHQUlOOwogIGNoYXIgcGF0aFsxNjBdOyBzbnByaW50ZihwYXRoLCBzaXplb2YocGF0aCksICIlcy8lcyIsIFNIRU5HX1dJRklfRklSTVdBUkVfUk9PVCwgbmFtZSk7CiAgdmZzX2NvbnRleHRfdCBjdHggPSB2ZnNfY29udGV4dF9rZXJuZWwoKTsgdm5vZGVfdCB2cCA9IE5VTEw7CiAgaW50IGVycm9yID0gdm5vZGVfb3BlbihwYXRoLCBGUkVBRCwgMCwgMCwgJnZwLCBjdHgpOwogIHVpbnQ4X3QgKmJ1ZmZlciA9IE5VTEw7IHNpemVfdCBsZW5ndGggPSAwOwogIGlmICghZXJyb3IpIHsKICAgIHN0cnVjdCB2bm9kZV9hdHRyIHZhOyBWQVRUUl9JTklUKCZ2YSk7IFZBVFRSX1dBTlRFRCgmdmEsIHZhX2RhdGFfc2l6ZSk7CiAgICBlcnJvciA9IHZub2RlX2dldGF0dHIodnAsICZ2YSwgY3R4KTsKICAgIGlmICghZXJyb3IgJiYgKHZub2RlX3Z0eXBlKHZwKSAhPSBWUkVHIHx8ICF2YS52YV9kYXRhX3NpemUgfHwgdmEudmFfZGF0YV9zaXplID4gMzJ1ICogMTAyNCAqIDEwMjQpKSBlcnJvciA9IEVJTlZBTDsKICAgIGlmICghZXJyb3IpIHsKICAgICAgbGVuZ3RoID0gKHNpemVfdCl2YS52YV9kYXRhX3NpemU7IGJ1ZmZlciA9IElPTWFsbG9jRGF0YShsZW5ndGgpOwogICAgICBpZiAoIWJ1ZmZlcikgZXJyb3IgPSBFTk9NRU07CiAgICAgIGVsc2UgewogICAgICAgIGludCByZXNpZCA9IDA7CiAgICAgICAgZXJyb3IgPSB2bl9yZHdyKFVJT19SRUFELCB2cCwgKGNhZGRyX3QpYnVmZmVyLCAoaW50KWxlbmd0aCwgMCwgVUlPX1NZU1NQQUNFLAogICAgICAgICAgICBJT19OT0FVVEgsIHZmc19jb250ZXh0X3VjcmVkKGN0eCksICZyZXNpZCwgdmZzX2NvbnRleHRfcHJvYyhjdHgpKTsKICAgICAgICBpZiAoIWVycm9yICYmIHJlc2lkKSBlcnJvciA9IEVJTzsKICAgICAgfQogICAgfQogIH0KICBpZiAodnApIHZub2RlX2Nsb3NlKHZwLCBGUkVBRCwgY3R4KTsKICBpZiAoZXJyb3IpIHsgaWYgKGJ1ZmZlcikgSU9GcmVlRGF0YShidWZmZXIsIGxlbmd0aCk7IHJldHVybiBlcnJvcjsgfQogICpkYXRhID0gYnVmZmVyOyAqc2l6ZSA9IGxlbmd0aDsgcmV0dXJuIDA7Cn0K
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+#include <sys/param.h>
+#include <sys/systm.h>
+#include <sys/proc.h>
+#include <sys/vnode.h>
+#include <sys/uio.h>
+#include <sys/fcntl.h>
+#include <sys/kauth.h>
+#include <IOKit/IOLib.h>
+#include "WifiFirmware.h"
+
+/* Set by the first overlay mount, after every Data addon file is installed. */
+extern volatile int native_gpu_addon_stage;
+
+/* Called on the wireless worker after the Data addon becomes available.
+ * Successful ownership is transferred to its boot-lifetime firmware cache. */
+int sheng_wifi_firmware_read(const char *name, uint8_t **data, size_t *size) {
+  *data = NULL; *size = 0;
+  /* join.txt: the unattended-test network file, present only in a build made with UNIXNU_WIFI_JOIN and read only with wifi-aj=1. */
+  if (strcmp(name, "amss.bin") && strcmp(name, "amss2.bin") &&
+      strcmp(name, "m3.bin") && strcmp(name, "board-2.bin") &&
+      strcmp(name, "board.bin") && strcmp(name, "join.txt")) return ENOENT;
+  if (native_gpu_addon_stage < 1) return EAGAIN;
+  char path[160]; snprintf(path, sizeof(path), "%s/%s", SHENG_WIFI_FIRMWARE_ROOT, name);
+  vfs_context_t ctx = vfs_context_kernel(); vnode_t vp = NULL;
+  int error = vnode_open(path, FREAD, 0, 0, &vp, ctx);
+  uint8_t *buffer = NULL; size_t length = 0;
+  if (!error) {
+    struct vnode_attr va; VATTR_INIT(&va); VATTR_WANTED(&va, va_data_size);
+    error = vnode_getattr(vp, &va, ctx);
+    if (!error && (vnode_vtype(vp) != VREG || !va.va_data_size || va.va_data_size > 32u * 1024 * 1024)) error = EINVAL;
+    if (!error) {
+      length = (size_t)va.va_data_size; buffer = IOMallocData(length);
+      if (!buffer) error = ENOMEM;
+      else {
+        int resid = 0;
+        error = vn_rdwr(UIO_READ, vp, (caddr_t)buffer, (int)length, 0, UIO_SYSSPACE,
+            IO_NOAUTH, vfs_context_ucred(ctx), &resid, vfs_context_proc(ctx));
+        if (!error && resid) error = EIO;
+      }
+    }
+  }
+  if (vp) vnode_close(vp, FREAD, ctx);
+  if (error) { if (buffer) IOFreeData(buffer, length); return error; }
+  *data = buffer; *size = length; return 0;
+}

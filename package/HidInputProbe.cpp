@@ -1,1 +1,323 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gRGVmYXVsdC1vZmYgb3JpZ2luYWwgSElEIG9ic2VydmF0aW9uOyBhIHNlcGFyYXRlIGV4cGxpY2l0IGdhdGUgc3RhcnRzIGFuCi8vIG93bmVkIG9mZmxpbmUgaW5wdXQgc291cmNlLiBObyBlbnRpdGxlbWVudCBvciBvcmlnaW5hbCBwcm92aWRlciBpcyByZXBsYWNlZC4KI2luY2x1ZGUgPElPS2l0L0lPU2VydmljZS5oPgojaW5jbHVkZSA8SU9LaXQvSU9MaWIuaD4KI2luY2x1ZGUgPGxpYmtlcm4vYysrL09TTWV0YUNsYXNzLmg+CiNpbmNsdWRlIDxsaWJrZXJuL2MrKy9PU1N5bWJvbC5oPgojaW5jbHVkZSA8bGlia2Vybi9jKysvT1NJdGVyYXRvci5oPgojaW5jbHVkZSA8bGlia2Vybi9jKysvT1NOdW1iZXIuaD4KI2luY2x1ZGUgPGxpYmtlcm4vYysrL09TS2V4dC5oPgojaW5jbHVkZSA8a2Vybi90aHJlYWQuaD4KI2luY2x1ZGUgPHBleHBlcnQvcGV4cGVydC5oPgojaW5jbHVkZSA8bWFjaC9rbW9kLmg+CiNpbmNsdWRlIDxtYWNoL21hY2hfdGltZS5oPgojaW5jbHVkZSA8a2Vybi9jbG9jay5oPgojaWYgZGVmaW5lZChYTlVfVEFSR0VUX09TX09TWCkgJiYgWE5VX1RBUkdFVF9PU19PU1gKI2luY2x1ZGUgPElPS2l0L3B3cl9tZ3QvUm9vdERvbWFpbi5oPgojZW5kaWYKZXh0ZXJuIGttb2RfaW5mb190IGdfa2VybmVsX2ttb2RfaW5mbzsKZXh0ZXJuICJDIiB2b2lkIG5hdGl2ZV9oaWRfc3RhdGljX2luaXQodm9pZCkgX19hc21fXygiX19HTE9CQUxfX3N1Yl9JX05hdGl2ZUhpZElucHV0LmNwcCIpOwpleHRlcm4gIkMiIElPU2VydmljZSAqbmF0aXZlX2hpZF9pbnB1dF9hbGxvY2F0ZSh2b2lkKTsKZXh0ZXJuICJDIiBJT1NlcnZpY2UgKm5hdGl2ZV9oaWRfdG91Y2hfYWxsb2NhdGUodm9pZCk7CmV4dGVybiAiQyIgSU9TZXJ2aWNlICpuYXRpdmVfaGlkX3Bvd2VyX2tleV9hbGxvY2F0ZSh2b2lkKSBfX2F0dHJpYnV0ZV9fKCh3ZWFrX2ltcG9ydCkpOwojaWYgZGVmaW5lZChYTlVfVEFSR0VUX09TX09TWCkgJiYgWE5VX1RBUkdFVF9PU19PU1gKZXh0ZXJuICJDIiB2b2lkIHNoZW5nX2Fsc19oaWRfc3RhdGljX2luaXQodm9pZCkgX19hc21fXygiX19HTE9CQUxfX3N1Yl9JX1NoZW5nQWxzSGlkU2VydmljZS5jcHAiKSBfX2F0dHJpYnV0ZV9fKCh3ZWFrX2ltcG9ydCkpOwpleHRlcm4gIkMiIElPU2VydmljZSAqc2hlbmdfYWxzX2hpZF9hbGxvY2F0ZSh2b2lkKSBfX2F0dHJpYnV0ZV9fKCh3ZWFrX2ltcG9ydCkpOwojZW5kaWYKZXh0ZXJuICJDIiB7CmV4dGVybiBrZXJuX3JldHVybl90IE9TS2V4dExvYWRLZXh0V2l0aElkZW50aWZpZXIoY29uc3QgY2hhciAqKTsKdm9sYXRpbGUgdWludDMyX3QgbmF0aXZlX2hpZF9zdGFnZSxuYXRpdmVfaGlkX3Jlc291cmNlX2ZvdW5kOwp2b2xhdGlsZSBpbnQgbmF0aXZlX2hpZF9sb2FkX3N0YXR1cz0tMTsKdm9sYXRpbGUgaW50IG5hdGl2ZV9oaWRfbWF0Y2hpbmdfbG9hZF9zdGF0dXM9LTE7CnZvbGF0aWxlIHVpbnQzMl90IG5hdGl2ZV9oaWRfY2xhc3Nfc2l6ZXNbNV07CnZvbGF0aWxlIGludCBuYXRpdmVfaGlkX2lucHV0X21ldGFfc3RhdHVzPS0xOwp2b2xhdGlsZSB1aW50NjRfdCBuYXRpdmVfaGlkX2lucHV0X29iamVjdDsKdm9sYXRpbGUgdWludDMyX3QgbmF0aXZlX2hpZF9pbnB1dF9ldmVudHNbOF07CnZvbGF0aWxlIGludCBuYXRpdmVfaGlkX2lucHV0X3Jlc3VsdHNbOF09ey0xLC0xLC0xLC0xLC0xLC0xLC0xLC0xfTsKdm9sYXRpbGUgdWludDMyX3QgbmF0aXZlX2hpZF9pbnB1dF9jb21tYW5kOwpjaGFyIG5hdGl2ZV9oaWRfaW5wdXRfcmVnaXN0cnlbMjA0OF07CmNoYXIgbmF0aXZlX2hpZF9pbnB1dF9wcm9wc1sxMDI0XTsKZXh0ZXJuIHZvbGF0aWxlIHVpbnQzMl90IG5hdGl2ZV9sZWdhY3lfdHJhbnNmZXJfY2FsbHM7Ci8vIE9wdGlvbmFsIHVuYXR0ZW5kZWQgSG9tZSBwcmVzc2VzIGZvciBoYXJkd2FyZSwgd2hpY2ggaGFzIG5vIGV4dGVybmFsIGhhcm5lc3Mgd3JpdGluZyB0aGUgbWFpbGJveDoKLy8gb2ZmbGluZS1oaWQtYXV0by1ob21lPTxzZWNvbmRzIGFmdGVyIHRoZSBzZWNvbmQgcHJlc2VudGVkIGZyYW1lPiwgb2ZmbGluZS1oaWQtYXV0by1ob21lLWNvdW50IChkZWZhdWx0IDEpCi8vIGFuZCBvZmZsaW5lLWhpZC1hdXRvLWhvbWUtaW50ZXJ2YWwgKGRlZmF1bHQgMjAgcykuIERpc2FibGVkIHVubGVzcyB0aGUgZmlyc3QgYXJndW1lbnQgaXMgc2V0LgpzdGF0aWMgdW5zaWduZWQgYXV0b0NvbmZpZ3VyZWQsYXV0b0ZpcnN0LGF1dG9Db3VudCxhdXRvSW50ZXJ2YWwsYXV0b1NlbnQ7CnN0YXRpYyB1aW50NjRfdCBhdXRvTmV4dCxhdXRvRnJlcXVlbmN5OwpzdGF0aWMgdWludDY0X3QgY291bnRlck5vdyh2b2lkKXt1aW50NjRfdCB2O19fYXNtX18gdm9sYXRpbGUoImlzYlxuXHRtcnMgJTAsIGNudHBjdF9lbDAiOiI9ciIodikpO3JldHVybiB2O30KYm9vbCBuYXRpdmVfaGlkX2lucHV0X3JlcXVlc3RlZCh2b2lkKSB7CiAgICBpZihuYXRpdmVfbGVnYWN5X3RyYW5zZmVyX2NhbGxzPDIpcmV0dXJuIGZhbHNlOwogICAgaWYoIWF1dG9Db25maWd1cmVkKSB7CiAgICAgICAgYXV0b0NvbmZpZ3VyZWQ9MTthdXRvRmlyc3Q9MDthdXRvQ291bnQ9MTthdXRvSW50ZXJ2YWw9MjA7CiAgICAgICAgUEVfcGFyc2VfYm9vdF9hcmduKCJvZmZsaW5lLWhpZC1hdXRvLWhvbWUiLCZhdXRvRmlyc3Qsc2l6ZW9mKGF1dG9GaXJzdCkpOwogICAgICAgIFBFX3BhcnNlX2Jvb3RfYXJnbigib2ZmbGluZS1oaWQtYXV0by1ob21lLWNvdW50IiwmYXV0b0NvdW50LHNpemVvZihhdXRvQ291bnQpKTsKICAgICAgICBQRV9wYXJzZV9ib290X2FyZ24oIm9mZmxpbmUtaGlkLWF1dG8taG9tZS1pbnRlcnZhbCIsJmF1dG9JbnRlcnZhbCxzaXplb2YoYXV0b0ludGVydmFsKSk7CiAgICAgICAgaWYoYXV0b0NvdW50PjgpYXV0b0NvdW50PTg7aWYoYXV0b0ludGVydmFsPDUpYXV0b0ludGVydmFsPTU7CiAgICAgICAgX19hc21fXyB2b2xhdGlsZSgibXJzICUwLCBjbnRmcnFfZWwwIjoiPXIiKGF1dG9GcmVxdWVuY3kpKTsKICAgICAgICBpZihhdXRvRmlyc3QgJiYgYXV0b0ZyZXF1ZW5jeSlhdXRvTmV4dD1jb3VudGVyTm93KCkrKHVpbnQ2NF90KWF1dG9GaXJzdCphdXRvRnJlcXVlbmN5OwogICAgfQogICAgaWYoYXV0b0ZpcnN0ICYmIGF1dG9GcmVxdWVuY3kgJiYgYXV0b1NlbnQ8YXV0b0NvdW50ICYmIGNvdW50ZXJOb3coKT49YXV0b05leHQpIHsKICAgICAgICArK2F1dG9TZW50O2F1dG9OZXh0Kz0odWludDY0X3QpYXV0b0ludGVydmFsKmF1dG9GcmVxdWVuY3k7cmV0dXJuIHRydWU7CiAgICB9CiAgICBpZihuYXRpdmVfaGlkX2lucHV0X2NvbW1hbmQhPTEpcmV0dXJuIGZhbHNlOwogICAgbmF0aXZlX2hpZF9pbnB1dF9jb21tYW5kPTA7cmV0dXJuIHRydWU7Cn0Kc3RhdGljIHZvaWQgZGVzY3JpYmVJbnB1dChJT1JlZ2lzdHJ5RW50cnkgKmVudHJ5LHVuc2lnbmVkIGRlcHRoLHNpemVfdCAmdXNlZCkgewogICAgaWYoZGVwdGg+NCB8fCB1c2VkPj1zaXplb2YobmF0aXZlX2hpZF9pbnB1dF9yZWdpc3RyeSktMTI4KXJldHVybjsKICAgIGludCBjb3VudD1zbnByaW50ZihuYXRpdmVfaGlkX2lucHV0X3JlZ2lzdHJ5K3VzZWQsc2l6ZW9mKG5hdGl2ZV9oaWRfaW5wdXRfcmVnaXN0cnkpLXVzZWQsCiAgICAgICAgIiV1ICVzIFslc11cbiIsZGVwdGgsZW50cnktPmdldE5hbWUoKSxlbnRyeS0+Z2V0TWV0YUNsYXNzKCktPmdldENsYXNzTmFtZSgpKTsKICAgIGlmKGNvdW50PD0wIHx8IChzaXplX3QpY291bnQ+PXNpemVvZihuYXRpdmVfaGlkX2lucHV0X3JlZ2lzdHJ5KS11c2VkKXJldHVybjsKICAgIHVzZWQrPWNvdW50O09TSXRlcmF0b3IgKml0PWVudHJ5LT5nZXRDaGlsZEl0ZXJhdG9yKGdJT1NlcnZpY2VQbGFuZSk7CiAgICBpZighaXQpcmV0dXJuOwogICAgd2hpbGUoT1NPYmplY3QgKmNoaWxkPWl0LT5nZXROZXh0T2JqZWN0KCkpIHsKICAgICAgICBJT1JlZ2lzdHJ5RW50cnkgKm5leHQ9T1NEeW5hbWljQ2FzdChJT1JlZ2lzdHJ5RW50cnksY2hpbGQpOwogICAgICAgIGlmKG5leHQpZGVzY3JpYmVJbnB1dChuZXh0LGRlcHRoKzEsdXNlZCk7CiAgICB9CiAgICBpdC0+cmVsZWFzZSgpOwp9Ci8vIENvbXBhY3Qgb25lIHByb3BlcnR5IG9mIHRoZSBmaXJzdCBJT0hJREV2ZW50RHJpdmVyIGJlbG93IGVudHJ5OiBYTUwgdGFncyBkcm9wcGVkLCBrZXkgZW5kIC0+ICc9JywgdmFsdWUgZW5kIC0+ICcgJy4Kc3RhdGljIElPUmVnaXN0cnlFbnRyeSAqZmluZEV2ZW50RHJpdmVyKElPUmVnaXN0cnlFbnRyeSAqcGFyZW50LHVuc2lnbmVkIGRlcHRoKSB7CiAgICBpZighZGVwdGgpcmV0dXJuIG51bGxwdHI7CiAgICBPU0l0ZXJhdG9yICppdD1wYXJlbnQtPmdldENoaWxkSXRlcmF0b3IoZ0lPU2VydmljZVBsYW5lKTtpZighaXQpcmV0dXJuIG51bGxwdHI7CiAgICBJT1JlZ2lzdHJ5RW50cnkgKmZvdW5kPW51bGxwdHI7CiAgICB3aGlsZShPU09iamVjdCAqY2hpbGQ9aXQtPmdldE5leHRPYmplY3QoKSkgewogICAgICAgIElPUmVnaXN0cnlFbnRyeSAqZW50cnk9T1NEeW5hbWljQ2FzdChJT1JlZ2lzdHJ5RW50cnksY2hpbGQpOwogICAgICAgIGlmKCFlbnRyeSljb250aW51ZTsKICAgICAgICBpZihlbnRyeS0+bWV0YUNhc3QoIklPSElERXZlbnREcml2ZXIiKSl7Zm91bmQ9ZW50cnk7YnJlYWs7fQogICAgICAgIGlmKChmb3VuZD1maW5kRXZlbnREcml2ZXIoZW50cnksZGVwdGgtMSkpKWJyZWFrOwogICAgfQogICAgaXQtPnJlbGVhc2UoKTtyZXR1cm4gZm91bmQ7Cn0Kc3RhdGljIHZvaWQgYXBwZW5kUHJvcGVydHkoSU9SZWdpc3RyeUVudHJ5ICpkcml2ZXIsY29uc3QgY2hhciAqa2V5LGNvbnN0IGNoYXIgKmxhYmVsLHNpemVfdCAmdXNlZCkgewogICAgT1NPYmplY3QgKnZhbHVlPWRyaXZlci0+Y29weVByb3BlcnR5KGtleSk7CiAgICBpbnQgbj1zbnByaW50ZihuYXRpdmVfaGlkX2lucHV0X3Byb3BzK3VzZWQsc2l6ZW9mKG5hdGl2ZV9oaWRfaW5wdXRfcHJvcHMpLXVzZWQsIiVzOiIsbGFiZWwpOwogICAgaWYobj4wKXVzZWQrPW47CiAgICBpZih2YWx1ZSkgewogICAgICAgIE9TU2VyaWFsaXplICp0ZXh0PU9TU2VyaWFsaXplOjp3aXRoQ2FwYWNpdHkoNDA5Nik7CiAgICAgICAgaWYodGV4dCAmJiB2YWx1ZS0+c2VyaWFsaXplKHRleHQpKSB7CiAgICAgICAgICAgIGNvbnN0IGNoYXIgKmluPXRleHQtPnRleHQoKTtib29sIHRhZz1mYWxzZTtjaGFyIG5hbWVbMTZdO3Vuc2lnbmVkIG5hbWVMZW49MDsKICAgICAgICAgICAgZm9yKHVuc2lnbmVkIGk9MDtpbiAmJiBpbltpXSAmJiB1c2VkPHNpemVvZihuYXRpdmVfaGlkX2lucHV0X3Byb3BzKS0yOysraSkgewogICAgICAgICAgICAgICAgY2hhciBjPWluW2ldOwogICAgICAgICAgICAgICAgaWYoYz09JzwnKXt0YWc9dHJ1ZTtuYW1lTGVuPTA7Y29udGludWU7fQogICAgICAgICAgICAgICAgaWYodGFnKSB7CiAgICAgICAgICAgICAgICAgICAgaWYoYz09Jz4nKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHRhZz1mYWxzZTtuYW1lW25hbWVMZW5dPTA7CiAgICAgICAgICAgICAgICAgICAgICAgIGlmKCFzdHJjbXAobmFtZSwiL2tleSIpKW5hdGl2ZV9oaWRfaW5wdXRfcHJvcHNbdXNlZCsrXT0nPSc7CiAgICAgICAgICAgICAgICAgICAgICAgIGVsc2UgaWYobmFtZVswXT09Jy8nKW5hdGl2ZV9oaWRfaW5wdXRfcHJvcHNbdXNlZCsrXT0nICc7CiAgICAgICAgICAgICAgICAgICAgICAgIGVsc2UgaWYoIXN0cmNtcChuYW1lLCJ0cnVlLyIpfHwhc3RyY21wKG5hbWUsImZhbHNlLyIpKXsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHVzZWQrPXNucHJpbnRmKG5hdGl2ZV9oaWRfaW5wdXRfcHJvcHMrdXNlZCxzaXplb2YobmF0aXZlX2hpZF9pbnB1dF9wcm9wcyktdXNlZCwiJXMgIixuYW1lWzBdPT0ndCc/IlQiOiJGIik7CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9IGVsc2UgaWYobmFtZUxlbjxzaXplb2YobmFtZSktMSluYW1lW25hbWVMZW4rK109YzsKICAgICAgICAgICAgICAgICAgICBjb250aW51ZTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGlmKGM9PSdcbid8fGM9PSdcdCcpY29udGludWU7CiAgICAgICAgICAgICAgICBuYXRpdmVfaGlkX2lucHV0X3Byb3BzW3VzZWQrK109YzsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBPU1NhZmVSZWxlYXNlTlVMTCh0ZXh0KTtPU1NhZmVSZWxlYXNlTlVMTCh2YWx1ZSk7CiAgICB9IGVsc2UgaWYodXNlZDxzaXplb2YobmF0aXZlX2hpZF9pbnB1dF9wcm9wcyktNikge21lbWNweShuYXRpdmVfaGlkX2lucHV0X3Byb3BzK3VzZWQsIm5vbmUgIiw1KTt1c2VkKz01O30KICAgIG5hdGl2ZV9oaWRfaW5wdXRfcHJvcHNbdXNlZF09MDsKfQpzdGF0aWMgYm9vbCBoYXNEaWdpdGl6ZXJQYWlyKElPUmVnaXN0cnlFbnRyeSAqZHJpdmVyKSB7CiAgICAvLyBUaGUgZXZlbnQgZHJpdmVyIGNhbiByZXBsYWNlIGVpdGhlciBwcm9wZXJ0eSB3aGlsZSB0aGlzIHRocmVhZCByZWFkcyBpdC4KICAgIE9TT2JqZWN0ICpwYWdlVmFsdWU9ZHJpdmVyLT5jb3B5UHJvcGVydHkoIlByaW1hcnlVc2FnZVBhZ2UiKTsKICAgIE9TT2JqZWN0ICp1c2FnZVZhbHVlPWRyaXZlci0+Y29weVByb3BlcnR5KCJQcmltYXJ5VXNhZ2UiKTsKICAgIE9TTnVtYmVyICpwYWdlPU9TRHluYW1pY0Nhc3QoT1NOdW1iZXIscGFnZVZhbHVlKTsKICAgIE9TTnVtYmVyICp1c2FnZT1PU0R5bmFtaWNDYXN0KE9TTnVtYmVyLHVzYWdlVmFsdWUpOwogICAgYm9vbCBwYWlyZWQ9cGFnZSAmJiB1c2FnZSAmJiBwYWdlLT51bnNpZ25lZDMyQml0VmFsdWUoKT09MHgwZCAmJiB1c2FnZS0+dW5zaWduZWQzMkJpdFZhbHVlKCk9PTQ7CiAgICBPU1NhZmVSZWxlYXNlTlVMTCh1c2FnZVZhbHVlKTsKICAgIE9TU2FmZVJlbGVhc2VOVUxMKHBhZ2VWYWx1ZSk7CiAgICByZXR1cm4gcGFpcmVkOwp9CnN0YXRpYyB2b2lkIHB1Ymxpc2hEaWdpdGl6ZXIoSU9SZWdpc3RyeUVudHJ5ICpkcml2ZXIpIHsKICAgIGRyaXZlci0+c2V0UHJvcGVydHkoIkJ1aWx0LUluIixrT1NCb29sZWFuVHJ1ZSk7ZHJpdmVyLT5zZXRQcm9wZXJ0eSgiRGlzcGxheUludGVncmF0ZWQiLGtPU0Jvb2xlYW5UcnVlKTsKICAgIC8vIGJhY2tib2FyZGQgKC1bQktISUREaXJlY3RUb3VjaEV2ZW50UHJvY2Vzc29yIHByb2Nlc3NFdmVudDpzZW5kZXI6ZGlzcGF0Y2hlcjpdLCBkZWNvZGVkIGZyb20gdGhlIHRhcmdldCkgZHJvcHMgYQogICAgLy8gZGlnaXRpemVyIGV2ZW50IHVubGVzcyB0aGUgc2VuZGluZyBzZXJ2aWNlIGhhcyBQcmltYXJ5VXNhZ2VQYWdlIDB4MEQgYW5kIFByaW1hcnlVc2FnZSAxLCA0IG9yIDB4MjAKICAgIC8vICgiaWdub3JpbmcgZGlnaXRpemVyIGV2ZW50IC4uLiBmcm9tIHVuc3VwcG9ydGVkIHNlcnZpY2UiKS4gVGhlIGNvbWJpbmVkIGRldmljZSBsaXN0cyBpdHMga2V5Ym9hcmQgY29sbGVjdGlvbgogICAgLy8gZmlyc3QsIHNvIHRoZSBzZXJ2aWNlcyB3b3VsZCBwdWJsaXNoICgxLDYpOyBwdWJsaXNoIERpZ2l0aXplci9Ub3VjaCBTY3JlZW4gb24gdGhlIHNlcnZpY2VzIGFmdGVyIHRoZXkgaGF2ZQogICAgLy8gbWF0Y2hlZCAoc2V0dGluZyBpdCBvbiB0aGUgZGV2aWNlIHdvdWxkIGNoYW5nZSBkcml2ZXIgbWF0Y2hpbmcsIHdoaWNoIGlzIG9ic2VydmVkIHRvIGRlcGVuZCBvbiB0aGUgbGF5b3V0KS4KICAgIGRyaXZlci0+c2V0UHJvcGVydHkoIlByaW1hcnlVc2FnZVBhZ2UiLCh1bnNpZ25lZCBsb25nIGxvbmcpMHgwZCwzMik7ZHJpdmVyLT5zZXRQcm9wZXJ0eSgiUHJpbWFyeVVzYWdlIiwodW5zaWduZWQgbG9uZyBsb25nKTQsMzIpOwogICAgLy8gYmFja2JvYXJkZCdzIGRpZ2l0aXplciBmaWx0ZXIgaXMge0RldmljZVVzYWdlUGFnZSwgRGV2aWNlVXNhZ2UsIEJ1aWx0LUlufTsgbWFrZSB0aGUgZmxhZyB2aXNpYmxlIG9uIHRoZQogICAgLy8gaW50ZXJmYWNlICh0aGUgZXZlbnQgc2VydmljZSdzIHByb3ZpZGVyKSBhcyB3ZWxsLCBub3Qgb25seSBvbiB0aGUgZGV2aWNlIHR3byBsZXZlbHMgZG93bi4KICAgIGlmKElPUmVnaXN0cnlFbnRyeSAqaW50ZXJmYWNlPWRyaXZlci0+Z2V0UGFyZW50RW50cnkoZ0lPU2VydmljZVBsYW5lKSkgewogICAgICAgIGludGVyZmFjZS0+c2V0UHJvcGVydHkoIkJ1aWx0LUluIixrT1NCb29sZWFuVHJ1ZSk7aW50ZXJmYWNlLT5zZXRQcm9wZXJ0eSgiRGlzcGxheUludGVncmF0ZWQiLGtPU0Jvb2xlYW5UcnVlKTsKICAgICAgICBpbnRlcmZhY2UtPnNldFByb3BlcnR5KCJQcmltYXJ5VXNhZ2VQYWdlIiwodW5zaWduZWQgbG9uZyBsb25nKTB4MGQsMzIpO2ludGVyZmFjZS0+c2V0UHJvcGVydHkoIlByaW1hcnlVc2FnZSIsKHVuc2lnbmVkIGxvbmcgbG9uZyk0LDMyKTsKICAgIH0KfQovLyBiYWNrYm9hcmRkIGNhY2hlcyB0aGUgcGFpciB3aGVuIGl0IGZpcnN0IHNlZXMgdGhlIHNlcnZpY2UsIGFib3V0IDExMCBtcyBhZnRlciB0aGUgRHJpdmVyS2l0IGRyaXZlciB3cml0ZXMgKDEsNikgYW5kIHJlZ2lzdGVycyBpdC4gV2hlbgovLyBiYWNrYm9hcmRkIGlzIGFscmVhZHkgbWF0Y2hpbmcgYXQgdGhhdCBtb21lbnQsIHRoZSBvbmNlLXBlci1zZWNvbmQgY2hlY2sgaXMgdG9vIGxhdGUgYW5kIGV2ZXJ5IHRvdWNoIGlzIGRyb3BwZWQgZm9yIHRoZSB3aG9sZSBib290LiBUaGlzCi8vIHRocmVhZCBjbG9zZXMgdGhhdCB3aW5kb3c6IGl0IGNoZWNrcyBldmVyeSAyIG1zIHVudGlsIHRoZSBzZXJ2aWNlIGhhcyBiZWVuIHJlZ2lzdGVyZWQgZm9yIDEwIHMsIGF0IG1vc3QgMTgwIHMuCnN0YXRpYyB2b2lkIGRpZ2l0aXplclBhaXJHdWFyZCh2b2lkICpjb250ZXh0LHdhaXRfcmVzdWx0X3QpIHsKICAgIElPUmVnaXN0cnlFbnRyeSAqZGV2aWNlPXN0YXRpY19jYXN0PElPUmVnaXN0cnlFbnRyeSAqPihjb250ZXh0KTsKICAgIHVuc2lnbmVkIHN0b3BBdD0xODAwMDA7CiAgICBmb3IodW5zaWduZWQgbXM9MDttczxzdG9wQXQ7bXMrPTIpIHsKICAgICAgICBpZihJT1JlZ2lzdHJ5RW50cnkgKmRyaXZlcj1maW5kRXZlbnREcml2ZXIoZGV2aWNlLDQpKSB7CiAgICAgICAgICAgIGlmKGRldmljZS0+Z2V0UHJvcGVydHkoIkJ1aWx0LUluIikgJiYgIWhhc0RpZ2l0aXplclBhaXIoZHJpdmVyKSkgewogICAgICAgICAgICAgICAgcHVibGlzaERpZ2l0aXplcihkcml2ZXIpOwogICAgICAgICAgICAgICAgSU9Mb2coIltoaWRdIGRpZ2l0aXplciB1c2FnZSBwYWlyIHB1Ymxpc2hlZCBhdCArJXUgbXNcbiIsbXMpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIElPU2VydmljZSAqc2VydmljZT1PU0R5bmFtaWNDYXN0KElPU2VydmljZSxkcml2ZXIpOwogICAgICAgICAgICBpZihzdG9wQXQ9PTE4MDAwMCAmJiBzZXJ2aWNlICYmIChzZXJ2aWNlLT5nZXRTdGF0ZSgpJmtJT1NlcnZpY2VSZWdpc3RlcmVkU3RhdGUpICYmIG1zKzEwMDAwPHN0b3BBdClzdG9wQXQ9bXMrMTAwMDA7CiAgICAgICAgfQogICAgICAgIElPU2xlZXAoMik7CiAgICB9Cn0KX19hdHRyaWJ1dGVfXygobm9pbmxpbmUpKSB2b2lkIG5hdGl2ZV9oaWRfbGl2ZV9jaGVja3BvaW50KElPU2VydmljZSAqZGV2aWNlKSB7CiAgICBzaXplX3QgdXNlZD0wO25hdGl2ZV9oaWRfaW5wdXRfcmVnaXN0cnlbMF09MDtkZXNjcmliZUlucHV0KGRldmljZSwwLHVzZWQpOwogICAgaWYoSU9SZWdpc3RyeUVudHJ5ICpkcml2ZXI9ZmluZEV2ZW50RHJpdmVyKGRldmljZSw0KSkgewogICAgICAgIHNpemVfdCBwcm9wcz0wO25hdGl2ZV9oaWRfaW5wdXRfcHJvcHNbMF09MDsKICAgICAgICAvLyBiYWNrYm9hcmRkJ3MgZGlnaXRpemVyIHNlcnZpY2UgY2xhc3NpZmljYXRpb24gcmVhZHMgQnVpbHQtSW4vRGlzcGxheUludGVncmF0ZWQgZnJvbSB0aGUgZXZlbnQgc2VydmljZSBpdAogICAgICAgIC8vIG9wZW5lZCwgbm90IGZyb20gdGhlIEhJRCBkZXZpY2UgYmVsb3cgaXQ7IHB1Ymxpc2ggdGhlbSBvbiB0aGUgc2VydmljZSBpdHNlbGYgKGlkZW1wb3RlbnQsIG9uY2UgcGVyIHNlY29uZCkuCiAgICAgICAgLy8gU2V0IG9uY2Ugb25seTogZXZlcnkgc2V0UHJvcGVydHkgb24gYSBzZXJ2aWNlIHdpdGggYXR0YWNoZWQgdXNlciBjbGllbnRzIGlzIGEgcmVnaXN0cnkgcHJvcGVydHktY2hhbmdlCiAgICAgICAgLy8gbm90aWZpY2F0aW9uLCBhbmQgcmVwZWF0aW5nIGl0IGVhY2ggc2Vjb25kIGtlZXBzIGJhY2tib2FyZGQvaGlkZCBidXN5IHJlLWV2YWx1YXRpbmcgdGhlIHNlcnZpY2UuCiAgICAgICAgLy8gaVBhZE9TIDI3OiB0aGUgZXZlbnQgc2VydmljZSBpcyB0aGUga2VybmVsIHNpZGUgb2YgYSBEcml2ZXJLaXQgZHJpdmVyLCB3aGljaCBwdWJsaXNoZXMgaXRzIG93biB1c2FnZSBwYWlyICgxLDYpIGFmdGVyIGl0CiAgICAgICAgLy8gc3RhcnRzLCBsYXRlciB0aGFuIHRoZSBmaXJzdCBjaGVjayBoZXJlOyBhIHBhaXIgcmVhZCBiYWNrIGFzIGFueXRoaW5nIGJ1dCAoMHgwZCw0KSBpcyB0aGVyZWZvcmUgcHVibGlzaGVkIGFnYWluLgogICAgICAgIHN0YXRpYyBJT1JlZ2lzdHJ5RW50cnkgKnB1Ymxpc2hlZEZvcjsKICAgICAgICBpZihkZXZpY2UtPmdldFByb3BlcnR5KCJCdWlsdC1JbiIpICYmIChwdWJsaXNoZWRGb3IhPWRyaXZlciB8fCAhaGFzRGlnaXRpemVyUGFpcihkcml2ZXIpKSkgewogICAgICAgICAgICBwdWJsaXNoZWRGb3I9ZHJpdmVyOwogICAgICAgICAgICBwdWJsaXNoRGlnaXRpemVyKGRyaXZlcik7CiAgICAgICAgfQogICAgICAgIC8vIFRoZSBEaWdpdGl6ZXIvRGVidWdTdGF0ZSBkdW1wcyAoYXBwZW5kUHJvcGVydHkpIGFyZSBub3QgcmVhZCBvbiBoYXJkd2FyZSBydW5zIHdpdGhvdXQgYSBwaG90b2dyYXBoIGFuZCB3YWxrCiAgICAgICAgLy8gZHJpdmVyLWludGVybmFsIHN0YXRlIGZyb20gYSBmb3JlaWduIHRocmVhZDsgb25seSB0aGUgY2hlYXAgQnVpbHQtSW4gcmVhZGJhY2sgc3RheXMuCiAgICAgICAgYXBwZW5kUHJvcGVydHkoZHJpdmVyLCJCdWlsdC1JbiIsIkJJIixwcm9wcyk7CiAgICAgICAgYXBwZW5kUHJvcGVydHkoZHJpdmVyLCJQcmltYXJ5VXNhZ2VQYWdlIiwiUFAiLHByb3BzKTthcHBlbmRQcm9wZXJ0eShkcml2ZXIsIlByaW1hcnlVc2FnZSIsIlBVIixwcm9wcyk7CiAgICB9CiAgICBfX2FzbV9fIHZvbGF0aWxlKCIiIDo6OiAibWVtb3J5Iik7Cn0KLy8gVGhlIHRpbWUgKG1hY2ggdW5pdHMpIG9mIGV2ZXJ5IHRvdWNoIHJlcG9ydCBoYW5kZWQgdG8gdGhlIEhJRCBldmVudCBkcml2ZXIgKGV2ZW50IDYpLCB0aGUgbmV3ZXN0IDY1NTM2OiB0aGUgdG91Y2ggd2luZG93cyB0aGUKLy8gbGF0ZW5jeSBhbmFseXNpcyBpcyBsaW1pdGVkIHRvLiBBbGxvY2F0ZWQgYnkgQm9vdERpYWdFeHBvcnQuYyBvbmNlIHRoZSBob21lIHNjcmVlbiBkcmF3cyAoYSBzdGF0aWMgYXJyYXkgb2YgdGhpcyBzaXplIGRvZXMgbm90IGZpdAovLyB0aGUga2VybmVsJ3MgZGF0YSBzZWdtZW50KS4Kdm9sYXRpbGUgdWludDY0X3QgKm5hdGl2ZV90b3VjaF9yZXBvcnRfcmluZzsKdm9sYXRpbGUgdWludDMyX3QgbmF0aXZlX3RvdWNoX3JlcG9ydF9jb3VudDsKI2lmIGRlZmluZWQoWE5VX1RBUkdFVF9PU19PU1gpICYmIFhOVV9UQVJHRVRfT1NfT1NYCmV4dGVybiB2b2xhdGlsZSB1aW50MzJfdCBuYXRpdmVfa2V5Ym9hcmRfbGlkX2Nsb3NlZCBfX2F0dHJpYnV0ZV9fKCh3ZWFrX2ltcG9ydCkpOwpleHRlcm4gdm9sYXRpbGUgdWludDMyX3QgbmF0aXZlX2xlZ2FjeV9wYW5lbF9vZmYgX19hdHRyaWJ1dGVfXygod2Vha19pbXBvcnQpKTsKZXh0ZXJuIHZvbGF0aWxlIHVpbnQzMl90IHNoZW5nX3N5c3RlbV9zbGVlcGluZyBfX2F0dHJpYnV0ZV9fKCh3ZWFrX2ltcG9ydCkpOwpzdGF0aWMgdm9sYXRpbGUgdWludDY0X3QgZ0hpZExhc3RVc2VyQWN0aXZpdHlNczsKc3RhdGljIHZvaWQgaGlkVGlja2xlVXNlckFjdGl2aXR5KHZvaWQpIHsKICAgIGlmICgmbmF0aXZlX2tleWJvYXJkX2xpZF9jbG9zZWQgJiYgX19hdG9taWNfbG9hZF9uKCZuYXRpdmVfa2V5Ym9hcmRfbGlkX2Nsb3NlZCwgX19BVE9NSUNfQUNRVUlSRSkgIT0gMHUpIHJldHVybjsKICAgIGlmICgmbmF0aXZlX2xlZ2FjeV9wYW5lbF9vZmYgJiYgX19hdG9taWNfbG9hZF9uKCZuYXRpdmVfbGVnYWN5X3BhbmVsX29mZiwgX19BVE9NSUNfQUNRVUlSRSkgIT0gMHUpIHJldHVybjsKICAgIGlmICgmc2hlbmdfc3lzdGVtX3NsZWVwaW5nICYmIF9fYXRvbWljX2xvYWRfbigmc2hlbmdfc3lzdGVtX3NsZWVwaW5nLCBfX0FUT01JQ19BQ1FVSVJFKSAhPSAwdSkgcmV0dXJuOwogICAgdWludDY0X3QgbnMgPSAwOwogICAgYWJzb2x1dGV0aW1lX3RvX25hbm9zZWNvbmRzKG1hY2hfYWJzb2x1dGVfdGltZSgpLCAmbnMpOwogICAgY29uc3QgdWludDY0X3Qgbm93TXMgPSBucyAvIDEwMDAwMDB1bGw7CiAgICBjb25zdCB1aW50NjRfdCBzdGFtcGVkID0gbm93TXMgPyBub3dNcyA6IDF1bGw7CiAgICB1aW50NjRfdCBwcmV2ID0gX19hdG9taWNfbG9hZF9uKCZnSGlkTGFzdFVzZXJBY3Rpdml0eU1zLCBfX0FUT01JQ19BQ1FVSVJFKTsKICAgIGlmIChwcmV2ICYmIHN0YW1wZWQgPj0gcHJldiAmJiBzdGFtcGVkIC0gcHJldiA8IDMwMDB1bGwpIHJldHVybjsKICAgIGlmICghX19hdG9taWNfY29tcGFyZV9leGNoYW5nZV9uKCZnSGlkTGFzdFVzZXJBY3Rpdml0eU1zLCAmcHJldiwgc3RhbXBlZCwgZmFsc2UsIF9fQVRPTUlDX0FDUV9SRUwsIF9fQVRPTUlDX1JFTEFYRUQpKSByZXR1cm47CiAgICBpZiAoSU9QTXJvb3REb21haW4gKnJvb3QgPSBJT1NlcnZpY2U6OmdldFBNUm9vdERvbWFpbigpKSB7CiAgICAgICAgSU9TZXJ2aWNlICpzcmMgPSByZWludGVycHJldF9jYXN0PElPU2VydmljZSAqPihzdGF0aWNfY2FzdDx1aW50cHRyX3Q+KG5hdGl2ZV9oaWRfaW5wdXRfb2JqZWN0KSk7CiAgICAgICAgcm9vdC0+cmVxdWVzdFVzZXJBY3RpdmUoc3JjID8gc3JjIDogc3RhdGljX2Nhc3Q8SU9TZXJ2aWNlICo+KHJvb3QpLCAic2hlbmcgaGlkIik7CiAgICB9Cn0KI2VuZGlmCnZvaWQgbmF0aXZlX2hpZF9pbnB1dF9vYnNlcnZlZCh1bnNpZ25lZCBldmVudCxpbnQgcmVzdWx0KSB7CiAgICBpZihldmVudDw4KXtuYXRpdmVfaGlkX2lucHV0X2V2ZW50c1tldmVudF09bmF0aXZlX2hpZF9pbnB1dF9ldmVudHNbZXZlbnRdKzE7bmF0aXZlX2hpZF9pbnB1dF9yZXN1bHRzW2V2ZW50XT1yZXN1bHQ7fQogICAgaWYoZXZlbnQ9PTYgJiYgbmF0aXZlX3RvdWNoX3JlcG9ydF9yaW5nKSB7CiAgICAgICAgY29uc3QgdWludDMyX3Qgbj1uYXRpdmVfdG91Y2hfcmVwb3J0X2NvdW50OwogICAgICAgIG5hdGl2ZV90b3VjaF9yZXBvcnRfcmluZ1tuJjY1NTM1XT1tYWNoX2Fic29sdXRlX3RpbWUoKTsKICAgICAgICBuYXRpdmVfdG91Y2hfcmVwb3J0X2NvdW50PW4rMTsKICAgIH0KI2lmIGRlZmluZWQoWE5VX1RBUkdFVF9PU19PU1gpICYmIFhOVV9UQVJHRVRfT1NfT1NYCiAgICBpZiAocmVzdWx0ID09IDAgJiYgKGV2ZW50ID09IDUgfHwgZXZlbnQgPT0gNikpIGhpZFRpY2tsZVVzZXJBY3Rpdml0eSgpOwojZW5kaWYKfQpfX2F0dHJpYnV0ZV9fKChub2lubGluZSkpIHZvaWQgbmF0aXZlX2hpZF9jaGVja3BvaW50KHZvaWQpIHsgX19hc21fXyB2b2xhdGlsZSgiIiA6OjogIm1lbW9yeSIpOyB9CnZvaWQgbmF0aXZlX2hpZF9pbnB1dF9wcm9iZSh2b2lkKSB7CiAgICB1bnNpZ25lZCBlbmFibGVkPTA7CiAgICBpZighUEVfcGFyc2VfYm9vdF9hcmduKCJvZmZsaW5lLWhpZC1pbnB1dCIsJmVuYWJsZWQsc2l6ZW9mKGVuYWJsZWQpKSB8fCBlbmFibGVkIT0xKXJldHVybjsKICAgIGlmKG5hdGl2ZV9oaWRfc3RhZ2UpcmV0dXJuOwogICAgbmF0aXZlX2hpZF9zdGFnZT0xOwogICAgbmF0aXZlX2hpZF9sb2FkX3N0YXR1cz1PU0tleHRMb2FkS2V4dFdpdGhJZGVudGlmaWVyKCJjb20uYXBwbGUuaW9raXQuSU9ISURGYW1pbHkiKTsKICAgIGlmKCFuYXRpdmVfaGlkX2xvYWRfc3RhdHVzKQogICAgICAgIG5hdGl2ZV9oaWRfbWF0Y2hpbmdfbG9hZF9zdGF0dXM9T1NLZXh0Ojpsb2FkS2V4dFdpdGhJZGVudGlmaWVyKCJjb20uYXBwbGUuaW9raXQuSU9ISURFdmVudERyaXZlciIsCiAgICAgICAgICAgIHRydWUsZmFsc2Usa09TS2V4dEV4Y2x1ZGVOb25lLGtPU0tleHRFeGNsdWRlTm9uZSxudWxscHRyKTsKICAgIG5hdGl2ZV9oaWRfc3RhZ2U9MjsKICAgIGNvbnN0IGNoYXIgKm5hbWVzW109eyJJT0hJRFVzZXJEZXZpY2UiLCJJT0hJREV2ZW50RHJpdmVyIiwiSU9ISURFdmVudFNlcnZpY2UiLCJJT0hJRFJlc291cmNlRGV2aWNlVXNlckNsaWVudCIsIklPSElERGV2aWNlIn07CiAgICBmb3IodW5zaWduZWQgaT0wO2k8NTsrK2kpIHsKICAgICAgICBjb25zdCBPU1N5bWJvbCAqbmFtZT1PU1N5bWJvbDo6d2l0aENTdHJpbmcobmFtZXNbaV0pOwogICAgICAgIGNvbnN0IE9TTWV0YUNsYXNzICptZXRhPW5hbWU/T1NNZXRhQ2xhc3M6OmdldE1ldGFDbGFzc1dpdGhOYW1lKG5hbWUpOm51bGxwdHI7CiAgICAgICAgaWYobWV0YSluYXRpdmVfaGlkX2NsYXNzX3NpemVzW2ldPW1ldGEtPmdldENsYXNzU2l6ZSgpOwogICAgICAgIE9TU2FmZVJlbGVhc2VOVUxMKG5hbWUpOwogICAgfQogICAgaWYobmF0aXZlX2hpZF9sb2FkX3N0YXR1cz09MCkgewogICAgICAgIE9TRGljdGlvbmFyeSAqbWF0Y2g9SU9TZXJ2aWNlOjpzZXJ2aWNlTWF0Y2hpbmcoIklPSElEUmVzb3VyY2UiKTsKICAgICAgICBJT1NlcnZpY2UgKnJlc291cmNlPW1hdGNoP0lPU2VydmljZTo6d2FpdEZvck1hdGNoaW5nU2VydmljZShtYXRjaCw1MDAwMDAwMDAwVUxMKTpudWxscHRyOwogICAgICAgIG5hdGl2ZV9oaWRfcmVzb3VyY2VfZm91bmQ9cmVzb3VyY2UhPW51bGxwdHI7CiAgICAgICAgdW5zaWduZWQgc2VuZEhvbWU9MDtQRV9wYXJzZV9ib290X2FyZ24oIm9mZmxpbmUtaGlkLWhvbWUiLCZzZW5kSG9tZSxzaXplb2Yoc2VuZEhvbWUpKTsKICAgICAgICBpZihyZXNvdXJjZSAmJiBzZW5kSG9tZT09MSAmJiBuYXRpdmVfaGlkX2NsYXNzX3NpemVzWzRdPT0yMDgpIHsKICAgICAgICAgICAgdm9pZCAqaGFuZGxlPU9TTWV0YUNsYXNzOjpwcmVNb2RMb2FkKGdfa2VybmVsX2ttb2RfaW5mby5uYW1lKTsKICAgICAgICAgICAgaWYoaGFuZGxlKSB7CiAgICAgICAgICAgICAgICBuYXRpdmVfaGlkX3N0YXRpY19pbml0KCk7bmF0aXZlX2hpZF9pbnB1dF9tZXRhX3N0YXR1cz1PU01ldGFDbGFzczo6cG9zdE1vZExvYWQoaGFuZGxlKTsKICAgICAgICAgICAgICAgIGlmKCFuYXRpdmVfaGlkX2lucHV0X21ldGFfc3RhdHVzKSB7CiAgICAgICAgICAgICAgICAgICAgSU9TZXJ2aWNlICpkZXZpY2U9bmF0aXZlX2hpZF9pbnB1dF9hbGxvY2F0ZSgpOwogICAgICAgICAgICAgICAgICAgIG5hdGl2ZV9oaWRfaW5wdXRfb2JqZWN0PSh1aW50cHRyX3QpZGV2aWNlOwogICAgICAgICAgICAgICAgICAgIGJvb2wgdmFsaWQ9ZGV2aWNlICYmIGRldmljZS0+bWV0YUNhc3QoIklPSElERGV2aWNlIikgJiYgZGV2aWNlLT5pbml0KCk7CiAgICAgICAgICAgICAgICAgICAgbmF0aXZlX2hpZF9pbnB1dF9vYnNlcnZlZCgwLHZhbGlkPzA6a0lPUmV0dXJuRXJyb3IpOwogICAgICAgICAgICAgICAgICAgIGJvb2wgYXR0YWNoZWQ9dmFsaWQgJiYgZGV2aWNlLT5hdHRhY2gocmVzb3VyY2UpOwogICAgICAgICAgICAgICAgICAgIG5hdGl2ZV9oaWRfaW5wdXRfb2JzZXJ2ZWQoMSxhdHRhY2hlZD8wOmtJT1JldHVybkVycm9yKTsKICAgICAgICAgICAgICAgICAgICBib29sIHN0YXJ0ZWQ9YXR0YWNoZWQgJiYgZGV2aWNlLT5zdGFydChyZXNvdXJjZSk7CiAgICAgICAgICAgICAgICAgICAgaWYoIXN0YXJ0ZWQpIHsKICAgICAgICAgICAgICAgICAgICAgICAgbmF0aXZlX2hpZF9pbnB1dF9vYnNlcnZlZCg3LGtJT1JldHVybkVycm9yKTsKICAgICAgICAgICAgICAgICAgICAgICAgaWYoYXR0YWNoZWQpZGV2aWNlLT5kZXRhY2gocmVzb3VyY2UpOwogICAgICAgICAgICAgICAgICAgICAgICBPU1NhZmVSZWxlYXNlTlVMTChkZXZpY2UpO25hdGl2ZV9oaWRfaW5wdXRfb2JqZWN0PTA7CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIHVuc2lnbmVkIHRvdWNoSGlkPTA7CiAgICAgICAgICAgICAgICAgICAgdW5zaWduZWQgc3BsaXQ9MDsKI2lmIGRlZmluZWQoWE5VX1RBUkdFVF9PU19PU1gpICYmIFhOVV9UQVJHRVRfT1NfT1NYCiAgICAgICAgICAgICAgICAgICAgc3BsaXQ9MTsKI2VuZGlmCiAgICAgICAgICAgICAgICAgICAgUEVfcGFyc2VfYm9vdF9hcmduKCJ0b3VjaC1zcGxpdCIsJnNwbGl0LHNpemVvZihzcGxpdCkpOwogICAgICAgICAgICAgICAgICAgIGlmKHN0YXJ0ZWQgJiYgc3BsaXQ9PTEgJiYgUEVfcGFyc2VfYm9vdF9hcmduKCJ0b3VjaC1oaWQiLCZ0b3VjaEhpZCxzaXplb2YodG91Y2hIaWQpKSAmJiB0b3VjaEhpZD09MSkgewogICAgICAgICAgICAgICAgICAgICAgICAvLyBTZXBhcmF0ZSBkaWdpdGl6ZXIgc2VydmljZSAocHJpbWFyeSB1c2FnZSBEaWdpdGl6ZXIvVG91Y2ggU2NyZWVuLCBCdWlsdC1JbikuCiAgICAgICAgICAgICAgICAgICAgICAgIElPU2VydmljZSAqdG91Y2g9bmF0aXZlX2hpZF90b3VjaF9hbGxvY2F0ZSgpOwogICAgICAgICAgICAgICAgICAgICAgICBib29sIHRvdWNoU3RhcnRlZD10b3VjaCAmJiB0b3VjaC0+bWV0YUNhc3QoIklPSElERGV2aWNlIikgJiYgdG91Y2gtPmluaXQoKSAmJiB0b3VjaC0+YXR0YWNoKHJlc291cmNlKSAmJiB0b3VjaC0+c3RhcnQocmVzb3VyY2UpOwogICAgICAgICAgICAgICAgICAgICAgICBpZighdG91Y2hTdGFydGVkICYmIHRvdWNoKXt0b3VjaC0+ZGV0YWNoKHJlc291cmNlKTtPU1NhZmVSZWxlYXNlTlVMTCh0b3VjaCk7fQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBpZihzdGFydGVkICYmIHNwbGl0IT0xKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHRocmVhZF90IGd1YXJkPW51bGxwdHI7CiAgICAgICAgICAgICAgICAgICAgICAgIGlmKGtlcm5lbF90aHJlYWRfc3RhcnQoZGlnaXRpemVyUGFpckd1YXJkLGRldmljZSwmZ3VhcmQpPT1LRVJOX1NVQ0NFU1MpdGhyZWFkX2RlYWxsb2NhdGUoZ3VhcmQpOwogICAgICAgICAgICAgICAgICAgIH0KI2lmICEoZGVmaW5lZChYTlVfVEFSR0VUX09TX09TWCkgJiYgWE5VX1RBUkdFVF9PU19PU1gpCiAgICAgICAgICAgICAgICAgICAgdW5zaWduZWQgYnV0dG9ucyA9IDA7CiAgICAgICAgICAgICAgICAgICAgaWYgKHN0YXJ0ZWQgJiYgbmF0aXZlX2hpZF9wb3dlcl9rZXlfYWxsb2NhdGUgJiYKICAgICAgICAgICAgICAgICAgICAgICAgUEVfcGFyc2VfYm9vdF9hcmduKCJidXR0b25zIiwgJmJ1dHRvbnMsIHNpemVvZiBidXR0b25zKSAmJiBidXR0b25zID09IDEpIHsKICAgICAgICAgICAgICAgICAgICAgICAgLy8gRGVkaWNhdGVkIENvbnN1bWVyIENvbnRyb2wgKDB4MEMvMHgwMSkgcG93ZXIvdm9sdW1lIGtleSBISUQgc2VydmljZSBmb3IgaVBhZE9TIDI3LgogICAgICAgICAgICAgICAgICAgICAgICBJT1NlcnZpY2UgKnBvd2VyS2V5ID0gbmF0aXZlX2hpZF9wb3dlcl9rZXlfYWxsb2NhdGUoKTsKICAgICAgICAgICAgICAgICAgICAgICAgY29uc3QgYm9vbCBwa0F0dGFjaGVkID0gcG93ZXJLZXkgJiYgcG93ZXJLZXktPm1ldGFDYXN0KCJJT0hJRERldmljZSIpICYmIHBvd2VyS2V5LT5pbml0KCkgJiYgcG93ZXJLZXktPmF0dGFjaChyZXNvdXJjZSk7CiAgICAgICAgICAgICAgICAgICAgICAgIGlmICghcGtBdHRhY2hlZCB8fCAhcG93ZXJLZXktPnN0YXJ0KHJlc291cmNlKSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHBrQXR0YWNoZWQpIHBvd2VyS2V5LT5kZXRhY2gocmVzb3VyY2UpOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgT1NTYWZlUmVsZWFzZU5VTEwocG93ZXJLZXkpOwogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQojZW5kaWYKICAgICAgICAgICAgICAgICAgICAvLyBUaGUgb2ZmbGluZSBkZXZpY2VzIGxpdmUgZm9yIHRoaXMgYm91bmRlZCBib290LiBJdHMKICAgICAgICAgICAgICAgICAgICAvLyBzZXJ2aWNlIGF0dGFjaG1lbnQgYW5kIHRpbWVyIHJlbWFpbiBnZW51aW5lIGxpdmUgb2JqZWN0cy4KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KI2lmIGRlZmluZWQoWE5VX1RBUkdFVF9PU19PU1gpICYmIFhOVV9UQVJHRVRfT1NfT1NYCiAgICAgICAgdW5zaWduZWQgYWxzTW9kZSA9IDA7CiAgICAgICAgaWYgKHJlc291cmNlICYmIG5hdGl2ZV9oaWRfY2xhc3Nfc2l6ZXNbMl0gPT0gMjAwICYmCiAgICAgICAgICAgICZzaGVuZ19hbHNfaGlkX3N0YXRpY19pbml0ICYmICZzaGVuZ19hbHNfaGlkX2FsbG9jYXRlICYmCiAgICAgICAgICAgIFBFX3BhcnNlX2Jvb3RfYXJnbigiYWxzIiwgJmFsc01vZGUsIHNpemVvZihhbHNNb2RlKSkgJiYgYWxzTW9kZSAhPSAwKSB7CiAgICAgICAgICAgIHZvaWQgKmFsc0hhbmRsZSA9IE9TTWV0YUNsYXNzOjpwcmVNb2RMb2FkKGdfa2VybmVsX2ttb2RfaW5mby5uYW1lKTsKICAgICAgICAgICAgaWYgKGFsc0hhbmRsZSkgewogICAgICAgICAgICAgICAgc2hlbmdfYWxzX2hpZF9zdGF0aWNfaW5pdCgpOwogICAgICAgICAgICAgICAgaWYgKE9TTWV0YUNsYXNzOjpwb3N0TW9kTG9hZChhbHNIYW5kbGUpID09IDApIHsKICAgICAgICAgICAgICAgICAgICBJT1NlcnZpY2UgKmFscyA9IHNoZW5nX2Fsc19oaWRfYWxsb2NhdGUoKTsKICAgICAgICAgICAgICAgICAgICBjb25zdCBib29sIGFsc0F0dGFjaGVkID0gYWxzICYmIGFscy0+bWV0YUNhc3QoIklPSElERXZlbnRTZXJ2aWNlIikgJiYgYWxzLT5pbml0KCkgJiYgYWxzLT5hdHRhY2gocmVzb3VyY2UpOwogICAgICAgICAgICAgICAgICAgIGlmICghYWxzQXR0YWNoZWQgfHwgIWFscy0+c3RhcnQocmVzb3VyY2UpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChhbHNBdHRhY2hlZCkgYWxzLT5kZXRhY2gocmVzb3VyY2UpOwogICAgICAgICAgICAgICAgICAgICAgICBPU1NhZmVSZWxlYXNlTlVMTChhbHMpOwogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KI2VuZGlmCiAgICAgICAgT1NTYWZlUmVsZWFzZU5VTEwocmVzb3VyY2UpO09TU2FmZVJlbGVhc2VOVUxMKG1hdGNoKTsKICAgIH0KICAgIG5hdGl2ZV9oaWRfc3RhZ2U9MztuYXRpdmVfaGlkX2NoZWNrcG9pbnQoKTsKfQp9Cgo=
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Default-off original HID observation; a separate explicit gate starts an
+// owned offline input source. No entitlement or original provider is replaced.
+#include <IOKit/IOService.h>
+#include <IOKit/IOLib.h>
+#include <libkern/c++/OSMetaClass.h>
+#include <libkern/c++/OSSymbol.h>
+#include <libkern/c++/OSIterator.h>
+#include <libkern/c++/OSNumber.h>
+#include <libkern/c++/OSKext.h>
+#include <kern/thread.h>
+#include <pexpert/pexpert.h>
+#include <mach/kmod.h>
+#include <mach/mach_time.h>
+#include <kern/clock.h>
+#if defined(XNU_TARGET_OS_OSX) && XNU_TARGET_OS_OSX
+#include <IOKit/pwr_mgt/RootDomain.h>
+#endif
+extern kmod_info_t g_kernel_kmod_info;
+extern "C" void native_hid_static_init(void) __asm__("__GLOBAL__sub_I_NativeHidInput.cpp");
+extern "C" IOService *native_hid_input_allocate(void);
+extern "C" IOService *native_hid_touch_allocate(void);
+extern "C" IOService *native_hid_power_key_allocate(void) __attribute__((weak_import));
+#if defined(XNU_TARGET_OS_OSX) && XNU_TARGET_OS_OSX
+extern "C" void sheng_als_hid_static_init(void) __asm__("__GLOBAL__sub_I_ShengAlsHidService.cpp") __attribute__((weak_import));
+extern "C" IOService *sheng_als_hid_allocate(void) __attribute__((weak_import));
+#endif
+extern "C" {
+extern kern_return_t OSKextLoadKextWithIdentifier(const char *);
+volatile uint32_t native_hid_stage,native_hid_resource_found;
+volatile int native_hid_load_status=-1;
+volatile int native_hid_matching_load_status=-1;
+volatile uint32_t native_hid_class_sizes[5];
+volatile int native_hid_input_meta_status=-1;
+volatile uint64_t native_hid_input_object;
+volatile uint32_t native_hid_input_events[8];
+volatile int native_hid_input_results[8]={-1,-1,-1,-1,-1,-1,-1,-1};
+volatile uint32_t native_hid_input_command;
+char native_hid_input_registry[2048];
+char native_hid_input_props[1024];
+extern volatile uint32_t native_legacy_transfer_calls;
+// Optional unattended Home presses for hardware, which has no external harness writing the mailbox:
+// offline-hid-auto-home=<seconds after the second presented frame>, offline-hid-auto-home-count (default 1)
+// and offline-hid-auto-home-interval (default 20 s). Disabled unless the first argument is set.
+static unsigned autoConfigured,autoFirst,autoCount,autoInterval,autoSent;
+static uint64_t autoNext,autoFrequency;
+static uint64_t counterNow(void){uint64_t v;__asm__ volatile("isb\n\tmrs %0, cntpct_el0":"=r"(v));return v;}
+bool native_hid_input_requested(void) {
+    if(native_legacy_transfer_calls<2)return false;
+    if(!autoConfigured) {
+        autoConfigured=1;autoFirst=0;autoCount=1;autoInterval=20;
+        PE_parse_boot_argn("offline-hid-auto-home",&autoFirst,sizeof(autoFirst));
+        PE_parse_boot_argn("offline-hid-auto-home-count",&autoCount,sizeof(autoCount));
+        PE_parse_boot_argn("offline-hid-auto-home-interval",&autoInterval,sizeof(autoInterval));
+        if(autoCount>8)autoCount=8;if(autoInterval<5)autoInterval=5;
+        __asm__ volatile("mrs %0, cntfrq_el0":"=r"(autoFrequency));
+        if(autoFirst && autoFrequency)autoNext=counterNow()+(uint64_t)autoFirst*autoFrequency;
+    }
+    if(autoFirst && autoFrequency && autoSent<autoCount && counterNow()>=autoNext) {
+        ++autoSent;autoNext+=(uint64_t)autoInterval*autoFrequency;return true;
+    }
+    if(native_hid_input_command!=1)return false;
+    native_hid_input_command=0;return true;
+}
+static void describeInput(IORegistryEntry *entry,unsigned depth,size_t &used) {
+    if(depth>4 || used>=sizeof(native_hid_input_registry)-128)return;
+    int count=snprintf(native_hid_input_registry+used,sizeof(native_hid_input_registry)-used,
+        "%u %s [%s]\n",depth,entry->getName(),entry->getMetaClass()->getClassName());
+    if(count<=0 || (size_t)count>=sizeof(native_hid_input_registry)-used)return;
+    used+=count;OSIterator *it=entry->getChildIterator(gIOServicePlane);
+    if(!it)return;
+    while(OSObject *child=it->getNextObject()) {
+        IORegistryEntry *next=OSDynamicCast(IORegistryEntry,child);
+        if(next)describeInput(next,depth+1,used);
+    }
+    it->release();
+}
+// Compact one property of the first IOHIDEventDriver below entry: XML tags dropped, key end -> '=', value end -> ' '.
+static IORegistryEntry *findEventDriver(IORegistryEntry *parent,unsigned depth) {
+    if(!depth)return nullptr;
+    OSIterator *it=parent->getChildIterator(gIOServicePlane);if(!it)return nullptr;
+    IORegistryEntry *found=nullptr;
+    while(OSObject *child=it->getNextObject()) {
+        IORegistryEntry *entry=OSDynamicCast(IORegistryEntry,child);
+        if(!entry)continue;
+        if(entry->metaCast("IOHIDEventDriver")){found=entry;break;}
+        if((found=findEventDriver(entry,depth-1)))break;
+    }
+    it->release();return found;
+}
+static void appendProperty(IORegistryEntry *driver,const char *key,const char *label,size_t &used) {
+    OSObject *value=driver->copyProperty(key);
+    int n=snprintf(native_hid_input_props+used,sizeof(native_hid_input_props)-used,"%s:",label);
+    if(n>0)used+=n;
+    if(value) {
+        OSSerialize *text=OSSerialize::withCapacity(4096);
+        if(text && value->serialize(text)) {
+            const char *in=text->text();bool tag=false;char name[16];unsigned nameLen=0;
+            for(unsigned i=0;in && in[i] && used<sizeof(native_hid_input_props)-2;++i) {
+                char c=in[i];
+                if(c=='<'){tag=true;nameLen=0;continue;}
+                if(tag) {
+                    if(c=='>') {
+                        tag=false;name[nameLen]=0;
+                        if(!strcmp(name,"/key"))native_hid_input_props[used++]='=';
+                        else if(name[0]=='/')native_hid_input_props[used++]=' ';
+                        else if(!strcmp(name,"true/")||!strcmp(name,"false/")){
+                            used+=snprintf(native_hid_input_props+used,sizeof(native_hid_input_props)-used,"%s ",name[0]=='t'?"T":"F");
+                        }
+                    } else if(nameLen<sizeof(name)-1)name[nameLen++]=c;
+                    continue;
+                }
+                if(c=='\n'||c=='\t')continue;
+                native_hid_input_props[used++]=c;
+            }
+        }
+        OSSafeReleaseNULL(text);OSSafeReleaseNULL(value);
+    } else if(used<sizeof(native_hid_input_props)-6) {memcpy(native_hid_input_props+used,"none ",5);used+=5;}
+    native_hid_input_props[used]=0;
+}
+static bool hasDigitizerPair(IORegistryEntry *driver) {
+    // The event driver can replace either property while this thread reads it.
+    OSObject *pageValue=driver->copyProperty("PrimaryUsagePage");
+    OSObject *usageValue=driver->copyProperty("PrimaryUsage");
+    OSNumber *page=OSDynamicCast(OSNumber,pageValue);
+    OSNumber *usage=OSDynamicCast(OSNumber,usageValue);
+    bool paired=page && usage && page->unsigned32BitValue()==0x0d && usage->unsigned32BitValue()==4;
+    OSSafeReleaseNULL(usageValue);
+    OSSafeReleaseNULL(pageValue);
+    return paired;
+}
+static void publishDigitizer(IORegistryEntry *driver) {
+    driver->setProperty("Built-In",kOSBooleanTrue);driver->setProperty("DisplayIntegrated",kOSBooleanTrue);
+    // backboardd (-[BKHIDDirectTouchEventProcessor processEvent:sender:dispatcher:], decoded from the target) drops a
+    // digitizer event unless the sending service has PrimaryUsagePage 0x0D and PrimaryUsage 1, 4 or 0x20
+    // ("ignoring digitizer event ... from unsupported service"). The combined device lists its keyboard collection
+    // first, so the services would publish (1,6); publish Digitizer/Touch Screen on the services after they have
+    // matched (setting it on the device would change driver matching, which is observed to depend on the layout).
+    driver->setProperty("PrimaryUsagePage",(unsigned long long)0x0d,32);driver->setProperty("PrimaryUsage",(unsigned long long)4,32);
+    // backboardd's digitizer filter is {DeviceUsagePage, DeviceUsage, Built-In}; make the flag visible on the
+    // interface (the event service's provider) as well, not only on the device two levels down.
+    if(IORegistryEntry *interface=driver->getParentEntry(gIOServicePlane)) {
+        interface->setProperty("Built-In",kOSBooleanTrue);interface->setProperty("DisplayIntegrated",kOSBooleanTrue);
+        interface->setProperty("PrimaryUsagePage",(unsigned long long)0x0d,32);interface->setProperty("PrimaryUsage",(unsigned long long)4,32);
+    }
+}
+// backboardd caches the pair when it first sees the service, about 110 ms after the DriverKit driver writes (1,6) and registers it. When
+// backboardd is already matching at that moment, the once-per-second check is too late and every touch is dropped for the whole boot. This
+// thread closes that window: it checks every 2 ms until the service has been registered for 10 s, at most 180 s.
+static void digitizerPairGuard(void *context,wait_result_t) {
+    IORegistryEntry *device=static_cast<IORegistryEntry *>(context);
+    unsigned stopAt=180000;
+    for(unsigned ms=0;ms<stopAt;ms+=2) {
+        if(IORegistryEntry *driver=findEventDriver(device,4)) {
+            if(device->getProperty("Built-In") && !hasDigitizerPair(driver)) {
+                publishDigitizer(driver);
+                IOLog("[hid] digitizer usage pair published at +%u ms\n",ms);
+            }
+            IOService *service=OSDynamicCast(IOService,driver);
+            if(stopAt==180000 && service && (service->getState()&kIOServiceRegisteredState) && ms+10000<stopAt)stopAt=ms+10000;
+        }
+        IOSleep(2);
+    }
+}
+__attribute__((noinline)) void native_hid_live_checkpoint(IOService *device) {
+    size_t used=0;native_hid_input_registry[0]=0;describeInput(device,0,used);
+    if(IORegistryEntry *driver=findEventDriver(device,4)) {
+        size_t props=0;native_hid_input_props[0]=0;
+        // backboardd's digitizer service classification reads Built-In/DisplayIntegrated from the event service it
+        // opened, not from the HID device below it; publish them on the service itself (idempotent, once per second).
+        // Set once only: every setProperty on a service with attached user clients is a registry property-change
+        // notification, and repeating it each second keeps backboardd/hidd busy re-evaluating the service.
+        // iPadOS 27: the event service is the kernel side of a DriverKit driver, which publishes its own usage pair (1,6) after it
+        // starts, later than the first check here; a pair read back as anything but (0x0d,4) is therefore published again.
+        static IORegistryEntry *publishedFor;
+        if(device->getProperty("Built-In") && (publishedFor!=driver || !hasDigitizerPair(driver))) {
+            publishedFor=driver;
+            publishDigitizer(driver);
+        }
+        // The Digitizer/DebugState dumps (appendProperty) are not read on hardware runs without a photograph and walk
+        // driver-internal state from a foreign thread; only the cheap Built-In readback stays.
+        appendProperty(driver,"Built-In","BI",props);
+        appendProperty(driver,"PrimaryUsagePage","PP",props);appendProperty(driver,"PrimaryUsage","PU",props);
+    }
+    __asm__ volatile("" ::: "memory");
+}
+// The time (mach units) of every touch report handed to the HID event driver (event 6), the newest 65536: the touch windows the
+// latency analysis is limited to. Allocated by BootDiagExport.c once the home screen draws (a static array of this size does not fit
+// the kernel's data segment).
+volatile uint64_t *native_touch_report_ring;
+volatile uint32_t native_touch_report_count;
+#if defined(XNU_TARGET_OS_OSX) && XNU_TARGET_OS_OSX
+extern volatile uint32_t native_keyboard_lid_closed __attribute__((weak_import));
+extern volatile uint32_t native_legacy_panel_off __attribute__((weak_import));
+extern volatile uint32_t sheng_system_sleeping __attribute__((weak_import));
+static volatile uint64_t gHidLastUserActivityMs;
+static void hidTickleUserActivity(void) {
+    if (&native_keyboard_lid_closed && __atomic_load_n(&native_keyboard_lid_closed, __ATOMIC_ACQUIRE) != 0u) return;
+    if (&native_legacy_panel_off && __atomic_load_n(&native_legacy_panel_off, __ATOMIC_ACQUIRE) != 0u) return;
+    if (&sheng_system_sleeping && __atomic_load_n(&sheng_system_sleeping, __ATOMIC_ACQUIRE) != 0u) return;
+    uint64_t ns = 0;
+    absolutetime_to_nanoseconds(mach_absolute_time(), &ns);
+    const uint64_t nowMs = ns / 1000000ull;
+    const uint64_t stamped = nowMs ? nowMs : 1ull;
+    uint64_t prev = __atomic_load_n(&gHidLastUserActivityMs, __ATOMIC_ACQUIRE);
+    if (prev && stamped >= prev && stamped - prev < 3000ull) return;
+    if (!__atomic_compare_exchange_n(&gHidLastUserActivityMs, &prev, stamped, false, __ATOMIC_ACQ_REL, __ATOMIC_RELAXED)) return;
+    if (IOPMrootDomain *root = IOService::getPMRootDomain()) {
+        IOService *src = reinterpret_cast<IOService *>(static_cast<uintptr_t>(native_hid_input_object));
+        root->requestUserActive(src ? src : static_cast<IOService *>(root), "sheng hid");
+    }
+}
+#endif
+void native_hid_input_observed(unsigned event,int result) {
+    if(event<8){native_hid_input_events[event]=native_hid_input_events[event]+1;native_hid_input_results[event]=result;}
+    if(event==6 && native_touch_report_ring) {
+        const uint32_t n=native_touch_report_count;
+        native_touch_report_ring[n&65535]=mach_absolute_time();
+        native_touch_report_count=n+1;
+    }
+#if defined(XNU_TARGET_OS_OSX) && XNU_TARGET_OS_OSX
+    if (result == 0 && (event == 5 || event == 6)) hidTickleUserActivity();
+#endif
+}
+__attribute__((noinline)) void native_hid_checkpoint(void) { __asm__ volatile("" ::: "memory"); }
+void native_hid_input_probe(void) {
+    unsigned enabled=0;
+    if(!PE_parse_boot_argn("offline-hid-input",&enabled,sizeof(enabled)) || enabled!=1)return;
+    if(native_hid_stage)return;
+    native_hid_stage=1;
+    native_hid_load_status=OSKextLoadKextWithIdentifier("com.apple.iokit.IOHIDFamily");
+    if(!native_hid_load_status)
+        native_hid_matching_load_status=OSKext::loadKextWithIdentifier("com.apple.iokit.IOHIDEventDriver",
+            true,false,kOSKextExcludeNone,kOSKextExcludeNone,nullptr);
+    native_hid_stage=2;
+    const char *names[]={"IOHIDUserDevice","IOHIDEventDriver","IOHIDEventService","IOHIDResourceDeviceUserClient","IOHIDDevice"};
+    for(unsigned i=0;i<5;++i) {
+        const OSSymbol *name=OSSymbol::withCString(names[i]);
+        const OSMetaClass *meta=name?OSMetaClass::getMetaClassWithName(name):nullptr;
+        if(meta)native_hid_class_sizes[i]=meta->getClassSize();
+        OSSafeReleaseNULL(name);
+    }
+    if(native_hid_load_status==0) {
+        OSDictionary *match=IOService::serviceMatching("IOHIDResource");
+        IOService *resource=match?IOService::waitForMatchingService(match,5000000000ULL):nullptr;
+        native_hid_resource_found=resource!=nullptr;
+        unsigned sendHome=0;PE_parse_boot_argn("offline-hid-home",&sendHome,sizeof(sendHome));
+        if(resource && sendHome==1 && native_hid_class_sizes[4]==208) {
+            void *handle=OSMetaClass::preModLoad(g_kernel_kmod_info.name);
+            if(handle) {
+                native_hid_static_init();native_hid_input_meta_status=OSMetaClass::postModLoad(handle);
+                if(!native_hid_input_meta_status) {
+                    IOService *device=native_hid_input_allocate();
+                    native_hid_input_object=(uintptr_t)device;
+                    bool valid=device && device->metaCast("IOHIDDevice") && device->init();
+                    native_hid_input_observed(0,valid?0:kIOReturnError);
+                    bool attached=valid && device->attach(resource);
+                    native_hid_input_observed(1,attached?0:kIOReturnError);
+                    bool started=attached && device->start(resource);
+                    if(!started) {
+                        native_hid_input_observed(7,kIOReturnError);
+                        if(attached)device->detach(resource);
+                        OSSafeReleaseNULL(device);native_hid_input_object=0;
+                    }
+                    unsigned touchHid=0;
+                    unsigned split=0;
+#if defined(XNU_TARGET_OS_OSX) && XNU_TARGET_OS_OSX
+                    split=1;
+#endif
+                    PE_parse_boot_argn("touch-split",&split,sizeof(split));
+                    if(started && split==1 && PE_parse_boot_argn("touch-hid",&touchHid,sizeof(touchHid)) && touchHid==1) {
+                        // Separate digitizer service (primary usage Digitizer/Touch Screen, Built-In).
+                        IOService *touch=native_hid_touch_allocate();
+                        bool touchStarted=touch && touch->metaCast("IOHIDDevice") && touch->init() && touch->attach(resource) && touch->start(resource);
+                        if(!touchStarted && touch){touch->detach(resource);OSSafeReleaseNULL(touch);}
+                    }
+                    if(started && split!=1) {
+                        thread_t guard=nullptr;
+                        if(kernel_thread_start(digitizerPairGuard,device,&guard)==KERN_SUCCESS)thread_deallocate(guard);
+                    }
+#if !(defined(XNU_TARGET_OS_OSX) && XNU_TARGET_OS_OSX)
+                    unsigned buttons = 0;
+                    if (started && native_hid_power_key_allocate &&
+                        PE_parse_boot_argn("buttons", &buttons, sizeof buttons) && buttons == 1) {
+                        // Dedicated Consumer Control (0x0C/0x01) power/volume key HID service for iPadOS 27.
+                        IOService *powerKey = native_hid_power_key_allocate();
+                        const bool pkAttached = powerKey && powerKey->metaCast("IOHIDDevice") && powerKey->init() && powerKey->attach(resource);
+                        if (!pkAttached || !powerKey->start(resource)) {
+                            if (pkAttached) powerKey->detach(resource);
+                            OSSafeReleaseNULL(powerKey);
+                        }
+                    }
+#endif
+                    // The offline devices live for this bounded boot. Its
+                    // service attachment and timer remain genuine live objects.
+                }
+            }
+        }
+#if defined(XNU_TARGET_OS_OSX) && XNU_TARGET_OS_OSX
+        unsigned alsMode = 0;
+        if (resource && native_hid_class_sizes[2] == 200 &&
+            &sheng_als_hid_static_init && &sheng_als_hid_allocate &&
+            PE_parse_boot_argn("als", &alsMode, sizeof(alsMode)) && alsMode != 0) {
+            void *alsHandle = OSMetaClass::preModLoad(g_kernel_kmod_info.name);
+            if (alsHandle) {
+                sheng_als_hid_static_init();
+                if (OSMetaClass::postModLoad(alsHandle) == 0) {
+                    IOService *als = sheng_als_hid_allocate();
+                    const bool alsAttached = als && als->metaCast("IOHIDEventService") && als->init() && als->attach(resource);
+                    if (!alsAttached || !als->start(resource)) {
+                        if (alsAttached) als->detach(resource);
+                        OSSafeReleaseNULL(als);
+                    }
+                }
+            }
+        }
+#endif
+        OSSafeReleaseNULL(resource);OSSafeReleaseNULL(match);
+    }
+    native_hid_stage=3;native_hid_checkpoint();
+}
+}
+

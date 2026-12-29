@@ -1,1 +1,115 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJWYWxpZGF0ZSB0aGUgcHJvZHVjdGlvbiBsYXVuY2hkLWNhY2hlIG1lcmdlIHdpdGggdGhlIHNlbGVjdGVkIG9yaWdpbmFsIE9TLiIiIgppbXBvcnQgYXJncGFyc2UKaW1wb3J0IGN0eXBlcwppbXBvcnQgaGFzaGxpYgppbXBvcnQgaW1wb3J0bGliLnV0aWwKaW1wb3J0IGpzb24KZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCBwbGlzdGxpYgppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgdGVtcGZpbGUKaW1wb3J0IHRvbWxsaWIKCnJvb3QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpwYXJzZXIgPSBhcmdwYXJzZS5Bcmd1bWVudFBhcnNlcihkZXNjcmlwdGlvbj1fX2RvY19fKQpwYXJzZXIuYWRkX2FyZ3VtZW50KCctLW9zLXJvb3QnLCB0eXBlPVBhdGgsIHJlcXVpcmVkPVRydWUpCmFyZ3MgPSBwYXJzZXIucGFyc2VfYXJncygpCmJ1aWxkZXIgPSByb290LnBhcmVudCAvICdVbmlYTlUvc2NyaXB0cy9idWlsZC1ib290LXJ1bnRpbWUucHknCnNwZWMgPSBpbXBvcnRsaWIudXRpbC5zcGVjX2Zyb21fZmlsZV9sb2NhdGlvbignYm9vdF9ydW50aW1lJywgYnVpbGRlcikKbW9kdWxlID0gaW1wb3J0bGliLnV0aWwubW9kdWxlX2Zyb21fc3BlYyhzcGVjKQpzcGVjLmxvYWRlci5leGVjX21vZHVsZShtb2R1bGUpCnNvdXJjZSA9IGFyZ3Mub3Nfcm9vdCAvICdTeXN0ZW0vTGlicmFyeS94cGMvbGF1bmNoZC5wbGlzdCcKb3JpZ2luYWwgPSBwbGlzdGxpYi5sb2Fkcyhzb3VyY2UucmVhZF9ieXRlcygpKQphc3NlcnQgb3JpZ2luYWxbJ1ZlcnNpb25OdW1iZXInXSA9PSA3CmtleSA9ICcvU3lzdGVtL0xpYnJhcnkvTGF1bmNoRGFlbW9ucy9vcmcudW5peG51LndpZmkuc3VwcGxpY2FudC5wbGlzdCcKb3V0ID0gcm9vdCAvICdidWlsZC93aWZpLWxhdW5jaGQnCm91dC5ta2RpcihleGlzdF9vaz1UcnVlKQoob3V0IC8gJ3JlcG9ydC5qc29uJykudW5saW5rKG1pc3Npbmdfb2s9VHJ1ZSkKd2l0aCB0ZW1wZmlsZS5UZW1wb3JhcnlEaXJlY3RvcnkoKSBhcyB0ZDoKICAgIHdvcmsgPSBQYXRoKHRkKQogICAgam9iID0geydMYWJlbCc6ICdvcmcudW5peG51LndpZmkuc3VwcGxpY2FudCcsICdQcm9ncmFtQXJndW1lbnRzJzogWwogICAgICAgICcvdXNyL2xpYmV4ZWMvdW5peG51LXdwYV9zdXBwbGljYW50JywgJy1Ec2hlbmcnLCAnLWllbjAnXSwKICAgICAgICAnUnVuQXRMb2FkJzogVHJ1ZSwgJ0tlZXBBbGl2ZSc6IFRydWV9CiAgICBkYWVtb25zID0gd29yayAvICdkYWVtb25zJwogICAgZGFlbW9ucy5ta2RpcigpCiAgICBwbGlzdCA9IGRhZW1vbnMgLyBQYXRoKGtleSkubmFtZQogICAgcGxpc3Qud3JpdGVfYnl0ZXMocGxpc3RsaWIuZHVtcHMoam9iKSkKICAgIG1lcmdlZCA9IHdvcmsgLyAnbWVyZ2VkLnBsaXN0JwogICAgcmVwb3J0ID0gbW9kdWxlLm1lcmdlX2xhdW5jaGRfY2FjaGUoc291cmNlLCBkYWVtb25zLCBtZXJnZWQpCiAgICBkYXRhID0gcGxpc3RsaWIubG9hZHMobWVyZ2VkLnJlYWRfYnl0ZXMoKSkKICAgIGFzc2VydCBkYXRhWydMYXVuY2hEYWVtb25zJ10ucG9wKGtleSkgPT0gam9iIGFuZCBkYXRhID09IG9yaWdpbmFsCiAgICAjIEV4ZXJjaXNlIHRoZSBob3N0IE9TIGNvbnN1bWVyIHRvbywgcmF0aGVyIHRoYW4gY2hlY2tpbmcgb25seSBQeXRob24ncwogICAgIyByZWFkZXIuIFRhcmdldCBpUGFkT1MgcHJpdmF0ZS1wYXJzZXIgYWNjZXB0YW5jZSBpcyByZWNvcmRlZCBvbiBkZXZpY2UuCiAgICB4cGMgPSBjdHlwZXMuQ0RMTCgnL3Vzci9saWIvc3lzdGVtL2xpYnhwYy5keWxpYicpCiAgICB4cGMueHBjX2NyZWF0ZV9mcm9tX3BsaXN0LmFyZ3R5cGVzID0gW2N0eXBlcy5jX3ZvaWRfcCwgY3R5cGVzLmNfc2l6ZV90XQogICAgeHBjLnhwY19jcmVhdGVfZnJvbV9wbGlzdC5yZXN0eXBlID0gY3R5cGVzLmNfdm9pZF9wCiAgICB4cGMueHBjX2RpY3Rpb25hcnlfZ2V0X3ZhbHVlLmFyZ3R5cGVzID0gW2N0eXBlcy5jX3ZvaWRfcCwgY3R5cGVzLmNfY2hhcl9wXQogICAgeHBjLnhwY19kaWN0aW9uYXJ5X2dldF92YWx1ZS5yZXN0eXBlID0gY3R5cGVzLmNfdm9pZF9wCiAgICB4cGMueHBjX2RpY3Rpb25hcnlfZ2V0X2NvdW50LmFyZ3R5cGVzID0gW2N0eXBlcy5jX3ZvaWRfcF0KICAgIHhwYy54cGNfZGljdGlvbmFyeV9nZXRfY291bnQucmVzdHlwZSA9IGN0eXBlcy5jX3NpemVfdAogICAgeHBjLnhwY19hcnJheV9nZXRfc3RyaW5nLmFyZ3R5cGVzID0gW2N0eXBlcy5jX3ZvaWRfcCwgY3R5cGVzLmNfc2l6ZV90XQogICAgeHBjLnhwY19hcnJheV9nZXRfc3RyaW5nLnJlc3R5cGUgPSBjdHlwZXMuY19jaGFyX3AKICAgIHhwYy54cGNfcmVsZWFzZS5hcmd0eXBlcyA9IFtjdHlwZXMuY192b2lkX3BdCiAgICByYXcgPSBtZXJnZWQucmVhZF9ieXRlcygpOyBidWZmZXIgPSBjdHlwZXMuY3JlYXRlX3N0cmluZ19idWZmZXIocmF3KQogICAgcGFyc2VkID0geHBjLnhwY19jcmVhdGVfZnJvbV9wbGlzdChidWZmZXIsIGxlbihyYXcpKQogICAgYXNzZXJ0IHBhcnNlZAogICAgZGFlbW9uX2RpY3QgPSB4cGMueHBjX2RpY3Rpb25hcnlfZ2V0X3ZhbHVlKHBhcnNlZCwgYidMYXVuY2hEYWVtb25zJykKICAgIGFzc2VydCB4cGMueHBjX2RpY3Rpb25hcnlfZ2V0X2NvdW50KGRhZW1vbl9kaWN0KSA9PSBsZW4ob3JpZ2luYWxbJ0xhdW5jaERhZW1vbnMnXSkgKyAxCiAgICBvd25lciA9IHhwYy54cGNfZGljdGlvbmFyeV9nZXRfdmFsdWUoZGFlbW9uX2RpY3QsIGtleS5lbmNvZGUoKSkKICAgIGFyZ3VtZW50cyA9IHhwYy54cGNfZGljdGlvbmFyeV9nZXRfdmFsdWUob3duZXIsIGInUHJvZ3JhbUFyZ3VtZW50cycpCiAgICBhc3NlcnQgeHBjLnhwY19hcnJheV9nZXRfc3RyaW5nKGFyZ3VtZW50cywgMCkgPT0gam9iWydQcm9ncmFtQXJndW1lbnRzJ11bMF0uZW5jb2RlKCkKICAgIHhwYy54cGNfcmVsZWFzZShwYXJzZWQpCiAgICAjIERldGVybWluaXN0aWMgcmVidWlsZCBmcm9tIHRoZSBvcmlnaW5hbCBjYWNoZTsgbmV2ZXIgbWVyZ2UgYSBwcmV2aW91cwogICAgIyBvdmVybGF5IGluIHBsYWNlIG9yIHNpbGVudGx5IHJlcGxhY2UgYSBzeXN0ZW0tb3duZWQgam9iLgogICAgZmlyc3QgPSBtZXJnZWQucmVhZF9ieXRlcygpCiAgICBzaWduYXR1cmVfcmVwb3J0ID0gbW9kdWxlLnNpZ25fbGF1bmNoZF9jYWNoZShtZXJnZWQpCiAgICBzaWduYXR1cmUgPSBtZXJnZWQud2l0aF9zdWZmaXgoJy5wbGlzdC5zaWcnKQogICAgYXNzZXJ0IG1vZHVsZS52ZXJpZmllZF9jZGhhc2gobWVyZ2VkLCBzaWduYXR1cmUpID09IHNpZ25hdHVyZV9yZXBvcnRbJ2NkaGFzaCddCiAgICBjaGFuZ2VkID0gYnl0ZWFycmF5KGZpcnN0KTsgY2hhbmdlZFsxMDBdIF49IDE7IG1lcmdlZC53cml0ZV9ieXRlcyhjaGFuZ2VkKQogICAgcmVqZWN0ZWQgPSBzdWJwcm9jZXNzLnJ1bihbJ2NvZGVzaWduJywgJy0tdmVyaWZ5JywgJy0tc3RyaWN0JywgJy0tZGV0YWNoZWQnLAogICAgICAgIHN0cihzaWduYXR1cmUpLCBzdHIobWVyZ2VkKV0sIGNhcHR1cmVfb3V0cHV0PVRydWUpCiAgICBhc3NlcnQgcmVqZWN0ZWQucmV0dXJuY29kZSAhPSAwCiAgICBtZXJnZWQud3JpdGVfYnl0ZXMoZmlyc3QpCiAgICBtb2R1bGUubWVyZ2VfbGF1bmNoZF9jYWNoZShzb3VyY2UsIGRhZW1vbnMsIG1lcmdlZCkKICAgIGFzc2VydCBmaXJzdCA9PSBtZXJnZWQucmVhZF9ieXRlcygpCiAgICBtb2R1bGUuc2lnbl9sYXVuY2hkX2NhY2hlKG1lcmdlZCkKICAgIGFzc2VydCBtb2R1bGUudmVyaWZpZWRfY2RoYXNoKG1lcmdlZCwgc2lnbmF0dXJlKSA9PSBzaWduYXR1cmVfcmVwb3J0WydjZGhhc2gnXQogICAgdHJ5OgogICAgICAgIG1vZHVsZS5tZXJnZV9sYXVuY2hkX2NhY2hlKG1lcmdlZCwgZGFlbW9ucywgd29yayAvICdiYWQucGxpc3QnKQogICAgZXhjZXB0IFZhbHVlRXJyb3I6CiAgICAgICAgcGFzcwogICAgZWxzZToKICAgICAgICByYWlzZSBBc3NlcnRpb25FcnJvcignZXhpc3Rpbmcgam9iIGFjY2VwdGVkJykKICAgICMgVmVyaWZ5IHRoZSBib2FyZCdzIGlQYWRPUyAyNyBwZXItam9iIHNldHRpbmdzIGFnYWluc3QgdGhlIGFjdHVhbCBPUyBjYWNoZS4KICAgIHdpdGggKHJvb3QgLyAnYm9hcmQudG9tbCcpLm9wZW4oJ3JiJykgYXMgc3RyZWFtOgogICAgICAgIG92ZXJyaWRlcyA9IHRvbWxsaWIubG9hZChzdHJlYW0pWydwYXlsb2FkJ11bJ3J1bnRpbWUnXVsnbGF1bmNoZF9qb2JfZW52aXJvbm1lbnQnXQogICAgaWNvbl9sYWJlbCA9ICdjb20uYXBwbGUuaWNvbnNlcnZpY2VzLmljb25zZXJ2aWNlc2FnZW50JwogICAgYXNzZXJ0IG92ZXJyaWRlcyA9PSB7aWNvbl9sYWJlbDogeydGT1JDRV9TT0ZUV0FSRV9SRU5ERVJFUic6ICcwJywgJ0NJX0VOQUJMRV9NRVRBTF9HUFUnOiAnMCd9fQogICAgcHJvZmlsZV9jYWNoZSA9IHdvcmsgLyAnaWNvbi5wbGlzdCcKICAgIG1vZHVsZS5tZXJnZV9sYXVuY2hkX2NhY2hlKHNvdXJjZSwgZGFlbW9ucywgcHJvZmlsZV9jYWNoZSwgb3ZlcnJpZGVzKQogICAgcHJvZmlsZSA9IHBsaXN0bGliLmxvYWRzKHByb2ZpbGVfY2FjaGUucmVhZF9ieXRlcygpKQogICAgYXNzZXJ0IHByb2ZpbGVbJ0xhdW5jaERhZW1vbnMnXS5wb3Aoa2V5KSA9PSBqb2IKICAgIGljb25fa2V5ID0gJy9TeXN0ZW0vTGlicmFyeS9MYXVuY2hEYWVtb25zLycgKyBpY29uX2xhYmVsICsgJy5wbGlzdCcKICAgIGZvciBuYW1lLCB2YWx1ZSBpbiBvdmVycmlkZXNbaWNvbl9sYWJlbF0uaXRlbXMoKToKICAgICAgICBhc3NlcnQgcHJvZmlsZVsnTGF1bmNoRGFlbW9ucyddW2ljb25fa2V5XVsnRW52aXJvbm1lbnRWYXJpYWJsZXMnXS5wb3AobmFtZSkgPT0gdmFsdWUKICAgIGFzc2VydCBwcm9maWxlID09IG9yaWdpbmFsCiAgICB0cnk6CiAgICAgICAgbW9kdWxlLm1lcmdlX2xhdW5jaGRfY2FjaGUoc291cmNlLCBkYWVtb25zLCB3b3JrIC8gJ2JhZC5wbGlzdCcsIHsnbWlzc2luZy5qb2InOiB7J01PREUnOiAnMSd9fSkKICAgIGV4Y2VwdCBWYWx1ZUVycm9yOgogICAgICAgIHBhc3MKICAgIGVsc2U6CiAgICAgICAgcmFpc2UgQXNzZXJ0aW9uRXJyb3IoJ21pc3NpbmcgT1Mgam9iIGFjY2VwdGVkJykKICAgIGpvYlsnTGFiZWwnXSA9ICdjb20uYXBwbGUud2lmaWQnCiAgICBwbGlzdC53cml0ZV9ieXRlcyhwbGlzdGxpYi5kdW1wcyhqb2IpKQogICAgdHJ5OgogICAgICAgIG1vZHVsZS5tZXJnZV9sYXVuY2hkX2NhY2hlKHNvdXJjZSwgZGFlbW9ucywgd29yayAvICdiYWQucGxpc3QnKQogICAgZXhjZXB0IFZhbHVlRXJyb3I6CiAgICAgICAgcGFzcwogICAgZWxzZToKICAgICAgICByYWlzZSBBc3NlcnRpb25FcnJvcignc3lzdGVtIGpvYiBsYWJlbCBhY2NlcHRlZCcpCnJlcG9ydC51cGRhdGUocGFzc2VkPVRydWUsIGhhcmR3YXJlX3NlcnZpY2Vfc3RhcnRlZD1GYWxzZSwKICAgIGJ1aWxkZXJfc2hhMjU2PWhhc2hsaWIuc2hhMjU2KGJ1aWxkZXIucmVhZF9ieXRlcygpKS5oZXhkaWdlc3QoKSwKICAgIGRldGFjaGVkX3NpZ25hdHVyZT1zaWduYXR1cmVfcmVwb3J0LCB0YW1wZXJlZF9wYWdlX3JlamVjdGVkPVRydWUsIGhvc3RfbGlieHBjX3BhcnNlZD1UcnVlKQoob3V0IC8gJ3JlcG9ydC5qc29uJykud3JpdGVfdGV4dChqc29uLmR1bXBzKHJlcG9ydCwgaW5kZW50PTIpICsgJ1xuJykKcHJpbnQoZiJsYXVuY2hkIGNhY2hlOiB7cmVwb3J0WydvcmlnaW5hbF9qb2JzJ119IG9yaWdpbmFsIGpvYnMgcHJlc2VydmVkLCBvbmUgb3duZXIgam9iIGFkZGVkOyBkZXRhY2hlZCBzaWduYXR1cmUgdmFsaWRhdGVzLCB0YW1wZXJlZCBwYWdlIHJlamVjdGVkLCBkZXRlcm1pbmlzdGljIHJlYnVpbGQgYW5kIGNvbGxpc2lvbiByZWplY3Rpb24gcGFzcyIpCg==
+#!/usr/bin/env python3
+"""Validate the production launchd-cache merge with the selected original OS."""
+import argparse
+import ctypes
+import hashlib
+import importlib.util
+import json
+from pathlib import Path
+import plistlib
+import subprocess
+import tempfile
+import tomllib
+
+root = Path(__file__).resolve().parents[1]
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--os-root', type=Path, required=True)
+args = parser.parse_args()
+builder = root.parent / 'UniXNU/scripts/build-boot-runtime.py'
+spec = importlib.util.spec_from_file_location('boot_runtime', builder)
+module = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(module)
+source = args.os_root / 'System/Library/xpc/launchd.plist'
+original = plistlib.loads(source.read_bytes())
+assert original['VersionNumber'] == 7
+key = '/System/Library/LaunchDaemons/org.unixnu.wifi.supplicant.plist'
+out = root / 'build/wifi-launchd'
+out.mkdir(exist_ok=True)
+(out / 'report.json').unlink(missing_ok=True)
+with tempfile.TemporaryDirectory() as td:
+    work = Path(td)
+    job = {'Label': 'org.unixnu.wifi.supplicant', 'ProgramArguments': [
+        '/usr/libexec/unixnu-wpa_supplicant', '-Dsheng', '-ien0'],
+        'RunAtLoad': True, 'KeepAlive': True}
+    daemons = work / 'daemons'
+    daemons.mkdir()
+    plist = daemons / Path(key).name
+    plist.write_bytes(plistlib.dumps(job))
+    merged = work / 'merged.plist'
+    report = module.merge_launchd_cache(source, daemons, merged)
+    data = plistlib.loads(merged.read_bytes())
+    assert data['LaunchDaemons'].pop(key) == job and data == original
+    # Exercise the host OS consumer too, rather than checking only Python's
+    # reader. Target iPadOS private-parser acceptance is recorded on device.
+    xpc = ctypes.CDLL('/usr/lib/system/libxpc.dylib')
+    xpc.xpc_create_from_plist.argtypes = [ctypes.c_void_p, ctypes.c_size_t]
+    xpc.xpc_create_from_plist.restype = ctypes.c_void_p
+    xpc.xpc_dictionary_get_value.argtypes = [ctypes.c_void_p, ctypes.c_char_p]
+    xpc.xpc_dictionary_get_value.restype = ctypes.c_void_p
+    xpc.xpc_dictionary_get_count.argtypes = [ctypes.c_void_p]
+    xpc.xpc_dictionary_get_count.restype = ctypes.c_size_t
+    xpc.xpc_array_get_string.argtypes = [ctypes.c_void_p, ctypes.c_size_t]
+    xpc.xpc_array_get_string.restype = ctypes.c_char_p
+    xpc.xpc_release.argtypes = [ctypes.c_void_p]
+    raw = merged.read_bytes(); buffer = ctypes.create_string_buffer(raw)
+    parsed = xpc.xpc_create_from_plist(buffer, len(raw))
+    assert parsed
+    daemon_dict = xpc.xpc_dictionary_get_value(parsed, b'LaunchDaemons')
+    assert xpc.xpc_dictionary_get_count(daemon_dict) == len(original['LaunchDaemons']) + 1
+    owner = xpc.xpc_dictionary_get_value(daemon_dict, key.encode())
+    arguments = xpc.xpc_dictionary_get_value(owner, b'ProgramArguments')
+    assert xpc.xpc_array_get_string(arguments, 0) == job['ProgramArguments'][0].encode()
+    xpc.xpc_release(parsed)
+    # Deterministic rebuild from the original cache; never merge a previous
+    # overlay in place or silently replace a system-owned job.
+    first = merged.read_bytes()
+    signature_report = module.sign_launchd_cache(merged)
+    signature = merged.with_suffix('.plist.sig')
+    assert module.verified_cdhash(merged, signature) == signature_report['cdhash']
+    changed = bytearray(first); changed[100] ^= 1; merged.write_bytes(changed)
+    rejected = subprocess.run(['codesign', '--verify', '--strict', '--detached',
+        str(signature), str(merged)], capture_output=True)
+    assert rejected.returncode != 0
+    merged.write_bytes(first)
+    module.merge_launchd_cache(source, daemons, merged)
+    assert first == merged.read_bytes()
+    module.sign_launchd_cache(merged)
+    assert module.verified_cdhash(merged, signature) == signature_report['cdhash']
+    try:
+        module.merge_launchd_cache(merged, daemons, work / 'bad.plist')
+    except ValueError:
+        pass
+    else:
+        raise AssertionError('existing job accepted')
+    # Verify the board's iPadOS 27 per-job settings against the actual OS cache.
+    with (root / 'board.toml').open('rb') as stream:
+        overrides = tomllib.load(stream)['payload']['runtime']['launchd_job_environment']
+    icon_label = 'com.apple.iconservices.iconservicesagent'
+    assert overrides == {icon_label: {'FORCE_SOFTWARE_RENDERER': '0', 'CI_ENABLE_METAL_GPU': '0'}}
+    profile_cache = work / 'icon.plist'
+    module.merge_launchd_cache(source, daemons, profile_cache, overrides)
+    profile = plistlib.loads(profile_cache.read_bytes())
+    assert profile['LaunchDaemons'].pop(key) == job
+    icon_key = '/System/Library/LaunchDaemons/' + icon_label + '.plist'
+    for name, value in overrides[icon_label].items():
+        assert profile['LaunchDaemons'][icon_key]['EnvironmentVariables'].pop(name) == value
+    assert profile == original
+    try:
+        module.merge_launchd_cache(source, daemons, work / 'bad.plist', {'missing.job': {'MODE': '1'}})
+    except ValueError:
+        pass
+    else:
+        raise AssertionError('missing OS job accepted')
+    job['Label'] = 'com.apple.wifid'
+    plist.write_bytes(plistlib.dumps(job))
+    try:
+        module.merge_launchd_cache(source, daemons, work / 'bad.plist')
+    except ValueError:
+        pass
+    else:
+        raise AssertionError('system job label accepted')
+report.update(passed=True, hardware_service_started=False,
+    builder_sha256=hashlib.sha256(builder.read_bytes()).hexdigest(),
+    detached_signature=signature_report, tampered_page_rejected=True, host_libxpc_parsed=True)
+(out / 'report.json').write_text(json.dumps(report, indent=2) + '\n')
+print(f"launchd cache: {report['original_jobs']} original jobs preserved, one owner job added; detached signature validates, tampered page rejected, deterministic rebuild and collision rejection pass")

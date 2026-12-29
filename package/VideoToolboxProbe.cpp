@@ -1,1 +1,14 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEdQTC0yLjAtb25seSAqLwovKiBUaGUgYm9hcmQgaGFsZiBvZiBWaWRlb1Rvb2xib3gncyBwYXJhdmlydHVhbGl6ZWQgY29kZWNzIG9uIHNoZW5nOiBvbmNlIFZpZGVvUHJvYmUuY3BwIGhhcyB0aGUgaXJpcyBwbGF0Zm9ybSB1cCwgdGhlIHRyYW5zcG9ydAogKiByZWdpc3RlcnMgaXRzIGNsYXNzZXMgYW5kIHB1Ymxpc2hlcyBBcHBsZVZpZGVvVG9vbGJveFBhcmF2aXJ0dWFsaXphdGlvbkRyaXZlciAoZHJpdmVycy9RY29tSXJpcy9rZXJuZWwvVnRQYXJhdmlydC5jcHApLCB3aG9zZQogKiBob3N0IChWdEhvc3QuY3BwKSBkZWNvZGVzIG9uIHRoZSBpcmlzIGRlY29kZXIgZGV2aWNlIChJcmlzTWVkaWEuY3BwKS4gdnQtcGFyYXZpcnQ9MCBsZWF2ZXMgVmlkZW9Ub29sYm94IGl0cyBvd24gY29kZWNzLiAqLwpleHRlcm4gIkMiIGludCB2dF9wYXJhdmlydF9hdHRhY2godm9pZCk7Ci8qIDEgYXR0YWNoZWQsIC0xIGZhaWxlZCwgMCBub3QgcmVhY2hlZCAqLwpleHRlcm4gIkMiIHZvbGF0aWxlIGludCBuYXRpdmVfdnRwdl9zdGF0c1s0XTsKdm9sYXRpbGUgaW50IG5hdGl2ZV92dHB2X3N0YXRzWzRdOwoKLyogQ2FsbGVkIGJ5IFZpZGVvUHJvYmUuY3BwIG9uY2UgdGhlIGlyaXMgcGxhdGZvcm0gaXMgcmVhZHkuICovCmV4dGVybiAiQyIgdm9pZCBxY29tX2lyaXNfdmlkZW9fcHVibGlzaCh2b2lkKQp7CiAgICBuYXRpdmVfdnRwdl9zdGF0c1swXSA9IHZ0X3BhcmF2aXJ0X2F0dGFjaCgpID8gLTEgOiAxOwp9Cg==
+/* SPDX-License-Identifier: GPL-2.0-only */
+/* The board half of VideoToolbox's paravirtualized codecs on sheng: once VideoProbe.cpp has the iris platform up, the transport
+ * registers its classes and publishes AppleVideoToolboxParavirtualizationDriver (drivers/QcomIris/kernel/VtParavirt.cpp), whose
+ * host (VtHost.cpp) decodes on the iris decoder device (IrisMedia.cpp). vt-paravirt=0 leaves VideoToolbox its own codecs. */
+extern "C" int vt_paravirt_attach(void);
+/* 1 attached, -1 failed, 0 not reached */
+extern "C" volatile int native_vtpv_stats[4];
+volatile int native_vtpv_stats[4];
+
+/* Called by VideoProbe.cpp once the iris platform is ready. */
+extern "C" void qcom_iris_video_publish(void)
+{
+    native_vtpv_stats[0] = vt_paravirt_attach() ? -1 : 1;
+}

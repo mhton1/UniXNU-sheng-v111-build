@@ -1,1 +1,78 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KLyogU2luZ2xlIGF1ZGlvLXRocmVhZCBvd25lcnNoaXAuIEEgdGltZWxpbmUgcGVyaW9kIGlzIG5ldmVyIGEgdHJhbnNhY3Rpb24gSUQuCiAqIFRva2VucyBjb21lIGZyb20gdGhlIHNhbWUgbW9ub3RvbmljIGFsbG9jYXRvciBhcyBjb21tYW5kcyBhbmQgbmV2ZXIgcmVzdGFydC4KICogU3RvcCByZXRpcmVzIGlkZW50aXRpZXMgYmVmb3JlIHdhaXRpbmcsIHNvIGxhdGUgY29tcGxldGlvbnMgY2Fubm90IHJlZmlsbC4gKi8KI2lmbmRlZiBTSEVOR19BVURJT19TVFJFQU1fSAojZGVmaW5lIFNIRU5HX0FVRElPX1NUUkVBTV9ICiNpbmNsdWRlICJTaGVuZ0F1ZGlvUmVhY2guaCIKI2RlZmluZSBBUl9TVFJFQU1fU0xPVFMgOHUKdHlwZWRlZiBzdHJ1Y3QgewogICAgdWludDMyX3QgdG9rZW4sIGFjdGl2ZTsKfSBBclN0cmVhbVNsb3Q7CnR5cGVkZWYgc3RydWN0IHsKICAgIHVpbnQ2NF90IGJhc2U7CiAgICB1aW50MzJfdCBieXRlcywgc2xvdHMsIGhhbmRsZSwgcG9ydCwgZW5kcG9pbnQsIGNhcHR1cmUsIGFjdGl2ZSwgcG9pc29uZWQ7CiAgICB1aW50MzJfdCBwZW5kaW5nLCBjdXJzb3IsIHJlamVjdGVkOwogICAgQXJTdHJlYW1TbG90IHNsb3RbQVJfU1RSRUFNX1NMT1RTXTsKfSBBclN0cmVhbTsKCnN0YXRpYyBpbmxpbmUgdm9pZCBhcl9zdHJlYW1fcmV0aXJlKEFyU3RyZWFtICpzKSB7CiAgICBzLT5hY3RpdmUgPSBzLT5wZW5kaW5nID0gMDsKICAgIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCBBUl9TVFJFQU1fU0xPVFM7ICsraSkgcy0+c2xvdFtpXS5hY3RpdmUgPSAwOwp9CnN0YXRpYyBpbmxpbmUgaW50IGFyX3N0cmVhbV9iZWdpbihBclN0cmVhbSAqcywgdWludDY0X3QgYmFzZSwgdWludDMyX3QgYnl0ZXMsIHVpbnQzMl90IHNsb3RzLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdWludDMyX3QgaGFuZGxlLCB1aW50MzJfdCBwb3J0LCB1aW50MzJfdCBlbmRwb2ludCwgaW50IGNhcHR1cmUpIHsKICAgIGlmIChzLT5wb2lzb25lZCB8fCAhYmFzZSB8fCAhYnl0ZXMgfHwgIXNsb3RzIHx8IHNsb3RzID4gQVJfU1RSRUFNX1NMT1RTIHx8ICFoYW5kbGUgfHwgIXBvcnQgfHwKICAgICAgICAoY2FwdHVyZSAhPSAwICYmIGNhcHR1cmUgIT0gMSkgfHwgYmFzZSA+IFVJTlQ2NF9NQVggLSAodWludDY0X3QpYnl0ZXMgKiBzbG90cykgcmV0dXJuIDA7CiAgICBhcl9zdHJlYW1fcmV0aXJlKHMpOwogICAgcy0+YmFzZSA9IGJhc2U7IHMtPmJ5dGVzID0gYnl0ZXM7IHMtPnNsb3RzID0gc2xvdHM7IHMtPmhhbmRsZSA9IGhhbmRsZTsKICAgIHMtPnBvcnQgPSBwb3J0OyBzLT5lbmRwb2ludCA9IGVuZHBvaW50OyBzLT5jYXB0dXJlID0gKHVpbnQzMl90KWNhcHR1cmU7CiAgICBzLT5jdXJzb3IgPSAwOyBzLT5hY3RpdmUgPSAxOwogICAgcmV0dXJuIDE7Cn0KLyogUmVzZXJ2ZSBiZWZvcmUgd3JpdGluZyBtZW1vcnkgb3Igc2VuZGluZzsgY2FuY2VsIG9ubHkgb24gYSBkZWZpbml0ZSBzZW5kIGZhaWx1cmUuICovCnN0YXRpYyBpbmxpbmUgaW50IGFyX3N0cmVhbV9yZXNlcnZlKEFyU3RyZWFtICpzLCB1aW50MzJfdCB0b2tlbiwgdWludDMyX3QgKnNsb3QpIHsKICAgIGlmICghcy0+YWN0aXZlIHx8IHMtPnBvaXNvbmVkIHx8ICF0b2tlbiB8fCAhc2xvdCkgcmV0dXJuIDA7CiAgICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwgcy0+c2xvdHM7ICsraSkKICAgICAgICBpZiAocy0+c2xvdFtpXS5hY3RpdmUgJiYgcy0+c2xvdFtpXS50b2tlbiA9PSB0b2tlbikgcmV0dXJuIDA7CiAgICBmb3IgKHVuc2lnbmVkIG4gPSAwOyBuIDwgcy0+c2xvdHM7ICsrbikgewogICAgICAgIHVuc2lnbmVkIGkgPSAocy0+Y3Vyc29yICsgbikgJSBzLT5zbG90czsKICAgICAgICBpZiAoIXMtPnNsb3RbaV0uYWN0aXZlKSB7CiAgICAgICAgICAgIHMtPnNsb3RbaV0udG9rZW4gPSB0b2tlbjsgcy0+c2xvdFtpXS5hY3RpdmUgPSAxOwogICAgICAgICAgICBzLT5wZW5kaW5nKys7IHMtPmN1cnNvciA9IChpICsgMSkgJSBzLT5zbG90czsgKnNsb3QgPSBpOyByZXR1cm4gMTsKICAgICAgICB9CiAgICB9CiAgICByZXR1cm4gMDsKfQpzdGF0aWMgaW5saW5lIHZvaWQgYXJfc3RyZWFtX2NhbmNlbChBclN0cmVhbSAqcywgdWludDMyX3Qgc2xvdCkgewogICAgaWYgKHNsb3QgPCBzLT5zbG90cyAmJiBzLT5zbG90W3Nsb3RdLmFjdGl2ZSkge3MtPnNsb3Rbc2xvdF0uYWN0aXZlID0gMDsgcy0+cGVuZGluZy0tO30KfQovKiAxIHN1Y2Nlc3NmdWwgY29tcGxldGlvbiwgLTEgaWRlbnRpZmllZCBEU1AgZXJyb3IgKGNvbnN1bWVkKSwgMCB1bnRydXN0ZWQvc3RhbGUuCiAqIE1hbGZvcm1lZCBib3VuZHMgZG8gbm90IGNvbnN1bWUgdGhlIGFjdGl2ZSBpZGVudGl0eTsgdGltZW91dCByZWNvdmVyeSBvd25zIGl0LiAqLwpzdGF0aWMgaW5saW5lIGludCBhcl9zdHJlYW1fY29tcGxldGUoQXJTdHJlYW0gKnMsIGNvbnN0IEFyQW5zd2VyICphLCB1aW50MzJfdCAqc2xvdCkgewogICAgY29uc3QgdWludDMyX3Qgb3Bjb2RlID0gcy0+Y2FwdHVyZSA/IEFSX09QX1JFQURfRE9ORSA6IEFSX09QX1dSSVRFX0RPTkU7CiAgICBjb25zdCBpbnQga2luZCA9IHMtPmNhcHR1cmUgPyBBclJlYWREb25lIDogQXJXcml0ZURvbmU7CiAgICBpZiAoIXMtPmFjdGl2ZSB8fCBzLT5wb2lzb25lZCB8fCBhLT5vcGNvZGUgIT0gb3Bjb2RlIHx8IGEtPmtpbmQgIT0ga2luZCB8fAogICAgICAgIGEtPnNyY19kb21haW4gIT0gR1BSX0RPTUFJTl9BRFNQIHx8IGEtPmRzdF9kb21haW4gIT0gR1BSX0RPTUFJTl9BUFBTIHx8CiAgICAgICAgYS0+c3JjX3BvcnQgIT0gcy0+ZW5kcG9pbnQgfHwgYS0+ZHN0X3BvcnQgIT0gcy0+cG9ydCB8fCBhLT5oYW5kbGUgIT0gcy0+aGFuZGxlIHx8CiAgICAgICAgYS0+YWRkcmVzcyA8IHMtPmJhc2UgfHwgYS0+YWRkcmVzcyAtIHMtPmJhc2UgPj0gKHVpbnQ2NF90KXMtPmJ5dGVzICogcy0+c2xvdHMgfHwKICAgICAgICAoYS0+YWRkcmVzcyAtIHMtPmJhc2UpICUgcy0+Ynl0ZXMpIHtzLT5yZWplY3RlZCsrOyByZXR1cm4gMDt9CiAgICBjb25zdCB1aW50MzJfdCBpID0gKHVpbnQzMl90KSgoYS0+YWRkcmVzcyAtIHMtPmJhc2UpIC8gcy0+Ynl0ZXMpOwogICAgaWYgKCFhLT50b2tlbiB8fCAhcy0+c2xvdFtpXS5hY3RpdmUgfHwgcy0+c2xvdFtpXS50b2tlbiAhPSBhLT50b2tlbiB8fAogICAgICAgIChzLT5jYXB0dXJlICYmICFhLT5zdGF0dXMgJiYgKChhLT5vZmZzZXQgJiAxdSkgfHwgKGEtPmRhdGFfYnl0ZXMgJiAxdSkgfHwKICAgICAgICAgICAgYS0+b2Zmc2V0ID4gcy0+Ynl0ZXMgfHwgYS0+ZGF0YV9ieXRlcyA+IHMtPmJ5dGVzIC0gYS0+b2Zmc2V0KSkpIHtzLT5yZWplY3RlZCsrOyByZXR1cm4gMDt9CiAgICBhcl9zdHJlYW1fY2FuY2VsKHMsIGkpOyAqc2xvdCA9IGk7CiAgICByZXR1cm4gYS0+c3RhdHVzID8gLTEgOiAxOwp9Ci8qIEJhc2ljIGVycm9ycyBoYXZlIG5vIERNQSBhZGRyZXNzLiBNYXRjaCB0aGUgbGl2ZSB0b2tlbiB3aXRob3V0IHJlbGVhc2luZyBpdHMKICogc2xvdDogU1RPUCBtdXN0IHJlc29sdmUgb3duZXJzaGlwIGJlZm9yZSB0aGF0IG1lbW9yeSBjYW4gYmUgcmV1c2VkLiAqLwpzdGF0aWMgaW5saW5lIGludCBhcl9zdHJlYW1fZXJyb3IoY29uc3QgQXJTdHJlYW0gKnMsIGNvbnN0IEFyQW5zd2VyICphKSB7CiAgICBpZiAoIXMtPmFjdGl2ZSB8fCBzLT5wb2lzb25lZCB8fCBhLT5raW5kICE9IEFyQmFzaWNSZXN1bHQgfHwgYS0+b3Bjb2RlICE9IEdQUl9PUF9CQVNJQ19SRVNVTFQgfHwKICAgICAgICAhYS0+c3RhdHVzIHx8IGEtPnJlc3VsdF9vcGNvZGUgIT0gKHMtPmNhcHR1cmUgPyBBUl9PUF9SRUFEIDogQVJfT1BfV1JJVEUpIHx8CiAgICAgICAgYS0+c3JjX2RvbWFpbiAhPSBHUFJfRE9NQUlOX0FEU1AgfHwgYS0+ZHN0X2RvbWFpbiAhPSBHUFJfRE9NQUlOX0FQUFMgfHwKICAgICAgICBhLT5zcmNfcG9ydCAhPSBzLT5lbmRwb2ludCB8fCBhLT5kc3RfcG9ydCAhPSBzLT5wb3J0IHx8ICFhLT50b2tlbikgcmV0dXJuIDA7CiAgICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwgcy0+c2xvdHM7ICsraSkKICAgICAgICBpZiAocy0+c2xvdFtpXS5hY3RpdmUgJiYgcy0+c2xvdFtpXS50b2tlbiA9PSBhLT50b2tlbikgcmV0dXJuIDE7CiAgICByZXR1cm4gMDsKfQojZW5kaWYK
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+/* Single audio-thread ownership. A timeline period is never a transaction ID.
+ * Tokens come from the same monotonic allocator as commands and never restart.
+ * Stop retires identities before waiting, so late completions cannot refill. */
+#ifndef SHENG_AUDIO_STREAM_H
+#define SHENG_AUDIO_STREAM_H
+#include "ShengAudioReach.h"
+#define AR_STREAM_SLOTS 8u
+typedef struct {
+    uint32_t token, active;
+} ArStreamSlot;
+typedef struct {
+    uint64_t base;
+    uint32_t bytes, slots, handle, port, endpoint, capture, active, poisoned;
+    uint32_t pending, cursor, rejected;
+    ArStreamSlot slot[AR_STREAM_SLOTS];
+} ArStream;
+
+static inline void ar_stream_retire(ArStream *s) {
+    s->active = s->pending = 0;
+    for (unsigned i = 0; i < AR_STREAM_SLOTS; ++i) s->slot[i].active = 0;
+}
+static inline int ar_stream_begin(ArStream *s, uint64_t base, uint32_t bytes, uint32_t slots,
+                                  uint32_t handle, uint32_t port, uint32_t endpoint, int capture) {
+    if (s->poisoned || !base || !bytes || !slots || slots > AR_STREAM_SLOTS || !handle || !port ||
+        (capture != 0 && capture != 1) || base > UINT64_MAX - (uint64_t)bytes * slots) return 0;
+    ar_stream_retire(s);
+    s->base = base; s->bytes = bytes; s->slots = slots; s->handle = handle;
+    s->port = port; s->endpoint = endpoint; s->capture = (uint32_t)capture;
+    s->cursor = 0; s->active = 1;
+    return 1;
+}
+/* Reserve before writing memory or sending; cancel only on a definite send failure. */
+static inline int ar_stream_reserve(ArStream *s, uint32_t token, uint32_t *slot) {
+    if (!s->active || s->poisoned || !token || !slot) return 0;
+    for (unsigned i = 0; i < s->slots; ++i)
+        if (s->slot[i].active && s->slot[i].token == token) return 0;
+    for (unsigned n = 0; n < s->slots; ++n) {
+        unsigned i = (s->cursor + n) % s->slots;
+        if (!s->slot[i].active) {
+            s->slot[i].token = token; s->slot[i].active = 1;
+            s->pending++; s->cursor = (i + 1) % s->slots; *slot = i; return 1;
+        }
+    }
+    return 0;
+}
+static inline void ar_stream_cancel(ArStream *s, uint32_t slot) {
+    if (slot < s->slots && s->slot[slot].active) {s->slot[slot].active = 0; s->pending--;}
+}
+/* 1 successful completion, -1 identified DSP error (consumed), 0 untrusted/stale.
+ * Malformed bounds do not consume the active identity; timeout recovery owns it. */
+static inline int ar_stream_complete(ArStream *s, const ArAnswer *a, uint32_t *slot) {
+    const uint32_t opcode = s->capture ? AR_OP_READ_DONE : AR_OP_WRITE_DONE;
+    const int kind = s->capture ? ArReadDone : ArWriteDone;
+    if (!s->active || s->poisoned || a->opcode != opcode || a->kind != kind ||
+        a->src_domain != GPR_DOMAIN_ADSP || a->dst_domain != GPR_DOMAIN_APPS ||
+        a->src_port != s->endpoint || a->dst_port != s->port || a->handle != s->handle ||
+        a->address < s->base || a->address - s->base >= (uint64_t)s->bytes * s->slots ||
+        (a->address - s->base) % s->bytes) {s->rejected++; return 0;}
+    const uint32_t i = (uint32_t)((a->address - s->base) / s->bytes);
+    if (!a->token || !s->slot[i].active || s->slot[i].token != a->token ||
+        (s->capture && !a->status && ((a->offset & 1u) || (a->data_bytes & 1u) ||
+            a->offset > s->bytes || a->data_bytes > s->bytes - a->offset))) {s->rejected++; return 0;}
+    ar_stream_cancel(s, i); *slot = i;
+    return a->status ? -1 : 1;
+}
+/* Basic errors have no DMA address. Match the live token without releasing its
+ * slot: STOP must resolve ownership before that memory can be reused. */
+static inline int ar_stream_error(const ArStream *s, const ArAnswer *a) {
+    if (!s->active || s->poisoned || a->kind != ArBasicResult || a->opcode != GPR_OP_BASIC_RESULT ||
+        !a->status || a->result_opcode != (s->capture ? AR_OP_READ : AR_OP_WRITE) ||
+        a->src_domain != GPR_DOMAIN_ADSP || a->dst_domain != GPR_DOMAIN_APPS ||
+        a->src_port != s->endpoint || a->dst_port != s->port || !a->token) return 0;
+    for (unsigned i = 0; i < s->slots; ++i)
+        if (s->slot[i].active && s->slot[i].token == a->token) return 1;
+    return 0;
+}
+#endif

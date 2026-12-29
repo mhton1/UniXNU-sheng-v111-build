@@ -1,1 +1,25 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJUZXN0IHRoZSBib2FyZCB2b2x1bWUgbWFwcGluZywgRFNQIGFuZCBhY3R1YWwgSEFMIHByb3BlcnR5IGNvbnRyYWN0IHdpdGhvdXQgYXVkaW8gSS9PLiIiIgppbXBvcnQganNvbgppbXBvcnQgb3MKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCB0ZW1wZmlsZQoKREVWSUNFID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0KcmVzdWx0cyA9IFtdCndpdGggdGVtcGZpbGUuVGVtcG9yYXJ5RGlyZWN0b3J5KHByZWZpeD0nc2hlbmctYXVkaW8taG9zdC0nKSBhcyB0bXA6CiAgICBmb3IgbmFtZSBpbiAoJ2F1ZGlvX2VuaGFuY2VtZW50JywgJ2F1ZGlvX2hhbCcpOgogICAgICAgIGNvbW1hbmQgPSBbJ3hjcnVuJywgJ2NsYW5nJywgJy1zdGQ9YzExJywgJy1PMScsICctZycsICctV2FsbCcsICctV2V4dHJhJywgJy1XZXJyb3InLAogICAgICAgICAgICAgICAgICAgJy1mc2FuaXRpemU9YWRkcmVzcyx1bmRlZmluZWQnLCAnLUknLCBzdHIoREVWSUNFIC8gJ3BhY2thZ2UnKSwKICAgICAgICAgICAgICAgICAgIHN0cihERVZJQ0UgLyAncGFja2FnZS90ZXN0cycgLyAobmFtZSArICdfaG9zdC5jJykpLAogICAgICAgICAgICAgICAgICAgJy1vJywgc3RyKFBhdGgodG1wKSAvIG5hbWUpXQogICAgICAgIGlmIG5hbWUgPT0gJ2F1ZGlvX2hhbCc6CiAgICAgICAgICAgIGNvbW1hbmQgKz0gWyctZnJhbWV3b3JrJywgJ0NvcmVGb3VuZGF0aW9uJywgJy1mcmFtZXdvcmsnLCAnSU9LaXQnXQogICAgICAgIHN1YnByb2Nlc3MucnVuKGNvbW1hbmQsIGNoZWNrPVRydWUpCiAgICAgICAgcmVzdWx0ID0gc3VicHJvY2Vzcy5ydW4oW3N0cihQYXRoKHRtcCkgLyBuYW1lKV0sIGNhcHR1cmVfb3V0cHV0PVRydWUsIHRleHQ9VHJ1ZSkKICAgICAgICByZXN1bHRzLmFwcGVuZChkaWN0KG5hbWU9bmFtZSwgZXhpdD1yZXN1bHQucmV0dXJuY29kZSwgc3Rkb3V0PXJlc3VsdC5zdGRvdXQsIHN0ZGVycj1yZXN1bHQuc3RkZXJyKSkKICAgICAgICBpZiByZXN1bHQucmV0dXJuY29kZToKICAgICAgICAgICAgcHJpbnQoanNvbi5kdW1wcyhyZXN1bHRzLCBpbmRlbnQ9MikpCiAgICAgICAgICAgIHJhaXNlIFN5c3RlbUV4aXQocmVzdWx0LnJldHVybmNvZGUpCnByaW50KGpzb24uZHVtcHMoZGljdChyZXN1bHRzPXJlc3VsdHMsIGF1ZGlvX2RldmljZV9vcGVuZWQ9RmFsc2UpLCBpbmRlbnQ9MikpCg==
+#!/usr/bin/env python3
+"""Test the board volume mapping, DSP and actual HAL property contract without audio I/O."""
+import json
+import os
+from pathlib import Path
+import subprocess
+import tempfile
+
+DEVICE = Path(__file__).resolve().parents[1]
+results = []
+with tempfile.TemporaryDirectory(prefix='sheng-audio-host-') as tmp:
+    for name in ('audio_enhancement', 'audio_hal'):
+        command = ['xcrun', 'clang', '-std=c11', '-O1', '-g', '-Wall', '-Wextra', '-Werror',
+                   '-fsanitize=address,undefined', '-I', str(DEVICE / 'package'),
+                   str(DEVICE / 'package/tests' / (name + '_host.c')),
+                   '-o', str(Path(tmp) / name)]
+        if name == 'audio_hal':
+            command += ['-framework', 'CoreFoundation', '-framework', 'IOKit']
+        subprocess.run(command, check=True)
+        result = subprocess.run([str(Path(tmp) / name)], capture_output=True, text=True)
+        results.append(dict(name=name, exit=result.returncode, stdout=result.stdout, stderr=result.stderr))
+        if result.returncode:
+            print(json.dumps(results, indent=2))
+            raise SystemExit(result.returncode)
+print(json.dumps(dict(results=results, audio_device_opened=False), indent=2))

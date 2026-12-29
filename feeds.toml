@@ -1,1 +1,5 @@
-W1tzb3VyY2VdXQpraW5kID0gInNvYyIKbmFtZSA9ICJzbTg1NTAiCmdpdCA9ICJodHRwczovL2dpdGh1Yi5jb20vVW5pWE5VL1VuaVhOVS1zbTg1NTAtY29tbW9uLmdpdCIKY29tbWl0ID0gImU1OTVlYTA0MjI4ZTg5NzUyYzEwODFhNzViZGNkYmM1MTNjNDczZDkiCg==
+[[source]]
+kind = "soc"
+name = "sm8550"
+git = "https://github.com/UniXNU/UniXNU-sm8550-common.git"
+commit = "e595ea04228e89752c1081a75bdcdbc513c473d9"

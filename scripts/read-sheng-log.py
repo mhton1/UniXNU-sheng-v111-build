@@ -1,1 +1,347 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJGZXRjaCB0aGUgVW5pWE5VIGRpYWdub3N0aWMgbG9nIChwYWNrYWdlL0Jvb3RMb2cuYykgZnJvbSB0aGUgc2hlbmcgbG9nIHJlYWRlciAocGFja2FnZS9saW51eC1sb2cpIG92ZXIgaXRzIFVTQiBDREMgQUNNIHNoZWxsIGFuZApkZWNvZGUgaXQ7IHRoZW4sIHVubGVzcyAtLW5vLXJlYm9vdCwgcnVuIC9iaW4vcmVib290Ymwgc28gdGhlIHRhYmxldCByZXR1cm5zIHRvIGZhc3Rib290LgoKdXNhZ2U6IHJlYWQtc2hlbmctbG9nLnB5IFstLXBvcnQgL2Rldi9jdS51c2Jtb2RlbVhYWFhdIFstLW91dCBidWlsZC9zaGVuZy1sb2dzXSBbLS1uby1yZWJvb3RdIFstLXdhaXQgMTIwXQogICAgICAgcmVhZC1zaGVuZy1sb2cucHkgLS1kZWNvZGUgbG9nLmJpbiBbLS1vdXQgRElSXSAgICAgICAoZGVjb2RlIGEgc2F2ZWQgd2luZG93IG9ubHkpCiAgICAgICByZWFkLXNoZW5nLWxvZy5weSAtLXByZXYgcHJldi5iaW4gWy0tb3V0IERJUl0gICAgICAgIChkZWNvZGUgdGhlIHByZXZpb3VzIHJ1bidzIGNvcHk6IHN5c2N0bCAtYiBrZXJuLnVuaXhudV9wcmV2X2xvZykKT3V0cHV0OiBESVIvPHRhZz4tPGJvb3QgaWQ+LyBsb2cuYmluLCBoZWFkZXIudHh0LCBtc2didWYudHh0LCBzbG90cy50eHQgKGV2ZXJ5IHNsb3Qgb2YgdGhlIHJ1biwgb2xkZXN0IGZpcnN0KSBhbmQgbGF0ZXN0LnR4dDsgd2l0aCBhCmhlYWRlciB0aGF0IG5hbWVzIGFuIGV4cG9ydCwgYWxzbyBleHBvcnQuYmluIGFuZCBleHBvcnQvICh0aGUgcmVuZGVyIHNlcnZlcidzIHBpcGVsaW5lLWNhY2hlIGRpcmVjdG9yeSwgZmlsZXMgcGx1cyBtYW5pZmVzdC5qc29uKS4gQSB2ZXJzaW9uCjMgZXhwb3J0IGxpZXMgaW4gdGhlIHJlZ2lvbiBiZWxvdyB0aGUgbG9nIHdpbmRvdyBhbmQgaXMgZmV0Y2hlZCBmcm9tIHRoZSByZWFkZXIgb24gaXRzIG93bjsgLS1kZWNvZGUgcmVwb3J0cyBpdCBidXQgY2Fubm90IHVucGFjayBpdC4iIiIKaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBiYXNlNjQKaW1wb3J0IGdsb2IKaW1wb3J0IGd6aXAKaW1wb3J0IGhhc2hsaWIKaW1wb3J0IGpzb24KaW1wb3J0IG9zCmltcG9ydCByZQppbXBvcnQgc2VsZWN0CmltcG9ydCBzaGxleAppbXBvcnQgc3RydWN0CmltcG9ydCBzeXMKaW1wb3J0IHRlcm1pb3MKaW1wb3J0IHRpbWUKaW1wb3J0IHR0eQppbXBvcnQgemxpYgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKClJPT1QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpCTE9DSyA9IDQwOTYKSEVBREVSID0gc3RydWN0LlN0cnVjdCgnPDhzSUlRUThJNkkzMnMnKQpGSUVMRFMgPSAoJ21hZ2ljJywgJ3ZlcnNpb24nLCAnaGVhZGVyX2J5dGVzJywgJ2Jvb3RfaWQnLCAnZmlyc3RfbGJhJywgJ3dpbmRvd19ibG9ja3MnLCAnbXNnX2ZpcnN0JywgJ21zZ19ibG9ja3MnLCAnbXNnX2J5dGVzJywKICAgICAgICAgICdzbG90X2ZpcnN0JywgJ3Nsb3RfYmxvY2tzJywgJ3Nsb3RfY291bnQnLCAnc2xvdHNfd3JpdHRlbicsICd1cHRpbWVfcycsICdyb3VuZHMnLCAnd3JpdGVfZXJyb3JzJywgJ2dwdF9vcGVuJywgJ2dwdF9sYXN0JywKICAgICAgICAgICdzdGF0ZScsICd0YWcnKQpFWFBPUlQgPSBzdHJ1Y3QuU3RydWN0KCc8NEknKSAgICMgdmVyc2lvbiAyOiBleHBvcnRfZmlyc3QsIGV4cG9ydF9ibG9ja3MsIGV4cG9ydF9ieXRlcywgZXhwb3J0X2dlbmVyYXRpb24KRVhQT1JUX0ZJRUxEUyA9ICgnZXhwb3J0X2ZpcnN0JywgJ2V4cG9ydF9ibG9ja3MnLCAnZXhwb3J0X2J5dGVzJywgJ2V4cG9ydF9nZW5lcmF0aW9uJykKRVhQT1JUMyA9IHN0cnVjdC5TdHJ1Y3QoJzxJJykgICAjIHZlcnNpb24gMzogZXhwb3J0X2JlbG93ICh0aGUgZXhwb3J0IHJlZ2lvbiBlbmRzIHRoYXQgbWFueSBibG9ja3MgYmVsb3cgdGhlIHdpbmRvdykKRElBRzQgPSBzdHJ1Y3QuU3RydWN0KCc8SUknKSAgICAjIHZlcnNpb24gNDogZGlhZ19maXJzdCwgZGlhZ19ieXRlcyAocGFja2FnZS9Cb290RGlhZ0V4cG9ydC5jLCBpbiB0aGUgc2FtZSByZWdpb24pCk1TRzUgPSBzdHJ1Y3QuU3RydWN0KCc8NEknKSAgICAgIyB2ZXJzaW9uIDU6IG1zZ19tb2RlICgwIGxpbmVhciwgMSBzdHJlYW0gcmluZyksIG1zZ19yZXN5bmNzLCBtc2dfaGVhZF9sbywgbXNnX2hlYWRfaGkKTE9HX0JMT0NLUyA9IDgxOTIgICAgICAgICAgICAgICAjIHRoZSB3aW5kb3cgdGhlIHJlYWRlciBkdW1wcyAocGFja2FnZS9saW51eC1sb2cvaW5pdCwgTmF0aXZlVWZzIGtMb2dSZXNlcnZlQmxvY2tzKQoKCmRlZiB1bnBhY2tfZXhwb3J0KGJsb2IsIHJ1biwgbmFtZT0nZXhwb3J0Jyk6CiAgICAiIiJUaGUgZXhwb3J0IGFyZWEncyBibG9iIChwYWNrYWdlL0Jvb3RMb2cuYywgZHJpdmVycy9BZHJlbm9NZXRhbC9DYWNoZUV4cG9ydC5oKSBpbnRvIHJ1bi88bmFtZT4vOiB0aGUgZmlsZXMgYW5kIGEgbWFuaWZlc3QuIFRoZQogICAgZGlhZ25vc3RpYyBleHBvcnQgKG5hbWUgZGlhZykgaGFzIHRoZSBzYW1lIGZvcm0gd2l0aCByb290IC8uIiIiCiAgICAocnVuIC8gZid7bmFtZX0uYmluJykud3JpdGVfYnl0ZXMoYmxvYikKICAgIHJhd19ieXRlcywgemJ5dGVzID0gc3RydWN0LnVucGFja19mcm9tKCc8SUknLCBibG9iLCA4KQogICAgaWYgYmxvYls6OF0gPT0gYidTSEVYUDAwMSc6CiAgICAgICAgcmF3ID0gemxpYi5kZWNvbXByZXNzKGJsb2JbMTY6MTYgKyB6Ynl0ZXNdKQogICAgZWxpZiBibG9iWzo4XSA9PSBiJ1NIRVhSMDAxJzogICAjIHZlcnNpb24gMzogdGhlIHN0cmVhbSBhcyB0aGUgcGx1Z2luIHJlYWQgaXQKICAgICAgICByYXcgPSBibG9iWzE2OjE2ICsgcmF3X2J5dGVzXQogICAgZWxzZToKICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KCdleHBvcnQgaG9sZHMgbm8gU0hFWFAwMDEvU0hFWFIwMDEgYmxvYicpCiAgICBpZiBsZW4ocmF3KSAhPSByYXdfYnl0ZXMgb3IgcmF3Wzo4XSAhPSBiJ00yVkNBQ0gxJzoKICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KCdleHBvcnQgYmxvYiBpcyBjb3JydXB0JykKICAgIGF0ID0gOAogICAgKG4sKSA9IHN0cnVjdC51bnBhY2tfZnJvbSgnPEknLCByYXcsIGF0KTsgYXQgKz0gNAogICAgcm9vdCA9IHJhd1thdDphdCArIG5dLmRlY29kZSgpOyBhdCArPSBuCiAgICAoY291bnQsKSA9IHN0cnVjdC51bnBhY2tfZnJvbSgnPEknLCByYXcsIGF0KTsgYXQgKz0gNAogICAgb3V0ID0gcnVuIC8gbmFtZQogICAgZmlsZXMgPSBbXQogICAgZm9yIF8gaW4gcmFuZ2UoY291bnQpOgogICAgICAgIHBsZW4sIG1vZGUsIHVpZCwgZ2lkLCBzaXplID0gc3RydWN0LnVucGFja19mcm9tKCc8SUlJSVEnLCByYXcsIGF0KTsgYXQgKz0gMjQKICAgICAgICByZWwgPSByYXdbYXQ6YXQgKyBwbGVuXS5kZWNvZGUoKTsgYXQgKz0gcGxlbgogICAgICAgIGRhdGEgPSByYXdbYXQ6YXQgKyBzaXplXTsgYXQgKz0gc2l6ZQogICAgICAgIGlmIHJlbC5zdGFydHN3aXRoKCcvJykgb3IgJy4uJyBpbiBQYXRoKHJlbCkucGFydHM6CiAgICAgICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoJ2V4cG9ydCBwYXRoIGVzY2FwZXMgaXRzIGRpcmVjdG9yeTogJyArIHJlbCkKICAgICAgICBkZXN0ID0gb3V0IC8gJ2ZpbGVzJyAvIHJlbAogICAgICAgIGRlc3QucGFyZW50Lm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKICAgICAgICBkZXN0LndyaXRlX2J5dGVzKGRhdGEpCiAgICAgICAgZmlsZXMuYXBwZW5kKGRpY3QocGF0aD1yZWwsIG1vZGU9bW9kZSwgdWlkPXVpZCwgZ2lkPWdpZCwgc2l6ZT1zaXplLCBzaGEyNTY9aGFzaGxpYi5zaGEyNTYoZGF0YSkuaGV4ZGlnZXN0KCkpKQogICAgaWYgYXQgIT0gbGVuKHJhdyk6CiAgICAgICAgcmFpc2UgU3lzdGVtRXhpdCgnZXhwb3J0IGJsb2IgaGFzIHRyYWlsaW5nIGJ5dGVzJykKICAgIChvdXQgLyAnbWFuaWZlc3QuanNvbicpLndyaXRlX3RleHQoanNvbi5kdW1wcyhkaWN0KGRpcmVjdG9yeT1yb290LCBmaWxlcz1maWxlcywgYmxvYl9zaGEyNTY9aGFzaGxpYi5zaGEyNTYoYmxvYikuaGV4ZGlnZXN0KCkpLCBpbmRlbnQ9MSkgKyAnXG4nKQogICAgcHJpbnQoZid7b3V0fToge2NvdW50fSBmaWxlcywge3N1bShmWyJzaXplIl0gZm9yIGYgaW4gZmlsZXMpfSBieXRlcyBmcm9tIHtyb290fScpCiAgICBpZiAob3V0IC8gJ2ZpbGVzL2dwdS50cmFjZS5iaW4nKS5leGlzdHMoKToKICAgICAgICBpbXBvcnQgc3VicHJvY2VzcwogICAgICAgIHN1YnByb2Nlc3MucnVuKFtzeXMuZXhlY3V0YWJsZSwgc3RyKFBhdGgoX19maWxlX18pLndpdGhfbmFtZSgnZGVjb2RlLWdwdS10cmFjZS5weScpKSwKICAgICAgICAgICAgICAgICAgICAgICAgc3RyKG91dCAvICdmaWxlcycpLCAnLS1vdXQnLCBzdHIob3V0IC8gJ2dwdScpXSwgY2hlY2s9VHJ1ZSkKCgogICAgaWYgKG91dC8nZmlsZXMva2VybmVsLmxhdGVuY3kuYmluJykuZXhpc3RzKCk6CiAgICAgICAgaW1wb3J0IHN1YnByb2Nlc3MKICAgICAgICBjb21tYW5kPVtzeXMuZXhlY3V0YWJsZSxzdHIoUGF0aChfX2ZpbGVfXykud2l0aF9uYW1lKCdkZWNvZGUtc2hlbmctbGF0ZW5jeS5weScpKSwKICAgICAgICAgICAgICAgICBzdHIob3V0LydmaWxlcy9rZXJuZWwubGF0ZW5jeS5iaW4nKSwnLS1vdXQnLHN0cihvdXQvJ2xhdGVuY3kuanNvbmwnKV0KICAgICAgICBmb3IgcmVsIGluICgncHJpdmF0ZS92YXIvdG1wL05hdGl2ZUFkcmVub01ldGFsLnRyYWNlL2ZyYW1lcy50cmFjZScsCiAgICAgICAgICAgICAgICAgICAgJ3ByaXZhdGUvdmFyL21vYmlsZS9MaWJyYXJ5L0NhY2hlcy9jb20uYXBwbGUuYmFja2JvYXJkZC9tMnYvZnJhbWVzLnRyYWNlJywKICAgICAgICAgICAgICAgICAgICAncHJpdmF0ZS92YXIvcm9vdC9MaWJyYXJ5L0NhY2hlcy9jb20uYXBwbGUuYmFja2JvYXJkZC9tMnYvZnJhbWVzLnRyYWNlJyk6CiAgICAgICAgICAgIGZyYW1lcz1vdXQvJ2ZpbGVzJy9yZWwKICAgICAgICAgICAgaWYgZnJhbWVzLmV4aXN0cygpOmNvbW1hbmQrPVsnLS1mcmFtZXMnLHN0cihmcmFtZXMpXTticmVhawogICAgICAgIGlmIChvdXQvJ2ZpbGVzL2tlcm5lbC50b3VjaC5iaW4nKS5leGlzdHMoKTpjb21tYW5kKz1bJy0tdG91Y2gnLHN0cihvdXQvJ2ZpbGVzL2tlcm5lbC50b3VjaC5iaW4nKV0KICAgICAgICBzdWJwcm9jZXNzLnJ1bihjb21tYW5kLGNoZWNrPVRydWUpCgoKCmRlZiBoZWFkZXIoYmxvYik6CiAgICBpZiBsZW4oYmxvYikgPCBCTE9DSzoKICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KGYnbG9nIHdpbmRvdyB0b28gc2hvcnQgKHtsZW4oYmxvYil9IGJ5dGVzKScpCiAgICBoID0gZGljdCh6aXAoRklFTERTLCBIRUFERVIudW5wYWNrX2Zyb20oYmxvYikpKQogICAgaWYgaFsndmVyc2lvbiddID49IDI6CiAgICAgICAgaC51cGRhdGUoemlwKEVYUE9SVF9GSUVMRFMsIEVYUE9SVC51bnBhY2tfZnJvbShibG9iLCBIRUFERVIuc2l6ZSkpKQogICAgaWYgaFsndmVyc2lvbiddID49IDM6CiAgICAgICAgKGhbJ2V4cG9ydF9iZWxvdyddLCkgPSBFWFBPUlQzLnVucGFja19mcm9tKGJsb2IsIEhFQURFUi5zaXplICsgRVhQT1JULnNpemUpCiAgICBpZiBoWyd2ZXJzaW9uJ10gPj0gNDoKICAgICAgICBoWydkaWFnX2ZpcnN0J10sIGhbJ2RpYWdfYnl0ZXMnXSA9IERJQUc0LnVucGFja19mcm9tKGJsb2IsIEhFQURFUi5zaXplICsgRVhQT1JULnNpemUgKyBFWFBPUlQzLnNpemUpCiAgICBpZiBoWyd2ZXJzaW9uJ10gPj0gNToKICAgICAgICBoWydtc2dfbW9kZSddLCBoWydtc2dfcmVzeW5jcyddLCBsb3csIGhpZ2ggPSBNU0c1LnVucGFja19mcm9tKGJsb2IsIEhFQURFUi5zaXplICsgRVhQT1JULnNpemUgKyBFWFBPUlQzLnNpemUgKyBESUFHNC5zaXplKQogICAgICAgIGhbJ21zZ19oZWFkJ10gPSBsb3cgfCBoaWdoIDw8IDMyCiAgICByZXR1cm4gaAoKCmRlZiBtZXNzYWdlcyhibG9iLCBoKToKICAgICIiIlRoZSBrZXJuZWwgbWVzc2FnZSBidWZmZXIsIG9sZGVzdCBieXRlIGZpcnN0LiBWZXJzaW9uIDUgaW4gc3RyZWFtIG1vZGUga2VlcHMgYSByaW5nOiB0aGUgbmV3ZXN0IG1pbihtc2dfaGVhZCwgYXJlYSkgYnl0ZXMgZW5kCiAgICBhdCBtc2dfaGVhZCBtb2R1bG8gdGhlIGFyZWEuIEV2ZXJ5IG90aGVyIGhlYWRlciBob2xkcyB0aGUgbGluZWFyIGZvcm0sIG1zZ19ieXRlcyBsb25nLiIiIgogICAgYXJlYSA9IGJsb2JbaFsnbXNnX2ZpcnN0J10gKiBCTE9DSzooaFsnbXNnX2ZpcnN0J10gKyBoWydtc2dfYmxvY2tzJ10pICogQkxPQ0tdCiAgICBpZiBoLmdldCgnbXNnX21vZGUnKSAhPSAxOgogICAgICAgIHJldHVybiBhcmVhWzpoWydtc2dfYnl0ZXMnXV0KICAgIGhlYWQsIGNhcCA9IGhbJ21zZ19oZWFkJ10sIGxlbihhcmVhKQogICAgaWYgaGVhZCA8PSBjYXA6CiAgICAgICAgcmV0dXJuIGFyZWFbOmhlYWRdCiAgICBhdCA9IGhlYWQgJSBjYXAKICAgIHJldHVybiBhcmVhW2F0Ol0gKyBhcmVhWzphdF0KCgpQUkVWID0gc3RydWN0LlN0cnVjdCgnPDhzNEknKSAgICMga2Vybi51bml4bnVfcHJldl9sb2c6IG1hZ2ljLCB2ZXJzaW9uLCBleHRlbnQgY291bnQsIHdpbmRvdyBibG9ja3MsIHJlc2VydmVkOyB0aGVuIHRoZSBleHRlbnRzCgoKZGVmIHByZXZfd2luZG93KGJsb2IpOgogICAgIiIiVGhlIHdpbmRvdyB0aGF0IGtlcm4udW5peG51X3ByZXZfbG9nIChwYWNrYWdlL0Jvb3RMb2cuYyBwcmV2X2xvZ19jb3B5KSBjb3BpZWQgZnJvbTogaXRzIGV4dGVudHMgYmFjayBhdCB0aGVpciBibG9ja3MsIHRoZSByZXN0CiAgICB6ZXJvLCBzbyB0aGF0IGRlY29kZSgpIHJlYWRzIGl0IGFzIHRoZSBmdWxsIHdpbmRvdy4iIiIKICAgIG1hZ2ljLCB2ZXJzaW9uLCBleHRlbnRzLCB3aW5kb3dfYmxvY2tzLCBfID0gUFJFVi51bnBhY2tfZnJvbShibG9iLCAwKQogICAgaWYgbWFnaWMgIT0gYidTSFBSRVYwMScgb3IgdmVyc2lvbiAhPSAxOgogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoZidub3QgYSBwcmV2aW91cy1ydW4gY29weSAobWFnaWMge21hZ2ljIXJ9LCB2ZXJzaW9uIHt2ZXJzaW9ufSknKQogICAgdGFibGUgPSBzdHJ1Y3QudW5wYWNrX2Zyb20oZic8ezIgKiBleHRlbnRzfUknLCBibG9iLCBQUkVWLnNpemUpCiAgICB3aW5kb3cgPSBieXRlYXJyYXkod2luZG93X2Jsb2NrcyAqIEJMT0NLKQogICAgYXQgPSA0MDk2CiAgICBmb3IgZmlyc3QsIGNvdW50IGluIHppcCh0YWJsZVswOjoyXSwgdGFibGVbMTo6Ml0pOgogICAgICAgIGlmIGZpcnN0ICsgY291bnQgPiB3aW5kb3dfYmxvY2tzIG9yIGF0ICsgY291bnQgKiBCTE9DSyA+IGxlbihibG9iKToKICAgICAgICAgICAgcmFpc2UgU3lzdGVtRXhpdCgncHJldmlvdXMtcnVuIGNvcHk6IGFuIGV4dGVudCBsaWVzIG91dHNpZGUgdGhlIHdpbmRvdyBvciB0aGUgY29weScpCiAgICAgICAgd2luZG93W2ZpcnN0ICogQkxPQ0s6KGZpcnN0ICsgY291bnQpICogQkxPQ0tdID0gYmxvYlthdDphdCArIGNvdW50ICogQkxPQ0tdCiAgICAgICAgYXQgKz0gY291bnQgKiBCTE9DSwogICAgcmV0dXJuIGJ5dGVzKHdpbmRvdykKCgpkZWYgZGVjb2RlKGJsb2IsIG91dCwgZXhwZWN0ZWRfdGFnPU5vbmUpOgogICAgaCA9IGhlYWRlcihibG9iKQogICAgaWYgaFsnbWFnaWMnXSAhPSBiJ1NITE9HMDAxJzoKICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KGYnbm8gbG9nIGhlYWRlciAobWFnaWMge2hbIm1hZ2ljIl0hcn0pOiBub3RoaW5nIHdhcyB3cml0dGVuLCBvciB0aGUgd2luZG93IGlzIG5vdCB0aGUgbG9nJykKICAgIHRhZyA9IGhbJ3RhZyddLnNwbGl0KGInXDAnKVswXS5kZWNvZGUoZXJyb3JzPSdyZXBsYWNlJykgb3IgJ3VudGFnZ2VkJwogICAgcnVuID0gb3V0IC8gZid7dGFnfS17aFsiYm9vdF9pZCJdOnh9JwogICAgcnVuLm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKICAgIChydW4gLyAnbG9nLmJpbicpLndyaXRlX2J5dGVzKGJsb2IpCiAgICBsaW5lcyA9IFtdCiAgICBmb3Iga2V5LCB2YWx1ZSBpbiBoLml0ZW1zKCk6CiAgICAgICAgaWYgaXNpbnN0YW5jZSh2YWx1ZSwgYnl0ZXMpOgogICAgICAgICAgICB2YWx1ZSA9IHZhbHVlLnNwbGl0KGInXDAnKVswXS5kZWNvZGUoZXJyb3JzPSdyZXBsYWNlJykKICAgICAgICBlbGlmIGlzaW5zdGFuY2UodmFsdWUsIHN0cik6CiAgICAgICAgICAgIHZhbHVlID0gdmFsdWUuc3BsaXQoJ1wwJylbMF0KICAgICAgICBsaW5lcy5hcHBlbmQoZid7a2V5fT17dmFsdWV9JykKICAgIChydW4gLyAnaGVhZGVyLnR4dCcpLndyaXRlX3RleHQoJ1xuJy5qb2luKGxpbmVzKSArICdcbicpCiAgICByZWNvcmRzID0gW10KICAgIGZpcnN0X2NoZWNrcG9pbnQgPSBoWydzbG90X2ZpcnN0J10gKyBoWydzbG90X2NvdW50J10gKiBoWydzbG90X2Jsb2NrcyddCiAgICBmb3IgYmxvY2sgaW4gcmFuZ2UoZmlyc3RfY2hlY2twb2ludCwgbWluKGhbJ3dpbmRvd19ibG9ja3MnXSwgbGVuKGJsb2IpIC8vIEJMT0NLKSk6CiAgICAgICAgcmVjb3JkID0gYmxvYltibG9jayAqIEJMT0NLOihibG9jayArIDEpICogQkxPQ0tdLnNwbGl0KGInXDAnLCAxKVswXQogICAgICAgIGlmIHJlY29yZC5zdGFydHN3aXRoKGInU0hTVEcwMDFcbicpOgogICAgICAgICAgICBmaWVsZHMgPSBkaWN0KGxpbmUuc3BsaXQoJz0nLCAxKSBmb3IgbGluZSBpbiByZWNvcmQuZGVjb2RlKGVycm9ycz0ncmVwbGFjZScpLnNwbGl0bGluZXMoKSBpZiAnPScgaW4gbGluZSkKICAgICAgICAgICAgaWYgZmllbGRzLmdldCgndGFnJykgPT0gKGV4cGVjdGVkX3RhZyBvciB0YWcpOgogICAgICAgICAgICAgICAgcmVjb3Jkcy5hcHBlbmQoKGludChmaWVsZHMuZ2V0KCdzZXF1ZW5jZScsIDApKSwgcmVjb3JkKSkKICAgIGlmIHJlY29yZHM6CiAgICAgICAgcmVjb3Jkcy5zb3J0KGtleT1sYW1iZGEgaXRlbTogaXRlbVswXSkKICAgICAgICAocnVuIC8gJ3N0YXJ0dXAtY2hlY2twb2ludHMudHh0Jykud3JpdGVfYnl0ZXMoYidcblxuJy5qb2luKHJlY29yZCBmb3IgXywgcmVjb3JkIGluIHJlY29yZHMpICsgYidcbicpCiAgICAgICAgY2hlY2twb2ludCA9IHJlY29yZHNbLTFdWzFdCiAgICAgICAgKHJ1biAvICdzdGFydHVwLWNoZWNrcG9pbnQudHh0Jykud3JpdGVfYnl0ZXMoY2hlY2twb2ludCArIGInXG4nKQogICAgICAgIHByaW50KGNoZWNrcG9pbnQuZGVjb2RlKGVycm9ycz0ncmVwbGFjZScpKQogICAgbXNnID0gbWVzc2FnZXMoYmxvYiwgaCkKICAgIChydW4gLyAnbXNnYnVmLnR4dCcpLndyaXRlX2J5dGVzKG1zZykKICAgIGNvdW50LCB3cml0dGVuID0gaFsnc2xvdF9jb3VudCddLCBoWydzbG90c193cml0dGVuJ10KICAgIGZpcnN0ID0gbWF4KDAsIHdyaXR0ZW4gLSBjb3VudCkKICAgIHNsb3RzID0gW10KICAgIGZvciBuIGluIHJhbmdlKGZpcnN0LCB3cml0dGVuKToKICAgICAgICBhdCA9IChoWydzbG90X2ZpcnN0J10gKyAobiAlIGNvdW50KSAqIGhbJ3Nsb3RfYmxvY2tzJ10pICogQkxPQ0sKICAgICAgICBzbG90cy5hcHBlbmQoYmxvYlthdDphdCArIGhbJ3Nsb3RfYmxvY2tzJ10gKiBCTE9DS10uc3BsaXQoYidcMCcpWzBdLmRlY29kZShlcnJvcnM9J3JlcGxhY2UnKSkKICAgIChydW4gLyAnc2xvdHMudHh0Jykud3JpdGVfdGV4dCgnXG4nLmpvaW4oc2xvdHMpKQogICAgKHJ1biAvICdsYXRlc3QudHh0Jykud3JpdGVfdGV4dChzbG90c1stMV0gaWYgc2xvdHMgZWxzZSAnJykKICAgIGlmIGguZ2V0KCdleHBvcnRfYnl0ZXMnKSBhbmQgbm90IGguZ2V0KCdleHBvcnRfYmVsb3cnKToKICAgICAgICBzdGFydCA9IGhbJ2V4cG9ydF9maXJzdCddICogQkxPQ0sKICAgICAgICB1bnBhY2tfZXhwb3J0KGJsb2Jbc3RhcnQ6c3RhcnQgKyBoWydleHBvcnRfYnl0ZXMnXV0sIHJ1bikKICAgIGVsaWYgaC5nZXQoJ2V4cG9ydF9ieXRlcycpOgogICAgICAgIHByaW50KGYnZXhwb3J0IGdlbmVyYXRpb24ge2hbImV4cG9ydF9nZW5lcmF0aW9uIl19OiB7aFsiZXhwb3J0X2J5dGVzIl19IGJ5dGVzIGJlbG93IHRoZSB3aW5kb3cgKGZldGNoZWQgc2VwYXJhdGVseSknKQogICAgcHJpbnQoZid7cnVufTogdGFnPXt0YWd9IHVwdGltZT17aFsidXB0aW1lX3MiXX1zIHNsb3RzPXt3cml0dGVufSAoa2VwdCB7bGVuKHNsb3RzKX0pIHJvdW5kcz17aFsicm91bmRzIl19ICcKICAgICAgICAgIGYnZXJyb3JzPXtoWyJ3cml0ZV9lcnJvcnMiXX0gZ3B0PXtoWyJncHRfb3BlbiJdOnh9L3toWyJncHRfbGFzdCJdOnh9IG1zZ2J1Zj17bGVuKG1zZyl9IGJ5dGVzJykKICAgIHJldHVybiBydW4KCgpjbGFzcyBQb3J0OgogICAgZGVmIF9faW5pdF9fKHNlbGYsIHBhdGgsIGRlYWRsaW5lPU5vbmUpOgogICAgICAgIHNlbGYuZGVhZGxpbmUgPSBkZWFkbGluZQogICAgICAgIHNlbGYuZmQgPSBvcy5vcGVuKHBhdGgsIG9zLk9fUkRXUiB8IG9zLk9fTk9DVFRZKQogICAgICAgIHR0eS5zZXRyYXcoc2VsZi5mZCkKICAgICAgICBhdHRycyA9IHRlcm1pb3MudGNnZXRhdHRyKHNlbGYuZmQpCiAgICAgICAgYXR0cnNbMl0gfD0gdGVybWlvcy5DTE9DQUwgfCB0ZXJtaW9zLkNSRUFECiAgICAgICAgdGVybWlvcy50Y3NldGF0dHIoc2VsZi5mZCwgdGVybWlvcy5UQ1NBTk9XLCBhdHRycykKCiAgICBkZWYgY2xvc2Uoc2VsZik6CiAgICAgICAgaWYgc2VsZi5mZCBpcyBub3QgTm9uZToKICAgICAgICAgICAgb3MuY2xvc2Uoc2VsZi5mZCkKICAgICAgICAgICAgc2VsZi5mZCA9IE5vbmUKCiAgICBkZWYgc2VuZChzZWxmLCB0ZXh0KToKICAgICAgICBvcy53cml0ZShzZWxmLmZkLCB0ZXh0LmVuY29kZSgpKQoKICAgIGRlZiByZWFkX3VudGlsKHNlbGYsIG1hcmtlciwgdGltZW91dCk6CiAgICAgICAgZGF0YSwgZW5kID0gYnl0ZWFycmF5KCksIHRpbWUubW9ub3RvbmljKCkgKyB0aW1lb3V0CiAgICAgICAgaWYgc2VsZi5kZWFkbGluZSBpcyBub3QgTm9uZToKICAgICAgICAgICAgZW5kID0gbWluKGVuZCwgc2VsZi5kZWFkbGluZSkKICAgICAgICB3aGlsZSBtYXJrZXIgbm90IGluIGRhdGE6CiAgICAgICAgICAgIGlmIHRpbWUubW9ub3RvbmljKCkgPiBlbmQ6CiAgICAgICAgICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KGYndGltZWQgb3V0IHdhaXRpbmcgZm9yIHttYXJrZXIhcn07IGxhc3Qgb3V0cHV0OiB7Ynl0ZXMoZGF0YVstMzAwOl0pIXJ9JykKICAgICAgICAgICAgcmVhZHksIF8sIF8gPSBzZWxlY3Quc2VsZWN0KFtzZWxmLmZkXSwgW10sIFtdLCAwLjUpCiAgICAgICAgICAgIGlmIHJlYWR5OgogICAgICAgICAgICAgICAgY2h1bmsgPSBvcy5yZWFkKHNlbGYuZmQsIDEgPDwgMTYpCiAgICAgICAgICAgICAgICBpZiBub3QgY2h1bms6CiAgICAgICAgICAgICAgICAgICAgcmFpc2UgU3lzdGVtRXhpdCgnc2VyaWFsIHBvcnQgY2xvc2VkJykKICAgICAgICAgICAgICAgIGRhdGEgKz0gY2h1bmsKICAgICAgICByZXR1cm4gYnl0ZXMoZGF0YSkKCgpkZWYgZmluZF9wb3J0KHdhaXQpOgogICAgZW5kID0gdGltZS50aW1lKCkgKyB3YWl0CiAgICB3aGlsZSB0aW1lLnRpbWUoKSA8IGVuZDoKICAgICAgICBwb3J0cyA9IHNvcnRlZChnbG9iLmdsb2IoJy9kZXYvY3UudXNibW9kZW0qJykpCiAgICAgICAgaWYgcG9ydHM6CiAgICAgICAgICAgIHJldHVybiBwb3J0c1swXQogICAgICAgIHRpbWUuc2xlZXAoMSkKICAgIHJhaXNlIFN5c3RlbUV4aXQoJ25vIC9kZXYvY3UudXNibW9kZW0qIHBvcnQ6IGlzIHRoZSBsb2cgcmVhZGVyIGJvb3RlZD8nKQoKCmNsYXNzIFNoZWxsOgogICAgZGVmIF9faW5pdF9fKHNlbGYsIHBvcnRfcGF0aCwgZGVhZGxpbmU9Tm9uZSk6CiAgICAgICAgc2VsZi5wb3J0ID0gUG9ydChwb3J0X3BhdGgsIGRlYWRsaW5lKQogICAgICAgIHRyeToKICAgICAgICAgICAgdGltZS5zbGVlcCgwLjUpCiAgICAgICAgICAgIHNlbGYucG9ydC5zZW5kKCdcbicpCiAgICAgICAgICAgIHRpbWUuc2xlZXAoMC41KQogICAgICAgICAgICBzZWxmLnBvcnQuc2VuZCgnc3R0eSAtZWNobyAyPi9kZXYvbnVsbDsgZWNobyBSJCgoNDArMikpUlxuJykKICAgICAgICAgICAgc2VsZi5wb3J0LnJlYWRfdW50aWwoYidSNDJSJywgMzApCiAgICAgICAgZXhjZXB0IEJhc2VFeGNlcHRpb246CiAgICAgICAgICAgIHNlbGYuY2xvc2UoKQogICAgICAgICAgICByYWlzZQoKICAgIGRlZiBjbG9zZShzZWxmKToKICAgICAgICBzZWxmLnBvcnQuY2xvc2UoKQoKICAgICMgVGhlIG1hcmtlcnMgYXJlIGNvbXB1dGVkIGJ5IHRoZSBzaGVsbCwgc28gdGhlIGVjaG9lZCBjb21tYW5kIChpZiBlY2hvIGlzIHN0aWxsIG9uKSBuZXZlciBjb250YWlucyB0aGVtLiAnQCcgaXMgbm90IGEgYmFzZTY0IGNoYXJhY3Rlci4KICAgIGRlZiBydW4oc2VsZiwgY29tbWFuZCwgdGltZW91dD0xMjApOgogICAgICAgIHNlbGYucG9ydC5zZW5kKCdlY2hvIEBAQiQoKDQwKzIpKUBAOyAnICsgY29tbWFuZCArICc7IGVjaG8gQEBFJCgoNDArMikpQEBcbicpCiAgICAgICAgZGF0YSA9IHNlbGYucG9ydC5yZWFkX3VudGlsKGInQEBFNDJAQCcsIHRpbWVvdXQpCiAgICAgICAgcmV0dXJuIGRhdGFbZGF0YS5yaW5kZXgoYidAQEI0MkBAJykgKyA3OmRhdGEucmluZGV4KGInQEBFNDJAQCcpXS5zdHJpcCgpCgogICAgIyBUcmFuc2ZlciBvbmUgZ3ppcCBpbiA2NCBLaUIgcGllY2VzLCBlYWNoIHJldHJpZWQgc2VwYXJhdGVseSBhZnRlciBjaGVja2luZyBpdHMgTUQ1LgogICAgZGVmIHB1bGwoc2VsZiwgcGF0aCwgdGltZW91dD0xMjAsIHJldHJpZXM9Nik6CiAgICAgICAgcGF0aCA9IHNobGV4LnF1b3RlKHBhdGgpCiAgICAgICAgc3VtbWFyeSA9IHNlbGYucnVuKGYnZ3ppcCAtYyB7cGF0aH0gPiAvcnVuL2wuZ3o7IHdjIC1jIDwgL3J1bi9sLmd6OyBtZDVzdW0gL3J1bi9sLmd6JywgdGltZW91dCkuc3BsaXQoKQogICAgICAgIHRvdGFsLCB3YW50ID0gaW50KHN1bW1hcnlbMF0pLCBzdW1tYXJ5WzFdLmRlY29kZSgpCiAgICAgICAgcGllY2UsIGRhdGEgPSA2NTUzNiwgYnl0ZWFycmF5KCkKICAgICAgICBmb3IgbiBpbiByYW5nZSgodG90YWwgKyBwaWVjZSAtIDEpIC8vIHBpZWNlKToKICAgICAgICAgICAgZm9yIGF0dGVtcHQgaW4gcmFuZ2UocmV0cmllcyk6CiAgICAgICAgICAgICAgICBib2R5ID0gc2VsZi5ydW4oZidkZCBpZj0vcnVuL2wuZ3ogYnM9e3BpZWNlfSBza2lwPXtufSBjb3VudD0xIDI+L2Rldi9udWxsIHwgbWQ1c3VtOyBkZCBpZj0vcnVuL2wuZ3ogYnM9e3BpZWNlfSBza2lwPXtufSBjb3VudD0xIDI+L2Rldi9udWxsIHwgYmFzZTY0JywgNjApCiAgICAgICAgICAgICAgICBmaXJzdCwgXywgcmVzdCA9IGJvZHkucGFydGl0aW9uKGInXG4nKQogICAgICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgICAgIGNodW5rID0gYmFzZTY0LmI2NGRlY29kZShyZS5zdWIocmInW15BLVphLXowLTkrLz1dJywgYicnLCByZXN0KSkKICAgICAgICAgICAgICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgICAgICAgICAgICAgY2h1bmsgPSBiJycKICAgICAgICAgICAgICAgIGlmIGZpcnN0LnNwbGl0KCkgYW5kIGhhc2hsaWIubWQ1KGNodW5rKS5oZXhkaWdlc3QoKSA9PSBmaXJzdC5zcGxpdCgpWzBdLmRlY29kZSgpOgogICAgICAgICAgICAgICAgICAgIGJyZWFrCiAgICAgICAgICAgICAgICBwcmludChmJ3BpZWNlIHtufSBjb3JydXB0OyByZXRyeWluZycsIGZpbGU9c3lzLnN0ZGVycikKICAgICAgICAgICAgZWxzZToKICAgICAgICAgICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoZidwaWVjZSB7bn0gZmFpbGVkIHtyZXRyaWVzfSB0aW1lcycpCiAgICAgICAgICAgIGRhdGEgKz0gY2h1bmsKICAgICAgICBpZiBsZW4oZGF0YSkgIT0gdG90YWwgb3IgaGFzaGxpYi5tZDUoZGF0YSkuaGV4ZGlnZXN0KCkgIT0gd2FudDoKICAgICAgICAgICAgcmFpc2UgU3lzdGVtRXhpdCgndHJhbnNmZXIgZG9lcyBub3QgbWF0Y2ggdGhlIHJlYWRlclwncyBNRDUnKQogICAgICAgIHJldHVybiBieXRlcyhkYXRhKQoKCmRlZiBmZXRjaChwb3J0X3BhdGgsIG91dCwgcmVib290LCByZXRyaWVzPTYsIGV4cGVjdGVkX3RhZz1Ob25lKToKICAgIHNoZWxsID0gU2hlbGwocG9ydF9wYXRoKQogICAgcnVuID0gc2hlbGwucnVuCiAgICBkZWYgcHVsbChwYXRoLCB0aW1lb3V0PTEyMCk6CiAgICAgICAgcmV0dXJuIHNoZWxsLnB1bGwocGF0aCwgdGltZW91dCwgcmV0cmllcykKCiAgICBkYXRhID0gcHVsbCgnL3J1bi9sb2cuYmluJykKICAgIChvdXQgLyAnbGFzdC1yYXcuZ3onKS5wYXJlbnQubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQogICAgKG91dCAvICdsYXN0LXJhdy5neicpLndyaXRlX2J5dGVzKGRhdGEpCiAgICB3aW5kb3cgPSBnemlwLmRlY29tcHJlc3MoZGF0YSkKICAgIHJ1bl9kaXIgPSBkZWNvZGUod2luZG93LCBvdXQsIGV4cGVjdGVkX3RhZykKICAgIGggPSBoZWFkZXIod2luZG93KQogICAgaWYgZXhwZWN0ZWRfdGFnIGFuZCBoWyd0YWcnXS5zcGxpdChiJ1wwJywgMSlbMF0uZGVjb2RlKGVycm9ycz0ncmVwbGFjZScpICE9IGV4cGVjdGVkX3RhZzoKICAgICAgICBoWydleHBvcnRfYnl0ZXMnXSA9IGhbJ2RpYWdfYnl0ZXMnXSA9IDAKICAgICMgVGhlIGV4cG9ydCByZWdpb24gYmVsb3cgdGhlIHdpbmRvdywgcmVhZCBmcm9tIHVzZXJkYXRhIG9uIHRoZSByZWFkZXIgKHRoZSBzYW1lIHBhcnRpdGlvbiBsb29rdXAgYXMgaXRzIGluaXQpLgogICAgZGVmIHJlZ2lvbihmaXJzdCwgc2l6ZSwgbmFtZSk6CiAgICAgICAgYmxvY2tzID0gKHNpemUgKyBCTE9DSyAtIDEpIC8vIEJMT0NLCiAgICAgICAgbWFkZSA9IHJ1bignUD07IGZvciB1IGluIC9zeXMvY2xhc3MvYmxvY2svKi91ZXZlbnQ7IGRvIGdyZXAgLXEgIl5QQVJUTkFNRT11c2VyZGF0YSQiICIkdSIgJiYgUD0kKGJhc2VuYW1lICQoZGlybmFtZSAiJHUiKSk7IGRvbmU7ICcKICAgICAgICAgICAgICAgICAgICdCPSQoKCAkKGNhdCAvc3lzL2NsYXNzL2Jsb2NrLyRQL3NpemUpIC8gOCApKTsgJwogICAgICAgICAgICAgICAgICAgZidkZCBpZj0vZGV2LyRQIG9mPS9ydW4ve25hbWV9LmJpbiBicz00MDk2IHNraXA9JCgoQiAtIHtMT0dfQkxPQ0tTfSAtIHtoWyJleHBvcnRfYmVsb3ciXX0gKyB7Zmlyc3R9KSkgJwogICAgICAgICAgICAgICAgICAgZidjb3VudD17YmxvY2tzfSAyPi9kZXYvbnVsbDsgd2MgLWMgPCAvcnVuL3tuYW1lfS5iaW4nLCAzMDApCiAgICAgICAgaWYgaW50KG1hZGUuc3BsaXQoKVstMV0pICE9IGJsb2NrcyAqIEJMT0NLOgogICAgICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KGYne25hbWV9IHJlZ2lvbiByZWFkIHNob3J0OiB7bWFkZSFyfScpCiAgICAgICAgdW5wYWNrX2V4cG9ydChnemlwLmRlY29tcHJlc3MocHVsbChmJy9ydW4ve25hbWV9LmJpbicsIDE4MDApKVs6c2l6ZV0sIHJ1bl9kaXIsIG5hbWUpCiAgICAgICAgcnVuKGYncm0gLWYgL3J1bi97bmFtZX0uYmluIC9ydW4vbC5neicpCgogICAgIyBBIHJlZ2lvbiB0aGF0IGZhaWxzIHRvIHVucGFjayBzdGlsbCBzZW5kcyB0aGUgdGFibGV0IGJhY2sgdG8gZmFzdGJvb3Q7IHRoZSBlcnJvciBpcyByYWlzZWQgYWZ0ZXIuCiAgICB0cnk6CiAgICAgICAgaWYgaC5nZXQoJ2V4cG9ydF9ieXRlcycpIGFuZCBoLmdldCgnZXhwb3J0X2JlbG93Jyk6CiAgICAgICAgICAgIHJlZ2lvbihoWydleHBvcnRfZmlyc3QnXSwgaFsnZXhwb3J0X2J5dGVzJ10sICdleHBvcnQnKQogICAgICAgIGlmIGguZ2V0KCdkaWFnX2J5dGVzJykgYW5kIGguZ2V0KCdleHBvcnRfYmVsb3cnKToKICAgICAgICAgICAgcmVnaW9uKGhbJ2RpYWdfZmlyc3QnXSwgaFsnZGlhZ19ieXRlcyddLCAnZGlhZycpCiAgICBmaW5hbGx5OgogICAgICAgIHRyeToKICAgICAgICAgICAgaWYgcmVib290OgogICAgICAgICAgICAgICAgc2hlbGwucG9ydC5zZW5kKCcvYmluL3JlYm9vdGJsXG4nKQogICAgICAgICAgICAgICAgcHJpbnQoJ3NlbnQgcmVib290Ymw6IHRoZSB0YWJsZXQgc2hvdWxkIGNvbWUgYmFjayBpbiBmYXN0Ym9vdCcpCiAgICAgICAgZmluYWxseToKICAgICAgICAgICAgc2hlbGwuY2xvc2UoKQogICAgcmV0dXJuIHJ1bl9kaXIKCgpkZWYgbWFpbigpOgogICAgYXAgPSBhcmdwYXJzZS5Bcmd1bWVudFBhcnNlcigpCiAgICBhcC5hZGRfYXJndW1lbnQoJy0tcG9ydCcpCiAgICBhcC5hZGRfYXJndW1lbnQoJy0tb3V0JywgdHlwZT1QYXRoLCBkZWZhdWx0PVJPT1QgLyAnYnVpbGQvc2hlbmctbG9ncycpCiAgICBhcC5hZGRfYXJndW1lbnQoJy0tbm8tcmVib290JywgYWN0aW9uPSdzdG9yZV90cnVlJykKICAgIGFwLmFkZF9hcmd1bWVudCgnLS13YWl0JywgdHlwZT1pbnQsIGRlZmF1bHQ9MTIwKQogICAgYXAuYWRkX2FyZ3VtZW50KCctLWRlY29kZScsIHR5cGU9UGF0aCkKICAgIGFwLmFkZF9hcmd1bWVudCgnLS1wcmV2JywgdHlwZT1QYXRoLCBoZWxwPSJrZXJuLnVuaXhudV9wcmV2X2xvZyBvdXRwdXQ6IHRoZSBwcmV2aW91cyBydW4ncyBsb2csIGNvcGllZCBieSB0aGUgbmV4dCBydW4iKQogICAgYXAuYWRkX2FyZ3VtZW50KCctLWV4cGVjdGVkLXRhZycpCiAgICBhID0gYXAucGFyc2VfYXJncygpCiAgICBpZiBhLmRlY29kZToKICAgICAgICBkZWNvZGUoYS5kZWNvZGUucmVhZF9ieXRlcygpLCBhLm91dCwgYS5leHBlY3RlZF90YWcpCiAgICAgICAgcmV0dXJuCiAgICBpZiBhLnByZXY6CiAgICAgICAgZGVjb2RlKHByZXZfd2luZG93KGEucHJldi5yZWFkX2J5dGVzKCkpLCBhLm91dCwgYS5leHBlY3RlZF90YWcpCiAgICAgICAgcmV0dXJuCiAgICBmZXRjaChhLnBvcnQgb3IgZmluZF9wb3J0KGEud2FpdCksIGEub3V0LCBub3QgYS5ub19yZWJvb3QsIGV4cGVjdGVkX3RhZz1hLmV4cGVjdGVkX3RhZykKCgppZiBfX25hbWVfXyA9PSAnX19tYWluX18nOgogICAgbWFpbigpCg==
+#!/usr/bin/env python3
+"""Fetch the UniXNU diagnostic log (package/BootLog.c) from the sheng log reader (package/linux-log) over its USB CDC ACM shell and
+decode it; then, unless --no-reboot, run /bin/rebootbl so the tablet returns to fastboot.
+
+usage: read-sheng-log.py [--port /dev/cu.usbmodemXXXX] [--out build/sheng-logs] [--no-reboot] [--wait 120]
+       read-sheng-log.py --decode log.bin [--out DIR]       (decode a saved window only)
+       read-sheng-log.py --prev prev.bin [--out DIR]        (decode the previous run's copy: sysctl -b kern.unixnu_prev_log)
+Output: DIR/<tag>-<boot id>/ log.bin, header.txt, msgbuf.txt, slots.txt (every slot of the run, oldest first) and latest.txt; with a
+header that names an export, also export.bin and export/ (the render server's pipeline-cache directory, files plus manifest.json). A version
+3 export lies in the region below the log window and is fetched from the reader on its own; --decode reports it but cannot unpack it."""
+import argparse
+import base64
+import glob
+import gzip
+import hashlib
+import json
+import os
+import re
+import select
+import shlex
+import struct
+import sys
+import termios
+import time
+import tty
+import zlib
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+BLOCK = 4096
+HEADER = struct.Struct('<8sIIQQ8I6I32s')
+FIELDS = ('magic', 'version', 'header_bytes', 'boot_id', 'first_lba', 'window_blocks', 'msg_first', 'msg_blocks', 'msg_bytes',
+          'slot_first', 'slot_blocks', 'slot_count', 'slots_written', 'uptime_s', 'rounds', 'write_errors', 'gpt_open', 'gpt_last',
+          'state', 'tag')
+EXPORT = struct.Struct('<4I')   # version 2: export_first, export_blocks, export_bytes, export_generation
+EXPORT_FIELDS = ('export_first', 'export_blocks', 'export_bytes', 'export_generation')
+EXPORT3 = struct.Struct('<I')   # version 3: export_below (the export region ends that many blocks below the window)
+DIAG4 = struct.Struct('<II')    # version 4: diag_first, diag_bytes (package/BootDiagExport.c, in the same region)
+MSG5 = struct.Struct('<4I')     # version 5: msg_mode (0 linear, 1 stream ring), msg_resyncs, msg_head_lo, msg_head_hi
+LOG_BLOCKS = 8192               # the window the reader dumps (package/linux-log/init, NativeUfs kLogReserveBlocks)
+
+
+def unpack_export(blob, run, name='export'):
+    """The export area's blob (package/BootLog.c, drivers/AdrenoMetal/CacheExport.h) into run/<name>/: the files and a manifest. The
+    diagnostic export (name diag) has the same form with root /."""
+    (run / f'{name}.bin').write_bytes(blob)
+    raw_bytes, zbytes = struct.unpack_from('<II', blob, 8)
+    if blob[:8] == b'SHEXP001':
+        raw = zlib.decompress(blob[16:16 + zbytes])
+    elif blob[:8] == b'SHEXR001':   # version 3: the stream as the plugin read it
+        raw = blob[16:16 + raw_bytes]
+    else:
+        raise SystemExit('export holds no SHEXP001/SHEXR001 blob')
+    if len(raw) != raw_bytes or raw[:8] != b'M2VCACH1':
+        raise SystemExit('export blob is corrupt')
+    at = 8
+    (n,) = struct.unpack_from('<I', raw, at); at += 4
+    root = raw[at:at + n].decode(); at += n
+    (count,) = struct.unpack_from('<I', raw, at); at += 4
+    out = run / name
+    files = []
+    for _ in range(count):
+        plen, mode, uid, gid, size = struct.unpack_from('<IIIIQ', raw, at); at += 24
+        rel = raw[at:at + plen].decode(); at += plen
+        data = raw[at:at + size]; at += size
+        if rel.startswith('/') or '..' in Path(rel).parts:
+            raise SystemExit('export path escapes its directory: ' + rel)
+        dest = out / 'files' / rel
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_bytes(data)
+        files.append(dict(path=rel, mode=mode, uid=uid, gid=gid, size=size, sha256=hashlib.sha256(data).hexdigest()))
+    if at != len(raw):
+        raise SystemExit('export blob has trailing bytes')
+    (out / 'manifest.json').write_text(json.dumps(dict(directory=root, files=files, blob_sha256=hashlib.sha256(blob).hexdigest()), indent=1) + '\n')
+    print(f'{out}: {count} files, {sum(f["size"] for f in files)} bytes from {root}')
+    if (out / 'files/gpu.trace.bin').exists():
+        import subprocess
+        subprocess.run([sys.executable, str(Path(__file__).with_name('decode-gpu-trace.py')),
+                        str(out / 'files'), '--out', str(out / 'gpu')], check=True)
+
+
+    if (out/'files/kernel.latency.bin').exists():
+        import subprocess
+        command=[sys.executable,str(Path(__file__).with_name('decode-sheng-latency.py')),
+                 str(out/'files/kernel.latency.bin'),'--out',str(out/'latency.jsonl')]
+        for rel in ('private/var/tmp/NativeAdrenoMetal.trace/frames.trace',
+                    'private/var/mobile/Library/Caches/com.apple.backboardd/m2v/frames.trace',
+                    'private/var/root/Library/Caches/com.apple.backboardd/m2v/frames.trace'):
+            frames=out/'files'/rel
+            if frames.exists():command+=['--frames',str(frames)];break
+        if (out/'files/kernel.touch.bin').exists():command+=['--touch',str(out/'files/kernel.touch.bin')]
+        subprocess.run(command,check=True)
+
+
+
+def header(blob):
+    if len(blob) < BLOCK:
+        raise SystemExit(f'log window too short ({len(blob)} bytes)')
+    h = dict(zip(FIELDS, HEADER.unpack_from(blob)))
+    if h['version'] >= 2:
+        h.update(zip(EXPORT_FIELDS, EXPORT.unpack_from(blob, HEADER.size)))
+    if h['version'] >= 3:
+        (h['export_below'],) = EXPORT3.unpack_from(blob, HEADER.size + EXPORT.size)
+    if h['version'] >= 4:
+        h['diag_first'], h['diag_bytes'] = DIAG4.unpack_from(blob, HEADER.size + EXPORT.size + EXPORT3.size)
+    if h['version'] >= 5:
+        h['msg_mode'], h['msg_resyncs'], low, high = MSG5.unpack_from(blob, HEADER.size + EXPORT.size + EXPORT3.size + DIAG4.size)
+        h['msg_head'] = low | high << 32
+    return h
+
+
+def messages(blob, h):
+    """The kernel message buffer, oldest byte first. Version 5 in stream mode keeps a ring: the newest min(msg_head, area) bytes end
+    at msg_head modulo the area. Every other header holds the linear form, msg_bytes long."""
+    area = blob[h['msg_first'] * BLOCK:(h['msg_first'] + h['msg_blocks']) * BLOCK]
+    if h.get('msg_mode') != 1:
+        return area[:h['msg_bytes']]
+    head, cap = h['msg_head'], len(area)
+    if head <= cap:
+        return area[:head]
+    at = head % cap
+    return area[at:] + area[:at]
+
+
+PREV = struct.Struct('<8s4I')   # kern.unixnu_prev_log: magic, version, extent count, window blocks, reserved; then the extents
+
+
+def prev_window(blob):
+    """The window that kern.unixnu_prev_log (package/BootLog.c prev_log_copy) copied from: its extents back at their blocks, the rest
+    zero, so that decode() reads it as the full window."""
+    magic, version, extents, window_blocks, _ = PREV.unpack_from(blob, 0)
+    if magic != b'SHPREV01' or version != 1:
+        raise SystemExit(f'not a previous-run copy (magic {magic!r}, version {version})')
+    table = struct.unpack_from(f'<{2 * extents}I', blob, PREV.size)
+    window = bytearray(window_blocks * BLOCK)
+    at = 4096
+    for first, count in zip(table[0::2], table[1::2]):
+        if first + count > window_blocks or at + count * BLOCK > len(blob):
+            raise SystemExit('previous-run copy: an extent lies outside the window or the copy')
+        window[first * BLOCK:(first + count) * BLOCK] = blob[at:at + count * BLOCK]
+        at += count * BLOCK
+    return bytes(window)
+
+
+def decode(blob, out, expected_tag=None):
+    h = header(blob)
+    if h['magic'] != b'SHLOG001':
+        raise SystemExit(f'no log header (magic {h["magic"]!r}): nothing was written, or the window is not the log')
+    tag = h['tag'].split(b'\0')[0].decode(errors='replace') or 'untagged'
+    run = out / f'{tag}-{h["boot_id"]:x}'
+    run.mkdir(parents=True, exist_ok=True)
+    (run / 'log.bin').write_bytes(blob)
+    lines = []
+    for key, value in h.items():
+        if isinstance(value, bytes):
+            value = value.split(b'\0')[0].decode(errors='replace')
+        elif isinstance(value, str):
+            value = value.split('\0')[0]
+        lines.append(f'{key}={value}')
+    (run / 'header.txt').write_text('\n'.join(lines) + '\n')
+    records = []
+    first_checkpoint = h['slot_first'] + h['slot_count'] * h['slot_blocks']
+    for block in range(first_checkpoint, min(h['window_blocks'], len(blob) // BLOCK)):
+        record = blob[block * BLOCK:(block + 1) * BLOCK].split(b'\0', 1)[0]
+        if record.startswith(b'SHSTG001\n'):
+            fields = dict(line.split('=', 1) for line in record.decode(errors='replace').splitlines() if '=' in line)
+            if fields.get('tag') == (expected_tag or tag):
+                records.append((int(fields.get('sequence', 0)), record))
+    if records:
+        records.sort(key=lambda item: item[0])
+        (run / 'startup-checkpoints.txt').write_bytes(b'\n\n'.join(record for _, record in records) + b'\n')
+        checkpoint = records[-1][1]
+        (run / 'startup-checkpoint.txt').write_bytes(checkpoint + b'\n')
+        print(checkpoint.decode(errors='replace'))
+    msg = messages(blob, h)
+    (run / 'msgbuf.txt').write_bytes(msg)
+    count, written = h['slot_count'], h['slots_written']
+    first = max(0, written - count)
+    slots = []
+    for n in range(first, written):
+        at = (h['slot_first'] + (n % count) * h['slot_blocks']) * BLOCK
+        slots.append(blob[at:at + h['slot_blocks'] * BLOCK].split(b'\0')[0].decode(errors='replace'))
+    (run / 'slots.txt').write_text('\n'.join(slots))
+    (run / 'latest.txt').write_text(slots[-1] if slots else '')
+    if h.get('export_bytes') and not h.get('export_below'):
+        start = h['export_first'] * BLOCK
+        unpack_export(blob[start:start + h['export_bytes']], run)
+    elif h.get('export_bytes'):
+        print(f'export generation {h["export_generation"]}: {h["export_bytes"]} bytes below the window (fetched separately)')
+    print(f'{run}: tag={tag} uptime={h["uptime_s"]}s slots={written} (kept {len(slots)}) rounds={h["rounds"]} '
+          f'errors={h["write_errors"]} gpt={h["gpt_open"]:x}/{h["gpt_last"]:x} msgbuf={len(msg)} bytes')
+    return run
+
+
+class Port:
+    def __init__(self, path, deadline=None):
+        self.deadline = deadline
+        self.fd = os.open(path, os.O_RDWR | os.O_NOCTTY)
+        tty.setraw(self.fd)
+        attrs = termios.tcgetattr(self.fd)
+        attrs[2] |= termios.CLOCAL | termios.CREAD
+        termios.tcsetattr(self.fd, termios.TCSANOW, attrs)
+
+    def close(self):
+        if self.fd is not None:
+            os.close(self.fd)
+            self.fd = None
+
+    def send(self, text):
+        os.write(self.fd, text.encode())
+
+    def read_until(self, marker, timeout):
+        data, end = bytearray(), time.monotonic() + timeout
+        if self.deadline is not None:
+            end = min(end, self.deadline)
+        while marker not in data:
+            if time.monotonic() > end:
+                raise SystemExit(f'timed out waiting for {marker!r}; last output: {bytes(data[-300:])!r}')
+            ready, _, _ = select.select([self.fd], [], [], 0.5)
+            if ready:
+                chunk = os.read(self.fd, 1 << 16)
+                if not chunk:
+                    raise SystemExit('serial port closed')
+                data += chunk
+        return bytes(data)
+
+
+def find_port(wait):
+    end = time.time() + wait
+    while time.time() < end:
+        ports = sorted(glob.glob('/dev/cu.usbmodem*'))
+        if ports:
+            return ports[0]
+        time.sleep(1)
+    raise SystemExit('no /dev/cu.usbmodem* port: is the log reader booted?')
+
+
+class Shell:
+    def __init__(self, port_path, deadline=None):
+        self.port = Port(port_path, deadline)
+        try:
+            time.sleep(0.5)
+            self.port.send('\n')
+            time.sleep(0.5)
+            self.port.send('stty -echo 2>/dev/null; echo R$((40+2))R\n')
+            self.port.read_until(b'R42R', 30)
+        except BaseException:
+            self.close()
+            raise
+
+    def close(self):
+        self.port.close()
+
+    # The markers are computed by the shell, so the echoed command (if echo is still on) never contains them. '@' is not a base64 character.
+    def run(self, command, timeout=120):
+        self.port.send('echo @@B$((40+2))@@; ' + command + '; echo @@E$((40+2))@@\n')
+        data = self.port.read_until(b'@@E42@@', timeout)
+        return data[data.rindex(b'@@B42@@') + 7:data.rindex(b'@@E42@@')].strip()
+
+    # Transfer one gzip in 64 KiB pieces, each retried separately after checking its MD5.
+    def pull(self, path, timeout=120, retries=6):
+        path = shlex.quote(path)
+        summary = self.run(f'gzip -c {path} > /run/l.gz; wc -c < /run/l.gz; md5sum /run/l.gz', timeout).split()
+        total, want = int(summary[0]), summary[1].decode()
+        piece, data = 65536, bytearray()
+        for n in range((total + piece - 1) // piece):
+            for attempt in range(retries):
+                body = self.run(f'dd if=/run/l.gz bs={piece} skip={n} count=1 2>/dev/null | md5sum; dd if=/run/l.gz bs={piece} skip={n} count=1 2>/dev/null | base64', 60)
+                first, _, rest = body.partition(b'\n')
+                try:
+                    chunk = base64.b64decode(re.sub(rb'[^A-Za-z0-9+/=]', b'', rest))
+                except Exception:
+                    chunk = b''
+                if first.split() and hashlib.md5(chunk).hexdigest() == first.split()[0].decode():
+                    break
+                print(f'piece {n} corrupt; retrying', file=sys.stderr)
+            else:
+                raise SystemExit(f'piece {n} failed {retries} times')
+            data += chunk
+        if len(data) != total or hashlib.md5(data).hexdigest() != want:
+            raise SystemExit('transfer does not match the reader\'s MD5')
+        return bytes(data)
+
+
+def fetch(port_path, out, reboot, retries=6, expected_tag=None):
+    shell = Shell(port_path)
+    run = shell.run
+    def pull(path, timeout=120):
+        return shell.pull(path, timeout, retries)
+
+    data = pull('/run/log.bin')
+    (out / 'last-raw.gz').parent.mkdir(parents=True, exist_ok=True)
+    (out / 'last-raw.gz').write_bytes(data)
+    window = gzip.decompress(data)
+    run_dir = decode(window, out, expected_tag)
+    h = header(window)
+    if expected_tag and h['tag'].split(b'\0', 1)[0].decode(errors='replace') != expected_tag:
+        h['export_bytes'] = h['diag_bytes'] = 0
+    # The export region below the window, read from userdata on the reader (the same partition lookup as its init).
+    def region(first, size, name):
+        blocks = (size + BLOCK - 1) // BLOCK
+        made = run('P=; for u in /sys/class/block/*/uevent; do grep -q "^PARTNAME=userdata$" "$u" && P=$(basename $(dirname "$u")); done; '
+                   'B=$(( $(cat /sys/class/block/$P/size) / 8 )); '
+                   f'dd if=/dev/$P of=/run/{name}.bin bs=4096 skip=$((B - {LOG_BLOCKS} - {h["export_below"]} + {first})) '
+                   f'count={blocks} 2>/dev/null; wc -c < /run/{name}.bin', 300)
+        if int(made.split()[-1]) != blocks * BLOCK:
+            raise SystemExit(f'{name} region read short: {made!r}')
+        unpack_export(gzip.decompress(pull(f'/run/{name}.bin', 1800))[:size], run_dir, name)
+        run(f'rm -f /run/{name}.bin /run/l.gz')
+
+    # A region that fails to unpack still sends the tablet back to fastboot; the error is raised after.
+    try:
+        if h.get('export_bytes') and h.get('export_below'):
+            region(h['export_first'], h['export_bytes'], 'export')
+        if h.get('diag_bytes') and h.get('export_below'):
+            region(h['diag_first'], h['diag_bytes'], 'diag')
+    finally:
+        try:
+            if reboot:
+                shell.port.send('/bin/rebootbl\n')
+                print('sent rebootbl: the tablet should come back in fastboot')
+        finally:
+            shell.close()
+    return run_dir
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--port')
+    ap.add_argument('--out', type=Path, default=ROOT / 'build/sheng-logs')
+    ap.add_argument('--no-reboot', action='store_true')
+    ap.add_argument('--wait', type=int, default=120)
+    ap.add_argument('--decode', type=Path)
+    ap.add_argument('--prev', type=Path, help="kern.unixnu_prev_log output: the previous run's log, copied by the next run")
+    ap.add_argument('--expected-tag')
+    a = ap.parse_args()
+    if a.decode:
+        decode(a.decode.read_bytes(), a.out, a.expected_tag)
+        return
+    if a.prev:
+        decode(prev_window(a.prev.read_bytes()), a.out, a.expected_tag)
+        return
+    fetch(a.port or find_port(a.wait), a.out, not a.no_reboot, expected_tag=a.expected_tag)
+
+
+if __name__ == '__main__':
+    main()

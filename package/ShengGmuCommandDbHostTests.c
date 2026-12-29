@@ -1,1 +1,65 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KI2luY2x1ZGUgIlNoZW5nR211Q29tbWFuZERiLmgiCiNpbmNsdWRlICJTaGVuZ0dtdUNvbW1hbmREYlNvdXJjZS5oIgojaW5jbHVkZSA8c3RkaW8uaD4KI2luY2x1ZGUgPHN0ZGxpYi5oPgojaW5jbHVkZSA8c3RyaW5nLmg+CiNkZWZpbmUgQ0hFQ0soeCkgZG8ge2lmKCEoeCkpe2ZwcmludGYoc3RkZXJyLCJjb21tYW5kLWRiIGxpbmUgJWQ6ICVzXG4iLF9fTElORV9fLCN4KTtleGl0KDEpO319d2hpbGUoMCkKZXh0ZXJuIHZvaWQgc291cmNlX2RiX2ZpeHR1cmUodWludDhfdCAqLHVuc2lnbmVkKTsKZXh0ZXJuIGludCBzb3VyY2VfZGJfbG9va3VwKHVpbnQ4X3QgKixjb25zdCBjaGFyICosdWludDMyX3QgKixzaXplX3QgKixzaXplX3QgKik7CmV4dGVybiB2b2lkIHNvdXJjZV9kYl9jb3JydXB0KHVpbnQ4X3QgKix1bnNpZ25lZCk7CnN0YXRpYyB2b2lkIGNvbXBhcmUodWludDhfdCAqZGIsY29uc3QgY2hhciAqbmFtZSx1aW50MzJfdCBhZGRyZXNzLGNvbnN0IFNoZW5nR211QXV4ICphdXgpCnsKICAgIHVpbnQzMl90IGV4cGVjdGVkO3NpemVfdCBvZmZzZXQsbGVuOwogICAgQ0hFQ0soIXNvdXJjZV9kYl9sb29rdXAoZGIsbmFtZSwmZXhwZWN0ZWQsJm9mZnNldCwmbGVuKSk7CiAgICBpZihhZGRyZXNzKUNIRUNLKGFkZHJlc3M9PWV4cGVjdGVkKTsKICAgIGlmKGF1eClDSEVDSyhhdXgtPmJ5dGVzPT1sZW4gJiYgYXV4LT5kYXRhPT1kYitvZmZzZXQpOwp9CnZvaWQgdGVzdF9zaGVuZ19jb21tYW5kX2RiKEFkcmVub0hmaVN0YXJ0dXBDb25maWcgKmNvbmZpZykKewogICAgdWludDhfdCAqZGI9bWFsbG9jKFNIRU5HX0dNVV9DT01NQU5EX0RCX0JZVEVTKTtDSEVDSyhkYik7CiAgICBTaGVuZ0dtdVZvdGVJbnB1dHMgaW49ey5jaGlwX2lkPTB4NDMwNTBhMDEsLmVuYWJsZV9hY2Q9MSwuZW5hYmxlX2lmcGM9MX07CiAgICBmb3IodW5zaWduZWQgZ214Yz0wO2dteGM8MjsrK2dteGMpIHsKICAgICAgICBzb3VyY2VfZGJfZml4dHVyZShkYixnbXhjKTsKICAgICAgICBDSEVDSyhTaGVuZ0dtdUNvbW1hbmREYklucHV0cyhkYixTSEVOR19HTVVfQ09NTUFORF9EQl9CWVRFUywweDEyMzQsJmluKT09U2hlbmdHbXVEYlN1Y2Nlc3MpOwogICAgICAgIENIRUNLKGluLmNoaXBfaWQ9PTB4NDMwNTBhMDEgJiYgaW4uZW5hYmxlX2FjZCAmJiBpbi5lbmFibGVfaWZwYyAmJiBpbi5nbXhjX3ByZXNlbnQ9PWdteGMpOwogICAgICAgIGNvbXBhcmUoZGIsImdmeC5sdmwiLDAsJmluLmdmeCk7Y29tcGFyZShkYiwibXgubHZsIiwwLCZpbi5teCk7Y29tcGFyZShkYiwiY3gubHZsIiwwLCZpbi5jeCk7CiAgICAgICAgaWYoZ214Yyljb21wYXJlKGRiLCJnbXhjLmx2bCIsMCwmaW4uZ214Yyk7ZWxzZSBDSEVDSyghaW4uZ214Yy5kYXRhICYmICFpbi5nbXhjLmJ5dGVzKTsKICAgICAgICBjb21wYXJlKGRiLCJTSDAiLGluLnNoMC5hZGRyZXNzLCZpbi5zaDAuYXV4KTtjb21wYXJlKGRiLCJNQzAiLGluLm1jMC5hZGRyZXNzLCZpbi5tYzAuYXV4KTsKICAgICAgICBjb21wYXJlKGRiLCJBQ1YiLGluLmFjdi5hZGRyZXNzLCZpbi5hY3YuYXV4KTtjb21wYXJlKGRiLCJDTjAiLGluLmNuMF9hZGRyZXNzLE5VTEwpOwogICAgICAgIENIRUNLKFNoZW5nR211QnVpbGRTdGFydHVwKCZpbixjb25maWcpPT1BZHJlbm9IZmlTdGFydHVwU3VjY2Vzcyk7CiAgICB9CiAgICBTaGVuZ0dtdVZvdGVJbnB1dHMgYmVmb3JlPWluOwogICAgZm9yKHNpemVfdCBuPTA7bjxTSEVOR19HTVVfQ09NTUFORF9EQl9CWVRFUzsrK24pIHsKICAgICAgICBDSEVDSyhTaGVuZ0dtdUNvbW1hbmREYklucHV0cyhkYixuLDB4MTIzNCwmaW4pPT1TaGVuZ0dtdURiQXJndW1lbnQpOwogICAgICAgIENIRUNLKCFtZW1jbXAoJmluLCZiZWZvcmUsc2l6ZW9mKGluKSkpOwogICAgfQogICAgZm9yKHVuc2lnbmVkIGNvbnRyb2w9MDtjb250cm9sPDE4OysrY29udHJvbCkgewogICAgICAgIHNvdXJjZV9kYl9maXh0dXJlKGRiLDEpO3NvdXJjZV9kYl9jb3JydXB0KGRiLGNvbnRyb2wpOwogICAgICAgIFNoZW5nR211RGJTdGF0dXMgc3RhdHVzPVNoZW5nR211Q29tbWFuZERiSW5wdXRzKGRiLFNIRU5HX0dNVV9DT01NQU5EX0RCX0JZVEVTLDB4MTIzNCwmaW4pOwogICAgICAgIGlmKGNvbnRyb2w9PTE1IHx8IGNvbnRyb2w9PTE2KSB7CiAgICAgICAgICAgIENIRUNLKHN0YXR1cz09U2hlbmdHbXVEYlN1Y2Nlc3MpOwogICAgICAgICAgICBBZHJlbm9IZmlTdGFydHVwQ29uZmlnIHByZXY9KmNvbmZpZzsKICAgICAgICAgICAgQ0hFQ0soU2hlbmdHbXVCdWlsZFN0YXJ0dXAoJmluLGNvbmZpZyk9PUFkcmVub0hmaVN0YXJ0dXBJbnZhbGlkICYmICFtZW1jbXAoY29uZmlnLCZwcmV2LHNpemVvZihwcmV2KSkpOwogICAgICAgICAgICBpbj1iZWZvcmU7CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgQ0hFQ0soc3RhdHVzIT1TaGVuZ0dtdURiU3VjY2VzcyAmJiAhbWVtY21wKCZpbiwmYmVmb3JlLHNpemVvZihpbikpKTsKICAgICAgICAgICAgaWYoY29udHJvbD09MSlDSEVDSyhzdGF0dXM9PVNoZW5nR211RGJWZXJzaW9uKTsKICAgICAgICAgICAgaWYoY29udHJvbD09MTIpQ0hFQ0soc3RhdHVzPT1TaGVuZ0dtdURiRHVwbGljYXRlKTsKICAgICAgICAgICAgaWYoY29udHJvbD09MTMpQ0hFQ0soc3RhdHVzPT1TaGVuZ0dtdURiTWlzc2luZyk7CiAgICAgICAgfQogICAgfQogICAgLyogQm91bmRlZCBkZXRlcm1pbmlzdGljIG11dGF0aW9uIHN3ZWVwIHVuZGVyIEFTYW4vVUJTYW4uIE5ldmVyIGludm9rZQogICAgICogdW5zYWZlIG9yaWdpbmFsIGxvb2t1cCBvbiBtYWxmb3JtZWQgZml4dHVyZXMuICovCiAgICB1aW50MzJfdCBybmc9NzQwOwogICAgZm9yKHVuc2lnbmVkIGk9MDtpPDQwOTY7KytpKSB7CiAgICAgICAgc291cmNlX2RiX2ZpeHR1cmUoZGIsMSk7cm5nPXJuZyoxNjY0NTI1KzEwMTM5MDQyMjM7CiAgICAgICAgc2l6ZV90IGF0PXJuZyU0MDk2O2RiW2F0XV49KHVpbnQ4X3QpKChybmc+PjE2KXwxKTsKICAgICAgICBpbj1iZWZvcmU7U2hlbmdHbXVEYlN0YXR1cyBzdGF0dXM9U2hlbmdHbXVDb21tYW5kRGJJbnB1dHMoZGIsU0hFTkdfR01VX0NPTU1BTkRfREJfQllURVMsMHgxMjM0LCZpbik7CiAgICAgICAgaWYoc3RhdHVzIT1TaGVuZ0dtdURiU3VjY2VzcylDSEVDSyghbWVtY21wKCZpbiwmYmVmb3JlLHNpemVvZihpbikpKTsKICAgIH0KICAgIHNvdXJjZV9kYl9maXh0dXJlKGRiLDEpO2luPWJlZm9yZTsKICAgIENIRUNLKCFTaGVuZ0dtdUNvbW1hbmREYklucHV0cyhkYixTSEVOR19HTVVfQ09NTUFORF9EQl9CWVRFUywweDEyMzQsJmluKSAmJiAhU2hlbmdHbXVCdWlsZFN0YXJ0dXAoJmluLGNvbmZpZykpOwogICAgZnJlZShkYik7CiAgICBwdXRzKCJQQVNTOiBvcmlnaW5hbCBjb21tYW5kLWRiIHN0cnVjdC9sb29rdXAgb3JhY2xlLCBib3RoIEdNeEMgY2FzZXMsIGV2ZXJ5IHNob3J0IHJlc2VydmF0aW9uLCAxOCBtYWxmb3JtZWQgY29udHJvbHMgYW5kIDQwOTYgbXV0YXRpb25zOyBzeW50aGV0aWMgZGF0YWJhc2Ugb25seSIpOwp9Cg==
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+#include "ShengGmuCommandDb.h"
+#include "ShengGmuCommandDbSource.h"
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#define CHECK(x) do {if(!(x)){fprintf(stderr,"command-db line %d: %s\n",__LINE__,#x);exit(1);}}while(0)
+extern void source_db_fixture(uint8_t *,unsigned);
+extern int source_db_lookup(uint8_t *,const char *,uint32_t *,size_t *,size_t *);
+extern void source_db_corrupt(uint8_t *,unsigned);
+static void compare(uint8_t *db,const char *name,uint32_t address,const ShengGmuAux *aux)
+{
+    uint32_t expected;size_t offset,len;
+    CHECK(!source_db_lookup(db,name,&expected,&offset,&len));
+    if(address)CHECK(address==expected);
+    if(aux)CHECK(aux->bytes==len && aux->data==db+offset);
+}
+void test_sheng_command_db(AdrenoHfiStartupConfig *config)
+{
+    uint8_t *db=malloc(SHENG_GMU_COMMAND_DB_BYTES);CHECK(db);
+    ShengGmuVoteInputs in={.chip_id=0x43050a01,.enable_acd=1,.enable_ifpc=1};
+    for(unsigned gmxc=0;gmxc<2;++gmxc) {
+        source_db_fixture(db,gmxc);
+        CHECK(ShengGmuCommandDbInputs(db,SHENG_GMU_COMMAND_DB_BYTES,0x1234,&in)==ShengGmuDbSuccess);
+        CHECK(in.chip_id==0x43050a01 && in.enable_acd && in.enable_ifpc && in.gmxc_present==gmxc);
+        compare(db,"gfx.lvl",0,&in.gfx);compare(db,"mx.lvl",0,&in.mx);compare(db,"cx.lvl",0,&in.cx);
+        if(gmxc)compare(db,"gmxc.lvl",0,&in.gmxc);else CHECK(!in.gmxc.data && !in.gmxc.bytes);
+        compare(db,"SH0",in.sh0.address,&in.sh0.aux);compare(db,"MC0",in.mc0.address,&in.mc0.aux);
+        compare(db,"ACV",in.acv.address,&in.acv.aux);compare(db,"CN0",in.cn0_address,NULL);
+        CHECK(ShengGmuBuildStartup(&in,config)==AdrenoHfiStartupSuccess);
+    }
+    ShengGmuVoteInputs before=in;
+    for(size_t n=0;n<SHENG_GMU_COMMAND_DB_BYTES;++n) {
+        CHECK(ShengGmuCommandDbInputs(db,n,0x1234,&in)==ShengGmuDbArgument);
+        CHECK(!memcmp(&in,&before,sizeof(in)));
+    }
+    for(unsigned control=0;control<18;++control) {
+        source_db_fixture(db,1);source_db_corrupt(db,control);
+        ShengGmuDbStatus status=ShengGmuCommandDbInputs(db,SHENG_GMU_COMMAND_DB_BYTES,0x1234,&in);
+        if(control==15 || control==16) {
+            CHECK(status==ShengGmuDbSuccess);
+            AdrenoHfiStartupConfig prev=*config;
+            CHECK(ShengGmuBuildStartup(&in,config)==AdrenoHfiStartupInvalid && !memcmp(config,&prev,sizeof(prev)));
+            in=before;
+        } else {
+            CHECK(status!=ShengGmuDbSuccess && !memcmp(&in,&before,sizeof(in)));
+            if(control==1)CHECK(status==ShengGmuDbVersion);
+            if(control==12)CHECK(status==ShengGmuDbDuplicate);
+            if(control==13)CHECK(status==ShengGmuDbMissing);
+        }
+    }
+    /* Bounded deterministic mutation sweep under ASan/UBSan. Never invoke
+     * unsafe original lookup on malformed fixtures. */
+    uint32_t rng=740;
+    for(unsigned i=0;i<4096;++i) {
+        source_db_fixture(db,1);rng=rng*1664525+1013904223;
+        size_t at=rng%4096;db[at]^=(uint8_t)((rng>>16)|1);
+        in=before;ShengGmuDbStatus status=ShengGmuCommandDbInputs(db,SHENG_GMU_COMMAND_DB_BYTES,0x1234,&in);
+        if(status!=ShengGmuDbSuccess)CHECK(!memcmp(&in,&before,sizeof(in)));
+    }
+    source_db_fixture(db,1);in=before;
+    CHECK(!ShengGmuCommandDbInputs(db,SHENG_GMU_COMMAND_DB_BYTES,0x1234,&in) && !ShengGmuBuildStartup(&in,config));
+    free(db);
+    puts("PASS: original command-db struct/lookup oracle, both GMxC cases, every short reservation, 18 malformed controls and 4096 mutations; synthetic database only");
+}

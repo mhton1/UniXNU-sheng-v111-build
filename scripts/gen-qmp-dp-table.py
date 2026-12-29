@@ -1,1 +1,87 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJHZW5lcmF0ZSBwYWNrYWdlL1NoZW5nUW1wRHBUYWJsZXMuaCBmcm9tIG1haW5saW5lIExpbnV4IFFNUCB2NiBEUCB0YWJsZXMgZm9yIFNNODU1MC4KClVzYWdlOiBnZW4tcW1wLWRwLXRhYmxlLnB5IExJTlVYX1FNUF9ESVIgT1VUUFVUClJlYWRzIHBoeS1xY29tLXFtcCouaCBhbmQgcGh5LXFjb20tcW1wLWNvbWJvLmMgKHNtODU1MF91c2IzZHBwaHlfY2ZnKSBhbmQgZW1pdHMKY29tcGFjdCByZWFkLW9ubHkgcmVnaXN0ZXIgdGFibGVzIHBsYWNlZCBpbiBfX0RBVEFfQ09OU1QsX19jb25zdCBvbiBEYXJ3aW4uCiIiIgppbXBvcnQgZ2xvYgppbXBvcnQgcmUKaW1wb3J0IHN5cwoKcWRpciwgb3V0ID0gc3lzLmFyZ3ZbMV0sIHN5cy5hcmd2WzJdCmRlZnMgPSB7fQpmb3IgcGF0aCBpbiBzb3J0ZWQoZ2xvYi5nbG9iKHFkaXIgKyAnL3BoeS1xY29tLXFtcCouaCcpKSArIFtxZGlyICsgJy9waHktcWNvbS1xbXAtY29tYm8uYyddOgogICAgZm9yIG0gaW4gcmUuZmluZGl0ZXIocideI2RlZmluZVxzKyhcdyspXHMrKDB4WzAtOWEtZkEtRl0rfFxkKylcYicsIG9wZW4ocGF0aCkucmVhZCgpLCByZS5NKToKICAgICAgICBkZWZzLnNldGRlZmF1bHQobVsxXSwgaW50KG1bMl0sIDApKQoKc3JjID0gb3BlbihxZGlyICsgJy9waHktcWNvbS1xbXAtY29tYm8uYycpLnJlYWQoKQoKCmRlZiBwYXJzZV9pbml0X3RibChuYW1lKToKICAgIG0gPSByZS5zZWFyY2gocidzdGF0aWMgY29uc3Qgc3RydWN0IHFtcF9waHlfaW5pdF90YmxccysnICsgbmFtZSArIHInXFtcXVxzKj1ccypceyguKj8pXG5cfTsnLCBzcmMsIHJlLlMpCiAgICBpZiBub3QgbToKICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KGYnbWlzc2luZyB0YWJsZSB7bmFtZX0nKQogICAgcm93cyA9IFtdCiAgICBmb3IgaXRlbSBpbiByZS5maW5kaXRlcihyJ1FNUF9QSFlfSU5JVF9DRkdcKFxzKihcdyspXHMqLFxzKigweFswLTlhLWZBLUZdK3xcZCspXHMqXCknLCBtWzFdKToKICAgICAgICByb3dzLmFwcGVuZCgoZGVmc1tpdGVtWzFdXSwgaW50KGl0ZW1bMl0sIDApKSkKICAgIHJldHVybiByb3dzCgoKZGVmIHBhcnNlX3U4XzR4NChuYW1lKToKICAgIG0gPSByZS5zZWFyY2gocidzdGF0aWMgY29uc3QgdThccysnICsgbmFtZSArIHInXFs0XF1cWzRcXVxzKj1ccypceyguKj8pXG5cfTsnLCBzcmMsIHJlLlMpCiAgICBpZiBub3QgbToKICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KGYnbWlzc2luZyA0eDQgdGFibGUge25hbWV9JykKICAgIHZhbHMgPSBbaW50KHYsIDApIGZvciB2IGluIHJlLmZpbmRhbGwocicweFswLTlhLWZBLUZdK3xcZCsnLCBtWzFdKV0KICAgIGlmIGxlbih2YWxzKSAhPSAxNjoKICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KGYndW5leHBlY3RlZCBzaXplIGZvciB7bmFtZX06IHtsZW4odmFscyl9JykKICAgIHJldHVybiBbdmFsc1tpOmkgKyA0XSBmb3IgaSBpbiByYW5nZSgwLCAxNiwgNCldCgoKdGFibGVzID0gWwogICAgKCdrU2hlbmdRbXBWNkRwU2VyZGVzJywgcGFyc2VfaW5pdF90YmwoJ3FtcF92Nl9kcF9zZXJkZXNfdGJsJykpLAogICAgKCdrU2hlbmdRbXBWNkRwVHgnLCBwYXJzZV9pbml0X3RibCgncW1wX3Y2X2RwX3R4X3RibCcpKSwKICAgICgna1NoZW5nUW1wVjZEcFNlcmRlc1JicicsIHBhcnNlX2luaXRfdGJsKCdxbXBfdjZfZHBfc2VyZGVzX3RibF9yYnInKSksCiAgICAoJ2tTaGVuZ1FtcFY2RHBTZXJkZXNIYnInLCBwYXJzZV9pbml0X3RibCgncW1wX3Y2X2RwX3NlcmRlc190YmxfaGJyJykpLAogICAgKCdrU2hlbmdRbXBWNkRwU2VyZGVzSGJyMicsIHBhcnNlX2luaXRfdGJsKCdxbXBfdjZfZHBfc2VyZGVzX3RibF9oYnIyJykpLAogICAgKCdrU2hlbmdRbXBWNkRwU2VyZGVzSGJyMycsIHBhcnNlX2luaXRfdGJsKCdxbXBfdjZfZHBfc2VyZGVzX3RibF9oYnIzJykpLApdCm1hdHJpY2VzID0gWwogICAgKCdrU2hlbmdEcFN3aW5nSGJyUmJyJywgcGFyc2VfdThfNHg0KCdxbXBfZHBfdjVfdm9sdGFnZV9zd2luZ19oYnJfcmJyJykpLAogICAgKCdrU2hlbmdEcFByZUhiclJicicsIHBhcnNlX3U4XzR4NCgncW1wX2RwX3Y2X3ByZV9lbXBoYXNpc19oYnJfcmJyJykpLAogICAgKCdrU2hlbmdEcFN3aW5nSGJyMjMnLCBwYXJzZV91OF80eDQoJ3FtcF9kcF92NV92b2x0YWdlX3N3aW5nX2hicjNfaGJyMicpKSwKICAgICgna1NoZW5nRHBQcmVIYnIyMycsIHBhcnNlX3U4XzR4NCgncW1wX2RwX3Y1X3ByZV9lbXBoYXNpc19oYnIzX2hicjInKSksCl0KCmxpbmVzID0gWwogICAgJy8qIFNQRFgtTGljZW5zZS1JZGVudGlmaWVyOiBHUEwtMi4wLW9ubHknLAogICAgJyAqIFNNODU1MCBRTVAgdjYgQ29tYm8gRFAgUEhZIFNFUkRFUy9UWC9zd2luZy9wcmUtZW1waGFzaXMgdGFibGVzLicsCiAgICAnICogR2VuZXJhdGVkIGJ5IHNjcmlwdHMvZ2VuLXFtcC1kcC10YWJsZS5weSBmcm9tIG1haW5saW5lIExpbnV4JywKICAgICcgKiBkcml2ZXJzL3BoeS9xdWFsY29tbS9waHktcWNvbS1xbXAtY29tYm8uYyAoc204NTUwX3VzYjNkcHBoeV9jZmcpLicsCiAgICAnICovJywKICAgICcjaWZuZGVmIFNIRU5HX1FNUF9EUF9UQUJMRVNfSCcsCiAgICAnI2RlZmluZSBTSEVOR19RTVBfRFBfVEFCTEVTX0gnLAogICAgJyNpbmNsdWRlIDxzdGRpbnQuaD4nLAogICAgJyNpZmRlZiBfX0FQUExFX18nLAogICAgJyNkZWZpbmUgU0hFTkdfUU1QX0RQX1JPIF9fYXR0cmlidXRlX18oKHNlY3Rpb24oIl9fREFUQV9DT05TVCxfX2NvbnN0IikpKScsCiAgICAnI2Vsc2UnLAogICAgJyNkZWZpbmUgU0hFTkdfUU1QX0RQX1JPJywKICAgICcjZW5kaWYnLAogICAgJ3N0cnVjdCBTaGVuZ1FtcERwUmVnUGFpciB7IHVpbnQxNl90IG9mZjsgdWludDhfdCB2YWw7IH07JywKXQoKZm9yIGNuYW1lLCByb3dzIGluIHRhYmxlczoKICAgIGxpbmVzLmFwcGVuZChmJ3N0YXRpYyBjb25zdCBzdHJ1Y3QgU2hlbmdRbXBEcFJlZ1BhaXIge2NuYW1lfVt7bGVuKHJvd3MpfV0gU0hFTkdfUU1QX0RQX1JPID0ge3snKQogICAgZm9yIG9mZiwgdmFsIGluIHJvd3M6CiAgICAgICAgbGluZXMuYXBwZW5kKGYnICAgIHt7e29mZjojMDV4fXUsIHt2YWw6IzA0eH11fX0sJykKICAgIGxpbmVzLmFwcGVuZCgnfTsnKQoKZm9yIGNuYW1lLCBtYXQgaW4gbWF0cmljZXM6CiAgICBsaW5lcy5hcHBlbmQoZidzdGF0aWMgY29uc3QgdWludDhfdCB7Y25hbWV9WzRdWzRdIFNIRU5HX1FNUF9EUF9STyA9IHt7JykKICAgIGZvciByb3cgaW4gbWF0OgogICAgICAgIGxpbmVzLmFwcGVuZCgnICAgIHsnICsgJywgJy5qb2luKGYne3Y6IzA0eH11JyBmb3IgdiBpbiByb3cpICsgJ30sJykKICAgIGxpbmVzLmFwcGVuZCgnfTsnKQoKbGluZXMuYXBwZW5kKCcjZW5kaWYnKQpvcGVuKG91dCwgJ3cnKS53cml0ZSgnXG4nLmpvaW4obGluZXMpICsgJ1xuJykKcHJpbnQoJ0dlbmVyYXRlZCcsIG91dCwgJ3dpdGgnLCBzdW0obGVuKHIpIGZvciBfLCByIGluIHRhYmxlcyksICdyZWcgcGFpcnMgYW5kIDQgc3dpbmcvcHJlIG1hdHJpY2VzJykK
+#!/usr/bin/env python3
+"""Generate package/ShengQmpDpTables.h from mainline Linux QMP v6 DP tables for SM8550.
+
+Usage: gen-qmp-dp-table.py LINUX_QMP_DIR OUTPUT
+Reads phy-qcom-qmp*.h and phy-qcom-qmp-combo.c (sm8550_usb3dpphy_cfg) and emits
+compact read-only register tables placed in __DATA_CONST,__const on Darwin.
+"""
+import glob
+import re
+import sys
+
+qdir, out = sys.argv[1], sys.argv[2]
+defs = {}
+for path in sorted(glob.glob(qdir + '/phy-qcom-qmp*.h')) + [qdir + '/phy-qcom-qmp-combo.c']:
+    for m in re.finditer(r'^#define\s+(\w+)\s+(0x[0-9a-fA-F]+|\d+)\b', open(path).read(), re.M):
+        defs.setdefault(m[1], int(m[2], 0))
+
+src = open(qdir + '/phy-qcom-qmp-combo.c').read()
+
+
+def parse_init_tbl(name):
+    m = re.search(r'static const struct qmp_phy_init_tbl\s+' + name + r'\[\]\s*=\s*\{(.*?)\n\};', src, re.S)
+    if not m:
+        raise SystemExit(f'missing table {name}')
+    rows = []
+    for item in re.finditer(r'QMP_PHY_INIT_CFG\(\s*(\w+)\s*,\s*(0x[0-9a-fA-F]+|\d+)\s*\)', m[1]):
+        rows.append((defs[item[1]], int(item[2], 0)))
+    return rows
+
+
+def parse_u8_4x4(name):
+    m = re.search(r'static const u8\s+' + name + r'\[4\]\[4\]\s*=\s*\{(.*?)\n\};', src, re.S)
+    if not m:
+        raise SystemExit(f'missing 4x4 table {name}')
+    vals = [int(v, 0) for v in re.findall(r'0x[0-9a-fA-F]+|\d+', m[1])]
+    if len(vals) != 16:
+        raise SystemExit(f'unexpected size for {name}: {len(vals)}')
+    return [vals[i:i + 4] for i in range(0, 16, 4)]
+
+
+tables = [
+    ('kShengQmpV6DpSerdes', parse_init_tbl('qmp_v6_dp_serdes_tbl')),
+    ('kShengQmpV6DpTx', parse_init_tbl('qmp_v6_dp_tx_tbl')),
+    ('kShengQmpV6DpSerdesRbr', parse_init_tbl('qmp_v6_dp_serdes_tbl_rbr')),
+    ('kShengQmpV6DpSerdesHbr', parse_init_tbl('qmp_v6_dp_serdes_tbl_hbr')),
+    ('kShengQmpV6DpSerdesHbr2', parse_init_tbl('qmp_v6_dp_serdes_tbl_hbr2')),
+    ('kShengQmpV6DpSerdesHbr3', parse_init_tbl('qmp_v6_dp_serdes_tbl_hbr3')),
+]
+matrices = [
+    ('kShengDpSwingHbrRbr', parse_u8_4x4('qmp_dp_v5_voltage_swing_hbr_rbr')),
+    ('kShengDpPreHbrRbr', parse_u8_4x4('qmp_dp_v6_pre_emphasis_hbr_rbr')),
+    ('kShengDpSwingHbr23', parse_u8_4x4('qmp_dp_v5_voltage_swing_hbr3_hbr2')),
+    ('kShengDpPreHbr23', parse_u8_4x4('qmp_dp_v5_pre_emphasis_hbr3_hbr2')),
+]
+
+lines = [
+    '/* SPDX-License-Identifier: GPL-2.0-only',
+    ' * SM8550 QMP v6 Combo DP PHY SERDES/TX/swing/pre-emphasis tables.',
+    ' * Generated by scripts/gen-qmp-dp-table.py from mainline Linux',
+    ' * drivers/phy/qualcomm/phy-qcom-qmp-combo.c (sm8550_usb3dpphy_cfg).',
+    ' */',
+    '#ifndef SHENG_QMP_DP_TABLES_H',
+    '#define SHENG_QMP_DP_TABLES_H',
+    '#include <stdint.h>',
+    '#ifdef __APPLE__',
+    '#define SHENG_QMP_DP_RO __attribute__((section("__DATA_CONST,__const")))',
+    '#else',
+    '#define SHENG_QMP_DP_RO',
+    '#endif',
+    'struct ShengQmpDpRegPair { uint16_t off; uint8_t val; };',
+]
+
+for cname, rows in tables:
+    lines.append(f'static const struct ShengQmpDpRegPair {cname}[{len(rows)}] SHENG_QMP_DP_RO = {{')
+    for off, val in rows:
+        lines.append(f'    {{{off:#05x}u, {val:#04x}u}},')
+    lines.append('};')
+
+for cname, mat in matrices:
+    lines.append(f'static const uint8_t {cname}[4][4] SHENG_QMP_DP_RO = {{')
+    for row in mat:
+        lines.append('    {' + ', '.join(f'{v:#04x}u' for v in row) + '},')
+    lines.append('};')
+
+lines.append('#endif')
+open(out, 'w').write('\n'.join(lines) + '\n')
+print('Generated', out, 'with', sum(len(r) for _, r in tables), 'reg pairs and 4 swing/pre matrices')

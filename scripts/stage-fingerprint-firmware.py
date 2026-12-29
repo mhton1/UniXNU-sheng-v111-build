@@ -1,1 +1,43 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJDaGVjayBhbmQgc3RhZ2Ugb3duZXItc3VwcGxpZWQgc3RvY2sgc2lnbmVkIGZpbmdlcnByaW50L0tleW1hc3RlciBUQXM7IG5vIGRvd25sb2FkLiIiIgppbXBvcnQgYXJncGFyc2UKaW1wb3J0IGhhc2hsaWIKaW1wb3J0IGpzb24KaW1wb3J0IG9zCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKcm9vdCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdCnAgPSBhcmdwYXJzZS5Bcmd1bWVudFBhcnNlcihkZXNjcmlwdGlvbj1fX2RvY19fKQpwLmFkZF9hcmd1bWVudCgnb3V0cHV0JywgdHlwZT1QYXRoKQpwLmFkZF9hcmd1bWVudCgnLS1zb3VyY2UnLCB0eXBlPVBhdGgsIGRlZmF1bHQ9cm9vdCAvICcuY2FjaGUvZmlybXdhcmUvcWNvbS9zbTg1NTAvc2hlbmcnKQphID0gcC5wYXJzZV9hcmdzKCkKbWFuaWZlc3QgPSBqc29uLmxvYWRzKChyb290IC8gJ2Zpcm13YXJlL2ZpbmdlcnByaW50L21hbmlmZXN0Lmpzb24nKS5yZWFkX3RleHQoKSkKb3V0ID0gYS5vdXRwdXQgLyBtYW5pZmVzdFsncHJlZml4J10Kb3V0Lm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKdmVyaWZpZWQgPSB7fQptaXNzaW5nID0gW10KZm9yIG5hbWUsIGV4cGVjdGVkIGluIG1hbmlmZXN0WydmaWxlcyddLml0ZW1zKCk6CiAgICBzb3VyY2UgPSBhLnNvdXJjZSAvIG5hbWUKICAgIGlmIG5vdCBzb3VyY2UuaXNfZmlsZSgpOgogICAgICAgIG1pc3NpbmcuYXBwZW5kKHN0cihzb3VyY2UpKQogICAgICAgIGNvbnRpbnVlCiAgICBkYXRhID0gc291cmNlLnJlYWRfYnl0ZXMoKQogICAgYWxsb3dlZCA9IFtleHBlY3RlZFsnc2hhMjU2J11dICsgbGlzdChleHBlY3RlZC5nZXQoJ2FsdF9zaGEyNTYnLCBbXSkpCiAgICBpZiBsZW4oZGF0YSkgIT0gZXhwZWN0ZWRbJ2J5dGVzJ10gb3IgaGFzaGxpYi5zaGEyNTYoZGF0YSkuaGV4ZGlnZXN0KCkgbm90IGluIGFsbG93ZWQ6CiAgICAgICAgcmFpc2UgU3lzdGVtRXhpdChmJ0ZpbmdlcnByaW50IFRBIGlkZW50aXR5IG1pc21hdGNoOiB7bmFtZX0nKQogICAgdmVyaWZpZWRbbmFtZV0gPSBkYXRhCmlmIG1pc3Npbmc6CiAgICBpZiBvcy5lbnZpcm9uLmdldCgnVU5JWE5VX1JFUVVJUkVfRklOR0VSUFJJTlRfVEEnKSA9PSAnMSc6CiAgICAgICAgcmFpc2UgU3lzdGVtRXhpdChmJ01pc3Npbmcge21pc3NpbmdbMF19OiBwcm92aWRlIHRoZSBzdG9jayBzaWduZWQgVEEgZnJvbSB5b3VyIHNoZW5nIGZpcm13YXJlIGR1bXA7IHNlZSBkcml2ZXJzL05hdGl2ZVRvdWNoSUQvUkVBRE1FLm1kJykKICAgIChhLm91dHB1dCAvICdyZXBvcnQuanNvbicpLndyaXRlX3RleHQoanNvbi5kdW1wcyhkaWN0KAogICAgICAgIHN0YWdlZD1GYWxzZSwgc2tpcHBlZF9yZWFzb249J3Byb3ByaWV0YXJ5IGZpbmdlcnByaW50IFRBcyBub3QgcHJvdmlkZWQnLAogICAgICAgIGRpcmVjdG9yeT1tYW5pZmVzdFsncHJlZml4J10sIGZpcm13YXJlX3ByZWZpeD1tYW5pZmVzdFsncHJlZml4J10sCiAgICAgICAgZmlsZXM9bWFuaWZlc3RbJ2ZpbGVzJ10pLCBpbmRlbnQ9MikgKyAnXG4nKQogICAgcHJpbnQoZidTa2lwcGVkIG9wdGlvbmFsIGZpbmdlcnByaW50IFRBcyAobWlzc2luZyB7bGVuKG1pc3NpbmcpfSBmaWxlKHMpKTsgc3VwcGx5IGZwY3NoZW5nLm1ibiBhbmQga2V5bWludC5tYm4gZnJvbSB5b3VyIGR1bXAgdG8gZW5hYmxlIGZpbmdlcnByaW50IGF1dGggKHNlZSBkcml2ZXJzL05hdGl2ZVRvdWNoSUQvUkVBRE1FLm1kKScpCiAgICByYWlzZSBTeXN0ZW1FeGl0KDApCmZvciBuYW1lLCBkYXRhIGluIHZlcmlmaWVkLml0ZW1zKCk6CiAgICAob3V0IC8gbmFtZSkud3JpdGVfYnl0ZXMoZGF0YSkKKGEub3V0cHV0IC8gJ3JlcG9ydC5qc29uJykud3JpdGVfdGV4dChqc29uLmR1bXBzKGRpY3QoCiAgICBzdGFnZWQ9VHJ1ZSwgZGlyZWN0b3J5PW1hbmlmZXN0WydwcmVmaXgnXSwgZmlybXdhcmVfcHJlZml4PW1hbmlmZXN0WydwcmVmaXgnXSwKICAgIGZpbGVzPW1hbmlmZXN0WydmaWxlcyddKSwgaW5kZW50PTIpICsgJ1xuJykKcHJpbnQoJ1N0YWdlZCB2ZXJpZmllZCBzdG9jayBmaW5nZXJwcmludCBUQXMgKG5vIHRlbXBsYXRlcyBvciBjcmVkZW50aWFscyknKQo=
+#!/usr/bin/env python3
+"""Check and stage owner-supplied stock signed fingerprint/Keymaster TAs; no download."""
+import argparse
+import hashlib
+import json
+import os
+from pathlib import Path
+
+root = Path(__file__).resolve().parents[1]
+p = argparse.ArgumentParser(description=__doc__)
+p.add_argument('output', type=Path)
+p.add_argument('--source', type=Path, default=root / '.cache/firmware/qcom/sm8550/sheng')
+a = p.parse_args()
+manifest = json.loads((root / 'firmware/fingerprint/manifest.json').read_text())
+out = a.output / manifest['prefix']
+out.mkdir(parents=True, exist_ok=True)
+verified = {}
+missing = []
+for name, expected in manifest['files'].items():
+    source = a.source / name
+    if not source.is_file():
+        missing.append(str(source))
+        continue
+    data = source.read_bytes()
+    allowed = [expected['sha256']] + list(expected.get('alt_sha256', []))
+    if len(data) != expected['bytes'] or hashlib.sha256(data).hexdigest() not in allowed:
+        raise SystemExit(f'Fingerprint TA identity mismatch: {name}')
+    verified[name] = data
+if missing:
+    if os.environ.get('UNIXNU_REQUIRE_FINGERPRINT_TA') == '1':
+        raise SystemExit(f'Missing {missing[0]}: provide the stock signed TA from your sheng firmware dump; see drivers/NativeTouchID/README.md')
+    (a.output / 'report.json').write_text(json.dumps(dict(
+        staged=False, skipped_reason='proprietary fingerprint TAs not provided',
+        directory=manifest['prefix'], firmware_prefix=manifest['prefix'],
+        files=manifest['files']), indent=2) + '\n')
+    print(f'Skipped optional fingerprint TAs (missing {len(missing)} file(s)); supply fpcsheng.mbn and keymint.mbn from your dump to enable fingerprint auth (see drivers/NativeTouchID/README.md)')
+    raise SystemExit(0)
+for name, data in verified.items():
+    (out / name).write_bytes(data)
+(a.output / 'report.json').write_text(json.dumps(dict(
+    staged=True, directory=manifest['prefix'], firmware_prefix=manifest['prefix'],
+    files=manifest['files']), indent=2) + '\n')
+print('Staged verified stock fingerprint TAs (no templates or credentials)')

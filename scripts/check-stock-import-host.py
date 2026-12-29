@@ -1,1 +1,256 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJTeW50aGV0aWMgbWFsZm9ybWVkLWlucHV0IHJlZ3Jlc3Npb24gZm9yIHRoZSBwcm9kdWN0aW9uIHN0b2NrIGltcG9ydGVycy4iIiIKaW1wb3J0IGltcG9ydGxpYi51dGlsCmltcG9ydCBqc29uCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgc3RydWN0CmltcG9ydCB0ZW1wZmlsZQppbXBvcnQgdW5pdHRlc3QKZnJvbSBzaGVuZ19zdG9ja19hdWRpbyBpbXBvcnQgQWNkYiwgREFQX1NUQUJMRV9WT0xVTUVfT1ZFUlJJREVTLCBJbnZhbGlkLCBSZWFkZXIsIGFwbSwgYXBwbHlfZGFwX292ZXJyaWRlLCBiYWNrZW5kLCBtYWtlX3BsYW4sIHRkbV9jb25maWcsIHJvdXRlX2JvdW5kYXJpZXMKZnJvbSBzaGVuZ19jczM1X2Zpcm13YXJlIGltcG9ydCBjb2VmZmljaWVudHMsIGNvbnRyb2xzLCBmaXJtd2FyZSwgcmVnaXN0ZXIKCgpkZWYgd29yZHMoKnZhbHVlcyk6CiAgICByZXR1cm4gc3RydWN0LnBhY2soJzwnICsgJ0knICogbGVuKHZhbHVlcyksICp2YWx1ZXMpCgoKZGVmIGFjZGIoY2h1bmtzKToKICAgIGRhdGEgPSBiJycuam9pbih0YWcgKyB3b3JkcyhsZW4oYm9keSkpICsgYm9keSBmb3IgdGFnLCBib2R5IGluIGNodW5rcykKICAgIHJldHVybiBiJ0FDREInICsgd29yZHMoMSwgbGVuKGRhdGEpKSArIGRhdGEKCgpkZWYgcG9vbChib2R5KToKICAgIHJldHVybiB3b3JkcyhsZW4oYm9keSkpICsgYm9keQoKCmRlZiB0ZXh0KGJvZHksIHNpemUpOgogICAgYm9keSA9IGxlbihib2R5KS50b19ieXRlcyhzaXplLCAnbGl0dGxlJykgKyBib2R5CiAgICByZXR1cm4gYm9keSArIGJ5dGVzKC1sZW4oYm9keSkgJSA0KQoKCmRlZiBtZXRhZGF0YSgpOgogICAgY29udHJvbCA9IHRleHQoYidBVURJT19TVEFURScsIDEpICsgdGV4dChiJycsIDEpICsgdGV4dChiJycsIDIpICsgc3RydWN0LnBhY2soJzxISEknLCA0LCAwLCA0KQogICAgcmV0dXJuIHdvcmRzKDB4NWYyMTIpICsgdGV4dChiJ2F1ZGlvJywgMSkgKyB0ZXh0KGInJywgMikgKyB3b3JkcygxKSArIHN0cnVjdC5wYWNrKCc8SEhJJywgMTEsIDUsIGxlbihjb250cm9sKSkgKyBjb250cm9sCgoKZGVmIHdtZncoKToKICAgIGhlYWRlciA9IGInV01GVycgKyB3b3Jkcyg0MCkgKyBzdHJ1Y3QucGFjaygnPEhCQicsIDB4MzAwLCA0LCAzKSArIHdvcmRzKDgxOTIsIDIwNDYsIDQwOTYsIDApICsgYnl0ZXMoMTIpCiAgICByZXR1cm4gaGVhZGVyICsgd29yZHMoNSA8PCAyNCwgNCkgKyBieXRlcyg0KSArIHdvcmRzKDB4ZjIgPDwgMjQsIGxlbihtZXRhZGF0YSgpKSkgKyBtZXRhZGF0YSgpCgoKZGVmIHdtZHIoKToKICAgIHJldHVybiBiJ1dNRFInICsgd29yZHMoMTYpICsgYidcMFwwXDBcMVwwXDBcMFw0JyArIHN0cnVjdC5wYWNrKCc8SEhJSUlJJywgNCwgNSwgMHg1ZjIyMywgMHgzMDEwMDAwLCA0ODAwMCwgNCkgKyBieXRlcyg0KQoKCmNsYXNzIEltcG9ydFRlc3RzKHVuaXR0ZXN0LlRlc3RDYXNlKToKICAgIGRlZiB0ZXN0X2FjZGJfZW52ZWxvcGUoc2VsZik6CiAgICAgICAgdmFsaWQgPSBhY2RiKFsoYidQT09MJywgcG9vbCh3b3JkcygwKSkpXSkKICAgICAgICBBY2RiKHZhbGlkKQogICAgICAgIGZvciBuIGluIHJhbmdlKGxlbih2YWxpZCkpOgogICAgICAgICAgICB3aXRoIHNlbGYuYXNzZXJ0UmFpc2VzKEludmFsaWQpOgogICAgICAgICAgICAgICAgQWNkYih2YWxpZFs6bl0pCiAgICAgICAgd2l0aCBzZWxmLmFzc2VydFJhaXNlcyhJbnZhbGlkKToKICAgICAgICAgICAgQWNkYihhY2RiKFsoYidQT09MJywgYid4JyksIChiJ1BPT0wnLCBiJ3knKV0pKQoKICAgIGRlZiB0ZXN0X3JlYWRlcl9ib3VuZHMoc2VsZik6CiAgICAgICAgZm9yIG4gaW4gKC0xLCA1LCAyKio2NCk6CiAgICAgICAgICAgIHdpdGggc2VsZi5hc3NlcnRSYWlzZXMoSW52YWxpZCk6CiAgICAgICAgICAgICAgICBSZWFkZXIoYicxMjM0JykudGFrZShuKQogICAgICAgIHdpdGggc2VsZi5hc3NlcnRSYWlzZXMoSW52YWxpZCk6CiAgICAgICAgICAgIFJlYWRlcihiJycpLndvcmRzKDY1NTM3KQoKICAgIGRlZiB0ZXN0X2RlcGVuZGVuY2llcyhzZWxmKToKICAgICAgICBkZWYgZGVwcyhib2R5KToKICAgICAgICAgICAgcmV0dXJuIEFjZGIoYWNkYihbKGInUE9PTCcsIHBvb2woYm9keSkpXSkpLmRlcGVuZGVuY2llcygwKQogICAgICAgIGQsIG9yZGVyID0gZGVwcyh3b3JkcygzLCAxLCAwLCAyLCAxLCAxLCAzLCAxLCAyKSkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKG9yZGVyLCBbMSwgMiwgM10pCiAgICAgICAgZm9yIGJvZHkgaW4gKHdvcmRzKDApLCB3b3JkcygyLCAxLCAxLCAyLCAyLCAxLCAxKSwgd29yZHMoMSwgMSwgMSwgMiksCiAgICAgICAgICAgICAgICAgICAgIHdvcmRzKDIsIDEsIDAsIDEsIDApLCB3b3JkcygyLCAxLCAwLCAyLCAyLCAxLCAxKSk6CiAgICAgICAgICAgIHdpdGggc2VsZi5hc3NlcnRSYWlzZXMoSW52YWxpZCk6CiAgICAgICAgICAgICAgICBkZXBzKGJvZHkpCgogICAgZGVmIHRlc3Rfb3duZXJzKHNlbGYpOgogICAgICAgIGJvZHkgPSB3b3JkcygxLCAxMDAsIDEsIDE2LCAyLCAxLCAweDEwMDEwOGRiLCAweDQ2MTUpCiAgICAgICAgZGIgPSBBY2RiKGFjZGIoWyhiJ1NHSVQnLCBib2R5KV0pKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoZGIub3duZXJzKClbMHg0NjE1XSwgZGljdChzZz0xMDAsIG1pZD0weDEwMDEwOGRiLCBkb21haW49MikpCiAgICAgICAgZm9yIG4gaW4gcmFuZ2UobGVuKGJvZHkpKToKICAgICAgICAgICAgd2l0aCBzZWxmLmFzc2VydFJhaXNlcyhJbnZhbGlkKToKICAgICAgICAgICAgICAgIEFjZGIoYWNkYihbKGInU0dJVCcsIGJvZHlbOm5dKV0pKS5vd25lcnMoKQogICAgICAgIGR1cCA9IHdvcmRzKDEsIDEwMCwgMSwgMjQsIDIsIDIsIDEsIDEwLCAyLCAxMCkKICAgICAgICB3aXRoIHNlbGYuYXNzZXJ0UmFpc2VzKEludmFsaWQpOgogICAgICAgICAgICBBY2RiKGFjZGIoWyhiJ1NHSVQnLCBkdXApXSkpLm93bmVycygpCgogICAgZGVmIHRlc3RfdGFnZ2VkX2Z1bGxfa2V5KHNlbGYpOgogICAgICAgICMgTVRLTCBhbmQgTVRLVCBjb250YWluIGEgY291bnQgZm9sbG93ZWQgYnkgZml4ZWQgcmVjb3Jkcy4gUE9PTCBrZWVwcwogICAgICAgICMgaW5kZXBlbmRlbnQgbGVuZ3RoLXByZWZpeGVkIGtleSBkZWZpbml0aW9ucyBhbmQgcGFyYW1ldGVyIGRhdGEuCiAgICAgICAgcCA9IHBvb2wod29yZHMoMSwgMHhhOTAwMDAwMCkpICsgcG9vbChiJ2FiY2RlZicpCiAgICAgICAgY2h1bmtzID0gWyhiJ1BPT0wnLCBwKSwgKGInTVRLTCcsIHdvcmRzKDEsIDksIDApKSwgKGInTVRLVCcsIHdvcmRzKDEsIDEsIDksIDApKSwKICAgICAgICAgICAgICAgICAgKGInTVRMVScsIHdvcmRzKDEsIDEsIDQsIDAsIDApKSwgKGInTVRERScsIHdvcmRzKDEsIDB4NDQzMywgMHgwODAwMTAxYikpLAogICAgICAgICAgICAgICAgICAoYidNVERPJywgd29yZHMoMSwgMTIpKV0KICAgICAgICBkYiA9IEFjZGIoYWNkYihjaHVua3MpKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoZGIudGFnZ2VkKDEsIDksIHsweGE5MDAwMDAwOiA0fSksIFsoMHg0NDMzLCAweDA4MDAxMDFiLCBiJ2FiY2RlZicpXSkKICAgICAgICBmb3Iga2V5cyBpbiAoe30sIHsweGE5MDAwMDAwOiAzfSwgezB4YTkwMDAwMDA6IDQsIDE6IDB9KToKICAgICAgICAgICAgd2l0aCBzZWxmLmFzc2VydFJhaXNlcyhJbnZhbGlkKToKICAgICAgICAgICAgICAgIGRiLnRhZ2dlZCgxLCA5LCBrZXlzKQoKICAgIGRlZiB0ZXN0X2FwbV9ieXRlX3NpemVzKHNlbGYpOgogICAgICAgIGZvciBuIGluIHJhbmdlKDEsIDMzKToKICAgICAgICAgICAgZGF0YSA9IGFwbSgxLCAyLCBiJ2EnICogbikKICAgICAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChsZW4oZGF0YSksIDE2ICsgKG4gKyA3KSAvLyA4ICogOCkKICAgICAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChzdHJ1Y3QudW5wYWNrX2Zyb20oJzxJJywgZGF0YSwgOClbMF0sIG4pCiAgICAgICAgd2l0aCBzZWxmLmFzc2VydFJhaXNlcyhJbnZhbGlkKToKICAgICAgICAgICAgYXBtKDAsIDIsIGInYScpCiAgICAgICAgd2l0aCBzZWxmLmFzc2VydFJhaXNlcyhJbnZhbGlkKToKICAgICAgICAgICAgbWFrZV9wbGFuKGFjZGIoWyhiJ0dLVlQnLCB3b3JkcygwKSldKSwge30pCgogICAgZGVmIHRlc3RfZmlybXdhcmVfYW5kX21ldGFkYXRhKHNlbGYpOgogICAgICAgIGYgPSBmaXJtd2FyZSh3bWZ3KCkpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChmWydzZWdtZW50cyddWzBdWydyZWdpc3RlciddLCAweDI4MDAwMDApCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChmWydjb250cm9scyddWzBdWyd3b3JkcyddLCAxMSkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKGZbJ2NvbnRyb2xzJ11bMF1bJ25hbWUnXSwgJ0FVRElPX1NUQVRFJykKICAgICAgICBmb3IgbiBpbiByYW5nZShsZW4od21mdygpKSk6CiAgICAgICAgICAgIHdpdGggc2VsZi5hc3NlcnRSYWlzZXMoSW52YWxpZCk6CiAgICAgICAgICAgICAgICBmaXJtd2FyZSh3bWZ3KClbOm5dKQogICAgICAgIGZvciBvZmZzZXQsIHZhbHVlIGluICgoMCwgMCksICg0LCAzOSksICgyMCwgNjU1MzUpLCAoNDAsIDB4ZmYwMDAwMDEpKToKICAgICAgICAgICAgZGF0YSA9IGJ5dGVhcnJheSh3bWZ3KCkpCiAgICAgICAgICAgIHN0cnVjdC5wYWNrX2ludG8oJzxJJywgZGF0YSwgb2Zmc2V0LCB2YWx1ZSkKICAgICAgICAgICAgd2l0aCBzZWxmLmFzc2VydFJhaXNlcyhJbnZhbGlkKToKICAgICAgICAgICAgICAgIGZpcm13YXJlKGRhdGEpCiAgICAgICAgd2l0aCBzZWxmLmFzc2VydFJhaXNlcyhJbnZhbGlkKToKICAgICAgICAgICAgY29udHJvbHMobWV0YWRhdGEoKSArIGIneCcpCgogICAgZGVmIHRlc3RfbWVtb3J5X3dpbmRvd3Moc2VsZik6CiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChyZWdpc3RlcigweDExLCAyMDEsIDQpLCAweDIwMDAwMDAgKyA2MDApCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChyZWdpc3Rlcig1LCA4MTkxLCA0KSwgMHgyODA3ZmZjKQogICAgICAgIGZvciBhcmdzIGluICgoNSwgODE5MiwgNCksICg2LCAyMDQ2LCA0KSwgKDB4MTAsIDEsIDQpLCAoNSwgMCwgMyksICgxLCAwLCA0KSwgKDUsIC0xLCA0KSk6CiAgICAgICAgICAgIHdpdGggc2VsZi5hc3NlcnRSYWlzZXMoSW52YWxpZCk6CiAgICAgICAgICAgICAgICByZWdpc3RlcigqYXJncykKCiAgICBkZWYgdGVzdF9jb2VmZmljaWVudF9yZWNvcmRzKHNlbGYpOgogICAgICAgIGYgPSBmaXJtd2FyZSh3bWZ3KCkpCiAgICAgICAgIyBNZXRhZGF0YSBpcyBub3QgdGhlIGFsZ29yaXRobSB0YWJsZS4gUk9NIGFsZ29yaXRobXMgYXJlIGxlZ2l0aW1hdGUuCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChjb2VmZmljaWVudHMod21kcigpLCBmKVswXVsnYWxnb3JpdGhtJ10sIDB4NWYyMjMpCiAgICAgICAgZm9yIG4gaW4gcmFuZ2UobGVuKHdtZHIoKSkpOgogICAgICAgICAgICB3aXRoIHNlbGYuYXNzZXJ0UmFpc2VzKEludmFsaWQpOgogICAgICAgICAgICAgICAgY29lZmZpY2llbnRzKHdtZHIoKVs6bl0sIGYpCiAgICAgICAgZm9yIG9mZnNldCwgZm10LCB2YWx1ZSBpbiAoKDE2LCAnPEgnLCAzKSwgKDE4LCAnPEgnLCAweDEwKSwgKDIwLCAnPEknLCAwKSwgKDI4LCAnPEknLCA0NDEwMCksICgzMiwgJzxJJywgNSkpOgogICAgICAgICAgICBkYXRhID0gYnl0ZWFycmF5KHdtZHIoKSkKICAgICAgICAgICAgc3RydWN0LnBhY2tfaW50byhmbXQsIGRhdGEsIG9mZnNldCwgdmFsdWUpCiAgICAgICAgICAgIHdpdGggc2VsZi5hc3NlcnRSYWlzZXMoSW52YWxpZCk6CiAgICAgICAgICAgICAgICBjb2VmZmljaWVudHMoZGF0YSwgZikKCiAgICBkZWYgdGVzdF94bWxfcmVqZWN0c19lbnRpdGllcyhzZWxmKToKICAgICAgICB3aXRoIHNlbGYuYXNzZXJ0UmFpc2VzKEludmFsaWQpOgogICAgICAgICAgICBiYWNrZW5kKGInPCFET0NUWVBFIHggW10+PHgvPicsIGInPHgvPicpCgogICAgZGVmIHRlc3RfYmFja2VuZF9kaXN0cmlidXRpb25fYW5kX2dhaW4oc2VsZik6CiAgICAgICAgcmVzb3VyY2UgPSBiJzxyPjxvdXQtZGV2aWNlPjxpZD5QQUxfREVWSUNFX09VVF9TUEVBS0VSPC9pZD48c2FtcGxlcmF0ZT40ODAwMDwvc2FtcGxlcmF0ZT48Yml0X3dpZHRoPjI0PC9iaXRfd2lkdGg+PGNoYW5uZWxzPjQ8L2NoYW5uZWxzPjxiYWNrX2VuZF9uYW1lPlRETS1MUEFJRi1SWC1TRUNPTkRBUlk8L2JhY2tfZW5kX25hbWU+PHN1cHBvcnRlZF9iaXRfZm9ybWF0PlBBTF9BVURJT19GTVRfUENNX1MyNF9MRTwvc3VwcG9ydGVkX2JpdF9mb3JtYXQ+PC9vdXQtZGV2aWNlPjwvcj4nCiAgICAgICAgcGFpcnMgPSB6aXAoKCdUUkwnLCdUTEgnLCdUTEwnLCdCTEgnLCdCTEwnLCdCUkwnKSwgKDAsMiwyLDMsMywxKSkKICAgICAgICBkZWZhdWx0cywgYWN0aXZlID0gW10sIFtdCiAgICAgICAgZm9yIGluZGV4LCAobmFtZSwgcngpIGluIGVudW1lcmF0ZShwYWlycyk6CiAgICAgICAgICAgIGZvciBzdWZmaXgsIHZhbHVlIGluICgoJ0RTUDEgRmlybXdhcmUnLCdQcm90ZWN0aW9uJyksKCdEU1AxIFByZWxvYWQgU3dpdGNoJywnMScpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKCdEU1AgUlgxIFNvdXJjZScsJ0FTUFJYMScpLCgnRFNQIFJYMiBTb3VyY2UnLCdBU1BSWDInKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICgnQVNQUlgxIFNsb3QgUG9zaXRpb24nLHN0cihyeCkpLCgnQVNQUlgyIFNsb3QgUG9zaXRpb24nLHN0cihyeCs0KSksKCdBbXAgR2FpbicsJzE4JyksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAoJ0RSRSBTd2l0Y2gnLCcwJyksKCdQQ00gU29mdCBSYW1wJywnNG1zJyksKCdBU1BUWCBSZWYnLCdSZWYnKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICgnQ2hhbm5lbCBTd2FwJywnT2ZmJyksKCdOb2lzZSBHYXRlJywnMTYyNDUnKSk6CiAgICAgICAgICAgICAgICBkZWZhdWx0cy5hcHBlbmQoZic8Y3RsIG5hbWU9IntuYW1lfSB7c3VmZml4fSIgdmFsdWU9Int2YWx1ZX0iLz4nKQogICAgICAgICAgICBmb3IgdHggaW4gcmFuZ2UoMSw1KToKICAgICAgICAgICAgICAgIHNyYyA9ICdEU1AnIGlmIHR4ID09IDEgYW5kIGluZGV4IGluICgxLDIsMyw1KSBlbHNlICdaZXJvJwogICAgICAgICAgICAgICAgc2xvdCA9ICgwLDEsMCwzLDAsMilbaW5kZXhdCiAgICAgICAgICAgICAgICBkZWZhdWx0cyArPSBbZic8Y3RsIG5hbWU9IntuYW1lfSBBU1AgVFh7dHh9IFNvdXJjZSIgdmFsdWU9IntzcmN9Ii8+JywKICAgICAgICAgICAgICAgICAgICAgICAgICAgICBmJzxjdGwgbmFtZT0ie25hbWV9IEFTUFRYe3R4fSBTbG90IFBvc2l0aW9uIiB2YWx1ZT0ie3Nsb3R9Ii8+J10KICAgICAgICAgICAgYWN0aXZlLmFwcGVuZChmJzxjdGwgbmFtZT0ie25hbWV9IFBDTSBTb3VyY2UiIHZhbHVlPSJEU1AiLz4nKQogICAgICAgIG1peGVyID0gKCc8bWl4ZXI+JysnJy5qb2luKGRlZmF1bHRzKSsnPHBhdGggbmFtZT0ic3BlYWtlciI+JysnJy5qb2luKGFjdGl2ZSkrJzwvcGF0aD48L21peGVyPicpLmVuY29kZSgpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChsZW4oYmFja2VuZChyZXNvdXJjZSwgbWl4ZXIpWydhbXBzJ10pLCA2KQogICAgICAgIGZvciBiYWQgaW4gKG1peGVyLnJlcGxhY2UoYid2YWx1ZT0iMTgiJyxiJ3ZhbHVlPSIxOSInLDEpLAogICAgICAgICAgICAgICAgICAgIG1peGVyLnJlcGxhY2UoYidQb3NpdGlvbiIgdmFsdWU9IjQiJyxiJ1Bvc2l0aW9uIiB2YWx1ZT0iMyInLDEpLAogICAgICAgICAgICAgICAgICAgIG1peGVyLnJlcGxhY2UoYic8L21peGVyPicsZGVmYXVsdHNbMF0uZW5jb2RlKCkrYic8L21peGVyPicpLAogICAgICAgICAgICAgICAgICAgIG1peGVyLnJlcGxhY2UoYid2YWx1ZT0iMTYyNDUiJyxiJ3ZhbHVlPSI1MSInLDEpLAogICAgICAgICAgICAgICAgICAgIG1peGVyLnJlcGxhY2UoYid2YWx1ZT0iNG1zIicsYid2YWx1ZT0iMW1zIicsMSksCiAgICAgICAgICAgICAgICAgICAgbWl4ZXIucmVwbGFjZShiJzwvbWl4ZXI+JyxiJzxjdGwgbmFtZT0iVFJMIERlbHRhIFNlbGVjdCIgdmFsdWU9IjEiLz48L21peGVyPicpLAogICAgICAgICAgICAgICAgICAgIG1peGVyLnJlcGxhY2UoYidUTEggQVNQIFRYMSBTb3VyY2UiIHZhbHVlPSJEU1AiJyxiJ1RMSCBBU1AgVFgxIFNvdXJjZSIgdmFsdWU9Ilplcm8iJywxKSk6CiAgICAgICAgICAgIHdpdGggc2VsZi5hc3NlcnRSYWlzZXMoSW52YWxpZCk6CiAgICAgICAgICAgICAgICBiYWNrZW5kKHJlc291cmNlLCBiYWQpCgogICAgZGVmIHRlc3RfdGRtX2ZpZWxkcyhzZWxmKToKICAgICAgICB2YWx1ZXMgPSBbMCwxLDEsMSwxNSw0LDMyLDAsMCwxLDBdCiAgICAgICAgZm9ybSA9ICc8SUlISElISEhISEgnCiAgICAgICAgZGF0YSA9IHN0cnVjdC5wYWNrKGZvcm0sICp2YWx1ZXMpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbCh0ZG1fY29uZmlnKGRhdGEpWydiaXRfY2xvY2tfaHonXSwgNjE0NDAwMCkKICAgICAgICBmb3IgaSBpbiByYW5nZShsZW4odmFsdWVzKSk6CiAgICAgICAgICAgIGJhZCA9IHZhbHVlc1s6XQogICAgICAgICAgICBiYWRbaV0gXj0gMQogICAgICAgICAgICB3aXRoIHNlbGYuYXNzZXJ0UmFpc2VzKEludmFsaWQpOgogICAgICAgICAgICAgICAgdGRtX2NvbmZpZyhzdHJ1Y3QucGFjayhmb3JtLCAqYmFkKSkKICAgICAgICBmb3IgbiBpbiByYW5nZShsZW4oZGF0YSkpOgogICAgICAgICAgICB3aXRoIHNlbGYuYXNzZXJ0UmFpc2VzKEludmFsaWQpOgogICAgICAgICAgICAgICAgdGRtX2NvbmZpZyhkYXRhWzpuXSkKCiAgICBkZWYgdGVzdF9zZWxlY3RlZF9yb3V0ZV9ib3VuZGFyeShzZWxmKToKICAgICAgICBtb2R1bGVzID0gezB4NDAwMTp7fSwweDQ2MTU6e30sMHg0NDMzOmRpY3QobWlkPTB4MDcwMDEwMGUpfQogICAgICAgIGxpbmtzID0gWygweDQwMDEsMSwweDQ2MTUsMiksKDB4NDYxNSwxLDB4NDQzMywxKSwoMHg0NjE1LDMsMHhkZWFkLDEpXQogICAgICAgIGRlZmVycmVkID0gbGlua3NbMjpdCiAgICAgICAgY2FsID0gezE6WygweDQ0MzMsMHgwODAwMTAxNyxzdHJ1Y3QucGFjaygnPElISEknLDQ4MDAwLDI0LDQsMSkpLAogICAgICAgICAgICAgICAgICAoMHg0NDMzLDB4MDgwMDEwNmEsc3RydWN0LnBhY2soJzxISCcsMiwwKSksCiAgICAgICAgICAgICAgICAgICgweDQ0MzMsMHgwODAwMTEzYyxzdHJ1Y3QucGFjaygnPDRJJywwLDAsNCwwKSksCiAgICAgICAgICAgICAgICAgICgweDQ0NzQsMHgwODAwMTAyNCxzdHJ1Y3QucGFjaygnPElISDRIJyw0ODAwMCwyNCw0LDEsMiw0LDUpKV19CiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChyb3V0ZV9ib3VuZGFyaWVzKG1vZHVsZXMsbGlua3MsZGVmZXJyZWQsY2FsLDB4NDYxNSlbJ2NoYW5uZWxzJ10sNCkKICAgICAgICBmb3IgYmFkX2xpbmtzLCBiYWRfZGVmZXJyZWQgaW4gKChsaW5rc1sxOl0sZGVmZXJyZWQpLAogICAgICAgICAgICAgICAgKGxpbmtzK1soMHg0MDAxLDMsMHg0NDMzLDMpXSxkZWZlcnJlZCksCiAgICAgICAgICAgICAgICAobGlua3MsWygweGRlYWQsMSwweDQ2MTUsMSldKSk6CiAgICAgICAgICAgIHdpdGggc2VsZi5hc3NlcnRSYWlzZXMoSW52YWxpZCk6CiAgICAgICAgICAgICAgICByb3V0ZV9ib3VuZGFyaWVzKG1vZHVsZXMsYmFkX2xpbmtzLGJhZF9kZWZlcnJlZCxjYWwsMHg0NjE1KQogICAgICAgIGZvciBpbmRleCBpbiByYW5nZSg0KToKICAgICAgICAgICAgYmFkID0gezE6Y2FsWzFdWzpdfQogICAgICAgICAgICBpaWQscGlkLHBheWxvYWQ9YmFkWzFdW2luZGV4XQogICAgICAgICAgICBiYWRbMV1baW5kZXhdPShpaWQscGlkLGJ5dGVzKGxlbihwYXlsb2FkKSkpCiAgICAgICAgICAgIHdpdGggc2VsZi5hc3NlcnRSYWlzZXMoSW52YWxpZCk6CiAgICAgICAgICAgICAgICByb3V0ZV9ib3VuZGFyaWVzKG1vZHVsZXMsbGlua3MsZGVmZXJyZWQsYmFkLDB4NDYxNSkKCiAgICBkZWYgdGVzdF9yZXF1aXJlZF9ydW50aW1lX2NvbnRyb2xzKHNlbGYpOgogICAgICAgIHNwZWMgPSBpbXBvcnRsaWIudXRpbC5zcGVjX2Zyb21fZmlsZV9sb2NhdGlvbignc3RvY2tfZ2VuZXJhdGUnLCBQYXRoKF9fZmlsZV9fKS53aXRoX25hbWUoJ3ByZXBhcmUtc2hlbmctc3RvY2stYXVkaW8ucHknKSkKICAgICAgICBtb2R1bGUgPSBpbXBvcnRsaWIudXRpbC5tb2R1bGVfZnJvbV9zcGVjKHNwZWMpCiAgICAgICAgc3BlYy5sb2FkZXIuZXhlY19tb2R1bGUobW9kdWxlKQogICAgICAgIGNvbnRyb2xzID0gW2RpY3QoYWxnb3JpdGhtPWFsZywgbmFtZT1uYW1lLCBraW5kPTUsIGJ5dGVzPTQsIGZsYWdzPWZsYWdzKSBmb3IgYWxnLCBuYW1lLCBmbGFncyBpbgogICAgICAgICAgICAgICAgICAgICgoMHgxODIwZDYsJ0hBTE9fU1RBVEUnLDcpLCgweDVmMjEyLCdBVURJT19TVEFURScsNSksKDB4NWYyMTIsJ0VSUk9SJyw1KSwKICAgICAgICAgICAgICAgICAgICAgKDB4NWYyMjQsJ0FMTE9XX0FDVF9CT09UJywzKSwoMHg1ZjIxMCwnQ0FMX0FNQklFTlQnLDMpLCgweDVmMjBlLCdJTlBfQ05EX0NIX0JBTCcsMykpXQogICAgICAgIG1vZHVsZS5ydW50aW1lX2NvbnRyb2xzKGRpY3QoY29udHJvbHM9Y29udHJvbHMpKQogICAgICAgIGZvciBiYWQgaW4gKGNvbnRyb2xzWzotMV0sIGNvbnRyb2xzK2NvbnRyb2xzWzoxXSwKICAgICAgICAgICAgICAgICAgICBjb250cm9sc1s6LTFdK1t7Kipjb250cm9sc1stMV0sICdmbGFncyc6NX1dLAogICAgICAgICAgICAgICAgICAgIGNvbnRyb2xzWzotMV0rW3sqKmNvbnRyb2xzWy0xXSwgJ2tpbmQnOjZ9XSk6CiAgICAgICAgICAgIHdpdGggc2VsZi5hc3NlcnRSYWlzZXMoSW52YWxpZCk6CiAgICAgICAgICAgICAgICBtb2R1bGUucnVudGltZV9jb250cm9scyhkaWN0KGNvbnRyb2xzPWJhZCkpCgogICAgZGVmIHRlc3RfZ2VuZXJhdG9yX2Rpc2FibGVkX2FuZF9oYXNoX2ZhaWx1cmUoc2VsZik6CiAgICAgICAgc3BlYyA9IGltcG9ydGxpYi51dGlsLnNwZWNfZnJvbV9maWxlX2xvY2F0aW9uKCdzdG9ja19nZW5lcmF0ZScsIFBhdGgoX19maWxlX18pLndpdGhfbmFtZSgncHJlcGFyZS1zaGVuZy1zdG9jay1hdWRpby5weScpKQogICAgICAgIG1vZHVsZSA9IGltcG9ydGxpYi51dGlsLm1vZHVsZV9mcm9tX3NwZWMoc3BlYykKICAgICAgICBzcGVjLmxvYWRlci5leGVjX21vZHVsZShtb2R1bGUpCiAgICAgICAgd2l0aCB0ZW1wZmlsZS5UZW1wb3JhcnlEaXJlY3RvcnkoKSBhcyB0bXA6CiAgICAgICAgICAgIHJvb3QgPSBQYXRoKHRtcCkKICAgICAgICAgICAgcmVwb3J0ID0gbW9kdWxlLmdlbmVyYXRlKE5vbmUsIHJvb3QgLyAnb3V0JykKICAgICAgICAgICAgc2VsZi5hc3NlcnRGYWxzZShyZXBvcnRbJ2F2YWlsYWJsZSddKQogICAgICAgICAgICBzZWxmLmFzc2VydEluKCduYXRpdmVfc3RvY2tfYXVkaW8gPSB7MH0nLCAocm9vdCAvICdvdXQvU2hlbmdTdG9ja0F1ZGlvRGF0YS5jJykucmVhZF90ZXh0KCkpCiAgICAgICAgICAgIChyb290IC8gJ2Zha2UnKS53cml0ZV9ieXRlcyhiJ2Zha2UnKQogICAgICAgICAgICBpdGVtID0geydwYXRoJzogJ2Zha2UnLCAnc2hhMjU2JzogJzAnICogNjR9CiAgICAgICAgICAgIGRvYyA9IGRpY3Qoc2NoZW1hPTEsIGRldmljZT0nc2hlbmcnLCBpbnB1dHM9e2tleTogaXRlbSBmb3Iga2V5IGluICgnYWNkYicsICdyZXNvdXJjZScsICdtaXhlcicsICdmaXJtd2FyZScsICptb2R1bGUuQU1QUyl9KQogICAgICAgICAgICAocm9vdCAvICdtYW5pZmVzdC5qc29uJykud3JpdGVfdGV4dChqc29uLmR1bXBzKGRvYykpCiAgICAgICAgICAgIHdpdGggc2VsZi5hc3NlcnRSYWlzZXNSZWdleChJbnZhbGlkLCAnU0hBMjU2IG1pc21hdGNoJyk6CiAgICAgICAgICAgICAgICBtb2R1bGUuZ2VuZXJhdGUocm9vdCAvICdtYW5pZmVzdC5qc29uJywgcm9vdCAvICdvdXQnKQoKCiAgICBkZWYgdGVzdF9kYXBfc3RhYmxlX3ZvbHVtZV9vdmVycmlkZXMoc2VsZik6CiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChzZXQoREFQX1NUQUJMRV9WT0xVTUVfT1ZFUlJJREVTKSwKICAgICAgICAgICAgICAgICAgICAgICAgIHsweDEwNzM4LCAweDEwNzNjLCAweDEwNzNkLCAweDEwOGU1LCAweDEwOGU2LCAweDEwOGU3LCAweDEwOGU4fSkKICAgICAgICBzZWxmLmFzc2VydFRydWUoYWxsKHYgPT0gMCBmb3IgdiBpbiBEQVBfU1RBQkxFX1ZPTFVNRV9PVkVSUklERVMudmFsdWVzKCkpKQogICAgICAgIGFwcGxpZWQgPSB7fQogICAgICAgIGZvciBwaWQgaW4gREFQX1NUQUJMRV9WT0xVTUVfT1ZFUlJJREVTOgogICAgICAgICAgICBvdXQgPSBhcHBseV9kYXBfb3ZlcnJpZGUocGlkLCBzdHJ1Y3QucGFjaygnPGknLCAxKSwgYXBwbGllZCkKICAgICAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChvdXQsIHN0cnVjdC5wYWNrKCc8aScsIDApKQogICAgICAgICAgICBzZWxmLmFzc2VydEVxdWFsKGFwcGxpZWRbaGV4KHBpZCldLCBkaWN0KHN0b2NrPTEsIGFwcGxpZWQ9MCkpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChhcHBseV9kYXBfb3ZlcnJpZGUoMHgxMDkwNCwgc3RydWN0LnBhY2soJzxpJywgMSksIGFwcGxpZWQpLCBzdHJ1Y3QucGFjaygnPGknLCAxKSkKICAgICAgICB3aXRoIHNlbGYuYXNzZXJ0UmFpc2VzKEludmFsaWQpOgogICAgICAgICAgICBhcHBseV9kYXBfb3ZlcnJpZGUoMHgxMDczYywgYidceDAxXHgwMCcsIHt9KQoKCmlmIF9fbmFtZV9fID09ICdfX21haW5fXyc6CiAgICB1bml0dGVzdC5tYWluKCkK
+#!/usr/bin/env python3
+"""Synthetic malformed-input regression for the production stock importers."""
+import importlib.util
+import json
+from pathlib import Path
+import struct
+import tempfile
+import unittest
+from sheng_stock_audio import Acdb, DAP_STABLE_VOLUME_OVERRIDES, Invalid, Reader, apm, apply_dap_override, backend, make_plan, tdm_config, route_boundaries
+from sheng_cs35_firmware import coefficients, controls, firmware, register
+
+
+def words(*values):
+    return struct.pack('<' + 'I' * len(values), *values)
+
+
+def acdb(chunks):
+    data = b''.join(tag + words(len(body)) + body for tag, body in chunks)
+    return b'ACDB' + words(1, len(data)) + data
+
+
+def pool(body):
+    return words(len(body)) + body
+
+
+def text(body, size):
+    body = len(body).to_bytes(size, 'little') + body
+    return body + bytes(-len(body) % 4)
+
+
+def metadata():
+    control = text(b'AUDIO_STATE', 1) + text(b'', 1) + text(b'', 2) + struct.pack('<HHI', 4, 0, 4)
+    return words(0x5f212) + text(b'audio', 1) + text(b'', 2) + words(1) + struct.pack('<HHI', 11, 5, len(control)) + control
+
+
+def wmfw():
+    header = b'WMFW' + words(40) + struct.pack('<HBB', 0x300, 4, 3) + words(8192, 2046, 4096, 0) + bytes(12)
+    return header + words(5 << 24, 4) + bytes(4) + words(0xf2 << 24, len(metadata())) + metadata()
+
+
+def wmdr():
+    return b'WMDR' + words(16) + b'\0\0\0\1\0\0\0\4' + struct.pack('<HHIIII', 4, 5, 0x5f223, 0x3010000, 48000, 4) + bytes(4)
+
+
+class ImportTests(unittest.TestCase):
+    def test_acdb_envelope(self):
+        valid = acdb([(b'POOL', pool(words(0)))])
+        Acdb(valid)
+        for n in range(len(valid)):
+            with self.assertRaises(Invalid):
+                Acdb(valid[:n])
+        with self.assertRaises(Invalid):
+            Acdb(acdb([(b'POOL', b'x'), (b'POOL', b'y')]))
+
+    def test_reader_bounds(self):
+        for n in (-1, 5, 2**64):
+            with self.assertRaises(Invalid):
+                Reader(b'1234').take(n)
+        with self.assertRaises(Invalid):
+            Reader(b'').words(65537)
+
+    def test_dependencies(self):
+        def deps(body):
+            return Acdb(acdb([(b'POOL', pool(body))])).dependencies(0)
+        d, order = deps(words(3, 1, 0, 2, 1, 1, 3, 1, 2))
+        self.assertEqual(order, [1, 2, 3])
+        for body in (words(0), words(2, 1, 1, 2, 2, 1, 1), words(1, 1, 1, 2),
+                     words(2, 1, 0, 1, 0), words(2, 1, 0, 2, 2, 1, 1)):
+            with self.assertRaises(Invalid):
+                deps(body)
+
+    def test_owners(self):
+        body = words(1, 100, 1, 16, 2, 1, 0x100108db, 0x4615)
+        db = Acdb(acdb([(b'SGIT', body)]))
+        self.assertEqual(db.owners()[0x4615], dict(sg=100, mid=0x100108db, domain=2))
+        for n in range(len(body)):
+            with self.assertRaises(Invalid):
+                Acdb(acdb([(b'SGIT', body[:n])])).owners()
+        dup = words(1, 100, 1, 24, 2, 2, 1, 10, 2, 10)
+        with self.assertRaises(Invalid):
+            Acdb(acdb([(b'SGIT', dup)])).owners()
+
+    def test_tagged_full_key(self):
+        # MTKL and MTKT contain a count followed by fixed records. POOL keeps
+        # independent length-prefixed key definitions and parameter data.
+        p = pool(words(1, 0xa9000000)) + pool(b'abcdef')
+        chunks = [(b'POOL', p), (b'MTKL', words(1, 9, 0)), (b'MTKT', words(1, 1, 9, 0)),
+                  (b'MTLU', words(1, 1, 4, 0, 0)), (b'MTDE', words(1, 0x4433, 0x0800101b)),
+                  (b'MTDO', words(1, 12))]
+        db = Acdb(acdb(chunks))
+        self.assertEqual(db.tagged(1, 9, {0xa9000000: 4}), [(0x4433, 0x0800101b, b'abcdef')])
+        for keys in ({}, {0xa9000000: 3}, {0xa9000000: 4, 1: 0}):
+            with self.assertRaises(Invalid):
+                db.tagged(1, 9, keys)
+
+    def test_apm_byte_sizes(self):
+        for n in range(1, 33):
+            data = apm(1, 2, b'a' * n)
+            self.assertEqual(len(data), 16 + (n + 7) // 8 * 8)
+            self.assertEqual(struct.unpack_from('<I', data, 8)[0], n)
+        with self.assertRaises(Invalid):
+            apm(0, 2, b'a')
+        with self.assertRaises(Invalid):
+            make_plan(acdb([(b'GKVT', words(0))]), {})
+
+    def test_firmware_and_metadata(self):
+        f = firmware(wmfw())
+        self.assertEqual(f['segments'][0]['register'], 0x2800000)
+        self.assertEqual(f['controls'][0]['words'], 11)
+        self.assertEqual(f['controls'][0]['name'], 'AUDIO_STATE')
+        for n in range(len(wmfw())):
+            with self.assertRaises(Invalid):
+                firmware(wmfw()[:n])
+        for offset, value in ((0, 0), (4, 39), (20, 65535), (40, 0xff000001)):
+            data = bytearray(wmfw())
+            struct.pack_into('<I', data, offset, value)
+            with self.assertRaises(Invalid):
+                firmware(data)
+        with self.assertRaises(Invalid):
+            controls(metadata() + b'x')
+
+    def test_memory_windows(self):
+        self.assertEqual(register(0x11, 201, 4), 0x2000000 + 600)
+        self.assertEqual(register(5, 8191, 4), 0x2807ffc)
+        for args in ((5, 8192, 4), (6, 2046, 4), (0x10, 1, 4), (5, 0, 3), (1, 0, 4), (5, -1, 4)):
+            with self.assertRaises(Invalid):
+                register(*args)
+
+    def test_coefficient_records(self):
+        f = firmware(wmfw())
+        # Metadata is not the algorithm table. ROM algorithms are legitimate.
+        self.assertEqual(coefficients(wmdr(), f)[0]['algorithm'], 0x5f223)
+        for n in range(len(wmdr())):
+            with self.assertRaises(Invalid):
+                coefficients(wmdr()[:n], f)
+        for offset, fmt, value in ((16, '<H', 3), (18, '<H', 0x10), (20, '<I', 0), (28, '<I', 44100), (32, '<I', 5)):
+            data = bytearray(wmdr())
+            struct.pack_into(fmt, data, offset, value)
+            with self.assertRaises(Invalid):
+                coefficients(data, f)
+
+    def test_xml_rejects_entities(self):
+        with self.assertRaises(Invalid):
+            backend(b'<!DOCTYPE x []><x/>', b'<x/>')
+
+    def test_backend_distribution_and_gain(self):
+        resource = b'<r><out-device><id>PAL_DEVICE_OUT_SPEAKER</id><samplerate>48000</samplerate><bit_width>24</bit_width><channels>4</channels><back_end_name>TDM-LPAIF-RX-SECONDARY</back_end_name><supported_bit_format>PAL_AUDIO_FMT_PCM_S24_LE</supported_bit_format></out-device></r>'
+        pairs = zip(('TRL','TLH','TLL','BLH','BLL','BRL'), (0,2,2,3,3,1))
+        defaults, active = [], []
+        for index, (name, rx) in enumerate(pairs):
+            for suffix, value in (('DSP1 Firmware','Protection'),('DSP1 Preload Switch','1'),
+                                  ('DSP RX1 Source','ASPRX1'),('DSP RX2 Source','ASPRX2'),
+                                  ('ASPRX1 Slot Position',str(rx)),('ASPRX2 Slot Position',str(rx+4)),('Amp Gain','18'),
+                                  ('DRE Switch','0'),('PCM Soft Ramp','4ms'),('ASPTX Ref','Ref'),
+                                  ('Channel Swap','Off'),('Noise Gate','16245')):
+                defaults.append(f'<ctl name="{name} {suffix}" value="{value}"/>')
+            for tx in range(1,5):
+                src = 'DSP' if tx == 1 and index in (1,2,3,5) else 'Zero'
+                slot = (0,1,0,3,0,2)[index]
+                defaults += [f'<ctl name="{name} ASP TX{tx} Source" value="{src}"/>',
+                             f'<ctl name="{name} ASPTX{tx} Slot Position" value="{slot}"/>']
+            active.append(f'<ctl name="{name} PCM Source" value="DSP"/>')
+        mixer = ('<mixer>'+''.join(defaults)+'<path name="speaker">'+''.join(active)+'</path></mixer>').encode()
+        self.assertEqual(len(backend(resource, mixer)['amps']), 6)
+        for bad in (mixer.replace(b'value="18"',b'value="19"',1),
+                    mixer.replace(b'Position" value="4"',b'Position" value="3"',1),
+                    mixer.replace(b'</mixer>',defaults[0].encode()+b'</mixer>'),
+                    mixer.replace(b'value="16245"',b'value="51"',1),
+                    mixer.replace(b'value="4ms"',b'value="1ms"',1),
+                    mixer.replace(b'</mixer>',b'<ctl name="TRL Delta Select" value="1"/></mixer>'),
+                    mixer.replace(b'TLH ASP TX1 Source" value="DSP"',b'TLH ASP TX1 Source" value="Zero"',1)):
+            with self.assertRaises(Invalid):
+                backend(resource, bad)
+
+    def test_tdm_fields(self):
+        values = [0,1,1,1,15,4,32,0,0,1,0]
+        form = '<IIHHIHHHHHH'
+        data = struct.pack(form, *values)
+        self.assertEqual(tdm_config(data)['bit_clock_hz'], 6144000)
+        for i in range(len(values)):
+            bad = values[:]
+            bad[i] ^= 1
+            with self.assertRaises(Invalid):
+                tdm_config(struct.pack(form, *bad))
+        for n in range(len(data)):
+            with self.assertRaises(Invalid):
+                tdm_config(data[:n])
+
+    def test_selected_route_boundary(self):
+        modules = {0x4001:{},0x4615:{},0x4433:dict(mid=0x0700100e)}
+        links = [(0x4001,1,0x4615,2),(0x4615,1,0x4433,1),(0x4615,3,0xdead,1)]
+        deferred = links[2:]
+        cal = {1:[(0x4433,0x08001017,struct.pack('<IHHI',48000,24,4,1)),
+                  (0x4433,0x0800106a,struct.pack('<HH',2,0)),
+                  (0x4433,0x0800113c,struct.pack('<4I',0,0,4,0)),
+                  (0x4474,0x08001024,struct.pack('<IHH4H',48000,24,4,1,2,4,5))]}
+        self.assertEqual(route_boundaries(modules,links,deferred,cal,0x4615)['channels'],4)
+        for bad_links, bad_deferred in ((links[1:],deferred),
+                (links+[(0x4001,3,0x4433,3)],deferred),
+                (links,[(0xdead,1,0x4615,1)])):
+            with self.assertRaises(Invalid):
+                route_boundaries(modules,bad_links,bad_deferred,cal,0x4615)
+        for index in range(4):
+            bad = {1:cal[1][:]}
+            iid,pid,payload=bad[1][index]
+            bad[1][index]=(iid,pid,bytes(len(payload)))
+            with self.assertRaises(Invalid):
+                route_boundaries(modules,links,deferred,bad,0x4615)
+
+    def test_required_runtime_controls(self):
+        spec = importlib.util.spec_from_file_location('stock_generate', Path(__file__).with_name('prepare-sheng-stock-audio.py'))
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        controls = [dict(algorithm=alg, name=name, kind=5, bytes=4, flags=flags) for alg, name, flags in
+                    ((0x1820d6,'HALO_STATE',7),(0x5f212,'AUDIO_STATE',5),(0x5f212,'ERROR',5),
+                     (0x5f224,'ALLOW_ACT_BOOT',3),(0x5f210,'CAL_AMBIENT',3),(0x5f20e,'INP_CND_CH_BAL',3))]
+        module.runtime_controls(dict(controls=controls))
+        for bad in (controls[:-1], controls+controls[:1],
+                    controls[:-1]+[{**controls[-1], 'flags':5}],
+                    controls[:-1]+[{**controls[-1], 'kind':6}]):
+            with self.assertRaises(Invalid):
+                module.runtime_controls(dict(controls=bad))
+
+    def test_generator_disabled_and_hash_failure(self):
+        spec = importlib.util.spec_from_file_location('stock_generate', Path(__file__).with_name('prepare-sheng-stock-audio.py'))
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            report = module.generate(None, root / 'out')
+            self.assertFalse(report['available'])
+            self.assertIn('native_stock_audio = {0}', (root / 'out/ShengStockAudioData.c').read_text())
+            (root / 'fake').write_bytes(b'fake')
+            item = {'path': 'fake', 'sha256': '0' * 64}
+            doc = dict(schema=1, device='sheng', inputs={key: item for key in ('acdb', 'resource', 'mixer', 'firmware', *module.AMPS)})
+            (root / 'manifest.json').write_text(json.dumps(doc))
+            with self.assertRaisesRegex(Invalid, 'SHA256 mismatch'):
+                module.generate(root / 'manifest.json', root / 'out')
+
+
+    def test_dap_stable_volume_overrides(self):
+        self.assertEqual(set(DAP_STABLE_VOLUME_OVERRIDES),
+                         {0x10738, 0x1073c, 0x1073d, 0x108e5, 0x108e6, 0x108e7, 0x108e8})
+        self.assertTrue(all(v == 0 for v in DAP_STABLE_VOLUME_OVERRIDES.values()))
+        applied = {}
+        for pid in DAP_STABLE_VOLUME_OVERRIDES:
+            out = apply_dap_override(pid, struct.pack('<i', 1), applied)
+            self.assertEqual(out, struct.pack('<i', 0))
+            self.assertEqual(applied[hex(pid)], dict(stock=1, applied=0))
+        self.assertEqual(apply_dap_override(0x10904, struct.pack('<i', 1), applied), struct.pack('<i', 1))
+        with self.assertRaises(Invalid):
+            apply_dap_override(0x1073c, b'\x01\x00', {})
+
+
+if __name__ == '__main__':
+    unittest.main()

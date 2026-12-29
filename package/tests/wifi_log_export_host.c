@@ -1,1 +1,75 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gSG9zdCB0ZXN0cyBvZiBrZXJuLnVuaXhudV93aWZpX2xvZydzIHRleHQgKHBhY2thZ2UvV2lmaUxvZ0V4cG9ydC5oKTogdGhlIFdpRmkgbW9kdWxlJ3MgcmluZyBvZiBsaW5lcywgb2xkZXN0IGZpcnN0LgojaW5jbHVkZSA8c3RkaW8uaD4KI2luY2x1ZGUgPHN0ZGxpYi5oPgojaW5jbHVkZSA8c3RyaW5nLmg+CiNpbmNsdWRlICIuLi9XaWZpTG9nRXhwb3J0LmgiCgpzdGF0aWMgdW5zaWduZWQgY2hlY2tzOwojZGVmaW5lIENIRUNLKHgpIGRvIHtpZiAoISh4KSkge2ZwcmludGYoc3RkZXJyLCAiJXM6JWQ6ICVzXG4iLCBfX0ZJTEVfXywgX19MSU5FX18sICN4KTsgZXhpdCgxKTt9ICsrY2hlY2tzO30gd2hpbGUgKDApCgplbnVtIHtMaW5lcyA9IDh9OwpzdGF0aWMgY2hhciByaW5nW0xpbmVzXVtTSEVOR19XSUZJX0xPR19MSU5FXTsKCnN0YXRpYyB2b2lkIHdyaXRlX2xpbmVzKHVpbnQzMl90IGZyb20sIHVpbnQzMl90IHRvKQp7CiAgICBmb3IgKHVpbnQzMl90IGkgPSBmcm9tOyBpIDwgdG87ICsraSkgc25wcmludGYocmluZ1tpICUgTGluZXNdLCBzaXplb2YgcmluZ1swXSwgIiV1IDYgbGluZSAldSIsIGksIGkpOwp9CgpzdGF0aWMgdm9pZCBlbXB0eV9yaW5nX2dpdmVzX25vdGhpbmcodm9pZCkKewogICAgY2hhciBvdXRbMjU2XTsKICAgIENIRUNLKHNoZW5nX3dpZmlfbG9nX2V4cG9ydChyaW5nLCBMaW5lcywgMCwgb3V0LCBzaXplb2Ygb3V0KSA9PSAwKTsKfQoKc3RhdGljIHZvaWQgYmVmb3JlX3RoZV9yaW5nX2ZpbGxzKHZvaWQpCnsKICAgIGNoYXIgb3V0WzI1Nl07CiAgICB3cml0ZV9saW5lcygwLCAzKTsKICAgIGNvbnN0IHNpemVfdCBuID0gc2hlbmdfd2lmaV9sb2dfZXhwb3J0KHJpbmcsIExpbmVzLCAzLCBvdXQsIHNpemVvZiBvdXQpOwogICAgQ0hFQ0sobiA9PSBzdHJsZW4oIjAgNiBsaW5lIDBcbjEgNiBsaW5lIDFcbjIgNiBsaW5lIDJcbiIpKTsKICAgIENIRUNLKCFtZW1jbXAob3V0LCAiMCA2IGxpbmUgMFxuMSA2IGxpbmUgMVxuMiA2IGxpbmUgMlxuIiwgbikpOwp9CgpzdGF0aWMgdm9pZCBhZnRlcl9pdF93cmFwcGVkX29sZGVzdF9maXJzdCh2b2lkKQp7CiAgICBjaGFyIG91dFs1MTJdOwogICAgd3JpdGVfbGluZXMoMCwgMTMpOyAgIC8vIGxpbmVzIDUuLjEyIGFyZSBoZWxkLCAxMiB0aGUgbmV3ZXN0CiAgICBjb25zdCBzaXplX3QgbiA9IHNoZW5nX3dpZmlfbG9nX2V4cG9ydChyaW5nLCBMaW5lcywgMTMsIG91dCwgc2l6ZW9mIG91dCk7CiAgICBvdXRbbl0gPSAwOwogICAgQ0hFQ0soIXN0cm5jbXAob3V0LCAiNSA2IGxpbmUgNVxuIiwgMTEpKTsKICAgIENIRUNLKHN0cnN0cihvdXQsICIxMiA2IGxpbmUgMTJcbiIpICYmIG91dFtuIC0gMV0gPT0gJ1xuJyk7CiAgICBDSEVDSyghc3Ryc3RyKG91dCwgImxpbmUgNFxuIikpOwogICAgdW5zaWduZWQgbmV3bGluZXMgPSAwOwogICAgZm9yIChzaXplX3QgaSA9IDA7IGkgPCBuOyArK2kpIG5ld2xpbmVzICs9IG91dFtpXSA9PSAnXG4nOwogICAgQ0hFQ0sobmV3bGluZXMgPT0gTGluZXMpOwp9CgpzdGF0aWMgdm9pZCBhbl91bnRlcm1pbmF0ZWRfbGluZV9pc19jdXQodm9pZCkKewogICAgY2hhciBvdXRbNTEyXTsKICAgIG1lbXNldChyaW5nWzBdLCAneCcsIHNpemVvZiByaW5nWzBdKTsgICAvLyBhIGxpbmUgYmVpbmcgd3JpdHRlbiwgd2l0aG91dCBpdHMgdGVybWluYXRvcgogICAgY29uc3Qgc2l6ZV90IG4gPSBzaGVuZ193aWZpX2xvZ19leHBvcnQocmluZywgTGluZXMsIDEsIG91dCwgc2l6ZW9mIG91dCk7CiAgICBDSEVDSyhuID09IFNIRU5HX1dJRklfTE9HX0xJTkUpOyAgIC8vIFNIRU5HX1dJRklfTE9HX0xJTkUgLSAxIGJ5dGVzIGFuZCB0aGUgbmV3bGluZQogICAgQ0hFQ0sob3V0W24gLSAxXSA9PSAnXG4nICYmIG91dFswXSA9PSAneCcpOwp9CgpzdGF0aWMgdm9pZCB0aGVfYnVmZmVyX2JvdW5kc190aGVfb3V0cHV0KHZvaWQpCnsKICAgIGNoYXIgb3V0WzI1XTsKICAgIHdyaXRlX2xpbmVzKDAsIDMpOwogICAgY29uc3Qgc2l6ZV90IG4gPSBzaGVuZ193aWZpX2xvZ19leHBvcnQocmluZywgTGluZXMsIDMsIG91dCwgc2l6ZW9mIG91dCk7CiAgICBDSEVDSyhuIDw9IHNpemVvZiBvdXQpOwogICAgQ0hFQ0sobiA9PSBzdHJsZW4oIjAgNiBsaW5lIDBcbjEgNiBsaW5lIDFcbiIpKTsgICAvLyB3aG9sZSBsaW5lcyBvbmx5Cn0KCmludCBtYWluKHZvaWQpCnsKICAgIGVtcHR5X3JpbmdfZ2l2ZXNfbm90aGluZygpOwogICAgYmVmb3JlX3RoZV9yaW5nX2ZpbGxzKCk7CiAgICBhZnRlcl9pdF93cmFwcGVkX29sZGVzdF9maXJzdCgpOwogICAgYW5fdW50ZXJtaW5hdGVkX2xpbmVfaXNfY3V0KCk7CiAgICB0aGVfYnVmZmVyX2JvdW5kc190aGVfb3V0cHV0KCk7CiAgICBwcmludGYoImNoZWNrcyAldVxuIiwgY2hlY2tzKTsKICAgIHJldHVybiAwOwp9Cg==
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Host tests of kern.unixnu_wifi_log's text (package/WifiLogExport.h): the WiFi module's ring of lines, oldest first.
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include "../WifiLogExport.h"
+
+static unsigned checks;
+#define CHECK(x) do {if (!(x)) {fprintf(stderr, "%s:%d: %s\n", __FILE__, __LINE__, #x); exit(1);} ++checks;} while (0)
+
+enum {Lines = 8};
+static char ring[Lines][SHENG_WIFI_LOG_LINE];
+
+static void write_lines(uint32_t from, uint32_t to)
+{
+    for (uint32_t i = from; i < to; ++i) snprintf(ring[i % Lines], sizeof ring[0], "%u 6 line %u", i, i);
+}
+
+static void empty_ring_gives_nothing(void)
+{
+    char out[256];
+    CHECK(sheng_wifi_log_export(ring, Lines, 0, out, sizeof out) == 0);
+}
+
+static void before_the_ring_fills(void)
+{
+    char out[256];
+    write_lines(0, 3);
+    const size_t n = sheng_wifi_log_export(ring, Lines, 3, out, sizeof out);
+    CHECK(n == strlen("0 6 line 0\n1 6 line 1\n2 6 line 2\n"));
+    CHECK(!memcmp(out, "0 6 line 0\n1 6 line 1\n2 6 line 2\n", n));
+}
+
+static void after_it_wrapped_oldest_first(void)
+{
+    char out[512];
+    write_lines(0, 13);   // lines 5..12 are held, 12 the newest
+    const size_t n = sheng_wifi_log_export(ring, Lines, 13, out, sizeof out);
+    out[n] = 0;
+    CHECK(!strncmp(out, "5 6 line 5\n", 11));
+    CHECK(strstr(out, "12 6 line 12\n") && out[n - 1] == '\n');
+    CHECK(!strstr(out, "line 4\n"));
+    unsigned newlines = 0;
+    for (size_t i = 0; i < n; ++i) newlines += out[i] == '\n';
+    CHECK(newlines == Lines);
+}
+
+static void an_unterminated_line_is_cut(void)
+{
+    char out[512];
+    memset(ring[0], 'x', sizeof ring[0]);   // a line being written, without its terminator
+    const size_t n = sheng_wifi_log_export(ring, Lines, 1, out, sizeof out);
+    CHECK(n == SHENG_WIFI_LOG_LINE);   // SHENG_WIFI_LOG_LINE - 1 bytes and the newline
+    CHECK(out[n - 1] == '\n' && out[0] == 'x');
+}
+
+static void the_buffer_bounds_the_output(void)
+{
+    char out[25];
+    write_lines(0, 3);
+    const size_t n = sheng_wifi_log_export(ring, Lines, 3, out, sizeof out);
+    CHECK(n <= sizeof out);
+    CHECK(n == strlen("0 6 line 0\n1 6 line 1\n"));   // whole lines only
+}
+
+int main(void)
+{
+    empty_ring_gives_nothing();
+    before_the_ring_fills();
+    after_it_wrapped_oldest_first();
+    an_unterminated_line_is_cut();
+    the_buffer_bounds_the_output();
+    printf("checks %u\n", checks);
+    return 0;
+}

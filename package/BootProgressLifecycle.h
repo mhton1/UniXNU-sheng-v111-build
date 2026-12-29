@@ -1,1 +1,24 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVAovLyBDYWxsZXIgc3VwcGxpZXMgc2VyaWFsaXphdGlvbi4gS2VlcCBmYWlsdXJlcyBzZXBhcmF0ZSBmcm9tIG9yZGluYXJ5IGV4aXRzIHNvCi8vIHN1Y2Nlc3NmdWwgc2hvcnQtbGl2ZWQgaGVscGVycyBjYW5ub3QgZXJhc2UgdGhlIGxhc3QgdXNlZnVsIGNyYXNoIHJlY29yZHMuCiNpZm5kZWYgU0hFTkdfQk9PVF9QUk9HUkVTU19MSUZFQ1lDTEVfSAojZGVmaW5lIFNIRU5HX0JPT1RfUFJPR1JFU1NfTElGRUNZQ0xFX0gKc3RydWN0IGJwX2V4aXRzIHsKIHVuc2lnbmVkIHRvdGFsLGZhaWxlZCxjcmFzaGVzOwogY2hhciByZWNlbnRbNF1bMTIwXSxmYWlsdXJlc1szXVsxMjBdLGNyYXNoWzNdWzQwMF07CiBjaGFyIHJlYXNvblszMzBdOwogY2hhciB0aHJvd25bMzMwXTsKfTsKc3RhdGljIHZvaWQgYnBfZXhpdF9hZGQoc3RydWN0IGJwX2V4aXRzICplLGludCBwaWQsY29uc3QgY2hhciAqbmFtZSxpbnQgc3RhdHVzLAogICAgICAgICAgICAgICAgICAgICAgICB1bnNpZ25lZCBucyx1aW50NjRfdCBjb2RlKSB7CiBjaGFyICpyb3c9ZS0+cmVjZW50W2UtPnRvdGFsKyslNF07CiB1bnNpZ25lZCBzaWduYWw9KHVuc2lnbmVkKXN0YXR1cyYxMjcsZXhpdF9jb2RlPSgodW5zaWduZWQpc3RhdHVzPj44KSYyNTU7CiBzbnByaW50Zihyb3csMTIwLCJwJWQgJS4yNHMgc3RhdHVzPSV4IHNpZz0ldSBleGl0PSV1IG5zPSV1IHN1Yj0lbGx4IiwKICAgICAgICAgIHBpZCxuYW1lLCh1bnNpZ25lZClzdGF0dXMsc2lnbmFsLGV4aXRfY29kZSxucywodW5zaWduZWQgbG9uZyBsb25nKWNvZGUpOwogaWYoc2lnbmFsPj0zICYmIHNpZ25hbDw9MTIgJiYgc2lnbmFsIT05KXNucHJpbnRmKGUtPmNyYXNoW2UtPmNyYXNoZXMrKyUzXSw0MDAsIiVzIixyb3cpOwogaWYoc3RhdHVzIHx8IG5zKSB7CiAgY2hhciAqYmFkPWUtPmZhaWx1cmVzW2UtPmZhaWxlZCsrJTNdOwogIHNucHJpbnRmKGJhZCwxMjAsIiVzIixyb3cpOwogfQp9CiNlbmRpZgo=
+// SPDX-License-Identifier: MIT
+// Caller supplies serialization. Keep failures separate from ordinary exits so
+// successful short-lived helpers cannot erase the last useful crash records.
+#ifndef SHENG_BOOT_PROGRESS_LIFECYCLE_H
+#define SHENG_BOOT_PROGRESS_LIFECYCLE_H
+struct bp_exits {
+ unsigned total,failed,crashes;
+ char recent[4][120],failures[3][120],crash[3][400];
+ char reason[330];
+ char thrown[330];
+};
+static void bp_exit_add(struct bp_exits *e,int pid,const char *name,int status,
+                        unsigned ns,uint64_t code) {
+ char *row=e->recent[e->total++%4];
+ unsigned signal=(unsigned)status&127,exit_code=((unsigned)status>>8)&255;
+ snprintf(row,120,"p%d %.24s status=%x sig=%u exit=%u ns=%u sub=%llx",
+          pid,name,(unsigned)status,signal,exit_code,ns,(unsigned long long)code);
+ if(signal>=3 && signal<=12 && signal!=9)snprintf(e->crash[e->crashes++%3],400,"%s",row);
+ if(status || ns) {
+  char *bad=e->failures[e->failed++%3];
+  snprintf(bad,120,"%s",row);
+ }
+}
+#endif

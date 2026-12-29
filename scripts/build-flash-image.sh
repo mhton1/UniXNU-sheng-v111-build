@@ -1,1 +1,45 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaAojIFJlcGFja2FnZSBhIGJ1aWx0IHNlc3Npb24gaW1hZ2UncyBrZXJuZWwgaW50byBhIGJvb3QuaW1nIGZvciBmbGFzaGluZyB0byBhIGJvb3QgcGFydGl0aW9uIGFuZCBzdGFydGluZyB3aXRoIHRoZSBwb3dlciBrZXk6CiMgICBzY3JpcHRzL2J1aWxkLWZsYXNoLWltYWdlLnNoIDxmbGFzaC10YWc+IDxwYXlsb2FkLWludC1OTk4uanNvbj4gW3BhcnRpdGlvbi1ieXRlc10KIyAgIC0gdGhlIHNhbWUga2VybmVsIGFuZCBEYXRhIHNlZWQgYXMgdGhhdCBzZXNzaW9uIGltYWdlIChub3RoaW5nIGlzIHJlYnVpbHQgYnV0IHRoZSBwYWNrYWdlcyk7CiMgICAtIG5vIGF1dG9yZXNldDogYSBmbGFzaGVkIGltYWdlIG11c3Qgbm90IHJlc3RhcnQgaXRzZWxmIGludG8gZmFzdGJvb3Qgb24gYSB0aW1lcjsKIyAgIC0gdGhlIHBheWxvYWQgRkFUIHZvbHVtZSBpcyAxNzYgTWlCIGluc3RlYWQgb2YgMTkyIE1pQiBzbyB0aGUgd2hvbGUgaW1hZ2UgZml0cyBhIDE5MiBNaUIgYm9vdCBwYXJ0aXRpb24gKGEgc2Vzc2lvbiBpbWFnZSBpcyAxOTMgTWlCIGFuZAojICAgICBvbmx5IGJvb3RzIHRocm91Z2ggYGZhc3Rib290IGJvb3RgKS4KIyBUaGUgaW1hZ2UgaXMgY2hlY2tlZCBhZ2FpbnN0IHRoZSBwYXJ0aXRpb24gc2l6ZSAoYXNrZWQgb2YgYSB0YWJsZXQgaW4gZmFzdGJvb3QsIGBmYXN0Ym9vdCBnZXR2YXIgcGFydGl0aW9uLXNpemU6Ym9vdF9iYCwgb3IgZ2l2ZW4gaW4KIyBieXRlcykgYW5kIHRoZSBzY3JpcHQgcHJpbnRzIHRoZSBmbGFzaCBjb21tYW5kcy4gSXQgbmV2ZXIgZmxhc2hlcyBhbnl0aGluZy4Kc2V0IC1ldW8gcGlwZWZhaWwKdGFnPSR7MTo/dXNhZ2U6IGJ1aWxkLWZsYXNoLWltYWdlLnNoIDxmbGFzaC10YWc+IDxwYXlsb2FkLWludC1OTk4uanNvbj4gW3BhcnRpdGlvbi1ieXRlc119OyBiYXNlPSR7Mjo/cGF5bG9hZCBqc29ufTsgbGltaXQ9JHszOi19CkRFVklDRT0kKGNkICIkKGRpcm5hbWUgIiR7QkFTSF9TT1VSQ0VbMF19IikvLi4iICYmIHB3ZCkKVU5JWE5VX1JPT1Q9JHtVTklYTlVfUk9PVDotJERFVklDRS8uLi9VbmlYTlV9CmNkICIkVU5JWE5VX1JPT1QiCltbICR0YWcgPX4gXlthLXpdKy1bMC05XSskIF1dIHx8IHsgZWNobyAidGFnIG11c3QgbG9vayBsaWtlIGZsYXNoLTAwMSIgPiYyOyBleGl0IDE7IH0KTExWTV9QUkVGSVg9JChicmV3IC0tcHJlZml4IGxsdm0gMj4vZGV2L251bGwgfHwgZWNobyAvb3B0L2hvbWVicmV3L29wdC9sbHZtKQpMTERfUFJFRklYPSQoYnJldyAtLXByZWZpeCBsbGQgMj4vZGV2L251bGwgfHwgZWNobyAvb3B0L2hvbWVicmV3L29wdC9sbGQpCmV4cG9ydCBQQVRIPSIkTExWTV9QUkVGSVgvYmluOiRMTERfUFJFRklYL2JpbjokUEFUSCIKaWYgW1sgLXogJGxpbWl0IF1dOyB0aGVuCiAgbGltaXQ9JChmYXN0Ym9vdCBnZXR2YXIgcGFydGl0aW9uLXNpemU6Ym9vdF9iIDI+JjEgfCBzZWQgLW4gJ3MvLipwYXJ0aXRpb24tc2l6ZTpib290X2I6ICpcKDB4WzAtOUEtRmEtZl0qXCkuKi9cMS9wJyB8IGhlYWQgLTEgfHwgdHJ1ZSkKZmkKW1sgLW4gJGxpbWl0IF1dIHx8IHsgZWNobyAiTm8gcGFydGl0aW9uIHNpemU6IHB1dCB0aGUgdGFibGV0IGluIGZhc3Rib290IG9yIHBhc3MgdGhlIHNpemUgaW4gYnl0ZXMiID4mMjsgZXhpdCAxOyB9CmxpbWl0PSQoKGxpbWl0KSkKcHl0aG9uMyAtICIkdGFnIiAiJGJhc2UiIDw8J1AnCmltcG9ydCBqc29uLHJlLHN5cwp0YWcsYmFzZT1zeXMuYXJndlsxOl0KdGV4dD1vcGVuKGJhc2UpLnJlYWQoKQpvbGQ9cmUuc2VhcmNoKHInY3B1LWRlc2t0b3AtKFthLXpdKy1bMC05XSspLWNhbmRpZGF0ZScsdGV4dCkuZ3JvdXAoMSkgICAjIHRoZSBrZXJuZWwgc3RheXMgdGhlIHNlc3Npb24gaW1hZ2UncyBvd24KYz1qc29uLmxvYWRzKHRleHQpCmM9W2EgZm9yIGEgaW4gYyBpZiBub3QgYS5zdGFydHN3aXRoKCgnLS1rZXJuZWwtYXJnPWF1dG9yZXNldD0nLCctLWtlcm5lbC1hcmc9YnVpbGQtdGFnPScpKV0KaT1jLmluZGV4KCctLWtlcm5lbC1hcmc9dG91Y2g9NCcpCmMuaW5zZXJ0KGkrMSwnLS1rZXJuZWwtYXJnPWJ1aWxkLXRhZz0nK3RhZykKanNvbi5kdW1wKGMsb3BlbihmJ2J1aWxkL3Nlc3Npb24taW1hZ2UvcGF5bG9hZC17dGFnfS5qc29uJywndycpLGluZGVudD0xKQpwcmludCgna2VybmVsIGZyb20nLG9sZCkKUApTSEVOR19GQVRfU0laRT0xNzZtIHB5dGhvbjMgLWMgImltcG9ydCBqc29uLHN1YnByb2Nlc3M7c3VicHJvY2Vzcy5jaGVja19jYWxsKGpzb24ubG9hZChvcGVuKCdidWlsZC9zZXNzaW9uLWltYWdlL3BheWxvYWQtJHRhZy5qc29uJykpKSIKcHl0aG9uMyBzY3JpcHRzL3BhY2thZ2Utc2hlbmctYm9vdC5weSAtLXNraXAtcWVtdQpweXRob24zIHNjcmlwdHMvcGFja2FnZS1zaGVuZy14bnUtYm9vdC5weQpJTUc9ImJ1aWxkL3NoZW5nL2Jvb3Qvc2hlbmctZmxhc2gtJHRhZy5pbWciCmNwIGJ1aWxkL3NoZW5nL2Jvb3Qvc2hlbmctdWVmaS14bnUuaW1nICIkSU1HIgpzaXplPSQoc3RhdCAtZiAleiAiJElNRyIpCigoIHNpemUgPD0gbGltaXQgKSkgfHwgeyBlY2hvICJpbWFnZSBpcyAkc2l6ZSBieXRlcywgdGhlIHBhcnRpdGlvbiBob2xkcyAkbGltaXQiID4mMjsgcm0gLWYgIiRJTUciOyBleGl0IDE7IH0KZWNobyAiQlVJTFQgJElNRyAoJHNpemUgYnl0ZXMsIHBhcnRpdGlvbiAkbGltaXQpIHNoYTI1NiAkKHNoYXN1bSAtYSAyNTYgIiRJTUciIHwgY3V0IC1kJyAnIC1mMSkiCmVjaG8gImZpcnN0IHRlc3QgYm9vdCwgbm8gZmxhc2g6ICAgZmFzdGJvb3QgYm9vdCAkSU1HIgplY2hvICJmbGFzaCB0byB0aGUgc3BhcmUgc2xvdDogICAgIGZhc3Rib290IGZsYXNoIGJvb3RfYiAkSU1HICYmIGZhc3Rib290IHNldF9hY3RpdmUgYiAgIChzbG90IGEga2VlcHMgdGhlIExpbnV4IGJvb3QgYXMgdGhlIHdheSBiYWNrKSIK
+#!/usr/bin/env bash
+# Repackage a built session image's kernel into a boot.img for flashing to a boot partition and starting with the power key:
+#   scripts/build-flash-image.sh <flash-tag> <payload-int-NNN.json> [partition-bytes]
+#   - the same kernel and Data seed as that session image (nothing is rebuilt but the packages);
+#   - no autoreset: a flashed image must not restart itself into fastboot on a timer;
+#   - the payload FAT volume is 176 MiB instead of 192 MiB so the whole image fits a 192 MiB boot partition (a session image is 193 MiB and
+#     only boots through `fastboot boot`).
+# The image is checked against the partition size (asked of a tablet in fastboot, `fastboot getvar partition-size:boot_b`, or given in
+# bytes) and the script prints the flash commands. It never flashes anything.
+set -euo pipefail
+tag=${1:?usage: build-flash-image.sh <flash-tag> <payload-int-NNN.json> [partition-bytes]}; base=${2:?payload json}; limit=${3:-}
+DEVICE=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
+UNIXNU_ROOT=${UNIXNU_ROOT:-$DEVICE/../UniXNU}
+cd "$UNIXNU_ROOT"
+[[ $tag =~ ^[a-z]+-[0-9]+$ ]] || { echo "tag must look like flash-001" >&2; exit 1; }
+LLVM_PREFIX=$(brew --prefix llvm 2>/dev/null || echo /opt/homebrew/opt/llvm)
+LLD_PREFIX=$(brew --prefix lld 2>/dev/null || echo /opt/homebrew/opt/lld)
+export PATH="$LLVM_PREFIX/bin:$LLD_PREFIX/bin:$PATH"
+if [[ -z $limit ]]; then
+  limit=$(fastboot getvar partition-size:boot_b 2>&1 | sed -n 's/.*partition-size:boot_b: *\(0x[0-9A-Fa-f]*\).*/\1/p' | head -1 || true)
+fi
+[[ -n $limit ]] || { echo "No partition size: put the tablet in fastboot or pass the size in bytes" >&2; exit 1; }
+limit=$((limit))
+python3 - "$tag" "$base" <<'P'
+import json,re,sys
+tag,base=sys.argv[1:]
+text=open(base).read()
+old=re.search(r'cpu-desktop-([a-z]+-[0-9]+)-candidate',text).group(1)   # the kernel stays the session image's own
+c=json.loads(text)
+c=[a for a in c if not a.startswith(('--kernel-arg=autoreset=','--kernel-arg=build-tag='))]
+i=c.index('--kernel-arg=touch=4')
+c.insert(i+1,'--kernel-arg=build-tag='+tag)
+json.dump(c,open(f'build/session-image/payload-{tag}.json','w'),indent=1)
+print('kernel from',old)
+P
+SHENG_FAT_SIZE=176m python3 -c "import json,subprocess;subprocess.check_call(json.load(open('build/session-image/payload-$tag.json')))"
+python3 scripts/package-sheng-boot.py --skip-qemu
+python3 scripts/package-sheng-xnu-boot.py
+IMG="build/sheng/boot/sheng-flash-$tag.img"
+cp build/sheng/boot/sheng-uefi-xnu.img "$IMG"
+size=$(stat -f %z "$IMG")
+(( size <= limit )) || { echo "image is $size bytes, the partition holds $limit" >&2; rm -f "$IMG"; exit 1; }
+echo "BUILT $IMG ($size bytes, partition $limit) sha256 $(shasum -a 256 "$IMG" | cut -d' ' -f1)"
+echo "first test boot, no flash:   fastboot boot $IMG"
+echo "flash to the spare slot:     fastboot flash boot_b $IMG && fastboot set_active b   (slot a keeps the Linux boot as the way back)"

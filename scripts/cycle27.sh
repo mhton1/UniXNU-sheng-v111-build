@@ -1,1 +1,75 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaAojIE9uZSBpUGFkT1MgMjcgc2hlbmcgY3ljbGU6IGJ1aWxkIGtlcm5lbCwgcGF5bG9hZCwgYm9vdCBpbWFnZSwgdGhlbiB0aGUgdW5hdHRlbmRlZCBydW4gKGJvb3QsIGF1dG9yZXNldCwgbG9nIHJlYWQpLgojIHVzYWdlOiBjeWNsZTI3LnNoIFstLW5vLWtlcm5lbF0gW2V4dHJhIC0ta2VybmVsLWFyZyB2YWx1ZXMgLi4uXQpzZXQgLWV1byBwaXBlZmFpbApERVZJQ0U9JChjZCAiJChkaXJuYW1lICIkMCIpLy4uIiAmJiBwd2QpClNFUklFUz0kKGNkICIkREVWSUNFLy4uIiAmJiBwd2QpClU9JHtVTklYTlVfUk9PVDotJFNFUklFUy9VbmlYTlV9ClVFRkk9JHtVRUZJX0RJUjotJFNFUklFUy91ZWZpLXNoZW5nfQpQQUdFX1NJWkU9JHtVTklYTlVfUEFHRV9TSVpFOi0xNjM4NH0KaWYgWyAiJFBBR0VfU0laRSIgPSAiNDA5NiIgXTsgdGhlbgogIERFRkNPTkZJRz0ke0RFRkNPTkZJRzotc2hlbmdfaXBhZG9zMjdfNGtfZGVmY29uZmlnfQogIENGR19ESVI9c2hlbmdfaXBhZG9zMjdfNGsKZWxzZQogIERFRkNPTkZJRz0ke0RFRkNPTkZJRzotc2hlbmdfaXBhZG9zMjdfZGVmY29uZmlnfQogIENGR19ESVI9c2hlbmdfaXBhZG9zMjcKZmkKVD0kVS9vdXQvc2hlbmcvaXBhZG9zLTI3LjAuMS0yNEE0NDYvJENGR19ESVIKSz0kVC9rZXJuZWwKTE9HPSR7Q1lDTEVfTE9HOi0vdG1wL2N5Y2xlMjcubG9nfQpDSElQX0lEPSR7VU5JWE5VX1VOSVFVRV9DSElQX0lEOi0ke1NFUklBTDotfX0KaWYgWyAteiAiJENISVBfSUQiIF07IHRoZW4KICBlY2hvICJTZXQgVU5JWE5VX1VOSVFVRV9DSElQX0lEIChvciBTRVJJQUwpIHRvIHlvdXIgZGV2aWNlIHVuaXF1ZSBjaGlwIElEIGJlZm9yZSBydW5uaW5nIGN5Y2xlMjcuc2giID4mMgogIGV4aXQgMQpmaQpjZCAiJFUiCmV4cG9ydCBBVEgxMktfV0lGSV9ESVI9JHtBVEgxMktfV0lGSV9ESVI6LSRERVZJQ0UvZHJpdmVycy9BdGgxMmtXaWZpfQpleHBvcnQgVU5JWE5VX1BBR0VfU0laRT0iJFBBR0VfU0laRSIKYnVpbGRfa2VybmVsPTEKaWYgWyAiJHsxOi19IiA9IC0tbm8ta2VybmVsIF07IHRoZW4gYnVpbGRfa2VybmVsPTA7IHNoaWZ0OyBmaQphcmdzPSgtLWtlcm5lbC1hcmcgbG9nPTEgLS1rZXJuZWwtYXJnIGF1dG9yZXNldD0ke0FVVE9SRVNFVDotMTIwfSkKIyBVRlNfRElBR19PRkY9MSBkcm9wcyBuYXRpdmUtdWZzLWRpYWdub3N0aWNzPTEgKDIzIGJ5dGVzKSB3aGVuIHRoZSBjb21tYW5kIGxpbmUgaXMgdGlnaHQuClsgLW4gIiR7VUZTX0RJQUdfT0ZGOi19IiBdIHx8IGFyZ3MrPSgtLWtlcm5lbC1hcmcgbmF0aXZlLXVmcy1kaWFnbm9zdGljcz0xKQpmb3IgYSBpbiAiJEAiOyBkbyBhcmdzKz0oLS1rZXJuZWwtYXJnICIkYSIpOyBkb25lCkRBVEE9JHtEQVRBOi0kVS9vdXQvc2hlbmcvaXBhZG9zLTI3LjAuMS0yNEE0NDYvZGF0YS1zZWVkL2RhdGEuZGJyfQpbICIkREFUQSIgPSBub25lIF0gfHwgYXJncys9KC0tZGF0YS1yYW1kaXNrICIkREFUQSIpCmlmIFsgJGJ1aWxkX2tlcm5lbCA9IDEgXTsgdGhlbgogIC4vdW5peG51IGRlZmNvbmZpZyAiJERFRkNPTkZJRyIgLUQgIiRERVZJQ0UiID4gIiRMT0ciIDI+JjEKICBmb3IgcGFzcyBpbiAxIDI7IGRvCiAgICAuL3VuaXhudSBidWlsZCBrZXJuZWwgLUQgIiRERVZJQ0UiIC0ta2VybmVsY2FjaGUgb3V0L2lwc3cvMjRBNDQ2L2tlcm5lbGNhY2hlLmRlY29tcHJlc3NlZCA+PiAiJExPRyIgMj4mMSB8fCB7IGVjaG8gImtlcm5lbCBidWlsZCBmYWlsZWQ6ICRMT0ciOyBncmVwIC1uICIgZXJyb3JcfHJlZmVyZW5jZWQgZnJvbSIgIiRMT0ciIHwgaGVhZDsgZXhpdCAxOyB9CiAgICAjIFRoZSBlbWl0dGVyIG1vdmVzIHRoZSBuYXRpdmUga2VybmVsOyB0aGUgZGlzcGxheSBiaW5kaW5ncyBhcmUgbGlua2VkIGFnYWluc3QgdGhlIG1vdmUgb2YgdGhlIHByZXZpb3VzIGVtaXNzaW9uLgogICAgTj0kVC90cmVlL2J1aWxkL3hudS9pb3Mtb2JqL0RFVkVMT1BNRU5UX0FSTTY0X0JDTTI4MzcvbWFjaC5kZXZlbG9wbWVudC5iY20yODM3LnVuc3RyaXBwZWQKICAgIFM9JFQvdHJlZS9idWlsZC9uYXRpdmUtbGVnYWN5LWRpc3BsYXkvbmF0aXZlLXNsaWRlCiAgICBsaW5rZWQ9JChubSAiJE4iIHwgYXdrICckMz09Il9uYXRpdmVfbGVnYWN5X2Rpc3BsYXlfYWxsb2NhdGUie3ByaW50ICQxfScpCiAgICBbIC1uICIkbGlua2VkIiBdIHx8IGJyZWFrCiAgICBmaW5hbD0kKG5tICIkSy9rZXJuZWwubWFjaG8iIDI+L2Rldi9udWxsIHwgYXdrICckMz09Il9uYXRpdmVfbGVnYWN5X2Rpc3BsYXlfYWxsb2NhdGUie3ByaW50ICQxfScpCiAgICBzbGlkZT0kKHB5dGhvbjMgLWMgInByaW50KGhleCgoMHgkZmluYWwtMHgkbGlua2VkKSUoMTw8NjQpKSkiKQogICAgWyAiJChjYXQgIiRTIiAyPi9kZXYvbnVsbCkiID0gIiRzbGlkZSIgXSAmJiBicmVhawogICAgZWNobyAibmF0aXZlIHNsaWRlICRzbGlkZSAod2FzICQoY2F0ICIkUyIgMj4vZGV2L251bGwgfHwgZWNobyBub25lKSksIHJlbGlua2luZyIgfCB0ZWUgLWEgIiRMT0ciCiAgICBlY2hvICIkc2xpZGUiID4gIiRTIgogIGRvbmUKICBpZiBbIC1mICIkVC90cmVlL2J1aWxkL25hdGl2ZS1sZWdhY3ktZGlzcGxheS9uYXRpdmUtc2xpZGUiIF07IHRoZW4KICAgICIke0RJU19QWVRIT046LXB5dGhvbjN9IiAiJERFVklDRS9zY3JpcHRzL2NoZWNrLWxlZ2FjeTI3LWJpbmRzLnB5IiAiJEsva2VybmVsLm1hY2hvIiB8IHRlZSAtYSAiJExPRyIgfHwgeyBlY2hvICJkaXNwbGF5IGJpbmRpbmdzIGRvIG5vdCByZWFjaCB0aGUgb3JpZ2luYWwgY29kZSI7IGV4aXQgMTsgfQogIGZpCmZpCiMgVGhlIGtlcm5lbCBjb21tYW5kIGxpbmUgaXMgY3V0IG5lYXIgMTAwMCBieXRlcyAoYW4gaW1hZ2UgYXQgZXhhY3RseSAxMDAwIGxvc3QgaXRzIGF1dG9yZXNldCk6IHJlZnVzZSBhbnl0aGluZyBwYXN0IDkwMCBiZWZvcmUgdGhlIHBheWxvYWQgc3RlcC4KY21kbGluZT0kKHB5dGhvbjMgLSAiJHthcmdzW0BdfSIgPDwnUFknCmltcG9ydCBzeXMKYT1zeXMuYXJndlsxOl0KcHJpbnQoIiAiLmpvaW4oYVtpKzFdIGZvciBpIGluIHJhbmdlKDAsbGVuKGEpLTEpIGlmIGFbaV09PSItLWtlcm5lbC1hcmciKSkKUFkKKQppZiBbICR7I2NtZGxpbmV9IC1ndCAiJHtDTURMSU5FX01BWDotNzAwfSIgXTsgdGhlbiBlY2hvICJrZXJuZWwgYXJndW1lbnRzIGZyb20gdGhpcyBzY3JpcHQgYXJlICR7I2NtZGxpbmV9IGJ5dGVzIChsaW1pdCAke0NNRExJTkVfTUFYOi03MDB9KTogc2hvcnRlbiB0aGVtIjsgZXhpdCAxOyBmaQojIEFERE9OOiBhbiBOR1BVQUREMiBhZGRvbjsgVFJVU1Q6IGEgdHJ1c3QgYnVuZGxlIHRoYXQgYWxzbyBjYXJyaWVzIGl0cyBDREhhc2hlcy4KWyAtbiAiJHtBRERPTjotfSIgXSAmJiBhcmdzKz0oLS1ncHUtYWRkb24gIiRBRERPTiIgLS1rZXJuZWwtYXJnIGdwdS1hZGRvbj0xKQouL3VuaXhudSBwYXlsb2FkIC1EICIkREVWSUNFIiAtLXVlZmkgIiRVRUZJIiAtLWtlcm5lbCAiJEsva2VybmVsLm1hY2hvIiAtLXRydXN0LWNhY2hlICIke1RSVVNUOi0kSy9pcHN3LXRydXN0LmJ1bmRsZX0iIFwKICAiJHthcmdzW0BdfSIgLS11bmlxdWUtY2hpcC1pZCAiJENISVBfSUQiID4+ICIkTE9HIiAyPiYxIHx8IHsgZWNobyAicGF5bG9hZCBmYWlsZWQ6ICRMT0ciOyB0YWlsIC01ICIkTE9HIjsgZXhpdCAxOyB9CndhbnQ9JChzaGFzdW0gLWEgMjU2ICIkSy9rZXJuZWwubWFjaG8iIHwgY3V0IC1jMS02NCkKaGF2ZT0kKHB5dGhvbjMgLWMgImltcG9ydCBqc29uO3ByaW50KGpzb24ubG9hZChvcGVuKCckVC9wYXlsb2FkL3BheWxvYWQuanNvbicpKVsna2VybmVsX3NoYTI1NiddKSIpClsgIiR3YW50IiA9ICIkaGF2ZSIgXSB8fCB7IGVjaG8gInBheWxvYWQga2VybmVsIG1pc21hdGNoIjsgZXhpdCAxOyB9Ci4vdW5peG51IGJvb3RpbWcgLUQgIiRERVZJQ0UiIC0tdWVmaSAiJFVFRkkiIC0tZHRiIG91dC9zaGVuZy9pbnB1dHMvc2hlbmcuZHRiID4+ICIkTE9HIiAyPiYxIHx8IHsgZWNobyAiYm9vdGltZyBmYWlsZWQiOyBleGl0IDE7IH0KZWNobyAiaW1hZ2UgcmVhZHk6IGtlcm5lbCAke3dhbnQ6MDoxNn0iCiMgTk9CT09UPTE6IGJ1aWxkIHRoZSBpbWFnZSBhbmQgc3RvcCBiZWZvcmUgdGhlIGhhcmR3YXJlIHJ1bi4KWyAtbiAiJHtOT0JPT1Q6LX0iIF0gJiYgZXhpdCAwCmNkICIkREVWSUNFIgpTRVJJQUw9IiR7U0VSSUFMOi0kQ0hJUF9JRH0iIFJFQURFUj0iJFUvb3V0L3NoZW5nL2lucHV0cy9zaGVuZy1saW51eC1sb2cuaW1nIiBiYXNoIHNjcmlwdHMvcnVuLXNoZW5nLXVuYXR0ZW5kZWQuc2ggIiRUL2Jvb3QvYm9vdC5pbWciICIke0xJTUlUOi00MjB9Igo=
+#!/usr/bin/env bash
+# One iPadOS 27 sheng cycle: build kernel, payload, boot image, then the unattended run (boot, autoreset, log read).
+# usage: cycle27.sh [--no-kernel] [extra --kernel-arg values ...]
+set -euo pipefail
+DEVICE=$(cd "$(dirname "$0")/.." && pwd)
+SERIES=$(cd "$DEVICE/.." && pwd)
+U=${UNIXNU_ROOT:-$SERIES/UniXNU}
+UEFI=${UEFI_DIR:-$SERIES/uefi-sheng}
+PAGE_SIZE=${UNIXNU_PAGE_SIZE:-16384}
+if [ "$PAGE_SIZE" = "4096" ]; then
+  DEFCONFIG=${DEFCONFIG:-sheng_ipados27_4k_defconfig}
+  CFG_DIR=sheng_ipados27_4k
+else
+  DEFCONFIG=${DEFCONFIG:-sheng_ipados27_defconfig}
+  CFG_DIR=sheng_ipados27
+fi
+T=$U/out/sheng/ipados-27.0.1-24A446/$CFG_DIR
+K=$T/kernel
+LOG=${CYCLE_LOG:-/tmp/cycle27.log}
+CHIP_ID=${UNIXNU_UNIQUE_CHIP_ID:-${SERIAL:-}}
+if [ -z "$CHIP_ID" ]; then
+  echo "Set UNIXNU_UNIQUE_CHIP_ID (or SERIAL) to your device unique chip ID before running cycle27.sh" >&2
+  exit 1
+fi
+cd "$U"
+export ATH12K_WIFI_DIR=${ATH12K_WIFI_DIR:-$DEVICE/drivers/Ath12kWifi}
+export UNIXNU_PAGE_SIZE="$PAGE_SIZE"
+build_kernel=1
+if [ "${1:-}" = --no-kernel ]; then build_kernel=0; shift; fi
+args=(--kernel-arg log=1 --kernel-arg autoreset=${AUTORESET:-120})
+# UFS_DIAG_OFF=1 drops native-ufs-diagnostics=1 (23 bytes) when the command line is tight.
+[ -n "${UFS_DIAG_OFF:-}" ] || args+=(--kernel-arg native-ufs-diagnostics=1)
+for a in "$@"; do args+=(--kernel-arg "$a"); done
+DATA=${DATA:-$U/out/sheng/ipados-27.0.1-24A446/data-seed/data.dbr}
+[ "$DATA" = none ] || args+=(--data-ramdisk "$DATA")
+if [ $build_kernel = 1 ]; then
+  ./unixnu defconfig "$DEFCONFIG" -D "$DEVICE" > "$LOG" 2>&1
+  for pass in 1 2; do
+    ./unixnu build kernel -D "$DEVICE" --kernelcache out/ipsw/24A446/kernelcache.decompressed >> "$LOG" 2>&1 || { echo "kernel build failed: $LOG"; grep -n " error\|referenced from" "$LOG" | head; exit 1; }
+    # The emitter moves the native kernel; the display bindings are linked against the move of the previous emission.
+    N=$T/tree/build/xnu/ios-obj/DEVELOPMENT_ARM64_BCM2837/mach.development.bcm2837.unstripped
+    S=$T/tree/build/native-legacy-display/native-slide
+    linked=$(nm "$N" | awk '$3=="_native_legacy_display_allocate"{print $1}')
+    [ -n "$linked" ] || break
+    final=$(nm "$K/kernel.macho" 2>/dev/null | awk '$3=="_native_legacy_display_allocate"{print $1}')
+    slide=$(python3 -c "print(hex((0x$final-0x$linked)%(1<<64)))")
+    [ "$(cat "$S" 2>/dev/null)" = "$slide" ] && break
+    echo "native slide $slide (was $(cat "$S" 2>/dev/null || echo none)), relinking" | tee -a "$LOG"
+    echo "$slide" > "$S"
+  done
+  if [ -f "$T/tree/build/native-legacy-display/native-slide" ]; then
+    "${DIS_PYTHON:-python3}" "$DEVICE/scripts/check-legacy27-binds.py" "$K/kernel.macho" | tee -a "$LOG" || { echo "display bindings do not reach the original code"; exit 1; }
+  fi
+fi
+# The kernel command line is cut near 1000 bytes (an image at exactly 1000 lost its autoreset): refuse anything past 900 before the payload step.
+cmdline=$(python3 - "${args[@]}" <<'PY'
+import sys
+a=sys.argv[1:]
+print(" ".join(a[i+1] for i in range(0,len(a)-1) if a[i]=="--kernel-arg"))
+PY
+)
+if [ ${#cmdline} -gt "${CMDLINE_MAX:-700}" ]; then echo "kernel arguments from this script are ${#cmdline} bytes (limit ${CMDLINE_MAX:-700}): shorten them"; exit 1; fi
+# ADDON: an NGPUADD2 addon; TRUST: a trust bundle that also carries its CDHashes.
+[ -n "${ADDON:-}" ] && args+=(--gpu-addon "$ADDON" --kernel-arg gpu-addon=1)
+./unixnu payload -D "$DEVICE" --uefi "$UEFI" --kernel "$K/kernel.macho" --trust-cache "${TRUST:-$K/ipsw-trust.bundle}" \
+  "${args[@]}" --unique-chip-id "$CHIP_ID" >> "$LOG" 2>&1 || { echo "payload failed: $LOG"; tail -5 "$LOG"; exit 1; }
+want=$(shasum -a 256 "$K/kernel.macho" | cut -c1-64)
+have=$(python3 -c "import json;print(json.load(open('$T/payload/payload.json'))['kernel_sha256'])")
+[ "$want" = "$have" ] || { echo "payload kernel mismatch"; exit 1; }
+./unixnu bootimg -D "$DEVICE" --uefi "$UEFI" --dtb out/sheng/inputs/sheng.dtb >> "$LOG" 2>&1 || { echo "bootimg failed"; exit 1; }
+echo "image ready: kernel ${want:0:16}"
+# NOBOOT=1: build the image and stop before the hardware run.
+[ -n "${NOBOOT:-}" ] && exit 0
+cd "$DEVICE"
+SERIAL="${SERIAL:-$CHIP_ID}" READER="$U/out/sheng/inputs/sheng-linux-log.img" bash scripts/run-sheng-unattended.sh "$T/boot/boot.img" "${LIMIT:-420}"

@@ -1,1 +1,18 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVAovLyBQcml2YXRlIG9mZmxpbmUgUUVNVSBpbnN0cnVtZW50IHByb3RvY29sLCBub3QgYSBNZXRhbCBvciBoYXJkd2FyZSBBQkkuCiNpZm5kZWYgU0hFTkdfT0ZGTElORV9HUFVfV0lSRV9ICiNkZWZpbmUgU0hFTkdfT0ZGTElORV9HUFVfV0lSRV9ICiNpbmNsdWRlIDxzdGRpbnQuaD4KLy8gQWxsIGZpZWxkcyBhcmUgbGl0dGxlIGVuZGlhbi4gQm90aCBzdXBwb3J0ZWQgcGFydGljaXBhbnRzIGFyZSBBUk02NCBMRS4KZW51bSB7IEdQVV9XSVJFX01BR0lDPTB4NTU1MDQ3NGUsIEdQVV9XSVJFX1ZFUlNJT049MSwKICAgICAgIEdQVV9XSVJFX0NMRUFSPTEsIEdQVV9XSVJFX09SSUdJTkFMX0RSQVc9MiwgR1BVX1dJUkVfUkVTUE9OU0U9MHg4MDAwLAogICAgICAgR1BVX1dJUkVfUjMyX0ZMT0FUPTU1LCBHUFVfV0lSRV9XSURUSD02NCwgR1BVX1dJUkVfSEVJR0hUPTY0LAogICAgICAgR1BVX1dJUkVfUElYRUxfQllURVM9NjQqNjQqNCB9Owp0eXBlZGVmIHN0cnVjdCB7IHVpbnQzMl90IG1hZ2ljO3VpbnQxNl90IHZlcnNpb24sb3BlcmF0aW9uO3VpbnQzMl90IGJ5dGVzLHJlcXVlc3Q7IH0gR1BVV2lyZUhlYWRlcjsKdHlwZWRlZiBzdHJ1Y3QgeyB1aW50MzJfdCB3aWR0aCxoZWlnaHQsZm9ybWF0LHN0YXR1czt1aW50NjRfdCBzdGFydF9ucyxlbmRfbnM7IH0gR1BVV2lyZVJlc3VsdDsKI2lmIGRlZmluZWQoX19jcGx1c3BsdXMpCnN0YXRpY19hc3NlcnQoc2l6ZW9mKEdQVVdpcmVIZWFkZXIpPT0xNiAmJiBzaXplb2YoR1BVV2lyZVJlc3VsdCk9PTMyLCJPZmZsaW5lIHdpcmUgbGF5b3V0Iik7CiNlbHNlCl9TdGF0aWNfYXNzZXJ0KHNpemVvZihHUFVXaXJlSGVhZGVyKT09MTYgJiYgc2l6ZW9mKEdQVVdpcmVSZXN1bHQpPT0zMiwiT2ZmbGluZSB3aXJlIGxheW91dCIpOwojZW5kaWYKI2VuZGlmCg==
+// SPDX-License-Identifier: MIT
+// Private offline QEMU instrument protocol, not a Metal or hardware ABI.
+#ifndef SHENG_OFFLINE_GPU_WIRE_H
+#define SHENG_OFFLINE_GPU_WIRE_H
+#include <stdint.h>
+// All fields are little endian. Both supported participants are ARM64 LE.
+enum { GPU_WIRE_MAGIC=0x5550474e, GPU_WIRE_VERSION=1,
+       GPU_WIRE_CLEAR=1, GPU_WIRE_ORIGINAL_DRAW=2, GPU_WIRE_RESPONSE=0x8000,
+       GPU_WIRE_R32_FLOAT=55, GPU_WIRE_WIDTH=64, GPU_WIRE_HEIGHT=64,
+       GPU_WIRE_PIXEL_BYTES=64*64*4 };
+typedef struct { uint32_t magic;uint16_t version,operation;uint32_t bytes,request; } GPUWireHeader;
+typedef struct { uint32_t width,height,format,status;uint64_t start_ns,end_ns; } GPUWireResult;
+#if defined(__cplusplus)
+static_assert(sizeof(GPUWireHeader)==16 && sizeof(GPUWireResult)==32,"Offline wire layout");
+#else
+_Static_assert(sizeof(GPUWireHeader)==16 && sizeof(GPUWireResult)==32,"Offline wire layout");
+#endif
+#endif

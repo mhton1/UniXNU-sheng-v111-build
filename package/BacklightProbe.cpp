@@ -1,1 +1,24 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gU3RhcnRzIHRoZSBwYW5lbCBicmlnaHRuZXNzIHNlcnZpY2UgKEFwcGxlQVJNQmFja2xpZ2h0LmNwcCkgd2l0aCBib290IGFyZ3VtZW50IGJhY2tsaWdodD0xOiByZWdpc3RlcnMgdGhhdCBmaWxlJ3MgY2xhc3NlcyB3aXRoIHRoZQovLyBrZXJuZWwncyBtb2R1bGUgKGl0cyBzdGF0aWMgaW5pdGlhbGl6ZXIsIHdoaWNoIHRoZSBidWlsZCB0YWtlcyBvdXQgb2YgX19tb2RfaW5pdF9mdW5jKSwgdGhlbiBsZXRzIGl0IHNldCB1cCB0aGUgZW5naW5lcyBhbmQgcHVibGlzaC4KI2luY2x1ZGUgPElPS2l0L0lPU2VydmljZS5oPgojaW5jbHVkZSA8bGlia2Vybi9PU0tleHRMaWIuaD4KI2luY2x1ZGUgPG1hY2gva21vZC5oPgojaW5jbHVkZSA8cGV4cGVydC9wZXhwZXJ0Lmg+CgpleHRlcm4ga21vZF9pbmZvX3QgZ19rZXJuZWxfa21vZF9pbmZvOwpleHRlcm4gIkMiIHZvaWQgbmF0aXZlX2JhY2tsaWdodF9zdGF0aWNfaW5pdCh2b2lkKSBfX2FzbV9fKCJfX0dMT0JBTF9fc3ViX0lfQXBwbGVBUk1CYWNrbGlnaHQuY3BwIik7CmV4dGVybiAiQyIgdm9pZCBzaGVuZ19iYWNrbGlnaHRfc3RhcnQodm9pZCk7Ci8vIFNlZSBBcHBsZUFSTUJhY2tsaWdodC5jcHAgZm9yIHRoZSBtZWFuaW5nIG9mIGVhY2ggZW50cnkuCmV4dGVybiAiQyIge3ZvbGF0aWxlIGludDMyX3QgbmF0aXZlX2JhY2tsaWdodF9zdGF0c1sxNl07fQoKZXh0ZXJuICJDIiB2b2lkIHNoZW5nX2JhY2tsaWdodF9wcm9iZSh2b2lkKSB7CiAgICB1bnNpZ25lZCBlbmFibGVkID0gMDsKICAgIGlmICghUEVfcGFyc2VfYm9vdF9hcmduKCJiYWNrbGlnaHQiLCAmZW5hYmxlZCwgc2l6ZW9mIGVuYWJsZWQpIHx8IGVuYWJsZWQgIT0gMSB8fCBuYXRpdmVfYmFja2xpZ2h0X3N0YXRzWzBdKSByZXR1cm47CiAgICB2b2lkICpoYW5kbGUgPSBPU01ldGFDbGFzczo6cHJlTW9kTG9hZChnX2tlcm5lbF9rbW9kX2luZm8ubmFtZSk7CiAgICBpZiAoIWhhbmRsZSkge25hdGl2ZV9iYWNrbGlnaHRfc3RhdHNbOV0gPSAtMTI7IG5hdGl2ZV9iYWNrbGlnaHRfc3RhdHNbMF0gPSAtNTsgcmV0dXJuO30KICAgIG5hdGl2ZV9iYWNrbGlnaHRfc3RhdGljX2luaXQoKTsKICAgIGNvbnN0IE9TUmV0dXJuIHN0YXR1cyA9IE9TTWV0YUNsYXNzOjpwb3N0TW9kTG9hZChoYW5kbGUpOwogICAgaWYgKHN0YXR1cykge25hdGl2ZV9iYWNrbGlnaHRfc3RhdHNbOV0gPSBzdGF0dXM7IG5hdGl2ZV9iYWNrbGlnaHRfc3RhdHNbMF0gPSAtNTsgcmV0dXJuO30KICAgIHNoZW5nX2JhY2tsaWdodF9zdGFydCgpOwp9Cg==
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Starts the panel brightness service (AppleARMBacklight.cpp) with boot argument backlight=1: registers that file's classes with the
+// kernel's module (its static initializer, which the build takes out of __mod_init_func), then lets it set up the engines and publish.
+#include <IOKit/IOService.h>
+#include <libkern/OSKextLib.h>
+#include <mach/kmod.h>
+#include <pexpert/pexpert.h>
+
+extern kmod_info_t g_kernel_kmod_info;
+extern "C" void native_backlight_static_init(void) __asm__("__GLOBAL__sub_I_AppleARMBacklight.cpp");
+extern "C" void sheng_backlight_start(void);
+// See AppleARMBacklight.cpp for the meaning of each entry.
+extern "C" {volatile int32_t native_backlight_stats[16];}
+
+extern "C" void sheng_backlight_probe(void) {
+    unsigned enabled = 0;
+    if (!PE_parse_boot_argn("backlight", &enabled, sizeof enabled) || enabled != 1 || native_backlight_stats[0]) return;
+    void *handle = OSMetaClass::preModLoad(g_kernel_kmod_info.name);
+    if (!handle) {native_backlight_stats[9] = -12; native_backlight_stats[0] = -5; return;}
+    native_backlight_static_init();
+    const OSReturn status = OSMetaClass::postModLoad(handle);
+    if (status) {native_backlight_stats[9] = status; native_backlight_stats[0] = -5; return;}
+    sheng_backlight_start();
+}

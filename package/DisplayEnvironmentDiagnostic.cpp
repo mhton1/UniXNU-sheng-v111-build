@@ -1,1 +1,28 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gRXhwbGljaXQgb2ZmbGluZSBvcmlnaW5hbC1ydW50aW1lIHF1ZXJ5IGluc3RydW1lbnQuIE5vIGNhcGFiaWxpdHkgb3ZlcnJpZGVzLgojaW5jbHVkZSA8Q29yZUZvdW5kYXRpb24vQ29yZUZvdW5kYXRpb24uaD4KI2luY2x1ZGUgPGRsZmNuLmg+CiNpbmNsdWRlIDxzdGRpbnQuaD4KI2luY2x1ZGUgPHN0cmluZy5oPgojaW5jbHVkZSA8dW5pc3RkLmg+CnN0YXRpYyB1aW50NjRfdCByZXN1bHRbMTZdOwpzdGF0aWMgdWludDMyX3QgYml0cyhmbG9hdCB2YWx1ZSkge3VpbnQzMl90IHdvcmQ7bWVtY3B5KCZ3b3JkLCZ2YWx1ZSxzaXplb2Yod29yZCkpO3JldHVybiB3b3JkO30KaW50IG1haW4oKSB7CiAgICByZXN1bHRbMF09MHg0ZDQ3NTE0YjtyZXN1bHRbMV09MTsKICAgIHJlc3VsdFsyXT1nZXRwYWdlc2l6ZSgpO3Jlc3VsdFszXT1zeXNjb25mKF9TQ19QQUdFU0laRSk7CiAgICB2b2lkICpsaWJyYXJ5PWRsb3BlbigiL3Vzci9saWIvbGliTW9iaWxlR2VzdGFsdC5keWxpYiIsUlRMRF9OT1d8UlRMRF9MT0NBTCk7CiAgICByZXN1bHRbNF09bGlicmFyeSE9bnVsbHB0cjsKICAgIHVzaW5nIFF1ZXJ5PWZsb2F0ICgqKShDRlN0cmluZ1JlZixmbG9hdCk7CiAgICBRdWVyeSBxdWVyeT1saWJyYXJ5P3JlaW50ZXJwcmV0X2Nhc3Q8UXVlcnk+KGRsc3ltKGxpYnJhcnksIk1HR2V0RmxvYXQzMkFuc3dlciIpKTpudWxscHRyOwogICAgcmVzdWx0WzVdPXF1ZXJ5IT1udWxscHRyOwogICAgZmxvYXQgZGVmYXVsdHNbXT17MS4wZiwyLjBmLDcuMGZ9OwogICAgaWYocXVlcnkpZm9yKHVuc2lnbmVkIGluZGV4PTA7aW5kZXg8MzsrK2luZGV4KSB7CiAgICAgICAgcmVzdWx0WzYraW5kZXhdPWJpdHMocXVlcnkoQ0ZTVFIoIm1haW4tc2NyZWVuLXNjYWxlIiksZGVmYXVsdHNbaW5kZXhdKSk7CiAgICB9CiAgICBmb3IodW5zaWduZWQgaW5kZXg9MDtpbmRleDwzOysraW5kZXgpcmVzdWx0WzEyK2luZGV4XT1iaXRzKGRlZmF1bHRzW2luZGV4XSk7CiAgICAvLyBLZWVwIHRoZSBhY3R1YWwgcmVwb3J0IHBvaW50ZXIgaW4gYSBzYXZlZCBFTDAgcmVnaXN0ZXIgYXQgdGhpcyBvd25lZAogICAgLy8gb2JzZXJ2YXRpb24gYm91bmRhcnkuIFRoZSBkZWJ1Z2dlciByZWFkcyBpdCB3aXRob3V0IGNoYW5naW5nIHJlc3VsdHMuCiAgICByZWdpc3RlciBjb25zdCB1aW50NjRfdCAqcG9pbnRlciBfX2FzbV9fKCJ4MTkiKT1yZXN1bHQ7CiAgICBfX2FzbV9fIHZvbGF0aWxlKCJicmsgIzAiIDogOiAiciIocG9pbnRlcikgOiAibWVtb3J5Iik7CiAgICBfX2J1aWx0aW5fdW5yZWFjaGFibGUoKTsKfQo=
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Explicit offline original-runtime query instrument. No capability overrides.
+#include <CoreFoundation/CoreFoundation.h>
+#include <dlfcn.h>
+#include <stdint.h>
+#include <string.h>
+#include <unistd.h>
+static uint64_t result[16];
+static uint32_t bits(float value) {uint32_t word;memcpy(&word,&value,sizeof(word));return word;}
+int main() {
+    result[0]=0x4d47514b;result[1]=1;
+    result[2]=getpagesize();result[3]=sysconf(_SC_PAGESIZE);
+    void *library=dlopen("/usr/lib/libMobileGestalt.dylib",RTLD_NOW|RTLD_LOCAL);
+    result[4]=library!=nullptr;
+    using Query=float (*)(CFStringRef,float);
+    Query query=library?reinterpret_cast<Query>(dlsym(library,"MGGetFloat32Answer")):nullptr;
+    result[5]=query!=nullptr;
+    float defaults[]={1.0f,2.0f,7.0f};
+    if(query)for(unsigned index=0;index<3;++index) {
+        result[6+index]=bits(query(CFSTR("main-screen-scale"),defaults[index]));
+    }
+    for(unsigned index=0;index<3;++index)result[12+index]=bits(defaults[index]);
+    // Keep the actual report pointer in a saved EL0 register at this owned
+    // observation boundary. The debugger reads it without changing results.
+    register const uint64_t *pointer __asm__("x19")=result;
+    __asm__ volatile("brk #0" : : "r"(pointer) : "memory");
+    __builtin_unreachable();
+}

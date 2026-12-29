@@ -1,1 +1,44 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJRdWFsaWZ5IGluaGVyaXRlZCB3YXRjaGRvZyBzZXJ2aWNpbmcgaW4gYW4gZXhpc3Rpbmcgc291cmNlLWJ1aWx0IGtlcm5lbC4iIiIKaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBoYXNobGliCmltcG9ydCBqc29uCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgcnVucHkKaW1wb3J0IHN0cnVjdAppbXBvcnQgdG9tbGxpYgoKcGFyc2VyID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoZGVzY3JpcHRpb249X19kb2NfXykKcGFyc2VyLmFkZF9hcmd1bWVudCgnaW5wdXQnLCB0eXBlPVBhdGgpCnBhcnNlci5hZGRfYXJndW1lbnQoJ291dHB1dCcsIHR5cGU9UGF0aCkKcGFyc2VyLmFkZF9hcmd1bWVudCgnLS1rZXJuZWwtYXJncycsIHJlcXVpcmVkPVRydWUpCmFyZ3MgPSBwYXJzZXIucGFyc2VfYXJncygpCmlmICd1ZWZpLXdhdGNoZG9nPTEnIG5vdCBpbiBhcmdzLmtlcm5lbF9hcmdzLnNwbGl0KCk6CiAgICBwYXJzZXIuZXJyb3IoJ3JlcXVpcmUgdGhlIGluaGVyaXRlZC13YXRjaGRvZyBib290IHByb2ZpbGUnKQppZiBhcmdzLm91dHB1dC5leGlzdHMoKToKICAgIHBhcnNlci5lcnJvcignY2hvb3NlIGEgbmV3IG91dHB1dCBrZXJuZWwnKQpyb290ID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0KY29yZSA9IChyb290IC8gdG9tbGxpYi5sb2Fkcygocm9vdCAvICdib2FyZC50b21sJykucmVhZF90ZXh0KCkpWydwYWNrYWdlJ11bJ3VuaXhudSddKS5yZXNvbHZlKCkKcHJvYmUgPSBydW5weS5ydW5fcGF0aChzdHIoY29yZSAvICdzY3JpcHRzL3BhdGNoLXhudS1lbnRyeS1wcm9iZS5weScpKQpzeW1ib2xzID0ge25hbWU6IGFkZHJlc3MgZm9yIGFkZHJlc3MsIG5hbWUgaW4gcHJvYmVbJ2tlcm5lbF9zeW1ib2xzJ10oYXJncy5pbnB1dCkuaXRlbXMoKX0Kc3RhcnQgPSBzeW1ib2xzWydfYm9vdF9yZXNldF93YXRjaGRvZyddCmVuZCA9IHN5bWJvbHNbJ193ZHRfdGhyZWFkJ10KZGF0YSA9IGJ5dGVhcnJheShhcmdzLmlucHV0LnJlYWRfYnl0ZXMoKSkKcHJvYmVbJ2xvYWRfc2VnbWVudHMnXShkYXRhKQpvZmZzZXQgPSBwcm9iZVsnZmlsZV9vZmZzZXQnXShzdGFydCkKYm9keSA9IGJ5dGVzKGRhdGFbb2Zmc2V0Om9mZnNldCArIGVuZCAtIHN0YXJ0XSkKIyBUaGUgY29udHJvbCBjYWxsJ3MgemVybyBhcmd1bWVudHMsIGZ1bmN0aW9uIElELCBlbmFibGUgb3BlcmF0aW9uIGFuZCBTTUMuCnBhdHRlcm4gPSBieXRlcy5mcm9taGV4KCcwMjAwODBkMjAzMDA4MGQyYTAwMDgwNTIwMGMwYjA3MjYxMDA4MDUyMDMwMDAwZDQnKQppZiBib2R5LmNvdW50KHBhdHRlcm4pICE9IDE6CiAgICBwYXJzZXIuZXJyb3IoJ3JlcXVpcmUgb25lIG1hdGNoaW5nIHdhdGNoZG9nLWVuYWJsZSBzZXF1ZW5jZScpCnNpdGUgPSBvZmZzZXQgKyBib2R5LmluZGV4KHBhdHRlcm4pICsgbGVuKHBhdHRlcm4pIC0gNAojIEZpcm13YXJlIGhhcyBhcm1lZCB0aGUgdGltZXIgYW5kIHRoZSBwcmVjZWRpbmcgUElORyBoYXMgc3VjY2VlZGVkLiBJdHMKIyBpbmhlcml0ZWQgcGF0aCBwcm9jZWVkcyBkaXJlY3RseSB0byBjcmVhdGlvbiBvZiB0aGUgc2VydmljaW5nIHRocmVhZC4Kc3RydWN0LnBhY2tfaW50bygnPEknLCBkYXRhLCBzaXRlLCAweDUyODAwMDAwKSAgIyBtb3YgdzAsICMwCmFyZ3Mub3V0cHV0LndyaXRlX2J5dGVzKGRhdGEpCnJlcG9ydCA9IGRpY3QoaW5wdXRfc2hhMjU2PWhhc2hsaWIuc2hhMjU2KGFyZ3MuaW5wdXQucmVhZF9ieXRlcygpKS5oZXhkaWdlc3QoKSwKICAgICAgICAgICAgICBvdXRwdXRfc2hhMjU2PWhhc2hsaWIuc2hhMjU2KGRhdGEpLmhleGRpZ2VzdCgpLAogICAgICAgICAgICAgIGVuYWJsZV9zaXRlPWhleChzdGFydCArIHNpdGUgLSBvZmZzZXQpLAogICAgICAgICAgICAgIHJlcXVpcmVkX2FyZ3VtZW50PSd1ZWZpLXdhdGNoZG9nPTEnLCBoYXJkd2FyZV90ZXN0ZWQ9RmFsc2UpCmFyZ3Mub3V0cHV0LndpdGhfc3VmZml4KCcud2F0Y2hkb2cuanNvbicpLndyaXRlX3RleHQoanNvbi5kdW1wcyhyZXBvcnQsIGluZGVudD0yKSArICdcbicpCnByaW50KGYne2FyZ3Mub3V0cHV0fTogaW5oZXJpdGVkIHdhdGNoZG9nIFBJTkcgYW5kIHNlcnZpY2UgdGhyZWFkIHJldGFpbmVkJykK
+#!/usr/bin/env python3
+"""Qualify inherited watchdog servicing in an existing source-built kernel."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import runpy
+import struct
+import tomllib
+
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('input', type=Path)
+parser.add_argument('output', type=Path)
+parser.add_argument('--kernel-args', required=True)
+args = parser.parse_args()
+if 'uefi-watchdog=1' not in args.kernel_args.split():
+    parser.error('require the inherited-watchdog boot profile')
+if args.output.exists():
+    parser.error('choose a new output kernel')
+root = Path(__file__).resolve().parents[1]
+core = (root / tomllib.loads((root / 'board.toml').read_text())['package']['unixnu']).resolve()
+probe = runpy.run_path(str(core / 'scripts/patch-xnu-entry-probe.py'))
+symbols = {name: address for address, name in probe['kernel_symbols'](args.input).items()}
+start = symbols['_boot_reset_watchdog']
+end = symbols['_wdt_thread']
+data = bytearray(args.input.read_bytes())
+probe['load_segments'](data)
+offset = probe['file_offset'](start)
+body = bytes(data[offset:offset + end - start])
+# The control call's zero arguments, function ID, enable operation and SMC.
+pattern = bytes.fromhex('020080d2030080d2a000805200c0b07261008052030000d4')
+if body.count(pattern) != 1:
+    parser.error('require one matching watchdog-enable sequence')
+site = offset + body.index(pattern) + len(pattern) - 4
+# Firmware has armed the timer and the preceding PING has succeeded. Its
+# inherited path proceeds directly to creation of the servicing thread.
+struct.pack_into('<I', data, site, 0x52800000)  # mov w0, #0
+args.output.write_bytes(data)
+report = dict(input_sha256=hashlib.sha256(args.input.read_bytes()).hexdigest(),
+              output_sha256=hashlib.sha256(data).hexdigest(),
+              enable_site=hex(start + site - offset),
+              required_argument='uefi-watchdog=1', hardware_tested=False)
+args.output.with_suffix('.watchdog.json').write_text(json.dumps(report, indent=2) + '\n')
+print(f'{args.output}: inherited watchdog PING and service thread retained')

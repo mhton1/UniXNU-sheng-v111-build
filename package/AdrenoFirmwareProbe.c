@@ -1,1 +1,75 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KI2luY2x1ZGUgIkFkcmVub0Zpcm13YXJlLmgiCiNpbmNsdWRlICJBZHJlbm9GaXJtd2FyZUlucHV0LmgiCiNpbmNsdWRlIDxwZXhwZXJ0L3BleHBlcnQuaD4KI2luY2x1ZGUgPGxpYmtlcm4vbGlia2Vybi5oPgojaW5jbHVkZSA8bGlia2Vybi9jcnlwdG8vc2hhMi5oPgojaW5jbHVkZSA8a2Vybi9rYWxsb2MuaD4KCiNpZiBERVZFTE9QTUVOVCB8fCBERUJVRwpleHRlcm4gY29uc3QgdWludDhfdCBuYXRpdmVfYWRyZW5vX2Zpcm13YXJlX2ltYWdlW107CmV4dGVybiBjb25zdCB1aW50NjRfdCBuYXRpdmVfYWRyZW5vX2Zpcm13YXJlX2ltYWdlX3NpemU7CmNvbnN0IHVpbnQ4X3QgKiBjb25zdCBuYXRpdmVfYWRyZW5vX2Zpcm13YXJlX3BvaW50ZXIgPSBuYXRpdmVfYWRyZW5vX2Zpcm13YXJlX2ltYWdlOwp2b2xhdGlsZSBpbnQgbmF0aXZlX2FkcmVub19maXJtd2FyZV9zdGF0dXMgPSAtMTsKdm9sYXRpbGUgdWludDMyX3QgbmF0aXZlX2FkcmVub19maXJtd2FyZV9yZWNvcmRzOwp2b2xhdGlsZSB1aW50MzJfdCBuYXRpdmVfYWRyZW5vX2Zpcm13YXJlX3BheWxvYWRfYnl0ZXM7CnZvbGF0aWxlIHVpbnQzMl90IG5hdGl2ZV9hZHJlbm9fZmlybXdhcmVfcmVmdXNhbF9tYXNrOwp2b2xhdGlsZSB1aW50MzJfdCBuYXRpdmVfYWRyZW5vX2Zpcm13YXJlX291dHB1dF9wcmVzZXJ2ZWQ7CnVpbnQ4X3QgbmF0aXZlX2FkcmVub19maXJtd2FyZV9zaGEyNTZbMzJdOwoKX19hdHRyaWJ1dGVfXygobm9pbmxpbmUpKSB2b2lkCm5hdGl2ZV9hZHJlbm9fZmlybXdhcmVfY2hlY2twb2ludCh2b2lkKQp7CiAgX19hc21fXyB2b2xhdGlsZSgiIiA6OjogIm1lbW9yeSIpOwp9CgpzdGF0aWMgYm9vbCBpbWFnZV9tYXRjaGVzKGNvbnN0IHVpbnQ4X3QgKmltYWdlLCBzaXplX3QgYnl0ZXMsIHVpbnQ4X3QgZGlnZXN0WzMyXSkKewogIFNIQTI1Nl9DVFggaGFzaDsKICBTSEEyNTZfSW5pdCgmaGFzaCk7CiAgU0hBMjU2X1VwZGF0ZSgmaGFzaCwgaW1hZ2UsIGJ5dGVzKTsKICBTSEEyNTZfRmluYWwoZGlnZXN0LCAmaGFzaCk7CiAgcmV0dXJuIGJ5dGVzID09IEFEUkVOT19GSVJNV0FSRV9JTlBVVF9CWVRFUyAmJiAhbWVtY21wKGRpZ2VzdCwgZXhwZWN0ZWRfZ211X3NoYTI1NiwgMzIpOwp9Cgp2b2lkIG5hdGl2ZV9hZHJlbm9fZmlybXdhcmVfcHJvYmUodm9pZCkKewogIGludCBlbmFibGVkID0gMDsKICBpZiAoIVBFX3BhcnNlX2Jvb3RfYXJnbigib2ZmbGluZS1hZHJlbm8tZmlybXdhcmUiLCAmZW5hYmxlZCwgc2l6ZW9mKGVuYWJsZWQpKSB8fCAhZW5hYmxlZCkgcmV0dXJuOwogIGNvbnN0IHNpemVfdCBieXRlcyA9IG5hdGl2ZV9hZHJlbm9fZmlybXdhcmVfaW1hZ2Vfc2l6ZTsKICBuYXRpdmVfYWRyZW5vX2Zpcm13YXJlX3N0YXR1cyA9IDE7CiAgaWYgKCFpbWFnZV9tYXRjaGVzKG5hdGl2ZV9hZHJlbm9fZmlybXdhcmVfaW1hZ2UsIGJ5dGVzLCBuYXRpdmVfYWRyZW5vX2Zpcm13YXJlX3NoYTI1NikpIGdvdG8gZG9uZTsKICBjb25zdCBBZHJlbm9GaXJtd2FyZVJlZ2lvbiByZWdpb25zW10gPSB7CiAgICB7MCwgMHg0MDAwLCAxfSwgezB4NDAwMCwgMHhmZmMwMDAsIDJ9LCB7MHgxMDAwNDAwMCwgMHg0MDAwLCAzfQogIH07CiAgQWRyZW5vRmlybXdhcmVCbG9jayBibG9ja3NbMzJdLCBiZWZvcmVbMzJdOwogIHNpemVfdCBjb3VudCA9IDA7CiAgbmF0aXZlX2FkcmVub19maXJtd2FyZV9zdGF0dXMgPSAyOwogIGlmIChBZHJlbm9GaXJtd2FyZVBsYW5HbXUobmF0aXZlX2FkcmVub19maXJtd2FyZV9pbWFnZSwgYnl0ZXMsIHJlZ2lvbnMsIDMsIGJsb2NrcywgMzIsICZjb3VudCkgIT0gQWRyZW5vRmlybXdhcmVTdWNjZXNzIHx8IGNvdW50ICE9IDE1KSBnb3RvIGRvbmU7CiAgbmF0aXZlX2FkcmVub19maXJtd2FyZV9yZWNvcmRzID0gKHVpbnQzMl90KWNvdW50OwogIGZvciAoc2l6ZV90IGkgPSAwOyBpIDwgY291bnQ7ICsraSkgbmF0aXZlX2FkcmVub19maXJtd2FyZV9wYXlsb2FkX2J5dGVzICs9IGJsb2Nrc1tpXS5ieXRlczsKICBpZiAobmF0aXZlX2FkcmVub19maXJtd2FyZV9wYXlsb2FkX2J5dGVzICE9IDY2NjA0KSBnb3RvIGRvbmU7CiAgbWVtc2V0KGJsb2NrcywgMHhhNSwgc2l6ZW9mKGJsb2NrcykpOwogIG1lbWNweShiZWZvcmUsIGJsb2Nrcywgc2l6ZW9mKGJsb2NrcykpOwogIGNvbnN0IEFkcmVub0Zpcm13YXJlUmVzdWx0IGV4cGVjdGVkW10gPSB7QWRyZW5vRmlybXdhcmVUcnVuY2F0ZWQsIEFkcmVub0Zpcm13YXJlTm9TcGFjZSwgQWRyZW5vRmlybXdhcmVVbm1hcHBlZH07CiAgbmF0aXZlX2FkcmVub19maXJtd2FyZV9vdXRwdXRfcHJlc2VydmVkID0gMTsKICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwgMzsgKytpKSB7CiAgICBjb3VudCA9IDEyMzsKICAgIEFkcmVub0Zpcm13YXJlUmVzdWx0IHJlc3VsdCA9IEFkcmVub0Zpcm13YXJlUGxhbkdtdShuYXRpdmVfYWRyZW5vX2Zpcm13YXJlX2ltYWdlLCBpID09IDAgPyBieXRlcyAtIDEgOiBieXRlcywKICAgICAgICByZWdpb25zLCBpID09IDIgPyAyIDogMywgYmxvY2tzLCBpID09IDEgPyAxNCA6IDMyLCAmY291bnQpOwogICAgaWYgKHJlc3VsdCA9PSBleHBlY3RlZFtpXSAmJiBjb3VudCA9PSAwKSBuYXRpdmVfYWRyZW5vX2Zpcm13YXJlX3JlZnVzYWxfbWFzayB8PSAxVSA8PCBpOwogICAgaWYgKG1lbWNtcChiZWZvcmUsIGJsb2Nrcywgc2l6ZW9mKGJsb2NrcykpKSBuYXRpdmVfYWRyZW5vX2Zpcm13YXJlX291dHB1dF9wcmVzZXJ2ZWQgPSAwOwogIH0KICB1aW50OF90ICpjb3B5ID0ga2FsbG9jX2RhdGEoYnl0ZXMsIFpfV0FJVE9LKTsKICBpZiAoY29weSkgewogICAgdWludDhfdCBkaWdlc3RbMzJdOwogICAgbWVtY3B5KGNvcHksIG5hdGl2ZV9hZHJlbm9fZmlybXdhcmVfaW1hZ2UsIGJ5dGVzKTsKICAgIGNvcHlbYnl0ZXMgLSAxXSBePSAxOwogICAgaWYgKCFpbWFnZV9tYXRjaGVzKGNvcHksIGJ5dGVzLCBkaWdlc3QpKSBuYXRpdmVfYWRyZW5vX2Zpcm13YXJlX3JlZnVzYWxfbWFzayB8PSA4OwogICAga2ZyZWVfZGF0YShjb3B5LCBieXRlcyk7CiAgfQogIG5hdGl2ZV9hZHJlbm9fZmlybXdhcmVfc3RhdHVzID0gbmF0aXZlX2FkcmVub19maXJtd2FyZV9yZWZ1c2FsX21hc2sgPT0gMTUgJiYgbmF0aXZlX2FkcmVub19maXJtd2FyZV9vdXRwdXRfcHJlc2VydmVkID8gMCA6IDM7CmRvbmU6CiAgbmF0aXZlX2FkcmVub19maXJtd2FyZV9jaGVja3BvaW50KCk7Cn0KI2VuZGlmCg==
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+#include "AdrenoFirmware.h"
+#include "AdrenoFirmwareInput.h"
+#include <pexpert/pexpert.h>
+#include <libkern/libkern.h>
+#include <libkern/crypto/sha2.h>
+#include <kern/kalloc.h>
+
+#if DEVELOPMENT || DEBUG
+extern const uint8_t native_adreno_firmware_image[];
+extern const uint64_t native_adreno_firmware_image_size;
+const uint8_t * const native_adreno_firmware_pointer = native_adreno_firmware_image;
+volatile int native_adreno_firmware_status = -1;
+volatile uint32_t native_adreno_firmware_records;
+volatile uint32_t native_adreno_firmware_payload_bytes;
+volatile uint32_t native_adreno_firmware_refusal_mask;
+volatile uint32_t native_adreno_firmware_output_preserved;
+uint8_t native_adreno_firmware_sha256[32];
+
+__attribute__((noinline)) void
+native_adreno_firmware_checkpoint(void)
+{
+  __asm__ volatile("" ::: "memory");
+}
+
+static bool image_matches(const uint8_t *image, size_t bytes, uint8_t digest[32])
+{
+  SHA256_CTX hash;
+  SHA256_Init(&hash);
+  SHA256_Update(&hash, image, bytes);
+  SHA256_Final(digest, &hash);
+  return bytes == ADRENO_FIRMWARE_INPUT_BYTES && !memcmp(digest, expected_gmu_sha256, 32);
+}
+
+void native_adreno_firmware_probe(void)
+{
+  int enabled = 0;
+  if (!PE_parse_boot_argn("offline-adreno-firmware", &enabled, sizeof(enabled)) || !enabled) return;
+  const size_t bytes = native_adreno_firmware_image_size;
+  native_adreno_firmware_status = 1;
+  if (!image_matches(native_adreno_firmware_image, bytes, native_adreno_firmware_sha256)) goto done;
+  const AdrenoFirmwareRegion regions[] = {
+    {0, 0x4000, 1}, {0x4000, 0xffc000, 2}, {0x10004000, 0x4000, 3}
+  };
+  AdrenoFirmwareBlock blocks[32], before[32];
+  size_t count = 0;
+  native_adreno_firmware_status = 2;
+  if (AdrenoFirmwarePlanGmu(native_adreno_firmware_image, bytes, regions, 3, blocks, 32, &count) != AdrenoFirmwareSuccess || count != 15) goto done;
+  native_adreno_firmware_records = (uint32_t)count;
+  for (size_t i = 0; i < count; ++i) native_adreno_firmware_payload_bytes += blocks[i].bytes;
+  if (native_adreno_firmware_payload_bytes != 66604) goto done;
+  memset(blocks, 0xa5, sizeof(blocks));
+  memcpy(before, blocks, sizeof(blocks));
+  const AdrenoFirmwareResult expected[] = {AdrenoFirmwareTruncated, AdrenoFirmwareNoSpace, AdrenoFirmwareUnmapped};
+  native_adreno_firmware_output_preserved = 1;
+  for (unsigned i = 0; i < 3; ++i) {
+    count = 123;
+    AdrenoFirmwareResult result = AdrenoFirmwarePlanGmu(native_adreno_firmware_image, i == 0 ? bytes - 1 : bytes,
+        regions, i == 2 ? 2 : 3, blocks, i == 1 ? 14 : 32, &count);
+    if (result == expected[i] && count == 0) native_adreno_firmware_refusal_mask |= 1U << i;
+    if (memcmp(before, blocks, sizeof(blocks))) native_adreno_firmware_output_preserved = 0;
+  }
+  uint8_t *copy = kalloc_data(bytes, Z_WAITOK);
+  if (copy) {
+    uint8_t digest[32];
+    memcpy(copy, native_adreno_firmware_image, bytes);
+    copy[bytes - 1] ^= 1;
+    if (!image_matches(copy, bytes, digest)) native_adreno_firmware_refusal_mask |= 8;
+    kfree_data(copy, bytes);
+  }
+  native_adreno_firmware_status = native_adreno_firmware_refusal_mask == 15 && native_adreno_firmware_output_preserved ? 0 : 3;
+done:
+  native_adreno_firmware_checkpoint();
+}
+#endif

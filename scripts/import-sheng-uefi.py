@@ -1,1 +1,162 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJFeHRyYWN0IGdlbnVpbmUgc2hlbmcgYmluYXJ5IG1vZHVsZXMgYW5kIGdlbmVyYXRlIGxvY2FsIEVESyBJSSBJTkYgd3JhcHBlcnMuIiIiCmltcG9ydCBoYXNobGliCmltcG9ydCBpbwppbXBvcnQganNvbgppbXBvcnQgb3MKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCByZQppbXBvcnQgc2h1dGlsCmltcG9ydCBzdHJ1Y3QKaW1wb3J0IHN1YnByb2Nlc3MKClJPT1QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpmaXJtd2FyZSA9IFJPT1QgLyAnLmNhY2hlL2Zpcm13YXJlL3NoZW5nJwppbnB1dHMgPSBqc29uLmxvYWRzKChmaXJtd2FyZSAvICdwb3J0aW5nLWlucHV0cy5qc29uJykucmVhZF90ZXh0KCkpCnJlY29yZCA9IG5leHQoZW50cnkgZm9yIGVudHJ5IGluIGlucHV0c1snc2VsZWN0ZWQnXSBpZiBlbnRyeVsnZmlsZSddID09ICd1ZWZpLmVsZicpCmltYWdlID0gZmlybXdhcmUgLyAncG9ydGluZy1pbnB1dHMvdWVmaS5lbGYnCmlmIGhhc2hsaWIuc2hhMjU2KGltYWdlLnJlYWRfYnl0ZXMoKSkuaGV4ZGlnZXN0KCkgIT0gcmVjb3JkWydzaGEyNTYnXToKICAgIHJhaXNlIFN5c3RlbUV4aXQoJ1VFRkkgaW5wdXQgZGlmZmVycyBmcm9tIHZlcmlmaWVkIGFyY2hpdmUgZXh0cmFjdGlvbicpCmR1bXAgPSBpbWFnZS53aXRoX25hbWUoaW1hZ2UubmFtZSArICcuZHVtcCcpCnRvb2wgPSBST09UIC8gJ2J1aWxkL3Rvb2xzL3VlZmlleHRyYWN0L3VlZmlleHRyYWN0JwppZiBub3QgZHVtcC5leGlzdHMoKToKICAgIGlmIG5vdCB0b29sLmlzX2ZpbGUoKToKICAgICAgICBpbXBvcnQgaGFzaGxpYgogICAgICAgIGltcG9ydCB1cmxsaWIucmVxdWVzdAogICAgICAgIGltcG9ydCB6aXBmaWxlCiAgICAgICAgVVJMID0gJ2h0dHBzOi8vZ2l0aHViLmNvbS9Mb25nU29mdC9VRUZJVG9vbC9yZWxlYXNlcy9kb3dubG9hZC9BNzYvVUVGSUV4dHJhY3RfTkVfQTc2X3VuaXZlcnNhbF9tYWMuemlwJwogICAgICAgIFBJTk5FRCA9ICdmM2M1Y2E5NDAyZGYzYzE0YjI4MjQyZGNkMDRiNTI3NzkxYTEyYzFjMGJmM2MxY2JiYjNkMWEwNDQ1MTY4ZWM1JwogICAgICAgIHdpdGggdXJsbGliLnJlcXVlc3QudXJsb3BlbihVUkwsIHRpbWVvdXQ9NjApIGFzIHJlc3BvbnNlOgogICAgICAgICAgICBibG9iID0gcmVzcG9uc2UucmVhZCgpCiAgICAgICAgaWYgaGFzaGxpYi5zaGEyNTYoYmxvYikuaGV4ZGlnZXN0KCkgIT0gUElOTkVEOgogICAgICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KCdVRUZJRXh0cmFjdCBkb3dubG9hZCBkaWZmZXJzIGZyb20gdGhlIHBpbm5lZCBBNzYgYnVpbGQnKQogICAgICAgIHRvb2wucGFyZW50Lm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKICAgICAgICB3aXRoIHppcGZpbGUuWmlwRmlsZShpby5CeXRlc0lPKGJsb2IpKSBhcyBhcmNoaXZlOgogICAgICAgICAgICB3aXRoIHRvb2wub3Blbignd2InKSBhcyB0YXJnZXQ6CiAgICAgICAgICAgICAgICBzaHV0aWwuY29weWZpbGVvYmooYXJjaGl2ZS5vcGVuKCdVRUZJRXh0cmFjdCcpLCB0YXJnZXQpCiAgICAgICAgdG9vbC5jaG1vZCgwbzc1NSkKICAgIHN1YnByb2Nlc3MucnVuKFtzdHIodG9vbCksIHN0cihpbWFnZSksICdhbGwnXSwgY2hlY2s9VHJ1ZSkKb3V0cHV0ID0gZmlybXdhcmUgLyAndWVmaS1iaW5hcmllcycKb3V0cHV0Lm1rZGlyKGV4aXN0X29rPVRydWUpCm1vZHVsZXMgPSBbXQpyYXdfZmlsZXMgPSBbXQp0eXBlcyA9IHsnRFhFIGRyaXZlcic6ICdEWEVfRFJJVkVSJywgJ1VFRkkgYXBwbGljYXRpb24nOiAnVUVGSV9BUFBMSUNBVElPTicsCiAgICAgICAgICdEWEUgY29yZSc6ICdEWEVfQ09SRScsICdTRUMgY29yZSc6ICdTRUMnLCAnUEVJIGNvcmUnOiAnUEVJX0NPUkUnLAogICAgICAgICAnUEVJIG1vZHVsZSc6ICdQRUlNJywgJ0NvbWJpbmVkIFNNTS9EWEUnOiAnRFhFX1NNTV9EUklWRVInfQoKCmRlZiBmaWVsZHMocGF0aCk6CiAgICByZXN1bHQgPSB7fQogICAgZm9yIGxpbmUgaW4gcGF0aC5yZWFkX3RleHQoKS5zcGxpdGxpbmVzKCk6CiAgICAgICAgaWYgJzogJyBpbiBsaW5lOgogICAgICAgICAgICBrZXksIHZhbHVlID0gbGluZS5zcGxpdCgnOiAnLCAxKQogICAgICAgICAgICByZXN1bHQuc2V0ZGVmYXVsdChrZXksIHZhbHVlKQogICAgcmV0dXJuIHJlc3VsdAoKCmRlZiBwdXQocGF0aCwgZGF0YSk6CiAgICBwYXRoLnBhcmVudC5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCiAgICBpZiBwYXRoLmV4aXN0cygpIGFuZCBwYXRoLnJlYWRfYnl0ZXMoKSAhPSBkYXRhOgogICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoZidDb25mbGljdGluZyBleHRyYWN0ZWQgb3V0cHV0OiB7cGF0aC5yZWxhdGl2ZV90byhvdXRwdXQpfScpCiAgICBwYXRoLndyaXRlX2J5dGVzKGRhdGEpCgoKZm9yIGluZm8gaW4gZHVtcC5yZ2xvYignaW5mby50eHQnKToKICAgIGVudHJ5ID0gZmllbGRzKGluZm8pCiAgICBpZiBlbnRyeS5nZXQoJ1R5cGUnKSAhPSAnRmlsZSc6CiAgICAgICAgY29udGludWUKICAgIGd1aWQgPSBlbnRyeS5nZXQoJ0ZpbGUgR1VJRCcpCiAgICBpZiBub3QgZ3VpZDoKICAgICAgICBjb250aW51ZQogICAgaWYgZW50cnkuZ2V0KCdTdWJ0eXBlJykgbm90IGluIHR5cGVzIGFuZCBlbnRyeS5nZXQoJ1N1YnR5cGUnKSAhPSAnRnJlZWZvcm0nOgogICAgICAgIGNvbnRpbnVlCiAgICB1aSA9IGVudHJ5LmdldCgnVGV4dCcsIGd1aWQpCiAgICBzZWN0aW9ucyA9IHt9CiAgICBmb3IgY2hpbGQgaW4gaW5mby5wYXJlbnQucmdsb2IoJ2luZm8udHh0Jyk6CiAgICAgICAgc2VjdGlvbiA9IGZpZWxkcyhjaGlsZCkKICAgICAgICBpZiBzZWN0aW9uLmdldCgnVHlwZScpICE9ICdTZWN0aW9uJzoKICAgICAgICAgICAgY29udGludWUKICAgICAgICBraW5kID0gc2VjdGlvbi5nZXQoJ1N1YnR5cGUnKQogICAgICAgIGJvZHkgPSBjaGlsZC53aXRoX25hbWUoJ2JvZHkuYmluJykKICAgICAgICBpZiBib2R5LmV4aXN0cygpIGFuZCBraW5kIGluICgnUEUzMiBpbWFnZScsICdURSBpbWFnZScsICdEWEUgZGVwZW5kZW5jeScsICdSYXcnKToKICAgICAgICAgICAgaWYga2luZCBpbiBzZWN0aW9uczoKICAgICAgICAgICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoZidEdXBsaWNhdGUgc2VjdGlvbiB7a2luZH0gaW4ge3VpfScpCiAgICAgICAgICAgIHNlY3Rpb25zW2tpbmRdID0gYm9keS5yZWFkX2J5dGVzKCkKICAgIGNvZGVfdHlwZSA9IG5leHQoKGtpbmQgZm9yIGtpbmQgaW4gKCdQRTMyIGltYWdlJywgJ1RFIGltYWdlJykgaWYga2luZCBpbiBzZWN0aW9ucyksIE5vbmUpCiAgICBpZiBjb2RlX3R5cGU6CiAgICAgICAgaWYgZW50cnkuZ2V0KCdTdWJ0eXBlJykgbm90IGluIHR5cGVzOgogICAgICAgICAgICBjb250aW51ZQogICAgICAgIGNvZGUgPSBzZWN0aW9uc1tjb2RlX3R5cGVdCiAgICAgICAgaWYgY29kZV90eXBlID09ICdQRTMyIGltYWdlJzoKICAgICAgICAgICAgcGVfb2Zmc2V0ID0gc3RydWN0LnVucGFja19mcm9tKCc8SScsIGNvZGUsIDB4M2MpWzBdCiAgICAgICAgICAgIGlmIGNvZGVbcGVfb2Zmc2V0OnBlX29mZnNldCArIDRdICE9IGInUEVcMFwwJzoKICAgICAgICAgICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoZidJbnZhbGlkIFBFIGltYWdlOiB7dWl9JykKICAgICAgICAgICAgbWFjaGluZSA9IHN0cnVjdC51bnBhY2tfZnJvbSgnPEgnLCBjb2RlLCBwZV9vZmZzZXQgKyA0KVswXQogICAgICAgIGVsc2U6CiAgICAgICAgICAgIG1hY2hpbmUgPSBzdHJ1Y3QudW5wYWNrX2Zyb20oJzxIJywgY29kZSwgMilbMF0KICAgICAgICBpZiBtYWNoaW5lICE9IDB4YWE2NDoKICAgICAgICAgICAgcmFpc2UgVmFsdWVFcnJvcihmJ05vbi1BQXJjaDY0IG1vZHVsZToge3VpfScpCiAgICAgICAgcGF0aHMgPSByZS5maW5kYWxsKHJiJ1thLXpBLVovXFwwLTlfXC1cLl0qXC5kbGxcYicsIGNvZGUpCiAgICAgICAgbm9ybWFsaXplZCA9IFtwYXRoLmRlY29kZSgpLnJlcGxhY2UoJ1xcJywgJy8nKS5zcGxpdCgnL0FBUkNINjQvJylbLTFdCiAgICAgICAgICAgICAgICAgICAgICBmb3IgcGF0aCBpbiBwYXRocyBpZiBiJy9BQVJDSDY0LycgaW4gcGF0aC5yZXBsYWNlKGInXFwnLCBiJy8nKV0KICAgICAgICBpZiBub3JtYWxpemVkOgogICAgICAgICAgICBwYXJ0cyA9IG5vcm1hbGl6ZWRbMF0uc3BsaXQoJy8nKQogICAgICAgICAgICBtb2R1bGUgPSBwYXJ0c1stM10KICAgICAgICAgICAgcmVsYXRpdmUgPSBQYXRoKCpwYXJ0c1s6LTNdKQogICAgICAgIGVsc2U6CiAgICAgICAgICAgIG1vZHVsZSA9IHVpLnJlcGxhY2UoJyAnLCAnXycpCiAgICAgICAgICAgIHJlbGF0aXZlID0gUGF0aChtb2R1bGUpCiAgICAgICAgaWYgcmVsYXRpdmUuaXNfYWJzb2x1dGUoKSBvciAnLi4nIGluIHJlbGF0aXZlLnBhcnRzIG9yICcvJyBpbiBtb2R1bGUgb3IgJ1xcJyBpbiBtb2R1bGU6CiAgICAgICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoJ1VuZXhwZWN0ZWQgbW9kdWxlIGJ1aWxkIHBhdGgnKQogICAgICAgIGRlc3RpbmF0aW9uID0gb3V0cHV0IC8gcmVsYXRpdmUKICAgICAgICBwdXQoZGVzdGluYXRpb24gLyBmJ3ttb2R1bGV9LmVmaScsIGNvZGUpCiAgICAgICAgYmluYXJ5X3R5cGUgPSAnUEUzMicgaWYgY29kZV90eXBlID09ICdQRTMyIGltYWdlJyBlbHNlICdURScKICAgICAgICBkZXBleCA9IHNlY3Rpb25zLmdldCgnRFhFIGRlcGVuZGVuY3knKQogICAgICAgIHRleHQgPSAoJyMgR2VuZXJhdGVkIGZyb20gdGhlIHZlcmlmaWVkIHNoZW5nIFVFRkk7IHZlbmRvciBieXRlcyBzdGF5IG91dHNpZGUgR2l0LlxuJwogICAgICAgICAgICAgICAgJ1tEZWZpbmVzXVxuICBJTkZfVkVSU0lPTiA9IDB4MDAwMTAwMUJcbicKICAgICAgICAgICAgICAgIGYnICBCQVNFX05BTUUgPSB7bW9kdWxlfVxuICBGSUxFX0dVSUQgPSB7Z3VpZH1cbicKICAgICAgICAgICAgICAgIGYnICBNT0RVTEVfVFlQRSA9IHt0eXBlc1tlbnRyeVsiU3VidHlwZSJdXX1cbiAgVkVSU0lPTl9TVFJJTkcgPSAxLjBcblxuJwogICAgICAgICAgICAgICAgZidbQmluYXJpZXMuQUFSQ0g2NF1cbiAge2JpbmFyeV90eXBlfXx7bW9kdWxlfS5lZml8KlxuJykKICAgICAgICBpZiBkZXBleCBpcyBub3QgTm9uZToKICAgICAgICAgICAgcHV0KGRlc3RpbmF0aW9uIC8gZid7bW9kdWxlfS5kZXBleCcsIGRlcGV4KQogICAgICAgICAgICB0ZXh0ICs9IGYnICBEWEVfREVQRVh8e21vZHVsZX0uZGVwZXh8KlxuJwogICAgICAgIHB1dChkZXN0aW5hdGlvbiAvIGYne21vZHVsZX0uaW5mJywgdGV4dC5lbmNvZGUoKSkKICAgICAgICBtb2R1bGVzLmFwcGVuZCh7J3VpJzogdWksICdndWlkJzogZ3VpZCwgJ21vZHVsZV90eXBlJzogdHlwZXNbZW50cnlbJ1N1YnR5cGUnXV0sCiAgICAgICAgICAgICAgICAgICAgICAgICdpbmYnOiBzdHIocmVsYXRpdmUgLyBmJ3ttb2R1bGV9LmluZicpLAogICAgICAgICAgICAgICAgICAgICAgICAnc2hhMjU2JzogaGFzaGxpYi5zaGEyNTYoY29kZSkuaGV4ZGlnZXN0KCksCiAgICAgICAgICAgICAgICAgICAgICAgICdkZXBleF9zaGEyNTYnOiBoYXNobGliLnNoYTI1NihkZXBleCkuaGV4ZGlnZXN0KCkgaWYgZGVwZXggaXMgbm90IE5vbmUgZWxzZSBOb25lfSkKICAgIGVsaWYgZW50cnkuZ2V0KCdTdWJ0eXBlJykgPT0gJ0ZyZWVmb3JtJyBhbmQgJ1JhdycgaW4gc2VjdGlvbnM6CiAgICAgICAgcmVsYXRpdmUgPSBQYXRoKHVpLnJlcGxhY2UoJ1xcJywgJy8nKS5yZXBsYWNlKCcgJywgJ18nKSkKICAgICAgICBpZiByZWxhdGl2ZS5pc19hYnNvbHV0ZSgpIG9yICcuLicgaW4gcmVsYXRpdmUucGFydHM6CiAgICAgICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoJ1VuZXhwZWN0ZWQgcmF3IGZpbGVuYW1lJykKICAgICAgICBwdXQob3V0cHV0IC8gJ1Jhd0ZpbGVzJyAvIHJlbGF0aXZlLCBzZWN0aW9uc1snUmF3J10pCiAgICAgICAgcmF3X2ZpbGVzLmFwcGVuZCh7J2ZpbGUnOiBzdHIocmVsYXRpdmUpLCAnZ3VpZCc6IGd1aWQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgJ3NoYTI1Nic6IGhhc2hsaWIuc2hhMjU2KHNlY3Rpb25zWydSYXcnXSkuaGV4ZGlnZXN0KCl9KQptYW5pZmVzdCA9IHsnc291cmNlX3NoYTI1Nic6IHJlY29yZFsnc2hhMjU2J10sICdzb3VyY2VfdmVyc2lvbic6ICdPUzMuMC4zMDUuMC5XTlhNSVhNJywKICAgICAgICAgICAgJ21vZHVsZXMnOiBtb2R1bGVzLCAncmF3X2ZpbGVzJzogcmF3X2ZpbGVzLCAnaGFyZHdhcmVfYm9vdF9kZW1vbnN0cmF0ZWQnOiBGYWxzZX0KKG91dHB1dCAvICdtYW5pZmVzdC5qc29uJykud3JpdGVfdGV4dChqc29uLmR1bXBzKG1hbmlmZXN0LCBpbmRlbnQ9MikgKyAnXG4nKQpzdG9ja19jb25maWcgPSBvdXRwdXQgLyAnUmF3RmlsZXMvdWVmaXBsYXQuY2ZnJwppZiBzdG9ja19jb25maWcuZXhpc3RzKCk6CiAgICBzaHV0aWwuY29weWZpbGUoc3RvY2tfY29uZmlnLCBmaXJtd2FyZSAvICd1ZWZpcGxhdC5jZmcnKQojIEVESyBJSSBtZXRhZGF0YSBkb2VzIG5vdCBmb2xsb3cgYSBzeW1saW5rZWQgcGFja2FnZSBkaXJlY3Rvcnk6IHBsYWNlIHRoZSBnZW5lcmF0ZWQgdHJlZSBhcyBhIHJlYWwKIyBkaXJlY3RvcnkgaW4gdGhlIGZpcm13YXJlIGNoZWNrb3V0IChVTklYTlVfVUVGSTsgdGhlIHJlbGVhc2Ugc2V0cyBpdCBmb3IgaXRzIHNjcmlwdHMpLgp1ZWZpID0gUGF0aChvcy5lbnZpcm9uLmdldCgnVU5JWE5VX1VFRkknKSBvciBST09UIC8gJ3VlZmktc2hlbmcnKQpndWFyZF9oZWFkZXIgPSB1ZWZpIC8gJ1BsYXRmb3Jtcy9YaWFvbWkvc2hlbmdQa2cvSW5jbHVkZS9Cb290UmVzZXRDb3JlLmgnCmd1YXJkX2hlYWRlci5wYXJlbnQubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQpzb3VyY2VfaGVhZGVyID0gUk9PVCAvICdraXRzL3NoZW5nL0Jvb3RSZXNldENvcmUuaCcKaWYgbm90IHNvdXJjZV9oZWFkZXIuaXNfZmlsZSgpOgogICAgc291cmNlX2hlYWRlciA9IFJPT1QgLyAncGFja2FnZS9Cb290UmVzZXRDb3JlLmgnCnNodXRpbC5jb3B5ZmlsZShzb3VyY2VfaGVhZGVyLCBndWFyZF9oZWFkZXIpCmxpbmsgPSB1ZWZpIC8gJ0JpbmFyaWVzL3NoZW5nJwpnZW5lcmF0ZWQgPSAob3V0cHV0IC8gJ21hbmlmZXN0Lmpzb24nKQppZiBsaW5rLmlzX2RpcigpIGFuZCAobGluayAvICdtYW5pZmVzdC5qc29uJykuaXNfZmlsZSgpIGFuZCAobGluayAvICdtYW5pZmVzdC5qc29uJykucmVhZF9ieXRlcygpID09IGdlbmVyYXRlZC5yZWFkX2J5dGVzKCk6CiAgICBwcmludChmJ0JpbmFyaWVzL3NoZW5nIGFscmVhZHkgbWF0Y2hlcyB7b3V0cHV0fScpCmVsc2U6CiAgICBpZiBsaW5rLmlzX3N5bWxpbmsoKSBvciBsaW5rLmV4aXN0cygpOgogICAgICAgIHByaW50KGYne2xpbmt9IGhvbGRzIG9sZGVyIGNvbnRlbnQ7IHJlZ2VuZXJhdGluZycpCiAgICAgICAgc2h1dGlsLnJtdHJlZShsaW5rKQogICAgbGluay5wYXJlbnQubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQogICAgc2h1dGlsLmNvcHl0cmVlKG91dHB1dCwgbGluaywgc3ltbGlua3M9VHJ1ZSkKICAgIHByaW50KGYnQmluYXJpZXMvc2hlbmcgPC0ge291dHB1dH0nKQpwcmludChmJ0JpbmFyaWVzL3NoZW5nIDwtIHtvdXRwdXR9JykKcHJpbnQoZid7bGVuKG1vZHVsZXMpfSBBQXJjaDY0IG1vZHVsZXM7IHtsZW4ocmF3X2ZpbGVzKX0gcmF3IGZpbGVzOyBvcmlnaW5hbCBERVBFWCBwcmVzZXJ2ZWQnKQo=
+#!/usr/bin/env python3
+"""Extract genuine sheng binary modules and generate local EDK II INF wrappers."""
+import hashlib
+import io
+import json
+import os
+from pathlib import Path
+import re
+import shutil
+import struct
+import subprocess
+
+ROOT = Path(__file__).resolve().parents[1]
+firmware = ROOT / '.cache/firmware/sheng'
+inputs = json.loads((firmware / 'porting-inputs.json').read_text())
+record = next(entry for entry in inputs['selected'] if entry['file'] == 'uefi.elf')
+image = firmware / 'porting-inputs/uefi.elf'
+if hashlib.sha256(image.read_bytes()).hexdigest() != record['sha256']:
+    raise SystemExit('UEFI input differs from verified archive extraction')
+dump = image.with_name(image.name + '.dump')
+tool = ROOT / 'build/tools/uefiextract/uefiextract'
+if not dump.exists():
+    if not tool.is_file():
+        import hashlib
+        import urllib.request
+        import zipfile
+        URL = 'https://github.com/LongSoft/UEFITool/releases/download/A76/UEFIExtract_NE_A76_universal_mac.zip'
+        PINNED = 'f3c5ca9402df3c14b28242dcd04b527791a12c1c0bf3c1cbbb3d1a0445168ec5'
+        with urllib.request.urlopen(URL, timeout=60) as response:
+            blob = response.read()
+        if hashlib.sha256(blob).hexdigest() != PINNED:
+            raise SystemExit('UEFIExtract download differs from the pinned A76 build')
+        tool.parent.mkdir(parents=True, exist_ok=True)
+        with zipfile.ZipFile(io.BytesIO(blob)) as archive:
+            with tool.open('wb') as target:
+                shutil.copyfileobj(archive.open('UEFIExtract'), target)
+        tool.chmod(0o755)
+    subprocess.run([str(tool), str(image), 'all'], check=True)
+output = firmware / 'uefi-binaries'
+output.mkdir(exist_ok=True)
+modules = []
+raw_files = []
+types = {'DXE driver': 'DXE_DRIVER', 'UEFI application': 'UEFI_APPLICATION',
+         'DXE core': 'DXE_CORE', 'SEC core': 'SEC', 'PEI core': 'PEI_CORE',
+         'PEI module': 'PEIM', 'Combined SMM/DXE': 'DXE_SMM_DRIVER'}
+
+
+def fields(path):
+    result = {}
+    for line in path.read_text().splitlines():
+        if ': ' in line:
+            key, value = line.split(': ', 1)
+            result.setdefault(key, value)
+    return result
+
+
+def put(path, data):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    if path.exists() and path.read_bytes() != data:
+        raise ValueError(f'Conflicting extracted output: {path.relative_to(output)}')
+    path.write_bytes(data)
+
+
+for info in dump.rglob('info.txt'):
+    entry = fields(info)
+    if entry.get('Type') != 'File':
+        continue
+    guid = entry.get('File GUID')
+    if not guid:
+        continue
+    if entry.get('Subtype') not in types and entry.get('Subtype') != 'Freeform':
+        continue
+    ui = entry.get('Text', guid)
+    sections = {}
+    for child in info.parent.rglob('info.txt'):
+        section = fields(child)
+        if section.get('Type') != 'Section':
+            continue
+        kind = section.get('Subtype')
+        body = child.with_name('body.bin')
+        if body.exists() and kind in ('PE32 image', 'TE image', 'DXE dependency', 'Raw'):
+            if kind in sections:
+                raise ValueError(f'Duplicate section {kind} in {ui}')
+            sections[kind] = body.read_bytes()
+    code_type = next((kind for kind in ('PE32 image', 'TE image') if kind in sections), None)
+    if code_type:
+        if entry.get('Subtype') not in types:
+            continue
+        code = sections[code_type]
+        if code_type == 'PE32 image':
+            pe_offset = struct.unpack_from('<I', code, 0x3c)[0]
+            if code[pe_offset:pe_offset + 4] != b'PE\0\0':
+                raise ValueError(f'Invalid PE image: {ui}')
+            machine = struct.unpack_from('<H', code, pe_offset + 4)[0]
+        else:
+            machine = struct.unpack_from('<H', code, 2)[0]
+        if machine != 0xaa64:
+            raise ValueError(f'Non-AArch64 module: {ui}')
+        paths = re.findall(rb'[a-zA-Z/\\0-9_\-\.]*\.dll\b', code)
+        normalized = [path.decode().replace('\\', '/').split('/AARCH64/')[-1]
+                      for path in paths if b'/AARCH64/' in path.replace(b'\\', b'/')]
+        if normalized:
+            parts = normalized[0].split('/')
+            module = parts[-3]
+            relative = Path(*parts[:-3])
+        else:
+            module = ui.replace(' ', '_')
+            relative = Path(module)
+        if relative.is_absolute() or '..' in relative.parts or '/' in module or '\\' in module:
+            raise ValueError('Unexpected module build path')
+        destination = output / relative
+        put(destination / f'{module}.efi', code)
+        binary_type = 'PE32' if code_type == 'PE32 image' else 'TE'
+        depex = sections.get('DXE dependency')
+        text = ('# Generated from the verified sheng UEFI; vendor bytes stay outside Git.\n'
+                '[Defines]\n  INF_VERSION = 0x0001001B\n'
+                f'  BASE_NAME = {module}\n  FILE_GUID = {guid}\n'
+                f'  MODULE_TYPE = {types[entry["Subtype"]]}\n  VERSION_STRING = 1.0\n\n'
+                f'[Binaries.AARCH64]\n  {binary_type}|{module}.efi|*\n')
+        if depex is not None:
+            put(destination / f'{module}.depex', depex)
+            text += f'  DXE_DEPEX|{module}.depex|*\n'
+        put(destination / f'{module}.inf', text.encode())
+        modules.append({'ui': ui, 'guid': guid, 'module_type': types[entry['Subtype']],
+                        'inf': str(relative / f'{module}.inf'),
+                        'sha256': hashlib.sha256(code).hexdigest(),
+                        'depex_sha256': hashlib.sha256(depex).hexdigest() if depex is not None else None})
+    elif entry.get('Subtype') == 'Freeform' and 'Raw' in sections:
+        relative = Path(ui.replace('\\', '/').replace(' ', '_'))
+        if relative.is_absolute() or '..' in relative.parts:
+            raise ValueError('Unexpected raw filename')
+        put(output / 'RawFiles' / relative, sections['Raw'])
+        raw_files.append({'file': str(relative), 'guid': guid,
+                          'sha256': hashlib.sha256(sections['Raw']).hexdigest()})
+manifest = {'source_sha256': record['sha256'], 'source_version': 'OS3.0.305.0.WNXMIXM',
+            'modules': modules, 'raw_files': raw_files, 'hardware_boot_demonstrated': False}
+(output / 'manifest.json').write_text(json.dumps(manifest, indent=2) + '\n')
+stock_config = output / 'RawFiles/uefiplat.cfg'
+if stock_config.exists():
+    shutil.copyfile(stock_config, firmware / 'uefiplat.cfg')
+# EDK II metadata does not follow a symlinked package directory: place the generated tree as a real
+# directory in the firmware checkout (UNIXNU_UEFI; the release sets it for its scripts).
+uefi = Path(os.environ.get('UNIXNU_UEFI') or ROOT / 'uefi-sheng')
+guard_header = uefi / 'Platforms/Xiaomi/shengPkg/Include/BootResetCore.h'
+guard_header.parent.mkdir(parents=True, exist_ok=True)
+source_header = ROOT / 'kits/sheng/BootResetCore.h'
+if not source_header.is_file():
+    source_header = ROOT / 'package/BootResetCore.h'
+shutil.copyfile(source_header, guard_header)
+link = uefi / 'Binaries/sheng'
+generated = (output / 'manifest.json')
+if link.is_dir() and (link / 'manifest.json').is_file() and (link / 'manifest.json').read_bytes() == generated.read_bytes():
+    print(f'Binaries/sheng already matches {output}')
+else:
+    if link.is_symlink() or link.exists():
+        print(f'{link} holds older content; regenerating')
+        shutil.rmtree(link)
+    link.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copytree(output, link, symlinks=True)
+    print(f'Binaries/sheng <- {output}')
+print(f'Binaries/sheng <- {output}')
+print(f'{len(modules)} AArch64 modules; {len(raw_files)} raw files; original DEPEX preserved')

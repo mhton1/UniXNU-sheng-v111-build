@@ -1,1 +1,19 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKI2lmbmRlZiBTSEVOR19UT1VDSF9UUkFDRV9ICiNkZWZpbmUgU0hFTkdfVE9VQ0hfVFJBQ0VfSAojaW5jbHVkZSA8c3RkaW50Lmg+CgovLyBUUFIxIHJlY29yZHMgdXNlIG1pY3Jvc2Vjb25kcyBvbiB0aGUga2VybmVsIHVwdGltZSBjbG9jay4gRGlzcGxhY2VtZW50cwovLyBhcmUgcmVsYXRpdmUgdG8gdGhlIGNvbnRhY3QncyBmaXJzdCBzYW1wbGUgKDAuMSBwYW5lbCBweCwgWSBkb3duKS4KZW51bSB7IFRvdWNoVHJhY2VDYXBhY2l0eSA9IDE2Mzg0IH07CmVudW0geyBUb3VjaEJlZ2luID0gMSwgVG91Y2hFbmQgPSAyLCBUb3VjaEhlbGQgPSA0LCBUb3VjaFZpc2libGUgPSA4LCBUb3VjaFJlcG9ydCA9IDE2IH07CnN0cnVjdCB0b3VjaF90cmFjZV9yb3cgewogICAgdWludDY0X3QgaXJxX3VzLCByZWFkX3VzLCByZXBvcnRfdXM7CiAgICBpbnQzMl90IGhpZF9yZXN1bHQ7CiAgICB1aW50MTZfdCBjb3VudGVyOwogICAgdWludDhfdCBpZCwgZmxhZ3M7CiAgICBpbnQxNl90IHJhd19keCwgcmF3X2R5LCBvdXRfZHgsIG91dF9keTsKICAgIHVpbnQxNl90IHBlZXJfZGlzdGFuY2U7IC8vIG5lYXJlc3Qgb3RoZXIgb2JzZXJ2ZWQgY2VudHJvaWQsIENoZWJ5c2hldiBkaXN0YW5jZTsgVUlOVDE2X01BWCBpZiBub25lCiAgICB1aW50OF90IGNvdW50LCBvcmlnaW5fZWRnZXMsIG1pc3NfcmVhc29uLCBtZXJnZXMsIGhpZF9iZWdpbnMsIGhpZF9lZGdlX2JlZ2luczsKfTsKI2VuZGlmCg==
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+#ifndef SHENG_TOUCH_TRACE_H
+#define SHENG_TOUCH_TRACE_H
+#include <stdint.h>
+
+// TPR1 records use microseconds on the kernel uptime clock. Displacements
+// are relative to the contact's first sample (0.1 panel px, Y down).
+enum { TouchTraceCapacity = 16384 };
+enum { TouchBegin = 1, TouchEnd = 2, TouchHeld = 4, TouchVisible = 8, TouchReport = 16 };
+struct touch_trace_row {
+    uint64_t irq_us, read_us, report_us;
+    int32_t hid_result;
+    uint16_t counter;
+    uint8_t id, flags;
+    int16_t raw_dx, raw_dy, out_dx, out_dy;
+    uint16_t peer_distance; // nearest other observed centroid, Chebyshev distance; UINT16_MAX if none
+    uint8_t count, origin_edges, miss_reason, merges, hid_begins, hid_edge_begins;
+};
+#endif

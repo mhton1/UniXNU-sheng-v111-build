@@ -1,1 +1,51 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KLyogUXVhbGNvbW0gc2hhcmVkIG1lbW9yeSAoU01FTSk6IHRoZSBwYXJ0aXRpb24gdGFibGUgYXQgdGhlIGVuZCBvZiB0aGUgcmVnaW9uLCB0aGUgcHJpdmF0ZSBwYXJ0aXRpb25zIHR3byBwcm9jZXNzb3JzIHNoYXJlLCBhbmQgdGhlCiAqIGl0ZW1zIGluIHRoZW0gKHVuY2FjaGVkIG9uZXMgZ3Jvd2luZyB1cCBmcm9tIHRoZSBwYXJ0aXRpb24gaGVhZGVyLCBjYWNoZWQgb25lcyBkb3duIGZyb20gaXRzIGVuZCkuIEV2ZXJ5IGFjY2VzcyBpcyBhbiBhbGlnbmVkIDMyLWJpdAogKiBvbmUsIHNvIHRoZSBjb2RlIHdvcmtzIG9uIGEgZGV2aWNlIG1hcHBpbmcuIEFsbG9jYXRpb24gbXVzdCBydW4gd2l0aCB0aGUgaGFyZHdhcmUgbXV0ZXggaGVsZCAodGhlIGNhbGxlciB0YWtlcyBpdCk7IG5vdGhpbmcgaGVyZQogKiB3YWl0cy4gKi8KI2lmbmRlZiBRQ09NX1NNRU1fSAojZGVmaW5lIFFDT01fU01FTV9ICiNpbmNsdWRlIDxzdGRpbnQuaD4KI2lmZGVmIF9fY3BsdXNwbHVzCmV4dGVybiAiQyIgewojZW5kaWYKCiNkZWZpbmUgUUNPTV9TTUVNX0hPU1RfQVBQUyAwdQojZGVmaW5lIFFDT01fU01FTV9IT1NUX0dMT0JBTCAweGZmZmV1Cgp0eXBlZGVmIHN0cnVjdCB7CiAgICB2b2xhdGlsZSB1aW50OF90ICpiYXNlOwogICAgdWludDMyX3Qgc2l6ZTsKfSBRY29tU21lbTsKCnR5cGVkZWYgc3RydWN0IHsKICAgIHVpbnQzMl90IG9mZnNldCwgc2l6ZSwgY2FjaGVsaW5lOyAgLyogb2Zmc2V0IG9mIHRoZSBwYXJ0aXRpb24gaGVhZGVyIGZyb20gdGhlIFNNRU0gYmFzZSAqLwogICAgdWludDE2X3QgaG9zdDAsIGhvc3QxOwp9IFFjb21TbWVtUGFydGl0aW9uOwoKZW51bSB7CiAgICBRY29tU21lbU9rID0gMCwKICAgIFFjb21TbWVtTm9UYWJsZSA9IC0xLAogICAgUWNvbVNtZW1Ob1BhcnRpdGlvbiA9IC0yLAogICAgUWNvbVNtZW1CYWRQYXJ0aXRpb24gPSAtMywKICAgIFFjb21TbWVtQ29ycnVwdCA9IC00LAogICAgUWNvbVNtZW1FeGlzdHMgPSAtNSwKICAgIFFjb21TbWVtTm9TcGFjZSA9IC02LAogICAgUWNvbVNtZW1NaXNzaW5nID0gLTcsCn07CgovKiBUaGUgcGFydGl0aW9uIHNoYXJlZCBieSB0aGUgdHdvIGhvc3RzIChRQ09NX1NNRU1fSE9TVF9HTE9CQUwgdHdpY2UgZm9yIHRoZSBnbG9iYWwgb25lKS4gKi8KaW50IHFjb21fc21lbV9wYXJ0aXRpb24oY29uc3QgUWNvbVNtZW0gKnNtZW0sIHVpbnQxNl90IGhvc3QsIHVpbnQxNl90IHJlbW90ZSwgUWNvbVNtZW1QYXJ0aXRpb24gKm91dCk7Ci8qIE9mZnNldCBvZiB0aGUgaXRlbSdzIGRhdGEgZnJvbSB0aGUgU01FTSBiYXNlIGFuZCBpdHMgc2l6ZTsgUWNvbVNtZW1NaXNzaW5nIHdoZW4gdGhlIGl0ZW0gaXMgbm90IHRoZXJlLiAqLwppbnQgcWNvbV9zbWVtX2ZpbmQoY29uc3QgUWNvbVNtZW0gKnNtZW0sIGNvbnN0IFFjb21TbWVtUGFydGl0aW9uICpwYXJ0LCB1aW50MTZfdCBpdGVtLCB1aW50MzJfdCAqb2Zmc2V0LCB1aW50MzJfdCAqc2l6ZSk7Ci8qIEFsbG9jYXRlcyBhbiB1bmNhY2hlZCBpdGVtIG9mIHNpemUgYnl0ZXMgKHJvdW5kZWQgdXAgdG8gOCkuIFFjb21TbWVtRXhpc3RzIGlmIGl0IGlzIHRoZXJlIGFscmVhZHkgKG5vdCBhbiBlcnJvciBmb3IgY2FsbGVycyB0aGF0CiAqIG9ubHkgbmVlZCBpdCB0byBleGlzdCkuIEhhcmR3YXJlIG11dGV4IGhlbGQgYnkgdGhlIGNhbGxlci4gKi8KaW50IHFjb21fc21lbV9hbGxvYyhjb25zdCBRY29tU21lbSAqc21lbSwgY29uc3QgUWNvbVNtZW1QYXJ0aXRpb24gKnBhcnQsIHVpbnQxNl90IGl0ZW0sIHVpbnQzMl90IHNpemUpOwoKdWludDMyX3QgcWNvbV9zbWVtX3JlYWQzMihjb25zdCBRY29tU21lbSAqc21lbSwgdWludDMyX3Qgb2Zmc2V0KTsKdm9pZCBxY29tX3NtZW1fd3JpdGUzMihjb25zdCBRY29tU21lbSAqc21lbSwgdWludDMyX3Qgb2Zmc2V0LCB1aW50MzJfdCB2YWx1ZSk7CgojaWZkZWYgX19jcGx1c3BsdXMKfQojZW5kaWYKI2VuZGlmCg==
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+/* Qualcomm shared memory (SMEM): the partition table at the end of the region, the private partitions two processors share, and the
+ * items in them (uncached ones growing up from the partition header, cached ones down from its end). Every access is an aligned 32-bit
+ * one, so the code works on a device mapping. Allocation must run with the hardware mutex held (the caller takes it); nothing here
+ * waits. */
+#ifndef QCOM_SMEM_H
+#define QCOM_SMEM_H
+#include <stdint.h>
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+#define QCOM_SMEM_HOST_APPS 0u
+#define QCOM_SMEM_HOST_GLOBAL 0xfffeu
+
+typedef struct {
+    volatile uint8_t *base;
+    uint32_t size;
+} QcomSmem;
+
+typedef struct {
+    uint32_t offset, size, cacheline;  /* offset of the partition header from the SMEM base */
+    uint16_t host0, host1;
+} QcomSmemPartition;
+
+enum {
+    QcomSmemOk = 0,
+    QcomSmemNoTable = -1,
+    QcomSmemNoPartition = -2,
+    QcomSmemBadPartition = -3,
+    QcomSmemCorrupt = -4,
+    QcomSmemExists = -5,
+    QcomSmemNoSpace = -6,
+    QcomSmemMissing = -7,
+};
+
+/* The partition shared by the two hosts (QCOM_SMEM_HOST_GLOBAL twice for the global one). */
+int qcom_smem_partition(const QcomSmem *smem, uint16_t host, uint16_t remote, QcomSmemPartition *out);
+/* Offset of the item's data from the SMEM base and its size; QcomSmemMissing when the item is not there. */
+int qcom_smem_find(const QcomSmem *smem, const QcomSmemPartition *part, uint16_t item, uint32_t *offset, uint32_t *size);
+/* Allocates an uncached item of size bytes (rounded up to 8). QcomSmemExists if it is there already (not an error for callers that
+ * only need it to exist). Hardware mutex held by the caller. */
+int qcom_smem_alloc(const QcomSmem *smem, const QcomSmemPartition *part, uint16_t item, uint32_t size);
+
+uint32_t qcom_smem_read32(const QcomSmem *smem, uint32_t offset);
+void qcom_smem_write32(const QcomSmem *smem, uint32_t offset, uint32_t value);
+
+#ifdef __cplusplus
+}
+#endif
+#endif

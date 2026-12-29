@@ -1,1 +1,213 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gSG9zdCB0ZXN0cyBvZiB0aGUgQXBwbGU4MDIxMSBzY2FuIHN1cmZhY2Ugb2YgV2lmaU5ldC5jcHAgKHBhY2thZ2UvV2lmaVNjYW4uaCk6IHRoZSBjYXJkIGNhcGFiaWxpdHkgYml0bWFwIGFuZCB0aGUgbXVsdGlwbGUtU1NJRCBzY2FuCi8vIHJlcXVlc3QgKHR5cGUgODYpIGFzIElPODAyMTEgMjZDNTAzNXIncyBfX2dldFNjYW5EYXRhIGJ1aWxkcyBpdC4KI2luY2x1ZGUgPHN0ZGlvLmg+CiNpbmNsdWRlIDxzdGRsaWIuaD4KI2luY2x1ZGUgPHN0cmluZy5oPgojaW5jbHVkZSAiLi4vV2lmaVNjYW4uaCIKCnN0YXRpYyB1bnNpZ25lZCBjaGVja3M7CiNkZWZpbmUgQ0hFQ0soeCkgZG8ge2lmICghKHgpKSB7ZnByaW50ZihzdGRlcnIsICIlczolZDogJXNcbiIsIF9fRklMRV9fLCBfX0xJTkVfXywgI3gpOyBleGl0KDEpO30gKytjaGVja3M7fSB3aGlsZSAoMCkKCnN0YXRpYyBpbnQgaGFzX2JpdChjb25zdCB1aW50OF90IGNhcHNbU0hFTkdfV0lGSV9DQVBTX0JZVEVTXSwgdW5zaWduZWQgYml0KSB7cmV0dXJuIChjYXBzW2JpdCAvIDhdID4+IChiaXQgJSA4KSkgJiAxO30KCi8vIEFwcGxlODAyMTFTY2FuICgyNkM1MDM1cikgcmVmdXNlcyBhIHNjYW4gdGhhdCBuYW1lcyBuZXR3b3JrcyAoLTM5MDMsIGJlZm9yZSBhbnkgcmVxdWVzdCByZWFjaGVzIHRoZSBkcml2ZXIpIHVubGVzcyB0aGUgY2FjaGVkCi8vIGNhcGFiaWxpdHkgYnl0ZSAyIGhhcyBiaXQgNjogY2FwYWJpbGl0eSAyMi4gQSBzYXZlZCBuZXR3b3JrIGFpcnBvcnRkIGNvdW50cyBhcyBoaWRkZW4gaXMgb25seSBldmVyIGxvb2tlZCBmb3IgdGhhdCB3YXkuCnN0YXRpYyB2b2lkIGNhcHNfYWxsb3dfbmFtZWRfc2NhbnModm9pZCkKewogICAgdWludDhfdCBjYXBzW1NIRU5HX1dJRklfQ0FQU19CWVRFU107CiAgICBtZW1zZXQoY2FwcywgMHhlZSwgc2l6ZW9mIGNhcHMpOwogICAgc2hlbmdfd2lmaV9jYXBzX2ZpbGwoY2Fwcyk7CiAgICBDSEVDSyhoYXNfYml0KGNhcHMsIFNIRU5HX1dJRklfQ0FQX05BTUVEX1NDQU4pKTsKICAgIENIRUNLKGNhcHNbMl0gJiAweDQwKTsKICAgIC8vIHRoZSBzY2FuLWRvbmUgZXZlbnQgdGhlIGZyYW1ld29yayB3YWl0cyBmb3IgKGJ5dGUgNSBiaXQgNiksIHBsdXMgVEtJUCwgV1BBMSwgODAyLjExdyBNRlAgYW5kIFdQQTMtU0FFIChXRVAgYml0IDAgc3RheXMgb2ZmKQogICAgQ0hFQ0soaGFzX2JpdChjYXBzLCBTSEVOR19XSUZJX0NBUF9TQ0FOX0RPTkVfRVZFTlQpKTsKICAgIENIRUNLKGNhcHNbNV0gJiAweDQwKTsKICAgIENIRUNLKCFoYXNfYml0KGNhcHMsIDApKTsKICAgIENIRUNLKChjYXBzWzBdICYgMHgwMikgJiYgKGNhcHNbMV0gJiAweDIwKSAmJiAoY2Fwc1s2XSAmIDB4MDMpID09IDB4MDMgJiYgKGNhcHNbOV0gJiAweDE4KSA9PSAweDE4KTsKICAgIHN0YXRpYyBjb25zdCB1bnNpZ25lZCBleHBlY3RlZFtdID0gezEsIDIsIDMsIDYsIDksIDEwLCAxMywgMTQsIDE3LCAxOSwgMjIsIDQ2LCA0OCwgNDksIDc1LCA3Nn07CiAgICB1bnNpZ25lZCBzZXQgPSAwOwogICAgZm9yICh1bnNpZ25lZCBiID0gMDsgYiA8IFNIRU5HX1dJRklfQ0FQU19CWVRFUyAqIDg7ICsrYikgc2V0ICs9ICh1bnNpZ25lZCloYXNfYml0KGNhcHMsIGIpOwogICAgZm9yICh1bnNpZ25lZCBpID0gMDsgaSA8IHNpemVvZiBleHBlY3RlZCAvIHNpemVvZiBleHBlY3RlZFswXTsgKytpKSBDSEVDSyhoYXNfYml0KGNhcHMsIGV4cGVjdGVkW2ldKSk7CiAgICBDSEVDSyhzZXQgPT0gc2l6ZW9mIGV4cGVjdGVkIC8gc2l6ZW9mIGV4cGVjdGVkWzBdKTsKfQoKLy8gVGhlIHJlcXVlc3QgX19nZXRTY2FuRGF0YSBmaWxsczogMHg4IHRoZSBudW1iZXIgb2YgU1NJRCBlbnRyaWVzLCBvbmUgbW9yZSB0aGFuIHRoZSBuYW1lcyBnaXZlbiAodGhlIGxhc3QsIHplcm9lZCwgaXMgdGhlIHdpbGRjYXJkKTsKLy8gMHhjIHRoZSBlbnRyaWVzLCA0MCBieXRlcyBlYWNoIHt2ZXJzaW9uIDEsIGxlbmd0aCwgMzIgYnl0ZXN9OyAweDIwMCB0aGUgc2NhbiB0eXBlLgpzdGF0aWMgdm9pZCBwdXRfdTMyKHVpbnQ4X3QgKmF0LCB1aW50MzJfdCB2KSB7bWVtY3B5KGF0LCAmdiwgNCk7fQpzdGF0aWMgdm9pZCByZXF1ZXN0KHVpbnQ4X3QgKnJlcSwgY29uc3QgY2hhciAqY29uc3QgKm5hbWVzLCB1bnNpZ25lZCBjb3VudCwgaW50IHdpbGRjYXJkLCB1aW50MzJfdCBzY2FuX3R5cGUpCnsKICAgIG1lbXNldChyZXEsIDAsIFNIRU5HX1dJRklfU0NBTl9NVUxUSVBMRV9CWVRFUyk7CiAgICBwdXRfdTMyKHJlcSArIDAsIDEpOwogICAgZm9yICh1bnNpZ25lZCBpID0gMDsgaSA8IGNvdW50OyArK2kpIHsKICAgICAgICB1aW50OF90ICplbnRyeSA9IHJlcSArIFNIRU5HX1dJRklfU0NBTl9TU0lEUyArIGkgKiBTSEVOR19XSUZJX1NDQU5fU1NJRF9FTlRSWTsKICAgICAgICBwdXRfdTMyKGVudHJ5LCAxKTsKICAgICAgICBwdXRfdTMyKGVudHJ5ICsgNCwgKHVpbnQzMl90KXN0cmxlbihuYW1lc1tpXSkpOwogICAgICAgIG1lbWNweShlbnRyeSArIDgsIG5hbWVzW2ldLCBzdHJsZW4obmFtZXNbaV0pKTsKICAgIH0KICAgIHB1dF91MzIocmVxICsgU0hFTkdfV0lGSV9TQ0FOX1NTSURfQ09VTlQsIGNvdW50ICsgKHdpbGRjYXJkID8gMXUgOiAwdSkpOwogICAgcHV0X3UzMihyZXEgKyBTSEVOR19XSUZJX1NDQU5fVFlQRSwgc2Nhbl90eXBlKTsKfQoKc3RhdGljIHZvaWQgbmFtZWRfd2l0aF93aWxkY2FyZF9pc19icm9hZGNhc3Qodm9pZCkKewogICAgc3RhdGljIHVpbnQ4X3QgcmVxW1NIRU5HX1dJRklfU0NBTl9NVUxUSVBMRV9CWVRFU107CiAgICBzdGF0aWMgY29uc3QgY2hhciAqY29uc3QgbmFtZXNbXSA9IHsiZmlyc3QtbmV0d29yayIsICJzZWNvbmQifTsKICAgIHJlcXVlc3QocmVxLCBuYW1lcywgMiwgMSwgMSk7CiAgICBzdHJ1Y3Qgc2hlbmdfd2lmaV9zY2FuX211bHRpcGxlIHM7CiAgICBDSEVDSyhzaGVuZ193aWZpX3NjYW5fbXVsdGlwbGVfcGFyc2UocmVxLCBzaXplb2YgcmVxLCAmcykgPT0gMCk7CiAgICBDSEVDSyhzLm5hbWVkID09IDIgJiYgcy53aWxkY2FyZCA9PSAxICYmIHMuc2Nhbl90eXBlID09IDEpOwogICAgQ0hFQ0socy5sZW5ndGhbMF0gPT0gMTMgJiYgIW1lbWNtcChzLnNzaWRbMF0sICJmaXJzdC1uZXR3b3JrIiwgMTMpKTsKICAgIENIRUNLKHMubGVuZ3RoWzFdID09IDYgJiYgIW1lbWNtcChzLnNzaWRbMV0sICJzZWNvbmQiLCA2KSk7CiAgICAvLyB0aGUgcmFkaW8gcHJvYmVzIGZvciBldmVyeSBuZXR3b3JrOiBhIG5ldHdvcmsgdGhhdCBicm9hZGNhc3RzIGFuc3dlcnMgd2hhdGV2ZXIgbmFtZXMgd2VyZSBhc2tlZCBmb3IKICAgIGNvbnN0IHVpbnQ4X3QgKnNzaWQgPSAoY29uc3QgdWludDhfdCAqKSJ4IjsgdWludDMyX3QgbGVuZ3RoID0gOTk7CiAgICBzaGVuZ193aWZpX3NjYW5fbXVsdGlwbGVfdGFyZ2V0KCZzLCAmc3NpZCwgJmxlbmd0aCk7CiAgICBDSEVDSyhzc2lkID09IE5VTEwgJiYgbGVuZ3RoID09IDApOwp9CgpzdGF0aWMgdm9pZCBvbmVfbmFtZV93aXRob3V0X3dpbGRjYXJkX2lzX2RpcmVjdGVkKHZvaWQpCnsKICAgIHN0YXRpYyB1aW50OF90IHJlcVtTSEVOR19XSUZJX1NDQU5fTVVMVElQTEVfQllURVNdOwogICAgc3RhdGljIGNvbnN0IGNoYXIgKmNvbnN0IG5hbWVzW10gPSB7ImhpZGRlbi1vbmx5In07CiAgICByZXF1ZXN0KHJlcSwgbmFtZXMsIDEsIDAsIDEpOwogICAgc3RydWN0IHNoZW5nX3dpZmlfc2Nhbl9tdWx0aXBsZSBzOwogICAgQ0hFQ0soc2hlbmdfd2lmaV9zY2FuX211bHRpcGxlX3BhcnNlKHJlcSwgc2l6ZW9mIHJlcSwgJnMpID09IDApOwogICAgQ0hFQ0socy5uYW1lZCA9PSAxICYmIHMud2lsZGNhcmQgPT0gMCk7CiAgICBjb25zdCB1aW50OF90ICpzc2lkID0gTlVMTDsgdWludDMyX3QgbGVuZ3RoID0gMDsKICAgIHNoZW5nX3dpZmlfc2Nhbl9tdWx0aXBsZV90YXJnZXQoJnMsICZzc2lkLCAmbGVuZ3RoKTsKICAgIENIRUNLKGxlbmd0aCA9PSAxMSAmJiBzc2lkID09IHMuc3NpZFswXSk7Cn0KCnN0YXRpYyB2b2lkIGNhY2hlZF90eXBlX2lzX2tlcHQodm9pZCkKewogICAgc3RhdGljIHVpbnQ4X3QgcmVxW1NIRU5HX1dJRklfU0NBTl9NVUxUSVBMRV9CWVRFU107CiAgICBzdGF0aWMgY29uc3QgY2hhciAqY29uc3QgbmFtZXNbXSA9IHsiYSJ9OwogICAgcmVxdWVzdChyZXEsIG5hbWVzLCAxLCAxLCBTSEVOR19XSUZJX1NDQU5fVFlQRV9DQUNIRUQpOwogICAgc3RydWN0IHNoZW5nX3dpZmlfc2Nhbl9tdWx0aXBsZSBzOwogICAgQ0hFQ0soc2hlbmdfd2lmaV9zY2FuX211bHRpcGxlX3BhcnNlKHJlcSwgc2l6ZW9mIHJlcSwgJnMpID09IDApOwogICAgQ0hFQ0socy5zY2FuX3R5cGUgPT0gU0hFTkdfV0lGSV9TQ0FOX1RZUEVfQ0FDSEVEKTsKfQoKc3RhdGljIHZvaWQgbWFsZm9ybWVkX3JlcXVlc3RzX2FyZV9yZWZ1c2VkKHZvaWQpCnsKICAgIHN0YXRpYyB1aW50OF90IHJlcVtTSEVOR19XSUZJX1NDQU5fTVVMVElQTEVfQllURVNdOwogICAgc3RhdGljIGNvbnN0IGNoYXIgKmNvbnN0IG5hbWVzW10gPSB7ImEiLCAiYiJ9OwogICAgc3RydWN0IHNoZW5nX3dpZmlfc2Nhbl9tdWx0aXBsZSBzOwogICAgcmVxdWVzdChyZXEsIG5hbWVzLCAyLCAxLCAxKTsKICAgIC8vIHRvbyBzaG9ydCB0byBob2xkIHRoZSBzY2FuIHR5cGUKICAgIENIRUNLKHNoZW5nX3dpZmlfc2Nhbl9tdWx0aXBsZV9wYXJzZShyZXEsIFNIRU5HX1dJRklfU0NBTl9UWVBFICsgMywgJnMpICE9IDApOwogICAgQ0hFQ0soc2hlbmdfd2lmaV9zY2FuX211bHRpcGxlX3BhcnNlKE5VTEwsIHNpemVvZiByZXEsICZzKSAhPSAwKTsKICAgIC8vIG1vcmUgZW50cmllcyB0aGFuIHRoZSA5IG5hbWVzIGFuZCB0aGUgd2lsZGNhcmQgdGhlIGZyYW1ld29yayBzZW5kcwogICAgcHV0X3UzMihyZXEgKyBTSEVOR19XSUZJX1NDQU5fU1NJRF9DT1VOVCwgU0hFTkdfV0lGSV9TQ0FOX1NTSURfTUFYICsgMSk7CiAgICBDSEVDSyhzaGVuZ193aWZpX3NjYW5fbXVsdGlwbGVfcGFyc2UocmVxLCBzaXplb2YgcmVxLCAmcykgIT0gMCk7CiAgICAvLyBhIG5hbWUgbG9uZ2VyIHRoYW4gMzIgYnl0ZXMKICAgIHJlcXVlc3QocmVxLCBuYW1lcywgMiwgMSwgMSk7CiAgICBwdXRfdTMyKHJlcSArIFNIRU5HX1dJRklfU0NBTl9TU0lEUyArIDQsIDMzKTsKICAgIENIRUNLKHNoZW5nX3dpZmlfc2Nhbl9tdWx0aXBsZV9wYXJzZShyZXEsIHNpemVvZiByZXEsICZzKSAhPSAwKTsKICAgIC8vIG5vIGVudHJpZXMgYXQgYWxsOiBhIGJyb2FkY2FzdCBzY2FuCiAgICByZXF1ZXN0KHJlcSwgbmFtZXMsIDAsIDAsIDEpOwogICAgQ0hFQ0soc2hlbmdfd2lmaV9zY2FuX211bHRpcGxlX3BhcnNlKHJlcSwgc2l6ZW9mIHJlcSwgJnMpID09IDApOwogICAgQ0hFQ0socy5uYW1lZCA9PSAwICYmIHMud2lsZGNhcmQgPT0gMCk7CiAgICBjb25zdCB1aW50OF90ICpzc2lkID0gKGNvbnN0IHVpbnQ4X3QgKikieCI7IHVpbnQzMl90IGxlbmd0aCA9IDU7CiAgICBzaGVuZ193aWZpX3NjYW5fbXVsdGlwbGVfdGFyZ2V0KCZzLCAmc3NpZCwgJmxlbmd0aCk7CiAgICBDSEVDSyhzc2lkID09IE5VTEwgJiYgbGVuZ3RoID09IDApOwp9CgovLyBUaGUgY2hhbm5lbHMgaW4gYSByZXF1ZXN0OiB7dmVyc2lvbiwgY2hhbm5lbCwgZmxhZ3N9IGF0IDEyIGJ5dGVzIGVhY2g7IGZsYWdzIDB4OCAyLjQgR0h6LCAweDEwIDUgR0h6IChXaWZpTmV0LmNwcCBmaWxsX2NoYW5uZWwpLgpzdGF0aWMgdm9pZCBwdXRfY2hhbm5lbHModWludDhfdCAqcmVxLCB1aW50MzJfdCBjb3VudF9hdCwgdWludDMyX3QgbGlzdF9hdCwgY29uc3QgdWludDMyX3QgKCpjaClbMl0sIHVuc2lnbmVkIG4pCnsKICAgIHB1dF91MzIocmVxICsgY291bnRfYXQsIG4pOwogICAgZm9yICh1bnNpZ25lZCBpID0gMDsgaSA8IG47ICsraSkgewogICAgICAgIHB1dF91MzIocmVxICsgbGlzdF9hdCArIGkgKiAxMiwgMSk7CiAgICAgICAgcHV0X3UzMihyZXEgKyBsaXN0X2F0ICsgaSAqIDEyICsgNCwgY2hbaV1bMF0pOwogICAgICAgIHB1dF91MzIocmVxICsgbGlzdF9hdCArIGkgKiAxMiArIDgsIDB4MiB8IGNoW2ldWzFdKTsKICAgIH0KfQoKLy8gYWlycG9ydGQncyBhdXRvLWpvaW4gc2NhbjogdHdvIGNoYW5uZWxzLiBTY2FubmluZyBldmVyeSBiYW5kIGluc3RlYWQgdG9vayBhYm91dCAxNiBzLCBwYXN0IHRoZSAxMiBzIHRoZSBzY2FuIGlzIHdhaXRlZCBmb3IuCnN0YXRpYyB2b2lkIG5hbWVkX3NjYW5fY2hhbm5lbHNfYmVjb21lX2ZyZXF1ZW5jaWVzKHZvaWQpCnsKICAgIHN0YXRpYyB1aW50OF90IHJlcVtTSEVOR19XSUZJX1NDQU5fTVVMVElQTEVfQllURVNdOwogICAgc3RhdGljIGNvbnN0IGNoYXIgKmNvbnN0IG5hbWVzW10gPSB7ImEiLCAiYiJ9OwogICAgcmVxdWVzdChyZXEsIG5hbWVzLCAyLCAxLCAxKTsKICAgIHN0YXRpYyBjb25zdCB1aW50MzJfdCB0d29bXVsyXSA9IHt7MzYsIDB4MTB9LCB7NiwgMHg4fX07CiAgICBwdXRfY2hhbm5lbHMocmVxLCBTSEVOR19XSUZJX1NDQU5fTVVMVElQTEVfQ0hBTk5FTF9DT1VOVCwgU0hFTkdfV0lGSV9TQ0FOX01VTFRJUExFX0NIQU5ORUxTLCB0d28sIDIpOwogICAgdWludDMyX3QgbWh6W1NIRU5HX1dJRklfU0NBTl9GUkVRVUVOQ0lFU107CiAgICBDSEVDSyhzaGVuZ193aWZpX3NjYW5fZnJlcXVlbmNpZXMocmVxLCBzaXplb2YgcmVxLCBTSEVOR19XSUZJX1NDQU5fTVVMVElQTEVfQ0hBTk5FTF9DT1VOVCwgU0hFTkdfV0lGSV9TQ0FOX01VTFRJUExFX0NIQU5ORUxTLCBtaHopID09IDIpOwogICAgQ0hFQ0sobWh6WzBdID09IDUxODAgJiYgbWh6WzFdID09IDI0MzcpOwp9CgpzdGF0aWMgdm9pZCBzaW5nbGVfc2Nhbl9jaGFubmVsc19iZWNvbWVfZnJlcXVlbmNpZXModm9pZCkKewogICAgc3RhdGljIHVpbnQ4X3QgcmVxWzB4ODAgKyAoU0hFTkdfV0lGSV9TQ0FOX0NIQU5ORUxTX1JFQUQgKyAyKSAqIDEyXTsKICAgIG1lbXNldChyZXEsIDAsIHNpemVvZiByZXEpOwogICAgc3RhdGljIGNvbnN0IHVpbnQzMl90IG5pbmVbXVsyXSA9IHt7MzYsIDB4MTB9LCB7NDAsIDB4MTB9LCB7NDQsIDB4MTB9LCB7NDgsIDB4MTB9LCB7MTQ5LCAweDEwfSwgezE1MywgMHgxMH0sIHsxNTcsIDB4MTB9LCB7MTYxLCAweDEwfSwgezE2NSwgMHgxMH19OwogICAgcHV0X2NoYW5uZWxzKHJlcSwgU0hFTkdfV0lGSV9TQ0FOX09ORV9DSEFOTkVMX0NPVU5ULCBTSEVOR19XSUZJX1NDQU5fT05FX0NIQU5ORUxTLCBuaW5lLCA5KTsKICAgIHVpbnQzMl90IG1oeltTSEVOR19XSUZJX1NDQU5fRlJFUVVFTkNJRVNdOwogICAgQ0hFQ0soc2hlbmdfd2lmaV9zY2FuX2ZyZXF1ZW5jaWVzKHJlcSwgc2l6ZW9mIHJlcSwgU0hFTkdfV0lGSV9TQ0FOX09ORV9DSEFOTkVMX0NPVU5ULCBTSEVOR19XSUZJX1NDQU5fT05FX0NIQU5ORUxTLCBtaHopID09IDkpOwogICAgQ0hFQ0sobWh6WzBdID09IDUxODAgJiYgbWh6WzRdID09IDU3NDUgJiYgbWh6WzhdID09IDU4MjUpOwogICAgc3RhdGljIGNvbnN0IHVpbnQzMl90IGVkZ2VbXVsyXSA9IHt7MSwgMHg4fSwgezEzLCAweDh9LCB7MTQsIDB4OH19OwogICAgcHV0X2NoYW5uZWxzKHJlcSwgU0hFTkdfV0lGSV9TQ0FOX09ORV9DSEFOTkVMX0NPVU5ULCBTSEVOR19XSUZJX1NDQU5fT05FX0NIQU5ORUxTLCBlZGdlLCAzKTsKICAgIENIRUNLKHNoZW5nX3dpZmlfc2Nhbl9mcmVxdWVuY2llcyhyZXEsIHNpemVvZiByZXEsIFNIRU5HX1dJRklfU0NBTl9PTkVfQ0hBTk5FTF9DT1VOVCwgU0hFTkdfV0lGSV9TQ0FOX09ORV9DSEFOTkVMUywgbWh6KSA9PSAzKTsKICAgIENIRUNLKG1oelswXSA9PSAyNDEyICYmIG1oelsxXSA9PSAyNDcyICYmIG1oelsyXSA9PSAyNDg0KTsKICAgIC8vIEZ1bGwgNDItY2hhbm5lbCAyLjQrNSBHSHogc3dlZXAgKD4zMiwgPD02NCkgbWl4ZWQgd2l0aCA1MCA2IEdIeiBlbnRyaWVzICg5MiA8PSAxMjgpIGtlZXBzIGFsbCA0MiAyLjQvNSBHSHogY2hhbm5lbHMuCiAgICB1aW50MzJfdCBkdWFsX2FuZF9zaXhbOTJdWzJdOwogICAgZm9yICh1bnNpZ25lZCBpID0gMDsgaSA8IDE0OyArK2kpIHtkdWFsX2FuZF9zaXhbaV1bMF0gPSAxICsgaTsgZHVhbF9hbmRfc2l4W2ldWzFdID0gMHg4O30KICAgIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCAyODsgKytpKSB7ZHVhbF9hbmRfc2l4WzE0ICsgaV1bMF0gPSAzNiArIDQgKiBpOyBkdWFsX2FuZF9zaXhbMTQgKyBpXVsxXSA9IDB4MTA7fQogICAgZm9yICh1bnNpZ25lZCBpID0gMDsgaSA8IDUwOyArK2kpIHtkdWFsX2FuZF9zaXhbNDIgKyBpXVswXSA9IDEgKyA0ICogaTsgZHVhbF9hbmRfc2l4WzQyICsgaV1bMV0gPSAweDIwMDA7fQogICAgcHV0X2NoYW5uZWxzKHJlcSwgU0hFTkdfV0lGSV9TQ0FOX09ORV9DSEFOTkVMX0NPVU5ULCBTSEVOR19XSUZJX1NDQU5fT05FX0NIQU5ORUxTLCAoY29uc3QgdWludDMyX3QgKCopWzJdKWR1YWxfYW5kX3NpeCwgOTIpOwogICAgQ0hFQ0soc2hlbmdfd2lmaV9zY2FuX2ZyZXF1ZW5jaWVzKHJlcSwgc2l6ZW9mIHJlcSwgU0hFTkdfV0lGSV9TQ0FOX09ORV9DSEFOTkVMX0NPVU5ULCBTSEVOR19XSUZJX1NDQU5fT05FX0NIQU5ORUxTLCBtaHopID09IDQyKTsKICAgIENIRUNLKG1oelswXSA9PSAyNDEyICYmIG1oelsxM10gPT0gMjQ4NCAmJiBtaHpbMTRdID09IDUxODAgJiYgbWh6WzQxXSA9PSA1NzIwKTsKfQoKLy8gUmVwZWF0ZWQgY2hhbm5lbHMgb25jZTsgYSBiYW5kIHRoaXMgZHJpdmVyIGRvZXMgbm90IHJlcG9ydCAoNiBHSHopIGxlZnQgb3V0OyBub25lIGxlZnQsIG9yIGEgbGlzdCB0aGF0IGRvZXMgbm90IGZpdCwgaXMgZXZlcnkgYmFuZC4Kc3RhdGljIHZvaWQgY2hhbm5lbF9saXN0c19hcmVfY2xlYW5lZCh2b2lkKQp7CiAgICBzdGF0aWMgdWludDhfdCByZXFbMHg4MCArIChTSEVOR19XSUZJX1NDQU5fQ0hBTk5FTFNfUkVBRCArIDIpICogMTJdOwogICAgdWludDMyX3QgbWh6W1NIRU5HX1dJRklfU0NBTl9GUkVRVUVOQ0lFU107CiAgICBtZW1zZXQocmVxLCAwLCBzaXplb2YgcmVxKTsKICAgIHN0YXRpYyBjb25zdCB1aW50MzJfdCByZXBlYXRlZFtdWzJdID0ge3s2LCAweDh9LCB7NiwgMHg4fSwgezM2LCAweDEwfSwgezM3LCAweDIwMDB9fTsKICAgIHB1dF9jaGFubmVscyhyZXEsIFNIRU5HX1dJRklfU0NBTl9PTkVfQ0hBTk5FTF9DT1VOVCwgU0hFTkdfV0lGSV9TQ0FOX09ORV9DSEFOTkVMUywgcmVwZWF0ZWQsIDQpOwogICAgQ0hFQ0soc2hlbmdfd2lmaV9zY2FuX2ZyZXF1ZW5jaWVzKHJlcSwgc2l6ZW9mIHJlcSwgU0hFTkdfV0lGSV9TQ0FOX09ORV9DSEFOTkVMX0NPVU5ULCBTSEVOR19XSUZJX1NDQU5fT05FX0NIQU5ORUxTLCBtaHopID09IDIpOwogICAgQ0hFQ0sobWh6WzBdID09IDI0MzcgJiYgbWh6WzFdID09IDUxODApOwogICAgLy8gMzggY2hhbm5lbHMgKDEzeCAyLjQgR0h6ICsgMjV4IDUgR0h6IGluY2x1ZGluZyBVTklJLTMgMTQ5LTE2NSkgbXVzdCBmaXQgd2l0aG91dCBmYWxsaW5nIGJhY2sgdG8gMAogICAgc3RhdGljIGNvbnN0IHVpbnQzMl90IGZ1bGwzOFszOF1bMl0gPSB7CiAgICAgICAgezEsMHg4fSx7MiwweDh9LHszLDB4OH0sezQsMHg4fSx7NSwweDh9LHs2LDB4OH0sezcsMHg4fSx7OCwweDh9LHs5LDB4OH0sezEwLDB4OH0sezExLDB4OH0sezEyLDB4OH0sezEzLDB4OH0sCiAgICAgICAgezM2LDB4MTB9LHs0MCwweDEwfSx7NDQsMHgxMH0sezQ4LDB4MTB9LHs1MiwweDEwfSx7NTYsMHgxMH0sezYwLDB4MTB9LHs2NCwweDEwfSwKICAgICAgICB7MTAwLDB4MTB9LHsxMDQsMHgxMH0sezEwOCwweDEwfSx7MTEyLDB4MTB9LHsxMTYsMHgxMH0sezEyMCwweDEwfSx7MTI0LDB4MTB9LHsxMjgsMHgxMH0sezEzMiwweDEwfSx7MTM2LDB4MTB9LHsxNDAsMHgxMH0sezE0NCwweDEwfSwKICAgICAgICB7MTQ5LDB4MTB9LHsxNTMsMHgxMH0sezE1NywweDEwfSx7MTYxLDB4MTB9LHsxNjUsMHgxMH0KICAgIH07CiAgICBwdXRfY2hhbm5lbHMocmVxLCBTSEVOR19XSUZJX1NDQU5fT05FX0NIQU5ORUxfQ09VTlQsIFNIRU5HX1dJRklfU0NBTl9PTkVfQ0hBTk5FTFMsIGZ1bGwzOCwgMzgpOwogICAgQ0hFQ0soc2hlbmdfd2lmaV9zY2FuX2ZyZXF1ZW5jaWVzKHJlcSwgc2l6ZW9mIHJlcSwgU0hFTkdfV0lGSV9TQ0FOX09ORV9DSEFOTkVMX0NPVU5ULCBTSEVOR19XSUZJX1NDQU5fT05FX0NIQU5ORUxTLCBtaHopID09IDM4KTsKICAgIENIRUNLKG1oelszM10gPT0gNTc0NSAmJiBtaHpbMzddID09IDU4MjUpOwogICAgc3RhdGljIGNvbnN0IHVpbnQzMl90IHNpeFtdWzJdID0ge3szNywgMHgyMDAwfX07CiAgICBwdXRfY2hhbm5lbHMocmVxLCBTSEVOR19XSUZJX1NDQU5fT05FX0NIQU5ORUxfQ09VTlQsIFNIRU5HX1dJRklfU0NBTl9PTkVfQ0hBTk5FTFMsIHNpeCwgMSk7CiAgICBDSEVDSyhzaGVuZ193aWZpX3NjYW5fZnJlcXVlbmNpZXMocmVxLCBzaXplb2YgcmVxLCBTSEVOR19XSUZJX1NDQU5fT05FX0NIQU5ORUxfQ09VTlQsIFNIRU5HX1dJRklfU0NBTl9PTkVfQ0hBTk5FTFMsIG1oeikgPT0gMCk7CiAgICBwdXRfdTMyKHJlcSArIFNIRU5HX1dJRklfU0NBTl9PTkVfQ0hBTk5FTF9DT1VOVCwgMCk7CiAgICBDSEVDSyhzaGVuZ193aWZpX3NjYW5fZnJlcXVlbmNpZXMocmVxLCBzaXplb2YgcmVxLCBTSEVOR19XSUZJX1NDQU5fT05FX0NIQU5ORUxfQ09VTlQsIFNIRU5HX1dJRklfU0NBTl9PTkVfQ0hBTk5FTFMsIG1oeikgPT0gMCk7CiAgICAvLyBtb3JlIGVudHJpZXMgdGhhbiBhcmUgcmVhZCwgYSBsaXN0IHBhc3QgdGhlIGJ5dGVzIGNvcGllZCwgbW9yZSBkaXN0aW5jdCBjaGFubmVscyB0aGFuIHRoZSBrZXJuZWwgdGFrZXMKICAgIHB1dF91MzIocmVxICsgU0hFTkdfV0lGSV9TQ0FOX09ORV9DSEFOTkVMX0NPVU5ULCBTSEVOR19XSUZJX1NDQU5fQ0hBTk5FTFNfUkVBRCArIDEpOwogICAgQ0hFQ0soc2hlbmdfd2lmaV9zY2FuX2ZyZXF1ZW5jaWVzKHJlcSwgc2l6ZW9mIHJlcSwgU0hFTkdfV0lGSV9TQ0FOX09ORV9DSEFOTkVMX0NPVU5ULCBTSEVOR19XSUZJX1NDQU5fT05FX0NIQU5ORUxTLCBtaHopID09IDApOwogICAgc3RhdGljIGNvbnN0IHVpbnQzMl90IHR3b1tdWzJdID0ge3sxLCAweDh9LCB7MiwgMHg4fX07CiAgICBwdXRfY2hhbm5lbHMocmVxLCBTSEVOR19XSUZJX1NDQU5fT05FX0NIQU5ORUxfQ09VTlQsIFNIRU5HX1dJRklfU0NBTl9PTkVfQ0hBTk5FTFMsIHR3bywgMik7CiAgICBDSEVDSyhzaGVuZ193aWZpX3NjYW5fZnJlcXVlbmNpZXMocmVxLCBTSEVOR19XSUZJX1NDQU5fT05FX0NIQU5ORUxTICsgMTIsIFNIRU5HX1dJRklfU0NBTl9PTkVfQ0hBTk5FTF9DT1VOVCwgU0hFTkdfV0lGSV9TQ0FOX09ORV9DSEFOTkVMUywgbWh6KSA9PSAwKTsKICAgIENIRUNLKHNoZW5nX3dpZmlfc2Nhbl9mcmVxdWVuY2llcyhOVUxMLCBzaXplb2YgcmVxLCBTSEVOR19XSUZJX1NDQU5fT05FX0NIQU5ORUxfQ09VTlQsIFNIRU5HX1dJRklfU0NBTl9PTkVfQ0hBTk5FTFMsIG1oeikgPT0gMCk7CiAgICB1aW50MzJfdCBtYW55W1NIRU5HX1dJRklfU0NBTl9GUkVRVUVOQ0lFUyArIDFdWzJdOwogICAgZm9yICh1bnNpZ25lZCBpID0gMDsgaSA8IFNIRU5HX1dJRklfU0NBTl9GUkVRVUVOQ0lFUyArIDE7ICsraSkge21hbnlbaV1bMF0gPSAxICsgaTsgbWFueVtpXVsxXSA9IDB4MTA7fQogICAgcHV0X2NoYW5uZWxzKHJlcSwgU0hFTkdfV0lGSV9TQ0FOX09ORV9DSEFOTkVMX0NPVU5ULCBTSEVOR19XSUZJX1NDQU5fT05FX0NIQU5ORUxTLCAoY29uc3QgdWludDMyX3QgKCopWzJdKW1hbnksIFNIRU5HX1dJRklfU0NBTl9GUkVRVUVOQ0lFUyArIDEpOwogICAgQ0hFQ0soc2hlbmdfd2lmaV9zY2FuX2ZyZXF1ZW5jaWVzKHJlcSwgc2l6ZW9mIHJlcSwgU0hFTkdfV0lGSV9TQ0FOX09ORV9DSEFOTkVMX0NPVU5ULCBTSEVOR19XSUZJX1NDQU5fT05FX0NIQU5ORUxTLCBtaHopID09IDApOwp9CgppbnQgbWFpbih2b2lkKQp7CiAgICBjYXBzX2FsbG93X25hbWVkX3NjYW5zKCk7CiAgICBuYW1lZF93aXRoX3dpbGRjYXJkX2lzX2Jyb2FkY2FzdCgpOwogICAgb25lX25hbWVfd2l0aG91dF93aWxkY2FyZF9pc19kaXJlY3RlZCgpOwogICAgY2FjaGVkX3R5cGVfaXNfa2VwdCgpOwogICAgbWFsZm9ybWVkX3JlcXVlc3RzX2FyZV9yZWZ1c2VkKCk7CiAgICBuYW1lZF9zY2FuX2NoYW5uZWxzX2JlY29tZV9mcmVxdWVuY2llcygpOwogICAgc2luZ2xlX3NjYW5fY2hhbm5lbHNfYmVjb21lX2ZyZXF1ZW5jaWVzKCk7CiAgICBjaGFubmVsX2xpc3RzX2FyZV9jbGVhbmVkKCk7CiAgICBwcmludGYoImNoZWNrcyAldVxuIiwgY2hlY2tzKTsKICAgIHJldHVybiAwOwp9Cg==
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Host tests of the Apple80211 scan surface of WifiNet.cpp (package/WifiScan.h): the card capability bitmap and the multiple-SSID scan
+// request (type 86) as IO80211 26C5035r's __getScanData builds it.
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include "../WifiScan.h"
+
+static unsigned checks;
+#define CHECK(x) do {if (!(x)) {fprintf(stderr, "%s:%d: %s\n", __FILE__, __LINE__, #x); exit(1);} ++checks;} while (0)
+
+static int has_bit(const uint8_t caps[SHENG_WIFI_CAPS_BYTES], unsigned bit) {return (caps[bit / 8] >> (bit % 8)) & 1;}
+
+// Apple80211Scan (26C5035r) refuses a scan that names networks (-3903, before any request reaches the driver) unless the cached
+// capability byte 2 has bit 6: capability 22. A saved network airportd counts as hidden is only ever looked for that way.
+static void caps_allow_named_scans(void)
+{
+    uint8_t caps[SHENG_WIFI_CAPS_BYTES];
+    memset(caps, 0xee, sizeof caps);
+    sheng_wifi_caps_fill(caps);
+    CHECK(has_bit(caps, SHENG_WIFI_CAP_NAMED_SCAN));
+    CHECK(caps[2] & 0x40);
+    // the scan-done event the framework waits for (byte 5 bit 6), plus TKIP, WPA1, 802.11w MFP and WPA3-SAE (WEP bit 0 stays off)
+    CHECK(has_bit(caps, SHENG_WIFI_CAP_SCAN_DONE_EVENT));
+    CHECK(caps[5] & 0x40);
+    CHECK(!has_bit(caps, 0));
+    CHECK((caps[0] & 0x02) && (caps[1] & 0x20) && (caps[6] & 0x03) == 0x03 && (caps[9] & 0x18) == 0x18);
+    static const unsigned expected[] = {1, 2, 3, 6, 9, 10, 13, 14, 17, 19, 22, 46, 48, 49, 75, 76};
+    unsigned set = 0;
+    for (unsigned b = 0; b < SHENG_WIFI_CAPS_BYTES * 8; ++b) set += (unsigned)has_bit(caps, b);
+    for (unsigned i = 0; i < sizeof expected / sizeof expected[0]; ++i) CHECK(has_bit(caps, expected[i]));
+    CHECK(set == sizeof expected / sizeof expected[0]);
+}
+
+// The request __getScanData fills: 0x8 the number of SSID entries, one more than the names given (the last, zeroed, is the wildcard);
+// 0xc the entries, 40 bytes each {version 1, length, 32 bytes}; 0x200 the scan type.
+static void put_u32(uint8_t *at, uint32_t v) {memcpy(at, &v, 4);}
+static void request(uint8_t *req, const char *const *names, unsigned count, int wildcard, uint32_t scan_type)
+{
+    memset(req, 0, SHENG_WIFI_SCAN_MULTIPLE_BYTES);
+    put_u32(req + 0, 1);
+    for (unsigned i = 0; i < count; ++i) {
+        uint8_t *entry = req + SHENG_WIFI_SCAN_SSIDS + i * SHENG_WIFI_SCAN_SSID_ENTRY;
+        put_u32(entry, 1);
+        put_u32(entry + 4, (uint32_t)strlen(names[i]));
+        memcpy(entry + 8, names[i], strlen(names[i]));
+    }
+    put_u32(req + SHENG_WIFI_SCAN_SSID_COUNT, count + (wildcard ? 1u : 0u));
+    put_u32(req + SHENG_WIFI_SCAN_TYPE, scan_type);
+}
+
+static void named_with_wildcard_is_broadcast(void)
+{
+    static uint8_t req[SHENG_WIFI_SCAN_MULTIPLE_BYTES];
+    static const char *const names[] = {"first-network", "second"};
+    request(req, names, 2, 1, 1);
+    struct sheng_wifi_scan_multiple s;
+    CHECK(sheng_wifi_scan_multiple_parse(req, sizeof req, &s) == 0);
+    CHECK(s.named == 2 && s.wildcard == 1 && s.scan_type == 1);
+    CHECK(s.length[0] == 13 && !memcmp(s.ssid[0], "first-network", 13));
+    CHECK(s.length[1] == 6 && !memcmp(s.ssid[1], "second", 6));
+    // the radio probes for every network: a network that broadcasts answers whatever names were asked for
+    const uint8_t *ssid = (const uint8_t *)"x"; uint32_t length = 99;
+    sheng_wifi_scan_multiple_target(&s, &ssid, &length);
+    CHECK(ssid == NULL && length == 0);
+}
+
+static void one_name_without_wildcard_is_directed(void)
+{
+    static uint8_t req[SHENG_WIFI_SCAN_MULTIPLE_BYTES];
+    static const char *const names[] = {"hidden-only"};
+    request(req, names, 1, 0, 1);
+    struct sheng_wifi_scan_multiple s;
+    CHECK(sheng_wifi_scan_multiple_parse(req, sizeof req, &s) == 0);
+    CHECK(s.named == 1 && s.wildcard == 0);
+    const uint8_t *ssid = NULL; uint32_t length = 0;
+    sheng_wifi_scan_multiple_target(&s, &ssid, &length);
+    CHECK(length == 11 && ssid == s.ssid[0]);
+}
+
+static void cached_type_is_kept(void)
+{
+    static uint8_t req[SHENG_WIFI_SCAN_MULTIPLE_BYTES];
+    static const char *const names[] = {"a"};
+    request(req, names, 1, 1, SHENG_WIFI_SCAN_TYPE_CACHED);
+    struct sheng_wifi_scan_multiple s;
+    CHECK(sheng_wifi_scan_multiple_parse(req, sizeof req, &s) == 0);
+    CHECK(s.scan_type == SHENG_WIFI_SCAN_TYPE_CACHED);
+}
+
+static void malformed_requests_are_refused(void)
+{
+    static uint8_t req[SHENG_WIFI_SCAN_MULTIPLE_BYTES];
+    static const char *const names[] = {"a", "b"};
+    struct sheng_wifi_scan_multiple s;
+    request(req, names, 2, 1, 1);
+    // too short to hold the scan type
+    CHECK(sheng_wifi_scan_multiple_parse(req, SHENG_WIFI_SCAN_TYPE + 3, &s) != 0);
+    CHECK(sheng_wifi_scan_multiple_parse(NULL, sizeof req, &s) != 0);
+    // more entries than the 9 names and the wildcard the framework sends
+    put_u32(req + SHENG_WIFI_SCAN_SSID_COUNT, SHENG_WIFI_SCAN_SSID_MAX + 1);
+    CHECK(sheng_wifi_scan_multiple_parse(req, sizeof req, &s) != 0);
+    // a name longer than 32 bytes
+    request(req, names, 2, 1, 1);
+    put_u32(req + SHENG_WIFI_SCAN_SSIDS + 4, 33);
+    CHECK(sheng_wifi_scan_multiple_parse(req, sizeof req, &s) != 0);
+    // no entries at all: a broadcast scan
+    request(req, names, 0, 0, 1);
+    CHECK(sheng_wifi_scan_multiple_parse(req, sizeof req, &s) == 0);
+    CHECK(s.named == 0 && s.wildcard == 0);
+    const uint8_t *ssid = (const uint8_t *)"x"; uint32_t length = 5;
+    sheng_wifi_scan_multiple_target(&s, &ssid, &length);
+    CHECK(ssid == NULL && length == 0);
+}
+
+// The channels in a request: {version, channel, flags} at 12 bytes each; flags 0x8 2.4 GHz, 0x10 5 GHz (WifiNet.cpp fill_channel).
+static void put_channels(uint8_t *req, uint32_t count_at, uint32_t list_at, const uint32_t (*ch)[2], unsigned n)
+{
+    put_u32(req + count_at, n);
+    for (unsigned i = 0; i < n; ++i) {
+        put_u32(req + list_at + i * 12, 1);
+        put_u32(req + list_at + i * 12 + 4, ch[i][0]);
+        put_u32(req + list_at + i * 12 + 8, 0x2 | ch[i][1]);
+    }
+}
+
+// airportd's auto-join scan: two channels. Scanning every band instead took about 16 s, past the 12 s the scan is waited for.
+static void named_scan_channels_become_frequencies(void)
+{
+    static uint8_t req[SHENG_WIFI_SCAN_MULTIPLE_BYTES];
+    static const char *const names[] = {"a", "b"};
+    request(req, names, 2, 1, 1);
+    static const uint32_t two[][2] = {{36, 0x10}, {6, 0x8}};
+    put_channels(req, SHENG_WIFI_SCAN_MULTIPLE_CHANNEL_COUNT, SHENG_WIFI_SCAN_MULTIPLE_CHANNELS, two, 2);
+    uint32_t mhz[SHENG_WIFI_SCAN_FREQUENCIES];
+    CHECK(sheng_wifi_scan_frequencies(req, sizeof req, SHENG_WIFI_SCAN_MULTIPLE_CHANNEL_COUNT, SHENG_WIFI_SCAN_MULTIPLE_CHANNELS, mhz) == 2);
+    CHECK(mhz[0] == 5180 && mhz[1] == 2437);
+}
+
+static void single_scan_channels_become_frequencies(void)
+{
+    static uint8_t req[0x80 + (SHENG_WIFI_SCAN_CHANNELS_READ + 2) * 12];
+    memset(req, 0, sizeof req);
+    static const uint32_t nine[][2] = {{36, 0x10}, {40, 0x10}, {44, 0x10}, {48, 0x10}, {149, 0x10}, {153, 0x10}, {157, 0x10}, {161, 0x10}, {165, 0x10}};
+    put_channels(req, SHENG_WIFI_SCAN_ONE_CHANNEL_COUNT, SHENG_WIFI_SCAN_ONE_CHANNELS, nine, 9);
+    uint32_t mhz[SHENG_WIFI_SCAN_FREQUENCIES];
+    CHECK(sheng_wifi_scan_frequencies(req, sizeof req, SHENG_WIFI_SCAN_ONE_CHANNEL_COUNT, SHENG_WIFI_SCAN_ONE_CHANNELS, mhz) == 9);
+    CHECK(mhz[0] == 5180 && mhz[4] == 5745 && mhz[8] == 5825);
+    static const uint32_t edge[][2] = {{1, 0x8}, {13, 0x8}, {14, 0x8}};
+    put_channels(req, SHENG_WIFI_SCAN_ONE_CHANNEL_COUNT, SHENG_WIFI_SCAN_ONE_CHANNELS, edge, 3);
+    CHECK(sheng_wifi_scan_frequencies(req, sizeof req, SHENG_WIFI_SCAN_ONE_CHANNEL_COUNT, SHENG_WIFI_SCAN_ONE_CHANNELS, mhz) == 3);
+    CHECK(mhz[0] == 2412 && mhz[1] == 2472 && mhz[2] == 2484);
+    // Full 42-channel 2.4+5 GHz sweep (>32, <=64) mixed with 50 6 GHz entries (92 <= 128) keeps all 42 2.4/5 GHz channels.
+    uint32_t dual_and_six[92][2];
+    for (unsigned i = 0; i < 14; ++i) {dual_and_six[i][0] = 1 + i; dual_and_six[i][1] = 0x8;}
+    for (unsigned i = 0; i < 28; ++i) {dual_and_six[14 + i][0] = 36 + 4 * i; dual_and_six[14 + i][1] = 0x10;}
+    for (unsigned i = 0; i < 50; ++i) {dual_and_six[42 + i][0] = 1 + 4 * i; dual_and_six[42 + i][1] = 0x2000;}
+    put_channels(req, SHENG_WIFI_SCAN_ONE_CHANNEL_COUNT, SHENG_WIFI_SCAN_ONE_CHANNELS, (const uint32_t (*)[2])dual_and_six, 92);
+    CHECK(sheng_wifi_scan_frequencies(req, sizeof req, SHENG_WIFI_SCAN_ONE_CHANNEL_COUNT, SHENG_WIFI_SCAN_ONE_CHANNELS, mhz) == 42);
+    CHECK(mhz[0] == 2412 && mhz[13] == 2484 && mhz[14] == 5180 && mhz[41] == 5720);
+}
+
+// Repeated channels once; a band this driver does not report (6 GHz) left out; none left, or a list that does not fit, is every band.
+static void channel_lists_are_cleaned(void)
+{
+    static uint8_t req[0x80 + (SHENG_WIFI_SCAN_CHANNELS_READ + 2) * 12];
+    uint32_t mhz[SHENG_WIFI_SCAN_FREQUENCIES];
+    memset(req, 0, sizeof req);
+    static const uint32_t repeated[][2] = {{6, 0x8}, {6, 0x8}, {36, 0x10}, {37, 0x2000}};
+    put_channels(req, SHENG_WIFI_SCAN_ONE_CHANNEL_COUNT, SHENG_WIFI_SCAN_ONE_CHANNELS, repeated, 4);
+    CHECK(sheng_wifi_scan_frequencies(req, sizeof req, SHENG_WIFI_SCAN_ONE_CHANNEL_COUNT, SHENG_WIFI_SCAN_ONE_CHANNELS, mhz) == 2);
+    CHECK(mhz[0] == 2437 && mhz[1] == 5180);
+    // 38 channels (13x 2.4 GHz + 25x 5 GHz including UNII-3 149-165) must fit without falling back to 0
+    static const uint32_t full38[38][2] = {
+        {1,0x8},{2,0x8},{3,0x8},{4,0x8},{5,0x8},{6,0x8},{7,0x8},{8,0x8},{9,0x8},{10,0x8},{11,0x8},{12,0x8},{13,0x8},
+        {36,0x10},{40,0x10},{44,0x10},{48,0x10},{52,0x10},{56,0x10},{60,0x10},{64,0x10},
+        {100,0x10},{104,0x10},{108,0x10},{112,0x10},{116,0x10},{120,0x10},{124,0x10},{128,0x10},{132,0x10},{136,0x10},{140,0x10},{144,0x10},
+        {149,0x10},{153,0x10},{157,0x10},{161,0x10},{165,0x10}
+    };
+    put_channels(req, SHENG_WIFI_SCAN_ONE_CHANNEL_COUNT, SHENG_WIFI_SCAN_ONE_CHANNELS, full38, 38);
+    CHECK(sheng_wifi_scan_frequencies(req, sizeof req, SHENG_WIFI_SCAN_ONE_CHANNEL_COUNT, SHENG_WIFI_SCAN_ONE_CHANNELS, mhz) == 38);
+    CHECK(mhz[33] == 5745 && mhz[37] == 5825);
+    static const uint32_t six[][2] = {{37, 0x2000}};
+    put_channels(req, SHENG_WIFI_SCAN_ONE_CHANNEL_COUNT, SHENG_WIFI_SCAN_ONE_CHANNELS, six, 1);
+    CHECK(sheng_wifi_scan_frequencies(req, sizeof req, SHENG_WIFI_SCAN_ONE_CHANNEL_COUNT, SHENG_WIFI_SCAN_ONE_CHANNELS, mhz) == 0);
+    put_u32(req + SHENG_WIFI_SCAN_ONE_CHANNEL_COUNT, 0);
+    CHECK(sheng_wifi_scan_frequencies(req, sizeof req, SHENG_WIFI_SCAN_ONE_CHANNEL_COUNT, SHENG_WIFI_SCAN_ONE_CHANNELS, mhz) == 0);
+    // more entries than are read, a list past the bytes copied, more distinct channels than the kernel takes
+    put_u32(req + SHENG_WIFI_SCAN_ONE_CHANNEL_COUNT, SHENG_WIFI_SCAN_CHANNELS_READ + 1);
+    CHECK(sheng_wifi_scan_frequencies(req, sizeof req, SHENG_WIFI_SCAN_ONE_CHANNEL_COUNT, SHENG_WIFI_SCAN_ONE_CHANNELS, mhz) == 0);
+    static const uint32_t two[][2] = {{1, 0x8}, {2, 0x8}};
+    put_channels(req, SHENG_WIFI_SCAN_ONE_CHANNEL_COUNT, SHENG_WIFI_SCAN_ONE_CHANNELS, two, 2);
+    CHECK(sheng_wifi_scan_frequencies(req, SHENG_WIFI_SCAN_ONE_CHANNELS + 12, SHENG_WIFI_SCAN_ONE_CHANNEL_COUNT, SHENG_WIFI_SCAN_ONE_CHANNELS, mhz) == 0);
+    CHECK(sheng_wifi_scan_frequencies(NULL, sizeof req, SHENG_WIFI_SCAN_ONE_CHANNEL_COUNT, SHENG_WIFI_SCAN_ONE_CHANNELS, mhz) == 0);
+    uint32_t many[SHENG_WIFI_SCAN_FREQUENCIES + 1][2];
+    for (unsigned i = 0; i < SHENG_WIFI_SCAN_FREQUENCIES + 1; ++i) {many[i][0] = 1 + i; many[i][1] = 0x10;}
+    put_channels(req, SHENG_WIFI_SCAN_ONE_CHANNEL_COUNT, SHENG_WIFI_SCAN_ONE_CHANNELS, (const uint32_t (*)[2])many, SHENG_WIFI_SCAN_FREQUENCIES + 1);
+    CHECK(sheng_wifi_scan_frequencies(req, sizeof req, SHENG_WIFI_SCAN_ONE_CHANNEL_COUNT, SHENG_WIFI_SCAN_ONE_CHANNELS, mhz) == 0);
+}
+
+int main(void)
+{
+    caps_allow_named_scans();
+    named_with_wildcard_is_broadcast();
+    one_name_without_wildcard_is_directed();
+    cached_type_is_kept();
+    malformed_requests_are_refused();
+    named_scan_channels_become_frequencies();
+    single_scan_channels_become_frequencies();
+    channel_lists_are_cleaned();
+    printf("checks %u\n", checks);
+    return 0;
+}

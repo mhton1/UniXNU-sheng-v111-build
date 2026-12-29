@@ -1,1 +1,20 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KLyogS2VybmVsIGVudHJ5IHBvaW50cyBmb3IgbWFjT1Mgc29mdHdhcmUgQVdETCAoYXdkbDApLiAqLwojaWZuZGVmIFNIRU5HX1dJRklfQVdETF9ICiNkZWZpbmUgU0hFTkdfV0lGSV9BV0RMX0gKCiNpbmNsdWRlIDxzdGRpbnQuaD4KCiNpZmRlZiBfX2NwbHVzcGx1cwpleHRlcm4gIkMiIHsKI2VuZGlmCgp2b2lkIHNoZW5nX3dpZmlfYXdkbF9zdGFydChjb25zdCB1aW50OF90IHByaW1hcnlfbWFjWzZdKTsKdm9pZCBzaGVuZ193aWZpX2F3ZGxfc2xlZXBfcXVpZXNjZSh2b2lkKTsKdm9pZCBzaGVuZ193aWZpX2F3ZGxfcmFkaW9fcG93ZXIoaW50IG9uKTsKCiNpZmRlZiBfX2NwbHVzcGx1cwp9CiNlbmRpZgoKI2VuZGlmIC8qIFNIRU5HX1dJRklfQVdETF9IICovCg==
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+/* Kernel entry points for macOS software AWDL (awdl0). */
+#ifndef SHENG_WIFI_AWDL_H
+#define SHENG_WIFI_AWDL_H
+
+#include <stdint.h>
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+void sheng_wifi_awdl_start(const uint8_t primary_mac[6]);
+void sheng_wifi_awdl_sleep_quiesce(void);
+void sheng_wifi_awdl_radio_power(int on);
+
+#ifdef __cplusplus
+}
+#endif
+
+#endif /* SHENG_WIFI_AWDL_H */

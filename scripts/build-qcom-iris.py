@@ -1,1 +1,48 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJCdWlsZCB0aGUgQyBwYXJ0cyBvZiBRY29tSXJpcyAodGhlIGlyaXMgY29yZSwgc2Vzc2lvbnMgYW5kIGJ1ZmZlcnMsIHRoZSBWUFUgU01NVSBkb21haW4sIHRoZSBWaWRlb1Rvb2xib3ggcGFyYXZpcnR1YWxpemVkIGNvZGVjCmhvc3QpIGZvciB0aGUgc2VsZWN0ZWQgbmF0aXZlIGtlcm5lbCwgd2l0aCB0aGUgZmxhZ3Mgb2Ygb25lIG9zZm1rIGZpbGUuIFRoZSBBcm1TbW11NEsga2l0IGl0c2VsZiBjb21lcyBmcm9tIHRoZSBHUFUga2l0IGFyY2hpdmUuClByaW50cyBPQkogbGluZXMgZm9yIHRoZSBib2FyZCBidWlsZC4iIiIKaW1wb3J0IGFyZ3BhcnNlLCBoYXNobGliLCBqc29uLCBzdWJwcm9jZXNzLCBzeXMKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCnAgPSBhcmdwYXJzZS5Bcmd1bWVudFBhcnNlcihkZXNjcmlwdGlvbj1fX2RvY19fKQpwLmFkZF9hcmd1bWVudCgnY29tcG9uZW50JywgdHlwZT1QYXRoKQpwLmFkZF9hcmd1bWVudCgnb3V0cHV0JywgdHlwZT1QYXRoKQpwLmFkZF9hcmd1bWVudCgnLS10cmVlJywgdHlwZT1QYXRoLCByZXF1aXJlZD1UcnVlKQphID0gcC5wYXJzZV9hcmdzKCkKY29tcG9uZW50LCB0cmVlLCBvdXQgPSBhLmNvbXBvbmVudC5yZXNvbHZlKCksIGEudHJlZS5yZXNvbHZlKCksIGEub3V0cHV0LnJlc29sdmUoKQpvdXQubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQpzdWJwcm9jZXNzLnJ1bihbc3lzLmV4ZWN1dGFibGUsIGNvbXBvbmVudCAvICd0b29scy9mZXRjaC1zb3VyY2VzLnB5J10sIGNoZWNrPVRydWUsIHN0ZG91dD1zdWJwcm9jZXNzLkRFVk5VTEwpCmlyaXMgPSBjb21wb25lbnQgLyAnZGVwcy9saW51eC9kcml2ZXJzL21lZGlhL3BsYXRmb3JtL3Fjb20vaXJpcycKcmVjaXBlID0ganNvbi5sb2FkcygodHJlZSAvICdidWlsZC94bnUvaW9zLW9iai9ERVZFTE9QTUVOVF9BUk02NF9CQ00yODM3L29zZm1rL0RFVkVMT1BNRU5UL3N0YXJ0dXAuby5qc29uJykucmVhZF90ZXh0KCkuc3RyaXAoKS5yc3RyaXAoJywnKSkKc291cmNlcyA9IHNvcnRlZCgoY29tcG9uZW50IC8gJ3NyYycpLmdsb2IoJyouYycpKSArIFtpcmlzIC8gJ2lyaXNfdnB1X2J1ZmZlci5jJ10KaW5jbHVkZXMgPSBbY29tcG9uZW50IC8gJ2luY2x1ZGUnLCBjb21wb25lbnQgLyAnc3JjJywgY29tcG9uZW50IC8gJ3NoaW0nLCBpcmlzLCB0cmVlIC8gJ2tpdHMvQXJtU21tdTRLJywgdHJlZSAvICcuY2FjaGUveG51LXdvcmsvb3NmbWsnXQpvYmplY3RzID0gW10KZm9yIHNvdXJjZSBpbiBzb3VyY2VzOgogICAgb2JqID0gb3V0IC8gKHNvdXJjZS5zdGVtICsgJy5vJykKICAgIGNtZCwgYXJncywgaSA9IFtdLCByZWNpcGVbJ2FyZ3VtZW50cyddLCAwCiAgICB3aGlsZSBpIDwgbGVuKGFyZ3MpOgogICAgICAgIHZhbHVlID0gYXJnc1tpXQogICAgICAgIGlmIHZhbHVlID09IHJlY2lwZVsnZmlsZSddOgogICAgICAgICAgICBjbWQuYXBwZW5kKHN0cihzb3VyY2UpKQogICAgICAgIGVsaWYgdmFsdWUgaW4gKCctbycsICctTUYnLCAnLU1UJywgJy1NSicpOgogICAgICAgICAgICBpZiB2YWx1ZSA9PSAnLW8nOgogICAgICAgICAgICAgICAgY21kICs9IFsnLW8nLCBzdHIob2JqKV0KICAgICAgICAgICAgaSArPSAxCiAgICAgICAgZWxpZiB2YWx1ZSA9PSAnLVhjbGFuZycgYW5kIGFyZ3NbaSArIDFdLnN0YXJ0c3dpdGgoJy1XJyk6CiAgICAgICAgICAgIGkgKz0gMQogICAgICAgIGVsaWYgbm90IHZhbHVlLnN0YXJ0c3dpdGgoJy1XJyk6CiAgICAgICAgICAgIGNtZC5hcHBlbmQodmFsdWUpCiAgICAgICAgaSArPSAxCiAgICAjIC1PczogdGhlIGtlcm5lbCdzIG5hdGl2ZSB0ZXh0IGhhcyBsaXR0bGUgcm9vbSBsZWZ0IGJlbG93IHRoZSBjb2xsZWN0aW9uIGRhdGEuCiAgICBjbWQgKz0gWyctT3MnLCAnLVdhbGwnLCAnLVdleHRyYScsICctV2Vycm9yJywgJy1Xbm8tdW51c2VkLXBhcmFtZXRlcicsICctbWdlbmVyYWwtcmVncy1vbmx5J10gKyBbJy1JJyArIHN0cihkKSBmb3IgZCBpbiBpbmNsdWRlc10KICAgIChvdXQgLyAoc291cmNlLnN0ZW0gKyAnLmNvbW1hbmQuanNvbicpKS53cml0ZV90ZXh0KGpzb24uZHVtcHMoY21kLCBpbmRlbnQ9MikgKyAnXG4nKQogICAgcmVzdWx0ID0gc3VicHJvY2Vzcy5ydW4oY21kLCBjd2Q9cmVjaXBlWydkaXJlY3RvcnknXSwgdGV4dD1UcnVlLCBjYXB0dXJlX291dHB1dD1UcnVlKQogICAgKG91dCAvIChzb3VyY2Uuc3RlbSArICcubG9nJykpLndyaXRlX3RleHQocmVzdWx0LnN0ZG91dCArIHJlc3VsdC5zdGRlcnIpCiAgICBpZiByZXN1bHQucmV0dXJuY29kZToKICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KGYne3NvdXJjZX06XG57cmVzdWx0LnN0ZGVyclstNDAwMDpdfScpCiAgICBvYmplY3RzLmFwcGVuZChvYmopCihvdXQgLyAncmVwb3J0Lmpzb24nKS53cml0ZV90ZXh0KGpzb24uZHVtcHMoZGljdChidWlsdD1UcnVlLCBoYXJkd2FyZV92ZXJpZmllZD1GYWxzZSwKICAgIHNvdXJjZT17c3RyKHMpOiBoYXNobGliLnNoYTI1NihzLnJlYWRfYnl0ZXMoKSkuaGV4ZGlnZXN0KCkgZm9yIHMgaW4gc291cmNlc30sCiAgICBvYmplY3RzPXtvLm5hbWU6IGhhc2hsaWIuc2hhMjU2KG8ucmVhZF9ieXRlcygpKS5oZXhkaWdlc3QoKSBmb3IgbyBpbiBvYmplY3RzfSksIGluZGVudD0yKSArICdcbicpCmZvciBvYmogaW4gb2JqZWN0czoKICAgIHByaW50KCdPQkogJyArIHN0cihvYmopKQo=
+#!/usr/bin/env python3
+"""Build the C parts of QcomIris (the iris core, sessions and buffers, the VPU SMMU domain, the VideoToolbox paravirtualized codec
+host) for the selected native kernel, with the flags of one osfmk file. The ArmSmmu4K kit itself comes from the GPU kit archive.
+Prints OBJ lines for the board build."""
+import argparse, hashlib, json, subprocess, sys
+from pathlib import Path
+p = argparse.ArgumentParser(description=__doc__)
+p.add_argument('component', type=Path)
+p.add_argument('output', type=Path)
+p.add_argument('--tree', type=Path, required=True)
+a = p.parse_args()
+component, tree, out = a.component.resolve(), a.tree.resolve(), a.output.resolve()
+out.mkdir(parents=True, exist_ok=True)
+subprocess.run([sys.executable, component / 'tools/fetch-sources.py'], check=True, stdout=subprocess.DEVNULL)
+iris = component / 'deps/linux/drivers/media/platform/qcom/iris'
+recipe = json.loads((tree / 'build/xnu/ios-obj/DEVELOPMENT_ARM64_BCM2837/osfmk/DEVELOPMENT/startup.o.json').read_text().strip().rstrip(','))
+sources = sorted((component / 'src').glob('*.c')) + [iris / 'iris_vpu_buffer.c']
+includes = [component / 'include', component / 'src', component / 'shim', iris, tree / 'kits/ArmSmmu4K', tree / '.cache/xnu-work/osfmk']
+objects = []
+for source in sources:
+    obj = out / (source.stem + '.o')
+    cmd, args, i = [], recipe['arguments'], 0
+    while i < len(args):
+        value = args[i]
+        if value == recipe['file']:
+            cmd.append(str(source))
+        elif value in ('-o', '-MF', '-MT', '-MJ'):
+            if value == '-o':
+                cmd += ['-o', str(obj)]
+            i += 1
+        elif value == '-Xclang' and args[i + 1].startswith('-W'):
+            i += 1
+        elif not value.startswith('-W'):
+            cmd.append(value)
+        i += 1
+    # -Os: the kernel's native text has little room left below the collection data.
+    cmd += ['-Os', '-Wall', '-Wextra', '-Werror', '-Wno-unused-parameter', '-mgeneral-regs-only'] + ['-I' + str(d) for d in includes]
+    (out / (source.stem + '.command.json')).write_text(json.dumps(cmd, indent=2) + '\n')
+    result = subprocess.run(cmd, cwd=recipe['directory'], text=True, capture_output=True)
+    (out / (source.stem + '.log')).write_text(result.stdout + result.stderr)
+    if result.returncode:
+        raise SystemExit(f'{source}:\n{result.stderr[-4000:]}')
+    objects.append(obj)
+(out / 'report.json').write_text(json.dumps(dict(built=True, hardware_verified=False,
+    source={str(s): hashlib.sha256(s.read_bytes()).hexdigest() for s in sources},
+    objects={o.name: hashlib.sha256(o.read_bytes()).hexdigest() for o in objects}), indent=2) + '\n')
+for obj in objects:
+    print('OBJ ' + str(obj))

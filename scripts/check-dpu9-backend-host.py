@@ -1,1 +1,55 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJIb3N0IEFTYW4vVUJTYW4gdGVzdCBmb3IgcGFja2FnZS9TaGVuZ0RwdTlCYWNrZW5kLmNwcC4iIiIKaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCBzeXMKaW1wb3J0IHRlbXBmaWxlCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdCk9SRyA9IFJPT1QucGFyZW50CgoKZGVmIGZpbmRfaW5jbHVkZShjYW5kaWRhdGVzLCBtYXJrZXIpOgogICAgZm9yIGNhbmQgaW4gY2FuZGlkYXRlczoKICAgICAgICBpZiAoY2FuZCAvIG1hcmtlcikuaXNfZmlsZSgpOgogICAgICAgICAgICByZXR1cm4gY2FuZAogICAgcmFpc2UgU3lzdGVtRXhpdChmJ01pc3NpbmcgcmVxdWlyZWQgaGVhZGVyIHttYXJrZXJ9IGluIHtjYW5kaWRhdGVzfScpCgoKZGVmIG1haW4oKToKICAgIHBhcnNlciA9IGFyZ3BhcnNlLkFyZ3VtZW50UGFyc2VyKGRlc2NyaXB0aW9uPV9fZG9jX18pCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCctLWdvcCcsIHR5cGU9UGF0aCkKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJy0ta2l0JywgdHlwZT1QYXRoKQogICAgYXJncyA9IHBhcnNlci5wYXJzZV9hcmdzKCkKICAgIGdvcCA9IGFyZ3MuZ29wIG9yIGZpbmRfaW5jbHVkZShbCiAgICAgICAgUk9PVCAvICdkcml2ZXJzL0dvcEZyYW1lYnVmZmVyJywKICAgICAgICBPUkcgLyAnR29wRnJhbWVidWZmZXInLAogICAgICAgIE9SRyAvICdVbmlYTlUvZHJpdmVycy9Hb3BGcmFtZWJ1ZmZlcicsCiAgICBdLCAnTmF0aXZlRHB1QmFja2VuZC5oJykKICAgIHNtODU1MCA9IGFyZ3Mua2l0IG9yIGZpbmRfaW5jbHVkZShbCiAgICAgICAgUk9PVCAvICdraXRzL1NtODU1MFBsYXRmb3JtJywKICAgICAgICBPUkcgLyAnVW5pWE5VLXNtODU1MC1jb21tb24va2l0cy9TbTg1NTBQbGF0Zm9ybScsCiAgICAgICAgT1JHIC8gJ1VuaVhOVS9raXRzL1NtODU1MFBsYXRmb3JtJywKICAgIF0sICdkcHUvU204NTUwRHB1OUNhdGFsb2cuaCcpCgogICAgd2l0aCB0ZW1wZmlsZS5UZW1wb3JhcnlEaXJlY3RvcnkocHJlZml4PSdzaGVuZy1kcHU5LScpIGFzIHRkOgogICAgICAgIGV4ZSA9IFBhdGgodGQpIC8gJ3NoZW5nX2RwdTlfYmFja2VuZF9ob3N0JwogICAgICAgIGNhc2VzID0gWwogICAgICAgICAgICAoInNoZW5nX2RwdTlfYmFja2VuZF9ob3N0IiwgW10pLAogICAgICAgICAgICAoInNoZW5nX2RwdTlfdmlkZW9faG9zdCIsIFsiLURTSEVOR19EUFVfUEhZU0lDQUxfRElTUExBWT0xIl0pLAogICAgICAgIF0KICAgICAgICBpZiAnTkFUSVZFX0RQVV9IQVNfREVESUNBVEVEX0NVUlNPUicgaW4gKGdvcCAvICdOYXRpdmVEcHVCYWNrZW5kLmgnKS5yZWFkX3RleHQoKToKICAgICAgICAgICAgY2FzZXMuYXBwZW5kKCgic2hlbmdfZHB1OV9kcmFnX2hvc3QiLCBbIi1EU0hFTkdfRFBVX1BIWVNJQ0FMX0RJU1BMQVk9MSJdKSkKICAgICAgICBmb3IgbmFtZSwgb3B0aW9ucyBpbiBjYXNlczoKICAgICAgICAgICAgc3VicHJvY2Vzcy5ydW4oWwogICAgICAgICAgICAgICAgImNsYW5nKysiLCAiLXN0ZD1jKysxNyIsICItV2FsbCIsICItV2V4dHJhIiwgIi1XZXJyb3IiLAogICAgICAgICAgICAgICAgIi1PMSIsICItZyIsICItZnNhbml0aXplPWFkZHJlc3MsdW5kZWZpbmVkIiwgKm9wdGlvbnMsCiAgICAgICAgICAgICAgICAiLUkiLCBzdHIoZ29wKSwgIi1JIiwgc3RyKHNtODU1MCksCiAgICAgICAgICAgICAgICBzdHIoUk9PVCAvIGYicGFja2FnZS90ZXN0cy97bmFtZX0uY3BwIiksICItbyIsIHN0cihleGUpLAogICAgICAgICAgICBdLCBjaGVjaz1UcnVlKQogICAgICAgICAgICBzdWJwcm9jZXNzLnJ1bihbc3RyKGV4ZSldLCBjaGVjaz1UcnVlKQoKCmlmIF9fbmFtZV9fID09ICdfX21haW5fXyc6CiAgICBzeXMuZXhpdChtYWluKCkpCg==
+#!/usr/bin/env python3
+"""Host ASan/UBSan test for package/ShengDpu9Backend.cpp."""
+import argparse
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+ORG = ROOT.parent
+
+
+def find_include(candidates, marker):
+    for cand in candidates:
+        if (cand / marker).is_file():
+            return cand
+    raise SystemExit(f'Missing required header {marker} in {candidates}')
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--gop', type=Path)
+    parser.add_argument('--kit', type=Path)
+    args = parser.parse_args()
+    gop = args.gop or find_include([
+        ROOT / 'drivers/GopFramebuffer',
+        ORG / 'GopFramebuffer',
+        ORG / 'UniXNU/drivers/GopFramebuffer',
+    ], 'NativeDpuBackend.h')
+    sm8550 = args.kit or find_include([
+        ROOT / 'kits/Sm8550Platform',
+        ORG / 'UniXNU-sm8550-common/kits/Sm8550Platform',
+        ORG / 'UniXNU/kits/Sm8550Platform',
+    ], 'dpu/Sm8550Dpu9Catalog.h')
+
+    with tempfile.TemporaryDirectory(prefix='sheng-dpu9-') as td:
+        exe = Path(td) / 'sheng_dpu9_backend_host'
+        cases = [
+            ("sheng_dpu9_backend_host", []),
+            ("sheng_dpu9_video_host", ["-DSHENG_DPU_PHYSICAL_DISPLAY=1"]),
+        ]
+        if 'NATIVE_DPU_HAS_DEDICATED_CURSOR' in (gop / 'NativeDpuBackend.h').read_text():
+            cases.append(("sheng_dpu9_drag_host", ["-DSHENG_DPU_PHYSICAL_DISPLAY=1"]))
+        for name, options in cases:
+            subprocess.run([
+                "clang++", "-std=c++17", "-Wall", "-Wextra", "-Werror",
+                "-O1", "-g", "-fsanitize=address,undefined", *options,
+                "-I", str(gop), "-I", str(sm8550),
+                str(ROOT / f"package/tests/{name}.cpp"), "-o", str(exe),
+            ], check=True)
+            subprocess.run([str(exe)], check=True)
+
+
+if __name__ == '__main__':
+    sys.exit(main())

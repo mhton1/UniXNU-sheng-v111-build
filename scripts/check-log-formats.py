@@ -1,1 +1,33 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJDaGVjayB0aGF0IGV2ZXJ5IElPTG9nIGNhbGwgaW4gdGhlIGJvYXJkIHBhY2thZ2UgcGFzc2VzIGl0cyBmb3JtYXQgYXMgYSBzdHJpbmcgbGl0ZXJhbC4KClhOVSBrZWVwcyBhIGtlcm5lbCBtZXNzYWdlIGluIHRoZSB1bmlmaWVkIGxvZyBvbmx5IHdoZW4gaXRzIGZvcm1hdCBzdHJpbmcgbGllcyBpbiB0aGUgX19URVhUIHNlZ21lbnQgb2YgdGhlIGltYWdlIHRoYXQgbG9ncyBpdAoobGlia2Vybi9vcy9sb2cuYyByZXNvbHZlX2RzbywgX29zX3RyYWNlX2FkZHJfaW5fdGV4dF9zZWdtZW50KS4gQSBmb3JtYXQgYW55d2hlcmUgZWxzZSBzdGlsbCByZWFjaGVzIHRoZSBrZXJuZWwgbWVzc2FnZSBidWZmZXIsIGJ1dApgbG9nIHNob3dgIG9uIHRoZSBkZXZpY2UgbmV2ZXIgaGFzIHRoZSBsaW5lLiBBIGxpdGVyYWwgaXMgcGxhY2VkIGluIF9fVEVYVCxfX2NzdHJpbmc7IGEgbmFtZWQgYXJyYXkgbWF5IGJlIHBsYWNlZCBpbiBhbm90aGVyIHNlZ21lbnQuCiIiIgppbXBvcnQgcmUKaW1wb3J0IHN5cwpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKClJPT1QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpQQUNLQUdFID0gUk9PVCAvICdraXRzL3NoZW5nJyBpZiAoUk9PVCAvICdraXRzL3NoZW5nJykuaXNfZGlyKCkgZWxzZSBST09UIC8gJ3BhY2thZ2UnCkNBTEwgPSByZS5jb21waWxlKHInXGJJT0xvZ1xzKlwoXHMqKFteXHMsKV0rKScpCgpmYWlsdXJlcyA9IFtdCmNhbGxzID0gMApmb3IgcGF0aCBpbiBzb3J0ZWQoUEFDS0FHRS5nbG9iKCcqJykpOgogICAgaWYgcGF0aC5zdWZmaXggbm90IGluICgnLmMnLCAnLmNwcCcsICcuaCcsICcubScsICcubW0nKToKICAgICAgICBjb250aW51ZQogICAgZm9yIG51bWJlciwgbGluZSBpbiBlbnVtZXJhdGUocGF0aC5yZWFkX3RleHQoZXJyb3JzPSdyZXBsYWNlJykuc3BsaXRsaW5lcygpLCAxKToKICAgICAgICBjb2RlID0gbGluZS5zcGxpdCgnLy8nLCAxKVswXQogICAgICAgIGZvciBtYXRjaCBpbiBDQUxMLmZpbmRpdGVyKGNvZGUpOgogICAgICAgICAgICBjYWxscyArPSAxCiAgICAgICAgICAgIGlmIG5vdCBtYXRjaC5ncm91cCgxKS5zdGFydHN3aXRoKCciJyk6CiAgICAgICAgICAgICAgICBmYWlsdXJlcy5hcHBlbmQoZid7cGF0aC5yZWxhdGl2ZV90byhST09UKX06e251bWJlcn06IElPTG9nIGZvcm1hdCB7bWF0Y2guZ3JvdXAoMSl9IGlzIG5vdCBhIHN0cmluZyBsaXRlcmFsJykKZm9yIGZhaWx1cmUgaW4gZmFpbHVyZXM6CiAgICBwcmludChmYWlsdXJlLCBmaWxlPXN5cy5zdGRlcnIpCmlmIGZhaWx1cmVzOgogICAgcmFpc2UgU3lzdGVtRXhpdChmJ0ZBSUwgbG9nIGZvcm1hdHM6IHtsZW4oZmFpbHVyZXMpfSBvZiB7Y2FsbHN9IElPTG9nIGNhbGxzIHdvdWxkIG5vdCByZWFjaCB0aGUgdW5pZmllZCBsb2cnKQppZiBub3QgY2FsbHM6CiAgICByYWlzZSBTeXN0ZW1FeGl0KCdGQUlMIGxvZyBmb3JtYXRzOiBubyBJT0xvZyBjYWxsIGZvdW5kJykKcHJpbnQoZidQQVNTIGxvZyBmb3JtYXRzOiB7Y2FsbHN9IElPTG9nIGNhbGxzIHBhc3MgYSBsaXRlcmFsIGZvcm1hdCcpCg==
+#!/usr/bin/env python3
+"""Check that every IOLog call in the board package passes its format as a string literal.
+
+XNU keeps a kernel message in the unified log only when its format string lies in the __TEXT segment of the image that logs it
+(libkern/os/log.c resolve_dso, _os_trace_addr_in_text_segment). A format anywhere else still reaches the kernel message buffer, but
+`log show` on the device never has the line. A literal is placed in __TEXT,__cstring; a named array may be placed in another segment.
+"""
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+PACKAGE = ROOT / 'kits/sheng' if (ROOT / 'kits/sheng').is_dir() else ROOT / 'package'
+CALL = re.compile(r'\bIOLog\s*\(\s*([^\s,)]+)')
+
+failures = []
+calls = 0
+for path in sorted(PACKAGE.glob('*')):
+    if path.suffix not in ('.c', '.cpp', '.h', '.m', '.mm'):
+        continue
+    for number, line in enumerate(path.read_text(errors='replace').splitlines(), 1):
+        code = line.split('//', 1)[0]
+        for match in CALL.finditer(code):
+            calls += 1
+            if not match.group(1).startswith('"'):
+                failures.append(f'{path.relative_to(ROOT)}:{number}: IOLog format {match.group(1)} is not a string literal')
+for failure in failures:
+    print(failure, file=sys.stderr)
+if failures:
+    raise SystemExit(f'FAIL log formats: {len(failures)} of {calls} IOLog calls would not reach the unified log')
+if not calls:
+    raise SystemExit('FAIL log formats: no IOLog call found')
+print(f'PASS log formats: {calls} IOLog calls pass a literal format')

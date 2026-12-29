@@ -1,1 +1,78 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJQcmVwYXJlIGEgZnJlc2ggbWFjT1MgRGF0YSBzZWVkIGFuZCBzaWduZWQgcm9vdCB3aW5kb3dzIGZvciBzaGVuZyBwYWNrYWdpbmcuIiIiCmltcG9ydCBhcmdwYXJzZQppbXBvcnQganNvbgppbXBvcnQgb3MKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCBzeXMKaW1wb3J0IHRvbWxsaWIKCkRFVklDRSA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdClJPT1QgPSBQYXRoKG9zLmVudmlyb24uZ2V0KCdVTklYTlVfUk9PVCcpIG9yCiAgICAgICAgICAgIChERVZJQ0UgLyB0b21sbGliLmxvYWRzKChERVZJQ0UgLyAnYm9hcmQudG9tbCcpLnJlYWRfdGV4dCgpKVsncGFja2FnZSddWyd1bml4bnUnXSkpLnJlc29sdmUoKQpzeXMucGF0aC5pbnNlcnQoMCwgc3RyKFJPT1QgLyAnc2NyaXB0cycpKQpmcm9tIHVuaXhudS5jbGkgaW1wb3J0IHBhcnNlciBhcyBjbGlfcGFyc2VyLCBwcmVwYXJlCmZyb20gdW5peG51LmNvbmZpZyBpbXBvcnQgQ29udGV4dApmcm9tIHVuaXhudS5pcHN3IGltcG9ydCBJcHN3CmZyb20gdW5peG51LnVzZXJkYXRhIGltcG9ydCBkaXNrX2Jsb2NrcywgaW1hZ2Vfc2l6ZQoKCmRlZiBtYWluKCk6CiAgICBwYXJzZXIgPSBhcmdwYXJzZS5Bcmd1bWVudFBhcnNlcihkZXNjcmlwdGlvbj1fX2RvY19fKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgnLS1yZXVzZS1wb2xpY2llcycsIGFjdGlvbj0nc3RvcmVfdHJ1ZScsIGhlbHA9J3VzZSB0aGUgc2VsZWN0ZWQgcHJvZmlsZVwncyBzaWduZWQgcm9vdCBoZWFkZXJzIGFuZCBwdWJsaWMga2V5JykKICAgIGFyZ3MgPSBwYXJzZXIucGFyc2VfYXJncygpCiAgICBzdWJwcm9jZXNzLnJ1bihbc3lzLmV4ZWN1dGFibGUsIHN0cihERVZJQ0UgLyAnc2NyaXB0cy9leHRyYWN0LWZpbGVzLnB5JyksCiAgICAgICAgICAgICAgICAgICAgJy0tZGV2aWNlJywgc3RyKERFVklDRSldLCBjaGVjaz1UcnVlKQogICAgc3VicHJvY2Vzcy5ydW4oW3N5cy5leGVjdXRhYmxlLCBzdHIoUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0gLwogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICdkcml2ZXJzL0F0aDEya1dpZmkvdG9vbHMvZmV0Y2gtc291cmNlcy5weScpXSwgY2hlY2s9VHJ1ZSkKICAgIGN0eCA9IENvbnRleHQoY2xpX3BhcnNlcigpLnBhcnNlX2FyZ3MoWydidWlsZCcsICdrZXJuZWwnLCAnLUQnLCBzdHIoUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0pLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICctLW9zJywgJ21hY29zLTI3J10pKQogICAgcHJlcGFyZShjdHgsIFsna2VybmVsJ10pCiAgICBzb3VyY2UgPSBJcHN3KGN0eCkKICAgIHJ1bnRpbWUgPSBjdHgud29yayAvICdydW50aW1lJwogICAgcnVudGltZS5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCiAgICBzZWVkID0gUGF0aChjdHguYXJncy5kYXRhX3JhbWRpc2spLmV4cGFuZHVzZXIoKS5yZXNvbHZlKCkgaWYgY3R4LmFyZ3MuZGF0YV9yYW1kaXNrIGVsc2UgcnVudGltZSAvICdkYXRhLmRicicKICAgIGlmIGN0eC5hcmdzLmRhdGFfcmFtZGlzayBhbmQgbm90IHNlZWQuaXNfZmlsZSgpOgogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoZidQcmVzZXJ2ZWQgRGF0YSBzZWVkIG5vdCBmb3VuZDoge3NlZWR9JykKICAgIGlmIG5vdCBzZWVkLmV4aXN0cygpOgogICAgICAgIHBhc3N3b3JkID0gb3MuZW52aXJvbi5nZXQoJ1VOSVhOVV9MQUJfUEFTU1dPUkQnLCAnJykKICAgICAgICBpZiBub3QgcGFzc3dvcmQgb3IgJ1wwJyBpbiBwYXNzd29yZDoKICAgICAgICAgICAgcmFpc2UgU3lzdGVtRXhpdCgnU2V0IFVOSVhOVV9MQUJfUEFTU1dPUkQgdG8gY3JlYXRlIHRoZSBtYWNPUyBhZG1pbmlzdHJhdG9yIGFjY291bnQnKQogICAgICAgIHN1YnByb2Nlc3MucnVuKFsnc3VkbycsIHN5cy5leGVjdXRhYmxlLCBzdHIoUk9PVCAvICdzY3JpcHRzL21ha2UtbWFjb3MtZGF0YS1zZWVkLnB5JyksCiAgICAgICAgICAgICAgICAgICAgICAgIHN0cihzb3VyY2UuZGlza19pbWFnZSgnT1MnKSksIHN0cihzZWVkKSwgJy0tZ2liJywKICAgICAgICAgICAgICAgICAgICAgICAgc3RyKGN0eC5ib2FyZFsncGF5bG9hZCddWydydW50aW1lJ11bJ2RhdGFfZ2liJ10pLCAnLS1za2lwLXNldHVwJywKICAgICAgICAgICAgICAgICAgICAgICAgJy0tdXNlci1zdGRpbicsICctLWF1dG8tbG9naW4nXSwKICAgICAgICAgICAgICAgICAgICAgICBpbnB1dD1qc29uLmR1bXBzKHsnbmFtZSc6ICd1bml4bnUnLCAncGFzc3dvcmQnOiBwYXNzd29yZH0pLmVuY29kZSgpLCBjaGVjaz1UcnVlKQogICAgICAgIHN1YnByb2Nlc3MucnVuKFsnc3VkbycsICdjaG93bicsIHN0cihvcy5nZXR1aWQoKSksIHN0cihzZWVkKV0sIGNoZWNrPVRydWUpCiAgICBwb2xpY2llcyA9IGN0eC53b3JrIC8gJ3BvbGljaWVzJwogICAgc2hpcHBlZF9wb2xpY2llcyA9IGN0eC5kZXZpY2UgLyAnc2NyaXB0cy9wb2xpY2llcycgLyBjdHgud29yay5wYXJlbnQubmFtZQogICAgaWYgYXJncy5yZXVzZV9wb2xpY2llczoKICAgICAgICBkZWYgaGFzX3BvbGljeV9maWxlcyhiYXNlKToKICAgICAgICAgICAgcmV0dXJuIGFsbCgoYmFzZSAvIHdpbmRvd1snbmFtZSddIC8gbmFtZSkuaXNfZmlsZSgpCiAgICAgICAgICAgICAgICAgICAgICAgZm9yIHdpbmRvdyBpbiBjdHguYm9hcmRbJ3VzZXJkYXRhJ11bJ3dpbmRvd3MnXQogICAgICAgICAgICAgICAgICAgICAgIGZvciBuYW1lIGluICgnbWFuaWZlc3QuaGVhZGVyLmJpbicsICd0cnVzdGVkLWtleS5iaW4nLCAndmVyaWZpY2F0aW9uLmpzb24nKSkKICAgICAgICBpZiBub3QgaGFzX3BvbGljeV9maWxlcyhwb2xpY2llcykgYW5kIG5vdCBoYXNfcG9saWN5X2ZpbGVzKHNoaXBwZWRfcG9saWNpZXMpOgogICAgICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KCdJbXBvcnQgdGhlIHNlbGVjdGVkIGJvb3QgaW1hZ2UgcG9saWNpZXMgd2l0aCBzY3JpcHRzL2ltcG9ydC1yb290LXBvbGljaWVzLnB5IGJlZm9yZSByZXVzaW5nIHRoZW0nKQogICAgICAgIHByaW50KCdSZXVzaW5nIHRoZSBzZWxlY3RlZCBwcm9maWxlIHNpZ25lZCByb290IHBvbGljeSBpbnB1dHMuJykKICAgICAgICByZXR1cm4KICAgIHBvbGljaWVzLm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKICAgIGZvciB3aW5kb3cgaW4gY3R4LmJvYXJkWyd1c2VyZGF0YSddWyd3aW5kb3dzJ106CiAgICAgICAgbmFtZSA9IHdpbmRvd1snbmFtZSddCiAgICAgICAgaW1hZ2UgPSBzb3VyY2UuZGlza19pbWFnZSh3aW5kb3dbJ2NvbXBvbmVudCddKQogICAgICAgIHJhdyA9IHJ1bnRpbWUgLyBmJ3tuYW1lfS5yYXcnCiAgICAgICAgc2l6ZSA9IGltYWdlX3NpemUoaW1hZ2UpCiAgICAgICAgdHJ5OgogICAgICAgICAgICB3aXRoIHJhdy5vcGVuKCd3YicpIGFzIG91dHB1dDoKICAgICAgICAgICAgICAgIGZvciBibG9jayBpbiBkaXNrX2Jsb2NrcyhpbWFnZSwgc2l6ZSk6CiAgICAgICAgICAgICAgICAgICAgb3V0cHV0LndyaXRlKGJsb2NrKQogICAgICAgICAgICB2b2x1bWUgPSBjdHguYm9hcmRbJ3Jvb3QnXVtuYW1lLmxvd2VyKCkgKyAnX3ZvbHVtZV91dWlkJ10KICAgICAgICAgICAgc3VicHJvY2Vzcy5ydW4oW3N5cy5leGVjdXRhYmxlLCBzdHIoUk9PVCAvICdzY3JpcHRzL21ha2Utcm9vdC1wb2xpY2llcy5weScpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgJy0tdHJlZScsIHN0cihjdHgudHJlZSksICctLW91dHB1dCcsIHN0cihwb2xpY2llcyksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAnLS13aW5kb3cnLCBmJ3tuYW1lfT17cmF3fTp7dm9sdW1lfSddLCBjaGVjaz1UcnVlKQogICAgICAgIGZpbmFsbHk6CiAgICAgICAgICAgIHJhdy51bmxpbmsobWlzc2luZ19vaz1UcnVlKQoKCmlmIF9fbmFtZV9fID09ICdfX21haW5fXyc6CiAgICBtYWluKCkK
+#!/usr/bin/env python3
+"""Prepare a fresh macOS Data seed and signed root windows for sheng packaging."""
+import argparse
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+import tomllib
+
+DEVICE = Path(__file__).resolve().parents[1]
+ROOT = Path(os.environ.get('UNIXNU_ROOT') or
+            (DEVICE / tomllib.loads((DEVICE / 'board.toml').read_text())['package']['unixnu'])).resolve()
+sys.path.insert(0, str(ROOT / 'scripts'))
+from unixnu.cli import parser as cli_parser, prepare
+from unixnu.config import Context
+from unixnu.ipsw import Ipsw
+from unixnu.userdata import disk_blocks, image_size
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--reuse-policies', action='store_true', help='use the selected profile\'s signed root headers and public key')
+    args = parser.parse_args()
+    subprocess.run([sys.executable, str(DEVICE / 'scripts/extract-files.py'),
+                    '--device', str(DEVICE)], check=True)
+    subprocess.run([sys.executable, str(Path(__file__).resolve().parents[1] /
+                                      'drivers/Ath12kWifi/tools/fetch-sources.py')], check=True)
+    ctx = Context(cli_parser().parse_args(['build', 'kernel', '-D', str(Path(__file__).resolve().parents[1]),
+                                      '--os', 'macos-27']))
+    prepare(ctx, ['kernel'])
+    source = Ipsw(ctx)
+    runtime = ctx.work / 'runtime'
+    runtime.mkdir(parents=True, exist_ok=True)
+    seed = Path(ctx.args.data_ramdisk).expanduser().resolve() if ctx.args.data_ramdisk else runtime / 'data.dbr'
+    if ctx.args.data_ramdisk and not seed.is_file():
+        raise SystemExit(f'Preserved Data seed not found: {seed}')
+    if not seed.exists():
+        password = os.environ.get('UNIXNU_LAB_PASSWORD', '')
+        if not password or '\0' in password:
+            raise SystemExit('Set UNIXNU_LAB_PASSWORD to create the macOS administrator account')
+        subprocess.run(['sudo', sys.executable, str(ROOT / 'scripts/make-macos-data-seed.py'),
+                        str(source.disk_image('OS')), str(seed), '--gib',
+                        str(ctx.board['payload']['runtime']['data_gib']), '--skip-setup',
+                        '--user-stdin', '--auto-login'],
+                       input=json.dumps({'name': 'unixnu', 'password': password}).encode(), check=True)
+        subprocess.run(['sudo', 'chown', str(os.getuid()), str(seed)], check=True)
+    policies = ctx.work / 'policies'
+    shipped_policies = ctx.device / 'scripts/policies' / ctx.work.parent.name
+    if args.reuse_policies:
+        def has_policy_files(base):
+            return all((base / window['name'] / name).is_file()
+                       for window in ctx.board['userdata']['windows']
+                       for name in ('manifest.header.bin', 'trusted-key.bin', 'verification.json'))
+        if not has_policy_files(policies) and not has_policy_files(shipped_policies):
+            raise SystemExit('Import the selected boot image policies with scripts/import-root-policies.py before reusing them')
+        print('Reusing the selected profile signed root policy inputs.')
+        return
+    policies.mkdir(parents=True, exist_ok=True)
+    for window in ctx.board['userdata']['windows']:
+        name = window['name']
+        image = source.disk_image(window['component'])
+        raw = runtime / f'{name}.raw'
+        size = image_size(image)
+        try:
+            with raw.open('wb') as output:
+                for block in disk_blocks(image, size):
+                    output.write(block)
+            volume = ctx.board['root'][name.lower() + '_volume_uuid']
+            subprocess.run([sys.executable, str(ROOT / 'scripts/make-root-policies.py'),
+                            '--tree', str(ctx.tree), '--output', str(policies),
+                            '--window', f'{name}={raw}:{volume}'], check=True)
+        finally:
+            raw.unlink(missing_ok=True)
+
+
+if __name__ == '__main__':
+    main()

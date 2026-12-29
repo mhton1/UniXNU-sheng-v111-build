@@ -1,1 +1,76 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJDaGVjayBwaW5uZWQgc2hlbmcgR1BVIHJlc291cmNlcyBpbiBjb21waWxlZCBEVFM7IHNvdXJjZSBldmlkZW5jZSBvbmx5LiIiIgppbXBvcnQgaGFzaGxpYgppbXBvcnQganNvbgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKaW1wb3J0IHJlCmltcG9ydCBzdWJwcm9jZXNzCgojIFRoZSBidWlsZCB0cmVlIGxpbmtzIGtpdHMvc2hlbmcgdG8gdGhlIGRldmljZSBwYWNrYWdlOyByZXNvbHZlIGZyb20gdGhlIHRyZWUsIG5vdCB0aHJvdWdoIHRoZSBsaW5rLgpST09UID0gUGF0aChfX2ZpbGVfXykuYWJzb2x1dGUoKS5wYXJlbnRzWzJdCnBpbnMgPSBqc29uLmxvYWRzKChST09UIC8gJ3NjcmlwdHMvZGF0YS9hZHJlbm8taW5wdXRzLmpzb24nKS5yZWFkX3RleHQoKSkKdHJlZSA9IFJPT1QgLyAnLmNhY2hlL2xpbnV4LWR0cycKZm9yIG5hbWUsIGV4cGVjdGVkIGluIHBpbnNbJ2JvYXJkJ11bJ3NoYTI1NiddLml0ZW1zKCk6CiAgICBwYXRoID0gdHJlZSAvIG5hbWUKICAgIGRhdGEgPSBwYXRoLnJlYWRsaW5rKCkuYXNfcG9zaXgoKS5lbmNvZGUoKSBpZiBwYXRoLmlzX3N5bWxpbmsoKSBlbHNlIHBhdGgucmVhZF9ieXRlcygpCiAgICBpZiBoYXNobGliLnNoYTI1NihkYXRhKS5oZXhkaWdlc3QoKSAhPSBleHBlY3RlZDoKICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KCdQaW5uZWQgYm9hcmQgc291cmNlIGRpZmZlcnM6ICcgKyBuYW1lKQpvdXRwdXQgPSBST09UIC8gJ2J1aWxkL2FkcmVuby1maXJtd2FyZScKb3V0cHV0Lm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKcHJlcHJvY2Vzc2VkID0gb3V0cHV0IC8gJ3NoZW5nLnByZXByb2Nlc3NlZC5kdHMnCndpdGggcHJlcHJvY2Vzc2VkLm9wZW4oJ3cnKSBhcyBzdHJlYW06CiAgICBzdWJwcm9jZXNzLnJ1bihbJ2NsYW5nJywgJy1FJywgJy1QJywgJy1ub3N0ZGluYycsICctdW5kZWYnLCAnLURfX0RUU19fJywgJy14JywgJ2Fzc2VtYmxlci13aXRoLWNwcCcsCiAgICAgICAgICAgICAgICAgICAgJy1JJywgdHJlZSAvICdpbmNsdWRlJywgdHJlZSAvICdhcmNoL2FybTY0L2Jvb3QvZHRzL3Fjb20vc204NTUwLXhpYW9taS1zaGVuZy5kdHMnXSwKICAgICAgICAgICAgICAgICAgIHN0ZG91dD1zdHJlYW0sIGNoZWNrPVRydWUpCmR0YiA9IG91dHB1dCAvICdzaGVuZy5kdGInCndpdGggKG91dHB1dCAvICdkdGMubG9nJykub3BlbigndycpIGFzIGxvZzoKICAgIHN1YnByb2Nlc3MucnVuKFsnZHRjJywgJy1JJywgJ2R0cycsICctTycsICdkdGInLCAnLW8nLCBkdGIsIHByZXByb2Nlc3NlZF0sIHN0ZGVycj1sb2csIGNoZWNrPVRydWUpCgoKZGVmIHByb3Aobm9kZSwgbmFtZSwga2luZD0neCcpOgogICAgcmV0dXJuIHN1YnByb2Nlc3MuY2hlY2tfb3V0cHV0KFsnZmR0Z2V0JywgJy10Jywga2luZCwgZHRiLCBub2RlLCBuYW1lXSwgdGV4dD1UcnVlKS5zdHJpcCgpCgoKZGVmIGNlbGxzKG5vZGUsIG5hbWUpOgogICAgcmV0dXJuIFtpbnQod29yZCwgMTYpIGZvciB3b3JkIGluIHByb3Aobm9kZSwgbmFtZSkuc3BsaXQoKV0KCgpkZWYgcmVxdWlyZSh2YWx1ZSwgbWVzc2FnZSk6CiAgICBpZiBub3QgdmFsdWU6CiAgICAgICAgcmFpc2UgU3lzdGVtRXhpdChtZXNzYWdlKQoKCm5vZGVzID0gZGljdChncHU9Jy9zb2MvZ3B1QDNkMDAwMDAnLCBnbXU9Jy9zb2MvZ211QDNkNmEwMDAnLAogICAgICAgICAgICAgc21tdT0nL3NvYy9pb21tdUAzZGEwMDAwJywgZ3B1Y2M9Jy9zb2MvY2xvY2stY29udHJvbGxlckAzZDkwMDAwJykKcmVzb3VyY2VzID0ge30KZm9yIG5hbWUsIG5vZGUgaW4gbm9kZXMuaXRlbXMoKToKICAgIHZhbHVlcyA9IGNlbGxzKG5vZGUsICdyZWcnKQogICAgcmVxdWlyZShsZW4odmFsdWVzKSAlIDQgPT0gMCwgJ1JlcXVpcmUgNjQtYml0IGFkZHJlc3Mvc2l6ZSByZWdpc3RlciByYW5nZXMnKQogICAgcmFuZ2VzID0gW2RpY3QoYmFzZT0odmFsdWVzW2ldIDw8IDMyKSB8IHZhbHVlc1tpICsgMV0sIGJ5dGVzPSh2YWx1ZXNbaSArIDJdIDw8IDMyKSB8IHZhbHVlc1tpICsgM10pCiAgICAgICAgICAgICAgZm9yIGkgaW4gcmFuZ2UoMCwgbGVuKHZhbHVlcyksIDQpXQogICAgcmVzb3VyY2VzW25hbWVdID0gZGljdChub2RlPW5vZGUsIGNvbXBhdGlibGU9cHJvcChub2RlLCAnY29tcGF0aWJsZScsICdzJyksIHJhbmdlcz1yYW5nZXMpCnJlcXVpcmUocHJvcChub2Rlc1snZ3B1J10sICdzdGF0dXMnLCAncycpID09ICdva2F5JyBhbmQKICAgICAgICByZXNvdXJjZXNbJ2dwdSddWydjb21wYXRpYmxlJ10gPT0gJ3Fjb20sYWRyZW5vLTQzMDUwYTAxIHFjb20sYWRyZW5vJyBhbmQKICAgICAgICByZXNvdXJjZXNbJ2dtdSddWydjb21wYXRpYmxlJ10gPT0gJ3Fjb20sYWRyZW5vLWdtdS03NDAuMSBxY29tLGFkcmVuby1nbXUnLCAnUGlubmVkIGVuYWJsZWQgR1BVL0dNVSBpZGVudGl0eScpCnNtbXUgPSBjZWxscyhub2Rlc1snc21tdSddLCAncGhhbmRsZScpWzBdCnJlcXVpcmUoY2VsbHMobm9kZXNbJ2dwdSddLCAnaW9tbXVzJykgPT0gW3NtbXUsIDAsIDAsIHNtbXUsIDEsIDBdIGFuZAogICAgICAgIGNlbGxzKG5vZGVzWydnbXUnXSwgJ2lvbW11cycpID09IFtzbW11LCA1LCAwXSwgJ0V4YWN0IEdQVSBzdHJlYW1zIDAvMSBhbmQgR01VIHN0cmVhbSA1IG11c3QgYmluZCB0aGUgc2FtZSBBZHJlbm8gU01NVScpCnphcCA9IG5vZGVzWydncHUnXSArICcvemFwLXNoYWRlcicKcmVxdWlyZShwcm9wKHphcCwgJ2Zpcm13YXJlLW5hbWUnLCAncycpID09ICdxY29tL3NtODU1MC9zaGVuZy9hNzQwX3phcC5tYm4nLCAnUmVhbCBib2FyZC1zcGVjaWZpYyBaQVAgaW5wdXQnKQpyZXNlcnZhdGlvbiA9ICcvcmVzZXJ2ZWQtbWVtb3J5L2dwdS1taWNyby1jb2RlLXJlZ2lvbkA5YjA5YTAwMCcKcmVxdWlyZShjZWxscyhyZXNlcnZhdGlvbiwgJ3BoYW5kbGUnKSA9PSBjZWxscyh6YXAsICdtZW1vcnktcmVnaW9uJykgYW5kCiAgICAgICAgY2VsbHMocmVzZXJ2YXRpb24sICdyZWcnKSA9PSBbMCwgMHg5YjA5YTAwMCwgMCwgMHgyMDAwXSwgJ1pBUCByZXNlcnZhdGlvbiBiaW5kaW5nJykKc3VicHJvY2Vzcy5ydW4oWydmZHRnZXQnLCBkdGIsIHJlc2VydmF0aW9uLCAnbm8tbWFwJ10sIGNhcHR1cmVfb3V0cHV0PVRydWUsIGNoZWNrPVRydWUpCmNhdGFsb2cgPSBST09UIC8gJy5jYWNoZS9hZHJlbm8tc291cmNlL2RyaXZlcnMvZ3B1L2RybS9tc20vYWRyZW5vL2E2eHhfY2F0YWxvZy5jJwpyZXF1aXJlKGhhc2hsaWIuc2hhMjU2KGNhdGFsb2cucmVhZF9ieXRlcygpKS5oZXhkaWdlc3QoKSA9PQogICAgICAgIHBpbnNbJ2xpbnV4J11bJ2ZpbGVzJ11bJ2RyaXZlcnMvZ3B1L2RybS9tc20vYWRyZW5vL2E2eHhfY2F0YWxvZy5jJ11bJ3NoYTI1NiddLCAnUGlubmVkIEdQVSBjYXRhbG9nIGlkZW50aXR5JykKcmVjb3JkID0gcmUuc2VhcmNoKHInXC5jaGlwX2lkcyA9IEFEUkVOT19DSElQX0lEU1woMHg0MzA1MGEwMVwpKFtcc1xTXSo/KVwucHJlZW1wdF9yZWNvcmRfc2l6ZScsIGNhdGFsb2cucmVhZF90ZXh0KCkpCnJlcXVpcmUocmVjb3JkIGFuZCBhbGwodG9rZW4gaW4gcmVjb3JkWzFdIGZvciB0b2tlbiBpbgogICAgICAgIFsnQURSRU5PXzdYWF9HRU4yJywgJ2E3NDBfc3FlLmZ3JywgJ2dtdV9nZW43MDIwMC5iaW4nLCAnLmdtZW0gPSAzICogU1pfMU0nLCAnYTd4eF9ncHVfZnVuY3MnXSksICdNYXRjaGluZyA3NDAgR1BVIGltcGxlbWVudGF0aW9uIGFuZCBmaXJtd2FyZSBjYXRhbG9nJykKKG91dHB1dCAvICdzaGVuZy1wbGF0Zm9ybS5qc29uJykud3JpdGVfdGV4dChqc29uLmR1bXBzKGRpY3QoCiAgICBsaW51eF9jb21taXQ9cGluc1snbGludXgnXVsnY29tbWl0J10sIGJvYXJkX2NvbW1pdD1waW5zWydib2FyZCddWydjb21taXQnXSwKICAgIGNvbXBpbGVkX2R0Yl9zaGEyNTY9aGFzaGxpYi5zaGEyNTYoZHRiLnJlYWRfYnl0ZXMoKSkuaGV4ZGlnZXN0KCksIHJlc291cmNlcz1yZXNvdXJjZXMsCiAgICBncHVfc3RyZWFtcz1bMCwgMV0sIGdtdV9zdHJlYW09NSwgemFwX3Jlc2VydmVkX2J5dGVzPTgxOTIsCiAgICBzdGF0aWNfb25seT1UcnVlLCBoYXJkd2FyZV9yZWdpc3RlcnNfb2JzZXJ2ZWQ9RmFsc2UsIHNtbXVfcGFnZV9nZW9tZXRyeV9xdWFsaWZpZWQ9RmFsc2UsCiAgICBnbXVfc3RhcnRlZD1GYWxzZSwgZ3B1X3N1Ym1pc3Npb25fcXVhbGlmaWVkPUZhbHNlLCBtZXRhbF9xdWFsaWZpZWQ9RmFsc2UpLCBpbmRlbnQ9MikgKyAnXG4nKQpwcmludCgnUEFTUzogcGlubmVkIGVuYWJsZWQgQTc0MCBpZGVudGl0eSwgR1BVL0dNVS9TTU1VIHJlc291cmNlcywgZXhhY3Qgc3RyZWFtIGJpbmRpbmdzIGFuZCBaQVAgcmVzZXJ2YXRpb247IHNvdXJjZSBldmlkZW5jZSBvbmx5JykK
+#!/usr/bin/env python3
+"""Check pinned sheng GPU resources in compiled DTS; source evidence only."""
+import hashlib
+import json
+from pathlib import Path
+import re
+import subprocess
+
+# The build tree links kits/sheng to the device package; resolve from the tree, not through the link.
+ROOT = Path(__file__).absolute().parents[2]
+pins = json.loads((ROOT / 'scripts/data/adreno-inputs.json').read_text())
+tree = ROOT / '.cache/linux-dts'
+for name, expected in pins['board']['sha256'].items():
+    path = tree / name
+    data = path.readlink().as_posix().encode() if path.is_symlink() else path.read_bytes()
+    if hashlib.sha256(data).hexdigest() != expected:
+        raise SystemExit('Pinned board source differs: ' + name)
+output = ROOT / 'build/adreno-firmware'
+output.mkdir(parents=True, exist_ok=True)
+preprocessed = output / 'sheng.preprocessed.dts'
+with preprocessed.open('w') as stream:
+    subprocess.run(['clang', '-E', '-P', '-nostdinc', '-undef', '-D__DTS__', '-x', 'assembler-with-cpp',
+                    '-I', tree / 'include', tree / 'arch/arm64/boot/dts/qcom/sm8550-xiaomi-sheng.dts'],
+                   stdout=stream, check=True)
+dtb = output / 'sheng.dtb'
+with (output / 'dtc.log').open('w') as log:
+    subprocess.run(['dtc', '-I', 'dts', '-O', 'dtb', '-o', dtb, preprocessed], stderr=log, check=True)
+
+
+def prop(node, name, kind='x'):
+    return subprocess.check_output(['fdtget', '-t', kind, dtb, node, name], text=True).strip()
+
+
+def cells(node, name):
+    return [int(word, 16) for word in prop(node, name).split()]
+
+
+def require(value, message):
+    if not value:
+        raise SystemExit(message)
+
+
+nodes = dict(gpu='/soc/gpu@3d00000', gmu='/soc/gmu@3d6a000',
+             smmu='/soc/iommu@3da0000', gpucc='/soc/clock-controller@3d90000')
+resources = {}
+for name, node in nodes.items():
+    values = cells(node, 'reg')
+    require(len(values) % 4 == 0, 'Require 64-bit address/size register ranges')
+    ranges = [dict(base=(values[i] << 32) | values[i + 1], bytes=(values[i + 2] << 32) | values[i + 3])
+              for i in range(0, len(values), 4)]
+    resources[name] = dict(node=node, compatible=prop(node, 'compatible', 's'), ranges=ranges)
+require(prop(nodes['gpu'], 'status', 's') == 'okay' and
+        resources['gpu']['compatible'] == 'qcom,adreno-43050a01 qcom,adreno' and
+        resources['gmu']['compatible'] == 'qcom,adreno-gmu-740.1 qcom,adreno-gmu', 'Pinned enabled GPU/GMU identity')
+smmu = cells(nodes['smmu'], 'phandle')[0]
+require(cells(nodes['gpu'], 'iommus') == [smmu, 0, 0, smmu, 1, 0] and
+        cells(nodes['gmu'], 'iommus') == [smmu, 5, 0], 'Exact GPU streams 0/1 and GMU stream 5 must bind the same Adreno SMMU')
+zap = nodes['gpu'] + '/zap-shader'
+require(prop(zap, 'firmware-name', 's') == 'qcom/sm8550/sheng/a740_zap.mbn', 'Real board-specific ZAP input')
+reservation = '/reserved-memory/gpu-micro-code-region@9b09a000'
+require(cells(reservation, 'phandle') == cells(zap, 'memory-region') and
+        cells(reservation, 'reg') == [0, 0x9b09a000, 0, 0x2000], 'ZAP reservation binding')
+subprocess.run(['fdtget', dtb, reservation, 'no-map'], capture_output=True, check=True)
+catalog = ROOT / '.cache/adreno-source/drivers/gpu/drm/msm/adreno/a6xx_catalog.c'
+require(hashlib.sha256(catalog.read_bytes()).hexdigest() ==
+        pins['linux']['files']['drivers/gpu/drm/msm/adreno/a6xx_catalog.c']['sha256'], 'Pinned GPU catalog identity')
+record = re.search(r'\.chip_ids = ADRENO_CHIP_IDS\(0x43050a01\)([\s\S]*?)\.preempt_record_size', catalog.read_text())
+require(record and all(token in record[1] for token in
+        ['ADRENO_7XX_GEN2', 'a740_sqe.fw', 'gmu_gen70200.bin', '.gmem = 3 * SZ_1M', 'a7xx_gpu_funcs']), 'Matching 740 GPU implementation and firmware catalog')
+(output / 'sheng-platform.json').write_text(json.dumps(dict(
+    linux_commit=pins['linux']['commit'], board_commit=pins['board']['commit'],
+    compiled_dtb_sha256=hashlib.sha256(dtb.read_bytes()).hexdigest(), resources=resources,
+    gpu_streams=[0, 1], gmu_stream=5, zap_reserved_bytes=8192,
+    static_only=True, hardware_registers_observed=False, smmu_page_geometry_qualified=False,
+    gmu_started=False, gpu_submission_qualified=False, metal_qualified=False), indent=2) + '\n')
+print('PASS: pinned enabled A740 identity, GPU/GMU/SMMU resources, exact stream bindings and ZAP reservation; source evidence only')

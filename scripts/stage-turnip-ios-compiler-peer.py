@@ -1,1 +1,121 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJTdGFnZSBvbmx5IG93biBRRU1VIGNvbXBpbGVyIGNvZGUgaW50byBhIGNsb25lZCBtdXRhYmxlIERhdGEgZml4dHVyZS4iIiIKaW1wb3J0IGhhc2hsaWIKaW1wb3J0IGpzb24KZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCBwbGlzdGxpYgppbXBvcnQgcmUKaW1wb3J0IHNodXRpbAppbXBvcnQgc3RydWN0CmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCBzeXMKaW1wb3J0IHV1aWQKClJPT1QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpPVVQgPSBST09UIC8gJ2J1aWxkL3R1cm5pcC1pb3MtY29tcGlsZXItcGVlcicKc3lzLnBhdGguaW5zZXJ0KDAsIHN0cihST09UIC8gJ2tpdHMvWG51UHJlbGluaycpKQpmcm9tIG5hdGl2ZV9wcmVsaW5rIGltcG9ydCBtYWNobwoKCmRlZiByZXF1aXJlKHZhbHVlLCByZWFzb24pOgogICAgaWYgbm90IHZhbHVlOgogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQocmVhc29uKQoKCmRlZiBzaGEocGF0aCk6CiAgICByZXR1cm4gaGFzaGxpYi5zaGEyNTYocGF0aC5yZWFkX2J5dGVzKCkpLmhleGRpZ2VzdCgpCgoKZGVmIGNvZGVfaWRlbnRpdHkocGF0aCk6CiAgICByYXcgPSBwYXRoLnJlYWRfYnl0ZXMoKQogICAgaW1hZ2UgPSBtYWNobyhyYXcpICAjIGFsc28gcmVxdWlyZXMgb3JkaW5hcnkgQVJNNjQgc3VidHlwZSAwCiAgICBjb2RlID0ge3NbJ25hbWUnXSArICcuJyArIHRbJ25hbWUnXTogaGFzaGxpYi5zaGEyNTYocmF3W3RbJ2ZpbGVvZmYnXTp0WydmaWxlb2ZmJ10gKyB0WydzaXplJ11dKS5oZXhkaWdlc3QoKQogICAgICAgICAgICBmb3IgcyBpbiBpbWFnZVsnc2VnbWVudHMnXSBpZiBzWydpbml0cHJvdCddICYgNCBmb3IgdCBpbiBzWydzZWN0aW9ucyddfQogICAgaWRzID0gW3Jhd1thdCArIDg6YXQgKyAyNF0uaGV4KCkgZm9yIGNvbW1hbmQsIGF0LCBsZW5ndGggaW4gaW1hZ2VbJ2NvbW1hbmRzJ10gaWYgY29tbWFuZCA9PSAweDFiIGFuZCBsZW5ndGggPT0gMjRdCiAgICBwbGF0Zm9ybXMgPSBbc3RydWN0LnVucGFja19mcm9tKCc8SScsIHJhdywgYXQgKyA4KVswXSBmb3IgY29tbWFuZCwgYXQsIF8gaW4gaW1hZ2VbJ2NvbW1hbmRzJ10gaWYgY29tbWFuZCA9PSAweDMyXQogICAgcmVxdWlyZShjb2RlIGFuZCBsZW4oaWRzKSA9PSAxIGFuZCBwbGF0Zm9ybXMgPT0gWzJdLCAnRXhhY3QgaU9TIGNvZGUvYnVpbGQgaWRlbnRpdHkgcmVxdWlyZWQnKQogICAgcmV0dXJuIGRpY3QoY29kZV9zZWN0aW9uc19zaGEyNTY9Y29kZSwgbWFjaG9fdXVpZD1pZHNbMF0sIHBsYXRmb3JtPTIsIGNwdV9zdWJ0eXBlPTApCgoKZGVmIG93bl9zaWduYXR1cmUocGF0aCk6CiAgICBzdWJwcm9jZXNzLnJ1bihbJ2NvZGVzaWduJywgJy0tdmVyaWZ5JywgJy0tc3RyaWN0JywgcGF0aF0sIGNoZWNrPVRydWUsIGNhcHR1cmVfb3V0cHV0PVRydWUsIHRpbWVvdXQ9MzApCiAgICBkZXRhaWwgPSBzdWJwcm9jZXNzLnJ1bihbJ2NvZGVzaWduJywgJy0tZGlzcGxheScsICctLXZlcmJvc2U9NCcsIHBhdGhdLCBjaGVjaz1UcnVlLCBjYXB0dXJlX291dHB1dD1UcnVlLCB0ZXh0PVRydWUsIHRpbWVvdXQ9MzApLnN0ZGVycgogICAgbWF0Y2ggPSByZS5zZWFyY2gocideQ0RIYXNoPShbYS1mMC05XXs0MH0pJCcsIGRldGFpbCwgcmUuTSkKICAgIHJlcXVpcmUobWF0Y2ggYW5kIHJlLnNlYXJjaChyJ15QYWdlIHNpemU9NDA5NiQnLCBkZXRhaWwsIHJlLk0pLCAnT3duIDRLIENvZGVEaXJlY3RvcnkgcmVxdWlyZWQnKQogICAgcmV0dXJuIG1hdGNoWzFdCgoKYnVpbGQgPSBqc29uLmxvYWRzKChPVVQgLyAnYnVpbGQtcmVwb3J0Lmpzb24nKS5yZWFkX3RleHQoKSkKZm9yIG5hbWUsIGRpZ2VzdCBpbiBidWlsZFsnc291cmNlcyddLml0ZW1zKCk6CiAgICByZXF1aXJlKHNoYShST09UIC8gbmFtZSkgPT0gZGlnZXN0LCAnRXhhY3QgY3Jvc3MtYnVpbHQgc291cmNlOiAnICsgbmFtZSkKcmVxdWlyZShzaGEoUk9PVCAvICdidWlsZC90dXJuaXAtc21va2UvTmF0aXZlVHVybmlwU2hhZGVycy5oJykgPT0gYnVpbGRbJ3NoYWRlcl9maXh0dXJlX3NoYTI1NiddLAogICAgICAgICdFeGFjdCBhdXRob3JlZCBzaGFkZXIgZml4dHVyZScpCnJlcXVpcmUoJ2RyaXZlcnMvQWRyZW5vNzQwL05hdGl2ZUFkcmVub1ZtQWxpYXMuaCcgaW4gYnVpbGRbJ3NvdXJjZXMnXSwgJ0NvbXBsZXRlIGN1cnJlbnQgVk0gaGVhZGVyIGRlcGVuZGVuY3kgcmVxdWlyZWQnKQpmb3IgbmFtZSwgaW5mbyBpbiBidWlsZFsnb3V0cHV0cyddLml0ZW1zKCk6CiAgICByZXF1aXJlKHNoYShPVVQgLyBuYW1lKSA9PSBpbmZvWydzaGEyNTYnXSBhbmQgb3duX3NpZ25hdHVyZShPVVQgLyBuYW1lKSA9PSBpbmZvWydjZGhhc2gnXSwgJ0V4YWN0IG93biBzaWduZWQgY3Jvc3MtYnVpbGQnKQpkcml2ZXIgPSBST09UIC8gJ2J1aWxkL21lc2EtdHUtaW9zL3NyYy9mcmVlZHJlbm8vdnVsa2FuL2xpYnZ1bGthbl9mcmVlZHJlbm8uZHlsaWInCnJlcXVpcmUoc2hhKGRyaXZlcikgPT0gYnVpbGRbJ2lvc19kcml2ZXJfaW5wdXQnXVsnc2hhMjU2J10sICdFeGFjdCBpT1MgZHJpdmVyIGlucHV0JykKaWRlbnRpdHkgPSBjb2RlX2lkZW50aXR5KGRyaXZlcikKaW1hZ2UgPSBPVVQgLyAnY29tcGlsZXItZGF0YS0zMi5jZHInCnJlcXVpcmUobm90IGltYWdlLmV4aXN0cygpLCAnUHJlc2VydmUgdGhlIGV4aXN0aW5nIGNvbXBpbGVyIERhdGEgb2JzZXJ2YXRpb24nKQpyZXF1aXJlKHNodXRpbC5kaXNrX3VzYWdlKFJPT1QpLmZyZWUgPiA1ICogMTAyNCoqMyArIDEyOCAqIDEwMjQqKjIsICdQcmVzZXJ2ZSA1IEdpQiBmcmVlJykKc2lnbmVkX2RyaXZlciA9IE9VVCAvICdsaWJ2dWxrYW5fZnJlZWRyZW5vLmR5bGliJwpzaHV0aWwuY29weWZpbGUoZHJpdmVyLCBzaWduZWRfZHJpdmVyKQpzdWJwcm9jZXNzLnJ1bihbJ2NvZGVzaWduJywgJy0tZm9yY2UnLCAnLS1zaWduJywgJy0nLCAnLS1wYWdlc2l6ZScsICc0MDk2JywgJy0taWRlbnRpZmllcicsCiAgICAgICAgICAgICAgICAnb3JnLmJsdS1zaGFya3kub2ZmbGluZS10dXJuaXAtY29tcGlsZXIuZHJpdmVyJywgc2lnbmVkX2RyaXZlcl0sIGNoZWNrPVRydWUsIHRpbWVvdXQ9MzApCnJlcXVpcmUoY29kZV9pZGVudGl0eShzaWduZWRfZHJpdmVyKSA9PSBpZGVudGl0eSBhbmQgc2hhKGRyaXZlcikgPT0gYnVpbGRbJ2lvc19kcml2ZXJfaW5wdXQnXVsnc2hhMjU2J10sCiAgICAgICAgJ093biBzaWduaW5nIG11c3QgcHJlc2VydmUgZHJpdmVyIGNvZGUgYW5kIGJ1aWxkIElEOyBzb3VyY2UgaW5wdXQgcmVtYWlucyB1bmNoYW5nZWQnKQpkcml2ZXJfY2RoYXNoID0gb3duX3NpZ25hdHVyZShzaWduZWRfZHJpdmVyKQpoYXNoZXMgPSBzb3J0ZWQoW2RyaXZlcl9jZGhhc2hdICsgW3ZbJ2NkaGFzaCddIGZvciB2IGluIGJ1aWxkWydvdXRwdXRzJ10udmFsdWVzKCldKQpvd24gPSBzdHJ1Y3QucGFjaygnPEkxNnNJJywgMiwgdXVpZC51dWlkNSh1dWlkLk5BTUVTUEFDRV9VUkwsICdvZmZsaW5lLWlvcy1jb21waWxlcjonICsgJzonLmpvaW4oaGFzaGVzKSkuYnl0ZXMsIGxlbihoYXNoZXMpKQpvd24gKz0gYicnLmpvaW4oYnl0ZXMuZnJvbWhleChoKSArIGJ5dGVzKFsyLCAwLCAwLCAwXSkgZm9yIGggaW4gaGFzaGVzKQpvcmlnaW5hbCA9IChST09UIC8gJ2J1aWxkL29yaWdpbmFsLXN0YXRpYy1zeXN0ZW0tdHJ1c3Qvb3JpZ2luYWwtc3RhdGljLXN5c3RlbS5idW5kbGUnKS5yZWFkX2J5dGVzKCkKcmVxdWlyZShoYXNobGliLnNoYTI1NihvcmlnaW5hbCkuaGV4ZGlnZXN0KCkgPT0gJzc0MTZjYTRmODM3NzE0NjYyNmJiMjg0ZTIxMzNjNzZiZWU2Y2I0ZTNlZTBhZjVkNjQ4YjE4NjIzNWE3MzIzYTcnLAogICAgICAgICdFeGFjdCBvcmlnaW5hbCBPUy9TeXN0ZW1PUyB0cnVzdCBidW5kbGUnKQpyZXF1aXJlKHN0cnVjdC51bnBhY2tfZnJvbSgnPEknLCBvcmlnaW5hbClbMF0gPT0gMiwgJ1R3byBjb21wbGV0ZSBvcmlnaW5hbCB0cnVzdCBtb2R1bGVzJykKc3RhcnRzID0gc3RydWN0LnVucGFja19mcm9tKCc8MkknLCBvcmlnaW5hbCwgNCkKbW9kdWxlcyA9IFtvd24sIG9yaWdpbmFsW3N0YXJ0c1swXTpzdGFydHNbMV1dLCBvcmlnaW5hbFtzdGFydHNbMV06XV0KcmVxdWlyZShbaGFzaGxpYi5zaGEyNTYoeCkuaGV4ZGlnZXN0KCkgZm9yIHggaW4gbW9kdWxlc1sxOl1dID09IFsKICAgICdkYTg4NDYwZTZlNTEzNDM4ZDUzMDdlNWM1MjZmNzY0OTdhNzQ3NTQ0NzZhMjRkYTI5ZjIzOWYwYzkwMTIwZmMyJywKICAgICdkMTIxYmE4OTE2N2UwM2FhZmQwMGZhNjg3YzMwY2Q4ZWJjNGNjYWZkMTBjMTQwOGFkYjJiYTNkZTEyNDAzNjUxJ10sICdDb21wbGV0ZSBvcmlnaW5hbCBtb2R1bGVzIHVuY2hhbmdlZCcpCm9mZnNldHMsIGN1cnNvciA9IFtdLCA0ICsgNCAqIGxlbihtb2R1bGVzKQpmb3IgbW9kdWxlIGluIG1vZHVsZXM6CiAgICBvZmZzZXRzLmFwcGVuZChjdXJzb3IpCiAgICBjdXJzb3IgKz0gbGVuKG1vZHVsZSkKdHJ1c3QgPSBzdHJ1Y3QucGFjaygnPDRJJywgbGVuKG1vZHVsZXMpLCAqb2Zmc2V0cykgKyBiJycuam9pbihtb2R1bGVzKQooT1VUIC8gJ29mZmxpbmUtdHJ1c3QuYnVuZGxlJykud3JpdGVfYnl0ZXModHJ1c3QpCnNlZWQgPSBST09UIC8gJ2J1aWxkL293bmVyLWRhdGEtZml4dHVyZS9vd25lci1kYXRhLTMyLmNkcicKc2VlZF9yZXBvcnQgPSBqc29uLmxvYWRzKHNlZWQud2l0aF9uYW1lKCdzZWVkLmpzb24nKS5yZWFkX3RleHQoKSkKcmVxdWlyZShzaGEoc2VlZCkgPT0gc2VlZF9yZXBvcnRbJ3NoYTI1NiddLCAnRXhhY3Qgb3duIGluaXRpYWwgRGF0YSBzZWVkJykKc2h1dGlsLmNvcHlmaWxlKHNlZWQsIGltYWdlKQptb3VudCA9IE9VVCAvICdkYXRhLW1vdW50Jwptb3VudC5ta2RpcihleGlzdF9vaz1UcnVlKQphdHRhY2hlZCA9IHBsaXN0bGliLmxvYWRzKHN1YnByb2Nlc3MuY2hlY2tfb3V0cHV0KFsnaGRpdXRpbCcsICdhdHRhY2gnLCBpbWFnZSwgJy1yZWFkd3JpdGUnLCAnLW5vYnJvd3NlJywgJy1vd25lcnMnLCAnb2ZmJywKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICctbW91bnRwb2ludCcsIG1vdW50LCAnLXBsaXN0J10sIHRpbWVvdXQ9MzApKQpkZXZpY2UgPSBhdHRhY2hlZFsnc3lzdGVtLWVudGl0aWVzJ11bMF1bJ2Rldi1lbnRyeSddCnN0YWdlZCA9IHt9CnRyeToKICAgIGluZm8gPSBwbGlzdGxpYi5sb2FkcyhzdWJwcm9jZXNzLmNoZWNrX291dHB1dChbJ2Rpc2t1dGlsJywgJ2luZm8nLCAnLXBsaXN0JywgbW91bnRdLCB0aW1lb3V0PTMwKSkKICAgIHJlcXVpcmUoaW5mb1snVm9sdW1lVVVJRCddID09IHNlZWRfcmVwb3J0Wyd2b2x1bWVfdXVpZCddLCAnQ2xvbmVkIERhdGEgdm9sdW1lIGlkZW50aXR5JykKICAgIGZpbGVzID0gW09VVCAvIG5hbWUgZm9yIG5hbWUgaW4gYnVpbGRbJ291dHB1dHMnXV0gKyBbc2lnbmVkX2RyaXZlcl0KICAgIHJlcXVpcmUoc2h1dGlsLmRpc2tfdXNhZ2UobW91bnQpLmZyZWUgPiBzdW0ocC5zdGF0KCkuc3Rfc2l6ZSBmb3IgcCBpbiBmaWxlcykgKyAxMDI0KioyLCAnU3VmZmljaWVudCBmaXh0dXJlIHNwYWNlJykKICAgIChtb3VudCAvICd0bXAnKS5ta2RpcihleGlzdF9vaz1UcnVlKQogICAgYWRkb25zID0gbW91bnQgLyAndG1wL25hdGl2ZS1jb21waWxlci1hZGRvbnMvT2ZmbGluZVR1cm5pcENvbXBpbGVyJwogICAgYWRkb25zLm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKICAgIGZvciBwYXRoIGluIGZpbGVzOgogICAgICAgIGRlc3RpbmF0aW9uID0gKG1vdW50IC8gJ3RtcCcgaWYgcGF0aC5uYW1lIGluICgnYWlyLW5hdGl2ZScsICdjb21waWxlci13b3JrZXInKSBlbHNlIGFkZG9ucykgLyBwYXRoLm5hbWUKICAgICAgICBzaHV0aWwuY29weWZpbGUocGF0aCwgZGVzdGluYXRpb24pCiAgICAgICAgZGVzdGluYXRpb24uY2htb2QoMG83NTUpCiAgICAgICAgcmVxdWlyZShzaGEoZGVzdGluYXRpb24pID09IHNoYShwYXRoKSwgJ1N0YWdlZCBvd24gYmluYXJ5IGlkZW50aXR5JykKICAgICAgICBzdGFnZWRbcGF0aC5uYW1lXSA9IGRpY3Qoc2hhMjU2PXNoYShwYXRoKSwgYnl0ZXM9cGF0aC5zdGF0KCkuc3Rfc2l6ZSwgcGF0aD1zdHIoZGVzdGluYXRpb24ucmVsYXRpdmVfdG8obW91bnQpKSkKICAgIChtb3VudCAvICd0bXAvY29tcGlsZXItZGF0YS11dWlkJykud3JpdGVfdGV4dChzZWVkX3JlcG9ydFsndm9sdW1lX3V1aWQnXSkKZmluYWxseToKICAgIHN1YnByb2Nlc3MucnVuKFsnaGRpdXRpbCcsICdkZXRhY2gnLCBkZXZpY2VdLCBjaGVjaz1UcnVlLCB0aW1lb3V0PTMwKQpyZXBvcnQgPSBkaWN0KGJ5dGVzPWltYWdlLnN0YXQoKS5zdF9zaXplLCBzaGEyNTY9c2hhKGltYWdlKSwgc2VlZF9zaGEyNTY9c2VlZF9yZXBvcnRbJ3NoYTI1NiddLAogICAgICAgICAgICAgIHZvbHVtZV91dWlkPXNlZWRfcmVwb3J0Wyd2b2x1bWVfdXVpZCddLCBzdGFnZWQ9c3RhZ2VkLCBjcm9zc19idWlsZF9yZXBvcnRfc2hhMjU2PXNoYShPVVQgLyAnYnVpbGQtcmVwb3J0Lmpzb24nKSwKICAgICAgICAgICAgICBkcml2ZXJfc291cmNlX3NoYTI1Nj1zaGEoZHJpdmVyKSwgZHJpdmVyX293bl9zaWduZWRfc2hhMjU2PXNoYShzaWduZWRfZHJpdmVyKSwgZHJpdmVyX2NkaGFzaD1kcml2ZXJfY2RoYXNoLAogICAgICAgICAgICAgIGRyaXZlcl9pZGVudGl0eT1pZGVudGl0eSwgZHJpdmVyX2NvZGVfYW5kX2J1aWxkX2lkX3VuY2hhbmdlZD1UcnVlLCB0cnVzdF9idW5kbGVfc2hhMjU2PXNoYShPVVQgLyAnb2ZmbGluZS10cnVzdC5idW5kbGUnKSwKICAgICAgICAgICAgICBvcmlnaW5hbF90cnVzdF9tb2R1bGVzX3VuY2hhbmdlZD1UcnVlLCBvcmlnaW5hbF9vc19tb2RpZmllZD1GYWxzZSwgb3duX211dGFibGVfZGF0YT1UcnVlLAogICAgICAgICAgICAgIHFlbXVfb2JzZXJ2ZWQ9RmFsc2UsIGNvbXBpbGVyX2NhY2hlX3F1YWxpZmllZD1GYWxzZSwgZGVwbG95bWVudF9wZWVyPUZhbHNlLCBoYXJkd2FyZV9yZWFkeT1GYWxzZSkKKE9VVCAvICdkYXRhLXJlcG9ydC5qc29uJykud3JpdGVfdGV4dChqc29uLmR1bXBzKHJlcG9ydCwgaW5kZW50PTIpICsgJ1xuJykKcHJpbnQoJ1BBU1M6IG93biBjb21waWxlci9wZWVyIGFuZCBzYW1lLWNvZGUgaU9TIGRyaXZlciBzdGFnZWQgaW4gYSBjbG9uZWQgRGF0YSBmaXh0dXJlOyBvcmlnaW5hbCBpbWFnZXMvdHJ1c3QgbW9kdWxlcyB1bmNoYW5nZWQnKQo=
+#!/usr/bin/env python3
+"""Stage only own QEMU compiler code into a cloned mutable Data fixture."""
+import hashlib
+import json
+from pathlib import Path
+import plistlib
+import re
+import shutil
+import struct
+import subprocess
+import sys
+import uuid
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / 'build/turnip-ios-compiler-peer'
+sys.path.insert(0, str(ROOT / 'kits/XnuPrelink'))
+from native_prelink import macho
+
+
+def require(value, reason):
+    if not value:
+        raise SystemExit(reason)
+
+
+def sha(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def code_identity(path):
+    raw = path.read_bytes()
+    image = macho(raw)  # also requires ordinary ARM64 subtype 0
+    code = {s['name'] + '.' + t['name']: hashlib.sha256(raw[t['fileoff']:t['fileoff'] + t['size']]).hexdigest()
+            for s in image['segments'] if s['initprot'] & 4 for t in s['sections']}
+    ids = [raw[at + 8:at + 24].hex() for command, at, length in image['commands'] if command == 0x1b and length == 24]
+    platforms = [struct.unpack_from('<I', raw, at + 8)[0] for command, at, _ in image['commands'] if command == 0x32]
+    require(code and len(ids) == 1 and platforms == [2], 'Exact iOS code/build identity required')
+    return dict(code_sections_sha256=code, macho_uuid=ids[0], platform=2, cpu_subtype=0)
+
+
+def own_signature(path):
+    subprocess.run(['codesign', '--verify', '--strict', path], check=True, capture_output=True, timeout=30)
+    detail = subprocess.run(['codesign', '--display', '--verbose=4', path], check=True, capture_output=True, text=True, timeout=30).stderr
+    match = re.search(r'^CDHash=([a-f0-9]{40})$', detail, re.M)
+    require(match and re.search(r'^Page size=4096$', detail, re.M), 'Own 4K CodeDirectory required')
+    return match[1]
+
+
+build = json.loads((OUT / 'build-report.json').read_text())
+for name, digest in build['sources'].items():
+    require(sha(ROOT / name) == digest, 'Exact cross-built source: ' + name)
+require(sha(ROOT / 'build/turnip-smoke/NativeTurnipShaders.h') == build['shader_fixture_sha256'],
+        'Exact authored shader fixture')
+require('drivers/Adreno740/NativeAdrenoVmAlias.h' in build['sources'], 'Complete current VM header dependency required')
+for name, info in build['outputs'].items():
+    require(sha(OUT / name) == info['sha256'] and own_signature(OUT / name) == info['cdhash'], 'Exact own signed cross-build')
+driver = ROOT / 'build/mesa-tu-ios/src/freedreno/vulkan/libvulkan_freedreno.dylib'
+require(sha(driver) == build['ios_driver_input']['sha256'], 'Exact iOS driver input')
+identity = code_identity(driver)
+image = OUT / 'compiler-data-32.cdr'
+require(not image.exists(), 'Preserve the existing compiler Data observation')
+require(shutil.disk_usage(ROOT).free > 5 * 1024**3 + 128 * 1024**2, 'Preserve 5 GiB free')
+signed_driver = OUT / 'libvulkan_freedreno.dylib'
+shutil.copyfile(driver, signed_driver)
+subprocess.run(['codesign', '--force', '--sign', '-', '--pagesize', '4096', '--identifier',
+                'org.blu-sharky.offline-turnip-compiler.driver', signed_driver], check=True, timeout=30)
+require(code_identity(signed_driver) == identity and sha(driver) == build['ios_driver_input']['sha256'],
+        'Own signing must preserve driver code and build ID; source input remains unchanged')
+driver_cdhash = own_signature(signed_driver)
+hashes = sorted([driver_cdhash] + [v['cdhash'] for v in build['outputs'].values()])
+own = struct.pack('<I16sI', 2, uuid.uuid5(uuid.NAMESPACE_URL, 'offline-ios-compiler:' + ':'.join(hashes)).bytes, len(hashes))
+own += b''.join(bytes.fromhex(h) + bytes([2, 0, 0, 0]) for h in hashes)
+original = (ROOT / 'build/original-static-system-trust/original-static-system.bundle').read_bytes()
+require(hashlib.sha256(original).hexdigest() == '7416ca4f8377146626bb284e2133c76bee6cb4e3ee0af5d648b186235a7323a7',
+        'Exact original OS/SystemOS trust bundle')
+require(struct.unpack_from('<I', original)[0] == 2, 'Two complete original trust modules')
+starts = struct.unpack_from('<2I', original, 4)
+modules = [own, original[starts[0]:starts[1]], original[starts[1]:]]
+require([hashlib.sha256(x).hexdigest() for x in modules[1:]] == [
+    'da88460e6e513438d5307e5c526f76497a74754476a24da29f239f0c90120fc2',
+    'd121ba89167e03aafd00fa687c30cd8ebc4ccafd10c1408adb2ba3de12403651'], 'Complete original modules unchanged')
+offsets, cursor = [], 4 + 4 * len(modules)
+for module in modules:
+    offsets.append(cursor)
+    cursor += len(module)
+trust = struct.pack('<4I', len(modules), *offsets) + b''.join(modules)
+(OUT / 'offline-trust.bundle').write_bytes(trust)
+seed = ROOT / 'build/owner-data-fixture/owner-data-32.cdr'
+seed_report = json.loads(seed.with_name('seed.json').read_text())
+require(sha(seed) == seed_report['sha256'], 'Exact own initial Data seed')
+shutil.copyfile(seed, image)
+mount = OUT / 'data-mount'
+mount.mkdir(exist_ok=True)
+attached = plistlib.loads(subprocess.check_output(['hdiutil', 'attach', image, '-readwrite', '-nobrowse', '-owners', 'off',
+                                                 '-mountpoint', mount, '-plist'], timeout=30))
+device = attached['system-entities'][0]['dev-entry']
+staged = {}
+try:
+    info = plistlib.loads(subprocess.check_output(['diskutil', 'info', '-plist', mount], timeout=30))
+    require(info['VolumeUUID'] == seed_report['volume_uuid'], 'Cloned Data volume identity')
+    files = [OUT / name for name in build['outputs']] + [signed_driver]
+    require(shutil.disk_usage(mount).free > sum(p.stat().st_size for p in files) + 1024**2, 'Sufficient fixture space')
+    (mount / 'tmp').mkdir(exist_ok=True)
+    addons = mount / 'tmp/native-compiler-addons/OfflineTurnipCompiler'
+    addons.mkdir(parents=True, exist_ok=True)
+    for path in files:
+        destination = (mount / 'tmp' if path.name in ('air-native', 'compiler-worker') else addons) / path.name
+        shutil.copyfile(path, destination)
+        destination.chmod(0o755)
+        require(sha(destination) == sha(path), 'Staged own binary identity')
+        staged[path.name] = dict(sha256=sha(path), bytes=path.stat().st_size, path=str(destination.relative_to(mount)))
+    (mount / 'tmp/compiler-data-uuid').write_text(seed_report['volume_uuid'])
+finally:
+    subprocess.run(['hdiutil', 'detach', device], check=True, timeout=30)
+report = dict(bytes=image.stat().st_size, sha256=sha(image), seed_sha256=seed_report['sha256'],
+              volume_uuid=seed_report['volume_uuid'], staged=staged, cross_build_report_sha256=sha(OUT / 'build-report.json'),
+              driver_source_sha256=sha(driver), driver_own_signed_sha256=sha(signed_driver), driver_cdhash=driver_cdhash,
+              driver_identity=identity, driver_code_and_build_id_unchanged=True, trust_bundle_sha256=sha(OUT / 'offline-trust.bundle'),
+              original_trust_modules_unchanged=True, original_os_modified=False, own_mutable_data=True,
+              qemu_observed=False, compiler_cache_qualified=False, deployment_peer=False, hardware_ready=False)
+(OUT / 'data-report.json').write_text(json.dumps(report, indent=2) + '\n')
+print('PASS: own compiler/peer and same-code iOS driver staged in a cloned Data fixture; original images/trust modules unchanged')

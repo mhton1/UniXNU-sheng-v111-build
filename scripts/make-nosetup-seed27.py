@@ -1,1 +1,50 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJpUGFkT1MgMjcgRGF0YSBzZWVkIHRoYXQgc2tpcHMgU2V0dXAgYnV0IHN0aWxsIHJ1bnMgZGF0YSBtaWdyYXRpb24gKHdoaWNoIGluc3RhbGxzIHRoZSBzdGFnZWQgc3lzdGVtIGFwcHMpLCB3aXRoIHRoZSByZW5kZXIKc2VydmVyJ3MgZnJhbWVidWZmZXIgcHJlZmVyZW5jZXMgb2YgYWRkLWdwdS1wbHVnaW4tZGF0YS5weSAtLXB1Ymxpc2ggKG5vIGRlZXAgUkdoQSBmcmFtZWJ1ZmZlciwgbm8gY29tcHJlc3Npb24pLgp1c2FnZTogbWFrZS1ub3NldHVwLXNlZWQyNy5weSBCQVNFLmRiciBPVVRQVVQuZGJyIFstLWtlZXAtbWlncmF0aW9uXSAgIChCQVNFOiBkYXRhLXNlZWQtMjE1Zy1za2lwKQotLWtlZXAtbWlncmF0aW9uIGtlZXBzIGNvbS5hcHBsZS5taWdyYXRpb24gKG5vIGZpcnN0LWJvb3QgZGF0YSBtaWdyYXRpb246IG9uIDI3IGl0IGtlcHQgYWxsIGNvcmVzIGJ1c3kgZm9yIG92ZXIgMjAgbWludXRlcywgYW5kIDE3J3MKc2VlZCBza2lwcGVkIGl0IHRvbyB3aGlsZSBpdHMgc3RhZ2VkIGFwcHMgc3RpbGwgYXBwZWFyZWQpLiIiIgppbXBvcnQgcGxpc3RsaWIsIHN1YnByb2Nlc3MsIHN5cywgdGVtcGZpbGUKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoClRSRUUgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1syXSAvICdVbmlYTlUvb3V0L3NoZW5nL3RyZWUnCnN5cy5wYXRoLmluc2VydCgwLCBzdHIoVFJFRSAvICdkcml2ZXJzL0RhcndpbkJvb3QvVGVzdCcpKQppbXBvcnQgcGFja2VkX3JhbWRpc2sKa2VlcCA9ICctLWtlZXAtbWlncmF0aW9uJyBpbiBzeXMuYXJndlsxOl0KYXJncyA9IFthIGZvciBhIGluIHN5cy5hcmd2WzE6XSBpZiBhICE9ICctLWtlZXAtbWlncmF0aW9uJ10KYmFzZSwgb3V0cHV0ID0gUGF0aChhcmdzWzBdKS5yZXNvbHZlKCksIFBhdGgoYXJnc1sxXSkucmVzb2x2ZSgpCmlmIG91dHB1dC5leGlzdHMoKToKICAgIHN5cy5leGl0KCdSZWZ1c2UgdG8gb3ZlcndyaXRlICcgKyBzdHIob3V0cHV0KSkKbG9naWNhbCwgZXh0ZW50cyA9IHBhY2tlZF9yYW1kaXNrLnJlZ2lvbnMoYmFzZS5yZWFkX2J5dGVzKCkpCndpdGggdGVtcGZpbGUuVGVtcG9yYXJ5RGlyZWN0b3J5KHByZWZpeD0nc2VlZDI3LScpIGFzIHRkOgogICAgcmF3ID0gUGF0aCh0ZCkgLyAnc2VlZC5yYXcnCiAgICB3aXRoIHJhdy5vcGVuKCd3YicpIGFzIGY6CiAgICAgICAgZi50cnVuY2F0ZShsb2dpY2FsKQogICAgICAgIGZvciBvZmZzZXQsIGRhdGEgaW4gZXh0ZW50czoKICAgICAgICAgICAgZi5zZWVrKG9mZnNldCk7IGYud3JpdGUoZGF0YSkKICAgIG1vdW50ID0gUGF0aCh0ZCkgLyAnbW91bnQnOyBtb3VudC5ta2RpcigpCiAgICBhdHRhY2hlZCA9IHBsaXN0bGliLmxvYWRzKHN1YnByb2Nlc3MuY2hlY2tfb3V0cHV0KFsnaGRpdXRpbCcsICdhdHRhY2gnLCAnLWltYWdla2V5JywgJ2Rpc2tpbWFnZS1jbGFzcz1DUmF3RGlza0ltYWdlJywgJy1ub2Jyb3dzZScsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAnLW93bmVycycsICdvZmYnLCAnLW1vdW50cG9pbnQnLCBzdHIobW91bnQpLCAnLXBsaXN0Jywgc3RyKHJhdyldKSkKICAgIGRldmljZSA9IGF0dGFjaGVkWydzeXN0ZW0tZW50aXRpZXMnXVswXVsnZGV2LWVudHJ5J10KICAgIHRyeToKICAgICAgICBtaWdyYXRpb24gPSBtb3VudCAvICdtb2JpbGUvTGlicmFyeS9QcmVmZXJlbmNlcy9jb20uYXBwbGUubWlncmF0aW9uLnBsaXN0JwogICAgICAgIGlmIG5vdCBtaWdyYXRpb24uZXhpc3RzKCk6CiAgICAgICAgICAgIHN5cy5leGl0KCdubyBjb20uYXBwbGUubWlncmF0aW9uLnBsaXN0OiB3cm9uZyBiYXNlIHNlZWQ/JykKICAgICAgICBpZiBub3Qga2VlcDoKICAgICAgICAgICAgbWlncmF0aW9uLnVubGluaygpCiAgICAgICAgZm9yIGhvbWUsIG5hbWUgaW4gWyhoLCBuKSBmb3IgaCBpbiAoJ21vYmlsZScsICdyb290JykgZm9yIG4gaW4gKCdiYWNrYm9hcmRkLnBsaXN0JywgJy5HbG9iYWxQcmVmZXJlbmNlcy5wbGlzdCcpXToKICAgICAgICAgICAgZGlyZWN0b3J5ID0gbW91bnQgLyBob21lIC8gJ0xpYnJhcnkvUHJlZmVyZW5jZXMnCiAgICAgICAgICAgIGRpcmVjdG9yeS5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCiAgICAgICAgICAgIGZpbGUgPSBkaXJlY3RvcnkgLyBuYW1lCiAgICAgICAgICAgIHZhbHVlcyA9IHBsaXN0bGliLmxvYWRzKGZpbGUucmVhZF9ieXRlcygpKSBpZiBmaWxlLmV4aXN0cygpIGVsc2Uge30KICAgICAgICAgICAgdmFsdWVzLnVwZGF0ZSh7J0NBRW5hYmxlRGVlcEZyYW1lYnVmZmVyJzogRmFsc2UsICdDQUVuYWJsZUZyYW1lYnVmZmVyQ29tcHJlc3Npb24nOiBGYWxzZSwgJ0NBRW5hYmxlSU9TdXJmYWNlQ29tcHJlc3Npb24nOiBGYWxzZX0pCiAgICAgICAgICAgIGZpbGUud3JpdGVfYnl0ZXMocGxpc3RsaWIuZHVtcHModmFsdWVzLCBmbXQ9cGxpc3RsaWIuRk1UX0JJTkFSWSkpCiAgICAgICAgICAgIGZpbGUuY2htb2QoMG82NDQpCiAgICAgICAgICAgIHByaW50KCdwcmVmcycsIGZpbGUucmVsYXRpdmVfdG8obW91bnQpKQogICAgZmluYWxseToKICAgICAgICBzdWJwcm9jZXNzLnJ1bihbJ2hkaXV0aWwnLCAnZGV0YWNoJywgZGV2aWNlXSwgY2hlY2s9VHJ1ZSkKICAgIHdpdGggcmF3Lm9wZW4oJ3JiJykgYXMgZjoKICAgICAgICBoZWFkID0gZi5yZWFkKDY0KQogICAgaWYgaGVhZFszMjozNl0gIT0gYidOWFNCJzoKICAgICAgICBzeXMuZXhpdCgnVGhlIGVkaXRlZCBpbWFnZSBpcyBubyBBUEZTIGNvbnRhaW5lciBhbnkgbW9yZScpCiAgICBvdXRwdXQucGFyZW50Lm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKICAgIHByaW50KHBhY2tlZF9yYW1kaXNrLnBhY2socmF3LCBvdXRwdXQpKQo=
+#!/usr/bin/env python3
+"""iPadOS 27 Data seed that skips Setup but still runs data migration (which installs the staged system apps), with the render
+server's framebuffer preferences of add-gpu-plugin-data.py --publish (no deep RGhA framebuffer, no compression).
+usage: make-nosetup-seed27.py BASE.dbr OUTPUT.dbr [--keep-migration]   (BASE: data-seed-215g-skip)
+--keep-migration keeps com.apple.migration (no first-boot data migration: on 27 it kept all cores busy for over 20 minutes, and 17's
+seed skipped it too while its staged apps still appeared)."""
+import plistlib, subprocess, sys, tempfile
+from pathlib import Path
+TREE = Path(__file__).resolve().parents[2] / 'UniXNU/out/sheng/tree'
+sys.path.insert(0, str(TREE / 'drivers/DarwinBoot/Test'))
+import packed_ramdisk
+keep = '--keep-migration' in sys.argv[1:]
+args = [a for a in sys.argv[1:] if a != '--keep-migration']
+base, output = Path(args[0]).resolve(), Path(args[1]).resolve()
+if output.exists():
+    sys.exit('Refuse to overwrite ' + str(output))
+logical, extents = packed_ramdisk.regions(base.read_bytes())
+with tempfile.TemporaryDirectory(prefix='seed27-') as td:
+    raw = Path(td) / 'seed.raw'
+    with raw.open('wb') as f:
+        f.truncate(logical)
+        for offset, data in extents:
+            f.seek(offset); f.write(data)
+    mount = Path(td) / 'mount'; mount.mkdir()
+    attached = plistlib.loads(subprocess.check_output(['hdiutil', 'attach', '-imagekey', 'diskimage-class=CRawDiskImage', '-nobrowse',
+                                                       '-owners', 'off', '-mountpoint', str(mount), '-plist', str(raw)]))
+    device = attached['system-entities'][0]['dev-entry']
+    try:
+        migration = mount / 'mobile/Library/Preferences/com.apple.migration.plist'
+        if not migration.exists():
+            sys.exit('no com.apple.migration.plist: wrong base seed?')
+        if not keep:
+            migration.unlink()
+        for home, name in [(h, n) for h in ('mobile', 'root') for n in ('backboardd.plist', '.GlobalPreferences.plist')]:
+            directory = mount / home / 'Library/Preferences'
+            directory.mkdir(parents=True, exist_ok=True)
+            file = directory / name
+            values = plistlib.loads(file.read_bytes()) if file.exists() else {}
+            values.update({'CAEnableDeepFramebuffer': False, 'CAEnableFramebufferCompression': False, 'CAEnableIOSurfaceCompression': False})
+            file.write_bytes(plistlib.dumps(values, fmt=plistlib.FMT_BINARY))
+            file.chmod(0o644)
+            print('prefs', file.relative_to(mount))
+    finally:
+        subprocess.run(['hdiutil', 'detach', device], check=True)
+    with raw.open('rb') as f:
+        head = f.read(64)
+    if head[32:36] != b'NXSB':
+        sys.exit('The edited image is no APFS container any more')
+    output.parent.mkdir(parents=True, exist_ok=True)
+    print(packed_ramdisk.pack(raw, output))

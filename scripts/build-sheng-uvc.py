@@ -1,1 +1,218 @@
-IyBTUERYLUxpY2Vuc2UtSWRlbnRpZmllcjogQlNELTItQ2xhdXNlLVBhdGVudAoiIiJCdWlsZCBhbmQgUEFDLXZlcmlmeSB0aGUgc2hlbmcgcHVyZS1rZXJuZWwgVmlydHVhbCBVVkMgMS4xIGNhbWVyYSBkcml2ZXIgYWdhaW5zdCBJT1VTQkhvc3RGYW1pbHkuIiIiCmltcG9ydCBqc29uCmltcG9ydCBzdWJwcm9jZXNzCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKCmRlZiBfZW1pdF9jbGFzc19oZWFkZXIoYWJpX2NscywgaW9zdmNfZGVjbHMpOgogICAgY2xzID0gYWJpX2Nsc1siY2xhc3MiXQogICAgYmFzZV9zbG90cyA9IGFiaV9jbHNbImJhc2Vfc2xvdHMiXQogICAgc2xvdHMgPSBhYmlfY2xzWyJzbG90cyJdCiAgICBtZXRob2RzID0ge2ludChrKTogdiBmb3IgaywgdiBpbiBhYmlfY2xzWyJtZXRob2RzIl0uaXRlbXMoKX0KICAgIG1hY3JvcyA9IHtpbnQoayk6IHYgZm9yIGssIHYgaW4gYWJpX2Nscy5nZXQoIm1hY3JvcyIsIHt9KS5pdGVtcygpfQogICAgbGluZXMgPSBbXQogICAgZm9yIHNsb3QsIG1hY3JvIGluIHNvcnRlZChtYWNyb3MuaXRlbXMoKSk6CiAgICAgICAgbGluZXMuYXBwZW5kKGYiI2RlZmluZSB7bWFjcm99IHttZXRob2RzW3Nsb3RdWyduYW1lJ119IikKICAgIGxpbmVzLmFwcGVuZChmImNsYXNzIHtjbHN9IDogcHVibGljIElPU2VydmljZSB7eyIpCiAgICBsaW5lcy5hcHBlbmQoZiIgICAgT1NEZWNsYXJlQWJzdHJhY3RTdHJ1Y3RvcnMoe2Nsc30pIikKICAgIGxpbmVzLmFwcGVuZChmIiAgICB1bnNpZ25lZCBjaGFyIG9yaWdpbmFsUHJpdmF0ZVt7YWJpX2Nsc1snaW5zdGFuY2Vfc2l6ZSddfSAtIHNpemVvZihJT1NlcnZpY2UpXTsiKQogICAgbGluZXMuYXBwZW5kKCJwdWJsaWM6IikKICAgIGZvciBkZWNsIGluIGlvc3ZjX2RlY2xzOgogICAgICAgIGxpbmVzLmFwcGVuZChmIiAgICB7ZGVjbH0iKQogICAgZm9yIGkgaW4gcmFuZ2UoYmFzZV9zbG90cywgbGVuKHNsb3RzKSk6CiAgICAgICAgbSA9IG1ldGhvZHNbaV0KICAgICAgICBxdWFsID0gIiBjb25zdCIgaWYgbS5nZXQoImNvbnN0IikgZWxzZSAiIgogICAgICAgIGxpbmVzLmFwcGVuZChmIiAgICB2aXJ0dWFsIHttWydyZXR1cm5zJ119IHttWyduYW1lJ119KHttWydwYXJhbWV0ZXJzJ119KXtxdWFsfTsiKQogICAgbGluZXMuYXBwZW5kKCJ9OyIpCiAgICBsaW5lcy5hcHBlbmQoZidzdGF0aWNfYXNzZXJ0KHNpemVvZih7Y2xzfSkgPT0ge2FiaV9jbHNbImluc3RhbmNlX3NpemUiXX0sICJ7Y2xzfSBpbnN0YW5jZSBzaXplIik7JykKICAgIHJldHVybiAiXG4iLmpvaW4obGluZXMpICsgIlxuIgoKCl9IQ19JT1NWQ19ERUNMUyA9IFsKICAgICJ2b2lkIGZyZWUoKSBvdmVycmlkZTsiLAogICAgImJvb2wgaW5pdChPU0RpY3Rpb25hcnkgKnByb3BlcnRpZXMgPSBudWxscHRyKSBvdmVycmlkZTsiLAogICAgIklPUmV0dXJuIHNldFByb3BlcnRpZXMoT1NPYmplY3QgKnByb3BlcnRpZXMpIG92ZXJyaWRlOyIsCiAgICAiYm9vbCBkaWRUZXJtaW5hdGUoSU9TZXJ2aWNlICpwcm92aWRlciwgSU9PcHRpb25CaXRzIG9wdGlvbnMsIGJvb2wgKmRlZmVyKSBvdmVycmlkZTsiLAogICAgInZvaWQgc3lzdGVtV2lsbFNodXRkb3duKElPT3B0aW9uQml0cyBzcGVjaWZpZXIpIG92ZXJyaWRlOyIsCiAgICAidm9pZCByZWdpc3RlclNlcnZpY2UoSU9PcHRpb25CaXRzIG9wdGlvbnMgPSAwKSBvdmVycmlkZTsiLAogICAgImJvb2wgc3RhcnQoSU9TZXJ2aWNlICpwcm92aWRlcikgb3ZlcnJpZGU7IiwKICAgICJ2b2lkIHN0b3AoSU9TZXJ2aWNlICpwcm92aWRlcikgb3ZlcnJpZGU7IiwKICAgICJib29sIG9wZW4oSU9TZXJ2aWNlICpmb3JDbGllbnQsIElPT3B0aW9uQml0cyBvcHRpb25zID0gMCwgdm9pZCAqYXJnID0gbnVsbHB0cikgb3ZlcnJpZGU7IiwKICAgICJ2b2lkIGNsb3NlKElPU2VydmljZSAqZm9yQ2xpZW50LCBJT09wdGlvbkJpdHMgb3B0aW9ucyA9IDApIG92ZXJyaWRlOyIsCiAgICAiYm9vbCBoYW5kbGVPcGVuKElPU2VydmljZSAqZm9yQ2xpZW50LCBJT09wdGlvbkJpdHMgb3B0aW9ucywgdm9pZCAqYXJnKSBvdmVycmlkZTsiLAogICAgInZvaWQgaGFuZGxlQ2xvc2UoSU9TZXJ2aWNlICpmb3JDbGllbnQsIElPT3B0aW9uQml0cyBvcHRpb25zKSBvdmVycmlkZTsiLAogICAgImJvb2wgaGFuZGxlSXNPcGVuKGNvbnN0IElPU2VydmljZSAqZm9yQ2xpZW50KSBjb25zdCBvdmVycmlkZTsiLAogICAgImJvb2wgdGVybWluYXRlKElPT3B0aW9uQml0cyBvcHRpb25zID0gMCkgb3ZlcnJpZGU7IiwKICAgICJib29sIG1hdGNoUHJvcGVydHlUYWJsZShPU0RpY3Rpb25hcnkgKnRhYmxlLCBTSW50MzIgKnNjb3JlKSBvdmVycmlkZTsiLAogICAgImJvb2wgYXR0YWNoKElPU2VydmljZSAqcHJvdmlkZXIpIG92ZXJyaWRlOyIsCiAgICAiSU9Xb3JrTG9vcCAqZ2V0V29ya0xvb3AoKSBjb25zdCBvdmVycmlkZTsiLAogICAgIklPUmV0dXJuIG1lc3NhZ2UoVUludDMyIHR5cGUsIElPU2VydmljZSAqcHJvdmlkZXIsIHZvaWQgKmFyZ3VtZW50ID0gbnVsbHB0cikgb3ZlcnJpZGU7IiwKICAgICJ2b2lkIFBNc3RvcCgpIG92ZXJyaWRlOyIsCiAgICAiSU9SZXR1cm4gc2V0UG93ZXJTdGF0ZSh1bnNpZ25lZCBsb25nIHBvd2VyU3RhdGVPcmRpbmFsLCBJT1NlcnZpY2UgKndoYXREZXZpY2UpIG92ZXJyaWRlOyIsCiAgICAidW5zaWduZWQgbG9uZyBtYXhDYXBhYmlsaXR5Rm9yRG9tYWluU3RhdGUoSU9QTVBvd2VyRmxhZ3MgZG9tYWluU3RhdGUpIG92ZXJyaWRlOyIsCiAgICAidW5zaWduZWQgbG9uZyBpbml0aWFsUG93ZXJTdGF0ZUZvckRvbWFpblN0YXRlKElPUE1Qb3dlckZsYWdzIGRvbWFpblN0YXRlKSBvdmVycmlkZTsiLAogICAgIklPUmV0dXJuIHBvd2VyU3RhdGVXaWxsQ2hhbmdlVG8oSU9QTVBvd2VyRmxhZ3MgY2FwYWJpbGl0aWVzLCB1bnNpZ25lZCBsb25nIHN0YXRlTnVtYmVyLCBJT1NlcnZpY2UgKndoYXREZXZpY2UpIG92ZXJyaWRlOyIsCiAgICAiSU9SZXR1cm4gcG93ZXJTdGF0ZURpZENoYW5nZVRvKElPUE1Qb3dlckZsYWdzIGNhcGFiaWxpdGllcywgdW5zaWduZWQgbG9uZyBzdGF0ZU51bWJlciwgSU9TZXJ2aWNlICp3aGF0RGV2aWNlKSBvdmVycmlkZTsiLApdCgpfUE9SVF9JT1NWQ19ERUNMUyA9IFsKICAgICJ2b2lkIGZyZWUoKSBvdmVycmlkZTsiLAogICAgImJvb2wgaW5pdChPU0RpY3Rpb25hcnkgKnByb3BlcnRpZXMgPSBudWxscHRyKSBvdmVycmlkZTsiLAogICAgIklPUmV0dXJuIHNldFByb3BlcnRpZXMoT1NPYmplY3QgKnByb3BlcnRpZXMpIG92ZXJyaWRlOyIsCiAgICAiYm9vbCBpbml0KElPUmVnaXN0cnlFbnRyeSAqZnJvbSwgY29uc3QgSU9SZWdpc3RyeVBsYW5lICppblBsYW5lKSBvdmVycmlkZTsiLAogICAgImJvb2wgd2lsbFRlcm1pbmF0ZShJT1NlcnZpY2UgKnByb3ZpZGVyLCBJT09wdGlvbkJpdHMgb3B0aW9ucykgb3ZlcnJpZGU7IiwKICAgICJib29sIGRpZFRlcm1pbmF0ZShJT1NlcnZpY2UgKnByb3ZpZGVyLCBJT09wdGlvbkJpdHMgb3B0aW9ucywgYm9vbCAqZGVmZXIpIG92ZXJyaWRlOyIsCiAgICAidm9pZCBzeXN0ZW1XaWxsU2h1dGRvd24oSU9PcHRpb25CaXRzIHNwZWNpZmllcikgb3ZlcnJpZGU7IiwKICAgICJ2b2lkIHJlZ2lzdGVyU2VydmljZShJT09wdGlvbkJpdHMgb3B0aW9ucyA9IDApIG92ZXJyaWRlOyIsCiAgICAiYm9vbCBzdGFydChJT1NlcnZpY2UgKnByb3ZpZGVyKSBvdmVycmlkZTsiLAogICAgInZvaWQgc3RvcChJT1NlcnZpY2UgKnByb3ZpZGVyKSBvdmVycmlkZTsiLAogICAgImJvb2wgb3BlbihJT1NlcnZpY2UgKmZvckNsaWVudCwgSU9PcHRpb25CaXRzIG9wdGlvbnMgPSAwLCB2b2lkICphcmcgPSBudWxscHRyKSBvdmVycmlkZTsiLAogICAgInZvaWQgY2xvc2UoSU9TZXJ2aWNlICpmb3JDbGllbnQsIElPT3B0aW9uQml0cyBvcHRpb25zID0gMCkgb3ZlcnJpZGU7IiwKICAgICJib29sIGhhbmRsZU9wZW4oSU9TZXJ2aWNlICpmb3JDbGllbnQsIElPT3B0aW9uQml0cyBvcHRpb25zLCB2b2lkICphcmcpIG92ZXJyaWRlOyIsCiAgICAidm9pZCBoYW5kbGVDbG9zZShJT1NlcnZpY2UgKmZvckNsaWVudCwgSU9PcHRpb25CaXRzIG9wdGlvbnMpIG92ZXJyaWRlOyIsCiAgICAiYm9vbCBoYW5kbGVJc09wZW4oY29uc3QgSU9TZXJ2aWNlICpmb3JDbGllbnQpIGNvbnN0IG92ZXJyaWRlOyIsCiAgICAiSU9Xb3JrTG9vcCAqZ2V0V29ya0xvb3AoKSBjb25zdCBvdmVycmlkZTsiLAogICAgIklPUmV0dXJuIG1lc3NhZ2UoVUludDMyIHR5cGUsIElPU2VydmljZSAqcHJvdmlkZXIsIHZvaWQgKmFyZ3VtZW50ID0gbnVsbHB0cikgb3ZlcnJpZGU7IiwKICAgICJJT1JldHVybiBzZXRQb3dlclN0YXRlKHVuc2lnbmVkIGxvbmcgcG93ZXJTdGF0ZU9yZGluYWwsIElPU2VydmljZSAqd2hhdERldmljZSkgb3ZlcnJpZGU7IiwKICAgICJ1bnNpZ25lZCBsb25nIG1heENhcGFiaWxpdHlGb3JEb21haW5TdGF0ZShJT1BNUG93ZXJGbGFncyBkb21haW5TdGF0ZSkgb3ZlcnJpZGU7IiwKICAgICJ1bnNpZ25lZCBsb25nIGluaXRpYWxQb3dlclN0YXRlRm9yRG9tYWluU3RhdGUoSU9QTVBvd2VyRmxhZ3MgZG9tYWluU3RhdGUpIG92ZXJyaWRlOyIsCiAgICAiSU9SZXR1cm4gcG93ZXJTdGF0ZVdpbGxDaGFuZ2VUbyhJT1BNUG93ZXJGbGFncyBjYXBhYmlsaXRpZXMsIHVuc2lnbmVkIGxvbmcgc3RhdGVOdW1iZXIsIElPU2VydmljZSAqd2hhdERldmljZSkgb3ZlcnJpZGU7IiwKICAgICJJT1JldHVybiBwb3dlclN0YXRlRGlkQ2hhbmdlVG8oSU9QTVBvd2VyRmxhZ3MgY2FwYWJpbGl0aWVzLCB1bnNpZ25lZCBsb25nIHN0YXRlTnVtYmVyLCBJT1NlcnZpY2UgKndoYXREZXZpY2UpIG92ZXJyaWRlOyIsCl0KCgpkZWYgZW1pdF91dmNfYWJpX2hlYWRlcihmaXh0dXJlLCBvdXRfcGF0aDogUGF0aCk6CiAgICBoZWFkZXIgPSAoCiAgICAgICAgIi8vIEdlbmVyYXRlZCBmcm9tIHNjcmlwdHMvdXNiLXV2Yy0yNkM1MDM1ci5qc29uOyBvcGFxdWUgSU9VU0JIb3N0RmFtaWx5IEFCSSBvbmx5LlxuIgogICAgICAgICIjcHJhZ21hIG9uY2VcbiIKICAgICAgICAiI2luY2x1ZGUgPElPS2l0L0lPU2VydmljZS5oPlxuIgogICAgICAgICIjaW5jbHVkZSA8SU9LaXQvSU9NZW1vcnlEZXNjcmlwdG9yLmg+XG4iCiAgICAgICAgIiNpbmNsdWRlIDxzdGRpbnQuaD5cblxuIgogICAgICAgICsgX2VtaXRfY2xhc3NfaGVhZGVyKGZpeHR1cmVbImNvbnRyb2xsZXIiXSwgX0hDX0lPU1ZDX0RFQ0xTKQogICAgICAgICsgIlxuIgogICAgICAgICsgX2VtaXRfY2xhc3NfaGVhZGVyKGZpeHR1cmVbInBvcnQiXSwgX1BPUlRfSU9TVkNfREVDTFMpCiAgICAgICAgKyAiIiIKLy8gRGlyZWN0IHZlcmlmaWVkIGhlbHBlciBiaW5kaW5ncyBpbnRvIElPVVNCSG9zdEZhbWlseSAvIEFwcGxlVVNCQ29tbW9uCmV4dGVybiAiQyIgewp2b2lkICp1dmNfcmVxX2dldF9waXBlKGNvbnN0IHZvaWQgKnJlcSkgX19hc21fXygiX19aTksxN0FwcGxlVVNCSU9SZXF1ZXN0N2dldFBpcGVFdiIpOwpJT1NlcnZpY2UgKnV2Y19yZXFfZ2V0X2RldmljZShjb25zdCB2b2lkICpyZXEpIF9fYXNtX18oIl9fWk5LMTdBcHBsZVVTQklPUmVxdWVzdDlnZXREZXZpY2VFdiIpOwp2b2lkIHV2Y19yZXFfY29tcGxldGUodm9pZCAqcmVxKSBfX2FzbV9fKCJfX1pOMTdBcHBsZVVTQklPUmVxdWVzdDhjb21wbGV0ZUV2Iik7CklPTWVtb3J5RGVzY3JpcHRvciAqdXZjX3JlcV9nZXRfYnVmZmVyKGNvbnN0IHZvaWQgKnJlcSkgX19hc21fXygiX19aTksxN0FwcGxlVVNCSU9SZXF1ZXN0OWdldEJ1ZmZlckV2Iik7CnVpbnQzMl90IHV2Y19yZXFfZ2V0X2lvX2xlbmd0aChjb25zdCB2b2lkICpyZXEpIF9fYXNtX18oIl9fWk5LMTdBcHBsZVVTQklPUmVxdWVzdDExZ2V0SU9MZW5ndGhFdiIpOwpjb25zdCB2b2lkICp1dmNfcmVxX2dldF9zZXR1cChjb25zdCB2b2lkICpyZXEpIF9fYXNtX18oIl9fWk5LMTdBcHBsZVVTQklPUmVxdWVzdDEwZ2V0UmVxdWVzdEV2Iik7CnZvaWQgdXZjX3JlcV9zZXRfc3RhdHVzKHZvaWQgKnJlcSwgSU9SZXR1cm4gc3RhdHVzKSBfX2FzbV9fKCJfX1pOMTdBcHBsZVVTQklPUmVxdWVzdDlzZXRTdGF0dXNFaSIpOwp2b2lkIHV2Y19yZXFfc2V0X2J5dGVzX3RyYW5zZmVycmVkKHZvaWQgKnJlcSwgdWludDMyX3QgYnl0ZXMpIF9fYXNtX18oIl9fWk4xN0FwcGxlVVNCSU9SZXF1ZXN0MTlzZXRCeXRlc1RyYW5zZmVycmVkRWoiKTsKdm9pZCB1dmNfcmVxX3NldF90aW1lc3RhbXAodm9pZCAqcmVxLCB1aW50NjRfdCB0cykgX19hc21fXygiX19aTjE3QXBwbGVVU0JJT1JlcXVlc3QxMnNldFRpbWVTdGFtcEV5Iik7CnVpbnQxNl90IHV2Y19kZXZfZ2V0X2FkZHJlc3MoY29uc3QgSU9TZXJ2aWNlICpkZXYpIF9fYXNtX18oIl9fWk5LMTVJT1VTQkhvc3REZXZpY2UxMGdldEFkZHJlc3NFdiIpOwp2b2lkICp1dmNfcGlwZV9jcmVhdGUoY29uc3Qgdm9pZCAqZXBEZXNjLCBjb25zdCB2b2lkICpjZmdEZXNjLCBBcHBsZVVTQkhvc3RDb250cm9sbGVyICpoYywKICAgICAgICAgICAgICAgICAgICAgIElPU2VydmljZSAqZGV2LCBJT1NlcnZpY2UgKmlmYWNlLCB1aW50OF90IHNwZWVkLCB1aW50MTZfdCBhZGRyKQogICAgX19hc21fXygiX19aTjEzSU9VU0JIb3N0UGlwZTI0d2l0aERlc2NyaXB0b3JzQW5kT3duZXJzRVBLTjExU3RhbmRhcmRVU0IxOEVuZHBvaW50RGVzY3JpcHRvckVQS05TMF8yM0NvbmZpZ3VyYXRpb25EZXNjcmlwdG9yRVAyMkFwcGxlVVNCSG9zdENvbnRyb2xsZXJQMTVJT1VTQkhvc3REZXZpY2VQMThJT1VTQkhvc3RJbnRlcmZhY2VodCIpOwpjb25zdCB2b2lkICp1dmNfcGlwZV9nZXRfZXBfZGVzYyh2b2lkICpwaXBlLCB1aW50MzJfdCBvcHRpb25zKQogICAgX19hc21fXygiX19aTjEzSU9VU0JIb3N0UGlwZTIxZ2V0RW5kcG9pbnREZXNjcmlwdG9yRU5TXzI5dEdldEVuZHBvaW50RGVzY3JpcHRvck9wdGlvbnNFIik7CklPUmV0dXJuIHV2Y19wb3J0X3Jlc2V0KElPU2VydmljZSAqcG9ydCwgdWludDMyX3QgZGVsYXlNcywgdWludDMyX3QgcmVhc29uKQogICAgX19hc21fXygiX19aTjE2QXBwbGVVU0JIb3N0UG9ydDVyZXNldEVqTlNfMzdBcHBsZVVTQkhvc3RQb3J0VGVybWluYXRlRGV2aWNlUmVhc29uRSIpOwp9CiIiIgogICAgKQogICAgb3V0X3BhdGgud3JpdGVfdGV4dChoZWFkZXIpCgoKZGVmIHZlcmlmeV91dmNfb2JqZWN0KGZpeHR1cmUsIG9ial9wYXRoOiBQYXRoLCBzbGlkZTogaW50LCBvYmplY3Rfc3ltYm9scywgb2JqZWN0X3Z0YWJsZSwgZGlzY3JpbWluYXRvciwgcmVxdWlyZSk6CiAgICByYXcgPSBvYmpfcGF0aC5yZWFkX2J5dGVzKCkKICAgIGZvdW5kID0gb2JqZWN0X3N5bWJvbHMocmF3KQogICAgYmluZGluZ3MgPSB7c3ltOiBpbnQodmFfcywgMTYpICsgc2xpZGUgZm9yIHN5bSwgdmFfcyBpbiBmaXh0dXJlWyJoZWxwZXJzIl0uaXRlbXMoKX0KICAgIGRhdGFfc3ltcyA9IHNldCgpCgogICAgZm9yIGtleSwgc3ViX3Z0LCBzdWJfcHJlZml4ZXMgaW4gKAogICAgICAgICgiY29udHJvbGxlciIsICJfX1pUVjI1U2hlbmdWaXJ0dWFsVXZjQ29udHJvbGxlciIsCiAgICAgICAgICgiX19aTjI1U2hlbmdWaXJ0dWFsVXZjQ29udHJvbGxlciIsICJfX1pOSzI1U2hlbmdWaXJ0dWFsVXZjQ29udHJvbGxlciIpKSwKICAgICAgICAoInBvcnQiLCAiX19aVFYxOVNoZW5nVmlydHVhbFV2Y1BvcnQiLAogICAgICAgICAoIl9fWk4xOVNoZW5nVmlydHVhbFV2Y1BvcnQiLCAiX19aTksxOVNoZW5nVmlydHVhbFV2Y1BvcnQiKSksCiAgICApOgogICAgICAgIGMgPSBmaXh0dXJlW2tleV0KICAgICAgICBiYXNlX2NscyA9IGNbImNsYXNzIl0KICAgICAgICBiYXNlX3RhZyA9IGYie2xlbihiYXNlX2Nscyl9e2Jhc2VfY2xzfSIKICAgICAgICBiYXNlX3Nsb3RzID0gY1siYmFzZV9zbG90cyJdCiAgICAgICAgc2xvdHMgPSBbKGludCh0LCAxNiksIGludChkLCAxNikpIGZvciB0LCBkIGluIGNbInNsb3RzIl1dCiAgICAgICAgcHVyZSA9IHNldChjWyJwdXJlX3Nsb3RzIl0pCgogICAgICAgIGZvciBzeW0sIHZhX3MgaW4gY1siYmluZGluZ3MiXS5pdGVtcygpOgogICAgICAgICAgICBiaW5kaW5nc1tzeW1dID0gaW50KHZhX3MsIDE2KSArIHNsaWRlCiAgICAgICAgICAgIGlmIHN5bS5lbmRzd2l0aCgiMTBnTWV0YUNsYXNzRSIpIG9yIHN5bS5zdGFydHN3aXRoKCJfX1pUViIpOgogICAgICAgICAgICAgICAgZGF0YV9zeW1zLmFkZChzeW0pCgogICAgICAgIGVudHJpZXMgPSBvYmplY3RfdnRhYmxlKHJhdywgZm91bmQsIHN1Yl92dCwgbGVuKHNsb3RzKSkKICAgICAgICByZXF1aXJlKGFsbChlbnRyaWVzKSwgZiJ7c3ViX3Z0fTogYXQgbGVhc3Qge2xlbihzbG90cyl9IHtiYXNlX2Nsc30gZW50cmllcyIpCiAgICAgICAgZm9yIGksIChuYW1lLCB3b3JkKSBpbiBlbnVtZXJhdGUoZW50cmllcyk6CiAgICAgICAgICAgIHJlcXVpcmUoCiAgICAgICAgICAgICAgICB3b3JkID4+IDYzIGFuZCAod29yZCA+PiA0OCkgJiAxIGFuZCAod29yZCA+PiA0OSkgJiAzID09IDAgYW5kICgod29yZCA+PiAzMikgJiAweEZGRkYpID09IHNsb3RzW2ldWzFdLAogICAgICAgICAgICAgICAgZiJ7c3ViX3Z0fSBzbG90IHtpfSAoe25hbWV9KSBzaWduZWQgd2l0aCBvcmlnaW5hbCBkaXZlcnNpdHkge3Nsb3RzW2ldWzFdOiN4fSIsCiAgICAgICAgICAgICkKICAgICAgICAgICAgaWYgYmFzZV90YWcgaW4gbmFtZToKICAgICAgICAgICAgICAgIHJlcXVpcmUoaSBub3QgaW4gcHVyZSwgZiJ7c3ViX3Z0fSBzbG90IHtpfSAoe25hbWV9KSBtdXN0IGltcGxlbWVudCBhYnN0cmFjdCB7YmFzZV9jbHN9IHNsb3QiKQogICAgICAgICAgICAgICAgcmVxdWlyZShiaW5kaW5ncy5zZXRkZWZhdWx0KG5hbWUsIHNsb3RzW2ldWzBdICsgc2xpZGUpID09IHNsb3RzW2ldWzBdICsgc2xpZGUsCiAgICAgICAgICAgICAgICAgICAgICAgIGYie25hbWV9OiB1bmlxdWUgb3JpZ2luYWwgYWRkcmVzcyIpCiAgICAgICAgICAgIGVsaWYgbm90IG5hbWUuc3RhcnRzd2l0aChzdWJfcHJlZml4ZXMpOgogICAgICAgICAgICAgICAgcmVxdWlyZShpIDwgYmFzZV9zbG90cywgZiJ7c3ViX3Z0fSBzbG90IHtpfSAoe25hbWV9KSBpbmhlcml0ZWQgZnJvbSBJT1NlcnZpY2UiKQoKICAgICAgICBmb3IgaWR4LCBfb3JpZ19zeW0gaW4gY1siaW9zZXJ2aWNlX292ZXJyaWRlcyJdOgogICAgICAgICAgICBpZiBpZHggaW4gKDAsIDEsIDcpOgogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgbmFtZSA9IGVudHJpZXNbaWR4XVswXQogICAgICAgICAgICByZXF1aXJlKGJhc2VfdGFnIGluIG5hbWUgb3IgbmFtZS5zdGFydHN3aXRoKHN1Yl9wcmVmaXhlcyksCiAgICAgICAgICAgICAgICAgICAgZiJ7c3ViX3Z0fSBzbG90IHtpZHh9ICh7bmFtZX0pIG11c3QgcmVhY2gge2Jhc2VfY2xzfSBvdmVycmlkZSIpCgogICAgICAgIHNsb3RfYnlfZGl2ID0ge2Q6IGkgZm9yIGksIChfLCBkKSBpbiBlbnVtZXJhdGUoc2xvdHMpfQogICAgICAgIGZvciBuYW1lIGluIHNvcnRlZCh7biBmb3IgbiwgXywgayBpbiBmb3VuZCBpZiBrID09IDEgYW5kIGJhc2VfdGFnIGluIG59IC0gc2V0KGJpbmRpbmdzKSk6CiAgICAgICAgICAgIHNsb3QgPSBzbG90X2J5X2Rpdi5nZXQoZGlzY3JpbWluYXRvcihuYW1lWzE6XSkpCiAgICAgICAgICAgIHJlcXVpcmUoc2xvdCBpcyBub3QgTm9uZSBhbmQgc2xvdCBub3QgaW4gcHVyZSwgZiJ7bmFtZX06IGNvbmNyZXRlIHtiYXNlX2Nsc30gc2xvdCIpCiAgICAgICAgICAgIGJpbmRpbmdzW25hbWVdID0gc2xvdHNbc2xvdF1bMF0gKyBzbGlkZQoKICAgIHJldHVybiBiaW5kaW5ncywgZGF0YV9zeW1zCgoKZGVmIGJ1aWxkX3ZpcnR1YWxfdXZjKGRldmljZSwgdHJlZSwgY2FtX2RpciwgYWJpX3NoYTI1NiwgY29tcGlsZV9jcHAsIHRyaXBsZSwgc2RrLCBsbHZtX2RpciwKICAgICAgICAgICAgICAgICAgICAgIHNsaWRlLCBvYmplY3Rfc3ltYm9scywgb2JqZWN0X3Z0YWJsZSwgZGlzY3JpbWluYXRvciwgcmVxdWlyZSk6CiAgICBmaXh0dXJlID0ganNvbi5sb2FkcygoZGV2aWNlIC8gInNjcmlwdHMvdXNiLXV2Yy0yNkM1MDM1ci5qc29uIikucmVhZF90ZXh0KCkpCiAgICByZXF1aXJlKGZpeHR1cmVbImtlcm5lbGNhY2hlX3NoYTI1NiJdID09IGFiaV9zaGEyNTYsICJWaXJ0dWFsIFVWQyBmaXh0dXJlIG1hdGNoZXMga2VybmVsY2FjaGUgU0hBLTI1NiIpCgogICAgb3V0ID0gdHJlZSAvICJidWlsZC9zaGVuZy11dmMiCiAgICBvdXQubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQogICAgZW1pdF91dmNfYWJpX2hlYWRlcihmaXh0dXJlLCBvdXQgLyAiT3JpZ2luYWxVc2JVdmNBQkkuaCIpCgogICAgb2JqID0gb3V0IC8gIlNoZW5nVmlydHVhbFV2Yy5vIgogICAgY29tcGlsZV9jcHAoZGV2aWNlIC8gInBhY2thZ2UvU2hlbmdWaXJ0dWFsVXZjLmNwcCIsIG9iaiwKICAgICAgICAgICAgICAgICgiLU96IiwgIi1JIiwgc3RyKG91dCksICItSSIsIHN0cihkZXZpY2UgLyAicGFja2FnZSIpLCAiLUkiLCBzdHIoY2FtX2RpciAvICJrZXJuZWwiKSwKICAgICAgICAgICAgICAgICAiLUkiLCBzdHIoY2FtX2RpciAvICJpbmNsdWRlIikpKQoKICAgIGJpbmRpbmdzLCBkYXRhX3N5bXMgPSB2ZXJpZnlfdXZjX29iamVjdCgKICAgICAgICBmaXh0dXJlLCBvYmosIHNsaWRlLCBvYmplY3Rfc3ltYm9scywgb2JqZWN0X3Z0YWJsZSwgZGlzY3JpbWluYXRvciwgcmVxdWlyZQogICAgKQoKICAgIGFzbV90ZXh0ID0gIi50ZXh0XG4ucDJhbGlnbiAyXG4iCiAgICBhc21fYWRkciA9ICIiCiAgICBmb3IgbmFtZSwgdmEgaW4gc29ydGVkKGJpbmRpbmdzLml0ZW1zKCkpOgogICAgICAgIGlmIG5hbWUgaW4gZGF0YV9zeW1zOgogICAgICAgICAgICBhc21fYWRkciArPSBmIi5nbG9ibCB7bmFtZX1cbi5zZXQge25hbWV9LCB7dmE6I3h9XG4iCiAgICAgICAgZWxzZToKICAgICAgICAgICAgYXNtX2FkZHIgKz0gZiIuZ2xvYmwge25hbWV9Lm9yaWdpbmFsXG4uc2V0IHtuYW1lfS5vcmlnaW5hbCwge3ZhOiN4fVxuIgogICAgICAgICAgICBhc21fdGV4dCArPSBmIi5nbG9ibCB7bmFtZX1cbntuYW1lfTpcbiBidGkgY1xuIGIge25hbWV9Lm9yaWdpbmFsXG4iCgogICAgKG91dCAvICJ1dmMtYmluZGluZ3MuUyIpLndyaXRlX3RleHQoYXNtX3RleHQpCiAgICAob3V0IC8gInV2Yy1hZGRyZXNzZXMuUyIpLndyaXRlX3RleHQoYXNtX2FkZHIpCiAgICBmb3Igc3RlbSBpbiAoInV2Yy1iaW5kaW5ncyIsICJ1dmMtYWRkcmVzc2VzIik6CiAgICAgICAgc3VicHJvY2Vzcy5ydW4oCiAgICAgICAgICAgIFsieGNydW4iLCAiY2xhbmciLCAiLXRhcmdldCIsIHRyaXBsZSwgIi1pc3lzcm9vdCIsIHN0cihzZGspLAogICAgICAgICAgICAgIi1jIiwgc3RyKG91dCAvIGYie3N0ZW19LlMiKSwgIi1vIiwgc3RyKG91dCAvIGYie3N0ZW19Lm8iKV0sCiAgICAgICAgICAgIGNoZWNrPVRydWUsCiAgICAgICAgKQoKICAgIGxhdGVfb2JqID0gb3V0IC8gIlNoZW5nVmlydHVhbFV2Yy5sYXRlLm8iCiAgICBzdWJwcm9jZXNzLnJ1bigKICAgICAgICBbc3RyKGxsdm1fZGlyIC8gImxsdm0tb2JqY29weSIpLCAiLS1yZW1vdmUtc2VjdGlvbj1fX0RBVEEsX19tb2RfaW5pdF9mdW5jIiwKICAgICAgICAgIi0tZ2xvYmFsaXplLXN5bWJvbD1fX0dMT0JBTF9fc3ViX0lfU2hlbmdWaXJ0dWFsVXZjLmNwcCIsIHN0cihvYmopLCBzdHIobGF0ZV9vYmopXSwKICAgICAgICBjaGVjaz1UcnVlLAogICAgKQogICAgcHJpbnQoZiJWaXJ0dWFsIFVWQzogdmVyaWZpZWQge2xlbihmaXh0dXJlWydjb250cm9sbGVyJ11bJ3Nsb3RzJ10pfSBIQyArIHtsZW4oZml4dHVyZVsncG9ydCddWydzbG90cyddKX0gUG9ydCBQQUMgdnRhYmxlIHNsb3RzIikKICAgIHJldHVybiBbbGF0ZV9vYmosIG91dCAvICJ1dmMtYmluZGluZ3MubyIsIG91dCAvICJ1dmMtYWRkcmVzc2VzLm8iXQo=
+# SPDX-License-Identifier: BSD-2-Clause-Patent
+"""Build and PAC-verify the sheng pure-kernel Virtual UVC 1.1 camera driver against IOUSBHostFamily."""
+import json
+import subprocess
+from pathlib import Path
+
+
+def _emit_class_header(abi_cls, iosvc_decls):
+    cls = abi_cls["class"]
+    base_slots = abi_cls["base_slots"]
+    slots = abi_cls["slots"]
+    methods = {int(k): v for k, v in abi_cls["methods"].items()}
+    macros = {int(k): v for k, v in abi_cls.get("macros", {}).items()}
+    lines = []
+    for slot, macro in sorted(macros.items()):
+        lines.append(f"#define {macro} {methods[slot]['name']}")
+    lines.append(f"class {cls} : public IOService {{")
+    lines.append(f"    OSDeclareAbstractStructors({cls})")
+    lines.append(f"    unsigned char originalPrivate[{abi_cls['instance_size']} - sizeof(IOService)];")
+    lines.append("public:")
+    for decl in iosvc_decls:
+        lines.append(f"    {decl}")
+    for i in range(base_slots, len(slots)):
+        m = methods[i]
+        qual = " const" if m.get("const") else ""
+        lines.append(f"    virtual {m['returns']} {m['name']}({m['parameters']}){qual};")
+    lines.append("};")
+    lines.append(f'static_assert(sizeof({cls}) == {abi_cls["instance_size"]}, "{cls} instance size");')
+    return "\n".join(lines) + "\n"
+
+
+_HC_IOSVC_DECLS = [
+    "void free() override;",
+    "bool init(OSDictionary *properties = nullptr) override;",
+    "IOReturn setProperties(OSObject *properties) override;",
+    "bool didTerminate(IOService *provider, IOOptionBits options, bool *defer) override;",
+    "void systemWillShutdown(IOOptionBits specifier) override;",
+    "void registerService(IOOptionBits options = 0) override;",
+    "bool start(IOService *provider) override;",
+    "void stop(IOService *provider) override;",
+    "bool open(IOService *forClient, IOOptionBits options = 0, void *arg = nullptr) override;",
+    "void close(IOService *forClient, IOOptionBits options = 0) override;",
+    "bool handleOpen(IOService *forClient, IOOptionBits options, void *arg) override;",
+    "void handleClose(IOService *forClient, IOOptionBits options) override;",
+    "bool handleIsOpen(const IOService *forClient) const override;",
+    "bool terminate(IOOptionBits options = 0) override;",
+    "bool matchPropertyTable(OSDictionary *table, SInt32 *score) override;",
+    "bool attach(IOService *provider) override;",
+    "IOWorkLoop *getWorkLoop() const override;",
+    "IOReturn message(UInt32 type, IOService *provider, void *argument = nullptr) override;",
+    "void PMstop() override;",
+    "IOReturn setPowerState(unsigned long powerStateOrdinal, IOService *whatDevice) override;",
+    "unsigned long maxCapabilityForDomainState(IOPMPowerFlags domainState) override;",
+    "unsigned long initialPowerStateForDomainState(IOPMPowerFlags domainState) override;",
+    "IOReturn powerStateWillChangeTo(IOPMPowerFlags capabilities, unsigned long stateNumber, IOService *whatDevice) override;",
+    "IOReturn powerStateDidChangeTo(IOPMPowerFlags capabilities, unsigned long stateNumber, IOService *whatDevice) override;",
+]
+
+_PORT_IOSVC_DECLS = [
+    "void free() override;",
+    "bool init(OSDictionary *properties = nullptr) override;",
+    "IOReturn setProperties(OSObject *properties) override;",
+    "bool init(IORegistryEntry *from, const IORegistryPlane *inPlane) override;",
+    "bool willTerminate(IOService *provider, IOOptionBits options) override;",
+    "bool didTerminate(IOService *provider, IOOptionBits options, bool *defer) override;",
+    "void systemWillShutdown(IOOptionBits specifier) override;",
+    "void registerService(IOOptionBits options = 0) override;",
+    "bool start(IOService *provider) override;",
+    "void stop(IOService *provider) override;",
+    "bool open(IOService *forClient, IOOptionBits options = 0, void *arg = nullptr) override;",
+    "void close(IOService *forClient, IOOptionBits options = 0) override;",
+    "bool handleOpen(IOService *forClient, IOOptionBits options, void *arg) override;",
+    "void handleClose(IOService *forClient, IOOptionBits options) override;",
+    "bool handleIsOpen(const IOService *forClient) const override;",
+    "IOWorkLoop *getWorkLoop() const override;",
+    "IOReturn message(UInt32 type, IOService *provider, void *argument = nullptr) override;",
+    "IOReturn setPowerState(unsigned long powerStateOrdinal, IOService *whatDevice) override;",
+    "unsigned long maxCapabilityForDomainState(IOPMPowerFlags domainState) override;",
+    "unsigned long initialPowerStateForDomainState(IOPMPowerFlags domainState) override;",
+    "IOReturn powerStateWillChangeTo(IOPMPowerFlags capabilities, unsigned long stateNumber, IOService *whatDevice) override;",
+    "IOReturn powerStateDidChangeTo(IOPMPowerFlags capabilities, unsigned long stateNumber, IOService *whatDevice) override;",
+]
+
+
+def emit_uvc_abi_header(fixture, out_path: Path):
+    header = (
+        "// Generated from scripts/usb-uvc-26C5035r.json; opaque IOUSBHostFamily ABI only.\n"
+        "#pragma once\n"
+        "#include <IOKit/IOService.h>\n"
+        "#include <IOKit/IOMemoryDescriptor.h>\n"
+        "#include <stdint.h>\n\n"
+        + _emit_class_header(fixture["controller"], _HC_IOSVC_DECLS)
+        + "\n"
+        + _emit_class_header(fixture["port"], _PORT_IOSVC_DECLS)
+        + """
+// Direct verified helper bindings into IOUSBHostFamily / AppleUSBCommon
+extern "C" {
+void *uvc_req_get_pipe(const void *req) __asm__("__ZNK17AppleUSBIORequest7getPipeEv");
+IOService *uvc_req_get_device(const void *req) __asm__("__ZNK17AppleUSBIORequest9getDeviceEv");
+void uvc_req_complete(void *req) __asm__("__ZN17AppleUSBIORequest8completeEv");
+IOMemoryDescriptor *uvc_req_get_buffer(const void *req) __asm__("__ZNK17AppleUSBIORequest9getBufferEv");
+uint32_t uvc_req_get_io_length(const void *req) __asm__("__ZNK17AppleUSBIORequest11getIOLengthEv");
+const void *uvc_req_get_setup(const void *req) __asm__("__ZNK17AppleUSBIORequest10getRequestEv");
+void uvc_req_set_status(void *req, IOReturn status) __asm__("__ZN17AppleUSBIORequest9setStatusEi");
+void uvc_req_set_bytes_transferred(void *req, uint32_t bytes) __asm__("__ZN17AppleUSBIORequest19setBytesTransferredEj");
+void uvc_req_set_timestamp(void *req, uint64_t ts) __asm__("__ZN17AppleUSBIORequest12setTimeStampEy");
+uint16_t uvc_dev_get_address(const IOService *dev) __asm__("__ZNK15IOUSBHostDevice10getAddressEv");
+void *uvc_pipe_create(const void *epDesc, const void *cfgDesc, AppleUSBHostController *hc,
+                      IOService *dev, IOService *iface, uint8_t speed, uint16_t addr)
+    __asm__("__ZN13IOUSBHostPipe24withDescriptorsAndOwnersEPKN11StandardUSB18EndpointDescriptorEPKNS0_23ConfigurationDescriptorEP22AppleUSBHostControllerP15IOUSBHostDeviceP18IOUSBHostInterfaceht");
+const void *uvc_pipe_get_ep_desc(void *pipe, uint32_t options)
+    __asm__("__ZN13IOUSBHostPipe21getEndpointDescriptorENS_29tGetEndpointDescriptorOptionsE");
+IOReturn uvc_port_reset(IOService *port, uint32_t delayMs, uint32_t reason)
+    __asm__("__ZN16AppleUSBHostPort5resetEjNS_37AppleUSBHostPortTerminateDeviceReasonE");
+}
+"""
+    )
+    out_path.write_text(header)
+
+
+def verify_uvc_object(fixture, obj_path: Path, slide: int, object_symbols, object_vtable, discriminator, require):
+    raw = obj_path.read_bytes()
+    found = object_symbols(raw)
+    bindings = {sym: int(va_s, 16) + slide for sym, va_s in fixture["helpers"].items()}
+    data_syms = set()
+
+    for key, sub_vt, sub_prefixes in (
+        ("controller", "__ZTV25ShengVirtualUvcController",
+         ("__ZN25ShengVirtualUvcController", "__ZNK25ShengVirtualUvcController")),
+        ("port", "__ZTV19ShengVirtualUvcPort",
+         ("__ZN19ShengVirtualUvcPort", "__ZNK19ShengVirtualUvcPort")),
+    ):
+        c = fixture[key]
+        base_cls = c["class"]
+        base_tag = f"{len(base_cls)}{base_cls}"
+        base_slots = c["base_slots"]
+        slots = [(int(t, 16), int(d, 16)) for t, d in c["slots"]]
+        pure = set(c["pure_slots"])
+
+        for sym, va_s in c["bindings"].items():
+            bindings[sym] = int(va_s, 16) + slide
+            if sym.endswith("10gMetaClassE") or sym.startswith("__ZTV"):
+                data_syms.add(sym)
+
+        entries = object_vtable(raw, found, sub_vt, len(slots))
+        require(all(entries), f"{sub_vt}: at least {len(slots)} {base_cls} entries")
+        for i, (name, word) in enumerate(entries):
+            require(
+                word >> 63 and (word >> 48) & 1 and (word >> 49) & 3 == 0 and ((word >> 32) & 0xFFFF) == slots[i][1],
+                f"{sub_vt} slot {i} ({name}) signed with original diversity {slots[i][1]:#x}",
+            )
+            if base_tag in name:
+                require(i not in pure, f"{sub_vt} slot {i} ({name}) must implement abstract {base_cls} slot")
+                require(bindings.setdefault(name, slots[i][0] + slide) == slots[i][0] + slide,
+                        f"{name}: unique original address")
+            elif not name.startswith(sub_prefixes):
+                require(i < base_slots, f"{sub_vt} slot {i} ({name}) inherited from IOService")
+
+        for idx, _orig_sym in c["ioservice_overrides"]:
+            if idx in (0, 1, 7):
+                continue
+            name = entries[idx][0]
+            require(base_tag in name or name.startswith(sub_prefixes),
+                    f"{sub_vt} slot {idx} ({name}) must reach {base_cls} override")
+
+        slot_by_div = {d: i for i, (_, d) in enumerate(slots)}
+        for name in sorted({n for n, _, k in found if k == 1 and base_tag in n} - set(bindings)):
+            slot = slot_by_div.get(discriminator(name[1:]))
+            require(slot is not None and slot not in pure, f"{name}: concrete {base_cls} slot")
+            bindings[name] = slots[slot][0] + slide
+
+    return bindings, data_syms
+
+
+def build_virtual_uvc(device, tree, cam_dir, abi_sha256, compile_cpp, triple, sdk, llvm_dir,
+                      slide, object_symbols, object_vtable, discriminator, require):
+    fixture = json.loads((device / "scripts/usb-uvc-26C5035r.json").read_text())
+    require(fixture["kernelcache_sha256"] == abi_sha256, "Virtual UVC fixture matches kernelcache SHA-256")
+
+    out = tree / "build/sheng-uvc"
+    out.mkdir(parents=True, exist_ok=True)
+    emit_uvc_abi_header(fixture, out / "OriginalUsbUvcABI.h")
+
+    obj = out / "ShengVirtualUvc.o"
+    compile_cpp(device / "package/ShengVirtualUvc.cpp", obj,
+                ("-Oz", "-I", str(out), "-I", str(device / "package"), "-I", str(cam_dir / "kernel"),
+                 "-I", str(cam_dir / "include")))
+
+    bindings, data_syms = verify_uvc_object(
+        fixture, obj, slide, object_symbols, object_vtable, discriminator, require
+    )
+
+    asm_text = ".text\n.p2align 2\n"
+    asm_addr = ""
+    for name, va in sorted(bindings.items()):
+        if name in data_syms:
+            asm_addr += f".globl {name}\n.set {name}, {va:#x}\n"
+        else:
+            asm_addr += f".globl {name}.original\n.set {name}.original, {va:#x}\n"
+            asm_text += f".globl {name}\n{name}:\n bti c\n b {name}.original\n"
+
+    (out / "uvc-bindings.S").write_text(asm_text)
+    (out / "uvc-addresses.S").write_text(asm_addr)
+    for stem in ("uvc-bindings", "uvc-addresses"):
+        subprocess.run(
+            ["xcrun", "clang", "-target", triple, "-isysroot", str(sdk),
+             "-c", str(out / f"{stem}.S"), "-o", str(out / f"{stem}.o")],
+            check=True,
+        )
+
+    late_obj = out / "ShengVirtualUvc.late.o"
+    subprocess.run(
+        [str(llvm_dir / "llvm-objcopy"), "--remove-section=__DATA,__mod_init_func",
+         "--globalize-symbol=__GLOBAL__sub_I_ShengVirtualUvc.cpp", str(obj), str(late_obj)],
+        check=True,
+    )
+    print(f"Virtual UVC: verified {len(fixture['controller']['slots'])} HC + {len(fixture['port']['slots'])} Port PAC vtable slots")
+    return [late_obj, out / "uvc-bindings.o", out / "uvc-addresses.o"]

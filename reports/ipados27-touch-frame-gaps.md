@@ -1,1 +1,74 @@
-IyBUb3VjaCBhbmQgZnJhbWUgdGltaW5nIG9uIHNoZW5nCgpNZWFzdXJlbWVudHMgYXJlIGZyb20gYSBYaWFvbWkgUGFkIDZTIFBybyBydW5uaW5nIGlQYWRPUyAyNy4wLjEgYnVpbGQgMjRBNDQ2LiBBIGZsaXAgaW50ZXJ2YWwgaXMgdGhlIHRpbWUgYmV0d2VlbiBjb25zZWN1dGl2ZSBkaXNwbGF5IGZsaXBzIGluIGBrZXJuZWwucmluZ3MudHh0YC4gQSBsb25nIGludGVydmFsIGNhbiBpbmNsdWRlIGlkbGUgdGltZS4gVGhlIGNvbnRpbnVvdXMtaW5wdXQgbWVhc3VyZW1lbnRzIGJlbG93IHJlcXVpcmUgYSBISUQgcmVwb3J0IGF0IGxlYXN0IGV2ZXJ5IDE2LjcgbXMsIGluY2x1ZGluZyBhdCBib3RoIGVuZHMgb2YgdGhlIGludGVydmFsLgoKIyMgSWNvbiByZW5kZXJpbmcgYW5kIG1lbW9yeQoKV2l0aCBgbGl0ZT0xYCwgbGF1bmNoZCBzdGFydHMgYGljb25zZXJ2aWNlc2FnZW50YCBvbiBkZW1hbmQuIFRoZSBqb2Igc2V0cyBgRk9SQ0VfU09GVFdBUkVfUkVOREVSRVI9MGAgYW5kIGBDSV9FTkFCTEVfTUVUQUxfR1BVPTBgLiBJY29uUmVuZGVyaW5nIHVzZXMgdGhlIEFkcmVubyA3NDAgTWV0YWwgZGV2aWNlLiBDb3JlIEltYWdlIGhhcyBNZXRhbCBkaXNhYmxlZCBmb3IgdGhpcyBwcm9jZXNzLiBUaGUgc3RvY2sgSjgyMCBKZXRzYW0gcHJvZmlsZSBzZXRzIGEgMTUgTWlCIGluYWN0aXZlIGhhcmQgbGltaXQgYW5kIGEgMSwyMjQgTWlCIGFjdGl2ZSBzb2Z0IGxpbWl0LgoKfCBIYXJkd2FyZSBvYnNlcnZhdGlvbiB8IEV2aWRlbmNlIHwKfCAtLS0gfCAtLS0gfAp8IEdQVSByZW5kZXJpbmcgfCBPbiBib290IGA0MWRjZGNjZWAsIFBJRCAxNjggb2J0YWluZWQgYSBNZXRhbCBkZXZpY2UgYW5kIGNvbW1hbmQgcXVldWUuIEl0cyBmaXJzdCBlaWdodCBjb21wbGV0ZWQgY29tbWFuZCBidWZmZXJzIGNvbnRhaW5lZCAxNDkgZHJhd3MuIEFsbCA0OTUgR1BVIHN1Ym1pc3Npb25zIHJldGlyZWQuIHwKfCBDb2xkIGljb24gY2FjaGUgfCBPbiBgaWNvNC1sb2NrLWZpeGAgYm9vdCBgNDFlZTc1Y2VgLCBTZXR0aW5ncyBhbmQgQXBwIFN0b3JlIGRpc3BsYXllZCBjb21wbGV0ZSBIb21lIFNjcmVlbiBpY29ucy4gVGhlaXIgcmVidWlsdCA2OCBwdCBjYWNoZSBlbnRyaWVzIG1hdGNoZWQgdGhlIGNvbXBsZXRlIHJlZmVyZW5jZSBhcnR3b3JrIGJ5dGUgZm9yIGJ5dGUuIHwKfCBTZXR0aW5ncyBhcnR3b3JrIHwgVGhlIHNhbWUgY2FjaGUgY29udGFpbmVkIHRyYW5zcGFyZW50IDU2IMOXIDU2IHB4IGVudHJpZXMgZm9yIFdpLUZpLCBCYXR0ZXJ5IGFuZCBBYm91dC4gV2ktRmkgYWxzbyBoYWQgYSBwb3B1bGF0ZWQgMTIwIMOXIDEyMCBweCBlbnRyeS4gVGhlIGNhY2hlIHJlY29yZHMgdmFyaWFudHMgaW5kZXBlbmRlbnRseSBvZiB0aGUgb25lIGRpc3BsYXllZC4gfAp8IFByb2Nlc3MgbGlmZXRpbWUgfCBPbiBgNDFlZTc1Y2VgLCBhbGwgNDg4IEdQVSBzdWJtaXNzaW9ucyBmcm9tIFBJRCAxMzkgcmV0aXJlZC4gTGF1bmNoZCByZWNvcmRlZCBvbmUgSmV0c2FtIHRlcm1pbmF0aW9uIGZvciB0aGUgcGVyLXByb2Nlc3MgbWVtb3J5IGxpbWl0IGFmdGVyIDE3My43NTIgcyBvZiBwcm9jZXNzIGxpZmUuIHwKfCBTdGFydHVwIGNhY2hlIHwgT24gYm9vdCBgM2ZjMDdjNzNgLCBQSUQgMSBleGl0ZWQgd2l0aCBgTm8gc2VydmljZSBjYWNoZWAuIFRoZSBtb3VudGVkIGBsYXVuY2hkLnBsaXN0YCBjb250YWluZWQgdGhlIGV4cGVjdGVkIDEsMzI3LDA2NyBieXRlcyBmb2xsb3dlZCBieSAzMCBieXRlcyBmcm9tIGEgbG9uZ2VyIGZpbGUuIE9uIGA0MWVlNzVjZWAgdGhlIGZpbGUgbWF0Y2hlZCB0aGUgaW1hZ2UgaW4gbGVuZ3RoIGFuZCBTSEEtMjU2LiB8CgpUaGUgY29sZC1jYWNoZSBpbWFnZSBTSEEtMjU2IGlzIGBjMmY2NzIxM2MxMDJkOGM5NWYzMjQ5ZWFjZDNhMGE1NzNiZjg1OWYwOGJmODc2YzI2YzdlOTBiZmI1OTczYTFkYC4KCiMjIFNwcmluZ0JvYXJkIHdhaXRzIGFuZCBmcmFtZSBpbnRlcnZhbHMKCk9uIGJvb3QgYGRhMWRiZDQ5NmAsIFNwcmluZ0JvYXJkJ3MgbWFpbiB0aHJlYWQgc3BlbnQgNC42NDQgcyBpbiBhIHN5bmNocm9ub3VzIFhQQyBjYWxsIHRvIGBpY29uc2VydmljZXNhZ2VudGAgUElEIDM4Ny4gVGhlIHdhaXQgb3ZlcmxhcHBlZCA0LjQ0NCBzIG9mIGEgNC41ODMgcyBmbGlwIGludGVydmFsLiBUaGUgcHJlY2VkaW5nIGFnZW50IHByb2Nlc3MgZXhpdGVkIG9uIFNJR1NFR1YgaW4gQ29yZSBJbWFnZSAxLjI1NCBzIGJlZm9yZSB0aGUgY2FsbCBiZWdhbi4KClRoZSBjb21wYXJpc29uIHdvcmtsb2FkIHVzZWQgSG9tZSBTY3JlZW4gcGFnZSBjaGFuZ2VzLCBTZXR0aW5ncyBsYXVuY2hlcyBhbmQgQXBwIExpYnJhcnkuIEJvdGggMjQwLXNlY29uZCBjYXB0dXJlcyB1c2VkIHRoZSBzYW1lIEdQVSBhZGRvbiBhbmQgdG91Y2ggZHJpdmVyLiBXaXRoIHRoZSBzZXJ2aWNlIGRpc2FibGVkLCB0aGUgSG9tZSBTY3JlZW4gYW5kIERvY2sgZGlzcGxheWVkIGljb24gYmFja2dyb3VuZHMgd2l0aG91dCBhcHAgYXJ0d29yay4KCnwgTWV0cmljIHwgQWdlbnQgZW5hYmxlZCwgYGRhMWRiZDQ5NmAgfCBBZ2VudCBkaXNhYmxlZCwgYDUwZDQwMjFlN2AgfAp8IC0tLSB8IC0tLTogfCAtLS06IHwKfCBPYnNlcnZlZCBhZ2VudCBwcm9jZXNzZXMgLyBTSUdTRUdWIGV4aXRzIHwgNiAvIDUgfCAwIC8gMCB8CnwgQ29udGludW91cy1pbnB1dCBmbGlwIGludGVydmFsLCBtZWRpYW4gLyBQOTUgLyBQOTkgKG1zKSB8IDE1LjM1OCAvIDI4LjA2NyAvIDQzLjIzMiB8IDkuNjMxIC8gMjguMDA2IC8gNDYuMzg0IHwKfCBMb25nZXN0IGNvbnRpbnVvdXMtaW5wdXQgZmxpcCBpbnRlcnZhbCAobXMpIHwgMTMxLjUwMSB8IDc1LjQ4MyB8CnwgRnVsbC1zY3JlZW4td2lkdGggR1BVIHBhc3MsIFA5NSAobXMpIHwgNC44MTkgfCA0LjQ2MSB8CnwgSElEIHJlcG9ydCBpbnRlcnZhbCwgbWVkaWFuIC8gUDk5IChtcykgfCA4LjMzMSAvIDguNTMxIHwgOC4zMzMgLyA4LjUzNSB8CgpJbmRpdmlkdWFsIGxvbmcgZnJhbWVzIGhhdmUgZGlzdGluY3QgY2F1c2VzLiBJbiBhIDI0Mi4xNDMgbXMgaW50ZXJ2YWwgb24gYm9vdCBgNTMyODU2YTlgLCAyOSBISUQgcmVwb3J0cyBhcnJpdmVkIGFuZCBiYWNrYm9hcmRkIHN1Ym1pdHRlZCBhdCArMjM4LjUyMyBtcy4gSW4gYSBzZXBhcmF0ZSAzMzMuMTQ1IG1zIGludGVydmFsLCBhIDY0IE1pQiBhbGxvY2F0aW9uIGluc2lkZSBhIGJhY2tib2FyZGQgY29tbWFuZCB0b29rIDE4NC4wMTYgbXMsIGluY2x1ZGluZyAxNzguOTA0IG1zIG9mIGtlcm5lbCBwYWdlIHdpcmluZy4KCiMjIENQVSBwcm9maWxlCgpXaXRoIGBjcy1leGFjdD0xIGNzLXByb2ZpbGU9MSBjcHVmcmVxPTRgLCB0aGUgaW50ZXJydXB0ZWQgQ1BVIHJlY29yZHMgU3ByaW5nQm9hcmQncyBtYWluLXRocmVhZCBQQywgTFIgYW5kIEZQLiBCb290IGBkYTFkYmQ0OTZgIHlpZWxkZWQgNiw2ODAgZXhhY3Qgc2FtcGxlcyBhbmQgNiw2NzkgcmVhZHkgUE1VIHJlYWRpbmdzLiBUaGUgc2FtcGxlciBzcGVudCA4Mi4xOSBtcyBvbiA4LDAxOSBhdHRlbXB0cywgb3IgMC4wNTgyJSBvZiB0aGUgb2JzZXJ2ZWQgd2FsbCB0aW1lLgoKVGhlIHBlcmZvcm1hbmNlIGFuZCBwcmltZSBkb21haW5zIHJlcXVlc3RlZCB0aGVpciBtYXhpbXVtIGZyZXF1ZW5jaWVzIGluIGFsbCA4MiBnb3Zlcm5vciB3aW5kb3dzIGFjcm9zcyBmaXZlIGJ1c3kgZmxpcCBpbnRlcnZhbHMgb2YgYXQgbGVhc3QgMTAwIG1zLiBJbiB0aGUgMTMxLjUwMSBtcyBpbnRlcnZhbCB3aXRoIGNvbnRpbnVvdXMgaW5wdXQsIHRoZSBlaWdodCBFUFNTIHJlYWRpbmdzIHdlcmUgMiw3MDcgYW5kIDIsOTU2IE1IeiByZXNwZWN0aXZlbHkuIFRoZSBzdGFjayBpbmNsdWRlZCBgLVtTQkljb25MaXN0VmlldyBjb25maWd1cmVJY29uVmlldzpmb3JJY29uOl1gIGluIDUgb2YgMTcxIGxvbmctZnJhbWUgc2FtcGxlcyBhbmQgMCBvZiA1MjMgc2hvcnQtZnJhbWUgc2FtcGxlcy4KCnwgQnVzeSBmbGlwIGludGVydmFscyB8IFNhbWUtdGhyZWFkLCBzYW1lLWNvcmUgc2FtcGxlIHBhaXJzIHwgRUwwIGluc3RydWN0aW9ucyBwZXIgY3ljbGUgfAp8IC0tLSB8IC0tLTogfCAtLS06IHwKfCBBdCBsZWFzdCAxMDAgbXMgfCA3OCB8IDAuNzE0IHwKfCBVbmRlciAzMCBtcyB8IDEzMCB8IDAuODM4IHwKCkJ1c3kgaW50ZXJ2YWxzIGhhdmUgbW9yZSB0aGFuIDYwJSBtYWluLXRocmVhZCBDUFUgdXNlIGFuZCByZWNvdW50IGNvdmVyYWdlIG9mIGF0IGxlYXN0IDY1JSBvZiB0aGUgaW50ZXJ2YWwuIFBNVSBwYWlycyBzcGFuIGF0IG1vc3QgMjAgbXMgd2l0aCBhbiB1bmNoYW5nZWQgY29udGV4dC1zd2l0Y2ggY291bnQuCgojIyBUb3VjaCBkZWxpdmVyeQoKfCBNZXRyaWMgfCBgMzMzYjYyMWRjYCwgZHJpdmVyIGBhMWE2ZjJiYCB8IGA1MzI4NTZhOWAsIGRyaXZlciBgM2I0NGIxYmAgfCBgNWNmYTdiMThhYCwgZHJpdmVyIGAzYjQ0YjFiYCB8CnwgLS0tIHwgLS0tOiB8IC0tLTogfCAtLS06IHwKfCBISUQgcmVwb3J0IGludGVydmFsLCBtZWRpYW4gLyBQOTkgKG1zKSB8IDguMzI2IC8gOC41NjMgfCA4LjMzNCAvIDguNTc0IHwgOC4zMzQgLyA4LjUyNiB8CnwgRmxpcCBpbnRlcnZhbHMgb3ZlciA1MCBtcyB3aXRoIGFueSBISUQgYWN0aXZpdHkgfCAzLjg5JSB8IDUuMTElIHwgNS44MyUgfAp8IENvbnRpbnVvdXNseSBjb3ZlcmVkIGludGVydmFscyBvZiBhdCBsZWFzdCAxMDAgbXMgfCAyIC8gMSwzNzkgfCAxNSAvIDIsMzc1IHwgMTEgLyAxLDYzMCB8CgpBbGwgdGhyZWUgY2FwdHVyZXMgdXNlZCBmaXhlZCAxMjAgSHogYW5kIGdvdmVybm9yIG1vZGUgNC4gV29ya2xvYWRzLCBHUFUgYmluYXJpZXMgYW5kIHNhbXBsaW5nIHNldHRpbmdzIHZhcmllZC4gSElEIGNhZGVuY2UgZXhjbHVkZXMgZ2FwcyBhYm92ZSA1MCBtcy4KCk9uIGA1Y2ZhN2IxOGFgLCBJUlEgdG8gU1BJIGNvbXBsZXRpb24gdG9vayAyLjUyIG1zIGF0IHRoZSBtZWRpYW4gYW5kIDIuNjAgbXMgYXQgUDk5LiBTUEkgY29tcGxldGlvbiB0byByZXR1cm4gZnJvbSBISUQgcHVibGljYXRpb24gdG9vayAwLjEzIGFuZCAwLjMwIG1zIHJlc3BlY3RpdmVseS4gRml2ZSBjb250YWN0IElEcyBzdGF5ZWQgZGlzdGluY3QgZHVyaW5nIGEgMjUwIG1zIHBhdXNlLiBBbGwgNTcgcmFwaWQgdHlwaW5nIGNvbnRhY3RzIHJlbGVhc2VkLiBCb3R0b20tZWRnZSBzd2lwZXMgYW5kIG11bHRpLWZpbmdlciBwaW5jaGVzIHN0aWxsIGZhaWxlZCB0byBvcGVuIEFwcCBTd2l0Y2hlciwgYW5kIHNvbWUgcmFwaWQgdGFwcyBzZWxlY3RlZCBhbHRlcm5hdGUgY2hhcmFjdGVycy4KCiMjIEtlcm5lbCBzdGFjayBzYW1wbGluZyBhbmQgR1BVIGludGVycnVwdHMKClRoZSBibG9ja2VkLXRocmVhZCBzYW1wbGVyIGhvbGRzIHRoZSBzY2hlZHVsZXIgbG9jayBhbmQgY2hlY2tzIHRoYXQgdGhlIHRocmVhZCBpcyB3YWl0aW5nLCBub24tcnVubmFibGUgYW5kIG5vdCB0ZXJtaW5hdGluZy4gSXQgdmFsaWRhdGVzIHRoZSBzYXZlZCBzdGF0ZSBhbmQgZWFjaCBmcmFtZSBhZ2FpbnN0IHRoZSB0aHJlYWQncyBrZXJuZWwgc3RhY2suIE9uIGxvY2stc2NyZWVuIHBhbmljIGA2YmE1YTU0ZWAsIGJhY2tib2FyZGQgd2FzIGJvdGggd2FpdGluZyBhbmQgcnVubmFibGUsIHdpdGggYSBudWxsIHNhdmVkLXN0YXRlIHBvaW50ZXIuIFRoZSBndWFyZCBpbiBgNTcxZmNjOWAgc2tpcHMgcG9pbnRlciBhdXRoZW50aWNhdGlvbiBpbiB0aGlzIHN0YXRlLgoKVGhlIEdQVSBoYXJkIGludGVycnVwdCBxdWV1ZXMgQ1AgcHJlZW1wdGlvbiBjb21wbGV0aW9uIG9uIGEgc2VyaWFsaXplZCB0aHJlYWQgY2FsbC4gVGhlIHdvcmtlciB0YWtlcyBhbmQgcmVsZWFzZXMgdGhlIHByZWVtcHRpb24gbXV0ZXguIFRoZSBpZGxlIGRlc2t0b3AgcGFuaWMgb24gYDUzMjg1NmE5YCBvY2N1cnJlZCB3aGVuIHRoZSBoYXJkIGludGVycnVwdCByZWxlYXNlZCB0aGF0IG11dGV4IHdpdGggYSBwZW5kaW5nIHR1cm5zdGlsZSBpbmhlcml0b3IuCgojIyBSZWFkaW5nIGEgY2FwdHVyZQoKUnVuIHRoZXNlIGNvbW1hbmRzIGluIHRoZSBzaGVuZyBkZXZpY2UgcmVwb3NpdG9yeS4gU2V0IGBSVU5gIHRvIHRoZSBkaXJlY3RvcnkgcHJvZHVjZWQgYnkgdGhlIGxvZyByZWFkZXIuCgpgYGBzaApweXRob24zIHNjcmlwdHMvZGVjb2RlLXNoZW5nLXRvdWNocGF0aC5weSAiJFJVTi9kaWFnL2ZpbGVzL2tlcm5lbC50b3VjaHBhdGguYmluIiAtLWpzb25sIHBhdGhzLmpzb25sCnB5dGhvbjMgc2NyaXB0cy9zaGVuZy1sYXRlbmN5LXJlcG9ydC5weSAiJFJVTi9kaWFnIiAtLWZyYW1lcy1vbmx5CnB5dGhvbjMgc2NyaXB0cy9zaGVuZy1zcHJpbmdib2FyZC1wcm9maWxlLnB5ICIkUlVOL2RpYWcvZmlsZXMva2VybmVsLmxhdGVuY3kuYmluIgpgYGAK
+# Touch and frame timing on sheng
+
+Measurements are from a Xiaomi Pad 6S Pro running iPadOS 27.0.1 build 24A446. A flip interval is the time between consecutive display flips in `kernel.rings.txt`. A long interval can include idle time. The continuous-input measurements below require a HID report at least every 16.7 ms, including at both ends of the interval.
+
+## Icon rendering and memory
+
+With `lite=1`, launchd starts `iconservicesagent` on demand. The job sets `FORCE_SOFTWARE_RENDERER=0` and `CI_ENABLE_METAL_GPU=0`. IconRendering uses the Adreno 740 Metal device. Core Image has Metal disabled for this process. The stock J820 Jetsam profile sets a 15 MiB inactive hard limit and a 1,224 MiB active soft limit.
+
+| Hardware observation | Evidence |
+| --- | --- |
+| GPU rendering | On boot `41dcdcce`, PID 168 obtained a Metal device and command queue. Its first eight completed command buffers contained 149 draws. All 495 GPU submissions retired. |
+| Cold icon cache | On `ico4-lock-fix` boot `41ee75ce`, Settings and App Store displayed complete Home Screen icons. Their rebuilt 68 pt cache entries matched the complete reference artwork byte for byte. |
+| Settings artwork | The same cache contained transparent 56 × 56 px entries for Wi-Fi, Battery and About. Wi-Fi also had a populated 120 × 120 px entry. The cache records variants independently of the one displayed. |
+| Process lifetime | On `41ee75ce`, all 488 GPU submissions from PID 139 retired. Launchd recorded one Jetsam termination for the per-process memory limit after 173.752 s of process life. |
+| Startup cache | On boot `3fc07c73`, PID 1 exited with `No service cache`. The mounted `launchd.plist` contained the expected 1,327,067 bytes followed by 30 bytes from a longer file. On `41ee75ce` the file matched the image in length and SHA-256. |
+
+The cold-cache image SHA-256 is `c2f67213c102d8c95f3249eacd3a0a573bf859f08bf876c26c7e90bfb5973a1d`.
+
+## SpringBoard waits and frame intervals
+
+On boot `da1dbd496`, SpringBoard's main thread spent 4.644 s in a synchronous XPC call to `iconservicesagent` PID 387. The wait overlapped 4.444 s of a 4.583 s flip interval. The preceding agent process exited on SIGSEGV in Core Image 1.254 s before the call began.
+
+The comparison workload used Home Screen page changes, Settings launches and App Library. Both 240-second captures used the same GPU addon and touch driver. With the service disabled, the Home Screen and Dock displayed icon backgrounds without app artwork.
+
+| Metric | Agent enabled, `da1dbd496` | Agent disabled, `50d4021e7` |
+| --- | ---: | ---: |
+| Observed agent processes / SIGSEGV exits | 6 / 5 | 0 / 0 |
+| Continuous-input flip interval, median / P95 / P99 (ms) | 15.358 / 28.067 / 43.232 | 9.631 / 28.006 / 46.384 |
+| Longest continuous-input flip interval (ms) | 131.501 | 75.483 |
+| Full-screen-width GPU pass, P95 (ms) | 4.819 | 4.461 |
+| HID report interval, median / P99 (ms) | 8.331 / 8.531 | 8.333 / 8.535 |
+
+Individual long frames have distinct causes. In a 242.143 ms interval on boot `532856a9`, 29 HID reports arrived and backboardd submitted at +238.523 ms. In a separate 333.145 ms interval, a 64 MiB allocation inside a backboardd command took 184.016 ms, including 178.904 ms of kernel page wiring.
+
+## CPU profile
+
+With `cs-exact=1 cs-profile=1 cpufreq=4`, the interrupted CPU records SpringBoard's main-thread PC, LR and FP. Boot `da1dbd496` yielded 6,680 exact samples and 6,679 ready PMU readings. The sampler spent 82.19 ms on 8,019 attempts, or 0.0582% of the observed wall time.
+
+The performance and prime domains requested their maximum frequencies in all 82 governor windows across five busy flip intervals of at least 100 ms. In the 131.501 ms interval with continuous input, the eight EPSS readings were 2,707 and 2,956 MHz respectively. The stack included `-[SBIconListView configureIconView:forIcon:]` in 5 of 171 long-frame samples and 0 of 523 short-frame samples.
+
+| Busy flip intervals | Same-thread, same-core sample pairs | EL0 instructions per cycle |
+| --- | ---: | ---: |
+| At least 100 ms | 78 | 0.714 |
+| Under 30 ms | 130 | 0.838 |
+
+Busy intervals have more than 60% main-thread CPU use and recount coverage of at least 65% of the interval. PMU pairs span at most 20 ms with an unchanged context-switch count.
+
+## Touch delivery
+
+| Metric | `333b621dc`, driver `a1a6f2b` | `532856a9`, driver `3b44b1b` | `5cfa7b18a`, driver `3b44b1b` |
+| --- | ---: | ---: | ---: |
+| HID report interval, median / P99 (ms) | 8.326 / 8.563 | 8.334 / 8.574 | 8.334 / 8.526 |
+| Flip intervals over 50 ms with any HID activity | 3.89% | 5.11% | 5.83% |
+| Continuously covered intervals of at least 100 ms | 2 / 1,379 | 15 / 2,375 | 11 / 1,630 |
+
+All three captures used fixed 120 Hz and governor mode 4. Workloads, GPU binaries and sampling settings varied. HID cadence excludes gaps above 50 ms.
+
+On `5cfa7b18a`, IRQ to SPI completion took 2.52 ms at the median and 2.60 ms at P99. SPI completion to return from HID publication took 0.13 and 0.30 ms respectively. Five contact IDs stayed distinct during a 250 ms pause. All 57 rapid typing contacts released. Bottom-edge swipes and multi-finger pinches still failed to open App Switcher, and some rapid taps selected alternate characters.
+
+## Kernel stack sampling and GPU interrupts
+
+The blocked-thread sampler holds the scheduler lock and checks that the thread is waiting, non-runnable and not terminating. It validates the saved state and each frame against the thread's kernel stack. On lock-screen panic `6ba5a54e`, backboardd was both waiting and runnable, with a null saved-state pointer. The guard in `571fcc9` skips pointer authentication in this state.
+
+The GPU hard interrupt queues CP preemption completion on a serialized thread call. The worker takes and releases the preemption mutex. The idle desktop panic on `532856a9` occurred when the hard interrupt released that mutex with a pending turnstile inheritor.
+
+## Reading a capture
+
+Run these commands in the sheng device repository. Set `RUN` to the directory produced by the log reader.
+
+```sh
+python3 scripts/decode-sheng-touchpath.py "$RUN/diag/files/kernel.touchpath.bin" --jsonl paths.jsonl
+python3 scripts/sheng-latency-report.py "$RUN/diag" --frames-only
+python3 scripts/sheng-springboard-profile.py "$RUN/diag/files/kernel.latency.bin"
+```

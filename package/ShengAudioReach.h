@@ -1,1 +1,175 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KLyogVGhlIGF1ZGlvIERTUCdzIGdyYXBoIG1hbmFnZXIgKEFQTSkgY29tbWFuZHMgZm9yIHRoZSBzaGVuZyBzcGVha2VyIGFuZCBtaWNyb3Bob25lIHBhdGhzLCBhcyBHUFIgcGFja2V0cy4gVHdvIGdyYXBocyBwZXIgZGlyZWN0aW9uOgogKiBhIGRldmljZSBncmFwaCB0aGF0IG93bnMgdGhlIGhhcmR3YXJlIGVuZHBvaW50IGFuZCBhIHN0cmVhbSBncmFwaCB0aGF0IG93bnMgdGhlIHNoYXJlZCBtZW1vcnkgZW5kcG9pbnQ7IHRoZSBzdHJlYW0gZ3JhcGgncyBvcGVuCiAqIGNhcnJpZXMgdGhlIGNvbm5lY3Rpb24gaW50byB0aGUgZGV2aWNlIGdyYXBoLiBJbnN0YW5jZSBudW1iZXJzIGZvbGxvdyB0aGUgYm9hcmQgdG9wb2xvZ3kgKGRldmljZSBzdWJncmFwaCAweDQwMDUgZm9yIHRoZSBzZWNvbmRhcnkKICogTUkyUyBzcGVha2VycywgMHg0ZTA3IGZvciBjb2RlYyBETUEgVFgzLCBzdHJlYW0gc3ViZ3JhcGhzIDB4NDAwMSBwbGF5YmFjayBhbmQgMHg0ZTAzIGNhcHR1cmUpLiBFYWNoIHBhY2tldCBzdGF5cyB3aXRoaW4gb25lIEdMSU5LCiAqIGludGVudCAoR1BSX01BWF9QQUNLRVQpLiBQdXJlIGVuY29kaW5nOiBubyBJL08sIG5vIHdhaXRzLiAqLwojaWZuZGVmIFNIRU5HX0FVRElPUkVBQ0hfSAojZGVmaW5lIFNIRU5HX0FVRElPUkVBQ0hfSAojaW5jbHVkZSA8c3RkaW50Lmg+CiNpbmNsdWRlICJTaGVuZ0dwci5oIgojaWZkZWYgX19jcGx1c3BsdXMKZXh0ZXJuICJDIiB7CiNlbmRpZgoKI2RlZmluZSBBUl9BUE1fSUlEIDF1CiNkZWZpbmUgQVJfT1BfR1JBUEhfT1BFTiAweDAxMDAxMDAwdQojZGVmaW5lIEFSX09QX0dSQVBIX1BSRVBBUkUgMHgwMTAwMTAwMXUKI2RlZmluZSBBUl9PUF9HUkFQSF9TVEFSVCAweDAxMDAxMDAydQojZGVmaW5lIEFSX09QX0dSQVBIX1NUT1AgMHgwMTAwMTAwM3UKI2RlZmluZSBBUl9PUF9HUkFQSF9DTE9TRSAweDAxMDAxMDA0dQojZGVmaW5lIEFSX09QX1NFVF9DRkcgMHgwMTAwMTAwNnUKI2RlZmluZSBBUl9PUF9HRVRfQ0ZHIDB4MDEwMDEwMDd1CiNkZWZpbmUgQVJfT1BfR0VUX0NGR19ET05FIDB4MDIwMDEwMDB1CiNkZWZpbmUgQVJfQU1EQl9JSUQgM3UKI2RlZmluZSBBUl9QQVJBTV9NT0RVTEVfVkVSU0lPTl9JTkZPIDB4MDgwMDEzRDZ1CiNkZWZpbmUgQVJfTUFYX1BBUkFNUyAxNnUKI2RlZmluZSBBUl9NQVhfUEFZTE9BRCAoR1BSX01BWF9QQUNLRVQgLSBHUFJfSEVBREVSX0JZVEVTKQojZGVmaW5lIEFSX09QX01FTV9NQVAgMHgwMTAwMTAwQ3UKI2RlZmluZSBBUl9PUF9NRU1fVU5NQVAgMHgwMTAwMTAwRHUKI2RlZmluZSBBUl9PUF9NRU1fTUFQX0RPTkUgMHgwMjAwMTAwMXUgICAgICAgICAgLyogcGF5bG9hZCB7aGFuZGxlfSAqLwojZGVmaW5lIEFSX09QX1dSSVRFIDB4MDQwMDEwMEF1ICAgICAgICAgICAgICAgICAvKiBEQVRBX0NNRF9XUl9TSF9NRU1fRVBfREFUQV9CVUZGRVJfVjIgKi8KI2RlZmluZSBBUl9PUF9XUklURV9ET05FIDB4MDUwMDEwMDR1CiNkZWZpbmUgQVJfT1BfUkVBRCAweDA0MDAxMDBCdSAgICAgICAgICAgICAgICAgIC8qIERBVEFfQ01EX1JEX1NIX01FTV9FUF9EQVRBX0JVRkZFUl9WMiAqLwojZGVmaW5lIEFSX09QX1JFQURfRE9ORSAweDA1MDAxMDA1dQojZGVmaW5lIEFSX09QX0VPU19SRU5ERVJFRCAweDA1MDAxMDAxdQoKLyogTW9kdWxlIGlkcyBhbmQgdGhlIGluc3RhbmNlIGlkcyB0aGUgYm9hcmQgdG9wb2xvZ3kgZ2l2ZXMgdGhlbS4gKi8KI2RlZmluZSBBUl9NT0RfV1JfU0hNRU0gMHgwNzAwMTAwMHUKI2RlZmluZSBBUl9NT0RfUkRfU0hNRU0gMHgwNzAwMTAwMXUKI2RlZmluZSBBUl9NT0RfUENNX0NOViAweDA3MDAxMDAzdQojZGVmaW5lIEFSX01PRF9QQ01fRU5DIDB4MDcwMDEwMDR1CiNkZWZpbmUgQVJfTU9EX1BDTV9ERUMgMHgwNzAwMTAwNXUKI2RlZmluZSBBUl9NT0RfSTJTX1NJTksgMHgwNzAwMTAwQXUKI2RlZmluZSBBUl9NT0RfQ09ERUNfRE1BX1NPVVJDRSAweDA3MDAxMDI0dQoKI2RlZmluZSBBUl9TR19QTEFZIDB4NDAwMXUKI2RlZmluZSBBUl9TR19TUEVBS0VSIDB4NDAwNXUKI2RlZmluZSBBUl9TR19DQVBUVVJFIDB4NGUwM3UKI2RlZmluZSBBUl9TR19NSUMgMHg0ZTA3dQojZGVmaW5lIEFSX0lJRF9QTEFZX1NITUVNIDB4NjAwMXUKI2RlZmluZSBBUl9JSURfUExBWV9ERUMgMHg2MDAydQojZGVmaW5lIEFSX0lJRF9QTEFZX0NOViAweDYwMDN1CiNkZWZpbmUgQVJfSUlEX1NQRUFLRVJfSTJTIDB4NjA1MXUKI2RlZmluZSBBUl9JSURfTUlDX0RNQSAweDYwNzB1CiNkZWZpbmUgQVJfSUlEX0NBUF9DTlYgMHg2MDIydQojZGVmaW5lIEFSX0lJRF9DQVBfRU5DIDB4NjAyM3UKI2RlZmluZSBBUl9JSURfQ0FQX1NITUVNIDB4NjAyNHUKCnR5cGVkZWYgc3RydWN0IHsKICAgIHVpbnQzMl90IHJhdGU7ICAgICAgICAgICAvKiBIeiAqLwogICAgdWludDE2X3QgYml0czsgICAgICAgICAgIC8qIDE2ICovCiAgICB1aW50MTZfdCBjaGFubmVsczsgICAgICAgLyogMSBvciAyICovCn0gQXJGb3JtYXQ7CgovKiBFYWNoIGJ1aWxkZXIgd3JpdGVzIG9uZSBjb21wbGV0ZSBHUFIgcGFja2V0IGludG8gb3V0IChjYXBhY2l0eSBieXRlcykgYW5kIHJldHVybnMgaXRzIHNpemUsIG9yIDAgd2hlbiBpdCBkb2VzIG5vdCBmaXQuCiAqIHBvcnQ6IHRoZSBHUFIgcG9ydCB0aGUgYW5zd2VycyBjb21lIGJhY2sgdG87IHRva2VuOiBlY2hvZWQgaW4gdGhlIGFuc3dlci4gKi8KdWludDMyX3QgYXJfb3Blbl9zcGVha2VyX2RldmljZSh1aW50OF90ICpvdXQsIHVpbnQzMl90IGNhcGFjaXR5LCB1aW50MzJfdCBwb3J0LCB1aW50MzJfdCB0b2tlbik7CnVpbnQzMl90IGFyX2NvbmZpZ19zcGVha2VyX2RldmljZSh1aW50OF90ICpvdXQsIHVpbnQzMl90IGNhcGFjaXR5LCB1aW50MzJfdCBwb3J0LCB1aW50MzJfdCB0b2tlbiwgY29uc3QgQXJGb3JtYXQgKmYpOwp1aW50MzJfdCBhcl9vcGVuX3BsYXliYWNrX3N0cmVhbSh1aW50OF90ICpvdXQsIHVpbnQzMl90IGNhcGFjaXR5LCB1aW50MzJfdCBwb3J0LCB1aW50MzJfdCB0b2tlbik7CnVpbnQzMl90IGFyX2NvbmZpZ19wbGF5YmFja19zdHJlYW0odWludDhfdCAqb3V0LCB1aW50MzJfdCBjYXBhY2l0eSwgdWludDMyX3QgcG9ydCwgdWludDMyX3QgdG9rZW4sIGNvbnN0IEFyRm9ybWF0ICpmKTsKdWludDMyX3QgYXJfY29uZmlnX3BsYXliYWNrX3NobWVtKHVpbnQ4X3QgKm91dCwgdWludDMyX3QgY2FwYWNpdHksIHVpbnQzMl90IHBvcnQsIHVpbnQzMl90IHRva2VuLCBjb25zdCBBckZvcm1hdCAqZik7Ci8qIFN0cmVhbSBpZGVudGl0aWVzIG9mIGEgc2VsZWN0ZWQgc3RvY2sgZ3JhcGgsIGluZGVwZW5kZW50IG9mIGl0cyBkb3duc3RyZWFtCiAqIGhhcmR3YXJlIGZvcm1hdC4gVGhlc2UgY29uZmlndXJlIHRoZSBDb3JlQXVkaW8gUENNIGJvdW5kYXJ5IG9ubHkuICovCnVpbnQzMl90IGFyX2NvbmZpZ19wbGF5YmFja19zdHJlYW1faWRzKHVpbnQ4X3QgKiwgdWludDMyX3QsIHVpbnQzMl90IHBvcnQsIHVpbnQzMl90IHRva2VuLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdWludDMyX3QgZGVjb2RlciwgdWludDMyX3QgY29udmVydGVyLCBjb25zdCBBckZvcm1hdCAqKTsKdWludDMyX3QgYXJfY29uZmlnX3BsYXliYWNrX3NobWVtX2lkKHVpbnQ4X3QgKiwgdWludDMyX3QsIHVpbnQzMl90IHBvcnQsIHVpbnQzMl90IHRva2VuLCB1aW50MzJfdCBlbmRwb2ludCwgY29uc3QgQXJGb3JtYXQgKik7CnVpbnQzMl90IGFyX3dyaXRlX2VuZHBvaW50KHVpbnQ4X3QgKiwgdWludDMyX3QsIHVpbnQzMl90IHBvcnQsIHVpbnQzMl90IHRva2VuLCB1aW50MzJfdCBlbmRwb2ludCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgdWludDY0X3QgYWRkcmVzcywgdWludDMyX3QgaGFuZGxlLCB1aW50MzJfdCBieXRlcyk7CnVpbnQzMl90IGFyX29wZW5fbWljX2RldmljZSh1aW50OF90ICpvdXQsIHVpbnQzMl90IGNhcGFjaXR5LCB1aW50MzJfdCBwb3J0LCB1aW50MzJfdCB0b2tlbik7Ci8qIGNoYW5uZWxfbWFzazogY29kZWMgRE1BIGNoYW5uZWxzIGluIHVzZSAoYml0IDAgZmlyc3QgY2hhbm5lbCkuICovCnVpbnQzMl90IGFyX2NvbmZpZ19taWNfZGV2aWNlKHVpbnQ4X3QgKm91dCwgdWludDMyX3QgY2FwYWNpdHksIHVpbnQzMl90IHBvcnQsIHVpbnQzMl90IHRva2VuLCBjb25zdCBBckZvcm1hdCAqZiwgdWludDMyX3QgY2hhbm5lbF9tYXNrKTsKdWludDMyX3QgYXJfb3Blbl9jYXB0dXJlX3N0cmVhbSh1aW50OF90ICpvdXQsIHVpbnQzMl90IGNhcGFjaXR5LCB1aW50MzJfdCBwb3J0LCB1aW50MzJfdCB0b2tlbik7CnVpbnQzMl90IGFyX2NvbmZpZ19jYXB0dXJlX3N0cmVhbSh1aW50OF90ICpvdXQsIHVpbnQzMl90IGNhcGFjaXR5LCB1aW50MzJfdCBwb3J0LCB1aW50MzJfdCB0b2tlbiwgY29uc3QgQXJGb3JtYXQgKmYpOwovKiBvcGNvZGU6IEFSX09QX0dSQVBIX1BSRVBBUkUsIF9TVEFSVCwgX1NUT1Agb3IgX0NMT1NFIGZvciB0aGUgb25lIHN1YmdyYXBoIHNnLiAqLwp1aW50MzJfdCBhcl9ncmFwaF9jb21tYW5kKHVpbnQ4X3QgKm91dCwgdWludDMyX3QgY2FwYWNpdHksIHVpbnQzMl90IHBvcnQsIHVpbnQzMl90IHRva2VuLCB1aW50MzJfdCBvcGNvZGUsIHVpbnQzMl90IHNnKTsKLyogQSBjb25uZWN0ZWQgc3RvY2sgcm91dGUgaXMgcHJlcGFyZWQvc3RhcnRlZCBhcyBvbmUgQVBNIHRyYW5zYWN0aW9uIHNvIG1lZGlhCiAqIHByb3BhZ2F0ZXMgYWNyb3NzIGFsbCBpdHMgc3ViZ3JhcGhzLiBObyBwYXJ0aWFsbHkgY29uZmlndXJlZCBTRyBpcyBzdGFydGVkLiAqLwp1aW50MzJfdCBhcl9ncmFwaF9jb21tYW5kX2xpc3QodWludDhfdCAqLCB1aW50MzJfdCwgdWludDMyX3QgcG9ydCwgdWludDMyX3QgdG9rZW4sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB1aW50MzJfdCBvcGNvZGUsIGNvbnN0IHVpbnQzMl90ICpzdWJncmFwaHMsIHVpbnQzMl90IGNvdW50KTsKLyogTWFwcyBvbmUgcGh5c2ljYWxseSBjb250aWd1b3VzIHJlZ2lvbiAocm91bmRlZCB1cCB0byA0IEtpQikgZm9yIHRoZSBEU1A7IHRoZSBhbnN3ZXIgaXMgQVJfT1BfTUVNX01BUF9ET05FIHdpdGggdGhlIGhhbmRsZS4gKi8KdWludDMyX3QgYXJfbWFwKHVpbnQ4X3QgKm91dCwgdWludDMyX3QgY2FwYWNpdHksIHVpbnQzMl90IHBvcnQsIHVpbnQzMl90IHRva2VuLCB1aW50NjRfdCBhZGRyZXNzLCB1aW50MzJfdCBieXRlcyk7CnVpbnQzMl90IGFyX3VubWFwKHVpbnQ4X3QgKm91dCwgdWludDMyX3QgY2FwYWNpdHksIHVpbnQzMl90IHBvcnQsIHVpbnQzMl90IHRva2VuLCB1aW50MzJfdCBoYW5kbGUpOwovKiBPbmUgYnVmZmVyIGZvciB0aGUgcGxheWJhY2sgc2hhcmVkIG1lbW9yeSBlbmRwb2ludDsgdGhlIGFuc3dlciBpcyBBUl9PUF9XUklURV9ET05FIHdpdGggdGhlIHNhbWUgdG9rZW4uICovCnVpbnQzMl90IGFyX3dyaXRlKHVpbnQ4X3QgKm91dCwgdWludDMyX3QgY2FwYWNpdHksIHVpbnQzMl90IHBvcnQsIHVpbnQzMl90IHRva2VuLCB1aW50NjRfdCBhZGRyZXNzLCB1aW50MzJfdCBoYW5kbGUsIHVpbnQzMl90IGJ5dGVzKTsKLyogT25lIGVtcHR5IGJ1ZmZlciBmb3IgdGhlIGNhcHR1cmUgc2hhcmVkIG1lbW9yeSBlbmRwb2ludDsgdGhlIGFuc3dlciBpcyBBUl9PUF9SRUFEX0RPTkUuICovCnVpbnQzMl90IGFyX3JlYWQodWludDhfdCAqb3V0LCB1aW50MzJfdCBjYXBhY2l0eSwgdWludDMyX3QgcG9ydCwgdWludDMyX3QgdG9rZW4sIHVpbnQ2NF90IGFkZHJlc3MsIHVpbnQzMl90IGhhbmRsZSwgdWludDMyX3QgYnl0ZXMpOwoKLyogVGhlIERTUCdzIHBvd2VyIGFuZCByZXNvdXJjZSBtYW5hZ2VyIChQUk0sIHBvcnQgMik6IGFuIExQQVNTIGNsb2NrIGF0IGh6ICgwIHJlbGVhc2VzIGl0OyBhdHRyaWJ1dGUgImNvdXBsZSBubyIsIGRlZmF1bHQgcm9vdCksIGFuZAogKiBhIGhhcmR3YXJlIGJsb2NrIHZvdGUgKDEgTFBBU1MgY29yZSBtYWNyb3MsIDIgZGlnaXRhbCBjb2RlYykuIFRoZSBhbnN3ZXIgaXMgQVJfT1BfUFJNX1JFUVVFU1RfRE9ORSAvIF9SRUxFQVNFX0RPTkUuICovCiNkZWZpbmUgQVJfUFJNX0lJRCAydQojZGVmaW5lIEFSX09QX1BSTV9SRVFVRVNUIDB4MDEwMDEwMEZ1CiNkZWZpbmUgQVJfT1BfUFJNX1JFTEVBU0UgMHgwMTAwMTAxMHUKI2RlZmluZSBBUl9PUF9QUk1fUkVRVUVTVF9ET05FIDB4MDIwMDEwMDJ1CiNkZWZpbmUgQVJfT1BfUFJNX1JFTEVBU0VfRE9ORSAweDAyMDAxMDAzdQojZGVmaW5lIEFSX0NMS19UWF9DT1JFX01DTEsgMHgzMGN1ICAgLyogUFJNIGNsb2NrIGlkcywgbm90IHRoZSBkZXZpY2UgdHJlZSBpbmRpY2VzICg1NyB3YXMgcmVmdXNlZCkgKi8KI2RlZmluZSBBUl9DTEtfVkFfQ09SRV9NQ0xLIDB4MzA3dQojZGVmaW5lIEFSX0hXX01BQ1JPIDF1CiNkZWZpbmUgQVJfSFdfRENPREVDIDJ1CnVpbnQzMl90IGFyX3BybV9jbG9jayh1aW50OF90ICpvdXQsIHVpbnQzMl90IGNhcGFjaXR5LCB1aW50MzJfdCBwb3J0LCB1aW50MzJfdCB0b2tlbiwgdWludDMyX3QgY2xvY2tfaWQsIHVpbnQzMl90IGh6KTsKdWludDMyX3QgYXJfcHJtX2Nsb2NrX2F0dHIodWludDhfdCAqb3V0LCB1aW50MzJfdCBjYXBhY2l0eSwgdWludDMyX3QgcG9ydCwgdWludDMyX3QgdG9rZW4sIHVpbnQzMl90IGNsb2NrX2lkLCB1aW50MzJfdCBoeiwgdWludDMyX3QgYXR0cmlidXRlKTsKdWludDMyX3QgYXJfcHJtX3ZvdGUodWludDhfdCAqb3V0LCB1aW50MzJfdCBjYXBhY2l0eSwgdWludDMyX3QgcG9ydCwgdWludDMyX3QgdG9rZW4sIHVpbnQzMl90IGJsb2NrLCBpbnQgZW5hYmxlKTsKCi8qIEJvdW5kZWQgaW4tYmFuZCBBUE0gcGFyYW1ldGVycy4gcGF5bG9hZF9ieXRlcyBpcyB0aGUgYWN0dWFsIGJvZHkgc2l6ZSAobm9uemVybyksCiAqIGV4Y2x1ZGVzIGludGVyLXBhcmFtZXRlciA4LWJ5dGUgcGFkZGluZy4gU0VUIHJlcXVpcmVzIHBheWxvYWQ7IEdFVCBhY2NlcHRzIE5VTEwgZm9yIGEgemVyby1maWxsZWQKICogcmVzdWx0IGJ1ZmZlciwgb3IgY2FsbGVyLXN1cHBsaWVkIHF1ZXJ5IGRhdGEgb2NjdXB5aW5nIHRoYXQgZW50aXJlIGJ1ZmZlci4gZHN0X3BvcnQgaXMgZXhwbGljaXQ6CiAqIEFQTSAoMSksIEFNREIgKDMpLCBvciBhIGtub3duIG1vZHVsZSBpbnN0YW5jZS4gTm8gbW9kdWxlIElEcyBhcmUgaW5mZXJyZWQgaGVyZS4gKi8KdHlwZWRlZiBzdHJ1Y3QgewogICAgdWludDMyX3QgbW9kdWxlX2luc3RhbmNlX2lkLCBwYXJhbV9pZCwgcGF5bG9hZF9ieXRlczsKICAgIGNvbnN0IHVpbnQ4X3QgKnBheWxvYWQ7Cn0gQXJQYXJhbTsKdWludDMyX3QgYXJfc2V0X2NmZyh1aW50OF90ICpvdXQsIHVpbnQzMl90IGNhcGFjaXR5LCB1aW50MzJfdCBwb3J0LCB1aW50MzJfdCB0b2tlbiwgdWludDMyX3QgZHN0X3BvcnQsCiAgICAgICAgICAgICAgICAgICAgY29uc3QgQXJQYXJhbSAqcGFyYW1zLCB1aW50MzJfdCBjb3VudCk7CnVpbnQzMl90IGFyX2dldF9jZmcodWludDhfdCAqb3V0LCB1aW50MzJfdCBjYXBhY2l0eSwgdWludDMyX3QgcG9ydCwgdWludDMyX3QgdG9rZW4sIHVpbnQzMl90IGRzdF9wb3J0LAogICAgICAgICAgICAgICAgICAgIGNvbnN0IEFyUGFyYW0gKnBhcmFtcywgdWludDMyX3QgY291bnQpOwovKiBPbmUgQVBNIHBheWxvYWQgaW4gbWFwcGVkIHNoYXJlZCBtZW1vcnkuIFRoZSBjYWxsZXIgb3ducyBhbmQgZnJlZXplcyB0aGUKICogZW50aXJlIHJhbmdlIHVudGlsIGEgbWF0Y2hlZCB0ZXJtaW5hbCByZXBseSwgaW5jbHVkaW5nIG9uIGNvbW1hbmQgdGltZW91dC4KICogYWRkcmVzcyBpcyB3aXRoaW4gdGhlIHJlZ2lvbiByZXByZXNlbnRlZCBieSBoYW5kbGUsIGFsaWduZWQgdG8gOCBieXRlcy4gKi8KdWludDMyX3QgYXJfb29iX2NvbW1hbmQodWludDhfdCAqb3V0LCB1aW50MzJfdCBjYXBhY2l0eSwgdWludDMyX3QgcG9ydCwgdWludDMyX3QgdG9rZW4sCiAgICAgICAgICAgICAgICAgICAgICAgIHVpbnQzMl90IG9wY29kZSwgdWludDY0X3QgYWRkcmVzcywgdWludDMyX3QgaGFuZGxlLCB1aW50MzJfdCBieXRlcyk7Ci8qIE9uZSBtb2R1bGUgaW4gdGhlIGxvY2FsIEFEU1AgQU1EQiwgdXNpbmcgR0VUX0NGRyB0byBwb3J0IDMuIE5vIGxvYWQgb3IgZ3JhcGggY2hhbmdlcy4gKi8KdWludDMyX3QgYXJfYW1kYl9tb2R1bGVfdmVyc2lvbih1aW50OF90ICpvdXQsIHVpbnQzMl90IGNhcGFjaXR5LCB1aW50MzJfdCBwb3J0LCB1aW50MzJfdCB0b2tlbiwgdWludDMyX3QgbW9kdWxlX2lkKTsKCi8qIEFuc3dlcnMgb3duIHRoZWlyIGJ5dGVzOyBwYXJhbWV0ZXIgb2Zmc2V0cyBpbmRleCBwYXlsb2FkW10sIG5ldmVyIHRoZSByZWNlaXZlIGJ1ZmZlci4gKi8KdHlwZWRlZiBzdHJ1Y3QgewogICAgdWludDMyX3QgbW9kdWxlX2luc3RhbmNlX2lkLCBwYXJhbV9pZCwgcGF5bG9hZF9ieXRlcywgZXJyb3JfY29kZSwgcGF5bG9hZF9vZmZzZXQ7Cn0gQXJQYXJhbVJlc3VsdDsKdHlwZWRlZiBzdHJ1Y3QgewogICAgdWludDMyX3QgcHJvY19kb21haW4sIG1vZHVsZV9pZCwgZXJyb3JfY29kZSwgaXNfcHJlc2VudCwgbWFqb3IsIG1pbm9yOyAvKiBlcnJvcl9jb2RlIGlzIHRoZSBtb2R1bGUgZXJyb3Igb25seSAqLwogICAgdWludDE2X3QgYnVpbGRfdHNbNl07ICAgICAgICAgICAgIC8qIHllYXIsIG1vbnRoLCBkYXksIGhvdXIsIG1pbnV0ZSwgc2Vjb25kOyB6ZXJvIG1lYW5zIHVua25vd24gKi8KICAgIHVpbnQzMl90IHJlc3BvbnNlX3N0YXR1cywgcGFyYW1ldGVyX2Vycm9yOwogICAgdWludDMyX3QgcmVzcG9uc2VfdmFsaWQsIHBhcmFtZXRlcl92YWxpZCwgbW9kdWxlX3ZhbGlkOyAvKiB2YWxpZGF0ZWQgc3RydWN0dXJlIGxldmVscywgbm90IHZlcnNpb24gc3VjY2VzcyAqLwp9IEFyTW9kdWxlVmVyc2lvbjsKdHlwZWRlZiBzdHJ1Y3QgewogICAgdWludDMyX3Qgb3Bjb2RlLCB0b2tlbiwgc3JjX3BvcnQ7CiAgICB1aW50MzJfdCByZXN1bHRfb3Bjb2RlLCBzdGF0dXM7ICAvKiBiYXNpYyByZXN1bHQ6IHRoZSBjb21tYW5kIGFuZCBpdHMgc3RhdHVzICgwIHN1Y2Nlc3MpOyBmcmFtZXdvcmsgc3RhdGU6IDEgcmVhZHk7IFBSTTogc3RhdHVzICovCiAgICB1aW50MzJfdCBoYW5kbGU7ICAgICAgICAgICAgICAgICAvKiBBUl9PUF9NRU1fTUFQX0RPTkUgKi8KICAgIHVpbnQ2NF90IGFkZHJlc3M7ICAgICAgICAgICAgICAgIC8qIHdyaXRlL3JlYWQgZG9uZTogdGhlIGJ1ZmZlciAqLwogICAgdWludDMyX3QgZGF0YV9ieXRlcywgb2Zmc2V0OyAgICAgLyogcmVhZCBkb25lOiBieXRlcyBmaWxsZWQsIHN0YXJ0aW5nIG9mZnNldCBieXRlcyBpbnRvIHRoZSBidWZmZXIgKi8KICAgIHVpbnQzMl90IHNyY19kb21haW4sIGRzdF9kb21haW4sIGRzdF9wb3J0OwogICAgaW50IGtpbmQ7CiAgICB1aW50MzJfdCBwYXlsb2FkX2J5dGVzLCBwYXJhbV9jb3VudDsKICAgIHVpbnQ4X3QgcGF5bG9hZFtBUl9NQVhfUEFZTE9BRF07CiAgICBBclBhcmFtUmVzdWx0IHBhcmFtc1tBUl9NQVhfUEFSQU1TXTsKfSBBckFuc3dlcjsKZW51bSB7QXJVbmtub3duID0gMCwgQXJCYXNpY1Jlc3VsdCA9IDEsIEFyTWFwcGVkID0gMiwgQXJXcml0ZURvbmUgPSAzLCBBclJlYWREb25lID0gNCwgQXJGcmFtZXdvcmtTdGF0ZSA9IDUsIEFyUHJtRG9uZSA9IDYsCiAgICAgIEFyR2V0Q2ZnID0gNywgQXJCYWQgPSAtMX07CmludCBhcl9wYXJzZShjb25zdCB1aW50OF90ICppbiwgdWludDMyX3QgbGVuZ3RoLCBBckFuc3dlciAqYSk7Ci8qIFJldHVybnMgR3ByTWF0Y2hlZFJlc3BvbnNlIC8gR3ByTWF0Y2hlZEJhc2ljIG9yIEdwclVubWF0Y2hlZDsgbmV2ZXIgYWNjZXB0cyBBclVua25vd24vQXJCYWQuCiAqIE1hdGNoaW5nIGlzIG5vdCBzdWNjZXNzLiBHRVQgZGF0YSByZXF1aXJlcyBBckdldENmZywgc3RhdHVzPT0wLCBhbmQgZWFjaCBwYXJhbWV0ZXIgZXJyb3JfY29kZT09MC4gKi8KaW50IGFyX2Fuc3dlcl9tYXRjaGVzKGNvbnN0IEdwckNvbW1hbmQgKmMsIGNvbnN0IEFyQW5zd2VyICphKTsKZW51bSB7QXJNb2R1bGVRdWVyeUJhZCA9IC0yLCBBck1vZHVsZVF1ZXJ5RmFpbGVkID0gLTEsIEFyTW9kdWxlQWJzZW50ID0gMCwgQXJNb2R1bGVQcmVzZW50ID0gMX07Ci8qIFJlcXVpcmVzIGEgbWF0Y2hlZCByZXNwb25zZSBmcm9tIHRoZSBsb2NhbCBBRFNQIEFNREIuIFZhbGlkYXRlZCBsZXZlbHMgYXJlIGV4cGxpY2l0OgogKiByZXNwb25zZV92YWxpZDogcmVzcG9uc2Vfc3RhdHVzIGlzIGF2YWlsYWJsZTsgcGFyYW1ldGVyX3ZhbGlkOiB0aGUgZXhwZWN0ZWQgUElEIGhlYWRlciBpcyB2YWxpZDsKICogbW9kdWxlX3ZhbGlkOiBhIGZ1bGwgYm9keSBoYXMgdGhlIGxvY2FsIGRvbWFpbiwgb25lIHJlY29yZCBhbmQgdGhlIGV4YWN0IGV4cGVjdGVkIE1JRC4KICogQXJNb2R1bGVRdWVyeUZhaWxlZCBwcmVzZXJ2ZXMgZXZlcnkgYXZhaWxhYmxlIGVycm9yIGFuZCBhbnkgdmFsaWRhdGVkIG1vZHVsZSBib2R5LCBpbmNsdWRpbmcKICogaXNfcHJlc2VudC4gT25seSBtb2R1bGVfdmFsaWQgbWFrZXMgcHJlc2VuY2UgbWVhbmluZ2Z1bDsgb25seSBBck1vZHVsZUFic2VudCBjb25maXJtcyBhYnNlbmNlLgogKiBBIG5vbnplcm8gcmVzcG9uc2Vfc3RhdHVzL3BhcmFtZXRlcl9lcnJvci9lcnJvcl9jb2RlIHByZXZlbnRzIHZlcnNpb24gc3VjY2Vzcy4gQSBwcmVzZW50IG1vZHVsZQogKiB3aXRoIHVua25vd24gKDAuMCkgdmVyc2lvbiBpcyBzdGlsbCBwcmVzZW50LiBBck1vZHVsZVF1ZXJ5QmFkIGNsZWFycyB0aGUgZW50aXJlIG91dHB1dC4KICogU3RhdHVzLW9ubHkgZmFpbHVyZXMgYW5kIGVtcHR5IGVycm9yZWQgUElEcyBoYXZlIG1vZHVsZV92YWxpZD09MC4gKi8KaW50IGFyX2FtZGJfdmVyc2lvbl9yZXN1bHQoY29uc3QgQXJBbnN3ZXIgKmEsIHVpbnQzMl90IGV4cGVjdGVkX21pZCwgQXJNb2R1bGVWZXJzaW9uICp2KTsKCiNpZmRlZiBfX2NwbHVzcGx1cwp9CiNlbmRpZgojZW5kaWYK
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+/* The audio DSP's graph manager (APM) commands for the sheng speaker and microphone paths, as GPR packets. Two graphs per direction:
+ * a device graph that owns the hardware endpoint and a stream graph that owns the shared memory endpoint; the stream graph's open
+ * carries the connection into the device graph. Instance numbers follow the board topology (device subgraph 0x4005 for the secondary
+ * MI2S speakers, 0x4e07 for codec DMA TX3, stream subgraphs 0x4001 playback and 0x4e03 capture). Each packet stays within one GLINK
+ * intent (GPR_MAX_PACKET). Pure encoding: no I/O, no waits. */
+#ifndef SHENG_AUDIOREACH_H
+#define SHENG_AUDIOREACH_H
+#include <stdint.h>
+#include "ShengGpr.h"
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+#define AR_APM_IID 1u
+#define AR_OP_GRAPH_OPEN 0x01001000u
+#define AR_OP_GRAPH_PREPARE 0x01001001u
+#define AR_OP_GRAPH_START 0x01001002u
+#define AR_OP_GRAPH_STOP 0x01001003u
+#define AR_OP_GRAPH_CLOSE 0x01001004u
+#define AR_OP_SET_CFG 0x01001006u
+#define AR_OP_GET_CFG 0x01001007u
+#define AR_OP_GET_CFG_DONE 0x02001000u
+#define AR_AMDB_IID 3u
+#define AR_PARAM_MODULE_VERSION_INFO 0x080013D6u
+#define AR_MAX_PARAMS 16u
+#define AR_MAX_PAYLOAD (GPR_MAX_PACKET - GPR_HEADER_BYTES)
+#define AR_OP_MEM_MAP 0x0100100Cu
+#define AR_OP_MEM_UNMAP 0x0100100Du
+#define AR_OP_MEM_MAP_DONE 0x02001001u          /* payload {handle} */
+#define AR_OP_WRITE 0x0400100Au                 /* DATA_CMD_WR_SH_MEM_EP_DATA_BUFFER_V2 */
+#define AR_OP_WRITE_DONE 0x05001004u
+#define AR_OP_READ 0x0400100Bu                  /* DATA_CMD_RD_SH_MEM_EP_DATA_BUFFER_V2 */
+#define AR_OP_READ_DONE 0x05001005u
+#define AR_OP_EOS_RENDERED 0x05001001u
+
+/* Module ids and the instance ids the board topology gives them. */
+#define AR_MOD_WR_SHMEM 0x07001000u
+#define AR_MOD_RD_SHMEM 0x07001001u
+#define AR_MOD_PCM_CNV 0x07001003u
+#define AR_MOD_PCM_ENC 0x07001004u
+#define AR_MOD_PCM_DEC 0x07001005u
+#define AR_MOD_I2S_SINK 0x0700100Au
+#define AR_MOD_CODEC_DMA_SOURCE 0x07001024u
+
+#define AR_SG_PLAY 0x4001u
+#define AR_SG_SPEAKER 0x4005u
+#define AR_SG_CAPTURE 0x4e03u
+#define AR_SG_MIC 0x4e07u
+#define AR_IID_PLAY_SHMEM 0x6001u
+#define AR_IID_PLAY_DEC 0x6002u
+#define AR_IID_PLAY_CNV 0x6003u
+#define AR_IID_SPEAKER_I2S 0x6051u
+#define AR_IID_MIC_DMA 0x6070u
+#define AR_IID_CAP_CNV 0x6022u
+#define AR_IID_CAP_ENC 0x6023u
+#define AR_IID_CAP_SHMEM 0x6024u
+
+typedef struct {
+    uint32_t rate;           /* Hz */
+    uint16_t bits;           /* 16 */
+    uint16_t channels;       /* 1 or 2 */
+} ArFormat;
+
+/* Each builder writes one complete GPR packet into out (capacity bytes) and returns its size, or 0 when it does not fit.
+ * port: the GPR port the answers come back to; token: echoed in the answer. */
+uint32_t ar_open_speaker_device(uint8_t *out, uint32_t capacity, uint32_t port, uint32_t token);
+uint32_t ar_config_speaker_device(uint8_t *out, uint32_t capacity, uint32_t port, uint32_t token, const ArFormat *f);
+uint32_t ar_open_playback_stream(uint8_t *out, uint32_t capacity, uint32_t port, uint32_t token);
+uint32_t ar_config_playback_stream(uint8_t *out, uint32_t capacity, uint32_t port, uint32_t token, const ArFormat *f);
+uint32_t ar_config_playback_shmem(uint8_t *out, uint32_t capacity, uint32_t port, uint32_t token, const ArFormat *f);
+/* Stream identities of a selected stock graph, independent of its downstream
+ * hardware format. These configure the CoreAudio PCM boundary only. */
+uint32_t ar_config_playback_stream_ids(uint8_t *, uint32_t, uint32_t port, uint32_t token,
+                                     uint32_t decoder, uint32_t converter, const ArFormat *);
+uint32_t ar_config_playback_shmem_id(uint8_t *, uint32_t, uint32_t port, uint32_t token, uint32_t endpoint, const ArFormat *);
+uint32_t ar_write_endpoint(uint8_t *, uint32_t, uint32_t port, uint32_t token, uint32_t endpoint,
+                           uint64_t address, uint32_t handle, uint32_t bytes);
+uint32_t ar_open_mic_device(uint8_t *out, uint32_t capacity, uint32_t port, uint32_t token);
+/* channel_mask: codec DMA channels in use (bit 0 first channel). */
+uint32_t ar_config_mic_device(uint8_t *out, uint32_t capacity, uint32_t port, uint32_t token, const ArFormat *f, uint32_t channel_mask);
+uint32_t ar_open_capture_stream(uint8_t *out, uint32_t capacity, uint32_t port, uint32_t token);
+uint32_t ar_config_capture_stream(uint8_t *out, uint32_t capacity, uint32_t port, uint32_t token, const ArFormat *f);
+/* opcode: AR_OP_GRAPH_PREPARE, _START, _STOP or _CLOSE for the one subgraph sg. */
+uint32_t ar_graph_command(uint8_t *out, uint32_t capacity, uint32_t port, uint32_t token, uint32_t opcode, uint32_t sg);
+/* A connected stock route is prepared/started as one APM transaction so media
+ * propagates across all its subgraphs. No partially configured SG is started. */
+uint32_t ar_graph_command_list(uint8_t *, uint32_t, uint32_t port, uint32_t token,
+                               uint32_t opcode, const uint32_t *subgraphs, uint32_t count);
+/* Maps one physically contiguous region (rounded up to 4 KiB) for the DSP; the answer is AR_OP_MEM_MAP_DONE with the handle. */
+uint32_t ar_map(uint8_t *out, uint32_t capacity, uint32_t port, uint32_t token, uint64_t address, uint32_t bytes);
+uint32_t ar_unmap(uint8_t *out, uint32_t capacity, uint32_t port, uint32_t token, uint32_t handle);
+/* One buffer for the playback shared memory endpoint; the answer is AR_OP_WRITE_DONE with the same token. */
+uint32_t ar_write(uint8_t *out, uint32_t capacity, uint32_t port, uint32_t token, uint64_t address, uint32_t handle, uint32_t bytes);
+/* One empty buffer for the capture shared memory endpoint; the answer is AR_OP_READ_DONE. */
+uint32_t ar_read(uint8_t *out, uint32_t capacity, uint32_t port, uint32_t token, uint64_t address, uint32_t handle, uint32_t bytes);
+
+/* The DSP's power and resource manager (PRM, port 2): an LPASS clock at hz (0 releases it; attribute "couple no", default root), and
+ * a hardware block vote (1 LPASS core macros, 2 digital codec). The answer is AR_OP_PRM_REQUEST_DONE / _RELEASE_DONE. */
+#define AR_PRM_IID 2u
+#define AR_OP_PRM_REQUEST 0x0100100Fu
+#define AR_OP_PRM_RELEASE 0x01001010u
+#define AR_OP_PRM_REQUEST_DONE 0x02001002u
+#define AR_OP_PRM_RELEASE_DONE 0x02001003u
+#define AR_CLK_TX_CORE_MCLK 0x30cu   /* PRM clock ids, not the device tree indices (57 was refused) */
+#define AR_CLK_VA_CORE_MCLK 0x307u
+#define AR_HW_MACRO 1u
+#define AR_HW_DCODEC 2u
+uint32_t ar_prm_clock(uint8_t *out, uint32_t capacity, uint32_t port, uint32_t token, uint32_t clock_id, uint32_t hz);
+uint32_t ar_prm_clock_attr(uint8_t *out, uint32_t capacity, uint32_t port, uint32_t token, uint32_t clock_id, uint32_t hz, uint32_t attribute);
+uint32_t ar_prm_vote(uint8_t *out, uint32_t capacity, uint32_t port, uint32_t token, uint32_t block, int enable);
+
+/* Bounded in-band APM parameters. payload_bytes is the actual body size (nonzero),
+ * excludes inter-parameter 8-byte padding. SET requires payload; GET accepts NULL for a zero-filled
+ * result buffer, or caller-supplied query data occupying that entire buffer. dst_port is explicit:
+ * APM (1), AMDB (3), or a known module instance. No module IDs are inferred here. */
+typedef struct {
+    uint32_t module_instance_id, param_id, payload_bytes;
+    const uint8_t *payload;
+} ArParam;
+uint32_t ar_set_cfg(uint8_t *out, uint32_t capacity, uint32_t port, uint32_t token, uint32_t dst_port,
+                    const ArParam *params, uint32_t count);
+uint32_t ar_get_cfg(uint8_t *out, uint32_t capacity, uint32_t port, uint32_t token, uint32_t dst_port,
+                    const ArParam *params, uint32_t count);
+/* One APM payload in mapped shared memory. The caller owns and freezes the
+ * entire range until a matched terminal reply, including on command timeout.
+ * address is within the region represented by handle, aligned to 8 bytes. */
+uint32_t ar_oob_command(uint8_t *out, uint32_t capacity, uint32_t port, uint32_t token,
+                        uint32_t opcode, uint64_t address, uint32_t handle, uint32_t bytes);
+/* One module in the local ADSP AMDB, using GET_CFG to port 3. No load or graph changes. */
+uint32_t ar_amdb_module_version(uint8_t *out, uint32_t capacity, uint32_t port, uint32_t token, uint32_t module_id);
+
+/* Answers own their bytes; parameter offsets index payload[], never the receive buffer. */
+typedef struct {
+    uint32_t module_instance_id, param_id, payload_bytes, error_code, payload_offset;
+} ArParamResult;
+typedef struct {
+    uint32_t proc_domain, module_id, error_code, is_present, major, minor; /* error_code is the module error only */
+    uint16_t build_ts[6];             /* year, month, day, hour, minute, second; zero means unknown */
+    uint32_t response_status, parameter_error;
+    uint32_t response_valid, parameter_valid, module_valid; /* validated structure levels, not version success */
+} ArModuleVersion;
+typedef struct {
+    uint32_t opcode, token, src_port;
+    uint32_t result_opcode, status;  /* basic result: the command and its status (0 success); framework state: 1 ready; PRM: status */
+    uint32_t handle;                 /* AR_OP_MEM_MAP_DONE */
+    uint64_t address;                /* write/read done: the buffer */
+    uint32_t data_bytes, offset;     /* read done: bytes filled, starting offset bytes into the buffer */
+    uint32_t src_domain, dst_domain, dst_port;
+    int kind;
+    uint32_t payload_bytes, param_count;
+    uint8_t payload[AR_MAX_PAYLOAD];
+    ArParamResult params[AR_MAX_PARAMS];
+} ArAnswer;
+enum {ArUnknown = 0, ArBasicResult = 1, ArMapped = 2, ArWriteDone = 3, ArReadDone = 4, ArFrameworkState = 5, ArPrmDone = 6,
+      ArGetCfg = 7, ArBad = -1};
+int ar_parse(const uint8_t *in, uint32_t length, ArAnswer *a);
+/* Returns GprMatchedResponse / GprMatchedBasic or GprUnmatched; never accepts ArUnknown/ArBad.
+ * Matching is not success. GET data requires ArGetCfg, status==0, and each parameter error_code==0. */
+int ar_answer_matches(const GprCommand *c, const ArAnswer *a);
+enum {ArModuleQueryBad = -2, ArModuleQueryFailed = -1, ArModuleAbsent = 0, ArModulePresent = 1};
+/* Requires a matched response from the local ADSP AMDB. Validated levels are explicit:
+ * response_valid: response_status is available; parameter_valid: the expected PID header is valid;
+ * module_valid: a full body has the local domain, one record and the exact expected MID.
+ * ArModuleQueryFailed preserves every available error and any validated module body, including
+ * is_present. Only module_valid makes presence meaningful; only ArModuleAbsent confirms absence.
+ * A nonzero response_status/parameter_error/error_code prevents version success. A present module
+ * with unknown (0.0) version is still present. ArModuleQueryBad clears the entire output.
+ * Status-only failures and empty errored PIDs have module_valid==0. */
+int ar_amdb_version_result(const ArAnswer *a, uint32_t expected_mid, ArModuleVersion *v);
+
+#ifdef __cplusplus
+}
+#endif
+#endif

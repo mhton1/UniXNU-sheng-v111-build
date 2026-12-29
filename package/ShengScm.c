@@ -1,1 +1,25 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KLyogVGhlIHNlY3VyZSB3b3JsZCBjYWxsIGxvY2sgKFNoZW5nU2NtLmgpOiBhbGxvY2F0ZWQgYnkgaXRzIGZpcnN0IHVzZXIsIHJhY2UtZnJlZSwgYW5kIG5ldmVyIGZyZWVkLiAqLwojaW5jbHVkZSA8c3RkYm9vbC5oPgojaW5jbHVkZSA8SU9LaXQvSU9MaWIuaD4KI2luY2x1ZGUgPElPS2l0L0lPTG9ja3MuaD4KI2luY2x1ZGUgIlNoZW5nU2NtLmgiCgpzdGF0aWMgSU9Mb2NrICpzY21fbG9jazsKCnN0YXRpYyBJT0xvY2sgKmdldF9zY21fbG9jayh2b2lkKQp7CiAgICBJT0xvY2sgKmxvY2sgPSBfX2F0b21pY19sb2FkX24oJnNjbV9sb2NrLCBfX0FUT01JQ19BQ1FVSVJFKTsKICAgIHdoaWxlICghbG9jaykgewogICAgICAgIElPTG9jayAqY2FuZGlkYXRlID0gSU9Mb2NrQWxsb2MoKTsKICAgICAgICBpZiAoIWNhbmRpZGF0ZSkge0lPU2xlZXAoMSk7IGNvbnRpbnVlO30gICAvKiB0aGUgbG9jayBpcyBub3Qgb3B0aW9uYWw6IHdhaXQgZm9yIG1lbW9yeSByYXRoZXIgdGhhbiBydW4gdW5zZXJpYWxpemVkICovCiAgICAgICAgaWYgKF9fYXRvbWljX2NvbXBhcmVfZXhjaGFuZ2Vfbigmc2NtX2xvY2ssICZsb2NrLCBjYW5kaWRhdGUsIGZhbHNlLCBfX0FUT01JQ19BQ1FfUkVMLCBfX0FUT01JQ19BQ1FVSVJFKSkgbG9jayA9IGNhbmRpZGF0ZTsKICAgICAgICBlbHNlIElPTG9ja0ZyZWUoY2FuZGlkYXRlKTsgICAvKiBhbm90aGVyIGNhbGxlciB3b247IGxvY2sgbm93IGhvbGRzIGl0cyBsb2NrICovCiAgICB9CiAgICByZXR1cm4gbG9jazsKfQoKdm9pZCBzaGVuZ19zY21fbG9jayh2b2lkKSB7SU9Mb2NrTG9jayhnZXRfc2NtX2xvY2soKSk7fQoKLyogT25seSBhZnRlciBzaGVuZ19zY21fbG9jaywgc28gdGhlIGxvY2sgZXhpc3RzLiAqLwp2b2lkIHNoZW5nX3NjbV91bmxvY2sodm9pZCkge0lPTG9ja1VubG9jayhfX2F0b21pY19sb2FkX24oJnNjbV9sb2NrLCBfX0FUT01JQ19BQ1FVSVJFKSk7fQo=
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+/* The secure world call lock (ShengScm.h): allocated by its first user, race-free, and never freed. */
+#include <stdbool.h>
+#include <IOKit/IOLib.h>
+#include <IOKit/IOLocks.h>
+#include "ShengScm.h"
+
+static IOLock *scm_lock;
+
+static IOLock *get_scm_lock(void)
+{
+    IOLock *lock = __atomic_load_n(&scm_lock, __ATOMIC_ACQUIRE);
+    while (!lock) {
+        IOLock *candidate = IOLockAlloc();
+        if (!candidate) {IOSleep(1); continue;}   /* the lock is not optional: wait for memory rather than run unserialized */
+        if (__atomic_compare_exchange_n(&scm_lock, &lock, candidate, false, __ATOMIC_ACQ_REL, __ATOMIC_ACQUIRE)) lock = candidate;
+        else IOLockFree(candidate);   /* another caller won; lock now holds its lock */
+    }
+    return lock;
+}
+
+void sheng_scm_lock(void) {IOLockLock(get_scm_lock());}
+
+/* Only after sheng_scm_lock, so the lock exists. */
+void sheng_scm_unlock(void) {IOLockUnlock(__atomic_load_n(&scm_lock, __ATOMIC_ACQUIRE));}

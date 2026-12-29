@@ -1,1 +1,201 @@
-Ly8gSG9zdCB0ZXN0IG9mIFRoZXJtYWxMZXZlbC5oOiB0aGUgbGV2ZWwgbWFwcGluZyB3aXRoIGl0cyBoeXN0ZXJlc2lzLCB1bnJlYWRhYmxlIGFuZCBzdGFsZSByZWFkaW5ncywgdGhlIHNlcnZpY2UncyBhbnN3ZXJzLCB0aGUKLy8gY2xpZW50IGNvdW50cyBhbmQgdGhlIGJvb3QgbG9nIHJvdy4KLy8gY2MgLXN0ZD1jMTEgLVdhbGwgLVdleHRyYSAtbyB0aGVybWFsbGV2ZWxfaG9zdCB0aGVybWFsbGV2ZWxfaG9zdC5jICYmIC4vdGhlcm1hbGxldmVsX2hvc3QKI2luY2x1ZGUgPGFzc2VydC5oPgojaW5jbHVkZSA8c3RkaW8uaD4KI2luY2x1ZGUgPHN0cmluZy5oPgojaW5jbHVkZSAiLi4vVGhlcm1hbExldmVsLmgiCgpzdGF0aWMgdm9pZCBncm91cHNfc2V0KGludDMyX3QgZ3JvdXBzW1RIRVJNQUxfR1JPVVBTXSwgaW50MzJfdCBkMCwgaW50MzJfdCBkMSwgaW50MzJfdCBkMiwgaW50MzJfdCBncHUpIHsKICBmb3IgKHVuc2lnbmVkIGcgPSAwOyBnIDwgVEhFUk1BTF9HUk9VUFM7ICsrZykgZ3JvdXBzW2ddID0gVEhFUk1BTF9OT05FOwogIGdyb3Vwc1tUSEVSTUFMX0dST1VQX0NQVV9EMF0gPSBkMDsKICBncm91cHNbVEhFUk1BTF9HUk9VUF9DUFVfRDFdID0gZDE7CiAgZ3JvdXBzW1RIRVJNQUxfR1JPVVBfQ1BVX0QyXSA9IGQyOwogIGdyb3Vwc1tUSEVSTUFMX0dST1VQX0dQVV0gPSBncHU7Cn0KCi8vIE9uZSBzdGVwIHdpdGggYSBzYW1wbGUgY291bnQgdGhhdCBtb3ZlcywgYXMgdGhlIHByb2JlJ3MgZG9lcy4Kc3RhdGljIHVuc2lnbmVkIHN0ZXAoc3RydWN0IHRoZXJtYWxfbGV2ZWxfc3RhdGUgKnMsIGludDMyX3QgZDAsIGludDMyX3QgZDEsIGludDMyX3QgZDIsIGludDMyX3QgZ3B1KSB7CiAgc3RhdGljIHVpbnQzMl90IHNhbXBsZXM7CiAgaW50MzJfdCBncm91cHNbVEhFUk1BTF9HUk9VUFNdOwogIGdyb3Vwc19zZXQoZ3JvdXBzLCBkMCwgZDEsIGQyLCBncHUpOwogIHJldHVybiB0aGVybWFsX2xldmVsX3N0ZXAocywgZ3JvdXBzLCAxLCArK3NhbXBsZXMpOwp9CgpzdGF0aWMgdm9pZCB0ZXN0X2lucHV0KHZvaWQpIHsKICBjb25zdCBzdHJ1Y3QgdGhlcm1hbF9sZXZlbF90cmlwICpjcHUgPSB0aGVybWFsX2xldmVsX2NwdV90cmlwcywgKmdwdSA9IHRoZXJtYWxfbGV2ZWxfZ3B1X3RyaXBzOwogIC8vIHJpc2luZzogYSB0cmlwIGlzIGNyb3NzZWQgYXQgaXRzIHRlbXBlcmF0dXJlCiAgYXNzZXJ0KHRoZXJtYWxfbGV2ZWxfaW5wdXQoMCwgODk5MDAsIGNwdSkgPT0gMCk7CiAgYXNzZXJ0KHRoZXJtYWxfbGV2ZWxfaW5wdXQoMCwgOTAwMDAsIGNwdSkgPT0gMSk7CiAgYXNzZXJ0KHRoZXJtYWxfbGV2ZWxfaW5wdXQoMCwgOTQ5MDAsIGNwdSkgPT0gMSk7CiAgYXNzZXJ0KHRoZXJtYWxfbGV2ZWxfaW5wdXQoMCwgOTUwMDAsIGNwdSkgPT0gMik7CiAgYXNzZXJ0KHRoZXJtYWxfbGV2ZWxfaW5wdXQoMCwgMTA5OTAwLCBjcHUpID09IDIpOwogIGFzc2VydCh0aGVybWFsX2xldmVsX2lucHV0KDAsIDExMDAwMCwgY3B1KSA9PSAzKTsKICBhc3NlcnQodGhlcm1hbF9sZXZlbF9pbnB1dCgwLCAyMDQ3MDAsIGNwdSkgPT0gMyk7ICAgICAgICAgICAgICAvLyB0aGUgc2Vuc29yIGZpZWxkJ3MgbWF4aW11bTogbmV2ZXIgYWJvdmUgdHJhcHBpbmcKICBhc3NlcnQodGhlcm1hbF9sZXZlbF9pbnB1dCgwLCA4NDkwMCwgZ3B1KSA9PSAwICYmIHRoZXJtYWxfbGV2ZWxfaW5wdXQoMCwgODUwMDAsIGdwdSkgPT0gMSk7CiAgYXNzZXJ0KHRoZXJtYWxfbGV2ZWxfaW5wdXQoMCwgOTAwMDAsIGdwdSkgPT0gMiAmJiB0aGVybWFsX2xldmVsX2lucHV0KDAsIDExMDAwMCwgZ3B1KSA9PSAzKTsKICAvLyBmYWxsaW5nOiBhIGNyb3NzZWQgdHJpcCBob2xkcyB1bnRpbCB0aGUgcmVhZGluZyBpcyBiZWxvdyBpdCBieSB0aGUgaHlzdGVyZXNpcwogIGFzc2VydCh0aGVybWFsX2xldmVsX2lucHV0KDEsIDg4MDAwLCBjcHUpID09IDEgJiYgdGhlcm1hbF9sZXZlbF9pbnB1dCgxLCA4NzkwMCwgY3B1KSA9PSAwKTsKICBhc3NlcnQodGhlcm1hbF9sZXZlbF9pbnB1dCgyLCA5MzAwMCwgY3B1KSA9PSAyICYmIHRoZXJtYWxfbGV2ZWxfaW5wdXQoMiwgOTI5MDAsIGNwdSkgPT0gMSk7CiAgYXNzZXJ0KHRoZXJtYWxfbGV2ZWxfaW5wdXQoMiwgODc5MDAsIGNwdSkgPT0gMCk7ICAgICAgICAgICAgICAgLy8gdGhyb3VnaCB0d28gdHJpcHMgYXQgb25jZQogIGFzc2VydCh0aGVybWFsX2xldmVsX2lucHV0KDMsIDEwOTAwMCwgY3B1KSA9PSAzICYmIHRoZXJtYWxfbGV2ZWxfaW5wdXQoMywgMTA4OTAwLCBjcHUpID09IDIpOwogIGFzc2VydCh0aGVybWFsX2xldmVsX2lucHV0KDEsIDg0MDAwLCBncHUpID09IDEgJiYgdGhlcm1hbF9sZXZlbF9pbnB1dCgxLCA4MzkwMCwgZ3B1KSA9PSAwKTsKICBhc3NlcnQodGhlcm1hbF9sZXZlbF9pbnB1dCgyLCA4OTAwMCwgZ3B1KSA9PSAyICYmIHRoZXJtYWxfbGV2ZWxfaW5wdXQoMiwgODg5MDAsIGdwdSkgPT0gMSk7CiAgLy8gYSBoZWxkIGxvd2VyIHRyaXAgZG9lcyBub3QgbWFrZSBhIGhpZ2hlciBvbmUgZWFzaWVyCiAgYXNzZXJ0KHRoZXJtYWxfbGV2ZWxfaW5wdXQoMSwgOTQ5MDAsIGNwdSkgPT0gMSAmJiB0aGVybWFsX2xldmVsX2lucHV0KDEsIDk1MDAwLCBjcHUpID09IDIpOwogIC8vIG5vIHJlYWRpbmcsIHdoYXRldmVyIHdhcyBjcm9zc2VkCiAgZm9yICh1bnNpZ25lZCBjcm9zc2VkID0gMDsgY3Jvc3NlZCA8PSAzOyArK2Nyb3NzZWQpIGFzc2VydCh0aGVybWFsX2xldmVsX2lucHV0KGNyb3NzZWQsIFRIRVJNQUxfTk9ORSwgY3B1KSA9PSAwKTsKICBhc3NlcnQodGhlcm1hbF9sZXZlbF9pbnB1dCgwLCAtMjA0ODAwLCBjcHUpID09IDApOwp9CgpzdGF0aWMgdm9pZCB0ZXN0X2xldmVscyh2b2lkKSB7CiAgc3RydWN0IHRoZXJtYWxfbGV2ZWxfc3RhdGUgczsKICB0aGVybWFsX2xldmVsX2luaXQoJnMpOwogIGFzc2VydChzLmxldmVsID09IFRIRVJNQUxfTEVWRUxfTk9NSU5BTCAmJiBzLm1jWzBdID09IFRIRVJNQUxfTk9ORSk7CiAgYXNzZXJ0KHN0ZXAoJnMsIDQ1MDAwLCA1MDAwMCwgNTIwMDAsIDQwMDAwKSA9PSBUSEVSTUFMX0xFVkVMX05PTUlOQUwgJiYgcy5jaGFuZ2VzID09IDApOwogIC8vIHRoZSBob3R0ZXN0IGlucHV0IGRlY2lkZXMKICBhc3NlcnQoc3RlcCgmcywgNDUwMDAsIDkwMDAwLCA1MjAwMCwgNDAwMDApID09IFRIRVJNQUxfTEVWRUxfTU9ERVJBVEUgJiYgcy5jaGFuZ2VzID09IDEpOwogIGFzc2VydChzdGVwKCZzLCA0NTAwMCwgODkwMDAsIDUyMDAwLCA0MDAwMCkgPT0gVEhFUk1BTF9MRVZFTF9NT0RFUkFURSk7ICAgICAgIC8vIGluc2lkZSB0aGUgaHlzdGVyZXNpcwogIGFzc2VydChzdGVwKCZzLCA0NTAwMCwgODkwMDAsIDk2MDAwLCA0MDAwMCkgPT0gVEhFUk1BTF9MRVZFTF9IRUFWWSk7CiAgYXNzZXJ0KHN0ZXAoJnMsIDQ1MDAwLCA4NzAwMCwgOTM1MDAsIDQwMDAwKSA9PSBUSEVSTUFMX0xFVkVMX0hFQVZZKTsgICAgICAgICAgLy8gY3B1NyBob2xkcyBoZWF2eSwgY3B1My02IGhhcyBsZWZ0IG1vZGVyYXRlCiAgYXNzZXJ0KHMuY3Jvc3NlZFsxXSA9PSAwICYmIHMuY3Jvc3NlZFsyXSA9PSAyKTsKICBhc3NlcnQoc3RlcCgmcywgNDUwMDAsIDg3MDAwLCA5MjAwMCwgNDAwMDApID09IFRIRVJNQUxfTEVWRUxfTU9ERVJBVEUpOwogIGFzc2VydChzdGVwKCZzLCA0NTAwMCwgODcwMDAsIDg3MDAwLCA0MDAwMCkgPT0gVEhFUk1BTF9MRVZFTF9OT01JTkFMKTsKICAvLyB0aGUgR1BVIGhhcyBpdHMgb3duIHRyaXBzOiA4NSBpcyBub21pbmFsIGZvciBhIGNvcmUgYW5kIG1vZGVyYXRlIGZvciB0aGUgR1BVCiAgYXNzZXJ0KHN0ZXAoJnMsIDg1MDAwLCA4NTAwMCwgODUwMDAsIDg0OTAwKSA9PSBUSEVSTUFMX0xFVkVMX05PTUlOQUwpOwogIGFzc2VydChzdGVwKCZzLCA4NTAwMCwgODUwMDAsIDg1MDAwLCA4NTAwMCkgPT0gVEhFUk1BTF9MRVZFTF9NT0RFUkFURSk7CiAgYXNzZXJ0KHN0ZXAoJnMsIDg1MDAwLCA4NTAwMCwgODUwMDAsIDkwNTAwKSA9PSBUSEVSTUFMX0xFVkVMX0hFQVZZKTsKICBhc3NlcnQoc3RlcCgmcywgODUwMDAsIDg1MDAwLCA4NTAwMCwgMTExMDAwKSA9PSBUSEVSTUFMX0xFVkVMX1RSQVBQSU5HKTsKICBhc3NlcnQoc3RlcCgmcywgODUwMDAsIDg1MDAwLCA4NTAwMCwgNjAwMDApID09IFRIRVJNQUxfTEVWRUxfTk9NSU5BTCk7CiAgYXNzZXJ0KHMuaGlnaGVzdCA9PSBUSEVSTUFMX0xFVkVMX1RSQVBQSU5HICYmIHMubGV2ZWwgPT0gVEhFUk1BTF9MRVZFTF9OT01JTkFMKTsKICAvLyBuZXZlciBzbGVlcGluZywgd2hhdGV2ZXIgdGhlIGlucHV0cwogIGFzc2VydChzdGVwKCZzLCAyMDQ3MDAsIDIwNDcwMCwgMjA0NzAwLCAyMDQ3MDApID09IFRIRVJNQUxfTEVWRUxfVFJBUFBJTkcpOwogIC8vIGEgc2Vuc29yIHRoYXQgc3RvcHMgcmVhZGluZyB3aGlsZSBpdCBob2xkcyBhIGxldmVsIGxldHMgZ28gb2YgaXQgYXQgb25jZSBhbmQgZG9lcyBub3QgY29tZSBiYWNrIGhvbGRpbmcgaXQKICBhc3NlcnQoc3RlcCgmcywgNDUwMDAsIDQ1MDAwLCA5NjAwMCwgNDAwMDApID09IFRIRVJNQUxfTEVWRUxfSEVBVlkpOwogIGFzc2VydChzdGVwKCZzLCA0NTAwMCwgNDUwMDAsIFRIRVJNQUxfTk9ORSwgNDAwMDApID09IFRIRVJNQUxfTEVWRUxfTk9NSU5BTCk7CiAgYXNzZXJ0KHMubWNbMl0gPT0gVEhFUk1BTF9OT05FICYmIHMuY3Jvc3NlZFsyXSA9PSAwKTsKICBhc3NlcnQoc3RlcCgmcywgNDUwMDAsIDQ1MDAwLCA5MzUwMCwgNDAwMDApID09IFRIRVJNQUxfTEVWRUxfTU9ERVJBVEUpOyAgICAgICAvLyA5My41IHdpdGhvdXQgaGlzdG9yeSBpcyBvbmUgdHJpcCwgbm90IHR3bwogIC8vIG5vIHJlYWRpbmdzIGF0IGFsbAogIGFzc2VydChzdGVwKCZzLCBUSEVSTUFMX05PTkUsIFRIRVJNQUxfTk9ORSwgVEhFUk1BTF9OT05FLCBUSEVSTUFMX05PTkUpID09IFRIRVJNQUxfTEVWRUxfTk9NSU5BTCk7CiAgLy8gZ3JvdXBzIHRoYXQgYXJlIG5vdCBpbnB1dHMgY2hhbmdlIG5vdGhpbmcKICBpbnQzMl90IGdyb3Vwc1tUSEVSTUFMX0dST1VQU107CiAgZ3JvdXBzX3NldChncm91cHMsIDQ1MDAwLCA0NTAwMCwgNDUwMDAsIDQ1MDAwKTsKICBncm91cHNbVEhFUk1BTF9HUk9VUF9DUFVTU10gPSBncm91cHNbVEhFUk1BTF9HUk9VUF9NT0RFTV0gPSBncm91cHNbVEhFUk1BTF9HUk9VUF9PVEhFUl0gPSBncm91cHNbVEhFUk1BTF9HUk9VUF9VTk5BTUVEXSA9IDEyMDAwMDsKICBhc3NlcnQodGhlcm1hbF9sZXZlbF9zdGVwKCZzLCBncm91cHMsIDEsIDEwMDAwMCkgPT0gVEhFUk1BTF9MRVZFTF9OT01JTkFMKTsKfQoKc3RhdGljIHZvaWQgdGVzdF9zdGFsZSh2b2lkKSB7CiAgc3RydWN0IHRoZXJtYWxfbGV2ZWxfc3RhdGUgczsKICBpbnQzMl90IGdyb3Vwc1tUSEVSTUFMX0dST1VQU107CiAgdGhlcm1hbF9sZXZlbF9pbml0KCZzKTsKICBncm91cHNfc2V0KGdyb3VwcywgOTYwMDAsIDUwMDAwLCA1MDAwMCwgNDAwMDApOwogIC8vIHRoZSBwcm9iZSBuZXZlciBzYW1wbGVkOiBpdHMgdmFsdWVzIGFyZSBub3QgdXNlZAogIGFzc2VydCh0aGVybWFsX2xldmVsX3N0ZXAoJnMsIGdyb3VwcywgMCwgMCkgPT0gVEhFUk1BTF9MRVZFTF9OT01JTkFMICYmIHMuc3RhbGUgPT0gMSAmJiBzLm1jWzBdID09IFRIRVJNQUxfTk9ORSk7CiAgYXNzZXJ0KHRoZXJtYWxfbGV2ZWxfc3RlcCgmcywgZ3JvdXBzLCAxLCAxKSA9PSBUSEVSTUFMX0xFVkVMX0hFQVZZKTsKICAvLyB0aGUgY291bnQgc3RhbmRzIHN0aWxsOiB0d28gbW9yZSByb3VuZHMgdXNlIHRoZSByZWFkaW5ncyAoYW5vdGhlciBzYW1wbGVyIG1heSBoYXZlIGJlZW4gYXQgd29yayksIHRoZW4gdGhleSBhcmUgb2xkCiAgYXNzZXJ0KHRoZXJtYWxfbGV2ZWxfc3RlcCgmcywgZ3JvdXBzLCAxLCAxKSA9PSBUSEVSTUFMX0xFVkVMX0hFQVZZKTsKICBhc3NlcnQodGhlcm1hbF9sZXZlbF9zdGVwKCZzLCBncm91cHMsIDEsIDEpID09IFRIRVJNQUxfTEVWRUxfSEVBVlkpOwogIGFzc2VydCh0aGVybWFsX2xldmVsX3N0ZXAoJnMsIGdyb3VwcywgMSwgMSkgPT0gVEhFUk1BTF9MRVZFTF9OT01JTkFMICYmIHMuc3RhbGUgPT0gMik7CiAgYXNzZXJ0KHRoZXJtYWxfbGV2ZWxfc3RlcCgmcywgZ3JvdXBzLCAxLCAxKSA9PSBUSEVSTUFMX0xFVkVMX05PTUlOQUwgJiYgcy5zdGFsZSA9PSAzKTsKICBhc3NlcnQocy5jcm9zc2VkWzBdID09IDAgJiYgcy5tY1swXSA9PSBUSEVSTUFMX05PTkUpOwogIC8vIHRoZSBjb3VudCBtb3ZlcyBhZ2FpbgogIGdyb3Vwc19zZXQoZ3JvdXBzLCA5MzUwMCwgNTAwMDAsIDUwMDAwLCA0MDAwMCk7CiAgYXNzZXJ0KHRoZXJtYWxfbGV2ZWxfc3RlcCgmcywgZ3JvdXBzLCAxLCAyKSA9PSBUSEVSTUFMX0xFVkVMX01PREVSQVRFICYmIHMubWNbMF0gPT0gOTM1MDApOwogIGFzc2VydChzLmhpZ2hlc3QgPT0gVEhFUk1BTF9MRVZFTF9IRUFWWSAmJiBzLmNoYW5nZXMgPT0gMyAmJiBzLnJvdW5kcyA9PSA3KTsKfQoKc3RhdGljIHZvaWQgdGVzdF93aXJlKHZvaWQpIHsKICB1aW50MzJfdCBrZXlzW1RIRVJNQUxfTEVWRUxfU0xPVFNdLCB2YWx1ZXNbVEhFUk1BTF9MRVZFTF9TTE9UU107CiAgYXNzZXJ0KHNpemVvZiBrZXlzID09IFRIRVJNQUxfTEVWRUxfQVJSQVlfQllURVMgJiYgVEhFUk1BTF9MRVZFTF9BUlJBWV9CWVRFUyA9PSAweDNjKTsKICBtZW1zZXQoa2V5cywgMHhmZiwgc2l6ZW9mIGtleXMpOwogIG1lbXNldCh2YWx1ZXMsIDB4ZmYsIHNpemVvZiB2YWx1ZXMpOwogIHRoZXJtYWxfbGV2ZWxfZmlsbF9rZXlzKGtleXMpOwogIHRoZXJtYWxfbGV2ZWxfZmlsbF92YWx1ZXModmFsdWVzLCBUSEVSTUFMX0xFVkVMX0hFQVZZKTsKICAvLyB0aGUgZGFlbW9uIG1ha2VzIHRoZSBrZXkncyBuYW1lIGZyb20gdGhlIGNvZGUsIHRvcCBieXRlIGZpcnN0LCBhbmQgdGFrZXMgdGhlIHZhbHVlIGF0IHRoZSBjb2RlJ3MgaW5kZXgKICBjaGFyIG5hbWVbNV0gPSB7KGNoYXIpKGtleXNbMF0gPj4gMjQpLCAoY2hhcikoa2V5c1swXSA+PiAxNiksIChjaGFyKShrZXlzWzBdID4+IDgpLCAoY2hhcilrZXlzWzBdLCAwfTsKICBhc3NlcnQoIXN0cmNtcChuYW1lLCAibVRQTCIpKTsKICBhc3NlcnQodmFsdWVzWzBdID09IDIpOwogIGZvciAodW5zaWduZWQgaSA9IFRIRVJNQUxfTEVWRUxfS0VZUzsgaSA8IFRIRVJNQUxfTEVWRUxfU0xPVFM7ICsraSkgYXNzZXJ0KGtleXNbaV0gPT0gMCAmJiB2YWx1ZXNbaV0gPT0gMCk7CiAgLy8gZXZlcnkgbGV2ZWwgdGhpcyBmaWxlIGNhbiByZXBvcnQgaXMgb25lIHRoZSBkYWVtb24gcGFzc2VzIG9uOiBub3QgaXRzICJubyBrZXkiICgtMSkgYW5kIG5vdCBpdHMgInJlYWQgZmFpbGVkIiAoLTEyNzAwKQogIGZvciAodW5zaWduZWQgbGV2ZWwgPSAwOyBsZXZlbCA8PSBUSEVSTUFMX0xFVkVMX1RSQVBQSU5HOyArK2xldmVsKSB7CiAgICB0aGVybWFsX2xldmVsX2ZpbGxfdmFsdWVzKHZhbHVlcywgbGV2ZWwpOwogICAgYXNzZXJ0KChpbnQzMl90KXZhbHVlc1swXSAhPSAtMSAmJiAoaW50MzJfdCl2YWx1ZXNbMF0gIT0gLTEyNzAwICYmIHZhbHVlc1swXSA8PSBUSEVSTUFMX0xFVkVMX1NMRUVQSU5HKTsKICB9Cn0KCnN0YXRpYyB2b2lkIHRlc3RfdXNlKHZvaWQpIHsKICBzdHJ1Y3QgdGhlcm1hbF9sZXZlbF91c2UgdTsKICBtZW1zZXQoJnUsIDAsIHNpemVvZiB1KTsKICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwgMzsgKytpKSB0aGVybWFsX2xldmVsX3VzZV9yZWFkKCZ1LCA3MCk7CiAgdGhlcm1hbF9sZXZlbF91c2VfcmVhZCgmdSwgNDEyKTsKICB0aGVybWFsX2xldmVsX3VzZV9yZWFkKCZ1LCA3MCk7CiAgYXNzZXJ0KHUuY2xpZW50WzBdLnBpZCA9PSA3MCAmJiB1LmNsaWVudFswXS5yZWFkcyA9PSA0ICYmIHUuY2xpZW50WzFdLnBpZCA9PSA0MTIgJiYgdS5jbGllbnRbMV0ucmVhZHMgPT0gMSk7CiAgZm9yIChpbnQgcGlkID0gNTAwOyBwaWQgPCA1MDQ7ICsrcGlkKSB0aGVybWFsX2xldmVsX3VzZV9yZWFkKCZ1LCBwaWQpOwogIGFzc2VydCh1LmNsaWVudFszXS5waWQgPT0gNTAxICYmIHUub3RoZXJfcmVhZHMgPT0gMik7CgogIHVpbnQ4X3QgcmVxdWVzdFtUSEVSTUFMX0xFVkVMX1dSSVRFX0JZVEVTXTsKICBtZW1zZXQocmVxdWVzdCwgMCwgc2l6ZW9mIHJlcXVlc3QpOwogIHJlcXVlc3RbMF0gPSAyOwogIG1lbWNweShyZXF1ZXN0ICsgOCwgInozZVQiLCA0KTsgICAgICAgICAgICAgLy8gJ1RlM3onIGFzIGEgMzItYml0IGNvZGUgaW4gbWVtb3J5CiAgbWVtY3B5KHJlcXVlc3QgKyAyNCwgIno1c1QiLCA0KTsKICBhc3NlcnQodGhlcm1hbF9sZXZlbF91c2Vfd3JpdGUoJnUsIHJlcXVlc3QpID09IDEpOwogIGFzc2VydCh1LndyaXRlcyA9PSAxICYmIHUud3JpdGVfa2V5cyA9PSAyICYmIHUud3JpdHRlblswXSA9PSAweDU0NzMzNTdhICYmIHUud3JpdHRlblsxXSA9PSAweDU0NjUzMzdhKTsKICBhc3NlcnQodGhlcm1hbF9sZXZlbF91c2Vfd3JpdGUoJnUsIHJlcXVlc3QpID09IDEgJiYgdS53cml0ZV9rZXlzID09IDQgJiYgdS53cml0dGVuWzJdID09IDApOyAgIC8vIHRoZSBzYW1lIGtleXMgYXJlIGxpc3RlZCBvbmNlCiAgcmVxdWVzdFswXSA9IFRIRVJNQUxfTEVWRUxfV1JJVEVfUEFJUlMgKyAxOwogIGFzc2VydCh0aGVybWFsX2xldmVsX3VzZV93cml0ZSgmdSwgcmVxdWVzdCkgPT0gMCAmJiB1LmJhZF93cml0ZXMgPT0gMSAmJiB1LndyaXRlcyA9PSAzICYmIHUud3JpdGVfa2V5cyA9PSA0KTsKICByZXF1ZXN0WzBdID0gMDsKICBhc3NlcnQodGhlcm1hbF9sZXZlbF91c2Vfd3JpdGUoJnUsIHJlcXVlc3QpID09IDEgJiYgdS53cml0ZV9rZXlzID09IDQpOwp9CgpzdGF0aWMgdm9pZCB0ZXN0X3Jvdyh2b2lkKSB7CiAgc3RydWN0IHRoZXJtYWxfbGV2ZWxfc3RhdGUgczsKICBzdHJ1Y3QgdGhlcm1hbF9sZXZlbF91c2UgdTsKICBjaGFyIHJvd1s0MDBdOwogIHRoZXJtYWxfbGV2ZWxfaW5pdCgmcyk7CiAgbWVtc2V0KCZ1LCAwLCBzaXplb2YgdSk7CiAgdW5zaWduZWQgbiA9IHRoZXJtYWxfbGV2ZWxfcm93KHJvdywgc2l6ZW9mIHJvdywgLTEsICZzLCAmdSk7CiAgYXNzZXJ0KG4gPT0gc3RybGVuKHJvdykpOwogIGFzc2VydCghc3RyY21wKHJvdywgIlt0aGVybWFsIGxldmVsXSBzdD0tMSBsZXZlbD0wIG5vbWluYWwgZnJvbSBjcHUwLTIgLSBjcHUzLTYgLSBjcHU3IC0gZ3B1IC0gfCBuPTAgaGlnaD0wIGNoZz0wIHN0YWxlPTAgfCBvcGVuIDAvMC8wIHwgIgogICAgICAgICAgICAgICAgICAgICAgInJlYWRzICswIHwgY291bnQgMCBsaXN0IDAgfCB3cml0ZSAwLzAvMCB8IG90aGVyIDAvMCIpKTsKICBzdGVwKCZzLCA2MTMwMCwgOTYwMDAsIDg0MDAwLCA2NjUwMCk7CiAgc3RlcCgmcywgNjEzMDAsIDkzMTAwLCA4NDAwMCwgNjY1MDApOwogIHUub3BlbnMgPSAxOwogIHUucmVmdXNlZCA9IDI7CiAgdS5jb3VudHMgPSB1Lmxpc3RzID0gMTsKICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwgNDEyOyArK2kpIHRoZXJtYWxfbGV2ZWxfdXNlX3JlYWQoJnUsIDcwKTsKICB1aW50OF90IHJlcXVlc3RbVEhFUk1BTF9MRVZFTF9XUklURV9CWVRFU10gPSB7MX07CiAgbWVtY3B5KHJlcXVlc3QgKyA4LCAiejNlVCIsIDQpOwogIHRoZXJtYWxfbGV2ZWxfdXNlX3dyaXRlKCZ1LCByZXF1ZXN0KTsKICB1LnVuc3VwcG9ydGVkID0gMzsKICB1Lmxhc3RfdW5zdXBwb3J0ZWQgPSA1OwogIG4gPSB0aGVybWFsX2xldmVsX3Jvdyhyb3csIHNpemVvZiByb3csIDEsICZzLCAmdSk7CiAgYXNzZXJ0KG4gPT0gc3RybGVuKHJvdykpOwogIGFzc2VydCghc3RyY21wKHJvdywgIlt0aGVybWFsIGxldmVsXSBzdD0xIGxldmVsPTIgaGVhdnkgZnJvbSBjcHUwLTIgNjEuMyBjcHUzLTYgOTMuMSBjcHU3IDg0LjAgZ3B1IDY2LjUgfCBuPTIgaGlnaD0yIGNoZz0xIHN0YWxlPTAgfCAiCiAgICAgICAgICAgICAgICAgICAgICAib3BlbiAxLzIvMCB8IHJlYWRzIDcwOjQxMiArMCB8IGNvdW50IDEgbGlzdCAxIHwgd3JpdGUgMS8xLzAgVGUzeiB8IG90aGVyIDMvNSIpKTsKICAvLyBhIGZ1bGwgdGFibGUgYW5kIGZvdXIgd3JpdHRlbiBrZXlzIGZpdCB0aGUgYm9vdCBsb2cncyByb3cKICBmb3IgKGludCBwaWQgPSAxMDAwMDA7IHBpZCA8IDEwMDAwMzsgKytwaWQpIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCAxMDAwMDA7ICsraSkgdGhlcm1hbF9sZXZlbF91c2VfcmVhZCgmdSwgcGlkKTsKICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwgVEhFUk1BTF9MRVZFTF9XUklUVEVOOyArK2kpIHUud3JpdHRlbltpXSA9IDB4NTQ3MDMwNzggKyBpOwogIHMubWNbMF0gPSBzLm1jWzFdID0gcy5tY1syXSA9IHMubWNbM10gPSAtMjA0ODAwOwogIG4gPSB0aGVybWFsX2xldmVsX3Jvdyhyb3csIHNpemVvZiByb3csIC0xMiwgJnMsICZ1KTsKICBhc3NlcnQobiA9PSBzdHJsZW4ocm93KSAmJiBuIDwgc2l6ZW9mIHJvdyAtIDEpOwogIC8vIGEgY29kZSB0aGF0IGRvZXMgbm90IHByaW50CiAgY2hhciBrZXlbOF07CiAgbiA9IHRoZXJtYWxfbGV2ZWxfcHV0X2tleShrZXksIDAsIHNpemVvZiBrZXksIDB4NmQ1NDAwMGEpOwogIGFzc2VydChuID09IDQgJiYgIXN0cmNtcChrZXksICJtVD8/IikpOwogIC8vIGEgc2hvcnQgYnVmZmVyIGlzIHRlcm1pbmF0ZWQgaW5zaWRlIGl0cyBzaXplCiAgY2hhciBzbWFsbFsyNF07CiAgbWVtc2V0KHNtYWxsLCAneCcsIHNpemVvZiBzbWFsbCk7CiAgbiA9IHRoZXJtYWxfbGV2ZWxfcm93KHNtYWxsLCBzaXplb2Ygc21hbGwgLSA0LCAxLCAmcywgJnUpOwogIGFzc2VydChuID09IHNpemVvZiBzbWFsbCAtIDUgJiYgc21hbGxbbl0gPT0gMCAmJiBzbWFsbFtzaXplb2Ygc21hbGwgLSA0XSA9PSAneCcpOwp9CgppbnQgbWFpbih2b2lkKSB7CiAgdGVzdF9pbnB1dCgpOwogIHRlc3RfbGV2ZWxzKCk7CiAgdGVzdF9zdGFsZSgpOwogIHRlc3Rfd2lyZSgpOwogIHRlc3RfdXNlKCk7CiAgdGVzdF9yb3coKTsKICBwcmludGYoInRoZXJtYWxsZXZlbF9ob3N0OiBva1xuIik7CiAgcmV0dXJuIDA7Cn0K
+// Host test of ThermalLevel.h: the level mapping with its hysteresis, unreadable and stale readings, the service's answers, the
+// client counts and the boot log row.
+// cc -std=c11 -Wall -Wextra -o thermallevel_host thermallevel_host.c && ./thermallevel_host
+#include <assert.h>
+#include <stdio.h>
+#include <string.h>
+#include "../ThermalLevel.h"
+
+static void groups_set(int32_t groups[THERMAL_GROUPS], int32_t d0, int32_t d1, int32_t d2, int32_t gpu) {
+  for (unsigned g = 0; g < THERMAL_GROUPS; ++g) groups[g] = THERMAL_NONE;
+  groups[THERMAL_GROUP_CPU_D0] = d0;
+  groups[THERMAL_GROUP_CPU_D1] = d1;
+  groups[THERMAL_GROUP_CPU_D2] = d2;
+  groups[THERMAL_GROUP_GPU] = gpu;
+}
+
+// One step with a sample count that moves, as the probe's does.
+static unsigned step(struct thermal_level_state *s, int32_t d0, int32_t d1, int32_t d2, int32_t gpu) {
+  static uint32_t samples;
+  int32_t groups[THERMAL_GROUPS];
+  groups_set(groups, d0, d1, d2, gpu);
+  return thermal_level_step(s, groups, 1, ++samples);
+}
+
+static void test_input(void) {
+  const struct thermal_level_trip *cpu = thermal_level_cpu_trips, *gpu = thermal_level_gpu_trips;
+  // rising: a trip is crossed at its temperature
+  assert(thermal_level_input(0, 89900, cpu) == 0);
+  assert(thermal_level_input(0, 90000, cpu) == 1);
+  assert(thermal_level_input(0, 94900, cpu) == 1);
+  assert(thermal_level_input(0, 95000, cpu) == 2);
+  assert(thermal_level_input(0, 109900, cpu) == 2);
+  assert(thermal_level_input(0, 110000, cpu) == 3);
+  assert(thermal_level_input(0, 204700, cpu) == 3);              // the sensor field's maximum: never above trapping
+  assert(thermal_level_input(0, 84900, gpu) == 0 && thermal_level_input(0, 85000, gpu) == 1);
+  assert(thermal_level_input(0, 90000, gpu) == 2 && thermal_level_input(0, 110000, gpu) == 3);
+  // falling: a crossed trip holds until the reading is below it by the hysteresis
+  assert(thermal_level_input(1, 88000, cpu) == 1 && thermal_level_input(1, 87900, cpu) == 0);
+  assert(thermal_level_input(2, 93000, cpu) == 2 && thermal_level_input(2, 92900, cpu) == 1);
+  assert(thermal_level_input(2, 87900, cpu) == 0);               // through two trips at once
+  assert(thermal_level_input(3, 109000, cpu) == 3 && thermal_level_input(3, 108900, cpu) == 2);
+  assert(thermal_level_input(1, 84000, gpu) == 1 && thermal_level_input(1, 83900, gpu) == 0);
+  assert(thermal_level_input(2, 89000, gpu) == 2 && thermal_level_input(2, 88900, gpu) == 1);
+  // a held lower trip does not make a higher one easier
+  assert(thermal_level_input(1, 94900, cpu) == 1 && thermal_level_input(1, 95000, cpu) == 2);
+  // no reading, whatever was crossed
+  for (unsigned crossed = 0; crossed <= 3; ++crossed) assert(thermal_level_input(crossed, THERMAL_NONE, cpu) == 0);
+  assert(thermal_level_input(0, -204800, cpu) == 0);
+}
+
+static void test_levels(void) {
+  struct thermal_level_state s;
+  thermal_level_init(&s);
+  assert(s.level == THERMAL_LEVEL_NOMINAL && s.mc[0] == THERMAL_NONE);
+  assert(step(&s, 45000, 50000, 52000, 40000) == THERMAL_LEVEL_NOMINAL && s.changes == 0);
+  // the hottest input decides
+  assert(step(&s, 45000, 90000, 52000, 40000) == THERMAL_LEVEL_MODERATE && s.changes == 1);
+  assert(step(&s, 45000, 89000, 52000, 40000) == THERMAL_LEVEL_MODERATE);       // inside the hysteresis
+  assert(step(&s, 45000, 89000, 96000, 40000) == THERMAL_LEVEL_HEAVY);
+  assert(step(&s, 45000, 87000, 93500, 40000) == THERMAL_LEVEL_HEAVY);          // cpu7 holds heavy, cpu3-6 has left moderate
+  assert(s.crossed[1] == 0 && s.crossed[2] == 2);
+  assert(step(&s, 45000, 87000, 92000, 40000) == THERMAL_LEVEL_MODERATE);
+  assert(step(&s, 45000, 87000, 87000, 40000) == THERMAL_LEVEL_NOMINAL);
+  // the GPU has its own trips: 85 is nominal for a core and moderate for the GPU
+  assert(step(&s, 85000, 85000, 85000, 84900) == THERMAL_LEVEL_NOMINAL);
+  assert(step(&s, 85000, 85000, 85000, 85000) == THERMAL_LEVEL_MODERATE);
+  assert(step(&s, 85000, 85000, 85000, 90500) == THERMAL_LEVEL_HEAVY);
+  assert(step(&s, 85000, 85000, 85000, 111000) == THERMAL_LEVEL_TRAPPING);
+  assert(step(&s, 85000, 85000, 85000, 60000) == THERMAL_LEVEL_NOMINAL);
+  assert(s.highest == THERMAL_LEVEL_TRAPPING && s.level == THERMAL_LEVEL_NOMINAL);
+  // never sleeping, whatever the inputs
+  assert(step(&s, 204700, 204700, 204700, 204700) == THERMAL_LEVEL_TRAPPING);
+  // a sensor that stops reading while it holds a level lets go of it at once and does not come back holding it
+  assert(step(&s, 45000, 45000, 96000, 40000) == THERMAL_LEVEL_HEAVY);
+  assert(step(&s, 45000, 45000, THERMAL_NONE, 40000) == THERMAL_LEVEL_NOMINAL);
+  assert(s.mc[2] == THERMAL_NONE && s.crossed[2] == 0);
+  assert(step(&s, 45000, 45000, 93500, 40000) == THERMAL_LEVEL_MODERATE);       // 93.5 without history is one trip, not two
+  // no readings at all
+  assert(step(&s, THERMAL_NONE, THERMAL_NONE, THERMAL_NONE, THERMAL_NONE) == THERMAL_LEVEL_NOMINAL);
+  // groups that are not inputs change nothing
+  int32_t groups[THERMAL_GROUPS];
+  groups_set(groups, 45000, 45000, 45000, 45000);
+  groups[THERMAL_GROUP_CPUSS] = groups[THERMAL_GROUP_MODEM] = groups[THERMAL_GROUP_OTHER] = groups[THERMAL_GROUP_UNNAMED] = 120000;
+  assert(thermal_level_step(&s, groups, 1, 100000) == THERMAL_LEVEL_NOMINAL);
+}
+
+static void test_stale(void) {
+  struct thermal_level_state s;
+  int32_t groups[THERMAL_GROUPS];
+  thermal_level_init(&s);
+  groups_set(groups, 96000, 50000, 50000, 40000);
+  // the probe never sampled: its values are not used
+  assert(thermal_level_step(&s, groups, 0, 0) == THERMAL_LEVEL_NOMINAL && s.stale == 1 && s.mc[0] == THERMAL_NONE);
+  assert(thermal_level_step(&s, groups, 1, 1) == THERMAL_LEVEL_HEAVY);
+  // the count stands still: two more rounds use the readings (another sampler may have been at work), then they are old
+  assert(thermal_level_step(&s, groups, 1, 1) == THERMAL_LEVEL_HEAVY);
+  assert(thermal_level_step(&s, groups, 1, 1) == THERMAL_LEVEL_HEAVY);
+  assert(thermal_level_step(&s, groups, 1, 1) == THERMAL_LEVEL_NOMINAL && s.stale == 2);
+  assert(thermal_level_step(&s, groups, 1, 1) == THERMAL_LEVEL_NOMINAL && s.stale == 3);
+  assert(s.crossed[0] == 0 && s.mc[0] == THERMAL_NONE);
+  // the count moves again
+  groups_set(groups, 93500, 50000, 50000, 40000);
+  assert(thermal_level_step(&s, groups, 1, 2) == THERMAL_LEVEL_MODERATE && s.mc[0] == 93500);
+  assert(s.highest == THERMAL_LEVEL_HEAVY && s.changes == 3 && s.rounds == 7);
+}
+
+static void test_wire(void) {
+  uint32_t keys[THERMAL_LEVEL_SLOTS], values[THERMAL_LEVEL_SLOTS];
+  assert(sizeof keys == THERMAL_LEVEL_ARRAY_BYTES && THERMAL_LEVEL_ARRAY_BYTES == 0x3c);
+  memset(keys, 0xff, sizeof keys);
+  memset(values, 0xff, sizeof values);
+  thermal_level_fill_keys(keys);
+  thermal_level_fill_values(values, THERMAL_LEVEL_HEAVY);
+  // the daemon makes the key's name from the code, top byte first, and takes the value at the code's index
+  char name[5] = {(char)(keys[0] >> 24), (char)(keys[0] >> 16), (char)(keys[0] >> 8), (char)keys[0], 0};
+  assert(!strcmp(name, "mTPL"));
+  assert(values[0] == 2);
+  for (unsigned i = THERMAL_LEVEL_KEYS; i < THERMAL_LEVEL_SLOTS; ++i) assert(keys[i] == 0 && values[i] == 0);
+  // every level this file can report is one the daemon passes on: not its "no key" (-1) and not its "read failed" (-12700)
+  for (unsigned level = 0; level <= THERMAL_LEVEL_TRAPPING; ++level) {
+    thermal_level_fill_values(values, level);
+    assert((int32_t)values[0] != -1 && (int32_t)values[0] != -12700 && values[0] <= THERMAL_LEVEL_SLEEPING);
+  }
+}
+
+static void test_use(void) {
+  struct thermal_level_use u;
+  memset(&u, 0, sizeof u);
+  for (unsigned i = 0; i < 3; ++i) thermal_level_use_read(&u, 70);
+  thermal_level_use_read(&u, 412);
+  thermal_level_use_read(&u, 70);
+  assert(u.client[0].pid == 70 && u.client[0].reads == 4 && u.client[1].pid == 412 && u.client[1].reads == 1);
+  for (int pid = 500; pid < 504; ++pid) thermal_level_use_read(&u, pid);
+  assert(u.client[3].pid == 501 && u.other_reads == 2);
+
+  uint8_t request[THERMAL_LEVEL_WRITE_BYTES];
+  memset(request, 0, sizeof request);
+  request[0] = 2;
+  memcpy(request + 8, "z3eT", 4);             // 'Te3z' as a 32-bit code in memory
+  memcpy(request + 24, "z5sT", 4);
+  assert(thermal_level_use_write(&u, request) == 1);
+  assert(u.writes == 1 && u.write_keys == 2 && u.written[0] == 0x5473357a && u.written[1] == 0x5465337a);
+  assert(thermal_level_use_write(&u, request) == 1 && u.write_keys == 4 && u.written[2] == 0);   // the same keys are listed once
+  request[0] = THERMAL_LEVEL_WRITE_PAIRS + 1;
+  assert(thermal_level_use_write(&u, request) == 0 && u.bad_writes == 1 && u.writes == 3 && u.write_keys == 4);
+  request[0] = 0;
+  assert(thermal_level_use_write(&u, request) == 1 && u.write_keys == 4);
+}
+
+static void test_row(void) {
+  struct thermal_level_state s;
+  struct thermal_level_use u;
+  char row[400];
+  thermal_level_init(&s);
+  memset(&u, 0, sizeof u);
+  unsigned n = thermal_level_row(row, sizeof row, -1, &s, &u);
+  assert(n == strlen(row));
+  assert(!strcmp(row, "[thermal level] st=-1 level=0 nominal from cpu0-2 - cpu3-6 - cpu7 - gpu - | n=0 high=0 chg=0 stale=0 | open 0/0/0 | "
+                      "reads +0 | count 0 list 0 | write 0/0/0 | other 0/0"));
+  step(&s, 61300, 96000, 84000, 66500);
+  step(&s, 61300, 93100, 84000, 66500);
+  u.opens = 1;
+  u.refused = 2;
+  u.counts = u.lists = 1;
+  for (unsigned i = 0; i < 412; ++i) thermal_level_use_read(&u, 70);
+  uint8_t request[THERMAL_LEVEL_WRITE_BYTES] = {1};
+  memcpy(request + 8, "z3eT", 4);
+  thermal_level_use_write(&u, request);
+  u.unsupported = 3;
+  u.last_unsupported = 5;
+  n = thermal_level_row(row, sizeof row, 1, &s, &u);
+  assert(n == strlen(row));
+  assert(!strcmp(row, "[thermal level] st=1 level=2 heavy from cpu0-2 61.3 cpu3-6 93.1 cpu7 84.0 gpu 66.5 | n=2 high=2 chg=1 stale=0 | "
+                      "open 1/2/0 | reads 70:412 +0 | count 1 list 1 | write 1/1/0 Te3z | other 3/5"));
+  // a full table and four written keys fit the boot log's row
+  for (int pid = 100000; pid < 100003; ++pid) for (unsigned i = 0; i < 100000; ++i) thermal_level_use_read(&u, pid);
+  for (unsigned i = 0; i < THERMAL_LEVEL_WRITTEN; ++i) u.written[i] = 0x54703078 + i;
+  s.mc[0] = s.mc[1] = s.mc[2] = s.mc[3] = -204800;
+  n = thermal_level_row(row, sizeof row, -12, &s, &u);
+  assert(n == strlen(row) && n < sizeof row - 1);
+  // a code that does not print
+  char key[8];
+  n = thermal_level_put_key(key, 0, sizeof key, 0x6d54000a);
+  assert(n == 4 && !strcmp(key, "mT??"));
+  // a short buffer is terminated inside its size
+  char small[24];
+  memset(small, 'x', sizeof small);
+  n = thermal_level_row(small, sizeof small - 4, 1, &s, &u);
+  assert(n == sizeof small - 5 && small[n] == 0 && small[sizeof small - 4] == 'x');
+}
+
+int main(void) {
+  test_input();
+  test_levels();
+  test_stale();
+  test_wire();
+  test_use();
+  test_row();
+  printf("thermallevel_host: ok\n");
+  return 0;
+}

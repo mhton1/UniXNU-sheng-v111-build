@@ -1,1 +1,57 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gUHVyZS1DMTEgcGVyaXBoZXJhbCBidXMgcG93ZXIgaGVscGVycyBmb3IgWGlhb21pIFBhZCA2UyBQcm8gKHNoZW5nLCBTTTg1NTApOgovLyAgIC0gVUZTIEF1dG8tSGliZXJuOCAoVUZTSENJIENBUCBiaXQgMjMgKyBBSElUIHJlZyAweDE4IGVuY29kaW5nL2RlY29kaW5nKQovLyAgIC0gUENJZSBBU1BNIEwxIGNhcGFiaWxpdHkgY2hlY2sgYW5kIExpbmsgQ29udHJvbCBtYXNrIHVwZGF0ZSAoV0NONzg1MCArIFNNODU1MCBQQ0llMCkKLy8gWmVybyBrZXJuZWwgZGVwZW5kZW5jaWVzOyBob3N0LXRlc3RlZCBieSBwYWNrYWdlL3Rlc3RzL3Bvd2VyX2J1c19ob3N0LmNwcC4KI2lmbmRlZiBTSEVOR19QT1dFUl9CVVNfSAojZGVmaW5lIFNIRU5HX1BPV0VSX0JVU19ICiNpbmNsdWRlIDxzdGRpbnQuaD4KCiNpZmRlZiBfX2NwbHVzcGx1cwpleHRlcm4gIkMiIHsKI2VuZGlmCgovLyAtLS0tIFVGUyBBdXRvLUhpYmVybjggKFVGU0hDSSAyLjEvMy4xLzQuMCwgQ0FQIDB4MDAgYml0IDIzLCBBSElUIDB4MTgpIC0tLS0KI2RlZmluZSBTSEVOR19VRlNfQ0FQX0FVVE9IOF9CSVQgICAoMXUgPDwgMjMpCiNkZWZpbmUgU0hFTkdfVUZTX0FISVRfTUFYX01TICAgICAgMTAwMHUKCnN0YXRpYyBpbmxpbmUgdWludDMyX3Qgc2hlbmdfdWZzX2FoaXRfZW5jb2RlX21zKHVpbnQzMl90IG1zKQp7CiAgICBpZiAobXMgPT0gMHUpIHJldHVybiAwdTsKICAgIGlmIChtcyA+IFNIRU5HX1VGU19BSElUX01BWF9NUykgbXMgPSBTSEVOR19VRlNfQUhJVF9NQVhfTVM7CiAgICAvLyBTY2FsZSAzID0gMSBtcyAoMTBeMyB1cyk7IHRpbWVyIGJpdHMgWzk6MF0gaG9sZCAxLi4xMDAwIG1zIGNsZWFubHkuCiAgICByZXR1cm4gKDN1IDw8IDEwKSB8IChtcyAmIDB4M2ZmdSk7Cn0KCnN0YXRpYyBpbmxpbmUgdWludDMyX3Qgc2hlbmdfdWZzX2FoaXRfZGVjb2RlX3VzKHVpbnQzMl90IGFoaXQpCnsKICAgIGNvbnN0IHVpbnQzMl90IHRpbWVyID0gYWhpdCAmIDB4M2ZmdTsKICAgIGNvbnN0IHVpbnQzMl90IHNjYWxlID0gKGFoaXQgPj4gMTApICYgMHg3dTsKICAgIGlmICh0aW1lciA9PSAwdSB8fCBzY2FsZSA+IDV1KSByZXR1cm4gMHU7CiAgICBzdGF0aWMgY29uc3QgdWludDMyX3Qga1NjYWxlVXNbNl0gPSB7MXUsIDEwdSwgMTAwdSwgMTAwMHUsIDEwMDAwdSwgMTAwMDAwdX07CiAgICByZXR1cm4gdGltZXIgKiBrU2NhbGVVc1tzY2FsZV07Cn0KCi8vIC0tLS0gUENJZSBBU1BNIEwxIChQQ0llIEJhc2UgU3BlYywgTE5LQ0FQICsweDBjIGJpdCAxMSwgTE5LQ1RMICsweDEwIGJpdHMgWzE6MF0pIC0tLS0KI2RlZmluZSBTSEVOR19QQ0lFX0xOS0NBUF9BU1BNX0wwUyAoMXUgPDwgMTApCiNkZWZpbmUgU0hFTkdfUENJRV9MTktDQVBfQVNQTV9MMSAgKDF1IDw8IDExKQojZGVmaW5lIFNIRU5HX1BDSUVfTE5LQ1RMX0FTUE1fTUFTSyAweDN1CiNkZWZpbmUgU0hFTkdfUENJRV9MTktDVExfQVNQTV9MMSAgIDB4MnUKCnN0YXRpYyBpbmxpbmUgaW50IHNoZW5nX3BjaWVfYXNwbV9sMV9zdXBwb3J0ZWQodWludDMyX3QgcmNfbG5rY2FwLCB1aW50MzJfdCBlcF9sbmtjYXApCnsKICAgIHJldHVybiAoKHJjX2xua2NhcCAmIFNIRU5HX1BDSUVfTE5LQ0FQX0FTUE1fTDEpICE9IDB1ICYmCiAgICAgICAgICAgIChlcF9sbmtjYXAgJiBTSEVOR19QQ0lFX0xOS0NBUF9BU1BNX0wxKSAhPSAwdSkgPyAxIDogMDsKfQoKLy8gVXBkYXRlcyBvbmx5IExOS0NUTFsxOjBdIChMMSBvbmx5IHdoZW4gZW5hYmxlZDsgMCB3aGVuIGRpc2FibGVkKSwgcHJlc2VydmluZyBhbGwgb3RoZXIgYml0cy4Kc3RhdGljIGlubGluZSB1aW50MzJfdCBzaGVuZ19wY2llX2FzcG1fbDFfd29yZCh1aW50MzJfdCBjdXJfbG5rY3RsLCBpbnQgZW5hYmxlKQp7CiAgICByZXR1cm4gKGN1cl9sbmtjdGwgJiB+U0hFTkdfUENJRV9MTktDVExfQVNQTV9NQVNLKSB8CiAgICAgICAgICAgKGVuYWJsZSA/IFNIRU5HX1BDSUVfTE5LQ1RMX0FTUE1fTDEgOiAwdSk7Cn0KCiNpZmRlZiBfX2NwbHVzcGx1cwp9CiNlbmRpZgojZW5kaWYK
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Pure-C11 peripheral bus power helpers for Xiaomi Pad 6S Pro (sheng, SM8550):
+//   - UFS Auto-Hibern8 (UFSHCI CAP bit 23 + AHIT reg 0x18 encoding/decoding)
+//   - PCIe ASPM L1 capability check and Link Control mask update (WCN7850 + SM8550 PCIe0)
+// Zero kernel dependencies; host-tested by package/tests/power_bus_host.cpp.
+#ifndef SHENG_POWER_BUS_H
+#define SHENG_POWER_BUS_H
+#include <stdint.h>
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+// ---- UFS Auto-Hibern8 (UFSHCI 2.1/3.1/4.0, CAP 0x00 bit 23, AHIT 0x18) ----
+#define SHENG_UFS_CAP_AUTOH8_BIT   (1u << 23)
+#define SHENG_UFS_AHIT_MAX_MS      1000u
+
+static inline uint32_t sheng_ufs_ahit_encode_ms(uint32_t ms)
+{
+    if (ms == 0u) return 0u;
+    if (ms > SHENG_UFS_AHIT_MAX_MS) ms = SHENG_UFS_AHIT_MAX_MS;
+    // Scale 3 = 1 ms (10^3 us); timer bits [9:0] hold 1..1000 ms cleanly.
+    return (3u << 10) | (ms & 0x3ffu);
+}
+
+static inline uint32_t sheng_ufs_ahit_decode_us(uint32_t ahit)
+{
+    const uint32_t timer = ahit & 0x3ffu;
+    const uint32_t scale = (ahit >> 10) & 0x7u;
+    if (timer == 0u || scale > 5u) return 0u;
+    static const uint32_t kScaleUs[6] = {1u, 10u, 100u, 1000u, 10000u, 100000u};
+    return timer * kScaleUs[scale];
+}
+
+// ---- PCIe ASPM L1 (PCIe Base Spec, LNKCAP +0x0c bit 11, LNKCTL +0x10 bits [1:0]) ----
+#define SHENG_PCIE_LNKCAP_ASPM_L0S (1u << 10)
+#define SHENG_PCIE_LNKCAP_ASPM_L1  (1u << 11)
+#define SHENG_PCIE_LNKCTL_ASPM_MASK 0x3u
+#define SHENG_PCIE_LNKCTL_ASPM_L1   0x2u
+
+static inline int sheng_pcie_aspm_l1_supported(uint32_t rc_lnkcap, uint32_t ep_lnkcap)
+{
+    return ((rc_lnkcap & SHENG_PCIE_LNKCAP_ASPM_L1) != 0u &&
+            (ep_lnkcap & SHENG_PCIE_LNKCAP_ASPM_L1) != 0u) ? 1 : 0;
+}
+
+// Updates only LNKCTL[1:0] (L1 only when enabled; 0 when disabled), preserving all other bits.
+static inline uint32_t sheng_pcie_aspm_l1_word(uint32_t cur_lnkctl, int enable)
+{
+    return (cur_lnkctl & ~SHENG_PCIE_LNKCTL_ASPM_MASK) |
+           (enable ? SHENG_PCIE_LNKCTL_ASPM_L1 : 0u);
+}
+
+#ifdef __cplusplus
+}
+#endif
+#endif

@@ -1,1 +1,285 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gVGhlIE5UMzY1MzJFIHBhbmVsJ3MgYmlhcyBhY3Jvc3Mgc2xlZXAgKFNoZW5nUGFuZWxQb3dlci5oOyBIQU5ET0ZGIFRPRE8tMy4zKS4ga2Vybi51bml4bnVfcGFuZWxfYmlhc19zbGVlcCAoZGVmYXVsdCAwKTogMSBjdXRzIHRoZQovLyBwYW5lbCdzIEFWREQvQVZFRSBvbmNlIGl0IGlzIGluIFNMRUVQX0lOIGZvciBhIHBsYXRmb3JtIHNsZWVwLCAyIGF0IGV2ZXJ5IHNjcmVlbi1vZmYgc3RhbmRieS4gU2hlbmdEaXNwbGF5U3RhbmRieS5jcHAgY2FsbHMKLy8gc2hlbmdfcGFuZWxfcG93ZXJfb2ZmIGFmdGVyIGl0cyBTTEVFUF9JTiBhbmQgdGhlIHRpbWluZyBlbmdpbmVzJyBzdG9wLCBhbmQgc2hlbmdfcGFuZWxfcG93ZXJfb24gb24gdGhlIHdha2UgYmVmb3JlIGl0cyBzbGVlcC1vdXQsCi8vIGhhbmRpbmcgb3ZlciBpdHMgY29tbWFuZCBETUEgdG8gc2VuZCB0aGUgaW5pdCBzZXF1ZW5jZS4gVGhpcyBmaWxlIGlzIHRoZSBvbmx5IG9uZSB0aGF0IGRyaXZlcyB0aGUgcmFpbHMgKFRMTU0gR1BJTyAzMCBhbmQgMzEpIGFuZAovLyB0aGUgcGFuZWwgcmVzZXQgKEdQSU8gMTMzKTsgaXQgZG9lcyBvbmx5IHdoZW4gdGhlIGJvb3QgbG9hZGVyIGxlZnQgZWFjaCBvZiB0aGVtIGEgR1BJTyBvdXRwdXQuIFRoZSB0b3VjaCBjb250cm9sbGVyIGluIHRoZSBURERJCi8vIGxvc2VzIGl0cyBmaXJtd2FyZSB3aXRoIHRoZSBiaWFzOiBUb3VjaFByb2JlJ3MgcG9zdC13YWtlIGNoZWNrIHJlbG9hZHMgaXQuIFN0YXRlIGlzIG9uIHRoZSBoZWFwICh0aGUga2VybmVsJ3MgX19EQVRBIGlzIHNob3J0IG9mCi8vIHJvb20pOyB0aGUgcGlucyBhcmUgbWFwcGVkIHdoZW4gdGhlIGNvbnRyb2wgaXMgZmlyc3Qgc2V0LgojaW5jbHVkZSA8SU9LaXQvSU9MaWIuaD4KI2luY2x1ZGUgPElPS2l0L0lPTWVtb3J5RGVzY3JpcHRvci5oPgojaW5jbHVkZSA8SU9LaXQvSU9EZXZpY2VNZW1vcnkuaD4KI2luY2x1ZGUgPG1hY2gvbWFjaF90aW1lLmg+CmV4dGVybiAiQyIgewojaW5jbHVkZSAiU2hlbmdQYW5lbFBvd2VyLmgiCiNpbmNsdWRlICJUb3VjaEJvYXJkLmgiCn0KCmV4dGVybiAiQyIgewp2b2xhdGlsZSB1aW50MzJfdCBzaGVuZ19wYW5lbF9iaWFzX3NsZWVwOwp9CgpuYW1lc3BhY2UgewovLyBzdGF0czogWzBdIGJpYXMgY3V0cywgWzFdIGNvbGQgcG93ZXItdXBzLCBbMl0gaW5pdCBzZXF1ZW5jZXMgc2VudCB3aG9sZSwgWzNdIGluaXQgc2VxdWVuY2VzIHRoYXQgZmFpbGVkLCBbNF0gdGhlIGZhaWxpbmcgcGFja2V0Ci8vIChpbmRleCBmcm9tIDE6IGNvbW1hbmRzIGJlZm9yZSB0aGUgUFBTLCB0aGUgUFBTLCB0aGVuIGFmdGVyKSwgWzVdIHBpbnMgcmVmdXNlZCAobm90IGEgR1BJTyBvdXRwdXQpLCBbNl0gbGFzdCBwb3dlci11cCBtcywKLy8gWzddIFBQUyBhbnN3ZXIuCnN0cnVjdCBQYW5lbFBvd2VyIHsKICAgIElPTWVtb3J5TWFwICptYXBbM107CiAgICB1aW50cHRyX3QgdmFbM107CiAgICBib29sIHJlYWR5OwogICAgaW50IHN0YXRlOyAgIC8vIFNoZW5nUGFuZWxQb3dlclN0YXRlICgwID0gUmVhZHkgYXQgYm9vdCkKICAgIHVpbnQzMl90IHN0YXRzWzhdOwp9OwpQYW5lbFBvd2VyICpnUGFuZWw7CmNvbnN0IHVpbnQzMl90IGtQaW5zWzNdID0ge1NIRU5HX1BBTkVMX0FWRERfR1BJTywgU0hFTkdfUEFORUxfQVZFRV9HUElPLCBTSEVOR19QQU5FTF9SRVNFVF9HUElPfTsKCnZvbGF0aWxlIHVpbnQzMl90ICpwaW5SZWcodW5zaWduZWQgd2hpY2gsIHVpbnQzMl90IG9mZnNldCkge3JldHVybiByZWludGVycHJldF9jYXN0PHZvbGF0aWxlIHVpbnQzMl90ICo+KGdQYW5lbC0+dmFbd2hpY2hdICsgb2Zmc2V0KTt9Cgp2b2lkIGRyaXZlKHVuc2lnbmVkIHdoaWNoLCB1bnNpZ25lZCBsZXZlbCkgewogICAgKnBpblJlZyh3aGljaCwgNCkgPSBsZXZlbCA/IDJ1IDogMHU7ICAgLy8gSU8gYml0IDE6IHRoZSBvdXRwdXQgbGV2ZWwKICAgIF9fYXNtX18gdm9sYXRpbGUoImRzYiBzeSIgOjo6ICJtZW1vcnkiKTsKfQoKZW51bSBQYW5lbFBsYW5PdXRjb21lIHsKICAgIFBhbmVsUGxhbkRvbmUgPSAwLAogICAgUGFuZWxQbGFuQWJvcnRlZFVudG91Y2hlZCA9IDEsCiAgICBQYW5lbFBsYW5BYm9ydGVkUmFpbHNPbiA9IDIsCiAgICBQYW5lbFBsYW5BYm9ydGVkUmFpbHNPZmYgPSAzLAp9OwoKaW50IGRlbGF5VXNBYm9ydGFibGUodWludDMyX3QgdXMsIGludCAoKmFib3J0ZWQpKHZvaWQgKmN0eCksIHZvaWQgKmN0eCkgewogICAgdWludDMyX3QgcmVtYWluaW5nTXMgPSB1cyAvIDEwMDB1OwogICAgY29uc3QgdWludDMyX3QgcmVtVXMgPSB1cyAlIDEwMDB1OwogICAgd2hpbGUgKHJlbWFpbmluZ01zID4gMHUpIHsKICAgICAgICBpZiAoYWJvcnRlZCAmJiBhYm9ydGVkKGN0eCkpIHJldHVybiBTSEVOR19QQU5FTF9FUlJfQUJPUlRFRDsKICAgICAgICBjb25zdCB1aW50MzJfdCBjaHVuayA9IHJlbWFpbmluZ01zIDwgNXUgPyByZW1haW5pbmdNcyA6IDV1OwogICAgICAgIElPU2xlZXAoY2h1bmspOwogICAgICAgIHJlbWFpbmluZ01zIC09IGNodW5rOwogICAgfQogICAgaWYgKHJlbVVzKSB7CiAgICAgICAgaWYgKGFib3J0ZWQgJiYgYWJvcnRlZChjdHgpKSByZXR1cm4gU0hFTkdfUEFORUxfRVJSX0FCT1JURUQ7CiAgICAgICAgSU9EZWxheShyZW1Vcyk7CiAgICB9CiAgICByZXR1cm4gKGFib3J0ZWQgJiYgYWJvcnRlZChjdHgpKSA/IFNIRU5HX1BBTkVMX0VSUl9BQk9SVEVEIDogMDsKfQoKLy8gRXhlY3V0ZSByYWlsL3Jlc2V0IHBsYW4gd2l0aCBlbGVjdHJpY2FsIGhhbGYtcmFpbCBzYWZldHkgb24gY2FuY2VsbGF0aW9uOgovLyAtIFByZS1lbnRyeSBhYm9ydCBiZWZvcmUgYW55IEdQSU8gd3JpdGUgbGVhdmVzIGhhcmR3YXJlIGFuZCBzdGF0ZSB1bnRvdWNoZWQuCi8vIC0gUG93ZXItb24gYWJvcnQgZnJvbSBPZmYgYWZ0ZXIgQVZERD0xIGJ1dCBiZWZvcmUgQVZFRT0xIHJvbGxzIEFWREQ9MCBiYWNrIG9mZiAobmV2ZXIgaGFsZi1lbmVyZ2l6ZWQpLgovLyAtIFBvd2VyLW9mZiBhYm9ydCBhZnRlciBBVkVFPTAgY29tcGxldGVzIGJvdW5kZWQgMSBtcyBzcGFjaW5nICsgQVZERD0wIHNvIEFWREQgbmV2ZXIgcmVtYWlucyBlbmVyZ2l6ZWQgYWxvbmUuClBhbmVsUGxhbk91dGNvbWUgcnVuUGxhbkFib3J0YWJsZShpbnQgb24sIGJvb2wgcmFpbHNXZXJlT24sIGludCAoKmFib3J0ZWQpKHZvaWQgKmN0eCksIHZvaWQgKmN0eCkgewogICAgU2hlbmdQYW5lbFN0ZXAgc3RlcHNbMTZdOwogICAgY29uc3QgdW5zaWduZWQgbiA9IHNoZW5nX3BhbmVsX3Bvd2VyX3BsYW4ob24sIHN0ZXBzLCAxNik7CiAgICBib29sIHRvdWNoZWQgPSBmYWxzZTsKICAgIGJvb2wgYXZkZERyaXZlbkhpZ2ggPSBmYWxzZSwgYXZlZURyaXZlbkhpZ2ggPSBmYWxzZTsKICAgIGJvb2wgYXZlZURyaXZlbkxvdyA9IGZhbHNlLCBhdmVlT2ZmRGVsYXlEb25lID0gZmFsc2U7CiAgICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwgbjsgKytpKSB7CiAgICAgICAgaWYgKGFib3J0ZWQgJiYgYWJvcnRlZChjdHgpKSB7CiAgICAgICAgICAgIGlmICghdG91Y2hlZCkgcmV0dXJuIFBhbmVsUGxhbkFib3J0ZWRVbnRvdWNoZWQ7CiAgICAgICAgICAgIGlmIChvbikgewogICAgICAgICAgICAgICAgaWYgKCFyYWlsc1dlcmVPbiAmJiBhdmRkRHJpdmVuSGlnaCAmJiAhYXZlZURyaXZlbkhpZ2gpIHsKICAgICAgICAgICAgICAgICAgICBkcml2ZSgwLCAwKTsKICAgICAgICAgICAgICAgICAgICByZXR1cm4gUGFuZWxQbGFuQWJvcnRlZFJhaWxzT2ZmOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgcmV0dXJuIFBhbmVsUGxhbkFib3J0ZWRSYWlsc09uOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChhdmVlRHJpdmVuTG93KSB7CiAgICAgICAgICAgICAgICBpZiAoIWF2ZWVPZmZEZWxheURvbmUpIElPU2xlZXAoMSk7CiAgICAgICAgICAgICAgICBkcml2ZSgwLCAwKTsKICAgICAgICAgICAgICAgIHJldHVybiBQYW5lbFBsYW5BYm9ydGVkUmFpbHNPZmY7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIFBhbmVsUGxhbkFib3J0ZWRSYWlsc09uOwogICAgICAgIH0KICAgICAgICBzd2l0Y2ggKHN0ZXBzW2ldLndoYXQpIHsKICAgICAgICBjYXNlIFNoZW5nUGFuZWxBdmRkOgogICAgICAgICAgICBkcml2ZSgwLCBzdGVwc1tpXS5sZXZlbCk7CiAgICAgICAgICAgIHRvdWNoZWQgPSB0cnVlOwogICAgICAgICAgICBpZiAoc3RlcHNbaV0ubGV2ZWwpIGF2ZGREcml2ZW5IaWdoID0gdHJ1ZTsKICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgY2FzZSBTaGVuZ1BhbmVsQXZlZToKICAgICAgICAgICAgZHJpdmUoMSwgc3RlcHNbaV0ubGV2ZWwpOwogICAgICAgICAgICB0b3VjaGVkID0gdHJ1ZTsKICAgICAgICAgICAgaWYgKHN0ZXBzW2ldLmxldmVsKSBhdmVlRHJpdmVuSGlnaCA9IHRydWU7CiAgICAgICAgICAgIGVsc2UgYXZlZURyaXZlbkxvdyA9IHRydWU7CiAgICAgICAgICAgIGJyZWFrOwogICAgICAgIGNhc2UgU2hlbmdQYW5lbFJlc2V0OgogICAgICAgICAgICBkcml2ZSgyLCBzdGVwc1tpXS5sZXZlbCk7CiAgICAgICAgICAgIHRvdWNoZWQgPSB0cnVlOwogICAgICAgICAgICBicmVhazsKICAgICAgICBkZWZhdWx0OgogICAgICAgICAgICBpZiAoIW9uICYmIGF2ZWVEcml2ZW5Mb3cpIHsKICAgICAgICAgICAgICAgIC8vIE9uY2UgQVZFRSBpcyBvZmYsIGhvbm9yIHRoZSAxIG1zIHJhaWwtb2ZmIHNwYWNpbmcgYW5kIGZpbmlzaCBBVkREPTAgY2xlYW5seS4KICAgICAgICAgICAgICAgIGNvbnN0IHVpbnQzMl90IG1zID0gc3RlcHNbaV0udXMgLyAxMDAwdTsKICAgICAgICAgICAgICAgIGNvbnN0IHVpbnQzMl90IHJlbVVzID0gc3RlcHNbaV0udXMgJSAxMDAwdTsKICAgICAgICAgICAgICAgIGlmIChtcykgSU9TbGVlcChtcyk7CiAgICAgICAgICAgICAgICBpZiAocmVtVXMpIElPRGVsYXkocmVtVXMpOwogICAgICAgICAgICAgICAgYXZlZU9mZkRlbGF5RG9uZSA9IHRydWU7CiAgICAgICAgICAgICAgICBpZiAoYWJvcnRlZCAmJiBhYm9ydGVkKGN0eCkpIHsKICAgICAgICAgICAgICAgICAgICBkcml2ZSgwLCAwKTsKICAgICAgICAgICAgICAgICAgICByZXR1cm4gUGFuZWxQbGFuQWJvcnRlZFJhaWxzT2ZmOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKGRlbGF5VXNBYm9ydGFibGUoc3RlcHNbaV0udXMsIGFib3J0ZWQsIGN0eCkgIT0gMCkgewogICAgICAgICAgICAgICAgaWYgKCF0b3VjaGVkKSByZXR1cm4gUGFuZWxQbGFuQWJvcnRlZFVudG91Y2hlZDsKICAgICAgICAgICAgICAgIGlmIChvbikgewogICAgICAgICAgICAgICAgICAgIGlmICghcmFpbHNXZXJlT24gJiYgYXZkZERyaXZlbkhpZ2ggJiYgIWF2ZWVEcml2ZW5IaWdoKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGRyaXZlKDAsIDApOwogICAgICAgICAgICAgICAgICAgICAgICByZXR1cm4gUGFuZWxQbGFuQWJvcnRlZFJhaWxzT2ZmOwogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICByZXR1cm4gUGFuZWxQbGFuQWJvcnRlZFJhaWxzT247CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICByZXR1cm4gUGFuZWxQbGFuQWJvcnRlZFJhaWxzT247CiAgICAgICAgICAgIH0KICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgfQogICAgfQogICAgcmV0dXJuIFBhbmVsUGxhbkRvbmU7Cn0KCmludCBzZXRVcCgpIHsKICAgIGlmIChnUGFuZWwgJiYgZ1BhbmVsLT5yZWFkeSkgcmV0dXJuIDA7CiAgICBpZiAoIWdQYW5lbCkgewogICAgICAgIGdQYW5lbCA9IHN0YXRpY19jYXN0PFBhbmVsUG93ZXIgKj4oSU9NYWxsb2NaZXJvKHNpemVvZihQYW5lbFBvd2VyKSkpOwogICAgICAgIGlmICghZ1BhbmVsKSByZXR1cm4gLTE7CiAgICB9CiAgICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwgMzsgKytpKSB7CiAgICAgICAgaWYgKGdQYW5lbC0+bWFwW2ldKSBjb250aW51ZTsKICAgICAgICBJT0RldmljZU1lbW9yeSAqbWVtb3J5ID0gSU9EZXZpY2VNZW1vcnk6OndpdGhSYW5nZShUQl9UTE1NX0JBU0UgKyB1aW50NjRfdChrUGluc1tpXSkgKiBUQl9HUElPX1NUUklERSwgVEJfR1BJT19TVFJJREUpOwogICAgICAgIGdQYW5lbC0+bWFwW2ldID0gbWVtb3J5ID8gbWVtb3J5LT5tYXAoa0lPTWFwQW55d2hlcmUgfCBrSU9NYXBJbmhpYml0Q2FjaGUpIDogbnVsbHB0cjsKICAgICAgICBpZiAobWVtb3J5KSBtZW1vcnktPnJlbGVhc2UoKTsKICAgICAgICBnUGFuZWwtPnZhW2ldID0gZ1BhbmVsLT5tYXBbaV0gPyBzdGF0aWNfY2FzdDx1aW50cHRyX3Q+KGdQYW5lbC0+bWFwW2ldLT5nZXRWaXJ0dWFsQWRkcmVzcygpKSA6IDA7CiAgICAgICAgaWYgKCFnUGFuZWwtPnZhW2ldKSByZXR1cm4gLTM7CiAgICB9CiAgICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwgMzsgKytpKSB7CiAgICAgICAgaWYgKCFzaGVuZ19wYW5lbF9waW5faXNfb3V0cHV0KCpwaW5SZWcoaSwgMCkpKSB7Z1BhbmVsLT5zdGF0c1s1XSA9IGdQYW5lbC0+c3RhdHNbNV0gKyAxOyByZXR1cm4gLTI7fQogICAgfQogICAgZ1BhbmVsLT5yZWFkeSA9IHRydWU7CiAgICByZXR1cm4gMDsKfQp9ICAvLyBuYW1lc3BhY2UKCi8vIGtlcm4udW5peG51X3BhbmVsX2JpYXNfc2xlZXA6IGEgcmVhZCByZXR1cm5zIHRoZSB2YWx1ZTsgYSBzZXQgcmV0dXJucyAwLCAtMSB3aXRob3V0IG1lbW9yeSwgLTIgYSBiYWQgdmFsdWUgb3IgYSBwaW4gdGhhdCBpcyBub3QgYSBHUElPCi8vIG91dHB1dCwgLTMgYSBtYXAgdGhhdCBmYWlsZWQuIFR1cm5pbmcgaXQgb2ZmIHdpdGggdGhlIGJpYXMgb2ZmIGxlYXZlcyB0aGUgcGFuZWwgdG8gdGhlIG5leHQgd2FrZSwgd2hpY2ggcG93ZXJzIGl0IHVwLgpleHRlcm4gIkMiIGludCBzaGVuZ19wYW5lbF9wb3dlcl9jb250cm9sKGludCBzZXQsIGludCB2YWx1ZSkgewogICAgaWYgKCFzZXQpIHJldHVybiBzdGF0aWNfY2FzdDxpbnQ+KF9fYXRvbWljX2xvYWRfbigmc2hlbmdfcGFuZWxfYmlhc19zbGVlcCwgX19BVE9NSUNfQUNRVUlSRSkpOwogICAgaWYgKCFzaGVuZ19wYW5lbF9iaWFzX3ZhbGlkKHZhbHVlKSkgcmV0dXJuIC0yOwogICAgaWYgKHZhbHVlKSB7CiAgICAgICAgY29uc3QgaW50IHJjID0gc2V0VXAoKTsKICAgICAgICBpZiAocmMpIHJldHVybiByYzsKICAgIH0KICAgIF9fYXRvbWljX3N0b3JlX24oJnNoZW5nX3BhbmVsX2JpYXNfc2xlZXAsIHN0YXRpY19jYXN0PHVpbnQzMl90Pih2YWx1ZSksIF9fQVRPTUlDX1JFTEVBU0UpOwogICAgcmV0dXJuIDA7Cn0KCi8vIFdoZXRoZXIgYSBzdGFuZGJ5IGVudGVyZWQgbm93IChzeXN0ZW1fc2xlZXA6IGZvciBhIHBsYXRmb3JtIHNsZWVwKSBzaG91bGQgdGFrZSB0aGUgYmlhcyBvZmYuCmV4dGVybiAiQyIgaW50IHNoZW5nX3BhbmVsX3Bvd2VyX3dhbnRlZChpbnQgc3lzdGVtX3NsZWVwKSB7CiAgICBjb25zdCBpbnQgY29udHJvbCA9IHN0YXRpY19jYXN0PGludD4oX19hdG9taWNfbG9hZF9uKCZzaGVuZ19wYW5lbF9iaWFzX3NsZWVwLCBfX0FUT01JQ19BQ1FVSVJFKSk7CiAgICByZXR1cm4gZ1BhbmVsICYmIGdQYW5lbC0+cmVhZHkgJiYgc2hlbmdfcGFuZWxfc3RhdGVfcmFpbHNfb24oZ1BhbmVsLT5zdGF0ZSkgJiYgc2hlbmdfcGFuZWxfYmlhc19jdXQoY29udHJvbCwgc3lzdGVtX3NsZWVwKTsKfQoKZXh0ZXJuICJDIiBpbnQgc2hlbmdfcGFuZWxfcG93ZXJfaXNfb2ZmKHZvaWQpIHtyZXR1cm4gZ1BhbmVsICYmICFzaGVuZ19wYW5lbF9zdGF0ZV9yYWlsc19vbihnUGFuZWwtPnN0YXRlKTt9CmV4dGVybiAiQyIgaW50IHNoZW5nX3BhbmVsX3Bvd2VyX25lZWRzX2luaXQodm9pZCkge3JldHVybiBnUGFuZWwgJiYgc2hlbmdfcGFuZWxfc3RhdGVfbmVlZHNfaW5pdChnUGFuZWwtPnN0YXRlKTt9CgovLyBBZnRlciBTTEVFUF9JTiwgMTIwIG1zIGFuZCB0aGUgdGltaW5nIGVuZ2luZXMgc3RvcHBlZDogcmVzZXQgYXNzZXJ0ZWQsIEFWRUUgb2ZmLCBBVkREIG9mZi4KZXh0ZXJuICJDIiBpbnQgc2hlbmdfcGFuZWxfcG93ZXJfb2ZmX2Fib3J0YWJsZShpbnQgKCphYm9ydGVkKSh2b2lkICpjdHgpLCB2b2lkICpjdHgpIHsKICAgIGlmICghZ1BhbmVsIHx8ICFnUGFuZWwtPnJlYWR5IHx8ICFzaGVuZ19wYW5lbF9zdGF0ZV9yYWlsc19vbihnUGFuZWwtPnN0YXRlKSkgcmV0dXJuIC0xOwogICAgaWYgKGFib3J0ZWQgJiYgYWJvcnRlZChjdHgpKSByZXR1cm4gU0hFTkdfUEFORUxfRVJSX0FCT1JURUQ7CiAgICBjb25zdCBQYW5lbFBsYW5PdXRjb21lIG91dCA9IHJ1blBsYW5BYm9ydGFibGUoMCwgdHJ1ZSwgYWJvcnRlZCwgY3R4KTsKICAgIGlmIChvdXQgPT0gUGFuZWxQbGFuQWJvcnRlZFVudG91Y2hlZCkgcmV0dXJuIFNIRU5HX1BBTkVMX0VSUl9BQk9SVEVEOwogICAgaWYgKG91dCA9PSBQYW5lbFBsYW5BYm9ydGVkUmFpbHNPbikgewogICAgICAgIGdQYW5lbC0+c3RhdGUgPSBTaGVuZ1BhbmVsU3RhdGVVbmluaXRlZDsKICAgICAgICByZXR1cm4gU0hFTkdfUEFORUxfRVJSX0FCT1JURUQ7CiAgICB9CiAgICBnUGFuZWwtPnN0YXRlID0gc2hlbmdfcGFuZWxfc3RhdGVfYWZ0ZXJfb2ZmKGdQYW5lbC0+c3RhdGUpOwogICAgZ1BhbmVsLT5zdGF0c1swXSA9IGdQYW5lbC0+c3RhdHNbMF0gKyAxOwogICAgcmV0dXJuIG91dCA9PSBQYW5lbFBsYW5Eb25lID8gMCA6IFNIRU5HX1BBTkVMX0VSUl9BQk9SVEVEOwp9CgpleHRlcm4gIkMiIGludCBzaGVuZ19wYW5lbF9wb3dlcl9vZmYodm9pZCkgewogICAgcmV0dXJuIHNoZW5nX3BhbmVsX3Bvd2VyX29mZl9hYm9ydGFibGUobnVsbHB0ciwgbnVsbHB0cik7Cn0KCi8vIFRoZSB3YWtlLCBiZWZvcmUgdGhlIHNsZWVwLW91dDogdGhlIHJhaWxzIGFuZCB0aGUgcmVzZXQgcHVsc2VzLCB0aGVuIGV2ZXJ5IGluaXQgcGFja2V0IHRocm91Z2ggc2VuZCAoU2hlbmdEaXNwbGF5U3RhbmRieSdzIGNvbW1hbmQKLy8gRE1BIGluIExQIG1vZGU7IGl0IHJldHVybnMgMCB3aGVuIGJvdGggbGlua3Mgc2VudCBpdCkuIFJldHVybnMgMCBvbmx5IHdoZW4gdGhlIGZ1bGwgaW5pdCBzZXF1ZW5jZSBzdWNjZWVkZWQ7IG9uIGZhaWx1cmUgdGhlIHJhaWxzCi8vIHN0YXkgb24gaW4gU2hlbmdQYW5lbFN0YXRlVW5pbml0ZWQgc28gY2FsbGVycyBuZXZlciB0cmVhdCBhbiB1bmluaXRpYWxpemVkIHBhbmVsIGFzIHJlYWR5LgpleHRlcm4gIkMiIGludCBzaGVuZ19wYW5lbF9wb3dlcl9vbl9hYm9ydGFibGUoaW50ICgqc2VuZCkodm9pZCAqY3R4LCBjb25zdCB1aW50OF90ICpwYWNrZXQsIHVpbnQzMl90IGJ5dGVzKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGludCAoKmFib3J0ZWQpKHZvaWQgKmN0eCksIHZvaWQgKmN0eCkgewogICAgaWYgKCFnUGFuZWwgfHwgIXNlbmQpIHJldHVybiAtMTsKICAgIGlmICghc2hlbmdfcGFuZWxfc3RhdGVfbmVlZHNfaW5pdChnUGFuZWwtPnN0YXRlKSkgcmV0dXJuIDA7CiAgICBpZiAoYWJvcnRlZCAmJiBhYm9ydGVkKGN0eCkpIHJldHVybiBTSEVOR19QQU5FTF9FUlJfQUJPUlRFRDsKICAgIGNvbnN0IGJvb2wgcmFpbHNXZXJlT24gPSBzaGVuZ19wYW5lbF9zdGF0ZV9yYWlsc19vbihnUGFuZWwtPnN0YXRlKSAhPSAwOwogICAgY29uc3QgdWludDY0X3QgdDAgPSBtYWNoX2Fic29sdXRlX3RpbWUoKTsKICAgIGNvbnN0IFBhbmVsUGxhbk91dGNvbWUgb3V0ID0gcnVuUGxhbkFib3J0YWJsZSgxLCByYWlsc1dlcmVPbiwgYWJvcnRlZCwgY3R4KTsKICAgIGlmIChvdXQgPT0gUGFuZWxQbGFuQWJvcnRlZFVudG91Y2hlZCkgcmV0dXJuIFNIRU5HX1BBTkVMX0VSUl9BQk9SVEVEOwogICAgaWYgKG91dCA9PSBQYW5lbFBsYW5BYm9ydGVkUmFpbHNPZmYpIHsKICAgICAgICBnUGFuZWwtPnN0YXRlID0gU2hlbmdQYW5lbFN0YXRlT2ZmOwogICAgICAgIHJldHVybiBTSEVOR19QQU5FTF9FUlJfQUJPUlRFRDsKICAgIH0KICAgIGdQYW5lbC0+c3RhdGUgPSBTaGVuZ1BhbmVsU3RhdGVVbmluaXRlZDsKICAgIGlmIChvdXQgIT0gUGFuZWxQbGFuRG9uZSkgcmV0dXJuIFNIRU5HX1BBTkVMX0VSUl9BQk9SVEVEOwogICAgZ1BhbmVsLT5zdGF0c1sxXSA9IGdQYW5lbC0+c3RhdHNbMV0gKyAxOwogICAgdWludDhfdCBwYWNrZXRbNCArIDEyOF07CiAgICBpbnQgZmFpbGVkID0gMDsKICAgIHVuc2lnbmVkIGluZGV4ID0gMDsKICAgIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCBTSEVOR19OVDM2NTMyRV9QUkVfUFBTICYmICFmYWlsZWQ7ICsraSkgewogICAgICAgIGlmIChhYm9ydGVkICYmIGFib3J0ZWQoY3R4KSkgcmV0dXJuIFNIRU5HX1BBTkVMX0VSUl9BQk9SVEVEOwogICAgICAgIGNvbnN0IFNoZW5nUGFuZWxDbWQgJmMgPSBzaGVuZ19udDM2NTMyZV9wcmVfcHBzW2ldOwogICAgICAgIGNvbnN0IHNpemVfdCBieXRlcyA9IHNoZW5nX2RzaV9wYWNrX3BhY2tldCgwLCBzaGVuZ19kc2lfZGF0YV90eXBlKGMubGVuKSwgYy5ieXRlcywgYy5sZW4sIDEsIHBhY2tldCwgc2l6ZW9mIHBhY2tldCk7CiAgICAgICAgKytpbmRleDsKICAgICAgICBpZiAoIWJ5dGVzIHx8IHNlbmQoY3R4LCBwYWNrZXQsIHN0YXRpY19jYXN0PHVpbnQzMl90PihieXRlcykpKSBmYWlsZWQgPSBzdGF0aWNfY2FzdDxpbnQ+KGluZGV4KTsKICAgIH0KICAgIGlmICghZmFpbGVkKSB7CiAgICAgICAgaWYgKGFib3J0ZWQgJiYgYWJvcnRlZChjdHgpKSByZXR1cm4gU0hFTkdfUEFORUxfRVJSX0FCT1JURUQ7CiAgICAgICAgdWludDhfdCByZWc5MVsxN10sIHJlZzkyWzNdOwogICAgICAgIGNvbnN0IGludCByYyA9IHNoZW5nX250MzY1MzJlX2RzY19yZWdzKHJlZzkxLCByZWc5Mik7CiAgICAgICAgY29uc3Qgc2l6ZV90IGI5MSA9IHJjID8gMCA6IHNoZW5nX2RzaV9wYWNrX3BhY2tldCgwLCBTSEVOR19NSVBJX0RTSV9EQ1NfTE9OR19XUklURSwgcmVnOTEsIHNpemVvZiByZWc5MSwgMSwgcGFja2V0LCBzaXplb2YgcGFja2V0KTsKICAgICAgICArK2luZGV4OwogICAgICAgIGlmICghYjkxIHx8IHNlbmQoY3R4LCBwYWNrZXQsIHN0YXRpY19jYXN0PHVpbnQzMl90PihiOTEpKSkgZmFpbGVkID0gc3RhdGljX2Nhc3Q8aW50PihpbmRleCk7CiAgICAgICAgaWYgKCFmYWlsZWQpIHsKICAgICAgICAgICAgaWYgKGFib3J0ZWQgJiYgYWJvcnRlZChjdHgpKSByZXR1cm4gU0hFTkdfUEFORUxfRVJSX0FCT1JURUQ7CiAgICAgICAgICAgIGNvbnN0IHNpemVfdCBiOTIgPSBzaGVuZ19kc2lfcGFja19wYWNrZXQoMCwgU0hFTkdfTUlQSV9EU0lfRENTX0xPTkdfV1JJVEUsIHJlZzkyLCBzaXplb2YgcmVnOTIsIDEsIHBhY2tldCwgc2l6ZW9mIHBhY2tldCk7CiAgICAgICAgICAgICsraW5kZXg7CiAgICAgICAgICAgIGlmICghYjkyIHx8IHNlbmQoY3R4LCBwYWNrZXQsIHN0YXRpY19jYXN0PHVpbnQzMl90PihiOTIpKSkgZmFpbGVkID0gc3RhdGljX2Nhc3Q8aW50PihpbmRleCk7CiAgICAgICAgfQogICAgfQogICAgaWYgKCFmYWlsZWQpIHsKICAgICAgICBpZiAoYWJvcnRlZCAmJiBhYm9ydGVkKGN0eCkpIHJldHVybiBTSEVOR19QQU5FTF9FUlJfQUJPUlRFRDsKICAgICAgICB1aW50OF90IHBwc1sxMjhdOwogICAgICAgIGNvbnN0IGludCByYyA9IHNoZW5nX250MzY1MzJlX3BwcyhwcHMpOwogICAgICAgIGdQYW5lbC0+c3RhdHNbN10gPSBzdGF0aWNfY2FzdDx1aW50MzJfdD4ocmMpOwogICAgICAgIGNvbnN0IHNpemVfdCBieXRlcyA9IHJjID8gMCA6IHNoZW5nX2RzaV9wYWNrX3BhY2tldCgwLCBTSEVOR19NSVBJX0RTSV9QUFMsIHBwcywgMTI4LCAxLCBwYWNrZXQsIHNpemVvZiBwYWNrZXQpOwogICAgICAgICsraW5kZXg7CiAgICAgICAgaWYgKCFieXRlcyB8fCBzZW5kKGN0eCwgcGFja2V0LCBzdGF0aWNfY2FzdDx1aW50MzJfdD4oYnl0ZXMpKSkgZmFpbGVkID0gc3RhdGljX2Nhc3Q8aW50PihpbmRleCk7CiAgICB9CiAgICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwgU0hFTkdfTlQzNjUzMkVfUE9TVF9QUFMgJiYgIWZhaWxlZDsgKytpKSB7CiAgICAgICAgaWYgKGFib3J0ZWQgJiYgYWJvcnRlZChjdHgpKSByZXR1cm4gU0hFTkdfUEFORUxfRVJSX0FCT1JURUQ7CiAgICAgICAgY29uc3QgU2hlbmdQYW5lbENtZCAmYyA9IHNoZW5nX250MzY1MzJlX3Bvc3RfcHBzW2ldOwogICAgICAgIGNvbnN0IHNpemVfdCBieXRlcyA9IHNoZW5nX2RzaV9wYWNrX3BhY2tldCgwLCBzaGVuZ19kc2lfZGF0YV90eXBlKGMubGVuKSwgYy5ieXRlcywgYy5sZW4sIDEsIHBhY2tldCwgc2l6ZW9mIHBhY2tldCk7CiAgICAgICAgKytpbmRleDsKICAgICAgICBpZiAoIWJ5dGVzIHx8IHNlbmQoY3R4LCBwYWNrZXQsIHN0YXRpY19jYXN0PHVpbnQzMl90PihieXRlcykpKSBmYWlsZWQgPSBzdGF0aWNfY2FzdDxpbnQ+KGluZGV4KTsKICAgIH0KICAgIC8vIFJlY2hlY2sgY2FuY2VsbGF0aW9uIGFmdGVyIHRoZSBmaW5hbCBwYWNrZXQgc2VuZCBiZWZvcmUgY29tbWl0dGluZyBSZWFkeSBvciByZWNvcmRpbmcgZmFpbHVyZSBzdGF0cy4KICAgIGlmIChhYm9ydGVkICYmIGFib3J0ZWQoY3R4KSkgcmV0dXJuIFNIRU5HX1BBTkVMX0VSUl9BQk9SVEVEOwogICAgZ1BhbmVsLT5zdGF0ZSA9IHNoZW5nX3BhbmVsX3N0YXRlX2FmdGVyX29uKGZhaWxlZCA/IC1mYWlsZWQgOiAwKTsKICAgIGlmIChmYWlsZWQpIHsKICAgICAgICBnUGFuZWwtPnN0YXRzWzNdID0gZ1BhbmVsLT5zdGF0c1szXSArIDE7CiAgICAgICAgZ1BhbmVsLT5zdGF0c1s0XSA9IHN0YXRpY19jYXN0PHVpbnQzMl90PihmYWlsZWQpOwogICAgfSBlbHNlIHsKICAgICAgICBnUGFuZWwtPnN0YXRzWzJdID0gZ1BhbmVsLT5zdGF0c1syXSArIDE7CiAgICB9CiAgICB1aW50NjRfdCBucyA9IDA7CiAgICBhYnNvbHV0ZXRpbWVfdG9fbmFub3NlY29uZHMobWFjaF9hYnNvbHV0ZV90aW1lKCkgLSB0MCwgJm5zKTsKICAgIGdQYW5lbC0+c3RhdHNbNl0gPSBzdGF0aWNfY2FzdDx1aW50MzJfdD4obnMgLyAxMDAwMDAwdWxsKTsKICAgIHJldHVybiAtZmFpbGVkOwp9CgpleHRlcm4gIkMiIGludCBzaGVuZ19wYW5lbF9wb3dlcl9vbihpbnQgKCpzZW5kKSh2b2lkICpjdHgsIGNvbnN0IHVpbnQ4X3QgKnBhY2tldCwgdWludDMyX3QgYnl0ZXMpLCB2b2lkICpjdHgpIHsKICAgIHJldHVybiBzaGVuZ19wYW5lbF9wb3dlcl9vbl9hYm9ydGFibGUoc2VuZCwgbnVsbHB0ciwgY3R4KTsKfQoKZXh0ZXJuICJDIiBpbnQgc2hlbmdfcGFuZWxfcG93ZXJfc3RhdHModWludDMyX3Qgb3V0WzhdKSB7CiAgICBpZiAoIWdQYW5lbCkgcmV0dXJuIDA7CiAgICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwgODsgKytpKSBvdXRbaV0gPSBnUGFuZWwtPnN0YXRzW2ldOwogICAgcmV0dXJuIDE7Cn0K
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// The NT36532E panel's bias across sleep (ShengPanelPower.h; HANDOFF TODO-3.3). kern.unixnu_panel_bias_sleep (default 0): 1 cuts the
+// panel's AVDD/AVEE once it is in SLEEP_IN for a platform sleep, 2 at every screen-off standby. ShengDisplayStandby.cpp calls
+// sheng_panel_power_off after its SLEEP_IN and the timing engines' stop, and sheng_panel_power_on on the wake before its sleep-out,
+// handing over its command DMA to send the init sequence. This file is the only one that drives the rails (TLMM GPIO 30 and 31) and
+// the panel reset (GPIO 133); it does only when the boot loader left each of them a GPIO output. The touch controller in the TDDI
+// loses its firmware with the bias: TouchProbe's post-wake check reloads it. State is on the heap (the kernel's __DATA is short of
+// room); the pins are mapped when the control is first set.
+#include <IOKit/IOLib.h>
+#include <IOKit/IOMemoryDescriptor.h>
+#include <IOKit/IODeviceMemory.h>
+#include <mach/mach_time.h>
+extern "C" {
+#include "ShengPanelPower.h"
+#include "TouchBoard.h"
+}
+
+extern "C" {
+volatile uint32_t sheng_panel_bias_sleep;
+}
+
+namespace {
+// stats: [0] bias cuts, [1] cold power-ups, [2] init sequences sent whole, [3] init sequences that failed, [4] the failing packet
+// (index from 1: commands before the PPS, the PPS, then after), [5] pins refused (not a GPIO output), [6] last power-up ms,
+// [7] PPS answer.
+struct PanelPower {
+    IOMemoryMap *map[3];
+    uintptr_t va[3];
+    bool ready;
+    int state;   // ShengPanelPowerState (0 = Ready at boot)
+    uint32_t stats[8];
+};
+PanelPower *gPanel;
+const uint32_t kPins[3] = {SHENG_PANEL_AVDD_GPIO, SHENG_PANEL_AVEE_GPIO, SHENG_PANEL_RESET_GPIO};
+
+volatile uint32_t *pinReg(unsigned which, uint32_t offset) {return reinterpret_cast<volatile uint32_t *>(gPanel->va[which] + offset);}
+
+void drive(unsigned which, unsigned level) {
+    *pinReg(which, 4) = level ? 2u : 0u;   // IO bit 1: the output level
+    __asm__ volatile("dsb sy" ::: "memory");
+}
+
+enum PanelPlanOutcome {
+    PanelPlanDone = 0,
+    PanelPlanAbortedUntouched = 1,
+    PanelPlanAbortedRailsOn = 2,
+    PanelPlanAbortedRailsOff = 3,
+};
+
+int delayUsAbortable(uint32_t us, int (*aborted)(void *ctx), void *ctx) {
+    uint32_t remainingMs = us / 1000u;
+    const uint32_t remUs = us % 1000u;
+    while (remainingMs > 0u) {
+        if (aborted && aborted(ctx)) return SHENG_PANEL_ERR_ABORTED;
+        const uint32_t chunk = remainingMs < 5u ? remainingMs : 5u;
+        IOSleep(chunk);
+        remainingMs -= chunk;
+    }
+    if (remUs) {
+        if (aborted && aborted(ctx)) return SHENG_PANEL_ERR_ABORTED;
+        IODelay(remUs);
+    }
+    return (aborted && aborted(ctx)) ? SHENG_PANEL_ERR_ABORTED : 0;
+}
+
+// Execute rail/reset plan with electrical half-rail safety on cancellation:
+// - Pre-entry abort before any GPIO write leaves hardware and state untouched.
+// - Power-on abort from Off after AVDD=1 but before AVEE=1 rolls AVDD=0 back off (never half-energized).
+// - Power-off abort after AVEE=0 completes bounded 1 ms spacing + AVDD=0 so AVDD never remains energized alone.
+PanelPlanOutcome runPlanAbortable(int on, bool railsWereOn, int (*aborted)(void *ctx), void *ctx) {
+    ShengPanelStep steps[16];
+    const unsigned n = sheng_panel_power_plan(on, steps, 16);
+    bool touched = false;
+    bool avddDrivenHigh = false, aveeDrivenHigh = false;
+    bool aveeDrivenLow = false, aveeOffDelayDone = false;
+    for (unsigned i = 0; i < n; ++i) {
+        if (aborted && aborted(ctx)) {
+            if (!touched) return PanelPlanAbortedUntouched;
+            if (on) {
+                if (!railsWereOn && avddDrivenHigh && !aveeDrivenHigh) {
+                    drive(0, 0);
+                    return PanelPlanAbortedRailsOff;
+                }
+                return PanelPlanAbortedRailsOn;
+            }
+            if (aveeDrivenLow) {
+                if (!aveeOffDelayDone) IOSleep(1);
+                drive(0, 0);
+                return PanelPlanAbortedRailsOff;
+            }
+            return PanelPlanAbortedRailsOn;
+        }
+        switch (steps[i].what) {
+        case ShengPanelAvdd:
+            drive(0, steps[i].level);
+            touched = true;
+            if (steps[i].level) avddDrivenHigh = true;
+            break;
+        case ShengPanelAvee:
+            drive(1, steps[i].level);
+            touched = true;
+            if (steps[i].level) aveeDrivenHigh = true;
+            else aveeDrivenLow = true;
+            break;
+        case ShengPanelReset:
+            drive(2, steps[i].level);
+            touched = true;
+            break;
+        default:
+            if (!on && aveeDrivenLow) {
+                // Once AVEE is off, honor the 1 ms rail-off spacing and finish AVDD=0 cleanly.
+                const uint32_t ms = steps[i].us / 1000u;
+                const uint32_t remUs = steps[i].us % 1000u;
+                if (ms) IOSleep(ms);
+                if (remUs) IODelay(remUs);
+                aveeOffDelayDone = true;
+                if (aborted && aborted(ctx)) {
+                    drive(0, 0);
+                    return PanelPlanAbortedRailsOff;
+                }
+                break;
+            }
+            if (delayUsAbortable(steps[i].us, aborted, ctx) != 0) {
+                if (!touched) return PanelPlanAbortedUntouched;
+                if (on) {
+                    if (!railsWereOn && avddDrivenHigh && !aveeDrivenHigh) {
+                        drive(0, 0);
+                        return PanelPlanAbortedRailsOff;
+                    }
+                    return PanelPlanAbortedRailsOn;
+                }
+                return PanelPlanAbortedRailsOn;
+            }
+            break;
+        }
+    }
+    return PanelPlanDone;
+}
+
+int setUp() {
+    if (gPanel && gPanel->ready) return 0;
+    if (!gPanel) {
+        gPanel = static_cast<PanelPower *>(IOMallocZero(sizeof(PanelPower)));
+        if (!gPanel) return -1;
+    }
+    for (unsigned i = 0; i < 3; ++i) {
+        if (gPanel->map[i]) continue;
+        IODeviceMemory *memory = IODeviceMemory::withRange(TB_TLMM_BASE + uint64_t(kPins[i]) * TB_GPIO_STRIDE, TB_GPIO_STRIDE);
+        gPanel->map[i] = memory ? memory->map(kIOMapAnywhere | kIOMapInhibitCache) : nullptr;
+        if (memory) memory->release();
+        gPanel->va[i] = gPanel->map[i] ? static_cast<uintptr_t>(gPanel->map[i]->getVirtualAddress()) : 0;
+        if (!gPanel->va[i]) return -3;
+    }
+    for (unsigned i = 0; i < 3; ++i) {
+        if (!sheng_panel_pin_is_output(*pinReg(i, 0))) {gPanel->stats[5] = gPanel->stats[5] + 1; return -2;}
+    }
+    gPanel->ready = true;
+    return 0;
+}
+}  // namespace
+
+// kern.unixnu_panel_bias_sleep: a read returns the value; a set returns 0, -1 without memory, -2 a bad value or a pin that is not a GPIO
+// output, -3 a map that failed. Turning it off with the bias off leaves the panel to the next wake, which powers it up.
+extern "C" int sheng_panel_power_control(int set, int value) {
+    if (!set) return static_cast<int>(__atomic_load_n(&sheng_panel_bias_sleep, __ATOMIC_ACQUIRE));
+    if (!sheng_panel_bias_valid(value)) return -2;
+    if (value) {
+        const int rc = setUp();
+        if (rc) return rc;
+    }
+    __atomic_store_n(&sheng_panel_bias_sleep, static_cast<uint32_t>(value), __ATOMIC_RELEASE);
+    return 0;
+}
+
+// Whether a standby entered now (system_sleep: for a platform sleep) should take the bias off.
+extern "C" int sheng_panel_power_wanted(int system_sleep) {
+    const int control = static_cast<int>(__atomic_load_n(&sheng_panel_bias_sleep, __ATOMIC_ACQUIRE));
+    return gPanel && gPanel->ready && sheng_panel_state_rails_on(gPanel->state) && sheng_panel_bias_cut(control, system_sleep);
+}
+
+extern "C" int sheng_panel_power_is_off(void) {return gPanel && !sheng_panel_state_rails_on(gPanel->state);}
+extern "C" int sheng_panel_power_needs_init(void) {return gPanel && sheng_panel_state_needs_init(gPanel->state);}
+
+// After SLEEP_IN, 120 ms and the timing engines stopped: reset asserted, AVEE off, AVDD off.
+extern "C" int sheng_panel_power_off_abortable(int (*aborted)(void *ctx), void *ctx) {
+    if (!gPanel || !gPanel->ready || !sheng_panel_state_rails_on(gPanel->state)) return -1;
+    if (aborted && aborted(ctx)) return SHENG_PANEL_ERR_ABORTED;
+    const PanelPlanOutcome out = runPlanAbortable(0, true, aborted, ctx);
+    if (out == PanelPlanAbortedUntouched) return SHENG_PANEL_ERR_ABORTED;
+    if (out == PanelPlanAbortedRailsOn) {
+        gPanel->state = ShengPanelStateUninited;
+        return SHENG_PANEL_ERR_ABORTED;
+    }
+    gPanel->state = sheng_panel_state_after_off(gPanel->state);
+    gPanel->stats[0] = gPanel->stats[0] + 1;
+    return out == PanelPlanDone ? 0 : SHENG_PANEL_ERR_ABORTED;
+}
+
+extern "C" int sheng_panel_power_off(void) {
+    return sheng_panel_power_off_abortable(nullptr, nullptr);
+}
+
+// The wake, before the sleep-out: the rails and the reset pulses, then every init packet through send (ShengDisplayStandby's command
+// DMA in LP mode; it returns 0 when both links sent it). Returns 0 only when the full init sequence succeeded; on failure the rails
+// stay on in ShengPanelStateUninited so callers never treat an uninitialized panel as ready.
+extern "C" int sheng_panel_power_on_abortable(int (*send)(void *ctx, const uint8_t *packet, uint32_t bytes),
+                                              int (*aborted)(void *ctx), void *ctx) {
+    if (!gPanel || !send) return -1;
+    if (!sheng_panel_state_needs_init(gPanel->state)) return 0;
+    if (aborted && aborted(ctx)) return SHENG_PANEL_ERR_ABORTED;
+    const bool railsWereOn = sheng_panel_state_rails_on(gPanel->state) != 0;
+    const uint64_t t0 = mach_absolute_time();
+    const PanelPlanOutcome out = runPlanAbortable(1, railsWereOn, aborted, ctx);
+    if (out == PanelPlanAbortedUntouched) return SHENG_PANEL_ERR_ABORTED;
+    if (out == PanelPlanAbortedRailsOff) {
+        gPanel->state = ShengPanelStateOff;
+        return SHENG_PANEL_ERR_ABORTED;
+    }
+    gPanel->state = ShengPanelStateUninited;
+    if (out != PanelPlanDone) return SHENG_PANEL_ERR_ABORTED;
+    gPanel->stats[1] = gPanel->stats[1] + 1;
+    uint8_t packet[4 + 128];
+    int failed = 0;
+    unsigned index = 0;
+    for (unsigned i = 0; i < SHENG_NT36532E_PRE_PPS && !failed; ++i) {
+        if (aborted && aborted(ctx)) return SHENG_PANEL_ERR_ABORTED;
+        const ShengPanelCmd &c = sheng_nt36532e_pre_pps[i];
+        const size_t bytes = sheng_dsi_pack_packet(0, sheng_dsi_data_type(c.len), c.bytes, c.len, 1, packet, sizeof packet);
+        ++index;
+        if (!bytes || send(ctx, packet, static_cast<uint32_t>(bytes))) failed = static_cast<int>(index);
+    }
+    if (!failed) {
+        if (aborted && aborted(ctx)) return SHENG_PANEL_ERR_ABORTED;
+        uint8_t reg91[17], reg92[3];
+        const int rc = sheng_nt36532e_dsc_regs(reg91, reg92);
+        const size_t b91 = rc ? 0 : sheng_dsi_pack_packet(0, SHENG_MIPI_DSI_DCS_LONG_WRITE, reg91, sizeof reg91, 1, packet, sizeof packet);
+        ++index;
+        if (!b91 || send(ctx, packet, static_cast<uint32_t>(b91))) failed = static_cast<int>(index);
+        if (!failed) {
+            if (aborted && aborted(ctx)) return SHENG_PANEL_ERR_ABORTED;
+            const size_t b92 = sheng_dsi_pack_packet(0, SHENG_MIPI_DSI_DCS_LONG_WRITE, reg92, sizeof reg92, 1, packet, sizeof packet);
+            ++index;
+            if (!b92 || send(ctx, packet, static_cast<uint32_t>(b92))) failed = static_cast<int>(index);
+        }
+    }
+    if (!failed) {
+        if (aborted && aborted(ctx)) return SHENG_PANEL_ERR_ABORTED;
+        uint8_t pps[128];
+        const int rc = sheng_nt36532e_pps(pps);
+        gPanel->stats[7] = static_cast<uint32_t>(rc);
+        const size_t bytes = rc ? 0 : sheng_dsi_pack_packet(0, SHENG_MIPI_DSI_PPS, pps, 128, 1, packet, sizeof packet);
+        ++index;
+        if (!bytes || send(ctx, packet, static_cast<uint32_t>(bytes))) failed = static_cast<int>(index);
+    }
+    for (unsigned i = 0; i < SHENG_NT36532E_POST_PPS && !failed; ++i) {
+        if (aborted && aborted(ctx)) return SHENG_PANEL_ERR_ABORTED;
+        const ShengPanelCmd &c = sheng_nt36532e_post_pps[i];
+        const size_t bytes = sheng_dsi_pack_packet(0, sheng_dsi_data_type(c.len), c.bytes, c.len, 1, packet, sizeof packet);
+        ++index;
+        if (!bytes || send(ctx, packet, static_cast<uint32_t>(bytes))) failed = static_cast<int>(index);
+    }
+    // Recheck cancellation after the final packet send before committing Ready or recording failure stats.
+    if (aborted && aborted(ctx)) return SHENG_PANEL_ERR_ABORTED;
+    gPanel->state = sheng_panel_state_after_on(failed ? -failed : 0);
+    if (failed) {
+        gPanel->stats[3] = gPanel->stats[3] + 1;
+        gPanel->stats[4] = static_cast<uint32_t>(failed);
+    } else {
+        gPanel->stats[2] = gPanel->stats[2] + 1;
+    }
+    uint64_t ns = 0;
+    absolutetime_to_nanoseconds(mach_absolute_time() - t0, &ns);
+    gPanel->stats[6] = static_cast<uint32_t>(ns / 1000000ull);
+    return -failed;
+}
+
+extern "C" int sheng_panel_power_on(int (*send)(void *ctx, const uint8_t *packet, uint32_t bytes), void *ctx) {
+    return sheng_panel_power_on_abortable(send, nullptr, ctx);
+}
+
+extern "C" int sheng_panel_power_stats(uint32_t out[8]) {
+    if (!gPanel) return 0;
+    for (unsigned i = 0; i < 8; ++i) out[i] = gPanel->stats[i];
+    return 1;
+}

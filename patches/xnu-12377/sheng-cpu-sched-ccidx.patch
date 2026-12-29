@@ -1,1 +1,145 @@
-ZGlmZiAtLWdpdCBhL29zZm1rL2tlcm4vc2NoZWRfcHJpbS5jIGIvb3NmbWsva2Vybi9zY2hlZF9wcmltLmMKLS0tIGEvb3NmbWsva2Vybi9zY2hlZF9wcmltLmMKKysrIGIvb3NmbWsva2Vybi9zY2hlZF9wcmltLmMKQEAgLTQ1NSwyNyArNDU1LDM3IEBAIHNoZW5nX3RyeV90YWtlb3Zlcl9wcmltZSgKIH0KICNlbmRpZgogCitleHRlcm4gdm9sYXRpbGUgdWludDMyX3Qgc2hlbmdfc2NoZWRfbG93X3Bvd2VyOwordm9sYXRpbGUgdWludDMyX3Qgc2hlbmdfc2NoZWRfbG93X3Bvd2VyID0gMDsKKwogc3RhdGljIGlubGluZSBpbnQKIHNjaGVkX3BpY2tfaWRsZV9jcHUocHJvY2Vzc29yX3NldF90IHBzZXQsIHVpbnQ2NF90IG1hcCwgaW50IGxhc3RfY2hvc2VuLCBib29sIHVzZV9uZXh0LCB0aHJlYWRfdCB0aHJlYWQpCiB7CiAjaWYgX19BTVBfXwogCWlmIChwc2V0LT5wc2V0X3R5cGUgPT0gUFNFVF9BTVBfUCAmJiBzaGVuZ19lZGdlX3ByaW1lX2NwdSA+PSAwICYmIHNoZW5nX2VkZ2VfcHJpbWVfY3B1IDwgNjQpIHsKIAkJY29uc3QgdWludDY0X3QgcHJpbWVfYml0ID0gMVVMTCA8PCBzaGVuZ19lZGdlX3ByaW1lX2NwdTsKIAkJY29uc3QgdWludDMyX3Qgcm9sZSA9IHNoZW5nX3NjaGVkX3RocmVhZF9wcmltZV9yb2xlKHRocmVhZCk7Ci0JCWNvbnN0IGJvb2wgYXZvaWRfcHJpbWUgPSAocm9sZSA9PSAwdSkgfHwgc2hlbmdfcHJpbWVfcmVzZXJ2ZWRfZm9yX3JlbmRlcihwc2V0LCB0aHJlYWQsIHJvbGUpOworCQljb25zdCBib29sIGxvd19wb3dlciA9IF9fYXRvbWljX2xvYWRfbigmc2hlbmdfc2NoZWRfbG93X3Bvd2VyLCBfX0FUT01JQ19SRUxBWEVEKSAhPSAwICYmCisJCSAgICB0aHJlYWQtPnNjaGVkX3ByaSA8PSBCQVNFUFJJX0RFRkFVTFQ7CisJCWNvbnN0IGJvb2wgYXZvaWRfcHJpbWUgPSAocm9sZSA9PSAwdSkgfHwgbG93X3Bvd2VyIHx8IHNoZW5nX3ByaW1lX3Jlc2VydmVkX2Zvcl9yZW5kZXIocHNldCwgdGhyZWFkLCByb2xlKTsKIAkJaWYgKCFhdm9pZF9wcmltZSkgewogCQkJaWYgKChtYXAgJiBwcmltZV9iaXQpICE9IDApIHsKIAkJCQlyZXR1cm4gc2hlbmdfZWRnZV9wcmltZV9jcHU7CiAJCQl9CiAJCX0gZWxzZSBpZiAoKG1hcCAmIH5wcmltZV9iaXQpICE9IDApIHsKIAkJCS8qIEtlZXAgaWRsZSBQcmltZSBYMyBjbGVhciBmb3IgYWN0aXZlIEdQVSByZW5kZXIgKG9yIEZHL2NyaXRpY2FsIHdoZW4gaWRsZSkgd2hlbiBHb2xkIGlzIGlkbGU7CiAJCQkgKiBzdGVlciBXaW5kb3dTZXJ2ZXIgKHJvbGUgPT0gMikgb250byBBNzE1IChjcHUzLTQpIGFoZWFkIG9mIEE3MTAgKGNwdTUpLiAqLwogCQkJbWFwICY9IH5wcmltZV9iaXQ7CiAJCQlpZiAocm9sZSA9PSAydSkgewogCQkJCWNvbnN0IHVpbnQ2NF90IGE3MTVfbWFwID0gbWFwICYgKCgxVUxMIDw8IDMpIHwgKDFVTEwgPDwgNCkpOwogCQkJCWlmIChhNzE1X21hcCAhPSAwKSB7CiAJCQkJCW1hcCA9IGE3MTVfbWFwOwogCQkJCX0KKwkJCX0gZWxzZSBpZiAobG93X3Bvd2VyKSB7CisJCQkJY29uc3QgdWludDY0X3QgYTcxMF9tYXAgPSBtYXAgJiAoKDFVTEwgPDwgNSkgfCAoMVVMTCA8PCA2KSk7CisJCQkJaWYgKGE3MTBfbWFwICE9IDApIHsKKwkJCQkJbWFwID0gYTcxMF9tYXA7CisJCQkJfQogCQkJfQogCQl9CiAJfQpAQCAtNzY3LDYgKzc3Nyw4IEBAIHBzZXRfdHlwZV90b19uYW1lX2NoYXIocHNldF90eXBlX3QgcHNldF90eXBlKTsKIAogI2RlZmluZSBLVFJDIEtEQkdfUkVMRUFTRQogCitleHRlcm4gaW50IHNjaGVkX2F2b2lkX2NwdTA7CisKIF9fc3RhcnR1cF9mdW5jCiBzdGF0aWMgdm9pZAogc2NoZWRfaW5pdCh2b2lkKQpAQCAtODU1LDYgKzg2Nyw3IEBAIHNjaGVkX2luaXQodm9pZCkKIAlpZiAoUEVfcGFyc2VfYm9vdF9hcmduKCJkaXJlY3RfaGFuZG9mZiIsICZkaXJlY3RfaGFuZG9mZiwgc2l6ZW9mKGRpcmVjdF9oYW5kb2ZmKSkpIHsKIAkJYWxsb3dfZGlyZWN0X2hhbmRvZmYgPSBkaXJlY3RfaGFuZG9mZjsKIAl9CisJKHZvaWQpUEVfcGFyc2VfYm9vdF9hcmduKCJzY2hlZF9ydF9hdm9pZF9jcHUwIiwgJnNjaGVkX2F2b2lkX2NwdTAsIHNpemVvZihzY2hlZF9hdm9pZF9jcHUwKSk7CiAKICNpZiBERVZFTE9QTUVOVCB8fCBERUJVRwogCWlmIChQRV9wYXJzZV9ib290X2FyZ24oImVuYWJsZV9za3N0c2N0IiwgJmVuYWJsZV90YXNrX3NldF9jbHVzdGVyX3R5cGUsIHNpemVvZihlbmFibGVfdGFza19zZXRfY2x1c3Rlcl90eXBlKSkpIHsKQEAgLTI0MjgsMTEgKzI0NDEsOCBAQCBzY2hlZF92bV9ncm91cF9tYWludGVuYW5jZSh2b2lkKQogCXNpbXBsZV91bmxvY2soJnNjaGVkX3ZtX2dyb3VwX2xpc3RfbG9jayk7CiB9CiAKLSNpZiBkZWZpbmVkKF9feDg2XzY0X18pCisvKiBzaGVuZzogZGVmYXVsdCBhdm9pZCBjcHUwIGZvciBSVCBzbyBib290IGNvcmUgc3RheXMgY2xlYXIgb2YgUlQgY29udGVudGlvbiAob3ZlcnJpZGFibGUgdmlhIGJvb3QtYXJnL3N5c2N0bCkuICovCiAjZGVmaW5lIFNDSEVEX0FWT0lEX0NQVTAgMQotI2Vsc2UKLSNkZWZpbmUgU0NIRURfQVZPSURfQ1BVMCAwCi0jZW5kaWYKIAogaW50IHNjaGVkX2F2b2lkX2NwdTAgPSBTQ0hFRF9BVk9JRF9DUFUwOwogaW50IHNjaGVkX2JhY2t1cF9jcHVfdGltZW91dF9jb3VudCA9IDU7IC8qIFRoZSBtYXhpbXVtIG51bWJlciBvZiAxMHVzIGRlbGF5cyB0byB3YWl0IGJlZm9yZSB1c2luZyBhIGJhY2t1cCBjcHUgKi8KQEAgLTk5MDQsMTEgKzk5MTQsOSBAQCBib29sCiBwcm9jZXNzb3JfaXNfZmFzdF90cmFja19jYW5kaWRhdGVfZm9yX3JlYWx0aW1lX3RocmVhZChwcm9jZXNzb3Jfc2V0X3QgcHNldCwgcHJvY2Vzc29yX3QgcHJvY2Vzc29yKQogewogCWludCBjcHVpZCA9IHByb2Nlc3Nvci0+Y3B1X2lkOwotI2lmIGRlZmluZWQoX194ODZfNjRfXykKIAlpZiAoc2NoZWRfYXZvaWRfY3B1MCAmJiAoY3B1aWQgPT0gMCkpIHsKIAkJcmV0dXJuIGZhbHNlOwogCX0KLSNlbmRpZgogCiAJY3B1bWFwX3QgZmFzdHRyYWNrX21hcCA9IHBzZXRfYXZhaWxhYmxlX2NwdW1hcChwc2V0KSAmIH5wc2V0LT5wZW5kaW5nX0FTVF9VUkdFTlRfY3B1X21hc2sgJiB+cHNldC0+cmVhbHRpbWVfbWFwOwogCmRpZmYgLS1naXQgYS9vc2Ztay9rZXJuL3NjaGVkX3J0LmMgYi9vc2Ztay9rZXJuL3NjaGVkX3J0LmMKLS0tIGEvb3NmbWsva2Vybi9zY2hlZF9ydC5jCisrKyBiL29zZm1rL2tlcm4vc2NoZWRfcnQuYwpAQCAtMTA3Myw2ICsxMDczLDI1IEBAIHNraXBfc2Vjb25kYXJpZXM6CiAJcmV0dXJuIFBST0NFU1NPUl9OVUxMOwogfQogI2Vsc2UgLyogIUNPTkZJR19TQ0hFRF9TTVQqLworZXh0ZXJuIGludCBzY2hlZF9hdm9pZF9jcHUwOworCisjaWYgX19BTVBfXworc3RhdGljIGlubGluZSBpbnQKK3NoZW5nX3J0X3BpY2tfcF9jcHUoY3B1bWFwX3QgbWFwKQoreworCWlmIChtYXAgPT0gMCkgeworCQlyZXR1cm4gLTE7CisJfQorCWlmIChiaXRfdGVzdChtYXAsIDcpKSB7CisJCXJldHVybiA3OworCX0KKwlpZiAoKG1hcCAmIDB4MThVTEwpICE9IDApIHsKKwkJcmV0dXJuIGxzYl9maXJzdChtYXAgJiAweDE4VUxMKTsKKwl9CisJcmV0dXJuIGxzYl9maXJzdChtYXApOworfQorI2VuZGlmIC8qIF9fQU1QX18gKi8KKwogLyogcHNldCBpcyBsb2NrZWQgKi8KIHByb2Nlc3Nvcl90CiBwc2V0X2Nob29zZV9wcm9jZXNzb3JfZm9yX3JlYWx0aW1lX3RocmVhZChwcm9jZXNzb3Jfc2V0X3QgcHNldCwgcHJvY2Vzc29yX3Qgc2tpcF9wcm9jZXNzb3IsIGJvb2wgc2tpcF9zcGlsbHMpCkBAIC0xMDg0LDggKzExMDMsMTUgQEAgcHNldF9jaG9vc2VfcHJvY2Vzc29yX2Zvcl9yZWFsdGltZV90aHJlYWQocHJvY2Vzc29yX3NldF90IHBzZXQsIHByb2Nlc3Nvcl90IHNraXAKIAlpZiAoc2tpcF9zcGlsbHMpIHsKIAkJY3B1X21hcCAmPSB+cHNldC0+cnRfcGVuZGluZ19zcGlsbF9jcHVfbWFzazsKIAl9CisJaWYgKHNjaGVkX2F2b2lkX2NwdTAgJiYgYml0X3Rlc3QoY3B1X21hcCwgMCkgJiYgKGNwdV9tYXAgJiB+MVVMTCkgIT0gMCkgeworCQliaXRfY2xlYXIoY3B1X21hcCwgMCk7CisJfQogCisjaWYgX19BTVBfXworCWludCByb3RpZCA9IChwc2V0LT5wc2V0X3R5cGUgPT0gUFNFVF9BTVBfUCkgPyBzaGVuZ19ydF9waWNrX3BfY3B1KGNwdV9tYXApIDogbHNiX2ZpcnN0KGNwdV9tYXApOworI2Vsc2UKIAlpbnQgcm90aWQgPSBsc2JfZmlyc3QoY3B1X21hcCk7CisjZW5kaWYKIAlpZiAocm90aWQgPj0gMCkgewogCQlyZXR1cm4gcHJvY2Vzc29yX2FycmF5W3JvdGlkXTsKIAl9CkBAIC0xMDk5LDggKzExMjUsMTUgQEAgcHNldF9jaG9vc2VfcHJvY2Vzc29yX2Zvcl9yZWFsdGltZV90aHJlYWQocHJvY2Vzc29yX3NldF90IHBzZXQsIHByb2Nlc3Nvcl90IHNraXAKIAljcHVtYXBfdCBub25fcmVhbHRpbWVfbWFwID0gcHNldF9hdmFpbGFibGVfY3B1bWFwKHBzZXQpICYgfnBzZXQtPnJlYWx0aW1lX21hcDsKIAlpZiAoYml0X2NvdW50KG5vbl9yZWFsdGltZV9tYXApID4gcnRfcnVucV9jb3VudChwc2V0KSkgewogCQljcHVfbWFwID0gbm9uX3JlYWx0aW1lX21hcDsKKwkJaWYgKHNjaGVkX2F2b2lkX2NwdTAgJiYgYml0X3Rlc3QoY3B1X21hcCwgMCkgJiYgKGNwdV9tYXAgJiB+MVVMTCkgIT0gMCkgeworCQkJYml0X2NsZWFyKGNwdV9tYXAsIDApOworCQl9CiAJCWFzc2VydChjcHVfbWFwICE9IDApOworI2lmIF9fQU1QX18KKwkJaW50IGNwdWlkID0gKHBzZXQtPnBzZXRfdHlwZSA9PSBQU0VUX0FNUF9QKSA/IHNoZW5nX3J0X3BpY2tfcF9jcHUoY3B1X21hcCkgOiBiaXRfZmlyc3QoY3B1X21hcCk7CisjZWxzZQogCQlpbnQgY3B1aWQgPSBiaXRfZmlyc3QoY3B1X21hcCk7CisjZW5kaWYKIAkJYXNzZXJ0KGNwdWlkID49IDApOwogCQlyZXR1cm4gcHJvY2Vzc29yX2FycmF5W2NwdWlkXTsKIAl9Cg==
+diff --git a/osfmk/kern/sched_prim.c b/osfmk/kern/sched_prim.c
+--- a/osfmk/kern/sched_prim.c
++++ b/osfmk/kern/sched_prim.c
+@@ -455,27 +455,37 @@ sheng_try_takeover_prime(
+ }
+ #endif
+ 
++extern volatile uint32_t sheng_sched_low_power;
++volatile uint32_t sheng_sched_low_power = 0;
++
+ static inline int
+ sched_pick_idle_cpu(processor_set_t pset, uint64_t map, int last_chosen, bool use_next, thread_t thread)
+ {
+ #if __AMP__
+ 	if (pset->pset_type == PSET_AMP_P && sheng_edge_prime_cpu >= 0 && sheng_edge_prime_cpu < 64) {
+ 		const uint64_t prime_bit = 1ULL << sheng_edge_prime_cpu;
+ 		const uint32_t role = sheng_sched_thread_prime_role(thread);
+-		const bool avoid_prime = (role == 0u) || sheng_prime_reserved_for_render(pset, thread, role);
++		const bool low_power = __atomic_load_n(&sheng_sched_low_power, __ATOMIC_RELAXED) != 0 &&
++		    thread->sched_pri <= BASEPRI_DEFAULT;
++		const bool avoid_prime = (role == 0u) || low_power || sheng_prime_reserved_for_render(pset, thread, role);
+ 		if (!avoid_prime) {
+ 			if ((map & prime_bit) != 0) {
+ 				return sheng_edge_prime_cpu;
+ 			}
+ 		} else if ((map & ~prime_bit) != 0) {
+ 			/* Keep idle Prime X3 clear for active GPU render (or FG/critical when idle) when Gold is idle;
+ 			 * steer WindowServer (role == 2) onto A715 (cpu3-4) ahead of A710 (cpu5). */
+ 			map &= ~prime_bit;
+ 			if (role == 2u) {
+ 				const uint64_t a715_map = map & ((1ULL << 3) | (1ULL << 4));
+ 				if (a715_map != 0) {
+ 					map = a715_map;
+ 				}
++			} else if (low_power) {
++				const uint64_t a710_map = map & ((1ULL << 5) | (1ULL << 6));
++				if (a710_map != 0) {
++					map = a710_map;
++				}
+ 			}
+ 		}
+ 	}
+@@ -767,6 +777,8 @@ pset_type_to_name_char(pset_type_t pset_type);
+ 
+ #define KTRC KDBG_RELEASE
+ 
++extern int sched_avoid_cpu0;
++
+ __startup_func
+ static void
+ sched_init(void)
+@@ -855,6 +867,7 @@ sched_init(void)
+ 	if (PE_parse_boot_argn("direct_handoff", &direct_handoff, sizeof(direct_handoff))) {
+ 		allow_direct_handoff = direct_handoff;
+ 	}
++	(void)PE_parse_boot_argn("sched_rt_avoid_cpu0", &sched_avoid_cpu0, sizeof(sched_avoid_cpu0));
+ 
+ #if DEVELOPMENT || DEBUG
+ 	if (PE_parse_boot_argn("enable_skstsct", &enable_task_set_cluster_type, sizeof(enable_task_set_cluster_type))) {
+@@ -2428,11 +2441,8 @@ sched_vm_group_maintenance(void)
+ 	simple_unlock(&sched_vm_group_list_lock);
+ }
+ 
+-#if defined(__x86_64__)
++/* sheng: default avoid cpu0 for RT so boot core stays clear of RT contention (overridable via boot-arg/sysctl). */
+ #define SCHED_AVOID_CPU0 1
+-#else
+-#define SCHED_AVOID_CPU0 0
+-#endif
+ 
+ int sched_avoid_cpu0 = SCHED_AVOID_CPU0;
+ int sched_backup_cpu_timeout_count = 5; /* The maximum number of 10us delays to wait before using a backup cpu */
+@@ -9904,11 +9914,9 @@ bool
+ processor_is_fast_track_candidate_for_realtime_thread(processor_set_t pset, processor_t processor)
+ {
+ 	int cpuid = processor->cpu_id;
+-#if defined(__x86_64__)
+ 	if (sched_avoid_cpu0 && (cpuid == 0)) {
+ 		return false;
+ 	}
+-#endif
+ 
+ 	cpumap_t fasttrack_map = pset_available_cpumap(pset) & ~pset->pending_AST_URGENT_cpu_mask & ~pset->realtime_map;
+ 
+diff --git a/osfmk/kern/sched_rt.c b/osfmk/kern/sched_rt.c
+--- a/osfmk/kern/sched_rt.c
++++ b/osfmk/kern/sched_rt.c
+@@ -1073,6 +1073,25 @@ skip_secondaries:
+ 	return PROCESSOR_NULL;
+ }
+ #else /* !CONFIG_SCHED_SMT*/
++extern int sched_avoid_cpu0;
++
++#if __AMP__
++static inline int
++sheng_rt_pick_p_cpu(cpumap_t map)
++{
++	if (map == 0) {
++		return -1;
++	}
++	if (bit_test(map, 7)) {
++		return 7;
++	}
++	if ((map & 0x18ULL) != 0) {
++		return lsb_first(map & 0x18ULL);
++	}
++	return lsb_first(map);
++}
++#endif /* __AMP__ */
++
+ /* pset is locked */
+ processor_t
+ pset_choose_processor_for_realtime_thread(processor_set_t pset, processor_t skip_processor, bool skip_spills)
+@@ -1084,8 +1103,15 @@ pset_choose_processor_for_realtime_thread(processor_set_t pset, processor_t skip
+ 	if (skip_spills) {
+ 		cpu_map &= ~pset->rt_pending_spill_cpu_mask;
+ 	}
++	if (sched_avoid_cpu0 && bit_test(cpu_map, 0) && (cpu_map & ~1ULL) != 0) {
++		bit_clear(cpu_map, 0);
++	}
+ 
++#if __AMP__
++	int rotid = (pset->pset_type == PSET_AMP_P) ? sheng_rt_pick_p_cpu(cpu_map) : lsb_first(cpu_map);
++#else
+ 	int rotid = lsb_first(cpu_map);
++#endif
+ 	if (rotid >= 0) {
+ 		return processor_array[rotid];
+ 	}
+@@ -1099,8 +1125,15 @@ pset_choose_processor_for_realtime_thread(processor_set_t pset, processor_t skip
+ 	cpumap_t non_realtime_map = pset_available_cpumap(pset) & ~pset->realtime_map;
+ 	if (bit_count(non_realtime_map) > rt_runq_count(pset)) {
+ 		cpu_map = non_realtime_map;
++		if (sched_avoid_cpu0 && bit_test(cpu_map, 0) && (cpu_map & ~1ULL) != 0) {
++			bit_clear(cpu_map, 0);
++		}
+ 		assert(cpu_map != 0);
++#if __AMP__
++		int cpuid = (pset->pset_type == PSET_AMP_P) ? sheng_rt_pick_p_cpu(cpu_map) : bit_first(cpu_map);
++#else
+ 		int cpuid = bit_first(cpu_map);
++#endif
+ 		assert(cpuid >= 0);
+ 		return processor_array[cpuid];
+ 	}

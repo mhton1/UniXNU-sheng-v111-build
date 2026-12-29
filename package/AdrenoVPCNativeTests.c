@@ -1,1 +1,17 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVCAqLwojaWZkZWYgTkRFQlVHCiNlcnJvciBOYXRpdmUgVlBDIGNvbnRyb2xzIHJlcXVpcmUgYWN0aXZlIGFzc2VydGlvbnMKI2VuZGlmCiNpZm5kZWYgTUVTQV9SRUZFUkVOQ0UKI2Vycm9yIE5hdGl2ZSBWUEMgY29udHJvbHMgcmVxdWlyZSB0aGUgYWN0dWFsIHByaW1hcnkgcmVmZXJlbmNlIGhlbHBlcnMKI2VuZGlmCmludCBhZHJlbm9fdnBjX3Rlc3RfZW50cnkodm9pZCk7CiNkZWZpbmUgbWFpbiBhZHJlbm9fdnBjX3Rlc3RfZW50cnkKI2luY2x1ZGUgIi4uL0FkcmVub1BNNC90ZXN0X3ZwYy5jIgojdW5kZWYgbWFpbgojaW5jbHVkZSA8dW5pc3RkLmg+CmludCBtYWluKHZvaWQpIHsKICAgIGlmKGdldHBpZCgpIT0xIHx8IGdldHBhZ2VzaXplKCkhPTQwOTYgfHwgc3lzY29uZihfU0NfUEFHRVNJWkUpIT00MDk2KSBfZXhpdCg2MSk7CiAgICBpZihhZHJlbm9fdnBjX3Rlc3RfZW50cnkoKSB8fCBwb3NpdGl2ZXMhPTE2NTk3IHx8IHJlZnVzYWxzIT0zNikgX2V4aXQoOTQpOwogICAgX2V4aXQoOTMpOwp9Cg==
+/* SPDX-License-Identifier: MIT */
+#ifdef NDEBUG
+#error Native VPC controls require active assertions
+#endif
+#ifndef MESA_REFERENCE
+#error Native VPC controls require the actual primary reference helpers
+#endif
+int adreno_vpc_test_entry(void);
+#define main adreno_vpc_test_entry
+#include "../AdrenoPM4/test_vpc.c"
+#undef main
+#include <unistd.h>
+int main(void) {
+    if(getpid()!=1 || getpagesize()!=4096 || sysconf(_SC_PAGESIZE)!=4096) _exit(61);
+    if(adreno_vpc_test_entry() || positives!=16597 || refusals!=36) _exit(94);
+    _exit(93);
+}

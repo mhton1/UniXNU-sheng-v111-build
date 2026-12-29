@@ -1,1 +1,80 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KLyogVEZUUC1vdmVyLVFSVFIgKHN2YyA0MDk2KSBiaW5kaW5nIGZvciBTTTg1NTAgQURTUCBzZW5zb3JfcGQgcmVtb3RlIGZpbGVzeXN0ZW0uCiAqIFdpcmVkIGJ5IFNoZW5nUXJ0ci5jIG9ubHkgd2hlbiBib290LWFyZyBhbHMhPTAuICovCiNpbmNsdWRlIDxzdGRkZWYuaD4KI2luY2x1ZGUgIlFjb21UZnRwUXJ0ci5oIgoKZXh0ZXJuIGludCAgc2hlbmdfcXJ0cl9yZWdpc3Rlcl9wb3J0KHVpbnQzMl90IHNlcnZpY2UsIHVpbnQzMl90IGluc3RhbmNlLCB1aW50MzJfdCBwb3J0LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgUWNvbVFydHJSZWNlaXZlIHJlY2VpdmUsIHZvaWQgKmNvbnRleHQpIF9fYXR0cmlidXRlX18oKHdlYWtfaW1wb3J0KSk7CmV4dGVybiB2b2lkIHNoZW5nX3FydHJfc2V0X2RhdGFfaG9vayhRY29tUXJ0clJlY2VpdmUgaG9vaywgdm9pZCAqY29udGV4dCkgX19hdHRyaWJ1dGVfXygod2Vha19pbXBvcnQpKTsKZXh0ZXJuIFFjb21RcnRyICpzaGVuZ19xcnRyX2hhbmRsZSh2b2lkKSBfX2F0dHJpYnV0ZV9fKCh3ZWFrX2ltcG9ydCkpOwoKZXh0ZXJuIGludCAgc2hlbmdfc25zX2hvc3RfcmVhZChjb25zdCBjaGFyICpwYXRoLCB1aW50OF90ICoqb3V0X2J1ZiwgdWludDMyX3QgKm91dF9sZW4pIF9fYXR0cmlidXRlX18oKHdlYWtfaW1wb3J0KSk7CmV4dGVybiBpbnQgIHNoZW5nX3Nuc19ob3N0X3dyaXRlKGNvbnN0IGNoYXIgKnBhdGgsIGNvbnN0IHVpbnQ4X3QgKmJ1ZiwgdWludDMyX3QgbGVuKSBfX2F0dHJpYnV0ZV9fKCh3ZWFrX2ltcG9ydCkpOwpleHRlcm4gdm9pZCBzaGVuZ19zbnNfaG9zdF9mcmVlKHVpbnQ4X3QgKmJ1ZikgX19hdHRyaWJ1dGVfXygod2Vha19pbXBvcnQpKTsKCnZvbGF0aWxlIGludDMyX3QgbmF0aXZlX3RmdHBfc3RhdHNbOF07IC8qIFswXWF0dGFjaGVkLCBbMV1ycnEsIFsyXXdycSwgWzNdc2VydmVkLCBbNF1lbm9lbnQsIFs1XXJ4X3BrdHMgKi8KCnN0YXRpYyBRY29tVGZ0cFNlcnZlciBnVGZ0cDsKCnN0YXRpYyBpbnQgdGZ0cF9yZWFkX2NiKHZvaWQgKmN0eCwgY29uc3QgY2hhciAqcmVxX3BhdGgsIHVpbnQ4X3QgKipvdXRfYnVmLCB1aW50MzJfdCAqb3V0X2xlbikKewogICAgKHZvaWQpY3R4OwogICAgaWYgKCEmc2hlbmdfc25zX2hvc3RfcmVhZCkgcmV0dXJuIC0xOwogICAgcmV0dXJuIHNoZW5nX3Nuc19ob3N0X3JlYWQocmVxX3BhdGgsIG91dF9idWYsIG91dF9sZW4pOwp9CgpzdGF0aWMgaW50IHRmdHBfd3JpdGVfY2Iodm9pZCAqY3R4LCBjb25zdCBjaGFyICpyZXFfcGF0aCwgY29uc3QgdWludDhfdCAqYnVmLCB1aW50MzJfdCBsZW4pCnsKICAgICh2b2lkKWN0eDsKICAgIGlmICghJnNoZW5nX3Nuc19ob3N0X3dyaXRlKSByZXR1cm4gLTE7CiAgICByZXR1cm4gc2hlbmdfc25zX2hvc3Rfd3JpdGUocmVxX3BhdGgsIGJ1ZiwgbGVuKTsKfQoKc3RhdGljIHZvaWQgdGZ0cF9mcmVlX2NiKHZvaWQgKmN0eCwgdWludDhfdCAqYnVmKQp7CiAgICAodm9pZCljdHg7CiAgICBpZiAoJnNoZW5nX3Nuc19ob3N0X2ZyZWUpIHNoZW5nX3Nuc19ob3N0X2ZyZWUoYnVmKTsKfQoKc3RhdGljIHZvaWQgdGZ0cF9zeW5jX3N0YXRzKHZvaWQpCnsKICAgIG5hdGl2ZV90ZnRwX3N0YXRzWzFdID0gKGludDMyX3QpZ1RmdHAucnJxX2NvdW50OwogICAgbmF0aXZlX3RmdHBfc3RhdHNbMl0gPSAoaW50MzJfdClnVGZ0cC53cnFfY291bnQ7CiAgICBuYXRpdmVfdGZ0cF9zdGF0c1szXSA9IChpbnQzMl90KWdUZnRwLnNlcnZlZF9jb3VudDsKICAgIG5hdGl2ZV90ZnRwX3N0YXRzWzRdID0gKGludDMyX3QpZ1RmdHAuZW5vZW50X2NvdW50Owp9CgpzdGF0aWMgdm9pZCB0ZnRwX3J4KHZvaWQgKmN0eCwgUWNvbVFydHIgKnEsIHVpbnQzMl90IHBvcnQsIHVpbnQzMl90IG5vZGUsIHVpbnQzMl90IGZyb21fcG9ydCwKICAgICAgICAgICAgICAgICAgICBjb25zdCB1aW50OF90ICpkYXRhLCB1aW50MzJfdCBsZW5ndGgpCnsKICAgICh2b2lkKWN0eDsKICAgICh2b2lkKXE7CiAgICBpZiAoKHBvcnQgPj0gUUNPTV9URlRQX0xJU1RFTl9QT1JUMCAmJiBwb3J0IDwgUUNPTV9URlRQX1BPUlRfTUlOKSB8fAogICAgICAgIChwb3J0ID49IFFDT01fVEZUUF9QT1JUX01JTiAmJiBwb3J0IDw9IFFDT01fVEZUUF9QT1JUX01BWCkpIHsKICAgICAgICBuYXRpdmVfdGZ0cF9zdGF0c1s1XSsrOwogICAgICAgIHFjb21fdGZ0cF9vbl9wYWNrZXQoJmdUZnRwLCBwb3J0LCBub2RlLCBmcm9tX3BvcnQsIGRhdGEsIGxlbmd0aCk7CiAgICAgICAgdGZ0cF9zeW5jX3N0YXRzKCk7CiAgICB9Cn0KCnZvaWQgc2hlbmdfdGZ0cF9hdHRhY2godm9pZCkKewogICAgaWYgKCEmc2hlbmdfcXJ0cl9oYW5kbGUgfHwgISZzaGVuZ19xcnRyX3JlZ2lzdGVyX3BvcnQpIHJldHVybjsKICAgIFFjb21RcnRyICpxID0gc2hlbmdfcXJ0cl9oYW5kbGUoKTsKICAgIGlmICghcSkgcmV0dXJuOwoKICAgIHFjb21fdGZ0cF9pbml0KCZnVGZ0cCwgcSwgdGZ0cF9yZWFkX2NiLCB0ZnRwX2ZyZWVfY2IsIE5VTEwsIE5VTEwpOwogICAgcWNvbV90ZnRwX3NldF93cml0ZV9jYigmZ1RmdHAsIHRmdHBfd3JpdGVfY2IpOwoKICAgIC8qIE1hdGNoIGxpYnFydHIgKGluc3RhbmNlIDw8IDgpIHwgdmVyc2lvbj0xIGVuY29kaW5nIHBsdXMgcmF3IGluc3RhbmNlcyAwIGFuZCAyLiAqLwogICAgKHZvaWQpc2hlbmdfcXJ0cl9yZWdpc3Rlcl9wb3J0KFFDT01fVEZUUF9TVkNfSUQsIDB4MDAwMXUsIFFDT01fVEZUUF9MSVNURU5fUE9SVDAsIHRmdHBfcngsIE5VTEwpOwogICAgKHZvaWQpc2hlbmdfcXJ0cl9yZWdpc3Rlcl9wb3J0KFFDT01fVEZUUF9TVkNfSUQsIDB4MDEwMXUsIFFDT01fVEZUUF9MSVNURU5fUE9SVDEsIHRmdHBfcngsIE5VTEwpOwogICAgKHZvaWQpc2hlbmdfcXJ0cl9yZWdpc3Rlcl9wb3J0KFFDT01fVEZUUF9TVkNfSUQsIDB4MDIwMXUsIFFDT01fVEZUUF9MSVNURU5fUE9SVDIsIHRmdHBfcngsIE5VTEwpOwogICAgKHZvaWQpc2hlbmdfcXJ0cl9yZWdpc3Rlcl9wb3J0KFFDT01fVEZUUF9TVkNfSUQsIDB4MDMwMXUsIFFDT01fVEZUUF9MSVNURU5fUE9SVDMsIHRmdHBfcngsIE5VTEwpOwogICAgKHZvaWQpc2hlbmdfcXJ0cl9yZWdpc3Rlcl9wb3J0KFFDT01fVEZUUF9TVkNfSUQsIDB4MDAwMHUsIFFDT01fVEZUUF9MSVNURU5fUE9SVDAgKyAxdSwgdGZ0cF9yeCwgTlVMTCk7CiAgICAodm9pZClzaGVuZ19xcnRyX3JlZ2lzdGVyX3BvcnQoUUNPTV9URlRQX1NWQ19JRCwgMHgwMDAydSwgUUNPTV9URlRQX0xJU1RFTl9QT1JUMiArIDF1LCB0ZnRwX3J4LCBOVUxMKTsKCiAgICBpZiAoJnNoZW5nX3FydHJfc2V0X2RhdGFfaG9vaykgc2hlbmdfcXJ0cl9zZXRfZGF0YV9ob29rKHRmdHBfcngsIE5VTEwpOwogICAgbmF0aXZlX3RmdHBfc3RhdHNbMF0gPSAxOwp9Cg==
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+/* TFTP-over-QRTR (svc 4096) binding for SM8550 ADSP sensor_pd remote filesystem.
+ * Wired by ShengQrtr.c only when boot-arg als!=0. */
+#include <stddef.h>
+#include "QcomTftpQrtr.h"
+
+extern int  sheng_qrtr_register_port(uint32_t service, uint32_t instance, uint32_t port,
+                                     QcomQrtrReceive receive, void *context) __attribute__((weak_import));
+extern void sheng_qrtr_set_data_hook(QcomQrtrReceive hook, void *context) __attribute__((weak_import));
+extern QcomQrtr *sheng_qrtr_handle(void) __attribute__((weak_import));
+
+extern int  sheng_sns_host_read(const char *path, uint8_t **out_buf, uint32_t *out_len) __attribute__((weak_import));
+extern int  sheng_sns_host_write(const char *path, const uint8_t *buf, uint32_t len) __attribute__((weak_import));
+extern void sheng_sns_host_free(uint8_t *buf) __attribute__((weak_import));
+
+volatile int32_t native_tftp_stats[8]; /* [0]attached, [1]rrq, [2]wrq, [3]served, [4]enoent, [5]rx_pkts */
+
+static QcomTftpServer gTftp;
+
+static int tftp_read_cb(void *ctx, const char *req_path, uint8_t **out_buf, uint32_t *out_len)
+{
+    (void)ctx;
+    if (!&sheng_sns_host_read) return -1;
+    return sheng_sns_host_read(req_path, out_buf, out_len);
+}
+
+static int tftp_write_cb(void *ctx, const char *req_path, const uint8_t *buf, uint32_t len)
+{
+    (void)ctx;
+    if (!&sheng_sns_host_write) return -1;
+    return sheng_sns_host_write(req_path, buf, len);
+}
+
+static void tftp_free_cb(void *ctx, uint8_t *buf)
+{
+    (void)ctx;
+    if (&sheng_sns_host_free) sheng_sns_host_free(buf);
+}
+
+static void tftp_sync_stats(void)
+{
+    native_tftp_stats[1] = (int32_t)gTftp.rrq_count;
+    native_tftp_stats[2] = (int32_t)gTftp.wrq_count;
+    native_tftp_stats[3] = (int32_t)gTftp.served_count;
+    native_tftp_stats[4] = (int32_t)gTftp.enoent_count;
+}
+
+static void tftp_rx(void *ctx, QcomQrtr *q, uint32_t port, uint32_t node, uint32_t from_port,
+                    const uint8_t *data, uint32_t length)
+{
+    (void)ctx;
+    (void)q;
+    if ((port >= QCOM_TFTP_LISTEN_PORT0 && port < QCOM_TFTP_PORT_MIN) ||
+        (port >= QCOM_TFTP_PORT_MIN && port <= QCOM_TFTP_PORT_MAX)) {
+        native_tftp_stats[5]++;
+        qcom_tftp_on_packet(&gTftp, port, node, from_port, data, length);
+        tftp_sync_stats();
+    }
+}
+
+void sheng_tftp_attach(void)
+{
+    if (!&sheng_qrtr_handle || !&sheng_qrtr_register_port) return;
+    QcomQrtr *q = sheng_qrtr_handle();
+    if (!q) return;
+
+    qcom_tftp_init(&gTftp, q, tftp_read_cb, tftp_free_cb, NULL, NULL);
+    qcom_tftp_set_write_cb(&gTftp, tftp_write_cb);
+
+    /* Match libqrtr (instance << 8) | version=1 encoding plus raw instances 0 and 2. */
+    (void)sheng_qrtr_register_port(QCOM_TFTP_SVC_ID, 0x0001u, QCOM_TFTP_LISTEN_PORT0, tftp_rx, NULL);
+    (void)sheng_qrtr_register_port(QCOM_TFTP_SVC_ID, 0x0101u, QCOM_TFTP_LISTEN_PORT1, tftp_rx, NULL);
+    (void)sheng_qrtr_register_port(QCOM_TFTP_SVC_ID, 0x0201u, QCOM_TFTP_LISTEN_PORT2, tftp_rx, NULL);
+    (void)sheng_qrtr_register_port(QCOM_TFTP_SVC_ID, 0x0301u, QCOM_TFTP_LISTEN_PORT3, tftp_rx, NULL);
+    (void)sheng_qrtr_register_port(QCOM_TFTP_SVC_ID, 0x0000u, QCOM_TFTP_LISTEN_PORT0 + 1u, tftp_rx, NULL);
+    (void)sheng_qrtr_register_port(QCOM_TFTP_SVC_ID, 0x0002u, QCOM_TFTP_LISTEN_PORT2 + 1u, tftp_rx, NULL);
+
+    if (&sheng_qrtr_set_data_hook) sheng_qrtr_set_data_hook(tftp_rx, NULL);
+    native_tftp_stats[0] = 1;
+}

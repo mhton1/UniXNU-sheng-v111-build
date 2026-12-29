@@ -1,1 +1,27 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gV2hldGhlciB0aGUgdG91Y2ggY29udHJvbGxlciBzdGlsbCBzY2FucyBhZnRlciBhIGRpc3BsYXkgd2FrZSAoVG91Y2hQcm9iZS5jcHApLiBUaGUgcGFuZWwgY3V0cyB0aGUgY29udHJvbGxlcidzIHN1cHBseSBpbiBzdGFuZGJ5LCBzbyBpdHMKLy8gZXZlbnQgYnVmZmVyIGNhbiBob2xkIGEgdmFsaWQgaGVhZGVyIG9mIGEgc2NhbiB0aGF0IG5vIGxvbmdlciBydW5zLiBPbmx5IGEgZnJhbWUgY291bnRlciB0aGF0IG1vdmVzIGJldHdlZW4gdHdvIHBlZWtzIHNob3dzIGEgcnVubmluZyBzY2FuLgovLyBUaGUgdGhyZWFkJ3MgbGFzdCBwcm9jZXNzZWQgY291bnRlciBpcyBubyBldmlkZW5jZTogdGhlIHBhbmVsLW9uIG5vdGlmaWNhdGlvbiByZWJ1aWxkcyB0aGUgcmVmZXJlbmNlIGZpcnN0IGFuZCBjbGVhcnMgaXQuIEEgY29udHJvbGxlciB0aGF0Ci8vIGlzIGp1ZGdlZCBzdG9wcGVkIGdldHMgaXRzIGZpcm13YXJlIGFnYWluLCB3aGljaCBpcyBzYWZlIGZvciBvbmUgdGhhdCB3YXMgb25seSBpZGxlLiBIb3N0LXRlc3RlZCBieSB0ZXN0cy90b3VjaF93YWtlX2hvc3QuYy4KI2lmbmRlZiBTSEVOR19UT1VDSF9XQUtFX0gKI2RlZmluZSBTSEVOR19UT1VDSF9XQUtFX0gKI2luY2x1ZGUgPHN0ZGludC5oPgojaWZuZGVmIF9fY3BsdXNwbHVzCiNpbmNsdWRlIDxzdGRib29sLmg+CiNlbmRpZgovLyBBIHNjYW4gdGFrZXMgOC4zIG1zIGF0IDEyMCBIejogdHdvIGdhcHMgb2YgMTAgbXMgY292ZXIgYXQgbGVhc3QgdHdvIG9mIHRoZW0uCiNkZWZpbmUgVE9VQ0hfV0FLRV9QRUVLUyAzdQojZGVmaW5lIFRPVUNIX1dBS0VfUEVFS19NUyAxMHUKc3RydWN0IHRvdWNoX3dha2VfcGVlayB7Ym9vbCB2YWxpZDsgdW5zaWduZWQgY291bnRlcjt9OwpzdGF0aWMgaW5saW5lIGJvb2wgdG91Y2hfd2FrZV9zY2FuX2xpdmUoYm9vbCBmaXJtd2FyZV9vaywgY29uc3Qgc3RydWN0IHRvdWNoX3dha2VfcGVlayAqcGVla3MsIHVuc2lnbmVkIGNvdW50KQp7CiAgICBpZiAoIWZpcm13YXJlX29rKSByZXR1cm4gZmFsc2U7CiAgICBjb25zdCBzdHJ1Y3QgdG91Y2hfd2FrZV9wZWVrICpmaXJzdCA9IDA7CiAgICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwgY291bnQ7ICsraSkgewogICAgICAgIGlmICghcGVla3NbaV0udmFsaWQpIGNvbnRpbnVlOwogICAgICAgIGlmICghZmlyc3QpIGZpcnN0ID0gJnBlZWtzW2ldOwogICAgICAgIGVsc2UgaWYgKHBlZWtzW2ldLmNvdW50ZXIgIT0gZmlyc3QtPmNvdW50ZXIpIHJldHVybiB0cnVlOwogICAgfQogICAgcmV0dXJuIGZhbHNlOwp9CiNlbmRpZgo=
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Whether the touch controller still scans after a display wake (TouchProbe.cpp). The panel cuts the controller's supply in standby, so its
+// event buffer can hold a valid header of a scan that no longer runs. Only a frame counter that moves between two peeks shows a running scan.
+// The thread's last processed counter is no evidence: the panel-on notification rebuilds the reference first and clears it. A controller that
+// is judged stopped gets its firmware again, which is safe for one that was only idle. Host-tested by tests/touch_wake_host.c.
+#ifndef SHENG_TOUCH_WAKE_H
+#define SHENG_TOUCH_WAKE_H
+#include <stdint.h>
+#ifndef __cplusplus
+#include <stdbool.h>
+#endif
+// A scan takes 8.3 ms at 120 Hz: two gaps of 10 ms cover at least two of them.
+#define TOUCH_WAKE_PEEKS 3u
+#define TOUCH_WAKE_PEEK_MS 10u
+struct touch_wake_peek {bool valid; unsigned counter;};
+static inline bool touch_wake_scan_live(bool firmware_ok, const struct touch_wake_peek *peeks, unsigned count)
+{
+    if (!firmware_ok) return false;
+    const struct touch_wake_peek *first = 0;
+    for (unsigned i = 0; i < count; ++i) {
+        if (!peeks[i].valid) continue;
+        if (!first) first = &peeks[i];
+        else if (peeks[i].counter != first->counter) return true;
+    }
+    return false;
+}
+#endif

@@ -1,1 +1,101 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJTaGFyZWQgaW1tdXRhYmxlLWlucHV0LCBvcmlnaW5hbC1zaWduaW5nL3Jvb3QgYW5kIG5hdGl2ZS1DUFU0SyBvYnNlcnZhdGlvbiBjaGVja3MuCgpPd24gb2ZmbGluZSBjYWNoZSBpbnN0cnVtZW50cyBvbmx5LiBUaGlzIG1vZHVsZSBuZXZlciBzdGFydHMgYSBWTSBvciBoYXJkd2FyZSwKbW91bnRzIGltYWdlcywgYXV0aG9yaXplcyBwcm9kdWN0aW9uIHJvb3RzLCBvciBxdWFsaWZpZXMgcGh5c2ljYWwgR1BVIGV4ZWN1dGlvbi4KIiIiCmltcG9ydCBoYXNobGliCmltcG9ydCBqc29uCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgcGxpc3RsaWIKaW1wb3J0IHJlCmltcG9ydCBzdHJ1Y3QKaW1wb3J0IHN1YnByb2Nlc3MKaW1wb3J0IHN5cwoKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdCnN5cy5wYXRoLmluc2VydCgwLCBzdHIoUk9PVCAvICdraXRzL1hudVByZWxpbmsnKSkKZnJvbSBuYXRpdmVfcHJlbGluayBpbXBvcnQgbWFjaG8sIGJhY2tlZF9vZmZzZXQKCgpkZWYgcmVxdWlyZSh2YWx1ZSwgcmVhc29uKToKICAgIGlmIG5vdCB2YWx1ZToKICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KHJlYXNvbikKCgpkZWYgc2hhKHBhdGgpOgogICAgcmV0dXJuIGhhc2hsaWIuc2hhMjU2KHBhdGgucmVhZF9ieXRlcygpKS5oZXhkaWdlc3QoKQoKCmRlZiBsb2FkKHBhdGgpOgogICAgcmV0dXJuIGpzb24ubG9hZHMocGF0aC5yZWFkX3RleHQoKSkKCgpkZWYgdmFsaWRhdGUoc3RhZ2VfZGlyLCBvYnNlcnZhdGlvbik6CiAgICBPVVQgPSBzdGFnZV9kaXIucmVzb2x2ZSgpCiAgICBzdGFnZV9wYXRoID0gT1VUIC8gJ3N0YWdlLXJlcG9ydC5qc29uJwogICAgc3RhZ2UgPSBsb2FkKHN0YWdlX3BhdGgpCiAgICByZXF1aXJlKHNoYShST09UIC8gc3RhZ2UuZ2V0KCdzdGFnZV9zY3JpcHRfcmVsYXRpdmUnLCAnc2NyaXB0cy9zdGFnZS1xdWFydHpjb3JlLWlvcy1jb21waWxlci1wZWVyLnB5JykpID09IHN0YWdlWydzdGFnZV9zY3JpcHRfc2hhMjU2J10gYW5kCiAgICAgICAgICAgIHNoYShST09UIC8gc3RhZ2UuZ2V0KCdwYXJlbnRfc291cmNlX3JlbGF0aXZlJywgJ2RyaXZlcnMvQWRyZW5vTWV0YWwvYnJpZGdlL3F1YXJ0emNvcmVfY2FjaGVfaW9zLmNwcCcpKSA9PSBzdGFnZVsncGFyZW50X3NvdXJjZV9zaGEyNTYnXSwgJ0V4YWN0IHN0YWdpbmcvY29tcGlsZWQgcGFyZW50IHNvdXJjZScpCiAgICBmb3IgbmFtZSwgZGlnZXN0IGluIHN0YWdlLmdldCgncGFyZW50X3NvdXJjZV9kZXBlbmRlbmNpZXMnLCB7fSkuaXRlbXMoKToKICAgICAgICByZXF1aXJlKHNoYShST09UIC8gbmFtZSkgPT0gZGlnZXN0LCAnRXhhY3Qgc2hhcmVkIHBhcmVudCBzb3VyY2U6ICcgKyBuYW1lKQogICAgZm9yIG5hbWUsIGRpZ2VzdCBpbiBzdGFnZVsncXVhbGlmaWVkX2hvc3Rfc291cmNlcyddLml0ZW1zKCk6CiAgICAgICAgcmVxdWlyZShzaGEoUk9PVCAvIG5hbWUpID09IGRpZ2VzdCwgJ0V4YWN0IGNyb3NzLWxpbmtlZCBzb3VyY2U6ICcgKyBuYW1lKQogICAgZm9yIG5hbWUsIGluZm8gaW4gc3RhZ2VbJ291dHB1dHMnXS5pdGVtcygpOgogICAgICAgIHBhdGggPSBPVVQgLyBuYW1lCiAgICAgICAgcmVxdWlyZShzaGEocGF0aCkgPT0gaW5mb1snc2hhMjU2J10sICdFeGFjdCBzaWduZWQgb3duIGV4ZWN1dGFibGU6ICcgKyBuYW1lKQogICAgICAgIHJhdyA9IHBhdGgucmVhZF9ieXRlcygpCiAgICAgICAgcmVxdWlyZShzdHJ1Y3QudW5wYWNrX2Zyb20oJzwzSScsIHJhdykgPT0gKDB4ZmVlZGZhY2YsIDB4MTAwMDAwYywgMCksICdBY3R1YWwgb3JkaW5hcnkgQVJNNjQgc3VidHlwZSAwJykKICAgICAgICBzdWJwcm9jZXNzLnJ1bihbJ2NvZGVzaWduJywgJy0tdmVyaWZ5JywgJy0tc3RyaWN0JywgcGF0aF0sIGNhcHR1cmVfb3V0cHV0PVRydWUsIGNoZWNrPVRydWUsIHRpbWVvdXQ9MzApCiAgICAgICAgZGV0YWlsID0gc3VicHJvY2Vzcy5ydW4oWydjb2Rlc2lnbicsICctLWRpc3BsYXknLCAnLS12ZXJib3NlPTQnLCBwYXRoXSwgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgdGV4dD1UcnVlLCBjaGVjaz1UcnVlLCB0aW1lb3V0PTMwKS5zdGRlcnIKICAgICAgICByZXF1aXJlKGluZm9bJ2NkaGFzaCddIGluIGRldGFpbCBhbmQgcmUuc2VhcmNoKHInXlBhZ2Ugc2l6ZT00MDk2JCcsIGRldGFpbCwgcmUuTSksICdBY3R1YWwgb3duIDRLIENvZGVEaXJlY3RvcnknKQogICAgICAgIGlmIG5hbWUgaW4gKCdhaXItbmF0aXZlJywgJ2NvbXBpbGVyLXdvcmtlcicpOgogICAgICAgICAgICBhY3R1YWwgPSBwbGlzdGxpYi5sb2FkcyhzdWJwcm9jZXNzLmNoZWNrX291dHB1dChbJ2NvZGVzaWduJywgJy1kJywgJy0tZW50aXRsZW1lbnRzJywgJzotJywgc3RyKHBhdGgpXSwgc3RkZXJyPXN1YnByb2Nlc3MuREVWTlVMTCwgdGltZW91dD0zMCkpCiAgICAgICAgICAgIHJlcXVpcmUoYWN0dWFsID09IHN0YWdlWydvd25fcGFyZW50X3Blcm1pc3Npb25zJ10gPT0geydjb20uYXBwbGUucHJpdmF0ZS5zZWN1cml0eS5uby1jb250YWluZXInOiBUcnVlLAogICAgICAgICAgICAgICAgICAgICdjb20uYXBwbGUucHJpdmF0ZS5iaW5kZnMtYWxsb3cnOiBUcnVlfSwgJ0V4YWN0IG93biBoZWxwZXIgcGVybWlzc2lvbnM7IG5vIG5vLXNhbmRib3gnKQogICAgcmVxdWlyZShzaGEoT1VUIC8gJ3VpLWNvbXBpbGVyLWRhdGEtNjQuY2RyJykgPT0gc3RhZ2VbJ2RhdGFfc2hhMjU2J10gYW5kIHNoYShPVVQgLyAnb2ZmbGluZS10cnVzdC5idW5kbGUnKSA9PSBzdGFnZVsndHJ1c3RfYnVuZGxlX3NoYTI1NiddLAogICAgICAgICAgICAnRXhhY3Qgb3JpZ2luYWwgc3RhZ2VkIG93biBmaXh0dXJlIGFuZCB0cnVzdCBpbnB1dCcpCiAgICBkcml2ZXIgPSBST09UIC8gJ2J1aWxkL21lc2EtdHUtaW9zL3NyYy9mcmVlZHJlbm8vdnVsa2FuL2xpYnZ1bGthbl9mcmVlZHJlbm8uZHlsaWInCiAgICByZXF1aXJlKHNoYShkcml2ZXIpID09IHN0YWdlWydkcml2ZXJfaW5wdXRfc2hhMjU2J10sICdFeGFjdCBhY3R1YWwgaU9TIGNvbXBpbGVyIGlucHV0JykKICAgIGZvciBwYXRoIGluIChkcml2ZXIsIE9VVCAvIGRyaXZlci5uYW1lKToKICAgICAgICByYXcgPSBwYXRoLnJlYWRfYnl0ZXMoKQogICAgICAgIGltYWdlID0gbWFjaG8ocmF3KQogICAgICAgIGFjdHVhbCA9IHtzWyduYW1lJ10gKyAnLicgKyB0WyduYW1lJ106IGhhc2hsaWIuc2hhMjU2KHJhd1t0WydmaWxlb2ZmJ106dFsnZmlsZW9mZiddICsgdFsnc2l6ZSddXSkuaGV4ZGlnZXN0KCkKICAgICAgICAgICAgICAgICAgZm9yIHMgaW4gaW1hZ2VbJ3NlZ21lbnRzJ10gZm9yIHQgaW4gc1snc2VjdGlvbnMnXSBpZiB0WydmaWxlb2ZmJ119CiAgICAgICAgaWRzID0gW3Jhd1thdCArIDg6YXQgKyAyNF0uaGV4KCkgZm9yIGNvbW1hbmQsIGF0LCBzaXplIGluIGltYWdlWydjb21tYW5kcyddIGlmIGNvbW1hbmQgPT0gMHgxYiBhbmQgc2l6ZSA9PSAyNF0KICAgICAgICBwbGF0Zm9ybXMgPSBbc3RydWN0LnVucGFja19mcm9tKCc8SScsIHJhdywgYXQgKyA4KVswXSBmb3IgY29tbWFuZCwgYXQsIF8gaW4gaW1hZ2VbJ2NvbW1hbmRzJ10gaWYgY29tbWFuZCA9PSAweDMyXQogICAgICAgIHJlcXVpcmUoYWN0dWFsID09IHN0YWdlWydkcml2ZXJfaWRlbnRpdHknXVsnZmlsZV9iYWNrZWRfc2VjdGlvbnMnXSBhbmQgaWRzID09IFtzdGFnZVsnZHJpdmVyX2lkZW50aXR5J11bJ21hY2hvX3V1aWQnXV0gYW5kIHBsYXRmb3JtcyA9PSBbMl0sCiAgICAgICAgICAgICAgICAnRXZlcnkgb3JpZ2luYWwgZHJpdmVyIHNlY3Rpb24vcGxhdGZvcm0vYnVpbGQgSUQgcHJlc2VydmVkIGJ5IG93biBzaWduaW5nJykKICAgIHRydXN0ID0gKE9VVCAvICdvZmZsaW5lLXRydXN0LmJ1bmRsZScpLnJlYWRfYnl0ZXMoKQogICAgcmVxdWlyZShzdHJ1Y3QudW5wYWNrX2Zyb20oJzxJJywgdHJ1c3QpWzBdID09IDMsICdPd24gYW5kIGJvdGggY29tcGxldGUgb3JpZ2luYWwgdHJ1c3QgbW9kdWxlcycpCiAgICBvZmZzZXRzID0gc3RydWN0LnVucGFja19mcm9tKCc8M0knLCB0cnVzdCwgNCkKICAgIG1vZHVsZXMgPSBbdHJ1c3RbYTpiXSBmb3IgYSwgYiBpbiB6aXAob2Zmc2V0cywgKCpvZmZzZXRzWzE6XSwgbGVuKHRydXN0KSkpXQogICAgcmVxdWlyZShbaGFzaGxpYi5zaGEyNTYoeCkuaGV4ZGlnZXN0KCkgZm9yIHggaW4gbW9kdWxlc1sxOl1dID09IFsKICAgICAgICAnZGE4ODQ2MGU2ZTUxMzQzOGQ1MzA3ZTVjNTI2Zjc2NDk3YTc0NzU0NDc2YTI0ZGEyOWYyMzlmMGM5MDEyMGZjMicsCiAgICAgICAgJ2QxMjFiYTg5MTY3ZTAzYWFmZDAwZmE2ODdjMzBjZDhlYmM0Y2NhZmQxMGMxNDA4YWRiMmJhM2RlMTI0MDM2NTEnXSwgJ0JvdGggY29tcGxldGUgb3JpZ2luYWwgdHJ1c3QgbW9kdWxlcyB1bmNoYW5nZWQnKQogICAgaGFzaGVzID0gc29ydGVkKHZbJ2NkaGFzaCddIGZvciB2IGluIHN0YWdlWydvdXRwdXRzJ10udmFsdWVzKCkpCiAgICByZXF1aXJlKHN0cnVjdC51bnBhY2tfZnJvbSgnPEknLCBtb2R1bGVzWzBdLCAyMClbMF0gPT0gbGVuKGhhc2hlcykgYW5kIGxlbihtb2R1bGVzWzBdKSA9PSAyNCArIDI0ICogbGVuKGhhc2hlcykgYW5kCiAgICAgICAgICAgIFttb2R1bGVzWzBdW2k6aSArIDIwXS5oZXgoKSBmb3IgaSBpbiByYW5nZSgyNCwgbGVuKG1vZHVsZXNbMF0pLCAyNCldID09IGhhc2hlcyBhbmQKICAgICAgICAgICAgYWxsKG1vZHVsZXNbMF1baSArIDIwOmkgKyAyNF0gPT0gYnl0ZXMoWzIsIDAsIDAsIDBdKSBmb3IgaSBpbiByYW5nZSgyNCwgbGVuKG1vZHVsZXNbMF0pLCAyNCkpLCAnRXhhY3QgZml2ZSBvd24gc2lnbmVkIGFydGlmYWN0cycpCiAgICBiYXNlID0gUk9PVCAvICdidWlsZC94bnUtcHJlbGluay9uYXRpdmUtb3duZXItdHVybmlwLWNvbXBpbGVyLXFlbXUtY2FuZGlkYXRlJwogICAgcGxhbiwga2VybmVsID0gbG9hZChiYXNlLndpdGhfc3VmZml4KCcuanNvbicpKSwgYmFzZS53aXRoX3N1ZmZpeCgnLm1hY2hvJykKICAgIHJlcXVpcmUoc2hhKGtlcm5lbCkgPT0gcGxhblsnY2FuZGlkYXRlX3NoYTI1NiddIGFuZCBwbGFuWydvcmlnaW5hbF9zaGEyNTYnXSA9PSAnZjE4YjRkZjg2NTQwNWYyYTI4N2I4NDk3N2Q3YWNhNzQ1ZTA1NmQ2NTZkOWZjOWRmMTY2Mjk3MGNlMjk2OWRlNycsCiAgICAgICAgICAgICdFeGFjdCBRRU1VIGNhbmRpZGF0ZSBhbmQgc3VwcGxpZWQgb3JpZ2luYWwgb3JkaW5hcnkgQVJNNjQga2VybmVsJykKICAgIHJhdywgaW1hZ2UgPSBrZXJuZWwucmVhZF9ieXRlcygpLCBtYWNobyhrZXJuZWwucmVhZF9ieXRlcygpKQogICAgZm9yIG5hbWUsIGRpZ2VzdCBpbiBwbGFuWydvcmlnaW5hbF9leGVjdXRhYmxlX3NoYTI1NiddLml0ZW1zKCk6CiAgICAgICAgZXh0ZW50ID0gbmV4dChlIGZvciBlIGluIHBsYW5bJ2V4dGVudHMnXSBpZiBlWydtb2R1bGUnXSA9PSBuYW1lIGFuZCBlWydzZWdtZW50J10gPT0gJ19fVEVYVF9FWEVDJykKICAgICAgICBhdCA9IGJhY2tlZF9vZmZzZXQoaW1hZ2VbJ3NlZ21lbnRzJ10sIGV4dGVudFsndmEnXSwgZXh0ZW50WydzaXplJ10sIGxlbihyYXcpKQogICAgICAgIHJlcXVpcmUoaGFzaGxpYi5zaGEyNTYocmF3W2F0OmF0ICsgZXh0ZW50WydzaXplJ11dKS5oZXhkaWdlc3QoKSA9PSBkaWdlc3QsICdXaG9sZSBvcmlnaW5hbCBleGVjdXRhYmxlIHByZXNlcnZlZDogJyArIG5hbWUpCiAgICBvYnNlcnZhdGlvbiA9IG9ic2VydmF0aW9uLnJlc29sdmUoKQogICAgcmVwb3J0X3BhdGggPSBvYnNlcnZhdGlvbiAvICdnZGItc3RvcC5qc29uJwogICAgZCA9IGxvYWQocmVwb3J0X3BhdGgpCiAgICByZXF1aXJlKGRbJ2tlcm5lbF9zaGEyNTYnXSA9PSBwbGFuWydjYW5kaWRhdGVfc2hhMjU2J10gYW5kIG5vdCBkWydib3VuZGVkX3RpbWVvdXRfaW50ZXJydXB0ZWQnXSBhbmQgZFsnc3RvcF9zeW1ib2wnXSA9PSAnX2V4Y2VwdGlvbl90cmlhZ2UnIGFuZAogICAgICAgICAgICBkWyduYXRpdmVfNGtfbW11X29ic2VydmVkJ10gYW5kIGRbJ29yaWdpbmFsX2FtZmlfdGFibGVfb3duZXJfb2JzZXJ2ZWQnXSBhbmQgZFsnb3duZXJfcm9vdF9iaW5kaW5nX2F1ZGl0J11bJ2Jvb3Rfcm9vdF9hY2NlcHRlZCddIGFuZAogICAgICAgICAgICBkWydhY3R1YWxfc2lnbmF0dXJlX2ZhaWx1cmVzJ10gPT0gZGljdChfY3NfdmFsaWRhdGVfcGFnZV9iYWRfaGFzaD0wLCBfY3NfdmFsaWRhdGVfcGFnZV9ub19oYXNoPTApIGFuZAogICAgICAgICAgICBkWydhY3R1YWxfcHJvY2VzcyddWydwaWQnXSA9PSAxIGFuZCBkWydhY3R1YWxfcHJvY2VzcyddWyduYW1lJ10gPT0gJ2Fpci1uYXRpdmUnIGFuZAogICAgICAgICAgICBkWydzY3JhdGNoX2RhdGEnXVsnYWN0dWFsX3NlZWRfc2hhMjU2J10gPT0gc3RhZ2VbJ2RhdGFfc2hhMjU2J10gYW5kIGRbJ3RydXN0X2NhY2hlX2J1bmRsZV9zaGEyNTYnXSA9PSBzdGFnZVsndHJ1c3RfYnVuZGxlX3NoYTI1NiddIGFuZAogICAgICAgICAgICBkWydxZW11X2FjY2VsZXJhdG9yJ10gPT0gJ2h2ZicgYW5kIG5vdCBkWydzaGVuZ19oYXJkd2FyZV90ZXN0ZWQnXSwgJ0FjdHVhbCBib3VuZGVkIFFFTVUvbmF0aXZlIENQVTRLL29yaWdpbmFsLXJ1bnRpbWUvc2lnbmF0dXJlL3Jvb3Qgc3RhdGUnKQogICAgZm9yIG5hbWUsIGRpZ2VzdCBpbiBzdGFnZS5nZXQoJ3J1bnRpbWVfcGF0Y2hlc19zaGEyNTYnLCB7fSkuaXRlbXMoKToKICAgICAgICByZXF1aXJlKHNoYShST09UIC8gJ2RyaXZlcnMvQWRyZW5vTWV0YWwvYnJpZGdlL3BhdGNoZXMnIC8gbmFtZSkgPT0gZGlnZXN0LCAnRXhhY3QgY29tcGlsZWQgcnVudGltZSBwYXRjaDogJyArIG5hbWUpCiAgICByZXR1cm4gZGljdChzdGFnZT1zdGFnZSwgb2JzZXJ2YXRpb249ZCwgdXNlcj1kWydlbnRyeV91c2VyX3N0YXRlX2NhbmRpZGF0ZXMnXVswXSwKICAgICAgICAgICAgICAgIHN0YWdlX3JlcG9ydF9zaGEyNTY9c2hhKHN0YWdlX3BhdGgpLCBvYnNlcnZhdGlvbl9zaGEyNTY9c2hhKHJlcG9ydF9wYXRoKSwgY2FuZGlkYXRlX3NoYTI1Nj1zaGEoa2VybmVsKSkK
+#!/usr/bin/env python3
+"""Shared immutable-input, original-signing/root and native-CPU4K observation checks.
+
+Own offline cache instruments only. This module never starts a VM or hardware,
+mounts images, authorizes production roots, or qualifies physical GPU execution.
+"""
+import hashlib
+import json
+from pathlib import Path
+import plistlib
+import re
+import struct
+import subprocess
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'kits/XnuPrelink'))
+from native_prelink import macho, backed_offset
+
+
+def require(value, reason):
+    if not value:
+        raise SystemExit(reason)
+
+
+def sha(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def load(path):
+    return json.loads(path.read_text())
+
+
+def validate(stage_dir, observation):
+    OUT = stage_dir.resolve()
+    stage_path = OUT / 'stage-report.json'
+    stage = load(stage_path)
+    require(sha(ROOT / stage.get('stage_script_relative', 'scripts/stage-quartzcore-ios-compiler-peer.py')) == stage['stage_script_sha256'] and
+            sha(ROOT / stage.get('parent_source_relative', 'drivers/AdrenoMetal/bridge/quartzcore_cache_ios.cpp')) == stage['parent_source_sha256'], 'Exact staging/compiled parent source')
+    for name, digest in stage.get('parent_source_dependencies', {}).items():
+        require(sha(ROOT / name) == digest, 'Exact shared parent source: ' + name)
+    for name, digest in stage['qualified_host_sources'].items():
+        require(sha(ROOT / name) == digest, 'Exact cross-linked source: ' + name)
+    for name, info in stage['outputs'].items():
+        path = OUT / name
+        require(sha(path) == info['sha256'], 'Exact signed own executable: ' + name)
+        raw = path.read_bytes()
+        require(struct.unpack_from('<3I', raw) == (0xfeedfacf, 0x100000c, 0), 'Actual ordinary ARM64 subtype 0')
+        subprocess.run(['codesign', '--verify', '--strict', path], capture_output=True, check=True, timeout=30)
+        detail = subprocess.run(['codesign', '--display', '--verbose=4', path], capture_output=True, text=True, check=True, timeout=30).stderr
+        require(info['cdhash'] in detail and re.search(r'^Page size=4096$', detail, re.M), 'Actual own 4K CodeDirectory')
+        if name in ('air-native', 'compiler-worker'):
+            actual = plistlib.loads(subprocess.check_output(['codesign', '-d', '--entitlements', ':-', str(path)], stderr=subprocess.DEVNULL, timeout=30))
+            require(actual == stage['own_parent_permissions'] == {'com.apple.private.security.no-container': True,
+                    'com.apple.private.bindfs-allow': True}, 'Exact own helper permissions; no no-sandbox')
+    require(sha(OUT / 'ui-compiler-data-64.cdr') == stage['data_sha256'] and sha(OUT / 'offline-trust.bundle') == stage['trust_bundle_sha256'],
+            'Exact original staged own fixture and trust input')
+    driver = ROOT / 'build/mesa-tu-ios/src/freedreno/vulkan/libvulkan_freedreno.dylib'
+    require(sha(driver) == stage['driver_input_sha256'], 'Exact actual iOS compiler input')
+    for path in (driver, OUT / driver.name):
+        raw = path.read_bytes()
+        image = macho(raw)
+        actual = {s['name'] + '.' + t['name']: hashlib.sha256(raw[t['fileoff']:t['fileoff'] + t['size']]).hexdigest()
+                  for s in image['segments'] for t in s['sections'] if t['fileoff']}
+        ids = [raw[at + 8:at + 24].hex() for command, at, size in image['commands'] if command == 0x1b and size == 24]
+        platforms = [struct.unpack_from('<I', raw, at + 8)[0] for command, at, _ in image['commands'] if command == 0x32]
+        require(actual == stage['driver_identity']['file_backed_sections'] and ids == [stage['driver_identity']['macho_uuid']] and platforms == [2],
+                'Every original driver section/platform/build ID preserved by own signing')
+    trust = (OUT / 'offline-trust.bundle').read_bytes()
+    require(struct.unpack_from('<I', trust)[0] == 3, 'Own and both complete original trust modules')
+    offsets = struct.unpack_from('<3I', trust, 4)
+    modules = [trust[a:b] for a, b in zip(offsets, (*offsets[1:], len(trust)))]
+    require([hashlib.sha256(x).hexdigest() for x in modules[1:]] == [
+        'da88460e6e513438d5307e5c526f76497a74754476a24da29f239f0c90120fc2',
+        'd121ba89167e03aafd00fa687c30cd8ebc4ccafd10c1408adb2ba3de12403651'], 'Both complete original trust modules unchanged')
+    hashes = sorted(v['cdhash'] for v in stage['outputs'].values())
+    require(struct.unpack_from('<I', modules[0], 20)[0] == len(hashes) and len(modules[0]) == 24 + 24 * len(hashes) and
+            [modules[0][i:i + 20].hex() for i in range(24, len(modules[0]), 24)] == hashes and
+            all(modules[0][i + 20:i + 24] == bytes([2, 0, 0, 0]) for i in range(24, len(modules[0]), 24)), 'Exact five own signed artifacts')
+    base = ROOT / 'build/xnu-prelink/native-owner-turnip-compiler-qemu-candidate'
+    plan, kernel = load(base.with_suffix('.json')), base.with_suffix('.macho')
+    require(sha(kernel) == plan['candidate_sha256'] and plan['original_sha256'] == 'f18b4df865405f2a287b84977d7aca745e056d656d9fc9df1662970ce2969de7',
+            'Exact QEMU candidate and supplied original ordinary ARM64 kernel')
+    raw, image = kernel.read_bytes(), macho(kernel.read_bytes())
+    for name, digest in plan['original_executable_sha256'].items():
+        extent = next(e for e in plan['extents'] if e['module'] == name and e['segment'] == '__TEXT_EXEC')
+        at = backed_offset(image['segments'], extent['va'], extent['size'], len(raw))
+        require(hashlib.sha256(raw[at:at + extent['size']]).hexdigest() == digest, 'Whole original executable preserved: ' + name)
+    observation = observation.resolve()
+    report_path = observation / 'gdb-stop.json'
+    d = load(report_path)
+    require(d['kernel_sha256'] == plan['candidate_sha256'] and not d['bounded_timeout_interrupted'] and d['stop_symbol'] == '_exception_triage' and
+            d['native_4k_mmu_observed'] and d['original_amfi_table_owner_observed'] and d['owner_root_binding_audit']['boot_root_accepted'] and
+            d['actual_signature_failures'] == dict(_cs_validate_page_bad_hash=0, _cs_validate_page_no_hash=0) and
+            d['actual_process']['pid'] == 1 and d['actual_process']['name'] == 'air-native' and
+            d['scratch_data']['actual_seed_sha256'] == stage['data_sha256'] and d['trust_cache_bundle_sha256'] == stage['trust_bundle_sha256'] and
+            d['qemu_accelerator'] == 'hvf' and not d['sheng_hardware_tested'], 'Actual bounded QEMU/native CPU4K/original-runtime/signature/root state')
+    for name, digest in stage.get('runtime_patches_sha256', {}).items():
+        require(sha(ROOT / 'drivers/AdrenoMetal/bridge/patches' / name) == digest, 'Exact compiled runtime patch: ' + name)
+    return dict(stage=stage, observation=d, user=d['entry_user_state_candidates'][0],
+                stage_report_sha256=sha(stage_path), observation_sha256=sha(report_path), candidate_sha256=sha(kernel))

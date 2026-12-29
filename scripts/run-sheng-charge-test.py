@@ -1,1 +1,230 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJCb290IHRoZSBjaGFyZ2UgcmVhZGVyLCBkZXRhY2ggYXV0aGVudGljYXRpb24sIGNvbGxlY3QgbG9ncyBhZnRlciBhIGNoYXJnZXIgc3dhcCBhbmQgcmV0dXJuIHRvIGZhc3Rib290LiIiIgppbXBvcnQgYXJncGFyc2UKaW1wb3J0IGdsb2IKaW1wb3J0IGd6aXAKaW1wb3J0IGltcG9ydGxpYi51dGlsCmltcG9ydCBqc29uCmltcG9ydCBvcwpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKaW1wb3J0IHNobGV4CmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCBzeXMKaW1wb3J0IHRpbWUKClJPT1QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpzcGVjID0gaW1wb3J0bGliLnV0aWwuc3BlY19mcm9tX2ZpbGVfbG9jYXRpb24oJ3JlYWRfc2hlbmdfbG9nJywgUk9PVCAvICdzY3JpcHRzL3JlYWQtc2hlbmctbG9nLnB5JykKcmVhZGVyID0gaW1wb3J0bGliLnV0aWwubW9kdWxlX2Zyb21fc3BlYyhzcGVjKQpzcGVjLmxvYWRlci5leGVjX21vZHVsZShyZWFkZXIpCgoKZGVmIGRldGFjaGVkX2NvbW1hbmQod2FpdF9wZCwgc25hcHNob3Q9RmFsc2UpOgogICAgb3BlcmF0aW9uID0gJycgaWYgc25hcHNob3QgZWxzZSBmJy0tYXV0aGVudGljYXRlIC0td2FpdC1wZCB7d2FpdF9wZH0gJwogICAgam9iID0gZicnJ2VjaG8gIiQkIiA+IC9ydW4vY2hhcmdlLnN0YXJ0ZWQKL2Jpbi9zaGVuZy1jaGFyZ2Utc2V0dXAge29wZXJhdGlvbn0tLW91dCAvcnVuL2NoYXJnZS5sb2cKcmVzdWx0PSQ/CmRtZXNnID4gL3J1bi9jaGFyZ2UtZG1lc2cudHh0CmVjaG8gIiRyZXN1bHQiID4gL3J1bi9jaGFyZ2Uuc3RhdHVzJycnCiAgICAjIElnbm9yZWQgU0lHSFVQIHN1cnZpdmVzIGV4ZWM7IHNldHNpZCBjcmVhdGVzIGEgc2Vzc2lvbiB3aXRob3V0IGEgY29udHJvbGxpbmcgdGVybWluYWwuCiAgICBsYXVuY2ggPSAidHJhcCAnJyBIVVBcbmV4ZWMgc2V0c2lkIC9iaW4vc2ggLWMgIiArIHNobGV4LnF1b3RlKGpvYikKICAgIHJldHVybiAoJy9iaW4vc2ggLWMgJyArIHNobGV4LnF1b3RlKGxhdW5jaCkgKwogICAgICAgICAgICAnIDwvZGV2L251bGwgPi9ydW4vY2hhcmdlLWNvbnNvbGUubG9nIDI+JjEgJiBlY2hvIGRldGFjaGVkJykKCgpjbGFzcyBDaGFyZ2VUZXN0OgogICAgZGVmIF9faW5pdF9fKHNlbGYsIGFyZ3MpOgogICAgICAgIHNlbGYuYXJncyA9IGFyZ3MKICAgICAgICBzZWxmLnN0YXJ0ZWQgPSB0aW1lLm1vbm90b25pYygpCiAgICAgICAgc2VsZi5lbmQgPSBzZWxmLnN0YXJ0ZWQgKyBhcmdzLnRpbWVvdXQKICAgICAgICBzZWxmLndvcmtfZW5kID0gc2VsZi5lbmQgLSAzMAogICAgICAgIHNlbGYuc2hlbGwgPSBOb25lCiAgICAgICAgc2VsZi5ib290ZWQgPSBGYWxzZQogICAgICAgIHNlbGYucmVwb3J0ID0gZGljdChzZXJpYWw9YXJncy5zZXJpYWwsIHJlYWRlcj1zdHIoYXJncy5yZWFkZXIpLCB3YWl0X3BkPWFyZ3Mud2FpdF9wZCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgbW9kZT0nc25hcHNob3QnIGlmIGFyZ3Muc25hcHNob3QgZWxzZSAnY2hhcmdlci1zd2FwJywKICAgICAgICAgICAgICAgICAgICAgICAgICAgdGltZW91dD1hcmdzLnRpbWVvdXQsIGZhc3Rib290PUZhbHNlLCBhdXRoX2V4aXQ9Tm9uZSkKCiAgICBkZWYgcmVtYWluaW5nKHNlbGYsIGxpbWl0LCBlbmQ9Tm9uZSk6CiAgICAgICAgcmVtYWluaW5nID0gKHNlbGYuZW5kIGlmIGVuZCBpcyBOb25lIGVsc2UgZW5kKSAtIHRpbWUubW9ub3RvbmljKCkKICAgICAgICBpZiByZW1haW5pbmcgPD0gMDoKICAgICAgICAgICAgcmFpc2UgVGltZW91dEVycm9yKCdjaGFyZ2UgdGVzdCByZWFjaGVkIGl0cyB0aW1lIGxpbWl0JykKICAgICAgICByZXR1cm4gbWluKGxpbWl0LCByZW1haW5pbmcpCgogICAgZGVmIGZhc3Rib290KHNlbGYsICpjb21tYW5kLCB0aW1lb3V0PTEwKToKICAgICAgICByZXR1cm4gc3VicHJvY2Vzcy5ydW4oWydmYXN0Ym9vdCcsICctcycsIHNlbGYuYXJncy5zZXJpYWwsICpjb21tYW5kXSwgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdGV4dD1UcnVlLCBjaGVjaz1UcnVlLCB0aW1lb3V0PXNlbGYucmVtYWluaW5nKHRpbWVvdXQpKQoKICAgIGRlZiBwcmVzZW50KHNlbGYpOgogICAgICAgIHJlc3VsdCA9IHNlbGYuZmFzdGJvb3QoJ2RldmljZXMnLCB0aW1lb3V0PTUpCiAgICAgICAgcmV0dXJuIGFueShsaW5lLnNwbGl0KCkgYW5kIGxpbmUuc3BsaXQoKVswXSA9PSBzZWxmLmFyZ3Muc2VyaWFsIGZvciBsaW5lIGluIHJlc3VsdC5zdGRvdXQuc3BsaXRsaW5lcygpKQoKICAgIGRlZiBjbG9zZShzZWxmKToKICAgICAgICBpZiBzZWxmLnNoZWxsIGlzIG5vdCBOb25lOgogICAgICAgICAgICBzZWxmLnNoZWxsLmNsb3NlKCkKICAgICAgICAgICAgc2VsZi5zaGVsbCA9IE5vbmUKCiAgICBkZWYgY29ubmVjdChzZWxmLCBlbmQpOgogICAgICAgIGxhc3QgPSAnbm8gVVNCIHNlcmlhbCBwb3J0JwogICAgICAgIHdoaWxlIHRpbWUubW9ub3RvbmljKCkgPCBlbmQ6CiAgICAgICAgICAgIGlmIHNlbGYucmVwb3J0LmdldCgnam9iX3BpZCcpIGFuZCBzZWxmLnByZXNlbnQoKToKICAgICAgICAgICAgICAgIHNlbGYucmVwb3J0WydmYXN0Ym9vdCddID0gVHJ1ZQogICAgICAgICAgICAgICAgcmFpc2UgUnVudGltZUVycm9yKCdyZWFkZXIgcmV0dXJuZWQgdG8gZmFzdGJvb3QgYmVmb3JlIGNoYXJnZSBsb2cgY29sbGVjdGlvbicpCiAgICAgICAgICAgIHBvcnRzID0gW3NlbGYuYXJncy5wb3J0XSBpZiBzZWxmLmFyZ3MucG9ydCBlbHNlIHNvcnRlZChnbG9iLmdsb2IoJy9kZXYvY3UudXNibW9kZW0qJykpCiAgICAgICAgICAgIHBvcnRzID0gW3BvcnQgZm9yIHBvcnQgaW4gcG9ydHMgaWYgb3MucGF0aC5leGlzdHMocG9ydCldCiAgICAgICAgICAgIGlmIGxlbihwb3J0cykgPiAxOgogICAgICAgICAgICAgICAgcmFpc2UgUnVudGltZUVycm9yKCdtdWx0aXBsZSBVU0Igc2VyaWFsIHBvcnRzOiBzZWxlY3QgdGhlIHJlYWRlciB3aXRoIC0tcG9ydCcpCiAgICAgICAgICAgIGlmIHBvcnRzOgogICAgICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgICAgIHNlbGYuc2hlbGwgPSByZWFkZXIuU2hlbGwocG9ydHNbMF0sIG1pbihlbmQsIHRpbWUubW9ub3RvbmljKCkgKyA4KSkKICAgICAgICAgICAgICAgICAgICBpZGVudGl0eSA9IHNlbGYuc2hlbGwucnVuKCdncmVwIC1hcSBzaGVuZyAvcHJvYy9kZXZpY2UtdHJlZS9jb21wYXRpYmxlICYmICcKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICd0ZXN0IC14IC9iaW4vc2hlbmctY2hhcmdlLXNldHVwICYmIGVjaG8gU0hFTkdfQ0hBUkdFX1JFQURFUicsIDUpCiAgICAgICAgICAgICAgICAgICAgaWYgYidTSEVOR19DSEFSR0VfUkVBREVSJyBub3QgaW4gaWRlbnRpdHk6CiAgICAgICAgICAgICAgICAgICAgICAgIHNlbGYuY2xvc2UoKQogICAgICAgICAgICAgICAgICAgICAgICByYWlzZSBSdW50aW1lRXJyb3IoJ3RoZSBzZXJpYWwgc2hlbGwgaXMgbm90IGEgc2hlbmcgY2hhcmdlIHJlYWRlcicpCiAgICAgICAgICAgICAgICAgICAgc2VsZi5zaGVsbC5wb3J0LmRlYWRsaW5lID0gZW5kCiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIHBvcnRzWzBdCiAgICAgICAgICAgICAgICBleGNlcHQgKE9TRXJyb3IsIFN5c3RlbUV4aXQsIFRpbWVvdXRFcnJvcikgYXMgZXJyb3I6CiAgICAgICAgICAgICAgICAgICAgbGFzdCA9IHN0cihlcnJvcikKICAgICAgICAgICAgICAgICAgICBzZWxmLmNsb3NlKCkKICAgICAgICAgICAgdGltZS5zbGVlcChtaW4oMC41LCBzZWxmLnJlbWFpbmluZygwLjUsIGVuZCkpKQogICAgICAgIHJhaXNlIFRpbWVvdXRFcnJvcigncmVhZGVyIFVTQiBzaGVsbCB1bmF2YWlsYWJsZTogJyArIGxhc3QpCgogICAgZGVmIGNvbGxlY3Qoc2VsZik6CiAgICAgICAgZGVmIHN0YXR1cygpOgogICAgICAgICAgICBmb3IgYXR0ZW1wdCBpbiByYW5nZSgzKToKICAgICAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgICAgICByZXR1cm4gc2VsZi5zaGVsbC5ydW4oJ2lmIFsgLXMgL3J1bi9jaGFyZ2Uuc3RhdHVzIF07IHRoZW4gY2F0IC9ydW4vY2hhcmdlLnN0YXR1czsgJwogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAnZWxzZSBlY2hvIHBlbmRpbmc7IGZpJywgNSkuZGVjb2RlKCkuc3RyaXAoKQogICAgICAgICAgICAgICAgZXhjZXB0IChPU0Vycm9yLCBTeXN0ZW1FeGl0LCBUaW1lb3V0RXJyb3IpOgogICAgICAgICAgICAgICAgICAgIGlmIGF0dGVtcHQgPT0gMjoKICAgICAgICAgICAgICAgICAgICAgICAgcmFpc2UKICAgICAgICAgICAgICAgICAgICBzZWxmLmNsb3NlKCkKICAgICAgICAgICAgICAgICAgICBzZWxmLnJlcG9ydFsnc2hlbGxfcmVjb25uZWN0cyddID0gc2VsZi5yZXBvcnQuZ2V0KCdzaGVsbF9yZWNvbm5lY3RzJywgMCkgKyAxCiAgICAgICAgICAgICAgICAgICAgc2VsZi5jb25uZWN0KG1pbihzZWxmLndvcmtfZW5kLCB0aW1lLm1vbm90b25pYygpICsgOCkpCiAgICAgICAgc3RhdGUgPSBzdGF0dXMoKQogICAgICAgIHdoaWxlIHN0YXRlID09ICdwZW5kaW5nJzoKICAgICAgICAgICAgdGltZS5zbGVlcChzZWxmLnJlbWFpbmluZygxLCBzZWxmLndvcmtfZW5kKSkKICAgICAgICAgICAgc3RhdGUgPSBzdGF0dXMoKQogICAgICAgIHNlbGYucmVwb3J0WydhdXRoX2V4aXQnXSA9IGludChzdGF0ZSkKICAgICAgICBzZWxmLnNoZWxsLnJ1bignZG1lc2cgPiAvcnVuL2NoYXJnZS1kbWVzZy1yZXR1cm4udHh0JywgNSkKICAgICAgICBmb3IgbmFtZSBpbiAoJ2NoYXJnZS5sb2cnLCAnY2hhcmdlLWNvbnNvbGUubG9nJywgJ2NoYXJnZS1kbWVzZy50eHQnLCAnY2hhcmdlLWRtZXNnLXJldHVybi50eHQnLCAnY2hhcmdlLnN0YXR1cycpOgogICAgICAgICAgICBleGlzdHMgPSBzZWxmLnNoZWxsLnJ1bihmJ3Rlc3QgLWYgL3J1bi97bmFtZX0gJiYgZWNobyBwcmVzZW50JywgNSkKICAgICAgICAgICAgaWYgYidwcmVzZW50JyBub3QgaW4gZXhpc3RzOgogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgZGF0YSA9IGd6aXAuZGVjb21wcmVzcyhzZWxmLnNoZWxsLnB1bGwoJy9ydW4vJyArIG5hbWUsIHRpbWVvdXQ9MTAsIHJldHJpZXM9MykpCiAgICAgICAgICAgIChzZWxmLmFyZ3Mub3V0IC8gbmFtZSkud3JpdGVfYnl0ZXMoZGF0YSkKICAgICAgICBsb2dfcGF0aCA9IHNlbGYuYXJncy5vdXQgLyAnY2hhcmdlLmxvZycKICAgICAgICBsb2cgPSBsb2dfcGF0aC5yZWFkX3RleHQoZXJyb3JzPSdyZXBsYWNlJykgaWYgbG9nX3BhdGguZXhpc3RzKCkgZWxzZSAnJwogICAgICAgIHNlbGYucmVwb3J0WydhdXRoX2NvbXBsZXRlZCddID0gJ1tjaGFyZ2UgYXV0aF0gc3RhdGU9MTYgcmVzdWx0PScgaW4gbG9nCiAgICAgICAgc2VsZi5yZXBvcnRbJ3NvdXJjZV9ub3RfcGQnXSA9ICdbY2hhcmdlIGF1dGhdIHNvdXJjZS1ub3QtcGQnIGluIGxvZwogICAgICAgIHNlbGYucmVwb3J0Wydzb3VyY2VfY2hhbmdlZCddID0gJ1tjaGFyZ2UgYXV0aF0gc291cmNlLWNoYW5nZWQnIGluIGxvZwoKICAgIGRlZiBydW4oc2VsZik6CiAgICAgICAgaWYgbm90IHNlbGYucHJlc2VudCgpOgogICAgICAgICAgICByYWlzZSBSdW50aW1lRXJyb3IoJ3RoZSBzZWxlY3RlZCB0YWJsZXQgbXVzdCBiZSBpbiBmYXN0Ym9vdCcpCiAgICAgICAgcHJvZHVjdCA9IHNlbGYuZmFzdGJvb3QoJ2dldHZhcicsICdwcm9kdWN0JykKICAgICAgICBpZiBub3QgYW55KGxpbmUuc3RyaXAoKSA9PSAncHJvZHVjdDogc2hlbmcnIGZvciBsaW5lIGluIChwcm9kdWN0LnN0ZG91dCArIHByb2R1Y3Quc3RkZXJyKS5zcGxpdGxpbmVzKCkpOgogICAgICAgICAgICByYWlzZSBSdW50aW1lRXJyb3IoJ2Zhc3Rib290IHByb2R1Y3QgbXVzdCBiZSBzaGVuZycpCiAgICAgICAgc2VsZi5ib290ZWQgPSBUcnVlCiAgICAgICAgc2VsZi5mYXN0Ym9vdCgnYm9vdCcsIHN0cihzZWxmLmFyZ3MucmVhZGVyKSwgdGltZW91dD1zZWxmLnJlbWFpbmluZygxMjAsIHNlbGYud29ya19lbmQpKQogICAgICAgIHBvcnQgPSBzZWxmLmNvbm5lY3QobWluKHNlbGYud29ya19lbmQsIHRpbWUubW9ub3RvbmljKCkgKyA2MCkpCiAgICAgICAgc2VsZi5zaGVsbC5wb3J0LmRlYWRsaW5lID0gc2VsZi53b3JrX2VuZAogICAgICAgIHdpbmRvdyA9IG1heCgwLCBpbnQoc2VsZi53b3JrX2VuZCAtIHRpbWUubW9ub3RvbmljKCkgLSAxNSkpCiAgICAgICAgaWYgbm90IHNlbGYuYXJncy5zbmFwc2hvdCBhbmQgd2luZG93IDwgMTUwOgogICAgICAgICAgICByYWlzZSBUaW1lb3V0RXJyb3IoJ3JlYWRlciBzdGFydHVwIGxlZnQgbGVzcyB0aGFuIDE1MCBzZWNvbmRzIGZvciB0aGUgY2hhcmdlciBzd2FwIGFuZCBsb2cgY29sbGVjdGlvbicpCiAgICAgICAgc2VsZi5zaGVsbC5ydW4oZGV0YWNoZWRfY29tbWFuZChzZWxmLmFyZ3Mud2FpdF9wZCwgc2VsZi5hcmdzLnNuYXBzaG90KSwgNSkKICAgICAgICBzdGFydGVkID0gc2VsZi5zaGVsbC5ydW4oJ2ZvciBpIGluIDEgMiAzIDQgNTsgZG8gWyAtcyAvcnVuL2NoYXJnZS5zdGFydGVkIF0gJiYgYnJlYWs7ICcKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgJ3NsZWVwIDE7IGRvbmU7IGNhdCAvcnVuL2NoYXJnZS5zdGFydGVkJywgOCkKICAgICAgICBpZiBub3Qgc3RhcnRlZC5pc2RpZ2l0KCk6CiAgICAgICAgICAgIHJhaXNlIFJ1bnRpbWVFcnJvcignZGV0YWNoZWQgYXV0aGVudGljYXRpb24gZGlkIG5vdCBzdGFydCcpCiAgICAgICAgc2VsZi5yZXBvcnRbJ2pvYl9waWQnXSA9IGludChzdGFydGVkKQogICAgICAgIGlmIHNlbGYuYXJncy5zbmFwc2hvdDoKICAgICAgICAgICAgcHJpbnQoJ0NvbGxlY3RpbmcgdGhlIGNvbm5lY3RlZCBzb3VyY2UsIGJhdHRlcnkgYW5kIGNoYXJnZS1wdW1wIHJlYWRpbmdzLicsIGZsdXNoPVRydWUpCiAgICAgICAgICAgIHNlbGYuY29sbGVjdCgpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIHdpbmRvdyA9IG1heCgwLCBpbnQoc2VsZi53b3JrX2VuZCAtIHRpbWUubW9ub3RvbmljKCkgLSAxNSkpCiAgICAgICAgcHJpbnQoZidBdXRoZW50aWNhdGlvbiBydW5zIGluZGVwZW5kZW50bHkgb2YgVVNCLiBDb25uZWN0IHRoZSBQRCBjaGFyZ2VyIG5vdywgbGVhdmUgaXQgY29ubmVjdGVkIGZvciAnCiAgICAgICAgICAgICAgZicxNDAgc2Vjb25kcywgdGhlbiByZWNvbm5lY3QgdGhpcyBQQyB3aXRoaW4ge3dpbmRvd30gc2Vjb25kcy4nLCBmbHVzaD1UcnVlKQogICAgICAgIHdoaWxlIG9zLnBhdGguZXhpc3RzKHBvcnQpOgogICAgICAgICAgICB0aW1lLnNsZWVwKHNlbGYucmVtYWluaW5nKDAuNSwgc2VsZi53b3JrX2VuZCkpCiAgICAgICAgc2VsZi5jbG9zZSgpCiAgICAgICAgc2VsZi5yZXBvcnRbJ3VzYl9kaXNjb25uZWN0ZWQnXSA9IFRydWUKICAgICAgICBwcmludCgnVVNCIGRpc2Nvbm5lY3RlZDsgd2FpdGluZyBmb3IgdGhlIFBDIGNvbm5lY3Rpb24gdG8gcmV0dXJuLicsIGZsdXNoPVRydWUpCiAgICAgICAgc2VsZi5jb25uZWN0KHNlbGYud29ya19lbmQpCiAgICAgICAgcHJpbnQoJ1JlYWRlciByZWNvbm5lY3RlZDsgY29sbGVjdGluZyBhdXRoZW50aWNhdGlvbiBhbmQga2VybmVsIGxvZ3MuJywgZmx1c2g9VHJ1ZSkKICAgICAgICBzZWxmLmNvbGxlY3QoKQoKICAgIGRlZiBmaW5pc2goc2VsZik6CiAgICAgICAgdHJ5OgogICAgICAgICAgICBpZiBub3Qgc2VsZi5ib290ZWQ6CiAgICAgICAgICAgICAgICByZXR1cm4KICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgc2VsZi5yZXBvcnRbJ2Zhc3Rib290J10gPSBzZWxmLnByZXNlbnQoKQogICAgICAgICAgICBleGNlcHQgc3VicHJvY2Vzcy5TdWJwcm9jZXNzRXJyb3I6CiAgICAgICAgICAgICAgICBwYXNzCiAgICAgICAgICAgIGlmIG5vdCBzZWxmLnJlcG9ydFsnZmFzdGJvb3QnXToKICAgICAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgICAgICBpZiBzZWxmLnNoZWxsIGlzIE5vbmU6CiAgICAgICAgICAgICAgICAgICAgICAgIHNlbGYuY29ubmVjdChtaW4oc2VsZi5lbmQgLSA1LCB0aW1lLm1vbm90b25pYygpICsgNSkpCiAgICAgICAgICAgICAgICAgICAgc2VsZi5zaGVsbC5wb3J0LnNlbmQoJy9iaW4vcmVib290YmxcbicpCiAgICAgICAgICAgICAgICBleGNlcHQgKE9TRXJyb3IsIFN5c3RlbUV4aXQsIFRpbWVvdXRFcnJvcikgYXMgZXJyb3I6CiAgICAgICAgICAgICAgICAgICAgc2VsZi5yZXBvcnRbJ3JldHVybl9lcnJvciddID0gc3RyKGVycm9yKQogICAgICAgICAgICAgICAgICAgIHNlbGYuY2xvc2UoKQogICAgICAgICAgICAgICAgICAgIHNlbGYuY29ubmVjdChtaW4oc2VsZi5lbmQgLSA1LCB0aW1lLm1vbm90b25pYygpICsgNSkpCiAgICAgICAgICAgICAgICAgICAgc2VsZi5zaGVsbC5wb3J0LnNlbmQoJy9iaW4vcmVib290YmxcbicpCiAgICAgICAgICAgICAgICBmaW5hbGx5OgogICAgICAgICAgICAgICAgICAgIHNlbGYuY2xvc2UoKQogICAgICAgICAgICB3aGlsZSBub3Qgc2VsZi5yZXBvcnRbJ2Zhc3Rib290J106CiAgICAgICAgICAgICAgICBzZWxmLnJlbWFpbmluZygxKQogICAgICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgICAgIHNlbGYucmVwb3J0WydmYXN0Ym9vdCddID0gc2VsZi5wcmVzZW50KCkKICAgICAgICAgICAgICAgIGV4Y2VwdCBzdWJwcm9jZXNzLlN1YnByb2Nlc3NFcnJvcjoKICAgICAgICAgICAgICAgICAgICBwYXNzCiAgICAgICAgICAgICAgICBpZiBub3Qgc2VsZi5yZXBvcnRbJ2Zhc3Rib290J106CiAgICAgICAgICAgICAgICAgICAgdGltZS5zbGVlcChzZWxmLnJlbWFpbmluZygxKSkKICAgICAgICBleGNlcHQgKE9TRXJyb3IsIFN5c3RlbUV4aXQsIFRpbWVvdXRFcnJvciwgUnVudGltZUVycm9yLCBzdWJwcm9jZXNzLlN1YnByb2Nlc3NFcnJvcikgYXMgZXJyb3I6CiAgICAgICAgICAgIHNlbGYucmVwb3J0WydyZXR1cm5fZXJyb3InXSA9IHN0cihlcnJvcikKICAgICAgICBmaW5hbGx5OgogICAgICAgICAgICBzZWxmLmNsb3NlKCkKICAgICAgICAgICAgc2VsZi5yZXBvcnRbJ2VsYXBzZWRfc2Vjb25kcyddID0gcm91bmQodGltZS5tb25vdG9uaWMoKSAtIHNlbGYuc3RhcnRlZCwgMSkKICAgICAgICAgICAgKHNlbGYuYXJncy5vdXQgLyAncmVzdWx0Lmpzb24nKS53cml0ZV90ZXh0KGpzb24uZHVtcHMoc2VsZi5yZXBvcnQsIGluZGVudD0yKSArICdcbicpCgoKZGVmIG1haW4oKToKICAgIHBhcnNlciA9IGFyZ3BhcnNlLkFyZ3VtZW50UGFyc2VyKGRlc2NyaXB0aW9uPV9fZG9jX18pCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCctLXNlcmlhbCcsIHJlcXVpcmVkPVRydWUsIGhlbHA9J2Zhc3Rib290IGRldmljZSBzZXJpYWwnKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgnLS1yZWFkZXInLCByZXF1aXJlZD1UcnVlLCB0eXBlPVBhdGgsIGhlbHA9J2ltYWdlIGZyb20gcHJlcGFyZS1saW51eC1jaGFyZ2UtcmVhZGVyLnB5JykKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJy0tb3V0JywgdHlwZT1QYXRoLCBkZWZhdWx0PVJPT1QgLyAnYnVpbGQvc2hlbmctY2hhcmdlJyAvIHRpbWUuc3RyZnRpbWUoJyVZJW0lZC0lSCVNJVMnKSkKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJy0tcG9ydCcsIGhlbHA9J3JlYWRlciBVU0Igc2VyaWFsIHBhdGggd2hlbiBzZXZlcmFsIHBvcnRzIGFyZSBwcmVzZW50JykKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJy0tc25hcHNob3QnLCBhY3Rpb249J3N0b3JlX3RydWUnLCBoZWxwPSdjb2xsZWN0IHRoZSBjb25uZWN0ZWQgc291cmNlIHdpdGhvdXQgYSBjaGFyZ2VyIHN3YXAnKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgnLS13YWl0LXBkJywgdHlwZT1pbnQsIGRlZmF1bHQ9OTAsIGhlbHA9J1BEIGNvbm5lY3Rpb24gd2FpdCwgYXQgbW9zdCAxMjAgc2Vjb25kcycpCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCctLXRpbWVvdXQnLCB0eXBlPWludCwgZGVmYXVsdD0yNzAsIGhlbHA9J3RvdGFsIGhvc3QgdGltZSBpbmNsdWRpbmcgcmV0dXJuIHRvIGZhc3Rib290LCAxODAgdG8gMjcwIHNlY29uZHMnKQogICAgYXJncyA9IHBhcnNlci5wYXJzZV9hcmdzKCkKICAgIGFyZ3MucmVhZGVyID0gYXJncy5yZWFkZXIucmVzb2x2ZSgpCiAgICBpZiBub3QgYXJncy5yZWFkZXIuaXNfZmlsZSgpIG9yIG5vdCAxIDw9IGFyZ3Mud2FpdF9wZCA8PSAxMjAgb3Igbm90IDE4MCA8PSBhcmdzLnRpbWVvdXQgPD0gMjcwOgogICAgICAgIHBhcnNlci5lcnJvcigncmVxdWlyZSBhbiBleGlzdGluZyBjaGFyZ2UgcmVhZGVyLCAtLXdhaXQtcGQgMS4uMTIwIGFuZCAtLXRpbWVvdXQgMTgwLi4yNzAnKQogICAgYXJncy5vdXQubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQogICAgaG9sZF9hd2FrZSA9IE5vbmUKICAgIGlmIHN5cy5wbGF0Zm9ybSA9PSAnZGFyd2luJzoKICAgICAgICBob2xkX2F3YWtlID0gc3VicHJvY2Vzcy5Qb3BlbihbJy91c3IvYmluL2NhZmZlaW5hdGUnLCAnLWlzJywgJy13Jywgc3RyKG9zLmdldHBpZCgpKV0pCiAgICB0YXNrID0gQ2hhcmdlVGVzdChhcmdzKQogICAgdHJ5OgogICAgICAgIHRhc2sucnVuKCkKICAgIGV4Y2VwdCAoT1NFcnJvciwgU3lzdGVtRXhpdCwgVGltZW91dEVycm9yLCBWYWx1ZUVycm9yLCBSdW50aW1lRXJyb3IsIHN1YnByb2Nlc3MuU3VicHJvY2Vzc0Vycm9yKSBhcyBlcnJvcjoKICAgICAgICB0YXNrLnJlcG9ydFsnZXJyb3InXSA9IHN0cihlcnJvcikKICAgIGZpbmFsbHk6CiAgICAgICAgdHJ5OgogICAgICAgICAgICB0YXNrLmZpbmlzaCgpCiAgICAgICAgZmluYWxseToKICAgICAgICAgICAgaWYgaG9sZF9hd2FrZSBpcyBub3QgTm9uZToKICAgICAgICAgICAgICAgIGhvbGRfYXdha2UudGVybWluYXRlKCkKICAgIHByaW50KGYne2FyZ3Mub3V0fTogY2FwdHVyZSBleGl0PXt0YXNrLnJlcG9ydFsiYXV0aF9leGl0Il19LCBmYXN0Ym9vdD17dGFzay5yZXBvcnRbImZhc3Rib290Il19JywgZmx1c2g9VHJ1ZSkKICAgIGlmIHRhc2sucmVwb3J0LmdldCgnZXJyb3InKToKICAgICAgICBwcmludCh0YXNrLnJlcG9ydFsnZXJyb3InXSwgZmlsZT1zeXMuc3RkZXJyKQogICAgaWYgbm90IHRhc2sucmVwb3J0WydmYXN0Ym9vdCddOgogICAgICAgIHByaW50KCdGYXN0Ym9vdCB3YXMgbm90IG9ic2VydmVkIHdpdGhpbiB0aGUgaG9zdCB0aW1lIGxpbWl0LiBUaGUgcmVhZGVyIHJldGFpbnMgaXRzIDMwMC1zZWNvbmQgcmVib290YmwgdGltZXIuJywgZmlsZT1zeXMuc3RkZXJyKQogICAgY29tcGxldGVkID0gdGFzay5yZXBvcnRbJ2F1dGhfZXhpdCddID09IDAgaWYgYXJncy5zbmFwc2hvdCBlbHNlIHRhc2sucmVwb3J0LmdldCgnYXV0aF9jb21wbGV0ZWQnKQogICAgcmV0dXJuIDAgaWYgdGFzay5yZXBvcnRbJ2Zhc3Rib290J10gYW5kIGNvbXBsZXRlZCBhbmQgbm90IHRhc2sucmVwb3J0LmdldCgnZXJyb3InKSBlbHNlIDEKCgppZiBfX25hbWVfXyA9PSAnX19tYWluX18nOgogICAgc3lzLmV4aXQobWFpbigpKQo=
+#!/usr/bin/env python3
+"""Boot the charge reader, detach authentication, collect logs after a charger swap and return to fastboot."""
+import argparse
+import glob
+import gzip
+import importlib.util
+import json
+import os
+from pathlib import Path
+import shlex
+import subprocess
+import sys
+import time
+
+ROOT = Path(__file__).resolve().parents[1]
+spec = importlib.util.spec_from_file_location('read_sheng_log', ROOT / 'scripts/read-sheng-log.py')
+reader = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(reader)
+
+
+def detached_command(wait_pd, snapshot=False):
+    operation = '' if snapshot else f'--authenticate --wait-pd {wait_pd} '
+    job = f'''echo "$$" > /run/charge.started
+/bin/sheng-charge-setup {operation}--out /run/charge.log
+result=$?
+dmesg > /run/charge-dmesg.txt
+echo "$result" > /run/charge.status'''
+    # Ignored SIGHUP survives exec; setsid creates a session without a controlling terminal.
+    launch = "trap '' HUP\nexec setsid /bin/sh -c " + shlex.quote(job)
+    return ('/bin/sh -c ' + shlex.quote(launch) +
+            ' </dev/null >/run/charge-console.log 2>&1 & echo detached')
+
+
+class ChargeTest:
+    def __init__(self, args):
+        self.args = args
+        self.started = time.monotonic()
+        self.end = self.started + args.timeout
+        self.work_end = self.end - 30
+        self.shell = None
+        self.booted = False
+        self.report = dict(serial=args.serial, reader=str(args.reader), wait_pd=args.wait_pd,
+                           mode='snapshot' if args.snapshot else 'charger-swap',
+                           timeout=args.timeout, fastboot=False, auth_exit=None)
+
+    def remaining(self, limit, end=None):
+        remaining = (self.end if end is None else end) - time.monotonic()
+        if remaining <= 0:
+            raise TimeoutError('charge test reached its time limit')
+        return min(limit, remaining)
+
+    def fastboot(self, *command, timeout=10):
+        return subprocess.run(['fastboot', '-s', self.args.serial, *command], capture_output=True,
+                              text=True, check=True, timeout=self.remaining(timeout))
+
+    def present(self):
+        result = self.fastboot('devices', timeout=5)
+        return any(line.split() and line.split()[0] == self.args.serial for line in result.stdout.splitlines())
+
+    def close(self):
+        if self.shell is not None:
+            self.shell.close()
+            self.shell = None
+
+    def connect(self, end):
+        last = 'no USB serial port'
+        while time.monotonic() < end:
+            if self.report.get('job_pid') and self.present():
+                self.report['fastboot'] = True
+                raise RuntimeError('reader returned to fastboot before charge log collection')
+            ports = [self.args.port] if self.args.port else sorted(glob.glob('/dev/cu.usbmodem*'))
+            ports = [port for port in ports if os.path.exists(port)]
+            if len(ports) > 1:
+                raise RuntimeError('multiple USB serial ports: select the reader with --port')
+            if ports:
+                try:
+                    self.shell = reader.Shell(ports[0], min(end, time.monotonic() + 8))
+                    identity = self.shell.run('grep -aq sheng /proc/device-tree/compatible && '
+                                              'test -x /bin/sheng-charge-setup && echo SHENG_CHARGE_READER', 5)
+                    if b'SHENG_CHARGE_READER' not in identity:
+                        self.close()
+                        raise RuntimeError('the serial shell is not a sheng charge reader')
+                    self.shell.port.deadline = end
+                    return ports[0]
+                except (OSError, SystemExit, TimeoutError) as error:
+                    last = str(error)
+                    self.close()
+            time.sleep(min(0.5, self.remaining(0.5, end)))
+        raise TimeoutError('reader USB shell unavailable: ' + last)
+
+    def collect(self):
+        def status():
+            for attempt in range(3):
+                try:
+                    return self.shell.run('if [ -s /run/charge.status ]; then cat /run/charge.status; '
+                                          'else echo pending; fi', 5).decode().strip()
+                except (OSError, SystemExit, TimeoutError):
+                    if attempt == 2:
+                        raise
+                    self.close()
+                    self.report['shell_reconnects'] = self.report.get('shell_reconnects', 0) + 1
+                    self.connect(min(self.work_end, time.monotonic() + 8))
+        state = status()
+        while state == 'pending':
+            time.sleep(self.remaining(1, self.work_end))
+            state = status()
+        self.report['auth_exit'] = int(state)
+        self.shell.run('dmesg > /run/charge-dmesg-return.txt', 5)
+        for name in ('charge.log', 'charge-console.log', 'charge-dmesg.txt', 'charge-dmesg-return.txt', 'charge.status'):
+            exists = self.shell.run(f'test -f /run/{name} && echo present', 5)
+            if b'present' not in exists:
+                continue
+            data = gzip.decompress(self.shell.pull('/run/' + name, timeout=10, retries=3))
+            (self.args.out / name).write_bytes(data)
+        log_path = self.args.out / 'charge.log'
+        log = log_path.read_text(errors='replace') if log_path.exists() else ''
+        self.report['auth_completed'] = '[charge auth] state=16 result=' in log
+        self.report['source_not_pd'] = '[charge auth] source-not-pd' in log
+        self.report['source_changed'] = '[charge auth] source-changed' in log
+
+    def run(self):
+        if not self.present():
+            raise RuntimeError('the selected tablet must be in fastboot')
+        product = self.fastboot('getvar', 'product')
+        if not any(line.strip() == 'product: sheng' for line in (product.stdout + product.stderr).splitlines()):
+            raise RuntimeError('fastboot product must be sheng')
+        self.booted = True
+        self.fastboot('boot', str(self.args.reader), timeout=self.remaining(120, self.work_end))
+        port = self.connect(min(self.work_end, time.monotonic() + 60))
+        self.shell.port.deadline = self.work_end
+        window = max(0, int(self.work_end - time.monotonic() - 15))
+        if not self.args.snapshot and window < 150:
+            raise TimeoutError('reader startup left less than 150 seconds for the charger swap and log collection')
+        self.shell.run(detached_command(self.args.wait_pd, self.args.snapshot), 5)
+        started = self.shell.run('for i in 1 2 3 4 5; do [ -s /run/charge.started ] && break; '
+                                 'sleep 1; done; cat /run/charge.started', 8)
+        if not started.isdigit():
+            raise RuntimeError('detached authentication did not start')
+        self.report['job_pid'] = int(started)
+        if self.args.snapshot:
+            print('Collecting the connected source, battery and charge-pump readings.', flush=True)
+            self.collect()
+            return
+        window = max(0, int(self.work_end - time.monotonic() - 15))
+        print(f'Authentication runs independently of USB. Connect the PD charger now, leave it connected for '
+              f'140 seconds, then reconnect this PC within {window} seconds.', flush=True)
+        while os.path.exists(port):
+            time.sleep(self.remaining(0.5, self.work_end))
+        self.close()
+        self.report['usb_disconnected'] = True
+        print('USB disconnected; waiting for the PC connection to return.', flush=True)
+        self.connect(self.work_end)
+        print('Reader reconnected; collecting authentication and kernel logs.', flush=True)
+        self.collect()
+
+    def finish(self):
+        try:
+            if not self.booted:
+                return
+            try:
+                self.report['fastboot'] = self.present()
+            except subprocess.SubprocessError:
+                pass
+            if not self.report['fastboot']:
+                try:
+                    if self.shell is None:
+                        self.connect(min(self.end - 5, time.monotonic() + 5))
+                    self.shell.port.send('/bin/rebootbl\n')
+                except (OSError, SystemExit, TimeoutError) as error:
+                    self.report['return_error'] = str(error)
+                    self.close()
+                    self.connect(min(self.end - 5, time.monotonic() + 5))
+                    self.shell.port.send('/bin/rebootbl\n')
+                finally:
+                    self.close()
+            while not self.report['fastboot']:
+                self.remaining(1)
+                try:
+                    self.report['fastboot'] = self.present()
+                except subprocess.SubprocessError:
+                    pass
+                if not self.report['fastboot']:
+                    time.sleep(self.remaining(1))
+        except (OSError, SystemExit, TimeoutError, RuntimeError, subprocess.SubprocessError) as error:
+            self.report['return_error'] = str(error)
+        finally:
+            self.close()
+            self.report['elapsed_seconds'] = round(time.monotonic() - self.started, 1)
+            (self.args.out / 'result.json').write_text(json.dumps(self.report, indent=2) + '\n')
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--serial', required=True, help='fastboot device serial')
+    parser.add_argument('--reader', required=True, type=Path, help='image from prepare-linux-charge-reader.py')
+    parser.add_argument('--out', type=Path, default=ROOT / 'build/sheng-charge' / time.strftime('%Y%m%d-%H%M%S'))
+    parser.add_argument('--port', help='reader USB serial path when several ports are present')
+    parser.add_argument('--snapshot', action='store_true', help='collect the connected source without a charger swap')
+    parser.add_argument('--wait-pd', type=int, default=90, help='PD connection wait, at most 120 seconds')
+    parser.add_argument('--timeout', type=int, default=270, help='total host time including return to fastboot, 180 to 270 seconds')
+    args = parser.parse_args()
+    args.reader = args.reader.resolve()
+    if not args.reader.is_file() or not 1 <= args.wait_pd <= 120 or not 180 <= args.timeout <= 270:
+        parser.error('require an existing charge reader, --wait-pd 1..120 and --timeout 180..270')
+    args.out.mkdir(parents=True, exist_ok=True)
+    hold_awake = None
+    if sys.platform == 'darwin':
+        hold_awake = subprocess.Popen(['/usr/bin/caffeinate', '-is', '-w', str(os.getpid())])
+    task = ChargeTest(args)
+    try:
+        task.run()
+    except (OSError, SystemExit, TimeoutError, ValueError, RuntimeError, subprocess.SubprocessError) as error:
+        task.report['error'] = str(error)
+    finally:
+        try:
+            task.finish()
+        finally:
+            if hold_awake is not None:
+                hold_awake.terminate()
+    print(f'{args.out}: capture exit={task.report["auth_exit"]}, fastboot={task.report["fastboot"]}', flush=True)
+    if task.report.get('error'):
+        print(task.report['error'], file=sys.stderr)
+    if not task.report['fastboot']:
+        print('Fastboot was not observed within the host time limit. The reader retains its 300-second rebootbl timer.', file=sys.stderr)
+    completed = task.report['auth_exit'] == 0 if args.snapshot else task.report.get('auth_completed')
+    return 0 if task.report['fastboot'] and completed and not task.report.get('error') else 1
+
+
+if __name__ == '__main__':
+    sys.exit(main())

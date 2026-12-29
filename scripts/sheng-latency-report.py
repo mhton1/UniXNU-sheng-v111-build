@@ -1,1 +1,145 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJBY2NlcHRhbmNlIGZpZ3VyZXMgb2YgYSBzaGVuZyBsYXRlbmN5IGNhcHR1cmUsIGluc2lkZSB0b3VjaCB3aW5kb3dzIG9ubHkuCgpSZWFkcyBSVU4vZGlhZyAod3JpdHRlbiBieSByZWFkLXNoZW5nLWxvZy5weSkgYW5kIHByaW50cyBvbmUgSlNPTiBvYmplY3Q6CmZyYW1lIGludGVydmFscyB3aGlsZSBhIGZpbmdlciBtb3ZlcywgbGFyZ2UgR1BVIGFsbG9jYXRpb25zLCBmdWxsLXNjcmVlbgpwYXNzIHRpbWVzLCBzbG93IGNvbXBsZXRpb25zLCBlbmNvZGUgdGhyZWFkIHNjaGVkdWxpbmcgYW5kIGNsaWVudCBjcmFzaGVzLgoiIiIKaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBiaXNlY3QKaW1wb3J0IGNvbGxlY3Rpb25zCmltcG9ydCBqc29uCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgc3RydWN0CgoKZGVmIHBjdCh2YWx1ZXMsIHEpOgogICAgcmV0dXJuIHZhbHVlc1ttaW4obGVuKHZhbHVlcykgLSAxLCBpbnQocSAqIGxlbih2YWx1ZXMpKSldIGlmIHZhbHVlcyBlbHNlIE5vbmUKCgpkZWYgZnJhbWVfbWV0cmljcyhkaWFnKToKICAgIGZpbGVzID0gZGlhZyAvICdmaWxlcycKICAgIHRvdWNoX2Jsb2IgPSAoZmlsZXMgLyAna2VybmVsLnRvdWNoLmJpbicpLnJlYWRfYnl0ZXMoKQogICAgbWFnaWMsIHRvdGFsLCBrZXB0LCBfID0gc3RydWN0LnVucGFja19mcm9tKCc8NHNJSUknLCB0b3VjaF9ibG9iKQogICAgaWYgbWFnaWMgIT0gYidUQ0gxJyBvciBrZXB0ID4gdG90YWwgb3IgbGVuKHRvdWNoX2Jsb2IpICE9IDE2ICsgOCAqIGtlcHQ6CiAgICAgICAgcmFpc2UgVmFsdWVFcnJvcihmJ2ludmFsaWQgdG91Y2ggcmluZyBpbiB7ZmlsZXN9JykKICAgIHRvdWNoZXMgPSBzb3J0ZWQodCBmb3IgKHQsKSBpbiBzdHJ1Y3QuaXRlcl91bnBhY2soJzxRJywgdG91Y2hfYmxvYlsxNjoxNiArIGtlcHQgKiA4XSkpCiAgICBvdXQgPSB7fQoKICAgICMgRnJhbWUgaW50ZXJ2YWxzOiBkaXNwbGF5IGZsaXBzIChzd2FwIHJpbmcgZXZlbnQgNCkgd2l0aCBhIHRvdWNoIHJlcG9ydCBiZXR3ZWVuIHRoZW0uCiAgICBmbGlwcyA9IHNvcnRlZChpbnQobC5zcGxpdCgpWzFdKSBmb3IgbCBpbiBvcGVuKGZpbGVzIC8gJ2tlcm5lbC5yaW5ncy50eHQnKSBpZiBsLnN0YXJ0c3dpdGgoJ1MgJykgYW5kIGwuc3BsaXQoKVsyXSA9PSAnNCcpCiAgICBpbnRlcnZhbHMsIGNvbnRpbnVvdXMsIGdhcHMgPSBbXSwgW10sIDAKICAgIGZvciBhLCBiIGluIHppcChmbGlwcywgZmxpcHNbMTpdKToKICAgICAgICBpLCBqID0gYmlzZWN0LmJpc2VjdF9sZWZ0KHRvdWNoZXMsIGEpLCBiaXNlY3QuYmlzZWN0X2xlZnQodG91Y2hlcywgYikKICAgICAgICBpZiBqID4gaToKICAgICAgICAgICAgaW50ZXJ2YWxzLmFwcGVuZCgoYiAtIGEpIC8gMTAwMCkKICAgICAgICAgICAgIyBBdCAxMjAgSHosIGFsbG93IHVwIHRvIHR3byBzY2FuIHBlcmlvZHMgd2l0aG91dCBhIHJlcG9ydC4KICAgICAgICAgICAgIyBJbmNsdWRlIGJvdGggZmxpcCBib3VuZGFyaWVzIHNvIGEgbG9uZSB0YXAgYWZ0ZXIgYSBsb25nIGlkbGUgaXMgZXhjbHVkZWQuCiAgICAgICAgICAgIHVwZGF0ZXMgPSBbYSwgKnRvdWNoZXNbaTpqXSwgYl0KICAgICAgICAgICAgaWYgYWxsKHkgLSB4IDw9IDE2NzAwIGZvciB4LCB5IGluIHppcCh1cGRhdGVzLCB1cGRhdGVzWzE6XSkpOgogICAgICAgICAgICAgICAgY29udGludW91cy5hcHBlbmQoKGIgLSBhKSAvIDEwMDApCiAgICAgICAgaWYgYiAtIGEgPj0gMTAwMDAwIGFuZCBqIC0gaSA+PSAzOgogICAgICAgICAgICBnYXBzICs9IDEKICAgIGludGVydmFscy5zb3J0KCkKICAgIG91dFsnZnJhbWVfbXMnXSA9IHsnbic6IGxlbihpbnRlcnZhbHMpLCAncDUwJzogcGN0KGludGVydmFscywgLjUpLCAncDkwJzogcGN0KGludGVydmFscywgLjkpLCAncDk5JzogcGN0KGludGVydmFscywgLjk5KSwKICAgICAgICAgICAgICAgICAgICAgICAnbWF4JzogaW50ZXJ2YWxzWy0xXSBpZiBpbnRlcnZhbHMgZWxzZSBOb25lLAogICAgICAgICAgICAgICAgICAgICAgICdvdmVyXzUwbXMnOiBzdW0odCA+IDUwIGZvciB0IGluIGludGVydmFscyl9CiAgICBvdXRbJ3RvdWNoX2dhcHNfMTAwbXMnXSA9IGdhcHMKICAgIGNvbnRpbnVvdXMuc29ydCgpCiAgICBvdXRbJ2NvbnRpbnVvdXNfdG91Y2hfZnJhbWVfbXMnXSA9IHsKICAgICAgICAnbWF4X2hpZF9nYXBfdXMnOiAxNjcwMCwgJ24nOiBsZW4oY29udGludW91cyksICdwNTAnOiBwY3QoY29udGludW91cywgLjUpLAogICAgICAgICdwOTUnOiBwY3QoY29udGludW91cywgLjk1KSwgJ3A5OSc6IHBjdChjb250aW51b3VzLCAuOTkpLAogICAgICAgICdhdF9sZWFzdF8xMDBtcyc6IHN1bSh0ID49IDEwMCBmb3IgdCBpbiBjb250aW51b3VzKSwKICAgIH0KICAgIGNhZGVuY2UgPSBzb3J0ZWQoKGIgLSBhKSAvIDEwMDAgZm9yIGEsIGIgaW4gemlwKHRvdWNoZXMsIHRvdWNoZXNbMTpdKSBpZiBiIC0gYSA8PSA1MDAwMCkKICAgIG91dFsnaGlkX2ludGVydmFsX21zJ10gPSB7J21heF9nYXBfdXMnOiA1MDAwMCwgJ24nOiBsZW4oY2FkZW5jZSksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICdwNTAnOiBwY3QoY2FkZW5jZSwgLjUpLCAncDk1JzogcGN0KGNhZGVuY2UsIC45NSksICdwOTknOiBwY3QoY2FkZW5jZSwgLjk5KX0KCiAgICByZXR1cm4gb3V0CgoKZGVmIHJlcG9ydChkaWFnKToKICAgIGZpbGVzID0gZGlhZyAvICdmaWxlcycKICAgIHdpbmRvd3MgPSBqc29uLmxvYWRzKChkaWFnIC8gJ2xhdGVuY3kudG91Y2gtd2luZG93cy5qc29uJykucmVhZF90ZXh0KCkpWyd3aW5kb3dzJ10KCiAgICBkZWYgaW5zaWRlKHVzKToKICAgICAgICByZXR1cm4gYW55KHdbJ2JlZ2luX3VzJ10gPD0gdXMgPD0gd1snZW5kX3VzJ10gZm9yIHcgaW4gd2luZG93cykKCiAgICBvdXQgPSB7J3RvdWNoX3dpbmRvd3MnOiBsZW4od2luZG93cyksICd0b3VjaF9zZWNvbmRzJzogcm91bmQoc3VtKHdbJ2VuZF91cyddIC0gd1snYmVnaW5fdXMnXSBmb3IgdyBpbiB3aW5kb3dzKSAvIDFlNiwgMSl9CgogICAgb3V0LnVwZGF0ZShmcmFtZV9tZXRyaWNzKGRpYWcpKQoKICAgICMgTGFyZ2UgR1BVIGFsbG9jYXRpb25zOiBwYWdlIHdpcmluZyBwZXIgNjQgTWlCIGZyb20ga2VybmVsLmJvYWxsb2MuYmluLCBydW50aW1lIGFsbG9jYXRpb24gdGltZXMgZnJvbSB0aGUgZnJhbWUgdHJhY2UuCiAgICBibG9iID0gKGZpbGVzIC8gJ2tlcm5lbC5ib2FsbG9jLmJpbicpLnJlYWRfYnl0ZXMoKQogICAgXywgXywgY291bnQsIF8gPSBzdHJ1Y3QudW5wYWNrX2Zyb20oJzw0SScsIGJsb2IpCiAgICB3aXJlcyA9IFtdCiAgICBmb3IgaSBpbiByYW5nZShjb3VudCk6CiAgICAgICAgZW50ZXJlZCwga2liLCBfLCBsaW1pdF91cywgY3JlYXRlX3VzLCB3aXJlX3VzID0gc3RydWN0LnVucGFja19mcm9tKCc8UUlJSUlJJywgYmxvYiwgMTYgKyBpICogMjU2KQogICAgICAgIGlmIGtpYiA+PSAzMjc2OCBhbmQgaW5zaWRlKGVudGVyZWQpOgogICAgICAgICAgICB3aXJlcy5hcHBlbmQocm91bmQod2lyZV91cyAvIDEwMDAgKiA2NTUzNiAvIGtpYiwgMSkpCiAgICB3aXJlcy5zb3J0KCkKICAgIG91dFsnd2lyZV9tc19wZXJfNjRtaWInXSA9IHsnbic6IGxlbih3aXJlcyksICdwNTAnOiBwY3Qod2lyZXMsIC41KSwgJ21heCc6IHdpcmVzWy0xXSBpZiB3aXJlcyBlbHNlIE5vbmV9CiAgICBmcm9udGVuZCA9IFtqc29uLmxvYWRzKGwpIGZvciBsIGluIG9wZW4oZGlhZyAvICdsYXRlbmN5LmZyb250ZW5kLmpzb25sJyldCiAgICBtZW1vcnksIGNvbXBsZXRpb24gPSB7fSwge30KICAgIGZvciByb3cgaW4gZnJvbnRlbmQ6CiAgICAgICAgaWYgcm93WyduYW1lJ10gPT0gJ3J1bnRpbWVfc3RhZ2Vfd2lkZSc6CiAgICAgICAgICAgIGlmIDQwIDw9IHJvd1snc3RhZ2UnXSA8PSA0NzoKICAgICAgICAgICAgICAgIG1lbW9yeS5zZXRkZWZhdWx0KHJvd1sncnVudGltZSddLCB7fSlbcm93WydzdGFnZSddXSA9IChyb3dbJ3VzJ10sIHJvd1snYXJndW1lbnQnXSkKICAgICAgICAgICAgZWxpZiA1MyA8PSByb3dbJ3N0YWdlJ10gPD0gNTc6CiAgICAgICAgICAgICAgICBjb21wbGV0aW9uLnNldGRlZmF1bHQocm93WydydW50aW1lJ10sIHt9KVtyb3dbJ3N0YWdlJ11dID0gcm93Wyd1cyddCiAgICBhbGxvY2F0aW9ucyA9IHNvcnRlZCgoKHNbNDRdWzBdIC0gc1s0MF1bMF0pIC8gMTAwMCBmb3IgcyBpbiBtZW1vcnkudmFsdWVzKCkKICAgICAgICAgICAgICAgICAgICAgICAgICBpZiA0MCBpbiBzIGFuZCA0NCBpbiBzIGFuZCBzWzQ0XVsxXSA9PSAxIGFuZCBzLmdldCg0MiwgKDAsIDApKVsxXSA+PSAzMjc2OCBhbmQgaW5zaWRlKHNbNDBdWzBdKSksIHJldmVyc2U9VHJ1ZSkKICAgIG91dFsnYWxsb2NhdGlvbnNfb3Zlcl81MG1zJ10gPSBzdW0oYSA+IDUwIGZvciBhIGluIGFsbG9jYXRpb25zKQogICAgb3V0WydhbGxvY2F0aW9uX21heF9tcyddID0gYWxsb2NhdGlvbnNbMF0gaWYgYWxsb2NhdGlvbnMgZWxzZSAwCiAgICBvdXRbJ2NvbXBsZXRpb25zX292ZXJfMjBtcyddID0gc3VtKDEgZm9yIHMgaW4gY29tcGxldGlvbi52YWx1ZXMoKSBpZiA1MyBpbiBzIGFuZCA1NyBpbiBzIGFuZCBzWzU3XSAtIHNbNTNdID4gMjAwMDAgYW5kIGluc2lkZShzWzUzXSkpCgogICAgcGFzc2VzID0gc29ydGVkKHJbJ2dwdV9lbGFwc2VkX3VzJ10gLyAxMDAwIGZvciByIGluIGZyb250ZW5kCiAgICAgICAgICAgICAgICAgICAgaWYgclsnbmFtZSddID09ICdncHVfcGFzcycgYW5kIHIuZ2V0KCdncHVfZWxhcHNlZF91cycpIGFuZCByWyd3aWR0aCddID49IDMwMDAgYW5kIGluc2lkZShyWyd1cyddKSkKICAgIG91dFsnZnVsbHNjcmVlbl9wYXNzX21zJ10gPSB7J24nOiBsZW4ocGFzc2VzKSwgJ3A5NSc6IHBjdChwYXNzZXMsIC45NSksICdtYXgnOiBwYXNzZXNbLTFdIGlmIHBhc3NlcyBlbHNlIE5vbmUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICdvdmVyXzhfMzMnOiBzdW0ocCA+IDguMzMzIGZvciBwIGluIHBhc3Nlcyl9CiAgICBlbmNvZGUgPSBzb3J0ZWQoKHJbJ2VsYXBzZWRfdXMnXSAvIDEwMDAgZm9yIHIgaW4gZnJvbnRlbmQgaWYgclsnbmFtZSddID09ICdjcHVfZGV0YWlsJyBhbmQgci5nZXQoJ3BoYXNlJykgPT0gMgogICAgICAgICAgICAgICAgICAgICBhbmQgci5nZXQoJ2RldGFpbF9uYW1lJykgPT0gJ2VuY29kaW5nJyBhbmQgaW5zaWRlKHJbJ3VzJ10pKSwgcmV2ZXJzZT1UcnVlKQogICAgb3V0WydlbmNvZGVfY2FsbHNfb3Zlcl8zMG1zJ10gPSBzdW0oZSA+IDMwIGZvciBlIGluIGVuY29kZSkKICAgIG91dFsnZW5jb2RlX2NhbGxfbWF4X21zJ10gPSBlbmNvZGVbMF0gaWYgZW5jb2RlIGVsc2UgMAoKICAgICMgRW5jb2RlIHRocmVhZCAoYmFja2JvYXJkZCByb2xlIDIpIHByaW9yaXR5IGFuZCBydW4tcXVldWUgc2hhcmUgZnJvbSB0aGUgY2xpZW50IHNhbXBsZXIuCiAgICBibG9iID0gKGZpbGVzIC8gJ2tlcm5lbC5jbGllbnQuYmluJykucmVhZF9ieXRlcygpCiAgICBfLCBfLCBjb3VudCwgXyA9IHN0cnVjdC51bnBhY2tfZnJvbSgnPDRJJywgYmxvYikKICAgIHNhbXBsZSA9IHN0cnVjdC5TdHJ1Y3QoJzxRaUhoSWlRUTExUScpCiAgICBwaWRzID0ge30KICAgIGZvciBsaW5lIGluIG9wZW4oZmlsZXMgLyAna2VybmVsLnJpbmdzLnR4dCcpOgogICAgICAgIGlmIGxpbmUuc3RhcnRzd2l0aCgnQyAnKToKICAgICAgICAgICAgcGFydHMgPSBsaW5lLnNwbGl0KCkKICAgICAgICAgICAgcGlkcy5zZXRkZWZhdWx0KHBhcnRzWzRdLCBpbnQocGFydHNbMV0pKQogICAgc2VydmVyID0gcGlkcy5nZXQoJ2JhY2tib2FyZGQnKQogICAgcHJpb3JpdGllcywgcXVldWVkLCB0b3RhbCA9IGNvbGxlY3Rpb25zLkNvdW50ZXIoKSwgMCwgMAogICAgZm9yIGkgaW4gcmFuZ2UoY291bnQpOgogICAgICAgIHIgPSBzYW1wbGUudW5wYWNrX2Zyb20oYmxvYiwgMTYgKyBpICogMTI4KQogICAgICAgIGlmIHJbMV0gPT0gc2VydmVyIGFuZCAoclsyXSA+PiAxMikgJiAzID09IDIgYW5kIG5vdCByWzJdICYgMHg0MDAwIGFuZCBpbnNpZGUoclswXSk6CiAgICAgICAgICAgIHRvdGFsICs9IDEKICAgICAgICAgICAgcHJpb3JpdGllc1tyWzNdXSArPSAxCiAgICAgICAgICAgIHF1ZXVlZCArPSBib29sKHJbMl0gJiAweDgwMDApCiAgICBvdXRbJ2VuY29kZV90aHJlYWQnXSA9IHsnc2FtcGxlcyc6IHRvdGFsLCAncHJpb3JpdGllcyc6IHByaW9yaXRpZXMubW9zdF9jb21tb24oMyksICdydW5fcXVldWVfc2hhcmUnOiByb3VuZChxdWV1ZWQgLyB0b3RhbCwgMykgaWYgdG90YWwgZWxzZSBOb25lfQoKICAgICMgQ2xpZW50IGNyYXNoZXM6IHNpZ25hbCBleGl0cyBieSBuYW1lLgogICAgbmFtZXMsIGNyYXNoZXMgPSB7fSwgY29sbGVjdGlvbnMuQ291bnRlcigpCiAgICByb3dzID0gW2pzb24ubG9hZHMobCkgZm9yIGwgaW4gb3BlbihkaWFnIC8gJ2xhdGVuY3kuanNvbmwnKV0KICAgIGZvciByb3cgaW4gcm93czoKICAgICAgICBpZiByb3dbJ2tpbmQnXSA9PSAxNDoKICAgICAgICAgICAgbmFtZXNbcm93WydmaWVsZHMnXVsndGFza19waWQnXV0gPSByb3cuZ2V0KCd0ZXh0JykKICAgIGZvciByb3cgaW4gcm93czoKICAgICAgICBpZiByb3dbJ2tpbmQnXSA9PSAyMiBhbmQgcm93WydmaWVsZHMnXVsnc3RhdHVzJ10gJiAxMjcgaW4gKDQsIDUsIDYsIDksIDEwLCAxMSk6CiAgICAgICAgICAgIGNyYXNoZXNbbmFtZXMuZ2V0KHJvd1snZmllbGRzJ11bJ3N1YmplY3RfcGlkJ10sIHN0cihyb3dbJ2ZpZWxkcyddWydzdWJqZWN0X3BpZCddKSldICs9IDEKICAgIG91dFsnY3Jhc2hlcyddID0gZGljdChjcmFzaGVzKQogICAgcHJvYmxlbXMgPSBkaWFnIC8gJ2dwdScgLyAnZXZlbnRzLmpzb25sJwogICAgaWYgcHJvYmxlbXMuZXhpc3RzKCk6CiAgICAgICAgb3V0WydyZWZ1c2FscyddID0gc29ydGVkKHsoclsncGlkJ10sIHJbJ3RleHQnXSkgZm9yIHIgaW4gbWFwKGpzb24ubG9hZHMsIG9wZW4ocHJvYmxlbXMpKSBpZiByWydldmVudCddID09IDY1fSkKICAgIHJldHVybiBvdXQKCgppZiBfX25hbWVfXyA9PSAnX19tYWluX18nOgogICAgcGFyc2VyID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoZGVzY3JpcHRpb249X19kb2NfXykKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJ2RpYWcnLCB0eXBlPVBhdGgsIGhlbHA9J1JVTi9kaWFnIG9mIHJlYWQtc2hlbmctbG9nLnB5JykKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJy0tZnJhbWVzLW9ubHknLCBhY3Rpb249J3N0b3JlX3RydWUnLCBoZWxwPSdjb21wYXJlIGZsaXBzIGFuZCBISUQgY2FkZW5jZSB1c2luZyBvbmx5IHRoZSB0d28ga2VybmVsIHJpbmdzJykKICAgIGFyZ3MgPSBwYXJzZXIucGFyc2VfYXJncygpCiAgICBwcmludChqc29uLmR1bXBzKGZyYW1lX21ldHJpY3MoYXJncy5kaWFnKSBpZiBhcmdzLmZyYW1lc19vbmx5IGVsc2UgcmVwb3J0KGFyZ3MuZGlhZyksIGluZGVudD0xKSkK
+#!/usr/bin/env python3
+"""Acceptance figures of a sheng latency capture, inside touch windows only.
+
+Reads RUN/diag (written by read-sheng-log.py) and prints one JSON object:
+frame intervals while a finger moves, large GPU allocations, full-screen
+pass times, slow completions, encode thread scheduling and client crashes.
+"""
+import argparse
+import bisect
+import collections
+import json
+from pathlib import Path
+import struct
+
+
+def pct(values, q):
+    return values[min(len(values) - 1, int(q * len(values)))] if values else None
+
+
+def frame_metrics(diag):
+    files = diag / 'files'
+    touch_blob = (files / 'kernel.touch.bin').read_bytes()
+    magic, total, kept, _ = struct.unpack_from('<4sIII', touch_blob)
+    if magic != b'TCH1' or kept > total or len(touch_blob) != 16 + 8 * kept:
+        raise ValueError(f'invalid touch ring in {files}')
+    touches = sorted(t for (t,) in struct.iter_unpack('<Q', touch_blob[16:16 + kept * 8]))
+    out = {}
+
+    # Frame intervals: display flips (swap ring event 4) with a touch report between them.
+    flips = sorted(int(l.split()[1]) for l in open(files / 'kernel.rings.txt') if l.startswith('S ') and l.split()[2] == '4')
+    intervals, continuous, gaps = [], [], 0
+    for a, b in zip(flips, flips[1:]):
+        i, j = bisect.bisect_left(touches, a), bisect.bisect_left(touches, b)
+        if j > i:
+            intervals.append((b - a) / 1000)
+            # At 120 Hz, allow up to two scan periods without a report.
+            # Include both flip boundaries so a lone tap after a long idle is excluded.
+            updates = [a, *touches[i:j], b]
+            if all(y - x <= 16700 for x, y in zip(updates, updates[1:])):
+                continuous.append((b - a) / 1000)
+        if b - a >= 100000 and j - i >= 3:
+            gaps += 1
+    intervals.sort()
+    out['frame_ms'] = {'n': len(intervals), 'p50': pct(intervals, .5), 'p90': pct(intervals, .9), 'p99': pct(intervals, .99),
+                       'max': intervals[-1] if intervals else None,
+                       'over_50ms': sum(t > 50 for t in intervals)}
+    out['touch_gaps_100ms'] = gaps
+    continuous.sort()
+    out['continuous_touch_frame_ms'] = {
+        'max_hid_gap_us': 16700, 'n': len(continuous), 'p50': pct(continuous, .5),
+        'p95': pct(continuous, .95), 'p99': pct(continuous, .99),
+        'at_least_100ms': sum(t >= 100 for t in continuous),
+    }
+    cadence = sorted((b - a) / 1000 for a, b in zip(touches, touches[1:]) if b - a <= 50000)
+    out['hid_interval_ms'] = {'max_gap_us': 50000, 'n': len(cadence),
+                              'p50': pct(cadence, .5), 'p95': pct(cadence, .95), 'p99': pct(cadence, .99)}
+
+    return out
+
+
+def report(diag):
+    files = diag / 'files'
+    windows = json.loads((diag / 'latency.touch-windows.json').read_text())['windows']
+
+    def inside(us):
+        return any(w['begin_us'] <= us <= w['end_us'] for w in windows)
+
+    out = {'touch_windows': len(windows), 'touch_seconds': round(sum(w['end_us'] - w['begin_us'] for w in windows) / 1e6, 1)}
+
+    out.update(frame_metrics(diag))
+
+    # Large GPU allocations: page wiring per 64 MiB from kernel.boalloc.bin, runtime allocation times from the frame trace.
+    blob = (files / 'kernel.boalloc.bin').read_bytes()
+    _, _, count, _ = struct.unpack_from('<4I', blob)
+    wires = []
+    for i in range(count):
+        entered, kib, _, limit_us, create_us, wire_us = struct.unpack_from('<QIIIII', blob, 16 + i * 256)
+        if kib >= 32768 and inside(entered):
+            wires.append(round(wire_us / 1000 * 65536 / kib, 1))
+    wires.sort()
+    out['wire_ms_per_64mib'] = {'n': len(wires), 'p50': pct(wires, .5), 'max': wires[-1] if wires else None}
+    frontend = [json.loads(l) for l in open(diag / 'latency.frontend.jsonl')]
+    memory, completion = {}, {}
+    for row in frontend:
+        if row['name'] == 'runtime_stage_wide':
+            if 40 <= row['stage'] <= 47:
+                memory.setdefault(row['runtime'], {})[row['stage']] = (row['us'], row['argument'])
+            elif 53 <= row['stage'] <= 57:
+                completion.setdefault(row['runtime'], {})[row['stage']] = row['us']
+    allocations = sorted(((s[44][0] - s[40][0]) / 1000 for s in memory.values()
+                          if 40 in s and 44 in s and s[44][1] == 1 and s.get(42, (0, 0))[1] >= 32768 and inside(s[40][0])), reverse=True)
+    out['allocations_over_50ms'] = sum(a > 50 for a in allocations)
+    out['allocation_max_ms'] = allocations[0] if allocations else 0
+    out['completions_over_20ms'] = sum(1 for s in completion.values() if 53 in s and 57 in s and s[57] - s[53] > 20000 and inside(s[53]))
+
+    passes = sorted(r['gpu_elapsed_us'] / 1000 for r in frontend
+                    if r['name'] == 'gpu_pass' and r.get('gpu_elapsed_us') and r['width'] >= 3000 and inside(r['us']))
+    out['fullscreen_pass_ms'] = {'n': len(passes), 'p95': pct(passes, .95), 'max': passes[-1] if passes else None,
+                                 'over_8_33': sum(p > 8.333 for p in passes)}
+    encode = sorted((r['elapsed_us'] / 1000 for r in frontend if r['name'] == 'cpu_detail' and r.get('phase') == 2
+                     and r.get('detail_name') == 'encoding' and inside(r['us'])), reverse=True)
+    out['encode_calls_over_30ms'] = sum(e > 30 for e in encode)
+    out['encode_call_max_ms'] = encode[0] if encode else 0
+
+    # Encode thread (backboardd role 2) priority and run-queue share from the client sampler.
+    blob = (files / 'kernel.client.bin').read_bytes()
+    _, _, count, _ = struct.unpack_from('<4I', blob)
+    sample = struct.Struct('<QiHhIiQQ11Q')
+    pids = {}
+    for line in open(files / 'kernel.rings.txt'):
+        if line.startswith('C '):
+            parts = line.split()
+            pids.setdefault(parts[4], int(parts[1]))
+    server = pids.get('backboardd')
+    priorities, queued, total = collections.Counter(), 0, 0
+    for i in range(count):
+        r = sample.unpack_from(blob, 16 + i * 128)
+        if r[1] == server and (r[2] >> 12) & 3 == 2 and not r[2] & 0x4000 and inside(r[0]):
+            total += 1
+            priorities[r[3]] += 1
+            queued += bool(r[2] & 0x8000)
+    out['encode_thread'] = {'samples': total, 'priorities': priorities.most_common(3), 'run_queue_share': round(queued / total, 3) if total else None}
+
+    # Client crashes: signal exits by name.
+    names, crashes = {}, collections.Counter()
+    rows = [json.loads(l) for l in open(diag / 'latency.jsonl')]
+    for row in rows:
+        if row['kind'] == 14:
+            names[row['fields']['task_pid']] = row.get('text')
+    for row in rows:
+        if row['kind'] == 22 and row['fields']['status'] & 127 in (4, 5, 6, 9, 10, 11):
+            crashes[names.get(row['fields']['subject_pid'], str(row['fields']['subject_pid']))] += 1
+    out['crashes'] = dict(crashes)
+    problems = diag / 'gpu' / 'events.jsonl'
+    if problems.exists():
+        out['refusals'] = sorted({(r['pid'], r['text']) for r in map(json.loads, open(problems)) if r['event'] == 65})
+    return out
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('diag', type=Path, help='RUN/diag of read-sheng-log.py')
+    parser.add_argument('--frames-only', action='store_true', help='compare flips and HID cadence using only the two kernel rings')
+    args = parser.parse_args()
+    print(json.dumps(frame_metrics(args.diag) if args.frames_only else report(args.diag), indent=1))

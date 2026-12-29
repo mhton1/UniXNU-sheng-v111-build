@@ -1,1 +1,151 @@
-IyBVbmlYTlUgc2hlbmcKClvkuK3mloddKFJFQURNRS56aC1DTi5tZCkKClBhcnQgb2YgW1VuaVhOVV0oaHR0cHM6Ly9naXRodWIuY29tL1VuaVhOVS9VbmlYTlUpLiBYaWFvbWkgUGFkIDZTIFBybyAxMi40IChgc2hlbmdgLCBTTTg1NTApLCBiYXNlZCBvbiBbVW5pWE5VLXNtODU1MC1jb21tb25dKGh0dHBzOi8vZ2l0aHViLmNvbS9VbmlYTlUvVW5pWE5VLXNtODU1MC1jb21tb24pLgoKVGFyZ2V0OiAqKm1hY09TIDI3LjMgKGAyNkM1MDM1cmApKiogKDE2SyBDUFUgLyA0SyBHUFUgaHlicmlkLCBgTmF0aXZlTWV0YWxgKS4KaVBhZE9TIChgMjdgIC8gYDI2YCAvIGAxN2ApIGlzIHVubWFpbnRhaW5lZCBhbmQgdW50ZXN0ZWQgcmVjZW50bHkuCgojIyBTdGF0dXMgKG1hY09TIDI3LjMpCgp8IEZlYXR1cmUgfCBTdGF0dXMgfCBEZXRhaWxzIHwKfCAtLS0gfCAtLS0gfCAtLS0gfAp8IENQVSB8IOKchSBXb3JraW5nIHwgU004NTUwIDgtY29yZSwgMTZLLzRLIGh5YnJpZCwgRWRnZSwgRFZGUywgRERSIEJDTSwgdGhlcm1hbCB8CnwgR1BVIHwg4pyFIFdvcmtpbmcgfCBBZHJlbm8gNzQwIChgTmF0aXZlTWV0YWxgKSwgRENWUywgTExDQyB8CnwgSW50ZXJuYWwgRGlzcGxheSB8IOKchSBXb3JraW5nIHwgMTIwIEh6IGR1YWwtRFNJLCBEUFUgOS4wIDQtbGF5ZXIgc2Nhbm91dCwgVUJXQyA0LjAsIEhXIFZTeW5jLCBiYWNrbGlnaHQgfAp8IEV4dGVybmFsIERpc3BsYXkgfCDinIUgV29ya2luZyB8IFVTQi1DIERQIEFsdC1Nb2RlLCBEUFUgOS4wIFVCV0MgNC4wLCBIVyBWU3luYywgaG90cGx1ZyB8CnwgVmlkZW8gRGVjb2RlIHwg4pyFIFdvcmtpbmcgfCBgUWNvbUlyaXNgICsgVmlkZW9Ub29sYm94IEhXIGRlY29kZSAoSC4yNjQgLyBIRVZDIC8gVlA5IC8gQVYxKSB8CnwgU3RvcmFnZSB8IOKchSBXb3JraW5nIHwgTmF0aXZlIFVGUyByb290LCBwZXJzaXN0ZW50IEFQRlMgRGF0YSB8CnwgVG91Y2ggfCDinIUgV29ya2luZyB8IE5vdmF0ZWsgU1BJIHRvdWNoLCBwYWxtIHJlamVjdGlvbiwgd2FrZSByZWNvdmVyeSB8CnwgS2V5Ym9hcmQgJiBJbnB1dCB8IOKchSBXb3JraW5nIHwgUG9nbyBjb3ZlciwgdHJhY2twYWQsIGJhY2tsaWdodCwgbGlkIEhhbGwsIFVTQi9CVCBrZXlib2FyZHMgJiBtaWNlIHwKfCBVU0ItQyAmIE9URyB8IOKchSBXb3JraW5nIHwgRFdDMyBEZXZpY2UgKyB4SENJIEhvc3QvT1RHIChkcml2ZXMsIGRvY2tzLCBodWJzKSwgVUNTSSwgUFM1MTY5IHwKfCBXaS1GaSAmIE5ldCB8IOKchSBXb3JraW5nIHwgV0NONzg1MCAyLjQvNSBHSHosIEFXREwsIFVTQiBFdGhlcm5ldCB8CnwgQWlyRHJvcCB8IOKchSBXb3JraW5nIHwgRXZlcnlvbmUgb25seSB8CnwgQmx1ZXRvb3RoIHwg4pyFIFdvcmtpbmcgfCBXQ043ODUwIEhDSSwgYXVkaW8gJiBISUQgfAp8IEF1ZGlvICYgTWljIHwg4pyFIFdvcmtpbmcgfCA4LXNwZWFrZXIgRG9sYnkvQ1MzNUw0MyBIQUwsIDQtbWljIFNvdW5kV2lyZSB8CnwgQmF0dGVyeSAmIENoYXJnZSB8IOKchSBXb3JraW5nIHwgRHVhbC1nYXVnZSwgUEQvTWlQUFMsIG9mZmljaWFsIHRoZXJtYWwgJiBieXBhc3MsIHBvZ28gY29vcmRpbmF0aW9uIHwKfCBTbGVlcCAmIFdha2UgfCDinIUgV29ya2luZyB8IERpc3BsYXkgc3RhbmRieSwgbGlkL3Bvd2VyLWJ1dHRvbiBzbGVlcCAmIHdha2UsIGNvcmUgUFNDSSB3YWl0IHwKfCBBbWJpZW50IExpZ2h0IHwg4pyFIFdvcmtpbmcgfCBRTUkvU05TIEFMUyBhdXRvLWJyaWdodG5lc3MgfAp8IFRvdWNoIElEIHwg4pyFIFdvcmtpbmcgfCBOYXRpdmUgVG91Y2ggSUQgKEZQQzEwMjAgKyBgTmF0aXZlVG91Y2hJRGAgLyBgc2hlbmctYmlvbWV0cmljZGAsIGF1dG8gVEEgZXh0cmFjdGlvbikgfAp8IEJ1dHRvbnMgJiBMRUQgfCDinIUgV29ya2luZyB8IFBvd2VyL3ZvbHVtZSBrZXlzLCBzdGF0dXMgTEVEIHwKfCBDYW1lcmEgfCDinIUgV29ya2luZyB8IFZpcnR1YWwgVVZDIDEuMSAoYFFjb21DYW1lcmFgIHZpYSBgY2FtPTFgKSB8CnwgQXBwbGUgU2VydmljZXMgfCDinIUgV29ya2luZyB8IEFwcGxlIElEIC8gaUNsb3VkLCBNYWMgQXBwIFN0b3JlLCBBaXJQbGF5LCBBcHBsZSBNdXNpYyB8CgojIyMgQ2hlY2tpbmcgaW50ZXJuYWwgZGlzcGxheSBsYXllcnMKCk9uIG1hY09TIDI3LjMgKGAyNkM1MDM1cmApLCB0YWtlIHR3byBzbmFwc2hvdHMgd2l0aApgc3lzY3RsIC1uIGtlcm4udW5peG51X2Rpc3BfZGlhZ2AgZHVyaW5nIG5hdGl2ZSB2aWRlbyBwbGF5YmFjayBvbiB0aGUgaW50ZXJuYWwKcGFuZWwuIENvbXBhcmUgdGhlIGBbZHB1OSBsYXllcnNdYCAqKmxhdGNoZWQqKiBjb3VudGVycyBmb3IgMCB0aHJvdWdoIDQgbGF5ZXJzLgpGb3VyIGxheWVycyBhcmUgZW5hYmxlZCBieSBkZWZhdWx0IChkZWRpY2F0ZWQgY3Vyc29yIGluIHNsb3QgMykuIFRoZSBjb21wb3NpdG9yIGNhbiBjb21iaW5lIHNldmVyYWwgd2luZG93cyBpbnRvIG9uZSBzdXJmYWNlLgoKVGhlIGBbZHB1OSBtb3Rpb25dYCByb3cgY291bnRzIHN1Y2Nlc3NmdWwgc3VibWlzc2lvbnMuIGBmbGlwYCB1cGRhdGVzIGFkZHJlc3NlcywKYGN1cnNvcmAgbW92ZXMgYSBwb2ludGVyLCBgY29tYmluZWRgIG1vdmVzIHRoZSBkZWRpY2F0ZWQgY3Vyc29yIGFuZCBzd2l0Y2hlcwpkZXNrdG9wIGJ1ZmZlcnMgaW4gb25lIGZsdXNoLCBgdmlkZW9gIG1vdmVzIGEgdmlkZW8gcGxhbmUsIGFuZCBgZnVsbGAgcHJvZ3JhbXMKdGhlIGVudGlyZSByb3V0ZS4gYHNwbGl0X2Nyb3BgIGFuZCBgZmFsbGJhY2tgIGFyZSBzdWJzZXRzLiBBIHN1Ym1pc3Npb24gY2FuCnN0aWxsIGJlIHdhaXRpbmcgZm9yIHRoZSBwYW5lbC4gQ2hlY2sgdGhlIGxhdGNoZWQgY291bnRlcnMgc2VwYXJhdGVseS4KClRoZSBgW2RwdTkgdmlkZW9dYCByb3cgY291bnRzIHZpZGVvIHN1Ym1pc3Npb25zIGFuZCB0cmFuc2l0aW9ucyBvZmYgdmlkZW8uCkFmdGVyIGEgZmx1c2gsIGBkb25lYCByZXF1aXJlcyB0aGUgQ1RMIGJpdHMgdG8gY2xlYXIgYW5kIGJvdGggRFNJIGxpbmtzIHRvCmFkdmFuY2UuIGB3YWl0X2xlZnRgIGFuZCBgd2FpdF9yaWdodGAgY291bnQgc3VibWlzc2lvbnMgdGhhdCB3YWl0ZWQgb24gb25lCmxpbmsuIGBjYXRjaHVwYCBjb3VudHMgY2FzZXMgd2hlcmUgdGhlIHNsb3dlciBsaW5rIGNhdWdodCB1cCB3aGlsZSBpdHMgcGVlcgpzdGF5ZWQgc3RpbGwuIENoZWNrIGBzdXBlcnNlZGVkYCB3aGVuIGEgc3RvcCByZXBsYWNlcyBhIHBlbmRpbmcgZmx1c2guCgpUaGUgc2hlbmcgYnVpbGRlciBzdGFnZXMgaXRzIG93biBmcm9udGVuZCBmb3IgdGhlIHBpbm5lZCBHb3BGcmFtZWJ1ZmZlcgpgOWMyM2I1MDhgIG9uIGAyNkM1MDM1cmAuIEl0IHZlcmlmaWVzIHRoZSB0d28gc291cmNlIGZpbGVzIGJlZm9yZSBwYXRjaGluZwpidWlsZCBjb3BpZXMuIFdoZW4gdXBkYXRpbmcgdGhlIHBpbiwgcmV2aWV3IHRoZSBwYXRjaCBhbmQgYm90aCBzZXRzIG9mCmhhc2hlcyBpbiBgc2NyaXB0cy9zaGVuZ19kcHU5X2Zyb250ZW5kLnB5YC4gVGhlIGlQYWRPUyBidWlsZCBrZWVwcyB0aGUKc2hhcmVkIGZyb250ZW5kLiBVc2UgYGRwdS1sYXllcnM9MWAgZm9yIGEgc2luZ2xlLWxheWVyIGNvbXBhcmlzb24uCgoqKkRldmljZSByZXRlc3QgcGVuZGluZy4qKiBXaXRoIHNjcmVlbiBjYXB0dXJlIGFuZCBtaXJyb3Jpbmcgb2ZmLCBwbGF5IHR3bwpkaXN0aW5jdCBuYXRpdmUgdmlkZW9zIHNpZGUgYnkgc2lkZSwgdGhlbiBpbiBwaWN0dXJlLWluLXBpY3R1cmUsIGFuZCBtb3ZlIHRoZQpwb2ludGVyLiBDb21wYXJlIHRoZSBjb3VudGVycyBvdmVyIGVhY2ggaW50ZXJ2YWwuCgotIGBbcGxhbmVzIGluXWAgc2hvd3Mgd2hpY2ggc2xvdHMgcmVjZWl2ZWQgbmV3IHN1cmZhY2VzIGFuZCBob3cgbWFueSBZVVYKICByZXF1ZXN0cyB3ZXJlIGFjY2VwdGVkLiBBbiB1bmNoYW5nZWQgWVVWIGNvdW50IGNhbiBtZWFuIHRoZSBhcHBsaWNhdGlvbgogIG9yIGNvbXBvc2l0b3IgYWxyZWFkeSBjb21iaW5lZCB0aGUgdmlkZW9zLgotIGBbcGxhbmVzIG91dF0gZGVza3RvcF9wYWlyX2N1cnNvcmAgaW5jcmVhc2VzIG9ubHkgb24gYSBjb25maXJtZWQgZnJhbWUKICB3aXRoIGEgcGFuZWwtc2l6ZWQgUkdCIGxheWVyLCB0d28gZGlzdGluY3QgdmlkZW8gYmFja2luZ3MgYW5kIGEgc21hbGwgdG9wCiAgUkdCIHBsYW5lIG9uIHNsb3QgMy4gYGFjdGl2ZT1mIHl1dj02YCBpcyBvbmUgcG9zc2libGUgbGF5b3V0LiBUaGVzZSBtYXNrcwogIGRlc2NyaWJlIHRoZSBsYXN0IGNvbmZpcm1lZCBmcmFtZS4KLSBgW3ZpZGVvIHN0b3JlXWAgY291bnRzIGZlbmNlZCBDUFUgd3JpdGViYWNrIGZvciB1cGRhdGVkIE5WMTIgYW5kIFAwMTAKICBwbGFuZXMuIENoZWNrIGZvciBpbmNyZWFzZXMgaW4gYGZhaWxgIG9yIGBzdGFsZWAgYW5kIHdhdGNoIGBtYXhfdXNgIG9uCiAgaGlnaC1yZXNvbHV0aW9uIHZpZGVvLgoKT24gc2hlbmcsIHNhdmUgYSBzYW1wbGUgYmVmb3JlIGFuZCBhZnRlciBlYWNoIHNjZW5lLiBLZWVwIHRoZXNlIGZpbGVzCnByaXZhdGUuIFRoZSBmaXJzdCBsaW5lIGNvbnRhaW5zIGEgYm9vdCBpZGVudGlmaWVyLgoKYGBgc2gKKHN5c2N0bCBrZXJuLmJvb3RzZXNzaW9udXVpZCAmJiBzeXNjdGwgLW4ga2Vybi51bml4bnVfZGlzcF9kaWFnKSA+IGJlZm9yZS50eHQKIyBFeGVyY2lzZSB0aGUgc2NlbmUsIHRoZW4gcnVuIHRoZSBzZWNvbmQgY2FwdHVyZS4KKHN5c2N0bCBrZXJuLmJvb3RzZXNzaW9udXVpZCAmJiBzeXNjdGwgLW4ga2Vybi51bml4bnVfZGlzcF9kaWFnKSA+IGFmdGVyLnR4dApgYGAKCk9uIHRoZSBob3N0LCBydW4gYHB5dGhvbjMgc2NyaXB0cy9yZWFkLWRwdTktZnJhbWVzLnB5IGJlZm9yZS50eHQgYWZ0ZXIudHh0YC4KRXhpdCAwIHJlcXVpcmVzIGluY3JlYXNlcyBpbiBgbGF0Y2hlZDRgLCBgZm91cl9kdWFsYCBhbmQgYGRlc2t0b3BfcGFpcl9jdXJzb3JgLgpFeGl0IDEgbWVhbnMgdGhlIGludGVydmFsIGRpZCBub3QgZXN0YWJsaXNoIHRoYXQgY29tYmluYXRpb24uIEV4aXQgMiBtZWFucwp0aGUgc2FtcGxlcyBjYW5ub3QgYmUgY29tcGFyZWQuIENoZWNrIGBzdG9yZV9mYWlsYCwgYHN0YWxlYCBhbmQgdGhlIHZpc2libGUKcGljdHVyZSBldmVuIHdoZW4gdGhlIGNvdW50ZXJzIGNvbmZpcm0gdGhlIGxheWVyIGNvbWJpbmF0aW9uLgoKUnVuIHRoZSBob3N0IGNoZWNrcyBmcm9tIHRoaXMgcmVwb3NpdG9yeSB3aXRoIHRoZSBwaW5uZWQgY29tcGFuaW9uCmNoZWNrb3V0cyBpbiBzaWJsaW5nIGRpcmVjdG9yaWVzLiBQYXNzIGAtLWdvcGAgYW5kIGAtLWtpdGAgdG8gdGhlIGZyb250ZW5kCmNoZWNrIGZvciBvdGhlciBjaGVja291dCBsb2NhdGlvbnMuCgpgYGBzaApweXRob24zIHNjcmlwdHMvY2hlY2stc2hlbmctZHB1OS1mcm9udGVuZC1ob3N0LnB5CnB5dGhvbjMgc2NyaXB0cy9jaGVjay1kcHU5LXBsYW5hci1ob3N0LnB5CnB5dGhvbjMgc2NyaXB0cy9jaGVjay1wbGFuZS1kaWFnLWhvc3QucHkKcHl0aG9uMyBzY3JpcHRzL2NoZWNrLWRwdTktdmlkZW8tZGlhZy1ob3N0LnB5CnB5dGhvbjMgc2NyaXB0cy9jaGVjay12bW0taGlkZS1wb2xpY3ktaG9zdC5weQpweXRob24zIHNjcmlwdHMvY2hlY2stc2hlbmctZHAtaG9zdC5weQpgYGAKCiMjIFNldHVwLCBDSSBCdWlsZCwgYW5kIEZsYXNoaW5nCgojIyMgMS4gRm9yayBhbmQgU2VsZWN0IFJlbGVhc2UKCkZvcmsgW1VuaVhOVS9VbmlYTlUtc2hlbmddKGh0dHBzOi8vZ2l0aHViLmNvbS9VbmlYTlUvVW5pWE5VLXNoZW5nKS4gUnVuIENJIGZyb20gdGhlIGxhdGVzdCBSZWxlYXNlIHRhZyBvciBgbWFpbmAuCgo+ICoqTm90ZSoqOiBbY29uZmlncy9jb21wYW5pb24tcGlucy50b21sXShjb25maWdzL2NvbXBhbmlvbi1waW5zLnRvbWwpIHBpbnMgYFVuaVhOVWAsIGBOYXRpdmVNZXRhbGAsIGFuZCBgdWVmaS1zaGVuZ2AgYXV0b21hdGljYWxseSwgc28gbGVhdmUgYHVuaXhudV9yZWZgIGFuZCBgbmF0aXZlbWV0YWxfcmVmYCBlbXB0eS4KCiMjIyAyLiBBY2NvdW50LCBTZWVkLCBhbmQgRGF0YSBTaXplCgotICoqVXNlcm5hbWUgLyBQYXNzd29yZCoqOiBEZWZhdWx0IGFkbWluIGlzIGB1bml4bnVgIChhdXRvLWxvZ2luLCBPT0JFIHNraXBwZWQpLiBTZXQgR2l0SHViIFNlY3JldCBgVU5JWE5VX0xBQl9QQVNTV09SRGAgKGRlZmF1bHRzIHRvIGBwYXNzd29yZGA7IGNoYW5nZSBhZnRlciBsb2dpbikuIExvY2FsIGJ1aWxkcyBhY2NlcHQgYC0tdXNlciBOQU1FOlBBU1NXT1JEYCBpbiBgbWFrZS1tYWNvcy1kYXRhLXNlZWQucHlgLgotICoqU2VlZCAob3B0aW9uYWwpKio6IElucHV0IGB1bmlxdWVfY2hpcF9pZGAgb3IgU2VjcmV0IGBVTklYTlVfVU5JUVVFX0NISVBfSURgICg4IGhleCBkaWdpdHMsIGRlZmF1bHQgYDAwMDAwMDAxYCkuIEZyZXNoIERhdGEgaW5pdGlhbGl6YXRpb24gKGBha3MtZGF0YS1pZGVudGl0eT0yYCkgZ2VuZXJhdGVzIGEgdW5pcXVlIEFLUyBJRCBwZXIgZGV2aWNlLCB3aGlsZSBub3JtYWwgYm9vdHMvdXBncmFkZXMgZGVmYXVsdCB0byBgYWtzLWRhdGEtaWRlbnRpdHk9MWAgdG8gcHJlc2VydmUgZXhpc3Rpbmcga2V5Y2hhaW5zIGFuZCBBcHBsZSBJRCBsb2dpbnM7IGEgY3VzdG9tIHNlZWQgYWxzbyBzZXRzIHVuaXF1ZSBXaS1GaS9CVCBNQUNzLgotICoqRGF0YSBTaXplIChgZGF0YV9zaXplX2dpYmApKio6IERlZmF1bHQgYDIxMGAgR2lCIChgMjE1YCBHaUIgb24gaVBhZE9TIDI3KS4gU2V0IGBkYXRhX3NpemVfZ2liYCBmb3IgZHVhbC1ib290IG9yIHBhcnRpdGlvbnMgdW5kZXIgMjEwIEdpQiAodXNlZCB3aGVuIGBpbml0X2RhdGE9dHJ1ZWApLgoKIyMjIDMuIE9wdGlvbmFsIFByb3ByaWV0YXJ5IEZpbGVzCgotICoqQXBwbGUgTXVzaWMgRmFpclBsYXkgKG9wdGlvbmFsKSoqOiBXb3JrcyB2aWEgYE11c2ljQnJpZGdlYCAoRU1FKSBvdXQgb2YgdGhlIGJveC4gRm9yIG5hdGl2ZSBGYWlyUGxheSwgZXh0cmFjdCBgbGliQ29yZUZQLnNvYCwgYGxpYkZQRElGb3IzUC5zb2AsIGBsaWJDb3JlQURJLnNvYCwgYGxpYkNvcmVMU0tELnNvYCwgYW5kIGBsaWJzdG9yZWFwaS5zb2AgZnJvbSBhbiBgYXJtNjQtdjhhYCBBbmRyb2lkIEFwcGxlIE11c2ljIEFQSyB0byBgL3ByaXZhdGUvdmFyL2RiL3VuaXhudS1jb3JlZnAvbGliL2Agb24gdGhlIHRhYmxldCBhbmQgcmVsb2FkIGBvcmcudW5peG51LmNvcmVmcC1oZWxwZXJgLgoKIyMjIDQuIE9mZmljaWFsIEFwcGxlIElQU1cgYW5kIFJvb3QgSW1hZ2UgKEZpcnN0IEluc3RhbGwpCgoxLiBEb3dubG9hZCBBcHBsZSdzIGBVbml2ZXJzYWxNYWNfMjcuM18yNkM1MDM1cl9SZXN0b3JlLmlwc3dgIChVUkwgaW4gYFVuaVhOVS9wcm9maWxlcy9vcy9tYWNvcy0yNy4zLTI2QzUwMzVyL3Byb2ZpbGUudG9tbGApLgoyLiBQYXJ0aXRpb24gcGVyIHRoZSBbZHVhbC1zeXN0ZW0gZ3VpZGVdKGh0dHBzOi8vdW5peG51LmNvbS9wb3J0aW5nL2R1YWwtc3lzdGVtLXBhcnRpdGlvbikgKG9yIGRlZGljYXRlIGB1c2VyZGF0YWApLgozLiBDaGVjayBvdXQgYFVuaVhOVWAgYXQgdGhlIGNvbW1pdCBwaW5uZWQgaW4gYGNvbmZpZ3MvY29tcGFuaW9uLXBpbnMudG9tbGAgYW5kIGJ1aWxkIGB1c2VyZGF0YS1yb290LmltZ2A6CgpgYGBzaAouL3VuaXhudSBidWlsZCB1c2VyZGF0YSAtRCAuLi9VbmlYTlUtc2hlbmcgLS1vcyBtYWNvcy0yNyAtLWlwc3cgL3BhdGgvdG8vVW5pdmVyc2FsTWFjXzI3LjNfMjZDNTAzNXJfUmVzdG9yZS5pcHN3IC0tZHJ5LXJ1bgouL3VuaXhudSBidWlsZCB1c2VyZGF0YSAtRCAuLi9VbmlYTlUtc2hlbmcgLS1vcyBtYWNvcy0yNyAtLWlwc3cgL3BhdGgvdG8vVW5pdmVyc2FsTWFjXzI3LjNfMjZDNTAzNXJfUmVzdG9yZS5pcHN3CmBgYAoKIyMjIDUuIFJ1biBDSQoKSW4geW91ciBmb3JrOiAqKkFjdGlvbnMgLT4gYHBhY2thZ2VgIC0+IFJ1biB3b3JrZmxvdyoqLCBwaWNrIHRoZSBsYXRlc3QgUmVsZWFzZSB0YWcgb3IgYG1haW5gLCBsZWF2ZSBgdW5peG51X3JlZmAgYW5kIGBuYXRpdmVtZXRhbF9yZWZgIGVtcHR5IChwaW5uZWQgYXV0b21hdGljYWxseSBieSBgY29uZmlncy9jb21wYW5pb24tcGlucy50b21sYCksIGFuZCBzZXQgYG9zPW1hY29zYCwgYHBhZ2Vfc2l6ZT0xNmtgLCBgcmFtYCAoYDhnYmAvYDEyZ2JgL2AxNmdiYC9gYWxsYCksIGBpbml0X2RhdGE9dHJ1ZWAsIGFuZCBgZGF0YV9zaXplX2dpYmAgaWYgbmVlZGVkLiBEb3dubG9hZCBgaW1hZ2VzLW1hY29zLTE2ay0qYCAoYW5kIG9wdGlvbmFsbHkgYmFjayB1cCBgaW5zdGFsbGF0aW9uLXNlZWQtbWFjb3MtMTZrYCkuCgojIyMgNi4gRmxhc2ggKE1hdGNoIFJBTSBTS1UpCgpgYGBzaAojIEZpcnN0IGluc3RhbGw6IGZsYXNoIHJvb3QgaW1hZ2UKZmFzdGJvb3QgZmxhc2ggdXNlcmRhdGEgb3V0L3NoZW5nL21hY29zLTI3LjMtMjZDNTAzNXIvc2hlbmdfbWFjb3MvdXNlcmRhdGEvdXNlcmRhdGEtcm9vdC5pbWcKZmFzdGJvb3QgcmVib290IGJvb3Rsb2FkZXIKCiMgUGljayBib290LThnYi5pbWcgLyBib290LTEyZ2IuaW1nIC8gYm9vdC0xNmdiLmltZyBtYXRjaGluZyB5b3VyIFJBTSBTS1UKZmFzdGJvb3QgYm9vdCBib290LThnYi5pbWcKIyBPciBmbGFzaCBhY3RpdmUgc2xvdCAoYm9vdF9hIC8gYm9vdF9iKQpmYXN0Ym9vdCBmbGFzaCBib290X2EgYm9vdC04Z2IuaW1nCmBgYAoKIyMgUmVjb3JkIGFuZCBMaWNlbnNlCgpTZWUgW3BvcnRpbmcudG9tbF0ocG9ydGluZy50b21sKSBmb3Igc3Vic3lzdGVtIHJlY29yZHMuIExpY2Vuc2VkIHVuZGVyIFtCU0QtMi1DbGF1c2UtUGF0ZW50XShMSUNFTlNFKS4K
+# UniXNU sheng
+
+[中文](README.zh-CN.md)
+
+Part of [UniXNU](https://github.com/UniXNU/UniXNU). Xiaomi Pad 6S Pro 12.4 (`sheng`, SM8550), based on [UniXNU-sm8550-common](https://github.com/UniXNU/UniXNU-sm8550-common).
+
+Target: **macOS 27.3 (`26C5035r`)** (16K CPU / 4K GPU hybrid, `NativeMetal`).
+iPadOS (`27` / `26` / `17`) is unmaintained and untested recently.
+
+## Status (macOS 27.3)
+
+| Feature | Status | Details |
+| --- | --- | --- |
+| CPU | ✅ Working | SM8550 8-core, 16K/4K hybrid, Edge, DVFS, DDR BCM, thermal |
+| GPU | ✅ Working | Adreno 740 (`NativeMetal`), DCVS, LLCC |
+| Internal Display | ✅ Working | 120 Hz dual-DSI, DPU 9.0 4-layer scanout, UBWC 4.0, HW VSync, backlight |
+| External Display | ✅ Working | USB-C DP Alt-Mode, DPU 9.0 UBWC 4.0, HW VSync, hotplug |
+| Video Decode | ✅ Working | `QcomIris` + VideoToolbox HW decode (H.264 / HEVC / VP9 / AV1) |
+| Storage | ✅ Working | Native UFS root, persistent APFS Data |
+| Touch | ✅ Working | Novatek SPI touch, palm rejection, wake recovery |
+| Keyboard & Input | ✅ Working | Pogo cover, trackpad, backlight, lid Hall, USB/BT keyboards & mice |
+| USB-C & OTG | ✅ Working | DWC3 Device + xHCI Host/OTG (drives, docks, hubs), UCSI, PS5169 |
+| Wi-Fi & Net | ✅ Working | WCN7850 2.4/5 GHz, AWDL, USB Ethernet |
+| AirDrop | ✅ Working | Everyone only |
+| Bluetooth | ✅ Working | WCN7850 HCI, audio & HID |
+| Audio & Mic | ✅ Working | 8-speaker Dolby/CS35L43 HAL, 4-mic SoundWire |
+| Battery & Charge | ✅ Working | Dual-gauge, PD/MiPPS, official thermal & bypass, pogo coordination |
+| Sleep & Wake | ✅ Working | Display standby, lid/power-button sleep & wake, core PSCI wait |
+| Ambient Light | ✅ Working | QMI/SNS ALS auto-brightness |
+| Touch ID | ✅ Working | Native Touch ID (FPC1020 + `NativeTouchID` / `sheng-biometricd`, auto TA extraction) |
+| Buttons & LED | ✅ Working | Power/volume keys, status LED |
+| Camera | ✅ Working | Virtual UVC 1.1 (`QcomCamera` via `cam=1`) |
+| Apple Services | ✅ Working | Apple ID / iCloud, Mac App Store, AirPlay, Apple Music |
+
+### Checking internal display layers
+
+On macOS 27.3 (`26C5035r`), take two snapshots with
+`sysctl -n kern.unixnu_disp_diag` during native video playback on the internal
+panel. Compare the `[dpu9 layers]` **latched** counters for 0 through 4 layers.
+Four layers are enabled by default (dedicated cursor in slot 3). The compositor can combine several windows into one surface.
+
+The `[dpu9 motion]` row counts successful submissions. `flip` updates addresses,
+`cursor` moves a pointer, `combined` moves the dedicated cursor and switches
+desktop buffers in one flush, `video` moves a video plane, and `full` programs
+the entire route. `split_crop` and `fallback` are subsets. A submission can
+still be waiting for the panel. Check the latched counters separately.
+
+The `[dpu9 video]` row counts video submissions and transitions off video.
+After a flush, `done` requires the CTL bits to clear and both DSI links to
+advance. `wait_left` and `wait_right` count submissions that waited on one
+link. `catchup` counts cases where the slower link caught up while its peer
+stayed still. Check `superseded` when a stop replaces a pending flush.
+
+The sheng builder stages its own frontend for the pinned GopFramebuffer
+`9c23b508` on `26C5035r`. It verifies the two source files before patching
+build copies. When updating the pin, review the patch and both sets of
+hashes in `scripts/sheng_dpu9_frontend.py`. The iPadOS build keeps the
+shared frontend. Use `dpu-layers=1` for a single-layer comparison.
+
+**Device retest pending.** With screen capture and mirroring off, play two
+distinct native videos side by side, then in picture-in-picture, and move the
+pointer. Compare the counters over each interval.
+
+- `[planes in]` shows which slots received new surfaces and how many YUV
+  requests were accepted. An unchanged YUV count can mean the application
+  or compositor already combined the videos.
+- `[planes out] desktop_pair_cursor` increases only on a confirmed frame
+  with a panel-sized RGB layer, two distinct video backings and a small top
+  RGB plane on slot 3. `active=f yuv=6` is one possible layout. These masks
+  describe the last confirmed frame.
+- `[video store]` counts fenced CPU writeback for updated NV12 and P010
+  planes. Check for increases in `fail` or `stale` and watch `max_us` on
+  high-resolution video.
+
+On sheng, save a sample before and after each scene. Keep these files
+private. The first line contains a boot identifier.
+
+```sh
+(sysctl kern.bootsessionuuid && sysctl -n kern.unixnu_disp_diag) > before.txt
+# Exercise the scene, then run the second capture.
+(sysctl kern.bootsessionuuid && sysctl -n kern.unixnu_disp_diag) > after.txt
+```
+
+On the host, run `python3 scripts/read-dpu9-frames.py before.txt after.txt`.
+Exit 0 requires increases in `latched4`, `four_dual` and `desktop_pair_cursor`.
+Exit 1 means the interval did not establish that combination. Exit 2 means
+the samples cannot be compared. Check `store_fail`, `stale` and the visible
+picture even when the counters confirm the layer combination.
+
+Run the host checks from this repository with the pinned companion
+checkouts in sibling directories. Pass `--gop` and `--kit` to the frontend
+check for other checkout locations.
+
+```sh
+python3 scripts/check-sheng-dpu9-frontend-host.py
+python3 scripts/check-dpu9-planar-host.py
+python3 scripts/check-plane-diag-host.py
+python3 scripts/check-dpu9-video-diag-host.py
+python3 scripts/check-vmm-hide-policy-host.py
+python3 scripts/check-sheng-dp-host.py
+```
+
+## Setup, CI Build, and Flashing
+
+### 1. Fork and Select Release
+
+Fork [UniXNU/UniXNU-sheng](https://github.com/UniXNU/UniXNU-sheng). Run CI from the latest Release tag or `main`.
+
+> **Note**: [configs/companion-pins.toml](configs/companion-pins.toml) pins `UniXNU`, `NativeMetal`, and `uefi-sheng` automatically, so leave `unixnu_ref` and `nativemetal_ref` empty.
+
+### 2. Account, Seed, and Data Size
+
+- **Username / Password**: Default admin is `unixnu` (auto-login, OOBE skipped). Set GitHub Secret `UNIXNU_LAB_PASSWORD` (defaults to `password`; change after login). Local builds accept `--user NAME:PASSWORD` in `make-macos-data-seed.py`.
+- **Seed (optional)**: Input `unique_chip_id` or Secret `UNIXNU_UNIQUE_CHIP_ID` (8 hex digits, default `00000001`). Fresh Data initialization (`aks-data-identity=2`) generates a unique AKS ID per device, while normal boots/upgrades default to `aks-data-identity=1` to preserve existing keychains and Apple ID logins; a custom seed also sets unique Wi-Fi/BT MACs.
+- **Data Size (`data_size_gib`)**: Default `210` GiB (`215` GiB on iPadOS 27). Set `data_size_gib` for dual-boot or partitions under 210 GiB (used when `init_data=true`).
+
+### 3. Optional Proprietary Files
+
+- **Apple Music FairPlay (optional)**: Works via `MusicBridge` (EME) out of the box. For native FairPlay, extract `libCoreFP.so`, `libFPDIFor3P.so`, `libCoreADI.so`, `libCoreLSKD.so`, and `libstoreapi.so` from an `arm64-v8a` Android Apple Music APK to `/private/var/db/unixnu-corefp/lib/` on the tablet and reload `org.unixnu.corefp-helper`.
+
+### 4. Official Apple IPSW and Root Image (First Install)
+
+1. Download Apple's `UniversalMac_27.3_26C5035r_Restore.ipsw` (URL in `UniXNU/profiles/os/macos-27.3-26C5035r/profile.toml`).
+2. Partition per the [dual-system guide](https://unixnu.com/porting/dual-system-partition) (or dedicate `userdata`).
+3. Check out `UniXNU` at the commit pinned in `configs/companion-pins.toml` and build `userdata-root.img`:
+
+```sh
+./unixnu build userdata -D ../UniXNU-sheng --os macos-27 --ipsw /path/to/UniversalMac_27.3_26C5035r_Restore.ipsw --dry-run
+./unixnu build userdata -D ../UniXNU-sheng --os macos-27 --ipsw /path/to/UniversalMac_27.3_26C5035r_Restore.ipsw
+```
+
+### 5. Run CI
+
+In your fork: **Actions -> `package` -> Run workflow**, pick the latest Release tag or `main`, leave `unixnu_ref` and `nativemetal_ref` empty (pinned automatically by `configs/companion-pins.toml`), and set `os=macos`, `page_size=16k`, `ram` (`8gb`/`12gb`/`16gb`/`all`), `init_data=true`, and `data_size_gib` if needed. Download `images-macos-16k-*` (and optionally back up `installation-seed-macos-16k`).
+
+### 6. Flash (Match RAM SKU)
+
+```sh
+# First install: flash root image
+fastboot flash userdata out/sheng/macos-27.3-26C5035r/sheng_macos/userdata/userdata-root.img
+fastboot reboot bootloader
+
+# Pick boot-8gb.img / boot-12gb.img / boot-16gb.img matching your RAM SKU
+fastboot boot boot-8gb.img
+# Or flash active slot (boot_a / boot_b)
+fastboot flash boot_a boot-8gb.img
+```
+
+## Record and License
+
+See [porting.toml](porting.toml) for subsystem records. Licensed under [BSD-2-Clause-Patent](LICENSE).

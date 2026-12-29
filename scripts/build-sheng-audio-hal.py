@@ -1,1 +1,64 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJCdWlsZCB0aGUgc2hlbmcgYXVkaW8gc2VydmVyIHBsdWctaW4gKGhhbC9TaGVuZ0F1ZGlvUGx1Z0luLmMpIGFzIGFuIGlPUyBkcml2ZXIgYnVuZGxlLCBzaWduZWQgYWQgaG9jLgoKICBidWlsZC1zaGVuZy1hdWRpby1oYWwucHkgT1VURElSIFtUQVJHRVRdCgpUQVJHRVQgaXMgdGhlIGNsYW5nIHRhcmdldCBvZiB0aGUgYXVkaW8gc2VydmVyIChkZWZhdWx0IGFybTY0LWFwcGxlLWlvczE3LjA7IGlQYWRPUyAyNydzIGF1ZGlvIHNlcnZlciBpcyBhcm02NGUtYXBwbGUtaW9zMjcuMCwKbWFjT1MgMjcncyBhcm02NGUtYXBwbGUtbWFjb3MyNy4wKS4KCldyaXRlcyBPVVRESVIvU2hlbmdBdWRpby5kcml2ZXIgYW5kIE9VVERJUi90cnVzdC5qc29uICh0aGUgZXhlY3V0YWJsZSdzIENESGFzaCwgZm9yIHRoZSBvd25lciB0cnVzdCBjYWNoZSkuIFRoZSBpT1MgU0RLIGhhcyBubwphdWRpbyBzZXJ2ZXIgcGx1Zy1pbiBoZWFkZXJzOyB0aGUgbWFjT1MgU0RLJ3MgQ29yZUF1ZGlvIGhlYWRlcnMgZGVjbGFyZSB0aGUgc2FtZSBpbnRlcmZhY2UgYW5kIGFyZSB1c2VkIGZvciB0aGUgYnVpbGQgb25seS4KQSBtYWNPUyB0YXJnZXQgbWFrZXMgYSBtYWNPUyBidW5kbGUgKENvbnRlbnRzL0luZm8ucGxpc3QsIENvbnRlbnRzL01hY09TL1NoZW5nQXVkaW8pIHdpdGggdGhlIG1hY09TIFNESywgZm9yIHRoZSBhdWRpbyBzZXJ2ZXIncwpvd24gZHJpdmVyIGRpcmVjdG9yeSAvTGlicmFyeS9BdWRpby9QbHVnLUlucy9IQUwuIiIiCmltcG9ydCBqc29uCmltcG9ydCBvcwppbXBvcnQgcGxpc3RsaWIKaW1wb3J0IHJlCmltcG9ydCBzaHV0aWwKaW1wb3J0IHN1YnByb2Nlc3MKaW1wb3J0IHN5cwppbXBvcnQgdGVtcGZpbGUKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpST09UID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0KUEFDS0FHRSA9IFJPT1QgLyAna2l0cy9zaGVuZycgaWYgKFJPT1QgLyAna2l0cy9zaGVuZycpLmlzX2RpcigpIGVsc2UgUk9PVCAvICdwYWNrYWdlJwppZiBsZW4oc3lzLmFyZ3YpIG5vdCBpbiAoMiwgMyk6CiAgICBzeXMuZXhpdChfX2RvY19fKQpvdXQgPSBQYXRoKHN5cy5hcmd2WzFdKS5yZXNvbHZlKCkKdGFyZ2V0ID0gc3lzLmFyZ3ZbMl0gaWYgbGVuKHN5cy5hcmd2KSA9PSAzIGVsc2UgJ2FybTY0LWFwcGxlLWlvczE3LjAnCm1hY29zID0gJy1hcHBsZS1tYWNvcycgaW4gdGFyZ2V0CmlvcyA9IE5vbmUgaWYgbWFjb3MgZWxzZSBzdWJwcm9jZXNzLmNoZWNrX291dHB1dChbJ3hjcnVuJywgJy0tc2RrJywgJ2lwaG9uZW9zJywgJy0tc2hvdy1zZGstcGF0aCddLCB0ZXh0PVRydWUpLnN0cmlwKCkKbWFjID0gc3VicHJvY2Vzcy5jaGVja19vdXRwdXQoWyd4Y3J1bicsICctLXNkaycsICdtYWNvc3gnLCAnLS1zaG93LXNkay1wYXRoJ10sIHRleHQ9VHJ1ZSkuc3RyaXAoKQpidW5kbGUgPSBvdXQgLyAnU2hlbmdBdWRpby5kcml2ZXInCnNodXRpbC5ybXRyZWUoYnVuZGxlLCBpZ25vcmVfZXJyb3JzPVRydWUpCmNvbnRlbnRzID0gYnVuZGxlIC8gJ0NvbnRlbnRzJyBpZiBtYWNvcyBlbHNlIGJ1bmRsZQooY29udGVudHMgLyAnTWFjT1MnIGlmIG1hY29zIGVsc2UgYnVuZGxlKS5ta2RpcihwYXJlbnRzPVRydWUpCndpdGggdGVtcGZpbGUuVGVtcG9yYXJ5RGlyZWN0b3J5KCkgYXMgdG1wOgogICAgaGVhZGVycyA9IFBhdGgodG1wKSAvICdDb3JlQXVkaW8nCiAgICBoZWFkZXJzLm1rZGlyKCkKICAgIGZvciBuYW1lIGluICgnQXVkaW9TZXJ2ZXJQbHVnSW4uaCcsICdBdWRpb0hhcmR3YXJlQmFzZS5oJywgJ0F1ZGlvSGFyZHdhcmUuaCcpOgogICAgICAgIChoZWFkZXJzIC8gbmFtZSkuc3ltbGlua190byhQYXRoKG1hYykgLyAnU3lzdGVtL0xpYnJhcnkvRnJhbWV3b3Jrcy9Db3JlQXVkaW8uZnJhbWV3b3JrL0hlYWRlcnMnIC8gbmFtZSkKICAgIGV4ZWN1dGFibGUgPSBjb250ZW50cyAvICdNYWNPUy9TaGVuZ0F1ZGlvJyBpZiBtYWNvcyBlbHNlIGJ1bmRsZSAvICdTaGVuZ0F1ZGlvJwogICAgc3VicHJvY2Vzcy5ydW4oWyd4Y3J1bicsICdjbGFuZycsICctdGFyZ2V0JywgdGFyZ2V0LCAnLWlzeXNyb290JywgbWFjIGlmIG1hY29zIGVsc2UgaW9zLCAnLUknLCB0bXAsICctSScsIHN0cihQQUNLQUdFKSwgJy1PMicsICctZzAnLAogICAgICAgICAgICAgICAgICAgICctV2FsbCcsICctV2V4dHJhJywgJy1XZXJyb3InLCAnLWJ1bmRsZScsICctZnZpc2liaWxpdHk9aGlkZGVuJywgJy1mcmFtZXdvcmsnLCAnQ29yZUZvdW5kYXRpb24nLCAnLWZyYW1ld29yaycsICdJT0tpdCcsCiAgICAgICAgICAgICAgICAgICAgc3RyKFJPT1QgLyAnaGFsL1NoZW5nQXVkaW9QbHVnSW4uYycpLCAnLW8nLCBzdHIoZXhlY3V0YWJsZSldLCBjaGVjaz1UcnVlKQppZiBtYWNvczoKICAgIGluZm8gPSBwbGlzdGxpYi5sb2FkcygoUk9PVCAvICdoYWwvSW5mby5wbGlzdCcpLnJlYWRfYnl0ZXMoKSkKICAgIGluZm9bJ0NGQnVuZGxlU3VwcG9ydGVkUGxhdGZvcm1zJ10gPSBbJ01hY09TWCddCiAgICBkZWwgaW5mb1snTWluaW11bU9TVmVyc2lvbiddCiAgICBpbmZvWydMU01pbmltdW1TeXN0ZW1WZXJzaW9uJ10gPSByZS5zZWFyY2gocidtYWNvcyhbMC05Ll0rKScsIHRhcmdldCkuZ3JvdXAoMSkKICAgIChjb250ZW50cyAvICdJbmZvLnBsaXN0Jykud3JpdGVfYnl0ZXMocGxpc3RsaWIuZHVtcHMoaW5mbykpCmVsc2U6CiAgICBzaHV0aWwuY29weShST09UIC8gJ2hhbC9JbmZvLnBsaXN0JywgYnVuZGxlIC8gJ0luZm8ucGxpc3QnKQpwYWdlc2l6ZSA9IG9zLmVudmlyb24uZ2V0KCdVTklYTlVfUEFHRV9TSVpFJywgJzE2Mzg0JyBpZiAoJzI3JyBpbiB0YXJnZXQgb3IgbWFjb3MpIGVsc2UgJzQwOTYnKQppZiBwYWdlc2l6ZSBub3QgaW4gKCc0MDk2JywgJzE2Mzg0Jyk6CiAgICByYWlzZSBTeXN0ZW1FeGl0KGYnVU5JWE5VX1BBR0VfU0laRSBtdXN0IGJlIDQwOTYgb3IgMTYzODQsIGdvdCB7cGFnZXNpemUhcn0nKQpzdWJwcm9jZXNzLnJ1bihbJ2NvZGVzaWduJywgJy0tZm9yY2UnLCAnLS1zaWduJywgJy0nLCAnLS1wYWdlc2l6ZScsIHBhZ2VzaXplLCAnLS1pZGVudGlmaWVyJywgJ29yZy51bml4bnUuc2hlbmcuYXVkaW8nLCBzdHIoYnVuZGxlKV0sIGNoZWNrPVRydWUpCnN1YnByb2Nlc3MucnVuKFsnY29kZXNpZ24nLCAnLS12ZXJpZnknLCAnLS1zdHJpY3QnLCBzdHIoYnVuZGxlKV0sIGNoZWNrPVRydWUpCmRldGFpbCA9IHN1YnByb2Nlc3MucnVuKFsnY29kZXNpZ24nLCAnLS1kaXNwbGF5JywgJy0tdmVyYm9zZT00Jywgc3RyKGJ1bmRsZSldLCBjYXB0dXJlX291dHB1dD1UcnVlLCB0ZXh0PVRydWUsIGNoZWNrPVRydWUpLnN0ZGVycgpjZGhhc2ggPSByZS5zZWFyY2gocideQ0RIYXNoPShbMC05YS1mXXs0MH0pJCcsIGRldGFpbCwgcmUuTSkuZ3JvdXAoMSkKKG91dCAvICd0cnVzdC5qc29uJykud3JpdGVfdGV4dChqc29uLmR1bXBzKHsnY2RoYXNoJzogY2RoYXNofSwgaW5kZW50PTIpICsgJ1xuJykKcHJpbnQoZid7YnVuZGxlfSBDREhhc2gge2NkaGFzaH0nKQoKIyBSZXRpcmUgYW55IHNldHRpbmdzLWJ1bmRsZSBtYW5pZmVzdCBmcm9tIGFuIGVhcmxpZXIgbG9jYWwgYnVpbGQuCihvdXQgLyAnZXh0cmEtYnVuZGxlcy5qc29uJykud3JpdGVfdGV4dCgnW11cbicpCg==
+#!/usr/bin/env python3
+"""Build the sheng audio server plug-in (hal/ShengAudioPlugIn.c) as an iOS driver bundle, signed ad hoc.
+
+  build-sheng-audio-hal.py OUTDIR [TARGET]
+
+TARGET is the clang target of the audio server (default arm64-apple-ios17.0; iPadOS 27's audio server is arm64e-apple-ios27.0,
+macOS 27's arm64e-apple-macos27.0).
+
+Writes OUTDIR/ShengAudio.driver and OUTDIR/trust.json (the executable's CDHash, for the owner trust cache). The iOS SDK has no
+audio server plug-in headers; the macOS SDK's CoreAudio headers declare the same interface and are used for the build only.
+A macOS target makes a macOS bundle (Contents/Info.plist, Contents/MacOS/ShengAudio) with the macOS SDK, for the audio server's
+own driver directory /Library/Audio/Plug-Ins/HAL."""
+import json
+import os
+import plistlib
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+PACKAGE = ROOT / 'kits/sheng' if (ROOT / 'kits/sheng').is_dir() else ROOT / 'package'
+if len(sys.argv) not in (2, 3):
+    sys.exit(__doc__)
+out = Path(sys.argv[1]).resolve()
+target = sys.argv[2] if len(sys.argv) == 3 else 'arm64-apple-ios17.0'
+macos = '-apple-macos' in target
+ios = None if macos else subprocess.check_output(['xcrun', '--sdk', 'iphoneos', '--show-sdk-path'], text=True).strip()
+mac = subprocess.check_output(['xcrun', '--sdk', 'macosx', '--show-sdk-path'], text=True).strip()
+bundle = out / 'ShengAudio.driver'
+shutil.rmtree(bundle, ignore_errors=True)
+contents = bundle / 'Contents' if macos else bundle
+(contents / 'MacOS' if macos else bundle).mkdir(parents=True)
+with tempfile.TemporaryDirectory() as tmp:
+    headers = Path(tmp) / 'CoreAudio'
+    headers.mkdir()
+    for name in ('AudioServerPlugIn.h', 'AudioHardwareBase.h', 'AudioHardware.h'):
+        (headers / name).symlink_to(Path(mac) / 'System/Library/Frameworks/CoreAudio.framework/Headers' / name)
+    executable = contents / 'MacOS/ShengAudio' if macos else bundle / 'ShengAudio'
+    subprocess.run(['xcrun', 'clang', '-target', target, '-isysroot', mac if macos else ios, '-I', tmp, '-I', str(PACKAGE), '-O2', '-g0',
+                    '-Wall', '-Wextra', '-Werror', '-bundle', '-fvisibility=hidden', '-framework', 'CoreFoundation', '-framework', 'IOKit',
+                    str(ROOT / 'hal/ShengAudioPlugIn.c'), '-o', str(executable)], check=True)
+if macos:
+    info = plistlib.loads((ROOT / 'hal/Info.plist').read_bytes())
+    info['CFBundleSupportedPlatforms'] = ['MacOSX']
+    del info['MinimumOSVersion']
+    info['LSMinimumSystemVersion'] = re.search(r'macos([0-9.]+)', target).group(1)
+    (contents / 'Info.plist').write_bytes(plistlib.dumps(info))
+else:
+    shutil.copy(ROOT / 'hal/Info.plist', bundle / 'Info.plist')
+pagesize = os.environ.get('UNIXNU_PAGE_SIZE', '16384' if ('27' in target or macos) else '4096')
+if pagesize not in ('4096', '16384'):
+    raise SystemExit(f'UNIXNU_PAGE_SIZE must be 4096 or 16384, got {pagesize!r}')
+subprocess.run(['codesign', '--force', '--sign', '-', '--pagesize', pagesize, '--identifier', 'org.unixnu.sheng.audio', str(bundle)], check=True)
+subprocess.run(['codesign', '--verify', '--strict', str(bundle)], check=True)
+detail = subprocess.run(['codesign', '--display', '--verbose=4', str(bundle)], capture_output=True, text=True, check=True).stderr
+cdhash = re.search(r'^CDHash=([0-9a-f]{40})$', detail, re.M).group(1)
+(out / 'trust.json').write_text(json.dumps({'cdhash': cdhash}, indent=2) + '\n')
+print(f'{bundle} CDHash {cdhash}')
+
+# Retire any settings-bundle manifest from an earlier local build.
+(out / 'extra-bundles.json').write_text('[]\n')

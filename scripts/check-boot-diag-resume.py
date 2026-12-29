@@ -1,1 +1,42 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJFeGVjdXRlIHRoZSBhY3R1YWwgcmVmcmVzaCgpIHJlc3VtZSBnYXRlIHdpdGggZGlzcGxheS9yZWNvcmRlciBzdGFuZC1pbnMuIiIiCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgc3VicHJvY2Vzcwpyb290PVBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdO291dD1yb290LydidWlsZC9jcHUtZGVza3RvcC9kaWFnLXJlc3VtZSc7b3V0Lm1rZGlyKHBhcmVudHM9VHJ1ZSxleGlzdF9vaz1UcnVlKQpzPShyb290LydraXRzL3NoZW5nL0Jvb3RQcm9ncmVzcy5jJykucmVhZF90ZXh0KCkKYm9keT1zW3MuaW5kZXgoJ3N0YXRpYyB2b2lkIHJlZnJlc2goJyk6cy5pbmRleCgnXG5zdGF0aWMgdm9pZCBwdWxzZV9tb25pdG9yKCcpXSBpZiAnXG5zdGF0aWMgdm9pZCBwdWxzZV9tb25pdG9yKCcgaW4gcyBlbHNlIE5vbmUKYm9keT1zW3MuaW5kZXgoJ3N0YXRpYyB2b2lkIHJlZnJlc2goJyk6cy5pbmRleCgnXG59XG4nLHMuaW5kZXgoJ3N0YXRpYyB2b2lkIHJlZnJlc2goJykpKzNdCnByZWZpeD1yJycnCiNpbmNsdWRlIDxhc3NlcnQuaD4KI2luY2x1ZGUgPHN0ZGludC5oPgojaW5jbHVkZSA8c3RyaW5nLmg+CiNkZWZpbmUgQlBfQ09MUyAxMjAKI2RlZmluZSBBQ1EgX19BVE9NSUNfQUNRVUlSRQpzdHJ1Y3QgYnBfZGlzcGxheSB7dWludHB0cl90IGZyYW1lO3Vuc2lnbmVkIGJvdW5kO2NoYXIgcHJldmlvdXNbNDhdW0JQX0NPTFNdO307CnN0YXRpYyBzdHJ1Y3QgYnBfZGlzcGxheSBkaXNwbGF5OwpzdGF0aWMgdW5zaWduZWQgcmVuZGVyX2J1c3kscmVzdW1lX2FmdGVyLGxhc3Rfc2Nhbm91dF9hdCxjbGVhcnMsZHJhd3MsdGFrZW47CnN0YXRpYyB2b2xhdGlsZSB1bnNpZ25lZCBib290X3Byb2dyZXNzX2Rpc3BsYXlfb3duZWQ7CnN0YXRpYyBpbnQgdGFrZSh2b2lkKXsrK3Rha2VuO3JldHVybiAxO30Kc3RhdGljIHZvaWQgcmVsZWFzZSh2b2lkKXt9CnN0YXRpYyB2b2lkIGJwX2NsZWFyKHN0cnVjdCBicF9kaXNwbGF5ICpkKXthc3NlcnQoZC0+Ym91bmQpOysrY2xlYXJzO30Kc3RhdGljIHZvaWQgZHJhdyh1bnNpZ25lZCBub3cpeyh2b2lkKW5vdzsrK2RyYXdzO30Kc3RydWN0IHNuYXAge2ludCB4O307c3RhdGljIHN0cnVjdCBzbmFwIHN0YXRlLHJlbmRlcl9zbmFwc2hvdDsKJycnCm1haW49cicnJwppbnQgbWFpbih2b2lkKXsKIGRpc3BsYXkuZnJhbWU9MHgxMDAwO2Jvb3RfcHJvZ3Jlc3NfZGlzcGxheV9vd25lZD0xO2xhc3Rfc2Nhbm91dF9hdD0xMDA7CiByZXN1bWVfYWZ0ZXI9MDtyZWZyZXNoKDUwMCk7YXNzZXJ0KCFkaXNwbGF5LmJvdW5kJiYhY2xlYXJzJiZkcmF3cz09MSYmIXJlbmRlcl9idXN5KTsKIHJlc3VtZV9hZnRlcj0xMDtyZWZyZXNoKDEwNSk7YXNzZXJ0KCFkaXNwbGF5LmJvdW5kJiYhY2xlYXJzKTsKIHJlZnJlc2goMTA5KTthc3NlcnQoIWRpc3BsYXkuYm91bmQmJiFjbGVhcnMpOwogcmVmcmVzaCgxMTApO2Fzc2VydChkaXNwbGF5LmJvdW5kJiZjbGVhcnM9PTEmJmRpc3BsYXkucHJldmlvdXNbMF1bMF09PShjaGFyKTB4ZmYmJmRpc3BsYXkucHJldmlvdXNbNDddW0JQX0NPTFMtMV09PTApOwogcmVmcmVzaCgxMTEpO2Fzc2VydChjbGVhcnM9PTEpOwogZGlzcGxheS5ib3VuZD0wO2Jvb3RfcHJvZ3Jlc3NfZGlzcGxheV9vd25lZD0wO3JlZnJlc2goOTAwKTthc3NlcnQoIWRpc3BsYXkuYm91bmQmJmNsZWFycz09MSk7CiBib290X3Byb2dyZXNzX2Rpc3BsYXlfb3duZWQ9MTtkaXNwbGF5LmZyYW1lPTA7cmVmcmVzaCg5MDApO2Fzc2VydCghZGlzcGxheS5ib3VuZCYmY2xlYXJzPT0xKTsKIGRpc3BsYXkuZnJhbWU9MHgxMDAwO3JlbmRlcl9idXN5PTE7dW5zaWduZWQgZD1kcmF3cztyZWZyZXNoKDkwMCk7YXNzZXJ0KCFkaXNwbGF5LmJvdW5kJiZkcmF3cz09ZCYmcmVuZGVyX2J1c3k9PTEpOwogcmV0dXJuIDA7Cn0KJycnCihvdXQvJ3Rlc3QuYycpLndyaXRlX3RleHQocHJlZml4K2JvZHkrbWFpbikKc3VicHJvY2Vzcy5ydW4oWydjbGFuZycsJy1zdGQ9YzExJywnLVdhbGwnLCctV2V4dHJhJywnLVdlcnJvcicsJy1Xbm8tdW51c2VkLWZ1bmN0aW9uJywnLU8xJywnLWcnLCctZnNhbml0aXplPWFkZHJlc3MsdW5kZWZpbmVkJyxzdHIob3V0Lyd0ZXN0LmMnKSwnLW8nLHN0cihvdXQvJ3Rlc3QnKV0sY2hlY2s9VHJ1ZSx0aW1lb3V0PTQ1KQpzdWJwcm9jZXNzLnJ1bihbc3RyKG91dC8ndGVzdCcpXSxjaGVjaz1UcnVlLHRpbWVvdXQ9MTUpCnByaW50KCdQQVNTOiBhY3R1YWwgcmVmcmVzaCByZXN1bWUgZ2F0ZTsgZGlzYWJsZWQsIGlkbGUgdGhyZXNob2xkLCBvbmUgY2xlYXIvcmViaW5kLCBvd25lZC9mcmFtZS9idXN5IHJlZnVzYWxzOyBkaXNwbGF5IGFuZCByZWNvcmRlciBzdGFuZC1pbnMnKQo=
+#!/usr/bin/env python3
+"""Execute the actual refresh() resume gate with display/recorder stand-ins."""
+from pathlib import Path
+import subprocess
+root=Path(__file__).resolve().parents[1];out=root/'build/cpu-desktop/diag-resume';out.mkdir(parents=True,exist_ok=True)
+s=(root/'kits/sheng/BootProgress.c').read_text()
+body=s[s.index('static void refresh('):s.index('\nstatic void pulse_monitor(')] if '\nstatic void pulse_monitor(' in s else None
+body=s[s.index('static void refresh('):s.index('\n}\n',s.index('static void refresh('))+3]
+prefix=r'''
+#include <assert.h>
+#include <stdint.h>
+#include <string.h>
+#define BP_COLS 120
+#define ACQ __ATOMIC_ACQUIRE
+struct bp_display {uintptr_t frame;unsigned bound;char previous[48][BP_COLS];};
+static struct bp_display display;
+static unsigned render_busy,resume_after,last_scanout_at,clears,draws,taken;
+static volatile unsigned boot_progress_display_owned;
+static int take(void){++taken;return 1;}
+static void release(void){}
+static void bp_clear(struct bp_display *d){assert(d->bound);++clears;}
+static void draw(unsigned now){(void)now;++draws;}
+struct snap {int x;};static struct snap state,render_snapshot;
+'''
+main=r'''
+int main(void){
+ display.frame=0x1000;boot_progress_display_owned=1;last_scanout_at=100;
+ resume_after=0;refresh(500);assert(!display.bound&&!clears&&draws==1&&!render_busy);
+ resume_after=10;refresh(105);assert(!display.bound&&!clears);
+ refresh(109);assert(!display.bound&&!clears);
+ refresh(110);assert(display.bound&&clears==1&&display.previous[0][0]==(char)0xff&&display.previous[47][BP_COLS-1]==0);
+ refresh(111);assert(clears==1);
+ display.bound=0;boot_progress_display_owned=0;refresh(900);assert(!display.bound&&clears==1);
+ boot_progress_display_owned=1;display.frame=0;refresh(900);assert(!display.bound&&clears==1);
+ display.frame=0x1000;render_busy=1;unsigned d=draws;refresh(900);assert(!display.bound&&draws==d&&render_busy==1);
+ return 0;
+}
+'''
+(out/'test.c').write_text(prefix+body+main)
+subprocess.run(['clang','-std=c11','-Wall','-Wextra','-Werror','-Wno-unused-function','-O1','-g','-fsanitize=address,undefined',str(out/'test.c'),'-o',str(out/'test')],check=True,timeout=45)
+subprocess.run([str(out/'test')],check=True,timeout=15)
+print('PASS: actual refresh resume gate; disabled, idle threshold, one clear/rebind, owned/frame/busy refusals; display and recorder stand-ins')

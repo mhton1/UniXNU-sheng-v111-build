@@ -1,1 +1,42 @@
-IyBTUERYLUxpY2Vuc2UtSWRlbnRpZmllcjogQlNELTItQ2xhdXNlLVBhdGVudAoiIiJTdGFnZSB0aGUgc2hlbmcgMjZDNTAzNXIgb3B0aW9uYWwgR09QIGludGVyZmFjZXMgaW4gdGhlIGRldmljZSBidWlsZCBkaXJlY3RvcnkuIiIiCmltcG9ydCBoYXNobGliCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgdGVtcGZpbGUKCiMgUHVibGljIEdvcEZyYW1lYnVmZmVyIDljMjNiNTA4LiBSZS1yZXZpZXcgYm90aCBzaWRlcyB3aGVuIGNoYW5naW5nIHRoZSBwaW4uCklOUFVUUyA9IHsKICAgICdOYXRpdmVEcHVCYWNrZW5kLmgnOiAnYzIxYzZlODY0MmQyYThlMjA5MjIzNjNkODE4Y2MyNmYxZTY5YWNjODRhNTQ2MjM4MzM0N2Q0NGIxZDBhYmVlOCcsCiAgICAnTmF0aXZlTGVnYWN5RGlzcGxheS5jcHAnOiAnY2M1Yzc0MzlmNzJiNTI3YmMyYzY5YzJiZTExNDcxZGZiOWYwYjg4ODEzNTJiM2I0ODg1ZTEzNWEzOWM2ZDAwOCcsCn0KT1VUUFVUUyA9IHsKICAgICdOYXRpdmVEcHVCYWNrZW5kLmgnOiAnYjNhY2E3NzFhMjlkN2IzMTRlMzUyNTJjZDE4ODg2Y2VhNzU5OWViNThmMzhhM2VkMjJmMmZmYzg1MjBkYTIyMScsCiAgICAnTmF0aXZlTGVnYWN5RGlzcGxheS5jcHAnOiAnOTFmYWIwNWU3MjdiNzgyN2MzMjNmZGUwNjA2NTM0NTkzOTQ2OTE2ZmNkZTAxNmQ4M2ZkNmJlNzNhNDg4MzU1NCcsCn0KSU5DTFVERVMgPSAoJ1NoZW5nRHB1OU1vdGlvbi5oJywgJ1NoZW5nRHB1OUxheWVycy5pbmMnLCAnU2hlbmdEcHU5VmlkZW8uaW5jJywgJ1NoZW5nRHB1OVBsYW5lcy5pbmMnKQoKCmRlZiBzdGFnZV9mcm9udGVuZChnb3A6IFBhdGgsIGRpc3BsYXk6IFBhdGgsIGRlc3Q6IFBhdGgpIC0+IE5vbmU6CiAgICAiIiJVc2UgcHJpdmF0ZSBjb3BpZXMgc28gcGFyYWxsZWwgYnVpbGRzIGFuZCB0aGUgc2hhcmVkIGRyaXZlciByZW1haW4gaW5kZXBlbmRlbnQuIiIiCiAgICBzb3VyY2UsIGJvYXJkID0gZ29wLnJlc29sdmUoc3RyaWN0PVRydWUpLCBkaXNwbGF5LnJlc29sdmUoc3RyaWN0PVRydWUpCiAgICB0YXJnZXQgPSBkZXN0LnJlc29sdmUoKQogICAgaWYgZGVzdC5pc19zeW1saW5rKCkgb3IgdGFyZ2V0LmlzX3JlbGF0aXZlX3RvKHNvdXJjZSkgb3IgdGFyZ2V0LmlzX3JlbGF0aXZlX3RvKGJvYXJkKToKICAgICAgICByYWlzZSBWYWx1ZUVycm9yKCdFeHBlY3RlZCBhIGJ1aWxkIGRpcmVjdG9yeSBzZXBhcmF0ZSBmcm9tIHRoZSBkaXNwbGF5IHNvdXJjZXMnKQogICAgdGFyZ2V0Lm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKICAgIHdpdGggdGVtcGZpbGUuVGVtcG9yYXJ5RGlyZWN0b3J5KGRpcj10YXJnZXQsIHByZWZpeD0ncHJlcGFyZS0nKSBhcyBzY3JhdGNoOgogICAgICAgIHdvcmsgPSBQYXRoKHNjcmF0Y2gpCiAgICAgICAgZm9yIG5hbWUsIGV4cGVjdGVkIGluIElOUFVUUy5pdGVtcygpOgogICAgICAgICAgICBkYXRhID0gKHNvdXJjZSAvIG5hbWUpLnJlYWRfYnl0ZXMoKQogICAgICAgICAgICBpZiBoYXNobGliLnNoYTI1NihkYXRhKS5oZXhkaWdlc3QoKSAhPSBleHBlY3RlZDoKICAgICAgICAgICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoZid7bmFtZX0gZGlmZmVycyBmcm9tIEdvcEZyYW1lYnVmZmVyIDljMjNiNTA4LiBDaGVjayB0aGUgc2hlbmcgZmVlZCBwaW4uJykKICAgICAgICAgICAgKHdvcmsgLyBuYW1lKS53cml0ZV9ieXRlcyhkYXRhKQogICAgICAgIHN1YnByb2Nlc3MucnVuKFsncGF0Y2gnLCAnLWYnLCAnLXMnLCAnLUYnLCAnMCcsICctcDEnLCAnLWknLCBib2FyZCAvICdHb3BGcmFtZWJ1ZmZlci5wYXRjaCddLAogICAgICAgICAgICAgICAgICAgICAgIGN3ZD13b3JrLCBjaGVjaz1UcnVlLCB0aW1lb3V0PTMwKQogICAgICAgIGZvciBuYW1lLCBleHBlY3RlZCBpbiBPVVRQVVRTLml0ZW1zKCk6CiAgICAgICAgICAgIGlmIGhhc2hsaWIuc2hhMjU2KCh3b3JrIC8gbmFtZSkucmVhZF9ieXRlcygpKS5oZXhkaWdlc3QoKSAhPSBleHBlY3RlZDoKICAgICAgICAgICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoZidVbmV4cGVjdGVkIHNoZW5nIGRpc3BsYXkgcGF0Y2ggcmVzdWx0IGZvciB7bmFtZX0nKQogICAgICAgIGZvciBuYW1lIGluIElOQ0xVREVTOgogICAgICAgICAgICAod29yayAvIG5hbWUpLndyaXRlX2J5dGVzKChib2FyZCAvIG5hbWUpLnJlYWRfYnl0ZXMoKSkKICAgICAgICBmb3IgbmFtZSBpbiAoKk9VVFBVVFMsICpJTkNMVURFUyk6CiAgICAgICAgICAgICh3b3JrIC8gbmFtZSkucmVwbGFjZSh0YXJnZXQgLyBuYW1lKQo=
+# SPDX-License-Identifier: BSD-2-Clause-Patent
+"""Stage the sheng 26C5035r optional GOP interfaces in the device build directory."""
+import hashlib
+from pathlib import Path
+import subprocess
+import tempfile
+
+# Public GopFramebuffer 9c23b508. Re-review both sides when changing the pin.
+INPUTS = {
+    'NativeDpuBackend.h': 'c21c6e8642d2a8e20922363d818cc26f1e69acc84a5462383347d44b1d0abee8',
+    'NativeLegacyDisplay.cpp': 'cc5c7439f72b527bc2c69c2be11471dfb9f0b8881352b3b4885e135a39c6d008',
+}
+OUTPUTS = {
+    'NativeDpuBackend.h': 'b3aca771a29d7b314e35252cd18886cea7599eb58f38a3ed22f2ffc8520da221',
+    'NativeLegacyDisplay.cpp': '91fab05e727b7827c323fde0606534593946916fcde016d83fd6be73a4883554',
+}
+INCLUDES = ('ShengDpu9Motion.h', 'ShengDpu9Layers.inc', 'ShengDpu9Video.inc', 'ShengDpu9Planes.inc')
+
+
+def stage_frontend(gop: Path, display: Path, dest: Path) -> None:
+    """Use private copies so parallel builds and the shared driver remain independent."""
+    source, board = gop.resolve(strict=True), display.resolve(strict=True)
+    target = dest.resolve()
+    if dest.is_symlink() or target.is_relative_to(source) or target.is_relative_to(board):
+        raise ValueError('Expected a build directory separate from the display sources')
+    target.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=target, prefix='prepare-') as scratch:
+        work = Path(scratch)
+        for name, expected in INPUTS.items():
+            data = (source / name).read_bytes()
+            if hashlib.sha256(data).hexdigest() != expected:
+                raise ValueError(f'{name} differs from GopFramebuffer 9c23b508. Check the sheng feed pin.')
+            (work / name).write_bytes(data)
+        subprocess.run(['patch', '-f', '-s', '-F', '0', '-p1', '-i', board / 'GopFramebuffer.patch'],
+                       cwd=work, check=True, timeout=30)
+        for name, expected in OUTPUTS.items():
+            if hashlib.sha256((work / name).read_bytes()).hexdigest() != expected:
+                raise ValueError(f'Unexpected sheng display patch result for {name}')
+        for name in INCLUDES:
+            (work / name).write_bytes((board / name).read_bytes())
+        for name in (*OUTPUTS, *INCLUDES):
+            (work / name).replace(target / name)

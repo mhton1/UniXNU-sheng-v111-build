@@ -1,1 +1,71 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVCAqLwovKiBIb3N0IGNvbXBpbGVyIGZpeHR1cmUgb25seS4gTm8gcmVuZGVyaW5nLCBzdWJtaXNzaW9uIG9yIEdQVSBhY2Nlc3MuICovCiNpbmNsdWRlIDxzdGRpby5oPgojaW5jbHVkZSA8c3RkbGliLmg+CiNpbmNsdWRlIDxzdHJpbmcuaD4KI2luY2x1ZGUgImNvbXBpbGVyL2dsc2xfdHlwZXMuaCIKI2luY2x1ZGUgIm5pci9uaXJfYnVpbGRlci5oIgojaW5jbHVkZSAiZnJlZWRyZW5vX2Rldl9pbmZvLmgiCiNpbmNsdWRlICJpcjMvaXIzX2NvbXBpbGVyLmgiCiNpbmNsdWRlICJpcjMvaXIzX3NoYWRlci5oIgoKc3RhdGljIEZJTEUgKm91dHB1dChjb25zdCBjaGFyICpwcmVmaXgsIGNvbnN0IGNoYXIgKnN1ZmZpeCwgY29uc3QgY2hhciAqbW9kZSkKewogICAgY2hhciBwYXRoWzQwOTZdOwogICAgaW50IGNvdW50ID0gc25wcmludGYocGF0aCwgc2l6ZW9mKHBhdGgpLCAiJXMuJXMiLCBwcmVmaXgsIHN1ZmZpeCk7CiAgICBpZiAoY291bnQgPCAwIHx8IChzaXplX3QpY291bnQgPj0gc2l6ZW9mKHBhdGgpKSByZXR1cm4gTlVMTDsKICAgIHJldHVybiBmb3BlbihwYXRoLCBtb2RlKTsKfQppbnQgbWFpbihpbnQgYXJnYywgY2hhciAqKmFyZ3YpCnsKICAgIGlmIChhcmdjICE9IDIpIHJldHVybiAyOwogICAgY29uc3Qgc3RydWN0IGZkX2Rldl9pZCBpZCA9IHsuY2hpcF9pZCA9IDB4NDMwNTBhMDF9OyAvKiBwaW5uZWQgc2hlbmcgRFRTL2NhdGFsb2cgKi8KICAgIGNvbnN0IHN0cnVjdCBmZF9kZXZfaWQgdW5rbm93biA9IHsuY2hpcF9pZCA9IDB4ZGVhZGJlZWZ9OwogICAgaWYgKGZkX2Rldl9pbmZvX3JhdygmdW5rbm93bikpIHJldHVybiAzOwogICAgY29uc3Qgc3RydWN0IGZkX2Rldl9pbmZvICppbmZvID0gZmRfZGV2X2luZm9fcmF3KCZpZCk7CiAgICBpZiAoIWluZm8gfHwgZmRfZGV2X2dlbigmaWQpICE9IDcgfHwgc3RyY21wKGZkX2Rldl9uYW1lKCZpZCksICJGRDc0MCIpKSByZXR1cm4gNDsKICAgIGNvbnN0IHN0cnVjdCBpcjNfY29tcGlsZXJfb3B0aW9ucyBvcHRpb25zID0gewogICAgICAgIC5kaXNhYmxlX2NhY2hlID0gdHJ1ZSwKICAgICAgICAuYmluZGxlc3NfZmJfcmVhZF9kZXNjcmlwdG9yID0gLTEsCiAgICAgICAgLmJpbmRsZXNzX2ZiX3JlYWRfc2xvdCA9IC0xLAogICAgfTsKICAgIHN0cnVjdCBpcjNfY29tcGlsZXIgKmNvbXBpbGVyID0gaXIzX2NvbXBpbGVyX2NyZWF0ZShOVUxMLCAmaWQsIGluZm8sICZvcHRpb25zKTsKICAgIGlmICghY29tcGlsZXIgfHwgIShpcjNfc2hhZGVyX2RlYnVnICYgSVIzX0RCR19BU01fUk9VTkRUUklQKSkgcmV0dXJuIDU7CiAgICBnbHNsX3R5cGVfc2luZ2xldG9uX2luaXRfb3JfcmVmKCk7CiAgICBuaXJfYnVpbGRlciBiID0gbmlyX2J1aWxkZXJfaW5pdF9zaW1wbGVfc2hhZGVyKE1FU0FfU0hBREVSX1ZFUlRFWCwKICAgICAgICBpcjNfZ2V0X2NvbXBpbGVyX29wdGlvbnMoY29tcGlsZXIpLCAib2ZmbGluZS1zaGVuZy12ZXJ0ZXgtaWQiKTsKICAgIG5pcl9kZWYgKnggPSBuaXJfZmFkZCgmYiwgbmlyX3UyZjMyKCZiLCBuaXJfbG9hZF92ZXJ0ZXhfaWQoJmIpKSwgbmlyX2ltbV9mbG9hdCgmYiwgMC41ZikpOwogICAgbmlyX2RlZiAqcG9zaXRpb24gPSBuaXJfdmVjNCgmYiwgeCwgbmlyX2ltbV9mbG9hdCgmYiwgMCksIG5pcl9pbW1fZmxvYXQoJmIsIDApLCBuaXJfaW1tX2Zsb2F0KCZiLCAxKSk7CiAgICBuaXJfc3RvcmVfb3V0cHV0KCZiLCBwb3NpdGlvbiwgbmlyX2ltbV9pbnQoJmIsIDApLCAuYmFzZSA9IDAsIC53cml0ZV9tYXNrID0gMTUsCiAgICAgICAgICAgICAgICAgICAgIC5zcmNfdHlwZSA9IG5pcl90eXBlX2Zsb2F0MzIsCiAgICAgICAgICAgICAgICAgICAgIC5pb19zZW1hbnRpY3MgPSB7LmxvY2F0aW9uID0gVkFSWUlOR19TTE9UX1BPU30pOwogICAgYi5zaGFkZXItPm51bV9vdXRwdXRzID0gMTsKICAgIG5pcl9zaGFkZXJfZ2F0aGVyX2luZm8oYi5zaGFkZXIsIG5pcl9zaGFkZXJfZ2V0X2VudHJ5cG9pbnQoYi5zaGFkZXIpKTsKICAgIG5pcl92YWxpZGF0ZV9zaGFkZXIoYi5zaGFkZXIsICJzeW50aGV0aWMgZml4dHVyZSBiZWZvcmUgcmVhbCBJUjMgY29tcGlsYXRpb24iKTsKICAgIEZJTEUgKnN0cmVhbSA9IG91dHB1dChhcmd2WzFdLCAibmlyIiwgInciKTsKICAgIGlmICghc3RyZWFtKSByZXR1cm4gNjsKICAgIG5pcl9wcmludF9zaGFkZXIoYi5zaGFkZXIsIHN0cmVhbSk7ZmNsb3NlKHN0cmVhbSk7CiAgICBjb25zdCBzdHJ1Y3QgaXIzX3NoYWRlcl9vcHRpb25zIHNoYWRlcl9vcHRpb25zID0gewogICAgICAgIC5hcGlfd2F2ZXNpemUgPSBJUjNfU0lOR0xFX09SX0RPVUJMRSwKICAgICAgICAucmVhbF93YXZlc2l6ZSA9IElSM19TSU5HTEVfT1JfRE9VQkxFLAogICAgfTsKICAgIHN0cnVjdCBpcjNfc2hhZGVyICpzaGFkZXIgPSBpcjNfc2hhZGVyX2Zyb21fbmlyKGNvbXBpbGVyLCBiLnNoYWRlciwgJnNoYWRlcl9vcHRpb25zKTsKICAgIGNvbnN0IHN0cnVjdCBpcjNfc2hhZGVyX2tleSBrZXkgPSB7MH07CiAgICBzdHJ1Y3QgaXIzX3NoYWRlcl92YXJpYW50ICp2YXJpYW50ID0gaXIzX3NoYWRlcl9nZXRfdmFyaWFudChzaGFkZXIsICZrZXksIGZhbHNlLCB0cnVlLCBOVUxMLCBOVUxMKTsKICAgIGlmICghdmFyaWFudCB8fCAhdmFyaWFudC0+YmluIHx8ICF2YXJpYW50LT5pbmZvLnNpemVkd29yZHMgfHwgdmFyaWFudC0+aW5mby5zaXplIDwgdmFyaWFudC0+aW5mby5zaXplZHdvcmRzICogNCkKICAgICAgICByZXR1cm4gNzsKICAgIHN0cmVhbSA9IG91dHB1dChhcmd2WzFdLCAiYmluIiwgIndiIik7CiAgICBpZiAoIXN0cmVhbSkgcmV0dXJuIDg7CiAgICBzaXplX3QgYnl0ZXMgPSB2YXJpYW50LT5pbmZvLnNpemU7CiAgICBpZiAoZndyaXRlKHZhcmlhbnQtPmJpbiwgMSwgYnl0ZXMsIHN0cmVhbSkgIT0gYnl0ZXMgfHwgZmNsb3NlKHN0cmVhbSkpIHJldHVybiA5OwogICAgc3RyZWFtID0gb3V0cHV0KGFyZ3ZbMV0sICJhc20iLCAidyIpOwogICAgaWYgKCFzdHJlYW0pIHJldHVybiAxMDsKICAgIGlmICghdmFyaWFudC0+ZGlzYXNtX2luZm8uZGlzYXNtIHx8IGZwdXRzKHZhcmlhbnQtPmRpc2FzbV9pbmZvLmRpc2FzbSwgc3RyZWFtKSA8IDAgfHwgZmNsb3NlKHN0cmVhbSkpIHJldHVybiAxMTsKICAgIHByaW50Zigie1wiY2hpcF9pZFwiOlwiMHg0MzA1MGEwMVwiLFwibmFtZVwiOlwiRkQ3NDBcIixcImdlbmVyYXRpb25cIjo3LFwic3RhZ2VcIjpcInZlcnRleFwiLCIKICAgICAgICAgICAiXCJiaW5hcnlfYnl0ZXNcIjolenUsXCJjb2RlX2R3b3Jkc1wiOiV1LFwidW5rbm93bl9jaGlwX3JlZnVzZWRcIjp0cnVlLCIKICAgICAgICAgICAiXCJzeW50aGV0aWNfbmlyXCI6dHJ1ZSxcImFzbV9yb3VuZHRyaXBcIjp0cnVlLFwiZ3B1X2V4ZWN1dGVkXCI6ZmFsc2V9XG4iLCBieXRlcywgdmFyaWFudC0+aW5mby5zaXplZHdvcmRzKTsKICAgIGlyM19zaGFkZXJfZGVzdHJveShzaGFkZXIpOwogICAgZ2xzbF90eXBlX3NpbmdsZXRvbl9kZWNyZWYoKTsKICAgIGlyM19jb21waWxlcl9kZXN0cm95KGNvbXBpbGVyKTsKICAgIHJldHVybiAwOwp9Cg==
+/* SPDX-License-Identifier: MIT */
+/* Host compiler fixture only. No rendering, submission or GPU access. */
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include "compiler/glsl_types.h"
+#include "nir/nir_builder.h"
+#include "freedreno_dev_info.h"
+#include "ir3/ir3_compiler.h"
+#include "ir3/ir3_shader.h"
+
+static FILE *output(const char *prefix, const char *suffix, const char *mode)
+{
+    char path[4096];
+    int count = snprintf(path, sizeof(path), "%s.%s", prefix, suffix);
+    if (count < 0 || (size_t)count >= sizeof(path)) return NULL;
+    return fopen(path, mode);
+}
+int main(int argc, char **argv)
+{
+    if (argc != 2) return 2;
+    const struct fd_dev_id id = {.chip_id = 0x43050a01}; /* pinned sheng DTS/catalog */
+    const struct fd_dev_id unknown = {.chip_id = 0xdeadbeef};
+    if (fd_dev_info_raw(&unknown)) return 3;
+    const struct fd_dev_info *info = fd_dev_info_raw(&id);
+    if (!info || fd_dev_gen(&id) != 7 || strcmp(fd_dev_name(&id), "FD740")) return 4;
+    const struct ir3_compiler_options options = {
+        .disable_cache = true,
+        .bindless_fb_read_descriptor = -1,
+        .bindless_fb_read_slot = -1,
+    };
+    struct ir3_compiler *compiler = ir3_compiler_create(NULL, &id, info, &options);
+    if (!compiler || !(ir3_shader_debug & IR3_DBG_ASM_ROUNDTRIP)) return 5;
+    glsl_type_singleton_init_or_ref();
+    nir_builder b = nir_builder_init_simple_shader(MESA_SHADER_VERTEX,
+        ir3_get_compiler_options(compiler), "offline-sheng-vertex-id");
+    nir_def *x = nir_fadd(&b, nir_u2f32(&b, nir_load_vertex_id(&b)), nir_imm_float(&b, 0.5f));
+    nir_def *position = nir_vec4(&b, x, nir_imm_float(&b, 0), nir_imm_float(&b, 0), nir_imm_float(&b, 1));
+    nir_store_output(&b, position, nir_imm_int(&b, 0), .base = 0, .write_mask = 15,
+                     .src_type = nir_type_float32,
+                     .io_semantics = {.location = VARYING_SLOT_POS});
+    b.shader->num_outputs = 1;
+    nir_shader_gather_info(b.shader, nir_shader_get_entrypoint(b.shader));
+    nir_validate_shader(b.shader, "synthetic fixture before real IR3 compilation");
+    FILE *stream = output(argv[1], "nir", "w");
+    if (!stream) return 6;
+    nir_print_shader(b.shader, stream);fclose(stream);
+    const struct ir3_shader_options shader_options = {
+        .api_wavesize = IR3_SINGLE_OR_DOUBLE,
+        .real_wavesize = IR3_SINGLE_OR_DOUBLE,
+    };
+    struct ir3_shader *shader = ir3_shader_from_nir(compiler, b.shader, &shader_options);
+    const struct ir3_shader_key key = {0};
+    struct ir3_shader_variant *variant = ir3_shader_get_variant(shader, &key, false, true, NULL, NULL);
+    if (!variant || !variant->bin || !variant->info.sizedwords || variant->info.size < variant->info.sizedwords * 4)
+        return 7;
+    stream = output(argv[1], "bin", "wb");
+    if (!stream) return 8;
+    size_t bytes = variant->info.size;
+    if (fwrite(variant->bin, 1, bytes, stream) != bytes || fclose(stream)) return 9;
+    stream = output(argv[1], "asm", "w");
+    if (!stream) return 10;
+    if (!variant->disasm_info.disasm || fputs(variant->disasm_info.disasm, stream) < 0 || fclose(stream)) return 11;
+    printf("{\"chip_id\":\"0x43050a01\",\"name\":\"FD740\",\"generation\":7,\"stage\":\"vertex\","
+           "\"binary_bytes\":%zu,\"code_dwords\":%u,\"unknown_chip_refused\":true,"
+           "\"synthetic_nir\":true,\"asm_roundtrip\":true,\"gpu_executed\":false}\n", bytes, variant->info.sizedwords);
+    ir3_shader_destroy(shader);
+    glsl_type_singleton_decref();
+    ir3_compiler_destroy(compiler);
+    return 0;
+}

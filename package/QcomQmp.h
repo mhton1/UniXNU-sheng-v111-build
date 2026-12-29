@@ -1,1 +1,47 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KLyogVGhlIEFPU1MgUU1QIG1haWxib3g6IGEgbWVzc2FnZSBSQU0gc2hhcmVkIHdpdGggdGhlIGFsd2F5cy1vbiBwcm9jZXNzb3IsIGEgbGluayBhbmQgY2hhbm5lbCBoYW5kc2hha2UsIHRoZW4gb25lIHRleHQgbWVzc2FnZSBhdCBhCiAqIHRpbWUgKCJ7Y2xhc3M6IGltYWdlLCByZXM6IGxvYWRfc3RhdGUsIG5hbWU6IGFkc3AsIHZhbDogb259IikuIFdyaXR0ZW4gYXMgYSBzdGF0ZSBtYWNoaW5lIHN0ZXBwZWQgb24gZWFjaCBkb29yYmVsbCBmcm9tIHRoZSBBT1AgKG9yIGEKICogdGltZXIpOiBxY29tX3FtcF9zdGVwIG5ldmVyIHdhaXRzLCBpdCByZXR1cm5zIHdoYXQgaXQgaXMgd2FpdGluZyBmb3IgYW5kIHRoZSBvd25lciBjYWxscyBpdCBhZ2FpbiB3aGVuIHRoZSBBT1AgcmluZ3Mgb3IgdGhlIGRlYWRsaW5lCiAqIHBhc3Nlcy4gUmluZ2luZyB0aGUgQU9QIGlzIHRoZSBvd25lcidzIGtpY2sgY2FsbGJhY2suICovCiNpZm5kZWYgUUNPTV9RTVBfSAojZGVmaW5lIFFDT01fUU1QX0gKI2luY2x1ZGUgPHN0ZGludC5oPgojaWZkZWYgX19jcGx1c3BsdXMKZXh0ZXJuICJDIiB7CiNlbmRpZgoKI2RlZmluZSBRQ09NX1FNUF9NRVNTQUdFIDB4NjR1ICAvKiBtZXNzYWdlIGxlbmd0aCB0aGUgQU9QIHRha2VzIChwYWRkZWQgd2l0aCB6ZXJvZXMpICovCgplbnVtIHsKICAgIFFjb21RbXBJZGxlID0gMCwgICAgICAgICAvKiBjbG9zZWQsIG5vdGhpbmcgc3RhcnRlZCAqLwogICAgUWNvbVFtcExpbmtXYWl0ID0gMSwgICAgIC8qIG91ciBsaW5rIGlzIHVwLCB3YWl0aW5nIGZvciB0aGUgQU9QJ3MgYWNrICovCiAgICBRY29tUW1wQ2hhbm5lbFdhaXQgPSAyLCAgLyogb3VyIGNoYW5uZWwgaXMgdXAsIHdhaXRpbmcgZm9yIHRoZSBBT1AncyBjaGFubmVsICovCiAgICBRY29tUW1wQWNrV2FpdCA9IDMsICAgICAgLyogdGhlIEFPUCdzIGNoYW5uZWwgYWNrZWQsIHdhaXRpbmcgZm9yIGl0cyBhY2sgb2Ygb3VycyAqLwogICAgUWNvbVFtcE9wZW4gPSA0LAogICAgUWNvbVFtcFNlbmRpbmcgPSA1LCAgICAgIC8qIGEgbWVzc2FnZSBpcyBpbiB0aGUgbWFpbGJveCwgd2FpdGluZyBmb3IgdGhlIEFPUCB0byB0YWtlIGl0ICovCiAgICBRY29tUW1wQmFkRGVzY3JpcHRvciA9IC0xLAogICAgUWNvbVFtcEJ1c3kgPSAtMiwKICAgIFFjb21RbXBUb29Mb25nID0gLTMsCn07Cgp0eXBlZGVmIHN0cnVjdCB7CiAgICB2b2xhdGlsZSB1aW50MzJfdCAqcmFtOyAgLyogdGhlIG1lc3NhZ2UgUkFNICgweDQwMCBieXRlcyBvbiBTTTg1NTApICovCiAgICB1aW50MzJfdCByYW1fYnl0ZXM7CiAgICB1aW50MzJfdCBib3gsIGJveF9zaXplOyAgLyogb3VyIG1haWxib3ggaW5zaWRlIGl0ICovCiAgICBpbnQgc3RhdGU7CiAgICB2b2lkICgqa2ljaykodm9pZCAqY29udGV4dCk7CiAgICB2b2lkICpjb250ZXh0Owp9IFFjb21RbXA7Cgp2b2lkIHFjb21fcW1wX2luaXQoUWNvbVFtcCAqcSwgdm9sYXRpbGUgdWludDMyX3QgKnJhbSwgdWludDMyX3QgcmFtX2J5dGVzLCB2b2lkICgqa2ljaykodm9pZCAqKSwgdm9pZCAqY29udGV4dCk7Ci8qIEFkdmFuY2VzIHRoZSBoYW5kc2hha2Ugb3IgdGhlIHBlbmRpbmcgc2VuZDsgcmV0dXJucyB0aGUgc3RhdGUgcmVhY2hlZC4gKi8KaW50IHFjb21fcW1wX3N0ZXAoUWNvbVFtcCAqcSk7Ci8qIFB1dHMgYSBtZXNzYWdlIGluIHRoZSBtYWlsYm94IG9uY2UgdGhlIGNoYW5uZWwgaXMgb3BlbiAoUWNvbVFtcFNlbmRpbmcpLCBRY29tUW1wQnVzeSBvdGhlcndpc2UuICovCmludCBxY29tX3FtcF9zZW5kKFFjb21RbXAgKnEsIGNvbnN0IGNoYXIgKnRleHQpOwovKiBHaXZlcyB1cCBhIHNlbmQgdGhlIEFPUCBkaWQgbm90IHRha2UgYmVmb3JlIHRoZSBvd25lcidzIGRlYWRsaW5lOiB0aGUgbWFpbGJveCBpcyBjbGVhcmVkLiAqLwp2b2lkIHFjb21fcW1wX2FiYW5kb24oUWNvbVFtcCAqcSk7CgojaWZkZWYgX19jcGx1c3BsdXMKfQojZW5kaWYKI2VuZGlmCg==
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+/* The AOSS QMP mailbox: a message RAM shared with the always-on processor, a link and channel handshake, then one text message at a
+ * time ("{class: image, res: load_state, name: adsp, val: on}"). Written as a state machine stepped on each doorbell from the AOP (or a
+ * timer): qcom_qmp_step never waits, it returns what it is waiting for and the owner calls it again when the AOP rings or the deadline
+ * passes. Ringing the AOP is the owner's kick callback. */
+#ifndef QCOM_QMP_H
+#define QCOM_QMP_H
+#include <stdint.h>
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+#define QCOM_QMP_MESSAGE 0x64u  /* message length the AOP takes (padded with zeroes) */
+
+enum {
+    QcomQmpIdle = 0,         /* closed, nothing started */
+    QcomQmpLinkWait = 1,     /* our link is up, waiting for the AOP's ack */
+    QcomQmpChannelWait = 2,  /* our channel is up, waiting for the AOP's channel */
+    QcomQmpAckWait = 3,      /* the AOP's channel acked, waiting for its ack of ours */
+    QcomQmpOpen = 4,
+    QcomQmpSending = 5,      /* a message is in the mailbox, waiting for the AOP to take it */
+    QcomQmpBadDescriptor = -1,
+    QcomQmpBusy = -2,
+    QcomQmpTooLong = -3,
+};
+
+typedef struct {
+    volatile uint32_t *ram;  /* the message RAM (0x400 bytes on SM8550) */
+    uint32_t ram_bytes;
+    uint32_t box, box_size;  /* our mailbox inside it */
+    int state;
+    void (*kick)(void *context);
+    void *context;
+} QcomQmp;
+
+void qcom_qmp_init(QcomQmp *q, volatile uint32_t *ram, uint32_t ram_bytes, void (*kick)(void *), void *context);
+/* Advances the handshake or the pending send; returns the state reached. */
+int qcom_qmp_step(QcomQmp *q);
+/* Puts a message in the mailbox once the channel is open (QcomQmpSending), QcomQmpBusy otherwise. */
+int qcom_qmp_send(QcomQmp *q, const char *text);
+/* Gives up a send the AOP did not take before the owner's deadline: the mailbox is cleared. */
+void qcom_qmp_abandon(QcomQmp *q);
+
+#ifdef __cplusplus
+}
+#endif
+#endif

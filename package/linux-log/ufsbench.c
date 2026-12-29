@@ -1,1 +1,116 @@
-Ly8gdWZzYmVuY2g6IHJlYWQtb25seSBibG9jayBkZXZpY2UgYmVuY2htYXJrIGZvciB0aGUgc2hlbmcgTGludXggcmVhZGVyIChhYXJjaDY0LCBzdGF0aWMsIG5vIGxpYmMsIHJhdyBzeXNjYWxscykuCi8vIHVzYWdlOiB1ZnNiZW5jaCBERVZJQ0UgRklSU1RfQllURSBSRUdJT05fQllURVMgW1NFQ09ORFNdCi8vIEV2ZXJ5IHJlYWQgaXMgT19ESVJFQ1QgcHJlYWQ2NCBpbnNpZGUgW0ZJUlNUX0JZVEUsIEZJUlNUX0JZVEUgKyBSRUdJT05fQllURVMpLiBRdWV1ZSBkZXB0aCBOID0gTiBmb3JrZWQgcHJvY2Vzc2VzLCBlYWNoIHdpdGggb25lCi8vIHJlYWQgaW4gZmxpZ2h0LiBSYW5kb20gb2Zmc2V0cyBjb21lIGZyb20gYSBmaXhlZC1zZWVkIHhvcnNoaWZ0IHBlciAodGVzdCwgcHJvY2VzcyksIHNvIGFub3RoZXIgT1MgY2FuIHJlYWQgdGhlIHNhbWUgTEJBcy4KLy8gT3V0cHV0OiBvbmUgbGluZSBwZXIgdGVzdDoga2luZCBicyBxZCBvcHMgaW9wcyBNQi9zIGF2ZyBwNTAgcDk5IG1heCAodXMpIGVycm9ycy4KdHlwZWRlZiB1bnNpZ25lZCBsb25nIHU2NDsKdHlwZWRlZiBsb25nIHM2NDsKdHlwZWRlZiB1bnNpZ25lZCBpbnQgdTMyOwoKc3RhdGljIHM2NCBzeXM2KHM2NCBuLCBzNjQgYSwgczY0IGIsIHM2NCBjLCBzNjQgZCwgczY0IGUsIHM2NCBmKSB7CiAgcmVnaXN0ZXIgczY0IHg4IF9fYXNtX18oIng4IikgPSBuLCB4MCBfX2FzbV9fKCJ4MCIpID0gYSwgeDEgX19hc21fXygieDEiKSA9IGIsIHgyIF9fYXNtX18oIngyIikgPSBjLCB4MyBfX2FzbV9fKCJ4MyIpID0gZCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHg0IF9fYXNtX18oIng0IikgPSBlLCB4NSBfX2FzbV9fKCJ4NSIpID0gZjsKICBfX2FzbV9fIHZvbGF0aWxlKCJzdmMgIzAiIDogIityIih4MCkgOiAiciIoeDgpLCAiciIoeDEpLCAiciIoeDIpLCAiciIoeDMpLCAiciIoeDQpLCAiciIoeDUpIDogIm1lbW9yeSIsICJjYyIpOwogIHJldHVybiB4MDsKfQojZGVmaW5lIFNZU19vcGVuYXQgNTYKI2RlZmluZSBTWVNfY2xvc2UgNTcKI2RlZmluZSBTWVNfcGlwZTIgNTkKI2RlZmluZSBTWVNfcmVhZCA2MwojZGVmaW5lIFNZU193cml0ZSA2NAojZGVmaW5lIFNZU19wcmVhZDY0IDY3CiNkZWZpbmUgU1lTX2V4aXRfZ3JvdXAgOTQKI2RlZmluZSBTWVNfY2xvY2tfZ2V0dGltZSAxMTMKI2RlZmluZSBTWVNfY2xvbmUgMjIwCiNkZWZpbmUgU1lTX3dhaXQ0IDI2MAojZGVmaW5lIE9fRElSRUNUIDAyMDAwMDAKI2RlZmluZSBBVF9GRENXRCAoLTEwMCkKCnN0YXRpYyB1NjQgbm93X25zKHZvaWQpIHsgczY0IHRzWzJdOyBzeXM2KFNZU19jbG9ja19nZXR0aW1lLCAxLCAoczY0KXRzLCAwLCAwLCAwLCAwKTsgcmV0dXJuICh1NjQpdHNbMF0gKiAxMDAwMDAwMDAwVUwgKyAodTY0KXRzWzFdOyB9CnN0YXRpYyB2b2lkIG91dChjb25zdCBjaGFyICpzLCB1NjQgbikgeyBzeXM2KFNZU193cml0ZSwgMSwgKHM2NClzLCAoczY0KW4sIDAsIDAsIDApOyB9CnN0YXRpYyB1NjQgbGVuKGNvbnN0IGNoYXIgKnMpIHsgdTY0IG4gPSAwOyB3aGlsZSAoc1tuXSkgKytuOyByZXR1cm4gbjsgfQpzdGF0aWMgdm9pZCBwdXRzXyhjb25zdCBjaGFyICpzKSB7IG91dChzLCBsZW4ocykpOyB9CnN0YXRpYyB2b2lkIHB1dHUodTY0IHYpIHsgY2hhciBiWzI0XTsgaW50IGkgPSAyMzsgYltpXSA9IDA7IGRvIHsgYlstLWldID0gKGNoYXIpKCcwJyArIHYgJSAxMCk7IHYgLz0gMTA7IH0gd2hpbGUgKHYpOyBwdXRzXyhiICsgaSk7IH0Kc3RhdGljIHZvaWQgcHV0Zml4KHU2NCBtaWxsaSkgeyBwdXR1KG1pbGxpIC8gMTAwMCk7IHB1dHNfKCIuIik7IHU2NCBmID0gbWlsbGkgJSAxMDAwOyBpZiAoZiA8IDEwMCkgcHV0c18oIjAiKTsgaWYgKGYgPCAxMCkgcHV0c18oIjAiKTsgcHV0dShmKTsgfQpzdGF0aWMgdTY0IHBhcnNlKGNvbnN0IGNoYXIgKnMpIHsgdTY0IHYgPSAwOyB3aGlsZSAoKnMgPj0gJzAnICYmICpzIDw9ICc5JykgdiA9IHYgKiAxMCArICh1NjQpKCpzKysgLSAnMCcpOyByZXR1cm4gdjsgfQpzdGF0aWMgdm9pZCAqbWVtc2V0Xyh2b2lkICpkLCBpbnQgYywgdTY0IG4pIHsgdW5zaWduZWQgY2hhciAqcCA9IGQ7IHdoaWxlIChuLS0pICpwKysgPSAodW5zaWduZWQgY2hhciljOyByZXR1cm4gZDsgfQp2b2lkICptZW1zZXQodm9pZCAqZCwgaW50IGMsIHU2NCBuKSB7IHJldHVybiBtZW1zZXRfKGQsIGMsIG4pOyB9CnZvaWQgKm1lbWNweSh2b2lkICpkLCBjb25zdCB2b2lkICpzLCB1NjQgbikgeyB1bnNpZ25lZCBjaGFyICpwID0gZDsgY29uc3QgdW5zaWduZWQgY2hhciAqcSA9IHM7IHdoaWxlIChuLS0pICpwKysgPSAqcSsrOyByZXR1cm4gZDsgfQoKZW51bSB7IGtCdWNrZXRzID0gNDAwMCwga0J1Y2tldE5zID0gNTAwMCB9OyAgIC8vIDUgdXMgYnVja2V0cyB1cCB0byAyMCBtcywgdGhlIGxhc3Qgb25lIGhvbGRzIGV2ZXJ5dGhpbmcgbG9uZ2VyCnN0cnVjdCBzdGF0cyB7IHU2NCBvcHMsIHN1bV9ucywgbWF4X25zLCBlcnJvcnM7IHUzMiBoaXN0W2tCdWNrZXRzXTsgfTsKc3RhdGljIHVuc2lnbmVkIGNoYXIgYnVmZmVyWzEgPDwgMjBdIF9fYXR0cmlidXRlX18oKGFsaWduZWQoNDA5NikpKTsKc3RhdGljIHN0cnVjdCBzdGF0cyBtaW5lLCB0b3RhbDsKCnN0YXRpYyB2b2lkIHJ1bl9jaGlsZChpbnQgZmQsIGludCBwaXBlX3csIHU2NCBmaXJzdCwgdTY0IHJlZ2lvbiwgdTY0IGJzLCBpbnQgcmFuZG9tLCB1NjQgc2VlZCwgdTY0IHN0cmVhbSwgdTY0IHN0cmVhbXMsIHU2NCBkZWFkbGluZSkgewogIG1lbXNldF8oJm1pbmUsIDAsIHNpemVvZiBtaW5lKTsKICB1NjQgeCA9IHNlZWQgKiAweDllMzc3OWI5N2Y0YTdjMTVVTCArIDEsIGJsb2NrcyA9IHJlZ2lvbiAvIGJzLCBwb3MgPSBibG9ja3MgLyBzdHJlYW1zICogc3RyZWFtOwogIHdoaWxlIChub3dfbnMoKSA8IGRlYWRsaW5lKSB7CiAgICB1NjQgaW5kZXg7CiAgICBpZiAocmFuZG9tKSB7IHggXj0geCA8PCAxMzsgeCBePSB4ID4+IDc7IHggXj0geCA8PCAxNzsgaW5kZXggPSB4ICUgYmxvY2tzOyB9CiAgICBlbHNlIHsgaW5kZXggPSBwb3MrKzsgaWYgKHBvcyA+PSBibG9ja3MpIHBvcyA9IDA7IH0KICAgIHU2NCB0MCA9IG5vd19ucygpOwogICAgczY0IHIgPSBzeXM2KFNZU19wcmVhZDY0LCBmZCwgKHM2NClidWZmZXIsIChzNjQpYnMsIChzNjQpKGZpcnN0ICsgaW5kZXggKiBicyksIDAsIDApOwogICAgdTY0IGR0ID0gbm93X25zKCkgLSB0MDsKICAgIGlmIChyICE9IChzNjQpYnMpIHsgKyttaW5lLmVycm9yczsgY29udGludWU7IH0KICAgICsrbWluZS5vcHM7IG1pbmUuc3VtX25zICs9IGR0OyBpZiAoZHQgPiBtaW5lLm1heF9ucykgbWluZS5tYXhfbnMgPSBkdDsKICAgIHU2NCBiID0gZHQgLyBrQnVja2V0TnM7IG1pbmUuaGlzdFtiIDwga0J1Y2tldHMgPyBiIDoga0J1Y2tldHMgLSAxXSsrOwogIH0KICBjb25zdCBjaGFyICpwID0gKGNvbnN0IGNoYXIgKikmbWluZTsgdTY0IGxlZnQgPSBzaXplb2YgbWluZTsKICB3aGlsZSAobGVmdCkgeyBzNjQgdyA9IHN5czYoU1lTX3dyaXRlLCBwaXBlX3csIChzNjQpcCwgKHM2NClsZWZ0LCAwLCAwLCAwKTsgaWYgKHcgPD0gMCkgYnJlYWs7IHAgKz0gdzsgbGVmdCAtPSAodTY0KXc7IH0KICBzeXM2KFNZU19leGl0X2dyb3VwLCAwLCAwLCAwLCAwLCAwLCAwKTsKfQoKc3RhdGljIHU2NCBwZXJjZW50aWxlKHU2NCBwZXJtaWxsZSkgewogIHU2NCB3YW50ID0gKHRvdGFsLm9wcyAqIHBlcm1pbGxlICsgOTk5KSAvIDEwMDAsIHNlZW4gPSAwOwogIGZvciAodTMyIGkgPSAwOyBpIDwga0J1Y2tldHM7ICsraSkgeyBzZWVuICs9IHRvdGFsLmhpc3RbaV07IGlmIChzZWVuID49IHdhbnQgJiYgd2FudCkgcmV0dXJuICh1NjQpKGkgKyAxKSAqIGtCdWNrZXROczsgfQogIHJldHVybiAwOwp9CgpzdGF0aWMgdm9pZCB0ZXN0KGNvbnN0IGNoYXIgKmRldiwgdTY0IGZpcnN0LCB1NjQgcmVnaW9uLCB1NjQgYnMsIHUzMiBxZCwgaW50IHJhbmRvbSwgdTY0IHNlY29uZHMsIHUzMiBpZCkgewogIGludCBwZmRbMzJdWzJdOyAgIC8vIG9uZSByZXN1bHQgcGlwZSBwZXIgcHJvY2VzczogYSByZXN1bHQgaXMgbGFyZ2VyIHRoYW4gYW4gYXRvbWljIHBpcGUgd3JpdGUKICBmb3IgKHUzMiBpID0gMDsgaSA8IHFkOyArK2kpIGlmIChzeXM2KFNZU19waXBlMiwgKHM2NClwZmRbaV0sIDAsIDAsIDAsIDAsIDApIDwgMCkgeyBwdXRzXygicGlwZSBmYWlsZWRcbiIpOyByZXR1cm47IH0KICBzNjQgZmQgPSBzeXM2KFNZU19vcGVuYXQsIEFUX0ZEQ1dELCAoczY0KWRldiwgT19ESVJFQ1QsIDAsIDAsIDApOwogIGlmIChmZCA8IDApIHsgcHV0c18oIm9wZW4gZmFpbGVkXG4iKTsgcmV0dXJuOyB9CiAgdTY0IHN0YXJ0ID0gbm93X25zKCkgKyA1MDAwMDAwMFVMLCBkZWFkbGluZSA9IHN0YXJ0ICsgc2Vjb25kcyAqIDEwMDAwMDAwMDBVTDsKICBmb3IgKHUzMiBpID0gMDsgaSA8IHFkOyArK2kpIHsKICAgIHM2NCBwaWQgPSBzeXM2KFNZU19jbG9uZSwgMTcgLyogU0lHQ0hMRCAqLywgMCwgMCwgMCwgMCwgMCk7CiAgICBpZiAocGlkID09IDApIHsgd2hpbGUgKG5vd19ucygpIDwgc3RhcnQpIHt9IHJ1bl9jaGlsZCgoaW50KWZkLCBwZmRbaV1bMV0sIGZpcnN0LCByZWdpb24sIGJzLCByYW5kb20sICgodTY0KWlkIDw8IDgpIHwgaSwgaSwgcWQsIGRlYWRsaW5lKTsgfQogICAgc3lzNihTWVNfY2xvc2UsIHBmZFtpXVsxXSwgMCwgMCwgMCwgMCwgMCk7CiAgfQogIG1lbXNldF8oJnRvdGFsLCAwLCBzaXplb2YgdG90YWwpOwogIGZvciAodTMyIGkgPSAwOyBpIDwgcWQ7ICsraSkgewogICAgY2hhciAqcCA9IChjaGFyICopJm1pbmU7IHU2NCBsZWZ0ID0gc2l6ZW9mIG1pbmU7CiAgICB3aGlsZSAobGVmdCkgeyBzNjQgciA9IHN5czYoU1lTX3JlYWQsIHBmZFtpXVswXSwgKHM2NClwLCAoczY0KWxlZnQsIDAsIDAsIDApOyBpZiAociA8PSAwKSBicmVhazsgcCArPSByOyBsZWZ0IC09ICh1NjQpcjsgfQogICAgc3lzNihTWVNfY2xvc2UsIHBmZFtpXVswXSwgMCwgMCwgMCwgMCwgMCk7CiAgICBpZiAobGVmdCkgeyBwdXRzXygic2hvcnQgcmVzdWx0XG4iKTsgYnJlYWs7IH0KICAgIHRvdGFsLm9wcyArPSBtaW5lLm9wczsgdG90YWwuc3VtX25zICs9IG1pbmUuc3VtX25zOyB0b3RhbC5lcnJvcnMgKz0gbWluZS5lcnJvcnM7CiAgICBpZiAobWluZS5tYXhfbnMgPiB0b3RhbC5tYXhfbnMpIHRvdGFsLm1heF9ucyA9IG1pbmUubWF4X25zOwogICAgZm9yICh1MzIgYiA9IDA7IGIgPCBrQnVja2V0czsgKytiKSB0b3RhbC5oaXN0W2JdICs9IG1pbmUuaGlzdFtiXTsKICB9CiAgZm9yICh1MzIgaSA9IDA7IGkgPCBxZDsgKytpKSB7IGludCBzdDsgc3lzNihTWVNfd2FpdDQsIC0xLCAoczY0KSZzdCwgMCwgMCwgMCwgMCk7IH0KICBzeXM2KFNZU19jbG9zZSwgZmQsIDAsIDAsIDAsIDAsIDApOwogIHB1dHNfKHJhbmRvbSA/ICJyYW5kIiA6ICJzZXEgIik7IHB1dHNfKCIgYnM9Iik7IHB1dHUoYnMpOyBwdXRzXygiIHFkPSIpOyBwdXR1KHFkKTsgcHV0c18oIiBvcHM9Iik7IHB1dHUodG90YWwub3BzKTsKICBwdXRzXygiIGlvcHM9Iik7IHB1dHUodG90YWwub3BzIC8gc2Vjb25kcyk7CiAgcHV0c18oIiBNQnBzPSIpOyBwdXRmaXgodG90YWwub3BzICogYnMgLyBzZWNvbmRzICogMTAwMCAvIDEwMDAwMDApOwogIHB1dHNfKCIgYXZnX3VzPSIpOyBwdXRmaXgodG90YWwub3BzID8gdG90YWwuc3VtX25zIC8gdG90YWwub3BzIDogMCk7CiAgcHV0c18oIiBwNTBfdXM9Iik7IHB1dHUocGVyY2VudGlsZSg1MDApIC8gMTAwMCk7IHB1dHNfKCIgcDk5X3VzPSIpOyBwdXR1KHBlcmNlbnRpbGUoOTkwKSAvIDEwMDApOwogIHB1dHNfKCIgbWF4X3VzPSIpOyBwdXR1KHRvdGFsLm1heF9ucyAvIDEwMDApOyBwdXRzXygiIGVycj0iKTsgcHV0dSh0b3RhbC5lcnJvcnMpOyBwdXRzXygiXG4iKTsKfQoKaW50IG1haW4oaW50IGFyZ2MsIGNoYXIgKiphcmd2KSB7CiAgaWYgKGFyZ2MgPCA0KSB7IHB1dHNfKCJ1c2FnZTogdWZzYmVuY2ggREVWSUNFIEZJUlNUX0JZVEUgUkVHSU9OX0JZVEVTIFtTRUNPTkRTXVxuIik7IHJldHVybiAyOyB9CiAgY29uc3QgY2hhciAqZGV2ID0gYXJndlsxXTsKICB1NjQgZmlyc3QgPSBwYXJzZShhcmd2WzJdKSwgcmVnaW9uID0gcGFyc2UoYXJndlszXSksIHNlY29uZHMgPSBhcmdjID4gNCA/IHBhcnNlKGFyZ3ZbNF0pIDogMzsKICBzdGF0aWMgY29uc3QgdTY0IHNpemVzW10gPSB7NDA5NiwgMTYzODQsIDEzMTA3MiwgMTA0ODU3Nn07CiAgc3RhdGljIGNvbnN0IHUzMiBkZXB0aHNbXSA9IHsxLCA4LCAzMn07CiAgdTMyIGlkID0gMTsKICBmb3IgKHUzMiBzID0gMDsgcyA8IDQ7ICsrcykgZm9yICh1MzIgZCA9IDA7IGQgPCAzOyArK2QpIHRlc3QoZGV2LCBmaXJzdCwgcmVnaW9uLCBzaXplc1tzXSwgZGVwdGhzW2RdLCAxLCBzZWNvbmRzLCBpZCsrKTsKICB0ZXN0KGRldiwgZmlyc3QsIHJlZ2lvbiwgMTMxMDcyLCAxLCAwLCBzZWNvbmRzLCBpZCsrKTsKICB0ZXN0KGRldiwgZmlyc3QsIHJlZ2lvbiwgMTA0ODU3NiwgMSwgMCwgc2Vjb25kcywgaWQrKyk7CiAgdGVzdChkZXYsIGZpcnN0LCByZWdpb24sIDEwNDg1NzYsIDgsIDAsIHNlY29uZHMsIGlkKyspOwogIHB1dHNfKCJkb25lXG4iKTsKICByZXR1cm4gMDsKfQoKX19hc21fXygiLmdsb2JsIF9zdGFydFxuX3N0YXJ0OlxuIGxkciB4MCwgW3NwXVxuIGFkZCB4MSwgc3AsICM4XG4gYmwgbWFpblxuIG1vdiB4OCwgIzk0XG4gc3ZjICMwXG4iKTsK
+// ufsbench: read-only block device benchmark for the sheng Linux reader (aarch64, static, no libc, raw syscalls).
+// usage: ufsbench DEVICE FIRST_BYTE REGION_BYTES [SECONDS]
+// Every read is O_DIRECT pread64 inside [FIRST_BYTE, FIRST_BYTE + REGION_BYTES). Queue depth N = N forked processes, each with one
+// read in flight. Random offsets come from a fixed-seed xorshift per (test, process), so another OS can read the same LBAs.
+// Output: one line per test: kind bs qd ops iops MB/s avg p50 p99 max (us) errors.
+typedef unsigned long u64;
+typedef long s64;
+typedef unsigned int u32;
+
+static s64 sys6(s64 n, s64 a, s64 b, s64 c, s64 d, s64 e, s64 f) {
+  register s64 x8 __asm__("x8") = n, x0 __asm__("x0") = a, x1 __asm__("x1") = b, x2 __asm__("x2") = c, x3 __asm__("x3") = d,
+                                  x4 __asm__("x4") = e, x5 __asm__("x5") = f;
+  __asm__ volatile("svc #0" : "+r"(x0) : "r"(x8), "r"(x1), "r"(x2), "r"(x3), "r"(x4), "r"(x5) : "memory", "cc");
+  return x0;
+}
+#define SYS_openat 56
+#define SYS_close 57
+#define SYS_pipe2 59
+#define SYS_read 63
+#define SYS_write 64
+#define SYS_pread64 67
+#define SYS_exit_group 94
+#define SYS_clock_gettime 113
+#define SYS_clone 220
+#define SYS_wait4 260
+#define O_DIRECT 0200000
+#define AT_FDCWD (-100)
+
+static u64 now_ns(void) { s64 ts[2]; sys6(SYS_clock_gettime, 1, (s64)ts, 0, 0, 0, 0); return (u64)ts[0] * 1000000000UL + (u64)ts[1]; }
+static void out(const char *s, u64 n) { sys6(SYS_write, 1, (s64)s, (s64)n, 0, 0, 0); }
+static u64 len(const char *s) { u64 n = 0; while (s[n]) ++n; return n; }
+static void puts_(const char *s) { out(s, len(s)); }
+static void putu(u64 v) { char b[24]; int i = 23; b[i] = 0; do { b[--i] = (char)('0' + v % 10); v /= 10; } while (v); puts_(b + i); }
+static void putfix(u64 milli) { putu(milli / 1000); puts_("."); u64 f = milli % 1000; if (f < 100) puts_("0"); if (f < 10) puts_("0"); putu(f); }
+static u64 parse(const char *s) { u64 v = 0; while (*s >= '0' && *s <= '9') v = v * 10 + (u64)(*s++ - '0'); return v; }
+static void *memset_(void *d, int c, u64 n) { unsigned char *p = d; while (n--) *p++ = (unsigned char)c; return d; }
+void *memset(void *d, int c, u64 n) { return memset_(d, c, n); }
+void *memcpy(void *d, const void *s, u64 n) { unsigned char *p = d; const unsigned char *q = s; while (n--) *p++ = *q++; return d; }
+
+enum { kBuckets = 4000, kBucketNs = 5000 };   // 5 us buckets up to 20 ms, the last one holds everything longer
+struct stats { u64 ops, sum_ns, max_ns, errors; u32 hist[kBuckets]; };
+static unsigned char buffer[1 << 20] __attribute__((aligned(4096)));
+static struct stats mine, total;
+
+static void run_child(int fd, int pipe_w, u64 first, u64 region, u64 bs, int random, u64 seed, u64 stream, u64 streams, u64 deadline) {
+  memset_(&mine, 0, sizeof mine);
+  u64 x = seed * 0x9e3779b97f4a7c15UL + 1, blocks = region / bs, pos = blocks / streams * stream;
+  while (now_ns() < deadline) {
+    u64 index;
+    if (random) { x ^= x << 13; x ^= x >> 7; x ^= x << 17; index = x % blocks; }
+    else { index = pos++; if (pos >= blocks) pos = 0; }
+    u64 t0 = now_ns();
+    s64 r = sys6(SYS_pread64, fd, (s64)buffer, (s64)bs, (s64)(first + index * bs), 0, 0);
+    u64 dt = now_ns() - t0;
+    if (r != (s64)bs) { ++mine.errors; continue; }
+    ++mine.ops; mine.sum_ns += dt; if (dt > mine.max_ns) mine.max_ns = dt;
+    u64 b = dt / kBucketNs; mine.hist[b < kBuckets ? b : kBuckets - 1]++;
+  }
+  const char *p = (const char *)&mine; u64 left = sizeof mine;
+  while (left) { s64 w = sys6(SYS_write, pipe_w, (s64)p, (s64)left, 0, 0, 0); if (w <= 0) break; p += w; left -= (u64)w; }
+  sys6(SYS_exit_group, 0, 0, 0, 0, 0, 0);
+}
+
+static u64 percentile(u64 permille) {
+  u64 want = (total.ops * permille + 999) / 1000, seen = 0;
+  for (u32 i = 0; i < kBuckets; ++i) { seen += total.hist[i]; if (seen >= want && want) return (u64)(i + 1) * kBucketNs; }
+  return 0;
+}
+
+static void test(const char *dev, u64 first, u64 region, u64 bs, u32 qd, int random, u64 seconds, u32 id) {
+  int pfd[32][2];   // one result pipe per process: a result is larger than an atomic pipe write
+  for (u32 i = 0; i < qd; ++i) if (sys6(SYS_pipe2, (s64)pfd[i], 0, 0, 0, 0, 0) < 0) { puts_("pipe failed\n"); return; }
+  s64 fd = sys6(SYS_openat, AT_FDCWD, (s64)dev, O_DIRECT, 0, 0, 0);
+  if (fd < 0) { puts_("open failed\n"); return; }
+  u64 start = now_ns() + 50000000UL, deadline = start + seconds * 1000000000UL;
+  for (u32 i = 0; i < qd; ++i) {
+    s64 pid = sys6(SYS_clone, 17 /* SIGCHLD */, 0, 0, 0, 0, 0);
+    if (pid == 0) { while (now_ns() < start) {} run_child((int)fd, pfd[i][1], first, region, bs, random, ((u64)id << 8) | i, i, qd, deadline); }
+    sys6(SYS_close, pfd[i][1], 0, 0, 0, 0, 0);
+  }
+  memset_(&total, 0, sizeof total);
+  for (u32 i = 0; i < qd; ++i) {
+    char *p = (char *)&mine; u64 left = sizeof mine;
+    while (left) { s64 r = sys6(SYS_read, pfd[i][0], (s64)p, (s64)left, 0, 0, 0); if (r <= 0) break; p += r; left -= (u64)r; }
+    sys6(SYS_close, pfd[i][0], 0, 0, 0, 0, 0);
+    if (left) { puts_("short result\n"); break; }
+    total.ops += mine.ops; total.sum_ns += mine.sum_ns; total.errors += mine.errors;
+    if (mine.max_ns > total.max_ns) total.max_ns = mine.max_ns;
+    for (u32 b = 0; b < kBuckets; ++b) total.hist[b] += mine.hist[b];
+  }
+  for (u32 i = 0; i < qd; ++i) { int st; sys6(SYS_wait4, -1, (s64)&st, 0, 0, 0, 0); }
+  sys6(SYS_close, fd, 0, 0, 0, 0, 0);
+  puts_(random ? "rand" : "seq "); puts_(" bs="); putu(bs); puts_(" qd="); putu(qd); puts_(" ops="); putu(total.ops);
+  puts_(" iops="); putu(total.ops / seconds);
+  puts_(" MBps="); putfix(total.ops * bs / seconds * 1000 / 1000000);
+  puts_(" avg_us="); putfix(total.ops ? total.sum_ns / total.ops : 0);
+  puts_(" p50_us="); putu(percentile(500) / 1000); puts_(" p99_us="); putu(percentile(990) / 1000);
+  puts_(" max_us="); putu(total.max_ns / 1000); puts_(" err="); putu(total.errors); puts_("\n");
+}
+
+int main(int argc, char **argv) {
+  if (argc < 4) { puts_("usage: ufsbench DEVICE FIRST_BYTE REGION_BYTES [SECONDS]\n"); return 2; }
+  const char *dev = argv[1];
+  u64 first = parse(argv[2]), region = parse(argv[3]), seconds = argc > 4 ? parse(argv[4]) : 3;
+  static const u64 sizes[] = {4096, 16384, 131072, 1048576};
+  static const u32 depths[] = {1, 8, 32};
+  u32 id = 1;
+  for (u32 s = 0; s < 4; ++s) for (u32 d = 0; d < 3; ++d) test(dev, first, region, sizes[s], depths[d], 1, seconds, id++);
+  test(dev, first, region, 131072, 1, 0, seconds, id++);
+  test(dev, first, region, 1048576, 1, 0, seconds, id++);
+  test(dev, first, region, 1048576, 8, 0, seconds, id++);
+  puts_("done\n");
+  return 0;
+}
+
+__asm__(".globl _start\n_start:\n ldr x0, [sp]\n add x1, sp, #8\n bl main\n mov x8, #94\n svc #0\n");

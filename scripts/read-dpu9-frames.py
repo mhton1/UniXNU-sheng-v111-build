@@ -1,1 +1,84 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwojIFNQRFgtTGljZW5zZS1JZGVudGlmaWVyOiBCU0QtMi1DbGF1c2UtUGF0ZW50CiIiIkNvbXBhcmUgdHdvIGxvY2FsIHNoZW5nIGRpc3BsYXkgc2FtcGxlcy4gTm8gZGV2aWNlIGFjY2VzcyBvciByYXcgbG9nIG91dHB1dC4iIiIKaW1wb3J0IGFyZ3BhcnNlCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgcmUKZnJvbSB1dWlkIGltcG9ydCBVVUlECgoKZGVmIHNhbXBsZSh0ZXh0KToKICAgIGxpbmVzID0gdGV4dC5zcGxpdGxpbmVzKCkKCiAgICBkZWYgcm93KGxhYmVsKToKICAgICAgICBtYXRjaGVzID0gW2xpbmVbbGVuKGxhYmVsKTpdIGZvciBsaW5lIGluIGxpbmVzIGlmIGxpbmUuc3RhcnRzd2l0aChsYWJlbCldCiAgICAgICAgaWYgbGVuKG1hdGNoZXMpICE9IDE6CiAgICAgICAgICAgIHJhaXNlIFZhbHVlRXJyb3IKICAgICAgICByZXR1cm4gbWF0Y2hlc1swXQoKICAgIGRlZiB2YWx1ZXMobGFiZWwsIHNwZWMsIGJpdHM9MzIpOgogICAgICAgIHBhdHRlcm4gPSBbXQogICAgICAgIGZvciB0b2tlbiBpbiBzcGVjLnNwbGl0KCk6CiAgICAgICAgICAgIG5hbWUsIF8sIGNvdW50ID0gdG9rZW4ucGFydGl0aW9uKCc6JykKICAgICAgICAgICAgcGF0dGVybi5hcHBlbmQocmUuZXNjYXBlKG5hbWUpICsgJz0nICsgJy8nLmpvaW4oW3InKFswLTldKyknXSAqIGludChjb3VudCBvciAnMScpKSkKICAgICAgICBtYXRjaCA9IHJlLmZ1bGxtYXRjaCgnICcuam9pbihwYXR0ZXJuKSwgcm93KGxhYmVsKSkKICAgICAgICBpZiBub3QgbWF0Y2g6CiAgICAgICAgICAgIHJhaXNlIFZhbHVlRXJyb3IKICAgICAgICByZXN1bHQgPSB0dXBsZShtYXAoaW50LCBtYXRjaC5ncm91cHMoKSkpCiAgICAgICAgaWYgYW55KG4gPj0gMSA8PCBiaXRzIGZvciBuIGluIHJlc3VsdCk6CiAgICAgICAgICAgIHJhaXNlIFZhbHVlRXJyb3IKICAgICAgICByZXR1cm4gcmVzdWx0CgogICAgYm9vdCA9IFVVSUQocm93KCdrZXJuLmJvb3RzZXNzaW9udXVpZDogJykpCiAgICBpZiBib290LnZlcnNpb24gIT0gNDoKICAgICAgICByYWlzZSBWYWx1ZUVycm9yCiAgICBjbG9jayA9IHZhbHVlcygnW2Rpc3AgY2xvY2tdICcsICd1cHRpbWVfdXMgbWFjaF9hYnMnLCA2NCkKICAgIGNvdW50cyA9IHZhbHVlcygnW2RwdTkgbGF5ZXJzXSBuPTAvMS8yLzMvNCAnLCAncHJlc2VudDo1IGxhdGNoZWQ6NScpCiAgICBwcm9wb3NhbHMgPSB2YWx1ZXMoJ1twbGFuZXMgaW5dICcsICd1cGRhdGU6NCB5dXY6NCBhY2NlcHRlZF95dXYgcmVqZWN0ZWRfeXV2IHJlamVjdDo0IGRldGFpbDo1IHZhbGlkMyB2YWxpZDQnKQogICAgcGxhbmVzID0gcmUuZnVsbG1hdGNoKAogICAgICAgIHInZHVhbD0oWzAtOV0rKSB0aHJlZV95dXY9KFswLTldKykgZm91cl95dXY9KFswLTldKykgZm91cl9kdWFsPShbMC05XSspICcKICAgICAgICByJ2Rlc2t0b3BfcGFpcl9jdXJzb3I9KFswLTldKykgY3Vyc29yPVswLTNdIGFjdGl2ZT1bMC05YS1mXSB5dXY9WzAtOWEtZl0nLAogICAgICAgIHJvdygnW3BsYW5lcyBvdXRdICcpKQogICAgaWYgbm90IHBsYW5lczoKICAgICAgICByYWlzZSBWYWx1ZUVycm9yCiAgICBvdXRwdXQgPSB0dXBsZShtYXAoaW50LCBwbGFuZXMuZ3JvdXBzKCkpKQogICAgaWYgbWF4KG91dHB1dCkgPj0gMSA8PCAzMjoKICAgICAgICByYWlzZSBWYWx1ZUVycm9yCiAgICBzdG9yZSA9IHZhbHVlcygnW3ZpZGVvIHN0b3JlXSAnLCAnbnYxMiBwMDEwIGluaGVyaXQgZmFpbCBieXRlcyB0b3RhbF91cyBtYXhfdXMgc3RhbGUnLCA2NCkKICAgIGNvdW50ZXJzID0gKGNvdW50c1s0XSwgY291bnRzWzldLCBvdXRwdXRbM10sIG91dHB1dFs0XSwgcHJvcG9zYWxzWzhdLCBwcm9wb3NhbHNbOV0pCiAgICByZXR1cm4gYm9vdCwgY2xvY2ssIGNvdW50ZXJzLCAoc3RvcmVbM10sIHN0b3JlWzddKQoKCmRlZiBjb21wYXJlKGJlZm9yZSwgYWZ0ZXIpOgogICAgYSwgc3RhcnQsIGZpcnN0LCBvbGQgPSBzYW1wbGUoYmVmb3JlKQogICAgYiwgZW5kLCBsYXN0LCBuZXcgPSBzYW1wbGUoYWZ0ZXIpCiAgICBpZiBhICE9IGIgb3IgZW5kWzBdIDw9IHN0YXJ0WzBdIG9yIGVuZFsxXSA8PSBzdGFydFsxXToKICAgICAgICByYWlzZSBWYWx1ZUVycm9yCiAgICAjIFJlamVjdCBiYWNrd2FyZHMgY291bnRlcnMgYW5kIGFtYmlndW91cyBkZWx0YXMuIFNtYWxsIHdyYXBzIGFyZSB2YWxpZC4KICAgIGRlbHRhID0gdHVwbGUoKHkgLSB4KSAlICgxIDw8IDMyKSBmb3IgeCwgeSBpbiB6aXAoZmlyc3QsIGxhc3QpKQogICAgaWYgbWF4KGRlbHRhKSA+PSAxIDw8IDMxIG9yIGFueSh5IDwgeCBmb3IgeCwgeSBpbiB6aXAob2xkLCBuZXcpKToKICAgICAgICByYWlzZSBWYWx1ZUVycm9yCiAgICBwcmVzZW50LCBsYXRjaGVkLCBkdWFsLCBwYWlyLCBhY2NlcHRlZCwgcmVqZWN0ZWQgPSBkZWx0YQogICAgZmFpbCwgc3RhbGUgPSAoeSAtIHggZm9yIHgsIHkgaW4gemlwKG9sZCwgbmV3KSkKICAgICMgVGhlIHR3byBwcm92aWRlcnMgYXJlIHNhbXBsZWQgc2VwYXJhdGVseS4gUmVxdWlyZSBib3RoIGNvbmZpcm1hdGlvbnMuCiAgICByZXN1bHQgPSBib29sKGxhdGNoZWQgYW5kIGR1YWwgYW5kIHBhaXIpCiAgICByZXR1cm4gcmVzdWx0LCAoZidhY2NlcHRlZF95dXY9e2FjY2VwdGVkfSByZWplY3RlZF95dXY9e3JlamVjdGVkfSAnCiAgICAgICAgICAgICAgICAgICAgZidwcmVzZW50ND17cHJlc2VudH0gbGF0Y2hlZDQ9e2xhdGNoZWR9IGZvdXJfZHVhbD17ZHVhbH0gZGVza3RvcF9wYWlyX2N1cnNvcj17cGFpcn0gJwogICAgICAgICAgICAgICAgICAgIGYnc3RvcmVfZmFpbD17ZmFpbH0gc3RhbGU9e3N0YWxlfSBjb25maXJtZWQ9e2ludChyZXN1bHQpfScpCgoKZGVmIG1haW4oKToKICAgIHBhcnNlciA9IGFyZ3BhcnNlLkFyZ3VtZW50UGFyc2VyKGRlc2NyaXB0aW9uPV9fZG9jX18pCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCdiZWZvcmUnLCB0eXBlPVBhdGgpCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCdhZnRlcicsIHR5cGU9UGF0aCkKICAgIGFyZ3MgPSBwYXJzZXIucGFyc2VfYXJncygpCiAgICB0cnk6CiAgICAgICAgb2ssIHJlcG9ydCA9IGNvbXBhcmUoYXJncy5iZWZvcmUucmVhZF90ZXh0KCksIGFyZ3MuYWZ0ZXIucmVhZF90ZXh0KCkpCiAgICBleGNlcHQgKFZhbHVlRXJyb3IsIE9TRXJyb3IpOgogICAgICAgIHBhcnNlci5lcnJvcignRXhwZWN0ZWQgdHdvIGNvbXBsZXRlLCBvcmRlcmVkIGRpc3BsYXkgc2FtcGxlcyBmcm9tIHRoZSBzYW1lIGJvb3QnKQogICAgcHJpbnQocmVwb3J0KQogICAgcmV0dXJuIDAgaWYgb2sgZWxzZSAxCgoKaWYgX19uYW1lX18gPT0gJ19fbWFpbl9fJzoKICAgIHJhaXNlIFN5c3RlbUV4aXQobWFpbigpKQo=
+#!/usr/bin/env python3
+# SPDX-License-Identifier: BSD-2-Clause-Patent
+"""Compare two local sheng display samples. No device access or raw log output."""
+import argparse
+from pathlib import Path
+import re
+from uuid import UUID
+
+
+def sample(text):
+    lines = text.splitlines()
+
+    def row(label):
+        matches = [line[len(label):] for line in lines if line.startswith(label)]
+        if len(matches) != 1:
+            raise ValueError
+        return matches[0]
+
+    def values(label, spec, bits=32):
+        pattern = []
+        for token in spec.split():
+            name, _, count = token.partition(':')
+            pattern.append(re.escape(name) + '=' + '/'.join([r'([0-9]+)'] * int(count or '1')))
+        match = re.fullmatch(' '.join(pattern), row(label))
+        if not match:
+            raise ValueError
+        result = tuple(map(int, match.groups()))
+        if any(n >= 1 << bits for n in result):
+            raise ValueError
+        return result
+
+    boot = UUID(row('kern.bootsessionuuid: '))
+    if boot.version != 4:
+        raise ValueError
+    clock = values('[disp clock] ', 'uptime_us mach_abs', 64)
+    counts = values('[dpu9 layers] n=0/1/2/3/4 ', 'present:5 latched:5')
+    proposals = values('[planes in] ', 'update:4 yuv:4 accepted_yuv rejected_yuv reject:4 detail:5 valid3 valid4')
+    planes = re.fullmatch(
+        r'dual=([0-9]+) three_yuv=([0-9]+) four_yuv=([0-9]+) four_dual=([0-9]+) '
+        r'desktop_pair_cursor=([0-9]+) cursor=[0-3] active=[0-9a-f] yuv=[0-9a-f]',
+        row('[planes out] '))
+    if not planes:
+        raise ValueError
+    output = tuple(map(int, planes.groups()))
+    if max(output) >= 1 << 32:
+        raise ValueError
+    store = values('[video store] ', 'nv12 p010 inherit fail bytes total_us max_us stale', 64)
+    counters = (counts[4], counts[9], output[3], output[4], proposals[8], proposals[9])
+    return boot, clock, counters, (store[3], store[7])
+
+
+def compare(before, after):
+    a, start, first, old = sample(before)
+    b, end, last, new = sample(after)
+    if a != b or end[0] <= start[0] or end[1] <= start[1]:
+        raise ValueError
+    # Reject backwards counters and ambiguous deltas. Small wraps are valid.
+    delta = tuple((y - x) % (1 << 32) for x, y in zip(first, last))
+    if max(delta) >= 1 << 31 or any(y < x for x, y in zip(old, new)):
+        raise ValueError
+    present, latched, dual, pair, accepted, rejected = delta
+    fail, stale = (y - x for x, y in zip(old, new))
+    # The two providers are sampled separately. Require both confirmations.
+    result = bool(latched and dual and pair)
+    return result, (f'accepted_yuv={accepted} rejected_yuv={rejected} '
+                    f'present4={present} latched4={latched} four_dual={dual} desktop_pair_cursor={pair} '
+                    f'store_fail={fail} stale={stale} confirmed={int(result)}')
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('before', type=Path)
+    parser.add_argument('after', type=Path)
+    args = parser.parse_args()
+    try:
+        ok, report = compare(args.before.read_text(), args.after.read_text())
+    except (ValueError, OSError):
+        parser.error('Expected two complete, ordered display samples from the same boot')
+    print(report)
+    return 0 if ok else 1
+
+
+if __name__ == '__main__':
+    raise SystemExit(main())

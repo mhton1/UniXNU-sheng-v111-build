@@ -1,1 +1,24 @@
-OyBTUERYLUxpY2Vuc2UtSWRlbnRpZmllcjogTUlUCjsgQXV0aG9yZWQgbGlua2FnZSB3aXRuZXNzOiBpbnB1dCBkZWNsYXJhdGlvbiBvcmRlciBkaWZmZXJzIGZyb20gb3JpZ2luYWwgUUM3Lgp0YXJnZXQgZGF0YWxheW91dCA9ICJlLXA6NjQ6NjQ6NjQtZjMyOjMyOjMyLW44OjE2OjMyOjY0Igp0YXJnZXQgdHJpcGxlID0gImFpcjY0LWFwcGxlLWlvczE3LjcuMCIKZGVmaW5lIDw0IHggZmxvYXQ+IEB2cGNfaWRlbnRpdHlfd2l0bmVzcyg8NCB4IGZsb2F0PiAlcG9zaXRpb24sIDwyIHggZmxvYXQ+ICVjb29yZCwgPDQgeCBmbG9hdD4gJWNvbG9yKSB7CmVudHJ5OgogICVhbGwgPSBzaHVmZmxldmVjdG9yIDwyIHggZmxvYXQ+ICVjb29yZCwgPDIgeCBmbG9hdD4gcG9pc29uLCA8NCB4IGkzMj4gemVyb2luaXRpYWxpemVyCiAgJXJlc3VsdCA9IGZtdWwgZmFzdCA8NCB4IGZsb2F0PiAlY29sb3IsICVhbGwKICByZXQgPDQgeCBmbG9hdD4gJXJlc3VsdAp9CmRlY2xhcmUgZmxvYXQgQGFpci5mYXN0X3NhdHVyYXRlLmYzMihmbG9hdCkKIWFpci52ZXJzaW9uID0gIXshMH0KIWFpci5jb21waWxlX29wdGlvbnMgPSAheyExLCEyfQohYWlyLmZyYWdtZW50ID0gIXshM30KITAgPSAhe2kzMiAyLGkzMiA2LGkzMiAwfQohMSA9ICF7ISJhaXIuY29tcGlsZS5kZW5vcm1zX2Rpc2FibGUifQohMiA9ICF7ISJhaXIuY29tcGlsZS5mYXN0X21hdGhfZW5hYmxlIn0KITMgPSAhe3B0ciBAdnBjX2lkZW50aXR5X3dpdG5lc3MsITQsITZ9CiE0ID0gIXshNX0KITUgPSAheyEiYWlyLnJlbmRlcl90YXJnZXQiLGkzMiAwLGkzMiAwLCEiYWlyLmFyZ190eXBlX25hbWUiLCEiZmxvYXQ0In0KITYgPSAheyE3LCE4LCE5fQohNyA9ICF7aTMyIDAsISJhaXIucG9zaXRpb24iLCEiYWlyLmNlbnRlciIsISJhaXIubm9fcGVyc3BlY3RpdmUiLCEiYWlyLmFyZ190eXBlX25hbWUiLCEiZmxvYXQ0IiwhImFpci5hcmdfdW51c2VkIn0KITggPSAhe2kzMiAxLCEiYWlyLmZyYWdtZW50X2lucHV0IiwhImdlbmVyYXRlZCgxMXRleGNvb3JkMF8wRHYyX2YpIiwhImFpci5jZW50ZXIiLCEiYWlyLnBlcnNwZWN0aXZlIiwhImFpci5hcmdfdHlwZV9uYW1lIiwhImZsb2F0MiJ9CiE5ID0gIXtpMzIgMiwhImFpci5mcmFnbWVudF9pbnB1dCIsISJnZW5lcmF0ZWQoNWNvbG9yRHY0X2YpIiwhImFpci5jZW50ZXIiLCEiYWlyLnBlcnNwZWN0aXZlIiwhImFpci5hcmdfdHlwZV9uYW1lIiwhImZsb2F0NCJ9Cg==
+; SPDX-License-Identifier: MIT
+; Authored linkage witness: input declaration order differs from original QC7.
+target datalayout = "e-p:64:64:64-f32:32:32-n8:16:32:64"
+target triple = "air64-apple-ios17.7.0"
+define <4 x float> @vpc_identity_witness(<4 x float> %position, <2 x float> %coord, <4 x float> %color) {
+entry:
+  %all = shufflevector <2 x float> %coord, <2 x float> poison, <4 x i32> zeroinitializer
+  %result = fmul fast <4 x float> %color, %all
+  ret <4 x float> %result
+}
+declare float @air.fast_saturate.f32(float)
+!air.version = !{!0}
+!air.compile_options = !{!1,!2}
+!air.fragment = !{!3}
+!0 = !{i32 2,i32 6,i32 0}
+!1 = !{!"air.compile.denorms_disable"}
+!2 = !{!"air.compile.fast_math_enable"}
+!3 = !{ptr @vpc_identity_witness,!4,!6}
+!4 = !{!5}
+!5 = !{!"air.render_target",i32 0,i32 0,!"air.arg_type_name",!"float4"}
+!6 = !{!7,!8,!9}
+!7 = !{i32 0,!"air.position",!"air.center",!"air.no_perspective",!"air.arg_type_name",!"float4",!"air.arg_unused"}
+!8 = !{i32 1,!"air.fragment_input",!"generated(11texcoord0_0Dv2_f)",!"air.center",!"air.perspective",!"air.arg_type_name",!"float2"}
+!9 = !{i32 2,!"air.fragment_input",!"generated(5colorDv4_f)",!"air.center",!"air.perspective",!"air.arg_type_name",!"float4"}

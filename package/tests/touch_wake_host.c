@@ -1,1 +1,51 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gSG9zdCB0ZXN0cyBvZiB0aGUgdG91Y2ggY29udHJvbGxlciBjaGVjayBhZnRlciBhIGRpc3BsYXkgd2FrZSAocGFja2FnZS9Ub3VjaFdha2UuaCkuCiNpbmNsdWRlIDxzdGRpby5oPgojaW5jbHVkZSA8c3RkbGliLmg+CiNpbmNsdWRlICIuLi9Ub3VjaFdha2UuaCIKCnN0YXRpYyB1bnNpZ25lZCBjaGVja3M7CiNkZWZpbmUgQ0hFQ0soeCkgZG8ge2lmICghKHgpKSB7ZnByaW50ZihzdGRlcnIsICIlczolZDogJXNcbiIsIF9fRklMRV9fLCBfX0xJTkVfXywgI3gpOyBleGl0KDEpO30gKytjaGVja3M7fSB3aGlsZSAoMCkKCnN0YXRpYyB2b2lkIG1vdmluZ19jb3VudGVyX2lzX2xpdmUodm9pZCkKewogICAgY29uc3Qgc3RydWN0IHRvdWNoX3dha2VfcGVlayBzdGVhZHlbVE9VQ0hfV0FLRV9QRUVLU10gPSB7e3RydWUsIDEwMH0sIHt0cnVlLCAxMDF9LCB7dHJ1ZSwgMTAyfX07CiAgICBjb25zdCBzdHJ1Y3QgdG91Y2hfd2FrZV9wZWVrIGxhdGVbVE9VQ0hfV0FLRV9QRUVLU10gPSB7e3RydWUsIDEwMH0sIHt0cnVlLCAxMDB9LCB7dHJ1ZSwgMTAxfX07CiAgICBjb25zdCBzdHJ1Y3QgdG91Y2hfd2FrZV9wZWVrIHdyYXBbVE9VQ0hfV0FLRV9QRUVLU10gPSB7e3RydWUsIDB4ZmZmZn0sIHt0cnVlLCAwfSwge3RydWUsIDF9fTsKICAgIENIRUNLKHRvdWNoX3dha2Vfc2Nhbl9saXZlKHRydWUsIHN0ZWFkeSwgVE9VQ0hfV0FLRV9QRUVLUykpOwogICAgQ0hFQ0sodG91Y2hfd2FrZV9zY2FuX2xpdmUodHJ1ZSwgbGF0ZSwgVE9VQ0hfV0FLRV9QRUVLUykpOwogICAgQ0hFQ0sodG91Y2hfd2FrZV9zY2FuX2xpdmUodHJ1ZSwgd3JhcCwgVE9VQ0hfV0FLRV9QRUVLUykpOwp9CgovLyBUaGUgcmVncmVzc2lvbjogdGhlIHBhbmVsLW9uIG5vdGlmaWNhdGlvbiByZWJ1aWxkcyB0aGUgcmVmZXJlbmNlIGJlZm9yZSB0aGUgd2FrZSBjaGVjaywgd2hpY2ggdXNlZCB0byBjb21wYXJlIG9uZSBwZWVrCi8vIHdpdGggdGhlIGNvdW50ZXIgdGhhdCByZWJ1aWxkIGhhZCBqdXN0IGNsZWFyZWQuIEEgc3RvcHBlZCBjb250cm9sbGVyIHRoZW4gcGFzc2VkIG9uIGV2ZXJ5IHdha2UgYW5kIHdhcyBuZXZlciByZWxvYWRlZC4Kc3RhdGljIHZvaWQgc3RvcHBlZF9jb250cm9sbGVyX2lzX25vdF9saXZlKHZvaWQpCnsKICAgIGNvbnN0IHN0cnVjdCB0b3VjaF93YWtlX3BlZWsgZnJvemVuW1RPVUNIX1dBS0VfUEVFS1NdID0ge3t0cnVlLCA0MzIxfSwge3RydWUsIDQzMjF9LCB7dHJ1ZSwgNDMyMX19OwogICAgY29uc3Qgc3RydWN0IHRvdWNoX3dha2VfcGVlayB6ZXJvW1RPVUNIX1dBS0VfUEVFS1NdID0ge3t0cnVlLCAwfSwge3RydWUsIDB9LCB7dHJ1ZSwgMH19OwogICAgQ0hFQ0soIXRvdWNoX3dha2Vfc2Nhbl9saXZlKHRydWUsIGZyb3plbiwgVE9VQ0hfV0FLRV9QRUVLUykpOwogICAgQ0hFQ0soIXRvdWNoX3dha2Vfc2Nhbl9saXZlKHRydWUsIHplcm8sIFRPVUNIX1dBS0VfUEVFS1MpKTsKfQoKc3RhdGljIHZvaWQgdW5yZWFkYWJsZV9jb250cm9sbGVyX2lzX25vdF9saXZlKHZvaWQpCnsKICAgIGNvbnN0IHN0cnVjdCB0b3VjaF93YWtlX3BlZWsgbW92aW5nW1RPVUNIX1dBS0VfUEVFS1NdID0ge3t0cnVlLCAxfSwge3RydWUsIDJ9LCB7dHJ1ZSwgM319OwogICAgY29uc3Qgc3RydWN0IHRvdWNoX3dha2VfcGVlayBub25lW1RPVUNIX1dBS0VfUEVFS1NdID0ge3tmYWxzZSwgMX0sIHtmYWxzZSwgMn0sIHtmYWxzZSwgM319OwogICAgY29uc3Qgc3RydWN0IHRvdWNoX3dha2VfcGVlayBvbmVbVE9VQ0hfV0FLRV9QRUVLU10gPSB7e2ZhbHNlLCAxfSwge3RydWUsIDJ9LCB7ZmFsc2UsIDN9fTsKICAgIGNvbnN0IHN0cnVjdCB0b3VjaF93YWtlX3BlZWsgZ2FwW1RPVUNIX1dBS0VfUEVFS1NdID0ge3t0cnVlLCAxfSwge2ZhbHNlLCA5fSwge3RydWUsIDN9fTsKICAgIENIRUNLKCF0b3VjaF93YWtlX3NjYW5fbGl2ZShmYWxzZSwgbW92aW5nLCBUT1VDSF9XQUtFX1BFRUtTKSk7CiAgICBDSEVDSyghdG91Y2hfd2FrZV9zY2FuX2xpdmUodHJ1ZSwgbm9uZSwgVE9VQ0hfV0FLRV9QRUVLUykpOwogICAgQ0hFQ0soIXRvdWNoX3dha2Vfc2Nhbl9saXZlKHRydWUsIG9uZSwgVE9VQ0hfV0FLRV9QRUVLUykpOwogICAgQ0hFQ0sodG91Y2hfd2FrZV9zY2FuX2xpdmUodHJ1ZSwgZ2FwLCBUT1VDSF9XQUtFX1BFRUtTKSk7CiAgICBDSEVDSyghdG91Y2hfd2FrZV9zY2FuX2xpdmUodHJ1ZSwgbW92aW5nLCAxKSk7CiAgICBDSEVDSyghdG91Y2hfd2FrZV9zY2FuX2xpdmUodHJ1ZSwgbW92aW5nLCAwKSk7Cn0KCmludCBtYWluKHZvaWQpCnsKICAgIG1vdmluZ19jb3VudGVyX2lzX2xpdmUoKTsKICAgIHN0b3BwZWRfY29udHJvbGxlcl9pc19ub3RfbGl2ZSgpOwogICAgdW5yZWFkYWJsZV9jb250cm9sbGVyX2lzX25vdF9saXZlKCk7CiAgICBwcmludGYoImNoZWNrcyAldVxuIiwgY2hlY2tzKTsKICAgIHJldHVybiAwOwp9Cg==
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Host tests of the touch controller check after a display wake (package/TouchWake.h).
+#include <stdio.h>
+#include <stdlib.h>
+#include "../TouchWake.h"
+
+static unsigned checks;
+#define CHECK(x) do {if (!(x)) {fprintf(stderr, "%s:%d: %s\n", __FILE__, __LINE__, #x); exit(1);} ++checks;} while (0)
+
+static void moving_counter_is_live(void)
+{
+    const struct touch_wake_peek steady[TOUCH_WAKE_PEEKS] = {{true, 100}, {true, 101}, {true, 102}};
+    const struct touch_wake_peek late[TOUCH_WAKE_PEEKS] = {{true, 100}, {true, 100}, {true, 101}};
+    const struct touch_wake_peek wrap[TOUCH_WAKE_PEEKS] = {{true, 0xffff}, {true, 0}, {true, 1}};
+    CHECK(touch_wake_scan_live(true, steady, TOUCH_WAKE_PEEKS));
+    CHECK(touch_wake_scan_live(true, late, TOUCH_WAKE_PEEKS));
+    CHECK(touch_wake_scan_live(true, wrap, TOUCH_WAKE_PEEKS));
+}
+
+// The regression: the panel-on notification rebuilds the reference before the wake check, which used to compare one peek
+// with the counter that rebuild had just cleared. A stopped controller then passed on every wake and was never reloaded.
+static void stopped_controller_is_not_live(void)
+{
+    const struct touch_wake_peek frozen[TOUCH_WAKE_PEEKS] = {{true, 4321}, {true, 4321}, {true, 4321}};
+    const struct touch_wake_peek zero[TOUCH_WAKE_PEEKS] = {{true, 0}, {true, 0}, {true, 0}};
+    CHECK(!touch_wake_scan_live(true, frozen, TOUCH_WAKE_PEEKS));
+    CHECK(!touch_wake_scan_live(true, zero, TOUCH_WAKE_PEEKS));
+}
+
+static void unreadable_controller_is_not_live(void)
+{
+    const struct touch_wake_peek moving[TOUCH_WAKE_PEEKS] = {{true, 1}, {true, 2}, {true, 3}};
+    const struct touch_wake_peek none[TOUCH_WAKE_PEEKS] = {{false, 1}, {false, 2}, {false, 3}};
+    const struct touch_wake_peek one[TOUCH_WAKE_PEEKS] = {{false, 1}, {true, 2}, {false, 3}};
+    const struct touch_wake_peek gap[TOUCH_WAKE_PEEKS] = {{true, 1}, {false, 9}, {true, 3}};
+    CHECK(!touch_wake_scan_live(false, moving, TOUCH_WAKE_PEEKS));
+    CHECK(!touch_wake_scan_live(true, none, TOUCH_WAKE_PEEKS));
+    CHECK(!touch_wake_scan_live(true, one, TOUCH_WAKE_PEEKS));
+    CHECK(touch_wake_scan_live(true, gap, TOUCH_WAKE_PEEKS));
+    CHECK(!touch_wake_scan_live(true, moving, 1));
+    CHECK(!touch_wake_scan_live(true, moving, 0));
+}
+
+int main(void)
+{
+    moving_counter_is_live();
+    stopped_controller_is_not_live();
+    unreadable_controller_is_not_live();
+    printf("checks %u\n", checks);
+    return 0;
+}

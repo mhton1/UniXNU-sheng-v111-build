@@ -1,1 +1,107 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KLyogVGhlIHNpeCBDUzM1TDQzIHNwZWFrZXIgYW1wbGlmaWVycyBvZiB0aGUgc2hlbmcgYm9hcmQgKHRocmVlIG9uIFFVUDEgU0U1LCB0aHJlZSBvbiBRVVAyIFNFMCwgSTJDIGFkZHJlc3NlcyAweDQwLTB4NDIsIG9uZSBzaGFyZWQKICogcmVzZXQgbGluZSkuIFRoZSBsZWdhY3kgcm91dGUgdGFrZXMgMTYtYml0IHN0ZXJlbyBJMlMgZnJvbSBzZWNvbmRhcnkgTUkyUyBhcyBhIGNsb2NrIHNsYXZlIGFuZCBwbGF5cyBpdHMgc2xvdCBzdHJhaWdodCBmcm9tIHRoZSBzZXJpYWwKICogcG9ydDogdGhlIGFtcGxpZmllcidzIG93biBEU1AgaXMgYnlwYXNzZWQsIHNvIG5vIGFtcGxpZmllciBmaXJtd2FyZSBpcyBuZWVkZWQuIFRoZSB0b3AgdGhyZWUgcGxheSBzbG90IDAsIHRoZSBib3R0b20gdGhyZWUgc2xvdCAxLgogKiBSZWdpc3RlcnMgYW5kIHZhbHVlcyBhcmUgMzItYml0IGJpZy1lbmRpYW4gb24gdGhlIHdpcmUuIEEgcHJvZ3JhbSBpcyBhIGxpc3Qgb2Ygc3RlcHM7IHRoZSBydW5uZXIgdHVybnMgZWFjaCBzdGVwIGludG8gb25lIGJ1cyB0cmFuc2ZlcgogKiAoYSByZWFkLW1vZGlmeS13cml0ZSB0YWtlcyB0d28pIGFuZCBuZXZlciB3YWl0czogdGhlIG93bmVyIHBlcmZvcm1zIHRoZSB0cmFuc2ZlciBhbmQgZmVlZHMgdGhlIHJlc3VsdCBiYWNrLiAqLwojaWZuZGVmIFNIRU5HX0NTMzVMNDNfSAojZGVmaW5lIFNIRU5HX0NTMzVMNDNfSAojaW5jbHVkZSA8c3RkaW50Lmg+CiNpbmNsdWRlICJTaGVuZ1N0b2NrQXVkaW8uaCIKI2lmZGVmIF9fY3BsdXNwbHVzCmV4dGVybiAiQyIgewojZW5kaWYKCiNkZWZpbmUgQ1MzNV9ERVZJRCAweDAwMDAwMDB1CiNkZWZpbmUgQ1MzNV9SRVZJRCAweDAwMDAwMDR1CiNkZWZpbmUgQ1MzNV9HTE9CQUxfRU5BQkxFUyAweDAwMDIwMTR1CiNkZWZpbmUgQ1MzNV9CTE9DS19FTkFCTEVTIDB4MDAwMjAxOHUKI2RlZmluZSBDUzM1X0JMT0NLX0VOQUJMRVMyIDB4MDAwMjAxQ3UKI2RlZmluZSBDUzM1X0dQSU9fUEFEX0NPTlRST0wgMHgwMDAyNDJDdQojZGVmaW5lIENTMzVfUkVGQ0xLX0lOUFVUIDB4MDAwMkMwNHUKI2RlZmluZSBDUzM1X0dMT0JBTF9TQU1QTEVfUkFURSAweDAwMDJDMEN1CiNkZWZpbmUgQ1MzNV9GU19NT05fMCAweDAwMDJEMTB1CiNkZWZpbmUgQ1MzNV9WQlNUX0NUTF8yIDB4MDAwMzgwNHUKI2RlZmluZSBDUzM1X0JTVF9JUEtfQ1RMIDB4MDAwMzgwOHUKI2RlZmluZSBDUzM1X0JTVF9SU1ZEXzEgMHgwMDAzODUwdQojZGVmaW5lIENTMzVfQVNQX0VOQUJMRVMxIDB4MDAwNDgwMHUKI2RlZmluZSBDUzM1X0FTUF9DT05UUk9MMiAweDAwMDQ4MDh1CiNkZWZpbmUgQ1MzNV9BU1BfQ09OVFJPTDMgMHgwMDA0ODBDdQojZGVmaW5lIENTMzVfQVNQX0ZSQU1FX0NPTlRST0w1IDB4MDAwNDgyMHUKI2RlZmluZSBDUzM1X0FTUF9EQVRBX0NPTlRST0wxIDB4MDAwNDgzMHUKI2RlZmluZSBDUzM1X0FTUF9EQVRBX0NPTlRST0w1IDB4MDAwNDg0MHUKI2RlZmluZSBDUzM1X0RBQ1BDTTFfSU5QVVQgMHgwMDA0QzAwdQojZGVmaW5lIENTMzVfQU1QX0NUUkwgMHgwMDA2MDAwdQojZGVmaW5lIENTMzVfVlBCUl9DT05GSUcgMHgwMDA2NDA0dQojZGVmaW5lIENTMzVfQU1QX0dBSU4gMHgwMDA2QzA0dQojZGVmaW5lIENTMzVfVFNUX0RBQ19NU01fQ09ORklHIDB4MDAwNzQwNHUKI2RlZmluZSBDUzM1X0FMSVZFX0RDSU5fV0QgMHgwMDA3NDI0dQojZGVmaW5lIENTMzVfSVJRMV9FSU5UXzEgMHgwMDEwMDEwdQojZGVmaW5lIENTMzVfSVJRMV9FSU5UXzIgMHgwMDEwMDE0dQojZGVmaW5lIENTMzVfSVJRMV9NQVNLXzEgMHgwMDEwMTEwdQojZGVmaW5lIENTMzVfSVJRMV9NQVNLXzIgMHgwMDEwMTE0dQojZGVmaW5lIENTMzVfSVJRMV9NQVNLXzMgMHgwMDEwMTE4dQojZGVmaW5lIENTMzVfVEVTVF9LRVkgMHgwMDAwMDQwdQoKI2RlZmluZSBDUzM1X0VJTlQyX1BMTF9MT0NLIDB4MDAwMDAwMDF1CiNkZWZpbmUgQ1MzNV9FSU5UMl9QTExfVU5MT0NLIDB4MDAwMDAwMDh1CiNkZWZpbmUgQ1MzNV9FSU5UMV9FUlJPUlMgMHgxYzQwMDAwMHUgICAvKiBEQyB3YXRjaGRvZywgYW1wbGlmaWVyLCB0ZW1wZXJhdHVyZSwgYm9vc3Qgc2hvcnQgKi8KCiNkZWZpbmUgQ1MzNV9BTVBTIDYKI2RlZmluZSBDUzM1X0dBSU5fREIgMTh1ICAgICAgICAgICAgICAgICAvKiB0aGUgYm9hcmQncyBwbGF5YmFjayBnYWluICgrMTguNSBkQikgKi8KI2RlZmluZSBDUzM1X0xFR0FDWV9UV0VFVEVSX0dBSU5fREIgMTJ1ICAvKiAtNiBkQiBwcm90ZWN0aXZlIHRyaW0gd2l0aG91dCBIYWxvIDIuNSBrSHogY3Jvc3NvdmVyICovCiNkZWZpbmUgQ1MzNV9BTVBfR0FJTl9aQyAoMXUgPDwgMTApICAgICAgLyogemVyby1jcm9zcyBnYWluIHVwZGF0ZSAoU2hhcmt5V09BIDE6MSkgKi8KI2RlZmluZSBDUzM1X0FNUF9IUEZfRU4gKDF1IDw8IDE1KSAgICAgICAvKiBhbXBsaWZpZXIgREMgaGlnaC1wYXNzIGZpbHRlciBlbmFibGUgKFNoYXJreVdPQSAxOjEpICovCgplbnVtIHtDczM1V3JpdGUgPSAxLCBDczM1VXBkYXRlID0gMiwgQ3MzNVJlYWQgPSAzLCBDczM1RGVsYXlNcyA9IDR9Owp0eXBlZGVmIHN0cnVjdCB7dWludDhfdCBvcDsgdWludDMyX3QgcmVnLCBtYXNrLCB2YWx1ZTt9IENzMzVTdGVwOwoKLyogUHJvZ3JhbXM6IGlkZW50aWZ5IGFuZCBjb25maWd1cmUgb25lIGFtcGxpZmllciBmb3IgdGhlIGdpdmVuIEFTUCBSWDEgc2xvdDsgcG93ZXIgdGhlIGFtcGxpZmllciB1cCBvciBkb3duOyByZWFkIGl0cyBpbnRlcnJ1cHQgc3RhdHVzCiAqIChFSU5UMSB0aGVuIEVJTlQyKSBhbmQgYWNrbm93bGVkZ2UgaXQuIEVhY2ggcmV0dXJucyB0aGUgc3RlcCBjb3VudCBhbmQgd3JpdGVzIGF0IG1vc3QgQ1MzNV9NQVhfU1RFUFMgc3RlcHMuICovCiNkZWZpbmUgQ1MzNV9NQVhfU1RFUFMgNjQKdW5zaWduZWQgY3MzNV9pbml0X3Byb2dyYW0oQ3MzNVN0ZXAgKm91dCwgdW5zaWduZWQgc2xvdCk7CnVuc2lnbmVkIGNzMzVfaW5pdF9wcm9ncmFtX2FtcChDczM1U3RlcCAqb3V0LCB1bnNpZ25lZCBzbG90LCB1bnNpZ25lZCBhbXApOwovKiBTdG9jayBmb3VyLWNoYW5uZWwgYmFja2VuZDogRFNQX0EsIDI0LWJpdCB3b3JkcyBpbiAzMi1iaXQgc2xvdHMuIFRoaXMKICogY29uZmlndXJlcyBhIG11dGVkIHJlY2VpdmVyIG9ubHkuIEhBTE8gbG9hZGluZyBhbmQgcXVhbGlmaWVkIHN0YXJ0IGFyZQogKiBzZXBhcmF0ZSBvcGVyYXRpb25zLiBSWDIgcG9zaXRpb25zIDQuLjcgYXJlIHByZXNlcnZlZCBmcm9tIHRoZSBzdG9jayBtaXhlcjsKICogdGhlaXIgYnVzIHNlbWFudGljcyBzdGlsbCByZXF1aXJlIGVuZC10by1lbmQgcXVhbGlmaWNhdGlvbi4gKi8KdW5zaWduZWQgY3MzNV9zdG9ja190cmFuc3BvcnRfcHJvZ3JhbShDczM1U3RlcCAqb3V0LCB1bnNpZ25lZCByeDEsIHVuc2lnbmVkIHJ4MiwgdW5zaWduZWQgZ2Fpbik7CnVuc2lnbmVkIGNzMzVfc3RvY2tfYW1wX3Byb2dyYW0oQ3MzNVN0ZXAgKiwgY29uc3QgQ3MzNVN0b2NrQW1wICopOwp1bnNpZ25lZCBjczM1X3Bvd2VyX3VwX3Byb2dyYW0oQ3MzNVN0ZXAgKm91dCk7CnVuc2lnbmVkIGNzMzVfcG93ZXJfZG93bl9wcm9ncmFtKENzMzVTdGVwICpvdXQpOwp1bnNpZ25lZCBjczM1X3N0YXR1c19wcm9ncmFtKENzMzVTdGVwICpvdXQpOwovKiBUaGUgc2xvdCBhbiBhbXBsaWZpZXIgcGxheXMgKGluZGV4IDAtMiBvbiBTRTUgPSB0b3AgcmlnaHQvaGlnaC9sZWZ0LCAzLTUgb24gU0UwID0gYm90dG9tKS4gKi8Kc3RhdGljIGlubGluZSB1bnNpZ25lZCBjczM1X3Nsb3QodW5zaWduZWQgYW1wKSB7cmV0dXJuIGFtcCA8IDMgPyAwdSA6IDF1O30KLyogVHdlZXRlcnMgKFRMSCA9IGJ1czBAMHg0MSA9IGlkeCAxLCBCTEggPSBidXMxQDB4NDAgPSBpZHggMykgbWF0Y2ggU2hhcmt5V09BJ3Mgc3BlYWtlciBtYXAuICovCnN0YXRpYyBpbmxpbmUgaW50IGNzMzVfaXNfdHdlZXRlcih1bnNpZ25lZCBhbXApIHtyZXR1cm4gYW1wID09IDF1IHx8IGFtcCA9PSAzdTt9CgovKiBUaGUgcnVubmVyLiAqLwp0eXBlZGVmIHN0cnVjdCB7CiAgICBjb25zdCBDczM1U3RlcCAqc3RlcHM7CiAgICB1bnNpZ25lZCBjb3VudCwgaW5kZXg7CiAgICB1aW50OF90IHBoYXNlOyAgICAgICAgICAgICAgICAgICAvKiAwIG5leHQgc3RlcCwgMSByZWFkIG9mIGEgcmVhZC1tb2RpZnktd3JpdGUgaW4gZmxpZ2h0LCAyIHdyaXRlIGluIGZsaWdodCwgMyByZWFkIGluIGZsaWdodCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDQgdGhlIHdyaXRlIG9mIGEgcmVhZC1tb2RpZnktd3JpdGUgaXMgbmV4dCAqLwogICAgdWludDMyX3QgcGVuZGluZzsgICAgICAgICAgICAgICAgLyogdGhhdCB3cml0ZSdzIHZhbHVlICovCiAgICB1aW50MzJfdCByZWFkc1s0XTsgICAgICAgICAgICAgICAvKiB2YWx1ZXMgb2YgQ3MzNVJlYWQgc3RlcHMsIGluIG9yZGVyICovCiAgICB1bnNpZ25lZCByZWFkX2NvdW50Owp9IENzMzVSdW47CmVudW0ge0NzMzVUcmFuc2ZlciA9IDEsIENzMzVXYWl0ID0gMiwgQ3MzNUZpbmlzaGVkID0gM307CnR5cGVkZWYgc3RydWN0IHsKICAgIHVpbnQ4X3QgYnl0ZXNbOF07CiAgICB1aW50MzJfdCBsZW5ndGg7ICAgICAgICAgICAgICAgICAvKiBieXRlcyB0byB3cml0ZSAqLwogICAgdWludDMyX3QgcmVhZF9sZW5ndGg7ICAgICAgICAgICAgLyogMCBvciA0OiB0aGVuIGEgcmVhZCBmb2xsb3dzIHRoZSB3cml0ZSAqLwogICAgdWludDMyX3QgZGVsYXlfbXM7ICAgICAgICAgICAgICAgLyogQ3MzNVdhaXQgKi8KfSBDczM1QWN0aW9uOwp2b2lkIGNzMzVfcnVuX3N0YXJ0KENzMzVSdW4gKnIsIGNvbnN0IENzMzVTdGVwICpzdGVwcywgdW5zaWduZWQgY291bnQpOwovKiBXaGF0IHRvIGRvIG5leHQ6IENzMzVUcmFuc2ZlciAocGVyZm9ybSBhLCB0aGVuIGNhbGwgY3MzNV9ydW5fcmVzdWx0KSwgQ3MzNVdhaXQgKHdhaXQgYS5kZWxheV9tcywgdGhlbiBjYWxsIGNzMzVfcnVuX25leHQgYWdhaW4pIG9yCiAqIENzMzVGaW5pc2hlZC4gKi8KaW50IGNzMzVfcnVuX25leHQoQ3MzNVJ1biAqciwgQ3MzNUFjdGlvbiAqYSk7Ci8qIFRoZSB0cmFuc2ZlciBmaW5pc2hlZDsgdmFsdWU6IHRoZSAzMi1iaXQgdmFsdWUgcmVhZCAod2hlbiBvbmUgd2FzIHJlYWQpLiAqLwp2b2lkIGNzMzVfcnVuX3Jlc3VsdChDczM1UnVuICpyLCB1aW50MzJfdCB2YWx1ZSk7Ci8qIEEgdmFsdWUgcmVhZCBvbiB0aGUgd2lyZSAoZmlyc3QgYnl0ZSBpbiBiaXRzIDc6MCkgYXMgdGhlIHJlZ2lzdGVyIHZhbHVlLiAqLwpzdGF0aWMgaW5saW5lIHVpbnQzMl90IGNzMzVfd2lyZV92YWx1ZSh1aW50MzJfdCByeCkge3JldHVybiAocnggPj4gMjQpIHwgKChyeCA+PiA4KSAmIDB4ZmYwMHUpIHwgKChyeCA8PCA4KSAmIDB4ZmYwMDAwdSkgfCAocnggPDwgMjQpO30KCiNpZmRlZiBfX2NwbHVzcGx1cwp9CiNlbmRpZgojZW5kaWYK
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+/* The six CS35L43 speaker amplifiers of the sheng board (three on QUP1 SE5, three on QUP2 SE0, I2C addresses 0x40-0x42, one shared
+ * reset line). The legacy route takes 16-bit stereo I2S from secondary MI2S as a clock slave and plays its slot straight from the serial
+ * port: the amplifier's own DSP is bypassed, so no amplifier firmware is needed. The top three play slot 0, the bottom three slot 1.
+ * Registers and values are 32-bit big-endian on the wire. A program is a list of steps; the runner turns each step into one bus transfer
+ * (a read-modify-write takes two) and never waits: the owner performs the transfer and feeds the result back. */
+#ifndef SHENG_CS35L43_H
+#define SHENG_CS35L43_H
+#include <stdint.h>
+#include "ShengStockAudio.h"
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+#define CS35_DEVID 0x0000000u
+#define CS35_REVID 0x0000004u
+#define CS35_GLOBAL_ENABLES 0x0002014u
+#define CS35_BLOCK_ENABLES 0x0002018u
+#define CS35_BLOCK_ENABLES2 0x000201Cu
+#define CS35_GPIO_PAD_CONTROL 0x000242Cu
+#define CS35_REFCLK_INPUT 0x0002C04u
+#define CS35_GLOBAL_SAMPLE_RATE 0x0002C0Cu
+#define CS35_FS_MON_0 0x0002D10u
+#define CS35_VBST_CTL_2 0x0003804u
+#define CS35_BST_IPK_CTL 0x0003808u
+#define CS35_BST_RSVD_1 0x0003850u
+#define CS35_ASP_ENABLES1 0x0004800u
+#define CS35_ASP_CONTROL2 0x0004808u
+#define CS35_ASP_CONTROL3 0x000480Cu
+#define CS35_ASP_FRAME_CONTROL5 0x0004820u
+#define CS35_ASP_DATA_CONTROL1 0x0004830u
+#define CS35_ASP_DATA_CONTROL5 0x0004840u
+#define CS35_DACPCM1_INPUT 0x0004C00u
+#define CS35_AMP_CTRL 0x0006000u
+#define CS35_VPBR_CONFIG 0x0006404u
+#define CS35_AMP_GAIN 0x0006C04u
+#define CS35_TST_DAC_MSM_CONFIG 0x0007404u
+#define CS35_ALIVE_DCIN_WD 0x0007424u
+#define CS35_IRQ1_EINT_1 0x0010010u
+#define CS35_IRQ1_EINT_2 0x0010014u
+#define CS35_IRQ1_MASK_1 0x0010110u
+#define CS35_IRQ1_MASK_2 0x0010114u
+#define CS35_IRQ1_MASK_3 0x0010118u
+#define CS35_TEST_KEY 0x0000040u
+
+#define CS35_EINT2_PLL_LOCK 0x00000001u
+#define CS35_EINT2_PLL_UNLOCK 0x00000008u
+#define CS35_EINT1_ERRORS 0x1c400000u   /* DC watchdog, amplifier, temperature, boost short */
+
+#define CS35_AMPS 6
+#define CS35_GAIN_DB 18u                 /* the board's playback gain (+18.5 dB) */
+#define CS35_LEGACY_TWEETER_GAIN_DB 12u  /* -6 dB protective trim without Halo 2.5 kHz crossover */
+#define CS35_AMP_GAIN_ZC (1u << 10)      /* zero-cross gain update (SharkyWOA 1:1) */
+#define CS35_AMP_HPF_EN (1u << 15)       /* amplifier DC high-pass filter enable (SharkyWOA 1:1) */
+
+enum {Cs35Write = 1, Cs35Update = 2, Cs35Read = 3, Cs35DelayMs = 4};
+typedef struct {uint8_t op; uint32_t reg, mask, value;} Cs35Step;
+
+/* Programs: identify and configure one amplifier for the given ASP RX1 slot; power the amplifier up or down; read its interrupt status
+ * (EINT1 then EINT2) and acknowledge it. Each returns the step count and writes at most CS35_MAX_STEPS steps. */
+#define CS35_MAX_STEPS 64
+unsigned cs35_init_program(Cs35Step *out, unsigned slot);
+unsigned cs35_init_program_amp(Cs35Step *out, unsigned slot, unsigned amp);
+/* Stock four-channel backend: DSP_A, 24-bit words in 32-bit slots. This
+ * configures a muted receiver only. HALO loading and qualified start are
+ * separate operations. RX2 positions 4..7 are preserved from the stock mixer;
+ * their bus semantics still require end-to-end qualification. */
+unsigned cs35_stock_transport_program(Cs35Step *out, unsigned rx1, unsigned rx2, unsigned gain);
+unsigned cs35_stock_amp_program(Cs35Step *, const Cs35StockAmp *);
+unsigned cs35_power_up_program(Cs35Step *out);
+unsigned cs35_power_down_program(Cs35Step *out);
+unsigned cs35_status_program(Cs35Step *out);
+/* The slot an amplifier plays (index 0-2 on SE5 = top right/high/left, 3-5 on SE0 = bottom). */
+static inline unsigned cs35_slot(unsigned amp) {return amp < 3 ? 0u : 1u;}
+/* Tweeters (TLH = bus0@0x41 = idx 1, BLH = bus1@0x40 = idx 3) match SharkyWOA's speaker map. */
+static inline int cs35_is_tweeter(unsigned amp) {return amp == 1u || amp == 3u;}
+
+/* The runner. */
+typedef struct {
+    const Cs35Step *steps;
+    unsigned count, index;
+    uint8_t phase;                   /* 0 next step, 1 read of a read-modify-write in flight, 2 write in flight, 3 read in flight,
+                                        4 the write of a read-modify-write is next */
+    uint32_t pending;                /* that write's value */
+    uint32_t reads[4];               /* values of Cs35Read steps, in order */
+    unsigned read_count;
+} Cs35Run;
+enum {Cs35Transfer = 1, Cs35Wait = 2, Cs35Finished = 3};
+typedef struct {
+    uint8_t bytes[8];
+    uint32_t length;                 /* bytes to write */
+    uint32_t read_length;            /* 0 or 4: then a read follows the write */
+    uint32_t delay_ms;               /* Cs35Wait */
+} Cs35Action;
+void cs35_run_start(Cs35Run *r, const Cs35Step *steps, unsigned count);
+/* What to do next: Cs35Transfer (perform a, then call cs35_run_result), Cs35Wait (wait a.delay_ms, then call cs35_run_next again) or
+ * Cs35Finished. */
+int cs35_run_next(Cs35Run *r, Cs35Action *a);
+/* The transfer finished; value: the 32-bit value read (when one was read). */
+void cs35_run_result(Cs35Run *r, uint32_t value);
+/* A value read on the wire (first byte in bits 7:0) as the register value. */
+static inline uint32_t cs35_wire_value(uint32_t rx) {return (rx >> 24) | ((rx >> 8) & 0xff00u) | ((rx << 8) & 0xff0000u) | (rx << 24);}
+
+#ifdef __cplusplus
+}
+#endif
+#endif

@@ -1,1 +1,85 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gQXV0aGVudGljYXRlIHRoZSBmaXJtd2FyZSdzIHJvb3QtcG9saWN5IHNpZGVjYXIgd2l0aCBhIGNvbXBpbGVkLWluIG93bmVyIGtleS4KI2luY2x1ZGUgPElPS2l0L0lPU2VydmljZS5oPgojaW5jbHVkZSA8SU9LaXQvSU9EZXZpY2VUcmVlU3VwcG9ydC5oPgojaW5jbHVkZSA8SU9LaXQvSU9NZW1vcnlEZXNjcmlwdG9yLmg+CiNpbmNsdWRlIDxJT0tpdC9JT0xpYi5oPgojaW5jbHVkZSA8bGlia2Vybi9jKysvT1NEYXRhLmg+CiNpbmNsdWRlIDx2bS92bV9rZXJuLmg+CiNpbmNsdWRlIDx2bS92bV9tYXAuaD4KI2luY2x1ZGUgPHZtL3ZtX2tlcm5feG51Lmg+CiNpbmNsdWRlIDxtYWNoL21hY2hfdm0uaD4KI2luY2x1ZGUgInZlcmlmaWVkX3Jvb3QuaCIKI2luY2x1ZGUgIlZlcmlmaWVkQmxvY2tQb2xpY3kuaCIKCmV4dGVybiAiQyIgewpleHRlcm4gY29uc3QgdWludDhfdCB2ZXJpZmllZF9yb290X2tleVtdOwpleHRlcm4gY29uc3Qgc3RydWN0IHZyX2NyeXB0byB2cl94bnVfY3J5cHRvOwpOYXRpdmVWZXJpZmllZEJsb2NrUG9saWN5IHZlcmlmaWVkX3Jvb3RfcG9saWNpZXNbMTZdOwp1aW50NjRfdCB2ZXJpZmllZF9yb290X3BvbGljeV9jb3VudDsKfQoKc3RhdGljIHVpbnQ2NF90IHJlYWQ2NChjb25zdCB1aW50OF90ICpwKQp7CiAgICB1aW50NjRfdCBuID0gMDsKICAgIGZvciAodW5zaWduZWQgaSA9IDA7IGkgIT0gODsgKytpKSBuIHw9IHVpbnQ2NF90KHBbaV0pIDw8IChpICogOCk7CiAgICByZXR1cm4gbjsKfQoKZXh0ZXJuICJDIiBib29sIG5hdGl2ZV9zb3VyY2Vfcm9vdF9wb2xpY2llc19sb2FkKHZvaWQpCnsKICAgIGlmICh2ZXJpZmllZF9yb290X3BvbGljeV9jb3VudCkgcmV0dXJuIHRydWU7CiAgICBJT1JlZ2lzdHJ5RW50cnkgKmVudHJ5ID0gSU9SZWdpc3RyeUVudHJ5Ojpmcm9tUGF0aCgiL2Nob3Nlbi9tZW1vcnktbWFwIiwgZ0lPRFRQbGFuZSk7CiAgICBpZiAoIWVudHJ5KSByZXR1cm4gZmFsc2U7CiAgICBPU0RhdGEgKnByb3BlcnR5ID0gT1NEeW5hbWljQ2FzdChPU0RhdGEsIGVudHJ5LT5nZXRQcm9wZXJ0eSgiUm9vdFBvbGljaWVzIikpOwogICAgdWludDY0X3QgcGh5c2ljYWwgPSAwLCBsZW5ndGggPSAwOwogICAgaWYgKHByb3BlcnR5ICYmIHByb3BlcnR5LT5nZXRMZW5ndGgoKSA9PSAxNikgewogICAgICAgIGNvbnN0IGF1dG8gKmRhdGEgPSBzdGF0aWNfY2FzdDxjb25zdCB1aW50OF90ICo+KHByb3BlcnR5LT5nZXRCeXRlc05vQ29weSgpKTsKICAgICAgICBwaHlzaWNhbCA9IHJlYWQ2NChkYXRhKTsKICAgICAgICBsZW5ndGggPSByZWFkNjQoZGF0YSArIDgpOwogICAgfQogICAgZW50cnktPnJlbGVhc2UoKTsKICAgIGlmICghcGh5c2ljYWwgfHwgKHBoeXNpY2FsICYgNDA5NSkgfHwgbGVuZ3RoIDwgMzIgfHwgbGVuZ3RoID4gMTI4VUxMICogMTAyNCAqIDEwMjQgfHwKICAgICAgICBwaHlzaWNhbCA+IFVJTlQ2NF9NQVggLSBsZW5ndGgpIHJldHVybiBmYWxzZTsKICAgIElPTWVtb3J5RGVzY3JpcHRvciAqZGVzY3JpcHRvciA9IElPTWVtb3J5RGVzY3JpcHRvcjo6d2l0aFBoeXNpY2FsQWRkcmVzcyhwaHlzaWNhbCwgbGVuZ3RoLCBrSU9EaXJlY3Rpb25Jbik7CiAgICBpZiAoIWRlc2NyaXB0b3IpIHJldHVybiBmYWxzZTsKICAgIElPTWVtb3J5TWFwICptYXBwaW5nID0gZGVzY3JpcHRvci0+bWFwKCk7CiAgICBpZiAoIW1hcHBpbmcpIHsgZGVzY3JpcHRvci0+cmVsZWFzZSgpOyByZXR1cm4gZmFsc2U7IH0KICAgIHZtX29mZnNldF90IGFsbG9jYXRpb24gPSAwOwogICAgY29uc3Qgdm1fc2l6ZV90IGFsbG9jYXRpb25CeXRlcyA9IHJvdW5kX3BhZ2Uoc3RhdGljX2Nhc3Q8dm1fc2l6ZV90PihsZW5ndGgpKTsKICAgIGNvbnN0IGtlcm5fcmV0dXJuX3QgYWxsb2NhdGVkID0ga21lbV9hbGxvYyhrZXJuZWxfbWFwLCAmYWxsb2NhdGlvbiwgYWxsb2NhdGlvbkJ5dGVzLAogICAgICAgIHN0YXRpY19jYXN0PGttYV9mbGFnc190PihLTUFfS09CSkVDVCB8IEtNQV9EQVRBKSwgVk1fS0VSTl9NRU1PUllfU0VDVVJJVFkpOwogICAgaWYgKGFsbG9jYXRlZCA9PSBLRVJOX1NVQ0NFU1MpCiAgICAgICAgbWVtY3B5KHJlaW50ZXJwcmV0X2Nhc3Q8dm9pZCAqPihhbGxvY2F0aW9uKSwgcmVpbnRlcnByZXRfY2FzdDxjb25zdCB2b2lkICo+KG1hcHBpbmctPmdldFZpcnR1YWxBZGRyZXNzKCkpLCBsZW5ndGgpOwogICAgbWFwcGluZy0+cmVsZWFzZSgpOwogICAgZGVzY3JpcHRvci0+cmVsZWFzZSgpOwogICAgaWYgKGFsbG9jYXRlZCAhPSBLRVJOX1NVQ0NFU1MpIHJldHVybiBmYWxzZTsKICAgIC8vIFByb3RlY3QgdGhlIGNvcGllZCBieXRlcyBiZWZvcmUgYXV0aGVudGljYXRpbmc7IGxhdGVyIGZpcm13YXJlIG9yIHNvdXJjZQogICAgLy8gbWFwcGluZ3MgY2Fubm90IGFsdGVyIHRoZSBkYXRhIGZyb20gd2hpY2ggd2UgcHVibGlzaCBwb2xpY3kgcG9pbnRlcnMuCiAgICBpZiAobWFjaF92bV9wcm90ZWN0KGtlcm5lbF9tYXAsIGFsbG9jYXRpb24sIGFsbG9jYXRpb25CeXRlcywgVFJVRSwgVk1fUFJPVF9SRUFEKSAhPSBLRVJOX1NVQ0NFU1MpCiAgICAgICAgcmV0dXJuIGZhbHNlOwogICAgY29uc3QgYXV0byAqYnl0ZXMgPSByZWludGVycHJldF9jYXN0PGNvbnN0IHVpbnQ4X3QgKj4oYWxsb2NhdGlvbik7CiAgICBpZiAobWVtY21wKGJ5dGVzLCAiVlJPT1RCMDEiLCA4KSB8fCByZWFkNjQoYnl0ZXMgKyA4KSAhPSAxIHx8IHJlYWQ2NChieXRlcyArIDI0KSAhPSBsZW5ndGgpCiAgICAgICAgcmV0dXJuIGZhbHNlOwogICAgY29uc3QgdWludDY0X3QgY291bnQgPSByZWFkNjQoYnl0ZXMgKyAxNik7CiAgICBpZiAoIWNvdW50IHx8IGNvdW50ID4gMTYgfHwgMzIgKyBjb3VudCAqIDE2ID4gbGVuZ3RoKSByZXR1cm4gZmFsc2U7CiAgICB1aW50NjRfdCBjdXJzb3IgPSAzMiArIGNvdW50ICogMTY7CiAgICBmb3IgKHVpbnQ2NF90IGkgPSAwOyBpICE9IGNvdW50OyArK2kpIHsKICAgICAgICBjb25zdCB1aW50NjRfdCBvZmZzZXQgPSByZWFkNjQoYnl0ZXMgKyAzMiArIGkgKiAxNik7CiAgICAgICAgY29uc3QgdWludDY0X3Qgc2l6ZSA9IHJlYWQ2NChieXRlcyArIDQwICsgaSAqIDE2KTsKICAgICAgICBpZiAob2Zmc2V0ICE9IGN1cnNvciB8fCBzaXplIDwgVlJfSEVBREVSX0JZVEVTICsgVlJfU0lHTkFUVVJFX0JZVEVTIHx8IHNpemUgPiBsZW5ndGggLSBjdXJzb3IpCiAgICAgICAgICAgIHJldHVybiBmYWxzZTsKICAgICAgICAvLyBBIHBvbGljeSBpcyBlaXRoZXIgdGhlIHdob2xlIGVudmVsb3BlIG9yIG9ubHkgaXRzIHNpZ25lZCBoZWFkZXIsIHdob3NlIGhhc2ggdGFibGUKICAgICAgICAvLyBpcyBhIHVzZXJkYXRhIG9iamVjdCB0aGF0IE5hdGl2ZVVmcyByZWFkcyBhbmQgY2hlY2tzIGFnYWluc3QgdGhlIHNpZ25lZCBkaWdlc3QuCiAgICAgICAgc3RydWN0IHZyX3ZpZXcgdmlldyA9IHt9OwogICAgICAgIGNvbnN0IGJvb2wgaGVhZGVyT25seSA9IHNpemUgPT0gVlJfSEVBREVSX0JZVEVTICsgVlJfU0lHTkFUVVJFX0JZVEVTOwogICAgICAgIGlmICgoaGVhZGVyT25seSA/IHZyX29wZW5faGVhZGVyKGJ5dGVzICsgb2Zmc2V0LCBzaXplLCB2ZXJpZmllZF9yb290X2tleSwgMSwgJnZyX3hudV9jcnlwdG8sICZ2aWV3KSA6CiAgICAgICAgICAgICAgICAgICAgICAgICAgdnJfb3BlbihieXRlcyArIG9mZnNldCwgc2l6ZSwgdmVyaWZpZWRfcm9vdF9rZXksIDEsICZ2cl94bnVfY3J5cHRvLCAmdmlldykpICE9IFZSX09LKQogICAgICAgICAgICByZXR1cm4gZmFsc2U7CiAgICAgICAgdmVyaWZpZWRfcm9vdF9wb2xpY2llc1tpXSA9IHtieXRlcyArIG9mZnNldCwgc2l6ZX07CiAgICAgICAgY3Vyc29yICs9IHNpemU7CiAgICB9CiAgICBpZiAoY3Vyc29yICE9IGxlbmd0aCkgcmV0dXJuIGZhbHNlOwogICAgdmVyaWZpZWRfcm9vdF9wb2xpY3lfY291bnQgPSBjb3VudDsKICAgIHJldHVybiB0cnVlOwp9Cg==
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Authenticate the firmware's root-policy sidecar with a compiled-in owner key.
+#include <IOKit/IOService.h>
+#include <IOKit/IODeviceTreeSupport.h>
+#include <IOKit/IOMemoryDescriptor.h>
+#include <IOKit/IOLib.h>
+#include <libkern/c++/OSData.h>
+#include <vm/vm_kern.h>
+#include <vm/vm_map.h>
+#include <vm/vm_kern_xnu.h>
+#include <mach/mach_vm.h>
+#include "verified_root.h"
+#include "VerifiedBlockPolicy.h"
+
+extern "C" {
+extern const uint8_t verified_root_key[];
+extern const struct vr_crypto vr_xnu_crypto;
+NativeVerifiedBlockPolicy verified_root_policies[16];
+uint64_t verified_root_policy_count;
+}
+
+static uint64_t read64(const uint8_t *p)
+{
+    uint64_t n = 0;
+    for (unsigned i = 0; i != 8; ++i) n |= uint64_t(p[i]) << (i * 8);
+    return n;
+}
+
+extern "C" bool native_source_root_policies_load(void)
+{
+    if (verified_root_policy_count) return true;
+    IORegistryEntry *entry = IORegistryEntry::fromPath("/chosen/memory-map", gIODTPlane);
+    if (!entry) return false;
+    OSData *property = OSDynamicCast(OSData, entry->getProperty("RootPolicies"));
+    uint64_t physical = 0, length = 0;
+    if (property && property->getLength() == 16) {
+        const auto *data = static_cast<const uint8_t *>(property->getBytesNoCopy());
+        physical = read64(data);
+        length = read64(data + 8);
+    }
+    entry->release();
+    if (!physical || (physical & 4095) || length < 32 || length > 128ULL * 1024 * 1024 ||
+        physical > UINT64_MAX - length) return false;
+    IOMemoryDescriptor *descriptor = IOMemoryDescriptor::withPhysicalAddress(physical, length, kIODirectionIn);
+    if (!descriptor) return false;
+    IOMemoryMap *mapping = descriptor->map();
+    if (!mapping) { descriptor->release(); return false; }
+    vm_offset_t allocation = 0;
+    const vm_size_t allocationBytes = round_page(static_cast<vm_size_t>(length));
+    const kern_return_t allocated = kmem_alloc(kernel_map, &allocation, allocationBytes,
+        static_cast<kma_flags_t>(KMA_KOBJECT | KMA_DATA), VM_KERN_MEMORY_SECURITY);
+    if (allocated == KERN_SUCCESS)
+        memcpy(reinterpret_cast<void *>(allocation), reinterpret_cast<const void *>(mapping->getVirtualAddress()), length);
+    mapping->release();
+    descriptor->release();
+    if (allocated != KERN_SUCCESS) return false;
+    // Protect the copied bytes before authenticating; later firmware or source
+    // mappings cannot alter the data from which we publish policy pointers.
+    if (mach_vm_protect(kernel_map, allocation, allocationBytes, TRUE, VM_PROT_READ) != KERN_SUCCESS)
+        return false;
+    const auto *bytes = reinterpret_cast<const uint8_t *>(allocation);
+    if (memcmp(bytes, "VROOTB01", 8) || read64(bytes + 8) != 1 || read64(bytes + 24) != length)
+        return false;
+    const uint64_t count = read64(bytes + 16);
+    if (!count || count > 16 || 32 + count * 16 > length) return false;
+    uint64_t cursor = 32 + count * 16;
+    for (uint64_t i = 0; i != count; ++i) {
+        const uint64_t offset = read64(bytes + 32 + i * 16);
+        const uint64_t size = read64(bytes + 40 + i * 16);
+        if (offset != cursor || size < VR_HEADER_BYTES + VR_SIGNATURE_BYTES || size > length - cursor)
+            return false;
+        // A policy is either the whole envelope or only its signed header, whose hash table
+        // is a userdata object that NativeUfs reads and checks against the signed digest.
+        struct vr_view view = {};
+        const bool headerOnly = size == VR_HEADER_BYTES + VR_SIGNATURE_BYTES;
+        if ((headerOnly ? vr_open_header(bytes + offset, size, verified_root_key, 1, &vr_xnu_crypto, &view) :
+                          vr_open(bytes + offset, size, verified_root_key, 1, &vr_xnu_crypto, &view)) != VR_OK)
+            return false;
+        verified_root_policies[i] = {bytes + offset, size};
+        cursor += size;
+    }
+    if (cursor != length) return false;
+    verified_root_policy_count = count;
+    return true;
+}

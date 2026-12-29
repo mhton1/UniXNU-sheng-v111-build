@@ -1,1 +1,83 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJXcml0ZSB0aGUgcmV2aWV3ZWQgSU9ISURFdmVudFNlcnZpY2UgQUJJIGZpeHR1cmUgZm9yIG1hY09TIDI3LjMgKDI2QzUwMzVyKToKVW5pWE5VLXNoZW5nL3NjcmlwdHMvaGlkLWV2ZW50LXNlcnZpY2UtMjZDNTAzNXIuanNvbi4iIiIKaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBoYXNobGliCmltcG9ydCBqc29uCmltcG9ydCBzeXMKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpTRVJJRVMgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1syXQpzeXMucGF0aC5pbnNlcnQoMCwgc3RyKFNFUklFUyAvICdVbmlYTlUva2l0cy9YbnVQcmVsaW5rJykpCmZyb20ga2NfaW1hZ2UgaW1wb3J0IEltYWdlICAjIG5vcWE6IEU0MDIKCgpkZWYgbWFpbigpOgogICAgcGFyc2VyID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoZGVzY3JpcHRpb249X19kb2NfXykKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoCiAgICAgICAgJy0ta2VybmVsY2FjaGUnLAogICAgICAgIHR5cGU9UGF0aCwKICAgICAgICBkZWZhdWx0PVNFUklFUyAvICdVbmlYTlUvb3V0L2lwc3cvMjZDNTAzNXIva2VybmVsY2FjaGUuZGVjb21wcmVzc2VkJywKICAgICAgICBoZWxwPSdEZWNvbXByZXNzZWQgMjZDNTAzNXIgYXJtNjRlIGtlcm5lbGNhY2hlJywKICAgICkKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoCiAgICAgICAgJy0tb3V0cHV0JywKICAgICAgICB0eXBlPVBhdGgsCiAgICAgICAgZGVmYXVsdD1QYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkud2l0aF9uYW1lKCdoaWQtZXZlbnQtc2VydmljZS0yNkM1MDM1ci5qc29uJyksCiAgICApCiAgICBhcmdzID0gcGFyc2VyLnBhcnNlX2FyZ3MoKQoKICAgIHJhdyA9IGFyZ3Mua2VybmVsY2FjaGUucmVhZF9ieXRlcygpCiAgICBpbWcgPSBJbWFnZShyYXcpCiAgICBmaXggPSBpbWcuZml4dXBzKCkKICAgIGhpZF9lbnRyeSA9IGltZy5lbnRyaWVzWydjb20uYXBwbGUuaW9raXQuSU9ISURGYW1pbHknXQogICAgaGlkID0gSW1hZ2UocmF3LCBoaWRfZW50cnlbMV0pCiAgICBzeW1zID0ge30KICAgIGZvciB2YSwgbmFtZXMgaW4gaGlkLnN5bWJvbHMoKS5pdGVtcygpOgogICAgICAgIGZvciBuYW1lIGluIG5hbWVzOgogICAgICAgICAgICBzeW1zW25hbWVdID0gdmEKCiAgICB2dF9zeW0gPSBzeW1zWydfX1pUVjE3SU9ISURFdmVudFNlcnZpY2UnXQogICAgdnQgPSB2dF9zeW0gKyAxNgogICAgc2xvdHMgPSBbXQogICAgaSA9IDAKICAgIHdoaWxlIFRydWU6CiAgICAgICAgZW50cnkgPSBmaXguZ2V0KHZ0ICsgOCAqIGkpCiAgICAgICAgaWYgbm90IGVudHJ5IG9yIGVudHJ5WzFdICE9IDE6CiAgICAgICAgICAgIGJyZWFrCiAgICAgICAgc2xvdHMuYXBwZW5kKFtoZXgoZW50cnlbMF0pLCBoZXgoZW50cnlbM10pXSkKICAgICAgICBpICs9IDEKICAgIGFzc2VydCBsZW4oc2xvdHMpID09IDMyNiwgZidleHBlY3RlZCAzMjYgSU9ISURFdmVudFNlcnZpY2Ugc2xvdHMsIGdvdCB7bGVuKHNsb3RzKX0nCgogICAgcmVxdWlyZWRfYmluZGluZ3MgPSBbCiAgICAgICAgJ19fWk4xN0lPSElERXZlbnRTZXJ2aWNlQzJFUEsxMU9TTWV0YUNsYXNzJywKICAgICAgICAnX19aTjE3SU9ISURFdmVudFNlcnZpY2VEMkV2JywKICAgICAgICAnX19aTjE3SU9ISURFdmVudFNlcnZpY2UxMGdNZXRhQ2xhc3NFJywKICAgICAgICAnX19aVFYxN0lPSElERXZlbnRTZXJ2aWNlJywKICAgICAgICAnX19aTjE3SU9ISURFdmVudFNlcnZpY2U0ZnJlZUV2JywKICAgICAgICAnX19aTjE3SU9ISURFdmVudFNlcnZpY2U0aW5pdEVQMTJPU0RpY3Rpb25hcnknLAogICAgICAgICdfX1pOMTdJT0hJREV2ZW50U2VydmljZTEzc2V0UHJvcGVydGllc0VQOE9TT2JqZWN0JywKICAgICAgICAnX19aTjE3SU9ISURFdmVudFNlcnZpY2U1c3RhcnRFUDlJT1NlcnZpY2UnLAogICAgICAgICdfX1pOMTdJT0hJREV2ZW50U2VydmljZTRzdG9wRVA5SU9TZXJ2aWNlJywKICAgICAgICAnX19aTjE3SU9ISURFdmVudFNlcnZpY2UxMWhhbmRsZVN0YXJ0RVA5SU9TZXJ2aWNlJywKICAgICAgICAnX19aTjE3SU9ISURFdmVudFNlcnZpY2UxMGhhbmRsZVN0b3BFUDlJT1NlcnZpY2UnLAogICAgICAgICdfX1pOMTdJT0hJREV2ZW50U2VydmljZTE5c2V0U3lzdGVtUHJvcGVydGllc0VQMTJPU0RpY3Rpb25hcnknLAogICAgICAgICdfX1pOMTdJT0hJREV2ZW50U2VydmljZTEzZGlzcGF0Y2hFdmVudEVQMTBJT0hJREV2ZW50aicsCiAgICAgICAgJ19fWk4xMElPSElERXZlbnQyM2FtYmllbnRMaWdodFNlbnNvckV2ZW50RXlqampqamonLAogICAgXQogICAgYmluZGluZ3MgPSB7bmFtZTogaGV4KHN5bXNbbmFtZV0pIGZvciBuYW1lIGluIHJlcXVpcmVkX2JpbmRpbmdzfQoKICAgIGFiaSA9IHsKICAgICAgICAna2VybmVsY2FjaGVfc2hhMjU2JzogaGFzaGxpYi5zaGEyNTYocmF3KS5oZXhkaWdlc3QoKSwKICAgICAgICAnY29sbGVjdGlvbl9zbGlkZSc6IGhleCgweDFmMDAwMDAwMDAwKSwKICAgICAgICAndnRhYmxlJzogaGV4KHZ0KSwKICAgICAgICAnaW5zdGFuY2Vfc2l6ZSc6IGhleCgweGM4KSwKICAgICAgICAnc2xvdHMnOiBzbG90cywKICAgICAgICAnYmluZGluZ3MnOiBiaW5kaW5ncywKICAgIH0KICAgIGFyZ3Mub3V0cHV0LndyaXRlX3RleHQoanNvbi5kdW1wcyhhYmksIGluZGVudD0xKSArICdcbicpCiAgICBwcmludChmJ3dyb3RlIHthcmdzLm91dHB1dH0gKHtsZW4oc2xvdHMpfSBzbG90cywge2xlbihiaW5kaW5ncyl9IGJpbmRpbmdzKScpCgoKaWYgX19uYW1lX18gPT0gJ19fbWFpbl9fJzoKICAgIG1haW4oKQo=
+#!/usr/bin/env python3
+"""Write the reviewed IOHIDEventService ABI fixture for macOS 27.3 (26C5035r):
+UniXNU-sheng/scripts/hid-event-service-26C5035r.json."""
+import argparse
+import hashlib
+import json
+import sys
+from pathlib import Path
+
+SERIES = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(SERIES / 'UniXNU/kits/XnuPrelink'))
+from kc_image import Image  # noqa: E402
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        '--kernelcache',
+        type=Path,
+        default=SERIES / 'UniXNU/out/ipsw/26C5035r/kernelcache.decompressed',
+        help='Decompressed 26C5035r arm64e kernelcache',
+    )
+    parser.add_argument(
+        '--output',
+        type=Path,
+        default=Path(__file__).resolve().with_name('hid-event-service-26C5035r.json'),
+    )
+    args = parser.parse_args()
+
+    raw = args.kernelcache.read_bytes()
+    img = Image(raw)
+    fix = img.fixups()
+    hid_entry = img.entries['com.apple.iokit.IOHIDFamily']
+    hid = Image(raw, hid_entry[1])
+    syms = {}
+    for va, names in hid.symbols().items():
+        for name in names:
+            syms[name] = va
+
+    vt_sym = syms['__ZTV17IOHIDEventService']
+    vt = vt_sym + 16
+    slots = []
+    i = 0
+    while True:
+        entry = fix.get(vt + 8 * i)
+        if not entry or entry[1] != 1:
+            break
+        slots.append([hex(entry[0]), hex(entry[3])])
+        i += 1
+    assert len(slots) == 326, f'expected 326 IOHIDEventService slots, got {len(slots)}'
+
+    required_bindings = [
+        '__ZN17IOHIDEventServiceC2EPK11OSMetaClass',
+        '__ZN17IOHIDEventServiceD2Ev',
+        '__ZN17IOHIDEventService10gMetaClassE',
+        '__ZTV17IOHIDEventService',
+        '__ZN17IOHIDEventService4freeEv',
+        '__ZN17IOHIDEventService4initEP12OSDictionary',
+        '__ZN17IOHIDEventService13setPropertiesEP8OSObject',
+        '__ZN17IOHIDEventService5startEP9IOService',
+        '__ZN17IOHIDEventService4stopEP9IOService',
+        '__ZN17IOHIDEventService11handleStartEP9IOService',
+        '__ZN17IOHIDEventService10handleStopEP9IOService',
+        '__ZN17IOHIDEventService19setSystemPropertiesEP12OSDictionary',
+        '__ZN17IOHIDEventService13dispatchEventEP10IOHIDEventj',
+        '__ZN10IOHIDEvent23ambientLightSensorEventEyjjjjjj',
+    ]
+    bindings = {name: hex(syms[name]) for name in required_bindings}
+
+    abi = {
+        'kernelcache_sha256': hashlib.sha256(raw).hexdigest(),
+        'collection_slide': hex(0x1f000000000),
+        'vtable': hex(vt),
+        'instance_size': hex(0xc8),
+        'slots': slots,
+        'bindings': bindings,
+    }
+    args.output.write_text(json.dumps(abi, indent=1) + '\n')
+    print(f'wrote {args.output} ({len(slots)} slots, {len(bindings)} bindings)')
+
+
+if __name__ == '__main__':
+    main()

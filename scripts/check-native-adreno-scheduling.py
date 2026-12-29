@@ -1,1 +1,34 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJFeGVyY2lzZSByaW5nIHBhY2tldHMsIHByZWVtcHRpb24gYW5kIHF1ZXVlIG9yZGVyaW5nIGFnYWluc3QgaG9zdCByZWdpc3RlciBwZWVycy4iIiIKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCBzdWJwcm9jZXNzCgpST09UID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0Ka2l0ID0gUk9PVCAvICdkcml2ZXJzL0FkcmVubzc0MCcKb3V0ID0gUk9PVCAvICdidWlsZC9hZHJlbm83NDAtc2NoZWR1bGluZycKaW5jID0gb3V0IC8gJ2luY2x1ZGUnCmZvciBuYW1lIGluIFsnSU9LaXQvSU9UeXBlcy5oJywgJ0lPS2l0L0lPUmV0dXJuLmgnLCAnSU9LaXQvSU9CdWZmZXJNZW1vcnlEZXNjcmlwdG9yLmgnLCAnSU9LaXQvSU9MaWIuaCcsICdrZXJuL3Rhc2suaCddOgogICAgZiA9IGluYyAvIG5hbWUKICAgIGYucGFyZW50Lm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKICAgIGYud3JpdGVfdGV4dCgnI2luY2x1ZGUgIlhudU1lbW9yeUZpeHR1cmUuaCJcbicpCmZsYWdzID0gWyctTzInLCAnLVdhbGwnLCAnLVdleHRyYScsICctV2Vycm9yJywgJy1mc2FuaXRpemU9YWRkcmVzcyx1bmRlZmluZWQnXQppbmNsdWRlcyA9IFthcmcgZm9yIHAgaW4gW2luYywga2l0IC8gJ3Rlc3RzJywga2l0LCBST09UIC8gJ2tpdHMvQXJtU21tdTRLJywgUk9PVCAvICdraXRzL0FkcmVub1BNNCddIGZvciBhcmcgaW4gWyctSScsIHBdXQpvYmplY3RzID0gW10KZm9yIG5hbWUgaW4gWydBcm1TbW11NEtDb250ZXh0JywgJ0FybVNtbXU0S1Byb2dyYW0nLCAnQXJtU21tdTRLTGl2ZScsICdBcm1TbW11NEtTdHJlYW1zJywgJ0FkcmVub1BNNCddOgogICAgZGlyZWN0b3J5ID0gJ0FkcmVub1BNNCcgaWYgbmFtZSA9PSAnQWRyZW5vUE00JyBlbHNlICdBcm1TbW11NEsnCiAgICBvYmogPSBvdXQgLyAobmFtZSArICcubycpCiAgICBzdWJwcm9jZXNzLnJ1bihbJ3hjcnVuJywgJ2NsYW5nJywgJy1zdGQ9YzExJywgKmZsYWdzLCAnLWMnLCBST09UIC8gJ2tpdHMnIC8gZGlyZWN0b3J5IC8gKG5hbWUgKyAnLmMnKSwgJy1vJywgb2JqXSwgY2hlY2s9VHJ1ZSkKICAgIG9iamVjdHMuYXBwZW5kKG9iaikKZm9yIHRlc3QsIHNvdXJjZXMsIGxpbmtlZCBpbiBbCiAgICAoJ3ByZWVtcHQnLCBbJ05hdGl2ZUFkcmVub1ByZWVtcHQnXSwgW10pLAogICAgKCdyaW5nJywgWydOYXRpdmVBZHJlbm9SaW5nJywgJ05hdGl2ZUFkcmVub1ByZWVtcHQnXSwgb2JqZWN0c1stMTpdKSwKICAgICgnc3VibWl0JywgWydOYXRpdmVBZHJlbm9NZW1vcnknLCAnTmF0aXZlQWRyZW5vU21tdU1lbW9yeScsICdOYXRpdmVBZHJlbm9WbScsICdOYXRpdmVBZHJlbm9SaW5nJywgJ05hdGl2ZUFkcmVub1ByZWVtcHQnLCAnTmF0aXZlQWRyZW5vU3VibWl0JywgJ3Rlc3RzL0hvc3RLZXJuZWxIb29rcyddLCBvYmplY3RzKSwKXToKICAgIGJpbmFyeSA9IG91dCAvICgndGVzdC0nICsgdGVzdCkKICAgIHN1YnByb2Nlc3MucnVuKFsneGNydW4nLCAnY2xhbmcrKycsICctc3RkPWMrKzIzJywgKmZsYWdzLCAqaW5jbHVkZXMsCiAgICAgICAgICAgICAgICAgICAgKihraXQgLyAobmFtZSArICcuY3BwJykgZm9yIG5hbWUgaW4gc291cmNlcyksIGtpdCAvICgndGVzdHMvdGVzdF8nICsgdGVzdCArICcuY3BwJyksICpsaW5rZWQsICctbycsIGJpbmFyeV0sIGNoZWNrPVRydWUpCiAgICByZXN1bHQgPSBzdWJwcm9jZXNzLnJ1bihbYmluYXJ5XSwgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgdGV4dD1UcnVlLCB0aW1lb3V0PTkwKQogICAgKG91dCAvICh0ZXN0ICsgJy5sb2cnKSkud3JpdGVfdGV4dChyZXN1bHQuc3Rkb3V0ICsgcmVzdWx0LnN0ZGVycikKICAgIHByaW50KHJlc3VsdC5zdGRvdXQsIGVuZD0nJykKICAgIGlmIHJlc3VsdC5yZXR1cm5jb2RlOgogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQocmVzdWx0LnN0ZGVyciBvciBmJ3t0ZXN0fSBmYWlsZWQ6IHtyZXN1bHQucmV0dXJuY29kZX0nKQo=
+#!/usr/bin/env python3
+"""Exercise ring packets, preemption and queue ordering against host register peers."""
+from pathlib import Path
+import subprocess
+
+ROOT = Path(__file__).resolve().parents[1]
+kit = ROOT / 'drivers/Adreno740'
+out = ROOT / 'build/adreno740-scheduling'
+inc = out / 'include'
+for name in ['IOKit/IOTypes.h', 'IOKit/IOReturn.h', 'IOKit/IOBufferMemoryDescriptor.h', 'IOKit/IOLib.h', 'kern/task.h']:
+    f = inc / name
+    f.parent.mkdir(parents=True, exist_ok=True)
+    f.write_text('#include "XnuMemoryFixture.h"\n')
+flags = ['-O2', '-Wall', '-Wextra', '-Werror', '-fsanitize=address,undefined']
+includes = [arg for p in [inc, kit / 'tests', kit, ROOT / 'kits/ArmSmmu4K', ROOT / 'kits/AdrenoPM4'] for arg in ['-I', p]]
+objects = []
+for name in ['ArmSmmu4KContext', 'ArmSmmu4KProgram', 'ArmSmmu4KLive', 'ArmSmmu4KStreams', 'AdrenoPM4']:
+    directory = 'AdrenoPM4' if name == 'AdrenoPM4' else 'ArmSmmu4K'
+    obj = out / (name + '.o')
+    subprocess.run(['xcrun', 'clang', '-std=c11', *flags, '-c', ROOT / 'kits' / directory / (name + '.c'), '-o', obj], check=True)
+    objects.append(obj)
+for test, sources, linked in [
+    ('preempt', ['NativeAdrenoPreempt'], []),
+    ('ring', ['NativeAdrenoRing', 'NativeAdrenoPreempt'], objects[-1:]),
+    ('submit', ['NativeAdrenoMemory', 'NativeAdrenoSmmuMemory', 'NativeAdrenoVm', 'NativeAdrenoRing', 'NativeAdrenoPreempt', 'NativeAdrenoSubmit', 'tests/HostKernelHooks'], objects),
+]:
+    binary = out / ('test-' + test)
+    subprocess.run(['xcrun', 'clang++', '-std=c++23', *flags, *includes,
+                    *(kit / (name + '.cpp') for name in sources), kit / ('tests/test_' + test + '.cpp'), *linked, '-o', binary], check=True)
+    result = subprocess.run([binary], capture_output=True, text=True, timeout=90)
+    (out / (test + '.log')).write_text(result.stdout + result.stderr)
+    print(result.stdout, end='')
+    if result.returncode:
+        raise SystemExit(result.stderr or f'{test} failed: {result.returncode}')

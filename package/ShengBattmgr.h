@@ -1,1 +1,183 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KLyogVGhlIGJhdHRlcnkgbWFuYWdlciB0aGUgYXVkaW8gRFNQIHJ1bnMgKFBNSUMgR0xJTkssIGNoYW5uZWwgIlBNSUNfUlRSX0FEU1BfQVBQUyIpOiBtZXNzYWdlcyBzdGFydCB3aXRoIGEgMTItYnl0ZSBoZWFkZXIgKG93bmVyLCB0eXBlLAogKiBvcGNvZGUpOyBhIHByb3BlcnR5IHJlYWQgaXMgYSByZXF1ZXN0IHtiYXR0ZXJ5IDAsIHByb3BlcnR5LCAwfSBhbnN3ZXJlZCBieSB7cHJvcGVydHksIHZhbHVlLCByZXN1bHR9OyB0aGUgRFNQIGFsc28gc2VuZHMgbm90aWZpY2F0aW9ucwogKiB3aGVuIHNvbWV0aGluZyBjaGFuZ2VkLiBUaGlzIGlzIHRoZSBtZXNzYWdlIGNvZGVjLCB0aGUgcmVmcmVzaCBjeWNsZSAob25lIHJlcXVlc3QgaW4gZmxpZ2h0LCB0aGUgbmV4dCBvbmUgb25seSB3aGVuIGl0IGlzIGFuc3dlcmVkCiAqIG9yIHRoZSBvd25lcidzIHRpbWVyIGdpdmVzIHVwIG9uIGl0KSBhbmQgdGhlIG1hcHBpbmcgdG8gd2hhdCBpT1MgcmVhZHMgZnJvbSBhIHBvd2VyIHNvdXJjZS4gTm8gSS9PLCBubyB3YWl0czogdGhlIG93bmVyIHNlbmRzIHRoZQogKiBieXRlcyBhbmQgZmVlZHMgYmFjayB3aGF0IGFycml2ZXMuIENoYXJnaW5nIGl0c2VsZiBzdGF5cyB3aXRoIHRoZSBEU1AgZmlybXdhcmU7IHNldHRpbmdzIHdyaXR0ZW4gaGVyZSBhcmUga2V5Ym9hcmQgYXR0YWNobWVudCBhbmQgdGhlIFVTQiBpbnB1dCBjdXJyZW50CiAqIGxpbWl0IG9uIGEgY29tcHV0ZXIncyBwb3J0LCB3aGljaCB0aGUgZmlybXdhcmUga2VlcHMgbG93IHVudGlsIHRoZSBob3N0IHNpZGUgYXNrcyBmb3IgbW9yZSAoYXMgYSBVU0IgZGV2aWNlIHN0YWNrIGRvZXMgb25jZSB0aGUKICogcG9ydCBjb25maWd1cmVkIGl0KS4gKi8KI2lmbmRlZiBTSEVOR19CQVRUTUdSX0gKI2RlZmluZSBTSEVOR19CQVRUTUdSX0gKI2luY2x1ZGUgPHN0ZGludC5oPgojaWZkZWYgX19jcGx1c3BsdXMKZXh0ZXJuICJDIiB7CiNlbmRpZgoKI2RlZmluZSBTSEVOR19CQVRUTUdSX09XTkVSIDMyNzc4dSAgLyogdGhlIGJhdHRlcnkgbWFuYWdlcjsgMzI3NzkgaXMgdGhlIFVTQi1DIHBvcnQgbWFuYWdlciBvbiB0aGUgc2FtZSBjaGFubmVsICovCiNkZWZpbmUgU0hFTkdfQkFUVE1HUl9UWVBFX1JFUVVFU1QgMXUKI2RlZmluZSBTSEVOR19CQVRUTUdSX1RZUEVfTk9USUZZIDJ1CiNkZWZpbmUgU0hFTkdfQkFUVE1HUl9PUF9SRVFVRVNUX05PVElGSUNBVElPTiAweDA0dQojZGVmaW5lIFNIRU5HX0JBVFRNR1JfT1BfTk9USUZJQ0FUSU9OIDB4MDd1CiNkZWZpbmUgU0hFTkdfQkFUVE1HUl9PUF9CQVRURVJZX0dFVCAweDMwdQojZGVmaW5lIFNIRU5HX0JBVFRNR1JfT1BfQkFUVEVSWV9TRVQgMHgzMXUKI2RlZmluZSBTSEVOR19CQVRUTUdSX09QX1VTQl9HRVQgMHgzMnUKI2RlZmluZSBTSEVOR19CQVRUTUdSX09QX1VTQl9TRVQgMHgzM3UKI2RlZmluZSBTSEVOR19CQVRUTUdSX09QX0JPQVJEX0dFVCAweDUwdSAgLyogdGhlIGJvYXJkJ3Mgb3duIHByb3BlcnRpZXMsIHNhbWUgcmVxdWVzdCBhbmQgYW5zd2VyIHNoYXBlOiBmdWVsIGdhdWdlcywgY2hhcmdlciBzdGF0ZSAqLwojZGVmaW5lIFNIRU5HX0JBVFRNR1JfT1BfQk9BUkRfU0VUIDB4NTF1CiNkZWZpbmUgU0hFTkdfQkFUVE1HUl9QUk9QX1RIRVJNQUxfTEVWRUwgMTB1CiNkZWZpbmUgU0hFTkdfQkFUVE1HUl9QUk9QX1RIRVJNQUxfTEVWRUxfTUFYIDExdQojZGVmaW5lIFNIRU5HX0JBVFRNR1JfUFJPUF9DSEFSR0VfQ1VSUkVOVCAxMnUKI2RlZmluZSBTSEVOR19CQVRUTUdSX0ZDQ19NSU5fVUEgMzAwMDAwdQojZGVmaW5lIFNIRU5HX0JBVFRNR1JfRkNDX0RFRkFVTFRfVUEgMjIwMDAwMDB1CiNkZWZpbmUgU0hFTkdfQkFUVE1HUl9USEVSTUFMX01BWF9ERUZBVUxUIDE1dQojZGVmaW5lIFNIRU5HX0JBVFRNR1JfSU5QVVRfU1VTUEVORCAweDJhdQojZGVmaW5lIFNIRU5HX0JBVFRNR1JfU01BUlRfQ0hHIDB4NzB1CiNkZWZpbmUgU0hFTkdfU01BUlRfQ0hHX05BVl9FTkFCTEUgMHgwM3UKI2RlZmluZSBTSEVOR19TTUFSVF9DSEdfTkFWX0RJU0FCTEUgMHgwMnUKI2RlZmluZSBTSEVOR19TTUFSVF9DSEdfR0xPQkFMX0VOQUJMRSAweDExdQojZGVmaW5lIFNIRU5HX1NNQVJUX0NIR19HTE9CQUxfRElTQUJMRSAweDEwdQojZGVmaW5lIFNIRU5HX0JBVFRNR1JfS0VZQk9BUkRfUExVR0lOIDB4ZTR1CiNkZWZpbmUgU0hFTkdfQkFUVE1HUl9SRVFVRVNUX0JZVEVTIDI0dQojZGVmaW5lIFNIRU5HX0JBVFRNR1JfRU5BQkxFX0JZVEVTIDI4dQojZGVmaW5lIFNIRU5HX0JBVFRNR1JfQ0hBUkdFX0xJTUlUX01JTiA2MHUKI2RlZmluZSBTSEVOR19CQVRUTUdSX0NIQVJHRV9MSU1JVF9NQVggOTV1CiNkZWZpbmUgU0hFTkdfQkFUVE1HUl9DSEFSR0VfTElNSVRfSFlTVCAydQojZGVmaW5lIFNIRU5HX0JBVFRNR1JfU1VTUEVORF9NQVhfVFJJRVMgM3UKI2RlZmluZSBTSEVOR19BQ19ERUJPVU5DRV9TVEVQX01TIDUwMHUKI2RlZmluZSBTSEVOR19BQ19ERUJPVU5DRV9NSU5fU1RFUF9NUyA0NTB1CiNkZWZpbmUgU0hFTkdfQUNfREVCT1VOQ0VfQ09ORklSTVMgMnUKCi8qIFRoZSBmaWVsZHMgb25lIHJlZnJlc2ggcmVhZHMsIGluIG9yZGVyIChhdCBtb3N0IDY0OiB2YWxpZCBoYXMgYSBiaXQgcGVyIGZpZWxkKS4gKi8KZW51bSB7CiAgICBCbVN0YXR1cywgQm1QcmVzZW50LCBCbUNhcGFjaXR5LCBCbVZvbHRhZ2UsIEJtQ3VycmVudCwgQm1UZW1wZXJhdHVyZSwgQm1DaGFyZ2UsIEJtVXNiT25saW5lLCBCbVVzYlR5cGUsIEJtVXNiVm9sdGFnZSwKICAgIEJtVXNiQ3VycmVudCwgQm1UaW1lVG9FbXB0eSwgQm1UaW1lVG9GdWxsLCBCbUdhdWdlMVJlbWFpbmluZywgQm1HYXVnZTFGdWxsLCBCbUdhdWdlMlJlbWFpbmluZywgQm1HYXVnZTJGdWxsLCBCbUZ1bGwsIEJtRGVzaWduLAogICAgQm1DeWNsZXMsCiAgICAvKiB0aGUgY2hhcmdlcidzIHN0YXRlOiBwb3J0IHR5cGUgYXMgY2hhcmdlciBkZXRlY3Rpb24gc2F3IGl0LCBpbnB1dCBjdXJyZW50IGxpbWl0IGFuZCB0aGUgbW9zdCB0aGUgcG9ydCBvZmZlcnMgKHVBKSwgY2hhcmdlIHR5cGUsCiAgICAgKiB0aGVybWFsIGxldmVsLCB0aGUgY2hhcmdlIGN1cnJlbnQgdGhlIGNoYXJnZXIgcnVucywgdGhlIGJvYXJkJ3MgdmlldyBvZiB0aGUgYWRhcHRlciAodHlwZSwgd2F0dHMsIFBEIGF1dGhlbnRpY2F0ZWQpLCBiYXR0ZXJ5CiAgICAgKiBhdXRoZW50aWNhdGlvbiBvZiBib3RoIGNlbGxzLCBpbnB1dCBzdXNwZW5kZWQsIGJhdHRlcnkgaGVhbHRoIGFuZCBzdGF0ZSBvZiBoZWFsdGggKi8KICAgIEJtVXNiQWRhcHRlciwgQm1Vc2JMaW1pdCwgQm1Vc2JNYXgsIEJtQ2hhcmdlVHlwZSwgQm1UaGVybWFsTGV2ZWwsIEJtQ2hhcmdlQ3VycmVudCwgQm1SZWFsVHlwZSwgQm1Qb3dlck1heCwgQm1QZFZlcmlmaWVkLAogICAgQm1BdXRoZW50aWMsIEJtU2xhdmVBdXRoZW50aWMsIEJtSW5wdXRTdXNwZW5kLCBCbVNtYXJ0Q2hnLCBCbUhlYWx0aCwgQm1Tb2gsIEJtVGhlcm1hbExldmVsTWF4LCBCbUZpZWxkcwp9OwoKdHlwZWRlZiBzdHJ1Y3QgewogICAgaW50MzJfdCB2YWx1ZVtCbUZpZWxkc107CiAgICB1aW50NjRfdCB2YWxpZDsgICAgICAgICAgICAgICAvKiBiaXQgcGVyIGZpZWxkIGluIHRoZSBsYXRlc3QgcmVmcmVzaCAqLwogICAgdWludDY0X3QgY2hhcmdlX2tub3duOyAgICAgICAgLyogbGFzdCBzdWNjZXNzZnVsIHN0YXR1cy9VU0Itb25saW5lIHJlYWRpbmdzIHN1cnZpdmUgdHJhbnNpZW50IGVycm9ycyAqLwogICAgdWludDhfdCBjdXJzb3IsIGluX2ZsaWdodCwgZW5hYmxlZCwgc2xvd19kdWU7CiAgICB1aW50MzJfdCBjeWNsZXNfZG9uZSwgcmVzcG9uc2VzLCBub3RpZmljYXRpb25zLCBlcnJvcnMsIHRpbWVvdXRzLCBpZ25vcmVkOwogICAgdWludDMyX3QgcmVmcmVzaF93YW50ZWQ7ICAgICAgLyogYSBub3RpZmljYXRpb24gYXNrZWQgZm9yIGEgbmV3IGN5Y2xlIHdoaWxlIG9uZSByYW4gKi8KICAgIGludCBsYXN0X3RpbWVvdXQ7ICAgICAgICAgICAgIC8qIHRoZSBmaWVsZCB0aGUgbGFzdCB0aW1lb3V0IHNraXBwZWQsIC0xIG5vbmUgKi8KICAgIC8qIHRoZSBpbnB1dCBjdXJyZW50IGxpbWl0IG9uIGEgY29tcHV0ZXIncyBwb3J0OiB3aGF0IGEgc3RhbmRhcmQgcG9ydCAoU0RQKSBnZXRzLCAwIHRvIGxlYXZlIHRoZSBmaXJtd2FyZSdzOyB0aGUgcG9ydCB0eXBlIHRoZQogICAgICogdHJpZXMgY291bnQgZm9yOyB0aGUgdmFsdWUgZHVlIHRvIGJlIHNlbnQsIHRoZSBvbmUgaW4gZmxpZ2h0LCB0cmllcyBmb3IgdGhpcyBwb3J0IHR5cGUsIHNldHMgdGhlIGZpcm13YXJlIHRvb2ssIHRoZSBsYXN0IHJlc3VsdAogICAgICogKHRoZSBmaXJtd2FyZSdzLCBvciAtNjAgdGltZWQgb3V0KSAqLwogICAgdWludDMyX3Qgc2RwX2xpbWl0X3VhOwogICAgaW50MzJfdCBsaW1pdF9wb3J0OwogICAgdWludDMyX3QgbGltaXRfZHVlLCBsaW1pdF9pbl9mbGlnaHQsIGxpbWl0X3RyaWVzLCBsaW1pdF9zZXRzOwogICAgaW50MzJfdCBsaW1pdF9yZXN1bHQ7CiAgICBpbnQ4X3Qga2V5Ym9hcmRfd2FudGVkLCBrZXlib2FyZF9hY2tlZCwga2V5Ym9hcmRfaW5fZmxpZ2h0OyAvKiAtMSB1bmtub3duL25vbmUsIDAgZGV0YWNoZWQsIDEgYXR0YWNoZWQgKi8KICAgIHVpbnQ4X3Qga2V5Ym9hcmRfdHJpZXM7CiAgICB1aW50MzJfdCBrZXlib2FyZF9zZXRzOwogICAgaW50MzJfdCBrZXlib2FyZF9yZXN1bHQ7CiAgICAvKiBPcHQtaW4gaGFyZHdhcmUgYnlwYXNzIGNoYXJnZSBsaW1pdCAoMCBkaXNhYmxlZC9kZWZhdWx0LCA2MC4uOTUgJSkgdmlhIE9QX0JPQVJEX1NFVCAweDcwIChYTV9QUk9QX1NNQVJUX0NIRykuICovCiAgICB1aW50OF90IGNoYXJnZV9saW1pdF9wY3Q7CiAgICB1aW50OF90IGNoYXJnZV9zdXNwZW5kZWRfYnlfdXM7ICAgLyogMSB3aGVuIHNtYXJ0X2NoZyBpcyBhY3RpdmUgYW5kIHJlYWQtYmFjayAhPSAwICovCiAgICB1aW50OF90IGNoYXJnZV9saW1pdF9mYXVsdGVkOwogICAgdWludDhfdCBzbWFydF9jaGdfbW9kZTsgICAgICAgICAgIC8qIDAgbm9uZSwgMSBuYXYgKDB4MDMvMHgwMiksIDIgZ2xvYmFsICgweDExLzB4MTApICovCiAgICB1aW50OF90IHNtYXJ0X2NoZ19hcHBsaWVkX3BjdDsKICAgIHVpbnQ4X3Qgc21hcnRfY2hnX2NsZWFyX3N0YWdlOyAgICAvKiAwIG5vbmUsIDEgc2VudCBtb2RlLWRpc2FibGUgKDB4MDIvMHgxMCksIDIgc2VudCAweDAwICovCiAgICBpbnQ4X3Qgc3VzcGVuZF93YW50ZWQsIHN1c3BlbmRfYWNrZWQsIHN1c3BlbmRfaW5fZmxpZ2h0OyAvKiAtMSBub25lL3Vua25vd24sIDAgZGlzYWJsZSwgMSBlbmFibGUgKi8KICAgIHVpbnQ4X3Qgc3VzcGVuZF90cmllcywgc3VzcGVuZF92ZXJpZnlfcGVuZGluZzsKICAgIHVpbnQzMl90IHN1c3BlbmRfaW5fZmxpZ2h0X3ZhbDsKICAgIHVpbnQzMl90IHN1c3BlbmRfc2V0czsKICAgIGludDMyX3Qgc3VzcGVuZF9yZXN1bHQ7CiAgICAvKiBDaGFyZ2luZyB0aGVybWFsIHRocm90dGxpbmcgd3JpdGVzIHZpYSBPUF9CQVRURVJZX1NFVCAoMHgzMSk6CiAgICAgKiAgIHByb3AgMTAgKEJBVFRfQ0hHX0NUUkxfTElNKTogMC4ubWF4X2xldmVsICgtMSB1bm1hbmFnZWQpCiAgICAgKiAgIHByb3AgMTIgKEJBVFRfQ09OU1RBTlRfQ1VSUkVOVCk6IDMwMDAwMC4uMjIwMDAwMDAgdUEgKDAgdW5tYW5hZ2VkKS4gKi8KICAgIGludDhfdCB0aGVybWFsX3dhbnRlZCwgdGhlcm1hbF9hY2tlZCwgdGhlcm1hbF9pbl9mbGlnaHQ7CiAgICB1aW50OF90IHRoZXJtYWxfdHJpZXM7CiAgICB1aW50MzJfdCB0aGVybWFsX3NldHM7CiAgICBpbnQzMl90IHRoZXJtYWxfcmVzdWx0OwogICAgdWludDMyX3QgZmNjX3dhbnRlZCwgZmNjX2Fja2VkLCBmY2NfaW5fZmxpZ2h0OwogICAgdWludDhfdCBmY2NfdHJpZXM7CiAgICB1aW50MzJfdCBmY2Nfc2V0czsKICAgIGludDMyX3QgZmNjX3Jlc3VsdDsKfSBTaGVuZ0JhdHRtZ3I7CgovKiBXaGF0IGEgcG93ZXIgc291cmNlIHNob3dzLiBUZW1wZXJhdHVyZXMgYXJlIGh1bmRyZWR0aHMgb2YgYSBkZWdyZWUgQ2Vsc2l1cywgYXMgdGhlIGZpcm13YXJlIHJlcG9ydHMgdGhlbS4gVGhlIGNoYXJnZSBjb21lcyBmcm9tIHRoZQogKiBib2FyZCdzIHR3byBmdWVsIGdhdWdlcyAocmVtYWluaW5nIG92ZXIgZnVsbCwgYm90aCBzdW1tZWQpIHdoZW4gdGhleSBhbnN3ZXIsIGVsc2UgZnJvbSB0aGUgYmF0dGVyeSdzIGNhcGFjaXR5IHByb3BlcnR5OyB0aGUgYm9hcmQKICogcmVwb3J0cyB0aGUgY3VycmVudCB3aXRoIGRpc2NoYXJnZSBwb3NpdGl2ZSwgdGhlIHBvd2VyIHNvdXJjZSB3aXRoIGNoYXJnZSBwb3NpdGl2ZS4gKi8KdHlwZWRlZiBzdHJ1Y3QgewogICAgaW50IHByZXNlbnQsIGV4dGVybmFsLCBjaGFyZ2luZywgY2hhcmdlX2luaGliaXRlZCwgZnVsbHlfY2hhcmdlZCwgd2FybiwgY3JpdGljYWw7CiAgICBpbnQgcGVyY2VudDsgICAgICAgICAgICAgICAgICAvKiAwLi4xMDAgKi8KICAgIGludCBjaGFyZ2Vfa25vd247ICAgICAgICAgICAgIC8qIHBlcmNlbnQgY29tZXMgZnJvbSBhIHJlYWRpbmcsIG5vdCBhIGRlZmF1bHQgKi8KICAgIGludCBleHRlcm5hbF9rbm93biwgc3RhdHVzX2tub3duOyAvKiB1bmtub3duIGNoYXJnZXIgc3RhdGUgbXVzdCBub3QgcHVibGlzaCBhIGRpc2Nvbm5lY3QgKi8KICAgIGludCB2b2x0YWdlX212LCBjdXJyZW50X21hOyAgIC8qIGN1cnJlbnQ6IHBvc2l0aXZlIHdoaWxlIHRoZSBiYXR0ZXJ5IHRha2VzIGNoYXJnZSAqLwogICAgaW50IHRlbXBlcmF0dXJlLCB0ZW1wZXJhdHVyZV92YWxpZDsgIC8qIHZhbGlkOiBhIHJlYWRpbmcgaW4gdGhlIHJhbmdlIGEgYmF0dGVyeSBjYW4gaGF2ZSAqLwogICAgaW50IHJhd19tYWgsIGZ1bGxfbWFoLCBkZXNpZ25fbWFoLCBjeWNsZXM7CiAgICBpbnQgdGltZV90b19lbXB0eV9taW4sIHRpbWVfdG9fZnVsbF9taW47ICAvKiAtMSB1bmtub3duICovCiAgICB1aW50MzJfdCBhZGFwdGVyX2ZhbWlseTsgICAgICAvKiBrSU9QU0ZhbWlseUNvZGUgdmFsdWUsIDAgd2hlbiBubyBhZGFwdGVyICovCiAgICBpbnQgYWRhcHRlcl9tdiwgYWRhcHRlcl9tYSwgYWRhcHRlcl93YXR0czsKICAgIGludCBoZWFsdGgsIGhlYWx0aF92YWxpZDsgICAgIC8qIFBPV0VSX1NVUFBMWV9IRUFMVEhfKiAoMSBHb29kKSwgMCB1bmtub3duICovCiAgICBpbnQgc29oOyAgICAgICAgICAgICAgICAgICAgICAvKiBzdGF0ZSBvZiBoZWFsdGggMS4uMTAwIGZyb20gQm1Tb2gsIDAgdW5rbm93biAqLwogICAgaW50IG1heF9jYXBhY2l0eV9wZXJjZW50OyAgICAgLyogMS4uMTAwIChCbVNvaCwgZWxzZSBmdWxsX21haCoxMDAvZGVzaWduX21haCksIDAgdW5rbm93biAqLwogICAgaW50IGhlYWx0aF9nb29kOyAgICAgICAgICAgICAgLyogMSA9PiAiR29vZCIsIDAgPT4gIkNoZWNrIEJhdHRlcnkiICovCn0gU2hlbmdCYXR0ZXJ5U25hcHNob3Q7CgovKiBEZWJvdW5jZXMgdHJhbnNpZW50IDEgLT4gMCBBQyBkcm9wcyAoZS5nLiBNaVBQUyAvIFVTQi1DIFBEIGNvbnRyYWN0IHJlbmVnb3RpYXRpb24pLiAwIC0+IDEgYW5kIGV4cGxpY2l0IFVDU0kgZGlzY29ubmVjdHMgdGFrZQogKiBlZmZlY3QgaW1tZWRpYXRlbHk7IHVuY29uZmlybWVkIDEgLT4gMCBob2xkcyBlZmZlY3RpdmU9MSB1bnRpbCBTSEVOR19BQ19ERUJPVU5DRV9DT05GSVJNUyBzcGFjZWQgY29uZmlybWF0aW9ucyBhcnJpdmUuICovCnR5cGVkZWYgc3RydWN0IHsKICAgIGludDhfdCBlZmZlY3RpdmU7ICAgICAgICAvKiAtMSB1bmtub3duLCAwIGJhdHRlcnksIDEgQUMgKi8KICAgIHVpbnQ4X3QgY29uZmlybXM7ICAgICAgICAvKiBzcGFjZWQgMS0+MCBjb25maXJtYXRpb25zIGNvbGxlY3RlZCAqLwogICAgdWludDhfdCBkcm9wX3BlbmRpbmc7ICAgIC8qIDEgd2hpbGUgaG9sZGluZyBlZmZlY3RpdmU9MSBhd2FpdGluZyBjb25maXJtYXRpb24gKi8KICAgIHVpbnQ2NF90IGRyb3Bfc3RhcnRfbXM7CiAgICB1aW50NjRfdCBsYXN0X2NvbmZpcm1fbXM7Cn0gU2hlbmdBY0RlYm91bmNlOwoKZW51bSB7Qm1BY0RlYm91bmNlU3RhYmxlID0gMCwgQm1BY0RlYm91bmNlUGVuZGluZyA9IDF9OwplbnVtIHtCbUlnbm9yZWQgPSAwLCBCbUFuc3dlciA9IDEsIEJtQ3ljbGVEb25lID0gMiwgQm1Ob3RpZmllZCA9IDMsIEJtRW5hYmxlZCA9IDR9OwoKdm9pZCBzaGVuZ19iYXR0bWdyX2luaXQoU2hlbmdCYXR0bWdyICpiKTsKLyogUXVldWUgdGhlIGxhdGVzdCBjb3ZlciBzdGF0ZS4gQ2FsbHMgYXJlIHNlcmlhbGl6ZWQgYnkgdGhlIGJhdHRlcnkgd29yayBsb29wLiAqLwp2b2lkIHNoZW5nX2JhdHRtZ3Jfa2V5Ym9hcmQoU2hlbmdCYXR0bWdyICpiLCBpbnQgYXR0YWNoZWQpOwovKiBDb25maWd1cmUgb3B0LWluIGhhcmR3YXJlIGJ5cGFzcyBjaGFyZ2UgbGltaXQ6IDAgZGlzYWJsZXMgKHR3by1zdGFnZSBjbGVhciBvbiAweDcwKTsgNjAuLjk1IGVuYWJsZXMuICovCnZvaWQgc2hlbmdfYmF0dG1ncl9zZXRfY2hhcmdlX2xpbWl0KFNoZW5nQmF0dG1nciAqYiwgdWludDMyX3QgbGltaXRfcGN0KTsKLyogTWF4aW11bSB0aGVybWFsIGxldmVsIHJlcG9ydGVkIGJ5IEFEU1AgKHByb3AgMTEpLCBvciBTSEVOR19CQVRUTUdSX1RIRVJNQUxfTUFYX0RFRkFVTFQgKDE1KSB3aGVuIHVua25vd24uICovCnVpbnQzMl90IHNoZW5nX2JhdHRtZ3JfdGhlcm1hbF9sZXZlbF9tYXgoY29uc3QgU2hlbmdCYXR0bWdyICpiKTsKLyogUXVldWUgQURTUCBCQVRUX0NIR19DVFJMX0xJTSAocHJvcCAxMCk6IDwgMCB1bm1hbmFnZWQsIDAuLm1heF9sZXZlbCBhY3RpdmUuICovCnZvaWQgc2hlbmdfYmF0dG1ncl9zZXRfdGhlcm1hbF9sZXZlbChTaGVuZ0JhdHRtZ3IgKmIsIGludCBsZXZlbCk7Ci8qIFF1ZXVlIEFEU1AgQkFUVF9DT05TVEFOVF9DVVJSRU5UIChwcm9wIDEyKTogMCB1bm1hbmFnZWQsIGVsc2UgY2xhbXBlZCB0byAzMDAwMDAuLjIyMDAwMDAwIHVBLiAqLwp2b2lkIHNoZW5nX2JhdHRtZ3Jfc2V0X2ZjY191YShTaGVuZ0JhdHRtZ3IgKmIsIHVpbnQzMl90IGZjY191YSk7Ci8qIE5vbi16ZXJvIHdoaWxlIGFueSByZXF1ZXN0IChyZWFkIG9yIHdyaXRlKSBpcyBhd2FpdGluZyBhbiBBRFNQIHJlcGx5LiAqLwppbnQgc2hlbmdfYmF0dG1ncl9idXN5KGNvbnN0IFNoZW5nQmF0dG1nciAqYik7Ci8qIFRoZSBub3RpZmljYXRpb24gZW5hYmxlIHJlcXVlc3QgKHNlbnQgb25jZSB0aGUgY2hhbm5lbCBpcyB1cCkuICovCnVpbnQzMl90IHNoZW5nX2JhdHRtZ3JfZW5hYmxlX3JlcXVlc3QodWludDhfdCBvdXRbU0hFTkdfQkFUVE1HUl9FTkFCTEVfQllURVNdKTsKLyogU3RhcnRzIGEgcmVmcmVzaCBjeWNsZSAobm8gZWZmZWN0IHdoaWxlIG9uZSBydW5zOiBpdCBpcyByZW1lbWJlcmVkIGFuZCBydW5zIGFmdGVyKS4gc2xvdzogYWxzbyB0aGUgZmllbGRzIHRoYXQgaGFyZGx5IGNoYW5nZS4gKi8Kdm9pZCBzaGVuZ19iYXR0bWdyX3JlZnJlc2goU2hlbmdCYXR0bWdyICpiLCBpbnQgc2xvdyk7Ci8qIFRoZSBuZXh0IHJlcXVlc3Q6IHRoZSBsYXRlc3Qga2V5Ym9hcmQgc3RhdGUsIGNoYXJnZS1saW1pdCBzdXNwZW5kIHdyaXRlLCBhIGR1ZSBpbnB1dCBjdXJyZW50IGxpbWl0LCBvciB0aGUgcnVubmluZyBjeWNsZSdzIG5leHQKICogZmllbGQ7IDAgd2hlbiBub3RoaW5nIGlzIHRvIGJlIHNlbnQgbm93IChvbmUgaW4gZmxpZ2h0LCBvciBub3RoaW5nIGR1ZSkuICovCnVpbnQzMl90IHNoZW5nX2JhdHRtZ3JfbmV4dChTaGVuZ0JhdHRtZ3IgKmIsIHVpbnQ4X3Qgb3V0W1NIRU5HX0JBVFRNR1JfUkVRVUVTVF9CWVRFU10pOwovKiBUaGUgb3duZXIncyByZXF1ZXN0IHRpbWVyIHJhbiBvdXQ6IHRoZSBmaWVsZCBpcyBza2lwcGVkIChhIGxpbWl0IHNldCBjb3VudHMgYXMgdHJpZWQpLiAqLwp2b2lkIHNoZW5nX2JhdHRtZ3JfdGltZW91dChTaGVuZ0JhdHRtZ3IgKmIpOwovKiBBIG1lc3NhZ2UgZnJvbSB0aGUgY2hhbm5lbDsgcmV0dXJucyBvbmUgb2YgdGhlIEJtKiByZXN1bHRzLiAqLwppbnQgc2hlbmdfYmF0dG1ncl9yZWNlaXZlKFNoZW5nQmF0dG1nciAqYiwgY29uc3QgdWludDhfdCAqZGF0YSwgdWludDMyX3QgbGVuZ3RoKTsKLyogVGhlIHBvd2VyIHNvdXJjZSB2YWx1ZXMgZnJvbSB0aGUgZmllbGRzIHJlYWQgc28gZmFyLiAqLwp2b2lkIHNoZW5nX2JhdHRtZ3Jfc25hcHNob3QoY29uc3QgU2hlbmdCYXR0bWdyICpiLCBTaGVuZ0JhdHRlcnlTbmFwc2hvdCAqcyk7Cgp2b2lkIHNoZW5nX2JhdHRtZ3JfYWNfZGVib3VuY2VfaW5pdChTaGVuZ0FjRGVib3VuY2UgKmQpOwppbnQgc2hlbmdfYmF0dG1ncl9hY19kZWJvdW5jZShTaGVuZ0FjRGVib3VuY2UgKmQsIGludCBleHRlcm5hbF9rbm93biwgaW50IHJhd19leHRlcm5hbCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaW50IHVjc2lfZGlzY29ubmVjdGVkLCB1aW50NjRfdCBub3dfbXMsIGludCAqZWZmZWN0aXZlX291dCk7CgovKiBQbHVnZ2luZyBvciB1bnBsdWdnaW5nIGV4dGVybmFsIHBvd2VyIGNvdW50cyBhcyBhIHVzZXIgYWN0aW9uLCBhcyBhbiBpUGFkIGxpZ2h0cyBpdHMgc2NyZWVuOiB0aGUgb3duZXIgdGhlbiBhc2tzIHRoZSBwb3dlcgogKiBtYW5hZ2VyIGZvciB1c2VyIGFjdGl2aXR5IChyZXF1ZXN0VXNlckFjdGl2ZSwgYXMgdGhlIHBvd2VyIGtleSBkb2VzKSwgbWVhbnQgdG8gd2FrZSB0aGUgZGlzcGxheSBhbmQgcmVzdGFydCB0aGUgaWRsZSBjb3VudC4KICogbGFzdF9leHRlcm5hbCBpcyAtMSB1bnRpbCBhIGZpcnN0IHJlYWRpbmc7IGFuIHVua25vd24gcmVhZGluZyBpcyBub3QgY29tcGFyZWQuICovCmVudW0ge0JtUG93ZXJTYW1lID0gMCwgQm1Qb3dlckNvbm5lY3RlZCA9IDEsIEJtUG93ZXJEaXNjb25uZWN0ZWQgPSAyfTsKaW50IHNoZW5nX2JhdHRtZ3JfcG93ZXJfY2hhbmdlKGludCAqbGFzdF9leHRlcm5hbCwgaW50IGV4dGVybmFsX2tub3duLCBpbnQgZXh0ZXJuYWwpOwovKiBSZXR1cm5zIDEgd2hlbiBJT1BNcm9vdERvbWFpbiBtdXN0IGJlIG5vdGlmaWVkIG9mIHRoZSBjb25maXJtZWQgQUMgc3RhdGUgKGluY2x1ZGluZyBmaXJzdCBib290IHJlYWRpbmcgb24gYmF0dGVyeSkuICovCmludCBzaGVuZ19iYXR0bWdyX3Jvb3RfYWNfc3luYyhpbnQgKnJvb3RfYWNfc2VudCwgaW50IGV4dGVybmFsX2tub3duLCBpbnQgZXh0ZXJuYWwsIGludCBoYXNfcm9vdCk7Ci8qIFJldHVybnMgMSB3aGVuIGEgcG93ZXItY2hhbmdlIGVkZ2Ugc2hvdWxkIHJlcXVlc3QgdXNlciBhY3Rpdml0eSAoaG9ub3JzIFdha2VPbkFDQ2hhbmdlIHdoaWxlIHBhbmVsIGlzIG9mZikuICovCmludCBzaGVuZ19iYXR0bWdyX3Nob3VsZF9yZXF1ZXN0X3VzZXJfYWN0aXZlKGludCBwb3dlcl9jaGFuZ2UsIGludCB3YWtlX29uX2FjLCBpbnQgcGFuZWxfb2ZmKTsKCiNpZmRlZiBfX2NwbHVzcGx1cwp9CiNlbmRpZgojZW5kaWYK
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+/* The battery manager the audio DSP runs (PMIC GLINK, channel "PMIC_RTR_ADSP_APPS"): messages start with a 12-byte header (owner, type,
+ * opcode); a property read is a request {battery 0, property, 0} answered by {property, value, result}; the DSP also sends notifications
+ * when something changed. This is the message codec, the refresh cycle (one request in flight, the next one only when it is answered
+ * or the owner's timer gives up on it) and the mapping to what iOS reads from a power source. No I/O, no waits: the owner sends the
+ * bytes and feeds back what arrives. Charging itself stays with the DSP firmware; settings written here are keyboard attachment and the USB input current
+ * limit on a computer's port, which the firmware keeps low until the host side asks for more (as a USB device stack does once the
+ * port configured it). */
+#ifndef SHENG_BATTMGR_H
+#define SHENG_BATTMGR_H
+#include <stdint.h>
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+#define SHENG_BATTMGR_OWNER 32778u  /* the battery manager; 32779 is the USB-C port manager on the same channel */
+#define SHENG_BATTMGR_TYPE_REQUEST 1u
+#define SHENG_BATTMGR_TYPE_NOTIFY 2u
+#define SHENG_BATTMGR_OP_REQUEST_NOTIFICATION 0x04u
+#define SHENG_BATTMGR_OP_NOTIFICATION 0x07u
+#define SHENG_BATTMGR_OP_BATTERY_GET 0x30u
+#define SHENG_BATTMGR_OP_BATTERY_SET 0x31u
+#define SHENG_BATTMGR_OP_USB_GET 0x32u
+#define SHENG_BATTMGR_OP_USB_SET 0x33u
+#define SHENG_BATTMGR_OP_BOARD_GET 0x50u  /* the board's own properties, same request and answer shape: fuel gauges, charger state */
+#define SHENG_BATTMGR_OP_BOARD_SET 0x51u
+#define SHENG_BATTMGR_PROP_THERMAL_LEVEL 10u
+#define SHENG_BATTMGR_PROP_THERMAL_LEVEL_MAX 11u
+#define SHENG_BATTMGR_PROP_CHARGE_CURRENT 12u
+#define SHENG_BATTMGR_FCC_MIN_UA 300000u
+#define SHENG_BATTMGR_FCC_DEFAULT_UA 22000000u
+#define SHENG_BATTMGR_THERMAL_MAX_DEFAULT 15u
+#define SHENG_BATTMGR_INPUT_SUSPEND 0x2au
+#define SHENG_BATTMGR_SMART_CHG 0x70u
+#define SHENG_SMART_CHG_NAV_ENABLE 0x03u
+#define SHENG_SMART_CHG_NAV_DISABLE 0x02u
+#define SHENG_SMART_CHG_GLOBAL_ENABLE 0x11u
+#define SHENG_SMART_CHG_GLOBAL_DISABLE 0x10u
+#define SHENG_BATTMGR_KEYBOARD_PLUGIN 0xe4u
+#define SHENG_BATTMGR_REQUEST_BYTES 24u
+#define SHENG_BATTMGR_ENABLE_BYTES 28u
+#define SHENG_BATTMGR_CHARGE_LIMIT_MIN 60u
+#define SHENG_BATTMGR_CHARGE_LIMIT_MAX 95u
+#define SHENG_BATTMGR_CHARGE_LIMIT_HYST 2u
+#define SHENG_BATTMGR_SUSPEND_MAX_TRIES 3u
+#define SHENG_AC_DEBOUNCE_STEP_MS 500u
+#define SHENG_AC_DEBOUNCE_MIN_STEP_MS 450u
+#define SHENG_AC_DEBOUNCE_CONFIRMS 2u
+
+/* The fields one refresh reads, in order (at most 64: valid has a bit per field). */
+enum {
+    BmStatus, BmPresent, BmCapacity, BmVoltage, BmCurrent, BmTemperature, BmCharge, BmUsbOnline, BmUsbType, BmUsbVoltage,
+    BmUsbCurrent, BmTimeToEmpty, BmTimeToFull, BmGauge1Remaining, BmGauge1Full, BmGauge2Remaining, BmGauge2Full, BmFull, BmDesign,
+    BmCycles,
+    /* the charger's state: port type as charger detection saw it, input current limit and the most the port offers (uA), charge type,
+     * thermal level, the charge current the charger runs, the board's view of the adapter (type, watts, PD authenticated), battery
+     * authentication of both cells, input suspended, battery health and state of health */
+    BmUsbAdapter, BmUsbLimit, BmUsbMax, BmChargeType, BmThermalLevel, BmChargeCurrent, BmRealType, BmPowerMax, BmPdVerified,
+    BmAuthentic, BmSlaveAuthentic, BmInputSuspend, BmSmartChg, BmHealth, BmSoh, BmThermalLevelMax, BmFields
+};
+
+typedef struct {
+    int32_t value[BmFields];
+    uint64_t valid;               /* bit per field in the latest refresh */
+    uint64_t charge_known;        /* last successful status/USB-online readings survive transient errors */
+    uint8_t cursor, in_flight, enabled, slow_due;
+    uint32_t cycles_done, responses, notifications, errors, timeouts, ignored;
+    uint32_t refresh_wanted;      /* a notification asked for a new cycle while one ran */
+    int last_timeout;             /* the field the last timeout skipped, -1 none */
+    /* the input current limit on a computer's port: what a standard port (SDP) gets, 0 to leave the firmware's; the port type the
+     * tries count for; the value due to be sent, the one in flight, tries for this port type, sets the firmware took, the last result
+     * (the firmware's, or -60 timed out) */
+    uint32_t sdp_limit_ua;
+    int32_t limit_port;
+    uint32_t limit_due, limit_in_flight, limit_tries, limit_sets;
+    int32_t limit_result;
+    int8_t keyboard_wanted, keyboard_acked, keyboard_in_flight; /* -1 unknown/none, 0 detached, 1 attached */
+    uint8_t keyboard_tries;
+    uint32_t keyboard_sets;
+    int32_t keyboard_result;
+    /* Opt-in hardware bypass charge limit (0 disabled/default, 60..95 %) via OP_BOARD_SET 0x70 (XM_PROP_SMART_CHG). */
+    uint8_t charge_limit_pct;
+    uint8_t charge_suspended_by_us;   /* 1 when smart_chg is active and read-back != 0 */
+    uint8_t charge_limit_faulted;
+    uint8_t smart_chg_mode;           /* 0 none, 1 nav (0x03/0x02), 2 global (0x11/0x10) */
+    uint8_t smart_chg_applied_pct;
+    uint8_t smart_chg_clear_stage;    /* 0 none, 1 sent mode-disable (0x02/0x10), 2 sent 0x00 */
+    int8_t suspend_wanted, suspend_acked, suspend_in_flight; /* -1 none/unknown, 0 disable, 1 enable */
+    uint8_t suspend_tries, suspend_verify_pending;
+    uint32_t suspend_in_flight_val;
+    uint32_t suspend_sets;
+    int32_t suspend_result;
+    /* Charging thermal throttling writes via OP_BATTERY_SET (0x31):
+     *   prop 10 (BATT_CHG_CTRL_LIM): 0..max_level (-1 unmanaged)
+     *   prop 12 (BATT_CONSTANT_CURRENT): 300000..22000000 uA (0 unmanaged). */
+    int8_t thermal_wanted, thermal_acked, thermal_in_flight;
+    uint8_t thermal_tries;
+    uint32_t thermal_sets;
+    int32_t thermal_result;
+    uint32_t fcc_wanted, fcc_acked, fcc_in_flight;
+    uint8_t fcc_tries;
+    uint32_t fcc_sets;
+    int32_t fcc_result;
+} ShengBattmgr;
+
+/* What a power source shows. Temperatures are hundredths of a degree Celsius, as the firmware reports them. The charge comes from the
+ * board's two fuel gauges (remaining over full, both summed) when they answer, else from the battery's capacity property; the board
+ * reports the current with discharge positive, the power source with charge positive. */
+typedef struct {
+    int present, external, charging, charge_inhibited, fully_charged, warn, critical;
+    int percent;                  /* 0..100 */
+    int charge_known;             /* percent comes from a reading, not a default */
+    int external_known, status_known; /* unknown charger state must not publish a disconnect */
+    int voltage_mv, current_ma;   /* current: positive while the battery takes charge */
+    int temperature, temperature_valid;  /* valid: a reading in the range a battery can have */
+    int raw_mah, full_mah, design_mah, cycles;
+    int time_to_empty_min, time_to_full_min;  /* -1 unknown */
+    uint32_t adapter_family;      /* kIOPSFamilyCode value, 0 when no adapter */
+    int adapter_mv, adapter_ma, adapter_watts;
+    int health, health_valid;     /* POWER_SUPPLY_HEALTH_* (1 Good), 0 unknown */
+    int soh;                      /* state of health 1..100 from BmSoh, 0 unknown */
+    int max_capacity_percent;     /* 1..100 (BmSoh, else full_mah*100/design_mah), 0 unknown */
+    int health_good;              /* 1 => "Good", 0 => "Check Battery" */
+} ShengBatterySnapshot;
+
+/* Debounces transient 1 -> 0 AC drops (e.g. MiPPS / USB-C PD contract renegotiation). 0 -> 1 and explicit UCSI disconnects take
+ * effect immediately; unconfirmed 1 -> 0 holds effective=1 until SHENG_AC_DEBOUNCE_CONFIRMS spaced confirmations arrive. */
+typedef struct {
+    int8_t effective;        /* -1 unknown, 0 battery, 1 AC */
+    uint8_t confirms;        /* spaced 1->0 confirmations collected */
+    uint8_t drop_pending;    /* 1 while holding effective=1 awaiting confirmation */
+    uint64_t drop_start_ms;
+    uint64_t last_confirm_ms;
+} ShengAcDebounce;
+
+enum {BmAcDebounceStable = 0, BmAcDebouncePending = 1};
+enum {BmIgnored = 0, BmAnswer = 1, BmCycleDone = 2, BmNotified = 3, BmEnabled = 4};
+
+void sheng_battmgr_init(ShengBattmgr *b);
+/* Queue the latest cover state. Calls are serialized by the battery work loop. */
+void sheng_battmgr_keyboard(ShengBattmgr *b, int attached);
+/* Configure opt-in hardware bypass charge limit: 0 disables (two-stage clear on 0x70); 60..95 enables. */
+void sheng_battmgr_set_charge_limit(ShengBattmgr *b, uint32_t limit_pct);
+/* Maximum thermal level reported by ADSP (prop 11), or SHENG_BATTMGR_THERMAL_MAX_DEFAULT (15) when unknown. */
+uint32_t sheng_battmgr_thermal_level_max(const ShengBattmgr *b);
+/* Queue ADSP BATT_CHG_CTRL_LIM (prop 10): < 0 unmanaged, 0..max_level active. */
+void sheng_battmgr_set_thermal_level(ShengBattmgr *b, int level);
+/* Queue ADSP BATT_CONSTANT_CURRENT (prop 12): 0 unmanaged, else clamped to 300000..22000000 uA. */
+void sheng_battmgr_set_fcc_ua(ShengBattmgr *b, uint32_t fcc_ua);
+/* Non-zero while any request (read or write) is awaiting an ADSP reply. */
+int sheng_battmgr_busy(const ShengBattmgr *b);
+/* The notification enable request (sent once the channel is up). */
+uint32_t sheng_battmgr_enable_request(uint8_t out[SHENG_BATTMGR_ENABLE_BYTES]);
+/* Starts a refresh cycle (no effect while one runs: it is remembered and runs after). slow: also the fields that hardly change. */
+void sheng_battmgr_refresh(ShengBattmgr *b, int slow);
+/* The next request: the latest keyboard state, charge-limit suspend write, a due input current limit, or the running cycle's next
+ * field; 0 when nothing is to be sent now (one in flight, or nothing due). */
+uint32_t sheng_battmgr_next(ShengBattmgr *b, uint8_t out[SHENG_BATTMGR_REQUEST_BYTES]);
+/* The owner's request timer ran out: the field is skipped (a limit set counts as tried). */
+void sheng_battmgr_timeout(ShengBattmgr *b);
+/* A message from the channel; returns one of the Bm* results. */
+int sheng_battmgr_receive(ShengBattmgr *b, const uint8_t *data, uint32_t length);
+/* The power source values from the fields read so far. */
+void sheng_battmgr_snapshot(const ShengBattmgr *b, ShengBatterySnapshot *s);
+
+void sheng_battmgr_ac_debounce_init(ShengAcDebounce *d);
+int sheng_battmgr_ac_debounce(ShengAcDebounce *d, int external_known, int raw_external,
+                              int ucsi_disconnected, uint64_t now_ms, int *effective_out);
+
+/* Plugging or unplugging external power counts as a user action, as an iPad lights its screen: the owner then asks the power
+ * manager for user activity (requestUserActive, as the power key does), meant to wake the display and restart the idle count.
+ * last_external is -1 until a first reading; an unknown reading is not compared. */
+enum {BmPowerSame = 0, BmPowerConnected = 1, BmPowerDisconnected = 2};
+int sheng_battmgr_power_change(int *last_external, int external_known, int external);
+/* Returns 1 when IOPMrootDomain must be notified of the confirmed AC state (including first boot reading on battery). */
+int sheng_battmgr_root_ac_sync(int *root_ac_sent, int external_known, int external, int has_root);
+/* Returns 1 when a power-change edge should request user activity (honors WakeOnACChange while panel is off). */
+int sheng_battmgr_should_request_user_active(int power_change, int wake_on_ac, int panel_off);
+
+#ifdef __cplusplus
+}
+#endif
+#endif

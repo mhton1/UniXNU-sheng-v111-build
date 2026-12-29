@@ -1,1 +1,63 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJFeGVyY2lzZSB0aGUgcGF0Y2hlZCBYTlUgZXZlbnQgYWxsb2NhdGlvbi9jb3B5IHBhdGggd2l0aCBleHBsaWNpdCBtYnVmIG1vY2tzLiIiIgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKaW1wb3J0IGhhc2hsaWIsanNvbixzdWJwcm9jZXNzLHRlbXBmaWxlCnJvb3Q9UGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0Kc291cmNlPXJvb3QvJy4uL1VuaVhOVS9vdXQvc2hlbmcvaXBhZG9zLTI3LjAuMS0yNEE0NDYvc2hlbmdfaXBhZG9zMjcvdHJlZS8uY2FjaGUveG51LXdvcmsvYnNkL2tlcm4va2Vybl9ldmVudC5jJwpzPXNvdXJjZS5yZWFkX3RleHQoKQppZiAnaVBhZE9TIDI3IGFzc29jaWF0aW9uIGV2ZW50cyBjYXJyeScgbm90IGluIHM6CiAgICB3aXRoIHRlbXBmaWxlLlRlbXBvcmFyeURpcmVjdG9yeSgpIGFzIHRlbXBvcmFyeToKICAgICAgICBzdGFnZWQ9UGF0aCh0ZW1wb3JhcnkpLydic2Qva2Vybi9rZXJuX2V2ZW50LmMnO3N0YWdlZC5wYXJlbnQubWtkaXIocGFyZW50cz1UcnVlKTtzdGFnZWQud3JpdGVfdGV4dChzKQogICAgICAgIHN1YnByb2Nlc3MucnVuKFsncGF0Y2gnLCctcDEnLCctZCcsdGVtcG9yYXJ5XSxpbnB1dD0ocm9vdC8ncGF0Y2hlcy94bnUtMTIzNzcvc2hlbmctd2lmaS1hc3NvY2lhdGlvbi1ldmVudC5wYXRjaCcpLnJlYWRfdGV4dCgpLHRleHQ9VHJ1ZSxjYXB0dXJlX291dHB1dD1UcnVlLGNoZWNrPVRydWUpCiAgICAgICAgcz1zdGFnZWQucmVhZF90ZXh0KCkKYm9keT1zLnNwbGl0KCdcdHVfaW50MzJfdCBtYXhpbXVtID0nLDEpWzFdLnNwbGl0KCdcblx0bGNrX3J3X2xvY2tfc2hhcmVkKCZrZXZfcndsb2NrKTsnLDEpWzBdCm91dD1yb290LydidWlsZC93aWZpLWV2ZW50JztvdXQubWtkaXIoZXhpc3Rfb2s9VHJ1ZSkKcHJlZml4PXInJycKI2luY2x1ZGUgPGFzc2VydC5oPgojaW5jbHVkZSA8c3RkaW50Lmg+CiNpbmNsdWRlIDxzdGRsaWIuaD4KI2luY2x1ZGUgPHN0ZGlvLmg+CiNpbmNsdWRlIDxzdHJpbmcuaD4KI2luY2x1ZGUgPGVycm5vLmg+CnR5cGVkZWYgdWludDMyX3QgdV9pbnQzMl90OwojZGVmaW5lIE1MRU4gMjI0CiNkZWZpbmUgTUNMQllURVMgMjA0OAojZGVmaW5lIEtFVl9WRU5ET1JfQVBQTEUgMQojZGVmaW5lIEtFVl9JRUVFODAyMTFfQ0xBU1MgNgojZGVmaW5lIEtFVl9NU0dfSEVBREVSX1NJWkUgMjQKI2RlZmluZSBNVF9EQVRBIDEKI2RlZmluZSByZWxheGVkIDAKI2RlZmluZSBvc19hdG9taWNfaW5jKHAsIG9yZGVyKSAoKysqKHApKQojZGVmaW5lIGJjb3B5KHNyYyxkc3QsbGVuKSBtZW1jcHkoZHN0LHNyYyxsZW4pCiNkZWZpbmUgbXRvZChtLHR5cGUpICgodHlwZSkoKG0pLT5kYXRhKSkKc3RydWN0IGtlcm5fZXZlbnRfbXNnIHsgdWludDMyX3QgdG90YWxfc2l6ZSx2ZW5kb3JfY29kZSxrZXZfY2xhc3Msa2V2X3N1YmNsYXNzLGlkLGV2ZW50X2NvZGU7IGNoYXIgZXZlbnRfZGF0YVsxXTsgfTsKc3RydWN0IGtldl9tc2cge3VpbnQzMl90IHZlbmRvcl9jb2RlLGtldl9jbGFzcyxrZXZfc3ViY2xhc3MsZXZlbnRfY29kZTsgc3RydWN0IHt1aW50MzJfdCBkYXRhX2xlbmd0aDt2b2lkICpkYXRhX3B0cjt9IGR2WzVdO307CnN0cnVjdCBtYnVmIHt1bnNpZ25lZCBtX2xlbjsgX0FsaWduYXMoOCkgdW5zaWduZWQgY2hhciBkYXRhW01DTEJZVEVTXTt9OwpzdGF0aWMgc3RydWN0IHt1bnNpZ25lZCBrZXNfdG9vYmlnLGtlc19ub21lbTt9IGtldnRzdGF0OwpzdGF0aWMgdW5zaWduZWQgc3RhdGljX2V2ZW50X2lkLHNtYWxsX2FsbG9jcyxjbHVzdGVyX2FsbG9jcztzdGF0aWMgaW50IGZhaWw7CnN0YXRpYyBzdHJ1Y3QgbWJ1ZiAqbGFzdDsKc3RhdGljIHN0cnVjdCBtYnVmICptX2dldChpbnQgd2FpdCxpbnQgdHlwZSkgeyh2b2lkKXdhaXQ7KHZvaWQpdHlwZTtzbWFsbF9hbGxvY3MrKztyZXR1cm4gZmFpbD9OVUxMOmNhbGxvYygxLHNpemVvZihzdHJ1Y3QgbWJ1ZikpO30Kc3RhdGljIHN0cnVjdCBtYnVmICptX2dldGNsKGludCB3YWl0LGludCB0eXBlLGludCBmbGFncykgeyh2b2lkKXdhaXQ7KHZvaWQpdHlwZTsodm9pZClmbGFncztjbHVzdGVyX2FsbG9jcysrO3JldHVybiBmYWlsP05VTEw6Y2FsbG9jKDEsc2l6ZW9mKHN0cnVjdCBtYnVmKSk7fQpzdGF0aWMgaW50IHBvc3Qoc3RydWN0IGtldl9tc2cgKmV2ZW50X21zZyxpbnQgd2FpdCkge3N0cnVjdCBtYnVmICptO3N0cnVjdCBrZXJuX2V2ZW50X21zZyAqZXY7Y2hhciAqdG1wO3Vuc2lnbmVkIHRvdGFsX3NpemU7aW50IGk7CicnJwp0ZXN0cz1yJycnCiBsYXN0PW07cmV0dXJuIDA7fQppbnQgbWFpbih2b2lkKXsKIGNoYXIgbmFtZVsxNl09ImVuMCI7dW5zaWduZWQgY2hhciBwYXlsb2FkWzU0MF07Zm9yKHVuc2lnbmVkIGk9MDtpPHNpemVvZiBwYXlsb2FkO2krKylwYXlsb2FkW2ldPSh1bnNpZ25lZCBjaGFyKWk7CiBzdHJ1Y3Qga2V2X21zZyBldmVudD17LnZlbmRvcl9jb2RlPTEsLmtldl9jbGFzcz02LC5rZXZfc3ViY2xhc3M9MSwuZXZlbnRfY29kZT05LC5kdj17ezE2LG5hbWV9LHs1NDAscGF5bG9hZH19fTsKIGFzc2VydCghcG9zdCgmZXZlbnQsMCkmJmNsdXN0ZXJfYWxsb2NzPT0xJiYhc21hbGxfYWxsb2NzKTsKIHN0cnVjdCBrZXJuX2V2ZW50X21zZyAqbWVzc2FnZT0odm9pZCAqKWxhc3QtPmRhdGE7YXNzZXJ0KGxhc3QtPm1fbGVuPT01ODAmJm1lc3NhZ2UtPnRvdGFsX3NpemU9PTU4MCk7CiBhc3NlcnQoIW1lbWNtcChtZXNzYWdlLT5ldmVudF9kYXRhLG5hbWUsMTYpJiYhbWVtY21wKG1lc3NhZ2UtPmV2ZW50X2RhdGErMTYscGF5bG9hZCw1NDApKTtmcmVlKGxhc3QpO2xhc3Q9TlVMTDsKIGV2ZW50LmR2WzFdLmRhdGFfbGVuZ3RoPTQ7YXNzZXJ0KCFwb3N0KCZldmVudCwwKSYmc21hbGxfYWxsb2NzPT0xKTtmcmVlKGxhc3QpO2xhc3Q9TlVMTDsKIGV2ZW50LmR2WzFdLmRhdGFfbGVuZ3RoPTU0MDtldmVudC5rZXZfY2xhc3M9MTthc3NlcnQocG9zdCgmZXZlbnQsMCk9PUVNU0dTSVpFJiYhbGFzdCYmY2x1c3Rlcl9hbGxvY3M9PTEpOwogZXZlbnQua2V2X2NsYXNzPTY7ZXZlbnQuZHZbMV0uZGF0YV9sZW5ndGg9VUlOVDMyX01BWDthc3NlcnQocG9zdCgmZXZlbnQsMCk9PUVNU0dTSVpFJiYhbGFzdCk7CiBldmVudC5kdlsxXS5kYXRhX2xlbmd0aD0yMDQ4O2Fzc2VydChwb3N0KCZldmVudCwwKT09RU1TR1NJWkUmJiFsYXN0KTsKIGV2ZW50LmR2WzFdLmRhdGFfbGVuZ3RoPTU0MDtmYWlsPTE7YXNzZXJ0KHBvc3QoJmV2ZW50LDApPT1FTk9NRU0mJiFsYXN0KTthc3NlcnQoa2V2dHN0YXQua2VzX3Rvb2JpZz09MyYma2V2dHN0YXQua2VzX25vbWVtPT0xKTsKIHB1dHMoIlBBU1M6IGZ1bGwgNTQwLWJ5dGUgV2ktRmkgYXNzb2NpYXRpb24gZXZlbnQgc3Vydml2ZXMgWE5VIGFsbG9jYXRpb24vY29weTsgc21hbGwvbm9uLVdpLUZpIGJvdW5kcywgb3ZlcnNpemVkIHZlY3RvcnMsIG92ZXJmbG93IGFuZCBhbGxvY2F0aW9uIGZhaWx1cmUiKTsKfQonJycKY29kZT1wcmVmaXgrJ3VfaW50MzJfdCBtYXhpbXVtID0nK2JvZHkrdGVzdHMKKG91dC8ndGVzdC5jJykud3JpdGVfdGV4dChjb2RlKQpzdWJwcm9jZXNzLnJ1bihbJ2NsYW5nJywnLXN0ZD1jMTEnLCctTzEnLCctZycsJy1mc2FuaXRpemU9YWRkcmVzcyx1bmRlZmluZWQnLHN0cihvdXQvJ3Rlc3QuYycpLCctbycsc3RyKG91dC8ndGVzdCcpXSxjaGVjaz1UcnVlKQpyPXN1YnByb2Nlc3MucnVuKFtzdHIob3V0Lyd0ZXN0JyldLGNhcHR1cmVfb3V0cHV0PVRydWUsdGV4dD1UcnVlLGNoZWNrPVRydWUpO3ByaW50KHIuc3Rkb3V0LGVuZD0nJykKKG91dC8ncmVwb3J0Lmpzb24nKS53cml0ZV90ZXh0KGpzb24uZHVtcHMoeydwYXNzZWQnOlRydWUsJ21idWZfc2ltdWxhdGVkJzpUcnVlLCdoYXJkd2FyZV92ZXJpZmllZCc6RmFsc2UsJ3BhdGNoZWRfc291cmNlX3NoYTI1Nic6aGFzaGxpYi5zaGEyNTYocy5lbmNvZGUoKSkuaGV4ZGlnZXN0KCksJ291dHB1dCc6ci5zdGRvdXR9LGluZGVudD0yKSsnXG4nKQo=
+#!/usr/bin/env python3
+"""Exercise the patched XNU event allocation/copy path with explicit mbuf mocks."""
+from pathlib import Path
+import hashlib,json,subprocess,tempfile
+root=Path(__file__).resolve().parents[1]
+source=root/'../UniXNU/out/sheng/ipados-27.0.1-24A446/sheng_ipados27/tree/.cache/xnu-work/bsd/kern/kern_event.c'
+s=source.read_text()
+if 'iPadOS 27 association events carry' not in s:
+    with tempfile.TemporaryDirectory() as temporary:
+        staged=Path(temporary)/'bsd/kern/kern_event.c';staged.parent.mkdir(parents=True);staged.write_text(s)
+        subprocess.run(['patch','-p1','-d',temporary],input=(root/'patches/xnu-12377/sheng-wifi-association-event.patch').read_text(),text=True,capture_output=True,check=True)
+        s=staged.read_text()
+body=s.split('\tu_int32_t maximum =',1)[1].split('\n\tlck_rw_lock_shared(&kev_rwlock);',1)[0]
+out=root/'build/wifi-event';out.mkdir(exist_ok=True)
+prefix=r'''
+#include <assert.h>
+#include <stdint.h>
+#include <stdlib.h>
+#include <stdio.h>
+#include <string.h>
+#include <errno.h>
+typedef uint32_t u_int32_t;
+#define MLEN 224
+#define MCLBYTES 2048
+#define KEV_VENDOR_APPLE 1
+#define KEV_IEEE80211_CLASS 6
+#define KEV_MSG_HEADER_SIZE 24
+#define MT_DATA 1
+#define relaxed 0
+#define os_atomic_inc(p, order) (++*(p))
+#define bcopy(src,dst,len) memcpy(dst,src,len)
+#define mtod(m,type) ((type)((m)->data))
+struct kern_event_msg { uint32_t total_size,vendor_code,kev_class,kev_subclass,id,event_code; char event_data[1]; };
+struct kev_msg {uint32_t vendor_code,kev_class,kev_subclass,event_code; struct {uint32_t data_length;void *data_ptr;} dv[5];};
+struct mbuf {unsigned m_len; _Alignas(8) unsigned char data[MCLBYTES];};
+static struct {unsigned kes_toobig,kes_nomem;} kevtstat;
+static unsigned static_event_id,small_allocs,cluster_allocs;static int fail;
+static struct mbuf *last;
+static struct mbuf *m_get(int wait,int type) {(void)wait;(void)type;small_allocs++;return fail?NULL:calloc(1,sizeof(struct mbuf));}
+static struct mbuf *m_getcl(int wait,int type,int flags) {(void)wait;(void)type;(void)flags;cluster_allocs++;return fail?NULL:calloc(1,sizeof(struct mbuf));}
+static int post(struct kev_msg *event_msg,int wait) {struct mbuf *m;struct kern_event_msg *ev;char *tmp;unsigned total_size;int i;
+'''
+tests=r'''
+ last=m;return 0;}
+int main(void){
+ char name[16]="en0";unsigned char payload[540];for(unsigned i=0;i<sizeof payload;i++)payload[i]=(unsigned char)i;
+ struct kev_msg event={.vendor_code=1,.kev_class=6,.kev_subclass=1,.event_code=9,.dv={{16,name},{540,payload}}};
+ assert(!post(&event,0)&&cluster_allocs==1&&!small_allocs);
+ struct kern_event_msg *message=(void *)last->data;assert(last->m_len==580&&message->total_size==580);
+ assert(!memcmp(message->event_data,name,16)&&!memcmp(message->event_data+16,payload,540));free(last);last=NULL;
+ event.dv[1].data_length=4;assert(!post(&event,0)&&small_allocs==1);free(last);last=NULL;
+ event.dv[1].data_length=540;event.kev_class=1;assert(post(&event,0)==EMSGSIZE&&!last&&cluster_allocs==1);
+ event.kev_class=6;event.dv[1].data_length=UINT32_MAX;assert(post(&event,0)==EMSGSIZE&&!last);
+ event.dv[1].data_length=2048;assert(post(&event,0)==EMSGSIZE&&!last);
+ event.dv[1].data_length=540;fail=1;assert(post(&event,0)==ENOMEM&&!last);assert(kevtstat.kes_toobig==3&&kevtstat.kes_nomem==1);
+ puts("PASS: full 540-byte Wi-Fi association event survives XNU allocation/copy; small/non-Wi-Fi bounds, oversized vectors, overflow and allocation failure");
+}
+'''
+code=prefix+'u_int32_t maximum ='+body+tests
+(out/'test.c').write_text(code)
+subprocess.run(['clang','-std=c11','-O1','-g','-fsanitize=address,undefined',str(out/'test.c'),'-o',str(out/'test')],check=True)
+r=subprocess.run([str(out/'test')],capture_output=True,text=True,check=True);print(r.stdout,end='')
+(out/'report.json').write_text(json.dumps({'passed':True,'mbuf_simulated':True,'hardware_verified':False,'patched_source_sha256':hashlib.sha256(s.encode()).hexdigest(),'output':r.stdout},indent=2)+'\n')

@@ -1,1 +1,114 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVCAqLwojaW5jbHVkZSAiQXJtU21tdTRLLmgiCiNpbmNsdWRlIDxrZXJuL2NwdV9kYXRhLmg+CiNpbmNsdWRlIDxhcm0vcG1hcC5oPgojaW5jbHVkZSA8cGV4cGVydC9wZXhwZXJ0Lmg+CiNpbmNsdWRlIDx2bS92bV9rZXJuLmg+CiNpbmNsdWRlIDx2bS92bV9tYXAuaD4KI2luY2x1ZGUgPHN0cmluZy5oPgojaWYgREVWRUxPUE1FTlQgfHwgREVCVUcKI2RlZmluZSBQT09MX1BBR0VTIDYKI2RlZmluZSBEQVRBX1BBR0VTIDIKI2RlZmluZSBTRU5USU5FTCBVSU5UNjRfQygweGE1YTVhNWE1YTVhNWE1YTUpCnZvbGF0aWxlIGludCBuYXRpdmVfc21tdTRrX3N0YXR1cyA9IC0xOwp2b2xhdGlsZSB1aW50MzJfdCBuYXRpdmVfc21tdTRrX3RhYmxlX3BhZ2VzOwp2b2xhdGlsZSB1aW50MzJfdCBuYXRpdmVfc21tdTRrX2xlYWZfcGFnZXM7CnZvbGF0aWxlIHVpbnQzMl90IG5hdGl2ZV9zbW11NGtfcmVmdXNhbF9tYXNrOwp2b2xhdGlsZSB1aW50MzJfdCBuYXRpdmVfc21tdTRrX291dHB1dF9wcmVzZXJ2ZWQ7CnZvbGF0aWxlIHVpbnQzMl90IG5hdGl2ZV9zbW11NGtfYWxsb2NhdGlvbnNfcmVsZWFzZWQ7CnZvbGF0aWxlIHVpbnQ2NF90IG5hdGl2ZV9zbW11NGtfcG9vbF9wb2ludGVyOwp2b2xhdGlsZSB1aW50NjRfdCBuYXRpdmVfc21tdTRrX2RhdGFfcG9pbnRlcjsKdm9sYXRpbGUgdWludDY0X3QgbmF0aXZlX3NtbXU0a19jcHVfbWFpcjsKdWludDY0X3QgbmF0aXZlX3NtbXU0a19wb29sX3BoeXNpY2FsW1BPT0xfUEFHRVNdOwp1aW50NjRfdCBuYXRpdmVfc21tdTRrX2RhdGFfcGh5c2ljYWxbREFUQV9QQUdFU107CgpfX2F0dHJpYnV0ZV9fKChub2lubGluZSkpIHZvaWQgbmF0aXZlX3NtbXU0a19jaGVja3BvaW50KHZvaWQpCnsKICAgIF9fYXNtX18gdm9sYXRpbGUoIiIgOjo6ICJtZW1vcnkiKTsKfQpzdGF0aWMgYm9vbCB1bnRvdWNoZWQoY29uc3QgdWludDY0X3QgKnBvb2wpCnsKICAgIGZvciAoc2l6ZV90IGkgPSAwOyBpIDwgUE9PTF9QQUdFUyAqIDUxMjsgKytpKSBpZiAocG9vbFtpXSAhPSBTRU5USU5FTCkgcmV0dXJuIGZhbHNlOwogICAgcmV0dXJuIHRydWU7Cn0Kc3RhdGljIGJvb2wgemVyb19yZXN1bHQoY29uc3QgQXJtU21tdTRLUmVzdWx0ICpyZXN1bHQpCnsKICAgIHJldHVybiAhcmVzdWx0LT5yb290X3BoeXNpY2FsICYmICFyZXN1bHQtPm1haXIgJiYgIXJlc3VsdC0+dGFibGVfcGFnZXMgJiYKICAgICAgICAhcmVzdWx0LT5sZWFmX3BhZ2VzICYmICFyZXN1bHQtPnN0YXJ0X2xldmVsOwp9CnZvaWQgbmF0aXZlX3NtbXU0a19wcm9iZSh2b2lkKQp7CiAgICBpbnQgZW5hYmxlZCA9IDA7CiAgICBpZiAoIVBFX3BhcnNlX2Jvb3RfYXJnbigib2ZmbGluZS1zbW11NGsiLCAmZW5hYmxlZCwgc2l6ZW9mKGVuYWJsZWQpKSB8fCAhZW5hYmxlZCkgcmV0dXJuOwogICAgdm1fb2Zmc2V0X3QgcG9vbF92YSA9IDAsIGRhdGFfdmEgPSAwOwogICAgbmF0aXZlX3NtbXU0a19zdGF0dXMgPSAxOwogICAgaWYgKFBBR0VfU0laRSAhPSA0MDk2IHx8IHBhZ2Vfc2l6ZSAhPSA0MDk2IHx8IFZNX01BUF9QQUdFX1NJWkUoa2VybmVsX21hcCkgIT0gNDA5NikgZ290byBkb25lOwogICAgX19hc21fXyB2b2xhdGlsZSgibXJzICUwLCBtYWlyX2VsMSIgOiAiPXIiKG5hdGl2ZV9zbW11NGtfY3B1X21haXIpKTsKICAgIC8qIFRoZSByZWFsIGFsbG9jYXRvciBpcyBib3VuZGVkIGJ5IEtNQV9OT1BBR0VXQUlUOyBubyBwaHlzaWNhbCBhZGRyZXNzZXMKICAgICAqIGFyZSBpbnZlbnRlZC4gTm8gYWxsb2NhdGlvbiBpcyBwdWJsaXNoZWQgYXMgYW4gYWN0aXZlIFNNTVUgdGFibGUuICovCiAgICBpZiAoa21lbV9hbGxvY19jb250aWcoa2VybmVsX21hcCwgJnBvb2xfdmEsIFBPT0xfUEFHRVMgKiA0MDk2LCA0MDk1LCAwLCAwLAogICAgICAgIEtNQV9OT1BBR0VXQUlUIHwgS01BX0tPQkpFQ1QgfCBLTUFfREFUQSwgVk1fS0VSTl9NRU1PUllfRElBRykpIGdvdG8gZG9uZTsKICAgIGlmIChrbWVtX2FsbG9jX2NvbnRpZyhrZXJuZWxfbWFwLCAmZGF0YV92YSwgREFUQV9QQUdFUyAqIDQwOTYsIDQwOTUsIDAsIDAsCiAgICAgICAgS01BX05PUEFHRVdBSVQgfCBLTUFfS09CSkVDVCB8IEtNQV9EQVRBLCBWTV9LRVJOX01FTU9SWV9ESUFHKSkgZ290byBkb25lOwogICAgbmF0aXZlX3NtbXU0a19wb29sX3BvaW50ZXIgPSBwb29sX3ZhOwogICAgbmF0aXZlX3NtbXU0a19kYXRhX3BvaW50ZXIgPSBkYXRhX3ZhOwogICAgbmF0aXZlX3NtbXU0a19zdGF0dXMgPSAyOwogICAgZm9yICh1bnNpZ25lZCBpID0gMDsgaSA8IFBPT0xfUEFHRVM7ICsraSkgewogICAgICAgIG5hdGl2ZV9zbW11NGtfcG9vbF9waHlzaWNhbFtpXSA9IGt2dG9waHlzKHBvb2xfdmEgKyBpICogNDA5Nik7CiAgICAgICAgaWYgKCFuYXRpdmVfc21tdTRrX3Bvb2xfcGh5c2ljYWxbaV0gfHwgKG5hdGl2ZV9zbW11NGtfcG9vbF9waHlzaWNhbFtpXSAmIDQwOTUpIHx8CiAgICAgICAgICAgIG5hdGl2ZV9zbW11NGtfcG9vbF9waHlzaWNhbFtpXSAhPSBuYXRpdmVfc21tdTRrX3Bvb2xfcGh5c2ljYWxbMF0gKyBpICogNDA5NikgZ290byBkb25lOwogICAgfQogICAgZm9yICh1bnNpZ25lZCBpID0gMDsgaSA8IERBVEFfUEFHRVM7ICsraSkgewogICAgICAgIG5hdGl2ZV9zbW11NGtfZGF0YV9waHlzaWNhbFtpXSA9IGt2dG9waHlzKGRhdGFfdmEgKyBpICogNDA5Nik7CiAgICAgICAgaWYgKCFuYXRpdmVfc21tdTRrX2RhdGFfcGh5c2ljYWxbaV0gfHwgKG5hdGl2ZV9zbW11NGtfZGF0YV9waHlzaWNhbFtpXSAmIDQwOTUpIHx8CiAgICAgICAgICAgIG5hdGl2ZV9zbW11NGtfZGF0YV9waHlzaWNhbFtpXSAhPSBuYXRpdmVfc21tdTRrX2RhdGFfcGh5c2ljYWxbMF0gKyBpICogNDA5NikgZ290byBkb25lOwogICAgfQogICAgdWludDY0X3QgKnBvb2wgPSAodWludDY0X3QgKilwb29sX3ZhOwogICAgZm9yIChzaXplX3QgaSA9IDA7IGkgPCBQT09MX1BBR0VTICogNTEyOyArK2kpIHBvb2xbaV0gPSBTRU5USU5FTDsKICAgIG1lbXNldCgodm9pZCAqKWRhdGFfdmEsIDB4MzksIERBVEFfUEFHRVMgKiA0MDk2KTsKICAgIEFybVNtbXU0S0NvbmZpZyBjb25maWcgPSB7NDgsIDQ4LCBuYXRpdmVfc21tdTRrX3Bvb2xfcGh5c2ljYWxbMF0sIDE2fTsKICAgIEFybVNtbXU0S1JhbmdlIHJhbmdlID0gezB4MWZmMDAwLCBuYXRpdmVfc21tdTRrX2RhdGFfcGh5c2ljYWxbMF0sIDgxOTIsIDMsIDEsIDJ9OwogICAgQXJtU21tdTRLUmVzdWx0IHJlc3VsdDsKICAgIG5hdGl2ZV9zbW11NGtfb3V0cHV0X3ByZXNlcnZlZCA9IDE7CiAgICBuYXRpdmVfc21tdTRrX3N0YXR1cyA9IDM7CiAgICBmb3IgKHVuc2lnbmVkIGNvbnRyb2wgPSAwOyBjb250cm9sIDwgNjsgKytjb250cm9sKSB7CiAgICAgICAgQXJtU21tdTRLUmFuZ2UgYmFkID0gcmFuZ2U7CiAgICAgICAgQXJtU21tdTRLQ29uZmlnIGNmZyA9IGNvbmZpZzsKICAgICAgICBBcm1TbW11NEtTdGF0dXMgZXhwZWN0ZWQ7CiAgICAgICAgc2l6ZV90IGNhcGFjaXR5ID0gUE9PTF9QQUdFUzsKICAgICAgICBpZiAoY29udHJvbCA9PSAwKSB7IGNhcGFjaXR5ID0gNDsgZXhwZWN0ZWQgPSBBcm1TbW11NEtDYXBhY2l0eTsgfQogICAgICAgIGVsc2UgaWYgKGNvbnRyb2wgPT0gMSkgeyBiYWQucGh5c2ljYWwgPSBjb25maWcudGFibGVfcGh5c2ljYWw7IGV4cGVjdGVkID0gQXJtU21tdTRLT3ZlcmxhcDsgfQogICAgICAgIGVsc2UgaWYgKGNvbnRyb2wgPT0gMikgeyArK2JhZC5pb3ZhOyBleHBlY3RlZCA9IEFybVNtbXU0S0JhZFJhbmdlOyB9CiAgICAgICAgZWxzZSBpZiAoY29udHJvbCA9PSAzKSB7IGNmZy5sZWFmX2J1ZGdldCA9IDE7IGV4cGVjdGVkID0gQXJtU21tdTRLQnVkZ2V0OyB9CiAgICAgICAgZWxzZSBpZiAoY29udHJvbCA9PSA0KSB7IGJhZC5wZXJtaXNzaW9ucyA9IDI7IGV4cGVjdGVkID0gQXJtU21tdTRLQmFkUmFuZ2U7IH0KICAgICAgICBlbHNlIHsgYmFkLnBoeXNpY2FsID0gVUlOVDY0X0MoMSkgPDwgNDg7IGV4cGVjdGVkID0gQXJtU21tdTRLQmFkUmFuZ2U7IH0KICAgICAgICBtZW1zZXQoJnJlc3VsdCwgMHhhNSwgc2l6ZW9mKHJlc3VsdCkpOwogICAgICAgIEFybVNtbXU0S1N0YXR1cyBzdGF0dXMgPSBBcm1TbW11NEtCdWlsZCgmY2ZnLCAmYmFkLCAxLCBwb29sLCBjYXBhY2l0eSwgJnJlc3VsdCk7CiAgICAgICAgaWYgKHN0YXR1cyA9PSBleHBlY3RlZCAmJiB6ZXJvX3Jlc3VsdCgmcmVzdWx0KSkgbmF0aXZlX3NtbXU0a19yZWZ1c2FsX21hc2sgfD0gMXUgPDwgY29udHJvbDsKICAgICAgICBpZiAoIXVudG91Y2hlZChwb29sKSkgbmF0aXZlX3NtbXU0a19vdXRwdXRfcHJlc2VydmVkID0gMDsKICAgIH0KICAgIG5hdGl2ZV9zbW11NGtfc3RhdHVzID0gNDsKICAgIGlmIChBcm1TbW11NEtCdWlsZCgmY29uZmlnLCAmcmFuZ2UsIDEsIHBvb2wsIFBPT0xfUEFHRVMsICZyZXN1bHQpIHx8CiAgICAgICAgcmVzdWx0LnRhYmxlX3BhZ2VzICE9IDUgfHwgcmVzdWx0LmxlYWZfcGFnZXMgIT0gMiB8fCByZXN1bHQuc3RhcnRfbGV2ZWwgfHwKICAgICAgICByZXN1bHQucm9vdF9waHlzaWNhbCAhPSBjb25maWcudGFibGVfcGh5c2ljYWwgfHwgcmVzdWx0Lm1haXIgIT0gMHhmZjQ0KSBnb3RvIGRvbmU7CiAgICBuYXRpdmVfc21tdTRrX3RhYmxlX3BhZ2VzID0gKHVpbnQzMl90KXJlc3VsdC50YWJsZV9wYWdlczsKICAgIG5hdGl2ZV9zbW11NGtfbGVhZl9wYWdlcyA9ICh1aW50MzJfdClyZXN1bHQubGVhZl9wYWdlczsKICAgIC8qIEZpeGVkIGZpeHR1cmUgZGVzY3JpcHRvciBjaGVja3MsIG5ldmVyIGEgZGVwbG95bWVudCBzb2Z0d2FyZSB3YWxrZXIuICovCiAgICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwgNDsgKytpKSB7CiAgICAgICAgc2l6ZV90IHNsb3QgPSBpID09IDMgPyAyICogNTEyICsgMSA6IGkgKiA1MTI7CiAgICAgICAgaWYgKHBvb2xbc2xvdF0gIT0gKChjb25maWcudGFibGVfcGh5c2ljYWwgKyAoaSArIDEpICogNDA5NikgfCAzKSkgZ290byBkb25lOwogICAgfQogICAgY29uc3QgdWludDY0X3QgZmxhZ3MgPSAoVUlOVDY0X0MoMykgPDwgNTMpIHwgMHhlNDc7CiAgICBpZiAocG9vbFszICogNTEyICsgNTExXSAhPSAocmFuZ2UucGh5c2ljYWwgfCBmbGFncykgfHwKICAgICAgICBwb29sWzQgKiA1MTJdICE9ICgocmFuZ2UucGh5c2ljYWwgKyA0MDk2KSB8IGZsYWdzKSkgZ290byBkb25lOwogICAgZm9yIChzaXplX3QgaSA9IDUgKiA1MTI7IGkgPCBQT09MX1BBR0VTICogNTEyOyArK2kpIGlmIChwb29sW2ldICE9IFNFTlRJTkVMKSBnb3RvIGRvbmU7CiAgICBuYXRpdmVfc21tdTRrX3N0YXR1cyA9IG5hdGl2ZV9zbW11NGtfcmVmdXNhbF9tYXNrID09IDYzICYmIG5hdGl2ZV9zbW11NGtfb3V0cHV0X3ByZXNlcnZlZCA/IDAgOiA1Owpkb25lOgogICAgbmF0aXZlX3NtbXU0a19jaGVja3BvaW50KCk7CiAgICAvKiBSZXRhaW4gYWxsb2NhdGlvbnMgb25seSB3aGlsZSB0aGUgcmVhbCBjaGVja3BvaW50IGlzIHN0b3BwZWQuICovCiAgICBpZiAoZGF0YV92YSkga21lbV9mcmVlKGtlcm5lbF9tYXAsIGRhdGFfdmEsIERBVEFfUEFHRVMgKiA0MDk2KTsKICAgIGlmIChwb29sX3ZhKSBrbWVtX2ZyZWUoa2VybmVsX21hcCwgcG9vbF92YSwgUE9PTF9QQUdFUyAqIDQwOTYpOwogICAgbmF0aXZlX3NtbXU0a19wb29sX3BvaW50ZXIgPSBuYXRpdmVfc21tdTRrX2RhdGFfcG9pbnRlciA9IDA7CiAgICBuYXRpdmVfc21tdTRrX2FsbG9jYXRpb25zX3JlbGVhc2VkID0gMTsKfQojZW5kaWYK
+/* SPDX-License-Identifier: MIT */
+#include "ArmSmmu4K.h"
+#include <kern/cpu_data.h>
+#include <arm/pmap.h>
+#include <pexpert/pexpert.h>
+#include <vm/vm_kern.h>
+#include <vm/vm_map.h>
+#include <string.h>
+#if DEVELOPMENT || DEBUG
+#define POOL_PAGES 6
+#define DATA_PAGES 2
+#define SENTINEL UINT64_C(0xa5a5a5a5a5a5a5a5)
+volatile int native_smmu4k_status = -1;
+volatile uint32_t native_smmu4k_table_pages;
+volatile uint32_t native_smmu4k_leaf_pages;
+volatile uint32_t native_smmu4k_refusal_mask;
+volatile uint32_t native_smmu4k_output_preserved;
+volatile uint32_t native_smmu4k_allocations_released;
+volatile uint64_t native_smmu4k_pool_pointer;
+volatile uint64_t native_smmu4k_data_pointer;
+volatile uint64_t native_smmu4k_cpu_mair;
+uint64_t native_smmu4k_pool_physical[POOL_PAGES];
+uint64_t native_smmu4k_data_physical[DATA_PAGES];
+
+__attribute__((noinline)) void native_smmu4k_checkpoint(void)
+{
+    __asm__ volatile("" ::: "memory");
+}
+static bool untouched(const uint64_t *pool)
+{
+    for (size_t i = 0; i < POOL_PAGES * 512; ++i) if (pool[i] != SENTINEL) return false;
+    return true;
+}
+static bool zero_result(const ArmSmmu4KResult *result)
+{
+    return !result->root_physical && !result->mair && !result->table_pages &&
+        !result->leaf_pages && !result->start_level;
+}
+void native_smmu4k_probe(void)
+{
+    int enabled = 0;
+    if (!PE_parse_boot_argn("offline-smmu4k", &enabled, sizeof(enabled)) || !enabled) return;
+    vm_offset_t pool_va = 0, data_va = 0;
+    native_smmu4k_status = 1;
+    if (PAGE_SIZE != 4096 || page_size != 4096 || VM_MAP_PAGE_SIZE(kernel_map) != 4096) goto done;
+    __asm__ volatile("mrs %0, mair_el1" : "=r"(native_smmu4k_cpu_mair));
+    /* The real allocator is bounded by KMA_NOPAGEWAIT; no physical addresses
+     * are invented. No allocation is published as an active SMMU table. */
+    if (kmem_alloc_contig(kernel_map, &pool_va, POOL_PAGES * 4096, 4095, 0, 0,
+        KMA_NOPAGEWAIT | KMA_KOBJECT | KMA_DATA, VM_KERN_MEMORY_DIAG)) goto done;
+    if (kmem_alloc_contig(kernel_map, &data_va, DATA_PAGES * 4096, 4095, 0, 0,
+        KMA_NOPAGEWAIT | KMA_KOBJECT | KMA_DATA, VM_KERN_MEMORY_DIAG)) goto done;
+    native_smmu4k_pool_pointer = pool_va;
+    native_smmu4k_data_pointer = data_va;
+    native_smmu4k_status = 2;
+    for (unsigned i = 0; i < POOL_PAGES; ++i) {
+        native_smmu4k_pool_physical[i] = kvtophys(pool_va + i * 4096);
+        if (!native_smmu4k_pool_physical[i] || (native_smmu4k_pool_physical[i] & 4095) ||
+            native_smmu4k_pool_physical[i] != native_smmu4k_pool_physical[0] + i * 4096) goto done;
+    }
+    for (unsigned i = 0; i < DATA_PAGES; ++i) {
+        native_smmu4k_data_physical[i] = kvtophys(data_va + i * 4096);
+        if (!native_smmu4k_data_physical[i] || (native_smmu4k_data_physical[i] & 4095) ||
+            native_smmu4k_data_physical[i] != native_smmu4k_data_physical[0] + i * 4096) goto done;
+    }
+    uint64_t *pool = (uint64_t *)pool_va;
+    for (size_t i = 0; i < POOL_PAGES * 512; ++i) pool[i] = SENTINEL;
+    memset((void *)data_va, 0x39, DATA_PAGES * 4096);
+    ArmSmmu4KConfig config = {48, 48, native_smmu4k_pool_physical[0], 16};
+    ArmSmmu4KRange range = {0x1ff000, native_smmu4k_data_physical[0], 8192, 3, 1, 2};
+    ArmSmmu4KResult result;
+    native_smmu4k_output_preserved = 1;
+    native_smmu4k_status = 3;
+    for (unsigned control = 0; control < 6; ++control) {
+        ArmSmmu4KRange bad = range;
+        ArmSmmu4KConfig cfg = config;
+        ArmSmmu4KStatus expected;
+        size_t capacity = POOL_PAGES;
+        if (control == 0) { capacity = 4; expected = ArmSmmu4KCapacity; }
+        else if (control == 1) { bad.physical = config.table_physical; expected = ArmSmmu4KOverlap; }
+        else if (control == 2) { ++bad.iova; expected = ArmSmmu4KBadRange; }
+        else if (control == 3) { cfg.leaf_budget = 1; expected = ArmSmmu4KBudget; }
+        else if (control == 4) { bad.permissions = 2; expected = ArmSmmu4KBadRange; }
+        else { bad.physical = UINT64_C(1) << 48; expected = ArmSmmu4KBadRange; }
+        memset(&result, 0xa5, sizeof(result));
+        ArmSmmu4KStatus status = ArmSmmu4KBuild(&cfg, &bad, 1, pool, capacity, &result);
+        if (status == expected && zero_result(&result)) native_smmu4k_refusal_mask |= 1u << control;
+        if (!untouched(pool)) native_smmu4k_output_preserved = 0;
+    }
+    native_smmu4k_status = 4;
+    if (ArmSmmu4KBuild(&config, &range, 1, pool, POOL_PAGES, &result) ||
+        result.table_pages != 5 || result.leaf_pages != 2 || result.start_level ||
+        result.root_physical != config.table_physical || result.mair != 0xff44) goto done;
+    native_smmu4k_table_pages = (uint32_t)result.table_pages;
+    native_smmu4k_leaf_pages = (uint32_t)result.leaf_pages;
+    /* Fixed fixture descriptor checks, never a deployment software walker. */
+    for (unsigned i = 0; i < 4; ++i) {
+        size_t slot = i == 3 ? 2 * 512 + 1 : i * 512;
+        if (pool[slot] != ((config.table_physical + (i + 1) * 4096) | 3)) goto done;
+    }
+    const uint64_t flags = (UINT64_C(3) << 53) | 0xe47;
+    if (pool[3 * 512 + 511] != (range.physical | flags) ||
+        pool[4 * 512] != ((range.physical + 4096) | flags)) goto done;
+    for (size_t i = 5 * 512; i < POOL_PAGES * 512; ++i) if (pool[i] != SENTINEL) goto done;
+    native_smmu4k_status = native_smmu4k_refusal_mask == 63 && native_smmu4k_output_preserved ? 0 : 5;
+done:
+    native_smmu4k_checkpoint();
+    /* Retain allocations only while the real checkpoint is stopped. */
+    if (data_va) kmem_free(kernel_map, data_va, DATA_PAGES * 4096);
+    if (pool_va) kmem_free(kernel_map, pool_va, POOL_PAGES * 4096);
+    native_smmu4k_pool_pointer = native_smmu4k_data_pointer = 0;
+    native_smmu4k_allocations_released = 1;
+}
+#endif

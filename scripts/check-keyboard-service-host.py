@@ -1,1 +1,13 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJSdW4gdGhlIGFjdHVhbCBrZXlib2FyZCB3b3JrZXIgc2NoZWR1bGluZyBwb2xpY3kgYWdhaW5zdCBhIHNjcmlwdGVkIGNsb2NrIGFuZCBJL08uIiIiCmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCB0ZW1wZmlsZQpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKClJPT1QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpQQUNLQUdFID0gUk9PVCAvICdraXRzL3NoZW5nJyBpZiAoUk9PVCAvICdraXRzL3NoZW5nJykuaXNfZGlyKCkgZWxzZSBST09UIC8gJ3BhY2thZ2UnCndpdGggdGVtcGZpbGUuVGVtcG9yYXJ5RGlyZWN0b3J5KCkgYXMgdG1wOgogICAgZXhlID0gUGF0aCh0bXApIC8gJ2tleWJvYXJkLXNlcnZpY2UtaG9zdCcKICAgIHN1YnByb2Nlc3MucnVuKFsnYysrJywgJy1zdGQ9YysrMTcnLCAnLVdhbGwnLCAnLVdleHRyYScsICctV2Vycm9yJywgJy1nJywgJy1PMScsICctZnNhbml0aXplPWFkZHJlc3MsdW5kZWZpbmVkJywKICAgICAgICAgICAgICAgICAgICBzdHIoUEFDS0FHRSAvICd0ZXN0cy9rZXlib2FyZF9zZXJ2aWNlX2hvc3QuY3BwJyksICctbycsIHN0cihleGUpXSwgY2hlY2s9VHJ1ZSkKICAgIHN1YnByb2Nlc3MucnVuKFtzdHIoZXhlKV0sIGNoZWNrPVRydWUpCg==
+#!/usr/bin/env python3
+"""Run the actual keyboard worker scheduling policy against a scripted clock and I/O."""
+import subprocess
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+PACKAGE = ROOT / 'kits/sheng' if (ROOT / 'kits/sheng').is_dir() else ROOT / 'package'
+with tempfile.TemporaryDirectory() as tmp:
+    exe = Path(tmp) / 'keyboard-service-host'
+    subprocess.run(['c++', '-std=c++17', '-Wall', '-Wextra', '-Werror', '-g', '-O1', '-fsanitize=address,undefined',
+                    str(PACKAGE / 'tests/keyboard_service_host.cpp'), '-o', str(exe)], check=True)
+    subprocess.run([str(exe)], check=True)

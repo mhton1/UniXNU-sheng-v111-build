@@ -1,1 +1,237 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gUmVhbCBBdWRpb1Byb2JlIGZ1bmN0aW9ucyB3aXRoIGEgZGV0ZXJtaW5pc3RpYyBjbG9jaywgR0xJTksgcGVlciBhbmQgbG9ja3MuCiNpbmNsdWRlIDxjc3RkaW50PgojaW5jbHVkZSA8Y3N0ZGlvPgojaW5jbHVkZSA8Y3N0ZGxpYj4KI2luY2x1ZGUgPGNzdHJpbmc+CiNpbmNsdWRlIDx2ZWN0b3I+CiNpbmNsdWRlICJTaGVuZ0dwci5oIgojaW5jbHVkZSAiU2hlbmdBdWRpb1JlYWNoLmgiCgpzdGF0aWMgdW5zaWduZWQgY2hlY2tzOwojZGVmaW5lIENIRUNLKHYpIGRvIHsgKytjaGVja3M7IGlmICghKHYpKSB7IHN0ZDo6ZnByaW50ZihzdGRlcnIsICJGQUlMIGxpbmUgJWQ6ICVzXG4iLCBfX0xJTkVfXywgI3YpOyBzdGQ6OmV4aXQoMSk7IH0gfSB3aGlsZSAoMCkKY29uc3RleHByIHVpbnQzMl90IGtNZXNzYWdlID0gR1BSX01BWF9QQUNLRVQsIGtSaW5nID0gMTYsIGtQb3J0ID0gMHgyMDAxOwpjb25zdGV4cHIgaW50IGtNaWxsaXNlY29uZFNjYWxlID0gMSwgVEhSRUFEX1VOSU5UID0gMDsKc3RhdGljIHVpbnQ2NF90IGNsb2NrTXM7CnN0YXRpYyB1aW50NjRfdCBub3dNcygpIHsgcmV0dXJuIGNsb2NrTXMrKzsgfQpzdGF0aWMgdm9pZCBJT1NpbXBsZUxvY2tMb2NrKHZvaWQgKikge30Kc3RhdGljIHZvaWQgSU9TaW1wbGVMb2NrVW5sb2NrKHZvaWQgKikge30Kc3RhdGljIHZvaWQgSU9Mb2NrTG9jayh2b2lkICopIHt9CnN0YXRpYyB2b2lkIElPTG9ja1VubG9jayh2b2lkICopIHt9CnN0YXRpYyB2b2lkIElPTG9ja1dha2V1cCh2b2lkICosIHZvaWQgKiwgYm9vbCkge30Kc3RhdGljIHZvaWQgY2xvY2tfaW50ZXJ2YWxfdG9fZGVhZGxpbmUodWludDMyX3QgbXMsIGludCwgdWludDY0X3QgKmRlYWRsaW5lKSB7ICpkZWFkbGluZSA9IGNsb2NrTXMgKyBtczsgfQpzdGF0aWMgdm9pZCBJT0xvY2tTbGVlcERlYWRsaW5lKHZvaWQgKiwgdm9pZCAqLCB1aW50NjRfdCBkZWFkbGluZSwgaW50KSB7IGNsb2NrTXMgPSBkZWFkbGluZTsgfQpzdGF0aWMgc3RydWN0IHsKICAgIHZvaWQgKmxvY2ssICpyaW5nTG9jaywgKmNoYW5uZWw7CiAgICBzdHJ1Y3QgUmluZ1Nsb3QgeyB1aW50MzJfdCBsZW5ndGg7IHVpbnQ4X3QgZGF0YVtrTWVzc2FnZV07IH07CiAgICBSaW5nU2xvdCByaW5nU3RvcmFnZVtrUmluZ107CiAgICBSaW5nU2xvdCAqcmluZzsKICAgIHVpbnQzMl90IHJpbmdIZWFkLCByaW5nQ291bnQsIHRva2VuLCBoYW5kbGUsIHJ4UmVqZWN0ZWQsIHJ4T3ZlcmZsb3csIHNlcnZpbmc7CiAgICBzdHJ1Y3Qge3VpbnQzMl90IGVuZHBvaW50O30gcGxheWJhY2ssIGNhcHR1cmU7Cn0gZ0F1ZGlvOwpzdGF0aWMgaW50MzJfdCBuYXRpdmVfYXVkaW9fc3RhdHNbMTZdLCBuYXRpdmVfbWljX3N0YXRzWzE2XSwgbmF0aXZlX2F1ZGlvX3Bhc3NlZDsKc3RhdGljIHN0ZDo6dmVjdG9yPHN0ZDo6dmVjdG9yPHVpbnQ4X3Q+PiByZXBsaWVzOwpzdGF0aWMgc3RkOjp2ZWN0b3I8dWludDMyX3Q+IGhhbmRsZWQ7CnN0YXRpYyBzdGQ6OnZlY3Rvcjx1aW50OF90PiBzZW50OwpzdGF0aWMgaW50IHNlbmRSZXN1bHQ7CnN0YXRpYyB1bnNpZ25lZCBzZW5kQ291bnQ7CnN0YXRpYyBpbnQgZmFpbGVkU3RhZ2U7CnN0YXRpYyB2b2lkIElPU2xlZXAodW5zaWduZWQgbXMpIHsgY2xvY2tNcyArPSBtczsgfQpzdGF0aWMgdm9pZCBmYWlsKGludCBzdGFnZSkgeyBmYWlsZWRTdGFnZSA9IHN0YWdlOyB9CnN0YXRpYyBpbnQgc2hlbmdfYWRzcF9zZW5kKHZvaWQgKiwgY29uc3Qgdm9pZCAqLCB1aW50MzJfdCk7CnN0YXRpYyB2b2lkIGhhbmRsZShjb25zdCBBckFuc3dlciAmYSkgeyBoYW5kbGVkLnB1c2hfYmFjayhhLm9wY29kZSk7IH0KI2luY2x1ZGUgImF1ZGlvLWNvbW1hbmQtcHJvZHVjdGlvbi5pbmMiCgpzdGF0aWMgaW50IHNoZW5nX2Fkc3Bfc2VuZCh2b2lkICosIGNvbnN0IHZvaWQgKmRhdGEsIHVpbnQzMl90IHNpemUpIHsKICAgIGNvbnN0IGF1dG8gKmJ5dGVzID0gc3RhdGljX2Nhc3Q8Y29uc3QgdWludDhfdCAqPihkYXRhKTsKICAgICsrc2VuZENvdW50OwogICAgc2VudC5hc3NpZ24oYnl0ZXMsIGJ5dGVzICsgc2l6ZSk7CiAgICBpZiAoIXNlbmRSZXN1bHQpIGZvciAoY29uc3QgYXV0byAmcmVwbHkgOiByZXBsaWVzKSBkc3BSZWNlaXZlKG51bGxwdHIsIHJlcGx5LmRhdGEoKSwgKHVpbnQzMl90KXJlcGx5LnNpemUoKSk7CiAgICByZXR1cm4gc2VuZFJlc3VsdDsKfQpzdGF0aWMgdm9pZCByZXNldCgpIHsKICAgIHN0ZDo6bWVtc2V0KCZnQXVkaW8sIDAsIHNpemVvZiBnQXVkaW8pOwogICAgZ0F1ZGlvLnJpbmcgPSBnQXVkaW8ucmluZ1N0b3JhZ2U7CiAgICBzdGQ6Om1lbXNldChuYXRpdmVfYXVkaW9fc3RhdHMsIDAsIHNpemVvZiBuYXRpdmVfYXVkaW9fc3RhdHMpOwogICAgc3RkOjptZW1zZXQobmF0aXZlX21pY19zdGF0cywgMCwgc2l6ZW9mIG5hdGl2ZV9taWNfc3RhdHMpOwogICAgbmF0aXZlX2F1ZGlvX3Bhc3NlZCA9IDA7IGNsb2NrTXMgPSAwOyBzZW5kUmVzdWx0ID0gMDsgc2VuZENvdW50ID0gMDsgZmFpbGVkU3RhZ2UgPSAwOwogICAgcmVwbGllcy5jbGVhcigpOyBoYW5kbGVkLmNsZWFyKCk7IHNlbnQuY2xlYXIoKTsKICAgIGdBdWRpby5wbGF5YmFjay5lbmRwb2ludD1BUl9JSURfUExBWV9TSE1FTTsgZ0F1ZGlvLmNhcHR1cmUuZW5kcG9pbnQ9QVJfSUlEX0NBUF9TSE1FTTsKfQpzdGF0aWMgdm9pZCBwdXQzMihzdGQ6OnZlY3Rvcjx1aW50OF90PiAmYiwgc2l6ZV90IGF0LCB1aW50MzJfdCB2KSB7CiAgICBDSEVDSyhhdCArIDQgPD0gYi5zaXplKCkpOwogICAgZm9yICh1bnNpZ25lZCBpID0gMDsgaSA8IDQ7ICsraSkgYlthdCArIGldID0gKHVpbnQ4X3QpKHYgPj4gKGkgKiA4KSk7Cn0Kc3RhdGljIHN0ZDo6dmVjdG9yPHVpbnQ4X3Q+IHJlcGx5KHVpbnQzMl90IG9wY29kZSwgdWludDMyX3QgdG9rZW4sIHVpbnQzMl90IHNyYywgY29uc3Qgc3RkOjp2ZWN0b3I8dWludDhfdD4gJnBheWxvYWQpIHsKICAgIHN0ZDo6dmVjdG9yPHVpbnQ4X3Q+IGIoR1BSX01BWF9QQUNLRVQpOwogICAgR3ByUGFja2V0IHAgPSB7fTsKICAgIHAudmVyc2lvbiA9IEdQUl9WRVJTSU9OOyBwLmhlYWRlcl9ieXRlcyA9IEdQUl9IRUFERVJfQllURVM7CiAgICBwLnNyY19kb21haW4gPSBHUFJfRE9NQUlOX0FEU1A7IHAuZHN0X2RvbWFpbiA9IEdQUl9ET01BSU5fQVBQUzsKICAgIHAuc3JjX3BvcnQgPSBzcmM7IHAuZHN0X3BvcnQgPSBrUG9ydDsgcC50b2tlbiA9IHRva2VuOyBwLm9wY29kZSA9IG9wY29kZTsKICAgIGNvbnN0IHVpbnQzMl90IG4gPSBncHJfZW5jb2RlKGIuZGF0YSgpLCAodWludDMyX3QpYi5zaXplKCksICZwLCBwYXlsb2FkLmRhdGEoKSwgKHVpbnQzMl90KXBheWxvYWQuc2l6ZSgpKTsKICAgIENIRUNLKG4pOyBiLnJlc2l6ZShuKTsgcmV0dXJuIGI7Cn0Kc3RhdGljIHN0ZDo6dmVjdG9yPHVpbnQ4X3Q+IGJhc2ljKHVpbnQzMl90IG9wY29kZSwgdWludDMyX3QgdG9rZW4sIHVpbnQzMl90IHNyYywgdWludDMyX3Qgc3RhdHVzID0gMCkgewogICAgc3RkOjp2ZWN0b3I8dWludDhfdD4gcCg4KTsgcHV0MzIocCwgMCwgb3Bjb2RlKTsgcHV0MzIocCwgNCwgc3RhdHVzKTsKICAgIHJldHVybiByZXBseShHUFJfT1BfQkFTSUNfUkVTVUxULCB0b2tlbiwgc3JjLCBwKTsKfQpzdGF0aWMgc3RkOjp2ZWN0b3I8dWludDhfdD4gcmVxdWVzdCh1aW50MzJfdCBvcGNvZGUsIHVpbnQzMl90IHRva2VuKSB7CiAgICBzdGQ6OnZlY3Rvcjx1aW50OF90PiBiKEdQUl9NQVhfUEFDS0VUKTsKICAgIHVpbnQzMl90IG4gPSBvcGNvZGUgPT0gQVJfT1BfTUVNX01BUCA/IGFyX21hcChiLmRhdGEoKSwgKHVpbnQzMl90KWIuc2l6ZSgpLCBrUG9ydCwgdG9rZW4sIDB4MWQwMDAwMDAwVUxMLCA0MDk2KSA6CiAgICAgICAgYXJfZ3JhcGhfY29tbWFuZChiLmRhdGEoKSwgKHVpbnQzMl90KWIuc2l6ZSgpLCBrUG9ydCwgdG9rZW4sIG9wY29kZSwgQVJfU0dfUExBWSk7CiAgICBDSEVDSyhuKTsgYi5yZXNpemUobik7IHJldHVybiBiOwp9CnN0YXRpYyBzdGQ6OnZlY3Rvcjx1aW50OF90PiBnZXRSZXBseSh1aW50MzJfdCB0b2tlbiwgdWludDMyX3QgbWlkLCB1aW50MzJfdCBwcmVzZW50ID0gMSkgewogICAgc3RkOjp2ZWN0b3I8dWludDhfdD4gcCg2MCk7CiAgICBwdXQzMihwLCA0LCBBUl9BTURCX0lJRCk7IHB1dDMyKHAsIDgsIEFSX1BBUkFNX01PRFVMRV9WRVJTSU9OX0lORk8pOyBwdXQzMihwLCAxMiwgNDApOwogICAgcHV0MzIocCwgMjAsIEdQUl9ET01BSU5fQURTUCk7IHB1dDMyKHAsIDI0LCAxKTsgcHV0MzIocCwgMjgsIG1pZCk7CiAgICBwdXQzMihwLCAzNiwgcHJlc2VudCk7IHB1dDMyKHAsIDQwLCAyKTsgcHV0MzIocCwgNDQsIDcpOwogICAgcmV0dXJuIHJlcGx5KEFSX09QX0dFVF9DRkdfRE9ORSwgdG9rZW4sIEFSX0FNREJfSUlELCBwKTsKfQppbnQgbWFpbigpIHsKICAgIHJlc2V0KCk7CiAgICBzdGQ6OnZlY3Rvcjx1aW50OF90PiBmdWxsKGtNZXNzYWdlICsgMSwgMHg1YSk7CiAgICBkc3BSZWNlaXZlKG51bGxwdHIsIG51bGxwdHIsIGtNZXNzYWdlKTsKICAgIGRzcFJlY2VpdmUobnVsbHB0ciwgZnVsbC5kYXRhKCksIEdQUl9IRUFERVJfQllURVMgLSAxKTsKICAgIGRzcFJlY2VpdmUobnVsbHB0ciwgZnVsbC5kYXRhKCksICh1aW50MzJfdClmdWxsLnNpemUoKSk7CiAgICBDSEVDSyhnQXVkaW8ucnhSZWplY3RlZCA9PSAzICYmICFnQXVkaW8ucmluZ0NvdW50KTsKICAgIGRzcFJlY2VpdmUobnVsbHB0ciwgZnVsbC5kYXRhKCksIGtNZXNzYWdlKTsKICAgIENIRUNLKGdBdWRpby5yaW5nQ291bnQgPT0gMSAmJiBnQXVkaW8ucmluZ1swXS5sZW5ndGggPT0ga01lc3NhZ2UpOwogICAgQ0hFQ0soIXN0ZDo6bWVtY21wKGdBdWRpby5yaW5nWzBdLmRhdGEsIGZ1bGwuZGF0YSgpLCBrTWVzc2FnZSkpOwogICAgZm9yICh1aW50MzJfdCBpID0gMTsgaSA8IGtSaW5nOyArK2kpIGRzcFJlY2VpdmUobnVsbHB0ciwgZnVsbC5kYXRhKCksIGtNZXNzYWdlKTsKICAgIGRzcFJlY2VpdmUobnVsbHB0ciwgZnVsbC5kYXRhKCksIGtNZXNzYWdlKTsKICAgIENIRUNLKGdBdWRpby5yaW5nQ291bnQgPT0ga1JpbmcgJiYgZ0F1ZGlvLnJ4T3ZlcmZsb3cgPT0gMSAmJiBnQXVkaW8ucnhSZWplY3RlZCA9PSAzKTsKCiAgICByZXNldCgpOwogICAgYXV0byBiID0gcmVxdWVzdChBUl9PUF9HUkFQSF9TVEFSVCwgOSk7CiAgICByZXBsaWVzID0ge2Jhc2ljKEFSX09QX0dSQVBIX1NUQVJULCA4LCBBUl9BUE1fSUlEKSwgYmFzaWMoQVJfT1BfR1JBUEhfU1RPUCwgOSwgQVJfQVBNX0lJRCksCiAgICAgICAgICAgICAgIGJhc2ljKEFSX09QX0dSQVBIX1NUQVJULCA5LCBBUl9BTURCX0lJRCksIGJhc2ljKEFSX09QX0dSQVBIX1NUQVJULCA5LCBBUl9BUE1fSUlEKX07CiAgICBDSEVDSyhjb21tYW5kKCh1aW50MzJfdCliLnNpemUoKSwgYi5kYXRhKCksIEFSX09QX0dSQVBIX1NUQVJUKSk7CiAgICBDSEVDSyhnQXVkaW8ucmluZ0NvdW50ID09IDAgJiYgbmF0aXZlX2F1ZGlvX3N0YXRzWzFdID09IDApOwoKICAgIHJlc2V0KCk7CiAgICBiID0gcmVxdWVzdChBUl9PUF9HUkFQSF9TVEFSVCwgOSk7CiAgICBhdXRvIHdyb25nID0gYmFzaWMoQVJfT1BfR1JBUEhfU1RBUlQsIDksIEFSX0FQTV9JSUQpOyB3cm9uZ1s0XSA9IEdQUl9ET01BSU5fTU9ERU07CiAgICByZXBsaWVzID0ge3dyb25nfTsKICAgIENIRUNLKCFjb21tYW5kKCh1aW50MzJfdCliLnNpemUoKSwgYi5kYXRhKCksIEFSX09QX0dSQVBIX1NUQVJUKSk7CiAgICBDSEVDSyhuYXRpdmVfYXVkaW9fc3RhdHNbMV0gPT0gLTYwICYmIGNsb2NrTXMgPD0gMjAxMCk7CgogICAgcmVzZXQoKTsKICAgIGIgPSByZXF1ZXN0KEFSX09QX0dSQVBIX1NUQVJULCA5KTsKICAgIHJlcGxpZXMgPSB7YmFzaWMoQVJfT1BfR1JBUEhfU1RBUlQsIDksIEFSX0FQTV9JSUQsIDUpfTsKICAgIENIRUNLKCFjb21tYW5kKCh1aW50MzJfdCliLnNpemUoKSwgYi5kYXRhKCksIEFSX09QX0dSQVBIX1NUQVJUKSk7CiAgICBDSEVDSyhuYXRpdmVfYXVkaW9fc3RhdHNbMV0gPT0gNSk7CgogICAgcmVzZXQoKTsKICAgIGIgPSByZXF1ZXN0KEFSX09QX01FTV9NQVAsIDEyKTsKICAgIHJlcGxpZXMgPSB7YmFzaWMoQVJfT1BfTUVNX01BUCwgMTIsIEFSX0FQTV9JSUQpfTsKICAgIENIRUNLKCFjb21tYW5kKCh1aW50MzJfdCliLnNpemUoKSwgYi5kYXRhKCksIEFSX09QX01FTV9NQVApKTsKICAgIENIRUNLKCFnQXVkaW8uaGFuZGxlICYmIG5hdGl2ZV9hdWRpb19zdGF0c1sxXSA9PSAtNjApOwogICAgcmVzZXQoKTsKICAgIHN0ZDo6dmVjdG9yPHVpbnQ4X3Q+IG1hcCg0KTsgcHV0MzIobWFwLCAwLCAweGFiYyk7CiAgICByZXBsaWVzID0ge2Jhc2ljKEFSX09QX01FTV9NQVAsIDEyLCBBUl9BUE1fSUlEKSwgcmVwbHkoQVJfT1BfTUVNX01BUF9ET05FLCAxMSwgQVJfQVBNX0lJRCwgbWFwKSwKICAgICAgICAgICAgICAgcmVwbHkoQVJfT1BfTUVNX01BUF9ET05FLCAxMiwgQVJfQVBNX0lJRCwgbWFwKX07CiAgICBDSEVDSyhjb21tYW5kKCh1aW50MzJfdCliLnNpemUoKSwgYi5kYXRhKCksIEFSX09QX01FTV9NQVApKTsKICAgIENIRUNLKGdBdWRpby5oYW5kbGUgPT0gMHhhYmMgJiYgbmF0aXZlX2F1ZGlvX3N0YXRzWzNdID09IDB4YWJjKTsKCiAgICByZXNldCgpOwogICAgYiA9IHJlcXVlc3QoQVJfT1BfR1JBUEhfU1RPUCwgMTMpOyBnQXVkaW8uc2VydmluZyA9IDE7CiAgICBzdGQ6OnZlY3Rvcjx1aW50OF90PiB3cml0dGVuKDE2KSwgY2FwdHVyZWQoMjQpOwogICAgcmVwbGllcyA9IHtyZXBseShBUl9PUF9XUklURV9ET05FLCAxMDAsIEFSX0lJRF9QTEFZX1NITUVNLCB3cml0dGVuKSwKICAgICAgICAgICAgICAgcmVwbHkoQVJfT1BfUkVBRF9ET05FLCAxMDEsIEFSX0lJRF9DQVBfU0hNRU0sIGNhcHR1cmVkKSwKICAgICAgICAgICAgICAgcmVwbHkoQVJfT1BfV1JJVEVfRE9ORSwgMTAyLCBBUl9BTURCX0lJRCwgd3JpdHRlbiksIGJhc2ljKEFSX09QX0dSQVBIX1NUT1AsIDEzLCBBUl9BUE1fSUlEKX07CiAgICBDSEVDSyhjb21tYW5kKCh1aW50MzJfdCliLnNpemUoKSwgYi5kYXRhKCksIEFSX09QX0dSQVBIX1NUT1ApKTsKICAgIENIRUNLKGhhbmRsZWQuc2l6ZSgpID09IDIgJiYgbmF0aXZlX2F1ZGlvX3Bhc3NlZCA9PSAyKTsKICAgIENIRUNLKGhhbmRsZWRbMF0gPT0gQVJfT1BfV1JJVEVfRE9ORSAmJiBoYW5kbGVkWzFdID09IEFSX09QX1JFQURfRE9ORSk7CgogICAgLy8gQSBzdG9jayB3cml0ZXIgaGFzIGEgZGlmZmVyZW50IElJRC4gSXQgbXVzdCBwcm9ncmVzcyBkdXJpbmcgYW55IGNvbW1hbmQuCiAgICByZXNldCgpO2dBdWRpby5zZXJ2aW5nPTE7Z0F1ZGlvLnBsYXliYWNrLmVuZHBvaW50PTB4NDAwMTsKICAgIGI9cmVxdWVzdChBUl9PUF9HUkFQSF9TVE9QLDE0KTsKICAgIHJlcGxpZXM9e3JlcGx5KEFSX09QX1dSSVRFX0RPTkUsMTAwLDB4NDAwMSx3cml0dGVuKSwKICAgICAgICAgICAgIHJlcGx5KEFSX09QX1dSSVRFX0RPTkUsMTAxLEFSX0lJRF9QTEFZX1NITUVNLHdyaXR0ZW4pLAogICAgICAgICAgICAgYmFzaWMoQVJfT1BfR1JBUEhfU1RPUCwxNCxBUl9BUE1fSUlEKX07CiAgICBDSEVDSyhjb21tYW5kKCh1aW50MzJfdCliLnNpemUoKSxiLmRhdGEoKSxBUl9PUF9HUkFQSF9TVE9QKSk7CiAgICBDSEVDSyhoYW5kbGVkLnNpemUoKT09MSAmJiBuYXRpdmVfYXVkaW9fcGFzc2VkPT0xICYmIGhhbmRsZWRbMF09PUFSX09QX1dSSVRFX0RPTkUpOwoKICAgIHJlc2V0KCk7CiAgICBBck1vZHVsZVZlcnNpb24gdmVyc2lvbjsKICAgIHJlcGxpZXMgPSB7YmFzaWMoQVJfT1BfR0VUX0NGRywgMSwgQVJfQU1EQl9JSUQpLCBnZXRSZXBseSgwLCBBUl9NT0RfUENNX0NOViksIGdldFJlcGx5KDEsIEFSX01PRF9QQ01fQ05WKX07CiAgICBDSEVDSyhxdWVyeU1vZHVsZVZlcnNpb24oQVJfTU9EX1BDTV9DTlYsIHZlcnNpb24pID09IEFyTW9kdWxlUHJlc2VudCk7CiAgICBDSEVDSyh2ZXJzaW9uLm1vZHVsZV9pZCA9PSBBUl9NT0RfUENNX0NOViAmJiB2ZXJzaW9uLm1ham9yID09IDIgJiYgdmVyc2lvbi5taW5vciA9PSA3KTsKICAgIENIRUNLKGdBdWRpby5yaW5nQ291bnQgPT0gMCk7CiAgICByZXNldCgpOwogICAgcmVwbGllcyA9IHtiYXNpYyhBUl9PUF9HRVRfQ0ZHLCAxLCBBUl9BTURCX0lJRCl9OwogICAgQ0hFQ0socXVlcnlNb2R1bGVWZXJzaW9uKEFSX01PRF9QQ01fQ05WLCB2ZXJzaW9uKSA9PSBBck1vZHVsZVF1ZXJ5RmFpbGVkKTsKICAgIENIRUNLKCF2ZXJzaW9uLmlzX3ByZXNlbnQgJiYgbmF0aXZlX2F1ZGlvX3N0YXRzWzFdID09IC02MCk7CiAgICByZXNldCgpOyByZXBsaWVzID0ge2dldFJlcGx5KDEsIEFSX01PRF9QQ01fQ05WLCAwKX07CiAgICBDSEVDSyhxdWVyeU1vZHVsZVZlcnNpb24oQVJfTU9EX1BDTV9DTlYsIHZlcnNpb24pID09IEFyTW9kdWxlQWJzZW50KTsKICAgIHJlc2V0KCk7IHJlcGxpZXMgPSB7Z2V0UmVwbHkoMSwgQVJfTU9EX1BDTV9ERUMpfTsKICAgIENIRUNLKHF1ZXJ5TW9kdWxlVmVyc2lvbihBUl9NT0RfUENNX0NOViwgdmVyc2lvbikgPT0gQXJNb2R1bGVRdWVyeUJhZCk7CiAgICBDSEVDSyghdmVyc2lvbi5yZXNwb25zZV92YWxpZCAmJiAhdmVyc2lvbi5wYXJhbWV0ZXJfdmFsaWQgJiYgIXZlcnNpb24ubW9kdWxlX3ZhbGlkKTsKCiAgICByZXNldCgpOwogICAgYXV0byByZW1vdGVFcnJvciA9IGdldFJlcGx5KDEsIEFSX01PRF9QQ01fQ05WKTsKICAgIHB1dDMyKHJlbW90ZUVycm9yLCBHUFJfSEVBREVSX0JZVEVTLCA3KTsKICAgIHB1dDMyKHJlbW90ZUVycm9yLCBHUFJfSEVBREVSX0JZVEVTICsgMzIsIDkpOwogICAgcmVwbGllcyA9IHtyZW1vdGVFcnJvcn07CiAgICBDSEVDSyhxdWVyeU1vZHVsZVZlcnNpb24oQVJfTU9EX1BDTV9DTlYsIHZlcnNpb24pID09IEFyTW9kdWxlUXVlcnlGYWlsZWQpOwogICAgQ0hFQ0sodmVyc2lvbi5yZXNwb25zZV92YWxpZCAmJiB2ZXJzaW9uLnBhcmFtZXRlcl92YWxpZCAmJiB2ZXJzaW9uLm1vZHVsZV92YWxpZCk7CiAgICBDSEVDSyh2ZXJzaW9uLnJlc3BvbnNlX3N0YXR1cyA9PSA3ICYmIHZlcnNpb24ucGFyYW1ldGVyX2Vycm9yID09IDAgJiYgdmVyc2lvbi5lcnJvcl9jb2RlID09IDkpOwogICAgQ0hFQ0sodmVyc2lvbi5pc19wcmVzZW50ID09IDEgJiYgdmVyc2lvbi5tb2R1bGVfaWQgPT0gQVJfTU9EX1BDTV9DTlYpOwoKICAgIHJlc2V0KCk7CiAgICByZW1vdGVFcnJvciA9IGdldFJlcGx5KDEsIEFSX01PRF9QQ01fQ05WKTsKICAgIHB1dDMyKHJlbW90ZUVycm9yLCBHUFJfSEVBREVSX0JZVEVTICsgMTYsIDQpOwogICAgcmVwbGllcyA9IHtyZW1vdGVFcnJvcn07CiAgICBDSEVDSyhxdWVyeU1vZHVsZVZlcnNpb24oQVJfTU9EX1BDTV9DTlYsIHZlcnNpb24pID09IEFyTW9kdWxlUXVlcnlGYWlsZWQpOwogICAgQ0hFQ0sodmVyc2lvbi5tb2R1bGVfdmFsaWQgJiYgdmVyc2lvbi5pc19wcmVzZW50ID09IDEgJiYgdmVyc2lvbi5wYXJhbWV0ZXJfZXJyb3IgPT0gNCk7CgogICAgcmVzZXQoKTsgcmVwbGllcyA9IHtiYXNpYyhBUl9PUF9HRVRfQ0ZHLCAxLCBBUl9BTURCX0lJRCwgNil9OwogICAgQ0hFQ0socXVlcnlNb2R1bGVWZXJzaW9uKEFSX01PRF9QQ01fQ05WLCB2ZXJzaW9uKSA9PSBBck1vZHVsZVF1ZXJ5RmFpbGVkKTsKICAgIENIRUNLKHZlcnNpb24ucmVzcG9uc2VfdmFsaWQgJiYgdmVyc2lvbi5yZXNwb25zZV9zdGF0dXMgPT0gNiAmJiAhdmVyc2lvbi5wYXJhbWV0ZXJfdmFsaWQgJiYgIXZlcnNpb24ubW9kdWxlX3ZhbGlkKTsKCiAgICByZXNldCgpOwogICAgc3RkOjp2ZWN0b3I8dWludDhfdD4gc3RhdGUoNCk7IHB1dDMyKHN0YXRlLCAwLCAxKTsKICAgIGF1dG8gd3JvbmdTdGF0ZSA9IHJlcGx5KEdQUl9PUF9BUE1fU1BGX1NUQVRFLCAxLCBHUFJfUE9SVF9BUE0sIHN0YXRlKTsKICAgIHdyb25nU3RhdGVbNF0gPSBHUFJfRE9NQUlOX01PREVNOwogICAgcmVwbGllcyA9IHtyZXBseShHUFJfT1BfQVBNX1NQRl9TVEFURSwgMCwgR1BSX1BPUlRfQVBNLCBzdGF0ZSksIHdyb25nU3RhdGUsCiAgICAgICAgICAgICAgIHJlcGx5KEdQUl9PUF9BUE1fU1BGX1NUQVRFLCAxLCBBUl9BTURCX0lJRCwgc3RhdGUpLCBiYXNpYyhHUFJfT1BfQVBNX0dFVF9TUEZfU1RBVEUsIDAsIEdQUl9QT1JUX0FQTSwgNSksCiAgICAgICAgICAgICAgIGJhc2ljKEdQUl9PUF9BUE1fR0VUX1NQRl9TVEFURSwgMSwgR1BSX1BPUlRfQVBNKSwgcmVwbHkoR1BSX09QX0FQTV9TUEZfU1RBVEUsIDEsIEdQUl9QT1JUX0FQTSwgc3RhdGUpfTsKICAgIENIRUNLKGRzcFJlYWR5KCkgJiYgc2VuZENvdW50ID09IDEgJiYgIWZhaWxlZFN0YWdlICYmIG5hdGl2ZV9hdWRpb19zdGF0c1sxXSA9PSAxKTsKICAgIENIRUNLKGdBdWRpby5yaW5nQ291bnQgPT0gMCk7CgogICAgcmVzZXQoKTsgcmVwbGllcyA9IHtyZXBseShHUFJfT1BfQVBNX1NQRl9TVEFURSwgMCwgR1BSX1BPUlRfQVBNLCBzdGF0ZSl9OwogICAgQ0hFQ0soIWRzcFJlYWR5KCkgJiYgc2VuZENvdW50ID09IDEwMCAmJiBmYWlsZWRTdGFnZSA9PSA1MSk7CiAgICBDSEVDSyhjbG9ja01zIDw9IDExMTAwMCk7CiAgICByZXNldCgpOyByZXBsaWVzID0ge2Jhc2ljKEdQUl9PUF9BUE1fR0VUX1NQRl9TVEFURSwgMSwgR1BSX1BPUlRfQVBNKX07CiAgICBDSEVDSyghZHNwUmVhZHkoKSAmJiBmYWlsZWRTdGFnZSA9PSA1MSAmJiBjbG9ja01zID49IDEwMDApOwogICAgcmVzZXQoKTsgc2VuZFJlc3VsdCA9IC0xOwogICAgQ0hFQ0soIWRzcFJlYWR5KCkgJiYgc2VuZENvdW50ID09IDEwMCAmJiBmYWlsZWRTdGFnZSA9PSA1MSk7CgogICAgcmVzZXQoKTsKICAgIHVpbnQ4X3QgY2ZnW0dQUl9NQVhfUEFDS0VUXTsKICAgIGNvbnN0IEFyUGFyYW0gcGFyYW0gPSB7QVJfSUlEX1BMQVlfQ05WLCAweDA4MDAxMDA4dSwgMjAwLCBudWxscHRyfTsKICAgIGNvbnN0IHVpbnQzMl90IG4gPSBhcl9nZXRfY2ZnKGNmZywgc2l6ZW9mIGNmZywga1BvcnQsIDIwLCBBUl9BUE1fSUlELCAmcGFyYW0sIDEpOwogICAgQ0hFQ0sobik7CiAgICBzdGQ6OnZlY3Rvcjx1aW50OF90PiBwYXlsb2FkKDIyMCwgMCk7CiAgICBwdXQzMihwYXlsb2FkLCA0LCBwYXJhbS5tb2R1bGVfaW5zdGFuY2VfaWQpOyBwdXQzMihwYXlsb2FkLCA4LCBwYXJhbS5wYXJhbV9pZCk7IHB1dDMyKHBheWxvYWQsIDEyLCAyMDApOwogICAgZm9yIChzaXplX3QgaSA9IDIwOyBpIDwgcGF5bG9hZC5zaXplKCk7ICsraSkgcGF5bG9hZFtpXSA9ICh1aW50OF90KWk7CiAgICByZXBsaWVzID0ge3JlcGx5KEFSX09QX0dFVF9DRkdfRE9ORSwgMjAsIEFSX0FQTV9JSUQsIHBheWxvYWQpfTsKICAgIENIRUNLKHJlcGxpZXNbMF0uc2l6ZSgpID4gMTI4KTsKICAgIEFyQW5zd2VyIGFuc3dlcjsKICAgIENIRUNLKGV4Y2hhbmdlKG4sIGNmZywgQVJfT1BfR0VUX0NGRywgYW5zd2VyKSk7CiAgICBDSEVDSyhhbnN3ZXIucGF5bG9hZF9ieXRlcyA9PSBwYXlsb2FkLnNpemUoKSAmJiBhbnN3ZXIucGFyYW1fY291bnQgPT0gMSk7CiAgICBDSEVDSyghc3RkOjptZW1jbXAoYW5zd2VyLnBheWxvYWQsIHBheWxvYWQuZGF0YSgpLCBwYXlsb2FkLnNpemUoKSkpOwoKICAgIHJlc2V0KCk7IGIgPSByZXF1ZXN0KEFSX09QX0dSQVBIX1NUQVJULCAzMCk7CiAgICBDSEVDSyghY29tbWFuZCgodWludDMyX3QpYi5zaXplKCksIGIuZGF0YSgpLCBBUl9PUF9HUkFQSF9TVE9QKSk7CiAgICBDSEVDSyhzZW50LmVtcHR5KCkgJiYgbmF0aXZlX2F1ZGlvX3N0YXRzWzFdID09IC02MSk7CiAgICByZXNldCgpOyBzZW5kUmVzdWx0ID0gLTE7CiAgICBDSEVDSyghY29tbWFuZCgodWludDMyX3QpYi5zaXplKCksIGIuZGF0YSgpLCBBUl9PUF9HUkFQSF9TVEFSVCkpOwogICAgQ0hFQ0soY2xvY2tNcyA9PSAwKTsKICAgIHJlc2V0KCk7CiAgICBzdGQ6OnZlY3Rvcjx1aW50OF90PiBtYWxmb3JtZWQoR1BSX0hFQURFUl9CWVRFUywgMCk7CiAgICBkc3BSZWNlaXZlKG51bGxwdHIsIG1hbGZvcm1lZC5kYXRhKCksICh1aW50MzJfdCltYWxmb3JtZWQuc2l6ZSgpKTsKICAgIENIRUNLKCFuZXh0QW5zd2VyKGFuc3dlciwgMTApICYmIGNsb2NrTXMgPD0gMTUpOwogICAgc3RkOjpwcmludGYoIlBBU1MgYXVkaW8gY29tbWFuZDogJXUgY2hlY2tzXG4iLCBjaGVja3MpOwp9Cg==
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Real AudioProbe functions with a deterministic clock, GLINK peer and locks.
+#include <cstdint>
+#include <cstdio>
+#include <cstdlib>
+#include <cstring>
+#include <vector>
+#include "ShengGpr.h"
+#include "ShengAudioReach.h"
+
+static unsigned checks;
+#define CHECK(v) do { ++checks; if (!(v)) { std::fprintf(stderr, "FAIL line %d: %s\n", __LINE__, #v); std::exit(1); } } while (0)
+constexpr uint32_t kMessage = GPR_MAX_PACKET, kRing = 16, kPort = 0x2001;
+constexpr int kMillisecondScale = 1, THREAD_UNINT = 0;
+static uint64_t clockMs;
+static uint64_t nowMs() { return clockMs++; }
+static void IOSimpleLockLock(void *) {}
+static void IOSimpleLockUnlock(void *) {}
+static void IOLockLock(void *) {}
+static void IOLockUnlock(void *) {}
+static void IOLockWakeup(void *, void *, bool) {}
+static void clock_interval_to_deadline(uint32_t ms, int, uint64_t *deadline) { *deadline = clockMs + ms; }
+static void IOLockSleepDeadline(void *, void *, uint64_t deadline, int) { clockMs = deadline; }
+static struct {
+    void *lock, *ringLock, *channel;
+    struct RingSlot { uint32_t length; uint8_t data[kMessage]; };
+    RingSlot ringStorage[kRing];
+    RingSlot *ring;
+    uint32_t ringHead, ringCount, token, handle, rxRejected, rxOverflow, serving;
+    struct {uint32_t endpoint;} playback, capture;
+} gAudio;
+static int32_t native_audio_stats[16], native_mic_stats[16], native_audio_passed;
+static std::vector<std::vector<uint8_t>> replies;
+static std::vector<uint32_t> handled;
+static std::vector<uint8_t> sent;
+static int sendResult;
+static unsigned sendCount;
+static int failedStage;
+static void IOSleep(unsigned ms) { clockMs += ms; }
+static void fail(int stage) { failedStage = stage; }
+static int sheng_adsp_send(void *, const void *, uint32_t);
+static void handle(const ArAnswer &a) { handled.push_back(a.opcode); }
+#include "audio-command-production.inc"
+
+static int sheng_adsp_send(void *, const void *data, uint32_t size) {
+    const auto *bytes = static_cast<const uint8_t *>(data);
+    ++sendCount;
+    sent.assign(bytes, bytes + size);
+    if (!sendResult) for (const auto &reply : replies) dspReceive(nullptr, reply.data(), (uint32_t)reply.size());
+    return sendResult;
+}
+static void reset() {
+    std::memset(&gAudio, 0, sizeof gAudio);
+    gAudio.ring = gAudio.ringStorage;
+    std::memset(native_audio_stats, 0, sizeof native_audio_stats);
+    std::memset(native_mic_stats, 0, sizeof native_mic_stats);
+    native_audio_passed = 0; clockMs = 0; sendResult = 0; sendCount = 0; failedStage = 0;
+    replies.clear(); handled.clear(); sent.clear();
+    gAudio.playback.endpoint=AR_IID_PLAY_SHMEM; gAudio.capture.endpoint=AR_IID_CAP_SHMEM;
+}
+static void put32(std::vector<uint8_t> &b, size_t at, uint32_t v) {
+    CHECK(at + 4 <= b.size());
+    for (unsigned i = 0; i < 4; ++i) b[at + i] = (uint8_t)(v >> (i * 8));
+}
+static std::vector<uint8_t> reply(uint32_t opcode, uint32_t token, uint32_t src, const std::vector<uint8_t> &payload) {
+    std::vector<uint8_t> b(GPR_MAX_PACKET);
+    GprPacket p = {};
+    p.version = GPR_VERSION; p.header_bytes = GPR_HEADER_BYTES;
+    p.src_domain = GPR_DOMAIN_ADSP; p.dst_domain = GPR_DOMAIN_APPS;
+    p.src_port = src; p.dst_port = kPort; p.token = token; p.opcode = opcode;
+    const uint32_t n = gpr_encode(b.data(), (uint32_t)b.size(), &p, payload.data(), (uint32_t)payload.size());
+    CHECK(n); b.resize(n); return b;
+}
+static std::vector<uint8_t> basic(uint32_t opcode, uint32_t token, uint32_t src, uint32_t status = 0) {
+    std::vector<uint8_t> p(8); put32(p, 0, opcode); put32(p, 4, status);
+    return reply(GPR_OP_BASIC_RESULT, token, src, p);
+}
+static std::vector<uint8_t> request(uint32_t opcode, uint32_t token) {
+    std::vector<uint8_t> b(GPR_MAX_PACKET);
+    uint32_t n = opcode == AR_OP_MEM_MAP ? ar_map(b.data(), (uint32_t)b.size(), kPort, token, 0x1d0000000ULL, 4096) :
+        ar_graph_command(b.data(), (uint32_t)b.size(), kPort, token, opcode, AR_SG_PLAY);
+    CHECK(n); b.resize(n); return b;
+}
+static std::vector<uint8_t> getReply(uint32_t token, uint32_t mid, uint32_t present = 1) {
+    std::vector<uint8_t> p(60);
+    put32(p, 4, AR_AMDB_IID); put32(p, 8, AR_PARAM_MODULE_VERSION_INFO); put32(p, 12, 40);
+    put32(p, 20, GPR_DOMAIN_ADSP); put32(p, 24, 1); put32(p, 28, mid);
+    put32(p, 36, present); put32(p, 40, 2); put32(p, 44, 7);
+    return reply(AR_OP_GET_CFG_DONE, token, AR_AMDB_IID, p);
+}
+int main() {
+    reset();
+    std::vector<uint8_t> full(kMessage + 1, 0x5a);
+    dspReceive(nullptr, nullptr, kMessage);
+    dspReceive(nullptr, full.data(), GPR_HEADER_BYTES - 1);
+    dspReceive(nullptr, full.data(), (uint32_t)full.size());
+    CHECK(gAudio.rxRejected == 3 && !gAudio.ringCount);
+    dspReceive(nullptr, full.data(), kMessage);
+    CHECK(gAudio.ringCount == 1 && gAudio.ring[0].length == kMessage);
+    CHECK(!std::memcmp(gAudio.ring[0].data, full.data(), kMessage));
+    for (uint32_t i = 1; i < kRing; ++i) dspReceive(nullptr, full.data(), kMessage);
+    dspReceive(nullptr, full.data(), kMessage);
+    CHECK(gAudio.ringCount == kRing && gAudio.rxOverflow == 1 && gAudio.rxRejected == 3);
+
+    reset();
+    auto b = request(AR_OP_GRAPH_START, 9);
+    replies = {basic(AR_OP_GRAPH_START, 8, AR_APM_IID), basic(AR_OP_GRAPH_STOP, 9, AR_APM_IID),
+               basic(AR_OP_GRAPH_START, 9, AR_AMDB_IID), basic(AR_OP_GRAPH_START, 9, AR_APM_IID)};
+    CHECK(command((uint32_t)b.size(), b.data(), AR_OP_GRAPH_START));
+    CHECK(gAudio.ringCount == 0 && native_audio_stats[1] == 0);
+
+    reset();
+    b = request(AR_OP_GRAPH_START, 9);
+    auto wrong = basic(AR_OP_GRAPH_START, 9, AR_APM_IID); wrong[4] = GPR_DOMAIN_MODEM;
+    replies = {wrong};
+    CHECK(!command((uint32_t)b.size(), b.data(), AR_OP_GRAPH_START));
+    CHECK(native_audio_stats[1] == -60 && clockMs <= 2010);
+
+    reset();
+    b = request(AR_OP_GRAPH_START, 9);
+    replies = {basic(AR_OP_GRAPH_START, 9, AR_APM_IID, 5)};
+    CHECK(!command((uint32_t)b.size(), b.data(), AR_OP_GRAPH_START));
+    CHECK(native_audio_stats[1] == 5);
+
+    reset();
+    b = request(AR_OP_MEM_MAP, 12);
+    replies = {basic(AR_OP_MEM_MAP, 12, AR_APM_IID)};
+    CHECK(!command((uint32_t)b.size(), b.data(), AR_OP_MEM_MAP));
+    CHECK(!gAudio.handle && native_audio_stats[1] == -60);
+    reset();
+    std::vector<uint8_t> map(4); put32(map, 0, 0xabc);
+    replies = {basic(AR_OP_MEM_MAP, 12, AR_APM_IID), reply(AR_OP_MEM_MAP_DONE, 11, AR_APM_IID, map),
+               reply(AR_OP_MEM_MAP_DONE, 12, AR_APM_IID, map)};
+    CHECK(command((uint32_t)b.size(), b.data(), AR_OP_MEM_MAP));
+    CHECK(gAudio.handle == 0xabc && native_audio_stats[3] == 0xabc);
+
+    reset();
+    b = request(AR_OP_GRAPH_STOP, 13); gAudio.serving = 1;
+    std::vector<uint8_t> written(16), captured(24);
+    replies = {reply(AR_OP_WRITE_DONE, 100, AR_IID_PLAY_SHMEM, written),
+               reply(AR_OP_READ_DONE, 101, AR_IID_CAP_SHMEM, captured),
+               reply(AR_OP_WRITE_DONE, 102, AR_AMDB_IID, written), basic(AR_OP_GRAPH_STOP, 13, AR_APM_IID)};
+    CHECK(command((uint32_t)b.size(), b.data(), AR_OP_GRAPH_STOP));
+    CHECK(handled.size() == 2 && native_audio_passed == 2);
+    CHECK(handled[0] == AR_OP_WRITE_DONE && handled[1] == AR_OP_READ_DONE);
+
+    // A stock writer has a different IID. It must progress during any command.
+    reset();gAudio.serving=1;gAudio.playback.endpoint=0x4001;
+    b=request(AR_OP_GRAPH_STOP,14);
+    replies={reply(AR_OP_WRITE_DONE,100,0x4001,written),
+             reply(AR_OP_WRITE_DONE,101,AR_IID_PLAY_SHMEM,written),
+             basic(AR_OP_GRAPH_STOP,14,AR_APM_IID)};
+    CHECK(command((uint32_t)b.size(),b.data(),AR_OP_GRAPH_STOP));
+    CHECK(handled.size()==1 && native_audio_passed==1 && handled[0]==AR_OP_WRITE_DONE);
+
+    reset();
+    ArModuleVersion version;
+    replies = {basic(AR_OP_GET_CFG, 1, AR_AMDB_IID), getReply(0, AR_MOD_PCM_CNV), getReply(1, AR_MOD_PCM_CNV)};
+    CHECK(queryModuleVersion(AR_MOD_PCM_CNV, version) == ArModulePresent);
+    CHECK(version.module_id == AR_MOD_PCM_CNV && version.major == 2 && version.minor == 7);
+    CHECK(gAudio.ringCount == 0);
+    reset();
+    replies = {basic(AR_OP_GET_CFG, 1, AR_AMDB_IID)};
+    CHECK(queryModuleVersion(AR_MOD_PCM_CNV, version) == ArModuleQueryFailed);
+    CHECK(!version.is_present && native_audio_stats[1] == -60);
+    reset(); replies = {getReply(1, AR_MOD_PCM_CNV, 0)};
+    CHECK(queryModuleVersion(AR_MOD_PCM_CNV, version) == ArModuleAbsent);
+    reset(); replies = {getReply(1, AR_MOD_PCM_DEC)};
+    CHECK(queryModuleVersion(AR_MOD_PCM_CNV, version) == ArModuleQueryBad);
+    CHECK(!version.response_valid && !version.parameter_valid && !version.module_valid);
+
+    reset();
+    auto remoteError = getReply(1, AR_MOD_PCM_CNV);
+    put32(remoteError, GPR_HEADER_BYTES, 7);
+    put32(remoteError, GPR_HEADER_BYTES + 32, 9);
+    replies = {remoteError};
+    CHECK(queryModuleVersion(AR_MOD_PCM_CNV, version) == ArModuleQueryFailed);
+    CHECK(version.response_valid && version.parameter_valid && version.module_valid);
+    CHECK(version.response_status == 7 && version.parameter_error == 0 && version.error_code == 9);
+    CHECK(version.is_present == 1 && version.module_id == AR_MOD_PCM_CNV);
+
+    reset();
+    remoteError = getReply(1, AR_MOD_PCM_CNV);
+    put32(remoteError, GPR_HEADER_BYTES + 16, 4);
+    replies = {remoteError};
+    CHECK(queryModuleVersion(AR_MOD_PCM_CNV, version) == ArModuleQueryFailed);
+    CHECK(version.module_valid && version.is_present == 1 && version.parameter_error == 4);
+
+    reset(); replies = {basic(AR_OP_GET_CFG, 1, AR_AMDB_IID, 6)};
+    CHECK(queryModuleVersion(AR_MOD_PCM_CNV, version) == ArModuleQueryFailed);
+    CHECK(version.response_valid && version.response_status == 6 && !version.parameter_valid && !version.module_valid);
+
+    reset();
+    std::vector<uint8_t> state(4); put32(state, 0, 1);
+    auto wrongState = reply(GPR_OP_APM_SPF_STATE, 1, GPR_PORT_APM, state);
+    wrongState[4] = GPR_DOMAIN_MODEM;
+    replies = {reply(GPR_OP_APM_SPF_STATE, 0, GPR_PORT_APM, state), wrongState,
+               reply(GPR_OP_APM_SPF_STATE, 1, AR_AMDB_IID, state), basic(GPR_OP_APM_GET_SPF_STATE, 0, GPR_PORT_APM, 5),
+               basic(GPR_OP_APM_GET_SPF_STATE, 1, GPR_PORT_APM), reply(GPR_OP_APM_SPF_STATE, 1, GPR_PORT_APM, state)};
+    CHECK(dspReady() && sendCount == 1 && !failedStage && native_audio_stats[1] == 1);
+    CHECK(gAudio.ringCount == 0);
+
+    reset(); replies = {reply(GPR_OP_APM_SPF_STATE, 0, GPR_PORT_APM, state)};
+    CHECK(!dspReady() && sendCount == 100 && failedStage == 51);
+    CHECK(clockMs <= 111000);
+    reset(); replies = {basic(GPR_OP_APM_GET_SPF_STATE, 1, GPR_PORT_APM)};
+    CHECK(!dspReady() && failedStage == 51 && clockMs >= 1000);
+    reset(); sendResult = -1;
+    CHECK(!dspReady() && sendCount == 100 && failedStage == 51);
+
+    reset();
+    uint8_t cfg[GPR_MAX_PACKET];
+    const ArParam param = {AR_IID_PLAY_CNV, 0x08001008u, 200, nullptr};
+    const uint32_t n = ar_get_cfg(cfg, sizeof cfg, kPort, 20, AR_APM_IID, &param, 1);
+    CHECK(n);
+    std::vector<uint8_t> payload(220, 0);
+    put32(payload, 4, param.module_instance_id); put32(payload, 8, param.param_id); put32(payload, 12, 200);
+    for (size_t i = 20; i < payload.size(); ++i) payload[i] = (uint8_t)i;
+    replies = {reply(AR_OP_GET_CFG_DONE, 20, AR_APM_IID, payload)};
+    CHECK(replies[0].size() > 128);
+    ArAnswer answer;
+    CHECK(exchange(n, cfg, AR_OP_GET_CFG, answer));
+    CHECK(answer.payload_bytes == payload.size() && answer.param_count == 1);
+    CHECK(!std::memcmp(answer.payload, payload.data(), payload.size()));
+
+    reset(); b = request(AR_OP_GRAPH_START, 30);
+    CHECK(!command((uint32_t)b.size(), b.data(), AR_OP_GRAPH_STOP));
+    CHECK(sent.empty() && native_audio_stats[1] == -61);
+    reset(); sendResult = -1;
+    CHECK(!command((uint32_t)b.size(), b.data(), AR_OP_GRAPH_START));
+    CHECK(clockMs == 0);
+    reset();
+    std::vector<uint8_t> malformed(GPR_HEADER_BYTES, 0);
+    dspReceive(nullptr, malformed.data(), (uint32_t)malformed.size());
+    CHECK(!nextAnswer(answer, 10) && clockMs <= 15);
+    std::printf("PASS audio command: %u checks\n", checks);
+}

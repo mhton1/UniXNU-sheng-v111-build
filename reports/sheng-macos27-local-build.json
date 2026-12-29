@@ -1,1 +1,38 @@
-ewogICJkZXZpY2UiOiAic2hlbmciLAogICJvc19wcm9maWxlIjogIm1hY29zLTI3LjMtMjZDNTAzNXIiLAogICJidWlsZCI6IHsKICAgICJsb2NhdGlvbiI6ICJsb2NhbCIsCiAgICAiY29yZV9yZXZpc2lvbiI6ICJmYmQ5OGJhMWMxNTgzNTNlOTQ0NTI4MGRkYWI2MTc4ZjQyZDIzNGUyIiwKICAgICJkZXZpY2VfcmV2aXNpb24iOiAiOTNkNTIxODFiNDc3ODdmNTkxOGIxYTRkZjU5M2EyNGIxOTlmMjQ1NSIsCiAgICAiZ3B1X2tlcm5lbF9yZXZpc2lvbiI6ICJlYjZkNWFmODgwZTZhZGNkMWM0NDk1YTI5YzA2ZmIzOGQ1OWFkY2QwIiwKICAgICJtZXRhbF9yZXZpc2lvbiI6ICIwZTAxOGRjY2Q4Y2E1MjVmNzQ3NmY2MjE3ZmJlZTI1MThjZDc3NzBmIiwKICAgICJuYXRpdmVfbGluayI6ICJzdWNjZXNzIiwKICAgICJwcmVsaW5rIjogInN1Y2Nlc3MiLAogICAgImtlcm5lbF9ieXRlcyI6IDE0MzgwMjM2OCwKICAgICJrZXJuZWxfc2hhMjU2IjogIjMxNzRkNTFhM2NiNzkxNDk2MTI4YTk1NDgwMTkzOGVhNzJmYzM5OWU5MDcwZjJlNTcxMjQ3MjVhNjNjYTI0OWYiLAogICAgInNkayI6ICJpUGhvbmVPUzI2LjUiLAogICAgImNhY2hlZF94bnVfYnVpbGQiOiA0MzY4NDgxMzYzNAogIH0sCiAgImdwdSI6IHsKICAgICJ0cmFuc2xhdG9yIjogIjQwMGVmZTc5MzJmMmE0YWNjYzdiZmE3NGY0NDQzMjgxZjQ2YmU1NGMiLAogICAgInJ1bnRpbWUiOiAiOTdkYzk0Nzg0MjRhNmZlYmY4MWQwODc5MjNlNDg4YTMiLAogICAgInNpZ25lZF9kaWFnbm9zdGljX2ltYWdlcyI6IDcsCiAgICAic2hhZGVyX2NoZWNrcG9pbnRzIjogInByZXNlcnZlZCIsCiAgICAicG9saWN5X2lucHV0X3JldmlzaW9uIjogMwogIH0sCiAgImltYWdlIjogewogICAgImJ5dGVzIjogOTk5MDk2MzIsCiAgICAiZW5jb2RlZF9yYW1kaXNrX2J5dGVzIjogOTg3MzgzMjgsCiAgICAibG9naWNhbF9mYXRfYnl0ZXMiOiAyNjg0MzU0NTYsCiAgICAicHJlc2VydmVfZGF0YSI6IHRydWUsCiAgICAicm9vdF9wb2xpY3lfc2lnbmF0dXJlc192ZXJpZmllZCI6IDMsCiAgICAia2VybmVsX3BvbGljeV9hbmNob3IiOiAibWF0Y2hlZCIKICB9LAogICJ1bmF0dGVuZGVkIjogewogICAgImZyZXNoX2NhcHR1cmUiOiAidW5pcXVlIGJ1aWxkLXRhZyByZXF1aXJlZCIsCiAgICAicmVhZGVyIjogIkxpbnV4IDcuMy40IiwKICAgICJyZXR1cm5fdGFyZ2V0IjogImZhc3Rib290IgogIH0sCiAgImhhcmR3YXJlX3F1YWxpZmljYXRpb24iOiAicGVuZGluZyIKfQo=
+{
+  "device": "sheng",
+  "os_profile": "macos-27.3-26C5035r",
+  "build": {
+    "location": "local",
+    "core_revision": "fbd98ba1c158353e9445280ddab6178f42d234e2",
+    "device_revision": "93d52181b47787f5918b1a4df593a24b199f2455",
+    "gpu_kernel_revision": "eb6d5af880e6adcd1c4495a29c06fb38d59adcd0",
+    "metal_revision": "0e018dccd8ca525f7476f6217fbee2518cd7770f",
+    "native_link": "success",
+    "prelink": "success",
+    "kernel_bytes": 143802368,
+    "kernel_sha256": "3174d51a3cb791496128a954801938ea72fc399e9070f2e57124725a63ca249f",
+    "sdk": "iPhoneOS26.5",
+    "cached_xnu_build": 43684813634
+  },
+  "gpu": {
+    "translator": "400efe7932f2a4accc7bfa74f4443281f46be54c",
+    "runtime": "97dc9478424a6febf81d087923e488a3",
+    "signed_diagnostic_images": 7,
+    "shader_checkpoints": "preserved",
+    "policy_input_revision": 3
+  },
+  "image": {
+    "bytes": 99909632,
+    "encoded_ramdisk_bytes": 98738328,
+    "logical_fat_bytes": 268435456,
+    "preserve_data": true,
+    "root_policy_signatures_verified": 3,
+    "kernel_policy_anchor": "matched"
+  },
+  "unattended": {
+    "fresh_capture": "unique build-tag required",
+    "reader": "Linux 7.3.4",
+    "return_target": "fastboot"
+  },
+  "hardware_qualification": "pending"
+}

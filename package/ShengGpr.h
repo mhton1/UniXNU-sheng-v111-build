@@ -1,1 +1,71 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KLyogVGhlIGF1ZGlvIERTUCdzIHBhY2tldCByb3V0ZXIgKEdQUikgb24gdGhlIEdMSU5LIGNoYW5uZWwgImFkc3BfYXBwcyI6IGV2ZXJ5IHBhY2tldCBzdGFydHMgd2l0aCBhIDI0LWJ5dGUgaGVhZGVyICh2ZXJzaW9uIGFuZCBoZWFkZXIKICogc2l6ZSBpbiB3b3JkcywgdG90YWwgc2l6ZSwgZGVzdGluYXRpb24gYW5kIHNvdXJjZSBkb21haW4sIHNvdXJjZSBhbmQgZGVzdGluYXRpb24gcG9ydCwgdG9rZW4sIG9wY29kZSkgZm9sbG93ZWQgYnkgdGhlIHBheWxvYWQuIFRoaXMKICogaXMgdGhlIGNvZGVjIGFuZCB0aGUgZmlyc3QgZXhjaGFuZ2UgYW4gYXVkaW8gY2xpZW50IG1ha2VzOiBhc2tpbmcgdGhlIERTUCdzIGF1ZGlvIGZyYW1ld29yayBtYW5hZ2VyIChBUE0pIHdoZXRoZXIgdGhlIGZyYW1ld29yayBpcwogKiByZWFkeS4gTm8gSS9PIGFuZCBubyB3YWl0czogdGhlIG93bmVyIHNlbmRzIHRoZSBieXRlcywgZmVlZHMgYmFjayB3aGF0IGFycml2ZXMgYW5kIHJ1bnMgdGhlIHJldHJ5IGFuZCBhbnN3ZXIgdGltZXJzLiAqLwojaWZuZGVmIFNIRU5HX0dQUl9ICiNkZWZpbmUgU0hFTkdfR1BSX0gKI2luY2x1ZGUgPHN0ZGludC5oPgojaWZkZWYgX19jcGx1c3BsdXMKZXh0ZXJuICJDIiB7CiNlbmRpZgoKI2RlZmluZSBHUFJfSEVBREVSX0JZVEVTIDI0dQojZGVmaW5lIEdQUl9WRVJTSU9OIDB1CiNkZWZpbmUgR1BSX0RPTUFJTl9NT0RFTSAxdQojZGVmaW5lIEdQUl9ET01BSU5fQURTUCAydQojZGVmaW5lIEdQUl9ET01BSU5fQVBQUyAzdQojZGVmaW5lIEdQUl9QT1JUX0FQTSAxdSAgICAgICAgICAgICAgICAgICAgICAgLyogdGhlIEFQTSBtb2R1bGUgaW5zdGFuY2UsIGFuZCB0aGUgcG9ydCBpdHMgY2xpZW50IHVzZXMgKi8KI2RlZmluZSBHUFJfT1BfQkFTSUNfUkVTVUxUIDB4MDIwMDEwMDV1ICAgICAgLyogcGF5bG9hZCB7b3Bjb2RlLCBzdGF0dXN9ICovCiNkZWZpbmUgR1BSX09QX0FQTV9HRVRfU1BGX1NUQVRFIDB4MDEwMDEwMjF1CiNkZWZpbmUgR1BSX09QX0FQTV9TUEZfU1RBVEUgMHgwMjAwMTAwN3UgICAgIC8qIHBheWxvYWQge3N0YXR1c306IDEgcmVhZHkgKi8KI2RlZmluZSBHUFJfTUFYX1BBQ0tFVCA1MTJ1Cgp0eXBlZGVmIHN0cnVjdCB7CiAgICB1aW50MzJfdCB2ZXJzaW9uLCBoZWFkZXJfYnl0ZXMsIHNpemU7CiAgICB1aW50MzJfdCBkc3RfZG9tYWluLCBzcmNfZG9tYWluLCBzcmNfcG9ydCwgZHN0X3BvcnQsIHRva2VuLCBvcGNvZGU7CiAgICBjb25zdCB1aW50OF90ICpwYXlsb2FkOwogICAgdWludDMyX3QgcGF5bG9hZF9ieXRlczsKfSBHcHJQYWNrZXQ7CgplbnVtIHtHcHJPayA9IDAsIEdwclNob3J0ID0gLTEsIEdwckJhZFZlcnNpb24gPSAtMiwgR3ByQmFkSGVhZGVyID0gLTMsIEdwckJhZFNpemUgPSAtNH07CgovKiBXcml0ZXMgaGVhZGVyIGFuZCBwYXlsb2FkIGludG8gb3V0OyByZXR1cm5zIHRoZSBwYWNrZXQgc2l6ZSwgb3IgMCB3aGVuIGl0IGRvZXMgbm90IGZpdC4gKi8KdWludDMyX3QgZ3ByX2VuY29kZSh1aW50OF90ICpvdXQsIHVpbnQzMl90IGNhcGFjaXR5LCBjb25zdCBHcHJQYWNrZXQgKnAsIGNvbnN0IHZvaWQgKnBheWxvYWQsIHVpbnQzMl90IHBheWxvYWRfYnl0ZXMpOwovKiBQYXJzZXMgYSByZWNlaXZlZCBwYWNrZXQgKGxlbmd0aDogdGhlIGJ5dGVzIHJlY2VpdmVkOyB0aGUgcGFja2V0IG1heSBiZSBzaG9ydGVyKS4gUmV0dXJucyBHcHJPayBvciBhbiBlcnJvci4gKi8KaW50IGdwcl9kZWNvZGUoY29uc3QgdWludDhfdCAqaW4sIHVpbnQzMl90IGxlbmd0aCwgR3ByUGFja2V0ICpwKTsKLyogQSBiYXNpYyByZXN1bHQncyB7b3Bjb2RlLCBzdGF0dXN9OyByZXR1cm5zIDAgd2hlbiB0aGUgcGFja2V0IGlzIG9uZS4gKi8KaW50IGdwcl9iYXNpY19yZXN1bHQoY29uc3QgR3ByUGFja2V0ICpwLCB1aW50MzJfdCAqb3Bjb2RlLCB1aW50MzJfdCAqc3RhdHVzKTsKCi8qIFZhbHVlLW9ubHkgcmVxdWVzdCBpZGVudGl0eSwgc2FmZSB0byBrZWVwIGFmdGVyIHRoZSB0cmFuc21pdCBidWZmZXIgaXMgcmV1c2VkLiAqLwp0eXBlZGVmIHN0cnVjdCB7CiAgICB1aW50MzJfdCBzcmNfZG9tYWluLCBkc3RfZG9tYWluLCBzcmNfcG9ydCwgZHN0X3BvcnQsIHRva2VuLCBvcGNvZGUsIGV4cGVjdGVkX29wY29kZTsKfSBHcHJDb21tYW5kOwplbnVtIHtHcHJVbm1hdGNoZWQgPSAwLCBHcHJNYXRjaGVkUmVzcG9uc2UgPSAxLCBHcHJNYXRjaGVkQmFzaWMgPSAyfTsKLyogUmV0dXJucyBHcHJPaywgb3IgYSBkZWNvZGUgZXJyb3IuIGV4cGVjdGVkX29wY29kZSBtdXN0IGJlIG5vbnplcm8uICovCmludCBncHJfY29tbWFuZF9pbml0KEdwckNvbW1hbmQgKmMsIGNvbnN0IHVpbnQ4X3QgKnJlcXVlc3QsIHVpbnQzMl90IGxlbmd0aCwgdWludDMyX3QgZXhwZWN0ZWRfb3Bjb2RlKTsKLyogUmV2ZXJzZWQgZG9tYWlucy9wb3J0cyBhbmQgdG9rZW4gbXVzdCBhbGwgbWF0Y2guIEEgYmFzaWMgcmVzdWx0IG11c3QgbmFtZSB0aGUgb3JpZ2luYWwgY29tbWFuZC4KICogVGhpcyBjaGVja3MgaWRlbnRpdHksIG5vdCBzdWNjZXNzOiB0aGUgY2FsbGVyIG11c3QgY2hlY2sgdGhlIHJlc3BvbnNlIHN0YXR1cyBhbmQga2luZC4gKi8KaW50IGdwcl9jb21tYW5kX21hdGNoZXMoY29uc3QgR3ByQ29tbWFuZCAqYywgY29uc3QgR3ByUGFja2V0ICpwKTsKCi8qIEFza2luZyB0aGUgQVBNIHdoZXRoZXIgdGhlIGZyYW1ld29yayBpcyByZWFkeTogb25lIHF1ZXJ5IGluIGZsaWdodDsgYSAibm90IHJlYWR5IiBhbnN3ZXIgb3IgYSB0aW1lb3V0IGxldHMgdGhlIG93bmVyIGFzayBhZ2FpbiBhZnRlcgogKiBpdHMgcmV0cnkgcGF1c2UsIHVwIHRvIG1heF9xdWVyaWVzLiAqLwplbnVtIHtTcGZJZGxlLCBTcGZXYWl0aW5nLCBTcGZSZWFkeSwgU3BmR2F2ZVVwfTsKZW51bSB7U3BmSWdub3JlZCA9IDAsIFNwZk5vdFJlYWR5ID0gMSwgU3BmSXNSZWFkeSA9IDIsIFNwZkVycm9yID0gMywgU3BmRG9uZSA9IDR9Owp0eXBlZGVmIHN0cnVjdCB7CiAgICB1aW50MzJfdCBwb3J0LCB0b2tlbiwgc3RhdGUsIHF1ZXJpZXMsIG1heF9xdWVyaWVzOwogICAgdWludDMyX3QgYW5zd2VycywgZXJyb3JzLCB0aW1lb3V0cywgaWdub3JlZCwgbGFzdF9zdGF0dXMsIGxhc3Rfb3Bjb2RlOwp9IEdwclNwZlByb2JlOwoKdm9pZCBncHJfc3BmX2luaXQoR3ByU3BmUHJvYmUgKnMsIHVpbnQzMl90IHBvcnQsIHVpbnQzMl90IG1heF9xdWVyaWVzKTsKLyogVGhlIHF1ZXJ5IHRvIHNlbmQgbm93LCBvciAwIChvbmUgaW4gZmxpZ2h0LCByZWFkeSwgb3Igb3V0IG9mIHRyaWVzKS4gKi8KdWludDMyX3QgZ3ByX3NwZl9uZXh0KEdwclNwZlByb2JlICpzLCB1aW50OF90IG91dFtHUFJfSEVBREVSX0JZVEVTXSk7Ci8qIEEgcGFja2V0IGZyb20gdGhlIGNoYW5uZWw7IHJldHVybnMgb25lIG9mIHRoZSBTcGYqIHJlc3VsdHMuIFNwZkVycm9yOiB0aGUgQVBNIHJlZnVzZWQgdGhlIHF1ZXJ5IChzdGF0dXMgaW4gbGFzdF9zdGF0dXMpLiAqLwppbnQgZ3ByX3NwZl9yZWNlaXZlKEdwclNwZlByb2JlICpzLCBjb25zdCB1aW50OF90ICpkYXRhLCB1aW50MzJfdCBsZW5ndGgpOwovKiBUaGUgb3duZXIncyBhbnN3ZXIgdGltZXIgcmFuIG91dC4gUmV0dXJucyBTcGZEb25lIHdoZW4gb3V0IG9mIHRyaWVzLCBlbHNlIFNwZklnbm9yZWQuICovCmludCBncHJfc3BmX3RpbWVvdXQoR3ByU3BmUHJvYmUgKnMpOwoKI2lmZGVmIF9fY3BsdXNwbHVzCn0KI2VuZGlmCiNlbmRpZgo=
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+/* The audio DSP's packet router (GPR) on the GLINK channel "adsp_apps": every packet starts with a 24-byte header (version and header
+ * size in words, total size, destination and source domain, source and destination port, token, opcode) followed by the payload. This
+ * is the codec and the first exchange an audio client makes: asking the DSP's audio framework manager (APM) whether the framework is
+ * ready. No I/O and no waits: the owner sends the bytes, feeds back what arrives and runs the retry and answer timers. */
+#ifndef SHENG_GPR_H
+#define SHENG_GPR_H
+#include <stdint.h>
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+#define GPR_HEADER_BYTES 24u
+#define GPR_VERSION 0u
+#define GPR_DOMAIN_MODEM 1u
+#define GPR_DOMAIN_ADSP 2u
+#define GPR_DOMAIN_APPS 3u
+#define GPR_PORT_APM 1u                       /* the APM module instance, and the port its client uses */
+#define GPR_OP_BASIC_RESULT 0x02001005u      /* payload {opcode, status} */
+#define GPR_OP_APM_GET_SPF_STATE 0x01001021u
+#define GPR_OP_APM_SPF_STATE 0x02001007u     /* payload {status}: 1 ready */
+#define GPR_MAX_PACKET 512u
+
+typedef struct {
+    uint32_t version, header_bytes, size;
+    uint32_t dst_domain, src_domain, src_port, dst_port, token, opcode;
+    const uint8_t *payload;
+    uint32_t payload_bytes;
+} GprPacket;
+
+enum {GprOk = 0, GprShort = -1, GprBadVersion = -2, GprBadHeader = -3, GprBadSize = -4};
+
+/* Writes header and payload into out; returns the packet size, or 0 when it does not fit. */
+uint32_t gpr_encode(uint8_t *out, uint32_t capacity, const GprPacket *p, const void *payload, uint32_t payload_bytes);
+/* Parses a received packet (length: the bytes received; the packet may be shorter). Returns GprOk or an error. */
+int gpr_decode(const uint8_t *in, uint32_t length, GprPacket *p);
+/* A basic result's {opcode, status}; returns 0 when the packet is one. */
+int gpr_basic_result(const GprPacket *p, uint32_t *opcode, uint32_t *status);
+
+/* Value-only request identity, safe to keep after the transmit buffer is reused. */
+typedef struct {
+    uint32_t src_domain, dst_domain, src_port, dst_port, token, opcode, expected_opcode;
+} GprCommand;
+enum {GprUnmatched = 0, GprMatchedResponse = 1, GprMatchedBasic = 2};
+/* Returns GprOk, or a decode error. expected_opcode must be nonzero. */
+int gpr_command_init(GprCommand *c, const uint8_t *request, uint32_t length, uint32_t expected_opcode);
+/* Reversed domains/ports and token must all match. A basic result must name the original command.
+ * This checks identity, not success: the caller must check the response status and kind. */
+int gpr_command_matches(const GprCommand *c, const GprPacket *p);
+
+/* Asking the APM whether the framework is ready: one query in flight; a "not ready" answer or a timeout lets the owner ask again after
+ * its retry pause, up to max_queries. */
+enum {SpfIdle, SpfWaiting, SpfReady, SpfGaveUp};
+enum {SpfIgnored = 0, SpfNotReady = 1, SpfIsReady = 2, SpfError = 3, SpfDone = 4};
+typedef struct {
+    uint32_t port, token, state, queries, max_queries;
+    uint32_t answers, errors, timeouts, ignored, last_status, last_opcode;
+} GprSpfProbe;
+
+void gpr_spf_init(GprSpfProbe *s, uint32_t port, uint32_t max_queries);
+/* The query to send now, or 0 (one in flight, ready, or out of tries). */
+uint32_t gpr_spf_next(GprSpfProbe *s, uint8_t out[GPR_HEADER_BYTES]);
+/* A packet from the channel; returns one of the Spf* results. SpfError: the APM refused the query (status in last_status). */
+int gpr_spf_receive(GprSpfProbe *s, const uint8_t *data, uint32_t length);
+/* The owner's answer timer ran out. Returns SpfDone when out of tries, else SpfIgnored. */
+int gpr_spf_timeout(GprSpfProbe *s);
+
+#ifdef __cplusplus
+}
+#endif
+#endif

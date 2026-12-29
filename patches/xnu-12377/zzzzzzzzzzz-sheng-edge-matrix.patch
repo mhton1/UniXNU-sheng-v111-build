@@ -1,1 +1,167 @@
-QSB0d28tY2x1c3RlciBFZGdlIG1hdHJpeCB0aGF0IHRoaXMgc2NoZWR1bGVyIGFjY2VwdHMgYW5kIHdob3NlIHN0ZWFsIHJ1bGUgd29ya3MsIGFuZCBjb3VudGVycyBmb3Igd2hhdCBlYWNoIGNsdXN0ZXIgdHlwZQp3YWl0cyBmb3Igd2hpbGUgYSBjb3JlIG9mIHRoZSBvdGhlciB0eXBlIGlkbGVzLgoKVGhlIG1hdHJpeCBpcyBidWlsdCB3aGVuIHRoZSBDUFUgZHJpdmVyIGNhbGxzIG1sX2NwdV9pbml0X2NvbXBsZXRlZCAoQXJtQ3B1LCBib290IGFyZ3VtZW50IGFybWNwdS1lZGdlPTEpLiBXaXRob3V0IHRoZQpjYWxsIGV2ZXJ5IGVkZ2Ugc3RheXMgY2xvc2VkOiBubyB0aHJlYWQgbW92ZXMgYmV0d2VlbiB0aGUgRSBjbHVzdGVyICh0aHJlZSBBNTEwIGNvcmVzKSBhbmQgdGhlIFAgY2x1c3RlciwgaW4gZWl0aGVyCmRpcmVjdGlvbi4KClRoZSBtYXRyaXggdGhlIGJvYXJkIHBhdGNoIGJ1aWxkcyBkb2VzIG5vdCBkbyB3aGF0IGl0IHNheXMgb24gdGhpcyBrZXJuZWw6Ci0gUCAtPiBFIGlzIGNsb3NlZCBmb3IgdGhlIGZpeGVkIHByaW9yaXR5LCBmb3JlZ3JvdW5kIGFuZCB1c2VyLWluaXRpYXRlZCBidWNrZXRzIGFuZCBvcGVuIGZvciBkZWZhdWx0IGFuZCBsb3dlci4gVGhlCiAgc2NoZWR1bGVyIHJlcXVpcmVzIGFuIGVkZ2UgdG8gYmUgYXQgbGVhc3QgYXMgb3BlbiBmb3IgYSBoaWdoZXIgYnVja2V0IGFzIGZvciBhIGxvd2VyIG9uZQogIChzY2hlZF9lZGdlX2NvbmZpZ192ZXJpZnlfbm9uX2RlY3JlYXNpbmdfcW9zX3N0cmljdG5lc3M7IGl0cyBzZWFyY2hlcyBzdG9wIGF0IHRoZSBmaXJzdCBjbG9zZWQgYnVja2V0KSwgc28gdGhlIGNoZWNrCiAgZmFpbHMuCi0gRSAtPiBQIGFsbG93cyBzdGVhbGluZyB3aXRob3V0IG1pZ3JhdGlvbiwgZm9yIGFuIGlkbGUgUCBjb3JlIHRvIHRha2UgRSB3b3JrLiBUaGUgc3RlYWwgc2VhcmNoIGFkbWl0cyBhIGNsdXN0ZXIncwogIHRocmVhZHMgb25seSB3aGVuIHRoZSBmaXhlZCBwcmlvcml0eSBidWNrZXQgb2YgdGhhdCBlZGdlIG1heSBtaWdyYXRlIChzY3JfaW5jb21pbmdfbWlncmF0aW9uX2FsbG93ZWQsCiAgc2NoZWRfZWRnZV9wc2V0X3BlZWtfc3RlYWxfcG9zc2libGUpLCBzbyBhIFAgY29yZSBuZXZlciB0YWtlcyB0aGVtLgoKSGVyZSBQIC0+IEUgaXMgY2xvc2VkIGZvciBldmVyeSBidWNrZXQsIHNvIGEgdGhyZWFkIHRoYXQgcHJlZmVycyBQIHJ1bnMgb24gUC4gT3BlbmluZyBpdCBmb3IgdGhlIHV0aWxpdHkgYW5kIGJhY2tncm91bmQKYnVja2V0cyBhbG9uZSB3b3VsZCBmYWlsIHRoZSBzYW1lIGNoZWNrIGFuZCB3b3VsZCBtb3ZlIG5vIHRocmVhZDogdGhvc2UgYnVja2V0cyBwcmVmZXIgdGhlIEUgY2x1c3Rlcgooc2NoZWRfZWRnZV9kZWZhdWx0X3ByZWZlcnJlZF9wc2V0LCBhbmQgbm90aGluZyBjaGFuZ2VzIGEgdGhyZWFkIGdyb3VwJ3MgcHJlZmVyZW5jZSB3aXRob3V0IGEgcGVyZm9ybWFuY2UgY29udHJvbGxlciksCnBsYWNlbWVudCBzdGFydHMgYXQgdGhlIHByZWZlcnJlZCBwc2V0LCBzbyBhIFAgcnVuIHF1ZXVlIGhvbGRzIG5vIHV0aWxpdHkgb3IgYmFja2dyb3VuZCB0aHJlYWQgdGhhdCBwcmVmZXJzIFAsIGFuZCBhbiBpZGxlCkUgY29yZSBhbHJlYWR5IHRha2VzIGJhY2sgdGhlIG9uZXMgdGhhdCBwcmVmZXIgRSB0aHJvdWdoIHRoZSBmb3JlaWduIHJlYmFsYW5jZS4gRSAtPiBQIGFsbG93cyBzdGVhbGluZyBmb3IgZXZlcnkgYnVja2V0CndpdGggdGhlIHdlaWdodCBvZiBhIHdlaWdodGVkIHNwaWxsIChhIHN0ZWFsIHRoZW4gbmVlZHMgbW9yZSBydW5uYWJsZSB0aHJlYWRzIHRoYW4gRSBjb3JlcykgYW5kIG1pZ3JhdGlvbiBmb3IgdGhlIGZpeGVkCnByaW9yaXR5IGJ1Y2tldCBhbG9uZSwgd2hpY2ggb3BlbnMgdGhlIHN0ZWFsIHNlYXJjaCBhbmQgbW92ZXMgbm90aGluZzogbm8gdGhyZWFkIGdyb3VwIHByZWZlcnMgRSBmb3IgdGhhdCBidWNrZXQuCgpDb3VudGVycywgZWFjaCB3aXRoIGluZGV4IDAgZm9yIHRoZSBFIGFuZCAxIGZvciB0aGUgUCBjbHVzdGVyIHR5cGU6IHNoZW5nX2VkZ2VfY3Jvc3NfdHlwZV9zdGVhbHMgY291bnRzIHRoZSB0aHJlYWRzIGEKY2x1c3RlciB0b29rIGZyb20gdGhlIHJ1biBxdWV1ZXMgb2YgdGhlIG90aGVyIHR5cGU7IHNoZW5nX2VkZ2VfaWRsZV9iZXNpZGVfZXhjZXNzIGNvdW50cyB0aGUgdGltZXMgYSBjb3JlIGZvdW5kIG5vdGhpbmcKdG8gcnVuIHdoaWxlIHRoZSBvdGhlciB0eXBlIGhhZCBtb3JlIHJ1bm5hYmxlIHRocmVhZHMgdGhhbiBjb3Jlczsgc2hlbmdfZWRnZV9pZGxlX2Jlc2lkZV9xdWV1ZWQgc3BsaXRzIHRoZSBzZWNvbmQgYnkgd2hhdAp3YXMgcXVldWVkIHRoZXJlOiBwZXIgc2NoZWR1bGluZyBidWNrZXQgdGhlIHRocmVhZHMgdGhhdCBwcmVmZXIgdGhlIG90aGVyIHR5cGUgKHRoZSBvbmVzIHRoZSBtYXRyaXgga2VlcHMgdGhlcmUpLCBub3RoaW5nCm9mIHRoYXQga2luZCwgYW5kIHRocmVhZHMgdGhhdCBwcmVmZXIgdGhpcyBjb3JlJ3MgdHlwZS4KCkFwcGxpZXMgYWZ0ZXIgenp5Zi1zaGVuZy1hbXAucGF0Y2ggYW5kIHp6enotc2hlbmctaXBhZG9zMjctYnJpbmd1cC5wYXRjaC4gSGFzIG5vdCBydW4gb24gaGFyZHdhcmUuCmRpZmYgLS1naXQgYS9vc2Ztay9rZXJuL3NjaGVkX2NsdXRjaC5jIGIvb3NmbWsva2Vybi9zY2hlZF9jbHV0Y2guYwotLS0gYS9vc2Ztay9rZXJuL3NjaGVkX2NsdXRjaC5jCisrKyBiL29zZm1rL2tlcm4vc2NoZWRfY2x1dGNoLmMKQEAgLTE0MDEsMTUgKzE0MDEsMjEgQEAKIH0KIAogLyoKLSAqIHNoZW5nOiBmaXhlZCBwcmlvcml0eSwgVUkgYW5kIHVzZXItaW5pdGlhdGVkIHRocmVhZHMgdGhhdCBwcmVmZXIgdGhlIFAgY2x1c3RlciBuZWl0aGVyIG1pZ3JhdGUgbm9yIGdldCBzdG9sZW4gdG8gdGhlIEUgY2x1c3Rlci4KLSAqIFRoZSBBNTEwIGNvcmVzIHJ1biBhdCBhIGZyYWN0aW9uIG9mIHRoZSBQIGNvcmVzJyBzcGVlZCBhbmQgbm8gcGVyZm9ybWFuY2UgY29udHJvbGxlciByYWlzZXMgdGhlaXIgY2xvY2sgZm9yIGEgZnJhbWUsIHNvCi0gKiBzdWNoIGEgdGhyZWFkIHdhaXRzIGZvciAob3IgcHJlZW1wdHMgbG93ZXIgd29yayBvbikgYSBQIGNvcmUgaW5zdGVhZC4KKyAqIHNoZW5nOiB3aGF0IHRoZSB0d28gY2x1c3RlciB0eXBlcyBkbyBmb3IgZWFjaCBvdGhlciwgaW5kZXggMCBmb3IgYW4gRSBwc2V0IGFuZCAxIGZvciBhIFAgcHNldC4KKyAqIHNoZW5nX2VkZ2VfY3Jvc3NfdHlwZV9zdGVhbHM6IHRocmVhZHMgYSBwc2V0IG9mIHRoYXQgdHlwZSB0b29rIGZyb20gdGhlIHJ1biBxdWV1ZXMgb2YgYSBwc2V0IG9mIHRoZSBvdGhlciB0eXBlLgorICogc2hlbmdfZWRnZV9pZGxlX2Jlc2lkZV9leGNlc3M6IHRpbWVzIGEgY29yZSBvZiB0aGF0IHR5cGUgZm91bmQgbm90aGluZyB0byBydW4gd2hpbGUgYSBwc2V0IG9mIHRoZSBvdGhlciB0eXBlIGhhZCBtb3JlCisgKiBydW5uYWJsZSB0aHJlYWRzIHRoYW4gY29yZXMgKHdoYXQgYSBzdGVhbCBhY3Jvc3MgYSB3ZWlnaHRlZCBlZGdlIHJlcXVpcmVzKSwgd2hhdGV2ZXIgdGhlIEVkZ2UgbWF0cml4IGFsbG93cy4KKyAqIHNoZW5nX2VkZ2VfaWRsZV9iZXNpZGVfcXVldWVkOiB3aGF0IHdhcyB3YWl0aW5nIG92ZXIgdGhlcmUgZWFjaCB0aW1lIHNoZW5nX2VkZ2VfaWRsZV9iZXNpZGVfZXhjZXNzIGNvdW50ZWQuIEVudHJpZXMgMCB0byA1CisgKiBjb3VudCB0aGUgdGltZXMgYSB0aHJlYWQgb2YgdGhhdCBzY2hlZHVsaW5nIGJ1Y2tldCAoZml4ZWQgcHJpb3JpdHksIEZHLCBJTiwgREYsIFVULCBCRykgd2FzIHF1ZXVlZCB0aGVyZSB0aGF0IHByZWZlcnMgYSBwc2V0CisgKiBvZiB0aGUgb3RoZXIgdHlwZSwgdGhlIHRocmVhZHMgdGhlIEVkZ2UgbWF0cml4IGtlZXBzIHRoZXJlOyBlbnRyeSA2IHRoZSB0aW1lcyBubyBzdWNoIHRocmVhZCB3YXMgcXVldWVkICh0aGUgZXhjZXNzIHdhcworICogcnVubmluZywgcmVhbHRpbWUgb3IgYm91bmQgdGhyZWFkcyk7IGVudHJ5IDcgdGhlIHRpbWVzIGEgdGhyZWFkIHRoYXQgcHJlZmVycyB0aGlzIGNvcmUncyB0eXBlIHdhcyBxdWV1ZWQgdGhlcmUsIHdoaWNoIHRoZQorICogZm9yZWlnbiByZWJhbGFuY2Ugb2YgdGhpcyBjb3JlIHRha2VzIHdpdGhvdXQgYW55IGVkZ2UgYmVpbmcgb3Blbi4KICAqLwotc3RhdGljIGJvb2wKLXNjaGVkX2VkZ2VfdWlfYnVja2V0X3N0YXlzX29uX3AocHNldF90eXBlX3QgZnJvbSwgcHNldF90eXBlX3QgdG8sIHNjaGVkX2J1Y2tldF90IGJ1Y2tldCkKLXsKLQlyZXR1cm4gZnJvbSA9PSBQU0VUX0FNUF9QICYmIHRvID09IFBTRVRfQU1QX0UgJiYgYnVja2V0IDwgVEhfQlVDS0VUX1NIQVJFX0RGOwotfQordm9sYXRpbGUgdWludDMyX3Qgc2hlbmdfZWRnZV9jcm9zc190eXBlX3N0ZWFsc1syXTsKK3ZvbGF0aWxlIHVpbnQzMl90IHNoZW5nX2VkZ2VfaWRsZV9iZXNpZGVfZXhjZXNzWzJdOworI2RlZmluZSBTSEVOR19FREdFX1FVRVVFRF9OT05FICBUSF9CVUNLRVRfU0NIRURfTUFYCisjZGVmaW5lIFNIRU5HX0VER0VfUVVFVUVEX09XTiAgIChUSF9CVUNLRVRfU0NIRURfTUFYICsgMSkKK3ZvbGF0aWxlIHVpbnQzMl90IHNoZW5nX2VkZ2VfaWRsZV9iZXNpZGVfcXVldWVkWzJdW1RIX0JVQ0tFVF9TQ0hFRF9NQVggKyAyXTsKICNlbmRpZiAvKiBDT05GSUdfU0NIRURfRURHRSAqLwogCiAvKgpAQCAtNDk1Miw2ICs0OTU4LDkgQEAKIAkJCXNjaGVkX2NsdXRjaF90aHJlYWRfcmVtb3ZlKCZzdGVhbF9mcm9tX3BzZXQtPnBzZXRfY2x1dGNoX3Jvb3QsIHN0b2xlbl90aHJlYWQsIGN1cnJlbnRfdGltZXN0YW1wLCBTQ0hFRF9DTFVUQ0hfQlVDS0VUX09QVElPTlNfTk9ORSk7CiAJCQlTQ0hFRCh1cGRhdGVfcHNldF9sb2FkX2F2ZXJhZ2UpKHN0ZWFsX2Zyb21fcHNldCwgY3VycmVudF90aW1lc3RhbXApOwogCQkJS0RCRyhNQUNIREJHX0NPREUoREJHX01BQ0hfU0NIRURfQ0xVVENILCBNQUNIX1NDSEVEX0VER0VfU1RFQUwpIHwgREJHX0ZVTkNfTk9ORSwgdGhyZWFkX3RpZChzdG9sZW5fdGhyZWFkKSwgaWRsZV9wc2V0LT5wc2V0X2lkLCBzdGVhbF9mcm9tX3BzZXQtPnBzZXRfaWQsIDApOworCQkJaWYgKHN0ZWFsX2Zyb21fcHNldC0+cHNldF90eXBlICE9IGlkbGVfcHNldC0+cHNldF90eXBlKSB7CisJCQkJb3NfYXRvbWljX2luYygmc2hlbmdfZWRnZV9jcm9zc190eXBlX3N0ZWFsc1tpZGxlX3BzZXQtPnBzZXRfdHlwZSA9PSBQU0VUX0FNUF9QXSwgcmVsYXhlZCk7CisJCQl9CiAJCX0KIAogCQlwc2V0X3VubG9jayhzdGVhbF9mcm9tX3BzZXQpOwpAQCAtNTAwMCw2ICs1MDA5LDQ3IEBACiAKIAkvKiBObyBmb3JlaWduLWVucXVldWVkIHRocmVhZHMgZm91bmQ7IGZpbmQgYSB0aHJlYWQgdG8gc3RlYWwgZnJvbSBhbGwgcHNldHMgYmFzZWQgb24gd2VpZ2h0cy9sb2FkcyBldGMuICovCiAJdGhyZWFkID0gc2NoZWRfZWRnZV9zdGVhbF90aHJlYWQocHNldCwgcHNldC0+bmF0aXZlX3BzZXRzWzBdIHwgcHNldC0+Zm9yZWlnbl9wc2V0c1swXSk7CisJaWYgKHRocmVhZCA9PSBUSFJFQURfTlVMTCkgeworCQkvKiBzaGVuZzogdGhpcyBjb3JlIGhhcyBub3RoaW5nIHRvIHJ1bjsgbm90ZSB3aGVuIGEgcHNldCBvZiB0aGUgb3RoZXIgdHlwZSBoYXMgdGhyZWFkcyB3YWl0aW5nIGZvciBhIGNvcmUgKi8KKwkJZm9yIChwc2V0X2lkX3Qgb3RoZXJfaWQgPSAwOyBvdGhlcl9pZCA8IHNjaGVkX251bV9wc2V0czsgb3RoZXJfaWQrKykgeworCQkJcHJvY2Vzc29yX3NldF90IG90aGVyID0gb3NfYXRvbWljX2xvYWQoJnBzZXRfYXJyYXlbb3RoZXJfaWRdLCBhY3F1aXJlKTsKKwkJCWlmICgob3RoZXIgPT0gUFJPQ0VTU09SX1NFVF9OVUxMKSB8fCAob3RoZXItPnBzZXRfdHlwZSA9PSBwc2V0LT5wc2V0X3R5cGUpKSB7CisJCQkJY29udGludWU7CisJCQl9CisJCQlpbnQgb3RoZXJfY3B1cyA9IHBzZXRfYXZhaWxhYmxlX2NwdV9jb3VudChvdGhlcik7CisJCQlpZiAoKG90aGVyX2NwdXMgPiAwKSAmJgorCQkJICAgIChvc19hdG9taWNfbG9hZCgmb3RoZXItPnBzZXRfcnVubmFibGVfZGVwdGhbVEhfQlVDS0VUX1NIQVJFX0JHXSwgcmVsYXhlZCkgPiAodWludDMyX3Qpb3RoZXJfY3B1cykpIHsKKwkJCQlpbnQgdHlwZV9pbmRleCA9IChwc2V0LT5wc2V0X3R5cGUgPT0gUFNFVF9BTVBfUCk7CisJCQkJb3NfYXRvbWljX2luYygmc2hlbmdfZWRnZV9pZGxlX2Jlc2lkZV9leGNlc3NbdHlwZV9pbmRleF0sIHJlbGF4ZWQpOworCQkJCS8qIFdoYXQgaXMgcXVldWVkIHRoZXJlLCByZWFkIHdpdGhvdXQgdGhlIGxvY2sgbGlrZSBzY2hlZF9lZGdlX3BzZXRfcGVla19zdGVhbF9wb3NzaWJsZSAqLworCQkJCWJpdG1hcF90IHNpbG9zID0gb3NfYXRvbWljX2xvYWQob3RoZXItPnBzZXRfY2x1dGNoX3Jvb3Quc2NyX3BvcHVsYXRlZF9zdGVhbF9zaWxvcywgcmVsYXhlZCk7CisJCQkJYml0bWFwX3Qga2VwdF9idWNrZXRzID0gMDsKKwkJCQlib29sIG93bl9xdWV1ZWQgPSBmYWxzZTsKKwkJCQlmb3IgKGludCBzaWxvX2lkID0gbHNiX2ZpcnN0KHNpbG9zKTsgc2lsb19pZCA+PSAwOyBzaWxvX2lkID0gbHNiX25leHQoc2lsb3MsIHNpbG9faWQpKSB7CisJCQkJCXByb2Nlc3Nvcl9zZXRfdCBzaWxvX3BzZXQgPSBvc19hdG9taWNfbG9hZCgmcHNldF9hcnJheVtzaWxvX2lkXSwgcmVsYXhlZCk7CisJCQkJCXNjaGVkX2VkZ2Vfc3RlYWxfc2lsb190IHN0ZWFsX3NpbG8gPQorCQkJCQkgICAgc2NoZWRfZWRnZV9zdGVhbF9zaWxvX2Zyb21fcHNldF9pZCgocHNldF9pZF90KXNpbG9faWQsICZvdGhlci0+cHNldF9jbHV0Y2hfcm9vdCk7CisJCQkJCWJpdG1hcF90IHBvcHVsYXRlZF9xdWV1ZXMgPSBvc19hdG9taWNfbG9hZChzdGVhbF9zaWxvLT5zZXNzX3BvcHVsYXRlZF9zdGVhbF9xdWV1ZXMsIHJlbGF4ZWQpOworCQkJCQlpZiAoKHNpbG9fcHNldCAhPSBQUk9DRVNTT1JfU0VUX05VTEwpICYmIChzaWxvX3BzZXQtPnBzZXRfdHlwZSA9PSBwc2V0LT5wc2V0X3R5cGUpKSB7CisJCQkJCQlvd25fcXVldWVkID0gb3duX3F1ZXVlZCB8fCAocG9wdWxhdGVkX3F1ZXVlcyAhPSAwKTsKKwkJCQkJfSBlbHNlIHsKKwkJCQkJCWtlcHRfYnVja2V0cyB8PSBwb3B1bGF0ZWRfcXVldWVzOworCQkJCQl9CisJCQkJfQorCQkJCWlmIChrZXB0X2J1Y2tldHMgPT0gMCkgeworCQkJCQlvc19hdG9taWNfaW5jKCZzaGVuZ19lZGdlX2lkbGVfYmVzaWRlX3F1ZXVlZFt0eXBlX2luZGV4XVtTSEVOR19FREdFX1FVRVVFRF9OT05FXSwgcmVsYXhlZCk7CisJCQkJfQorCQkJCWZvciAoaW50IGJ1Y2tldCA9IGxzYl9maXJzdChrZXB0X2J1Y2tldHMpOyAoYnVja2V0ID49IDApICYmIChidWNrZXQgPCBUSF9CVUNLRVRfU0NIRURfTUFYKTsKKwkJCQkgICAgYnVja2V0ID0gbHNiX25leHQoa2VwdF9idWNrZXRzLCBidWNrZXQpKSB7CisJCQkJCW9zX2F0b21pY19pbmMoJnNoZW5nX2VkZ2VfaWRsZV9iZXNpZGVfcXVldWVkW3R5cGVfaW5kZXhdW2J1Y2tldF0sIHJlbGF4ZWQpOworCQkJCX0KKwkJCQlpZiAob3duX3F1ZXVlZCkgeworCQkJCQlvc19hdG9taWNfaW5jKCZzaGVuZ19lZGdlX2lkbGVfYmVzaWRlX3F1ZXVlZFt0eXBlX2luZGV4XVtTSEVOR19FREdFX1FVRVVFRF9PV05dLCByZWxheGVkKTsKKwkJCQl9CisJCQkJYnJlYWs7CisJCQl9CisJCX0KKwl9CiAJcmV0dXJuIHRocmVhZDsKIH0KIApAQCAtNjM5OSwxMCArNjQ0OSwyOCBAQAogCWVkZ2VfY29uZmlnX2RlZmF1bHRzW1BTRVRfQU1QX1BdW1BTRVRfQU1QX1BdID0gZnJlZV9zcGlsbDsKIAkvKiBFIC0+IEUgKi8KIAllZGdlX2NvbmZpZ19kZWZhdWx0c1tQU0VUX0FNUF9FXVtQU0VUX0FNUF9FXSA9IGZyZWVfc3BpbGw7CisJLyoKKwkgKiBzaGVuZzogbm8gcGVyZm9ybWFuY2UgY29udHJvbGxlciBtb3ZlcyB0aHJlYWQgZ3JvdXBzLCBzbyB0aGUgdHdvIGVkZ2VzIGJldHdlZW4gdGhlIEUgYW5kIHRoZSBQIGNsdXN0ZXIgc3RheSBhcyBzZXQgaGVyZS4KKwkgKgorCSAqIFAgLT4gRSBpcyBjbG9zZWQgZm9yIGV2ZXJ5IGJ1Y2tldC4gVGhlIEE1MTAgY29yZXMgcnVuIGF0IGEgZnJhY3Rpb24gb2YgdGhlIFAgY29yZXMnIHNwZWVkIGFuZCBub3RoaW5nIHJhaXNlcyB0aGVpciBjbG9jaworCSAqIGZvciBhIGZyYW1lLCBzbyBmaXhlZCBwcmlvcml0eSwgVUkgYW5kIHVzZXItaW5pdGlhdGVkIHRocmVhZHMgd2FpdCBmb3IgKG9yIHByZWVtcHQgbG93ZXIgd29yayBvbikgYSBQIGNvcmUuIEFuIGVkZ2UgaGFzCisJICogdG8gYmUgYXQgbGVhc3QgYXMgb3BlbiBmb3IgYSBoaWdoZXIgYnVja2V0IGFzIGZvciBhIGxvd2VyIG9uZSAoc2NoZWRfZWRnZV9jb25maWdfdmVyaWZ5OyB0aGUgc3RlYWwgc2VhcmNoIHN0b3BzIGF0IHRoZQorCSAqIGZpcnN0IGNsb3NlZCBidWNrZXQpLCBzbyBkZWZhdWx0IHRocmVhZHMgc3RheSBvbiBQIGFzIHdlbGwuIE9wZW5pbmcgUCAtPiBFIGZvciB1dGlsaXR5IGFuZCBiYWNrZ3JvdW5kIGFsb25lIHdvdWxkIGZhaWwKKwkgKiB0aGF0IHJ1bGUgYW5kIHdvdWxkIG1vdmUgbm90aGluZzogdGhvc2UgYnVja2V0cyBwcmVmZXIgdGhlIEUgY2x1c3RlciAoc2NoZWRfZWRnZV9kZWZhdWx0X3ByZWZlcnJlZF9wc2V0KSwgcGxhY2VtZW50IHN0YXJ0cworCSAqIGF0IHRoZSBwcmVmZXJyZWQgcHNldCAoc2NoZWRfZWRnZV9taWdyYXRlX2NhbmRpZGF0ZSksIHNvIGEgUCBydW4gcXVldWUgaG9sZHMgbm8gdXRpbGl0eSBvciBiYWNrZ3JvdW5kIHRocmVhZCB0aGF0CisJICogcHJlZmVycyBQLCBhbmQgYW4gaWRsZSBFIGNvcmUgdGFrZXMgYmFjayB0aGUgb25lcyB0aGF0IHByZWZlciBFIHRocm91Z2ggdGhlIGZvcmVpZ24gcmViYWxhbmNlLCB3aGljaCBuZWVkcyBubyBvcGVuIGVkZ2UuCisJICoKKwkgKiBFIC0+IFAgbGV0cyBhIFAgY29yZSB0aGF0IGdvZXMgaWRsZSB0YWtlIHV0aWxpdHkgYW5kIGJhY2tncm91bmQgdGhyZWFkcyBxdWV1ZWQgYmVoaW5kIGEgZnVsbCBFIGNsdXN0ZXIuIFN0ZWFsaW5nIGlzCisJICogb3BlbiBmb3IgZXZlcnkgYnVja2V0OyB3aXRoIHRoZSB3ZWlnaHQgb2YgYSB3ZWlnaHRlZCBzcGlsbCBhIHN0ZWFsIG5lZWRzIG1vcmUgcnVubmFibGUgdGhyZWFkcyB0aGFuIEUgY29yZXMuIE1pZ3JhdGlvbiBpcworCSAqIG9wZW5lZCBiZWxvdyBmb3IgdGhlIGZpeGVkIHByaW9yaXR5IGJ1Y2tldCBhbG9uZTogdGhlIHN0ZWFsIHNlYXJjaCBhZG1pdHMgYSBjbHVzdGVyJ3MgdGhyZWFkcyBvbmx5IHdoZW4gdGhhdCBidWNrZXQgbWF5IG1pZ3JhdGUKKwkgKiAoc2NyX2luY29taW5nX21pZ3JhdGlvbl9hbGxvd2VkKSwgYW5kIG5vIHRocmVhZCBncm91cCBwcmVmZXJzIEUgZm9yIGl0IChzY2hlZF9lZGdlX2RlZmF1bHRfcHJlZmVycmVkX3BzZXQpLgorCSAqLwogCS8qIFAgLT4gRSAqLwotCWVkZ2VfY29uZmlnX2RlZmF1bHRzW1BTRVRfQU1QX1BdW1BTRVRfQU1QX0VdID0gd2VpZ2h0ZWRfc3BpbGw7Ci0JLyogRSAtPiBQOyBzaGVuZzogYW4gaWRsZSBQIGNvcmUgbWF5IHN0ZWFsIEUgd29yaywgYXMgbm8gY29udHJvbGxlciBtb3ZlcyB0aHJlYWQgZ3JvdXBzICovCi0JZWRnZV9jb25maWdfZGVmYXVsdHNbUFNFVF9BTVBfRV1bUFNFVF9BTVBfUF0gPSAoc2NoZWRfY2x1dGNoX2VkZ2Upey5zY2VfbWlncmF0aW9uX3dlaWdodCA9IDAsIC5zY2VfbWlncmF0aW9uX2FsbG93ZWQgPSAwLCAuc2NlX3N0ZWFsX2FsbG93ZWQgPSAxfTsKKwl1aW50MzJfdCBzaGVuZ19lZGdlX3BlX3NwaWxsID0gMDsKKwlQRV9wYXJzZV9ib290X2FyZ24oImVkZ2UtcGUtc3BpbGwiLCAmc2hlbmdfZWRnZV9wZV9zcGlsbCwgc2l6ZW9mKHNoZW5nX2VkZ2VfcGVfc3BpbGwpKTsKKwllZGdlX2NvbmZpZ19kZWZhdWx0c1tQU0VUX0FNUF9QXVtQU0VUX0FNUF9FXSA9IHNoZW5nX2VkZ2VfcGVfc3BpbGwgPyB3ZWlnaHRlZF9zcGlsbCA6IG5vX3NwaWxsOworCS8qIEUgLT4gUCAqLworCWVkZ2VfY29uZmlnX2RlZmF1bHRzW1BTRVRfQU1QX0VdW1BTRVRfQU1QX1BdID0gKHNjaGVkX2NsdXRjaF9lZGdlKXsuc2NlX21pZ3JhdGlvbl93ZWlnaHQgPSB3ZWlnaHRlZF9zcGlsbC5zY2VfbWlncmF0aW9uX3dlaWdodCwgLnNjZV9taWdyYXRpb25fYWxsb3dlZCA9IDAsIC5zY2Vfc3RlYWxfYWxsb3dlZCA9IDF9OwogI2lmIEhBU19NQ09SRQogCS8qIE0gLT4gTSAqLwogCWVkZ2VfY29uZmlnX2RlZmF1bHRzW1BTRVRfQU1QX01dW1BTRVRfQU1QX01dID0gZnJlZV9zcGlsbDsKQEAgLTY0ODYsOCArNjU1NCwxMCBAQAogCQkJCSAqIHZhbHVlcyB3aGVuIGRlY2lkaW5nIHRvIGVuZm9yY2UgcGVyZm9ybWFuY2UgaXNsYW5kcyBmb3IgY2VydGFpbiBidWNrZXRzLgogCQkJCSAqLwogI2VuZGlmIC8qIENPTkZJR19TQ0hFRF9QRVJGX0lTTEFORFMgKi8KLQkJCQlpZiAoc2NoZWRfZWRnZV91aV9idWNrZXRfc3RheXNfb25fcChzcmNfcHNldC0+cHNldF90eXBlLCBkc3RfcHNldC0+cHNldF90eXBlLCBidWNrZXQpKSB7Ci0JCQkJCWVkZ2VfY29uZmlnID0gbm9fc3BpbGw7CisJCQkJaWYgKChzcmNfcHNldC0+cHNldF90eXBlID09IFBTRVRfQU1QX0UpICYmIChkc3RfcHNldC0+cHNldF90eXBlID09IFBTRVRfQU1QX1ApICYmCisJCQkJICAgIChidWNrZXQgPT0gUEVSTUlTU0lWRV9NSUdSQVRJT05fQlVDS0VUKSkgeworCQkJCQkvKiBzaGVuZzogdGhlIHN0ZWFsIGdhdGUgb2YgdGhlIEUgLT4gUCBlZGdlLCBzZWUgYWJvdmUgKi8KKwkJCQkJZWRnZV9jb25maWcuc2NlX21pZ3JhdGlvbl9hbGxvd2VkID0gMTsKIAkJCQl9CiAJCQkJc2NoZWRfZWRnZV9jb25maWdfc2V0KHNyY19wc2V0X2lkLCBkc3RfcHNldF9pZCwgYnVja2V0LCBlZGdlX2NvbmZpZyk7CiAJCQkJaWYgKGVkZ2VfY29uZmlnLnNjZV9taWdyYXRpb25fYWxsb3dlZCkgewo=
+A two-cluster Edge matrix that this scheduler accepts and whose steal rule works, and counters for what each cluster type
+waits for while a core of the other type idles.
+
+The matrix is built when the CPU driver calls ml_cpu_init_completed (ArmCpu, boot argument armcpu-edge=1). Without the
+call every edge stays closed: no thread moves between the E cluster (three A510 cores) and the P cluster, in either
+direction.
+
+The matrix the board patch builds does not do what it says on this kernel:
+- P -> E is closed for the fixed priority, foreground and user-initiated buckets and open for default and lower. The
+  scheduler requires an edge to be at least as open for a higher bucket as for a lower one
+  (sched_edge_config_verify_non_decreasing_qos_strictness; its searches stop at the first closed bucket), so the check
+  fails.
+- E -> P allows stealing without migration, for an idle P core to take E work. The steal search admits a cluster's
+  threads only when the fixed priority bucket of that edge may migrate (scr_incoming_migration_allowed,
+  sched_edge_pset_peek_steal_possible), so a P core never takes them.
+
+Here P -> E is closed for every bucket, so a thread that prefers P runs on P. Opening it for the utility and background
+buckets alone would fail the same check and would move no thread: those buckets prefer the E cluster
+(sched_edge_default_preferred_pset, and nothing changes a thread group's preference without a performance controller),
+placement starts at the preferred pset, so a P run queue holds no utility or background thread that prefers P, and an idle
+E core already takes back the ones that prefer E through the foreign rebalance. E -> P allows stealing for every bucket
+with the weight of a weighted spill (a steal then needs more runnable threads than E cores) and migration for the fixed
+priority bucket alone, which opens the steal search and moves nothing: no thread group prefers E for that bucket.
+
+Counters, each with index 0 for the E and 1 for the P cluster type: sheng_edge_cross_type_steals counts the threads a
+cluster took from the run queues of the other type; sheng_edge_idle_beside_excess counts the times a core found nothing
+to run while the other type had more runnable threads than cores; sheng_edge_idle_beside_queued splits the second by what
+was queued there: per scheduling bucket the threads that prefer the other type (the ones the matrix keeps there), nothing
+of that kind, and threads that prefer this core's type.
+
+Applies after zzyf-sheng-amp.patch and zzzz-sheng-ipados27-bringup.patch. Has not run on hardware.
+diff --git a/osfmk/kern/sched_clutch.c b/osfmk/kern/sched_clutch.c
+--- a/osfmk/kern/sched_clutch.c
++++ b/osfmk/kern/sched_clutch.c
+@@ -1401,15 +1401,21 @@
+ }
+ 
+ /*
+- * sheng: fixed priority, UI and user-initiated threads that prefer the P cluster neither migrate nor get stolen to the E cluster.
+- * The A510 cores run at a fraction of the P cores' speed and no performance controller raises their clock for a frame, so
+- * such a thread waits for (or preempts lower work on) a P core instead.
++ * sheng: what the two cluster types do for each other, index 0 for an E pset and 1 for a P pset.
++ * sheng_edge_cross_type_steals: threads a pset of that type took from the run queues of a pset of the other type.
++ * sheng_edge_idle_beside_excess: times a core of that type found nothing to run while a pset of the other type had more
++ * runnable threads than cores (what a steal across a weighted edge requires), whatever the Edge matrix allows.
++ * sheng_edge_idle_beside_queued: what was waiting over there each time sheng_edge_idle_beside_excess counted. Entries 0 to 5
++ * count the times a thread of that scheduling bucket (fixed priority, FG, IN, DF, UT, BG) was queued there that prefers a pset
++ * of the other type, the threads the Edge matrix keeps there; entry 6 the times no such thread was queued (the excess was
++ * running, realtime or bound threads); entry 7 the times a thread that prefers this core's type was queued there, which the
++ * foreign rebalance of this core takes without any edge being open.
+  */
+-static bool
+-sched_edge_ui_bucket_stays_on_p(pset_type_t from, pset_type_t to, sched_bucket_t bucket)
+-{
+-	return from == PSET_AMP_P && to == PSET_AMP_E && bucket < TH_BUCKET_SHARE_DF;
+-}
++volatile uint32_t sheng_edge_cross_type_steals[2];
++volatile uint32_t sheng_edge_idle_beside_excess[2];
++#define SHENG_EDGE_QUEUED_NONE  TH_BUCKET_SCHED_MAX
++#define SHENG_EDGE_QUEUED_OWN   (TH_BUCKET_SCHED_MAX + 1)
++volatile uint32_t sheng_edge_idle_beside_queued[2][TH_BUCKET_SCHED_MAX + 2];
+ #endif /* CONFIG_SCHED_EDGE */
+ 
+ /*
+@@ -4952,6 +4958,9 @@
+ 			sched_clutch_thread_remove(&steal_from_pset->pset_clutch_root, stolen_thread, current_timestamp, SCHED_CLUTCH_BUCKET_OPTIONS_NONE);
+ 			SCHED(update_pset_load_average)(steal_from_pset, current_timestamp);
+ 			KDBG(MACHDBG_CODE(DBG_MACH_SCHED_CLUTCH, MACH_SCHED_EDGE_STEAL) | DBG_FUNC_NONE, thread_tid(stolen_thread), idle_pset->pset_id, steal_from_pset->pset_id, 0);
++			if (steal_from_pset->pset_type != idle_pset->pset_type) {
++				os_atomic_inc(&sheng_edge_cross_type_steals[idle_pset->pset_type == PSET_AMP_P], relaxed);
++			}
+ 		}
+ 
+ 		pset_unlock(steal_from_pset);
+@@ -5000,6 +5009,47 @@
+ 
+ 	/* No foreign-enqueued threads found; find a thread to steal from all psets based on weights/loads etc. */
+ 	thread = sched_edge_steal_thread(pset, pset->native_psets[0] | pset->foreign_psets[0]);
++	if (thread == THREAD_NULL) {
++		/* sheng: this core has nothing to run; note when a pset of the other type has threads waiting for a core */
++		for (pset_id_t other_id = 0; other_id < sched_num_psets; other_id++) {
++			processor_set_t other = os_atomic_load(&pset_array[other_id], acquire);
++			if ((other == PROCESSOR_SET_NULL) || (other->pset_type == pset->pset_type)) {
++				continue;
++			}
++			int other_cpus = pset_available_cpu_count(other);
++			if ((other_cpus > 0) &&
++			    (os_atomic_load(&other->pset_runnable_depth[TH_BUCKET_SHARE_BG], relaxed) > (uint32_t)other_cpus)) {
++				int type_index = (pset->pset_type == PSET_AMP_P);
++				os_atomic_inc(&sheng_edge_idle_beside_excess[type_index], relaxed);
++				/* What is queued there, read without the lock like sched_edge_pset_peek_steal_possible */
++				bitmap_t silos = os_atomic_load(other->pset_clutch_root.scr_populated_steal_silos, relaxed);
++				bitmap_t kept_buckets = 0;
++				bool own_queued = false;
++				for (int silo_id = lsb_first(silos); silo_id >= 0; silo_id = lsb_next(silos, silo_id)) {
++					processor_set_t silo_pset = os_atomic_load(&pset_array[silo_id], relaxed);
++					sched_edge_steal_silo_t steal_silo =
++					    sched_edge_steal_silo_from_pset_id((pset_id_t)silo_id, &other->pset_clutch_root);
++					bitmap_t populated_queues = os_atomic_load(steal_silo->sess_populated_steal_queues, relaxed);
++					if ((silo_pset != PROCESSOR_SET_NULL) && (silo_pset->pset_type == pset->pset_type)) {
++						own_queued = own_queued || (populated_queues != 0);
++					} else {
++						kept_buckets |= populated_queues;
++					}
++				}
++				if (kept_buckets == 0) {
++					os_atomic_inc(&sheng_edge_idle_beside_queued[type_index][SHENG_EDGE_QUEUED_NONE], relaxed);
++				}
++				for (int bucket = lsb_first(kept_buckets); (bucket >= 0) && (bucket < TH_BUCKET_SCHED_MAX);
++				    bucket = lsb_next(kept_buckets, bucket)) {
++					os_atomic_inc(&sheng_edge_idle_beside_queued[type_index][bucket], relaxed);
++				}
++				if (own_queued) {
++					os_atomic_inc(&sheng_edge_idle_beside_queued[type_index][SHENG_EDGE_QUEUED_OWN], relaxed);
++				}
++				break;
++			}
++		}
++	}
+ 	return thread;
+ }
+ 
+@@ -6399,10 +6449,28 @@
+ 	edge_config_defaults[PSET_AMP_P][PSET_AMP_P] = free_spill;
+ 	/* E -> E */
+ 	edge_config_defaults[PSET_AMP_E][PSET_AMP_E] = free_spill;
++	/*
++	 * sheng: no performance controller moves thread groups, so the two edges between the E and the P cluster stay as set here.
++	 *
++	 * P -> E is closed for every bucket. The A510 cores run at a fraction of the P cores' speed and nothing raises their clock
++	 * for a frame, so fixed priority, UI and user-initiated threads wait for (or preempt lower work on) a P core. An edge has
++	 * to be at least as open for a higher bucket as for a lower one (sched_edge_config_verify; the steal search stops at the
++	 * first closed bucket), so default threads stay on P as well. Opening P -> E for utility and background alone would fail
++	 * that rule and would move nothing: those buckets prefer the E cluster (sched_edge_default_preferred_pset), placement starts
++	 * at the preferred pset (sched_edge_migrate_candidate), so a P run queue holds no utility or background thread that
++	 * prefers P, and an idle E core takes back the ones that prefer E through the foreign rebalance, which needs no open edge.
++	 *
++	 * E -> P lets a P core that goes idle take utility and background threads queued behind a full E cluster. Stealing is
++	 * open for every bucket; with the weight of a weighted spill a steal needs more runnable threads than E cores. Migration is
++	 * opened below for the fixed priority bucket alone: the steal search admits a cluster's threads only when that bucket may migrate
++	 * (scr_incoming_migration_allowed), and no thread group prefers E for it (sched_edge_default_preferred_pset).
++	 */
+ 	/* P -> E */
+-	edge_config_defaults[PSET_AMP_P][PSET_AMP_E] = weighted_spill;
+-	/* E -> P; sheng: an idle P core may steal E work, as no controller moves thread groups */
+-	edge_config_defaults[PSET_AMP_E][PSET_AMP_P] = (sched_clutch_edge){.sce_migration_weight = 0, .sce_migration_allowed = 0, .sce_steal_allowed = 1};
++	uint32_t sheng_edge_pe_spill = 0;
++	PE_parse_boot_argn("edge-pe-spill", &sheng_edge_pe_spill, sizeof(sheng_edge_pe_spill));
++	edge_config_defaults[PSET_AMP_P][PSET_AMP_E] = sheng_edge_pe_spill ? weighted_spill : no_spill;
++	/* E -> P */
++	edge_config_defaults[PSET_AMP_E][PSET_AMP_P] = (sched_clutch_edge){.sce_migration_weight = weighted_spill.sce_migration_weight, .sce_migration_allowed = 0, .sce_steal_allowed = 1};
+ #if HAS_MCORE
+ 	/* M -> M */
+ 	edge_config_defaults[PSET_AMP_M][PSET_AMP_M] = free_spill;
+@@ -6486,8 +6554,10 @@
+ 				 * values when deciding to enforce performance islands for certain buckets.
+ 				 */
+ #endif /* CONFIG_SCHED_PERF_ISLANDS */
+-				if (sched_edge_ui_bucket_stays_on_p(src_pset->pset_type, dst_pset->pset_type, bucket)) {
+-					edge_config = no_spill;
++				if ((src_pset->pset_type == PSET_AMP_E) && (dst_pset->pset_type == PSET_AMP_P) &&
++				    (bucket == PERMISSIVE_MIGRATION_BUCKET)) {
++					/* sheng: the steal gate of the E -> P edge, see above */
++					edge_config.sce_migration_allowed = 1;
+ 				}
+ 				sched_edge_config_set(src_pset_id, dst_pset_id, bucket, edge_config);
+ 				if (edge_config.sce_migration_allowed) {

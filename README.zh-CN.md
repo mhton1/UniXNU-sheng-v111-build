@@ -1,1 +1,131 @@
-IyBVbmlYTlUgc2hlbmcKCltFbmdsaXNoXShSRUFETUUubWQpCgrlsZ7kuo4gW1VuaVhOVV0oaHR0cHM6Ly9naXRodWIuY29tL1VuaVhOVS9VbmlYTlUp44CC5bCP57Gz5bmz5p2/IDZTIFBybyAxMi40IChgc2hlbmdgLCBTTTg1NTAp77yM5Z+65LqOIFtVbmlYTlUtc204NTUwLWNvbW1vbl0oaHR0cHM6Ly9naXRodWIuY29tL1VuaVhOVS9VbmlYTlUtc204NTUwLWNvbW1vbinjgIIKCuS4u+WKm+ebruagh++8mioqbWFjT1MgMjcuMyAoYDI2QzUwMzVyYCkqKiAoMTZLIENQVSAvIDRLIEdQVSDmt7flkIjpobXvvIxgTmF0aXZlTWV0YWxgKeOAggppUGFkT1MgKGAyN2AgLyBgMjZgIC8gYDE3YCkg6L+R5pyf5pyq57u05oqk77yM5LuN6ZyA5rWL6K+V44CCCgojIyDnoazku7bkuI7nibnmgKfnirbmgIEgKG1hY09TIDI3LjMpCgp8IOmhueebriB8IOeKtuaAgSB8IOWFs+mUrueJueaApyB8CnwgLS0tIHwgLS0tIHwgLS0tIHwKfCBDUFUgfCDinIUg5Y+v55SoIHwgU004NTUwIDgg5qC477yMMTZLLzRLIOa3t+WQiOmhte+8jEVkZ2XvvIxEVkZT77yMRERSIEJDTe+8jOa4qeaOpyB8CnwgR1BVIHwg4pyFIOWPr+eUqCB8IEFkcmVubyA3NDAgKGBOYXRpdmVNZXRhbGAp77yMRENWU++8jExMQ0MgfAp8IOWGheWxj+aYvuekuiB8IOKchSDlj6/nlKggfCAxMjAgSHog5Y+MIERTSe+8jERQVSA5LjAg5Zub5bGC55u05Ye677yMVUJXQyA0LjDvvIznoazku7YgVlN5bmPvvIzog4zlhYkgfAp8IOWkluaOpeaYvuekuuWZqCB8IOKchSDlj6/nlKggfCBVU0ItQyBEUCBBbHQtTW9kZe+8jERQVSA5LjAgVUJXQyA0LjDvvIznoazku7YgVlN5bmPvvIzng63mj5Lmi5QgfAp8IOinhumikeehrOinoyB8IOKchSDlj6/nlKggfCBgUWNvbUlyaXNgICsgVmlkZW9Ub29sYm94IOehrOinoyAoSC4yNjQgLyBIRVZDIC8gVlA5IC8gQVYxKSB8Cnwg5a2Y5YKoIHwg4pyFIOWPr+eUqCB8IOWOn+eUnyBVRlMg5qC55YiG5Yy677yM5oyB5LmF5YyWIEFQRlMgRGF0YSB8Cnwg6Kem5o6nIHwg4pyFIOWPr+eUqCB8IE5vdmF0ZWsgU1BJIOinpuaOp++8jOmYsuivr+inpu+8jOWUpOmGkuaBouWkjSB8Cnwg6ZSu55uY5LiO6L6T5YWlIHwg4pyFIOWPr+eUqCB8IOejgeWQuCBQb2dvIOmUruebmOWll++8jOinpuaOp+adv++8jOiDjOWFie+8jOmcjeWwlOWQiOeblu+8jOWkluaOpSBVU0Iv6JOd54mZ6ZSu6bygIHwKfCBVU0ItQyDkuI4gT1RHIHwg4pyFIOWPr+eUqCB8IERXQzMgRGV2aWNlICsgeEhDSSBIb3N0L09URyAo56Gs55uYL+aJqeWxleWdninvvIxVQ1NJ77yMUFM1MTY5IHwKfCBXaS1GaSDkuI7nvZHnu5wgfCDinIUg5Y+v55SoIHwgV0NONzg1MCAyLjQvNSBHSHrvvIxBV0RM77yMVVNCIOaciee6v+e9keWNoSB8CnwgQWlyRHJvcCB8IOKchSDlj6/nlKggfCDku4XmiYDmnInkurogfAp8IOiTneeJmSB8IOKchSDlj6/nlKggfCBXQ043ODUwIEhDSe+8jOmfs+mikeS4jiBISUQgfAp8IOmfs+mikeS4jum6puWFi+mjjiB8IOKchSDlj6/nlKggfCA4IOaJrOWjsOWZqCBEb2xieS9DUzM1TDQzIEhBTO+8jDQg6bqmIFNvdW5kV2lyZSB8Cnwg55S15rGg5LiO5YWF55S1IHwg4pyFIOWPr+eUqCB8IOWPjOeUtemHj+iuoe+8jFBEL01pUFBT77yM5a6Y5pa55rip5o6n5LiO5peB6Lev77yMUG9nbyDljY/lkIwgfAp8IOS8keecoOS4juWUpOmGkiB8IOKchSDlj6/nlKggfCDmga/lsY/lvoXmnLrvvIzlkIjnm5Yv55S15rqQ6ZSu5LyR55yg5ZSk6YaS77yM5qC457qnIFBTQ0kg5LyR55ygIHwKfCDlhYnnur/kvKDmhJ/lmaggfCDinIUg5Y+v55SoIHwgUU1JL1NOUyBBTFMg6Ieq5Yqo5Lqu5bqmIHwKfCBUb3VjaCBJRCB8IOKchSDlj6/nlKggfCDljp/nlJ8gVG91Y2ggSUTvvIhGUEMxMDIwICsgYE5hdGl2ZVRvdWNoSURgIC8gYHNoZW5nLWJpb21ldHJpY2Rg77yM6Ieq5Yqo5o+Q5Y+WIFRB77yJIHwKfCDmjInplK7kuI7mjIfnpLrnga8gfCDinIUg5Y+v55SoIHwg55S15rqQL+mfs+mHj+mUru+8jOeKtuaAgSBMRUQgfAp8IOaRhOWDj+WktCB8IOKchSDlj6/nlKggfCBWaXJ0dWFsIFVWQyAxLjEgKOeJqeeQhiBgUWNvbUNhbWVyYWAg6ZyAIGBjYW09MWApIHwKfCBBcHBsZSDmnI3liqEgfCDinIUg5Y+v55SoIHwgQXBwbGUgSUQgLyBpQ2xvdWTvvIxBcHAgU3RvcmXvvIxBaXJQbGF577yMQXBwbGUgTXVzaWMgfAoKIyMjIOaguOWvueWGheWxj+WunumZheWbvuWxguaVsAoK5ZyoIG1hY09TIDI3LjPvvIhgMjZDNTAzNXJg77yJ5YaF5bGP5pKt5pS+5Y6f55Sf6KeG6aKR5pe277yM6Ze06ZqU5Yeg56eS6L+Q6KGM5Lik5qyhCmBzeXNjdGwgLW4ga2Vybi51bml4bnVfZGlzcF9kaWFnYO+8jOavlOi+gyBgW2RwdTkgbGF5ZXJzXWAg5LitICoqbGF0Y2hlZCoqCuS7jumbtuWxguWIsOWbm+WxgueahOWQhOmhueWinumHj+OAgum7mOiupOWQr+eUqCA0IOWxgu+8iOanveS9jSAzIOS4uuS4k+eUqOWFieagh++8ie+8jOWQiOaIkOWZqOWPr+iDveaKiuWkmuS4queql+WPo+WQiOaIkOS4gOW8oOihqOmdouOAggoKYFtkcHU5IG1vdGlvbl1gIOe7n+iuoeaIkOWKn+aPkOS6pOOAgmBmbGlwYCDmm7TmlrDlnLDlnYDvvIxgY3Vyc29yYCDnp7vliqjlhYnmoIfvvIwKYGNvbWJpbmVkYCDlnKjlkIzkuIDmrKHliLfmlrDkuK3np7vliqjkuJPnlKjlhYnmoIflubbliIfmjaLmoYzpnaLnvJPlhrLljLrvvIxgdmlkZW9gIOenu+WKqOinhumikeWxgu+8jApgZnVsbGAg5a6M5pW06YWN572u5pi+56S66YCa6Lev44CCYHNwbGl0X2Nyb3BgIOWSjCBgZmFsbGJhY2tgIOaYr+WFtuS4reeahOWtkOmbhuOAggrmj5DkuqTlkI7lj6/og73ov5jlnKjnrYnlvoXpnaLmnb/vvIzor7fljZXni6zmo4Dmn6XplIHlrZjorqHmlbDjgIIKCmBbZHB1OSB2aWRlb11gIOe7n+iuoeinhumikeaPkOS6pOWSjOmAgOWHuuinhumikeeahOi/h+a4oeW4p+OAguaPkOS6pOWQju+8jOWPquaciSBDVEwg5Yi35paw5L2N5riF6Zu244CBCuW3puWPs+S4pOi3ryBEU0kg6K6h5pWw6YO95o6o6L+b77yMYGRvbmVgIOaJjeS8muWinuWKoOOAgmB3YWl0X2xlZnRgIOWSjCBgd2FpdF9yaWdodGAK5YiG5Yir57uf6K6h5Y2V54us562J5b6F5bem6Lev5ZKM5Y+z6Lev55qE5o+Q5Lqk5qyh5pWw44CCYGNhdGNodXBgIOiusOW9lei+g+aFouS4gOi3r+i/vei1tuOAgeWPpuS4gOi3r+acquWKqOeahOaDheWGteOAggroi6XlgZzmmL7mm7/mjaLkuoblvoXnoa7orqTnmoTliLfmlrDvvIzlj6/mn6XnnIsgYHN1cGVyc2VkZWRg44CCCgrlnKggYDI2QzUwMzVyYCDkuIrvvIxzaGVuZyDmnoTlu7rohJrmnKzkvJrmoKHpqozlm7rlrprniYjmnKwgR29wRnJhbWVidWZmZXIKYDljMjNiNTA4YCDnmoTkuKTkuKrmupDmlofku7bvvIzlj6rlnKjmnoTlu7rnm67lvZXlhoXkuLrlia/mnKzlupTnlKjooaXkuIHjgIIK5Y2H57qn5L6d6LWW5pe277yM6K+35LiA5bm25aSN5qC46KGl5LiB5ZKMIGBzY3JpcHRzL3NoZW5nX2RwdTlfZnJvbnRlbmQucHlgIOS4reeahOS4pOe7hOaRmOimgeOAggppUGFkT1Mg57un57ut5L2/55So5YWx5Lqr5YmN56uv44CC5Y+v55SoIGBkcHUtbGF5ZXJzPTFgIOWvueeFp+WNleWxguaooeW8j+OAggoKKirlvoXlrp7mnLrlpI3mtYvjgIIqKiDlhbPpl63lvZXlsY/lkozplZzlg4/vvIzkvb/nlKjkuKTot6/kuI3lkIznmoTljp/nlJ/op4bpopHvvIzliIbliKvmtYvor5XlubbmjpLlkoznlLvkuK3nlLvjgIIK5q+P5q615rWL6K+V5pe256e75Yqo5YWJ5qCH77yM5a+55q+U5YmN5ZCO6K6h5pWw44CCCgotIGBbcGxhbmVzIGluXWAg5pi+56S65ZCE5qe95L2N55qE6KGo6Z2i5pu05paw5LiOIFlVViDor7fmsYLmjqXmlLbmg4XlhrXjgILoi6UgWVVWIOiuoeaVsOayoeacieWinuWKoO+8jAogIOinhumikeWPr+iDveW3suiiq+W6lOeUqOaIluWQiOaIkOWZqOWQiOW5tuOAggotIGBbcGxhbmVzIG91dF0gZGVza3RvcF9wYWlyX2N1cnNvcmAg5Y+q5Zyo5ZCM5LiA5bin56Gu6K6k5pi+56S66KaG55uW5YaF5bGP55qEIFJHQiDlsYLjgIHkuKTlnZfni6znq4sKICDop4bpopHnvJPlhrLljLrlkoznrKwgMyDlj7fmp73kvY3nmoTlsI/lnovpobblsYIgUkdCIOihqOmdouWQjuWinuWKoOOAguaOqeeggeiusOW9leacgOWQjuehruiupOeahOS4gOW4p++8jAogIGBhY3RpdmU9ZiB5dXY9NmAg5piv5YW25Lit5LiA56eN5biD5bGA44CCCi0gYFt2aWRlbyBzdG9yZV1gIOiusOW9leetieW+heeUn+S6p+iAheWujOaIkOWQjuWvueabtOaWsOeahCBOVjEy44CBUDAxMCDop4bpopHlubPpnaLnmoTlhpnlm57jgIIKICDmo4Dmn6UgYGZhaWxg44CBYHN0YWxlYCDnmoTlop7ph4/lkozpq5jliIbovqjnjofmkq3mlL7ml7bnmoQgYG1heF91c2DjgIIKCuWcqOW5s+adv+S4iuS4uuavj+S4quWcuuaZr+WQhOmHh+mbhuS4gOWvueagt+acrOOAgummluihjOWMheWQq+acrOasoeWQr+WKqOeahOagh+ivhu+8jOivt+WLv+WFrOW8gOWOn+Wni+aWh+S7tuOAggoKYGBgc2gKKHN5c2N0bCBrZXJuLmJvb3RzZXNzaW9udXVpZCAmJiBzeXNjdGwgLW4ga2Vybi51bml4bnVfZGlzcF9kaWFnKSA+IGJlZm9yZS50eHQKIyDlrozmiJDmnKzmrrXmtYvor5XlkI7lho3ov5DooYzkuIvkuIDooYzjgIIKKHN5c2N0bCBrZXJuLmJvb3RzZXNzaW9udXVpZCAmJiBzeXNjdGwgLW4ga2Vybi51bml4bnVfZGlzcF9kaWFnKSA+IGFmdGVyLnR4dApgYGAKCuWcqOS4u+acuuS4iui/kOihjCBgcHl0aG9uMyBzY3JpcHRzL3JlYWQtZHB1OS1mcmFtZXMucHkgYmVmb3JlLnR4dCBhZnRlci50eHRg44CCCumAgOWHuueggSAwIOihqOekuiBgbGF0Y2hlZDRg44CBYGZvdXJfZHVhbGAg5ZKMIGBkZXNrdG9wX3BhaXJfY3Vyc29yYCDlnYfmnInlop7liqDjgIIK6YCA5Ye656CBIDEg6KGo56S65pys5q615rKh5pyJ56Gu6K6k6L+Z5LiA57uE5ZCI77yMMiDooajnpLrmoLfmnKzkuI3lj6/mr5TovoPjgIIK5Y2z5L2/56Gu6K6k5LqG5bGC5pWw77yM5Lmf6KaB5qOA5p+lIGBzdG9yZV9mYWlsYOOAgWBzdGFsZWAg5ZKM5a6e6ZmF55S76Z2i44CCCgpb5Li75py65qOA5p+l5ZG95LukXShSRUFETUUubWQjY2hlY2tpbmctaW50ZXJuYWwtZGlzcGxheS1sYXllcnMp5L2/55So55u46YK755uu5b2V5Lit55qE5Zu65a6a54mI5pys5L6d6LWW44CCCuS5n+WPr+eUqCBgLS1nb3BgIOWSjCBgLS1raXRgIOaMh+WumuWJjeerr+a1i+ivleeahOS+nei1lui3r+W+hOOAggoKIyMg5p6E5bu644CBQ0kg5LiO5Yi35YWl5pWZ56iLCgojIyMgMS4gRm9yayDlubbpgInmi6kgUmVsZWFzZQoKRm9yayBbVW5pWE5VL1VuaVhOVS1zaGVuZ10oaHR0cHM6Ly9naXRodWIuY29tL1VuaVhOVS9VbmlYTlUtc2hlbmcp44CC5LuO5pyA5pawIFJlbGVhc2UgVGFnIOaIliBgbWFpbmAg6L+Q6KGMIENJ44CCCgo+ICoq6K+05piOKirvvJpbY29uZmlncy9jb21wYW5pb24tcGlucy50b21sXShjb25maWdzL2NvbXBhbmlvbi1waW5zLnRvbWwpIOS8muiHquWKqOWbuuWumiBgVW5pWE5VYOOAgWBOYXRpdmVNZXRhbGAg5LiOIGB1ZWZpLXNoZW5nYCDmj5DkuqTvvIxgdW5peG51X3JlZmAg5ZKMIGBuYXRpdmVtZXRhbF9yZWZgIOeVmeepuuWNs+WPr+OAggoKIyMjIDIuIOi0puWPt+OAgVNlZWQg5LiOIERhdGEg5aSn5bCPCgotICoq55So5oi35ZCNIC8g5a+G56CBKirvvJrpu5jorqTnrqHnkIblkZggYHVuaXhudWAgKOiHquWKqOeZu+W9leOAgei3s+i/hyBPT0JFKeOAguWcqOS7k+W6kyBTZWNyZXQg5re75YqgIGBVTklYTlVfTEFCX1BBU1NXT1JEYCAo5pyq6K6+572u5YiZ6buY6K6kIGBwYXNzd29yZGDvvIzpppbmrKHnmbvlvZXlkI7or7fkv67mlLkp44CC5pys5Zyw5p6E5bu65Y+v55SoIGBtYWtlLW1hY29zLWRhdGEtc2VlZC5weSAtLXVzZXIgTkFNRTpQQVNTV09SRGDjgIIKLSAqKlNlZWQgKOWPr+mAiSkqKu+8mui+k+WFpSBgdW5pcXVlX2NoaXBfaWRgIOaIliBTZWNyZXQgYFVOSVhOVV9VTklRVUVfQ0hJUF9JRGAgKDgg5L2N5Y2B5YWt6L+b5Yi277yM6buY6K6kIGAwMDAwMDAwMWAp44CC6aaW5qyh5Yid5aeL5YyWIERhdGEgKGBha3MtZGF0YS1pZGVudGl0eT0yYCkg5Lya5Li65q+P5Y+w6K6+5aSH55Sf5oiQ54us56uLIEFLUyDouqvku73vvIzml6XluLjlkK/liqgv5Y2H57qn6buY6K6kIGBha3MtZGF0YS1pZGVudGl0eT0xYCDku6Xkv53nlZnnjrDmnInpkqXljJnkuLLkuI4gQXBwbGUgSUQg55m75b2V77yb6Ieq5a6a5LmJIFNlZWQg5ZCM5pe25YiG6YWN54us56uLIFdpLUZpL+iTneeJmSBNQUPjgIIKLSAqKkRhdGEg5aSn5bCPIChgZGF0YV9zaXplX2dpYmApKirvvJrpu5jorqQgYDIxMGAgR2lCIChpUGFkT1MgMjcg5Li6IGAyMTVgIEdpQinjgILlj4zns7vnu5/miJbliIbljLrlsI/kuo4gMjEwIEdpQiDml7bmjInpnIDloavlhpkgKOS7hSBgaW5pdF9kYXRhPXRydWVgIOaXtueUn+aViCnjgIIKCiMjIyAzLiDlj6/pgInkuJPmnInmlofku7YgKEFwcGxlIE11c2ljKQoKLSAqKkFwcGxlIE11c2ljIEZhaXJQbGF5ICjlj6/pgIkpKirvvJrpu5jorqTpgJrov4cgYE11c2ljQnJpZGdlYCAoRU1FKSDmkq3mlL7jgILlpoLpnIDljp/nlJ8gRmFpclBsYXnvvIzku44gYGFybTY0LXY4YWAgQW5kcm9pZCDniYggQXBwbGUgTXVzaWMgQVBLIOaPkOWPliBgbGliQ29yZUZQLnNvYOOAgWBsaWJGUERJRm9yM1Auc29g44CBYGxpYkNvcmVBREkuc29g44CBYGxpYkNvcmVMU0tELnNvYOOAgWBsaWJzdG9yZWFwaS5zb2Ag5Yiw5bmz5p2/IGAvcHJpdmF0ZS92YXIvZGIvdW5peG51LWNvcmVmcC9saWIvYCDlubbph43ovb0gYG9yZy51bml4bnUuY29yZWZwLWhlbHBlcmDjgIIKCiMjIyA0LiDkuIvovb0gQXBwbGUg5a6Y5pa55Zu65Lu25bm25p6E5bu65qC56ZWc5YOPICjpppbmrKHlronoo4UpCgoxLiDkuIvovb3lrpjmlrkgYFVuaXZlcnNhbE1hY18yNy4zXzI2QzUwMzVyX1Jlc3RvcmUuaXBzd2AgKOmTvuaOpeingSBgVW5pWE5VL3Byb2ZpbGVzL29zL21hY29zLTI3LjMtMjZDNTAzNXIvcHJvZmlsZS50b21sYCnjgIIKMi4g5oyJIFvlj4zns7vnu5/liIbljLrmjIfljZddKGh0dHBzOi8vdW5peG51LmNvbS9wb3J0aW5nL2R1YWwtc3lzdGVtLXBhcnRpdGlvbikg5YiG5Yy6ICjmiJbni6zljaAgYHVzZXJkYXRhYCnjgIIKMy4g5bCGIGBVbmlYTlVgIOajgOWHuuWIsCBgY29uZmlncy9jb21wYW5pb24tcGlucy50b21sYCDkuK3lm7rlrprnmoTmj5DkuqTvvIzlubbnlJ/miJAgYHVzZXJkYXRhLXJvb3QuaW1nYO+8mgoKYGBgc2gKLi91bml4bnUgYnVpbGQgdXNlcmRhdGEgLUQgLi4vVW5pWE5VLXNoZW5nIC0tb3MgbWFjb3MtMjcgLS1pcHN3IC9wYXRoL3RvL1VuaXZlcnNhbE1hY18yNy4zXzI2QzUwMzVyX1Jlc3RvcmUuaXBzdyAtLWRyeS1ydW4KLi91bml4bnUgYnVpbGQgdXNlcmRhdGEgLUQgLi4vVW5pWE5VLXNoZW5nIC0tb3MgbWFjb3MtMjcgLS1pcHN3IC9wYXRoL3RvL1VuaXZlcnNhbE1hY18yNy4zXzI2QzUwMzVyX1Jlc3RvcmUuaXBzdwpgYGAKCiMjIyA1LiDov5DooYwgQ0kKCuWcqCBGb3JrIOS4rei/m+WFpSAqKkFjdGlvbnMgLT4gYHBhY2thZ2VgIC0+IFJ1biB3b3JrZmxvdyoq77yM6YCJ5oup5pyA5pawIFJlbGVhc2UgVGFnIOaIliBgbWFpbmDvvIxgdW5peG51X3JlZmAg5ZKMIGBuYXRpdmVtZXRhbF9yZWZgIOeVmeepuuWNs+WPr++8iOeUsSBgY29uZmlncy9jb21wYW5pb24tcGlucy50b21sYCDoh6rliqjlm7rlrprvvInvvIzorr7nva4gYG9zPW1hY29zYOOAgWBwYWdlX3NpemU9MTZrYOOAgWByYW1gIChgOGdiYC9gMTJnYmAvYDE2Z2JgL2BhbGxgKeOAgWBpbml0X2RhdGE9dHJ1ZWAg5Y+KIGBkYXRhX3NpemVfZ2liYCAo5oyJ6ZyAKeOAguS4i+i9vSBgaW1hZ2VzLW1hY29zLTE2ay0qYCAo5bu66K6u5aSH5Lu9IGBpbnN0YWxsYXRpb24tc2VlZC1tYWNvcy0xNmtgKeOAggoKIyMjIDYuIOWIt+WFpSAo5oyJ5YaF5a2YIFNLVSDljLnphY0gQm9vdCkKCmBgYHNoCiMg6aaW5qyh5a6J6KOF77ya5Yi35YWl5qC56ZWc5YOPCmZhc3Rib290IGZsYXNoIHVzZXJkYXRhIG91dC9zaGVuZy9tYWNvcy0yNy4zLTI2QzUwMzVyL3NoZW5nX21hY29zL3VzZXJkYXRhL3VzZXJkYXRhLXJvb3QuaW1nCmZhc3Rib290IHJlYm9vdCBib290bG9hZGVyCgojIOaMieWGheWtmOmAieaLqSBib290LThnYi5pbWcgLyBib290LTEyZ2IuaW1nIC8gYm9vdC0xNmdiLmltZwpmYXN0Ym9vdCBib290IGJvb3QtOGdiLmltZwojIOaIluWIt+WFpeW9k+WJjeanveS9jSAoYm9vdF9hIC8gYm9vdF9iKQpmYXN0Ym9vdCBmbGFzaCBib290X2EgYm9vdC04Z2IuaW1nCmBgYAoKIyMg5byA5Y+R6K6w5b2V5LiO6K645Y+v6K+BCgrlrZDns7vnu5/orrDlvZXop4EgW3BvcnRpbmcudG9tbF0ocG9ydGluZy50b21sKeOAgumHh+eUqCBbQlNELTItQ2xhdXNlLVBhdGVudF0oTElDRU5TRSkg6K645Y+v6K+B44CCCg==
+# UniXNU sheng
+
+[English](README.md)
+
+属于 [UniXNU](https://github.com/UniXNU/UniXNU)。小米平板 6S Pro 12.4 (`sheng`, SM8550)，基于 [UniXNU-sm8550-common](https://github.com/UniXNU/UniXNU-sm8550-common)。
+
+主力目标：**macOS 27.3 (`26C5035r`)** (16K CPU / 4K GPU 混合页，`NativeMetal`)。
+iPadOS (`27` / `26` / `17`) 近期未维护，仍需测试。
+
+## 硬件与特性状态 (macOS 27.3)
+
+| 项目 | 状态 | 关键特性 |
+| --- | --- | --- |
+| CPU | ✅ 可用 | SM8550 8 核，16K/4K 混合页，Edge，DVFS，DDR BCM，温控 |
+| GPU | ✅ 可用 | Adreno 740 (`NativeMetal`)，DCVS，LLCC |
+| 内屏显示 | ✅ 可用 | 120 Hz 双 DSI，DPU 9.0 四层直出，UBWC 4.0，硬件 VSync，背光 |
+| 外接显示器 | ✅ 可用 | USB-C DP Alt-Mode，DPU 9.0 UBWC 4.0，硬件 VSync，热插拔 |
+| 视频硬解 | ✅ 可用 | `QcomIris` + VideoToolbox 硬解 (H.264 / HEVC / VP9 / AV1) |
+| 存储 | ✅ 可用 | 原生 UFS 根分区，持久化 APFS Data |
+| 触控 | ✅ 可用 | Novatek SPI 触控，防误触，唤醒恢复 |
+| 键盘与输入 | ✅ 可用 | 磁吸 Pogo 键盘套，触控板，背光，霍尔合盖，外接 USB/蓝牙键鼠 |
+| USB-C 与 OTG | ✅ 可用 | DWC3 Device + xHCI Host/OTG (硬盘/扩展坞)，UCSI，PS5169 |
+| Wi-Fi 与网络 | ✅ 可用 | WCN7850 2.4/5 GHz，AWDL，USB 有线网卡 |
+| AirDrop | ✅ 可用 | 仅所有人 |
+| 蓝牙 | ✅ 可用 | WCN7850 HCI，音频与 HID |
+| 音频与麦克风 | ✅ 可用 | 8 扬声器 Dolby/CS35L43 HAL，4 麦 SoundWire |
+| 电池与充电 | ✅ 可用 | 双电量计，PD/MiPPS，官方温控与旁路，Pogo 协同 |
+| 休眠与唤醒 | ✅ 可用 | 息屏待机，合盖/电源键休眠唤醒，核级 PSCI 休眠 |
+| 光线传感器 | ✅ 可用 | QMI/SNS ALS 自动亮度 |
+| Touch ID | ✅ 可用 | 原生 Touch ID（FPC1020 + `NativeTouchID` / `sheng-biometricd`，自动提取 TA） |
+| 按键与指示灯 | ✅ 可用 | 电源/音量键，状态 LED |
+| 摄像头 | ✅ 可用 | Virtual UVC 1.1 (物理 `QcomCamera` 需 `cam=1`) |
+| Apple 服务 | ✅ 可用 | Apple ID / iCloud，App Store，AirPlay，Apple Music |
+
+### 核对内屏实际图层数
+
+在 macOS 27.3（`26C5035r`）内屏播放原生视频时，间隔几秒运行两次
+`sysctl -n kern.unixnu_disp_diag`，比较 `[dpu9 layers]` 中 **latched**
+从零层到四层的各项增量。默认启用 4 层（槽位 3 为专用光标），合成器可能把多个窗口合成一张表面。
+
+`[dpu9 motion]` 统计成功提交。`flip` 更新地址，`cursor` 移动光标，
+`combined` 在同一次刷新中移动专用光标并切换桌面缓冲区，`video` 移动视频层，
+`full` 完整配置显示通路。`split_crop` 和 `fallback` 是其中的子集。
+提交后可能还在等待面板，请单独检查锁存计数。
+
+`[dpu9 video]` 统计视频提交和退出视频的过渡帧。提交后，只有 CTL 刷新位清零、
+左右两路 DSI 计数都推进，`done` 才会增加。`wait_left` 和 `wait_right`
+分别统计单独等待左路和右路的提交次数。`catchup` 记录较慢一路追赶、另一路未动的情况。
+若停显替换了待确认的刷新，可查看 `superseded`。
+
+在 `26C5035r` 上，sheng 构建脚本会校验固定版本 GopFramebuffer
+`9c23b508` 的两个源文件，只在构建目录内为副本应用补丁。
+升级依赖时，请一并复核补丁和 `scripts/sheng_dpu9_frontend.py` 中的两组摘要。
+iPadOS 继续使用共享前端。可用 `dpu-layers=1` 对照单层模式。
+
+**待实机复测。** 关闭录屏和镜像，使用两路不同的原生视频，分别测试并排和画中画。
+每段测试时移动光标，对比前后计数。
+
+- `[planes in]` 显示各槽位的表面更新与 YUV 请求接收情况。若 YUV 计数没有增加，
+  视频可能已被应用或合成器合并。
+- `[planes out] desktop_pair_cursor` 只在同一帧确认显示覆盖内屏的 RGB 层、两块独立
+  视频缓冲区和第 3 号槽位的小型顶层 RGB 表面后增加。掩码记录最后确认的一帧，
+  `active=f yuv=6` 是其中一种布局。
+- `[video store]` 记录等待生产者完成后对更新的 NV12、P010 视频平面的写回。
+  检查 `fail`、`stale` 的增量和高分辨率播放时的 `max_us`。
+
+在平板上为每个场景各采集一对样本。首行包含本次启动的标识，请勿公开原始文件。
+
+```sh
+(sysctl kern.bootsessionuuid && sysctl -n kern.unixnu_disp_diag) > before.txt
+# 完成本段测试后再运行下一行。
+(sysctl kern.bootsessionuuid && sysctl -n kern.unixnu_disp_diag) > after.txt
+```
+
+在主机上运行 `python3 scripts/read-dpu9-frames.py before.txt after.txt`。
+退出码 0 表示 `latched4`、`four_dual` 和 `desktop_pair_cursor` 均有增加。
+退出码 1 表示本段没有确认这一组合，2 表示样本不可比较。
+即使确认了层数，也要检查 `store_fail`、`stale` 和实际画面。
+
+[主机检查命令](README.md#checking-internal-display-layers)使用相邻目录中的固定版本依赖。
+也可用 `--gop` 和 `--kit` 指定前端测试的依赖路径。
+
+## 构建、CI 与刷入教程
+
+### 1. Fork 并选择 Release
+
+Fork [UniXNU/UniXNU-sheng](https://github.com/UniXNU/UniXNU-sheng)。从最新 Release Tag 或 `main` 运行 CI。
+
+> **说明**：[configs/companion-pins.toml](configs/companion-pins.toml) 会自动固定 `UniXNU`、`NativeMetal` 与 `uefi-sheng` 提交，`unixnu_ref` 和 `nativemetal_ref` 留空即可。
+
+### 2. 账号、Seed 与 Data 大小
+
+- **用户名 / 密码**：默认管理员 `unixnu` (自动登录、跳过 OOBE)。在仓库 Secret 添加 `UNIXNU_LAB_PASSWORD` (未设置则默认 `password`，首次登录后请修改)。本地构建可用 `make-macos-data-seed.py --user NAME:PASSWORD`。
+- **Seed (可选)**：输入 `unique_chip_id` 或 Secret `UNIXNU_UNIQUE_CHIP_ID` (8 位十六进制，默认 `00000001`)。首次初始化 Data (`aks-data-identity=2`) 会为每台设备生成独立 AKS 身份，日常启动/升级默认 `aks-data-identity=1` 以保留现有钥匙串与 Apple ID 登录；自定义 Seed 同时分配独立 Wi-Fi/蓝牙 MAC。
+- **Data 大小 (`data_size_gib`)**：默认 `210` GiB (iPadOS 27 为 `215` GiB)。双系统或分区小于 210 GiB 时按需填写 (仅 `init_data=true` 时生效)。
+
+### 3. 可选专有文件 (Apple Music)
+
+- **Apple Music FairPlay (可选)**：默认通过 `MusicBridge` (EME) 播放。如需原生 FairPlay，从 `arm64-v8a` Android 版 Apple Music APK 提取 `libCoreFP.so`、`libFPDIFor3P.so`、`libCoreADI.so`、`libCoreLSKD.so`、`libstoreapi.so` 到平板 `/private/var/db/unixnu-corefp/lib/` 并重载 `org.unixnu.corefp-helper`。
+
+### 4. 下载 Apple 官方固件并构建根镜像 (首次安装)
+
+1. 下载官方 `UniversalMac_27.3_26C5035r_Restore.ipsw` (链接见 `UniXNU/profiles/os/macos-27.3-26C5035r/profile.toml`)。
+2. 按 [双系统分区指南](https://unixnu.com/porting/dual-system-partition) 分区 (或独占 `userdata`)。
+3. 将 `UniXNU` 检出到 `configs/companion-pins.toml` 中固定的提交，并生成 `userdata-root.img`：
+
+```sh
+./unixnu build userdata -D ../UniXNU-sheng --os macos-27 --ipsw /path/to/UniversalMac_27.3_26C5035r_Restore.ipsw --dry-run
+./unixnu build userdata -D ../UniXNU-sheng --os macos-27 --ipsw /path/to/UniversalMac_27.3_26C5035r_Restore.ipsw
+```
+
+### 5. 运行 CI
+
+在 Fork 中进入 **Actions -> `package` -> Run workflow**，选择最新 Release Tag 或 `main`，`unixnu_ref` 和 `nativemetal_ref` 留空即可（由 `configs/companion-pins.toml` 自动固定），设置 `os=macos`、`page_size=16k`、`ram` (`8gb`/`12gb`/`16gb`/`all`)、`init_data=true` 及 `data_size_gib` (按需)。下载 `images-macos-16k-*` (建议备份 `installation-seed-macos-16k`)。
+
+### 6. 刷入 (按内存 SKU 匹配 Boot)
+
+```sh
+# 首次安装：刷入根镜像
+fastboot flash userdata out/sheng/macos-27.3-26C5035r/sheng_macos/userdata/userdata-root.img
+fastboot reboot bootloader
+
+# 按内存选择 boot-8gb.img / boot-12gb.img / boot-16gb.img
+fastboot boot boot-8gb.img
+# 或刷入当前槽位 (boot_a / boot_b)
+fastboot flash boot_a boot-8gb.img
+```
+
+## 开发记录与许可证
+
+子系统记录见 [porting.toml](porting.toml)。采用 [BSD-2-Clause-Patent](LICENSE) 许可证。

@@ -1,1 +1,155 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gTWluaW1hbCBzeW5jaHJvbm91cyBJT0hJRCBpbnRlcmZhY2UgZm9yIGV4ZXJjaXNpbmcgdGhlIHJlYWwgS2V5Ym9hcmRDb3Zlci5jcHAgb24gdGhlIGhvc3QuCiNwcmFnbWEgb25jZQojaW5jbHVkZSA8YWxnb3JpdGhtPgojaW5jbHVkZSA8Y3N0ZGFyZz4KI2luY2x1ZGUgPGNzdGRpbz4KI2luY2x1ZGUgPGNzdGRpbnQ+CiNpbmNsdWRlIDxjc3RyaW5nPgojaW5jbHVkZSA8bXV0ZXg+CiNpbmNsdWRlIDx2ZWN0b3I+CiNpbmNsdWRlIDxmdW5jdGlvbmFsPgojaW5jbHVkZSA8bWFwPgojaW5jbHVkZSA8c3RyaW5nPgp1c2luZyBJT1JldHVybiA9IGludDsKdXNpbmcgSU9CeXRlQ291bnQgPSBzaXplX3Q7CnVzaW5nIElPT3B0aW9uQml0cyA9IHVuc2lnbmVkOwplbnVtIElPSElEUmVwb3J0VHlwZSB7a0lPSElEUmVwb3J0VHlwZUlucHV0LCBrSU9ISURSZXBvcnRUeXBlT3V0cHV0LCBrSU9ISURSZXBvcnRUeXBlRmVhdHVyZX07CmNvbnN0ZXhwciBpbnQga0lPUmV0dXJuU3VjY2VzcyA9IDAsIGtJT1JldHVybkJhZEFyZ3VtZW50ID0gMSwga0lPUmV0dXJuTm9NZW1vcnkgPSAyLCBrSU9SZXR1cm5Ob1NwYWNlID0gMywKICAgICAgICAgICAgICBrSU9SZXR1cm5VbnN1cHBvcnRlZCA9IDQsIGtJT1JldHVybk5vdFJlYWR5ID0gNSwga0lPRGlyZWN0aW9uTm9uZSA9IDA7CmlubGluZSB1bnNpZ25lZCBsaXZlT2JqZWN0cyA9IDAsIGFsbG9jYXRpb25zID0gMCwgdGVybWluYXRlZFNlcnZpY2VzID0gMDsKaW5saW5lIGJvb2wgZmFpbENhcGFjaXR5ID0gZmFsc2UsIGZhaWxHYXRlQWRkID0gZmFsc2UsIGZhaWxTdXBlclN0YXJ0ID0gZmFsc2U7CmlubGluZSBpbnQgZmFpbENhcGFjaXR5QXQgPSAtMSwgZmFpbEdhdGVBZGRBdCA9IC0xLCBmYWlsU3VwZXJTdGFydEF0ID0gLTE7CmlubGluZSBpbnQgY2FwYWNpdHlDYWxsSW5kZXggPSAwLCBnYXRlQWRkQ2FsbEluZGV4ID0gMCwgc3VwZXJTdGFydENhbGxJbmRleCA9IDA7CmlubGluZSB2b2lkIHJlc2V0RmFpbHVyZUNvdW50ZXJzKCkgewogICAgZmFpbENhcGFjaXR5ID0gZmFpbEdhdGVBZGQgPSBmYWlsU3VwZXJTdGFydCA9IGZhbHNlOwogICAgZmFpbENhcGFjaXR5QXQgPSBmYWlsR2F0ZUFkZEF0ID0gZmFpbFN1cGVyU3RhcnRBdCA9IC0xOwogICAgY2FwYWNpdHlDYWxsSW5kZXggPSBnYXRlQWRkQ2FsbEluZGV4ID0gc3VwZXJTdGFydENhbGxJbmRleCA9IDA7Cn0KY2xhc3MgSU9ISUREZXZpY2U7CmlubGluZSBzdGQ6OmZ1bmN0aW9uPHZvaWQoKT4gcmVwb3J0Q2FsbGJhY2s7CmlubGluZSBzdGQ6OnZlY3RvcjxzdGQ6OnZlY3Rvcjx1aW50OF90Pj4gcmVwb3J0czsKaW5saW5lIHN0ZDo6dmVjdG9yPGNvbnN0IHZvaWQgKj4gZGVzY3JpcHRvcnM7CmlubGluZSBzdGQ6OnZlY3RvcjxJT0hJRERldmljZSAqPiByZXBvcnRTZW5kZXJzOwppbmxpbmUgc3RkOjp2ZWN0b3I8c3RkOjpzdHJpbmc+IGxvZ0xpbmVzOwppbmxpbmUgdm9pZCBJT0xvZyhjb25zdCBjaGFyICpmb3JtYXQsIC4uLikgX19hdHRyaWJ1dGVfXygoZm9ybWF0KHByaW50ZiwgMSwgMikpKTsKaW5saW5lIHZvaWQgSU9Mb2coY29uc3QgY2hhciAqZm9ybWF0LCAuLi4pIHsKICAgIGNoYXIgbGluZVsyNTZdOyB2YV9saXN0IGFyZ3M7IHZhX3N0YXJ0KGFyZ3MsIGZvcm1hdCk7IHN0ZDo6dnNucHJpbnRmKGxpbmUsIHNpemVvZiBsaW5lLCBmb3JtYXQsIGFyZ3MpOyB2YV9lbmQoYXJncyk7CiAgICBsb2dMaW5lcy5wdXNoX2JhY2sobGluZSk7Cn0KY2xhc3MgT1NPYmplY3QgewpwdWJsaWM6CiAgICBPU09iamVjdCgpIHsrK2xpdmVPYmplY3RzO30KICAgIHZpcnR1YWwgfk9TT2JqZWN0KCkgey0tbGl2ZU9iamVjdHM7fQogICAgdmlydHVhbCB2b2lkIGZyZWUoKSB7fQogICAgdm9pZCByZWxlYXNlKCkge2ZyZWUoKTsgZGVsZXRlIHRoaXM7fQp9OwojZGVmaW5lIE9TRGVjbGFyZURlZmF1bHRTdHJ1Y3RvcnMoeCkKI2RlZmluZSBPU0RlZmluZU1ldGFDbGFzc0FuZFN0cnVjdG9ycyh4LCB5KQojZGVmaW5lIE9TRHluYW1pY0Nhc3QoeCwgcCkgZHluYW1pY19jYXN0PHggKj4ocCkKI2RlZmluZSBPU1NhZmVSZWxlYXNlTlVMTChwKSBkbyB7aWYgKHApIHsocCktPnJlbGVhc2UoKTsgKHApID0gbnVsbHB0cjt9fSB3aGlsZSAoMCkKY2xhc3MgT1NTdHJpbmcgOiBwdWJsaWMgT1NPYmplY3QgewpwdWJsaWM6CiAgICBzdGQ6OnN0cmluZyB0ZXh0OwogICAgc3RhdGljIE9TU3RyaW5nICp3aXRoQ1N0cmluZyhjb25zdCBjaGFyICpzKSB7YXV0byBwID0gbmV3IE9TU3RyaW5nOyBpZiAocykgcC0+dGV4dCA9IHM7IHJldHVybiBwO30KfTsKY2xhc3MgT1NOdW1iZXIgOiBwdWJsaWMgT1NPYmplY3QgewpwdWJsaWM6CiAgICB1aW50NjRfdCB2YWx1ZSA9IDA7CiAgICBzdGF0aWMgT1NOdW1iZXIgKndpdGhOdW1iZXIodWludDY0X3QgdiwgdW5zaWduZWQpIHthdXRvIHAgPSBuZXcgT1NOdW1iZXI7IHAtPnZhbHVlID0gdjsgcmV0dXJuIHA7fQogICAgc3RhdGljIE9TTnVtYmVyICp3aXRoTnVtYmVyKGNvbnN0IGNoYXIgKiwgdW5zaWduZWQpID0gZGVsZXRlOwp9OwpjbGFzcyBJT01lbW9yeURlc2NyaXB0b3IgOiBwdWJsaWMgT1NPYmplY3QgewpwdWJsaWM6CiAgICBzdGQ6OnZlY3Rvcjx1aW50OF90PiBkYXRhOwogICAgc2l6ZV90IGxlbmd0aCA9IDA7CiAgICBzaXplX3QgZ2V0TGVuZ3RoKCkgY29uc3Qge3JldHVybiBsZW5ndGg7fQogICAgc2l6ZV90IHJlYWRCeXRlcyhzaXplX3Qgb2Zmc2V0LCB2b2lkICpvdXQsIHNpemVfdCBjb3VudCkgewogICAgICAgIGNvdW50ID0gb2Zmc2V0IDw9IGxlbmd0aCA/IHN0ZDo6bWluKGNvdW50LCBsZW5ndGggLSBvZmZzZXQpIDogMDsKICAgICAgICBpZiAoY291bnQpIHN0ZDo6bWVtY3B5KG91dCwgZGF0YS5kYXRhKCkgKyBvZmZzZXQsIGNvdW50KTsKICAgICAgICByZXR1cm4gY291bnQ7CiAgICB9CiAgICBzaXplX3Qgd3JpdGVCeXRlcyhzaXplX3Qgb2Zmc2V0LCBjb25zdCB2b2lkICppbiwgc2l6ZV90IGNvdW50KSB7CiAgICAgICAgY291bnQgPSBvZmZzZXQgPD0gbGVuZ3RoID8gc3RkOjptaW4oY291bnQsIGxlbmd0aCAtIG9mZnNldCkgOiAwOwogICAgICAgIGlmIChjb3VudCkgc3RkOjptZW1jcHkoZGF0YS5kYXRhKCkgKyBvZmZzZXQsIGluLCBjb3VudCk7CiAgICAgICAgcmV0dXJuIGNvdW50OwogICAgfQp9OwpjbGFzcyBJT0J1ZmZlck1lbW9yeURlc2NyaXB0b3IgOiBwdWJsaWMgSU9NZW1vcnlEZXNjcmlwdG9yIHsKcHVibGljOgogICAgc2l6ZV90IGdldENhcGFjaXR5KCkgY29uc3Qge3JldHVybiBkYXRhLnNpemUoKTt9CiAgICB2b2lkIHNldExlbmd0aChzaXplX3Qgbikge2xlbmd0aCA9IHN0ZDo6bWluKG4sIGRhdGEuc2l6ZSgpKTt9CiAgICBzdGF0aWMgSU9CdWZmZXJNZW1vcnlEZXNjcmlwdG9yICp3aXRoQ2FwYWNpdHkoc2l6ZV90IG4sIGludCkgewogICAgICAgIGNvbnN0IGludCBpZHggPSBjYXBhY2l0eUNhbGxJbmRleCsrOwogICAgICAgIGlmIChmYWlsQ2FwYWNpdHkgfHwgaWR4ID09IGZhaWxDYXBhY2l0eUF0KSByZXR1cm4gbnVsbHB0cjsKICAgICAgICBhdXRvIHAgPSBuZXcgSU9CdWZmZXJNZW1vcnlEZXNjcmlwdG9yOyBwLT5kYXRhLnJlc2l6ZShuKTsgcC0+bGVuZ3RoID0gbjsgKythbGxvY2F0aW9uczsgcmV0dXJuIHA7CiAgICB9CiAgICBzdGF0aWMgSU9CdWZmZXJNZW1vcnlEZXNjcmlwdG9yICp3aXRoQnl0ZXMoY29uc3Qgdm9pZCAqYnl0ZXMsIHNpemVfdCBuLCBpbnQgZGlyZWN0aW9uKSB7CiAgICAgICAgYXV0byBwID0gd2l0aENhcGFjaXR5KG4sIGRpcmVjdGlvbik7IGlmIChwKSBwLT53cml0ZUJ5dGVzKDAsIGJ5dGVzLCBuKTsgcmV0dXJuIHA7CiAgICB9Cn07CmNsYXNzIElPV29ya0xvb3AgOiBwdWJsaWMgT1NPYmplY3QgewpwdWJsaWM6CiAgICBzdGF0aWMgSU9Xb3JrTG9vcCAqd29ya0xvb3AoKSB7cmV0dXJuIG5ldyBJT1dvcmtMb29wO30KICAgIGludCBhZGRFdmVudFNvdXJjZShPU09iamVjdCAqKSB7CiAgICAgICAgY29uc3QgaW50IGlkeCA9IGdhdGVBZGRDYWxsSW5kZXgrKzsKICAgICAgICByZXR1cm4gKGZhaWxHYXRlQWRkIHx8IGlkeCA9PSBmYWlsR2F0ZUFkZEF0KSA/IGtJT1JldHVybk5vTWVtb3J5IDoga0lPUmV0dXJuU3VjY2VzczsKICAgIH0KICAgIHZvaWQgcmVtb3ZlRXZlbnRTb3VyY2UoT1NPYmplY3QgKikge30KfTsKY2xhc3MgSU9Db21tYW5kR2F0ZSA6IHB1YmxpYyBPU09iamVjdCB7CiAgICBPU09iamVjdCAqb3duZXI7CiAgICBzdGQ6OnJlY3Vyc2l2ZV9tdXRleCBsb2NrOwpwdWJsaWM6CiAgICB1c2luZyBBY3Rpb24gPSBJT1JldHVybiAoKikoT1NPYmplY3QgKiwgdm9pZCAqLCB2b2lkICosIHZvaWQgKiwgdm9pZCAqKTsKICAgIGV4cGxpY2l0IElPQ29tbWFuZEdhdGUoT1NPYmplY3QgKnApIDogb3duZXIocCkge30KICAgIHN0YXRpYyBJT0NvbW1hbmRHYXRlICpjb21tYW5kR2F0ZShPU09iamVjdCAqcCkge3JldHVybiBuZXcgSU9Db21tYW5kR2F0ZShwKTt9CiAgICBJT1JldHVybiBydW5BY3Rpb24oQWN0aW9uIGFjdGlvbiwgdm9pZCAqYSA9IG51bGxwdHIsIHZvaWQgKmIgPSBudWxscHRyKSB7CiAgICAgICAgc3RkOjpsb2NrX2d1YXJkPHN0ZDo6cmVjdXJzaXZlX211dGV4PiBndWFyZChsb2NrKTsgcmV0dXJuIGFjdGlvbihvd25lciwgYSwgYiwgbnVsbHB0ciwgbnVsbHB0cik7CiAgICB9Cn07CmNsYXNzIElPU2VydmljZSA6IHB1YmxpYyBPU09iamVjdCB7CnB1YmxpYzoKICAgIGJvb2wgdGVybWluYXRlZCA9IGZhbHNlOwogICAgSU9TZXJ2aWNlICphdHRhY2hlZFByb3ZpZGVyID0gbnVsbHB0cjsKICAgIHZpcnR1YWwgYm9vbCBpbml0KCkge3JldHVybiB0cnVlO30KICAgIHZpcnR1YWwgYm9vbCBhdHRhY2goSU9TZXJ2aWNlICpwKSB7YXR0YWNoZWRQcm92aWRlciA9IHA7IHJldHVybiB0cnVlO30KICAgIHZpcnR1YWwgdm9pZCBkZXRhY2goSU9TZXJ2aWNlICopIHthdHRhY2hlZFByb3ZpZGVyID0gbnVsbHB0cjt9CiAgICB2aXJ0dWFsIGJvb2wgc3RhcnQoSU9TZXJ2aWNlICopIHtyZXR1cm4gdHJ1ZTt9CiAgICB2aXJ0dWFsIHZvaWQgc3RvcChJT1NlcnZpY2UgKikge30KICAgIGJvb2wgdGVybWluYXRlKElPT3B0aW9uQml0cyA9IDApIHsKICAgICAgICB0ZXJtaW5hdGVkID0gdHJ1ZTsKICAgICAgICArK3Rlcm1pbmF0ZWRTZXJ2aWNlczsKICAgICAgICBzdG9wKGF0dGFjaGVkUHJvdmlkZXIpOwogICAgICAgIGRldGFjaChhdHRhY2hlZFByb3ZpZGVyKTsKICAgICAgICByZXR1cm4gdHJ1ZTsKICAgIH0KfTsKY2xhc3MgSU9ISUREZXZpY2UgOiBwdWJsaWMgSU9TZXJ2aWNlIHsKcHVibGljOgogICAgdmlydHVhbCBJT1dvcmtMb29wICpnZXRXb3JrTG9vcCgpIGNvbnN0IHtyZXR1cm4gbnVsbHB0cjt9CiAgICB2aXJ0dWFsIE9TU3RyaW5nICpuZXdUcmFuc3BvcnRTdHJpbmcoKSBjb25zdCB7cmV0dXJuIG51bGxwdHI7fQogICAgdmlydHVhbCBPU1N0cmluZyAqbmV3UHJvZHVjdFN0cmluZygpIGNvbnN0IHtyZXR1cm4gbnVsbHB0cjt9CiAgICB2aXJ0dWFsIE9TTnVtYmVyICpuZXdWZW5kb3JJRE51bWJlcigpIGNvbnN0IHtyZXR1cm4gbnVsbHB0cjt9CiAgICB2aXJ0dWFsIE9TTnVtYmVyICpuZXdQcm9kdWN0SUROdW1iZXIoKSBjb25zdCB7cmV0dXJuIG51bGxwdHI7fQogICAgdmlydHVhbCBJT1JldHVybiBuZXdSZXBvcnREZXNjcmlwdG9yKElPTWVtb3J5RGVzY3JpcHRvciAqKikgY29uc3Qge3JldHVybiBrSU9SZXR1cm5VbnN1cHBvcnRlZDt9CiAgICB2aXJ0dWFsIElPUmV0dXJuIGdldFJlcG9ydChJT01lbW9yeURlc2NyaXB0b3IgKiwgSU9ISURSZXBvcnRUeXBlLCBJT09wdGlvbkJpdHMpIHtyZXR1cm4ga0lPUmV0dXJuVW5zdXBwb3J0ZWQ7fQogICAgdmlydHVhbCBJT1JldHVybiBzZXRSZXBvcnQoSU9NZW1vcnlEZXNjcmlwdG9yICosIElPSElEUmVwb3J0VHlwZSwgSU9PcHRpb25CaXRzKSB7cmV0dXJuIGtJT1JldHVyblVuc3VwcG9ydGVkO30KICAgIGJvb2wgc3RhcnQoSU9TZXJ2aWNlICopIG92ZXJyaWRlIHsKICAgICAgICBjb25zdCBpbnQgaWR4ID0gc3VwZXJTdGFydENhbGxJbmRleCsrOwogICAgICAgIHJldHVybiAhKGZhaWxTdXBlclN0YXJ0IHx8IGlkeCA9PSBmYWlsU3VwZXJTdGFydEF0KTsKICAgIH0KICAgIHZvaWQgc3RvcChJT1NlcnZpY2UgKikgb3ZlcnJpZGUge30KICAgIHN0ZDo6bWFwPHN0ZDo6c3RyaW5nLCBib29sPiBib29sUHJvcGVydGllczsKICAgIGJvb2wgc2V0UHJvcGVydHkoY29uc3QgY2hhciAqa2V5LCBib29sIHZhbHVlKSB7Ym9vbFByb3BlcnRpZXNba2V5XSA9IHZhbHVlOyByZXR1cm4gdHJ1ZTt9CiAgICBzdGQ6Om1hcDxzdGQ6OnN0cmluZywgc3RkOjp2ZWN0b3I8dWludDhfdD4+IGRhdGFQcm9wZXJ0aWVzOwogICAgYm9vbCBzZXRQcm9wZXJ0eShjb25zdCBjaGFyICprZXksIGNvbnN0IHZvaWQgKmJ5dGVzLCB1bnNpZ25lZCBsZW5ndGgpIHsKICAgICAgICBkYXRhUHJvcGVydGllc1trZXldLmFzc2lnbihzdGF0aWNfY2FzdDxjb25zdCB1aW50OF90ICo+KGJ5dGVzKSwgc3RhdGljX2Nhc3Q8Y29uc3QgdWludDhfdCAqPihieXRlcykgKyBsZW5ndGgpOyByZXR1cm4gdHJ1ZTsKICAgIH0KICAgIGludCBoYW5kbGVSZXBvcnQoSU9NZW1vcnlEZXNjcmlwdG9yICpyZXBvcnQsIElPSElEUmVwb3J0VHlwZSwgSU9PcHRpb25CaXRzKSB7CiAgICAgICAgY29uc3Qgc3RkOjp2ZWN0b3I8dWludDhfdD4gYmVmb3JlKHJlcG9ydC0+ZGF0YS5iZWdpbigpLCByZXBvcnQtPmRhdGEuYmVnaW4oKSArIHJlcG9ydC0+bGVuZ3RoKTsKICAgICAgICBpZiAocmVwb3J0Q2FsbGJhY2spIHJlcG9ydENhbGxiYWNrKCk7CiAgICAgICAgaWYgKGJlZm9yZSAhPSBzdGQ6OnZlY3Rvcjx1aW50OF90PihyZXBvcnQtPmRhdGEuYmVnaW4oKSwgcmVwb3J0LT5kYXRhLmJlZ2luKCkgKyByZXBvcnQtPmxlbmd0aCkpIHJldHVybiBrSU9SZXR1cm5CYWRBcmd1bWVudDsKICAgICAgICByZXBvcnRzLnB1c2hfYmFjayhiZWZvcmUpOyBkZXNjcmlwdG9ycy5wdXNoX2JhY2socmVwb3J0KTsgcmVwb3J0U2VuZGVycy5wdXNoX2JhY2sodGhpcyk7IHJldHVybiBrSU9SZXR1cm5TdWNjZXNzOwogICAgfQp9Owo=
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Minimal synchronous IOHID interface for exercising the real KeyboardCover.cpp on the host.
+#pragma once
+#include <algorithm>
+#include <cstdarg>
+#include <cstdio>
+#include <cstdint>
+#include <cstring>
+#include <mutex>
+#include <vector>
+#include <functional>
+#include <map>
+#include <string>
+using IOReturn = int;
+using IOByteCount = size_t;
+using IOOptionBits = unsigned;
+enum IOHIDReportType {kIOHIDReportTypeInput, kIOHIDReportTypeOutput, kIOHIDReportTypeFeature};
+constexpr int kIOReturnSuccess = 0, kIOReturnBadArgument = 1, kIOReturnNoMemory = 2, kIOReturnNoSpace = 3,
+              kIOReturnUnsupported = 4, kIOReturnNotReady = 5, kIODirectionNone = 0;
+inline unsigned liveObjects = 0, allocations = 0, terminatedServices = 0;
+inline bool failCapacity = false, failGateAdd = false, failSuperStart = false;
+inline int failCapacityAt = -1, failGateAddAt = -1, failSuperStartAt = -1;
+inline int capacityCallIndex = 0, gateAddCallIndex = 0, superStartCallIndex = 0;
+inline void resetFailureCounters() {
+    failCapacity = failGateAdd = failSuperStart = false;
+    failCapacityAt = failGateAddAt = failSuperStartAt = -1;
+    capacityCallIndex = gateAddCallIndex = superStartCallIndex = 0;
+}
+class IOHIDDevice;
+inline std::function<void()> reportCallback;
+inline std::vector<std::vector<uint8_t>> reports;
+inline std::vector<const void *> descriptors;
+inline std::vector<IOHIDDevice *> reportSenders;
+inline std::vector<std::string> logLines;
+inline void IOLog(const char *format, ...) __attribute__((format(printf, 1, 2)));
+inline void IOLog(const char *format, ...) {
+    char line[256]; va_list args; va_start(args, format); std::vsnprintf(line, sizeof line, format, args); va_end(args);
+    logLines.push_back(line);
+}
+class OSObject {
+public:
+    OSObject() {++liveObjects;}
+    virtual ~OSObject() {--liveObjects;}
+    virtual void free() {}
+    void release() {free(); delete this;}
+};
+#define OSDeclareDefaultStructors(x)
+#define OSDefineMetaClassAndStructors(x, y)
+#define OSDynamicCast(x, p) dynamic_cast<x *>(p)
+#define OSSafeReleaseNULL(p) do {if (p) {(p)->release(); (p) = nullptr;}} while (0)
+class OSString : public OSObject {
+public:
+    std::string text;
+    static OSString *withCString(const char *s) {auto p = new OSString; if (s) p->text = s; return p;}
+};
+class OSNumber : public OSObject {
+public:
+    uint64_t value = 0;
+    static OSNumber *withNumber(uint64_t v, unsigned) {auto p = new OSNumber; p->value = v; return p;}
+    static OSNumber *withNumber(const char *, unsigned) = delete;
+};
+class IOMemoryDescriptor : public OSObject {
+public:
+    std::vector<uint8_t> data;
+    size_t length = 0;
+    size_t getLength() const {return length;}
+    size_t readBytes(size_t offset, void *out, size_t count) {
+        count = offset <= length ? std::min(count, length - offset) : 0;
+        if (count) std::memcpy(out, data.data() + offset, count);
+        return count;
+    }
+    size_t writeBytes(size_t offset, const void *in, size_t count) {
+        count = offset <= length ? std::min(count, length - offset) : 0;
+        if (count) std::memcpy(data.data() + offset, in, count);
+        return count;
+    }
+};
+class IOBufferMemoryDescriptor : public IOMemoryDescriptor {
+public:
+    size_t getCapacity() const {return data.size();}
+    void setLength(size_t n) {length = std::min(n, data.size());}
+    static IOBufferMemoryDescriptor *withCapacity(size_t n, int) {
+        const int idx = capacityCallIndex++;
+        if (failCapacity || idx == failCapacityAt) return nullptr;
+        auto p = new IOBufferMemoryDescriptor; p->data.resize(n); p->length = n; ++allocations; return p;
+    }
+    static IOBufferMemoryDescriptor *withBytes(const void *bytes, size_t n, int direction) {
+        auto p = withCapacity(n, direction); if (p) p->writeBytes(0, bytes, n); return p;
+    }
+};
+class IOWorkLoop : public OSObject {
+public:
+    static IOWorkLoop *workLoop() {return new IOWorkLoop;}
+    int addEventSource(OSObject *) {
+        const int idx = gateAddCallIndex++;
+        return (failGateAdd || idx == failGateAddAt) ? kIOReturnNoMemory : kIOReturnSuccess;
+    }
+    void removeEventSource(OSObject *) {}
+};
+class IOCommandGate : public OSObject {
+    OSObject *owner;
+    std::recursive_mutex lock;
+public:
+    using Action = IOReturn (*)(OSObject *, void *, void *, void *, void *);
+    explicit IOCommandGate(OSObject *p) : owner(p) {}
+    static IOCommandGate *commandGate(OSObject *p) {return new IOCommandGate(p);}
+    IOReturn runAction(Action action, void *a = nullptr, void *b = nullptr) {
+        std::lock_guard<std::recursive_mutex> guard(lock); return action(owner, a, b, nullptr, nullptr);
+    }
+};
+class IOService : public OSObject {
+public:
+    bool terminated = false;
+    IOService *attachedProvider = nullptr;
+    virtual bool init() {return true;}
+    virtual bool attach(IOService *p) {attachedProvider = p; return true;}
+    virtual void detach(IOService *) {attachedProvider = nullptr;}
+    virtual bool start(IOService *) {return true;}
+    virtual void stop(IOService *) {}
+    bool terminate(IOOptionBits = 0) {
+        terminated = true;
+        ++terminatedServices;
+        stop(attachedProvider);
+        detach(attachedProvider);
+        return true;
+    }
+};
+class IOHIDDevice : public IOService {
+public:
+    virtual IOWorkLoop *getWorkLoop() const {return nullptr;}
+    virtual OSString *newTransportString() const {return nullptr;}
+    virtual OSString *newProductString() const {return nullptr;}
+    virtual OSNumber *newVendorIDNumber() const {return nullptr;}
+    virtual OSNumber *newProductIDNumber() const {return nullptr;}
+    virtual IOReturn newReportDescriptor(IOMemoryDescriptor **) const {return kIOReturnUnsupported;}
+    virtual IOReturn getReport(IOMemoryDescriptor *, IOHIDReportType, IOOptionBits) {return kIOReturnUnsupported;}
+    virtual IOReturn setReport(IOMemoryDescriptor *, IOHIDReportType, IOOptionBits) {return kIOReturnUnsupported;}
+    bool start(IOService *) override {
+        const int idx = superStartCallIndex++;
+        return !(failSuperStart || idx == failSuperStartAt);
+    }
+    void stop(IOService *) override {}
+    std::map<std::string, bool> boolProperties;
+    bool setProperty(const char *key, bool value) {boolProperties[key] = value; return true;}
+    std::map<std::string, std::vector<uint8_t>> dataProperties;
+    bool setProperty(const char *key, const void *bytes, unsigned length) {
+        dataProperties[key].assign(static_cast<const uint8_t *>(bytes), static_cast<const uint8_t *>(bytes) + length); return true;
+    }
+    int handleReport(IOMemoryDescriptor *report, IOHIDReportType, IOOptionBits) {
+        const std::vector<uint8_t> before(report->data.begin(), report->data.begin() + report->length);
+        if (reportCallback) reportCallback();
+        if (before != std::vector<uint8_t>(report->data.begin(), report->data.begin() + report->length)) return kIOReturnBadArgument;
+        reports.push_back(before); descriptors.push_back(report); reportSenders.push_back(this); return kIOReturnSuccess;
+    }
+};

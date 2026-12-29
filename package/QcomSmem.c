@@ -1,1 +1,112 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KI2luY2x1ZGUgIlFjb21TbWVtLmgiCgojZGVmaW5lIFRPQ19NQUdJQyAweDQzNGY1NDI0dSAgIC8qICIkVE9DIiAqLwojZGVmaW5lIFBBUlRfTUFHSUMgMHg1NDUyNTAyNHUgIC8qICIkUFJUIiAqLwojZGVmaW5lIENBTkFSWSAweGE1YTV1CiNkZWZpbmUgVE9DX0hFQURFUiAzMnUKI2RlZmluZSBUT0NfRU5UUlkgNDh1CiNkZWZpbmUgUEFSVF9IRUFERVIgMzJ1CiNkZWZpbmUgRU5UUlkgMTZ1Cgp1aW50MzJfdCBxY29tX3NtZW1fcmVhZDMyKGNvbnN0IFFjb21TbWVtICpzbWVtLCB1aW50MzJfdCBvZmZzZXQpIHtyZXR1cm4gKih2b2xhdGlsZSB1aW50MzJfdCAqKShzbWVtLT5iYXNlICsgb2Zmc2V0KTt9CnZvaWQgcWNvbV9zbWVtX3dyaXRlMzIoY29uc3QgUWNvbVNtZW0gKnNtZW0sIHVpbnQzMl90IG9mZnNldCwgdWludDMyX3QgdmFsdWUpCnsKICAgICoodm9sYXRpbGUgdWludDMyX3QgKikoc21lbS0+YmFzZSArIG9mZnNldCkgPSB2YWx1ZTsKI2lmIGRlZmluZWQoX19hYXJjaDY0X18pICYmIGRlZmluZWQoS0VSTkVMKQogICAgX19hc21fXyB2b2xhdGlsZSgiZG1iIG9zaHN0IiA6OjogIm1lbW9yeSIpOwojZW5kaWYKfQpzdGF0aWMgdWludDMyX3QgcmQoY29uc3QgUWNvbVNtZW0gKnMsIHVpbnQzMl90IGF0KSB7cmV0dXJuIHFjb21fc21lbV9yZWFkMzIocywgYXQpO30Kc3RhdGljIGludCBmaXRzKHVpbnQ2NF90IGF0LCB1aW50NjRfdCBsZW5ndGgsIHVpbnQ2NF90IHNpemUpIHtyZXR1cm4gYXQgPD0gc2l6ZSAmJiBsZW5ndGggPD0gc2l6ZSAtIGF0O30Kc3RhdGljIHVpbnQzMl90IGFsaWduX3VwKHVpbnQzMl90IHZhbHVlLCB1aW50MzJfdCB0bykge3JldHVybiAodmFsdWUgKyB0byAtIDEpICYgfih0byAtIDEpO30KCmludCBxY29tX3NtZW1fcGFydGl0aW9uKGNvbnN0IFFjb21TbWVtICpzbWVtLCB1aW50MTZfdCBob3N0LCB1aW50MTZfdCByZW1vdGUsIFFjb21TbWVtUGFydGl0aW9uICpvdXQpCnsKICAgIGlmICghc21lbSB8fCAhc21lbS0+YmFzZSB8fCBzbWVtLT5zaXplIDwgMHgyMDAwIHx8IChzbWVtLT5zaXplICYgMHhmZmYpKSByZXR1cm4gUWNvbVNtZW1Ob1RhYmxlOwogICAgY29uc3QgdWludDMyX3QgdG9jID0gc21lbS0+c2l6ZSAtIDB4MTAwMDsKICAgIGlmIChyZChzbWVtLCB0b2MpICE9IFRPQ19NQUdJQyB8fCByZChzbWVtLCB0b2MgKyA0KSAhPSAxKSByZXR1cm4gUWNvbVNtZW1Ob1RhYmxlOwogICAgY29uc3QgdWludDMyX3QgY291bnQgPSByZChzbWVtLCB0b2MgKyA4KTsKICAgIGlmIChjb3VudCA+ICgweDEwMDAgLSBUT0NfSEVBREVSKSAvIFRPQ19FTlRSWSkgcmV0dXJuIFFjb21TbWVtTm9UYWJsZTsKICAgIGZvciAodWludDMyX3QgaSA9IDA7IGkgPCBjb3VudDsgKytpKSB7CiAgICAgICAgY29uc3QgdWludDMyX3QgZSA9IHRvYyArIFRPQ19IRUFERVIgKyBpICogVE9DX0VOVFJZOwogICAgICAgIGNvbnN0IHVpbnQzMl90IG9mZnNldCA9IHJkKHNtZW0sIGUpLCBzaXplID0gcmQoc21lbSwgZSArIDQpLCBob3N0cyA9IHJkKHNtZW0sIGUgKyAxMiksIGNhY2hlbGluZSA9IHJkKHNtZW0sIGUgKyAxNik7CiAgICAgICAgY29uc3QgdWludDE2X3QgaDAgPSAodWludDE2X3QpaG9zdHMsIGgxID0gKHVpbnQxNl90KShob3N0cyA+PiAxNik7CiAgICAgICAgaWYgKCFvZmZzZXQgfHwgIXNpemUpIGNvbnRpbnVlOwogICAgICAgIGlmICghKChoMCA9PSBob3N0ICYmIGgxID09IHJlbW90ZSkgfHwgKGgwID09IHJlbW90ZSAmJiBoMSA9PSBob3N0KSkpIGNvbnRpbnVlOwogICAgICAgIGlmICghZml0cyhvZmZzZXQsIHNpemUsIHRvYykgfHwgc2l6ZSA8IFBBUlRfSEVBREVSICsgMiAqIEVOVFJZIHx8IChvZmZzZXQgJiA3KSkgcmV0dXJuIFFjb21TbWVtQmFkUGFydGl0aW9uOwogICAgICAgIGlmIChjYWNoZWxpbmUgJiAoY2FjaGVsaW5lIC0gMSkpIHJldHVybiBRY29tU21lbUJhZFBhcnRpdGlvbjsKICAgICAgICBpZiAocmQoc21lbSwgb2Zmc2V0KSAhPSBQQVJUX01BR0lDIHx8IHJkKHNtZW0sIG9mZnNldCArIDQpICE9IGhvc3RzIHx8IHJkKHNtZW0sIG9mZnNldCArIDgpICE9IHNpemUpIHJldHVybiBRY29tU21lbUJhZFBhcnRpdGlvbjsKICAgICAgICBjb25zdCB1aW50MzJfdCBmcmVlX3VuY2FjaGVkID0gcmQoc21lbSwgb2Zmc2V0ICsgMTIpLCBmcmVlX2NhY2hlZCA9IHJkKHNtZW0sIG9mZnNldCArIDE2KTsKICAgICAgICBpZiAoZnJlZV91bmNhY2hlZCA8IFBBUlRfSEVBREVSIHx8IGZyZWVfdW5jYWNoZWQgPiBmcmVlX2NhY2hlZCB8fCBmcmVlX2NhY2hlZCA+IHNpemUpIHJldHVybiBRY29tU21lbUJhZFBhcnRpdGlvbjsKICAgICAgICAqb3V0ID0gKFFjb21TbWVtUGFydGl0aW9uKXtvZmZzZXQsIHNpemUsIGNhY2hlbGluZSA/IGNhY2hlbGluZSA6IDh1LCBoMCwgaDF9OwogICAgICAgIHJldHVybiBRY29tU21lbU9rOwogICAgfQogICAgcmV0dXJuIFFjb21TbWVtTm9QYXJ0aXRpb247Cn0KCi8qIFdhbGtzIHRoZSB1bmNhY2hlZCBsaXN0OyByZXR1cm5zIHRoZSBvZmZzZXQgKHJlbGF0aXZlIHRvIHRoZSBwYXJ0aXRpb24pIHdoZXJlIGl0IGVuZHMsIG9yIHRoZSBpdGVtJ3MgZW50cnkgd2hlbiBmb3VuZC4gKi8Kc3RhdGljIGludCB3YWxrX3VuY2FjaGVkKGNvbnN0IFFjb21TbWVtICpzbWVtLCBjb25zdCBRY29tU21lbVBhcnRpdGlvbiAqcCwgdWludDE2X3QgaXRlbSwgdWludDMyX3QgKmF0X291dCwgaW50ICpmb3VuZCkKewogICAgY29uc3QgdWludDMyX3QgZW5kID0gcmQoc21lbSwgcC0+b2Zmc2V0ICsgMTIpOwogICAgdWludDMyX3QgYXQgPSBQQVJUX0hFQURFUjsKICAgICpmb3VuZCA9IDA7CiAgICB3aGlsZSAoYXQgPCBlbmQpIHsKICAgICAgICBpZiAoIWZpdHMoYXQsIEVOVFJZLCBlbmQpKSByZXR1cm4gUWNvbVNtZW1Db3JydXB0OwogICAgICAgIGNvbnN0IHVpbnQzMl90IHcwID0gcmQoc21lbSwgcC0+b2Zmc2V0ICsgYXQpLCBzaXplID0gcmQoc21lbSwgcC0+b2Zmc2V0ICsgYXQgKyA0KSwgcGFkcyA9IHJkKHNtZW0sIHAtPm9mZnNldCArIGF0ICsgOCk7CiAgICAgICAgaWYgKCh3MCAmIDB4ZmZmZikgIT0gQ0FOQVJZKSByZXR1cm4gUWNvbVNtZW1Db3JydXB0OwogICAgICAgIGNvbnN0IHVpbnQzMl90IHBhZGRpbmdfaGVhZGVyID0gcGFkcyA+PiAxNjsKICAgICAgICBpZiAoKHVpbnQ2NF90KWF0ICsgRU5UUlkgKyBwYWRkaW5nX2hlYWRlciArIHNpemUgPiBlbmQpIHJldHVybiBRY29tU21lbUNvcnJ1cHQ7CiAgICAgICAgaWYgKCh3MCA+PiAxNikgPT0gaXRlbSkgeypmb3VuZCA9IDE7ICphdF9vdXQgPSBhdDsgcmV0dXJuIFFjb21TbWVtT2s7fQogICAgICAgIGF0ICs9IEVOVFJZICsgcGFkZGluZ19oZWFkZXIgKyBzaXplOwogICAgfQogICAgaWYgKGF0ICE9IGVuZCkgcmV0dXJuIFFjb21TbWVtQ29ycnVwdDsKICAgICphdF9vdXQgPSBhdDsKICAgIHJldHVybiBRY29tU21lbU9rOwp9CgppbnQgcWNvbV9zbWVtX2ZpbmQoY29uc3QgUWNvbVNtZW0gKnNtZW0sIGNvbnN0IFFjb21TbWVtUGFydGl0aW9uICpwLCB1aW50MTZfdCBpdGVtLCB1aW50MzJfdCAqb2Zmc2V0LCB1aW50MzJfdCAqc2l6ZSkKewogICAgdWludDMyX3QgYXQ7CiAgICBpbnQgZm91bmQsIHJjID0gd2Fsa191bmNhY2hlZChzbWVtLCBwLCBpdGVtLCAmYXQsICZmb3VuZCk7CiAgICBpZiAocmMpIHJldHVybiByYzsKICAgIGlmIChmb3VuZCkgewogICAgICAgIGNvbnN0IHVpbnQzMl90IGJ5dGVzID0gcmQoc21lbSwgcC0+b2Zmc2V0ICsgYXQgKyA0KSwgcGFkcyA9IHJkKHNtZW0sIHAtPm9mZnNldCArIGF0ICsgOCk7CiAgICAgICAgaWYgKChwYWRzICYgMHhmZmZmKSA+IGJ5dGVzKSByZXR1cm4gUWNvbVNtZW1Db3JydXB0OwogICAgICAgICpvZmZzZXQgPSBwLT5vZmZzZXQgKyBhdCArIEVOVFJZICsgKHBhZHMgPj4gMTYpOwogICAgICAgICpzaXplID0gYnl0ZXMgLSAocGFkcyAmIDB4ZmZmZik7CiAgICAgICAgcmV0dXJuIFFjb21TbWVtT2s7CiAgICB9CiAgICAvKiBDYWNoZWQgaXRlbXM6IGVhY2ggZW50cnkgc2l0cyBhdCB0aGUgZW5kIG9mIGl0cyBjYWNoZSBsaW5lIHNsb3QsIGl0cyBkYXRhIHJpZ2h0IGJlbG93IGl0LiAqLwogICAgY29uc3QgdWludDMyX3QgaGVhZGVyID0gYWxpZ25fdXAoRU5UUlksIHAtPmNhY2hlbGluZSksIGxhc3QgPSByZChzbWVtLCBwLT5vZmZzZXQgKyAxNik7CiAgICBpZiAocC0+c2l6ZSA8IGhlYWRlcikgcmV0dXJuIFFjb21TbWVtQ29ycnVwdDsKICAgIHVpbnQzMl90IGUgPSBwLT5zaXplIC0gaGVhZGVyOwogICAgd2hpbGUgKGUgPiBsYXN0KSB7CiAgICAgICAgY29uc3QgdWludDMyX3QgdzAgPSByZChzbWVtLCBwLT5vZmZzZXQgKyBlKSwgYnl0ZXMgPSByZChzbWVtLCBwLT5vZmZzZXQgKyBlICsgNCksIHBhZHMgPSByZChzbWVtLCBwLT5vZmZzZXQgKyBlICsgOCk7CiAgICAgICAgaWYgKCh3MCAmIDB4ZmZmZikgIT0gQ0FOQVJZIHx8IGJ5dGVzID4gZSB8fCAocGFkcyAmIDB4ZmZmZikgPiBieXRlcykgcmV0dXJuIFFjb21TbWVtQ29ycnVwdDsKICAgICAgICBpZiAoKHcwID4+IDE2KSA9PSBpdGVtKSB7Km9mZnNldCA9IHAtPm9mZnNldCArIGUgLSBieXRlczsgKnNpemUgPSBieXRlcyAtIChwYWRzICYgMHhmZmZmKTsgcmV0dXJuIFFjb21TbWVtT2s7fQogICAgICAgIGlmIChlIDwgYnl0ZXMgKyBoZWFkZXIpIHJldHVybiBRY29tU21lbUNvcnJ1cHQ7CiAgICAgICAgZSAtPSBieXRlcyArIGhlYWRlcjsKICAgIH0KICAgIHJldHVybiBRY29tU21lbU1pc3Npbmc7Cn0KCmludCBxY29tX3NtZW1fYWxsb2MoY29uc3QgUWNvbVNtZW0gKnNtZW0sIGNvbnN0IFFjb21TbWVtUGFydGl0aW9uICpwLCB1aW50MTZfdCBpdGVtLCB1aW50MzJfdCBzaXplKQp7CiAgICB1aW50MzJfdCBhdDsKICAgIGludCBmb3VuZCwgcmMgPSB3YWxrX3VuY2FjaGVkKHNtZW0sIHAsIGl0ZW0sICZhdCwgJmZvdW5kKTsKICAgIGlmIChyYykgcmV0dXJuIHJjOwogICAgaWYgKGZvdW5kKSByZXR1cm4gUWNvbVNtZW1FeGlzdHM7CiAgICB1aW50MzJfdCBvZmZzZXQsIGJ5dGVzOwogICAgaWYgKHFjb21fc21lbV9maW5kKHNtZW0sIHAsIGl0ZW0sICZvZmZzZXQsICZieXRlcykgPT0gUWNvbVNtZW1PaykgcmV0dXJuIFFjb21TbWVtRXhpc3RzOwogICAgY29uc3QgdWludDMyX3QgYWxpZ25lZCA9IGFsaWduX3VwKHNpemUsIDgpLCBuZWVkID0gRU5UUlkgKyBhbGlnbmVkOwogICAgaWYgKCFzaXplIHx8IGFsaWduZWQgPCBzaXplIHx8ICh1aW50NjRfdClhdCArIG5lZWQgPiByZChzbWVtLCBwLT5vZmZzZXQgKyAxNikpIHJldHVybiBRY29tU21lbU5vU3BhY2U7CiAgICBxY29tX3NtZW1fd3JpdGUzMihzbWVtLCBwLT5vZmZzZXQgKyBhdCwgQ0FOQVJZIHwgKHVpbnQzMl90KWl0ZW0gPDwgMTYpOwogICAgcWNvbV9zbWVtX3dyaXRlMzIoc21lbSwgcC0+b2Zmc2V0ICsgYXQgKyA0LCBhbGlnbmVkKTsKICAgIHFjb21fc21lbV93cml0ZTMyKHNtZW0sIHAtPm9mZnNldCArIGF0ICsgOCwgYWxpZ25lZCAtIHNpemUpOyAgLyogcGFkZGluZ19kYXRhLCBwYWRkaW5nX2hlYWRlciAwICovCiAgICBxY29tX3NtZW1fd3JpdGUzMihzbWVtLCBwLT5vZmZzZXQgKyBhdCArIDEyLCAwKTsKICAgIGZvciAodWludDMyX3QgaSA9IDA7IGkgPCBhbGlnbmVkOyBpICs9IDQpIHFjb21fc21lbV93cml0ZTMyKHNtZW0sIHAtPm9mZnNldCArIGF0ICsgRU5UUlkgKyBpLCAwKTsKICAgIC8qIFRoZSBlbnRyeSBpcyBjb21wbGV0ZSBiZWZvcmUgdGhlIGZyZWUgbWFyayBtb3ZlcyBvdmVyIGl0LiAqLwogICAgcWNvbV9zbWVtX3dyaXRlMzIoc21lbSwgcC0+b2Zmc2V0ICsgMTIsIGF0ICsgbmVlZCk7CiAgICByZXR1cm4gUWNvbVNtZW1PazsKfQo=
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+#include "QcomSmem.h"
+
+#define TOC_MAGIC 0x434f5424u   /* "$TOC" */
+#define PART_MAGIC 0x54525024u  /* "$PRT" */
+#define CANARY 0xa5a5u
+#define TOC_HEADER 32u
+#define TOC_ENTRY 48u
+#define PART_HEADER 32u
+#define ENTRY 16u
+
+uint32_t qcom_smem_read32(const QcomSmem *smem, uint32_t offset) {return *(volatile uint32_t *)(smem->base + offset);}
+void qcom_smem_write32(const QcomSmem *smem, uint32_t offset, uint32_t value)
+{
+    *(volatile uint32_t *)(smem->base + offset) = value;
+#if defined(__aarch64__) && defined(KERNEL)
+    __asm__ volatile("dmb oshst" ::: "memory");
+#endif
+}
+static uint32_t rd(const QcomSmem *s, uint32_t at) {return qcom_smem_read32(s, at);}
+static int fits(uint64_t at, uint64_t length, uint64_t size) {return at <= size && length <= size - at;}
+static uint32_t align_up(uint32_t value, uint32_t to) {return (value + to - 1) & ~(to - 1);}
+
+int qcom_smem_partition(const QcomSmem *smem, uint16_t host, uint16_t remote, QcomSmemPartition *out)
+{
+    if (!smem || !smem->base || smem->size < 0x2000 || (smem->size & 0xfff)) return QcomSmemNoTable;
+    const uint32_t toc = smem->size - 0x1000;
+    if (rd(smem, toc) != TOC_MAGIC || rd(smem, toc + 4) != 1) return QcomSmemNoTable;
+    const uint32_t count = rd(smem, toc + 8);
+    if (count > (0x1000 - TOC_HEADER) / TOC_ENTRY) return QcomSmemNoTable;
+    for (uint32_t i = 0; i < count; ++i) {
+        const uint32_t e = toc + TOC_HEADER + i * TOC_ENTRY;
+        const uint32_t offset = rd(smem, e), size = rd(smem, e + 4), hosts = rd(smem, e + 12), cacheline = rd(smem, e + 16);
+        const uint16_t h0 = (uint16_t)hosts, h1 = (uint16_t)(hosts >> 16);
+        if (!offset || !size) continue;
+        if (!((h0 == host && h1 == remote) || (h0 == remote && h1 == host))) continue;
+        if (!fits(offset, size, toc) || size < PART_HEADER + 2 * ENTRY || (offset & 7)) return QcomSmemBadPartition;
+        if (cacheline & (cacheline - 1)) return QcomSmemBadPartition;
+        if (rd(smem, offset) != PART_MAGIC || rd(smem, offset + 4) != hosts || rd(smem, offset + 8) != size) return QcomSmemBadPartition;
+        const uint32_t free_uncached = rd(smem, offset + 12), free_cached = rd(smem, offset + 16);
+        if (free_uncached < PART_HEADER || free_uncached > free_cached || free_cached > size) return QcomSmemBadPartition;
+        *out = (QcomSmemPartition){offset, size, cacheline ? cacheline : 8u, h0, h1};
+        return QcomSmemOk;
+    }
+    return QcomSmemNoPartition;
+}
+
+/* Walks the uncached list; returns the offset (relative to the partition) where it ends, or the item's entry when found. */
+static int walk_uncached(const QcomSmem *smem, const QcomSmemPartition *p, uint16_t item, uint32_t *at_out, int *found)
+{
+    const uint32_t end = rd(smem, p->offset + 12);
+    uint32_t at = PART_HEADER;
+    *found = 0;
+    while (at < end) {
+        if (!fits(at, ENTRY, end)) return QcomSmemCorrupt;
+        const uint32_t w0 = rd(smem, p->offset + at), size = rd(smem, p->offset + at + 4), pads = rd(smem, p->offset + at + 8);
+        if ((w0 & 0xffff) != CANARY) return QcomSmemCorrupt;
+        const uint32_t padding_header = pads >> 16;
+        if ((uint64_t)at + ENTRY + padding_header + size > end) return QcomSmemCorrupt;
+        if ((w0 >> 16) == item) {*found = 1; *at_out = at; return QcomSmemOk;}
+        at += ENTRY + padding_header + size;
+    }
+    if (at != end) return QcomSmemCorrupt;
+    *at_out = at;
+    return QcomSmemOk;
+}
+
+int qcom_smem_find(const QcomSmem *smem, const QcomSmemPartition *p, uint16_t item, uint32_t *offset, uint32_t *size)
+{
+    uint32_t at;
+    int found, rc = walk_uncached(smem, p, item, &at, &found);
+    if (rc) return rc;
+    if (found) {
+        const uint32_t bytes = rd(smem, p->offset + at + 4), pads = rd(smem, p->offset + at + 8);
+        if ((pads & 0xffff) > bytes) return QcomSmemCorrupt;
+        *offset = p->offset + at + ENTRY + (pads >> 16);
+        *size = bytes - (pads & 0xffff);
+        return QcomSmemOk;
+    }
+    /* Cached items: each entry sits at the end of its cache line slot, its data right below it. */
+    const uint32_t header = align_up(ENTRY, p->cacheline), last = rd(smem, p->offset + 16);
+    if (p->size < header) return QcomSmemCorrupt;
+    uint32_t e = p->size - header;
+    while (e > last) {
+        const uint32_t w0 = rd(smem, p->offset + e), bytes = rd(smem, p->offset + e + 4), pads = rd(smem, p->offset + e + 8);
+        if ((w0 & 0xffff) != CANARY || bytes > e || (pads & 0xffff) > bytes) return QcomSmemCorrupt;
+        if ((w0 >> 16) == item) {*offset = p->offset + e - bytes; *size = bytes - (pads & 0xffff); return QcomSmemOk;}
+        if (e < bytes + header) return QcomSmemCorrupt;
+        e -= bytes + header;
+    }
+    return QcomSmemMissing;
+}
+
+int qcom_smem_alloc(const QcomSmem *smem, const QcomSmemPartition *p, uint16_t item, uint32_t size)
+{
+    uint32_t at;
+    int found, rc = walk_uncached(smem, p, item, &at, &found);
+    if (rc) return rc;
+    if (found) return QcomSmemExists;
+    uint32_t offset, bytes;
+    if (qcom_smem_find(smem, p, item, &offset, &bytes) == QcomSmemOk) return QcomSmemExists;
+    const uint32_t aligned = align_up(size, 8), need = ENTRY + aligned;
+    if (!size || aligned < size || (uint64_t)at + need > rd(smem, p->offset + 16)) return QcomSmemNoSpace;
+    qcom_smem_write32(smem, p->offset + at, CANARY | (uint32_t)item << 16);
+    qcom_smem_write32(smem, p->offset + at + 4, aligned);
+    qcom_smem_write32(smem, p->offset + at + 8, aligned - size);  /* padding_data, padding_header 0 */
+    qcom_smem_write32(smem, p->offset + at + 12, 0);
+    for (uint32_t i = 0; i < aligned; i += 4) qcom_smem_write32(smem, p->offset + at + ENTRY + i, 0);
+    /* The entry is complete before the free mark moves over it. */
+    qcom_smem_write32(smem, p->offset + 12, at + need);
+    return QcomSmemOk;
+}

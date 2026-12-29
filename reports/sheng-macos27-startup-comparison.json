@@ -1,1 +1,63 @@
-ewogICJkZXZpY2UiOiAic2hlbmciLAogICJvcyI6ICJtYWNPUyAyNy4zIDI2QzUwMzVyIiwKICAidG9vbGNoYWluIjogewogICAgInhjb2RlIjogIjI2LjYiLAogICAgImJ1aWxkIjogIjE3RjExMyIsCiAgICAiY29tcGlsZXIiOiAiQXBwbGUgY2xhbmcgdmVyc2lvbiAyMS4wLjAgKGNsYW5nLTIxMDAuMS4xLjEwMSkiLAogICAgInNkayI6ICJpUGhvbmVPUzI2LjUiLAogICAgImV4cG9ydF9ydW4iOiA0MzcwODM1MTU0MgogIH0sCiAgInJlZmVyZW5jZSI6ICJyZXBvcnRzL3NoZW5nLW1hY29zMjcta2VybmVsLWJhc2VsaW5lLmpzb24iLAogICJvYnNlcnZhdGlvbnMiOiBbCiAgICB7CiAgICAgICJjb25kaXRpb24iOiAibGF0ZXN0LWRyaXZlcnMiLAogICAgICAiY29yZV9jb21taXQiOiAiYTZkYmIzMzI1MjRmNzQ2ZDQ5NjhkOWI4MGQyOWZkNmI2NDg0ZmZlZiIsCiAgICAgICJrZXJuZWxfc2hhMjU2IjogImIyMGJhNTcxMjA4MDg4OWIxMzUxYzE5NGYzZjQyZWNhMGFkY2U3MjU2MGQ2YTJhNjQ4ZWM2NjQwMDI0MTJiMTQiLAogICAgICAiZ3B1X2RyaXZlciI6ICJlYjZkNWFmIiwKICAgICAgImNwdV9kcml2ZXIiOiAiMWEzNTMxZCIsCiAgICAgICJtZXRhbF9jb21wb25lbnQiOiAiMGUwMThkY2NkOGNhNTI1Zjc0NzZmNjIxN2ZiZWUyNTE4Y2Q3NzcwZiIsCiAgICAgICJhZHQiOiAicmVtb3RlIGJvYXJkIGNvbmZpZ3VyYXRpb24iLAogICAgICAiY2FwdHVyZSI6ICJtYWNvczI3LW1hdGNoaW5nLXRvb2xjaGFpbi9zODFmN2YtOTk4NTQzODg5IiwKICAgICAgInRhZyI6ICJzODFmN2YiLAogICAgICAiZnJlc2hfbG9nIjogdHJ1ZSwKICAgICAgImxhc3Rfa2VybmVsX2NoZWNrcG9pbnQiOiAiU291cmNlU3RvcmFnZTogRGF0YSBkaXNrIHN0YXJ0ZWQiLAogICAgICAicm91bmRzIjogMSwKICAgICAgInRlc3Rfc2Vjb25kcyI6IDgwLjI3MSwKICAgICAgImZpbmFsX2Zhc3Rib290IjogdHJ1ZQogICAgfSwKICAgIHsKICAgICAgImNvbmRpdGlvbiI6ICJncHUtcmVmZXJlbmNlIiwKICAgICAgImNvcmVfY29tbWl0IjogIjU0NDcwNzgxNGQ0NTQ5YzdkN2M1NTViOGVhMDFlZGIzYjM4OWQ5MzMiLAogICAgICAia2VybmVsX3NoYTI1NiI6ICJlYzNkZDdiNGZmMDkzYTA3ZjVkZGQ1Y2Y3NDI3YjM0OTYzZmY2MDRlNDhjZjM3ZWFjM2RkYTMwZjcyMDc2YzI3IiwKICAgICAgImdwdV9kcml2ZXIiOiAiNTRiNDFiOCIsCiAgICAgICJjcHVfZHJpdmVyIjogIjFhMzUzMWQiLAogICAgICAibWV0YWxfY29tcG9uZW50IjogIjBlMDE4ZGNjZDhjYTUyNWY3NDc2ZjYyMTdmYmVlMjUxOGNkNzc3MGYiLAogICAgICAiYWR0IjogInJlbW90ZSBib2FyZCBjb25maWd1cmF0aW9uIiwKICAgICAgImNhcHR1cmUiOiAibWFjb3MyNy1ncHUtcmVmZXJlbmNlL3NmOGEzNy0zYjg5N2Y2ZmMiLAogICAgICAidGFnIjogInNmOGEzNyIsCiAgICAgICJmcmVzaF9sb2ciOiB0cnVlLAogICAgICAibGFzdF9rZXJuZWxfY2hlY2twb2ludCI6ICJTb3VyY2VTdG9yYWdlOiBEYXRhIGRpc2sgc3RhcnRlZCIsCiAgICAgICJyb3VuZHMiOiAxLAogICAgICAidGVzdF9zZWNvbmRzIjogODAuMjEsCiAgICAgICJmaW5hbF9mYXN0Ym9vdCI6IHRydWUKICAgIH0sCiAgICB7CiAgICAgICJjb25kaXRpb24iOiAiY3B1LWFuZC1ncHUtcmVmZXJlbmNlIiwKICAgICAgImNvcmVfY29tbWl0IjogIjJiMjhkNTU1NGQyMTE1YTIxMTFkYmY2ZmZjMjQ2OWMwZTM3ZGNhN2QiLAogICAgICAia2VybmVsX3NoYTI1NiI6ICI3ZmZmZDFhOWFjNWMyNzUxODJjMTc1NzFiZDI5ZmE5NmZiMTE4YmNiMGRjNmIzMjk3NTU4M2YxNDg4Yzg2MjhjIiwKICAgICAgImdwdV9kcml2ZXIiOiAiNTRiNDFiOCIsCiAgICAgICJjcHVfZHJpdmVyIjogImQ5MGU0NTciLAogICAgICAibWV0YWxfY29tcG9uZW50IjogIjBlMDE4ZGNjZDhjYTUyNWY3NDc2ZjYyMTdmYmVlMjUxOGNkNzc3MGYiLAogICAgICAiYWR0IjogInJlbW90ZSBib2FyZCBjb25maWd1cmF0aW9uIiwKICAgICAgImNhcHR1cmUiOiAibWFjb3MyNy1kcml2ZXItcmVmZXJlbmNlL3MxMzQ4Mi0yODNmNjhiOTYiLAogICAgICAidGFnIjogInMxMzQ4MiIsCiAgICAgICJmcmVzaF9sb2ciOiB0cnVlLAogICAgICAibGFzdF9rZXJuZWxfY2hlY2twb2ludCI6ICJTb3VyY2VTdG9yYWdlOiBEYXRhIGRpc2sgc3RhcnRlZCIsCiAgICAgICJyb3VuZHMiOiAxLAogICAgICAidGVzdF9zZWNvbmRzIjogODAuMzM1LAogICAgICAiZmluYWxfZmFzdGJvb3QiOiB0cnVlCiAgICB9CiAgXSwKICAiY29uY2x1c2lvbiI6ICJUaGUgR1BVLW9ubHkgYW5kIGNvbWJpbmVkIENQVS9HUFUgcmVmZXJlbmNlIHNlbGVjdGlvbnMgcmVwcm9kdWNlIHRoZSBzdGFydHVwIHN0YWxsLiBDYXVzZSB1bmRldGVybWluZWQuIgp9Cg==
+{
+  "device": "sheng",
+  "os": "macOS 27.3 26C5035r",
+  "toolchain": {
+    "xcode": "26.6",
+    "build": "17F113",
+    "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)",
+    "sdk": "iPhoneOS26.5",
+    "export_run": 43708351542
+  },
+  "reference": "reports/sheng-macos27-kernel-baseline.json",
+  "observations": [
+    {
+      "condition": "latest-drivers",
+      "core_commit": "a6dbb332524f746d4968d9b80d29fd6b6484ffef",
+      "kernel_sha256": "b20ba5712080889b1351c194f3f42eca0adce72560d6a2a648ec664002412b14",
+      "gpu_driver": "eb6d5af",
+      "cpu_driver": "1a3531d",
+      "metal_component": "0e018dccd8ca525f7476f6217fbee2518cd7770f",
+      "adt": "remote board configuration",
+      "capture": "macos27-matching-toolchain/s81f7f-998543889",
+      "tag": "s81f7f",
+      "fresh_log": true,
+      "last_kernel_checkpoint": "SourceStorage: Data disk started",
+      "rounds": 1,
+      "test_seconds": 80.271,
+      "final_fastboot": true
+    },
+    {
+      "condition": "gpu-reference",
+      "core_commit": "544707814d4549c7d7c555b8ea01edb3b389d933",
+      "kernel_sha256": "ec3dd7b4ff093a07f5ddd5cf7427b34963ff604e48cf37eac3dda30f72076c27",
+      "gpu_driver": "54b41b8",
+      "cpu_driver": "1a3531d",
+      "metal_component": "0e018dccd8ca525f7476f6217fbee2518cd7770f",
+      "adt": "remote board configuration",
+      "capture": "macos27-gpu-reference/sf8a37-3b897f6fc",
+      "tag": "sf8a37",
+      "fresh_log": true,
+      "last_kernel_checkpoint": "SourceStorage: Data disk started",
+      "rounds": 1,
+      "test_seconds": 80.21,
+      "final_fastboot": true
+    },
+    {
+      "condition": "cpu-and-gpu-reference",
+      "core_commit": "2b28d5554d2115a2111dbf6ffc2469c0e37dca7d",
+      "kernel_sha256": "7fffd1a9ac5c275182c17571bd29fa96fb118bcb0dc6b32975583f1488c8628c",
+      "gpu_driver": "54b41b8",
+      "cpu_driver": "d90e457",
+      "metal_component": "0e018dccd8ca525f7476f6217fbee2518cd7770f",
+      "adt": "remote board configuration",
+      "capture": "macos27-driver-reference/s13482-283f68b96",
+      "tag": "s13482",
+      "fresh_log": true,
+      "last_kernel_checkpoint": "SourceStorage: Data disk started",
+      "rounds": 1,
+      "test_seconds": 80.335,
+      "final_fastboot": true
+    }
+  ],
+  "conclusion": "The GPU-only and combined CPU/GPU reference selections reproduce the startup stall. Cause undetermined."
+}

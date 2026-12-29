@@ -1,1 +1,4 @@
-IyBCb2FyZCBwYXRjaCBwYXRocywgb25lIHBlciBsaW5lIGluIGFwcGxpY2F0aW9uIG9yZGVyLgp6enlkLXNoZW5nLWF1ZGlvLWFkZG9uLW1vdW50LnBhdGNoCnp6eWUtc2hlbmctY3B1LWlkbGUucGF0Y2gKenp5Zi1zaGVuZy1hbXAucGF0Y2gK
+# Board patch paths, one per line in application order.
+zzyd-sheng-audio-addon-mount.patch
+zzye-sheng-cpu-idle.patch
+zzyf-sheng-amp.patch

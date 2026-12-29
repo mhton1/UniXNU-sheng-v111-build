@@ -1,1 +1,105 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJSZWFkIGV4aXN0aW5nIHNoZW5nIExpbnV4IGZhY3RzOyBuZXZlciBvcGVuIGRldmljZSBub2RlcyBvciB3cml0ZSBzeXNmcy9NTUlPLgoKUnVuIG9uIHRoZSBhbHJlYWR5LXJ1bm5pbmcgTGludXggc3lzdGVtIG92ZXIgYW4gYXV0aG9yaXplZCBTU0ggc2Vzc2lvbi4gTm8KY3JlZGVudGlhbHMgb3IgbmV0d29yayBkZXN0aW5hdGlvbiBiZWxvbmcgaW4gdGhpcyBjb2xsZWN0b3Igb3IgaXRzIHJlcG9ydC4KUm9vdCBvcHRpb25hbGx5IHBlcm1pdHMgdGhlIGV4aXN0aW5nIERSTSBzdGF0ZSBmaWxlOyBpdCBkb2VzIG5vdCBsb2FkIGNvZGUsCnJlYm9vdCwgY2hhbmdlIG1vZGVzLCBzdWJtaXQgR1BVIHdvcmsgb3IgcXVhbGlmeSBEYXJ3aW4vR1BVIGFjdGl2ZSByZWdpc3RlcnMuCiIiIgppbXBvcnQgYXJncGFyc2UKaW1wb3J0IGdsb2IKaW1wb3J0IGhhc2hsaWIKaW1wb3J0IGpzb24KaW1wb3J0IG9zCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgcGxhdGZvcm0KaW1wb3J0IHJlCmltcG9ydCBzdHJ1Y3QKCnAgPSBhcmdwYXJzZS5Bcmd1bWVudFBhcnNlcihkZXNjcmlwdGlvbj1fX2RvY19fKQpwLmFkZF9hcmd1bWVudCgnLS1kZWJ1Z2ZzJywgYWN0aW9uPSdzdG9yZV90cnVlJywgaGVscD0nUmVhZCBleGlzdGluZyBEUk0gc3RhdGUgb25seTsgcmVxdWlyZXMgY3VycmVudCBwZXJtaXNzaW9ucycpCmEgPSBwLnBhcnNlX2FyZ3MoKQpEVCA9IFBhdGgoJy9zeXMvZmlybXdhcmUvZGV2aWNldHJlZS9iYXNlJykKCgpkZWYgZGF0YShwYXRoLCBib3VuZD02NTUzNik6CiAgICB3aXRoIFBhdGgocGF0aCkub3BlbigncmInKSBhcyBmOgogICAgICAgIHJhdyA9IGYucmVhZChib3VuZCsxKQogICAgaWYgbGVuKHJhdykgPiBib3VuZDoKICAgICAgICByYWlzZSBWYWx1ZUVycm9yKCdSZWFkIGV4Y2VlZHMgZXhwbGljaXQgYm91bmQnKQogICAgcmV0dXJuIHJhdwoKCmRlZiBzdHJpbmdzKHJhdyk6CiAgICByZXR1cm4gW3YuZGVjb2RlKCd1dGYtOCcpIGZvciB2IGluIHJhdy5zcGxpdChiJ1wwJykgaWYgdl0KCgpkZWYgY2VsbHMocmF3KToKICAgIGlmIGxlbihyYXcpICUgNDoKICAgICAgICByYWlzZSBWYWx1ZUVycm9yKCdEZXZpY2UtdHJlZSBjZWxsIGV4dGVudCcpCiAgICByZXR1cm4gbGlzdChzdHJ1Y3QudW5wYWNrKCc+JyArIHN0cihsZW4ocmF3KS8vNCkgKyAnSScsIHJhdykpCgoKciA9IGRpY3QoZm9ybWF0X3ZlcnNpb249MSwgZXhpc3RpbmdfbGludXhfb25seT1UcnVlLCBrZXJuZWxfcmVsZWFzZT1wbGF0Zm9ybS5yZWxlYXNlKCksCiAgICAgICAgIG1hY2hpbmU9cGxhdGZvcm0ubWFjaGluZSgpLCBsaW51eF91c2Vyc3BhY2VfcGFnZV9ieXRlcz1vcy5zeXNjb25mKCdTQ19QQUdFX1NJWkUnKSwKICAgICAgICAgbW9kZWw9c3RyaW5ncyhkYXRhKERULydtb2RlbCcpKSwgY29tcGF0aWJsZT1zdHJpbmdzKGRhdGEoRFQvJ2NvbXBhdGlibGUnKSksCiAgICAgICAgIHNvdXJjZV9vZl9jaGlwX2lkZW50aXR5PSdydW5uaW5nIGRldmljZSB0cmVlLCBub3QgYSBHUFUgcmVnaXN0ZXIgcmVhZCcsCiAgICAgICAgIGNwdV90Y3JfdHRicl9zY3Rscl9vYnNlcnZlZD1GYWxzZSwgZ3B1X3NtbXVfYWN0aXZlX3JlZ2lzdGVyc19vYnNlcnZlZD1GYWxzZSwKICAgICAgICAgZGFyd2luX2hhcmR3YXJlX2Jvb3Rfb2JzZXJ2ZWQ9RmFsc2UsIHRhcmdldF9tZXRhbF9vcl91aV9vYnNlcnZlZD1GYWxzZSwKICAgICAgICAgZGV2aWNlX3dyaXRlcz1GYWxzZSwgZ3B1X3Rlc3Rfc3VibWlzc2lvbj1GYWxzZSkKaWYgclsnY29tcGF0aWJsZSddICE9IFsneGlhb21pLHNoZW5nJywgJ3Fjb20sc204NTUwJ106CiAgICByYWlzZSBTeXN0ZW1FeGl0KCdSZWZ1c2Ugbm9uLXNoZW5nIGNvbGxlY3Rpb24gcHJvZmlsZScpCm5vZGVzID0gWydzb2NAMC9ncHVAM2QwMDAwMCcsICdzb2NAMC9nbXVAM2Q2YTAwMCcsICdzb2NAMC9pb21tdUAzZGEwMDAwJywKICAgICAgICAgJ3NvY0AwL2Rpc3BsYXktc3Vic3lzdGVtQGFlMDAwMDAvZHNpQGFlOTQwMDAvcGFuZWxAMCddCnJbJ2RldmljZV90cmVlJ10gPSB7fQpmb3IgbmFtZSBpbiBub2RlczoKICAgIHByb3BzID0ge30KICAgIGZvciBwcm9wIGluIFsnY29tcGF0aWJsZScsJ3JlZycsJ3JlZy1uYW1lcycsJ2lvbW11cycsJ3BoYW5kbGUnLCcjaW9tbXUtY2VsbHMnLCdkbWEtY29oZXJlbnQnLCdzdGF0dXMnXToKICAgICAgICB0cnk6CiAgICAgICAgICAgIHJhdyA9IGRhdGEoRFQvbmFtZS9wcm9wKQogICAgICAgIGV4Y2VwdCBGaWxlTm90Rm91bmRFcnJvcjoKICAgICAgICAgICAgY29udGludWUKICAgICAgICBpZiBwcm9wIGluICgnY29tcGF0aWJsZScsJ3JlZy1uYW1lcycsJ3N0YXR1cycpOgogICAgICAgICAgICB2YWx1ZSA9IHN0cmluZ3MocmF3KQogICAgICAgIGVsaWYgcHJvcCA9PSAnZG1hLWNvaGVyZW50JzoKICAgICAgICAgICAgdmFsdWUgPSByYXcgPT0gYicnCiAgICAgICAgZWxzZToKICAgICAgICAgICAgdmFsdWUgPSBjZWxscyhyYXcpCiAgICAgICAgcHJvcHNbcHJvcF0gPSB2YWx1ZQogICAgclsnZGV2aWNlX3RyZWUnXVtuYW1lXSA9IHByb3BzCnJbJ2Rpc3BsYXlfY29ubmVjdG9ycyddID0ge30KZm9yIG5hbWUgaW4gKCdjYXJkMC1EU0ktMScsJ2NhcmQwLURQLTEnKToKICAgIHJbJ2Rpc3BsYXlfY29ubmVjdG9ycyddW25hbWVdID0ge30KICAgIGZvciBwcm9wIGluICgnc3RhdHVzJywnZW5hYmxlZCcsJ21vZGVzJyk6CiAgICAgICAgdHJ5OgogICAgICAgICAgICByWydkaXNwbGF5X2Nvbm5lY3RvcnMnXVtuYW1lXVtwcm9wXSA9IGRhdGEoJy9zeXMvY2xhc3MvZHJtLycrbmFtZSsnLycrcHJvcCkuZGVjb2RlKCkuc3BsaXRsaW5lcygpCiAgICAgICAgZXhjZXB0IE9TRXJyb3IgYXMgZToKICAgICAgICAgICAgclsnZGlzcGxheV9jb25uZWN0b3JzJ11bbmFtZV1bcHJvcF0gPSBkaWN0KGVycm9yPWUuc3RyZXJyb3IpCnJbJ2Zpcm13YXJlJ10gPSB7fQpmb3IgbmFtZSBpbiAoJ2E3NDBfc3FlLmZ3JywnZ211X2dlbjcwMjAwLmJpbicsJ3NtODU1MC9zaGVuZy9hNzQwX3phcC5tYm4nKToKICAgIHRyeToKICAgICAgICByYXcgPSBkYXRhKFBhdGgoJy9saWIvZmlybXdhcmUvcWNvbScpL25hbWUsIDEwMjQqMTAyNCkKICAgICAgICByWydmaXJtd2FyZSddW25hbWVdID0gZGljdChieXRlcz1sZW4ocmF3KSwgc2hhMjU2PWhhc2hsaWIuc2hhMjU2KHJhdykuaGV4ZGlnZXN0KCksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZmlsZV9yZWFkX29ubHk9VHJ1ZSwgaW1hZ2VfdHJhbnNmZXJyZWQ9RmFsc2UpCiAgICBleGNlcHQgT1NFcnJvciBhcyBlOgogICAgICAgIHJbJ2Zpcm13YXJlJ11bbmFtZV0gPSBkaWN0KGVycm9yPWUuc3RyZXJyb3IpCnJbJ2lvbW11X2dyb3VwcyddID0ge30KZm9yIG5hbWUgaW4gKCczZDAwMDAwLmdwdScsJzNkNmEwMDAuZ211Jyk6CiAgICB0cnk6CiAgICAgICAgZ3JvdXAgPSAoUGF0aCgnL3N5cy9idXMvcGxhdGZvcm0vZGV2aWNlcycpL25hbWUvJ2lvbW11X2dyb3VwJykucmVzb2x2ZShzdHJpY3Q9VHJ1ZSkKICAgICAgICByWydpb21tdV9ncm91cHMnXVtuYW1lXSA9IGRpY3QoZ3JvdXA9aW50KGdyb3VwLm5hbWUpLCBkZXZpY2VzPXNvcnRlZCh2Lm5hbWUgZm9yIHYgaW4gKGdyb3VwLydkZXZpY2VzJykuaXRlcmRpcigpKSkKICAgIGV4Y2VwdCBPU0Vycm9yIGFzIGU6CiAgICAgICAgclsnaW9tbXVfZ3JvdXBzJ11bbmFtZV0gPSBkaWN0KGVycm9yPWUuc3RyZXJyb3IpCmlmIGEuZGVidWdmczoKICAgIHRyeToKICAgICAgICByYXcgPSBkYXRhKCcvc3lzL2tlcm5lbC9kZWJ1Zy9kcmkvMC9zdGF0ZScpCiAgICAgICAgdGV4dCA9IHJhdy5kZWNvZGUoKQogICAgICAgICMgUHVibGlzaCBtb2RlcyBhbmQgcmVzb3VyY2Ugc2VsZWN0aW9uLCBuZXZlciBmcmFtZWJ1ZmZlciBjb250ZW50cywKICAgICAgICAjIHByb2Nlc3MvY2xpZW50IGxpc3RzIG9yIGFyYml0cmFyeSBHUFUvRFBVIHJlZ2lzdGVyIGR1bXBzLgogICAgICAgIHJbJ2V4aXN0aW5nX2RybV9zdGF0ZSddID0gZGljdChzaGEyNTY9aGFzaGxpYi5zaGEyNTYocmF3KS5oZXhkaWdlc3QoKSwKICAgICAgICAgICAgcmVsZXZhbnRfbGluZXM9W3Yuc3RyaXAoKSBmb3IgdiBpbiB0ZXh0LnNwbGl0bGluZXMoKSBpZiByZS5tYXRjaCgKICAgICAgICAgICAgICAgIHInXHMqKD86cGxhbmVcW3xjcnRjXFt8Y29ubmVjdG9yXFt8YWN0aXZlPXxlbmFibGU9fG1vZGU6fGZvcm1hdD18bW9kaWZpZXI9fHNpemU9fHBpdGNoXFt8bG1cW3xjdGxcW3xkc3BwXFt8ZHNjPSknLCB2KV0sCiAgICAgICAgICAgIHNjcmVlbnNob3RfY2FwdHVyZWQ9RmFsc2UsIG1vZGVzX2NoYW5nZWQ9RmFsc2UpCiAgICBleGNlcHQgT1NFcnJvciBhcyBlOgogICAgICAgIHJbJ2V4aXN0aW5nX2RybV9zdGF0ZSddID0gZGljdChlcnJvcj1lLnN0cmVycm9yKQpwcmludChqc29uLmR1bXBzKHIsIGluZGVudD0yKSkK
+#!/usr/bin/env python3
+"""Read existing sheng Linux facts; never open device nodes or write sysfs/MMIO.
+
+Run on the already-running Linux system over an authorized SSH session. No
+credentials or network destination belong in this collector or its report.
+Root optionally permits the existing DRM state file; it does not load code,
+reboot, change modes, submit GPU work or qualify Darwin/GPU active registers.
+"""
+import argparse
+import glob
+import hashlib
+import json
+import os
+from pathlib import Path
+import platform
+import re
+import struct
+
+p = argparse.ArgumentParser(description=__doc__)
+p.add_argument('--debugfs', action='store_true', help='Read existing DRM state only; requires current permissions')
+a = p.parse_args()
+DT = Path('/sys/firmware/devicetree/base')
+
+
+def data(path, bound=65536):
+    with Path(path).open('rb') as f:
+        raw = f.read(bound+1)
+    if len(raw) > bound:
+        raise ValueError('Read exceeds explicit bound')
+    return raw
+
+
+def strings(raw):
+    return [v.decode('utf-8') for v in raw.split(b'\0') if v]
+
+
+def cells(raw):
+    if len(raw) % 4:
+        raise ValueError('Device-tree cell extent')
+    return list(struct.unpack('>' + str(len(raw)//4) + 'I', raw))
+
+
+r = dict(format_version=1, existing_linux_only=True, kernel_release=platform.release(),
+         machine=platform.machine(), linux_userspace_page_bytes=os.sysconf('SC_PAGE_SIZE'),
+         model=strings(data(DT/'model')), compatible=strings(data(DT/'compatible')),
+         source_of_chip_identity='running device tree, not a GPU register read',
+         cpu_tcr_ttbr_sctlr_observed=False, gpu_smmu_active_registers_observed=False,
+         darwin_hardware_boot_observed=False, target_metal_or_ui_observed=False,
+         device_writes=False, gpu_test_submission=False)
+if r['compatible'] != ['xiaomi,sheng', 'qcom,sm8550']:
+    raise SystemExit('Refuse non-sheng collection profile')
+nodes = ['soc@0/gpu@3d00000', 'soc@0/gmu@3d6a000', 'soc@0/iommu@3da0000',
+         'soc@0/display-subsystem@ae00000/dsi@ae94000/panel@0']
+r['device_tree'] = {}
+for name in nodes:
+    props = {}
+    for prop in ['compatible','reg','reg-names','iommus','phandle','#iommu-cells','dma-coherent','status']:
+        try:
+            raw = data(DT/name/prop)
+        except FileNotFoundError:
+            continue
+        if prop in ('compatible','reg-names','status'):
+            value = strings(raw)
+        elif prop == 'dma-coherent':
+            value = raw == b''
+        else:
+            value = cells(raw)
+        props[prop] = value
+    r['device_tree'][name] = props
+r['display_connectors'] = {}
+for name in ('card0-DSI-1','card0-DP-1'):
+    r['display_connectors'][name] = {}
+    for prop in ('status','enabled','modes'):
+        try:
+            r['display_connectors'][name][prop] = data('/sys/class/drm/'+name+'/'+prop).decode().splitlines()
+        except OSError as e:
+            r['display_connectors'][name][prop] = dict(error=e.strerror)
+r['firmware'] = {}
+for name in ('a740_sqe.fw','gmu_gen70200.bin','sm8550/sheng/a740_zap.mbn'):
+    try:
+        raw = data(Path('/lib/firmware/qcom')/name, 1024*1024)
+        r['firmware'][name] = dict(bytes=len(raw), sha256=hashlib.sha256(raw).hexdigest(),
+                                   file_read_only=True, image_transferred=False)
+    except OSError as e:
+        r['firmware'][name] = dict(error=e.strerror)
+r['iommu_groups'] = {}
+for name in ('3d00000.gpu','3d6a000.gmu'):
+    try:
+        group = (Path('/sys/bus/platform/devices')/name/'iommu_group').resolve(strict=True)
+        r['iommu_groups'][name] = dict(group=int(group.name), devices=sorted(v.name for v in (group/'devices').iterdir()))
+    except OSError as e:
+        r['iommu_groups'][name] = dict(error=e.strerror)
+if a.debugfs:
+    try:
+        raw = data('/sys/kernel/debug/dri/0/state')
+        text = raw.decode()
+        # Publish modes and resource selection, never framebuffer contents,
+        # process/client lists or arbitrary GPU/DPU register dumps.
+        r['existing_drm_state'] = dict(sha256=hashlib.sha256(raw).hexdigest(),
+            relevant_lines=[v.strip() for v in text.splitlines() if re.match(
+                r'\s*(?:plane\[|crtc\[|connector\[|active=|enable=|mode:|format=|modifier=|size=|pitch\[|lm\[|ctl\[|dspp\[|dsc=)', v)],
+            screenshot_captured=False, modes_changed=False)
+    except OSError as e:
+        r['existing_drm_state'] = dict(error=e.strerror)
+print(json.dumps(r, indent=2))

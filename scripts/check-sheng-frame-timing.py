@@ -1,1 +1,37 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJCb3VuZGVkIGNoZWNrcyBmb3IgZGVkdXBsaWNhdGlvbiBhbmQgbWlzc2luZyBjb21wbGV0aW9uIGV2aWRlbmNlIGluIHRoZSBvZmZsaW5lIGFuYWx5emVyLiIiIgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKaW1wb3J0IHJ1bnB5CgphbmFseXplID0gcnVucHkucnVuX3BhdGgoc3RyKFBhdGgoX19maWxlX18pLndpdGhfbmFtZSgnYW5hbHl6ZS1zaGVuZy1mcmFtZS10aW1pbmcucHknKSkpWydhbmFseXplJ10KaW5pdGlhbCA9ICcnJ0sxIHQ9MS4wMDBzIHJwMTUgZHIxNDAga3B4MjQyNzMgY3MwIGJsMCBucDAgZ3B1PTB1cwpXMSB0PTEuMDAwcyArMG1zIG9mZmVyPTFtcyBkb25lPS0xbXMKJycnCmNvbXBsZXRlZCA9ICcnJ0sxIHQ9MS4wMDBzIHJwMTUgZHIxNDAga3B4MjQyNzMgY3MwIGJsMCBucDAgZ3B1PTE0MDAwdXMKSzIgdD0xLjAxNnMgcnAwIGRyMCBrcHgwIGNzMCBibDEgbnAwIGdwdT00MDAwdXMKVzEgdD0xLjAwMHMgKzBtcyBvZmZlcj0xbXMgZG9uZT03bXMKVzIgdD0yLjAwMHMgKzEwMDBtcyBvZmZlcj0wbXMgZG9uZT02bXMKJycnCnBlbmRpbmcgPSBhbmFseXplKGluaXRpYWwpCmFzc2VydCBwZW5kaW5nWydjb21tYW5kc193aXRob3V0X2NhbGxiYWNrX3RpbWUnXSA9PSAxCmFzc2VydCBwZW5kaW5nWydyZW5kZXJfY291bnRlcl9yZWNvcmRzX2NvbW1pdF90b19jYWxsYmFja191cyddWydzYW1wbGVzJ10gPT0gMAphc3NlcnQgcGVuZGluZ1snc3dhcF9jb3B5X2RvbmVfbXMnXVsnc2FtcGxlcyddID09IDAKcmVwb3J0ID0gYW5hbHl6ZShpbml0aWFsICsgY29tcGxldGVkICsgY29tcGxldGVkKQphc3NlcnQgcmVwb3J0Wydjb21tYW5kc19vYnNlcnZlZCddID09IDIgYW5kIHJlcG9ydFsnc3dhcHNfb2JzZXJ2ZWQnXSA9PSAyCmFzc2VydCByZXBvcnRbJ2NvbW1hbmRzX3dpdGhvdXRfY2FsbGJhY2tfdGltZSddID09IDAKYXNzZXJ0IHJlcG9ydFsnbXVsdGlwYXNzX2NvdW50ZXJfcmVjb3Jkc19jb21taXRfdG9fY2FsbGJhY2tfdXMnXVsnb3Zlcl8xMjBoel9idWRnZXQnXSA9PSAxCmFzc2VydCByZXBvcnRbJ2JsaXRfY291bnRlcl9yZWNvcmRzX2NvbW1pdF90b19jYWxsYmFja191cyddWydvdmVyXzEyMGh6X2J1ZGdldCddID09IDAKYXNzZXJ0IHJlcG9ydFsnc3dhcF9yZXBvcnRlZF9nYXBfbXNfaW5jbHVkaW5nX2lkbGUnXVsnbWF4J10gPT0gMTAwMAphc3NlcnQgcmVwb3J0WydtdWx0aXBhc3NfcmVjb3Jkc193aXRoX25vX25ld19tZXRhbF9waXBlbGluZV9zdGF0ZSddID09IDEKYXNzZXJ0IG5vdCByZXBvcnRbJ3F1YWxpZmllc19zdGFibGVfMTIwZnBzJ10KYXNzZXJ0IG5vdCBhbmFseXplKCcnKVsncXVhbGlmaWVzX3N0YWJsZV8xMjBmcHMnXQp2MiA9IGFuYWx5emUoJycnSzEgdD0xLjAwMHMgcnAxIGRyMiBrcHg1MTIgY3MwIGJsMCBjdGM9NTAwMHVzCkUxIGFnZT0xMDAwMHVzIHNjaGVkdWxlZD0tMXVzCksyIHQ9MS4wMTBzIHJwMCBkcjAga3B4MCBjczAgYmwxIGN0Yz00MDAwdXMKRTIgYWdlPTIwMHVzIHNjaGVkdWxlZD0yMHVzCicnJykKYXNzZXJ0IHYyWydjb21tYW5kc19vYnNlcnZlZCddID09IDIgYW5kIHYyWydjb3VudGVyX3Njb3BlcyddID09IFsndjJfcGVyX2J1ZmZlcl9hcGlfY2FsbHMnXQphc3NlcnQgdjJbJ2NvbW1hbmRfYWdlX2JlZm9yZV9jb21taXRfdXNfaW5jbHVkaW5nX2NhbGxlcl9pZGxlJ11bJ21heCddID09IDEwMDAwCmFzc2VydCB2MlsnY29tbWl0X3RvX3NjaGVkdWxlZF9jYWxsYmFja191cyddWydzYW1wbGVzJ10gPT0gMQphc3NlcnQgdjJbJ2NvbW1pdF90b19zY2hlZHVsZWRfY2FsbGJhY2tfdXMnXVsnbWF4J10gPT0gMjAKcHJpbnQoJ1BBU1M6IHNuYXBzaG90IHJlcHJpbnRzIGRlZHVwbGljYXRlLCBtaXNzaW5nIGNhbGxiYWNrcyByZW1haW4gdW5xdWFsaWZpZWQsIGlkbGUgZ2FwcyBwcmVzZXJ2ZWQsIG5vIHBhbmVsL0ZQUyBjbGFpbScpCg==
+#!/usr/bin/env python3
+"""Bounded checks for deduplication and missing completion evidence in the offline analyzer."""
+from pathlib import Path
+import runpy
+
+analyze = runpy.run_path(str(Path(__file__).with_name('analyze-sheng-frame-timing.py')))['analyze']
+initial = '''K1 t=1.000s rp15 dr140 kpx24273 cs0 bl0 np0 gpu=0us
+W1 t=1.000s +0ms offer=1ms done=-1ms
+'''
+completed = '''K1 t=1.000s rp15 dr140 kpx24273 cs0 bl0 np0 gpu=14000us
+K2 t=1.016s rp0 dr0 kpx0 cs0 bl1 np0 gpu=4000us
+W1 t=1.000s +0ms offer=1ms done=7ms
+W2 t=2.000s +1000ms offer=0ms done=6ms
+'''
+pending = analyze(initial)
+assert pending['commands_without_callback_time'] == 1
+assert pending['render_counter_records_commit_to_callback_us']['samples'] == 0
+assert pending['swap_copy_done_ms']['samples'] == 0
+report = analyze(initial + completed + completed)
+assert report['commands_observed'] == 2 and report['swaps_observed'] == 2
+assert report['commands_without_callback_time'] == 0
+assert report['multipass_counter_records_commit_to_callback_us']['over_120hz_budget'] == 1
+assert report['blit_counter_records_commit_to_callback_us']['over_120hz_budget'] == 0
+assert report['swap_reported_gap_ms_including_idle']['max'] == 1000
+assert report['multipass_records_with_no_new_metal_pipeline_state'] == 1
+assert not report['qualifies_stable_120fps']
+assert not analyze('')['qualifies_stable_120fps']
+v2 = analyze('''K1 t=1.000s rp1 dr2 kpx512 cs0 bl0 ctc=5000us
+E1 age=10000us scheduled=-1us
+K2 t=1.010s rp0 dr0 kpx0 cs0 bl1 ctc=4000us
+E2 age=200us scheduled=20us
+''')
+assert v2['commands_observed'] == 2 and v2['counter_scopes'] == ['v2_per_buffer_api_calls']
+assert v2['command_age_before_commit_us_including_caller_idle']['max'] == 10000
+assert v2['commit_to_scheduled_callback_us']['samples'] == 1
+assert v2['commit_to_scheduled_callback_us']['max'] == 20
+print('PASS: snapshot reprints deduplicate, missing callbacks remain unqualified, idle gaps preserved, no panel/FPS claim')

@@ -1,1 +1,16 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwojIFNQRFgtTGljZW5zZS1JZGVudGlmaWVyOiBCU0QtMi1DbGF1c2UtUGF0ZW50CiIiIlN0YWdlIHRoZSB0YWJsZXQncyBkZXZhdXRoIHRydXN0ZWQgYXBwbGljYXRpb24gZm9yIHRoZSBEYXRhIGFkZG9uLCB1bmRlciB0aGUgcGF0aCBwYWNrYWdlL1NoZW5nRGV2YXV0aFByb2JlLmNwcCB3YWl0cyBmb3IgYW5kCmxvYWRzIGludG8gdGhlIHNlY3VyZSB3b3JsZCBmb3IgdGhlIGtleWJvYXJkIGNvdmVyJ3MgdG9rZW4uIFRoZSBmaWxlIGlzIHRoZSAiQXV0aCIgZW50cnkgb2YgcHJvcHJpZXRhcnktZmlsZXMudHh0LCBleHRyYWN0ZWQKYmVmb3JlaGFuZCBieSBzY3JpcHRzL2V4dHJhY3QtZmlsZXMucHkgaW50byAuY2FjaGUvZmlybXdhcmUvIChpdCBuZXZlciBlbnRlcnMgYSByZXBvc2l0b3J5KTsgdGhpcyBzY3JpcHQgb25seSBjaGVja3MgaXQgYWdhaW5zdCBpdHMKU0hBLTI1NiBhbmQgY29waWVzIGl0LiBPVVRQVVQgZ2V0cyA8cHJlZml4Pi8gYW5kIHJlcG9ydC5qc29uLiIiIgppbXBvcnQgYXJncGFyc2UKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpmcm9tIHN0YWdlX2Zpcm13YXJlIGltcG9ydCBST09ULCBzdGFnZQoKcCA9IGFyZ3BhcnNlLkFyZ3VtZW50UGFyc2VyKGRlc2NyaXB0aW9uPV9fZG9jX18pCnAuYWRkX2FyZ3VtZW50KCdvdXRwdXQnLCB0eXBlPVBhdGgpCnAuYWRkX2FyZ3VtZW50KCctLXNvdXJjZScsIHR5cGU9UGF0aCwgZGVmYXVsdD1ST09UIC8gJy5jYWNoZS9maXJtd2FyZScsIGhlbHA9J3RoZSBleHRyYWN0ZWQgZmlybXdhcmUgKGRlZmF1bHQgLmNhY2hlL2Zpcm13YXJlKScpCmEgPSBwLnBhcnNlX2FyZ3MoKQpzdGFnZSgnQXV0aCcsICdwYWNrYWdlL1NoZW5nRGV2YXV0aFByb2JlLmNwcCcsICdrRGV2YXV0aEZpcm13YXJlJywgYS5vdXRwdXQsIGEuc291cmNlLCAnZGV2YXV0aCBmaXJtd2FyZScpCg==
+#!/usr/bin/env python3
+# SPDX-License-Identifier: BSD-2-Clause-Patent
+"""Stage the tablet's devauth trusted application for the Data addon, under the path package/ShengDevauthProbe.cpp waits for and
+loads into the secure world for the keyboard cover's token. The file is the "Auth" entry of proprietary-files.txt, extracted
+beforehand by scripts/extract-files.py into .cache/firmware/ (it never enters a repository); this script only checks it against its
+SHA-256 and copies it. OUTPUT gets <prefix>/ and report.json."""
+import argparse
+from pathlib import Path
+
+from stage_firmware import ROOT, stage
+
+p = argparse.ArgumentParser(description=__doc__)
+p.add_argument('output', type=Path)
+p.add_argument('--source', type=Path, default=ROOT / '.cache/firmware', help='the extracted firmware (default .cache/firmware)')
+a = p.parse_args()
+stage('Auth', 'package/ShengDevauthProbe.cpp', 'kDevauthFirmware', a.output, a.source, 'devauth firmware')

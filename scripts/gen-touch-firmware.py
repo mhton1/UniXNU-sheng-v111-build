@@ -1,1 +1,32 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJFbWl0IGJ1aWxkL25hdGl2ZS10b3VjaC9OdnRGaXJtd2FyZS5jIGZyb20gdGhlIHRvdWNoIGZpcm13YXJlIGtlcHQgb3V0c2lkZSBHaXQgKC5jYWNoZS9maXJtd2FyZS9ub3ZhdGVrKS4KClRoZSBnZW5lcmF0ZWQgc291cmNlIGVtYmVkcyB2ZW5kb3IgZmlybXdhcmUgYnl0ZXMsIHNvIGl0IGxpdmVzIG9ubHkgdW5kZXIgYnVpbGQvIGFuZCBpcyBuZXZlciBjb21taXR0ZWQuIFdpdGggbm8KZmlybXdhcmUgcHJlc2VudCBpdCBlbWl0cyBhbiBlbXB0eSBvYmplY3QgYW5kIHRoZSB0b3VjaCBwcm9iZSBzdG9wcyBiZWZvcmUgdGhlIGRvd25sb2FkIHN0YWdlLgoiIiIKaW1wb3J0IGhhc2hsaWIKaW1wb3J0IHN5cwpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKClJPT1QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpERUZBVUxUID0gUk9PVCAvICcuY2FjaGUvZmlybXdhcmUvbm92YXRlay9ub3ZhdGVrX250MzY1MzJfbjgxYV9md19jc290LmJpbicKT1VUID0gUk9PVCAvICdidWlsZC9uYXRpdmUtdG91Y2gnCgoKZGVmIG1haW4oKToKICAgIHBhdGggPSBQYXRoKHN5cy5hcmd2WzFdKSBpZiBsZW4oc3lzLmFyZ3YpID4gMSBlbHNlIERFRkFVTFQKICAgIGRhdGEgPSBwYXRoLnJlYWRfYnl0ZXMoKSBpZiBwYXRoLmlzX2ZpbGUoKSBlbHNlIGInJwogICAgaWYgbm90IGRhdGE6CiAgICAgICAgcHJpbnQoZidXQVJOSU5HOiBubyB0b3VjaCBmaXJtd2FyZSBhdCB7cGF0aH06IHRoZSBpbWFnZSB3aWxsIGhhdmUgbm8gdG91Y2guICcKICAgICAgICAgICAgICAnUnVuIHNjcmlwdHMvZXh0cmFjdC1maWxlcy5weSBpbiB0aGUgZGV2aWNlIHJlcG9zaXRvcnkgKHByb3ByaWV0YXJ5LWZpbGVzLnR4dCkuJywgZmlsZT1zeXMuc3RkZXJyKQogICAgT1VULm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKICAgIGxpbmVzID0gWycvKiBHZW5lcmF0ZWQ7IGNvbnRhaW5zIHZlbmRvciBmaXJtd2FyZSwgZG8gbm90IGNvbW1pdC4gKi8nLCAnI2luY2x1ZGUgPHN0ZGludC5oPiddCiAgICBsaW5lcy5hcHBlbmQoZidjb25zdCB1aW50MzJfdCBuYXRpdmVfdG91Y2hfZmlybXdhcmVfc2l6ZSA9IHtsZW4oZGF0YSl9OycpCiAgICBib2R5ID0gJywnLmpvaW4oc3RyKGIpIGZvciBiIGluIGRhdGEpIGlmIGRhdGEgZWxzZSAnMCcKICAgIGxpbmVzLmFwcGVuZChmJ2NvbnN0IHVpbnQ4X3QgbmF0aXZlX3RvdWNoX2Zpcm13YXJlW3ttYXgobGVuKGRhdGEpLCAxKX1dID0ge3t7Ym9keX19fTsnKQogICAgKE9VVCAvICdOdnRGaXJtd2FyZS5jJykud3JpdGVfdGV4dCgnXG4nLmpvaW4obGluZXMpICsgJ1xuJykKICAgIHByaW50KGYndG91Y2ggZmlybXdhcmUgb2JqZWN0OiB7bGVuKGRhdGEpfSBieXRlcyBzaGEyNTYge2hhc2hsaWIuc2hhMjU2KGRhdGEpLmhleGRpZ2VzdCgpWzoxNl0gaWYgZGF0YSBlbHNlICItIn0nKQoKCmlmIF9fbmFtZV9fID09ICdfX21haW5fXyc6CiAgICBtYWluKCkK
+#!/usr/bin/env python3
+"""Emit build/native-touch/NvtFirmware.c from the touch firmware kept outside Git (.cache/firmware/novatek).
+
+The generated source embeds vendor firmware bytes, so it lives only under build/ and is never committed. With no
+firmware present it emits an empty object and the touch probe stops before the download stage.
+"""
+import hashlib
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+DEFAULT = ROOT / '.cache/firmware/novatek/novatek_nt36532_n81a_fw_csot.bin'
+OUT = ROOT / 'build/native-touch'
+
+
+def main():
+    path = Path(sys.argv[1]) if len(sys.argv) > 1 else DEFAULT
+    data = path.read_bytes() if path.is_file() else b''
+    if not data:
+        print(f'WARNING: no touch firmware at {path}: the image will have no touch. '
+              'Run scripts/extract-files.py in the device repository (proprietary-files.txt).', file=sys.stderr)
+    OUT.mkdir(parents=True, exist_ok=True)
+    lines = ['/* Generated; contains vendor firmware, do not commit. */', '#include <stdint.h>']
+    lines.append(f'const uint32_t native_touch_firmware_size = {len(data)};')
+    body = ','.join(str(b) for b in data) if data else '0'
+    lines.append(f'const uint8_t native_touch_firmware[{max(len(data), 1)}] = {{{body}}};')
+    (OUT / 'NvtFirmware.c').write_text('\n'.join(lines) + '\n')
+    print(f'touch firmware object: {len(data)} bytes sha256 {hashlib.sha256(data).hexdigest()[:16] if data else "-"}')
+
+
+if __name__ == '__main__':
+    main()

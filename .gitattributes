@@ -1,1 +1,17 @@
-KiB0ZXh0PWF1dG8gZW9sPWxmCiouc2ggdGV4dCBlb2w9bGYKKi5weSB0ZXh0IGVvbD1sZgoqLmMgdGV4dCBlb2w9bGYKKi5jcHAgdGV4dCBlb2w9bGYKKi5oIHRleHQgZW9sPWxmCioubW0gdGV4dCBlb2w9bGYKKi5ycyB0ZXh0IGVvbD1sZgoqLmpzb24gdGV4dCBlb2w9bGYKKi5wYXRjaCB0ZXh0IGVvbD1sZiAtd2hpdGVzcGFjZQoqLnBuZyBiaW5hcnkKKi5qcGcgYmluYXJ5CiouZWZpIGJpbmFyeQoqLmR0YiBiaW5hcnkKKi5iaW4gYmluYXJ5CiouYSBiaW5hcnkKKi5vIGJpbmFyeQo=
+* text=auto eol=lf
+*.sh text eol=lf
+*.py text eol=lf
+*.c text eol=lf
+*.cpp text eol=lf
+*.h text eol=lf
+*.mm text eol=lf
+*.rs text eol=lf
+*.json text eol=lf
+*.patch text eol=lf -whitespace
+*.png binary
+*.jpg binary
+*.efi binary
+*.dtb binary
+*.bin binary
+*.a binary
+*.o binary

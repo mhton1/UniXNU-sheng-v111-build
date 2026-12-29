@@ -1,1 +1,104 @@
-Ly8gSG9zdCB0ZXN0IG9mIEJvb3RSZXNldENvcmUuaCBhZ2FpbnN0IGEgc29mdHdhcmUgbW9kZWwgb2YgdGhlIFNQTUkgUE1JQyBhcmJpdGVyICh2NyBsYXlvdXQpIHdpdGggYSBkZXZpY2UgdGhyZWFkIHRoYXQgc2VydmVzIHRoZSBjaGFubmVscy4KI2luY2x1ZGUgPGFzc2VydC5oPgojaW5jbHVkZSA8cHRocmVhZC5oPgojaW5jbHVkZSA8c3RkaW8uaD4KI2luY2x1ZGUgPHN0ZGxpYi5oPgojaW5jbHVkZSA8c3RyaW5nLmg+CiNpbmNsdWRlIDx1bmlzdGQuaD4KI2luY2x1ZGUgIi4uL0Jvb3RSZXNldENvcmUuaCIKCnN0YXRpYyB2b2xhdGlsZSB1aW50MzJfdCBjb3JlWzB4MzAwMCAvIDRdLCBjbmZnWzB4NDAwMCAvIDRdOwpzdGF0aWMgdm9sYXRpbGUgdWludDMyX3Qgb2JzWzB4ODAwMCAvIDRdOyAgICAgICAgICAvLyBFRSAwIG9ic2VydmVyIGNoYW5uZWxzCnN0YXRpYyB2b2xhdGlsZSB1aW50MzJfdCBjaG5bMHgxMDAwICogNjQgLyA0XTsgICAgIC8vIHJlYWQvd3JpdGUgY2hhbm5lbHMgb2YgQVBJRHMgMC4uNjMKc3RhdGljIHZvbGF0aWxlIGludCBzdG9wLCBkZW55X3dyaXRlcywgZmFpbF9yZWFkczsKc3RhdGljIHVpbnQ4X3Qgc2RhbVsyNTZdOwpzdGF0aWMgdW5zaWduZWQgd3JpdGVzX3NlZW4sIHJlYWRzX3NlZW47CnN0YXRpYyBpbnQgd3JvdGVfYXBpZCA9IC0xOwoKc3RhdGljIHZvaWQgc2VydmUodm9sYXRpbGUgdWludDMyX3QgKmNoLCBpbnQgaXNfd3JpdGUsIGludCBhcGlkKSB7CiAgdWludDMyX3QgY21kID0gY2hbQlJfQ01EIC8gNF07CiAgaWYgKCFjbWQgJiYgIShjaFtCUl9TVEFUVVMgLyA0XSAmIDB4MTAwKSkgcmV0dXJuOyAgIC8vIGlkbGUKICBpZiAoY2hbQlJfU1RBVFVTIC8gNF0gJiAweDEwMCkgcmV0dXJuOyAgICAgICAgICAgICAgIC8vIGFscmVhZHkgaGFuZGxlZCB0aGlzIGNvbW1hbmQKICBjaFtCUl9TVEFUVVMgLyA0XSB8PSAweDEwMDsgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyBtb2RlbC1wcml2YXRlICJoYW5kbGVkIiBtYXJrZXIsIGNsZWFyZWQgd2hlbiB0aGUgaG9zdCBjbGVhcnMgQ01ECiAgdWludDhfdCBvcCA9IGNtZCA+PiAyNywgYWRkciA9IChjbWQgPj4gNCkgJiAweGZmOwogIGlmIChpc193cml0ZSkgewogICAgYXNzZXJ0KG9wID09IEJSX09QX0VYVF9XUklURUwgJiYgKGNtZCAmIDcpID09IDApOwogICAgd3JvdGVfYXBpZCA9IGFwaWQ7CiAgICArK3dyaXRlc19zZWVuOwogICAgaWYgKGRlbnlfd3JpdGVzKSB7Y2hbQlJfU1RBVFVTIC8gNF0gfD0gQlJfU1RBVFVTX0RPTkUgfCAoMXUgPDwgMik7IHJldHVybjt9CiAgICBzZGFtW2FkZHJdID0gKHVpbnQ4X3QpY2hbQlJfV0RBVEEwIC8gNF07CiAgfSBlbHNlIHsKICAgIGFzc2VydChvcCA9PSBCUl9PUF9FWFRfUkVBREwgJiYgKGNtZCAmIDcpID09IDApOwogICAgKytyZWFkc19zZWVuOwogICAgaWYgKGZhaWxfcmVhZHMpIHtjaFtCUl9TVEFUVVMgLyA0XSB8PSBCUl9TVEFUVVNfRE9ORSB8ICgxdSA8PCAxKTsgcmV0dXJuO30KICAgIGNoW0JSX1JEQVRBMCAvIDRdID0gc2RhbVthZGRyXTsKICB9CiAgY2hbQlJfU1RBVFVTIC8gNF0gfD0gQlJfU1RBVFVTX0RPTkU7Cn0Kc3RhdGljIHZvaWQgKmRldmljZSh2b2lkICphcmcpIHsKICAodm9pZClhcmc7CiAgd2hpbGUgKCFzdG9wKSB7CiAgICBmb3IgKGludCBhcGlkID0gMDsgYXBpZCA8IDY0OyArK2FwaWQpIHsKICAgICAgc2VydmUoJm9ic1soMHgyMCAqIGFwaWQpIC8gNF0sIDAsIGFwaWQpOwogICAgICBzZXJ2ZSgmY2huWygweDEwMDAgKiBhcGlkKSAvIDRdLCAxLCBhcGlkKTsKICAgIH0KICAgIHVzbGVlcCg1MCk7CiAgfQogIHJldHVybiBOVUxMOwp9Ci8vIEEgbmV3IGNvbW1hbmQ6IHRoZSBob3N0IChCb290UmVzZXRDb3JlLmgpIG9ubHkgd3JpdGVzIENNRDsgdGhlIG1vZGVsIHJlLWFybXMgYSBjaGFubmVsIHdoZW4gaXQgc2VlcyBDTUQgY2hhbmdlIGFmdGVyIGEgZG9uZSBzdGF0dXMuCnN0YXRpYyB2b2lkIHJlYXJtKHZvaWQpIHtmb3IgKGludCBhcGlkID0gMDsgYXBpZCA8IDY0OyArK2FwaWQpIHtvYnNbKDB4MjAgKiBhcGlkKSAvIDQgKyAyXSA9IDA7IGNoblsoMHgxMDAwICogYXBpZCkgLyA0ICsgMl0gPSAwO319CgpzdGF0aWMgdm9pZCBzZXR1cCh1aW50MzJfdCB2ZXJzaW9uLCBpbnQgYXBpZHMpIHsKICBtZW1zZXQoKHZvaWQgKiljb3JlLCAwLCBzaXplb2YgY29yZSk7IG1lbXNldCgodm9pZCAqKWNuZmcsIDAsIHNpemVvZiBjbmZnKTsgbWVtc2V0KCh2b2lkICopb2JzLCAwLCBzaXplb2Ygb2JzKTsgbWVtc2V0KCh2b2lkICopY2huLCAwLCBzaXplb2YgY2huKTsKICBjb3JlWzBdID0gdmVyc2lvbjsgY29yZVtCUl9GRUFUVVJFUyAvIDRdID0gKHVpbnQzMl90KWFwaWRzOwogIC8vIEFQSUQgNTogZGVjb3kgZm9yIHRoZSBTREFNIFBQSUQgb3duZWQgYnkgRUUgMTsgQVBJRCA3OiB0aGUgcmVhbCBvbmUgKEVFIDApOyBBUElEIDk6IGEgc2Vjb25kIGRlY295IG93bmVkIGJ5IEVFIDI7IG90aGVycyB1bnJlbGF0ZWQuCiAgY29yZVsoQlJfQVBJRF9NQVAgKyA0ICogMykgLyA0XSA9ICgweDA3MHUgPDwgOCkgfCAxOyBjbmZnWzNdID0gMDsKICBjb3JlWyhCUl9BUElEX01BUCArIDQgKiA1KSAvIDRdID0gKEJSX1NEQU1fUFBJRCA8PCA4KSB8IDE7IGNuZmdbNV0gPSAxOwogIGNvcmVbKEJSX0FQSURfTUFQICsgNCAqIDcpIC8gNF0gPSAoQlJfU0RBTV9QUElEIDw8IDgpIHwgMSB8ICgxdSA8PCAyNCk7IGNuZmdbN10gPSAwOwogIGNvcmVbKEJSX0FQSURfTUFQICsgNCAqIDkpIC8gNF0gPSAoQlJfU0RBTV9QUElEIDw8IDgpIHwgMTsgY25mZ1s5XSA9IDI7CiAgbWVtc2V0KHNkYW0sIDAsIHNpemVvZiBzZGFtKTsgc2RhbVtCUl9SRUJPT1RfQ0VMTF0gPSAweDAzOyBzZGFtWzB4NDddID0gMHhhYTsgc2RhbVsweDQ5XSA9IDB4YmI7CiAgZGVueV93cml0ZXMgPSBmYWlsX3JlYWRzID0gMDsgd3JpdGVzX3NlZW4gPSByZWFkc19zZWVuID0gMDsgd3JvdGVfYXBpZCA9IC0xOwp9Ci8vIFRoZSBob3N0IGNvZGUgY2xlYXJzIG5vdGhpbmcgYmV0d2VlbiB0cmFuc2FjdGlvbnMsIHNvIHRoZSBtb2RlbCByZXNldHMgU1RBVFVTIChkb25lL2hhbmRsZWQpIHdoZW4gQ01EIGlzIHJld3JpdHRlbjogZW11bGF0ZSBieSBhIHdyYXBwZXIKLy8gdGhyZWFkLWZyZWUgdHJpY2s6IHRoZSB0ZXN0IGNhbGxzIHJlYXJtKCkgYmVmb3JlIGVhY2ggc3RlcCB0aHJvdWdoIHRoZSBtYWNybyBiZWxvdy4KaW50IG1haW4odm9pZCkgewogIHB0aHJlYWRfdCB0OwogIHN0cnVjdCBicl9hcmJpdGVyIGEgPSB7Y29yZSwgY25mZywgMH07CiAgc3RydWN0IGJyX2ZvdW5kIGY7CiAgdWludDhfdCBiZWZvcmUgPSAwLCBhZnRlciA9IDAsIHYgPSAwOwoKICBzZXR1cCgweDcwMDAwMDAwdSwgNDApOwogIGFzc2VydChicl9maW5kKCZhLCAmZikgPT0gMCAmJiBmLmFwaWQgPT0gNyAmJiBmLm93bmVyID09IDAgJiYgZi52ZXJzaW9uID09IDB4NzAwMDAwMDB1ICYmIGYuYXBpZHMgPT0gNDApOwogIHNldHVwKDB4NjAwMDAwMDB1LCA0MCk7IGFzc2VydChicl9maW5kKCZhLCAmZikgPT0gMSk7ICAgICAgICAgIC8vIG9sZGVyIGFyYml0ZXIgbGF5b3V0OiByZWZ1c2VkCiAgc2V0dXAoMHg4MDAwMDAwMHUsIDQwKTsgYXNzZXJ0KGJyX2ZpbmQoJmEsICZmKSA9PSAxKTsgICAgICAgICAgLy8gbmV3ZXI6IHJlZnVzZWQKICBzZXR1cCgweDcwMDAwMDAwdSwgMCk7ICBhc3NlcnQoYnJfZmluZCgmYSwgJmYpID09IDIpOwogIHNldHVwKDB4NzAwMDAwMDB1LCA0MCk7IGNvcmVbKEJSX0FQSURfTUFQICsgNCAqIDcpIC8gNF0gPSAwOyBhc3NlcnQoYnJfZmluZCgmYSwgJmYpID09IDAgJiYgZi5hcGlkID09IDUgJiYgZi5vd25lciA9PSAxKTsgICAvLyBvbmx5IGRlY295cyBsZWZ0OiBmb3VuZCwgYnV0IG5vdCBvd25lZCBieSBFRSAwICh0aGUgY2FsbGVyIHJlZnVzZXMpCiAgc2V0dXAoMHg3MDAwMDAwMHUsIDQwKTsgY29yZVsoQlJfQVBJRF9NQVAgKyA0ICogNykgLyA0XSA9IDA7IGNvcmVbKEJSX0FQSURfTUFQICsgNCAqIDUpIC8gNF0gPSAwOyBjb3JlWyhCUl9BUElEX01BUCArIDQgKiA5KSAvIDRdID0gMDsgYXNzZXJ0KGJyX2ZpbmQoJmEsICZmKSA9PSAzKTsKICBhLmVlID0gMTsgc2V0dXAoMHg3MDAwMDAwMHUsIDQwKTsgYXNzZXJ0KGJyX2ZpbmQoJmEsICZmKSA9PSAwICYmIGYuYXBpZCA9PSA1ICYmIGYub3duZXIgPT0gMSk7IGEuZWUgPSAwOyAgICAgLy8gdGhlIEVFJ3Mgb3duIG1hcHBpbmcgd2lucwoKICBzZXR1cCgweDcwMDAwMDAwdSwgNDApOyBhc3NlcnQoYnJfZmluZCgmYSwgJmYpID09IDApOwogIHB0aHJlYWRfY3JlYXRlKCZ0LCBOVUxMLCBkZXZpY2UsIE5VTEwpOwogIC8vIFJlYWQgdGhlIGNlbGwsIHRoZW4gc2V0IGl0OiBiaXQgMCBrZXB0LCBiaXRzIDc6MSA9IDIsIG5laWdoYm91cnMgdW50b3VjaGVkLCB3cml0dGVuIG9uIHRoZSBBUElEJ3Mgb3duIHJlYWQvd3JpdGUgY2hhbm5lbCBvbmx5LgogIHJlYXJtKCk7IGFzc2VydChicl9yZWFkOChvYnMsICZhLCBmLmFwaWQsIEJSX1JFQk9PVF9DRUxMLCAmdikgPT0gMCAmJiB2ID09IDB4MDMpOwogIC8vIEVhY2ggdHJhbnNhY3Rpb24gbmVlZHMgYSBmcmVzaCBzdGF0dXM7IGJyX3NldF9ib290bG9hZGVyIHJ1bnMgdGhyZWUsIHNvIGRyaXZlIGl0IGZyb20gYSBoZWxwZXIgdGhhdCByZS1hcm1zIGJldHdlZW4gdGhlbS4KICBzdG9wID0gMTsgcHRocmVhZF9qb2luKHQsIE5VTEwpOyBzdG9wID0gMDsKICBzZXR1cCgweDcwMDAwMDAwdSwgNDApOyBhc3NlcnQoYnJfZmluZCgmYSwgJmYpID09IDApOwogIC8vIERpcmVjdCBzZXF1ZW50aWFsIGNoZWNrIG9mIHRoZSB0aHJlZSBzdGVwcyB3aXRoIGV4cGxpY2l0IHJlLWFybWluZyAodGhlIHJlYWwgaGFyZHdhcmUgcmUtYXJtcyBpdHMgY2hhbm5lbCBwZXIgY29tbWFuZCkuCiAgcHRocmVhZF9jcmVhdGUoJnQsIE5VTEwsIGRldmljZSwgTlVMTCk7CiAgcmVhcm0oKTsgYXNzZXJ0KGJyX3JlYWQ4KG9icywgJmEsIGYuYXBpZCwgQlJfUkVCT09UX0NFTEwsICZiZWZvcmUpID09IDAgJiYgYmVmb3JlID09IDB4MDMpOwogIHJlYXJtKCk7IGNoblsoMHgxMDAwICogZi5hcGlkKSAvIDRdID0gMDsgYXNzZXJ0KGJyX3dyaXRlOChjaG4sIGYuYXBpZCwgQlJfUkVCT09UX0NFTEwsICh1aW50OF90KSgoYmVmb3JlICYgfkJSX1JFQk9PVF9NQVNLKSB8IChCUl9SRUJPT1RfQk9PVExPQURFUiA8PCAxKSkpID09IDApOwogIGFzc2VydChzZGFtW0JSX1JFQk9PVF9DRUxMXSA9PSAweDA1ICYmIHNkYW1bMHg0N10gPT0gMHhhYSAmJiBzZGFtWzB4NDldID09IDB4YmIgJiYgd3JvdGVfYXBpZCA9PSA3ICYmIHdyaXRlc19zZWVuID09IDEpOwogIHJlYXJtKCk7IGFzc2VydChicl9yZWFkOChvYnMsICZhLCBmLmFwaWQsIEJSX1JFQk9PVF9DRUxMLCAmYWZ0ZXIpID09IDAgJiYgYWZ0ZXIgPT0gMHgwNSk7CiAgLy8gRGVuaWVkIHdyaXRlIGlzIHJlcG9ydGVkIGFuZCBsZWF2ZXMgdGhlIGNlbGwgYWxvbmUuCiAgc3RvcCA9IDE7IHB0aHJlYWRfam9pbih0LCBOVUxMKTsgc3RvcCA9IDA7CiAgc2V0dXAoMHg3MDAwMDAwMHUsIDQwKTsgYXNzZXJ0KGJyX2ZpbmQoJmEsICZmKSA9PSAwKTsgZGVueV93cml0ZXMgPSAxOwogIHB0aHJlYWRfY3JlYXRlKCZ0LCBOVUxMLCBkZXZpY2UsIE5VTEwpOwogIHJlYXJtKCk7IGFzc2VydChicl93cml0ZTgoY2huLCBmLmFwaWQsIEJSX1JFQk9PVF9DRUxMLCAweDA1KSA9PSAyICYmIHNkYW1bQlJfUkVCT09UX0NFTExdID09IDB4MDMpOwogIGZhaWxfcmVhZHMgPSAxOyByZWFybSgpOyBhc3NlcnQoYnJfcmVhZDgob2JzLCAmYSwgZi5hcGlkLCBCUl9SRUJPT1RfQ0VMTCwgJnYpID09IDIpOwogIHN0b3AgPSAxOyBwdGhyZWFkX2pvaW4odCwgTlVMTCk7CiAgLy8gTm8gZGV2aWNlIGF0IGFsbDogdGhlIHBvbGwgbGltaXQgZW5kcyB0aGUgd2FpdC4KICBzZXR1cCgweDcwMDAwMDAwdSwgNDApOyBhc3NlcnQoYnJfZmluZCgmYSwgJmYpID09IDApOyBhc3NlcnQoYnJfcmVhZDgob2JzLCAmYSwgZi5hcGlkLCBCUl9SRUJPT1RfQ0VMTCwgJnYpID09IDEpOwogIHByaW50ZigiUEFTUzogYXJiaXRlciB2NyBBUElEIGxvb2t1cCAoZGVjb3lzLCBvdGhlciBFRSwgcmVmdXNlZCB2ZXJzaW9ucyksIGNlbGwgcmVhZCwgbWFza2VkIHdyaXRlLCBkZW5pZWQgYW5kIGZhaWxlZCB0cmFuc2FjdGlvbnMsIHRpbWVvdXRcbiIpOwogIHJldHVybiAwOwp9Cg==
+// Host test of BootResetCore.h against a software model of the SPMI PMIC arbiter (v7 layout) with a device thread that serves the channels.
+#include <assert.h>
+#include <pthread.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <unistd.h>
+#include "../BootResetCore.h"
+
+static volatile uint32_t core[0x3000 / 4], cnfg[0x4000 / 4];
+static volatile uint32_t obs[0x8000 / 4];          // EE 0 observer channels
+static volatile uint32_t chn[0x1000 * 64 / 4];     // read/write channels of APIDs 0..63
+static volatile int stop, deny_writes, fail_reads;
+static uint8_t sdam[256];
+static unsigned writes_seen, reads_seen;
+static int wrote_apid = -1;
+
+static void serve(volatile uint32_t *ch, int is_write, int apid) {
+  uint32_t cmd = ch[BR_CMD / 4];
+  if (!cmd && !(ch[BR_STATUS / 4] & 0x100)) return;   // idle
+  if (ch[BR_STATUS / 4] & 0x100) return;               // already handled this command
+  ch[BR_STATUS / 4] |= 0x100;                           // model-private "handled" marker, cleared when the host clears CMD
+  uint8_t op = cmd >> 27, addr = (cmd >> 4) & 0xff;
+  if (is_write) {
+    assert(op == BR_OP_EXT_WRITEL && (cmd & 7) == 0);
+    wrote_apid = apid;
+    ++writes_seen;
+    if (deny_writes) {ch[BR_STATUS / 4] |= BR_STATUS_DONE | (1u << 2); return;}
+    sdam[addr] = (uint8_t)ch[BR_WDATA0 / 4];
+  } else {
+    assert(op == BR_OP_EXT_READL && (cmd & 7) == 0);
+    ++reads_seen;
+    if (fail_reads) {ch[BR_STATUS / 4] |= BR_STATUS_DONE | (1u << 1); return;}
+    ch[BR_RDATA0 / 4] = sdam[addr];
+  }
+  ch[BR_STATUS / 4] |= BR_STATUS_DONE;
+}
+static void *device(void *arg) {
+  (void)arg;
+  while (!stop) {
+    for (int apid = 0; apid < 64; ++apid) {
+      serve(&obs[(0x20 * apid) / 4], 0, apid);
+      serve(&chn[(0x1000 * apid) / 4], 1, apid);
+    }
+    usleep(50);
+  }
+  return NULL;
+}
+// A new command: the host (BootResetCore.h) only writes CMD; the model re-arms a channel when it sees CMD change after a done status.
+static void rearm(void) {for (int apid = 0; apid < 64; ++apid) {obs[(0x20 * apid) / 4 + 2] = 0; chn[(0x1000 * apid) / 4 + 2] = 0;}}
+
+static void setup(uint32_t version, int apids) {
+  memset((void *)core, 0, sizeof core); memset((void *)cnfg, 0, sizeof cnfg); memset((void *)obs, 0, sizeof obs); memset((void *)chn, 0, sizeof chn);
+  core[0] = version; core[BR_FEATURES / 4] = (uint32_t)apids;
+  // APID 5: decoy for the SDAM PPID owned by EE 1; APID 7: the real one (EE 0); APID 9: a second decoy owned by EE 2; others unrelated.
+  core[(BR_APID_MAP + 4 * 3) / 4] = (0x070u << 8) | 1; cnfg[3] = 0;
+  core[(BR_APID_MAP + 4 * 5) / 4] = (BR_SDAM_PPID << 8) | 1; cnfg[5] = 1;
+  core[(BR_APID_MAP + 4 * 7) / 4] = (BR_SDAM_PPID << 8) | 1 | (1u << 24); cnfg[7] = 0;
+  core[(BR_APID_MAP + 4 * 9) / 4] = (BR_SDAM_PPID << 8) | 1; cnfg[9] = 2;
+  memset(sdam, 0, sizeof sdam); sdam[BR_REBOOT_CELL] = 0x03; sdam[0x47] = 0xaa; sdam[0x49] = 0xbb;
+  deny_writes = fail_reads = 0; writes_seen = reads_seen = 0; wrote_apid = -1;
+}
+// The host code clears nothing between transactions, so the model resets STATUS (done/handled) when CMD is rewritten: emulate by a wrapper
+// thread-free trick: the test calls rearm() before each step through the macro below.
+int main(void) {
+  pthread_t t;
+  struct br_arbiter a = {core, cnfg, 0};
+  struct br_found f;
+  uint8_t before = 0, after = 0, v = 0;
+
+  setup(0x70000000u, 40);
+  assert(br_find(&a, &f) == 0 && f.apid == 7 && f.owner == 0 && f.version == 0x70000000u && f.apids == 40);
+  setup(0x60000000u, 40); assert(br_find(&a, &f) == 1);          // older arbiter layout: refused
+  setup(0x80000000u, 40); assert(br_find(&a, &f) == 1);          // newer: refused
+  setup(0x70000000u, 0);  assert(br_find(&a, &f) == 2);
+  setup(0x70000000u, 40); core[(BR_APID_MAP + 4 * 7) / 4] = 0; assert(br_find(&a, &f) == 0 && f.apid == 5 && f.owner == 1);   // only decoys left: found, but not owned by EE 0 (the caller refuses)
+  setup(0x70000000u, 40); core[(BR_APID_MAP + 4 * 7) / 4] = 0; core[(BR_APID_MAP + 4 * 5) / 4] = 0; core[(BR_APID_MAP + 4 * 9) / 4] = 0; assert(br_find(&a, &f) == 3);
+  a.ee = 1; setup(0x70000000u, 40); assert(br_find(&a, &f) == 0 && f.apid == 5 && f.owner == 1); a.ee = 0;     // the EE's own mapping wins
+
+  setup(0x70000000u, 40); assert(br_find(&a, &f) == 0);
+  pthread_create(&t, NULL, device, NULL);
+  // Read the cell, then set it: bit 0 kept, bits 7:1 = 2, neighbours untouched, written on the APID's own read/write channel only.
+  rearm(); assert(br_read8(obs, &a, f.apid, BR_REBOOT_CELL, &v) == 0 && v == 0x03);
+  // Each transaction needs a fresh status; br_set_bootloader runs three, so drive it from a helper that re-arms between them.
+  stop = 1; pthread_join(t, NULL); stop = 0;
+  setup(0x70000000u, 40); assert(br_find(&a, &f) == 0);
+  // Direct sequential check of the three steps with explicit re-arming (the real hardware re-arms its channel per command).
+  pthread_create(&t, NULL, device, NULL);
+  rearm(); assert(br_read8(obs, &a, f.apid, BR_REBOOT_CELL, &before) == 0 && before == 0x03);
+  rearm(); chn[(0x1000 * f.apid) / 4] = 0; assert(br_write8(chn, f.apid, BR_REBOOT_CELL, (uint8_t)((before & ~BR_REBOOT_MASK) | (BR_REBOOT_BOOTLOADER << 1))) == 0);
+  assert(sdam[BR_REBOOT_CELL] == 0x05 && sdam[0x47] == 0xaa && sdam[0x49] == 0xbb && wrote_apid == 7 && writes_seen == 1);
+  rearm(); assert(br_read8(obs, &a, f.apid, BR_REBOOT_CELL, &after) == 0 && after == 0x05);
+  // Denied write is reported and leaves the cell alone.
+  stop = 1; pthread_join(t, NULL); stop = 0;
+  setup(0x70000000u, 40); assert(br_find(&a, &f) == 0); deny_writes = 1;
+  pthread_create(&t, NULL, device, NULL);
+  rearm(); assert(br_write8(chn, f.apid, BR_REBOOT_CELL, 0x05) == 2 && sdam[BR_REBOOT_CELL] == 0x03);
+  fail_reads = 1; rearm(); assert(br_read8(obs, &a, f.apid, BR_REBOOT_CELL, &v) == 2);
+  stop = 1; pthread_join(t, NULL);
+  // No device at all: the poll limit ends the wait.
+  setup(0x70000000u, 40); assert(br_find(&a, &f) == 0); assert(br_read8(obs, &a, f.apid, BR_REBOOT_CELL, &v) == 1);
+  printf("PASS: arbiter v7 APID lookup (decoys, other EE, refused versions), cell read, masked write, denied and failed transactions, timeout\n");
+  return 0;
+}

@@ -1,1 +1,81 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KI2luY2x1ZGUgIlNtODU1MEdlbmlVYXJ0LmgiCiNpbmNsdWRlICJTbTg1NTBRdXBEbWEuaCIKI2luY2x1ZGUgPGFzc2VydC5oPgojaW5jbHVkZSA8ZXJybm8uaD4KI2luY2x1ZGUgPHN0ZGlvLmg+CiNpbmNsdWRlIDxzdGRsaWIuaD4KI2luY2x1ZGUgPHN0cmluZy5oPgpzdHJ1Y3QgbW9kZWwge3VpbnQzMl90IHJlZ3NbMHhkMDAwMC80XTt1bnNpZ25lZCB3cml0ZXMsZGVsYXlzLHB1Ymxpc2hlZCxzdHJlYW1fd3JpdGVzLHNtcl9yZWFkc1sxMjhdO2Jvb2wgY2xvY2tfc3R1Y2ssdGxiX3N0dWNrLHNlbGVjdGlvbl9vbmx5O307CnN0YXRpYyB1aW50MzJfdCByZCh2b2lkICpwLHVpbnQzMl90IHIpIHsKICAgIHN0cnVjdCBtb2RlbCAqbT1wO2Fzc2VydChyPHNpemVvZihtLT5yZWdzKSk7CiAgICBpZihtLT5zZWxlY3Rpb25fb25seSkgewogICAgICAgIGFzc2VydChyPDB4MjAwMDApOwogICAgICAgIGlmKHI+PTB4ODAwICYmIHI8MHhhMDApYXNzZXJ0KG0tPnNtcl9yZWFkc1soci0weDgwMCkvNF0rKz09MCk7CiAgICB9CiAgICBpZihyPT0weDFlNzYwICYmICFtLT5jbG9ja19zdHVjayltLT5yZWdzW3IvNF0mPX4xdTsKICAgIGlmKG0tPnRsYl9zdHVjayAmJiByPjB4MTAwMDAgJiYgKHImMHhmZmYpPT0weDdmNClyZXR1cm4gMTsKICAgIHJldHVybiBtLT5yZWdzW3IvNF07Cn0Kc3RhdGljIHZvaWQgd3Iodm9pZCAqcCx1aW50MzJfdCByLHVpbnQzMl90IHYpIHsKICAgIHN0cnVjdCBtb2RlbCAqbT1wO2Fzc2VydChyPHNpemVvZihtLT5yZWdzKSk7bS0+d3JpdGVzKys7CiAgICBpZihyPj0weDgwMCAmJiByPDB4YTAwICYmICh2Pj4zMSkpe2Fzc2VydChtLT5wdWJsaXNoZWQpO20tPnN0cmVhbV93cml0ZXMrKzt9CiAgICBtLT5yZWdzW3IvNF09djsKfQpzdGF0aWMgdm9pZCBkZWxheSh2b2lkICpwLHVuc2lnbmVkIHVzKXtzdHJ1Y3QgbW9kZWwgKm09cDthc3NlcnQodXM9PTEpO20tPmRlbGF5cysrO30Kc3RhdGljIHZvaWQgcHVibGlzaCh2b2lkICpwLHZvaWQgKnZhLHNpemVfdCBieXRlcyl7c3RydWN0IG1vZGVsICptPXA7YXNzZXJ0KHZhICYmIGJ5dGVzPj0zKjQwOTYgJiYgYnl0ZXM8PTQqNDA5Nik7bS0+cHVibGlzaGVkKys7fQpzdGF0aWMgdm9pZCBpbml0KHN0cnVjdCBtb2RlbCAqbSkgewogICAgbWVtc2V0KG0sMCxzaXplb2YoKm0pKTttLT5yZWdzWzBdPTF1PDwxMDsKICAgIG0tPnJlZ3NbMHgyMC80XT0oMXU8PDMwKXwoMXU8PDI3KXwxNjttLT5yZWdzWzB4MjQvNF09MHg0MDAwMDAwODttLT5yZWdzWzB4MjgvNF09MHgxMTExOwogICAgLyogUm9vdCBzdG9yYWdlIGFuZCBhIHNoYXJlZCBieXBhc3MgYmFuayByZW1haW4gb3duZWQgYnkgdGhlaXIgZHJpdmVycy4gKi8KICAgIG0tPnJlZ3NbMHg4MDAvNF09MHg4MDAwMDA2MDttLT5yZWdzWzB4YzAwLzRdPTE7CiAgICBtLT5yZWdzWygzMisxKSo0MDk2LzRdPTE7bS0+cmVnc1soKDMyKzEpKjQwOTYrMHgyNCkvNF09MXU8PDE2OwogICAgbS0+cmVnc1soMHgxMDAwKzQpLzRdPTB4MWYzMDA7bS0+cmVnc1soMHgxODAwKzQpLzRdPTE7CiAgICBtLT5yZWdzWzB4ODA0LzRdPTB4ODAwMDAwYTM7bS0+cmVnc1sweGMwNC80XT03OwogICAgbS0+cmVnc1soMHgxMDAwKzcqNCkvNF09MHgxMDAwMDttLT5yZWdzWygweDE4MDArNyo0KS80XT0xOwp9CnN0YXRpYyB1aW50NjRfdCBwaHlzaWNhbCh1aW50NjRfdCAqdGFibGVzLHVpbnQ2NF90IHRwYSx1aW50NjRfdCBpb3ZhKSB7CiAgICBzaXplX3QgYXQ9MDtmb3IodW5zaWduZWQgbGV2ZWw9MTtsZXZlbDw0O2xldmVsKyspIHsKICAgICAgICB1aW50NjRfdCBkPXRhYmxlc1thdCsoKGlvdmE+PigzOS05KmxldmVsKSkmNTExKV07YXNzZXJ0KChkJjMpPT0zKTsKICAgICAgICBpZihsZXZlbD09MylyZXR1cm4gZCYweDAwMDBmZmZmZmZmZmYwMDBVTEw7CiAgICAgICAgdWludDY0X3QgcGE9ZCYweDAwMDBmZmZmZmZmZmYwMDBVTEw7YXNzZXJ0KHBhPj10cGEgJiYgcGE8dHBhKzE2Mzg0KTthdD0ocGEtdHBhKS84OwogICAgfWFib3J0KCk7Cn0KaW50IG1haW4odm9pZCkgewogICAgc3RydWN0IG1vZGVsICptPWNhbGxvYygxLHNpemVvZigqbSkpO2Fzc2VydChtKTsKICAgIHN0cnVjdCBzbTg1NTBfZ2VuaV9jbG9ja19pbyBjbG9jaz17bSxyZCx3cixkZWxheX07dWludDMyX3QgaHo9MDsKICAgIGNvbnN0IHVpbnQzMl90IHJhdGVzW109ezExNTIwMCwzMDAwMDAwLDMyMDAwMDAsNDAwMDAwMH0sZnJlcVtdPXs3MzcyODAwLDQ4MDAwMDAwLDUxMjAwMDAwLDY0MDAwMDAwfTsKICAgIGZvcih1bnNpZ25lZCBpPTA7aTw0O2krKykgewogICAgICAgIGluaXQobSk7bS0+cmVnc1soMHgxZTc2MCsweDE0KS80XT0xO20tPnJlZ3NbKDB4MWU3NjArNCkvNF09MHg4MDAwMDAwMDsKICAgICAgICBhc3NlcnQoIXNtODU1MF9nZW5pX3VhcnQxNF9zb3VyY2UoJmNsb2NrLHJhdGVzW2ldLCZoeikgJiYgaHo9PWZyZXFbaV0pOwogICAgICAgIGFzc2VydCghbS0+cmVnc1soMHgxZTc2MCsweDE0KS80XSk7YXNzZXJ0KG0tPnJlZ3NbKDB4MWU3NjArNCkvNF09PTB4ODAwMDI2MDEpOwogICAgICAgIHVpbnQzMl90IG49bS0+cmVnc1soMHgxZTc2MCs4KS80XSsofm0tPnJlZ3NbKDB4MWU3NjArMTIpLzRdJjY1NTM1KTsKICAgICAgICBhc3NlcnQoMzAwMDAwMDAwVUxMKm0tPnJlZ3NbKDB4MWU3NjArOCkvNF0vbj09ZnJlcVtpXSk7CiAgICB9CiAgICB1bnNpZ25lZCBiZWZvcmU9bS0+d3JpdGVzO2Fzc2VydChzbTg1NTBfZ2VuaV91YXJ0MTRfc291cmNlKCZjbG9jaywxMjMsJmh6KT09LUVJTlZBTCAmJiBtLT53cml0ZXM9PWJlZm9yZSk7CiAgICBtLT5jbG9ja19zdHVjaz10cnVlO2Fzc2VydChzbTg1NTBfZ2VuaV91YXJ0MTRfc291cmNlKCZjbG9jaywzMjAwMDAwLCZoeik9PS1FVElNRURPVVQgJiYgbS0+ZGVsYXlzPT0xMDAwKTsKICAgIHVpbnQ2NF90ICp0YWJsZXM9YWxpZ25lZF9hbGxvYyg0MDk2LDE2Mzg0KTthc3NlcnQodGFibGVzKTtzdHJ1Y3Qgc204NTUwX3F1cF9kbWFfaW8gaW89e20scmQsd3IsZGVsYXkscHVibGlzaH07CiAgICBzdHJ1Y3Qgc204NTUwX3F1cF9kbWEgZD17MH07aW5pdChtKTsKICAgIC8qIEEgZGlzYWJsZWQgYmFuayBtYXkgcmV0YWluIFNDVExSIGNvbmZpZ3VyYXRpb24gYml0cyB3aXRoIE0gY2xlYXJlZC4gKi8KICAgIG0tPnJlZ3NbKDMyKzIpKjQwOTYvNF09MHgwMGMwMTAyMDsKICAgIGFzc2VydCghc204NTUwX3F1cF9kbWFfYXR0YWNoKCZpbywmZCwweDQyMywweDEwOTAwMDAwMFVMTCwzMjc2OCwweDEwODAwMDAwMFVMTCx0YWJsZXMsNCkpOwogICAgYXNzZXJ0KGQuYWN0aXZlICYmICFkLnBvaXNvbmVkICYmIGQuYmFuaz09MiAmJiBkLnNsb3Q9PTIgJiYgZC5hc2lkPT0yICYmIG0tPnN0cmVhbV93cml0ZXM9PTEpOwogICAgZm9yKHVuc2lnbmVkIHBhZ2U9MDtwYWdlPDg7cGFnZSsrKWFzc2VydChwaHlzaWNhbCh0YWJsZXMsMHgxMDgwMDAwMDBVTEwsU004NTUwX1FVUF9ETUFfSU9WQStwYWdlKjQwOTYpPT0weDEwOTAwMDAwMFVMTCtwYWdlKjQwOTYpOwogICAgYXNzZXJ0KG0tPnJlZ3NbMHg4MDAvNF09PTB4ODAwMDAwNjAgJiYgbS0+cmVnc1sweGMwMC80XT09MSAmJiBtLT5yZWdzWzB4ODA0LzRdPT0weDgwMDAwMGEzICYmIG0tPnJlZ3NbMHhjMDQvNF09PTcpOwogICAgZD0oc3RydWN0IHNtODU1MF9xdXBfZG1hKXswfTtiZWZvcmU9bS0+d3JpdGVzOwogICAgYXNzZXJ0KHNtODU1MF9xdXBfZG1hX2F0dGFjaCgmaW8sJmQsMHg0MjMsMHgxMDkwMDAwMDBVTEwsMzI3NjgsMHgxMDgwMDAwMDBVTEwsdGFibGVzLDQpPT0tRUJVU1kgJiYgbS0+d3JpdGVzPT1iZWZvcmUpOwogICAgaW5pdChtKTttLT50bGJfc3R1Y2s9dHJ1ZTtkPShzdHJ1Y3Qgc204NTUwX3F1cF9kbWEpezB9OwogICAgYXNzZXJ0KHNtODU1MF9xdXBfZG1hX2F0dGFjaCgmaW8sJmQsMHg0MjMsMHgxMDkwMDAwMDBVTEwsMzI3NjgsMHgxMDgwMDAwMDBVTEwsdGFibGVzLDQpPT0tRVRJTUVET1VUKTsKICAgIGFzc2VydChkLnBvaXNvbmVkICYmICFkLmFjdGl2ZSAmJiAhbS0+c3RyZWFtX3dyaXRlcyAmJiBtLT5kZWxheXM9PTEwMDApOwogICAgaW5pdChtKTttLT5yZWdzWzB4MjAvNF18PTF1PDw4O2Q9KHN0cnVjdCBzbTg1NTBfcXVwX2RtYSl7MH07CiAgICBhc3NlcnQoc204NTUwX3F1cF9kbWFfYXR0YWNoKCZpbywmZCwweDQyMywweDEwOTAwMDAwMFVMTCwzMjc2OCwweDEwODAwMDAwMFVMTCx0YWJsZXMsNCk9PS1FTk9UU1VQICYmICFtLT53cml0ZXMpOwogICAgaW5pdChtKTttLT5zZWxlY3Rpb25fb25seT10cnVlO2Q9KHN0cnVjdCBzbTg1NTBfcXVwX2RtYSl7MH07CiAgICBmb3IodW5zaWduZWQgaT0yO2k8NztpKyspbS0+cmVnc1soMHgxMDAwK2kqNCkvNF09MHgxZjMwMDsKICAgIGFzc2VydChzbTg1NTBfcXVwX2RtYV9hdHRhY2goJmlvLCZkLDB4NDIzLDB4MTA5MDAwMDAwVUxMLDMyNzY4LDB4MTA4MDAwMDAwVUxMLHRhYmxlcyw0KT09LUVOT1NQQyk7CiAgICBhc3NlcnQoZC5leGhhdXN0ZWQ9PTIgJiYgZC5mcmVlX3Nsb3RzPT0xNCAmJiBkLnVudXNlZF9iYW5rcz09NSAmJiBkLnJlamVjdGVkX2NvbmZpZz09NSAmJgogICAgICAgIGQucmVqZWN0ZWRfY2Jhcj09MHgxZjMwMCAmJiAhbS0+d3JpdGVzKTsKICAgIGluaXQobSk7ZD0oc3RydWN0IHNtODU1MF9xdXBfZG1hKXswfTttLT5yZWdzWygzMisyKSo0MDk2LzRdPTB4MDBjMDEwMjE7CiAgICBhc3NlcnQoIXNtODU1MF9xdXBfZG1hX2F0dGFjaCgmaW8sJmQsMHg0MjMsMHgxMDkwMDAwMDBVTEwsMzI3NjgsMHgxMDgwMDAwMDBVTEwsdGFibGVzLDQpICYmIGQuYmFuaz09Myk7CiAgICBmcmVlKHRhYmxlcyk7ZnJlZShtKTsKICAgIHB1dHMoIlBBU1M6IGV4YWN0IFVBUlQgcmF0ZXMsIERGUyBoYW5kb2ZmLCBib3VuZGVkIGNsb2NrL1RMQiB0aW1lb3V0LCBpc29sYXRlZCBRVVAgRE1BIHRhYmxlcywgQVNJRCBhbGxvY2F0aW9uIGFuZCBwcmVzZXJ2ZWQgc3RvcmFnZS90b3VjaCByb3V0ZXMiKTsKfQo=
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+#include "Sm8550GeniUart.h"
+#include "Sm8550QupDma.h"
+#include <assert.h>
+#include <errno.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+struct model {uint32_t regs[0xd0000/4];unsigned writes,delays,published,stream_writes,smr_reads[128];bool clock_stuck,tlb_stuck,selection_only;};
+static uint32_t rd(void *p,uint32_t r) {
+    struct model *m=p;assert(r<sizeof(m->regs));
+    if(m->selection_only) {
+        assert(r<0x20000);
+        if(r>=0x800 && r<0xa00)assert(m->smr_reads[(r-0x800)/4]++==0);
+    }
+    if(r==0x1e760 && !m->clock_stuck)m->regs[r/4]&=~1u;
+    if(m->tlb_stuck && r>0x10000 && (r&0xfff)==0x7f4)return 1;
+    return m->regs[r/4];
+}
+static void wr(void *p,uint32_t r,uint32_t v) {
+    struct model *m=p;assert(r<sizeof(m->regs));m->writes++;
+    if(r>=0x800 && r<0xa00 && (v>>31)){assert(m->published);m->stream_writes++;}
+    m->regs[r/4]=v;
+}
+static void delay(void *p,unsigned us){struct model *m=p;assert(us==1);m->delays++;}
+static void publish(void *p,void *va,size_t bytes){struct model *m=p;assert(va && bytes>=3*4096 && bytes<=4*4096);m->published++;}
+static void init(struct model *m) {
+    memset(m,0,sizeof(*m));m->regs[0]=1u<<10;
+    m->regs[0x20/4]=(1u<<30)|(1u<<27)|16;m->regs[0x24/4]=0x40000008;m->regs[0x28/4]=0x1111;
+    /* Root storage and a shared bypass bank remain owned by their drivers. */
+    m->regs[0x800/4]=0x80000060;m->regs[0xc00/4]=1;
+    m->regs[(32+1)*4096/4]=1;m->regs[((32+1)*4096+0x24)/4]=1u<<16;
+    m->regs[(0x1000+4)/4]=0x1f300;m->regs[(0x1800+4)/4]=1;
+    m->regs[0x804/4]=0x800000a3;m->regs[0xc04/4]=7;
+    m->regs[(0x1000+7*4)/4]=0x10000;m->regs[(0x1800+7*4)/4]=1;
+}
+static uint64_t physical(uint64_t *tables,uint64_t tpa,uint64_t iova) {
+    size_t at=0;for(unsigned level=1;level<4;level++) {
+        uint64_t d=tables[at+((iova>>(39-9*level))&511)];assert((d&3)==3);
+        if(level==3)return d&0x0000fffffffff000ULL;
+        uint64_t pa=d&0x0000fffffffff000ULL;assert(pa>=tpa && pa<tpa+16384);at=(pa-tpa)/8;
+    }abort();
+}
+int main(void) {
+    struct model *m=calloc(1,sizeof(*m));assert(m);
+    struct sm8550_geni_clock_io clock={m,rd,wr,delay};uint32_t hz=0;
+    const uint32_t rates[]={115200,3000000,3200000,4000000},freq[]={7372800,48000000,51200000,64000000};
+    for(unsigned i=0;i<4;i++) {
+        init(m);m->regs[(0x1e760+0x14)/4]=1;m->regs[(0x1e760+4)/4]=0x80000000;
+        assert(!sm8550_geni_uart14_source(&clock,rates[i],&hz) && hz==freq[i]);
+        assert(!m->regs[(0x1e760+0x14)/4]);assert(m->regs[(0x1e760+4)/4]==0x80002601);
+        uint32_t n=m->regs[(0x1e760+8)/4]+(~m->regs[(0x1e760+12)/4]&65535);
+        assert(300000000ULL*m->regs[(0x1e760+8)/4]/n==freq[i]);
+    }
+    unsigned before=m->writes;assert(sm8550_geni_uart14_source(&clock,123,&hz)==-EINVAL && m->writes==before);
+    m->clock_stuck=true;assert(sm8550_geni_uart14_source(&clock,3200000,&hz)==-ETIMEDOUT && m->delays==1000);
+    uint64_t *tables=aligned_alloc(4096,16384);assert(tables);struct sm8550_qup_dma_io io={m,rd,wr,delay,publish};
+    struct sm8550_qup_dma d={0};init(m);
+    /* A disabled bank may retain SCTLR configuration bits with M cleared. */
+    m->regs[(32+2)*4096/4]=0x00c01020;
+    assert(!sm8550_qup_dma_attach(&io,&d,0x423,0x109000000ULL,32768,0x108000000ULL,tables,4));
+    assert(d.active && !d.poisoned && d.bank==2 && d.slot==2 && d.asid==2 && m->stream_writes==1);
+    for(unsigned page=0;page<8;page++)assert(physical(tables,0x108000000ULL,SM8550_QUP_DMA_IOVA+page*4096)==0x109000000ULL+page*4096);
+    assert(m->regs[0x800/4]==0x80000060 && m->regs[0xc00/4]==1 && m->regs[0x804/4]==0x800000a3 && m->regs[0xc04/4]==7);
+    d=(struct sm8550_qup_dma){0};before=m->writes;
+    assert(sm8550_qup_dma_attach(&io,&d,0x423,0x109000000ULL,32768,0x108000000ULL,tables,4)==-EBUSY && m->writes==before);
+    init(m);m->tlb_stuck=true;d=(struct sm8550_qup_dma){0};
+    assert(sm8550_qup_dma_attach(&io,&d,0x423,0x109000000ULL,32768,0x108000000ULL,tables,4)==-ETIMEDOUT);
+    assert(d.poisoned && !d.active && !m->stream_writes && m->delays==1000);
+    init(m);m->regs[0x20/4]|=1u<<8;d=(struct sm8550_qup_dma){0};
+    assert(sm8550_qup_dma_attach(&io,&d,0x423,0x109000000ULL,32768,0x108000000ULL,tables,4)==-ENOTSUP && !m->writes);
+    init(m);m->selection_only=true;d=(struct sm8550_qup_dma){0};
+    for(unsigned i=2;i<7;i++)m->regs[(0x1000+i*4)/4]=0x1f300;
+    assert(sm8550_qup_dma_attach(&io,&d,0x423,0x109000000ULL,32768,0x108000000ULL,tables,4)==-ENOSPC);
+    assert(d.exhausted==2 && d.free_slots==14 && d.unused_banks==5 && d.rejected_config==5 &&
+        d.rejected_cbar==0x1f300 && !m->writes);
+    init(m);d=(struct sm8550_qup_dma){0};m->regs[(32+2)*4096/4]=0x00c01021;
+    assert(!sm8550_qup_dma_attach(&io,&d,0x423,0x109000000ULL,32768,0x108000000ULL,tables,4) && d.bank==3);
+    free(tables);free(m);
+    puts("PASS: exact UART rates, DFS handoff, bounded clock/TLB timeout, isolated QUP DMA tables, ASID allocation and preserved storage/touch routes");
+}

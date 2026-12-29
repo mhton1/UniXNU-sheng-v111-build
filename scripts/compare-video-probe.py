@@ -1,1 +1,60 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJDb21wYXJlIHRoZSBzYW1wbGVkIGRlY29kZXIgcGl4ZWxzIGluIHZpZGVvLXByb2JlIG91dHB1dCB3aXRoIEZGbXBlZy4iIiIKaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBqc29uCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgcmUKaW1wb3J0IHN1YnByb2Nlc3MKaW1wb3J0IHN0cnVjdAoKCmRlZiBtYWluKCk6CiAgICBwYXJzZXIgPSBhcmdwYXJzZS5Bcmd1bWVudFBhcnNlcihkZXNjcmlwdGlvbj1fX2RvY19fKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgnZml4dHVyZScsIHR5cGU9UGF0aCkKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJ2xvZycsIHR5cGU9UGF0aCkKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJy0tc2FtcGxlJywgdHlwZT1pbnQsIGRlZmF1bHQ9MCwgaGVscD0nemVyby1iYXNlZCBmcmFtZSBzYW1wbGUgaW4gYSBtdWx0aS1maXh0dXJlIGxvZycpCiAgICBhcmdzID0gcGFyc2VyLnBhcnNlX2FyZ3MoKQogICAgdGV4dCA9IGFyZ3MubG9nLnJlYWRfdGV4dChlcnJvcnM9J3JlcGxhY2UnKQogICAgZnJhbWVzID0gbGlzdChyZS5maW5kaXRlcihyJ3ZpZGVvLXByb2JlIHBpeGVscyBmb3JtYXQ9MHgoWzAtOWEtZl0rKSBzaXplPVxkK3hcZCsgY29kZWQ9KFxkKyl4KFxkKykgcHRzPShbXGQuXSspJywgdGV4dCkpCiAgICBpZiBub3QgMCA8PSBhcmdzLnNhbXBsZSA8IGxlbihmcmFtZXMpOgogICAgICAgIHBhcnNlci5lcnJvcigndGhlIGxvZyBoYXMgbm8gZGVjb2RlZCBmcmFtZSBzYW1wbGUnKQogICAgZnJhbWUgPSBmcmFtZXNbYXJncy5zYW1wbGVdCiAgICB0ZXh0ID0gdGV4dFtmcmFtZS5lbmQoKTpmcmFtZXNbYXJncy5zYW1wbGUrMV0uc3RhcnQoKSBpZiBhcmdzLnNhbXBsZSsxIDwgbGVuKGZyYW1lcykgZWxzZSBsZW4odGV4dCldCiAgICB3aWR0aCwgaGVpZ2h0LCBwdHMgPSBpbnQoZnJhbWVbMl0pLCBpbnQoZnJhbWVbM10pLCBmbG9hdChmcmFtZVs0XSkKICAgIHRlbiA9IGludChmcmFtZVsxXSwgMTYpIGluICgweDc4MzQzMjMwLCAweDc4NjYzMjMwKQogICAgaWYgbm90IHRlbiBhbmQgaW50KGZyYW1lWzFdLCAxNikgbm90IGluICgweDM0MzIzMDc2LCAweDM0MzIzMDY2KToKICAgICAgICBwYXJzZXIuZXJyb3IoJ3RoZSBzYW1wbGUgbXVzdCB1c2UgOC1iaXQgb3IgMTAtYml0IGJpLXBsYW5hciBZQ2JDcicpCiAgICByYXcgPSBzdWJwcm9jZXNzLnJ1bihbJ2ZmbXBlZycsICctdicsICdlcnJvcicsICctaScsIHN0cihhcmdzLmZpeHR1cmUpLCAnLXNzJywgc3RyKHB0cyksCiAgICAgICAgICAgICAgICAgICAgICAgICAgJy1mcmFtZXM6dicsICcxJywgJy1waXhfZm10JywgJ3AwMTBsZScgaWYgdGVuIGVsc2UgJ252MTInLCAnLWYnLCAncmF3dmlkZW8nLCAnLSddLAogICAgICAgICAgICAgICAgICAgICAgICAgY2hlY2s9VHJ1ZSwgc3Rkb3V0PXN1YnByb2Nlc3MuUElQRSwgdGltZW91dD0zMCkuc3Rkb3V0CiAgICBpZiBsZW4ocmF3KSAhPSB3aWR0aCAqIGhlaWdodCAqIDMgLy8gMiAqICgyIGlmIHRlbiBlbHNlIDEpOgogICAgICAgIHBhcnNlci5lcnJvcigndGhlIHJlZmVyZW5jZSBkaW1lbnNpb25zIGRpZmZlciBmcm9tIHRoZSBkZWNvZGVyIHNhbXBsZScpCiAgICB2YWx1ZXMgPSBbdmFsdWVbMF0gPj4gNiBmb3IgdmFsdWUgaW4gc3RydWN0Lml0ZXJfdW5wYWNrKCc8SCcsIHJhdyldIGlmIHRlbiBlbHNlIHJhdwogICAgZXJyb3JzID0gW1tdLCBbXV0KICAgIGZvciBtYXRjaCBpbiByZS5maW5kaXRlcihyJ3ZpZGVvLXByb2JlIGdyaWQgcGxhbmU9KFxkKykgcm93PShcZCspIHN0ZXA9KFxkKykgaGV4PShbMC05YS1mXSspJywgdGV4dCk6CiAgICAgICAgcGxhbmUsIHJvdyA9IGludChtYXRjaFsxXSksIGludChtYXRjaFsyXSkKICAgICAgICBpZiBwbGFuZSA+IDEgb3Igcm93ID49IGhlaWdodCAvLyAoMiBpZiBwbGFuZSBlbHNlIDEpOgogICAgICAgICAgICBwYXJzZXIuZXJyb3IoJ3RoZSBzYW1wbGVkIHBsYW5lIG9yIHJvdyBpcyBvdXRzaWRlIHRoZSBmcmFtZScpCiAgICAgICAgYXQgPSAod2lkdGggKiBoZWlnaHQgaWYgcGxhbmUgZWxzZSAwKSArIHJvdyAqIHdpZHRoCiAgICAgICAgeF9zdGVwID0gaW50KG1hdGNoWzNdKQogICAgICAgIGV4cGVjdGVkID0gW3ZhbHVlIGZvciB4IGluIHJhbmdlKDAsIHdpZHRoLCB4X3N0ZXApCiAgICAgICAgICAgICAgICAgICAgZm9yIHZhbHVlIGluIHZhbHVlc1thdCt4OmF0K3grKDIgaWYgcGxhbmUgZWxzZSAxKV1dCiAgICAgICAgc3RlcCA9IDQgaWYgdGVuIGVsc2UgMgogICAgICAgIGFjdHVhbCA9IFtpbnQobWF0Y2hbNF1beDp4K3N0ZXBdLCAxNikgZm9yIHggaW4gcmFuZ2UoMCwgbGVuKG1hdGNoWzRdKSwgc3RlcCldCiAgICAgICAgaWYgbGVuKGFjdHVhbCkgIT0gbGVuKGV4cGVjdGVkKToKICAgICAgICAgICAgcGFyc2VyLmVycm9yKCd0aGUgc2FtcGxlZCByb3cgZG9lcyBub3QgY292ZXIgdGhlIGNvZGVkIHdpZHRoJykKICAgICAgICBlcnJvcnNbcGxhbmVdLmV4dGVuZChhYnMoYS1iKSBmb3IgYSwgYiBpbiB6aXAoYWN0dWFsLCBleHBlY3RlZCkpCiAgICByZXN1bHQgPSB7J3B0cyc6IHB0cywgJ3NpemUnOiBbd2lkdGgsIGhlaWdodF0sICdkZXB0aCc6IDEwIGlmIHRlbiBlbHNlIDgsICdwbGFuZXMnOiBbXX0KICAgIGZvciBuYW1lLCB2YWx1ZXMgaW4gemlwKCgnWScsICdVVicpLCBlcnJvcnMpOgogICAgICAgIGlmIG5vdCB2YWx1ZXM6CiAgICAgICAgICAgIHBhcnNlci5lcnJvcignYm90aCBwbGFuZXMgbXVzdCBjb250YWluIHNhbXBsZWQgcGl4ZWxzJykKICAgICAgICByZXN1bHRbJ3BsYW5lcyddLmFwcGVuZCh7J3BsYW5lJzogbmFtZSwgJ3NhbXBsZXMnOiBsZW4odmFsdWVzKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgJ21lYW5fYWJzb2x1dGVfZXJyb3InOiBzdW0odmFsdWVzKS9sZW4odmFsdWVzKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgJ21heGltdW1fYWJzb2x1dGVfZXJyb3InOiBtYXgodmFsdWVzKX0pCiAgICByZXN1bHRbJ3Bhc3NlZCddID0gYWxsKG1heCh2YWx1ZXMpIDw9IDIgZm9yIHZhbHVlcyBpbiBlcnJvcnMpCiAgICBwcmludChqc29uLmR1bXBzKHJlc3VsdCwgaW5kZW50PTIpKQogICAgcmV0dXJuIDAgaWYgcmVzdWx0WydwYXNzZWQnXSBlbHNlIDEKCgppZiBfX25hbWVfXyA9PSAnX19tYWluX18nOgogICAgcmFpc2UgU3lzdGVtRXhpdChtYWluKCkpCg==
+#!/usr/bin/env python3
+"""Compare the sampled decoder pixels in video-probe output with FFmpeg."""
+import argparse
+import json
+from pathlib import Path
+import re
+import subprocess
+import struct
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('fixture', type=Path)
+    parser.add_argument('log', type=Path)
+    parser.add_argument('--sample', type=int, default=0, help='zero-based frame sample in a multi-fixture log')
+    args = parser.parse_args()
+    text = args.log.read_text(errors='replace')
+    frames = list(re.finditer(r'video-probe pixels format=0x([0-9a-f]+) size=\d+x\d+ coded=(\d+)x(\d+) pts=([\d.]+)', text))
+    if not 0 <= args.sample < len(frames):
+        parser.error('the log has no decoded frame sample')
+    frame = frames[args.sample]
+    text = text[frame.end():frames[args.sample+1].start() if args.sample+1 < len(frames) else len(text)]
+    width, height, pts = int(frame[2]), int(frame[3]), float(frame[4])
+    ten = int(frame[1], 16) in (0x78343230, 0x78663230)
+    if not ten and int(frame[1], 16) not in (0x34323076, 0x34323066):
+        parser.error('the sample must use 8-bit or 10-bit bi-planar YCbCr')
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', str(args.fixture), '-ss', str(pts),
+                          '-frames:v', '1', '-pix_fmt', 'p010le' if ten else 'nv12', '-f', 'rawvideo', '-'],
+                         check=True, stdout=subprocess.PIPE, timeout=30).stdout
+    if len(raw) != width * height * 3 // 2 * (2 if ten else 1):
+        parser.error('the reference dimensions differ from the decoder sample')
+    values = [value[0] >> 6 for value in struct.iter_unpack('<H', raw)] if ten else raw
+    errors = [[], []]
+    for match in re.finditer(r'video-probe grid plane=(\d+) row=(\d+) step=(\d+) hex=([0-9a-f]+)', text):
+        plane, row = int(match[1]), int(match[2])
+        if plane > 1 or row >= height // (2 if plane else 1):
+            parser.error('the sampled plane or row is outside the frame')
+        at = (width * height if plane else 0) + row * width
+        x_step = int(match[3])
+        expected = [value for x in range(0, width, x_step)
+                    for value in values[at+x:at+x+(2 if plane else 1)]]
+        step = 4 if ten else 2
+        actual = [int(match[4][x:x+step], 16) for x in range(0, len(match[4]), step)]
+        if len(actual) != len(expected):
+            parser.error('the sampled row does not cover the coded width')
+        errors[plane].extend(abs(a-b) for a, b in zip(actual, expected))
+    result = {'pts': pts, 'size': [width, height], 'depth': 10 if ten else 8, 'planes': []}
+    for name, values in zip(('Y', 'UV'), errors):
+        if not values:
+            parser.error('both planes must contain sampled pixels')
+        result['planes'].append({'plane': name, 'samples': len(values),
+                                 'mean_absolute_error': sum(values)/len(values),
+                                 'maximum_absolute_error': max(values)})
+    result['passed'] = all(max(values) <= 2 for values in errors)
+    print(json.dumps(result, indent=2))
+    return 0 if result['passed'] else 1
+
+
+if __name__ == '__main__':
+    raise SystemExit(main())

@@ -1,1 +1,2 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKI2luY2x1ZGUgIk1vY2tIaWQuaCIK
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+#include "MockHid.h"

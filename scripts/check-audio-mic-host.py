@@ -1,1 +1,24 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJIb3N0IEFTYW4vVUJTYW4gdGVzdHMgZm9yIGhhbC9TaGVuZ0F1ZGlvTWljLmggKHBhY2thZ2UvdGVzdHMvYXVkaW9fbWljX2hvc3QuYykuIiIiCmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCBzeXMKaW1wb3J0IHRlbXBmaWxlCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdClBBQ0tBR0UgPSBST09UIC8gJ2tpdHMvc2hlbmcnIGlmIChST09UIC8gJ2tpdHMvc2hlbmcnKS5pc19kaXIoKSBlbHNlIFJPT1QgLyAncGFja2FnZScKCndpdGggdGVtcGZpbGUuVGVtcG9yYXJ5RGlyZWN0b3J5KCkgYXMgdG1wOgogICAgZXhlID0gUGF0aCh0bXApIC8gJ2F1ZGlvLW1pYy1ob3N0JwogICAgYnVpbGQgPSBzdWJwcm9jZXNzLnJ1bihbJ2NjJywgJy1zdGQ9YzExJywgJy1XYWxsJywgJy1XZXh0cmEnLCAnLVdlcnJvcicsICctTzEnLCAnLWcnLCAnLWZzYW5pdGl6ZT1hZGRyZXNzLHVuZGVmaW5lZCcsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAnLUknLCBzdHIoUEFDS0FHRSksIHN0cihQQUNLQUdFIC8gJ3Rlc3RzL2F1ZGlvX21pY19ob3N0LmMnKSwgJy1sbScsICctbycsIHN0cihleGUpXSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgdGV4dD1UcnVlKQogICAgaWYgYnVpbGQucmV0dXJuY29kZSAhPSAwOgogICAgICAgIHN5cy5zdGRlcnIud3JpdGUoYnVpbGQuc3RkZXJyKQogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoJ0ZBSUw6IGF1ZGlvIG1pYyBob3N0IHRlc3RzIChidWlsZCknKQogICAgcmVzdWx0ID0gc3VicHJvY2Vzcy5ydW4oW3N0cihleGUpXSwgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgdGV4dD1UcnVlKQpzeXMuc3RkZXJyLndyaXRlKHJlc3VsdC5zdGRlcnIpCmlmIHJlc3VsdC5yZXR1cm5jb2RlICE9IDA6CiAgICByYWlzZSBTeXN0ZW1FeGl0KCdGQUlMOiBhdWRpbyBtaWMgaG9zdCB0ZXN0cycpCnByaW50KHJlc3VsdC5zdGRvdXQuc3RyaXAoKSkKcHJpbnQoJ1BBU1M6IGF1ZGlvIG1pYyBob3N0IHRlc3RzJykK
+#!/usr/bin/env python3
+"""Host ASan/UBSan tests for hal/ShengAudioMic.h (package/tests/audio_mic_host.c)."""
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+PACKAGE = ROOT / 'kits/sheng' if (ROOT / 'kits/sheng').is_dir() else ROOT / 'package'
+
+with tempfile.TemporaryDirectory() as tmp:
+    exe = Path(tmp) / 'audio-mic-host'
+    build = subprocess.run(['cc', '-std=c11', '-Wall', '-Wextra', '-Werror', '-O1', '-g', '-fsanitize=address,undefined',
+                            '-I', str(PACKAGE), str(PACKAGE / 'tests/audio_mic_host.c'), '-lm', '-o', str(exe)],
+                           capture_output=True, text=True)
+    if build.returncode != 0:
+        sys.stderr.write(build.stderr)
+        raise SystemExit('FAIL: audio mic host tests (build)')
+    result = subprocess.run([str(exe)], capture_output=True, text=True)
+sys.stderr.write(result.stderr)
+if result.returncode != 0:
+    raise SystemExit('FAIL: audio mic host tests')
+print(result.stdout.strip())
+print('PASS: audio mic host tests')

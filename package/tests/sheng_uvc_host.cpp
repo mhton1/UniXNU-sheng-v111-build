@@ -1,1 +1,142 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKI2luY2x1ZGUgPGFzc2VydC5oPgojaW5jbHVkZSA8c3RkaW50Lmg+CiNpbmNsdWRlIDxzdGRpby5oPgojaW5jbHVkZSA8c3RyaW5nLmg+CiNpbmNsdWRlIDx2ZWN0b3I+CgojaW5jbHVkZSAiLi4vU2hlbmdVdmNQcm90by5oIgoKdXNpbmcgbmFtZXNwYWNlIHNoZW5nX3V2YzsKCmludCBtYWluKCkKewogICAgLy8gMS4gVmFsaWRhdGUgZGV2aWNlIGRlc2NyaXB0b3JzIGFuZCBWSUQvUElEIHBhdGNoaW5nLgogICAgdWludDhfdCBkZXZSZWFyWzE4XXt9LCBkZXZGcm9udFsxOF17fTsKICAgIGFzc2VydChidWlsZERldmljZURlc2Moa0NhbVJlYXIsIGRldlJlYXIpID09IDE4dSk7CiAgICBhc3NlcnQoYnVpbGREZXZpY2VEZXNjKGtDYW1Gcm9udCwgZGV2RnJvbnQpID09IDE4dSk7CiAgICBhc3NlcnQoZGV2UmVhclswXSA9PSAxOCAmJiBkZXZSZWFyWzFdID09IDB4MDEpOwogICAgYXNzZXJ0KHVpbnQxNl90KGRldlJlYXJbOF0gfCAoZGV2UmVhcls5XSA8PCA4KSkgPT0ga1VzYlZlbmRvcklkKTsKICAgIGFzc2VydCh1aW50MTZfdChkZXZSZWFyWzEwXSB8IChkZXZSZWFyWzExXSA8PCA4KSkgPT0ga1VzYlByb2R1Y3RSZWFyKTsKICAgIGFzc2VydCh1aW50MTZfdChkZXZGcm9udFsxMF0gfCAoZGV2RnJvbnRbMTFdIDw8IDgpKSA9PSBrVXNiUHJvZHVjdEZyb250KTsKCiAgICAvLyAyLiBXYWxrIGV2ZXJ5IHN1Yi1kZXNjcmlwdG9yIGluIGtDb25maWdEZXNjIGFuZCB2ZXJpZnkgZXhhY3QgbGVuZ3RocyAmIFVWQyAxLjEgdG90YWxzLgogICAgY29uc3QgdWludDE2X3QgY2ZnVG90YWwgPSB1aW50MTZfdChrQ29uZmlnRGVzY1syXSB8IChrQ29uZmlnRGVzY1szXSA8PCA4KSk7CiAgICBhc3NlcnQoY2ZnVG90YWwgPT0gc2l6ZW9mKGtDb25maWdEZXNjKSk7CiAgICBhc3NlcnQoY2ZnVG90YWwgPT0gMTgydSk7CgogICAgc2l6ZV90IG9mZiA9IDA7CiAgICBib29sIHNhd0lhZCA9IGZhbHNlLCBzYXdWY0hkciA9IGZhbHNlLCBzYXdWc0hkciA9IGZhbHNlLCBzYXdZdXkyID0gZmFsc2UsIHNhd0ZyYW1lID0gZmFsc2U7CiAgICBib29sIHNhd0J1bGtFcCA9IGZhbHNlLCBzYXdJbnRyRXAgPSBmYWxzZSwgc2F3Q29sb3IgPSBmYWxzZTsKICAgIHdoaWxlIChvZmYgPCBzaXplb2Yoa0NvbmZpZ0Rlc2MpKSB7CiAgICAgICAgY29uc3QgdWludDhfdCBiTGVuID0ga0NvbmZpZ0Rlc2Nbb2ZmXTsKICAgICAgICBjb25zdCB1aW50OF90IGJUeXBlID0ga0NvbmZpZ0Rlc2Nbb2ZmICsgMV07CiAgICAgICAgYXNzZXJ0KGJMZW4gPj0gMiAmJiBvZmYgKyBiTGVuIDw9IHNpemVvZihrQ29uZmlnRGVzYykpOwogICAgICAgIGlmIChiVHlwZSA9PSAweDBCKSB7CiAgICAgICAgICAgIHNhd0lhZCA9IHRydWU7CiAgICAgICAgICAgIGFzc2VydChrQ29uZmlnRGVzY1tvZmYgKyAyXSA9PSAwICYmIGtDb25maWdEZXNjW29mZiArIDNdID09IDIpOwogICAgICAgICAgICBhc3NlcnQoa0NvbmZpZ0Rlc2Nbb2ZmICsgNF0gPT0gMHgwRSAmJiBrQ29uZmlnRGVzY1tvZmYgKyA1XSA9PSAweDAzKTsKICAgICAgICB9IGVsc2UgaWYgKGJUeXBlID09IDB4MjQgJiYga0NvbmZpZ0Rlc2Nbb2ZmICsgMl0gPT0gMHgwMSAmJiBiTGVuID09IDEzKSB7CiAgICAgICAgICAgIHNhd1ZjSGRyID0gdHJ1ZTsKICAgICAgICAgICAgY29uc3QgdWludDE2X3QgdmNUb3RhbCA9IHVpbnQxNl90KGtDb25maWdEZXNjW29mZiArIDVdIHwgKGtDb25maWdEZXNjW29mZiArIDZdIDw8IDgpKTsKICAgICAgICAgICAgYXNzZXJ0KHZjVG90YWwgPT0gMTN1ICsgMTh1ICsgMTF1ICsgOXUpOwogICAgICAgICAgICB1aW50MzJfdCBjbGsgPSAwOwogICAgICAgICAgICBtZW1jcHkoJmNsaywga0NvbmZpZ0Rlc2MgKyBvZmYgKyA3LCA0KTsKICAgICAgICAgICAgYXNzZXJ0KGNsayA9PSBrQ2xvY2tIeik7CiAgICAgICAgfSBlbHNlIGlmIChiVHlwZSA9PSAweDI0ICYmIGtDb25maWdEZXNjW29mZiArIDJdID09IDB4MDEgJiYgYkxlbiA9PSAxNCkgewogICAgICAgICAgICBzYXdWc0hkciA9IHRydWU7CiAgICAgICAgICAgIGNvbnN0IHVpbnQxNl90IHZzVG90YWwgPSB1aW50MTZfdChrQ29uZmlnRGVzY1tvZmYgKyA0XSB8IChrQ29uZmlnRGVzY1tvZmYgKyA1XSA8PCA4KSk7CiAgICAgICAgICAgIGFzc2VydCh2c1RvdGFsID09IDE0dSArIDI3dSArIDMwdSArIDZ1KTsKICAgICAgICAgICAgYXNzZXJ0KGtDb25maWdEZXNjW29mZiArIDZdID09IDB4ODF1KTsKICAgICAgICB9IGVsc2UgaWYgKGJUeXBlID09IDB4MjQgJiYga0NvbmZpZ0Rlc2Nbb2ZmICsgMl0gPT0gMHgwNCkgewogICAgICAgICAgICBzYXdZdXkyID0gdHJ1ZTsKICAgICAgICAgICAgYXNzZXJ0KGJMZW4gPT0gMjcpOwogICAgICAgICAgICBjb25zdCB1aW50OF90IHl1eTJHdWlkWzE2XSA9IHsKICAgICAgICAgICAgICAgIDB4NTksIDB4NTUsIDB4NTksIDB4MzIsIDB4MDAsIDB4MDAsIDB4MTAsIDB4MDAsCiAgICAgICAgICAgICAgICAweDgwLCAweDAwLCAweDAwLCAweEFBLCAweDAwLCAweDM4LCAweDlCLCAweDcxLAogICAgICAgICAgICB9OwogICAgICAgICAgICBhc3NlcnQobWVtY21wKGtDb25maWdEZXNjICsgb2ZmICsgNSwgeXV5Mkd1aWQsIDE2KSA9PSAwKTsKICAgICAgICAgICAgYXNzZXJ0KGtDb25maWdEZXNjW29mZiArIDIxXSA9PSAxNik7CiAgICAgICAgfSBlbHNlIGlmIChiVHlwZSA9PSAweDI0ICYmIGtDb25maWdEZXNjW29mZiArIDJdID09IDB4MDUgJiYgYkxlbiA9PSAzMCkgewogICAgICAgICAgICBzYXdGcmFtZSA9IHRydWU7CiAgICAgICAgICAgIGNvbnN0IHVpbnQxNl90IHcgPSB1aW50MTZfdChrQ29uZmlnRGVzY1tvZmYgKyA1XSB8IChrQ29uZmlnRGVzY1tvZmYgKyA2XSA8PCA4KSk7CiAgICAgICAgICAgIGNvbnN0IHVpbnQxNl90IGggPSB1aW50MTZfdChrQ29uZmlnRGVzY1tvZmYgKyA3XSB8IChrQ29uZmlnRGVzY1tvZmYgKyA4XSA8PCA4KSk7CiAgICAgICAgICAgIHVpbnQzMl90IG1heEZiID0gMCwgZGVmSW50ID0gMCwgbWluQnIgPSAwOwogICAgICAgICAgICBtZW1jcHkoJm1pbkJyLCBrQ29uZmlnRGVzYyArIG9mZiArIDksIDQpOwogICAgICAgICAgICBtZW1jcHkoJm1heEZiLCBrQ29uZmlnRGVzYyArIG9mZiArIDE3LCA0KTsKICAgICAgICAgICAgbWVtY3B5KCZkZWZJbnQsIGtDb25maWdEZXNjICsgb2ZmICsgMjEsIDQpOwogICAgICAgICAgICBhc3NlcnQodyA9PSBrRnJhbWVXaWR0aCAmJiBoID09IGtGcmFtZUhlaWdodCk7CiAgICAgICAgICAgIGFzc2VydChtYXhGYiA9PSBrRnJhbWVCeXRlcyk7CiAgICAgICAgICAgIGFzc2VydChtaW5CciA9PSBrRnJhbWVXaWR0aCAqIGtGcmFtZUhlaWdodCAqIDE2dSAqIDMwdSk7CiAgICAgICAgICAgIGFzc2VydChkZWZJbnQgPT0ga0ZyYW1lSW50ZXJ2YWwxMDApOwogICAgICAgIH0gZWxzZSBpZiAoYlR5cGUgPT0gMHgyNCAmJiBrQ29uZmlnRGVzY1tvZmYgKyAyXSA9PSAweDBEKSB7CiAgICAgICAgICAgIHNhd0NvbG9yID0gdHJ1ZTsKICAgICAgICAgICAgYXNzZXJ0KGJMZW4gPT0gNiAmJiBrQ29uZmlnRGVzY1tvZmYgKyAzXSA9PSAxICYmIGtDb25maWdEZXNjW29mZiArIDRdID09IDEgJiYga0NvbmZpZ0Rlc2Nbb2ZmICsgNV0gPT0gMSk7CiAgICAgICAgfSBlbHNlIGlmIChiVHlwZSA9PSAweDA1ICYmIGtDb25maWdEZXNjW29mZiArIDJdID09IDB4ODEpIHsKICAgICAgICAgICAgc2F3QnVsa0VwID0gdHJ1ZTsKICAgICAgICAgICAgYXNzZXJ0KChrQ29uZmlnRGVzY1tvZmYgKyAzXSAmIDB4MDN1KSA9PSAweDAydSk7CiAgICAgICAgfSBlbHNlIGlmIChiVHlwZSA9PSAweDA1ICYmIGtDb25maWdEZXNjW29mZiArIDJdID09IDB4ODIpIHsKICAgICAgICAgICAgc2F3SW50ckVwID0gdHJ1ZTsKICAgICAgICAgICAgYXNzZXJ0KChrQ29uZmlnRGVzY1tvZmYgKyAzXSAmIDB4MDN1KSA9PSAweDAzdSk7CiAgICAgICAgfQogICAgICAgIG9mZiArPSBiTGVuOwogICAgfQogICAgYXNzZXJ0KG9mZiA9PSBzaXplb2Yoa0NvbmZpZ0Rlc2MpKTsKICAgIGFzc2VydChzYXdJYWQgJiYgc2F3VmNIZHIgJiYgc2F3VnNIZHIgJiYgc2F3WXV5MiAmJiBzYXdGcmFtZSAmJiBzYXdDb2xvciAmJiBzYXdCdWxrRXAgJiYgc2F3SW50ckVwKTsKCiAgICAvLyAzLiBWYWxpZGF0ZSBVVEYtMTZMRSBzdHJpbmcgZGVzY3JpcHRvcnMuCiAgICB1aW50OF90IHN0clsyNTZde307CiAgICBhc3NlcnQoYnVpbGRTdHJpbmdEZXNjKDAsIGtDYW1SZWFyLCBzdHIsIHNpemVvZihzdHIpKSA9PSA0dSk7CiAgICBhc3NlcnQoc3RyWzJdID09IDB4MDkgJiYgc3RyWzNdID09IDB4MDQpOwogICAgY29uc3QgdWludDMyX3QgbUxlbiA9IGJ1aWxkU3RyaW5nRGVzYygxLCBrQ2FtUmVhciwgc3RyLCBzaXplb2Yoc3RyKSk7CiAgICBhc3NlcnQobUxlbiA9PSAydSArIDZ1ICogMnUgJiYgc3RyWzJdID09ICdYJyAmJiBzdHJbM10gPT0gMCk7CiAgICBhc3NlcnQoYnVpbGRTdHJpbmdEZXNjKDIsIGtDYW1SZWFyLCBzdHIsIHNpemVvZihzdHIpKSA+IDJ1KTsKICAgIGFzc2VydChidWlsZFN0cmluZ0Rlc2MoMiwga0NhbUZyb250LCBzdHIsIHNpemVvZihzdHIpKSA+IDJ1KTsKICAgIGFzc2VydChidWlsZFN0cmluZ0Rlc2MoMywga0NhbVJlYXIsIHN0ciwgc2l6ZW9mKHN0cikpID4gMnUpOwogICAgYXNzZXJ0KGJ1aWxkU3RyaW5nRGVzYygzLCBrQ2FtRnJvbnQsIHN0ciwgc2l6ZW9mKHN0cikpID4gMnUpOwogICAgYXNzZXJ0KGJ1aWxkU3RyaW5nRGVzYyg0LCBrQ2FtUmVhciwgc3RyLCBzaXplb2Yoc3RyKSkgPT0gMHUpOwogICAgLy8gQ2xhbXBlZCBvdXRwdXQgYnVmZmVyIHNhZmV0eS4KICAgIGFzc2VydChidWlsZFN0cmluZ0Rlc2MoMiwga0NhbVJlYXIsIHN0ciwgNnUpID09IDZ1KTsKCiAgICAvLyA0LiBWYWxpZGF0ZSBQcm9iZS9Db21taXQgZGVmYXVsdHMuCiAgICBjb25zdCBVdmNQcm9iZUNvbW1pdCBwYyA9IGRlZmF1bHRQcm9iZUNvbW1pdCgpOwogICAgYXNzZXJ0KHNpemVvZihwYykgPT0gMzR1KTsKICAgIGFzc2VydChwYy5iRm9ybWF0SW5kZXggPT0gMXUgJiYgcGMuYkZyYW1lSW5kZXggPT0gMXUpOwogICAgYXNzZXJ0KHBjLmR3TWF4VmlkZW9GcmFtZVNpemUgPT0ga0ZyYW1lQnl0ZXMpOwogICAgYXNzZXJ0KHBjLmR3TWF4UGF5bG9hZFRyYW5zZmVyU2l6ZSA9PSBrTWF4UGF5bG9hZEJ5dGVzKTsKICAgIGFzc2VydChwYy5kd0ZyYW1lSW50ZXJ2YWwgPT0ga0ZyYW1lSW50ZXJ2YWwxMDApOwogICAgYXNzZXJ0KHBjLmR3Q2xvY2tGcmVxdWVuY3kgPT0ga0Nsb2NrSHopOwogICAgYXNzZXJ0KHBjLmJtRnJhbWluZ0luZm8gPT0gMHgwM3UpOwoKICAgIC8vIDUuIFNpbXVsYXRlIGZ1bGwgMTI4MHg3MjAgWVVZMiBmcmFtZSBwYWNrZXRpemF0aW9uIGFjcm9zcyA2NCBLaUIgQnVsay1JTiB0cmFuc2ZlcnMuCiAgICBzdGQ6OnZlY3Rvcjx1aW50OF90PiBzcmMoa0ZyYW1lQnl0ZXMpOwogICAgZm9yIChzaXplX3QgaSA9IDA7IGkgPCBzcmMuc2l6ZSgpOyArK2kpIHNyY1tpXSA9IHN0YXRpY19jYXN0PHVpbnQ4X3Q+KChpICogMTMxdSArIDE3dSkgJiAweGZmdSk7CiAgICBzdGQ6OnZlY3Rvcjx1aW50OF90PiBkc3Q7CiAgICBkc3QucmVzZXJ2ZShrRnJhbWVCeXRlcyk7CgogICAgdWludDMyX3QgZnJhbWVPZmYgPSAwLCBjaHVua3MgPSAwLCBlb2ZDb3VudCA9IDA7CiAgICB3aGlsZSAoZnJhbWVPZmYgPCBrRnJhbWVCeXRlcykgewogICAgICAgIGJvb2wgaXNFb2YgPSBmYWxzZTsKICAgICAgICBjb25zdCB1aW50MzJfdCBwYXlsb2FkID0gY29tcHV0ZUNodW5rU2l6ZShmcmFtZU9mZiwga01heFBheWxvYWRCeXRlcywgJmlzRW9mKTsKICAgICAgICBhc3NlcnQocGF5bG9hZCA+IDB1ICYmIHBheWxvYWQgPD0ga01heFBheWxvYWRCeXRlcyAtIGtIZWFkZXJCeXRlcyk7CiAgICAgICAgdWludDhfdCBoZHJbMTJde307CiAgICAgICAgYnVpbGRQYXlsb2FkSGVhZGVyKGhkciwgMXUsIGlzRW9mLCAweDEyMzQ1Njc4dSwgMHgwM0FCdSk7CiAgICAgICAgYXNzZXJ0KGhkclswXSA9PSAxMnUpOwogICAgICAgIGFzc2VydCgoaGRyWzFdICYgMHg4RHUpID09IDB4OER1KTsgLy8gRU9IIHwgUFRTIHwgU0NSIHwgRklECiAgICAgICAgYXNzZXJ0KCgoaGRyWzFdICYgMHgwMnUpICE9IDApID09IGlzRW9mKTsKICAgICAgICBpZiAoaXNFb2YpIGVvZkNvdW50Kys7CiAgICAgICAgZHN0Lmluc2VydChkc3QuZW5kKCksIHNyYy5iZWdpbigpICsgZnJhbWVPZmYsIHNyYy5iZWdpbigpICsgZnJhbWVPZmYgKyBwYXlsb2FkKTsKICAgICAgICBmcmFtZU9mZiArPSBwYXlsb2FkOwogICAgICAgIGNodW5rcysrOwogICAgfQogICAgYXNzZXJ0KGNodW5rcyA9PSAyOXUpOwogICAgYXNzZXJ0KGVvZkNvdW50ID09IDF1KTsKICAgIGFzc2VydChkc3QgPT0gc3JjKTsKCiAgICAvLyBFZGdlIGNhc2U6IHRpbnkgcmVxdWVzdCBidWZmZXIgKDwgMTIgYnl0ZXMpIHlpZWxkcyAwIHBheWxvYWQgYW5kIG5vIHVuZGVyZmxvdy4KICAgIGJvb2wgdGlueUVvZiA9IHRydWU7CiAgICBhc3NlcnQoY29tcHV0ZUNodW5rU2l6ZSgwdSwgOHUsICZ0aW55RW9mKSA9PSAwdSAmJiAhdGlueUVvZik7CgogICAgcHJpbnRmKCJQQVNTIHNoZW5nX3V2Y19ob3N0XG4iKTsKICAgIHJldHVybiAwOwp9Cg==
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+#include <assert.h>
+#include <stdint.h>
+#include <stdio.h>
+#include <string.h>
+#include <vector>
+
+#include "../ShengUvcProto.h"
+
+using namespace sheng_uvc;
+
+int main()
+{
+    // 1. Validate device descriptors and VID/PID patching.
+    uint8_t devRear[18]{}, devFront[18]{};
+    assert(buildDeviceDesc(kCamRear, devRear) == 18u);
+    assert(buildDeviceDesc(kCamFront, devFront) == 18u);
+    assert(devRear[0] == 18 && devRear[1] == 0x01);
+    assert(uint16_t(devRear[8] | (devRear[9] << 8)) == kUsbVendorId);
+    assert(uint16_t(devRear[10] | (devRear[11] << 8)) == kUsbProductRear);
+    assert(uint16_t(devFront[10] | (devFront[11] << 8)) == kUsbProductFront);
+
+    // 2. Walk every sub-descriptor in kConfigDesc and verify exact lengths & UVC 1.1 totals.
+    const uint16_t cfgTotal = uint16_t(kConfigDesc[2] | (kConfigDesc[3] << 8));
+    assert(cfgTotal == sizeof(kConfigDesc));
+    assert(cfgTotal == 182u);
+
+    size_t off = 0;
+    bool sawIad = false, sawVcHdr = false, sawVsHdr = false, sawYuy2 = false, sawFrame = false;
+    bool sawBulkEp = false, sawIntrEp = false, sawColor = false;
+    while (off < sizeof(kConfigDesc)) {
+        const uint8_t bLen = kConfigDesc[off];
+        const uint8_t bType = kConfigDesc[off + 1];
+        assert(bLen >= 2 && off + bLen <= sizeof(kConfigDesc));
+        if (bType == 0x0B) {
+            sawIad = true;
+            assert(kConfigDesc[off + 2] == 0 && kConfigDesc[off + 3] == 2);
+            assert(kConfigDesc[off + 4] == 0x0E && kConfigDesc[off + 5] == 0x03);
+        } else if (bType == 0x24 && kConfigDesc[off + 2] == 0x01 && bLen == 13) {
+            sawVcHdr = true;
+            const uint16_t vcTotal = uint16_t(kConfigDesc[off + 5] | (kConfigDesc[off + 6] << 8));
+            assert(vcTotal == 13u + 18u + 11u + 9u);
+            uint32_t clk = 0;
+            memcpy(&clk, kConfigDesc + off + 7, 4);
+            assert(clk == kClockHz);
+        } else if (bType == 0x24 && kConfigDesc[off + 2] == 0x01 && bLen == 14) {
+            sawVsHdr = true;
+            const uint16_t vsTotal = uint16_t(kConfigDesc[off + 4] | (kConfigDesc[off + 5] << 8));
+            assert(vsTotal == 14u + 27u + 30u + 6u);
+            assert(kConfigDesc[off + 6] == 0x81u);
+        } else if (bType == 0x24 && kConfigDesc[off + 2] == 0x04) {
+            sawYuy2 = true;
+            assert(bLen == 27);
+            const uint8_t yuy2Guid[16] = {
+                0x59, 0x55, 0x59, 0x32, 0x00, 0x00, 0x10, 0x00,
+                0x80, 0x00, 0x00, 0xAA, 0x00, 0x38, 0x9B, 0x71,
+            };
+            assert(memcmp(kConfigDesc + off + 5, yuy2Guid, 16) == 0);
+            assert(kConfigDesc[off + 21] == 16);
+        } else if (bType == 0x24 && kConfigDesc[off + 2] == 0x05 && bLen == 30) {
+            sawFrame = true;
+            const uint16_t w = uint16_t(kConfigDesc[off + 5] | (kConfigDesc[off + 6] << 8));
+            const uint16_t h = uint16_t(kConfigDesc[off + 7] | (kConfigDesc[off + 8] << 8));
+            uint32_t maxFb = 0, defInt = 0, minBr = 0;
+            memcpy(&minBr, kConfigDesc + off + 9, 4);
+            memcpy(&maxFb, kConfigDesc + off + 17, 4);
+            memcpy(&defInt, kConfigDesc + off + 21, 4);
+            assert(w == kFrameWidth && h == kFrameHeight);
+            assert(maxFb == kFrameBytes);
+            assert(minBr == kFrameWidth * kFrameHeight * 16u * 30u);
+            assert(defInt == kFrameInterval100);
+        } else if (bType == 0x24 && kConfigDesc[off + 2] == 0x0D) {
+            sawColor = true;
+            assert(bLen == 6 && kConfigDesc[off + 3] == 1 && kConfigDesc[off + 4] == 1 && kConfigDesc[off + 5] == 1);
+        } else if (bType == 0x05 && kConfigDesc[off + 2] == 0x81) {
+            sawBulkEp = true;
+            assert((kConfigDesc[off + 3] & 0x03u) == 0x02u);
+        } else if (bType == 0x05 && kConfigDesc[off + 2] == 0x82) {
+            sawIntrEp = true;
+            assert((kConfigDesc[off + 3] & 0x03u) == 0x03u);
+        }
+        off += bLen;
+    }
+    assert(off == sizeof(kConfigDesc));
+    assert(sawIad && sawVcHdr && sawVsHdr && sawYuy2 && sawFrame && sawColor && sawBulkEp && sawIntrEp);
+
+    // 3. Validate UTF-16LE string descriptors.
+    uint8_t str[256]{};
+    assert(buildStringDesc(0, kCamRear, str, sizeof(str)) == 4u);
+    assert(str[2] == 0x09 && str[3] == 0x04);
+    const uint32_t mLen = buildStringDesc(1, kCamRear, str, sizeof(str));
+    assert(mLen == 2u + 6u * 2u && str[2] == 'X' && str[3] == 0);
+    assert(buildStringDesc(2, kCamRear, str, sizeof(str)) > 2u);
+    assert(buildStringDesc(2, kCamFront, str, sizeof(str)) > 2u);
+    assert(buildStringDesc(3, kCamRear, str, sizeof(str)) > 2u);
+    assert(buildStringDesc(3, kCamFront, str, sizeof(str)) > 2u);
+    assert(buildStringDesc(4, kCamRear, str, sizeof(str)) == 0u);
+    // Clamped output buffer safety.
+    assert(buildStringDesc(2, kCamRear, str, 6u) == 6u);
+
+    // 4. Validate Probe/Commit defaults.
+    const UvcProbeCommit pc = defaultProbeCommit();
+    assert(sizeof(pc) == 34u);
+    assert(pc.bFormatIndex == 1u && pc.bFrameIndex == 1u);
+    assert(pc.dwMaxVideoFrameSize == kFrameBytes);
+    assert(pc.dwMaxPayloadTransferSize == kMaxPayloadBytes);
+    assert(pc.dwFrameInterval == kFrameInterval100);
+    assert(pc.dwClockFrequency == kClockHz);
+    assert(pc.bmFramingInfo == 0x03u);
+
+    // 5. Simulate full 1280x720 YUY2 frame packetization across 64 KiB Bulk-IN transfers.
+    std::vector<uint8_t> src(kFrameBytes);
+    for (size_t i = 0; i < src.size(); ++i) src[i] = static_cast<uint8_t>((i * 131u + 17u) & 0xffu);
+    std::vector<uint8_t> dst;
+    dst.reserve(kFrameBytes);
+
+    uint32_t frameOff = 0, chunks = 0, eofCount = 0;
+    while (frameOff < kFrameBytes) {
+        bool isEof = false;
+        const uint32_t payload = computeChunkSize(frameOff, kMaxPayloadBytes, &isEof);
+        assert(payload > 0u && payload <= kMaxPayloadBytes - kHeaderBytes);
+        uint8_t hdr[12]{};
+        buildPayloadHeader(hdr, 1u, isEof, 0x12345678u, 0x03ABu);
+        assert(hdr[0] == 12u);
+        assert((hdr[1] & 0x8Du) == 0x8Du); // EOH | PTS | SCR | FID
+        assert(((hdr[1] & 0x02u) != 0) == isEof);
+        if (isEof) eofCount++;
+        dst.insert(dst.end(), src.begin() + frameOff, src.begin() + frameOff + payload);
+        frameOff += payload;
+        chunks++;
+    }
+    assert(chunks == 29u);
+    assert(eofCount == 1u);
+    assert(dst == src);
+
+    // Edge case: tiny request buffer (< 12 bytes) yields 0 payload and no underflow.
+    bool tinyEof = true;
+    assert(computeChunkSize(0u, 8u, &tinyEof) == 0u && !tinyEof);
+
+    printf("PASS sheng_uvc_host\n");
+    return 0;
+}

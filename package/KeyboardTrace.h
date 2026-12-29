@@ -1,1 +1,44 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gVGhlIGtleWJvYXJkIGNvbnRyb2xsZXIncyBsYXN0IGZyYW1lcywgZm9yIHRoZSBsb2cgbGluZSBLZXlib2FyZFByb2JlLmNwcCB3cml0ZXMgd2hlbiB0aGUgY29udHJvbGxlciByZXBvcnRzIHRoZSBjb3ZlciBkZXRhY2hlZCBvcgovLyBhdHRhY2hlZC4gVGhlIFdOODAzMCByZWxheXMgdGhlIGNvdmVyJ3Mga2V5Ym9hcmQsIHRvdWNocGFkIGFuZCBhY2NlbGVyb21ldGVyIGZyYW1lcyBvdmVyIEkyQzsgd2hldGhlciB0aG9zZSB3ZXJlIHN0aWxsIGFycml2aW5nIGp1c3QKLy8gYmVmb3JlIGEgZGV0YWNoIChhbmQgdGhlIGNvbnRyb2xsZXIncyBvd24gSTJDIGhlYWx0aCBhdCB0aGF0IG1vbWVudCkgc2VwYXJhdGVzIGEgbGluayB0byB0aGUgY292ZXIgdGhhdCBkcm9wcGVkIGZyb20gYSBjb250cm9sbGVyCi8vIHRoYXQgc3RvcHBlZC4gS2luZHMgcHJpbnQgYXMgb25lIGxldHRlciBlYWNoLCBvbGRlc3QgZmlyc3Q6IC0gaW52YWxpZCwgayBrZXlib2FyZCwgYyBjb25zdW1lciwgdCB0b3VjaHBhZCwgYSBhdHRhY2gsIHggYWNjZWxlcm9tZXRlciwKLy8gdSBhdXRoZW50aWNhdGlvbiwgbyBvdGhlci4gQWdlcyBhcmUgbWlsbGlzZWNvbmRzIGJlZm9yZSB0aGUgc3VtbWFyeSAodGhlIGNvdW50IG1heSB3cmFwKS4gSG9zdC10ZXN0ZWQgYnkgdGVzdHMva2V5Ym9hcmRfdHJhY2VfaG9zdC5jLgojaWZuZGVmIFNIRU5HX0tFWUJPQVJEX1RSQUNFX0gKI2RlZmluZSBTSEVOR19LRVlCT0FSRF9UUkFDRV9ICiNpbmNsdWRlIDxzdGRpbnQuaD4KCiNkZWZpbmUgS0JfVFJBQ0VfRlJBTUVTIDE2dQojZGVmaW5lIEtCX1RSQUNFX05FVkVSIDB4ZmZmZmZmZmZ1CmVudW0ga2JfdHJhY2Vfa2luZCB7S2JUcmFjZUludmFsaWQsIEtiVHJhY2VLZXlib2FyZCwgS2JUcmFjZUNvbnN1bWVyLCBLYlRyYWNlVG91Y2hwYWQsIEtiVHJhY2VBdHRhY2gsIEtiVHJhY2VBY2NlbCwgS2JUcmFjZUF1dGgsIEtiVHJhY2VPdGhlcn07CnN0cnVjdCBrYl90cmFjZSB7dWludDMyX3QgYXRbS0JfVFJBQ0VfRlJBTUVTXTsgdWludDhfdCBraW5kW0tCX1RSQUNFX0ZSQU1FU107IHVpbnQzMl90IHB1c2hlZDt9OwovLyBjb3VudDogZnJhbWVzIGhlbGQ7IHNpbmNlXyo6IG1zIHNpbmNlIHRoZSBuZXdlc3QgZnJhbWUsIGlucHV0IGZyYW1lIChrZXlib2FyZCwgY29uc3VtZXIsIHRvdWNocGFkKSwgYWNjZWxlcm9tZXRlciBmcmFtZSBoZWxkLCBvcgovLyBLQl9UUkFDRV9ORVZFUjsga2luZHM6IHRoZWlyIGxldHRlcnMsIG9sZGVzdCBmaXJzdC4Kc3RydWN0IGtiX3RyYWNlX3N1bW1hcnkge3VpbnQzMl90IGNvdW50LCBzaW5jZV9hbnksIHNpbmNlX2lucHV0LCBzaW5jZV9hY2NlbDsgY2hhciBraW5kc1tLQl9UUkFDRV9GUkFNRVMgKyAxXTt9OwoKc3RhdGljIGlubGluZSB2b2lkIGtiX3RyYWNlX3B1c2goc3RydWN0IGtiX3RyYWNlICp0LCB1aW50MzJfdCBub3dfbXMsIGVudW0ga2JfdHJhY2Vfa2luZCBraW5kKQp7CiAgICBjb25zdCB1aW50MzJfdCBzbG90ID0gdC0+cHVzaGVkICUgS0JfVFJBQ0VfRlJBTUVTOwogICAgdC0+YXRbc2xvdF0gPSBub3dfbXM7CiAgICB0LT5raW5kW3Nsb3RdID0gKHVpbnQ4X3Qpa2luZDsKICAgICsrdC0+cHVzaGVkOwp9CgpzdGF0aWMgaW5saW5lIHZvaWQga2JfdHJhY2Vfc3VtbWFyaXplKGNvbnN0IHN0cnVjdCBrYl90cmFjZSAqdCwgdWludDMyX3Qgbm93X21zLCBzdHJ1Y3Qga2JfdHJhY2Vfc3VtbWFyeSAqcykKewogICAgc3RhdGljIGNvbnN0IGNoYXIgbGV0dGVyc1tdID0gIi1rY3RheHVvIjsKICAgIHMtPmNvdW50ID0gdC0+cHVzaGVkIDwgS0JfVFJBQ0VfRlJBTUVTID8gdC0+cHVzaGVkIDogS0JfVFJBQ0VfRlJBTUVTOwogICAgcy0+c2luY2VfYW55ID0gcy0+c2luY2VfaW5wdXQgPSBzLT5zaW5jZV9hY2NlbCA9IEtCX1RSQUNFX05FVkVSOwogICAgZm9yICh1aW50MzJfdCBpID0gMDsgaSA8IHMtPmNvdW50OyArK2kpIHsKICAgICAgICBjb25zdCB1aW50MzJfdCBzbG90ID0gKHQtPnB1c2hlZCAtIHMtPmNvdW50ICsgaSkgJSBLQl9UUkFDRV9GUkFNRVM7CiAgICAgICAgY29uc3QgdWludDhfdCBraW5kID0gdC0+a2luZFtzbG90XTsKICAgICAgICBjb25zdCB1aW50MzJfdCBhZ2UgPSBub3dfbXMgLSB0LT5hdFtzbG90XTsKICAgICAgICBzLT5raW5kc1tpXSA9IGtpbmQgPCBzaXplb2YgbGV0dGVycyAtIDEgPyBsZXR0ZXJzW2tpbmRdIDogJz8nOwogICAgICAgIHMtPnNpbmNlX2FueSA9IGFnZTsKICAgICAgICBpZiAoa2luZCA9PSBLYlRyYWNlS2V5Ym9hcmQgfHwga2luZCA9PSBLYlRyYWNlQ29uc3VtZXIgfHwga2luZCA9PSBLYlRyYWNlVG91Y2hwYWQpIHMtPnNpbmNlX2lucHV0ID0gYWdlOwogICAgICAgIGlmIChraW5kID09IEtiVHJhY2VBY2NlbCkgcy0+c2luY2VfYWNjZWwgPSBhZ2U7CiAgICB9CiAgICBzLT5raW5kc1tzLT5jb3VudF0gPSAwOwp9CgojZW5kaWYK
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// The keyboard controller's last frames, for the log line KeyboardProbe.cpp writes when the controller reports the cover detached or
+// attached. The WN8030 relays the cover's keyboard, touchpad and accelerometer frames over I2C; whether those were still arriving just
+// before a detach (and the controller's own I2C health at that moment) separates a link to the cover that dropped from a controller
+// that stopped. Kinds print as one letter each, oldest first: - invalid, k keyboard, c consumer, t touchpad, a attach, x accelerometer,
+// u authentication, o other. Ages are milliseconds before the summary (the count may wrap). Host-tested by tests/keyboard_trace_host.c.
+#ifndef SHENG_KEYBOARD_TRACE_H
+#define SHENG_KEYBOARD_TRACE_H
+#include <stdint.h>
+
+#define KB_TRACE_FRAMES 16u
+#define KB_TRACE_NEVER 0xffffffffu
+enum kb_trace_kind {KbTraceInvalid, KbTraceKeyboard, KbTraceConsumer, KbTraceTouchpad, KbTraceAttach, KbTraceAccel, KbTraceAuth, KbTraceOther};
+struct kb_trace {uint32_t at[KB_TRACE_FRAMES]; uint8_t kind[KB_TRACE_FRAMES]; uint32_t pushed;};
+// count: frames held; since_*: ms since the newest frame, input frame (keyboard, consumer, touchpad), accelerometer frame held, or
+// KB_TRACE_NEVER; kinds: their letters, oldest first.
+struct kb_trace_summary {uint32_t count, since_any, since_input, since_accel; char kinds[KB_TRACE_FRAMES + 1];};
+
+static inline void kb_trace_push(struct kb_trace *t, uint32_t now_ms, enum kb_trace_kind kind)
+{
+    const uint32_t slot = t->pushed % KB_TRACE_FRAMES;
+    t->at[slot] = now_ms;
+    t->kind[slot] = (uint8_t)kind;
+    ++t->pushed;
+}
+
+static inline void kb_trace_summarize(const struct kb_trace *t, uint32_t now_ms, struct kb_trace_summary *s)
+{
+    static const char letters[] = "-kctaxuo";
+    s->count = t->pushed < KB_TRACE_FRAMES ? t->pushed : KB_TRACE_FRAMES;
+    s->since_any = s->since_input = s->since_accel = KB_TRACE_NEVER;
+    for (uint32_t i = 0; i < s->count; ++i) {
+        const uint32_t slot = (t->pushed - s->count + i) % KB_TRACE_FRAMES;
+        const uint8_t kind = t->kind[slot];
+        const uint32_t age = now_ms - t->at[slot];
+        s->kinds[i] = kind < sizeof letters - 1 ? letters[kind] : '?';
+        s->since_any = age;
+        if (kind == KbTraceKeyboard || kind == KbTraceConsumer || kind == KbTraceTouchpad) s->since_input = age;
+        if (kind == KbTraceAccel) s->since_accel = age;
+    }
+    s->kinds[s->count] = 0;
+}
+
+#endif

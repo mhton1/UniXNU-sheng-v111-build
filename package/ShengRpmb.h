@@ -1,1 +1,30 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gUlBNQiBsaXN0ZW5lciAoMHgyMDAwKSBjb21tYW5kIGRpc3BhdGNoZXIuIFRoZSBzZWN1cmUgd29ybGQgYXNrcyB0aGUgbm9ybWFsIHdvcmxkLCB0aHJvdWdoIGEgc2hhcmVkIGJ1ZmZlciwgdG8gcmVhZCBhbmQgd3JpdGUgdGhlIFVGUwovLyBSUE1CIHBhcnRpdGlvbiBmb3IgaXQuIFB1cmUgQyBzaGFyZWQgYnkgdGhlIGhvc3QgdGVzdHMgYW5kIHRoZSBrZXJuZWw7IHN0b3JhZ2UgaXMgaW5qZWN0ZWQuCiNpZm5kZWYgU0hFTkdfUlBNQl9ICiNkZWZpbmUgU0hFTkdfUlBNQl9ICgojaW5jbHVkZSA8c3RkZGVmLmg+CiNpbmNsdWRlIDxzdGRpbnQuaD4KCiNkZWZpbmUgU0hFTkdfUlBNQl9MSVNURU5FUiAweDIwMDB1CiNkZWZpbmUgU0hFTkdfUlBNQl9CVUZfTEVOIDIwMDQwdSAgICAgICAgICAvKiBUWl9NQVhfQlVGX0xFTiAqLwojZGVmaW5lIFNIRU5HX1JQTUJfRlJBTUUgNTEydQoKc3RydWN0IHNoZW5nX3JwbWJfc3RvcmFnZSB7CiAgICB2b2lkICpjdHg7CiAgICAvKiBUaGUgUlBNQiBzaXplIGFuZCBmcmFtZXMgcGVyIGNvbW1hbmQ7IGFza2VkIGZvciBJTklUIGFuZCBhZ2FpbiBmb3IgZXZlcnkgUkVBRCBhbmQgV1JJVEUuIDAgb3IgYW4gZXJyb3IuICovCiAgICBpbnQgKCppbmZvKSh2b2lkICpjdHgsIHVpbnQzMl90ICpzZWN0b3JzNTEyLCB1aW50MzJfdCAqcmVsX3dyX2NvdW50KTsKICAgIC8qIHRvX2RldmljZSAxOiBTRUNVUklUWSBQUk9UT0NPTCBPVVQgb2YgZnJhbWVzKjUxMiBieXRlcyBmcm9tIGJ1ZjsgMDogU0VDVVJJVFkgUFJPVE9DT0wgSU4gaW50byBidWYuIDAgb3IgYW4gZXJyb3IuIFdpdGgKICAgICAqIHRvX2RldmljZSAxIGl0IG11c3Qgb25seSByZWFkIGJ1ZiwgbmV2ZXIgd3JpdGUgaXQ6IHRoZSBXUklURSdzIFJFQURfUkVTVUxUX1JFRyBmcmFtZSBpcyBhIHN0YXRpYyBjb25zdCBwYXNzZWQgdGhyb3VnaCBhIGNhc3QuICovCiAgICBpbnQgKCp0cmFuc2Zlcikodm9pZCAqY3R4LCBpbnQgdG9fZGV2aWNlLCB2b2lkICpidWYsIHVpbnQzMl90IGZyYW1lcyk7Cn07CgpzdHJ1Y3Qgc2hlbmdfcnBtYl9zdGF0cyB7dWludDMyX3QgaW5pdHMsIHJlYWRzLCB3cml0ZXMsIHBhcnRpdGlvbnMsIGVycm9ycywgbGFzdF9jbWQ7IGludDMyX3QgbGFzdF9zdGF0dXM7fTsKCi8qIE9uZSBsaXN0ZW5lciByZXF1ZXN0IGF0IGJ1ZlswLi5sZW4pIChyZXF1ZXN0IGFuZCByZXNwb25zZSBpbiBwbGFjZSkuIFJldHVybnMgMCAoYSByZXNwb25zZSB3YXMgd3JpdHRlbikgb3IgLTEgKHVua25vd24gY29tbWFuZCwKICogYnVmZmVyIHRvbyBzbWFsbCk7IHRoZSByZXNwb25zZSBzdGF0dXMgY2FycmllcyBzdG9yYWdlIGVycm9ycy4gTm90IHJlLWVudHJhbnQ6IGEgbXVsdGktYmF0Y2ggUkVBRCBrZWVwcyBpdHMgcmVxdWVzdCBmcmFtZXMgaW4gYQogKiBmaWxlLXNjb3BlIGNhY2hlLCBzbyBvbmx5IG9uZSB0aHJlYWQgKHRoZSBkZXZhdXRoIHRocmVhZCkgbWF5IGNhbGwgaXQuICovCmludCBzaGVuZ19ycG1iX2Rpc3BhdGNoKGNvbnN0IHN0cnVjdCBzaGVuZ19ycG1iX3N0b3JhZ2UgKnN0LCB1aW50OF90ICpidWYsIHVpbnQzMl90IGxlbiwgc3RydWN0IHNoZW5nX3JwbWJfc3RhdHMgKnN0YXRzKTsKCiNlbmRpZgo=
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// RPMB listener (0x2000) command dispatcher. The secure world asks the normal world, through a shared buffer, to read and write the UFS
+// RPMB partition for it. Pure C shared by the host tests and the kernel; storage is injected.
+#ifndef SHENG_RPMB_H
+#define SHENG_RPMB_H
+
+#include <stddef.h>
+#include <stdint.h>
+
+#define SHENG_RPMB_LISTENER 0x2000u
+#define SHENG_RPMB_BUF_LEN 20040u          /* TZ_MAX_BUF_LEN */
+#define SHENG_RPMB_FRAME 512u
+
+struct sheng_rpmb_storage {
+    void *ctx;
+    /* The RPMB size and frames per command; asked for INIT and again for every READ and WRITE. 0 or an error. */
+    int (*info)(void *ctx, uint32_t *sectors512, uint32_t *rel_wr_count);
+    /* to_device 1: SECURITY PROTOCOL OUT of frames*512 bytes from buf; 0: SECURITY PROTOCOL IN into buf. 0 or an error. With
+     * to_device 1 it must only read buf, never write it: the WRITE's READ_RESULT_REG frame is a static const passed through a cast. */
+    int (*transfer)(void *ctx, int to_device, void *buf, uint32_t frames);
+};
+
+struct sheng_rpmb_stats {uint32_t inits, reads, writes, partitions, errors, last_cmd; int32_t last_status;};
+
+/* One listener request at buf[0..len) (request and response in place). Returns 0 (a response was written) or -1 (unknown command,
+ * buffer too small); the response status carries storage errors. Not re-entrant: a multi-batch READ keeps its request frames in a
+ * file-scope cache, so only one thread (the devauth thread) may call it. */
+int sheng_rpmb_dispatch(const struct sheng_rpmb_storage *st, uint8_t *buf, uint32_t len, struct sheng_rpmb_stats *stats);
+
+#endif

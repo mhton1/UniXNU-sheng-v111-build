@@ -1,1 +1,23 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJIb3N0IHRlc3RzIG9mIGtlcm4udW5peG51X3dpZmlfbG9nJ3MgdGV4dCAocGFja2FnZS90ZXN0cy93aWZpX2xvZ19leHBvcnRfaG9zdC5jLCBwYWNrYWdlL1dpZmlMb2dFeHBvcnQuaCkuIiIiCmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCBzeXMKaW1wb3J0IHRlbXBmaWxlCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdClBBQ0tBR0UgPSBST09UIC8gJ2tpdHMvc2hlbmcnIGlmIChST09UIC8gJ2tpdHMvc2hlbmcnKS5pc19kaXIoKSBlbHNlIFJPT1QgLyAncGFja2FnZScKCndpdGggdGVtcGZpbGUuVGVtcG9yYXJ5RGlyZWN0b3J5KCkgYXMgdG1wOgogICAgZXhlID0gUGF0aCh0bXApIC8gJ3dpZmktbG9nLWV4cG9ydC1ob3N0JwogICAgYnVpbGQgPSBzdWJwcm9jZXNzLnJ1bihbJ2NjJywgJy1zdGQ9YzExJywgJy1XYWxsJywgJy1XZXh0cmEnLCAnLVdlcnJvcicsICctTzEnLCAnLWcnLCAnLWZzYW5pdGl6ZT1hZGRyZXNzLHVuZGVmaW5lZCcsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdHIoUEFDS0FHRSAvICd0ZXN0cy93aWZpX2xvZ19leHBvcnRfaG9zdC5jJyksICctbycsIHN0cihleGUpXSwgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgdGV4dD1UcnVlKQogICAgaWYgYnVpbGQucmV0dXJuY29kZSAhPSAwOgogICAgICAgIHN5cy5zdGRlcnIud3JpdGUoYnVpbGQuc3RkZXJyKQogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoJ0ZBSUw6IHdpZmkgbG9nIGV4cG9ydCBob3N0IHRlc3RzIChidWlsZCknKQogICAgcmVzdWx0ID0gc3VicHJvY2Vzcy5ydW4oW3N0cihleGUpXSwgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgdGV4dD1UcnVlKQpzeXMuc3RkZXJyLndyaXRlKHJlc3VsdC5zdGRlcnIpCmlmIHJlc3VsdC5yZXR1cm5jb2RlICE9IDA6CiAgICByYWlzZSBTeXN0ZW1FeGl0KCdGQUlMOiB3aWZpIGxvZyBleHBvcnQgaG9zdCB0ZXN0cycpCnByaW50KHJlc3VsdC5zdGRvdXQuc3RyaXAoKSkKcHJpbnQoJ1BBU1M6IHdpZmkgbG9nIGV4cG9ydCBob3N0IHRlc3RzJykK
+#!/usr/bin/env python3
+"""Host tests of kern.unixnu_wifi_log's text (package/tests/wifi_log_export_host.c, package/WifiLogExport.h)."""
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+PACKAGE = ROOT / 'kits/sheng' if (ROOT / 'kits/sheng').is_dir() else ROOT / 'package'
+
+with tempfile.TemporaryDirectory() as tmp:
+    exe = Path(tmp) / 'wifi-log-export-host'
+    build = subprocess.run(['cc', '-std=c11', '-Wall', '-Wextra', '-Werror', '-O1', '-g', '-fsanitize=address,undefined',
+                            str(PACKAGE / 'tests/wifi_log_export_host.c'), '-o', str(exe)], capture_output=True, text=True)
+    if build.returncode != 0:
+        sys.stderr.write(build.stderr)
+        raise SystemExit('FAIL: wifi log export host tests (build)')
+    result = subprocess.run([str(exe)], capture_output=True, text=True)
+sys.stderr.write(result.stderr)
+if result.returncode != 0:
+    raise SystemExit('FAIL: wifi log export host tests')
+print(result.stdout.strip())
+print('PASS: wifi log export host tests')

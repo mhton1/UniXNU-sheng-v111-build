@@ -1,1 +1,103 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJMaW51eCBVRlMgYmFzZWxpbmUgb24gc2hlbmcsIHVuYXR0ZW5kZWQuIFdpdGggdGhlIHRhYmxldCBpbiBmYXN0Ym9vdDogYnVpbGQgcGFja2FnZS9saW51eC1sb2cvdWZzYmVuY2guYyAoYWFyY2g2NCwgc3RhdGljLCBubyBsaWJjKQp3aGVuIG5lZWRlZCwgYm9vdCB0aGUgbG9nIHJlYWRlciAobWFpbmxpbmUga2VybmVsLCByZWFkIG9ubHkpLCBwdXNoIHVmc2JlbmNoIG92ZXIgaXRzIFVTQiBzZXJpYWwgc2hlbGwsIHJ1biBpdCBvbiB0aGUgZmxhc2hlZCByb290IGltYWdlCnJlZ2lvbiBvZiB1c2VyZGF0YSwgY29sbGVjdCB0aGUga2VybmVsJ3MgVUZTIGxpbmsgYW5kIHF1ZXVlIGZhY3RzLCB0aGVuIHNlbmQgdGhlIHRhYmxldCBiYWNrIHRvIGZhc3Rib290IHdpdGggL2Jpbi9yZWJvb3RibC4gTm90aGluZyBpcwptb3VudGVkIG9yIHdyaXR0ZW4gb24gVUZTLiB1ZnMtYmVuY2g9MSBydW5zIHRoZSBzYW1lIHRlc3RzIG9uIHRoZSBzYW1lIExCQXMgdW5kZXIgWE5VOyBzY3JpcHRzL2NvbXBhcmUtdWZzYmVuY2gucHkgY29tcGFyZXMgdGhlbS4KCnVzYWdlOiBsaW51eC11ZnNiZW5jaC5weSAtLXJlYWRlciBzaGVuZy1saW51eC1sb2cuaW1nIC0tb3V0IERJUiBbLS1zZXJpYWwgU0VSSUFMXSBbLS1zZWNvbmRzIDNdCk91dHB1dDogRElSL2JlbmNoLnR4dCAob25lIGxpbmUgcGVyIHRlc3QpLCBESVIve2tlcm5lbCx1ZnMscXVldWUsZG1lc2d9LnR4dCBhbmQgRElSL3J1bi50eHQuIiIiCmltcG9ydCBhcmdwYXJzZSwgYmFzZTY0LCBoYXNobGliLCBpbXBvcnRsaWIudXRpbCwgc2h1dGlsLCBzdWJwcm9jZXNzLCB0ZW1wZmlsZSwgdGltZQpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKClJPT1QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpTT1VSQ0UgPSBST09UIC8gJ3BhY2thZ2UvbGludXgtbG9nL3Vmc2JlbmNoLmMnCkZJUlNULCBSRUdJT04gPSAxIDw8IDIwLCAxNDMwNCA8PCAyMCAgICMgaW5zaWRlIHRoZSBmbGFzaGVkIHJvb3QgaW1hZ2UgKG91dC8uLi4vdXNlcmRhdGEvdXNlcmRhdGEtcm9vdC5qc29uIGltYWdlX2J5dGVzKQoKc3BlYyA9IGltcG9ydGxpYi51dGlsLnNwZWNfZnJvbV9maWxlX2xvY2F0aW9uKCdyZWFkX3NoZW5nX2xvZycsIFJPT1QgLyAnc2NyaXB0cy9yZWFkLXNoZW5nLWxvZy5weScpCnJzbCA9IGltcG9ydGxpYi51dGlsLm1vZHVsZV9mcm9tX3NwZWMoc3BlYykKc3BlYy5sb2FkZXIuZXhlY19tb2R1bGUocnNsKQoKCmRlZiBidWlsZChvdXQpOgogICAgYmluYXJ5ID0gb3V0IC8gJ3Vmc2JlbmNoJwogICAgY2xhbmcsIGxsZCA9IHNodXRpbC53aGljaCgnY2xhbmcnKSwgc2h1dGlsLndoaWNoKCdsZC5sbGQnKQogICAgaWYgbm90IGNsYW5nIG9yIG5vdCBsbGQ6CiAgICAgICAgcmFpc2UgU3lzdGVtRXhpdCgnY2xhbmcgYW5kIGxkLmxsZCBhcmUgcmVxdWlyZWQgdG8gYnVpbGQgdWZzYmVuY2gnKQogICAgd2l0aCB0ZW1wZmlsZS5UZW1wb3JhcnlEaXJlY3RvcnkoKSBhcyB0bXA6CiAgICAgICAgb2JqID0gUGF0aCh0bXApIC8gJ3Vmc2JlbmNoLm8nCiAgICAgICAgc3VicHJvY2Vzcy5ydW4oW2NsYW5nLCAnLS10YXJnZXQ9YWFyY2g2NC1saW51eC1nbnUnLCAnLWZmcmVlc3RhbmRpbmcnLCAnLW5vc3RkbGliJywgJy1zdGF0aWMnLCAnLU8yJywgJy1mbm8tc3RhY2stcHJvdGVjdG9yJywKICAgICAgICAgICAgICAgICAgICAgICAgJy1mbm8tcGljJywgJy1XYWxsJywgJy1XZXh0cmEnLCAnLVdlcnJvcicsICctYycsIHN0cihTT1VSQ0UpLCAnLW8nLCBzdHIob2JqKV0sIGNoZWNrPVRydWUpCiAgICAgICAgc3VicHJvY2Vzcy5ydW4oW2xsZCwgJy1zdGF0aWMnLCAnLWUnLCAnX3N0YXJ0Jywgc3RyKG9iaiksICctbycsIHN0cihiaW5hcnkpXSwgY2hlY2s9VHJ1ZSkKICAgIHJldHVybiBiaW5hcnkucmVhZF9ieXRlcygpCgoKZGVmIG1haW4oKToKICAgIGFwID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoZGVzY3JpcHRpb249X19kb2NfXywgZm9ybWF0dGVyX2NsYXNzPWFyZ3BhcnNlLlJhd0Rlc2NyaXB0aW9uSGVscEZvcm1hdHRlcikKICAgIGFwLmFkZF9hcmd1bWVudCgnLS1yZWFkZXInLCB0eXBlPVBhdGgsIHJlcXVpcmVkPVRydWUpCiAgICBhcC5hZGRfYXJndW1lbnQoJy0tb3V0JywgdHlwZT1QYXRoLCByZXF1aXJlZD1UcnVlKQogICAgYXAuYWRkX2FyZ3VtZW50KCctLXNlcmlhbCcsIGRlZmF1bHQ9J2I3MTQ5MTdjJykKICAgIGFwLmFkZF9hcmd1bWVudCgnLS1zZWNvbmRzJywgdHlwZT1pbnQsIGRlZmF1bHQ9MykKICAgIGEgPSBhcC5wYXJzZV9hcmdzKCkKICAgIGEub3V0Lm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKICAgIGxvZyA9IChhLm91dCAvICdydW4udHh0Jykub3BlbigndycpCgogICAgZGVmIHNheSh0ZXh0KToKICAgICAgICBsaW5lID0gZid7dGltZS5zdHJmdGltZSgiJUg6JU06JVMiKX0ge3RleHR9JwogICAgICAgIHByaW50KGxpbmUpCiAgICAgICAgbG9nLndyaXRlKGxpbmUgKyAnXG4nKQogICAgICAgIGxvZy5mbHVzaCgpCgogICAgZGVmIHByZXNlbnQoKToKICAgICAgICByZXR1cm4gYS5zZXJpYWwgaW4gc3VicHJvY2Vzcy5ydW4oWydmYXN0Ym9vdCcsICdkZXZpY2VzJ10sIGNhcHR1cmVfb3V0cHV0PVRydWUsIHRleHQ9VHJ1ZSkuc3Rkb3V0CgogICAgYmluYXJ5ID0gYnVpbGQoYS5vdXQpCiAgICBpZiBub3QgcHJlc2VudCgpOgogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoJ3RhYmxldCBub3QgaW4gZmFzdGJvb3QnKQogICAgc3VicHJvY2Vzcy5ydW4oWydmYXN0Ym9vdCcsICctcycsIGEuc2VyaWFsLCAnYm9vdCcsIHN0cihhLnJlYWRlcildLCBjaGVjaz1UcnVlKQogICAgc2F5KCdyZWFkZXIgYm9vdGVkJykKICAgIHBvcnQgPSByc2wuUG9ydChyc2wuZmluZF9wb3J0KDE4MCkpCiAgICB0aW1lLnNsZWVwKDQpCiAgICBwb3J0LnNlbmQoJ1xuJykKICAgIHRpbWUuc2xlZXAoMC41KQogICAgcG9ydC5zZW5kKCdzdHR5IC1lY2hvIDI+L2Rldi9udWxsOyBlY2hvIFIkKCg0MCsyKSlSXG4nKQogICAgcG9ydC5yZWFkX3VudGlsKGInUjQyUicsIDYwKQoKICAgIGRlZiBydW4oY29tbWFuZCwgdGltZW91dD0xMjApOgogICAgICAgIHBvcnQuc2VuZCgnZWNobyBAQEIkKCg0MCsyKSlAQDsgJyArIGNvbW1hbmQgKyAnOyBlY2hvIEBARSQoKDQwKzIpKUBAXG4nKQogICAgICAgIGRhdGEgPSBwb3J0LnJlYWRfdW50aWwoYidAQEU0MkBAJywgdGltZW91dCkKICAgICAgICByZXR1cm4gZGF0YVtkYXRhLnJpbmRleChiJ0BAQjQyQEAnKSArIDc6ZGF0YS5yaW5kZXgoYidAQEU0MkBAJyldLnN0cmlwKCkuZGVjb2RlKGVycm9ycz0ncmVwbGFjZScpCgogICAgdGV4dCA9IGJhc2U2NC5iNjRlbmNvZGUoYmluYXJ5KS5kZWNvZGUoKQogICAgcnVuKCdybSAtZiAvcnVuL2IuYjY0JykKICAgIGZvciBpIGluIHJhbmdlKDAsIGxlbih0ZXh0KSwgOTAwKTogICAjIHNob3J0IGxpbmVzOiB0aGUgdHR5J3MgY2Fub25pY2FsIGxpbmUgbGltaXQKICAgICAgICBydW4oZiJlY2hvICd7dGV4dFtpOmkgKyA5MDBdfScgPj4gL3J1bi9iLmI2NCIsIDMwKQogICAgZ290ID0gcnVuKCdiYXNlNjQgLWQgL3J1bi9iLmI2NCA+IC9ydW4vdWZzYmVuY2ggJiYgY2htb2QgNzU1IC9ydW4vdWZzYmVuY2ggJiYgbWQ1c3VtIC9ydW4vdWZzYmVuY2gnKQogICAgaWYgaGFzaGxpYi5tZDUoYmluYXJ5KS5oZXhkaWdlc3QoKSBub3QgaW4gZ290OgogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoZidwdXNoIGZhaWxlZDoge2dvdH0nKQogICAgcGFydCA9IHJ1bigiZm9yIHUgaW4gL3N5cy9jbGFzcy9ibG9jay8qL3VldmVudDsgZG8gZ3JlcCAtcSAnXlBBUlROQU1FPXVzZXJkYXRhJCcgJHUgJiYgYmFzZW5hbWUgJChkaXJuYW1lICR1KTsgZG9uZSIpCiAgICBkaXNrID0gcnVuKGYnYmFzZW5hbWUgJChyZWFkbGluayAtZiAvc3lzL2NsYXNzL2Jsb2NrL3twYXJ0fS8uLiknKQogICAgc2F5KGYndXNlcmRhdGE9L2Rldi97cGFydH0gZGlzaz17ZGlza30nKQogICAgZmFjdHMgPSB7CiAgICAgICAgJ2tlcm5lbCc6ICd1bmFtZSAtYScsCiAgICAgICAgJ3Vmcyc6ICdmb3IgZCBpbiAvc3lzL2J1cy9wbGF0Zm9ybS9kZXZpY2VzLyp1ZnNoYyo7IGRvIGVjaG8gJGQ7IGZvciBmIGluICRkL3Bvd2VyX2luZm8vKiAkZC9kZXZpY2VfZGVzY3JpcHRvci9zcGVjaWZpY2F0aW9uX3ZlcnNpb24gJwogICAgICAgICAgICAgICAnJGQvZGV2aWNlX2Rlc2NyaXB0b3IvcXVldWVfZGVwdGggJGQvYXV0b19oaWJlcm44ICRkL3diX29uICRkL2Nsa3NjYWxlX2VuYWJsZTsgZG8gWyAtZSAkZiBdICYmIGVjaG8gIiRmPSQoY2F0ICRmIDI+JjEpIjsgZG9uZTsgZG9uZScsCiAgICAgICAgJ3F1ZXVlJzogZidmb3IgZiBpbiBucl9yZXF1ZXN0cyBzY2hlZHVsZXIgbWF4X3NlY3RvcnNfa2IgbnJfaHdfcXVldWVzOyBkbyBlY2hvICIkZj0kKGNhdCAvc3lzL2Jsb2NrL3tkaXNrfS9xdWV1ZS8kZiAyPi9kZXYvbnVsbCkiOyBkb25lJywKICAgICAgICAnZG1lc2cnOiAiZG1lc2cgfCBncmVwIC1pRSAndWZzfG1jcXxnZWFyJyB8IHRhaWwgLTQwIiwKICAgIH0KICAgIGZvciBuYW1lLCBjb21tYW5kIGluIGZhY3RzLml0ZW1zKCk6CiAgICAgICAgKGEub3V0IC8gZid7bmFtZX0udHh0Jykud3JpdGVfdGV4dChydW4oY29tbWFuZCwgNjApICsgJ1xuJykKICAgIGJlbmNoID0gcnVuKGYnL3J1bi91ZnNiZW5jaCAvZGV2L3twYXJ0fSB7RklSU1R9IHtSRUdJT059IHthLnNlY29uZHN9JywgNjAwKQogICAgKGEub3V0IC8gJ2JlbmNoLnR4dCcpLndyaXRlX3RleHQoYmVuY2ggKyAnXG4nKQogICAgc2F5KCdiZW5jaCBkb25lJykKICAgIHByaW50KGJlbmNoKQogICAgcG9ydC5zZW5kKCcvYmluL3JlYm9vdGJsXG4nKQogICAgZm9yIF8gaW4gcmFuZ2UoOTApOgogICAgICAgIHRpbWUuc2xlZXAoMikKICAgICAgICBpZiBwcmVzZW50KCk6CiAgICAgICAgICAgIHNheSgnYmFjayBpbiBmYXN0Ym9vdCcpCiAgICAgICAgICAgIHJldHVybgogICAgc2F5KCd0aGUgdGFibGV0IGRpZCBub3QgY29tZSBiYWNrIHRvIGZhc3Rib290JykKCgppZiBfX25hbWVfXyA9PSAnX19tYWluX18nOgogICAgbWFpbigpCg==
+#!/usr/bin/env python3
+"""Linux UFS baseline on sheng, unattended. With the tablet in fastboot: build package/linux-log/ufsbench.c (aarch64, static, no libc)
+when needed, boot the log reader (mainline kernel, read only), push ufsbench over its USB serial shell, run it on the flashed root image
+region of userdata, collect the kernel's UFS link and queue facts, then send the tablet back to fastboot with /bin/rebootbl. Nothing is
+mounted or written on UFS. ufs-bench=1 runs the same tests on the same LBAs under XNU; scripts/compare-ufsbench.py compares them.
+
+usage: linux-ufsbench.py --reader sheng-linux-log.img --out DIR [--serial SERIAL] [--seconds 3]
+Output: DIR/bench.txt (one line per test), DIR/{kernel,ufs,queue,dmesg}.txt and DIR/run.txt."""
+import argparse, base64, hashlib, importlib.util, shutil, subprocess, tempfile, time
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SOURCE = ROOT / 'package/linux-log/ufsbench.c'
+FIRST, REGION = 1 << 20, 14304 << 20   # inside the flashed root image (out/.../userdata/userdata-root.json image_bytes)
+
+spec = importlib.util.spec_from_file_location('read_sheng_log', ROOT / 'scripts/read-sheng-log.py')
+rsl = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(rsl)
+
+
+def build(out):
+    binary = out / 'ufsbench'
+    clang, lld = shutil.which('clang'), shutil.which('ld.lld')
+    if not clang or not lld:
+        raise SystemExit('clang and ld.lld are required to build ufsbench')
+    with tempfile.TemporaryDirectory() as tmp:
+        obj = Path(tmp) / 'ufsbench.o'
+        subprocess.run([clang, '--target=aarch64-linux-gnu', '-ffreestanding', '-nostdlib', '-static', '-O2', '-fno-stack-protector',
+                        '-fno-pic', '-Wall', '-Wextra', '-Werror', '-c', str(SOURCE), '-o', str(obj)], check=True)
+        subprocess.run([lld, '-static', '-e', '_start', str(obj), '-o', str(binary)], check=True)
+    return binary.read_bytes()
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument('--reader', type=Path, required=True)
+    ap.add_argument('--out', type=Path, required=True)
+    ap.add_argument('--serial', default='b714917c')
+    ap.add_argument('--seconds', type=int, default=3)
+    a = ap.parse_args()
+    a.out.mkdir(parents=True, exist_ok=True)
+    log = (a.out / 'run.txt').open('w')
+
+    def say(text):
+        line = f'{time.strftime("%H:%M:%S")} {text}'
+        print(line)
+        log.write(line + '\n')
+        log.flush()
+
+    def present():
+        return a.serial in subprocess.run(['fastboot', 'devices'], capture_output=True, text=True).stdout
+
+    binary = build(a.out)
+    if not present():
+        raise SystemExit('tablet not in fastboot')
+    subprocess.run(['fastboot', '-s', a.serial, 'boot', str(a.reader)], check=True)
+    say('reader booted')
+    port = rsl.Port(rsl.find_port(180))
+    time.sleep(4)
+    port.send('\n')
+    time.sleep(0.5)
+    port.send('stty -echo 2>/dev/null; echo R$((40+2))R\n')
+    port.read_until(b'R42R', 60)
+
+    def run(command, timeout=120):
+        port.send('echo @@B$((40+2))@@; ' + command + '; echo @@E$((40+2))@@\n')
+        data = port.read_until(b'@@E42@@', timeout)
+        return data[data.rindex(b'@@B42@@') + 7:data.rindex(b'@@E42@@')].strip().decode(errors='replace')
+
+    text = base64.b64encode(binary).decode()
+    run('rm -f /run/b.b64')
+    for i in range(0, len(text), 900):   # short lines: the tty's canonical line limit
+        run(f"echo '{text[i:i + 900]}' >> /run/b.b64", 30)
+    got = run('base64 -d /run/b.b64 > /run/ufsbench && chmod 755 /run/ufsbench && md5sum /run/ufsbench')
+    if hashlib.md5(binary).hexdigest() not in got:
+        raise SystemExit(f'push failed: {got}')
+    part = run("for u in /sys/class/block/*/uevent; do grep -q '^PARTNAME=userdata$' $u && basename $(dirname $u); done")
+    disk = run(f'basename $(readlink -f /sys/class/block/{part}/..)')
+    say(f'userdata=/dev/{part} disk={disk}')
+    facts = {
+        'kernel': 'uname -a',
+        'ufs': 'for d in /sys/bus/platform/devices/*ufshc*; do echo $d; for f in $d/power_info/* $d/device_descriptor/specification_version '
+               '$d/device_descriptor/queue_depth $d/auto_hibern8 $d/wb_on $d/clkscale_enable; do [ -e $f ] && echo "$f=$(cat $f 2>&1)"; done; done',
+        'queue': f'for f in nr_requests scheduler max_sectors_kb nr_hw_queues; do echo "$f=$(cat /sys/block/{disk}/queue/$f 2>/dev/null)"; done',
+        'dmesg': "dmesg | grep -iE 'ufs|mcq|gear' | tail -40",
+    }
+    for name, command in facts.items():
+        (a.out / f'{name}.txt').write_text(run(command, 60) + '\n')
+    bench = run(f'/run/ufsbench /dev/{part} {FIRST} {REGION} {a.seconds}', 600)
+    (a.out / 'bench.txt').write_text(bench + '\n')
+    say('bench done')
+    print(bench)
+    port.send('/bin/rebootbl\n')
+    for _ in range(90):
+        time.sleep(2)
+        if present():
+            say('back in fastboot')
+            return
+    say('the tablet did not come back to fastboot')
+
+
+if __name__ == '__main__':
+    main()

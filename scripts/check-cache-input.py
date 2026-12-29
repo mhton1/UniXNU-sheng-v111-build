@@ -1,1 +1,58 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJFeGVyY2lzZSB0aGUgcHJvZHVjdGlvbiBwYXJzZXItaW5wdXQgc25hcHNob3Qgd2l0aCBzaW11bGF0ZWQgY29weWluLiIiIgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKaW1wb3J0IGhhc2hsaWIsanNvbixzdWJwcm9jZXNzCnJvb3Q9UGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0Kc291cmNlPShyb290LydwYWNrYWdlL0Jvb3REaWFnRXhwb3J0LmMnKS5yZWFkX3RleHQoKQpib2R5PSdzdGF0aWMgdm9pZCAqY2FjaGVfaW5wdXQ7Jytzb3VyY2Uuc3BsaXQoJ3N0YXRpYyB2b2lkICpjYWNoZV9pbnB1dDsnLDEpWzFdLnNwbGl0KCdzdGF0aWMgY2hhciAqZGlhZ19ub3RlOycsMSlbMF0Kb3V0PXJvb3QvJ2J1aWxkL2NhY2hlLWlucHV0JztvdXQubWtkaXIoZXhpc3Rfb2s9VHJ1ZSkKcHJlZml4PXInJycKI2luY2x1ZGUgPGFzc2VydC5oPgojaW5jbHVkZSA8c3RkaW50Lmg+CiNpbmNsdWRlIDxzdGRsaWIuaD4KI2luY2x1ZGUgPHN0cmluZy5oPgojaW5jbHVkZSA8c3RkaW8uaD4KI2luY2x1ZGUgPGVycm5vLmg+CnR5cGVkZWYgdWludDY0X3QgdXNlcl9hZGRyX3Q7CiNkZWZpbmUgUEFHRV9TSVpFIDQwOTYKc3RhdGljIHVuc2lnbmVkIGFsbG9jYXRpb25zLGZyZWVzLGNvcGllczsKc3RhdGljIHVpbnQzMl90IGVuYWJsZWQ7CnN0YXRpYyB2b2lkICp2YWxpZDtzdGF0aWMgc2l6ZV90IHZhbGlkX3NpemU7CnN0YXRpYyBpbnQgUEVfcGFyc2VfYm9vdF9hcmduKGNvbnN0IGNoYXIgKm5hbWUsdm9pZCAqdmFsdWUsc2l6ZV90IHNpemUpIHsKIGFzc2VydCghc3RyY21wKG5hbWUsImNhY2hlLWxvZyIpICYmIHNpemU9PTQpOyoodWludDMyX3QgKil2YWx1ZT1lbmFibGVkO3JldHVybiAxOwp9CnN0YXRpYyB2b2lkICpJT01hbGxvY0FsaWduZWQoc2l6ZV90IHNpemUsc2l6ZV90IGFsaWduKSB7YXNzZXJ0KGFsaWduPT00MDk2KTthbGxvY2F0aW9ucysrO3JldHVybiBtYWxsb2Moc2l6ZSk7fQpzdGF0aWMgdm9pZCBJT0ZyZWVBbGlnbmVkKHZvaWQgKnAsc2l6ZV90IHNpemUpIHsodm9pZClzaXplO2ZyZWVzKys7ZnJlZShwKTt9CnN0YXRpYyBpbnQgY29weWluKHVzZXJfYWRkcl90IGFkZHJlc3Msdm9pZCAqdG8sc2l6ZV90IHNpemUpIHsKIGNvcGllcysrO2lmKGFkZHJlc3MhPSh1aW50cHRyX3QpdmFsaWQgfHwgc2l6ZSE9dmFsaWRfc2l6ZSlyZXR1cm4gRUZBVUxUOwogbWVtY3B5KHRvLHZhbGlkLHNpemUpO3JldHVybiAwOwp9CicnJwp0ZXN0cz1yJycnCmludCBtYWluKHZvaWQpIHsKICh2b2lkKWNhY2hlX2tlZXA7CiB1bnNpZ25lZCBjaGFyIGJ5dGVzWzgxOTNdO2Zvcih1bnNpZ25lZCBpPTA7aTxzaXplb2YgYnl0ZXM7aSsrKWJ5dGVzW2ldPSh1bnNpZ25lZCBjaGFyKShpKjE5KTsKIHZhbGlkPWJ5dGVzO3ZhbGlkX3NpemU9c2l6ZW9mIGJ5dGVzOwogYm9vdF9jYWNoZV9pbnB1dF9jYXB0dXJlKCh1aW50cHRyX3QpdmFsaWQsdmFsaWRfc2l6ZSk7YXNzZXJ0KCFhbGxvY2F0aW9ucyAmJiAhY29waWVzICYmICFib290X2NhY2hlX2lucHV0X3JlYWR5KCkpOwogZW5hYmxlZD0xOwogYm9vdF9jYWNoZV9pbnB1dF9jYXB0dXJlKCh1aW50cHRyX3QpdmFsaWQsMzEpO2Jvb3RfY2FjaGVfaW5wdXRfY2FwdHVyZSgodWludHB0cl90KXZhbGlkLDQqMTAyNCoxMDI0KzEpOwogYXNzZXJ0KCFhbGxvY2F0aW9ucyAmJiAhY29waWVzKTsKIGFzc2VydCghY2FjaGVfcGF0aCgiL1N5c3RlbS9MaWJyYXJ5L3hwYy9sYXVuY2hkLnBsaXN0IikpOwogYm9vdF9jYWNoZV9pbnB1dF9jYXB0dXJlKDEsdmFsaWRfc2l6ZSk7YXNzZXJ0KGFsbG9jYXRpb25zPT0xICYmIGZyZWVzPT0xICYmICFib290X2NhY2hlX2lucHV0X3JlYWR5KCkpOwogYm9vdF9jYWNoZV9pbnB1dF9jYXB0dXJlKCh1aW50cHRyX3QpdmFsaWQsdmFsaWRfc2l6ZSk7CiBhc3NlcnQoYWxsb2NhdGlvbnM9PTIgJiYgYm9vdF9jYWNoZV9pbnB1dF9yZWFkeSgpPT1zaXplb2YgYnl0ZXMgJiYgIW1lbWNtcChjYWNoZV9pbnB1dCxieXRlcyxzaXplb2YgYnl0ZXMpKTsKIGFzc2VydChjYWNoZV9wYXRoKCIvU3lzdGVtL0xpYnJhcnkveHBjL2xhdW5jaGQucGxpc3QiKSAmJiBjYWNoZV9wYXRoKCIvcHJpdmF0ZS92YXIvbmdwdS94cGMvbGF1bmNoZC5wbGlzdCIpKTsKIGFzc2VydCghY2FjaGVfcGF0aCgiL3ByaXZhdGUvdmFyL21vYmlsZS9MaWJyYXJ5L1ByZWZlcmVuY2VzL3Rlc3QucGxpc3QiKSk7CiBieXRlc1swXV49MjU1O2Fzc2VydCgoKHVuc2lnbmVkIGNoYXIgKiljYWNoZV9pbnB1dClbMF0hPWJ5dGVzWzBdKTsKIHVuc2lnbmVkIGJlZm9yZT1jb3BpZXM7Ym9vdF9jYWNoZV9pbnB1dF9jYXB0dXJlKCh1aW50cHRyX3QpdmFsaWQsdmFsaWRfc2l6ZSk7CiBhc3NlcnQoY29waWVzPT1iZWZvcmUgJiYgYWxsb2NhdGlvbnM9PTIpOwogZnJlZShjYWNoZV9pbnB1dCk7CiBwdXRzKCJQQVNTOiBvcHQtaW4gc25hcHNob3QsIDQgTWlCIGJvdW5kLCBmYWlsZWQgY29weSB0ZWFyZG93biwgaW1tdXRhYmxlIGJ5dGUgY29weSwgb25lLXNob3QgcHVibGljYXRpb24gYW5kIGZpeGVkIGNhY2hlIHBhdGhzIik7Cn0KJycnCihvdXQvJ3Rlc3QuYycpLndyaXRlX3RleHQocHJlZml4K2JvZHkrdGVzdHMpCnN1YnByb2Nlc3MucnVuKFsnY2xhbmcnLCctc3RkPWMxMScsJy1XYWxsJywnLVdleHRyYScsJy1XZXJyb3InLCctTzEnLCctZycsJy1mc2FuaXRpemU9YWRkcmVzcyx1bmRlZmluZWQnLHN0cihvdXQvJ3Rlc3QuYycpLCctbycsc3RyKG91dC8ndGVzdCcpXSxjaGVjaz1UcnVlKQpyPXN1YnByb2Nlc3MucnVuKFtvdXQvJ3Rlc3QnXSxjYXB0dXJlX291dHB1dD1UcnVlLHRleHQ9VHJ1ZSk7KG91dC8nb3V0cHV0LnR4dCcpLndyaXRlX3RleHQoci5zdGRvdXQrci5zdGRlcnIpCmlmIHIucmV0dXJuY29kZTpyYWlzZSBTeXN0ZW1FeGl0KHIuc3Rkb3V0K3Iuc3RkZXJyKQoob3V0LydyZXBvcnQuanNvbicpLndyaXRlX3RleHQoanNvbi5kdW1wcyhkaWN0KHBhc3NlZD1UcnVlLGNvcHlpbl9zaW11bGF0ZWQ9VHJ1ZSxzb3VyY2Vfc2hhMjU2PWhhc2hsaWIuc2hhMjU2KHNvdXJjZS5lbmNvZGUoKSkuaGV4ZGlnZXN0KCksb3V0cHV0PXIuc3Rkb3V0KSxpbmRlbnQ9MikrJ1xuJykKcHJpbnQoci5zdGRvdXQsZW5kPScnKQo=
+#!/usr/bin/env python3
+"""Exercise the production parser-input snapshot with simulated copyin."""
+from pathlib import Path
+import hashlib,json,subprocess
+root=Path(__file__).resolve().parents[1]
+source=(root/'package/BootDiagExport.c').read_text()
+body='static void *cache_input;'+source.split('static void *cache_input;',1)[1].split('static char *diag_note;',1)[0]
+out=root/'build/cache-input';out.mkdir(exist_ok=True)
+prefix=r'''
+#include <assert.h>
+#include <stdint.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <errno.h>
+typedef uint64_t user_addr_t;
+#define PAGE_SIZE 4096
+static unsigned allocations,frees,copies;
+static uint32_t enabled;
+static void *valid;static size_t valid_size;
+static int PE_parse_boot_argn(const char *name,void *value,size_t size) {
+ assert(!strcmp(name,"cache-log") && size==4);*(uint32_t *)value=enabled;return 1;
+}
+static void *IOMallocAligned(size_t size,size_t align) {assert(align==4096);allocations++;return malloc(size);}
+static void IOFreeAligned(void *p,size_t size) {(void)size;frees++;free(p);}
+static int copyin(user_addr_t address,void *to,size_t size) {
+ copies++;if(address!=(uintptr_t)valid || size!=valid_size)return EFAULT;
+ memcpy(to,valid,size);return 0;
+}
+'''
+tests=r'''
+int main(void) {
+ (void)cache_keep;
+ unsigned char bytes[8193];for(unsigned i=0;i<sizeof bytes;i++)bytes[i]=(unsigned char)(i*19);
+ valid=bytes;valid_size=sizeof bytes;
+ boot_cache_input_capture((uintptr_t)valid,valid_size);assert(!allocations && !copies && !boot_cache_input_ready());
+ enabled=1;
+ boot_cache_input_capture((uintptr_t)valid,31);boot_cache_input_capture((uintptr_t)valid,4*1024*1024+1);
+ assert(!allocations && !copies);
+ assert(!cache_path("/System/Library/xpc/launchd.plist"));
+ boot_cache_input_capture(1,valid_size);assert(allocations==1 && frees==1 && !boot_cache_input_ready());
+ boot_cache_input_capture((uintptr_t)valid,valid_size);
+ assert(allocations==2 && boot_cache_input_ready()==sizeof bytes && !memcmp(cache_input,bytes,sizeof bytes));
+ assert(cache_path("/System/Library/xpc/launchd.plist") && cache_path("/private/var/ngpu/xpc/launchd.plist"));
+ assert(!cache_path("/private/var/mobile/Library/Preferences/test.plist"));
+ bytes[0]^=255;assert(((unsigned char *)cache_input)[0]!=bytes[0]);
+ unsigned before=copies;boot_cache_input_capture((uintptr_t)valid,valid_size);
+ assert(copies==before && allocations==2);
+ free(cache_input);
+ puts("PASS: opt-in snapshot, 4 MiB bound, failed copy teardown, immutable byte copy, one-shot publication and fixed cache paths");
+}
+'''
+(out/'test.c').write_text(prefix+body+tests)
+subprocess.run(['clang','-std=c11','-Wall','-Wextra','-Werror','-O1','-g','-fsanitize=address,undefined',str(out/'test.c'),'-o',str(out/'test')],check=True)
+r=subprocess.run([out/'test'],capture_output=True,text=True);(out/'output.txt').write_text(r.stdout+r.stderr)
+if r.returncode:raise SystemExit(r.stdout+r.stderr)
+(out/'report.json').write_text(json.dumps(dict(passed=True,copyin_simulated=True,source_sha256=hashlib.sha256(source.encode()).hexdigest(),output=r.stdout),indent=2)+'\n')
+print(r.stdout,end='')

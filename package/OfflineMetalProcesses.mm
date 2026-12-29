@@ -1,1 +1,117 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVAovLyBUd28gYWN0dWFsIG9yaWdpbmFsLXJ1bnRpbWUgcHJvY2Vzc2VzLCBwcml2YXRlIGtlcm5lbCBHUFUgc2Vzc2lvbnMgYW5kCi8vIGdlbnVpbmUgTWV0YWwvSU9TdXJmYWNlIG91dHB1dC4gTm8gZGVmYXVsdC1kZXZpY2Ugb3IgZGVza3RvcCBzdWJzdGl0dXRpb24uCiNpbXBvcnQgPEZvdW5kYXRpb24vRm91bmRhdGlvbi5oPgojaW1wb3J0IDxNZXRhbC9NZXRhbC5oPgojaW1wb3J0IDxJT1N1cmZhY2UvSU9TdXJmYWNlUmVmLmg+CiNpbmNsdWRlIDxzcGF3bi5oPgojaW5jbHVkZSA8c3lzL3dhaXQuaD4KI2luY2x1ZGUgPHVuaXN0ZC5oPgojaW5jbHVkZSA8Y2Vycm5vPgpleHRlcm4gIkMiIGlkPE1UTERldmljZT4gb2ZmbGluZV9tZXRhbF9mcm9udGVuZF9vcGVuX3NlcnZpY2UoY29uc3QgY2hhciAqKTsKZXh0ZXJuICJDIiB2b2lkIG9mZmxpbmVfbWV0YWxfZnJvbnRlbmRfZmluaXNoKHZvaWQpOwpleHRlcm4gY2hhciAqKmVudmlyb247CnN0YXRpYyB1aW50NjRfdCByZXN1bHRbMzJdOwpzdGF0aWMgaW50IHdvcmtlck91dHB1dD0tMTsKc3RhdGljIHZvaWQgcmVxdWlyZShib29sIG9rLGludCBjb2RlKSB7CiBpZihvaylyZXR1cm47CiBpZihnZXRwaWQoKT09MSkgewogIHJlc3VsdFswXT0weDQ3NTA0NjQxO3Jlc3VsdFsxXT0xO3Jlc3VsdFsyXT1nZXRwYWdlc2l6ZSgpO3Jlc3VsdFszXT1zeXNjb25mKF9TQ19QQUdFU0laRSk7CiAgcmVzdWx0WzIyXT0odWludDY0X3QpY29kZTtyZXN1bHRbMjNdPSh1aW50NjRfdCllcnJubzsKICByZWdpc3RlciBjb25zdCB1aW50NjRfdCAqcG9pbnRlciBfX2FzbV9fKCJ4MTkiKT1yZXN1bHQ7X19hc21fXyB2b2xhdGlsZSgiYnJrICMwIiA6IDogInIiKHBvaW50ZXIpIDogIm1lbW9yeSIpO19fYnVpbHRpbl91bnJlYWNoYWJsZSgpOwogfQogaWYod29ya2VyT3V0cHV0Pj0wKXt1aW50NjRfdCBmYWlsdXJlWzhdPXsweDQ3NTA0NjQxLCh1aW50NjRfdClnZXRwaWQoKSwodWludDY0X3QpY29kZSwodWludDY0X3QpZXJybm8sMCwwLDAsMH07KHZvaWQpd3JpdGUod29ya2VyT3V0cHV0LGZhaWx1cmUsc2l6ZW9mKGZhaWx1cmUpKTt9CiBfZXhpdChjb2RlKTsKfQpzdGF0aWMgdm9pZCB0cmFuc2ZlcihpbnQgZmQsdm9pZCAqZGF0YSxzaXplX3Qgc2l6ZSxib29sIHdyaXRpbmcpIHsKIGF1dG8gcD0odW5zaWduZWQgY2hhciAqKWRhdGE7CiB3aGlsZShzaXplKXtzc2l6ZV90IG49d3JpdGluZz93cml0ZShmZCxwLHNpemUpOnJlYWQoZmQscCxzaXplKTtpZihuPDAgJiYgZXJybm89PUVJTlRSKWNvbnRpbnVlO3JlcXVpcmUobj4wLDE3MCk7cCs9bjtzaXplLT1uO30KfQpzdGF0aWMgaW50IHdvcmtlcih1bnNpZ25lZCBvcmRpbmFsLGludCBpbnB1dCxpbnQgb3V0cHV0KSB7CiBmb3IoaW50IGZkPTM7ZmQ8NjQ7ZmQrKylpZihmZCE9aW5wdXQgJiYgZmQhPW91dHB1dCljbG9zZShmZCk7CiB3b3JrZXJPdXRwdXQ9b3V0cHV0OwogQGF1dG9yZWxlYXNlcG9vbCB7IEB0cnkgewogIHJlcXVpcmUoZ2V0cGlkKCk+MSAmJiBnZXRwYWdlc2l6ZSgpPT00MDk2ICYmIHN5c2NvbmYoX1NDX1BBR0VTSVpFKT09NDA5NiAmJiBNVExDcmVhdGVTeXN0ZW1EZWZhdWx0RGV2aWNlKCk9PW5pbCwxNzEpOwogIGlkPE1UTERldmljZT4gZGV2aWNlPW9mZmxpbmVfbWV0YWxfZnJvbnRlbmRfb3Blbl9zZXJ2aWNlKCJOYXRpdmVPZmZsaW5lR1BVIik7cmVxdWlyZShkZXZpY2UhPW5pbCwxNzIpOwogIGlkPE1UTENvbW1hbmRRdWV1ZT4gcXVldWU9W2RldmljZSBuZXdDb21tYW5kUXVldWVdO3JlcXVpcmUocXVldWUhPW5pbCwxNzMpOwogIE5TRGljdGlvbmFyeSAqcHJvcGVydGllcz1AeyhfX2JyaWRnZSBOU1N0cmluZyAqKWtJT1N1cmZhY2VXaWR0aDpANjQsKF9fYnJpZGdlIE5TU3RyaW5nICopa0lPU3VyZmFjZUhlaWdodDpANjQsCiAgIChfX2JyaWRnZSBOU1N0cmluZyAqKWtJT1N1cmZhY2VCeXRlc1BlckVsZW1lbnQ6QDQsKF9fYnJpZGdlIE5TU3RyaW5nICopa0lPU3VyZmFjZUJ5dGVzUGVyUm93OkAyNTYsCiAgIChfX2JyaWRnZSBOU1N0cmluZyAqKWtJT1N1cmZhY2VBbGxvY1NpemU6QDE2Mzg0LChfX2JyaWRnZSBOU1N0cmluZyAqKWtJT1N1cmZhY2VQaXhlbEZvcm1hdDpAKDB4NDI0NzUyNDEpfTsKICBJT1N1cmZhY2VSZWYgc3VyZmFjZT1JT1N1cmZhY2VDcmVhdGUoKF9fYnJpZGdlIENGRGljdGlvbmFyeVJlZilwcm9wZXJ0aWVzKTtyZXF1aXJlKHN1cmZhY2UhPW51bGxwdHIsMTc0KTsKICBNVExUZXh0dXJlRGVzY3JpcHRvciAqdGQ9W01UTFRleHR1cmVEZXNjcmlwdG9yIHRleHR1cmUyRERlc2NyaXB0b3JXaXRoUGl4ZWxGb3JtYXQ6TVRMUGl4ZWxGb3JtYXRCR1JBOFVub3JtIHdpZHRoOjY0IGhlaWdodDo2NCBtaXBtYXBwZWQ6Tk9dOwogIHRkLnN0b3JhZ2VNb2RlPU1UTFN0b3JhZ2VNb2RlU2hhcmVkO3RkLnVzYWdlPU1UTFRleHR1cmVVc2FnZVJlbmRlclRhcmdldHxNVExUZXh0dXJlVXNhZ2VTaGFkZXJSZWFkOwogIGlkPE1UTFRleHR1cmU+IHRleHR1cmU9W2RldmljZSBuZXdUZXh0dXJlV2l0aERlc2NyaXB0b3I6dGQgaW9zdXJmYWNlOnN1cmZhY2UgcGxhbmU6MF07cmVxdWlyZSh0ZXh0dXJlIT1uaWwsMTc1KTsKICB1aW50MzJfdCBleHBlY3RlZD1vcmRpbmFsPzB4ZmZjYzY2MzM6MHhmZjMzNjY5OTsKICBhdXRvIHJlbmRlcj1bJl17CiAgIE1UTFJlbmRlclBhc3NEZXNjcmlwdG9yICpwYXNzPVtNVExSZW5kZXJQYXNzRGVzY3JpcHRvciByZW5kZXJQYXNzRGVzY3JpcHRvcl07cGFzcy5jb2xvckF0dGFjaG1lbnRzWzBdLnRleHR1cmU9dGV4dHVyZTsKICAgcGFzcy5jb2xvckF0dGFjaG1lbnRzWzBdLmxvYWRBY3Rpb249TVRMTG9hZEFjdGlvbkNsZWFyO3Bhc3MuY29sb3JBdHRhY2htZW50c1swXS5zdG9yZUFjdGlvbj1NVExTdG9yZUFjdGlvblN0b3JlOwogICBwYXNzLmNvbG9yQXR0YWNobWVudHNbMF0uY2xlYXJDb2xvcj1vcmRpbmFsP01UTENsZWFyQ29sb3JNYWtlKC44LC40LC4yLDEpOk1UTENsZWFyQ29sb3JNYWtlKC4yLC40LC42LDEpOwogICBpZDxNVExDb21tYW5kQnVmZmVyPiBjb21tYW5kPVtxdWV1ZSBjb21tYW5kQnVmZmVyXTtpZDxNVExSZW5kZXJDb21tYW5kRW5jb2Rlcj4gZW5jb2Rlcj1bY29tbWFuZCByZW5kZXJDb21tYW5kRW5jb2RlcldpdGhEZXNjcmlwdG9yOnBhc3NdO3JlcXVpcmUoZW5jb2RlciE9bmlsLDE3Nik7CiAgIFtlbmNvZGVyIGVuZEVuY29kaW5nXTtbY29tbWFuZCBjb21taXRdO1tjb21tYW5kIHdhaXRVbnRpbENvbXBsZXRlZF07CiAgIHJlcXVpcmUoY29tbWFuZC5zdGF0dXM9PU1UTENvbW1hbmRCdWZmZXJTdGF0dXNDb21wbGV0ZWQgJiYgIWNvbW1hbmQuZXJyb3IgJiYgY29tbWFuZC5HUFVTdGFydFRpbWU+MCAmJiBjb21tYW5kLkdQVUVuZFRpbWU+Y29tbWFuZC5HUFVTdGFydFRpbWUsMTc3KTsKICAgcmVxdWlyZSghSU9TdXJmYWNlTG9jayhzdXJmYWNlLGtJT1N1cmZhY2VMb2NrUmVhZE9ubHksbnVsbHB0ciksMTc4KTsKICAgY29uc3QgdWludDMyX3QgKnBpeGVscz0oY29uc3QgdWludDMyX3QgKilJT1N1cmZhY2VHZXRCYXNlQWRkcmVzcyhzdXJmYWNlKTtyZXF1aXJlKHBpeGVscyE9bnVsbHB0ciwxNzkpOwogICBmb3IodW5zaWduZWQgaT0wO2k8NDA5NjtpKyspcmVxdWlyZShwaXhlbHNbaV09PWV4cGVjdGVkLDE4MCk7CiAgIHJlcXVpcmUoIUlPU3VyZmFjZVVubG9jayhzdXJmYWNlLGtJT1N1cmZhY2VMb2NrUmVhZE9ubHksbnVsbHB0ciksMTc4KTsKICB9OwogIHJlbmRlcigpOwogIHVpbnQ2NF90IGhhbmRsZT1bWyhOU09iamVjdCAqKXRleHR1cmUgdmFsdWVGb3JLZXk6QCJoYW5kbGUiXSB1bnNpZ25lZExvbmdMb25nVmFsdWVdO3JlcXVpcmUoaGFuZGxlIT0wLDE4MSk7CiAgdWludDY0X3Qgc3RhdGVbOF09eyh1aW50NjRfdClnZXRwaWQoKSwodWludDY0X3QpZ2V0cGFnZXNpemUoKSwodWludDY0X3Qpc3lzY29uZihfU0NfUEFHRVNJWkUpLGhhbmRsZSxJT1N1cmZhY2VHZXRJRChzdXJmYWNlKSw0MDk2LDAsMX07CiAgdHJhbnNmZXIob3V0cHV0LHN0YXRlLHNpemVvZihzdGF0ZSksdHJ1ZSk7CiAgdWludDY0X3QgY29tbWFuZD0wO3RyYW5zZmVyKGlucHV0LCZjb21tYW5kLHNpemVvZihjb21tYW5kKSxmYWxzZSk7CiAgaWYob3JkaW5hbCkgewogICAvLyBNdXRhdGUgb25seSB0aGlzIG93bmVkIHByb3h5J3MgaGFuZGxlIGZvciBhIGdlbnVpbmUgZm9yZWlnbi1yZXNvdXJjZQogICAvLyByZWZ1c2FsLiBJdHMgb3JpZ2luYWwgaGFuZGxlIGlzIHJlc3RvcmVkIGJlZm9yZSBhbnkgZnVydGhlciBsaWZldGltZQogICAvLyBvcGVyYXRpb24uIE5vIG9yaWdpbmFsIG9iamVjdCBtZXRob2Qgb3IgZXhlY3V0YWJsZSBpcyBjaGFuZ2VkLgogICByZXF1aXJlKGNvbW1hbmQgJiYgY29tbWFuZCE9aGFuZGxlLDE4Mik7Qk9PTCByZWZ1c2VkPU5PO3VpbnQzMl90IHBpeGVsc1s0MDk2XTsKICAgWyhOU09iamVjdCAqKXRleHR1cmUgc2V0VmFsdWU6QChjb21tYW5kKSBmb3JLZXk6QCJoYW5kbGUiXTsKICAgQHRyeSB7W3RleHR1cmUgZ2V0Qnl0ZXM6cGl4ZWxzIGJ5dGVzUGVyUm93OjI1NiBmcm9tUmVnaW9uOk1UTFJlZ2lvbk1ha2UyRCgwLDAsNjQsNjQpIG1pcG1hcExldmVsOjBdO30KICAgQGNhdGNoKE5TRXhjZXB0aW9uICpleGNlcHRpb24pe3JlZnVzZWQ9W2V4Y2VwdGlvbi5uYW1lIGlzRXF1YWxUb1N0cmluZzpAIk9mZmxpbmVNZXRhbFRyYW5zcG9ydCJdO30KICAgQGZpbmFsbHkge1soTlNPYmplY3QgKil0ZXh0dXJlIHNldFZhbHVlOkAoaGFuZGxlKSBmb3JLZXk6QCJoYW5kbGUiXTt9CiAgIHJlcXVpcmUocmVmdXNlZCwxODMpOwogICBbdGV4dHVyZSBnZXRCeXRlczpwaXhlbHMgYnl0ZXNQZXJSb3c6MjU2IGZyb21SZWdpb246TVRMUmVnaW9uTWFrZTJEKDAsMCw2NCw2NCkgbWlwbWFwTGV2ZWw6MF07CiAgIGZvcih1bnNpZ25lZCBpPTA7aTw0MDk2O2krKylyZXF1aXJlKHBpeGVsc1tpXT09ZXhwZWN0ZWQsMTg0KTsKICAgc3RhdGVbNl09MTtzdGF0ZVs3XT0yO3RyYW5zZmVyKG91dHB1dCxzdGF0ZSxzaXplb2Yoc3RhdGUpLHRydWUpOwogICB0cmFuc2ZlcihpbnB1dCwmY29tbWFuZCxzaXplb2YoY29tbWFuZCksZmFsc2UpO3JlcXVpcmUoY29tbWFuZD09MSwxODUpOwogICByZW5kZXIoKTtzdGF0ZVs3XT0zOwogIH0gZWxzZSByZXF1aXJlKGNvbW1hbmQ9PTEsMTg1KTsKICBvZmZsaW5lX21ldGFsX2Zyb250ZW5kX2ZpbmlzaCgpO3N0YXRlWzddPTQ7dHJhbnNmZXIob3V0cHV0LHN0YXRlLHNpemVvZihzdGF0ZSksdHJ1ZSk7CiAgQ0ZSZWxlYXNlKHN1cmZhY2UpO3JldHVybiAwOwogfSBAY2F0Y2goTlNFeGNlcHRpb24gKmV4Y2VwdGlvbikgewogIHVpbnQ2NF90IGZhaWx1cmVbOF09ezB4NDc1MDQ2NDEsKHVpbnQ2NF90KWdldHBpZCgpLDE4NiwodWludDY0X3QpZXJybm8sMCwwLDAsMH07CiAgY29uc3QgY2hhciAqd2h5PWV4Y2VwdGlvbi5yZWFzb24uVVRGOFN0cmluZztpZih3aHkpe3NpemVfdCBzaXplPXN0cmxlbih3aHkpO2lmKHNpemU+MzIpd2h5Kz1zaXplLTMyO21lbWNweShmYWlsdXJlKzQsd2h5LE1JTihzaXplLChzaXplX3QpMzIpKTt9CiAgdHJhbnNmZXIob3V0cHV0LGZhaWx1cmUsc2l6ZW9mKGZhaWx1cmUpLHRydWUpOwogIFtleGNlcHRpb24ucmVhc29uIHdyaXRlVG9GaWxlOkAiL3ByaXZhdGUvdmFyL3RtcC9vZmZsaW5lLW1ldGFsLXByb2Nlc3Nlcy1lcnJvci50eHQiIGF0b21pY2FsbHk6WUVTIGVuY29kaW5nOk5TVVRGOFN0cmluZ0VuY29kaW5nIGVycm9yOm5pbF07cmV0dXJuIDE4NjsKIH0gfQp9CmludCBtYWluKGludCBhcmdjLGNoYXIgKiphcmd2KSB7CiBpZihhcmdjPT01ICYmICFzdHJjbXAoYXJndlsxXSwid29ya2VyIikpcmV0dXJuIHdvcmtlcigodW5zaWduZWQpc3RydG91bChhcmd2WzRdLG51bGxwdHIsMTApLChpbnQpc3RydG9sKGFyZ3ZbMl0sbnVsbHB0ciwxMCksKGludClzdHJ0b2woYXJndlszXSxudWxscHRyLDEwKSk7CiByZXF1aXJlKGFyZ2M9PTEgJiYgZ2V0cGlkKCk9PTEgJiYgZ2V0cGFnZXNpemUoKT09NDA5NiAmJiBzeXNjb25mKF9TQ19QQUdFU0laRSk9PTQwOTYsMTg3KTsKIGludCBjb21tYW5kc1syXVsyXSxyZXBsaWVzWzJdWzJdO3BpZF90IGNoaWxkcmVuWzJdPXt9OwogZm9yKHVuc2lnbmVkIGk9MDtpPDI7aSsrKXJlcXVpcmUoIXBpcGUoY29tbWFuZHNbaV0pICYmICFwaXBlKHJlcGxpZXNbaV0pLDE4OCk7CiBmb3IodW5zaWduZWQgaT0wO2k8MjtpKyspIHsKICBjaGFyIGluWzE2XSxvdXRbMTZdLG9yZGluYWxbMTZdO3NucHJpbnRmKGluLHNpemVvZihpbiksIiVkIixjb21tYW5kc1tpXVswXSk7c25wcmludGYob3V0LHNpemVvZihvdXQpLCIlZCIscmVwbGllc1tpXVsxXSk7c25wcmludGYob3JkaW5hbCxzaXplb2Yob3JkaW5hbCksIiV1IixpKTsKICBjaGFyICphcmd1bWVudHNbXT17KGNoYXIgKikiYWlyLW5hdGl2ZSIsKGNoYXIgKikid29ya2VyIixpbixvdXQsb3JkaW5hbCxudWxscHRyfTsKICBpbnQgc3RhdHVzPXBvc2l4X3NwYXduKCZjaGlsZHJlbltpXSwiL3ByaXZhdGUvdmFyL3RtcC9haXItbmF0aXZlIixudWxscHRyLG51bGxwdHIsYXJndW1lbnRzLGVudmlyb24pOwogIHJlc3VsdFsyNF09c3RhdHVzO3Jlc3VsdFsyNV09aTtyZXF1aXJlKCFzdGF0dXMsMTg5KTsKIH0KIGZvcih1bnNpZ25lZCBpPTA7aTwyO2krKyl7Y2xvc2UoY29tbWFuZHNbaV1bMF0pO2Nsb3NlKHJlcGxpZXNbaV1bMV0pO30KIHVpbnQ2NF90IGZpcnN0WzhdPXt9LHNlY29uZFs4XT17fTt0cmFuc2ZlcihyZXBsaWVzWzBdWzBdLGZpcnN0LHNpemVvZihmaXJzdCksZmFsc2UpO21lbWNweShyZXN1bHQrNCxmaXJzdCxzaXplb2YoZmlyc3QpKTsKIHRyYW5zZmVyKHJlcGxpZXNbMV1bMF0sc2Vjb25kLHNpemVvZihzZWNvbmQpLGZhbHNlKTttZW1jcHkocmVzdWx0KzEyLHNlY29uZCxzaXplb2Yoc2Vjb25kKSk7CiBpZihmaXJzdFswXT09MHg0NzUwNDY0MSAmJiBzZWNvbmRbMF09PTB4NDc1MDQ2NDEpIHsKICBpbnQgc3RhdHVzZXNbMl09ey0xLC0xfTsKICBmb3IodW5zaWduZWQgaT0wO2k8MjtpKyspaWYod2FpdHBpZChjaGlsZHJlbltpXSwmc3RhdHVzZXNbaV0sMCk9PWNoaWxkcmVuW2ldKXJlc3VsdFsyMCtpXT0odWludDMyX3Qpc3RhdHVzZXNbaV07CiAgcmVzdWx0WzI2XT0xO3JlcXVpcmUoZmFsc2UsMTkwKTsKIH0KIHJlcXVpcmUoZmlyc3RbMF09PSh1aW50NjRfdCljaGlsZHJlblswXSAmJiBzZWNvbmRbMF09PSh1aW50NjRfdCljaGlsZHJlblsxXSAmJiBmaXJzdFswXSE9c2Vjb25kWzBdICYmIGZpcnN0WzBdPjEgJiYgc2Vjb25kWzBdPjEgJiYKICAgZmlyc3RbMV09PTQwOTYgJiYgZmlyc3RbMl09PTQwOTYgJiYgc2Vjb25kWzFdPT00MDk2ICYmIHNlY29uZFsyXT09NDA5NiAmJiBmaXJzdFszXSAmJiBzZWNvbmRbM10gJiYgZmlyc3RbM10hPXNlY29uZFszXSAmJgogICBmaXJzdFs0XSAmJiBzZWNvbmRbNF0gJiYgZmlyc3RbNF0hPXNlY29uZFs0XSAmJiBmaXJzdFs1XT09NDA5NiAmJiBzZWNvbmRbNV09PTQwOTYgJiYgZmlyc3RbN109PTEgJiYgc2Vjb25kWzddPT0xLDE5MCk7CiB0cmFuc2Zlcihjb21tYW5kc1sxXVsxXSwmZmlyc3RbM10sc2l6ZW9mKHVpbnQ2NF90KSx0cnVlKTt0cmFuc2ZlcihyZXBsaWVzWzFdWzBdLHNlY29uZCxzaXplb2Yoc2Vjb25kKSxmYWxzZSk7cmVxdWlyZShzZWNvbmRbNl09PTEgJiYgc2Vjb25kWzddPT0yLDE5MSk7CiB1aW50NjRfdCBjbG9zZUNvbW1hbmQ9MTt0cmFuc2Zlcihjb21tYW5kc1swXVsxXSwmY2xvc2VDb21tYW5kLHNpemVvZihjbG9zZUNvbW1hbmQpLHRydWUpO3RyYW5zZmVyKHJlcGxpZXNbMF1bMF0sZmlyc3Qsc2l6ZW9mKGZpcnN0KSxmYWxzZSk7cmVxdWlyZShmaXJzdFs3XT09NCwxOTIpOwogaW50IHN0YXR1czE9LTEsc3RhdHVzMj0tMTtyZXF1aXJlKHdhaXRwaWQoY2hpbGRyZW5bMF0sJnN0YXR1czEsMCk9PWNoaWxkcmVuWzBdICYmIFdJRkVYSVRFRChzdGF0dXMxKSAmJiBXRVhJVFNUQVRVUyhzdGF0dXMxKT09MCwxOTMpOwogdHJhbnNmZXIoY29tbWFuZHNbMV1bMV0sJmNsb3NlQ29tbWFuZCxzaXplb2YoY2xvc2VDb21tYW5kKSx0cnVlKTt0cmFuc2ZlcihyZXBsaWVzWzFdWzBdLHNlY29uZCxzaXplb2Yoc2Vjb25kKSxmYWxzZSk7cmVxdWlyZShzZWNvbmRbNl09PTEgJiYgc2Vjb25kWzddPT00LDE5NCk7CiByZXF1aXJlKHdhaXRwaWQoY2hpbGRyZW5bMV0sJnN0YXR1czIsMCk9PWNoaWxkcmVuWzFdICYmIFdJRkVYSVRFRChzdGF0dXMyKSAmJiBXRVhJVFNUQVRVUyhzdGF0dXMyKT09MCwxOTUpOwogcmVzdWx0WzBdPTB4NDc1MDU1NTA7cmVzdWx0WzFdPTE7cmVzdWx0WzJdPWdldHBhZ2VzaXplKCk7cmVzdWx0WzNdPXN5c2NvbmYoX1NDX1BBR0VTSVpFKTsKIG1lbWNweShyZXN1bHQrNCxmaXJzdCxzaXplb2YoZmlyc3QpKTttZW1jcHkocmVzdWx0KzEyLHNlY29uZCxzaXplb2Yoc2Vjb25kKSk7cmVzdWx0WzIwXT1zdGF0dXMxO3Jlc3VsdFsyMV09c3RhdHVzMjtyZXN1bHRbMjJdPTE7CiByZWdpc3RlciBjb25zdCB1aW50NjRfdCAqcG9pbnRlciBfX2FzbV9fKCJ4MTkiKT1yZXN1bHQ7X19hc21fXyB2b2xhdGlsZSgiYnJrICMwIiA6IDogInIiKHBvaW50ZXIpIDogIm1lbW9yeSIpO19fYnVpbHRpbl91bnJlYWNoYWJsZSgpOwp9Cg==
+// SPDX-License-Identifier: MIT
+// Two actual original-runtime processes, private kernel GPU sessions and
+// genuine Metal/IOSurface output. No default-device or desktop substitution.
+#import <Foundation/Foundation.h>
+#import <Metal/Metal.h>
+#import <IOSurface/IOSurfaceRef.h>
+#include <spawn.h>
+#include <sys/wait.h>
+#include <unistd.h>
+#include <cerrno>
+extern "C" id<MTLDevice> offline_metal_frontend_open_service(const char *);
+extern "C" void offline_metal_frontend_finish(void);
+extern char **environ;
+static uint64_t result[32];
+static int workerOutput=-1;
+static void require(bool ok,int code) {
+ if(ok)return;
+ if(getpid()==1) {
+  result[0]=0x47504641;result[1]=1;result[2]=getpagesize();result[3]=sysconf(_SC_PAGESIZE);
+  result[22]=(uint64_t)code;result[23]=(uint64_t)errno;
+  register const uint64_t *pointer __asm__("x19")=result;__asm__ volatile("brk #0" : : "r"(pointer) : "memory");__builtin_unreachable();
+ }
+ if(workerOutput>=0){uint64_t failure[8]={0x47504641,(uint64_t)getpid(),(uint64_t)code,(uint64_t)errno,0,0,0,0};(void)write(workerOutput,failure,sizeof(failure));}
+ _exit(code);
+}
+static void transfer(int fd,void *data,size_t size,bool writing) {
+ auto p=(unsigned char *)data;
+ while(size){ssize_t n=writing?write(fd,p,size):read(fd,p,size);if(n<0 && errno==EINTR)continue;require(n>0,170);p+=n;size-=n;}
+}
+static int worker(unsigned ordinal,int input,int output) {
+ for(int fd=3;fd<64;fd++)if(fd!=input && fd!=output)close(fd);
+ workerOutput=output;
+ @autoreleasepool { @try {
+  require(getpid()>1 && getpagesize()==4096 && sysconf(_SC_PAGESIZE)==4096 && MTLCreateSystemDefaultDevice()==nil,171);
+  id<MTLDevice> device=offline_metal_frontend_open_service("NativeOfflineGPU");require(device!=nil,172);
+  id<MTLCommandQueue> queue=[device newCommandQueue];require(queue!=nil,173);
+  NSDictionary *properties=@{(__bridge NSString *)kIOSurfaceWidth:@64,(__bridge NSString *)kIOSurfaceHeight:@64,
+   (__bridge NSString *)kIOSurfaceBytesPerElement:@4,(__bridge NSString *)kIOSurfaceBytesPerRow:@256,
+   (__bridge NSString *)kIOSurfaceAllocSize:@16384,(__bridge NSString *)kIOSurfacePixelFormat:@(0x42475241)};
+  IOSurfaceRef surface=IOSurfaceCreate((__bridge CFDictionaryRef)properties);require(surface!=nullptr,174);
+  MTLTextureDescriptor *td=[MTLTextureDescriptor texture2DDescriptorWithPixelFormat:MTLPixelFormatBGRA8Unorm width:64 height:64 mipmapped:NO];
+  td.storageMode=MTLStorageModeShared;td.usage=MTLTextureUsageRenderTarget|MTLTextureUsageShaderRead;
+  id<MTLTexture> texture=[device newTextureWithDescriptor:td iosurface:surface plane:0];require(texture!=nil,175);
+  uint32_t expected=ordinal?0xffcc6633:0xff336699;
+  auto render=[&]{
+   MTLRenderPassDescriptor *pass=[MTLRenderPassDescriptor renderPassDescriptor];pass.colorAttachments[0].texture=texture;
+   pass.colorAttachments[0].loadAction=MTLLoadActionClear;pass.colorAttachments[0].storeAction=MTLStoreActionStore;
+   pass.colorAttachments[0].clearColor=ordinal?MTLClearColorMake(.8,.4,.2,1):MTLClearColorMake(.2,.4,.6,1);
+   id<MTLCommandBuffer> command=[queue commandBuffer];id<MTLRenderCommandEncoder> encoder=[command renderCommandEncoderWithDescriptor:pass];require(encoder!=nil,176);
+   [encoder endEncoding];[command commit];[command waitUntilCompleted];
+   require(command.status==MTLCommandBufferStatusCompleted && !command.error && command.GPUStartTime>0 && command.GPUEndTime>command.GPUStartTime,177);
+   require(!IOSurfaceLock(surface,kIOSurfaceLockReadOnly,nullptr),178);
+   const uint32_t *pixels=(const uint32_t *)IOSurfaceGetBaseAddress(surface);require(pixels!=nullptr,179);
+   for(unsigned i=0;i<4096;i++)require(pixels[i]==expected,180);
+   require(!IOSurfaceUnlock(surface,kIOSurfaceLockReadOnly,nullptr),178);
+  };
+  render();
+  uint64_t handle=[[(NSObject *)texture valueForKey:@"handle"] unsignedLongLongValue];require(handle!=0,181);
+  uint64_t state[8]={(uint64_t)getpid(),(uint64_t)getpagesize(),(uint64_t)sysconf(_SC_PAGESIZE),handle,IOSurfaceGetID(surface),4096,0,1};
+  transfer(output,state,sizeof(state),true);
+  uint64_t command=0;transfer(input,&command,sizeof(command),false);
+  if(ordinal) {
+   // Mutate only this owned proxy's handle for a genuine foreign-resource
+   // refusal. Its original handle is restored before any further lifetime
+   // operation. No original object method or executable is changed.
+   require(command && command!=handle,182);BOOL refused=NO;uint32_t pixels[4096];
+   [(NSObject *)texture setValue:@(command) forKey:@"handle"];
+   @try {[texture getBytes:pixels bytesPerRow:256 fromRegion:MTLRegionMake2D(0,0,64,64) mipmapLevel:0];}
+   @catch(NSException *exception){refused=[exception.name isEqualToString:@"OfflineMetalTransport"];}
+   @finally {[(NSObject *)texture setValue:@(handle) forKey:@"handle"];}
+   require(refused,183);
+   [texture getBytes:pixels bytesPerRow:256 fromRegion:MTLRegionMake2D(0,0,64,64) mipmapLevel:0];
+   for(unsigned i=0;i<4096;i++)require(pixels[i]==expected,184);
+   state[6]=1;state[7]=2;transfer(output,state,sizeof(state),true);
+   transfer(input,&command,sizeof(command),false);require(command==1,185);
+   render();state[7]=3;
+  } else require(command==1,185);
+  offline_metal_frontend_finish();state[7]=4;transfer(output,state,sizeof(state),true);
+  CFRelease(surface);return 0;
+ } @catch(NSException *exception) {
+  uint64_t failure[8]={0x47504641,(uint64_t)getpid(),186,(uint64_t)errno,0,0,0,0};
+  const char *why=exception.reason.UTF8String;if(why){size_t size=strlen(why);if(size>32)why+=size-32;memcpy(failure+4,why,MIN(size,(size_t)32));}
+  transfer(output,failure,sizeof(failure),true);
+  [exception.reason writeToFile:@"/private/var/tmp/offline-metal-processes-error.txt" atomically:YES encoding:NSUTF8StringEncoding error:nil];return 186;
+ } }
+}
+int main(int argc,char **argv) {
+ if(argc==5 && !strcmp(argv[1],"worker"))return worker((unsigned)strtoul(argv[4],nullptr,10),(int)strtol(argv[2],nullptr,10),(int)strtol(argv[3],nullptr,10));
+ require(argc==1 && getpid()==1 && getpagesize()==4096 && sysconf(_SC_PAGESIZE)==4096,187);
+ int commands[2][2],replies[2][2];pid_t children[2]={};
+ for(unsigned i=0;i<2;i++)require(!pipe(commands[i]) && !pipe(replies[i]),188);
+ for(unsigned i=0;i<2;i++) {
+  char in[16],out[16],ordinal[16];snprintf(in,sizeof(in),"%d",commands[i][0]);snprintf(out,sizeof(out),"%d",replies[i][1]);snprintf(ordinal,sizeof(ordinal),"%u",i);
+  char *arguments[]={(char *)"air-native",(char *)"worker",in,out,ordinal,nullptr};
+  int status=posix_spawn(&children[i],"/private/var/tmp/air-native",nullptr,nullptr,arguments,environ);
+  result[24]=status;result[25]=i;require(!status,189);
+ }
+ for(unsigned i=0;i<2;i++){close(commands[i][0]);close(replies[i][1]);}
+ uint64_t first[8]={},second[8]={};transfer(replies[0][0],first,sizeof(first),false);memcpy(result+4,first,sizeof(first));
+ transfer(replies[1][0],second,sizeof(second),false);memcpy(result+12,second,sizeof(second));
+ if(first[0]==0x47504641 && second[0]==0x47504641) {
+  int statuses[2]={-1,-1};
+  for(unsigned i=0;i<2;i++)if(waitpid(children[i],&statuses[i],0)==children[i])result[20+i]=(uint32_t)statuses[i];
+  result[26]=1;require(false,190);
+ }
+ require(first[0]==(uint64_t)children[0] && second[0]==(uint64_t)children[1] && first[0]!=second[0] && first[0]>1 && second[0]>1 &&
+   first[1]==4096 && first[2]==4096 && second[1]==4096 && second[2]==4096 && first[3] && second[3] && first[3]!=second[3] &&
+   first[4] && second[4] && first[4]!=second[4] && first[5]==4096 && second[5]==4096 && first[7]==1 && second[7]==1,190);
+ transfer(commands[1][1],&first[3],sizeof(uint64_t),true);transfer(replies[1][0],second,sizeof(second),false);require(second[6]==1 && second[7]==2,191);
+ uint64_t closeCommand=1;transfer(commands[0][1],&closeCommand,sizeof(closeCommand),true);transfer(replies[0][0],first,sizeof(first),false);require(first[7]==4,192);
+ int status1=-1,status2=-1;require(waitpid(children[0],&status1,0)==children[0] && WIFEXITED(status1) && WEXITSTATUS(status1)==0,193);
+ transfer(commands[1][1],&closeCommand,sizeof(closeCommand),true);transfer(replies[1][0],second,sizeof(second),false);require(second[6]==1 && second[7]==4,194);
+ require(waitpid(children[1],&status2,0)==children[1] && WIFEXITED(status2) && WEXITSTATUS(status2)==0,195);
+ result[0]=0x47505550;result[1]=1;result[2]=getpagesize();result[3]=sysconf(_SC_PAGESIZE);
+ memcpy(result+4,first,sizeof(first));memcpy(result+12,second,sizeof(second));result[20]=status1;result[21]=status2;result[22]=1;
+ register const uint64_t *pointer __asm__("x19")=result;__asm__ volatile("brk #0" : : "r"(pointer) : "memory");__builtin_unreachable();
+}

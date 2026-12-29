@@ -1,1 +1,18 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJFeGVyY2lzZSBLZXlib2FyZENvdmVyLmNwcCBidWZmZXIgcmV1c2UsIHNlcmlhbGl6YXRpb24sIHJlZW50cmFuY3kgYW5kIGNsZWFudXAgd2l0aCBzeW5jaHJvbm91cyBob3N0IElPSElEIHN0dWJzLiIiIgppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgdGVtcGZpbGUKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpST09UID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0KUEFDS0FHRSA9IFJPT1QgLyAna2l0cy9zaGVuZycgaWYgKFJPT1QgLyAna2l0cy9zaGVuZycpLmlzX2RpcigpIGVsc2UgUk9PVCAvICdwYWNrYWdlJwp3aXRoIHRlbXBmaWxlLlRlbXBvcmFyeURpcmVjdG9yeSgpIGFzIHRtcDoKICAgIGNvZGVjID0gUGF0aCh0bXApIC8gJ1duODAzMC5vJwogICAgc2FuaXRpemUgPSBbJy1nJywgJy1PMScsICctZnNhbml0aXplPWFkZHJlc3MsdW5kZWZpbmVkJ10KICAgIHN1YnByb2Nlc3MucnVuKFsnY2MnLCAnLXN0ZD1jMTEnLCAqc2FuaXRpemUsICctYycsIHN0cihQQUNLQUdFIC8gJ1duODAzMC5jJyksICctbycsIHN0cihjb2RlYyldLCBjaGVjaz1UcnVlKQogICAgZm9yIG1hY29zIGluICgwLCAxKToKICAgICAgICBleGUgPSBQYXRoKHRtcCkgLyBmJ2tleWJvYXJkLWNvdmVyLXttYWNvc30nCiAgICAgICAgc3VicHJvY2Vzcy5ydW4oWydjKysnLCAnLXN0ZD1jKysxNycsICctV2FsbCcsICctV2V4dHJhJywgJy1XZXJyb3InLCAqc2FuaXRpemUsIGYnLURYTlVfVEFSR0VUX09TX09TWD17bWFjb3N9JywKICAgICAgICAgICAgICAgICAgICAgICAgJy1JJywgc3RyKFBBQ0tBR0UgLyAndGVzdHMva2V5Ym9hcmQtaGlkJyksIHN0cihQQUNLQUdFIC8gJ3Rlc3RzL2tleWJvYXJkX2NvdmVyX2hvc3QuY3BwJyksCiAgICAgICAgICAgICAgICAgICAgICAgIHN0cihjb2RlYyksICctbycsIHN0cihleGUpXSwgY2hlY2s9VHJ1ZSkKICAgICAgICBzdWJwcm9jZXNzLnJ1bihbc3RyKGV4ZSldLCBjaGVjaz1UcnVlKQo=
+#!/usr/bin/env python3
+"""Exercise KeyboardCover.cpp buffer reuse, serialization, reentrancy and cleanup with synchronous host IOHID stubs."""
+import subprocess
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+PACKAGE = ROOT / 'kits/sheng' if (ROOT / 'kits/sheng').is_dir() else ROOT / 'package'
+with tempfile.TemporaryDirectory() as tmp:
+    codec = Path(tmp) / 'Wn8030.o'
+    sanitize = ['-g', '-O1', '-fsanitize=address,undefined']
+    subprocess.run(['cc', '-std=c11', *sanitize, '-c', str(PACKAGE / 'Wn8030.c'), '-o', str(codec)], check=True)
+    for macos in (0, 1):
+        exe = Path(tmp) / f'keyboard-cover-{macos}'
+        subprocess.run(['c++', '-std=c++17', '-Wall', '-Wextra', '-Werror', *sanitize, f'-DXNU_TARGET_OS_OSX={macos}',
+                        '-I', str(PACKAGE / 'tests/keyboard-hid'), str(PACKAGE / 'tests/keyboard_cover_host.cpp'),
+                        str(codec), '-o', str(exe)], check=True)
+        subprocess.run([str(exe)], check=True)

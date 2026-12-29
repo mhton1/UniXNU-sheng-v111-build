@@ -1,1 +1,84 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJEZXJpdmUgZXhhY3QgZW5hYmxlZCBib2FyZCBPUFBzL0JDTSBwb2xpY3k7IG5vIGhhcmR3YXJlIGlucHV0cyBpbnZlbnRlZC4iIiIKaW1wb3J0IGhhc2hsaWIsanNvbixyZSxzdWJwcm9jZXNzLHN5cwpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKUk9PVD1QYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpkZWYgc2hhKHApOnJldHVybiBoYXNobGliLnNoYTI1NihwLnJlYWRfYnl0ZXMoKSkuaGV4ZGlnZXN0KCkKZGVmIHByZXBhcmUoKToKIHN1YnByb2Nlc3MucnVuKFtzeXMuZXhlY3V0YWJsZSxST09ULydraXRzL3NoZW5nL2F1ZGl0LWFkcmVuby1wbGF0Zm9ybS5weSddLGNoZWNrPVRydWUsdGltZW91dD0zMCkKIHBpbnM9anNvbi5sb2FkcygoUk9PVC8nc2NyaXB0cy9kYXRhL2FkcmVuby1pbnB1dHMuanNvbicpLnJlYWRfdGV4dCgpKTtkdGI9Uk9PVC8nYnVpbGQvYWRyZW5vLWZpcm13YXJlL3NoZW5nLmR0YicKIGRlZiBwcm9wKG5vZGUsbmFtZSxraW5kPSd4Jyk6CiAgcmV0dXJuIHN1YnByb2Nlc3MuY2hlY2tfb3V0cHV0KFsnZmR0Z2V0JywnLXQnLGtpbmQsZHRiLG5vZGUsbmFtZV0sdGV4dD1UcnVlKS5zcGxpdCgpCiBkZWYgY2VsbHMobm9kZSxuYW1lKTpyZXR1cm4gW2ludCh2LDE2KSBmb3IgdiBpbiBwcm9wKG5vZGUsbmFtZSldCiBkZWYgb25lKG5vZGUsbmFtZSk6CiAgdj1jZWxscyhub2RlLG5hbWUpCiAgaWYgbGVuKHYpIT0xOnJhaXNlIFN5c3RlbUV4aXQoJ0V4cGVjdGVkIG9uZSBjZWxsICcrbmFtZSkKICByZXR1cm4gdlswXQogcmVjb3Jkcz17fQogZm9yIGtpbmQsbm9kZSxtYXhfY291bnQgaW4gWygnZ3B1JywnL3NvYy9ncHVAM2QwMDAwMCcsMTYpLCgnZ211JywnL3NvYy9nbXVAM2Q2YTAwMCcsNCldOgogIHRhYmxlPW5vZGUrJy9vcHAtdGFibGUnCiAgaWYgY2VsbHMobm9kZSwnb3BlcmF0aW5nLXBvaW50cy12MicpIT1jZWxscyh0YWJsZSwncGhhbmRsZScpOnJhaXNlIFN5c3RlbUV4aXQoJ09QUCBwaGFuZGxlIGJpbmRpbmcgbWlzbWF0Y2gnKQogIGNoaWxkcmVuPXN1YnByb2Nlc3MuY2hlY2tfb3V0cHV0KFsnZmR0Z2V0JywnLWwnLGR0Yix0YWJsZV0sdGV4dD1UcnVlKS5zcGxpdCgpO2VudHJpZXM9W10KICBmb3IgY2hpbGQgaW4gY2hpbGRyZW46CiAgIHBhdGg9dGFibGUrJy8nK2NoaWxkO2tleXM9c2V0KHN1YnByb2Nlc3MuY2hlY2tfb3V0cHV0KFsnZmR0Z2V0JywnLXAnLGR0YixwYXRoXSx0ZXh0PVRydWUpLnNwbGl0KCkpCiAgIHN1cHBvcnRlZD17J29wcC1oeicsJ29wcC1sZXZlbCcsJ29wcC1wZWFrLWtCcHMnLCdxY29tLG9wcC1hY2QtbGV2ZWwnLCdwaGFuZGxlJywnc3RhdHVzJ30KICAgaWYga2V5cy1zdXBwb3J0ZWQ6cmFpc2UgU3lzdGVtRXhpdCgnVW5pbXBsZW1lbnRlZCBPUFAgcG9saWN5OiAnK3JlcHIoa2V5cy1zdXBwb3J0ZWQpKQogICBpZiAnc3RhdHVzJyBpbiBrZXlzIGFuZCBwcm9wKHBhdGgsJ3N0YXR1cycsJ3MnKSE9Wydva2F5J106Y29udGludWUKICAgaHo9Y2VsbHMocGF0aCwnb3BwLWh6JykKICAgaWYgbGVuKGh6KSE9MjpyYWlzZSBTeXN0ZW1FeGl0KCdFeHBlY3RlZCA2NC1iaXQgZnJlcXVlbmN5JykKICAgaHo9KGh6WzBdPDwzMil8aHpbMV0KICAgaWYgbm90IGh6IG9yIGh6JTEwMDAgb3IgaHovLzEwMDA+MHhmZmZmZmZmZjpyYWlzZSBTeXN0ZW1FeGl0KCdVbnJlcHJlc2VudGFibGUgT1BQIGZyZXF1ZW5jeScpCiAgIGxldmVsPW9uZShwYXRoLCdvcHAtbGV2ZWwnKQogICBpZiBub3QgMDxsZXZlbDw9NjU1MzU6cmFpc2UgU3lzdGVtRXhpdCgnVW5yZXByZXNlbnRhYmxlIEFSQyBsZXZlbCcpCiAgIGVudHJ5PWRpY3QoaHo9aHosbGV2ZWw9bGV2ZWwsa2Jwcz1vbmUocGF0aCwnb3BwLXBlYWsta0JwcycpIGlmIGtpbmQ9PSdncHUnIGVsc2UgMCwKICAgICBhY2RfcHJlc2VudD0ncWNvbSxvcHAtYWNkLWxldmVsJyBpbiBrZXlzLGFjZD1vbmUocGF0aCwncWNvbSxvcHAtYWNkLWxldmVsJykgaWYgJ3Fjb20sb3BwLWFjZC1sZXZlbCcgaW4ga2V5cyBlbHNlIDApCiAgIGlmIGtpbmQ9PSdncHUnIGFuZCBub3QgZW50cnlbJ2ticHMnXTpyYWlzZSBTeXN0ZW1FeGl0KCdNaXNzaW5nIGFjdGl2ZSBiYW5kd2lkdGgnKQogICBlbnRyaWVzLmFwcGVuZChlbnRyeSkKICBlbnRyaWVzLnNvcnQoa2V5PWxhbWJkYSBlOmVbJ2h6J10pCiAgaWYgbm90IGVudHJpZXMgb3IgbGVuKGVudHJpZXMpKzE+bWF4X2NvdW50IG9yIGxlbih7ZVsnaHonXSBmb3IgZSBpbiBlbnRyaWVzfSkhPWxlbihlbnRyaWVzKTpyYWlzZSBTeXN0ZW1FeGl0KCdJbnZhbGlkIE9QUCBjb3VudC9vcmRlcicpCiAgaWYgYW55KGVudHJpZXNbaV1bJ2xldmVsJ108ZW50cmllc1tpLTFdWydsZXZlbCddIGZvciBpIGluIHJhbmdlKDEsbGVuKGVudHJpZXMpKSk6cmFpc2UgU3lzdGVtRXhpdCgnTm9ubW9ub3RvbmljIE9QUCBsZXZlbHMnKQogIHJlY29yZHNba2luZF09W2RpY3QoaHo9MCxsZXZlbD0wLGticHM9MCxhY2RfcHJlc2VudD1GYWxzZSxhY2Q9MCldK2VudHJpZXMKIHBhdGg9J2RyaXZlcnMvZ3B1L2RybS9tc20vYWRyZW5vL2E2eHhfY2F0YWxvZy5jJztjYXRhbG9nPVJPT1QvJy5jYWNoZS9hZHJlbm8tc291cmNlJy9wYXRoCiBpZiBzaGEoY2F0YWxvZykhPXBpbnNbJ2xpbnV4J11bJ2ZpbGVzJ11bcGF0aF1bJ3NoYTI1NiddOnJhaXNlIFN5c3RlbUV4aXQoJ1Bpbm5lZCBjYXRhbG9nIG1pc21hdGNoJykKIHJlY29yZD1yZS5zZWFyY2gocidcLmNoaXBfaWRzID0gQURSRU5PX0NISVBfSURTXCgweDQzMDUwYTAxXCkoW1xzXFNdKj8pXC5wcmVlbXB0X3JlY29yZF9zaXplJyxjYXRhbG9nLnJlYWRfdGV4dCgpKVsxXQogZW50cmllcz1yZS5maW5kYWxsKHInXHtccypcLm5hbWUgPSAiKFtBLVowLTldKykiLChbXnt9XSspXH0nLHJlY29yZCkKIGlmIFtlWzBdIGZvciBlIGluIGVudHJpZXNdIT1bJ1NIMCcsJ01DMCcsJ0FDViddOnJhaXNlIFN5c3RlbUV4aXQoJ0JDTSBvcmRlciBtaXNtYXRjaCcpCiBwb2xpY2llcz1bXQogZm9yIG5hbWUsYm9keSBpbiBlbnRyaWVzOgogIGlmIG5hbWUhPSdBQ1YnOgogICBtPXJlLmZ1bGxtYXRjaChyJ1xzKlwuYnVzd2lkdGggPSAoXGQrKVxzKicsYm9keSkKICAgaWYgbm90IG06cmFpc2UgU3lzdGVtRXhpdCgnVW5yZWNvZ25pemVkIHByb3BvcnRpb25hbCBCQ00gcG9saWN5JykKICAgcG9saWNpZXMuYXBwZW5kKGRpY3QobmFtZT1uYW1lLGJ1c3dpZHRoPWludChtWzFdKSxmaXhlZD0wLHBlcmZtb2RlPTAscGVyZm1vZGVfa2Jwcz0wKSkKICBlbHNlOgogICBtPXJlLmZ1bGxtYXRjaChyJ1xzKlwuZml4ZWQgPSB0cnVlLFxzKlwucGVyZm1vZGUgPSBCSVRcKChcZCspXCksXHMqXC5wZXJmbW9kZV9idyA9IChcZCspLFxzKicsYm9keSkKICAgaWYgbm90IG0gb3IgaW50KG1bMV0pPj0xNDpyYWlzZSBTeXN0ZW1FeGl0KCdVbnJlY29nbml6ZWQgZml4ZWQgQkNNIHBvbGljeScpCiAgIHBvbGljaWVzLmFwcGVuZChkaWN0KG5hbWU9bmFtZSxidXN3aWR0aD0wLGZpeGVkPTEscGVyZm1vZGU9MTw8aW50KG1bMV0pLHBlcmZtb2RlX2ticHM9aW50KG1bMl0pKSkKIGJhbmR3aWR0aHM9c29ydGVkKHtlWydrYnBzJ10gZm9yIGUgaW4gcmVjb3Jkc1snZ3B1J119KQogb3V0PVJPT1QvJ2J1aWxkL3NoZW5nLWdtdSc7b3V0Lm1rZGlyKGV4aXN0X29rPVRydWUpCiB0ZXh0PScvKiBHZW5lcmF0ZWQgZnJvbSBwaW5uZWQgRFQvY2F0YWxvZzsgY29udGFpbnMgbm8gY29tbWFuZC1kYiB2YWx1ZXMuICovXG4jaW5jbHVkZSA8c3RkaW50Lmg+XG4nCiB0ZXh0Kz0nI2RlZmluZSBTSEVOR19HTVVfVk9URVNfQ0hJUF9JRCAweDQzMDUwYTAxdVxuJwogdGV4dCs9J3R5cGVkZWYgc3RydWN0IHt1aW50NjRfdCBoejt1aW50MzJfdCBsZXZlbCxrYnBzLGFjZF9wcmVzZW50LGFjZDt9IFNoZW5nR211T3BwO1xuJwogZm9yIGtpbmQgaW4gWydncHUnLCdnbXUnXToKICB0ZXh0Kz0nI2RlZmluZSBTSEVOR18nK2tpbmQudXBwZXIoKSsnX09QUFMgJytzdHIobGVuKHJlY29yZHNba2luZF0pKSsndVxuJwogIHRleHQrPSdzdGF0aWMgY29uc3QgU2hlbmdHbXVPcHAgc2hlbmdfJytraW5kKydfb3Bwc1tdPXtcbicKICB0ZXh0Kz0nXG4nLmpvaW4oJ3snKycsJy5qb2luKHN0cihpbnQoZVtrXSkpIGZvciBrIGluIFsnaHonLCdsZXZlbCcsJ2ticHMnLCdhY2RfcHJlc2VudCcsJ2FjZCddKSsnfSwnIGZvciBlIGluIHJlY29yZHNba2luZF0pKydcbn07XG4nCiB0ZXh0Kz0nI2RlZmluZSBTSEVOR19HUFVfQkFORFdJRFRIUyAnK3N0cihsZW4oYmFuZHdpZHRocykpKyd1XG5zdGF0aWMgY29uc3QgdWludDMyX3Qgc2hlbmdfZ3B1X2JhbmR3aWR0aHNbXT17JysnLCcuam9pbihtYXAoc3RyLGJhbmR3aWR0aHMpKSsnfTtcbicKIHRleHQrPSdzdGF0aWMgY29uc3QgQWRyZW5vSGZpQmNtIHNoZW5nX2JjbV9wb2xpY3lbM109e1xuJwogdGV4dCs9J1xuJy5qb2luKCd7LmJ1c3dpZHRoPScrc3RyKGVbJ2J1c3dpZHRoJ10pKycsLmZpeGVkPScrc3RyKGVbJ2ZpeGVkJ10pKycsLnBlcmZtb2RlPScrc3RyKGVbJ3BlcmZtb2RlJ10pKycsLnBlcmZtb2RlX2ticHM9JytzdHIoZVsncGVyZm1vZGVfa2JwcyddKSsnfSwnIGZvciBlIGluIHBvbGljaWVzKSsnXG59O1xuJwogaGVhZGVyPW91dC8nU2hlbmdHbXVWb3Rlc1NvdXJjZS5oJztoZWFkZXIud3JpdGVfdGV4dCh0ZXh0KQogZGJfbm9kZT0nL3Jlc2VydmVkLW1lbW9yeS9hb3AtY21kLWRiLXJlZ2lvbkA4MWM2MDAwMCcKIGlmIHByb3AoZGJfbm9kZSwnY29tcGF0aWJsZScsJ3MnKSE9WydxY29tLGNtZC1kYiddOnJhaXNlIFN5c3RlbUV4aXQoJ0NvbW1hbmQgREIgcmVzb3VyY2UgYmluZGluZyBtaXNtYXRjaCcpCiBkYl9yYW5nZT1jZWxscyhkYl9ub2RlLCdyZWcnKQogaWYgbGVuKGRiX3JhbmdlKSE9NDpyYWlzZSBTeXN0ZW1FeGl0KCdDb21tYW5kIERCIHJhbmdlIGZvcm1hdCBkaWZmZXJzJykKIHN1YnByb2Nlc3MucnVuKFsnZmR0Z2V0JyxkdGIsZGJfbm9kZSwnbm8tbWFwJ10sY2hlY2s9VHJ1ZSxjYXB0dXJlX291dHB1dD1UcnVlKQogZGJfYmFzZT0oZGJfcmFuZ2VbMF08PDMyKXxkYl9yYW5nZVsxXTtkYl9ieXRlcz0oZGJfcmFuZ2VbMl08PDMyKXxkYl9yYW5nZVszXQogaWYgZGJfYnl0ZXM8MTQ0IG9yIGRiX2J5dGVzPjEwNDg1NzY6cmFpc2UgU3lzdGVtRXhpdCgnVW5zdXBwb3J0ZWQgY29tbWFuZCBEQiByZXNlcnZhdGlvbiBzaXplJykKIGRiX2hlYWRlcj1vdXQvJ1NoZW5nR211Q29tbWFuZERiU291cmNlLmgnCiBkYl9oZWFkZXIud3JpdGVfdGV4dCgnLyogUGlubmVkIERUIHJlc2VydmF0aW9uLCBub3Qgb2JzZXJ2ZWQgaGFyZHdhcmUgbWVtb3J5LiAqL1xuI2RlZmluZSBTSEVOR19HTVVfQ09NTUFORF9EQl9CQVNFIFVJTlQ2NF9DKCcraGV4KGRiX2Jhc2UpKycpXG4jZGVmaW5lIFNIRU5HX0dNVV9DT01NQU5EX0RCX0JZVEVTICcrc3RyKGRiX2J5dGVzKSsndVxuJykKCiByZXBvcnQ9ZGljdChsaW51eF9yZXZpc2lvbj1waW5zWydsaW51eCddWydjb21taXQnXSxib2FyZF9yZXZpc2lvbj1waW5zWydib2FyZCddWydjb21taXQnXSxkdGJfc2hhMjU2PXNoYShkdGIpLGNhdGFsb2dfc2hhMjU2PXNoYShjYXRhbG9nKSwKICBjb21tYW5kX2RiX2Jhc2U9ZGJfYmFzZSxjb21tYW5kX2RiX2J5dGVzPWRiX2J5dGVzLGNvbW1hbmRfZGJfaGVhZGVyX3NoYTI1Nj1zaGEoZGJfaGVhZGVyKSxvcHBzPXJlY29yZHMsYmFuZHdpZHRoc19rYnBzPWJhbmR3aWR0aHMsYmNtcz1wb2xpY2llcyxnZW5lcmF0ZWRfaGVhZGVyX3NoYTI1Nj1zaGEoaGVhZGVyKSxhY3R1YWxfY29tbWFuZF9kYl9hdmFpbGFibGU9RmFsc2UsaGFyZHdhcmVfcmVhZHk9RmFsc2UpCiAob3V0Lyd2b3Rlcy1zb3VyY2UtcmVwb3J0Lmpzb24nKS53cml0ZV90ZXh0KGpzb24uZHVtcHMocmVwb3J0LGluZGVudD0yKSsnXG4nKQogcHJpbnQoJ1BBU1M6IHBpbm5lZCBlbmFibGVkIE9QUHMsIGRlZHVwbGljYXRlZCBiYW5kd2lkdGhzLCBBQ0QgYW5kIEE3NDAgQkNNIHBvbGljeTsgYWN0dWFsIGNvbW1hbmQtZGIgcmVtYWlucyBhIHJlcXVpcmVkIGlucHV0JykKIHJldHVybiBvdXQscmVwb3J0CmlmIF9fbmFtZV9fPT0nX19tYWluX18nOnByZXBhcmUoKQo=
+#!/usr/bin/env python3
+"""Derive exact enabled board OPPs/BCM policy; no hardware inputs invented."""
+import hashlib,json,re,subprocess,sys
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def prepare():
+ subprocess.run([sys.executable,ROOT/'kits/sheng/audit-adreno-platform.py'],check=True,timeout=30)
+ pins=json.loads((ROOT/'scripts/data/adreno-inputs.json').read_text());dtb=ROOT/'build/adreno-firmware/sheng.dtb'
+ def prop(node,name,kind='x'):
+  return subprocess.check_output(['fdtget','-t',kind,dtb,node,name],text=True).split()
+ def cells(node,name):return [int(v,16) for v in prop(node,name)]
+ def one(node,name):
+  v=cells(node,name)
+  if len(v)!=1:raise SystemExit('Expected one cell '+name)
+  return v[0]
+ records={}
+ for kind,node,max_count in [('gpu','/soc/gpu@3d00000',16),('gmu','/soc/gmu@3d6a000',4)]:
+  table=node+'/opp-table'
+  if cells(node,'operating-points-v2')!=cells(table,'phandle'):raise SystemExit('OPP phandle binding mismatch')
+  children=subprocess.check_output(['fdtget','-l',dtb,table],text=True).split();entries=[]
+  for child in children:
+   path=table+'/'+child;keys=set(subprocess.check_output(['fdtget','-p',dtb,path],text=True).split())
+   supported={'opp-hz','opp-level','opp-peak-kBps','qcom,opp-acd-level','phandle','status'}
+   if keys-supported:raise SystemExit('Unimplemented OPP policy: '+repr(keys-supported))
+   if 'status' in keys and prop(path,'status','s')!=['okay']:continue
+   hz=cells(path,'opp-hz')
+   if len(hz)!=2:raise SystemExit('Expected 64-bit frequency')
+   hz=(hz[0]<<32)|hz[1]
+   if not hz or hz%1000 or hz//1000>0xffffffff:raise SystemExit('Unrepresentable OPP frequency')
+   level=one(path,'opp-level')
+   if not 0<level<=65535:raise SystemExit('Unrepresentable ARC level')
+   entry=dict(hz=hz,level=level,kbps=one(path,'opp-peak-kBps') if kind=='gpu' else 0,
+     acd_present='qcom,opp-acd-level' in keys,acd=one(path,'qcom,opp-acd-level') if 'qcom,opp-acd-level' in keys else 0)
+   if kind=='gpu' and not entry['kbps']:raise SystemExit('Missing active bandwidth')
+   entries.append(entry)
+  entries.sort(key=lambda e:e['hz'])
+  if not entries or len(entries)+1>max_count or len({e['hz'] for e in entries})!=len(entries):raise SystemExit('Invalid OPP count/order')
+  if any(entries[i]['level']<entries[i-1]['level'] for i in range(1,len(entries))):raise SystemExit('Nonmonotonic OPP levels')
+  records[kind]=[dict(hz=0,level=0,kbps=0,acd_present=False,acd=0)]+entries
+ path='drivers/gpu/drm/msm/adreno/a6xx_catalog.c';catalog=ROOT/'.cache/adreno-source'/path
+ if sha(catalog)!=pins['linux']['files'][path]['sha256']:raise SystemExit('Pinned catalog mismatch')
+ record=re.search(r'\.chip_ids = ADRENO_CHIP_IDS\(0x43050a01\)([\s\S]*?)\.preempt_record_size',catalog.read_text())[1]
+ entries=re.findall(r'\{\s*\.name = "([A-Z0-9]+)",([^{}]+)\}',record)
+ if [e[0] for e in entries]!=['SH0','MC0','ACV']:raise SystemExit('BCM order mismatch')
+ policies=[]
+ for name,body in entries:
+  if name!='ACV':
+   m=re.fullmatch(r'\s*\.buswidth = (\d+)\s*',body)
+   if not m:raise SystemExit('Unrecognized proportional BCM policy')
+   policies.append(dict(name=name,buswidth=int(m[1]),fixed=0,perfmode=0,perfmode_kbps=0))
+  else:
+   m=re.fullmatch(r'\s*\.fixed = true,\s*\.perfmode = BIT\((\d+)\),\s*\.perfmode_bw = (\d+),\s*',body)
+   if not m or int(m[1])>=14:raise SystemExit('Unrecognized fixed BCM policy')
+   policies.append(dict(name=name,buswidth=0,fixed=1,perfmode=1<<int(m[1]),perfmode_kbps=int(m[2])))
+ bandwidths=sorted({e['kbps'] for e in records['gpu']})
+ out=ROOT/'build/sheng-gmu';out.mkdir(exist_ok=True)
+ text='/* Generated from pinned DT/catalog; contains no command-db values. */\n#include <stdint.h>\n'
+ text+='#define SHENG_GMU_VOTES_CHIP_ID 0x43050a01u\n'
+ text+='typedef struct {uint64_t hz;uint32_t level,kbps,acd_present,acd;} ShengGmuOpp;\n'
+ for kind in ['gpu','gmu']:
+  text+='#define SHENG_'+kind.upper()+'_OPPS '+str(len(records[kind]))+'u\n'
+  text+='static const ShengGmuOpp sheng_'+kind+'_opps[]={\n'
+  text+='\n'.join('{'+','.join(str(int(e[k])) for k in ['hz','level','kbps','acd_present','acd'])+'},' for e in records[kind])+'\n};\n'
+ text+='#define SHENG_GPU_BANDWIDTHS '+str(len(bandwidths))+'u\nstatic const uint32_t sheng_gpu_bandwidths[]={'+','.join(map(str,bandwidths))+'};\n'
+ text+='static const AdrenoHfiBcm sheng_bcm_policy[3]={\n'
+ text+='\n'.join('{.buswidth='+str(e['buswidth'])+',.fixed='+str(e['fixed'])+',.perfmode='+str(e['perfmode'])+',.perfmode_kbps='+str(e['perfmode_kbps'])+'},' for e in policies)+'\n};\n'
+ header=out/'ShengGmuVotesSource.h';header.write_text(text)
+ db_node='/reserved-memory/aop-cmd-db-region@81c60000'
+ if prop(db_node,'compatible','s')!=['qcom,cmd-db']:raise SystemExit('Command DB resource binding mismatch')
+ db_range=cells(db_node,'reg')
+ if len(db_range)!=4:raise SystemExit('Command DB range format differs')
+ subprocess.run(['fdtget',dtb,db_node,'no-map'],check=True,capture_output=True)
+ db_base=(db_range[0]<<32)|db_range[1];db_bytes=(db_range[2]<<32)|db_range[3]
+ if db_bytes<144 or db_bytes>1048576:raise SystemExit('Unsupported command DB reservation size')
+ db_header=out/'ShengGmuCommandDbSource.h'
+ db_header.write_text('/* Pinned DT reservation, not observed hardware memory. */\n#define SHENG_GMU_COMMAND_DB_BASE UINT64_C('+hex(db_base)+')\n#define SHENG_GMU_COMMAND_DB_BYTES '+str(db_bytes)+'u\n')
+
+ report=dict(linux_revision=pins['linux']['commit'],board_revision=pins['board']['commit'],dtb_sha256=sha(dtb),catalog_sha256=sha(catalog),
+  command_db_base=db_base,command_db_bytes=db_bytes,command_db_header_sha256=sha(db_header),opps=records,bandwidths_kbps=bandwidths,bcms=policies,generated_header_sha256=sha(header),actual_command_db_available=False,hardware_ready=False)
+ (out/'votes-source-report.json').write_text(json.dumps(report,indent=2)+'\n')
+ print('PASS: pinned enabled OPPs, deduplicated bandwidths, ACD and A740 BCM policy; actual command-db remains a required input')
+ return out,report
+if __name__=='__main__':prepare()

@@ -1,1 +1,87 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVAovLyBSZWJvb3QtaW50by1mYXN0Ym9vdCBjb250cm9sIGZvciB0aGUgc2hlbmcgYm9hcmQ6IG9uZSBieXRlIG9mIHRoZSBQTUlDJ3MgU0RBTSBzY3JhdGNoIG1lbW9yeSAodGhlIGNlbGwgdGhlIHN0b2NrIGJvb3Rsb2FkZXIgcmVhZHMgYXMgdGhlCi8vIHJlYm9vdCByZWFzb24pIHdyaXR0ZW4gdGhyb3VnaCB0aGUgU1BNSSBQTUlDIGFyYml0ZXIsIHRoZW4gYSBQU0NJIFNZU1RFTV9SRVNFVC4gVGhlIHJlZ2lzdGVyIGZhY3RzIGFyZSB0aGUgU004NTUwIGRldmljZXRyZWUncwovLyAoYXJiaXRlciAiY29yZSIgMHhjNDAwMDAwLCAiY2hubHMiIDB4YzUwMDAwMCwgIm9ic3J2ciIgMHhjNDQwMDAwLCAiY25mZyIgMHhjNDJkMDAwLCBFRSAwOyBTREFNIGF0IFBNSUMgU0lEIDAgcmVnaXN0ZXIgMHg3MTAwLCByZWJvb3QtcmVhc29uCi8vIGNlbGwgYXQgYnl0ZSAweDQ4IGJpdHMgNzoxLCBib290bG9hZGVyID0gMikgYW5kIHRoZSBhcmJpdGVyJ3MgdmVyc2lvbi03IGxheW91dCBhcyB0aGUgbWFpbmxpbmUgZHJpdmVyIGRvY3VtZW50cyBpdC4KLy8gVGhlIGNvcmUgaXMgcHVyZSByZWdpc3Rlci1wb2ludGVyIGNvZGUgc28gYSBob3N0IHRlc3QgY2FuIGRyaXZlIGl0IGFnYWluc3QgYSBzb2Z0d2FyZSBtb2RlbCBvZiB0aGUgYXJiaXRlci4KI2lmbmRlZiBCT09UX1JFU0VUX0NPUkVfSAojZGVmaW5lIEJPT1RfUkVTRVRfQ09SRV9ICiNpZm5kZWYgQk9PVF9SRVNFVF9DT1JFX1RZUEVTCiNpbmNsdWRlIDxzdGRpbnQuaD4KI2VuZGlmCgplbnVtIHsKICBCUl9WRVJTSU9OX1Y3X01JTiA9IDB4NzAwMDAwMDB1LCBCUl9WRVJTSU9OX1Y4X01JTiA9IDB4ODAwMDAwMDB1LAogIEJSX0ZFQVRVUkVTID0gMHgwNCwgQlJfRkVBVFVSRVNfQVBJRFNfTUFTSyA9IDB4N2ZmdSwKICBCUl9BUElEX01BUCA9IDB4MjAwMCwgICAgICAgICAgICAgICAgICAgICAvLyBjb3JlICsgMHgyMDAwICsgNCphcGlkOiBiaXRzIDE5OjggUFBJRCwgYml0IDI0IElSUSBvd25lcgogIEJSX0NORkdfT1dORVIgPSAweDAwLCAgICAgICAgICAgICAgICAgICAgIC8vIGNuZmcgKyA0KmFwaWQ6IGJpdHMgMjowIHRoZSBFRSBhbGxvd2VkIHRvIHdyaXRlIHRoZSBBUElECiAgQlJfT0JTX0VFX1NUUklERSA9IDB4ODAwMCwgQlJfT0JTX0FQSURfU1RSSURFID0gMHgyMCwgICAvLyBvYnNlcnZlciAocmVhZCkgY2hhbm5lbHM6IDB4ODAwMCpFRSArIDB4MjAqQVBJRAogIEJSX0NITkxfQVBJRF9TVFJJREUgPSAweDEwMDAsICAgICAgICAgICAgIC8vIHJlYWQvd3JpdGUgY2hhbm5lbHM6IDB4MTAwMCpBUElECiAgQlJfQ01EID0gMHgwMCwgQlJfU1RBVFVTID0gMHgwOCwgQlJfV0RBVEEwID0gMHgxMCwgQlJfUkRBVEEwID0gMHgxOCwKICBCUl9PUF9FWFRfV1JJVEVMID0gMCwgQlJfT1BfRVhUX1JFQURMID0gMSwKICBCUl9TVEFUVVNfRE9ORSA9IDF1IDw8IDAsIEJSX1NUQVRVU19FUlJPUlMgPSAweGV1LCAgICAgIC8vIGJpdHMgMS4uMzogZmFpbGVkLCBkZW5pZWQsIGRyb3BwZWQKICBCUl9TREFNX1BQSUQgPSAweDA3MSwgQlJfUkVCT09UX0NFTEwgPSAweDQ4LAogIEJSX1JFQk9PVF9NQVNLID0gMHhmZSwgQlJfUkVCT09UX1NISUZUID0gMSwgQlJfUkVCT09UX0JPT1RMT0FERVIgPSAyLAogIEJSX1BPTExTID0gMTAwMDAwLAogIEJSX1dEVF9DT05UUk9MID0gMHg4NjAwMDAwNXUsIEJSX1dEVF9TVEFUVVMgPSAweDg2MDAwMDA2dSwKICBCUl9XRFRfUElORyA9IDB4ODYwMDAwMDd1LCBCUl9XRFRfU0VUX1RJTUUgPSAweDg2MDAwMDA4dSwKICBCUl9XRFRfRU5BQkxFID0gMywgQlJfV0RUX0RJU0FCTEUgPSAyLCBCUl9XRFRfVElNRU9VVF9NUyA9IDMwMDAwCn07CnN0cnVjdCBicl9hcmJpdGVyIHsKICB2b2xhdGlsZSB1aW50MzJfdCAqY29yZTsgICAvLyAweDMwMDAgYnl0ZXMKICB2b2xhdGlsZSB1aW50MzJfdCAqY25mZzsgICAvLyAweDQwMDAgYnl0ZXMKICB1aW50OF90IGVlOwp9OwpzdHJ1Y3QgYnJfZm91bmQge3VpbnQzMl90IHZlcnNpb24sIGFwaWRzOyBpbnQgYXBpZCwgb3duZXI7fTsKCnN0YXRpYyBpbmxpbmUgdWludDMyX3QgYnJfY21kKHVpbnQ4X3Qgb3AsIHVpbnQ4X3QgYnl0ZV9hZGRyLCB1aW50OF90IGJjKSB7cmV0dXJuICgodWludDMyX3Qpb3AgPDwgMjcpIHwgKCh1aW50MzJfdClieXRlX2FkZHIgPDwgNCkgfCAoYmMgJiA3dSk7fQoKLy8gVmVyc2lvbiwgQVBJRCBjb3VudCBhbmQgdGhlIEFQSUQgdGhhdCBzZXJ2ZXMgdGhlIFNEQU0gcGVyaXBoZXJhbCBmb3IgdGhpcyBFRS4gMCBvbiBzdWNjZXNzOyBldmVyeSByZWZ1c2FsIGhhcyBpdHMgb3duIGNvZGUuCnN0YXRpYyBpbmxpbmUgaW50IGJyX2ZpbmQoY29uc3Qgc3RydWN0IGJyX2FyYml0ZXIgKmEsIHN0cnVjdCBicl9mb3VuZCAqZikgewogIGYtPnZlcnNpb24gPSBhLT5jb3JlWzBdOyBmLT5hcGlkcyA9IGEtPmNvcmVbQlJfRkVBVFVSRVMgLyA0XSAmIEJSX0ZFQVRVUkVTX0FQSURTX01BU0s7IGYtPmFwaWQgPSAtMTsgZi0+b3duZXIgPSAtMTsKICBpZiAoZi0+dmVyc2lvbiA8IEJSX1ZFUlNJT05fVjdfTUlOIHx8IGYtPnZlcnNpb24gPj0gQlJfVkVSU0lPTl9WOF9NSU4pIHJldHVybiAxOyAgIC8vIG5vdCB0aGUgbGF5b3V0IHRoaXMgY29kZSBrbm93cwogIGlmICghZi0+YXBpZHMgfHwgZi0+YXBpZHMgPiAxMDI0KSByZXR1cm4gMjsKICBmb3IgKHVpbnQzMl90IGkgPSAwOyBpIDwgZi0+YXBpZHM7ICsraSkgewogICAgdWludDMyX3QgbWFwID0gYS0+Y29yZVsoQlJfQVBJRF9NQVAgKyA0ICogaSkgLyA0XTsKICAgIGlmICghbWFwIHx8ICgobWFwID4+IDgpICYgMHhmZmYpICE9IEJSX1NEQU1fUFBJRCkgY29udGludWU7CiAgICBpbnQgb3duZXIgPSAoaW50KShhLT5jbmZnWyhCUl9DTkZHX09XTkVSICsgNCAqIGkpIC8gNF0gJiA3dSk7CiAgICAvLyBBcyB0aGUgbWFpbmxpbmUgZHJpdmVyIHBpY2tzIGl0OiB0aGUgZmlyc3QgbWFwcGluZywgcmVwbGFjZWQgYnkgb25lIHRoaXMgRUUgb3ducy4KICAgIGlmIChmLT5hcGlkIDwgMCB8fCBvd25lciA9PSBhLT5lZSkge2YtPmFwaWQgPSAoaW50KWk7IGYtPm93bmVyID0gb3duZXI7fQogIH0KICByZXR1cm4gZi0+YXBpZCA8IDAgPyAzIDogMDsKfQpzdGF0aWMgaW5saW5lIGludCBicl93YWl0KHZvbGF0aWxlIHVpbnQzMl90ICpiYXNlKSB7CiAgZm9yICh1bnNpZ25lZCBuID0gMDsgbiA8IEJSX1BPTExTOyArK24pIHsKICAgIHVpbnQzMl90IHMgPSBiYXNlW0JSX1NUQVRVUyAvIDRdOwogICAgaWYgKHMgJiBCUl9TVEFUVVNfRE9ORSkgcmV0dXJuIChzICYgQlJfU1RBVFVTX0VSUk9SUykgPyAyIDogMDsKICB9CiAgcmV0dXJuIDE7Cn0KLy8gT25lIGJ5dGUgb2YgdGhlIHBlcmlwaGVyYWwgdGhyb3VnaCB0aGUgb2JzZXJ2ZXIgY2hhbm5lbCBvZiB0aGlzIEVFLiBvYnMvY2huIHBvaW50IGF0IHRoZSBjaGFubmVsIGJhc2VzIChub3QgdGhlIGFwaWQncyBjaGFubmVsKS4Kc3RhdGljIGlubGluZSBpbnQgYnJfcmVhZDgodm9sYXRpbGUgdWludDMyX3QgKm9icywgY29uc3Qgc3RydWN0IGJyX2FyYml0ZXIgKmEsIGludCBhcGlkLCB1aW50OF90IGJ5dGVfYWRkciwgdWludDhfdCAqdmFsdWUpIHsKICB2b2xhdGlsZSB1aW50MzJfdCAqY2ggPSBvYnMgKyAoQlJfT0JTX0VFX1NUUklERSAqIGEtPmVlICsgQlJfT0JTX0FQSURfU1RSSURFICogKHVpbnQzMl90KWFwaWQpIC8gNDsKICBjaFtCUl9DTUQgLyA0XSA9IGJyX2NtZChCUl9PUF9FWFRfUkVBREwsIGJ5dGVfYWRkciwgMCk7CiAgaW50IHJjID0gYnJfd2FpdChjaCk7CiAgaWYgKHJjKSByZXR1cm4gcmM7CiAgKnZhbHVlID0gKHVpbnQ4X3QpY2hbQlJfUkRBVEEwIC8gNF07CiAgcmV0dXJuIDA7Cn0Kc3RhdGljIGlubGluZSBpbnQgYnJfd3JpdGU4KHZvbGF0aWxlIHVpbnQzMl90ICpjaG4sIGludCBhcGlkLCB1aW50OF90IGJ5dGVfYWRkciwgdWludDhfdCB2YWx1ZSkgewogIHZvbGF0aWxlIHVpbnQzMl90ICpjaCA9IGNobiArIChCUl9DSE5MX0FQSURfU1RSSURFICogKHVpbnQzMl90KWFwaWQpIC8gNDsKICBjaFtCUl9XREFUQTAgLyA0XSA9IHZhbHVlOwogIGNoW0JSX0NNRCAvIDRdID0gYnJfY21kKEJSX09QX0VYVF9XUklURUwsIGJ5dGVfYWRkciwgMCk7CiAgcmV0dXJuIGJyX3dhaXQoY2gpOwp9Ci8vIFNldHMgdGhlIHJlYm9vdC1yZWFzb24gY2VsbCB0byAiYm9vdGxvYWRlciIsIGxlYXZpbmcgYml0IDAsIGFuZCByZWFkcyBpdCBiYWNrLiAwID0gd3JpdHRlbiBhbmQgdmVyaWZpZWQuCnN0YXRpYyBpbmxpbmUgaW50IGJyX3NldF9ib290bG9hZGVyKHZvbGF0aWxlIHVpbnQzMl90ICpvYnMsIHZvbGF0aWxlIHVpbnQzMl90ICpjaG4sIGNvbnN0IHN0cnVjdCBicl9hcmJpdGVyICphLCBpbnQgYXBpZCwgdWludDhfdCAqYmVmb3JlLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB1aW50OF90ICphZnRlcikgewogIGludCByYyA9IGJyX3JlYWQ4KG9icywgYSwgYXBpZCwgQlJfUkVCT09UX0NFTEwsIGJlZm9yZSk7CiAgaWYgKHJjKSByZXR1cm4gMTAgKyByYzsKICB1aW50OF90IG5leHQgPSAodWludDhfdCkoKCpiZWZvcmUgJiB+QlJfUkVCT09UX01BU0spIHwgKEJSX1JFQk9PVF9CT09UTE9BREVSIDw8IEJSX1JFQk9PVF9TSElGVCkpOwogIHJjID0gYnJfd3JpdGU4KGNobiwgYXBpZCwgQlJfUkVCT09UX0NFTEwsIG5leHQpOwogIGlmIChyYykgcmV0dXJuIDIwICsgcmM7CiAgcmMgPSBicl9yZWFkOChvYnMsIGEsIGFwaWQsIEJSX1JFQk9PVF9DRUxMLCBhZnRlcik7CiAgaWYgKHJjKSByZXR1cm4gMzAgKyByYzsKICByZXR1cm4gKmFmdGVyID09IG5leHQgPyAwIDogNDA7Cn0KI2VuZGlmCg==
+// SPDX-License-Identifier: MIT
+// Reboot-into-fastboot control for the sheng board: one byte of the PMIC's SDAM scratch memory (the cell the stock bootloader reads as the
+// reboot reason) written through the SPMI PMIC arbiter, then a PSCI SYSTEM_RESET. The register facts are the SM8550 devicetree's
+// (arbiter "core" 0xc400000, "chnls" 0xc500000, "obsrvr" 0xc440000, "cnfg" 0xc42d000, EE 0; SDAM at PMIC SID 0 register 0x7100, reboot-reason
+// cell at byte 0x48 bits 7:1, bootloader = 2) and the arbiter's version-7 layout as the mainline driver documents it.
+// The core is pure register-pointer code so a host test can drive it against a software model of the arbiter.
+#ifndef BOOT_RESET_CORE_H
+#define BOOT_RESET_CORE_H
+#ifndef BOOT_RESET_CORE_TYPES
+#include <stdint.h>
+#endif
+
+enum {
+  BR_VERSION_V7_MIN = 0x70000000u, BR_VERSION_V8_MIN = 0x80000000u,
+  BR_FEATURES = 0x04, BR_FEATURES_APIDS_MASK = 0x7ffu,
+  BR_APID_MAP = 0x2000,                     // core + 0x2000 + 4*apid: bits 19:8 PPID, bit 24 IRQ owner
+  BR_CNFG_OWNER = 0x00,                     // cnfg + 4*apid: bits 2:0 the EE allowed to write the APID
+  BR_OBS_EE_STRIDE = 0x8000, BR_OBS_APID_STRIDE = 0x20,   // observer (read) channels: 0x8000*EE + 0x20*APID
+  BR_CHNL_APID_STRIDE = 0x1000,             // read/write channels: 0x1000*APID
+  BR_CMD = 0x00, BR_STATUS = 0x08, BR_WDATA0 = 0x10, BR_RDATA0 = 0x18,
+  BR_OP_EXT_WRITEL = 0, BR_OP_EXT_READL = 1,
+  BR_STATUS_DONE = 1u << 0, BR_STATUS_ERRORS = 0xeu,      // bits 1..3: failed, denied, dropped
+  BR_SDAM_PPID = 0x071, BR_REBOOT_CELL = 0x48,
+  BR_REBOOT_MASK = 0xfe, BR_REBOOT_SHIFT = 1, BR_REBOOT_BOOTLOADER = 2,
+  BR_POLLS = 100000,
+  BR_WDT_CONTROL = 0x86000005u, BR_WDT_STATUS = 0x86000006u,
+  BR_WDT_PING = 0x86000007u, BR_WDT_SET_TIME = 0x86000008u,
+  BR_WDT_ENABLE = 3, BR_WDT_DISABLE = 2, BR_WDT_TIMEOUT_MS = 30000
+};
+struct br_arbiter {
+  volatile uint32_t *core;   // 0x3000 bytes
+  volatile uint32_t *cnfg;   // 0x4000 bytes
+  uint8_t ee;
+};
+struct br_found {uint32_t version, apids; int apid, owner;};
+
+static inline uint32_t br_cmd(uint8_t op, uint8_t byte_addr, uint8_t bc) {return ((uint32_t)op << 27) | ((uint32_t)byte_addr << 4) | (bc & 7u);}
+
+// Version, APID count and the APID that serves the SDAM peripheral for this EE. 0 on success; every refusal has its own code.
+static inline int br_find(const struct br_arbiter *a, struct br_found *f) {
+  f->version = a->core[0]; f->apids = a->core[BR_FEATURES / 4] & BR_FEATURES_APIDS_MASK; f->apid = -1; f->owner = -1;
+  if (f->version < BR_VERSION_V7_MIN || f->version >= BR_VERSION_V8_MIN) return 1;   // not the layout this code knows
+  if (!f->apids || f->apids > 1024) return 2;
+  for (uint32_t i = 0; i < f->apids; ++i) {
+    uint32_t map = a->core[(BR_APID_MAP + 4 * i) / 4];
+    if (!map || ((map >> 8) & 0xfff) != BR_SDAM_PPID) continue;
+    int owner = (int)(a->cnfg[(BR_CNFG_OWNER + 4 * i) / 4] & 7u);
+    // As the mainline driver picks it: the first mapping, replaced by one this EE owns.
+    if (f->apid < 0 || owner == a->ee) {f->apid = (int)i; f->owner = owner;}
+  }
+  return f->apid < 0 ? 3 : 0;
+}
+static inline int br_wait(volatile uint32_t *base) {
+  for (unsigned n = 0; n < BR_POLLS; ++n) {
+    uint32_t s = base[BR_STATUS / 4];
+    if (s & BR_STATUS_DONE) return (s & BR_STATUS_ERRORS) ? 2 : 0;
+  }
+  return 1;
+}
+// One byte of the peripheral through the observer channel of this EE. obs/chn point at the channel bases (not the apid's channel).
+static inline int br_read8(volatile uint32_t *obs, const struct br_arbiter *a, int apid, uint8_t byte_addr, uint8_t *value) {
+  volatile uint32_t *ch = obs + (BR_OBS_EE_STRIDE * a->ee + BR_OBS_APID_STRIDE * (uint32_t)apid) / 4;
+  ch[BR_CMD / 4] = br_cmd(BR_OP_EXT_READL, byte_addr, 0);
+  int rc = br_wait(ch);
+  if (rc) return rc;
+  *value = (uint8_t)ch[BR_RDATA0 / 4];
+  return 0;
+}
+static inline int br_write8(volatile uint32_t *chn, int apid, uint8_t byte_addr, uint8_t value) {
+  volatile uint32_t *ch = chn + (BR_CHNL_APID_STRIDE * (uint32_t)apid) / 4;
+  ch[BR_WDATA0 / 4] = value;
+  ch[BR_CMD / 4] = br_cmd(BR_OP_EXT_WRITEL, byte_addr, 0);
+  return br_wait(ch);
+}
+// Sets the reboot-reason cell to "bootloader", leaving bit 0, and reads it back. 0 = written and verified.
+static inline int br_set_bootloader(volatile uint32_t *obs, volatile uint32_t *chn, const struct br_arbiter *a, int apid, uint8_t *before,
+                                    uint8_t *after) {
+  int rc = br_read8(obs, a, apid, BR_REBOOT_CELL, before);
+  if (rc) return 10 + rc;
+  uint8_t next = (uint8_t)((*before & ~BR_REBOOT_MASK) | (BR_REBOOT_BOOTLOADER << BR_REBOOT_SHIFT));
+  rc = br_write8(chn, apid, BR_REBOOT_CELL, next);
+  if (rc) return 20 + rc;
+  rc = br_read8(obs, a, apid, BR_REBOOT_CELL, after);
+  if (rc) return 30 + rc;
+  return *after == next ? 0 : 40;
+}
+#endif

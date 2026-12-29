@@ -1,1 +1,166 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gSG9zdCB0ZXN0IG9mIHRoZSBmaXJtd2FyZSBwYXJ0aXRpb24gcmVhZGVyOiBGYXRWb2x1bWUgb3ZlciBhIHZvbHVtZSBpbWFnZSBtYWRlIGJ5IGFuIGluZGVwZW5kZW50IHRvb2wsIGFuZCB0aGUgc3BsaXQgaW1hZ2UgdmlldyBvZgovLyBRY29tTWR0IG92ZXIgdGhlIHBpZWNlcyBmb3VuZCBpbiBpdC4KLy8gICBtb2RlbS1mdy1ob3N0IFZPTFVNRS5pbWcgaW1hZ2UvTkFNRSBKT0lORUQubWJuIFtpbWFnZS9GUkFHTUVOVEVEIEVYUEVDVEVEXQovLyByZWFkcyBpbWFnZS9OQU1FLmIwMC4uIGZyb20gdGhlIHZvbHVtZSwgY29tcGFyZXMgdGhlIGpvaW5lZCB2aWV3ICh3aG9sZSwgaW4gb2RkIGNodW5rcywgYW5kIGFjcm9zcyBwaWVjZSBlZGdlcykgd2l0aCBKT0lORUQubWJuLCB3aGljaAovLyB0aGUgcnVubmVyIG1hZGUgb24gaXRzIG93biwgYW5kIHBhcnNlcyBpdCBhcyBmaXJtd2FyZTsgb3B0aW9uYWxseSByZWFkcyBhIGZyYWdtZW50ZWQgZmlsZSBhbmQgY29tcGFyZXMgaXQgdG9vLgojaW5jbHVkZSA8c3RkaW8uaD4KI2luY2x1ZGUgPHN0ZGxpYi5oPgojaW5jbHVkZSA8c3RyaW5nLmg+CiNpbmNsdWRlICIuLi9GYXRWb2x1bWUuaCIKI2luY2x1ZGUgIi4uL1Fjb21NZHQuaCIKCnN0YXRpYyB1bnNpZ25lZCBjaGVja3M7CiNkZWZpbmUgQ0hFQ0soeCkgZG8ge2lmICghKHgpKSB7ZnByaW50ZihzdGRlcnIsICIlczolZDogJXNcbiIsIF9fRklMRV9fLCBfX0xJTkVfXywgI3gpOyBleGl0KDEpO30gKytjaGVja3M7fSB3aGlsZSAoMCkKCnN0YXRpYyB1aW50OF90ICpzbHVycChjb25zdCBjaGFyICpwYXRoLCBzaXplX3QgKnNpemUpCnsKICAgIEZJTEUgKmYgPSBmb3BlbihwYXRoLCAicmIiKTsKICAgIENIRUNLKGYpOwogICAgZnNlZWsoZiwgMCwgU0VFS19FTkQpOwogICAgKnNpemUgPSAoc2l6ZV90KWZ0ZWxsKGYpOwogICAgZnNlZWsoZiwgMCwgU0VFS19TRVQpOwogICAgdWludDhfdCAqZGF0YSA9IG1hbGxvYygqc2l6ZSA/ICpzaXplIDogMSk7CiAgICBDSEVDSyhkYXRhICYmIGZyZWFkKGRhdGEsIDEsICpzaXplLCBmKSA9PSAqc2l6ZSk7CiAgICBmY2xvc2UoZik7CiAgICByZXR1cm4gZGF0YTsKfQoKdHlwZWRlZiBzdHJ1Y3Qge2NvbnN0IHVpbnQ4X3QgKmRhdGE7IHNpemVfdCBzaXplOyB1bnNpZ25lZCByZWFkczt9IERpc2s7CnN0YXRpYyBpbnQgZGlza19yZWFkKHZvaWQgKmNvbnRleHQsIHVpbnQ2NF90IG9mZnNldCwgdm9pZCAqdG8sIHNpemVfdCBsZW5ndGgpCnsKICAgIERpc2sgKmQgPSBjb250ZXh0OwogICAgZC0+cmVhZHMrKzsKICAgIGlmIChvZmZzZXQgPiBkLT5zaXplIHx8IGxlbmd0aCA+IGQtPnNpemUgLSBvZmZzZXQpIHJldHVybiAtMTsKICAgIG1lbWNweSh0bywgZC0+ZGF0YSArIG9mZnNldCwgbGVuZ3RoKTsKICAgIHJldHVybiAwOwp9Cgp0eXBlZGVmIHN0cnVjdCB7RmF0Vm9sdW1lICp2b2x1bWU7IEZhdEZpbGUgZmlsZVtRQ09NX01EVF9NQVhfU0VHTUVOVFNdO30gUGllY2VzOwpzdGF0aWMgaW50IHBpZWNlX3JlYWQodm9pZCAqY29udGV4dCwgdW5zaWduZWQgcGllY2UsIHVpbnQ2NF90IG9mZnNldCwgdm9pZCAqdG8sIHNpemVfdCBsZW5ndGgpCnsKICAgIFBpZWNlcyAqcCA9IGNvbnRleHQ7CiAgICByZXR1cm4gZmF0X3JlYWQocC0+dm9sdW1lLCAmcC0+ZmlsZVtwaWVjZV0sIG9mZnNldCwgdG8sIGxlbmd0aCk7Cn0Kc3RhdGljIGludCBqb2luZWRfcmVhZCh2b2lkICpjb250ZXh0LCB1aW50NjRfdCBvZmZzZXQsIHZvaWQgKnRvLCBzaXplX3QgbGVuZ3RoKQp7CiAgICB2b2lkICoqYyA9IGNvbnRleHQ7CiAgICByZXR1cm4gcWNvbV9tZHRfc3BsaXRfcmVhZChjWzBdLCBwaWVjZV9yZWFkLCBjWzFdLCBvZmZzZXQsIHRvLCBsZW5ndGgpOwp9CgppbnQgbWFpbihpbnQgYXJnYywgY2hhciAqKmFyZ3YpCnsKICAgIENIRUNLKGFyZ2MgPT0gNCB8fCBhcmdjID09IDYpOwogICAgc2l6ZV90IGRpc2tfc2l6ZSwgam9pbmVkX3NpemU7CiAgICBEaXNrIGRpc2sgPSB7MH07CiAgICBkaXNrLmRhdGEgPSBzbHVycChhcmd2WzFdLCAmZGlza19zaXplKTsKICAgIGRpc2suc2l6ZSA9IGRpc2tfc2l6ZTsKICAgIGNvbnN0IHVpbnQ4X3QgKmpvaW5lZCA9IHNsdXJwKGFyZ3ZbM10sICZqb2luZWRfc2l6ZSk7CiAgICBzdGF0aWMgRmF0Vm9sdW1lIHY7CiAgICBDSEVDSyhmYXRfbW91bnQoJnYsIGRpc2suc2l6ZSwgZGlza19yZWFkLCAmZGlzaykgPT0gRmF0T2spOwoKICAgIC8qIGxvb2t1cHM6IGFueSBjYXNlLCBtaXNzaW5nIG5hbWVzLCBhIGZpbGUgdXNlZCBhcyBhIGRpcmVjdG9yeSwgYSBkaXJlY3RvcnkgcmVhZCBhcyBhIGZpbGUgKi8KICAgIEZhdEZpbGUgZiwgZGlyOwogICAgY2hhciBwYXRoWzY0XTsKICAgIHNucHJpbnRmKHBhdGgsIHNpemVvZiBwYXRoLCAiJXMuYjAwIiwgYXJndlsyXSk7CiAgICBDSEVDSyhmYXRfb3BlbigmdiwgcGF0aCwgJmYpID09IEZhdE9rICYmICFmLmRpcmVjdG9yeSAmJiBmLnNpemUgPj0gNTIpOwogICAgZm9yIChjaGFyICpjID0gcGF0aDsgKmM7ICsrYykgaWYgKCpjID49ICdhJyAmJiAqYyA8PSAneicpICpjIC09IDMyOwogICAgRmF0RmlsZSBnOwogICAgQ0hFQ0soZmF0X29wZW4oJnYsIHBhdGgsICZnKSA9PSBGYXRPayAmJiBnLmZpcnN0X2NsdXN0ZXIgPT0gZi5maXJzdF9jbHVzdGVyICYmIGcuc2l6ZSA9PSBmLnNpemUpOwogICAgQ0hFQ0soZmF0X29wZW4oJnYsICJpbWFnZS9ub3N1Y2guYjAwIiwgJmcpID09IEZhdE5vdEZvdW5kKTsKICAgIENIRUNLKGZhdF9vcGVuKCZ2LCAiaW1hZ2UvYS5sb25nLm5hbWUiLCAmZykgPT0gRmF0Tm90Rm91bmQpOwogICAgQ0hFQ0soZmF0X29wZW4oJnYsICJpbWFnZS90b29sb25nbmFtZS5iMDAiLCAmZykgPT0gRmF0Tm90Rm91bmQpOwogICAgc25wcmludGYocGF0aCwgc2l6ZW9mIHBhdGgsICIlcy5iMDAveCIsIGFyZ3ZbMl0pOwogICAgQ0hFQ0soZmF0X29wZW4oJnYsIHBhdGgsICZnKSA9PSBGYXROb3REaXJlY3RvcnkpOwogICAgQ0hFQ0soZmF0X29wZW4oJnYsICJpbWFnZSIsICZkaXIpID09IEZhdE9rICYmIGRpci5kaXJlY3RvcnkpOwogICAgdWludDhfdCBieXRlOwogICAgQ0hFQ0soZmF0X3JlYWQoJnYsICZkaXIsIDAsICZieXRlLCAxKSA9PSBGYXRJc0RpcmVjdG9yeSk7CiAgICBDSEVDSyhmYXRfcmVhZCgmdiwgJmYsIGYuc2l6ZSwgJmJ5dGUsIDEpID09IEZhdFJhbmdlKTsKICAgIENIRUNLKGZhdF9yZWFkKCZ2LCAmZiwgZi5zaXplLCAmYnl0ZSwgMCkgPT0gRmF0T2spOwoKICAgIC8qIHRoZSBzcGxpdCBpbWFnZSAqLwogICAgdWludDhfdCAqaGVhZGVycyA9IG1hbGxvYyhmLnNpemUpOwogICAgQ0hFQ0soZmF0X3JlYWQoJnYsICZmLCAwLCBoZWFkZXJzLCBmLnNpemUpID09IEZhdE9rKTsKICAgIFFjb21NZHRTcGxpdCBzcGxpdDsKICAgIENIRUNLKHFjb21fbWR0X3NwbGl0KCZzcGxpdCwgaGVhZGVycywgZi5zaXplKSA9PSBRY29tTWR0T2spOwogICAgQ0hFQ0soc3BsaXQuc2l6ZSA9PSBqb2luZWRfc2l6ZSk7CiAgICBzdGF0aWMgUGllY2VzIHBpZWNlczsKICAgIHBpZWNlcy52b2x1bWUgPSAmdjsKICAgIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCBzcGxpdC5jb3VudDsgKytpKSB7CiAgICAgICAgaWYgKCFzcGxpdC5waWVjZVtpXS5zaXplKSBjb250aW51ZTsKICAgICAgICBzbnByaW50ZihwYXRoLCBzaXplb2YgcGF0aCwgIiVzLmIlMDJ1IiwgYXJndlsyXSwgaSk7CiAgICAgICAgQ0hFQ0soZmF0X29wZW4oJnYsIHBhdGgsICZwaWVjZXMuZmlsZVtpXSkgPT0gRmF0T2spOwogICAgICAgIENIRUNLKHBpZWNlcy5maWxlW2ldLnNpemUgPj0gc3BsaXQucGllY2VbaV0uc2l6ZSk7CiAgICB9CiAgICB1aW50OF90ICphbGwgPSBtYWxsb2Moam9pbmVkX3NpemUpOwogICAgQ0hFQ0socWNvbV9tZHRfc3BsaXRfcmVhZCgmc3BsaXQsIHBpZWNlX3JlYWQsICZwaWVjZXMsIDAsIGFsbCwgam9pbmVkX3NpemUpID09IFFjb21NZHRPayk7CiAgICBDSEVDSyghbWVtY21wKGFsbCwgam9pbmVkLCBqb2luZWRfc2l6ZSkpOwogICAgLyogb2RkIGNodW5rIHNpemVzIGNyb3NzIGNsdXN0ZXIsIHBpZWNlIGFuZCBnYXAgZWRnZXMgKi8KICAgIGNvbnN0IHNpemVfdCBzdGVwc1tdID0gezEsIDcsIDQwOTUsIDQwOTcsIDE2MzgzLCA2NTUzN307CiAgICBmb3IgKHVuc2lnbmVkIHMgPSAwOyBzIDwgc2l6ZW9mIHN0ZXBzIC8gc2l6ZW9mIHN0ZXBzWzBdOyArK3MpIHsKICAgICAgICBpZiAoam9pbmVkX3NpemUgLyBzdGVwc1tzXSA+IDIwMDAwMCkgY29udGludWU7ICAvKiBlYWNoIHJlYWQgd2Fsa3MgaXRzIGNoYWluIGZyb20gdGhlIHN0YXJ0OiBrZWVwIHRoZSBiaWcgaW1hZ2VzIHF1aWNrICovCiAgICAgICAgbWVtc2V0KGFsbCwgMHhhNSwgam9pbmVkX3NpemUpOwogICAgICAgIGZvciAoc2l6ZV90IGF0ID0gMDsgYXQgPCBqb2luZWRfc2l6ZTsgYXQgKz0gc3RlcHNbc10pIHsKICAgICAgICAgICAgY29uc3Qgc2l6ZV90IG4gPSBqb2luZWRfc2l6ZSAtIGF0IDwgc3RlcHNbc10gPyBqb2luZWRfc2l6ZSAtIGF0IDogc3RlcHNbc107CiAgICAgICAgICAgIENIRUNLKHFjb21fbWR0X3NwbGl0X3JlYWQoJnNwbGl0LCBwaWVjZV9yZWFkLCAmcGllY2VzLCBhdCwgYWxsICsgYXQsIG4pID09IFFjb21NZHRPayk7CiAgICAgICAgfQogICAgICAgIENIRUNLKCFtZW1jbXAoYWxsLCBqb2luZWQsIGpvaW5lZF9zaXplKSk7CiAgICB9CiAgICBmb3IgKHVuc2lnbmVkIGkgPSAxOyBpIDwgc3BsaXQuY291bnQ7ICsraSkgewogICAgICAgIGlmICghc3BsaXQucGllY2VbaV0uc2l6ZSkgY29udGludWU7CiAgICAgICAgY29uc3QgdWludDY0X3QgZWRnZSA9IHNwbGl0LnBpZWNlW2ldLm9mZnNldDsKICAgICAgICBjb25zdCBzaXplX3QgbiA9IGpvaW5lZF9zaXplIC0gZWRnZSA8IDY0ID8gam9pbmVkX3NpemUgLSBlZGdlIDogNjQ7CiAgICAgICAgQ0hFQ0soZWRnZSA+PSA2NCk7CiAgICAgICAgQ0hFQ0socWNvbV9tZHRfc3BsaXRfcmVhZCgmc3BsaXQsIHBpZWNlX3JlYWQsICZwaWVjZXMsIGVkZ2UgLSA2NCwgYWxsLCA2NCArIG4pID09IFFjb21NZHRPayk7CiAgICAgICAgQ0hFQ0soIW1lbWNtcChhbGwsIGpvaW5lZCArIGVkZ2UgLSA2NCwgNjQgKyBuKSk7CiAgICB9CiAgICBDSEVDSyhxY29tX21kdF9zcGxpdF9yZWFkKCZzcGxpdCwgcGllY2VfcmVhZCwgJnBpZWNlcywgam9pbmVkX3NpemUsIGFsbCwgMSkgPT0gUWNvbU1kdE91dHNpZGUpOwoKICAgIC8qIHRoZSBqb2luZWQgdmlldyBwYXJzZXMgYXMgZmlybXdhcmUgYW5kIGdpdmVzIHRoZSBzYW1lIG1ldGFkYXRhIGFzIHRoZSBqb2luZWQgZmlsZSAqLwogICAgUWNvbU1kdEltYWdlIGltYWdlOwogICAgdm9pZCAqY3R4WzJdID0geyZzcGxpdCwgJnBpZWNlc307CiAgICBDSEVDSyhxY29tX21kdF9wYXJzZSgmaW1hZ2UsIHNwbGl0LnNpemUsIGpvaW5lZF9yZWFkLCBjdHgpID09IFFjb21NZHRPayk7CiAgICBjb25zdCB1aW50NjRfdCBtZXRhX3NpemUgPSBxY29tX21kdF9tZXRhZGF0YV9zaXplKCZpbWFnZSk7CiAgICB1aW50OF90ICptZXRhID0gbWFsbG9jKG1ldGFfc2l6ZSk7CiAgICBDSEVDSyhxY29tX21kdF9tZXRhZGF0YSgmaW1hZ2UsIGpvaW5lZF9yZWFkLCBjdHgsIG1ldGEsIG1ldGFfc2l6ZSkgPT0gUWNvbU1kdE9rKTsKICAgIENIRUNLKCFtZW1jbXAobWV0YSwgam9pbmVkLCBpbWFnZS5oZWFkZXJfc2l6ZSkpOwogICAgQ0hFQ0soIW1lbWNtcChtZXRhICsgaW1hZ2UuaGVhZGVyX3NpemUsIGpvaW5lZCArIGltYWdlLnNlZ21lbnRbaW1hZ2UuaGFzaF0uZmlsZV9vZmZzZXQsIG1ldGFfc2l6ZSAtIGltYWdlLmhlYWRlcl9zaXplKSk7CgogICAgaWYgKGFyZ2MgPT0gNikgewogICAgICAgIHNpemVfdCBleHBlY3Rfc2l6ZTsKICAgICAgICBjb25zdCB1aW50OF90ICpleHBlY3QgPSBzbHVycChhcmd2WzVdLCAmZXhwZWN0X3NpemUpOwogICAgICAgIEZhdEZpbGUgZnJhZzsKICAgICAgICBDSEVDSyhmYXRfb3BlbigmdiwgYXJndls0XSwgJmZyYWcpID09IEZhdE9rICYmIGZyYWcuc2l6ZSA9PSBleHBlY3Rfc2l6ZSk7CiAgICAgICAgdWludDhfdCAqZ290ID0gbWFsbG9jKGV4cGVjdF9zaXplKTsKICAgICAgICBDSEVDSyhmYXRfcmVhZCgmdiwgJmZyYWcsIDAsIGdvdCwgZXhwZWN0X3NpemUpID09IEZhdE9rICYmICFtZW1jbXAoZ290LCBleHBlY3QsIGV4cGVjdF9zaXplKSk7CiAgICAgICAgQ0hFQ0soZmF0X3JlYWQoJnYsICZmcmFnLCAxMjM0NSwgZ290LCBleHBlY3Rfc2l6ZSAtIDEyMzQ1KSA9PSBGYXRPayAmJiAhbWVtY21wKGdvdCwgZXhwZWN0ICsgMTIzNDUsIGV4cGVjdF9zaXplIC0gMTIzNDUpKTsKICAgIH0KCiAgICAvKiBkYW1hZ2U6IGEgdGFibGUgZW50cnkgcG9pbnRpbmcgb3V0c2lkZSB0aGUgdm9sdW1lIHN0b3BzIHRoZSByZWFkIHdpdGggYW4gZXJyb3IgKi8KICAgIHVpbnQ4X3QgKmJyb2tlbiA9IG1hbGxvYyhkaXNrLnNpemUpOwogICAgbWVtY3B5KGJyb2tlbiwgZGlzay5kYXRhLCBkaXNrLnNpemUpOwogICAgRGlzayBiYWQgPSB7YnJva2VuLCBkaXNrLnNpemUsIDB9OwogICAgc3RhdGljIEZhdFZvbHVtZSB3OwogICAgQ0hFQ0soZmF0X21vdW50KCZ3LCBiYWQuc2l6ZSwgZGlza19yZWFkLCAmYmFkKSA9PSBGYXRPayk7CiAgICBGYXRGaWxlIGJpZyA9IHswLCAwLCAwfTsKICAgIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCBzcGxpdC5jb3VudDsgKytpKSBpZiAocGllY2VzLmZpbGVbaV0uc2l6ZSA+IGJpZy5zaXplKSBiaWcgPSBwaWVjZXMuZmlsZVtpXTsKICAgIGlmIChiaWcuc2l6ZSA+IHcuY2x1c3Rlcl9ieXRlcykgeyAgLyogdGhlIHBpZWNlIHNwYW5zIGEgY2x1c3RlciBlZGdlICovCiAgICAgICAgY29uc3QgdWludDY0X3QgZW50cnkgPSB3LmZhdF9vZmZzZXQgKyAodWludDY0X3QpYmlnLmZpcnN0X2NsdXN0ZXIgKiAody5mYXQzMiA/IDQgOiAyKTsKICAgICAgICBtZW1zZXQoYnJva2VuICsgZW50cnksIDB4ZmYsIHcuZmF0MzIgPyA0IDogMik7CiAgICAgICAgYnJva2VuW2VudHJ5XSA9IDB4MDE7ICAvKiBjbHVzdGVyIDEgKEZBVDE2KSBvciAweDBmZmYuLjAxIChGQVQzMik6IG5vdCBhIGRhdGEgY2x1c3RlciAqLwogICAgICAgIHVpbnQ4X3QgKnNjcmF0Y2ggPSBtYWxsb2MoYmlnLnNpemUpOwogICAgICAgIENIRUNLKGZhdF9yZWFkKCZ3LCAmYmlnLCAwLCBzY3JhdGNoLCBiaWcuc2l6ZSkgPT0gRmF0RGFtYWdlZCk7CiAgICAgICAgLyogYSBjaGFpbiB0aGF0IHBvaW50cyBiYWNrIGF0IGl0c2VsZiBzdGlsbCBlbmRzICh3cm9uZyBieXRlcyBhcmUgY2F1Z2h0IGJ5IHRoZSBmaXJtd2FyZSdzIHNpZ25hdHVyZSBjaGVjaywgbm90IGhlcmUpICovCiAgICAgICAgdy5jYWNoZWRfc2VjdG9yID0gVUlOVDY0X01BWDsKICAgICAgICBpZiAody5mYXQzMikge2Jyb2tlbltlbnRyeV0gPSAodWludDhfdCliaWcuZmlyc3RfY2x1c3RlcjsgYnJva2VuW2VudHJ5ICsgMV0gPSAodWludDhfdCkoYmlnLmZpcnN0X2NsdXN0ZXIgPj4gOCk7CiAgICAgICAgICAgICAgICAgICAgICBicm9rZW5bZW50cnkgKyAyXSA9ICh1aW50OF90KShiaWcuZmlyc3RfY2x1c3RlciA+PiAxNik7IGJyb2tlbltlbnRyeSArIDNdID0gKHVpbnQ4X3QpKGJpZy5maXJzdF9jbHVzdGVyID4+IDI0KTt9CiAgICAgICAgZWxzZSB7YnJva2VuW2VudHJ5XSA9ICh1aW50OF90KWJpZy5maXJzdF9jbHVzdGVyOyBicm9rZW5bZW50cnkgKyAxXSA9ICh1aW50OF90KShiaWcuZmlyc3RfY2x1c3RlciA+PiA4KTt9CiAgICAgICAgKHZvaWQpZmF0X3JlYWQoJncsICZiaWcsIDAsIHNjcmF0Y2gsIGJpZy5zaXplKTsKICAgIH0KICAgIC8qIG5vdCBhIHZvbHVtZSAqLwogICAgbWVtc2V0KGJyb2tlbiwgMCwgNTEyKTsKICAgIENIRUNLKGZhdF9tb3VudCgmdywgYmFkLnNpemUsIGRpc2tfcmVhZCwgJmJhZCkgPT0gRmF0Tm90RmF0KTsKCiAgICBwcmludGYoIlBBU1MgbW9kZW0gZmlybXdhcmUgcmVhZGVyICglcyk6ICV1IGNoZWNrcywgJXUgZGlzayByZWFkc1xuIiwgdi5mYXQzMiA/ICJGQVQzMiIgOiAiRkFUMTYiLCBjaGVja3MsIGRpc2sucmVhZHMpOwogICAgcmV0dXJuIDA7Cn0K
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Host test of the firmware partition reader: FatVolume over a volume image made by an independent tool, and the split image view of
+// QcomMdt over the pieces found in it.
+//   modem-fw-host VOLUME.img image/NAME JOINED.mbn [image/FRAGMENTED EXPECTED]
+// reads image/NAME.b00.. from the volume, compares the joined view (whole, in odd chunks, and across piece edges) with JOINED.mbn, which
+// the runner made on its own, and parses it as firmware; optionally reads a fragmented file and compares it too.
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include "../FatVolume.h"
+#include "../QcomMdt.h"
+
+static unsigned checks;
+#define CHECK(x) do {if (!(x)) {fprintf(stderr, "%s:%d: %s\n", __FILE__, __LINE__, #x); exit(1);} ++checks;} while (0)
+
+static uint8_t *slurp(const char *path, size_t *size)
+{
+    FILE *f = fopen(path, "rb");
+    CHECK(f);
+    fseek(f, 0, SEEK_END);
+    *size = (size_t)ftell(f);
+    fseek(f, 0, SEEK_SET);
+    uint8_t *data = malloc(*size ? *size : 1);
+    CHECK(data && fread(data, 1, *size, f) == *size);
+    fclose(f);
+    return data;
+}
+
+typedef struct {const uint8_t *data; size_t size; unsigned reads;} Disk;
+static int disk_read(void *context, uint64_t offset, void *to, size_t length)
+{
+    Disk *d = context;
+    d->reads++;
+    if (offset > d->size || length > d->size - offset) return -1;
+    memcpy(to, d->data + offset, length);
+    return 0;
+}
+
+typedef struct {FatVolume *volume; FatFile file[QCOM_MDT_MAX_SEGMENTS];} Pieces;
+static int piece_read(void *context, unsigned piece, uint64_t offset, void *to, size_t length)
+{
+    Pieces *p = context;
+    return fat_read(p->volume, &p->file[piece], offset, to, length);
+}
+static int joined_read(void *context, uint64_t offset, void *to, size_t length)
+{
+    void **c = context;
+    return qcom_mdt_split_read(c[0], piece_read, c[1], offset, to, length);
+}
+
+int main(int argc, char **argv)
+{
+    CHECK(argc == 4 || argc == 6);
+    size_t disk_size, joined_size;
+    Disk disk = {0};
+    disk.data = slurp(argv[1], &disk_size);
+    disk.size = disk_size;
+    const uint8_t *joined = slurp(argv[3], &joined_size);
+    static FatVolume v;
+    CHECK(fat_mount(&v, disk.size, disk_read, &disk) == FatOk);
+
+    /* lookups: any case, missing names, a file used as a directory, a directory read as a file */
+    FatFile f, dir;
+    char path[64];
+    snprintf(path, sizeof path, "%s.b00", argv[2]);
+    CHECK(fat_open(&v, path, &f) == FatOk && !f.directory && f.size >= 52);
+    for (char *c = path; *c; ++c) if (*c >= 'a' && *c <= 'z') *c -= 32;
+    FatFile g;
+    CHECK(fat_open(&v, path, &g) == FatOk && g.first_cluster == f.first_cluster && g.size == f.size);
+    CHECK(fat_open(&v, "image/nosuch.b00", &g) == FatNotFound);
+    CHECK(fat_open(&v, "image/a.long.name", &g) == FatNotFound);
+    CHECK(fat_open(&v, "image/toolongname.b00", &g) == FatNotFound);
+    snprintf(path, sizeof path, "%s.b00/x", argv[2]);
+    CHECK(fat_open(&v, path, &g) == FatNotDirectory);
+    CHECK(fat_open(&v, "image", &dir) == FatOk && dir.directory);
+    uint8_t byte;
+    CHECK(fat_read(&v, &dir, 0, &byte, 1) == FatIsDirectory);
+    CHECK(fat_read(&v, &f, f.size, &byte, 1) == FatRange);
+    CHECK(fat_read(&v, &f, f.size, &byte, 0) == FatOk);
+
+    /* the split image */
+    uint8_t *headers = malloc(f.size);
+    CHECK(fat_read(&v, &f, 0, headers, f.size) == FatOk);
+    QcomMdtSplit split;
+    CHECK(qcom_mdt_split(&split, headers, f.size) == QcomMdtOk);
+    CHECK(split.size == joined_size);
+    static Pieces pieces;
+    pieces.volume = &v;
+    for (unsigned i = 0; i < split.count; ++i) {
+        if (!split.piece[i].size) continue;
+        snprintf(path, sizeof path, "%s.b%02u", argv[2], i);
+        CHECK(fat_open(&v, path, &pieces.file[i]) == FatOk);
+        CHECK(pieces.file[i].size >= split.piece[i].size);
+    }
+    uint8_t *all = malloc(joined_size);
+    CHECK(qcom_mdt_split_read(&split, piece_read, &pieces, 0, all, joined_size) == QcomMdtOk);
+    CHECK(!memcmp(all, joined, joined_size));
+    /* odd chunk sizes cross cluster, piece and gap edges */
+    const size_t steps[] = {1, 7, 4095, 4097, 16383, 65537};
+    for (unsigned s = 0; s < sizeof steps / sizeof steps[0]; ++s) {
+        if (joined_size / steps[s] > 200000) continue;  /* each read walks its chain from the start: keep the big images quick */
+        memset(all, 0xa5, joined_size);
+        for (size_t at = 0; at < joined_size; at += steps[s]) {
+            const size_t n = joined_size - at < steps[s] ? joined_size - at : steps[s];
+            CHECK(qcom_mdt_split_read(&split, piece_read, &pieces, at, all + at, n) == QcomMdtOk);
+        }
+        CHECK(!memcmp(all, joined, joined_size));
+    }
+    for (unsigned i = 1; i < split.count; ++i) {
+        if (!split.piece[i].size) continue;
+        const uint64_t edge = split.piece[i].offset;
+        const size_t n = joined_size - edge < 64 ? joined_size - edge : 64;
+        CHECK(edge >= 64);
+        CHECK(qcom_mdt_split_read(&split, piece_read, &pieces, edge - 64, all, 64 + n) == QcomMdtOk);
+        CHECK(!memcmp(all, joined + edge - 64, 64 + n));
+    }
+    CHECK(qcom_mdt_split_read(&split, piece_read, &pieces, joined_size, all, 1) == QcomMdtOutside);
+
+    /* the joined view parses as firmware and gives the same metadata as the joined file */
+    QcomMdtImage image;
+    void *ctx[2] = {&split, &pieces};
+    CHECK(qcom_mdt_parse(&image, split.size, joined_read, ctx) == QcomMdtOk);
+    const uint64_t meta_size = qcom_mdt_metadata_size(&image);
+    uint8_t *meta = malloc(meta_size);
+    CHECK(qcom_mdt_metadata(&image, joined_read, ctx, meta, meta_size) == QcomMdtOk);
+    CHECK(!memcmp(meta, joined, image.header_size));
+    CHECK(!memcmp(meta + image.header_size, joined + image.segment[image.hash].file_offset, meta_size - image.header_size));
+
+    if (argc == 6) {
+        size_t expect_size;
+        const uint8_t *expect = slurp(argv[5], &expect_size);
+        FatFile frag;
+        CHECK(fat_open(&v, argv[4], &frag) == FatOk && frag.size == expect_size);
+        uint8_t *got = malloc(expect_size);
+        CHECK(fat_read(&v, &frag, 0, got, expect_size) == FatOk && !memcmp(got, expect, expect_size));
+        CHECK(fat_read(&v, &frag, 12345, got, expect_size - 12345) == FatOk && !memcmp(got, expect + 12345, expect_size - 12345));
+    }
+
+    /* damage: a table entry pointing outside the volume stops the read with an error */
+    uint8_t *broken = malloc(disk.size);
+    memcpy(broken, disk.data, disk.size);
+    Disk bad = {broken, disk.size, 0};
+    static FatVolume w;
+    CHECK(fat_mount(&w, bad.size, disk_read, &bad) == FatOk);
+    FatFile big = {0, 0, 0};
+    for (unsigned i = 0; i < split.count; ++i) if (pieces.file[i].size > big.size) big = pieces.file[i];
+    if (big.size > w.cluster_bytes) {  /* the piece spans a cluster edge */
+        const uint64_t entry = w.fat_offset + (uint64_t)big.first_cluster * (w.fat32 ? 4 : 2);
+        memset(broken + entry, 0xff, w.fat32 ? 4 : 2);
+        broken[entry] = 0x01;  /* cluster 1 (FAT16) or 0x0fff..01 (FAT32): not a data cluster */
+        uint8_t *scratch = malloc(big.size);
+        CHECK(fat_read(&w, &big, 0, scratch, big.size) == FatDamaged);
+        /* a chain that points back at itself still ends (wrong bytes are caught by the firmware's signature check, not here) */
+        w.cached_sector = UINT64_MAX;
+        if (w.fat32) {broken[entry] = (uint8_t)big.first_cluster; broken[entry + 1] = (uint8_t)(big.first_cluster >> 8);
+                      broken[entry + 2] = (uint8_t)(big.first_cluster >> 16); broken[entry + 3] = (uint8_t)(big.first_cluster >> 24);}
+        else {broken[entry] = (uint8_t)big.first_cluster; broken[entry + 1] = (uint8_t)(big.first_cluster >> 8);}
+        (void)fat_read(&w, &big, 0, scratch, big.size);
+    }
+    /* not a volume */
+    memset(broken, 0, 512);
+    CHECK(fat_mount(&w, bad.size, disk_read, &bad) == FatNotFat);
+
+    printf("PASS modem firmware reader (%s): %u checks, %u disk reads\n", v.fat32 ? "FAT32" : "FAT16", checks, disk.reads);
+    return 0;
+}

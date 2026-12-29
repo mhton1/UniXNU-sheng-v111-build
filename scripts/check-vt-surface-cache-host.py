@@ -1,1 +1,123 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJIb3N0IEFTYW4vVUJTYW4gdmVyaWZpY2F0aW9uIGZvciBWdEhvc3QuY3BwIElPU3VyZmFjZSBMUlUgZXZpY3Rpb24sIGhvbGRlciBpc29sYXRpb24sIGFuZCBEZnViIGxlYWsgcmVjb3ZlcnkuIiIiCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgdGVtcGZpbGUKClJPT1QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQoKCmRlZiBtYWluKCkgLT4gTm9uZToKICAgIHNyYyA9IChST09UIC8gJ2RyaXZlcnMvUWNvbUlyaXMva2VybmVsL1Z0SG9zdC5jcHAnKS5yZWFkX3RleHQoKQogICAgc3RhcnRfbGltaXRzID0gc3JjLmluZGV4KCdjb25zdGV4cHIgdW5zaWduZWQgU29mdERldmljZVNlc3Npb25zID0nKQogICAgZW5kX2xpbWl0cyA9IHNyYy5pbmRleCgnY29uc3RleHByIHVpbnQzMl90IEV2aWN0SWRsZU1zID0nKQogICAgbGltaXRzX2JvZHkgPSBzcmNbc3RhcnRfbGltaXRzOmVuZF9saW1pdHNdCiAgICBzdGFydF9rbm93biA9IHNyYy5pbmRleCgnYm9vbCBmaW5kS25vd25TdXJmYWNlKCcpCiAgICBlbmRfa25vd24gPSBzcmMuaW5kZXgoJy8vIE9uZSBtZXNzYWdlIGZyb20gdGhlIGd1ZXN0JykKICAgIGtub3duX2JvZHkgPSBzcmNbc3RhcnRfa25vd246ZW5kX2tub3duXQoKICAgIGFzc2VydCAnU3VyZmFjZVJlbGVhc2UgPSAxJyBpbiBzcmMKICAgIGFzc2VydCAnbG9va3VwRXJyID09IGtJT1JldHVybk5vdFBlcm1pdHRlZCcgaW4gc3JjCiAgICBhc3NlcnQgJ2lmICghcy0+ZW5jb2RlciAmJiBzLT5zdXJmYWNlcyknIGluIHNyYwogICAgYXNzZXJ0ICdpZiAoIW1hdGNoZWQgJiYgaGFzVXVpZCknIGluIHNyYwogICAgYXNzZXJ0ICdpZiAoIWdvb2QpIHtcbiAgICAgICAgICAgIGZhaWxlZCg0MCwgaW50MzJfdCh2aWV3LnBsYW5lcykpO1xuICAgICAgICAgICAgcmVsZWFzZVN1cmZhY2UoY2xpZW50LCBpZCk7XG4gICAgICAgIH0nIGluIHNyYwogICAgYXNzZXJ0IHNyYy5jb3VudCgnaWYgKHJlcGxpZWQgJiYgIXMtPnJlcGx5RXJyb3IgJiYgcy0+cmVwbHlIYXNVdWlkKSBmb3JnZXRTdXJmYWNlcyhzLCAmcy0+cmVwbHlVdWlkLCAxKTsnKSA9PSAyCgogICAgaGFybmVzcyA9IHInJycKI2luY2x1ZGUgPGNhc3NlcnQ+CiNpbmNsdWRlIDxjc3RkaW50PgojaW5jbHVkZSA8Y3N0cmluZz4KI2luY2x1ZGUgPHNldD4KI2luY2x1ZGUgPHZlY3Rvcj4KCmNvbnN0ZXhwciB1bnNpZ25lZCBNYXhDYXB0dXJlQnVmZmVycyA9IDMyOwpzdHJ1Y3QgSU9Vc2VyQ2xpZW50IHt9OwpzdHJ1Y3QgU3VyZmFjZVZpZXcgewogICAgdWludDY0X3QgYmFzZSA9IDAsIHNpemUgPSAwOwogICAgdWludDMyX3QgaWQgPSAwLCBmb3JtYXQgPSAwLCBwbGFuZXMgPSAwOwogICAgc3RydWN0IHsgdWludDY0X3Qgd2lkdGgsIGhlaWdodCwgb2Zmc2V0LCBieXRlc1BlclJvdzsgfSBwbGFuZVsyXSA9IHt9Owp9OwpzdHJ1Y3QgTWFwcGVkIHsKICAgIHVpbnQzMl90IHN1cmZhY2VJZCA9IDA7Cn07CnN0cnVjdCBTZXNzaW9uIHsKICAgIElPVXNlckNsaWVudCAqc3VyZmFjZXMgPSByZWludGVycHJldF9jYXN0PElPVXNlckNsaWVudCAqPigweDEpOwogICAgTWFwcGVkIGNhcHR1cmVbTWF4Q2FwdHVyZUJ1ZmZlcnNdID0ge307CiAgICBzdHJ1Y3QgeyB1aW50MzJfdCBpZDsgU3VyZmFjZVZpZXcgdmlldzsgfSBrbm93bls0OF0gPSB7fTsKICAgIHVuc2lnbmVkIGtub3duQ291bnQgPSAwOwp9OwoKc3RhdGljIHN0ZDo6dmVjdG9yPHVpbnQzMl90PiBnX3JlbGVhc2VkOwpzdGF0aWMgc3RkOjpzZXQ8dWludDMyX3Q+IGdfaGVsZDsKCnN0YXRpYyB2b2lkIHJlbGVhc2VTdXJmYWNlKElPVXNlckNsaWVudCAqY2xpZW50LCB1aW50MzJfdCBpZCkgewogICAgYXNzZXJ0KGNsaWVudCAhPSBudWxscHRyICYmIGlkICE9IDApOwogICAgYXNzZXJ0KGdfaGVsZC5jb3VudChpZCkgPT0gMSk7CiAgICBnX2hlbGQuZXJhc2UoaWQpOwogICAgZ19yZWxlYXNlZC5wdXNoX2JhY2soaWQpOwp9CicnJyArIGxpbWl0c19ib2R5ICsga25vd25fYm9keSArIHInJycKaW50IG1haW4oKSB7CiAgICAvKiBWZXJpZnkgcmVzb2x1dGlvbi1hd2FyZSBzZXNzaW9uIGxpbWl0czogNCBBaXJQbGF5IDgtYml0IHRpbGVzIHN0YXkgb3BlbiwgNEsvMTAtYml0IGtlZXAgMi8zIGNhcC4gKi8KICAgIHVuc2lnbmVkIHNvZnQgPSAwLCBoYXJkID0gMDsKICAgIHNlc3Npb25MaW1pdHMoNFVMTCAqIDIyMDQgKiAzNjgsIGZhbHNlLCBzb2Z0LCBoYXJkKTsKICAgIGFzc2VydChzb2Z0ID09IDUgJiYgaGFyZCA9PSA2KTsKICAgIHNlc3Npb25MaW1pdHMoNFVMTCAqIDMwNDggKiA1MDgsIGZhbHNlLCBzb2Z0LCBoYXJkKTsKICAgIGFzc2VydChzb2Z0ID09IDUgJiYgaGFyZCA9PSA2KTsKICAgIHNlc3Npb25MaW1pdHMoNFVMTCAqIDIyMDQgKiAzNjgsIHRydWUsIHNvZnQsIGhhcmQpOwogICAgYXNzZXJ0KHNvZnQgPT0gMiAmJiBoYXJkID09IDMpOwogICAgc2Vzc2lvbkxpbWl0cygyVUxMICogMzg0MCAqIDIxNjAsIGZhbHNlLCBzb2Z0LCBoYXJkKTsKICAgIGFzc2VydChzb2Z0ID09IDIgJiYgaGFyZCA9PSAzKTsKICAgIFNlc3Npb24gczsKICAgIC8qIFBpbiA2IGNhcHR1cmUgc3VyZmFjZXMgKElEcyAxLi42KSBhcyBhY3RpdmUgRE1BIHRhcmdldHMsIHRoZW4gc3RyZWFtIDIwMCBwb29sIHN1cmZhY2VzIHRocm91Z2ggRGJ1Zi4gKi8KICAgIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCA2OyArK2kpIHsKICAgICAgICBzLmNhcHR1cmVbaV0uc3VyZmFjZUlkID0gaSArIDE7CiAgICB9CiAgICBmb3IgKHVpbnQzMl90IGlkID0gMTsgaWQgPD0gMjAwOyArK2lkKSB7CiAgICAgICAgU3VyZmFjZVZpZXcgdnt9OwogICAgICAgIGlmICghZmluZEtub3duU3VyZmFjZSgmcywgaWQsIHYpKSB7CiAgICAgICAgICAgIC8qIE11c3Qgbm90IGFscmVhZHkgYmUgaGVsZCBpbiBJT1N1cmZhY2VSb290VXNlckNsaWVudCB3aGVuIG1pc3NlZCBpbiBzLmtub3duIChwcmV2ZW50cyAtNTM2ODcwMjA2KS4gKi8KICAgICAgICAgICAgYXNzZXJ0KGdfaGVsZC5jb3VudChpZCkgPT0gMCk7CiAgICAgICAgICAgIGdfaGVsZC5pbnNlcnQoaWQpOwogICAgICAgICAgICB2LmlkID0gaWQ7CiAgICAgICAgICAgIHYuYmFzZSA9IDB4MTAwMDAwMDAwVUxMICsgdWludDY0X3QoaWQpICogMHgyMDAwMDAwVUxMOwogICAgICAgICAgICB2LnNpemUgPSAweDE4MDAwMDBVTEw7CiAgICAgICAgICAgIHYucGxhbmVzID0gMjsKICAgICAgICAgICAgcmVtZW1iZXJTdXJmYWNlKCZzLCBpZCwgdik7CiAgICAgICAgfQogICAgICAgIGFzc2VydChzLmtub3duQ291bnQgPD0gNDgpOwogICAgICAgIGFzc2VydChnX2hlbGQuc2l6ZSgpID09IHMua25vd25Db3VudCk7CiAgICAgICAgLyogQWN0aXZlIGNhcHR1cmUgc3VyZmFjZXMgMS4uNiBtdXN0IG5ldmVyIGJlIGV2aWN0ZWQgb3IgcmVsZWFzZWQgd2hpbGUgd2lyZWQuICovCiAgICAgICAgZm9yICh1aW50MzJfdCBwaW5uZWQgPSAxOyBwaW5uZWQgPD0gNiAmJiBwaW5uZWQgPD0gaWQ7ICsrcGlubmVkKSB7CiAgICAgICAgICAgIGFzc2VydChnX2hlbGQuY291bnQocGlubmVkKSA9PSAxKTsKICAgICAgICB9CiAgICB9CiAgICAvKiBSZS11c2luZyBhbiBldmljdGVkIHN1cmZhY2UgKGUuZy4gIzQ5KSBtdXN0IGNsZWFubHkgcmUtbG9va3VwIHdpdGhvdXQgaGl0dGluZyBCYWRBcmd1bWVudC4gKi8KICAgIFN1cmZhY2VWaWV3IG91dHt9OwogICAgYXNzZXJ0KCFmaW5kS25vd25TdXJmYWNlKCZzLCA0OSwgb3V0KSk7CiAgICBhc3NlcnQoZ19oZWxkLmNvdW50KDQ5KSA9PSAwKTsKICAgIGdfaGVsZC5pbnNlcnQoNDkpOwogICAgb3V0LmlkID0gNDk7IG91dC5iYXNlID0gMHg5MDAwMDBVTEw7IG91dC5zaXplID0gNDA5Njsgb3V0LnBsYW5lcyA9IDI7CiAgICByZW1lbWJlclN1cmZhY2UoJnMsIDQ5LCBvdXQpOwogICAgYXNzZXJ0KGZpbmRLbm93blN1cmZhY2UoJnMsIDQ5LCBvdXQpICYmIG91dC5pZCA9PSA0OSk7CiAgICAvKiBUb3VjaGluZyAjNyBtb3ZlcyBpdCB0byBNUlU7IGV2aWN0aW9ucyBkcm9wIG9sZGVyIG5vbi1waW5uZWQgZW50cmllcyBmaXJzdC4gKi8KICAgIGFzc2VydChnX3JlbGVhc2VkLnNpemUoKSA9PSAyMDAgLSA0OCArIDEpOwogICAgcmV0dXJuIDA7Cn0KJycnCiAgICB3aXRoIHRlbXBmaWxlLlRlbXBvcmFyeURpcmVjdG9yeShwcmVmaXg9J3Z0LXN1cmZhY2UtY2FjaGUtJykgYXMgdG1wX3M6CiAgICAgICAgdG1wID0gUGF0aCh0bXBfcykKICAgICAgICBjcHAgPSB0bXAgLyAndGVzdC5jcHAnCiAgICAgICAgZXhlID0gdG1wIC8gJ3Rlc3QnCiAgICAgICAgY3BwLndyaXRlX3RleHQoaGFybmVzcykKICAgICAgICBzdWJwcm9jZXNzLnJ1bigKICAgICAgICAgICAgWydjbGFuZysrJywgJy1zdGQ9YysrMTcnLCAnLVdhbGwnLCAnLVdleHRyYScsICctV2Vycm9yJywgJy1PMScsICctZycsCiAgICAgICAgICAgICAnLWZzYW5pdGl6ZT1hZGRyZXNzLHVuZGVmaW5lZCcsIHN0cihjcHApLCAnLW8nLCBzdHIoZXhlKV0sCiAgICAgICAgICAgIGNoZWNrPVRydWUsIHRpbWVvdXQ9NDUsCiAgICAgICAgKQogICAgICAgIHN1YnByb2Nlc3MucnVuKFtzdHIoZXhlKV0sIGNoZWNrPVRydWUsIHRpbWVvdXQ9MTUpCiAgICBwcmludCgnUEFTUzogVnRIb3N0IElPU3VyZmFjZSBMUlUgZXZpY3Rpb24gcmVsZWFzZXMgcmV0aXJlZCBzdXJmYWNlcywgcHJvdGVjdHMgd2lyZWQgc2xvdHMsIGlzb2xhdGVzIGhvbGRlciwgYW5kIHJldHVybnMgRGZ1YiBvbiBsb29rdXAgZmFpbHVyZScpCgoKaWYgX19uYW1lX18gPT0gJ19fbWFpbl9fJzoKICAgIG1haW4oKQo=
+#!/usr/bin/env python3
+"""Host ASan/UBSan verification for VtHost.cpp IOSurface LRU eviction, holder isolation, and Dfub leak recovery."""
+from pathlib import Path
+import subprocess
+import tempfile
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def main() -> None:
+    src = (ROOT / 'drivers/QcomIris/kernel/VtHost.cpp').read_text()
+    start_limits = src.index('constexpr unsigned SoftDeviceSessions =')
+    end_limits = src.index('constexpr uint32_t EvictIdleMs =')
+    limits_body = src[start_limits:end_limits]
+    start_known = src.index('bool findKnownSurface(')
+    end_known = src.index('// One message from the guest')
+    known_body = src[start_known:end_known]
+
+    assert 'SurfaceRelease = 1' in src
+    assert 'lookupErr == kIOReturnNotPermitted' in src
+    assert 'if (!s->encoder && s->surfaces)' in src
+    assert 'if (!matched && hasUuid)' in src
+    assert 'if (!good) {\n            failed(40, int32_t(view.planes));\n            releaseSurface(client, id);\n        }' in src
+    assert src.count('if (replied && !s->replyError && s->replyHasUuid) forgetSurfaces(s, &s->replyUuid, 1);') == 2
+
+    harness = r'''
+#include <cassert>
+#include <cstdint>
+#include <cstring>
+#include <set>
+#include <vector>
+
+constexpr unsigned MaxCaptureBuffers = 32;
+struct IOUserClient {};
+struct SurfaceView {
+    uint64_t base = 0, size = 0;
+    uint32_t id = 0, format = 0, planes = 0;
+    struct { uint64_t width, height, offset, bytesPerRow; } plane[2] = {};
+};
+struct Mapped {
+    uint32_t surfaceId = 0;
+};
+struct Session {
+    IOUserClient *surfaces = reinterpret_cast<IOUserClient *>(0x1);
+    Mapped capture[MaxCaptureBuffers] = {};
+    struct { uint32_t id; SurfaceView view; } known[48] = {};
+    unsigned knownCount = 0;
+};
+
+static std::vector<uint32_t> g_released;
+static std::set<uint32_t> g_held;
+
+static void releaseSurface(IOUserClient *client, uint32_t id) {
+    assert(client != nullptr && id != 0);
+    assert(g_held.count(id) == 1);
+    g_held.erase(id);
+    g_released.push_back(id);
+}
+''' + limits_body + known_body + r'''
+int main() {
+    /* Verify resolution-aware session limits: 4 AirPlay 8-bit tiles stay open, 4K/10-bit keep 2/3 cap. */
+    unsigned soft = 0, hard = 0;
+    sessionLimits(4ULL * 2204 * 368, false, soft, hard);
+    assert(soft == 5 && hard == 6);
+    sessionLimits(4ULL * 3048 * 508, false, soft, hard);
+    assert(soft == 5 && hard == 6);
+    sessionLimits(4ULL * 2204 * 368, true, soft, hard);
+    assert(soft == 2 && hard == 3);
+    sessionLimits(2ULL * 3840 * 2160, false, soft, hard);
+    assert(soft == 2 && hard == 3);
+    Session s;
+    /* Pin 6 capture surfaces (IDs 1..6) as active DMA targets, then stream 200 pool surfaces through Dbuf. */
+    for (unsigned i = 0; i < 6; ++i) {
+        s.capture[i].surfaceId = i + 1;
+    }
+    for (uint32_t id = 1; id <= 200; ++id) {
+        SurfaceView v{};
+        if (!findKnownSurface(&s, id, v)) {
+            /* Must not already be held in IOSurfaceRootUserClient when missed in s.known (prevents -536870206). */
+            assert(g_held.count(id) == 0);
+            g_held.insert(id);
+            v.id = id;
+            v.base = 0x100000000ULL + uint64_t(id) * 0x2000000ULL;
+            v.size = 0x1800000ULL;
+            v.planes = 2;
+            rememberSurface(&s, id, v);
+        }
+        assert(s.knownCount <= 48);
+        assert(g_held.size() == s.knownCount);
+        /* Active capture surfaces 1..6 must never be evicted or released while wired. */
+        for (uint32_t pinned = 1; pinned <= 6 && pinned <= id; ++pinned) {
+            assert(g_held.count(pinned) == 1);
+        }
+    }
+    /* Re-using an evicted surface (e.g. #49) must cleanly re-lookup without hitting BadArgument. */
+    SurfaceView out{};
+    assert(!findKnownSurface(&s, 49, out));
+    assert(g_held.count(49) == 0);
+    g_held.insert(49);
+    out.id = 49; out.base = 0x900000ULL; out.size = 4096; out.planes = 2;
+    rememberSurface(&s, 49, out);
+    assert(findKnownSurface(&s, 49, out) && out.id == 49);
+    /* Touching #7 moves it to MRU; evictions drop older non-pinned entries first. */
+    assert(g_released.size() == 200 - 48 + 1);
+    return 0;
+}
+'''
+    with tempfile.TemporaryDirectory(prefix='vt-surface-cache-') as tmp_s:
+        tmp = Path(tmp_s)
+        cpp = tmp / 'test.cpp'
+        exe = tmp / 'test'
+        cpp.write_text(harness)
+        subprocess.run(
+            ['clang++', '-std=c++17', '-Wall', '-Wextra', '-Werror', '-O1', '-g',
+             '-fsanitize=address,undefined', str(cpp), '-o', str(exe)],
+            check=True, timeout=45,
+        )
+        subprocess.run([str(exe)], check=True, timeout=15)
+    print('PASS: VtHost IOSurface LRU eviction releases retired surfaces, protects wired slots, isolates holder, and returns Dfub on lookup failure')
+
+
+if __name__ == '__main__':
+    main()

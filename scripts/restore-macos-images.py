@@ -1,1 +1,62 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJSZXN0b3JlIHRoZSBwaW5uZWQgbWFjT1Mgcm9vdCBpbWFnZXMgZnJvbSBhbiBBbmRyb2lkIHNwYXJzZSB1c2VyZGF0YSBiYWNrdXAuIiIiCmltcG9ydCBhcmdwYXJzZQppbXBvcnQgaGFzaGxpYgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKaW1wb3J0IHN0cnVjdAppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgc3lzCmltcG9ydCB0ZW1wZmlsZQppbXBvcnQgdG9tbGxpYgoKREVWSUNFID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0KQ09SRSA9IChERVZJQ0UgLyB0b21sbGliLmxvYWRzKChERVZJQ0UgLyAnYm9hcmQudG9tbCcpLnJlYWRfdGV4dCgpKVsncGFja2FnZSddWyd1bml4bnUnXSkucmVzb2x2ZSgpCnN5cy5wYXRoLmluc2VydCgwLCBzdHIoQ09SRSAvICdzY3JpcHRzJykpCmZyb20gdW5peG51LmNsaSBpbXBvcnQgcGFyc2VyIGFzIGNsaV9wYXJzZXIKZnJvbSB1bml4bnUuY29uZmlnIGltcG9ydCBDb250ZXh0CmZyb20gdW5peG51LnV0aWwgaW1wb3J0IHNoYTI1Nl9maWxlCgoKZGVmIG1haW4oKToKICAgIHBhcnNlciA9IGFyZ3BhcnNlLkFyZ3VtZW50UGFyc2VyKGRlc2NyaXB0aW9uPV9fZG9jX18pCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCdzb3VyY2UnLCB0eXBlPVBhdGgpCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCctLWNvbmZpZycsIGhlbHA9J1VuaVhOVSBsb2NhbCBidWlsZCBpbnB1dCBmaWxlJykKICAgIGFyZ3MgPSBwYXJzZXIucGFyc2VfYXJncygpCiAgICBvcHRpb25zID0gWydzdGF0dXMnLCAnLUQnLCBzdHIoREVWSUNFKSwgJy0tb3MnLCAnbWFjb3MtMjcnXQogICAgaWYgYXJncy5jb25maWc6CiAgICAgICAgb3B0aW9ucyArPSBbJy0tY29uZmlnJywgYXJncy5jb25maWddCiAgICBjdHggPSBDb250ZXh0KGNsaV9wYXJzZXIoKS5wYXJzZV9hcmdzKG9wdGlvbnMpKQogICAgY2FjaGUgPSBjdHgub3V0X3Jvb3QgLyAnaXBzdycgLyBjdHguYm9hcmRbJ2lwc3cnXVsnYnVpbGQnXQogICAgY2FjaGUubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQogICAgdG9vbCA9IENPUkUgLyAnc2NyaXB0cy9leHRyYWN0LXNwYXJzZS13aW5kb3cucHknCgogICAgZGVmIGV4dHJhY3Qob3V0cHV0LCBvZmZzZXQsIHNpemUpOgogICAgICAgIHN1YnByb2Nlc3MucnVuKFtzeXMuZXhlY3V0YWJsZSwgc3RyKHRvb2wpLCBzdHIoYXJncy5zb3VyY2UpLCBzdHIob3V0cHV0KSwKICAgICAgICAgICAgICAgICAgICAgICAgJy0tb2Zmc2V0Jywgc3RyKG9mZnNldCksICctLWJ5dGVzJywgc3RyKHNpemUpXSwgY2hlY2s9VHJ1ZSkKCiAgICB3aXRoIHRlbXBmaWxlLlRlbXBvcmFyeURpcmVjdG9yeShwcmVmaXg9J3Jvb3QtaGVhZGVyLScsIGRpcj1jYWNoZSkgYXMgZGlyZWN0b3J5OgogICAgICAgIGhlYWRlciA9IFBhdGgoZGlyZWN0b3J5KSAvICdoZWFkZXIuYmluJwogICAgICAgIGV4dHJhY3QoaGVhZGVyLCAwLCA0MDk2KQogICAgICAgIGRhdGEgPSBoZWFkZXIucmVhZF9ieXRlcygpCiAgICBpZiBkYXRhWzo4XSAhPSBiJ1NITkdST09UJyBvciBoYXNobGliLnNoYTI1NihkYXRhWzo0MDY0XSkuZGlnZXN0KCkgIT0gZGF0YVs0MDY0Ol06CiAgICAgICAgcGFyc2VyLmVycm9yKCdyZXF1aXJlIGEgdXNlcmRhdGEgYmFja3VwIHdpdGggYSB2YWxpZCBTSE5HUk9PVCBtYW5pZmVzdCcpCiAgICB2ZXJzaW9uLCBjb3VudCA9IHN0cnVjdC51bnBhY2tfZnJvbSgnPElJJywgZGF0YSwgOCkKICAgIGlmIHZlcnNpb24gbm90IGluICgxLCAyKSBvciBub3QgMSA8PSBjb3VudCA8PSAoNDA2NCAtIDI0KSAvLyAxMjg6CiAgICAgICAgcGFyc2VyLmVycm9yKCd1bnN1cHBvcnRlZCBTSE5HUk9PVCBtYW5pZmVzdCcpCiAgICB3aW5kb3dzID0ge30KICAgIGZvciBpbmRleCBpbiByYW5nZShjb3VudCk6CiAgICAgICAgbmFtZSwgb2Zmc2V0LCBzaXplID0gc3RydWN0LnVucGFja19mcm9tKCc8MzJzUVEnLCBkYXRhLCAyNCArIGluZGV4ICogMTI4KQogICAgICAgIHdpbmRvd3NbbmFtZS5yc3RyaXAoYidcMCcpLmRlY29kZSgpXSA9IChvZmZzZXQsIHNpemUpCiAgICBmb3Igd2luZG93IGluIGN0eC5ib2FyZFsndXNlcmRhdGEnXVsnd2luZG93cyddOgogICAgICAgIG5hbWUgPSB3aW5kb3dbJ25hbWUnXQogICAgICAgIHRhcmdldCA9IGNhY2hlIC8gKG5hbWUgKyAnLnJhdy5kbWcnKQogICAgICAgIGV4cGVjdGVkID0gY3R4LmJvYXJkWydyb290J11bbmFtZS5sb3dlcigpICsgJ19pbWFnZV9zaGEyNTYnXQogICAgICAgIGlmIG5vdCB0YXJnZXQuZXhpc3RzKCk6CiAgICAgICAgICAgIGV4dHJhY3QodGFyZ2V0LCAqd2luZG93c1tuYW1lXSkKICAgICAgICBpZiBzaGEyNTZfZmlsZSh0YXJnZXQpICE9IGV4cGVjdGVkOgogICAgICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KGYne3RhcmdldH06IGNvbnRlbnQgZGlmZmVycyBmcm9tIHRoZSBzZWxlY3RlZCBPUyBwcm9maWxlJykKICAgICAgICBwcmludChmJ3tuYW1lfTogcmVzdG9yZWQgdGhlIHNlbGVjdGVkIG1hY09TIHJvb3QgaW1hZ2UnLCBmbHVzaD1UcnVlKQoKCmlmIF9fbmFtZV9fID09ICdfX21haW5fXyc6CiAgICBtYWluKCkK
+#!/usr/bin/env python3
+"""Restore the pinned macOS root images from an Android sparse userdata backup."""
+import argparse
+import hashlib
+from pathlib import Path
+import struct
+import subprocess
+import sys
+import tempfile
+import tomllib
+
+DEVICE = Path(__file__).resolve().parents[1]
+CORE = (DEVICE / tomllib.loads((DEVICE / 'board.toml').read_text())['package']['unixnu']).resolve()
+sys.path.insert(0, str(CORE / 'scripts'))
+from unixnu.cli import parser as cli_parser
+from unixnu.config import Context
+from unixnu.util import sha256_file
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('source', type=Path)
+    parser.add_argument('--config', help='UniXNU local build input file')
+    args = parser.parse_args()
+    options = ['status', '-D', str(DEVICE), '--os', 'macos-27']
+    if args.config:
+        options += ['--config', args.config]
+    ctx = Context(cli_parser().parse_args(options))
+    cache = ctx.out_root / 'ipsw' / ctx.board['ipsw']['build']
+    cache.mkdir(parents=True, exist_ok=True)
+    tool = CORE / 'scripts/extract-sparse-window.py'
+
+    def extract(output, offset, size):
+        subprocess.run([sys.executable, str(tool), str(args.source), str(output),
+                        '--offset', str(offset), '--bytes', str(size)], check=True)
+
+    with tempfile.TemporaryDirectory(prefix='root-header-', dir=cache) as directory:
+        header = Path(directory) / 'header.bin'
+        extract(header, 0, 4096)
+        data = header.read_bytes()
+    if data[:8] != b'SHNGROOT' or hashlib.sha256(data[:4064]).digest() != data[4064:]:
+        parser.error('require a userdata backup with a valid SHNGROOT manifest')
+    version, count = struct.unpack_from('<II', data, 8)
+    if version not in (1, 2) or not 1 <= count <= (4064 - 24) // 128:
+        parser.error('unsupported SHNGROOT manifest')
+    windows = {}
+    for index in range(count):
+        name, offset, size = struct.unpack_from('<32sQQ', data, 24 + index * 128)
+        windows[name.rstrip(b'\0').decode()] = (offset, size)
+    for window in ctx.board['userdata']['windows']:
+        name = window['name']
+        target = cache / (name + '.raw.dmg')
+        expected = ctx.board['root'][name.lower() + '_image_sha256']
+        if not target.exists():
+            extract(target, *windows[name])
+        if sha256_file(target) != expected:
+            raise SystemExit(f'{target}: content differs from the selected OS profile')
+        print(f'{name}: restored the selected macOS root image', flush=True)
+
+
+if __name__ == '__main__':
+    main()

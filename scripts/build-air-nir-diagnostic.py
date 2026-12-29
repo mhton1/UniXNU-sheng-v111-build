@@ -1,1 +1,78 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJMaW5rIGEgYm91bmRlZCBuYXRpdmUgY29tcGlsZXIgaW5zdHJ1bWVudCB1c2luZyB0aGUgZXhhY3QgbmF0aXZlIGJ1aWxkIGNvbW1hbmRzLiIiIgppbXBvcnQgYXJncGFyc2UKaW1wb3J0IGhhc2hsaWIKaW1wb3J0IGpzb24KZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCByZQppbXBvcnQgc2hsZXgKaW1wb3J0IHNodXRpbAppbXBvcnQgc3RydWN0CmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCB1dWlkClJPT1Q9UGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0KcGFyc2VyPWFyZ3BhcnNlLkFyZ3VtZW50UGFyc2VyKGRlc2NyaXB0aW9uPV9fZG9jX18pO3BhcnNlci5hZGRfYXJndW1lbnQoJy0tbGlicmFyeS1pbnB1dCcsYWN0aW9uPSdzdG9yZV90cnVlJyk7cGFyc2VyLmFkZF9hcmd1bWVudCgnLS1mcmFnbWVudC1pbnB1dHMnLGFjdGlvbj0nc3RvcmVfdHJ1ZScpO2FyZ3M9cGFyc2VyLnBhcnNlX2FyZ3MoKQppZiBhcmdzLmZyYWdtZW50X2lucHV0cyBhbmQgbm90IGFyZ3MubGlicmFyeV9pbnB1dDpwYXJzZXIuZXJyb3IoJ0ZyYWdtZW50IGlucHV0cyB1c2UgdGhlIGFjdHVhbCBvcmlnaW5hbCBsaWJyYXJ5IHBhdGgnKQpCVUlMRD1ST09ULydidWlsZC9tZXNhLWlyMy1pb3MnO09VVD1ST09ULygnYnVpbGQvYWlyLWZyYWdtZW50LWlucHV0cy1kaWFnbm9zdGljJyBpZiBhcmdzLmZyYWdtZW50X2lucHV0cyBlbHNlICdidWlsZC9haXItbGlicmFyeS1kaWFnbm9zdGljJyBpZiBhcmdzLmxpYnJhcnlfaW5wdXQgZWxzZSAnYnVpbGQvYWlyLW5pci1kaWFnbm9zdGljJykKc291cmNlPVJPT1QvKCdraXRzL3NoZW5nL0FpckxpYnJhcnlEaWFnbm9zdGljLmNwcCcgaWYgYXJncy5saWJyYXJ5X2lucHV0IGVsc2UgJ2tpdHMvc2hlbmcvQWlyTmlyRGlhZ25vc3RpYy5jcHAnKQpPVVQubWtkaXIocGFyZW50cz1UcnVlLGV4aXN0X29rPVRydWUpCmRlZiBydW4oY21kLCoqa3cpOnJldHVybiBzdWJwcm9jZXNzLnJ1bihbc3RyKHgpIGZvciB4IGluIGNtZF0sY2hlY2s9VHJ1ZSx0aW1lb3V0PTE4MCwqKmt3KQptYW5pZmVzdD1ST09ULygnc2NyaXB0cy9kYXRhL25hdGl2ZS1haXItZnJhZ21lbnQtaW5wdXRzLmpzb24nIGlmIGFyZ3MuZnJhZ21lbnRfaW5wdXRzIGVsc2UgJ3NjcmlwdHMvZGF0YS9uYXRpdmUtYWlyLWRpYWdub3N0aWMtaW5wdXRzLmpzb24nKQpjYXNlcz1qc29uLmxvYWRzKG1hbmlmZXN0LnJlYWRfdGV4dCgpKVsnY2FzZXMnXQpleHBlY3RlZF9jYXNlcz0yMiBpZiBhcmdzLmZyYWdtZW50X2lucHV0cyBlbHNlIDE3CmFzc2VydCBsZW4oY2FzZXMpPT1leHBlY3RlZF9jYXNlcyBhbmQgbGVuKHtjWyduYW1lJ10gZm9yIGMgaW4gY2FzZXN9KT09ZXhwZWN0ZWRfY2FzZXMKaGVhZGVyPSdzdHJ1Y3QgRGlhZ25vc3RpY0lucHV0IHsgY29uc3QgY2hhciAqbmFtZSwgKmlucHV0LCAqYmluYXJ5LCAqYWJpLCAqaW50ZXJmYWNlOyB9O1xuJwpoZWFkZXIrPSdzdGF0aWMgY29uc3QgRGlhZ25vc3RpY0lucHV0IGRpYWdub3N0aWNfaW5wdXRzW10gPSB7XG4nCmZvciBjYXNlIGluIGNhc2VzOgogICAgaGVhZGVyKz0nICB7JysnLCAnLmpvaW4oanNvbi5kdW1wcyhjYXNlW2tdKSBmb3IgayBpbiAoJ25hbWUnLCdpbnB1dF9zaGEyNTYnLCdiaW5hcnlfc2hhMjU2JywnYWJpX3NoYTI1NicsJ2ludGVyZmFjZV9zaGEyNTYnKSkrJ30sXG4nCmhlYWRlcis9J307XG4nCihPVVQvJ0Fpck5pckRpYWdub3N0aWNJbnB1dHMuaCcpLndyaXRlX3RleHQoaGVhZGVyKQpsaWJyYXJpZXM9W10KaWYgYXJncy5saWJyYXJ5X2lucHV0OgogICAgaW5wdXRzPWpzb24ubG9hZHMoKFJPT1QvJ2J1aWxkL2dwdS1hbmFseXNpcy9haXIvdGFyZ2V0LWlucHV0cy5qc29uJykucmVhZF90ZXh0KCkpWydpbnB1dHMnXQogICAgdGV4dD0nc3RydWN0IE9yaWdpbmFsTGlicmFyeSB7IGNvbnN0IGNoYXIgKm5hbWUsICpwYXRoLCAqc2hhMjU2OyB9O1xuc3RhdGljIGNvbnN0IE9yaWdpbmFsTGlicmFyeSBvcmlnaW5hbF9saWJyYXJpZXNbXSA9IHtcbicKICAgIGZvciBsaWJyYXJ5IGluIGlucHV0czoKICAgICAgICByZWNvcmQ9ZGljdChuYW1lPVBhdGgobGlicmFyeVsnZmlsZSddKS5wYXJlbnQuc3RlbSxwYXRoPScvU3lzdGVtL0xpYnJhcnkvJytsaWJyYXJ5WydmaWxlJ10sc2hhMjU2PWxpYnJhcnlbJ3NoYTI1NiddKQogICAgICAgIGxpYnJhcmllcy5hcHBlbmQocmVjb3JkKQogICAgICAgIHRleHQrPScgIHsnKycsICcuam9pbihqc29uLmR1bXBzKHJlY29yZFtrXSkgZm9yIGsgaW4gKCduYW1lJywncGF0aCcsJ3NoYTI1NicpKSsnfSxcbicKICAgIHRleHQrPSd9O1xuJwogICAgKE9VVC8nQWlyTGlicmFyeURpYWdub3N0aWNJbnB1dHMuaCcpLndyaXRlX3RleHQodGV4dCkKbmF0aXZlX3JlcG9ydF9wYXRoPVJPT1QvJ2J1aWxkL2Fpci1uaXItaW9zL2J1aWxkLXJlcG9ydC5qc29uJwpuYXRpdmVfcmVwb3J0PWpzb24ubG9hZHMobmF0aXZlX3JlcG9ydF9wYXRoLnJlYWRfdGV4dCgpKQpzaHV0aWwuY29weWZpbGUobmF0aXZlX3JlcG9ydF9wYXRoLE9VVC8nbmF0aXZlLWNvbXBpbGVyLWJ1aWxkLXJlcG9ydC5qc29uJykKZm9yIG5hbWUsZGlnZXN0IGluIG5hdGl2ZV9yZXBvcnRbJ2tpdF9zb3VyY2VzJ10uaXRlbXMoKToKICAgIGlmIGhhc2hsaWIuc2hhMjU2KChST09ULydraXRzL0Fpck5pcicvbmFtZSkucmVhZF9ieXRlcygpKS5oZXhkaWdlc3QoKSE9ZGlnZXN0OnJhaXNlIFN5c3RlbUV4aXQoJ05hdGl2ZSBjb21waWxlciBzb3VyY2UgY2hhbmdlZDsgcmVidWlsZCBpdCBmaXJzdCcpCmlmIGhhc2hsaWIuc2hhMjU2KChCVUlMRC8nc3JjL2ZyZWVkcmVuby9pcjMvYWlyX25pcicpLnJlYWRfYnl0ZXMoKSkuaGV4ZGlnZXN0KCkhPW5hdGl2ZV9yZXBvcnRbJ2V4ZWN1dGFibGVfc2hhMjU2J106cmFpc2UgU3lzdGVtRXhpdCgnTmF0aXZlIGNvbXBpbGVyIGltYWdlIGRpZmZlcnMgZnJvbSBpdHMgYnVpbGQgcmVwb3J0JykKY29tbWFuZHM9c3VicHJvY2Vzcy5jaGVja19vdXRwdXQoWyduaW5qYScsJy1DJyxzdHIoQlVJTEQpLCctdCcsJ2NvbW1hbmRzJywnc3JjL2ZyZWVkcmVuby9pcjMvYWlyX25pciddLHRleHQ9VHJ1ZSkuc3BsaXRsaW5lcygpCmZyb250ZW5kPXN0cihST09ULydraXRzL0Fpck5pci9Gcm9udGVuZC5jcHAnKQpjb21waWxlPW5leHQoc2hsZXguc3BsaXQoeCkgZm9yIHggaW4gY29tbWFuZHMgaWYgc2hsZXguc3BsaXQoeClbLTFdPT1mcm9udGVuZCkKb2xkX29iamVjdD1jb21waWxlW2NvbXBpbGUuaW5kZXgoJy1vJykrMV07b2JqPU9VVC8nZGlhZ25vc3RpYy5vJztleGU9T1VULydhaXItbmF0aXZlJwpmb3IgZmxhZyx2YWx1ZSBpbiBbKCctbycsc3RyKG9iaikpLCgnLU1RJyxzdHIob2JqKSksKCctTUYnLHN0cihvYmopKycuZCcpXTpjb21waWxlW2NvbXBpbGUuaW5kZXgoZmxhZykrMV09dmFsdWUKY29tcGlsZVstMV09c3RyKHNvdXJjZSkKY29tcGlsZVsxOjFdPVsnLUknK3N0cihPVVQpXQpydW4oY29tcGlsZSxjd2Q9QlVJTEQpCmxpbms9c2hsZXguc3BsaXQoY29tbWFuZHNbLTFdKTtsaW5rW2xpbmsuaW5kZXgoJy1vJykrMV09c3RyKGV4ZSkKbGluaz1bc3RyKG9iaikgaWYgeD09b2xkX29iamVjdCBlbHNlIHggZm9yIHggaW4gbGlua10KcnVuKGxpbmssY3dkPUJVSUxEKQpydW4oWyd4Y3J1bicsJ3N0cmlwJywnLVMnLCcteCcsZXhlXSkKcnVuKFsnY29kZXNpZ24nLCctLWZvcmNlJywnLS1zaWduJywnLScsJy0tcGFnZXNpemUnLCc0MDk2JywnLS1pZGVudGlmaWVyJywnb3JnLmJsdS1zaGFya3kub2ZmbGluZS1haXItbmF0aXZlJyxleGVdKQpydW4oWydjb2Rlc2lnbicsJy0tdmVyaWZ5JywnLS1zdHJpY3QnLGV4ZV0pCmRldGFpbHM9c3VicHJvY2Vzcy5ydW4oWydjb2Rlc2lnbicsJy0tZGlzcGxheScsJy0tdmVyYm9zZT00JyxleGVdLGNhcHR1cmVfb3V0cHV0PVRydWUsdGV4dD1UcnVlLGNoZWNrPVRydWUpLnN0ZGVycgpjZGhhc2g9cmUuc2VhcmNoKHInXkNESGFzaD0oW2EtZjAtOV17NDB9KSQnLGRldGFpbHMscmUuTSlbMV0KYXNzZXJ0IHJlLnNlYXJjaChyJ15QYWdlIHNpemU9NDA5NiQnLGRldGFpbHMscmUuTSkKbW9kdWxlPXN0cnVjdC5wYWNrKCc8STE2c0knLDIsdXVpZC51dWlkNSh1dWlkLk5BTUVTUEFDRV9VUkwsJ29mZmxpbmUtYWlyLW5hdGl2ZTonK2NkaGFzaCkuYnl0ZXMsMSkrYnl0ZXMuZnJvbWhleChjZGhhc2gpK2J5dGVzKFsyLDAsMCwwXSkKb3JpZ2luYWw9KFJPT1QvJ2J1aWxkL29yaWdpbmFsLXN0YXRpYy1zeXN0ZW0tdHJ1c3Qvb3JpZ2luYWwtc3RhdGljLXN5c3RlbS5idW5kbGUnKS5yZWFkX2J5dGVzKCkKbj1zdHJ1Y3QudW5wYWNrX2Zyb20oJzxJJyxvcmlnaW5hbClbMF07b2Zmc2V0cz1zdHJ1Y3QudW5wYWNrX2Zyb20oJzwnKydJJypuLG9yaWdpbmFsLDQpCm1vZHVsZXM9W21vZHVsZV0rW29yaWdpbmFsW3N0YXJ0OmVuZF0gZm9yIHN0YXJ0LGVuZCBpbiB6aXAob2Zmc2V0cywoKm9mZnNldHNbMTpdLGxlbihvcmlnaW5hbCkpKV0KYXNzZXJ0IG49PTIKY3Vyc29yPTQrNCpsZW4obW9kdWxlcyk7bmV3X29mZnNldHM9W10KZm9yIG0gaW4gbW9kdWxlczpuZXdfb2Zmc2V0cy5hcHBlbmQoY3Vyc29yKTtjdXJzb3IrPWxlbihtKQpidW5kbGU9c3RydWN0LnBhY2soJzwnKydJJyoobGVuKG1vZHVsZXMpKzEpLGxlbihtb2R1bGVzKSwqbmV3X29mZnNldHMpK2InJy5qb2luKG1vZHVsZXMpCihPVVQvJ29mZmxpbmUtdHJ1c3QuYnVuZGxlJykud3JpdGVfYnl0ZXMoYnVuZGxlKQpkZWYgc2hhKHBhdGgpOnJldHVybiBoYXNobGliLnNoYTI1NihQYXRoKHBhdGgpLnJlYWRfYnl0ZXMoKSkuaGV4ZGlnZXN0KCkKKE9VVC8nYnVpbGQtcmVwb3J0Lmpzb24nKS53cml0ZV90ZXh0KGpzb24uZHVtcHMoZGljdChwcm9jZXNzX3NoYTI1Nj1zaGEoZXhlKSxwcm9jZXNzX2J5dGVzPWV4ZS5zdGF0KCkuc3Rfc2l6ZSwKICAgIG5hdGl2ZV9jb21waWxlcl9idWlsZF9yZXBvcnRfc2hhMjU2PXNoYShuYXRpdmVfcmVwb3J0X3BhdGgpLGtpdF9yZXZpc2lvbj1zdWJwcm9jZXNzLmNoZWNrX291dHB1dChbJ2dpdCcsJy1DJyxzdHIoUk9PVC8na2l0cy9BaXJOaXInKSwncmV2LXBhcnNlJywnSEVBRCddLHRleHQ9VHJ1ZSkuc3RyaXAoKSwKICAgIHNvdXJjZV9zaGEyNTY9c2hhKHNvdXJjZSksZGlyZWN0X29yaWdpbmFsX2xpYnJhcnlfaW5wdXQ9YXJncy5saWJyYXJ5X2lucHV0LG9yaWdpbmFsX2xpYnJhcmllcz1saWJyYXJpZXMsbWFuaWZlc3Rfc2hhMjU2PXNoYShtYW5pZmVzdCksY2FzZXM9bGVuKGNhc2VzKSxjZGhhc2g9Y2RoYXNoLGNvZGVfc2lnbmF0dXJlX3BhZ2VfYnl0ZXM9NDA5NiwKICAgIHRydXN0X2J1bmRsZV9zaGEyNTY9aGFzaGxpYi5zaGEyNTYoYnVuZGxlKS5oZXhkaWdlc3QoKSxvcmlnaW5hbF90cnVzdF9tb2R1bGVzX3VuY2hhbmdlZD1UcnVlLAogICAgb2ZmbGluZV90ZXN0X29ubHk9VHJ1ZSxhcHBsZV9wZXJzb25hbGl6YXRpb249RmFsc2UsbmF0aXZlX2V4ZWN1dGlvbl9xdWFsaWZpZWQ9RmFsc2UpLGluZGVudD0yKSsnXG4nKQpwcmludCgnUEFTUzogb3duIHNpZ25lZCBjb21waWxlciBpbnN0cnVtZW50IGJ1aWx0OyBuYXRpdmUgZXhlY3V0aW9uIG5vdCB5ZXQgb2JzZXJ2ZWQnKQo=
+#!/usr/bin/env python3
+"""Link a bounded native compiler instrument using the exact native build commands."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import re
+import shlex
+import shutil
+import struct
+import subprocess
+import uuid
+ROOT=Path(__file__).resolve().parents[1]
+parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--library-input',action='store_true');parser.add_argument('--fragment-inputs',action='store_true');args=parser.parse_args()
+if args.fragment_inputs and not args.library_input:parser.error('Fragment inputs use the actual original library path')
+BUILD=ROOT/'build/mesa-ir3-ios';OUT=ROOT/('build/air-fragment-inputs-diagnostic' if args.fragment_inputs else 'build/air-library-diagnostic' if args.library_input else 'build/air-nir-diagnostic')
+source=ROOT/('kits/sheng/AirLibraryDiagnostic.cpp' if args.library_input else 'kits/sheng/AirNirDiagnostic.cpp')
+OUT.mkdir(parents=True,exist_ok=True)
+def run(cmd,**kw):return subprocess.run([str(x) for x in cmd],check=True,timeout=180,**kw)
+manifest=ROOT/('scripts/data/native-air-fragment-inputs.json' if args.fragment_inputs else 'scripts/data/native-air-diagnostic-inputs.json')
+cases=json.loads(manifest.read_text())['cases']
+expected_cases=22 if args.fragment_inputs else 17
+assert len(cases)==expected_cases and len({c['name'] for c in cases})==expected_cases
+header='struct DiagnosticInput { const char *name, *input, *binary, *abi, *interface; };\n'
+header+='static const DiagnosticInput diagnostic_inputs[] = {\n'
+for case in cases:
+    header+='  {'+', '.join(json.dumps(case[k]) for k in ('name','input_sha256','binary_sha256','abi_sha256','interface_sha256'))+'},\n'
+header+='};\n'
+(OUT/'AirNirDiagnosticInputs.h').write_text(header)
+libraries=[]
+if args.library_input:
+    inputs=json.loads((ROOT/'build/gpu-analysis/air/target-inputs.json').read_text())['inputs']
+    text='struct OriginalLibrary { const char *name, *path, *sha256; };\nstatic const OriginalLibrary original_libraries[] = {\n'
+    for library in inputs:
+        record=dict(name=Path(library['file']).parent.stem,path='/System/Library/'+library['file'],sha256=library['sha256'])
+        libraries.append(record)
+        text+='  {'+', '.join(json.dumps(record[k]) for k in ('name','path','sha256'))+'},\n'
+    text+='};\n'
+    (OUT/'AirLibraryDiagnosticInputs.h').write_text(text)
+native_report_path=ROOT/'build/air-nir-ios/build-report.json'
+native_report=json.loads(native_report_path.read_text())
+shutil.copyfile(native_report_path,OUT/'native-compiler-build-report.json')
+for name,digest in native_report['kit_sources'].items():
+    if hashlib.sha256((ROOT/'kits/AirNir'/name).read_bytes()).hexdigest()!=digest:raise SystemExit('Native compiler source changed; rebuild it first')
+if hashlib.sha256((BUILD/'src/freedreno/ir3/air_nir').read_bytes()).hexdigest()!=native_report['executable_sha256']:raise SystemExit('Native compiler image differs from its build report')
+commands=subprocess.check_output(['ninja','-C',str(BUILD),'-t','commands','src/freedreno/ir3/air_nir'],text=True).splitlines()
+frontend=str(ROOT/'kits/AirNir/Frontend.cpp')
+compile=next(shlex.split(x) for x in commands if shlex.split(x)[-1]==frontend)
+old_object=compile[compile.index('-o')+1];obj=OUT/'diagnostic.o';exe=OUT/'air-native'
+for flag,value in [('-o',str(obj)),('-MQ',str(obj)),('-MF',str(obj)+'.d')]:compile[compile.index(flag)+1]=value
+compile[-1]=str(source)
+compile[1:1]=['-I'+str(OUT)]
+run(compile,cwd=BUILD)
+link=shlex.split(commands[-1]);link[link.index('-o')+1]=str(exe)
+link=[str(obj) if x==old_object else x for x in link]
+run(link,cwd=BUILD)
+run(['xcrun','strip','-S','-x',exe])
+run(['codesign','--force','--sign','-','--pagesize','4096','--identifier','org.blu-sharky.offline-air-native',exe])
+run(['codesign','--verify','--strict',exe])
+details=subprocess.run(['codesign','--display','--verbose=4',exe],capture_output=True,text=True,check=True).stderr
+cdhash=re.search(r'^CDHash=([a-f0-9]{40})$',details,re.M)[1]
+assert re.search(r'^Page size=4096$',details,re.M)
+module=struct.pack('<I16sI',2,uuid.uuid5(uuid.NAMESPACE_URL,'offline-air-native:'+cdhash).bytes,1)+bytes.fromhex(cdhash)+bytes([2,0,0,0])
+original=(ROOT/'build/original-static-system-trust/original-static-system.bundle').read_bytes()
+n=struct.unpack_from('<I',original)[0];offsets=struct.unpack_from('<'+'I'*n,original,4)
+modules=[module]+[original[start:end] for start,end in zip(offsets,(*offsets[1:],len(original)))]
+assert n==2
+cursor=4+4*len(modules);new_offsets=[]
+for m in modules:new_offsets.append(cursor);cursor+=len(m)
+bundle=struct.pack('<'+'I'*(len(modules)+1),len(modules),*new_offsets)+b''.join(modules)
+(OUT/'offline-trust.bundle').write_bytes(bundle)
+def sha(path):return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+(OUT/'build-report.json').write_text(json.dumps(dict(process_sha256=sha(exe),process_bytes=exe.stat().st_size,
+    native_compiler_build_report_sha256=sha(native_report_path),kit_revision=subprocess.check_output(['git','-C',str(ROOT/'kits/AirNir'),'rev-parse','HEAD'],text=True).strip(),
+    source_sha256=sha(source),direct_original_library_input=args.library_input,original_libraries=libraries,manifest_sha256=sha(manifest),cases=len(cases),cdhash=cdhash,code_signature_page_bytes=4096,
+    trust_bundle_sha256=hashlib.sha256(bundle).hexdigest(),original_trust_modules_unchanged=True,
+    offline_test_only=True,apple_personalization=False,native_execution_qualified=False),indent=2)+'\n')
+print('PASS: own signed compiler instrument built; native execution not yet observed')

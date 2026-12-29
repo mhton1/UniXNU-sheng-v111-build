@@ -1,1 +1,110 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gSG9zdCB0ZXN0cyBvZiB0aGUgdG91Y2hzY3JlZW4ncyBsaWQgZ2F0ZSBhbmQgZmVlZCBzdGVwcyAocGFja2FnZS9Ub3VjaExpZC5oKTogd2hpbGUgdGhlIGtleWJvYXJkIGNvdmVyIGlzIGNsb3NlZCBvdmVyIHRoZSBzY3JlZW4sIHRoZSBmaXJzdCB0b3VjaAovLyBmcmFtZSBiZWNvbWVzIG9uZSBmcmFtZSB3aXRoIG5vIGNvbnRhY3RzIChldmVyeSBjb250YWN0IGxpZnRzKSBhbmQgbGF0ZXIgZnJhbWVzIGFyZSBkcm9wcGVkOyBvcGVuaW5nIHRoZSBjb3ZlciBwYXNzZXMgZnJhbWVzIGFnYWluLgojaW5jbHVkZSA8c3RkaW8uaD4KI2luY2x1ZGUgPHN0ZGxpYi5oPgojaW5jbHVkZSAiLi4vVG91Y2hMaWQuaCIKCnN0YXRpYyB1bnNpZ25lZCBjaGVja3M7CiNkZWZpbmUgQ0hFQ0soeCkgZG8ge2lmICghKHgpKSB7ZnByaW50ZihzdGRlcnIsICIlczolZDogJXNcbiIsIF9fRklMRV9fLCBfX0xJTkVfXywgI3gpOyBleGl0KDEpO30gKytjaGVja3M7fSB3aGlsZSAoMCkKCnN0YXRpYyB2b2lkIG9wZW5fcGFzc2VzKHZvaWQpCnsKICAgIHN0cnVjdCB0b3VjaF9saWRfZ2F0ZSBnYXRlID0gVE9VQ0hfTElEX0dBVEVfSU5JVDsKICAgIGZvciAoaW50IGkgPSAwOyBpIDwgMzsgKytpKSBDSEVDSyh0b3VjaF9saWRfZ2F0ZV9zdGVwKCZnYXRlLCBmYWxzZSkgPT0gVG91Y2hMaWRQYXNzKTsKfQoKc3RhdGljIHZvaWQgY2xvc2luZ19saWZ0c19vbmNlX3RoZW5fZHJvcHModm9pZCkKewogICAgc3RydWN0IHRvdWNoX2xpZF9nYXRlIGdhdGUgPSBUT1VDSF9MSURfR0FURV9JTklUOwogICAgQ0hFQ0sodG91Y2hfbGlkX2dhdGVfc3RlcCgmZ2F0ZSwgZmFsc2UpID09IFRvdWNoTGlkUGFzcyk7CiAgICBDSEVDSyh0b3VjaF9saWRfZ2F0ZV9zdGVwKCZnYXRlLCB0cnVlKSA9PSBUb3VjaExpZFJlbGVhc2UpOwogICAgZm9yIChpbnQgaSA9IDA7IGkgPCAxMDA7ICsraSkgQ0hFQ0sodG91Y2hfbGlkX2dhdGVfc3RlcCgmZ2F0ZSwgdHJ1ZSkgPT0gVG91Y2hMaWREcm9wKTsKfQoKc3RhdGljIHZvaWQgb3BlbmluZ19wYXNzZXNfYW5kX2Nsb3NpbmdfYWdhaW5fbGlmdHNfYWdhaW4odm9pZCkKewogICAgc3RydWN0IHRvdWNoX2xpZF9nYXRlIGdhdGUgPSBUT1VDSF9MSURfR0FURV9JTklUOwogICAgQ0hFQ0sodG91Y2hfbGlkX2dhdGVfc3RlcCgmZ2F0ZSwgdHJ1ZSkgPT0gVG91Y2hMaWRSZWxlYXNlKTsKICAgIENIRUNLKHRvdWNoX2xpZF9nYXRlX3N0ZXAoJmdhdGUsIHRydWUpID09IFRvdWNoTGlkRHJvcCk7CiAgICBDSEVDSyh0b3VjaF9saWRfZ2F0ZV9zdGVwKCZnYXRlLCBmYWxzZSkgPT0gVG91Y2hMaWRQYXNzKTsKICAgIENIRUNLKHRvdWNoX2xpZF9nYXRlX3N0ZXAoJmdhdGUsIGZhbHNlKSA9PSBUb3VjaExpZFBhc3MpOwogICAgQ0hFQ0sodG91Y2hfbGlkX2dhdGVfc3RlcCgmZ2F0ZSwgdHJ1ZSkgPT0gVG91Y2hMaWRSZWxlYXNlKTsKICAgIENIRUNLKHRvdWNoX2xpZF9nYXRlX3N0ZXAoJmdhdGUsIHRydWUpID09IFRvdWNoTGlkRHJvcCk7Cn0KCnN0YXRpYyB2b2lkIGNsb3NlZF9hdF9maXJzdF9mcmFtZV9saWZ0cyh2b2lkKQp7CiAgICAvLyBUaGUgY292ZXIgd2FzIGFscmVhZHkgY2xvc2VkIHdoZW4gdGhlIHBhbmVsIHNlbnQgaXRzIGZpcnN0IGZyYW1lOiBubyBjb250YWN0IGlzIGRvd24geWV0LCB0aGUgZW1wdHkgZnJhbWUgaXMgaGFybWxlc3MuCiAgICBzdHJ1Y3QgdG91Y2hfbGlkX2dhdGUgZ2F0ZSA9IFRPVUNIX0xJRF9HQVRFX0lOSVQ7CiAgICBDSEVDSyh0b3VjaF9saWRfZ2F0ZV9zdGVwKCZnYXRlLCB0cnVlKSA9PSBUb3VjaExpZFJlbGVhc2UpOwp9CgpzdGF0aWMgdm9pZCBsaWRfZmVlZF9jbG9zZV9saWZ0c19vbmNlX29wZW5fcmVidWlsZHNfb25jZSh2b2lkKQp7CiAgICBzdHJ1Y3QgdG91Y2hfbGlkX2ZlZWQgZmVlZCA9IFRPVUNIX0xJRF9GRUVEX0lOSVQ7CiAgICBmb3IgKGludCBpID0gMDsgaSA8IDM7ICsraSkgQ0hFQ0sodG91Y2hfbGlkX2ZlZWRfc3RlcCgmZmVlZCwgZmFsc2UpID09IFRvdWNoTGlkRmVlZCk7CiAgICBDSEVDSyh0b3VjaF9saWRfZmVlZF9zdGVwKCZmZWVkLCB0cnVlKSA9PSBUb3VjaExpZExpZnQpOwogICAgZm9yIChpbnQgaSA9IDA7IGkgPCA1MDsgKytpKSBDSEVDSyh0b3VjaF9saWRfZmVlZF9zdGVwKCZmZWVkLCB0cnVlKSA9PSBUb3VjaExpZFNraXApOwogICAgQ0hFQ0sodG91Y2hfbGlkX2ZlZWRfc3RlcCgmZmVlZCwgZmFsc2UpID09IFRvdWNoTGlkUmVidWlsZCk7CiAgICBmb3IgKGludCBpID0gMDsgaSA8IDM7ICsraSkgQ0hFQ0sodG91Y2hfbGlkX2ZlZWRfc3RlcCgmZmVlZCwgZmFsc2UpID09IFRvdWNoTGlkRmVlZCk7CiAgICBDSEVDSyh0b3VjaF9saWRfZmVlZF9zdGVwKCZmZWVkLCB0cnVlKSA9PSBUb3VjaExpZExpZnQpOwp9CgpzdGF0aWMgdm9pZCBsaWRfZmVlZF9jbG9zZWRfYXRfZmlyc3RfZnJhbWUodm9pZCkKewogICAgc3RydWN0IHRvdWNoX2xpZF9mZWVkIGZlZWQgPSBUT1VDSF9MSURfRkVFRF9JTklUOwogICAgQ0hFQ0sodG91Y2hfbGlkX2ZlZWRfc3RlcCgmZmVlZCwgdHJ1ZSkgPT0gVG91Y2hMaWRMaWZ0KTsKICAgIENIRUNLKHRvdWNoX2xpZF9mZWVkX3N0ZXAoJmZlZWQsIHRydWUpID09IFRvdWNoTGlkU2tpcCk7CiAgICBDSEVDSyh0b3VjaF9saWRfZmVlZF9zdGVwKCZmZWVkLCBmYWxzZSkgPT0gVG91Y2hMaWRSZWJ1aWxkKTsKfQoKc3RhdGljIHZvaWQgbGlkX3N0YXRlX3dvcmQodm9pZCkKewogICAgLy8gVGhlIGtleWJvYXJkIHByb2JlIHB1Ymxpc2hlcyB0aGUgbGlkIGFzIGEgd29yZDsgb25seSAxIGlzIGNsb3NlZC4KICAgIENIRUNLKCF0b3VjaF9saWRfY2xvc2VkX3dvcmQoMCkpOwogICAgQ0hFQ0sodG91Y2hfbGlkX2Nsb3NlZF93b3JkKDEpKTsKICAgIENIRUNLKCF0b3VjaF9saWRfY2xvc2VkX3dvcmQoMikpOwogICAgQ0hFQ0soIXRvdWNoX3BhbmVsX29mZl93b3JkKDApKTsKICAgIENIRUNLKHRvdWNoX3BhbmVsX29mZl93b3JkKDEpKTsKfQoKc3RhdGljIHZvaWQgcHVibGlzaF9zdXBwcmVzc2VzX2lkbGVfemVyb3NfYW5kX3ByZXNlcnZlc190aXBfdXAodm9pZCkKewogICAgYm9vbCBoYWRfY29udGFjdHMgPSBmYWxzZTsKICAgIC8vIElkbGUgZnJhbWVzIGJlZm9yZSBhbnkgdG91Y2ggbmV2ZXIgcHVibGlzaC4KICAgIGZvciAoaW50IGkgPSAwOyBpIDwgMTA7ICsraSkgQ0hFQ0soIXRvdWNoX3Nob3VsZF9wdWJsaXNoKDAsICZoYWRfY29udGFjdHMpKTsKICAgIENIRUNLKCFoYWRfY29udGFjdHMpOwogICAgLy8gVG91Y2ggZG93biBhbmQgbW92ZSBhbHdheXMgcHVibGlzaC4KICAgIENIRUNLKHRvdWNoX3Nob3VsZF9wdWJsaXNoKDEsICZoYWRfY29udGFjdHMpKTsKICAgIENIRUNLKGhhZF9jb250YWN0cyk7CiAgICBDSEVDSyh0b3VjaF9zaG91bGRfcHVibGlzaCgyLCAmaGFkX2NvbnRhY3RzKSk7CiAgICBDSEVDSyhoYWRfY29udGFjdHMpOwogICAgQ0hFQ0sodG91Y2hfc2hvdWxkX3B1Ymxpc2goMSwgJmhhZF9jb250YWN0cykpOwogICAgQ0hFQ0soaGFkX2NvbnRhY3RzKTsKICAgIC8vIEZpcnN0IHplcm8tY29udGFjdCBmcmFtZSBhZnRlciB0b3VjaCBwdWJsaXNoZXMgb25jZSAoVGlwLVVwKS4KICAgIENIRUNLKHRvdWNoX3Nob3VsZF9wdWJsaXNoKDAsICZoYWRfY29udGFjdHMpKTsKICAgIENIRUNLKCFoYWRfY29udGFjdHMpOwogICAgLy8gU3Vic2VxdWVudCBpZGxlIHplcm8tY29udGFjdCBmcmFtZXMgZG8gbm90IHB1Ymxpc2guCiAgICBmb3IgKGludCBpID0gMDsgaSA8IDEyMDsgKytpKSBDSEVDSyghdG91Y2hfc2hvdWxkX3B1Ymxpc2goMCwgJmhhZF9jb250YWN0cykpOwogICAgQ0hFQ0soIWhhZF9jb250YWN0cyk7CiAgICAvLyBOZXh0IHRvdWNoIGRvd24gcHVibGlzaGVzIGFnYWluLgogICAgQ0hFQ0sodG91Y2hfc2hvdWxkX3B1Ymxpc2goMSwgJmhhZF9jb250YWN0cykpOwogICAgQ0hFQ0soaGFkX2NvbnRhY3RzKTsKICAgIENIRUNLKHRvdWNoX3Nob3VsZF9wdWJsaXNoKDAsICZoYWRfY29udGFjdHMpKTsKICAgIENIRUNLKCFoYWRfY29udGFjdHMpOwp9CgppbnQgbWFpbih2b2lkKQp7CiAgICBvcGVuX3Bhc3NlcygpOwogICAgY2xvc2luZ19saWZ0c19vbmNlX3RoZW5fZHJvcHMoKTsKICAgIG9wZW5pbmdfcGFzc2VzX2FuZF9jbG9zaW5nX2FnYWluX2xpZnRzX2FnYWluKCk7CiAgICBjbG9zZWRfYXRfZmlyc3RfZnJhbWVfbGlmdHMoKTsKICAgIGxpZF9mZWVkX2Nsb3NlX2xpZnRzX29uY2Vfb3Blbl9yZWJ1aWxkc19vbmNlKCk7CiAgICBsaWRfZmVlZF9jbG9zZWRfYXRfZmlyc3RfZnJhbWUoKTsKICAgIGxpZF9zdGF0ZV93b3JkKCk7CiAgICBwdWJsaXNoX3N1cHByZXNzZXNfaWRsZV96ZXJvc19hbmRfcHJlc2VydmVzX3RpcF91cCgpOwogICAgcHJpbnRmKCJjaGVja3MgJXVcbiIsIGNoZWNrcyk7CiAgICByZXR1cm4gMDsKfQo=
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Host tests of the touchscreen's lid gate and feed steps (package/TouchLid.h): while the keyboard cover is closed over the screen, the first touch
+// frame becomes one frame with no contacts (every contact lifts) and later frames are dropped; opening the cover passes frames again.
+#include <stdio.h>
+#include <stdlib.h>
+#include "../TouchLid.h"
+
+static unsigned checks;
+#define CHECK(x) do {if (!(x)) {fprintf(stderr, "%s:%d: %s\n", __FILE__, __LINE__, #x); exit(1);} ++checks;} while (0)
+
+static void open_passes(void)
+{
+    struct touch_lid_gate gate = TOUCH_LID_GATE_INIT;
+    for (int i = 0; i < 3; ++i) CHECK(touch_lid_gate_step(&gate, false) == TouchLidPass);
+}
+
+static void closing_lifts_once_then_drops(void)
+{
+    struct touch_lid_gate gate = TOUCH_LID_GATE_INIT;
+    CHECK(touch_lid_gate_step(&gate, false) == TouchLidPass);
+    CHECK(touch_lid_gate_step(&gate, true) == TouchLidRelease);
+    for (int i = 0; i < 100; ++i) CHECK(touch_lid_gate_step(&gate, true) == TouchLidDrop);
+}
+
+static void opening_passes_and_closing_again_lifts_again(void)
+{
+    struct touch_lid_gate gate = TOUCH_LID_GATE_INIT;
+    CHECK(touch_lid_gate_step(&gate, true) == TouchLidRelease);
+    CHECK(touch_lid_gate_step(&gate, true) == TouchLidDrop);
+    CHECK(touch_lid_gate_step(&gate, false) == TouchLidPass);
+    CHECK(touch_lid_gate_step(&gate, false) == TouchLidPass);
+    CHECK(touch_lid_gate_step(&gate, true) == TouchLidRelease);
+    CHECK(touch_lid_gate_step(&gate, true) == TouchLidDrop);
+}
+
+static void closed_at_first_frame_lifts(void)
+{
+    // The cover was already closed when the panel sent its first frame: no contact is down yet, the empty frame is harmless.
+    struct touch_lid_gate gate = TOUCH_LID_GATE_INIT;
+    CHECK(touch_lid_gate_step(&gate, true) == TouchLidRelease);
+}
+
+static void lid_feed_close_lifts_once_open_rebuilds_once(void)
+{
+    struct touch_lid_feed feed = TOUCH_LID_FEED_INIT;
+    for (int i = 0; i < 3; ++i) CHECK(touch_lid_feed_step(&feed, false) == TouchLidFeed);
+    CHECK(touch_lid_feed_step(&feed, true) == TouchLidLift);
+    for (int i = 0; i < 50; ++i) CHECK(touch_lid_feed_step(&feed, true) == TouchLidSkip);
+    CHECK(touch_lid_feed_step(&feed, false) == TouchLidRebuild);
+    for (int i = 0; i < 3; ++i) CHECK(touch_lid_feed_step(&feed, false) == TouchLidFeed);
+    CHECK(touch_lid_feed_step(&feed, true) == TouchLidLift);
+}
+
+static void lid_feed_closed_at_first_frame(void)
+{
+    struct touch_lid_feed feed = TOUCH_LID_FEED_INIT;
+    CHECK(touch_lid_feed_step(&feed, true) == TouchLidLift);
+    CHECK(touch_lid_feed_step(&feed, true) == TouchLidSkip);
+    CHECK(touch_lid_feed_step(&feed, false) == TouchLidRebuild);
+}
+
+static void lid_state_word(void)
+{
+    // The keyboard probe publishes the lid as a word; only 1 is closed.
+    CHECK(!touch_lid_closed_word(0));
+    CHECK(touch_lid_closed_word(1));
+    CHECK(!touch_lid_closed_word(2));
+    CHECK(!touch_panel_off_word(0));
+    CHECK(touch_panel_off_word(1));
+}
+
+static void publish_suppresses_idle_zeros_and_preserves_tip_up(void)
+{
+    bool had_contacts = false;
+    // Idle frames before any touch never publish.
+    for (int i = 0; i < 10; ++i) CHECK(!touch_should_publish(0, &had_contacts));
+    CHECK(!had_contacts);
+    // Touch down and move always publish.
+    CHECK(touch_should_publish(1, &had_contacts));
+    CHECK(had_contacts);
+    CHECK(touch_should_publish(2, &had_contacts));
+    CHECK(had_contacts);
+    CHECK(touch_should_publish(1, &had_contacts));
+    CHECK(had_contacts);
+    // First zero-contact frame after touch publishes once (Tip-Up).
+    CHECK(touch_should_publish(0, &had_contacts));
+    CHECK(!had_contacts);
+    // Subsequent idle zero-contact frames do not publish.
+    for (int i = 0; i < 120; ++i) CHECK(!touch_should_publish(0, &had_contacts));
+    CHECK(!had_contacts);
+    // Next touch down publishes again.
+    CHECK(touch_should_publish(1, &had_contacts));
+    CHECK(had_contacts);
+    CHECK(touch_should_publish(0, &had_contacts));
+    CHECK(!had_contacts);
+}
+
+int main(void)
+{
+    open_passes();
+    closing_lifts_once_then_drops();
+    opening_passes_and_closing_again_lifts_again();
+    closed_at_first_frame_lifts();
+    lid_feed_close_lifts_once_open_rebuilds_once();
+    lid_feed_closed_at_first_frame();
+    lid_state_word();
+    publish_suppresses_idle_zeros_and_preserves_tip_up();
+    printf("checks %u\n", checks);
+    return 0;
+}

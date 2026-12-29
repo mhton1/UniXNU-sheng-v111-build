@@ -1,1 +1,30 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KLyogQ2xpZW50cyBvZiB0aGUgYXVkaW8gRFNQIChBZHNwUHJvYmUuY3BwKTogYSBjbGllbnQgcmVnaXN0ZXJzIGEgR0xJTksgY2hhbm5lbCBieSBuYW1lIGF0IGFueSB0aW1lIChiZWZvcmUgb3IgYWZ0ZXIgdGhlIERTUCBpcyB1cCkgYW5kCiAqIGdldHMgaXRzIHN0YXRlIGFuZCBtZXNzYWdlcyB0aHJvdWdoIGNhbGxiYWNrcyB0aGF0IHJ1biBvbiB0aGUgRFNQIHRocmVhZDsgdGhleSBtdXN0IG5vdCBibG9jayAoY29weSB3aGF0IHRoZXkgbmVlZCBhbmQgd2FrZSB0aGVpciBvd24KICogdGhyZWFkKS4gU2VuZHMgYXJlIHF1ZXVlZCBhbmQgZ28gb3V0IGZyb20gdGhlIERTUCB0aHJlYWQsIHNvIGEgY2FsbGVyIG5ldmVyIHdhaXRzIGZvciB0aGUgRFNQLiAqLwojaWZuZGVmIFNIRU5HX0FEU1BfSAojZGVmaW5lIFNIRU5HX0FEU1BfSAojaW5jbHVkZSA8c3RkaW50Lmg+CiNpZmRlZiBfX2NwbHVzcGx1cwpleHRlcm4gIkMiIHsKI2VuZGlmCgojZGVmaW5lIFNIRU5HX0FEU1BfTUFYX01FU1NBR0UgMTIwMHUKCnR5cGVkZWYgc3RydWN0IFNoZW5nQWRzcENoYW5uZWwgU2hlbmdBZHNwQ2hhbm5lbDsKdHlwZWRlZiBzdHJ1Y3QgewogICAgdm9pZCAoKnN0YXRlKSh2b2lkICpjb250ZXh0LCBpbnQgdXApOwogICAgdm9pZCAoKnJlY2VpdmUpKHZvaWQgKmNvbnRleHQsIGNvbnN0IHVpbnQ4X3QgKmRhdGEsIHVpbnQzMl90IGxlbmd0aCk7Cn0gU2hlbmdBZHNwQ2xpZW50OwoKLyogUmVnaXN0ZXJzIHRoZSBjaGFubmVsOyBpbnRlbnRfc2l6ZS9pbnRlbnRfY291bnQgYXJlIHRoZSByZWNlaXZlIGJ1ZmZlcnMgb2ZmZXJlZCB0byB0aGUgRFNQLiBpbml0aWF0b3I6IHdlIG9wZW4gaXQgKG90aGVyd2lzZSB3ZSBhbnN3ZXIKICogdGhlIERTUCdzIG9wZW4pLiBSZXR1cm5zIG51bGwgd2hlbiBvdXQgb2Ygc2xvdHMgb3IgbWVtb3J5LiBXZWFrLWltcG9ydGVkIGJ5IGNsaWVudHM6IHRoZSBEU1AgY29kZSBtYXkgYmUgYWJzZW50IGZyb20gYSBidWlsZC4gKi8KU2hlbmdBZHNwQ2hhbm5lbCAqc2hlbmdfYWRzcF9jaGFubmVsKGNvbnN0IGNoYXIgKm5hbWUsIHVpbnQzMl90IGludGVudF9zaXplLCB1aW50MzJfdCBpbnRlbnRfY291bnQsIGludCBpbml0aWF0b3IsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBjb25zdCBTaGVuZ0Fkc3BDbGllbnQgKmNsaWVudCwgdm9pZCAqY29udGV4dCk7Ci8qIFF1ZXVlcyBvbmUgbWVzc2FnZSAoYXQgbW9zdCBTSEVOR19BRFNQX01BWF9NRVNTQUdFIGJ5dGVzKTogMCBxdWV1ZWQsIC0xIHF1ZXVlIGZ1bGwgb3IgdG9vIGJpZywgLTIgYmFkIGFyZ3VtZW50cy4gKi8KaW50IHNoZW5nX2Fkc3Bfc2VuZChTaGVuZ0Fkc3BDaGFubmVsICpjaGFubmVsLCBjb25zdCB2b2lkICpkYXRhLCB1aW50MzJfdCBsZW5ndGgpOwoKI2lmZGVmIF9fY3BsdXNwbHVzCn0KI2VuZGlmCiNlbmRpZgo=
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+/* Clients of the audio DSP (AdspProbe.cpp): a client registers a GLINK channel by name at any time (before or after the DSP is up) and
+ * gets its state and messages through callbacks that run on the DSP thread; they must not block (copy what they need and wake their own
+ * thread). Sends are queued and go out from the DSP thread, so a caller never waits for the DSP. */
+#ifndef SHENG_ADSP_H
+#define SHENG_ADSP_H
+#include <stdint.h>
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+#define SHENG_ADSP_MAX_MESSAGE 1200u
+
+typedef struct ShengAdspChannel ShengAdspChannel;
+typedef struct {
+    void (*state)(void *context, int up);
+    void (*receive)(void *context, const uint8_t *data, uint32_t length);
+} ShengAdspClient;
+
+/* Registers the channel; intent_size/intent_count are the receive buffers offered to the DSP. initiator: we open it (otherwise we answer
+ * the DSP's open). Returns null when out of slots or memory. Weak-imported by clients: the DSP code may be absent from a build. */
+ShengAdspChannel *sheng_adsp_channel(const char *name, uint32_t intent_size, uint32_t intent_count, int initiator,
+                                     const ShengAdspClient *client, void *context);
+/* Queues one message (at most SHENG_ADSP_MAX_MESSAGE bytes): 0 queued, -1 queue full or too big, -2 bad arguments. */
+int sheng_adsp_send(ShengAdspChannel *channel, const void *data, uint32_t length);
+
+#ifdef __cplusplus
+}
+#endif
+#endif

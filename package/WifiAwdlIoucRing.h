@@ -1,1 +1,118 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KLyogQXBwbGU4MDIxMSBJT1VzZXJDbGllbnQgc2hhcmVkLW1lbW9yeSBldmVudCBwaXBlIHJpbmcgd3JpdGVyIGZvciBhd2RsMC4KICogUHVyZSBDL0MrKyB0eXBlcyBvbmx5IHNvIGJvdGggU2hlbmdFdGhlcm5ldC5jcHAgKFhOVSkgYW5kIGhvc3QgQVNhbi9VQlNhbgogKiB0ZXN0cyBjb21waWxlIGFuZCB2ZXJpZnkgdGhlIGV4YWN0IElPODAyMTEuZnJhbWV3b3JrIHdpcmUgZm9ybWF0LiAqLwojaWZuZGVmIFNIRU5HX1dJRklfQVdETF9JT1VDX1JJTkdfSAojZGVmaW5lIFNIRU5HX1dJRklfQVdETF9JT1VDX1JJTkdfSAoKI2luY2x1ZGUgPHN0ZGRlZi5oPgojaW5jbHVkZSA8c3RkaW50Lmg+CiNpbmNsdWRlIDxzdHJpbmcuaD4KCiNpZmRlZiBfX2NwbHVzcGx1cwpleHRlcm4gIkMiIHsKI2VuZGlmCgojZGVmaW5lIFNIRU5HX0FXRExfSU9VQ19SSU5HX0JZVEVTICAgNjU1MzZ1CiNkZWZpbmUgU0hFTkdfQVdETF9JT1VDX1NUQVRFX0JZVEVTICAxNjM4NHUKI2RlZmluZSBTSEVOR19BV0RMX0lPVUNfU1RBVEVfVkFMSUQgIDB4NTd1ICAvKiAnVyc6IHZhbGlkIGV2ZW50IG1ldGFkYXRhIGhlYWRlciAqLwojZGVmaW5lIFNIRU5HX0FXRExfSU9VQ19TVEFURV9QQUQgICAgMHg1MHUgIC8qICdQJzogNC1ieXRlIHdyYXBhcm91bmQgcGFkZGluZyB3b3JkICovCiNkZWZpbmUgU0hFTkdfQVdETF9JT1VDX01BWF9QQVlMT0FEICA0MDgwdQoKc3RydWN0IHNoZW5nX2F3ZGxfaW91Y19yaW5nX3N0YXRlIHsKICB1aW50MzJfdCByZWFkX29mZnNldDsKICB1aW50MzJfdCB3cml0ZV9vZmZzZXQ7Cn07CgovKiBNYXRjaGVzIElPODAyMTEuZnJhbWV3b3JrIFNJWkVPRl9JT1VDTUVUQURBVEEgKDB4MzAgPSA0OCBieXRlcykuICovCnN0cnVjdCBzaGVuZ19hd2RsX2lvdWNfZXZlbnRfbWV0YSB7CiAgdWludDMyX3Qgc3RhdGU7CiAgdWludDE2X3QgZmxhZ3M7CiAgdWludDE2X3Qgc2VxdWVuY2U7CiAgdWludDY0X3QgdGltZXN0YW1wX3NlYzsKICB1aW50NjRfdCB0aW1lc3RhbXBfdXNlYzsKICB1aW50MTZfdCBwYXlsb2FkX2xlbmd0aDsKICB1aW50MTZfdCBwYWRkaW5nOwogIHVpbnQzMl90IGV2ZW50X2NvZGU7CiAgY2hhciBpZm5hbWVbMTZdOwp9OwoKLyogV3JpdGUgb25lIDQtYnl0ZS1hbGlnbmVkIGV2ZW50IHJlY29yZCBpbnRvIHRoZSBzaGFyZWQgcmluZyBidWZmZXIgd2l0aG91dAogKiBzcGxpdHRpbmcgYWNyb3NzIHRoZSB3cmFwIGJvdW5kYXJ5LiBSZXR1cm5zIDEgb24gc3VjY2VzcywgMCBpZiBmdWxsIG9yCiAqIGludmFsaWQgKGluY2x1ZGluZyB1bnRydXN0ZWQvY29ycnVwdGVkIHVzZXJzcGFjZSByZWFkX29mZnNldCkuICovCnN0YXRpYyBpbmxpbmUgaW50IHNoZW5nX2F3ZGxfaW91Y19yaW5nX3dyaXRlKAogICAgdWludDhfdCAqcmluZywKICAgIHVpbnQzMl90IHJpbmdfc2l6ZSwKICAgIHZvbGF0aWxlIHN0cnVjdCBzaGVuZ19hd2RsX2lvdWNfcmluZ19zdGF0ZSAqc3RhdGUsCiAgICB1aW50MTZfdCAqc2VxLAogICAgdWludDMyX3QgZXZlbnRfY29kZSwKICAgIGNvbnN0IGNoYXIgKmlmbmFtZSwKICAgIGNvbnN0IHZvaWQgKnBheWxvYWQsCiAgICBzaXplX3QgcGF5bG9hZF9sZW4sCiAgICB1aW50NjRfdCB0c19zZWMsCiAgICB1aW50NjRfdCB0c191c2VjKSB7CiAgaWYgKCFyaW5nIHx8ICFzdGF0ZSB8fCByaW5nX3NpemUgPCA0MDk2dSB8fCAocmluZ19zaXplICYgM3UpICE9IDB1KSByZXR1cm4gMDsKICBpZiAocGF5bG9hZF9sZW4gPiBTSEVOR19BV0RMX0lPVUNfTUFYX1BBWUxPQUQpIHJldHVybiAwOwogIGlmIChwYXlsb2FkX2xlbiA+IDB1ICYmICFwYXlsb2FkKSByZXR1cm4gMDsKCiAgY29uc3QgdWludDMyX3QgciA9IF9fYXRvbWljX2xvYWRfbigmc3RhdGUtPnJlYWRfb2Zmc2V0LCBfX0FUT01JQ19BQ1FVSVJFKTsKICBjb25zdCB1aW50MzJfdCB3ID0gX19hdG9taWNfbG9hZF9uKCZzdGF0ZS0+d3JpdGVfb2Zmc2V0LCBfX0FUT01JQ19SRUxBWEVEKTsKICBpZiAociA+PSByaW5nX3NpemUgfHwgdyA+PSByaW5nX3NpemUgfHwgKHIgJiAzdSkgIT0gMHUgfHwgKHcgJiAzdSkgIT0gMHUpIHJldHVybiAwOwoKICBjb25zdCB1aW50MTZfdCBwYWRfYnl0ZXMgPSAodWludDE2X3QpKCg0dSAtIChwYXlsb2FkX2xlbiAmIDN1KSkgJiAzdSk7CiAgY29uc3QgdWludDMyX3QgcmVjX3NpemUgPSAodWludDMyX3QpKHNpemVvZihzdHJ1Y3Qgc2hlbmdfYXdkbF9pb3VjX2V2ZW50X21ldGEpICsgcGF5bG9hZF9sZW4gKyBwYWRfYnl0ZXMpOwogIGlmIChyZWNfc2l6ZSA+PSByaW5nX3NpemUpIHJldHVybiAwOwoKICB1aW50MzJfdCBwb3MgPSAwdTsKICB1aW50MzJfdCB3X25leHQgPSAwdTsKICBpZiAodyArIHJlY19zaXplIDw9IHJpbmdfc2l6ZSkgewogICAgaWYgKHcgPCByICYmIHcgKyByZWNfc2l6ZSA+PSByKSByZXR1cm4gMDsKICAgIHdfbmV4dCA9ICh3ICsgcmVjX3NpemUgPT0gcmluZ19zaXplKSA/IDB1IDogKHcgKyByZWNfc2l6ZSk7CiAgICBpZiAod19uZXh0ID09IHIpIHJldHVybiAwOwogICAgcG9zID0gdzsKICB9IGVsc2UgewogICAgaWYgKHcgPCByIHx8IHIgPD0gcmVjX3NpemUpIHJldHVybiAwOwogICAgY29uc3QgdWludDMyX3QgcGFkX3dvcmQgPSBTSEVOR19BV0RMX0lPVUNfU1RBVEVfUEFEOwogICAgZm9yICh1aW50MzJfdCBvZmYgPSB3OyBvZmYgKyA0dSA8PSByaW5nX3NpemU7IG9mZiArPSA0dSkgewogICAgICBtZW1jcHkocmluZyArIG9mZiwgJnBhZF93b3JkLCBzaXplb2YocGFkX3dvcmQpKTsKICAgIH0KICAgIHBvcyA9IDB1OwogICAgd19uZXh0ID0gcmVjX3NpemU7CiAgfQoKICBzdHJ1Y3Qgc2hlbmdfYXdkbF9pb3VjX2V2ZW50X21ldGEgbWV0YTsKICBtZW1zZXQoJm1ldGEsIDAsIHNpemVvZihtZXRhKSk7CiAgbWV0YS5zdGF0ZSA9IFNIRU5HX0FXRExfSU9VQ19TVEFURV9WQUxJRDsKICBtZXRhLmZsYWdzID0gMHU7CiAgbWV0YS5zZXF1ZW5jZSA9IHNlcSA/ICsrKCpzZXEpIDogMHU7CiAgbWV0YS50aW1lc3RhbXBfc2VjID0gdHNfc2VjOwogIG1ldGEudGltZXN0YW1wX3VzZWMgPSB0c191c2VjOwogIG1ldGEucGF5bG9hZF9sZW5ndGggPSAodWludDE2X3QpcGF5bG9hZF9sZW47CiAgbWV0YS5wYWRkaW5nID0gcGFkX2J5dGVzOwogIG1ldGEuZXZlbnRfY29kZSA9IGV2ZW50X2NvZGU7CiAgaWYgKGlmbmFtZSkgewogICAgc2l6ZV90IG4gPSAwdTsKICAgIHdoaWxlIChuICsgMXUgPCBzaXplb2YobWV0YS5pZm5hbWUpICYmIGlmbmFtZVtuXSAhPSAnXDAnKSB7CiAgICAgIG1ldGEuaWZuYW1lW25dID0gaWZuYW1lW25dOwogICAgICBuKys7CiAgICB9CiAgICBtZXRhLmlmbmFtZVtuXSA9ICdcMCc7CiAgfQoKICBtZW1jcHkocmluZyArIHBvcywgJm1ldGEsIHNpemVvZihtZXRhKSk7CiAgaWYgKHBheWxvYWRfbGVuID4gMHUpIHsKICAgIG1lbWNweShyaW5nICsgcG9zICsgc2l6ZW9mKG1ldGEpLCBwYXlsb2FkLCBwYXlsb2FkX2xlbik7CiAgfQogIGlmIChwYWRfYnl0ZXMgPiAwdSkgewogICAgbWVtc2V0KHJpbmcgKyBwb3MgKyBzaXplb2YobWV0YSkgKyBwYXlsb2FkX2xlbiwgMCwgcGFkX2J5dGVzKTsKICB9CgogIF9fYXRvbWljX3N0b3JlX24oJnN0YXRlLT53cml0ZV9vZmZzZXQsIHdfbmV4dCwgX19BVE9NSUNfUkVMRUFTRSk7CiAgcmV0dXJuIDE7Cn0KCiNpZmRlZiBfX2NwbHVzcGx1cwp9CiNlbmRpZgoKI2VuZGlmIC8qIFNIRU5HX1dJRklfQVdETF9JT1VDX1JJTkdfSCAqLwo=
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+/* Apple80211 IOUserClient shared-memory event pipe ring writer for awdl0.
+ * Pure C/C++ types only so both ShengEthernet.cpp (XNU) and host ASan/UBSan
+ * tests compile and verify the exact IO80211.framework wire format. */
+#ifndef SHENG_WIFI_AWDL_IOUC_RING_H
+#define SHENG_WIFI_AWDL_IOUC_RING_H
+
+#include <stddef.h>
+#include <stdint.h>
+#include <string.h>
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+#define SHENG_AWDL_IOUC_RING_BYTES   65536u
+#define SHENG_AWDL_IOUC_STATE_BYTES  16384u
+#define SHENG_AWDL_IOUC_STATE_VALID  0x57u  /* 'W': valid event metadata header */
+#define SHENG_AWDL_IOUC_STATE_PAD    0x50u  /* 'P': 4-byte wraparound padding word */
+#define SHENG_AWDL_IOUC_MAX_PAYLOAD  4080u
+
+struct sheng_awdl_iouc_ring_state {
+  uint32_t read_offset;
+  uint32_t write_offset;
+};
+
+/* Matches IO80211.framework SIZEOF_IOUCMETADATA (0x30 = 48 bytes). */
+struct sheng_awdl_iouc_event_meta {
+  uint32_t state;
+  uint16_t flags;
+  uint16_t sequence;
+  uint64_t timestamp_sec;
+  uint64_t timestamp_usec;
+  uint16_t payload_length;
+  uint16_t padding;
+  uint32_t event_code;
+  char ifname[16];
+};
+
+/* Write one 4-byte-aligned event record into the shared ring buffer without
+ * splitting across the wrap boundary. Returns 1 on success, 0 if full or
+ * invalid (including untrusted/corrupted userspace read_offset). */
+static inline int sheng_awdl_iouc_ring_write(
+    uint8_t *ring,
+    uint32_t ring_size,
+    volatile struct sheng_awdl_iouc_ring_state *state,
+    uint16_t *seq,
+    uint32_t event_code,
+    const char *ifname,
+    const void *payload,
+    size_t payload_len,
+    uint64_t ts_sec,
+    uint64_t ts_usec) {
+  if (!ring || !state || ring_size < 4096u || (ring_size & 3u) != 0u) return 0;
+  if (payload_len > SHENG_AWDL_IOUC_MAX_PAYLOAD) return 0;
+  if (payload_len > 0u && !payload) return 0;
+
+  const uint32_t r = __atomic_load_n(&state->read_offset, __ATOMIC_ACQUIRE);
+  const uint32_t w = __atomic_load_n(&state->write_offset, __ATOMIC_RELAXED);
+  if (r >= ring_size || w >= ring_size || (r & 3u) != 0u || (w & 3u) != 0u) return 0;
+
+  const uint16_t pad_bytes = (uint16_t)((4u - (payload_len & 3u)) & 3u);
+  const uint32_t rec_size = (uint32_t)(sizeof(struct sheng_awdl_iouc_event_meta) + payload_len + pad_bytes);
+  if (rec_size >= ring_size) return 0;
+
+  uint32_t pos = 0u;
+  uint32_t w_next = 0u;
+  if (w + rec_size <= ring_size) {
+    if (w < r && w + rec_size >= r) return 0;
+    w_next = (w + rec_size == ring_size) ? 0u : (w + rec_size);
+    if (w_next == r) return 0;
+    pos = w;
+  } else {
+    if (w < r || r <= rec_size) return 0;
+    const uint32_t pad_word = SHENG_AWDL_IOUC_STATE_PAD;
+    for (uint32_t off = w; off + 4u <= ring_size; off += 4u) {
+      memcpy(ring + off, &pad_word, sizeof(pad_word));
+    }
+    pos = 0u;
+    w_next = rec_size;
+  }
+
+  struct sheng_awdl_iouc_event_meta meta;
+  memset(&meta, 0, sizeof(meta));
+  meta.state = SHENG_AWDL_IOUC_STATE_VALID;
+  meta.flags = 0u;
+  meta.sequence = seq ? ++(*seq) : 0u;
+  meta.timestamp_sec = ts_sec;
+  meta.timestamp_usec = ts_usec;
+  meta.payload_length = (uint16_t)payload_len;
+  meta.padding = pad_bytes;
+  meta.event_code = event_code;
+  if (ifname) {
+    size_t n = 0u;
+    while (n + 1u < sizeof(meta.ifname) && ifname[n] != '\0') {
+      meta.ifname[n] = ifname[n];
+      n++;
+    }
+    meta.ifname[n] = '\0';
+  }
+
+  memcpy(ring + pos, &meta, sizeof(meta));
+  if (payload_len > 0u) {
+    memcpy(ring + pos + sizeof(meta), payload, payload_len);
+  }
+  if (pad_bytes > 0u) {
+    memset(ring + pos + sizeof(meta) + payload_len, 0, pad_bytes);
+  }
+
+  __atomic_store_n(&state->write_offset, w_next, __ATOMIC_RELEASE);
+  return 1;
+}
+
+#ifdef __cplusplus
+}
+#endif
+
+#endif /* SHENG_WIFI_AWDL_IOUC_RING_H */

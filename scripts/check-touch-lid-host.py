@@ -1,1 +1,20 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJIb3N0IHRlc3RzIG9mIHRoZSB0b3VjaHNjcmVlbidzIGxpZCBnYXRlIChwYWNrYWdlL3Rlc3RzL3RvdWNoX2xpZF9ob3N0LmMsIHBhY2thZ2UvVG91Y2hMaWQuaCkuIE1vZGVsIHRlc3RzIG9ubHkuIiIiCmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCBzeXMKaW1wb3J0IHRlbXBmaWxlCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdClBBQ0tBR0UgPSBST09UIC8gJ2tpdHMvc2hlbmcnIGlmIChST09UIC8gJ2tpdHMvc2hlbmcnKS5pc19kaXIoKSBlbHNlIFJPT1QgLyAncGFja2FnZScKCndpdGggdGVtcGZpbGUuVGVtcG9yYXJ5RGlyZWN0b3J5KCkgYXMgdG1wOgogICAgZXhlID0gUGF0aCh0bXApIC8gJ3RvdWNoLWxpZC1ob3N0JwogICAgc3VicHJvY2Vzcy5ydW4oWydjYycsICctc3RkPWMxMScsICctV2FsbCcsICctV2V4dHJhJywgJy1XZXJyb3InLCAnLU8xJywgJy1nJywgJy1mc2FuaXRpemU9YWRkcmVzcyx1bmRlZmluZWQnLAogICAgICAgICAgICAgICAgICAgIHN0cihQQUNLQUdFIC8gJ3Rlc3RzL3RvdWNoX2xpZF9ob3N0LmMnKSwgJy1vJywgc3RyKGV4ZSldLCBjaGVjaz1UcnVlKQogICAgcmVzdWx0ID0gc3VicHJvY2Vzcy5ydW4oW3N0cihleGUpXSwgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgdGV4dD1UcnVlKQpzeXMuc3RkZXJyLndyaXRlKHJlc3VsdC5zdGRlcnIpCmlmIHJlc3VsdC5yZXR1cm5jb2RlICE9IDA6CiAgICByYWlzZSBTeXN0ZW1FeGl0KCdGQUlMOiB0b3VjaCBsaWQgZ2F0ZSBob3N0IHRlc3RzJykKcHJpbnQocmVzdWx0LnN0ZG91dC5zdHJpcCgpKQpwcmludCgnUEFTUzogdG91Y2ggbGlkIGdhdGUgaG9zdCB0ZXN0cyAobW9kZWwgb25seSknKQo=
+#!/usr/bin/env python3
+"""Host tests of the touchscreen's lid gate (package/tests/touch_lid_host.c, package/TouchLid.h). Model tests only."""
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+PACKAGE = ROOT / 'kits/sheng' if (ROOT / 'kits/sheng').is_dir() else ROOT / 'package'
+
+with tempfile.TemporaryDirectory() as tmp:
+    exe = Path(tmp) / 'touch-lid-host'
+    subprocess.run(['cc', '-std=c11', '-Wall', '-Wextra', '-Werror', '-O1', '-g', '-fsanitize=address,undefined',
+                    str(PACKAGE / 'tests/touch_lid_host.c'), '-o', str(exe)], check=True)
+    result = subprocess.run([str(exe)], capture_output=True, text=True)
+sys.stderr.write(result.stderr)
+if result.returncode != 0:
+    raise SystemExit('FAIL: touch lid gate host tests')
+print(result.stdout.strip())
+print('PASS: touch lid gate host tests (model only)')

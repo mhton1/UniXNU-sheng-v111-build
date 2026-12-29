@@ -1,1 +1,49 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJCdWlsZCBhbmQgc2lnbiB0aGUgYXJtNjQgbWFjT1MgTWVzYSBUb3VjaCBJRCBkYWVtb24gKHNoZW5nLWJpb21ldHJpY2QpOyBuZXZlciBkZXBsb3kuIiIiCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgaGFzaGxpYiwgb3MsIHNodXRpbCwgc3VicHJvY2Vzcywgc3lzCgpyb290ID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0KaWYgbGVuKHN5cy5hcmd2KSAhPSAyOgogICAgcmFpc2UgU3lzdGVtRXhpdCgndXNhZ2U6IGJ1aWxkLWZpbmdlcnByaW50LWFwcC5weSBPVVRQVVQnKQpvdXQgPSBQYXRoKHN5cy5hcmd2WzFdKS5yZXNvbHZlKCkKb3V0Lm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKc291cmNlID0gUGF0aChvcy5lbnZpcm9uLmdldCgnU0hFTkdfRklOR0VSUFJJTlRfU09VUkNFJykgb3IgKHJvb3QgLyAnZHJpdmVycy9OYXRpdmVUb3VjaElEJykpLnJlc29sdmUoKQoKCmRlZiBydW4oKmFyZ3MpOgogICAgc3VicHJvY2Vzcy5ydW4obGlzdChtYXAoc3RyLCBhcmdzKSksIGNoZWNrPVRydWUpCgoKcnVuKAogICAgJ3hjcnVuJywgJ2NsYW5nJywgJy1PMicsICctZm9iamMtYXJjJywgJy1XYWxsJywgJy1XZXh0cmEnLCAnLVdlcnJvcicsCiAgICAnLWFyY2gnLCAnYXJtNjQnLCAnLW1tYWNvc3gtdmVyc2lvbi1taW49MTMuMCcsCiAgICAnLUknICsgc3RyKHJvb3QgLyAncGFja2FnZScpLAogICAgJy1JJyArIHN0cihyb290IC8gJ3NjcmlwdHMnKSwKICAgICctSScgKyBzdHIoc291cmNlKSwKICAgICctRicgKyBzdHIoc291cmNlIC8gJ3N0dWJzJyksCiAgICAnLWZyYW1ld29yaycsICdGb3VuZGF0aW9uJywKICAgICctZnJhbWV3b3JrJywgJ0lPS2l0JywKICAgICctZnJhbWV3b3JrJywgJ0Jpb21ldHJpY1N1cHBvcnQnLAogICAgJy1mcmFtZXdvcmsnLCAnQmlvbWV0cmljS2l0JywKICAgICctZnJhbWV3b3JrJywgJ0NvcmVHcmFwaGljcycsCiAgICAnLWZyYW1ld29yaycsICdBcHBLaXQnLAogICAgc291cmNlIC8gJ3NoZW5nX2Jpb21ldHJpY2QubScsCiAgICBzb3VyY2UgLyAnc2hlbmdfZnBjX2JyaWRnZS5jJywKICAgICctbycsIG91dCAvICdzaGVuZy1iaW9tZXRyaWNkJywKKQpzaHV0aWwuY29weTIoc291cmNlIC8gJ1JFQURNRS5tZCcsIG91dCAvICdSRUFETUUubWQnKQpwYWdlc2l6ZSA9IG9zLmVudmlyb24uZ2V0KCdVTklYTlVfUEFHRV9TSVpFJywgJzE2Mzg0JykKaWYgcGFnZXNpemUgbm90IGluICgnNDA5NicsICcxNjM4NCcpOgogICAgcmFpc2UgU3lzdGVtRXhpdChmJ1VOSVhOVV9QQUdFX1NJWkUgbXVzdCBiZSA0MDk2IG9yIDE2Mzg0LCBnb3Qge3BhZ2VzaXplIXJ9JykKcnVuKAogICAgJ2NvZGVzaWduJywgJy0tZm9yY2UnLCAnLS1zaWduJywgJy0nLCAnLS1wYWdlc2l6ZScsIHBhZ2VzaXplLAogICAgJy0taWRlbnRpZmllcicsICdvcmcudW5peG51LnNoZW5nLmZwLnNoZW5nLWJpb21ldHJpY2QnLAogICAgb3V0IC8gJ3NoZW5nLWJpb21ldHJpY2QnLAopCnJ1bignY29kZXNpZ24nLCAnLS12ZXJpZnknLCAnLS1zdHJpY3QnLCBvdXQgLyAnc2hlbmctYmlvbWV0cmljZCcpCmZpbGVzID0gc29ydGVkKHAgZm9yIHAgaW4gb3V0LnJnbG9iKCcqJykgaWYgcC5pc19maWxlKCkgYW5kIHAubmFtZSAhPSAnU0hBMjU2U1VNUycpCihvdXQgLyAnU0hBMjU2U1VNUycpLndyaXRlX3RleHQoCiAgICAnJy5qb2luKGhhc2hsaWIuc2hhMjU2KHAucmVhZF9ieXRlcygpKS5oZXhkaWdlc3QoKSArICcgICcgKyBzdHIocC5yZWxhdGl2ZV90byhvdXQpKSArICdcbicgZm9yIHAgaW4gZmlsZXMpCikKcHJpbnQob3V0KQo=
+#!/usr/bin/env python3
+"""Build and sign the arm64 macOS Mesa Touch ID daemon (sheng-biometricd); never deploy."""
+from pathlib import Path
+import hashlib, os, shutil, subprocess, sys
+
+root = Path(__file__).resolve().parents[1]
+if len(sys.argv) != 2:
+    raise SystemExit('usage: build-fingerprint-app.py OUTPUT')
+out = Path(sys.argv[1]).resolve()
+out.mkdir(parents=True, exist_ok=True)
+source = Path(os.environ.get('SHENG_FINGERPRINT_SOURCE') or (root / 'drivers/NativeTouchID')).resolve()
+
+
+def run(*args):
+    subprocess.run(list(map(str, args)), check=True)
+
+
+run(
+    'xcrun', 'clang', '-O2', '-fobjc-arc', '-Wall', '-Wextra', '-Werror',
+    '-arch', 'arm64', '-mmacosx-version-min=13.0',
+    '-I' + str(root / 'package'),
+    '-I' + str(root / 'scripts'),
+    '-I' + str(source),
+    '-F' + str(source / 'stubs'),
+    '-framework', 'Foundation',
+    '-framework', 'IOKit',
+    '-framework', 'BiometricSupport',
+    '-framework', 'BiometricKit',
+    '-framework', 'CoreGraphics',
+    '-framework', 'AppKit',
+    source / 'sheng_biometricd.m',
+    source / 'sheng_fpc_bridge.c',
+    '-o', out / 'sheng-biometricd',
+)
+shutil.copy2(source / 'README.md', out / 'README.md')
+pagesize = os.environ.get('UNIXNU_PAGE_SIZE', '16384')
+if pagesize not in ('4096', '16384'):
+    raise SystemExit(f'UNIXNU_PAGE_SIZE must be 4096 or 16384, got {pagesize!r}')
+run(
+    'codesign', '--force', '--sign', '-', '--pagesize', pagesize,
+    '--identifier', 'org.unixnu.sheng.fp.sheng-biometricd',
+    out / 'sheng-biometricd',
+)
+run('codesign', '--verify', '--strict', out / 'sheng-biometricd')
+files = sorted(p for p in out.rglob('*') if p.is_file() and p.name != 'SHA256SUMS')
+(out / 'SHA256SUMS').write_text(
+    ''.join(hashlib.sha256(p.read_bytes()).hexdigest() + '  ' + str(p.relative_to(out)) + '\n' for p in files)
+)
+print(out)

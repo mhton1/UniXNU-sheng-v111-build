@@ -1,1 +1,92 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gc2hlbmcgKFNNODU1MCkgdG91Y2ggY29udHJvbGxlciBib2FyZCBmYWN0cyBhbmQgdGhlIHB1cmUgaGVscGVycyBhcm91bmQgdGhlbS4gRXZlcnkgY29uc3RhbnQgc3RhdGVzIGl0cyBzb3VyY2UuCi8vIE5vdGhpbmcgaGVyZSB0b3VjaGVzIGhhcmR3YXJlOyBUb3VjaFByb2JlLmNwcCBvd25zIHRoZSBNTUlPLiBIb3N0LXRlc3RlZCBieSBUb3VjaEJvYXJkVGVzdHMuYy4KI2lmbmRlZiBTSEVOR19UT1VDSF9CT0FSRF9ICiNkZWZpbmUgU0hFTkdfVE9VQ0hfQk9BUkRfSAojaW5jbHVkZSA8c3RkaW50Lmg+CgovLyBCb2FyZCBEVCAoYnVpbGQvc2hlbmcvc2hlbmcucHJlcHJvY2Vzc2VkLmR0cyk6IHNwaTQgPSB3cmFwcGVyIGdlbmlxdXBAYWMwMDAwLCBlbmdpbmUgcmVnIDB4YTkwMDAwIHNpemUgMHg0MDAwLgojZGVmaW5lIFRCX1FVUF9XUkFQUEVSX0JBU0UgMHgwMGFjMDAwMFVMTAojZGVmaW5lIFRCX1NFX0JBU0UgMHgwMGE5MDAwMFVMTAojZGVmaW5lIFRCX1NFX1NJWkUgMHg0MDAwVUxMCi8vIHNtODU1MC5kdHNpOiBnZW5pcXVwQGFjMDAwMCAoc3BpNCdzIHdyYXBwZXIpIGhhcyBpb21tdXMgPSA8JmFwcHNfc21tdSAweGEzIDA+OyBhcHBzX3NtbXVAMTUwMDAwMDAgKGRvY3MvbmF0aXZlLXVmcy5tZCkuCiNkZWZpbmUgVEJfUVVQX1NNTVVfU0lEIDB4YTMKI2RlZmluZSBUQl9BUFBTX1NNTVVfQkFTRSAweDE1MDAwMDAwVUxMCiNkZWZpbmUgVEJfQVBQU19TTU1VX1NJWkUgMHhkMDAwMFVMTAovLyBnY2Mtc204NTUwLmMgKExpbnV4IG1haW5saW5lKTogR0NDIGF0IDB4MTAwMDAwIHBlciB0aGUgRFQgKGNsb2NrLWNvbnRyb2xsZXJAMTAwMDAwKS4KI2RlZmluZSBUQl9HQ0NfQkFTRSAweDAwMTAwMDAwVUxMCiNkZWZpbmUgVEJfR0NDX1ZPVEVfRU5BQkxFIDB4NTIwMDggICAgICAgICAgICAvLyBlbmFibGVfcmVnIG9mIGV2ZXJ5IFFVUCBicmFuY2ggYmVsb3cKI2RlZmluZSBUQl9HQ0NfR1BMTDBfRU5BQkxFIDB4NTIwMTggICAgICAgICAgIC8vIGdjY19ncGxsMCBlbmFibGVfcmVnLCBiaXQgMAojZGVmaW5lIFRCX0dDQ19HUExMMF9NT0RFIDB4MAojZGVmaW5lIFRCX1ZPVEVfV1JBUDFfQ09SRV8yWCAoMXU8PDE4KSAgICAgICAgLy8gZ2NjX3F1cHYzX3dyYXAxX2NvcmVfMnhfY2xrLCBoYWx0IDB4MjMyOTQKI2RlZmluZSBUQl9WT1RFX1dSQVAxX0NPUkUgKDF1PDwxOSkgICAgICAgICAgIC8vIGdjY19xdXB2M193cmFwMV9jb3JlX2NsaywgaGFsdCAweDIzMjg0CiNkZWZpbmUgVEJfVk9URV9XUkFQMV9NX0FIQiAoMXU8PDIwKSAgICAgICAgICAvLyBnY2NfcXVwdjNfd3JhcF8xX21fYWhiX2NsaywgaGFsdCAweDIzMjdjCiNkZWZpbmUgVEJfVk9URV9XUkFQMV9TX0FIQiAoMXU8PDIxKSAgICAgICAgICAvLyBnY2NfcXVwdjNfd3JhcF8xX3NfYWhiX2NsaywgaGFsdCAweDIzMjgwCiNkZWZpbmUgVEJfVk9URV9XUkFQMV9TNCAoMXU8PDI2KSAgICAgICAgICAgICAvLyBnY2NfcXVwdjNfd3JhcDFfczRfY2xrLCBoYWx0IDB4MTg0ZTQKI2RlZmluZSBUQl9WT1RFX0FMTCAoVEJfVk9URV9XUkFQMV9DT1JFXzJYfFRCX1ZPVEVfV1JBUDFfQ09SRXxUQl9WT1RFX1dSQVAxX01fQUhCfFRCX1ZPVEVfV1JBUDFfU19BSEJ8VEJfVk9URV9XUkFQMV9TNCkKI2RlZmluZSBUQl9IQUxUX0NPUkVfMlggMHgyMzI5NAojZGVmaW5lIFRCX0hBTFRfQ09SRSAweDIzMjg0CiNkZWZpbmUgVEJfSEFMVF9NX0FIQiAweDIzMjdjCiNkZWZpbmUgVEJfSEFMVF9TX0FIQiAweDIzMjgwCiNkZWZpbmUgVEJfSEFMVF9TNCAweDE4NGU0CiNkZWZpbmUgVEJfQ0JDUl9DTEtfT0ZGICgxdTw8MzEpCi8vIGdjY19xdXB2M193cmFwMV9zNF9jbGtfc3JjOiBjbWRfcmNnciAweDE4NGYwLCBERlMtbWFuYWdlZCAoY2xrLXJjZzIuYyBTRV8qIG1hY3JvcykuCiNkZWZpbmUgVEJfUzRfUkNHIDB4MTg0ZjAKI2RlZmluZSBUQl9SQ0dfQ01EIDB4MAojZGVmaW5lIFRCX1JDR19DRkcgMHg0CiNkZWZpbmUgVEJfUkNHX0RGU1JfQ01EIDB4MTQgICAgICAgICAgICAgICAgICAvLyBiaXQwIERGUyBlbmFibGUsIGJpdHMgNDoxIGN1cnJlbnQgbGV2ZWwKI2RlZmluZSBUQl9SQ0dfUEVSRl9DRkcobCkgKDB4MWMrNCoobCkpCiNkZWZpbmUgVEJfUkNHX1BFUkZfTShsKSAoMHg1Yys0KihsKSkKI2RlZmluZSBUQl9SQ0dfUEVSRl9OKGwpICgweDljKzQqKGwpKQojZGVmaW5lIFRCX0RGU19MRVZFTFMgOAovLyBUTE1NIChEVDogcGluY3RybEBmMTAwMDAwOyBwaW5jdHJsLXNtODU1MC5jOiBjdGxfcmVnID0gMHgxMDAwKmdwaW8sIGlvX3JlZyA9ICs0LCBtdXhfYml0IDIsIGRydl9iaXQgNiwgb2VfYml0IDkpLgojZGVmaW5lIFRCX1RMTU1fQkFTRSAweDBmMTAwMDAwVUxMCiNkZWZpbmUgVEJfR1BJT19TVFJJREUgMHgxMDAwCiNkZWZpbmUgVEJfR1BJT19TUElfTUlTTyA0NCAgICAgICAgICAgICAgICAgICAvLyBzaGVuZy5kdHMgcXVwX3NwaTRfZGF0YV9jbGs6IGdwaW80NC80NS80NiwgcXVwX3NwaTRfY3M6IGdwaW80NwojZGVmaW5lIFRCX0dQSU9fU1BJX01PU0kgNDUKI2RlZmluZSBUQl9HUElPX1NQSV9DTEsgNDYKI2RlZmluZSBUQl9HUElPX1NQSV9DUyA0NwojZGVmaW5lIFRCX0dQSU9fSVJRIDI1ICAgICAgICAgICAgICAgICAgICAgICAgLy8gbm92YXRlayxpcnEtZ3BpbyA9IDwmdGxtbSAyNSAweDIwMDE+CiNkZWZpbmUgVEJfRlVOQ19RVVAxX1NFNCAxICAgICAgICAgICAgICAgICAgICAvLyBQSU5HUk9VUCg0NC4uNDcsIHF1cDFfc2U0LCAuLi4pOiBmdW5jdGlvbiBzbG90IDEKI2RlZmluZSBUQl9EUklWRV82TUEgMiAgICAgICAgICAgICAgICAgICAgICAgIC8vIGRyaXZlLXN0cmVuZ3RoID0gPDY+OiAyIG1BIHN0ZXBzIGVuY29kZWQgYXMgKG1BLzIpLTEKI2RlZmluZSBUQl9TUElfTU9ERSAwICAgICAgICAgICAgICAgICAgICAgICAgIC8vIHNoZW5nLmR0cyB0b3VjaHNjcmVlbkAwOiBzcGktbWF4LWZyZXF1ZW5jeSAxOTIwMDAwMCwgbW9kZSAwCiNkZWZpbmUgVEJfU1BJX0RFRkFVTFRfSFogMTkyMDAwMDB1ICAgLy8gYm9hcmQgRFQ6IHRvdWNoc2NyZWVuIHNwaS1tYXgtZnJlcXVlbmN5ID0gPDE5MjAwMDAwPgojZGVmaW5lIFRCX1NQSV9NQVhfSFogMTkyMDAwMDB1CgpzdGF0aWMgaW5saW5lIHVpbnQzMl90IHRiX3Bpbl9jZmcodW5zaWduZWQgZnVuYywgdW5zaWduZWQgZHJpdmVfY29kZSkge3JldHVybiAoZnVuYyYxNXUpPDwyfChkcml2ZV9jb2RlJjd1KTw8Njt9ICAgLy8gcHVsbCBkaXNhYmxlZApzdGF0aWMgaW5saW5lIHVpbnQzMl90IHRiX3RsbW1fY3RsKHVuc2lnbmVkIGdwaW8pIHtyZXR1cm4gKHVpbnQzMl90KWdwaW8qVEJfR1BJT19TVFJJREU7fQpzdGF0aWMgaW5saW5lIHVpbnQzMl90IHRiX3RsbW1faW8odW5zaWduZWQgZ3Bpbykge3JldHVybiAodWludDMyX3QpZ3BpbypUQl9HUElPX1NUUklERSs0O30KCi8vIFNvdXJjZSBjbG9jayByYXRlcyBieSBSQ0cgc291cmNlLXNlbGVjdCB2YWx1ZSAoZ2NjX3BhcmVudF9tYXBfMDogMCA9IFRDWE8sIDEgPSBHUExMMCBtYWluLCA2ID0gR1BMTDAgZXZlbikuCi8vIEdQTEwwIG1haW4gaXMgNjAwIE1IeiBhbmQgZXZlbiAzMDAgTUh6LCBpbmZlcnJlZCBmcm9tIHRoZSBmcmVxdWVuY3kgdGFibGUgKDEwMCBNSHogPSBtYWluIC8gNiwgNzUgTUh6ID0gZXZlbiAvIDQpLgpzdGF0aWMgaW5saW5lIHVpbnQ2NF90IHRiX3NyY19oeih1bnNpZ25lZCBzZWwpIHtyZXR1cm4gc2VsPT0wPzE5MjAwMDAwVUxMOnNlbD09MT82MDAwMDAwMDBVTEw6c2VsPT02PzMwMDAwMDAwMFVMTDowO30KLy8gY2xrLXJjZzIuYyBjYWxjX3JhdGU6IGhhbGYtaW50ZWdlciBkaXZpZGVyLCB0aGVuIE0vTi4Kc3RhdGljIGlubGluZSB1aW50NjRfdCB0Yl9jYWxjX3JhdGUodWludDY0X3QgcHJhdGUsIHVpbnQzMl90IG0sIHVpbnQzMl90IG4sIHVuc2lnbmVkIG1vZGUsIHVuc2lnbmVkIGhpZCkgewogICAgaWYgKGhpZCkge3ByYXRlKj0yO3ByYXRlLz1oaWQrMTt9CiAgICBpZiAobW9kZSAmJiBuKSB7cHJhdGUqPW07cHJhdGUvPW47fQogICAgcmV0dXJuIHByYXRlOwp9Ci8vIEZyZXF1ZW5jeSBvZiBERlMgbGV2ZWwgbCBmcm9tIGl0cyBDRkcgKHNyYyAxMDo4LCBtb2RlIDEzOjEyLCBoaWQgNDowIG9uIHRoaXMgNS1iaXQgUkNHKSwgTSByZWdpc3RlciBhbmQgTiByZWdpc3RlcgovLyAoc3RvcmVkIGludmVydGVkOiBuID0gKH5OICYgbWFzaykgKyBtLCBtbmRfd2lkdGggMTYpLgpzdGF0aWMgaW5saW5lIHVpbnQ2NF90IHRiX2Rmc19sZXZlbF9oeih1aW50MzJfdCBjZmcsIHVpbnQzMl90IG1yZWcsIHVpbnQzMl90IG5yZWcpIHsKICAgIHVuc2lnbmVkIHNyYz0oY2ZnPj44KSY3LG1vZGU9KGNmZz4+MTIpJjMsaGlkPWNmZyYweDFmOwogICAgdWludDMyX3QgbT0wLG49MDsKICAgIGlmIChtb2RlKSB7bT1tcmVnJjB4ZmZmZjtuPSgofm5yZWcpJjB4ZmZmZikrbTt9CiAgICByZXR1cm4gdGJfY2FsY19yYXRlKHRiX3NyY19oeihzcmMpLG0sbixtb2RlLGhpZCk7Cn0Kc3RydWN0IHRiX2Nsb2NrX2Nob2ljZSB7dW5zaWduZWQgbGV2ZWwsIGRpdjt1aW50NjRfdCBzY2xrX2h6LCBhY3R1YWxfaHo7fTsKLy8gQ2hvb3NlIHRoZSBERlMgbGV2ZWwgdGhhdCBnaXZlcyB0aGUgaGlnaGVzdCBTUEkgcmF0ZSBub3QgYWJvdmUgdGFyZ2V0IHdpdGggZGl2aWRlciBkaXYgPSBjZWlsKHNjbGsgLyAob3MgKiB0YXJnZXQpKS4KLy8gUmV0dXJucyAwIG9uIHN1Y2Nlc3MuCnN0YXRpYyBpbmxpbmUgaW50IHRiX2Nob29zZV9jbG9jayhjb25zdCB1aW50NjRfdCAqbGV2ZWxfaHosIHVuc2lnbmVkIG4sIHVuc2lnbmVkIG9zLCB1bnNpZ25lZCB0YXJnZXQsIHN0cnVjdCB0Yl9jbG9ja19jaG9pY2UgKm91dCkgewogICAgaW50IGZvdW5kPTA7CiAgICBmb3IgKHVuc2lnbmVkIGw9MDtsPG47KytsKSB7CiAgICAgICAgdWludDY0X3QgZj1sZXZlbF9oeltsXTtpZiAoIWYpIGNvbnRpbnVlOwogICAgICAgIHVpbnQ2NF90IGQ9KChmKyh1aW50NjRfdClvcyp0YXJnZXQtMSkvKCh1aW50NjRfdClvcyp0YXJnZXQpKTtpZiAoZDwxKSBkPTE7aWYgKGQ+MHhmZmYpIGNvbnRpbnVlOwogICAgICAgIHVpbnQ2NF90IGFjdHVhbD1mLyhvcypkKTtpZiAoYWN0dWFsPnRhcmdldCkgY29udGludWU7CiAgICAgICAgaWYgKCFmb3VuZCB8fCBhY3R1YWw+b3V0LT5hY3R1YWxfaHogfHwgKGFjdHVhbD09b3V0LT5hY3R1YWxfaHogJiYgZDxvdXQtPmRpdikpIHsKICAgICAgICAgICAgb3V0LT5sZXZlbD1sO291dC0+ZGl2PSh1bnNpZ25lZClkO291dC0+c2Nsa19oej1mO291dC0+YWN0dWFsX2h6PWFjdHVhbDtmb3VuZD0xOwogICAgICAgIH0KICAgIH0KICAgIHJldHVybiBmb3VuZD8wOi0xOwp9CiNlbmRpZgo=
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// sheng (SM8550) touch controller board facts and the pure helpers around them. Every constant states its source.
+// Nothing here touches hardware; TouchProbe.cpp owns the MMIO. Host-tested by TouchBoardTests.c.
+#ifndef SHENG_TOUCH_BOARD_H
+#define SHENG_TOUCH_BOARD_H
+#include <stdint.h>
+
+// Board DT (build/sheng/sheng.preprocessed.dts): spi4 = wrapper geniqup@ac0000, engine reg 0xa90000 size 0x4000.
+#define TB_QUP_WRAPPER_BASE 0x00ac0000ULL
+#define TB_SE_BASE 0x00a90000ULL
+#define TB_SE_SIZE 0x4000ULL
+// sm8550.dtsi: geniqup@ac0000 (spi4's wrapper) has iommus = <&apps_smmu 0xa3 0>; apps_smmu@15000000 (docs/native-ufs.md).
+#define TB_QUP_SMMU_SID 0xa3
+#define TB_APPS_SMMU_BASE 0x15000000ULL
+#define TB_APPS_SMMU_SIZE 0xd0000ULL
+// gcc-sm8550.c (Linux mainline): GCC at 0x100000 per the DT (clock-controller@100000).
+#define TB_GCC_BASE 0x00100000ULL
+#define TB_GCC_VOTE_ENABLE 0x52008            // enable_reg of every QUP branch below
+#define TB_GCC_GPLL0_ENABLE 0x52018           // gcc_gpll0 enable_reg, bit 0
+#define TB_GCC_GPLL0_MODE 0x0
+#define TB_VOTE_WRAP1_CORE_2X (1u<<18)        // gcc_qupv3_wrap1_core_2x_clk, halt 0x23294
+#define TB_VOTE_WRAP1_CORE (1u<<19)           // gcc_qupv3_wrap1_core_clk, halt 0x23284
+#define TB_VOTE_WRAP1_M_AHB (1u<<20)          // gcc_qupv3_wrap_1_m_ahb_clk, halt 0x2327c
+#define TB_VOTE_WRAP1_S_AHB (1u<<21)          // gcc_qupv3_wrap_1_s_ahb_clk, halt 0x23280
+#define TB_VOTE_WRAP1_S4 (1u<<26)             // gcc_qupv3_wrap1_s4_clk, halt 0x184e4
+#define TB_VOTE_ALL (TB_VOTE_WRAP1_CORE_2X|TB_VOTE_WRAP1_CORE|TB_VOTE_WRAP1_M_AHB|TB_VOTE_WRAP1_S_AHB|TB_VOTE_WRAP1_S4)
+#define TB_HALT_CORE_2X 0x23294
+#define TB_HALT_CORE 0x23284
+#define TB_HALT_M_AHB 0x2327c
+#define TB_HALT_S_AHB 0x23280
+#define TB_HALT_S4 0x184e4
+#define TB_CBCR_CLK_OFF (1u<<31)
+// gcc_qupv3_wrap1_s4_clk_src: cmd_rcgr 0x184f0, DFS-managed (clk-rcg2.c SE_* macros).
+#define TB_S4_RCG 0x184f0
+#define TB_RCG_CMD 0x0
+#define TB_RCG_CFG 0x4
+#define TB_RCG_DFSR_CMD 0x14                  // bit0 DFS enable, bits 4:1 current level
+#define TB_RCG_PERF_CFG(l) (0x1c+4*(l))
+#define TB_RCG_PERF_M(l) (0x5c+4*(l))
+#define TB_RCG_PERF_N(l) (0x9c+4*(l))
+#define TB_DFS_LEVELS 8
+// TLMM (DT: pinctrl@f100000; pinctrl-sm8550.c: ctl_reg = 0x1000*gpio, io_reg = +4, mux_bit 2, drv_bit 6, oe_bit 9).
+#define TB_TLMM_BASE 0x0f100000ULL
+#define TB_GPIO_STRIDE 0x1000
+#define TB_GPIO_SPI_MISO 44                   // sheng.dts qup_spi4_data_clk: gpio44/45/46, qup_spi4_cs: gpio47
+#define TB_GPIO_SPI_MOSI 45
+#define TB_GPIO_SPI_CLK 46
+#define TB_GPIO_SPI_CS 47
+#define TB_GPIO_IRQ 25                        // novatek,irq-gpio = <&tlmm 25 0x2001>
+#define TB_FUNC_QUP1_SE4 1                    // PINGROUP(44..47, qup1_se4, ...): function slot 1
+#define TB_DRIVE_6MA 2                        // drive-strength = <6>: 2 mA steps encoded as (mA/2)-1
+#define TB_SPI_MODE 0                         // sheng.dts touchscreen@0: spi-max-frequency 19200000, mode 0
+#define TB_SPI_DEFAULT_HZ 19200000u   // board DT: touchscreen spi-max-frequency = <19200000>
+#define TB_SPI_MAX_HZ 19200000u
+
+static inline uint32_t tb_pin_cfg(unsigned func, unsigned drive_code) {return (func&15u)<<2|(drive_code&7u)<<6;}   // pull disabled
+static inline uint32_t tb_tlmm_ctl(unsigned gpio) {return (uint32_t)gpio*TB_GPIO_STRIDE;}
+static inline uint32_t tb_tlmm_io(unsigned gpio) {return (uint32_t)gpio*TB_GPIO_STRIDE+4;}
+
+// Source clock rates by RCG source-select value (gcc_parent_map_0: 0 = TCXO, 1 = GPLL0 main, 6 = GPLL0 even).
+// GPLL0 main is 600 MHz and even 300 MHz, inferred from the frequency table (100 MHz = main / 6, 75 MHz = even / 4).
+static inline uint64_t tb_src_hz(unsigned sel) {return sel==0?19200000ULL:sel==1?600000000ULL:sel==6?300000000ULL:0;}
+// clk-rcg2.c calc_rate: half-integer divider, then M/N.
+static inline uint64_t tb_calc_rate(uint64_t prate, uint32_t m, uint32_t n, unsigned mode, unsigned hid) {
+    if (hid) {prate*=2;prate/=hid+1;}
+    if (mode && n) {prate*=m;prate/=n;}
+    return prate;
+}
+// Frequency of DFS level l from its CFG (src 10:8, mode 13:12, hid 4:0 on this 5-bit RCG), M register and N register
+// (stored inverted: n = (~N & mask) + m, mnd_width 16).
+static inline uint64_t tb_dfs_level_hz(uint32_t cfg, uint32_t mreg, uint32_t nreg) {
+    unsigned src=(cfg>>8)&7,mode=(cfg>>12)&3,hid=cfg&0x1f;
+    uint32_t m=0,n=0;
+    if (mode) {m=mreg&0xffff;n=((~nreg)&0xffff)+m;}
+    return tb_calc_rate(tb_src_hz(src),m,n,mode,hid);
+}
+struct tb_clock_choice {unsigned level, div;uint64_t sclk_hz, actual_hz;};
+// Choose the DFS level that gives the highest SPI rate not above target with divider div = ceil(sclk / (os * target)).
+// Returns 0 on success.
+static inline int tb_choose_clock(const uint64_t *level_hz, unsigned n, unsigned os, unsigned target, struct tb_clock_choice *out) {
+    int found=0;
+    for (unsigned l=0;l<n;++l) {
+        uint64_t f=level_hz[l];if (!f) continue;
+        uint64_t d=((f+(uint64_t)os*target-1)/((uint64_t)os*target));if (d<1) d=1;if (d>0xfff) continue;
+        uint64_t actual=f/(os*d);if (actual>target) continue;
+        if (!found || actual>out->actual_hz || (actual==out->actual_hz && d<out->div)) {
+            out->level=l;out->div=(unsigned)d;out->sclk_hz=f;out->actual_hz=actual;found=1;
+        }
+    }
+    return found?0:-1;
+}
+#endif

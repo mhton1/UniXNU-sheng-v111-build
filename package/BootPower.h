@@ -1,1 +1,31 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVAojaWZuZGVmIFNIRU5HX0JPT1RfUE9XRVJfSAojZGVmaW5lIFNIRU5HX0JPT1RfUE9XRVJfSAojaW5jbHVkZSA8c3RkaW50Lmg+CgplbnVtIHsgQm9vdFBvd2VyT2ZmID0gMHg4NDAwMDAwOHUsIEJvb3RQb3dlclJlc2V0ID0gMHg4NDAwMDAwOXUgfTsKCi8qIE5vdGlmaWNhdGlvbnMgbXVzdCBub3QgaXNzdWUgYSBmaXJtd2FyZSB0cmFuc2l0aW9uLiBUaGUgcGxhdGZvcm0gY2FsbHMgdGhpcwogKiBvbmx5IGFmdGVyIFhOVSBoYXMgc3luY2hyb25pemVkIGZpbGVzeXN0ZW1zIGFuZCBjb21wbGV0ZWQgZHJpdmVyIHNodXRkb3duLiAqLwpzdGF0aWMgaW50IGJvb3RfcG93ZXJfZGlzcGF0Y2godW5zaWduZWQgdHlwZSwgaW50IG9mZl9hdmFpbGFibGUsIGludCByZXNldF9hdmFpbGFibGUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBpbnQgKCppbnZva2UpKHVpbnQzMl90KSkgewogIHN3aXRjaCAodHlwZSkgewogICAgY2FzZSBrUEVIYWx0Q1BVOgogICAgY2FzZSBrUEVVUFNEZWxheUhhbHRDUFU6CiAgICAgIHJldHVybiBvZmZfYXZhaWxhYmxlID8gaW52b2tlKEJvb3RQb3dlck9mZikgOiAtMTsKICAgIGNhc2Uga1BFUmVzdGFydENQVToKICAgIGNhc2Uga1BFUGFuaWNSZXN0YXJ0Q1BVOgogICAgY2FzZSBrUEVQYW5pY1Jlc3RhcnRDUFVOb0NhbGxvdXRzOgogICAgICByZXR1cm4gcmVzZXRfYXZhaWxhYmxlID8gaW52b2tlKEJvb3RQb3dlclJlc2V0KSA6IC0xOwogICAgY2FzZSBrUEVQYW5pY1N5bmM6CiAgICBjYXNlIGtQRVBhZ2luZ09mZjoKICAgIGNhc2Uga1BFUGFuaWNCZWdpbjoKICAgIGNhc2Uga1BFUGFuaWNFbmQ6CiAgICBjYXNlIGtQRVBhbmljRGlhZ25vc3RpY3NEb25lOgogICAgY2FzZSBrUEVQYW5pY0RpYWdub3N0aWNzSW5Qcm9ncmVzczoKICAgICAgcmV0dXJuIDA7CiAgICBkZWZhdWx0OgogICAgICByZXR1cm4gLTE7CiAgfQp9CiNlbmRpZgo=
+// SPDX-License-Identifier: MIT
+#ifndef SHENG_BOOT_POWER_H
+#define SHENG_BOOT_POWER_H
+#include <stdint.h>
+
+enum { BootPowerOff = 0x84000008u, BootPowerReset = 0x84000009u };
+
+/* Notifications must not issue a firmware transition. The platform calls this
+ * only after XNU has synchronized filesystems and completed driver shutdown. */
+static int boot_power_dispatch(unsigned type, int off_available, int reset_available,
+                               int (*invoke)(uint32_t)) {
+  switch (type) {
+    case kPEHaltCPU:
+    case kPEUPSDelayHaltCPU:
+      return off_available ? invoke(BootPowerOff) : -1;
+    case kPERestartCPU:
+    case kPEPanicRestartCPU:
+    case kPEPanicRestartCPUNoCallouts:
+      return reset_available ? invoke(BootPowerReset) : -1;
+    case kPEPanicSync:
+    case kPEPagingOff:
+    case kPEPanicBegin:
+    case kPEPanicEnd:
+    case kPEPanicDiagnosticsDone:
+    case kPEPanicDiagnosticsInProgress:
+      return 0;
+    default:
+      return -1;
+  }
+}
+#endif

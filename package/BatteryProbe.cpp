@@ -1,1 +1,26 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gU3RhcnRzIHRoZSBiYXR0ZXJ5IHBvd2VyIHNvdXJjZSAoU2hlbmdCYXR0ZXJ5LmNwcCkgd2hlbmV2ZXIgdGhlIGF1ZGlvIERTUCBydW5zIChhZHNwPTI6IHRoZSB2YWx1ZXMgY29tZSBmcm9tIHRoZSBEU1AncyBiYXR0ZXJ5Ci8vIG1hbmFnZXIpOyBiYXR0ZXJ5PTAgbGVhdmVzIGl0IG9mZiwgYmF0dGVyeT0xIGFza3MgZm9yIGl0IHdpdGhvdXQgdGhlIERTUCBhcmd1bWVudC4gSXQgcmVnaXN0ZXJzIHRoYXQgZmlsZSdzIGNsYXNzZXMgd2l0aCB0aGUKLy8ga2VybmVsJ3MgbW9kdWxlIChpdHMgc3RhdGljIGluaXRpYWxpemVyLCB3aGljaCB0aGUgYnVpbGQgdGFrZXMgb3V0IG9mIF9fbW9kX2luaXRfZnVuYyksIHRoZW4gY3JlYXRlcyB0aGUgc2VydmljZSwgd2hpY2ggaXMgcHVibGlzaGVkCi8vIG9uY2UgdGhlIGZpcnN0IHJlZnJlc2ggaXMgY29tcGxldGUuCiNpbmNsdWRlIDxJT0tpdC9JT1NlcnZpY2UuaD4KI2luY2x1ZGUgPGxpYmtlcm4vT1NLZXh0TGliLmg+CiNpbmNsdWRlIDxtYWNoL2ttb2QuaD4KI2luY2x1ZGUgPHBleHBlcnQvcGV4cGVydC5oPgoKZXh0ZXJuIGttb2RfaW5mb190IGdfa2VybmVsX2ttb2RfaW5mbzsKZXh0ZXJuICJDIiB2b2lkIG5hdGl2ZV9iYXR0ZXJ5X3N0YXRpY19pbml0KHZvaWQpIF9fYXNtX18oIl9fR0xPQkFMX19zdWJfSV9TaGVuZ0JhdHRlcnkuY3BwIik7CmV4dGVybiAiQyIgdm9pZCBzaGVuZ19iYXR0ZXJ5X3N0YXJ0KHZvaWQpOwovLyBTZWUgU2hlbmdCYXR0ZXJ5LmNwcCBmb3IgdGhlIG1lYW5pbmcgb2YgZWFjaCBlbnRyeS4KZXh0ZXJuICJDIiB7dm9sYXRpbGUgaW50MzJfdCBuYXRpdmVfYmF0dGVyeV9zdGF0c1sxNl07fQoKZXh0ZXJuICJDIiB2b2lkIHNoZW5nX2JhdHRlcnlfcHJvYmUodm9pZCkgewogICAgdW5zaWduZWQgZW5hYmxlZCA9IDAsIGFkc3AgPSAwOwogICAgaWYgKCFQRV9wYXJzZV9ib290X2FyZ24oImJhdHRlcnkiLCAmZW5hYmxlZCwgc2l6ZW9mIGVuYWJsZWQpKSBlbmFibGVkID0gUEVfcGFyc2VfYm9vdF9hcmduKCJhZHNwIiwgJmFkc3AsIHNpemVvZiBhZHNwKSAmJiBhZHNwID09IDI7CiAgICBpZiAoZW5hYmxlZCAhPSAxIHx8IG5hdGl2ZV9iYXR0ZXJ5X3N0YXRzWzBdKSByZXR1cm47CiAgICB2b2lkICpoYW5kbGUgPSBPU01ldGFDbGFzczo6cHJlTW9kTG9hZChnX2tlcm5lbF9rbW9kX2luZm8ubmFtZSk7CiAgICBpZiAoIWhhbmRsZSkge25hdGl2ZV9iYXR0ZXJ5X3N0YXRzWzBdID0gLTEwOyByZXR1cm47fQogICAgbmF0aXZlX2JhdHRlcnlfc3RhdGljX2luaXQoKTsKICAgIGlmIChPU01ldGFDbGFzczo6cG9zdE1vZExvYWQoaGFuZGxlKSkge25hdGl2ZV9iYXR0ZXJ5X3N0YXRzWzBdID0gLTExOyByZXR1cm47fQogICAgc2hlbmdfYmF0dGVyeV9zdGFydCgpOwp9Cg==
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Starts the battery power source (ShengBattery.cpp) whenever the audio DSP runs (adsp=2: the values come from the DSP's battery
+// manager); battery=0 leaves it off, battery=1 asks for it without the DSP argument. It registers that file's classes with the
+// kernel's module (its static initializer, which the build takes out of __mod_init_func), then creates the service, which is published
+// once the first refresh is complete.
+#include <IOKit/IOService.h>
+#include <libkern/OSKextLib.h>
+#include <mach/kmod.h>
+#include <pexpert/pexpert.h>
+
+extern kmod_info_t g_kernel_kmod_info;
+extern "C" void native_battery_static_init(void) __asm__("__GLOBAL__sub_I_ShengBattery.cpp");
+extern "C" void sheng_battery_start(void);
+// See ShengBattery.cpp for the meaning of each entry.
+extern "C" {volatile int32_t native_battery_stats[16];}
+
+extern "C" void sheng_battery_probe(void) {
+    unsigned enabled = 0, adsp = 0;
+    if (!PE_parse_boot_argn("battery", &enabled, sizeof enabled)) enabled = PE_parse_boot_argn("adsp", &adsp, sizeof adsp) && adsp == 2;
+    if (enabled != 1 || native_battery_stats[0]) return;
+    void *handle = OSMetaClass::preModLoad(g_kernel_kmod_info.name);
+    if (!handle) {native_battery_stats[0] = -10; return;}
+    native_battery_static_init();
+    if (OSMetaClass::postModLoad(handle)) {native_battery_stats[0] = -11; return;}
+    sheng_battery_start();
+}

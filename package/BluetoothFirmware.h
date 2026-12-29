@@ -1,1 +1,17 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KI2lmbmRlZiBTSEVOR19CTFVFVE9PVEhfRklSTVdBUkVfSAojZGVmaW5lIFNIRU5HX0JMVUVUT09USF9GSVJNV0FSRV9ICiNpbmNsdWRlIDxzdGRkZWYuaD4KI2luY2x1ZGUgPHN0ZGludC5oPgovKiBzdGFnZS1ibHVldG9vdGgtZmlybXdhcmUucHkgY29uc3VtZXMgdGhpcyBleGFjdCBhZGRvbi1yZWxhdGl2ZSBwcmVmaXguICovCiNkZWZpbmUgU0hFTkdfQlRfRklSTVdBUkVfUFJFRklYICJmaXJtd2FyZS9xY2EiCiNkZWZpbmUgU0hFTkdfQlRfRklSTVdBUkVfUk9PVCAiL3ByaXZhdGUvdmFyL25ncHUvIiBTSEVOR19CVF9GSVJNV0FSRV9QUkVGSVgKI2lmZGVmIF9fY3BsdXNwbHVzCmV4dGVybiAiQyIgewojZW5kaWYKaW50IHNoZW5nX2J0X2Zpcm13YXJlX3JlYWQoY29uc3QgY2hhciAqbmFtZSwgdWludDhfdCAqKmRhdGEsIHNpemVfdCAqc2l6ZSk7CnZvaWQgc2hlbmdfYnRfZmlybXdhcmVfcmVsZWFzZSh1aW50OF90ICpkYXRhLCBzaXplX3Qgc2l6ZSk7CiNpZmRlZiBfX2NwbHVzcGx1cwp9CiNlbmRpZgojZW5kaWYK
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+#ifndef SHENG_BLUETOOTH_FIRMWARE_H
+#define SHENG_BLUETOOTH_FIRMWARE_H
+#include <stddef.h>
+#include <stdint.h>
+/* stage-bluetooth-firmware.py consumes this exact addon-relative prefix. */
+#define SHENG_BT_FIRMWARE_PREFIX "firmware/qca"
+#define SHENG_BT_FIRMWARE_ROOT "/private/var/ngpu/" SHENG_BT_FIRMWARE_PREFIX
+#ifdef __cplusplus
+extern "C" {
+#endif
+int sheng_bt_firmware_read(const char *name, uint8_t **data, size_t *size);
+void sheng_bt_firmware_release(uint8_t *data, size_t size);
+#ifdef __cplusplus
+}
+#endif
+#endif

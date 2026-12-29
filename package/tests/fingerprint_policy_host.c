@@ -1,1 +1,17 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KI2luY2x1ZGUgPGFzc2VydC5oPgojaW5jbHVkZSA8c3RkaW8uaD4KI2luY2x1ZGUgIi4uLy4uL2RyaXZlcnMvTmF0aXZlVG91Y2hJRC9GaW5nZXJwcmludFBvbGljeS5oIgppbnQgbWFpbih2b2lkKSB7CiAgICB1aWRfdCB1aWQ9MDsKICAgIGFzc2VydCghZnBfb3duZXJfcGFyc2UoIjUwMVxuIiwmdWlkKSAmJiB1aWQ9PTUwMSk7CiAgICBhc3NlcnQoIWZwX293bmVyX3BhcnNlKCI1MDIiLCZ1aWQpICYmIHVpZD09NTAyKTsKICAgIGNvbnN0IGNoYXIgKmJhZFtdPXsiMCIsIi0xIiwiNTAxXG5qdW5rIiwiIiwiNTAxeCIsIiA1MDEiLCI0Mjk0OTY3Mjk1IiwiOTk5OTk5OTk5OTk5OTk5OTk5OTk5OTk5OSJ9OwogICAgZm9yKHVuc2lnbmVkIGk9MDtpPHNpemVvZiBiYWQvc2l6ZW9mIGJhZFswXTsrK2kpIGFzc2VydChmcF9vd25lcl9wYXJzZShiYWRbaV0sJnVpZCkpOwogICAgc3RydWN0IHN0YXQgc3Q9ezB9O3N0LnN0X21vZGU9U19JRlJFR3wwNjAwO3N0LnN0X3VpZD0wO3N0LnN0X25saW5rPTE7CiAgICBhc3NlcnQoZnBfb3duZXJfbWV0YWRhdGEoJnN0KSk7c3Quc3RfbW9kZT1TX0lGUkVHfDA2NDQ7YXNzZXJ0KCFmcF9vd25lcl9tZXRhZGF0YSgmc3QpKTsKICAgIHN0LnN0X21vZGU9U19JRlJFR3wwNjAwO3N0LnN0X3VpZD01MDE7YXNzZXJ0KCFmcF9vd25lcl9tZXRhZGF0YSgmc3QpKTsKICAgIHN0LnN0X3VpZD0wO3N0LnN0X25saW5rPTI7YXNzZXJ0KCFmcF9vd25lcl9tZXRhZGF0YSgmc3QpKTsKICAgIHN0LnN0X25saW5rPTE7c3Quc3RfbW9kZT1TX0lGTE5LfDA2MDA7YXNzZXJ0KCFmcF9vd25lcl9tZXRhZGF0YSgmc3QpKTsKICAgIHB1dHMoIlBBU1MgZmluZ2VycHJpbnQgcG9saWN5OiBvd25lciBVSUQgcGFyc2luZywgcm9vdC9wcml2YXRlL3JlZ3VsYXIvc2luZ2xlLWxpbmsgcG9saWN5IG1ldGFkYXRhIik7Cn0K
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+#include <assert.h>
+#include <stdio.h>
+#include "../../drivers/NativeTouchID/FingerprintPolicy.h"
+int main(void) {
+    uid_t uid=0;
+    assert(!fp_owner_parse("501\n",&uid) && uid==501);
+    assert(!fp_owner_parse("502",&uid) && uid==502);
+    const char *bad[]={"0","-1","501\njunk","","501x"," 501","4294967295","9999999999999999999999999"};
+    for(unsigned i=0;i<sizeof bad/sizeof bad[0];++i) assert(fp_owner_parse(bad[i],&uid));
+    struct stat st={0};st.st_mode=S_IFREG|0600;st.st_uid=0;st.st_nlink=1;
+    assert(fp_owner_metadata(&st));st.st_mode=S_IFREG|0644;assert(!fp_owner_metadata(&st));
+    st.st_mode=S_IFREG|0600;st.st_uid=501;assert(!fp_owner_metadata(&st));
+    st.st_uid=0;st.st_nlink=2;assert(!fp_owner_metadata(&st));
+    st.st_nlink=1;st.st_mode=S_IFLNK|0600;assert(!fp_owner_metadata(&st));
+    puts("PASS fingerprint policy: owner UID parsing, root/private/regular/single-link policy metadata");
+}

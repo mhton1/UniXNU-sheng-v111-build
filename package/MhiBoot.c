@@ -1,1 +1,151 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KI2luY2x1ZGUgIk1oaUJvb3QuaCIKCnN0YXRpYyB1aW50MzJfdCByZChNaGlCb290ICptLCB1aW50MzJfdCByZWcpIHtyZXR1cm4gbS0+aW8ucmVhZChtLT5pby5jdHgsIHJlZyk7fQpzdGF0aWMgdm9pZCB3cihNaGlCb290ICptLCB1aW50MzJfdCByZWcsIHVpbnQzMl90IHZhbHVlKSB7bS0+aW8ud3JpdGUobS0+aW8uY3R4LCByZWcsIHZhbHVlKTt9CgppbnQgbWhpX2Jvb3Rfb3BlbihNaGlCb290ICptLCBjb25zdCBNaGlJbyAqaW8pCnsKICAgIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCBzaXplb2YgKm07ICsraSkgKCh1aW50OF90ICopbSlbaV0gPSAwOwogICAgbS0+aW8gPSAqaW87CiAgICBtLT5yZWdsZW4gPSBpby0+c3BhY2UgPyBpby0+c3BhY2UgOiByZChtLCBNSElfUkVHTEVOKTsKICAgIG0tPmJoaSA9IHJkKG0sIE1ISV9CSElPRkYpOwogICAgbS0+YmhpZSA9IHJkKG0sIE1ISV9CSElFT0ZGKTsKICAgIGNvbnN0IGludCBnb29kID0gbS0+cmVnbGVuID49IDB4MTAwICYmIG0tPnJlZ2xlbiA8PSAweDEwMDAwMCAmJiBtLT5iaGkgPj0gMHgxMDAgJiYgbS0+YmhpICsgTUhJX0JISV9FUlJDT0RFICsgNCA8PSBtLT5yZWdsZW4gJiYKICAgICAgICAgICAgICAgICAgICAgbS0+YmhpZSA+PSAweDEwMCAmJiBtLT5iaGllICsgTUhJX0JISUVfVFhWRUNTVEFUVVMgKyA0IDw9IG0tPnJlZ2xlbiAmJiAhKG0tPmJoaSAmIDMpICYmICEobS0+YmhpZSAmIDMpOwogICAgaWYgKCFnb29kKSB7bS0+cGhhc2UgPSBNaGlGYWlsZWQ7IG0tPmVycm9yID0gTWhpRXJyTGF5b3V0OyByZXR1cm4gLTE7fQogICAgbS0+cGhhc2UgPSBNaGlJZGxlOwogICAgcmV0dXJuIDA7Cn0KCnVpbnQzMl90IG1oaV9ib290X2VlKE1oaUJvb3QgKm0pIHtyZXR1cm4gbS0+ZWUgPSByZChtLCBtLT5iaGkgKyBNSElfQkhJX0VYRUNFTlYpO30KdWludDMyX3QgbWhpX2Jvb3Rfc3RhdGUoTWhpQm9vdCAqbSkge3JldHVybiBtLT5zdGF0ZSA9IChyZChtLCBNSElfU1RBVFVTKSA+PiBNSElfU1RBVEVfU0hJRlQpICYgMHhmZnU7fQoKc3RhdGljIHVpbnQzMl90IGZhaWwoTWhpQm9vdCAqbSwgdWludDMyX3QgZXJyb3IpCnsKICAgIG0tPmZhaWxlZF9waGFzZSA9IG0tPnBoYXNlOwogICAgbS0+ZXJyb3IgPSBlcnJvcjsKICAgIG0tPnBoYXNlID0gTWhpRmFpbGVkOwogICAgcmV0dXJuIG0tPnBoYXNlOwp9CgpzdGF0aWMgdWludDMyX3Qgc3RhcnRfc2JsKE1oaUJvb3QgKm0pCnsKICAgIHdyKG0sIG0tPmJoaSArIE1ISV9CSElfSU5UVkVDLCBtLT5tc2lfdmVjdG9yKTsgIC8qIGEgcmVzZXQgY2xlYXJzIGl0ICovCiAgICB3cihtLCBtLT5iaGkgKyBNSElfQkhJX0lNR0FERFJfSElHSCwgKHVpbnQzMl90KShtLT5zYmxfYWRkciA+PiAzMikpOwogICAgd3IobSwgbS0+YmhpICsgTUhJX0JISV9JTUdBRERSX0xPVywgKHVpbnQzMl90KW0tPnNibF9hZGRyKTsKICAgIHdyKG0sIG0tPmJoaSArIE1ISV9CSElfSU1HU0laRSwgbS0+c2JsX3NpemUpOwogICAgd3IobSwgbS0+YmhpICsgTUhJX0JISV9JTUdUWERCLCBtLT5zZXEpOwogICAgbS0+cGhhc2UgPSBNaGlTYmxMb2FkaW5nOwogICAgcmV0dXJuIG0tPnBoYXNlOwp9Cgp1aW50MzJfdCBtaGlfYm9vdF9iZWdpbihNaGlCb290ICptLCB1aW50MzJfdCBtc2lfdmVjdG9yLCB1aW50NjRfdCBzYmxfYWRkciwgdWludDMyX3Qgc2JsX3NpemUsIHVpbnQ2NF90IHRhYmxlX2FkZHIsIHVpbnQzMl90IHRhYmxlX3NpemUsCiAgICAgICAgICAgICAgICAgICAgICAgIHVpbnQzMl90IHNlcSkKewogICAgaWYgKG0tPnBoYXNlICE9IE1oaUlkbGUpIHJldHVybiBmYWlsKG0sIE1oaUVyclN0YXRlKTsKICAgIG0tPm1zaV92ZWN0b3IgPSBtc2lfdmVjdG9yOwogICAgbS0+c2JsX2FkZHIgPSBzYmxfYWRkcjsgbS0+c2JsX3NpemUgPSBzYmxfc2l6ZTsKICAgIG0tPnRhYmxlX2FkZHIgPSB0YWJsZV9hZGRyOyBtLT50YWJsZV9zaXplID0gdGFibGVfc2l6ZTsKICAgIG0tPnNlcSA9IHNlcSAmIE1ISV9TRVFfTUFTSzsKICAgIGlmICghbS0+c2VxKSBtLT5zZXEgPSAxOwogICAgY29uc3QgdWludDMyX3QgZWUgPSBtaGlfYm9vdF9lZShtKTsKICAgIGlmIChlZSAhPSBNaGlFZVBibCAmJiBlZSAhPSBNaGlFZUVkbCkgcmV0dXJuIGZhaWwobSwgTWhpRXJyTm90UGJsKTsKICAgIGNvbnN0IHVpbnQzMl90IHN0YXR1cyA9IHJkKG0sIE1ISV9TVEFUVVMpOwogICAgbS0+c3RhdGUgPSAoc3RhdHVzID4+IE1ISV9TVEFURV9TSElGVCkgJiAweGZmdTsKICAgIHdyKG0sIG0tPmJoaSArIE1ISV9CSElfSU5UVkVDLCBtc2lfdmVjdG9yKTsKICAgIGlmICgoc3RhdHVzICYgTUhJX1NUQVRVU19TWVNFUlIpIHx8IG0tPnN0YXRlID09IE1oaVN0YXRlU3lzRXJyKSB7CiAgICAgICAgd3IobSwgTUhJX0NUUkwsIE1ISV9DVFJMX1JFU0VUKTsKICAgICAgICBtLT5waGFzZSA9IE1oaVJlc2V0dGluZzsKICAgICAgICByZXR1cm4gbS0+cGhhc2U7CiAgICB9CiAgICByZXR1cm4gc3RhcnRfc2JsKG0pOwp9CgpzdGF0aWMgdWludDMyX3Qgc3RhcnRfaW1hZ2UoTWhpQm9vdCAqbSkKewogICAgbS0+c2VxID0gKG0tPnNlcSArIDEpICYgTUhJX1NFUV9NQVNLOwogICAgaWYgKCFtLT5zZXEpIG0tPnNlcSA9IDE7CiAgICB3cihtLCBtLT5iaGllICsgTUhJX0JISUVfVFhWRUNBRERSX0hJR0gsICh1aW50MzJfdCkobS0+dGFibGVfYWRkciA+PiAzMikpOwogICAgd3IobSwgbS0+YmhpZSArIE1ISV9CSElFX1RYVkVDQUREUl9MT1csICh1aW50MzJfdCltLT50YWJsZV9hZGRyKTsKICAgIHdyKG0sIG0tPmJoaWUgKyBNSElfQkhJRV9UWFZFQ1NJWkUsIG0tPnRhYmxlX3NpemUpOwogICAgd3IobSwgbS0+YmhpZSArIE1ISV9CSElFX1RYVkVDREIsIG0tPnNlcSk7CiAgICBtLT5waGFzZSA9IE1oaUltYWdlTG9hZGluZzsKICAgIHJldHVybiBtLT5waGFzZTsKfQoKdWludDMyX3QgbWhpX2Jvb3Rfc3RlcChNaGlCb290ICptKQp7CiAgICBpZiAobS0+cGhhc2UgPT0gTWhpSWRsZSB8fCBtLT5waGFzZSA9PSBNaGlEb25lIHx8IG0tPnBoYXNlID09IE1oaUZhaWxlZCB8fCBtLT5waGFzZSA9PSBNaGlOZWVkQ29udGV4dHMpIHJldHVybiBtLT5waGFzZTsKICAgIGNvbnN0IHVpbnQzMl90IHN0YXR1cyA9IHJkKG0sIE1ISV9TVEFUVVMpOwogICAgaWYgKHN0YXR1cyA9PSAweGZmZmZmZmZmdSkgcmV0dXJuIG0tPnBoYXNlOyAgIC8qIHRoZSBkZXZpY2UgZG9lcyBub3QgYW5zd2VyIChpdHMgbGluayBpcyByZXRyYWluaW5nIHdoaWxlIGl0cyBib290IGxvYWRlciBzdGFydHMpOiBub3QgYSBzdGF0dXMgKi8KICAgIG0tPnN0YXRlID0gKHN0YXR1cyA+PiBNSElfU1RBVEVfU0hJRlQpICYgMHhmZnU7CiAgICBpZiAobS0+cGhhc2UgPT0gTWhpUmVzZXR0aW5nKSB7CiAgICAgICAgaWYgKHJkKG0sIE1ISV9DVFJMKSAmIE1ISV9DVFJMX1JFU0VUKSByZXR1cm4gbS0+cGhhc2U7CiAgICAgICAgcmV0dXJuIHN0YXJ0X3NibChtKTsKICAgIH0KICAgIGNvbnN0IHVpbnQzMl90IGVlID0gbWhpX2Jvb3RfZWUobSk7CiAgICBpZiAoZWUgPT0gTWhpRWVSZGRtKSByZXR1cm4gZmFpbChtLCBNaGlFcnJSZGRtKTsKICAgIGlmICgoc3RhdHVzICYgTUhJX1NUQVRVU19TWVNFUlIpIHx8IG0tPnN0YXRlID09IE1oaVN0YXRlU3lzRXJyKSByZXR1cm4gZmFpbChtLCBNaGlFcnJTeXNFcnIpOwogICAgc3dpdGNoIChtLT5waGFzZSkgewogICAgY2FzZSBNaGlTYmxMb2FkaW5nOiB7CiAgICAgICAgY29uc3QgdWludDMyX3QgYmhpID0gcmQobSwgbS0+YmhpICsgTUhJX0JISV9TVEFUVVMpOwogICAgICAgIG0tPmxhc3Rfc3RhdHVzID0gYmhpOwogICAgICAgIGlmIChiaGkgPT0gMHhmZmZmZmZmZnUpIHJldHVybiBtLT5waGFzZTsKICAgICAgICBpZiAoYmhpID4+IDMwID09IE1ISV9YRkVSX0VSUk9SKSB7bS0+ZXJyY29kZSA9IHJkKG0sIG0tPmJoaSArIE1ISV9CSElfRVJSQ09ERSk7IHJldHVybiBmYWlsKG0sIE1oaUVyckJoaSk7fQogICAgICAgIGlmIChiaGkgPj4gMzAgIT0gTUhJX1hGRVJfU1VDQ0VTUykgcmV0dXJuIG0tPnBoYXNlOwogICAgICAgIG0tPnBoYXNlID0gTWhpV2FpdFJlYWR5OwogICAgICAgIHJldHVybiBtaGlfYm9vdF9zdGVwKG0pOwogICAgfQogICAgY2FzZSBNaGlXYWl0UmVhZHk6CiAgICAgICAgaWYgKChyZChtLCBNSElfQ1RSTCkgJiBNSElfQ1RSTF9SRVNFVCkgfHwgIShzdGF0dXMgJiBNSElfU1RBVFVTX1JFQURZKSkgcmV0dXJuIG0tPnBoYXNlOwogICAgICAgIG0tPnBoYXNlID0gTWhpTmVlZENvbnRleHRzOwogICAgICAgIHJldHVybiBtLT5waGFzZTsKICAgIGNhc2UgTWhpV2FpdFNibDoKICAgICAgICBpZiAoZWUgPT0gTWhpRWVBbXNzIHx8IGVlID09IE1oaUVlV2Z3KSB7bS0+cGhhc2UgPSBNaGlEb25lOyByZXR1cm4gbS0+cGhhc2U7fSAgLyogdGhlIGRldmljZSBoYWQgdGhlIGZ1bGwgaW1hZ2UgYWxyZWFkeSAqLwogICAgICAgIGlmIChlZSAhPSBNaGlFZVNibCkgcmV0dXJuIG0tPnBoYXNlOwogICAgICAgIHJldHVybiBzdGFydF9pbWFnZShtKTsKICAgIGNhc2UgTWhpSW1hZ2VMb2FkaW5nOiB7CiAgICAgICAgY29uc3QgdWludDMyX3QgdHggPSByZChtLCBtLT5iaGllICsgTUhJX0JISUVfVFhWRUNTVEFUVVMpOwogICAgICAgIG0tPmxhc3Rfc3RhdHVzID0gdHg7CiAgICAgICAgaWYgKCh0eCAmIE1ISV9TRVFfTUFTSykgIT0gbS0+c2VxKSByZXR1cm4gbS0+cGhhc2U7ICAvKiBub3QgdGhpcyB0cmFuc2ZlcidzIHN0YXR1cyB5ZXQgKi8KICAgICAgICBpZiAodHggPj4gMzAgPT0gTUhJX1hGRVJfRVJST1IpIHJldHVybiBmYWlsKG0sIE1oaUVyckJoaWUpOwogICAgICAgIGlmICh0eCA+PiAzMCAhPSBNSElfWEZFUl9TVUNDRVNTKSByZXR1cm4gbS0+cGhhc2U7CiAgICAgICAgbS0+cGhhc2UgPSBNaGlXYWl0TWlzc2lvbjsKICAgICAgICByZXR1cm4gbWhpX2Jvb3Rfc3RlcChtKTsKICAgIH0KICAgIGNhc2UgTWhpV2FpdE1pc3Npb246CiAgICAgICAgaWYgKGVlID09IE1oaUVlQW1zcyB8fCBlZSA9PSBNaGlFZVdmdykgbS0+cGhhc2UgPSBNaGlEb25lOwogICAgICAgIHJldHVybiBtLT5waGFzZTsKICAgIGRlZmF1bHQ6CiAgICAgICAgcmV0dXJuIG0tPnBoYXNlOwogICAgfQp9Cgp1aW50MzJfdCBtaGlfYm9vdF9jb250ZXh0c19kb25lKE1oaUJvb3QgKm0pCnsKICAgIGlmIChtLT5waGFzZSAhPSBNaGlOZWVkQ29udGV4dHMpIHJldHVybiBmYWlsKG0sIE1oaUVyclN0YXRlKTsKICAgIHdyKG0sIE1ISV9DVFJMLCAocmQobSwgTUhJX0NUUkwpICYgfigweGZmdSA8PCBNSElfU1RBVEVfU0hJRlQpICYgfk1ISV9DVFJMX1JFU0VUKSB8ICh1aW50MzJfdClNaGlTdGF0ZU0wIDw8IE1ISV9TVEFURV9TSElGVCk7CiAgICBtLT5waGFzZSA9IE1oaVdhaXRTYmw7CiAgICByZXR1cm4gbWhpX2Jvb3Rfc3RlcChtKTsKfQoKdWludDMyX3QgbWhpX2Jvb3RfdGltZW91dChNaGlCb290ICptKQp7CiAgICBpZiAobS0+cGhhc2UgPT0gTWhpSWRsZSB8fCBtLT5waGFzZSA9PSBNaGlEb25lIHx8IG0tPnBoYXNlID09IE1oaUZhaWxlZCkgcmV0dXJuIG0tPnBoYXNlOwogICAgaWYgKG0tPnBoYXNlID09IE1oaVNibExvYWRpbmcpIG0tPmVycmNvZGUgPSByZChtLCBtLT5iaGkgKyBNSElfQkhJX0VSUkNPREUpOwogICAgcmV0dXJuIGZhaWwobSwgTWhpRXJyVGltZW91dCk7Cn0KCnVpbnQzMl90IG1oaV9iaGllX3RhYmxlKE1oaUJoaWVFbnRyeSAqdGFibGUsIHVpbnQzMl90IGNvdW50LCBjb25zdCB1aW50NjRfdCAqYWRkcmVzc2VzLCB1aW50MzJfdCBpbWFnZV9zaXplLCB1aW50MzJfdCBzZWdtZW50X3NpemUpCnsKICAgIGlmICghc2VnbWVudF9zaXplIHx8ICFpbWFnZV9zaXplKSByZXR1cm4gMDsKICAgIGNvbnN0IHVpbnQzMl90IG5lZWRlZCA9IChpbWFnZV9zaXplICsgc2VnbWVudF9zaXplIC0gMSkgLyBzZWdtZW50X3NpemU7CiAgICBpZiAobmVlZGVkID4gY291bnQpIHJldHVybiAwOwogICAgZm9yICh1aW50MzJfdCBpID0gMDsgaSA8IG5lZWRlZDsgKytpKSB7CiAgICAgICAgY29uc3QgdWludDMyX3QgbGVmdCA9IGltYWdlX3NpemUgLSBpICogc2VnbWVudF9zaXplOwogICAgICAgIHRhYmxlW2ldLmFkZHJlc3MgPSBhZGRyZXNzZXNbaV07CiAgICAgICAgdGFibGVbaV0uc2l6ZSA9IGxlZnQgPCBzZWdtZW50X3NpemUgPyBsZWZ0IDogc2VnbWVudF9zaXplOwogICAgfQogICAgcmV0dXJuIG5lZWRlZDsKfQo=
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+#include "MhiBoot.h"
+
+static uint32_t rd(MhiBoot *m, uint32_t reg) {return m->io.read(m->io.ctx, reg);}
+static void wr(MhiBoot *m, uint32_t reg, uint32_t value) {m->io.write(m->io.ctx, reg, value);}
+
+int mhi_boot_open(MhiBoot *m, const MhiIo *io)
+{
+    for (unsigned i = 0; i < sizeof *m; ++i) ((uint8_t *)m)[i] = 0;
+    m->io = *io;
+    m->reglen = io->space ? io->space : rd(m, MHI_REGLEN);
+    m->bhi = rd(m, MHI_BHIOFF);
+    m->bhie = rd(m, MHI_BHIEOFF);
+    const int good = m->reglen >= 0x100 && m->reglen <= 0x100000 && m->bhi >= 0x100 && m->bhi + MHI_BHI_ERRCODE + 4 <= m->reglen &&
+                     m->bhie >= 0x100 && m->bhie + MHI_BHIE_TXVECSTATUS + 4 <= m->reglen && !(m->bhi & 3) && !(m->bhie & 3);
+    if (!good) {m->phase = MhiFailed; m->error = MhiErrLayout; return -1;}
+    m->phase = MhiIdle;
+    return 0;
+}
+
+uint32_t mhi_boot_ee(MhiBoot *m) {return m->ee = rd(m, m->bhi + MHI_BHI_EXECENV);}
+uint32_t mhi_boot_state(MhiBoot *m) {return m->state = (rd(m, MHI_STATUS) >> MHI_STATE_SHIFT) & 0xffu;}
+
+static uint32_t fail(MhiBoot *m, uint32_t error)
+{
+    m->failed_phase = m->phase;
+    m->error = error;
+    m->phase = MhiFailed;
+    return m->phase;
+}
+
+static uint32_t start_sbl(MhiBoot *m)
+{
+    wr(m, m->bhi + MHI_BHI_INTVEC, m->msi_vector);  /* a reset clears it */
+    wr(m, m->bhi + MHI_BHI_IMGADDR_HIGH, (uint32_t)(m->sbl_addr >> 32));
+    wr(m, m->bhi + MHI_BHI_IMGADDR_LOW, (uint32_t)m->sbl_addr);
+    wr(m, m->bhi + MHI_BHI_IMGSIZE, m->sbl_size);
+    wr(m, m->bhi + MHI_BHI_IMGTXDB, m->seq);
+    m->phase = MhiSblLoading;
+    return m->phase;
+}
+
+uint32_t mhi_boot_begin(MhiBoot *m, uint32_t msi_vector, uint64_t sbl_addr, uint32_t sbl_size, uint64_t table_addr, uint32_t table_size,
+                        uint32_t seq)
+{
+    if (m->phase != MhiIdle) return fail(m, MhiErrState);
+    m->msi_vector = msi_vector;
+    m->sbl_addr = sbl_addr; m->sbl_size = sbl_size;
+    m->table_addr = table_addr; m->table_size = table_size;
+    m->seq = seq & MHI_SEQ_MASK;
+    if (!m->seq) m->seq = 1;
+    const uint32_t ee = mhi_boot_ee(m);
+    if (ee != MhiEePbl && ee != MhiEeEdl) return fail(m, MhiErrNotPbl);
+    const uint32_t status = rd(m, MHI_STATUS);
+    m->state = (status >> MHI_STATE_SHIFT) & 0xffu;
+    wr(m, m->bhi + MHI_BHI_INTVEC, msi_vector);
+    if ((status & MHI_STATUS_SYSERR) || m->state == MhiStateSysErr) {
+        wr(m, MHI_CTRL, MHI_CTRL_RESET);
+        m->phase = MhiResetting;
+        return m->phase;
+    }
+    return start_sbl(m);
+}
+
+static uint32_t start_image(MhiBoot *m)
+{
+    m->seq = (m->seq + 1) & MHI_SEQ_MASK;
+    if (!m->seq) m->seq = 1;
+    wr(m, m->bhie + MHI_BHIE_TXVECADDR_HIGH, (uint32_t)(m->table_addr >> 32));
+    wr(m, m->bhie + MHI_BHIE_TXVECADDR_LOW, (uint32_t)m->table_addr);
+    wr(m, m->bhie + MHI_BHIE_TXVECSIZE, m->table_size);
+    wr(m, m->bhie + MHI_BHIE_TXVECDB, m->seq);
+    m->phase = MhiImageLoading;
+    return m->phase;
+}
+
+uint32_t mhi_boot_step(MhiBoot *m)
+{
+    if (m->phase == MhiIdle || m->phase == MhiDone || m->phase == MhiFailed || m->phase == MhiNeedContexts) return m->phase;
+    const uint32_t status = rd(m, MHI_STATUS);
+    if (status == 0xffffffffu) return m->phase;   /* the device does not answer (its link is retraining while its boot loader starts): not a status */
+    m->state = (status >> MHI_STATE_SHIFT) & 0xffu;
+    if (m->phase == MhiResetting) {
+        if (rd(m, MHI_CTRL) & MHI_CTRL_RESET) return m->phase;
+        return start_sbl(m);
+    }
+    const uint32_t ee = mhi_boot_ee(m);
+    if (ee == MhiEeRddm) return fail(m, MhiErrRddm);
+    if ((status & MHI_STATUS_SYSERR) || m->state == MhiStateSysErr) return fail(m, MhiErrSysErr);
+    switch (m->phase) {
+    case MhiSblLoading: {
+        const uint32_t bhi = rd(m, m->bhi + MHI_BHI_STATUS);
+        m->last_status = bhi;
+        if (bhi == 0xffffffffu) return m->phase;
+        if (bhi >> 30 == MHI_XFER_ERROR) {m->errcode = rd(m, m->bhi + MHI_BHI_ERRCODE); return fail(m, MhiErrBhi);}
+        if (bhi >> 30 != MHI_XFER_SUCCESS) return m->phase;
+        m->phase = MhiWaitReady;
+        return mhi_boot_step(m);
+    }
+    case MhiWaitReady:
+        if ((rd(m, MHI_CTRL) & MHI_CTRL_RESET) || !(status & MHI_STATUS_READY)) return m->phase;
+        m->phase = MhiNeedContexts;
+        return m->phase;
+    case MhiWaitSbl:
+        if (ee == MhiEeAmss || ee == MhiEeWfw) {m->phase = MhiDone; return m->phase;}  /* the device had the full image already */
+        if (ee != MhiEeSbl) return m->phase;
+        return start_image(m);
+    case MhiImageLoading: {
+        const uint32_t tx = rd(m, m->bhie + MHI_BHIE_TXVECSTATUS);
+        m->last_status = tx;
+        if ((tx & MHI_SEQ_MASK) != m->seq) return m->phase;  /* not this transfer's status yet */
+        if (tx >> 30 == MHI_XFER_ERROR) return fail(m, MhiErrBhie);
+        if (tx >> 30 != MHI_XFER_SUCCESS) return m->phase;
+        m->phase = MhiWaitMission;
+        return mhi_boot_step(m);
+    }
+    case MhiWaitMission:
+        if (ee == MhiEeAmss || ee == MhiEeWfw) m->phase = MhiDone;
+        return m->phase;
+    default:
+        return m->phase;
+    }
+}
+
+uint32_t mhi_boot_contexts_done(MhiBoot *m)
+{
+    if (m->phase != MhiNeedContexts) return fail(m, MhiErrState);
+    wr(m, MHI_CTRL, (rd(m, MHI_CTRL) & ~(0xffu << MHI_STATE_SHIFT) & ~MHI_CTRL_RESET) | (uint32_t)MhiStateM0 << MHI_STATE_SHIFT);
+    m->phase = MhiWaitSbl;
+    return mhi_boot_step(m);
+}
+
+uint32_t mhi_boot_timeout(MhiBoot *m)
+{
+    if (m->phase == MhiIdle || m->phase == MhiDone || m->phase == MhiFailed) return m->phase;
+    if (m->phase == MhiSblLoading) m->errcode = rd(m, m->bhi + MHI_BHI_ERRCODE);
+    return fail(m, MhiErrTimeout);
+}
+
+uint32_t mhi_bhie_table(MhiBhieEntry *table, uint32_t count, const uint64_t *addresses, uint32_t image_size, uint32_t segment_size)
+{
+    if (!segment_size || !image_size) return 0;
+    const uint32_t needed = (image_size + segment_size - 1) / segment_size;
+    if (needed > count) return 0;
+    for (uint32_t i = 0; i < needed; ++i) {
+        const uint32_t left = image_size - i * segment_size;
+        table[i].address = addresses[i];
+        table[i].size = left < segment_size ? left : segment_size;
+    }
+    return needed;
+}

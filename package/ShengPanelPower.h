@@ -1,1 +1,171 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gVGhlIE5UMzY1MzJFIHBhbmVsJ3MgcG93ZXIgYWNyb3NzIHNsZWVwIChIQU5ET0ZGIFRPRE8tMy4zOyBrZXJuLnVuaXhudV9wYW5lbF9iaWFzX3NsZWVwLCBkZWZhdWx0IDApLiBTdGFnZXMgMUEtMUQga2VlcCB0aGUgcGFuZWwncwovLyBiaWFzIG9uIHRocm91Z2ggc2NyZWVuLW9mZiBzbyB0aGF0IHRoZSBURERJJ3MgU1JBTSBhbmQgdGhlIHBhbmVsIHJlZ2lzdGVycyBzdXJ2aXZlOyB3aXRoIHRoaXMgY29udHJvbCB0aGUgYmlhcyBnb2VzIG9mZiBvbmNlIHRoZQovLyBwYW5lbCBpcyBpbiBTTEVFUF9JTiAoMTogb25seSBmb3IgcGxhdGZvcm0gc2xlZXAsIDI6IGF0IGV2ZXJ5IHNjcmVlbi1vZmYpLCBhbmQgdGhlIHdha2UgYnJpbmdzIHRoZSBwYW5lbCB1cCBmcm9tIGNvbGQgYXMgTGludXgncwovLyBudDM2NTMyZV9wcmVwYXJlIGRvZXM6IHRoZSByYWlscywgdGhlIHJlc2V0IHB1bHNlcywgdGhlIGluaXQgc2VxdWVuY2Ugd2l0aCB0aGUgRFNDIHBpY3R1cmUgcGFyYW1ldGVyIHNldCwgdGhlbiBTaGVuZ0Rpc3BsYXlTdGFuZGJ5J3MKLy8gc2xlZXAtb3V0IGFuZCBkaXNwbGF5LW9uOyB0aGUgdG91Y2ggc2lkZSBjb21lcyBiYWNrIHRocm91Z2ggVG91Y2hQcm9iZSdzIFREREkgZmlybXdhcmUgcmVsb2FkLiBVc2VyIGNvbnNlbnQgdG8gY3V0IHRoZSBiaWFzOgovLyAyMDI2LTEyLTEzLiBPbmx5IFNoZW5nUGFuZWxQb3dlci5jcHAgdG91Y2hlcyB0aGUgcmFpbHMgYW5kIHRoZSByZXNldDsgU3RhZ2VzIDFBLTFEJ3MgZmlsZXMgc3RpbGwgbmV2ZXIgZG8uCi8vIFRoZSByYWlscyBhcmUgdGhlIGZpeGVkIHJlZ3VsYXRvcnMgc204NTUwLXhpYW9taS1zaGVuZy5kdHMgZ2l2ZXMgdGhlIHBhbmVsIChibF92ZGRwb3NfNXA4IEFWREQgb24gVExNTSBHUElPIDMwLCBibF92ZGRuZWdfNXA4IEFWRUUgb24KLy8gR1BJTyAzMSwgYWN0aXZlIGhpZ2gsIDIzMyB1cyByYW1wOyB0aGV5IGRyaXZlIHRoZSBLVFo4ODY2cycgYmlhcyBlbmFibGVzKSwgdGhlIHJlc2V0IGlzIEdQSU8gMTMzIChhY3RpdmUgbG93KTsgVkRESU8gc3RheXMgb24uCi8vIFNvdXJjZXMgKGlhbmNoYi9zbTg1NTAtbWFpbmxpbmUgQCA0MmYzYjQwYyk6IHBhbmVsLW5vdmF0ZWstbnQzNjUzMmUuYyAoc2hlbmdfdGlhbm1hX2luaXRfc2VxdWVuY2UsIG50MzY1MzJlX3Jlc2V0L3ByZXBhcmUvdW5wcmVwYXJlLAovLyBzaGVuZ190aWFubWFfZGVzYy5kc2MpLCBkc2lfaG9zdC5jIChkc2lfY21kX2RtYV9hZGQsIGRzaV9wb3B1bGF0ZV9kc2NfcGFyYW1zKSwgaW5jbHVkZS92aWRlby9taXBpX2Rpc3BsYXkuaC4gUHVyZSBDLCBob3N0LXRlc3RlZCBieQovLyB0ZXN0cy9wYW5lbF9wb3dlcl9ob3N0LmMuCiNpZm5kZWYgU0hFTkdfUEFORUxfUE9XRVJfSAojZGVmaW5lIFNIRU5HX1BBTkVMX1BPV0VSX0gKI2luY2x1ZGUgPHN0ZGRlZi5oPgojaW5jbHVkZSA8c3RkaW50Lmg+CiNpbmNsdWRlICJTaGVuZ0RzY1Bwcy5oIgojaWZkZWYgX19jcGx1c3BsdXMKZXh0ZXJuICJDIiB7CiNlbmRpZgoKLy8gLS0tLSBjb250cm9sIC0tLS0KI2RlZmluZSBTSEVOR19QQU5FTF9CSUFTX09GRiAwCiNkZWZpbmUgU0hFTkdfUEFORUxfQklBU19TTEVFUCAxICAgICAgLy8gb25seSB3aGVuIHRoZSBzY3JlZW4tb2ZmIGlzIGEgcGxhdGZvcm0gc2xlZXAKI2RlZmluZSBTSEVOR19QQU5FTF9CSUFTX1NDUkVFTl9PRkYgMiAvLyBhdCBldmVyeSBzY3JlZW4tb2ZmIHN0YW5kYnkKCnN0YXRpYyBpbmxpbmUgaW50IHNoZW5nX3BhbmVsX2JpYXNfdmFsaWQoaW50IHZhbHVlKSB7cmV0dXJuIHZhbHVlID49IFNIRU5HX1BBTkVMX0JJQVNfT0ZGICYmIHZhbHVlIDw9IFNIRU5HX1BBTkVMX0JJQVNfU0NSRUVOX09GRjt9CnN0YXRpYyBpbmxpbmUgaW50IHNoZW5nX3BhbmVsX2JpYXNfY3V0KGludCBjb250cm9sLCBpbnQgc3lzdGVtX3NsZWVwKQp7CiAgICByZXR1cm4gY29udHJvbCA9PSBTSEVOR19QQU5FTF9CSUFTX1NDUkVFTl9PRkYgfHwgKGNvbnRyb2wgPT0gU0hFTkdfUEFORUxfQklBU19TTEVFUCAmJiBzeXN0ZW1fc2xlZXApOwp9CgovLyAtLS0tIHBvd2VyIC8gaW5pdCBzdGF0ZSBzZXBhcmF0aW9uIC0tLS0KLy8gUmFpbHMgb24gKEFWREQvQVZFRSBoaWdoKSBhbmQgTlQzNjUzMkUgaW5pdCBjb21wbGV0aW9uIGFyZSB0cmFja2VkIGluZGVwZW5kZW50bHkgc28gYSBmYWlsZWQgY29sZCBpbml0IHNlcXVlbmNlCi8vIGxlYXZlcyB0aGUgcGFuZWwgdW5pbml0aWFsaXplZCAobmV2ZXIgbWlzdGFrZW4gZm9yIFJlYWR5KSB3aGlsZSBzdGlsbCBsZXR0aW5nIGEgc3Vic2VxdWVudCBzbGVlcCBjdXQgdGhlIHJhaWxzLgplbnVtIFNoZW5nUGFuZWxQb3dlclN0YXRlIHsKICAgIFNoZW5nUGFuZWxTdGF0ZVJlYWR5ID0gMCwgICAgICAgLy8gcmFpbHMgb24gYW5kIHBhbmVsIGluaXRpYWxpemVkIChib290IHN0YXRlIG9yIGFmdGVyIGZ1bGwgaW5pdCBzZXF1ZW5jZSkKICAgIFNoZW5nUGFuZWxTdGF0ZU9mZiA9IDEsICAgICAgICAgLy8gcmVzZXQgYXNzZXJ0ZWQgYW5kIEFWREQvQVZFRSByYWlscyBjdXQKICAgIFNoZW5nUGFuZWxTdGF0ZVVuaW5pdGVkID0gMiwgICAgLy8gcmFpbHMgb24sIGJ1dCBjb2xkIGluaXQgc2VxdWVuY2UgaGFzIG5vdCBjb21wbGV0ZWQgY2xlYW5seQp9OwpzdGF0aWMgaW5saW5lIGludCBzaGVuZ19wYW5lbF9zdGF0ZV9yYWlsc19vbihpbnQgc3RhdGUpIHtyZXR1cm4gc3RhdGUgIT0gU2hlbmdQYW5lbFN0YXRlT2ZmO30Kc3RhdGljIGlubGluZSBpbnQgc2hlbmdfcGFuZWxfc3RhdGVfbmVlZHNfaW5pdChpbnQgc3RhdGUpIHtyZXR1cm4gc3RhdGUgIT0gU2hlbmdQYW5lbFN0YXRlUmVhZHk7fQpzdGF0aWMgaW5saW5lIGludCBzaGVuZ19wYW5lbF9zdGF0ZV9hZnRlcl9vZmYoaW50IHN0YXRlKSB7KHZvaWQpc3RhdGU7IHJldHVybiBTaGVuZ1BhbmVsU3RhdGVPZmY7fQpzdGF0aWMgaW5saW5lIGludCBzaGVuZ19wYW5lbF9zdGF0ZV9hZnRlcl9vbihpbnQgaW5pdF9yYykge3JldHVybiBpbml0X3JjID09IDAgPyBTaGVuZ1BhbmVsU3RhdGVSZWFkeSA6IFNoZW5nUGFuZWxTdGF0ZVVuaW5pdGVkO30KCi8vIC0tLS0gcGlucyAtLS0tCiNkZWZpbmUgU0hFTkdfUEFORUxfQVZERF9HUElPIDMwdQojZGVmaW5lIFNIRU5HX1BBTkVMX0FWRUVfR1BJTyAzMXUKI2RlZmluZSBTSEVOR19QQU5FTF9SRVNFVF9HUElPIDEzM3UKLy8gVExNTSBjb25maWc6IGZ1bmN0aW9uIGluIGJpdHMgNToyICgwOiBHUElPKSwgb3V0cHV0IGVuYWJsZSBiaXQgOTsgSU8gYml0IDEgZHJpdmVzIHRoZSBsZXZlbC4gQSBwaW4gdGhlIGJvb3QgbG9hZGVyIGRpZCBub3QgbWFrZSBhIEdQSU8KLy8gb3V0cHV0IGlzIG5vdCB0aGlzIGNvZGUncyB0byBkcml2ZS4Kc3RhdGljIGlubGluZSBpbnQgc2hlbmdfcGFuZWxfcGluX2lzX291dHB1dCh1aW50MzJfdCBjZmcpIHtyZXR1cm4gKChjZmcgPj4gMikgJiAweGZ1KSA9PSAwICYmIChjZmcgJiAoMXUgPDwgOSkpO30KCmVudW0ge1NoZW5nUGFuZWxBdmRkID0gMSwgU2hlbmdQYW5lbEF2ZWUgPSAyLCBTaGVuZ1BhbmVsUmVzZXQgPSAzLCBTaGVuZ1BhbmVsRGVsYXlVcyA9IDR9Owp0eXBlZGVmIHN0cnVjdCB7dWludDhfdCB3aGF0LCBsZXZlbDsgdWludDMyX3QgdXM7fSBTaGVuZ1BhbmVsU3RlcDsgICAvLyBsZXZlbDogdGhlIHBpbidzIHBoeXNpY2FsIGxldmVsCgovLyBUaGUgcmFpbHMgYW5kIHRoZSByZXNldCBpbiBvcmRlcjogb24gYXMgbnQzNjUzMmVfcHJlcGFyZSAocmVndWxhdG9ycywgdGhlbiBudDM2NTMyZV9yZXNldCksIG9mZiBhcyBudDM2NTMyZV91bnByZXBhcmUgKHJlc2V0IGFzc2VydGVkLAovLyB0aGVuIHRoZSByZWd1bGF0b3JzLCBBVkVFIGJlZm9yZSBBVkREKS4gUmV0dXJucyB0aGUgc3RlcCBjb3VudCwgMCB3aGVuIGNhcGFjaXR5IGlzIHNob3J0LgpzdGF0aWMgaW5saW5lIHVuc2lnbmVkIHNoZW5nX3BhbmVsX3Bvd2VyX3BsYW4oaW50IG9uLCBTaGVuZ1BhbmVsU3RlcCAqcywgdW5zaWduZWQgY2FwYWNpdHkpCnsKICAgIHN0YXRpYyBjb25zdCBTaGVuZ1BhbmVsU3RlcCB1cFsxMl0gPSB7CiAgICAgICAge1NoZW5nUGFuZWxBdmRkLCAxLCAwfSwge1NoZW5nUGFuZWxEZWxheVVzLCAwLCAxMDAwfSwge1NoZW5nUGFuZWxBdmVlLCAxLCAwfSwge1NoZW5nUGFuZWxEZWxheVVzLCAwLCAxMDAwfSwKICAgICAgICB7U2hlbmdQYW5lbFJlc2V0LCAwLCAwfSwge1NoZW5nUGFuZWxEZWxheVVzLCAwLCAxMDAwMH0sIHtTaGVuZ1BhbmVsUmVzZXQsIDEsIDB9LCB7U2hlbmdQYW5lbERlbGF5VXMsIDAsIDMwMDB9LAogICAgICAgIHtTaGVuZ1BhbmVsUmVzZXQsIDAsIDB9LCB7U2hlbmdQYW5lbERlbGF5VXMsIDAsIDMwMDB9LCB7U2hlbmdQYW5lbFJlc2V0LCAxLCAwfSwge1NoZW5nUGFuZWxEZWxheVVzLCAwLCAxNTAwMH19OwogICAgc3RhdGljIGNvbnN0IFNoZW5nUGFuZWxTdGVwIGRvd25bNV0gPSB7CiAgICAgICAge1NoZW5nUGFuZWxSZXNldCwgMCwgMH0sIHtTaGVuZ1BhbmVsRGVsYXlVcywgMCwgMTAwMH0sIHtTaGVuZ1BhbmVsQXZlZSwgMCwgMH0sIHtTaGVuZ1BhbmVsRGVsYXlVcywgMCwgMTAwMH0sCiAgICAgICAge1NoZW5nUGFuZWxBdmRkLCAwLCAwfX07CiAgICBjb25zdCBTaGVuZ1BhbmVsU3RlcCAqc3JjID0gb24gPyB1cCA6IGRvd247CiAgICBjb25zdCB1bnNpZ25lZCBuID0gb24gPyAxMnUgOiA1dTsKICAgIGlmIChjYXBhY2l0eSA8IG4pIHJldHVybiAwOwogICAgZm9yICh1bnNpZ25lZCBpID0gMDsgaSA8IG47ICsraSkgc1tpXSA9IHNyY1tpXTsKICAgIHJldHVybiBuOwp9CgovLyAtLS0tIE1JUEkgRFNJIHBhY2tldHMgaW4gdGhlIE1TTSBjb21tYW5kIERNQSBmb3JtYXQgLS0tLQojaWZuZGVmIFNIRU5HX01JUElfRFNJX0RDU19TSE9SVF9XUklURQojZGVmaW5lIFNIRU5HX01JUElfRFNJX0RDU19TSE9SVF9XUklURSAweDA1dQojZW5kaWYKI2lmbmRlZiBTSEVOR19NSVBJX0RTSV9EQ1NfU0hPUlRfV1JJVEVfUEFSQU0KI2RlZmluZSBTSEVOR19NSVBJX0RTSV9EQ1NfU0hPUlRfV1JJVEVfUEFSQU0gMHgxNXUKI2VuZGlmCiNkZWZpbmUgU0hFTkdfTUlQSV9EU0lfRENTX0xPTkdfV1JJVEUgMHgzOXUKI2RlZmluZSBTSEVOR19NSVBJX0RTSV9QUFMgMHgwYXUgICAvLyBNSVBJX0RTSV9QSUNUVVJFX1BBUkFNRVRFUl9TRVQKCi8vIG1pcGlfZHNpX2Rjc193cml0ZV9zZXEncyBwYWNrZXQgdHlwZSBmb3IgYSBjb21tYW5kIG9mIGxlbiBieXRlcyAodGhlIERDUyBjb2RlIGFuZCBpdHMgcGFyYW1ldGVycykuCnN0YXRpYyBpbmxpbmUgdWludDhfdCBzaGVuZ19kc2lfZGF0YV90eXBlKHVuc2lnbmVkIGxlbikKewogICAgcmV0dXJuIGxlbiA9PSAxID8gU0hFTkdfTUlQSV9EU0lfRENTX1NIT1JUX1dSSVRFIDogbGVuID09IDIgPyBTSEVOR19NSVBJX0RTSV9EQ1NfU0hPUlRfV1JJVEVfUEFSQU0gOiBTSEVOR19NSVBJX0RTSV9EQ1NfTE9OR19XUklURTsKfQoKLy8gZHNpX2NtZF9kbWFfYWRkOiBhIDQtYnl0ZSBoZWFkZXIge3Nob3J0OiBkYXRhIDAsIGRhdGEgMSB8IGxvbmc6IGxlbmd0aCBsb3csIGhpZ2h9LCB2YyA8PCA2IHwgdHlwZSwgYml0IDcgbGFzdCwgYml0IDYgbG9uZzsgYSBsb25nCi8vIHBhY2tldCdzIHBheWxvYWQgZm9sbG93cywgcGFkZGVkIHdpdGggMHhmZiB0byBhIG11bHRpcGxlIG9mIDQuIFJldHVybnMgdGhlIGJ5dGVzIHRvIHNlbmQgKHRoZSBETUEgbGVuZ3RoKSwgMCBvbiBiYWQgYXJndW1lbnRzLgpzdGF0aWMgaW5saW5lIHNpemVfdCBzaGVuZ19kc2lfcGFja19wYWNrZXQodWludDhfdCB2YywgdWludDhfdCBkdCwgY29uc3QgdWludDhfdCAqcGF5bG9hZCwgdWludDE2X3QgbGVuLCBpbnQgbGFzdCwgdWludDhfdCAqb3V0LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc2l6ZV90IGNhcGFjaXR5KQp7CiAgICBjb25zdCBpbnQgaXNfbG9uZyA9IGR0ID09IFNIRU5HX01JUElfRFNJX0RDU19MT05HX1dSSVRFIHx8IGR0ID09IFNIRU5HX01JUElfRFNJX1BQUzsKICAgIGlmICghaXNfbG9uZyAmJiBsZW4gPiAyKSByZXR1cm4gMDsKICAgIGNvbnN0IHNpemVfdCBieXRlcyA9IGlzX2xvbmcgPyAoKHNpemVfdCk0ICsgbGVuICsgMykgJiB+KHNpemVfdCkzIDogNDsKICAgIGlmIChjYXBhY2l0eSA8IGJ5dGVzKSByZXR1cm4gMDsKICAgIG91dFswXSA9IGlzX2xvbmcgPyAodWludDhfdClsZW4gOiAobGVuID4gMCA/IHBheWxvYWRbMF0gOiAwKTsKICAgIG91dFsxXSA9IGlzX2xvbmcgPyAodWludDhfdCkobGVuID4+IDgpIDogKGxlbiA+IDEgPyBwYXlsb2FkWzFdIDogMCk7CiAgICBvdXRbMl0gPSAodWludDhfdCkoKHZjICYgM3UpIDw8IDYgfCAoZHQgJiAweDNmdSkpOwogICAgb3V0WzNdID0gKHVpbnQ4X3QpKChsYXN0ID8gMHg4MHUgOiAwKSB8IChpc19sb25nID8gMHg0MHUgOiAwKSk7CiAgICBpZiAoaXNfbG9uZykgewogICAgICAgIGZvciAoc2l6ZV90IGkgPSAwOyBpIDwgbGVuOyArK2kpIG91dFs0ICsgaV0gPSBwYXlsb2FkW2ldOwogICAgICAgIGZvciAoc2l6ZV90IGkgPSA0ICsgKHNpemVfdClsZW47IGkgPCBieXRlczsgKytpKSBvdXRbaV0gPSAweGZmOwogICAgfQogICAgcmV0dXJuIGJ5dGVzOwp9CgovLyAtLS0tIHNoZW5nJ3MgTlQzNjUzMkUgKFRJQU5NQS1zaGVuZykgLS0tLQp0eXBlZGVmIHN0cnVjdCB7dWludDhfdCBsZW47IHVpbnQ4X3QgYnl0ZXNbN107fSBTaGVuZ1BhbmVsQ21kOwojZGVmaW5lIFNIRU5HX05UMzY1MzJFX1BSRV9QUFMgODh1CiNkZWZpbmUgU0hFTkdfTlQzNjUzMkVfUE9TVF9QUFMgM3UKI2lmZGVmIF9fQVBQTEVfXwojZGVmaW5lIFNIRU5HX1BQX1JPX0NPTlNUIF9fYXR0cmlidXRlX18oKHNlY3Rpb24oIl9fREFUQV9DT05TVCxfX2NvbnN0IikpKQojZWxzZQojZGVmaW5lIFNIRU5HX1BQX1JPX0NPTlNUCiNlbmRpZgovLyBzaGVuZ190aWFubWFfaW5pdF9zZXF1ZW5jZSB1cCB0byB0aGUgUFBTICh0aGUgbGFzdCBvbmUgdHVybnMgdGhlIHBhbmVsJ3MgRFNDIG9uKS4Kc3RhdGljIGNvbnN0IFNoZW5nUGFuZWxDbWQgc2hlbmdfbnQzNjUzMmVfcHJlX3Bwc1tTSEVOR19OVDM2NTMyRV9QUkVfUFBTXSBTSEVOR19QUF9ST19DT05TVCA9IHsKICAgIHsyLCB7MHhmZiwgMHgyNn19LCB7MiwgezB4ZmIsIDB4MDF9fSwgezMsIHsweGNkLCAweDNhLCAweDQ2fX0sIHszLCB7MHhjZSwgMHgzOSwgMHg0Nn19LCB7MiwgezB4ZmYsIDB4MjV9fSwgezIsIHsweGZiLCAweDAxfX0sCiAgICB7MiwgezB4MDUsIDB4MDB9fSwgezIsIHsweGZmLCAweDI3fX0sIHsyLCB7MHhmYiwgMHgwMX19LCB7MiwgezB4ZDAsIDB4MzF9fSwgezIsIHsweGQxLCAweDI4fX0sIHsyLCB7MHhkMiwgMHgzOH19LAogICAgezIsIHsweGRlLCAweDQzfX0sIHsyLCB7MHhkZiwgMHgwMn19LCB7MiwgezB4MTMsIDB4MDB9fSwgezIsIHsweDE0LCAweDExfX0sIHsyLCB7MHhmZiwgMHgyM319LCB7MiwgezB4ZmIsIDB4MDF9fSwKICAgIHsyLCB7MHgwMCwgMHg4MH19LCB7MiwgezB4MDEsIDB4ODR9fSwgezIsIHsweDA1LCAweGY2fX0sIHsyLCB7MHgwNiwgMHgwMn19LCB7MiwgezB4MTEsIDB4MDN9fSwgezIsIHsweDEyLCAweGM3fX0sCiAgICB7MiwgezB4MTUsIDB4YWV9fSwgezIsIHsweDE2LCAweDE2fX0sIHsyLCB7MHgyOSwgMHgwYX19LCB7MiwgezB4MzAsIDB4ZmZ9fSwgezIsIHsweDMxLCAweGZlfX0sIHsyLCB7MHgzMiwgMHhmZH19LAogICAgezIsIHsweDMzLCAweGZifX0sIHsyLCB7MHgzNCwgMHhmOH19LCB7MiwgezB4MzUsIDB4ZjV9fSwgezIsIHsweDM2LCAweGYzfX0sIHsyLCB7MHgzNywgMHhmMn19LCB7MiwgezB4MzgsIDB4ZjJ9fSwKICAgIHsyLCB7MHgzOSwgMHhmMn19LCB7MiwgezB4M2EsIDB4ZWZ9fSwgezIsIHsweDNiLCAweGVjfX0sIHsyLCB7MHgzZCwgMHhlOX19LCB7MiwgezB4M2YsIDB4ZTV9fSwgezIsIHsweDQwLCAweGU1fX0sCiAgICB7MiwgezB4NDEsIDB4ZTV9fSwgezIsIHsweDJhLCAweDEzfX0sIHsyLCB7MHg0NSwgMHhmZn19LCB7MiwgezB4NDYsIDB4ZjR9fSwgezIsIHsweDQ3LCAweGU3fX0sIHsyLCB7MHg0OCwgMHhkYX19LAogICAgezIsIHsweDQ5LCAweGNkfX0sIHsyLCB7MHg0YSwgMHhjMH19LCB7MiwgezB4NGIsIDB4YjN9fSwgezIsIHsweDRjLCAweGIxfX0sIHsyLCB7MHg0ZCwgMHhiMX19LCB7MiwgezB4NGUsIDB4YjF9fSwKICAgIHsyLCB7MHg0ZiwgMHg5NX19LCB7MiwgezB4NTAsIDB4Nzl9fSwgezIsIHsweDUxLCAweDVjfX0sIHsyLCB7MHg1MiwgMHg1OH19LCB7MiwgezB4NTMsIDB4NTh9fSwgezIsIHsweDU0LCAweDU4fX0sCiAgICB7MiwgezB4MmIsIDB4MGV9fSwgezIsIHsweDU4LCAweGZmfX0sIHsyLCB7MHg1OSwgMHhmYn19LCB7MiwgezB4NWEsIDB4Zjd9fSwgezIsIHsweDViLCAweGYzfX0sIHsyLCB7MHg1YywgMHhlZn19LAogICAgezIsIHsweDVkLCAweGUzfX0sIHsyLCB7MHg1ZSwgMHhkOH19LCB7MiwgezB4NWYsIDB4ZDZ9fSwgezIsIHsweDYwLCAweGQ2fX0sIHsyLCB7MHg2MSwgMHhkNn19LCB7MiwgezB4NjIsIDB4Yzh9fSwKICAgIHsyLCB7MHg2MywgMHhiN319LCB7MiwgezB4NjQsIDB4YWF9fSwgezIsIHsweDY1LCAweGE4fX0sIHsyLCB7MHg2NiwgMHhhOH19LCB7MiwgezB4NjcsIDB4YTh9fSwgezIsIHsweGZmLCAweGYwfX0sCiAgICB7MiwgezB4ZmIsIDB4MDF9fSwgezIsIHsweGZhLCAweDA1fX0sIHsyLCB7MHg3NiwgMHgxNn19LCB7MiwgezB4ZmYsIDB4MTB9fSwgezIsIHsweGZiLCAweDAxfX0sIHsyLCB7MHgzNSwgMHgwMH19LAogICAgezcsIHsweDNiLCAweDAzLCAweDhjLCAweDFhLCAweDA0LCAweDA0LCAweDAwfX0sIHszLCB7MHg1MSwgMHgwZiwgMHhmZn19LCB7MiwgezB4NTMsIDB4MjR9fSwgezIsIHsweDkwLCAweDAzfX19OwovLyBhZnRlciB0aGUgUFBTOiAweDlkLCB0aGVuIHRoZSBmcmFtZSByYXRlIGNvbnRyb2xzIGZvciB0aGUgMTIwLzYwIEh6IG1vZGVzICh0aGUgQVZSIG1vZGUgc3dpdGNoZXMgYmV0d2VlbiB0aGVtKS4Kc3RhdGljIGNvbnN0IFNoZW5nUGFuZWxDbWQgc2hlbmdfbnQzNjUzMmVfcG9zdF9wcHNbU0hFTkdfTlQzNjUzMkVfUE9TVF9QUFNdID0gewogICAgezIsIHsweDlkLCAweDAxfX0sIHsyLCB7MHhiMiwgMHg5MX19LCB7MiwgezB4YjMsIDB4NDB9fX07CgovLyBzaGVuZ190aWFubWFfZGVzYy5kc2Mgd2l0aCB0aGUgd2hvbGUgcGljdHVyZSAoZHNpX3RpbWluZ19zZXR1cDogcGljX3dpZHRoIGlzIHRoZSBtb2RlJ3MgaGRpc3BsYXksIGJvdGggbGlua3MgdG9nZXRoZXIpCi8vIGFuZCBmaXJzdF9saW5lX2JwZ19vZmZzZXQ9MTMgdG8gbWF0Y2ggdGhlIGJvb3Rsb2FkZXIncyBEUFUgOS4wIERTQyBlbmNvZGVyIChEU0lEU0NQcm9maWxlSUQ9NCkga2VwdCBwb3dlcmVkIGFjcm9zcyBzdGFuZGJ5LgpzdGF0aWMgaW5saW5lIFNoZW5nRHNjSW5wdXQgc2hlbmdfbnQzNjUzMmVfZHNjX2lucHV0KHZvaWQpCnsKICAgIGNvbnN0IFNoZW5nRHNjSW5wdXQgaW4gPSB7MSwgMSwgOCwgMSwgMTMsIDh1IDw8IDQsIDMwNDgsIDIwMzIsIDc2MiwgMTZ9OwogICAgcmV0dXJuIGluOwp9CgpzdGF0aWMgaW5saW5lIGludCBzaGVuZ19udDM2NTMyZV9wcHModWludDhfdCBvdXRbMTI4XSkKewogICAgY29uc3QgU2hlbmdEc2NJbnB1dCBpbiA9IHNoZW5nX250MzY1MzJlX2RzY19pbnB1dCgpOwogICAgcmV0dXJuIHNoZW5nX2RzY19wcHMoJmluLCBvdXQpOwp9CgpzdGF0aWMgaW5saW5lIGludCBzaGVuZ19udDM2NTMyZV9kc2NfcmVncyh1aW50OF90IHJlZzkxWzE3XSwgdWludDhfdCByZWc5MlszXSkKewogICAgY29uc3QgU2hlbmdEc2NJbnB1dCBpbiA9IHNoZW5nX250MzY1MzJlX2RzY19pbnB1dCgpOwogICAgcmV0dXJuIHNoZW5nX2RzY19udDM2NTMyZV9yZWdzKCZpbiwgcmVnOTEsIHJlZzkyKTsKfQoKLy8gQWJvcnRhYmxlIHZhcmlhbnRzIGZvciBTaGVuZ0Rpc3BsYXlTdGFuZGJ5IGNhbmNlbGxhdGlvbiBib3VuZGFyaWVzIChyZXR1cm4gU0hFTkdfUEFORUxfRVJSX0FCT1JURUQsCi8vIGRpc2pvaW50IGZyb20gbmVnYXRpdmUgcGFja2V0LWluZGV4IGZhaWx1cmVzIC0xLi4tOTQgYW5kIHNldHVwIGVycm9ycyAtMS4uLTMsIHdoZW4gYWJvcnRlZCgpIHRyaWdnZXJzKS4KI2RlZmluZSBTSEVOR19QQU5FTF9FUlJfQUJPUlRFRCAoLTEwMDApCmludCBzaGVuZ19wYW5lbF9wb3dlcl9vZmZfYWJvcnRhYmxlKGludCAoKmFib3J0ZWQpKHZvaWQgKmN0eCksIHZvaWQgKmN0eCk7CmludCBzaGVuZ19wYW5lbF9wb3dlcl9vbl9hYm9ydGFibGUoaW50ICgqc2VuZCkodm9pZCAqY3R4LCBjb25zdCB1aW50OF90ICpwYWNrZXQsIHVpbnQzMl90IGJ5dGVzKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBpbnQgKCphYm9ydGVkKSh2b2lkICpjdHgpLCB2b2lkICpjdHgpOwoKI2lmZGVmIF9fY3BsdXNwbHVzCn0KI2VuZGlmCiNlbmRpZgo=
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// The NT36532E panel's power across sleep (HANDOFF TODO-3.3; kern.unixnu_panel_bias_sleep, default 0). Stages 1A-1D keep the panel's
+// bias on through screen-off so that the TDDI's SRAM and the panel registers survive; with this control the bias goes off once the
+// panel is in SLEEP_IN (1: only for platform sleep, 2: at every screen-off), and the wake brings the panel up from cold as Linux's
+// nt36532e_prepare does: the rails, the reset pulses, the init sequence with the DSC picture parameter set, then ShengDisplayStandby's
+// sleep-out and display-on; the touch side comes back through TouchProbe's TDDI firmware reload. User consent to cut the bias:
+// 2026-12-13. Only ShengPanelPower.cpp touches the rails and the reset; Stages 1A-1D's files still never do.
+// The rails are the fixed regulators sm8550-xiaomi-sheng.dts gives the panel (bl_vddpos_5p8 AVDD on TLMM GPIO 30, bl_vddneg_5p8 AVEE on
+// GPIO 31, active high, 233 us ramp; they drive the KTZ8866s' bias enables), the reset is GPIO 133 (active low); VDDIO stays on.
+// Sources (ianchb/sm8550-mainline @ 42f3b40c): panel-novatek-nt36532e.c (sheng_tianma_init_sequence, nt36532e_reset/prepare/unprepare,
+// sheng_tianma_desc.dsc), dsi_host.c (dsi_cmd_dma_add, dsi_populate_dsc_params), include/video/mipi_display.h. Pure C, host-tested by
+// tests/panel_power_host.c.
+#ifndef SHENG_PANEL_POWER_H
+#define SHENG_PANEL_POWER_H
+#include <stddef.h>
+#include <stdint.h>
+#include "ShengDscPps.h"
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+// ---- control ----
+#define SHENG_PANEL_BIAS_OFF 0
+#define SHENG_PANEL_BIAS_SLEEP 1      // only when the screen-off is a platform sleep
+#define SHENG_PANEL_BIAS_SCREEN_OFF 2 // at every screen-off standby
+
+static inline int sheng_panel_bias_valid(int value) {return value >= SHENG_PANEL_BIAS_OFF && value <= SHENG_PANEL_BIAS_SCREEN_OFF;}
+static inline int sheng_panel_bias_cut(int control, int system_sleep)
+{
+    return control == SHENG_PANEL_BIAS_SCREEN_OFF || (control == SHENG_PANEL_BIAS_SLEEP && system_sleep);
+}
+
+// ---- power / init state separation ----
+// Rails on (AVDD/AVEE high) and NT36532E init completion are tracked independently so a failed cold init sequence
+// leaves the panel uninitialized (never mistaken for Ready) while still letting a subsequent sleep cut the rails.
+enum ShengPanelPowerState {
+    ShengPanelStateReady = 0,       // rails on and panel initialized (boot state or after full init sequence)
+    ShengPanelStateOff = 1,         // reset asserted and AVDD/AVEE rails cut
+    ShengPanelStateUninited = 2,    // rails on, but cold init sequence has not completed cleanly
+};
+static inline int sheng_panel_state_rails_on(int state) {return state != ShengPanelStateOff;}
+static inline int sheng_panel_state_needs_init(int state) {return state != ShengPanelStateReady;}
+static inline int sheng_panel_state_after_off(int state) {(void)state; return ShengPanelStateOff;}
+static inline int sheng_panel_state_after_on(int init_rc) {return init_rc == 0 ? ShengPanelStateReady : ShengPanelStateUninited;}
+
+// ---- pins ----
+#define SHENG_PANEL_AVDD_GPIO 30u
+#define SHENG_PANEL_AVEE_GPIO 31u
+#define SHENG_PANEL_RESET_GPIO 133u
+// TLMM config: function in bits 5:2 (0: GPIO), output enable bit 9; IO bit 1 drives the level. A pin the boot loader did not make a GPIO
+// output is not this code's to drive.
+static inline int sheng_panel_pin_is_output(uint32_t cfg) {return ((cfg >> 2) & 0xfu) == 0 && (cfg & (1u << 9));}
+
+enum {ShengPanelAvdd = 1, ShengPanelAvee = 2, ShengPanelReset = 3, ShengPanelDelayUs = 4};
+typedef struct {uint8_t what, level; uint32_t us;} ShengPanelStep;   // level: the pin's physical level
+
+// The rails and the reset in order: on as nt36532e_prepare (regulators, then nt36532e_reset), off as nt36532e_unprepare (reset asserted,
+// then the regulators, AVEE before AVDD). Returns the step count, 0 when capacity is short.
+static inline unsigned sheng_panel_power_plan(int on, ShengPanelStep *s, unsigned capacity)
+{
+    static const ShengPanelStep up[12] = {
+        {ShengPanelAvdd, 1, 0}, {ShengPanelDelayUs, 0, 1000}, {ShengPanelAvee, 1, 0}, {ShengPanelDelayUs, 0, 1000},
+        {ShengPanelReset, 0, 0}, {ShengPanelDelayUs, 0, 10000}, {ShengPanelReset, 1, 0}, {ShengPanelDelayUs, 0, 3000},
+        {ShengPanelReset, 0, 0}, {ShengPanelDelayUs, 0, 3000}, {ShengPanelReset, 1, 0}, {ShengPanelDelayUs, 0, 15000}};
+    static const ShengPanelStep down[5] = {
+        {ShengPanelReset, 0, 0}, {ShengPanelDelayUs, 0, 1000}, {ShengPanelAvee, 0, 0}, {ShengPanelDelayUs, 0, 1000},
+        {ShengPanelAvdd, 0, 0}};
+    const ShengPanelStep *src = on ? up : down;
+    const unsigned n = on ? 12u : 5u;
+    if (capacity < n) return 0;
+    for (unsigned i = 0; i < n; ++i) s[i] = src[i];
+    return n;
+}
+
+// ---- MIPI DSI packets in the MSM command DMA format ----
+#ifndef SHENG_MIPI_DSI_DCS_SHORT_WRITE
+#define SHENG_MIPI_DSI_DCS_SHORT_WRITE 0x05u
+#endif
+#ifndef SHENG_MIPI_DSI_DCS_SHORT_WRITE_PARAM
+#define SHENG_MIPI_DSI_DCS_SHORT_WRITE_PARAM 0x15u
+#endif
+#define SHENG_MIPI_DSI_DCS_LONG_WRITE 0x39u
+#define SHENG_MIPI_DSI_PPS 0x0au   // MIPI_DSI_PICTURE_PARAMETER_SET
+
+// mipi_dsi_dcs_write_seq's packet type for a command of len bytes (the DCS code and its parameters).
+static inline uint8_t sheng_dsi_data_type(unsigned len)
+{
+    return len == 1 ? SHENG_MIPI_DSI_DCS_SHORT_WRITE : len == 2 ? SHENG_MIPI_DSI_DCS_SHORT_WRITE_PARAM : SHENG_MIPI_DSI_DCS_LONG_WRITE;
+}
+
+// dsi_cmd_dma_add: a 4-byte header {short: data 0, data 1 | long: length low, high}, vc << 6 | type, bit 7 last, bit 6 long; a long
+// packet's payload follows, padded with 0xff to a multiple of 4. Returns the bytes to send (the DMA length), 0 on bad arguments.
+static inline size_t sheng_dsi_pack_packet(uint8_t vc, uint8_t dt, const uint8_t *payload, uint16_t len, int last, uint8_t *out,
+                                           size_t capacity)
+{
+    const int is_long = dt == SHENG_MIPI_DSI_DCS_LONG_WRITE || dt == SHENG_MIPI_DSI_PPS;
+    if (!is_long && len > 2) return 0;
+    const size_t bytes = is_long ? ((size_t)4 + len + 3) & ~(size_t)3 : 4;
+    if (capacity < bytes) return 0;
+    out[0] = is_long ? (uint8_t)len : (len > 0 ? payload[0] : 0);
+    out[1] = is_long ? (uint8_t)(len >> 8) : (len > 1 ? payload[1] : 0);
+    out[2] = (uint8_t)((vc & 3u) << 6 | (dt & 0x3fu));
+    out[3] = (uint8_t)((last ? 0x80u : 0) | (is_long ? 0x40u : 0));
+    if (is_long) {
+        for (size_t i = 0; i < len; ++i) out[4 + i] = payload[i];
+        for (size_t i = 4 + (size_t)len; i < bytes; ++i) out[i] = 0xff;
+    }
+    return bytes;
+}
+
+// ---- sheng's NT36532E (TIANMA-sheng) ----
+typedef struct {uint8_t len; uint8_t bytes[7];} ShengPanelCmd;
+#define SHENG_NT36532E_PRE_PPS 88u
+#define SHENG_NT36532E_POST_PPS 3u
+#ifdef __APPLE__
+#define SHENG_PP_RO_CONST __attribute__((section("__DATA_CONST,__const")))
+#else
+#define SHENG_PP_RO_CONST
+#endif
+// sheng_tianma_init_sequence up to the PPS (the last one turns the panel's DSC on).
+static const ShengPanelCmd sheng_nt36532e_pre_pps[SHENG_NT36532E_PRE_PPS] SHENG_PP_RO_CONST = {
+    {2, {0xff, 0x26}}, {2, {0xfb, 0x01}}, {3, {0xcd, 0x3a, 0x46}}, {3, {0xce, 0x39, 0x46}}, {2, {0xff, 0x25}}, {2, {0xfb, 0x01}},
+    {2, {0x05, 0x00}}, {2, {0xff, 0x27}}, {2, {0xfb, 0x01}}, {2, {0xd0, 0x31}}, {2, {0xd1, 0x28}}, {2, {0xd2, 0x38}},
+    {2, {0xde, 0x43}}, {2, {0xdf, 0x02}}, {2, {0x13, 0x00}}, {2, {0x14, 0x11}}, {2, {0xff, 0x23}}, {2, {0xfb, 0x01}},
+    {2, {0x00, 0x80}}, {2, {0x01, 0x84}}, {2, {0x05, 0xf6}}, {2, {0x06, 0x02}}, {2, {0x11, 0x03}}, {2, {0x12, 0xc7}},
+    {2, {0x15, 0xae}}, {2, {0x16, 0x16}}, {2, {0x29, 0x0a}}, {2, {0x30, 0xff}}, {2, {0x31, 0xfe}}, {2, {0x32, 0xfd}},
+    {2, {0x33, 0xfb}}, {2, {0x34, 0xf8}}, {2, {0x35, 0xf5}}, {2, {0x36, 0xf3}}, {2, {0x37, 0xf2}}, {2, {0x38, 0xf2}},
+    {2, {0x39, 0xf2}}, {2, {0x3a, 0xef}}, {2, {0x3b, 0xec}}, {2, {0x3d, 0xe9}}, {2, {0x3f, 0xe5}}, {2, {0x40, 0xe5}},
+    {2, {0x41, 0xe5}}, {2, {0x2a, 0x13}}, {2, {0x45, 0xff}}, {2, {0x46, 0xf4}}, {2, {0x47, 0xe7}}, {2, {0x48, 0xda}},
+    {2, {0x49, 0xcd}}, {2, {0x4a, 0xc0}}, {2, {0x4b, 0xb3}}, {2, {0x4c, 0xb1}}, {2, {0x4d, 0xb1}}, {2, {0x4e, 0xb1}},
+    {2, {0x4f, 0x95}}, {2, {0x50, 0x79}}, {2, {0x51, 0x5c}}, {2, {0x52, 0x58}}, {2, {0x53, 0x58}}, {2, {0x54, 0x58}},
+    {2, {0x2b, 0x0e}}, {2, {0x58, 0xff}}, {2, {0x59, 0xfb}}, {2, {0x5a, 0xf7}}, {2, {0x5b, 0xf3}}, {2, {0x5c, 0xef}},
+    {2, {0x5d, 0xe3}}, {2, {0x5e, 0xd8}}, {2, {0x5f, 0xd6}}, {2, {0x60, 0xd6}}, {2, {0x61, 0xd6}}, {2, {0x62, 0xc8}},
+    {2, {0x63, 0xb7}}, {2, {0x64, 0xaa}}, {2, {0x65, 0xa8}}, {2, {0x66, 0xa8}}, {2, {0x67, 0xa8}}, {2, {0xff, 0xf0}},
+    {2, {0xfb, 0x01}}, {2, {0xfa, 0x05}}, {2, {0x76, 0x16}}, {2, {0xff, 0x10}}, {2, {0xfb, 0x01}}, {2, {0x35, 0x00}},
+    {7, {0x3b, 0x03, 0x8c, 0x1a, 0x04, 0x04, 0x00}}, {3, {0x51, 0x0f, 0xff}}, {2, {0x53, 0x24}}, {2, {0x90, 0x03}}};
+// after the PPS: 0x9d, then the frame rate controls for the 120/60 Hz modes (the AVR mode switches between them).
+static const ShengPanelCmd sheng_nt36532e_post_pps[SHENG_NT36532E_POST_PPS] = {
+    {2, {0x9d, 0x01}}, {2, {0xb2, 0x91}}, {2, {0xb3, 0x40}}};
+
+// sheng_tianma_desc.dsc with the whole picture (dsi_timing_setup: pic_width is the mode's hdisplay, both links together)
+// and first_line_bpg_offset=13 to match the bootloader's DPU 9.0 DSC encoder (DSIDSCProfileID=4) kept powered across standby.
+static inline ShengDscInput sheng_nt36532e_dsc_input(void)
+{
+    const ShengDscInput in = {1, 1, 8, 1, 13, 8u << 4, 3048, 2032, 762, 16};
+    return in;
+}
+
+static inline int sheng_nt36532e_pps(uint8_t out[128])
+{
+    const ShengDscInput in = sheng_nt36532e_dsc_input();
+    return sheng_dsc_pps(&in, out);
+}
+
+static inline int sheng_nt36532e_dsc_regs(uint8_t reg91[17], uint8_t reg92[3])
+{
+    const ShengDscInput in = sheng_nt36532e_dsc_input();
+    return sheng_dsc_nt36532e_regs(&in, reg91, reg92);
+}
+
+// Abortable variants for ShengDisplayStandby cancellation boundaries (return SHENG_PANEL_ERR_ABORTED,
+// disjoint from negative packet-index failures -1..-94 and setup errors -1..-3, when aborted() triggers).
+#define SHENG_PANEL_ERR_ABORTED (-1000)
+int sheng_panel_power_off_abortable(int (*aborted)(void *ctx), void *ctx);
+int sheng_panel_power_on_abortable(int (*send)(void *ctx, const uint8_t *packet, uint32_t bytes),
+                                   int (*aborted)(void *ctx), void *ctx);
+
+#ifdef __cplusplus
+}
+#endif
+#endif

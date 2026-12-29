@@ -1,1 +1,81 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJDaGVjayBwcm9kdWN0aW9uIEdJQyBkaXNwYXRjaCBhbmQgc2hhcmVkIEdDQyB2b3RpbmcgdXNlZCBieSBCbHVldG9vdGguIiIiCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgYXJncGFyc2UsaGFzaGxpYixqc29uLHN1YnByb2Nlc3MKcm9vdD1QYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpwYXJzZXI9YXJncGFyc2UuQXJndW1lbnRQYXJzZXIoZGVzY3JpcHRpb249X19kb2NfXykKcGFyc2VyLmFkZF9hcmd1bWVudCgnLS10cmVlJyx0eXBlPVBhdGgsZGVmYXVsdD1QYXRoLmN3ZCgpLGhlbHA9J3Jlc29sdmVkIFVuaVhOVSB0cmVlIHdpdGggc2VsZWN0ZWQgZHJpdmVycyBhbmQga2l0cycpCnRyZWU9cGFyc2VyLnBhcnNlX2FyZ3MoKS50cmVlLnJlc29sdmUoKQpjcHU9dHJlZS8nZHJpdmVycy9Bcm1DcHUvQXJtQ3B1LmNwcCc7c29jPXRyZWUvJ2tpdHMvU204NTUwUGxhdGZvcm0nCnM9Y3B1LnJlYWRfdGV4dCgpO2E9c1tzLmluZGV4KCcjZGVmaW5lIEFSTUNQVV9TUElfU0xPVFMnKTpzLmluZGV4KCdJT1NlcnZpY2UgKkFybUNwdTo6cHJvYmUnKV0KYj1zW3MuaW5kZXgoJ3N0YXRpYyBJT1JldHVybiBzcGlBdHRhY2hVbmxvY2tlZCcpOnMuaW5kZXgoJ2V4dGVybiAiQyIgdWludDY0X3QgYXJtY3B1X3NwaV9jb3VudCcpXQpnY2M9KHNvYy8nU204NTUwR2NjLmMnKS5yZWFkX3RleHQoKS5yZXBsYWNlKCcjaW5jbHVkZSA8SU9LaXQvSU9Mb2Nrcy5oPicsJycpCmJvZHk9YStiK2djYwpib2R5PWJvZHkucmVwbGFjZSgnX19hc21fXyB2b2xhdGlsZSAoImRzYiBzeSIgOjo6ICJtZW1vcnkiKTsnLCdfX2F0b21pY190aHJlYWRfZmVuY2UoX19BVE9NSUNfU0VRX0NTVCk7JykKYm9keT1ib2R5LnJlcGxhY2UoJ19fYXNtX18gdm9sYXRpbGUoImRzYiBzeSIgOjo6ICJtZW1vcnkiKTsnLCdfX2F0b21pY190aHJlYWRfZmVuY2UoX19BVE9NSUNfU0VRX0NTVCk7JykKcHJlZml4PXInJycKI2luY2x1ZGUgPGNhc3NlcnQ+CiNpbmNsdWRlIDxjc3RkZGVmPgojaW5jbHVkZSA8Y3N0ZGludD4KI2luY2x1ZGUgPG11dGV4PgojaW5jbHVkZSA8dGhyZWFkPgojaW5jbHVkZSA8Y3N0ZGlvPgp1c2luZyBJT0xvY2s9c3RkOjptdXRleDsKc3RhdGljIElPTG9jayAqSU9Mb2NrQWxsb2MoKXtyZXR1cm4gbmV3IElPTG9jazt9CnN0YXRpYyB2b2lkIElPTG9ja0ZyZWUoSU9Mb2NrICpsKXtkZWxldGUgbDt9CnN0YXRpYyB2b2lkIElPTG9ja0xvY2soSU9Mb2NrICpsKXtsLT5sb2NrKCk7fQpzdGF0aWMgdm9pZCBJT0xvY2tVbmxvY2soSU9Mb2NrICpsKXtsLT51bmxvY2soKTt9CnVzaW5nIElPUmV0dXJuPWludDsKZW51bSB7a0lPUmV0dXJuU3VjY2VzcyxrSU9SZXR1cm5Ob3RSZWFkeSxrSU9SZXR1cm5CYWRBcmd1bWVudCxrSU9SZXR1cm5FeGNsdXNpdmVBY2Nlc3Msa0lPUmV0dXJuTm9SZXNvdXJjZXMsa0lPUmV0dXJuVGltZW91dCxrSU9SZXR1cm5Ob3RGb3VuZH07CnN0YXRpYyB1aW50MzJfdCBtZW1vcnlbMHgxMDAwMC80XTsKc3RhdGljIHVpbnRwdHJfdCBnRGlzdD1yZWludGVycHJldF9jYXN0PHVpbnRwdHJfdD4obWVtb3J5KTsKc3RhdGljIHVuc2lnbmVkIGFybWNwdV9naWNfcmVhZHk9MTsKc3RhdGljIHVpbnQzMl90IHJlYWQzMih1aW50cHRyX3QgYmFzZSx1bnNpZ25lZCBvZmZzZXQpe2Fzc2VydChiYXNlPT1nRGlzdCAmJiBvZmZzZXQ8c2l6ZW9mKG1lbW9yeSkpO3JldHVybiBtZW1vcnlbb2Zmc2V0LzRdO30Kc3RhdGljIHZvaWQgd3JpdGUzMih1aW50cHRyX3QgYmFzZSx1bnNpZ25lZCBvZmZzZXQsdWludDMyX3QgdmFsdWUpewogYXNzZXJ0KGJhc2U9PWdEaXN0ICYmIG9mZnNldDxzaXplb2YobWVtb3J5KSk7CiBpZihvZmZzZXQ+PTB4MTAwICYmIG9mZnNldDwweDE4MCltZW1vcnlbb2Zmc2V0LzRdfD12YWx1ZTsKIGVsc2UgaWYob2Zmc2V0Pj0weDE4MCAmJiBvZmZzZXQ8MHgyMDApbWVtb3J5WyhvZmZzZXQtMHg4MCkvNF0mPX52YWx1ZTsKIGVsc2UgbWVtb3J5W29mZnNldC80XT12YWx1ZTsKfQpzdGF0aWMgYm9vbCB3YWl0Q2xlYXIodWludHB0cl90IGJhc2UsdW5zaWduZWQgcmVnLHVpbnQzMl90IGJpdHMpe3JldHVybiAhKHJlYWQzMihiYXNlLHJlZykmYml0cyk7fQonJycKdGVzdHM9cicnJwpzdGF0aWMgdm9pZCBjb3VudCh2b2lkICpwKXsrKypzdGF0aWNfY2FzdDx1bnNpZ25lZCAqPihwKTt9CmludCBtYWluKCl7CiBtZW1vcnlbMV09MzE7dW5zaWduZWQgYT0wLGI9MCxjPTAsZD0wO3VpbnQzMl90IGZsYWdzPTA7dWludDY0X3Qgcm91dGVyPTA7CiBhc3NlcnQoIWFybWNwdV9zcGlfYXR0YWNoKDQ5MyxmYWxzZSxjb3VudCwmYSwmZmxhZ3MsJnJvdXRlcikpO2Fzc2VydCgoZmxhZ3MmMyk9PTMpOwogYXNzZXJ0KCFhcm1jcHVfc3BpX3NoYXJlKDI0MCxjb3VudCwmYikpO2Fzc2VydCghYXJtY3B1X3NwaV9zaGFyZSgyNDAsY291bnQsJmMpKTsKIHVuc2lnbmVkIHVzZWQ9Z1NwaVVzZWQ7YXNzZXJ0KCFhcm1jcHVfc3BpX3NoYXJlKDI0MCxjb3VudCwmYykgJiYgZ1NwaVVzZWQ9PXVzZWQpOwogYXNzZXJ0KHNwaURpc3BhdGNoKDI0MCkgJiYgYj09MSAmJiBjPT0xICYmICFhKTsKIGFzc2VydChzcGlEaXNwYXRjaCg0OTMpICYmIGE9PTEpO2Fzc2VydCghc3BpRGlzcGF0Y2goNDk5KSk7CiBhc3NlcnQoYXJtY3B1X3NwaV9hdHRhY2goMjQwLGZhbHNlLGNvdW50LCZkLG51bGxwdHIsbnVsbHB0cik9PWtJT1JldHVybkV4Y2x1c2l2ZUFjY2Vzcyk7CiBhc3NlcnQoIWFybWNwdV9zcGlfYXR0YWNoKDUwMCx0cnVlLGNvdW50LCZkLG51bGxwdHIsbnVsbHB0cikpOwogYXNzZXJ0KGFybWNwdV9zcGlfc2hhcmUoNTAwLGNvdW50LCZhKT09a0lPUmV0dXJuQmFkQXJndW1lbnQpOwogYXNzZXJ0KCFhcm1jcHVfc3BpX21hc2soNDkzLHRydWUpKTthc3NlcnQoIShtZW1vcnlbKDB4MTAwKyg0OTMvMzIpKjQpLzRdJigxdTw8KDQ5MyUzMikpKSk7CiBhc3NlcnQoIWFybWNwdV9zcGlfbWFzayg0OTMsZmFsc2UpKTthc3NlcnQobWVtb3J5WygweDEwMCsoNDkzLzMyKSo0KS80XSYoMXU8PCg0OTMlMzIpKSk7CiBhc3NlcnQoYXJtY3B1X3NwaV9tYXNrKDUwMSx0cnVlKT09a0lPUmV0dXJuTm90Rm91bmQpOwogc3RkOjp0aHJlYWQgZmlyc3QoWyZde2Fzc2VydCghYXJtY3B1X3NwaV9hdHRhY2goNDk2LGZhbHNlLGNvdW50LCZhLG51bGxwdHIsbnVsbHB0cikpO30pOwogc3RkOjp0aHJlYWQgc2Vjb25kKFsmXXthc3NlcnQoIWFybWNwdV9zcGlfYXR0YWNoKDQ5NyxmYWxzZSxjb3VudCwmZCxudWxscHRyLG51bGxwdHIpKTt9KTsKIGZpcnN0LmpvaW4oKTtzZWNvbmQuam9pbigpO2Fzc2VydChnU3BpVXNlZD09dXNlZCszKTsKIHVpbnQzMl90IHZvdGVzPTB4Zjthc3NlcnQoc204NTUwX2dlbmlfdWFydDE0X3ZvdGUoJnZvdGVzLGZhbHNlKSAmJiB2b3Rlcz09MHhmKTsKIHZvdGVzPTA7YXNzZXJ0KHNtODU1MF9nZW5pX3VhcnQxNF92b3RlKCZ2b3Rlcyx0cnVlKSAmJiB2b3Rlcz09MHg0MGYpOwogYXNzZXJ0KHNtODU1MF9nZW5pX3VhcnQxNF92b3RlKCZ2b3RlcyxmYWxzZSkgJiYgIXZvdGVzKTsKIGFzc2VydChzbTg1NTBfZ2VuaV91YXJ0MTRfdm90ZSgmdm90ZXMsdHJ1ZSkpO2Fzc2VydChzbTg1NTBfZ2NjX3VwZGF0ZTMyKCZ2b3RlcywwLDB4MWYpKTsKIGFzc2VydChzbTg1NTBfZ2VuaV91YXJ0MTRfdm90ZSgmdm90ZXMsZmFsc2UpICYmIHZvdGVzPT0weDFmKTsKIGFzc2VydChzbTg1NTBfZ2VuaV91YXJ0MTRfdm90ZSgmdm90ZXMsdHJ1ZSkpO2Fzc2VydChzbTg1NTBfZ2NjX3VwZGF0ZTMyKCZ2b3RlcywweDEwLDF1PDwxNykpOwogYXNzZXJ0KHNtODU1MF9nZW5pX3VhcnQxNF92b3RlKCZ2b3RlcyxmYWxzZSkgJiYgdm90ZXM9PTB4MjAwMGYpOwogYXNzZXJ0KHNtODU1MF9nY2NfdXBkYXRlMzIoJnZvdGVzLDF1PDwxNywwKSk7YXNzZXJ0KHNtODU1MF9nZW5pX3VhcnQxNF92b3RlKCZ2b3RlcyxmYWxzZSkgJiYgIXZvdGVzKTsKIHVhcnQxNF9jbGFpbWVkPWZhbHNlO3ZvdGVzPTB4Zjthc3NlcnQoc204NTUwX2dlbmlfdWFydDE0X3ZvdGUoJnZvdGVzLHRydWUpKTsKIGFzc2VydChzbTg1NTBfZ2VuaV91YXJ0MTRfdm90ZSgmdm90ZXMsZmFsc2UpICYmIHZvdGVzPT0weGYpOwogYXNzZXJ0KHNtODU1MF9hcHBzX3NtbXVfbG9jaygpKTtzbTg1NTBfYXBwc19zbW11X3VubG9jaygpOwogZGVsZXRlIGdTcGlSZWdpc3RyYXRpb25Mb2NrO2RlbGV0ZSBnY2NfbG9jaztkZWxldGUgc21tdV9sb2NrOwogcHV0cygiUEFTUzogc2hhcmVkIGxldmVsIElSUSBkaXNwYXRjaCwgZXhjbHVzaXZlL2VkZ2UgY2hlY2tzLCBHSUMgbWFza2luZywgY29uY3VycmVudCByZWdpc3RyYXRpb24gYW5kIFVBUlQvYXVkaW8gY2xvY2sgdm90ZSBsaWZldGltZSIpOwp9CicnJwpvdXQ9cm9vdC8nZHJpdmVycy9RY2FCbHVldG9vdGgvb3V0L3NoYXJlZC10ZXN0JztvdXQubWtkaXIocGFyZW50cz1UcnVlLGV4aXN0X29rPVRydWUpOyhvdXQvJ3NoYXJlZC5jcHAnKS53cml0ZV90ZXh0KHByZWZpeCtib2R5K3Rlc3RzKQpzdWJwcm9jZXNzLnJ1bihbJ2NsYW5nKysnLCctc3RkPWMrKzE3JywnLU8xJywnLWcnLCctV2FsbCcsJy1XZXh0cmEnLCctV2Vycm9yJywnLWZzYW5pdGl6ZT1hZGRyZXNzLHVuZGVmaW5lZCcsJy1JJytzdHIoc29jKSxzdHIob3V0LydzaGFyZWQuY3BwJyksJy1vJyxzdHIob3V0LydzaGFyZWQnKV0sY2hlY2s9VHJ1ZSkKcj1zdWJwcm9jZXNzLnJ1bihbb3V0LydzaGFyZWQnXSx0ZXh0PVRydWUsY2FwdHVyZV9vdXRwdXQ9VHJ1ZSk7KG91dC8nb3V0cHV0LnR4dCcpLndyaXRlX3RleHQoci5zdGRvdXQrci5zdGRlcnIpCmlmIHIucmV0dXJuY29kZTpyYWlzZSBTeXN0ZW1FeGl0KHIuc3Rkb3V0K3Iuc3RkZXJyKQoob3V0LydyZXBvcnQuanNvbicpLndyaXRlX3RleHQoanNvbi5kdW1wcyhkaWN0KHBhc3NlZD1UcnVlLHJlZ2lzdGVyc19zaW11bGF0ZWQ9VHJ1ZSxoYXJkd2FyZV92ZXJpZmllZD1GYWxzZSwKICAgIGlucHV0cz17c3RyKGNwdSk6aGFzaGxpYi5zaGEyNTYoKGErYikuZW5jb2RlKCkpLmhleGRpZ2VzdCgpLHN0cihzb2MvJ1NtODU1MEdjYy5jJyk6aGFzaGxpYi5zaGEyNTYoZ2NjLmVuY29kZSgpKS5oZXhkaWdlc3QoKX0sb3V0cHV0PXIuc3Rkb3V0KSxpbmRlbnQ9MikrJ1xuJykKcHJpbnQoci5zdGRvdXQsZW5kPScnKQo=
+#!/usr/bin/env python3
+"""Check production GIC dispatch and shared GCC voting used by Bluetooth."""
+from pathlib import Path
+import argparse,hashlib,json,subprocess
+root=Path(__file__).resolve().parents[1]
+parser=argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--tree',type=Path,default=Path.cwd(),help='resolved UniXNU tree with selected drivers and kits')
+tree=parser.parse_args().tree.resolve()
+cpu=tree/'drivers/ArmCpu/ArmCpu.cpp';soc=tree/'kits/Sm8550Platform'
+s=cpu.read_text();a=s[s.index('#define ARMCPU_SPI_SLOTS'):s.index('IOService *ArmCpu::probe')]
+b=s[s.index('static IOReturn spiAttachUnlocked'):s.index('extern "C" uint64_t armcpu_spi_count')]
+gcc=(soc/'Sm8550Gcc.c').read_text().replace('#include <IOKit/IOLocks.h>','')
+body=a+b+gcc
+body=body.replace('__asm__ volatile ("dsb sy" ::: "memory");','__atomic_thread_fence(__ATOMIC_SEQ_CST);')
+body=body.replace('__asm__ volatile("dsb sy" ::: "memory");','__atomic_thread_fence(__ATOMIC_SEQ_CST);')
+prefix=r'''
+#include <cassert>
+#include <cstddef>
+#include <cstdint>
+#include <mutex>
+#include <thread>
+#include <cstdio>
+using IOLock=std::mutex;
+static IOLock *IOLockAlloc(){return new IOLock;}
+static void IOLockFree(IOLock *l){delete l;}
+static void IOLockLock(IOLock *l){l->lock();}
+static void IOLockUnlock(IOLock *l){l->unlock();}
+using IOReturn=int;
+enum {kIOReturnSuccess,kIOReturnNotReady,kIOReturnBadArgument,kIOReturnExclusiveAccess,kIOReturnNoResources,kIOReturnTimeout,kIOReturnNotFound};
+static uint32_t memory[0x10000/4];
+static uintptr_t gDist=reinterpret_cast<uintptr_t>(memory);
+static unsigned armcpu_gic_ready=1;
+static uint32_t read32(uintptr_t base,unsigned offset){assert(base==gDist && offset<sizeof(memory));return memory[offset/4];}
+static void write32(uintptr_t base,unsigned offset,uint32_t value){
+ assert(base==gDist && offset<sizeof(memory));
+ if(offset>=0x100 && offset<0x180)memory[offset/4]|=value;
+ else if(offset>=0x180 && offset<0x200)memory[(offset-0x80)/4]&=~value;
+ else memory[offset/4]=value;
+}
+static bool waitClear(uintptr_t base,unsigned reg,uint32_t bits){return !(read32(base,reg)&bits);}
+'''
+tests=r'''
+static void count(void *p){++*static_cast<unsigned *>(p);}
+int main(){
+ memory[1]=31;unsigned a=0,b=0,c=0,d=0;uint32_t flags=0;uint64_t router=0;
+ assert(!armcpu_spi_attach(493,false,count,&a,&flags,&router));assert((flags&3)==3);
+ assert(!armcpu_spi_share(240,count,&b));assert(!armcpu_spi_share(240,count,&c));
+ unsigned used=gSpiUsed;assert(!armcpu_spi_share(240,count,&c) && gSpiUsed==used);
+ assert(spiDispatch(240) && b==1 && c==1 && !a);
+ assert(spiDispatch(493) && a==1);assert(!spiDispatch(499));
+ assert(armcpu_spi_attach(240,false,count,&d,nullptr,nullptr)==kIOReturnExclusiveAccess);
+ assert(!armcpu_spi_attach(500,true,count,&d,nullptr,nullptr));
+ assert(armcpu_spi_share(500,count,&a)==kIOReturnBadArgument);
+ assert(!armcpu_spi_mask(493,true));assert(!(memory[(0x100+(493/32)*4)/4]&(1u<<(493%32))));
+ assert(!armcpu_spi_mask(493,false));assert(memory[(0x100+(493/32)*4)/4]&(1u<<(493%32)));
+ assert(armcpu_spi_mask(501,true)==kIOReturnNotFound);
+ std::thread first([&]{assert(!armcpu_spi_attach(496,false,count,&a,nullptr,nullptr));});
+ std::thread second([&]{assert(!armcpu_spi_attach(497,false,count,&d,nullptr,nullptr));});
+ first.join();second.join();assert(gSpiUsed==used+3);
+ uint32_t votes=0xf;assert(sm8550_geni_uart14_vote(&votes,false) && votes==0xf);
+ votes=0;assert(sm8550_geni_uart14_vote(&votes,true) && votes==0x40f);
+ assert(sm8550_geni_uart14_vote(&votes,false) && !votes);
+ assert(sm8550_geni_uart14_vote(&votes,true));assert(sm8550_gcc_update32(&votes,0,0x1f));
+ assert(sm8550_geni_uart14_vote(&votes,false) && votes==0x1f);
+ assert(sm8550_geni_uart14_vote(&votes,true));assert(sm8550_gcc_update32(&votes,0x10,1u<<17));
+ assert(sm8550_geni_uart14_vote(&votes,false) && votes==0x2000f);
+ assert(sm8550_gcc_update32(&votes,1u<<17,0));assert(sm8550_geni_uart14_vote(&votes,false) && !votes);
+ uart14_claimed=false;votes=0xf;assert(sm8550_geni_uart14_vote(&votes,true));
+ assert(sm8550_geni_uart14_vote(&votes,false) && votes==0xf);
+ assert(sm8550_apps_smmu_lock());sm8550_apps_smmu_unlock();
+ delete gSpiRegistrationLock;delete gcc_lock;delete smmu_lock;
+ puts("PASS: shared level IRQ dispatch, exclusive/edge checks, GIC masking, concurrent registration and UART/audio clock vote lifetime");
+}
+'''
+out=root/'drivers/QcaBluetooth/out/shared-test';out.mkdir(parents=True,exist_ok=True);(out/'shared.cpp').write_text(prefix+body+tests)
+subprocess.run(['clang++','-std=c++17','-O1','-g','-Wall','-Wextra','-Werror','-fsanitize=address,undefined','-I'+str(soc),str(out/'shared.cpp'),'-o',str(out/'shared')],check=True)
+r=subprocess.run([out/'shared'],text=True,capture_output=True);(out/'output.txt').write_text(r.stdout+r.stderr)
+if r.returncode:raise SystemExit(r.stdout+r.stderr)
+(out/'report.json').write_text(json.dumps(dict(passed=True,registers_simulated=True,hardware_verified=False,
+    inputs={str(cpu):hashlib.sha256((a+b).encode()).hexdigest(),str(soc/'Sm8550Gcc.c'):hashlib.sha256(gcc.encode()).hexdigest()},output=r.stdout),indent=2)+'\n')
+print(r.stdout,end='')

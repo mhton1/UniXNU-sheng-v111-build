@@ -1,1 +1,36 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJWZXJpZnkgdGhlIG9yaWdpbmFsIHB1YmxpYyBwb3dlciByZXF1ZXN0J3MgZ2VudWluZSB1bnN1cHBvcnRlZCByZXN1bHQuIiIiCmltcG9ydCBoYXNobGliCmltcG9ydCBqc29uCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgc3RydWN0ClJPT1Q9UGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV07T1VUPVJPT1QvJ2J1aWxkL2ZyYW1lYnVmZmVyLXBvd2VyLWRpYWdub3N0aWMnCmRlZiByZXF1aXJlKHYscyk6CiAgICBpZiBub3QgdjpyYWlzZSBTeXN0ZW1FeGl0KHMpCmRlZiBzaGEocCk6cmV0dXJuIGhhc2hsaWIuc2hhMjU2KHAucmVhZF9ieXRlcygpKS5oZXhkaWdlc3QoKQpidWlsZD1qc29uLmxvYWRzKChPVVQvJ2J1aWxkLXJlcG9ydC5qc29uJykucmVhZF90ZXh0KCkpO2RhdGE9anNvbi5sb2FkcygoT1VULydkYXRhLXJlcG9ydC5qc29uJykucmVhZF90ZXh0KCkpCnBhdGg9Uk9PVC8nYnVpbGQvZGFyd2luYm9vdC1vd25lci1odmYtbGVnYWN5LWRpc3BsYXktc3RhcnQtc2NhbGUtcG93ZXIvZ2RiLXN0b3AuanNvbic7ZD1qc29uLmxvYWRzKHBhdGgucmVhZF90ZXh0KCkpCnJlcXVpcmUoc2hhKFJPT1QvJ2tpdHMvc2hlbmcvRnJhbWVidWZmZXJQb3dlckRpYWdub3N0aWMuY3BwJyk9PWJ1aWxkWydzb3VyY2Vfc2hhMjU2J10gYW5kCiAgICAgICAgc2hhKE9VVC8nYWlyLW5hdGl2ZScpPT1idWlsZFsncHJvY2Vzc19zaGEyNTYnXT09ZGF0YVsncHJvY2Vzc19zaGEyNTYnXSBhbmQKICAgICAgICBzaGEoT1VULyd0ZXN0LWlucHV0cy5qc29uJyk9PWJ1aWxkWydtYW5pZmVzdF9zaGEyNTYnXT09ZGF0YVsnbWFuaWZlc3Rfc2hhMjU2J10sICdFeGFjdCBvd24gc291cmNlLCBzaWduZWQgcHJvY2VzcyBhbmQgbWFuaWZlc3QnKQpyZXF1aXJlKHNoYShPVVQvJ2NvbXBpbGVyLWRhdGEtMzIuY2RyJyk9PWRhdGFbJ3NoYTI1NiddPT1kWydzY3JhdGNoX2RhdGEnXVsnYWN0dWFsX3NlZWRfc2hhMjU2J10gYW5kCiAgICAgICAgc2hhKE9VVC8nb2ZmbGluZS10cnVzdC5idW5kbGUnKT09YnVpbGRbJ3RydXN0X2J1bmRsZV9zaGEyNTYnXT09ZFsndHJ1c3RfY2FjaGVfYnVuZGxlX3NoYTI1NiddLCAnQWN0dWFsIERhdGEvdHJ1c3QgaWRlbnRpdHknKQpkZWYgbW9kdWxlcyhyYXcpOgogICAgbj1zdHJ1Y3QudW5wYWNrX2Zyb20oJzxJJyxyYXcpWzBdO3N0YXJ0cz1zdHJ1Y3QudW5wYWNrX2Zyb20oJzwnKydJJypuLHJhdyw0KQogICAgcmV0dXJuIFtyYXdbYTpiXSBmb3IgYSxiIGluIHppcChzdGFydHMsKCpzdGFydHNbMTpdLGxlbihyYXcpKSldCnJlcXVpcmUobW9kdWxlcygoT1VULydvZmZsaW5lLXRydXN0LmJ1bmRsZScpLnJlYWRfYnl0ZXMoKSlbMTpdPT1tb2R1bGVzKAogICAgICAgIChST09ULydidWlsZC9vcmlnaW5hbC1zdGF0aWMtc3lzdGVtLXRydXN0L29yaWdpbmFsLXN0YXRpYy1zeXN0ZW0uYnVuZGxlJykucmVhZF9ieXRlcygpKSwgJ0JvdGggb3JpZ2luYWwgdHJ1c3QgbW9kdWxlcyB1bmNoYW5nZWQnKQpyZXF1aXJlKG5vdCBkWydib3VuZGVkX3RpbWVvdXRfaW50ZXJydXB0ZWQnXSBhbmQgZFsnc3RvcF9zeW1ib2wnXT09J19leGNlcHRpb25fdHJpYWdlJyBhbmQKICAgICAgICBkWydhY3R1YWxfcHJvY2VzcyddWyduYW1lJ109PSdhaXItbmF0aXZlJyBhbmQgZFsnYWN0dWFsX3Byb2Nlc3MnXVsncGlkJ109PTEsICdBY3R1YWwgb3duIGRpYWdub3N0aWMgYm91bmRhcnknKQp1PWRbJ2VudHJ5X3VzZXJfc3RhdGVfY2FuZGlkYXRlcyddWzBdO3ZhbHVlcz1zdHJ1Y3QudW5wYWNrKCc8MTZRJyxieXRlcy5mcm9taGV4KHVbJ3JlZ2lzdGVyX21lbW9yeSddWycxMzo4MCddWydieXRlcyddKSkKcmVxdWlyZShpbnQodVsnY3BzciddLDE2KSYzMT09MCBhbmQgdVsnaW5zdHJ1Y3Rpb25fYnl0ZXMnXS5zdGFydHN3aXRoKCcwMDAwMjBkNCcpIGFuZAogICAgICAgIHZhbHVlc1s6N109PSgweDQ2NDI1MDU3LDEsNDA5Niw0MDk2LDEsMSwwKSBhbmQgdmFsdWVzWzddIGFuZAogICAgICAgIHZhbHVlc1s4OjEyXT09KDB4ZTAwMDAyYzcsMSwzLDApIGFuZCB2YWx1ZXNbMTJdPj0yNDAwMDAwMCBhbmQgdmFsdWVzWzEzOl09PSgwLDAsMCksCiAgICAgICAgJ1JlYWwgb3JpZ2luYWwgZGlzcGxheSBsb29rdXAgc3VjY2VlZHMgYnV0IHB1YmxpYyBPbiByZXF1ZXN0IHJldHVybnMgdW5zdXBwb3J0ZWQsIGZvbGxvd2VkIGJ5IGFjdHVhbCBvbmUtc2Vjb25kIHdhaXQnKQpyZXF1aXJlKGRbJ25hdGl2ZV80a19tbXVfb2JzZXJ2ZWQnXSBhbmQgZFsnb3JpZ2luYWxfYW1maV90YWJsZV9vd25lcl9vYnNlcnZlZCddIGFuZAogICAgICAgIGRbJ293bmVyX3Jvb3RfYmluZGluZ19hdWRpdCddWydib290X3Jvb3RfYWNjZXB0ZWQnXSBhbmQgbm90IGRbJ25hdGl2ZV9sZWdhY3lfZGlzcGxheSddWydndWFyZF9zbG90J10gYW5kCiAgICAgICAgZFsnYWN0dWFsX3NpZ25hdHVyZV9mYWlsdXJlcyddPT1kaWN0KF9jc192YWxpZGF0ZV9wYWdlX2JhZF9oYXNoPTAsX2NzX3ZhbGlkYXRlX3BhZ2Vfbm9faGFzaD0wKSwgJ09yaWdpbmFsIEFNRkkvcm9vdC9uYXRpdmUgNEsgaW50YWN0JykKKE9VVC8nY2hlY2twb2ludC5qc29uJykud3JpdGVfdGV4dChqc29uLmR1bXBzKGRpY3QocmVwb3J0X3NoYTI1Nj1zaGEocGF0aCkscmVxdWVzdGVkX3Jhd19zdGF0ZT0xLAogICAgb3JpZ2luYWxfYXBpX3N0YXR1cz0nMHhlMDAwMDJjNycscG93ZXJfdHJhbnNpdGlvbl9jb21wbGV0ZWQ9RmFsc2UscHJpdmF0ZV9zdGF0ZV9tb2RpZmllZD1GYWxzZSwKICAgIG9yaWdpbmFsX2Rlc2t0b3A9RmFsc2UsaGFyZHdhcmVfdGVzdGVkPUZhbHNlKSxpbmRlbnQ9MikrJ1xuJykKcHJpbnQoJ1BBU1M6IG9yaWdpbmFsIHB1YmxpYyBPbiByZXF1ZXN0IGdlbnVpbmVseSByZXR1cm5zIFVuc3VwcG9ydGVkOyBubyBwb3dlciB0cmFuc2l0aW9uIGlzIGNsYWltZWQnKQo=
+#!/usr/bin/env python3
+"""Verify the original public power request's genuine unsupported result."""
+import hashlib
+import json
+from pathlib import Path
+import struct
+ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'build/framebuffer-power-diagnostic'
+def require(v,s):
+    if not v:raise SystemExit(s)
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+build=json.loads((OUT/'build-report.json').read_text());data=json.loads((OUT/'data-report.json').read_text())
+path=ROOT/'build/darwinboot-owner-hvf-legacy-display-start-scale-power/gdb-stop.json';d=json.loads(path.read_text())
+require(sha(ROOT/'kits/sheng/FramebufferPowerDiagnostic.cpp')==build['source_sha256'] and
+        sha(OUT/'air-native')==build['process_sha256']==data['process_sha256'] and
+        sha(OUT/'test-inputs.json')==build['manifest_sha256']==data['manifest_sha256'], 'Exact own source, signed process and manifest')
+require(sha(OUT/'compiler-data-32.cdr')==data['sha256']==d['scratch_data']['actual_seed_sha256'] and
+        sha(OUT/'offline-trust.bundle')==build['trust_bundle_sha256']==d['trust_cache_bundle_sha256'], 'Actual Data/trust identity')
+def modules(raw):
+    n=struct.unpack_from('<I',raw)[0];starts=struct.unpack_from('<'+'I'*n,raw,4)
+    return [raw[a:b] for a,b in zip(starts,(*starts[1:],len(raw)))]
+require(modules((OUT/'offline-trust.bundle').read_bytes())[1:]==modules(
+        (ROOT/'build/original-static-system-trust/original-static-system.bundle').read_bytes()), 'Both original trust modules unchanged')
+require(not d['bounded_timeout_interrupted'] and d['stop_symbol']=='_exception_triage' and
+        d['actual_process']['name']=='air-native' and d['actual_process']['pid']==1, 'Actual own diagnostic boundary')
+u=d['entry_user_state_candidates'][0];values=struct.unpack('<16Q',bytes.fromhex(u['register_memory']['13:80']['bytes']))
+require(int(u['cpsr'],16)&31==0 and u['instruction_bytes'].startswith('000020d4') and
+        values[:7]==(0x46425057,1,4096,4096,1,1,0) and values[7] and
+        values[8:12]==(0xe00002c7,1,3,0) and values[12]>=24000000 and values[13:]==(0,0,0),
+        'Real original display lookup succeeds but public On request returns unsupported, followed by actual one-second wait')
+require(d['native_4k_mmu_observed'] and d['original_amfi_table_owner_observed'] and
+        d['owner_root_binding_audit']['boot_root_accepted'] and not d['native_legacy_display']['guard_slot'] and
+        d['actual_signature_failures']==dict(_cs_validate_page_bad_hash=0,_cs_validate_page_no_hash=0), 'Original AMFI/root/native 4K intact')
+(OUT/'checkpoint.json').write_text(json.dumps(dict(report_sha256=sha(path),requested_raw_state=1,
+    original_api_status='0xe00002c7',power_transition_completed=False,private_state_modified=False,
+    original_desktop=False,hardware_tested=False),indent=2)+'\n')
+print('PASS: original public On request genuinely returns Unsupported; no power transition is claimed')

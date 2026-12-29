@@ -1,1 +1,41 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJCdWlsZCB0aGUgZGVmYXVsdC1vZmYgbmF0aXZlLVhOVSBwYWNrZXQgcGxhbm5pbmcvcmVmdXNhbCBmaXh0dXJlLiIiIgppbXBvcnQgaGFzaGxpYgppbXBvcnQganNvbgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKaW1wb3J0IHN1YnByb2Nlc3MKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdCm91dCA9IFJPT1QgLyAnYnVpbGQvYWRyZW5vLXBtNC1wcm9iZScKb3V0Lm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKcmVjb3JkID0ganNvbi5sb2FkcygoUk9PVCAvICdidWlsZC94bnUvaW9zLW9iai9ERVZFTE9QTUVOVF9BUk02NF9CQ00yODM3L2JzZC9ERVZFTE9QTUVOVC9ic2RfaW5pdC5vLmpzb24nKS5yZWFkX3RleHQoKS5zdHJpcCgpLnJzdHJpcCgnLCcpKQpvYmplY3RzID0gW10KZm9yIHNvdXJjZSBpbiAoUk9PVCAvICdraXRzL0FkcmVub1BNNC9BZHJlbm9QTTQuYycsIFJPT1QgLyAna2l0cy9zaGVuZy9BZHJlbm9QTTRQcm9iZS5jJyk6CiAgICBvYmogPSBvdXQgLyAoc291cmNlLnN0ZW0gKyAnLm8nKQogICAgY29tbWFuZCA9IFtdCiAgICBpID0gMAogICAgd2hpbGUgaSA8IGxlbihyZWNvcmRbJ2FyZ3VtZW50cyddKToKICAgICAgICB2YWx1ZSA9IHJlY29yZFsnYXJndW1lbnRzJ11baV0KICAgICAgICBpZiB2YWx1ZSA9PSByZWNvcmRbJ2ZpbGUnXToKICAgICAgICAgICAgY29tbWFuZC5hcHBlbmQoc3RyKHNvdXJjZSkpCiAgICAgICAgZWxpZiB2YWx1ZSA9PSAnLW8nOgogICAgICAgICAgICBjb21tYW5kICs9IFsnLW8nLCBzdHIob2JqKV0KICAgICAgICAgICAgaSArPSAxCiAgICAgICAgZWxpZiB2YWx1ZSBpbiAoJy1NRicsICctTUonKToKICAgICAgICAgICAgaSArPSAxCiAgICAgICAgZWxpZiB2YWx1ZSA9PSAnLVhjbGFuZycgYW5kIHJlY29yZFsnYXJndW1lbnRzJ11baSArIDFdLnN0YXJ0c3dpdGgoJy1XJyk6CiAgICAgICAgICAgIGkgKz0gMQogICAgICAgIGVsaWYgbm90IHZhbHVlLnN0YXJ0c3dpdGgoJy1XJykgYW5kIHZhbHVlIG5vdCBpbiAoJy1NRCcsICctTVAnKToKICAgICAgICAgICAgY29tbWFuZC5hcHBlbmQodmFsdWUpCiAgICAgICAgaSArPSAxCiAgICBjb21tYW5kICs9IFsnLUknLCBzdHIob3V0KSwgJy1JJywgc3RyKFJPT1QgLyAna2l0cy9BZHJlbm9QTTQnKSwgJy1XYWxsJywgJy1XZXh0cmEnLCAnLVdlcnJvcicsICctV25vLXVudXNlZC1wYXJhbWV0ZXInXQogICAgc3VicHJvY2Vzcy5ydW4oY29tbWFuZCwgY3dkPXJlY29yZFsnZGlyZWN0b3J5J10sIGNoZWNrPVRydWUpCiAgICBvYmplY3RzLmFwcGVuZChvYmopCmFyY2hpdmUgPSBvdXQgLyAnbGliQWRyZW5vUE00UHJvYmUuYScKYXJjaGl2ZS51bmxpbmsobWlzc2luZ19vaz1UcnVlKQpzdWJwcm9jZXNzLnJ1bihbJ3hjcnVuJywgJ2FyJywgJ3JjcycsIGFyY2hpdmUsICpvYmplY3RzXSwgY2hlY2s9VHJ1ZSkKKG91dCAvICdidWlsZC1yZXBvcnQuanNvbicpLndyaXRlX3RleHQoanNvbi5kdW1wcyhkaWN0KAogICAga2l0X3JldmlzaW9uPXN1YnByb2Nlc3MuY2hlY2tfb3V0cHV0KFsnZ2l0JywgJy1DJywgUk9PVCAvICdraXRzL0FkcmVub1BNNCcsICdyZXYtcGFyc2UnLCAnSEVBRCddLCB0ZXh0PVRydWUpLnN0cmlwKCksCiAgICBhcmNoaXZlX3NoYTI1Nj1oYXNobGliLnNoYTI1NihhcmNoaXZlLnJlYWRfYnl0ZXMoKSkuaGV4ZGlnZXN0KCksCiAgICBvYmplY3Rfc2hhMjU2PXtwLm5hbWU6IGhhc2hsaWIuc2hhMjU2KHAucmVhZF9ieXRlcygpKS5oZXhkaWdlc3QoKSBmb3IgcCBpbiBvYmplY3RzfSwKICAgIGdwdV9leGVjdXRpb249RmFsc2UsIHN1Ym1pc3Npb25fYXV0aG9yaXplZD1GYWxzZSksIGluZGVudD0yKSArICdcbicpCnByaW50KCdQQVNTOiBuYXRpdmUgUE00IGRpYWdub3N0aWMgYXJjaGl2ZSBidWlsdDsgbm8gc3VibWlzc2lvbiBvciBHUFUgZXhlY3V0aW9uJykK
+#!/usr/bin/env python3
+"""Build the default-off native-XNU packet planning/refusal fixture."""
+import hashlib
+import json
+from pathlib import Path
+import subprocess
+ROOT = Path(__file__).resolve().parents[1]
+out = ROOT / 'build/adreno-pm4-probe'
+out.mkdir(parents=True, exist_ok=True)
+record = json.loads((ROOT / 'build/xnu/ios-obj/DEVELOPMENT_ARM64_BCM2837/bsd/DEVELOPMENT/bsd_init.o.json').read_text().strip().rstrip(','))
+objects = []
+for source in (ROOT / 'kits/AdrenoPM4/AdrenoPM4.c', ROOT / 'kits/sheng/AdrenoPM4Probe.c'):
+    obj = out / (source.stem + '.o')
+    command = []
+    i = 0
+    while i < len(record['arguments']):
+        value = record['arguments'][i]
+        if value == record['file']:
+            command.append(str(source))
+        elif value == '-o':
+            command += ['-o', str(obj)]
+            i += 1
+        elif value in ('-MF', '-MJ'):
+            i += 1
+        elif value == '-Xclang' and record['arguments'][i + 1].startswith('-W'):
+            i += 1
+        elif not value.startswith('-W') and value not in ('-MD', '-MP'):
+            command.append(value)
+        i += 1
+    command += ['-I', str(out), '-I', str(ROOT / 'kits/AdrenoPM4'), '-Wall', '-Wextra', '-Werror', '-Wno-unused-parameter']
+    subprocess.run(command, cwd=record['directory'], check=True)
+    objects.append(obj)
+archive = out / 'libAdrenoPM4Probe.a'
+archive.unlink(missing_ok=True)
+subprocess.run(['xcrun', 'ar', 'rcs', archive, *objects], check=True)
+(out / 'build-report.json').write_text(json.dumps(dict(
+    kit_revision=subprocess.check_output(['git', '-C', ROOT / 'kits/AdrenoPM4', 'rev-parse', 'HEAD'], text=True).strip(),
+    archive_sha256=hashlib.sha256(archive.read_bytes()).hexdigest(),
+    object_sha256={p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in objects},
+    gpu_execution=False, submission_authorized=False), indent=2) + '\n')
+print('PASS: native PM4 diagnostic archive built; no submission or GPU execution')

@@ -1,1 +1,198 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJDaGFuZ2UgWE5VIGFyZ3VtZW50cyBhbmQgZml0IGEgc2hlbmcgYm9vdCBwYXlsb2FkIHRvIGl0cyBib290IHBhcnRpdGlvbi4KCnJlcGFjay1zaGVuZy1ib290LnB5IElOUFVUIE9VVFBVVCAtLWtlcm5lbC1hcmcgYXV0b3Jlc2V0PTQ4MApyZXBhY2stc2hlbmctYm9vdC5weSBJTlBVVCBPVVRQVVQgLS1yZW1vdmUtYXJnIGRhdGEtcmVzZXQgLS1wYXJ0aXRpb24tYnl0ZXMgMjAxMzI2NTkyCnJlcGFjay1zaGVuZy1ib290LnB5IElOUFVUIE9VVFBVVCAtLXBheWxvYWQtZmlsZSBBRERPTj1FRkkvVW5pWE5VL1BheWxvYWRzL2tlcm5lbC5tYWNoby5ncHVhZGRvbgoiIiIKaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBoYXNobGliCmltcG9ydCBqc29uCmltcG9ydCBvcwpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKaW1wb3J0IHJlCmltcG9ydCBzdHJ1Y3QKaW1wb3J0IHN1YnByb2Nlc3MKaW1wb3J0IHN5cwppbXBvcnQgdGVtcGZpbGUKaW1wb3J0IHRvbWxsaWIKCk1JQiA9IDEwMjQgKiAxMDI0CgoKZGVmIHJ1bigqY29tbWFuZCk6CiAgICBzdWJwcm9jZXNzLnJ1bihbc3RyKHZhbHVlKSBmb3IgdmFsdWUgaW4gY29tbWFuZF0sIGNoZWNrPVRydWUpCgoKZGVmIGNoYW5nZV9hcmd1bWVudHModGV4dCwgYWRkZWQsIHJlbW92ZWQpOgogICAgbmFtZXMgPSB7dmFsdWUuc3BsaXQoJz0nLCAxKVswXSBmb3IgdmFsdWUgaW4gYWRkZWR9IHwgc2V0KHJlbW92ZWQpCiAgICBibG9ja3MgPSByZS5zcGxpdChyJyg/bSkoPz1eXFtcW2VudHJ5XF1cXVxzKiQpJywgdGV4dCkKICAgIGNoYW5nZWQgPSAwCiAgICBmb3IgaW5kZXgsIGJsb2NrIGluIGVudW1lcmF0ZShibG9ja3MpOgogICAgICAgIGlmIG5vdCBibG9jay5zdGFydHN3aXRoKCdbW2VudHJ5XV0nKToKICAgICAgICAgICAgY29udGludWUKICAgICAgICBlbnRyeSA9IHRvbWxsaWIubG9hZHMoYmxvY2spWydlbnRyeSddWzBdCiAgICAgICAgaWYgZW50cnkuZ2V0KCd0eXBlJykgIT0gJ3hudSc6CiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgdmFsdWVzID0gW3ZhbHVlIGZvciB2YWx1ZSBpbiBlbnRyeS5nZXQoJ2FyZ3MnLCAnJykuc3BsaXQoKSBpZiB2YWx1ZS5zcGxpdCgnPScsIDEpWzBdIG5vdCBpbiBuYW1lc10KICAgICAgICB2YWx1ZXMgKz0gYWRkZWQKICAgICAgICBsaW5lID0gJyAnLmpvaW4odmFsdWVzKQogICAgICAgIGlmIGxlbihsaW5lLmVuY29kZSgpKSA+PSAxMDAwOgogICAgICAgICAgICByYWlzZSBWYWx1ZUVycm9yKGYnWE5VIGFyZ3VtZW50cyB1c2Uge2xlbihsaW5lLmVuY29kZSgpKX0gYnl0ZXM7IHRoZSBtYXhpbXVtIGlzIDk5OScpCiAgICAgICAgYmxvY2ssIGNvdW50ID0gcmUuc3VibihyJyg/bSleYXJnc1sgXHRdKj1bIFx0XSoiKD86XFwufFteIlxcXSkqIlsgXHRdKiQnLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgbGFtYmRhIF86ICdhcmdzID0gJyArIGpzb24uZHVtcHMobGluZSksIGJsb2NrKQogICAgICAgIGlmIGNvdW50ICE9IDE6CiAgICAgICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoJ3JlcXVpcmUgb25lIHF1b3RlZCBhcmdzIHZhbHVlIHBlciBYTlUgZW50cnknKQogICAgICAgIGJsb2Nrc1tpbmRleF0gPSBibG9jawogICAgICAgIGNoYW5nZWQgKz0gMQogICAgaWYgbm90IGNoYW5nZWQ6CiAgICAgICAgcmFpc2UgVmFsdWVFcnJvcigncGF5bG9hZCBoYXMgbm8gWE5VIGVudHJ5JykKICAgIHJldHVybiAnJy5qb2luKGJsb2NrcykKCgpkZWYgbWFpbigpOgogICAgcGFyc2VyID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoZGVzY3JpcHRpb249X19kb2NfXykKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJ2lucHV0JywgdHlwZT1QYXRoKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgnb3V0cHV0JywgdHlwZT1QYXRoKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgnLS1rZXJuZWwtYXJnJywgYWN0aW9uPSdhcHBlbmQnLCBkZWZhdWx0PVtdKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgnLS1yZW1vdmUtYXJnJywgYWN0aW9uPSdhcHBlbmQnLCBkZWZhdWx0PVtdKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgnLS1wYXJ0aXRpb24tYnl0ZXMnLCB0eXBlPWludCkKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJy0tcGF5bG9hZC1taWInLCB0eXBlPWludCwgaGVscD0nRkFUIHBheWxvYWQgc2l6ZSBmb3IgYSBkaWFnbm9zdGljIFJBTSBib290JykKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJy0tcGF5bG9hZC1maWxlJywgYWN0aW9uPSdhcHBlbmQnLCBkZWZhdWx0PVtdLCBtZXRhdmFyPSdTT1VSQ0U9RkFUX1BBVEgnKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgnLS1rZXJuZWwtdHJlZScsIHR5cGU9UGF0aCwgaGVscD0nQXBwbHkgdGhlIHBheWxvYWQgZW50cnkvcGFuaWMgcHJvYmVzIGFuZCBQT1NUIHNlYWwgZnJvbSB0aGlzIHJlc29sdmVkIGJ1aWxkIHRyZWUgdG8gdGhlIHJlcGxhY2VtZW50IGtlcm5lbCcpCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCctLXVlZmknLCB0eXBlPVBhdGgsIGhlbHA9J1VFRkkgY2hlY2tvdXQgcHJvdmlkaW5nIHRoZSBwYW5pYyBmb250JykKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJy0tY29yZScsIHR5cGU9UGF0aCwgaGVscD0ncmVzb2x2ZWQgVW5pWE5VIHRyZWUgcHJvdmlkaW5nIHRoZSBwYXlsb2FkIGNvZGVjJykKICAgIGFyZ3MgPSBwYXJzZXIucGFyc2VfYXJncygpCiAgICBib2FyZCA9IHRvbWxsaWIubG9hZHMoKFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdIC8gJ2JvYXJkLnRvbWwnKS5yZWFkX3RleHQoKSkKICAgIGNvcmUgPSAoYXJncy5jb3JlIG9yIFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdIC8gYm9hcmRbJ3BhY2thZ2UnXVsndW5peG51J10pLnJlc29sdmUoKQogICAgc3lzLnBhdGguaW5zZXJ0KDAsIHN0cihjb3JlIC8gJ3NjcmlwdHMnKSkKICAgIGZyb20gdW5peG51IGltcG9ydCByYW1kaXNrIGFzIGNvZGVjCiAgICBpZiBhcmdzLm91dHB1dC5leGlzdHMoKSBvciBhcmdzLmlucHV0LnJlc29sdmUoKSA9PSBhcmdzLm91dHB1dC5yZXNvbHZlKCk6CiAgICAgICAgcGFyc2VyLmVycm9yKCdjaG9vc2UgYSBuZXcgb3V0cHV0IGZpbGUnKQogICAgYmxvYiA9IGFyZ3MuaW5wdXQucmVhZF9ieXRlcygpCiAgICBpZiBsZW4oYmxvYikgPCA0MDk2IG9yIGJsb2JbOjhdICE9IGInQU5EUk9JRCEnOgogICAgICAgIHBhcnNlci5lcnJvcigncmVxdWlyZSBhbiBBbmRyb2lkIGJvb3QgaW1hZ2UnKQogICAga2VybmVsX3NpemUsIF8sIHJhbWRpc2tfc2l6ZSwgXywgc2Vjb25kX3NpemUsIF8sIF8sIHBhZ2UsIHZlcnNpb24sIF8gPSBzdHJ1Y3QudW5wYWNrX2Zyb20oJzwxMEknLCBibG9iLCA4KQogICAgaWYgdmVyc2lvbiAhPSAwIG9yIHBhZ2UgPCAyMDQ4IG9yIHBhZ2UgJiAocGFnZSAtIDEpOgogICAgICAgIHBhcnNlci5lcnJvcigncmVxdWlyZSBhIHNoZW5nIGhlYWRlci12MCBpbWFnZSB3aXRoIHBvd2VyLW9mLXR3byBwYWdlIHNpemUnKQogICAgYWxpZ24gPSBsYW1iZGEgc2l6ZTogKHNpemUgKyBwYWdlIC0gMSkgLy8gcGFnZSAqIHBhZ2UKICAgIHJhbWRpc2tfYXQgPSBwYWdlICsgYWxpZ24oa2VybmVsX3NpemUpCiAgICBzZWNvbmRfYXQgPSByYW1kaXNrX2F0ICsgYWxpZ24ocmFtZGlza19zaXplKQogICAgZW5kID0gc2Vjb25kX2F0ICsgYWxpZ24oc2Vjb25kX3NpemUpCiAgICBpZiBlbmQgPiBsZW4oYmxvYikgb3IgYW55KGJsb2JbZW5kOl0pOgogICAgICAgIHBhcnNlci5lcnJvcignYm9vdCBpbWFnZSBoYXMgdHJ1bmNhdGVkIHNlY3Rpb25zIG9yIHVua25vd24gdHJhaWxpbmcgZGF0YScpCiAgICBrZXJuZWwgPSBibG9iW3BhZ2U6cGFnZSArIGtlcm5lbF9zaXplXQogICAgc2Vjb25kID0gYmxvYltzZWNvbmRfYXQ6c2Vjb25kX2F0ICsgc2Vjb25kX3NpemVdCiAgICBwYXlsb2FkX2J5dGVzID0gYXJncy5wYXlsb2FkX21pYiAqIE1JQiBpZiBhcmdzLnBheWxvYWRfbWliIGlzIG5vdCBOb25lIGVsc2UgTm9uZQogICAgbWF4aW11bSA9IGJvYXJkWydib290aW1nJ11bJ2ltYWdlJ11bJ3JhbWRpc2tfbWF4X2J5dGVzJ10KICAgIGlmIHBheWxvYWRfYnl0ZXMgaXMgbm90IE5vbmUgYW5kIHBheWxvYWRfYnl0ZXMgPCBNSUI6CiAgICAgICAgcGFyc2VyLmVycm9yKCdwYXlsb2FkIHNpemUgbXVzdCBiZSBhdCBsZWFzdCAxIE1pQicpCiAgICBpZiBhcmdzLnBhcnRpdGlvbl9ieXRlczoKICAgICAgICByb29tID0gYXJncy5wYXJ0aXRpb25fYnl0ZXMgLSBwYWdlIC0gYWxpZ24oa2VybmVsX3NpemUpIC0gYWxpZ24oc2Vjb25kX3NpemUpCiAgICAgICAgaWYgcm9vbSA8IE1JQjoKICAgICAgICAgICAgcGFyc2VyLmVycm9yKCdib290IHBhcnRpdGlvbiBsZWF2ZXMgbm8gcm9vbSBmb3IgdGhlIHBheWxvYWQnKQogICAgICAgIG1heGltdW0gPSBtaW4obWF4aW11bSwgcm9vbSkKICAgIGFyZ3Mub3V0cHV0LnBhcmVudC5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCiAgICB3aXRoIHRlbXBmaWxlLlRlbXBvcmFyeURpcmVjdG9yeShwcmVmaXg9J3NoZW5nLXJlcGFjay0nLCBkaXI9YXJncy5vdXRwdXQucGFyZW50KSBhcyBkaXJlY3Rvcnk6CiAgICAgICAgd29yayA9IFBhdGgoZGlyZWN0b3J5KQogICAgICAgIG9yaWdpbmFsID0gd29yayAvICdvcmlnaW5hbC5pbWcnCiAgICAgICAgb3JpZ2luYWwud3JpdGVfYnl0ZXMoYmxvYltyYW1kaXNrX2F0OnJhbWRpc2tfYXQgKyByYW1kaXNrX3NpemVdKQogICAgICAgIGNvbXByZXNzZWQgPSBjb2RlYy5wYWNrZWQob3JpZ2luYWwpCiAgICAgICAgaWYgY29tcHJlc3NlZDoKICAgICAgICAgICAgZGVjb2RlZCA9IHdvcmsgLyAnZGVjb2RlZC5pbWcnCiAgICAgICAgICAgIGNvZGVjLmRlY29kZShvcmlnaW5hbCwgZGVjb2RlZCwgY29yZSkKICAgICAgICAgICAgb3JpZ2luYWwgPSBkZWNvZGVkCiAgICAgICAgb3JpZ2luYWxfc2l6ZSA9IG9yaWdpbmFsLnN0YXQoKS5zdF9zaXplCiAgICAgICAgcGF5bG9hZF9ieXRlcyA9IHBheWxvYWRfYnl0ZXMgb3Igb3JpZ2luYWxfc2l6ZQogICAgICAgIGlmIGFyZ3MucGFydGl0aW9uX2J5dGVzIGFuZCBub3QgY29tcHJlc3NlZDoKICAgICAgICAgICAgcGF5bG9hZF9ieXRlcyA9IG1pbihwYXlsb2FkX2J5dGVzLCBtYXhpbXVtIC8vIE1JQiAqIE1JQikKICAgICAgICBjb25maWcgPSB3b3JrIC8gJ3VuaXhudS50b21sJwogICAgICAgIHJ1bignbWNvcHknLCAnLWknLCBvcmlnaW5hbCwgJzo6L0VGSS9VbmlYTlUvdW5peG51LnRvbWwnLCBjb25maWcpCiAgICAgICAgY29uZmlnLndyaXRlX3RleHQoY2hhbmdlX2FyZ3VtZW50cyhjb25maWcucmVhZF90ZXh0KCksIGFyZ3Mua2VybmVsX2FyZywgYXJncy5yZW1vdmVfYXJnKSkKICAgICAgICByZXBsYWNlbWVudHMgPSBbXQogICAgICAgIGZvciBzcGVjaWZpY2F0aW9uIGluIGFyZ3MucGF5bG9hZF9maWxlOgogICAgICAgICAgICBzb3VyY2UsIHNlcGFyYXRvciwgZGVzdGluYXRpb24gPSBzcGVjaWZpY2F0aW9uLnBhcnRpdGlvbignPScpCiAgICAgICAgICAgIHJlbGF0aXZlID0gUGF0aChkZXN0aW5hdGlvbikKICAgICAgICAgICAgaWYgbm90IHNlcGFyYXRvciBvciBub3QgUGF0aChzb3VyY2UpLmlzX2ZpbGUoKSBvciByZWxhdGl2ZS5pc19hYnNvbHV0ZSgpIG9yICcuLicgaW4gcmVsYXRpdmUucGFydHM6CiAgICAgICAgICAgICAgICBwYXJzZXIuZXJyb3IoJy0tcGF5bG9hZC1maWxlIG5lZWRzIGFuIGV4aXN0aW5nIHNvdXJjZSBhbmQgcmVsYXRpdmUgRkFUIHBhdGgnKQogICAgICAgICAgICByZXBsYWNlbWVudHMuYXBwZW5kKChQYXRoKHNvdXJjZSksIHJlbGF0aXZlKSkKICAgICAgICBpZiBhcmdzLmtlcm5lbF90cmVlOgogICAgICAgICAgICB0cmVlID0gYXJncy5rZXJuZWxfdHJlZS5yZXNvbHZlKCkKICAgICAgICAgICAgZGVzdGluYXRpb24gPSBQYXRoKCdFRkkvVW5pWE5VL1BheWxvYWRzL2tlcm5lbC5tYWNobycpCiAgICAgICAgICAgIHNlbGVjdGVkID0gW3NvdXJjZSBmb3Igc291cmNlLCByZWxhdGl2ZSBpbiByZXBsYWNlbWVudHMgaWYgcmVsYXRpdmUgPT0gZGVzdGluYXRpb25dCiAgICAgICAgICAgIGlmIGxlbihzZWxlY3RlZCkgIT0gMSBvciBub3QgYW55KHJlbGF0aXZlID09IGRlc3RpbmF0aW9uLndpdGhfc3VmZml4KCcubWFjaG8udnJvb3QnKSBmb3IgXywgcmVsYXRpdmUgaW4gcmVwbGFjZW1lbnRzKToKICAgICAgICAgICAgICAgIHBhcnNlci5lcnJvcignLS1rZXJuZWwtdHJlZSByZXF1aXJlcyBvbmUga2VybmVsLm1hY2hvIGFuZCBpdHMgbWF0Y2hpbmcga2VybmVsLm1hY2hvLnZyb290IHJlcGxhY2VtZW50JykKICAgICAgICAgICAgZnJvbSB1bml4bnUucnVudGltZSBpbXBvcnQgc2VlZF91dWlkCiAgICAgICAgICAgIGtlcm5lbF9ieXRlcyA9IHNlbGVjdGVkWzBdLnJlYWRfYnl0ZXMoKQogICAgICAgICAgICBpbml0cmRzID0ge2VudHJ5LmdldCgnaW5pdHJkJykgZm9yIGVudHJ5IGluIHRvbWxsaWIubG9hZHMoY29uZmlnLnJlYWRfdGV4dCgpKVsnZW50cnknXQogICAgICAgICAgICAgICAgICAgICAgIGlmIGVudHJ5LmdldCgndHlwZScpID09ICd4bnUnIGFuZCBlbnRyeS5nZXQoJ2luaXRyZCcpfQogICAgICAgICAgICBmb3IgaW5kZXgsIGluaXRyZCBpbiBlbnVtZXJhdGUoc29ydGVkKGluaXRyZHMpKToKICAgICAgICAgICAgICAgIHNlZWQgPSB3b3JrIC8gZidkYXRhLXtpbmRleH0uZGJyJwogICAgICAgICAgICAgICAgcGF0aCA9IFBhdGgoaW5pdHJkLnJlcGxhY2UoJ1xcJywgJy8nKSkKICAgICAgICAgICAgICAgIHBhdGggPSBQYXRoKHN0cihwYXRoKS5sc3RyaXAoJy8nKSkgaWYgcGF0aC5pc19hYnNvbHV0ZSgpIGVsc2UgUGF0aCgnRUZJL1VuaVhOVScpIC8gcGF0aAogICAgICAgICAgICAgICAgcnVuKCdtY29weScsICctaScsIG9yaWdpbmFsLCAnOjovJyArIHBhdGguYXNfcG9zaXgoKSwgc2VlZCkKICAgICAgICAgICAgICAgIGlkZW50aXR5ID0gc2VlZF91dWlkKHRyZWUsIHNlZWQpCiAgICAgICAgICAgICAgICBpZiBpZGVudGl0eS5lbmNvZGUoKSArIGInXDAnIG5vdCBpbiBrZXJuZWxfYnl0ZXM6CiAgICAgICAgICAgICAgICAgICAgcGFyc2VyLmVycm9yKGYncmVwbGFjZW1lbnQga2VybmVsIGRvZXMgbm90IGNvbnRhaW4gcGF5bG9hZCBEYXRhIFVVSUQge2lkZW50aXR5fTsgcmVidWlsZCB3aXRoIC0tZGF0YS1yYW1kaXNrIFNFRUQnKQogICAgICAgICAgICBjYW5kaWRhdGUgPSB3b3JrIC8gJ2tlcm5lbC5tYWNobycKICAgICAgICAgICAgY2FuZGlkYXRlLndyaXRlX2J5dGVzKGtlcm5lbF9ieXRlcykKICAgICAgICAgICAgZW52ID0gZGljdChvcy5lbnZpcm9uKQogICAgICAgICAgICBpZiBhcmdzLnVlZmk6CiAgICAgICAgICAgICAgICBlbnZbJ1VOSVhOVV9VRUZJJ10gPSBzdHIoYXJncy51ZWZpLnJlc29sdmUoKSkKICAgICAgICAgICAgaWYgYm9hcmQuZ2V0KCdwYXlsb2FkJywge30pLmdldCgncGFuaWNfc2NyZWVuJyk6CiAgICAgICAgICAgICAgICBzdWJwcm9jZXNzLnJ1bihbc3lzLmV4ZWN1dGFibGUsIHN0cih0cmVlIC8gJ3NjcmlwdHMvcGF0Y2gteG51LWVudHJ5LXByb2JlLnB5JyksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc3RyKGNhbmRpZGF0ZSksICctLXBhbmljLXNjcmVlbicsICctLW5vLXJlc2V0J10sIGN3ZD10cmVlLCBlbnY9ZW52LCBjaGVjaz1UcnVlKQogICAgICAgICAgICAgICAgaWYgYidfc291cmNlX2NvcmVjcnlwdG8xNF9ib290c3RyYXBcMCcgaW4gY2FuZGlkYXRlLnJlYWRfYnl0ZXMoKToKICAgICAgICAgICAgICAgICAgICBzdWJ0eXBlID0gc3RydWN0LnVucGFja19mcm9tKCc8SScsIGNhbmRpZGF0ZS5yZWFkX2J5dGVzKCksIDgpWzBdICYgMHhmZgogICAgICAgICAgICAgICAgICAgIGVudlsnVU5JWE5VX1hOVV9BUkNIJ10gPSB7MDogJ2FybTY0JywgMjogJ2FybTY0ZSd9W3N1YnR5cGVdCiAgICAgICAgICAgICAgICAgICAgbGluZSA9ICcgJy5qb2luKGVudHJ5LmdldCgnYXJncycsICcnKSBmb3IgZW50cnkgaW4gdG9tbGxpYi5sb2Fkcyhjb25maWcucmVhZF90ZXh0KCkpWydlbnRyeSddCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIGVudHJ5LmdldCgndHlwZScpID09ICd4bnUnKQogICAgICAgICAgICAgICAgICAgIHN1YnByb2Nlc3MucnVuKFtzeXMuZXhlY3V0YWJsZSwgc3RyKHRyZWUgLyAnc2NyaXB0cy9zZWFsLXNvdXJjZS1jcnlwdG8ta2VybmVsLnB5JyksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN0cihjYW5kaWRhdGUpLCAnLS1rZXJuZWwtYXJncycsIGxpbmVdLCBjd2Q9dHJlZSwgZW52PWVudiwgY2hlY2s9VHJ1ZSkKICAgICAgICAgICAgcmVwbGFjZW1lbnRzID0gWyhjYW5kaWRhdGUgaWYgcmVsYXRpdmUgPT0gZGVzdGluYXRpb24gZWxzZSBzb3VyY2UsIHJlbGF0aXZlKSBmb3Igc291cmNlLCByZWxhdGl2ZSBpbiByZXBsYWNlbWVudHNdCiAgICAgICAgcGF5bG9hZCA9IG9yaWdpbmFsCiAgICAgICAgIyBSZWJ1aWxkIGZpbGUgcmVwbGFjZW1lbnRzIG9uIGEgZnJlc2ggRkFUIHdpdGggemVyb2VkIGZyZWUgY2x1c3RlcnMuCiAgICAgICAgaWYgcGF5bG9hZF9ieXRlcyAhPSBvcmlnaW5hbF9zaXplIG9yIHJlcGxhY2VtZW50czoKICAgICAgICAgICAgZmlsZXMgPSB3b3JrIC8gJ2ZpbGVzJwogICAgICAgICAgICBmaWxlcy5ta2RpcigpCiAgICAgICAgICAgIHJ1bignbWNvcHknLCAnLXMnLCAnLWknLCBvcmlnaW5hbCwgJzo6KicsIGZpbGVzKQogICAgICAgICAgICAoZmlsZXMgLyAnRUZJL1VuaVhOVS91bml4bnUudG9tbCcpLndyaXRlX2J5dGVzKGNvbmZpZy5yZWFkX2J5dGVzKCkpCiAgICAgICAgICAgIGZvciBzb3VyY2UsIHJlbGF0aXZlIGluIHJlcGxhY2VtZW50czoKICAgICAgICAgICAgICAgIGRlc3RpbmF0aW9uID0gZmlsZXMgLyByZWxhdGl2ZQogICAgICAgICAgICAgICAgZGVzdGluYXRpb24ucGFyZW50Lm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKICAgICAgICAgICAgICAgIGRlc3RpbmF0aW9uLndyaXRlX2J5dGVzKHNvdXJjZS5yZWFkX2J5dGVzKCkpCiAgICAgICAgICAgIHBheWxvYWQgPSB3b3JrIC8gJ3Jlc2l6ZWQuaW1nJwogICAgICAgICAgICB3aXRoIHBheWxvYWQub3Blbignd2InKSBhcyBvdXRwdXQ6CiAgICAgICAgICAgICAgICBvdXRwdXQudHJ1bmNhdGUocGF5bG9hZF9ieXRlcykKICAgICAgICAgICAgcnVuKCdtZm9ybWF0JywgJy1pJywgcGF5bG9hZCwgJy1UJywgcGF5bG9hZF9ieXRlcyAvLyA1MTIsICctaCcsIDY0LCAnLXMnLCAzMiwgJy12JywgJ1NIRU5HRVNQJywgJzo6JykKICAgICAgICAgICAgZm9yIHBhdGggaW4gc29ydGVkKGZpbGVzLml0ZXJkaXIoKSk6CiAgICAgICAgICAgICAgICBydW4oJ21jb3B5JywgJy1zJywgJy1pJywgcGF5bG9hZCwgcGF0aCwgJzo6LycpCiAgICAgICAgZWxzZToKICAgICAgICAgICAgZm9yIHNvdXJjZSwgcmVsYXRpdmUgaW4gcmVwbGFjZW1lbnRzOgogICAgICAgICAgICAgICAgcnVuKCdtY29weScsICctbycsICctaScsIHBheWxvYWQsIHNvdXJjZSwgJzo6LycgKyByZWxhdGl2ZS5hc19wb3NpeCgpKQogICAgICAgICAgICBydW4oJ21jb3B5JywgJy1vJywgJy1pJywgcGF5bG9hZCwgY29uZmlnLCAnOjovRUZJL1VuaVhOVS91bml4bnUudG9tbCcpCiAgICAgICAgaWYgY29tcHJlc3NlZDoKICAgICAgICAgICAgcGFja2VkID0gd29yayAvICdwYWNrZWQuaW1nJwogICAgICAgICAgICBjb2RlYy5lbmNvZGUocGF5bG9hZCwgcGFja2VkLCBjb3JlKQogICAgICAgICAgICByYW1kaXNrID0gcGFja2VkLnJlYWRfYnl0ZXMoKQogICAgICAgIGVsc2U6CiAgICAgICAgICAgIHJhbWRpc2sgPSBwYXlsb2FkLnJlYWRfYnl0ZXMoKQogICAgICAgIGlmIGxlbihyYW1kaXNrKSA+IG1heGltdW06CiAgICAgICAgICAgIHBhcnNlci5lcnJvcihmJ2VuY29kZWQgcmFtZGlzayBleGNlZWRzIHRoZSB7bWF4aW11bX0tYnl0ZSBzaGVuZyBsaW1pdDsgdXNlIG1hdGNoaW5nIGNvbXByZXNzZWQtcGF5bG9hZCBmaXJtd2FyZScpCiAgICBoZWFkZXIgPSBieXRlYXJyYXkoYmxvYls6cGFnZV0pCiAgICBzdHJ1Y3QucGFja19pbnRvKCc8SScsIGhlYWRlciwgMTYsIGxlbihyYW1kaXNrKSkKICAgIGRpZ2VzdCA9IGhhc2hsaWIuc2hhMSgpCiAgICBmb3Igc2VjdGlvbiBpbiAoa2VybmVsLCByYW1kaXNrLCBzZWNvbmQpOgogICAgICAgIGRpZ2VzdC51cGRhdGUoc2VjdGlvbikKICAgICAgICBkaWdlc3QudXBkYXRlKHN0cnVjdC5wYWNrKCc8SScsIGxlbihzZWN0aW9uKSkpCiAgICBoZWFkZXJbNTc2OjYwOF0gPSBkaWdlc3QuZGlnZXN0KCkgKyBieXRlcygxMikKICAgIHdpdGggYXJncy5vdXRwdXQub3Blbignd2InKSBhcyBvdXRwdXQ6CiAgICAgICAgb3V0cHV0LndyaXRlKGhlYWRlcikKICAgICAgICBmb3Igc2VjdGlvbiBpbiAoa2VybmVsLCByYW1kaXNrLCBzZWNvbmQpOgogICAgICAgICAgICBvdXRwdXQud3JpdGUoc2VjdGlvbikKICAgICAgICAgICAgb3V0cHV0LndyaXRlKGJ5dGVzKGFsaWduKGxlbihzZWN0aW9uKSkgLSBsZW4oc2VjdGlvbikpKQogICAgcHJpbnQoZid7YXJncy5vdXRwdXR9OiB7YXJncy5vdXRwdXQuc3RhdCgpLnN0X3NpemV9IGJ5dGVzLCBGQVQge3BheWxvYWRfYnl0ZXMgLy8gTUlCfSBNaUIsIGVuY29kZWQgcmFtZGlzayB7bGVuKHJhbWRpc2spfSBieXRlcycpCgoKaWYgX19uYW1lX18gPT0gJ19fbWFpbl9fJzoKICAgIG1haW4oKQo=
+#!/usr/bin/env python3
+"""Change XNU arguments and fit a sheng boot payload to its boot partition.
+
+repack-sheng-boot.py INPUT OUTPUT --kernel-arg autoreset=480
+repack-sheng-boot.py INPUT OUTPUT --remove-arg data-reset --partition-bytes 201326592
+repack-sheng-boot.py INPUT OUTPUT --payload-file ADDON=EFI/UniXNU/Payloads/kernel.macho.gpuaddon
+"""
+import argparse
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+import struct
+import subprocess
+import sys
+import tempfile
+import tomllib
+
+MIB = 1024 * 1024
+
+
+def run(*command):
+    subprocess.run([str(value) for value in command], check=True)
+
+
+def change_arguments(text, added, removed):
+    names = {value.split('=', 1)[0] for value in added} | set(removed)
+    blocks = re.split(r'(?m)(?=^\[\[entry\]\]\s*$)', text)
+    changed = 0
+    for index, block in enumerate(blocks):
+        if not block.startswith('[[entry]]'):
+            continue
+        entry = tomllib.loads(block)['entry'][0]
+        if entry.get('type') != 'xnu':
+            continue
+        values = [value for value in entry.get('args', '').split() if value.split('=', 1)[0] not in names]
+        values += added
+        line = ' '.join(values)
+        if len(line.encode()) >= 1000:
+            raise ValueError(f'XNU arguments use {len(line.encode())} bytes; the maximum is 999')
+        block, count = re.subn(r'(?m)^args[ \t]*=[ \t]*"(?:\\.|[^"\\])*"[ \t]*$',
+                               lambda _: 'args = ' + json.dumps(line), block)
+        if count != 1:
+            raise ValueError('require one quoted args value per XNU entry')
+        blocks[index] = block
+        changed += 1
+    if not changed:
+        raise ValueError('payload has no XNU entry')
+    return ''.join(blocks)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('input', type=Path)
+    parser.add_argument('output', type=Path)
+    parser.add_argument('--kernel-arg', action='append', default=[])
+    parser.add_argument('--remove-arg', action='append', default=[])
+    parser.add_argument('--partition-bytes', type=int)
+    parser.add_argument('--payload-mib', type=int, help='FAT payload size for a diagnostic RAM boot')
+    parser.add_argument('--payload-file', action='append', default=[], metavar='SOURCE=FAT_PATH')
+    parser.add_argument('--kernel-tree', type=Path, help='Apply the payload entry/panic probes and POST seal from this resolved build tree to the replacement kernel')
+    parser.add_argument('--uefi', type=Path, help='UEFI checkout providing the panic font')
+    parser.add_argument('--core', type=Path, help='resolved UniXNU tree providing the payload codec')
+    args = parser.parse_args()
+    board = tomllib.loads((Path(__file__).resolve().parents[1] / 'board.toml').read_text())
+    core = (args.core or Path(__file__).resolve().parents[1] / board['package']['unixnu']).resolve()
+    sys.path.insert(0, str(core / 'scripts'))
+    from unixnu import ramdisk as codec
+    if args.output.exists() or args.input.resolve() == args.output.resolve():
+        parser.error('choose a new output file')
+    blob = args.input.read_bytes()
+    if len(blob) < 4096 or blob[:8] != b'ANDROID!':
+        parser.error('require an Android boot image')
+    kernel_size, _, ramdisk_size, _, second_size, _, _, page, version, _ = struct.unpack_from('<10I', blob, 8)
+    if version != 0 or page < 2048 or page & (page - 1):
+        parser.error('require a sheng header-v0 image with power-of-two page size')
+    align = lambda size: (size + page - 1) // page * page
+    ramdisk_at = page + align(kernel_size)
+    second_at = ramdisk_at + align(ramdisk_size)
+    end = second_at + align(second_size)
+    if end > len(blob) or any(blob[end:]):
+        parser.error('boot image has truncated sections or unknown trailing data')
+    kernel = blob[page:page + kernel_size]
+    second = blob[second_at:second_at + second_size]
+    payload_bytes = args.payload_mib * MIB if args.payload_mib is not None else None
+    maximum = board['bootimg']['image']['ramdisk_max_bytes']
+    if payload_bytes is not None and payload_bytes < MIB:
+        parser.error('payload size must be at least 1 MiB')
+    if args.partition_bytes:
+        room = args.partition_bytes - page - align(kernel_size) - align(second_size)
+        if room < MIB:
+            parser.error('boot partition leaves no room for the payload')
+        maximum = min(maximum, room)
+    args.output.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(prefix='sheng-repack-', dir=args.output.parent) as directory:
+        work = Path(directory)
+        original = work / 'original.img'
+        original.write_bytes(blob[ramdisk_at:ramdisk_at + ramdisk_size])
+        compressed = codec.packed(original)
+        if compressed:
+            decoded = work / 'decoded.img'
+            codec.decode(original, decoded, core)
+            original = decoded
+        original_size = original.stat().st_size
+        payload_bytes = payload_bytes or original_size
+        if args.partition_bytes and not compressed:
+            payload_bytes = min(payload_bytes, maximum // MIB * MIB)
+        config = work / 'unixnu.toml'
+        run('mcopy', '-i', original, '::/EFI/UniXNU/unixnu.toml', config)
+        config.write_text(change_arguments(config.read_text(), args.kernel_arg, args.remove_arg))
+        replacements = []
+        for specification in args.payload_file:
+            source, separator, destination = specification.partition('=')
+            relative = Path(destination)
+            if not separator or not Path(source).is_file() or relative.is_absolute() or '..' in relative.parts:
+                parser.error('--payload-file needs an existing source and relative FAT path')
+            replacements.append((Path(source), relative))
+        if args.kernel_tree:
+            tree = args.kernel_tree.resolve()
+            destination = Path('EFI/UniXNU/Payloads/kernel.macho')
+            selected = [source for source, relative in replacements if relative == destination]
+            if len(selected) != 1 or not any(relative == destination.with_suffix('.macho.vroot') for _, relative in replacements):
+                parser.error('--kernel-tree requires one kernel.macho and its matching kernel.macho.vroot replacement')
+            from unixnu.runtime import seed_uuid
+            kernel_bytes = selected[0].read_bytes()
+            initrds = {entry.get('initrd') for entry in tomllib.loads(config.read_text())['entry']
+                       if entry.get('type') == 'xnu' and entry.get('initrd')}
+            for index, initrd in enumerate(sorted(initrds)):
+                seed = work / f'data-{index}.dbr'
+                path = Path(initrd.replace('\\', '/'))
+                path = Path(str(path).lstrip('/')) if path.is_absolute() else Path('EFI/UniXNU') / path
+                run('mcopy', '-i', original, '::/' + path.as_posix(), seed)
+                identity = seed_uuid(tree, seed)
+                if identity.encode() + b'\0' not in kernel_bytes:
+                    parser.error(f'replacement kernel does not contain payload Data UUID {identity}; rebuild with --data-ramdisk SEED')
+            candidate = work / 'kernel.macho'
+            candidate.write_bytes(kernel_bytes)
+            env = dict(os.environ)
+            if args.uefi:
+                env['UNIXNU_UEFI'] = str(args.uefi.resolve())
+            if board.get('payload', {}).get('panic_screen'):
+                subprocess.run([sys.executable, str(tree / 'scripts/patch-xnu-entry-probe.py'),
+                                str(candidate), '--panic-screen', '--no-reset'], cwd=tree, env=env, check=True)
+                if b'_source_corecrypto14_bootstrap\0' in candidate.read_bytes():
+                    subtype = struct.unpack_from('<I', candidate.read_bytes(), 8)[0] & 0xff
+                    env['UNIXNU_XNU_ARCH'] = {0: 'arm64', 2: 'arm64e'}[subtype]
+                    line = ' '.join(entry.get('args', '') for entry in tomllib.loads(config.read_text())['entry']
+                                    if entry.get('type') == 'xnu')
+                    subprocess.run([sys.executable, str(tree / 'scripts/seal-source-crypto-kernel.py'),
+                                    str(candidate), '--kernel-args', line], cwd=tree, env=env, check=True)
+            replacements = [(candidate if relative == destination else source, relative) for source, relative in replacements]
+        payload = original
+        # Rebuild file replacements on a fresh FAT with zeroed free clusters.
+        if payload_bytes != original_size or replacements:
+            files = work / 'files'
+            files.mkdir()
+            run('mcopy', '-s', '-i', original, '::*', files)
+            (files / 'EFI/UniXNU/unixnu.toml').write_bytes(config.read_bytes())
+            for source, relative in replacements:
+                destination = files / relative
+                destination.parent.mkdir(parents=True, exist_ok=True)
+                destination.write_bytes(source.read_bytes())
+            payload = work / 'resized.img'
+            with payload.open('wb') as output:
+                output.truncate(payload_bytes)
+            run('mformat', '-i', payload, '-T', payload_bytes // 512, '-h', 64, '-s', 32, '-v', 'SHENGESP', '::')
+            for path in sorted(files.iterdir()):
+                run('mcopy', '-s', '-i', payload, path, '::/')
+        else:
+            for source, relative in replacements:
+                run('mcopy', '-o', '-i', payload, source, '::/' + relative.as_posix())
+            run('mcopy', '-o', '-i', payload, config, '::/EFI/UniXNU/unixnu.toml')
+        if compressed:
+            packed = work / 'packed.img'
+            codec.encode(payload, packed, core)
+            ramdisk = packed.read_bytes()
+        else:
+            ramdisk = payload.read_bytes()
+        if len(ramdisk) > maximum:
+            parser.error(f'encoded ramdisk exceeds the {maximum}-byte sheng limit; use matching compressed-payload firmware')
+    header = bytearray(blob[:page])
+    struct.pack_into('<I', header, 16, len(ramdisk))
+    digest = hashlib.sha1()
+    for section in (kernel, ramdisk, second):
+        digest.update(section)
+        digest.update(struct.pack('<I', len(section)))
+    header[576:608] = digest.digest() + bytes(12)
+    with args.output.open('wb') as output:
+        output.write(header)
+        for section in (kernel, ramdisk, second):
+            output.write(section)
+            output.write(bytes(align(len(section)) - len(section)))
+    print(f'{args.output}: {args.output.stat().st_size} bytes, FAT {payload_bytes // MIB} MiB, encoded ramdisk {len(ramdisk)} bytes')
+
+
+if __name__ == '__main__':
+    main()

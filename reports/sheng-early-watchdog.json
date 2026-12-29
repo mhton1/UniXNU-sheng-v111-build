@@ -1,1 +1,14 @@
-ewogICJ0aW1lIjogIjIwMjYtMTEtMTVUMDI6NTI6NTYuNTI0NzE3KzAwOjAwIiwKICAicHVycG9zZSI6ICJmaXJtd2FyZSB3YXRjaGRvZyBiZWZvcmUgWE5VIGluaXRpYWxpemF0aW9uIiwKICAiZmlybXdhcmUiOiAiZmIyYjJhZTFkMmY4Yzg1NWNjNzZiYjI0ZWUzYmNkMjhlM2VjYWNiYiIsCiAgImtlcm5lbF9wc2NpX2ZhbGxiYWNrX3NlY29uZHMiOiAxMjAsCiAgImVsYXBzZWRfc2Vjb25kcyI6IDcwLjUwMywKICAiZmFzdGJvb3RfcmV0dXJuZWQiOiB0cnVlLAogICJoYXJkd2FyZV90aW1lb3V0X3NlY29uZHMiOiAzMCwKICAiZGV2aWNlIjogInNoZW5nIiwKICAiY29yZSI6ICIwYWRiMTNkYzVlMzhmZDUzMzE5MTU3MjFkYTEzOGE5N2U3ZjA3ZDgwIiwKICAicmV2aXNpb24iOiAiMDExZjQ1MmFjMDE2YTY3NjY0YTYzYTg3OWE2MmY1MDZmYzEzMzc5NiIsCiAgImltYWdlX3NoYTI1NiI6ICIwY2I2ZGIwZDEyYTQzODE0ZDY1MzczODc4ZDUwNDhjZGM0ZGM1MDk1ZWIxYWEyZjNkNWU4NjQ2ZWZiYWEzNmMxIiwKICAiY29tbWFuZCI6ICJweXRob24zIHNjcmlwdHMvcHJlcGFyZS1zaGVuZy13YXRjaGRvZy1wcm9iZS5weSBrbm93bi1ib290LmltZyB3YXRjaGRvZy1wcm9iZS5pbWcgLS11ZWZpIC4uL3VlZmktc2hlbmcgLS1mZCBTSUxJQ0lVTV9VRUZJLmZkIC0tZHRiIHNoZW5nLmR0YjsgZmFzdGJvb3QgLXMgU0VSSUFMIGJvb3Qgd2F0Y2hkb2ctcHJvYmUuaW1nIgp9Cg==
+{
+  "time": "2026-11-15T02:52:56.524717+00:00",
+  "purpose": "firmware watchdog before XNU initialization",
+  "firmware": "fb2b2ae1d2f8c855cc76bb24ee3bcd28e3ecacbb",
+  "kernel_psci_fallback_seconds": 120,
+  "elapsed_seconds": 70.503,
+  "fastboot_returned": true,
+  "hardware_timeout_seconds": 30,
+  "device": "sheng",
+  "core": "0adb13dc5e38fd5331915721da138a97e7f07d80",
+  "revision": "011f452ac016a67664a63a879a62f506fc133796",
+  "image_sha256": "0cb6db0d12a43814d65373878d5048cdc4dc5095eb1aa2f3d5e8646efbaa36c1",
+  "command": "python3 scripts/prepare-sheng-watchdog-probe.py known-boot.img watchdog-probe.img --uefi ../uefi-sheng --fd SILICIUM_UEFI.fd --dtb sheng.dtb; fastboot -s SERIAL boot watchdog-probe.img"
+}

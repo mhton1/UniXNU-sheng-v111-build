@@ -1,1 +1,70 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVAojaW5jbHVkZSA8YXNzZXJ0Lmg+CiNpbmNsdWRlIDxzdGRpbnQuaD4KI2luY2x1ZGUgPHN0ZGlvLmg+CiNpbmNsdWRlIDxzdGRsaWIuaD4KI2luY2x1ZGUgPHN0cmluZy5oPgojaW5jbHVkZSAiQm9vdFByb2dyZXNzQ29yZS5oIgojaW5jbHVkZSAiQm9vdFByb2dyZXNzRGlzcGxheS5oIgoKaW50IG1haW4odm9pZCkgewogIHN0cnVjdCBicF9jb3JlIHM9ey5saW1pdD0xMjAsLnN0YWxsPTMwfTsKICBicF9zdGFnZSgmcywic3RhcnQiLDApOwogIGFzc2VydCghYnBfcG9sbCgmcywyOSwwLDAsMCkpOwogIC8vIENvbnNvbGUgc3BhbSBkb2VzIG5vdCBwb3N0cG9uZSBhIHN0YWxsZWQgYm9vdCBpbmRlZmluaXRlbHkuCiAgZm9yKHVuc2lnbmVkIGk9MDtpPDUwMDA7KytpKSBicF9jaGFyKCZzLCdYJyk7CiAgYXNzZXJ0KGJwX3BvbGwoJnMsMzAsMCwwLDApPT0xKTsKICBzdHJ1Y3QgYnBfY29yZSBmcm96ZW49czsKICBicF9zdGFnZSgmcywibGF0ZSIsMzEpO2JwX2NoYXIoJnMsJ1onKTticF9wb2xsKCZzLDEwMCw5MDAwLDkwMDAsMCk7CiAgYXNzZXJ0KCFtZW1jbXAoJnMsJmZyb3plbixzaXplb2YocykpKTsKICBzPShzdHJ1Y3QgYnBfY29yZSl7LmxpbWl0PTEyMCwuc3RhbGw9MzB9OwogIGZvcih1bnNpZ25lZCBpPTA7aTwxMjA7KytpKSBhc3NlcnQoIWJwX3BvbGwoJnMsaSxpLGkqMzIsMCkpOwogIGFzc2VydChicF9wb2xsKCZzLDEyMCwxMjAsMzg0MCwwKT09Mik7IC8vIGFjdGl2ZSBJL08gaXMgYm91bmRlZCB0b28KICBzPShzdHJ1Y3QgYnBfY29yZSl7LmxpbWl0PTEyMCwuc3RhbGw9MzAsLmNvbnRpbnVvdXM9MX07CiAgYnBfc3RhZ2UoJnMsImNvbnRpbnVvdXMgc3RhcnQiLDApOwogIGFzc2VydChicF9wb2xsKCZzLDMwLDAsMCwwKT09MSAmJiAhcy5mcm96ZW4pOwogIGJwX2NoYXIoJnMsJ0EnKTticF9zdGFnZSgmcywiYWN0aXZpdHkgcmVzdW1lcyIsMzEpOwogIGFzc2VydCghYnBfcG9sbCgmcywzMSwxLDEsMCkgJiYgIXMuZnJvemVuICYmIHMubG9nc1swXVswXT09J0EnKTsKICBhc3NlcnQoYnBfcG9sbCgmcywxMjAsMiwyLDApPT0yICYmICFzLmZyb3plbik7CiAgYnBfc3RhZ2UoJnMsImFmdGVyIGRlYWRsaW5lIiwxMjEpO2JwX2NoYXIoJnMsJ0InKTsKICBhc3NlcnQoYnBfcG9sbCgmcyw2MDAsMywzLDApPT0yICYmICFzLmZyb3plbiAmJiBzLnJlYWRzPT0zKTsKICBhc3NlcnQocy5oaXN0b3J5X2NvdW50PT0zICYmIHMubG9nc1swXVsxXT09J0InKTsKICBzPShzdHJ1Y3QgYnBfY29yZSl7LmxpbWl0PTEyMCwuc3RhbGw9MzB9OwogIGJwX3N0YWdlKCZzLCJmaXJzdCIsMCk7YnBfc3RhZ2UoJnMsInNlY29uZCIsMjkpOwogIGFzc2VydCghYnBfcG9sbCgmcyw1OCwwLDAsMCkpO2Fzc2VydChicF9wb2xsKCZzLDU5LDAsMCwwKT09MSk7CiAgcz0oc3RydWN0IGJwX2NvcmUpey5saW1pdD0xMjAsLnN0YWxsPTMwfTsKICBmb3IodW5zaWduZWQgaT0wO2k8OTk7KytpKSB7IGNoYXIgYlsyMF07c25wcmludGYoYixzaXplb2YoYiksInN0YWdlICV1IixpKTticF9zdGFnZSgmcyxiLGkpOyB9CiAgYXNzZXJ0KCFzdHJjbXAocy5oaXN0b3J5WyhzLmhpc3RvcnlfY291bnQtMSklQlBfSElTVE9SWV0udGV4dCwic3RhZ2UgOTgiKSk7CiAgZm9yKHVuc2lnbmVkIGk9MDtpPDQwOysraSkgeyBjaGFyIGJbMjBdO3NucHJpbnRmKGIsc2l6ZW9mKGIpLCJsaW5lICV1XG4iLGkpO2ZvcihjaGFyICpwPWI7KnA7KytwKWJwX2NoYXIoJnMsKnApOyB9CiAgYXNzZXJ0KCFzdHJjbXAocy5sb2dzWyhzLmxvZ19yb3crQlBfTE9HUy0xKSVCUF9MT0dTXSwibGluZSAzOSIpKTsKICB1bnNpZ25lZCBiZWZvcmU9cy5sb2dfY29sO2JwX2NoYXIoJnMsMjcpO2Fzc2VydChzLmxvZ19jb2w9PWJlZm9yZSk7CiAgLy8gQWN0dWFsIHByb2R1Y3Rpb24gZ2x5cGggcmVuZGVyZXIsIGd1YXJkIGJ5dGVzIGFuZCBwYWRkZWQgc2NhbmxpbmVzLgogIGZvcih1bnNpZ25lZCBzY2FsZT0xO3NjYWxlPD0zO3NjYWxlKz0yKSB7CiAgICB1bnNpZ25lZCB3PTcyMCpzY2FsZSxoPTcwMCpzY2FsZSxyYj13KjQrNjQ7CiAgICBzaXplX3Qgc2l6ZT0oc2l6ZV90KWgqcmI7CiAgICB1bnNpZ25lZCBjaGFyICptZW09bWFsbG9jKHNpemUrMjU2KTthc3NlcnQobWVtKTttZW1zZXQobWVtLDB4NWEsc2l6ZSsyNTYpOwogICAgc3RydWN0IGJwX2Rpc3BsYXkgZD17LmZyYW1lPSh1aW50cHRyX3QpKG1lbSsxMjgpLC5ib3VuZD0xLC53aWR0aD13LC5oZWlnaHQ9aCwuc3RyaWRlPXJiLC5zY2FsZT1zY2FsZX07CiAgICBicF9jbGVhcigmZCk7CiAgICBmb3IodW5zaWduZWQgaT0wO2k8NDg7KytpKSB7IG1lbXNldChkLnByZXZpb3VzW2ldLDB4ZmYsQlBfQ09MUy0xKTtkLnByZXZpb3VzW2ldW0JQX0NPTFMtMV09MDsgfQogICAgYnBfbGluZSgmZCwwLCJUSU1FIDEyMCBVRlMgMDEyMzQ1Njc4OSBBQkMgeHl6IiwweGZmZmZmZmZmKTsKICAgIGJwX2xpbmUoJmQsNDcsImxhc3QgbGluZSIsMHhmZmZmZmZmZik7YnBfbGluZSgmZCw0OCwib3V0IG9mIHJhbmdlIiwweGZmZmZmZmZmKTsKICAgIGZvcih1bnNpZ25lZCBpPTA7aTwxMjg7KytpKSBhc3NlcnQobWVtW2ldPT0weDVhICYmIG1lbVsxMjgrc2l6ZStpXT09MHg1YSk7CiAgICBmb3IodW5zaWduZWQgeT0wO3k8aDsrK3kpIGZvcih1bnNpZ25lZCB4PXcqNDt4PHJiOysreCkgYXNzZXJ0KG1lbVsxMjgrKHNpemVfdCl5KnJiK3hdPT0weDVhKTsKICAgIHVuc2lnbmVkIHdoaXRlPTA7Zm9yKHVuc2lnbmVkIHk9MDt5PDEyKnNjYWxlOysreSlmb3IodW5zaWduZWQgeD0wO3g8NSpzY2FsZTsrK3gpCiAgICAgIHdoaXRlKz0qKHVpbnQzMl90KikobWVtKzEyOCsoc2l6ZV90KXkqcmIreCo0KT09MHhmZmZmZmZmZjsKICAgIGFzc2VydCh3aGl0ZT4wKTsKICAgIHVuc2lnbmVkIGNoYXIgKmNvcHk9bWFsbG9jKHNpemUpO2Fzc2VydChjb3B5KTttZW1jcHkoY29weSxtZW0rMTI4LHNpemUpOwogICAgYnBfbGluZSgmZCwwLCJUSU1FIDEyMCBVRlMgMDEyMzQ1Njc4OSBBQkMgeHl6IiwweGZmZmZmZmZmKTsKICAgIGFzc2VydCghbWVtY21wKGNvcHksbWVtKzEyOCxzaXplKSk7IC8vIGlkZW50aWNhbCBsaW5lIGF2b2lkcyBkZXZpY2UgdHJhZmZpYwogICAgZC55aWVsZF9yZXF1ZXN0ZWQ9MTsKICAgIGJwX2xpbmUoJmQsMCwibXVzdCB5aWVsZCIsMHhmZmZmZmZmZik7YnBfY2xlYXIoJmQpOwogICAgYXNzZXJ0KCFtZW1jbXAoY29weSxtZW0rMTI4LHNpemUpKTsKICAgIGFzc2VydCghc3RyY21wKGQucHJldmlvdXNbMF0sIlRJTUUgMTIwIFVGUyAwMTIzNDU2Nzg5IEFCQyB4eXoiKSk7CiAgICBkLnlpZWxkX3JlcXVlc3RlZD0wOwogICAgYnBfbGluZSgmZCwwLCIiLDB4ZmZmZmZmZmYpOwogICAgZm9yKHVuc2lnbmVkIHk9MDt5PDE0KnNjYWxlOysreSlmb3IodW5zaWduZWQgeD0wO3g8KEJQX0NPTFMtMSkqNipzY2FsZTsrK3gpCiAgICAgIGFzc2VydCgqKHVpbnQzMl90KikobWVtKzEyOCsoc2l6ZV90KXkqcmIreCo0KT09MCk7CiAgICBmcmVlKGNvcHkpO2ZyZWUobWVtKTsKICB9CiAgcHV0cygiUEFTUzogc3RhbGxlZC9hY3RpdmUgZGVhZGxpbmVzLCBpbW11dGFibGUgc3RvcCwgbG9nL2hpc3Rvcnkgcm9sbG92ZXIsIGFjdHVhbCBnbHlwaCBzdG9yZXMgYW5kIHBhZGRlZCBmcmFtZWJ1ZmZlciBib3VuZHMiKTsKfQo=
+// SPDX-License-Identifier: MIT
+#include <assert.h>
+#include <stdint.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include "BootProgressCore.h"
+#include "BootProgressDisplay.h"
+
+int main(void) {
+  struct bp_core s={.limit=120,.stall=30};
+  bp_stage(&s,"start",0);
+  assert(!bp_poll(&s,29,0,0,0));
+  // Console spam does not postpone a stalled boot indefinitely.
+  for(unsigned i=0;i<5000;++i) bp_char(&s,'X');
+  assert(bp_poll(&s,30,0,0,0)==1);
+  struct bp_core frozen=s;
+  bp_stage(&s,"late",31);bp_char(&s,'Z');bp_poll(&s,100,9000,9000,0);
+  assert(!memcmp(&s,&frozen,sizeof(s)));
+  s=(struct bp_core){.limit=120,.stall=30};
+  for(unsigned i=0;i<120;++i) assert(!bp_poll(&s,i,i,i*32,0));
+  assert(bp_poll(&s,120,120,3840,0)==2); // active I/O is bounded too
+  s=(struct bp_core){.limit=120,.stall=30,.continuous=1};
+  bp_stage(&s,"continuous start",0);
+  assert(bp_poll(&s,30,0,0,0)==1 && !s.frozen);
+  bp_char(&s,'A');bp_stage(&s,"activity resumes",31);
+  assert(!bp_poll(&s,31,1,1,0) && !s.frozen && s.logs[0][0]=='A');
+  assert(bp_poll(&s,120,2,2,0)==2 && !s.frozen);
+  bp_stage(&s,"after deadline",121);bp_char(&s,'B');
+  assert(bp_poll(&s,600,3,3,0)==2 && !s.frozen && s.reads==3);
+  assert(s.history_count==3 && s.logs[0][1]=='B');
+  s=(struct bp_core){.limit=120,.stall=30};
+  bp_stage(&s,"first",0);bp_stage(&s,"second",29);
+  assert(!bp_poll(&s,58,0,0,0));assert(bp_poll(&s,59,0,0,0)==1);
+  s=(struct bp_core){.limit=120,.stall=30};
+  for(unsigned i=0;i<99;++i) { char b[20];snprintf(b,sizeof(b),"stage %u",i);bp_stage(&s,b,i); }
+  assert(!strcmp(s.history[(s.history_count-1)%BP_HISTORY].text,"stage 98"));
+  for(unsigned i=0;i<40;++i) { char b[20];snprintf(b,sizeof(b),"line %u\n",i);for(char *p=b;*p;++p)bp_char(&s,*p); }
+  assert(!strcmp(s.logs[(s.log_row+BP_LOGS-1)%BP_LOGS],"line 39"));
+  unsigned before=s.log_col;bp_char(&s,27);assert(s.log_col==before);
+  // Actual production glyph renderer, guard bytes and padded scanlines.
+  for(unsigned scale=1;scale<=3;scale+=2) {
+    unsigned w=720*scale,h=700*scale,rb=w*4+64;
+    size_t size=(size_t)h*rb;
+    unsigned char *mem=malloc(size+256);assert(mem);memset(mem,0x5a,size+256);
+    struct bp_display d={.frame=(uintptr_t)(mem+128),.bound=1,.width=w,.height=h,.stride=rb,.scale=scale};
+    bp_clear(&d);
+    for(unsigned i=0;i<48;++i) { memset(d.previous[i],0xff,BP_COLS-1);d.previous[i][BP_COLS-1]=0; }
+    bp_line(&d,0,"TIME 120 UFS 0123456789 ABC xyz",0xffffffff);
+    bp_line(&d,47,"last line",0xffffffff);bp_line(&d,48,"out of range",0xffffffff);
+    for(unsigned i=0;i<128;++i) assert(mem[i]==0x5a && mem[128+size+i]==0x5a);
+    for(unsigned y=0;y<h;++y) for(unsigned x=w*4;x<rb;++x) assert(mem[128+(size_t)y*rb+x]==0x5a);
+    unsigned white=0;for(unsigned y=0;y<12*scale;++y)for(unsigned x=0;x<5*scale;++x)
+      white+=*(uint32_t*)(mem+128+(size_t)y*rb+x*4)==0xffffffff;
+    assert(white>0);
+    unsigned char *copy=malloc(size);assert(copy);memcpy(copy,mem+128,size);
+    bp_line(&d,0,"TIME 120 UFS 0123456789 ABC xyz",0xffffffff);
+    assert(!memcmp(copy,mem+128,size)); // identical line avoids device traffic
+    d.yield_requested=1;
+    bp_line(&d,0,"must yield",0xffffffff);bp_clear(&d);
+    assert(!memcmp(copy,mem+128,size));
+    assert(!strcmp(d.previous[0],"TIME 120 UFS 0123456789 ABC xyz"));
+    d.yield_requested=0;
+    bp_line(&d,0,"",0xffffffff);
+    for(unsigned y=0;y<14*scale;++y)for(unsigned x=0;x<(BP_COLS-1)*6*scale;++x)
+      assert(*(uint32_t*)(mem+128+(size_t)y*rb+x*4)==0);
+    free(copy);free(mem);
+  }
+  puts("PASS: stalled/active deadlines, immutable stop, log/history rollover, actual glyph stores and padded framebuffer bounds");
+}

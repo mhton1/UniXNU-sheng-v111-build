@@ -1,1 +1,336 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KLyogRnJlZXN0YW5kaW5nIEMxMSBURlRQLW92ZXItUVJUUiBzZXJ2ZXIgKHNlcnZpY2UgNDA5NiAvIDB4MTAwMCkgZm9yIFNNODU1MCBBRFNQCiAqIHJlbW90ZSBmaWxlc3lzdGVtIGFjY2VzcyAoc2Vuc29yX3BkIC8gYXVkaW9fcGQpLiBaZXJvIHBvbGxpbmcsIGhvc3QtdGVzdGFibGUuICovCiNpZm5kZWYgUUNPTV9URlRQX1FSVFJfSAojZGVmaW5lIFFDT01fVEZUUF9RUlRSX0gKCiNpbmNsdWRlIDxzdGRpbnQuaD4KI2luY2x1ZGUgPHN0ZGRlZi5oPgojaW5jbHVkZSAiUWNvbVFydHIuaCIKCiNkZWZpbmUgUUNPTV9URlRQX1NWQ19JRCAgICAgICA0MDk2dQojZGVmaW5lIFFDT01fVEZUUF9MSVNURU5fUE9SVDAgMHgyMDAwdSAvKiBpbnN0IDAgPSBNUFNTICovCiNkZWZpbmUgUUNPTV9URlRQX0xJU1RFTl9QT1JUMSAweDIwMTB1IC8qIGluc3QgMSA9IEFEU1AgKi8KI2RlZmluZSBRQ09NX1RGVFBfTElTVEVOX1BPUlQyIDB4MjAyMHUgLyogaW5zdCAyID0gU0xQSS9TRU5TT1JTICovCiNkZWZpbmUgUUNPTV9URlRQX0xJU1RFTl9QT1JUMyAweDIwMzB1IC8qIGluc3QgMyA9IENEU1AgKi8KI2RlZmluZSBRQ09NX1RGVFBfTElTVEVOX1BPUlQgIFFDT01fVEZUUF9MSVNURU5fUE9SVDAKI2RlZmluZSBRQ09NX1RGVFBfUE9SVF9NSU4gICAgIDB4MjA0MHUKI2RlZmluZSBRQ09NX1RGVFBfUE9SVF9NQVggICAgIDB4MjA0N3UKI2RlZmluZSBRQ09NX1RGVFBfTUFYX1NFU1NJT05TIDh1CiNkZWZpbmUgUUNPTV9URlRQX01BWF9GSUxFX1NaICAoMjU2dSAqIDEwMjR1KQojZGVmaW5lIFFDT01fVEZUUF9NQVhfQkxLU0laRSAgNTEydQoKdHlwZWRlZiBpbnQgICgqUWNvbVRmdHBSZWFkQ2IpKHZvaWQgKmN0eCwgY29uc3QgY2hhciAqcmVxX3BhdGgsIHVpbnQ4X3QgKipvdXRfYnVmLCB1aW50MzJfdCAqb3V0X2xlbik7CnR5cGVkZWYgaW50ICAoKlFjb21UZnRwV3JpdGVDYikodm9pZCAqY3R4LCBjb25zdCBjaGFyICpyZXFfcGF0aCwgY29uc3QgdWludDhfdCAqYnVmLCB1aW50MzJfdCBsZW4pOwp0eXBlZGVmIHZvaWQgKCpRY29tVGZ0cEZyZWVDYikodm9pZCAqY3R4LCB1aW50OF90ICpidWYpOwp0eXBlZGVmIHZvaWQgKCpRY29tVGZ0cExvZ0NiKSh2b2lkICpjdHgsIGNvbnN0IGNoYXIgKm9wLCBjb25zdCBjaGFyICpwYXRoLCB1aW50MzJfdCBhLCB1aW50MzJfdCBiKTsKCnR5cGVkZWYgc3RydWN0IHsKICAgIHVpbnQ4X3QgICBhY3RpdmU7CiAgICB1aW50OF90ICAgaXNfd3JpdGU7CiAgICB1aW50OF90ICAgZG9uZTsKICAgIHVpbnQ4X3QgICBfcGFkOwogICAgdWludDMyX3QgIGxvY2FsX3BvcnQ7CiAgICB1aW50MzJfdCAgcGVlcl9ub2RlOwogICAgdWludDMyX3QgIHBlZXJfcG9ydDsKICAgIHVpbnQzMl90ICBibGtzaXplOwogICAgdWludDMyX3QgIGRhdGFfbGVuOwogICAgdWludDMyX3QgIGRhdGFfY2FwOwogICAgdWludDhfdCAgKmRhdGE7CiAgICBjaGFyICAgICAgcGF0aFsxNjBdOwp9IFFjb21UZnRwU2Vzc2lvbjsKCnR5cGVkZWYgc3RydWN0IHsKICAgIFFjb21RcnRyICAgICAgICpxcnRyOwogICAgUWNvbVRmdHBSZWFkQ2IgIHJlYWRfY2I7CiAgICBRY29tVGZ0cFdyaXRlQ2Igd3JpdGVfY2I7CiAgICBRY29tVGZ0cEZyZWVDYiAgZnJlZV9jYjsKICAgIFFjb21UZnRwTG9nQ2IgICBsb2dfY2I7CiAgICB2b2lkICAgICAgICAgICAqY2JfY3R4OwogICAgdWludDMyX3QgICAgICAgIHJycV9jb3VudDsKICAgIHVpbnQzMl90ICAgICAgICB3cnFfY291bnQ7CiAgICB1aW50MzJfdCAgICAgICAgc2VydmVkX2NvdW50OwogICAgdWludDMyX3QgICAgICAgIGVub2VudF9jb3VudDsKICAgIFFjb21UZnRwU2Vzc2lvbiBzZXNzW1FDT01fVEZUUF9NQVhfU0VTU0lPTlNdOwp9IFFjb21UZnRwU2VydmVyOwoKc3RhdGljIGlubGluZSB2b2lkIHFjb21fdGZ0cF9pbml0KFFjb21UZnRwU2VydmVyICpzLCBRY29tUXJ0ciAqcSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFFjb21UZnRwUmVhZENiIHJlYWRfY2IsIFFjb21UZnRwRnJlZUNiIGZyZWVfY2IsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBRY29tVGZ0cExvZ0NiIGxvZ19jYiwgdm9pZCAqY2JfY3R4KQp7CiAgICBmb3IgKHNpemVfdCBpID0gMDsgaSA8IHNpemVvZigqcyk7ICsraSkgKCh1aW50OF90ICopcylbaV0gPSAwOwogICAgcy0+cXJ0ciA9IHE7CiAgICBzLT5yZWFkX2NiID0gcmVhZF9jYjsKICAgIHMtPmZyZWVfY2IgPSBmcmVlX2NiOwogICAgcy0+bG9nX2NiID0gbG9nX2NiOwogICAgcy0+Y2JfY3R4ID0gY2JfY3R4OwogICAgZm9yICh1aW50MzJfdCBpID0gMDsgaSA8IFFDT01fVEZUUF9NQVhfU0VTU0lPTlM7ICsraSkgewogICAgICAgIHMtPnNlc3NbaV0ubG9jYWxfcG9ydCA9IFFDT01fVEZUUF9QT1JUX01JTiArIGk7CiAgICB9Cn0KCnN0YXRpYyBpbmxpbmUgdm9pZCBxY29tX3RmdHBfc2V0X3dyaXRlX2NiKFFjb21UZnRwU2VydmVyICpzLCBRY29tVGZ0cFdyaXRlQ2Igd3JpdGVfY2IpCnsKICAgIGlmIChzKSBzLT53cml0ZV9jYiA9IHdyaXRlX2NiOwp9CgpzdGF0aWMgaW5saW5lIHZvaWQgcWNvbV90ZnRwX2Nsb3NlX3Nlc3Npb24oUWNvbVRmdHBTZXJ2ZXIgKnMsIFFjb21UZnRwU2Vzc2lvbiAqc3MpCnsKICAgIGlmIChzcy0+ZGF0YSAmJiBzLT5mcmVlX2NiKSBzLT5mcmVlX2NiKHMtPmNiX2N0eCwgc3MtPmRhdGEpOwogICAgc3MtPmRhdGEgPSBOVUxMOwogICAgc3MtPmRhdGFfbGVuID0gMDsKICAgIHNzLT5kYXRhX2NhcCA9IDA7CiAgICBzcy0+YWN0aXZlID0gMDsKICAgIHNzLT5kb25lID0gMDsKICAgIHNzLT5pc193cml0ZSA9IDA7CiAgICBzcy0+cGF0aFswXSA9IDA7Cn0KCnN0YXRpYyBpbmxpbmUgdm9pZCBxY29tX3RmdHBfc2h1dGRvd24oUWNvbVRmdHBTZXJ2ZXIgKnMpCnsKICAgIGZvciAodWludDMyX3QgaSA9IDA7IGkgPCBRQ09NX1RGVFBfTUFYX1NFU1NJT05TOyArK2kpIHsKICAgICAgICBpZiAocy0+c2Vzc1tpXS5hY3RpdmUpIHFjb21fdGZ0cF9jbG9zZV9zZXNzaW9uKHMsICZzLT5zZXNzW2ldKTsKICAgIH0KfQoKc3RhdGljIGlubGluZSBpbnQgcWNvbV90ZnRwX3N0cmllcShjb25zdCBjaGFyICphLCBjb25zdCBjaGFyICpiKQp7CiAgICB3aGlsZSAoKmEgJiYgKmIpIHsKICAgICAgICBjaGFyIGNhID0gKCphID49ICdBJyAmJiAqYSA8PSAnWicpID8gKGNoYXIpKCphICsgMzIpIDogKmE7CiAgICAgICAgY2hhciBjYiA9ICgqYiA+PSAnQScgJiYgKmIgPD0gJ1onKSA/IChjaGFyKSgqYiArIDMyKSA6ICpiOwogICAgICAgIGlmIChjYSAhPSBjYikgcmV0dXJuIDA7CiAgICAgICAgKythOyArK2I7CiAgICB9CiAgICByZXR1cm4gKCphID09IDAgJiYgKmIgPT0gMCk7Cn0KCnN0YXRpYyBpbmxpbmUgdWludDMyX3QgcWNvbV90ZnRwX3BhcnNlX3UzMihjb25zdCBjaGFyICpwKQp7CiAgICB1aW50MzJfdCB2ID0gMDsKICAgIHdoaWxlICgqcCA+PSAnMCcgJiYgKnAgPD0gJzknKSB7CiAgICAgICAgdiA9IHYgKiAxMHUgKyAodWludDMyX3QpKCpwIC0gJzAnKTsKICAgICAgICArK3A7CiAgICB9CiAgICByZXR1cm4gdjsKfQoKc3RhdGljIGlubGluZSB1aW50MzJfdCBxY29tX3RmdHBfZm10X3UzMihjaGFyICpkc3QsIHVpbnQzMl90IHYpCnsKICAgIGNoYXIgdG1wWzE2XTsKICAgIHVpbnQzMl90IG4gPSAwOwogICAgaWYgKHYgPT0gMHUpIHsgZHN0WzBdID0gJzAnOyBkc3RbMV0gPSAwOyByZXR1cm4gMXU7IH0KICAgIHdoaWxlICh2ICYmIG4gPCAxNXUpIHsgdG1wW24rK10gPSAoY2hhcikoJzAnICsgKHYgJSAxMHUpKTsgdiAvPSAxMHU7IH0KICAgIGZvciAodWludDMyX3QgaSA9IDA7IGkgPCBuOyArK2kpIGRzdFtpXSA9IHRtcFtuIC0gMXUgLSBpXTsKICAgIGRzdFtuXSA9IDA7CiAgICByZXR1cm4gbjsKfQoKc3RhdGljIGlubGluZSB2b2lkIHFjb21fdGZ0cF9zZW5kX2Vycm9yKFFjb21UZnRwU2VydmVyICpzLCB1aW50MzJfdCBmcm9tX3BvcnQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB1aW50MzJfdCBkc3Rfbm9kZSwgdWludDMyX3QgZHN0X3BvcnQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB1aW50MTZfdCBjb2RlLCBjb25zdCBjaGFyICptc2cpCnsKICAgIHVpbnQ4X3QgcGt0Wzk2XTsKICAgIHBrdFswXSA9IDA7IHBrdFsxXSA9IDU7CiAgICBwa3RbMl0gPSAodWludDhfdCkoY29kZSA+PiA4KTsgcGt0WzNdID0gKHVpbnQ4X3QpKGNvZGUgJiAweGZmdSk7CiAgICB1aW50MzJfdCBuID0gMDsKICAgIHdoaWxlIChtc2cgJiYgbXNnW25dICYmIG4gPCA4MHUpIHsgcGt0WzR1ICsgbl0gPSAodWludDhfdCltc2dbbl07ICsrbjsgfQogICAgcGt0WzR1ICsgbl0gPSAwOwogICAgKHZvaWQpcWNvbV9xcnRyX3NlbmRfZGF0YShzLT5xcnRyLCBmcm9tX3BvcnQsIGRzdF9ub2RlLCBkc3RfcG9ydCwgcGt0LCA1dSArIG4pOwp9CgpzdGF0aWMgaW5saW5lIHZvaWQgcWNvbV90ZnRwX3NlbmRfYWNrKFFjb21UZnRwU2VydmVyICpzLCB1aW50MzJfdCBmcm9tX3BvcnQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdWludDMyX3QgZHN0X25vZGUsIHVpbnQzMl90IGRzdF9wb3J0LCB1aW50MTZfdCBibGspCnsKICAgIHVpbnQ4X3QgcGt0WzRdOwogICAgcGt0WzBdID0gMDsgcGt0WzFdID0gNDsKICAgIHBrdFsyXSA9ICh1aW50OF90KShibGsgPj4gOCk7IHBrdFszXSA9ICh1aW50OF90KShibGsgJiAweGZmdSk7CiAgICAodm9pZClxY29tX3FydHJfc2VuZF9kYXRhKHMtPnFydHIsIGZyb21fcG9ydCwgZHN0X25vZGUsIGRzdF9wb3J0LCBwa3QsIDR1KTsKfQoKc3RhdGljIGlubGluZSB2b2lkIHFjb21fdGZ0cF9zZW5kX2RhdGEoUWNvbVRmdHBTZXJ2ZXIgKnMsIFFjb21UZnRwU2Vzc2lvbiAqc3MsIHVpbnQxNl90IGJsaykKewogICAgdWludDhfdCBwa3RbNHUgKyBRQ09NX1RGVFBfTUFYX0JMS1NJWkVdOwogICAgY29uc3QgdWludDMyX3Qgb2ZmID0gKHVpbnQzMl90KShibGsgLSAxdSkgKiBzcy0+Ymxrc2l6ZTsKICAgIGNvbnN0IHVpbnQzMl90IHJlbSA9IChvZmYgPCBzcy0+ZGF0YV9sZW4pID8gKHNzLT5kYXRhX2xlbiAtIG9mZikgOiAwdTsKICAgIGNvbnN0IHVpbnQzMl90IGxlbiA9IChyZW0gPiBzcy0+Ymxrc2l6ZSkgPyBzcy0+Ymxrc2l6ZSA6IHJlbTsKICAgIHBrdFswXSA9IDA7IHBrdFsxXSA9IDM7CiAgICBwa3RbMl0gPSAodWludDhfdCkoYmxrID4+IDgpOyBwa3RbM10gPSAodWludDhfdCkoYmxrICYgMHhmZnUpOwogICAgZm9yICh1aW50MzJfdCBpID0gMDsgaSA8IGxlbjsgKytpKSBwa3RbNHUgKyBpXSA9IHNzLT5kYXRhW29mZiArIGldOwogICAgKHZvaWQpcWNvbV9xcnRyX3NlbmRfZGF0YShzLT5xcnRyLCBzcy0+bG9jYWxfcG9ydCwgc3MtPnBlZXJfbm9kZSwgc3MtPnBlZXJfcG9ydCwgcGt0LCA0dSArIGxlbik7CiAgICBpZiAobGVuIDwgc3MtPmJsa3NpemUpIHNzLT5kb25lID0gMXU7Cn0KCnN0YXRpYyBpbmxpbmUgdWludDMyX3QgcWNvbV90ZnRwX2FwcGVuZF9rdih1aW50OF90ICpidWYsIHVpbnQzMl90IHBvcywgdWludDMyX3QgY2FwLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgY29uc3QgY2hhciAqaywgY29uc3QgY2hhciAqdikKewogICAgdWludDMyX3Qga2wgPSAwLCB2bCA9IDA7CiAgICB3aGlsZSAoa1trbF0pICsra2w7CiAgICB3aGlsZSAodlt2bF0pICsrdmw7CiAgICBpZiAocG9zICsga2wgKyAxdSArIHZsICsgMXUgPiBjYXApIHJldHVybiBwb3M7CiAgICBmb3IgKHVpbnQzMl90IGkgPSAwOyBpIDwga2w7ICsraSkgYnVmW3BvcysrXSA9ICh1aW50OF90KWtbaV07CiAgICBidWZbcG9zKytdID0gMDsKICAgIGZvciAodWludDMyX3QgaSA9IDA7IGkgPCB2bDsgKytpKSBidWZbcG9zKytdID0gKHVpbnQ4X3QpdltpXTsKICAgIGJ1Zltwb3MrK10gPSAwOwogICAgcmV0dXJuIHBvczsKfQoKc3RhdGljIGlubGluZSB2b2lkIHFjb21fdGZ0cF9vbl9wYWNrZXQoUWNvbVRmdHBTZXJ2ZXIgKnMsIHVpbnQzMl90IGRzdF9wb3J0LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB1aW50MzJfdCBzcmNfbm9kZSwgdWludDMyX3Qgc3JjX3BvcnQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbnN0IHVpbnQ4X3QgKmRhdGEsIHVpbnQzMl90IGxlbikKewogICAgaWYgKCFzIHx8ICFzLT5xcnRyIHx8ICFkYXRhIHx8IGxlbiA8IDJ1KSByZXR1cm47CiAgICBjb25zdCB1aW50MTZfdCBvcCA9ICh1aW50MTZfdCkoKCh1aW50MTZfdClkYXRhWzBdIDw8IDgpIHwgZGF0YVsxXSk7CgogICAgY29uc3QgaW50IGlzX2xpc3RlbiA9IChkc3RfcG9ydCA+PSBRQ09NX1RGVFBfTElTVEVOX1BPUlQwICYmIGRzdF9wb3J0IDwgUUNPTV9URlRQX1BPUlRfTUlOKTsKICAgIGlmIChpc19saXN0ZW4gJiYgKG9wID09IDF1IHx8IG9wID09IDJ1KSkgewogICAgICAgIC8qIFBhcnNlIE5VTC10ZXJtaW5hdGVkIHN0cmluZ3Mgc3RyaWN0bHkgd2l0aGluIFsyLCBsZW4pLiAqLwogICAgICAgIGNvbnN0IGNoYXIgKnBhcnRzWzE2XTsKICAgICAgICB1aW50MzJfdCBucGFydHMgPSAwOwogICAgICAgIHVpbnQzMl90IHBvcyA9IDJ1OwogICAgICAgIHdoaWxlIChwb3MgPCBsZW4gJiYgbnBhcnRzIDwgMTZ1KSB7CiAgICAgICAgICAgIHVpbnQzMl90IHN0YXJ0ID0gcG9zOwogICAgICAgICAgICB3aGlsZSAocG9zIDwgbGVuICYmIGRhdGFbcG9zXSAhPSAwKSArK3BvczsKICAgICAgICAgICAgaWYgKHBvcyA+PSBsZW4pIGJyZWFrOyAvKiB1bnRlcm1pbmF0ZWQgc3RyaW5nICovCiAgICAgICAgICAgIHBhcnRzW25wYXJ0cysrXSA9IChjb25zdCBjaGFyICopKGRhdGEgKyBzdGFydCk7CiAgICAgICAgICAgICsrcG9zOwogICAgICAgIH0KICAgICAgICBpZiAobnBhcnRzID09IDB1KSByZXR1cm47CiAgICAgICAgY29uc3QgY2hhciAqZm5hbWUgPSBwYXJ0c1swXTsKCiAgICAgICAgUWNvbVRmdHBTZXNzaW9uICpzcyA9IE5VTEw7CiAgICAgICAgZm9yICh1aW50MzJfdCBpID0gMDsgaSA8IFFDT01fVEZUUF9NQVhfU0VTU0lPTlM7ICsraSkgewogICAgICAgICAgICBpZiAoIXMtPnNlc3NbaV0uYWN0aXZlKSB7IHNzID0gJnMtPnNlc3NbaV07IGJyZWFrOyB9CiAgICAgICAgfQogICAgICAgIGlmICghc3MpIHsKICAgICAgICAgICAgZm9yICh1aW50MzJfdCBpID0gMDsgaSA8IFFDT01fVEZUUF9NQVhfU0VTU0lPTlM7ICsraSkgewogICAgICAgICAgICAgICAgaWYgKHMtPnNlc3NbaV0uZG9uZSkgeyBxY29tX3RmdHBfY2xvc2Vfc2Vzc2lvbihzLCAmcy0+c2Vzc1tpXSk7IHNzID0gJnMtPnNlc3NbaV07IGJyZWFrOyB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgaWYgKCFzcykgewogICAgICAgICAgICBxY29tX3RmdHBfY2xvc2Vfc2Vzc2lvbihzLCAmcy0+c2Vzc1swXSk7CiAgICAgICAgICAgIHNzID0gJnMtPnNlc3NbMF07CiAgICAgICAgfQoKICAgICAgICBpZiAob3AgPT0gMXUpIHsKICAgICAgICAgICAgcy0+cnJxX2NvdW50Kys7CiAgICAgICAgICAgIHVpbnQ4X3QgKmZidWYgPSBOVUxMOwogICAgICAgICAgICB1aW50MzJfdCBmbGVuID0gMDsKICAgICAgICAgICAgY29uc3QgaW50IG9rID0gKHMtPnJlYWRfY2IgJiYgcy0+cmVhZF9jYihzLT5jYl9jdHgsIGZuYW1lLCAmZmJ1ZiwgJmZsZW4pID09IDApOwogICAgICAgICAgICBpZiAoIW9rKSB7CiAgICAgICAgICAgICAgICBzLT5lbm9lbnRfY291bnQrKzsKICAgICAgICAgICAgICAgIGlmIChzLT5sb2dfY2IpIHMtPmxvZ19jYihzLT5jYl9jdHgsICJSUlFfTUlTUyIsIGZuYW1lLCBzcmNfbm9kZSwgc3JjX3BvcnQpOwogICAgICAgICAgICAgICAgcWNvbV90ZnRwX3NlbmRfZXJyb3Iocywgc3MtPmxvY2FsX3BvcnQsIHNyY19ub2RlLCBzcmNfcG9ydCwgMXUsICJGaWxlIG5vdCBmb3VuZCIpOwogICAgICAgICAgICAgICAgcmV0dXJuOwogICAgICAgICAgICB9CiAgICAgICAgICAgIHMtPnNlcnZlZF9jb3VudCsrOwogICAgICAgICAgICBzcy0+YWN0aXZlID0gMXU7CiAgICAgICAgICAgIHNzLT5pc193cml0ZSA9IDB1OwogICAgICAgICAgICBzcy0+ZG9uZSA9IDB1OwogICAgICAgICAgICBzcy0+cGVlcl9ub2RlID0gc3JjX25vZGU7CiAgICAgICAgICAgIHNzLT5wZWVyX3BvcnQgPSBzcmNfcG9ydDsKICAgICAgICAgICAgc3MtPmJsa3NpemUgPSA1MTJ1OwogICAgICAgICAgICBzcy0+ZGF0YSA9IGZidWY7CiAgICAgICAgICAgIHNzLT5kYXRhX2xlbiA9IGZsZW47CgogICAgICAgICAgICB1aW50OF90IG9hY2tbMTkyXTsKICAgICAgICAgICAgb2Fja1swXSA9IDA7IG9hY2tbMV0gPSA2OwogICAgICAgICAgICB1aW50MzJfdCBvcG9zID0gMnU7CiAgICAgICAgICAgIGludCBoYXNfb2FjayA9IDA7CiAgICAgICAgICAgIGZvciAodWludDMyX3QgaSA9IDJ1OyBpICsgMXUgPCBucGFydHM7IGkgKz0gMnUpIHsKICAgICAgICAgICAgICAgIGNvbnN0IGNoYXIgKmsgPSBwYXJ0c1tpXSwgKnYgPSBwYXJ0c1tpICsgMXVdOwogICAgICAgICAgICAgICAgaWYgKHFjb21fdGZ0cF9zdHJpZXEoaywgImJsa3NpemUiKSkgewogICAgICAgICAgICAgICAgICAgIHVpbnQzMl90IHJlcSA9IHFjb21fdGZ0cF9wYXJzZV91MzIodik7CiAgICAgICAgICAgICAgICAgICAgaWYgKHJlcSA8IDY0dSkgcmVxID0gNjR1OwogICAgICAgICAgICAgICAgICAgIGlmIChyZXEgPiBRQ09NX1RGVFBfTUFYX0JMS1NJWkUpIHJlcSA9IFFDT01fVEZUUF9NQVhfQkxLU0laRTsKICAgICAgICAgICAgICAgICAgICBzcy0+Ymxrc2l6ZSA9IHJlcTsKICAgICAgICAgICAgICAgICAgICBjaGFyIG5iWzE2XTsgcWNvbV90ZnRwX2ZtdF91MzIobmIsIHNzLT5ibGtzaXplKTsKICAgICAgICAgICAgICAgICAgICBvcG9zID0gcWNvbV90ZnRwX2FwcGVuZF9rdihvYWNrLCBvcG9zLCBzaXplb2Yob2FjayksICJibGtzaXplIiwgbmIpOwogICAgICAgICAgICAgICAgICAgIGhhc19vYWNrID0gMTsKICAgICAgICAgICAgICAgIH0gZWxzZSBpZiAocWNvbV90ZnRwX3N0cmllcShrLCAidHNpemUiKSkgewogICAgICAgICAgICAgICAgICAgIGNoYXIgbmJbMTZdOyBxY29tX3RmdHBfZm10X3UzMihuYiwgZmxlbik7CiAgICAgICAgICAgICAgICAgICAgb3BvcyA9IHFjb21fdGZ0cF9hcHBlbmRfa3Yob2Fjaywgb3Bvcywgc2l6ZW9mKG9hY2spLCAidHNpemUiLCBuYik7CiAgICAgICAgICAgICAgICAgICAgaGFzX29hY2sgPSAxOwogICAgICAgICAgICAgICAgfSBlbHNlIGlmIChxY29tX3RmdHBfc3RyaWVxKGssICJyc2l6ZSIpKSB7CiAgICAgICAgICAgICAgICAgICAgY2hhciBuYlsxNl07IHFjb21fdGZ0cF9mbXRfdTMyKG5iLCBmbGVuKTsKICAgICAgICAgICAgICAgICAgICBvcG9zID0gcWNvbV90ZnRwX2FwcGVuZF9rdihvYWNrLCBvcG9zLCBzaXplb2Yob2FjayksICJyc2l6ZSIsIG5iKTsKICAgICAgICAgICAgICAgICAgICBoYXNfb2FjayA9IDE7CiAgICAgICAgICAgICAgICB9IGVsc2UgaWYgKHFjb21fdGZ0cF9zdHJpZXEoaywgIndzaXplIikpIHsKICAgICAgICAgICAgICAgICAgICBvcG9zID0gcWNvbV90ZnRwX2FwcGVuZF9rdihvYWNrLCBvcG9zLCBzaXplb2Yob2FjayksICJ3c2l6ZSIsICIxIik7CiAgICAgICAgICAgICAgICAgICAgaGFzX29hY2sgPSAxOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChzLT5sb2dfY2IpIHMtPmxvZ19jYihzLT5jYl9jdHgsICJSUlFfSElUIiwgZm5hbWUsIGZsZW4sIHNzLT5ibGtzaXplKTsKICAgICAgICAgICAgaWYgKGhhc19vYWNrKSB7CiAgICAgICAgICAgICAgICAodm9pZClxY29tX3FydHJfc2VuZF9kYXRhKHMtPnFydHIsIHNzLT5sb2NhbF9wb3J0LCBzcmNfbm9kZSwgc3JjX3BvcnQsIG9hY2ssIG9wb3MpOwogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgcWNvbV90ZnRwX3NlbmRfZGF0YShzLCBzcywgMXUpOwogICAgICAgICAgICB9CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgcy0+d3JxX2NvdW50Kys7CiAgICAgICAgICAgIHNzLT5hY3RpdmUgPSAxdTsKICAgICAgICAgICAgc3MtPmlzX3dyaXRlID0gMXU7CiAgICAgICAgICAgIHNzLT5kb25lID0gMHU7CiAgICAgICAgICAgIHNzLT5wZWVyX25vZGUgPSBzcmNfbm9kZTsKICAgICAgICAgICAgc3MtPnBlZXJfcG9ydCA9IHNyY19wb3J0OwogICAgICAgICAgICBzcy0+Ymxrc2l6ZSA9IDUxMnU7CiAgICAgICAgICAgIHNzLT5kYXRhID0gTlVMTDsKICAgICAgICAgICAgc3MtPmRhdGFfbGVuID0gMDsKICAgICAgICAgICAgc3MtPmRhdGFfY2FwID0gMDsKICAgICAgICAgICAgc2l6ZV90IGZuID0gMDsKICAgICAgICAgICAgd2hpbGUgKGZuYW1lW2ZuXSAmJiBmbiArIDF1IDwgc2l6ZW9mKHNzLT5wYXRoKSkgeyBzcy0+cGF0aFtmbl0gPSBmbmFtZVtmbl07ICsrZm47IH0KICAgICAgICAgICAgc3MtPnBhdGhbZm5dID0gMDsKICAgICAgICAgICAgdWludDhfdCBvYWNrWzEyOF07CiAgICAgICAgICAgIG9hY2tbMF0gPSAwOyBvYWNrWzFdID0gNjsKICAgICAgICAgICAgdWludDMyX3Qgb3BvcyA9IDJ1OwogICAgICAgICAgICBpbnQgaGFzX29hY2sgPSAwOwogICAgICAgICAgICBmb3IgKHVpbnQzMl90IGkgPSAydTsgaSArIDF1IDwgbnBhcnRzOyBpICs9IDJ1KSB7CiAgICAgICAgICAgICAgICBpZiAocWNvbV90ZnRwX3N0cmllcShwYXJ0c1tpXSwgImJsa3NpemUiKSkgewogICAgICAgICAgICAgICAgICAgIHVpbnQzMl90IHJlcSA9IHFjb21fdGZ0cF9wYXJzZV91MzIocGFydHNbaSArIDF1XSk7CiAgICAgICAgICAgICAgICAgICAgaWYgKHJlcSA8IDY0dSkgcmVxID0gNjR1OwogICAgICAgICAgICAgICAgICAgIGlmIChyZXEgPiBRQ09NX1RGVFBfTUFYX0JMS1NJWkUpIHJlcSA9IFFDT01fVEZUUF9NQVhfQkxLU0laRTsKICAgICAgICAgICAgICAgICAgICBzcy0+Ymxrc2l6ZSA9IHJlcTsKICAgICAgICAgICAgICAgICAgICBjaGFyIG5iWzE2XTsgcWNvbV90ZnRwX2ZtdF91MzIobmIsIHNzLT5ibGtzaXplKTsKICAgICAgICAgICAgICAgICAgICBvcG9zID0gcWNvbV90ZnRwX2FwcGVuZF9rdihvYWNrLCBvcG9zLCBzaXplb2Yob2FjayksICJibGtzaXplIiwgbmIpOwogICAgICAgICAgICAgICAgICAgIGhhc19vYWNrID0gMTsKICAgICAgICAgICAgICAgIH0gZWxzZSBpZiAocWNvbV90ZnRwX3N0cmllcShwYXJ0c1tpXSwgIndzaXplIikpIHsKICAgICAgICAgICAgICAgICAgICBvcG9zID0gcWNvbV90ZnRwX2FwcGVuZF9rdihvYWNrLCBvcG9zLCBzaXplb2Yob2FjayksICJ3c2l6ZSIsICIxIik7CiAgICAgICAgICAgICAgICAgICAgaGFzX29hY2sgPSAxOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChzLT5sb2dfY2IpIHMtPmxvZ19jYihzLT5jYl9jdHgsICJXUlEiLCBmbmFtZSwgc3JjX25vZGUsIHNyY19wb3J0KTsKICAgICAgICAgICAgaWYgKGhhc19vYWNrKSB7CiAgICAgICAgICAgICAgICAodm9pZClxY29tX3FydHJfc2VuZF9kYXRhKHMtPnFydHIsIHNzLT5sb2NhbF9wb3J0LCBzcmNfbm9kZSwgc3JjX3BvcnQsIG9hY2ssIG9wb3MpOwogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgcWNvbV90ZnRwX3NlbmRfYWNrKHMsIHNzLT5sb2NhbF9wb3J0LCBzcmNfbm9kZSwgc3JjX3BvcnQsIDB1KTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm47CiAgICB9CgogICAgaWYgKGRzdF9wb3J0ID49IFFDT01fVEZUUF9QT1JUX01JTiAmJiBkc3RfcG9ydCA8PSBRQ09NX1RGVFBfUE9SVF9NQVgpIHsKICAgICAgICBRY29tVGZ0cFNlc3Npb24gKnNzID0gJnMtPnNlc3NbZHN0X3BvcnQgLSBRQ09NX1RGVFBfUE9SVF9NSU5dOwogICAgICAgIGlmICghc3MtPmFjdGl2ZSkgcmV0dXJuOwogICAgICAgIGlmIChvcCA9PSA0dSAmJiAhc3MtPmlzX3dyaXRlICYmIGxlbiA+PSA0dSkgewogICAgICAgICAgICBjb25zdCB1aW50MTZfdCBhY2tfYmxrID0gKHVpbnQxNl90KSgoKHVpbnQxNl90KWRhdGFbMl0gPDwgOCkgfCBkYXRhWzNdKTsKICAgICAgICAgICAgaWYgKHNzLT5kb25lKSB7CiAgICAgICAgICAgICAgICBxY29tX3RmdHBfY2xvc2Vfc2Vzc2lvbihzLCBzcyk7CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBxY29tX3RmdHBfc2VuZF9kYXRhKHMsIHNzLCAodWludDE2X3QpKGFja19ibGsgKyAxdSkpOwogICAgICAgICAgICB9CiAgICAgICAgfSBlbHNlIGlmIChvcCA9PSAzdSAmJiBzcy0+aXNfd3JpdGUgJiYgbGVuID49IDR1KSB7CiAgICAgICAgICAgIGNvbnN0IHVpbnQxNl90IGJsayA9ICh1aW50MTZfdCkoKCh1aW50MTZfdClkYXRhWzJdIDw8IDgpIHwgZGF0YVszXSk7CiAgICAgICAgICAgIGNvbnN0IHVpbnQzMl90IGRsZW4gPSBsZW4gLSA0dTsKICAgICAgICAgICAgcWNvbV90ZnRwX3NlbmRfYWNrKHMsIHNzLT5sb2NhbF9wb3J0LCBzcy0+cGVlcl9ub2RlLCBzcy0+cGVlcl9wb3J0LCBibGspOwogICAgICAgICAgICBpZiAoZGxlbiA8IHNzLT5ibGtzaXplKSB7CiAgICAgICAgICAgICAgICBpZiAocy0+d3JpdGVfY2IgJiYgc3MtPnBhdGhbMF0pIHsKICAgICAgICAgICAgICAgICAgICAodm9pZClzLT53cml0ZV9jYihzLT5jYl9jdHgsIHNzLT5wYXRoLCBzcy0+ZGF0YSwgc3MtPmRhdGFfbGVuKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHFjb21fdGZ0cF9jbG9zZV9zZXNzaW9uKHMsIHNzKTsKICAgICAgICAgICAgfQogICAgICAgIH0gZWxzZSBpZiAob3AgPT0gNXUpIHsKICAgICAgICAgICAgcWNvbV90ZnRwX2Nsb3NlX3Nlc3Npb24ocywgc3MpOwogICAgICAgIH0KICAgIH0KfQoKI2VuZGlmIC8qIFFDT01fVEZUUF9RUlRSX0ggKi8K
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+/* Freestanding C11 TFTP-over-QRTR server (service 4096 / 0x1000) for SM8550 ADSP
+ * remote filesystem access (sensor_pd / audio_pd). Zero polling, host-testable. */
+#ifndef QCOM_TFTP_QRTR_H
+#define QCOM_TFTP_QRTR_H
+
+#include <stdint.h>
+#include <stddef.h>
+#include "QcomQrtr.h"
+
+#define QCOM_TFTP_SVC_ID       4096u
+#define QCOM_TFTP_LISTEN_PORT0 0x2000u /* inst 0 = MPSS */
+#define QCOM_TFTP_LISTEN_PORT1 0x2010u /* inst 1 = ADSP */
+#define QCOM_TFTP_LISTEN_PORT2 0x2020u /* inst 2 = SLPI/SENSORS */
+#define QCOM_TFTP_LISTEN_PORT3 0x2030u /* inst 3 = CDSP */
+#define QCOM_TFTP_LISTEN_PORT  QCOM_TFTP_LISTEN_PORT0
+#define QCOM_TFTP_PORT_MIN     0x2040u
+#define QCOM_TFTP_PORT_MAX     0x2047u
+#define QCOM_TFTP_MAX_SESSIONS 8u
+#define QCOM_TFTP_MAX_FILE_SZ  (256u * 1024u)
+#define QCOM_TFTP_MAX_BLKSIZE  512u
+
+typedef int  (*QcomTftpReadCb)(void *ctx, const char *req_path, uint8_t **out_buf, uint32_t *out_len);
+typedef int  (*QcomTftpWriteCb)(void *ctx, const char *req_path, const uint8_t *buf, uint32_t len);
+typedef void (*QcomTftpFreeCb)(void *ctx, uint8_t *buf);
+typedef void (*QcomTftpLogCb)(void *ctx, const char *op, const char *path, uint32_t a, uint32_t b);
+
+typedef struct {
+    uint8_t   active;
+    uint8_t   is_write;
+    uint8_t   done;
+    uint8_t   _pad;
+    uint32_t  local_port;
+    uint32_t  peer_node;
+    uint32_t  peer_port;
+    uint32_t  blksize;
+    uint32_t  data_len;
+    uint32_t  data_cap;
+    uint8_t  *data;
+    char      path[160];
+} QcomTftpSession;
+
+typedef struct {
+    QcomQrtr       *qrtr;
+    QcomTftpReadCb  read_cb;
+    QcomTftpWriteCb write_cb;
+    QcomTftpFreeCb  free_cb;
+    QcomTftpLogCb   log_cb;
+    void           *cb_ctx;
+    uint32_t        rrq_count;
+    uint32_t        wrq_count;
+    uint32_t        served_count;
+    uint32_t        enoent_count;
+    QcomTftpSession sess[QCOM_TFTP_MAX_SESSIONS];
+} QcomTftpServer;
+
+static inline void qcom_tftp_init(QcomTftpServer *s, QcomQrtr *q,
+                                  QcomTftpReadCb read_cb, QcomTftpFreeCb free_cb,
+                                  QcomTftpLogCb log_cb, void *cb_ctx)
+{
+    for (size_t i = 0; i < sizeof(*s); ++i) ((uint8_t *)s)[i] = 0;
+    s->qrtr = q;
+    s->read_cb = read_cb;
+    s->free_cb = free_cb;
+    s->log_cb = log_cb;
+    s->cb_ctx = cb_ctx;
+    for (uint32_t i = 0; i < QCOM_TFTP_MAX_SESSIONS; ++i) {
+        s->sess[i].local_port = QCOM_TFTP_PORT_MIN + i;
+    }
+}
+
+static inline void qcom_tftp_set_write_cb(QcomTftpServer *s, QcomTftpWriteCb write_cb)
+{
+    if (s) s->write_cb = write_cb;
+}
+
+static inline void qcom_tftp_close_session(QcomTftpServer *s, QcomTftpSession *ss)
+{
+    if (ss->data && s->free_cb) s->free_cb(s->cb_ctx, ss->data);
+    ss->data = NULL;
+    ss->data_len = 0;
+    ss->data_cap = 0;
+    ss->active = 0;
+    ss->done = 0;
+    ss->is_write = 0;
+    ss->path[0] = 0;
+}
+
+static inline void qcom_tftp_shutdown(QcomTftpServer *s)
+{
+    for (uint32_t i = 0; i < QCOM_TFTP_MAX_SESSIONS; ++i) {
+        if (s->sess[i].active) qcom_tftp_close_session(s, &s->sess[i]);
+    }
+}
+
+static inline int qcom_tftp_strieq(const char *a, const char *b)
+{
+    while (*a && *b) {
+        char ca = (*a >= 'A' && *a <= 'Z') ? (char)(*a + 32) : *a;
+        char cb = (*b >= 'A' && *b <= 'Z') ? (char)(*b + 32) : *b;
+        if (ca != cb) return 0;
+        ++a; ++b;
+    }
+    return (*a == 0 && *b == 0);
+}
+
+static inline uint32_t qcom_tftp_parse_u32(const char *p)
+{
+    uint32_t v = 0;
+    while (*p >= '0' && *p <= '9') {
+        v = v * 10u + (uint32_t)(*p - '0');
+        ++p;
+    }
+    return v;
+}
+
+static inline uint32_t qcom_tftp_fmt_u32(char *dst, uint32_t v)
+{
+    char tmp[16];
+    uint32_t n = 0;
+    if (v == 0u) { dst[0] = '0'; dst[1] = 0; return 1u; }
+    while (v && n < 15u) { tmp[n++] = (char)('0' + (v % 10u)); v /= 10u; }
+    for (uint32_t i = 0; i < n; ++i) dst[i] = tmp[n - 1u - i];
+    dst[n] = 0;
+    return n;
+}
+
+static inline void qcom_tftp_send_error(QcomTftpServer *s, uint32_t from_port,
+                                        uint32_t dst_node, uint32_t dst_port,
+                                        uint16_t code, const char *msg)
+{
+    uint8_t pkt[96];
+    pkt[0] = 0; pkt[1] = 5;
+    pkt[2] = (uint8_t)(code >> 8); pkt[3] = (uint8_t)(code & 0xffu);
+    uint32_t n = 0;
+    while (msg && msg[n] && n < 80u) { pkt[4u + n] = (uint8_t)msg[n]; ++n; }
+    pkt[4u + n] = 0;
+    (void)qcom_qrtr_send_data(s->qrtr, from_port, dst_node, dst_port, pkt, 5u + n);
+}
+
+static inline void qcom_tftp_send_ack(QcomTftpServer *s, uint32_t from_port,
+                                      uint32_t dst_node, uint32_t dst_port, uint16_t blk)
+{
+    uint8_t pkt[4];
+    pkt[0] = 0; pkt[1] = 4;
+    pkt[2] = (uint8_t)(blk >> 8); pkt[3] = (uint8_t)(blk & 0xffu);
+    (void)qcom_qrtr_send_data(s->qrtr, from_port, dst_node, dst_port, pkt, 4u);
+}
+
+static inline void qcom_tftp_send_data(QcomTftpServer *s, QcomTftpSession *ss, uint16_t blk)
+{
+    uint8_t pkt[4u + QCOM_TFTP_MAX_BLKSIZE];
+    const uint32_t off = (uint32_t)(blk - 1u) * ss->blksize;
+    const uint32_t rem = (off < ss->data_len) ? (ss->data_len - off) : 0u;
+    const uint32_t len = (rem > ss->blksize) ? ss->blksize : rem;
+    pkt[0] = 0; pkt[1] = 3;
+    pkt[2] = (uint8_t)(blk >> 8); pkt[3] = (uint8_t)(blk & 0xffu);
+    for (uint32_t i = 0; i < len; ++i) pkt[4u + i] = ss->data[off + i];
+    (void)qcom_qrtr_send_data(s->qrtr, ss->local_port, ss->peer_node, ss->peer_port, pkt, 4u + len);
+    if (len < ss->blksize) ss->done = 1u;
+}
+
+static inline uint32_t qcom_tftp_append_kv(uint8_t *buf, uint32_t pos, uint32_t cap,
+                                           const char *k, const char *v)
+{
+    uint32_t kl = 0, vl = 0;
+    while (k[kl]) ++kl;
+    while (v[vl]) ++vl;
+    if (pos + kl + 1u + vl + 1u > cap) return pos;
+    for (uint32_t i = 0; i < kl; ++i) buf[pos++] = (uint8_t)k[i];
+    buf[pos++] = 0;
+    for (uint32_t i = 0; i < vl; ++i) buf[pos++] = (uint8_t)v[i];
+    buf[pos++] = 0;
+    return pos;
+}
+
+static inline void qcom_tftp_on_packet(QcomTftpServer *s, uint32_t dst_port,
+                                       uint32_t src_node, uint32_t src_port,
+                                       const uint8_t *data, uint32_t len)
+{
+    if (!s || !s->qrtr || !data || len < 2u) return;
+    const uint16_t op = (uint16_t)(((uint16_t)data[0] << 8) | data[1]);
+
+    const int is_listen = (dst_port >= QCOM_TFTP_LISTEN_PORT0 && dst_port < QCOM_TFTP_PORT_MIN);
+    if (is_listen && (op == 1u || op == 2u)) {
+        /* Parse NUL-terminated strings strictly within [2, len). */
+        const char *parts[16];
+        uint32_t nparts = 0;
+        uint32_t pos = 2u;
+        while (pos < len && nparts < 16u) {
+            uint32_t start = pos;
+            while (pos < len && data[pos] != 0) ++pos;
+            if (pos >= len) break; /* unterminated string */
+            parts[nparts++] = (const char *)(data + start);
+            ++pos;
+        }
+        if (nparts == 0u) return;
+        const char *fname = parts[0];
+
+        QcomTftpSession *ss = NULL;
+        for (uint32_t i = 0; i < QCOM_TFTP_MAX_SESSIONS; ++i) {
+            if (!s->sess[i].active) { ss = &s->sess[i]; break; }
+        }
+        if (!ss) {
+            for (uint32_t i = 0; i < QCOM_TFTP_MAX_SESSIONS; ++i) {
+                if (s->sess[i].done) { qcom_tftp_close_session(s, &s->sess[i]); ss = &s->sess[i]; break; }
+            }
+        }
+        if (!ss) {
+            qcom_tftp_close_session(s, &s->sess[0]);
+            ss = &s->sess[0];
+        }
+
+        if (op == 1u) {
+            s->rrq_count++;
+            uint8_t *fbuf = NULL;
+            uint32_t flen = 0;
+            const int ok = (s->read_cb && s->read_cb(s->cb_ctx, fname, &fbuf, &flen) == 0);
+            if (!ok) {
+                s->enoent_count++;
+                if (s->log_cb) s->log_cb(s->cb_ctx, "RRQ_MISS", fname, src_node, src_port);
+                qcom_tftp_send_error(s, ss->local_port, src_node, src_port, 1u, "File not found");
+                return;
+            }
+            s->served_count++;
+            ss->active = 1u;
+            ss->is_write = 0u;
+            ss->done = 0u;
+            ss->peer_node = src_node;
+            ss->peer_port = src_port;
+            ss->blksize = 512u;
+            ss->data = fbuf;
+            ss->data_len = flen;
+
+            uint8_t oack[192];
+            oack[0] = 0; oack[1] = 6;
+            uint32_t opos = 2u;
+            int has_oack = 0;
+            for (uint32_t i = 2u; i + 1u < nparts; i += 2u) {
+                const char *k = parts[i], *v = parts[i + 1u];
+                if (qcom_tftp_strieq(k, "blksize")) {
+                    uint32_t req = qcom_tftp_parse_u32(v);
+                    if (req < 64u) req = 64u;
+                    if (req > QCOM_TFTP_MAX_BLKSIZE) req = QCOM_TFTP_MAX_BLKSIZE;
+                    ss->blksize = req;
+                    char nb[16]; qcom_tftp_fmt_u32(nb, ss->blksize);
+                    opos = qcom_tftp_append_kv(oack, opos, sizeof(oack), "blksize", nb);
+                    has_oack = 1;
+                } else if (qcom_tftp_strieq(k, "tsize")) {
+                    char nb[16]; qcom_tftp_fmt_u32(nb, flen);
+                    opos = qcom_tftp_append_kv(oack, opos, sizeof(oack), "tsize", nb);
+                    has_oack = 1;
+                } else if (qcom_tftp_strieq(k, "rsize")) {
+                    char nb[16]; qcom_tftp_fmt_u32(nb, flen);
+                    opos = qcom_tftp_append_kv(oack, opos, sizeof(oack), "rsize", nb);
+                    has_oack = 1;
+                } else if (qcom_tftp_strieq(k, "wsize")) {
+                    opos = qcom_tftp_append_kv(oack, opos, sizeof(oack), "wsize", "1");
+                    has_oack = 1;
+                }
+            }
+            if (s->log_cb) s->log_cb(s->cb_ctx, "RRQ_HIT", fname, flen, ss->blksize);
+            if (has_oack) {
+                (void)qcom_qrtr_send_data(s->qrtr, ss->local_port, src_node, src_port, oack, opos);
+            } else {
+                qcom_tftp_send_data(s, ss, 1u);
+            }
+        } else {
+            s->wrq_count++;
+            ss->active = 1u;
+            ss->is_write = 1u;
+            ss->done = 0u;
+            ss->peer_node = src_node;
+            ss->peer_port = src_port;
+            ss->blksize = 512u;
+            ss->data = NULL;
+            ss->data_len = 0;
+            ss->data_cap = 0;
+            size_t fn = 0;
+            while (fname[fn] && fn + 1u < sizeof(ss->path)) { ss->path[fn] = fname[fn]; ++fn; }
+            ss->path[fn] = 0;
+            uint8_t oack[128];
+            oack[0] = 0; oack[1] = 6;
+            uint32_t opos = 2u;
+            int has_oack = 0;
+            for (uint32_t i = 2u; i + 1u < nparts; i += 2u) {
+                if (qcom_tftp_strieq(parts[i], "blksize")) {
+                    uint32_t req = qcom_tftp_parse_u32(parts[i + 1u]);
+                    if (req < 64u) req = 64u;
+                    if (req > QCOM_TFTP_MAX_BLKSIZE) req = QCOM_TFTP_MAX_BLKSIZE;
+                    ss->blksize = req;
+                    char nb[16]; qcom_tftp_fmt_u32(nb, ss->blksize);
+                    opos = qcom_tftp_append_kv(oack, opos, sizeof(oack), "blksize", nb);
+                    has_oack = 1;
+                } else if (qcom_tftp_strieq(parts[i], "wsize")) {
+                    opos = qcom_tftp_append_kv(oack, opos, sizeof(oack), "wsize", "1");
+                    has_oack = 1;
+                }
+            }
+            if (s->log_cb) s->log_cb(s->cb_ctx, "WRQ", fname, src_node, src_port);
+            if (has_oack) {
+                (void)qcom_qrtr_send_data(s->qrtr, ss->local_port, src_node, src_port, oack, opos);
+            } else {
+                qcom_tftp_send_ack(s, ss->local_port, src_node, src_port, 0u);
+            }
+        }
+        return;
+    }
+
+    if (dst_port >= QCOM_TFTP_PORT_MIN && dst_port <= QCOM_TFTP_PORT_MAX) {
+        QcomTftpSession *ss = &s->sess[dst_port - QCOM_TFTP_PORT_MIN];
+        if (!ss->active) return;
+        if (op == 4u && !ss->is_write && len >= 4u) {
+            const uint16_t ack_blk = (uint16_t)(((uint16_t)data[2] << 8) | data[3]);
+            if (ss->done) {
+                qcom_tftp_close_session(s, ss);
+            } else {
+                qcom_tftp_send_data(s, ss, (uint16_t)(ack_blk + 1u));
+            }
+        } else if (op == 3u && ss->is_write && len >= 4u) {
+            const uint16_t blk = (uint16_t)(((uint16_t)data[2] << 8) | data[3]);
+            const uint32_t dlen = len - 4u;
+            qcom_tftp_send_ack(s, ss->local_port, ss->peer_node, ss->peer_port, blk);
+            if (dlen < ss->blksize) {
+                if (s->write_cb && ss->path[0]) {
+                    (void)s->write_cb(s->cb_ctx, ss->path, ss->data, ss->data_len);
+                }
+                qcom_tftp_close_session(s, ss);
+            }
+        } else if (op == 5u) {
+            qcom_tftp_close_session(s, ss);
+        }
+    }
+}
+
+#endif /* QCOM_TFTP_QRTR_H */

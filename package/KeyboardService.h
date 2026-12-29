@@ -1,1 +1,67 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gU2NoZWR1bGluZyBwb2xpY3kgZm9yIHRoZSBXTjgwMzAgd29ya2VyLiBNaWxsaXNlY29uZCBkZWFkbGluZXMgYW5kIGluamVjdGVkIEkvTyBrZWVwIGVycm9yIHJlY292ZXJ5IHRlc3RhYmxlIHdpdGhvdXQgaGFyZHdhcmUuCiNpZm5kZWYgU0hFTkdfS0VZQk9BUkRfU0VSVklDRV9ICiNkZWZpbmUgU0hFTkdfS0VZQk9BUkRfU0VSVklDRV9ICiNpbmNsdWRlIDxzdGRpbnQuaD4KCnN0cnVjdCBLZXlib2FyZFNlcnZpY2UgewogICAgc3RhdGljIGNvbnN0ZXhwciB1aW50MzJfdCBrZWVwYWxpdmVNcyA9IDEyMDAwLCByZXRyeU1zID0gMTAwLCBkcmFpbkJ1ZGdldCA9IDE2OwogICAgdWludDMyX3Qgc2VlbiA9IDAsIHJlYWRGYWlsdXJlcyA9IDAsIGNvbnRyb2xGYWlsdXJlcyA9IDAsIHJlY292ZXJ5VHJpZXMgPSAwOwogICAgdWludDY0X3Qga2VlcGFsaXZlID0gMCwgcmV0cnlEdWUgPSAwLCByZWNvdmVyeUR1ZSA9IDA7CiAgICBib29sIHN0YXRlUGVuZGluZyA9IGZhbHNlLCByZWNvdmVyaW5nID0gZmFsc2U7CgogICAgdGVtcGxhdGUgPHR5cGVuYW1lIElPPiB2b2lkIHN0ZXAoSU8gJmlvKSB7CiAgICAgICAgaWYgKHJlY292ZXJpbmcpIHsKICAgICAgICAgICAgaWYgKGlvLm5vdygpIDwgcmVjb3ZlcnlEdWUpIHJldHVybjsKICAgICAgICAgICAgaWYgKCFpby5yZWNvdmVyKCkpIHsKICAgICAgICAgICAgICAgIGlmIChyZWNvdmVyeVRyaWVzIDwgNSkgKytyZWNvdmVyeVRyaWVzOwogICAgICAgICAgICAgICAgcmVjb3ZlcnlEdWUgPSBpby5ub3coKSArICgxMDAwdSA8PCByZWNvdmVyeVRyaWVzKTsKICAgICAgICAgICAgICAgIHJldHVybjsKICAgICAgICAgICAgfQogICAgICAgICAgICByZWNvdmVyaW5nID0gZmFsc2U7CiAgICAgICAgICAgIHJlY292ZXJ5VHJpZXMgPSByZWFkRmFpbHVyZXMgPSBjb250cm9sRmFpbHVyZXMgPSAwOwogICAgICAgICAgICByZXRyeUR1ZSA9IDA7CiAgICAgICAgICAgIHN0YXRlUGVuZGluZyA9IGlvLmF0dGFjaGVkKCk7CiAgICAgICAgICAgIGtlZXBhbGl2ZSA9IGlvLm5vdygpOwogICAgICAgIH0KICAgICAgICBpZiAocmV0cnlEdWUgJiYgaW8ubm93KCkgPCByZXRyeUR1ZSkgcmV0dXJuOwogICAgICAgIHJldHJ5RHVlID0gMDsKICAgICAgICAvLyBBIGZhaWxlZCByZWFkIGtlZXBzIGl0cyBlZGdlIHBlbmRpbmcuIEEgYm91bmRlZCBiYXRjaCBsZXRzIHRoZSBjYWxsZXIgc2VydmljZSBoYWxsIGFuZCBMRUQgY2hhbmdlcyB1bmRlciBsb2FkLgogICAgICAgIGZvciAodW5zaWduZWQgbiA9IDA7IG4gPCBkcmFpbkJ1ZGdldCAmJiBzZWVuICE9IGlvLmlycXMoKTsgKytuKSB7CiAgICAgICAgICAgIGlmICghaW8ucmVhZCgpKSB7KytyZWFkRmFpbHVyZXM7IHJldHJ5RHVlID0gaW8ubm93KCkgKyByZXRyeU1zOyBicmVhazt9CiAgICAgICAgICAgIGlvLmNvbnN1bWVkKCsrc2Vlbik7CiAgICAgICAgICAgIHJlYWRGYWlsdXJlcyA9IDA7CiAgICAgICAgfQogICAgICAgIGlmICghcmV0cnlEdWUgJiYgaW8ubm93KCkgPj0ga2VlcGFsaXZlKSB7CiAgICAgICAgICAgIGlmICghaW8uYXR0YWNoZWQoKSB8fCBpby5wb3dlcigpKSB7CiAgICAgICAgICAgICAgICBjb250cm9sRmFpbHVyZXMgPSAwOwogICAgICAgICAgICAgICAga2VlcGFsaXZlID0gaW8ubm93KCkgKyBrZWVwYWxpdmVNczsKICAgICAgICAgICAgICAgIC8vIFBvbGwgb25jZSBwZXIgaGVhbHRoIGludGVydmFsIGFzIGluc3VyYW5jZSBhZ2FpbnN0IGEgbWlzc2VkIHJpc2luZyBlZGdlLCBpbmNsdWRpbmcgYW4gYXR0YWNoIGF0IGJvb3QuCiAgICAgICAgICAgICAgICBpZiAoc2VlbiA9PSBpby5pcnFzKCkpIHsKICAgICAgICAgICAgICAgICAgICBpZiAoIWlvLnJlYWQoKSkgeysrcmVhZEZhaWx1cmVzOyByZXRyeUR1ZSA9IGtlZXBhbGl2ZSA9IGlvLm5vdygpICsgcmV0cnlNczt9CiAgICAgICAgICAgICAgICAgICAgZWxzZSByZWFkRmFpbHVyZXMgPSAwOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgaWYgKCsrY29udHJvbEZhaWx1cmVzID09IDEpIHtpby5yZWxlYXNlKCk7IGlvLndha2UoKTsgc3RhdGVQZW5kaW5nID0gaW8uYXR0YWNoZWQoKTt9CiAgICAgICAgICAgICAgICByZXRyeUR1ZSA9IGtlZXBhbGl2ZSA9IGlvLm5vdygpICsgcmV0cnlNczsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBpZiAoIXJldHJ5RHVlICYmIHN0YXRlUGVuZGluZykgewogICAgICAgICAgICBpZiAoaW8uYXBwbHkoKSkge3N0YXRlUGVuZGluZyA9IGZhbHNlOyBjb250cm9sRmFpbHVyZXMgPSAwO30KICAgICAgICAgICAgZWxzZSB7Kytjb250cm9sRmFpbHVyZXM7IHJldHJ5RHVlID0gaW8ubm93KCkgKyByZXRyeU1zO30KICAgICAgICB9CiAgICAgICAgaWYgKHJlYWRGYWlsdXJlcyA+PSAzIHx8IGNvbnRyb2xGYWlsdXJlcyA+PSAzKSB7CiAgICAgICAgICAgIGlvLnJlbGVhc2UoKTsKICAgICAgICAgICAgcmVjb3ZlcmluZyA9IHRydWU7CiAgICAgICAgICAgIHJlY292ZXJ5RHVlID0gaW8ubm93KCkgKyAxMDAwOwogICAgICAgIH0KICAgIH0KCiAgICB1aW50NjRfdCBkZWFkbGluZSh1aW50NjRfdCBub3csIHVpbnQzMl90IGlycXMpIGNvbnN0IHsKICAgICAgICBpZiAocmVjb3ZlcmluZykgcmV0dXJuIHJlY292ZXJ5RHVlOwogICAgICAgIGlmIChyZXRyeUR1ZSkgcmV0dXJuIHJldHJ5RHVlOwogICAgICAgIGlmIChzZWVuICE9IGlycXMgfHwgc3RhdGVQZW5kaW5nKSByZXR1cm4gbm93OwogICAgICAgIHJldHVybiBrZWVwYWxpdmU7CiAgICB9Cn07CiNlbmRpZgo=
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Scheduling policy for the WN8030 worker. Millisecond deadlines and injected I/O keep error recovery testable without hardware.
+#ifndef SHENG_KEYBOARD_SERVICE_H
+#define SHENG_KEYBOARD_SERVICE_H
+#include <stdint.h>
+
+struct KeyboardService {
+    static constexpr uint32_t keepaliveMs = 12000, retryMs = 100, drainBudget = 16;
+    uint32_t seen = 0, readFailures = 0, controlFailures = 0, recoveryTries = 0;
+    uint64_t keepalive = 0, retryDue = 0, recoveryDue = 0;
+    bool statePending = false, recovering = false;
+
+    template <typename IO> void step(IO &io) {
+        if (recovering) {
+            if (io.now() < recoveryDue) return;
+            if (!io.recover()) {
+                if (recoveryTries < 5) ++recoveryTries;
+                recoveryDue = io.now() + (1000u << recoveryTries);
+                return;
+            }
+            recovering = false;
+            recoveryTries = readFailures = controlFailures = 0;
+            retryDue = 0;
+            statePending = io.attached();
+            keepalive = io.now();
+        }
+        if (retryDue && io.now() < retryDue) return;
+        retryDue = 0;
+        // A failed read keeps its edge pending. A bounded batch lets the caller service hall and LED changes under load.
+        for (unsigned n = 0; n < drainBudget && seen != io.irqs(); ++n) {
+            if (!io.read()) {++readFailures; retryDue = io.now() + retryMs; break;}
+            io.consumed(++seen);
+            readFailures = 0;
+        }
+        if (!retryDue && io.now() >= keepalive) {
+            if (!io.attached() || io.power()) {
+                controlFailures = 0;
+                keepalive = io.now() + keepaliveMs;
+                // Poll once per health interval as insurance against a missed rising edge, including an attach at boot.
+                if (seen == io.irqs()) {
+                    if (!io.read()) {++readFailures; retryDue = keepalive = io.now() + retryMs;}
+                    else readFailures = 0;
+                }
+            } else {
+                if (++controlFailures == 1) {io.release(); io.wake(); statePending = io.attached();}
+                retryDue = keepalive = io.now() + retryMs;
+            }
+        }
+        if (!retryDue && statePending) {
+            if (io.apply()) {statePending = false; controlFailures = 0;}
+            else {++controlFailures; retryDue = io.now() + retryMs;}
+        }
+        if (readFailures >= 3 || controlFailures >= 3) {
+            io.release();
+            recovering = true;
+            recoveryDue = io.now() + 1000;
+        }
+    }
+
+    uint64_t deadline(uint64_t now, uint32_t irqs) const {
+        if (recovering) return recoveryDue;
+        if (retryDue) return retryDue;
+        if (seen != irqs || statePending) return now;
+        return keepalive;
+    }
+};
+#endif

@@ -1,1 +1,171 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJCdWlsZCBwaW5uZWQgaG9zdCBJUjMvTklSIGNvbXBpbGVyIHRvb2xzOyBuZXZlciBpbnN0YWxsIGEgcmVuZGVyaW5nIGRyaXZlci4iIiIKaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBoYXNobGliCmltcG9ydCBqc29uCmltcG9ydCBvcwpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKaW1wb3J0IHJlCmltcG9ydCBzaHV0aWwKaW1wb3J0IHN1YnByb2Nlc3MKaW1wb3J0IHN5cwppbXBvcnQgdGFyZmlsZQppbXBvcnQgdXJsbGliLnJlcXVlc3QKZnJvbSBtZXNhX3BhdGNoX2lkZW50aXR5IGltcG9ydCB2YWxpZGF0ZV9yZWNvcmRlZF9wYXRjaGVzCgpwYXJzZXIgPSBhcmdwYXJzZS5Bcmd1bWVudFBhcnNlcihkZXNjcmlwdGlvbj1fX2RvY19fKQpwYXJzZXIuYWRkX2FyZ3VtZW50KCctLXByb2JlJywgYWN0aW9uPSdzdG9yZV90cnVlJywgaGVscD0nQ29tcGlsZSBhbmQgcm91bmR0cmlwIHRoZSBzb3VyY2UtYm91bmQgQTc0MCBzeW50aGV0aWMgdmVydGV4IGZpeHR1cmUnKQphcmdzID0gcGFyc2VyLnBhcnNlX2FyZ3MoKQpST09UID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0KQ0FDSEUgPSBST09UIC8gJy5jYWNoZScKT1VUID0gUk9PVCAvICdidWlsZC9tZXNhLWlyMycKcGlucyA9IGpzb24ubG9hZHMoKFJPT1QgLyAnc2NyaXB0cy9kYXRhL2FkcmVuby1jb21waWxlci1pbnB1dHMuanNvbicpLnJlYWRfdGV4dCgpKQpzb3VyY2UgPSBDQUNIRSAvICdtZXNhLXdvcmsnCnZlbnYgPSBDQUNIRSAvICdtZXNhLXZlbnYnCnRvb2xzID0gQ0FDSEUgLyAnbWVzYS10b29scycKCgpkZWYgcnVuKGNvbW1hbmQsICosIGN3ZD1ST09ULCBsb2c9Tm9uZSwgdGltZW91dD02MCwgZW52PU5vbmUpOgogICAgY29tbWFuZCA9IFtzdHIoeCkgZm9yIHggaW4gY29tbWFuZF0KICAgIGlmIGxvZzoKICAgICAgICB3aXRoIChDQUNIRSAvIGxvZykub3BlbigndycpIGFzIHN0cmVhbToKICAgICAgICAgICAgcmVzdWx0ID0gc3VicHJvY2Vzcy5ydW4oY29tbWFuZCwgY3dkPWN3ZCwgZW52PWVudiwgc3Rkb3V0PXN0cmVhbSwgc3RkZXJyPXN1YnByb2Nlc3MuU1RET1VULCB0aW1lb3V0PXRpbWVvdXQpCiAgICAgICAgaWYgcmVzdWx0LnJldHVybmNvZGU6CiAgICAgICAgICAgIHJhaXNlIFJ1bnRpbWVFcnJvcihsb2cgKyAnOlxuJyArICdcbicuam9pbigoQ0FDSEUgLyBsb2cpLnJlYWRfdGV4dCgpLnNwbGl0bGluZXMoKVstMjA6XSkpCiAgICAgICAgcmV0dXJuICcnCiAgICByZXR1cm4gc3VicHJvY2Vzcy5jaGVja19vdXRwdXQoY29tbWFuZCwgY3dkPWN3ZCwgZW52PWVudiwgdGV4dD1UcnVlLCB0aW1lb3V0PXRpbWVvdXQpLnN0cmlwKCkKCgpDQUNIRS5ta2RpcihleGlzdF9vaz1UcnVlKQppZiBub3QgKHNvdXJjZSAvICcuZ2l0JykuZXhpc3RzKCk6CiAgICBydW4oWydnaXQnLCAnaW5pdCcsIHNvdXJjZV0pCiAgICBydW4oWydnaXQnLCAnLUMnLCBzb3VyY2UsICdyZW1vdGUnLCAnYWRkJywgJ29yaWdpbicsIHBpbnNbJ21lc2EnXVsnbWlycm9yJ11dKQogICAgcnVuKFsnZ2l0JywgJy1DJywgc291cmNlLCAnZmV0Y2gnLCAnLS1kZXB0aD0xJywgJy0tZmlsdGVyPWJsb2I6bm9uZScsICdvcmlnaW4nLCBwaW5zWydtZXNhJ11bJ2NvbW1pdCddXSwgdGltZW91dD0xODApCiAgICBydW4oWydnaXQnLCAnLUMnLCBzb3VyY2UsICdzcGFyc2UtY2hlY2tvdXQnLCAnaW5pdCcsICctLWNvbmUnXSkKICAgIHJ1bihbJ2dpdCcsICctQycsIHNvdXJjZSwgJ3NwYXJzZS1jaGVja291dCcsICdzZXQnLCAqcGluc1snbWVzYSddWydzcGFyc2VfZGlyZWN0b3JpZXMnXV0pCiAgICBydW4oWydnaXQnLCAnLUMnLCBzb3VyY2UsICdjaGVja291dCcsICctLWRldGFjaCcsICdGRVRDSF9IRUFEJ10sIHRpbWVvdXQ9MTgwKQppZiBydW4oWydnaXQnLCAnLUMnLCBzb3VyY2UsICdyZXYtcGFyc2UnLCAnSEVBRCddKSAhPSBwaW5zWydtZXNhJ11bJ2NvbW1pdCddIG9yIFwKICAgICAgICBydW4oWydnaXQnLCAnLUMnLCBzb3VyY2UsICdyZXYtcGFyc2UnLCAnSEVBRF57dHJlZX0nXSkgIT0gcGluc1snbWVzYSddWyd0cmVlJ106CiAgICByYWlzZSBTeXN0ZW1FeGl0KCdQaW5uZWQgTWVzYSBjb21taXQvdHJlZSBkaWZmZXJzJykKIyBBIHByaXN0aW5lIGNoZWNrb3V0IGNhbiByZWNlaXZlIHRoZSB3aG9sZSBzZXF1ZW5jZSBvbmNlLiBFeGlzdGluZyB3b3JrIG11c3QKIyBlcXVhbCBhbGwgcmVjb3JkZWQgcGF0Y2hlczsgdmVyaWZ5IG92ZXJsYXBwaW5nIHBhdGNoZXMgb24gYSB0ZW1wb3JhcnkgY29weS4KY2xlYW4gPSBzdWJwcm9jZXNzLnJ1bihbJ2dpdCcsICctQycsIHNvdXJjZSwgJ2RpZmYnLCAnLS1xdWlldCcsICdIRUFEJ10sIGNhcHR1cmVfb3V0cHV0PVRydWUpLnJldHVybmNvZGUgPT0gMApleHRyYXMgPSBydW4oWydnaXQnLCAnLUMnLCBzb3VyY2UsICdscy1maWxlcycsICctLW90aGVycycsICctLWV4Y2x1ZGUtc3RhbmRhcmQnXSkKaWYgY2xlYW4gYW5kIG5vdCBleHRyYXM6CiAgICBmb3IgbmFtZSBpbiBwaW5zWydwYXRjaGVzJ106CiAgICAgICAgcnVuKFsnZ2l0JywgJy1DJywgc291cmNlLCAnYXBwbHknLCBST09UIC8gbmFtZV0pCnZhbGlkYXRlX3JlY29yZGVkX3BhdGNoZXMoUk9PVCwgc291cmNlLCBwaW5zKQoKaWYgbm90ICh2ZW52IC8gJ2Jpbi9weXRob24nKS5leGlzdHMoKToKICAgIHJ1bihbc3lzLmV4ZWN1dGFibGUsICctbScsICd2ZW52JywgdmVudl0pCnJlcXVpcmVtZW50cyA9IChST09UIC8gJ3NjcmlwdHMvcmVxdWlyZW1lbnRzLWFkcmVuby1jb21waWxlci50eHQnKS5yZWFkX3RleHQoKS5zcGxpdGxpbmVzKCkKZXhwZWN0ZWRfcGFja2FnZXMgPSB7bGluZS5zcGxpdCgnPT0nKVswXS5sb3dlcigpOiBsaW5lLnNwbGl0KCc9PScpWzFdIGZvciBsaW5lIGluIHJlcXVpcmVtZW50cyBpZiBsaW5lLnN0cmlwKCl9Cmluc3RhbGxlZCA9IGpzb24ubG9hZHMocnVuKFt2ZW52IC8gJ2Jpbi9weXRob24nLCAnLWMnLCAnaW1wb3J0IGltcG9ydGxpYi5tZXRhZGF0YSxqc29uOyBwcmludChqc29uLmR1bXBzKHtkLm1ldGFkYXRhWyJOYW1lIl0ubG93ZXIoKTpkLnZlcnNpb24gZm9yIGQgaW4gaW1wb3J0bGliLm1ldGFkYXRhLmRpc3RyaWJ1dGlvbnMoKX0pKSddKSkKaWYgYW55KGluc3RhbGxlZC5nZXQobmFtZSkgIT0gdmVyc2lvbiBmb3IgbmFtZSwgdmVyc2lvbiBpbiBleHBlY3RlZF9wYWNrYWdlcy5pdGVtcygpKToKICAgIHJ1bihbdmVudiAvICdiaW4vcGlwJywgJ2luc3RhbGwnLCAnLXInLCBST09UIC8gJ3NjcmlwdHMvcmVxdWlyZW1lbnRzLWFkcmVuby1jb21waWxlci50eHQnXSwKICAgICAgICBsb2c9J21lc2EtcHl0aG9uLWluc3RhbGwubG9nJywgdGltZW91dD0xODApCgpiaXNvbiA9IHRvb2xzIC8gJ2Jpbi9iaXNvbicKaWYgbm90IGJpc29uLmV4aXN0cygpIG9yIHJ1bihbYmlzb24sICctLXZlcnNpb24nXSkuc3BsaXRsaW5lcygpWzBdICE9ICdiaXNvbiAoR05VIEJpc29uKSAzLjguMic6CiAgICBhcmNoaXZlID0gQ0FDSEUgLyAndG9vbC1zb3VyY2VzL2Jpc29uLTMuOC4yLnRhci54eicKICAgIGFyY2hpdmUucGFyZW50Lm1rZGlyKGV4aXN0X29rPVRydWUpCiAgICBpZiBub3QgYXJjaGl2ZS5leGlzdHMoKToKICAgICAgICB3aXRoIHVybGxpYi5yZXF1ZXN0LnVybG9wZW4ocGluc1snYmlzb24nXVsndXJsJ10sIHRpbWVvdXQ9MzApIGFzIHN0cmVhbToKICAgICAgICAgICAgYXJjaGl2ZS53cml0ZV9ieXRlcyhzdHJlYW0ucmVhZChwaW5zWydiaXNvbiddWydieXRlcyddICsgMSkpCiAgICBkYXRhID0gYXJjaGl2ZS5yZWFkX2J5dGVzKCkKICAgIGlmIGxlbihkYXRhKSAhPSBwaW5zWydiaXNvbiddWydieXRlcyddIG9yIGhhc2hsaWIuc2hhMjU2KGRhdGEpLmhleGRpZ2VzdCgpICE9IHBpbnNbJ2Jpc29uJ11bJ3NoYTI1NiddOgogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoJ0dOVSBCaXNvbiByZWxlYXNlIGlucHV0IGRpZmZlcnMnKQogICAgdG9vbF9zb3VyY2UgPSBhcmNoaXZlLnBhcmVudCAvICdiaXNvbi0zLjguMicKICAgIGlmIG5vdCB0b29sX3NvdXJjZS5leGlzdHMoKToKICAgICAgICB3aXRoIHRhcmZpbGUub3BlbihhcmNoaXZlKSBhcyBzdHJlYW06CiAgICAgICAgICAgIHN0cmVhbS5leHRyYWN0YWxsKGFyY2hpdmUucGFyZW50LCBmaWx0ZXI9J2RhdGEnKQogICAgdG9vbF9idWlsZCA9IENBQ0hFIC8gJ3Rvb2wtYnVpbGQvYmlzb24nCiAgICB0b29sX2J1aWxkLm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKICAgIHJ1bihbdG9vbF9zb3VyY2UgLyAnY29uZmlndXJlJywgJy0tcHJlZml4PScgKyBzdHIodG9vbHMpLCAnLS1kaXNhYmxlLW5scyddLCBjd2Q9dG9vbF9idWlsZCwKICAgICAgICBsb2c9J2Jpc29uLWNvbmZpZ3VyZS5sb2cnLCB0aW1lb3V0PTMwMCkKICAgIHJ1bihbJ21ha2UnLCAnLWo0J10sIGN3ZD10b29sX2J1aWxkLCBsb2c9J2Jpc29uLWJ1aWxkLmxvZycsIHRpbWVvdXQ9MzAwKQogICAgcnVuKFsnbWFrZScsICdpbnN0YWxsJ10sIGN3ZD10b29sX2J1aWxkLCBsb2c9J2Jpc29uLWluc3RhbGwubG9nJywgdGltZW91dD02MCkKCmNsZWFuX2VudiA9IHtrOiB2IGZvciBrLCB2IGluIG9zLmVudmlyb24uaXRlbXMoKSBpZiBub3Qgay5zdGFydHN3aXRoKCgnSVIzXycsICdGRF9NRVNBXycsICdOSVJfJywgJ01FU0FfU0hBREVSXycpKX0KZW52ID0gZGljdChjbGVhbl9lbnYsIFBBVEg9c3RyKHRvb2xzIC8gJ2JpbicpICsgJzonICsgc3RyKHZlbnYgLyAnYmluJykgKyAnOicgKyBvcy5lbnZpcm9uWydQQVRIJ10sCiAgICAgICAgICAgQ0M9Jy91c3IvYmluL2NsYW5nJywgQ1hYPScvdXNyL2Jpbi9jbGFuZysrJywgQ0ZMQUdTPScnLCBDUFBGTEFHUz0nJywgQ1hYRkxBR1M9JycsIExERkxBR1M9JycpCm9wdGlvbnMgPSBbJy1EZ2FsbGl1bS1kcml2ZXJzPScsICctRHZ1bGthbi1kcml2ZXJzPScsICctRHBsYXRmb3Jtcz0nLCAnLURnbHg9ZGlzYWJsZWQnLCAnLURlZ2w9ZGlzYWJsZWQnLAogICAgICAgICAgICctRGdibT1kaXNhYmxlZCcsICctRG9wZW5nbD1mYWxzZScsICctRGdsZXMxPWRpc2FibGVkJywgJy1EZ2xlczI9ZGlzYWJsZWQnLCAnLURsbHZtPWRpc2FibGVkJywKICAgICAgICAgICAnLURzaGFyZWQtZ2xhcGk9ZGlzYWJsZWQnLCAnLUR4bWxjb25maWc9ZGlzYWJsZWQnLCAnLURzaGFkZXItY2FjaGU9ZGlzYWJsZWQnLAogICAgICAgICAgICctRHRvb2xzPWZyZWVkcmVubycsICctRGJ1aWxkLXRlc3RzPXRydWUnLCAnLUR2aWRlby1jb2RlY3M9J10KaWYgYXJncy5wcm9iZToKICAgIG9wdGlvbnMgKz0gWyctRG9mZmxpbmUtYWRyZW5vLXByb2JlPScgKyBzdHIoUk9PVCAvICdraXRzL3NoZW5nL0FkcmVub0NvbXBpbGVyUHJvYmUuYycpXQppZiBub3QgKE9VVCAvICdidWlsZC5uaW5qYScpLmV4aXN0cygpOgogICAgcnVuKFt2ZW52IC8gJ2Jpbi9tZXNvbicsICdzZXR1cCcsIE9VVCwgc291cmNlLCAnLS13cmFwLW1vZGU9bm9kb3dubG9hZCcsICpvcHRpb25zXSwKICAgICAgICBsb2c9J21lc2EtaXIzLWNvbmZpZ3VyZS5sb2cnLCBlbnY9ZW52LCB0aW1lb3V0PTE4MCkKZWxpZiBhcmdzLnByb2JlOgogICAgcnVuKFt2ZW52IC8gJ2Jpbi9tZXNvbicsICdjb25maWd1cmUnLCBPVVQsICctRG9mZmxpbmUtYWRyZW5vLXByb2JlPScgKyBzdHIoUk9PVCAvICdraXRzL3NoZW5nL0FkcmVub0NvbXBpbGVyUHJvYmUuYycpXSwKICAgICAgICBsb2c9J21lc2EtaXIzLXByb2JlLWNvbmZpZ3VyZS5sb2cnLCBlbnY9ZW52LCB0aW1lb3V0PTMwKQpjb25maWd1cmF0aW9uID0ge3ZbJ25hbWUnXTogdlsndmFsdWUnXSBmb3IgdiBpbiBqc29uLmxvYWRzKChPVVQgLyAnbWVzb24taW5mby9pbnRyby1idWlsZG9wdGlvbnMuanNvbicpLnJlYWRfdGV4dCgpKX0KZm9yIG5hbWUsIHZhbHVlIGluIHsnZ2FsbGl1bS1kcml2ZXJzJzogW10sICd2dWxrYW4tZHJpdmVycyc6IFtdLCAncGxhdGZvcm1zJzogW10sICdvcGVuZ2wnOiBGYWxzZSwKICAgICAgICAgICAgICAgICAgICAnZ2x4JzogJ2Rpc2FibGVkJywgJ2VnbCc6ICdkaXNhYmxlZCcsICdnYm0nOiAnZGlzYWJsZWQnLCAnbGx2bSc6ICdkaXNhYmxlZCcsCiAgICAgICAgICAgICAgICAgICAgJ2dsZXMxJzogJ2Rpc2FibGVkJywgJ2dsZXMyJzogJ2Rpc2FibGVkJywgJ3NoYWRlci1jYWNoZSc6ICdkaXNhYmxlZCcsCiAgICAgICAgICAgICAgICAgICAgJ3htbGNvbmZpZyc6ICdkaXNhYmxlZCcsICd3cmFwX21vZGUnOiAnbm9kb3dubG9hZCcsICd0b29scyc6IFsnZnJlZWRyZW5vJ119Lml0ZW1zKCk6CiAgICBpZiBjb25maWd1cmF0aW9uLmdldChuYW1lKSAhPSB2YWx1ZToKICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KCdDb21waWxlci1vbmx5IGJ1aWxkIG9wdGlvbiBkaWZmZXJzOiAnICsgbmFtZSkKdGFyZ2V0cyA9IFsnc3JjL2ZyZWVkcmVuby9pcjMvaXIzX2Rpc2FzbScsICdzcmMvZnJlZWRyZW5vL2lyMy9pcjNfZGVsYXlfdGVzdCddCmlmIGFyZ3MucHJvYmU6CiAgICB0YXJnZXRzICs9IFsnc3JjL2ZyZWVkcmVuby9pcjMvYWRyZW5vX2NvbXBpbGVyX3Byb2JlJ10KcnVuKFsnbmluamEnLCAnLUMnLCBPVVQsICctajQnLCAqdGFyZ2V0c10sCiAgICBsb2c9J21lc2EtaXIzLWJ1aWxkLmxvZycsIGVudj1lbnYsIHRpbWVvdXQ9MzAwKQpyZXN1bHRzID0ge30KZm9yIG5hbWUgaW4gKCdpcjNfZGlzYXNtJywgJ2lyM19kZWxheV90ZXN0Jyk6CiAgICBiaW5hcnkgPSBPVVQgLyAnc3JjL2ZyZWVkcmVuby9pcjMnIC8gbmFtZQogICAgc3Rkb3V0ID0gcnVuKFtiaW5hcnldLCBlbnY9ZW52LCB0aW1lb3V0PTMwKQogICAgKENBQ0hFIC8gKCdtZXNhLScgKyBuYW1lICsgJy10ZXN0LmxvZycpKS53cml0ZV90ZXh0KHN0ZG91dCArICdcbicpCiAgICBpZiBuYW1lID09ICdpcjNfZGlzYXNtJyBhbmQgbm90IHN0ZG91dC5lbmRzd2l0aCgnUEFTU0VEIScpOgogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoJ09yaWdpbmFsIElTQS12ZWN0b3IgdGVzdCBkaWQgbm90IHJlcG9ydCByZWFsIHN1Y2Nlc3MnKQogICAgcmVzdWx0c1tuYW1lXSA9IGRpY3QoYmluYXJ5X3NoYTI1Nj1oYXNobGliLnNoYTI1NihiaW5hcnkucmVhZF9ieXRlcygpKS5oZXhkaWdlc3QoKSwKICAgICAgICAgICAgICAgICAgICAgICAgIG91dHB1dF9zaGEyNTY9aGFzaGxpYi5zaGEyNTYoc3Rkb3V0LmVuY29kZSgpKS5oZXhkaWdlc3QoKSwgZXhpdF9jb2RlPTApCiAgICBpZiBuYW1lID09ICdpcjNfZGlzYXNtJzoKICAgICAgICBkZXZpY2VzID0gcmUuZmluZGFsbChyJ15UZXN0aW5nICguKj8pIFswLTlhLWZdezh9XycsIHN0ZG91dCwgcmUuTSkKICAgICAgICByZXN1bHRzW25hbWVdWydjYXNlcyddID0gbGVuKGRldmljZXMpCiAgICAgICAgcmVzdWx0c1tuYW1lXVsncGVyX3NvdXJjZV9kZXZpY2UnXSA9IHtkZXZpY2U6IGRldmljZXMuY291bnQoZGV2aWNlKSBmb3IgZGV2aWNlIGluIHNvcnRlZChzZXQoZGV2aWNlcykpfQogICAgZWxzZToKICAgICAgICByZXN1bHRzW25hbWVdWydjYXNlcyddID0gbGVuKHJlLmZpbmRhbGwocideXGQrOiBQQVNTJCcsIHN0ZG91dCwgcmUuTSkpCgppZiByZXN1bHRzWydpcjNfZGlzYXNtJ11bJ3Blcl9zb3VyY2VfZGV2aWNlJ10gIT0geydGRDYzMCc6IDI4NSwgJ0ZENzMwJzogNTMsICdBZHJlbm8gKFRNKSA4MzAnOiA2LCAnRkQ1NDAnOiAyMiwgJ0ZENDIwJzogMn0gb3IgcmVzdWx0c1snaXIzX2RlbGF5X3Rlc3QnXVsnY2FzZXMnXSAhPSAxMjoKICAgIHJhaXNlIFN5c3RlbUV4aXQoJ0V4YWN0IHVwc3RyZWFtIHRlc3QgY292ZXJhZ2UgZGlmZmVyczsgZG8gbm90IHJlcG9ydCBhIGZpbHRlcmVkL3NtYWxsZXIgcnVuIGFzIGNvbXBsZXRlJykKCnByb2JlID0gTm9uZQppZiBhcmdzLnByb2JlOgogICAgYXJ0aWZhY3QgPSBST09UIC8gJ2J1aWxkL2FkcmVuby1jb21waWxlci1wcm9iZS92ZXJ0ZXgnCiAgICBhcnRpZmFjdC5wYXJlbnQubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQogICAgZXhlY3V0YWJsZSA9IE9VVCAvICdzcmMvZnJlZWRyZW5vL2lyMy9hZHJlbm9fY29tcGlsZXJfcHJvYmUnCiAgICBwcm9iZV9lbnYgPSBkaWN0KGVudiwgSVIzX1NIQURFUl9ERUJVRz0nYXNtcm91bmR0cmlwJykKICAgIHByb2JlID0ganNvbi5sb2FkcyhydW4oW2V4ZWN1dGFibGUsIGFydGlmYWN0XSwgZW52PXByb2JlX2VudiwgdGltZW91dD0zMCkpCiAgICBiaW5hcnksIGFzc2VtYmx5LCBuaXIgPSAoYXJ0aWZhY3Qud2l0aF9zdWZmaXgoZXh0KS5yZWFkX2J5dGVzKCkgZm9yIGV4dCBpbiAoJy5iaW4nLCAnLmFzbScsICcubmlyJykpCiAgICBpZiAocHJvYmVbJ2NoaXBfaWQnXSAhPSAnMHg0MzA1MGEwMScgb3IgcHJvYmVbJ25hbWUnXSAhPSAnRkQ3NDAnIG9yIHByb2JlWydnZW5lcmF0aW9uJ10gIT0gNyBvcgogICAgICAgICAgICBwcm9iZVsnYmluYXJ5X2J5dGVzJ10gIT0gbGVuKGJpbmFyeSkgb3IgcHJvYmVbJ2NvZGVfZHdvcmRzJ10gIT0gMzIgb3IgbGVuKGJpbmFyeSkgIT0gMTI4IG9yCiAgICAgICAgICAgIGhhc2hsaWIuc2hhMjU2KGJpbmFyeSkuaGV4ZGlnZXN0KCkgIT0gJ2ZjMzFmMmJhNmJmYTM4MDg3MDI5ZGRkOTlkZjEwMTlhMTY4YzE1YzIzMTk1ZDg5YjlmNzUzNGJmODI3YzY1YTMnIG9yCiAgICAgICAgICAgIG5vdCBwcm9iZVsndW5rbm93bl9jaGlwX3JlZnVzZWQnXSBvciBub3QgcHJvYmVbJ3N5bnRoZXRpY19uaXInXSBvciBub3QgcHJvYmVbJ2FzbV9yb3VuZHRyaXAnXSBvciBwcm9iZVsnZ3B1X2V4ZWN1dGVkJ10gb3IKICAgICAgICAgICAgYidjb3YudTMyZjMyJyBub3QgaW4gYXNzZW1ibHkgb3IgYidhZGQuZicgbm90IGluIGFzc2VtYmx5IG9yIGInU1lTVEVNX1ZBTFVFX1ZFUlRFWF9JRCcgbm90IGluIGFzc2VtYmx5IG9yCiAgICAgICAgICAgIGInVkFSWUlOR19TTE9UX1BPUycgbm90IGluIGFzc2VtYmx5IG9yIGInQGxvYWRfdmVydGV4X2lkJyBub3QgaW4gbmlyKToKICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KCdBY3R1YWwgQTc0MCBjb21waWxlciBvdXRwdXQgb3Igcm91bmR0cmlwIGV2aWRlbmNlIGRpZmZlcnMnKQogICAgIyBSZWZ1c2UgYSBydW4gdGhhdCB3b3VsZCBzaWxlbnRseSBvbWl0IHRoZSByZXF1ZXN0ZWQgY29tcGlsZXIgY2hlY2suCiAgICBuZWdhdGl2ZSA9IHN1YnByb2Nlc3MucnVuKFtleGVjdXRhYmxlLCBhcnRpZmFjdC5wYXJlbnQgLyAnbm8tcm91bmR0cmlwJ10sIGVudj1kaWN0KGVudiwgSVIzX1NIQURFUl9ERUJVRz0nJyksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNhcHR1cmVfb3V0cHV0PVRydWUsIHRpbWVvdXQ9MzApCiAgICBpZiBuZWdhdGl2ZS5yZXR1cm5jb2RlICE9IDU6CiAgICAgICAgcmFpc2UgU3lzdGVtRXhpdCgnTWlzc2luZyByb3VuZHRyaXAgb3B0aW9uIG11c3QgZ2VudWluZWx5IHJlZnVzZSBiZWZvcmUgb3V0cHV0JykKICAgIHByb2JlLnVwZGF0ZShzb3VyY2Vfc2hhMjU2PWhhc2hsaWIuc2hhMjU2KChST09UIC8gJ2tpdHMvc2hlbmcvQWRyZW5vQ29tcGlsZXJQcm9iZS5jJykucmVhZF9ieXRlcygpKS5oZXhkaWdlc3QoKSwKICAgICAgICAgICAgICAgICBleGVjdXRhYmxlX3NoYTI1Nj1oYXNobGliLnNoYTI1NihleGVjdXRhYmxlLnJlYWRfYnl0ZXMoKSkuaGV4ZGlnZXN0KCksCiAgICAgICAgICAgICAgICAgYmluYXJ5X3NoYTI1Nj1oYXNobGliLnNoYTI1NihiaW5hcnkpLmhleGRpZ2VzdCgpLCBhc3NlbWJseV9zaGEyNTY9aGFzaGxpYi5zaGEyNTYoYXNzZW1ibHkpLmhleGRpZ2VzdCgpLAogICAgICAgICAgICAgICAgIG5pcl9zaGEyNTY9aGFzaGxpYi5zaGEyNTYobmlyKS5oZXhkaWdlc3QoKSwgbWlzc2luZ19yb3VuZHRyaXBfcmVmdXNlZD1UcnVlKQoKcmVwb3J0ID0gZGljdChtZXNhX2NvbW1pdD1waW5zWydtZXNhJ11bJ2NvbW1pdCddLCBtZXNhX3RyZWU9cGluc1snbWVzYSddWyd0cmVlJ10sCiAgICAgICAgICAgICAgcGF0Y2hlcz17bmFtZTogaGFzaGxpYi5zaGEyNTYoKFJPT1QgLyBuYW1lKS5yZWFkX2J5dGVzKCkpLmhleGRpZ2VzdCgpIGZvciBuYW1lIGluIHBpbnNbJ3BhdGNoZXMnXX0sCiAgICAgICAgICAgICAgcHl0aG9uX3BhY2thZ2VzPWV4cGVjdGVkX3BhY2thZ2VzLCBiaXNvbl9zb3VyY2Vfc2hhMjU2PXBpbnNbJ2Jpc29uJ11bJ3NoYTI1NiddLAogICAgICAgICAgICAgIGJpc29uX2JpbmFyeV9zaGEyNTY9aGFzaGxpYi5zaGEyNTYoYmlzb24ucmVhZF9ieXRlcygpKS5oZXhkaWdlc3QoKSwKICAgICAgICAgICAgICBjb21waWxlcl9vbmx5X29wdGlvbnM9b3B0aW9ucywgdXBzdHJlYW1fdGVzdHM9cmVzdWx0cywKICAgICAgICAgICAgICBob3N0X29ubHk9VHJ1ZSwgYTc0MF9zeW50aGV0aWNfY29tcGlsZT1wcm9iZSwgaW9zX2NvbXBpbGVyX2Nyb3NzX2J1aWxkX3F1YWxpZmllZD1GYWxzZSwKICAgICAgICAgICAgICBvcmlnaW5hbF9haXJfY29tcGlsZWQ9RmFsc2UsIGdwdV9leGVjdXRpb25fcXVhbGlmaWVkPUZhbHNlLCBtZXRhbF9xdWFsaWZpZWQ9RmFsc2UpCihPVVQgLyAnaG9zdC1yZXBvcnQuanNvbicpLndyaXRlX3RleHQoanNvbi5kdW1wcyhyZXBvcnQsIGluZGVudD0yKSArICdcbicpCnByaW50KCdQQVNTOiBwaW5uZWQgY29tcGlsZXItb25seSBJUjMvTklSIGhvc3QgYnVpbGQ7IDM2OCBJU0EgdmVjdG9ycyBhbmQgMTIgQTYzMCBkZWxheSBjYXNlcycpCmlmIHByb2JlOgogICAgcHJpbnQoJ1BBU1M6IGFjdHVhbCBBNzQwIHN5bnRoZXRpYyB2ZXJ0ZXggY29kZTogMTI4IGJ5dGVzLCBpbnRlcm5hbCBhc20gcm91bmR0cmlwLCB1bmtub3duLWNoaXAgbG9va3VwIGFuZCBtaXNzaW5nLXJvdW5kdHJpcCByZWZ1c2FscycpCnByaW50KCdObyByZW5kZXJpbmcgZHJpdmVyIG9yIGRlcGxveW1lbnQgZ3Vlc3Q7IEE3NDAgc2hhZGVyIGV4ZWN1dGlvbiBhbmQgQUlSIGNvbXBpbGF0aW9uIHJlbWFpbiB1bnF1YWxpZmllZCcpCg==
+#!/usr/bin/env python3
+"""Build pinned host IR3/NIR compiler tools; never install a rendering driver."""
+import argparse
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+import shutil
+import subprocess
+import sys
+import tarfile
+import urllib.request
+from mesa_patch_identity import validate_recorded_patches
+
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--probe', action='store_true', help='Compile and roundtrip the source-bound A740 synthetic vertex fixture')
+args = parser.parse_args()
+ROOT = Path(__file__).resolve().parents[1]
+CACHE = ROOT / '.cache'
+OUT = ROOT / 'build/mesa-ir3'
+pins = json.loads((ROOT / 'scripts/data/adreno-compiler-inputs.json').read_text())
+source = CACHE / 'mesa-work'
+venv = CACHE / 'mesa-venv'
+tools = CACHE / 'mesa-tools'
+
+
+def run(command, *, cwd=ROOT, log=None, timeout=60, env=None):
+    command = [str(x) for x in command]
+    if log:
+        with (CACHE / log).open('w') as stream:
+            result = subprocess.run(command, cwd=cwd, env=env, stdout=stream, stderr=subprocess.STDOUT, timeout=timeout)
+        if result.returncode:
+            raise RuntimeError(log + ':\n' + '\n'.join((CACHE / log).read_text().splitlines()[-20:]))
+        return ''
+    return subprocess.check_output(command, cwd=cwd, env=env, text=True, timeout=timeout).strip()
+
+
+CACHE.mkdir(exist_ok=True)
+if not (source / '.git').exists():
+    run(['git', 'init', source])
+    run(['git', '-C', source, 'remote', 'add', 'origin', pins['mesa']['mirror']])
+    run(['git', '-C', source, 'fetch', '--depth=1', '--filter=blob:none', 'origin', pins['mesa']['commit']], timeout=180)
+    run(['git', '-C', source, 'sparse-checkout', 'init', '--cone'])
+    run(['git', '-C', source, 'sparse-checkout', 'set', *pins['mesa']['sparse_directories']])
+    run(['git', '-C', source, 'checkout', '--detach', 'FETCH_HEAD'], timeout=180)
+if run(['git', '-C', source, 'rev-parse', 'HEAD']) != pins['mesa']['commit'] or \
+        run(['git', '-C', source, 'rev-parse', 'HEAD^{tree}']) != pins['mesa']['tree']:
+    raise SystemExit('Pinned Mesa commit/tree differs')
+# A pristine checkout can receive the whole sequence once. Existing work must
+# equal all recorded patches; verify overlapping patches on a temporary copy.
+clean = subprocess.run(['git', '-C', source, 'diff', '--quiet', 'HEAD'], capture_output=True).returncode == 0
+extras = run(['git', '-C', source, 'ls-files', '--others', '--exclude-standard'])
+if clean and not extras:
+    for name in pins['patches']:
+        run(['git', '-C', source, 'apply', ROOT / name])
+validate_recorded_patches(ROOT, source, pins)
+
+if not (venv / 'bin/python').exists():
+    run([sys.executable, '-m', 'venv', venv])
+requirements = (ROOT / 'scripts/requirements-adreno-compiler.txt').read_text().splitlines()
+expected_packages = {line.split('==')[0].lower(): line.split('==')[1] for line in requirements if line.strip()}
+installed = json.loads(run([venv / 'bin/python', '-c', 'import importlib.metadata,json; print(json.dumps({d.metadata["Name"].lower():d.version for d in importlib.metadata.distributions()}))']))
+if any(installed.get(name) != version for name, version in expected_packages.items()):
+    run([venv / 'bin/pip', 'install', '-r', ROOT / 'scripts/requirements-adreno-compiler.txt'],
+        log='mesa-python-install.log', timeout=180)
+
+bison = tools / 'bin/bison'
+if not bison.exists() or run([bison, '--version']).splitlines()[0] != 'bison (GNU Bison) 3.8.2':
+    archive = CACHE / 'tool-sources/bison-3.8.2.tar.xz'
+    archive.parent.mkdir(exist_ok=True)
+    if not archive.exists():
+        with urllib.request.urlopen(pins['bison']['url'], timeout=30) as stream:
+            archive.write_bytes(stream.read(pins['bison']['bytes'] + 1))
+    data = archive.read_bytes()
+    if len(data) != pins['bison']['bytes'] or hashlib.sha256(data).hexdigest() != pins['bison']['sha256']:
+        raise SystemExit('GNU Bison release input differs')
+    tool_source = archive.parent / 'bison-3.8.2'
+    if not tool_source.exists():
+        with tarfile.open(archive) as stream:
+            stream.extractall(archive.parent, filter='data')
+    tool_build = CACHE / 'tool-build/bison'
+    tool_build.mkdir(parents=True, exist_ok=True)
+    run([tool_source / 'configure', '--prefix=' + str(tools), '--disable-nls'], cwd=tool_build,
+        log='bison-configure.log', timeout=300)
+    run(['make', '-j4'], cwd=tool_build, log='bison-build.log', timeout=300)
+    run(['make', 'install'], cwd=tool_build, log='bison-install.log', timeout=60)
+
+clean_env = {k: v for k, v in os.environ.items() if not k.startswith(('IR3_', 'FD_MESA_', 'NIR_', 'MESA_SHADER_'))}
+env = dict(clean_env, PATH=str(tools / 'bin') + ':' + str(venv / 'bin') + ':' + os.environ['PATH'],
+           CC='/usr/bin/clang', CXX='/usr/bin/clang++', CFLAGS='', CPPFLAGS='', CXXFLAGS='', LDFLAGS='')
+options = ['-Dgallium-drivers=', '-Dvulkan-drivers=', '-Dplatforms=', '-Dglx=disabled', '-Degl=disabled',
+           '-Dgbm=disabled', '-Dopengl=false', '-Dgles1=disabled', '-Dgles2=disabled', '-Dllvm=disabled',
+           '-Dshared-glapi=disabled', '-Dxmlconfig=disabled', '-Dshader-cache=disabled',
+           '-Dtools=freedreno', '-Dbuild-tests=true', '-Dvideo-codecs=']
+if args.probe:
+    options += ['-Doffline-adreno-probe=' + str(ROOT / 'kits/sheng/AdrenoCompilerProbe.c')]
+if not (OUT / 'build.ninja').exists():
+    run([venv / 'bin/meson', 'setup', OUT, source, '--wrap-mode=nodownload', *options],
+        log='mesa-ir3-configure.log', env=env, timeout=180)
+elif args.probe:
+    run([venv / 'bin/meson', 'configure', OUT, '-Doffline-adreno-probe=' + str(ROOT / 'kits/sheng/AdrenoCompilerProbe.c')],
+        log='mesa-ir3-probe-configure.log', env=env, timeout=30)
+configuration = {v['name']: v['value'] for v in json.loads((OUT / 'meson-info/intro-buildoptions.json').read_text())}
+for name, value in {'gallium-drivers': [], 'vulkan-drivers': [], 'platforms': [], 'opengl': False,
+                    'glx': 'disabled', 'egl': 'disabled', 'gbm': 'disabled', 'llvm': 'disabled',
+                    'gles1': 'disabled', 'gles2': 'disabled', 'shader-cache': 'disabled',
+                    'xmlconfig': 'disabled', 'wrap_mode': 'nodownload', 'tools': ['freedreno']}.items():
+    if configuration.get(name) != value:
+        raise SystemExit('Compiler-only build option differs: ' + name)
+targets = ['src/freedreno/ir3/ir3_disasm', 'src/freedreno/ir3/ir3_delay_test']
+if args.probe:
+    targets += ['src/freedreno/ir3/adreno_compiler_probe']
+run(['ninja', '-C', OUT, '-j4', *targets],
+    log='mesa-ir3-build.log', env=env, timeout=300)
+results = {}
+for name in ('ir3_disasm', 'ir3_delay_test'):
+    binary = OUT / 'src/freedreno/ir3' / name
+    stdout = run([binary], env=env, timeout=30)
+    (CACHE / ('mesa-' + name + '-test.log')).write_text(stdout + '\n')
+    if name == 'ir3_disasm' and not stdout.endswith('PASSED!'):
+        raise SystemExit('Original ISA-vector test did not report real success')
+    results[name] = dict(binary_sha256=hashlib.sha256(binary.read_bytes()).hexdigest(),
+                         output_sha256=hashlib.sha256(stdout.encode()).hexdigest(), exit_code=0)
+    if name == 'ir3_disasm':
+        devices = re.findall(r'^Testing (.*?) [0-9a-f]{8}_', stdout, re.M)
+        results[name]['cases'] = len(devices)
+        results[name]['per_source_device'] = {device: devices.count(device) for device in sorted(set(devices))}
+    else:
+        results[name]['cases'] = len(re.findall(r'^\d+: PASS$', stdout, re.M))
+
+if results['ir3_disasm']['per_source_device'] != {'FD630': 285, 'FD730': 53, 'Adreno (TM) 830': 6, 'FD540': 22, 'FD420': 2} or results['ir3_delay_test']['cases'] != 12:
+    raise SystemExit('Exact upstream test coverage differs; do not report a filtered/smaller run as complete')
+
+probe = None
+if args.probe:
+    artifact = ROOT / 'build/adreno-compiler-probe/vertex'
+    artifact.parent.mkdir(parents=True, exist_ok=True)
+    executable = OUT / 'src/freedreno/ir3/adreno_compiler_probe'
+    probe_env = dict(env, IR3_SHADER_DEBUG='asmroundtrip')
+    probe = json.loads(run([executable, artifact], env=probe_env, timeout=30))
+    binary, assembly, nir = (artifact.with_suffix(ext).read_bytes() for ext in ('.bin', '.asm', '.nir'))
+    if (probe['chip_id'] != '0x43050a01' or probe['name'] != 'FD740' or probe['generation'] != 7 or
+            probe['binary_bytes'] != len(binary) or probe['code_dwords'] != 32 or len(binary) != 128 or
+            hashlib.sha256(binary).hexdigest() != 'fc31f2ba6bfa38087029ddd99df1019a168c15c23195d89b9f7534bf827c65a3' or
+            not probe['unknown_chip_refused'] or not probe['synthetic_nir'] or not probe['asm_roundtrip'] or probe['gpu_executed'] or
+            b'cov.u32f32' not in assembly or b'add.f' not in assembly or b'SYSTEM_VALUE_VERTEX_ID' not in assembly or
+            b'VARYING_SLOT_POS' not in assembly or b'@load_vertex_id' not in nir):
+        raise SystemExit('Actual A740 compiler output or roundtrip evidence differs')
+    # Refuse a run that would silently omit the requested compiler check.
+    negative = subprocess.run([executable, artifact.parent / 'no-roundtrip'], env=dict(env, IR3_SHADER_DEBUG=''),
+                              capture_output=True, timeout=30)
+    if negative.returncode != 5:
+        raise SystemExit('Missing roundtrip option must genuinely refuse before output')
+    probe.update(source_sha256=hashlib.sha256((ROOT / 'kits/sheng/AdrenoCompilerProbe.c').read_bytes()).hexdigest(),
+                 executable_sha256=hashlib.sha256(executable.read_bytes()).hexdigest(),
+                 binary_sha256=hashlib.sha256(binary).hexdigest(), assembly_sha256=hashlib.sha256(assembly).hexdigest(),
+                 nir_sha256=hashlib.sha256(nir).hexdigest(), missing_roundtrip_refused=True)
+
+report = dict(mesa_commit=pins['mesa']['commit'], mesa_tree=pins['mesa']['tree'],
+              patches={name: hashlib.sha256((ROOT / name).read_bytes()).hexdigest() for name in pins['patches']},
+              python_packages=expected_packages, bison_source_sha256=pins['bison']['sha256'],
+              bison_binary_sha256=hashlib.sha256(bison.read_bytes()).hexdigest(),
+              compiler_only_options=options, upstream_tests=results,
+              host_only=True, a740_synthetic_compile=probe, ios_compiler_cross_build_qualified=False,
+              original_air_compiled=False, gpu_execution_qualified=False, metal_qualified=False)
+(OUT / 'host-report.json').write_text(json.dumps(report, indent=2) + '\n')
+print('PASS: pinned compiler-only IR3/NIR host build; 368 ISA vectors and 12 A630 delay cases')
+if probe:
+    print('PASS: actual A740 synthetic vertex code: 128 bytes, internal asm roundtrip, unknown-chip lookup and missing-roundtrip refusals')
+print('No rendering driver or deployment guest; A740 shader execution and AIR compilation remain unqualified')

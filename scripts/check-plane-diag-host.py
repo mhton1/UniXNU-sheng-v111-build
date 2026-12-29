@@ -1,1 +1,116 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwojIFNQRFgtTGljZW5zZS1JZGVudGlmaWVyOiBCU0QtMi1DbGF1c2UtUGF0ZW50CiIiIkNvbXBpbGUgdGhlIHByb2R1Y3Rpb24gcGxhbmUgcmVwb3J0IHdpdGggYW4gb3B0aW9uYWwgY291bnRlciBhcnJheS4iIiIKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCBvcwppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgc3lzCmltcG9ydCB0ZW1wZmlsZQoKc291cmNlID0gKFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdIC8gJ3BhY2thZ2UvQm9vdERpYWdFeHBvcnQuYycpLnJlYWRfdGV4dCgpCmFzc2VydCAnbmF0aXZlX2xlZ2FjeV9wbGFuZV9zdGF0c1syOF0gX19hdHRyaWJ1dGVfXygod2Vha19pbXBvcnQpKScgaW4gc291cmNlCm1hY3JvID0gc291cmNlW3NvdXJjZS5pbmRleCgnI2RlZmluZSBERF9QVVQnKTpzb3VyY2UuaW5kZXgoJ3N0YXRpYyBpbnQgdW5peG51X2Rpc3BfZGlhZyBTWVNDVExfSEFORExFUl9BUkdTJyldCnJlcG9ydCA9IHNvdXJjZVtzb3VyY2UuaW5kZXgoJyAgaWYgKCZuYXRpdmVfbGVnYWN5X3BsYW5lX3N0YXRzKSB7Jyk6c291cmNlLmluZGV4KCcgIGlmICgmbmF0aXZlX2xlZ2FjeV9zd2Fwc3RhdCkgeycpXQoKcHJvZ3JhbSA9IHIiIiIKI2luY2x1ZGUgPGFzc2VydC5oPgojaW5jbHVkZSA8c3RkaW50Lmg+CiNpbmNsdWRlIDxzdGRpby5oPgojaW5jbHVkZSA8c3RyaW5nLmg+CiNkZWZpbmUgQkxfRENfU1RSCiNkZWZpbmUgbmF0aXZlX2xlZ2FjeV9wbGFuZV9zdGF0cyAoKmNvdW50ZXJzKQoiIiIgKyBtYWNybyArIHIiIiIKc3RhdGljIGNoYXIgdGV4dFs4MTkyXTsKc3RhdGljIGNvbnN0IGNoYXIgKnJlbmRlcih2b2xhdGlsZSB1aW50MzJfdCAoKmNvdW50ZXJzKVsyOF0sIHNpemVfdCBzdGFydCkgewogICAgZW51bSB7IERpc3BEaWFnQ2FwID0gc2l6ZW9mKHRleHQpIH07CiAgICBtZW1zZXQodGV4dCwgMCwgc2l6ZW9mKHRleHQpKTsKICAgIHNpemVfdCBsZW4gPSBzdGFydDsKIiIiICsgcmVwb3J0ICsgciIiIgogICAgYXNzZXJ0KGxlbiA8IHNpemVvZih0ZXh0KSAmJiBsZW4gPT0gc3RhcnQgKyBzdHJsZW4odGV4dCArIHN0YXJ0KSk7CiAgICByZXR1cm4gdGV4dCArIHN0YXJ0Owp9CmludCBtYWluKHZvaWQpIHsKICAgIHZvbGF0aWxlIHVpbnQzMl90IHN0YXRzWzI4XTsKICAgIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCAyODsgKytpKSBzdGF0c1tpXSA9IGkrMTsKICAgIHN0YXRzWzI1XSA9IDB4NmYzdTsKICAgIGFzc2VydCghKnJlbmRlcihOVUxMLCAwKSAmJiAhKnJlbmRlcigmc3RhdHMsIHNpemVvZih0ZXh0KSAtIDQyMCkpOwogICAgYXNzZXJ0KCFzdHJjbXAocmVuZGVyKCZzdGF0cywwKSwKICAgICAgICAiW3BsYW5lcyBpbl0gdXBkYXRlPTEvMi8zLzQgeXV2PTUvNi83LzggYWNjZXB0ZWRfeXV2PTkgcmVqZWN0ZWRfeXV2PTEwIHJlamVjdD0xMS8xMi8xMy8xNCBkZXRhaWw9MTUvMTYvMTcvMTgvMTkgdmFsaWQzPTIwIHZhbGlkND0yMVxuIgogICAgICAgICJbcGxhbmVzIG91dF0gZHVhbD0yMiB0aHJlZV95dXY9MjMgZm91cl95dXY9MjQgZm91cl9kdWFsPTI1IGRlc2t0b3BfcGFpcl9jdXJzb3I9MjcgY3Vyc29yPTMgYWN0aXZlPWYgeXV2PTZcbiIpKTsKICAgIGZwdXRzKHJlbmRlcigmc3RhdHMsMCksIHN0ZG91dCk7CiAgICBmb3IodW5zaWduZWQgaT0wOyBpPDI4OyArK2kpIHN0YXRzW2ldPVVJTlQzMl9NQVg7CiAgICBjb25zdCBjaGFyICptYXg9cmVuZGVyKCZzdGF0cywwKTsKICAgIGFzc2VydChzdHJzdHIobWF4LCJ2YWxpZDQ9NDI5NDk2NzI5NVxuW3BsYW5lcyBvdXRdIGR1YWw9NDI5NDk2NzI5NSIpKTsKICAgIGFzc2VydChzdHJzdHIobWF4LCJkZXNrdG9wX3BhaXJfY3Vyc29yPTQyOTQ5NjcyOTUgY3Vyc29yPTE1IGFjdGl2ZT1mIHl1dj1mXG4iKSk7CiAgICBhc3NlcnQoc3RybGVuKHJlbmRlcigmc3RhdHMsIHNpemVvZih0ZXh0KS00MjEpKSA8IDQyMCk7CiAgICByZXR1cm4gMDsKfQoiIiIKc3RvcmUgPSBzb3VyY2Vbc291cmNlLmluZGV4KCcgIGlmICgmbmF0aXZlX2xlZ2FjeV92aWRlb19zdG9yZSkgeycpOnNvdXJjZS5pbmRleCgnICBpZiAoJm5hdGl2ZV9sZWdhY3lfcGxhbmVfc3RhdHMpIHsnKV0KYXNzZXJ0ICduYXRpdmVfbGVnYWN5X3ZpZGVvX3N0b3JlWzhdIF9fYXR0cmlidXRlX18oKHdlYWtfaW1wb3J0KSknIGluIHNvdXJjZQpzdG9yZV9wcm9ncmFtID0gcHJvZ3JhbS5zcGxpdCgnaW50IG1haW4odm9pZCknKVswXS5yZXBsYWNlKHJlcG9ydCwgc3RvcmUpLnJlcGxhY2UoCiAgICAnbmF0aXZlX2xlZ2FjeV9wbGFuZV9zdGF0cycsICduYXRpdmVfbGVnYWN5X3ZpZGVvX3N0b3JlJykucmVwbGFjZSgndWludDMyX3QgKCpjb3VudGVycylbMjhdJywgJ3VpbnQ2NF90ICgqY291bnRlcnMpWzhdJykKc3RvcmVfcHJvZ3JhbSArPSByIiIiCmludCBtYWluKHZvaWQpIHsKICAgIHZvbGF0aWxlIHVpbnQ2NF90IHN0YXRzWzhdID0gezEsIDIsIDMsIDQsIDQyOTQ5NjcyOTZVTEwsIDYsIDcsIFVJTlQ2NF9NQVh9OwogICAgYXNzZXJ0KCEqcmVuZGVyKE5VTEwsIDApICYmICEqcmVuZGVyKCZzdGF0cywgc2l6ZW9mKHRleHQpIC0gNDIwKSk7CiAgICBhc3NlcnQoIXN0cmNtcChyZW5kZXIoJnN0YXRzLDApLAogICAgICAgICJbdmlkZW8gc3RvcmVdIG52MTI9MSBwMDEwPTIgaW5oZXJpdD0zIGZhaWw9NCBieXRlcz00Mjk0OTY3Mjk2IHRvdGFsX3VzPTYgbWF4X3VzPTcgc3RhbGU9MTg0NDY3NDQwNzM3MDk1NTE2MTVcbiIpKTsKICAgIGZwdXRzKHJlbmRlcigmc3RhdHMsMCksIHN0ZG91dCk7CiAgICBmb3IgKHVuc2lnbmVkIGk9MDsgaTw4OyArK2kpIHN0YXRzW2ldPVVJTlQ2NF9NQVg7CiAgICBhc3NlcnQoc3RybGVuKHJlbmRlcigmc3RhdHMsMCkpIDwgNDIwKTsKICAgIHJldHVybiAwOwp9CiIiIgp3aXRoIHRlbXBmaWxlLlRlbXBvcmFyeURpcmVjdG9yeShwcmVmaXg9J3NoZW5nLXBsYW5lcy0nKSBhcyB3b3JrOgogICAgZXhlID0gUGF0aCh3b3JrKSAvICdwbGFuZS1kaWFnJwogICAgcmVjb3JkcyA9IFtdCiAgICBmb3IgY2FzZSBpbiAocHJvZ3JhbSwgc3RvcmVfcHJvZ3JhbSk6CiAgICAgICAgc3VicHJvY2Vzcy5ydW4oW29zLmdldGVudignQ0MnLCAnY2MnKSwgJy14JywgJ2MnLCAnLXN0ZD1jMTEnLCAnLVdhbGwnLCAnLVdleHRyYScsICctV2Vycm9yJywKICAgICAgICAgICAgICAgICAgICAgICAgJy1mc2FuaXRpemU9YWRkcmVzcyx1bmRlZmluZWQnLCAnLW8nLCBzdHIoZXhlKSwgJy0nXSwgaW5wdXQ9Y2FzZSwgdGV4dD1UcnVlLCBjaGVjaz1UcnVlKQogICAgICAgIHJlY29yZHMuYXBwZW5kKHN1YnByb2Nlc3MuY2hlY2tfb3V0cHV0KFtzdHIoZXhlKV0sIHRleHQ9VHJ1ZSkpCgogICAgc2Vzc2lvbiA9ICdrZXJuLmJvb3RzZXNzaW9udXVpZDogMDAwMDAwMDAtMDAwMC00MDAwLTgwMDAtMDAwMDAwMDAwMDAxXG4nCiAgICBjbG9jayA9ICdbZGlzcCBjbG9ja10gdXB0aW1lX3VzPTEwIG1hY2hfYWJzPTIwXG4nCiAgICBsYXllcnMgPSAnW2RwdTkgbGF5ZXJzXSBuPTAvMS8yLzMvNCBwcmVzZW50PTAvMi8zLzQvNSBsYXRjaGVkPTAvMi8zLzQvNVxuJwogICAgYmVmb3JlID0gc2Vzc2lvbiArIGNsb2NrICsgJycuam9pbihyZWNvcmRzKSArIGxheWVycwogICAgbGF0ZXIgPSBiZWZvcmUucmVwbGFjZSgndXB0aW1lX3VzPTEwIG1hY2hfYWJzPTIwJywgJ3VwdGltZV91cz0xMSBtYWNoX2Ficz0yMicpCiAgICBwcm9wb3NlZCA9IGxhdGVyLnJlcGxhY2UoJ3ByZXNlbnQ9MC8yLzMvNC81JywgJ3ByZXNlbnQ9MC8yLzMvNC82JykKICAgIGxhdGNoZWQgPSBwcm9wb3NlZC5yZXBsYWNlKCdsYXRjaGVkPTAvMi8zLzQvNScsICdsYXRjaGVkPTAvMi8zLzQvNicpCiAgICBkdWFsID0gbGF0Y2hlZC5yZXBsYWNlKCdmb3VyX2R1YWw9MjUnLCAnZm91cl9kdWFsPTI2JykKICAgIHBhaXIgPSBkdWFsLnJlcGxhY2UoJ2Rlc2t0b3BfcGFpcl9jdXJzb3I9MjcnLCAnZGVza3RvcF9wYWlyX2N1cnNvcj0yOCcpCiAgICByZWFkZXIgPSBQYXRoKF9fZmlsZV9fKS53aXRoX25hbWUoJ3JlYWQtZHB1OS1mcmFtZXMucHknKQoKICAgIGRlZiBjaGVjayhmaXJzdCwgbGFzdCwgY29kZSwgd2FudGVkPScnKToKICAgICAgICBhcmdzID0gW3N5cy5leGVjdXRhYmxlLCByZWFkZXJdCiAgICAgICAgZm9yIG5hbWUsIGRhdGEgaW4gWygnYmVmb3JlJywgZmlyc3QpLCAoJ2FmdGVyJywgbGFzdCldOgogICAgICAgICAgICBwYXRoID0gUGF0aCh3b3JrKSAvIG5hbWUKICAgICAgICAgICAgcGF0aC53cml0ZV90ZXh0KGRhdGEpCiAgICAgICAgICAgIGFyZ3MuYXBwZW5kKHBhdGgpCiAgICAgICAgcmVzdWx0ID0gc3VicHJvY2Vzcy5ydW4oYXJncywgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgdGV4dD1UcnVlKQogICAgICAgIGFzc2VydCByZXN1bHQucmV0dXJuY29kZSA9PSBjb2RlIGFuZCB3YW50ZWQgaW4gcmVzdWx0LnN0ZG91dCwgKGNvZGUsIHJlc3VsdCkKICAgICAgICBhc3NlcnQgJzAwMDAwMDAwLScgbm90IGluIHJlc3VsdC5zdGRvdXQgKyByZXN1bHQuc3RkZXJyCiAgICAgICAgaWYgY29kZSA9PSAyOgogICAgICAgICAgICBhc3NlcnQgbm90IHJlc3VsdC5zdGRvdXQKCiAgICBjaGVjayhiZWZvcmUsIGxhdGVyLCAxLCAnY29uZmlybWVkPTAnKQogICAgY2hlY2soYmVmb3JlLCBwcm9wb3NlZCwgMSwgJ3ByZXNlbnQ0PTEgbGF0Y2hlZDQ9MCcpCiAgICBjaGVjayhiZWZvcmUsIGxhdGNoZWQsIDEsICdjb25maXJtZWQ9MCcpCiAgICBjaGVjayhiZWZvcmUsIGR1YWwsIDEsICdjb25maXJtZWQ9MCcpCiAgICBjaGVjayhiZWZvcmUsIHBhaXIucmVwbGFjZSgnZm91cl9kdWFsPTI2JywgJ2ZvdXJfZHVhbD0yNScpLCAxLCAnY29uZmlybWVkPTAnKQogICAgY2hlY2soYmVmb3JlLCBwYWlyLnJlcGxhY2UoJ2xhdGNoZWQ9MC8yLzMvNC82JywgJ2xhdGNoZWQ9MC8yLzMvNC81JyksIDEsICdjb25maXJtZWQ9MCcpCiAgICBjaGVjayhiZWZvcmUsIHBhaXIsIDAsICdkZXNrdG9wX3BhaXJfY3Vyc29yPTEgc3RvcmVfZmFpbD0wIHN0YWxlPTAgY29uZmlybWVkPTEnKQogICAgY2hlY2soYmVmb3JlLCBwYWlyLnJlcGxhY2UoJ2ZhaWw9NCcsICdmYWlsPTYnKSwgMCwgJ3N0b3JlX2ZhaWw9MicpCiAgICBjaGVjayhiZWZvcmUucmVwbGFjZSgnZm91cl9kdWFsPTI1JywgJ2ZvdXJfZHVhbD00Mjk0OTY3Mjk1JyksIHBhaXIucmVwbGFjZSgnZm91cl9kdWFsPTI2JywgJ2ZvdXJfZHVhbD0wJyksCiAgICAgICAgICAwLCAnZm91cl9kdWFsPTEnKQogICAgY2hlY2soYmVmb3JlLCBwYWlyLnJlcGxhY2UoJzAwMDAwMDAwLScsICcxMDAwMDAwMC0nKSwgMikKICAgIGNoZWNrKGJlZm9yZSwgYmVmb3JlLCAyKQogICAgY2hlY2socGFpciwgYmVmb3JlLCAyKQogICAgY2hlY2soYmVmb3JlLCBwYWlyICsgbGF5ZXJzLCAyKQogICAgY2hlY2soYmVmb3JlLCBwYWlyLnJlcGxhY2UoJ1t2aWRlbyBzdG9yZV0nLCAnW290aGVyXScpLCAyKQogICAgY2hlY2soYmVmb3JlLCBwYWlyLnJlcGxhY2UoJ2ZvdXJfZHVhbD0yNicsICdmb3VyX2R1YWw9MjQnKSwgMikKICAgIGNoZWNrKGJlZm9yZSwgcGFpci5yZXBsYWNlKCdmb3VyX2R1YWw9MjYnLCAnZm91cl9kdWFsPTQyOTQ5NjcyOTYnKSwgMikKICAgIGNoZWNrKGJlZm9yZSwgcGFpci5yZXBsYWNlKCdmYWlsPTQnLCAnZmFpbD0zJyksIDIpCiAgICBjaGVjayhiZWZvcmUsIHBhaXIucmVwbGFjZSgnZmFpbD00JywgJ2ZhaWw9MTg0NDY3NDQwNzM3MDk1NTE2MTYnKSwgMikKcHJpbnQoJ1BBU1Mgc2hlbmcgZnJhbWUgcmVhZGVyIHdpdGggcmVuZGVyZWQgcGxhbmUgYW5kIHN0b3JlIHJvd3MsIGJvb3QgcGFpcmluZywgd3JhcHMgYW5kIGluY29tcGxldGUgc2FtcGxlcycpCnByaW50KCdQQVNTIHNoZW5nIHBsYW5lIGNvdW50ZXJzLCA2NC1iaXQgdmlkZW8gc3RvcmUsIG9wdGlvbmFsIHByb3ZpZGVyLCByZWplY3Qgb3JkZXIsIGF0b21pYyBsYXlvdXQgYW5kIGJvdW5kYXJ5IHZhbHVlcycpCg==
+#!/usr/bin/env python3
+# SPDX-License-Identifier: BSD-2-Clause-Patent
+"""Compile the production plane report with an optional counter array."""
+from pathlib import Path
+import os
+import subprocess
+import sys
+import tempfile
+
+source = (Path(__file__).resolve().parents[1] / 'package/BootDiagExport.c').read_text()
+assert 'native_legacy_plane_stats[28] __attribute__((weak_import))' in source
+macro = source[source.index('#define DD_PUT'):source.index('static int unixnu_disp_diag SYSCTL_HANDLER_ARGS')]
+report = source[source.index('  if (&native_legacy_plane_stats) {'):source.index('  if (&native_legacy_swapstat) {')]
+
+program = r"""
+#include <assert.h>
+#include <stdint.h>
+#include <stdio.h>
+#include <string.h>
+#define BL_DC_STR
+#define native_legacy_plane_stats (*counters)
+""" + macro + r"""
+static char text[8192];
+static const char *render(volatile uint32_t (*counters)[28], size_t start) {
+    enum { DispDiagCap = sizeof(text) };
+    memset(text, 0, sizeof(text));
+    size_t len = start;
+""" + report + r"""
+    assert(len < sizeof(text) && len == start + strlen(text + start));
+    return text + start;
+}
+int main(void) {
+    volatile uint32_t stats[28];
+    for (unsigned i = 0; i < 28; ++i) stats[i] = i+1;
+    stats[25] = 0x6f3u;
+    assert(!*render(NULL, 0) && !*render(&stats, sizeof(text) - 420));
+    assert(!strcmp(render(&stats,0),
+        "[planes in] update=1/2/3/4 yuv=5/6/7/8 accepted_yuv=9 rejected_yuv=10 reject=11/12/13/14 detail=15/16/17/18/19 valid3=20 valid4=21\n"
+        "[planes out] dual=22 three_yuv=23 four_yuv=24 four_dual=25 desktop_pair_cursor=27 cursor=3 active=f yuv=6\n"));
+    fputs(render(&stats,0), stdout);
+    for(unsigned i=0; i<28; ++i) stats[i]=UINT32_MAX;
+    const char *max=render(&stats,0);
+    assert(strstr(max,"valid4=4294967295\n[planes out] dual=4294967295"));
+    assert(strstr(max,"desktop_pair_cursor=4294967295 cursor=15 active=f yuv=f\n"));
+    assert(strlen(render(&stats, sizeof(text)-421)) < 420);
+    return 0;
+}
+"""
+store = source[source.index('  if (&native_legacy_video_store) {'):source.index('  if (&native_legacy_plane_stats) {')]
+assert 'native_legacy_video_store[8] __attribute__((weak_import))' in source
+store_program = program.split('int main(void)')[0].replace(report, store).replace(
+    'native_legacy_plane_stats', 'native_legacy_video_store').replace('uint32_t (*counters)[28]', 'uint64_t (*counters)[8]')
+store_program += r"""
+int main(void) {
+    volatile uint64_t stats[8] = {1, 2, 3, 4, 4294967296ULL, 6, 7, UINT64_MAX};
+    assert(!*render(NULL, 0) && !*render(&stats, sizeof(text) - 420));
+    assert(!strcmp(render(&stats,0),
+        "[video store] nv12=1 p010=2 inherit=3 fail=4 bytes=4294967296 total_us=6 max_us=7 stale=18446744073709551615\n"));
+    fputs(render(&stats,0), stdout);
+    for (unsigned i=0; i<8; ++i) stats[i]=UINT64_MAX;
+    assert(strlen(render(&stats,0)) < 420);
+    return 0;
+}
+"""
+with tempfile.TemporaryDirectory(prefix='sheng-planes-') as work:
+    exe = Path(work) / 'plane-diag'
+    records = []
+    for case in (program, store_program):
+        subprocess.run([os.getenv('CC', 'cc'), '-x', 'c', '-std=c11', '-Wall', '-Wextra', '-Werror',
+                        '-fsanitize=address,undefined', '-o', str(exe), '-'], input=case, text=True, check=True)
+        records.append(subprocess.check_output([str(exe)], text=True))
+
+    session = 'kern.bootsessionuuid: 00000000-0000-4000-8000-000000000001\n'
+    clock = '[disp clock] uptime_us=10 mach_abs=20\n'
+    layers = '[dpu9 layers] n=0/1/2/3/4 present=0/2/3/4/5 latched=0/2/3/4/5\n'
+    before = session + clock + ''.join(records) + layers
+    later = before.replace('uptime_us=10 mach_abs=20', 'uptime_us=11 mach_abs=22')
+    proposed = later.replace('present=0/2/3/4/5', 'present=0/2/3/4/6')
+    latched = proposed.replace('latched=0/2/3/4/5', 'latched=0/2/3/4/6')
+    dual = latched.replace('four_dual=25', 'four_dual=26')
+    pair = dual.replace('desktop_pair_cursor=27', 'desktop_pair_cursor=28')
+    reader = Path(__file__).with_name('read-dpu9-frames.py')
+
+    def check(first, last, code, wanted=''):
+        args = [sys.executable, reader]
+        for name, data in [('before', first), ('after', last)]:
+            path = Path(work) / name
+            path.write_text(data)
+            args.append(path)
+        result = subprocess.run(args, capture_output=True, text=True)
+        assert result.returncode == code and wanted in result.stdout, (code, result)
+        assert '00000000-' not in result.stdout + result.stderr
+        if code == 2:
+            assert not result.stdout
+
+    check(before, later, 1, 'confirmed=0')
+    check(before, proposed, 1, 'present4=1 latched4=0')
+    check(before, latched, 1, 'confirmed=0')
+    check(before, dual, 1, 'confirmed=0')
+    check(before, pair.replace('four_dual=26', 'four_dual=25'), 1, 'confirmed=0')
+    check(before, pair.replace('latched=0/2/3/4/6', 'latched=0/2/3/4/5'), 1, 'confirmed=0')
+    check(before, pair, 0, 'desktop_pair_cursor=1 store_fail=0 stale=0 confirmed=1')
+    check(before, pair.replace('fail=4', 'fail=6'), 0, 'store_fail=2')
+    check(before.replace('four_dual=25', 'four_dual=4294967295'), pair.replace('four_dual=26', 'four_dual=0'),
+          0, 'four_dual=1')
+    check(before, pair.replace('00000000-', '10000000-'), 2)
+    check(before, before, 2)
+    check(pair, before, 2)
+    check(before, pair + layers, 2)
+    check(before, pair.replace('[video store]', '[other]'), 2)
+    check(before, pair.replace('four_dual=26', 'four_dual=24'), 2)
+    check(before, pair.replace('four_dual=26', 'four_dual=4294967296'), 2)
+    check(before, pair.replace('fail=4', 'fail=3'), 2)
+    check(before, pair.replace('fail=4', 'fail=18446744073709551616'), 2)
+print('PASS sheng frame reader with rendered plane and store rows, boot pairing, wraps and incomplete samples')
+print('PASS sheng plane counters, 64-bit video store, optional provider, reject order, atomic layout and boundary values')

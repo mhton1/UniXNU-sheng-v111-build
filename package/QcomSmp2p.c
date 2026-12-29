@@ -1,1 +1,125 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KI2luY2x1ZGUgIlFjb21TbXAycC5oIgoKLyogV29yZCBvZmZzZXRzOiAwIG1hZ2ljLCAxIHZlcnNpb24gKGJpdHMgNzowKSBhbmQgZmVhdHVyZXMgKDMxOjgpLCAyIGxvY2FsIHBpZCAoMTU6MCkgYW5kIHJlbW90ZSBwaWQgKDMxOjE2KSwgMyB0b3RhbCBlbnRyaWVzICgxNTowKQogKiBhbmQgdmFsaWQgZW50cmllcyAoMzE6MTYpLCA0IGZsYWdzLCB0aGVuIDUgd29yZHMgcGVyIGVudHJ5OiBhIDE2LWJ5dGUgbmFtZSBhbmQgdGhlIHZhbHVlLiAqLwojZGVmaW5lIFdfVkVSU0lPTiAxCiNkZWZpbmUgV19QSURTIDIKI2RlZmluZSBXX0NPVU5UUyAzCiNkZWZpbmUgV19GTEFHUyA0CiNkZWZpbmUgV19FTlRSWShpKSAoNSArIDUgKiAoaSkpCgpzdGF0aWMgdm9pZCBiYXJyaWVyKHZvaWQpCnsKI2lmIGRlZmluZWQoX19hYXJjaDY0X18pICYmIGRlZmluZWQoS0VSTkVMKQogICAgX19hc21fXyB2b2xhdGlsZSgiZG1iIG9zaHN0IiA6OjogIm1lbW9yeSIpOwojZW5kaWYKfQpzdGF0aWMgaW50IHNhbWVfbmFtZShjb25zdCB2b2xhdGlsZSB1aW50MzJfdCAqZW50cnksIGNvbnN0IGNoYXIgKm5hbWUpCnsKICAgIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCAxNjsgKytpKSB7CiAgICAgICAgY29uc3QgY2hhciBjID0gKGNoYXIpKGVudHJ5W2kgLyA0XSA+PiAoOCAqIChpICUgNCkpKTsKICAgICAgICBpZiAoYyAhPSBuYW1lW2ldKSByZXR1cm4gMDsKICAgICAgICBpZiAoIWMpIHJldHVybiAxOwogICAgfQogICAgcmV0dXJuIG5hbWVbMTZdID09IDA7Cn0KCnZvaWQgcWNvbV9zbXAycF9pbml0X291dChRY29tU21wMnAgKnMsIHZvbGF0aWxlIHVpbnQzMl90ICpvdXQsIHVpbnQxNl90IGxvY2FsX3BpZCwgdWludDE2X3QgcmVtb3RlX3BpZCkKewogICAgKnMgPSAoUWNvbVNtcDJwKXswfTsKICAgIHMtPm91dCA9IG91dDsKICAgIHMtPmxvY2FsX3BpZCA9IGxvY2FsX3BpZDsKICAgIHMtPnJlbW90ZV9waWQgPSByZW1vdGVfcGlkOwogICAgZm9yICh1bnNpZ25lZCBpID0gMDsgaSA8IFFDT01fU01QMlBfSVRFTV9CWVRFUyAvIDQ7ICsraSkgb3V0W2ldID0gMDsKICAgIGJhcnJpZXIoKTsKICAgIG91dFswXSA9IFFDT01fU01QMlBfTUFHSUM7CiAgICBvdXRbV19QSURTXSA9IGxvY2FsX3BpZCB8ICh1aW50MzJfdClyZW1vdGVfcGlkIDw8IDE2OwogICAgb3V0W1dfQ09VTlRTXSA9IFFDT01fU01QMlBfTUFYX0VOVFJJRVM7CiAgICBiYXJyaWVyKCk7CiAgICBvdXRbV19WRVJTSU9OXSA9IFFDT01fU01QMlBfVkVSU0lPTiB8IFFDT01fU01QMlBfRkVBVFVSRV9TU1JfQUNLIDw8IDg7CiAgICBiYXJyaWVyKCk7Cn0KCmludCBxY29tX3NtcDJwX2FkZF9lbnRyeShRY29tU21wMnAgKnMsIGNvbnN0IGNoYXIgKm5hbWUpCnsKICAgIGNvbnN0IHVpbnQzMl90IHZhbGlkID0gcy0+b3V0W1dfQ09VTlRTXSA+PiAxNjsKICAgIGlmICh2YWxpZCA+PSBRQ09NX1NNUDJQX01BWF9FTlRSSUVTKSByZXR1cm4gLTE7CiAgICB1aW50MzJfdCB3b3Jkc1s0XSA9IHswfTsKICAgIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCAxNiAmJiBuYW1lW2ldOyArK2kpIHdvcmRzW2kgLyA0XSB8PSAodWludDMyX3QpKHVpbnQ4X3QpbmFtZVtpXSA8PCAoOCAqIChpICUgNCkpOwogICAgZm9yICh1bnNpZ25lZCBpID0gMDsgaSA8IDQ7ICsraSkgcy0+b3V0W1dfRU5UUlkodmFsaWQpICsgaV0gPSB3b3Jkc1tpXTsKICAgIHMtPm91dFtXX0VOVFJZKHZhbGlkKSArIDRdID0gMDsKICAgIGJhcnJpZXIoKTsKICAgIHMtPm91dFtXX0NPVU5UU10gPSBRQ09NX1NNUDJQX01BWF9FTlRSSUVTIHwgKHZhbGlkICsgMSkgPDwgMTY7CiAgICBiYXJyaWVyKCk7CiAgICByZXR1cm4gKGludCl2YWxpZDsKfQoKaW50IHFjb21fc21wMnBfdXBkYXRlKFFjb21TbXAycCAqcywgaW50IGluZGV4LCB1aW50MzJfdCBtYXNrLCB1aW50MzJfdCB2YWx1ZSkKewogICAgdm9sYXRpbGUgdWludDMyX3QgKnYgPSAmcy0+b3V0W1dfRU5UUlkoaW5kZXgpICsgNF07CiAgICBjb25zdCB1aW50MzJfdCBvbGQgPSAqdiwgbmV4dCA9IChvbGQgJiB+bWFzaykgfCAodmFsdWUgJiBtYXNrKTsKICAgIGlmIChuZXh0ID09IG9sZCkgcmV0dXJuIDA7CiAgICAqdiA9IG5leHQ7CiAgICBiYXJyaWVyKCk7CiAgICByZXR1cm4gMTsKfQoKdWludDMyX3QgcWNvbV9zbXAycF9vdXRfdmFsdWUoY29uc3QgUWNvbVNtcDJwICpzLCBpbnQgaW5kZXgpIHtyZXR1cm4gcy0+b3V0W1dfRU5UUlkoaW5kZXgpICsgNF07fQoKaW50IHFjb21fc21wMnBfY2hlY2tfaW4oY29uc3Qgdm9sYXRpbGUgdWludDMyX3QgKmluLCB1aW50MTZfdCBsb2NhbF9waWQsIHVpbnQxNl90IHJlbW90ZV9waWQpCnsKICAgIGlmICghaW4gfHwgaW5bMF0gIT0gUUNPTV9TTVAyUF9NQUdJQykgcmV0dXJuIC0xOwogICAgaWYgKChpbltXX1ZFUlNJT05dICYgMHhmZikgIT0gUUNPTV9TTVAyUF9WRVJTSU9OKSByZXR1cm4gLTI7CiAgICAvKiBUaGUgcmVtb3RlIHdyaXRlcyBpdHMgb3duIHBpZCBhcyBsb2NhbC4gKi8KICAgIGlmIChpbltXX1BJRFNdICE9IChyZW1vdGVfcGlkIHwgKHVpbnQzMl90KWxvY2FsX3BpZCA8PCAxNikpIHJldHVybiAtMzsKICAgIGNvbnN0IHVpbnQzMl90IGNvdW50cyA9IGluW1dfQ09VTlRTXTsKICAgIGlmICgoY291bnRzICYgMHhmZmZmKSA+IFFDT01fU01QMlBfTUFYX0VOVFJJRVMgfHwgKGNvdW50cyA+PiAxNikgPiAoY291bnRzICYgMHhmZmZmKSkgcmV0dXJuIC00OwogICAgcmV0dXJuIDA7Cn0KCmludCBxY29tX3NtcDJwX2ZpbmRfaW4oY29uc3QgUWNvbVNtcDJwICpzLCBjb25zdCBjaGFyICpuYW1lKQp7CiAgICBpZiAoIXMtPmluKSByZXR1cm4gLTE7CiAgICBjb25zdCB1aW50MzJfdCB2YWxpZCA9IHMtPmluW1dfQ09VTlRTXSA+PiAxNjsKICAgIGZvciAodWludDMyX3QgaSA9IDA7IGkgPCB2YWxpZCAmJiBpIDwgUUNPTV9TTVAyUF9NQVhfRU5UUklFUzsgKytpKQogICAgICAgIGlmIChzYW1lX25hbWUoJnMtPmluW1dfRU5UUlkoaSldLCBuYW1lKSkgcmV0dXJuIChpbnQpaTsKICAgIHJldHVybiAtMTsKfQoKdWludDMyX3QgcWNvbV9zbXAycF9pbl92YWx1ZShjb25zdCBRY29tU21wMnAgKnMsIGludCBpbmRleCkge3JldHVybiBzLT5pbltXX0VOVFJZKGluZGV4KSArIDRdO30KCmludCBxY29tX3NtcDJwX3NlcnZpY2UoUWNvbVNtcDJwICpzLCBjb25zdCBjaGFyICplbnRyeSwgdWludDMyX3QgKnZhbHVlLCB1aW50MzJfdCAqY2hhbmdlZCkKewogICAgaW50IHJpbmcgPSAwOwogICAgKnZhbHVlID0gMDsKICAgICpjaGFuZ2VkID0gMDsKICAgIGlmIChxY29tX3NtcDJwX2NoZWNrX2luKHMtPmluLCBzLT5sb2NhbF9waWQsIHMtPnJlbW90ZV9waWQpKSByZXR1cm4gMDsKICAgIGlmICghcy0+bmVnb3RpYXRlZCkgewogICAgICAgIGNvbnN0IHVpbnQzMl90IG91cnMgPSBzLT5vdXRbV19WRVJTSU9OXSwgdGhlaXJzID0gcy0+aW5bV19WRVJTSU9OXTsKICAgICAgICBpZiAoKG91cnMgJiAweGZmKSA9PSAodGhlaXJzICYgMHhmZikpIHsKICAgICAgICAgICAgY29uc3QgdWludDMyX3QgZmVhdHVyZXMgPSAob3VycyA+PiA4KSAmICh0aGVpcnMgPj4gOCk7CiAgICAgICAgICAgIGlmIChmZWF0dXJlcyAhPSBvdXJzID4+IDgpIHtzLT5vdXRbV19WRVJTSU9OXSA9IChvdXJzICYgMHhmZikgfCBmZWF0dXJlcyA8PCA4OyBiYXJyaWVyKCk7IHJpbmcgPSAxO30KICAgICAgICAgICAgcy0+c3NyX2Fja19lbmFibGVkID0gKGZlYXR1cmVzICYgUUNPTV9TTVAyUF9GRUFUVVJFX1NTUl9BQ0spICE9IDA7CiAgICAgICAgICAgIHMtPm5lZ290aWF0ZWQgPSAxOwogICAgICAgIH0KICAgIH0KICAgIGlmIChzLT5zc3JfYWNrX2VuYWJsZWQpIHsKICAgICAgICBjb25zdCB1aW50OF90IGRvbmUgPSAocy0+aW5bV19GTEFHU10gJiBRQ09NX1NNUDJQX0ZMQUdfUkVTVEFSVF9ET05FKSAhPSAwOwogICAgICAgIGlmIChkb25lICE9IHMtPnNzcl9hY2tlZCkgewogICAgICAgICAgICBzLT5zc3JfYWNrZWQgPSBkb25lOwogICAgICAgICAgICBjb25zdCB1aW50MzJfdCBmbGFncyA9IHMtPm91dFtXX0ZMQUdTXTsKICAgICAgICAgICAgcy0+b3V0W1dfRkxBR1NdID0gZG9uZSA/IGZsYWdzIHwgUUNPTV9TTVAyUF9GTEFHX1JFU1RBUlRfQUNLIDogZmxhZ3MgJiB+UUNPTV9TTVAyUF9GTEFHX1JFU1RBUlRfQUNLOwogICAgICAgICAgICBiYXJyaWVyKCk7CiAgICAgICAgICAgIHJpbmcgPSAxOwogICAgICAgIH0KICAgIH0KICAgIGNvbnN0IGludCBpbmRleCA9IHFjb21fc21wMnBfZmluZF9pbihzLCBlbnRyeSk7CiAgICBpZiAoaW5kZXggPj0gMCkgewogICAgICAgIGNvbnN0IHVpbnQzMl90IG5vdyA9IHFjb21fc21wMnBfaW5fdmFsdWUocywgaW5kZXgpOwogICAgICAgICp2YWx1ZSA9IG5vdzsKICAgICAgICAqY2hhbmdlZCA9IG5vdyBeIHMtPmxhc3RbaW5kZXhdOwogICAgICAgIHMtPmxhc3RbaW5kZXhdID0gbm93OwogICAgfQogICAgcmV0dXJuIHJpbmc7Cn0K
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+#include "QcomSmp2p.h"
+
+/* Word offsets: 0 magic, 1 version (bits 7:0) and features (31:8), 2 local pid (15:0) and remote pid (31:16), 3 total entries (15:0)
+ * and valid entries (31:16), 4 flags, then 5 words per entry: a 16-byte name and the value. */
+#define W_VERSION 1
+#define W_PIDS 2
+#define W_COUNTS 3
+#define W_FLAGS 4
+#define W_ENTRY(i) (5 + 5 * (i))
+
+static void barrier(void)
+{
+#if defined(__aarch64__) && defined(KERNEL)
+    __asm__ volatile("dmb oshst" ::: "memory");
+#endif
+}
+static int same_name(const volatile uint32_t *entry, const char *name)
+{
+    for (unsigned i = 0; i < 16; ++i) {
+        const char c = (char)(entry[i / 4] >> (8 * (i % 4)));
+        if (c != name[i]) return 0;
+        if (!c) return 1;
+    }
+    return name[16] == 0;
+}
+
+void qcom_smp2p_init_out(QcomSmp2p *s, volatile uint32_t *out, uint16_t local_pid, uint16_t remote_pid)
+{
+    *s = (QcomSmp2p){0};
+    s->out = out;
+    s->local_pid = local_pid;
+    s->remote_pid = remote_pid;
+    for (unsigned i = 0; i < QCOM_SMP2P_ITEM_BYTES / 4; ++i) out[i] = 0;
+    barrier();
+    out[0] = QCOM_SMP2P_MAGIC;
+    out[W_PIDS] = local_pid | (uint32_t)remote_pid << 16;
+    out[W_COUNTS] = QCOM_SMP2P_MAX_ENTRIES;
+    barrier();
+    out[W_VERSION] = QCOM_SMP2P_VERSION | QCOM_SMP2P_FEATURE_SSR_ACK << 8;
+    barrier();
+}
+
+int qcom_smp2p_add_entry(QcomSmp2p *s, const char *name)
+{
+    const uint32_t valid = s->out[W_COUNTS] >> 16;
+    if (valid >= QCOM_SMP2P_MAX_ENTRIES) return -1;
+    uint32_t words[4] = {0};
+    for (unsigned i = 0; i < 16 && name[i]; ++i) words[i / 4] |= (uint32_t)(uint8_t)name[i] << (8 * (i % 4));
+    for (unsigned i = 0; i < 4; ++i) s->out[W_ENTRY(valid) + i] = words[i];
+    s->out[W_ENTRY(valid) + 4] = 0;
+    barrier();
+    s->out[W_COUNTS] = QCOM_SMP2P_MAX_ENTRIES | (valid + 1) << 16;
+    barrier();
+    return (int)valid;
+}
+
+int qcom_smp2p_update(QcomSmp2p *s, int index, uint32_t mask, uint32_t value)
+{
+    volatile uint32_t *v = &s->out[W_ENTRY(index) + 4];
+    const uint32_t old = *v, next = (old & ~mask) | (value & mask);
+    if (next == old) return 0;
+    *v = next;
+    barrier();
+    return 1;
+}
+
+uint32_t qcom_smp2p_out_value(const QcomSmp2p *s, int index) {return s->out[W_ENTRY(index) + 4];}
+
+int qcom_smp2p_check_in(const volatile uint32_t *in, uint16_t local_pid, uint16_t remote_pid)
+{
+    if (!in || in[0] != QCOM_SMP2P_MAGIC) return -1;
+    if ((in[W_VERSION] & 0xff) != QCOM_SMP2P_VERSION) return -2;
+    /* The remote writes its own pid as local. */
+    if (in[W_PIDS] != (remote_pid | (uint32_t)local_pid << 16)) return -3;
+    const uint32_t counts = in[W_COUNTS];
+    if ((counts & 0xffff) > QCOM_SMP2P_MAX_ENTRIES || (counts >> 16) > (counts & 0xffff)) return -4;
+    return 0;
+}
+
+int qcom_smp2p_find_in(const QcomSmp2p *s, const char *name)
+{
+    if (!s->in) return -1;
+    const uint32_t valid = s->in[W_COUNTS] >> 16;
+    for (uint32_t i = 0; i < valid && i < QCOM_SMP2P_MAX_ENTRIES; ++i)
+        if (same_name(&s->in[W_ENTRY(i)], name)) return (int)i;
+    return -1;
+}
+
+uint32_t qcom_smp2p_in_value(const QcomSmp2p *s, int index) {return s->in[W_ENTRY(index) + 4];}
+
+int qcom_smp2p_service(QcomSmp2p *s, const char *entry, uint32_t *value, uint32_t *changed)
+{
+    int ring = 0;
+    *value = 0;
+    *changed = 0;
+    if (qcom_smp2p_check_in(s->in, s->local_pid, s->remote_pid)) return 0;
+    if (!s->negotiated) {
+        const uint32_t ours = s->out[W_VERSION], theirs = s->in[W_VERSION];
+        if ((ours & 0xff) == (theirs & 0xff)) {
+            const uint32_t features = (ours >> 8) & (theirs >> 8);
+            if (features != ours >> 8) {s->out[W_VERSION] = (ours & 0xff) | features << 8; barrier(); ring = 1;}
+            s->ssr_ack_enabled = (features & QCOM_SMP2P_FEATURE_SSR_ACK) != 0;
+            s->negotiated = 1;
+        }
+    }
+    if (s->ssr_ack_enabled) {
+        const uint8_t done = (s->in[W_FLAGS] & QCOM_SMP2P_FLAG_RESTART_DONE) != 0;
+        if (done != s->ssr_acked) {
+            s->ssr_acked = done;
+            const uint32_t flags = s->out[W_FLAGS];
+            s->out[W_FLAGS] = done ? flags | QCOM_SMP2P_FLAG_RESTART_ACK : flags & ~QCOM_SMP2P_FLAG_RESTART_ACK;
+            barrier();
+            ring = 1;
+        }
+    }
+    const int index = qcom_smp2p_find_in(s, entry);
+    if (index >= 0) {
+        const uint32_t now = qcom_smp2p_in_value(s, index);
+        *value = now;
+        *changed = now ^ s->last[index];
+        s->last[index] = now;
+    }
+    return ring;
+}

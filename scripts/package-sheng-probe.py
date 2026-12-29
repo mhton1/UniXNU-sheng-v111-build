@@ -1,1 +1,84 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJXcmFwIHRoZSBkaWFnbm9zdGljIEJvb3RTaGltUHJvYmUgaW4gdGhlIHNhbWUgdjAgY29udGFpbmVyIGFzIHNoZW5nLXVlZmkuaW1nLgoKcHJvYmUtcmVzZXQ6IHBhaW50IHRoZSBmcmFtZSBidWZmZXIgdG9wIHdoaXRlLCB3YWl0LCBQU0NJIFNZU1RFTV9SRVNFVC4KcHJvYmUtZmI6ICAgIHBhaW50IHRoZSBmcmFtZSBidWZmZXIgdG9wIHdoaXRlLCB0aGVuIGVudGVyIHRoZSByZWFsIFVFRkkgRkQuCkZyYW1lLWJ1ZmZlciBnZW9tZXRyeSBjb21lcyBmcm9tIHRoZSBzaGVuZyBNZW1vcnlNYXBMaWIgIkRpc3BsYXkgUmVzZXJ2ZWQiCmVudHJ5IGFuZCB0aGUgc2hlbmcuZHNjIFNpbXBsZUZiIFBDRHMuIERpYWdub3N0aWMgb3V0cHV0IG9ubHk7IGlnbm9yZWQuCiIiIgppbXBvcnQgZ3ppcAppbXBvcnQgaGFzaGxpYgppbXBvcnQganNvbgppbXBvcnQgb3MKaW1wb3J0IHJlCmltcG9ydCBzdHJ1Y3QKaW1wb3J0IHN1YnByb2Nlc3MKaW1wb3J0IHRvbWxsaWIKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmZyb20gdW5peG51LnV0aWwgaW1wb3J0IHRvb2wKClJPT1QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpPVVQgPSBST09UIC8gJ2J1aWxkL3NoZW5nL3Byb2JlJwpQS0cgPSBST09UIC8gJ3VlZmktc2hlbmcvUGxhdGZvcm1zL1hpYW9taS9zaGVuZ1BrZycKCgpkZWYgcGNkKG5hbWUpOgogICAgcmV0dXJuIGludChyZS5zZWFyY2gocmYne25hbWV9XHwoXGQrKScsIChQS0cgLyAnc2hlbmcuZHNjJykucmVhZF90ZXh0KCkpLmdyb3VwKDEpKQoKCmRlZiBhYmxfZHRiKCk6CiAgICAjIEFwcGVuZGVkIERUQiBtdXN0IGNhcnJ5IHRoZSBzdG9jayBzcGxhc2hfcmVnaW9uIG9yIEFCTCBwb3dlcnMgdGhlIHBhbmVsIG9mZi4KICAgIHN1YnByb2Nlc3MucnVuKFsncHl0aG9uMycsIFJPT1QgLyAnc2NyaXB0cy9zaGVuZy1hYmwtZHRiLnB5J10sIGNoZWNrPVRydWUpCiAgICByZXR1cm4gKFJPT1QgLyAnYnVpbGQvc2hlbmcvc2hlbmctYWJsLmR0YicpLnJlYWRfYnl0ZXMoKQoKCmRlZiBtYWluKCk6CiAgICBPVVQubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQogICAgY29uZmlnID0gdG9tbGxpYi5sb2FkcygoUk9PVCAvICd1ZWZpLXNoZW5nL1Jlc291cmNlcy9Db25maWdzL3NoZW5nLnRvbWwnKS5yZWFkX3RleHQoKSkKICAgIGJhc2UsIHNpemUgPSBjb25maWdbJ3VlZmlfZmQnXVsnYmFzZSddLCBjb25maWdbJ3VlZmlfZmQnXVsnc2l6ZSddCiAgICBpbWFnZSA9IGNvbmZpZ1snYm9vdF9pbWFnZSddCiAgICByZWdpb24gPSByZS5zZWFyY2gocidceyJEaXNwbGF5IFJlc2VydmVkIixccyooMHhbMC05QS1GYS1mXSspLFxzKigweFswLTlBLUZhLWZdKyknLAogICAgICAgICAgICAgICAgICAgICAgIChQS0cgLyAnTGlicmFyeS9NZW1vcnlNYXBMaWIvTWVtb3J5TWFwTGliLmMnKS5yZWFkX3RleHQoKSkKICAgIGZiX2Jhc2UsIGZiX3NpemUgPSBpbnQocmVnaW9uLmdyb3VwKDEpLCAxNiksIGludChyZWdpb24uZ3JvdXAoMiksIDE2KQogICAgd2lkdGgsIGhlaWdodCwgZGVwdGggPSBwY2QoJ1BjZEZyYW1lQnVmZmVyV2lkdGgnKSwgcGNkKCdQY2RGcmFtZUJ1ZmZlckhlaWdodCcpLCBwY2QoJ1BjZEZyYW1lQnVmZmVyQ29sb3JEZXB0aCcpCiAgICBmaWxsID0gd2lkdGggKiAoZGVwdGggLy8gOCkgKiAoaGVpZ2h0IC8vIDQpCiAgICBmaWxsIC09IGZpbGwgJSAxNgogICAgaWYgbm90IDAgPCBmaWxsIDw9IGZiX3NpemU6CiAgICAgICAgcmFpc2UgU3lzdGVtRXhpdCgnTWFya2VyIGRvZXMgbm90IGZpdCBpbnNpZGUgRGlzcGxheSBSZXNlcnZlZCcpCiAgICBjbGFuZyA9IHRvb2woJ2NsYW5nJykKICAgIG9iamNvcHkgPSB0b29sKCdsbHZtLW9iamNvcHknKQogICAgZmQgPSAoUk9PVCAvICd1ZWZpLXNoZW5nL0J1aWxkL3NoZW5nUGtnL0RFQlVHX0NMQU5HUERCL0ZWL1NJTElDSVVNX1VFRkkuZmQnKS5yZWFkX2J5dGVzKCkKICAgIGR0YiA9IGFibF9kdGIoKQogICAgaWYgbGVuKGZkKSAhPSBzaXplOgogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoJ0ZEIHNpemUgZGlmZmVycyBmcm9tIHNoZW5nIGNvbmZpZ3VyYXRpb24nKQogICAgcmVwb3J0ID0geydmYl9iYXNlJzogaGV4KGZiX2Jhc2UpLCAnZmJfZmlsbCc6IGhleChmaWxsKSwgJ2dlb21ldHJ5JzogW3dpZHRoLCBoZWlnaHQsIGRlcHRoXSwKICAgICAgICAgICAgICAnZmRfc2hhMjU2JzogaGFzaGxpYi5zaGEyNTYoZmQpLmhleGRpZ2VzdCgpLCAncWVtdV90ZXN0ZWQnOiBGYWxzZSwKICAgICAgICAgICAgICAnaGFyZHdhcmVfdGVzdGVkJzogRmFsc2UsICdpbWFnZXMnOiB7fX0KICAgIGZvciBuYW1lLCByZXNldCBpbiAoKCdwcm9iZS1yZXNldCcsIDEpLCAoJ3Byb2JlLWZiJywgMCkpOgogICAgICAgIG9iaiwgYmluYXJ5ID0gT1VUIC8gZid7bmFtZX0ubycsIE9VVCAvIGYne25hbWV9LmJpbicKICAgICAgICBzdWJwcm9jZXNzLnJ1bihbY2xhbmcsICctLXRhcmdldD1hYXJjaDY0LW5vbmUtZWxmJywgJy1jJywgZictREZEX0JBU0U9e2Jhc2V9JywgZictREZEX1NJWkU9e3NpemV9JywKICAgICAgICAgICAgICAgICAgICAgICAgJy1EUkVRVUlSRVNfS0VSTkVMX0hFQURFUj0xJywgZictREZCX0JBU0U9e2ZiX2Jhc2V9JywgZictREZCX0ZJTEw9e2ZpbGx9JywKICAgICAgICAgICAgICAgICAgICAgICAgZictRFBST0JFX1JFU0VUPXtyZXNldH0nLCAnLURQUk9CRV9ERUxBWV9TPTMnLAogICAgICAgICAgICAgICAgICAgICAgICBST09UIC8gJ3VlZmktc2hlbmcvQm9vdFNoaW0vQm9vdFNoaW1Qcm9iZS5TJywgJy1vJywgb2JqXSwgY2hlY2s9VHJ1ZSkKICAgICAgICBzdWJwcm9jZXNzLnJ1bihbb2JqY29weSwgJy1PJywgJ2JpbmFyeScsIG9iaiwgYmluYXJ5XSwgY2hlY2s9VHJ1ZSkKICAgICAgICBzaGltID0gYmluYXJ5LnJlYWRfYnl0ZXMoKQogICAgICAgIGlmIHNoaW1bNTY6NjBdICE9IGInQVJNXHg2NCcgb3Igc3RydWN0LnVucGFja19mcm9tKCc8UVEnLCBzaGltLCA4KSAhPSAoYmFzZSwgbGVuKHNoaW0pICsgc2l6ZSk6CiAgICAgICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoZid7bmFtZX06IEFSTTY0IGhlYWRlciBkb2VzIG5vdCBkZXNjcmliZSBzaGltICsgRkQnKQogICAgICAgIGtlcm5lbCA9IE9VVCAvIGYne25hbWV9LkltYWdlLmd6LWR0YicKICAgICAgICBrZXJuZWwud3JpdGVfYnl0ZXMoZ3ppcC5jb21wcmVzcyhzaGltICsgZmQsIG10aW1lPTApICsgZHRiKQogICAgICAgIChPVVQgLyAncmFtZGlzaycpLndyaXRlX2J5dGVzKGInJykKICAgICAgICBvdXQgPSBPVVQgLyBmJ3tuYW1lfS5pbWcnCiAgICAgICAgY29tbWFuZCA9IFsncHl0aG9uMycsIFJPT1QgLyAndWVmaS1zaGVuZy9SZXNvdXJjZXMvU2NyaXB0cy9ta2Jvb3RpbWcucHknLAogICAgICAgICAgICAgICAgICAgJy0ta2VybmVsJywga2VybmVsLCAnLS1yYW1kaXNrJywgT1VUIC8gJ3JhbWRpc2snLCAnLW8nLCBvdXRdCiAgICAgICAgZm9yIGtleSBpbiAoJ2Jhc2UnLCAna2VybmVsX29mZnNldCcsICd0YWdzX29mZnNldCcsICdwYWdlc2l6ZScsICdoZWFkZXJfdmVyc2lvbicpOgogICAgICAgICAgICBjb21tYW5kLmV4dGVuZChbZictLXtrZXl9Jywgc3RyKGltYWdlW2tleV0pXSkKICAgICAgICBzdWJwcm9jZXNzLnJ1bihjb21tYW5kLCBjaGVjaz1UcnVlKQogICAgICAgIGRhdGEgPSBvdXQucmVhZF9ieXRlcygpCiAgICAgICAgcmVwb3J0WydpbWFnZXMnXVtuYW1lXSA9IHsncGF0aCc6IHN0cihvdXQucmVsYXRpdmVfdG8oUk9PVCkpLCAnc2hhMjU2JzogaGFzaGxpYi5zaGEyNTYoZGF0YSkuaGV4ZGlnZXN0KCksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAnYnl0ZXMnOiBsZW4oZGF0YSksICdzaGltX2J5dGVzJzogbGVuKHNoaW0pfQogICAgKE9VVCAvICdyZXBvcnQuanNvbicpLndyaXRlX3RleHQoanNvbi5kdW1wcyhyZXBvcnQsIGluZGVudD0yKSArICdcbicpCiAgICBwcmludChqc29uLmR1bXBzKHJlcG9ydCwgaW5kZW50PTIpKQoKCmlmIF9fbmFtZV9fID09ICdfX21haW5fXyc6CiAgICBtYWluKCkK
+#!/usr/bin/env python3
+"""Wrap the diagnostic BootShimProbe in the same v0 container as sheng-uefi.img.
+
+probe-reset: paint the frame buffer top white, wait, PSCI SYSTEM_RESET.
+probe-fb:    paint the frame buffer top white, then enter the real UEFI FD.
+Frame-buffer geometry comes from the sheng MemoryMapLib "Display Reserved"
+entry and the sheng.dsc SimpleFb PCDs. Diagnostic output only; ignored.
+"""
+import gzip
+import hashlib
+import json
+import os
+import re
+import struct
+import subprocess
+import tomllib
+from pathlib import Path
+from unixnu.util import tool
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / 'build/sheng/probe'
+PKG = ROOT / 'uefi-sheng/Platforms/Xiaomi/shengPkg'
+
+
+def pcd(name):
+    return int(re.search(rf'{name}\|(\d+)', (PKG / 'sheng.dsc').read_text()).group(1))
+
+
+def abl_dtb():
+    # Appended DTB must carry the stock splash_region or ABL powers the panel off.
+    subprocess.run(['python3', ROOT / 'scripts/sheng-abl-dtb.py'], check=True)
+    return (ROOT / 'build/sheng/sheng-abl.dtb').read_bytes()
+
+
+def main():
+    OUT.mkdir(parents=True, exist_ok=True)
+    config = tomllib.loads((ROOT / 'uefi-sheng/Resources/Configs/sheng.toml').read_text())
+    base, size = config['uefi_fd']['base'], config['uefi_fd']['size']
+    image = config['boot_image']
+    region = re.search(r'\{"Display Reserved",\s*(0x[0-9A-Fa-f]+),\s*(0x[0-9A-Fa-f]+)',
+                       (PKG / 'Library/MemoryMapLib/MemoryMapLib.c').read_text())
+    fb_base, fb_size = int(region.group(1), 16), int(region.group(2), 16)
+    width, height, depth = pcd('PcdFrameBufferWidth'), pcd('PcdFrameBufferHeight'), pcd('PcdFrameBufferColorDepth')
+    fill = width * (depth // 8) * (height // 4)
+    fill -= fill % 16
+    if not 0 < fill <= fb_size:
+        raise SystemExit('Marker does not fit inside Display Reserved')
+    clang = tool('clang')
+    objcopy = tool('llvm-objcopy')
+    fd = (ROOT / 'uefi-sheng/Build/shengPkg/DEBUG_CLANGPDB/FV/SILICIUM_UEFI.fd').read_bytes()
+    dtb = abl_dtb()
+    if len(fd) != size:
+        raise SystemExit('FD size differs from sheng configuration')
+    report = {'fb_base': hex(fb_base), 'fb_fill': hex(fill), 'geometry': [width, height, depth],
+              'fd_sha256': hashlib.sha256(fd).hexdigest(), 'qemu_tested': False,
+              'hardware_tested': False, 'images': {}}
+    for name, reset in (('probe-reset', 1), ('probe-fb', 0)):
+        obj, binary = OUT / f'{name}.o', OUT / f'{name}.bin'
+        subprocess.run([clang, '--target=aarch64-none-elf', '-c', f'-DFD_BASE={base}', f'-DFD_SIZE={size}',
+                        '-DREQUIRES_KERNEL_HEADER=1', f'-DFB_BASE={fb_base}', f'-DFB_FILL={fill}',
+                        f'-DPROBE_RESET={reset}', '-DPROBE_DELAY_S=3',
+                        ROOT / 'uefi-sheng/BootShim/BootShimProbe.S', '-o', obj], check=True)
+        subprocess.run([objcopy, '-O', 'binary', obj, binary], check=True)
+        shim = binary.read_bytes()
+        if shim[56:60] != b'ARM\x64' or struct.unpack_from('<QQ', shim, 8) != (base, len(shim) + size):
+            raise SystemExit(f'{name}: ARM64 header does not describe shim + FD')
+        kernel = OUT / f'{name}.Image.gz-dtb'
+        kernel.write_bytes(gzip.compress(shim + fd, mtime=0) + dtb)
+        (OUT / 'ramdisk').write_bytes(b'')
+        out = OUT / f'{name}.img'
+        command = ['python3', ROOT / 'uefi-sheng/Resources/Scripts/mkbootimg.py',
+                   '--kernel', kernel, '--ramdisk', OUT / 'ramdisk', '-o', out]
+        for key in ('base', 'kernel_offset', 'tags_offset', 'pagesize', 'header_version'):
+            command.extend([f'--{key}', str(image[key])])
+        subprocess.run(command, check=True)
+        data = out.read_bytes()
+        report['images'][name] = {'path': str(out.relative_to(ROOT)), 'sha256': hashlib.sha256(data).hexdigest(),
+                                  'bytes': len(data), 'shim_bytes': len(shim)}
+    (OUT / 'report.json').write_text(json.dumps(report, indent=2) + '\n')
+    print(json.dumps(report, indent=2))
+
+
+if __name__ == '__main__':
+    main()

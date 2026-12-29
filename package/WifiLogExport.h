@@ -1,1 +1,29 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8ga2Vybi51bml4bnVfd2lmaV9sb2cgKEJvb3REaWFnRXhwb3J0LmMpOiB0aGUgV2lGaSBtb2R1bGUncyByaW5nIG9mIGxpbmVzIChXaWZpUHJvYmUuY3BwIG5hdGl2ZV93aWZpX3RleHQ6IGBsaW5lc2Agc2xvdHMsIGB3cml0dGVuYAovLyBsaW5lcyBzbyBmYXIsIHRoZSBuZXdlc3QgaW4gc2xvdCAod3JpdHRlbiAtIDEpICUgbGluZXMpLCBhcyB0ZXh0LCBvbGRlc3QgZmlyc3QsIG9uZSBsaW5lIGVhY2guIFRoZSByaW5nIGlzIHJlYWQgd2hpbGUgdGhlIG1vZHVsZSBtYXkKLy8gd3JpdGUgaXQ6IGEgc2xvdCB3aXRob3V0IGl0cyB0ZXJtaW5hdG9yIGlzIGN1dCBhdCBTSEVOR19XSUZJX0xPR19MSU5FIC0gMSBieXRlcy4gSG9zdC10ZXN0ZWQgYnkgdGVzdHMvd2lmaV9sb2dfZXhwb3J0X2hvc3QuYy4KI2lmbmRlZiBTSEVOR19XSUZJX0xPR19FWFBPUlRfSAojZGVmaW5lIFNIRU5HX1dJRklfTE9HX0VYUE9SVF9ICiNpbmNsdWRlIDxzdGRkZWYuaD4KI2luY2x1ZGUgPHN0ZGludC5oPgoKI2RlZmluZSBTSEVOR19XSUZJX0xPR19MSU5FIDExMnUKCi8vIFRoZSBieXRlcyB3cml0dGVuIHRvIG91dCAoYXQgbW9zdCBjYXApOiB3aG9sZSBsaW5lcyBvbmx5LgpzdGF0aWMgaW5saW5lIHNpemVfdCBzaGVuZ193aWZpX2xvZ19leHBvcnQoY29uc3QgY2hhciAoKnJpbmcpW1NIRU5HX1dJRklfTE9HX0xJTkVdLCB1aW50MzJfdCBsaW5lcywgdWludDMyX3Qgd3JpdHRlbiwgY2hhciAqb3V0LCBzaXplX3QgY2FwKQp7CiAgICBzaXplX3QgYXQgPSAwOwogICAgaWYgKCFyaW5nIHx8ICFsaW5lcyB8fCAhb3V0KSByZXR1cm4gMDsKICAgIGZvciAodWludDMyX3QgaSA9IHdyaXR0ZW4gPiBsaW5lcyA/IHdyaXR0ZW4gLSBsaW5lcyA6IDA7IGkgPCB3cml0dGVuOyArK2kpIHsKICAgICAgICBjb25zdCBjaGFyICpsaW5lID0gcmluZ1tpICUgbGluZXNdOwogICAgICAgIHNpemVfdCBsZW5ndGggPSAwOwogICAgICAgIHdoaWxlIChsZW5ndGggPCBTSEVOR19XSUZJX0xPR19MSU5FIC0gMSAmJiBsaW5lW2xlbmd0aF0pICsrbGVuZ3RoOwogICAgICAgIGlmIChhdCArIGxlbmd0aCArIDEgPiBjYXApIGJyZWFrOwogICAgICAgIGZvciAoc2l6ZV90IGsgPSAwOyBrIDwgbGVuZ3RoOyArK2spIG91dFthdCArIGtdID0gbGluZVtrXTsKICAgICAgICBhdCArPSBsZW5ndGg7CiAgICAgICAgb3V0W2F0KytdID0gJ1xuJzsKICAgIH0KICAgIHJldHVybiBhdDsKfQoKI2VuZGlmCg==
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// kern.unixnu_wifi_log (BootDiagExport.c): the WiFi module's ring of lines (WifiProbe.cpp native_wifi_text: `lines` slots, `written`
+// lines so far, the newest in slot (written - 1) % lines), as text, oldest first, one line each. The ring is read while the module may
+// write it: a slot without its terminator is cut at SHENG_WIFI_LOG_LINE - 1 bytes. Host-tested by tests/wifi_log_export_host.c.
+#ifndef SHENG_WIFI_LOG_EXPORT_H
+#define SHENG_WIFI_LOG_EXPORT_H
+#include <stddef.h>
+#include <stdint.h>
+
+#define SHENG_WIFI_LOG_LINE 112u
+
+// The bytes written to out (at most cap): whole lines only.
+static inline size_t sheng_wifi_log_export(const char (*ring)[SHENG_WIFI_LOG_LINE], uint32_t lines, uint32_t written, char *out, size_t cap)
+{
+    size_t at = 0;
+    if (!ring || !lines || !out) return 0;
+    for (uint32_t i = written > lines ? written - lines : 0; i < written; ++i) {
+        const char *line = ring[i % lines];
+        size_t length = 0;
+        while (length < SHENG_WIFI_LOG_LINE - 1 && line[length]) ++length;
+        if (at + length + 1 > cap) break;
+        for (size_t k = 0; k < length; ++k) out[at + k] = line[k];
+        at += length;
+        out[at++] = '\n';
+    }
+    return at;
+}
+
+#endif

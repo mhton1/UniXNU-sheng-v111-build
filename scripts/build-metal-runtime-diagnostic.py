@@ -1,1 +1,52 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJCdWlsZCBhbiBvd24gbmF0aXZlIGlPUzE3IGluc3RydW1lbnQgZm9yIHRoZSB1bmNoYW5nZWQgb3JpZ2luYWwgTWV0YWwgcnVudGltZS4iIiIKaW1wb3J0IGhhc2hsaWIKaW1wb3J0IGpzb24KZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCByZQppbXBvcnQgc3RydWN0CmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCB1dWlkClJPT1Q9UGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV07T1VUPVJPT1QvJ2J1aWxkL21ldGFsLXJ1bnRpbWUtZGlhZ25vc3RpYycKT1VULm1rZGlyKHBhcmVudHM9VHJ1ZSxleGlzdF9vaz1UcnVlKQpkZWYgcnVuKGNtZCwqKmt3KTpyZXR1cm4gc3VicHJvY2Vzcy5ydW4oW3N0cih4KSBmb3IgeCBpbiBjbWRdLGNoZWNrPVRydWUsdGltZW91dD02MCwqKmt3KQpkZWYgc2hhKHBhdGgpOnJldHVybiBoYXNobGliLnNoYTI1NihQYXRoKHBhdGgpLnJlYWRfYnl0ZXMoKSkuaGV4ZGlnZXN0KCkKcnVuKFsncHl0aG9uMycsUk9PVC8nc2NyaXB0cy9hdWRpdC10YXJnZXQtbWV0YWwtZGV2aWNlLnB5J10pCm1hbmlmZXN0PVJPT1QvJ2J1aWxkL2dwdS1hbmFseXNpcy9tZXRhbC1kZXZpY2UtYWJpLmpzb24nO2FiaT1qc29uLmxvYWRzKG1hbmlmZXN0LnJlYWRfdGV4dCgpKQp0ZXh0PSdzdHJ1Y3QgTWV0YWxNZXRob2QgeyBib29sIG1ldGE7IGNvbnN0IGNoYXIgKnNlbGVjdG9yLCAqZW5jb2Rpbmc7IHVpbnRwdHJfdCBpbXBsZW1lbnRhdGlvbjsgfTtcbicKdGV4dCs9J3N0YXRpYyBjb25zdCB1aW50cHRyX3QgZXhwZWN0ZWRfbWV0YWxfY3JlYXRlX2FkZHJlc3MgPSAnK2hleChhYmlbJ2Z1bmN0aW9ucyddWydfTVRMQ3JlYXRlU3lzdGVtRGVmYXVsdERldmljZSddKSsnVUxMO1xuJwp0ZXh0Kz0nc3RhdGljIGNvbnN0IHNpemVfdCBleHBlY3RlZF9tZXRhbF9pbnN0YW5jZV9ieXRlcyA9ICcrc3RyKGFiaVsnZGV2aWNlJ11bJ2luc3RhbmNlX3NpemUnXSkrJztcbicKdGV4dCs9J3N0YXRpYyBjb25zdCBNZXRhbE1ldGhvZCBleHBlY3RlZF9tZXRhbF9tZXRob2RzW10gPSB7XG4nCmZvciBraW5kIGluICgnZGV2aWNlJywnbWV0YWNsYXNzJyk6CiAgICBmb3IgbWV0aG9kIGluIGFiaVtraW5kXVsnbWV0aG9kcyddOgogICAgICAgIHRleHQrPScgIHsnKygndHJ1ZScgaWYga2luZD09J21ldGFjbGFzcycgZWxzZSAnZmFsc2UnKSsnLCAnK2pzb24uZHVtcHMobWV0aG9kWydzZWxlY3RvciddKSsnLCAnK2pzb24uZHVtcHMobWV0aG9kWydlbmNvZGluZyddKSsnLCAnK2hleChtZXRob2RbJ2ltcGxlbWVudGF0aW9uJ10pKydVTEx9LFxuJwp0ZXh0Kz0nfTtcbicKKE9VVC8nTWV0YWxSdW50aW1lRGlhZ25vc3RpY0lucHV0cy5oJykud3JpdGVfdGV4dCh0ZXh0KQpzZGs9c3VicHJvY2Vzcy5jaGVja19vdXRwdXQoWyd4Y3J1bicsJy0tc2RrJywnaXBob25lb3MnLCctLXNob3ctc2RrLXBhdGgnXSx0ZXh0PVRydWUpLnN0cmlwKCkKc291cmNlPVJPT1QvJ2tpdHMvc2hlbmcvTWV0YWxSdW50aW1lRGlhZ25vc3RpYy5jcHAnO2V4ZT1PVVQvJ2Fpci1uYXRpdmUnCiMgUmV1c2UgdGhlIGV4aXN0aW5nIGV4cGxpY2l0IG9mZmxpbmUgaW5pdCBzbG90LiBUaGlzIGV4ZWN1dGFibGUgaXMgdGhlIE1ldGFsCiMgb2JzZXJ2ZXIsIGluZGVwZW5kZW50bHkgc2lnbmVkIGFuZCByZXBvcnRlZDsgaXQgaXMgbm90IHRoZSBBSVIgY29tcGlsZXIuCnJ1bihbJ3hjcnVuJywnY2xhbmcrKycsJy10YXJnZXQnLCdhcm02NC1hcHBsZS1pb3MxNy4wJywnLWlzeXNyb290JyxzZGssJy1PMicsJy1nJywKICAgICAnLVdhbGwnLCctV2V4dHJhJywnLVdlcnJvcicsJy1mc3RhY2stcHJvdGVjdG9yLXN0cm9uZycsJy1mbm8tZXhjZXB0aW9ucycsJy1mbm8tcnR0aScsCiAgICAgJy1JJytzdHIoT1VUKSxzb3VyY2UsJy1vJyxleGVdKQpydW4oWyd4Y3J1bicsJ3N0cmlwJywnLVMnLCcteCcsZXhlXSkKcnVuKFsnY29kZXNpZ24nLCctLWZvcmNlJywnLS1zaWduJywnLScsJy0tcGFnZXNpemUnLCc0MDk2JywnLS1pZGVudGlmaWVyJywnb3JnLmJsdS1zaGFya3kub2ZmbGluZS1tZXRhbC1ydW50aW1lJyxleGVdKQpydW4oWydjb2Rlc2lnbicsJy0tdmVyaWZ5JywnLS1zdHJpY3QnLGV4ZV0pCmRldGFpbHM9c3VicHJvY2Vzcy5ydW4oWydjb2Rlc2lnbicsJy0tZGlzcGxheScsJy0tdmVyYm9zZT00JyxleGVdLGNhcHR1cmVfb3V0cHV0PVRydWUsdGV4dD1UcnVlLGNoZWNrPVRydWUpLnN0ZGVycgpjZGhhc2g9cmUuc2VhcmNoKHInXkNESGFzaD0oW2EtZjAtOV17NDB9KSQnLGRldGFpbHMscmUuTSlbMV0KYXNzZXJ0IHJlLnNlYXJjaChyJ15QYWdlIHNpemU9NDA5NiQnLGRldGFpbHMscmUuTSkKbW9kdWxlPXN0cnVjdC5wYWNrKCc8STE2c0knLDIsdXVpZC51dWlkNSh1dWlkLk5BTUVTUEFDRV9VUkwsJ29mZmxpbmUtbWV0YWwtcnVudGltZTonK2NkaGFzaCkuYnl0ZXMsMSkrYnl0ZXMuZnJvbWhleChjZGhhc2gpK2J5dGVzKFsyLDAsMCwwXSkKb3JpZ2luYWw9KFJPT1QvJ2J1aWxkL29yaWdpbmFsLXN0YXRpYy1zeXN0ZW0tdHJ1c3Qvb3JpZ2luYWwtc3RhdGljLXN5c3RlbS5idW5kbGUnKS5yZWFkX2J5dGVzKCkKbj1zdHJ1Y3QudW5wYWNrX2Zyb20oJzxJJyxvcmlnaW5hbClbMF07b2Zmc2V0cz1zdHJ1Y3QudW5wYWNrX2Zyb20oJzwnKydJJypuLG9yaWdpbmFsLDQpCmFzc2VydCBuPT0yCm1vZHVsZXM9W21vZHVsZV0rW29yaWdpbmFsW3N0YXJ0OmVuZF0gZm9yIHN0YXJ0LGVuZCBpbiB6aXAob2Zmc2V0cywoKm9mZnNldHNbMTpdLGxlbihvcmlnaW5hbCkpKV0KY3Vyc29yPTQrNCpsZW4obW9kdWxlcyk7bmV3X29mZnNldHM9W10KZm9yIG0gaW4gbW9kdWxlczpuZXdfb2Zmc2V0cy5hcHBlbmQoY3Vyc29yKTtjdXJzb3IrPWxlbihtKQpidW5kbGU9c3RydWN0LnBhY2soJzwnKydJJyoobGVuKG1vZHVsZXMpKzEpLGxlbihtb2R1bGVzKSwqbmV3X29mZnNldHMpK2InJy5qb2luKG1vZHVsZXMpCihPVVQvJ29mZmxpbmUtdHJ1c3QuYnVuZGxlJykud3JpdGVfYnl0ZXMoYnVuZGxlKQooT1VULydidWlsZC1yZXBvcnQuanNvbicpLndyaXRlX3RleHQoanNvbi5kdW1wcyhkaWN0KHByb2Nlc3Nfc2hhMjU2PXNoYShleGUpLHByb2Nlc3NfYnl0ZXM9ZXhlLnN0YXQoKS5zdF9zaXplLAogICAgc291cmNlX3NoYTI1Nj1zaGEoc291cmNlKSxtYW5pZmVzdF9zaGEyNTY9c2hhKG1hbmlmZXN0KSxpbnN0YW5jZV9tZXRob2RzPWxlbihhYmlbJ2RldmljZSddWydtZXRob2RzJ10pLAogICAgY2xhc3NfbWV0aG9kcz1sZW4oYWJpWydtZXRhY2xhc3MnXVsnbWV0aG9kcyddKSxjZGhhc2g9Y2RoYXNoLGNvZGVfc2lnbmF0dXJlX3BhZ2VfYnl0ZXM9NDA5NiwKICAgIHRydXN0X2J1bmRsZV9zaGEyNTY9aGFzaGxpYi5zaGEyNTYoYnVuZGxlKS5oZXhkaWdlc3QoKSxvcmlnaW5hbF90cnVzdF9tb2R1bGVzX3VuY2hhbmdlZD1UcnVlLAogICAgb2ZmbGluZV90ZXN0X29ubHk9VHJ1ZSxhcHBsZV9wZXJzb25hbGl6YXRpb249RmFsc2UsbmF0aXZlX2V4ZWN1dGlvbl9xdWFsaWZpZWQ9RmFsc2UpLGluZGVudD0yKSsnXG4nKQpwcmludCgnUEFTUzogaW5kZXBlbmRlbnQgb3duIE1ldGFsIHJ1bnRpbWUgb2JzZXJ2ZXIgY3Jvc3MtYnVpbHQgYW5kIHNpZ25lZDsgbm8gR1BVIGltcGxlbWVudGF0aW9uJykK
+#!/usr/bin/env python3
+"""Build an own native iOS17 instrument for the unchanged original Metal runtime."""
+import hashlib
+import json
+from pathlib import Path
+import re
+import struct
+import subprocess
+import uuid
+ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'build/metal-runtime-diagnostic'
+OUT.mkdir(parents=True,exist_ok=True)
+def run(cmd,**kw):return subprocess.run([str(x) for x in cmd],check=True,timeout=60,**kw)
+def sha(path):return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+run(['python3',ROOT/'scripts/audit-target-metal-device.py'])
+manifest=ROOT/'build/gpu-analysis/metal-device-abi.json';abi=json.loads(manifest.read_text())
+text='struct MetalMethod { bool meta; const char *selector, *encoding; uintptr_t implementation; };\n'
+text+='static const uintptr_t expected_metal_create_address = '+hex(abi['functions']['_MTLCreateSystemDefaultDevice'])+'ULL;\n'
+text+='static const size_t expected_metal_instance_bytes = '+str(abi['device']['instance_size'])+';\n'
+text+='static const MetalMethod expected_metal_methods[] = {\n'
+for kind in ('device','metaclass'):
+    for method in abi[kind]['methods']:
+        text+='  {'+('true' if kind=='metaclass' else 'false')+', '+json.dumps(method['selector'])+', '+json.dumps(method['encoding'])+', '+hex(method['implementation'])+'ULL},\n'
+text+='};\n'
+(OUT/'MetalRuntimeDiagnosticInputs.h').write_text(text)
+sdk=subprocess.check_output(['xcrun','--sdk','iphoneos','--show-sdk-path'],text=True).strip()
+source=ROOT/'kits/sheng/MetalRuntimeDiagnostic.cpp';exe=OUT/'air-native'
+# Reuse the existing explicit offline init slot. This executable is the Metal
+# observer, independently signed and reported; it is not the AIR compiler.
+run(['xcrun','clang++','-target','arm64-apple-ios17.0','-isysroot',sdk,'-O2','-g',
+     '-Wall','-Wextra','-Werror','-fstack-protector-strong','-fno-exceptions','-fno-rtti',
+     '-I'+str(OUT),source,'-o',exe])
+run(['xcrun','strip','-S','-x',exe])
+run(['codesign','--force','--sign','-','--pagesize','4096','--identifier','org.blu-sharky.offline-metal-runtime',exe])
+run(['codesign','--verify','--strict',exe])
+details=subprocess.run(['codesign','--display','--verbose=4',exe],capture_output=True,text=True,check=True).stderr
+cdhash=re.search(r'^CDHash=([a-f0-9]{40})$',details,re.M)[1]
+assert re.search(r'^Page size=4096$',details,re.M)
+module=struct.pack('<I16sI',2,uuid.uuid5(uuid.NAMESPACE_URL,'offline-metal-runtime:'+cdhash).bytes,1)+bytes.fromhex(cdhash)+bytes([2,0,0,0])
+original=(ROOT/'build/original-static-system-trust/original-static-system.bundle').read_bytes()
+n=struct.unpack_from('<I',original)[0];offsets=struct.unpack_from('<'+'I'*n,original,4)
+assert n==2
+modules=[module]+[original[start:end] for start,end in zip(offsets,(*offsets[1:],len(original)))]
+cursor=4+4*len(modules);new_offsets=[]
+for m in modules:new_offsets.append(cursor);cursor+=len(m)
+bundle=struct.pack('<'+'I'*(len(modules)+1),len(modules),*new_offsets)+b''.join(modules)
+(OUT/'offline-trust.bundle').write_bytes(bundle)
+(OUT/'build-report.json').write_text(json.dumps(dict(process_sha256=sha(exe),process_bytes=exe.stat().st_size,
+    source_sha256=sha(source),manifest_sha256=sha(manifest),instance_methods=len(abi['device']['methods']),
+    class_methods=len(abi['metaclass']['methods']),cdhash=cdhash,code_signature_page_bytes=4096,
+    trust_bundle_sha256=hashlib.sha256(bundle).hexdigest(),original_trust_modules_unchanged=True,
+    offline_test_only=True,apple_personalization=False,native_execution_qualified=False),indent=2)+'\n')
+print('PASS: independent own Metal runtime observer cross-built and signed; no GPU implementation')

@@ -1,1 +1,267 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KI2luY2x1ZGUgIlFjb21RcnRyLmgiCgpzdGF0aWMgdWludDE2X3QgbGUxNihjb25zdCB1aW50OF90ICpwKSB7cmV0dXJuICh1aW50MTZfdCkocFswXSB8ICh1aW50MTZfdClwWzFdIDw8IDgpO30Kc3RhdGljIHVpbnQzMl90IGxlMzIoY29uc3QgdWludDhfdCAqcCkge3JldHVybiAodWludDMyX3QpbGUxNihwKSB8ICh1aW50MzJfdClsZTE2KHAgKyAyKSA8PCAxNjt9CnN0YXRpYyB2b2lkIHB1dDE2KHVpbnQ4X3QgKnAsIHVpbnQzMl90IHYpIHtwWzBdID0gKHVpbnQ4X3QpdjsgcFsxXSA9ICh1aW50OF90KSh2ID4+IDgpO30Kc3RhdGljIHZvaWQgcHV0MzIodWludDhfdCAqcCwgdWludDMyX3Qgdikge3B1dDE2KHAsIHYpOyBwdXQxNihwICsgMiwgdiA+PiAxNik7fQoKI2RlZmluZSBDVFJMX0JZVEVTIDIwdSAgLyogY29tbWFuZCBhbmQgZm91ciB3b3JkcyAqLwojZGVmaW5lIE1BWF9QQUNLRVQgMTIwMHUKCnZvaWQgcWNvbV9xcnRyX2luaXQoUWNvbVFydHIgKnEsIHVpbnQzMl90IGxvY2FsX25vZGUsIFFjb21RcnRyU2VuZCBzZW5kLCB2b2lkICpzZW5kX2NvbnRleHQpCnsKICAgICpxID0gKFFjb21RcnRyKXswfTsKICAgIHEtPmxvY2FsX25vZGUgPSBsb2NhbF9ub2RlOwogICAgcS0+cmVtb3RlX25vZGUgPSBRQ09NX1FSVFJfTk9ERV9CUk9BRENBU1Q7CiAgICBxLT5zZW5kID0gc2VuZDsKICAgIHEtPnNlbmRfY29udGV4dCA9IHNlbmRfY29udGV4dDsKfQoKc3RhdGljIGludCBlbWl0KFFjb21RcnRyICpxLCB1aW50MzJfdCB0eXBlLCB1aW50MzJfdCBmcm9tX3BvcnQsIHVpbnQzMl90IG5vZGUsIHVpbnQzMl90IHBvcnQsIGNvbnN0IHVpbnQ4X3QgKmRhdGEsIHVpbnQzMl90IGxlbmd0aCkKewogICAgdWludDhfdCBwYWNrZXRbTUFYX1BBQ0tFVF07CiAgICBjb25zdCB1aW50MzJfdCBwYWRkZWQgPSAobGVuZ3RoICsgMykgJiB+M3U7CiAgICBpZiAoUUNPTV9RUlRSX0hFQURFUiArIHBhZGRlZCA+IHNpemVvZiBwYWNrZXQpIHJldHVybiAtMTsKICAgIHB1dDMyKHBhY2tldCwgMSk7CiAgICBwdXQzMihwYWNrZXQgKyA0LCB0eXBlKTsKICAgIHB1dDMyKHBhY2tldCArIDgsIHEtPmxvY2FsX25vZGUpOwogICAgcHV0MzIocGFja2V0ICsgMTIsIGZyb21fcG9ydCk7CiAgICBwdXQzMihwYWNrZXQgKyAxNiwgMCk7ICAvKiBjb25maXJtX3J4OiB3ZSBuZXZlciBhc2sgZm9yIGZsb3cgY29udHJvbCBhY2tzICovCiAgICBwdXQzMihwYWNrZXQgKyAyMCwgbGVuZ3RoKTsKICAgIHB1dDMyKHBhY2tldCArIDI0LCBub2RlKTsKICAgIHB1dDMyKHBhY2tldCArIDI4LCBwb3J0KTsKICAgIGZvciAodWludDMyX3QgaSA9IDA7IGkgPCBwYWRkZWQ7ICsraSkgcGFja2V0W1FDT01fUVJUUl9IRUFERVIgKyBpXSA9IGkgPCBsZW5ndGggPyBkYXRhW2ldIDogMDsKICAgIGlmIChxLT5zZW5kKHEtPnNlbmRfY29udGV4dCwgcGFja2V0LCBRQ09NX1FSVFJfSEVBREVSICsgcGFkZGVkKSkge3EtPnR4X3JlZnVzZWQrKzsgcmV0dXJuIC0xO30KICAgIHEtPnR4X3BhY2tldHMrKzsKICAgIHJldHVybiAwOwp9CgpzdGF0aWMgaW50IGNvbnRyb2woUWNvbVFydHIgKnEsIHVpbnQzMl90IGNvbW1hbmQsIGNvbnN0IHVpbnQzMl90IHdvcmRzWzRdKQp7CiAgICB1aW50OF90IHBrdFtDVFJMX0JZVEVTXSA9IHswfTsKICAgIHB1dDMyKHBrdCwgY29tbWFuZCk7CiAgICBmb3IgKHVuc2lnbmVkIGkgPSAwOyB3b3JkcyAmJiBpIDwgNDsgKytpKSBwdXQzMihwa3QgKyA0ICsgNCAqIGksIHdvcmRzW2ldKTsKICAgIHJldHVybiBlbWl0KHEsIGNvbW1hbmQsIFFDT01fUVJUUl9QT1JUX0NUUkwsIHEtPnJlbW90ZV9ub2RlLCBRQ09NX1FSVFJfUE9SVF9DVFJMLCBwa3QsIHNpemVvZiBwa3QpOwp9CgpzdGF0aWMgdm9pZCBhbm5vdW5jZShRY29tUXJ0ciAqcSwgdW5zaWduZWQgaSkKewogICAgaWYgKCFxLT5sb2NhbFtpXS5zZXJ2aWNlKSByZXR1cm47ICAvKiBjbGllbnQtb25seSByZWNlaXZlIHBvcnQgKi8KICAgIGNvbnN0IHVpbnQzMl90IHdvcmRzWzRdID0ge3EtPmxvY2FsW2ldLnNlcnZpY2UsIHEtPmxvY2FsW2ldLmluc3RhbmNlLCBxLT5sb2NhbF9ub2RlLCBxLT5sb2NhbFtpXS5wb3J0fTsKICAgIGNvbnRyb2wocSwgUUNPTV9RUlRSX05FV19TRVJWRVIsIHdvcmRzKTsKICAgIGlmIChxLT5yZW1vdGVfbm9kZSAhPSBRQ09NX1FSVFJfTk9ERV9CUk9BRENBU1QpIHsKICAgICAgICB1aW50OF90IHBrdFtDVFJMX0JZVEVTXSA9IHswfTsKICAgICAgICBwdXQzMihwa3QsIFFDT01fUVJUUl9ORVdfU0VSVkVSKTsKICAgICAgICBmb3IgKHVuc2lnbmVkIGsgPSAwOyBrIDwgNDsgKytrKSBwdXQzMihwa3QgKyA0ICsgNCAqIGssIHdvcmRzW2tdKTsKICAgICAgICAodm9pZCllbWl0KHEsIFFDT01fUVJUUl9ORVdfU0VSVkVSLCBRQ09NX1FSVFJfUE9SVF9DVFJMLCBRQ09NX1FSVFJfTk9ERV9CUk9BRENBU1QsIFFDT01fUVJUUl9QT1JUX0NUUkwsIHBrdCwgc2l6ZW9mIHBrdCk7CiAgICB9Cn0KCmludCBxY29tX3FydHJfYWRkX3NlcnZpY2UoUWNvbVFydHIgKnEsIHVpbnQzMl90IHNlcnZpY2UsIHVpbnQzMl90IGluc3RhbmNlLCB1aW50MzJfdCBwb3J0LCBRY29tUXJ0clJlY2VpdmUgcmVjZWl2ZSwgdm9pZCAqY29udGV4dCkKewogICAgaWYgKHEtPmxvY2FsX2NvdW50ID09IFFDT01fUVJUUl9NQVhfTE9DQUwgfHwgcG9ydCA9PSBRQ09NX1FSVFJfUE9SVF9DVFJMKSByZXR1cm4gLTE7CiAgICBjb25zdCB1bnNpZ25lZCBpID0gcS0+bG9jYWxfY291bnQrKzsKICAgIHEtPmxvY2FsW2ldLnNlcnZpY2UgPSBzZXJ2aWNlOyBxLT5sb2NhbFtpXS5pbnN0YW5jZSA9IGluc3RhbmNlOyBxLT5sb2NhbFtpXS5wb3J0ID0gcG9ydDsKICAgIHEtPmxvY2FsW2ldLnJlY2VpdmUgPSByZWNlaXZlOyBxLT5sb2NhbFtpXS5jb250ZXh0ID0gY29udGV4dDsKICAgIGlmIChxLT5oZWxsb19yZWNlaXZlZCkgYW5ub3VuY2UocSwgaSk7CiAgICByZXR1cm4gMDsKfQoKdm9pZCBxY29tX3FydHJfc3RhcnQoUWNvbVFydHIgKnEpCnsKICAgIGlmICghY29udHJvbChxLCBRQ09NX1FSVFJfSEVMTE8sIDApKSBxLT5oZWxsb19zZW50ID0gMTsKfQoKaW50IHFjb21fcXJ0cl9maW5kX3JlbW90ZShjb25zdCBRY29tUXJ0ciAqcSwgdWludDMyX3Qgc2VydmljZSkKewogICAgZm9yICh1aW50MzJfdCBpID0gMDsgaSA8IHEtPnJlbW90ZV9jb3VudDsgKytpKSBpZiAocS0+cmVtb3RlW2ldLnNlcnZpY2UgPT0gc2VydmljZSkgcmV0dXJuIChpbnQpaTsKICAgIHJldHVybiAtMTsKfQoKdm9pZCBxY29tX3FydHJfc2V0X3NlcnZpY2VfaG9vayhRY29tUXJ0ciAqcSwgUWNvbVFydHJTZXJ2aWNlRXZlbnQgaG9vaywgdm9pZCAqY29udGV4dCkKewogICAgaWYgKCFxKSByZXR1cm47CiAgICBxLT5zZXJ2aWNlX2hvb2sgPSBob29rOwogICAgcS0+c2VydmljZV9ob29rX2NvbnRleHQgPSBjb250ZXh0Owp9Cgp2b2lkIHFjb21fcXJ0cl9zZXRfZGF0YV9ob29rKFFjb21RcnRyICpxLCBRY29tUXJ0clJlY2VpdmUgaG9vaywgdm9pZCAqY29udGV4dCkKewogICAgaWYgKCFxKSByZXR1cm47CiAgICBxLT5kYXRhX2hvb2sgPSBob29rOwogICAgcS0+ZGF0YV9ob29rX2NvbnRleHQgPSBjb250ZXh0Owp9CgpzdGF0aWMgdm9pZCByZW1vdGVfc2VydmVyKFFjb21RcnRyICpxLCBjb25zdCB1aW50OF90ICp3LCBpbnQgYWRkKQp7CiAgICBjb25zdCB1aW50MzJfdCBzZXJ2aWNlID0gbGUzMih3KSwgaW5zdGFuY2UgPSBsZTMyKHcgKyA0KSwgbm9kZSA9IGxlMzIodyArIDgpLCBwb3J0ID0gbGUzMih3ICsgMTIpOwogICAgaWYgKCFzZXJ2aWNlICYmICFpbnN0YW5jZSAmJiAhbm9kZSAmJiAhcG9ydCkgcmV0dXJuOyAgLyogdGhlIGVuZCBvZiBhIGxpc3RpbmcgKi8KICAgIGZvciAodWludDMyX3QgaSA9IDA7IGkgPCBxLT5yZW1vdGVfY291bnQ7ICsraSkgewogICAgICAgIGlmIChxLT5yZW1vdGVbaV0ubm9kZSAhPSBub2RlIHx8IHEtPnJlbW90ZVtpXS5wb3J0ICE9IHBvcnQpIGNvbnRpbnVlOwogICAgICAgIGlmIChhZGQpIHsKICAgICAgICAgICAgcS0+cmVtb3RlW2ldLnNlcnZpY2UgPSBzZXJ2aWNlOyBxLT5yZW1vdGVbaV0uaW5zdGFuY2UgPSBpbnN0YW5jZTsKICAgICAgICAgICAgaWYgKHEtPnNlcnZpY2VfaG9vaykgcS0+c2VydmljZV9ob29rKHEtPnNlcnZpY2VfaG9va19jb250ZXh0LCBxLCBzZXJ2aWNlLCBpbnN0YW5jZSwgbm9kZSwgcG9ydCwgMSk7CiAgICAgICAgICAgIHJldHVybjsKICAgICAgICB9CiAgICAgICAgY29uc3QgdWludDMyX3Qgb2xkX3N2YyA9IHEtPnJlbW90ZVtpXS5zZXJ2aWNlLCBvbGRfaW5zdCA9IHEtPnJlbW90ZVtpXS5pbnN0YW5jZTsKICAgICAgICBxLT5yZW1vdGVbaV0gPSBxLT5yZW1vdGVbLS1xLT5yZW1vdGVfY291bnRdOwogICAgICAgIGlmIChxLT5zZXJ2aWNlX2hvb2spIHEtPnNlcnZpY2VfaG9vayhxLT5zZXJ2aWNlX2hvb2tfY29udGV4dCwgcSwgb2xkX3N2Yywgb2xkX2luc3QsIG5vZGUsIHBvcnQsIDApOwogICAgICAgIHJldHVybjsKICAgIH0KICAgIGlmICghYWRkIHx8IHEtPnJlbW90ZV9jb3VudCA9PSBRQ09NX1FSVFJfTUFYX1JFTU9URSkgcmV0dXJuOwogICAgcS0+cmVtb3RlW3EtPnJlbW90ZV9jb3VudF0uc2VydmljZSA9IHNlcnZpY2U7IHEtPnJlbW90ZVtxLT5yZW1vdGVfY291bnRdLmluc3RhbmNlID0gaW5zdGFuY2U7CiAgICBxLT5yZW1vdGVbcS0+cmVtb3RlX2NvdW50XS5ub2RlID0gbm9kZTsgcS0+cmVtb3RlW3EtPnJlbW90ZV9jb3VudF0ucG9ydCA9IHBvcnQ7CiAgICBxLT5yZW1vdGVfY291bnQrKzsKICAgIGlmIChxLT5zZXJ2aWNlX2hvb2spIHEtPnNlcnZpY2VfaG9vayhxLT5zZXJ2aWNlX2hvb2tfY29udGV4dCwgcSwgc2VydmljZSwgaW5zdGFuY2UsIG5vZGUsIHBvcnQsIDEpOwp9CgppbnQgcWNvbV9xcnRyX3JlY2VpdmUoUWNvbVFydHIgKnEsIGNvbnN0IHVpbnQ4X3QgKnBhY2tldCwgdWludDMyX3QgbGVuZ3RoKQp7CiAgICBpZiAobGVuZ3RoIDwgUUNPTV9RUlRSX0hFQURFUiB8fCBsZTMyKHBhY2tldCkgIT0gMSkge3EtPnJ4X2JhZCsrOyByZXR1cm4gLTE7fQogICAgY29uc3QgdWludDMyX3QgdHlwZSA9IGxlMzIocGFja2V0ICsgNCksIHNyY19ub2RlID0gbGUzMihwYWNrZXQgKyA4KSwgc3JjX3BvcnQgPSBsZTMyKHBhY2tldCArIDEyKTsKICAgIGNvbnN0IHVpbnQzMl90IGNvbmZpcm0gPSBsZTMyKHBhY2tldCArIDE2KSwgc2l6ZSA9IGxlMzIocGFja2V0ICsgMjApLCBkc3Rfbm9kZSA9IGxlMzIocGFja2V0ICsgMjQpLCBkc3RfcG9ydCA9IGxlMzIocGFja2V0ICsgMjgpOwogICAgaWYgKHNpemUgPiBsZW5ndGggLSBRQ09NX1FSVFJfSEVBREVSKSB7cS0+cnhfYmFkKys7IHJldHVybiAtMTt9CiAgICBjb25zdCB1aW50OF90ICpkYXRhID0gcGFja2V0ICsgUUNPTV9RUlRSX0hFQURFUjsKICAgIHEtPnJ4X3BhY2tldHMrKzsKICAgIGlmICh0eXBlID09IFFDT01fUVJUUl9EQVRBKSB7CiAgICAgICAgcS0+cnhfZGF0YSsrOwogICAgICAgIHVuc2lnbmVkIGkgPSAwOwogICAgICAgIHdoaWxlIChpIDwgcS0+bG9jYWxfY291bnQgJiYgcS0+bG9jYWxbaV0ucG9ydCAhPSBkc3RfcG9ydCkgKytpOwogICAgICAgIGlmIChpIDwgcS0+bG9jYWxfY291bnQpIHEtPmxvY2FsW2ldLnJlY2VpdmUocS0+bG9jYWxbaV0uY29udGV4dCwgcSwgZHN0X3BvcnQsIHNyY19ub2RlLCBzcmNfcG9ydCwgZGF0YSwgc2l6ZSk7CiAgICAgICAgZWxzZSBpZiAocS0+ZGF0YV9ob29rKSBxLT5kYXRhX2hvb2socS0+ZGF0YV9ob29rX2NvbnRleHQsIHEsIGRzdF9wb3J0LCBzcmNfbm9kZSwgc3JjX3BvcnQsIGRhdGEsIHNpemUpOwogICAgICAgIGVsc2UgcS0+cnhfdW5yb3V0ZWQrKzsKICAgICAgICBpZiAoY29uZmlybSkgeyAgLyogYWNrbm93bGVkZ2UgdGhlIGRlc3RpbmF0aW9uIGVuZHBvaW50IHNvIHRoZSBzZW5kZXIgcmVzdW1lcyBUWCB0byBpdCAqLwogICAgICAgICAgICBjb25zdCB1aW50MzJfdCB3b3Jkc1s0XSA9IHtkc3Rfbm9kZSwgZHN0X3BvcnQsIDAsIDB9OwogICAgICAgICAgICBpZiAoIWNvbnRyb2wocSwgUUNPTV9RUlRSX1JFU1VNRV9UWCwgd29yZHMpKSBxLT5yZXN1bWVzX3NlbnQrKzsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIDA7CiAgICB9CiAgICAvKiBjb250cm9sIHBhY2tldHMgY2FycnkgdGhlaXIgY29tbWFuZCBhZ2FpbiBpbiB0aGUgcGF5bG9hZCAqLwogICAgaWYgKHNpemUgPCA0KSB7cS0+cnhfYmFkKys7IHJldHVybiAtMTt9CiAgICBzd2l0Y2ggKHR5cGUpIHsKICAgIGNhc2UgUUNPTV9RUlRSX0hFTExPOgogICAgICAgIHEtPnJlbW90ZV9ub2RlID0gc3JjX25vZGU7CiAgICAgICAgaWYgKCFxLT5oZWxsb19zZW50KSBxY29tX3FydHJfc3RhcnQocSk7CiAgICAgICAgcS0+aGVsbG9fcmVjZWl2ZWQgPSAxOwogICAgICAgIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCBxLT5sb2NhbF9jb3VudDsgKytpKSBhbm5vdW5jZShxLCBpKTsKICAgICAgICBicmVhazsKICAgIGNhc2UgUUNPTV9RUlRSX05FV19TRVJWRVI6CiAgICBjYXNlIFFDT01fUVJUUl9ERUxfU0VSVkVSOgogICAgICAgIGlmIChzaXplID49IENUUkxfQllURVMpIHJlbW90ZV9zZXJ2ZXIocSwgZGF0YSArIDQsIHR5cGUgPT0gUUNPTV9RUlRSX05FV19TRVJWRVIpOwogICAgICAgIGJyZWFrOwogICAgY2FzZSBRQ09NX1FSVFJfTkVXX0xPT0tVUDoKICAgICAgICBpZiAoc2l6ZSA+PSBDVFJMX0JZVEVTKSB7CiAgICAgICAgICAgIGNvbnN0IHVpbnQzMl90IHN2YyA9IGxlMzIoZGF0YSArIDQpOwogICAgICAgICAgICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwgcS0+bG9jYWxfY291bnQ7ICsraSkKICAgICAgICAgICAgICAgIGlmIChxLT5sb2NhbFtpXS5zZXJ2aWNlICYmIHEtPmxvY2FsW2ldLnNlcnZpY2UgPT0gc3ZjKSBhbm5vdW5jZShxLCBpKTsKICAgICAgICB9CiAgICAgICAgYnJlYWs7CiAgICBjYXNlIFFDT01fUVJUUl9CWUU6CiAgICAgICAgaWYgKHEtPnNlcnZpY2VfaG9vaykgewogICAgICAgICAgICBmb3IgKHVpbnQzMl90IGkgPSAwOyBpIDwgcS0+cmVtb3RlX2NvdW50OyArK2kpCiAgICAgICAgICAgICAgICBxLT5zZXJ2aWNlX2hvb2socS0+c2VydmljZV9ob29rX2NvbnRleHQsIHEsIHEtPnJlbW90ZVtpXS5zZXJ2aWNlLCBxLT5yZW1vdGVbaV0uaW5zdGFuY2UsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcS0+cmVtb3RlW2ldLm5vZGUsIHEtPnJlbW90ZVtpXS5wb3J0LCAwKTsKICAgICAgICB9CiAgICAgICAgcS0+cmVtb3RlX2NvdW50ID0gMDsKICAgICAgICBxLT5oZWxsb19yZWNlaXZlZCA9IDA7CiAgICAgICAgYnJlYWs7CiAgICBkZWZhdWx0OiAgLyogREVMX0NMSUVOVCwgUkVTVU1FX1RYICh3ZSBuZXZlciBhc2spLCBQSU5HLCBsb29rdXBzICh0aGUgcmVtb3RlIGtlZXBzIGl0cyBvd24gbmFtZSBzZXJ2aWNlKSAqLwogICAgICAgIGJyZWFrOwogICAgfQogICAgcmV0dXJuIDA7Cn0KCmludCBxY29tX3FydHJfc2VuZF9kYXRhKFFjb21RcnRyICpxLCB1aW50MzJfdCBmcm9tX3BvcnQsIHVpbnQzMl90IG5vZGUsIHVpbnQzMl90IHBvcnQsIGNvbnN0IHVpbnQ4X3QgKmRhdGEsIHVpbnQzMl90IGxlbmd0aCkKewogICAgcmV0dXJuIGVtaXQocSwgUUNPTV9RUlRSX0RBVEEsIGZyb21fcG9ydCwgbm9kZSwgcG9ydCwgZGF0YSwgbGVuZ3RoKTsKfQoKLyogLS0tLSBRTUkgLS0tLSAqLwppbnQgcWNvbV9xbWlfcGFyc2UoY29uc3QgdWludDhfdCAqZGF0YSwgdWludDMyX3QgbGVuZ3RoLCBRY29tUW1pTWVzc2FnZSAqbSkKewogICAgaWYgKGxlbmd0aCA8IFFDT01fUU1JX0hFQURFUikgcmV0dXJuIC0xOwogICAgbS0+dHlwZSA9IGRhdGFbMF07CiAgICBtLT50cmFuc2FjdGlvbiA9IGxlMTYoZGF0YSArIDEpOwogICAgbS0+bWVzc2FnZSA9IGxlMTYoZGF0YSArIDMpOwogICAgbS0+bGVuZ3RoID0gbGUxNihkYXRhICsgNSk7CiAgICBpZiAobS0+bGVuZ3RoID4gbGVuZ3RoIC0gUUNPTV9RTUlfSEVBREVSKSByZXR1cm4gLTE7CiAgICBtLT50bHZzID0gZGF0YSArIFFDT01fUU1JX0hFQURFUjsKICAgIHJldHVybiAwOwp9Cgpjb25zdCB1aW50OF90ICpxY29tX3FtaV90bHYoY29uc3QgUWNvbVFtaU1lc3NhZ2UgKm0sIHVpbnQ4X3QgdHlwZSwgdWludDMyX3QgKnNpemUpCnsKICAgIGZvciAodWludDMyX3QgYXQgPSAwOyBhdCArIDMgPD0gbS0+bGVuZ3RoOykgewogICAgICAgIGNvbnN0IHVpbnQzMl90IG4gPSBsZTE2KG0tPnRsdnMgKyBhdCArIDEpOwogICAgICAgIGlmIChuID4gbS0+bGVuZ3RoIC0gYXQgLSAzKSByZXR1cm4gMDsKICAgICAgICBpZiAobS0+dGx2c1thdF0gPT0gdHlwZSkgeypzaXplID0gbjsgcmV0dXJuIG0tPnRsdnMgKyBhdCArIDM7fQogICAgICAgIGF0ICs9IDMgKyBuOwogICAgfQogICAgcmV0dXJuIDA7Cn0KCi8qIC0tLS0gdGhlIHNlcnZpY2UgbG9jYXRvciAtLS0tICovCiNkZWZpbmUgTkFNRV9NQVhfIDY0dQojZGVmaW5lIExJU1RfTUFYIDMydQoKc3RhdGljIGludCBzYW1lKGNvbnN0IGNoYXIgKmEsIGNvbnN0IHVpbnQ4X3QgKmIsIHVpbnQzMl90IG4pCnsKICAgIHVpbnQzMl90IGkgPSAwOwogICAgZm9yICg7IGkgPCBuICYmIGFbaV07ICsraSkgaWYgKCh1aW50OF90KWFbaV0gIT0gYltpXSkgcmV0dXJuIDA7CiAgICByZXR1cm4gaSA9PSBuICYmICFhW2ldOwp9CgpzdGF0aWMgaW50IHByb3ZpZGVzKGNvbnN0IFFjb21QZERvbWFpbiAqZCwgY29uc3QgdWludDhfdCAqbmFtZSwgdWludDMyX3QgbikKewogICAgaWYgKHNhbWUoInRtcy9zZXJ2cmVnIiwgbmFtZSwgbikpIHJldHVybiAxOwogICAgZm9yICh1bnNpZ25lZCBpID0gMDsgZC0+c2VydmljZXMgJiYgZC0+c2VydmljZXNbaV07ICsraSkgaWYgKHNhbWUoZC0+c2VydmljZXNbaV0sIG5hbWUsIG4pKSByZXR1cm4gMTsKICAgIHJldHVybiAwOwp9Cgp1aW50MzJfdCBxY29tX3NlcnZsb2NfYW5zd2VyKGNvbnN0IFFjb21QZERvbWFpbiAqZG9tYWlucywgdW5zaWduZWQgY291bnQsIGNvbnN0IHVpbnQ4X3QgKnJlcXVlc3QsIHVpbnQzMl90IGxlbmd0aCwgdWludDhfdCAqb3V0LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgIHVpbnQzMl90IGNhcGFjaXR5KQp7CiAgICBRY29tUW1pTWVzc2FnZSBtOwogICAgdWludDMyX3QgbmFtZV9zaXplID0gMCwgb2Zmc2V0X3NpemUgPSAwOwogICAgaWYgKHFjb21fcW1pX3BhcnNlKHJlcXVlc3QsIGxlbmd0aCwgJm0pIHx8IG0udHlwZSAhPSBRQ09NX1FNSV9SRVFVRVNUIHx8IG0ubWVzc2FnZSAhPSBRQ09NX1NFUlZMT0NfR0VUX0RPTUFJTl9MSVNUKSByZXR1cm4gMDsKICAgIGNvbnN0IHVpbnQ4X3QgKm5hbWUgPSBxY29tX3FtaV90bHYoJm0sIDB4MDEsICZuYW1lX3NpemUpOwogICAgY29uc3QgdWludDhfdCAqc2tpcCA9IHFjb21fcW1pX3RsdigmbSwgMHgxMCwgJm9mZnNldF9zaXplKTsKICAgIGlmICghbmFtZSB8fCBuYW1lX3NpemUgPiBOQU1FX01BWF8gfHwgKHNraXAgJiYgb2Zmc2V0X3NpemUgIT0gNCkpIHJldHVybiAwOwogICAgd2hpbGUgKG5hbWVfc2l6ZSAmJiAhbmFtZVtuYW1lX3NpemUgLSAxXSkgLS1uYW1lX3NpemU7ICAvKiBhIHNlbmRlciBtYXkgY291bnQgdGhlIHRlcm1pbmF0aW5nIHplcm8gKi8KICAgIGNvbnN0IHVpbnQzMl90IGZpcnN0ID0gc2tpcCA/IGxlMzIoc2tpcCkgOiAwOwogICAgaWYgKGNhcGFjaXR5IDwgUUNPTV9RTUlfSEVBREVSICsgNyArIDUgKyA1ICsgNCkgcmV0dXJuIDA7CiAgICB1aW50OF90ICpwID0gb3V0ICsgUUNPTV9RTUlfSEVBREVSOwogICAgLyogcmVzdWx0OiBzdWNjZXNzLCBubyBlcnJvciAqLwogICAgcFswXSA9IDB4MDI7IHB1dDE2KHAgKyAxLCA0KTsgcHV0MzIocCArIDMsIDApOyBwICs9IDc7CiAgICB1aW50MzJfdCB0b3RhbCA9IDAsIGxpc3RlZCA9IDA7CiAgICB1aW50OF90ICpsaXN0ID0gcCArIDUgKyA1LCAqZW50cnkgPSBsaXN0ICsgNDsKICAgIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCBjb3VudDsgKytpKSB7CiAgICAgICAgaWYgKCFwcm92aWRlcygmZG9tYWluc1tpXSwgbmFtZSwgbmFtZV9zaXplKSkgY29udGludWU7CiAgICAgICAgY29uc3QgdWludDMyX3QgaW5kZXggPSB0b3RhbCsrOwogICAgICAgIGlmIChpbmRleCA8IGZpcnN0IHx8IGxpc3RlZCA9PSBMSVNUX01BWCkgY29udGludWU7CiAgICAgICAgdWludDMyX3QgbiA9IDA7CiAgICAgICAgd2hpbGUgKGRvbWFpbnNbaV0uZG9tYWluW25dICYmIG4gPCBOQU1FX01BWF8pICsrbjsKICAgICAgICBpZiAoKHVpbnQzMl90KShlbnRyeSAtIG91dCkgKyAxICsgbiArIDkgPiBjYXBhY2l0eSkgcmV0dXJuIDA7CiAgICAgICAgZW50cnlbMF0gPSAodWludDhfdCluOwogICAgICAgIGZvciAodWludDMyX3QgYiA9IDA7IGIgPCBuOyArK2IpIGVudHJ5WzEgKyBiXSA9ICh1aW50OF90KWRvbWFpbnNbaV0uZG9tYWluW2JdOwogICAgICAgIGVudHJ5ICs9IDEgKyBuOwogICAgICAgIHB1dDMyKGVudHJ5LCBkb21haW5zW2ldLmluc3RhbmNlKTsgIC8qIGluc3RhbmNlLCB0aGVuIHNlcnZpY2UgZGF0YSB2YWxpZCAobm8pIGFuZCBzZXJ2aWNlIGRhdGEgKi8KICAgICAgICBlbnRyeVs0XSA9IDA7CiAgICAgICAgcHV0MzIoZW50cnkgKyA1LCAwKTsKICAgICAgICBlbnRyeSArPSA5OwogICAgICAgIGxpc3RlZCsrOwogICAgfQogICAgLyogdG90YWwgZG9tYWlucywgdGhlIGRhdGFiYXNlIHJldmlzaW9uLCB0aGVuIHRoZSBsaXN0IChhIG9uZS1ieXRlIGNvdW50IGJlZm9yZSBpdHMgZW50cmllcykgKi8KICAgIHBbMF0gPSAweDEwOyBwdXQxNihwICsgMSwgMik7IHB1dDE2KHAgKyAzLCB0b3RhbCk7IHAgKz0gNTsKICAgIHBbMF0gPSAweDExOyBwdXQxNihwICsgMSwgMik7IHB1dDE2KHAgKyAzLCAxKTsgcCArPSA1OwogICAgaWYgKGxpc3RlZCkgewogICAgICAgIHBbMF0gPSAweDEyOyBwdXQxNihwICsgMSwgKHVpbnQzMl90KShlbnRyeSAtIHAgLSAzKSk7IHBbM10gPSAodWludDhfdClsaXN0ZWQ7CiAgICAgICAgcCA9IGVudHJ5OwogICAgfQogICAgb3V0WzBdID0gUUNPTV9RTUlfUkVTUE9OU0U7CiAgICBwdXQxNihvdXQgKyAxLCBtLnRyYW5zYWN0aW9uKTsKICAgIHB1dDE2KG91dCArIDMsIG0ubWVzc2FnZSk7CiAgICBwdXQxNihvdXQgKyA1LCAodWludDMyX3QpKHAgLSBvdXQgLSBRQ09NX1FNSV9IRUFERVIpKTsKICAgIHJldHVybiAodWludDMyX3QpKHAgLSBvdXQpOwp9Cg==
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+#include "QcomQrtr.h"
+
+static uint16_t le16(const uint8_t *p) {return (uint16_t)(p[0] | (uint16_t)p[1] << 8);}
+static uint32_t le32(const uint8_t *p) {return (uint32_t)le16(p) | (uint32_t)le16(p + 2) << 16;}
+static void put16(uint8_t *p, uint32_t v) {p[0] = (uint8_t)v; p[1] = (uint8_t)(v >> 8);}
+static void put32(uint8_t *p, uint32_t v) {put16(p, v); put16(p + 2, v >> 16);}
+
+#define CTRL_BYTES 20u  /* command and four words */
+#define MAX_PACKET 1200u
+
+void qcom_qrtr_init(QcomQrtr *q, uint32_t local_node, QcomQrtrSend send, void *send_context)
+{
+    *q = (QcomQrtr){0};
+    q->local_node = local_node;
+    q->remote_node = QCOM_QRTR_NODE_BROADCAST;
+    q->send = send;
+    q->send_context = send_context;
+}
+
+static int emit(QcomQrtr *q, uint32_t type, uint32_t from_port, uint32_t node, uint32_t port, const uint8_t *data, uint32_t length)
+{
+    uint8_t packet[MAX_PACKET];
+    const uint32_t padded = (length + 3) & ~3u;
+    if (QCOM_QRTR_HEADER + padded > sizeof packet) return -1;
+    put32(packet, 1);
+    put32(packet + 4, type);
+    put32(packet + 8, q->local_node);
+    put32(packet + 12, from_port);
+    put32(packet + 16, 0);  /* confirm_rx: we never ask for flow control acks */
+    put32(packet + 20, length);
+    put32(packet + 24, node);
+    put32(packet + 28, port);
+    for (uint32_t i = 0; i < padded; ++i) packet[QCOM_QRTR_HEADER + i] = i < length ? data[i] : 0;
+    if (q->send(q->send_context, packet, QCOM_QRTR_HEADER + padded)) {q->tx_refused++; return -1;}
+    q->tx_packets++;
+    return 0;
+}
+
+static int control(QcomQrtr *q, uint32_t command, const uint32_t words[4])
+{
+    uint8_t pkt[CTRL_BYTES] = {0};
+    put32(pkt, command);
+    for (unsigned i = 0; words && i < 4; ++i) put32(pkt + 4 + 4 * i, words[i]);
+    return emit(q, command, QCOM_QRTR_PORT_CTRL, q->remote_node, QCOM_QRTR_PORT_CTRL, pkt, sizeof pkt);
+}
+
+static void announce(QcomQrtr *q, unsigned i)
+{
+    if (!q->local[i].service) return;  /* client-only receive port */
+    const uint32_t words[4] = {q->local[i].service, q->local[i].instance, q->local_node, q->local[i].port};
+    control(q, QCOM_QRTR_NEW_SERVER, words);
+    if (q->remote_node != QCOM_QRTR_NODE_BROADCAST) {
+        uint8_t pkt[CTRL_BYTES] = {0};
+        put32(pkt, QCOM_QRTR_NEW_SERVER);
+        for (unsigned k = 0; k < 4; ++k) put32(pkt + 4 + 4 * k, words[k]);
+        (void)emit(q, QCOM_QRTR_NEW_SERVER, QCOM_QRTR_PORT_CTRL, QCOM_QRTR_NODE_BROADCAST, QCOM_QRTR_PORT_CTRL, pkt, sizeof pkt);
+    }
+}
+
+int qcom_qrtr_add_service(QcomQrtr *q, uint32_t service, uint32_t instance, uint32_t port, QcomQrtrReceive receive, void *context)
+{
+    if (q->local_count == QCOM_QRTR_MAX_LOCAL || port == QCOM_QRTR_PORT_CTRL) return -1;
+    const unsigned i = q->local_count++;
+    q->local[i].service = service; q->local[i].instance = instance; q->local[i].port = port;
+    q->local[i].receive = receive; q->local[i].context = context;
+    if (q->hello_received) announce(q, i);
+    return 0;
+}
+
+void qcom_qrtr_start(QcomQrtr *q)
+{
+    if (!control(q, QCOM_QRTR_HELLO, 0)) q->hello_sent = 1;
+}
+
+int qcom_qrtr_find_remote(const QcomQrtr *q, uint32_t service)
+{
+    for (uint32_t i = 0; i < q->remote_count; ++i) if (q->remote[i].service == service) return (int)i;
+    return -1;
+}
+
+void qcom_qrtr_set_service_hook(QcomQrtr *q, QcomQrtrServiceEvent hook, void *context)
+{
+    if (!q) return;
+    q->service_hook = hook;
+    q->service_hook_context = context;
+}
+
+void qcom_qrtr_set_data_hook(QcomQrtr *q, QcomQrtrReceive hook, void *context)
+{
+    if (!q) return;
+    q->data_hook = hook;
+    q->data_hook_context = context;
+}
+
+static void remote_server(QcomQrtr *q, const uint8_t *w, int add)
+{
+    const uint32_t service = le32(w), instance = le32(w + 4), node = le32(w + 8), port = le32(w + 12);
+    if (!service && !instance && !node && !port) return;  /* the end of a listing */
+    for (uint32_t i = 0; i < q->remote_count; ++i) {
+        if (q->remote[i].node != node || q->remote[i].port != port) continue;
+        if (add) {
+            q->remote[i].service = service; q->remote[i].instance = instance;
+            if (q->service_hook) q->service_hook(q->service_hook_context, q, service, instance, node, port, 1);
+            return;
+        }
+        const uint32_t old_svc = q->remote[i].service, old_inst = q->remote[i].instance;
+        q->remote[i] = q->remote[--q->remote_count];
+        if (q->service_hook) q->service_hook(q->service_hook_context, q, old_svc, old_inst, node, port, 0);
+        return;
+    }
+    if (!add || q->remote_count == QCOM_QRTR_MAX_REMOTE) return;
+    q->remote[q->remote_count].service = service; q->remote[q->remote_count].instance = instance;
+    q->remote[q->remote_count].node = node; q->remote[q->remote_count].port = port;
+    q->remote_count++;
+    if (q->service_hook) q->service_hook(q->service_hook_context, q, service, instance, node, port, 1);
+}
+
+int qcom_qrtr_receive(QcomQrtr *q, const uint8_t *packet, uint32_t length)
+{
+    if (length < QCOM_QRTR_HEADER || le32(packet) != 1) {q->rx_bad++; return -1;}
+    const uint32_t type = le32(packet + 4), src_node = le32(packet + 8), src_port = le32(packet + 12);
+    const uint32_t confirm = le32(packet + 16), size = le32(packet + 20), dst_node = le32(packet + 24), dst_port = le32(packet + 28);
+    if (size > length - QCOM_QRTR_HEADER) {q->rx_bad++; return -1;}
+    const uint8_t *data = packet + QCOM_QRTR_HEADER;
+    q->rx_packets++;
+    if (type == QCOM_QRTR_DATA) {
+        q->rx_data++;
+        unsigned i = 0;
+        while (i < q->local_count && q->local[i].port != dst_port) ++i;
+        if (i < q->local_count) q->local[i].receive(q->local[i].context, q, dst_port, src_node, src_port, data, size);
+        else if (q->data_hook) q->data_hook(q->data_hook_context, q, dst_port, src_node, src_port, data, size);
+        else q->rx_unrouted++;
+        if (confirm) {  /* acknowledge the destination endpoint so the sender resumes TX to it */
+            const uint32_t words[4] = {dst_node, dst_port, 0, 0};
+            if (!control(q, QCOM_QRTR_RESUME_TX, words)) q->resumes_sent++;
+        }
+        return 0;
+    }
+    /* control packets carry their command again in the payload */
+    if (size < 4) {q->rx_bad++; return -1;}
+    switch (type) {
+    case QCOM_QRTR_HELLO:
+        q->remote_node = src_node;
+        if (!q->hello_sent) qcom_qrtr_start(q);
+        q->hello_received = 1;
+        for (unsigned i = 0; i < q->local_count; ++i) announce(q, i);
+        break;
+    case QCOM_QRTR_NEW_SERVER:
+    case QCOM_QRTR_DEL_SERVER:
+        if (size >= CTRL_BYTES) remote_server(q, data + 4, type == QCOM_QRTR_NEW_SERVER);
+        break;
+    case QCOM_QRTR_NEW_LOOKUP:
+        if (size >= CTRL_BYTES) {
+            const uint32_t svc = le32(data + 4);
+            for (unsigned i = 0; i < q->local_count; ++i)
+                if (q->local[i].service && q->local[i].service == svc) announce(q, i);
+        }
+        break;
+    case QCOM_QRTR_BYE:
+        if (q->service_hook) {
+            for (uint32_t i = 0; i < q->remote_count; ++i)
+                q->service_hook(q->service_hook_context, q, q->remote[i].service, q->remote[i].instance,
+                                q->remote[i].node, q->remote[i].port, 0);
+        }
+        q->remote_count = 0;
+        q->hello_received = 0;
+        break;
+    default:  /* DEL_CLIENT, RESUME_TX (we never ask), PING, lookups (the remote keeps its own name service) */
+        break;
+    }
+    return 0;
+}
+
+int qcom_qrtr_send_data(QcomQrtr *q, uint32_t from_port, uint32_t node, uint32_t port, const uint8_t *data, uint32_t length)
+{
+    return emit(q, QCOM_QRTR_DATA, from_port, node, port, data, length);
+}
+
+/* ---- QMI ---- */
+int qcom_qmi_parse(const uint8_t *data, uint32_t length, QcomQmiMessage *m)
+{
+    if (length < QCOM_QMI_HEADER) return -1;
+    m->type = data[0];
+    m->transaction = le16(data + 1);
+    m->message = le16(data + 3);
+    m->length = le16(data + 5);
+    if (m->length > length - QCOM_QMI_HEADER) return -1;
+    m->tlvs = data + QCOM_QMI_HEADER;
+    return 0;
+}
+
+const uint8_t *qcom_qmi_tlv(const QcomQmiMessage *m, uint8_t type, uint32_t *size)
+{
+    for (uint32_t at = 0; at + 3 <= m->length;) {
+        const uint32_t n = le16(m->tlvs + at + 1);
+        if (n > m->length - at - 3) return 0;
+        if (m->tlvs[at] == type) {*size = n; return m->tlvs + at + 3;}
+        at += 3 + n;
+    }
+    return 0;
+}
+
+/* ---- the service locator ---- */
+#define NAME_MAX_ 64u
+#define LIST_MAX 32u
+
+static int same(const char *a, const uint8_t *b, uint32_t n)
+{
+    uint32_t i = 0;
+    for (; i < n && a[i]; ++i) if ((uint8_t)a[i] != b[i]) return 0;
+    return i == n && !a[i];
+}
+
+static int provides(const QcomPdDomain *d, const uint8_t *name, uint32_t n)
+{
+    if (same("tms/servreg", name, n)) return 1;
+    for (unsigned i = 0; d->services && d->services[i]; ++i) if (same(d->services[i], name, n)) return 1;
+    return 0;
+}
+
+uint32_t qcom_servloc_answer(const QcomPdDomain *domains, unsigned count, const uint8_t *request, uint32_t length, uint8_t *out,
+                             uint32_t capacity)
+{
+    QcomQmiMessage m;
+    uint32_t name_size = 0, offset_size = 0;
+    if (qcom_qmi_parse(request, length, &m) || m.type != QCOM_QMI_REQUEST || m.message != QCOM_SERVLOC_GET_DOMAIN_LIST) return 0;
+    const uint8_t *name = qcom_qmi_tlv(&m, 0x01, &name_size);
+    const uint8_t *skip = qcom_qmi_tlv(&m, 0x10, &offset_size);
+    if (!name || name_size > NAME_MAX_ || (skip && offset_size != 4)) return 0;
+    while (name_size && !name[name_size - 1]) --name_size;  /* a sender may count the terminating zero */
+    const uint32_t first = skip ? le32(skip) : 0;
+    if (capacity < QCOM_QMI_HEADER + 7 + 5 + 5 + 4) return 0;
+    uint8_t *p = out + QCOM_QMI_HEADER;
+    /* result: success, no error */
+    p[0] = 0x02; put16(p + 1, 4); put32(p + 3, 0); p += 7;
+    uint32_t total = 0, listed = 0;
+    uint8_t *list = p + 5 + 5, *entry = list + 4;
+    for (unsigned i = 0; i < count; ++i) {
+        if (!provides(&domains[i], name, name_size)) continue;
+        const uint32_t index = total++;
+        if (index < first || listed == LIST_MAX) continue;
+        uint32_t n = 0;
+        while (domains[i].domain[n] && n < NAME_MAX_) ++n;
+        if ((uint32_t)(entry - out) + 1 + n + 9 > capacity) return 0;
+        entry[0] = (uint8_t)n;
+        for (uint32_t b = 0; b < n; ++b) entry[1 + b] = (uint8_t)domains[i].domain[b];
+        entry += 1 + n;
+        put32(entry, domains[i].instance);  /* instance, then service data valid (no) and service data */
+        entry[4] = 0;
+        put32(entry + 5, 0);
+        entry += 9;
+        listed++;
+    }
+    /* total domains, the database revision, then the list (a one-byte count before its entries) */
+    p[0] = 0x10; put16(p + 1, 2); put16(p + 3, total); p += 5;
+    p[0] = 0x11; put16(p + 1, 2); put16(p + 3, 1); p += 5;
+    if (listed) {
+        p[0] = 0x12; put16(p + 1, (uint32_t)(entry - p - 3)); p[3] = (uint8_t)listed;
+        p = entry;
+    }
+    out[0] = QCOM_QMI_RESPONSE;
+    put16(out + 1, m.transaction);
+    put16(out + 3, m.message);
+    put16(out + 5, (uint32_t)(p - out - QCOM_QMI_HEADER));
+    return (uint32_t)(p - out);
+}

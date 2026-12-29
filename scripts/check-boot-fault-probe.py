@@ -1,1 +1,67 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJSdW4gYWN0dWFsIGZhdWx0IGNhcHR1cmUvZXhpdCBmb3JtYXR0aW5nIGFnYWluc3QgZXhwbGljaXQga2VybmVsIEFQSSBzdGFuZC1pbnMuIiIiCmltcG9ydCBoYXNobGliLGpzb24sc3VicHJvY2Vzcwpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKcm9vdD1QYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXTtvdXQ9cm9vdC8nYnVpbGQvY3B1LWRlc2t0b3AvZmF1bHQtcHJvYmUnO291dC5ta2RpcihwYXJlbnRzPVRydWUsZXhpc3Rfb2s9VHJ1ZSkKcz0ocm9vdC8na2l0cy9zaGVuZy9Cb290RmF1bHRQcm9iZS5jJykucmVhZF90ZXh0KCk7Ym9keT1zW3MuaW5kZXgoJ3N0cnVjdCBib290X2ZhdWx0X3JlY29yZCcpOnMuaW5kZXgoJy8vIFJFQVNPTi1TQ0FOJyldCnByZWZpeD1yJycnCiNpbmNsdWRlIDxzdGRpbnQuaD4KI2luY2x1ZGUgPHN0ZGlvLmg+CiNpbmNsdWRlIDxzdHJpbmcuaD4KI2luY2x1ZGUgPGFzc2VydC5oPgpzdHJ1Y3QgdXNlcjY0X2R5bGRfYWxsX2ltYWdlX2luZm9zIHt1bnNpZ25lZCB2ZXJzaW9uLGluZm9BcnJheUNvdW50O3VpbnQ2NF90IGluZm9BcnJheTt9OwpzdHJ1Y3QgdXNlcjY0X2R5bGRfaW1hZ2VfaW5mbyB7dWludDY0X3QgaW1hZ2VMb2FkQWRkcmVzcyxpbWFnZUZpbGVQYXRoLGltYWdlRmlsZU1vZERhdGU7fTsKc3RhdGljIHN0cnVjdCB1c2VyNjRfZHlsZF9hbGxfaW1hZ2VfaW5mb3MgaW5mb3M7CiNkZWZpbmUgdGFza19nZXRfYWxsX2ltYWdlX2luZm9fYWRkcih0KSAoKHVpbnQ2NF90KSh1aW50cHRyX3QpJmluZm9zKQpzdHJ1Y3Qgc2F2ZWQgeyB1aW50NjRfdCBwYyxscixzcCxmcCx4WzI5XTsgfTt0eXBlZGVmIHN0cnVjdCBzYXZlZCBhcm1fc2F2ZWRfc3RhdGVfdDsKI2RlZmluZSBnZXRfc2F2ZWRfc3RhdGVfcGMocykgKChzKS0+cGMpCiNkZWZpbmUgZ2V0X3NhdmVkX3N0YXRlX2xyKHMpICgocyktPmxyKQojZGVmaW5lIGdldF9zYXZlZF9zdGF0ZV9zcChzKSAoKHMpLT5zcCkKI2RlZmluZSBnZXRfc2F2ZWRfc3RhdGVfZnAocykgKChzKS0+ZnApCiNkZWZpbmUgZ2V0X3NhdmVkX3N0YXRlX3JlZyhzLGkpICgocyktPnhbaV0pCnN0YXRpYyBzdHJ1Y3Qge3VpbnQ2NF90IHRhc2tfc2hhcmVkX3JlZ2lvbl9zbGlkZTt9IHRhc2s7CiNkZWZpbmUgY3VycmVudF90YXNrKCkgKCZ0YXNrKQojZGVmaW5lIGN1cnJlbnRfdGhyZWFkKCkgKCh2b2lkICopMCkKI2RlZmluZSBmaW5kX3VzZXJfcmVncyh0KSAoKGFybV9zYXZlZF9zdGF0ZV90ICopMCkKI2RlZmluZSBpc19zYXZlZF9zdGF0ZTY0KHMpIDEKc3RhdGljIGludCBwaWQ9MTU4LGNvcHlmYWlsLGNvcHljYWxsczsKc3RhdGljIGNvbnN0IGNoYXIgKm5hbWU9IndhdGNoZG9nZCI7CnN0YXRpYyBpbnQgcHJvY19zZWxmcGlkKHZvaWQpe3JldHVybiBwaWQ7fQpzdGF0aWMgdm9pZCBwcm9jX3NlbGZuYW1lKGNoYXIgKnAsaW50IG4pe3NucHJpbnRmKHAsKHVuc2lnbmVkKW4sIiVzIixuYW1lKTt9CnN0YXRpYyBpbnQgY29weWluKHVpbnQ2NF90IHAsdm9pZCAqb3V0LHVuc2lnbmVkIGxvbmcgbil7Kytjb3B5Y2FsbHM7aWYoY29weWZhaWx8fHA8NDA5NilyZXR1cm4gMTQ7bWVtY3B5KG91dCwodm9pZCAqKSh1aW50cHRyX3QpcCxuKTtyZXR1cm4gMDt9CnN0YXRpYyBpbnQgY29weWluc3RyKHVpbnQ2NF90IHAsY2hhciAqb3V0LHVuc2lnbmVkIGxvbmcgbix1bnNpZ25lZCBsb25nICphY3R1YWwpeysrY29weWNhbGxzO2lmKGNvcHlmYWlsfHxwPDQwOTYpcmV0dXJuIDE0O3Vuc2lnbmVkIGxvbmcgej1zdHJsZW4oKGNoYXIgKikodWludHB0cl90KXApKzE7aWYoej5uKXJldHVybiA2MzttZW1jcHkob3V0LCh2b2lkICopKHVpbnRwdHJfdClwLHopOyphY3R1YWw9ejtyZXR1cm4gMDt9CicnJwptYWluPXInJycKaW50IG1haW4odm9pZCl7CiBjaGFyIG91dFsxMDI0XT0id2F0Y2hkb2dkWzE1OF0gZXhpdGVkIjsKIGJvb3RfcHJvZ3Jlc3NfY3JpdGljYWxfZXhpdCgxNTgsb3V0LHNpemVvZihvdXQpKTthc3NlcnQoc3Ryc3RyKG91dCwidW5hdmFpbGFibGUiKSYmIWNvcHljYWxscyk7CiB1aW50MzJfdCBpbnN0cnVjdGlvbj0weGQ0MjAwMDIwO3VpbnQ2NF90IHN0YWNrWzJdPXswLDB4MTAwMDA2ODMwfTsKIGFybV9zYXZlZF9zdGF0ZV90IHN0YXRlPXsucGM9KHVpbnRwdHJfdCkmaW5zdHJ1Y3Rpb24sLmxyPTB4MTAwMDBhYjBjLC5mcD0odWludHB0cl90KXN0YWNrLC5zcD0weDE3MDAwMDAwMH07CiBzdHJ1Y3QgdXNlcjY0X2R5bGRfaW1hZ2VfaW5mbyBpbT17MHgxMDAwMjAwMDAsKHVpbnRwdHJfdCkiL3Vzci9saWJleGVjL3dhdGNoZG9nZCIsMH07aW5mb3MuaW5mb0FycmF5Q291bnQ9MTtpbmZvcy5pbmZvQXJyYXk9KHVpbnRwdHJfdCkmaW07CiBzdGF0ZS54WzBdPSh1aW50cHRyX3QpIm1pc3Npbmcgc2VydmljZVxuYXNzZXJ0IjtzdGF0ZS54WzIwXT0weGUwMDAwMmM3O3Rhc2sudGFza19zaGFyZWRfcmVnaW9uX3NsaWRlPTB4MTIzNDAwMDsKIGJvb3RfcHJvZ3Jlc3NfdXNlcl9icmVha3BvaW50KCZzdGF0ZSwweGYyMDAwMDAxKTthc3NlcnQoY29weWNhbGxzPT0wJiZmYXVsdF9jb3VudD09MSk7CiBzdGF0ZS5wYz0wO3N0YXRlLmxyPTA7IC8vIFRoZSByZWNvcmQgbXVzdCBzdXJ2aXZlIHNhdmVkLXN0YXRlIG11dGF0aW9uLgogc3RyY3B5KG91dCwid2F0Y2hkb2dkWzE1OF0gZXhpdGVkIik7Ym9vdF9wcm9ncmVzc19jcml0aWNhbF9leGl0KDE1OCxvdXQsc2l6ZW9mKG91dCkpOwogYXNzZXJ0KHN0cnN0cihvdXQsIkVMMCB3YXRjaGRvZ2QiKSYmc3Ryc3RyKG91dCwiTFI9MTAwMDBhYjBjIikmJnN0cnN0cihvdXQsIkVTUj1mMjAwMDAwMSIpJiZzdHJzdHIob3V0LCJjYWNoZSs9MTIzNDAwMCIpKTsKIGFzc2VydChzdHJzdHIob3V0LCJpbWFnZTA9MTAwMDIwMDAwIGVycj0wIC91c3IvbGliZXhlYy93YXRjaGRvZ2QiKSk7CiBhc3NlcnQoc3Ryc3RyKG91dCwiSU5TTj1kNDIwMDAyMCBlcnI9MCIpJiZzdHJzdHIob3V0LCJ4MjA9ZTAwMDAyYzciKSYmc3Ryc3RyKG91dCwiZnJhbWVzPTEgMC8xMDAwMDY4MzAiKSYmc3Ryc3RyKG91dCwibWlzc2luZyBzZXJ2aWNlP2Fzc2VydCIpKTsKIHN0cnVjdCB7Y2hhciBiWzI0XTtjaGFyIGd1YXJkWzE2XTt9IGJvdW5kZWQ7bWVtc2V0KCZib3VuZGVkLCdaJyxzaXplb2YoYm91bmRlZCkpO3N0cmNweShib3VuZGVkLmIsImV4aXRlZCIpO2Jvb3RfcHJvZ3Jlc3NfY3JpdGljYWxfZXhpdCgxNTgsYm91bmRlZC5iLHNpemVvZihib3VuZGVkLmIpKTthc3NlcnQoYm91bmRlZC5iWzIzXT09MCk7Zm9yKHVuc2lnbmVkIGk9MDtpPDE2OysraSlhc3NlcnQoYm91bmRlZC5ndWFyZFtpXT09J1onKTsKIGNvcHlmYWlsPTE7c3RyY3B5KG91dCwiZXhpdGVkIik7Ym9vdF9wcm9ncmVzc19jcml0aWNhbF9leGl0KDE1OCxvdXQsc2l6ZW9mKG91dCkpO2Fzc2VydChzdHJzdHIob3V0LCJlcnI9MTQiKSYmc3Ryc3RyKG91dCwiZnJhbWVzPTAiKSYmc3Ryc3RyKG91dCwieDBzdHIgZXJyPTE0IikpO2NvcHlmYWlsPTA7CiBpbnQgYmVmb3JlPWNvcHljYWxscztwaWQ9MjAwO3N0cmNweShvdXQsImV4aXRlZCIpO2Jvb3RfcHJvZ3Jlc3NfY3JpdGljYWxfZXhpdCgxNTgsb3V0LHNpemVvZihvdXQpKTthc3NlcnQoY29weWNhbGxzPT1iZWZvcmUmJnN0cnN0cihvdXQsImVycj0tMSIpKTsKIGZhdWx0X2xvY2s9MTtiZWZvcmU9ZmF1bHRfY291bnQ7Ym9vdF9wcm9ncmVzc191c2VyX2JyZWFrcG9pbnQoJnN0YXRlLDEpO2Fzc2VydChmYXVsdF9jb3VudD09KHVuc2lnbmVkKWJlZm9yZSk7c3RyY3B5KG91dCwiZXhpdGVkIik7Ym9vdF9wcm9ncmVzc19jcml0aWNhbF9leGl0KDE1OCxvdXQsc2l6ZW9mKG91dCkpO2Fzc2VydCghc3RyY21wKG91dCwiZXhpdGVkIikpO2ZhdWx0X2xvY2s9MDsKIGZvcihpbnQgaT0wO2k8MTI7KytpKXtwaWQ9MzAwK2k7Ym9vdF9wcm9ncmVzc191c2VyX2JyZWFrcG9pbnQoJnN0YXRlLDEpO31zdHJjcHkob3V0LCJleGl0ZWQiKTtib290X3Byb2dyZXNzX2NyaXRpY2FsX2V4aXQoMTU4LG91dCxzaXplb2Yob3V0KSk7YXNzZXJ0KHN0cnN0cihvdXQsInVuYXZhaWxhYmxlIikpOwogcGlkPTg2O25hbWU9IklPTUZCX2JpY3NfZGFlbW9uIjtzdGF0ZS5wYz0weDEwMDAxMjM0MDtzdGF0ZS5scj0weDEwMDA0NTY3MDsKIGJlZm9yZT1jb3B5Y2FsbHM7Ym9vdF9wcm9ncmVzc191c2VyX2Fib3J0KCZzdGF0ZSwweDkyMDAwMDA2LDB4ZGVhZGJlZWYpOwogYXNzZXJ0KGNvcHljYWxscz09YmVmb3JlKTtzdGF0ZS5wYz0wO3N0YXRlLmxyPTA7CiBzdHJjcHkob3V0LCJwcmlvciIpO2Jvb3RfcHJvZ3Jlc3NfZXhpdF9mYXVsdCg4NiwxMSxvdXQsMTIwKTsKIGFzc2VydChzdHJzdHIob3V0LCJzaWcxMSBQQzEwMDAxMjM0MCBMUjEwMDA0NTY3MCBFOTIwMDAwMDYgRmRlYWRiZWVmICsxMjM0MDAwIikpOwogYmVmb3JlPWNvcHljYWxscztzdHJjcHkob3V0LCJwcmlvciIpO2Jvb3RfcHJvZ3Jlc3NfZXhpdF9mYXVsdCg4NywxMSxvdXQsMTIwKTthc3NlcnQoIXN0cmNtcChvdXQsInByaW9yIikmJmNvcHljYWxscz09YmVmb3JlKTsKIGZhdWx0X2xvY2s9MTtib290X3Byb2dyZXNzX2V4aXRfZmF1bHQoODYsMTEsb3V0LDEyMCk7YXNzZXJ0KCFzdHJjbXAob3V0LCJwcmlvciIpKTtmYXVsdF9sb2NrPTA7CiBtZW1zZXQoJmJvdW5kZWQsJ1onLHNpemVvZihib3VuZGVkKSk7Ym9vdF9wcm9ncmVzc19leGl0X2ZhdWx0KDg2LDExLGJvdW5kZWQuYixzaXplb2YoYm91bmRlZC5iKSk7YXNzZXJ0KGJvdW5kZWQuYlsyM109PTApO2Zvcih1bnNpZ25lZCBpPTA7aTwxNjsrK2kpYXNzZXJ0KGJvdW5kZWQuZ3VhcmRbaV09PSdaJyk7CiBwdXRzKCJQQVNTOiBhY3R1YWwgYnJlYWtwb2ludC91bnJlc29sdmVkLWFib3J0IGNhcHR1cmUgYW5kIGNyaXRpY2FsL25vbmNyaXRpY2FsIGV4aXQgZm9ybWF0dGVyczsgaW1tdXRhYmxlIHNuYXBzaG90LCBQSUQgbWF0Y2hpbmcsIG5vIHRyYXAtdGltZSB1c2VyIHJlYWRzLCB0cnktb25jZSBnYXRlcywgY29weSBmYWlsdXJlcywgcmluZyBvdmVyd3JpdGUgYW5kIGd1YXJkZWQgb3V0cHV0IGJvdW5kcyIpOwp9CicnJwoob3V0Lyd0ZXN0LmMnKS53cml0ZV90ZXh0KHByZWZpeCtib2R5K21haW4pCnN1YnByb2Nlc3MucnVuKFsnY2xhbmcnLCctc3RkPWMxMScsJy1XYWxsJywnLVdleHRyYScsJy1XZXJyb3InLCctTzEnLCctZycsJy1mc2FuaXRpemU9YWRkcmVzcyx1bmRlZmluZWQnLHN0cihvdXQvJ3Rlc3QuYycpLCctbycsc3RyKG91dC8ndGVzdCcpXSxjaGVjaz1UcnVlLHRpbWVvdXQ9NjApCnI9c3VicHJvY2Vzcy5ydW4oW3N0cihvdXQvJ3Rlc3QnKV0sY2hlY2s9VHJ1ZSxjYXB0dXJlX291dHB1dD1UcnVlLHRleHQ9VHJ1ZSx0aW1lb3V0PTE1KQoob3V0LydyZXBvcnQuanNvbicpLndyaXRlX3RleHQoanNvbi5kdW1wcyhkaWN0KHNvdXJjZV9ib2R5X3NoYTI1Nj1oYXNobGliLnNoYTI1Nihib2R5LmVuY29kZSgpKS5oZXhkaWdlc3QoKSxwYXNzZWQ9VHJ1ZSxrZXJuZWxfQVBJc19zdWJzdGl0dXRlZD1UcnVlLGhhcmR3YXJlX29ic2VydmVkPUZhbHNlKSxpbmRlbnQ9MikrJ1xuJyk7cHJpbnQoci5zdGRvdXQsZW5kPScnKQo=
+#!/usr/bin/env python3
+"""Run actual fault capture/exit formatting against explicit kernel API stand-ins."""
+import hashlib,json,subprocess
+from pathlib import Path
+root=Path(__file__).resolve().parents[1];out=root/'build/cpu-desktop/fault-probe';out.mkdir(parents=True,exist_ok=True)
+s=(root/'kits/sheng/BootFaultProbe.c').read_text();body=s[s.index('struct boot_fault_record'):s.index('// REASON-SCAN')]
+prefix=r'''
+#include <stdint.h>
+#include <stdio.h>
+#include <string.h>
+#include <assert.h>
+struct user64_dyld_all_image_infos {unsigned version,infoArrayCount;uint64_t infoArray;};
+struct user64_dyld_image_info {uint64_t imageLoadAddress,imageFilePath,imageFileModDate;};
+static struct user64_dyld_all_image_infos infos;
+#define task_get_all_image_info_addr(t) ((uint64_t)(uintptr_t)&infos)
+struct saved { uint64_t pc,lr,sp,fp,x[29]; };typedef struct saved arm_saved_state_t;
+#define get_saved_state_pc(s) ((s)->pc)
+#define get_saved_state_lr(s) ((s)->lr)
+#define get_saved_state_sp(s) ((s)->sp)
+#define get_saved_state_fp(s) ((s)->fp)
+#define get_saved_state_reg(s,i) ((s)->x[i])
+static struct {uint64_t task_shared_region_slide;} task;
+#define current_task() (&task)
+#define current_thread() ((void *)0)
+#define find_user_regs(t) ((arm_saved_state_t *)0)
+#define is_saved_state64(s) 1
+static int pid=158,copyfail,copycalls;
+static const char *name="watchdogd";
+static int proc_selfpid(void){return pid;}
+static void proc_selfname(char *p,int n){snprintf(p,(unsigned)n,"%s",name);}
+static int copyin(uint64_t p,void *out,unsigned long n){++copycalls;if(copyfail||p<4096)return 14;memcpy(out,(void *)(uintptr_t)p,n);return 0;}
+static int copyinstr(uint64_t p,char *out,unsigned long n,unsigned long *actual){++copycalls;if(copyfail||p<4096)return 14;unsigned long z=strlen((char *)(uintptr_t)p)+1;if(z>n)return 63;memcpy(out,(void *)(uintptr_t)p,z);*actual=z;return 0;}
+'''
+main=r'''
+int main(void){
+ char out[1024]="watchdogd[158] exited";
+ boot_progress_critical_exit(158,out,sizeof(out));assert(strstr(out,"unavailable")&&!copycalls);
+ uint32_t instruction=0xd4200020;uint64_t stack[2]={0,0x100006830};
+ arm_saved_state_t state={.pc=(uintptr_t)&instruction,.lr=0x10000ab0c,.fp=(uintptr_t)stack,.sp=0x170000000};
+ struct user64_dyld_image_info im={0x100020000,(uintptr_t)"/usr/libexec/watchdogd",0};infos.infoArrayCount=1;infos.infoArray=(uintptr_t)&im;
+ state.x[0]=(uintptr_t)"missing service\nassert";state.x[20]=0xe00002c7;task.task_shared_region_slide=0x1234000;
+ boot_progress_user_breakpoint(&state,0xf2000001);assert(copycalls==0&&fault_count==1);
+ state.pc=0;state.lr=0; // The record must survive saved-state mutation.
+ strcpy(out,"watchdogd[158] exited");boot_progress_critical_exit(158,out,sizeof(out));
+ assert(strstr(out,"EL0 watchdogd")&&strstr(out,"LR=10000ab0c")&&strstr(out,"ESR=f2000001")&&strstr(out,"cache+=1234000"));
+ assert(strstr(out,"image0=100020000 err=0 /usr/libexec/watchdogd"));
+ assert(strstr(out,"INSN=d4200020 err=0")&&strstr(out,"x20=e00002c7")&&strstr(out,"frames=1 0/100006830")&&strstr(out,"missing service?assert"));
+ struct {char b[24];char guard[16];} bounded;memset(&bounded,'Z',sizeof(bounded));strcpy(bounded.b,"exited");boot_progress_critical_exit(158,bounded.b,sizeof(bounded.b));assert(bounded.b[23]==0);for(unsigned i=0;i<16;++i)assert(bounded.guard[i]=='Z');
+ copyfail=1;strcpy(out,"exited");boot_progress_critical_exit(158,out,sizeof(out));assert(strstr(out,"err=14")&&strstr(out,"frames=0")&&strstr(out,"x0str err=14"));copyfail=0;
+ int before=copycalls;pid=200;strcpy(out,"exited");boot_progress_critical_exit(158,out,sizeof(out));assert(copycalls==before&&strstr(out,"err=-1"));
+ fault_lock=1;before=fault_count;boot_progress_user_breakpoint(&state,1);assert(fault_count==(unsigned)before);strcpy(out,"exited");boot_progress_critical_exit(158,out,sizeof(out));assert(!strcmp(out,"exited"));fault_lock=0;
+ for(int i=0;i<12;++i){pid=300+i;boot_progress_user_breakpoint(&state,1);}strcpy(out,"exited");boot_progress_critical_exit(158,out,sizeof(out));assert(strstr(out,"unavailable"));
+ pid=86;name="IOMFB_bics_daemon";state.pc=0x100012340;state.lr=0x100045670;
+ before=copycalls;boot_progress_user_abort(&state,0x92000006,0xdeadbeef);
+ assert(copycalls==before);state.pc=0;state.lr=0;
+ strcpy(out,"prior");boot_progress_exit_fault(86,11,out,120);
+ assert(strstr(out,"sig11 PC100012340 LR100045670 E92000006 Fdeadbeef +1234000"));
+ before=copycalls;strcpy(out,"prior");boot_progress_exit_fault(87,11,out,120);assert(!strcmp(out,"prior")&&copycalls==before);
+ fault_lock=1;boot_progress_exit_fault(86,11,out,120);assert(!strcmp(out,"prior"));fault_lock=0;
+ memset(&bounded,'Z',sizeof(bounded));boot_progress_exit_fault(86,11,bounded.b,sizeof(bounded.b));assert(bounded.b[23]==0);for(unsigned i=0;i<16;++i)assert(bounded.guard[i]=='Z');
+ puts("PASS: actual breakpoint/unresolved-abort capture and critical/noncritical exit formatters; immutable snapshot, PID matching, no trap-time user reads, try-once gates, copy failures, ring overwrite and guarded output bounds");
+}
+'''
+(out/'test.c').write_text(prefix+body+main)
+subprocess.run(['clang','-std=c11','-Wall','-Wextra','-Werror','-O1','-g','-fsanitize=address,undefined',str(out/'test.c'),'-o',str(out/'test')],check=True,timeout=60)
+r=subprocess.run([str(out/'test')],check=True,capture_output=True,text=True,timeout=15)
+(out/'report.json').write_text(json.dumps(dict(source_body_sha256=hashlib.sha256(body.encode()).hexdigest(),passed=True,kernel_APIs_substituted=True,hardware_observed=False),indent=2)+'\n');print(r.stdout,end='')

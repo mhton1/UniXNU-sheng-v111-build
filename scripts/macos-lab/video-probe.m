@@ -1,1 +1,139 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVAojaW1wb3J0IDxBVkZvdW5kYXRpb24vQVZGb3VuZGF0aW9uLmg+CiNpbXBvcnQgPFZpZGVvVG9vbGJveC9WaWRlb1Rvb2xib3guaD4KI2luY2x1ZGUgPHN0ZGF0b21pYy5oPgojaW5jbHVkZSA8c3RkaW8uaD4KI2luY2x1ZGUgPHN0cmluZy5oPgoKc3RydWN0IFJlc3VsdHMgeyBhdG9taWNfdWludCBkZWNvZGVkLCBkcm9wcGVkLCBlcnJvcnM7IGludCB3aWR0aCwgaGVpZ2h0OyB9OwoKc3RhdGljIHZvaWQgc2FtcGxlUGl4ZWxzKENWSW1hZ2VCdWZmZXJSZWYgaW1hZ2UsQ01UaW1lIHB0cyxjb25zdCBzdHJ1Y3QgUmVzdWx0cyAqcmVzdWx0cykgewogICAgT1NUeXBlIGZvcm1hdD1DVlBpeGVsQnVmZmVyR2V0UGl4ZWxGb3JtYXRUeXBlKGltYWdlKTsKICAgIHByaW50ZigidmlkZW8tcHJvYmUgcGl4ZWxzIGZvcm1hdD0weCUwOHggc2l6ZT0lenV4JXp1IGNvZGVkPSVkeCVkIHB0cz0lLjZmXG4iLCh1bnNpZ25lZClmb3JtYXQsCiAgICAgICAgICAgQ1ZQaXhlbEJ1ZmZlckdldFdpZHRoKGltYWdlKSxDVlBpeGVsQnVmZmVyR2V0SGVpZ2h0KGltYWdlKSxyZXN1bHRzLT53aWR0aCxyZXN1bHRzLT5oZWlnaHQsQ01UaW1lR2V0U2Vjb25kcyhwdHMpKTsKICAgIEJPT0wgdGVuPWZvcm1hdD09a0NWUGl4ZWxGb3JtYXRUeXBlXzQyMFlwQ2JDcjEwQmlQbGFuYXJWaWRlb1JhbmdlIHx8IGZvcm1hdD09a0NWUGl4ZWxGb3JtYXRUeXBlXzQyMFlwQ2JDcjEwQmlQbGFuYXJGdWxsUmFuZ2U7CiAgICBpZighdGVuICYmIGZvcm1hdCE9a0NWUGl4ZWxGb3JtYXRUeXBlXzQyMFlwQ2JDcjhCaVBsYW5hclZpZGVvUmFuZ2UgJiYgZm9ybWF0IT1rQ1ZQaXhlbEZvcm1hdFR5cGVfNDIwWXBDYkNyOEJpUGxhbmFyRnVsbFJhbmdlKXJldHVybjsKICAgIGlmKENWUGl4ZWxCdWZmZXJMb2NrQmFzZUFkZHJlc3MoaW1hZ2Usa0NWUGl4ZWxCdWZmZXJMb2NrX1JlYWRPbmx5KSlyZXR1cm47CiAgICBmb3Ioc2l6ZV90IHBsYW5lPTA7cGxhbmU8MjsrK3BsYW5lKSB7CiAgICAgICAgY29uc3QgdWludDhfdCAqYmFzZT1DVlBpeGVsQnVmZmVyR2V0QmFzZUFkZHJlc3NPZlBsYW5lKGltYWdlLHBsYW5lKTsKICAgICAgICBzaXplX3Qgc3RyaWRlPUNWUGl4ZWxCdWZmZXJHZXRCeXRlc1BlclJvd09mUGxhbmUoaW1hZ2UscGxhbmUpOwogICAgICAgIHNpemVfdCBoZWlnaHQ9TUlOKENWUGl4ZWxCdWZmZXJHZXRIZWlnaHRPZlBsYW5lKGltYWdlLHBsYW5lKSwoc2l6ZV90KXJlc3VsdHMtPmhlaWdodC8ocGxhbmU/MjoxKSk7CiAgICAgICAgc2l6ZV90IHdpZHRoPU1JTihDVlBpeGVsQnVmZmVyR2V0V2lkdGhPZlBsYW5lKGltYWdlLHBsYW5lKSoocGxhbmU/MjoxKSwoc2l6ZV90KXJlc3VsdHMtPndpZHRoKTsKICAgICAgICBzaXplX3QgeFN0ZXA9TUFYKChzaXplX3QpMTYsKCh3aWR0aCszOSkvNDArMSkmfihzaXplX3QpMSk7CiAgICAgICAgc2l6ZV90IHlTdGVwPU1BWCgoc2l6ZV90KTE2LCgoc2l6ZV90KXJlc3VsdHMtPmhlaWdodCsyMykvMjQpOwogICAgICAgIGZvcihzaXplX3QgeT0wO2Jhc2UgJiYgeTxoZWlnaHQ7eSs9eVN0ZXApIHsKICAgICAgICAgICAgcHJpbnRmKCJ2aWRlby1wcm9iZSBncmlkIHBsYW5lPSV6dSByb3c9JXp1IHN0ZXA9JXp1IGhleD0iLHBsYW5lLHkseFN0ZXApOwogICAgICAgICAgICBmb3Ioc2l6ZV90IHg9MDt4PHdpZHRoO3grPXhTdGVwKWZvcihzaXplX3QgY2hhbm5lbD0wO2NoYW5uZWw8KHBsYW5lPzI6MSkgJiYgeCtjaGFubmVsPHdpZHRoOysrY2hhbm5lbCkgewogICAgICAgICAgICAgICAgY29uc3QgdWludDhfdCAqYXQ9YmFzZSt5KnN0cmlkZSsoeCtjaGFubmVsKSoodGVuPzI6MSk7CiAgICAgICAgICAgICAgICBpZih0ZW4pe3VpbnQxNl90IHZhbHVlO21lbWNweSgmdmFsdWUsYXQsMik7cHJpbnRmKCIlMDR4Iix2YWx1ZT4+Nik7fQogICAgICAgICAgICAgICAgZWxzZSBwcmludGYoIiUwMngiLCphdCk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcHV0Y2hhcignXG4nKTsKICAgICAgICB9CiAgICB9CiAgICBDVlBpeGVsQnVmZmVyVW5sb2NrQmFzZUFkZHJlc3MoaW1hZ2Usa0NWUGl4ZWxCdWZmZXJMb2NrX1JlYWRPbmx5KTsKfQoKc3RhdGljIHZvaWQgZGVjb2RlZCh2b2lkICpjb250ZXh0LCB2b2lkICpmcmFtZSwgT1NTdGF0dXMgc3RhdHVzLCBWVERlY29kZUluZm9GbGFncyBmbGFncywKICAgICAgICAgICAgICAgICAgICBDVkltYWdlQnVmZmVyUmVmIGltYWdlLCBDTVRpbWUgcHRzLCBDTVRpbWUgZHVyYXRpb24pIHsKICAgICh2b2lkKWZyYW1lOyAodm9pZClkdXJhdGlvbjsKICAgIHN0cnVjdCBSZXN1bHRzICpyZXN1bHRzID0gY29udGV4dDsKICAgIGlmIChzdGF0dXMpIHsKICAgICAgICBhdG9taWNfZmV0Y2hfYWRkKCZyZXN1bHRzLT5lcnJvcnMsIDEpOwogICAgICAgIHByaW50ZigidmlkZW8tcHJvYmUgY2FsbGJhY2sgc3RhdHVzPSVkIGZsYWdzPSV1XG4iLCAoaW50KXN0YXR1cywgKHVuc2lnbmVkKWZsYWdzKTsKICAgIH0gZWxzZSBpZiAoaW1hZ2UpIHsKICAgICAgICBpZighYXRvbWljX2ZldGNoX2FkZCgmcmVzdWx0cy0+ZGVjb2RlZCwxKSlzYW1wbGVQaXhlbHMoaW1hZ2UscHRzLHJlc3VsdHMpOwogICAgfQogICAgZWxzZSBhdG9taWNfZmV0Y2hfYWRkKCZyZXN1bHRzLT5kcm9wcGVkLCAxKTsKfQoKaW50IG1haW4oaW50IGFyZ2MsIGNvbnN0IGNoYXIgKiphcmd2KSB7CiAgICBAYXV0b3JlbGVhc2Vwb29sIHsKICAgICAgICBpZiAoYXJnYyA8IDIgfHwgYXJnYyA+IDMpIHsKICAgICAgICAgICAgZnByaW50ZihzdGRlcnIsICJ1c2FnZTogdmlkZW8tcHJvYmUgRklMRSBbLS1yZXF1aXJlLWhhcmR3YXJlfC0tc29mdHdhcmVdXG4iKTsKICAgICAgICAgICAgcmV0dXJuIDI7CiAgICAgICAgfQogICAgICAgIHNldGJ1ZihzdGRvdXQsIE5VTEwpOwogICAgICAgIEJPT0wgcmVxdWlyZWQgPSBhcmdjID09IDMgJiYgIXN0cmNtcChhcmd2WzJdLCAiLS1yZXF1aXJlLWhhcmR3YXJlIik7CiAgICAgICAgQk9PTCBzb2Z0d2FyZSA9IGFyZ2MgPT0gMyAmJiAhc3RyY21wKGFyZ3ZbMl0sICItLXNvZnR3YXJlIik7CiAgICAgICAgaWYgKGFyZ2MgPT0gMyAmJiAhcmVxdWlyZWQgJiYgIXNvZnR3YXJlKSByZXR1cm4gMjsKICAgICAgICBBVlVSTEFzc2V0ICphc3NldCA9IFtBVlVSTEFzc2V0IFVSTEFzc2V0V2l0aFVSTDpbTlNVUkwgZmlsZVVSTFdpdGhQYXRoOkAoYXJndlsxXSldIG9wdGlvbnM6bmlsXTsKICAgICAgICBBVkFzc2V0VHJhY2sgKnRyYWNrID0gW1thc3NldCB0cmFja3NXaXRoTWVkaWFUeXBlOkFWTWVkaWFUeXBlVmlkZW9dIGZpcnN0T2JqZWN0XTsKICAgICAgICBOU0Vycm9yICplcnJvciA9IG5pbDsKICAgICAgICBBVkFzc2V0UmVhZGVyICpyZWFkZXIgPSBbW0FWQXNzZXRSZWFkZXIgYWxsb2NdIGluaXRXaXRoQXNzZXQ6YXNzZXQgZXJyb3I6JmVycm9yXTsKICAgICAgICBpZiAoIXRyYWNrIHx8ICFyZWFkZXIpIHsKICAgICAgICAgICAgcHJpbnRmKCJ2aWRlby1wcm9iZSBhc3NldCBlcnJvcj0lc1xuIiwgZXJyb3IuZGVzY3JpcHRpb24uVVRGOFN0cmluZyA/OiAibm8gdmlkZW8gdHJhY2siKTsKICAgICAgICAgICAgcmV0dXJuIDE7CiAgICAgICAgfQogICAgICAgIEFWQXNzZXRSZWFkZXJUcmFja091dHB1dCAqb3V0cHV0ID0gW0FWQXNzZXRSZWFkZXJUcmFja091dHB1dCBhc3NldFJlYWRlclRyYWNrT3V0cHV0V2l0aFRyYWNrOnRyYWNrIG91dHB1dFNldHRpbmdzOm5pbF07CiAgICAgICAgb3V0cHV0LmFsd2F5c0NvcGllc1NhbXBsZURhdGEgPSBOTzsKICAgICAgICBpZiAoIVtyZWFkZXIgY2FuQWRkT3V0cHV0Om91dHB1dF0pIHJldHVybiAxOwogICAgICAgIFtyZWFkZXIgYWRkT3V0cHV0Om91dHB1dF07CiAgICAgICAgaWYgKCFbcmVhZGVyIHN0YXJ0UmVhZGluZ10pIHsKICAgICAgICAgICAgcHJpbnRmKCJ2aWRlby1wcm9iZSByZWFkZXIgZXJyb3I9JXNcbiIsIHJlYWRlci5lcnJvci5kZXNjcmlwdGlvbi5VVEY4U3RyaW5nKTsKICAgICAgICAgICAgcmV0dXJuIDE7CiAgICAgICAgfQogICAgICAgIHN0cnVjdCBSZXN1bHRzIHJlc3VsdHMgPSB7MH07CiAgICAgICAgVlREZWNvbXByZXNzaW9uT3V0cHV0Q2FsbGJhY2tSZWNvcmQgY2FsbGJhY2sgPSB7ZGVjb2RlZCwgJnJlc3VsdHN9OwogICAgICAgIFZURGVjb21wcmVzc2lvblNlc3Npb25SZWYgc2Vzc2lvbiA9IE5VTEw7CiAgICAgICAgdW5zaWduZWQgc3VibWl0dGVkID0gMDsKICAgICAgICB1bnNpZ25lZCBtYXJrZXJzID0gMDsKICAgICAgICBPU1N0YXR1cyBzdGF0dXMgPSAwOwogICAgICAgIENGQWJzb2x1dGVUaW1lIHN0YXJ0ZWQgPSBDRkFic29sdXRlVGltZUdldEN1cnJlbnQoKTsKICAgICAgICBDTVNhbXBsZUJ1ZmZlclJlZiBzYW1wbGU7CiAgICAgICAgd2hpbGUgKChzYW1wbGUgPSBbb3V0cHV0IGNvcHlOZXh0U2FtcGxlQnVmZmVyXSkpIHsKICAgICAgICAgICAgaWYgKCFDTVNhbXBsZUJ1ZmZlckdldE51bVNhbXBsZXMoc2FtcGxlKSkgewogICAgICAgICAgICAgICAgKyttYXJrZXJzOwogICAgICAgICAgICAgICAgQ0ZSZWxlYXNlKHNhbXBsZSk7CiAgICAgICAgICAgICAgICBjb250aW51ZTsKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAoIXNlc3Npb24pIHsKICAgICAgICAgICAgICAgIENNVmlkZW9Gb3JtYXREZXNjcmlwdGlvblJlZiBmb3JtYXQgPSBDTVNhbXBsZUJ1ZmZlckdldEZvcm1hdERlc2NyaXB0aW9uKHNhbXBsZSk7CiAgICAgICAgICAgICAgICBwcmludGYoInZpZGVvLXByb2JlIHNhbXBsZSB2YWxpZD0lZCByZWFkeT0lZCBzYW1wbGVzPSVsZCBieXRlcz0lenUgZm9ybWF0PSVwXG4iLAogICAgICAgICAgICAgICAgICAgIENNU2FtcGxlQnVmZmVySXNWYWxpZChzYW1wbGUpLCBDTVNhbXBsZUJ1ZmZlckRhdGFJc1JlYWR5KHNhbXBsZSksCiAgICAgICAgICAgICAgICAgICAgKGxvbmcpQ01TYW1wbGVCdWZmZXJHZXROdW1TYW1wbGVzKHNhbXBsZSksIENNU2FtcGxlQnVmZmVyR2V0VG90YWxTYW1wbGVTaXplKHNhbXBsZSksIGZvcm1hdCk7CiAgICAgICAgICAgICAgICBpZiAoIWZvcm1hdCkgZm9ybWF0ID0gKF9fYnJpZGdlIENNVmlkZW9Gb3JtYXREZXNjcmlwdGlvblJlZil0cmFjay5mb3JtYXREZXNjcmlwdGlvbnMuZmlyc3RPYmplY3Q7CiAgICAgICAgICAgICAgICBDTVZpZGVvRGltZW5zaW9ucyBzaXplID0gQ01WaWRlb0Zvcm1hdERlc2NyaXB0aW9uR2V0RGltZW5zaW9ucyhmb3JtYXQpOwogICAgICAgICAgICAgICAgcmVzdWx0cy53aWR0aD1zaXplLndpZHRoOyByZXN1bHRzLmhlaWdodD1zaXplLmhlaWdodDsKICAgICAgICAgICAgICAgIEZvdXJDaGFyQ29kZSBjb2RlYyA9IENNRm9ybWF0RGVzY3JpcHRpb25HZXRNZWRpYVN1YlR5cGUoZm9ybWF0KTsKICAgICAgICAgICAgICAgIE5TRGljdGlvbmFyeSAqZXh0ZW5zaW9ucz0oX19icmlkZ2UgTlNEaWN0aW9uYXJ5ICopQ01Gb3JtYXREZXNjcmlwdGlvbkdldEV4dGVuc2lvbnMoZm9ybWF0KTsKICAgICAgICAgICAgICAgIE5TRGljdGlvbmFyeSAqYXRvbXM9ZXh0ZW5zaW9uc1soX19icmlkZ2UgTlNTdHJpbmcgKilrQ01Gb3JtYXREZXNjcmlwdGlvbkV4dGVuc2lvbl9TYW1wbGVEZXNjcmlwdGlvbkV4dGVuc2lvbkF0b21zXTsKICAgICAgICAgICAgICAgIE5TRGF0YSAqY29uZmlndXJhdGlvbj1hdG9tc1tAImh2Y0MiXTsKICAgICAgICAgICAgICAgIEJPT0wgdGVuPWNvbmZpZ3VyYXRpb24ubGVuZ3RoPjE4ICYmICgoKChjb25zdCB1aW50OF90ICopY29uZmlndXJhdGlvbi5ieXRlcylbMTddJjcpIT0wKTsKICAgICAgICAgICAgICAgIE5TRGljdGlvbmFyeSAqYXR0cmlidXRlcz1AeyhfX2JyaWRnZSBOU1N0cmluZyAqKWtDVlBpeGVsQnVmZmVyUGl4ZWxGb3JtYXRUeXBlS2V5OgogICAgICAgICAgICAgICAgICAgIEAodGVuP2tDVlBpeGVsRm9ybWF0VHlwZV80MjBZcENiQ3IxMEJpUGxhbmFyVmlkZW9SYW5nZTprQ1ZQaXhlbEZvcm1hdFR5cGVfNDIwWXBDYkNyOEJpUGxhbmFyVmlkZW9SYW5nZSksCiAgICAgICAgICAgICAgICAgICAgKF9fYnJpZGdlIE5TU3RyaW5nICopa0NWUGl4ZWxCdWZmZXJJT1N1cmZhY2VQcm9wZXJ0aWVzS2V5OkB7fX07CiAgICAgICAgICAgICAgICBOU0RpY3Rpb25hcnkgKnNwZWMgPSByZXF1aXJlZCA/IEB7KF9fYnJpZGdlIE5TU3RyaW5nICopa1ZUVmlkZW9EZWNvZGVyU3BlY2lmaWNhdGlvbl9SZXF1aXJlSGFyZHdhcmVBY2NlbGVyYXRlZFZpZGVvRGVjb2RlcjogQFlFU30KICAgICAgICAgICAgICAgICAgICA6IEB7KF9fYnJpZGdlIE5TU3RyaW5nICopa1ZUVmlkZW9EZWNvZGVyU3BlY2lmaWNhdGlvbl9FbmFibGVIYXJkd2FyZUFjY2VsZXJhdGVkVmlkZW9EZWNvZGVyOiBAKCFzb2Z0d2FyZSl9OwogICAgICAgICAgICAgICAgc3RhdHVzID0gVlREZWNvbXByZXNzaW9uU2Vzc2lvbkNyZWF0ZShrQ0ZBbGxvY2F0b3JEZWZhdWx0LCBmb3JtYXQsIChfX2JyaWRnZSBDRkRpY3Rpb25hcnlSZWYpc3BlYywKICAgICAgICAgICAgICAgICAgICAoX19icmlkZ2UgQ0ZEaWN0aW9uYXJ5UmVmKWF0dHJpYnV0ZXMsICZjYWxsYmFjaywgJnNlc3Npb24pOwogICAgICAgICAgICAgICAgcHJpbnRmKCJ2aWRlby1wcm9iZSBjb2RlYz0weCUwOHggc2l6ZT0lZHglZCBtb2RlPSVzIGNyZWF0ZT0lZFxuIiwgKHVuc2lnbmVkKWNvZGVjLAogICAgICAgICAgICAgICAgICAgIChpbnQpc2l6ZS53aWR0aCwgKGludClzaXplLmhlaWdodCwgcmVxdWlyZWQgPyAicmVxdWlyZWQiIDogc29mdHdhcmUgPyAic29mdHdhcmUiIDogImVuYWJsZWQiLCAoaW50KXN0YXR1cyk7CiAgICAgICAgICAgICAgICBpZiAoc3RhdHVzKSB7IENGUmVsZWFzZShzYW1wbGUpOyBicmVhazsgfQogICAgICAgICAgICAgICAgQ0ZUeXBlUmVmIGhhcmR3YXJlID0gTlVMTDsKICAgICAgICAgICAgICAgIE9TU3RhdHVzIHByb3BlcnR5ID0gVlRTZXNzaW9uQ29weVByb3BlcnR5KHNlc3Npb24sIGtWVERlY29tcHJlc3Npb25Qcm9wZXJ0eUtleV9Vc2luZ0hhcmR3YXJlQWNjZWxlcmF0ZWRWaWRlb0RlY29kZXIsCiAgICAgICAgICAgICAgICAgICAga0NGQWxsb2NhdG9yRGVmYXVsdCwgJmhhcmR3YXJlKTsKICAgICAgICAgICAgICAgIHByaW50ZigidmlkZW8tcHJvYmUgaGFyZHdhcmUtcHJvcGVydHk9JWQgaGFyZHdhcmU9JWRcbiIsIChpbnQpcHJvcGVydHksCiAgICAgICAgICAgICAgICAgICAgaGFyZHdhcmUgJiYgQ0ZHZXRUeXBlSUQoaGFyZHdhcmUpID09IENGQm9vbGVhbkdldFR5cGVJRCgpID8gQ0ZCb29sZWFuR2V0VmFsdWUoaGFyZHdhcmUpIDogLTEpOwogICAgICAgICAgICAgICAgaWYgKGhhcmR3YXJlKSBDRlJlbGVhc2UoaGFyZHdhcmUpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIHN0YXR1cyA9IFZURGVjb21wcmVzc2lvblNlc3Npb25EZWNvZGVGcmFtZShzZXNzaW9uLCBzYW1wbGUsIGtWVERlY29kZUZyYW1lX0VuYWJsZUFzeW5jaHJvbm91c0RlY29tcHJlc3Npb24sIE5VTEwsIE5VTEwpOwogICAgICAgICAgICBDRlJlbGVhc2Uoc2FtcGxlKTsKICAgICAgICAgICAgaWYgKHN0YXR1cykgeyBwcmludGYoInZpZGVvLXByb2JlIHN1Ym1pdD0ldSBzdGF0dXM9JWRcbiIsIHN1Ym1pdHRlZCwgKGludClzdGF0dXMpOyBicmVhazsgfQogICAgICAgICAgICArK3N1Ym1pdHRlZDsKICAgICAgICB9CiAgICAgICAgaWYgKHNlc3Npb24pIHsKICAgICAgICAgICAgT1NTdGF0dXMgZmluaXNoID0gVlREZWNvbXByZXNzaW9uU2Vzc2lvbkZpbmlzaERlbGF5ZWRGcmFtZXMoc2Vzc2lvbik7CiAgICAgICAgICAgIE9TU3RhdHVzIHdhaXQgPSBWVERlY29tcHJlc3Npb25TZXNzaW9uV2FpdEZvckFzeW5jaHJvbm91c0ZyYW1lcyhzZXNzaW9uKTsKICAgICAgICAgICAgcHJpbnRmKCJ2aWRlby1wcm9iZSBmaW5pc2g9JWQgd2FpdD0lZFxuIiwgKGludClmaW5pc2gsIChpbnQpd2FpdCk7CiAgICAgICAgICAgIGlmICghc3RhdHVzKSBzdGF0dXMgPSBmaW5pc2ggPyBmaW5pc2ggOiB3YWl0OwogICAgICAgICAgICBWVERlY29tcHJlc3Npb25TZXNzaW9uSW52YWxpZGF0ZShzZXNzaW9uKTsKICAgICAgICAgICAgQ0ZSZWxlYXNlKHNlc3Npb24pOwogICAgICAgIH0KICAgICAgICB1bnNpZ25lZCBjb3VudCA9IGF0b21pY19sb2FkKCZyZXN1bHRzLmRlY29kZWQpLCBlcnJvcnMgPSBhdG9taWNfbG9hZCgmcmVzdWx0cy5lcnJvcnMpOwogICAgICAgIHByaW50ZigidmlkZW8tcHJvYmUgc3VibWl0dGVkPSV1IGRlY29kZWQ9JXUgZHJvcHBlZD0ldSBlcnJvcnM9JXUgbWFya2Vycz0ldSBzZWNvbmRzPSUuNmYgcmVhZGVyPSVsZCBlcnJvcj0lc1xuIiwKICAgICAgICAgICAgc3VibWl0dGVkLCBjb3VudCwgYXRvbWljX2xvYWQoJnJlc3VsdHMuZHJvcHBlZCksIGVycm9ycywgbWFya2VycywgQ0ZBYnNvbHV0ZVRpbWVHZXRDdXJyZW50KCkgLSBzdGFydGVkLAogICAgICAgICAgICAobG9uZylyZWFkZXIuc3RhdHVzLCByZWFkZXIuZXJyb3IuZGVzY3JpcHRpb24uVVRGOFN0cmluZyA/OiAiIik7CiAgICAgICAgcmV0dXJuIHN0YXR1cyB8fCBlcnJvcnMgfHwgIWNvdW50IHx8IGNvdW50ICE9IHN1Ym1pdHRlZCB8fCByZWFkZXIuc3RhdHVzID09IEFWQXNzZXRSZWFkZXJTdGF0dXNGYWlsZWQgPyAxIDogMDsKICAgIH0KfQo=
+// SPDX-License-Identifier: MIT
+#import <AVFoundation/AVFoundation.h>
+#import <VideoToolbox/VideoToolbox.h>
+#include <stdatomic.h>
+#include <stdio.h>
+#include <string.h>
+
+struct Results { atomic_uint decoded, dropped, errors; int width, height; };
+
+static void samplePixels(CVImageBufferRef image,CMTime pts,const struct Results *results) {
+    OSType format=CVPixelBufferGetPixelFormatType(image);
+    printf("video-probe pixels format=0x%08x size=%zux%zu coded=%dx%d pts=%.6f\n",(unsigned)format,
+           CVPixelBufferGetWidth(image),CVPixelBufferGetHeight(image),results->width,results->height,CMTimeGetSeconds(pts));
+    BOOL ten=format==kCVPixelFormatType_420YpCbCr10BiPlanarVideoRange || format==kCVPixelFormatType_420YpCbCr10BiPlanarFullRange;
+    if(!ten && format!=kCVPixelFormatType_420YpCbCr8BiPlanarVideoRange && format!=kCVPixelFormatType_420YpCbCr8BiPlanarFullRange)return;
+    if(CVPixelBufferLockBaseAddress(image,kCVPixelBufferLock_ReadOnly))return;
+    for(size_t plane=0;plane<2;++plane) {
+        const uint8_t *base=CVPixelBufferGetBaseAddressOfPlane(image,plane);
+        size_t stride=CVPixelBufferGetBytesPerRowOfPlane(image,plane);
+        size_t height=MIN(CVPixelBufferGetHeightOfPlane(image,plane),(size_t)results->height/(plane?2:1));
+        size_t width=MIN(CVPixelBufferGetWidthOfPlane(image,plane)*(plane?2:1),(size_t)results->width);
+        size_t xStep=MAX((size_t)16,((width+39)/40+1)&~(size_t)1);
+        size_t yStep=MAX((size_t)16,((size_t)results->height+23)/24);
+        for(size_t y=0;base && y<height;y+=yStep) {
+            printf("video-probe grid plane=%zu row=%zu step=%zu hex=",plane,y,xStep);
+            for(size_t x=0;x<width;x+=xStep)for(size_t channel=0;channel<(plane?2:1) && x+channel<width;++channel) {
+                const uint8_t *at=base+y*stride+(x+channel)*(ten?2:1);
+                if(ten){uint16_t value;memcpy(&value,at,2);printf("%04x",value>>6);}
+                else printf("%02x",*at);
+            }
+            putchar('\n');
+        }
+    }
+    CVPixelBufferUnlockBaseAddress(image,kCVPixelBufferLock_ReadOnly);
+}
+
+static void decoded(void *context, void *frame, OSStatus status, VTDecodeInfoFlags flags,
+                    CVImageBufferRef image, CMTime pts, CMTime duration) {
+    (void)frame; (void)duration;
+    struct Results *results = context;
+    if (status) {
+        atomic_fetch_add(&results->errors, 1);
+        printf("video-probe callback status=%d flags=%u\n", (int)status, (unsigned)flags);
+    } else if (image) {
+        if(!atomic_fetch_add(&results->decoded,1))samplePixels(image,pts,results);
+    }
+    else atomic_fetch_add(&results->dropped, 1);
+}
+
+int main(int argc, const char **argv) {
+    @autoreleasepool {
+        if (argc < 2 || argc > 3) {
+            fprintf(stderr, "usage: video-probe FILE [--require-hardware|--software]\n");
+            return 2;
+        }
+        setbuf(stdout, NULL);
+        BOOL required = argc == 3 && !strcmp(argv[2], "--require-hardware");
+        BOOL software = argc == 3 && !strcmp(argv[2], "--software");
+        if (argc == 3 && !required && !software) return 2;
+        AVURLAsset *asset = [AVURLAsset URLAssetWithURL:[NSURL fileURLWithPath:@(argv[1])] options:nil];
+        AVAssetTrack *track = [[asset tracksWithMediaType:AVMediaTypeVideo] firstObject];
+        NSError *error = nil;
+        AVAssetReader *reader = [[AVAssetReader alloc] initWithAsset:asset error:&error];
+        if (!track || !reader) {
+            printf("video-probe asset error=%s\n", error.description.UTF8String ?: "no video track");
+            return 1;
+        }
+        AVAssetReaderTrackOutput *output = [AVAssetReaderTrackOutput assetReaderTrackOutputWithTrack:track outputSettings:nil];
+        output.alwaysCopiesSampleData = NO;
+        if (![reader canAddOutput:output]) return 1;
+        [reader addOutput:output];
+        if (![reader startReading]) {
+            printf("video-probe reader error=%s\n", reader.error.description.UTF8String);
+            return 1;
+        }
+        struct Results results = {0};
+        VTDecompressionOutputCallbackRecord callback = {decoded, &results};
+        VTDecompressionSessionRef session = NULL;
+        unsigned submitted = 0;
+        unsigned markers = 0;
+        OSStatus status = 0;
+        CFAbsoluteTime started = CFAbsoluteTimeGetCurrent();
+        CMSampleBufferRef sample;
+        while ((sample = [output copyNextSampleBuffer])) {
+            if (!CMSampleBufferGetNumSamples(sample)) {
+                ++markers;
+                CFRelease(sample);
+                continue;
+            }
+            if (!session) {
+                CMVideoFormatDescriptionRef format = CMSampleBufferGetFormatDescription(sample);
+                printf("video-probe sample valid=%d ready=%d samples=%ld bytes=%zu format=%p\n",
+                    CMSampleBufferIsValid(sample), CMSampleBufferDataIsReady(sample),
+                    (long)CMSampleBufferGetNumSamples(sample), CMSampleBufferGetTotalSampleSize(sample), format);
+                if (!format) format = (__bridge CMVideoFormatDescriptionRef)track.formatDescriptions.firstObject;
+                CMVideoDimensions size = CMVideoFormatDescriptionGetDimensions(format);
+                results.width=size.width; results.height=size.height;
+                FourCharCode codec = CMFormatDescriptionGetMediaSubType(format);
+                NSDictionary *extensions=(__bridge NSDictionary *)CMFormatDescriptionGetExtensions(format);
+                NSDictionary *atoms=extensions[(__bridge NSString *)kCMFormatDescriptionExtension_SampleDescriptionExtensionAtoms];
+                NSData *configuration=atoms[@"hvcC"];
+                BOOL ten=configuration.length>18 && ((((const uint8_t *)configuration.bytes)[17]&7)!=0);
+                NSDictionary *attributes=@{(__bridge NSString *)kCVPixelBufferPixelFormatTypeKey:
+                    @(ten?kCVPixelFormatType_420YpCbCr10BiPlanarVideoRange:kCVPixelFormatType_420YpCbCr8BiPlanarVideoRange),
+                    (__bridge NSString *)kCVPixelBufferIOSurfacePropertiesKey:@{}};
+                NSDictionary *spec = required ? @{(__bridge NSString *)kVTVideoDecoderSpecification_RequireHardwareAcceleratedVideoDecoder: @YES}
+                    : @{(__bridge NSString *)kVTVideoDecoderSpecification_EnableHardwareAcceleratedVideoDecoder: @(!software)};
+                status = VTDecompressionSessionCreate(kCFAllocatorDefault, format, (__bridge CFDictionaryRef)spec,
+                    (__bridge CFDictionaryRef)attributes, &callback, &session);
+                printf("video-probe codec=0x%08x size=%dx%d mode=%s create=%d\n", (unsigned)codec,
+                    (int)size.width, (int)size.height, required ? "required" : software ? "software" : "enabled", (int)status);
+                if (status) { CFRelease(sample); break; }
+                CFTypeRef hardware = NULL;
+                OSStatus property = VTSessionCopyProperty(session, kVTDecompressionPropertyKey_UsingHardwareAcceleratedVideoDecoder,
+                    kCFAllocatorDefault, &hardware);
+                printf("video-probe hardware-property=%d hardware=%d\n", (int)property,
+                    hardware && CFGetTypeID(hardware) == CFBooleanGetTypeID() ? CFBooleanGetValue(hardware) : -1);
+                if (hardware) CFRelease(hardware);
+            }
+            status = VTDecompressionSessionDecodeFrame(session, sample, kVTDecodeFrame_EnableAsynchronousDecompression, NULL, NULL);
+            CFRelease(sample);
+            if (status) { printf("video-probe submit=%u status=%d\n", submitted, (int)status); break; }
+            ++submitted;
+        }
+        if (session) {
+            OSStatus finish = VTDecompressionSessionFinishDelayedFrames(session);
+            OSStatus wait = VTDecompressionSessionWaitForAsynchronousFrames(session);
+            printf("video-probe finish=%d wait=%d\n", (int)finish, (int)wait);
+            if (!status) status = finish ? finish : wait;
+            VTDecompressionSessionInvalidate(session);
+            CFRelease(session);
+        }
+        unsigned count = atomic_load(&results.decoded), errors = atomic_load(&results.errors);
+        printf("video-probe submitted=%u decoded=%u dropped=%u errors=%u markers=%u seconds=%.6f reader=%ld error=%s\n",
+            submitted, count, atomic_load(&results.dropped), errors, markers, CFAbsoluteTimeGetCurrent() - started,
+            (long)reader.status, reader.error.description.UTF8String ?: "");
+        return status || errors || !count || count != submitted || reader.status == AVAssetReaderStatusFailed ? 1 : 0;
+    }
+}

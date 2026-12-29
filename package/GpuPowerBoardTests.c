@@ -1,1 +1,231 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gSG9zdCB0ZXN0cyBmb3IgdGhlIGdhdGVkIEdQVSBwb3dlciBvYnNlcnZhdGlvbiBzZXF1ZW5jZSAoc29mdHdhcmUgcmVnaXN0ZXIgcGVlciwgbm90IGhhcmR3YXJlKS4KI2luY2x1ZGUgIkdwdVBvd2VyQm9hcmQuaCIKI2luY2x1ZGUgPHN0ZGlvLmg+CiNpbmNsdWRlIDxzdGRsaWIuaD4KI2luY2x1ZGUgPHN0cmluZy5oPgoKc3RydWN0IG1vZGVsIHsKICAgIHVpbnQzMl90IGFoYiwgbWVtbm9jLCBkdm0sIHZvdGUsIGN4LCBneCwgY2NhaGIsIGNjc21tdSwgY2NnbXUsIHNjcjAsIGlkMCwgaWQxLCBpZDIsIGdmc3IsIHJiYm07CiAgICB1aW50MzJfdCBod2N0cmw7CiAgICB1bnNpZ25lZCBzdHVja19jeDsgICAvLyAxOiB0aGUgQ1ggZG9tYWluIG5ldmVyIHJlcG9ydHMgcG93ZXItb24KICAgIHVuc2lnbmVkIGNjX3dyaXRlczsKICAgIHVpbnQzMl90IHNtcls4XSwgczJjcls4XTsKICAgIHVuc2lnbmVkIHJlYWRzWzVdLCB3cml0ZXMsIGJhZF93aW5kb3dfcmVhZHM7CiAgICBpbnQgZGVueV9zbW11OyAgICAgICAvLyBtb2RlbHMgdGhlIGJ1cyBoYW5naW5nOiByZWFkaW5nIHRoZSBTTU1VIHdoZW4gaXQgbXVzdCBub3QgYmUgcmVhZCBtYXJrcyBhIHZpb2xhdGlvbgogICAgaW50IHZpb2xhdGlvbnM7CiAgICBpbnQgZmFpbF93cml0ZTsKfTsKc3RhdGljIGludCByZCh2b2lkICpjLCB1bnNpZ25lZCB3LCB1aW50MzJfdCBvLCB1aW50MzJfdCAqb3V0KSB7CiAgICBzdHJ1Y3QgbW9kZWwgKm0gPSBjOwogICAgaWYgKHcgPiA0KSByZXR1cm4gLTE7CiAgICBtLT5yZWFkc1t3XSsrOwogICAgdWludDMyX3QgdiA9IDA7CiAgICBzd2l0Y2ggKHcpIHsKICAgIGNhc2UgR1BCX1dJTl9HQ0NfR1BVOiB2ID0gbyA9PSAweDAwNCA/IG0tPmFoYiA6IG8gPT0gMHgwMTAgPyBtLT5tZW1ub2MgOiBvID09IDB4MDE4ID8gbS0+ZHZtIDogMHhkZWFkMDAwMTsgYnJlYWs7CiAgICBjYXNlIEdQQl9XSU5fR0NDX1ZPVEU6IHYgPSBtLT52b3RlOyBicmVhazsKICAgIGNhc2UgR1BCX1dJTl9HUFVDQzoKICAgICAgICBpZiAoIShtLT5haGIgJiBHUEJfQ0JDUl9FTkFCTEUpKSBtLT52aW9sYXRpb25zKys7ICAgICAgIC8vIEdQVUNDIHJlYWQgd2l0aCB0aGUgQUhCIGJyYW5jaCBub3QgZW5hYmxlZAogICAgICAgIHYgPSBvID09IDB4OTUzYyA/IG0tPmh3Y3RybCA6IG8gPT0gMHg5MTA4ID8gbS0+Y3ggOiBvID09IDB4OTA1YyA/IG0tPmd4IDogbyA9PSAweDkxMWMgPyBtLT5jY2FoYiA6IG8gPT0gMHg3MDAwID8gbS0+Y2NzbW11IDogbyA9PSAweDkxM2MgPyBtLT5jY2dtdSA6IDB4ZGVhZDAwMDI7IGJyZWFrOwogICAgY2FzZSBHUEJfV0lOX1NNTVU6CiAgICAgICAgaWYgKG0tPmRlbnlfc21tdSkgbS0+dmlvbGF0aW9ucysrOwogICAgICAgIHYgPSBvID09IDAgPyBtLT5zY3IwIDogbyA9PSAweDIwID8gbS0+aWQwIDogbyA9PSAweDI0ID8gbS0+aWQxIDogbyA9PSAweDI4ID8gbS0+aWQyIDogbyA9PSAweDQ4ID8gbS0+Z2ZzciA6CiAgICAgICAgICAgIChvID49IDB4ODAwICYmIG8gPCAweDgyMCkgPyBtLT5zbXJbKG8gLSAweDgwMCkgLyA0XSA6IChvID49IDB4YzAwICYmIG8gPCAweGMyMCkgPyBtLT5zMmNyWyhvIC0gMHhjMDApIC8gNF0gOiAweGRlYWQwMDAzOyBicmVhazsKICAgIGNhc2UgR1BCX1dJTl9HUFU6CiAgICAgICAgaWYgKCEobS0+Y3ggJiBHUEJfR0RTQ19QV1JfT04pIHx8ICEobS0+Z3ggJiBHUEJfR0RTQ19QV1JfT04pKSBtLT52aW9sYXRpb25zKys7CiAgICAgICAgdiA9IG8gPT0gR1BCX1JCQk1fU1RBVFVTX0JZVEVTID8gbS0+cmJibSA6IDB4ZGVhZDAwMDQ7IGJyZWFrOwogICAgfQogICAgKm91dCA9IHY7CiAgICByZXR1cm4gMDsKfQpzdGF0aWMgaW50IHdyKHZvaWQgKmMsIHVuc2lnbmVkIHcsIHVpbnQzMl90IG8sIHVpbnQzMl90IHYpIHsKICAgIHN0cnVjdCBtb2RlbCAqbSA9IGM7CiAgICBpZiAobS0+ZmFpbF93cml0ZSkgcmV0dXJuIC0xOwogICAgaWYgKHcgPT0gR1BCX1dJTl9HUFVDQykgewogICAgICAgIG0tPmNjX3dyaXRlcysrOwogICAgICAgIGlmIChvID09IDB4OTEwOCkgewogICAgICAgICAgICBtLT5jeCA9IHY7CiAgICAgICAgICAgIGlmICghKHYgJiAxKSAmJiAhbS0+c3R1Y2tfY3gpIHttLT5od2N0cmwgPSAweDgwMDAwMDAwdTsgbS0+Y3ggfD0gMHg4MDAwMDAwMHU7fQogICAgICAgIH0gZWxzZSBpZiAobyA9PSAweDkxMWMpIG0tPmNjYWhiID0gdjsKICAgICAgICBlbHNlIGlmIChvID09IDB4NzAwMCkgbS0+Y2NzbW11ID0gdiAmIH5HUEJfQ0JDUl9DTEtfT0ZGOwogICAgICAgIGVsc2Uge20tPnZpb2xhdGlvbnMrKzsgcmV0dXJuIC0xO30KICAgICAgICByZXR1cm4gMDsKICAgIH0KICAgIGlmICh3ICE9IEdQQl9XSU5fR0NDX0dQVSB8fCBvICE9IEdQQl9HQ0NfR1BVX0NGR19BSEIpIHttLT52aW9sYXRpb25zKys7IHJldHVybiAtMTt9CiAgICBtLT53cml0ZXMrKzsKICAgIG0tPmFoYiA9IHYgJiB+R1BCX0NCQ1JfQ0xLX09GRjsgICAgICAgICAgICAgICAgICAvLyB0aGUgYnJhbmNoIHN0YXJ0cyBvbmNlIGVuYWJsZWQKICAgIHJldHVybiAwOwp9CiNkZWZpbmUgQ0hFQ0soYykgZG8geyBpZiAoIShjKSkge2ZwcmludGYoc3RkZXJyLCAiRkFJTCBsaW5lICVkOiAlc1xuIiwgX19MSU5FX18sICNjKTsgZXhpdCgxKTt9IH0gd2hpbGUgKDApCiNkZWZpbmUgQUxMICgoMXUgPDwgNSkgLSAxKQoKc3RhdGljIHN0cnVjdCBtb2RlbCBiYXNlKHZvaWQpIHsKICAgIHN0cnVjdCBtb2RlbCBtOyBtZW1zZXQoJm0sIDAsIHNpemVvZiBtKTsKICAgIG0uYWhiID0gR1BCX0NCQ1JfQ0xLX09GRjsgbS5tZW1ub2MgPSBHUEJfQ0JDUl9DTEtfT0ZGOyBtLmR2bSA9IEdQQl9DQkNSX0NMS19PRkY7IG0uY2NzbW11ID0gR1BCX0NCQ1JfQ0xLX09GRjsKICAgIG0uaWQwID0gMHgwMDAwMDAwNDsgbS5pZDEgPSAweDAwMDAwMDAzOyBtLmlkMiA9IDB4MDAwMDAwMmU7IG0uc2NyMCA9IDB4MDBmZTA0MDY7CiAgICByZXR1cm4gbTsKfQoKLy8gTW9kZSA2IHBlZXI6IHNwYXJzZSBHUFVDQy9HQ0MgcmVnaXN0ZXJzIHdpdGggdGhlIFBMTCBsb2NrLCBSQ0cgcm9vdC91cGRhdGUgYW5kIGJyYW5jaCBDTEtfT0ZGIGJlaGF2aW91ciBvZiB0aGUgTGludXggZHJpdmVycy4Kc3RydWN0IGNsa19tb2RlbCB7CiAgICB1aW50MzJfdCBjY1sweGEwMDAgLyA0XSwgZ2NjWzB4MTAwMCAvIDRdLCB2b3RlOwogICAgaW50IG5vX2xvY2ssIHN0dWNrX3VwZGF0ZSwgcmNnX3RvX3BsbDFfYmVmb3JlX2xvY2ssIHdyaXRlczsKICAgIHVpbnQzMl90IHBsbDBfd3JpdGVzOwp9OwpzdGF0aWMgaW50IGNyZCh2b2lkICpjLCB1bnNpZ25lZCB3LCB1aW50MzJfdCBvLCB1aW50MzJfdCAqb3V0KSB7CiAgICBzdHJ1Y3QgY2xrX21vZGVsICptID0gYzsKICAgICpvdXQgPSB3ID09IEdQQl9XSU5fR1BVQ0MgPyBtLT5jY1tvIC8gNF0gOiB3ID09IEdQQl9XSU5fR0NDX0dQVSA/IG0tPmdjY1tvIC8gNF0gOiB3ID09IEdQQl9XSU5fR0NDX1ZPVEUgPyBtLT52b3RlIDogMDsKICAgIHJldHVybiAwOwp9CnN0YXRpYyBpbnQgY3dyKHZvaWQgKmMsIHVuc2lnbmVkIHcsIHVpbnQzMl90IG8sIHVpbnQzMl90IHYpIHsKICAgIHN0cnVjdCBjbGtfbW9kZWwgKm0gPSBjOwogICAgbS0+d3JpdGVzKys7CiAgICBpZiAodyA9PSBHUEJfV0lOX0dDQ19WT1RFKSB7bS0+dm90ZSA9IHY7IHJldHVybiAwO30KICAgIGlmICh3ID09IEdQQl9XSU5fR0NDX0dQVSkge20tPmdjY1tvIC8gNF0gPSB2ICYgfkdQQl9DQkNSX0NMS19PRkY7IHJldHVybiAwO30KICAgIGlmIChvIDwgMHgxMDAwKSBtLT5wbGwwX3dyaXRlcysrOwogICAgaWYgKG8gPT0gR1BCX0NDX1BMTDEgKyBHUEJfUExMX09QTU9ERSAmJiB2ID09IEdQQl9QTExfUlVOICYmIChtLT5jY1soR1BCX0NDX1BMTDEpIC8gNF0gJiBHUEJfUExMX1JFU0VUX04pICYmICFtLT5ub19sb2NrKQogICAgICAgIG0tPmNjW0dQQl9DQ19QTEwxIC8gNF0gfD0gR1BCX1BMTF9MT0NLX0RFVDsKICAgIGlmIChvID09IEdQQl9DQ19HTVVfUkNHUiArIDQgJiYgKCh2ID4+IDgpICYgNykgPT0gMyAmJiAhKG0tPmNjWyhHUEJfQ0NfUExMMSArIEdQQl9QTExfTU9ERSkgLyA0XSAmIEdQQl9QTExfT1VUQ1RSTCkpCiAgICAgICAgbS0+cmNnX3RvX3BsbDFfYmVmb3JlX2xvY2sgPSAxOwogICAgaWYgKG8gPT0gR1BCX0NDX0dNVV9SQ0dSIHx8IG8gPT0gR1BCX0NDX0hVQl9SQ0dSKSB7CiAgICAgICAgaWYgKHYgJiBHUEJfUkNHX1JPT1RfRU4pIHYgJj0gfkdQQl9SQ0dfUk9PVF9PRkY7CiAgICAgICAgaWYgKCh2ICYgR1BCX1JDR19VUERBVEUpICYmICFtLT5zdHVja191cGRhdGUpIHYgJj0gfkdQQl9SQ0dfVVBEQVRFOwogICAgfSBlbHNlIGlmIChvID09IEdQQl9DQ19QTEwxICsgR1BCX1BMTF9NT0RFKSB2IHw9IG0tPmNjW28gLyA0XSAmIEdQQl9QTExfTE9DS19ERVQ7CiAgICBlbHNlIGlmIChvID49IDB4OTAwMCAmJiAodiAmIEdQQl9DQkNSX0VOQUJMRSkpIHYgJj0gfkdQQl9DQkNSX0NMS19PRkY7CiAgICBtLT5jY1tvIC8gNF0gPSB2OwogICAgcmV0dXJuIDA7Cn0Kc3RhdGljIHZvaWQgY2xrX2Jhc2Uoc3RydWN0IGNsa19tb2RlbCAqbSkgewogICAgbWVtc2V0KG0sIDAsIHNpemVvZiAqbSk7CiAgICBtLT5jY1tHUEJfQ0NfUExMMSAvIDRdID0gMHgxMDA7ICAgICAgICAgICAgICAgICAvLyBpbnQtMDExOiBNT0RFIDB4MTAwLCBPUE1PREUgMCwgTCAwCiAgICBtLT5jY1tHUEJfQ0NfR01VX1JDR1IgLyA0XSA9IDA7IG0tPmNjW0dQQl9DQ19IVUJfUkNHUiAvIDRdID0gMDsgICAvLyByb290IG9uLCBYTwogICAgbS0+Y2NbR1BCX0NDX0NYX0dNVV9DTEsgLyA0XSA9IDE7IG0tPmNjW0dQQl9DQ19DWE9fQ0xLIC8gNF0gPSAxOyBtLT5jY1tHUEJfQ0NfSFVCX0NYX0lOVF9DTEsgLyA0XSA9IDE7CiAgICBtLT5jY1tHUEJfQ0NfREVNRVRfQ0xLIC8gNF0gPSAxOyBtLT5jY1tHUEJfQ0NfQUhCX0NMSyAvIDRdID0gMTsgbS0+Z2NjW0dQQl9HQ0NfRERSU1NfR1BVX0FYSSAvIDRdID0gMTsKICAgIG0tPmdjY1tHUEJfR0NDX0dQVV9NRU1OT0NfR0ZYIC8gNF0gPSAweDgwMDAwMDAxdTsKfQpzdGF0aWMgdm9pZCBjbGtfdGVzdHModm9pZCkgewogICAgc3RydWN0IGdwYl9yZXN1bHQgcjsgbWVtc2V0KCZyLCAwLCBzaXplb2Ygcik7IHIuY2MgPSBHUEJfRE9ORTsgci5jZmdfYWhiX2FmdGVyID0gMTsgci5jeF9nZHNjciA9IEdQQl9HRFNDX1BXUl9PTjsKICAgIHN0cnVjdCBncGJfZ211X2Nsb2NrcyBrOyBzdHJ1Y3QgZ3BiX2dtdV9jbG9ja19vbiBvOyBzdHJ1Y3QgY2xrX21vZGVsIG07CiAgICAvLyB0aGUgaW50LTAxMSBzdGF0ZTogZnVsbCBzZXF1ZW5jZSwgTGludXggdmFsdWVzLCBQTEwxIGxvY2tlZCBhbmQgb3V0cHV0cyBvbiBiZWZvcmUgdGhlIEdNVSBSQ0cgc2VsZWN0cyBpdAogICAgY2xrX2Jhc2UoJm0pOyBzdHJ1Y3QgZ3BiX2lvIGlvID0geyZtLCBjcmQsIGN3ciwgMH07CiAgICBncGJfcmVhZF9nbXVfY2xvY2tzKCZpbywgJnIsICZrKTsKICAgIGdwYl9nbXVfY2xvY2tzX29uKCZpbywgJnIsICZrLCAmbyk7CiAgICBDSEVDSyhvLnN0ZXAgPT0gNyAmJiAhby5mYWlsZWQgJiYgIW0ucmNnX3RvX3BsbDFfYmVmb3JlX2xvY2sgJiYgby5sb2NrX3BvbGxzID49IDEpOwogICAgQ0hFQ0soKG0udm90ZSAmIEdQQl9HUExMMF9WT1RFUykgPT0gR1BCX0dQTEwwX1ZPVEVTKTsKICAgIENIRUNLKG0uY2NbKEdQQl9DQ19QTEwxICsgMHgxMCkgLyA0XSA9PSAweDQ0NDQwMDE2dSAmJiBtLmNjWyhHUEJfQ0NfUExMMSArIDB4MTQpIC8gNF0gPT0gMHhlYWFhKTsKICAgIENIRUNLKG0uY2NbKEdQQl9DQ19QTEwxICsgMHgyMCkgLyA0XSA9PSAweDIwNDg1Njk5dSAmJiBtLmNjWyhHUEJfQ0NfUExMMSArIDB4MzgpIC8gNF0gPT0gMHgzNCk7CiAgICBDSEVDSyhtLmNjWyhHUEJfQ0NfUExMMCArIDB4MTApIC8gNF0gPT0gMHg0NDQ0MDAxZXUgJiYgIShtLmNjW0dQQl9DQ19QTEwwIC8gNF0gJiBHUEJfUExMX09VVENUUkwpICYmIG0uY2NbMV0gPT0gMCk7CiAgICBDSEVDSygobS5jY1tHUEJfQ0NfUExMMSAvIDRdICYgKEdQQl9QTExfT1VUQ1RSTCB8IEdQQl9QTExfUkVTRVRfTikpID09IChHUEJfUExMX09VVENUUkwgfCBHUEJfUExMX1JFU0VUX04pKTsKICAgIENIRUNLKChtLmNjWyhHUEJfQ0NfUExMMSArIEdQQl9QTExfVVNFUl9DVEwpIC8gNF0gJiA3KSA9PSA3ICYmIG0uY2NbKEdQQl9DQ19QTEwxICsgR1BCX1BMTF9PUE1PREUpIC8gNF0gPT0gMSk7CiAgICBDSEVDSygoby5odWJfY2ZnICYgMHg3ZmYpID09IDB4NTA1ICYmIChvLmdtdV9jZmcgJiAweDdmZikgPT0gMHgzMDMpOwogICAgQ0hFQ0soIShtLmNjW0dQQl9DQ19HTVVfUkNHUiAvIDRdICYgKEdQQl9SQ0dfUk9PVF9FTiB8IEdQQl9SQ0dfVVBEQVRFKSkgJiYgKG0uY2NbR1BCX0NDX0NYT19BT05fQ0xLIC8gNF0gJiAxKSk7CiAgICAvLyBubyBsb2NrOiBzdG9wcyBhdCBzdGVwIDMsIG5vIFJDRyB0b3VjaGVkLCBHTVUgUkNHIHN0aWxsIG9uIFhPCiAgICBjbGtfYmFzZSgmbSk7IG0ubm9fbG9jayA9IDE7CiAgICBncGJfcmVhZF9nbXVfY2xvY2tzKCZpbywgJnIsICZrKTsgZ3BiX2dtdV9jbG9ja3Nfb24oJmlvLCAmciwgJmssICZvKTsKICAgIENIRUNLKG8uc3RlcCA9PSAzICYmIG8uZmFpbGVkID09IDEgJiYgby5sb2NrX3BvbGxzID09IDE1MDAgJiYgbS5jY1soR1BCX0NDX0dNVV9SQ0dSICsgNCkgLyA0XSA9PSAwKTsKICAgIC8vIGFuIFJDRyB0aGF0IG5ldmVyIHRha2VzIHRoZSB1cGRhdGUgc3RvcHMgYXQgdGhlIGh1YiBzdGVwIGFuZCBsZWF2ZXMgdGhlIEdNVSBSQ0cgYWxvbmUKICAgIGNsa19iYXNlKCZtKTsgbS5zdHVja191cGRhdGUgPSAxOwogICAgZ3BiX3JlYWRfZ211X2Nsb2NrcygmaW8sICZyLCAmayk7IGdwYl9nbXVfY2xvY2tzX29uKCZpbywgJnIsICZrLCAmbyk7CiAgICBDSEVDSyhvLnN0ZXAgPT0gNCAmJiBvLmZhaWxlZCA9PSAxICYmIG8uaHViX3BvbGxzID09IDUwMCAmJiBtLmNjWyhHUEJfQ0NfR01VX1JDR1IgKyA0KSAvIDRdID09IDApOwogICAgLy8gYSBQTEwxIGFscmVhZHkgcnVubmluZyBpcyBub3QgcmVjb25maWd1cmVkLCBhbmQgUExMMCBpcyBub3QgdG91Y2hlZAogICAgY2xrX2Jhc2UoJm0pOyBtLmNjW0dQQl9DQ19QTEwxIC8gNF0gPSBHUEJfUExMX09VVENUUkwgfCBHUEJfUExMX1JFU0VUX04gfCBHUEJfUExMX0xPQ0tfREVUOwogICAgbS5jY1soR1BCX0NDX1BMTDEgKyBHUEJfUExMX09QTU9ERSkgLyA0XSA9IDE7IG0uY2NbKEdQQl9DQ19QTEwxICsgMHgxMCkgLyA0XSA9IDB4NDQ0NDAwMTZ1OwogICAgZ3BiX3JlYWRfZ211X2Nsb2NrcygmaW8sICZyLCAmayk7IGdwYl9nbXVfY2xvY2tzX29uKCZpbywgJnIsICZrLCAmbyk7CiAgICBDSEVDSyhvLnN0ZXAgPT0gNyAmJiAhby5mYWlsZWQgJiYgIW0ucGxsMF93cml0ZXMgJiYgIW8ubG9ja19wb2xscyk7CiAgICAvLyBDWCBvZmYgb3Igbm8gc25hcHNob3Q6IG5vdGhpbmcgd3JpdHRlbgogICAgY2xrX2Jhc2UoJm0pOyByLmN4X2dkc2NyID0gMDsKICAgIGdwYl9yZWFkX2dtdV9jbG9ja3MoJmlvLCAmciwgJmspOyBncGJfZ211X2Nsb2Nrc19vbigmaW8sICZyLCAmaywgJm8pOwogICAgQ0hFQ0soby5mYWlsZWQgJiYgIW0ud3JpdGVzKTsKICAgIHByaW50ZigiUEFTUzogNSBHTVUgY2xvY2sgYnJpbmctdXAgY2FzZXMgKExpbnV4IFBMTC9SQ0cvYnJhbmNoIHZhbHVlcyBhbmQgb3JkZXIsIGxvY2sgYW5kIHVwZGF0ZSB0aW1lb3V0cywgcnVubmluZyBQTEwsIENYIG9mZilcbiIpOwp9CgppbnQgbWFpbih2b2lkKSB7CiAgICBjbGtfdGVzdHMoKTsKICAgIHN0cnVjdCBncGJfcmVzdWx0IHI7CiAgICAvLyBtb2RlIDA6IG5vdGhpbmcgcnVucyBhbmQgbm90aGluZyBpcyByZWFkCiAgICB7IHN0cnVjdCBtb2RlbCBtID0gYmFzZSgpOyBzdHJ1Y3QgZ3BiX2lvIGlvID0geyZtLCByZCwgd3IsIDB9OwogICAgICBncGJfcnVuKCZpbywgMCwgQUxMLCAmcik7CiAgICAgIENIRUNLKHIuZ2NjID09IEdQQl9TS0lQUEVEX01PREUgJiYgIW0ucmVhZHNbMF0gJiYgIW0ud3JpdGVzKTsgfQogICAgLy8gbW9kZSAxIHdpdGggdGhlIEFIQiBjbG9jayBvZmY6IEdDQyByZWFkLCBubyB3cml0ZSwgR1BVQ0MvU01NVS9HUFUgc2tpcHBlZCwgbm8gdmlvbGF0aW9uCiAgICB7IHN0cnVjdCBtb2RlbCBtID0gYmFzZSgpOyBzdHJ1Y3QgZ3BiX2lvIGlvID0geyZtLCByZCwgd3IsIDB9OwogICAgICBncGJfcnVuKCZpbywgMSwgQUxMLCAmcik7CiAgICAgIENIRUNLKHIuZ2NjID09IEdQQl9ET05FICYmIHIuY2MgPT0gR1BCX1NLSVBQRURfUFJFUkVRICYmIHIuc21tdSA9PSBHUEJfU0tJUFBFRF9QUkVSRVEgJiYgci5ncHUgPT0gR1BCX1NLSVBQRURfUFJFUkVRKTsKICAgICAgQ0hFQ0sobS53cml0ZXMgPT0gMCAmJiAhbS5yZWFkc1tHUEJfV0lOX0dQVUNDXSAmJiAhbS52aW9sYXRpb25zICYmIHIuY2ZnX2FoYiA9PSBHUEJfQ0JDUl9DTEtfT0ZGKTsgfQogICAgLy8gbW9kZSAyIHdpdGggdGhlIEFIQiBjbG9jayBvZmY6IHRoZSBzaW5nbGUgTGludXgtc3R5bGUgZW5hYmxlIHdyaXRlLCB0aGVuIEdQVUNDIGlzIHJlYWQ7IHJhaWxzIG9mZiBrZWVwIFNNTVUvR1BVIHNraXBwZWQKICAgIHsgc3RydWN0IG1vZGVsIG0gPSBiYXNlKCk7IHN0cnVjdCBncGJfaW8gaW8gPSB7Jm0sIHJkLCB3ciwgMH07CiAgICAgIGdwYl9ydW4oJmlvLCAyLCBBTEwsICZyKTsKICAgICAgQ0hFQ0sobS53cml0ZXMgPT0gMSAmJiByLmVuYWJsZWRfYWhiICYmIGdwYl9jZmdfYWhiX2VuYWJsZWQoci5jZmdfYWhiX2FmdGVyKSAmJiByLmNjID09IEdQQl9ET05FKTsKICAgICAgQ0hFQ0soci5zbW11ID09IEdQQl9TS0lQUEVEX1BSRVJFUSAmJiByLmdwdSA9PSBHUEJfU0tJUFBFRF9QUkVSRVEgJiYgIW0ucmVhZHNbR1BCX1dJTl9TTU1VXSAmJiAhbS52aW9sYXRpb25zKTsgfQogICAgLy8gYSByZWZ1c2VkIHdyaXRlIGlzIHJlcG9ydGVkIGFuZCBHUFVDQyBzdGF5cyB1bnJlYWQKICAgIHsgc3RydWN0IG1vZGVsIG0gPSBiYXNlKCk7IG0uZmFpbF93cml0ZSA9IDE7IHN0cnVjdCBncGJfaW8gaW8gPSB7Jm0sIHJkLCB3ciwgMH07CiAgICAgIGdwYl9ydW4oJmlvLCAyLCBBTEwsICZyKTsKICAgICAgQ0hFQ0soci5pb19lcnJvciAmJiByLmNjID09IEdQQl9TS0lQUEVEX1BSRVJFUSAmJiAhbS5yZWFkc1tHUEJfV0lOX0dQVUNDXSk7IH0KICAgIC8vIEFIQiBhbHJlYWR5IG9uLCBDWCBvbiwgU01NVSB2b3RlIGNsb2NrIG9uOiBTTU1VIGdyMCBhbmQgdGhlIHZhbGlkLVNNUiBzY2FuIHJ1bjsgR1ggb2ZmIGtlZXBzIHRoZSBHUFUgd2luZG93IHVucmVhZAogICAgeyBzdHJ1Y3QgbW9kZWwgbSA9IGJhc2UoKTsgbS5haGIgPSAxOyBtLmN4ID0gR1BCX0dEU0NfUFdSX09OOyBtLmNjc21tdSA9IDE7CiAgICAgIG0uc21yWzFdID0gMHg4MDAwMDAwMHUgfCAweDEwOyBtLnMyY3JbMV0gPSAweDAwMDIwMDAzOyBtLnNtclszXSA9IDB4ODAwMDAwMDB1IHwgMHgyMDsKICAgICAgc3RydWN0IGdwYl9pbyBpbyA9IHsmbSwgcmQsIHdyLCAwfTsKICAgICAgZ3BiX3J1bigmaW8sIDEsIEFMTCwgJnIpOwogICAgICBDSEVDSyhyLnNtbXUgPT0gR1BCX0RPTkUgJiYgci5pZDAgPT0gNCAmJiByLmlkMSA9PSAzICYmIHIuc2NyMCA9PSAweDAwZmUwNDA2KTsKICAgICAgQ0hFQ0soci5zbXJfdmFsaWQgPT0gMiAmJiByLnNtcl9maXJzdCA9PSAxICYmIHIuczJjcl9maXJzdF92YWwgPT0gMHgwMDAyMDAwMyAmJiBtLndyaXRlcyA9PSAwKTsKICAgICAgQ0hFQ0soci5ncHUgPT0gR1BCX1NLSVBQRURfUFJFUkVRICYmICFtLnJlYWRzW0dQQl9XSU5fR1BVXSAmJiAhbS52aW9sYXRpb25zKTsgfQogICAgLy8gdGhlIGludC0wMDMgaGFyZHdhcmUgdmFsdWU6IGVuYWJsZWQgd2l0aCBoYXJkd2FyZSBjbG9jayBnYXRpbmcgKDB4ODAwMDAwMDMpIHJlYWRzIENMS19PRkY9MSBidXQgbXVzdCBwcm9jZWVkLCB3aXRoIG5vIHdyaXRlCiAgICB7IHN0cnVjdCBtb2RlbCBtID0gYmFzZSgpOyBtLmFoYiA9IDB4ODAwMDAwMDN1OyBtLmN4ID0gR1BCX0dEU0NfUFdSX09OOyBzdHJ1Y3QgZ3BiX2lvIGlvID0geyZtLCByZCwgd3IsIDB9OwogICAgICBncGJfcnVuKCZpbywgMiwgQUxMLCAmcik7CiAgICAgIENIRUNLKG0ud3JpdGVzID09IDAgJiYgIXIuZW5hYmxlZF9haGIgJiYgci5jYyA9PSBHUEJfRE9ORSAmJiByLnNtbXUgPT0gR1BCX1NLSVBQRURfUFJFUkVRICYmICFtLnZpb2xhdGlvbnMpOyB9CiAgICAvLyBDWCBvbiBidXQgdGhlIFNNTVUgdm90ZSBjbG9jayBvZmY6IHRoZSBTTU1VIG11c3Qgbm90IGJlIHJlYWQKICAgIHsgc3RydWN0IG1vZGVsIG0gPSBiYXNlKCk7IG0uYWhiID0gMTsgbS5jeCA9IEdQQl9HRFNDX1BXUl9PTjsgbS5kZW55X3NtbXUgPSAxOyBzdHJ1Y3QgZ3BiX2lvIGlvID0geyZtLCByZCwgd3IsIDB9OwogICAgICBncGJfcnVuKCZpbywgMSwgQUxMLCAmcik7CiAgICAgIENIRUNLKHIuc21tdSA9PSBHUEJfU0tJUFBFRF9QUkVSRVEgJiYgIW0ucmVhZHNbR1BCX1dJTl9TTU1VXSAmJiAhbS52aW9sYXRpb25zKTsgfQogICAgLy8gZXZlcnl0aGluZyBvbjogUkJCTV9TVEFUVVMgcmVhZAogICAgeyBzdHJ1Y3QgbW9kZWwgbSA9IGJhc2UoKTsgbS5haGIgPSAxOyBtLmN4ID0gbS5neCA9IEdQQl9HRFNDX1BXUl9PTjsgbS5jY3NtbXUgPSAxOyBtLnJiYm0gPSAweDgwMDAwMDsgc3RydWN0IGdwYl9pbyBpbyA9IHsmbSwgcmQsIHdyLCAwfTsKICAgICAgZ3BiX3J1bigmaW8sIDEsIEFMTCwgJnIpOwogICAgICBDSEVDSyhyLmdwdSA9PSBHUEJfRE9ORSAmJiByLnJiYm1fc3RhdHVzID09IDB4ODAwMDAwICYmICFtLnZpb2xhdGlvbnMpOyB9CiAgICAvLyBtaXNzaW5nIHdpbmRvd3MgYXJlIHJlcG9ydGVkLCBuZXZlciByZWFkCiAgICB7IHN0cnVjdCBtb2RlbCBtID0gYmFzZSgpOyBtLmFoYiA9IDE7IG0uY3ggPSBHUEJfR0RTQ19QV1JfT047IG0uY2NzbW11ID0gMTsgc3RydWN0IGdwYl9pbyBpbyA9IHsmbSwgcmQsIHdyLCAwfTsKICAgICAgZ3BiX3J1bigmaW8sIDEsICgxdSA8PCBHUEJfV0lOX0dDQ19HUFUpIHwgKDF1IDw8IEdQQl9XSU5fR1BVQ0MpLCAmcik7CiAgICAgIENIRUNLKHIuc21tdSA9PSBHUEJfTk9NQVAgJiYgci5ncHUgPT0gR1BCX05PTUFQICYmICFtLnJlYWRzW0dQQl9XSU5fU01NVV0pOwogICAgICBncGJfcnVuKCZpbywgMSwgMCwgJnIpOwogICAgICBDSEVDSyhyLmdjYyA9PSBHUEJfTk9NQVApOyB9CiAgICAvLyBTTVIgc2NhbiBpcyBjYXBwZWQgYW5kIGFuIGltcGxhdXNpYmxlIE5VTVNNUkcgY2Fubm90IHJ1biBwYXN0IHRoZSBwYWdlCiAgICB7IHN0cnVjdCBtb2RlbCBtID0gYmFzZSgpOyBtLmFoYiA9IDE7IG0uY3ggPSBHUEJfR0RTQ19QV1JfT047IG0uY2NzbW11ID0gMTsgbS5pZDAgPSAweGZmOwogICAgICBzdHJ1Y3QgZ3BiX2lvIGlvID0geyZtLCByZCwgd3IsIDB9OwogICAgICBncGJfcnVuKCZpbywgMSwgQUxMLCAmcik7CiAgICAgIENIRUNLKG0ucmVhZHNbR1BCX1dJTl9TTU1VXSA8PSA1ICsgR1BCX1NNTVVfTUFYX1NNUiAqIDIpOyB9CiAgICAvLyBtb2RlIDM6IENYIG9mZiAtPiB0aGUgZ2RzYyBzZXF1ZW5jZSBydW5zLCB0aGUgU01NVSBjbG9jayBpcyBlbmFibGVkLCB0aGVuIHRoZSBTTU1VIGdsb2JhbCBzcGFjZSBpcyByZWFkIChuZXZlciB3cml0dGVuKQogICAgeyBzdHJ1Y3QgbW9kZWwgbSA9IGJhc2UoKTsgbS5haGIgPSAweDgwMDAwMDAzdTsgbS5jeCA9IDB4MDAyMmY4MDF1OyBtLmd4ID0gMHgwMDIyZjgwMXU7IG0uY2NzbW11ID0gR1BCX0NCQ1JfQ0xLX09GRjsKICAgICAgc3RydWN0IGdwYl9pbyBpbyA9IHsmbSwgcmQsIHdyLCAwfTsKICAgICAgZ3BiX3J1bigmaW8sIDMsIEFMTCwgJnIpOwogICAgICBDSEVDSyhyLnBvd2VyZWRfY3ggJiYgci5wb3dlcmVkX2Nsb2NrcyAmJiBncGJfZ2RzY19vbihyLmN4X2dkc2NyKSAmJiByLmN4X2JlZm9yZSA9PSAweDAwMjJmODAxdSAmJiBtLmNjX3dyaXRlcyA+PSA1KTsKICAgICAgQ0hFQ0soIShtLmN4ICYgMSkgJiYgKG0uY3ggJiBHUEJfR0RTQ19SRVRBSU5fTUVNKSAmJiAobS5jeCAmIEdQQl9HRFNDX1JFVEFJTl9GRikpOwogICAgICBDSEVDSyhyLnNtbXUgPT0gR1BCX0RPTkUgJiYgci5ncHUgPT0gR1BCX1NLSVBQRURfUFJFUkVRICYmICFtLnZpb2xhdGlvbnMgJiYgbS53cml0ZXMgPT0gMCk7IH0KICAgIC8vIG1vZGUgMiBtdXN0IG5ldmVyIHdyaXRlIEdQVUNDIGV2ZW4gd2l0aCBDWCBvZmYKICAgIHsgc3RydWN0IG1vZGVsIG0gPSBiYXNlKCk7IG0uYWhiID0gMHg4MDAwMDAwM3U7IG0uY3ggPSAweDAwMjJmODAxdTsgc3RydWN0IGdwYl9pbyBpbyA9IHsmbSwgcmQsIHdyLCAwfTsKICAgICAgZ3BiX3J1bigmaW8sIDIsIEFMTCwgJnIpOwogICAgICBDSEVDSyghbS5jY193cml0ZXMgJiYgIXIucG93ZXJlZF9jeCAmJiByLnNtbXUgPT0gR1BCX1NLSVBQRURfUFJFUkVRKTsgfQogICAgLy8gbW9kZSAzIHdpdGggYSBDWCBkb21haW4gdGhhdCBuZXZlciByZXBvcnRzIHBvd2VyLW9uOiBubyBjbG9jayB3cml0ZSwgU01NVSBub3QgcmVhZCwgYm91bmRlZCBwb2xsaW5nCiAgICB7IHN0cnVjdCBtb2RlbCBtID0gYmFzZSgpOyBtLmFoYiA9IDB4ODAwMDAwMDN1OyBtLmN4ID0gMHgwMDIyZjgwMXU7IG0uc3R1Y2tfY3ggPSAxOyBzdHJ1Y3QgZ3BiX2lvIGlvID0geyZtLCByZCwgd3IsIDB9OwogICAgICBncGJfcnVuKCZpbywgMywgQUxMLCAmcik7CiAgICAgIENIRUNLKCFyLnBvd2VyZWRfY3ggJiYgIXIucG93ZXJlZF9jbG9ja3MgJiYgci5zbW11ID09IEdQQl9TS0lQUEVEX1BSRVJFUSAmJiBtLmNjX3dyaXRlcyA9PSAxICYmICFtLnJlYWRzW0dQQl9XSU5fU01NVV0pOyB9CiAgICAvLyBtb2RlIDMgd2l0aCBDWCBhbHJlYWR5IG9uIG1ha2VzIG5vIHdyaXRlCiAgICB7IHN0cnVjdCBtb2RlbCBtID0gYmFzZSgpOyBtLmFoYiA9IDB4ODAwMDAwMDN1OyBtLmN4ID0gR1BCX0dEU0NfUFdSX09OOyBtLmNjc21tdSA9IDE7IHN0cnVjdCBncGJfaW8gaW8gPSB7Jm0sIHJkLCB3ciwgMH07CiAgICAgIGdwYl9ydW4oJmlvLCAzLCBBTEwsICZyKTsKICAgICAgQ0hFQ0soIW0uY2Nfd3JpdGVzICYmIHIuc21tdSA9PSBHUEJfRE9ORSk7IH0KICAgIC8vIG1vZGUgNSBjbG9jayBzbmFwc2hvdDogcmVhZHMgb25seSwgbmV2ZXIgd2l0aCBHUFVDQyB1bnJlYWRhYmxlOyB0aGUgR01VIGJsb2NrcyBzdGF5IHVucmVhZCB3aGlsZSB0aGUgR01VIGNsb2NrIGlzIG9mZgogICAgeyBzdHJ1Y3QgbW9kZWwgbSA9IGJhc2UoKTsgc3RydWN0IGdwYl9pbyBpbyA9IHsmbSwgcmQsIHdyLCAwfTsgc3RydWN0IGdwYl9nbXVfY2xvY2tzIGs7CiAgICAgIGdwYl9ydW4oJmlvLCAxLCBBTEwsICZyKTsKICAgICAgdW5zaWduZWQgYmVmb3JlID0gbS5yZWFkc1tHUEJfV0lOX0dQVUNDXTsKICAgICAgZ3BiX3JlYWRfZ211X2Nsb2NrcygmaW8sICZyLCAmayk7CiAgICAgIENIRUNLKCFrLmRvbmUgJiYgbS5yZWFkc1tHUEJfV0lOX0dQVUNDXSA9PSBiZWZvcmUgJiYgIWdwYl9nbXVfcmVnc19yZWFkYWJsZSgmciwgJmspKTsgfQogICAgeyBzdHJ1Y3QgbW9kZWwgbSA9IGJhc2UoKTsgbS5haGIgPSAweDgwMDAwMDAzdTsgbS5jeCA9IDB4MDAyMmY4MDF1OyBtLmNjZ211ID0gR1BCX0NCQ1JfQ0xLX09GRjsgbS52b3RlID0gMXUgPDwgMTU7CiAgICAgIHN0cnVjdCBncGJfaW8gaW8gPSB7Jm0sIHJkLCB3ciwgMH07IHN0cnVjdCBncGJfZ211X2Nsb2NrcyBrOwogICAgICBncGJfcnVuKCZpbywgMywgQUxMLCAmcik7CiAgICAgIHVuc2lnbmVkIHdyaXRlcyA9IG0uY2Nfd3JpdGVzICsgbS53cml0ZXMsIGJlZm9yZSA9IG0ucmVhZHNbR1BCX1dJTl9HUFVDQ107CiAgICAgIGdwYl9yZWFkX2dtdV9jbG9ja3MoJmlvLCAmciwgJmspOwogICAgICBDSEVDSyhrLmRvbmUgJiYgbS5jY193cml0ZXMgKyBtLndyaXRlcyA9PSB3cml0ZXMgJiYgbS5yZWFkc1tHUEJfV0lOX0dQVUNDXSA9PSBiZWZvcmUgKyAxMiAmJiAhbS52aW9sYXRpb25zKTsKICAgICAgQ0hFQ0soay5jeF9nbXUgPT0gR1BCX0NCQ1JfQ0xLX09GRiAmJiBncGJfYnJhbmNoX2RpZ2l0KGsuY3hfZ211KSA9PSAyICYmIGsuYXhpID09IDB4ZGVhZDAwMDF1ICYmIGsuZ3BsbDBfdm90ZSA9PSAxdSA8PCAxNSk7CiAgICAgIENIRUNLKCFncGJfZ211X3JlZ3NfcmVhZGFibGUoJnIsICZrKSk7CiAgICAgIGsuY3hfZ211ID0gMTsgci5jY19haGIgPSAxOwogICAgICBDSEVDSyhncGJfZ211X3JlZ3NfcmVhZGFibGUoJnIsICZrKSAmJiBncGJfYnJhbmNoX2RpZ2l0KDEpID09IDEgJiYgZ3BiX2JyYW5jaF9kaWdpdCgweDgwMDAwMDAxdSkgPT0gMyk7IH0KICAgIHByaW50ZigiUEFTUzogMTYgZ2F0ZWQtc2VxdWVuY2UgY2FzZXMgb3ZlciBhIHNvZnR3YXJlIHJlZ2lzdGVyIHBlZXIgKG1vZGUgZ2F0aW5nLCBzaW5nbGUgTGludXgtc3R5bGUgQUhCIGVuYWJsZSwgcHJlcmVxdWlzaXRlIHNraXBzLCB3aW5kb3cgYWJzZW5jZSwgU01SIHNjYW4gY2FwKVxuIik7CiAgICByZXR1cm4gMDsKfQo=
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Host tests for the gated GPU power observation sequence (software register peer, not hardware).
+#include "GpuPowerBoard.h"
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+
+struct model {
+    uint32_t ahb, memnoc, dvm, vote, cx, gx, ccahb, ccsmmu, ccgmu, scr0, id0, id1, id2, gfsr, rbbm;
+    uint32_t hwctrl;
+    unsigned stuck_cx;   // 1: the CX domain never reports power-on
+    unsigned cc_writes;
+    uint32_t smr[8], s2cr[8];
+    unsigned reads[5], writes, bad_window_reads;
+    int deny_smmu;       // models the bus hanging: reading the SMMU when it must not be read marks a violation
+    int violations;
+    int fail_write;
+};
+static int rd(void *c, unsigned w, uint32_t o, uint32_t *out) {
+    struct model *m = c;
+    if (w > 4) return -1;
+    m->reads[w]++;
+    uint32_t v = 0;
+    switch (w) {
+    case GPB_WIN_GCC_GPU: v = o == 0x004 ? m->ahb : o == 0x010 ? m->memnoc : o == 0x018 ? m->dvm : 0xdead0001; break;
+    case GPB_WIN_GCC_VOTE: v = m->vote; break;
+    case GPB_WIN_GPUCC:
+        if (!(m->ahb & GPB_CBCR_ENABLE)) m->violations++;       // GPUCC read with the AHB branch not enabled
+        v = o == 0x953c ? m->hwctrl : o == 0x9108 ? m->cx : o == 0x905c ? m->gx : o == 0x911c ? m->ccahb : o == 0x7000 ? m->ccsmmu : o == 0x913c ? m->ccgmu : 0xdead0002; break;
+    case GPB_WIN_SMMU:
+        if (m->deny_smmu) m->violations++;
+        v = o == 0 ? m->scr0 : o == 0x20 ? m->id0 : o == 0x24 ? m->id1 : o == 0x28 ? m->id2 : o == 0x48 ? m->gfsr :
+            (o >= 0x800 && o < 0x820) ? m->smr[(o - 0x800) / 4] : (o >= 0xc00 && o < 0xc20) ? m->s2cr[(o - 0xc00) / 4] : 0xdead0003; break;
+    case GPB_WIN_GPU:
+        if (!(m->cx & GPB_GDSC_PWR_ON) || !(m->gx & GPB_GDSC_PWR_ON)) m->violations++;
+        v = o == GPB_RBBM_STATUS_BYTES ? m->rbbm : 0xdead0004; break;
+    }
+    *out = v;
+    return 0;
+}
+static int wr(void *c, unsigned w, uint32_t o, uint32_t v) {
+    struct model *m = c;
+    if (m->fail_write) return -1;
+    if (w == GPB_WIN_GPUCC) {
+        m->cc_writes++;
+        if (o == 0x9108) {
+            m->cx = v;
+            if (!(v & 1) && !m->stuck_cx) {m->hwctrl = 0x80000000u; m->cx |= 0x80000000u;}
+        } else if (o == 0x911c) m->ccahb = v;
+        else if (o == 0x7000) m->ccsmmu = v & ~GPB_CBCR_CLK_OFF;
+        else {m->violations++; return -1;}
+        return 0;
+    }
+    if (w != GPB_WIN_GCC_GPU || o != GPB_GCC_GPU_CFG_AHB) {m->violations++; return -1;}
+    m->writes++;
+    m->ahb = v & ~GPB_CBCR_CLK_OFF;                  // the branch starts once enabled
+    return 0;
+}
+#define CHECK(c) do { if (!(c)) {fprintf(stderr, "FAIL line %d: %s\n", __LINE__, #c); exit(1);} } while (0)
+#define ALL ((1u << 5) - 1)
+
+static struct model base(void) {
+    struct model m; memset(&m, 0, sizeof m);
+    m.ahb = GPB_CBCR_CLK_OFF; m.memnoc = GPB_CBCR_CLK_OFF; m.dvm = GPB_CBCR_CLK_OFF; m.ccsmmu = GPB_CBCR_CLK_OFF;
+    m.id0 = 0x00000004; m.id1 = 0x00000003; m.id2 = 0x0000002e; m.scr0 = 0x00fe0406;
+    return m;
+}
+
+// Mode 6 peer: sparse GPUCC/GCC registers with the PLL lock, RCG root/update and branch CLK_OFF behaviour of the Linux drivers.
+struct clk_model {
+    uint32_t cc[0xa000 / 4], gcc[0x1000 / 4], vote;
+    int no_lock, stuck_update, rcg_to_pll1_before_lock, writes;
+    uint32_t pll0_writes;
+};
+static int crd(void *c, unsigned w, uint32_t o, uint32_t *out) {
+    struct clk_model *m = c;
+    *out = w == GPB_WIN_GPUCC ? m->cc[o / 4] : w == GPB_WIN_GCC_GPU ? m->gcc[o / 4] : w == GPB_WIN_GCC_VOTE ? m->vote : 0;
+    return 0;
+}
+static int cwr(void *c, unsigned w, uint32_t o, uint32_t v) {
+    struct clk_model *m = c;
+    m->writes++;
+    if (w == GPB_WIN_GCC_VOTE) {m->vote = v; return 0;}
+    if (w == GPB_WIN_GCC_GPU) {m->gcc[o / 4] = v & ~GPB_CBCR_CLK_OFF; return 0;}
+    if (o < 0x1000) m->pll0_writes++;
+    if (o == GPB_CC_PLL1 + GPB_PLL_OPMODE && v == GPB_PLL_RUN && (m->cc[(GPB_CC_PLL1) / 4] & GPB_PLL_RESET_N) && !m->no_lock)
+        m->cc[GPB_CC_PLL1 / 4] |= GPB_PLL_LOCK_DET;
+    if (o == GPB_CC_GMU_RCGR + 4 && ((v >> 8) & 7) == 3 && !(m->cc[(GPB_CC_PLL1 + GPB_PLL_MODE) / 4] & GPB_PLL_OUTCTRL))
+        m->rcg_to_pll1_before_lock = 1;
+    if (o == GPB_CC_GMU_RCGR || o == GPB_CC_HUB_RCGR) {
+        if (v & GPB_RCG_ROOT_EN) v &= ~GPB_RCG_ROOT_OFF;
+        if ((v & GPB_RCG_UPDATE) && !m->stuck_update) v &= ~GPB_RCG_UPDATE;
+    } else if (o == GPB_CC_PLL1 + GPB_PLL_MODE) v |= m->cc[o / 4] & GPB_PLL_LOCK_DET;
+    else if (o >= 0x9000 && (v & GPB_CBCR_ENABLE)) v &= ~GPB_CBCR_CLK_OFF;
+    m->cc[o / 4] = v;
+    return 0;
+}
+static void clk_base(struct clk_model *m) {
+    memset(m, 0, sizeof *m);
+    m->cc[GPB_CC_PLL1 / 4] = 0x100;                 // int-011: MODE 0x100, OPMODE 0, L 0
+    m->cc[GPB_CC_GMU_RCGR / 4] = 0; m->cc[GPB_CC_HUB_RCGR / 4] = 0;   // root on, XO
+    m->cc[GPB_CC_CX_GMU_CLK / 4] = 1; m->cc[GPB_CC_CXO_CLK / 4] = 1; m->cc[GPB_CC_HUB_CX_INT_CLK / 4] = 1;
+    m->cc[GPB_CC_DEMET_CLK / 4] = 1; m->cc[GPB_CC_AHB_CLK / 4] = 1; m->gcc[GPB_GCC_DDRSS_GPU_AXI / 4] = 1;
+    m->gcc[GPB_GCC_GPU_MEMNOC_GFX / 4] = 0x80000001u;
+}
+static void clk_tests(void) {
+    struct gpb_result r; memset(&r, 0, sizeof r); r.cc = GPB_DONE; r.cfg_ahb_after = 1; r.cx_gdscr = GPB_GDSC_PWR_ON;
+    struct gpb_gmu_clocks k; struct gpb_gmu_clock_on o; struct clk_model m;
+    // the int-011 state: full sequence, Linux values, PLL1 locked and outputs on before the GMU RCG selects it
+    clk_base(&m); struct gpb_io io = {&m, crd, cwr, 0};
+    gpb_read_gmu_clocks(&io, &r, &k);
+    gpb_gmu_clocks_on(&io, &r, &k, &o);
+    CHECK(o.step == 7 && !o.failed && !m.rcg_to_pll1_before_lock && o.lock_polls >= 1);
+    CHECK((m.vote & GPB_GPLL0_VOTES) == GPB_GPLL0_VOTES);
+    CHECK(m.cc[(GPB_CC_PLL1 + 0x10) / 4] == 0x44440016u && m.cc[(GPB_CC_PLL1 + 0x14) / 4] == 0xeaaa);
+    CHECK(m.cc[(GPB_CC_PLL1 + 0x20) / 4] == 0x20485699u && m.cc[(GPB_CC_PLL1 + 0x38) / 4] == 0x34);
+    CHECK(m.cc[(GPB_CC_PLL0 + 0x10) / 4] == 0x4444001eu && !(m.cc[GPB_CC_PLL0 / 4] & GPB_PLL_OUTCTRL) && m.cc[1] == 0);
+    CHECK((m.cc[GPB_CC_PLL1 / 4] & (GPB_PLL_OUTCTRL | GPB_PLL_RESET_N)) == (GPB_PLL_OUTCTRL | GPB_PLL_RESET_N));
+    CHECK((m.cc[(GPB_CC_PLL1 + GPB_PLL_USER_CTL) / 4] & 7) == 7 && m.cc[(GPB_CC_PLL1 + GPB_PLL_OPMODE) / 4] == 1);
+    CHECK((o.hub_cfg & 0x7ff) == 0x505 && (o.gmu_cfg & 0x7ff) == 0x303);
+    CHECK(!(m.cc[GPB_CC_GMU_RCGR / 4] & (GPB_RCG_ROOT_EN | GPB_RCG_UPDATE)) && (m.cc[GPB_CC_CXO_AON_CLK / 4] & 1));
+    // no lock: stops at step 3, no RCG touched, GMU RCG still on XO
+    clk_base(&m); m.no_lock = 1;
+    gpb_read_gmu_clocks(&io, &r, &k); gpb_gmu_clocks_on(&io, &r, &k, &o);
+    CHECK(o.step == 3 && o.failed == 1 && o.lock_polls == 1500 && m.cc[(GPB_CC_GMU_RCGR + 4) / 4] == 0);
+    // an RCG that never takes the update stops at the hub step and leaves the GMU RCG alone
+    clk_base(&m); m.stuck_update = 1;
+    gpb_read_gmu_clocks(&io, &r, &k); gpb_gmu_clocks_on(&io, &r, &k, &o);
+    CHECK(o.step == 4 && o.failed == 1 && o.hub_polls == 500 && m.cc[(GPB_CC_GMU_RCGR + 4) / 4] == 0);
+    // a PLL1 already running is not reconfigured, and PLL0 is not touched
+    clk_base(&m); m.cc[GPB_CC_PLL1 / 4] = GPB_PLL_OUTCTRL | GPB_PLL_RESET_N | GPB_PLL_LOCK_DET;
+    m.cc[(GPB_CC_PLL1 + GPB_PLL_OPMODE) / 4] = 1; m.cc[(GPB_CC_PLL1 + 0x10) / 4] = 0x44440016u;
+    gpb_read_gmu_clocks(&io, &r, &k); gpb_gmu_clocks_on(&io, &r, &k, &o);
+    CHECK(o.step == 7 && !o.failed && !m.pll0_writes && !o.lock_polls);
+    // CX off or no snapshot: nothing written
+    clk_base(&m); r.cx_gdscr = 0;
+    gpb_read_gmu_clocks(&io, &r, &k); gpb_gmu_clocks_on(&io, &r, &k, &o);
+    CHECK(o.failed && !m.writes);
+    printf("PASS: 5 GMU clock bring-up cases (Linux PLL/RCG/branch values and order, lock and update timeouts, running PLL, CX off)\n");
+}
+
+int main(void) {
+    clk_tests();
+    struct gpb_result r;
+    // mode 0: nothing runs and nothing is read
+    { struct model m = base(); struct gpb_io io = {&m, rd, wr, 0};
+      gpb_run(&io, 0, ALL, &r);
+      CHECK(r.gcc == GPB_SKIPPED_MODE && !m.reads[0] && !m.writes); }
+    // mode 1 with the AHB clock off: GCC read, no write, GPUCC/SMMU/GPU skipped, no violation
+    { struct model m = base(); struct gpb_io io = {&m, rd, wr, 0};
+      gpb_run(&io, 1, ALL, &r);
+      CHECK(r.gcc == GPB_DONE && r.cc == GPB_SKIPPED_PREREQ && r.smmu == GPB_SKIPPED_PREREQ && r.gpu == GPB_SKIPPED_PREREQ);
+      CHECK(m.writes == 0 && !m.reads[GPB_WIN_GPUCC] && !m.violations && r.cfg_ahb == GPB_CBCR_CLK_OFF); }
+    // mode 2 with the AHB clock off: the single Linux-style enable write, then GPUCC is read; rails off keep SMMU/GPU skipped
+    { struct model m = base(); struct gpb_io io = {&m, rd, wr, 0};
+      gpb_run(&io, 2, ALL, &r);
+      CHECK(m.writes == 1 && r.enabled_ahb && gpb_cfg_ahb_enabled(r.cfg_ahb_after) && r.cc == GPB_DONE);
+      CHECK(r.smmu == GPB_SKIPPED_PREREQ && r.gpu == GPB_SKIPPED_PREREQ && !m.reads[GPB_WIN_SMMU] && !m.violations); }
+    // a refused write is reported and GPUCC stays unread
+    { struct model m = base(); m.fail_write = 1; struct gpb_io io = {&m, rd, wr, 0};
+      gpb_run(&io, 2, ALL, &r);
+      CHECK(r.io_error && r.cc == GPB_SKIPPED_PREREQ && !m.reads[GPB_WIN_GPUCC]); }
+    // AHB already on, CX on, SMMU vote clock on: SMMU gr0 and the valid-SMR scan run; GX off keeps the GPU window unread
+    { struct model m = base(); m.ahb = 1; m.cx = GPB_GDSC_PWR_ON; m.ccsmmu = 1;
+      m.smr[1] = 0x80000000u | 0x10; m.s2cr[1] = 0x00020003; m.smr[3] = 0x80000000u | 0x20;
+      struct gpb_io io = {&m, rd, wr, 0};
+      gpb_run(&io, 1, ALL, &r);
+      CHECK(r.smmu == GPB_DONE && r.id0 == 4 && r.id1 == 3 && r.scr0 == 0x00fe0406);
+      CHECK(r.smr_valid == 2 && r.smr_first == 1 && r.s2cr_first_val == 0x00020003 && m.writes == 0);
+      CHECK(r.gpu == GPB_SKIPPED_PREREQ && !m.reads[GPB_WIN_GPU] && !m.violations); }
+    // the int-003 hardware value: enabled with hardware clock gating (0x80000003) reads CLK_OFF=1 but must proceed, with no write
+    { struct model m = base(); m.ahb = 0x80000003u; m.cx = GPB_GDSC_PWR_ON; struct gpb_io io = {&m, rd, wr, 0};
+      gpb_run(&io, 2, ALL, &r);
+      CHECK(m.writes == 0 && !r.enabled_ahb && r.cc == GPB_DONE && r.smmu == GPB_SKIPPED_PREREQ && !m.violations); }
+    // CX on but the SMMU vote clock off: the SMMU must not be read
+    { struct model m = base(); m.ahb = 1; m.cx = GPB_GDSC_PWR_ON; m.deny_smmu = 1; struct gpb_io io = {&m, rd, wr, 0};
+      gpb_run(&io, 1, ALL, &r);
+      CHECK(r.smmu == GPB_SKIPPED_PREREQ && !m.reads[GPB_WIN_SMMU] && !m.violations); }
+    // everything on: RBBM_STATUS read
+    { struct model m = base(); m.ahb = 1; m.cx = m.gx = GPB_GDSC_PWR_ON; m.ccsmmu = 1; m.rbbm = 0x800000; struct gpb_io io = {&m, rd, wr, 0};
+      gpb_run(&io, 1, ALL, &r);
+      CHECK(r.gpu == GPB_DONE && r.rbbm_status == 0x800000 && !m.violations); }
+    // missing windows are reported, never read
+    { struct model m = base(); m.ahb = 1; m.cx = GPB_GDSC_PWR_ON; m.ccsmmu = 1; struct gpb_io io = {&m, rd, wr, 0};
+      gpb_run(&io, 1, (1u << GPB_WIN_GCC_GPU) | (1u << GPB_WIN_GPUCC), &r);
+      CHECK(r.smmu == GPB_NOMAP && r.gpu == GPB_NOMAP && !m.reads[GPB_WIN_SMMU]);
+      gpb_run(&io, 1, 0, &r);
+      CHECK(r.gcc == GPB_NOMAP); }
+    // SMR scan is capped and an implausible NUMSMRG cannot run past the page
+    { struct model m = base(); m.ahb = 1; m.cx = GPB_GDSC_PWR_ON; m.ccsmmu = 1; m.id0 = 0xff;
+      struct gpb_io io = {&m, rd, wr, 0};
+      gpb_run(&io, 1, ALL, &r);
+      CHECK(m.reads[GPB_WIN_SMMU] <= 5 + GPB_SMMU_MAX_SMR * 2); }
+    // mode 3: CX off -> the gdsc sequence runs, the SMMU clock is enabled, then the SMMU global space is read (never written)
+    { struct model m = base(); m.ahb = 0x80000003u; m.cx = 0x0022f801u; m.gx = 0x0022f801u; m.ccsmmu = GPB_CBCR_CLK_OFF;
+      struct gpb_io io = {&m, rd, wr, 0};
+      gpb_run(&io, 3, ALL, &r);
+      CHECK(r.powered_cx && r.powered_clocks && gpb_gdsc_on(r.cx_gdscr) && r.cx_before == 0x0022f801u && m.cc_writes >= 5);
+      CHECK(!(m.cx & 1) && (m.cx & GPB_GDSC_RETAIN_MEM) && (m.cx & GPB_GDSC_RETAIN_FF));
+      CHECK(r.smmu == GPB_DONE && r.gpu == GPB_SKIPPED_PREREQ && !m.violations && m.writes == 0); }
+    // mode 2 must never write GPUCC even with CX off
+    { struct model m = base(); m.ahb = 0x80000003u; m.cx = 0x0022f801u; struct gpb_io io = {&m, rd, wr, 0};
+      gpb_run(&io, 2, ALL, &r);
+      CHECK(!m.cc_writes && !r.powered_cx && r.smmu == GPB_SKIPPED_PREREQ); }
+    // mode 3 with a CX domain that never reports power-on: no clock write, SMMU not read, bounded polling
+    { struct model m = base(); m.ahb = 0x80000003u; m.cx = 0x0022f801u; m.stuck_cx = 1; struct gpb_io io = {&m, rd, wr, 0};
+      gpb_run(&io, 3, ALL, &r);
+      CHECK(!r.powered_cx && !r.powered_clocks && r.smmu == GPB_SKIPPED_PREREQ && m.cc_writes == 1 && !m.reads[GPB_WIN_SMMU]); }
+    // mode 3 with CX already on makes no write
+    { struct model m = base(); m.ahb = 0x80000003u; m.cx = GPB_GDSC_PWR_ON; m.ccsmmu = 1; struct gpb_io io = {&m, rd, wr, 0};
+      gpb_run(&io, 3, ALL, &r);
+      CHECK(!m.cc_writes && r.smmu == GPB_DONE); }
+    // mode 5 clock snapshot: reads only, never with GPUCC unreadable; the GMU blocks stay unread while the GMU clock is off
+    { struct model m = base(); struct gpb_io io = {&m, rd, wr, 0}; struct gpb_gmu_clocks k;
+      gpb_run(&io, 1, ALL, &r);
+      unsigned before = m.reads[GPB_WIN_GPUCC];
+      gpb_read_gmu_clocks(&io, &r, &k);
+      CHECK(!k.done && m.reads[GPB_WIN_GPUCC] == before && !gpb_gmu_regs_readable(&r, &k)); }
+    { struct model m = base(); m.ahb = 0x80000003u; m.cx = 0x0022f801u; m.ccgmu = GPB_CBCR_CLK_OFF; m.vote = 1u << 15;
+      struct gpb_io io = {&m, rd, wr, 0}; struct gpb_gmu_clocks k;
+      gpb_run(&io, 3, ALL, &r);
+      unsigned writes = m.cc_writes + m.writes, before = m.reads[GPB_WIN_GPUCC];
+      gpb_read_gmu_clocks(&io, &r, &k);
+      CHECK(k.done && m.cc_writes + m.writes == writes && m.reads[GPB_WIN_GPUCC] == before + 12 && !m.violations);
+      CHECK(k.cx_gmu == GPB_CBCR_CLK_OFF && gpb_branch_digit(k.cx_gmu) == 2 && k.axi == 0xdead0001u && k.gpll0_vote == 1u << 15);
+      CHECK(!gpb_gmu_regs_readable(&r, &k));
+      k.cx_gmu = 1; r.cc_ahb = 1;
+      CHECK(gpb_gmu_regs_readable(&r, &k) && gpb_branch_digit(1) == 1 && gpb_branch_digit(0x80000001u) == 3); }
+    printf("PASS: 16 gated-sequence cases over a software register peer (mode gating, single Linux-style AHB enable, prerequisite skips, window absence, SMR scan cap)\n");
+    return 0;
+}

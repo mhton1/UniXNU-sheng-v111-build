@@ -1,1 +1,94 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJHZW5lcmF0ZSBpZ25vcmVkIG9yaWdpbmFsLXNvdXJjZSBjb21tYW5kLWRiIGxvb2t1cC9maXh0dXJlIG9yYWNsZSwgbm8gSS9PLiIiIgppbXBvcnQgaGFzaGxpYixqc29uCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aApST09UPVBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdCmRlZiBwcmVwYXJlKCk6CiBwaW5zPWpzb24ubG9hZHMoKFJPT1QvJ3NjcmlwdHMvZGF0YS9hZHJlbm8taW5wdXRzLmpzb24nKS5yZWFkX3RleHQoKSk7Y2FjaGU9Uk9PVC8nLmNhY2hlL2FkcmVuby1zb3VyY2UnCiBuYW1lcz1bJ2RyaXZlcnMvc29jL3Fjb20vY21kLWRiLmMnLCdpbmNsdWRlL3NvYy9xY29tL2NtZC1kYi5oJ10KIGZvciBuIGluIG5hbWVzOgogIGlmIGhhc2hsaWIuc2hhMjU2KChjYWNoZS9uKS5yZWFkX2J5dGVzKCkpLmhleGRpZ2VzdCgpIT1waW5zWydsaW51eCddWydmaWxlcyddW25dWydzaGEyNTYnXTpyYWlzZSBTeXN0ZW1FeGl0KCdQaW5uZWQgY29tbWFuZC1kYiBzb3VyY2UgbWlzbWF0Y2gnKQogcz0oY2FjaGUvbmFtZXNbMF0pLnJlYWRfdGV4dCgpCiBkZWYgZnVuY3Rpb24oc2lnbmF0dXJlKToKICBzdGFydD1zLmluZGV4KHNpZ25hdHVyZSk7YXQ9cy5pbmRleCgneycsc3RhcnQpKzE7ZGVwdGg9MQogIHdoaWxlIGRlcHRoOgogICBpZiBzW2F0XT09J3snOmRlcHRoKz0xCiAgIGVsaWYgc1thdF09PSd9JzpkZXB0aC09MQogICBhdCs9MQogIHJldHVybiBzW3N0YXJ0OmF0XQogdHlwZXM9JycKIGZvciBuYW1lIGluIFsnZW50cnlfaGVhZGVyJywncnNjX2hkcicsJ2NtZF9kYl9oZWFkZXInXToKICBzdGFydD1zLmluZGV4KCdzdHJ1Y3QgJytuYW1lKycgeycpO3R5cGVzKz1zW3N0YXJ0OnMuaW5kZXgoJ1xufTsnLHN0YXJ0KSszXSsnXG4nCiBwcmVsdWRlPScnJyNpbmNsdWRlIDxzdGRpbnQuaD4KI2luY2x1ZGUgPHN0ZGRlZi5oPgojaW5jbHVkZSA8c3RkYm9vbC5oPgojaW5jbHVkZSA8c3RyaW5nLmg+CiNpbmNsdWRlICJTaGVuZ0dtdUNvbW1hbmREYlNvdXJjZS5oIgp0eXBlZGVmIHVpbnQ4X3QgdTg7dHlwZWRlZiB1aW50MTZfdCB1MTY7dHlwZWRlZiB1aW50MTZfdCBfX2xlMTY7dHlwZWRlZiB1aW50MzJfdCBfX2xlMzI7dHlwZWRlZiB1aW50MzJfdCB1MzI7CiNkZWZpbmUgTlVNX1BSSU9SSVRZIDIKI2RlZmluZSBNQVhfU0xWX0lEIDgKI2RlZmluZSBBUlJBWV9TSVpFKGEpIChzaXplb2YoYSkvc2l6ZW9mKChhKVswXSkpCiNkZWZpbmUgbGUxNl90b19jcHUoeCkgKHgpCiNkZWZpbmUgbGUzMl90b19jcHUoeCkgKHgpCiNkZWZpbmUgX19ub25zdHJpbmcKI2RlZmluZSBFUFJPQkVfREVGRVIgNTE3CiNkZWZpbmUgRUlOVkFMIDIyCiNkZWZpbmUgRU5PREVWIDE5CiNkZWZpbmUgRVJSX1BUUihlKSAoKHZvaWQgKikoaW50cHRyX3QpKGUpKQojZGVmaW5lIHN0cnRvbWVtX3BhZChkc3Qsc3JjLHBhZCkgZG8ge21lbXNldChkc3QscGFkLHNpemVvZihkc3QpKTtzaXplX3Qgbj1zdHJsZW4oc3JjKTttZW1jcHkoZHN0LHNyYyxuPHNpemVvZihkc3QpP246c2l6ZW9mKGRzdCkpO313aGlsZSgwKQonJycrdHlwZXMrJycnCl9TdGF0aWNfYXNzZXJ0KHNpemVvZihzdHJ1Y3QgZW50cnlfaGVhZGVyKT09MjQsImVudHJ5IGxheW91dCIpOwpfU3RhdGljX2Fzc2VydChzaXplb2Yoc3RydWN0IHJzY19oZHIpPT0xNiwicmVzb3VyY2UgbGF5b3V0Iik7Cl9TdGF0aWNfYXNzZXJ0KHNpemVvZihzdHJ1Y3QgY21kX2RiX2hlYWRlcik9PTE0NCwiZGF0YWJhc2UgbGF5b3V0Iik7CnN0YXRpYyBjb25zdCB1OCBDTURfREJfTUFHSUNbXT17MHhkYiwweDMwLDB4MDMsMHgwY307CnN0YXRpYyBzdHJ1Y3QgY21kX2RiX2hlYWRlciAqY21kX2RiX2hlYWRlcjsKJycnCiBvcmlnaW5hbD0nXG4nLmpvaW4oZnVuY3Rpb24oc2lnKSBmb3Igc2lnIGluIFsnc3RhdGljIGJvb2wgY21kX2RiX21hZ2ljX21hdGNoZXMoJywKICAnc3RhdGljIGlubGluZSBjb25zdCB2b2lkICpyc2NfdG9fZW50cnlfaGVhZGVyKCcsICdzdGF0aWMgaW5saW5lIHZvaWQgKlxucnNjX29mZnNldCgnLAogICdpbnQgY21kX2RiX3JlYWR5KCcsICdzdGF0aWMgaW50IGNtZF9kYl9nZXRfaGVhZGVyKCcsICd1MzIgY21kX2RiX3JlYWRfYWRkcignLCAnY29uc3Qgdm9pZCAqY21kX2RiX3JlYWRfYXV4X2RhdGEoJ10pCiB3cmFwcGVyPScnJwp2b2lkIHNvdXJjZV9kYl9maXh0dXJlKHU4ICpidWZmZXIsdW5zaWduZWQgZ214YykgewogbWVtc2V0KGJ1ZmZlciwwLFNIRU5HX0dNVV9DT01NQU5EX0RCX0JZVEVTKTtjbWRfZGJfaGVhZGVyPSh2b2lkICopYnVmZmVyOwogY21kX2RiX2hlYWRlci0+dmVyc2lvbj0weDEyMzQ7bWVtY3B5KGNtZF9kYl9oZWFkZXItPm1hZ2ljLENNRF9EQl9NQUdJQyw0KTsKIGNtZF9kYl9oZWFkZXItPmhlYWRlclswXT0oc3RydWN0IHJzY19oZHIpezMsMCwxMDI0LCh1aW50MTZfdCkoZ214Yz80OjMpLDB4MTAwLHswfX07CiBjbWRfZGJfaGVhZGVyLT5oZWFkZXJbMV09KHN0cnVjdCByc2NfaGRyKXs1LDI1NiwyMDQ4LDQsMHgxMDAsezB9fTsKIGNvbnN0IGNoYXIgKmlkc1s4XT17ImdmeC5sdmwiLCJteC5sdmwiLCJjeC5sdmwiLCJnbXhjLmx2bCIsIlNIMCIsIk1DMCIsIkFDViIsIkNOMCJ9OwogZm9yKHVuc2lnbmVkIGdyb3VwPTA7Z3JvdXA8MjsrK2dyb3VwKSB7CiAgc3RydWN0IHJzY19oZHIgKnI9Y21kX2RiX2hlYWRlci0+aGVhZGVyK2dyb3VwOwogIHN0cnVjdCBlbnRyeV9oZWFkZXIgKmVudHJpZXM9KHZvaWQgKikoY21kX2RiX2hlYWRlci0+ZGF0YStyLT5oZWFkZXJfb2Zmc2V0KTsKICBmb3IodW5zaWduZWQgaj0wO2o8ci0+Y250OysraikgewogICBzdHJ1Y3QgZW50cnlfaGVhZGVyICplPWVudHJpZXMrajtjb25zdCBjaGFyICppZD1pZHNbZ3JvdXAqNCtqXTsKICAgbWVtY3B5KGUtPmlkLGlkLHN0cmxlbihpZCkpO2UtPmFkZHI9KGdyb3VwPzB4NTAwMDA6MHgzMDAwMCkrNCpqOwogICBlLT5vZmZzZXQ9MzIqajtlLT5sZW49Z3JvdXA/ODoxODsKICAgdTggKmRhdGE9Y21kX2RiX2hlYWRlci0+ZGF0YStyLT5kYXRhX29mZnNldCtlLT5vZmZzZXQ7CiAgIGlmKCFncm91cClmb3IodW5zaWduZWQgaz0wO2s8OTsrK2spe2RhdGFbMiprXT0odTgpKDY0KmspO2RhdGFbMiprKzFdPSh1OCkoKDY0KmspPj44KTt9CiAgIGVsc2Uge2RhdGFbMF09MHhlODtkYXRhWzFdPTM7ZGF0YVs0XT1qPT0wPzE2OjQ7ZGF0YVs2XT1qPzE6MDt9CiAgfQogfQp9CmludCBzb3VyY2VfZGJfbG9va3VwKHU4ICpidWZmZXIsY29uc3QgY2hhciAqaWQsdTMyICphZGRyZXNzLHNpemVfdCAqb2Zmc2V0LHNpemVfdCAqbGVuKSB7CiBjbWRfZGJfaGVhZGVyPSh2b2lkICopYnVmZmVyO2NvbnN0IHZvaWQgKmF1eD1jbWRfZGJfcmVhZF9hdXhfZGF0YShpZCxsZW4pOwogaWYoKGludHB0cl90KWF1eDwwKXJldHVybiAtMTsKICphZGRyZXNzPWNtZF9kYl9yZWFkX2FkZHIoaWQpOypvZmZzZXQ9KGNvbnN0IHU4ICopYXV4LWJ1ZmZlcjtyZXR1cm4gMDsKfQp2b2lkIHNvdXJjZV9kYl9jb3JydXB0KHU4ICpidWZmZXIsdW5zaWduZWQgY29udHJvbCkgewogc3RydWN0IGNtZF9kYl9oZWFkZXIgKmRiPSh2b2lkICopYnVmZmVyO3N0cnVjdCByc2NfaGRyICpyPWRiLT5oZWFkZXI7CiBzdHJ1Y3QgZW50cnlfaGVhZGVyICphcmM9KHZvaWQgKikoZGItPmRhdGErclswXS5oZWFkZXJfb2Zmc2V0KSwqYmNtPSh2b2lkICopKGRiLT5kYXRhK3JbMV0uaGVhZGVyX29mZnNldCk7CiBzd2l0Y2goY29udHJvbCkgewogY2FzZSAwOmRiLT5tYWdpY1swXV49MTticmVhaztjYXNlIDE6ZGItPnZlcnNpb24rKzticmVhazsKIGNhc2UgMjpyWzBdLmNudD02NTUzNTticmVhaztjYXNlIDM6clswXS5oZWFkZXJfb2Zmc2V0PTY1NTM1O3JbMF0uY250PTQwOTY7YnJlYWs7CiBjYXNlIDQ6clsxXS5oZWFkZXJfb2Zmc2V0PXJbMF0uaGVhZGVyX29mZnNldDticmVhaztjYXNlIDU6clswXS5zbHZfaWQ9MDticmVhazsKIGNhc2UgNjpyWzFdLnNsdl9pZD0zO2JyZWFrO2Nhc2UgNzpyWzBdLmRhdGFfb2Zmc2V0PTY1NTM1O2FyY1swXS5vZmZzZXQ9NjU1MzU7YXJjWzBdLmxlbj02NTUzNTticmVhazsKIGNhc2UgODphcmNbMF0ub2Zmc2V0PTA7clswXS5kYXRhX29mZnNldD0wO2JyZWFrO2Nhc2UgOTphcmNbMF0uYWRkcj0wO2JyZWFrOwogY2FzZSAxMDphcmNbMF0uYWRkcj0weDMwMDAxO2JyZWFrO2Nhc2UgMTE6YXJjWzBdLmFkZHI9MHg1MDAwMDticmVhazsKIGNhc2UgMTI6bWVtY3B5KGFyY1sxXS5pZCxhcmNbMF0uaWQsOCk7YnJlYWs7Y2FzZSAxMzptZW1zZXQoYmNtWzBdLmlkLCdYJyw4KTticmVhazsKIGNhc2UgMTQ6bWVtY3B5KGJjbVswXS5pZCxhcmNbMF0uaWQsOCk7bWVtc2V0KGFyY1swXS5pZCwnWCcsOCk7YnJlYWs7CiBjYXNlIDE1OmFyY1szXS5sZW49MDticmVhazsgLyogcHJlc2VudCBidXQgaW52YWxpZCwgbm8gZmFsbGJhY2sgKi8KIGNhc2UgMTY6YmNtWzFdLmFkZHI9YmNtWzBdLmFkZHI7YnJlYWs7IC8qIHNlbWFudGljIGR1cGxpY2F0ZSByZXNvdXJjZSBhZGRyZXNzICovCiBjYXNlIDE3OnJbMF0uc2x2X2lkPTY7YnJlYWs7CiB9Cn0KJycnCiBvdXQ9Uk9PVC8nYnVpbGQvc2hlbmctZ211L2NvbW1hbmQtZGItb3JhY2xlLmMnO291dC5wYXJlbnQubWtkaXIoZXhpc3Rfb2s9VHJ1ZSk7b3V0LndyaXRlX3RleHQocHJlbHVkZStvcmlnaW5hbCt3cmFwcGVyKQogcmV0dXJuIG91dAppZiBfX25hbWVfXz09J19fbWFpbl9fJzpwcmVwYXJlKCkK
+#!/usr/bin/env python3
+"""Generate ignored original-source command-db lookup/fixture oracle, no I/O."""
+import hashlib,json
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]
+def prepare():
+ pins=json.loads((ROOT/'scripts/data/adreno-inputs.json').read_text());cache=ROOT/'.cache/adreno-source'
+ names=['drivers/soc/qcom/cmd-db.c','include/soc/qcom/cmd-db.h']
+ for n in names:
+  if hashlib.sha256((cache/n).read_bytes()).hexdigest()!=pins['linux']['files'][n]['sha256']:raise SystemExit('Pinned command-db source mismatch')
+ s=(cache/names[0]).read_text()
+ def function(signature):
+  start=s.index(signature);at=s.index('{',start)+1;depth=1
+  while depth:
+   if s[at]=='{':depth+=1
+   elif s[at]=='}':depth-=1
+   at+=1
+  return s[start:at]
+ types=''
+ for name in ['entry_header','rsc_hdr','cmd_db_header']:
+  start=s.index('struct '+name+' {');types+=s[start:s.index('\n};',start)+3]+'\n'
+ prelude='''#include <stdint.h>
+#include <stddef.h>
+#include <stdbool.h>
+#include <string.h>
+#include "ShengGmuCommandDbSource.h"
+typedef uint8_t u8;typedef uint16_t u16;typedef uint16_t __le16;typedef uint32_t __le32;typedef uint32_t u32;
+#define NUM_PRIORITY 2
+#define MAX_SLV_ID 8
+#define ARRAY_SIZE(a) (sizeof(a)/sizeof((a)[0]))
+#define le16_to_cpu(x) (x)
+#define le32_to_cpu(x) (x)
+#define __nonstring
+#define EPROBE_DEFER 517
+#define EINVAL 22
+#define ENODEV 19
+#define ERR_PTR(e) ((void *)(intptr_t)(e))
+#define strtomem_pad(dst,src,pad) do {memset(dst,pad,sizeof(dst));size_t n=strlen(src);memcpy(dst,src,n<sizeof(dst)?n:sizeof(dst));}while(0)
+'''+types+'''
+_Static_assert(sizeof(struct entry_header)==24,"entry layout");
+_Static_assert(sizeof(struct rsc_hdr)==16,"resource layout");
+_Static_assert(sizeof(struct cmd_db_header)==144,"database layout");
+static const u8 CMD_DB_MAGIC[]={0xdb,0x30,0x03,0x0c};
+static struct cmd_db_header *cmd_db_header;
+'''
+ original='\n'.join(function(sig) for sig in ['static bool cmd_db_magic_matches(',
+  'static inline const void *rsc_to_entry_header(', 'static inline void *\nrsc_offset(',
+  'int cmd_db_ready(', 'static int cmd_db_get_header(', 'u32 cmd_db_read_addr(', 'const void *cmd_db_read_aux_data('])
+ wrapper='''
+void source_db_fixture(u8 *buffer,unsigned gmxc) {
+ memset(buffer,0,SHENG_GMU_COMMAND_DB_BYTES);cmd_db_header=(void *)buffer;
+ cmd_db_header->version=0x1234;memcpy(cmd_db_header->magic,CMD_DB_MAGIC,4);
+ cmd_db_header->header[0]=(struct rsc_hdr){3,0,1024,(uint16_t)(gmxc?4:3),0x100,{0}};
+ cmd_db_header->header[1]=(struct rsc_hdr){5,256,2048,4,0x100,{0}};
+ const char *ids[8]={"gfx.lvl","mx.lvl","cx.lvl","gmxc.lvl","SH0","MC0","ACV","CN0"};
+ for(unsigned group=0;group<2;++group) {
+  struct rsc_hdr *r=cmd_db_header->header+group;
+  struct entry_header *entries=(void *)(cmd_db_header->data+r->header_offset);
+  for(unsigned j=0;j<r->cnt;++j) {
+   struct entry_header *e=entries+j;const char *id=ids[group*4+j];
+   memcpy(e->id,id,strlen(id));e->addr=(group?0x50000:0x30000)+4*j;
+   e->offset=32*j;e->len=group?8:18;
+   u8 *data=cmd_db_header->data+r->data_offset+e->offset;
+   if(!group)for(unsigned k=0;k<9;++k){data[2*k]=(u8)(64*k);data[2*k+1]=(u8)((64*k)>>8);}
+   else {data[0]=0xe8;data[1]=3;data[4]=j==0?16:4;data[6]=j?1:0;}
+  }
+ }
+}
+int source_db_lookup(u8 *buffer,const char *id,u32 *address,size_t *offset,size_t *len) {
+ cmd_db_header=(void *)buffer;const void *aux=cmd_db_read_aux_data(id,len);
+ if((intptr_t)aux<0)return -1;
+ *address=cmd_db_read_addr(id);*offset=(const u8 *)aux-buffer;return 0;
+}
+void source_db_corrupt(u8 *buffer,unsigned control) {
+ struct cmd_db_header *db=(void *)buffer;struct rsc_hdr *r=db->header;
+ struct entry_header *arc=(void *)(db->data+r[0].header_offset),*bcm=(void *)(db->data+r[1].header_offset);
+ switch(control) {
+ case 0:db->magic[0]^=1;break;case 1:db->version++;break;
+ case 2:r[0].cnt=65535;break;case 3:r[0].header_offset=65535;r[0].cnt=4096;break;
+ case 4:r[1].header_offset=r[0].header_offset;break;case 5:r[0].slv_id=0;break;
+ case 6:r[1].slv_id=3;break;case 7:r[0].data_offset=65535;arc[0].offset=65535;arc[0].len=65535;break;
+ case 8:arc[0].offset=0;r[0].data_offset=0;break;case 9:arc[0].addr=0;break;
+ case 10:arc[0].addr=0x30001;break;case 11:arc[0].addr=0x50000;break;
+ case 12:memcpy(arc[1].id,arc[0].id,8);break;case 13:memset(bcm[0].id,'X',8);break;
+ case 14:memcpy(bcm[0].id,arc[0].id,8);memset(arc[0].id,'X',8);break;
+ case 15:arc[3].len=0;break; /* present but invalid, no fallback */
+ case 16:bcm[1].addr=bcm[0].addr;break; /* semantic duplicate resource address */
+ case 17:r[0].slv_id=6;break;
+ }
+}
+'''
+ out=ROOT/'build/sheng-gmu/command-db-oracle.c';out.parent.mkdir(exist_ok=True);out.write_text(prelude+original+wrapper)
+ return out
+if __name__=='__main__':prepare()

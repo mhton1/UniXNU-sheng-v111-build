@@ -1,1 +1,18 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJIb3N0IHRlc3RzIG9mIHRoZSBldmVudC1kcml2ZW4gR0VOSSBJMkMgY29yZSAocGFja2FnZS90ZXN0cy9nZW5pX2kyY19ob3N0LmMpLiBNb2RlbCB0ZXN0cyBvbmx5LiIiIgppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgc3lzCmltcG9ydCB0ZW1wZmlsZQpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKClJPT1QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpQQUNLQUdFID0gUk9PVCAvICdraXRzL3NoZW5nJyBpZiAoUk9PVCAvICdraXRzL3NoZW5nJykuaXNfZGlyKCkgZWxzZSBST09UIC8gJ3BhY2thZ2UnCgp3aXRoIHRlbXBmaWxlLlRlbXBvcmFyeURpcmVjdG9yeSgpIGFzIHRtcDoKICAgIGV4ZSA9IFBhdGgodG1wKSAvICdnZW5pLWkyYy1ob3N0JwogICAgc3VicHJvY2Vzcy5ydW4oWydjYycsICctc3RkPWMxMScsICctV2FsbCcsICctV2V4dHJhJywgJy1XZXJyb3InLCAnLU8xJywgJy1nJywgJy1mc2FuaXRpemU9YWRkcmVzcyx1bmRlZmluZWQnLAogICAgICAgICAgICAgICAgICAgIHN0cihQQUNLQUdFIC8gJ3Rlc3RzL2dlbmlfaTJjX2hvc3QuYycpLCBzdHIoUEFDS0FHRSAvICdHZW5pSTJjLmMnKSwgJy1vJywgc3RyKGV4ZSldLCBjaGVjaz1UcnVlKQogICAgcmVzdWx0ID0gc3VicHJvY2Vzcy5ydW4oW3N0cihleGUpXSwgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgdGV4dD1UcnVlKQpzeXMuc3RkZXJyLndyaXRlKHJlc3VsdC5zdGRlcnIpCnByaW50KHJlc3VsdC5zdGRvdXQuc3RyaXAoKSkKc3lzLmV4aXQoMCBpZiByZXN1bHQucmV0dXJuY29kZSA9PSAwIGFuZCByZXN1bHQuc3Rkb3V0LnN0YXJ0c3dpdGgoJ1BBU1MnKSBlbHNlIDEpCg==
+#!/usr/bin/env python3
+"""Host tests of the event-driven GENI I2C core (package/tests/geni_i2c_host.c). Model tests only."""
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+PACKAGE = ROOT / 'kits/sheng' if (ROOT / 'kits/sheng').is_dir() else ROOT / 'package'
+
+with tempfile.TemporaryDirectory() as tmp:
+    exe = Path(tmp) / 'geni-i2c-host'
+    subprocess.run(['cc', '-std=c11', '-Wall', '-Wextra', '-Werror', '-O1', '-g', '-fsanitize=address,undefined',
+                    str(PACKAGE / 'tests/geni_i2c_host.c'), str(PACKAGE / 'GeniI2c.c'), '-o', str(exe)], check=True)
+    result = subprocess.run([str(exe)], capture_output=True, text=True)
+sys.stderr.write(result.stderr)
+print(result.stdout.strip())
+sys.exit(0 if result.returncode == 0 and result.stdout.startswith('PASS') else 1)

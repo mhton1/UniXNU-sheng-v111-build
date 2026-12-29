@@ -1,1 +1,302 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJIb3N0IEFTYW4vVUJTYW4gdGVzdCBmb3IgdGhlIFNNODU1MCBHUFUgRENWUyBwb2xpY3kgKHBhY2thZ2UvR3B1RGN2c1BvbGljeS5oKS4iIiIKaW1wb3J0IHBhdGhsaWIKaW1wb3J0IHN1YnByb2Nlc3MKaW1wb3J0IHRlbXBmaWxlCgpST09UID0gcGF0aGxpYi5QYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50LnBhcmVudApQQUNLQUdFID0gUk9PVCAvICJwYWNrYWdlIgpTUkMgPSBQQUNLQUdFIC8gInRlc3RzIiAvICJncHVfZGN2c19wb2xpY3lfaG9zdC5jcHAiCgpFWFRFTkRFRF9URVNUID0gciIiIi8vIFNQRFgtTGljZW5zZS1JZGVudGlmaWVyOiBCU0QtMi1DbGF1c2UtUGF0ZW50CiNpbmNsdWRlIDxjc3RkaW8+CiNpbmNsdWRlIDxjc3RkbGliPgojaW5jbHVkZSA8Y3N0ZGludD4KI2luY2x1ZGUgIkdwdURjdnNQb2xpY3kuaCIKCm5hbWVzcGFjZSB7CmludCBnRmFpbHMgPSAwOwojZGVmaW5lIENIRUNLKGNvbmQpIGRvIHsgXAogICAgaWYgKCEoY29uZCkpIHsgXAogICAgICAgIHN0ZDo6ZnByaW50ZihzdGRlcnIsICJGQUlMICVzOiVkOiAlc1xuIiwgX19GSUxFX18sIF9fTElORV9fLCAjY29uZCk7IFwKICAgICAgICArK2dGYWlsczsgXAogICAgfSBcCn0gd2hpbGUgKDApCgpTaGVuZ0dwdURjdnNJbnB1dCBtYWtlSW4odW5zaWduZWQgY3VyKSB7CiAgICBTaGVuZ0dwdURjdnNJbnB1dCBpbiA9IHt9OwogICAgaW4uY3VyID0gY3VyOwogICAgaW4uc3Bhbl9hY3RpdmUgPSAxOwogICAgaW4uYWN0aXZlID0gdHJ1ZTsKICAgIGluLmJ1c3lfYWN0aXZlID0gdHJ1ZTsKICAgIGluLnN1bV9idXN5ID0gMTYwMDAwMHVsbDsKICAgIGluLnN1bV9ucyA9IDE2MDAwMDAwdWxsOwogICAgaW4ubmVlZF9taHogPSAxMDB1bGw7CiAgICBpbi5wZWFrX21oeiA9IDEwMHVsbDsKICAgIGluLmRpc3BfYWdlX25zID0gVUlOVDY0X01BWDsKICAgIGluLmdwdV9tYyA9IDYwMDAwOwogICAgcmV0dXJuIGluOwp9Cgp2b2lkIHRlc3RCYWxhbmNlZExvd1Bvd2VyKCkgewogICAgY29uc3QgYXV0byBiYXNlID0gc2hlbmdfZ3B1X2RjdnNfbWFrZV9jb25maWcoMywgNiwgNDAwLCB0cnVlLCA5NSwgNSk7CiAgICBjb25zdCBhdXRvIGxwbSA9IHNoZW5nX2dwdV9kY3ZzX2VmZmVjdGl2ZV9jb25maWcoJmJhc2UsIFNIRU5HX0dQVV9QTV9MT1dfUE9XRVIsIGZhbHNlLCAwKTsKICAgIENIRUNLKGxwbS5mbG9vciA9PSAxICYmIGxwbS5hY3RpdmVfZmxvb3IgPT0gMyAmJiBscG0ubWF4X2xldmVsID09IDUpOwogICAgQ0hFQ0soIWxwbS5kaXNwbGF5X3dha2UgJiYgIWxwbS5hbGxvd19ib29zdCAmJiBscG0udGhlcm1hbF9mbG9vciA9PSAxKTsKCiAgICBTaGVuZ0dwdURjdnNTdGF0ZSBzdCA9IHt9OwogICAgLy8gOTAlIGxvYWQgY2FwcyBhdCBMNSAoNDc1IE1IeiAvIDYuMDcgR0Ivcywgbm8gQUNWIEw4KS4KICAgIGF1dG8gaW4gPSBtYWtlSW4oMyk7CiAgICBpbi5zdW1fYnVzeSA9IDE0NDAwMDAwdWxsOwogICAgYXV0byBkID0gc2hlbmdfZ3B1X2RjdnNfZGVjaWRlKCZscG0sICZpbiwgJnN0KTsKICAgIENIRUNLKGQud2FudCA9PSA1ICYmIGQucmVhc29uID09IDEpOwoKICAgIC8vIFRvdWNoIGJvb3N0IGFuZCBkaXNwbGF5LXdhaXQgYm9vc3QgYXJlIGRpc2FibGVkIGluIEJhbGFuY2VkIExvdyBQb3dlci4KICAgIGluID0gbWFrZUluKDMpOwogICAgaW4udG91Y2hfYWN0aXZlID0gdHJ1ZTsKICAgIGluLmRpc3BfYWdlX25zID0gMTAwMDAwMDB1bGw7CiAgICBkID0gc2hlbmdfZ3B1X2RjdnNfZGVjaWRlKCZscG0sICZpbiwgJnN0KTsKICAgIENIRUNLKGQud2FudCA9PSAzICYmICFkLmRpc3BsYXlfYm9vc3RlZCk7CiAgICBDSEVDSyghc2hlbmdfZ3B1X2RjdnNfZWxpZ2libGUoJmxwbSwgZmFsc2UsIDYwMDAwLCAzKSk7CgogICAgLy8gRHJvcHBpbmcgZnJvbSBMOCBpbW1lZGlhdGVseSBlbmZvcmNlcyBtYXhfbGV2ZWw9NS4KICAgIGluID0gbWFrZUluKDgpOwogICAgZCA9IHNoZW5nX2dwdV9kY3ZzX2RlY2lkZSgmbHBtLCAmaW4sICZzdCk7CiAgICBDSEVDSyhkLndhbnQgPT0gNSk7CgogICAgLy8gSWRsZSBkcm9wcyBjbGVhbmx5IHRvIEwxICgyMjAgTUh6IC8gMi4xNCBHQi9zKS4KICAgIGluID0gbWFrZUluKDMpOwogICAgaW4uc3Bhbl9hY3RpdmUgPSAwOwogICAgaW4uYWN0aXZlID0gZmFsc2U7CiAgICBpbi5idXN5X2FjdGl2ZSA9IGZhbHNlOwogICAgaW4uc3VtX2J1c3kgPSAwOwogICAgaW4ucXVpZXRfbnMgPSAyMDAwMDAwMDB1bGw7CiAgICBkID0gc2hlbmdfZ3B1X2RjdnNfZGVjaWRlKCZscG0sICZpbiwgJnN0KTsKICAgIENIRUNLKGQud2FudCA9PSAxICYmIGQucmVzdGVkICYmIGQucmVhc29uID09IDQpOwp9Cgp2b2lkIHRlc3RQYW5lbE9mZlBvbGljeSgpIHsKICAgIGNvbnN0IGF1dG8gYmFzZSA9IHNoZW5nX2dwdV9kY3ZzX21ha2VfY29uZmlnKDMsIDYsIDQwMCwgdHJ1ZSwgOTUsIDUpOwogICAgY29uc3QgYXV0byBwb2ZmID0gc2hlbmdfZ3B1X2RjdnNfZWZmZWN0aXZlX2NvbmZpZygmYmFzZSwgU0hFTkdfR1BVX1BNX0FVVE8sIHRydWUsIDApOwogICAgQ0hFQ0socG9mZi5mbG9vciA9PSAxICYmIHBvZmYuYWN0aXZlX2Zsb29yID09IDEgJiYgcG9mZi5tYXhfbGV2ZWwgPT0gMyk7CiAgICBDSEVDSyghcG9mZi5kaXNwbGF5X3dha2UgJiYgIXBvZmYuYWxsb3dfYm9vc3QpOwogICAgQ0hFQ0soc2hlbmdfZ3B1X2RjdnNfcG9sbF9tcyh0cnVlLCBmYWxzZSwgZmFsc2UpID09IDEwMHUpOwogICAgQ0hFQ0soc2hlbmdfZ3B1X2RjdnNfcG9sbF9tcyh0cnVlLCB0cnVlLCBmYWxzZSkgPT0gMjUwdSk7CiAgICBDSEVDSyhzaGVuZ19ncHVfZGN2c19wb2xsX21zKGZhbHNlLCBmYWxzZSwgZmFsc2UpID09IDE2dSk7CiAgICBDSEVDSyhzaGVuZ19ncHVfZGN2c19wb2xsX21zKGZhbHNlLCB0cnVlLCBmYWxzZSkgPT0gMTAwdSk7CgogICAgU2hlbmdHcHVEY3ZzU3RhdGUgc3QgPSB7fTsKICAgIGF1dG8gaW4gPSBtYWtlSW4oNik7CiAgICBpbi5zdW1fYnVzeSA9IDE0NDAwMDAwdWxsOwogICAgaW4udG91Y2hfYWN0aXZlID0gdHJ1ZTsKICAgIGluLmRpc3BfYWdlX25zID0gNTAwMDAwMHVsbDsKICAgIGF1dG8gZCA9IHNoZW5nX2dwdV9kY3ZzX2RlY2lkZSgmcG9mZiwgJmluLCAmc3QpOwogICAgQ0hFQ0soZC53YW50ID09IDMgJiYgIWQuZGlzcGxheV9ib29zdGVkKTsKCiAgICBpbiA9IG1ha2VJbigzKTsKICAgIGluLnNwYW5fYWN0aXZlID0gMDsKICAgIGluLmFjdGl2ZSA9IGZhbHNlOwogICAgaW4uYnVzeV9hY3RpdmUgPSBmYWxzZTsKICAgIGluLnN1bV9idXN5ID0gMDsKICAgIGluLnF1aWV0X25zID0gODAwMDAwMDB1bGw7CiAgICBkID0gc2hlbmdfZ3B1X2RjdnNfZGVjaWRlKCZwb2ZmLCAmaW4sICZzdCk7CiAgICBDSEVDSyhkLndhbnQgPT0gMSAmJiBkLnJlc3RlZCk7Cn0KCnZvaWQgdGVzdFRoZXJtYWxDb29sZG93blRvTDFBbmRQcmVzc3VyZUNlaWxpbmdzKCkgewogICAgY29uc3QgYXV0byBiYXNlID0gc2hlbmdfZ3B1X2RjdnNfbWFrZV9jb25maWcoMywgNiwgNDAwLCB0cnVlLCA5NSwgNSk7CiAgICBjb25zdCBhdXRvIGVmZkF1dG8gPSBzaGVuZ19ncHVfZGN2c19lZmZlY3RpdmVfY29uZmlnKCZiYXNlLCBTSEVOR19HUFVfUE1fQVVUTywgZmFsc2UsIDApOwogICAgQ0hFQ0soZWZmQXV0by5mbG9vciA9PSAzICYmIGVmZkF1dG8uYWN0aXZlX2Zsb29yID09IDYgJiYgZWZmQXV0by5tYXhfbGV2ZWwgPT0gOCAmJiBlZmZBdXRvLnRoZXJtYWxfZmxvb3IgPT0gMSk7CiAgICBDSEVDSyhlZmZBdXRvLmRpc3BsYXlfd2FrZSAmJiBlZmZBdXRvLmFsbG93X2Jvb3N0KTsKCiAgICAvLyBHUFUgVFNFTlMgPj0gOTUgQyB1bmRlciBydW50aW1lIGVmZmVjdGl2ZSBjb25maWcgY29vbHMgYWxsIHRoZSB3YXkgZG93biB0byBMMSAoMjIwIE1IeiksIE5PVCBzdG9wcGluZyBhdCBMMyEKICAgIFNoZW5nR3B1RGN2c1N0YXRlIHN0ID0ge307CiAgICBhdXRvIGluID0gbWFrZUluKDgpOwogICAgaW4uc3VtX2J1c3kgPSAxNDQwMDAwMHVsbDsKICAgIGluLmdwdV9tYyA9IDk1MDAwOwogICAgYXV0byBkID0gc2hlbmdfZ3B1X2RjdnNfZGVjaWRlKCZlZmZBdXRvLCAmaW4sICZzdCk7CiAgICBDSEVDSyhkLndhbnQgPT0gMSAmJiBkLmNvb2xpbmdfc2FtcGxlICYmIHN0LmNvb2xpbmcpOwoKICAgIC8vIEhvbGRzIGNvb2xpbmcgbGF0Y2ggYXQgOTEgQyAoPiA5MCBDIHJlc3VtZSkgYXQgTDEuCiAgICBpbi5ncHVfbWMgPSA5MTAwMDsKICAgIGQgPSBzaGVuZ19ncHVfZGN2c19kZWNpZGUoJmVmZkF1dG8sICZpbiwgJnN0KTsKICAgIENIRUNLKGQud2FudCA9PSAxICYmIGQuY29vbGluZ19zYW1wbGUgJiYgc3QuY29vbGluZyk7CgogICAgLy8gUmVjb3ZlcnMgY2xlYW5seSBhdCA5MCBDLgogICAgaW4uZ3B1X21jID0gOTAwMDA7CiAgICBkID0gc2hlbmdfZ3B1X2RjdnNfZGVjaWRlKCZlZmZBdXRvLCAmaW4sICZzdCk7CiAgICBDSEVDSyhkLndhbnQgPT0gOCAmJiAhZC5jb29saW5nX3NhbXBsZSAmJiAhc3QuY29vbGluZyk7CgogICAgLy8gRGVmYXVsdCBkZWNvdXBsZWQgbW9kZSAoZ3B1LWRjdnMtY3B1c3MtY2FwPTApOiB0aGVybWFsX2xldmVsIDEvMiAoQ1BVU1MgTW9kZXJhdGUvSGVhdnkpIGRvIE5PVAogICAgLy8gY2xhbXAgR1BVIG1heF9sZXZlbCwgbGVhdmluZyBBZHJlbm8gNzQwIGdvdmVybmVkIGJ5IGl0cyBvd24gR1BVLWRpZSB0aGVybWFsIGN1cnZlICg5MC41Li45NSBDKS4KICAgIC8vIFNhZmV0eSBjbGFtcHMgYXQgdGhlcm1hbF9sZXZlbCA+PSAzIChUcmFwcGluZy0+TDIsIFNsZWVwaW5nLT5MMSkgcmVtYWluIHN0cmljdGx5IGVuZm9yY2VkIQogICAgY29uc3QgdW5zaWduZWQgZGVjb3VwbGVkTWF4WzVdID0gezgsIDgsIDgsIDIsIDF9OwogICAgZm9yICh1aW50MzJfdCBsdmwgPSAwOyBsdmwgPD0gNDsgKytsdmwpIHsKICAgICAgICBjb25zdCBhdXRvIGNmZyA9IHNoZW5nX2dwdV9kY3ZzX2VmZmVjdGl2ZV9jb25maWcoJmJhc2UsIFNIRU5HX0dQVV9QTV9ISUdIX1BPV0VSLCBmYWxzZSwgbHZsKTsKICAgICAgICBDSEVDSyhjZmcubWF4X2xldmVsID09IGRlY291cGxlZE1heFtsdmxdKTsKICAgICAgICBpZiAobHZsIDw9IDIpIHsKICAgICAgICAgICAgQ0hFQ0soY2ZnLmZsb29yID09IGJhc2UuZmxvb3IgJiYgY2ZnLmFjdGl2ZV9mbG9vciA9PSBiYXNlLmFjdGl2ZV9mbG9vciAmJiBjZmcuYWxsb3dfYm9vc3QpOwogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIENIRUNLKGNmZy5mbG9vciA9PSAxICYmIGNmZy5hY3RpdmVfZmxvb3IgPT0gMSAmJiAhY2ZnLmFsbG93X2Jvb3N0KTsKICAgICAgICB9CiAgICAgICAgU2hlbmdHcHVEY3ZzU3RhdGUgbHN0ID0ge307CiAgICAgICAgYXV0byBoaSA9IG1ha2VJbig4KTsKICAgICAgICBoaS5zdW1fYnVzeSA9IDE0NDAwMDAwdWxsOwogICAgICAgIGhpLmdwdV9tYyA9IDg4ODAwOyAvLyByZWFsaXN0aWMgc3VzdGFpbmVkIEFBQSBnYW1pbmcgR1BVIGRpZSB0ZW1wICg8IDkwLjUgQykKICAgICAgICBhdXRvIHJlcyA9IHNoZW5nX2dwdV9kY3ZzX2RlY2lkZSgmY2ZnLCAmaGksICZsc3QpOwogICAgICAgIENIRUNLKHJlcy53YW50ID09IGRlY291cGxlZE1heFtsdmxdKTsKICAgIH0KCiAgICAvLyBFdmVuIHVuZGVyIHRoZXJtYWxfbGV2ZWwgPT0gMiAoZGVjb3VwbGVkKSwgR1BVJ3Mgb3duIGRpZSBjdXJ2ZSBTVElMTCByYW1wcyBkb3duICg5MiBDKSBhbmQgY29vbHMgdG8gTDEgKD49IDk1IEMpIQogICAgewogICAgICAgIGNvbnN0IGF1dG8gbHZsMiA9IHNoZW5nX2dwdV9kY3ZzX2VmZmVjdGl2ZV9jb25maWcoJmJhc2UsIFNIRU5HX0dQVV9QTV9BVVRPLCBmYWxzZSwgMik7CiAgICAgICAgQ0hFQ0sobHZsMi5tYXhfbGV2ZWwgPT0gOCAmJiBsdmwyLnRoZXJtYWxfZmxvb3IgPT0gMSk7CiAgICAgICAgU2hlbmdHcHVEY3ZzU3RhdGUgbHN0ID0ge307CiAgICAgICAgYXV0byBoaSA9IG1ha2VJbig4KTsKICAgICAgICBoaS5zdW1fYnVzeSA9IDE0NDAwMDAwdWxsOwogICAgICAgIGhpLmdwdV9tYyA9IDg4ODAwOwogICAgICAgIGF1dG8gcmVzID0gc2hlbmdfZ3B1X2RjdnNfZGVjaWRlKCZsdmwyLCAmaGksICZsc3QpOwogICAgICAgIENIRUNLKHJlcy53YW50ID09IDggJiYgIXJlcy53YXJtX2NhcHBlZCAmJiAhcmVzLmNvb2xpbmdfc2FtcGxlKTsKICAgICAgICBoaS5ncHVfbWMgPSA5MjAwMDsKICAgICAgICByZXMgPSBzaGVuZ19ncHVfZGN2c19kZWNpZGUoJmx2bDIsICZoaSwgJmxzdCk7CiAgICAgICAgQ0hFQ0socmVzLndhbnQgPCA4ICYmIHJlcy53YXJtX2NhcHBlZCAmJiAhcmVzLmNvb2xpbmdfc2FtcGxlKTsKICAgICAgICBoaS5ncHVfbWMgPSA5NTAwMDsKICAgICAgICByZXMgPSBzaGVuZ19ncHVfZGN2c19kZWNpZGUoJmx2bDIsICZoaSwgJmxzdCk7CiAgICAgICAgQ0hFQ0socmVzLndhbnQgPT0gMSAmJiByZXMuY29vbGluZ19zYW1wbGUgJiYgbHN0LmNvb2xpbmcpOwogICAgICAgIGhpLmdwdV9tYyA9IDkwMDAwOwogICAgICAgIHJlcyA9IHNoZW5nX2dwdV9kY3ZzX2RlY2lkZSgmbHZsMiwgJmhpLCAmbHN0KTsKICAgICAgICBDSEVDSyhyZXMud2FudCA9PSA4ICYmICFyZXMuY29vbGluZ19zYW1wbGUgJiYgIWxzdC5jb29saW5nKTsKICAgIH0KCiAgICAvLyBSb2xsYmFjayBtb2RlIChncHUtZGN2cy1jcHVzcy1jYXA9MSk6IHJlc3RvcmVzIGxlZ2FjeSBDUFVTUyBwcmVzc3VyZSBjZWlsaW5ncyB7OCwgNiwgNCwgMiwgMX0uCiAgICBhdXRvIGxlZ2FjeUJhc2UgPSBiYXNlOwogICAgc2hlbmdfZ3B1X2RjdnNfc2V0X2NwdXNzX3RoZXJtYWxfY2FwKCZsZWdhY3lCYXNlLCB0cnVlKTsKICAgIENIRUNLKGxlZ2FjeUJhc2UuY3B1c3NfdGhlcm1hbF9jYXApOwogICAgY29uc3QgdW5zaWduZWQgbGVnYWN5TWF4WzVdID0gezgsIDYsIDQsIDIsIDF9OwogICAgZm9yICh1aW50MzJfdCBsdmwgPSAwOyBsdmwgPD0gNDsgKytsdmwpIHsKICAgICAgICBjb25zdCBhdXRvIGNmZyA9IHNoZW5nX2dwdV9kY3ZzX2VmZmVjdGl2ZV9jb25maWcoJmxlZ2FjeUJhc2UsIFNIRU5HX0dQVV9QTV9ISUdIX1BPV0VSLCBmYWxzZSwgbHZsKTsKICAgICAgICBDSEVDSyhjZmcubWF4X2xldmVsID09IGxlZ2FjeU1heFtsdmxdKTsKICAgICAgICBpZiAobHZsID09IDIpIHsKICAgICAgICAgICAgQ0hFQ0soY2ZnLmZsb29yID09IDEgJiYgY2ZnLmFjdGl2ZV9mbG9vciA9PSAzICYmICFjZmcuYWxsb3dfYm9vc3QpOwogICAgICAgIH0KICAgICAgICBTaGVuZ0dwdURjdnNTdGF0ZSBsc3QgPSB7fTsKICAgICAgICBhdXRvIGhpID0gbWFrZUluKDgpOwogICAgICAgIGhpLnN1bV9idXN5ID0gMTQ0MDAwMDB1bGw7CiAgICAgICAgaGkuZ3B1X21jID0gNjAwMDA7CiAgICAgICAgYXV0byByZXMgPSBzaGVuZ19ncHVfZGN2c19kZWNpZGUoJmNmZywgJmhpLCAmbHN0KTsKICAgICAgICBDSEVDSyhyZXMud2FudCA9PSBsZWdhY3lNYXhbbHZsXSk7CiAgICB9Cn0KCnZvaWQgdGVzdERlc2t0b3BBd2FyZVRyaVN0YXRlRGlzcGxheVdha2UoKSB7CiAgICAvLyBNb2RlIDEgKGRlZmF1bHQpOiBkZXNrdG9wLW9ubHkgZGlzcGxheS13YWtlIChhY3RpdmVfbWluPTMsIGlkbGVfbXM9NDAwKS4KICAgIGF1dG8gYmFzZSA9IHNoZW5nX2dwdV9kY3ZzX21ha2VfY29uZmlnKDMsIDMsIDQwMCwgdHJ1ZSwgOTUsIDUpOwogICAgc2hlbmdfZ3B1X2RjdnNfc2V0X2Rpc3BsYXlfd2FrZV9tb2RlKCZiYXNlLCBTSEVOR19HUFVfRElTUExBWV9XQUtFX0RFU0tUT1ApOwogICAgQ0hFQ0soYmFzZS5kaXNwbGF5X3dha2VfbW9kZSA9PSBTSEVOR19HUFVfRElTUExBWV9XQUtFX0RFU0tUT1AgJiYgYmFzZS5kaXNwbGF5X3dha2UpOwoKICAgIC8vIERlc2t0b3AgaWRsZS9jbGljayAoIWFjdGl2ZV9ncHVfcmVuZGVyLCBBVVRPLCAhcGFuZWxfb2ZmLCB0aGVybWFsX2xldmVsPTApOgogICAgLy8gZWxpZ2libGUgdG8gd2FrZSBvdXQgb2YgMTAwIG1zIHNsZWVwIGF0IEwzLCBib29zdHMgdG8gTDggKDY4MCBNSHopIHdoZW4gZGlzcF9hZ2UgPD0gMjUwIG1zLAogICAgLy8gYW5kIGRyb3BzIGNsZWFubHkgYmFjayB0byBMMyBhZnRlciA0MDAgbXMgaWRsZS4KICAgIGNvbnN0IGF1dG8gZGVzayA9IHNoZW5nX2dwdV9kY3ZzX2VmZmVjdGl2ZV9jb25maWdfZXgoJmJhc2UsIFNIRU5HX0dQVV9QTV9BVVRPLCBmYWxzZSwgMCwgZmFsc2UpOwogICAgQ0hFQ0soZGVzay5kaXNwbGF5X3dha2UgJiYgZGVzay5hbGxvd19ib29zdCAmJiBkZXNrLmZsb29yID09IDMgJiYgZGVzay5hY3RpdmVfZmxvb3IgPT0gMyk7CiAgICBDSEVDSyhzaGVuZ19ncHVfZGN2c19lbGlnaWJsZSgmZGVzaywgZmFsc2UsIDYwMDAwLCAzKSk7CiAgICBTaGVuZ0dwdURjdnNTdGF0ZSBzdCA9IHt9OwogICAgYXV0byBpbiA9IG1ha2VJbigzKTsKICAgIGluLmRpc3BfYWdlX25zID0gMTAwMDAwMDB1bGw7IC8vIDEwIG1zIDw9IDI1MCBtcwogICAgYXV0byBkID0gc2hlbmdfZ3B1X2RjdnNfZGVjaWRlKCZkZXNrLCAmaW4sICZzdCk7CiAgICBDSEVDSyhkLndhbnQgPT0gU0hFTkdfR1BVX1RPUCAmJiBkLnJlYXNvbiA9PSAxICYmIGQuZGlzcGxheV9ib29zdGVkKTsKCiAgICAvLyBBZnRlciA0MDAgbXMgcXVpZXQsIGRyb3BzIGNsZWFubHkgYmFjayB0byBMMyBmbG9vci4KICAgIGluID0gbWFrZUluKDgpOwogICAgaW4uc3Bhbl9hY3RpdmUgPSAwOwogICAgaW4uYWN0aXZlID0gZmFsc2U7CiAgICBpbi5idXN5X2FjdGl2ZSA9IGZhbHNlOwogICAgaW4uc3VtX2J1c3kgPSAwOwogICAgaW4ucXVpZXRfbnMgPSA0MDAwMDAwMDB1bGw7CiAgICBpbi5kaXNwX2FnZV9ucyA9IDQwMDAwMDAwMHVsbDsKICAgIGQgPSBzaGVuZ19ncHVfZGN2c19kZWNpZGUoJmRlc2ssICZpbiwgJnN0KTsKICAgIENIRUNLKGQud2FudCA9PSAzICYmIGQucmVzdGVkICYmIGQucmVhc29uID09IDQgJiYgIWQuZGlzcGxheV9ib29zdGVkKTsKCiAgICAvLyBTdXN0YWluZWQgM0QgZ2FtaW5nIChhY3RpdmVfZ3B1X3JlbmRlcj10cnVlKTogZGlzcGxheV93YWtlIHN1cHByZXNzZWQsIHByZXNlcnZpbmcgUFIgIzE3NyBzbW9vdGggRENWUy4KICAgIGNvbnN0IGF1dG8gZ2FtZSA9IHNoZW5nX2dwdV9kY3ZzX2VmZmVjdGl2ZV9jb25maWdfZXgoJmJhc2UsIFNIRU5HX0dQVV9QTV9BVVRPLCBmYWxzZSwgMCwgdHJ1ZSk7CiAgICBDSEVDSyghZ2FtZS5kaXNwbGF5X3dha2UgJiYgZ2FtZS5hbGxvd19ib29zdCk7CiAgICBDSEVDSyghc2hlbmdfZ3B1X2RjdnNfZWxpZ2libGUoJmdhbWUsIGZhbHNlLCA2MDAwMCwgMykpOwogICAgc3QgPSB7fTsKICAgIGluID0gbWFrZUluKDMpOwogICAgaW4uZGlzcF9hZ2VfbnMgPSA1MDAwMDAwdWxsOwogICAgZCA9IHNoZW5nX2dwdV9kY3ZzX2RlY2lkZSgmZ2FtZSwgJmluLCAmc3QpOwogICAgQ0hFQ0soZC53YW50ID09IDMgJiYgIWQuZGlzcGxheV9ib29zdGVkKTsKCiAgICAvLyBNb2RlIDEgYWxzbyBzdXBwcmVzc2VkIHVuZGVyIExQTSwgSElHSF9QT1dFUiwgcGFuZWxfb2ZmLCBhbmQgdGhlcm1hbF9sZXZlbCA+PSAxLgogICAgQ0hFQ0soIXNoZW5nX2dwdV9kY3ZzX2VmZmVjdGl2ZV9jb25maWdfZXgoJmJhc2UsIFNIRU5HX0dQVV9QTV9MT1dfUE9XRVIsIGZhbHNlLCAwLCBmYWxzZSkuZGlzcGxheV93YWtlKTsKICAgIENIRUNLKCFzaGVuZ19ncHVfZGN2c19lZmZlY3RpdmVfY29uZmlnX2V4KCZiYXNlLCBTSEVOR19HUFVfUE1fSElHSF9QT1dFUiwgZmFsc2UsIDAsIGZhbHNlKS5kaXNwbGF5X3dha2UpOwogICAgQ0hFQ0soIXNoZW5nX2dwdV9kY3ZzX2VmZmVjdGl2ZV9jb25maWdfZXgoJmJhc2UsIFNIRU5HX0dQVV9QTV9BVVRPLCB0cnVlLCAwLCBmYWxzZSkuZGlzcGxheV93YWtlKTsKICAgIGZvciAodWludDMyX3QgbHZsID0gMTsgbHZsIDw9IDQ7ICsrbHZsKSB7CiAgICAgICAgQ0hFQ0soIXNoZW5nX2dwdV9kY3ZzX2VmZmVjdGl2ZV9jb25maWdfZXgoJmJhc2UsIFNIRU5HX0dQVV9QTV9BVVRPLCBmYWxzZSwgbHZsLCBmYWxzZSkuZGlzcGxheV93YWtlKTsKICAgIH0KCiAgICAvLyBSb2xsYmFjayBtb2RlIDAgKE9GRik6IGFsd2F5cyBkaXNhYmxlZCBldmVuIG9uIG5vbWluYWwgQVVUTyBkZXNrdG9wLgogICAgc2hlbmdfZ3B1X2RjdnNfc2V0X2Rpc3BsYXlfd2FrZV9tb2RlKCZiYXNlLCBTSEVOR19HUFVfRElTUExBWV9XQUtFX09GRik7CiAgICBDSEVDSyhiYXNlLmRpc3BsYXlfd2FrZV9tb2RlID09IFNIRU5HX0dQVV9ESVNQTEFZX1dBS0VfT0ZGICYmICFiYXNlLmRpc3BsYXlfd2FrZSk7CiAgICBjb25zdCBhdXRvIG9mZiA9IHNoZW5nX2dwdV9kY3ZzX2VmZmVjdGl2ZV9jb25maWdfZXgoJmJhc2UsIFNIRU5HX0dQVV9QTV9BVVRPLCBmYWxzZSwgMCwgZmFsc2UpOwogICAgQ0hFQ0soIW9mZi5kaXNwbGF5X3dha2UgJiYgIXNoZW5nX2dwdV9kY3ZzX2VsaWdpYmxlKCZvZmYsIGZhbHNlLCA2MDAwMCwgMykpOwoKICAgIC8vIE1vZGUgMiAoQUxXQVlTKTogYWN0aXZlIG9uIGRlc2t0b3AgQU5EIGdhbWluZyAoQVVUTy9ISUdIX1BPV0VSLCBub21pbmFsKSwgc3RpbGwgc3VwcHJlc3NlZCBieSBMUE0vcGFuZWxfb2ZmL3RoZXJtYWwuCiAgICBzaGVuZ19ncHVfZGN2c19zZXRfZGlzcGxheV93YWtlX21vZGUoJmJhc2UsIFNIRU5HX0dQVV9ESVNQTEFZX1dBS0VfQUxXQVlTKTsKICAgIENIRUNLKGJhc2UuZGlzcGxheV93YWtlX21vZGUgPT0gU0hFTkdfR1BVX0RJU1BMQVlfV0FLRV9BTFdBWVMgJiYgYmFzZS5kaXNwbGF5X3dha2UpOwogICAgY29uc3QgYXV0byBhbHdheXNHYW1lID0gc2hlbmdfZ3B1X2RjdnNfZWZmZWN0aXZlX2NvbmZpZ19leCgmYmFzZSwgU0hFTkdfR1BVX1BNX0FVVE8sIGZhbHNlLCAwLCB0cnVlKTsKICAgIENIRUNLKGFsd2F5c0dhbWUuZGlzcGxheV93YWtlICYmIHNoZW5nX2dwdV9kY3ZzX2VsaWdpYmxlKCZhbHdheXNHYW1lLCBmYWxzZSwgNjAwMDAsIDMpKTsKICAgIHN0ID0ge307CiAgICBpbiA9IG1ha2VJbigzKTsKICAgIGluLmRpc3BfYWdlX25zID0gNTAwMDAwMHVsbDsKICAgIGQgPSBzaGVuZ19ncHVfZGN2c19kZWNpZGUoJmFsd2F5c0dhbWUsICZpbiwgJnN0KTsKICAgIENIRUNLKGQud2FudCA9PSBTSEVOR19HUFVfVE9QICYmIGQuZGlzcGxheV9ib29zdGVkKTsKICAgIENIRUNLKHNoZW5nX2dwdV9kY3ZzX2VmZmVjdGl2ZV9jb25maWdfZXgoJmJhc2UsIFNIRU5HX0dQVV9QTV9ISUdIX1BPV0VSLCBmYWxzZSwgMCwgdHJ1ZSkuZGlzcGxheV93YWtlKTsKICAgIENIRUNLKCFzaGVuZ19ncHVfZGN2c19lZmZlY3RpdmVfY29uZmlnX2V4KCZiYXNlLCBTSEVOR19HUFVfUE1fTE9XX1BPV0VSLCBmYWxzZSwgMCwgZmFsc2UpLmRpc3BsYXlfd2FrZSk7CiAgICBDSEVDSyghc2hlbmdfZ3B1X2RjdnNfZWZmZWN0aXZlX2NvbmZpZ19leCgmYmFzZSwgU0hFTkdfR1BVX1BNX0FVVE8sIHRydWUsIDAsIGZhbHNlKS5kaXNwbGF5X3dha2UpOwogICAgQ0hFQ0soIXNoZW5nX2dwdV9kY3ZzX2VmZmVjdGl2ZV9jb25maWdfZXgoJmJhc2UsIFNIRU5HX0dQVV9QTV9BVVRPLCBmYWxzZSwgMSwgZmFsc2UpLmRpc3BsYXlfd2FrZSk7CgogICAgLy8gT3V0LW9mLXJhbmdlIG1vZGUgY2xhbXBzIHNhZmVseSB0byBBTFdBWVMuCiAgICBzaGVuZ19ncHVfZGN2c19zZXRfZGlzcGxheV93YWtlX21vZGUoJmJhc2UsIDk5dSk7CiAgICBDSEVDSyhiYXNlLmRpc3BsYXlfd2FrZV9tb2RlID09IFNIRU5HX0dQVV9ESVNQTEFZX1dBS0VfQUxXQVlTICYmIGJhc2UuZGlzcGxheV93YWtlKTsKfQp9IC8vIG5hbWVzcGFjZQoKaW50IG1haW4oKSB7CiAgICB0ZXN0QmFsYW5jZWRMb3dQb3dlcigpOwogICAgdGVzdFBhbmVsT2ZmUG9saWN5KCk7CiAgICB0ZXN0VGhlcm1hbENvb2xkb3duVG9MMUFuZFByZXNzdXJlQ2VpbGluZ3MoKTsKICAgIHRlc3REZXNrdG9wQXdhcmVUcmlTdGF0ZURpc3BsYXlXYWtlKCk7CiAgICBpZiAoZ0ZhaWxzKSB7CiAgICAgICAgc3RkOjpmcHJpbnRmKHN0ZGVyciwgImdwdV9kY3ZzX3BvbGljeV9leHRlbmRlZF9ob3N0OiAlZCBmYWlsdXJlc1xuIiwgZ0ZhaWxzKTsKICAgICAgICByZXR1cm4gMTsKICAgIH0KICAgIHN0ZDo6cHJpbnRmKCJQQVNTOiBncHVfZGN2c19wb2xpY3lfZXh0ZW5kZWRfaG9zdCAoTFBNLCBQYW5lbE9mZiwgVGhlcm1hbCBMMSwgUHJlc3N1cmUgY2VpbGluZ3MsIFRyaS1zdGF0ZSBEaXNwbGF5V2FrZSlcbiIpOwogICAgcmV0dXJuIDA7Cn0KIiIiCgpDT01NT04gPSBbCiAgICAiY2xhbmcrKyIsCiAgICAiLXN0ZD1jKysxNyIsCiAgICAiLU8yIiwKICAgICItZyIsCiAgICAiLVdhbGwiLAogICAgIi1XZXh0cmEiLAogICAgIi1XZXJyb3IiLAogICAgIi1mc2FuaXRpemU9YWRkcmVzcyx1bmRlZmluZWQiLAogICAgIi1mbm8tb21pdC1mcmFtZS1wb2ludGVyIiwKXQoKd2l0aCB0ZW1wZmlsZS5UZW1wb3JhcnlEaXJlY3RvcnkoKSBhcyB0bXA6CiAgICB0bXBfcGF0aCA9IHBhdGhsaWIuUGF0aCh0bXApCiAgICBleGUgPSB0bXBfcGF0aCAvICJncHVfZGN2c19wb2xpY3lfaG9zdCIKICAgIHN1YnByb2Nlc3MucnVuKENPTU1PTiArIFtzdHIoU1JDKSwgIi1vIiwgc3RyKGV4ZSldLCBjaGVjaz1UcnVlKQogICAgc3VicHJvY2Vzcy5ydW4oW3N0cihleGUpXSwgY2hlY2s9VHJ1ZSkKCiAgICBleHRfc3JjID0gdG1wX3BhdGggLyAiZ3B1X2RjdnNfcG9saWN5X2V4dGVuZGVkX2hvc3QuY3BwIgogICAgZXh0X2V4ZSA9IHRtcF9wYXRoIC8gImdwdV9kY3ZzX3BvbGljeV9leHRlbmRlZF9ob3N0IgogICAgZXh0X3NyYy53cml0ZV90ZXh0KEVYVEVOREVEX1RFU1QpCiAgICBzdWJwcm9jZXNzLnJ1bihDT01NT04gKyBbIi1JIiwgc3RyKFBBQ0tBR0UpLCBzdHIoZXh0X3NyYyksICItbyIsIHN0cihleHRfZXhlKV0sIGNoZWNrPVRydWUpCiAgICBzdWJwcm9jZXNzLnJ1bihbc3RyKGV4dF9leGUpXSwgY2hlY2s9VHJ1ZSkKCg==
+#!/usr/bin/env python3
+"""Host ASan/UBSan test for the SM8550 GPU DCVS policy (package/GpuDcvsPolicy.h)."""
+import pathlib
+import subprocess
+import tempfile
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+PACKAGE = ROOT / "package"
+SRC = PACKAGE / "tests" / "gpu_dcvs_policy_host.cpp"
+
+EXTENDED_TEST = r"""// SPDX-License-Identifier: BSD-2-Clause-Patent
+#include <cstdio>
+#include <cstdlib>
+#include <cstdint>
+#include "GpuDcvsPolicy.h"
+
+namespace {
+int gFails = 0;
+#define CHECK(cond) do { \
+    if (!(cond)) { \
+        std::fprintf(stderr, "FAIL %s:%d: %s\n", __FILE__, __LINE__, #cond); \
+        ++gFails; \
+    } \
+} while (0)
+
+ShengGpuDcvsInput makeIn(unsigned cur) {
+    ShengGpuDcvsInput in = {};
+    in.cur = cur;
+    in.span_active = 1;
+    in.active = true;
+    in.busy_active = true;
+    in.sum_busy = 1600000ull;
+    in.sum_ns = 16000000ull;
+    in.need_mhz = 100ull;
+    in.peak_mhz = 100ull;
+    in.disp_age_ns = UINT64_MAX;
+    in.gpu_mc = 60000;
+    return in;
+}
+
+void testBalancedLowPower() {
+    const auto base = sheng_gpu_dcvs_make_config(3, 6, 400, true, 95, 5);
+    const auto lpm = sheng_gpu_dcvs_effective_config(&base, SHENG_GPU_PM_LOW_POWER, false, 0);
+    CHECK(lpm.floor == 1 && lpm.active_floor == 3 && lpm.max_level == 5);
+    CHECK(!lpm.display_wake && !lpm.allow_boost && lpm.thermal_floor == 1);
+
+    ShengGpuDcvsState st = {};
+    // 90% load caps at L5 (475 MHz / 6.07 GB/s, no ACV L8).
+    auto in = makeIn(3);
+    in.sum_busy = 14400000ull;
+    auto d = sheng_gpu_dcvs_decide(&lpm, &in, &st);
+    CHECK(d.want == 5 && d.reason == 1);
+
+    // Touch boost and display-wait boost are disabled in Balanced Low Power.
+    in = makeIn(3);
+    in.touch_active = true;
+    in.disp_age_ns = 10000000ull;
+    d = sheng_gpu_dcvs_decide(&lpm, &in, &st);
+    CHECK(d.want == 3 && !d.display_boosted);
+    CHECK(!sheng_gpu_dcvs_eligible(&lpm, false, 60000, 3));
+
+    // Dropping from L8 immediately enforces max_level=5.
+    in = makeIn(8);
+    d = sheng_gpu_dcvs_decide(&lpm, &in, &st);
+    CHECK(d.want == 5);
+
+    // Idle drops cleanly to L1 (220 MHz / 2.14 GB/s).
+    in = makeIn(3);
+    in.span_active = 0;
+    in.active = false;
+    in.busy_active = false;
+    in.sum_busy = 0;
+    in.quiet_ns = 200000000ull;
+    d = sheng_gpu_dcvs_decide(&lpm, &in, &st);
+    CHECK(d.want == 1 && d.rested && d.reason == 4);
+}
+
+void testPanelOffPolicy() {
+    const auto base = sheng_gpu_dcvs_make_config(3, 6, 400, true, 95, 5);
+    const auto poff = sheng_gpu_dcvs_effective_config(&base, SHENG_GPU_PM_AUTO, true, 0);
+    CHECK(poff.floor == 1 && poff.active_floor == 1 && poff.max_level == 3);
+    CHECK(!poff.display_wake && !poff.allow_boost);
+    CHECK(sheng_gpu_dcvs_poll_ms(true, false, false) == 100u);
+    CHECK(sheng_gpu_dcvs_poll_ms(true, true, false) == 250u);
+    CHECK(sheng_gpu_dcvs_poll_ms(false, false, false) == 16u);
+    CHECK(sheng_gpu_dcvs_poll_ms(false, true, false) == 100u);
+
+    ShengGpuDcvsState st = {};
+    auto in = makeIn(6);
+    in.sum_busy = 14400000ull;
+    in.touch_active = true;
+    in.disp_age_ns = 5000000ull;
+    auto d = sheng_gpu_dcvs_decide(&poff, &in, &st);
+    CHECK(d.want == 3 && !d.display_boosted);
+
+    in = makeIn(3);
+    in.span_active = 0;
+    in.active = false;
+    in.busy_active = false;
+    in.sum_busy = 0;
+    in.quiet_ns = 80000000ull;
+    d = sheng_gpu_dcvs_decide(&poff, &in, &st);
+    CHECK(d.want == 1 && d.rested);
+}
+
+void testThermalCooldownToL1AndPressureCeilings() {
+    const auto base = sheng_gpu_dcvs_make_config(3, 6, 400, true, 95, 5);
+    const auto effAuto = sheng_gpu_dcvs_effective_config(&base, SHENG_GPU_PM_AUTO, false, 0);
+    CHECK(effAuto.floor == 3 && effAuto.active_floor == 6 && effAuto.max_level == 8 && effAuto.thermal_floor == 1);
+    CHECK(effAuto.display_wake && effAuto.allow_boost);
+
+    // GPU TSENS >= 95 C under runtime effective config cools all the way down to L1 (220 MHz), NOT stopping at L3!
+    ShengGpuDcvsState st = {};
+    auto in = makeIn(8);
+    in.sum_busy = 14400000ull;
+    in.gpu_mc = 95000;
+    auto d = sheng_gpu_dcvs_decide(&effAuto, &in, &st);
+    CHECK(d.want == 1 && d.cooling_sample && st.cooling);
+
+    // Holds cooling latch at 91 C (> 90 C resume) at L1.
+    in.gpu_mc = 91000;
+    d = sheng_gpu_dcvs_decide(&effAuto, &in, &st);
+    CHECK(d.want == 1 && d.cooling_sample && st.cooling);
+
+    // Recovers cleanly at 90 C.
+    in.gpu_mc = 90000;
+    d = sheng_gpu_dcvs_decide(&effAuto, &in, &st);
+    CHECK(d.want == 8 && !d.cooling_sample && !st.cooling);
+
+    // Default decoupled mode (gpu-dcvs-cpuss-cap=0): thermal_level 1/2 (CPUSS Moderate/Heavy) do NOT
+    // clamp GPU max_level, leaving Adreno 740 governed by its own GPU-die thermal curve (90.5..95 C).
+    // Safety clamps at thermal_level >= 3 (Trapping->L2, Sleeping->L1) remain strictly enforced!
+    const unsigned decoupledMax[5] = {8, 8, 8, 2, 1};
+    for (uint32_t lvl = 0; lvl <= 4; ++lvl) {
+        const auto cfg = sheng_gpu_dcvs_effective_config(&base, SHENG_GPU_PM_HIGH_POWER, false, lvl);
+        CHECK(cfg.max_level == decoupledMax[lvl]);
+        if (lvl <= 2) {
+            CHECK(cfg.floor == base.floor && cfg.active_floor == base.active_floor && cfg.allow_boost);
+        } else {
+            CHECK(cfg.floor == 1 && cfg.active_floor == 1 && !cfg.allow_boost);
+        }
+        ShengGpuDcvsState lst = {};
+        auto hi = makeIn(8);
+        hi.sum_busy = 14400000ull;
+        hi.gpu_mc = 88800; // realistic sustained AAA gaming GPU die temp (< 90.5 C)
+        auto res = sheng_gpu_dcvs_decide(&cfg, &hi, &lst);
+        CHECK(res.want == decoupledMax[lvl]);
+    }
+
+    // Even under thermal_level == 2 (decoupled), GPU's own die curve STILL ramps down (92 C) and cools to L1 (>= 95 C)!
+    {
+        const auto lvl2 = sheng_gpu_dcvs_effective_config(&base, SHENG_GPU_PM_AUTO, false, 2);
+        CHECK(lvl2.max_level == 8 && lvl2.thermal_floor == 1);
+        ShengGpuDcvsState lst = {};
+        auto hi = makeIn(8);
+        hi.sum_busy = 14400000ull;
+        hi.gpu_mc = 88800;
+        auto res = sheng_gpu_dcvs_decide(&lvl2, &hi, &lst);
+        CHECK(res.want == 8 && !res.warm_capped && !res.cooling_sample);
+        hi.gpu_mc = 92000;
+        res = sheng_gpu_dcvs_decide(&lvl2, &hi, &lst);
+        CHECK(res.want < 8 && res.warm_capped && !res.cooling_sample);
+        hi.gpu_mc = 95000;
+        res = sheng_gpu_dcvs_decide(&lvl2, &hi, &lst);
+        CHECK(res.want == 1 && res.cooling_sample && lst.cooling);
+        hi.gpu_mc = 90000;
+        res = sheng_gpu_dcvs_decide(&lvl2, &hi, &lst);
+        CHECK(res.want == 8 && !res.cooling_sample && !lst.cooling);
+    }
+
+    // Rollback mode (gpu-dcvs-cpuss-cap=1): restores legacy CPUSS pressure ceilings {8, 6, 4, 2, 1}.
+    auto legacyBase = base;
+    sheng_gpu_dcvs_set_cpuss_thermal_cap(&legacyBase, true);
+    CHECK(legacyBase.cpuss_thermal_cap);
+    const unsigned legacyMax[5] = {8, 6, 4, 2, 1};
+    for (uint32_t lvl = 0; lvl <= 4; ++lvl) {
+        const auto cfg = sheng_gpu_dcvs_effective_config(&legacyBase, SHENG_GPU_PM_HIGH_POWER, false, lvl);
+        CHECK(cfg.max_level == legacyMax[lvl]);
+        if (lvl == 2) {
+            CHECK(cfg.floor == 1 && cfg.active_floor == 3 && !cfg.allow_boost);
+        }
+        ShengGpuDcvsState lst = {};
+        auto hi = makeIn(8);
+        hi.sum_busy = 14400000ull;
+        hi.gpu_mc = 60000;
+        auto res = sheng_gpu_dcvs_decide(&cfg, &hi, &lst);
+        CHECK(res.want == legacyMax[lvl]);
+    }
+}
+
+void testDesktopAwareTriStateDisplayWake() {
+    // Mode 1 (default): desktop-only display-wake (active_min=3, idle_ms=400).
+    auto base = sheng_gpu_dcvs_make_config(3, 3, 400, true, 95, 5);
+    sheng_gpu_dcvs_set_display_wake_mode(&base, SHENG_GPU_DISPLAY_WAKE_DESKTOP);
+    CHECK(base.display_wake_mode == SHENG_GPU_DISPLAY_WAKE_DESKTOP && base.display_wake);
+
+    // Desktop idle/click (!active_gpu_render, AUTO, !panel_off, thermal_level=0):
+    // eligible to wake out of 100 ms sleep at L3, boosts to L8 (680 MHz) when disp_age <= 250 ms,
+    // and drops cleanly back to L3 after 400 ms idle.
+    const auto desk = sheng_gpu_dcvs_effective_config_ex(&base, SHENG_GPU_PM_AUTO, false, 0, false);
+    CHECK(desk.display_wake && desk.allow_boost && desk.floor == 3 && desk.active_floor == 3);
+    CHECK(sheng_gpu_dcvs_eligible(&desk, false, 60000, 3));
+    ShengGpuDcvsState st = {};
+    auto in = makeIn(3);
+    in.disp_age_ns = 10000000ull; // 10 ms <= 250 ms
+    auto d = sheng_gpu_dcvs_decide(&desk, &in, &st);
+    CHECK(d.want == SHENG_GPU_TOP && d.reason == 1 && d.display_boosted);
+
+    // After 400 ms quiet, drops cleanly back to L3 floor.
+    in = makeIn(8);
+    in.span_active = 0;
+    in.active = false;
+    in.busy_active = false;
+    in.sum_busy = 0;
+    in.quiet_ns = 400000000ull;
+    in.disp_age_ns = 400000000ull;
+    d = sheng_gpu_dcvs_decide(&desk, &in, &st);
+    CHECK(d.want == 3 && d.rested && d.reason == 4 && !d.display_boosted);
+
+    // Sustained 3D gaming (active_gpu_render=true): display_wake suppressed, preserving PR #177 smooth DCVS.
+    const auto game = sheng_gpu_dcvs_effective_config_ex(&base, SHENG_GPU_PM_AUTO, false, 0, true);
+    CHECK(!game.display_wake && game.allow_boost);
+    CHECK(!sheng_gpu_dcvs_eligible(&game, false, 60000, 3));
+    st = {};
+    in = makeIn(3);
+    in.disp_age_ns = 5000000ull;
+    d = sheng_gpu_dcvs_decide(&game, &in, &st);
+    CHECK(d.want == 3 && !d.display_boosted);
+
+    // Mode 1 also suppressed under LPM, HIGH_POWER, panel_off, and thermal_level >= 1.
+    CHECK(!sheng_gpu_dcvs_effective_config_ex(&base, SHENG_GPU_PM_LOW_POWER, false, 0, false).display_wake);
+    CHECK(!sheng_gpu_dcvs_effective_config_ex(&base, SHENG_GPU_PM_HIGH_POWER, false, 0, false).display_wake);
+    CHECK(!sheng_gpu_dcvs_effective_config_ex(&base, SHENG_GPU_PM_AUTO, true, 0, false).display_wake);
+    for (uint32_t lvl = 1; lvl <= 4; ++lvl) {
+        CHECK(!sheng_gpu_dcvs_effective_config_ex(&base, SHENG_GPU_PM_AUTO, false, lvl, false).display_wake);
+    }
+
+    // Rollback mode 0 (OFF): always disabled even on nominal AUTO desktop.
+    sheng_gpu_dcvs_set_display_wake_mode(&base, SHENG_GPU_DISPLAY_WAKE_OFF);
+    CHECK(base.display_wake_mode == SHENG_GPU_DISPLAY_WAKE_OFF && !base.display_wake);
+    const auto off = sheng_gpu_dcvs_effective_config_ex(&base, SHENG_GPU_PM_AUTO, false, 0, false);
+    CHECK(!off.display_wake && !sheng_gpu_dcvs_eligible(&off, false, 60000, 3));
+
+    // Mode 2 (ALWAYS): active on desktop AND gaming (AUTO/HIGH_POWER, nominal), still suppressed by LPM/panel_off/thermal.
+    sheng_gpu_dcvs_set_display_wake_mode(&base, SHENG_GPU_DISPLAY_WAKE_ALWAYS);
+    CHECK(base.display_wake_mode == SHENG_GPU_DISPLAY_WAKE_ALWAYS && base.display_wake);
+    const auto alwaysGame = sheng_gpu_dcvs_effective_config_ex(&base, SHENG_GPU_PM_AUTO, false, 0, true);
+    CHECK(alwaysGame.display_wake && sheng_gpu_dcvs_eligible(&alwaysGame, false, 60000, 3));
+    st = {};
+    in = makeIn(3);
+    in.disp_age_ns = 5000000ull;
+    d = sheng_gpu_dcvs_decide(&alwaysGame, &in, &st);
+    CHECK(d.want == SHENG_GPU_TOP && d.display_boosted);
+    CHECK(sheng_gpu_dcvs_effective_config_ex(&base, SHENG_GPU_PM_HIGH_POWER, false, 0, true).display_wake);
+    CHECK(!sheng_gpu_dcvs_effective_config_ex(&base, SHENG_GPU_PM_LOW_POWER, false, 0, false).display_wake);
+    CHECK(!sheng_gpu_dcvs_effective_config_ex(&base, SHENG_GPU_PM_AUTO, true, 0, false).display_wake);
+    CHECK(!sheng_gpu_dcvs_effective_config_ex(&base, SHENG_GPU_PM_AUTO, false, 1, false).display_wake);
+
+    // Out-of-range mode clamps safely to ALWAYS.
+    sheng_gpu_dcvs_set_display_wake_mode(&base, 99u);
+    CHECK(base.display_wake_mode == SHENG_GPU_DISPLAY_WAKE_ALWAYS && base.display_wake);
+}
+} // namespace
+
+int main() {
+    testBalancedLowPower();
+    testPanelOffPolicy();
+    testThermalCooldownToL1AndPressureCeilings();
+    testDesktopAwareTriStateDisplayWake();
+    if (gFails) {
+        std::fprintf(stderr, "gpu_dcvs_policy_extended_host: %d failures\n", gFails);
+        return 1;
+    }
+    std::printf("PASS: gpu_dcvs_policy_extended_host (LPM, PanelOff, Thermal L1, Pressure ceilings, Tri-state DisplayWake)\n");
+    return 0;
+}
+"""
+
+COMMON = [
+    "clang++",
+    "-std=c++17",
+    "-O2",
+    "-g",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-fsanitize=address,undefined",
+    "-fno-omit-frame-pointer",
+]
+
+with tempfile.TemporaryDirectory() as tmp:
+    tmp_path = pathlib.Path(tmp)
+    exe = tmp_path / "gpu_dcvs_policy_host"
+    subprocess.run(COMMON + [str(SRC), "-o", str(exe)], check=True)
+    subprocess.run([str(exe)], check=True)
+
+    ext_src = tmp_path / "gpu_dcvs_policy_extended_host.cpp"
+    ext_exe = tmp_path / "gpu_dcvs_policy_extended_host"
+    ext_src.write_text(EXTENDED_TEST)
+    subprocess.run(COMMON + ["-I", str(PACKAGE), str(ext_src), "-o", str(ext_exe)], check=True)
+    subprocess.run([str(ext_exe)], check=True)
+

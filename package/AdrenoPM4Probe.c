@@ -1,1 +1,72 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVCAqLwojaW5jbHVkZSAiQWRyZW5vUE00LmgiCiNpbmNsdWRlIDxwZXhwZXJ0L3BleHBlcnQuaD4KI2luY2x1ZGUgPGxpYmtlcm4vbGlia2Vybi5oPgojaWYgREVWRUxPUE1FTlQgfHwgREVCVUcKdm9sYXRpbGUgaW50IG5hdGl2ZV9hZHJlbm9fcG00X3N0YXR1cyA9IC0xOwp2b2xhdGlsZSB1aW50MzJfdCBuYXRpdmVfYWRyZW5vX3BtNF9wYWNrZXRzOwp2b2xhdGlsZSB1aW50MzJfdCBuYXRpdmVfYWRyZW5vX3BtNF9yZWZ1c2FsX21hc2s7CnZvbGF0aWxlIHVpbnQzMl90IG5hdGl2ZV9hZHJlbm9fcG00X291dHB1dF9wcmVzZXJ2ZWQ7CnZvbGF0aWxlIHVpbnQzMl90IG5hdGl2ZV9hZHJlbm9fcG00X2JpdF9yZWZ1c2FsczsKdm9sYXRpbGUgdWludDMyX3QgbmF0aXZlX2FkcmVub19wbTRfaW5wdXRfcHJlc2VydmVkOwpfX2F0dHJpYnV0ZV9fKChub2lubGluZSkpIHZvaWQgbmF0aXZlX2FkcmVub19wbTRfY2hlY2twb2ludCh2b2lkKQp7CiAgICBfX2FzbV9fIHZvbGF0aWxlKCIiIDo6OiAibWVtb3J5Iik7Cn0Kc3RhdGljIGJvb2wgcmVmdXNlcyhjb25zdCB1aW50MzJfdCAqd29yZHMsIHNpemVfdCBsZW5ndGgsIHNpemVfdCBjYXBhY2l0eSwgQWRyZW5vUE00U3RhdHVzIGV4cGVjdGVkKQp7CiAgICBBZHJlbm9QTTRQYWNrZXQgb3V0cHV0WzRdLCBiZWZvcmVbNF07CiAgICBzaXplX3QgY291bnQgPSAxMjM7CiAgICBtZW1zZXQob3V0cHV0LCAweGE1LCBzaXplb2Yob3V0cHV0KSk7CiAgICBtZW1jcHkoYmVmb3JlLCBvdXRwdXQsIHNpemVvZihvdXRwdXQpKTsKICAgIEFkcmVub1BNNFN0YXR1cyBzdGF0dXMgPSBBZHJlbm9QTTRQbGFuKHdvcmRzLCBsZW5ndGgsIG91dHB1dCwgY2FwYWNpdHksICZjb3VudCk7CiAgICBpZiAobWVtY21wKG91dHB1dCwgYmVmb3JlLCBzaXplb2Yob3V0cHV0KSkpIG5hdGl2ZV9hZHJlbm9fcG00X291dHB1dF9wcmVzZXJ2ZWQgPSAwOwogICAgcmV0dXJuIHN0YXR1cyA9PSBleHBlY3RlZCAmJiBjb3VudCA9PSAwOwp9CnZvaWQgbmF0aXZlX2FkcmVub19wbTRfcHJvYmUodm9pZCkKewogICAgaW50IGVuYWJsZWQgPSAwOwogICAgaWYgKCFQRV9wYXJzZV9ib290X2FyZ24oIm9mZmxpbmUtYWRyZW5vLXBtNCIsICZlbmFibGVkLCBzaXplb2YoZW5hYmxlZCkpIHx8ICFlbmFibGVkKSByZXR1cm47CiAgICB1aW50MzJfdCB3b3Jkc1s1XSA9IHswLCAweGZmZmZmZmZmLCAwLCAweDcwMDAwMDAwLCAwfTsKICAgIHVpbnQzMl90IGJlZm9yZVs1XTsKICAgIEFkcmVub1BNNFBhY2tldCBwYWNrZXRzWzNdOwogICAgc2l6ZV90IGNvdW50OwogICAgbmF0aXZlX2FkcmVub19wbTRfc3RhdHVzID0gMTsKICAgIGlmIChBZHJlbm9QTTRUeXBlNygweDEwLCAxLCB3b3JkcykgfHwgd29yZHNbMF0gIT0gMHg3MDEwMDAwMSB8fAogICAgICAgIEFkcmVub1BNNFR5cGU0KDAsIDEsIHdvcmRzICsgMikgfHwgd29yZHNbMl0gIT0gMHg0ODAwMDAwMSB8fAogICAgICAgIEFkcmVub1BNNFR5cGU3KDB4MjYsIDAsIHdvcmRzICsgNCkgfHwgd29yZHNbNF0gIT0gMHg3MDI2ODAwMCkgZ290byBkb25lOwogICAgbWVtY3B5KGJlZm9yZSwgd29yZHMsIHNpemVvZih3b3JkcykpOwogICAgbmF0aXZlX2FkcmVub19wbTRfc3RhdHVzID0gMjsKICAgIGlmIChBZHJlbm9QTTRQbGFuKHdvcmRzLCA1LCBwYWNrZXRzLCAzLCAmY291bnQpIHx8IGNvdW50ICE9IDMgfHwKICAgICAgICBwYWNrZXRzWzBdLmhlYWRlcl93b3JkICE9IDAgfHwgcGFja2V0c1swXS5pZGVudGlmaWVyICE9IDB4MTAgfHwgcGFja2V0c1swXS5wYXlsb2FkX3dvcmRzICE9IDEgfHwKICAgICAgICBwYWNrZXRzWzFdLmhlYWRlcl93b3JkICE9IDIgfHwgcGFja2V0c1sxXS50eXBlICE9IDQgfHwgcGFja2V0c1sxXS5wYXlsb2FkX3dvcmRzICE9IDEgfHwKICAgICAgICBwYWNrZXRzWzJdLmhlYWRlcl93b3JkICE9IDQgfHwgcGFja2V0c1syXS5pZGVudGlmaWVyICE9IDB4MjYgfHwgcGFja2V0c1syXS5wYXlsb2FkX3dvcmRzICE9IDApIGdvdG8gZG9uZTsKICAgIG5hdGl2ZV9hZHJlbm9fcG00X3BhY2tldHMgPSAodWludDMyX3QpY291bnQ7CiAgICBuYXRpdmVfYWRyZW5vX3BtNF9vdXRwdXRfcHJlc2VydmVkID0gMTsKICAgIGlmIChyZWZ1c2VzKHdvcmRzLCAzLCAzLCBBZHJlbm9QTTRUcnVuY2F0ZWQpKSBuYXRpdmVfYWRyZW5vX3BtNF9yZWZ1c2FsX21hc2sgfD0gMTsKICAgIGlmIChyZWZ1c2VzKHdvcmRzLCA1LCAyLCBBZHJlbm9QTTRDYXBhY2l0eSkpIG5hdGl2ZV9hZHJlbm9fcG00X3JlZnVzYWxfbWFzayB8PSAyOwogICAgdWludDMyX3QgYmFkWzVdOwogICAgbWVtY3B5KGJhZCwgd29yZHMsIHNpemVvZihiYWQpKTsKICAgIGJhZFs0XSBePSAxdSA8PCAxNTsKICAgIGlmIChyZWZ1c2VzKGJhZCwgNSwgMywgQWRyZW5vUE00SW52YWxpZEhlYWRlcikpIG5hdGl2ZV9hZHJlbm9fcG00X3JlZnVzYWxfbWFzayB8PSA0OwogICAgYmFkWzBdID0gMHhjMDAwMTAwMDsKICAgIGlmIChyZWZ1c2VzKGJhZCwgMSwgMywgQWRyZW5vUE00SW52YWxpZEhlYWRlcikpIG5hdGl2ZV9hZHJlbm9fcG00X3JlZnVzYWxfbWFzayB8PSA4OwogICAgdWludDMyX3QgaGVhZGVyID0gMHhhNWE1YTVhNTsKICAgIGlmIChBZHJlbm9QTTRUeXBlNygxMjgsIDEsICZoZWFkZXIpID09IEFkcmVub1BNNEludmFsaWRBcmd1bWVudCAmJiBoZWFkZXIgPT0gMHhhNWE1YTVhNSkKICAgICAgICBuYXRpdmVfYWRyZW5vX3BtNF9yZWZ1c2FsX21hc2sgfD0gMTY7CiAgICBpZiAoQWRyZW5vUE00VHlwZTQoMHgzZmZmZiwgMiwgJmhlYWRlcikgPT0gQWRyZW5vUE00SW52YWxpZEFyZ3VtZW50ICYmIGhlYWRlciA9PSAweGE1YTVhNWE1KQogICAgICAgIG5hdGl2ZV9hZHJlbm9fcG00X3JlZnVzYWxfbWFzayB8PSAzMjsKICAgIGZvciAodW5zaWduZWQgdHlwZSA9IDA7IHR5cGUgPCAyOyArK3R5cGUpIHsKICAgICAgICBmb3IgKHVuc2lnbmVkIGJpdCA9IDA7IGJpdCA8IDMyOyArK2JpdCkgewogICAgICAgICAgICBtZW1jcHkoYmFkLCB3b3Jkcywgc2l6ZW9mKGJhZCkpOwogICAgICAgICAgICBiYWRbdHlwZSAqIDJdIF49IDF1IDw8IGJpdDsKICAgICAgICAgICAgaWYgKHJlZnVzZXMoYmFkLCA1LCAzLCBBZHJlbm9QTTRJbnZhbGlkSGVhZGVyKSkgKytuYXRpdmVfYWRyZW5vX3BtNF9iaXRfcmVmdXNhbHM7CiAgICAgICAgfQogICAgfQogICAgbmF0aXZlX2FkcmVub19wbTRfaW5wdXRfcHJlc2VydmVkID0gIW1lbWNtcChiZWZvcmUsIHdvcmRzLCBzaXplb2Yod29yZHMpKTsKICAgIG5hdGl2ZV9hZHJlbm9fcG00X3N0YXR1cyA9IG5hdGl2ZV9hZHJlbm9fcG00X3JlZnVzYWxfbWFzayA9PSA2MyAmJiBuYXRpdmVfYWRyZW5vX3BtNF9iaXRfcmVmdXNhbHMgPT0gNjQgJiYKICAgICAgICBuYXRpdmVfYWRyZW5vX3BtNF9vdXRwdXRfcHJlc2VydmVkICYmIG5hdGl2ZV9hZHJlbm9fcG00X2lucHV0X3ByZXNlcnZlZCA/IDAgOiAzOwpkb25lOgogICAgbmF0aXZlX2FkcmVub19wbTRfY2hlY2twb2ludCgpOwp9CiNlbmRpZgo=
+/* SPDX-License-Identifier: MIT */
+#include "AdrenoPM4.h"
+#include <pexpert/pexpert.h>
+#include <libkern/libkern.h>
+#if DEVELOPMENT || DEBUG
+volatile int native_adreno_pm4_status = -1;
+volatile uint32_t native_adreno_pm4_packets;
+volatile uint32_t native_adreno_pm4_refusal_mask;
+volatile uint32_t native_adreno_pm4_output_preserved;
+volatile uint32_t native_adreno_pm4_bit_refusals;
+volatile uint32_t native_adreno_pm4_input_preserved;
+__attribute__((noinline)) void native_adreno_pm4_checkpoint(void)
+{
+    __asm__ volatile("" ::: "memory");
+}
+static bool refuses(const uint32_t *words, size_t length, size_t capacity, AdrenoPM4Status expected)
+{
+    AdrenoPM4Packet output[4], before[4];
+    size_t count = 123;
+    memset(output, 0xa5, sizeof(output));
+    memcpy(before, output, sizeof(output));
+    AdrenoPM4Status status = AdrenoPM4Plan(words, length, output, capacity, &count);
+    if (memcmp(output, before, sizeof(output))) native_adreno_pm4_output_preserved = 0;
+    return status == expected && count == 0;
+}
+void native_adreno_pm4_probe(void)
+{
+    int enabled = 0;
+    if (!PE_parse_boot_argn("offline-adreno-pm4", &enabled, sizeof(enabled)) || !enabled) return;
+    uint32_t words[5] = {0, 0xffffffff, 0, 0x70000000, 0};
+    uint32_t before[5];
+    AdrenoPM4Packet packets[3];
+    size_t count;
+    native_adreno_pm4_status = 1;
+    if (AdrenoPM4Type7(0x10, 1, words) || words[0] != 0x70100001 ||
+        AdrenoPM4Type4(0, 1, words + 2) || words[2] != 0x48000001 ||
+        AdrenoPM4Type7(0x26, 0, words + 4) || words[4] != 0x70268000) goto done;
+    memcpy(before, words, sizeof(words));
+    native_adreno_pm4_status = 2;
+    if (AdrenoPM4Plan(words, 5, packets, 3, &count) || count != 3 ||
+        packets[0].header_word != 0 || packets[0].identifier != 0x10 || packets[0].payload_words != 1 ||
+        packets[1].header_word != 2 || packets[1].type != 4 || packets[1].payload_words != 1 ||
+        packets[2].header_word != 4 || packets[2].identifier != 0x26 || packets[2].payload_words != 0) goto done;
+    native_adreno_pm4_packets = (uint32_t)count;
+    native_adreno_pm4_output_preserved = 1;
+    if (refuses(words, 3, 3, AdrenoPM4Truncated)) native_adreno_pm4_refusal_mask |= 1;
+    if (refuses(words, 5, 2, AdrenoPM4Capacity)) native_adreno_pm4_refusal_mask |= 2;
+    uint32_t bad[5];
+    memcpy(bad, words, sizeof(bad));
+    bad[4] ^= 1u << 15;
+    if (refuses(bad, 5, 3, AdrenoPM4InvalidHeader)) native_adreno_pm4_refusal_mask |= 4;
+    bad[0] = 0xc0001000;
+    if (refuses(bad, 1, 3, AdrenoPM4InvalidHeader)) native_adreno_pm4_refusal_mask |= 8;
+    uint32_t header = 0xa5a5a5a5;
+    if (AdrenoPM4Type7(128, 1, &header) == AdrenoPM4InvalidArgument && header == 0xa5a5a5a5)
+        native_adreno_pm4_refusal_mask |= 16;
+    if (AdrenoPM4Type4(0x3ffff, 2, &header) == AdrenoPM4InvalidArgument && header == 0xa5a5a5a5)
+        native_adreno_pm4_refusal_mask |= 32;
+    for (unsigned type = 0; type < 2; ++type) {
+        for (unsigned bit = 0; bit < 32; ++bit) {
+            memcpy(bad, words, sizeof(bad));
+            bad[type * 2] ^= 1u << bit;
+            if (refuses(bad, 5, 3, AdrenoPM4InvalidHeader)) ++native_adreno_pm4_bit_refusals;
+        }
+    }
+    native_adreno_pm4_input_preserved = !memcmp(before, words, sizeof(words));
+    native_adreno_pm4_status = native_adreno_pm4_refusal_mask == 63 && native_adreno_pm4_bit_refusals == 64 &&
+        native_adreno_pm4_output_preserved && native_adreno_pm4_input_preserved ? 0 : 3;
+done:
+    native_adreno_pm4_checkpoint();
+}
+#endif

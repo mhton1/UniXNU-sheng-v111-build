@@ -1,1 +1,20 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KLyogT25lIGtlcm5lbCBsb2NrIGZvciB0aGUgeWllbGRpbmcgKHN0YW5kYXJkKSBzZWN1cmUgd29ybGQgY2FsbHMgb2YgZXZlcnkgYm9hcmQgZHJpdmVyLCBhcyBMaW51eCBob2xkcyBxY29tX3NjbV9sb2NrIGFyb3VuZCBlYWNoCiAqIHlpZWxkaW5nIFNDTSBjYWxsIChxY29tX3NjbS1zbWMuYyBfX3NjbV9zbWNfZG8pOiBmcm9tIHRoZSBmaXJzdCBTTUMgdGhyb3VnaCBpdHMgSU5URVJSVVBURUQgcmVzdW1lcyBhbmQgYW55IHdhaXQtcXVldWUgcmVzdW1lcywgYW5kCiAqIHJlbGVhc2VkIGJlZm9yZSBhIGJ1c3kgY2FsbCdzIHBhdXNlLiBUaGUgc2VjdXJlIHdvcmxkIHNlcnZlcyBvbmUgeWllbGRpbmcgY2FsbCBhdCBhIHRpbWU7IGFuIHVuc2VyaWFsaXplZCBzZWNvbmQgb25lIGdldHMgYnVzeQogKiAoLTEyKSBiYWNrIHdoaWxlIHRoZSBmaXJzdCBpcyBpbnRlcnJ1cHRlZC4gRmFzdCBjYWxscyAoYml0IDMxIG9mIHRoZSBmdW5jdGlvbiBpZDogUFNDSSwgSVNfQ0FMTF9BVkFJTCwgV0FJVFFfR0VUXyopIHRha2Ugbm8gbG9jay4KICogVGhlIGxvY2sgaXMgYSBtdXRleDogY2FsbGVycyBydW4gb24gYSBrZXJuZWwgdGhyZWFkIHRoYXQgbWF5IHNsZWVwLCB3aXRoIG5vIHNwaW4gbG9jayBoZWxkIGFuZCBpbnRlcnJ1cHRzIGFuZCBwcmVlbXB0aW9uIGVuYWJsZWQuCiAqIEl0IGlzIHRoZSBpbm5lcm1vc3QgbG9jazogbm90aGluZyBlbHNlIGlzIHRha2VuIHdoaWxlIGl0IGlzIGhlbGQsIGFuZCBubyBjYWxsYmFjayBydW5zIHVuZGVyIGl0LiAqLwojaWZuZGVmIFNIRU5HX1NDTV9ICiNkZWZpbmUgU0hFTkdfU0NNX0gKI2luY2x1ZGUgPHN0ZGludC5oPgojaWZkZWYgX19jcGx1c3BsdXMKZXh0ZXJuICJDIiB7CiNlbmRpZgp2b2lkIHNoZW5nX3NjbV9sb2NrKHZvaWQpOwp2b2lkIHNoZW5nX3NjbV91bmxvY2sodm9pZCk7CnN0YXRpYyBpbmxpbmUgaW50IHNoZW5nX3NjbV95aWVsZGluZyh1aW50NjRfdCBmdW5jdGlvbikge3JldHVybiAhKGZ1bmN0aW9uICYgMHg4MDAwMDAwMHUpO30KI2lmZGVmIF9fY3BsdXNwbHVzCn0KI2VuZGlmCiNlbmRpZgo=
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+/* One kernel lock for the yielding (standard) secure world calls of every board driver, as Linux holds qcom_scm_lock around each
+ * yielding SCM call (qcom_scm-smc.c __scm_smc_do): from the first SMC through its INTERRUPTED resumes and any wait-queue resumes, and
+ * released before a busy call's pause. The secure world serves one yielding call at a time; an unserialized second one gets busy
+ * (-12) back while the first is interrupted. Fast calls (bit 31 of the function id: PSCI, IS_CALL_AVAIL, WAITQ_GET_*) take no lock.
+ * The lock is a mutex: callers run on a kernel thread that may sleep, with no spin lock held and interrupts and preemption enabled.
+ * It is the innermost lock: nothing else is taken while it is held, and no callback runs under it. */
+#ifndef SHENG_SCM_H
+#define SHENG_SCM_H
+#include <stdint.h>
+#ifdef __cplusplus
+extern "C" {
+#endif
+void sheng_scm_lock(void);
+void sheng_scm_unlock(void);
+static inline int sheng_scm_yielding(uint64_t function) {return !(function & 0x80000000u);}
+#ifdef __cplusplus
+}
+#endif
+#endif

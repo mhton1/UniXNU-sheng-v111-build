@@ -1,1 +1,86 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJXaGljaCBNZXRhbCBtZXRob2RzIHRoZSB0YXJnZXQncyBRdWFydHpDb3JlIGNhbiBzZW5kIHRvIGVhY2gga2luZCBvZiBNZXRhbCBvYmplY3QgKHN0YXRpYywgcmVhZHMgb25seSkuCgpUaGUgc2VsZWN0b3IgcmVmZXJlbmNlcyAoX19vYmpjX3NlbHJlZnMpIG9mIHRoZSB1bmNoYW5nZWQgUXVhcnR6Q29yZSBpbiB0aGUgdGFyZ2V0J3MgZHlsZCBzaGFyZWQgY2FjaGUsIGludGVyc2VjdGVkIHdpdGggdGhlIG1ldGhvZCBuYW1lcwp0aGUgQXBwbGUgQTEwIGRyaXZlcidzIGNsYXNzZXMgYW5kIHRoZWlyIE1ldGFsIGFuY2VzdG9ycyBpbXBsZW1lbnQgKGRlY29kZWQgd2l0aCB0aGUgc2FtZSBwaW5uZWQgbWV0YWRhdGEgbGF5b3V0cyBhcwphdWRpdC10YXJnZXQtbWV0YWwtZGV2aWNlLnB5KS4gQSByZWZlcmVuY2UgcHJvdmVzIFF1YXJ0ekNvcmUgKmNhbiogc2VuZCB0aGUgbWVzc2FnZTsgd2hldGhlciB0aGUgc3lzdGVtIFVJJ3MgcGF0aHMgZG8gaXMgZm9yIGEgcnVuIHRvCnNob3cuIE91dHB1dDogYnVpbGQvZ3B1LWFuYWx5c2lzL3F1YXJ0emNvcmUtbWV0YWwtY2FsbHMuanNvbiAoaWdub3JlZCkgYW5kIGEgc3VtbWFyeSBwZXIgb2JqZWN0IGtpbmQuIiIiCmltcG9ydCBqc29uCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgcnVucHkKaW1wb3J0IHN0cnVjdAoKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdCk9VVCA9IFJPT1QgLyAnYnVpbGQvZ3B1LWFuYWx5c2lzJwpkZXZpY2UgPSBydW5weS5ydW5fcGF0aChzdHIoUk9PVCAvICdzY3JpcHRzL2F1ZGl0LXRhcmdldC1tZXRhbC1kZXZpY2UucHknKSkKc3VyZmFjZSA9IHJ1bnB5LnJ1bl9wYXRoKHN0cihST09UIC8gJ3NjcmlwdHMvYXVkaXQtbWV0YWwtYXBpLXN1cmZhY2UucHknKSwgcnVuX25hbWU9J3N1cmZhY2UnKQpjbHMsIHN5bWJvbCwgcG9pbnRlciA9IGRldmljZVsnY2xzJ10sIGRldmljZVsnc3ltYm9sJ10sIGRldmljZVsncG9pbnRlciddCgojIFRoZSBBMTAgZHJpdmVyJ3MgY29uY3JldGUgY2xhc3NlcyBmb3IgZWFjaCBvYmplY3Qga2luZDsgdGhlaXIgYW5jZXN0cnkgcmVhY2hlcyBNZXRhbCdzIG93biBiYXNlIGNsYXNzZXMuCktJTkRTID0gewogICAgJ2RldmljZSc6ICdBR1hBMTBGYW1pbHlEZXZpY2UnLCAndGV4dHVyZSc6ICdBR1hBMTBGYW1pbHlUZXh0dXJlJywgJ2J1ZmZlcic6ICdBR1hBMTBGYW1pbHlCdWZmZXInLAogICAgJ2hlYXAnOiAnQUdYQTEwRmFtaWx5SGVhcCcsICdjb21tYW5kIHF1ZXVlJzogJ0FHWEExMEZhbWlseUNvbW1hbmRRdWV1ZScsICdjb21tYW5kIGJ1ZmZlcic6ICdBR1hBMTBGYW1pbHlDb21tYW5kQnVmZmVyJywKICAgICdyZW5kZXIgZW5jb2Rlcic6ICdBR1hBMTBGYW1pbHlSZW5kZXJDb250ZXh0JywgJ2JsaXQgZW5jb2Rlcic6ICdBR1hBMTBGYW1pbHlCbGl0Q29udGV4dCcsCiAgICAnY29tcHV0ZSBlbmNvZGVyJzogJ0FHWEExMEZhbWlseUNvbXB1dGVDb250ZXh0JywgJ3JlbmRlciBwaXBlbGluZSc6ICdBR1hBMTBGYW1pbHlSZW5kZXJQaXBlbGluZScsCiAgICAnY29tcHV0ZSBwaXBlbGluZSc6ICdBR1hBMTBGYW1pbHlDb21wdXRlUGlwZWxpbmUnLCAnc2FtcGxlcic6ICdBR1hBMTBGYW1pbHlTYW1wbGVyJywKICAgICdkZXB0aCBzdGVuY2lsJzogJ0FHWEExMEZhbWlseURlcHRoU3RlbmNpbFN0YXRlJywKICAgICMgTWV0YWwncyBvd24gY2xhc3NlcyB3aGVyZSB0aGUgZHJpdmVyIGFkZHMgbm9uZS4KICAgICdsaWJyYXJ5JzogJ19NVExMaWJyYXJ5JywgJ2Z1bmN0aW9uJzogJ19NVExGdW5jdGlvbicsICdiaW5hcnkgYXJjaGl2ZSc6ICdfTVRMQmluYXJ5QXJjaGl2ZScsCn0KCgpkZWYgYW5jZXN0cnkobmFtZSk6CiAgICB0cnk6CiAgICAgICAgYWRkcmVzcyA9IHN5bWJvbCgnX09CSkNfQ0xBU1NfJF8nICsgbmFtZSkKICAgIGV4Y2VwdCBTeXN0ZW1FeGl0OgogICAgICAgIHJldHVybiBOb25lCiAgICBjaGFpbiA9IFtdCiAgICB3aGlsZSBhZGRyZXNzIGFuZCBsZW4oY2hhaW4pIDwgMTY6CiAgICAgICAgaXRlbSA9IGNscyhhZGRyZXNzKQogICAgICAgIGNoYWluLmFwcGVuZChpdGVtKQogICAgICAgIGFkZHJlc3MgPSBpdGVtWydzdXBlcmNsYXNzJ10KICAgIHJldHVybiBjaGFpbgoKCmRlZiBxdWFydHpjb3JlX3NlbHJlZnMoKToKICAgIGNhY2hlX21haW4sIHJlYWQsIHBvaW50ZXJfLCBjc3RyaW5nID0gc3VyZmFjZVsnY2FjaGUnXSgpCiAgICB0YWJsZSwgY291bnQgPSBzdHJ1Y3QudW5wYWNrX2Zyb20oJzwyUScsIGNhY2hlX21haW4sIDEzNikKICAgIGZvciBpIGluIHJhbmdlKGNvdW50KToKICAgICAgICBfLCB2YSwgXywgbmFtZSA9IHN0cnVjdC51bnBhY2tfZnJvbSgnPDE2c1EySScsIGNhY2hlX21haW4sIHRhYmxlICsgMzIgKiBpKQogICAgICAgIHRpdGxlID0gY2FjaGVfbWFpbltuYW1lOmNhY2hlX21haW4uZmluZChiJ1wwJywgbmFtZSldLmRlY29kZSgpCiAgICAgICAgaWYgdGl0bGUgIT0gJy9TeXN0ZW0vTGlicmFyeS9GcmFtZXdvcmtzL1F1YXJ0ekNvcmUuZnJhbWV3b3JrL1F1YXJ0ekNvcmUnOgogICAgICAgICAgICBjb250aW51ZQogICAgICAgIGhlYWRlciA9IHJlYWQodmEsIDMyKQogICAgICAgIHNpemUsID0gc3RydWN0LnVucGFja19mcm9tKCc8SScsIGhlYWRlciwgMjApCiAgICAgICAgaW1hZ2UgPSBzdXJmYWNlWydtYWNobyddKGhlYWRlciArIHJlYWQodmEgKyAzMiwgc2l6ZSkpCiAgICAgICAgcmVmcyA9IHNldCgpCiAgICAgICAgZm9yIHNlZ21lbnQgaW4gaW1hZ2VbJ3NlZ21lbnRzJ106CiAgICAgICAgICAgIGZvciBzZWN0aW9uIGluIHNlZ21lbnRbJ3NlY3Rpb25zJ106CiAgICAgICAgICAgICAgICBpZiBzZWN0aW9uWyduYW1lJ10gPT0gJ19fb2JqY19zZWxyZWZzJzoKICAgICAgICAgICAgICAgICAgICBmb3IgYXQgaW4gcmFuZ2Uoc2VjdGlvblsndmEnXSwgc2VjdGlvblsndmEnXSArIHNlY3Rpb25bJ3NpemUnXSwgOCk6CiAgICAgICAgICAgICAgICAgICAgICAgIHRhcmdldCA9IHBvaW50ZXJfKGF0KQogICAgICAgICAgICAgICAgICAgICAgICBpZiB0YXJnZXQ6CiAgICAgICAgICAgICAgICAgICAgICAgICAgICByZWZzLmFkZChjc3RyaW5nKHRhcmdldCkpCiAgICAgICAgcmV0dXJuIHJlZnMKICAgIHJhaXNlIFN5c3RlbUV4aXQoJ1F1YXJ0ekNvcmUgbm90IGluIHRoZSBjYWNoZScpCgoKcmVmcyA9IHF1YXJ0emNvcmVfc2VscmVmcygpCnJlcG9ydCA9IHsncXVhcnR6Y29yZV9zZWxlY3Rvcl9yZWZlcmVuY2VzJzogbGVuKHJlZnMpLCAna2luZHMnOiB7fX0KZm9yIGtpbmQsIG5hbWUgaW4gS0lORFMuaXRlbXMoKToKICAgIGNoYWluID0gYW5jZXN0cnkobmFtZSkKICAgIGlmIG5vdCBjaGFpbjoKICAgICAgICByZXBvcnRbJ2tpbmRzJ11ba2luZF0gPSB7J2NsYXNzJzogbmFtZSwgJ21pc3NpbmcnOiBUcnVlfQogICAgICAgIHByaW50KCclLTE2cyAlczogY2xhc3Mgbm90IGZvdW5kJyAlIChraW5kLCBuYW1lKSkKICAgICAgICBjb250aW51ZQogICAgc2VudCA9IHt9CiAgICBmb3IgaXRlbSBpbiBjaGFpbjoKICAgICAgICBpZiBpdGVtWyduYW1lJ10gPT0gJ05TT2JqZWN0JzoKICAgICAgICAgICAgY29udGludWUKICAgICAgICBmb3IgbWV0aG9kIGluIGl0ZW1bJ21ldGhvZHMnXToKICAgICAgICAgICAgaWYgbWV0aG9kWydzZWxlY3RvciddIGluIHJlZnMgYW5kIG1ldGhvZFsnc2VsZWN0b3InXSBub3QgaW4gc2VudDoKICAgICAgICAgICAgICAgIHNlbnRbbWV0aG9kWydzZWxlY3RvciddXSA9IHsnY2xhc3MnOiBpdGVtWyduYW1lJ10sICdlbmNvZGluZyc6IG1ldGhvZFsnZW5jb2RpbmcnXX0KICAgIHJlcG9ydFsna2luZHMnXVtraW5kXSA9IHsnY2xhc3MnOiBuYW1lLCAnYW5jZXN0cnknOiBbY1snbmFtZSddIGZvciBjIGluIGNoYWluXSwgJ3NlbGVjdG9ycyc6IGRpY3Qoc29ydGVkKHNlbnQuaXRlbXMoKSkpfQogICAgcHJpbnQoJyUtMTZzICUtMzRzICU0ZCBzZWxlY3RvcnMgUXVhcnR6Q29yZSByZWZlcmVuY2VzJyAlIChraW5kLCAnIC0+ICcuam9pbihjWyduYW1lJ10gZm9yIGMgaW4gY2hhaW5bOjNdKSwgbGVuKHNlbnQpKSkKT1VULm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKKE9VVCAvICdxdWFydHpjb3JlLW1ldGFsLWNhbGxzLmpzb24nKS53cml0ZV90ZXh0KGpzb24uZHVtcHMocmVwb3J0LCBpbmRlbnQ9MSkgKyAnXG4nKQo=
+#!/usr/bin/env python3
+"""Which Metal methods the target's QuartzCore can send to each kind of Metal object (static, reads only).
+
+The selector references (__objc_selrefs) of the unchanged QuartzCore in the target's dyld shared cache, intersected with the method names
+the Apple A10 driver's classes and their Metal ancestors implement (decoded with the same pinned metadata layouts as
+audit-target-metal-device.py). A reference proves QuartzCore *can* send the message; whether the system UI's paths do is for a run to
+show. Output: build/gpu-analysis/quartzcore-metal-calls.json (ignored) and a summary per object kind."""
+import json
+from pathlib import Path
+import runpy
+import struct
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / 'build/gpu-analysis'
+device = runpy.run_path(str(ROOT / 'scripts/audit-target-metal-device.py'))
+surface = runpy.run_path(str(ROOT / 'scripts/audit-metal-api-surface.py'), run_name='surface')
+cls, symbol, pointer = device['cls'], device['symbol'], device['pointer']
+
+# The A10 driver's concrete classes for each object kind; their ancestry reaches Metal's own base classes.
+KINDS = {
+    'device': 'AGXA10FamilyDevice', 'texture': 'AGXA10FamilyTexture', 'buffer': 'AGXA10FamilyBuffer',
+    'heap': 'AGXA10FamilyHeap', 'command queue': 'AGXA10FamilyCommandQueue', 'command buffer': 'AGXA10FamilyCommandBuffer',
+    'render encoder': 'AGXA10FamilyRenderContext', 'blit encoder': 'AGXA10FamilyBlitContext',
+    'compute encoder': 'AGXA10FamilyComputeContext', 'render pipeline': 'AGXA10FamilyRenderPipeline',
+    'compute pipeline': 'AGXA10FamilyComputePipeline', 'sampler': 'AGXA10FamilySampler',
+    'depth stencil': 'AGXA10FamilyDepthStencilState',
+    # Metal's own classes where the driver adds none.
+    'library': '_MTLLibrary', 'function': '_MTLFunction', 'binary archive': '_MTLBinaryArchive',
+}
+
+
+def ancestry(name):
+    try:
+        address = symbol('_OBJC_CLASS_$_' + name)
+    except SystemExit:
+        return None
+    chain = []
+    while address and len(chain) < 16:
+        item = cls(address)
+        chain.append(item)
+        address = item['superclass']
+    return chain
+
+
+def quartzcore_selrefs():
+    cache_main, read, pointer_, cstring = surface['cache']()
+    table, count = struct.unpack_from('<2Q', cache_main, 136)
+    for i in range(count):
+        _, va, _, name = struct.unpack_from('<16sQ2I', cache_main, table + 32 * i)
+        title = cache_main[name:cache_main.find(b'\0', name)].decode()
+        if title != '/System/Library/Frameworks/QuartzCore.framework/QuartzCore':
+            continue
+        header = read(va, 32)
+        size, = struct.unpack_from('<I', header, 20)
+        image = surface['macho'](header + read(va + 32, size))
+        refs = set()
+        for segment in image['segments']:
+            for section in segment['sections']:
+                if section['name'] == '__objc_selrefs':
+                    for at in range(section['va'], section['va'] + section['size'], 8):
+                        target = pointer_(at)
+                        if target:
+                            refs.add(cstring(target))
+        return refs
+    raise SystemExit('QuartzCore not in the cache')
+
+
+refs = quartzcore_selrefs()
+report = {'quartzcore_selector_references': len(refs), 'kinds': {}}
+for kind, name in KINDS.items():
+    chain = ancestry(name)
+    if not chain:
+        report['kinds'][kind] = {'class': name, 'missing': True}
+        print('%-16s %s: class not found' % (kind, name))
+        continue
+    sent = {}
+    for item in chain:
+        if item['name'] == 'NSObject':
+            continue
+        for method in item['methods']:
+            if method['selector'] in refs and method['selector'] not in sent:
+                sent[method['selector']] = {'class': item['name'], 'encoding': method['encoding']}
+    report['kinds'][kind] = {'class': name, 'ancestry': [c['name'] for c in chain], 'selectors': dict(sorted(sent.items()))}
+    print('%-16s %-34s %4d selectors QuartzCore references' % (kind, ' -> '.join(c['name'] for c in chain[:3]), len(sent)))
+OUT.mkdir(parents=True, exist_ok=True)
+(OUT / 'quartzcore-metal-calls.json').write_text(json.dumps(report, indent=1) + '\n')

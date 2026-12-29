@@ -1,1 +1,41 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJCdWlsZCB0aGUgZGVmYXVsdC1vZmYgbmF0aXZlLVhOVSBpbmFjdGl2ZS10YWJsZS9waHlzaWNhbC1hbGxvY2F0aW9uIGZpeHR1cmUuIiIiCmltcG9ydCBoYXNobGliCmltcG9ydCBqc29uCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgc3VicHJvY2VzcwpST09UID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0Kb3V0ID0gUk9PVCAvICdidWlsZC9zbW11NGstcHJvYmUnCm91dC5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCnJlY29yZCA9IGpzb24ubG9hZHMoKFJPT1QgLyAnYnVpbGQveG51L2lvcy1vYmovREVWRUxPUE1FTlRfQVJNNjRfQkNNMjgzNy9vc2Ztay9ERVZFTE9QTUVOVC92bV9rZXJuLm8uanNvbicpLnJlYWRfdGV4dCgpLnN0cmlwKCkucnN0cmlwKCcsJykpCm9iamVjdHMgPSBbXQpmb3Igc291cmNlIGluIChST09UIC8gJ2tpdHMvQXJtU21tdTRLL0FybVNtbXU0Sy5jJywgUk9PVCAvICdraXRzL3NoZW5nL0FybVNtbXU0S1Byb2JlLmMnKToKICAgIG9iaiA9IG91dCAvIChzb3VyY2Uuc3RlbSArICcubycpCiAgICBjb21tYW5kID0gW10KICAgIGkgPSAwCiAgICB3aGlsZSBpIDwgbGVuKHJlY29yZFsnYXJndW1lbnRzJ10pOgogICAgICAgIHZhbHVlID0gcmVjb3JkWydhcmd1bWVudHMnXVtpXQogICAgICAgIGlmIHZhbHVlID09IHJlY29yZFsnZmlsZSddOgogICAgICAgICAgICBjb21tYW5kLmFwcGVuZChzdHIoc291cmNlKSkKICAgICAgICBlbGlmIHZhbHVlID09ICctbyc6CiAgICAgICAgICAgIGNvbW1hbmQgKz0gWyctbycsIHN0cihvYmopXQogICAgICAgICAgICBpICs9IDEKICAgICAgICBlbGlmIHZhbHVlIGluICgnLU1GJywgJy1NSicpOgogICAgICAgICAgICBpICs9IDEKICAgICAgICBlbGlmIHZhbHVlID09ICctWGNsYW5nJyBhbmQgcmVjb3JkWydhcmd1bWVudHMnXVtpICsgMV0uc3RhcnRzd2l0aCgnLVcnKToKICAgICAgICAgICAgaSArPSAxCiAgICAgICAgZWxpZiBub3QgdmFsdWUuc3RhcnRzd2l0aCgnLVcnKSBhbmQgdmFsdWUgbm90IGluICgnLU1EJywgJy1NUCcpOgogICAgICAgICAgICBjb21tYW5kLmFwcGVuZCh2YWx1ZSkKICAgICAgICBpICs9IDEKICAgIGNvbW1hbmQgKz0gWyctSScsIHN0cihvdXQpLCAnLUknLCBzdHIoUk9PVCAvICcuY2FjaGUveG51LXdvcmsvb3NmbWsnKSwgJy1JJywgc3RyKFJPT1QgLyAna2l0cy9Bcm1TbW11NEsnKSwgJy1XYWxsJywgJy1XZXh0cmEnLCAnLVdlcnJvcicsICctV25vLXVudXNlZC1wYXJhbWV0ZXInXQogICAgc3VicHJvY2Vzcy5ydW4oY29tbWFuZCwgY3dkPXJlY29yZFsnZGlyZWN0b3J5J10sIGNoZWNrPVRydWUpCiAgICBvYmplY3RzLmFwcGVuZChvYmopCmFyY2hpdmUgPSBvdXQgLyAnbGliQXJtU21tdTRLUHJvYmUuYScKYXJjaGl2ZS51bmxpbmsobWlzc2luZ19vaz1UcnVlKQpzdWJwcm9jZXNzLnJ1bihbJ3hjcnVuJywgJ2FyJywgJ3JjcycsIGFyY2hpdmUsICpvYmplY3RzXSwgY2hlY2s9VHJ1ZSkKKG91dCAvICdidWlsZC1yZXBvcnQuanNvbicpLndyaXRlX3RleHQoanNvbi5kdW1wcyhkaWN0KAogICAga2l0X3JldmlzaW9uPXN1YnByb2Nlc3MuY2hlY2tfb3V0cHV0KFsnZ2l0JywgJy1DJywgUk9PVCAvICdraXRzL0FybVNtbXU0SycsICdyZXYtcGFyc2UnLCAnSEVBRCddLCB0ZXh0PVRydWUpLnN0cmlwKCksCiAgICBhcmNoaXZlX3NoYTI1Nj1oYXNobGliLnNoYTI1NihhcmNoaXZlLnJlYWRfYnl0ZXMoKSkuaGV4ZGlnZXN0KCksCiAgICBvYmplY3Rfc2hhMjU2PXtwLm5hbWU6IGhhc2hsaWIuc2hhMjU2KHAucmVhZF9ieXRlcygpKS5oZXhkaWdlc3QoKSBmb3IgcCBpbiBvYmplY3RzfSwKICAgIGdwdV9leGVjdXRpb249RmFsc2UsIHN1Ym1pc3Npb25fYXV0aG9yaXplZD1GYWxzZSksIGluZGVudD0yKSArICdcbicpCnByaW50KCdQQVNTOiBuYXRpdmUgU01NVTRLIGRpYWdub3N0aWMgYXJjaGl2ZSBidWlsdDsgbm8gU01NVSBhY3RpdmF0aW9uIG9yIEdQVSBleGVjdXRpb24nKQo=
+#!/usr/bin/env python3
+"""Build the default-off native-XNU inactive-table/physical-allocation fixture."""
+import hashlib
+import json
+from pathlib import Path
+import subprocess
+ROOT = Path(__file__).resolve().parents[1]
+out = ROOT / 'build/smmu4k-probe'
+out.mkdir(parents=True, exist_ok=True)
+record = json.loads((ROOT / 'build/xnu/ios-obj/DEVELOPMENT_ARM64_BCM2837/osfmk/DEVELOPMENT/vm_kern.o.json').read_text().strip().rstrip(','))
+objects = []
+for source in (ROOT / 'kits/ArmSmmu4K/ArmSmmu4K.c', ROOT / 'kits/sheng/ArmSmmu4KProbe.c'):
+    obj = out / (source.stem + '.o')
+    command = []
+    i = 0
+    while i < len(record['arguments']):
+        value = record['arguments'][i]
+        if value == record['file']:
+            command.append(str(source))
+        elif value == '-o':
+            command += ['-o', str(obj)]
+            i += 1
+        elif value in ('-MF', '-MJ'):
+            i += 1
+        elif value == '-Xclang' and record['arguments'][i + 1].startswith('-W'):
+            i += 1
+        elif not value.startswith('-W') and value not in ('-MD', '-MP'):
+            command.append(value)
+        i += 1
+    command += ['-I', str(out), '-I', str(ROOT / '.cache/xnu-work/osfmk'), '-I', str(ROOT / 'kits/ArmSmmu4K'), '-Wall', '-Wextra', '-Werror', '-Wno-unused-parameter']
+    subprocess.run(command, cwd=record['directory'], check=True)
+    objects.append(obj)
+archive = out / 'libArmSmmu4KProbe.a'
+archive.unlink(missing_ok=True)
+subprocess.run(['xcrun', 'ar', 'rcs', archive, *objects], check=True)
+(out / 'build-report.json').write_text(json.dumps(dict(
+    kit_revision=subprocess.check_output(['git', '-C', ROOT / 'kits/ArmSmmu4K', 'rev-parse', 'HEAD'], text=True).strip(),
+    archive_sha256=hashlib.sha256(archive.read_bytes()).hexdigest(),
+    object_sha256={p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in objects},
+    gpu_execution=False, submission_authorized=False), indent=2) + '\n')
+print('PASS: native SMMU4K diagnostic archive built; no SMMU activation or GPU execution')

@@ -1,1 +1,283 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gUnVuIHRoZSBzaGlwcGluZyBiYWNrZW5kIHdpdGggdGhlIHNhbWUgTU1JTyBtb2RlbCBhcyB0aGUgYm9hcmQgc3VpdGUuCi8vIENoYW5nZSB0aGUgdHdvIGhhcmR3YXJlIGNvdW50ZXJzIGluZGVwZW5kZW50bHk7IG1hbnVhbGx5IGNsZWFyaW5nIENUTAovLyBkb2VzIG5vdCBpbXBseSBlaXRoZXIgaW50ZXJmYWNlIGFkdmFuY2VkLgojZGVmaW5lIG1haW4gc2hlbmdfZ2VuZXJhbF9iYWNrZW5kX3Rlc3RzCiNpbmNsdWRlICJzaGVuZ19kcHU5X2JhY2tlbmRfaG9zdC5jcHAiCiN1bmRlZiBtYWluCgpzdGF0aWMgY29uc3RleHByIGF1dG8gbGVmdEJhc2UgPSBzbTg1NTBfZHB1OTo6a0ludGYxQmFzZTsKc3RhdGljIGNvbnN0ZXhwciBhdXRvIHJpZ2h0QmFzZSA9IHNtODU1MF9kcHU5OjprSW50ZjJCYXNlOwpzdGF0aWMgYm9vbCBjcm9zc0R1cmluZ1dyaXRlOwpzdGF0aWMgdm9pZCBlZGdlV3JpdGUodm9pZCAqY3R4LCB1aW50MzJfdCBvZmZzZXQsIHVpbnQzMl90IHZhbHVlKSB7CiAgICBtV3JNZHAoY3R4LCBvZmZzZXQsIHZhbHVlKTsKICAgIGlmIChjcm9zc0R1cmluZ1dyaXRlICYmIG9mZnNldCA9PSBrQ3RsRmx1c2hPZmYpIHsKICAgICAgICBhdXRvICZtID0gKnN0YXRpY19jYXN0PE1vY2tSZWdzICo+KGN0eCk7CiAgICAgICAgKyttLm1kcFtsZWZ0QmFzZSArIGtJbnRmRnJhbWVDb3VudF07CiAgICAgICAgKyttLm1kcFtyaWdodEJhc2UgKyBrSW50ZkZyYW1lQ291bnRdOwogICAgICAgIGNyb3NzRHVyaW5nV3JpdGUgPSBmYWxzZTsKICAgIH0KfQoKaW50IG1haW4oKSB7CiAgICBNb2NrUmVncyBtOwogICAgZmFpbEFsbG9jID0gMjsKICAgIHNoZW5nX2RwdTlfYmFja2VuZF9wcm9iZSgpOwogICAgY29uc3QgTmF0aXZlRHB1QmFja2VuZE9wcyAqb3BzID0gc2hlbmdfZHB1OV9iYWNrZW5kX29wcygpOwogICAgYXNzZXJ0KHJlZ2lzdHJhdGlvbnMgPT0gMSAmJiBuYXRpdmVEcHVCYWNrZW5kSGFzVjIob3BzKSk7CiAgICBtLm1kcFtzbTg1NTBfZHB1OTo6bG1CYXNlKDEpICsgc204NTUwX2RwdTk6OmtMbU9wTW9kZV0gPSAxdSA8PCAzMTsKICAgIG0ubWRwW3NtODU1MF9kcHU5Ojp2aWdCYXNlKDEpICsgc204NTUwX2RwdTk6OmtTc3BwT3V0WHldID0gMTUyNDsKICAgIG0ubWRwW2xlZnRCYXNlICsga0ludGZUaW1pbmdFbl0gPSBtLm1kcFtyaWdodEJhc2UgKyBrSW50ZlRpbWluZ0VuXSA9IDE7CiAgICBhdXRvICZsZWZ0ID0gbS5tZHBbbGVmdEJhc2UgKyBrSW50ZkZyYW1lQ291bnRdOwogICAgYXV0byAmcmlnaHQgPSBtLm1kcFtyaWdodEJhc2UgKyBrSW50ZkZyYW1lQ291bnRdOwogICAgbGVmdCA9IDQyOwogICAgcmlnaHQgPSA0MTsKICAgIGdEcHU5LmlvID0geyZtLCBtUmRNZHNzLCBtV3JNZHNzLCBtUmRNZHAsIGVkZ2VXcml0ZSwgbVJkRHNpLCBtV3JEc2ksIG1Ob3csIG1IYmIsIG1CYXIsCiAgICAgICAgICAgICAgICBtTnNUb0FicywgbVNsZWVwTXMsIG1TY2hlZERlZmVycmVkLCBtQ2FuY2VsRGVmZXJyZWR9OwojaWYgZGVmaW5lZChOQVRJVkVfRFBVX0hBU19ERURJQ0FURURfQ1VSU09SKQogICAgYXNzZXJ0KG9wcy0+Y2FwYWJpbGl0aWVzICYgbmF0aXZlX2RwdTo6a0NhcERlZGljYXRlZEN1cnNvcik7CiAgICBhc3NlcnQob3BzLT5jYXBhYmlsaXRpZXMgJiBuYXRpdmVfZHB1OjprQ2FwQ3Vyc29yUG9zaXRpb24pOwogICAgYXNzZXJ0KG9wcy0+Y2FwYWJpbGl0aWVzICYgbmF0aXZlX2RwdTo6a0NhcFdha2VDb3VudGVycyk7CiAgICBhc3NlcnQob3BzLT5jYXBhYmlsaXRpZXMgJiBuYXRpdmVfZHB1OjprQ2FwT3BhcXVlUmdiQmFzZSk7CiAgICBhc3NlcnQobmF0aXZlRHB1QmFja2VuZERlZmF1bHRMYXllcnMob3BzKSA9PSA0KTsKI2VuZGlmCiNpZiBkZWZpbmVkKE5BVElWRV9EUFVfSEFTX1ZJREVPX0NQVV9TVE9SRSkKICAgIGFzc2VydChvcHMtPmNhcGFiaWxpdGllcyAmIG5hdGl2ZV9kcHU6OmtDYXBWaWRlb0NwdVN0b3JlKTsKI2VuZGlmCiAgICBhdXRvICpjdHggPSBvcHMtPmNvbnRleHQ7CiAgICBhc3NlcnQob3BzLT5zdGFydChjdHgsIDMwNDgsIDIwMzIsIDEyMCkpOwogICAgbmF0aXZlX2RwdTo6TGF5ZXJEZXNjIHZpZGVve30sIHJnYnt9OwogICAgdmlkZW8uYWN0aXZlID0gdHJ1ZTsKICAgIHZpZGVvLmZvcm1hdCA9IG5hdGl2ZV9kcHU6OmtGbXROdjEyVmlkZW87CiAgICB2aWRlby5pb3ZhID0gMHgyMDAwMDAwMHU7CiAgICB2aWRlby5nZW9tID0gezAsIDAsIDE5MjAsIDEwODAsIDAsIDAsIDMwNDgsIDIwMzJ9OwogICAgdmlkZW8udmlkZW8gPSB7MCwgMjA3MzYwMCwgMTkyMCwgMTkyMCwgMzExNDc4NCwgNzA5LCBmYWxzZSwgZmFsc2UsIDB9OwogICAgdmlkZW8uc3VyZmFjZSA9IHsweDkxMDAwMDAwMHVsbCwgMHg5MTAxMDAwMDB1bGwsIDB4OTEwMjAwMDAwdWxsLCB2aWRlby5pb3ZhLCA3NjN1LCAzdSwgMHg5MTAwMDAwMDB1bGx9OwogICAgcmdiLmFjdGl2ZSA9IHRydWU7CiAgICByZ2IuZm9ybWF0ID0gbmF0aXZlX2RwdTo6a0ZtdEJncmE4OwogICAgcmdiLmlvdmEgPSAweDEwMDAwMDAwdTsKICAgIHJnYi5zdHJpZGUgPSAzMDQ4dSo0dTsKICAgIHJnYi5nZW9tID0gezAsIDAsIDMwNDgsIDIwMzIsIDAsIDAsIDMwNDgsIDIwMzJ9OwogICAgcmdiLnN1cmZhY2UgPSB7MHg5MDAwMDAwMDB1bGwsIDB4OTAwODAwMDAwdWxsLCAweDkwMTAwMDAwMHVsbCwgcmdiLmlvdmEsIDYwNDl1LCAxdSwgMHg5MDAwMDAwMDB1bGx9OwogICAgYXV0byBwcmVzZW50ID0gWyZdKG5hdGl2ZV9kcHU6OkxheWVyRGVzYyAmZCwgYm9vbCBmYXN0ID0gZmFsc2UpIHsKICAgICAgICBhc3NlcnQob3BzLT5wcmVzZW50KGN0eCwgJmQsIDF1LCBmYXN0LCBudWxscHRyKSk7CiAgICAgICAgYXNzZXJ0KGdEcHU5LnBlbmRpbmdGbHVzaE1hc2spOwogICAgfTsKICAgIGF1dG8gcG9sbCA9IFsmXSB7IHJldHVybiBvcHMtPnBvbGxMYXRjaGVkKGN0eCwgbnVsbHB0cik7IH07CiAgICBhdXRvIGRvbmUgPSBbJl0geyBhc3NlcnQocG9sbCgpKTsgYXNzZXJ0KCFwb2xsKCkpOyB9OwogICAgY29uc3QgdW5zaWduZWQgYmFzZSA9IG5hdGl2ZV9kcHU5X2xheWVyX3N0YXRzWzFdWzFdOwogICAgYXNzZXJ0KG9wcy0+ZnJhbWVDb3VudGVyKGN0eCkgPT0gNDEpOwogICAgcHJlc2VudCh2aWRlbyk7CiAgICBtLmh3TGF0Y2hDbGVhckFsbCgpOwogICAgKytyaWdodDsKICAgIGFzc2VydChvcHMtPmZyYW1lQ291bnRlcihjdHgpID09IDQyKTsKICAgIC8vIEEgbGFnZ2luZyBpbnRlcmZhY2UgaGFzIG9ubHkgY2F1Z2h0IHVwIHRvIGl0cyBwZWVyLgogICAgYXNzZXJ0KCFwb2xsKCkgJiYgImxlZnQgZGlkIG5vdCBhZHZhbmNlIGFmdGVyIHRoZSB2aWRlbyBmbHVzaCIpOwogICAgYXNzZXJ0KG5hdGl2ZV9kcHU5X3ZpZGVvX3N0YXRzW1ZpZGVvTGVmdFdhaXRdPT0xKTsKICAgIGFzc2VydChuYXRpdmVfZHB1OV92aWRlb19zdGF0c1tWaWRlb0ZhbHNlTWluaW11bV09PTEpOwogICAgYXNzZXJ0KCFvcHMtPnByZXNlbnQoY3R4LCAmcmdiLCAxLCBmYWxzZSwgbnVsbHB0cikgJiYgIW9wcy0+YmxhbmsoY3R4LCB0cnVlKSk7CiAgICBhc3NlcnQobmF0aXZlX2RwdTlfbGF5ZXJfc3RhdHNbMV1bMV0gPT0gYmFzZSk7CiAgICBtLm5vd05zICs9IDUxMDAwMDAwOwogICAgYXNzZXJ0KCFwb2xsKCkpOwogICAgYXNzZXJ0KG5hdGl2ZV9kcHU5X3ZpZGVvX3N0YXRzW1ZpZGVvTGVmdFdhaXRdPT0xKTsKICAgIGFzc2VydChuYXRpdmVfZHB1OV92aWRlb19zdGF0c1tWaWRlb0ZhbHNlTWluaW11bV09PTEpOwogICAgKytsZWZ0OwogICAgZG9uZSgpOwogICAgYXNzZXJ0KG5hdGl2ZV9kcHU5X2xheWVyX3N0YXRzWzFdWzFdID09IGJhc2UrMSk7CgogICAgLy8gUmV2ZXJzZSBza2V3LCBmYXN0IGZsaXAsIGFuZCBhIFZCbGFuayBiZXR3ZWVuIHRoZSBmaXJzdCBDUFUKICAgIC8vIHNhbXBsZSBhbmQgdGhlIHN0b3JlIHRvIENUTF9GTFVTSC4KICAgIGxlZnQgPSA0ODsgcmlnaHQgPSA0OTsKICAgIHByZXNlbnQodmlkZW8sIHRydWUpOwogICAgKytsZWZ0OwogICAgbS5od0xhdGNoQ2xlYXJBbGwoKTsKICAgIGFzc2VydCghcG9sbCgpKTsKICAgICsrcmlnaHQ7CiAgICBkb25lKCk7CiAgICBjcm9zc0R1cmluZ1dyaXRlID0gdHJ1ZTsKICAgIHByZXNlbnQodmlkZW8sIHRydWUpOwogICAgYXNzZXJ0KCFjcm9zc0R1cmluZ1dyaXRlKTsKICAgIG0uaHdMYXRjaENsZWFyQWxsKCk7CiAgICBhc3NlcnQoIXBvbGwoKSk7CiAgICArK2xlZnQ7ICsrcmlnaHQ7CiAgICBkb25lKCk7CgogICAgLy8gVGhlIENUTCBtYXNrIGlzIGluZGVwZW5kZW50LiBBIGdhdGVkIHJlYWQgY2Fubm90IHNhdGlzZnkgZWl0aGVyIHRlc3QuCiAgICBwcmVzZW50KHZpZGVvKTsKICAgICsrcmlnaHQ7ICsrbGVmdDsKICAgIGFzc2VydCghcG9sbCgpKTsKICAgIG0uaHdMYXRjaENsZWFyQWxsKCk7CiAgICBjb25zdCBhdXRvIGFjY2Vzc2VzID0gZ0hvc3RNbWlvQWNjZXNzZXM7CiAgICBnSG9zdE1taW9BbGxvdyA9IGZhbHNlOwogICAgYXNzZXJ0KCFwb2xsKCkgJiYgZ0hvc3RNbWlvQWNjZXNzZXMgPT0gYWNjZXNzZXMpOwogICAgZ0hvc3RNbWlvQWxsb3cgPSB0cnVlOwogICAgZG9uZSgpOwoKICAgIHByZXNlbnQodmlkZW8pOwogICAgbS5od0xhdGNoQ2xlYXJBbGwoKTsKICAgIG0ubWRwW3JpZ2h0QmFzZSArIGtJbnRmVGltaW5nRW5dID0gMDsKICAgICsrbGVmdDsKICAgIGFzc2VydCghcG9sbCgpKTsKICAgIG0ubWRwW3JpZ2h0QmFzZSArIGtJbnRmVGltaW5nRW5dID0gMTsKICAgICsrcmlnaHQ7CiAgICBhc3NlcnQoIXBvbGwoKSk7IC8vIGZpcnN0IHJlc3RvcmVkIHBhaXIgaXMgb25seSBhIG5ldyBiYXNlbGluZQogICAgKytyaWdodDsKICAgIGFzc2VydCghcG9sbCgpKTsKICAgICsrbGVmdDsKICAgIGRvbmUoKTsKCiAgICBwcmVzZW50KHZpZGVvKTsKICAgIG0uaHdMYXRjaENsZWFyQWxsKCk7CiAgICBsZWZ0PTU7IHJpZ2h0PTE7CiAgICBhc3NlcnQoIXBvbGwoKSk7CiAgICArK2xlZnQ7ICsrcmlnaHQ7CiAgICBkb25lKCk7CgogICAgbGVmdD1VSU5UMzJfTUFYOyByaWdodD1VSU5UMzJfTUFYOwogICAgcHJlc2VudCh2aWRlbyk7CiAgICBtLmh3TGF0Y2hDbGVhckFsbCgpOwogICAgbGVmdD0xOyByaWdodD0yOwogICAgZG9uZSgpOyAvLyBwb3NpdGl2ZSBtb2R1bGFyIG1vdmVtZW50IG9uIGJvdGggbGlua3MKICAgIHByZXNlbnQodmlkZW8pOwogICAgbS5od0xhdGNoQ2xlYXJBbGwoKTsKICAgIGxlZnQ9MDsgKytyaWdodDsKICAgIGFzc2VydCghcG9sbCgpKTsKICAgIGxlZnQ9MzsKICAgIGFzc2VydCghcG9sbCgpKTsKICAgICsrbGVmdDsgKytyaWdodDsKICAgIGRvbmUoKTsKCiAgICBwcmVzZW50KHJnYik7CiAgICBtLmh3TGF0Y2hDbGVhckFsbCgpOwogICAgKytsZWZ0OwogICAgYXNzZXJ0KCFwb2xsKCkpOyAvLyBleGl0IGZyb20gdmlkZW8gdG8gZGVza3RvcAogICAgKytyaWdodDsKICAgIGRvbmUoKTsKICAgIHByZXNlbnQocmdiKTsKICAgIG0uaHdMYXRjaENsZWFyQWxsKCk7CiAgICBkb25lKCk7IC8vIHVuY2hhbmdlZCBkZXNrdG9wLW9ubHkgYmVoYXZpb3IKICAgIHByZXNlbnQodmlkZW8pOwogICAgKytsZWZ0OyArK3JpZ2h0OyBtLmh3TGF0Y2hDbGVhckFsbCgpOyBkb25lKCk7CiAgICBhc3NlcnQob3BzLT5ibGFuayhjdHgsIHRydWUpKTsKICAgIG0uaHdMYXRjaENsZWFyQWxsKCk7CiAgICArK3JpZ2h0OwogICAgYXNzZXJ0KCFwb2xsKCkpOwogICAgKytsZWZ0OwogICAgZG9uZSgpOwogICAgLy8gU3RvcCBydW5zIG91dCBvZiBpdHMgNTAgbXMgYnVkZ2V0IG9uIGFuIHVucmVzb2x2ZWQgdmlkZW8tPlJHQi4KICAgIC8vIEEgY29tYmluZWQgZGV0YWNoIG5lZWRzIGl0cyBvd24gc2FtcGxlLCBldmVuIGlmIHRoZSBvdXRzdGFuZGluZwogICAgLy8gZXhpdCBoYWQgYWxyZWFkeSBzZWVuIGJvdGggbGlua3MgYWR2YW5jZSBiZWZvcmUgdGhlIGRldGFjaCB3cml0ZS4KICAgIGZvciAoYm9vbCByZXN0YXJ0IDoge2ZhbHNlLCB0cnVlfSkgewogICAgICAgIHByZXNlbnQodmlkZW8pOwogICAgICAgICsrbGVmdDsgKytyaWdodDsgbS5od0xhdGNoQ2xlYXJBbGwoKTsgZG9uZSgpOwogICAgICAgIHByZXNlbnQocmdiKTsKICAgICAgICArK2xlZnQ7ICsrcmlnaHQ7CiAgICAgICAgY29uc3QgYXV0byB0aWNrcyA9IG0uc2xlZXBDYWxsczsKICAgICAgICBvcHMtPnN0b3AoY3R4KTsKICAgICAgICBhc3NlcnQobS5zbGVlcENhbGxzLXRpY2tzID09IDUwdSk7CiAgICAgICAgY29uc3QgYXV0byBlcG9jaCA9IGdEcHU5LmxpZmVjeWNsZUVwb2NoOwogICAgICAgIGFzc2VydChnRHB1OS5zdG9wUGVuZGluZ0NsZWFyICYmIGdEcHU5LmJsYW5rUGVuZGluZ0NsZWFyICYmIGdEcHU5LnZpZGVvLnBlbmRpbmcpOwogICAgICAgIG0uaHdMYXRjaENsZWFyQWxsKCk7CiAgICAgICAgaWYgKHJlc3RhcnQpIHsKICAgICAgICAgICAgYXNzZXJ0KG9wcy0+c3RhcnQoY3R4LDMwNDgsMjAzMiwxMjApKTsKICAgICAgICAgICAgYXNzZXJ0KGdEcHU5LnN0b3BQZW5kaW5nQ2xlYXIgJiYgZ0RwdTkudmlkZW8ucGVuZGluZyk7CiAgICAgICAgICAgIGFzc2VydCghb3BzLT5wcmVzZW50KGN0eCwmcmdiLDF1LGZhbHNlLG51bGxwdHIpKTsKICAgICAgICAgICAgKytyaWdodDsKICAgICAgICAgICAgYXNzZXJ0KCFwb2xsKCkpOwogICAgICAgICAgICArK2xlZnQ7CiAgICAgICAgICAgIGFzc2VydChwb2xsKCkgJiYgIWdEcHU5LnN0b3BQZW5kaW5nQ2xlYXIgJiYgIWdEcHU5LnZpZGVvLnBlbmRpbmcpOwogICAgICAgICAgICBhc3NlcnQoZHB1OVJ1bkRlZmVycmVkU3RvcCgmZ0RwdTksZXBvY2gpKTsKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBhc3NlcnQoIWRwdTlSdW5EZWZlcnJlZFN0b3AoJmdEcHU5LGVwb2NoKSk7CiAgICAgICAgICAgICsrbGVmdDsKICAgICAgICAgICAgYXNzZXJ0KCFkcHU5UnVuRGVmZXJyZWRTdG9wKCZnRHB1OSxlcG9jaCkpOwogICAgICAgICAgICArK3JpZ2h0OwogICAgICAgICAgICBhc3NlcnQoZHB1OVJ1bkRlZmVycmVkU3RvcCgmZ0RwdTksZXBvY2gpKTsKICAgICAgICAgICAgYXNzZXJ0KCFnRHB1OS5zdG9wUGVuZGluZ0NsZWFyICYmICFnRHB1OS52aWRlby5wZW5kaW5nKTsKICAgICAgICAgICAgYXNzZXJ0KG9wcy0+c3RhcnQoY3R4LDMwNDgsMjAzMiwxMjApKTsKICAgICAgICB9CiAgICB9CiAgICBzdGQ6OnB1dHMoIlBBU1MgdmlkZW8gZXhpdCBzdXBlcnNlZGVkIGJ5IHN0b3AsIGRlZmVycmVkIHN0b3AgYW5kIHJlc3RhcnQiKTsKICAgIC8vIEEgbmV3IGxheW91dCBjYW4gcmVtb3ZlIGJvdGggRE1BNC81IHdoaWxlIHRoZSBwcmV2aW91cyBsYXlvdXQKICAgIC8vIHN0aWxsIG93bnMgdGhlbS4gRFAgbXVzdCB3YWl0IGV2ZW4gaWYgdGhlIGxhdGVzdCBwbGFuIGlzIGVtcHR5LgogICAgZm9yIChib29sIHRvQmxhbmsgOiB7ZmFsc2UsIHRydWV9KSB7CiAgICAgICAgbmF0aXZlX2RwdTo6TGF5ZXJEZXNjIHBsYW5lc1s0XSA9IHt2aWRlbyxyZ2IscmdiLHJnYn07CiAgICAgICAgZm9yICh1bnNpZ25lZCBpPTE7IGk8NDsgKytpKSB7CiAgICAgICAgICAgIHBsYW5lc1tpXS5pb3ZhICs9IGkqMHgyMDAwMDAwdTsKICAgICAgICAgICAgcGxhbmVzW2ldLnN1cmZhY2UuaW92YSA9IHBsYW5lc1tpXS5pb3ZhOwogICAgICAgICAgICBwbGFuZXNbaV0uc3VyZmFjZS5maXJzdCArPSBpKjB4MjAwMDAwMHU7CiAgICAgICAgICAgIHBsYW5lc1tpXS5zdXJmYWNlLmFuY2hvclBhID0gcGxhbmVzW2ldLnN1cmZhY2UuZmlyc3Q7CiAgICAgICAgfQogICAgICAgIGFzc2VydChvcHMtPnByZXNlbnQoY3R4LHBsYW5lcyw0dSxmYWxzZSxudWxscHRyKSk7CiAgICAgICAgKytsZWZ0OyArK3JpZ2h0OyBtLmh3TGF0Y2hDbGVhckFsbCgpOyBkb25lKCk7CiAgICAgICAgYXNzZXJ0KGdEcHU5LnVzZWRQaXBlTWFzayAmIGtEbWE0NVBpcGVNYXNrKTsKICAgICAgICBpZiAodG9CbGFuaykgYXNzZXJ0KG9wcy0+YmxhbmsoY3R4LHRydWUpKTsKICAgICAgICBlbHNlIHByZXNlbnQocmdiKTsKICAgICAgICBhc3NlcnQoZ0RwdTkudmlkZW8ucGVuZGluZyAmJiAoZ0RwdTkudXNlZFBpcGVNYXNrICYga0RtYTQ1UGlwZU1hc2spKTsKICAgICAgICBhc3NlcnQoIShnRHB1OS5sYXN0UGxhbi5waXBlTWFzayAmIGtEbWE0NVBpcGVNYXNrKSk7CiAgICAgICAgY29uc3QgYXV0byB3cml0ZXMgPSBtLm1kcFdyaXRlczsKICAgICAgICBtLmh3TGF0Y2hDbGVhckFsbCgpOwogICAgICAgICsrbGVmdDsKICAgICAgICBhc3NlcnQoIXNoZW5nX2RwdTlfcmVsZWFzZV9kbWE0NSgpKTsKICAgICAgICBhc3NlcnQobS5tZHBXcml0ZXMgPT0gd3JpdGVzICYmICFnRHB1OS5kbWE0NURldGFjaFBlbmRpbmcpOwogICAgICAgIGFzc2VydChnRHB1OS52aWRlby5wZW5kaW5nICYmICFwb2xsKCkpOwogICAgICAgICsrcmlnaHQ7CiAgICAgICAgYXNzZXJ0KHNoZW5nX2RwdTlfcmVsZWFzZV9kbWE0NSgpKTsKICAgICAgICBhc3NlcnQoIWdEcHU5LnZpZGVvLnBlbmRpbmcgJiYgIShnRHB1OS51c2VkUGlwZU1hc2sgJiBrRG1hNDVQaXBlTWFzaykpOwogICAgICAgIGRvbmUoKTsKICAgIH0KICAgIHN0ZDo6cHV0cygiUEFTUyBEUCB3YWl0cyBvbiB0aGUgb2xkIERNQTQvNSByb3V0ZSBhY3Jvc3MgdmlkZW8gZXhpdCBhbmQgYmxhbmsiKTsKICAgIGFzc2VydCghZ0hvc3RNbWlvQWN0aXZlICYmIGdIb3N0TW1pb0VudGVycz09Z0hvc3RNbWlvRXhpdHMpOwogICAgYXNzZXJ0KG5hdGl2ZV9kcHU5X3ZpZGVvX3N0YXRzW1ZpZGVvUmlnaHRXYWl0XSA+PSAxKTsKICAgIGFzc2VydChuYXRpdmVfZHB1OV92aWRlb19zdGF0c1tWaWRlb1VuYXZhaWxhYmxlXSA9PSAyKTsKICAgIGFzc2VydChuYXRpdmVfZHB1OV92aWRlb19zdGF0c1tWaWRlb1Jlc2V0XSA9PSAxKTsKICAgIGFzc2VydChuYXRpdmVfZHB1OV92aWRlb19zdGF0c1tWaWRlb1N1cGVyc2VkZWRdID09IDIpOwogICAgYXNzZXJ0KG5hdGl2ZV9kcHU5X3ZpZGVvX3N0YXRzW1ZpZGVvRXhpdF0gPj0gNSk7CiAgICBhc3NlcnQobmF0aXZlX2RwdTlfdmlkZW9fc3RhdHNbVmlkZW9Bcm1lZF0gPT0gbmF0aXZlX2RwdTlfdmlkZW9fc3RhdHNbVmlkZW9Eb25lXSsyKTsKICAgIHByZXNlbnQodmlkZW8pOwogICAgKytsZWZ0OyArK3JpZ2h0OyBtLmh3TGF0Y2hDbGVhckFsbCgpOyBkb25lKCk7CiAgICBmb3IgKHVuc2lnbmVkIHN0ZXAgOiB7MXUsIDJ1LCAzdSwgNHUsIDh1fSkgewogICAgICAgIGNvbnN0IHVuc2lnbmVkIGJ1Y2tldCA9IFZpZGVvUGVyaW9kMSArIChzdGVwIDwgNCA/IHN0ZXAtMSA6IDMpOwogICAgICAgIGNvbnN0IGF1dG8gYmVmb3JlID0gbmF0aXZlX2RwdTlfdmlkZW9fc3RhdHNbYnVja2V0XTsKICAgICAgICBwcmVzZW50KHZpZGVvLHRydWUpOwogICAgICAgIGxlZnQgKz0gc3RlcDsgcmlnaHQgKz0gc3RlcCArIDE7CiAgICAgICAgbS5od0xhdGNoQ2xlYXJBbGwoKTsgZG9uZSgpOwogICAgICAgIGFzc2VydChuYXRpdmVfZHB1OV92aWRlb19zdGF0c1tidWNrZXRdID09IGJlZm9yZSsxKTsKICAgIH0KICAgIGFzc2VydChuYXRpdmVfZHB1OV92aWRlb19zdGF0c1tWaWRlb0FybWVkXSA9PSBuYXRpdmVfZHB1OV92aWRlb19zdGF0c1tWaWRlb0RvbmVdKzIpOwogICAgc3RkOjpwdXRzKCJQQVNTIHNwbGl0IHZpZGVvIGxhdGNoOiBza2V3LCBzdWJtaXNzaW9uIGVkZ2UsIENUTCwgdGltaW5nIHJlc2V0LCB3cmFwLCBnYXRlZCBNTUlPLCBkZXNrdG9wIGFuZCBibGFuayIpOwoKICAgIC8vIEJhY2tlbmQgaW5wdXQgb25seS4gQSBjb21wb3NpdG9yIG1heSBjb21iaW5lIHRoZSB0d28gdmlkZW9zIGJlZm9yZSBzdWJtaXNzaW9uLgogICAgbmF0aXZlX2RwdTo6TGF5ZXJEZXNjIHBsYW5lc1s0XSA9IHtyZ2IsIHZpZGVvLCB2aWRlbywgcmdifTsKICAgIHBsYW5lc1syXS5pb3ZhID0gMHgyNDAwMDAwMHU7CiAgICBwbGFuZXNbMl0uc3VyZmFjZSA9IHsweDkyMDAwMDAwMHVsbCwgMHg5MjAxMDAwMDB1bGwsIDB4OTIwMjAwMDAwdWxsLAogICAgICAgICAgICAgICAgICAgICAgICAgcGxhbmVzWzJdLmlvdmEsIDc2M3UsIDR1LCAweDkyMDAwMDAwMHVsbH07CiAgICBwbGFuZXNbMl0uZ2VvbSA9IHswLCAwLCAxOTIwLCAxMDgwLCAxMjAwLCA4MCwgNzY4LCA0MzJ9OwogICAgcGxhbmVzWzNdLmlvdmEgPSAweDI4MDAwMDAwdTsKICAgIHBsYW5lc1szXS5zdHJpZGUgPSA2NHUgKiA0dTsKICAgIHBsYW5lc1szXS5zdXJmYWNlID0gezB4OTMwMDAwMDAwdWxsLCAweDkzMDAwMjAwMHVsbCwgMHg5MzAwMDMwMDB1bGwsCiAgICAgICAgICAgICAgICAgICAgICAgICBwbGFuZXNbM10uaW92YSwgNHUsIDV1LCAweDkzMDAwMDAwMHVsbH07CiAgICBwbGFuZXNbM10uZ2VvbSA9IHswLCAwLCA2NCwgNjQsIDEwMCwgMjAsIDY0LCA2NH07CiAgICBjb25zdCBhdXRvIGZvdXIgPSBuYXRpdmVfZHB1OV9sYXllcl9zdGF0c1sxXVs0XTsKICAgIGFzc2VydChvcHMtPmNhblNjYW5vdXQoY3R4LCBwbGFuZXMsIDR1KSk7CiAgICBhc3NlcnQob3BzLT5wcmVzZW50KGN0eCwgcGxhbmVzLCA0dSwgZmFsc2UsIG51bGxwdHIpKTsKICAgIGNvbnN0IGF1dG8gJnBsYW4gPSBnRHB1OS5sYXN0UGxhbjsKICAgIGFzc2VydChwbGFuLmFjdGl2ZU1hc2sgPT0gMHhmdSk7CiAgICB1bnNpZ25lZCB2aWdNYXNrID0gMDsKICAgIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCBwbGFuLmNvdW50OyArK2kpIHsKICAgICAgICBjb25zdCBhdXRvICZhID0gcGxhbi5pdGVtc1tpXTsKICAgICAgICBpZiAoYS5sYXllciAhPSAxICYmIGEubGF5ZXIgIT0gMikgY29udGludWU7CiAgICAgICAgYXNzZXJ0KHNtODU1MF9kcHU5OjpybTo6aXNWaWcoYS5waXBlKSk7CiAgICAgICAgdmlnTWFzayB8PSAxdSA8PCBhLnBpcGU7CiAgICB9CiAgICBhc3NlcnQodmlnTWFzayA9PSAweGZ1KTsKICAgIG0uaHdMYXRjaENsZWFyQWxsKCk7CiAgICArK3JpZ2h0OwogICAgYXNzZXJ0KCFwb2xsKCkgJiYgbmF0aXZlX2RwdTlfbGF5ZXJfc3RhdHNbMV1bNF0gPT0gZm91cik7CiAgICArK2xlZnQ7CiAgICBkb25lKCk7CiAgICBhc3NlcnQobmF0aXZlX2RwdTlfbGF5ZXJfc3RhdHNbMV1bNF0gPT0gZm91ciArIDF1KTsKICAgIGFzc2VydCghZ0hvc3RNbWlvQWN0aXZlICYmIGdIb3N0TW1pb0VudGVycyA9PSBnSG9zdE1taW9FeGl0cyk7CiAgICBzdGQ6OnB1dHMoIlBBU1MgZm91ci1sYXllciBsYXRjaDogZGVza3RvcCwgdHdvIHNwbGl0IE5WMTIgc3VyZmFjZXMgb24gZm91ciBWSUdzIGFuZCBjdXJzb3IiKTsKICAgIHJldHVybiAwOwp9Cg==
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Run the shipping backend with the same MMIO model as the board suite.
+// Change the two hardware counters independently; manually clearing CTL
+// does not imply either interface advanced.
+#define main sheng_general_backend_tests
+#include "sheng_dpu9_backend_host.cpp"
+#undef main
+
+static constexpr auto leftBase = sm8550_dpu9::kIntf1Base;
+static constexpr auto rightBase = sm8550_dpu9::kIntf2Base;
+static bool crossDuringWrite;
+static void edgeWrite(void *ctx, uint32_t offset, uint32_t value) {
+    mWrMdp(ctx, offset, value);
+    if (crossDuringWrite && offset == kCtlFlushOff) {
+        auto &m = *static_cast<MockRegs *>(ctx);
+        ++m.mdp[leftBase + kIntfFrameCount];
+        ++m.mdp[rightBase + kIntfFrameCount];
+        crossDuringWrite = false;
+    }
+}
+
+int main() {
+    MockRegs m;
+    failAlloc = 2;
+    sheng_dpu9_backend_probe();
+    const NativeDpuBackendOps *ops = sheng_dpu9_backend_ops();
+    assert(registrations == 1 && nativeDpuBackendHasV2(ops));
+    m.mdp[sm8550_dpu9::lmBase(1) + sm8550_dpu9::kLmOpMode] = 1u << 31;
+    m.mdp[sm8550_dpu9::vigBase(1) + sm8550_dpu9::kSsppOutXy] = 1524;
+    m.mdp[leftBase + kIntfTimingEn] = m.mdp[rightBase + kIntfTimingEn] = 1;
+    auto &left = m.mdp[leftBase + kIntfFrameCount];
+    auto &right = m.mdp[rightBase + kIntfFrameCount];
+    left = 42;
+    right = 41;
+    gDpu9.io = {&m, mRdMdss, mWrMdss, mRdMdp, edgeWrite, mRdDsi, mWrDsi, mNow, mHbb, mBar,
+                mNsToAbs, mSleepMs, mSchedDeferred, mCancelDeferred};
+#if defined(NATIVE_DPU_HAS_DEDICATED_CURSOR)
+    assert(ops->capabilities & native_dpu::kCapDedicatedCursor);
+    assert(ops->capabilities & native_dpu::kCapCursorPosition);
+    assert(ops->capabilities & native_dpu::kCapWakeCounters);
+    assert(ops->capabilities & native_dpu::kCapOpaqueRgbBase);
+    assert(nativeDpuBackendDefaultLayers(ops) == 4);
+#endif
+#if defined(NATIVE_DPU_HAS_VIDEO_CPU_STORE)
+    assert(ops->capabilities & native_dpu::kCapVideoCpuStore);
+#endif
+    auto *ctx = ops->context;
+    assert(ops->start(ctx, 3048, 2032, 120));
+    native_dpu::LayerDesc video{}, rgb{};
+    video.active = true;
+    video.format = native_dpu::kFmtNv12Video;
+    video.iova = 0x20000000u;
+    video.geom = {0, 0, 1920, 1080, 0, 0, 3048, 2032};
+    video.video = {0, 2073600, 1920, 1920, 3114784, 709, false, false, 0};
+    video.surface = {0x910000000ull, 0x910100000ull, 0x910200000ull, video.iova, 763u, 3u, 0x910000000ull};
+    rgb.active = true;
+    rgb.format = native_dpu::kFmtBgra8;
+    rgb.iova = 0x10000000u;
+    rgb.stride = 3048u*4u;
+    rgb.geom = {0, 0, 3048, 2032, 0, 0, 3048, 2032};
+    rgb.surface = {0x900000000ull, 0x900800000ull, 0x901000000ull, rgb.iova, 6049u, 1u, 0x900000000ull};
+    auto present = [&](native_dpu::LayerDesc &d, bool fast = false) {
+        assert(ops->present(ctx, &d, 1u, fast, nullptr));
+        assert(gDpu9.pendingFlushMask);
+    };
+    auto poll = [&] { return ops->pollLatched(ctx, nullptr); };
+    auto done = [&] { assert(poll()); assert(!poll()); };
+    const unsigned base = native_dpu9_layer_stats[1][1];
+    assert(ops->frameCounter(ctx) == 41);
+    present(video);
+    m.hwLatchClearAll();
+    ++right;
+    assert(ops->frameCounter(ctx) == 42);
+    // A lagging interface has only caught up to its peer.
+    assert(!poll() && "left did not advance after the video flush");
+    assert(native_dpu9_video_stats[VideoLeftWait]==1);
+    assert(native_dpu9_video_stats[VideoFalseMinimum]==1);
+    assert(!ops->present(ctx, &rgb, 1, false, nullptr) && !ops->blank(ctx, true));
+    assert(native_dpu9_layer_stats[1][1] == base);
+    m.nowNs += 51000000;
+    assert(!poll());
+    assert(native_dpu9_video_stats[VideoLeftWait]==1);
+    assert(native_dpu9_video_stats[VideoFalseMinimum]==1);
+    ++left;
+    done();
+    assert(native_dpu9_layer_stats[1][1] == base+1);
+
+    // Reverse skew, fast flip, and a VBlank between the first CPU
+    // sample and the store to CTL_FLUSH.
+    left = 48; right = 49;
+    present(video, true);
+    ++left;
+    m.hwLatchClearAll();
+    assert(!poll());
+    ++right;
+    done();
+    crossDuringWrite = true;
+    present(video, true);
+    assert(!crossDuringWrite);
+    m.hwLatchClearAll();
+    assert(!poll());
+    ++left; ++right;
+    done();
+
+    // The CTL mask is independent. A gated read cannot satisfy either test.
+    present(video);
+    ++right; ++left;
+    assert(!poll());
+    m.hwLatchClearAll();
+    const auto accesses = gHostMmioAccesses;
+    gHostMmioAllow = false;
+    assert(!poll() && gHostMmioAccesses == accesses);
+    gHostMmioAllow = true;
+    done();
+
+    present(video);
+    m.hwLatchClearAll();
+    m.mdp[rightBase + kIntfTimingEn] = 0;
+    ++left;
+    assert(!poll());
+    m.mdp[rightBase + kIntfTimingEn] = 1;
+    ++right;
+    assert(!poll()); // first restored pair is only a new baseline
+    ++right;
+    assert(!poll());
+    ++left;
+    done();
+
+    present(video);
+    m.hwLatchClearAll();
+    left=5; right=1;
+    assert(!poll());
+    ++left; ++right;
+    done();
+
+    left=UINT32_MAX; right=UINT32_MAX;
+    present(video);
+    m.hwLatchClearAll();
+    left=1; right=2;
+    done(); // positive modular movement on both links
+    present(video);
+    m.hwLatchClearAll();
+    left=0; ++right;
+    assert(!poll());
+    left=3;
+    assert(!poll());
+    ++left; ++right;
+    done();
+
+    present(rgb);
+    m.hwLatchClearAll();
+    ++left;
+    assert(!poll()); // exit from video to desktop
+    ++right;
+    done();
+    present(rgb);
+    m.hwLatchClearAll();
+    done(); // unchanged desktop-only behavior
+    present(video);
+    ++left; ++right; m.hwLatchClearAll(); done();
+    assert(ops->blank(ctx, true));
+    m.hwLatchClearAll();
+    ++right;
+    assert(!poll());
+    ++left;
+    done();
+    // Stop runs out of its 50 ms budget on an unresolved video->RGB.
+    // A combined detach needs its own sample, even if the outstanding
+    // exit had already seen both links advance before the detach write.
+    for (bool restart : {false, true}) {
+        present(video);
+        ++left; ++right; m.hwLatchClearAll(); done();
+        present(rgb);
+        ++left; ++right;
+        const auto ticks = m.sleepCalls;
+        ops->stop(ctx);
+        assert(m.sleepCalls-ticks == 50u);
+        const auto epoch = gDpu9.lifecycleEpoch;
+        assert(gDpu9.stopPendingClear && gDpu9.blankPendingClear && gDpu9.video.pending);
+        m.hwLatchClearAll();
+        if (restart) {
+            assert(ops->start(ctx,3048,2032,120));
+            assert(gDpu9.stopPendingClear && gDpu9.video.pending);
+            assert(!ops->present(ctx,&rgb,1u,false,nullptr));
+            ++right;
+            assert(!poll());
+            ++left;
+            assert(poll() && !gDpu9.stopPendingClear && !gDpu9.video.pending);
+            assert(dpu9RunDeferredStop(&gDpu9,epoch));
+        } else {
+            assert(!dpu9RunDeferredStop(&gDpu9,epoch));
+            ++left;
+            assert(!dpu9RunDeferredStop(&gDpu9,epoch));
+            ++right;
+            assert(dpu9RunDeferredStop(&gDpu9,epoch));
+            assert(!gDpu9.stopPendingClear && !gDpu9.video.pending);
+            assert(ops->start(ctx,3048,2032,120));
+        }
+    }
+    std::puts("PASS video exit superseded by stop, deferred stop and restart");
+    // A new layout can remove both DMA4/5 while the previous layout
+    // still owns them. DP must wait even if the latest plan is empty.
+    for (bool toBlank : {false, true}) {
+        native_dpu::LayerDesc planes[4] = {video,rgb,rgb,rgb};
+        for (unsigned i=1; i<4; ++i) {
+            planes[i].iova += i*0x2000000u;
+            planes[i].surface.iova = planes[i].iova;
+            planes[i].surface.first += i*0x2000000u;
+            planes[i].surface.anchorPa = planes[i].surface.first;
+        }
+        assert(ops->present(ctx,planes,4u,false,nullptr));
+        ++left; ++right; m.hwLatchClearAll(); done();
+        assert(gDpu9.usedPipeMask & kDma45PipeMask);
+        if (toBlank) assert(ops->blank(ctx,true));
+        else present(rgb);
+        assert(gDpu9.video.pending && (gDpu9.usedPipeMask & kDma45PipeMask));
+        assert(!(gDpu9.lastPlan.pipeMask & kDma45PipeMask));
+        const auto writes = m.mdpWrites;
+        m.hwLatchClearAll();
+        ++left;
+        assert(!sheng_dpu9_release_dma45());
+        assert(m.mdpWrites == writes && !gDpu9.dma45DetachPending);
+        assert(gDpu9.video.pending && !poll());
+        ++right;
+        assert(sheng_dpu9_release_dma45());
+        assert(!gDpu9.video.pending && !(gDpu9.usedPipeMask & kDma45PipeMask));
+        done();
+    }
+    std::puts("PASS DP waits on the old DMA4/5 route across video exit and blank");
+    assert(!gHostMmioActive && gHostMmioEnters==gHostMmioExits);
+    assert(native_dpu9_video_stats[VideoRightWait] >= 1);
+    assert(native_dpu9_video_stats[VideoUnavailable] == 2);
+    assert(native_dpu9_video_stats[VideoReset] == 1);
+    assert(native_dpu9_video_stats[VideoSuperseded] == 2);
+    assert(native_dpu9_video_stats[VideoExit] >= 5);
+    assert(native_dpu9_video_stats[VideoArmed] == native_dpu9_video_stats[VideoDone]+2);
+    present(video);
+    ++left; ++right; m.hwLatchClearAll(); done();
+    for (unsigned step : {1u, 2u, 3u, 4u, 8u}) {
+        const unsigned bucket = VideoPeriod1 + (step < 4 ? step-1 : 3);
+        const auto before = native_dpu9_video_stats[bucket];
+        present(video,true);
+        left += step; right += step + 1;
+        m.hwLatchClearAll(); done();
+        assert(native_dpu9_video_stats[bucket] == before+1);
+    }
+    assert(native_dpu9_video_stats[VideoArmed] == native_dpu9_video_stats[VideoDone]+2);
+    std::puts("PASS split video latch: skew, submission edge, CTL, timing reset, wrap, gated MMIO, desktop and blank");
+
+    // Backend input only. A compositor may combine the two videos before submission.
+    native_dpu::LayerDesc planes[4] = {rgb, video, video, rgb};
+    planes[2].iova = 0x24000000u;
+    planes[2].surface = {0x920000000ull, 0x920100000ull, 0x920200000ull,
+                         planes[2].iova, 763u, 4u, 0x920000000ull};
+    planes[2].geom = {0, 0, 1920, 1080, 1200, 80, 768, 432};
+    planes[3].iova = 0x28000000u;
+    planes[3].stride = 64u * 4u;
+    planes[3].surface = {0x930000000ull, 0x930002000ull, 0x930003000ull,
+                         planes[3].iova, 4u, 5u, 0x930000000ull};
+    planes[3].geom = {0, 0, 64, 64, 100, 20, 64, 64};
+    const auto four = native_dpu9_layer_stats[1][4];
+    assert(ops->canScanout(ctx, planes, 4u));
+    assert(ops->present(ctx, planes, 4u, false, nullptr));
+    const auto &plan = gDpu9.lastPlan;
+    assert(plan.activeMask == 0xfu);
+    unsigned vigMask = 0;
+    for (unsigned i = 0; i < plan.count; ++i) {
+        const auto &a = plan.items[i];
+        if (a.layer != 1 && a.layer != 2) continue;
+        assert(sm8550_dpu9::rm::isVig(a.pipe));
+        vigMask |= 1u << a.pipe;
+    }
+    assert(vigMask == 0xfu);
+    m.hwLatchClearAll();
+    ++right;
+    assert(!poll() && native_dpu9_layer_stats[1][4] == four);
+    ++left;
+    done();
+    assert(native_dpu9_layer_stats[1][4] == four + 1u);
+    assert(!gHostMmioActive && gHostMmioEnters == gHostMmioExits);
+    std::puts("PASS four-layer latch: desktop, two split NV12 surfaces on four VIGs and cursor");
+    return 0;
+}

@@ -1,1 +1,45 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJDaGVjayBib3VuZGVkIFNTSCBvYnNlcnZhdGlvbnMgYWdhaW5zdCBwaW5zOyBuZXZlciBxdWFsaWZ5IGEgRGFyd2luL0dQVSBib290LiIiIgppbXBvcnQgaGFzaGxpYgppbXBvcnQganNvbgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKUk9PVD1QYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpPVVQ9Uk9PVC8nLmNhY2hlL3NoZW5nLW9ic2VydmF0aW9ucycKcj1qc29uLmxvYWRzKChPVVQvJ2NvbGxlY3RlZC1yZWFkb25seS5qc29uJykucmVhZF90ZXh0KCkpCnBpbnM9anNvbi5sb2FkcygoUk9PVC8nc2NyaXB0cy9kYXRhL2FkcmVuby1pbnB1dHMuanNvbicpLnJlYWRfdGV4dCgpKQphc3NlcnQgclsnY29tcGF0aWJsZSddPT1bJ3hpYW9taSxzaGVuZycsJ3Fjb20sc204NTUwJ10gYW5kIHJbJ21hY2hpbmUnXT09J2FhcmNoNjQnCmFzc2VydCByWydrZXJuZWxfcmVsZWFzZSddPT0nNy4yLjYtc204NTUwLTAwMTAzLWc0MmYzYjQwYzcwMmEnIGFuZCByWydsaW51eF91c2Vyc3BhY2VfcGFnZV9ieXRlcyddPT00MDk2CmFzc2VydCBub3QgYW55KHJba10gZm9yIGsgaW4gWydjcHVfdGNyX3R0YnJfc2N0bHJfb2JzZXJ2ZWQnLCdncHVfc21tdV9hY3RpdmVfcmVnaXN0ZXJzX29ic2VydmVkJywnZGFyd2luX2hhcmR3YXJlX2Jvb3Rfb2JzZXJ2ZWQnLCd0YXJnZXRfbWV0YWxfb3JfdWlfb2JzZXJ2ZWQnLCdkZXZpY2Vfd3JpdGVzJywnZ3B1X3Rlc3Rfc3VibWlzc2lvbiddKQpmb3IgbmFtZSx2YWx1ZSBpbiByWydmaXJtd2FyZSddLml0ZW1zKCk6CiAgICBleHBlY3RlZD1waW5zWydmaXJtd2FyZSddWydmaWxlcyddWydxY29tLycrbmFtZV0KICAgIGFzc2VydCB2YWx1ZVsnYnl0ZXMnXT09ZXhwZWN0ZWRbJ2J5dGVzJ10gYW5kIHZhbHVlWydzaGEyNTYnXT09ZXhwZWN0ZWRbJ3NoYTI1NiddCm5vZGVzPXJbJ2RldmljZV90cmVlJ107Z3B1PW5vZGVzWydzb2NAMC9ncHVAM2QwMDAwMCddO2dtdT1ub2Rlc1snc29jQDAvZ211QDNkNmEwMDAnXTttbXU9bm9kZXNbJ3NvY0AwL2lvbW11QDNkYTAwMDAnXQphc3NlcnQgZ3B1Wydjb21wYXRpYmxlJ109PVsncWNvbSxhZHJlbm8tNDMwNTBhMDEnLCdxY29tLGFkcmVubyddCmFzc2VydCBnbXVbJ2NvbXBhdGlibGUnXT09WydxY29tLGFkcmVuby1nbXUtNzQwLjEnLCdxY29tLGFkcmVuby1nbXUnXQphc3NlcnQgbW11WycjaW9tbXUtY2VsbHMnXT09WzJdIGFuZCBtbXVbJ2RtYS1jb2hlcmVudCddIGFuZCAnYXJtLG1tdS01MDAnIGluIG1tdVsnY29tcGF0aWJsZSddCmFzc2VydCBncHVbJ2lvbW11cyddPT1bbW11WydwaGFuZGxlJ11bMF0sMCwwLG1tdVsncGhhbmRsZSddWzBdLDEsMF0gYW5kIGdtdVsnaW9tbXVzJ109PVttbXVbJ3BoYW5kbGUnXVswXSw1LDBdCmFzc2VydCBncHVbJ3JlZyddPT1bMCwweDNkMDAwMDAsMCwweDQwMDAwLDAsMHgzZDllMDAwLDAsMHgxMDAwLDAsMHgzZDYxMDAwLDAsMHg4MDBdCmFzc2VydCBnbXVbJ3JlZyddPT1bMCwweDNkNmEwMDAsMCwweDM1MDAwLDAsMHgzZDUwMDAwLDAsMHgxMDAwMCwwLDB4YjI4MDAwMCwwLDB4MTAwMDBdCmFzc2VydCBtbXVbJ3JlZyddPT1bMCwweDNkYTAwMDAsMCwweDQwMDAwXQphc3NlcnQgclsnZGlzcGxheV9jb25uZWN0b3JzJ11bJ2NhcmQwLURTSS0xJ11bJ3N0YXR1cyddPT1bJ2Nvbm5lY3RlZCddIGFuZCByWydkaXNwbGF5X2Nvbm5lY3RvcnMnXVsnY2FyZDAtRFNJLTEnXVsnZW5hYmxlZCddPT1bJ2VuYWJsZWQnXQphc3NlcnQgc2V0KHJbJ2Rpc3BsYXlfY29ubmVjdG9ycyddWydjYXJkMC1EU0ktMSddWydtb2RlcyddKT09eyczMDQ4eDIwMzInfQpzdGF0ZT1yWydleGlzdGluZ19kcm1fc3RhdGUnXVsncmVsZXZhbnRfbGluZXMnXQphc3NlcnQgJ2FjdGl2ZT0xJyBpbiBzdGF0ZSBhbmQgJ2Zvcm1hdD1YUjMwIGxpdHRsZS1lbmRpYW4gKDB4MzAzMzUyNTgpJyBpbiBzdGF0ZSBhbmQgJ3BpdGNoWzBdPTEyMjg4JyBpbiBzdGF0ZQphc3NlcnQgYW55KHYuc3RhcnRzd2l0aCgnbW9kZTogIjMwNDh4MjAzMiI6IDE0NCAnKSBmb3IgdiBpbiBzdGF0ZSkKdWFwaT1qc29uLmxvYWRzKChPVVQvJ21zbS1yZWFkb25seS5qc29uJykucmVhZF90ZXh0KCkpCmFzc2VydCB1YXBpWydpb2N0bCddPT0nMHhjMDE4NjQ0MCcgYW5kIHVhcGlbJ3N0cnVjdF9ieXRlcyddPT0yNCBhbmQgbm90IHVhcGlbJ2dwdV90ZXN0X3N1Ym1pc3Npb24nXSBhbmQgbm90IHVhcGlbJ3NldF9wYXJhbSddCnE9e2s6dlsndmFsdWUnXSBmb3Igayx2IGluIHVhcGlbJ3BhcmFtcyddLml0ZW1zKCl9CmFzc2VydCBxWydHUFVfSUQnXT09MCBhbmQgcVsnQ0hJUF9JRCddPT0weGZmZmY0MzA1MGEwMSBhbmQgcVsnR01FTV9TSVpFJ109PTB4MzAwMDAwIGFuZCBxWydNQVhfRlJFUSddPT02ODAwMDAwMDAKYXNzZXJ0IHFbJ1ZBX1NUQVJUJ109PTB4MTAwMDAwMDAwIGFuZCBxWydWQV9TSVpFJ109PTB4ZmZmZjAwMDAwMDAwIGFuZCBxWydGQVVMVFMnXT09MAphc3NlcnQgcVsnSElHSEVTVF9CQU5LX0JJVCddPT0xNiBhbmQgcVsnVUJXQ19TV0laWkxFJ109PTYgYW5kIHFbJ01BQ1JPVElMRV9NT0RFJ109PTEgYW5kIHFbJ1BSSU9SSVRJRVMnXT09MTIKIyBUaGUgc291cmNlIGlkZW50aWZpZXMgdGhpcyBleGFjdCBmdWxsIGNoaXAgSUQgYXMgdGhlIG5vLXNwZWVkYmluIGZhbGxiYWNrLgptYW5pZmVzdD1qc29uLmxvYWRzKChST09ULydzY3JpcHRzL2RhdGEvc2hlbmctcmVhZG9ubHktaW5wdXRzLmpzb24nKS5yZWFkX3RleHQoKSkKZm9yIG5hbWUsZGlnZXN0IGluIG1hbmlmZXN0WydmaWxlcyddLml0ZW1zKCk6CiAgICBhc3NlcnQgaGFzaGxpYi5zaGEyNTYoKFJPT1QvbmFtZSkucmVhZF9ieXRlcygpKS5oZXhkaWdlc3QoKT09ZGlnZXN0CnN1bW1hcnk9ZGljdChsaW51eF9vbmx5PVRydWUscmVhZF9vbmx5PVRydWUscmVwb3J0ZWRfZnVsbF9jaGlwX2lkPWhleChxWydDSElQX0lEJ10pLGdtZW1fYnl0ZXM9cVsnR01FTV9TSVpFJ10sCiAgICBsaW51eF91c2Vyc3BhY2VfcGFnZV9ieXRlcz00MDk2LHJlcG9ydGVkX3ZhX3N0YXJ0PWhleChxWydWQV9TVEFSVCddKSxyZXBvcnRlZF92YV9zaXplPWhleChxWydWQV9TSVpFJ10pLAogICAgb2JzZXJ2ZWRfZHJtX21vZGU9JzMwNDh4MjAzMkAxNDQnLGlucHV0X2Zpcm13YXJlX2hhc2hlc19tYXRjaD1UcnVlLHJ1bnRpbWVfZ3B1X3NtbXVfcmVnaXN0ZXJzX3F1YWxpZmllZD1GYWxzZSwKICAgIHRhcmdldF9kYXJ3aW5fb3JfbWV0YWxfcXVhbGlmaWVkPUZhbHNlLAogICAgcmVwb3J0X3NoYTI1Nj17cC5uYW1lOmhhc2hsaWIuc2hhMjU2KHAucmVhZF9ieXRlcygpKS5oZXhkaWdlc3QoKSBmb3IgcCBpbiBbT1VULydjb2xsZWN0ZWQtcmVhZG9ubHkuanNvbicsT1VULydtc20tcmVhZG9ubHkuanNvbiddfSkKKE9VVC8nY2hlY2tlZC1zdW1tYXJ5Lmpzb24nKS53cml0ZV90ZXh0KGpzb24uZHVtcHMoc3VtbWFyeSxpbmRlbnQ9MikrJ1xuJykKcHJpbnQoJ1BBU1M6IGFjdHVhbCBleGlzdGluZy1MaW51eCBEVC9EUk0sIHRocmVlIGZ1bGwgZmlybXdhcmUgaGFzaGVzIGFuZCByZWFkLW9ubHkgTVNNIGNhcGFiaWxpdGllczsgbm8gRGFyd2luL2FjdGl2ZS1TTU1VL01ldGFsIGJvb3QgY2xhaW0nKQo=
+#!/usr/bin/env python3
+"""Check bounded SSH observations against pins; never qualify a Darwin/GPU boot."""
+import hashlib
+import json
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]
+OUT=ROOT/'.cache/sheng-observations'
+r=json.loads((OUT/'collected-readonly.json').read_text())
+pins=json.loads((ROOT/'scripts/data/adreno-inputs.json').read_text())
+assert r['compatible']==['xiaomi,sheng','qcom,sm8550'] and r['machine']=='aarch64'
+assert r['kernel_release']=='7.2.6-sm8550-00103-g42f3b40c702a' and r['linux_userspace_page_bytes']==4096
+assert not any(r[k] for k in ['cpu_tcr_ttbr_sctlr_observed','gpu_smmu_active_registers_observed','darwin_hardware_boot_observed','target_metal_or_ui_observed','device_writes','gpu_test_submission'])
+for name,value in r['firmware'].items():
+    expected=pins['firmware']['files']['qcom/'+name]
+    assert value['bytes']==expected['bytes'] and value['sha256']==expected['sha256']
+nodes=r['device_tree'];gpu=nodes['soc@0/gpu@3d00000'];gmu=nodes['soc@0/gmu@3d6a000'];mmu=nodes['soc@0/iommu@3da0000']
+assert gpu['compatible']==['qcom,adreno-43050a01','qcom,adreno']
+assert gmu['compatible']==['qcom,adreno-gmu-740.1','qcom,adreno-gmu']
+assert mmu['#iommu-cells']==[2] and mmu['dma-coherent'] and 'arm,mmu-500' in mmu['compatible']
+assert gpu['iommus']==[mmu['phandle'][0],0,0,mmu['phandle'][0],1,0] and gmu['iommus']==[mmu['phandle'][0],5,0]
+assert gpu['reg']==[0,0x3d00000,0,0x40000,0,0x3d9e000,0,0x1000,0,0x3d61000,0,0x800]
+assert gmu['reg']==[0,0x3d6a000,0,0x35000,0,0x3d50000,0,0x10000,0,0xb280000,0,0x10000]
+assert mmu['reg']==[0,0x3da0000,0,0x40000]
+assert r['display_connectors']['card0-DSI-1']['status']==['connected'] and r['display_connectors']['card0-DSI-1']['enabled']==['enabled']
+assert set(r['display_connectors']['card0-DSI-1']['modes'])=={'3048x2032'}
+state=r['existing_drm_state']['relevant_lines']
+assert 'active=1' in state and 'format=XR30 little-endian (0x30335258)' in state and 'pitch[0]=12288' in state
+assert any(v.startswith('mode: "3048x2032": 144 ') for v in state)
+uapi=json.loads((OUT/'msm-readonly.json').read_text())
+assert uapi['ioctl']=='0xc0186440' and uapi['struct_bytes']==24 and not uapi['gpu_test_submission'] and not uapi['set_param']
+q={k:v['value'] for k,v in uapi['params'].items()}
+assert q['GPU_ID']==0 and q['CHIP_ID']==0xffff43050a01 and q['GMEM_SIZE']==0x300000 and q['MAX_FREQ']==680000000
+assert q['VA_START']==0x100000000 and q['VA_SIZE']==0xffff00000000 and q['FAULTS']==0
+assert q['HIGHEST_BANK_BIT']==16 and q['UBWC_SWIZZLE']==6 and q['MACROTILE_MODE']==1 and q['PRIORITIES']==12
+# The source identifies this exact full chip ID as the no-speedbin fallback.
+manifest=json.loads((ROOT/'scripts/data/sheng-readonly-inputs.json').read_text())
+for name,digest in manifest['files'].items():
+    assert hashlib.sha256((ROOT/name).read_bytes()).hexdigest()==digest
+summary=dict(linux_only=True,read_only=True,reported_full_chip_id=hex(q['CHIP_ID']),gmem_bytes=q['GMEM_SIZE'],
+    linux_userspace_page_bytes=4096,reported_va_start=hex(q['VA_START']),reported_va_size=hex(q['VA_SIZE']),
+    observed_drm_mode='3048x2032@144',input_firmware_hashes_match=True,runtime_gpu_smmu_registers_qualified=False,
+    target_darwin_or_metal_qualified=False,
+    report_sha256={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in [OUT/'collected-readonly.json',OUT/'msm-readonly.json']})
+(OUT/'checked-summary.json').write_text(json.dumps(summary,indent=2)+'\n')
+print('PASS: actual existing-Linux DT/DRM, three full firmware hashes and read-only MSM capabilities; no Darwin/active-SMMU/Metal boot claim')

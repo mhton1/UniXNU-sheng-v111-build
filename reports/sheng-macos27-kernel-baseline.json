@@ -1,1 +1,35 @@
-ewogICJkZXZpY2UiOiAic2hlbmciLAogICJvcyI6ICJtYWNPUyAyNy4zIDI2QzUwMzVyIiwKICAia2VybmVsIjogewogICAgImNvcmVfY29tbWl0IjogImNiMjQzMWI0ODFiM2EwOGIxOGQ5ZjFhN2Q2MmFlNWQxMWY4NTUxMmQiLAogICAgInNoYTI1NiI6ICJlM2ViOWEzNWVkMDZhZTNhMWQwNTMyYzg1ZTBjNzllYzhjYTkzMjZkZTMwZWUzZTdkOWM1ZDlkZDE2OTFjYzYwIiwKICAgICJ3YXRjaGRvZyI6ICJmaXJtd2FyZSB0aW1lciBzZXJ2aWNlZCBieSB0aGUgaW5oZXJpdGVkIGtlcm5lbCBwYXRoIgogIH0sCiAgIm1ldGFsX2NvbXBvbmVudCI6ICIwZTAxOGRjY2Q4Y2E1MjVmNzQ3NmY2MjE3ZmJlZTI1MThjZDc3NzBmIiwKICAicnVudGltZSI6ICI5N2RjOTQ3ODQyNGE2ZmViZjgxZDA4NzkyM2U0ODhhMyIsCiAgImNhcHR1cmUiOiB7CiAgICAiZGlyZWN0b3J5IjogIm1hY29zMjctc3VjY2Vzcy1rZXJuZWwtY3VycmVudC1tZXRhbC91bnRhZ2dlZC0xZTI5ODBmYjciLAogICAgImJvb3RfaWQiOiA4MDk2NTgzNjA3LAogICAgInJ1bnRpbWVfYm9vdF91dWlkIjogIjdGNjk3NUFCLTg5ODEtNDJCQS04MzkwLUY0QTc2ODUwOUEzRCIsCiAgICAidXB0aW1lX3MiOiA2MzMsCiAgICAicm91bmRzIjogMzE1LAogICAgImRpYWdub3N0aWNfYnl0ZXMiOiA2NDA1OTY3OSwKICAgICJoZWFkZXJfdGFnIjogIiIKICB9LAogICJvYnNlcnZhdGlvbnMiOiB7CiAgICAidXNlcl9zZXNzaW9uIjogInN0YXJ0ZWQgdGhlIEdQVSBsYWIgYWdlbnQiLAogICAgIm1ldGFsIjogInJ1bnRpbWUgcG9saWN5IGFuZCBpbnB1dHM9MyBzaGFkZXIgcHJpbWluZyByZWNvcmRzIGlkZW50aWZ5IHRoZSBuZXcgYm9vdCBVVUlEIiwKICAgICJzaGFkZXJfcHJpbWluZyI6ICJpbiBwcm9ncmVzcyBhdCBleHBvcnQiLAogICAgIm5ld19rZXJuZWxfcmVncmVzc2lvbiI6ICJsb2NhbCByZWJ1aWx0IGtlcm5lbHMgc3RvcCBhZnRlciBEYXRhIGRpc2sgaW5pdGlhbGl6YXRpb247IGNhdXNlIHVuZGV0ZXJtaW5lZCIKICB9LAogICJyZWNvdmVyeSI6IHsKICAgICJhdXRvcmVzZXRfcyI6IDYwMCwKICAgICJleHBvcnRfcyI6IDQ4MCwKICAgICJzaHV0ZG93biI6ICJIYWx0L1Jlc3RhcnQgVGltZWQgT3V0IGF0IElPUGxhdGZvcm1FeHBlcnQuY3BwOjg4NCIsCiAgICAidGVzdF9zZWNvbmRzIjogNzAwLjYwNiwKICAgICJyZWFkZXJfc2Vjb25kcyI6IDIzLjA5NiwKICAgICJmaW5hbF9mYXN0Ym9vdCI6IHRydWUsCiAgICAicGVyc2lzdGVudF9ib290X3BhcnRpdGlvbl9tb2RpZmllZCI6IGZhbHNlCiAgfQp9Cg==
+{
+  "device": "sheng",
+  "os": "macOS 27.3 26C5035r",
+  "kernel": {
+    "core_commit": "cb2431b481b3a08b18d9f1a7d62ae5d11f85512d",
+    "sha256": "e3eb9a35ed06ae3a1d0532c85e0c79ec8ca9326de30ee3e7d9c5d9dd1691cc60",
+    "watchdog": "firmware timer serviced by the inherited kernel path"
+  },
+  "metal_component": "0e018dccd8ca525f7476f6217fbee2518cd7770f",
+  "runtime": "97dc9478424a6febf81d087923e488a3",
+  "capture": {
+    "directory": "macos27-success-kernel-current-metal/untagged-1e2980fb7",
+    "boot_id": 8096583607,
+    "runtime_boot_uuid": "7F6975AB-8981-42BA-8390-F4A768509A3D",
+    "uptime_s": 633,
+    "rounds": 315,
+    "diagnostic_bytes": 64059679,
+    "header_tag": ""
+  },
+  "observations": {
+    "user_session": "started the GPU lab agent",
+    "metal": "runtime policy and inputs=3 shader priming records identify the new boot UUID",
+    "shader_priming": "in progress at export",
+    "new_kernel_regression": "local rebuilt kernels stop after Data disk initialization; cause undetermined"
+  },
+  "recovery": {
+    "autoreset_s": 600,
+    "export_s": 480,
+    "shutdown": "Halt/Restart Timed Out at IOPlatformExpert.cpp:884",
+    "test_seconds": 700.606,
+    "reader_seconds": 23.096,
+    "final_fastboot": true,
+    "persistent_boot_partition_modified": false
+  }
+}

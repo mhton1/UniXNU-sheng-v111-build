@@ -1,1 +1,111 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gVGhlIHB1cmUgcGFydHMgb2YgRmFpclBsYXlJZGVudGl0eS5jcHAgKEZhaXJQbGF5LW9ubHkgZGV2aWNlIGlkZW50aXR5KTogd2hpY2ggYnktbmFtZSBkZXZpY2UtdHJlZSBsb29rdXAgZ2V0cyBhbiBhbnN3ZXIKLy8gYW5kIHRoZSB2YWx1ZXMsIGZyb20gU0hBLTI1NihsYWJlbCB8fCAvY2hvc2VuIHVuaXF1ZS1jaGlwLWlkKS4gSG9zdC10ZXN0ZWQgYnkgc2NyaXB0cy9jaGVjay1mYWlycGxheS1pZGVudGl0eS1ob3N0LnB5LgojaWZuZGVmIFNIRU5HX0ZBSVJQTEFZX0lERU5USVRZX0gKI2RlZmluZSBTSEVOR19GQUlSUExBWV9JREVOVElUWV9ICiNpbmNsdWRlIDxzdGRkZWYuaD4KI2luY2x1ZGUgPHN0ZGludC5oPgojaW5jbHVkZSA8c3RyaW5nLmg+CgplbnVtIHsKICAgIFNIRU5HX0ZQX1NFUklBTF9CWVRFUyA9IDMyLCAgICAgLy8gYSBNYWMncyBzZXJpYWwtbnVtYmVyOiB0aGUgY2hhcmFjdGVycywgemVybyBwYWRkZWQgdG8gMzIgYnl0ZXMKICAgIFNIRU5HX0ZQX1NFUklBTF9DSEFSUyA9IDEwLAogICAgU0hFTkdfRlBfTUxCX0JZVEVTID0gMzIsICAgICAgICAvLyBhIE1hYydzIG1sYi1zZXJpYWwtbnVtYmVyOiAxNy1jaGFyIE1MQiwgemVybyBwYWRkZWQgdG8gMzIgYnl0ZXMKICAgIFNIRU5HX0ZQX01MQl9DSEFSUyA9IDE3LAogICAgU0hFTkdfRlBfREVWSUNFX0lEX0JZVEVTID0gMTYsICAvLyBhIE1hYydzIC9jaG9zZW4gdW5pcXVlLWRldmljZS1pZAogICAgU0hFTkdfRlBfUFJPRFVDVF9JRF9CWVRFUyA9IDIwLCAvLyAvcHJvZHVjdCBwcm9kdWN0LWlkOiBGYWlyUGxheUlPS2l0OjpHZXRQcm9kdWN0SUQgcmVxdWlyZXMgZXhhY3RseSAyMCBieXRlcwp9OwoKZW51bSBzaGVuZ19mcF9hbnN3ZXIgewogICAgU0hFTkdfRlBfTk9ORSA9IDAsCiAgICBTSEVOR19GUF9TRVJJQUwgPSAxLAogICAgU0hFTkdfRlBfREVWSUNFX0lEID0gMiwKICAgIFNIRU5HX0ZQX1BST0RVQ1RfSUQgPSAzLAogICAgU0hFTkdfRlBfTUxCID0gNCwKfTsKCnN0YXRpYyBjb25zdCBjaGFyIHNoZW5nX2ZwX2J1bmRsZVtdID0gImNvbS5hcHBsZS5kcml2ZXIuRmFpclBsYXlJT0tpdCI7CnN0YXRpYyBjb25zdCBjaGFyIHNoZW5nX2ZwX3NlcmlhbF9sYWJlbFtdID0gIlVuaVhOVSBGYWlyUGxheSBzZXJpYWwtbnVtYmVyIjsKc3RhdGljIGNvbnN0IGNoYXIgc2hlbmdfZnBfbWxiX2xhYmVsW10gPSAiVW5pWE5VIEZhaXJQbGF5IG1sYi1zZXJpYWwtbnVtYmVyIjsKc3RhdGljIGNvbnN0IGNoYXIgc2hlbmdfZnBfZGV2aWNlX2lkX2xhYmVsW10gPSAiVW5pWE5VIEZhaXJQbGF5IHVuaXF1ZS1kZXZpY2UtaWQiOwovLyBLMTE0Y0FQJ3MgcHJvZHVjdCBpZCAoRGV2aWNlVHJlZS5rMTE0Y2FwKSwgdGhlIHByb2R1Y3QgdGhlIG1hY09TIHByb2ZpbGUgbmFtZXMgKE1hYzE3LDExKS4gSXQgaXMgYSBtb2RlbCBjb25zdGFudCwgbm90IGEKLy8gZGV2aWNlIGlkZW50aXR5LiBPbmx5IEZhaXJQbGF5IGdldHMgaXQ6IHdpdGggaXQgaW4gdGhlIGRldmljZSB0cmVlLCBNb2JpbGVHZXN0YWx0IGtub3dzIHRoZSBYRFIgZGlzcGxheSBhbmQgUGhvdG9zIHR1cm5zIG9uCi8vIGZ1bGwgSERSLCB3aGljaCB0aGlzIE1ldGFsIGNhbm5vdCBzaG93IChDQU1ldGFsTGF5ZXJJbnZhbGlkLCBjZDQyKS4Kc3RhdGljIGNvbnN0IHVpbnQ4X3Qgc2hlbmdfZnBfcHJvZHVjdF9pZFtTSEVOR19GUF9QUk9EVUNUX0lEX0JZVEVTXSA9IHsKICAgIDB4ZDcsIDB4ZDgsIDB4YzUsIDB4MjksIDB4ZGEsIDB4OTIsIDB4ZTAsIDB4MzcsIDB4YjUsIDB4YzQsIDB4ZWYsIDB4NGQsIDB4N2IsIDB4NTEsIDB4NzYsIDB4NWIsIDB4NjUsIDB4N2YsIDB4MWQsIDB4ZTV9OwovLyAwLTkgYW5kIEEtWiB3aXRob3V0IEkgYW5kIE8uCnN0YXRpYyBjb25zdCBjaGFyIHNoZW5nX2ZwX3NlcmlhbF9hbHBoYWJldFtdID0gIjAxMjM0NTY3ODlBQkNERUZHSEpLTE1OUFFSU1RVVldYWVoiOwoKc3RhdGljIGlubGluZSBpbnQgc2hlbmdfZnBfa2V5X3dhbnRlZChjb25zdCBjaGFyICprZXkpCnsKICAgIHJldHVybiBrZXkgJiYgKCFzdHJjbXAoa2V5LCAic2VyaWFsLW51bWJlciIpIHx8ICFzdHJjbXAoa2V5LCAibWxiLXNlcmlhbC1udW1iZXIiKSB8fAogICAgICAgICAgICAgICAgICAgIXN0cmNtcChrZXksICJ1bmlxdWUtZGV2aWNlLWlkIikgfHwgIXN0cmNtcChrZXksICJwcm9kdWN0LWlkIikpOwp9CgovLyBXaGVuIHBsYXRmb3JtLXNlcmlhbD0xIChkZWZhdWx0IG9uIG1hY09TKSwgYWxsb3cgY29yZS1rZXJuZWwgSU9QbGF0Zm9ybUV4cGVydERldmljZTo6Y29uZmlndXJlRGVmYXVsdHMoKSBhbmQgb3RoZXIgcm9vdAovLyBsb29rdXBzIHRvIHJlYWQgdGhlIGRldGVybWluaXN0aWMgMTAtY2hhciByYW5kb21pemVkIHNlcmlhbC1udW1iZXIgKGFuZCAxNy1jaGFyIG1sYi1zZXJpYWwtbnVtYmVyKSBzbyBYTlUgcHVibGlzaGVzCi8vIElPUGxhdGZvcm1TZXJpYWxOdW1iZXIgYW5kIElPRGV2aWNlVHJlZTovIG1sYi1zZXJpYWwtbnVtYmVyIGZvciBhcHNkL0lEUyBOQUMgdmFsaWRhdGlvbi4KLy8gdW5pcXVlLWRldmljZS1pZCBhbmQgSzExNGNBUCdzIHByb2R1Y3QtaWQgcmVtYWluIHN0cmljdGx5IEZhaXJQbGF5SU9LaXQtb25seSBzbyBNb2JpbGVHZXN0YWx0IG5ldmVyIHR1cm5zIG9uIFBob3RvcyBIRFIuCnN0YXRpYyBpbmxpbmUgaW50IHNoZW5nX2ZwX3B1YmxpY19zZXJpYWwoY29uc3QgY2hhciAqa2V5LCBpbnQgZW50cnlfaXNfcm9vdCwgaW50IHBsYXRmb3JtX3NlcmlhbF9lbmFibGVkKQp7CiAgICByZXR1cm4gcGxhdGZvcm1fc2VyaWFsX2VuYWJsZWQgIT0gMCAmJiBlbnRyeV9pc19yb290ICE9IDAgJiYga2V5ICYmICFzdHJjbXAoa2V5LCAic2VyaWFsLW51bWJlciIpOwp9CgpzdGF0aWMgaW5saW5lIGludCBzaGVuZ19mcF9wdWJsaWNfbWxiKGNvbnN0IGNoYXIgKmtleSwgaW50IGVudHJ5X2lzX3Jvb3QsIGludCBwbGF0Zm9ybV9zZXJpYWxfZW5hYmxlZCkKewogICAgcmV0dXJuIHBsYXRmb3JtX3NlcmlhbF9lbmFibGVkICE9IDAgJiYgZW50cnlfaXNfcm9vdCAhPSAwICYmIGtleSAmJiAhc3RyY21wKGtleSwgIm1sYi1zZXJpYWwtbnVtYmVyIik7Cn0KCi8vIFRoZSBhbnN3ZXIgZm9yIGEgbG9va3VwIG9mIEtFWSBvbiBhbiBlbnRyeSAodGhlIGRldmljZS10cmVlIHJvb3Qgb3Igbm90KSBieSBhIGNhbGxlciBpbiB0aGUga2V4dCBCVU5ETEUgKGEgbmFtZSBidWZmZXIgb2YKLy8gQ0FQQUNJVFkgYnl0ZXMsIGFzIE9TS2V4dExvYWRlZEtleHRTdW1tYXJ5Lm5hbWU7IE5VTEwgd2hlbiB0aGUgY2FsbGVyIGlzIGluIG5vIGxvYWRlZCBrZXh0KS4Kc3RhdGljIGlubGluZSBlbnVtIHNoZW5nX2ZwX2Fuc3dlciBzaGVuZ19mcF9hbnN3ZXJfZm9yKGNvbnN0IGNoYXIgKmtleSwgaW50IGVudHJ5X2lzX3Jvb3QsIGNvbnN0IGNoYXIgKmJ1bmRsZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzaXplX3QgY2FwYWNpdHkpCnsKICAgIGlmICgha2V5IHx8ICFidW5kbGUpIHsKICAgICAgICByZXR1cm4gU0hFTkdfRlBfTk9ORTsKICAgIH0KICAgIGNvbnN0IHNpemVfdCB3YW50ID0gc2l6ZW9mKHNoZW5nX2ZwX2J1bmRsZSkgLSAxOwogICAgc2l6ZV90IGxlbmd0aCA9IDA7CiAgICB3aGlsZSAobGVuZ3RoIDwgY2FwYWNpdHkgJiYgYnVuZGxlW2xlbmd0aF0pIHsKICAgICAgICArK2xlbmd0aDsKICAgIH0KICAgIGlmIChsZW5ndGggIT0gd2FudCB8fCBsZW5ndGggPT0gY2FwYWNpdHkgfHwgbWVtY21wKGJ1bmRsZSwgc2hlbmdfZnBfYnVuZGxlLCB3YW50KSAhPSAwKSB7CiAgICAgICAgcmV0dXJuIFNIRU5HX0ZQX05PTkU7CiAgICB9CiAgICBpZiAoIXN0cmNtcChrZXksICJzZXJpYWwtbnVtYmVyIikpIHsKICAgICAgICByZXR1cm4gZW50cnlfaXNfcm9vdCA/IFNIRU5HX0ZQX1NFUklBTCA6IFNIRU5HX0ZQX05PTkU7CiAgICB9CiAgICBpZiAoIXN0cmNtcChrZXksICJtbGItc2VyaWFsLW51bWJlciIpKSB7CiAgICAgICAgcmV0dXJuIGVudHJ5X2lzX3Jvb3QgPyBTSEVOR19GUF9NTEIgOiBTSEVOR19GUF9OT05FOwogICAgfQogICAgaWYgKCFzdHJjbXAoa2V5LCAidW5pcXVlLWRldmljZS1pZCIpKSB7CiAgICAgICAgcmV0dXJuIFNIRU5HX0ZQX0RFVklDRV9JRDsKICAgIH0KICAgIGlmICghc3RyY21wKGtleSwgInByb2R1Y3QtaWQiKSkgewogICAgICAgIHJldHVybiBTSEVOR19GUF9QUk9EVUNUX0lEOwogICAgfQogICAgcmV0dXJuIFNIRU5HX0ZQX05PTkU7Cn0KCnN0YXRpYyBpbmxpbmUgdm9pZCBzaGVuZ19mcF9zZXJpYWxfZnJvbV9kaWdlc3QoY29uc3QgdWludDhfdCBkaWdlc3RbMzJdLCB1aW50OF90IG91dFtTSEVOR19GUF9TRVJJQUxfQllURVNdKQp7CiAgICBtZW1zZXQob3V0LCAwLCBTSEVOR19GUF9TRVJJQUxfQllURVMpOwogICAgZm9yICh1bnNpZ25lZCBpID0gMDsgaSA8IFNIRU5HX0ZQX1NFUklBTF9DSEFSUzsgKytpKSB7CiAgICAgICAgb3V0W2ldID0gKHVpbnQ4X3Qpc2hlbmdfZnBfc2VyaWFsX2FscGhhYmV0W2RpZ2VzdFtpXSAlIChzaXplb2Yoc2hlbmdfZnBfc2VyaWFsX2FscGhhYmV0KSAtIDEpXTsKICAgIH0KfQoKc3RhdGljIGlubGluZSB2b2lkIHNoZW5nX2ZwX21sYl9mcm9tX2RpZ2VzdChjb25zdCB1aW50OF90IGRpZ2VzdFszMl0sIHVpbnQ4X3Qgb3V0W1NIRU5HX0ZQX01MQl9CWVRFU10pCnsKICAgIG1lbXNldChvdXQsIDAsIFNIRU5HX0ZQX01MQl9CWVRFUyk7CiAgICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwgU0hFTkdfRlBfTUxCX0NIQVJTOyArK2kpIHsKICAgICAgICBvdXRbaV0gPSAodWludDhfdClzaGVuZ19mcF9zZXJpYWxfYWxwaGFiZXRbZGlnZXN0W2ldICUgKHNpemVvZihzaGVuZ19mcF9zZXJpYWxfYWxwaGFiZXQpIC0gMSldOwogICAgfQp9CgpzdGF0aWMgaW5saW5lIHZvaWQgc2hlbmdfZnBfZGV2aWNlX2lkX2Zyb21fZGlnZXN0KGNvbnN0IHVpbnQ4X3QgZGlnZXN0WzMyXSwgdWludDhfdCBvdXRbU0hFTkdfRlBfREVWSUNFX0lEX0JZVEVTXSkKewogICAgbWVtY3B5KG91dCwgZGlnZXN0LCBTSEVOR19GUF9ERVZJQ0VfSURfQllURVMpOwp9CgojZW5kaWYK
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// The pure parts of FairPlayIdentity.cpp (FairPlay-only device identity): which by-name device-tree lookup gets an answer
+// and the values, from SHA-256(label || /chosen unique-chip-id). Host-tested by scripts/check-fairplay-identity-host.py.
+#ifndef SHENG_FAIRPLAY_IDENTITY_H
+#define SHENG_FAIRPLAY_IDENTITY_H
+#include <stddef.h>
+#include <stdint.h>
+#include <string.h>
+
+enum {
+    SHENG_FP_SERIAL_BYTES = 32,     // a Mac's serial-number: the characters, zero padded to 32 bytes
+    SHENG_FP_SERIAL_CHARS = 10,
+    SHENG_FP_MLB_BYTES = 32,        // a Mac's mlb-serial-number: 17-char MLB, zero padded to 32 bytes
+    SHENG_FP_MLB_CHARS = 17,
+    SHENG_FP_DEVICE_ID_BYTES = 16,  // a Mac's /chosen unique-device-id
+    SHENG_FP_PRODUCT_ID_BYTES = 20, // /product product-id: FairPlayIOKit::GetProductID requires exactly 20 bytes
+};
+
+enum sheng_fp_answer {
+    SHENG_FP_NONE = 0,
+    SHENG_FP_SERIAL = 1,
+    SHENG_FP_DEVICE_ID = 2,
+    SHENG_FP_PRODUCT_ID = 3,
+    SHENG_FP_MLB = 4,
+};
+
+static const char sheng_fp_bundle[] = "com.apple.driver.FairPlayIOKit";
+static const char sheng_fp_serial_label[] = "UniXNU FairPlay serial-number";
+static const char sheng_fp_mlb_label[] = "UniXNU FairPlay mlb-serial-number";
+static const char sheng_fp_device_id_label[] = "UniXNU FairPlay unique-device-id";
+// K114cAP's product id (DeviceTree.k114cap), the product the macOS profile names (Mac17,11). It is a model constant, not a
+// device identity. Only FairPlay gets it: with it in the device tree, MobileGestalt knows the XDR display and Photos turns on
+// full HDR, which this Metal cannot show (CAMetalLayerInvalid, cd42).
+static const uint8_t sheng_fp_product_id[SHENG_FP_PRODUCT_ID_BYTES] = {
+    0xd7, 0xd8, 0xc5, 0x29, 0xda, 0x92, 0xe0, 0x37, 0xb5, 0xc4, 0xef, 0x4d, 0x7b, 0x51, 0x76, 0x5b, 0x65, 0x7f, 0x1d, 0xe5};
+// 0-9 and A-Z without I and O.
+static const char sheng_fp_serial_alphabet[] = "0123456789ABCDEFGHJKLMNPQRSTUVWXYZ";
+
+static inline int sheng_fp_key_wanted(const char *key)
+{
+    return key && (!strcmp(key, "serial-number") || !strcmp(key, "mlb-serial-number") ||
+                   !strcmp(key, "unique-device-id") || !strcmp(key, "product-id"));
+}
+
+// When platform-serial=1 (default on macOS), allow core-kernel IOPlatformExpertDevice::configureDefaults() and other root
+// lookups to read the deterministic 10-char randomized serial-number (and 17-char mlb-serial-number) so XNU publishes
+// IOPlatformSerialNumber and IODeviceTree:/ mlb-serial-number for apsd/IDS NAC validation.
+// unique-device-id and K114cAP's product-id remain strictly FairPlayIOKit-only so MobileGestalt never turns on Photos HDR.
+static inline int sheng_fp_public_serial(const char *key, int entry_is_root, int platform_serial_enabled)
+{
+    return platform_serial_enabled != 0 && entry_is_root != 0 && key && !strcmp(key, "serial-number");
+}
+
+static inline int sheng_fp_public_mlb(const char *key, int entry_is_root, int platform_serial_enabled)
+{
+    return platform_serial_enabled != 0 && entry_is_root != 0 && key && !strcmp(key, "mlb-serial-number");
+}
+
+// The answer for a lookup of KEY on an entry (the device-tree root or not) by a caller in the kext BUNDLE (a name buffer of
+// CAPACITY bytes, as OSKextLoadedKextSummary.name; NULL when the caller is in no loaded kext).
+static inline enum sheng_fp_answer sheng_fp_answer_for(const char *key, int entry_is_root, const char *bundle,
+                                                        size_t capacity)
+{
+    if (!key || !bundle) {
+        return SHENG_FP_NONE;
+    }
+    const size_t want = sizeof(sheng_fp_bundle) - 1;
+    size_t length = 0;
+    while (length < capacity && bundle[length]) {
+        ++length;
+    }
+    if (length != want || length == capacity || memcmp(bundle, sheng_fp_bundle, want) != 0) {
+        return SHENG_FP_NONE;
+    }
+    if (!strcmp(key, "serial-number")) {
+        return entry_is_root ? SHENG_FP_SERIAL : SHENG_FP_NONE;
+    }
+    if (!strcmp(key, "mlb-serial-number")) {
+        return entry_is_root ? SHENG_FP_MLB : SHENG_FP_NONE;
+    }
+    if (!strcmp(key, "unique-device-id")) {
+        return SHENG_FP_DEVICE_ID;
+    }
+    if (!strcmp(key, "product-id")) {
+        return SHENG_FP_PRODUCT_ID;
+    }
+    return SHENG_FP_NONE;
+}
+
+static inline void sheng_fp_serial_from_digest(const uint8_t digest[32], uint8_t out[SHENG_FP_SERIAL_BYTES])
+{
+    memset(out, 0, SHENG_FP_SERIAL_BYTES);
+    for (unsigned i = 0; i < SHENG_FP_SERIAL_CHARS; ++i) {
+        out[i] = (uint8_t)sheng_fp_serial_alphabet[digest[i] % (sizeof(sheng_fp_serial_alphabet) - 1)];
+    }
+}
+
+static inline void sheng_fp_mlb_from_digest(const uint8_t digest[32], uint8_t out[SHENG_FP_MLB_BYTES])
+{
+    memset(out, 0, SHENG_FP_MLB_BYTES);
+    for (unsigned i = 0; i < SHENG_FP_MLB_CHARS; ++i) {
+        out[i] = (uint8_t)sheng_fp_serial_alphabet[digest[i] % (sizeof(sheng_fp_serial_alphabet) - 1)];
+    }
+}
+
+static inline void sheng_fp_device_id_from_digest(const uint8_t digest[32], uint8_t out[SHENG_FP_DEVICE_ID_BYTES])
+{
+    memcpy(out, digest, SHENG_FP_DEVICE_ID_BYTES);
+}
+
+#endif

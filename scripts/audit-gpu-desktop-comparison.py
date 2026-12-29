@@ -1,1 +1,110 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJDb21wYXJlIGNvbXBsZXRlZCBkZXNrdG9wIGNhcHR1cmVzIHVzaW5nIHRoZWlyIGZyYW1lIHRyYWNlIGFuZCBwYW5lIHRpbWluZ3MuIiIiCmltcG9ydCBhcmdwYXJzZQpmcm9tIGNvbGxlY3Rpb25zIGltcG9ydCBkZWZhdWx0ZGljdApmcm9tIGRhdGV0aW1lIGltcG9ydCBkYXRldGltZQppbXBvcnQganNvbgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKaW1wb3J0IHJlCmltcG9ydCBzdGF0aXN0aWNzCmltcG9ydCBzdHJ1Y3QKClJFQ09SRCA9IHN0cnVjdC5TdHJ1Y3QoJzxJSTRROEknKQoKCmRlZiBkaXN0cmlidXRpb24odmFsdWVzKToKICAgIGlmIG5vdCB2YWx1ZXM6CiAgICAgICAgcmV0dXJuIHsnY291bnQnOiAwfQogICAgdmFsdWVzLnNvcnQoKQogICAgcmV0dXJuIHsnY291bnQnOiBsZW4odmFsdWVzKSwgJ21lZGlhbic6IHJvdW5kKHN0YXRpc3RpY3MubWVkaWFuKHZhbHVlcyksIDMpLAogICAgICAgICAgICAncDk1Jzogcm91bmQodmFsdWVzW2ludCguOTUgKiAobGVuKHZhbHVlcykgLSAxKSldLCAzKX0KCgpkZWYgd2FsbF91cyh2YWx1ZSk6CiAgICByZXR1cm4gZGF0ZXRpbWUuZnJvbWlzb2Zvcm1hdCh2YWx1ZS5yZXBsYWNlKCdaJywgJyswMDowMCcpKS50aW1lc3RhbXAoKSAqIDFlNgoKCmRlZiBjYXB0dXJlKGRpcmVjdG9yeSwgc2tpcCk6CiAgICBmaWxlcyA9IGRpcmVjdG9yeSAvICdkaWFnL2ZpbGVzJwogICAgc2Vzc2lvbiA9IGZpbGVzIC8gJ1VzZXJzL1NoYXJlZC91bml4bnUtdGVzdCcKICAgIHN0YXRlID0gKHNlc3Npb24gLyAnZ3JhcGhpY3Mtc3RhdGUubG9nJykucmVhZF90ZXh0KCkKICAgIGJvb3QgPSByZS5zZWFyY2gocideZ3JhcGhpY3Mgc3RhdGUgYm9vdD0oXFMrKScsIHN0YXRlKVsxXQogICAgc2VydmVycyA9IHNldChyZS5maW5kYWxsKHInXlxzKihcZCspXHMrXGQrXHMrLisvV2luZG93U2VydmVyXHMqJCcsIHN0YXRlLCByZS5NKSkKICAgIGlmIGxlbihzZXJ2ZXJzKSA+IDE6CiAgICAgICAgcmFpc2UgVmFsdWVFcnJvcihmJ3tkaXJlY3Rvcnl9OiBXaW5kb3dTZXJ2ZXIgcmVzdGFydGVkIGR1cmluZyB0aGUgY2FwdHVyZScpCiAgICBsb2cgPSAoc2Vzc2lvbiAvICdhZ2VudC5sb2cnKS5yZWFkX3RleHQoKQogICAgc3RhcnQgPSBsb2cucmZpbmQoJ2NvbXBhcmlzb24gc3RhcnQgYm9vdD0nICsgYm9vdCArICdcbicpCiAgICBpZiBzdGFydCA8IDA6CiAgICAgICAgcmFpc2UgVmFsdWVFcnJvcihmJ3tkaXJlY3Rvcnl9OiBubyBjb21wYXJpc29uIGZvciBib290IHtib290fScpCiAgICBsb2cgPSBsb2dbc3RhcnQ6XQogICAgcGFuZXMgPSByZS5maW5kYWxsKHInY29tcGFyaXNvbiByb3VuZD0oXGQrKSBwYW5lPShcUyspIHRpbWU9KFxTKyknLCBsb2cpCiAgICBkb25lID0gcmUuc2VhcmNoKHInY29tcGFyaXNvbiBjb21wbGV0ZSB0aW1lPShcUyspJywgbG9nKQogICAgaWYgbm90IHBhbmVzIG9yIG5vdCBkb25lOgogICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoZid7ZGlyZWN0b3J5fTogY29tcGFyaXNvbiBkaWQgbm90IGNvbXBsZXRlJykKICAgIGJsb2IgPSAoZmlsZXMgLyAncHJpdmF0ZS92YXIvdG1wL05hdGl2ZUFkcmVub01ldGFsLnRyYWNlL2ZyYW1lcy50cmFjZScpLnJlYWRfYnl0ZXMoKQogICAgaGVhZGVyID0gbmV4dChyb3cgZm9yIHJvdyBpbiBSRUNPUkQuaXRlcl91bnBhY2soYmxvYikgaWYgcm93WzBdID09IDApCiAgICBvZmZzZXQgPSBoZWFkZXJbM10gLSBoZWFkZXJbMl0KICAgIGJlZ2luID0gd2FsbF91cyhwYW5lc1swXVsyXSkgLSBvZmZzZXQgKyBza2lwICogMWU2CiAgICBlbmQgPSB3YWxsX3VzKGRvbmVbMV0pIC0gb2Zmc2V0CiAgICBpZiBiZWdpbiA+PSBlbmQ6CiAgICAgICAgcmFpc2UgVmFsdWVFcnJvcihmJ3tkaXJlY3Rvcnl9OiBza2lwIGludGVydmFsIGV4Y2VlZHMgdGhlIGNvbXBsZXRlZCBzZXF1ZW5jZScpCiAgICBzaGFkZXJzID0ge3Jvd1szXTogcm93WzExXSBmb3Igcm93IGluIFJFQ09SRC5pdGVyX3VucGFjayhibG9iKSBpZiByb3dbMF0gPT0gMTN9CiAgICBtZXRyaWNzID0gZGVmYXVsdGRpY3QobGlzdCkKICAgIHBhc3NlcyA9IGRlZmF1bHRkaWN0KGxpc3QpCiAgICBmb3Igcm93IGluIFJFQ09SRC5pdGVyX3VucGFjayhibG9iKToKICAgICAgICBraW5kLCBfLCB0MCwgdDEsIHQyLCB0MywgYSwgYiwgYywgZCwgKl8gPSByb3cKICAgICAgICB3aGVuID0gdDEgaWYga2luZCA9PSAxIGVsc2UgdDAKICAgICAgICBpZiBub3QgYmVnaW4gPD0gd2hlbiA8PSBlbmQ6CiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgaWYga2luZCA9PSAxIGFuZCB0MyA+PSB0MToKICAgICAgICAgICAgbWV0cmljc1snY29tbWFuZF9jYWxsYmFja19tcyddLmFwcGVuZCgodDMgLSB0MSkgLyAxMDAwKQogICAgICAgIGVsaWYga2luZCA9PSA3IGFuZCB0MiBhbmQgdDMgPj0gdDI6CiAgICAgICAgICAgIGtleSA9IChhICYgNjU1MzUsIGEgPj4gMTYsIGMgJiA2NTUzNSwgYyA+PiAxNiwgZCwgc2hhZGVycy5nZXQodDEpKQogICAgICAgICAgICBwYXNzZXNba2V5XS5hcHBlbmQoKHQzIC0gdDIpIC8gMTAwMCkKICAgICAgICBlbGlmIGtpbmQgPT0gODoKICAgICAgICAgICAgbWV0cmljc1sna2VybmVsX2NhbGxfbXMnXS5hcHBlbmQoYyAvIDEwMDApCiAgICAgICAgICAgIG1ldHJpY3NbJ3Vuc3VibWl0dGVkX3N5bmNfd2FpdF9tcyddLmFwcGVuZChiIC8gMTAwMCkKICAgICAgICBlbGlmIGtpbmQgPT0gMTQgYW5kIGEgPT0gMzoKICAgICAgICAgICAgbWV0cmljc1snZW5jb2RlX2JhdGNoX2NwdV9tcyddLmFwcGVuZChkIC8gMTAwMCkKICAgIHJlc3VsdCA9IHsnY2FwdHVyZSc6IHN0cihkaXJlY3RvcnkpLCAnYm9vdCc6IGJvb3QsCiAgICAgICAgICAgICAgJ3BhbmVfcmVxdWVzdHMnOiBbKHJvdW5kXywgcGFuZSkgZm9yIHJvdW5kXywgcGFuZSwgXyBpbiBwYW5lc10sCiAgICAgICAgICAgICAgJ3RpbWluZyc6IHJlLnNlYXJjaChyJ2NvbXBhcmlzb24gdGltaW5nICguKyknLCBsb2cpWzFdLAogICAgICAgICAgICAgICdmaXJzdF9wYW5lX2FmdGVyX3RyYWNlX3NlY29uZHMnOiByb3VuZCgod2FsbF91cyhwYW5lc1swXVsyXSkgLSBoZWFkZXJbM10pIC8gMWU2LCAzKSwKICAgICAgICAgICAgICAnd2luZG93X3NlY29uZHMnOiByb3VuZCgoZW5kIC0gYmVnaW4pIC8gMWU2LCAzKSwKICAgICAgICAgICAgICAnbWV0cmljcyc6IHtrZXk6IGRpc3RyaWJ1dGlvbih2YWx1ZXMpIGZvciBrZXksIHZhbHVlcyBpbiBtZXRyaWNzLml0ZW1zKCl9fQogICAgcmV0dXJuIHJlc3VsdCwgcGFzc2VzCgoKZGVmIG1haW4oKToKICAgIHBhcnNlciA9IGFyZ3BhcnNlLkFyZ3VtZW50UGFyc2VyKGRlc2NyaXB0aW9uPV9fZG9jX18pCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCdiYXNlbGluZScsIHR5cGU9UGF0aCwgaGVscD0nY2FwdHVyZSBkaXJlY3RvcnkgY29udGFpbmluZyBkaWFnL2ZpbGVzJykKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJ2NhbmRpZGF0ZScsIHR5cGU9UGF0aCwgaGVscD0nY2FwdHVyZSBkaXJlY3RvcnkgY29udGFpbmluZyBkaWFnL2ZpbGVzJykKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJy0tc2tpcC1zZWNvbmRzJywgdHlwZT1mbG9hdCwgZGVmYXVsdD0zMCwKICAgICAgICAgICAgICAgICAgICAgICAgaGVscD0nb21pdCB0aGlzIGludGVydmFsIGFmdGVyIHRoZSBmaXJzdCBwYW5lIHJlcXVlc3QgKGRlZmF1bHQ6IDMwKScpCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCctLW91dHB1dCcsIHR5cGU9UGF0aCkKICAgIGFyZ3MgPSBwYXJzZXIucGFyc2VfYXJncygpCiAgICB0cnk6CiAgICAgICAgYmFzZWxpbmUsIGZpcnN0ID0gY2FwdHVyZShhcmdzLmJhc2VsaW5lLCBhcmdzLnNraXBfc2Vjb25kcykKICAgICAgICBjYW5kaWRhdGUsIHNlY29uZCA9IGNhcHR1cmUoYXJncy5jYW5kaWRhdGUsIGFyZ3Muc2tpcF9zZWNvbmRzKQogICAgZXhjZXB0IFZhbHVlRXJyb3IgYXMgZXJyb3I6CiAgICAgICAgcGFyc2VyLmVycm9yKHN0cihlcnJvcikpCiAgICBpZiBiYXNlbGluZVsncGFuZV9yZXF1ZXN0cyddICE9IGNhbmRpZGF0ZVsncGFuZV9yZXF1ZXN0cyddIG9yIGJhc2VsaW5lWyd0aW1pbmcnXSAhPSBjYW5kaWRhdGVbJ3RpbWluZyddOgogICAgICAgIHBhcnNlci5lcnJvcignY2FwdHVyZXMgdXNlIGRpZmZlcmVudCBwYW5lIHJlcXVlc3RzIG9yIHRpbWluZycpCiAgICBtYXRjaGVkID0gW10KICAgIGZvciBzaWduYXR1cmUgaW4gZmlyc3Qua2V5cygpICYgc2Vjb25kLmtleXMoKToKICAgICAgICBhLCBiID0gZGlzdHJpYnV0aW9uKGZpcnN0W3NpZ25hdHVyZV0pLCBkaXN0cmlidXRpb24oc2Vjb25kW3NpZ25hdHVyZV0pCiAgICAgICAgbWF0Y2hlZC5hcHBlbmQoeyd3aWR0aCc6IHNpZ25hdHVyZVswXSwgJ2hlaWdodCc6IHNpZ25hdHVyZVsxXSwgJ2RyYXdzJzogc2lnbmF0dXJlWzJdLAogICAgICAgICAgICAgICAgICAgICAgICAndmtfZm9ybWF0Jzogc2lnbmF0dXJlWzNdLCAna3B4Jzogc2lnbmF0dXJlWzRdLCAnZnJhZ21lbnRfaGFzaCc6IHNpZ25hdHVyZVs1XSwKICAgICAgICAgICAgICAgICAgICAgICAgJ2Jhc2VsaW5lX21zJzogYSwgJ2NhbmRpZGF0ZV9tcyc6IGJ9KQogICAgbWF0Y2hlZC5zb3J0KGtleT1sYW1iZGEgaXRlbTogLW1pbihpdGVtWydiYXNlbGluZV9tcyddWydjb3VudCddLCBpdGVtWydjYW5kaWRhdGVfbXMnXVsnY291bnQnXSkpCiAgICByZXBvcnQgPSB7J3NraXBfc2Vjb25kcyc6IGFyZ3Muc2tpcF9zZWNvbmRzLCAnYmFzZWxpbmUnOiBiYXNlbGluZSwKICAgICAgICAgICAgICAnY2FuZGlkYXRlJzogY2FuZGlkYXRlLCAnbWF0Y2hlZF9ncHVfcGFzc2VzJzogbWF0Y2hlZH0KICAgIG91dHB1dCA9IGpzb24uZHVtcHMocmVwb3J0LCBpbmRlbnQ9MikgKyAnXG4nCiAgICBpZiBhcmdzLm91dHB1dDoKICAgICAgICBhcmdzLm91dHB1dC53cml0ZV90ZXh0KG91dHB1dCkKICAgIGVsc2U6CiAgICAgICAgcHJpbnQob3V0cHV0LCBlbmQ9JycpCgoKaWYgX19uYW1lX18gPT0gJ19fbWFpbl9fJzoKICAgIG1haW4oKQo=
+#!/usr/bin/env python3
+"""Compare completed desktop captures using their frame trace and pane timings."""
+import argparse
+from collections import defaultdict
+from datetime import datetime
+import json
+from pathlib import Path
+import re
+import statistics
+import struct
+
+RECORD = struct.Struct('<II4Q8I')
+
+
+def distribution(values):
+    if not values:
+        return {'count': 0}
+    values.sort()
+    return {'count': len(values), 'median': round(statistics.median(values), 3),
+            'p95': round(values[int(.95 * (len(values) - 1))], 3)}
+
+
+def wall_us(value):
+    return datetime.fromisoformat(value.replace('Z', '+00:00')).timestamp() * 1e6
+
+
+def capture(directory, skip):
+    files = directory / 'diag/files'
+    session = files / 'Users/Shared/unixnu-test'
+    state = (session / 'graphics-state.log').read_text()
+    boot = re.search(r'^graphics state boot=(\S+)', state)[1]
+    servers = set(re.findall(r'^\s*(\d+)\s+\d+\s+.+/WindowServer\s*$', state, re.M))
+    if len(servers) > 1:
+        raise ValueError(f'{directory}: WindowServer restarted during the capture')
+    log = (session / 'agent.log').read_text()
+    start = log.rfind('comparison start boot=' + boot + '\n')
+    if start < 0:
+        raise ValueError(f'{directory}: no comparison for boot {boot}')
+    log = log[start:]
+    panes = re.findall(r'comparison round=(\d+) pane=(\S+) time=(\S+)', log)
+    done = re.search(r'comparison complete time=(\S+)', log)
+    if not panes or not done:
+        raise ValueError(f'{directory}: comparison did not complete')
+    blob = (files / 'private/var/tmp/NativeAdrenoMetal.trace/frames.trace').read_bytes()
+    header = next(row for row in RECORD.iter_unpack(blob) if row[0] == 0)
+    offset = header[3] - header[2]
+    begin = wall_us(panes[0][2]) - offset + skip * 1e6
+    end = wall_us(done[1]) - offset
+    if begin >= end:
+        raise ValueError(f'{directory}: skip interval exceeds the completed sequence')
+    shaders = {row[3]: row[11] for row in RECORD.iter_unpack(blob) if row[0] == 13}
+    metrics = defaultdict(list)
+    passes = defaultdict(list)
+    for row in RECORD.iter_unpack(blob):
+        kind, _, t0, t1, t2, t3, a, b, c, d, *_ = row
+        when = t1 if kind == 1 else t0
+        if not begin <= when <= end:
+            continue
+        if kind == 1 and t3 >= t1:
+            metrics['command_callback_ms'].append((t3 - t1) / 1000)
+        elif kind == 7 and t2 and t3 >= t2:
+            key = (a & 65535, a >> 16, c & 65535, c >> 16, d, shaders.get(t1))
+            passes[key].append((t3 - t2) / 1000)
+        elif kind == 8:
+            metrics['kernel_call_ms'].append(c / 1000)
+            metrics['unsubmitted_sync_wait_ms'].append(b / 1000)
+        elif kind == 14 and a == 3:
+            metrics['encode_batch_cpu_ms'].append(d / 1000)
+    result = {'capture': str(directory), 'boot': boot,
+              'pane_requests': [(round_, pane) for round_, pane, _ in panes],
+              'timing': re.search(r'comparison timing (.+)', log)[1],
+              'first_pane_after_trace_seconds': round((wall_us(panes[0][2]) - header[3]) / 1e6, 3),
+              'window_seconds': round((end - begin) / 1e6, 3),
+              'metrics': {key: distribution(values) for key, values in metrics.items()}}
+    return result, passes
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('baseline', type=Path, help='capture directory containing diag/files')
+    parser.add_argument('candidate', type=Path, help='capture directory containing diag/files')
+    parser.add_argument('--skip-seconds', type=float, default=30,
+                        help='omit this interval after the first pane request (default: 30)')
+    parser.add_argument('--output', type=Path)
+    args = parser.parse_args()
+    try:
+        baseline, first = capture(args.baseline, args.skip_seconds)
+        candidate, second = capture(args.candidate, args.skip_seconds)
+    except ValueError as error:
+        parser.error(str(error))
+    if baseline['pane_requests'] != candidate['pane_requests'] or baseline['timing'] != candidate['timing']:
+        parser.error('captures use different pane requests or timing')
+    matched = []
+    for signature in first.keys() & second.keys():
+        a, b = distribution(first[signature]), distribution(second[signature])
+        matched.append({'width': signature[0], 'height': signature[1], 'draws': signature[2],
+                        'vk_format': signature[3], 'kpx': signature[4], 'fragment_hash': signature[5],
+                        'baseline_ms': a, 'candidate_ms': b})
+    matched.sort(key=lambda item: -min(item['baseline_ms']['count'], item['candidate_ms']['count']))
+    report = {'skip_seconds': args.skip_seconds, 'baseline': baseline,
+              'candidate': candidate, 'matched_gpu_passes': matched}
+    output = json.dumps(report, indent=2) + '\n'
+    if args.output:
+        args.output.write_text(output)
+    else:
+        print(output, end='')
+
+
+if __name__ == '__main__':
+    main()

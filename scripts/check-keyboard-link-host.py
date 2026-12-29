@@ -1,1 +1,20 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJIb3N0IHRlc3RzIG9mIHdoYXQgdGhlIGNvdmVyJ3MgY29ubmVjdGlvbiByZXBvcnRzIGFzayBvZiB0aGUgZHJpdmVyIChwYWNrYWdlL3Rlc3RzL2tleWJvYXJkX2xpbmtfaG9zdC5jLCBwYWNrYWdlL0tleWJvYXJkTGluay5oKS4iIiIKaW1wb3J0IHN1YnByb2Nlc3MKaW1wb3J0IHN5cwppbXBvcnQgdGVtcGZpbGUKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpST09UID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0KUEFDS0FHRSA9IFJPT1QgLyAna2l0cy9zaGVuZycgaWYgKFJPT1QgLyAna2l0cy9zaGVuZycpLmlzX2RpcigpIGVsc2UgUk9PVCAvICdwYWNrYWdlJwoKd2l0aCB0ZW1wZmlsZS5UZW1wb3JhcnlEaXJlY3RvcnkoKSBhcyB0bXA6CiAgICBleGUgPSBQYXRoKHRtcCkgLyAna2V5Ym9hcmQtbGluay1ob3N0JwogICAgc3VicHJvY2Vzcy5ydW4oWydjYycsICctc3RkPWMxMScsICctV2FsbCcsICctV2V4dHJhJywgJy1XZXJyb3InLCAnLU8xJywgJy1nJywgJy1mc2FuaXRpemU9YWRkcmVzcyx1bmRlZmluZWQnLAogICAgICAgICAgICAgICAgICAgIHN0cihQQUNLQUdFIC8gJ3Rlc3RzL2tleWJvYXJkX2xpbmtfaG9zdC5jJyksICctbycsIHN0cihleGUpXSwgY2hlY2s9VHJ1ZSkKICAgIHJlc3VsdCA9IHN1YnByb2Nlc3MucnVuKFtzdHIoZXhlKV0sIGNhcHR1cmVfb3V0cHV0PVRydWUsIHRleHQ9VHJ1ZSkKc3lzLnN0ZGVyci53cml0ZShyZXN1bHQuc3RkZXJyKQppZiByZXN1bHQucmV0dXJuY29kZSAhPSAwOgogICAgcmFpc2UgU3lzdGVtRXhpdCgnRkFJTDoga2V5Ym9hcmQgbGluayBob3N0IHRlc3RzJykKcHJpbnQocmVzdWx0LnN0ZG91dC5zdHJpcCgpKQpwcmludCgnUEFTUzoga2V5Ym9hcmQgbGluayBob3N0IHRlc3RzJykK
+#!/usr/bin/env python3
+"""Host tests of what the cover's connection reports ask of the driver (package/tests/keyboard_link_host.c, package/KeyboardLink.h)."""
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+PACKAGE = ROOT / 'kits/sheng' if (ROOT / 'kits/sheng').is_dir() else ROOT / 'package'
+
+with tempfile.TemporaryDirectory() as tmp:
+    exe = Path(tmp) / 'keyboard-link-host'
+    subprocess.run(['cc', '-std=c11', '-Wall', '-Wextra', '-Werror', '-O1', '-g', '-fsanitize=address,undefined',
+                    str(PACKAGE / 'tests/keyboard_link_host.c'), '-o', str(exe)], check=True)
+    result = subprocess.run([str(exe)], capture_output=True, text=True)
+sys.stderr.write(result.stderr)
+if result.returncode != 0:
+    raise SystemExit('FAIL: keyboard link host tests')
+print(result.stdout.strip())
+print('PASS: keyboard link host tests')

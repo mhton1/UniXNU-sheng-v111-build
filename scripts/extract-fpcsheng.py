@@ -1,1 +1,305 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJFeHRyYWN0IGZwY3NoZW5nLm1ibiBmcm9tIGFuIG9mZmljaWFsIE5PTi1ITE9TLmJpbiBpbWFnZS4KClVzYWdlOgogICAgcHl0aG9uMyBzY3JpcHRzL2V4dHJhY3QtZnBjc2hlbmcucHkgL3BhdGgvdG8vTk9OLUhMT1MuYmluCgpUaGUgaW5wdXQgaW1hZ2UgaXMgb3BlbmVkIHJlYWQtb25seS4gIEl0IGlzIGV4cGVjdGVkIHRvIGJlIGEgRkFUMTYgZmlsZXN5c3RlbQpjb250YWluaW5nIHRoZSBzcGxpdCBmaW5nZXJwcmludCBUQSBmaWxlcyBmcGNzaGVuZy5tZHQgYW5kIGZwY3NoZW5nLmIwMC4uLgpUaGUgb3V0cHV0IGZwY3NoZW5nLm1ibiBpcyB3cml0dGVuIHRvIHRoZSBjdXJyZW50IHdvcmtpbmcgZGlyZWN0b3J5LgoiIiIKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBoYXNobGliCmltcG9ydCBtbWFwCmltcG9ydCBvcwppbXBvcnQgc3RydWN0CmltcG9ydCBzeXMKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgoKY2xhc3MgRXh0cmFjdEVycm9yKFJ1bnRpbWVFcnJvcik6CiAgICBwYXNzCgoKZGVmIHUxNihkYXRhLCBvZmZzZXQpOgogICAgcmV0dXJuIHN0cnVjdC51bnBhY2tfZnJvbSgiPEgiLCBkYXRhLCBvZmZzZXQpWzBdCgoKZGVmIHUzMihkYXRhLCBvZmZzZXQpOgogICAgcmV0dXJuIHN0cnVjdC51bnBhY2tfZnJvbSgiPEkiLCBkYXRhLCBvZmZzZXQpWzBdCgoKY2xhc3MgRmF0MTZJbWFnZToKICAgIGRlZiBfX2luaXRfXyhzZWxmLCBwYXRoOiBQYXRoKToKICAgICAgICBzZWxmLnBhdGggPSBwYXRoCiAgICAgICAgc2VsZi5maWxlID0gcGF0aC5vcGVuKCJyYiIpCiAgICAgICAgc2VsZi5kYXRhID0gbW1hcC5tbWFwKHNlbGYuZmlsZS5maWxlbm8oKSwgMCwgYWNjZXNzPW1tYXAuQUNDRVNTX1JFQUQpCiAgICAgICAgZGF0YSA9IHNlbGYuZGF0YQogICAgICAgIGlmIGxlbihkYXRhKSA8IDUxMjoKICAgICAgICAgICAgcmFpc2UgRXh0cmFjdEVycm9yKCJpbnB1dCBpcyB0b28gc21hbGwgdG8gYmUgYSBGQVQxNiBpbWFnZSIpCiAgICAgICAgc2VsZi5ieXRlc19wZXJfc2VjdG9yID0gdTE2KGRhdGEsIDExKQogICAgICAgIHNlbGYuc2VjdG9yc19wZXJfY2x1c3RlciA9IGRhdGFbMTNdCiAgICAgICAgc2VsZi5yZXNlcnZlZF9zZWN0b3JzID0gdTE2KGRhdGEsIDE0KQogICAgICAgIHNlbGYuZmF0X2NvdW50ID0gZGF0YVsxNl0KICAgICAgICBzZWxmLnJvb3RfZW50cnlfY291bnQgPSB1MTYoZGF0YSwgMTcpCiAgICAgICAgdG90YWwxNiA9IHUxNihkYXRhLCAxOSkKICAgICAgICBzZWxmLmZhdF9zaXplID0gdTE2KGRhdGEsIDIyKQogICAgICAgIHRvdGFsMzIgPSB1MzIoZGF0YSwgMzIpCiAgICAgICAgaWYgc2VsZi5ieXRlc19wZXJfc2VjdG9yIG5vdCBpbiAoNTEyLCAxMDI0LCAyMDQ4LCA0MDk2KToKICAgICAgICAgICAgcmFpc2UgRXh0cmFjdEVycm9yKCJ1bnN1cHBvcnRlZCBGQVQgc2VjdG9yIHNpemUiKQogICAgICAgIGlmIHNlbGYuc2VjdG9yc19wZXJfY2x1c3RlciBub3QgaW4gKDEsIDIsIDQsIDgsIDE2LCAzMiwgNjQsIDEyOCk6CiAgICAgICAgICAgIHJhaXNlIEV4dHJhY3RFcnJvcigidW5zdXBwb3J0ZWQgRkFUIGNsdXN0ZXIgc2l6ZSIpCiAgICAgICAgaWYgc2VsZi5yZXNlcnZlZF9zZWN0b3JzIDwgMSBvciBzZWxmLmZhdF9jb3VudCA8IDEgb3Igc2VsZi5yb290X2VudHJ5X2NvdW50ID09IDAgb3Igc2VsZi5mYXRfc2l6ZSA9PSAwOgogICAgICAgICAgICByYWlzZSBFeHRyYWN0RXJyb3IoIm5vdCBhIHN1cHBvcnRlZCBGQVQxNiBpbWFnZSIpCiAgICAgICAgdG90YWxfc2VjdG9ycyA9IHRvdGFsMTYgb3IgdG90YWwzMgogICAgICAgIGlmIHRvdGFsX3NlY3RvcnMgPT0gMDoKICAgICAgICAgICAgcmFpc2UgRXh0cmFjdEVycm9yKCJpbnZhbGlkIEZBVCB0b3RhbCBzZWN0b3IgY291bnQiKQogICAgICAgIHJvb3RfZGlyX3NlY3RvcnMgPSAoc2VsZi5yb290X2VudHJ5X2NvdW50ICogMzIgKyBzZWxmLmJ5dGVzX3Blcl9zZWN0b3IgLSAxKSAvLyBzZWxmLmJ5dGVzX3Blcl9zZWN0b3IKICAgICAgICBzZWxmLmZhdF9zdGFydCA9IHNlbGYucmVzZXJ2ZWRfc2VjdG9ycyAqIHNlbGYuYnl0ZXNfcGVyX3NlY3RvcgogICAgICAgIHNlbGYucm9vdF9zdGFydCA9IHNlbGYuZmF0X3N0YXJ0ICsgc2VsZi5mYXRfY291bnQgKiBzZWxmLmZhdF9zaXplICogc2VsZi5ieXRlc19wZXJfc2VjdG9yCiAgICAgICAgc2VsZi5yb290X2J5dGVzID0gc2VsZi5yb290X2VudHJ5X2NvdW50ICogMzIKICAgICAgICBzZWxmLmRhdGFfc3RhcnQgPSBzZWxmLnJvb3Rfc3RhcnQgKyByb290X2Rpcl9zZWN0b3JzICogc2VsZi5ieXRlc19wZXJfc2VjdG9yCiAgICAgICAgZGF0YV9zZWN0b3JzID0gdG90YWxfc2VjdG9ycyAtIChzZWxmLnJlc2VydmVkX3NlY3RvcnMgKyBzZWxmLmZhdF9jb3VudCAqIHNlbGYuZmF0X3NpemUgKyByb290X2Rpcl9zZWN0b3JzKQogICAgICAgIHNlbGYuY2x1c3Rlcl9ieXRlcyA9IHNlbGYuYnl0ZXNfcGVyX3NlY3RvciAqIHNlbGYuc2VjdG9yc19wZXJfY2x1c3RlcgogICAgICAgIHNlbGYuY2x1c3Rlcl9jb3VudCA9IGRhdGFfc2VjdG9ycyAvLyBzZWxmLnNlY3RvcnNfcGVyX2NsdXN0ZXIKICAgICAgICBpZiBub3QgKDQwODUgPD0gc2VsZi5jbHVzdGVyX2NvdW50IDwgNjU1MjUpOgogICAgICAgICAgICByYWlzZSBFeHRyYWN0RXJyb3IoImltYWdlIGlzIG5vdCBGQVQxNiAoY2x1c3RlciBjb3VudCBvdXRzaWRlIEZBVDE2IHJhbmdlKSIpCiAgICAgICAgaWYgc2VsZi5mYXRfc3RhcnQgKyBzZWxmLmZhdF9zaXplICogc2VsZi5ieXRlc19wZXJfc2VjdG9yID4gbGVuKGRhdGEpOgogICAgICAgICAgICByYWlzZSBFeHRyYWN0RXJyb3IoIkZBVCB0YWJsZSBleHRlbmRzIGJleW9uZCBpbWFnZSIpCiAgICAgICAgaWYgc2VsZi5kYXRhX3N0YXJ0ID4gbGVuKGRhdGEpOgogICAgICAgICAgICByYWlzZSBFeHRyYWN0RXJyb3IoImRhdGEgcmVnaW9uIHN0YXJ0cyBiZXlvbmQgaW1hZ2UiKQoKICAgIGRlZiBjbG9zZShzZWxmKToKICAgICAgICBzZWxmLmRhdGEuY2xvc2UoKQogICAgICAgIHNlbGYuZmlsZS5jbG9zZSgpCgogICAgZGVmIGZhdF9lbnRyeShzZWxmLCBjbHVzdGVyKToKICAgICAgICBvZmZzZXQgPSBzZWxmLmZhdF9zdGFydCArIGNsdXN0ZXIgKiAyCiAgICAgICAgaWYgb2Zmc2V0ICsgMiA+IHNlbGYuZmF0X3N0YXJ0ICsgc2VsZi5mYXRfc2l6ZSAqIHNlbGYuYnl0ZXNfcGVyX3NlY3RvcjoKICAgICAgICAgICAgcmFpc2UgRXh0cmFjdEVycm9yKGYiY2x1c3RlciB7Y2x1c3Rlcn0gb3V0c2lkZSBGQVQgdGFibGUiKQogICAgICAgIHJldHVybiB1MTYoc2VsZi5kYXRhLCBvZmZzZXQpCgogICAgZGVmIHJlYWRfY2x1c3RlcnMoc2VsZiwgc3RhcnQsIHNpemU9Tm9uZSk6CiAgICAgICAgaWYgc3RhcnQgPCAyOgogICAgICAgICAgICByYWlzZSBFeHRyYWN0RXJyb3IoZiJpbnZhbGlkIHN0YXJ0IGNsdXN0ZXIge3N0YXJ0fSIpCiAgICAgICAgb3V0ID0gYnl0ZWFycmF5KCkKICAgICAgICBjbHVzdGVyID0gc3RhcnQKICAgICAgICBzZWVuID0gc2V0KCkKICAgICAgICB3aGlsZSAyIDw9IGNsdXN0ZXIgPCAweEZGRjg6CiAgICAgICAgICAgIGlmIGNsdXN0ZXIgaW4gc2VlbjoKICAgICAgICAgICAgICAgIHJhaXNlIEV4dHJhY3RFcnJvcigiRkFUIGNsdXN0ZXIgY2hhaW4gbG9vcCIpCiAgICAgICAgICAgIGlmIGNsdXN0ZXIgPj0gc2VsZi5jbHVzdGVyX2NvdW50ICsgMjoKICAgICAgICAgICAgICAgIHJhaXNlIEV4dHJhY3RFcnJvcihmImNsdXN0ZXIge2NsdXN0ZXJ9IG91dHNpZGUgZGF0YSByZWdpb24iKQogICAgICAgICAgICBzZWVuLmFkZChjbHVzdGVyKQogICAgICAgICAgICBvZmZzZXQgPSBzZWxmLmRhdGFfc3RhcnQgKyAoY2x1c3RlciAtIDIpICogc2VsZi5jbHVzdGVyX2J5dGVzCiAgICAgICAgICAgIGNodW5rID0gc2VsZi5kYXRhW29mZnNldCA6IG9mZnNldCArIHNlbGYuY2x1c3Rlcl9ieXRlc10KICAgICAgICAgICAgaWYgbGVuKGNodW5rKSAhPSBzZWxmLmNsdXN0ZXJfYnl0ZXM6CiAgICAgICAgICAgICAgICByYWlzZSBFeHRyYWN0RXJyb3IoZiJjbHVzdGVyIHtjbHVzdGVyfSBleHRlbmRzIGJleW9uZCBpbWFnZSIpCiAgICAgICAgICAgIG91dC5leHRlbmQoY2h1bmspCiAgICAgICAgICAgIGlmIHNpemUgaXMgbm90IE5vbmUgYW5kIGxlbihvdXQpID49IHNpemU6CiAgICAgICAgICAgICAgICByZXR1cm4gYnl0ZXMob3V0WzpzaXplXSkKICAgICAgICAgICAgY2x1c3RlciA9IHNlbGYuZmF0X2VudHJ5KGNsdXN0ZXIpCiAgICAgICAgaWYgY2x1c3RlciA8IDB4RkZGODoKICAgICAgICAgICAgcmFpc2UgRXh0cmFjdEVycm9yKCJpbnZhbGlkIEZBVCBjbHVzdGVyIGNoYWluIHRlcm1pbmF0b3IiKQogICAgICAgIGlmIHNpemUgaXMgbm90IE5vbmU6CiAgICAgICAgICAgIGlmIGxlbihvdXQpIDwgc2l6ZToKICAgICAgICAgICAgICAgIHJhaXNlIEV4dHJhY3RFcnJvcigic2hvcnQgRkFUIGNsdXN0ZXIgY2hhaW4gZm9yIGZpbGUiKQogICAgICAgICAgICByZXR1cm4gYnl0ZXMob3V0WzpzaXplXSkKICAgICAgICByZXR1cm4gYnl0ZXMob3V0KQoKICAgIEBzdGF0aWNtZXRob2QKICAgIGRlZiBsZm5fcGllY2UoZW50cnkpOgogICAgICAgIHJldHVybiBlbnRyeVsxOjExXSArIGVudHJ5WzE0OjI2XSArIGVudHJ5WzI4OjMyXQoKICAgIEBzdGF0aWNtZXRob2QKICAgIGRlZiBzaG9ydF9uYW1lKGVudHJ5KToKICAgICAgICBiYXNlID0gZW50cnlbMDo4XS5kZWNvZGUoImxhdGluMSIpLnJzdHJpcCgiICIpCiAgICAgICAgZXh0ID0gZW50cnlbODoxMV0uZGVjb2RlKCJsYXRpbjEiKS5yc3RyaXAoIiAiKQogICAgICAgIGlmIGJhc2Uuc3RhcnRzd2l0aCgiXHgwNSIpOgogICAgICAgICAgICBiYXNlID0gIlx4ZTUiICsgYmFzZVsxOl0KICAgICAgICByZXR1cm4gYmFzZSArICgiLiIgKyBleHQgaWYgZXh0IGVsc2UgIiIpCgogICAgZGVmIGRpcmVjdG9yeV9lbnRyaWVzKHNlbGYsIHJhdywgcHJlZml4LCBzZWVuX2RpcnMpOgogICAgICAgIHJlc3VsdHMgPSBbXQogICAgICAgIGxmbl9wYXJ0cyA9IFtdCiAgICAgICAgZm9yIG9mZnNldCBpbiByYW5nZSgwLCBsZW4ocmF3KSAtIDMxLCAzMik6CiAgICAgICAgICAgIGVudHJ5ID0gcmF3W29mZnNldCA6IG9mZnNldCArIDMyXQogICAgICAgICAgICBmaXJzdCA9IGVudHJ5WzBdCiAgICAgICAgICAgIGlmIGZpcnN0ID09IDB4MDA6CiAgICAgICAgICAgICAgICBicmVhawogICAgICAgICAgICBpZiBmaXJzdCA9PSAweEU1OgogICAgICAgICAgICAgICAgbGZuX3BhcnRzID0gW10KICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIGF0dHIgPSBlbnRyeVsxMV0KICAgICAgICAgICAgaWYgYXR0ciA9PSAweDBGOgogICAgICAgICAgICAgICAgc2VxID0gZmlyc3QgJiAweDFGCiAgICAgICAgICAgICAgICBpZiBmaXJzdCAmIDB4NDA6CiAgICAgICAgICAgICAgICAgICAgbGZuX3BhcnRzID0gW10KICAgICAgICAgICAgICAgIGxmbl9wYXJ0cy5hcHBlbmQoKHNlcSwgc2VsZi5sZm5fcGllY2UoZW50cnkpKSkKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIGlmIGF0dHIgJiAweDA4OgogICAgICAgICAgICAgICAgbGZuX3BhcnRzID0gW10KICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIHNob3J0ID0gc2VsZi5zaG9ydF9uYW1lKGVudHJ5KQogICAgICAgICAgICBsb25nX25hbWUgPSBOb25lCiAgICAgICAgICAgIGlmIGxmbl9wYXJ0czoKICAgICAgICAgICAgICAgIHBpZWNlcyA9IFtwaWVjZSBmb3IgXywgcGllY2UgaW4gc29ydGVkKGxmbl9wYXJ0cywga2V5PWxhbWJkYSBpdGVtOiBpdGVtWzBdKV0KICAgICAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgICAgICBsb25nX25hbWUgPSBiIiIuam9pbihwaWVjZXMpLmRlY29kZSgidXRmLTE2bGUiKS5zcGxpdCgiXHgwMCIsIDEpWzBdCiAgICAgICAgICAgICAgICBleGNlcHQgVW5pY29kZURlY29kZUVycm9yOgogICAgICAgICAgICAgICAgICAgIGxvbmdfbmFtZSA9IE5vbmUKICAgICAgICAgICAgbGZuX3BhcnRzID0gW10KICAgICAgICAgICAgaWYgc2hvcnQgaW4gKCIuIiwgIi4uIik6CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBuYW1lID0gbG9uZ19uYW1lIG9yIHNob3J0CiAgICAgICAgICAgIGNsdXN0ZXIgPSB1MTYoZW50cnksIDI2KQogICAgICAgICAgICBzaXplID0gdTMyKGVudHJ5LCAyOCkKICAgICAgICAgICAgZnVsbF9wYXRoID0gcHJlZml4ICsgbmFtZQogICAgICAgICAgICBpZiBhdHRyICYgMHgxMDoKICAgICAgICAgICAgICAgIGlmIGNsdXN0ZXIgPCAyOgogICAgICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgICAgICBpZiBjbHVzdGVyIGluIHNlZW5fZGlyczoKICAgICAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICAgICAgc2Vlbl9kaXJzLmFkZChjbHVzdGVyKQogICAgICAgICAgICAgICAgcmF3X2RpciA9IHNlbGYucmVhZF9jbHVzdGVycyhjbHVzdGVyKQogICAgICAgICAgICAgICAgcmVzdWx0cy5leHRlbmQoc2VsZi5kaXJlY3RvcnlfZW50cmllcyhyYXdfZGlyLCBmdWxsX3BhdGggKyAiLyIsIHNlZW5fZGlycykpCiAgICAgICAgICAgIGVsc2U6CiAgICAgICAgICAgICAgICByZXN1bHRzLmFwcGVuZCgoZnVsbF9wYXRoLCBjbHVzdGVyLCBzaXplKSkKICAgICAgICByZXR1cm4gcmVzdWx0cwoKICAgIGRlZiBsaXN0X2ZpbGVzKHNlbGYpOgogICAgICAgIHJvb3QgPSBieXRlcyhzZWxmLmRhdGFbc2VsZi5yb290X3N0YXJ0IDogc2VsZi5yb290X3N0YXJ0ICsgc2VsZi5yb290X2J5dGVzXSkKICAgICAgICByZXR1cm4gc2VsZi5kaXJlY3RvcnlfZW50cmllcyhyb290LCAiIiwgc2V0KCkpCgoKZGVmIGZpbmRfbWFuaWZlc3Qoc3RhcnQ6IFBhdGggPSBQYXRoLmN3ZCgpKSAtPiBQYXRoIHwgTm9uZToKICAgIHNjcmlwdF9yb290ID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0KICAgIGRldmljZSA9IFBhdGgob3MuZW52aXJvbi5nZXQoIlVOSVhOVV9ERVZJQ0UiKSBvciBzdGFydCkKICAgIGNhbmRpZGF0ZXMgPSBbCiAgICAgICAgc3RhcnQgLyAiZmlybXdhcmUvZmluZ2VycHJpbnQvbWFuaWZlc3QuanNvbiIsCiAgICAgICAgc3RhcnQgLyAiVW5pWE5VLXNoZW5nL2Zpcm13YXJlL2ZpbmdlcnByaW50L21hbmlmZXN0Lmpzb24iLAogICAgICAgIGRldmljZSAvICJmaXJtd2FyZS9maW5nZXJwcmludC9tYW5pZmVzdC5qc29uIiwKICAgICAgICBzY3JpcHRfcm9vdCAvICJVbmlYTlUtc2hlbmcvZmlybXdhcmUvZmluZ2VycHJpbnQvbWFuaWZlc3QuanNvbiIsCiAgICAgICAgc2NyaXB0X3Jvb3QgLyAiZmlybXdhcmUvZmluZ2VycHJpbnQvbWFuaWZlc3QuanNvbiIsCiAgICBdCiAgICBmb3IgY2FuZGlkYXRlIGluIGNhbmRpZGF0ZXM6CiAgICAgICAgaWYgY2FuZGlkYXRlLmlzX2ZpbGUoKToKICAgICAgICAgICAgcmV0dXJuIGNhbmRpZGF0ZQogICAgcmV0dXJuIE5vbmUKCgpkZWYgdmVyaWZ5X21hbmlmZXN0KG91dHB1dDogYnl0ZXMpIC0+IHR1cGxlW2Jvb2wsIHN0cl06CiAgICBtYW5pZmVzdF9wYXRoID0gZmluZF9tYW5pZmVzdCgpCiAgICBpZiBtYW5pZmVzdF9wYXRoIGlzIE5vbmU6CiAgICAgICAgcmV0dXJuIEZhbHNlLCAibWFuaWZlc3QuanNvbiBub3QgZm91bmQ7IHNraXBwZWQgc3RvY2sgaGFzaCB2ZXJpZmljYXRpb24iCiAgICBpbXBvcnQganNvbgoKICAgIG1hbmlmZXN0ID0ganNvbi5sb2FkcyhtYW5pZmVzdF9wYXRoLnJlYWRfdGV4dCgpKQogICAgZW50cnkgPSBtYW5pZmVzdC5nZXQoImZpbGVzIiwge30pLmdldCgiZnBjc2hlbmcubWJuIikKICAgIGlmIG5vdCBpc2luc3RhbmNlKGVudHJ5LCBkaWN0KToKICAgICAgICByYWlzZSBFeHRyYWN0RXJyb3IoZiJ7bWFuaWZlc3RfcGF0aH06IG5vIGZwY3NoZW5nLm1ibiBlbnRyeSIpCiAgICBkaWdlc3QgPSBoYXNobGliLnNoYTI1NihvdXRwdXQpLmhleGRpZ2VzdCgpCiAgICBhbGxvd2VkID0gW2VudHJ5LmdldCgic2hhMjU2IiwgIiIpXSArIGxpc3QoZW50cnkuZ2V0KCJhbHRfc2hhMjU2IiwgW10pKQogICAgaWYgbGVuKG91dHB1dCkgIT0gZW50cnkuZ2V0KCJieXRlcyIpIG9yIGRpZ2VzdCBub3QgaW4gYWxsb3dlZDoKICAgICAgICByYWlzZSBFeHRyYWN0RXJyb3IoCiAgICAgICAgICAgIGYicmVjb25zdHJ1Y3RlZCBmcGNzaGVuZy5tYm4gZG9lcyBub3QgbWF0Y2gge21hbmlmZXN0X3BhdGh9ICIKICAgICAgICAgICAgZiIoc2l6ZSB7bGVuKG91dHB1dCl9LCBzaGEyNTYge2RpZ2VzdH0pIgogICAgICAgICkKICAgIHJldHVybiBUcnVlLCBmIm1hdGNoZXMge21hbmlmZXN0X3BhdGh9IgoKCmRlZiBleHRyYWN0KGltYWdlX3BhdGg6IFBhdGgpIC0+IGJ5dGVzOgogICAgZmF0ID0gRmF0MTZJbWFnZShpbWFnZV9wYXRoKQogICAgdHJ5OgogICAgICAgIGZpbGVzID0ge30KICAgICAgICBmb3IgZnVsbF9wYXRoLCBjbHVzdGVyLCBzaXplIGluIGZhdC5saXN0X2ZpbGVzKCk6CiAgICAgICAgICAgIGJhc2UgPSBmdWxsX3BhdGgucnNwbGl0KCIvIiwgMSlbLTFdLmxvd2VyKCkKICAgICAgICAgICAgaWYgYmFzZSA9PSAiZnBjc2hlbmcubWR0IiBvciAoYmFzZS5zdGFydHN3aXRoKCJmcGNzaGVuZy5iIikgYW5kIGxlbihiYXNlKSA9PSAxMiBhbmQgYmFzZVsxMDpdLmlzZGlnaXQoKSk6CiAgICAgICAgICAgICAgICBpZiBiYXNlIGluIGZpbGVzOgogICAgICAgICAgICAgICAgICAgIHJhaXNlIEV4dHJhY3RFcnJvcihmImR1cGxpY2F0ZSB7YmFzZX0gaW4gRkFUIGltYWdlIikKICAgICAgICAgICAgICAgIGZpbGVzW2Jhc2VdID0gKGZ1bGxfcGF0aCwgY2x1c3Rlciwgc2l6ZSkKCiAgICAgICAgaWYgImZwY3NoZW5nLm1kdCIgbm90IGluIGZpbGVzOgogICAgICAgICAgICByYWlzZSBFeHRyYWN0RXJyb3IoImZwY3NoZW5nLm1kdCBub3QgZm91bmQgaW4gTk9OLUhMT1MuYmluIikKICAgICAgICBfLCBjbHVzdGVyLCBzaXplID0gZmlsZXNbImZwY3NoZW5nLm1kdCJdCiAgICAgICAgbWR0ID0gZmF0LnJlYWRfY2x1c3RlcnMoY2x1c3Rlciwgc2l6ZSkKCiAgICAgICAgaWYgbGVuKG1kdCkgPCA2NCBvciBtZHRbOjRdICE9IGIiXHg3ZkVMRiIgb3IgbWR0WzRdICE9IDIgb3IgbWR0WzVdICE9IDE6CiAgICAgICAgICAgIHJhaXNlIEV4dHJhY3RFcnJvcigiZnBjc2hlbmcubWR0IGlzIG5vdCBhIDY0LWJpdCBsaXR0bGUtZW5kaWFuIEVMRiBmaWxlIikKICAgICAgICAoZV90eXBlLCBlX21hY2hpbmUsIGVfdmVyc2lvbiwgZV9lbnRyeSwgZV9waG9mZiwgZV9zaG9mZiwgZV9mbGFncywKICAgICAgICAgZV9laHNpemUsIGVfcGhlbnRzaXplLCBlX3BobnVtKSA9IHN0cnVjdC51bnBhY2tfZnJvbSgiPEhISVFRUUlISEgiLCBtZHQsIDE2KQogICAgICAgIGlmIGVfbWFjaGluZSAhPSAxODMgb3IgZV9waGVudHNpemUgIT0gNTYgb3IgZV9waG51bSA9PSAwOgogICAgICAgICAgICByYWlzZSBFeHRyYWN0RXJyb3IoInVuZXhwZWN0ZWQgZnBjc2hlbmcubWR0IEVMRiBoZWFkZXIiKQogICAgICAgIGlmIGVfcGhvZmYgKyBlX3BobnVtICogZV9waGVudHNpemUgPiBsZW4obWR0KToKICAgICAgICAgICAgcmFpc2UgRXh0cmFjdEVycm9yKCJmcGNzaGVuZy5tZHQgcHJvZ3JhbSBoZWFkZXJzIGFyZSB0cnVuY2F0ZWQiKQoKICAgICAgICBoZWFkZXJzID0gW10KICAgICAgICBmb3IgaW5kZXggaW4gcmFuZ2UoZV9waG51bSk6CiAgICAgICAgICAgIHBfdHlwZSwgcF9mbGFncywgcF9vZmZzZXQsIHBfdmFkZHIsIHBfcGFkZHIsIHBfZmlsZXN6LCBwX21lbXN6LCBwX2FsaWduID0gc3RydWN0LnVucGFja19mcm9tKAogICAgICAgICAgICAgICAgIjxJSVFRUVFRUSIsIG1kdCwgZV9waG9mZiArIGluZGV4ICogZV9waGVudHNpemUKICAgICAgICAgICAgKQogICAgICAgICAgICBoZWFkZXJzLmFwcGVuZCgocF9vZmZzZXQsIHBfZmlsZXN6KSkKCiAgICAgICAgb3V0cHV0X3NpemUgPSBtYXgob2Zmc2V0ICsgZmlsZXN6IGZvciBvZmZzZXQsIGZpbGVzeiBpbiBoZWFkZXJzKQogICAgICAgIGlmIG91dHB1dF9zaXplIDw9IDAgb3Igb3V0cHV0X3NpemUgPiA1MTIgKiAxMDI0ICogMTAyNDoKICAgICAgICAgICAgcmFpc2UgRXh0cmFjdEVycm9yKGYidW5yZWFzb25hYmxlIGZwY3NoZW5nLm1ibiBzaXplIHtvdXRwdXRfc2l6ZX0iKQogICAgICAgIG91dHB1dCA9IGJ5dGVhcnJheShvdXRwdXRfc2l6ZSkKCiAgICAgICAgZm9yIGluZGV4LCAocF9vZmZzZXQsIHBfZmlsZXN6KSBpbiBlbnVtZXJhdGUoaGVhZGVycyk6CiAgICAgICAgICAgIGlmIHBfZmlsZXN6ID09IDA6CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBuYW1lID0gZiJmcGNzaGVuZy5ie2luZGV4OjAyZH0iCiAgICAgICAgICAgIGlmIG5hbWUgbm90IGluIGZpbGVzOgogICAgICAgICAgICAgICAgcmFpc2UgRXh0cmFjdEVycm9yKGYibWlzc2luZyBzcGxpdCBUQSBzZWdtZW50IHtuYW1lfSIpCiAgICAgICAgICAgIF8sIHNlZ19jbHVzdGVyLCBzZWdfc2l6ZSA9IGZpbGVzW25hbWVdCiAgICAgICAgICAgIGlmIHNlZ19zaXplICE9IHBfZmlsZXN6OgogICAgICAgICAgICAgICAgcmFpc2UgRXh0cmFjdEVycm9yKGYie25hbWV9IHNpemUge3NlZ19zaXplfSBkb2VzIG5vdCBtYXRjaCBFTEYgc2VnbWVudCBzaXplIHtwX2ZpbGVzen0iKQogICAgICAgICAgICBzZWdtZW50ID0gZmF0LnJlYWRfY2x1c3RlcnMoc2VnX2NsdXN0ZXIsIHNlZ19zaXplKQogICAgICAgICAgICBleGlzdGluZyA9IG91dHB1dFtwX29mZnNldCA6IHBfb2Zmc2V0ICsgcF9maWxlc3pdCiAgICAgICAgICAgIGZvciBvbGQsIG5ldyBpbiB6aXAoZXhpc3RpbmcsIHNlZ21lbnQpOgogICAgICAgICAgICAgICAgaWYgb2xkIGFuZCBvbGQgIT0gbmV3OgogICAgICAgICAgICAgICAgICAgIHJhaXNlIEV4dHJhY3RFcnJvcihmIm92ZXJsYXBwaW5nIEVMRiBzZWdtZW50cyBkaXNhZ3JlZSBhdCB7bmFtZX0iKQogICAgICAgICAgICBvdXRwdXRbcF9vZmZzZXQgOiBwX29mZnNldCArIHBfZmlsZXN6XSA9IHNlZ21lbnQKCiAgICAgICAgcmV0dXJuIGJ5dGVzKG91dHB1dCkKICAgIGZpbmFsbHk6CiAgICAgICAgZmF0LmNsb3NlKCkKCgpkZWYgbWFpbihhcmd2PU5vbmUpIC0+IGludDoKICAgIHBhcnNlciA9IGFyZ3BhcnNlLkFyZ3VtZW50UGFyc2VyKAogICAgICAgIGRlc2NyaXB0aW9uPV9fZG9jX18sCiAgICAgICAgZm9ybWF0dGVyX2NsYXNzPWFyZ3BhcnNlLlJhd0Rlc2NyaXB0aW9uSGVscEZvcm1hdHRlciwKICAgICkKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoIm5vbl9obG9zIiwgdHlwZT1QYXRoLCBoZWxwPSJwYXRoIHRvIE5PTi1ITE9TLmJpbiIpCiAgICBhcmdzID0gcGFyc2VyLnBhcnNlX2FyZ3MoYXJndikKCiAgICBpbWFnZSA9IGFyZ3Mubm9uX2hsb3MKICAgIGlmIG5vdCBpbWFnZS5pc19maWxlKCk6CiAgICAgICAgcHJpbnQoZiJlcnJvcjogZmlsZSBub3QgZm91bmQ6IHtpbWFnZX0iLCBmaWxlPXN5cy5zdGRlcnIpCiAgICAgICAgcmV0dXJuIDEKICAgIHRyeToKICAgICAgICBvdXRwdXQgPSBleHRyYWN0KGltYWdlKQogICAgICAgIHZlcmlmaWVkLCBub3RlID0gdmVyaWZ5X21hbmlmZXN0KG91dHB1dCkKICAgIGV4Y2VwdCAoT1NFcnJvciwgRXh0cmFjdEVycm9yLCBWYWx1ZUVycm9yKSBhcyBlcnJvcjoKICAgICAgICBwcmludChmImVycm9yOiB7ZXJyb3J9IiwgZmlsZT1zeXMuc3RkZXJyKQogICAgICAgIHJldHVybiAxCgogICAgZGVzdGluYXRpb24gPSBQYXRoLmN3ZCgpIC8gImZwY3NoZW5nLm1ibiIKICAgIHRlbXBvcmFyeSA9IFBhdGguY3dkKCkgLyAiLmZwY3NoZW5nLm1ibi50bXAiCiAgICB0ZW1wb3Jhcnkud3JpdGVfYnl0ZXMob3V0cHV0KQogICAgdGVtcG9yYXJ5LnJlcGxhY2UoZGVzdGluYXRpb24pCiAgICBkaWdlc3QgPSBoYXNobGliLnNoYTI1NihvdXRwdXQpLmhleGRpZ2VzdCgpCiAgICBwcmludChmIndyb3RlIHtkZXN0aW5hdGlvbn0gKHtsZW4ob3V0cHV0KX0gYnl0ZXMpIikKICAgIHByaW50KGYic2hhMjU2IHtkaWdlc3R9IikKICAgIGlmIHZlcmlmaWVkOgogICAgICAgIHByaW50KG5vdGUpCiAgICBlbHNlOgogICAgICAgIHByaW50KGYid2FybmluZzoge25vdGV9IikKICAgIHJldHVybiAwCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIHJhaXNlIFN5c3RlbUV4aXQobWFpbigpKQo=
+#!/usr/bin/env python3
+"""Extract fpcsheng.mbn from an official NON-HLOS.bin image.
+
+Usage:
+    python3 scripts/extract-fpcsheng.py /path/to/NON-HLOS.bin
+
+The input image is opened read-only.  It is expected to be a FAT16 filesystem
+containing the split fingerprint TA files fpcsheng.mdt and fpcsheng.b00...
+The output fpcsheng.mbn is written to the current working directory.
+"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import mmap
+import os
+import struct
+import sys
+from pathlib import Path
+
+
+class ExtractError(RuntimeError):
+    pass
+
+
+def u16(data, offset):
+    return struct.unpack_from("<H", data, offset)[0]
+
+
+def u32(data, offset):
+    return struct.unpack_from("<I", data, offset)[0]
+
+
+class Fat16Image:
+    def __init__(self, path: Path):
+        self.path = path
+        self.file = path.open("rb")
+        self.data = mmap.mmap(self.file.fileno(), 0, access=mmap.ACCESS_READ)
+        data = self.data
+        if len(data) < 512:
+            raise ExtractError("input is too small to be a FAT16 image")
+        self.bytes_per_sector = u16(data, 11)
+        self.sectors_per_cluster = data[13]
+        self.reserved_sectors = u16(data, 14)
+        self.fat_count = data[16]
+        self.root_entry_count = u16(data, 17)
+        total16 = u16(data, 19)
+        self.fat_size = u16(data, 22)
+        total32 = u32(data, 32)
+        if self.bytes_per_sector not in (512, 1024, 2048, 4096):
+            raise ExtractError("unsupported FAT sector size")
+        if self.sectors_per_cluster not in (1, 2, 4, 8, 16, 32, 64, 128):
+            raise ExtractError("unsupported FAT cluster size")
+        if self.reserved_sectors < 1 or self.fat_count < 1 or self.root_entry_count == 0 or self.fat_size == 0:
+            raise ExtractError("not a supported FAT16 image")
+        total_sectors = total16 or total32
+        if total_sectors == 0:
+            raise ExtractError("invalid FAT total sector count")
+        root_dir_sectors = (self.root_entry_count * 32 + self.bytes_per_sector - 1) // self.bytes_per_sector
+        self.fat_start = self.reserved_sectors * self.bytes_per_sector
+        self.root_start = self.fat_start + self.fat_count * self.fat_size * self.bytes_per_sector
+        self.root_bytes = self.root_entry_count * 32
+        self.data_start = self.root_start + root_dir_sectors * self.bytes_per_sector
+        data_sectors = total_sectors - (self.reserved_sectors + self.fat_count * self.fat_size + root_dir_sectors)
+        self.cluster_bytes = self.bytes_per_sector * self.sectors_per_cluster
+        self.cluster_count = data_sectors // self.sectors_per_cluster
+        if not (4085 <= self.cluster_count < 65525):
+            raise ExtractError("image is not FAT16 (cluster count outside FAT16 range)")
+        if self.fat_start + self.fat_size * self.bytes_per_sector > len(data):
+            raise ExtractError("FAT table extends beyond image")
+        if self.data_start > len(data):
+            raise ExtractError("data region starts beyond image")
+
+    def close(self):
+        self.data.close()
+        self.file.close()
+
+    def fat_entry(self, cluster):
+        offset = self.fat_start + cluster * 2
+        if offset + 2 > self.fat_start + self.fat_size * self.bytes_per_sector:
+            raise ExtractError(f"cluster {cluster} outside FAT table")
+        return u16(self.data, offset)
+
+    def read_clusters(self, start, size=None):
+        if start < 2:
+            raise ExtractError(f"invalid start cluster {start}")
+        out = bytearray()
+        cluster = start
+        seen = set()
+        while 2 <= cluster < 0xFFF8:
+            if cluster in seen:
+                raise ExtractError("FAT cluster chain loop")
+            if cluster >= self.cluster_count + 2:
+                raise ExtractError(f"cluster {cluster} outside data region")
+            seen.add(cluster)
+            offset = self.data_start + (cluster - 2) * self.cluster_bytes
+            chunk = self.data[offset : offset + self.cluster_bytes]
+            if len(chunk) != self.cluster_bytes:
+                raise ExtractError(f"cluster {cluster} extends beyond image")
+            out.extend(chunk)
+            if size is not None and len(out) >= size:
+                return bytes(out[:size])
+            cluster = self.fat_entry(cluster)
+        if cluster < 0xFFF8:
+            raise ExtractError("invalid FAT cluster chain terminator")
+        if size is not None:
+            if len(out) < size:
+                raise ExtractError("short FAT cluster chain for file")
+            return bytes(out[:size])
+        return bytes(out)
+
+    @staticmethod
+    def lfn_piece(entry):
+        return entry[1:11] + entry[14:26] + entry[28:32]
+
+    @staticmethod
+    def short_name(entry):
+        base = entry[0:8].decode("latin1").rstrip(" ")
+        ext = entry[8:11].decode("latin1").rstrip(" ")
+        if base.startswith("\x05"):
+            base = "\xe5" + base[1:]
+        return base + ("." + ext if ext else "")
+
+    def directory_entries(self, raw, prefix, seen_dirs):
+        results = []
+        lfn_parts = []
+        for offset in range(0, len(raw) - 31, 32):
+            entry = raw[offset : offset + 32]
+            first = entry[0]
+            if first == 0x00:
+                break
+            if first == 0xE5:
+                lfn_parts = []
+                continue
+            attr = entry[11]
+            if attr == 0x0F:
+                seq = first & 0x1F
+                if first & 0x40:
+                    lfn_parts = []
+                lfn_parts.append((seq, self.lfn_piece(entry)))
+                continue
+            if attr & 0x08:
+                lfn_parts = []
+                continue
+            short = self.short_name(entry)
+            long_name = None
+            if lfn_parts:
+                pieces = [piece for _, piece in sorted(lfn_parts, key=lambda item: item[0])]
+                try:
+                    long_name = b"".join(pieces).decode("utf-16le").split("\x00", 1)[0]
+                except UnicodeDecodeError:
+                    long_name = None
+            lfn_parts = []
+            if short in (".", ".."):
+                continue
+            name = long_name or short
+            cluster = u16(entry, 26)
+            size = u32(entry, 28)
+            full_path = prefix + name
+            if attr & 0x10:
+                if cluster < 2:
+                    continue
+                if cluster in seen_dirs:
+                    continue
+                seen_dirs.add(cluster)
+                raw_dir = self.read_clusters(cluster)
+                results.extend(self.directory_entries(raw_dir, full_path + "/", seen_dirs))
+            else:
+                results.append((full_path, cluster, size))
+        return results
+
+    def list_files(self):
+        root = bytes(self.data[self.root_start : self.root_start + self.root_bytes])
+        return self.directory_entries(root, "", set())
+
+
+def find_manifest(start: Path = Path.cwd()) -> Path | None:
+    script_root = Path(__file__).resolve().parents[1]
+    device = Path(os.environ.get("UNIXNU_DEVICE") or start)
+    candidates = [
+        start / "firmware/fingerprint/manifest.json",
+        start / "UniXNU-sheng/firmware/fingerprint/manifest.json",
+        device / "firmware/fingerprint/manifest.json",
+        script_root / "UniXNU-sheng/firmware/fingerprint/manifest.json",
+        script_root / "firmware/fingerprint/manifest.json",
+    ]
+    for candidate in candidates:
+        if candidate.is_file():
+            return candidate
+    return None
+
+
+def verify_manifest(output: bytes) -> tuple[bool, str]:
+    manifest_path = find_manifest()
+    if manifest_path is None:
+        return False, "manifest.json not found; skipped stock hash verification"
+    import json
+
+    manifest = json.loads(manifest_path.read_text())
+    entry = manifest.get("files", {}).get("fpcsheng.mbn")
+    if not isinstance(entry, dict):
+        raise ExtractError(f"{manifest_path}: no fpcsheng.mbn entry")
+    digest = hashlib.sha256(output).hexdigest()
+    allowed = [entry.get("sha256", "")] + list(entry.get("alt_sha256", []))
+    if len(output) != entry.get("bytes") or digest not in allowed:
+        raise ExtractError(
+            f"reconstructed fpcsheng.mbn does not match {manifest_path} "
+            f"(size {len(output)}, sha256 {digest})"
+        )
+    return True, f"matches {manifest_path}"
+
+
+def extract(image_path: Path) -> bytes:
+    fat = Fat16Image(image_path)
+    try:
+        files = {}
+        for full_path, cluster, size in fat.list_files():
+            base = full_path.rsplit("/", 1)[-1].lower()
+            if base == "fpcsheng.mdt" or (base.startswith("fpcsheng.b") and len(base) == 12 and base[10:].isdigit()):
+                if base in files:
+                    raise ExtractError(f"duplicate {base} in FAT image")
+                files[base] = (full_path, cluster, size)
+
+        if "fpcsheng.mdt" not in files:
+            raise ExtractError("fpcsheng.mdt not found in NON-HLOS.bin")
+        _, cluster, size = files["fpcsheng.mdt"]
+        mdt = fat.read_clusters(cluster, size)
+
+        if len(mdt) < 64 or mdt[:4] != b"\x7fELF" or mdt[4] != 2 or mdt[5] != 1:
+            raise ExtractError("fpcsheng.mdt is not a 64-bit little-endian ELF file")
+        (e_type, e_machine, e_version, e_entry, e_phoff, e_shoff, e_flags,
+         e_ehsize, e_phentsize, e_phnum) = struct.unpack_from("<HHIQQQIHHH", mdt, 16)
+        if e_machine != 183 or e_phentsize != 56 or e_phnum == 0:
+            raise ExtractError("unexpected fpcsheng.mdt ELF header")
+        if e_phoff + e_phnum * e_phentsize > len(mdt):
+            raise ExtractError("fpcsheng.mdt program headers are truncated")
+
+        headers = []
+        for index in range(e_phnum):
+            p_type, p_flags, p_offset, p_vaddr, p_paddr, p_filesz, p_memsz, p_align = struct.unpack_from(
+                "<IIQQQQQQ", mdt, e_phoff + index * e_phentsize
+            )
+            headers.append((p_offset, p_filesz))
+
+        output_size = max(offset + filesz for offset, filesz in headers)
+        if output_size <= 0 or output_size > 512 * 1024 * 1024:
+            raise ExtractError(f"unreasonable fpcsheng.mbn size {output_size}")
+        output = bytearray(output_size)
+
+        for index, (p_offset, p_filesz) in enumerate(headers):
+            if p_filesz == 0:
+                continue
+            name = f"fpcsheng.b{index:02d}"
+            if name not in files:
+                raise ExtractError(f"missing split TA segment {name}")
+            _, seg_cluster, seg_size = files[name]
+            if seg_size != p_filesz:
+                raise ExtractError(f"{name} size {seg_size} does not match ELF segment size {p_filesz}")
+            segment = fat.read_clusters(seg_cluster, seg_size)
+            existing = output[p_offset : p_offset + p_filesz]
+            for old, new in zip(existing, segment):
+                if old and old != new:
+                    raise ExtractError(f"overlapping ELF segments disagree at {name}")
+            output[p_offset : p_offset + p_filesz] = segment
+
+        return bytes(output)
+    finally:
+        fat.close()
+
+
+def main(argv=None) -> int:
+    parser = argparse.ArgumentParser(
+        description=__doc__,
+        formatter_class=argparse.RawDescriptionHelpFormatter,
+    )
+    parser.add_argument("non_hlos", type=Path, help="path to NON-HLOS.bin")
+    args = parser.parse_args(argv)
+
+    image = args.non_hlos
+    if not image.is_file():
+        print(f"error: file not found: {image}", file=sys.stderr)
+        return 1
+    try:
+        output = extract(image)
+        verified, note = verify_manifest(output)
+    except (OSError, ExtractError, ValueError) as error:
+        print(f"error: {error}", file=sys.stderr)
+        return 1
+
+    destination = Path.cwd() / "fpcsheng.mbn"
+    temporary = Path.cwd() / ".fpcsheng.mbn.tmp"
+    temporary.write_bytes(output)
+    temporary.replace(destination)
+    digest = hashlib.sha256(output).hexdigest()
+    print(f"wrote {destination} ({len(output)} bytes)")
+    print(f"sha256 {digest}")
+    if verified:
+        print(note)
+    else:
+        print(f"warning: {note}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

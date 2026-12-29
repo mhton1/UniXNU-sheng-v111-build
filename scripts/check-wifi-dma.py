@@ -1,1 +1,85 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJFeGVyY2lzZSB0aGUgcHJvZHVjdGlvbiBXaS1GaSBETUEgYXJlbmEgd2l0aCB0aGUgYm9hcmQncyBjb25maWd1cmVkIHdpbmRvdy4iIiIKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCBoYXNobGliCmltcG9ydCBqc29uCmltcG9ydCByZQppbXBvcnQgc3VicHJvY2VzcwoKcm9vdCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdCnNvdXJjZSA9IChyb290IC8gJ3BhY2thZ2UvV2lmaVByb2JlLmNwcCcpLnJlYWRfdGV4dCgpCnN0b3JhZ2UgPSAocm9vdCAvICdkcml2ZXJzL1NoZW5nVWZzL05hdGl2ZVVmcy5jcHAnKS5yZWFkX3RleHQoKQptX2Jsb2NrcyA9IHJlLnNlYXJjaChyJ2tFeHRyYUJsb2NrcyA9IChcZCspLCBrQmxvY2sgPSAyVSA8PCAyMCcsIHN0b3JhZ2UpCmlmIG1fYmxvY2tzOgogICAgYmxvY2tzID0gaW50KG1fYmxvY2tzWzFdKQplbHNlOgogICAgbV9taWIgPSByZS5zZWFyY2gocid1aW50MzJfdCBkbWFNaUIgPSAoXGQrKTsnLCBzdG9yYWdlKQogICAgYXNzZXJ0IG1fbWliLCAnQ291bGQgbm90IGRldGVybWluZSBkZWZhdWx0IFdpLUZpIERNQSB3aW5kb3cgc2l6ZSBmcm9tIE5hdGl2ZVVmcy5jcHAnCiAgICBibG9ja3MgPSAoaW50KG1fbWliWzFdKSArIDEpIC8vIDIKcHJvZHVjdGlvbiA9ICdjb25zdGV4cHIgdW5zaWduZWQga0FyZW5hQmxvY2tzJyArIHNvdXJjZS5zcGxpdCgnY29uc3RleHByIHVuc2lnbmVkIGtBcmVuYUJsb2NrcycsIDEpWzFdLnNwbGl0KCd1aW50NjRfdCBwTm93TnMoKScsIDEpWzBdCm91dCA9IHJvb3QgLyAnYnVpbGQvd2lmaS1kbWEnCm91dC5ta2RpcihleGlzdF9vaz1UcnVlKQoob3V0IC8gJ3JlcG9ydC5qc29uJykudW5saW5rKG1pc3Npbmdfb2s9VHJ1ZSkKcHJlZml4ID0gcicnJwojaW5jbHVkZSA8Y2Fzc2VydD4KI2luY2x1ZGUgPGNzdGRkZWY+CiNpbmNsdWRlIDxjc3RkaW50PgojaW5jbHVkZSA8Y3N0ZGxpYj4KI2luY2x1ZGUgPGNzdGRpbz4KI2luY2x1ZGUgPGNzdHJpbmc+CiNpbmNsdWRlIDx2ZWN0b3I+CnN0YXRpYyB1aW50OF90ICpuYXRpdmVfdWZzX2V4dHJhX3ZhOwpzdGF0aWMgdWludDMyX3QgbmF0aXZlX3Vmc19leHRyYV9ieXRlczsKc3RhdGljIHVpbnQ2NF90IG5hdGl2ZV91ZnNfZXh0cmFfaW92YSA9IDB4MTAwMDAwMDA7CnN0YXRpYyB2b2lkICpJT01hbGxvY0RhdGEoc2l6ZV90IG4pIHsgcmV0dXJuIG1hbGxvYyhuKTsgfQpzdGF0aWMgdm9pZCBwTG9nKGludCwgY29uc3QgY2hhciAqKSB7fQonJycKdGVzdHMgPSByJycnCnN0YXRpYyB2b2lkIHJ1bih1bnNpZ25lZCBtaWIsIGJvb2wgZml0cykgewogIG5hdGl2ZV91ZnNfZXh0cmFfYnl0ZXMgPSBtaWIgPDwgMjA7CiAgbmF0aXZlX3Vmc19leHRyYV92YSA9IHN0YXRpY19jYXN0PHVpbnQ4X3QgKj4obWFsbG9jKG5hdGl2ZV91ZnNfZXh0cmFfYnl0ZXMpKTsgYXNzZXJ0KG5hdGl2ZV91ZnNfZXh0cmFfdmEpOwogIGFzc2VydChhcmVuYUluaXQoKSk7CiAgc3RkOjp2ZWN0b3I8dm9pZCAqPiBsaXZlOwogIHVpbnQ2NF90IGJ1czsKICAvLyBGaXJtd2FyZS9kdW1wIHJlZ2lvbnMgYW5kIHJpbmdzLCB0aGVuIGNvbmN1cnJlbnQgcmVjZWl2ZSBzdG9yYWdlLiBUaGlzIGlzCiAgLy8gYSBjYXBhY2l0eS9vd25lcnNoaXAgZml4dHVyZSwgbm90IGEgZmlybXdhcmUgb3IgUkYgc2ltdWxhdGlvbi4KICBmb3IgKHNpemVfdCBuIDoge3NpemVfdCg4NDU0MTQ0KSwgc2l6ZV90KDcyNzQ0OTYpLCBzaXplX3QoMjA5NzE1MiksIHNpemVfdCgyMDk3MTUyKX0pIHsKICAgIHZvaWQgKnAgPSBhcmVuYUFsbG9jKG4sICZidXMpOyBhc3NlcnQocCk7IGxpdmUucHVzaF9iYWNrKHApOwogIH0KICBib29sIGZhaWxlZCA9IGZhbHNlOwogIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCA0MDk2OyArK2kpIHsKICAgIGF1dG8gcCA9IHN0YXRpY19jYXN0PHVpbnQ4X3QgKj4oYXJlbmFBbGxvYyg4MTkyLCAmYnVzKSk7CiAgICBpZiAoIXApIHsgZmFpbGVkID0gdHJ1ZTsgYnJlYWs7IH0KICAgIGFzc2VydCghKGJ1cyAmIDgxOTEpICYmIGJ1cyA+PSBuYXRpdmVfdWZzX2V4dHJhX2lvdmEgKyA0MDk2KTsKICAgIGFzc2VydChidXMgKyA4MTkyIDw9IG5hdGl2ZV91ZnNfZXh0cmFfaW92YSArIG5hdGl2ZV91ZnNfZXh0cmFfYnl0ZXMpOwogICAgYXNzZXJ0KHBbMF0gPT0gMCAmJiBwWzgxOTFdID09IDApOyBwWzBdID0gMHhhNTsgcFs4MTkxXSA9IDB4NWE7CiAgICBsaXZlLnB1c2hfYmFjayhwKTsKICB9CiAgYXNzZXJ0KGZhaWxlZCAhPSBmaXRzICYmIChnQXJlbmEuZmFpbHVyZXMgIT0gMCkgPT0gZmFpbGVkKTsKICBwcmludGYoIkRNQSBhcmVuYSAldSBNaUI6IGNvbmN1cnJlbnQgcmluZy9SWCBmaXh0dXJlICVzLCBwZWFrICV6dSBieXRlc1xuIiwgbWliLCBmYWlsZWQgPyAiZXhoYXVzdGVkIiA6ICJmaXRzIiwgZ0FyZW5hLnBlYWspOwogIC8vIEZyZWUgb3V0IG9mIG9yZGVyIHRvIGV4ZXJjaXNlIHNwbGl0dGluZyBhbmQgYWRqYWNlbnQgZnJlZSBjb2FsZXNjaW5nLgogIGZvciAoc2l6ZV90IGkgPSAwOyBpIDwgbGl2ZS5zaXplKCk7IGkgKz0gMikgYXJlbmFGcmVlKGxpdmVbaV0pOwogIGZvciAoc2l6ZV90IGkgPSAxOyBpIDwgbGl2ZS5zaXplKCk7IGkgKz0gMikgYXJlbmFGcmVlKGxpdmVbaV0pOwogIGFzc2VydChnQXJlbmEudXNlZCA9PSA0MDk2ICYmIGdBcmVuYS5jb3VudCA9PSAxKTsKICBhc3NlcnQoZ0FyZW5hLmJsb2Nrc1swXS5vZmYgPT0gNDA5NiAmJiBnQXJlbmEuYmxvY2tzWzBdLnNpemUgPT0gbmF0aXZlX3Vmc19leHRyYV9ieXRlcyAtIDQwOTYpOwogIGF1dG8gcCA9IHN0YXRpY19jYXN0PHVpbnQ4X3QgKj4oYXJlbmFBbGxvYyg4MTkyLCAmYnVzKSk7IGFzc2VydChwICYmICFwWzBdICYmICFwWzgxOTFdKTsgYXJlbmFGcmVlKHApOwogIGZyZWUobmF0aXZlX3Vmc19leHRyYV92YSk7IG5hdGl2ZV91ZnNfZXh0cmFfdmEgPSBudWxscHRyOwp9CmludCBtYWluKCkgewogIHJ1big0OCwgZmFsc2UpOwogIHJ1bihDT05GSUdVUkVEX0JMT0NLUyAqIDIsIHRydWUpOwogIGZyZWUoZ0FyZW5hLmJsb2Nrcyk7Cn0KJycnLnJlcGxhY2UoJ0NPTkZJR1VSRURfQkxPQ0tTJywgc3RyKGJsb2NrcykpCihvdXQgLyAndGVzdC5jcHAnKS53cml0ZV90ZXh0KHByZWZpeCArIHByb2R1Y3Rpb24gKyB0ZXN0cykKc3VicHJvY2Vzcy5ydW4oWydjbGFuZysrJywgJy1zdGQ9YysrMTcnLCAnLU8xJywgJy1nJywgJy1XYWxsJywgJy1XZXh0cmEnLAogICAgJy1Xbm8tdGF1dG9sb2dpY2FsLXBvaW50ZXItY29tcGFyZScsICctZnNhbml0aXplPWFkZHJlc3MsdW5kZWZpbmVkJywKICAgIHN0cihvdXQgLyAndGVzdC5jcHAnKSwgJy1vJywgc3RyKG91dCAvICd0ZXN0JyldLCBjaGVjaz1UcnVlKQpyZXN1bHQgPSBzdWJwcm9jZXNzLnJ1bihbc3RyKG91dCAvICd0ZXN0JyldLCBjYXB0dXJlX291dHB1dD1UcnVlLCB0ZXh0PVRydWUpCnByaW50KHJlc3VsdC5zdGRvdXQsIGVuZD0nJyk7IHByaW50KHJlc3VsdC5zdGRlcnIsIGVuZD0nJykKaWYgcmVzdWx0LnJldHVybmNvZGU6IHJhaXNlIFN5c3RlbUV4aXQocmVzdWx0LnJldHVybmNvZGUpCihvdXQgLyAncmVwb3J0Lmpzb24nKS53cml0ZV90ZXh0KGpzb24uZHVtcHMoeydwYXNzZWQnOiBUcnVlLAogICAgJ3dpbmRvd19ieXRlcyc6IGJsb2NrcyAqICgyIDw8IDIwKSwgJ2hhcmR3YXJlX3ZlcmlmaWVkJzogRmFsc2UsCiAgICAnc291cmNlX3NoYTI1Nic6IGhhc2hsaWIuc2hhMjU2KHNvdXJjZS5lbmNvZGUoKSkuaGV4ZGlnZXN0KCksCiAgICAnc3RvcmFnZV9zaGEyNTYnOiBoYXNobGliLnNoYTI1NihzdG9yYWdlLmVuY29kZSgpKS5oZXhkaWdlc3QoKSwKICAgICdvdXRwdXQnOiByZXN1bHQuc3Rkb3V0fSwgaW5kZW50PTIpICsgJ1xuJykK
+#!/usr/bin/env python3
+"""Exercise the production Wi-Fi DMA arena with the board's configured window."""
+from pathlib import Path
+import hashlib
+import json
+import re
+import subprocess
+
+root = Path(__file__).resolve().parents[1]
+source = (root / 'package/WifiProbe.cpp').read_text()
+storage = (root / 'drivers/ShengUfs/NativeUfs.cpp').read_text()
+m_blocks = re.search(r'kExtraBlocks = (\d+), kBlock = 2U << 20', storage)
+if m_blocks:
+    blocks = int(m_blocks[1])
+else:
+    m_mib = re.search(r'uint32_t dmaMiB = (\d+);', storage)
+    assert m_mib, 'Could not determine default Wi-Fi DMA window size from NativeUfs.cpp'
+    blocks = (int(m_mib[1]) + 1) // 2
+production = 'constexpr unsigned kArenaBlocks' + source.split('constexpr unsigned kArenaBlocks', 1)[1].split('uint64_t pNowNs()', 1)[0]
+out = root / 'build/wifi-dma'
+out.mkdir(exist_ok=True)
+(out / 'report.json').unlink(missing_ok=True)
+prefix = r'''
+#include <cassert>
+#include <cstddef>
+#include <cstdint>
+#include <cstdlib>
+#include <cstdio>
+#include <cstring>
+#include <vector>
+static uint8_t *native_ufs_extra_va;
+static uint32_t native_ufs_extra_bytes;
+static uint64_t native_ufs_extra_iova = 0x10000000;
+static void *IOMallocData(size_t n) { return malloc(n); }
+static void pLog(int, const char *) {}
+'''
+tests = r'''
+static void run(unsigned mib, bool fits) {
+  native_ufs_extra_bytes = mib << 20;
+  native_ufs_extra_va = static_cast<uint8_t *>(malloc(native_ufs_extra_bytes)); assert(native_ufs_extra_va);
+  assert(arenaInit());
+  std::vector<void *> live;
+  uint64_t bus;
+  // Firmware/dump regions and rings, then concurrent receive storage. This is
+  // a capacity/ownership fixture, not a firmware or RF simulation.
+  for (size_t n : {size_t(8454144), size_t(7274496), size_t(2097152), size_t(2097152)}) {
+    void *p = arenaAlloc(n, &bus); assert(p); live.push_back(p);
+  }
+  bool failed = false;
+  for (unsigned i = 0; i < 4096; ++i) {
+    auto p = static_cast<uint8_t *>(arenaAlloc(8192, &bus));
+    if (!p) { failed = true; break; }
+    assert(!(bus & 8191) && bus >= native_ufs_extra_iova + 4096);
+    assert(bus + 8192 <= native_ufs_extra_iova + native_ufs_extra_bytes);
+    assert(p[0] == 0 && p[8191] == 0); p[0] = 0xa5; p[8191] = 0x5a;
+    live.push_back(p);
+  }
+  assert(failed != fits && (gArena.failures != 0) == failed);
+  printf("DMA arena %u MiB: concurrent ring/RX fixture %s, peak %zu bytes\n", mib, failed ? "exhausted" : "fits", gArena.peak);
+  // Free out of order to exercise splitting and adjacent free coalescing.
+  for (size_t i = 0; i < live.size(); i += 2) arenaFree(live[i]);
+  for (size_t i = 1; i < live.size(); i += 2) arenaFree(live[i]);
+  assert(gArena.used == 4096 && gArena.count == 1);
+  assert(gArena.blocks[0].off == 4096 && gArena.blocks[0].size == native_ufs_extra_bytes - 4096);
+  auto p = static_cast<uint8_t *>(arenaAlloc(8192, &bus)); assert(p && !p[0] && !p[8191]); arenaFree(p);
+  free(native_ufs_extra_va); native_ufs_extra_va = nullptr;
+}
+int main() {
+  run(48, false);
+  run(CONFIGURED_BLOCKS * 2, true);
+  free(gArena.blocks);
+}
+'''.replace('CONFIGURED_BLOCKS', str(blocks))
+(out / 'test.cpp').write_text(prefix + production + tests)
+subprocess.run(['clang++', '-std=c++17', '-O1', '-g', '-Wall', '-Wextra',
+    '-Wno-tautological-pointer-compare', '-fsanitize=address,undefined',
+    str(out / 'test.cpp'), '-o', str(out / 'test')], check=True)
+result = subprocess.run([str(out / 'test')], capture_output=True, text=True)
+print(result.stdout, end=''); print(result.stderr, end='')
+if result.returncode: raise SystemExit(result.returncode)
+(out / 'report.json').write_text(json.dumps({'passed': True,
+    'window_bytes': blocks * (2 << 20), 'hardware_verified': False,
+    'source_sha256': hashlib.sha256(source.encode()).hexdigest(),
+    'storage_sha256': hashlib.sha256(storage.encode()).hexdigest(),
+    'output': result.stdout}, indent=2) + '\n')

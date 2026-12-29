@@ -1,1 +1,378 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKaW1wb3J0IEZvdW5kYXRpb24KaW1wb3J0IERhcndpbgoKZmluYWwgY2xhc3MgTWVtb3J5QXV0aG9yaXphdGlvbkRCU3RvcmU6IEF1dGhvcml6YXRpb25EQlN0b3JlIHsKICAgIHZhciByaWdodHM6IFtTdHJpbmc6IFtTdHJpbmc6IEFueV1dCiAgICB2YXIgd3JpdGVDb3VudCA9IDAKICAgIHZhciBmYWlsV3JpdGVSaWdodDogU3RyaW5nPyA9IG5pbAoKICAgIGluaXQoXyBpbml0aWFsOiBbU3RyaW5nOiBbU3RyaW5nOiBBbnldXSkgewogICAgICAgIHNlbGYucmlnaHRzID0gaW5pdGlhbAogICAgfQoKICAgIGZ1bmMgcmVhZChyaWdodDogU3RyaW5nKSB0aHJvd3MgLT4gW1N0cmluZzogQW55XSB7CiAgICAgICAgZ3VhcmQgbGV0IHZhbHVlID0gcmlnaHRzW3JpZ2h0XSBlbHNlIHsKICAgICAgICAgICAgdGhyb3cgTG9naW5Qb2xpY3lFcnJvci5tZXNzYWdlKCJNaXNzaW5nIHJpZ2h0OiBcKHJpZ2h0KSIpCiAgICAgICAgfQogICAgICAgIHJldHVybiB2YWx1ZQogICAgfQoKICAgIGZ1bmMgd3JpdGUocmlnaHQ6IFN0cmluZywgdmFsdWU6IFtTdHJpbmc6IEFueV0pIHRocm93cyB7CiAgICAgICAgaWYgZmFpbFdyaXRlUmlnaHQgPT0gcmlnaHQgewogICAgICAgICAgICB0aHJvdyBMb2dpblBvbGljeUVycm9yLm1lc3NhZ2UoIkluamVjdGVkIHdyaXRlIGZhaWx1cmUgZm9yIFwocmlnaHQpIikKICAgICAgICB9CiAgICAgICAgd3JpdGVDb3VudCArPSAxCiAgICAgICAgcmlnaHRzW3JpZ2h0XSA9IHZhbHVlCiAgICB9Cn0KCnByaXZhdGUgZnVuYyBhc3NlcnRUcnVlKF8gY29uZDogQm9vbCwgXyBtc2c6IFN0cmluZykgewogICAgaWYgIWNvbmQgewogICAgICAgIEZpbGVIYW5kbGUuc3RhbmRhcmRFcnJvci53cml0ZShEYXRhKCgiRkFJTDogXChtc2cpXG4iKS51dGY4KSkKICAgICAgICBleGl0KDEpCiAgICB9Cn0KCnByaXZhdGUgZnVuYyBtYWtlVGVtcERpcigpIC0+IFVSTCB7CiAgICBsZXQgYmFzZSA9IEZpbGVNYW5hZ2VyLmRlZmF1bHQudGVtcG9yYXJ5RGlyZWN0b3J5CiAgICAgICAgLmFwcGVuZGluZ1BhdGhDb21wb25lbnQoImZwLWxvZ2luLXBvbGljeS10ZXN0LVwoVVVJRCgpLnV1aWRTdHJpbmcpIiwgaXNEaXJlY3Rvcnk6IHRydWUpCiAgICBkbyB7CiAgICAgICAgdHJ5IEZpbGVNYW5hZ2VyLmRlZmF1bHQuY3JlYXRlRGlyZWN0b3J5KGF0OiBiYXNlLCB3aXRoSW50ZXJtZWRpYXRlRGlyZWN0b3JpZXM6IHRydWUpCiAgICAgICAgcmV0dXJuIGJhc2UKICAgIH0gY2F0Y2ggewogICAgICAgIGFzc2VydFRydWUoZmFsc2UsICJGYWlsZWQgY3JlYXRpbmcgdGVtcCBkaXI6IFwoZXJyb3IpIikKICAgICAgICBleGl0KDEpCiAgICB9Cn0KCnByaXZhdGUgZnVuYyB3cml0ZVJlZ3VsYXJGaWxlKF8gdXJsOiBVUkwsIGRhdGE6IERhdGEsIG1vZGU6IG1vZGVfdCA9IDBvNjAwKSB7CiAgICBsZXQgZmQgPSBvcGVuKHVybC5wYXRoLCBPX0NSRUFUIHwgT19UUlVOQyB8IE9fV1JPTkxZIHwgT19OT0ZPTExPVyB8IE9fQ0xPRVhFQywgbW9kZSkKICAgIGFzc2VydFRydWUoZmQgPj0gMCwgIm9wZW4gZmFpbGVkIGZvciBcKHVybC5wYXRoKSIpCiAgICBkYXRhLndpdGhVbnNhZmVCeXRlcyB7IHJhdyBpbgogICAgICAgIGlmIGxldCBiYXNlID0gcmF3LmJhc2VBZGRyZXNzLCBkYXRhLmNvdW50ID4gMCB7CiAgICAgICAgICAgIGxldCBuID0gRGFyd2luLndyaXRlKGZkLCBiYXNlLCBkYXRhLmNvdW50KQogICAgICAgICAgICBhc3NlcnRUcnVlKG4gPT0gZGF0YS5jb3VudCwgIndyaXRlIGZhaWxlZCBmb3IgXCh1cmwucGF0aCkiKQogICAgICAgIH0KICAgIH0KICAgIGFzc2VydFRydWUoZmNobW9kKGZkLCBtb2RlKSA9PSAwLCAiZmNobW9kIGZhaWxlZCBmb3IgXCh1cmwucGF0aCkiKQogICAgY2xvc2UoZmQpCn0KCnByaXZhdGUgZnVuYyBwbGlzdERhdGEoXyBvYmo6IEFueSkgLT4gRGF0YSB7CiAgICBkbyB7CiAgICAgICAgcmV0dXJuIHRyeSBQcm9wZXJ0eUxpc3RTZXJpYWxpemF0aW9uLmRhdGEoZnJvbVByb3BlcnR5TGlzdDogb2JqLCBmb3JtYXQ6IC54bWwsIG9wdGlvbnM6IDApCiAgICB9IGNhdGNoIHsKICAgICAgICBhc3NlcnRUcnVlKGZhbHNlLCAicGxpc3Qgc2VyaWFsaXphdGlvbiBmYWlsZWQ6IFwoZXJyb3IpIikKICAgICAgICBleGl0KDEpCiAgICB9Cn0KCnByaXZhdGUgZnVuYyBwYXRoRXhpc3RzTHN0YXQoXyB1cmw6IFVSTCkgLT4gQm9vbCB7CiAgICB2YXIgc3QgPSBzdGF0KCkKICAgIHJldHVybiBsc3RhdCh1cmwucGF0aCwgJnN0KSA9PSAwCn0KCnByaXZhdGUgZnVuYyBzYW1wbGVTdG9ja1BvbGljeSh0YWc6IFN0cmluZyA9ICJvcmlnaW5hbC1zdG9jayIpIC0+IFtTdHJpbmc6IEFueV0gewogICAgWwogICAgICAgICJjbGFzcyI6ICJydWxlIiwKICAgICAgICAiY29tbWVudCI6ICJTdG9jayBzY3JlZW5zYXZlciAoXCh0YWcpKSIsCiAgICAgICAgImNyZWF0ZWQiOiA3MDAwMDAwMDAuMCwKICAgICAgICAibW9kaWZpZWQiOiA3MDAwMDAxMDAuMCwKICAgICAgICAicnVsZSI6IFsidXNlLWxvZ2luLXdpbmRvdy11aSJdLAogICAgICAgICJ2ZXJzaW9uIjogMSwKICAgIF0KfQoKcHJpdmF0ZSBmdW5jIHNhbXBsZU91clBvbGljeSgpIC0+IFtTdHJpbmc6IEFueV0gewogICAgWwogICAgICAgICJjbGFzcyI6ICJydWxlIiwKICAgICAgICAicnVsZSI6IFtGaW5nZXJwcmludExvZ2luUG9saWN5LmZpbmdlcnByaW50LCBGaW5nZXJwcmludExvZ2luUG9saWN5LmZhbGxiYWNrXSwKICAgICAgICAiay1vZi1uIjogMSwKICAgICAgICAic2hhcmVkIjogZmFsc2UsCiAgICAgICAgImNvbW1lbnQiOiAiU2hlbmcgZmluZ2VycHJpbnQgb3IgcHJlc2VydmVkIG9yaWdpbmFsIHBhc3N3b3JkIHBvbGljeSIsCiAgICBdCn0KCmZ1bmMgcnVuRmluZ2VycHJpbnRMb2dpblBvbGljeUhvc3RUZXN0cygpIHsKICAgIGxldCB1aWQgPSBnZXRldWlkKCkKICAgIGFzc2VydFRydWUodWlkICE9IDAsICJIb3N0IHRlc3QgbXVzdCBub3QgcnVuIGFzIHJvb3QiKQoKICAgIC8vIDEuIFByZWRpY2F0ZSBjaGVja3MgKGluY2x1ZGluZyBTdHJpbmcgdnMgW1N0cmluZ10gcnVsZSBhbmQgTlNOdW1iZXIgay1vZi1uKS4KICAgIGFzc2VydFRydWUoRmluZ2VycHJpbnRMb2dpblBvbGljeS5pc1N0b2NrUG9saWN5KHNhbXBsZVN0b2NrUG9saWN5KCkpLCAic3RvY2sgYXJyYXkgcnVsZSByZWNvZ25pemVkIikKICAgIGFzc2VydFRydWUoRmluZ2VycHJpbnRMb2dpblBvbGljeS5pc1N0b2NrUG9saWN5KFsiY2xhc3MiOiAicnVsZSIsICJydWxlIjogInVzZS1sb2dpbi13aW5kb3ctdWkiXSksICJzdG9jayBzdHJpbmcgcnVsZSByZWNvZ25pemVkIikKICAgIGFzc2VydFRydWUoIUZpbmdlcnByaW50TG9naW5Qb2xpY3kuaXNTdG9ja1BvbGljeShzYW1wbGVPdXJQb2xpY3koKSksICJvdXIgcnVsZSBpcyBub3Qgc3RvY2siKQogICAgYXNzZXJ0VHJ1ZShGaW5nZXJwcmludExvZ2luUG9saWN5LmlzT3VyUG9saWN5KHNhbXBsZU91clBvbGljeSgpKSwgIm91ciBydWxlIHJlY29nbml6ZWQiKQogICAgYXNzZXJ0VHJ1ZSgKICAgICAgICBGaW5nZXJwcmludExvZ2luUG9saWN5LmlzT3VyUG9saWN5KFsKICAgICAgICAgICAgImNsYXNzIjogInJ1bGUiLAogICAgICAgICAgICAicnVsZSI6IFtGaW5nZXJwcmludExvZ2luUG9saWN5LmZpbmdlcnByaW50LCBGaW5nZXJwcmludExvZ2luUG9saWN5LmZhbGxiYWNrXSwKICAgICAgICAgICAgImstb2YtbiI6IE5TTnVtYmVyKHZhbHVlOiAxKSwKICAgICAgICBdKSwKICAgICAgICAiTlNOdW1iZXIgay1vZi1uIHJlY29nbml6ZWQiCiAgICApCiAgICBhc3NlcnRUcnVlKAogICAgICAgICFGaW5nZXJwcmludExvZ2luUG9saWN5LmlzT3VyUG9saWN5KFsKICAgICAgICAgICAgImNsYXNzIjogInJ1bGUiLAogICAgICAgICAgICAicnVsZSI6IFsiY29tLnRoaXJkcGFydHkucGx1Z2luIiwgInVzZS1sb2dpbi13aW5kb3ctdWkiXSwKICAgICAgICAgICAgImstb2YtbiI6IDEsCiAgICAgICAgXSksCiAgICAgICAgInRoaXJkLXBhcnR5IGstb2YtbiBydWxlIG5vdCB0cmVhdGVkIGFzIG91cnMiCiAgICApCgogICAgLy8gMi4gRnVsbCByb3VuZHRyaXA6IGVuYWJsZSAtPiBpZGVtcG90ZW50IGVuYWJsZSAtPiBkaXNhYmxlICh2YWxpZCBiYWNrdXApIC0+IHJlLWVuYWJsZS4KICAgIGRvIHsKICAgICAgICBsZXQgZGlyID0gbWFrZVRlbXBEaXIoKQogICAgICAgIGRlZmVyIHsgdHJ5PyBGaWxlTWFuYWdlci5kZWZhdWx0LnJlbW92ZUl0ZW0oYXQ6IGRpcikgfQogICAgICAgIGxldCBiYWNrdXAgPSBkaXIuYXBwZW5kaW5nUGF0aENvbXBvbmVudCgic2NyZWVuc2F2ZXItb3JpZ2luYWwucGxpc3QiKQogICAgICAgIGxldCBzdG9jayA9IHNhbXBsZVN0b2NrUG9saWN5KHRhZzogInJvdW5kdHJpcCIpCiAgICAgICAgbGV0IHN0b3JlID0gTWVtb3J5QXV0aG9yaXphdGlvbkRCU3RvcmUoW0ZpbmdlcnByaW50TG9naW5Qb2xpY3kucmlnaHQ6IHN0b2NrXSkKICAgICAgICBsZXQgcG9saWN5ID0gRmluZ2VycHJpbnRMb2dpblBvbGljeShzdG9yZTogc3RvcmUsIGJhY2t1cFVSTDogYmFja3VwLCBleHBlY3RlZE93bmVyVUlEOiB1aWQpCgogICAgICAgIGxldCBvMSA9IHRyeSEgcG9saWN5LnJ1biguZW5hYmxlKQogICAgICAgIGFzc2VydFRydWUobzEgPT0gLmVuYWJsZWQsICJmaXJzdCBlbmFibGUgc3VjY2VlZHMiKQogICAgICAgIGFzc2VydFRydWUoRmluZ2VycHJpbnRMb2dpblBvbGljeS5pc091clBvbGljeShzdG9yZS5yaWdodHNbRmluZ2VycHJpbnRMb2dpblBvbGljeS5yaWdodF0hKSwgImFjdGl2ZSByaWdodCBpcyBvdXJzIikKICAgICAgICBhc3NlcnRUcnVlKEZpbmdlcnByaW50TG9naW5Qb2xpY3kuaXNTdG9ja1BvbGljeShzdG9yZS5yaWdodHNbRmluZ2VycHJpbnRMb2dpblBvbGljeS5mYWxsYmFja10hKSwgImZhbGxiYWNrIHJpZ2h0IHByZXNlcnZlcyBzdG9jayIpCiAgICAgICAgYXNzZXJ0VHJ1ZShwYXRoRXhpc3RzTHN0YXQoYmFja3VwKSwgImJhY2t1cCBmaWxlIGNyZWF0ZWQiKQogICAgICAgIHZhciBzdCA9IHN0YXQoKQogICAgICAgIGFzc2VydFRydWUobHN0YXQoYmFja3VwLnBhdGgsICZzdCkgPT0gMCAmJiAoc3Quc3RfbW9kZSAmIDBvNzc3KSA9PSAwbzYwMCwgImJhY2t1cCBjcmVhdGVkIG1vZGUgMDYwMCIpCgogICAgICAgIGxldCB3cml0ZXNBZnRlckVuYWJsZSA9IHN0b3JlLndyaXRlQ291bnQKICAgICAgICBsZXQgbzIgPSB0cnkhIHBvbGljeS5ydW4oLmVuYWJsZSkKICAgICAgICBhc3NlcnRUcnVlKG8yID09IC51bmNoYW5nZWQgJiYgc3RvcmUud3JpdGVDb3VudCA9PSB3cml0ZXNBZnRlckVuYWJsZSwgInJlcGVhdCBlbmFibGUgaXMgbm8tb3AiKQoKICAgICAgICBsZXQgbzMgPSB0cnkhIHBvbGljeS5ydW4oLmRpc2FibGUpCiAgICAgICAgYXNzZXJ0VHJ1ZShvMyA9PSAucmVzdG9yZWRGcm9tQmFja3VwLCAiZGlzYWJsZSByZXN0b3JlcyBmcm9tIHZhbGlkIGJhY2t1cCIpCiAgICAgICAgbGV0IHJlc3RvcmVkID0gc3RvcmUucmlnaHRzW0ZpbmdlcnByaW50TG9naW5Qb2xpY3kucmlnaHRdIQogICAgICAgIGFzc2VydFRydWUoRmluZ2VycHJpbnRMb2dpblBvbGljeS5pc1N0b2NrUG9saWN5KHJlc3RvcmVkKSwgInJlc3RvcmVkIHJpZ2h0IGlzIHN0b2NrIikKICAgICAgICBhc3NlcnRUcnVlKHJlc3RvcmVkWyJjb21tZW50Il0gYXM/IFN0cmluZyA9PSAiU3RvY2sgc2NyZWVuc2F2ZXIgKHJvdW5kdHJpcCkiLCAib3JpZ2luYWwgbWV0YWRhdGEgcHJlc2VydmVkIikKICAgICAgICBhc3NlcnRUcnVlKCFwYXRoRXhpc3RzTHN0YXQoYmFja3VwKSwgImJhY2t1cCByZW1vdmVkIGFmdGVyIHJlc3RvcmUiKQoKICAgICAgICBsZXQgbzQgPSB0cnkhIHBvbGljeS5ydW4oLmVuYWJsZSkKICAgICAgICBhc3NlcnRUcnVlKG80ID09IC5lbmFibGVkLCAicmUtZW5hYmxlIHdvcmtzIGNsZWFubHkgYWZ0ZXIgZGlzYWJsZSByZW1vdmVkIGJhY2t1cCIpCiAgICB9CgogICAgLy8gMy4gRGlzYWJsZSB3aXRoIG1pc3NpbmcgYmFja3VwICsgdmFsaWQgcGFzc3dvcmQtZmFsbGJhY2sgcmlnaHQuCiAgICBkbyB7CiAgICAgICAgbGV0IGRpciA9IG1ha2VUZW1wRGlyKCkKICAgICAgICBkZWZlciB7IHRyeT8gRmlsZU1hbmFnZXIuZGVmYXVsdC5yZW1vdmVJdGVtKGF0OiBkaXIpIH0KICAgICAgICBsZXQgYmFja3VwID0gZGlyLmFwcGVuZGluZ1BhdGhDb21wb25lbnQoInNjcmVlbnNhdmVyLW9yaWdpbmFsLnBsaXN0IikKICAgICAgICBsZXQgc3RvcmUgPSBNZW1vcnlBdXRob3JpemF0aW9uREJTdG9yZShbCiAgICAgICAgICAgIEZpbmdlcnByaW50TG9naW5Qb2xpY3kucmlnaHQ6IHNhbXBsZU91clBvbGljeSgpLAogICAgICAgICAgICBGaW5nZXJwcmludExvZ2luUG9saWN5LmZhbGxiYWNrOiBzYW1wbGVTdG9ja1BvbGljeSh0YWc6ICJmcm9tLWZhbGxiYWNrIiksCiAgICAgICAgXSkKICAgICAgICBsZXQgcG9saWN5ID0gRmluZ2VycHJpbnRMb2dpblBvbGljeShzdG9yZTogc3RvcmUsIGJhY2t1cFVSTDogYmFja3VwLCBleHBlY3RlZE93bmVyVUlEOiB1aWQpCiAgICAgICAgdmFyIGxvZ3MgPSBbU3RyaW5nXSgpCiAgICAgICAgbGV0IG91dGNvbWUgPSB0cnkhIHBvbGljeS5ydW4oLmRpc2FibGUpIHsgbG9ncy5hcHBlbmQoJDApIH0KICAgICAgICBhc3NlcnRUcnVlKG91dGNvbWUgPT0gLnJlc3RvcmVkRnJvbUZhbGxiYWNrLCAibWlzc2luZyBiYWNrdXAgZmFsbHMgYmFjayB0byBwYXNzd29yZC1mYWxsYmFjayByaWdodCIpCiAgICAgICAgYXNzZXJ0VHJ1ZShGaW5nZXJwcmludExvZ2luUG9saWN5LmlzU3RvY2tQb2xpY3koc3RvcmUucmlnaHRzW0ZpbmdlcnByaW50TG9naW5Qb2xpY3kucmlnaHRdISksICJyaWdodCByZXN0b3JlZCB0byBzdG9jayIpCiAgICAgICAgYXNzZXJ0VHJ1ZShzdG9yZS5yaWdodHNbRmluZ2VycHJpbnRMb2dpblBvbGljeS5yaWdodF0hWyJjb21tZW50Il0gYXM/IFN0cmluZyA9PSAiU3RvY2sgc2NyZWVuc2F2ZXIgKGZyb20tZmFsbGJhY2spIiwgImZhbGxiYWNrIG1ldGFkYXRhIHByZXNlcnZlZCIpCiAgICAgICAgYXNzZXJ0VHJ1ZSghbG9ncy5pc0VtcHR5LCAiZGlhZ25vc3RpYyBsb2dnZWQgd2hlbiBiYWNrdXAgbWlzc2luZyIpCiAgICB9CgogICAgLy8gNC4gRGlzYWJsZSB3aXRoIEJPVEggYmFja3VwIG1pc3NpbmcgQU5EIHBhc3N3b3JkLWZhbGxiYWNrIG1pc3NpbmcgKG9yIGNvcnJ1cHQpLgogICAgZm9yIGZhbGxiYWNrVmFsdWUgaW4gW25pbCBhcyBbU3RyaW5nOiBBbnldPywgc2FtcGxlT3VyUG9saWN5KCksIFsiY2xhc3MiOiAicnVsZSIsICJydWxlIjogWyJjb20ub3RoZXIucnVsZSJdXV0gewogICAgICAgIGxldCBkaXIgPSBtYWtlVGVtcERpcigpCiAgICAgICAgZGVmZXIgeyB0cnk/IEZpbGVNYW5hZ2VyLmRlZmF1bHQucmVtb3ZlSXRlbShhdDogZGlyKSB9CiAgICAgICAgbGV0IGJhY2t1cCA9IGRpci5hcHBlbmRpbmdQYXRoQ29tcG9uZW50KCJzY3JlZW5zYXZlci1vcmlnaW5hbC5wbGlzdCIpCiAgICAgICAgdmFyIGluaXRpYWw6IFtTdHJpbmc6IFtTdHJpbmc6IEFueV1dID0gW0ZpbmdlcnByaW50TG9naW5Qb2xpY3kucmlnaHQ6IHNhbXBsZU91clBvbGljeSgpXQogICAgICAgIGlmIGxldCBmYiA9IGZhbGxiYWNrVmFsdWUgewogICAgICAgICAgICBpbml0aWFsW0ZpbmdlcnByaW50TG9naW5Qb2xpY3kuZmFsbGJhY2tdID0gZmIKICAgICAgICB9CiAgICAgICAgbGV0IHN0b3JlID0gTWVtb3J5QXV0aG9yaXphdGlvbkRCU3RvcmUoaW5pdGlhbCkKICAgICAgICBsZXQgcG9saWN5ID0gRmluZ2VycHJpbnRMb2dpblBvbGljeShzdG9yZTogc3RvcmUsIGJhY2t1cFVSTDogYmFja3VwLCBleHBlY3RlZE93bmVyVUlEOiB1aWQpCiAgICAgICAgbGV0IG91dGNvbWUgPSB0cnkhIHBvbGljeS5ydW4oLmRpc2FibGUpCiAgICAgICAgYXNzZXJ0VHJ1ZShvdXRjb21lID09IC5yZXN0b3JlZFN0b2NrRGVmYXVsdCwgImZhbGxzIGJhY2sgdG8gZmFjdG9yeSBzdG9jayBydWxlIHdoZW4gYmFja3VwIGFuZCBmYWxsYmFjayB1bmF2YWlsYWJsZS9pbnZhbGlkIikKICAgICAgICBsZXQgcmVzdG9yZWQgPSBzdG9yZS5yaWdodHNbRmluZ2VycHJpbnRMb2dpblBvbGljeS5yaWdodF0hCiAgICAgICAgYXNzZXJ0VHJ1ZShGaW5nZXJwcmludExvZ2luUG9saWN5LmlzU3RvY2tQb2xpY3kocmVzdG9yZWQpLCAicmVzdG9yZWQgcmlnaHQgaXMgc3RvY2sgdXNlLWxvZ2luLXdpbmRvdy11aSIpCiAgICAgICAgYXNzZXJ0VHJ1ZSghRmluZ2VycHJpbnRMb2dpblBvbGljeS5pc091clBvbGljeShyZXN0b3JlZCksICJyZXN0b3JlZCByaWdodCBpcyBubyBsb25nZXIgb3VycyIpCiAgICAgICAgYXNzZXJ0VHJ1ZShGaW5nZXJwcmludExvZ2luUG9saWN5LmtPZk4oaW46IHJlc3RvcmVkKSA9PSBuaWwsICJmYWN0b3J5IHN0b2NrIHJ1bGUgaGFzIG5vIGstb2YtbiIpCiAgICB9CgogICAgLy8gNS4gRGlzYWJsZSB3aXRoIGNvcnJ1cHQgcmVndWxhciBiYWNrdXBzIChlbXB0eSwgZ2FyYmFnZSBYTUwsIGFycmF5IHBsaXN0LCBlbXB0eSBkaWN0LCByZWN1cnNpdmUgb3VyIHJ1bGUsIG92ZXJzaXplZCkuCiAgICBsZXQgY29ycnVwdFBheWxvYWRzOiBbKFN0cmluZywgRGF0YSldID0gWwogICAgICAgICgiZW1wdHkiLCBEYXRhKCkpLAogICAgICAgICgiZ2FyYmFnZSIsIERhdGEoIjw8PG5vdCBhIHBsaXN0Pj4+Ii51dGY4KSksCiAgICAgICAgKCJhcnJheS1wbGlzdCIsIHBsaXN0RGF0YShbInVzZS1sb2dpbi13aW5kb3ctdWkiXSkpLAogICAgICAgICgiZW1wdHktZGljdCIsIHBsaXN0RGF0YShbU3RyaW5nOiBBbnldKCkpKSwKICAgICAgICAoInJlY3Vyc2l2ZS1vdXJzIiwgcGxpc3REYXRhKHNhbXBsZU91clBvbGljeSgpKSksCiAgICAgICAgKCJvdmVyc2l6ZWQiLCBEYXRhKHJlcGVhdGluZzogMHgyMCwgY291bnQ6IDcwMDAwKSksCiAgICBdCiAgICBmb3IgKGxhYmVsLCBwYXlsb2FkKSBpbiBjb3JydXB0UGF5bG9hZHMgewogICAgICAgIGxldCBkaXIgPSBtYWtlVGVtcERpcigpCiAgICAgICAgZGVmZXIgeyB0cnk/IEZpbGVNYW5hZ2VyLmRlZmF1bHQucmVtb3ZlSXRlbShhdDogZGlyKSB9CiAgICAgICAgbGV0IGJhY2t1cCA9IGRpci5hcHBlbmRpbmdQYXRoQ29tcG9uZW50KCJzY3JlZW5zYXZlci1vcmlnaW5hbC5wbGlzdCIpCiAgICAgICAgd3JpdGVSZWd1bGFyRmlsZShiYWNrdXAsIGRhdGE6IHBheWxvYWQsIG1vZGU6IDBvNjAwKQogICAgICAgIGxldCBzdG9yZSA9IE1lbW9yeUF1dGhvcml6YXRpb25EQlN0b3JlKFtGaW5nZXJwcmludExvZ2luUG9saWN5LnJpZ2h0OiBzYW1wbGVPdXJQb2xpY3koKV0pCiAgICAgICAgbGV0IHBvbGljeSA9IEZpbmdlcnByaW50TG9naW5Qb2xpY3koc3RvcmU6IHN0b3JlLCBiYWNrdXBVUkw6IGJhY2t1cCwgZXhwZWN0ZWRPd25lclVJRDogdWlkKQogICAgICAgIGxldCBvdXRjb21lID0gdHJ5ISBwb2xpY3kucnVuKC5kaXNhYmxlKQogICAgICAgIGFzc2VydFRydWUob3V0Y29tZSA9PSAucmVzdG9yZWRTdG9ja0RlZmF1bHQsICJjb3JydXB0IGJhY2t1cCAoXChsYWJlbCkpIHJlc3RvcmVzIHN0b2NrIGRlZmF1bHQiKQogICAgICAgIGFzc2VydFRydWUoRmluZ2VycHJpbnRMb2dpblBvbGljeS5pc1N0b2NrUG9saWN5KHN0b3JlLnJpZ2h0c1tGaW5nZXJwcmludExvZ2luUG9saWN5LnJpZ2h0XSEpLCAiY29ycnVwdCBiYWNrdXAgKFwobGFiZWwpKSBwcm9kdWNlcyBzdG9jayBydWxlIikKICAgICAgICBhc3NlcnRUcnVlKCFwYXRoRXhpc3RzTHN0YXQoYmFja3VwKSwgImNvcnJ1cHQgcmVndWxhciBiYWNrdXAgKFwobGFiZWwpKSBjbGVhbmVkIHVwIGFmdGVyIHJlc3RvcmUiKQogICAgICAgIC8vIFZlcmlmeSBzdWJzZXF1ZW50IG9wdC1pbiAtLWVuYWJsZSBzdWNjZWVkcyBhZnRlciBjbGVhbnVwLgogICAgICAgIGFzc2VydFRydWUoKHRyeSEgcG9saWN5LnJ1biguZW5hYmxlKSkgPT0gLmVuYWJsZWQsICJyZS1lbmFibGUgc3VjY2VlZHMgYWZ0ZXIgY29ycnVwdCAoXChsYWJlbCkpIGNsZWFudXAiKQogICAgfQoKICAgIC8vIDYuIERpc2FibGUgd2l0aCBVTlNBRkUgYmFja3VwcyAoc3ltbGluaywgZGlyZWN0b3J5LCBsb29zZSBwZXJtaXNzaW9ucyAwNjQ0LCBoYXJkIGxpbmssIHdyb25nIG93bmVyKS4KICAgIC8vIE11c3QgTkVWRVIgdHJ1c3QgYmFja3VwIGNvbnRlbnRzLCBtdXN0IHN0aWxsIHJlc3RvcmUgc3RvY2ssIGFuZCBtdXN0IE5PVCB1bmxpbmsgdW5zYWZlIHBhdGhzLgogICAgZG8gewogICAgICAgIGxldCBkaXIgPSBtYWtlVGVtcERpcigpCiAgICAgICAgZGVmZXIgeyB0cnk/IEZpbGVNYW5hZ2VyLmRlZmF1bHQucmVtb3ZlSXRlbShhdDogZGlyKSB9CgogICAgICAgIC8vIDZhLiBTeW1saW5rIHRvIGEgc3Bvb2ZlZCBwbGlzdAogICAgICAgIGxldCB0YXJnZXQgPSBkaXIuYXBwZW5kaW5nUGF0aENvbXBvbmVudCgic3Bvb2YucGxpc3QiKQogICAgICAgIHdyaXRlUmVndWxhckZpbGUodGFyZ2V0LCBkYXRhOiBwbGlzdERhdGEoc2FtcGxlU3RvY2tQb2xpY3kodGFnOiAiU1BPT0ZFRCIpKSwgbW9kZTogMG82MDApCiAgICAgICAgbGV0IGJhY2t1cCA9IGRpci5hcHBlbmRpbmdQYXRoQ29tcG9uZW50KCJzY3JlZW5zYXZlci1vcmlnaW5hbC5wbGlzdCIpCiAgICAgICAgYXNzZXJ0VHJ1ZShzeW1saW5rKHRhcmdldC5wYXRoLCBiYWNrdXAucGF0aCkgPT0gMCwgInN5bWxpbmsgY3JlYXRpb24gZmFpbGVkIikKICAgICAgICBsZXQgc3RvcmUgPSBNZW1vcnlBdXRob3JpemF0aW9uREJTdG9yZShbRmluZ2VycHJpbnRMb2dpblBvbGljeS5yaWdodDogc2FtcGxlT3VyUG9saWN5KCldKQogICAgICAgIGxldCBwb2xpY3kgPSBGaW5nZXJwcmludExvZ2luUG9saWN5KHN0b3JlOiBzdG9yZSwgYmFja3VwVVJMOiBiYWNrdXAsIGV4cGVjdGVkT3duZXJVSUQ6IHVpZCkKICAgICAgICBsZXQgb3V0Y29tZSA9IHRyeSEgcG9saWN5LnJ1biguZGlzYWJsZSkKICAgICAgICBhc3NlcnRUcnVlKG91dGNvbWUgPT0gLnJlc3RvcmVkU3RvY2tEZWZhdWx0LCAic3ltbGluayBiYWNrdXAgaWdub3JlZDsgcmVzdG9yZWQgc3RvY2sgZGVmYXVsdCIpCiAgICAgICAgYXNzZXJ0VHJ1ZShzdG9yZS5yaWdodHNbRmluZ2VycHJpbnRMb2dpblBvbGljeS5yaWdodF0hWyJjb21tZW50Il0gYXM/IFN0cmluZyAhPSAiU3RvY2sgc2NyZWVuc2F2ZXIgKFNQT09GRUQpIiwgInN5bWxpbmsgY29udGVudCBub3QgdHJ1c3RlZCIpCiAgICAgICAgYXNzZXJ0VHJ1ZShwYXRoRXhpc3RzTHN0YXQoYmFja3VwKSwgInVuc2FmZSBzeW1saW5rIG5vdCB1bmxpbmtlZCIpCiAgICB9CiAgICBkbyB7CiAgICAgICAgbGV0IGRpciA9IG1ha2VUZW1wRGlyKCkKICAgICAgICBkZWZlciB7IHRyeT8gRmlsZU1hbmFnZXIuZGVmYXVsdC5yZW1vdmVJdGVtKGF0OiBkaXIpIH0KCiAgICAgICAgLy8gNmIuIExvb3NlIHBlcm1pc3Npb25zICgwNjQ0KQogICAgICAgIGxldCBiYWNrdXAgPSBkaXIuYXBwZW5kaW5nUGF0aENvbXBvbmVudCgic2NyZWVuc2F2ZXItb3JpZ2luYWwucGxpc3QiKQogICAgICAgIHdyaXRlUmVndWxhckZpbGUoYmFja3VwLCBkYXRhOiBwbGlzdERhdGEoc2FtcGxlU3RvY2tQb2xpY3kodGFnOiAiTE9PU0UiKSksIG1vZGU6IDBvNjQ0KQogICAgICAgIGxldCBzdG9yZSA9IE1lbW9yeUF1dGhvcml6YXRpb25EQlN0b3JlKFtGaW5nZXJwcmludExvZ2luUG9saWN5LnJpZ2h0OiBzYW1wbGVPdXJQb2xpY3koKV0pCiAgICAgICAgbGV0IHBvbGljeSA9IEZpbmdlcnByaW50TG9naW5Qb2xpY3koc3RvcmU6IHN0b3JlLCBiYWNrdXBVUkw6IGJhY2t1cCwgZXhwZWN0ZWRPd25lclVJRDogdWlkKQogICAgICAgIGxldCBvdXRjb21lID0gdHJ5ISBwb2xpY3kucnVuKC5kaXNhYmxlKQogICAgICAgIGFzc2VydFRydWUob3V0Y29tZSA9PSAucmVzdG9yZWRTdG9ja0RlZmF1bHQsICIwNjQ0IGJhY2t1cCByZWplY3RlZDsgcmVzdG9yZWQgc3RvY2sgZGVmYXVsdCIpCiAgICAgICAgYXNzZXJ0VHJ1ZShzdG9yZS5yaWdodHNbRmluZ2VycHJpbnRMb2dpblBvbGljeS5yaWdodF0hWyJjb21tZW50Il0gYXM/IFN0cmluZyAhPSAiU3RvY2sgc2NyZWVuc2F2ZXIgKExPT1NFKSIsICIwNjQ0IGNvbnRlbnQgbm90IHRydXN0ZWQiKQogICAgICAgIGFzc2VydFRydWUocGF0aEV4aXN0c0xzdGF0KGJhY2t1cCksICIwNjQ0IGJhY2t1cCBub3Qgc2lsZW50bHkgdW5saW5rZWQiKQogICAgfQogICAgZG8gewogICAgICAgIGxldCBkaXIgPSBtYWtlVGVtcERpcigpCiAgICAgICAgZGVmZXIgeyB0cnk/IEZpbGVNYW5hZ2VyLmRlZmF1bHQucmVtb3ZlSXRlbShhdDogZGlyKSB9CgogICAgICAgIC8vIDZjLiBIYXJkIGxpbmsgKG5saW5rID09IDIpCiAgICAgICAgbGV0IGJhY2t1cCA9IGRpci5hcHBlbmRpbmdQYXRoQ29tcG9uZW50KCJzY3JlZW5zYXZlci1vcmlnaW5hbC5wbGlzdCIpCiAgICAgICAgbGV0IGFsaWFzID0gZGlyLmFwcGVuZGluZ1BhdGhDb21wb25lbnQoImFsaWFzLnBsaXN0IikKICAgICAgICB3cml0ZVJlZ3VsYXJGaWxlKGJhY2t1cCwgZGF0YTogcGxpc3REYXRhKHNhbXBsZVN0b2NrUG9saWN5KHRhZzogIkhBUkRMSU5LIikpLCBtb2RlOiAwbzYwMCkKICAgICAgICBhc3NlcnRUcnVlKGxpbmsoYmFja3VwLnBhdGgsIGFsaWFzLnBhdGgpID09IDAsICJoYXJkbGluayBjcmVhdGlvbiBmYWlsZWQiKQogICAgICAgIGxldCBzdG9yZSA9IE1lbW9yeUF1dGhvcml6YXRpb25EQlN0b3JlKFtGaW5nZXJwcmludExvZ2luUG9saWN5LnJpZ2h0OiBzYW1wbGVPdXJQb2xpY3koKV0pCiAgICAgICAgbGV0IHBvbGljeSA9IEZpbmdlcnByaW50TG9naW5Qb2xpY3koc3RvcmU6IHN0b3JlLCBiYWNrdXBVUkw6IGJhY2t1cCwgZXhwZWN0ZWRPd25lclVJRDogdWlkKQogICAgICAgIGxldCBvdXRjb21lID0gdHJ5ISBwb2xpY3kucnVuKC5kaXNhYmxlKQogICAgICAgIGFzc2VydFRydWUob3V0Y29tZSA9PSAucmVzdG9yZWRTdG9ja0RlZmF1bHQsICJoYXJkLWxpbmtlZCBiYWNrdXAgcmVqZWN0ZWQ7IHJlc3RvcmVkIHN0b2NrIGRlZmF1bHQiKQogICAgICAgIGFzc2VydFRydWUoc3RvcmUucmlnaHRzW0ZpbmdlcnByaW50TG9naW5Qb2xpY3kucmlnaHRdIVsiY29tbWVudCJdIGFzPyBTdHJpbmcgIT0gIlN0b2NrIHNjcmVlbnNhdmVyIChIQVJETElOSykiLCAiaGFyZC1saW5rZWQgY29udGVudCBub3QgdHJ1c3RlZCIpCiAgICAgICAgYXNzZXJ0VHJ1ZShwYXRoRXhpc3RzTHN0YXQoYmFja3VwKSwgImhhcmQtbGlua2VkIGJhY2t1cCBub3QgdW5saW5rZWQiKQogICAgfQogICAgZG8gewogICAgICAgIGxldCBkaXIgPSBtYWtlVGVtcERpcigpCiAgICAgICAgZGVmZXIgeyB0cnk/IEZpbGVNYW5hZ2VyLmRlZmF1bHQucmVtb3ZlSXRlbShhdDogZGlyKSB9CgogICAgICAgIC8vIDZkLiBXcm9uZyBvd25lciBVSUQKICAgICAgICBsZXQgYmFja3VwID0gZGlyLmFwcGVuZGluZ1BhdGhDb21wb25lbnQoInNjcmVlbnNhdmVyLW9yaWdpbmFsLnBsaXN0IikKICAgICAgICB3cml0ZVJlZ3VsYXJGaWxlKGJhY2t1cCwgZGF0YTogcGxpc3REYXRhKHNhbXBsZVN0b2NrUG9saWN5KHRhZzogIldST05HT1dORVIiKSksIG1vZGU6IDBvNjAwKQogICAgICAgIGxldCBzdG9yZSA9IE1lbW9yeUF1dGhvcml6YXRpb25EQlN0b3JlKFtGaW5nZXJwcmludExvZ2luUG9saWN5LnJpZ2h0OiBzYW1wbGVPdXJQb2xpY3koKV0pCiAgICAgICAgbGV0IHBvbGljeSA9IEZpbmdlcnByaW50TG9naW5Qb2xpY3koc3RvcmU6IHN0b3JlLCBiYWNrdXBVUkw6IGJhY2t1cCwgZXhwZWN0ZWRPd25lclVJRDogdWlkICsgMSkKICAgICAgICBsZXQgb3V0Y29tZSA9IHRyeSEgcG9saWN5LnJ1biguZGlzYWJsZSkKICAgICAgICBhc3NlcnRUcnVlKG91dGNvbWUgPT0gLnJlc3RvcmVkU3RvY2tEZWZhdWx0LCAid3Jvbmctb3duZXIgYmFja3VwIHJlamVjdGVkOyByZXN0b3JlZCBzdG9jayBkZWZhdWx0IikKICAgICAgICBhc3NlcnRUcnVlKHN0b3JlLnJpZ2h0c1tGaW5nZXJwcmludExvZ2luUG9saWN5LnJpZ2h0XSFbImNvbW1lbnQiXSBhcz8gU3RyaW5nICE9ICJTdG9jayBzY3JlZW5zYXZlciAoV1JPTkdPV05FUikiLCAid3Jvbmctb3duZXIgY29udGVudCBub3QgdHJ1c3RlZCIpCiAgICAgICAgYXNzZXJ0VHJ1ZShwYXRoRXhpc3RzTHN0YXQoYmFja3VwKSwgIndyb25nLW93bmVyIGJhY2t1cCBub3QgdW5saW5rZWQiKQogICAgfQogICAgZG8gewogICAgICAgIGxldCBkaXIgPSBtYWtlVGVtcERpcigpCiAgICAgICAgZGVmZXIgeyB0cnk/IEZpbGVNYW5hZ2VyLmRlZmF1bHQucmVtb3ZlSXRlbShhdDogZGlyKSB9CgogICAgICAgIC8vIDZlLiBEaXJlY3RvcnkgYXQgYmFja3VwIHBhdGgKICAgICAgICBsZXQgYmFja3VwID0gZGlyLmFwcGVuZGluZ1BhdGhDb21wb25lbnQoInNjcmVlbnNhdmVyLW9yaWdpbmFsLnBsaXN0IikKICAgICAgICB0cnkhIEZpbGVNYW5hZ2VyLmRlZmF1bHQuY3JlYXRlRGlyZWN0b3J5KGF0OiBiYWNrdXAsIHdpdGhJbnRlcm1lZGlhdGVEaXJlY3RvcmllczogdHJ1ZSkKICAgICAgICBsZXQgc3RvcmUgPSBNZW1vcnlBdXRob3JpemF0aW9uREJTdG9yZShbRmluZ2VycHJpbnRMb2dpblBvbGljeS5yaWdodDogc2FtcGxlT3VyUG9saWN5KCldKQogICAgICAgIGxldCBwb2xpY3kgPSBGaW5nZXJwcmludExvZ2luUG9saWN5KHN0b3JlOiBzdG9yZSwgYmFja3VwVVJMOiBiYWNrdXAsIGV4cGVjdGVkT3duZXJVSUQ6IHVpZCkKICAgICAgICBsZXQgb3V0Y29tZSA9IHRyeSEgcG9saWN5LnJ1biguZGlzYWJsZSkKICAgICAgICBhc3NlcnRUcnVlKG91dGNvbWUgPT0gLnJlc3RvcmVkU3RvY2tEZWZhdWx0LCAiZGlyZWN0b3J5IGF0IGJhY2t1cCBwYXRoIGlnbm9yZWQ7IHJlc3RvcmVkIHN0b2NrIGRlZmF1bHQiKQogICAgICAgIGFzc2VydFRydWUocGF0aEV4aXN0c0xzdGF0KGJhY2t1cCksICJkaXJlY3RvcnkgYXQgYmFja3VwIHBhdGggbm90IHJlbW92ZWQiKQogICAgfQoKICAgIC8vIDcuIEN1c3RvbSB0aGlyZC1wYXJ0eSBzY3JlZW5zYXZlciBydWxlcyBNVVNUIE5PVCBiZSBjbG9iYmVyZWQgb24gLS1kaXNhYmxlIE9SIC0tZW5hYmxlLgogICAgbGV0IGN1c3RvbVBvbGljaWVzOiBbKFN0cmluZywgW1N0cmluZzogQW55XSldID0gWwogICAgICAgICgidGhpcmRwYXJ0eS1rLW9mLW4iLCBbImNsYXNzIjogInJ1bGUiLCAicnVsZSI6IFsiY29tLnRoaXJkcGFydHkuYXV0aCIsICJ1c2UtbG9naW4td2luZG93LXVpIl0sICJrLW9mLW4iOiAxXSksCiAgICAgICAgKCJzZWN1cml0eWFnZW50LWV4cGxpY2l0IiwgWyJjbGFzcyI6ICJydWxlIiwgInJ1bGUiOiBbImF1dGhlbnRpY2F0ZS1zZXNzaW9uLW93bmVyLW9yLWFkbWluIl1dKSwKICAgICAgICAoImN1c3RvbS1tZWNoYW5pc21zIiwgWyJjbGFzcyI6ICJldmFsdWF0ZS1tZWNoYW5pc21zIiwgIm1lY2hhbmlzbXMiOiBbIlRoaXJkUGFydHk6dW5sb2NrIl1dKSwKICAgIF0KICAgIGZvciAobGFiZWwsIGN1c3RvbSkgaW4gY3VzdG9tUG9saWNpZXMgewogICAgICAgIGxldCBkaXIgPSBtYWtlVGVtcERpcigpCiAgICAgICAgZGVmZXIgeyB0cnk/IEZpbGVNYW5hZ2VyLmRlZmF1bHQucmVtb3ZlSXRlbShhdDogZGlyKSB9CiAgICAgICAgbGV0IGJhY2t1cCA9IGRpci5hcHBlbmRpbmdQYXRoQ29tcG9uZW50KCJzY3JlZW5zYXZlci1vcmlnaW5hbC5wbGlzdCIpCiAgICAgICAgd3JpdGVSZWd1bGFyRmlsZShiYWNrdXAsIGRhdGE6IHBsaXN0RGF0YShzYW1wbGVTdG9ja1BvbGljeSgpKSwgbW9kZTogMG82MDApCiAgICAgICAgbGV0IHN0b3JlID0gTWVtb3J5QXV0aG9yaXphdGlvbkRCU3RvcmUoW0ZpbmdlcnByaW50TG9naW5Qb2xpY3kucmlnaHQ6IGN1c3RvbV0pCiAgICAgICAgbGV0IHBvbGljeSA9IEZpbmdlcnByaW50TG9naW5Qb2xpY3koc3RvcmU6IHN0b3JlLCBiYWNrdXBVUkw6IGJhY2t1cCwgZXhwZWN0ZWRPd25lclVJRDogdWlkKQoKICAgICAgICBsZXQgZGlzYWJsZU91dGNvbWUgPSB0cnkhIHBvbGljeS5ydW4oLmRpc2FibGUpCiAgICAgICAgYXNzZXJ0VHJ1ZShkaXNhYmxlT3V0Y29tZSA9PSAudW5jaGFuZ2VkLCAiY3VzdG9tIHBvbGljeSAoXChsYWJlbCkpIHVudG91Y2hlZCBvbiAtLWRpc2FibGUiKQogICAgICAgIGFzc2VydFRydWUoc3RvcmUud3JpdGVDb3VudCA9PSAwLCAiY3VzdG9tIHBvbGljeSAoXChsYWJlbCkpIGNhdXNlcyB6ZXJvIHdyaXRlcyBvbiAtLWRpc2FibGUiKQogICAgICAgIGFzc2VydFRydWUocGF0aEV4aXN0c0xzdGF0KGJhY2t1cCksICJjdXN0b20gcG9saWN5IChcKGxhYmVsKSkgbGVhdmVzIGV4aXN0aW5nIGJhY2t1cCB1bnRvdWNoZWQiKQoKICAgICAgICB2YXIgZW5hYmxlVGhyZXcgPSBmYWxzZQogICAgICAgIGRvIHsKICAgICAgICAgICAgXyA9IHRyeSBwb2xpY3kucnVuKC5lbmFibGUpCiAgICAgICAgfSBjYXRjaCB7CiAgICAgICAgICAgIGVuYWJsZVRocmV3ID0gdHJ1ZQogICAgICAgIH0KICAgICAgICBhc3NlcnRUcnVlKGVuYWJsZVRocmV3LCAiY3VzdG9tIHBvbGljeSAoXChsYWJlbCkpIHJlamVjdGVkIG9uIC0tZW5hYmxlIikKICAgICAgICBhc3NlcnRUcnVlKHN0b3JlLndyaXRlQ291bnQgPT0gMCwgImN1c3RvbSBwb2xpY3kgKFwobGFiZWwpKSBjYXVzZXMgemVybyB3cml0ZXMgb24gLS1lbmFibGUiKQogICAgfQoKICAgIC8vIDguIEFscmVhZHktc3RvY2sgY2xlYW5zIHVwIHN0YWxlIHNhZmUgYmFja3VwIGZyb20gcHJlLTFhMDg0ZDAgLS1kaXNhYmxlOyBkYW5nbGluZyBzeW1saW5rIHJlamVjdGVkIG9uIC0tZW5hYmxlLgogICAgZG8gewogICAgICAgIGxldCBkaXIgPSBtYWtlVGVtcERpcigpCiAgICAgICAgZGVmZXIgeyB0cnk/IEZpbGVNYW5hZ2VyLmRlZmF1bHQucmVtb3ZlSXRlbShhdDogZGlyKSB9CiAgICAgICAgbGV0IGJhY2t1cCA9IGRpci5hcHBlbmRpbmdQYXRoQ29tcG9uZW50KCJzY3JlZW5zYXZlci1vcmlnaW5hbC5wbGlzdCIpCiAgICAgICAgd3JpdGVSZWd1bGFyRmlsZShiYWNrdXAsIGRhdGE6IHBsaXN0RGF0YShzYW1wbGVTdG9ja1BvbGljeSgpKSwgbW9kZTogMG82MDApCiAgICAgICAgbGV0IHN0b3JlID0gTWVtb3J5QXV0aG9yaXphdGlvbkRCU3RvcmUoW0ZpbmdlcnByaW50TG9naW5Qb2xpY3kucmlnaHQ6IHNhbXBsZVN0b2NrUG9saWN5KCldKQogICAgICAgIGxldCBwb2xpY3kgPSBGaW5nZXJwcmludExvZ2luUG9saWN5KHN0b3JlOiBzdG9yZSwgYmFja3VwVVJMOiBiYWNrdXAsIGV4cGVjdGVkT3duZXJVSUQ6IHVpZCkKCiAgICAgICAgbGV0IG91dGNvbWUgPSB0cnkhIHBvbGljeS5ydW4oLmRpc2FibGUpCiAgICAgICAgYXNzZXJ0VHJ1ZShvdXRjb21lID09IC51bmNoYW5nZWQgJiYgc3RvcmUud3JpdGVDb3VudCA9PSAwLCAiYWxyZWFkeS1zdG9jayAtLWRpc2FibGUgZG9lcyBub3Qgd3JpdGUgYXV0aGRiIikKICAgICAgICBhc3NlcnRUcnVlKCFwYXRoRXhpc3RzTHN0YXQoYmFja3VwKSwgImFscmVhZHktc3RvY2sgLS1kaXNhYmxlIGNsZWFucyB1cCBzdGFsZSByZWd1bGFyIGJhY2t1cCIpCgogICAgICAgIC8vIERhbmdsaW5nIHN5bWxpbmsgYXQgYmFja3VwIHBhdGggbXVzdCBibG9jayAtLWVuYWJsZSB2aWEgbHN0YXQuCiAgICAgICAgYXNzZXJ0VHJ1ZShzeW1saW5rKCIvbm9uZXhpc3RlbnQvdGFyZ2V0IiwgYmFja3VwLnBhdGgpID09IDAsICJkYW5nbGluZyBzeW1saW5rIGNyZWF0aW9uIGZhaWxlZCIpCiAgICAgICAgdmFyIHRocmV3ID0gZmFsc2UKICAgICAgICBkbyB7CiAgICAgICAgICAgIF8gPSB0cnkgcG9saWN5LnJ1biguZW5hYmxlKQogICAgICAgIH0gY2F0Y2ggewogICAgICAgICAgICB0aHJldyA9IHRydWUKICAgICAgICB9CiAgICAgICAgYXNzZXJ0VHJ1ZSh0aHJldyAmJiBzdG9yZS53cml0ZUNvdW50ID09IDAsICJkYW5nbGluZyBzeW1saW5rIGF0IGJhY2t1cCBwYXRoIGJsb2NrcyAtLWVuYWJsZSIpCiAgICB9CgogICAgLy8gOS4gLS1lbmFibGUgcm9sbHMgYmFjayBuZXdseSBjcmVhdGVkIGJhY2t1cCBpZiBhdXRob3JpemF0aW9uZGIgd3JpdGUgZmFpbHMuCiAgICBkbyB7CiAgICAgICAgbGV0IGRpciA9IG1ha2VUZW1wRGlyKCkKICAgICAgICBkZWZlciB7IHRyeT8gRmlsZU1hbmFnZXIuZGVmYXVsdC5yZW1vdmVJdGVtKGF0OiBkaXIpIH0KICAgICAgICBsZXQgYmFja3VwID0gZGlyLmFwcGVuZGluZ1BhdGhDb21wb25lbnQoInNjcmVlbnNhdmVyLW9yaWdpbmFsLnBsaXN0IikKICAgICAgICBsZXQgc3RvcmUgPSBNZW1vcnlBdXRob3JpemF0aW9uREJTdG9yZShbRmluZ2VycHJpbnRMb2dpblBvbGljeS5yaWdodDogc2FtcGxlU3RvY2tQb2xpY3koKV0pCiAgICAgICAgc3RvcmUuZmFpbFdyaXRlUmlnaHQgPSBGaW5nZXJwcmludExvZ2luUG9saWN5LnJpZ2h0CiAgICAgICAgbGV0IHBvbGljeSA9IEZpbmdlcnByaW50TG9naW5Qb2xpY3koc3RvcmU6IHN0b3JlLCBiYWNrdXBVUkw6IGJhY2t1cCwgZXhwZWN0ZWRPd25lclVJRDogdWlkKQoKICAgICAgICB2YXIgdGhyZXcgPSBmYWxzZQogICAgICAgIGRvIHsKICAgICAgICAgICAgXyA9IHRyeSBwb2xpY3kucnVuKC5lbmFibGUpCiAgICAgICAgfSBjYXRjaCB7CiAgICAgICAgICAgIHRocmV3ID0gdHJ1ZQogICAgICAgIH0KICAgICAgICBhc3NlcnRUcnVlKHRocmV3LCAid3JpdGUgZmFpbHVyZSBwcm9wYWdhdGVzIGZyb20gLS1lbmFibGUiKQogICAgICAgIGFzc2VydFRydWUoIXBhdGhFeGlzdHNMc3RhdChiYWNrdXApLCAiZnJlc2ggYmFja3VwIHJvbGxlZCBiYWNrIG9uIC0tZW5hYmxlIHdyaXRlIGZhaWx1cmUiKQogICAgfQoKICAgIC8vIDEwLiBCYWNrdXAgc3RvcmluZyBzY2FsYXIgc3RyaW5nICJ1c2UtbG9naW4td2luZG93LXVpIiBub3JtYWxpemVzIHRvIFsidXNlLWxvZ2luLXdpbmRvdy11aSJdIG9uIHJlc3RvcmUuCiAgICBkbyB7CiAgICAgICAgbGV0IGRpciA9IG1ha2VUZW1wRGlyKCkKICAgICAgICBkZWZlciB7IHRyeT8gRmlsZU1hbmFnZXIuZGVmYXVsdC5yZW1vdmVJdGVtKGF0OiBkaXIpIH0KICAgICAgICBsZXQgYmFja3VwID0gZGlyLmFwcGVuZGluZ1BhdGhDb21wb25lbnQoInNjcmVlbnNhdmVyLW9yaWdpbmFsLnBsaXN0IikKICAgICAgICB3cml0ZVJlZ3VsYXJGaWxlKGJhY2t1cCwgZGF0YTogcGxpc3REYXRhKFsiY2xhc3MiOiAicnVsZSIsICJydWxlIjogInVzZS1sb2dpbi13aW5kb3ctdWkiLCAidmVyc2lvbiI6IDFdKSwgbW9kZTogMG82MDApCiAgICAgICAgbGV0IHN0b3JlID0gTWVtb3J5QXV0aG9yaXphdGlvbkRCU3RvcmUoW0ZpbmdlcnByaW50TG9naW5Qb2xpY3kucmlnaHQ6IHNhbXBsZU91clBvbGljeSgpXSkKICAgICAgICBsZXQgcG9saWN5ID0gRmluZ2VycHJpbnRMb2dpblBvbGljeShzdG9yZTogc3RvcmUsIGJhY2t1cFVSTDogYmFja3VwLCBleHBlY3RlZE93bmVyVUlEOiB1aWQpCiAgICAgICAgbGV0IG91dGNvbWUgPSB0cnkhIHBvbGljeS5ydW4oLmRpc2FibGUpCiAgICAgICAgYXNzZXJ0VHJ1ZShvdXRjb21lID09IC5yZXN0b3JlZEZyb21CYWNrdXAsICJzdHJpbmctcnVsZSBzdG9jayBiYWNrdXAgcmVzdG9yZWQiKQogICAgICAgIGFzc2VydFRydWUoc3RvcmUucmlnaHRzW0ZpbmdlcnByaW50TG9naW5Qb2xpY3kucmlnaHRdIVsicnVsZSJdIGFzPyBbU3RyaW5nXSA9PSBbInVzZS1sb2dpbi13aW5kb3ctdWkiXSwgInJlc3RvcmVkIHJ1bGUgbm9ybWFsaXplZCB0byBhcnJheSIpCiAgICB9CgogICAgcHJpbnQoIlBBU1MgbG9naW4gcG9saWN5OiBzdG9jayBkZWZhdWx0LCB2YWxpZC9taXNzaW5nL2NvcnJ1cHQvdW5zYWZlIGJhY2t1cCByZWNvdmVyeSwgY3VzdG9tIHJ1bGUgcHJlc2VydmF0aW9uLCBhdG9taWMgcm9sbGJhY2siKQp9Cg==
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+import Foundation
+import Darwin
+
+final class MemoryAuthorizationDBStore: AuthorizationDBStore {
+    var rights: [String: [String: Any]]
+    var writeCount = 0
+    var failWriteRight: String? = nil
+
+    init(_ initial: [String: [String: Any]]) {
+        self.rights = initial
+    }
+
+    func read(right: String) throws -> [String: Any] {
+        guard let value = rights[right] else {
+            throw LoginPolicyError.message("Missing right: \(right)")
+        }
+        return value
+    }
+
+    func write(right: String, value: [String: Any]) throws {
+        if failWriteRight == right {
+            throw LoginPolicyError.message("Injected write failure for \(right)")
+        }
+        writeCount += 1
+        rights[right] = value
+    }
+}
+
+private func assertTrue(_ cond: Bool, _ msg: String) {
+    if !cond {
+        FileHandle.standardError.write(Data(("FAIL: \(msg)\n").utf8))
+        exit(1)
+    }
+}
+
+private func makeTempDir() -> URL {
+    let base = FileManager.default.temporaryDirectory
+        .appendingPathComponent("fp-login-policy-test-\(UUID().uuidString)", isDirectory: true)
+    do {
+        try FileManager.default.createDirectory(at: base, withIntermediateDirectories: true)
+        return base
+    } catch {
+        assertTrue(false, "Failed creating temp dir: \(error)")
+        exit(1)
+    }
+}
+
+private func writeRegularFile(_ url: URL, data: Data, mode: mode_t = 0o600) {
+    let fd = open(url.path, O_CREAT | O_TRUNC | O_WRONLY | O_NOFOLLOW | O_CLOEXEC, mode)
+    assertTrue(fd >= 0, "open failed for \(url.path)")
+    data.withUnsafeBytes { raw in
+        if let base = raw.baseAddress, data.count > 0 {
+            let n = Darwin.write(fd, base, data.count)
+            assertTrue(n == data.count, "write failed for \(url.path)")
+        }
+    }
+    assertTrue(fchmod(fd, mode) == 0, "fchmod failed for \(url.path)")
+    close(fd)
+}
+
+private func plistData(_ obj: Any) -> Data {
+    do {
+        return try PropertyListSerialization.data(fromPropertyList: obj, format: .xml, options: 0)
+    } catch {
+        assertTrue(false, "plist serialization failed: \(error)")
+        exit(1)
+    }
+}
+
+private func pathExistsLstat(_ url: URL) -> Bool {
+    var st = stat()
+    return lstat(url.path, &st) == 0
+}
+
+private func sampleStockPolicy(tag: String = "original-stock") -> [String: Any] {
+    [
+        "class": "rule",
+        "comment": "Stock screensaver (\(tag))",
+        "created": 700000000.0,
+        "modified": 700000100.0,
+        "rule": ["use-login-window-ui"],
+        "version": 1,
+    ]
+}
+
+private func sampleOurPolicy() -> [String: Any] {
+    [
+        "class": "rule",
+        "rule": [FingerprintLoginPolicy.fingerprint, FingerprintLoginPolicy.fallback],
+        "k-of-n": 1,
+        "shared": false,
+        "comment": "Sheng fingerprint or preserved original password policy",
+    ]
+}
+
+func runFingerprintLoginPolicyHostTests() {
+    let uid = geteuid()
+    assertTrue(uid != 0, "Host test must not run as root")
+
+    // 1. Predicate checks (including String vs [String] rule and NSNumber k-of-n).
+    assertTrue(FingerprintLoginPolicy.isStockPolicy(sampleStockPolicy()), "stock array rule recognized")
+    assertTrue(FingerprintLoginPolicy.isStockPolicy(["class": "rule", "rule": "use-login-window-ui"]), "stock string rule recognized")
+    assertTrue(!FingerprintLoginPolicy.isStockPolicy(sampleOurPolicy()), "our rule is not stock")
+    assertTrue(FingerprintLoginPolicy.isOurPolicy(sampleOurPolicy()), "our rule recognized")
+    assertTrue(
+        FingerprintLoginPolicy.isOurPolicy([
+            "class": "rule",
+            "rule": [FingerprintLoginPolicy.fingerprint, FingerprintLoginPolicy.fallback],
+            "k-of-n": NSNumber(value: 1),
+        ]),
+        "NSNumber k-of-n recognized"
+    )
+    assertTrue(
+        !FingerprintLoginPolicy.isOurPolicy([
+            "class": "rule",
+            "rule": ["com.thirdparty.plugin", "use-login-window-ui"],
+            "k-of-n": 1,
+        ]),
+        "third-party k-of-n rule not treated as ours"
+    )
+
+    // 2. Full roundtrip: enable -> idempotent enable -> disable (valid backup) -> re-enable.
+    do {
+        let dir = makeTempDir()
+        defer { try? FileManager.default.removeItem(at: dir) }
+        let backup = dir.appendingPathComponent("screensaver-original.plist")
+        let stock = sampleStockPolicy(tag: "roundtrip")
+        let store = MemoryAuthorizationDBStore([FingerprintLoginPolicy.right: stock])
+        let policy = FingerprintLoginPolicy(store: store, backupURL: backup, expectedOwnerUID: uid)
+
+        let o1 = try! policy.run(.enable)
+        assertTrue(o1 == .enabled, "first enable succeeds")
+        assertTrue(FingerprintLoginPolicy.isOurPolicy(store.rights[FingerprintLoginPolicy.right]!), "active right is ours")
+        assertTrue(FingerprintLoginPolicy.isStockPolicy(store.rights[FingerprintLoginPolicy.fallback]!), "fallback right preserves stock")
+        assertTrue(pathExistsLstat(backup), "backup file created")
+        var st = stat()
+        assertTrue(lstat(backup.path, &st) == 0 && (st.st_mode & 0o777) == 0o600, "backup created mode 0600")
+
+        let writesAfterEnable = store.writeCount
+        let o2 = try! policy.run(.enable)
+        assertTrue(o2 == .unchanged && store.writeCount == writesAfterEnable, "repeat enable is no-op")
+
+        let o3 = try! policy.run(.disable)
+        assertTrue(o3 == .restoredFromBackup, "disable restores from valid backup")
+        let restored = store.rights[FingerprintLoginPolicy.right]!
+        assertTrue(FingerprintLoginPolicy.isStockPolicy(restored), "restored right is stock")
+        assertTrue(restored["comment"] as? String == "Stock screensaver (roundtrip)", "original metadata preserved")
+        assertTrue(!pathExistsLstat(backup), "backup removed after restore")
+
+        let o4 = try! policy.run(.enable)
+        assertTrue(o4 == .enabled, "re-enable works cleanly after disable removed backup")
+    }
+
+    // 3. Disable with missing backup + valid password-fallback right.
+    do {
+        let dir = makeTempDir()
+        defer { try? FileManager.default.removeItem(at: dir) }
+        let backup = dir.appendingPathComponent("screensaver-original.plist")
+        let store = MemoryAuthorizationDBStore([
+            FingerprintLoginPolicy.right: sampleOurPolicy(),
+            FingerprintLoginPolicy.fallback: sampleStockPolicy(tag: "from-fallback"),
+        ])
+        let policy = FingerprintLoginPolicy(store: store, backupURL: backup, expectedOwnerUID: uid)
+        var logs = [String]()
+        let outcome = try! policy.run(.disable) { logs.append($0) }
+        assertTrue(outcome == .restoredFromFallback, "missing backup falls back to password-fallback right")
+        assertTrue(FingerprintLoginPolicy.isStockPolicy(store.rights[FingerprintLoginPolicy.right]!), "right restored to stock")
+        assertTrue(store.rights[FingerprintLoginPolicy.right]!["comment"] as? String == "Stock screensaver (from-fallback)", "fallback metadata preserved")
+        assertTrue(!logs.isEmpty, "diagnostic logged when backup missing")
+    }
+
+    // 4. Disable with BOTH backup missing AND password-fallback missing (or corrupt).
+    for fallbackValue in [nil as [String: Any]?, sampleOurPolicy(), ["class": "rule", "rule": ["com.other.rule"]]] {
+        let dir = makeTempDir()
+        defer { try? FileManager.default.removeItem(at: dir) }
+        let backup = dir.appendingPathComponent("screensaver-original.plist")
+        var initial: [String: [String: Any]] = [FingerprintLoginPolicy.right: sampleOurPolicy()]
+        if let fb = fallbackValue {
+            initial[FingerprintLoginPolicy.fallback] = fb
+        }
+        let store = MemoryAuthorizationDBStore(initial)
+        let policy = FingerprintLoginPolicy(store: store, backupURL: backup, expectedOwnerUID: uid)
+        let outcome = try! policy.run(.disable)
+        assertTrue(outcome == .restoredStockDefault, "falls back to factory stock rule when backup and fallback unavailable/invalid")
+        let restored = store.rights[FingerprintLoginPolicy.right]!
+        assertTrue(FingerprintLoginPolicy.isStockPolicy(restored), "restored right is stock use-login-window-ui")
+        assertTrue(!FingerprintLoginPolicy.isOurPolicy(restored), "restored right is no longer ours")
+        assertTrue(FingerprintLoginPolicy.kOfN(in: restored) == nil, "factory stock rule has no k-of-n")
+    }
+
+    // 5. Disable with corrupt regular backups (empty, garbage XML, array plist, empty dict, recursive our rule, oversized).
+    let corruptPayloads: [(String, Data)] = [
+        ("empty", Data()),
+        ("garbage", Data("<<<not a plist>>>".utf8)),
+        ("array-plist", plistData(["use-login-window-ui"])),
+        ("empty-dict", plistData([String: Any]())),
+        ("recursive-ours", plistData(sampleOurPolicy())),
+        ("oversized", Data(repeating: 0x20, count: 70000)),
+    ]
+    for (label, payload) in corruptPayloads {
+        let dir = makeTempDir()
+        defer { try? FileManager.default.removeItem(at: dir) }
+        let backup = dir.appendingPathComponent("screensaver-original.plist")
+        writeRegularFile(backup, data: payload, mode: 0o600)
+        let store = MemoryAuthorizationDBStore([FingerprintLoginPolicy.right: sampleOurPolicy()])
+        let policy = FingerprintLoginPolicy(store: store, backupURL: backup, expectedOwnerUID: uid)
+        let outcome = try! policy.run(.disable)
+        assertTrue(outcome == .restoredStockDefault, "corrupt backup (\(label)) restores stock default")
+        assertTrue(FingerprintLoginPolicy.isStockPolicy(store.rights[FingerprintLoginPolicy.right]!), "corrupt backup (\(label)) produces stock rule")
+        assertTrue(!pathExistsLstat(backup), "corrupt regular backup (\(label)) cleaned up after restore")
+        // Verify subsequent opt-in --enable succeeds after cleanup.
+        assertTrue((try! policy.run(.enable)) == .enabled, "re-enable succeeds after corrupt (\(label)) cleanup")
+    }
+
+    // 6. Disable with UNSAFE backups (symlink, directory, loose permissions 0644, hard link, wrong owner).
+    // Must NEVER trust backup contents, must still restore stock, and must NOT unlink unsafe paths.
+    do {
+        let dir = makeTempDir()
+        defer { try? FileManager.default.removeItem(at: dir) }
+
+        // 6a. Symlink to a spoofed plist
+        let target = dir.appendingPathComponent("spoof.plist")
+        writeRegularFile(target, data: plistData(sampleStockPolicy(tag: "SPOOFED")), mode: 0o600)
+        let backup = dir.appendingPathComponent("screensaver-original.plist")
+        assertTrue(symlink(target.path, backup.path) == 0, "symlink creation failed")
+        let store = MemoryAuthorizationDBStore([FingerprintLoginPolicy.right: sampleOurPolicy()])
+        let policy = FingerprintLoginPolicy(store: store, backupURL: backup, expectedOwnerUID: uid)
+        let outcome = try! policy.run(.disable)
+        assertTrue(outcome == .restoredStockDefault, "symlink backup ignored; restored stock default")
+        assertTrue(store.rights[FingerprintLoginPolicy.right]!["comment"] as? String != "Stock screensaver (SPOOFED)", "symlink content not trusted")
+        assertTrue(pathExistsLstat(backup), "unsafe symlink not unlinked")
+    }
+    do {
+        let dir = makeTempDir()
+        defer { try? FileManager.default.removeItem(at: dir) }
+
+        // 6b. Loose permissions (0644)
+        let backup = dir.appendingPathComponent("screensaver-original.plist")
+        writeRegularFile(backup, data: plistData(sampleStockPolicy(tag: "LOOSE")), mode: 0o644)
+        let store = MemoryAuthorizationDBStore([FingerprintLoginPolicy.right: sampleOurPolicy()])
+        let policy = FingerprintLoginPolicy(store: store, backupURL: backup, expectedOwnerUID: uid)
+        let outcome = try! policy.run(.disable)
+        assertTrue(outcome == .restoredStockDefault, "0644 backup rejected; restored stock default")
+        assertTrue(store.rights[FingerprintLoginPolicy.right]!["comment"] as? String != "Stock screensaver (LOOSE)", "0644 content not trusted")
+        assertTrue(pathExistsLstat(backup), "0644 backup not silently unlinked")
+    }
+    do {
+        let dir = makeTempDir()
+        defer { try? FileManager.default.removeItem(at: dir) }
+
+        // 6c. Hard link (nlink == 2)
+        let backup = dir.appendingPathComponent("screensaver-original.plist")
+        let alias = dir.appendingPathComponent("alias.plist")
+        writeRegularFile(backup, data: plistData(sampleStockPolicy(tag: "HARDLINK")), mode: 0o600)
+        assertTrue(link(backup.path, alias.path) == 0, "hardlink creation failed")
+        let store = MemoryAuthorizationDBStore([FingerprintLoginPolicy.right: sampleOurPolicy()])
+        let policy = FingerprintLoginPolicy(store: store, backupURL: backup, expectedOwnerUID: uid)
+        let outcome = try! policy.run(.disable)
+        assertTrue(outcome == .restoredStockDefault, "hard-linked backup rejected; restored stock default")
+        assertTrue(store.rights[FingerprintLoginPolicy.right]!["comment"] as? String != "Stock screensaver (HARDLINK)", "hard-linked content not trusted")
+        assertTrue(pathExistsLstat(backup), "hard-linked backup not unlinked")
+    }
+    do {
+        let dir = makeTempDir()
+        defer { try? FileManager.default.removeItem(at: dir) }
+
+        // 6d. Wrong owner UID
+        let backup = dir.appendingPathComponent("screensaver-original.plist")
+        writeRegularFile(backup, data: plistData(sampleStockPolicy(tag: "WRONGOWNER")), mode: 0o600)
+        let store = MemoryAuthorizationDBStore([FingerprintLoginPolicy.right: sampleOurPolicy()])
+        let policy = FingerprintLoginPolicy(store: store, backupURL: backup, expectedOwnerUID: uid + 1)
+        let outcome = try! policy.run(.disable)
+        assertTrue(outcome == .restoredStockDefault, "wrong-owner backup rejected; restored stock default")
+        assertTrue(store.rights[FingerprintLoginPolicy.right]!["comment"] as? String != "Stock screensaver (WRONGOWNER)", "wrong-owner content not trusted")
+        assertTrue(pathExistsLstat(backup), "wrong-owner backup not unlinked")
+    }
+    do {
+        let dir = makeTempDir()
+        defer { try? FileManager.default.removeItem(at: dir) }
+
+        // 6e. Directory at backup path
+        let backup = dir.appendingPathComponent("screensaver-original.plist")
+        try! FileManager.default.createDirectory(at: backup, withIntermediateDirectories: true)
+        let store = MemoryAuthorizationDBStore([FingerprintLoginPolicy.right: sampleOurPolicy()])
+        let policy = FingerprintLoginPolicy(store: store, backupURL: backup, expectedOwnerUID: uid)
+        let outcome = try! policy.run(.disable)
+        assertTrue(outcome == .restoredStockDefault, "directory at backup path ignored; restored stock default")
+        assertTrue(pathExistsLstat(backup), "directory at backup path not removed")
+    }
+
+    // 7. Custom third-party screensaver rules MUST NOT be clobbered on --disable OR --enable.
+    let customPolicies: [(String, [String: Any])] = [
+        ("thirdparty-k-of-n", ["class": "rule", "rule": ["com.thirdparty.auth", "use-login-window-ui"], "k-of-n": 1]),
+        ("securityagent-explicit", ["class": "rule", "rule": ["authenticate-session-owner-or-admin"]]),
+        ("custom-mechanisms", ["class": "evaluate-mechanisms", "mechanisms": ["ThirdParty:unlock"]]),
+    ]
+    for (label, custom) in customPolicies {
+        let dir = makeTempDir()
+        defer { try? FileManager.default.removeItem(at: dir) }
+        let backup = dir.appendingPathComponent("screensaver-original.plist")
+        writeRegularFile(backup, data: plistData(sampleStockPolicy()), mode: 0o600)
+        let store = MemoryAuthorizationDBStore([FingerprintLoginPolicy.right: custom])
+        let policy = FingerprintLoginPolicy(store: store, backupURL: backup, expectedOwnerUID: uid)
+
+        let disableOutcome = try! policy.run(.disable)
+        assertTrue(disableOutcome == .unchanged, "custom policy (\(label)) untouched on --disable")
+        assertTrue(store.writeCount == 0, "custom policy (\(label)) causes zero writes on --disable")
+        assertTrue(pathExistsLstat(backup), "custom policy (\(label)) leaves existing backup untouched")
+
+        var enableThrew = false
+        do {
+            _ = try policy.run(.enable)
+        } catch {
+            enableThrew = true
+        }
+        assertTrue(enableThrew, "custom policy (\(label)) rejected on --enable")
+        assertTrue(store.writeCount == 0, "custom policy (\(label)) causes zero writes on --enable")
+    }
+
+    // 8. Already-stock cleans up stale safe backup from pre-1a084d0 --disable; dangling symlink rejected on --enable.
+    do {
+        let dir = makeTempDir()
+        defer { try? FileManager.default.removeItem(at: dir) }
+        let backup = dir.appendingPathComponent("screensaver-original.plist")
+        writeRegularFile(backup, data: plistData(sampleStockPolicy()), mode: 0o600)
+        let store = MemoryAuthorizationDBStore([FingerprintLoginPolicy.right: sampleStockPolicy()])
+        let policy = FingerprintLoginPolicy(store: store, backupURL: backup, expectedOwnerUID: uid)
+
+        let outcome = try! policy.run(.disable)
+        assertTrue(outcome == .unchanged && store.writeCount == 0, "already-stock --disable does not write authdb")
+        assertTrue(!pathExistsLstat(backup), "already-stock --disable cleans up stale regular backup")
+
+        // Dangling symlink at backup path must block --enable via lstat.
+        assertTrue(symlink("/nonexistent/target", backup.path) == 0, "dangling symlink creation failed")
+        var threw = false
+        do {
+            _ = try policy.run(.enable)
+        } catch {
+            threw = true
+        }
+        assertTrue(threw && store.writeCount == 0, "dangling symlink at backup path blocks --enable")
+    }
+
+    // 9. --enable rolls back newly created backup if authorizationdb write fails.
+    do {
+        let dir = makeTempDir()
+        defer { try? FileManager.default.removeItem(at: dir) }
+        let backup = dir.appendingPathComponent("screensaver-original.plist")
+        let store = MemoryAuthorizationDBStore([FingerprintLoginPolicy.right: sampleStockPolicy()])
+        store.failWriteRight = FingerprintLoginPolicy.right
+        let policy = FingerprintLoginPolicy(store: store, backupURL: backup, expectedOwnerUID: uid)
+
+        var threw = false
+        do {
+            _ = try policy.run(.enable)
+        } catch {
+            threw = true
+        }
+        assertTrue(threw, "write failure propagates from --enable")
+        assertTrue(!pathExistsLstat(backup), "fresh backup rolled back on --enable write failure")
+    }
+
+    // 10. Backup storing scalar string "use-login-window-ui" normalizes to ["use-login-window-ui"] on restore.
+    do {
+        let dir = makeTempDir()
+        defer { try? FileManager.default.removeItem(at: dir) }
+        let backup = dir.appendingPathComponent("screensaver-original.plist")
+        writeRegularFile(backup, data: plistData(["class": "rule", "rule": "use-login-window-ui", "version": 1]), mode: 0o600)
+        let store = MemoryAuthorizationDBStore([FingerprintLoginPolicy.right: sampleOurPolicy()])
+        let policy = FingerprintLoginPolicy(store: store, backupURL: backup, expectedOwnerUID: uid)
+        let outcome = try! policy.run(.disable)
+        assertTrue(outcome == .restoredFromBackup, "string-rule stock backup restored")
+        assertTrue(store.rights[FingerprintLoginPolicy.right]!["rule"] as? [String] == ["use-login-window-ui"], "restored rule normalized to array")
+    }
+
+    print("PASS login policy: stock default, valid/missing/corrupt/unsafe backup recovery, custom rule preservation, atomic rollback")
+}

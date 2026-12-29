@@ -1,1 +1,53 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJEZWNvZGUgVFBSMSBjb250YWN0IG9ic2VydmF0aW9ucy4gQ29vcmRpbmF0ZXMgYXJlIHJlbGF0aXZlIHRvIGVhY2ggY29udGFjdCdzIGZpcnN0IHNhbXBsZS4iIiIKaW1wb3J0IGFyZ3BhcnNlCmZyb20gY29sbGVjdGlvbnMgaW1wb3J0IENvdW50ZXIKaW1wb3J0IGpzb24KZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCBzdHJ1Y3QKCkhFQURFUiA9IHN0cnVjdC5TdHJ1Y3QoJzw0c0lJSScpClJPVyA9IHN0cnVjdC5TdHJ1Y3QoJzxRUVFpSEJCNGhINkInKQoKCmRlZiBkZWNvZGUoc291cmNlLCBvdXRwdXQ9Tm9uZSk6CiAgICBkYXRhID0gc291cmNlLnJlYWRfYnl0ZXMoKQogICAgbWFnaWMsIHRvdGFsLCBrZXB0LCBzaXplID0gSEVBREVSLnVucGFja19mcm9tKGRhdGEpCiAgICBpZiBtYWdpYyAhPSBiJ1RQUjEnIG9yIHNpemUgIT0gUk9XLnNpemUgb3Iga2VwdCA+IHRvdGFsIG9yIGxlbihkYXRhKSAhPSBIRUFERVIuc2l6ZSArIGtlcHQgKiBzaXplOgogICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoJ2luY29uc2lzdGVudCBUUFIxIGhlYWRlciBvciByZWNvcmQgY291bnQnKQogICAgZnJhbWVzID0gQ291bnRlcigpCiAgICBwcmV2aW91cyA9IE5vbmUKICAgIGZvciByb3cgaW4gUk9XLml0ZXJfdW5wYWNrKG1lbW9yeXZpZXcoZGF0YSlbSEVBREVSLnNpemU6XSk6CiAgICAgICAgaXJxLCByZWFkLCByZXR1cm5lZCwgcmVzdWx0LCBjb3VudGVyLCBjb250YWN0LCBmbGFncywgcngsIHJ5LCB4LCB5LCBwZWVyLCBjb3VudCwgZWRnZXMsIG1pc3MsIG1lcmdlcywgYmVnaW5zLCBlZGdlX2JlZ2lucyA9IHJvdwogICAgICAgIGlmIChjb3VudGVyLCByZWFkKSAhPSBwcmV2aW91czoKICAgICAgICAgICAgcHJldmlvdXMgPSBjb3VudGVyLCByZWFkCiAgICAgICAgICAgIGZyYW1lc1snb2JzZXJ2ZWQnXSArPSAxCiAgICAgICAgICAgIGZyYW1lc1snaGlkX3JlcG9ydHMnXSArPSBib29sKGZsYWdzICYgMTYpCiAgICAgICAgICAgIGZyYW1lc1snaGlkX2ZhaWx1cmVzJ10gKz0gYm9vbChmbGFncyAmIDE2IGFuZCByZXN1bHQpCiAgICAgICAgICAgIGZyYW1lc1snaGlkX2JlZ2lucyddICs9IGJlZ2lucwogICAgICAgICAgICBmcmFtZXNbJ2hpZF9lZGdlX2JlZ2lucyddICs9IGVkZ2VfYmVnaW5zCiAgICAgICAgICAgIGZyYW1lc1snbWF4X2NvbnRhY3RzJ10gPSBtYXgoZnJhbWVzWydtYXhfY29udGFjdHMnXSwgY291bnQpCiAgICAgICAgaWYgb3V0cHV0OgogICAgICAgICAgICBlbnRyeSA9IGRpY3QoY291bnRlcj1jb3VudGVyLCBsYXN0X2lycV91cz1pcnEgb3IgTm9uZSwgcmVhZF91cz1yZWFkLAogICAgICAgICAgICAgICAgICAgICAgICAgcHVibGlzaF9yZXR1cm5fdXM9cmV0dXJuZWQsIGhpZF9yZXN1bHQ9cmVzdWx0IGlmIGZsYWdzICYgMTYgZWxzZSBOb25lLAogICAgICAgICAgICAgICAgICAgICAgICAgaWQ9Y29udGFjdCwgYmVnaW49Ym9vbChmbGFncyAmIDEpLCBlbmQ9Ym9vbChmbGFncyAmIDIpLAogICAgICAgICAgICAgICAgICAgICAgICAgaGVsZD1ib29sKGZsYWdzICYgNCksIGNvcmVfdmlzaWJsZT1ib29sKGZsYWdzICYgOCksCiAgICAgICAgICAgICAgICAgICAgICAgICByYXdfb2Zmc2V0PU5vbmUgaWYgZmxhZ3MgJiAyIGVsc2UgW3J4LCByeV0sIG91dHB1dF9vZmZzZXQ9Tm9uZSBpZiBmbGFncyAmIDIgZWxzZSBbeCwgeV0sCiAgICAgICAgICAgICAgICAgICAgICAgICBuZWFyZXN0X3BlZXI9Tm9uZSBpZiBwZWVyID09IDY1NTM1IGVsc2UgcGVlciwgY29udGFjdHM9Y291bnQsCiAgICAgICAgICAgICAgICAgICAgICAgICBvcmlnaW5fZWRnZXM9ZWRnZXMsIG1pc3NfcmVhc29uPW1pc3MsIG1lcmdlZF9wZWFrcz1tZXJnZXMsCiAgICAgICAgICAgICAgICAgICAgICAgICBoaWRfYmVnaW5zPWJlZ2lucywgaGlkX2VkZ2VfYmVnaW5zPWVkZ2VfYmVnaW5zKQogICAgICAgICAgICBvdXRwdXQud3JpdGUoanNvbi5kdW1wcyhlbnRyeSwgc2VwYXJhdG9ycz0oJywnLCAnOicpKSArICdcbicpCiAgICByZXR1cm4gZGljdCh0b3RhbD10b3RhbCwgcmV0YWluZWQ9a2VwdCwgb3ZlcndyaXR0ZW49dG90YWwta2VwdCwgZnJhbWVzPWRpY3QoZnJhbWVzKSkKCgppZiBfX25hbWVfXyA9PSAnX19tYWluX18nOgogICAgcGFyc2VyID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoZGVzY3JpcHRpb249X19kb2NfXykKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJ2lucHV0JywgdHlwZT1QYXRoKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgnLS1qc29ubCcsIHR5cGU9UGF0aCwgaGVscD0nd3JpdGUgb25lIHJvdyBwZXIgY29udGFjdCBvYnNlcnZhdGlvbiwgZGlzdGFuY2VzIGluIDAuMSBwYW5lbCBweCcpCiAgICBhcmdzID0gcGFyc2VyLnBhcnNlX2FyZ3MoKQogICAgaWYgYXJncy5qc29ubDoKICAgICAgICB3aXRoIGFyZ3MuanNvbmwub3BlbigndycpIGFzIHN0cmVhbToKICAgICAgICAgICAgc3VtbWFyeSA9IGRlY29kZShhcmdzLmlucHV0LCBzdHJlYW0pCiAgICBlbHNlOgogICAgICAgIHN1bW1hcnkgPSBkZWNvZGUoYXJncy5pbnB1dCkKICAgIHByaW50KGpzb24uZHVtcHMoc3VtbWFyeSkpCg==
+#!/usr/bin/env python3
+"""Decode TPR1 contact observations. Coordinates are relative to each contact's first sample."""
+import argparse
+from collections import Counter
+import json
+from pathlib import Path
+import struct
+
+HEADER = struct.Struct('<4sIII')
+ROW = struct.Struct('<QQQiHBB4hH6B')
+
+
+def decode(source, output=None):
+    data = source.read_bytes()
+    magic, total, kept, size = HEADER.unpack_from(data)
+    if magic != b'TPR1' or size != ROW.size or kept > total or len(data) != HEADER.size + kept * size:
+        raise ValueError('inconsistent TPR1 header or record count')
+    frames = Counter()
+    previous = None
+    for row in ROW.iter_unpack(memoryview(data)[HEADER.size:]):
+        irq, read, returned, result, counter, contact, flags, rx, ry, x, y, peer, count, edges, miss, merges, begins, edge_begins = row
+        if (counter, read) != previous:
+            previous = counter, read
+            frames['observed'] += 1
+            frames['hid_reports'] += bool(flags & 16)
+            frames['hid_failures'] += bool(flags & 16 and result)
+            frames['hid_begins'] += begins
+            frames['hid_edge_begins'] += edge_begins
+            frames['max_contacts'] = max(frames['max_contacts'], count)
+        if output:
+            entry = dict(counter=counter, last_irq_us=irq or None, read_us=read,
+                         publish_return_us=returned, hid_result=result if flags & 16 else None,
+                         id=contact, begin=bool(flags & 1), end=bool(flags & 2),
+                         held=bool(flags & 4), core_visible=bool(flags & 8),
+                         raw_offset=None if flags & 2 else [rx, ry], output_offset=None if flags & 2 else [x, y],
+                         nearest_peer=None if peer == 65535 else peer, contacts=count,
+                         origin_edges=edges, miss_reason=miss, merged_peaks=merges,
+                         hid_begins=begins, hid_edge_begins=edge_begins)
+            output.write(json.dumps(entry, separators=(',', ':')) + '\n')
+    return dict(total=total, retained=kept, overwritten=total-kept, frames=dict(frames))
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('input', type=Path)
+    parser.add_argument('--jsonl', type=Path, help='write one row per contact observation, distances in 0.1 panel px')
+    args = parser.parse_args()
+    if args.jsonl:
+        with args.jsonl.open('w') as stream:
+            summary = decode(args.input, stream)
+    else:
+        summary = decode(args.input)
+    print(json.dumps(summary))

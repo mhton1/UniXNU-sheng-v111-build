@@ -1,1 +1,58 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gSG9zdCBBU2FuL1VCU2FuIHRlc3RzIGZvciBoYWwvU2hlbmdBdWRpb01pYy5oIChpbnB1dCBsYXRlbmN5L3NhZmV0eSBvZmZzZXQsIGdhaW4gY3VydmUsIHJpbmcgd3JhcCwgdW5kZXJydW4gc2lsZW5jZSkuCiNpbmNsdWRlIDxhc3NlcnQuaD4KI2luY2x1ZGUgPG1hdGguaD4KI2luY2x1ZGUgPHN0ZGlvLmg+CiNpbmNsdWRlICIuLi8uLi9oYWwvU2hlbmdBdWRpb01pYy5oIgoKaW50IG1haW4odm9pZCkKewogICAgLyogSW5wdXQgbGF0ZW5jeSAmIHNhZmV0eSBvZmZzZXQgc3RheSBkZWNvdXBsZWQgZnJvbSAzMDAgbXMgb3V0cHV0IGxlYWQgKi8KICAgIGFzc2VydChTSEVOR19BVURJT19NSUNfTEFURU5DWV9GUkFNRVMgPT0gOTYwdSk7CiAgICBhc3NlcnQoU0hFTkdfQVVESU9fTUlDX1NBRkVUWV9GUkFNRVMgPT0gMTkyMHUpOwoKICAgIC8qIEdhaW4gY3VydmU6IDAgLT4gbXV0ZSwgMC43NSAtPiAwIGRCICgxLjB4KSwgMS4wIC0+ICsxMiBkQiAofjMuOTh4KSAqLwogICAgYXNzZXJ0KHNoZW5nX21pY19saW5lYXJfZ2FpbigwLjBmKSA9PSAwLjBmKTsKICAgIGFzc2VydChmYWJzZihzaGVuZ19taWNfdm9sdW1lX3RvX2RiKFNIRU5HX0FVRElPX01JQ19ERUZBVUxUX1NDQUxBUikgLSAwLjBmKSA8IDFlLTVmKTsKICAgIGFzc2VydChmYWJzZihzaGVuZ19taWNfbGluZWFyX2dhaW4oU0hFTkdfQVVESU9fTUlDX0RFRkFVTFRfU0NBTEFSKSAtIDEuMGYpIDwgMWUtNWYpOwogICAgYXNzZXJ0KGZhYnNmKHNoZW5nX21pY192b2x1bWVfdG9fZGIoMS4wZikgLSAxMi4wZikgPCAxZS01Zik7CiAgICBhc3NlcnQoZmFic2Yoc2hlbmdfbWljX2RiX3RvX3NjYWxhcigwLjBmKSAtIDAuNzVmKSA8IDFlLTVmKTsKICAgIGFzc2VydChzaGVuZ19taWNfZGJfdG9fc2NhbGFyKC00MC4wZikgPT0gMC4wZik7CiAgICBhc3NlcnQoc2hlbmdfbWljX2RiX3RvX3NjYWxhcigyMC4wZikgPT0gMS4wZik7CgogICAgLyogUmluZyB3cmFwLWFyb3VuZCAmIHNhdHVyYXRpb24gKi8KICAgIGludDE2X3QgcmluZ1s4XSA9IHswLCAxNjM4NCwgLTE2Mzg0LCAzMjc2NywgLTMyNzY4LCA4MTkyLCAtODE5MiwgNDA5Nn07CiAgICBmbG9hdCBvdXRbNl0gPSB7MH07CiAgICAvKiBTdGFydCBhdCB0aW1lbGluZSA2IChyaW5nWzZdLCByaW5nWzddLCByaW5nWzBdLCByaW5nWzFdKSB3aXRoIGluX3dyaXR0ZW49MTAgLT4gbm8gbWlzcyAqLwogICAgdWludDMyX3QgbWlzcyA9IHNoZW5nX21pY19yZWFkX2ZyYW1lcyhyaW5nLCA4LCAxMCwgMSwgNiwgNCwgMS4wZiwgb3V0KTsKICAgIGFzc2VydChtaXNzID09IDApOwogICAgYXNzZXJ0KGZhYnNmKG91dFswXSAtICgtMC4yNWYpKSA8IDFlLTRmKTsKICAgIGFzc2VydChmYWJzZihvdXRbMV0gLSAwLjEyNWYpIDwgMWUtNGYpOwogICAgYXNzZXJ0KGZhYnNmKG91dFsyXSAtIDAuMGYpIDwgMWUtNGYpOwogICAgYXNzZXJ0KGZhYnNmKG91dFszXSAtIDAuNWYpIDwgMWUtNGYpOwoKICAgIC8qIFNhdHVyYXRpb24gYXQgKzEyIGRCICh+My45OHgpIGNsYW1wcyB0byBbLTEuMCwgMS4wXSAqLwogICAgZmxvYXQgZ2Fpbl9oaSA9IHNoZW5nX21pY19saW5lYXJfZ2FpbigxLjBmKTsKICAgIG1pc3MgPSBzaGVuZ19taWNfcmVhZF9mcmFtZXMocmluZywgOCwgOCwgMSwgMSwgNCwgZ2Fpbl9oaSwgb3V0KTsKICAgIGFzc2VydChtaXNzID09IDApOwogICAgYXNzZXJ0KG91dFswXSA9PSAxLjBmKTsgICAvKiArMC41ICogMy45OCAtPiArMS4wICovCiAgICBhc3NlcnQob3V0WzFdID09IC0xLjBmKTsgIC8qIC0wLjUgKiAzLjk4IC0+IC0xLjAgKi8KICAgIGFzc2VydChvdXRbMl0gPT0gMS4wZik7CiAgICBhc3NlcnQob3V0WzNdID09IC0xLjBmKTsKCiAgICAvKiBQYXJ0aWFsIHVuZGVycnVuOiBmcmFtZXMgPj0gaW5fd3JpdHRlbiBhcmUgemVyby1maWxsZWQgYW5kIG1pc3M9MSAqLwogICAgbWlzcyA9IHNoZW5nX21pY19yZWFkX2ZyYW1lcyhyaW5nLCA4LCA5LCAxLCA3LCA0LCAxLjBmLCBvdXQpOwogICAgYXNzZXJ0KG1pc3MgPT0gMSk7CiAgICBhc3NlcnQoZmFic2Yob3V0WzBdIC0gMC4xMjVmKSA8IDFlLTRmKTsKICAgIGFzc2VydChmYWJzZihvdXRbMV0gLSAwLjBmKSA8IDFlLTRmKTsKICAgIGFzc2VydChvdXRbMl0gPT0gMC4wZiAmJiBvdXRbM10gPT0gMC4wZik7CgogICAgLyogTm90IHJlYWR5IC0+IHNpbGVuY2UgYW5kIG1pc3M9MSAqLwogICAgb3V0WzBdID0gMC45ZjsKICAgIG1pc3MgPSBzaGVuZ19taWNfcmVhZF9mcmFtZXMocmluZywgOCwgMTAwLCAwLCAwLCA0LCAxLjBmLCBvdXQpOwogICAgYXNzZXJ0KG1pc3MgPT0gMSk7CiAgICBmb3IgKGludCBpID0gMDsgaSA8IDQ7ICsraSkgYXNzZXJ0KG91dFtpXSA9PSAwLjBmKTsKCiAgICBwcmludGYoImF1ZGlvIG1pYyBob3N0IHRlc3RzOiBsYXRlbmN5LCBnYWluIGN1cnZlLCB3cmFwLWFyb3VuZCwgc2F0dXJhdGlvbiBhbmQgdW5kZXJydW4gc2lsZW5jZSB2ZXJpZmllZFxuIik7CiAgICByZXR1cm4gMDsKfQo=
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Host ASan/UBSan tests for hal/ShengAudioMic.h (input latency/safety offset, gain curve, ring wrap, underrun silence).
+#include <assert.h>
+#include <math.h>
+#include <stdio.h>
+#include "../../hal/ShengAudioMic.h"
+
+int main(void)
+{
+    /* Input latency & safety offset stay decoupled from 300 ms output lead */
+    assert(SHENG_AUDIO_MIC_LATENCY_FRAMES == 960u);
+    assert(SHENG_AUDIO_MIC_SAFETY_FRAMES == 1920u);
+
+    /* Gain curve: 0 -> mute, 0.75 -> 0 dB (1.0x), 1.0 -> +12 dB (~3.98x) */
+    assert(sheng_mic_linear_gain(0.0f) == 0.0f);
+    assert(fabsf(sheng_mic_volume_to_db(SHENG_AUDIO_MIC_DEFAULT_SCALAR) - 0.0f) < 1e-5f);
+    assert(fabsf(sheng_mic_linear_gain(SHENG_AUDIO_MIC_DEFAULT_SCALAR) - 1.0f) < 1e-5f);
+    assert(fabsf(sheng_mic_volume_to_db(1.0f) - 12.0f) < 1e-5f);
+    assert(fabsf(sheng_mic_db_to_scalar(0.0f) - 0.75f) < 1e-5f);
+    assert(sheng_mic_db_to_scalar(-40.0f) == 0.0f);
+    assert(sheng_mic_db_to_scalar(20.0f) == 1.0f);
+
+    /* Ring wrap-around & saturation */
+    int16_t ring[8] = {0, 16384, -16384, 32767, -32768, 8192, -8192, 4096};
+    float out[6] = {0};
+    /* Start at timeline 6 (ring[6], ring[7], ring[0], ring[1]) with in_written=10 -> no miss */
+    uint32_t miss = sheng_mic_read_frames(ring, 8, 10, 1, 6, 4, 1.0f, out);
+    assert(miss == 0);
+    assert(fabsf(out[0] - (-0.25f)) < 1e-4f);
+    assert(fabsf(out[1] - 0.125f) < 1e-4f);
+    assert(fabsf(out[2] - 0.0f) < 1e-4f);
+    assert(fabsf(out[3] - 0.5f) < 1e-4f);
+
+    /* Saturation at +12 dB (~3.98x) clamps to [-1.0, 1.0] */
+    float gain_hi = sheng_mic_linear_gain(1.0f);
+    miss = sheng_mic_read_frames(ring, 8, 8, 1, 1, 4, gain_hi, out);
+    assert(miss == 0);
+    assert(out[0] == 1.0f);   /* +0.5 * 3.98 -> +1.0 */
+    assert(out[1] == -1.0f);  /* -0.5 * 3.98 -> -1.0 */
+    assert(out[2] == 1.0f);
+    assert(out[3] == -1.0f);
+
+    /* Partial underrun: frames >= in_written are zero-filled and miss=1 */
+    miss = sheng_mic_read_frames(ring, 8, 9, 1, 7, 4, 1.0f, out);
+    assert(miss == 1);
+    assert(fabsf(out[0] - 0.125f) < 1e-4f);
+    assert(fabsf(out[1] - 0.0f) < 1e-4f);
+    assert(out[2] == 0.0f && out[3] == 0.0f);
+
+    /* Not ready -> silence and miss=1 */
+    out[0] = 0.9f;
+    miss = sheng_mic_read_frames(ring, 8, 100, 0, 0, 4, 1.0f, out);
+    assert(miss == 1);
+    for (int i = 0; i < 4; ++i) assert(out[i] == 0.0f);
+
+    printf("audio mic host tests: latency, gain curve, wrap-around, saturation and underrun silence verified\n");
+    return 0;
+}

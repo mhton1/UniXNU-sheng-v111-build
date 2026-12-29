@@ -1,1 +1,44 @@
-ZGlmZiAtLWdpdCBhL29zZm1rL2tlcm4vYm9vdF9wcm9ncmVzcy5oIGIvb3NmbWsva2Vybi9ib290X3Byb2dyZXNzLmgKLS0tIGEvb3NmbWsva2Vybi9ib290X3Byb2dyZXNzLmgKKysrIGIvb3NmbWsva2Vybi9ib290X3Byb2dyZXNzLmgKQEAgLTE3LDE4ICsxNywxOSBAQAogdm9pZCBib290X3Byb2dyZXNzX3Byb2Nlc3Nfc3RhZ2UoaW50LCBjb25zdCBjaGFyICosIGNvbnN0IGNoYXIgKik7CiB2b2lkIGJvb3RfcHJvZ3Jlc3NfZXhpdChpbnQsIGNvbnN0IGNoYXIgKiwgaW50LCB1bnNpZ25lZCwgdWludDY0X3QpOwogI2Vsc2UKK2V4dGVybiB2b2lkIGJvb3RfbG9nX3N0YXJ0dXBfc3RhZ2UoaW50LCBjb25zdCBjaGFyICopIF9fYXR0cmlidXRlX18oKHdlYWtfaW1wb3J0KSk7CiAjZGVmaW5lIGJvb3RfcHJvZ3Jlc3NfaW5pdCgpICgodm9pZCkwKQogI2RlZmluZSBib290X3Byb2dyZXNzX3N0YXJ0KCkgKCh2b2lkKTApCiAjZGVmaW5lIGJvb3RfcHJvZ3Jlc3NfYWN0aXZlKCkgMAogI2RlZmluZSBib290X3Byb2dyZXNzX2JpbmQoLi4uKSAoKHZvaWQpMCkKIHN0YXRpYyBpbmxpbmUgdm9pZCBib290X3Byb2dyZXNzX3B1dGMoY2hhciBjKSB7ICh2b2lkKWM7IH0KLSNkZWZpbmUgYm9vdF9wcm9ncmVzc19zdGFnZShzKSAoKHZvaWQpMCkKKyNkZWZpbmUgYm9vdF9wcm9ncmVzc19zdGFnZShzKSBkbyB7IGlmICgmYm9vdF9sb2dfc3RhcnR1cF9zdGFnZSkgYm9vdF9sb2dfc3RhcnR1cF9zdGFnZSgwLCAocykpOyB9IHdoaWxlICgwKQogI2RlZmluZSBib290X3Byb2dyZXNzX2lycSguLi4pICgodm9pZCkwKQogI2RlZmluZSBib290X3Byb2dyZXNzX3BvbGwoKSAoKHZvaWQpMCkKICNkZWZpbmUgYm9vdF9wcm9ncmVzc191c2VyX2JyZWFrcG9pbnQoLi4uKSAoKHZvaWQpMCkKICNkZWZpbmUgYm9vdF9wcm9ncmVzc191c2VyX2Fib3J0KC4uLikgKCh2b2lkKTApCiAjZGVmaW5lIGJvb3RfcHJvZ3Jlc3NfY3JpdGljYWxfZXhpdCguLi4pICgodm9pZCkwKQotI2RlZmluZSBib290X3Byb2dyZXNzX3Byb2Nlc3Nfc3RhZ2UoLi4uKSAoKHZvaWQpMCkKKyNkZWZpbmUgYm9vdF9wcm9ncmVzc19wcm9jZXNzX3N0YWdlKHBpZCwgbmFtZSwgdGV4dCkgZG8geyBpZiAoJmJvb3RfbG9nX3N0YXJ0dXBfc3RhZ2UpIGJvb3RfbG9nX3N0YXJ0dXBfc3RhZ2UoKHBpZCksICh0ZXh0KSk7IH0gd2hpbGUgKDApCiAjZGVmaW5lIGJvb3RfcHJvZ3Jlc3NfZXhpdCguLi4pICgodm9pZCkwKQogI2VuZGlmCiAjZW5kaWYKZGlmZiAtLWdpdCBhL2JzZC9rZXJuL2tlcm5fZXhlYy5jIGIvYnNkL2tlcm4va2Vybl9leGVjLmMKLS0tIGEvYnNkL2tlcm4va2Vybl9leGVjLmMKKysrIGIvYnNkL2tlcm4va2Vybl9leGVjLmMKQEAgLTEwMDk0LDExICsxMDA5NCwxNSBAQAogCiAjaWYgREVWRUxPUE1FTlQgfHwgREVCVUcKIAkvKiBVc2UgdGhlIG9wcG9ydHVuaXR5IHRvIGluaXRpYWxpemUgZXhlYydzIGRlYnVnIGxvZyBzdHJlYW0gKi8KKwlib290X3Byb2dyZXNzX3N0YWdlKCJleGVjIGxvZyBjcmVhdGUgZW50ZXIiKTsKIAlleGVjX2xvZ19oYW5kbGUgPSBvc19sb2dfY3JlYXRlKCJjb20uYXBwbGUueG51LmJzZCIsICJleGVjIik7CisJYm9vdF9wcm9ncmVzc19zdGFnZSgiZXhlYyBsb2cgY3JlYXRlIHJldHVybmVkIik7CiAjZW5kaWYgLyogREVWRUxPUE1FTlQgfHwgREVCVUcgKi8KIAorCWJvb3RfcHJvZ3Jlc3Nfc3RhZ2UoImluaXQgc2NyYXRjaCBhbGxvY2F0ZSBlbnRlciIpOwogCSh2b2lkKSBtYWNoX3ZtX2FsbG9jYXRlX2tlcm5lbChtYXAsICZzY3JhdGNoX2FkZHIsIG1hcF9wYWdlX3NpemUsCiAJICAgIFZNX01BUF9LRVJORUxfRkxBR1NfQU5ZV0hFUkUoKSk7CisJYm9vdF9wcm9ncmVzc19zdGFnZSgiaW5pdCBzY3JhdGNoIGFsbG9jYXRlIHJldHVybmVkIik7CiAJdXNlcl9hZGRyX3QgaW5pdF9lbnZwID0gVVNFUl9BRERSX05VTEw7CiAjaWYgZGVmaW5lZChYTlVfT1dORVJfQ0FDSEVfTU9VTlQpICYmIFhOVV9PV05FUl9DQUNIRV9NT1VOVAogCWJvb3RfcHJvZ3Jlc3Nfc3RhZ2UoIlN5c3RlbU9TIG1vdW50IGVudGVyIik7Cg==
+diff --git a/osfmk/kern/boot_progress.h b/osfmk/kern/boot_progress.h
+--- a/osfmk/kern/boot_progress.h
++++ b/osfmk/kern/boot_progress.h
+@@ -17,18 +17,19 @@
+ void boot_progress_process_stage(int, const char *, const char *);
+ void boot_progress_exit(int, const char *, int, unsigned, uint64_t);
+ #else
++extern void boot_log_startup_stage(int, const char *) __attribute__((weak_import));
+ #define boot_progress_init() ((void)0)
+ #define boot_progress_start() ((void)0)
+ #define boot_progress_active() 0
+ #define boot_progress_bind(...) ((void)0)
+ static inline void boot_progress_putc(char c) { (void)c; }
+-#define boot_progress_stage(s) ((void)0)
++#define boot_progress_stage(s) do { if (&boot_log_startup_stage) boot_log_startup_stage(0, (s)); } while (0)
+ #define boot_progress_irq(...) ((void)0)
+ #define boot_progress_poll() ((void)0)
+ #define boot_progress_user_breakpoint(...) ((void)0)
+ #define boot_progress_user_abort(...) ((void)0)
+ #define boot_progress_critical_exit(...) ((void)0)
+-#define boot_progress_process_stage(...) ((void)0)
++#define boot_progress_process_stage(pid, name, text) do { if (&boot_log_startup_stage) boot_log_startup_stage((pid), (text)); } while (0)
+ #define boot_progress_exit(...) ((void)0)
+ #endif
+ #endif
+diff --git a/bsd/kern/kern_exec.c b/bsd/kern/kern_exec.c
+--- a/bsd/kern/kern_exec.c
++++ b/bsd/kern/kern_exec.c
+@@ -10094,11 +10094,15 @@
+ 
+ #if DEVELOPMENT || DEBUG
+ 	/* Use the opportunity to initialize exec's debug log stream */
++	boot_progress_stage("exec log create enter");
+ 	exec_log_handle = os_log_create("com.apple.xnu.bsd", "exec");
++	boot_progress_stage("exec log create returned");
+ #endif /* DEVELOPMENT || DEBUG */
+ 
++	boot_progress_stage("init scratch allocate enter");
+ 	(void) mach_vm_allocate_kernel(map, &scratch_addr, map_page_size,
+ 	    VM_MAP_KERNEL_FLAGS_ANYWHERE());
++	boot_progress_stage("init scratch allocate returned");
+ 	user_addr_t init_envp = USER_ADDR_NULL;
+ #if defined(XNU_OWNER_CACHE_MOUNT) && XNU_OWNER_CACHE_MOUNT
+ 	boot_progress_stage("SystemOS mount enter");

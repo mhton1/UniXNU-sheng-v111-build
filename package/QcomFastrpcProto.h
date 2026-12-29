@@ -1,1 +1,198 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KLyogRnJlZXN0YW5kaW5nIEMxMSBGYXN0UlBDIHdpcmUgcHJvdG9jb2wgZm9yIFNNODU1MCBBRFNQICJmYXN0cnBjZ2xpbmstYXBwcy1kc3AiCiAqIGNoYW5uZWwgKFNFTlNPUlNfUEQgYXR0YWNoIGFuZCBsaXN0ZW5lciBpbnZvY2F0aW9ucyBvdmVyIGNvbXB1dGUtY2JAMykuICovCiNpZm5kZWYgUUNPTV9GQVNUUlBDX1BST1RPX0gKI2RlZmluZSBRQ09NX0ZBU1RSUENfUFJPVE9fSAoKI2luY2x1ZGUgPHN0ZGludC5oPgojaW5jbHVkZSA8c3RkZGVmLmg+CgojZGVmaW5lIFFDT01fRkFTVFJQQ19JTklUX0hBTkRMRSAgICAgICAgICAgICAgMXUKI2RlZmluZSBRQ09NX0ZBU1RSUENfUk1JRF9JTklUX0FUVEFDSCAgICAgICAgIDB1CiNkZWZpbmUgUUNPTV9GQVNUUlBDX1JNSURfSU5JVF9DUkVBVEVfU1RBVElDICA4dQojZGVmaW5lIFFDT01fRkFTVFJQQ19QRF9ST09UICAgICAgICAgICAgICAgICAgMHUKI2RlZmluZSBRQ09NX0ZBU1RSUENfUERfVVNFUiAgICAgICAgICAgICAgICAgIDF1CiNkZWZpbmUgUUNPTV9GQVNUUlBDX1BEX1NFTlNPUlMgICAgICAgICAgICAgICAydQojZGVmaW5lIFFDT01fRkFTVFJQQ19BTElHTiAgICAgICAgICAgICAgICAgICAgMTI4dQojZGVmaW5lIFFDT01fRkFTVFJQQ19NQVhfRkRMSVNUICAgICAgICAgICAgICAgMTZ1CiNkZWZpbmUgUUNPTV9GQVNUUlBDX01BWF9DUkNMSVNUICAgICAgICAgICAgICA2NHUKI2RlZmluZSBRQ09NX0ZBU1RSUENfUEFHRV9TSVpFICAgICAgICAgICAgICAgIDQwOTZ1CiNkZWZpbmUgUUNPTV9GQVNUUlBDX1NJRF9JTkRFWCAgICAgICAgICAgICAgICAzdWxsIC8qIFNNODU1MCBjb21wdXRlLWNiQDMgKFNJRHMgMHgxMDAzLzB4MTA4My8weDEwNjMpICovCgojZGVmaW5lIFFDT01fRkFTVFJQQ19TQ0FMQVJTKG1ldGhvZCwgaW5idWZzLCBvdXRidWZzKSBcCiAgICAoKCgodWludDMyX3QpKG1ldGhvZCkgJiAweDFmdSkgPDwgMjQpIHwgKCgodWludDMyX3QpKGluYnVmcykgJiAweGZmdSkgPDwgMTYpIHwgKCgodWludDMyX3QpKG91dGJ1ZnMpICYgMHhmZnUpIDw8IDgpKQoKI3ByYWdtYSBwYWNrKHB1c2gsIDEpCgp0eXBlZGVmIHN0cnVjdCB7CiAgICB1aW50NjRfdCBwdjsKICAgIHVpbnQ2NF90IGxlbjsKfSBRY29tRmFzdHJwY1JlbW90ZUJ1ZjsKCnR5cGVkZWYgc3RydWN0IHsKICAgIHVpbnQzMl90IG51bTsKICAgIHVpbnQzMl90IHBnaWR4Owp9IFFjb21GYXN0cnBjSW52b2tlQnVmOwoKdHlwZWRlZiBzdHJ1Y3QgewogICAgdWludDY0X3QgYWRkcjsKICAgIHVpbnQ2NF90IHNpemU7Cn0gUWNvbUZhc3RycGNQaHlQYWdlOwoKdHlwZWRlZiBzdHJ1Y3QgewogICAgaW50MzJfdCAgY2xpZW50X2lkOwogICAgaW50MzJfdCAgdGlkOwogICAgdWludDY0X3QgY3R4OwogICAgdWludDMyX3QgaGFuZGxlOwogICAgdWludDMyX3Qgc2M7CiAgICB1aW50NjRfdCBhZGRyOwogICAgdWludDY0X3Qgc2l6ZTsKfSBRY29tRmFzdHJwY01zZzsKCnR5cGVkZWYgc3RydWN0IHsKICAgIHVpbnQ2NF90IGN0eDsKICAgIGludDMyX3QgIHJldHZhbDsKfSBRY29tRmFzdHJwY0ludm9rZVJzcDsKCiNwcmFnbWEgcGFjayhwb3ApCgpzdGF0aWMgaW5saW5lIHVpbnQzMl90IHFjb21fZmFzdHJwY19hbGlnbl91cCh1aW50MzJfdCB2LCB1aW50MzJfdCBhKQp7CiAgICByZXR1cm4gKHYgKyBhIC0gMXUpICYgfihhIC0gMXUpOwp9CgpzdGF0aWMgaW5saW5lIHVpbnQzMl90IHFjb21fZmFzdHJwY19tZXRhX3NpemUodWludDMyX3QgbnNjYWxhcnMpCnsKICAgIHJldHVybiAodWludDMyX3QpKAogICAgICAgIChzaXplb2YoUWNvbUZhc3RycGNSZW1vdGVCdWYpICsgc2l6ZW9mKFFjb21GYXN0cnBjSW52b2tlQnVmKSArIHNpemVvZihRY29tRmFzdHJwY1BoeVBhZ2UpKSAqIG5zY2FsYXJzICsKICAgICAgICBzaXplb2YodWludDY0X3QpICogUUNPTV9GQVNUUlBDX01BWF9GRExJU1QgKwogICAgICAgIHNpemVvZih1aW50MzJfdCkgKiBRQ09NX0ZBU1RSUENfTUFYX0NSQ0xJU1QgKwogICAgICAgIHNpemVvZih1aW50MzJfdCkpOwp9CgpzdGF0aWMgaW5saW5lIHVpbnQ2NF90IHFjb21fZmFzdHJwY19pb3ZhKHVpbnQ2NF90IHBhKQp7CiAgICByZXR1cm4gKFFDT01fRkFTVFJQQ19TSURfSU5ERVggPDwgMzIpIHwgKHBhICYgMHhmZmZmZmZmZnVsbCk7Cn0KCnN0YXRpYyBpbmxpbmUgaW50IHFjb21fZmFzdHJwY19wYXJzZV9yc3AoY29uc3QgdWludDhfdCAqZGF0YSwgdWludDMyX3QgbGVuLCB1aW50NjRfdCAqb3V0X2N0eCwgaW50MzJfdCAqb3V0X3J2KQp7CiAgICBpZiAoIWRhdGEgfHwgbGVuIDwgc2l6ZW9mKFFjb21GYXN0cnBjSW52b2tlUnNwKSkgcmV0dXJuIC0xOwogICAgY29uc3QgUWNvbUZhc3RycGNJbnZva2VSc3AgKnJzcCA9IChjb25zdCBRY29tRmFzdHJwY0ludm9rZVJzcCAqKWRhdGE7CiAgICBpZiAob3V0X2N0eCkgKm91dF9jdHggPSByc3AtPmN0eDsKICAgIGlmIChvdXRfcnYpICpvdXRfcnYgPSByc3AtPnJldHZhbDsKICAgIHJldHVybiAwOwp9CgpzdGF0aWMgaW5saW5lIGludCBxY29tX2Zhc3RycGNfYnVpbGRfYXR0YWNoX3BkKAogICAgdWludDhfdCAqcGFnZV92YSwgdWludDY0X3QgcGFnZV9wYSwgdWludDMyX3Qgc2VxLCBpbnQzMl90IGNsaWVudF9pZCwgdWludDMyX3QgcGQsIFFjb21GYXN0cnBjTXNnICpvdXRfbXNnKQp7CiAgICBpZiAoIXBhZ2VfdmEgfHwgIXBhZ2VfcGEgfHwgIW91dF9tc2cgfHwgKHBhZ2VfcGEgJiAoUUNPTV9GQVNUUlBDX1BBR0VfU0laRSAtIDF1KSkgIT0gMHUpIHJldHVybiAtMTsKICAgIGZvciAodWludDMyX3QgaSA9IDA7IGkgPCBRQ09NX0ZBU1RSUENfUEFHRV9TSVpFOyArK2kpIHBhZ2VfdmFbaV0gPSAwOwoKICAgIGNvbnN0IHVpbnQzMl90IG1ldGFsZW4gPSBxY29tX2Zhc3RycGNfbWV0YV9zaXplKDF1KTsKICAgIGNvbnN0IHVpbnQzMl90IGFyZ19vZmYgPSBxY29tX2Zhc3RycGNfYWxpZ25fdXAobWV0YWxlbiwgUUNPTV9GQVNUUlBDX0FMSUdOKTsKICAgIGlmIChhcmdfb2ZmICsgMTZ1ID4gUUNPTV9GQVNUUlBDX1BBR0VfU0laRSkgcmV0dXJuIC0xOwoKICAgIFFjb21GYXN0cnBjUmVtb3RlQnVmICpycHJhID0gKFFjb21GYXN0cnBjUmVtb3RlQnVmICopcGFnZV92YTsKICAgIFFjb21GYXN0cnBjSW52b2tlQnVmICpsaXN0ID0gKFFjb21GYXN0cnBjSW52b2tlQnVmICopKHJwcmEgKyAxKTsKICAgIFFjb21GYXN0cnBjUGh5UGFnZSAgICpwZ3MgID0gKFFjb21GYXN0cnBjUGh5UGFnZSAqKShsaXN0ICsgMSk7CiAgICBjb25zdCB1aW50NjRfdCBpb3ZhID0gcWNvbV9mYXN0cnBjX2lvdmEocGFnZV9wYSk7CgogICAgcnByYVswXS5wdiAgPSAodWludDY0X3QpYXJnX29mZjsKICAgIHJwcmFbMF0ubGVuID0gc2l6ZW9mKGludDMyX3QpOwogICAgbGlzdFswXS5udW0gPSAxdTsKICAgIGxpc3RbMF0ucGdpZHggPSAwdTsKICAgIHBnc1swXS5hZGRyID0gaW92YTsKICAgIHBnc1swXS5zaXplID0gUUNPTV9GQVNUUlBDX1BBR0VfU0laRTsKCiAgICAqKGludDMyX3QgKikocGFnZV92YSArIGFyZ19vZmYpID0gY2xpZW50X2lkOwoKICAgIG91dF9tc2ctPmNsaWVudF9pZCA9IDA7IC8qIGtlcm5lbCBpbnZva2UgKi8KICAgIG91dF9tc2ctPnRpZCAgICAgICA9IDE7CiAgICBvdXRfbXNnLT5jdHggICAgICAgPSAoKHVpbnQ2NF90KShzZXEgPyBzZXEgOiAxdSkgPDwgMTYpIHwgKHVpbnQ2NF90KShwZCAmIDB4M3UpOwogICAgb3V0X21zZy0+aGFuZGxlICAgID0gUUNPTV9GQVNUUlBDX0lOSVRfSEFORExFOwogICAgb3V0X21zZy0+c2MgICAgICAgID0gUUNPTV9GQVNUUlBDX1NDQUxBUlMoUUNPTV9GQVNUUlBDX1JNSURfSU5JVF9BVFRBQ0gsIDF1LCAwdSk7CiAgICBvdXRfbXNnLT5hZGRyICAgICAgPSBpb3ZhOwogICAgb3V0X21zZy0+c2l6ZSAgICAgID0gUUNPTV9GQVNUUlBDX1BBR0VfU0laRTsKICAgIHJldHVybiAwOwp9CgpzdGF0aWMgaW5saW5lIGludCBxY29tX2Zhc3RycGNfYnVpbGRfYXR0YWNoX3NucygKICAgIHVpbnQ4X3QgKnBhZ2VfdmEsIHVpbnQ2NF90IHBhZ2VfcGEsIHVpbnQzMl90IHNlcSwgaW50MzJfdCBjbGllbnRfaWQsIFFjb21GYXN0cnBjTXNnICpvdXRfbXNnKQp7CiAgICByZXR1cm4gcWNvbV9mYXN0cnBjX2J1aWxkX2F0dGFjaF9wZChwYWdlX3ZhLCBwYWdlX3BhLCBzZXEsIGNsaWVudF9pZCwgUUNPTV9GQVNUUlBDX1BEX1NFTlNPUlMsIG91dF9tc2cpOwp9CgpzdGF0aWMgaW5saW5lIGludCBxY29tX2Zhc3RycGNfYnVpbGRfcmVtb3RlY3RsX29wZW4oCiAgICB1aW50OF90ICpwYWdlX3ZhLCB1aW50NjRfdCBwYWdlX3BhLCB1aW50MzJfdCBzZXEsIGludDMyX3QgY2xpZW50X2lkLCB1aW50MzJfdCBwZCwKICAgIGNvbnN0IGNoYXIgKm5hbWUsIHVpbnQzMl90ICpvdXQwX29mZl9yZXQsIFFjb21GYXN0cnBjTXNnICpvdXRfbXNnKQp7CiAgICBpZiAoIXBhZ2VfdmEgfHwgIXBhZ2VfcGEgfHwgIW5hbWUgfHwgIW91dF9tc2cgfHwgKHBhZ2VfcGEgJiAoUUNPTV9GQVNUUlBDX1BBR0VfU0laRSAtIDF1KSkgIT0gMHUpIHJldHVybiAtMTsKICAgIHVpbnQzMl90IG5sZW4gPSAwOwogICAgd2hpbGUgKG5hbWVbbmxlbl0gJiYgbmxlbiA8IDEyMHUpICsrbmxlbjsKICAgIGNvbnN0IHVpbnQzMl90IHN0cl9ieXRlcyA9IG5sZW4gKyAxdTsKICAgIGNvbnN0IHVpbnQzMl90IGVycl9ieXRlcyA9IDY0dTsKICAgIGZvciAodWludDMyX3QgaSA9IDA7IGkgPCBRQ09NX0ZBU1RSUENfUEFHRV9TSVpFOyArK2kpIHBhZ2VfdmFbaV0gPSAwOwoKICAgIGNvbnN0IHVpbnQzMl90IG1ldGFsZW4gPSBxY29tX2Zhc3RycGNfbWV0YV9zaXplKDR1KTsKICAgIGNvbnN0IHVpbnQzMl90IG9mZjAgPSBxY29tX2Zhc3RycGNfYWxpZ25fdXAobWV0YWxlbiwgUUNPTV9GQVNUUlBDX0FMSUdOKTsKICAgIGNvbnN0IHVpbnQzMl90IG9mZjEgPSBxY29tX2Zhc3RycGNfYWxpZ25fdXAob2ZmMCArIDh1LCBRQ09NX0ZBU1RSUENfQUxJR04pOwogICAgY29uc3QgdWludDMyX3Qgb2ZmMiA9IHFjb21fZmFzdHJwY19hbGlnbl91cChvZmYxICsgc3RyX2J5dGVzLCBRQ09NX0ZBU1RSUENfQUxJR04pOwogICAgY29uc3QgdWludDMyX3Qgb2ZmMyA9IHFjb21fZmFzdHJwY19hbGlnbl91cChvZmYyICsgOHUsIFFDT01fRkFTVFJQQ19BTElHTik7CiAgICBpZiAob2ZmMyArIGVycl9ieXRlcyA+IFFDT01fRkFTVFJQQ19QQUdFX1NJWkUpIHJldHVybiAtMTsKCiAgICBRY29tRmFzdHJwY1JlbW90ZUJ1ZiAqcnByYSA9IChRY29tRmFzdHJwY1JlbW90ZUJ1ZiAqKXBhZ2VfdmE7CiAgICBRY29tRmFzdHJwY0ludm9rZUJ1ZiAqbGlzdCA9IChRY29tRmFzdHJwY0ludm9rZUJ1ZiAqKShycHJhICsgNCk7CiAgICBRY29tRmFzdHJwY1BoeVBhZ2UgICAqcGdzICA9IChRY29tRmFzdHJwY1BoeVBhZ2UgKikobGlzdCArIDQpOwogICAgY29uc3QgdWludDY0X3QgaW92YSA9IHFjb21fZmFzdHJwY19pb3ZhKHBhZ2VfcGEpOwoKICAgIHJwcmFbMF0ucHYgPSBvZmYwOyBycHJhWzBdLmxlbiA9IDh1OwogICAgcnByYVsxXS5wdiA9IG9mZjE7IHJwcmFbMV0ubGVuID0gc3RyX2J5dGVzOwogICAgcnByYVsyXS5wdiA9IG9mZjI7IHJwcmFbMl0ubGVuID0gOHU7CiAgICBycHJhWzNdLnB2ID0gb2ZmMzsgcnByYVszXS5sZW4gPSBlcnJfYnl0ZXM7CgogICAgZm9yICh1aW50MzJfdCBpID0gMDsgaSA8IDR1OyArK2kpIHsKICAgICAgICBsaXN0W2ldLm51bSA9IDF1OwogICAgICAgIGxpc3RbaV0ucGdpZHggPSBpOwogICAgICAgIHBnc1tpXS5hZGRyID0gaW92YTsKICAgICAgICBwZ3NbaV0uc2l6ZSA9IFFDT01fRkFTVFJQQ19QQUdFX1NJWkU7CiAgICB9CgogICAgdWludDMyX3QgKmluMCA9ICh1aW50MzJfdCAqKShwYWdlX3ZhICsgb2ZmMCk7CiAgICBpbjBbMF0gPSBzdHJfYnl0ZXM7CiAgICBpbjBbMV0gPSBlcnJfYnl0ZXM7CiAgICBmb3IgKHVpbnQzMl90IGkgPSAwOyBpIDwgbmxlbjsgKytpKSBwYWdlX3ZhW29mZjEgKyBpXSA9ICh1aW50OF90KW5hbWVbaV07CiAgICBwYWdlX3ZhW29mZjEgKyBubGVuXSA9IDA7CgogICAgaWYgKG91dDBfb2ZmX3JldCkgKm91dDBfb2ZmX3JldCA9IG9mZjI7CgogICAgb3V0X21zZy0+Y2xpZW50X2lkID0gY2xpZW50X2lkOwogICAgb3V0X21zZy0+dGlkICAgICAgID0gY2xpZW50X2lkOwogICAgb3V0X21zZy0+Y3R4ICAgICAgID0gKCh1aW50NjRfdCkoc2VxID8gc2VxIDogMXUpIDw8IDE2KSB8ICh1aW50NjRfdCkocGQgJiAweDN1KTsKICAgIG91dF9tc2ctPmhhbmRsZSAgICA9IDB1OyAvKiByZW1vdGVjdGwgaGFuZGxlICovCiAgICBvdXRfbXNnLT5zYyAgICAgICAgPSBRQ09NX0ZBU1RSUENfU0NBTEFSUygwdSwgMnUsIDJ1KTsKICAgIG91dF9tc2ctPmFkZHIgICAgICA9IGlvdmE7CiAgICBvdXRfbXNnLT5zaXplICAgICAgPSBRQ09NX0ZBU1RSUENfUEFHRV9TSVpFOwogICAgcmV0dXJuIDA7Cn0KCnN0YXRpYyBpbmxpbmUgaW50IHFjb21fZmFzdHJwY19idWlsZF9pbnZva2UwKAogICAgdWludDhfdCAqcGFnZV92YSwgdWludDY0X3QgcGFnZV9wYSwgdWludDMyX3Qgc2VxLCBpbnQzMl90IGNsaWVudF9pZCwgdWludDMyX3QgcGQsCiAgICB1aW50MzJfdCBoYW5kbGUsIHVpbnQzMl90IG1pZCwgUWNvbUZhc3RycGNNc2cgKm91dF9tc2cpCnsKICAgIGlmICghcGFnZV92YSB8fCAhcGFnZV9wYSB8fCAhb3V0X21zZyB8fCAocGFnZV9wYSAmIChRQ09NX0ZBU1RSUENfUEFHRV9TSVpFIC0gMXUpKSAhPSAwdSkgcmV0dXJuIC0xOwogICAgZm9yICh1aW50MzJfdCBpID0gMDsgaSA8IFFDT01fRkFTVFJQQ19QQUdFX1NJWkU7ICsraSkgcGFnZV92YVtpXSA9IDA7CiAgICBjb25zdCB1aW50NjRfdCBpb3ZhID0gcWNvbV9mYXN0cnBjX2lvdmEocGFnZV9wYSk7CgogICAgb3V0X21zZy0+Y2xpZW50X2lkID0gY2xpZW50X2lkOwogICAgb3V0X21zZy0+dGlkICAgICAgID0gY2xpZW50X2lkOwogICAgb3V0X21zZy0+Y3R4ICAgICAgID0gKCh1aW50NjRfdCkoc2VxID8gc2VxIDogMXUpIDw8IDE2KSB8ICh1aW50NjRfdCkocGQgJiAweDN1KTsKICAgIG91dF9tc2ctPmhhbmRsZSAgICA9IGhhbmRsZTsKICAgIG91dF9tc2ctPnNjICAgICAgICA9IFFDT01fRkFTVFJQQ19TQ0FMQVJTKG1pZCwgMHUsIDB1KTsKICAgIG91dF9tc2ctPmFkZHIgICAgICA9IGlvdmE7CiAgICBvdXRfbXNnLT5zaXplICAgICAgPSBRQ09NX0ZBU1RSUENfUEFHRV9TSVpFOwogICAgcmV0dXJuIDA7Cn0KCiNlbmRpZiAvKiBRQ09NX0ZBU1RSUENfUFJPVE9fSCAqLwo=
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+/* Freestanding C11 FastRPC wire protocol for SM8550 ADSP "fastrpcglink-apps-dsp"
+ * channel (SENSORS_PD attach and listener invocations over compute-cb@3). */
+#ifndef QCOM_FASTRPC_PROTO_H
+#define QCOM_FASTRPC_PROTO_H
+
+#include <stdint.h>
+#include <stddef.h>
+
+#define QCOM_FASTRPC_INIT_HANDLE              1u
+#define QCOM_FASTRPC_RMID_INIT_ATTACH         0u
+#define QCOM_FASTRPC_RMID_INIT_CREATE_STATIC  8u
+#define QCOM_FASTRPC_PD_ROOT                  0u
+#define QCOM_FASTRPC_PD_USER                  1u
+#define QCOM_FASTRPC_PD_SENSORS               2u
+#define QCOM_FASTRPC_ALIGN                    128u
+#define QCOM_FASTRPC_MAX_FDLIST               16u
+#define QCOM_FASTRPC_MAX_CRCLIST              64u
+#define QCOM_FASTRPC_PAGE_SIZE                4096u
+#define QCOM_FASTRPC_SID_INDEX                3ull /* SM8550 compute-cb@3 (SIDs 0x1003/0x1083/0x1063) */
+
+#define QCOM_FASTRPC_SCALARS(method, inbufs, outbufs) \
+    ((((uint32_t)(method) & 0x1fu) << 24) | (((uint32_t)(inbufs) & 0xffu) << 16) | (((uint32_t)(outbufs) & 0xffu) << 8))
+
+#pragma pack(push, 1)
+
+typedef struct {
+    uint64_t pv;
+    uint64_t len;
+} QcomFastrpcRemoteBuf;
+
+typedef struct {
+    uint32_t num;
+    uint32_t pgidx;
+} QcomFastrpcInvokeBuf;
+
+typedef struct {
+    uint64_t addr;
+    uint64_t size;
+} QcomFastrpcPhyPage;
+
+typedef struct {
+    int32_t  client_id;
+    int32_t  tid;
+    uint64_t ctx;
+    uint32_t handle;
+    uint32_t sc;
+    uint64_t addr;
+    uint64_t size;
+} QcomFastrpcMsg;
+
+typedef struct {
+    uint64_t ctx;
+    int32_t  retval;
+} QcomFastrpcInvokeRsp;
+
+#pragma pack(pop)
+
+static inline uint32_t qcom_fastrpc_align_up(uint32_t v, uint32_t a)
+{
+    return (v + a - 1u) & ~(a - 1u);
+}
+
+static inline uint32_t qcom_fastrpc_meta_size(uint32_t nscalars)
+{
+    return (uint32_t)(
+        (sizeof(QcomFastrpcRemoteBuf) + sizeof(QcomFastrpcInvokeBuf) + sizeof(QcomFastrpcPhyPage)) * nscalars +
+        sizeof(uint64_t) * QCOM_FASTRPC_MAX_FDLIST +
+        sizeof(uint32_t) * QCOM_FASTRPC_MAX_CRCLIST +
+        sizeof(uint32_t));
+}
+
+static inline uint64_t qcom_fastrpc_iova(uint64_t pa)
+{
+    return (QCOM_FASTRPC_SID_INDEX << 32) | (pa & 0xffffffffull);
+}
+
+static inline int qcom_fastrpc_parse_rsp(const uint8_t *data, uint32_t len, uint64_t *out_ctx, int32_t *out_rv)
+{
+    if (!data || len < sizeof(QcomFastrpcInvokeRsp)) return -1;
+    const QcomFastrpcInvokeRsp *rsp = (const QcomFastrpcInvokeRsp *)data;
+    if (out_ctx) *out_ctx = rsp->ctx;
+    if (out_rv) *out_rv = rsp->retval;
+    return 0;
+}
+
+static inline int qcom_fastrpc_build_attach_pd(
+    uint8_t *page_va, uint64_t page_pa, uint32_t seq, int32_t client_id, uint32_t pd, QcomFastrpcMsg *out_msg)
+{
+    if (!page_va || !page_pa || !out_msg || (page_pa & (QCOM_FASTRPC_PAGE_SIZE - 1u)) != 0u) return -1;
+    for (uint32_t i = 0; i < QCOM_FASTRPC_PAGE_SIZE; ++i) page_va[i] = 0;
+
+    const uint32_t metalen = qcom_fastrpc_meta_size(1u);
+    const uint32_t arg_off = qcom_fastrpc_align_up(metalen, QCOM_FASTRPC_ALIGN);
+    if (arg_off + 16u > QCOM_FASTRPC_PAGE_SIZE) return -1;
+
+    QcomFastrpcRemoteBuf *rpra = (QcomFastrpcRemoteBuf *)page_va;
+    QcomFastrpcInvokeBuf *list = (QcomFastrpcInvokeBuf *)(rpra + 1);
+    QcomFastrpcPhyPage   *pgs  = (QcomFastrpcPhyPage *)(list + 1);
+    const uint64_t iova = qcom_fastrpc_iova(page_pa);
+
+    rpra[0].pv  = (uint64_t)arg_off;
+    rpra[0].len = sizeof(int32_t);
+    list[0].num = 1u;
+    list[0].pgidx = 0u;
+    pgs[0].addr = iova;
+    pgs[0].size = QCOM_FASTRPC_PAGE_SIZE;
+
+    *(int32_t *)(page_va + arg_off) = client_id;
+
+    out_msg->client_id = 0; /* kernel invoke */
+    out_msg->tid       = 1;
+    out_msg->ctx       = ((uint64_t)(seq ? seq : 1u) << 16) | (uint64_t)(pd & 0x3u);
+    out_msg->handle    = QCOM_FASTRPC_INIT_HANDLE;
+    out_msg->sc        = QCOM_FASTRPC_SCALARS(QCOM_FASTRPC_RMID_INIT_ATTACH, 1u, 0u);
+    out_msg->addr      = iova;
+    out_msg->size      = QCOM_FASTRPC_PAGE_SIZE;
+    return 0;
+}
+
+static inline int qcom_fastrpc_build_attach_sns(
+    uint8_t *page_va, uint64_t page_pa, uint32_t seq, int32_t client_id, QcomFastrpcMsg *out_msg)
+{
+    return qcom_fastrpc_build_attach_pd(page_va, page_pa, seq, client_id, QCOM_FASTRPC_PD_SENSORS, out_msg);
+}
+
+static inline int qcom_fastrpc_build_remotectl_open(
+    uint8_t *page_va, uint64_t page_pa, uint32_t seq, int32_t client_id, uint32_t pd,
+    const char *name, uint32_t *out0_off_ret, QcomFastrpcMsg *out_msg)
+{
+    if (!page_va || !page_pa || !name || !out_msg || (page_pa & (QCOM_FASTRPC_PAGE_SIZE - 1u)) != 0u) return -1;
+    uint32_t nlen = 0;
+    while (name[nlen] && nlen < 120u) ++nlen;
+    const uint32_t str_bytes = nlen + 1u;
+    const uint32_t err_bytes = 64u;
+    for (uint32_t i = 0; i < QCOM_FASTRPC_PAGE_SIZE; ++i) page_va[i] = 0;
+
+    const uint32_t metalen = qcom_fastrpc_meta_size(4u);
+    const uint32_t off0 = qcom_fastrpc_align_up(metalen, QCOM_FASTRPC_ALIGN);
+    const uint32_t off1 = qcom_fastrpc_align_up(off0 + 8u, QCOM_FASTRPC_ALIGN);
+    const uint32_t off2 = qcom_fastrpc_align_up(off1 + str_bytes, QCOM_FASTRPC_ALIGN);
+    const uint32_t off3 = qcom_fastrpc_align_up(off2 + 8u, QCOM_FASTRPC_ALIGN);
+    if (off3 + err_bytes > QCOM_FASTRPC_PAGE_SIZE) return -1;
+
+    QcomFastrpcRemoteBuf *rpra = (QcomFastrpcRemoteBuf *)page_va;
+    QcomFastrpcInvokeBuf *list = (QcomFastrpcInvokeBuf *)(rpra + 4);
+    QcomFastrpcPhyPage   *pgs  = (QcomFastrpcPhyPage *)(list + 4);
+    const uint64_t iova = qcom_fastrpc_iova(page_pa);
+
+    rpra[0].pv = off0; rpra[0].len = 8u;
+    rpra[1].pv = off1; rpra[1].len = str_bytes;
+    rpra[2].pv = off2; rpra[2].len = 8u;
+    rpra[3].pv = off3; rpra[3].len = err_bytes;
+
+    for (uint32_t i = 0; i < 4u; ++i) {
+        list[i].num = 1u;
+        list[i].pgidx = i;
+        pgs[i].addr = iova;
+        pgs[i].size = QCOM_FASTRPC_PAGE_SIZE;
+    }
+
+    uint32_t *in0 = (uint32_t *)(page_va + off0);
+    in0[0] = str_bytes;
+    in0[1] = err_bytes;
+    for (uint32_t i = 0; i < nlen; ++i) page_va[off1 + i] = (uint8_t)name[i];
+    page_va[off1 + nlen] = 0;
+
+    if (out0_off_ret) *out0_off_ret = off2;
+
+    out_msg->client_id = client_id;
+    out_msg->tid       = client_id;
+    out_msg->ctx       = ((uint64_t)(seq ? seq : 1u) << 16) | (uint64_t)(pd & 0x3u);
+    out_msg->handle    = 0u; /* remotectl handle */
+    out_msg->sc        = QCOM_FASTRPC_SCALARS(0u, 2u, 2u);
+    out_msg->addr      = iova;
+    out_msg->size      = QCOM_FASTRPC_PAGE_SIZE;
+    return 0;
+}
+
+static inline int qcom_fastrpc_build_invoke0(
+    uint8_t *page_va, uint64_t page_pa, uint32_t seq, int32_t client_id, uint32_t pd,
+    uint32_t handle, uint32_t mid, QcomFastrpcMsg *out_msg)
+{
+    if (!page_va || !page_pa || !out_msg || (page_pa & (QCOM_FASTRPC_PAGE_SIZE - 1u)) != 0u) return -1;
+    for (uint32_t i = 0; i < QCOM_FASTRPC_PAGE_SIZE; ++i) page_va[i] = 0;
+    const uint64_t iova = qcom_fastrpc_iova(page_pa);
+
+    out_msg->client_id = client_id;
+    out_msg->tid       = client_id;
+    out_msg->ctx       = ((uint64_t)(seq ? seq : 1u) << 16) | (uint64_t)(pd & 0x3u);
+    out_msg->handle    = handle;
+    out_msg->sc        = QCOM_FASTRPC_SCALARS(mid, 0u, 0u);
+    out_msg->addr      = iova;
+    out_msg->size      = QCOM_FASTRPC_PAGE_SIZE;
+    return 0;
+}
+
+#endif /* QCOM_FASTRPC_PROTO_H */

@@ -1,1 +1,57 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KI2luY2x1ZGUgPGFzc2VydC5oPgojaW5jbHVkZSA8c3RkaW50Lmg+CiNpbmNsdWRlIDxzdGRsaWIuaD4KI2luY2x1ZGUgPHN0cmluZy5oPgojaW5jbHVkZSA8c3RkaW8uaD4KI2luY2x1ZGUgIi4uLy4uL2RyaXZlcnMvTmF0aXZlVG91Y2hJRC9GaW5nZXJwcmludERiLmgiCnN0YXRpYyB1aW50OF90ICpzb3VyY2U7CnN0YXRpYyB1aW50MzJfdCBjdXJzb3IsIHRvdGFsX2J5dGVzLCBjYWxsczsKc3RhdGljIGludCBsb2FkaW5nLCBhY3RpdmUsIGNvcnJ1cHQ7CnN0YXRpYyBpbnQgc2VuZF9tb2NrKGludCBmZCwgdWludDhfdCAqcGFja2V0LCB1aW50MzJfdCBzaXplLCBpbnQzMl90ICpzdGF0dXMpIHsKICAgICh2b2lkKWZkOyArK2NhbGxzOwogICAgYXNzZXJ0KHNpemUgPj0gMTI4ICYmIHNpemUgPD0gNDA5Nik7CiAgICBhc3NlcnQoc2hlbmdfZnBfZ2V0X2xlMzIocGFja2V0KSA9PSBTSEVOR19GUF9UQV9UQVJHRVRfREIpOwogICAgdWludDMyX3QgY21kID0gc2hlbmdfZnBfZ2V0X2xlMzIocGFja2V0ICsgNCk7CiAgICAqc3RhdHVzID0gMDsKICAgIGlmIChjbWQgPT0gMTUpIHsgYWN0aXZlID0gMDsgcmV0dXJuIDA7IH0KICAgIGlmIChjbWQgPT0gMTQpIHsKICAgICAgICBhY3RpdmUgPSAxOyBjdXJzb3IgPSAwOwogICAgICAgIGxvYWRpbmcgPSBzaGVuZ19mcF9nZXRfbGUzMihwYWNrZXQgKyAweDE4KSAhPSAwOwogICAgICAgIGFzc2VydChzaGVuZ19mcF9nZXRfbGUzMihwYWNrZXQgKyAweDFjKSA9PSB0b3RhbF9ieXRlcyk7CiAgICAgICAgcmV0dXJuIDA7CiAgICB9CiAgICBhc3NlcnQoYWN0aXZlICYmIGNtZCA9PSAobG9hZGluZyA/IDE3dSA6IDE2dSkpOwogICAgdWludDMyX3QgbiA9IHNoZW5nX2ZwX2dldF9sZTMyKHBhY2tldCArIDB4MTQpOwogICAgYXNzZXJ0KG4gJiYgbiA8PSB0b3RhbF9ieXRlcyAtIGN1cnNvciAmJiBuICsgMHgxOCA8PSBzaXplKTsKICAgIGlmIChsb2FkaW5nKSBhc3NlcnQoIW1lbWNtcChwYWNrZXQgKyAweDE4LCBzb3VyY2UgKyBjdXJzb3IsIG4pKTsKICAgIGVsc2UgbWVtY3B5KHBhY2tldCArIDB4MTgsIHNvdXJjZSArIGN1cnNvciwgbik7CiAgICBjdXJzb3IgKz0gbjsKICAgICpzdGF0dXMgPSAoaW50MzJfdCkodG90YWxfYnl0ZXMgLSBjdXJzb3IpICsgY29ycnVwdDsKICAgIHJldHVybiAwOwp9CmludCBtYWluKHZvaWQpIHsKICAgIGNvbnN0IHVpbnQzMl90IHNpemVzW10gPSB7MSwgNDA2NCwgNDA2NSwgNzcyNDk1LCBTSEVOR19GUF9EQl9NQVhfQllURVN9OwogICAgZm9yICh1bnNpZ25lZCBpID0gMDsgaSA8IHNpemVvZiBzaXplcyAvIHNpemVvZiBzaXplc1swXTsgKytpKSB7CiAgICAgICAgdG90YWxfYnl0ZXMgPSBzaXplc1tpXTsgc291cmNlID0gbWFsbG9jKHRvdGFsX2J5dGVzKTsgdWludDhfdCAqb3V0ID0gY2FsbG9jKDEsdG90YWxfYnl0ZXMpOwogICAgICAgIGFzc2VydChzb3VyY2UgJiYgb3V0KTsKICAgICAgICBmb3IgKHVpbnQzMl90IGo9MDtqPHRvdGFsX2J5dGVzOysraikgc291cmNlW2pdPSh1aW50OF90KShqKjM3dSk7CiAgICAgICAgYXNzZXJ0KCFzaGVuZ19mcF9kYl90cmFuc2ZlcigwLG91dCx0b3RhbF9ieXRlcywwLHNlbmRfbW9jaykpOwogICAgICAgIGFzc2VydCghYWN0aXZlICYmIGN1cnNvcj09dG90YWxfYnl0ZXMgJiYgIW1lbWNtcChzb3VyY2Usb3V0LHRvdGFsX2J5dGVzKSk7CiAgICAgICAgYXNzZXJ0KCFzaGVuZ19mcF9kYl90cmFuc2ZlcigwLHNvdXJjZSx0b3RhbF9ieXRlcywxLHNlbmRfbW9jaykpOwogICAgICAgIGNvcnJ1cHQ9MTsgYXNzZXJ0KHNoZW5nX2ZwX2RiX3RyYW5zZmVyKDAsb3V0LHRvdGFsX2J5dGVzLDAsc2VuZF9tb2NrKSk7CiAgICAgICAgYXNzZXJ0KCFhY3RpdmUpOyBjb3JydXB0PTA7CiAgICAgICAgZnJlZShzb3VyY2UpOyBmcmVlKG91dCk7CiAgICB9CiAgICB1aW50OF90IGJ5dGU9MTsgdW5zaWduZWQgYmVmb3JlPWNhbGxzOwogICAgYXNzZXJ0KHNoZW5nX2ZwX2RiX3RyYW5zZmVyKDAsJmJ5dGUsMCwwLHNlbmRfbW9jaykpOwogICAgYXNzZXJ0KHNoZW5nX2ZwX2RiX3RyYW5zZmVyKDAsJmJ5dGUsU0hFTkdfRlBfREJfTUFYX0JZVEVTKzF1LDAsc2VuZF9tb2NrKSk7CiAgICBhc3NlcnQoYmVmb3JlPT1jYWxscyk7CiAgICBjaGFyIHBhdGhbXT0iL3RtcC9maW5nZXJwcmludC1kYi10ZXN0LlhYWFhYWCI7aW50IGZkPW1rc3RlbXAocGF0aCk7YXNzZXJ0KGZkPj0wKTtjbG9zZShmZCk7CiAgICBhc3NlcnQoIXNoZW5nX2ZwX2RiX3N0b3JlKHBhdGgsKHVpbnQ4X3QgKikib3JpZ2luYWwiLDgpKTsKICAgIGFzc2VydChzaGVuZ19mcF9kYl9zdG9yZShwYXRoLCZieXRlLDApKTsKICAgIEZJTEUgKmY9Zm9wZW4ocGF0aCwicmIiKTtjaGFyIGNvbnRlbnRzWzhdO2Fzc2VydChmICYmIGZyZWFkKGNvbnRlbnRzLDEsOCxmKT09OCk7ZmNsb3NlKGYpOwogICAgYXNzZXJ0KCFtZW1jbXAoY29udGVudHMsIm9yaWdpbmFsIiw4KSk7CiAgICBhc3NlcnQoIXNoZW5nX2ZwX2RiX3N0b3JlKHBhdGgsKHVpbnQ4X3QgKikibmV3IiwzKSk7dW5saW5rKHBhdGgpOwogICAgcHV0cygiUEFTUyBEQiBjaHVua3M6IDc3MjQ5NS1ieXRlLzhNaUIgcm91bmQgdHJpcHMsIHJlbWFpbmluZy1jb3VudCB2YWxpZGF0aW9uLCBjYW5jZWxsYXRpb24sIGJvdW5kcyBhbmQgYXRvbWljIHJlcGxhY2VtZW50Iik7Cn0K
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+#include <assert.h>
+#include <stdint.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include "../../drivers/NativeTouchID/FingerprintDb.h"
+static uint8_t *source;
+static uint32_t cursor, total_bytes, calls;
+static int loading, active, corrupt;
+static int send_mock(int fd, uint8_t *packet, uint32_t size, int32_t *status) {
+    (void)fd; ++calls;
+    assert(size >= 128 && size <= 4096);
+    assert(sheng_fp_get_le32(packet) == SHENG_FP_TA_TARGET_DB);
+    uint32_t cmd = sheng_fp_get_le32(packet + 4);
+    *status = 0;
+    if (cmd == 15) { active = 0; return 0; }
+    if (cmd == 14) {
+        active = 1; cursor = 0;
+        loading = sheng_fp_get_le32(packet + 0x18) != 0;
+        assert(sheng_fp_get_le32(packet + 0x1c) == total_bytes);
+        return 0;
+    }
+    assert(active && cmd == (loading ? 17u : 16u));
+    uint32_t n = sheng_fp_get_le32(packet + 0x14);
+    assert(n && n <= total_bytes - cursor && n + 0x18 <= size);
+    if (loading) assert(!memcmp(packet + 0x18, source + cursor, n));
+    else memcpy(packet + 0x18, source + cursor, n);
+    cursor += n;
+    *status = (int32_t)(total_bytes - cursor) + corrupt;
+    return 0;
+}
+int main(void) {
+    const uint32_t sizes[] = {1, 4064, 4065, 772495, SHENG_FP_DB_MAX_BYTES};
+    for (unsigned i = 0; i < sizeof sizes / sizeof sizes[0]; ++i) {
+        total_bytes = sizes[i]; source = malloc(total_bytes); uint8_t *out = calloc(1,total_bytes);
+        assert(source && out);
+        for (uint32_t j=0;j<total_bytes;++j) source[j]=(uint8_t)(j*37u);
+        assert(!sheng_fp_db_transfer(0,out,total_bytes,0,send_mock));
+        assert(!active && cursor==total_bytes && !memcmp(source,out,total_bytes));
+        assert(!sheng_fp_db_transfer(0,source,total_bytes,1,send_mock));
+        corrupt=1; assert(sheng_fp_db_transfer(0,out,total_bytes,0,send_mock));
+        assert(!active); corrupt=0;
+        free(source); free(out);
+    }
+    uint8_t byte=1; unsigned before=calls;
+    assert(sheng_fp_db_transfer(0,&byte,0,0,send_mock));
+    assert(sheng_fp_db_transfer(0,&byte,SHENG_FP_DB_MAX_BYTES+1u,0,send_mock));
+    assert(before==calls);
+    char path[]="/tmp/fingerprint-db-test.XXXXXX";int fd=mkstemp(path);assert(fd>=0);close(fd);
+    assert(!sheng_fp_db_store(path,(uint8_t *)"original",8));
+    assert(sheng_fp_db_store(path,&byte,0));
+    FILE *f=fopen(path,"rb");char contents[8];assert(f && fread(contents,1,8,f)==8);fclose(f);
+    assert(!memcmp(contents,"original",8));
+    assert(!sheng_fp_db_store(path,(uint8_t *)"new",3));unlink(path);
+    puts("PASS DB chunks: 772495-byte/8MiB round trips, remaining-count validation, cancellation, bounds and atomic replacement");
+}

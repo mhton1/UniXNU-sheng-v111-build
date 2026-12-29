@@ -1,1 +1,75 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gSG9zdCB0ZXN0cyBvZiB0aGUgQXBwbGU4MDIxMSBzY2FuIHJlc3VsdCAocGFja2FnZS9XaWZpU2NhblJlc3VsdC5oKTogdGhlIHJlY29yZCBJTzgwMjExIDI2QzUwMzVyIHJlYWRzLCB3aGVyZSBpdCB0YWtlcyB0aGUgdGltZSBhCi8vIG5ldHdvcmsgd2FzIGxhc3QgaGVhcmQgZnJvbSwgYW5kIHdoYXQgYSByZXF1ZXN0IHdpdGggcm9vbSBmb3IgbGVzcyBnZXRzLgojaW5jbHVkZSA8c3RkaW8uaD4KI2luY2x1ZGUgPHN0ZGxpYi5oPgojaW5jbHVkZSA8c3RkZGVmLmg+CiNpbmNsdWRlICIuLi9XaWZpU2NhblJlc3VsdC5oIgoKc3RhdGljIHVuc2lnbmVkIGNoZWNrczsKI2RlZmluZSBDSEVDSyh4KSBkbyB7aWYgKCEoeCkpIHtmcHJpbnRmKHN0ZGVyciwgIiVzOiVkOiAlc1xuIiwgX19GSUxFX18sIF9fTElORV9fLCAjeCk7IGV4aXQoMSk7fSArK2NoZWNrczt9IHdoaWxlICgwKQoKLy8gVGhlIHJlY29yZCBhcyB0aGUgc3lzdGVtIHJlYWRzIGl0LCBieSBvZmZzZXQuCnN0YXRpYyB1aW50NjRfdCB0aW1lc3RhbXBfYXRfMHg4ZDAoY29uc3Qgc3RydWN0IHNoZW5nX3dpZmlfc2Nhbl9yZXN1bHQgKnIpCnsKICAgIHVpbnQ4X3QgcmF3WzB4OGU4XSA9IHswfTsKICAgIHVpbnQ2NF90IHZhbHVlOwogICAgbWVtY3B5KHJhdywgciwgc2l6ZW9mICpyIDwgc2l6ZW9mIHJhdyA/IHNpemVvZiAqciA6IHNpemVvZiByYXcpOwogICAgbWVtY3B5KCZ2YWx1ZSwgcmF3ICsgMHg4ZDAsIHNpemVvZiB2YWx1ZSk7CiAgICByZXR1cm4gdmFsdWU7Cn0KCnN0YXRpYyB2b2lkIHRoZV9yZWNvcmRfaXNfdGhlX29uZV9pbzgwMjExX3JlYWRzKHZvaWQpCnsKICAgIENIRUNLKHNpemVvZihzdHJ1Y3Qgc2hlbmdfd2lmaV9zY2FuX3Jlc3VsdCkgPT0gMHg4ZTgpOwogICAgQ0hFQ0sob2Zmc2V0b2Yoc3RydWN0IHNoZW5nX3dpZmlfc2Nhbl9yZXN1bHQsIHNzaWRfbGVuZ3RoKSA9PSAweDYwKTsKICAgIENIRUNLKG9mZnNldG9mKHN0cnVjdCBzaGVuZ193aWZpX3NjYW5fcmVzdWx0LCBhZ2VfbXMpID09IDB4ODQpOwogICAgQ0hFQ0sob2Zmc2V0b2Yoc3RydWN0IHNoZW5nX3dpZmlfc2Nhbl9yZXN1bHQsIGVsZW1lbnRzX2xlbmd0aCkgPT0gMHg4YSk7CiAgICBDSEVDSyhvZmZzZXRvZihzdHJ1Y3Qgc2hlbmdfd2lmaV9zY2FuX3Jlc3VsdCwgZWxlbWVudHMpID09IDB4OGMpOwogICAgQ0hFQ0soc2l6ZW9mKCgoc3RydWN0IHNoZW5nX3dpZmlfc2Nhbl9yZXN1bHQgKikwKS0+ZWxlbWVudHMpID09IDIwNDgpOwp9CgpzdGF0aWMgdm9pZCB0aGVfdGltZV9oZWFyZF9pc193aGVyZV9jb3Jld2lmaV90YWtlc19pdCh2b2lkKQp7CiAgICBzdGF0aWMgc3RydWN0IHNoZW5nX3dpZmlfc2Nhbl9yZXN1bHQgcjsKICAgIHN0YXRpYyBjb25zdCB1aW50OF90IGVsZW1lbnRzW10gPSB7MCwgNCwgJ2gnLCAnZScsICdsJywgJ2QnfTsKICAgIC8vIFVwIGZvciAzNzY3LjE4MiBzIChzbGVlcCBjb3VudGVkKSwgaGVhcmQgMi41IHMgYWdvOiBDb3JlV2lGaSdzIG5vdyAtIFRJTUVTVEFNUCBpcyAyLjUgcywgbm90IHRoZSAzNzY3IHMgYSB6ZXJvIGdpdmVzLgogICAgY29uc3QgdWludDY0X3Qgbm93ID0gMzc2NzE4MjAwMDAwMHVsbDsKICAgIHNoZW5nX3dpZmlfc2Nhbl9yZXN1bHRfc3RhbXAoJnIsIGVsZW1lbnRzLCBzaXplb2YgZWxlbWVudHMsIDI1MDAsIG5vdywgMHg4ZTgpOwogICAgQ0hFQ0soci5hZ2VfbXMgPT0gMjUwMCk7CiAgICBDSEVDSyh0aW1lc3RhbXBfYXRfMHg4ZDAoJnIpID09IG5vdyAtIDI1MDAwMDAwMDB1bGwpOwogICAgQ0hFQ0soci5lbGVtZW50c19sZW5ndGggPT0gc2l6ZW9mIGVsZW1lbnRzICYmICFtZW1jbXAoci5lbGVtZW50cywgZWxlbWVudHMsIHNpemVvZiBlbGVtZW50cykpOwogICAgLy8gSGVhcmQgdGhpcyBpbnN0YW50LgogICAgc2hlbmdfd2lmaV9zY2FuX3Jlc3VsdF9zdGFtcCgmciwgZWxlbWVudHMsIHNpemVvZiBlbGVtZW50cywgMCwgbm93LCAweDhlOCk7CiAgICBDSEVDSyh0aW1lc3RhbXBfYXRfMHg4ZDAoJnIpID09IG5vdyk7CiAgICAvLyBBbiBhZ2UgcGFzdCB0aGUgY2xvY2sncyBzdGFydCBjYW5ub3QgYmU6IHRoZSBzdGFtcCBzdGF5cyBhdCB0aGUgc3RhcnQuCiAgICBzaGVuZ193aWZpX3NjYW5fcmVzdWx0X3N0YW1wKCZyLCBlbGVtZW50cywgc2l6ZW9mIGVsZW1lbnRzLCA1MDAwLCA0MDAwMDAwMDAwdWxsLCAweDhlOCk7CiAgICBDSEVDSyh0aW1lc3RhbXBfYXRfMHg4ZDAoJnIpID09IDApOwogICAgQ0hFQ0soc2hlbmdfd2lmaV9zY2FuX3RpbWVzdGFtcCgxLCAweGZmZmZmZmZmdSkgPT0gMCk7Cn0KCnN0YXRpYyB2b2lkIGFfc2hvcnRlcl9yZXF1ZXN0X2dldHNfdGhlX2VsZW1lbnRzX2l0X2hhc19yb29tX2Zvcih2b2lkKQp7CiAgICBzdGF0aWMgc3RydWN0IHNoZW5nX3dpZmlfc2Nhbl9yZXN1bHQgcjsKICAgIHN0YXRpYyB1aW50OF90IGVsZW1lbnRzWzMwMDBdOwogICAgZm9yIChzaXplX3QgaSA9IDA7IGkgPCBzaXplb2YgZWxlbWVudHM7ICsraSkgZWxlbWVudHNbaV0gPSAodWludDhfdCkoaSAqIDcgKyAxKTsKICAgIENIRUNLKHNoZW5nX3dpZmlfc2Nhbl9lbGVtZW50c19yb29tKDB4OGU4KSA9PSAyMDQ4KTsKICAgIENIRUNLKHNoZW5nX3dpZmlfc2Nhbl9lbGVtZW50c19yb29tKDExNjQpID09IDEwMjQpOyAgIC8vIHRoZSByZWNvcmQgb2YgZWFybGllciBzeXN0ZW1zCiAgICBDSEVDSyhzaGVuZ193aWZpX3NjYW5fZWxlbWVudHNfcm9vbSgweDhjKSA9PSAwICYmIHNoZW5nX3dpZmlfc2Nhbl9lbGVtZW50c19yb29tKDApID09IDApOwogICAgQ0hFQ0soc2hlbmdfd2lmaV9zY2FuX2VsZW1lbnRzX3Jvb20oMHhmZmZmZmZmZnUpID09IDIwNDgpOwogICAgc2hlbmdfd2lmaV9zY2FuX3Jlc3VsdF9zdGFtcCgmciwgZWxlbWVudHMsIHNpemVvZiBlbGVtZW50cywgMCwgMSwgMHg4ZTgpOwogICAgQ0hFQ0soci5lbGVtZW50c19sZW5ndGggPT0gMjA0OCAmJiAhbWVtY21wKHIuZWxlbWVudHMsIGVsZW1lbnRzLCAyMDQ4KSk7CiAgICBzaGVuZ193aWZpX3NjYW5fcmVzdWx0X3N0YW1wKCZyLCBlbGVtZW50cywgc2l6ZW9mIGVsZW1lbnRzLCAwLCAxLCAxMTY0KTsKICAgIENIRUNLKHIuZWxlbWVudHNfbGVuZ3RoID09IDEwMjQgJiYgIW1lbWNtcChyLmVsZW1lbnRzLCBlbGVtZW50cywgMTAyNCkpOwogICAgc2hlbmdfd2lmaV9zY2FuX3Jlc3VsdF9zdGFtcCgmciwgZWxlbWVudHMsIDMwMCwgMCwgMSwgMTE2NCk7CiAgICBDSEVDSyhyLmVsZW1lbnRzX2xlbmd0aCA9PSAzMDApOwp9CgppbnQgbWFpbih2b2lkKQp7CiAgICB0aGVfcmVjb3JkX2lzX3RoZV9vbmVfaW84MDIxMV9yZWFkcygpOwogICAgdGhlX3RpbWVfaGVhcmRfaXNfd2hlcmVfY29yZXdpZmlfdGFrZXNfaXQoKTsKICAgIGFfc2hvcnRlcl9yZXF1ZXN0X2dldHNfdGhlX2VsZW1lbnRzX2l0X2hhc19yb29tX2ZvcigpOwogICAgcHJpbnRmKCJ3aWZpIHNjYW4gcmVzdWx0OiAldSBjaGVja3NcbiIsIGNoZWNrcyk7CiAgICByZXR1cm4gMDsKfQo=
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Host tests of the Apple80211 scan result (package/WifiScanResult.h): the record IO80211 26C5035r reads, where it takes the time a
+// network was last heard from, and what a request with room for less gets.
+#include <stdio.h>
+#include <stdlib.h>
+#include <stddef.h>
+#include "../WifiScanResult.h"
+
+static unsigned checks;
+#define CHECK(x) do {if (!(x)) {fprintf(stderr, "%s:%d: %s\n", __FILE__, __LINE__, #x); exit(1);} ++checks;} while (0)
+
+// The record as the system reads it, by offset.
+static uint64_t timestamp_at_0x8d0(const struct sheng_wifi_scan_result *r)
+{
+    uint8_t raw[0x8e8] = {0};
+    uint64_t value;
+    memcpy(raw, r, sizeof *r < sizeof raw ? sizeof *r : sizeof raw);
+    memcpy(&value, raw + 0x8d0, sizeof value);
+    return value;
+}
+
+static void the_record_is_the_one_io80211_reads(void)
+{
+    CHECK(sizeof(struct sheng_wifi_scan_result) == 0x8e8);
+    CHECK(offsetof(struct sheng_wifi_scan_result, ssid_length) == 0x60);
+    CHECK(offsetof(struct sheng_wifi_scan_result, age_ms) == 0x84);
+    CHECK(offsetof(struct sheng_wifi_scan_result, elements_length) == 0x8a);
+    CHECK(offsetof(struct sheng_wifi_scan_result, elements) == 0x8c);
+    CHECK(sizeof(((struct sheng_wifi_scan_result *)0)->elements) == 2048);
+}
+
+static void the_time_heard_is_where_corewifi_takes_it(void)
+{
+    static struct sheng_wifi_scan_result r;
+    static const uint8_t elements[] = {0, 4, 'h', 'e', 'l', 'd'};
+    // Up for 3767.182 s (sleep counted), heard 2.5 s ago: CoreWiFi's now - TIMESTAMP is 2.5 s, not the 3767 s a zero gives.
+    const uint64_t now = 3767182000000ull;
+    sheng_wifi_scan_result_stamp(&r, elements, sizeof elements, 2500, now, 0x8e8);
+    CHECK(r.age_ms == 2500);
+    CHECK(timestamp_at_0x8d0(&r) == now - 2500000000ull);
+    CHECK(r.elements_length == sizeof elements && !memcmp(r.elements, elements, sizeof elements));
+    // Heard this instant.
+    sheng_wifi_scan_result_stamp(&r, elements, sizeof elements, 0, now, 0x8e8);
+    CHECK(timestamp_at_0x8d0(&r) == now);
+    // An age past the clock's start cannot be: the stamp stays at the start.
+    sheng_wifi_scan_result_stamp(&r, elements, sizeof elements, 5000, 4000000000ull, 0x8e8);
+    CHECK(timestamp_at_0x8d0(&r) == 0);
+    CHECK(sheng_wifi_scan_timestamp(1, 0xffffffffu) == 0);
+}
+
+static void a_shorter_request_gets_the_elements_it_has_room_for(void)
+{
+    static struct sheng_wifi_scan_result r;
+    static uint8_t elements[3000];
+    for (size_t i = 0; i < sizeof elements; ++i) elements[i] = (uint8_t)(i * 7 + 1);
+    CHECK(sheng_wifi_scan_elements_room(0x8e8) == 2048);
+    CHECK(sheng_wifi_scan_elements_room(1164) == 1024);   // the record of earlier systems
+    CHECK(sheng_wifi_scan_elements_room(0x8c) == 0 && sheng_wifi_scan_elements_room(0) == 0);
+    CHECK(sheng_wifi_scan_elements_room(0xffffffffu) == 2048);
+    sheng_wifi_scan_result_stamp(&r, elements, sizeof elements, 0, 1, 0x8e8);
+    CHECK(r.elements_length == 2048 && !memcmp(r.elements, elements, 2048));
+    sheng_wifi_scan_result_stamp(&r, elements, sizeof elements, 0, 1, 1164);
+    CHECK(r.elements_length == 1024 && !memcmp(r.elements, elements, 1024));
+    sheng_wifi_scan_result_stamp(&r, elements, 300, 0, 1, 1164);
+    CHECK(r.elements_length == 300);
+}
+
+int main(void)
+{
+    the_record_is_the_one_io80211_reads();
+    the_time_heard_is_where_corewifi_takes_it();
+    a_shorter_request_gets_the_elements_it_has_room_for();
+    printf("wifi scan result: %u checks\n", checks);
+    return 0;
+}

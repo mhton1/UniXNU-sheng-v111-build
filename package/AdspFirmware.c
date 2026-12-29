@@ -1,1 +1,182 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gRmlybXdhcmUgZmlsZXMgZm9yIHRoZSByZW1vdGUgcHJvY2Vzc29ycyAodGhleSBhcmUgbmV2ZXIgcGFydCBvZiB0aGUgYnVpbGQpLCBmcm9tIG9uZSBvZiB0d28gcGxhY2VzOgovLyAtICJtb2RlbTpOQU1FIjogdGhlIGRldmljZSdzIG93biBzcGxpdCBpbWFnZSBOQU1FLmIwMCwgTkFNRS5iMDEsIC4uLiBpbiAvaW1hZ2Ugb2YgaXRzIGZpcm13YXJlIHBhcnRpdGlvbiAobW9kZW1fYSwgZWxzZSBtb2RlbV9iKSwgYQovLyAgIEZBVCB2b2x1bWUgcmVhZCBpbiBwbGFjZSB0aHJvdWdoIHRoZSBVRlMgZHJpdmVyIChyZWFkIG9ubHk7IG5vdGhpbmcgaXMgaW5zdGFsbGVkIGFuZCB0aGUgYm9vdCBpbWFnZSBkb2VzIG5vdCBncm93KTsKLy8gLSBhbnkgb3RoZXIgcGF0aDogYSBmaWxlIG9uIGEgbW91bnRlZCB2b2x1bWUgKHN1Y2ggYXMgYWRzcC5tYm4gaW5zdGFsbGVkIGJ5IHRoZSBvd25lciBiZWxvdyAvcHJpdmF0ZS92YXIvZmlybXdhcmUpLCByZWFkIHRocm91Z2ggVkZTLgovLyBQbGFpbiByZWFkcyBvbiB0aGUgY2FsbGVyJ3MgdGhyZWFkOiB0aGUgQURTUCB0aHJlYWQgaXMgdGhlIG9ubHkgY2FsbGVyIGFuZCBpdCBydW5zIG5vIGludGVycnVwdCB3b3JrLCBzbyBhIHNsb3cgcmVhZCBvbmx5IGRlbGF5cyB0aGF0Ci8vIGJyaW5nLXVwLgojaW5jbHVkZSA8c3lzL3BhcmFtLmg+CiNpbmNsdWRlIDxzeXMvc3lzdG0uaD4KI2luY2x1ZGUgPHN5cy9wcm9jLmg+CiNpbmNsdWRlIDxzeXMvdm5vZGUuaD4KI2luY2x1ZGUgPHN5cy91aW8uaD4KI2luY2x1ZGUgPHN5cy9mY250bC5oPgojaW5jbHVkZSA8c3lzL2thdXRoLmg+CiNpbmNsdWRlIDxJT0tpdC9JT0xpYi5oPgojaW5jbHVkZSAiRmF0Vm9sdW1lLmgiCiNpbmNsdWRlICJRY29tTWR0LmgiCgppbnQgc2hlbmdfZndfb3Blbihjb25zdCBjaGFyICpwYXRoLCB2b2lkICoqaGFuZGxlLCB1aW50NjRfdCAqc2l6ZSk7CmludCBzaGVuZ19md19yZWFkKHZvaWQgKmhhbmRsZSwgdWludDY0X3Qgb2Zmc2V0LCB2b2lkICp0bywgc2l6ZV90IGxlbmd0aCk7CnZvaWQgc2hlbmdfZndfY2xvc2Uodm9pZCAqaGFuZGxlKTsKCmV4dGVybiBpbnQgbmF0aXZlX3Vmc19wYXJ0X2ZpbmQoY29uc3QgY2hhciAqbmFtZSwgdWludDMyX3QgKmx1biwgdWludDY0X3QgKmZpcnN0LCB1aW50NjRfdCAqYmxvY2tzKSBfX2F0dHJpYnV0ZV9fKCh3ZWFrX2ltcG9ydCkpOwpleHRlcm4gaW50IG5hdGl2ZV91ZnNfcGFydF9yZWFkKHVpbnQzMl90IGx1biwgdWludDY0X3QgbGJhLCB1aW50MzJfdCBibG9ja3MsIHZvaWQgKmRzdCkgX19hdHRyaWJ1dGVfXygod2Vha19pbXBvcnQpKTsKCi8vIC0tLS0gdGhlIGZpcm13YXJlIHBhcnRpdGlvbiAtLS0tCnN0cnVjdCBwYXJ0aXRpb24gewogICAgdWludDMyX3QgbHVuOwogICAgdWludDY0X3QgZmlyc3Q7CiAgICB1aW50NjRfdCBjYWNoZWQ7ICAvLyBibG9jayBpbiBibG9jayAoVUlOVDY0X01BWDogbm9uZSkKICAgIHVpbnQ4X3QgYmxvY2tbNDA5Nl07Cn07CnN0YXRpYyBzdHJ1Y3QgcGFydGl0aW9uICpnUGFydDsKc3RhdGljIEZhdFZvbHVtZSAqZ1ZvbHVtZTsKCi8vIEJ5dGVzIG9mIHRoZSBwYXJ0aXRpb246IHdob2xlIGJsb2NrcyBzdHJhaWdodCBpbnRvIHRvLCB0aGUgZW5kcyBvZiBhIHJhbmdlIHRocm91Z2ggdGhlIG9uZS1ibG9jayBjYWNoZS4Kc3RhdGljIGludCBwYXJ0aXRpb25SZWFkKHZvaWQgKmNvbnRleHQsIHVpbnQ2NF90IG9mZnNldCwgdm9pZCAqdG8sIHNpemVfdCBsZW5ndGgpCnsKICAgIHN0cnVjdCBwYXJ0aXRpb24gKnAgPSBjb250ZXh0OwogICAgdWludDhfdCAqb3V0ID0gdG87CiAgICB3aGlsZSAobGVuZ3RoKSB7CiAgICAgICAgY29uc3QgdWludDY0X3QgbGJhID0gb2Zmc2V0IC8gNDA5NjsKICAgICAgICBjb25zdCBzaXplX3Qgd2l0aGluID0gKHNpemVfdCkob2Zmc2V0ICUgNDA5Nik7CiAgICAgICAgaWYgKCF3aXRoaW4gJiYgbGVuZ3RoID49IDQwOTYpIHsKICAgICAgICAgICAgY29uc3QgdWludDMyX3QgbiA9IGxlbmd0aCAvIDQwOTYgPiAyNTYgPyAyNTYgOiAodWludDMyX3QpKGxlbmd0aCAvIDQwOTYpOwogICAgICAgICAgICBpZiAoIW5hdGl2ZV91ZnNfcGFydF9yZWFkKHAtPmx1biwgcC0+Zmlyc3QgKyBsYmEsIG4sIG91dCkpIHJldHVybiBFSU87CiAgICAgICAgICAgIG91dCArPSAoc2l6ZV90KW4gKiA0MDk2OyBvZmZzZXQgKz0gKHVpbnQ2NF90KW4gKiA0MDk2OyBsZW5ndGggLT0gKHNpemVfdCluICogNDA5NjsKICAgICAgICAgICAgY29udGludWU7CiAgICAgICAgfQogICAgICAgIGlmIChwLT5jYWNoZWQgIT0gbGJhKSB7CiAgICAgICAgICAgIHAtPmNhY2hlZCA9IFVJTlQ2NF9NQVg7CiAgICAgICAgICAgIGlmICghbmF0aXZlX3Vmc19wYXJ0X3JlYWQocC0+bHVuLCBwLT5maXJzdCArIGxiYSwgMSwgcC0+YmxvY2spKSByZXR1cm4gRUlPOwogICAgICAgICAgICBwLT5jYWNoZWQgPSBsYmE7CiAgICAgICAgfQogICAgICAgIGNvbnN0IHNpemVfdCB0YWtlID0gNDA5NiAtIHdpdGhpbiA8IGxlbmd0aCA/IDQwOTYgLSB3aXRoaW4gOiBsZW5ndGg7CiAgICAgICAgbWVtY3B5KG91dCwgcC0+YmxvY2sgKyB3aXRoaW4sIHRha2UpOwogICAgICAgIG91dCArPSB0YWtlOyBvZmZzZXQgKz0gdGFrZTsgbGVuZ3RoIC09IHRha2U7CiAgICB9CiAgICByZXR1cm4gMDsKfQoKc3RhdGljIGludCBtb3VudFBhcnRpdGlvbih2b2lkKQp7CiAgICBzdGF0aWMgY29uc3QgY2hhciAqY29uc3QgbmFtZXNbXSA9IHsibW9kZW1fYSIsICJtb2RlbV9iIn07CiAgICBpZiAoZ1ZvbHVtZSkgcmV0dXJuIDA7CiAgICBpZiAoIW5hdGl2ZV91ZnNfcGFydF9maW5kIHx8ICFuYXRpdmVfdWZzX3BhcnRfcmVhZCkgcmV0dXJuIEVOWElPOwogICAgc3RydWN0IHBhcnRpdGlvbiAqcCA9IElPTWFsbG9jVHlwZShzdHJ1Y3QgcGFydGl0aW9uKTsKICAgIEZhdFZvbHVtZSAqdiA9IElPTWFsbG9jVHlwZShGYXRWb2x1bWUpOwogICAgaW50IHJjID0gRU5PRU5UOwogICAgZm9yICh1bnNpZ25lZCBpID0gMDsgaSA8IDIgJiYgcmM7ICsraSkgewogICAgICAgIHVpbnQ2NF90IGJsb2NrcyA9IDA7CiAgICAgICAgLy8gRU5YSU8gd2hpbGUgdGhlIFVGUyBkcml2ZXIgaXMgbm90IHJlYWR5IHlldDogdGhlIGNhbGxlciB0cmllcyBhZ2FpbiBsYXRlcgogICAgICAgIGlmICghbmF0aXZlX3Vmc19wYXJ0X2ZpbmQobmFtZXNbaV0sICZwLT5sdW4sICZwLT5maXJzdCwgJmJsb2NrcykpIHtyYyA9IEVOWElPOyBjb250aW51ZTt9CiAgICAgICAgcC0+Y2FjaGVkID0gVUlOVDY0X01BWDsKICAgICAgICByYyA9IGZhdF9tb3VudCh2LCBibG9ja3MgKiA0MDk2LCBwYXJ0aXRpb25SZWFkLCBwKSA/IEVGVFlQRSA6IDA7CiAgICB9CiAgICBpZiAocmMpIHtJT0ZyZWVUeXBlKHAsIHN0cnVjdCBwYXJ0aXRpb24pOyBJT0ZyZWVUeXBlKHYsIEZhdFZvbHVtZSk7IHJldHVybiByYzt9CiAgICBnUGFydCA9IHA7CiAgICBnVm9sdW1lID0gdjsKICAgIHJldHVybiAwOwp9CgpzdHJ1Y3QgbW9kZW1faW1hZ2UgewogICAgUWNvbU1kdFNwbGl0IHNwbGl0OwogICAgRmF0RmlsZSBwaWVjZVtRQ09NX01EVF9NQVhfU0VHTUVOVFNdOwp9OwoKc3RhdGljIGludCBwaWVjZVJlYWQodm9pZCAqY29udGV4dCwgdW5zaWduZWQgcGllY2UsIHVpbnQ2NF90IG9mZnNldCwgdm9pZCAqdG8sIHNpemVfdCBsZW5ndGgpCnsKICAgIHN0cnVjdCBtb2RlbV9pbWFnZSAqbSA9IGNvbnRleHQ7CiAgICByZXR1cm4gZmF0X3JlYWQoZ1ZvbHVtZSwgJm0tPnBpZWNlW3BpZWNlXSwgb2Zmc2V0LCB0bywgbGVuZ3RoKTsKfQoKc3RhdGljIGludCBvcGVuTW9kZW0oY29uc3QgY2hhciAqbmFtZSwgc3RydWN0IG1vZGVtX2ltYWdlICoqaW1hZ2UsIHVpbnQ2NF90ICpzaXplKQp7CiAgICBjaGFyIHBhdGhbNDhdOwogICAgaW50IHJjID0gbW91bnRQYXJ0aXRpb24oKTsKICAgIGlmIChyYykgcmV0dXJuIHJjOwogICAgc3RydWN0IG1vZGVtX2ltYWdlICptID0gSU9NYWxsb2NUeXBlKHN0cnVjdCBtb2RlbV9pbWFnZSk7CiAgICBzbnByaW50ZihwYXRoLCBzaXplb2YgcGF0aCwgImltYWdlLyVzLmIwMCIsIG5hbWUpOwogICAgRmF0RmlsZSBoZWFkZXJzOwogICAgcmMgPSBmYXRfb3BlbihnVm9sdW1lLCBwYXRoLCAmaGVhZGVycyk7CiAgICBpZiAocmMgPT0gRmF0Tm90Rm91bmQpIHJjID0gRU5PRU5UOwogICAgZWxzZSBpZiAocmMpIHJjID0gRUlPOwogICAgZWxzZSBpZiAoaGVhZGVycy5zaXplIDwgNTIgfHwgaGVhZGVycy5zaXplID4gNjQgKiAxMDI0KSByYyA9IEVGVFlQRTsKICAgIHVpbnQ4X3QgKmJ5dGVzID0gcmMgPyBOVUxMIDogSU9NYWxsb2NEYXRhKGhlYWRlcnMuc2l6ZSk7CiAgICBpZiAoIXJjICYmIGZhdF9yZWFkKGdWb2x1bWUsICZoZWFkZXJzLCAwLCBieXRlcywgaGVhZGVycy5zaXplKSkgcmMgPSBFSU87CiAgICBpZiAoIXJjICYmIHFjb21fbWR0X3NwbGl0KCZtLT5zcGxpdCwgYnl0ZXMsIGhlYWRlcnMuc2l6ZSkpIHJjID0gRUZUWVBFOwogICAgaWYgKGJ5dGVzKSBJT0ZyZWVEYXRhKGJ5dGVzLCBoZWFkZXJzLnNpemUpOwogICAgZm9yICh1bnNpZ25lZCBpID0gMDsgIXJjICYmIGkgPCBtLT5zcGxpdC5jb3VudDsgKytpKSB7CiAgICAgICAgaWYgKCFtLT5zcGxpdC5waWVjZVtpXS5zaXplKSBjb250aW51ZTsKICAgICAgICBzbnByaW50ZihwYXRoLCBzaXplb2YgcGF0aCwgImltYWdlLyVzLmIlMDJ1IiwgbmFtZSwgaSk7CiAgICAgICAgaWYgKGZhdF9vcGVuKGdWb2x1bWUsIHBhdGgsICZtLT5waWVjZVtpXSkpIHJjID0gRU5PRU5UOwogICAgICAgIGVsc2UgaWYgKG0tPnBpZWNlW2ldLnNpemUgPCBtLT5zcGxpdC5waWVjZVtpXS5zaXplKSByYyA9IEVGVFlQRTsKICAgIH0KICAgIGlmIChyYykge0lPRnJlZVR5cGUobSwgc3RydWN0IG1vZGVtX2ltYWdlKTsgcmV0dXJuIHJjO30KICAgICppbWFnZSA9IG07CiAgICAqc2l6ZSA9IG0tPnNwbGl0LnNpemU7CiAgICByZXR1cm4gMDsKfQoKLy8gLS0tLSBib3RoIGtpbmRzIC0tLS0Kc3RydWN0IHNoZW5nX2Z3IHsKICAgIHZub2RlX3Qgdm5vZGU7CiAgICBzdHJ1Y3QgbW9kZW1faW1hZ2UgKm1vZGVtOwp9OwoKaW50IHNoZW5nX2Z3X29wZW4oY29uc3QgY2hhciAqcGF0aCwgdm9pZCAqKmhhbmRsZSwgdWludDY0X3QgKnNpemUpCnsKICAgIHN0cnVjdCBzaGVuZ19mdyAqZncgPSBJT01hbGxvY1R5cGUoc3RydWN0IHNoZW5nX2Z3KTsKICAgIGludCBlcnJvcjsKICAgIGlmICghc3RybmNtcChwYXRoLCAibW9kZW06IiwgNikpIHsKICAgICAgICBlcnJvciA9IG9wZW5Nb2RlbShwYXRoICsgNiwgJmZ3LT5tb2RlbSwgc2l6ZSk7CiAgICB9IGVsc2UgewogICAgICAgIHZmc19jb250ZXh0X3QgY3R4ID0gdmZzX2NvbnRleHRfa2VybmVsKCk7CiAgICAgICAgc3RydWN0IHZub2RlX2F0dHIgdmE7CiAgICAgICAgZXJyb3IgPSB2bm9kZV9vcGVuKHBhdGgsIEZSRUFELCAwLCAwLCAmZnctPnZub2RlLCBjdHgpOwogICAgICAgIGlmICghZXJyb3IpIHsKICAgICAgICAgICAgVkFUVFJfSU5JVCgmdmEpOwogICAgICAgICAgICBWQVRUUl9XQU5URUQoJnZhLCB2YV9kYXRhX3NpemUpOwogICAgICAgICAgICBpZiAoKGVycm9yID0gdm5vZGVfZ2V0YXR0cihmdy0+dm5vZGUsICZ2YSwgY3R4KSkgfHwgIVZBVFRSX0lTX1NVUFBPUlRFRCgmdmEsIHZhX2RhdGFfc2l6ZSkgfHwgIXZhLnZhX2RhdGFfc2l6ZSkgewogICAgICAgICAgICAgICAgdm5vZGVfY2xvc2UoZnctPnZub2RlLCBGUkVBRCwgY3R4KTsKICAgICAgICAgICAgICAgIGZ3LT52bm9kZSA9IE5VTExWUDsKICAgICAgICAgICAgICAgIGlmICghZXJyb3IpIGVycm9yID0gRUZUWVBFOwogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgKnNpemUgPSB2YS52YV9kYXRhX3NpemU7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CiAgICBpZiAoZXJyb3IpIHtJT0ZyZWVUeXBlKGZ3LCBzdHJ1Y3Qgc2hlbmdfZncpOyByZXR1cm4gZXJyb3I7fQogICAgKmhhbmRsZSA9IGZ3OwogICAgcmV0dXJuIDA7Cn0KCmludCBzaGVuZ19md19yZWFkKHZvaWQgKmhhbmRsZSwgdWludDY0X3Qgb2Zmc2V0LCB2b2lkICp0bywgc2l6ZV90IGxlbmd0aCkKewogICAgc3RydWN0IHNoZW5nX2Z3ICpmdyA9IGhhbmRsZTsKICAgIGlmIChmdy0+bW9kZW0pIHJldHVybiBxY29tX21kdF9zcGxpdF9yZWFkKCZmdy0+bW9kZW0tPnNwbGl0LCBwaWVjZVJlYWQsIGZ3LT5tb2RlbSwgb2Zmc2V0LCB0bywgbGVuZ3RoKSA/IEVJTyA6IDA7CiAgICB2ZnNfY29udGV4dF90IGN0eCA9IHZmc19jb250ZXh0X2tlcm5lbCgpOwogICAgdWludDhfdCAqb3V0ID0gKHVpbnQ4X3QgKil0bzsKICAgIHdoaWxlIChsZW5ndGgpIHsKICAgICAgICBjb25zdCBpbnQgd2FudCA9IGxlbmd0aCA+ICgxdSA8PCAzMCkgPyAoMSA8PCAzMCkgOiAoaW50KWxlbmd0aDsKICAgICAgICBpbnQgcmVzaWQgPSB3YW50OwogICAgICAgIGNvbnN0IGludCBlcnJvciA9IHZuX3Jkd3IoVUlPX1JFQUQsIGZ3LT52bm9kZSwgKGNhZGRyX3Qpb3V0LCB3YW50LCAob2ZmX3Qpb2Zmc2V0LCBVSU9fU1lTU1BBQ0UsIElPX05PQVVUSCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZmc19jb250ZXh0X3VjcmVkKGN0eCksICZyZXNpZCwgdmZzX2NvbnRleHRfcHJvYyhjdHgpKTsKICAgICAgICBpZiAoZXJyb3IpIHJldHVybiBlcnJvcjsKICAgICAgICBpZiAocmVzaWQgPT0gd2FudCkgcmV0dXJuIEVJTzsgIC8qIGVuZCBvZiBmaWxlIGJlZm9yZSB0aGUgYnl0ZXMgYXNrZWQgZm9yICovCiAgICAgICAgb3V0ICs9IHdhbnQgLSByZXNpZDsKICAgICAgICBvZmZzZXQgKz0gKHVpbnQ2NF90KSh3YW50IC0gcmVzaWQpOwogICAgICAgIGxlbmd0aCAtPSAoc2l6ZV90KSh3YW50IC0gcmVzaWQpOwogICAgfQogICAgcmV0dXJuIDA7Cn0KCnZvaWQgc2hlbmdfZndfY2xvc2Uodm9pZCAqaGFuZGxlKQp7CiAgICBzdHJ1Y3Qgc2hlbmdfZncgKmZ3ID0gaGFuZGxlOwogICAgaWYgKCFmdykgcmV0dXJuOwogICAgaWYgKGZ3LT5tb2RlbSkgSU9GcmVlVHlwZShmdy0+bW9kZW0sIHN0cnVjdCBtb2RlbV9pbWFnZSk7CiAgICBpZiAoZnctPnZub2RlKSB2bm9kZV9jbG9zZShmdy0+dm5vZGUsIEZSRUFELCB2ZnNfY29udGV4dF9rZXJuZWwoKSk7CiAgICBJT0ZyZWVUeXBlKGZ3LCBzdHJ1Y3Qgc2hlbmdfZncpOwp9Cg==
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Firmware files for the remote processors (they are never part of the build), from one of two places:
+// - "modem:NAME": the device's own split image NAME.b00, NAME.b01, ... in /image of its firmware partition (modem_a, else modem_b), a
+//   FAT volume read in place through the UFS driver (read only; nothing is installed and the boot image does not grow);
+// - any other path: a file on a mounted volume (such as adsp.mbn installed by the owner below /private/var/firmware), read through VFS.
+// Plain reads on the caller's thread: the ADSP thread is the only caller and it runs no interrupt work, so a slow read only delays that
+// bring-up.
+#include <sys/param.h>
+#include <sys/systm.h>
+#include <sys/proc.h>
+#include <sys/vnode.h>
+#include <sys/uio.h>
+#include <sys/fcntl.h>
+#include <sys/kauth.h>
+#include <IOKit/IOLib.h>
+#include "FatVolume.h"
+#include "QcomMdt.h"
+
+int sheng_fw_open(const char *path, void **handle, uint64_t *size);
+int sheng_fw_read(void *handle, uint64_t offset, void *to, size_t length);
+void sheng_fw_close(void *handle);
+
+extern int native_ufs_part_find(const char *name, uint32_t *lun, uint64_t *first, uint64_t *blocks) __attribute__((weak_import));
+extern int native_ufs_part_read(uint32_t lun, uint64_t lba, uint32_t blocks, void *dst) __attribute__((weak_import));
+
+// ---- the firmware partition ----
+struct partition {
+    uint32_t lun;
+    uint64_t first;
+    uint64_t cached;  // block in block (UINT64_MAX: none)
+    uint8_t block[4096];
+};
+static struct partition *gPart;
+static FatVolume *gVolume;
+
+// Bytes of the partition: whole blocks straight into to, the ends of a range through the one-block cache.
+static int partitionRead(void *context, uint64_t offset, void *to, size_t length)
+{
+    struct partition *p = context;
+    uint8_t *out = to;
+    while (length) {
+        const uint64_t lba = offset / 4096;
+        const size_t within = (size_t)(offset % 4096);
+        if (!within && length >= 4096) {
+            const uint32_t n = length / 4096 > 256 ? 256 : (uint32_t)(length / 4096);
+            if (!native_ufs_part_read(p->lun, p->first + lba, n, out)) return EIO;
+            out += (size_t)n * 4096; offset += (uint64_t)n * 4096; length -= (size_t)n * 4096;
+            continue;
+        }
+        if (p->cached != lba) {
+            p->cached = UINT64_MAX;
+            if (!native_ufs_part_read(p->lun, p->first + lba, 1, p->block)) return EIO;
+            p->cached = lba;
+        }
+        const size_t take = 4096 - within < length ? 4096 - within : length;
+        memcpy(out, p->block + within, take);
+        out += take; offset += take; length -= take;
+    }
+    return 0;
+}
+
+static int mountPartition(void)
+{
+    static const char *const names[] = {"modem_a", "modem_b"};
+    if (gVolume) return 0;
+    if (!native_ufs_part_find || !native_ufs_part_read) return ENXIO;
+    struct partition *p = IOMallocType(struct partition);
+    FatVolume *v = IOMallocType(FatVolume);
+    int rc = ENOENT;
+    for (unsigned i = 0; i < 2 && rc; ++i) {
+        uint64_t blocks = 0;
+        // ENXIO while the UFS driver is not ready yet: the caller tries again later
+        if (!native_ufs_part_find(names[i], &p->lun, &p->first, &blocks)) {rc = ENXIO; continue;}
+        p->cached = UINT64_MAX;
+        rc = fat_mount(v, blocks * 4096, partitionRead, p) ? EFTYPE : 0;
+    }
+    if (rc) {IOFreeType(p, struct partition); IOFreeType(v, FatVolume); return rc;}
+    gPart = p;
+    gVolume = v;
+    return 0;
+}
+
+struct modem_image {
+    QcomMdtSplit split;
+    FatFile piece[QCOM_MDT_MAX_SEGMENTS];
+};
+
+static int pieceRead(void *context, unsigned piece, uint64_t offset, void *to, size_t length)
+{
+    struct modem_image *m = context;
+    return fat_read(gVolume, &m->piece[piece], offset, to, length);
+}
+
+static int openModem(const char *name, struct modem_image **image, uint64_t *size)
+{
+    char path[48];
+    int rc = mountPartition();
+    if (rc) return rc;
+    struct modem_image *m = IOMallocType(struct modem_image);
+    snprintf(path, sizeof path, "image/%s.b00", name);
+    FatFile headers;
+    rc = fat_open(gVolume, path, &headers);
+    if (rc == FatNotFound) rc = ENOENT;
+    else if (rc) rc = EIO;
+    else if (headers.size < 52 || headers.size > 64 * 1024) rc = EFTYPE;
+    uint8_t *bytes = rc ? NULL : IOMallocData(headers.size);
+    if (!rc && fat_read(gVolume, &headers, 0, bytes, headers.size)) rc = EIO;
+    if (!rc && qcom_mdt_split(&m->split, bytes, headers.size)) rc = EFTYPE;
+    if (bytes) IOFreeData(bytes, headers.size);
+    for (unsigned i = 0; !rc && i < m->split.count; ++i) {
+        if (!m->split.piece[i].size) continue;
+        snprintf(path, sizeof path, "image/%s.b%02u", name, i);
+        if (fat_open(gVolume, path, &m->piece[i])) rc = ENOENT;
+        else if (m->piece[i].size < m->split.piece[i].size) rc = EFTYPE;
+    }
+    if (rc) {IOFreeType(m, struct modem_image); return rc;}
+    *image = m;
+    *size = m->split.size;
+    return 0;
+}
+
+// ---- both kinds ----
+struct sheng_fw {
+    vnode_t vnode;
+    struct modem_image *modem;
+};
+
+int sheng_fw_open(const char *path, void **handle, uint64_t *size)
+{
+    struct sheng_fw *fw = IOMallocType(struct sheng_fw);
+    int error;
+    if (!strncmp(path, "modem:", 6)) {
+        error = openModem(path + 6, &fw->modem, size);
+    } else {
+        vfs_context_t ctx = vfs_context_kernel();
+        struct vnode_attr va;
+        error = vnode_open(path, FREAD, 0, 0, &fw->vnode, ctx);
+        if (!error) {
+            VATTR_INIT(&va);
+            VATTR_WANTED(&va, va_data_size);
+            if ((error = vnode_getattr(fw->vnode, &va, ctx)) || !VATTR_IS_SUPPORTED(&va, va_data_size) || !va.va_data_size) {
+                vnode_close(fw->vnode, FREAD, ctx);
+                fw->vnode = NULLVP;
+                if (!error) error = EFTYPE;
+            } else {
+                *size = va.va_data_size;
+            }
+        }
+    }
+    if (error) {IOFreeType(fw, struct sheng_fw); return error;}
+    *handle = fw;
+    return 0;
+}
+
+int sheng_fw_read(void *handle, uint64_t offset, void *to, size_t length)
+{
+    struct sheng_fw *fw = handle;
+    if (fw->modem) return qcom_mdt_split_read(&fw->modem->split, pieceRead, fw->modem, offset, to, length) ? EIO : 0;
+    vfs_context_t ctx = vfs_context_kernel();
+    uint8_t *out = (uint8_t *)to;
+    while (length) {
+        const int want = length > (1u << 30) ? (1 << 30) : (int)length;
+        int resid = want;
+        const int error = vn_rdwr(UIO_READ, fw->vnode, (caddr_t)out, want, (off_t)offset, UIO_SYSSPACE, IO_NOAUTH,
+                                  vfs_context_ucred(ctx), &resid, vfs_context_proc(ctx));
+        if (error) return error;
+        if (resid == want) return EIO;  /* end of file before the bytes asked for */
+        out += want - resid;
+        offset += (uint64_t)(want - resid);
+        length -= (size_t)(want - resid);
+    }
+    return 0;
+}
+
+void sheng_fw_close(void *handle)
+{
+    struct sheng_fw *fw = handle;
+    if (!fw) return;
+    if (fw->modem) IOFreeType(fw->modem, struct modem_image);
+    if (fw->vnode) vnode_close(fw->vnode, FREAD, vfs_context_kernel());
+    IOFreeType(fw, struct sheng_fw);
+}

@@ -1,1 +1,468 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKI2lmbmRlZiBTSEVOR19DUFVfRlJFUV9TTkFQU0hPVF9ICiNkZWZpbmUgU0hFTkdfQ1BVX0ZSRVFfU05BUFNIT1RfSAojaW5jbHVkZSA8c3RkZGVmLmg+CiNpbmNsdWRlIDxzdGRpbnQuaD4KI2lmbmRlZiBfX2NwbHVzcGx1cwojaW5jbHVkZSA8c3RkYm9vbC5oPgojZW5kaWYKCmVudW0geyBTSEVOR19DUFVGUkVRX1NOQVBTSE9UX1RFWFQgPSAyMDQ4IH07CmVudW0gewogICAgU0hFTkdfQ1BVRlJFUV9MVVRfVkVSU0lPTiA9IDIsCiAgICBTSEVOR19DUFVGUkVRX0xVVF9ET01BSU5TID0gMywKICAgIFNIRU5HX0NQVUZSRVFfTFVUX0VOVFJJRVMgPSA0MCwKICAgIFNIRU5HX0NQVUZSRVFfTFVUX0ZMQUdfQ0FQVFVSRUQgPSAxdSA8PCAwLAogICAgU0hFTkdfQ1BVRlJFUV9MVVRfRkxBR19FTkFCTEVEID0gMXUgPDwgMSwKICAgIFNIRU5HX0NQVUZSRVFfTFVUX0ZMQUdfRFVQTElDQVRFX0ZSRVFVRU5DWSA9IDF1IDw8IDIKfTsKI2RlZmluZSBTSEVOR19DUFVGUkVRX0xVVF9OT19EVVBMSUNBVEVfSU5ERVggVUlOVDMyX0MoMHhmZmZmZmZmZikKCmVudW0gewogICAgU0hFTkdfQ1BVRlJFUV9QTV9BVVRPID0gMHUsCiAgICBTSEVOR19DUFVGUkVRX1BNX0xPV19QT1dFUiA9IDF1LAogICAgU0hFTkdfQ1BVRlJFUV9QTV9ISUdIX1BPV0VSID0gMnUsCiAgICBTSEVOR19DUFVGUkVRX0hJRF9OT05FID0gMHUsCiAgICBTSEVOR19DUFVGUkVRX0hJRF9HRU5UTEUgPSAxdSwKICAgIFNIRU5HX0NQVUZSRVFfSElEX0ZVTEwgPSAydSwKICAgIFNIRU5HX0NQVUZSRVFfTDNfTUlOID0gMHUsCiAgICBTSEVOR19DUFVGUkVRX0wzX0FEQVBUSVZFID0gMXUsCiAgICBTSEVOR19DUFVGUkVRX0wzX01BWCA9IDJ1LAogICAgU0hFTkdfQ1BVRlJFUV9MUE1fRDFfTUFYX0tIWiA9IDE2MDAwMDB1LAogICAgU0hFTkdfQ1BVRlJFUV9MUE1fRDJfTUFYX0tIWiA9IDE4MDAwMDB1LAogICAgU0hFTkdfQ1BVRlJFUV9QQU5FTF9PRkZfRDFfTUFYX0tIWiA9IDE0MDAwMDB1LAogICAgU0hFTkdfQ1BVRlJFUV9QQU5FTF9PRkZfRDJfTUFYX0tIWiA9IDE1MDAwMDB1LAogICAgU0hFTkdfQ1BVRlJFUV9MUE1fSElEX01BWF9NUyA9IDIwMHUsCiAgICBTSEVOR19DUFVGUkVRX0xQTV9ISURfUENUID0gNjB1LAogICAgU0hFTkdfQ1BVRlJFUV9QQU5FTF9QQVJLX09GRiA9IDB1LAogICAgU0hFTkdfQ1BVRlJFUV9QQU5FTF9QQVJLX0VDT1JFUyA9IDF1LAogICAgU0hFTkdfQ1BVRlJFUV9QQU5FTF9QQVJLX0JPT1QgPSAydSwKICAgIFNIRU5HX0NQVUZSRVFfUEFORUxfUEFSS19NQVggPSAydQp9OwojZGVmaW5lIFNIRU5HX0NQVUZSRVFfUEFORUxfUEFSS19IT0xEX05TIFVJTlQ2NF9DKDEwMDAwMDAwMDApCgovKiBFZmZlY3RpdmUgZ292ZXJub3IgcG9saWN5IGNvbXB1dGVkIHB1cmVseSBmcm9tIChwb3dlcl9tb2RlLCBwYW5lbF9vZmYsIHRoZXJtYWxfbGV2ZWwpIGFuZCBib290IGRlZmF1bHRzLiAqLwp0eXBlZGVmIHN0cnVjdCB7CiAgICB1aW50MzJfdCBtYXhfa2h6WzNdOyAgICAgICAgIC8qIDAgPSB1bmNhcHBlZCBub24tdHVyYm8gbWF4OyBvdGhlcndpc2UgZG9tYWluIGQgY2VpbGluZyBpbiBrSHogKi8KICAgIHVpbnQ4X3QgIHRoZXJtYWxfcGN0OyAgICAgICAgLyogcGVyY2VudGFnZSBvZiBub24tdHVyYm8gbWF4IGFsbG93ZWQgdW5kZXIgdGhlcm1hbCBwcmVzc3VyZSAoNDAuLjEwMCkgKi8KICAgIHVpbnQ4X3QgIGFsbG93X3R1cmJvOyAgICAgICAgLyogMCA9IGRpc2FibGUgdHVyYm8gKGwuY291bnQpLCAxID0gYWxsb3cgdHVyYm8gd2hlbiBib29zdEFkbWl0dGVkICovCiAgICB1aW50OF90ICBoaWRfYm9vc3RfbW9kZTsgICAgIC8qIDAgPSBub25lLCAxID0gZ2VudGxlICg2MCUgb2YgZWZmTWF4LCA8PTIwMG1zKSwgMiA9IGZ1bGwgZWZmTWF4ICovCiAgICB1aW50OF90ICBhbGxvd19mcmFtaW5nOyAgICAgIC8qIDAgPSBzdXBwcmVzcyBmcmFtZSBmbG9vcnMsIDEgPSBhcHBseSBmcmFtZV9wY3RbZF0gKi8KICAgIHVpbnQ4X3QgIGFsbG93X3F1aWV0X2Zsb29yOyAgLyogMCA9IHN1cHByZXNzIFAtZG9tYWluIDUwJSBxdWlldCBmbG9vciwgMSA9IGtlZXAgKi8KICAgIHVpbnQ4X3QgIGZyYW1lX3BjdFszXTsgICAgICAgLyogZWZmZWN0aXZlIGZyYW1lIGZsb29yIHBlcmNlbnRhZ2UgZm9yIGQwLCBkMSwgZDIgKi8KICAgIHVpbnQ4X3QgIGwzX21vZGU7ICAgICAgICAgICAgLyogU0hFTkdfQ1BVRlJFUV9MM19NSU4gLyBBREFQVElWRSAvIE1BWCAqLwogICAgdWludDhfdCAgbWVtX2JjbV9tYXhfdGllcjsgICAvKiAwID0gVGllciAwLCAxID0gVGllciAxIChubyBBQ1YpLCAyID0gVGllciAyICsgQUNWICovCiAgICB1aW50OF90ICBzY2hlZF9sb3dfcG93ZXI7ICAgIC8qIDEgPSBiaWFzIEFNUCBQLWNsdXN0ZXIgc2NoZWR1bGVyIHRvd2FyZCBBNzEwIGJlZm9yZSB3YWtpbmcgWDMgKi8KICAgIHVpbnQxNl90IHBvbGxfYWN0aXZlX21zOyAgICAgLyogZ292ZXJub3IgYWN0aXZlIHdpbmRvdyBpbiBtcyAqLwogICAgdWludDE2X3QgcG9sbF9pZGxlX21zOyAgICAgICAvKiBnb3Zlcm5vciBpZGxlIHdpbmRvdyBpbiBtcyAqLwp9IHNoZW5nX2NwdWZyZXFfcG9saWN5OwoKc3RhdGljIGlubGluZSB1aW50OF90IHNoZW5nX2NwdWZyZXFfdThfbWluKHVpbnQ4X3QgYSwgdWludDhfdCBiKQp7CiAgICByZXR1cm4gYSA8IGIgPyBhIDogYjsKfQoKc3RhdGljIGlubGluZSB1aW50MzJfdCBzaGVuZ19jcHVmcmVxX3UzMl9jYXAodWludDMyX3QgY3VyLCB1aW50MzJfdCBjYXApCnsKICAgIGlmIChjYXAgPT0gMHUpIHJldHVybiBjdXI7CiAgICByZXR1cm4gKGN1ciA9PSAwdSB8fCBjYXAgPCBjdXIpID8gY2FwIDogY3VyOwp9CgpzdGF0aWMgaW5saW5lIHVpbnQzMl90IHNoZW5nX2NwdWZyZXFfZWZmZWN0aXZlX2VfZmxvb3Jfa2h6KAogICAgdWludDMyX3QgYmFzZV9lX2Zsb29yX2toeiwKICAgIHVpbnQzMl90IHBhbmVsX29mZiwKICAgIHVpbnQzMl90IHBhbmVsX29mZl9zYXZlKQp7CiAgICByZXR1cm4gKHBhbmVsX29mZiAmJiBwYW5lbF9vZmZfc2F2ZSkgPyAwdSA6IGJhc2VfZV9mbG9vcl9raHo7Cn0KCnN0YXRpYyBpbmxpbmUgdWludDMyX3Qgc2hlbmdfY3B1ZnJlcV9lZmZlY3RpdmVfZV9mbG9vcl9raHpfZXgoCiAgICB1aW50MzJfdCBiYXNlX2VfZmxvb3Jfa2h6LAogICAgdWludDMyX3QgcGFuZWxfb2ZmLAogICAgdWludDMyX3QgcGFuZWxfb2ZmX3NhdmUsCiAgICB1aW50MzJfdCBicmlnaHRfc2F2ZSwKICAgIGludCBicmlnaHRfcXVpZXQpCnsKICAgIGlmIChwYW5lbF9vZmYgJiYgcGFuZWxfb2ZmX3NhdmUpIHJldHVybiAwdTsKICAgIGlmICghcGFuZWxfb2ZmICYmIGJyaWdodF9zYXZlICYmIGJyaWdodF9xdWlldCkgcmV0dXJuIDB1OwogICAgcmV0dXJuIGJhc2VfZV9mbG9vcl9raHo7Cn0KCi8qIFdhdmUgQjEgYnJpZ2h0LXNjcmVlbiBxdWlldCB0cmFja2VyOiBlbnRlcnMgcXVpZXQgYWZ0ZXIgMjAwIG1zIG9mIGxpZ2h0IGJyaWdodC1zY3JlZW4gaWRsZQogKiAobWF4X2J1c3lfcG0gPCAzMDAsIHN1bV9idXN5X3BtIDwgNDUwLCBubyBISUQgYm9vc3QsIG5vIGZyYW1pbmcsIG5vIGFjdGl2ZSBHUFUgcmVuZGVyLCBncHUgPCA1MCBwbSkuCiAqIFRvbGVyYXRlcyBhIHNpbmdsZS13aW5kb3cgc3Bpa2UgKDwgNTAwIHBtKSB3aXRob3V0IHRocmFzaGluZzsgcmVzZXRzIGltbWVkaWF0ZWx5IG9uIEhJRC9HUFUvc3VzdGFpbmVkIGxvYWQuICovCnN0YXRpYyBpbmxpbmUgaW50IHNoZW5nX2NwdWZyZXFfYnJpZ2h0X3F1aWV0X3N0ZXAoCiAgICB1aW50NjRfdCAqcXVpZXRfbnMsCiAgICB1aW50OF90ICpidXJzdF9jb3VudCwKICAgIHVpbnQ2NF90IGR0X25zLAogICAgdWludDMyX3QgYnJpZ2h0X3NhdmUsCiAgICB1aW50MzJfdCBwYW5lbF9vZmYsCiAgICB1aW50MzJfdCBwb3dlcl9tb2RlLAogICAgaW50IGJvb3N0LAogICAgaW50IGZyYW1pbmcsCiAgICBpbnQgaGFzX2dwdV9yZW5kZXIsCiAgICB1aW50MzJfdCBncHVfYnVzeV9wbSwKICAgIHVpbnQzMl90IG1heF9idXN5X3BtLAogICAgdWludDMyX3Qgc3VtX2J1c3lfcG0pCnsKICAgIGlmICghcXVpZXRfbnMgfHwgIWJ1cnN0X2NvdW50KSByZXR1cm4gMDsKICAgIGlmICghYnJpZ2h0X3NhdmUgfHwgcGFuZWxfb2ZmIHx8IHBvd2VyX21vZGUgIT0gU0hFTkdfQ1BVRlJFUV9QTV9BVVRPIHx8CiAgICAgICAgYm9vc3QgfHwgZnJhbWluZyB8fCBoYXNfZ3B1X3JlbmRlciB8fCBncHVfYnVzeV9wbSA+PSA1MHUgfHwKICAgICAgICBtYXhfYnVzeV9wbSA+PSA1MDB1IHx8IHN1bV9idXN5X3BtID49IDU1MHUpIHsKICAgICAgICAqcXVpZXRfbnMgPSAwdWxsOwogICAgICAgICpidXJzdF9jb3VudCA9IDB1OwogICAgICAgIHJldHVybiAwOwogICAgfQogICAgaWYgKG1heF9idXN5X3BtID49IDI1MHUgfHwgc3VtX2J1c3lfcG0gPj0gNDAwdSkgewogICAgICAgIGlmICgqYnVyc3RfY291bnQgPT0gMHUpIHsKICAgICAgICAgICAgKmJ1cnN0X2NvdW50ID0gMXU7CiAgICAgICAgICAgIHJldHVybiAqcXVpZXRfbnMgPj0gMjAwMDAwMDAwdWxsID8gMSA6IDA7CiAgICAgICAgfQogICAgICAgICpxdWlldF9ucyA9IDB1bGw7CiAgICAgICAgKmJ1cnN0X2NvdW50ID0gMHU7CiAgICAgICAgcmV0dXJuIDA7CiAgICB9CiAgICAqYnVyc3RfY291bnQgPSAwdTsKICAgIGlmICgqcXVpZXRfbnMgPCAyMDAwMDAwMDB1bGwpICpxdWlldF9ucyArPSBkdF9uczsKICAgIHJldHVybiAqcXVpZXRfbnMgPj0gMjAwMDAwMDAwdWxsID8gMSA6IDA7Cn0KCi8qIFVuZGVyIGJyaWdodF9zYXZlLCBzdXBwcmVzcyB0aGUgNTAlIFAtZG9tYWluIHF1aWV0X2Zsb29yIG9uIGxpZ2h0IGlkbGUgKGJ1c3kgPCAxNTAgcG0pIHNvIGQxCiAqIGRyb3BzIHRvIDQ5OSBNSHogYW5kIHJlbGVhc2VzIHRoZSBzaGFyZWQgU004NTUwIFZERF9BUEMxIHJhaWwgKGxldHRpbmcgZDIgZHJvcCBmcm9tIDE3MDggdG8gNTk1IE1IeikuICovCnN0YXRpYyBpbmxpbmUgaW50IHNoZW5nX2NwdWZyZXFfdXNlX3BfcXVpZXRfZmxvb3IoCiAgICB1aW50OF90IGFsbG93X3F1aWV0X2Zsb29yLAogICAgdWludDMyX3QgYnJpZ2h0X3NhdmUsCiAgICBpbnQgZnJhbWluZywKICAgIGludCBib29zdCwKICAgIGludCBoYXNfZ3B1X3JlbmRlciwKICAgIHVpbnQ2NF90IGRvbWFpbl9idXN5X3BtLAogICAgdWludDY0X3QgcXVpZXRfbnMpCnsKICAgIGlmICghYWxsb3dfcXVpZXRfZmxvb3IgfHwgcXVpZXRfbnMgPj0gMTkyMDAwMDAwdWxsKSByZXR1cm4gMDsKICAgIGlmICghYnJpZ2h0X3NhdmUpIHJldHVybiAxOwogICAgcmV0dXJuIChmcmFtaW5nIHx8IGJvb3N0IHx8IGhhc19ncHVfcmVuZGVyIHx8IGRvbWFpbl9idXN5X3BtID49IDE1MHVsbCkgPyAxIDogMDsKfQoKLyogV2F2ZSBCMSBERFIgbWVtX2JjbSBkZXNrdG9wIGRlYm91bmNlOiBwcmVzZXJ2ZXMgaW5zdGFudCB0aWVyPTIgKyA5NjAgbXMgaG9sZCBkdXJpbmcgZ2FtaW5nL2ZyYW1pbmcsCiAqIHdoaWxlIHJlcXVpcmluZyAyIGNvbnNlY3V0aXZlIGhlYXZ5IHdpbmRvd3MgKD49IDMyIG1zKSB0byBlbnRlciB0aWVyPTIgb24gbm9uLWZyYW1pbmcgYnJpZ2h0IGRlc2t0b3AKICogYW5kIHNob3J0ZW5pbmcgZGVza3RvcCByZWxlYXNlIGhvbGQgZnJvbSA5NjAgbXMgdG8gMjQwIG1zLiAqLwpzdGF0aWMgaW5saW5lIHVpbnQzMl90IHNoZW5nX21lbV9iY21fd2FudF90aWVyX2V4KAogICAgdWludDhfdCAqaGlfc3RyZWFrLAogICAgdWludDMyX3QgYnJpZ2h0X3NhdmUsCiAgICBpbnQgZnJhbWluZywKICAgIGludCBoYXNfZ3B1X3JlbmRlciwKICAgIHVpbnQ2NF90IGJ1c3kxLAogICAgdWludDY0X3QgYnVzeTIsCiAgICB1aW50MzJfdCBzdW1fYnVzeV9wbSwKICAgIHVpbnQ2NF90ICpkb3duX2hvbGRfbnNfb3V0KQp7CiAgICBjb25zdCBib29sIGdhbWUgPSAoZnJhbWluZyAhPSAwKSB8fCAoaGFzX2dwdV9yZW5kZXIgIT0gMCk7CiAgICBpZiAoZG93bl9ob2xkX25zX291dCkgewogICAgICAgICpkb3duX2hvbGRfbnNfb3V0ID0gKCFnYW1lICYmIGJyaWdodF9zYXZlKSA/IDI0MDAwMDAwMHVsbCA6IDk2MDAwMDAwMHVsbDsKICAgIH0KICAgIGNvbnN0IGJvb2wgaGlnaCA9IChidXN5MiA+PSA3MDB1bGwpIHx8IChidXN5MSA+PSA3MDB1bGwpIHx8IChzdW1fYnVzeV9wbSA+PSAyNDAwdSk7CiAgICBjb25zdCBib29sIG1pZCA9IChidXN5MiA+PSA1MDB1bGwpIHx8IChidXN5MSA+PSA1MDB1bGwpIHx8IChzdW1fYnVzeV9wbSA+PSAxMjAwdSk7CiAgICBpZiAoZ2FtZSB8fCAhYnJpZ2h0X3NhdmUpIHsKICAgICAgICBpZiAoaGlfc3RyZWFrKSAqaGlfc3RyZWFrID0gaGlnaCA/IDJ1IDogMHU7CiAgICAgICAgaWYgKGZyYW1pbmcgfHwgaGlnaCkgcmV0dXJuIDJ1OwogICAgICAgIHJldHVybiBtaWQgPyAxdSA6IDB1OwogICAgfQogICAgaWYgKGhpZ2gpIHsKICAgICAgICB1aW50OF90IHMgPSBoaV9zdHJlYWsgPyAqaGlfc3RyZWFrIDogMHU7CiAgICAgICAgaWYgKHMgPCA0dSkgKytzOwogICAgICAgIGlmIChoaV9zdHJlYWspICpoaV9zdHJlYWsgPSBzOwogICAgICAgIHJldHVybiBzID49IDJ1ID8gMnUgOiAxdTsKICAgIH0KICAgIGlmIChoaV9zdHJlYWspICpoaV9zdHJlYWsgPSAwdTsKICAgIHJldHVybiBtaWQgPyAxdSA6IDB1Owp9CgpzdGF0aWMgaW5saW5lIHNoZW5nX2NwdWZyZXFfcG9saWN5IHNoZW5nX2NwdWZyZXFfY29tcHV0ZV9wb2xpY3lfZXgoCiAgICB1aW50MzJfdCBwb3dlcl9tb2RlLAogICAgdWludDMyX3QgcGFuZWxfb2ZmLAogICAgdWludDMyX3QgdGhlcm1hbF9sZXZlbCwKICAgIHVpbnQzMl90IGJhc2VfZnJhbWVfZSwKICAgIHVpbnQzMl90IGJhc2VfZnJhbWVfcCwKICAgIHVpbnQzMl90IGJhc2VfZnJhbWVfcHJpbWUsCiAgICB1aW50MzJfdCBwYW5lbF9vZmZfc2F2ZSkKewogICAgc2hlbmdfY3B1ZnJlcV9wb2xpY3kgcDsKICAgIHAubWF4X2toelswXSA9IDB1OwogICAgcC5tYXhfa2h6WzFdID0gMHU7CiAgICBwLm1heF9raHpbMl0gPSAwdTsKICAgIHAudGhlcm1hbF9wY3QgPSAxMDB1OwogICAgcC5hbGxvd190dXJibyA9IDF1OwogICAgcC5oaWRfYm9vc3RfbW9kZSA9IFNIRU5HX0NQVUZSRVFfSElEX0ZVTEw7CiAgICBwLmFsbG93X2ZyYW1pbmcgPSAxdTsKICAgIHAuYWxsb3dfcXVpZXRfZmxvb3IgPSAxdTsKICAgIHAuZnJhbWVfcGN0WzBdID0gKHVpbnQ4X3QpKGJhc2VfZnJhbWVfZSA+IDEwMHUgPyAxMDB1IDogYmFzZV9mcmFtZV9lKTsKICAgIHAuZnJhbWVfcGN0WzFdID0gKHVpbnQ4X3QpKGJhc2VfZnJhbWVfcCA+IDEwMHUgPyAxMDB1IDogYmFzZV9mcmFtZV9wKTsKICAgIHAuZnJhbWVfcGN0WzJdID0gKHVpbnQ4X3QpKGJhc2VfZnJhbWVfcHJpbWUgPiAxMDB1ID8gMTAwdSA6IGJhc2VfZnJhbWVfcHJpbWUpOwogICAgcC5sM19tb2RlID0gU0hFTkdfQ1BVRlJFUV9MM19NQVg7CiAgICBwLm1lbV9iY21fbWF4X3RpZXIgPSAydTsKICAgIHAuc2NoZWRfbG93X3Bvd2VyID0gMHU7CiAgICBwLnBvbGxfYWN0aXZlX21zID0gOHU7CiAgICBwLnBvbGxfaWRsZV9tcyA9IDE2dTsKCiAgICBpZiAocG93ZXJfbW9kZSA9PSBTSEVOR19DUFVGUkVRX1BNX0xPV19QT1dFUikgewogICAgICAgIHAubWF4X2toelsxXSA9IFNIRU5HX0NQVUZSRVFfTFBNX0QxX01BWF9LSFo7CiAgICAgICAgcC5tYXhfa2h6WzJdID0gU0hFTkdfQ1BVRlJFUV9MUE1fRDJfTUFYX0tIWjsKICAgICAgICBwLmFsbG93X3R1cmJvID0gMHU7CiAgICAgICAgcC5oaWRfYm9vc3RfbW9kZSA9IFNIRU5HX0NQVUZSRVFfSElEX0dFTlRMRTsKICAgICAgICBwLmZyYW1lX3BjdFswXSA9IHNoZW5nX2NwdWZyZXFfdThfbWluKHAuZnJhbWVfcGN0WzBdLCA1MHUpOwogICAgICAgIHAuZnJhbWVfcGN0WzFdID0gc2hlbmdfY3B1ZnJlcV91OF9taW4ocC5mcmFtZV9wY3RbMV0sIDU1dSk7CiAgICAgICAgcC5mcmFtZV9wY3RbMl0gPSBzaGVuZ19jcHVmcmVxX3U4X21pbihwLmZyYW1lX3BjdFsyXSwgNjB1KTsKICAgICAgICBwLmwzX21vZGUgPSBTSEVOR19DUFVGUkVRX0wzX0FEQVBUSVZFOwogICAgICAgIHAubWVtX2JjbV9tYXhfdGllciA9IDF1OwogICAgICAgIHAuc2NoZWRfbG93X3Bvd2VyID0gMXU7CiAgICB9CgogICAgaWYgKHBhbmVsX29mZikgewogICAgICAgIHAuYWxsb3dfdHVyYm8gPSAwdTsKICAgICAgICBwLmhpZF9ib29zdF9tb2RlID0gU0hFTkdfQ1BVRlJFUV9ISURfTk9ORTsKICAgICAgICBwLmFsbG93X2ZyYW1pbmcgPSAwdTsKICAgICAgICBwLmFsbG93X3F1aWV0X2Zsb29yID0gMHU7CiAgICAgICAgaWYgKHBhbmVsX29mZl9zYXZlKSB7CiAgICAgICAgICAgIHAubWF4X2toelsxXSA9IHNoZW5nX2NwdWZyZXFfdTMyX2NhcChwLm1heF9raHpbMV0sIFNIRU5HX0NQVUZSRVFfUEFORUxfT0ZGX0QxX01BWF9LSFopOwogICAgICAgICAgICBwLm1heF9raHpbMl0gPSBzaGVuZ19jcHVmcmVxX3UzMl9jYXAocC5tYXhfa2h6WzJdLCBTSEVOR19DUFVGUkVRX1BBTkVMX09GRl9EMl9NQVhfS0haKTsKICAgICAgICAgICAgcC5sM19tb2RlID0gU0hFTkdfQ1BVRlJFUV9MM19NSU47CiAgICAgICAgICAgIHAubWVtX2JjbV9tYXhfdGllciA9IDB1OwogICAgICAgICAgICBwLnBvbGxfYWN0aXZlX21zID0gNjR1OwogICAgICAgICAgICBwLnBvbGxfaWRsZV9tcyA9IDIwMHU7CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgcC5sM19tb2RlID0gc2hlbmdfY3B1ZnJlcV91OF9taW4ocC5sM19tb2RlLCBTSEVOR19DUFVGUkVRX0wzX0FEQVBUSVZFKTsKICAgICAgICAgICAgcC5tZW1fYmNtX21heF90aWVyID0gc2hlbmdfY3B1ZnJlcV91OF9taW4ocC5tZW1fYmNtX21heF90aWVyLCAxdSk7CiAgICAgICAgICAgIHAucG9sbF9hY3RpdmVfbXMgPSAzMnU7CiAgICAgICAgICAgIHAucG9sbF9pZGxlX21zID0gNTB1OwogICAgICAgIH0KICAgIH0KCiAgICBpZiAodGhlcm1hbF9sZXZlbCA+PSAxdSkgewogICAgICAgIHAuYWxsb3dfdHVyYm8gPSAwdTsKICAgICAgICBwLmwzX21vZGUgPSBzaGVuZ19jcHVmcmVxX3U4X21pbihwLmwzX21vZGUsIFNIRU5HX0NQVUZSRVFfTDNfQURBUFRJVkUpOwogICAgICAgIHAubWVtX2JjbV9tYXhfdGllciA9IHNoZW5nX2NwdWZyZXFfdThfbWluKHAubWVtX2JjbV9tYXhfdGllciwgMXUpOwogICAgICAgIGlmICh0aGVybWFsX2xldmVsID09IDF1KSB7CiAgICAgICAgICAgIHAudGhlcm1hbF9wY3QgPSA4NXU7CiAgICAgICAgfSBlbHNlIGlmICh0aGVybWFsX2xldmVsID09IDJ1KSB7CiAgICAgICAgICAgIHAudGhlcm1hbF9wY3QgPSA3MHU7CiAgICAgICAgICAgIHAuaGlkX2Jvb3N0X21vZGUgPSBzaGVuZ19jcHVmcmVxX3U4X21pbihwLmhpZF9ib29zdF9tb2RlLCBTSEVOR19DUFVGUkVRX0hJRF9HRU5UTEUpOwogICAgICAgIH0gZWxzZSBpZiAodGhlcm1hbF9sZXZlbCA9PSAzdSkgewogICAgICAgICAgICBwLnRoZXJtYWxfcGN0ID0gNTV1OwogICAgICAgICAgICBwLmhpZF9ib29zdF9tb2RlID0gU0hFTkdfQ1BVRlJFUV9ISURfTk9ORTsKICAgICAgICAgICAgcC5hbGxvd19mcmFtaW5nID0gMHU7CiAgICAgICAgICAgIHAuYWxsb3dfcXVpZXRfZmxvb3IgPSAwdTsKICAgICAgICAgICAgcC5sM19tb2RlID0gU0hFTkdfQ1BVRlJFUV9MM19NSU47CiAgICAgICAgICAgIHAubWVtX2JjbV9tYXhfdGllciA9IDB1OwogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHAudGhlcm1hbF9wY3QgPSA0MHU7CiAgICAgICAgICAgIHAuaGlkX2Jvb3N0X21vZGUgPSBTSEVOR19DUFVGUkVRX0hJRF9OT05FOwogICAgICAgICAgICBwLmFsbG93X2ZyYW1pbmcgPSAwdTsKICAgICAgICAgICAgcC5hbGxvd19xdWlldF9mbG9vciA9IDB1OwogICAgICAgICAgICBwLmwzX21vZGUgPSBTSEVOR19DUFVGUkVRX0wzX01JTjsKICAgICAgICAgICAgcC5tZW1fYmNtX21heF90aWVyID0gMHU7CiAgICAgICAgfQogICAgfQoKICAgIHJldHVybiBwOwp9CgpzdGF0aWMgaW5saW5lIHNoZW5nX2NwdWZyZXFfcG9saWN5IHNoZW5nX2NwdWZyZXFfY29tcHV0ZV9wb2xpY3koCiAgICB1aW50MzJfdCBwb3dlcl9tb2RlLAogICAgdWludDMyX3QgcGFuZWxfb2ZmLAogICAgdWludDMyX3QgdGhlcm1hbF9sZXZlbCwKICAgIHVpbnQzMl90IGJhc2VfZnJhbWVfZSwKICAgIHVpbnQzMl90IGJhc2VfZnJhbWVfcCwKICAgIHVpbnQzMl90IGJhc2VfZnJhbWVfcHJpbWUpCnsKICAgIHJldHVybiBzaGVuZ19jcHVmcmVxX2NvbXB1dGVfcG9saWN5X2V4KAogICAgICAgIHBvd2VyX21vZGUsIHBhbmVsX29mZiwgdGhlcm1hbF9sZXZlbCwKICAgICAgICBiYXNlX2ZyYW1lX2UsIGJhc2VfZnJhbWVfcCwgYmFzZV9mcmFtZV9wcmltZSwgMXUpOwp9CgovKiBMb3dlc3Qgc2FmZSBPUFAgaW5kZXggZm9yIGRvbWFpbiBkIGR1cmluZyBzbGVlcCBxdWllc2NlIG9yIGNlaWxpbmcgZW5mb3JjZW1lbnQsIHJlc3BlY3RpbmcgZDAgRS1mbG9vci4gKi8Kc3RhdGljIGlubGluZSB1bnNpZ25lZCBzaGVuZ19jcHVmcmVxX21pbl9zYWZlX2luZGV4KAogICAgY29uc3QgdWludDMyX3QgKmtoeiwKICAgIHVuc2lnbmVkIGNvdW50LAogICAgdW5zaWduZWQgZG9tYWluLAogICAgdWludDMyX3QgZV9mbG9vcl9raHopCnsKICAgIGlmICghY291bnQgfHwgIWtoeikgcmV0dXJuIDB1OwogICAgY29uc3QgdW5zaWduZWQgdG9wID0gY291bnQgLSAxdTsKICAgIGlmIChkb21haW4gPT0gMHUgJiYgZV9mbG9vcl9raHogPiAwdSAmJiBraHpbdG9wXSA+PSAxNTAwMDAwdSkgewogICAgICAgIHVuc2lnbmVkIGlkeCA9IDB1OwogICAgICAgIHdoaWxlIChpZHggPCB0b3AgJiYga2h6W2lkeF0gPCBlX2Zsb29yX2toeikgKytpZHg7CiAgICAgICAgcmV0dXJuIGlkeDsKICAgIH0KICAgIHJldHVybiAwdTsKfQoKLyogSGlnaGVzdCBub24tdHVyYm8gTFVUIGluZGV4IGFsbG93ZWQgdW5kZXIgZG9tYWluIGtIeiBjZWlsaW5nIGFuZCB0aGVybWFsIHBlcmNlbnRhZ2UsIG5ldmVyIHZpb2xhdGluZyBkMCBFLWZsb29yLiAqLwpzdGF0aWMgaW5saW5lIHVuc2lnbmVkIHNoZW5nX2NwdWZyZXFfZWZmZWN0aXZlX21heF9pbmRleCgKICAgIGNvbnN0IHVpbnQzMl90ICpraHosCiAgICB1bnNpZ25lZCBjb3VudCwKICAgIHVuc2lnbmVkIGRvbWFpbiwKICAgIHVpbnQzMl90IG1heF9raHosCiAgICB1aW50OF90IHRoZXJtYWxfcGN0LAogICAgdWludDMyX3QgZV9mbG9vcl9raHopCnsKICAgIGlmICghY291bnQgfHwgIWtoeikgcmV0dXJuIDB1OwogICAgY29uc3QgdW5zaWduZWQgdG9wID0gY291bnQgLSAxdTsKICAgIGNvbnN0IHVuc2lnbmVkIG1pbl9pZHggPSBzaGVuZ19jcHVmcmVxX21pbl9zYWZlX2luZGV4KGtoeiwgY291bnQsIGRvbWFpbiwgZV9mbG9vcl9raHopOwogICAgdWludDMyX3QgY2FwID0ga2h6W3RvcF07CiAgICBpZiAobWF4X2toeiA+IDB1ICYmIG1heF9raHogPCBjYXApIGNhcCA9IG1heF9raHo7CiAgICBpZiAodGhlcm1hbF9wY3QgPiAwdSAmJiB0aGVybWFsX3BjdCA8IDEwMHUpIHsKICAgICAgICBjb25zdCB1aW50MzJfdCB0aGVybV9jYXAgPSAodWludDMyX3QpKCh1aW50NjRfdClraHpbdG9wXSAqICh1aW50NjRfdCl0aGVybWFsX3BjdCAvIDEwMHVsbCk7CiAgICAgICAgaWYgKHRoZXJtX2NhcCA8IGNhcCkgY2FwID0gdGhlcm1fY2FwOwogICAgfQogICAgdW5zaWduZWQgYmVzdCA9IG1pbl9pZHg7CiAgICBmb3IgKHVuc2lnbmVkIGkgPSBtaW5faWR4OyBpIDw9IHRvcDsgKytpKSB7CiAgICAgICAgaWYgKGtoeltpXSA8PSBjYXApIGJlc3QgPSBpOwogICAgfQogICAgcmV0dXJuIGJlc3Q7Cn0KCi8qIFRhcmdldCBMMyBMVVQgaW5kZXggZm9yIHRoZSBhY3RpdmUgcG9saWN5IGFuZCBjbHVzdGVyIGxvYWQuICovCnN0YXRpYyBpbmxpbmUgdW5zaWduZWQgc2hlbmdfY3B1ZnJlcV9sM190YXJnZXRfaW5kZXgoCiAgICB1bnNpZ25lZCBsM19jb3VudCwKICAgIHVpbnQ4X3QgbDNfbW9kZSwKICAgIHVpbnQzMl90IG1heF9idXN5X3BtLAogICAgaW50IGZyYW1pbmcpCnsKICAgIGlmICghbDNfY291bnQpIHJldHVybiAwdTsKICAgIGNvbnN0IHVuc2lnbmVkIHRvcCA9IGwzX2NvdW50IC0gMXU7CiAgICBpZiAobDNfbW9kZSA+PSBTSEVOR19DUFVGUkVRX0wzX01BWCkgcmV0dXJuIHRvcDsKICAgIGlmIChsM19tb2RlID09IFNIRU5HX0NQVUZSRVFfTDNfTUlOKSByZXR1cm4gMHU7CiAgICBpZiAobWF4X2J1c3lfcG0gPj0gNzAwdSkgcmV0dXJuICh0b3AgKiAydSkgLyAzdTsKICAgIGlmIChtYXhfYnVzeV9wbSA+PSAzNTB1IHx8IGZyYW1pbmcpIHJldHVybiB0b3AgLyAydTsKICAgIHJldHVybiAwdTsKfQoKLyogRXh0ZW5kZWQgTDMgdGFyZ2V0IHdpdGggYnJpZ2h0LXNjcmVlbiBpZGxlIHNjYWxpbmcgKGNwdWZyZXEtaWRsZS1sMy1zYXZlPTEpOgogKiBob2xkcyB0b3AgTDMgZHVyaW5nIEhJRCBib29zdCwgZnJhbWluZywgYWN0aXZlIEdQVSBsb2FkICg+PSA1MCBwbSksIGhlYXZ5IENQVSBsb2FkICg+PSA1MDAgcG0pLAogKiBvciBiZWZvcmUgdGhlIDIwMCBtcyBpZGxlIHF1aWV0IGhvbGQgY29tcGxldGVzOyBzdGVwcyBkb3duIG9uIHRydWx5IHF1aWV0IGJyaWdodCBkZXNrdG9wcyB3aGlsZQogKiBhbGxvd2luZyBzaW5nbGUtd2luZG93IHBlcmlwaGVyYWwgU1BJIGJ1cnN0cyAoMzAwLi40OTkgcG0sIGdhdGVkIGJ5IHNoZW5nX2NwdWZyZXFfbDNfaWRsZV9zdGVwKS4gKi8Kc3RhdGljIGlubGluZSB1bnNpZ25lZCBzaGVuZ19jcHVmcmVxX2wzX3RhcmdldF9pbmRleF9leCgKICAgIHVuc2lnbmVkIGwzX2NvdW50LAogICAgdWludDhfdCBsM19tb2RlLAogICAgdWludDMyX3QgbWF4X2J1c3lfcG0sCiAgICBpbnQgZnJhbWluZywKICAgIGludCBib29zdCwKICAgIHVpbnQzMl90IGdwdV9idXN5X3BtLAogICAgaW50IGlkbGVfbDNfc2F2ZSwKICAgIGludCBpZGxlX3F1aWV0KQp7CiAgICBpZiAoIWwzX2NvdW50KSByZXR1cm4gMHU7CiAgICBjb25zdCB1bnNpZ25lZCB0b3AgPSBsM19jb3VudCAtIDF1OwogICAgaWYgKGwzX21vZGUgPCBTSEVOR19DUFVGUkVRX0wzX01BWCkgewogICAgICAgIHJldHVybiBzaGVuZ19jcHVmcmVxX2wzX3RhcmdldF9pbmRleChsM19jb3VudCwgbDNfbW9kZSwgbWF4X2J1c3lfcG0sIGZyYW1pbmcpOwogICAgfQogICAgaWYgKCFpZGxlX2wzX3NhdmUgfHwgIWlkbGVfcXVpZXQgfHwgYm9vc3QgfHwgZnJhbWluZyB8fAogICAgICAgIGdwdV9idXN5X3BtID49IDUwdSB8fCBtYXhfYnVzeV9wbSA+PSA1MDB1KSB7CiAgICAgICAgcmV0dXJuIHRvcDsKICAgIH0KICAgIGlmIChtYXhfYnVzeV9wbSA8IDE1MHUgJiYgZ3B1X2J1c3lfcG0gPCAzMHUpIHJldHVybiAwdTsKICAgIHJldHVybiB0b3AgLyAzdTsKfQoKdHlwZWRlZiBzdHJ1Y3QgewogICAgdWludDY0X3QgcXVpZXRfbnM7CiAgICB1aW50OF90ICBidXJzdF9jb3VudDsKfSBzaGVuZ19jcHVmcmVxX2wzX2lkbGVfc3RhdGU7CgovKiAyLXdpbmRvdyBTUEktYnVyc3QgZmlsdGVyIGZvciBicmlnaHQtc2NyZWVuIEwzIGlkbGUgcXVpZXQgdHJhY2tpbmc6CiAqIGltbWVkaWF0ZSByZXNldCBvbiBwYW5lbF9vZmYsIG5vbi1BVVRPIG1vZGUsIEhJRCBib29zdCwgZnJhbWluZywgYWN0aXZlIEdQVSByZW5kZXIsCiAqIGdwdV9idXN5X3BtID49IDUwLCBtYXhfYnVzeV9wbSA+PSA1MDAsIG9yIHN1bV9idXN5X3BtID49IDYwMC4KICogVG9sZXJhdGVzIGEgc2luZ2xlLXdpbmRvdyBwZXJpcGhlcmFsIFNQSSBidXJzdCAoMzAwIDw9IG1heF9idXN5X3BtIDwgNTAwICYmIHN1bV9idXN5X3BtIDwgNjAwKQogKiB3aXRob3V0IHJlc2V0dGluZyBxdWlldF9uczsgMiBjb25zZWN1dGl2ZSBidXJzdCB3aW5kb3dzIHJlc2V0IHF1aWV0X25zIHRvIDAuICovCnN0YXRpYyBpbmxpbmUgaW50IHNoZW5nX2NwdWZyZXFfbDNfaWRsZV9zdGVwKAogICAgc2hlbmdfY3B1ZnJlcV9sM19pZGxlX3N0YXRlICpzdCwKICAgIHVpbnQ2NF90IGR0X25zLAogICAgdWludDMyX3QgcGFuZWxfb2ZmLAogICAgdWludDMyX3QgcG93ZXJfbW9kZSwKICAgIGludCBib29zdCwKICAgIGludCBmcmFtaW5nLAogICAgaW50IGhhc19ncHVfcmVuZGVyLAogICAgdWludDMyX3QgZ3B1X2J1c3lfcG0sCiAgICB1aW50MzJfdCBtYXhfYnVzeV9wbSwKICAgIHVpbnQzMl90IHN1bV9idXN5X3BtKQp7CiAgICBpZiAoIXN0KSByZXR1cm4gMDsKICAgIGlmIChwYW5lbF9vZmYgfHwgcG93ZXJfbW9kZSAhPSBTSEVOR19DUFVGUkVRX1BNX0FVVE8gfHwgYm9vc3QgfHwgZnJhbWluZyB8fAogICAgICAgIGhhc19ncHVfcmVuZGVyIHx8IGdwdV9idXN5X3BtID49IDUwdSB8fCBtYXhfYnVzeV9wbSA+PSA1MDB1IHx8IHN1bV9idXN5X3BtID49IDYwMHUpIHsKICAgICAgICBzdC0+cXVpZXRfbnMgPSAwdWxsOwogICAgICAgIHN0LT5idXJzdF9jb3VudCA9IDB1OwogICAgICAgIHJldHVybiAwOwogICAgfQogICAgaWYgKG1heF9idXN5X3BtID49IDMwMHUpIHsKICAgICAgICBpZiAoc3QtPmJ1cnN0X2NvdW50ID09IDB1KSB7CiAgICAgICAgICAgIHN0LT5idXJzdF9jb3VudCA9IDF1OwogICAgICAgICAgICByZXR1cm4gc3QtPnF1aWV0X25zID49IDIwMDAwMDAwMHVsbCA/IDEgOiAwOwogICAgICAgIH0KICAgICAgICBzdC0+cXVpZXRfbnMgPSAwdWxsOwogICAgICAgIHN0LT5idXJzdF9jb3VudCA9IDB1OwogICAgICAgIHJldHVybiAwOwogICAgfQogICAgc3QtPmJ1cnN0X2NvdW50ID0gMHU7CiAgICBpZiAoc3QtPnF1aWV0X25zIDwgMjAwMDAwMDAwdWxsKSB7CiAgICAgICAgc3QtPnF1aWV0X25zICs9IGR0X25zOwogICAgfQogICAgcmV0dXJuIHN0LT5xdWlldF9ucyA+PSAyMDAwMDAwMDB1bGwgPyAxIDogMDsKfQoKLyogRGVzaXJlZCBzY2hlZHVsZXIgcmVjb21tZW5kZWQtY29yZSBtYXNrIGR1cmluZyBwYW5lbF9vZmY9MSAoMS4wIHMgZGVib3VuY2UsIGluc3RhbnQgMCBtcyByZXN0b3JlIG9uIHdha2UpLiAqLwpzdGF0aWMgaW5saW5lIHVpbnQzMl90IHNoZW5nX2NwdWZyZXFfcGFuZWxfb2ZmX3JlY19tYXNrKAogICAgdWludDMyX3QgcGFya19tb2RlLAogICAgdWludDMyX3QgcGFuZWxfb2ZmLAogICAgdWludDY0X3QgcGFuZWxfb2ZmX3F1aWV0X25zLAogICAgaW50IHNsZWVwaW5nLAogICAgaW50IHNjaGVkX3JlYWR5KQp7CiAgICBpZiAocGFya19tb2RlID09IFNIRU5HX0NQVUZSRVFfUEFORUxfUEFSS19PRkYgfHwgIXBhbmVsX29mZiB8fCBzbGVlcGluZyB8fCAhc2NoZWRfcmVhZHkpIHsKICAgICAgICByZXR1cm4gMHhmZnU7CiAgICB9CiAgICBpZiAocGFuZWxfb2ZmX3F1aWV0X25zIDwgU0hFTkdfQ1BVRlJFUV9QQU5FTF9QQVJLX0hPTERfTlMpIHsKICAgICAgICByZXR1cm4gMHhmZnU7CiAgICB9CiAgICBpZiAocGFya19tb2RlID09IFNIRU5HX0NQVUZSRVFfUEFORUxfUEFSS19FQ09SRVMpIHsKICAgICAgICByZXR1cm4gMHgwN3U7CiAgICB9CiAgICByZXR1cm4gMHgwMXU7Cn0KCi8vIFZlcnNpb25lZCwgZml4ZWQtd2lkdGggY29weSBvZiB0aGUgRVBTUyBmcmVxdWVuY3kgTFVULiBSb3dzIGNvbnRhaW4gdGhlIGV4YWN0Ci8vIDMyLWJpdCBNTUlPIHZhbHVlLiBBIGNhcHR1cmVkIGRvbWFpbiBhbHdheXMgY29udGFpbnMgYWxsIDQwIHJvd3M7Ci8vIGR1cGxpY2F0ZV9mcmVxdWVuY3lfaW5kZXggbWFya3MgdGhlIHNlY29uZCByb3cgb2YgdGhlIGZpcnN0IGFkamFjZW50IGVxdWFsLQovLyBmcmVxdWVuY3kgcGFpciBhcyBhbiBhbmFseXNpcyBjYW5kaWRhdGUsIG5vdCBhIHByb3ZlbiB0YWJsZSB0ZXJtaW5hdG9yLiBObwovLyBwb2ludGVyIG9yIGxpdmUgcmVnaXN0ZXIgbWFwcGluZyBjcm9zc2VzIHRoaXMgQUJJLgp0eXBlZGVmIHN0cnVjdCB7CiAgICB1aW50MzJfdCBmbGFnczsKICAgIHVpbnQzMl90IHJvd19jb3VudDsKICAgIHVpbnQzMl90IGZpcnN0X2NwdTsKICAgIHVpbnQzMl90IGNwdV9jb3VudDsKICAgIHVpbnQ2NF90IHJlZ2lzdGVyX2Jhc2U7CiAgICB1aW50NjRfdCBzYW1wbGVfbnM7CiAgICB1aW50MzJfdCBkdXBsaWNhdGVfZnJlcXVlbmN5X2luZGV4OwogICAgdWludDMyX3Qgcm93W1NIRU5HX0NQVUZSRVFfTFVUX0VOVFJJRVNdOwp9IHNoZW5nX2NwdWZyZXFfbHV0X2RvbWFpbjsKCnR5cGVkZWYgc3RydWN0IHsKICAgIHVpbnQzMl90IHZlcnNpb247CiAgICB1aW50MzJfdCBieXRlX3NpemU7CiAgICB1aW50MzJfdCBkb21haW5fY291bnQ7CiAgICB1aW50MzJfdCBlbnRyaWVzX3Blcl9kb21haW47CiAgICBzaGVuZ19jcHVmcmVxX2x1dF9kb21haW4gZG9tYWluW1NIRU5HX0NQVUZSRVFfTFVUX0RPTUFJTlNdOwp9IHNoZW5nX2NwdWZyZXFfbHV0X3NuYXBzaG90OwoKI2lmZGVmIF9fY3BsdXNwbHVzCmV4dGVybiAiQyIgewojZW5kaWYKLy8gQ29waWVzIGEgY2FjaGVkIHNhbXBsZSB1bmRlciB0aGUgZ292ZXJub3IgbG9jazsgZm9ybWF0cyBhZnRlciB1bmxvY2tpbmcuIE5vIGhhcmR3YXJlIG9yIHN0b3JhZ2UgYWNjZXNzLgpzaXplX3Qgc2hlbmdfY3B1ZnJlcV9zbmFwc2hvdF90ZXh0KGNoYXIgKm91dCwgc2l6ZV90IGNhcGFjaXR5KTsKLy8gQ29waWVzIG9ubHkgdGhlIGNhY2hlZCBMVVQgdW5kZXIgdGhlIHNhbXBsZXIgbG9jay4gUmV0dXJucyAwIGZvciBhIHNob3J0IGJ1ZmZlci4Kc2l6ZV90IHNoZW5nX2NwdWZyZXFfbHV0X3NuYXBzaG90X2NvcHkodm9pZCAqb3V0LCBzaXplX3QgY2FwYWNpdHkpOwppbnQgc2hlbmdfY3B1ZnJlcV9icmlnaHRfc2F2ZV9jb250cm9sKGludCBzZXQsIGludCB2YWx1ZSk7CmludCBzaGVuZ19jcHVmcmVxX3BhbmVsX29mZl9wYXJrX2NvbnRyb2woaW50IHNldCwgaW50IHZhbHVlKTsKI2lmZGVmIF9fY3BsdXNwbHVzCn0KI2VuZGlmCiNlbmRpZgo=
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+#ifndef SHENG_CPU_FREQ_SNAPSHOT_H
+#define SHENG_CPU_FREQ_SNAPSHOT_H
+#include <stddef.h>
+#include <stdint.h>
+#ifndef __cplusplus
+#include <stdbool.h>
+#endif
+
+enum { SHENG_CPUFREQ_SNAPSHOT_TEXT = 2048 };
+enum {
+    SHENG_CPUFREQ_LUT_VERSION = 2,
+    SHENG_CPUFREQ_LUT_DOMAINS = 3,
+    SHENG_CPUFREQ_LUT_ENTRIES = 40,
+    SHENG_CPUFREQ_LUT_FLAG_CAPTURED = 1u << 0,
+    SHENG_CPUFREQ_LUT_FLAG_ENABLED = 1u << 1,
+    SHENG_CPUFREQ_LUT_FLAG_DUPLICATE_FREQUENCY = 1u << 2
+};
+#define SHENG_CPUFREQ_LUT_NO_DUPLICATE_INDEX UINT32_C(0xffffffff)
+
+enum {
+    SHENG_CPUFREQ_PM_AUTO = 0u,
+    SHENG_CPUFREQ_PM_LOW_POWER = 1u,
+    SHENG_CPUFREQ_PM_HIGH_POWER = 2u,
+    SHENG_CPUFREQ_HID_NONE = 0u,
+    SHENG_CPUFREQ_HID_GENTLE = 1u,
+    SHENG_CPUFREQ_HID_FULL = 2u,
+    SHENG_CPUFREQ_L3_MIN = 0u,
+    SHENG_CPUFREQ_L3_ADAPTIVE = 1u,
+    SHENG_CPUFREQ_L3_MAX = 2u,
+    SHENG_CPUFREQ_LPM_D1_MAX_KHZ = 1600000u,
+    SHENG_CPUFREQ_LPM_D2_MAX_KHZ = 1800000u,
+    SHENG_CPUFREQ_PANEL_OFF_D1_MAX_KHZ = 1400000u,
+    SHENG_CPUFREQ_PANEL_OFF_D2_MAX_KHZ = 1500000u,
+    SHENG_CPUFREQ_LPM_HID_MAX_MS = 200u,
+    SHENG_CPUFREQ_LPM_HID_PCT = 60u,
+    SHENG_CPUFREQ_PANEL_PARK_OFF = 0u,
+    SHENG_CPUFREQ_PANEL_PARK_ECORES = 1u,
+    SHENG_CPUFREQ_PANEL_PARK_BOOT = 2u,
+    SHENG_CPUFREQ_PANEL_PARK_MAX = 2u
+};
+#define SHENG_CPUFREQ_PANEL_PARK_HOLD_NS UINT64_C(1000000000)
+
+/* Effective governor policy computed purely from (power_mode, panel_off, thermal_level) and boot defaults. */
+typedef struct {
+    uint32_t max_khz[3];         /* 0 = uncapped non-turbo max; otherwise domain d ceiling in kHz */
+    uint8_t  thermal_pct;        /* percentage of non-turbo max allowed under thermal pressure (40..100) */
+    uint8_t  allow_turbo;        /* 0 = disable turbo (l.count), 1 = allow turbo when boostAdmitted */
+    uint8_t  hid_boost_mode;     /* 0 = none, 1 = gentle (60% of effMax, <=200ms), 2 = full effMax */
+    uint8_t  allow_framing;      /* 0 = suppress frame floors, 1 = apply frame_pct[d] */
+    uint8_t  allow_quiet_floor;  /* 0 = suppress P-domain 50% quiet floor, 1 = keep */
+    uint8_t  frame_pct[3];       /* effective frame floor percentage for d0, d1, d2 */
+    uint8_t  l3_mode;            /* SHENG_CPUFREQ_L3_MIN / ADAPTIVE / MAX */
+    uint8_t  mem_bcm_max_tier;   /* 0 = Tier 0, 1 = Tier 1 (no ACV), 2 = Tier 2 + ACV */
+    uint8_t  sched_low_power;    /* 1 = bias AMP P-cluster scheduler toward A710 before waking X3 */
+    uint16_t poll_active_ms;     /* governor active window in ms */
+    uint16_t poll_idle_ms;       /* governor idle window in ms */
+} sheng_cpufreq_policy;
+
+static inline uint8_t sheng_cpufreq_u8_min(uint8_t a, uint8_t b)
+{
+    return a < b ? a : b;
+}
+
+static inline uint32_t sheng_cpufreq_u32_cap(uint32_t cur, uint32_t cap)
+{
+    if (cap == 0u) return cur;
+    return (cur == 0u || cap < cur) ? cap : cur;
+}
+
+static inline uint32_t sheng_cpufreq_effective_e_floor_khz(
+    uint32_t base_e_floor_khz,
+    uint32_t panel_off,
+    uint32_t panel_off_save)
+{
+    return (panel_off && panel_off_save) ? 0u : base_e_floor_khz;
+}
+
+static inline uint32_t sheng_cpufreq_effective_e_floor_khz_ex(
+    uint32_t base_e_floor_khz,
+    uint32_t panel_off,
+    uint32_t panel_off_save,
+    uint32_t bright_save,
+    int bright_quiet)
+{
+    if (panel_off && panel_off_save) return 0u;
+    if (!panel_off && bright_save && bright_quiet) return 0u;
+    return base_e_floor_khz;
+}
+
+/* Wave B1 bright-screen quiet tracker: enters quiet after 200 ms of light bright-screen idle
+ * (max_busy_pm < 300, sum_busy_pm < 450, no HID boost, no framing, no active GPU render, gpu < 50 pm).
+ * Tolerates a single-window spike (< 500 pm) without thrashing; resets immediately on HID/GPU/sustained load. */
+static inline int sheng_cpufreq_bright_quiet_step(
+    uint64_t *quiet_ns,
+    uint8_t *burst_count,
+    uint64_t dt_ns,
+    uint32_t bright_save,
+    uint32_t panel_off,
+    uint32_t power_mode,
+    int boost,
+    int framing,
+    int has_gpu_render,
+    uint32_t gpu_busy_pm,
+    uint32_t max_busy_pm,
+    uint32_t sum_busy_pm)
+{
+    if (!quiet_ns || !burst_count) return 0;
+    if (!bright_save || panel_off || power_mode != SHENG_CPUFREQ_PM_AUTO ||
+        boost || framing || has_gpu_render || gpu_busy_pm >= 50u ||
+        max_busy_pm >= 500u || sum_busy_pm >= 550u) {
+        *quiet_ns = 0ull;
+        *burst_count = 0u;
+        return 0;
+    }
+    if (max_busy_pm >= 250u || sum_busy_pm >= 400u) {
+        if (*burst_count == 0u) {
+            *burst_count = 1u;
+            return *quiet_ns >= 200000000ull ? 1 : 0;
+        }
+        *quiet_ns = 0ull;
+        *burst_count = 0u;
+        return 0;
+    }
+    *burst_count = 0u;
+    if (*quiet_ns < 200000000ull) *quiet_ns += dt_ns;
+    return *quiet_ns >= 200000000ull ? 1 : 0;
+}
+
+/* Under bright_save, suppress the 50% P-domain quiet_floor on light idle (busy < 150 pm) so d1
+ * drops to 499 MHz and releases the shared SM8550 VDD_APC1 rail (letting d2 drop from 1708 to 595 MHz). */
+static inline int sheng_cpufreq_use_p_quiet_floor(
+    uint8_t allow_quiet_floor,
+    uint32_t bright_save,
+    int framing,
+    int boost,
+    int has_gpu_render,
+    uint64_t domain_busy_pm,
+    uint64_t quiet_ns)
+{
+    if (!allow_quiet_floor || quiet_ns >= 192000000ull) return 0;
+    if (!bright_save) return 1;
+    return (framing || boost || has_gpu_render || domain_busy_pm >= 150ull) ? 1 : 0;
+}
+
+/* Wave B1 DDR mem_bcm desktop debounce: preserves instant tier=2 + 960 ms hold during gaming/framing,
+ * while requiring 2 consecutive heavy windows (>= 32 ms) to enter tier=2 on non-framing bright desktop
+ * and shortening desktop release hold from 960 ms to 240 ms. */
+static inline uint32_t sheng_mem_bcm_want_tier_ex(
+    uint8_t *hi_streak,
+    uint32_t bright_save,
+    int framing,
+    int has_gpu_render,
+    uint64_t busy1,
+    uint64_t busy2,
+    uint32_t sum_busy_pm,
+    uint64_t *down_hold_ns_out)
+{
+    const bool game = (framing != 0) || (has_gpu_render != 0);
+    if (down_hold_ns_out) {
+        *down_hold_ns_out = (!game && bright_save) ? 240000000ull : 960000000ull;
+    }
+    const bool high = (busy2 >= 700ull) || (busy1 >= 700ull) || (sum_busy_pm >= 2400u);
+    const bool mid = (busy2 >= 500ull) || (busy1 >= 500ull) || (sum_busy_pm >= 1200u);
+    if (game || !bright_save) {
+        if (hi_streak) *hi_streak = high ? 2u : 0u;
+        if (framing || high) return 2u;
+        return mid ? 1u : 0u;
+    }
+    if (high) {
+        uint8_t s = hi_streak ? *hi_streak : 0u;
+        if (s < 4u) ++s;
+        if (hi_streak) *hi_streak = s;
+        return s >= 2u ? 2u : 1u;
+    }
+    if (hi_streak) *hi_streak = 0u;
+    return mid ? 1u : 0u;
+}
+
+static inline sheng_cpufreq_policy sheng_cpufreq_compute_policy_ex(
+    uint32_t power_mode,
+    uint32_t panel_off,
+    uint32_t thermal_level,
+    uint32_t base_frame_e,
+    uint32_t base_frame_p,
+    uint32_t base_frame_prime,
+    uint32_t panel_off_save)
+{
+    sheng_cpufreq_policy p;
+    p.max_khz[0] = 0u;
+    p.max_khz[1] = 0u;
+    p.max_khz[2] = 0u;
+    p.thermal_pct = 100u;
+    p.allow_turbo = 1u;
+    p.hid_boost_mode = SHENG_CPUFREQ_HID_FULL;
+    p.allow_framing = 1u;
+    p.allow_quiet_floor = 1u;
+    p.frame_pct[0] = (uint8_t)(base_frame_e > 100u ? 100u : base_frame_e);
+    p.frame_pct[1] = (uint8_t)(base_frame_p > 100u ? 100u : base_frame_p);
+    p.frame_pct[2] = (uint8_t)(base_frame_prime > 100u ? 100u : base_frame_prime);
+    p.l3_mode = SHENG_CPUFREQ_L3_MAX;
+    p.mem_bcm_max_tier = 2u;
+    p.sched_low_power = 0u;
+    p.poll_active_ms = 8u;
+    p.poll_idle_ms = 16u;
+
+    if (power_mode == SHENG_CPUFREQ_PM_LOW_POWER) {
+        p.max_khz[1] = SHENG_CPUFREQ_LPM_D1_MAX_KHZ;
+        p.max_khz[2] = SHENG_CPUFREQ_LPM_D2_MAX_KHZ;
+        p.allow_turbo = 0u;
+        p.hid_boost_mode = SHENG_CPUFREQ_HID_GENTLE;
+        p.frame_pct[0] = sheng_cpufreq_u8_min(p.frame_pct[0], 50u);
+        p.frame_pct[1] = sheng_cpufreq_u8_min(p.frame_pct[1], 55u);
+        p.frame_pct[2] = sheng_cpufreq_u8_min(p.frame_pct[2], 60u);
+        p.l3_mode = SHENG_CPUFREQ_L3_ADAPTIVE;
+        p.mem_bcm_max_tier = 1u;
+        p.sched_low_power = 1u;
+    }
+
+    if (panel_off) {
+        p.allow_turbo = 0u;
+        p.hid_boost_mode = SHENG_CPUFREQ_HID_NONE;
+        p.allow_framing = 0u;
+        p.allow_quiet_floor = 0u;
+        if (panel_off_save) {
+            p.max_khz[1] = sheng_cpufreq_u32_cap(p.max_khz[1], SHENG_CPUFREQ_PANEL_OFF_D1_MAX_KHZ);
+            p.max_khz[2] = sheng_cpufreq_u32_cap(p.max_khz[2], SHENG_CPUFREQ_PANEL_OFF_D2_MAX_KHZ);
+            p.l3_mode = SHENG_CPUFREQ_L3_MIN;
+            p.mem_bcm_max_tier = 0u;
+            p.poll_active_ms = 64u;
+            p.poll_idle_ms = 200u;
+        } else {
+            p.l3_mode = sheng_cpufreq_u8_min(p.l3_mode, SHENG_CPUFREQ_L3_ADAPTIVE);
+            p.mem_bcm_max_tier = sheng_cpufreq_u8_min(p.mem_bcm_max_tier, 1u);
+            p.poll_active_ms = 32u;
+            p.poll_idle_ms = 50u;
+        }
+    }
+
+    if (thermal_level >= 1u) {
+        p.allow_turbo = 0u;
+        p.l3_mode = sheng_cpufreq_u8_min(p.l3_mode, SHENG_CPUFREQ_L3_ADAPTIVE);
+        p.mem_bcm_max_tier = sheng_cpufreq_u8_min(p.mem_bcm_max_tier, 1u);
+        if (thermal_level == 1u) {
+            p.thermal_pct = 85u;
+        } else if (thermal_level == 2u) {
+            p.thermal_pct = 70u;
+            p.hid_boost_mode = sheng_cpufreq_u8_min(p.hid_boost_mode, SHENG_CPUFREQ_HID_GENTLE);
+        } else if (thermal_level == 3u) {
+            p.thermal_pct = 55u;
+            p.hid_boost_mode = SHENG_CPUFREQ_HID_NONE;
+            p.allow_framing = 0u;
+            p.allow_quiet_floor = 0u;
+            p.l3_mode = SHENG_CPUFREQ_L3_MIN;
+            p.mem_bcm_max_tier = 0u;
+        } else {
+            p.thermal_pct = 40u;
+            p.hid_boost_mode = SHENG_CPUFREQ_HID_NONE;
+            p.allow_framing = 0u;
+            p.allow_quiet_floor = 0u;
+            p.l3_mode = SHENG_CPUFREQ_L3_MIN;
+            p.mem_bcm_max_tier = 0u;
+        }
+    }
+
+    return p;
+}
+
+static inline sheng_cpufreq_policy sheng_cpufreq_compute_policy(
+    uint32_t power_mode,
+    uint32_t panel_off,
+    uint32_t thermal_level,
+    uint32_t base_frame_e,
+    uint32_t base_frame_p,
+    uint32_t base_frame_prime)
+{
+    return sheng_cpufreq_compute_policy_ex(
+        power_mode, panel_off, thermal_level,
+        base_frame_e, base_frame_p, base_frame_prime, 1u);
+}
+
+/* Lowest safe OPP index for domain d during sleep quiesce or ceiling enforcement, respecting d0 E-floor. */
+static inline unsigned sheng_cpufreq_min_safe_index(
+    const uint32_t *khz,
+    unsigned count,
+    unsigned domain,
+    uint32_t e_floor_khz)
+{
+    if (!count || !khz) return 0u;
+    const unsigned top = count - 1u;
+    if (domain == 0u && e_floor_khz > 0u && khz[top] >= 1500000u) {
+        unsigned idx = 0u;
+        while (idx < top && khz[idx] < e_floor_khz) ++idx;
+        return idx;
+    }
+    return 0u;
+}
+
+/* Highest non-turbo LUT index allowed under domain kHz ceiling and thermal percentage, never violating d0 E-floor. */
+static inline unsigned sheng_cpufreq_effective_max_index(
+    const uint32_t *khz,
+    unsigned count,
+    unsigned domain,
+    uint32_t max_khz,
+    uint8_t thermal_pct,
+    uint32_t e_floor_khz)
+{
+    if (!count || !khz) return 0u;
+    const unsigned top = count - 1u;
+    const unsigned min_idx = sheng_cpufreq_min_safe_index(khz, count, domain, e_floor_khz);
+    uint32_t cap = khz[top];
+    if (max_khz > 0u && max_khz < cap) cap = max_khz;
+    if (thermal_pct > 0u && thermal_pct < 100u) {
+        const uint32_t therm_cap = (uint32_t)((uint64_t)khz[top] * (uint64_t)thermal_pct / 100ull);
+        if (therm_cap < cap) cap = therm_cap;
+    }
+    unsigned best = min_idx;
+    for (unsigned i = min_idx; i <= top; ++i) {
+        if (khz[i] <= cap) best = i;
+    }
+    return best;
+}
+
+/* Target L3 LUT index for the active policy and cluster load. */
+static inline unsigned sheng_cpufreq_l3_target_index(
+    unsigned l3_count,
+    uint8_t l3_mode,
+    uint32_t max_busy_pm,
+    int framing)
+{
+    if (!l3_count) return 0u;
+    const unsigned top = l3_count - 1u;
+    if (l3_mode >= SHENG_CPUFREQ_L3_MAX) return top;
+    if (l3_mode == SHENG_CPUFREQ_L3_MIN) return 0u;
+    if (max_busy_pm >= 700u) return (top * 2u) / 3u;
+    if (max_busy_pm >= 350u || framing) return top / 2u;
+    return 0u;
+}
+
+/* Extended L3 target with bright-screen idle scaling (cpufreq-idle-l3-save=1):
+ * holds top L3 during HID boost, framing, active GPU load (>= 50 pm), heavy CPU load (>= 500 pm),
+ * or before the 200 ms idle quiet hold completes; steps down on truly quiet bright desktops while
+ * allowing single-window peripheral SPI bursts (300..499 pm, gated by sheng_cpufreq_l3_idle_step). */
+static inline unsigned sheng_cpufreq_l3_target_index_ex(
+    unsigned l3_count,
+    uint8_t l3_mode,
+    uint32_t max_busy_pm,
+    int framing,
+    int boost,
+    uint32_t gpu_busy_pm,
+    int idle_l3_save,
+    int idle_quiet)
+{
+    if (!l3_count) return 0u;
+    const unsigned top = l3_count - 1u;
+    if (l3_mode < SHENG_CPUFREQ_L3_MAX) {
+        return sheng_cpufreq_l3_target_index(l3_count, l3_mode, max_busy_pm, framing);
+    }
+    if (!idle_l3_save || !idle_quiet || boost || framing ||
+        gpu_busy_pm >= 50u || max_busy_pm >= 500u) {
+        return top;
+    }
+    if (max_busy_pm < 150u && gpu_busy_pm < 30u) return 0u;
+    return top / 3u;
+}
+
+typedef struct {
+    uint64_t quiet_ns;
+    uint8_t  burst_count;
+} sheng_cpufreq_l3_idle_state;
+
+/* 2-window SPI-burst filter for bright-screen L3 idle quiet tracking:
+ * immediate reset on panel_off, non-AUTO mode, HID boost, framing, active GPU render,
+ * gpu_busy_pm >= 50, max_busy_pm >= 500, or sum_busy_pm >= 600.
+ * Tolerates a single-window peripheral SPI burst (300 <= max_busy_pm < 500 && sum_busy_pm < 600)
+ * without resetting quiet_ns; 2 consecutive burst windows reset quiet_ns to 0. */
+static inline int sheng_cpufreq_l3_idle_step(
+    sheng_cpufreq_l3_idle_state *st,
+    uint64_t dt_ns,
+    uint32_t panel_off,
+    uint32_t power_mode,
+    int boost,
+    int framing,
+    int has_gpu_render,
+    uint32_t gpu_busy_pm,
+    uint32_t max_busy_pm,
+    uint32_t sum_busy_pm)
+{
+    if (!st) return 0;
+    if (panel_off || power_mode != SHENG_CPUFREQ_PM_AUTO || boost || framing ||
+        has_gpu_render || gpu_busy_pm >= 50u || max_busy_pm >= 500u || sum_busy_pm >= 600u) {
+        st->quiet_ns = 0ull;
+        st->burst_count = 0u;
+        return 0;
+    }
+    if (max_busy_pm >= 300u) {
+        if (st->burst_count == 0u) {
+            st->burst_count = 1u;
+            return st->quiet_ns >= 200000000ull ? 1 : 0;
+        }
+        st->quiet_ns = 0ull;
+        st->burst_count = 0u;
+        return 0;
+    }
+    st->burst_count = 0u;
+    if (st->quiet_ns < 200000000ull) {
+        st->quiet_ns += dt_ns;
+    }
+    return st->quiet_ns >= 200000000ull ? 1 : 0;
+}
+
+/* Desired scheduler recommended-core mask during panel_off=1 (1.0 s debounce, instant 0 ms restore on wake). */
+static inline uint32_t sheng_cpufreq_panel_off_rec_mask(
+    uint32_t park_mode,
+    uint32_t panel_off,
+    uint64_t panel_off_quiet_ns,
+    int sleeping,
+    int sched_ready)
+{
+    if (park_mode == SHENG_CPUFREQ_PANEL_PARK_OFF || !panel_off || sleeping || !sched_ready) {
+        return 0xffu;
+    }
+    if (panel_off_quiet_ns < SHENG_CPUFREQ_PANEL_PARK_HOLD_NS) {
+        return 0xffu;
+    }
+    if (park_mode == SHENG_CPUFREQ_PANEL_PARK_ECORES) {
+        return 0x07u;
+    }
+    return 0x01u;
+}
+
+// Versioned, fixed-width copy of the EPSS frequency LUT. Rows contain the exact
+// 32-bit MMIO value. A captured domain always contains all 40 rows;
+// duplicate_frequency_index marks the second row of the first adjacent equal-
+// frequency pair as an analysis candidate, not a proven table terminator. No
+// pointer or live register mapping crosses this ABI.
+typedef struct {
+    uint32_t flags;
+    uint32_t row_count;
+    uint32_t first_cpu;
+    uint32_t cpu_count;
+    uint64_t register_base;
+    uint64_t sample_ns;
+    uint32_t duplicate_frequency_index;
+    uint32_t row[SHENG_CPUFREQ_LUT_ENTRIES];
+} sheng_cpufreq_lut_domain;
+
+typedef struct {
+    uint32_t version;
+    uint32_t byte_size;
+    uint32_t domain_count;
+    uint32_t entries_per_domain;
+    sheng_cpufreq_lut_domain domain[SHENG_CPUFREQ_LUT_DOMAINS];
+} sheng_cpufreq_lut_snapshot;
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+// Copies a cached sample under the governor lock; formats after unlocking. No hardware or storage access.
+size_t sheng_cpufreq_snapshot_text(char *out, size_t capacity);
+// Copies only the cached LUT under the sampler lock. Returns 0 for a short buffer.
+size_t sheng_cpufreq_lut_snapshot_copy(void *out, size_t capacity);
+int sheng_cpufreq_bright_save_control(int set, int value);
+int sheng_cpufreq_panel_off_park_control(int set, int value);
+#ifdef __cplusplus
+}
+#endif
+#endif

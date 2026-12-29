@@ -1,1 +1,276 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKI2luY2x1ZGUgIi4uL0tleWJvYXJkQ292ZXIuY3BwIgpleHRlcm4gIkMiIHt2b2xhdGlsZSBpbnQzMl90IG5hdGl2ZV9rZXlib2FyZF9zdGF0c1sxN107fSAgIC8vIEtleWJvYXJkUHJvYmUuY3BwJ3MgY29udHJvbGxlciBjb3VudGVycwojaW5jbHVkZSA8Y3N0ZGlvPgojaW5jbHVkZSA8Y3N0ZGxpYj4KI2luY2x1ZGUgPHRocmVhZD4Kc3RhdGljIHVuc2lnbmVkIGNoZWNrczsKI2RlZmluZSBDSEVDSyh4KSBkbyB7aWYgKCEoeCkpIHtzdGQ6OmZwcmludGYoc3RkZXJyLCAiJXM6JWQ6ICVzXG4iLCBfX0ZJTEVfXywgX19MSU5FX18sICN4KTsgc3RkOjpleGl0KDEpO30gKytjaGVja3M7fSB3aGlsZSAoMCkKLy8gUGFyc2UgdGhlIGFjdHVhbCBkZXNjcmlwdG9yIGdsb2JhbHMsIGluY2x1ZGluZyBwdXNoL3BvcC4Kc3RhdGljIHZvaWQgY2hlY2tEZXNjcmlwdG9yKCkgewogICAgc3RydWN0IEdsb2JhbHMge2ludDMyX3QgdlsxNl0gPSB7fTt9OwogICAgR2xvYmFscyBnOyBzdGQ6OnZlY3RvcjxHbG9iYWxzPiBzdGFjazsKICAgIHVpbnQzMl90IHVzYWdlID0gMDsKICAgIHVuc2lnbmVkIGtleWJvYXJkID0gMCwgY29uc3VtZXIgPSAwLCBwb3dlciA9IDAsIHBvaW50ZXIgPSAwOwogICAgZm9yIChzaXplX3QgaSA9IDA7IGkgPCBzaXplb2Yga0Rlc2NyaXB0b3I7KSB7CiAgICAgICAgY29uc3QgdWludDhfdCB0YWcgPSBrRGVzY3JpcHRvcltpKytdOwogICAgICAgIGNvbnN0IHVuc2lnbmVkIHNpemUgPSAodGFnICYgMykgPT0gMyA/IDQgOiB0YWcgJiAzLCB0eXBlID0gKHRhZyA+PiAyKSAmIDMsIGtleSA9IHRhZyA+PiA0OwogICAgICAgIENIRUNLKGkgKyBzaXplIDw9IHNpemVvZiBrRGVzY3JpcHRvcik7CiAgICAgICAgdWludDMyX3QgdmFsdWUgPSAwOwogICAgICAgIGZvciAodW5zaWduZWQgaiA9IDA7IGogPCBzaXplOyArK2opIHZhbHVlIHw9IHVpbnQzMl90KGtEZXNjcmlwdG9yW2krK10pIDw8ICg4ICogaik7CiAgICAgICAgaWYgKHR5cGUgPT0gMSkgewogICAgICAgICAgICBpZiAoa2V5ID09IDEwKSBzdGFjay5wdXNoX2JhY2soZyk7CiAgICAgICAgICAgIGVsc2UgaWYgKGtleSA9PSAxMSkge0NIRUNLKCFzdGFjay5lbXB0eSgpKTsgZyA9IHN0YWNrLmJhY2soKTsgc3RhY2sucG9wX2JhY2soKTt9CiAgICAgICAgICAgIGVsc2UgewogICAgICAgICAgICAgICAgaWYgKChrZXkgPT0gMSB8fCBrZXkgPT0gMykgJiYgc2l6ZSAmJiBzaXplIDwgNCAmJiAodmFsdWUgJiAoMXUgPDwgKHNpemUgKiA4IC0gMSkpKSkgdmFsdWUgfD0gfigoMXUgPDwgKHNpemUgKiA4KSkgLSAxKTsKICAgICAgICAgICAgICAgIGcudltrZXldID0gc3RhdGljX2Nhc3Q8aW50MzJfdD4odmFsdWUpOwogICAgICAgICAgICB9CiAgICAgICAgfSBlbHNlIGlmICh0eXBlID09IDIgJiYga2V5ID09IDApIHVzYWdlID0gdmFsdWU7CiAgICAgICAgZWxzZSBpZiAodHlwZSA9PSAwKSB7CiAgICAgICAgICAgIGlmIChrZXkgPT0gMTApIHsKICAgICAgICAgICAgICAgIGlmIChnLnZbMF0gPT0gMSAmJiB1c2FnZSA9PSA2KSArK2tleWJvYXJkOwogICAgICAgICAgICAgICAgZWxzZSBpZiAoZy52WzBdID09IDEyICYmIHVzYWdlID09IDEpICsrY29uc3VtZXI7CiAgICAgICAgICAgICAgICBlbHNlIGlmIChnLnZbMF0gPT0gMSAmJiB1c2FnZSA9PSAyKSArK3BvaW50ZXI7CiAgICAgICAgICAgIH0gZWxzZSBpZiAoa2V5ID09IDggJiYgZy52WzhdID09IDcpIHsKICAgICAgICAgICAgICAgICsrcG93ZXI7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgdXNhZ2UgPSAwOwogICAgICAgIH0KICAgIH0KICAgIENIRUNLKHN0YWNrLmVtcHR5KCkpOwojaWYgTkFUSVZFX0NPVkVSX1BPSU5URVIKICAgIENIRUNLKGtleWJvYXJkID09IDEgJiYgY29uc3VtZXIgPT0gMSAmJiBwb3dlciA9PSAwICYmIHBvaW50ZXIgPT0gMCk7CiAgICAvLyBWYWxpZGF0ZSBTaGVuZ1RyYWNrcGFkQ292ZXIncyBBcHBsZSBNdWx0aXRvdWNoIHJlcG9ydCBkZXNjcmlwdG9yIGFzIHdlbGwuCiAgICBHbG9iYWxzIHRnOyBzdGQ6OnZlY3RvcjxHbG9iYWxzPiB0c3RhY2s7CiAgICB1aW50MzJfdCB0dXNhZ2UgPSAwOwogICAgYm9vbCBzYXdNb3VzZSA9IGZhbHNlLCBzYXdUb3VjaHBhZCA9IGZhbHNlLCBzYXdWZW5kb3IgPSBmYWxzZSwgc2F3TXRJbnB1dCA9IGZhbHNlOwogICAgdW5zaWduZWQgZmVhdHVyZU1hc2sgPSAwOwogICAgZm9yIChzaXplX3QgaSA9IDA7IGkgPCBzaXplb2Yga1RyYWNrcGFkRGVzY3JpcHRvcjspIHsKICAgICAgICBjb25zdCB1aW50OF90IHRhZyA9IGtUcmFja3BhZERlc2NyaXB0b3JbaSsrXTsKICAgICAgICBjb25zdCB1bnNpZ25lZCBzaXplID0gKHRhZyAmIDMpID09IDMgPyA0IDogdGFnICYgMywgdHlwZSA9ICh0YWcgPj4gMikgJiAzLCBrZXkgPSB0YWcgPj4gNDsKICAgICAgICBDSEVDSyhpICsgc2l6ZSA8PSBzaXplb2Yga1RyYWNrcGFkRGVzY3JpcHRvcik7CiAgICAgICAgdWludDMyX3QgdmFsdWUgPSAwOwogICAgICAgIGZvciAodW5zaWduZWQgaiA9IDA7IGogPCBzaXplOyArK2opIHZhbHVlIHw9IHVpbnQzMl90KGtUcmFja3BhZERlc2NyaXB0b3JbaSsrXSkgPDwgKDggKiBqKTsKICAgICAgICBpZiAodHlwZSA9PSAxKSB7CiAgICAgICAgICAgIGlmIChrZXkgPT0gMTApIHRzdGFjay5wdXNoX2JhY2sodGcpOwogICAgICAgICAgICBlbHNlIGlmIChrZXkgPT0gMTEpIHtDSEVDSyghdHN0YWNrLmVtcHR5KCkpOyB0ZyA9IHRzdGFjay5iYWNrKCk7IHRzdGFjay5wb3BfYmFjaygpO30KICAgICAgICAgICAgZWxzZSB0Zy52W2tleV0gPSBzdGF0aWNfY2FzdDxpbnQzMl90Pih2YWx1ZSk7CiAgICAgICAgfSBlbHNlIGlmICh0eXBlID09IDIgJiYga2V5ID09IDApIHR1c2FnZSA9IHZhbHVlOwogICAgICAgIGVsc2UgaWYgKHR5cGUgPT0gMCkgewogICAgICAgICAgICBpZiAoa2V5ID09IDEwICYmIHZhbHVlID09IDEpIHsKICAgICAgICAgICAgICAgIGlmICh0Zy52WzBdID09IDB4MDEgJiYgdHVzYWdlID09IDB4MDIpIHNhd01vdXNlID0gdHJ1ZTsKICAgICAgICAgICAgICAgIGVsc2UgaWYgKHRnLnZbMF0gPT0gMHgwZCAmJiB0dXNhZ2UgPT0gMHgwNSkgc2F3VG91Y2hwYWQgPSB0cnVlOwogICAgICAgICAgICAgICAgZWxzZSBpZiAodGcudlswXSA9PSAweGZmMDAgJiYgdHVzYWdlID09IDB4MGMpIHNhd1ZlbmRvciA9IHRydWU7CiAgICAgICAgICAgIH0gZWxzZSBpZiAoa2V5ID09IDggJiYgdGcudls4XSA9PSBXTjgwMzBfTVRfSUQpIHsKICAgICAgICAgICAgICAgIENIRUNLKHRnLnZbN10gPT0gOCAmJiB0Zy52WzldID09IFdOODAzMF9NVF9NQVhfUkVQT1JUIC0gMSk7CiAgICAgICAgICAgICAgICBzYXdNdElucHV0ID0gdHJ1ZTsKICAgICAgICAgICAgfSBlbHNlIGlmIChrZXkgPT0gMTEpIHsKICAgICAgICAgICAgICAgIHN3aXRjaCAodGcudls4XSkgewogICAgICAgICAgICAgICAgY2FzZSAweGQxOiBDSEVDSyh0Zy52WzddID09IDggJiYgdGcudls5XSA9PSAxKTsgZmVhdHVyZU1hc2sgfD0gMXUgPDwgMDsgYnJlYWs7CiAgICAgICAgICAgICAgICBjYXNlIDB4ZDM6IENIRUNLKHRnLnZbN10gPT0gOCAmJiB0Zy52WzldID09IDE0KTsgZmVhdHVyZU1hc2sgfD0gMXUgPDwgMTsgYnJlYWs7CiAgICAgICAgICAgICAgICBjYXNlIDB4ZDk6IENIRUNLKHRnLnZbN10gPT0gOCAmJiB0Zy52WzldID09IDE2KTsgZmVhdHVyZU1hc2sgfD0gMXUgPDwgMjsgYnJlYWs7CiAgICAgICAgICAgICAgICBjYXNlIDB4ZDA6IENIRUNLKHRnLnZbN10gPT0gOCAmJiB0Zy52WzldID09IDE1KTsgZmVhdHVyZU1hc2sgfD0gMXUgPDwgMzsgYnJlYWs7CiAgICAgICAgICAgICAgICBjYXNlIDB4YTE6IENIRUNLKHRnLnZbN10gPT0gOCAmJiB0Zy52WzldID09IDYpOyBmZWF0dXJlTWFzayB8PSAxdSA8PCA0OyBicmVhazsKICAgICAgICAgICAgICAgIGNhc2UgMHg3ZjogQ0hFQ0sodGcudls3XSA9PSA4ICYmIHRnLnZbOV0gPT0gMik7IGZlYXR1cmVNYXNrIHw9IDF1IDw8IDU7IGJyZWFrOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIHR1c2FnZSA9IDA7CiAgICAgICAgfQogICAgfQogICAgQ0hFQ0sodHN0YWNrLmVtcHR5KCkgJiYgc2F3TW91c2UgJiYgc2F3VG91Y2hwYWQgJiYgc2F3VmVuZG9yICYmIHNhd010SW5wdXQgJiYgZmVhdHVyZU1hc2sgPT0gMHgzZnUpOwojZWxzZQogICAgQ0hFQ0soa2V5Ym9hcmQgPT0gMSAmJiBjb25zdW1lciA9PSAxICYmIHBvd2VyID09IDIgJiYgcG9pbnRlciA9PSAwKTsKI2VuZGlmCn0KaW50IG1haW4oKSB7CiAgICBjaGVja0Rlc2NyaXB0b3IoKTsKICAgIElPU2VydmljZSBwcm92aWRlcjsKICAgIGNvbnN0IHVuc2lnbmVkIGJhc2VsaW5lID0gbGl2ZU9iamVjdHM7CiAgICAvLyBDbGVhbnVwIGluY2x1ZGVzIHBhcnRpYWxseSBzdGFydGVkIGRldmljZXMsIGluY2x1ZGluZyBhbiBpbnN0YWxsZWQgZ2F0ZSBidXQgbm8gcmVwb3J0IGJ1ZmZlci4KICAgIGZvciAodW5zaWduZWQgZmFpbHVyZSA9IDA7IGZhaWx1cmUgPCAzOyArK2ZhaWx1cmUpIHsKICAgICAgICBmYWlsQ2FwYWNpdHkgPSBmYWlsdXJlID09IDA7IGZhaWxHYXRlQWRkID0gZmFpbHVyZSA9PSAxOyBmYWlsU3VwZXJTdGFydCA9IGZhaWx1cmUgPT0gMjsKICAgICAgICBhdXRvIGNvdmVyID0gbmV3IFNoZW5nS2V5Ym9hcmRDb3ZlcjsKICAgICAgICBDSEVDSyghY292ZXItPnN0YXJ0KCZwcm92aWRlcikpOyBjb3Zlci0+cmVsZWFzZSgpOyBDSEVDSyhsaXZlT2JqZWN0cyA9PSBiYXNlbGluZSk7CiAgICB9CiAgICBmYWlsQ2FwYWNpdHkgPSBmYWlsR2F0ZUFkZCA9IGZhaWxTdXBlclN0YXJ0ID0gZmFsc2U7CiNpZiBOQVRJVkVfQ09WRVJfUE9JTlRFUgogICAgLy8gSW5qZWN0IHN0ZXAtYnktc3RlcCBmYWlsdXJlcyBhY3Jvc3MgYm90aCBTaGVuZ0tleWJvYXJkQ292ZXIgYW5kIFNoZW5nVHJhY2twYWRDb3Zlci4gVGhlIGtleWJvYXJkJ3Mgb3duIGJ1ZmZlciwgZ2F0ZQogICAgLy8gYW5kIElPSElERGV2aWNlOjpzdGFydCAoY2FsbCAwLCAwIGFuZCAxKSBmYWlsIHRoZSBzdGFydCwgcm9sbGluZyBiYWNrIGEgdHJhY2twYWQgdGhhdCBzdGFydGVkOyBhIHRyYWNrcGFkIHRoYXQgY2Fubm90CiAgICAvLyBzdGFydCAoY2FsbCAxLCAxIGFuZCAwKSBsZWF2ZXMgdGhlIGtleWJvYXJkIHR5cGluZyB3aXRob3V0IGl0LgogICAgY29uc3QgdWludDhfdCB0eXBlZFs5XSA9IHs1LCAyLCAwLCA0LCAwLCAwLCAwLCAwLCAwfTsKICAgIGF1dG8ga2V5Ym9hcmRPbmx5ID0gWyZdKFNoZW5nS2V5Ym9hcmRDb3ZlciAqYykgewogICAgICAgIENIRUNLKGMtPnN0YXJ0KCZwcm92aWRlcikgJiYgYy0+dHJhY2twYWREZXZpY2UoKSA9PSBudWxscHRyKTsKICAgICAgICBjb25zdCBzaXplX3QgYmVmb3JlID0gcmVwb3J0cy5zaXplKCk7CiAgICAgICAgYy0+c3VibWl0KHR5cGVkLCBzaXplb2YgdHlwZWQpOwogICAgICAgIENIRUNLKHJlcG9ydHMuc2l6ZSgpID09IGJlZm9yZSArIDEgJiYgcmVwb3J0cy5iYWNrKCkgPT0gc3RkOjp2ZWN0b3I8dWludDhfdD4odHlwZWQsIHR5cGVkICsgOSkgJiYgcmVwb3J0U2VuZGVycy5iYWNrKCkgPT0gYyk7CiAgICAgICAgYy0+c3RvcCgmcHJvdmlkZXIpOyBjLT5yZWxlYXNlKCk7IENIRUNLKGxpdmVPYmplY3RzID09IGJhc2VsaW5lKTsKICAgIH07CiAgICByZXNldEZhaWx1cmVDb3VudGVycygpOyBmYWlsQ2FwYWNpdHlBdCA9IDA7CiAgICBhdXRvIGMgPSBuZXcgU2hlbmdLZXlib2FyZENvdmVyOyBDSEVDSyghYy0+c3RhcnQoJnByb3ZpZGVyKSk7IGMtPnJlbGVhc2UoKTsgQ0hFQ0sobGl2ZU9iamVjdHMgPT0gYmFzZWxpbmUpOwogICAgcmVzZXRGYWlsdXJlQ291bnRlcnMoKTsgZmFpbEdhdGVBZGRBdCA9IDA7CiAgICBjID0gbmV3IFNoZW5nS2V5Ym9hcmRDb3ZlcjsgQ0hFQ0soIWMtPnN0YXJ0KCZwcm92aWRlcikpOyBjLT5yZWxlYXNlKCk7IENIRUNLKGxpdmVPYmplY3RzID09IGJhc2VsaW5lKTsKICAgIHJlc2V0RmFpbHVyZUNvdW50ZXJzKCk7IHRlcm1pbmF0ZWRTZXJ2aWNlcyA9IDA7IGZhaWxTdXBlclN0YXJ0QXQgPSAxOwogICAgYyA9IG5ldyBTaGVuZ0tleWJvYXJkQ292ZXI7IENIRUNLKCFjLT5zdGFydCgmcHJvdmlkZXIpKTsKICAgIENIRUNLKHRlcm1pbmF0ZWRTZXJ2aWNlcyA9PSAxKTsgICAvLyB0aGUgdHJhY2twYWQgc3RhcnRlZCBmaXJzdCBhbmQgd2FzIHJvbGxlZCBiYWNrIHRocm91Z2ggdGVybWluYXRlKCkKICAgIGMtPnJlbGVhc2UoKTsgQ0hFQ0sobGl2ZU9iamVjdHMgPT0gYmFzZWxpbmUpOwogICAgcmVzZXRGYWlsdXJlQ291bnRlcnMoKTsgZmFpbENhcGFjaXR5QXQgPSAxOyBrZXlib2FyZE9ubHkobmV3IFNoZW5nS2V5Ym9hcmRDb3Zlcik7CiAgICByZXNldEZhaWx1cmVDb3VudGVycygpOyBmYWlsR2F0ZUFkZEF0ID0gMTsga2V5Ym9hcmRPbmx5KG5ldyBTaGVuZ0tleWJvYXJkQ292ZXIpOwogICAgcmVzZXRGYWlsdXJlQ291bnRlcnMoKTsgZmFpbFN1cGVyU3RhcnRBdCA9IDA7IGtleWJvYXJkT25seShuZXcgU2hlbmdLZXlib2FyZENvdmVyKTsKICAgIHJlc2V0RmFpbHVyZUNvdW50ZXJzKCk7CiAgICByZXBvcnRzLmNsZWFyKCk7IHJlcG9ydFNlbmRlcnMuY2xlYXIoKTsgZGVzY3JpcHRvcnMuY2xlYXIoKTsKI2VuZGlmCiAgICBhdXRvIGNvdmVyID0gbmV3IFNoZW5nS2V5Ym9hcmRDb3ZlcjsgQ0hFQ0soY292ZXItPnN0YXJ0KCZwcm92aWRlcikpOwogICAgdW5zaWduZWQgYWxsb2NhdGVkID0gYWxsb2NhdGlvbnM7CiAgICBjb25zdCB1aW50OF90IGtleVs5XSA9IHs1LCAyLCAwLCA0LCAwLCAwLCAwLCAwLCAwfSwgY29uc3VtZXJbM10gPSB7NiwgMHhlOSwgMH07CiAgICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwgMTAwMDsgKytpKSB7Y292ZXItPnN1Ym1pdChrZXksIHNpemVvZiBrZXkpOyBjb3Zlci0+c3VibWl0KGNvbnN1bWVyLCBzaXplb2YgY29uc3VtZXIpO30KICAgIENIRUNLKGFsbG9jYXRpb25zID09IGFsbG9jYXRlZCAmJiByZXBvcnRzLnNpemUoKSA9PSAyMDAwKTsKICAgIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCByZXBvcnRzLnNpemUoKTsgKytpKSB7CiAgICAgICAgQ0hFQ0soZGVzY3JpcHRvcnNbaV0gPT0gZGVzY3JpcHRvcnNbMF0pOwogICAgICAgIENIRUNLKHJlcG9ydHNbaV0gPT0gKGkgJiAxID8gc3RkOjp2ZWN0b3I8dWludDhfdD4oY29uc3VtZXIsIGNvbnN1bWVyICsgMykgOiBzdGQ6OnZlY3Rvcjx1aW50OF90PihrZXksIGtleSArIDkpKSk7CiAgICB9CiAgICAvLyBSZWVudHJhbnQgaW5wdXQgY2Fubm90IGNvcnJ1cHQgdGhlIHJlcG9ydCBiZWluZyByZWFkIGJ5IGFuIElPSElEIGNhbGxiYWNrLgogICAgcmVwb3J0Q2FsbGJhY2sgPSBbJl0ge2NvdmVyLT5zdWJtaXQoY29uc3VtZXIsIHNpemVvZiBjb25zdW1lcik7fTsKICAgIGNvdmVyLT5zdWJtaXQoa2V5LCBzaXplb2Yga2V5KTsgcmVwb3J0Q2FsbGJhY2sgPSBudWxscHRyOwogICAgQ0hFQ0socmVwb3J0cy5zaXplKCkgPT0gMjAwMSAmJiByZXBvcnRzLmJhY2soKSA9PSBzdGQ6OnZlY3Rvcjx1aW50OF90PihrZXksIGtleSArIDkpKTsKICAgIENIRUNLKG5hdGl2ZV9rZXlib2FyZF9oaWRfc3RhdHNbMl0gPT0gMCk7CiAgICAvLyBJbmRlcGVuZGVudCBwcm9kdWNlciB0aHJlYWRzIHNoYXJlIG9uZSBkZXNjcmlwdG9yIHRocm91Z2ggdGhlIGdhdGUuCiAgICBzdGQ6OnRocmVhZCBmaXJzdChbJl0ge2ZvciAodW5zaWduZWQgaSA9IDA7IGkgPCA1MDA7ICsraSkgY292ZXItPnN1Ym1pdChrZXksIHNpemVvZiBrZXkpO30pOwogICAgc3RkOjp0aHJlYWQgc2Vjb25kKFsmXSB7Zm9yICh1bnNpZ25lZCBpID0gMDsgaSA8IDUwMDsgKytpKSBjb3Zlci0+c3VibWl0KGNvbnN1bWVyLCBzaXplb2YgY29uc3VtZXIpO30pOwogICAgZmlyc3Quam9pbigpOyBzZWNvbmQuam9pbigpOwogICAgQ0hFQ0socmVwb3J0cy5zaXplKCkgPT0gMzAwMSAmJiBhbGxvY2F0aW9ucyA9PSBhbGxvY2F0ZWQpOwogICAgZm9yICh1bnNpZ25lZCBpID0gMjAwMTsgaSA8IHJlcG9ydHMuc2l6ZSgpOyArK2kpIENIRUNLKHJlcG9ydHNbaV0uc2l6ZSgpID09IChyZXBvcnRzW2ldWzBdID09IDUgPyA5IDogMykpOwojaWYgTkFUSVZFX0NPVkVSX1BPSU5URVIKICAgIGZvciAoc2l6ZV90IGkgPSAwOyBpIDwgcmVwb3J0cy5zaXplKCk7ICsraSkgQ0hFQ0socmVwb3J0U2VuZGVyc1tpXSA9PSBjb3Zlcik7CiAgICBTaGVuZ1RyYWNrcGFkQ292ZXIgKnRyYWNrcGFkID0gY292ZXItPnRyYWNrcGFkRGV2aWNlKCk7CiAgICBDSEVDSyh0cmFja3BhZCAhPSBudWxscHRyICYmICF0cmFja3BhZC0+dGVybWluYXRlZCk7CgogICAgLy8gUHJvcGVydHkgJiBpZGVudGl0eSBpc29sYXRpb24gYmV0d2VlbiBJMkMga2V5Ym9hcmQgYW5kIGJ1aWx0LWluIEZJRk8gQXBwbGUgdHJhY2twYWQuCiAgICBDSEVDSyhjb3Zlci0+Ym9vbFByb3BlcnRpZXMuY291bnQoIkhJRERlZmF1bHRCZWhhdmlvciIpID09IDEgJiYgY292ZXItPmJvb2xQcm9wZXJ0aWVzWyJISUREZWZhdWx0QmVoYXZpb3IiXSk7CiAgICBDSEVDSyhjb3Zlci0+Ym9vbFByb3BlcnRpZXMuY291bnQoIkJ1aWx0LUluIikgPT0gMCk7CiAgICBDSEVDSyh0cmFja3BhZC0+Ym9vbFByb3BlcnRpZXMuY291bnQoIkhJRERlZmF1bHRCZWhhdmlvciIpID09IDApOwogICAgQ0hFQ0sodHJhY2twYWQtPmJvb2xQcm9wZXJ0aWVzLmNvdW50KCJCdWlsdC1JbiIpID09IDEgJiYgdHJhY2twYWQtPmJvb2xQcm9wZXJ0aWVzWyJCdWlsdC1JbiJdKTsKICAgIHsKICAgICAgICBPU1N0cmluZyAqa3QgPSBjb3Zlci0+bmV3VHJhbnNwb3J0U3RyaW5nKCksICp0dCA9IHRyYWNrcGFkLT5uZXdUcmFuc3BvcnRTdHJpbmcoKSwgKnRwID0gdHJhY2twYWQtPm5ld1Byb2R1Y3RTdHJpbmcoKTsKICAgICAgICBPU051bWJlciAqa3YgPSBjb3Zlci0+bmV3VmVuZG9ySUROdW1iZXIoKSwgKmtwID0gY292ZXItPm5ld1Byb2R1Y3RJRE51bWJlcigpOwogICAgICAgIE9TTnVtYmVyICp0diA9IHRyYWNrcGFkLT5uZXdWZW5kb3JJRE51bWJlcigpLCAqdHBpZCA9IHRyYWNrcGFkLT5uZXdQcm9kdWN0SUROdW1iZXIoKTsKICAgICAgICBJT01lbW9yeURlc2NyaXB0b3IgKnRkZXNjID0gbnVsbHB0cjsKICAgICAgICBDSEVDSyh0cmFja3BhZC0+bmV3UmVwb3J0RGVzY3JpcHRvcigmdGRlc2MpID09IGtJT1JldHVyblN1Y2Nlc3MgJiYgdGRlc2MgIT0gbnVsbHB0ciAmJiB0ZGVzYy0+bGVuZ3RoID09IHNpemVvZiBrVHJhY2twYWREZXNjcmlwdG9yKTsKICAgICAgICBDSEVDSyhrdC0+dGV4dCA9PSAiSTJDIiAmJiBrdi0+dmFsdWUgPT0gMHgxNWQ5ICYmIGtwLT52YWx1ZSA9PSAweDAwYTMpOwogICAgICAgIENIRUNLKHR0LT50ZXh0ID09ICJGSUZPIiAmJiB0cC0+dGV4dCA9PSAiQXBwbGUgSW50ZXJuYWwgS2V5Ym9hcmQgLyBUcmFja3BhZCIgJiYgdHYtPnZhbHVlID09IDAgJiYgdHBpZC0+dmFsdWUgPT0gMCk7CiAgICAgICAga3QtPnJlbGVhc2UoKTsgdHQtPnJlbGVhc2UoKTsgdHAtPnJlbGVhc2UoKTsga3YtPnJlbGVhc2UoKTsga3AtPnJlbGVhc2UoKTsgdHYtPnJlbGVhc2UoKTsgdHBpZC0+cmVsZWFzZSgpOyB0ZGVzYy0+cmVsZWFzZSgpOwogICAgICAgIGFsbG9jYXRlZCA9IGFsbG9jYXRpb25zOyAgIC8vIG5ld1JlcG9ydERlc2NyaXB0b3IgaW5jcmVtZW50ZWQgYWxsb2NhdGlvbnMgb25jZQogICAgfQoKICAgIC8vIEFsbCA2IEZlYXR1cmUgUmVwb3J0cyBtdXN0IHNocmluayBzaW1wbGVHZXRSZXBvcnQncyA1MjEtYnl0ZSBkZXNjcmlwdG9yIGxlbmd0aCB0byAoMSArIHBheWxvYWRfbGVuKS4KICAgIHsKICAgICAgICBhdXRvIGZlYXQgPSBJT0J1ZmZlck1lbW9yeURlc2NyaXB0b3I6OndpdGhDYXBhY2l0eSgxMDI0LCBrSU9EaXJlY3Rpb25Ob25lKTsKICAgICAgICBhdXRvIHRpbnkgPSBJT0J1ZmZlck1lbW9yeURlc2NyaXB0b3I6OndpdGhDYXBhY2l0eSg0LCBrSU9EaXJlY3Rpb25Ob25lKTsKICAgICAgICBhbGxvY2F0ZWQgPSBhbGxvY2F0aW9uczsKCiAgICAgICAgZmVhdC0+c2V0TGVuZ3RoKDUyMSk7CiAgICAgICAgQ0hFQ0sodHJhY2twYWQtPmdldFJlcG9ydChmZWF0LCBrSU9ISURSZXBvcnRUeXBlRmVhdHVyZSwgMHhkYikgPT0ga0lPUmV0dXJuVW5zdXBwb3J0ZWQpOwoKICAgICAgICBmZWF0LT5zZXRMZW5ndGgoNTIxKTsKICAgICAgICBDSEVDSyh0cmFja3BhZC0+Z2V0UmVwb3J0KGZlYXQsIGtJT0hJRFJlcG9ydFR5cGVGZWF0dXJlLCAweGQxKSA9PSBrSU9SZXR1cm5TdWNjZXNzKTsKICAgICAgICBDSEVDSyhmZWF0LT5nZXRMZW5ndGgoKSA9PSAyICYmIGZlYXQtPmRhdGFbMF0gPT0gMHhkMSAmJiBmZWF0LT5kYXRhWzFdID09IDB4NmUpOwoKICAgICAgICBmZWF0LT5zZXRMZW5ndGgoNTIxKTsKICAgICAgICBDSEVDSyh0cmFja3BhZC0+Z2V0UmVwb3J0KGZlYXQsIGtJT0hJRFJlcG9ydFR5cGVGZWF0dXJlLCAweGQzKSA9PSBrSU9SZXR1cm5TdWNjZXNzKTsKICAgICAgICBDSEVDSyhmZWF0LT5nZXRMZW5ndGgoKSA9PSAxNSAmJiBmZWF0LT5kYXRhWzBdID09IDB4ZDMgJiYgZmVhdC0+ZGF0YVsxXSA9PSAxICYmIGZlYXQtPmRhdGFbMl0gPT0gMTggJiYgZmVhdC0+ZGF0YVszXSA9PSAyNik7CiAgICAgICAgQ0hFQ0soKHVpbnQzMl90KGZlYXQtPmRhdGFbOV0pIHwgdWludDMyX3QoZmVhdC0+ZGF0YVsxMF0pIDw8IDggfCB1aW50MzJfdChmZWF0LT5kYXRhWzExXSkgPDwgMTYgfCB1aW50MzJfdChmZWF0LT5kYXRhWzEyXSkgPDwgMjQpID09IDEwMjR1KTsKCiAgICAgICAgZmVhdC0+c2V0TGVuZ3RoKDUyMSk7CiAgICAgICAgQ0hFQ0sodHJhY2twYWQtPmdldFJlcG9ydChmZWF0LCBrSU9ISURSZXBvcnRUeXBlRmVhdHVyZSwgMHhkOSkgPT0ga0lPUmV0dXJuU3VjY2Vzcyk7CiAgICAgICAgQ0hFQ0soZmVhdC0+Z2V0TGVuZ3RoKCkgPT0gMTcgJiYgZmVhdC0+ZGF0YVswXSA9PSAweGQ5KTsKICAgICAgICBjb25zdCB1aW50OF90ICpzID0gZmVhdC0+ZGF0YS5kYXRhKCkgKyAxOwogICAgICAgIGNvbnN0IHVpbnQzMl90IHN1cmZXID0gdWludDMyX3Qoc1swXSkgfCB1aW50MzJfdChzWzFdKSA8PCA4IHwgdWludDMyX3Qoc1syXSkgPDwgMTYgfCB1aW50MzJfdChzWzNdKSA8PCAyNDsKICAgICAgICBjb25zdCB1aW50MzJfdCBzdXJmSCA9IHVpbnQzMl90KHNbNF0pIHwgdWludDMyX3Qoc1s1XSkgPDwgOCB8IHVpbnQzMl90KHNbNl0pIDw8IDE2IHwgdWludDMyX3Qoc1s3XSkgPDwgMjQ7CiAgICAgICAgY29uc3QgaW50MTZfdCBtaW5YID0gaW50MTZfdChzWzhdIHwgc1s5XSA8PCA4KSwgbWluWSA9IGludDE2X3Qoc1sxMF0gfCBzWzExXSA8PCA4KTsKICAgICAgICBjb25zdCBpbnQxNl90IG1heFggPSBpbnQxNl90KHNbMTJdIHwgc1sxM10gPDwgOCksIG1heFkgPSBpbnQxNl90KHNbMTRdIHwgc1sxNV0gPDwgOCk7CiAgICAgICAgQ0hFQ0soc3VyZlcgPT0gOTM1MHUgJiYgc3VyZkggPT0gNTU1MHUgJiYgbWluWCA9PSAtNDY3NCAmJiBtaW5ZID09IDAgJiYgbWF4WCA9PSA0Njc0ICYmIG1heFkgPT0gNTU1MCk7CgogICAgICAgIGZlYXQtPnNldExlbmd0aCg1MjEpOwogICAgICAgIENIRUNLKHRyYWNrcGFkLT5nZXRSZXBvcnQoZmVhdCwga0lPSElEUmVwb3J0VHlwZUZlYXR1cmUsIDB4ZDApID09IGtJT1JldHVyblN1Y2Nlc3MgJiYgZmVhdC0+Z2V0TGVuZ3RoKCkgPT0gMTYgJiYgZmVhdC0+ZGF0YVswXSA9PSAweGQwKTsKICAgICAgICBmZWF0LT5zZXRMZW5ndGgoNTIxKTsKICAgICAgICBDSEVDSyh0cmFja3BhZC0+Z2V0UmVwb3J0KGZlYXQsIGtJT0hJRFJlcG9ydFR5cGVGZWF0dXJlLCAweGExKSA9PSBrSU9SZXR1cm5TdWNjZXNzICYmIGZlYXQtPmdldExlbmd0aCgpID09IDcgJiYgZmVhdC0+ZGF0YVswXSA9PSAweGExKTsKICAgICAgICBmZWF0LT5zZXRMZW5ndGgoNTIxKTsKICAgICAgICBDSEVDSyh0cmFja3BhZC0+Z2V0UmVwb3J0KGZlYXQsIGtJT0hJRFJlcG9ydFR5cGVGZWF0dXJlLCAweDdmKSA9PSBrSU9SZXR1cm5TdWNjZXNzICYmIGZlYXQtPmdldExlbmd0aCgpID09IDMgJiYKICAgICAgICAgICAgICBmZWF0LT5kYXRhWzBdID09IDB4N2YgJiYgZmVhdC0+ZGF0YVsxXSA9PSAwICYmIGZlYXQtPmRhdGFbMl0gPT0gMCk7CiAgICAgICAgQ0hFQ0sodHJhY2twYWQtPmdldFJlcG9ydCh0aW55LCBrSU9ISURSZXBvcnRUeXBlRmVhdHVyZSwgMHhkOSkgPT0ga0lPUmV0dXJuTm9TcGFjZSk7CiAgICAgICAgQ0hFQ0sodHJhY2twYWQtPnNldFJlcG9ydChmZWF0LCBrSU9ISURSZXBvcnRUeXBlRmVhdHVyZSwgMHhhMSkgPT0ga0lPUmV0dXJuU3VjY2Vzcyk7CiAgICAgICAgZmVhdC0+cmVsZWFzZSgpOyB0aW55LT5yZWxlYXNlKCk7CiAgICB9CgogICAgLy8gVG91Y2hwYWQgMHgxOSByZXBvcnRzIHJvdXRlIGV4Y2x1c2l2ZWx5IHRocm91Z2ggdHJhY2twYWQgYXMgMHgzMSBNVENvbXBhY3RWNyBmcmFtZXM7IFNoZW5nVG91Y2hwYWRUaW1pbmcgc3RheXMgb24gY292ZXIuCiAgICBhdXRvIHN1Ym1pdFBhZCA9IFsmXSh1aW50NjRfdCBtcywgdWludDhfdCBjb3VudCwgdWludDhfdCBuLCB1aW50MTZfdCB4LCB1aW50MTZfdCB5KSB7CiAgICAgICAgdWludDhfdCBwYWRbV044MDMwX1RPVUNIUEFEX1JFUE9SVF0gPSB7V044MDMwX1RPVUNIUEFEX0lELCAwfTsKICAgICAgICBmb3IgKHVpbnQ4X3QgZiA9IDA7IGYgPCBuOyArK2YpIHsKICAgICAgICAgICAgdWludDhfdCAqcCA9IHBhZCArIDIgKyA2ICogZjsKICAgICAgICAgICAgY29uc3QgdWludDE2X3QgZnggPSB1aW50MTZfdCh4ICsgMTAwICogZik7CiAgICAgICAgICAgIHBbMF0gPSA3OyBwWzFdID0gdWludDhfdChmICsgMSk7IHBbMl0gPSB1aW50OF90KGZ4KTsgcFszXSA9IHVpbnQ4X3QoZnggPj4gOCk7IHBbNF0gPSB1aW50OF90KHkpOyBwWzVdID0gdWludDhfdCh5ID4+IDgpOwogICAgICAgIH0KICAgICAgICBwYWRbV044MDMwX1RPVUNIUEFEX1JFUE9SVCAtIDFdID0gY291bnQ7CiAgICAgICAgaG9zdENsb2NrTnMgPSBtcyAqIDEwMDAwMDA7CiAgICAgICAgY292ZXItPnN1Ym1pdChwYWQsIHNpemVvZiBwYWQpOwogICAgfTsKICAgIGNvbnN0IHNpemVfdCBiZWZvcmVNdCA9IHJlcG9ydHMuc2l6ZSgpOwogICAgc3VibWl0UGFkKDEwMDAsIDEsIDEsIDEwMDAsIDEwMDApOwogICAgQ0hFQ0socmVwb3J0cy5zaXplKCkgPT0gYmVmb3JlTXQgKyAxICYmIHJlcG9ydFNlbmRlcnMuYmFjaygpID09IHRyYWNrcGFkICYmIHJlcG9ydHMuYmFjaygpWzBdID09IFdOODAzMF9NVF9JRCAmJiByZXBvcnRzLmJhY2soKS5zaXplKCkgPT0gMTMpOwogICAgc3VibWl0UGFkKDEwMTMsIDEsIDEsIDEwMjAsIDEwMDApOwogICAgQ0hFQ0socmVwb3J0cy5zaXplKCkgPT0gYmVmb3JlTXQgKyAyICYmIHJlcG9ydFNlbmRlcnMuYmFjaygpID09IHRyYWNrcGFkICYmIHJlcG9ydHMuYmFjaygpLnNpemUoKSA9PSAxMyk7CiAgICAvLyAxNTAgbXMgbGF0ZXIsIDE0ODAgY291bnRzIGF3YXkgKD4gMzAwKTogcmV0aXJlcyBvbGQgc2xvdCAoc3RhdGU9NykgYW5kIGxhbmRzIG5ldyBzbG90IChzdGF0ZT0zKSAtPiAyMiBieXRlcyBpbiBvbmUgcmVwb3J0LCByZXN0YXJ0cyA9PSAxLgogICAgc3VibWl0UGFkKDExNjMsIDEsIDEsIDI1MDAsIDEwMDApOwogICAgQ0hFQ0socmVwb3J0cy5zaXplKCkgPT0gYmVmb3JlTXQgKyAzICYmIHJlcG9ydFNlbmRlcnMuYmFjaygpID09IHRyYWNrcGFkICYmIHJlcG9ydHMuYmFjaygpLnNpemUoKSA9PSA0ICsgMiAqIDkpOwogICAgLy8gTGlmdG9mZiBlbWl0cyBzdGF0ZT03ICgxM0IpICsgNEIgZW1wdHkgY29udmVyZ2VuY2UgZnJhbWUgaW4gdGhlIHNhbWUgY2FsbC4KICAgIHN1Ym1pdFBhZCgxMTc2LCAxLCAwLCAwLCAwKTsKICAgIENIRUNLKHJlcG9ydHMuc2l6ZSgpID09IGJlZm9yZU10ICsgNSAmJiByZXBvcnRzW2JlZm9yZU10ICsgM10uc2l6ZSgpID09IDEzICYmIHJlcG9ydHNbYmVmb3JlTXQgKyA0XS5zaXplKCkgPT0gNCk7CiAgICBDSEVDSyhyZXBvcnRTZW5kZXJzW2JlZm9yZU10ICsgM10gPT0gdHJhY2twYWQgJiYgcmVwb3J0U2VuZGVyc1tiZWZvcmVNdCArIDRdID09IHRyYWNrcGFkKTsKCiAgICBhdXRvIHJlY29yZCA9IFsmXSB7CiAgICAgICAgY29uc3QgYXV0byAmYnl0ZXMgPSBjb3Zlci0+ZGF0YVByb3BlcnRpZXMuYXQoIlNoZW5nVG91Y2hwYWRUaW1pbmciKTsKICAgICAgICBzdGQ6OnZlY3Rvcjx1aW50MzJfdD4gd29yZHMoYnl0ZXMuc2l6ZSgpIC8gNCk7CiAgICAgICAgc3RkOjptZW1jcHkod29yZHMuZGF0YSgpLCBieXRlcy5kYXRhKCksIHdvcmRzLnNpemUoKSAqIDQpOwogICAgICAgIHJldHVybiB3b3JkczsKICAgIH07CiAgICBuYXRpdmVfa2V5Ym9hcmRfc3RhdHNbNl0gPSAxMjM0OwogICAgc3VibWl0UGFkKDIyMDAsIDEsIDEsIDEyMDAsIDEwMDApOwogICAgYXV0byB3b3JkcyA9IHJlY29yZCgpOwogICAgQ0hFQ0sod29yZHMuc2l6ZSgpID09IDQgKyBXTjgwMzBfR0FQX0JVQ0tFVFMgKyAxNyAmJiB3b3Jkc1swXSA9PSAxKTsKICAgIENIRUNLKHdvcmRzWzFdID09IDUgJiYgd29yZHNbMl0gPT0gNiAmJiB3b3Jkc1szXSA9PSAxKTsKICAgIENIRUNLKHdvcmRzWzQgKyBXTjgwMzBfR0FQX0JVQ0tFVFMgKyA2XSA9PSAxMjM0KTsKICAgIG5hdGl2ZV9rZXlib2FyZF9zdGF0c1s2XSA9IDQzMjE7IGhvc3RDbG9ja05zID0gMTQyMTN1bGwgKiAxMDAwMDAwOwogICAgY29uc3Qgc2l6ZV90IGJlZm9yZVRpY2sgPSByZXBvcnRzLnNpemUoKTsKICAgIHNoZW5nX2tleWJvYXJkX2NvdmVyX3RpY2soY292ZXIpOwogICAgd29yZHMgPSByZWNvcmQoKTsKICAgIENIRUNLKHdvcmRzWzQgKyBXTjgwMzBfR0FQX0JVQ0tFVFMgKyA2XSA9PSA0MzIxICYmIHJlcG9ydHMuc2l6ZSgpID09IGJlZm9yZVRpY2spOwoKICAgIC8vIEZpcnN0IDQgd2lkZSByZXBvcnRzIChjb3VudCA+IDMpIGFuZCB0aGUgcmVwb3J0IGltbWVkaWF0ZWx5IGFmdGVyIGVhY2ggYXJlIHN0aWxsIGxvZ2dlZCBpbiBoZXguCiAgICBjb25zdCBzaXplX3QgbG9nZ2VkQmVmb3JlID0gbG9nTGluZXMuc2l6ZSgpOwogICAgZm9yICh1bnNpZ25lZCBpID0gMDsgaSA8IDY7ICsraSkgewogICAgICAgIHN1Ym1pdFBhZCgyMDAwMCArIDIwICogaSwgNCwgMywgMTAwMCwgMTAwMCk7CiAgICAgICAgc3VibWl0UGFkKDIwMDAyICsgMjAgKiBpLCAwLCAxLCAxNTAwLCAxMDAwKTsKICAgIH0KICAgIHVuc2lnbmVkIHdpZGVMb2dzID0gMCwgYWZ0ZXJMb2dzID0gMDsKICAgIGZvciAoc2l6ZV90IGkgPSBsb2dnZWRCZWZvcmU7IGkgPCBsb2dMaW5lcy5zaXplKCk7ICsraSkgewogICAgICAgIGlmIChsb2dMaW5lc1tpXS5maW5kKCIgY29udGFjdHM6ICIpICE9IHN0ZDo6c3RyaW5nOjpucG9zKSArK3dpZGVMb2dzOwogICAgICAgIGlmIChsb2dMaW5lc1tpXS5maW5kKCIgKHRoZSBvbmUgYWZ0ZXIpOiAiKSAhPSBzdGQ6OnN0cmluZzo6bnBvcykgKythZnRlckxvZ3M7CiAgICB9CiAgICBDSEVDSyh3aWRlTG9ncyA9PSA0ICYmIGFmdGVyTG9ncyA9PSA0KTsKCiAgICBjb25zdCB1aW50OF90IHJlbGVhc2VkWzldID0gezUsIDAsIDAsIDAsIDAsIDAsIDAsIDAsIDB9OwogICAgY292ZXItPnN1Ym1pdChyZWxlYXNlZCwgc2l6ZW9mIHJlbGVhc2VkKTsKICAgIENIRUNLKHJlcG9ydFNlbmRlcnMuYmFjaygpID09IGNvdmVyKTsKICAgIGNvbnN0IHNpemVfdCBzdGFtcGVkID0gcmVwb3J0cy5zaXplKCk7CiNlbHNlCiAgICBzaGVuZ19rZXlib2FyZF9jb3Zlcl90aWNrKGNvdmVyKTsgICAvLyBub3RoaW5nIHRvIHNlbmQgd2l0aG91dCB0aGUgcG9pbnRlciByZWNvcmQKICAgIGNvbnN0IHNpemVfdCBzdGFtcGVkID0gMzAwMTsKICAgIENIRUNLKHJlcG9ydHMuc2l6ZSgpID09IHN0YW1wZWQpOwojZW5kaWYKICAgIGNvdmVyLT5zdG9wKCZwcm92aWRlcik7IGNvdmVyLT5zdWJtaXQoa2V5LCBzaXplb2Yga2V5KTsKI2lmIE5BVElWRV9DT1ZFUl9QT0lOVEVSCiAgICBzdWJtaXRQYWQoMzAwMDAsIDEsIDEsIDEwMDAsIDEwMDApOwojZW5kaWYKICAgIENIRUNLKHJlcG9ydHMuc2l6ZSgpID09IHN0YW1wZWQgJiYgYWxsb2NhdGlvbnMgPT0gYWxsb2NhdGVkKTsKICAgIGNvdmVyLT5yZWxlYXNlKCk7IENIRUNLKGxpdmVPYmplY3RzID09IGJhc2VsaW5lKTsKICAgIHN0ZDo6cHJpbnRmKCJQQVNTIGtleWJvYXJkIEhJRCAoJXMpOiAldSBjaGVja3NcbiIsIE5BVElWRV9DT1ZFUl9QT0lOVEVSID8gIm1hY09TIiA6ICJpUGFkT1MiLCBjaGVja3MpOwp9Cg==
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+#include "../KeyboardCover.cpp"
+extern "C" {volatile int32_t native_keyboard_stats[17];}   // KeyboardProbe.cpp's controller counters
+#include <cstdio>
+#include <cstdlib>
+#include <thread>
+static unsigned checks;
+#define CHECK(x) do {if (!(x)) {std::fprintf(stderr, "%s:%d: %s\n", __FILE__, __LINE__, #x); std::exit(1);} ++checks;} while (0)
+// Parse the actual descriptor globals, including push/pop.
+static void checkDescriptor() {
+    struct Globals {int32_t v[16] = {};};
+    Globals g; std::vector<Globals> stack;
+    uint32_t usage = 0;
+    unsigned keyboard = 0, consumer = 0, power = 0, pointer = 0;
+    for (size_t i = 0; i < sizeof kDescriptor;) {
+        const uint8_t tag = kDescriptor[i++];
+        const unsigned size = (tag & 3) == 3 ? 4 : tag & 3, type = (tag >> 2) & 3, key = tag >> 4;
+        CHECK(i + size <= sizeof kDescriptor);
+        uint32_t value = 0;
+        for (unsigned j = 0; j < size; ++j) value |= uint32_t(kDescriptor[i++]) << (8 * j);
+        if (type == 1) {
+            if (key == 10) stack.push_back(g);
+            else if (key == 11) {CHECK(!stack.empty()); g = stack.back(); stack.pop_back();}
+            else {
+                if ((key == 1 || key == 3) && size && size < 4 && (value & (1u << (size * 8 - 1)))) value |= ~((1u << (size * 8)) - 1);
+                g.v[key] = static_cast<int32_t>(value);
+            }
+        } else if (type == 2 && key == 0) usage = value;
+        else if (type == 0) {
+            if (key == 10) {
+                if (g.v[0] == 1 && usage == 6) ++keyboard;
+                else if (g.v[0] == 12 && usage == 1) ++consumer;
+                else if (g.v[0] == 1 && usage == 2) ++pointer;
+            } else if (key == 8 && g.v[8] == 7) {
+                ++power;
+            }
+            usage = 0;
+        }
+    }
+    CHECK(stack.empty());
+#if NATIVE_COVER_POINTER
+    CHECK(keyboard == 1 && consumer == 1 && power == 0 && pointer == 0);
+    // Validate ShengTrackpadCover's Apple Multitouch report descriptor as well.
+    Globals tg; std::vector<Globals> tstack;
+    uint32_t tusage = 0;
+    bool sawMouse = false, sawTouchpad = false, sawVendor = false, sawMtInput = false;
+    unsigned featureMask = 0;
+    for (size_t i = 0; i < sizeof kTrackpadDescriptor;) {
+        const uint8_t tag = kTrackpadDescriptor[i++];
+        const unsigned size = (tag & 3) == 3 ? 4 : tag & 3, type = (tag >> 2) & 3, key = tag >> 4;
+        CHECK(i + size <= sizeof kTrackpadDescriptor);
+        uint32_t value = 0;
+        for (unsigned j = 0; j < size; ++j) value |= uint32_t(kTrackpadDescriptor[i++]) << (8 * j);
+        if (type == 1) {
+            if (key == 10) tstack.push_back(tg);
+            else if (key == 11) {CHECK(!tstack.empty()); tg = tstack.back(); tstack.pop_back();}
+            else tg.v[key] = static_cast<int32_t>(value);
+        } else if (type == 2 && key == 0) tusage = value;
+        else if (type == 0) {
+            if (key == 10 && value == 1) {
+                if (tg.v[0] == 0x01 && tusage == 0x02) sawMouse = true;
+                else if (tg.v[0] == 0x0d && tusage == 0x05) sawTouchpad = true;
+                else if (tg.v[0] == 0xff00 && tusage == 0x0c) sawVendor = true;
+            } else if (key == 8 && tg.v[8] == WN8030_MT_ID) {
+                CHECK(tg.v[7] == 8 && tg.v[9] == WN8030_MT_MAX_REPORT - 1);
+                sawMtInput = true;
+            } else if (key == 11) {
+                switch (tg.v[8]) {
+                case 0xd1: CHECK(tg.v[7] == 8 && tg.v[9] == 1); featureMask |= 1u << 0; break;
+                case 0xd3: CHECK(tg.v[7] == 8 && tg.v[9] == 14); featureMask |= 1u << 1; break;
+                case 0xd9: CHECK(tg.v[7] == 8 && tg.v[9] == 16); featureMask |= 1u << 2; break;
+                case 0xd0: CHECK(tg.v[7] == 8 && tg.v[9] == 15); featureMask |= 1u << 3; break;
+                case 0xa1: CHECK(tg.v[7] == 8 && tg.v[9] == 6); featureMask |= 1u << 4; break;
+                case 0x7f: CHECK(tg.v[7] == 8 && tg.v[9] == 2); featureMask |= 1u << 5; break;
+                }
+            }
+            tusage = 0;
+        }
+    }
+    CHECK(tstack.empty() && sawMouse && sawTouchpad && sawVendor && sawMtInput && featureMask == 0x3fu);
+#else
+    CHECK(keyboard == 1 && consumer == 1 && power == 2 && pointer == 0);
+#endif
+}
+int main() {
+    checkDescriptor();
+    IOService provider;
+    const unsigned baseline = liveObjects;
+    // Cleanup includes partially started devices, including an installed gate but no report buffer.
+    for (unsigned failure = 0; failure < 3; ++failure) {
+        failCapacity = failure == 0; failGateAdd = failure == 1; failSuperStart = failure == 2;
+        auto cover = new ShengKeyboardCover;
+        CHECK(!cover->start(&provider)); cover->release(); CHECK(liveObjects == baseline);
+    }
+    failCapacity = failGateAdd = failSuperStart = false;
+#if NATIVE_COVER_POINTER
+    // Inject step-by-step failures across both ShengKeyboardCover and ShengTrackpadCover. The keyboard's own buffer, gate
+    // and IOHIDDevice::start (call 0, 0 and 1) fail the start, rolling back a trackpad that started; a trackpad that cannot
+    // start (call 1, 1 and 0) leaves the keyboard typing without it.
+    const uint8_t typed[9] = {5, 2, 0, 4, 0, 0, 0, 0, 0};
+    auto keyboardOnly = [&](ShengKeyboardCover *c) {
+        CHECK(c->start(&provider) && c->trackpadDevice() == nullptr);
+        const size_t before = reports.size();
+        c->submit(typed, sizeof typed);
+        CHECK(reports.size() == before + 1 && reports.back() == std::vector<uint8_t>(typed, typed + 9) && reportSenders.back() == c);
+        c->stop(&provider); c->release(); CHECK(liveObjects == baseline);
+    };
+    resetFailureCounters(); failCapacityAt = 0;
+    auto c = new ShengKeyboardCover; CHECK(!c->start(&provider)); c->release(); CHECK(liveObjects == baseline);
+    resetFailureCounters(); failGateAddAt = 0;
+    c = new ShengKeyboardCover; CHECK(!c->start(&provider)); c->release(); CHECK(liveObjects == baseline);
+    resetFailureCounters(); terminatedServices = 0; failSuperStartAt = 1;
+    c = new ShengKeyboardCover; CHECK(!c->start(&provider));
+    CHECK(terminatedServices == 1);   // the trackpad started first and was rolled back through terminate()
+    c->release(); CHECK(liveObjects == baseline);
+    resetFailureCounters(); failCapacityAt = 1; keyboardOnly(new ShengKeyboardCover);
+    resetFailureCounters(); failGateAddAt = 1; keyboardOnly(new ShengKeyboardCover);
+    resetFailureCounters(); failSuperStartAt = 0; keyboardOnly(new ShengKeyboardCover);
+    resetFailureCounters();
+    reports.clear(); reportSenders.clear(); descriptors.clear();
+#endif
+    auto cover = new ShengKeyboardCover; CHECK(cover->start(&provider));
+    unsigned allocated = allocations;
+    const uint8_t key[9] = {5, 2, 0, 4, 0, 0, 0, 0, 0}, consumer[3] = {6, 0xe9, 0};
+    for (unsigned i = 0; i < 1000; ++i) {cover->submit(key, sizeof key); cover->submit(consumer, sizeof consumer);}
+    CHECK(allocations == allocated && reports.size() == 2000);
+    for (unsigned i = 0; i < reports.size(); ++i) {
+        CHECK(descriptors[i] == descriptors[0]);
+        CHECK(reports[i] == (i & 1 ? std::vector<uint8_t>(consumer, consumer + 3) : std::vector<uint8_t>(key, key + 9)));
+    }
+    // Reentrant input cannot corrupt the report being read by an IOHID callback.
+    reportCallback = [&] {cover->submit(consumer, sizeof consumer);};
+    cover->submit(key, sizeof key); reportCallback = nullptr;
+    CHECK(reports.size() == 2001 && reports.back() == std::vector<uint8_t>(key, key + 9));
+    CHECK(native_keyboard_hid_stats[2] == 0);
+    // Independent producer threads share one descriptor through the gate.
+    std::thread first([&] {for (unsigned i = 0; i < 500; ++i) cover->submit(key, sizeof key);});
+    std::thread second([&] {for (unsigned i = 0; i < 500; ++i) cover->submit(consumer, sizeof consumer);});
+    first.join(); second.join();
+    CHECK(reports.size() == 3001 && allocations == allocated);
+    for (unsigned i = 2001; i < reports.size(); ++i) CHECK(reports[i].size() == (reports[i][0] == 5 ? 9 : 3));
+#if NATIVE_COVER_POINTER
+    for (size_t i = 0; i < reports.size(); ++i) CHECK(reportSenders[i] == cover);
+    ShengTrackpadCover *trackpad = cover->trackpadDevice();
+    CHECK(trackpad != nullptr && !trackpad->terminated);
+
+    // Property & identity isolation between I2C keyboard and built-in FIFO Apple trackpad.
+    CHECK(cover->boolProperties.count("HIDDefaultBehavior") == 1 && cover->boolProperties["HIDDefaultBehavior"]);
+    CHECK(cover->boolProperties.count("Built-In") == 0);
+    CHECK(trackpad->boolProperties.count("HIDDefaultBehavior") == 0);
+    CHECK(trackpad->boolProperties.count("Built-In") == 1 && trackpad->boolProperties["Built-In"]);
+    {
+        OSString *kt = cover->newTransportString(), *tt = trackpad->newTransportString(), *tp = trackpad->newProductString();
+        OSNumber *kv = cover->newVendorIDNumber(), *kp = cover->newProductIDNumber();
+        OSNumber *tv = trackpad->newVendorIDNumber(), *tpid = trackpad->newProductIDNumber();
+        IOMemoryDescriptor *tdesc = nullptr;
+        CHECK(trackpad->newReportDescriptor(&tdesc) == kIOReturnSuccess && tdesc != nullptr && tdesc->length == sizeof kTrackpadDescriptor);
+        CHECK(kt->text == "I2C" && kv->value == 0x15d9 && kp->value == 0x00a3);
+        CHECK(tt->text == "FIFO" && tp->text == "Apple Internal Keyboard / Trackpad" && tv->value == 0 && tpid->value == 0);
+        kt->release(); tt->release(); tp->release(); kv->release(); kp->release(); tv->release(); tpid->release(); tdesc->release();
+        allocated = allocations;   // newReportDescriptor incremented allocations once
+    }
+
+    // All 6 Feature Reports must shrink simpleGetReport's 521-byte descriptor length to (1 + payload_len).
+    {
+        auto feat = IOBufferMemoryDescriptor::withCapacity(1024, kIODirectionNone);
+        auto tiny = IOBufferMemoryDescriptor::withCapacity(4, kIODirectionNone);
+        allocated = allocations;
+
+        feat->setLength(521);
+        CHECK(trackpad->getReport(feat, kIOHIDReportTypeFeature, 0xdb) == kIOReturnUnsupported);
+
+        feat->setLength(521);
+        CHECK(trackpad->getReport(feat, kIOHIDReportTypeFeature, 0xd1) == kIOReturnSuccess);
+        CHECK(feat->getLength() == 2 && feat->data[0] == 0xd1 && feat->data[1] == 0x6e);
+
+        feat->setLength(521);
+        CHECK(trackpad->getReport(feat, kIOHIDReportTypeFeature, 0xd3) == kIOReturnSuccess);
+        CHECK(feat->getLength() == 15 && feat->data[0] == 0xd3 && feat->data[1] == 1 && feat->data[2] == 18 && feat->data[3] == 26);
+        CHECK((uint32_t(feat->data[9]) | uint32_t(feat->data[10]) << 8 | uint32_t(feat->data[11]) << 16 | uint32_t(feat->data[12]) << 24) == 1024u);
+
+        feat->setLength(521);
+        CHECK(trackpad->getReport(feat, kIOHIDReportTypeFeature, 0xd9) == kIOReturnSuccess);
+        CHECK(feat->getLength() == 17 && feat->data[0] == 0xd9);
+        const uint8_t *s = feat->data.data() + 1;
+        const uint32_t surfW = uint32_t(s[0]) | uint32_t(s[1]) << 8 | uint32_t(s[2]) << 16 | uint32_t(s[3]) << 24;
+        const uint32_t surfH = uint32_t(s[4]) | uint32_t(s[5]) << 8 | uint32_t(s[6]) << 16 | uint32_t(s[7]) << 24;
+        const int16_t minX = int16_t(s[8] | s[9] << 8), minY = int16_t(s[10] | s[11] << 8);
+        const int16_t maxX = int16_t(s[12] | s[13] << 8), maxY = int16_t(s[14] | s[15] << 8);
+        CHECK(surfW == 9350u && surfH == 5550u && minX == -4674 && minY == 0 && maxX == 4674 && maxY == 5550);
+
+        feat->setLength(521);
+        CHECK(trackpad->getReport(feat, kIOHIDReportTypeFeature, 0xd0) == kIOReturnSuccess && feat->getLength() == 16 && feat->data[0] == 0xd0);
+        feat->setLength(521);
+        CHECK(trackpad->getReport(feat, kIOHIDReportTypeFeature, 0xa1) == kIOReturnSuccess && feat->getLength() == 7 && feat->data[0] == 0xa1);
+        feat->setLength(521);
+        CHECK(trackpad->getReport(feat, kIOHIDReportTypeFeature, 0x7f) == kIOReturnSuccess && feat->getLength() == 3 &&
+              feat->data[0] == 0x7f && feat->data[1] == 0 && feat->data[2] == 0);
+        CHECK(trackpad->getReport(tiny, kIOHIDReportTypeFeature, 0xd9) == kIOReturnNoSpace);
+        CHECK(trackpad->setReport(feat, kIOHIDReportTypeFeature, 0xa1) == kIOReturnSuccess);
+        feat->release(); tiny->release();
+    }
+
+    // Touchpad 0x19 reports route exclusively through trackpad as 0x31 MTCompactV7 frames; ShengTouchpadTiming stays on cover.
+    auto submitPad = [&](uint64_t ms, uint8_t count, uint8_t n, uint16_t x, uint16_t y) {
+        uint8_t pad[WN8030_TOUCHPAD_REPORT] = {WN8030_TOUCHPAD_ID, 0};
+        for (uint8_t f = 0; f < n; ++f) {
+            uint8_t *p = pad + 2 + 6 * f;
+            const uint16_t fx = uint16_t(x + 100 * f);
+            p[0] = 7; p[1] = uint8_t(f + 1); p[2] = uint8_t(fx); p[3] = uint8_t(fx >> 8); p[4] = uint8_t(y); p[5] = uint8_t(y >> 8);
+        }
+        pad[WN8030_TOUCHPAD_REPORT - 1] = count;
+        hostClockNs = ms * 1000000;
+        cover->submit(pad, sizeof pad);
+    };
+    const size_t beforeMt = reports.size();
+    submitPad(1000, 1, 1, 1000, 1000);
+    CHECK(reports.size() == beforeMt + 1 && reportSenders.back() == trackpad && reports.back()[0] == WN8030_MT_ID && reports.back().size() == 13);
+    submitPad(1013, 1, 1, 1020, 1000);
+    CHECK(reports.size() == beforeMt + 2 && reportSenders.back() == trackpad && reports.back().size() == 13);
+    // 150 ms later, 1480 counts away (> 300): retires old slot (state=7) and lands new slot (state=3) -> 22 bytes in one report, restarts == 1.
+    submitPad(1163, 1, 1, 2500, 1000);
+    CHECK(reports.size() == beforeMt + 3 && reportSenders.back() == trackpad && reports.back().size() == 4 + 2 * 9);
+    // Liftoff emits state=7 (13B) + 4B empty convergence frame in the same call.
+    submitPad(1176, 1, 0, 0, 0);
+    CHECK(reports.size() == beforeMt + 5 && reports[beforeMt + 3].size() == 13 && reports[beforeMt + 4].size() == 4);
+    CHECK(reportSenders[beforeMt + 3] == trackpad && reportSenders[beforeMt + 4] == trackpad);
+
+    auto record = [&] {
+        const auto &bytes = cover->dataProperties.at("ShengTouchpadTiming");
+        std::vector<uint32_t> words(bytes.size() / 4);
+        std::memcpy(words.data(), bytes.data(), words.size() * 4);
+        return words;
+    };
+    native_keyboard_stats[6] = 1234;
+    submitPad(2200, 1, 1, 1200, 1000);
+    auto words = record();
+    CHECK(words.size() == 4 + WN8030_GAP_BUCKETS + 17 && words[0] == 1);
+    CHECK(words[1] == 5 && words[2] == 6 && words[3] == 1);
+    CHECK(words[4 + WN8030_GAP_BUCKETS + 6] == 1234);
+    native_keyboard_stats[6] = 4321; hostClockNs = 14213ull * 1000000;
+    const size_t beforeTick = reports.size();
+    sheng_keyboard_cover_tick(cover);
+    words = record();
+    CHECK(words[4 + WN8030_GAP_BUCKETS + 6] == 4321 && reports.size() == beforeTick);
+
+    // First 4 wide reports (count > 3) and the report immediately after each are still logged in hex.
+    const size_t loggedBefore = logLines.size();
+    for (unsigned i = 0; i < 6; ++i) {
+        submitPad(20000 + 20 * i, 4, 3, 1000, 1000);
+        submitPad(20002 + 20 * i, 0, 1, 1500, 1000);
+    }
+    unsigned wideLogs = 0, afterLogs = 0;
+    for (size_t i = loggedBefore; i < logLines.size(); ++i) {
+        if (logLines[i].find(" contacts: ") != std::string::npos) ++wideLogs;
+        if (logLines[i].find(" (the one after): ") != std::string::npos) ++afterLogs;
+    }
+    CHECK(wideLogs == 4 && afterLogs == 4);
+
+    const uint8_t released[9] = {5, 0, 0, 0, 0, 0, 0, 0, 0};
+    cover->submit(released, sizeof released);
+    CHECK(reportSenders.back() == cover);
+    const size_t stamped = reports.size();
+#else
+    sheng_keyboard_cover_tick(cover);   // nothing to send without the pointer record
+    const size_t stamped = 3001;
+    CHECK(reports.size() == stamped);
+#endif
+    cover->stop(&provider); cover->submit(key, sizeof key);
+#if NATIVE_COVER_POINTER
+    submitPad(30000, 1, 1, 1000, 1000);
+#endif
+    CHECK(reports.size() == stamped && allocations == allocated);
+    cover->release(); CHECK(liveObjects == baseline);
+    std::printf("PASS keyboard HID (%s): %u checks\n", NATIVE_COVER_POINTER ? "macOS" : "iPadOS", checks);
+}

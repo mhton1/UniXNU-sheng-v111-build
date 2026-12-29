@@ -1,1 +1,44 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJSdW4gdGhlIGV4dGVybmFsIGRpc3BsYXkncyBwaXBlIHN0YXJ0LCBzdG9wIGFuZCBtb2RlIGNoYW5nZXMgYWdhaW5zdCBhIG1vZGVsIG9mIHRoZSBEUFUncyByZWdpc3RlcnMgYW5kIG9mIGEgZG9jay4iIiIKaW1wb3J0IG9zCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgdGVtcGZpbGUKClJPT1QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpQQUNLQUdFID0gUk9PVCAvICdwYWNrYWdlJwpzb3VyY2UgPSAoUEFDS0FHRSAvICdTaGVuZ0RwLmNwcCcpLnJlYWRfdGV4dCgpCgoKZGVmIGZ1bmN0aW9uKHNpZ25hdHVyZSk6CiAgICBzdGFydCA9IHNvdXJjZS5pbmRleChzaWduYXR1cmUpCiAgICBvcGVuaW5nID0gc291cmNlLmluZGV4KCd7Jywgc3RhcnQpCiAgICBkZXB0aCwgZW5kID0gMSwgb3BlbmluZyArIDEKICAgIHdoaWxlIGRlcHRoOgogICAgICAgIGRlcHRoICs9IChzb3VyY2VbZW5kXSA9PSAneycpIC0gKHNvdXJjZVtlbmRdID09ICd9JykKICAgICAgICBlbmQgKz0gMQogICAgcmV0dXJuIHNvdXJjZVtzdGFydDplbmRdCgoKdHlwZXMgPSBbZnVuY3Rpb24ocykgKyAnOycgZm9yIHMgaW4gKCdzdHJ1Y3QgTW1pb1dpbiB7JywgJ3N0cnVjdCBTaGVuZ0RwU3RhdGUgeycpXQpjb2RlID0gW2Z1bmN0aW9uKHMpIGZvciBzIGluICgnYm9vbCB3YWl0TWFzaygnLCAndm9pZCBkcERwdVdyaXRlU3NwcEZyYW1lKCcsICd2b2lkIGRwRHB1UmVzZXRVYndjUGlwZSgnLCAndm9pZCBkcERwdU9ic2VydmVVYndjRXJyb3JzKCcsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICd2b2lkIGRwRHB1UHJvZ3JhbVNzcHAoJywgJ2Jvb2wgZHBEcHVTdG9wTG9ja2VkKCcsICdib29sIGRwUXVpZXNjZUxpbmtMb2NrZWQoU2hlbmdEcFN0YXRlICpzdCwgYm9vbCBrZWVwQXV4KSB7JywgJ2Jvb2wgZHBEcHVTdGFydExvY2tlZCgnLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAnYm9vbCBkcERwdUZsaXBMb2NrZWQoJywgJ3ZvaWQgbm90aWZ5SG90cGx1Z1VubG9ja2VkKCcsICdib29sIHRlYXJkb3duRHBMb2NrZWQoJywgJ2ludCBkcFNldHRsZUlycUxvY2tlZCgnLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAnYm9vbCBkcEtlZXBSdW5uaW5nTG9ja2VkKCcsICd1aW50MzJfdCBkcE1zU2luY2UoJywgJ2Jvb2wgZHBSdW5QZW5kaW5nVGVhcmRvd24oJywgJ3NpemVfdCBzaGVuZ19kcF9mb3JtYXRfcmVwb3J0KCcsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICdib29sIHNoZW5nX2RwX3NldF9tb2RlKCcsICdib29sIHNoZW5nX2RwX2hvdHBsdWdfb3duZXIoJywKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgJ3VpbnQ2NF90IHNoZW5nX2RwX2hvdHBsdWdfdG9rZW4oJywgJ2Jvb2wgc2hlbmdfZHBfaG90cGx1Z19jdXJyZW50KCcsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICd2b2lkIHNoZW5nX2RwX3NldF9ob3RwbHVnX2NiX2V4KCcsICd2b2lkIHNoZW5nX2RwX3NldF9ob3RwbHVnX2NiKCcsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICd2b2lkIHNoZW5nX2RwX2NsZWFyX2hvdHBsdWdfY2IoJywKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgJ2Jvb2wgc2hlbmdfZHBfZ2V0X3Jlc3VtZV9tb2RlKCcsICdib29sIHNoZW5nX2RwX2RwdV9zdGFydCgnLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAnYm9vbCBzaGVuZ19kcF9kcHVfc3RvcCgnLCAndm9pZCBzaGVuZ19kcF9zbGVlcF9xdWllc2NlKCcsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICd2b2lkIHNoZW5nX2RwX3NsZWVwX3dha2UoJyldCndpdGggdGVtcGZpbGUuVGVtcG9yYXJ5RGlyZWN0b3J5KCkgYXMgdG1wOgogICAgb3V0ID0gUGF0aCh0bXApCiAgICAob3V0IC8gJ3NoZW5nLWRwLXR5cGVzLmluYycpLndyaXRlX3RleHQoJ1xuXG4nLmpvaW4odHlwZXMpICsgJ1xuJykKICAgIChvdXQgLyAnc2hlbmctZHAtcGlwZS5pbmMnKS53cml0ZV90ZXh0KCdcblxuJy5qb2luKGNvZGUpICsgJ1xuJykKICAgIGV4ZSA9IG91dCAvICdzaGVuZy1kcC1waXBlLWhvc3QnCiAgICBzdWJwcm9jZXNzLnJ1bihbJ2MrKycsICctc3RkPWMrKzE3JywgJy1XYWxsJywgJy1XZXh0cmEnLCAnLVdlcnJvcicsICctV25vLXRhdXRvbG9naWNhbC1wb2ludGVyLWNvbXBhcmUnLAogICAgICAgICAgICAgICAgICAgICctV25vLXBvaW50ZXItYm9vbC1jb252ZXJzaW9uJywgJy1Xbm8tYWRkcmVzcycsICctV25vLXVua25vd24td2FybmluZy1vcHRpb24nLCAnLU8xJywgJy1nJywKICAgICAgICAgICAgICAgICAgICAnLWZzYW5pdGl6ZT1hZGRyZXNzLHVuZGVmaW5lZCcsICctSScsIHN0cihQQUNLQUdFKSwgJy1JJywgc3RyKG91dCksCiAgICAgICAgICAgICAgICAgICAgc3RyKFBBQ0tBR0UgLyAndGVzdHMvc2hlbmdfZHBfcGlwZV9ob3N0LmNwcCcpLCAnLW8nLCBzdHIoZXhlKV0sIGNoZWNrPVRydWUpCiAgICByYWlzZSBTeXN0ZW1FeGl0KHN1YnByb2Nlc3MucnVuKFtzdHIoZXhlKV0sIGVudj17Kipvcy5lbnZpcm9uLCAnVUJTQU5fT1BUSU9OUyc6ICdoYWx0X29uX2Vycm9yPTEnfSkucmV0dXJuY29kZSkK
+#!/usr/bin/env python3
+"""Run the external display's pipe start, stop and mode changes against a model of the DPU's registers and of a dock."""
+import os
+from pathlib import Path
+import subprocess
+import tempfile
+
+ROOT = Path(__file__).resolve().parents[1]
+PACKAGE = ROOT / 'package'
+source = (PACKAGE / 'ShengDp.cpp').read_text()
+
+
+def function(signature):
+    start = source.index(signature)
+    opening = source.index('{', start)
+    depth, end = 1, opening + 1
+    while depth:
+        depth += (source[end] == '{') - (source[end] == '}')
+        end += 1
+    return source[start:end]
+
+
+types = [function(s) + ';' for s in ('struct MmioWin {', 'struct ShengDpState {')]
+code = [function(s) for s in ('bool waitMask(', 'void dpDpuWriteSsppFrame(', 'void dpDpuResetUbwcPipe(', 'void dpDpuObserveUbwcErrors(',
+                              'void dpDpuProgramSspp(', 'bool dpDpuStopLocked(', 'bool dpQuiesceLinkLocked(ShengDpState *st, bool keepAux) {', 'bool dpDpuStartLocked(',
+                              'bool dpDpuFlipLocked(', 'void notifyHotplugUnlocked(', 'bool teardownDpLocked(', 'int dpSettleIrqLocked(',
+                              'bool dpKeepRunningLocked(', 'uint32_t dpMsSince(', 'bool dpRunPendingTeardown(', 'size_t sheng_dp_format_report(',
+                              'bool sheng_dp_set_mode(', 'bool sheng_dp_hotplug_owner(',
+                              'uint64_t sheng_dp_hotplug_token(', 'bool sheng_dp_hotplug_current(',
+                              'void sheng_dp_set_hotplug_cb_ex(', 'void sheng_dp_set_hotplug_cb(',
+                              'void sheng_dp_clear_hotplug_cb(',
+                              'bool sheng_dp_get_resume_mode(', 'bool sheng_dp_dpu_start(',
+                              'bool sheng_dp_dpu_stop(', 'void sheng_dp_sleep_quiesce(',
+                              'void sheng_dp_sleep_wake(')]
+with tempfile.TemporaryDirectory() as tmp:
+    out = Path(tmp)
+    (out / 'sheng-dp-types.inc').write_text('\n\n'.join(types) + '\n')
+    (out / 'sheng-dp-pipe.inc').write_text('\n\n'.join(code) + '\n')
+    exe = out / 'sheng-dp-pipe-host'
+    subprocess.run(['c++', '-std=c++17', '-Wall', '-Wextra', '-Werror', '-Wno-tautological-pointer-compare',
+                    '-Wno-pointer-bool-conversion', '-Wno-address', '-Wno-unknown-warning-option', '-O1', '-g',
+                    '-fsanitize=address,undefined', '-I', str(PACKAGE), '-I', str(out),
+                    str(PACKAGE / 'tests/sheng_dp_pipe_host.cpp'), '-o', str(exe)], check=True)
+    raise SystemExit(subprocess.run([str(exe)], env={**os.environ, 'UBSAN_OPTIONS': 'halt_on_error=1'}).returncode)

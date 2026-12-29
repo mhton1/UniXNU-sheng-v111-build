@@ -1,1 +1,221 @@
-Ly8gSG9zdCB0ZXN0IG9mIEJvYXJkQ2xvY2suaCBhZ2FpbnN0IGEgc29mdHdhcmUgbW9kZWwgb2YgdGhlIFNQTUkgUE1JQyBhcmJpdGVyICh2ZXJzaW9uIDcgbGF5b3V0KTogdGhlIG1vZGVsIHJ1bnMgZWFjaCB0cmFuc2ZlciBhdAovLyB0aGUgbW9tZW50IGl0cyBjb21tYW5kIHdvcmQgaXMgd3JpdHRlbiwgd2hpY2ggQm9hcmRDbG9jay5oIGxldHMgYSB0ZXN0IHRha2Ugb3ZlciB0aHJvdWdoIEJDX0NPTU1BTkQuCi8vIGNjIC1zdGQ9YzExIC1XYWxsIC1XZXh0cmEgLW8gYm9hcmRjbG9ja19ob3N0IGJvYXJkY2xvY2tfaG9zdC5jICYmIC4vYm9hcmRjbG9ja19ob3N0CiNpbmNsdWRlIDxhc3NlcnQuaD4KI2luY2x1ZGUgPHN0ZGludC5oPgojaW5jbHVkZSA8c3RkaW8uaD4KI2luY2x1ZGUgPHN0cmluZy5oPgoKc3RhdGljIHZvaWQgbW9kZWwodm9sYXRpbGUgdWludDMyX3QgKmNoYW5uZWwsIHVpbnQzMl90IHdvcmQpOwojZGVmaW5lIEJDX0NPTU1BTkQoY2hhbm5lbCwgd29yZCkgbW9kZWwoKGNoYW5uZWwpLCAod29yZCkpCiNpbmNsdWRlICIuLi9Cb2FyZENsb2NrLmgiCgplbnVtIHtBUElEUyA9IDQwLCBSVENfQVBJRCA9IDExLCBTREFNX0FQSUQgPSA3LCBTREFNX0RFQ09ZID0gNX07CnN0YXRpYyB2b2xhdGlsZSB1aW50MzJfdCBjb3JlWzB4MzAwMCAvIDRdLCBjbmZnWzB4NDAwMCAvIDRdOwpzdGF0aWMgdm9sYXRpbGUgdWludDMyX3Qgb2JzW0JSX09CU19BUElEX1NUUklERSAqIEFQSURTIC8gNF07ICAgLy8gZXhlY3V0aW9uIGVudmlyb25tZW50IDAncyBvYnNlcnZlciBjaGFubmVscwpzdGF0aWMgdm9sYXRpbGUgdWludDMyX3QgY2huW0JSX0NITkxfQVBJRF9TVFJJREUgLyA0XTsgICAgICAgICAgLy8gdGhlIFNEQU0ncyB3cml0ZSBjaGFubmVsCnN0YXRpYyB1aW50OF90IHJ0Y1syNTZdLCBzZGFtWzI1Nl07CnN0YXRpYyB1bnNpZ25lZCByZWFkcywgd3JpdGVzLCBsYXN0X3dyaXRlX2J5dGVzOwpzdGF0aWMgaW50IGRlbnlfd3JpdGVzLCBkcm9wX3dyaXRlcywgZmFpbF9yZWFkcywgc2lsZW50OwovLyBUaGUgY291bnRlciB2YWx1ZXMgc3VjY2Vzc2l2ZSBmb3VyLWJ5dGUgY291bnRlciByZWFkcyBzZWU7IHdoZW4gdGhlIHNjcmlwdCBpcyB1c2VkIHVwIHRoZSByZWdpc3RlciBieXRlcyBhcmUgcmVhZC4Kc3RhdGljIHVpbnQzMl90IHNjcmlwdFs4XTsKc3RhdGljIHVuc2lnbmVkIHNjcmlwdF9sZW5ndGgsIHNjcmlwdF9hdDsKCnN0YXRpYyB2b2lkIHB1dDMyKHVpbnQ4X3QgKmF0LCB1aW50MzJfdCB2YWx1ZSkge2ZvciAodW5zaWduZWQgaSA9IDA7IGkgPCA0OyArK2kpIGF0W2ldID0gKHVpbnQ4X3QpKHZhbHVlID4+ICg4ICogaSkpO30Kc3RhdGljIHVpbnQzMl90IGdldDMyKGNvbnN0IHVpbnQ4X3QgKmF0KSB7cmV0dXJuICh1aW50MzJfdClhdFswXSB8ICh1aW50MzJfdClhdFsxXSA8PCA4IHwgKHVpbnQzMl90KWF0WzJdIDw8IDE2IHwgKHVpbnQzMl90KWF0WzNdIDw8IDI0O30KCnN0YXRpYyB2b2lkIG1vZGVsKHZvbGF0aWxlIHVpbnQzMl90ICpjaGFubmVsLCB1aW50MzJfdCB3b3JkKSB7CiAgY29uc3QgdWludDhfdCBvcCA9ICh1aW50OF90KSh3b3JkID4+IDI3KSwgYWRkciA9ICh1aW50OF90KSh3b3JkID4+IDQpOwogIGNvbnN0IHVuc2lnbmVkIGJ5dGVzID0gKHdvcmQgJiA3KSArIDE7CiAgY2hhbm5lbFtCUl9DTUQgLyA0XSA9IHdvcmQ7CiAgY2hhbm5lbFtCUl9TVEFUVVMgLyA0XSA9IDA7CiAgaWYgKHNpbGVudCkgcmV0dXJuOyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyB0aGUgYXJiaXRlciBuZXZlciBhbnN3ZXJzCiAgaWYgKGNoYW5uZWwgPT0gY2huKSB7CiAgICBhc3NlcnQob3AgPT0gQlJfT1BfRVhUX1dSSVRFTCAmJiBieXRlcyA8PSA0KTsKICAgICsrd3JpdGVzOwogICAgbGFzdF93cml0ZV9ieXRlcyA9IGJ5dGVzOwogICAgaWYgKGRlbnlfd3JpdGVzKSB7Y2hhbm5lbFtCUl9TVEFUVVMgLyA0XSA9IEJSX1NUQVRVU19ET05FIHwgMXUgPDwgMjsgcmV0dXJuO30KICAgIGlmICghZHJvcF93cml0ZXMpCiAgICAgIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCBieXRlczsgKytpKSBzZGFtW2FkZHIgKyBpXSA9ICh1aW50OF90KShjaGFubmVsW0JSX1dEQVRBMCAvIDRdID4+ICg4ICogaSkpOwogICAgY2hhbm5lbFtCUl9TVEFUVVMgLyA0XSA9IEJSX1NUQVRVU19ET05FOwogICAgcmV0dXJuOwogIH0KICBjb25zdCB1bnNpZ25lZCBhcGlkID0gKHVuc2lnbmVkKSgoY2hhbm5lbCAtIG9icykgKiA0IC8gQlJfT0JTX0FQSURfU1RSSURFKTsKICBhc3NlcnQoY2hhbm5lbCA+PSBvYnMgJiYgYXBpZCA8IEFQSURTICYmIG9wID09IEJSX09QX0VYVF9SRUFETCAmJiBieXRlcyA8PSA0KTsKICArK3JlYWRzOwogIGlmIChmYWlsX3JlYWRzKSB7Y2hhbm5lbFtCUl9TVEFUVVMgLyA0XSA9IEJSX1NUQVRVU19ET05FIHwgMXUgPDwgMTsgcmV0dXJuO30KICBjb25zdCB1aW50OF90ICptZW1vcnkgPSBhcGlkID09IFJUQ19BUElEID8gcnRjIDogc2RhbTsKICBhc3NlcnQoYXBpZCA9PSBSVENfQVBJRCB8fCBhcGlkID09IFNEQU1fQVBJRCk7CiAgdWludDMyX3QgZGF0YSA9IDA7CiAgaWYgKGFwaWQgPT0gUlRDX0FQSUQgJiYgYWRkciA9PSBCQ19SVENfQ09VTlRFUiAmJiBieXRlcyA9PSA0ICYmIHNjcmlwdF9hdCA8IHNjcmlwdF9sZW5ndGgpIGRhdGEgPSBzY3JpcHRbc2NyaXB0X2F0KytdOwogIGVsc2UgZm9yICh1bnNpZ25lZCBpID0gMDsgaSA8IGJ5dGVzOyArK2kpIGRhdGEgfD0gKHVpbnQzMl90KW1lbW9yeVthZGRyICsgaV0gPDwgKDggKiBpKTsKICBjaGFubmVsW0JSX1JEQVRBMCAvIDRdID0gZGF0YTsKICBjaGFubmVsW0JSX1NUQVRVUyAvIDRdID0gQlJfU1RBVFVTX0RPTkU7Cn0KCnN0YXRpYyBzdHJ1Y3QgYnJfYXJiaXRlciBhcmJpdGVyID0ge2NvcmUsIGNuZmcsIDB9OwoKc3RhdGljIHZvaWQgc2V0dXAodm9pZCkgewogIG1lbXNldCgodm9pZCAqKWNvcmUsIDAsIHNpemVvZiBjb3JlKTsgbWVtc2V0KCh2b2lkICopY25mZywgMCwgc2l6ZW9mIGNuZmcpOyBtZW1zZXQoKHZvaWQgKilvYnMsIDAsIHNpemVvZiBvYnMpOyBtZW1zZXQoKHZvaWQgKiljaG4sIDAsIHNpemVvZiBjaG4pOwogIGNvcmVbMF0gPSAweDcwMDAwMDAxdTsgY29yZVtCUl9GRUFUVVJFUyAvIDRdID0gQVBJRFM7CiAgLy8gVGhlIFNEQU0gdHdpY2U6IEFQSUQgNSBvd25lZCBieSBleGVjdXRpb24gZW52aXJvbm1lbnQgMSwgQVBJRCA3IGJ5IHRoaXMgb25lLiBUaGUgY2xvY2sgb25jZSwgb3duZWQgYnkgYW5vdGhlciBvbmUgKHJlYWRzIG9ubHkpLgogIGNvcmVbKEJSX0FQSURfTUFQICsgNCAqIFNEQU1fREVDT1kpIC8gNF0gPSBCQ19TREFNX1BQSUQgPDwgOCB8IDE7IGNuZmdbU0RBTV9ERUNPWV0gPSAxOwogIGNvcmVbKEJSX0FQSURfTUFQICsgNCAqIFNEQU1fQVBJRCkgLyA0XSA9IEJDX1NEQU1fUFBJRCA8PCA4IHwgMTsgY25mZ1tTREFNX0FQSURdID0gMDsKICBjb3JlWyhCUl9BUElEX01BUCArIDQgKiBSVENfQVBJRCkgLyA0XSA9IEJDX1JUQ19QUElEIDw8IDggfCAxOyBjbmZnW1JUQ19BUElEXSA9IDQ7CiAgbWVtc2V0KHJ0YywgMCwgc2l6ZW9mIHJ0Yyk7IG1lbXNldChzZGFtLCAwLCBzaXplb2Ygc2RhbSk7CiAgcnRjW0JDX1JUQ19DT05UUk9MXSA9IDB4ODA7IHB1dDMyKHJ0YyArIEJDX1JUQ19DT1VOVEVSLCA4MTQ3KTsKICBzZGFtWzB4NDhdID0gMHgwNDsgc2RhbVtCQ19PRkZTRVRfQ0VMTCAtIDFdID0gMHhhYTsgc2RhbVtCQ19PRkZTRVRfQ0VMTCArIDRdID0gMHhiYjsKICByZWFkcyA9IHdyaXRlcyA9IGxhc3Rfd3JpdGVfYnl0ZXMgPSAwOyBkZW55X3dyaXRlcyA9IGRyb3Bfd3JpdGVzID0gZmFpbF9yZWFkcyA9IHNpbGVudCA9IDA7CiAgc2NyaXB0X2xlbmd0aCA9IHNjcmlwdF9hdCA9IDA7Cn0Kc3RhdGljIHZvaWQgY291bnRlcl9zY3JpcHQoY29uc3QgdWludDMyX3QgKnZhbHVlcywgdW5zaWduZWQgY291bnQpIHsKICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwgY291bnQ7ICsraSkgc2NyaXB0W2ldID0gdmFsdWVzW2ldOwogIHNjcmlwdF9sZW5ndGggPSBjb3VudDsgc2NyaXB0X2F0ID0gMDsKfQoKc3RhdGljIHZvaWQgdGVzdF9maW5kX2FuZF9yZWFkKHZvaWQpIHsKICBzZXR1cCgpOwogIGludCBvd25lciA9IC0xOwogIGFzc2VydChiY19maW5kKCZhcmJpdGVyLCBBUElEUywgQkNfU0RBTV9QUElELCAmb3duZXIpID09IFNEQU1fQVBJRCAmJiBvd25lciA9PSAwKTsgICAgICAgLy8gdGhpcyBzaWRlJ3MgbWFwcGluZywgbm90IHRoZSBmaXJzdAogIGFzc2VydChiY19maW5kKCZhcmJpdGVyLCBBUElEUywgQkNfUlRDX1BQSUQsICZvd25lcikgPT0gUlRDX0FQSUQgJiYgb3duZXIgPT0gNCk7CiAgb3duZXIgPSA5OwogIGFzc2VydChiY19maW5kKCZhcmJpdGVyLCBBUElEUywgMHgwYmEsICZvd25lcikgPT0gLTEgJiYgb3duZXIgPT0gOSk7CiAgYXNzZXJ0KGJjX2ZpbmQoJmFyYml0ZXIsIFNEQU1fQVBJRCwgQkNfU0RBTV9QUElELCAmb3duZXIpID09IFNEQU1fREVDT1kgJiYgb3duZXIgPT0gMSk7ICAvLyBvbmx5IHRoZSBvdGhlciBzaWRlJ3MgaXMgaW4gcmFuZ2UKCiAgdWludDMyX3QgdmFsdWUgPSAwOwogIGFzc2VydChiY19yZWFkKG9icywgJmFyYml0ZXIsIFNEQU1fQVBJRCwgMHg0OCwgMSwgJnZhbHVlKSA9PSBCQ19PSyAmJiB2YWx1ZSA9PSAweDA0KTsKICBwdXQzMihzZGFtICsgQkNfT0ZGU0VUX0NFTEwsIDB4NmExYjJjM2QpOwogIGFzc2VydChiY19yZWFkKG9icywgJmFyYml0ZXIsIFNEQU1fQVBJRCwgQkNfT0ZGU0VUX0NFTEwsIDQsICZ2YWx1ZSkgPT0gQkNfT0sgJiYgdmFsdWUgPT0gMHg2YTFiMmMzZCk7ICAvLyBmaXJzdCBieXRlIGxvd2VzdAogIGFzc2VydChiY19yZWFkKG9icywgJmFyYml0ZXIsIFNEQU1fQVBJRCwgQkNfT0ZGU0VUX0NFTEwsIDIsICZ2YWx1ZSkgPT0gQkNfT0sgJiYgdmFsdWUgPT0gMHgyYzNkKTsKICBhc3NlcnQoYmNfcmVhZF9zdGFibGUob2JzLCAmYXJiaXRlciwgU0RBTV9BUElELCBCQ19PRkZTRVRfQ0VMTCwgNCwgJnZhbHVlKSA9PSBCQ19PSyAmJiB2YWx1ZSA9PSAweDZhMWIyYzNkKTsKICBmYWlsX3JlYWRzID0gMTsgdmFsdWUgPSA3OwogIGFzc2VydChiY19yZWFkKG9icywgJmFyYml0ZXIsIFNEQU1fQVBJRCwgMHg0OCwgMSwgJnZhbHVlKSA9PSAyICYmIHZhbHVlID09IDcpOwogIGFzc2VydChiY19yZWFkX3N0YWJsZShvYnMsICZhcmJpdGVyLCBTREFNX0FQSUQsIDB4NDgsIDEsICZ2YWx1ZSkgPT0gMiAmJiB2YWx1ZSA9PSA3KTsKICBmYWlsX3JlYWRzID0gMDsgc2lsZW50ID0gMTsKICBhc3NlcnQoYmNfcmVhZChvYnMsICZhcmJpdGVyLCBTREFNX0FQSUQsIDB4NDgsIDEsICZ2YWx1ZSkgPT0gMSAmJiB2YWx1ZSA9PSA3KTsKfQoKc3RhdGljIHZvaWQgdGVzdF9jb3VudGVyKHZvaWQpIHsKICB1aW50MzJfdCBzZWNvbmRzID0gMDsKICBzZXR1cCgpOwogIGFzc2VydChiY19jb3VudGVyKG9icywgJmFyYml0ZXIsIFJUQ19BUElELCAmc2Vjb25kcykgPT0gQkNfT0sgJiYgc2Vjb25kcyA9PSA4MTQ3KTsKICBydGNbQkNfUlRDX0NPTlRST0xdID0gMHgwMDsgc2Vjb25kcyA9IDE7CiAgYXNzZXJ0KGJjX2NvdW50ZXIob2JzLCAmYXJiaXRlciwgUlRDX0FQSUQsICZzZWNvbmRzKSA9PSBCQ19TVE9QUEVEICYmIHNlY29uZHMgPT0gMSk7CiAgcnRjW0JDX1JUQ19DT05UUk9MXSA9IDB4ODA7CgogIGNvbnN0IHVpbnQzMl90IHRpY2tbXSA9IHsweDAwMDBmZmZmLCAweDAwMDEwMDAwfTsgICAgICAgICAgICAgICAgICAgICAgICAvLyBhIHNlY29uZCBwYXNzZXMgYmV0d2VlbiB0aGUgdHdvIHJlYWRzCiAgY291bnRlcl9zY3JpcHQodGljaywgMik7CiAgYXNzZXJ0KGJjX2NvdW50ZXIob2JzLCAmYXJiaXRlciwgUlRDX0FQSUQsICZzZWNvbmRzKSA9PSBCQ19PSyAmJiBzZWNvbmRzID09IDB4MDAwMTAwMDApOwogIGNvbnN0IHVpbnQzMl90IHRvcm5bXSA9IHsweDAwMDFmZmZmLCAweDAwMDEwMDAwLCAweDAwMDEwMDAwfTsgICAgICAgICAgICAvLyBhIHJlYWQgYWNyb3NzIHRoZSBjYXJyeSwgdGhlbiB0aGUgdHJ1ZSB2YWx1ZSB0d2ljZQogIGNvdW50ZXJfc2NyaXB0KHRvcm4sIDMpOwogIGFzc2VydChiY19jb3VudGVyKG9icywgJmFyYml0ZXIsIFJUQ19BUElELCAmc2Vjb25kcykgPT0gQkNfT0sgJiYgc2Vjb25kcyA9PSAweDAwMDEwMDAwICYmIHNjcmlwdF9hdCA9PSAzKTsKICBjb25zdCB1aW50MzJfdCBmb3JlaWduW10gPSB7ODE0NywgMHg4MCwgODE0NywgODE0OH07ICAgICAgICAgICAgICAgICAgICAgLy8gYW5vdGhlciB1c2VyJ3MgdHJhbnNmZXIgYW5zd2VyZWQgdGhlIHNlY29uZCByZWFkCiAgY291bnRlcl9zY3JpcHQoZm9yZWlnbiwgNCk7CiAgYXNzZXJ0KGJjX2NvdW50ZXIob2JzLCAmYXJiaXRlciwgUlRDX0FQSUQsICZzZWNvbmRzKSA9PSBCQ19PSyAmJiBzZWNvbmRzID09IDgxNDggJiYgc2NyaXB0X2F0ID09IDQpOwogIGNvbnN0IHVpbnQzMl90IG5ldmVyW10gPSB7MTAsIDUwMCwgOTAwMCwgNzAwMDAsIDcwMDAyLCA3MDAwNH07CiAgY291bnRlcl9zY3JpcHQobmV2ZXIsIDYpOyBzZWNvbmRzID0gMzsKICBhc3NlcnQoYmNfY291bnRlcihvYnMsICZhcmJpdGVyLCBSVENfQVBJRCwgJnNlY29uZHMpID09IEJDX1VOU1RBQkxFICYmIHNlY29uZHMgPT0gMyAmJiBzY3JpcHRfYXQgPT0gQkNfUkVBRF9UUklFUyk7CiAgY29uc3QgdWludDMyX3QgYmFja3dhcmRzW10gPSB7ODE0OCwgODE0NywgODE0N307ICAgICAgICAgICAgICAgICAgICAgICAgIC8vIG9uZSBzZWNvbmQgYmFjayBpcyBub3QgIm9uZSBhcGFydCIKICBjb3VudGVyX3NjcmlwdChiYWNrd2FyZHMsIDMpOwogIGFzc2VydChiY19jb3VudGVyKG9icywgJmFyYml0ZXIsIFJUQ19BUElELCAmc2Vjb25kcykgPT0gQkNfT0sgJiYgc2Vjb25kcyA9PSA4MTQ3ICYmIHNjcmlwdF9hdCA9PSAzKTsKICBmYWlsX3JlYWRzID0gMTsKICBhc3NlcnQoYmNfY291bnRlcihvYnMsICZhcmJpdGVyLCBSVENfQVBJRCwgJnNlY29uZHMpID09IDIpOwp9CgpzdGF0aWMgdm9pZCB0ZXN0X2FyaXRobWV0aWModm9pZCkgewogIHVpbnQ2NF90IHNlY29uZHMgPSA1OwogIHVpbnQzMl90IG9mZnNldCA9IDU7CiAgYXNzZXJ0KGJjX3RpbWUoODE0NywgMCwgJnNlY29uZHMpID09IEJDX0VNUFRZICYmIHNlY29uZHMgPT0gNSk7CiAgYXNzZXJ0KGJjX3RpbWUoODE0NywgMTc5NDI5ODg3N3UsICZzZWNvbmRzKSA9PSBCQ19PSyAmJiBzZWNvbmRzID09IDE3OTQzMDcwMjR1KTsKICBhc3NlcnQoYmNfdGltZSgweGZmZmZmZmYwdSwgMHgyMCwgJnNlY29uZHMpID09IEJDX1JBTkdFICYmIHNlY29uZHMgPT0gMTc5NDMwNzAyNHUpOwogIGFzc2VydChiY190aW1lKDB4ZmZmZmZmZjB1LCAweDBmLCAmc2Vjb25kcykgPT0gQkNfT0sgJiYgc2Vjb25kcyA9PSAweGZmZmZmZmZmdSk7CgogIGFzc2VydChiY19vZmZzZXQoMTc5NDMwNzAyNHUsIDgxNDcsICZvZmZzZXQpID09IEJDX09LICYmIG9mZnNldCA9PSAxNzk0Mjk4ODc3dSk7CiAgYXNzZXJ0KGJjX29mZnNldCg4MTQ3LCA4MTQ3LCAmb2Zmc2V0KSA9PSBCQ19SQU5HRSAmJiBvZmZzZXQgPT0gMTc5NDI5ODg3N3UpOyAgICAgIC8vIHdvdWxkIGJlIDAsIHdoaWNoIG1lYW5zIGVtcHR5CiAgYXNzZXJ0KGJjX29mZnNldCg4MTQ2LCA4MTQ3LCAmb2Zmc2V0KSA9PSBCQ19SQU5HRSk7CiAgYXNzZXJ0KGJjX29mZnNldCgweDEwMDAwMDAwMHVsbCwgODE0NywgJm9mZnNldCkgPT0gQkNfUkFOR0UpOwogIGFzc2VydChiY19vZmZzZXQoODE0OCwgODE0NywgJm9mZnNldCkgPT0gQkNfT0sgJiYgb2Zmc2V0ID09IDEpOwoKICAvLyBUaGUgY2VsbDogZW1wdHksIGFuIG9mZnNldCwgb3Igc29tZXRoaW5nIGVsc2UuCiAgY29uc3QgdWludDY0X3Qgbm93ID0gMTc5NDMwNzAyNHU7ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIDIwMjYtMTEtMTAKICBhc3NlcnQoYmNfY2VsbCg4MTQ3LCAwLCBVSU5UMzJfTUFYKSA9PSBCQ19FTVBUWSk7CiAgYXNzZXJ0KGJjX2NlbGwoODE0NywgMTc5NDI5ODg3N3UsIFVJTlQzMl9NQVgpID09IEJDX09LKTsKICBhc3NlcnQoYmNfY2VsbCg4MTQ3LCAxNzk0Mjk4ODc3dSwgbm93ICsgQkNfU0VUX0JBQ0spID09IEJDX09LKTsKICBhc3NlcnQoYmNfY2VsbCgxMDAsIDE3OTQyOTg4Nzd1LCBub3cgKyBCQ19TRVRfQkFDSykgPT0gQkNfT0spOyAgICAgICAgICAgICAgICAgICAgLy8gdGhlIGNvdW50ZXIgcmVzdGFydGVkOiBlYXJsaWVyLCBzdGlsbCBhIHRpbWUKICBhc3NlcnQoYmNfY2VsbCg4MTQ3LCAxLCBVSU5UMzJfTUFYKSA9PSBCQ19GT1JFSUdOKTsgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8gYSBmbGFnIG9yIGEgc21hbGwgY291bnQKICBhc3NlcnQoYmNfY2VsbCg4MTQ3LCAweGZmZmZmZmZmdSwgVUlOVDMyX01BWCkgPT0gQkNfRk9SRUlHTik7ICAgICAgICAgICAgICAgICAgICAgLy8gZXJhc2VkIGJ5dGVzCiAgYXNzZXJ0KGJjX2NlbGwoODE0NywgQkNfRUFSTElFU1QgLSA4MTQ3LCBVSU5UMzJfTUFYKSA9PSBCQ19PSyAmJiBiY19jZWxsKDgxNDcsIEJDX0VBUkxJRVNUIC0gODE0OCwgVUlOVDMyX01BWCkgPT0gQkNfRk9SRUlHTik7CiAgYXNzZXJ0KGJjX2NlbGwoODE0NywgMTc5NDI5ODg3N3UgKyBCQ19TRVRfQkFDSywgbm93ICsgQkNfU0VUX0JBQ0spID09IEJDX09LKTsgICAgIC8vIHVwIHRvIGEgZGF5IGFmdGVyIHRoZSB0aW1lIGJlaW5nIHNldAogIGFzc2VydChiY19jZWxsKDgxNDcsIDE3OTQyOTg4Nzd1ICsgQkNfU0VUX0JBQ0sgKyAxLCBub3cgKyBCQ19TRVRfQkFDSykgPT0gQkNfRk9SRUlHTik7CiAgYXNzZXJ0KGJjX2NlbGwoODE0NywgMzAwMDAwMDAwMHUsIG5vdyArIEJDX1NFVF9CQUNLKSA9PSBCQ19GT1JFSUdOKTsgICAgICAgICAgICAgIC8vIGEgdGltZSBkZWNhZGVzIGFoZWFkCn0KCnN0YXRpYyB2b2lkIHRlc3Rfc3RvcmUodm9pZCkgewogIHVpbnQzMl90IGJhY2sgPSAwOwogIHNldHVwKCk7CiAgYXNzZXJ0KGJjX3N0b3JlKG9icywgY2huLCAmYXJiaXRlciwgU0RBTV9ERUNPWSwgMSwgMTc5NDI5ODg3N3UsICZiYWNrKSA9PSBCQ19OT1RfT1dORVIgJiYgd3JpdGVzID09IDAgJiYgcmVhZHMgPT0gMCk7CiAgYXNzZXJ0KGJjX3N0b3JlKG9icywgY2huLCAmYXJiaXRlciwgU0RBTV9BUElELCAwLCAwLCAmYmFjaykgPT0gQkNfRU1QVFkgJiYgd3JpdGVzID09IDAgJiYgcmVhZHMgPT0gMCk7CgogIGFzc2VydChiY19zdG9yZShvYnMsIGNobiwgJmFyYml0ZXIsIFNEQU1fQVBJRCwgMCwgMTc5NDI5ODg3N3UsICZiYWNrKSA9PSBCQ19PSyAmJiBiYWNrID09IDE3OTQyOTg4Nzd1KTsKICBhc3NlcnQod3JpdGVzID09IDEgJiYgbGFzdF93cml0ZV9ieXRlcyA9PSA0KTsgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8gdGhlIGNlbGwgY2hhbmdlcyBpbiBvbmUgdHJhbnNmZXIKICBhc3NlcnQoZ2V0MzIoc2RhbSArIEJDX09GRlNFVF9DRUxMKSA9PSAxNzk0Mjk4ODc3dSk7CiAgYXNzZXJ0KHNkYW1bQkNfT0ZGU0VUX0NFTExdID09IDB4ZmQgJiYgc2RhbVtCQ19PRkZTRVRfQ0VMTCArIDNdID09IDB4NmEpOyAgICAgICAgIC8vIDB4NmFmMmQzZmQsIGxpdHRsZSBlbmRpYW4KICBhc3NlcnQoc2RhbVtCQ19PRkZTRVRfQ0VMTCAtIDFdID09IDB4YWEgJiYgc2RhbVtCQ19PRkZTRVRfQ0VMTCArIDRdID09IDB4YmIgJiYgc2RhbVsweDQ4XSA9PSAweDA0KTsgIC8vIHRoZSBuZWlnaGJvdXJzIHN0YXkKCiAgZGVueV93cml0ZXMgPSAxOyBiYWNrID0gMDsKICBhc3NlcnQoYmNfc3RvcmUob2JzLCBjaG4sICZhcmJpdGVyLCBTREFNX0FQSUQsIDAsIDQyLCAmYmFjaykgPT0gMiAmJiBiYWNrID09IDAgJiYgZ2V0MzIoc2RhbSArIEJDX09GRlNFVF9DRUxMKSA9PSAxNzk0Mjk4ODc3dSk7CiAgZGVueV93cml0ZXMgPSAwOyBkcm9wX3dyaXRlcyA9IDE7CiAgYXNzZXJ0KGJjX3N0b3JlKG9icywgY2huLCAmYXJiaXRlciwgU0RBTV9BUElELCAwLCA0MiwgJmJhY2spID09IEJDX01JU01BVENIICYmIGJhY2sgPT0gMTc5NDI5ODg3N3UpOwogIGRyb3Bfd3JpdGVzID0gMDsgc2lsZW50ID0gMTsKICBhc3NlcnQoYmNfc3RvcmUob2JzLCBjaG4sICZhcmJpdGVyLCBTREFNX0FQSUQsIDAsIDQyLCAmYmFjaykgPT0gMSk7Cn0KCi8vIFRoZSBzeXN0ZW0gc2V0cyB0aGUgdGltZSwgdGhlIG9mZnNldCBpcyBzdG9yZWQsIHRoZSB0YWJsZXQgcmVzdGFydHMgKHRoZSBjb3VudGVyIHJ1bnMgb24sIG9yIHN0YXJ0cyBhZ2FpbiksIHRoZSBuZXh0IGJvb3QgcmVhZHMgaXQuCnN0YXRpYyB2b2lkIHRlc3Rfcm91bmRfdHJpcCh2b2lkKSB7CiAgc2V0dXAoKTsKICB1aW50MzJfdCBjb3VudGVyID0gMCwgb2Zmc2V0ID0gMCwgY2VsbCA9IDAsIGJhY2sgPSAwOwogIHVpbnQ2NF90IHNlY29uZHMgPSAwOwogIGludCBvd25lciA9IC0xOwogIGNvbnN0IGludCBhcGlkID0gYmNfZmluZCgmYXJiaXRlciwgQVBJRFMsIEJDX1NEQU1fUFBJRCwgJm93bmVyKTsKICBjb25zdCB1aW50NjRfdCBzZXQgPSAxNzk0MzA3MDI0dTsKICBhc3NlcnQoYmNfY291bnRlcihvYnMsICZhcmJpdGVyLCBSVENfQVBJRCwgJmNvdW50ZXIpID09IEJDX09LKTsKICBhc3NlcnQoYmNfcmVhZF9zdGFibGUob2JzLCAmYXJiaXRlciwgYXBpZCwgQkNfT0ZGU0VUX0NFTEwsIDQsICZjZWxsKSA9PSBCQ19PSyAmJiBiY19jZWxsKGNvdW50ZXIsIGNlbGwsIHNldCArIEJDX1NFVF9CQUNLKSA9PSBCQ19FTVBUWSk7CiAgYXNzZXJ0KGJjX29mZnNldChzZXQsIGNvdW50ZXIsICZvZmZzZXQpID09IEJDX09LKTsKICBhc3NlcnQoYmNfc3RvcmUob2JzLCBjaG4sICZhcmJpdGVyLCBhcGlkLCBvd25lciwgb2Zmc2V0LCAmYmFjaykgPT0gQkNfT0spOwoKICBwdXQzMihydGMgKyBCQ19SVENfQ09VTlRFUiwgODE0NyArIDM2MDApOyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8gYW4gaG91ciBsYXRlciwgYWZ0ZXIgYSB3YXJtIHJlc3RhcnQKICBhc3NlcnQoYmNfY291bnRlcihvYnMsICZhcmJpdGVyLCBSVENfQVBJRCwgJmNvdW50ZXIpID09IEJDX09LKTsKICBhc3NlcnQoYmNfcmVhZF9zdGFibGUob2JzLCAmYXJiaXRlciwgYXBpZCwgQkNfT0ZGU0VUX0NFTEwsIDQsICZjZWxsKSA9PSBCQ19PSyAmJiBiY19jZWxsKGNvdW50ZXIsIGNlbGwsIFVJTlQzMl9NQVgpID09IEJDX09LKTsKICBhc3NlcnQoYmNfdGltZShjb3VudGVyLCBjZWxsLCAmc2Vjb25kcykgPT0gQkNfT0sgJiYgc2Vjb25kcyA9PSBzZXQgKyAzNjAwKTsKCiAgcHV0MzIocnRjICsgQkNfUlRDX0NPVU5URVIsIDIwKTsgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIHRoZSBjb3VudGVyIHN0YXJ0ZWQgYWdhaW46IGVhcmx5LCBuZXZlciBsYXRlCiAgYXNzZXJ0KGJjX2NvdW50ZXIob2JzLCAmYXJiaXRlciwgUlRDX0FQSUQsICZjb3VudGVyKSA9PSBCQ19PSyk7CiAgYXNzZXJ0KGJjX2NlbGwoY291bnRlciwgY2VsbCwgVUlOVDMyX01BWCkgPT0gQkNfT0sgJiYgYmNfdGltZShjb3VudGVyLCBjZWxsLCAmc2Vjb25kcykgPT0gQkNfT0sgJiYgc2Vjb25kcyA9PSBzZXQgLSA4MTQ3ICsgMjApOwogIC8vIHRoZSBuZXh0IHRpbWUgc2V0dGluZyByZXBsYWNlcyB0aGUgc3RhbGUgb2Zmc2V0CiAgYXNzZXJ0KGJjX2NlbGwoY291bnRlciwgY2VsbCwgc2V0ICsgNzIwMCArIEJDX1NFVF9CQUNLKSA9PSBCQ19PSyAmJiBiY19vZmZzZXQoc2V0ICsgNzIwMCwgY291bnRlciwgJm9mZnNldCkgPT0gQkNfT0spOwogIGFzc2VydChiY19zdG9yZShvYnMsIGNobiwgJmFyYml0ZXIsIGFwaWQsIG93bmVyLCBvZmZzZXQsICZiYWNrKSA9PSBCQ19PSyAmJiBiY190aW1lKGNvdW50ZXIsIGJhY2ssICZzZWNvbmRzKSA9PSBCQ19PSyAmJiBzZWNvbmRzID09IHNldCArIDcyMDApOwp9CgpzdGF0aWMgdm9pZCB0ZXN0X3Jvdyh2b2lkKSB7CiAgY2hhciByb3dbNDAwXTsKICBjb25zdCB1aW50MzJfdCB2YWx1ZXNbMTZdID0gezB4ZiwgNywgNjAwIHwgNHUgPDwgMTYsIDU2NSwgQkNfRU1QVFksIDgxNDcsIDAsIDAsIDIsIDE3OTQzMDcwMjR1LCA4MjAwLCAxNzk0Mjk4ODI0dSwgQkNfT0ssIDE3OTQyOTg4MjR1LCAxLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKHVpbnQzMl90KS01M307CiAgY29uc3QgdW5zaWduZWQgbiA9IGJjX3Jvdyhyb3csIHNpemVvZiByb3csIHZhbHVlcyk7CiAgYXNzZXJ0KG4gPT0gc3RybGVuKHJvdykpOwogIGFzc2VydCghc3RyY21wKHJvdywgIltib2FyZCBjbG9ja10gbW9kZT03IHN0PWYgcnRjPTYwMC80IHNkYW09NTY1LzAgYm9vdCByYz00IGNvdW50ZXI9ODE0NyBjZWxsPTAgdGltZT0wIHwgc2V0IG49MiBzZWNzPTE3OTQzMDcwMjQgY291bnRlcj04MjAwICIKICAgICAgICAgICAgICAgICAgICAgICJvZmZzZXQ9MTc5NDI5ODgyNCBlcnI9LTUzIHwgc3RvcmUgcmM9MCBjZWxsPTE3OTQyOTg4MjQgbj0xIikpOwogIGNoYXIgc21hbGxbMTZdOwogIG1lbXNldChzbWFsbCwgJ3gnLCBzaXplb2Ygc21hbGwpOwogIGFzc2VydChiY19yb3coc21hbGwsIDEyLCB2YWx1ZXMpID09IDExICYmIHNtYWxsWzExXSA9PSAwICYmIHNtYWxsWzEyXSA9PSAneCcgJiYgIXN0cm5jbXAoc21hbGwsICJbYm9hcmQgY2xvYyIsIDExKSk7Cn0KCmludCBtYWluKHZvaWQpIHsKICB0ZXN0X2ZpbmRfYW5kX3JlYWQoKTsKICB0ZXN0X2NvdW50ZXIoKTsKICB0ZXN0X2FyaXRobWV0aWMoKTsKICB0ZXN0X3N0b3JlKCk7CiAgdGVzdF9yb3VuZF90cmlwKCk7CiAgdGVzdF9yb3coKTsKICBwcmludGYoImJvYXJkY2xvY2tfaG9zdDogb2tcbiIpOwogIHJldHVybiAwOwp9Cg==
+// Host test of BoardClock.h against a software model of the SPMI PMIC arbiter (version 7 layout): the model runs each transfer at
+// the moment its command word is written, which BoardClock.h lets a test take over through BC_COMMAND.
+// cc -std=c11 -Wall -Wextra -o boardclock_host boardclock_host.c && ./boardclock_host
+#include <assert.h>
+#include <stdint.h>
+#include <stdio.h>
+#include <string.h>
+
+static void model(volatile uint32_t *channel, uint32_t word);
+#define BC_COMMAND(channel, word) model((channel), (word))
+#include "../BoardClock.h"
+
+enum {APIDS = 40, RTC_APID = 11, SDAM_APID = 7, SDAM_DECOY = 5};
+static volatile uint32_t core[0x3000 / 4], cnfg[0x4000 / 4];
+static volatile uint32_t obs[BR_OBS_APID_STRIDE * APIDS / 4];   // execution environment 0's observer channels
+static volatile uint32_t chn[BR_CHNL_APID_STRIDE / 4];          // the SDAM's write channel
+static uint8_t rtc[256], sdam[256];
+static unsigned reads, writes, last_write_bytes;
+static int deny_writes, drop_writes, fail_reads, silent;
+// The counter values successive four-byte counter reads see; when the script is used up the register bytes are read.
+static uint32_t script[8];
+static unsigned script_length, script_at;
+
+static void put32(uint8_t *at, uint32_t value) {for (unsigned i = 0; i < 4; ++i) at[i] = (uint8_t)(value >> (8 * i));}
+static uint32_t get32(const uint8_t *at) {return (uint32_t)at[0] | (uint32_t)at[1] << 8 | (uint32_t)at[2] << 16 | (uint32_t)at[3] << 24;}
+
+static void model(volatile uint32_t *channel, uint32_t word) {
+  const uint8_t op = (uint8_t)(word >> 27), addr = (uint8_t)(word >> 4);
+  const unsigned bytes = (word & 7) + 1;
+  channel[BR_CMD / 4] = word;
+  channel[BR_STATUS / 4] = 0;
+  if (silent) return;                                           // the arbiter never answers
+  if (channel == chn) {
+    assert(op == BR_OP_EXT_WRITEL && bytes <= 4);
+    ++writes;
+    last_write_bytes = bytes;
+    if (deny_writes) {channel[BR_STATUS / 4] = BR_STATUS_DONE | 1u << 2; return;}
+    if (!drop_writes)
+      for (unsigned i = 0; i < bytes; ++i) sdam[addr + i] = (uint8_t)(channel[BR_WDATA0 / 4] >> (8 * i));
+    channel[BR_STATUS / 4] = BR_STATUS_DONE;
+    return;
+  }
+  const unsigned apid = (unsigned)((channel - obs) * 4 / BR_OBS_APID_STRIDE);
+  assert(channel >= obs && apid < APIDS && op == BR_OP_EXT_READL && bytes <= 4);
+  ++reads;
+  if (fail_reads) {channel[BR_STATUS / 4] = BR_STATUS_DONE | 1u << 1; return;}
+  const uint8_t *memory = apid == RTC_APID ? rtc : sdam;
+  assert(apid == RTC_APID || apid == SDAM_APID);
+  uint32_t data = 0;
+  if (apid == RTC_APID && addr == BC_RTC_COUNTER && bytes == 4 && script_at < script_length) data = script[script_at++];
+  else for (unsigned i = 0; i < bytes; ++i) data |= (uint32_t)memory[addr + i] << (8 * i);
+  channel[BR_RDATA0 / 4] = data;
+  channel[BR_STATUS / 4] = BR_STATUS_DONE;
+}
+
+static struct br_arbiter arbiter = {core, cnfg, 0};
+
+static void setup(void) {
+  memset((void *)core, 0, sizeof core); memset((void *)cnfg, 0, sizeof cnfg); memset((void *)obs, 0, sizeof obs); memset((void *)chn, 0, sizeof chn);
+  core[0] = 0x70000001u; core[BR_FEATURES / 4] = APIDS;
+  // The SDAM twice: APID 5 owned by execution environment 1, APID 7 by this one. The clock once, owned by another one (reads only).
+  core[(BR_APID_MAP + 4 * SDAM_DECOY) / 4] = BC_SDAM_PPID << 8 | 1; cnfg[SDAM_DECOY] = 1;
+  core[(BR_APID_MAP + 4 * SDAM_APID) / 4] = BC_SDAM_PPID << 8 | 1; cnfg[SDAM_APID] = 0;
+  core[(BR_APID_MAP + 4 * RTC_APID) / 4] = BC_RTC_PPID << 8 | 1; cnfg[RTC_APID] = 4;
+  memset(rtc, 0, sizeof rtc); memset(sdam, 0, sizeof sdam);
+  rtc[BC_RTC_CONTROL] = 0x80; put32(rtc + BC_RTC_COUNTER, 8147);
+  sdam[0x48] = 0x04; sdam[BC_OFFSET_CELL - 1] = 0xaa; sdam[BC_OFFSET_CELL + 4] = 0xbb;
+  reads = writes = last_write_bytes = 0; deny_writes = drop_writes = fail_reads = silent = 0;
+  script_length = script_at = 0;
+}
+static void counter_script(const uint32_t *values, unsigned count) {
+  for (unsigned i = 0; i < count; ++i) script[i] = values[i];
+  script_length = count; script_at = 0;
+}
+
+static void test_find_and_read(void) {
+  setup();
+  int owner = -1;
+  assert(bc_find(&arbiter, APIDS, BC_SDAM_PPID, &owner) == SDAM_APID && owner == 0);       // this side's mapping, not the first
+  assert(bc_find(&arbiter, APIDS, BC_RTC_PPID, &owner) == RTC_APID && owner == 4);
+  owner = 9;
+  assert(bc_find(&arbiter, APIDS, 0x0ba, &owner) == -1 && owner == 9);
+  assert(bc_find(&arbiter, SDAM_APID, BC_SDAM_PPID, &owner) == SDAM_DECOY && owner == 1);  // only the other side's is in range
+
+  uint32_t value = 0;
+  assert(bc_read(obs, &arbiter, SDAM_APID, 0x48, 1, &value) == BC_OK && value == 0x04);
+  put32(sdam + BC_OFFSET_CELL, 0x6a1b2c3d);
+  assert(bc_read(obs, &arbiter, SDAM_APID, BC_OFFSET_CELL, 4, &value) == BC_OK && value == 0x6a1b2c3d);  // first byte lowest
+  assert(bc_read(obs, &arbiter, SDAM_APID, BC_OFFSET_CELL, 2, &value) == BC_OK && value == 0x2c3d);
+  assert(bc_read_stable(obs, &arbiter, SDAM_APID, BC_OFFSET_CELL, 4, &value) == BC_OK && value == 0x6a1b2c3d);
+  fail_reads = 1; value = 7;
+  assert(bc_read(obs, &arbiter, SDAM_APID, 0x48, 1, &value) == 2 && value == 7);
+  assert(bc_read_stable(obs, &arbiter, SDAM_APID, 0x48, 1, &value) == 2 && value == 7);
+  fail_reads = 0; silent = 1;
+  assert(bc_read(obs, &arbiter, SDAM_APID, 0x48, 1, &value) == 1 && value == 7);
+}
+
+static void test_counter(void) {
+  uint32_t seconds = 0;
+  setup();
+  assert(bc_counter(obs, &arbiter, RTC_APID, &seconds) == BC_OK && seconds == 8147);
+  rtc[BC_RTC_CONTROL] = 0x00; seconds = 1;
+  assert(bc_counter(obs, &arbiter, RTC_APID, &seconds) == BC_STOPPED && seconds == 1);
+  rtc[BC_RTC_CONTROL] = 0x80;
+
+  const uint32_t tick[] = {0x0000ffff, 0x00010000};                        // a second passes between the two reads
+  counter_script(tick, 2);
+  assert(bc_counter(obs, &arbiter, RTC_APID, &seconds) == BC_OK && seconds == 0x00010000);
+  const uint32_t torn[] = {0x0001ffff, 0x00010000, 0x00010000};            // a read across the carry, then the true value twice
+  counter_script(torn, 3);
+  assert(bc_counter(obs, &arbiter, RTC_APID, &seconds) == BC_OK && seconds == 0x00010000 && script_at == 3);
+  const uint32_t foreign[] = {8147, 0x80, 8147, 8148};                     // another user's transfer answered the second read
+  counter_script(foreign, 4);
+  assert(bc_counter(obs, &arbiter, RTC_APID, &seconds) == BC_OK && seconds == 8148 && script_at == 4);
+  const uint32_t never[] = {10, 500, 9000, 70000, 70002, 70004};
+  counter_script(never, 6); seconds = 3;
+  assert(bc_counter(obs, &arbiter, RTC_APID, &seconds) == BC_UNSTABLE && seconds == 3 && script_at == BC_READ_TRIES);
+  const uint32_t backwards[] = {8148, 8147, 8147};                         // one second back is not "one apart"
+  counter_script(backwards, 3);
+  assert(bc_counter(obs, &arbiter, RTC_APID, &seconds) == BC_OK && seconds == 8147 && script_at == 3);
+  fail_reads = 1;
+  assert(bc_counter(obs, &arbiter, RTC_APID, &seconds) == 2);
+}
+
+static void test_arithmetic(void) {
+  uint64_t seconds = 5;
+  uint32_t offset = 5;
+  assert(bc_time(8147, 0, &seconds) == BC_EMPTY && seconds == 5);
+  assert(bc_time(8147, 1794298877u, &seconds) == BC_OK && seconds == 1794307024u);
+  assert(bc_time(0xfffffff0u, 0x20, &seconds) == BC_RANGE && seconds == 1794307024u);
+  assert(bc_time(0xfffffff0u, 0x0f, &seconds) == BC_OK && seconds == 0xffffffffu);
+
+  assert(bc_offset(1794307024u, 8147, &offset) == BC_OK && offset == 1794298877u);
+  assert(bc_offset(8147, 8147, &offset) == BC_RANGE && offset == 1794298877u);      // would be 0, which means empty
+  assert(bc_offset(8146, 8147, &offset) == BC_RANGE);
+  assert(bc_offset(0x100000000ull, 8147, &offset) == BC_RANGE);
+  assert(bc_offset(8148, 8147, &offset) == BC_OK && offset == 1);
+
+  // The cell: empty, an offset, or something else.
+  const uint64_t now = 1794307024u;                                                 // 2026-11-10
+  assert(bc_cell(8147, 0, UINT32_MAX) == BC_EMPTY);
+  assert(bc_cell(8147, 1794298877u, UINT32_MAX) == BC_OK);
+  assert(bc_cell(8147, 1794298877u, now + BC_SET_BACK) == BC_OK);
+  assert(bc_cell(100, 1794298877u, now + BC_SET_BACK) == BC_OK);                    // the counter restarted: earlier, still a time
+  assert(bc_cell(8147, 1, UINT32_MAX) == BC_FOREIGN);                               // a flag or a small count
+  assert(bc_cell(8147, 0xffffffffu, UINT32_MAX) == BC_FOREIGN);                     // erased bytes
+  assert(bc_cell(8147, BC_EARLIEST - 8147, UINT32_MAX) == BC_OK && bc_cell(8147, BC_EARLIEST - 8148, UINT32_MAX) == BC_FOREIGN);
+  assert(bc_cell(8147, 1794298877u + BC_SET_BACK, now + BC_SET_BACK) == BC_OK);     // up to a day after the time being set
+  assert(bc_cell(8147, 1794298877u + BC_SET_BACK + 1, now + BC_SET_BACK) == BC_FOREIGN);
+  assert(bc_cell(8147, 3000000000u, now + BC_SET_BACK) == BC_FOREIGN);              // a time decades ahead
+}
+
+static void test_store(void) {
+  uint32_t back = 0;
+  setup();
+  assert(bc_store(obs, chn, &arbiter, SDAM_DECOY, 1, 1794298877u, &back) == BC_NOT_OWNER && writes == 0 && reads == 0);
+  assert(bc_store(obs, chn, &arbiter, SDAM_APID, 0, 0, &back) == BC_EMPTY && writes == 0 && reads == 0);
+
+  assert(bc_store(obs, chn, &arbiter, SDAM_APID, 0, 1794298877u, &back) == BC_OK && back == 1794298877u);
+  assert(writes == 1 && last_write_bytes == 4);                                     // the cell changes in one transfer
+  assert(get32(sdam + BC_OFFSET_CELL) == 1794298877u);
+  assert(sdam[BC_OFFSET_CELL] == 0xfd && sdam[BC_OFFSET_CELL + 3] == 0x6a);         // 0x6af2d3fd, little endian
+  assert(sdam[BC_OFFSET_CELL - 1] == 0xaa && sdam[BC_OFFSET_CELL + 4] == 0xbb && sdam[0x48] == 0x04);  // the neighbours stay
+
+  deny_writes = 1; back = 0;
+  assert(bc_store(obs, chn, &arbiter, SDAM_APID, 0, 42, &back) == 2 && back == 0 && get32(sdam + BC_OFFSET_CELL) == 1794298877u);
+  deny_writes = 0; drop_writes = 1;
+  assert(bc_store(obs, chn, &arbiter, SDAM_APID, 0, 42, &back) == BC_MISMATCH && back == 1794298877u);
+  drop_writes = 0; silent = 1;
+  assert(bc_store(obs, chn, &arbiter, SDAM_APID, 0, 42, &back) == 1);
+}
+
+// The system sets the time, the offset is stored, the tablet restarts (the counter runs on, or starts again), the next boot reads it.
+static void test_round_trip(void) {
+  setup();
+  uint32_t counter = 0, offset = 0, cell = 0, back = 0;
+  uint64_t seconds = 0;
+  int owner = -1;
+  const int apid = bc_find(&arbiter, APIDS, BC_SDAM_PPID, &owner);
+  const uint64_t set = 1794307024u;
+  assert(bc_counter(obs, &arbiter, RTC_APID, &counter) == BC_OK);
+  assert(bc_read_stable(obs, &arbiter, apid, BC_OFFSET_CELL, 4, &cell) == BC_OK && bc_cell(counter, cell, set + BC_SET_BACK) == BC_EMPTY);
+  assert(bc_offset(set, counter, &offset) == BC_OK);
+  assert(bc_store(obs, chn, &arbiter, apid, owner, offset, &back) == BC_OK);
+
+  put32(rtc + BC_RTC_COUNTER, 8147 + 3600);                                         // an hour later, after a warm restart
+  assert(bc_counter(obs, &arbiter, RTC_APID, &counter) == BC_OK);
+  assert(bc_read_stable(obs, &arbiter, apid, BC_OFFSET_CELL, 4, &cell) == BC_OK && bc_cell(counter, cell, UINT32_MAX) == BC_OK);
+  assert(bc_time(counter, cell, &seconds) == BC_OK && seconds == set + 3600);
+
+  put32(rtc + BC_RTC_COUNTER, 20);                                                  // the counter started again: early, never late
+  assert(bc_counter(obs, &arbiter, RTC_APID, &counter) == BC_OK);
+  assert(bc_cell(counter, cell, UINT32_MAX) == BC_OK && bc_time(counter, cell, &seconds) == BC_OK && seconds == set - 8147 + 20);
+  // the next time setting replaces the stale offset
+  assert(bc_cell(counter, cell, set + 7200 + BC_SET_BACK) == BC_OK && bc_offset(set + 7200, counter, &offset) == BC_OK);
+  assert(bc_store(obs, chn, &arbiter, apid, owner, offset, &back) == BC_OK && bc_time(counter, back, &seconds) == BC_OK && seconds == set + 7200);
+}
+
+static void test_row(void) {
+  char row[400];
+  const uint32_t values[16] = {0xf, 7, 600 | 4u << 16, 565, BC_EMPTY, 8147, 0, 0, 2, 1794307024u, 8200, 1794298824u, BC_OK, 1794298824u, 1,
+                               (uint32_t)-53};
+  const unsigned n = bc_row(row, sizeof row, values);
+  assert(n == strlen(row));
+  assert(!strcmp(row, "[board clock] mode=7 st=f rtc=600/4 sdam=565/0 boot rc=4 counter=8147 cell=0 time=0 | set n=2 secs=1794307024 counter=8200 "
+                      "offset=1794298824 err=-53 | store rc=0 cell=1794298824 n=1"));
+  char small[16];
+  memset(small, 'x', sizeof small);
+  assert(bc_row(small, 12, values) == 11 && small[11] == 0 && small[12] == 'x' && !strncmp(small, "[board cloc", 11));
+}
+
+int main(void) {
+  test_find_and_read();
+  test_counter();
+  test_arithmetic();
+  test_store();
+  test_round_trip();
+  test_row();
+  printf("boardclock_host: ok\n");
+  return 0;
+}

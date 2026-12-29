@@ -1,1 +1,74 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJDaGVjayBhbiBhY3R1YWwgYm91bmRlZCBRRU1VIFhOVSBQTUdSIG9ic2VydmF0aW9uLCB3aXRob3V0IHJlcnVubmluZyBpdC4iIiIKaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBoYXNobGliCmltcG9ydCBqc29uCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgc3RydWN0CmltcG9ydCBzeXMKClJPT1QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpzeXMucGF0aC5pbnNlcnQoMCwgc3RyKFJPT1QgLyAna2l0cy9YbnVQcmVsaW5rJykpCmZyb20gbmF0aXZlX3ByZWxpbmsgaW1wb3J0IGV4cG9ydHMsIG1hY2hvCgpwID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoZGVzY3JpcHRpb249X19kb2NfXykKcC5hZGRfYXJndW1lbnQoJy0ta2VybmVsJywgcmVxdWlyZWQ9VHJ1ZSwgdHlwZT1QYXRoKQpwLmFkZF9hcmd1bWVudCgnLS1vYnNlcnZhdGlvbicsIHJlcXVpcmVkPVRydWUsIHR5cGU9UGF0aCkKcC5hZGRfYXJndW1lbnQoJy0tbW9kZScsIHJlcXVpcmVkPVRydWUsIGNob2ljZXM9WydvZmYnLCAnbGlmZWN5Y2xlJywgJ3B1Ymxpc2gnLCAncmVmdXNhbCcsICdhbWZpJ10pCmEgPSBwLnBhcnNlX2FyZ3MoKQpkID0gYS5rZXJuZWwucmVhZF9ieXRlcygpCnIgPSBqc29uLmxvYWRzKGEub2JzZXJ2YXRpb24ucmVhZF90ZXh0KCkpCm5hbWVzID0ge25hbWU6IHZhIGZvciB2YSwgbGFiZWxzIGluIGV4cG9ydHMoZCwgbWFjaG8oZCkpLml0ZW1zKCkgZm9yIG5hbWUgaW4gbGFiZWxzfQoKCmRlZiByZXF1aXJlKHZhbHVlLCBtZXNzYWdlKToKICAgIGlmIG5vdCB2YWx1ZToKICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KG1lc3NhZ2UpCgoKcmVxdWlyZShyWydrZXJuZWxfc2hhMjU2J10gPT0gaGFzaGxpYi5zaGEyNTYoZCkuaGV4ZGlnZXN0KCksICdXcm9uZyBrZXJuZWwgb2JzZXJ2YXRpb24nKQpyZXF1aXJlKG5vdCByWydib3VuZGVkX3RpbWVvdXRfaW50ZXJydXB0ZWQnXSwgJ0EgdGltZW91dCBpcyBub3QgYSByZWFjaGVkIGNoZWNrcG9pbnQnKQpzdG9wID0gJ19JT0tpdEluaXRpYWxpemVUaW1lJyBpZiBhLm1vZGUgPT0gJ29mZicgZWxzZSAnX3BhbmljJyBpZiBhLm1vZGUgPT0gJ3JlZnVzYWwnIGVsc2UgJ19zaGVuZ19wbWdyX2NoZWNrcG9pbnQnCnJlcXVpcmUoaW50KHJbJ3BjJ10sIDE2KSA9PSAoMHhmZmZmZmZmMDA0YWFlYjU0IGlmIGEubW9kZSA9PSAnYW1maScgZWxzZSBuYW1lc1tzdG9wXSksCiAgICAgICAgJ1dyb25nIGFjdHVhbCBleGVjdXRpb24gY2hlY2twb2ludCcpCnJlcXVlc3QgPSBmIntuYW1lc1snX3NoZW5nX3BtZ3Jfb2JzZXJ2YXRpb24nXTp4fTo4MCIKdmFsdWVzID0gc3RydWN0LnVucGFjaygnPDE2UScsIGJ5dGVzLmZyb21oZXgoclsnbWVtb3J5J11bcmVxdWVzdF0pKQpsYWJlbHMgPSAoJ3N0YWdlJywgJ3N0YXR1cycsICdwYXJlbnRfc2l6ZScsICdvd25fc2l6ZScsICdwcm92aWRlcicsICdudWInLAogICAgICAgICAgJ2JvdW5kX3Byb3ZpZGVyJywgJ3JlYWRfYmVmb3JlJywgJ3JlYWRfYWZ0ZXInLCAnb3duX2JlZm9yZScsICdvd25fYWZ0ZXInLAogICAgICAgICAgJ251Yl9iZWZvcmUnLCAnbnViX2FmdGVyJywgJ2F0dGFjaGVkJywgJ3JlZ2lzdGVyZWQnLCAnbW9kZScpCnN0YXRlID0gZGljdCh6aXAobGFiZWxzLCB2YWx1ZXMpKQppZiBhLm1vZGUgPT0gJ29mZic6CiAgICByZXF1aXJlKG5vdCBhbnkodmFsdWVzKSwgJ0RlZmF1bHQtb2ZmIHBhdGggY2hhbmdlZCB0aGUgaW5zdHJ1bWVudCBzdGF0ZScpCmVsc2U6CiAgICByZXF1aXJlKHN0YXRlWydwYXJlbnRfc2l6ZSddID09IHN0YXRlWydvd25fc2l6ZSddID09IDB4NGI4YTgsICdXcm9uZyBwcm92aWRlciBBQkkgc2l6ZScpCiAgICByZXF1aXJlKHN0YXRlWydwcm92aWRlciddID09IHN0YXRlWydib3VuZF9wcm92aWRlciddIGFuZCBzdGF0ZVsncHJvdmlkZXInXSAhPSAwIGFuZCBzdGF0ZVsnbnViJ10gIT0gMCwKICAgICAgICAgICAgJ01pc3NpbmcgZ2VudWluZSBvcmlnaW5hbCBudWIvcHJvdmlkZXIgYmluZGluZycpCiAgICByZXF1aXJlKHN0YXRlWydyZWFkX2JlZm9yZSddID09IHN0YXRlWydyZWFkX2FmdGVyJ10gPT0gMHhmZmZmZmZmZiwgJ09yaWdpbmFsIG1ldGhvZCByZXN1bHRzIGRpZmZlcicpCiAgICByZXF1aXJlKHN0YXRlWydtb2RlJ10gPT0geydsaWZlY3ljbGUnOiAxLCAncHVibGlzaCc6IDIsICdyZWZ1c2FsJzogMywgJ2FtZmknOiAyfVthLm1vZGVdLCAnV3JvbmcgbW9kZScpCiAgICBpZiBhLm1vZGUgPT0gJ3JlZnVzYWwnOgogICAgICAgIHJlcXVpcmUoc3RhdGVbJ3N0YWdlJ10gPT0gMHgxMDAgKyAxNzAgYW5kIHN0YXRlWydzdGF0dXMnXSA9PSAweGUwMDAwMmM3LAogICAgICAgICAgICAgICAgJ1Vuc3VwcG9ydGVkIHBvd2VyIG9wZXJhdGlvbiBkaWQgbm90IHJlYWNoIHRoZSByZWFsIHBhbmljIHdpdGggdW5zdXBwb3J0ZWQgc3RhdHVzJykKICAgICAgICByZXF1aXJlKHN0YXRlWydhdHRhY2hlZCddID09IHN0YXRlWydyZWdpc3RlcmVkJ10gPT0gMCwgJ1JlZnVzYWwgY29udHJvbCBtdXN0IHN0YXkgdW5wdWJsaXNoZWQnKQogICAgZWxzZToKICAgICAgICByZXF1aXJlKHN0YXRlWydzdGF0dXMnXSA9PSAwLCAnUnVudGltZSBpbnN0cnVtZW50IHJlcG9ydGVkIGZhaWx1cmUnKQogICAgICAgIHB1Ymxpc2hlZCA9IGEubW9kZSBpbiAoJ3B1Ymxpc2gnLCAnYW1maScpCiAgICAgICAgcmVxdWlyZShzdGF0ZVsnc3RhZ2UnXSA9PSAoNSBpZiBwdWJsaXNoZWQgZWxzZSA0KSwgJ1dyb25nIGxpZmVjeWNsZSBjb21wbGV0aW9uIHN0YWdlJykKICAgICAgICByZXF1aXJlKHN0YXRlWydhdHRhY2hlZCddID09IGludChwdWJsaXNoZWQpIGFuZCBzdGF0ZVsncmVnaXN0ZXJlZCddID09ICgyIGlmIHB1Ymxpc2hlZCBlbHNlIDApLAogICAgICAgICAgICAgICAgJ1dyb25nIHNlcnZpY2UgcHVibGljYXRpb24gc3RhdGUnKQogICAgICAgIGZvciBwcmVmaXggaW4gKCdvd24nLCAnbnViJyk6CiAgICAgICAgICAgIHJlcXVpcmUoc3RhdGVbcHJlZml4ICsgJ19hZnRlciddID09IHN0YXRlW3ByZWZpeCArICdfYmVmb3JlJ10gKyBpbnQocHVibGlzaGVkKSwKICAgICAgICAgICAgICAgICAgICAnV3JvbmcgcmV0YWluZWQvcmVsZWFzZWQgY2xhc3MgaW5zdGFuY2UgY291bnQnKQogICAgaWYgYS5tb2RlID09ICdhbWZpJzoKICAgICAgICByZXF1aXJlKHJbJ3FlbXVfYWNjZWxlcmF0b3InXSA9PSAndGNnJyBhbmQgclsnb2ZmbGluZV9xZW11X3ZtbV9wcmVzZW50X2RlY2xhcmVkJ10gaXMgRmFsc2UsCiAgICAgICAgICAgICAgICAnQU1GSSBwaHlzaWNhbC1wbGF0Zm9ybSBicmFuY2ggcmVxdWlyZXMgdGhlIG5vLVZNTS1wcm9wZXJ0eSBUQ0cgZml4dHVyZScpCiAgICAgICAgcmVxdWlyZShpbnQoclsneDIwJ10sIDE2KSA9PSBzdGF0ZVsnbnViJ10gYW5kIGludChyWyd4MjEnXSwgMTYpID09IDB4ZmZmZmZmZmYsCiAgICAgICAgICAgICAgICAnT3JpZ2luYWwgQU1GSSBtdXN0IHJldGFpbiB0aGUgZ2VudWluZSBudWIgYW5kIHRoZSBhY3R1YWwgcmVhZC9PUiByZXN1bHQgYWZ0ZXIgd3JpdGUgcmV0dXJucycpCnJlZ2lzdGVycyA9IHJbJ3N5c3RlbV9yZWdpc3RlcnMnXQp0Y3IgPSBpbnQocmVnaXN0ZXJzWydUQ1JfRUwxJ10sIDE2KQpyZXF1aXJlKCh0Y3IgPj4gMTQgJiAzKSA9PSAwIGFuZCAodGNyID4+IDMwICYgMykgPT0gMiwgJ0FjdGl2ZSBDUFUgdHJhbnNsYXRpb24gbXVzdCBiZSBuYXRpdmUgNCBLaUInKQpyZXN1bHQgPSBkaWN0KGV2aWRlbmNlPSdhY3R1YWwgYm91bmRlZCBRRU1VIFhOVSBleGVjdXRpb24nLCBtb2RlPWEubW9kZSwKICAgICAgICAgICAgICBrZXJuZWxfc2hhMjU2PXJbJ2tlcm5lbF9zaGEyNTYnXSwgYWNjZWxlcmF0b3I9clsncWVtdV9hY2NlbGVyYXRvciddLAogICAgICAgICAgICAgIHN0YXRlPXN0YXRlLCB0Y3JfZWwxPXJlZ2lzdGVyc1snVENSX0VMMSddLCBoYXJkd2FyZV9leGVjdXRpb249RmFsc2UsCiAgICAgICAgICAgICAgZnVuY3Rpb25hbF9wb3dlcl9iYWNrZW5kPUZhbHNlLCBhbWZpX2xvb2t1cF9xdWFsaWZpZWQ9YS5tb2RlID09ICdhbWZpJykKYS5vYnNlcnZhdGlvbi53aXRoX25hbWUoJ3BtZ3ItY2hlY2tlZC5qc29uJykud3JpdGVfdGV4dChqc29uLmR1bXBzKHJlc3VsdCwgaW5kZW50PTIpICsgJ1xuJykKcHJpbnQoZidQQVNTOiBhY3R1YWwgWE5VIFBNR1Ige2EubW9kZX07IGFjdGl2ZSBDUFUgNCBLaUI7IG5vIGhhcmR3YXJlL3Bvd2VyLWJhY2tlbmQgY2xhaW0nKQo=
+#!/usr/bin/env python3
+"""Check an actual bounded QEMU XNU PMGR observation, without rerunning it."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import struct
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'kits/XnuPrelink'))
+from native_prelink import exports, macho
+
+p = argparse.ArgumentParser(description=__doc__)
+p.add_argument('--kernel', required=True, type=Path)
+p.add_argument('--observation', required=True, type=Path)
+p.add_argument('--mode', required=True, choices=['off', 'lifecycle', 'publish', 'refusal', 'amfi'])
+a = p.parse_args()
+d = a.kernel.read_bytes()
+r = json.loads(a.observation.read_text())
+names = {name: va for va, labels in exports(d, macho(d)).items() for name in labels}
+
+
+def require(value, message):
+    if not value:
+        raise SystemExit(message)
+
+
+require(r['kernel_sha256'] == hashlib.sha256(d).hexdigest(), 'Wrong kernel observation')
+require(not r['bounded_timeout_interrupted'], 'A timeout is not a reached checkpoint')
+stop = '_IOKitInitializeTime' if a.mode == 'off' else '_panic' if a.mode == 'refusal' else '_sheng_pmgr_checkpoint'
+require(int(r['pc'], 16) == (0xfffffff004aaeb54 if a.mode == 'amfi' else names[stop]),
+        'Wrong actual execution checkpoint')
+request = f"{names['_sheng_pmgr_observation']:x}:80"
+values = struct.unpack('<16Q', bytes.fromhex(r['memory'][request]))
+labels = ('stage', 'status', 'parent_size', 'own_size', 'provider', 'nub',
+          'bound_provider', 'read_before', 'read_after', 'own_before', 'own_after',
+          'nub_before', 'nub_after', 'attached', 'registered', 'mode')
+state = dict(zip(labels, values))
+if a.mode == 'off':
+    require(not any(values), 'Default-off path changed the instrument state')
+else:
+    require(state['parent_size'] == state['own_size'] == 0x4b8a8, 'Wrong provider ABI size')
+    require(state['provider'] == state['bound_provider'] and state['provider'] != 0 and state['nub'] != 0,
+            'Missing genuine original nub/provider binding')
+    require(state['read_before'] == state['read_after'] == 0xffffffff, 'Original method results differ')
+    require(state['mode'] == {'lifecycle': 1, 'publish': 2, 'refusal': 3, 'amfi': 2}[a.mode], 'Wrong mode')
+    if a.mode == 'refusal':
+        require(state['stage'] == 0x100 + 170 and state['status'] == 0xe00002c7,
+                'Unsupported power operation did not reach the real panic with unsupported status')
+        require(state['attached'] == state['registered'] == 0, 'Refusal control must stay unpublished')
+    else:
+        require(state['status'] == 0, 'Runtime instrument reported failure')
+        published = a.mode in ('publish', 'amfi')
+        require(state['stage'] == (5 if published else 4), 'Wrong lifecycle completion stage')
+        require(state['attached'] == int(published) and state['registered'] == (2 if published else 0),
+                'Wrong service publication state')
+        for prefix in ('own', 'nub'):
+            require(state[prefix + '_after'] == state[prefix + '_before'] + int(published),
+                    'Wrong retained/released class instance count')
+    if a.mode == 'amfi':
+        require(r['qemu_accelerator'] == 'tcg' and r['offline_qemu_vmm_present_declared'] is False,
+                'AMFI physical-platform branch requires the no-VMM-property TCG fixture')
+        require(int(r['x20'], 16) == state['nub'] and int(r['x21'], 16) == 0xffffffff,
+                'Original AMFI must retain the genuine nub and the actual read/OR result after write returns')
+registers = r['system_registers']
+tcr = int(registers['TCR_EL1'], 16)
+require((tcr >> 14 & 3) == 0 and (tcr >> 30 & 3) == 2, 'Active CPU translation must be native 4 KiB')
+result = dict(evidence='actual bounded QEMU XNU execution', mode=a.mode,
+              kernel_sha256=r['kernel_sha256'], accelerator=r['qemu_accelerator'],
+              state=state, tcr_el1=registers['TCR_EL1'], hardware_execution=False,
+              functional_power_backend=False, amfi_lookup_qualified=a.mode == 'amfi')
+a.observation.with_name('pmgr-checked.json').write_text(json.dumps(result, indent=2) + '\n')
+print(f'PASS: actual XNU PMGR {a.mode}; active CPU 4 KiB; no hardware/power-backend claim')

@@ -1,1 +1,157 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVAovLyBSZWZlcmVuY2UgcnVuIG9mIHRoZSByZWNvcmRlZCBUdXJuaXAgc3VibWlzc2lvbiAoYnVpbGQvdHVybmlwLXNtb2tlL1R1cm5pcFJlcGxheS5oKSB1bmRlciB0aGUgc3RvY2sgTGludXggbXNtIGRyaXZlciwgdG8gdGVsbCB3aGV0aGVyIHRoZSBJQgovLyBpdHNlbGYgc3RvcHMgdGhlIENQIG9yIG9ubHkgb3VyIERhcndpbiBkcml2ZXIgZG9lcy4gU3RhdGljLCBsaWJjLWZyZWUgYWFyY2g2NCBMaW51eCBwcm9ncmFtIGZvciB0aGUgaW5pdHJhbWZzIGJ1aWx0IGJ5IGJ1aWxkLWxpbnV4LXJlZi1ib290LnB5LgovLyBMaW51eCBwdXRzIHBlci1wcm9jZXNzIEdQVSBhZGRyZXNzZXMgYXQgMHgxMDAwMDAwMDAgYW5kIHVwLCBzbyBldmVyeSBidWZmZXIgaXMgcGxhY2VkIGF0IGl0cyByZWNvcmRlZCBhZGRyZXNzIHBsdXMga1NoaWZ0IGFuZCBldmVyeSA2NC1iaXQKLy8gYWRkcmVzcyBpbiB0aGUgcmVjb3JkaW5nIChsb3cgd29yZCBpbnNpZGUgYSByZWNvcmRlZCBidWZmZXIsIGhpZ2ggd29yZCAwKSBpcyBzaGlmdGVkIHRoZSBzYW1lIHdheTsgdGhlIHBhdGNoIGNvdW50IGlzIHByaW50ZWQgcGVyIGJ1ZmZlci4KLy8gRWFjaCBydW4gdXNlcyBhIG5ldyBEUk0gZmlsZSAoYSBuZXcgY29udGV4dCBhbmQgYWRkcmVzcyBzcGFjZSkgYW5kIGZyZXNobHkgZmlsbGVkIGJ1ZmZlcnMsIGxpa2UgdGhlIGludC0wNjYgc2Nhbi4KI2luY2x1ZGUgPHN0ZGRlZi5oPgojaW5jbHVkZSA8c3RkaW50Lmg+CiNpbmNsdWRlICJUdXJuaXBSZXBsYXkuaCIKCm5hbWVzcGFjZSB7Cmxvbmcgc3lzKGxvbmcgbiwgbG9uZyBhID0gMCwgbG9uZyBiID0gMCwgbG9uZyBjID0gMCwgbG9uZyBkID0gMCwgbG9uZyBlID0gMCwgbG9uZyBmID0gMCkgewogICAgcmVnaXN0ZXIgbG9uZyB4OCBhc20oIng4IikgPSBuLCB4MCBhc20oIngwIikgPSBhLCB4MSBhc20oIngxIikgPSBiLCB4MiBhc20oIngyIikgPSBjLCB4MyBhc20oIngzIikgPSBkLCB4NCBhc20oIng0IikgPSBlLCB4NSBhc20oIng1IikgPSBmOwogICAgYXNtIHZvbGF0aWxlKCJzdmMgIzAiIDogIityIih4MCkgOiAiciIoeDgpLCAiciIoeDEpLCAiciIoeDIpLCAiciIoeDMpLCAiciIoeDQpLCAiciIoeDUpIDogIm1lbW9yeSIpOwogICAgcmV0dXJuIHgwOwp9CmVudW0gOiBsb25nIHtTeXNPcGVuYXQgPSA1NiwgU3lzQ2xvc2UgPSA1NywgU3lzV3JpdGUgPSA2NCwgU3lzSW9jdGwgPSAyOSwgU3lzTW1hcCA9IDIyMiwgU3lzTXVubWFwID0gMjE1LCBTeXNFeGl0ID0gOTQsIFN5c0Nsb2NrID0gMTEzfTsKCmNoYXIgb3V0WzI1Nl07CnVuc2lnbmVkIG91dExlbjsKdm9pZCBmbHVzaCgpIHtzeXMoU3lzV3JpdGUsIDEsIChsb25nKW91dCwgb3V0TGVuKTsgb3V0TGVuID0gMDt9CnZvaWQgcHV0KGNvbnN0IGNoYXIgKnMpIHt3aGlsZSAoKnMpIHtpZiAob3V0TGVuID09IHNpemVvZihvdXQpKSBmbHVzaCgpOyBvdXRbb3V0TGVuKytdID0gKnMrKzt9fQp2b2lkIGhleCh1aW50NjRfdCB2KSB7Y2hhciBiWzE5XTsgaW50IGkgPSAxODsgYltpXSA9IDA7IGRvIHtiWy0taV0gPSAiMDEyMzQ1Njc4OWFiY2RlZiJbdiAmIDE1XTsgdiA+Pj0gNDt9IHdoaWxlICh2KTsgYlstLWldID0gJ3gnOyBiWy0taV0gPSAnMCc7IHB1dChiICsgaSk7fQp2b2lkIGRlYyhpbnQ2NF90IHYpIHtjaGFyIGJbMjRdOyBpbnQgaSA9IDIzOyBiW2ldID0gMDsgYm9vbCBuZWcgPSB2IDwgMDsgdWludDY0X3QgdSA9IG5lZyA/IC12IDogdjsgZG8ge2JbLS1pXSA9ICcwJyArIHUgJSAxMDsgdSAvPSAxMDt9IHdoaWxlICh1KTsgaWYgKG5lZykgYlstLWldID0gJy0nOyBwdXQoYiArIGkpO30Kdm9pZCBsaW5lKCkge3B1dCgiXG4iKTsgZmx1c2goKTt9Cgp1aW50NjRfdCBub3dOcygpIHtpbnQ2NF90IHRzWzJdOyBzeXMoU3lzQ2xvY2ssIDEsIChsb25nKXRzKTsgcmV0dXJuIHRzWzBdICogMTAwMDAwMDAwMHVsbCArIHRzWzFdO30KCmNvbnN0ZXhwciB1bnNpZ25lZCBsb25nIGlvYyh1bnNpZ25lZCBkaXIsIHVuc2lnbmVkIG5yLCB1bnNpZ25lZCBzaXplKSB7cmV0dXJuICgodW5zaWduZWQgbG9uZylkaXIgPDwgMzApIHwgKCh1bnNpZ25lZCBsb25nKXNpemUgPDwgMTYpIHwgKDB4NjR1IDw8IDgpIHwgKDB4NDB1ICsgbnIpO30Kc3RydWN0IFBhcmFtIHt1aW50MzJfdCBwaXBlLCBwYXJhbTsgdWludDY0X3QgdmFsdWU7IHVpbnQzMl90IGxlbiwgcGFkO307CnN0cnVjdCBHZW1OZXcge3VpbnQ2NF90IHNpemU7IHVpbnQzMl90IGZsYWdzLCBoYW5kbGU7fTsKc3RydWN0IEdlbUluZm8ge3VpbnQzMl90IGhhbmRsZSwgaW5mbzsgdWludDY0X3QgdmFsdWU7IHVpbnQzMl90IGxlbiwgcGFkO307CnN0cnVjdCBTdWJtaXRDbWQge3VpbnQzMl90IHR5cGUsIHN1Ym1pdF9pZHgsIHN1Ym1pdF9vZmZzZXQsIHNpemUsIHBhZCwgbnJfcmVsb2NzOyB1aW50NjRfdCByZWxvY3M7fTsKc3RydWN0IFN1Ym1pdEJvIHt1aW50MzJfdCBmbGFncywgaGFuZGxlOyB1aW50NjRfdCBwcmVzdW1lZDt9OwpzdHJ1Y3QgU3VibWl0IHt1aW50MzJfdCBmbGFncywgZmVuY2UsIG5yX2JvcywgbnJfY21kczsgdWludDY0X3QgYm9zLCBjbWRzOyBpbnQzMl90IGZlbmNlX2ZkOyB1aW50MzJfdCBxdWV1ZWlkOyB1aW50NjRfdCBpbl9zeW5jb2Jqcywgb3V0X3N5bmNvYmpzOwogICAgICAgICAgICAgICB1aW50MzJfdCBucl9pbiwgbnJfb3V0LCBzdHJpZGUsIHBhZDt9OwpzdHJ1Y3QgV2FpdEZlbmNlIHt1aW50MzJfdCBmZW5jZSwgZmxhZ3M7IGludDY0X3Qgc2VjLCBuc2VjOyB1aW50MzJfdCBxdWV1ZWlkLCBwYWQ7fTsKc3RydWN0IEdlbUNsb3NlIHt1aW50MzJfdCBoYW5kbGUsIHBhZDt9Owpjb25zdCB1bnNpZ25lZCBsb25nIElvY0dldFBhcmFtID0gaW9jKDMsIDAsIHNpemVvZihQYXJhbSkpLCBJb2NHZW1OZXcgPSBpb2MoMywgMiwgc2l6ZW9mKEdlbU5ldykpLCBJb2NHZW1JbmZvID0gaW9jKDMsIDMsIHNpemVvZihHZW1JbmZvKSksCiAgICAgICAgICAgICAgICAgICAgSW9jU3VibWl0ID0gaW9jKDMsIDYsIHNpemVvZihTdWJtaXQpKSwgSW9jV2FpdCA9IGlvYygxLCA3LCBzaXplb2YoV2FpdEZlbmNlKSk7CmNvbnN0IHVuc2lnbmVkIGxvbmcgSW9jR2VtQ2xvc2UgPSAoMXVsIDw8IDMwKSB8IChzaXplb2YoR2VtQ2xvc2UpIDw8IDE2KSB8ICgweDY0dSA8PCA4KSB8IDB4MDk7ICAgLy8gRFJNX0lPQ1RMX0dFTV9DTE9TRQplbnVtIDogdWludDMyX3Qge1BpcGVHcHUgPSAweDEwLCBQYXJhbUNoaXBJZCA9IDMsIFBhcmFtRmF1bHRzID0gOSwgUGFyYW1WYVN0YXJ0ID0gMHhlLCBCb1djID0gMHgyMDAwMCwgSW5mb09mZnNldCA9IDAsIEluZm9TZXRJb3ZhID0gNCwKICAgICAgICAgICAgICAgICBDbWRCdWYgPSAxLCBCb1JlYWQgPSAxLCBCb1dyaXRlID0gMn07CmNvbnN0ZXhwciB1aW50NjRfdCBrU2hpZnQgPSAweDEwMDAwMDAwMHVsbDsKY29uc3RleHByIHVuc2lnbmVkIGtDb3VudCA9IHNpemVvZih0dXJuaXByZXBsYXk6OmtCdWZmZXJzKSAvIHNpemVvZih0dXJuaXByZXBsYXk6OmtCdWZmZXJzWzBdKTsKY29uc3RleHByIHVuc2lnbmVkIGtDdXRzID0gc2l6ZW9mKHR1cm5pcHJlcGxheTo6a0N1dHMpIC8gc2l6ZW9mKHR1cm5pcHJlcGxheTo6a0N1dHNbMF0pOwoKaW50IG9wZW5HcHUoKSB7cmV0dXJuIChpbnQpc3lzKFN5c09wZW5hdCwgLTEwMCwgKGxvbmcpIi9kZXYvZHJpL3JlbmRlckQxMjgiLCAyIC8qIE9fUkRXUiAqLyk7fQp1aW50NjRfdCBwYXJhbShpbnQgZmQsIHVpbnQzMl90IHdoaWNoKSB7UGFyYW0gcHtQaXBlR3B1LCB3aGljaCwgMCwgMCwgMH07IHJldHVybiBzeXMoU3lzSW9jdGwsIGZkLCBJb2NHZXRQYXJhbSwgKGxvbmcpJnApID8gfjB1bGwgOiBwLnZhbHVlO30KCmJvb2wgcmVjb3JkZWQodWludDMyX3QgbG8pIHsKICAgIGZvciAoY29uc3QgYXV0byAmYiA6IHR1cm5pcHJlcGxheTo6a0J1ZmZlcnMpIGlmIChsbyA+PSBiLmlvdmEgJiYgbG8gPCBiLmlvdmEgKyBiLmJ5dGVzKSByZXR1cm4gdHJ1ZTsKICAgIHJldHVybiBmYWxzZTsKfQovLyBDb3BpZXMgYSByZWNvcmRlZCBidWZmZXIgYW5kIHNoaWZ0cyBlYWNoIDY0LWJpdCBhZGRyZXNzIHBhaXIgdGhhdCBwb2ludHMgaW50byBhIHJlY29yZGVkIGJ1ZmZlci4gUmV0dXJucyB0aGUgbnVtYmVyIG9mIHNoaWZ0ZWQgcGFpcnMuCnVuc2lnbmVkIGxvYWQodm9sYXRpbGUgdWludDMyX3QgKnRvLCBjb25zdCB0dXJuaXByZXBsYXk6OkJ1ZmZlciAmYikgewogICAgdW5zaWduZWQgc2hpZnRlZCA9IDA7CiAgICBmb3IgKHVpbnQ2NF90IGkgPSAwOyBpIDwgYi5ieXRlcyAvIDQ7ICsraSkgdG9baV0gPSBpIDwgYi53b3JkcyA/IGIuZGF0YVtpXSA6IDA7CiAgICBmb3IgKHVpbnQzMl90IGkgPSAwOyBpICsgMSA8IGIud29yZHM7ICsraSkgewogICAgICAgIGlmICghcmVjb3JkZWQoYi5kYXRhW2ldKSkgY29udGludWU7CiAgICAgICAgaWYgKGIuZGF0YVtpICsgMV0gPT0gMCkge3RvW2kgKyAxXSA9IHVpbnQzMl90KGtTaGlmdCA+PiAzMik7ICsrc2hpZnRlZDsgKytpO30KICAgICAgICAvLyBEcmF3LXN0YXRlIHJlZ2lzdGVyIGxpc3RzIGhvbGQgKHJlZ2lzdGVyLCB2YWx1ZSkgcGFpcnM6IGEgNjQtYml0IHJlZ2lzdGVyIGlzICJSIGxvIFIrMSBoaSIgKFNQX1BTX0JBU0UgaW4gdGhpcyByZWNvcmRpbmcpLgogICAgICAgIGVsc2UgaWYgKGkgJiYgaSArIDIgPCBiLndvcmRzICYmIGIuZGF0YVtpICsgMV0gPT0gYi5kYXRhW2kgLSAxXSArIDEgJiYgYi5kYXRhW2kgKyAyXSA9PSAwKSB7dG9baSArIDJdID0gdWludDMyX3Qoa1NoaWZ0ID4+IDMyKTsgKytzaGlmdGVkOyBpICs9IDI7fQogICAgfQogICAgcmV0dXJuIHNoaWZ0ZWQ7Cn0KCnN0cnVjdCBSdW4ge2ludCBzdGF0dXM7IHVpbnQ2NF90IG1zOyB1aW50NjRfdCBmYXVsdHM7IHVpbnQzMl90IHRhcmdldFs0XTsgdW5zaWduZWQgdGFyZ2V0Tm9uemVybzt9OwovLyBPbmUgcnVuOiBhbGxvY2F0ZSwgcGxhY2UsIGZpbGwsIHN1Ym1pdCB0aGUgZmlyc3QgYGR3b3Jkc2Agb2YgdGhlIElCLCB3YWl0IHVwIHRvIDMgcyAoTGludXggaGFuZ2NoZWNrIHJlY292ZXJzIGEgc3R1Y2sgQ1AgaXRzZWxmKSwgZnJlZS4KLy8gc2hhcmVkID49IDAgcmV1c2VzIHRoYXQgRFJNIGZpbGUgKG9uZSBjb250ZXh0IGFuZCBwYWdlIHRhYmxlLCBzbyB0aGUgbmV4dCBydW4gbWFwcyBuZXcgcGFnZXMgYXQgdGhlIGFkZHJlc3NlcyB0aGlzIHJ1biB1bm1hcHBlZCwgYXMKLy8gb3VyIERhcndpbiBkcml2ZXIgZG9lcyk7IG90aGVyd2lzZSBhIG5ldyBmaWxlIGdpdmVzIGEgbmV3IGNvbnRleHQuClJ1biBydW5PbmNlKHVpbnQzMl90IGR3b3JkcywgYm9vbCByZXBvcnQsIGludCBzaGFyZWQgPSAtMSkgewogICAgUnVuIHJ7fTsKICAgIGNvbnN0IGludCBmZCA9IHNoYXJlZCA+PSAwID8gc2hhcmVkIDogb3BlbkdwdSgpOwogICAgaWYgKGZkIDwgMCkge3Iuc3RhdHVzID0gLTEwMDAgKyBmZDsgcmV0dXJuIHI7fQogICAgdWludDMyX3QgaGFuZGxlc1trQ291bnRdID0ge307CiAgICB2b2xhdGlsZSB1aW50MzJfdCAqbWFwc1trQ291bnRdID0ge307CiAgICBTdWJtaXRCbyBib3Nba0NvdW50XSA9IHt9OwogICAgdW5zaWduZWQgaWIgPSAwOwogICAgZm9yICh1bnNpZ25lZCBpID0gMDsgaSA8IGtDb3VudDsgKytpKSB7CiAgICAgICAgY29uc3QgYXV0byAmYiA9IHR1cm5pcHJlcGxheTo6a0J1ZmZlcnNbaV07CiAgICAgICAgR2VtTmV3IG57Yi5ieXRlcywgQm9XYywgMH07CiAgICAgICAgaWYgKHN5cyhTeXNJb2N0bCwgZmQsIElvY0dlbU5ldywgKGxvbmcpJm4pKSB7ci5zdGF0dXMgPSAtMjAwMCAtIGk7IGdvdG8gZG9uZTt9CiAgICAgICAgaGFuZGxlc1tpXSA9IG4uaGFuZGxlOwogICAgICAgIEdlbUluZm8gc2V0e24uaGFuZGxlLCBJbmZvU2V0SW92YSwgYi5pb3ZhICsga1NoaWZ0LCAwLCAwfTsKICAgICAgICBjb25zdCBsb25nIHMgPSBzeXMoU3lzSW9jdGwsIGZkLCBJb2NHZW1JbmZvLCAobG9uZykmc2V0KTsKICAgICAgICBpZiAocykge3Iuc3RhdHVzID0gLTMwMDAgLSBpOyBpZiAocmVwb3J0KSB7cHV0KCIgIHNldF9pb3ZhICIpOyBkZWMocyk7IGxpbmUoKTt9IGdvdG8gZG9uZTt9CiAgICAgICAgR2VtSW5mbyBvZmZ7bi5oYW5kbGUsIEluZm9PZmZzZXQsIDAsIDAsIDB9OwogICAgICAgIGlmIChzeXMoU3lzSW9jdGwsIGZkLCBJb2NHZW1JbmZvLCAobG9uZykmb2ZmKSkge3Iuc3RhdHVzID0gLTQwMDAgLSBpOyBnb3RvIGRvbmU7fQogICAgICAgIGNvbnN0IGxvbmcgbSA9IHN5cyhTeXNNbWFwLCAwLCBiLmJ5dGVzLCAzLCAxIC8qIE1BUF9TSEFSRUQgKi8sIGZkLCBvZmYudmFsdWUpOwogICAgICAgIGlmIChtIDwgMCAmJiBtID4gLTQwOTYpIHtyLnN0YXR1cyA9IC01MDAwIC0gaTsgZ290byBkb25lO30KICAgICAgICBtYXBzW2ldID0gKHZvbGF0aWxlIHVpbnQzMl90ICopbTsKICAgICAgICBjb25zdCB1bnNpZ25lZCBzaGlmdGVkID0gbG9hZChtYXBzW2ldLCBiKTsKICAgICAgICBpZiAocmVwb3J0KSB7cHV0KCIgIGJ1ZiAiKTsgZGVjKGkpOyBwdXQoIiAiKTsgaGV4KGIuaW92YSArIGtTaGlmdCk7IHB1dCgiICsiKTsgaGV4KGIuYnl0ZXMpOyBwdXQoIiBzaGlmdGVkICIpOyBkZWMoc2hpZnRlZCk7IGxpbmUoKTt9CiAgICAgICAgYm9zW2ldID0ge0JvUmVhZCB8IEJvV3JpdGUsIG4uaGFuZGxlLCBiLmlvdmEgKyBrU2hpZnR9OwogICAgICAgIGlmIChiLmlvdmEgPT0gdHVybmlwcmVwbGF5OjprSWJJb3ZhKSBpYiA9IGk7CiAgICB9CiAgICB7CiAgICAgICAgY29uc3QgdWludDY0X3QgZmF1bHRzMCA9IHBhcmFtKGZkLCBQYXJhbUZhdWx0cyk7CiAgICAgICAgU3VibWl0Q21kIGNtZHtDbWRCdWYsIGliLCAwLCBkd29yZHMgKiA0LCAwLCAwLCAwfTsKICAgICAgICBTdWJtaXQgc3tQaXBlR3B1LCAwLCBrQ291bnQsIDEsICh1aW50NjRfdClib3MsICh1aW50NjRfdCkmY21kLCAtMSwgMCwgMCwgMCwgMCwgMCwgMCwgMH07CiAgICAgICAgY29uc3QgdWludDY0X3QgdDAgPSBub3dOcygpOwogICAgICAgIGNvbnN0IGxvbmcgcnMgPSBzeXMoU3lzSW9jdGwsIGZkLCBJb2NTdWJtaXQsIChsb25nKSZzKTsKICAgICAgICBpZiAocnMpIHtyLnN0YXR1cyA9IC02MDAwICsgKGludClyczsgZ290byBkb25lO30KICAgICAgICBjb25zdCB1aW50NjRfdCBkZWFkbGluZSA9IHQwICsgMzAwMDAwMDAwMHVsbDsKICAgICAgICBXYWl0RmVuY2Ugd3tzLmZlbmNlLCAwLCBpbnQ2NF90KGRlYWRsaW5lIC8gMTAwMDAwMDAwMHVsbCksIGludDY0X3QoZGVhZGxpbmUgJSAxMDAwMDAwMDAwdWxsKSwgMCwgMH07CiAgICAgICAgci5zdGF0dXMgPSAoaW50KXN5cyhTeXNJb2N0bCwgZmQsIElvY1dhaXQsIChsb25nKSZ3KTsKICAgICAgICByLm1zID0gKG5vd05zKCkgLSB0MCkgLyAxMDAwMDAwOwogICAgICAgIHIuZmF1bHRzID0gcGFyYW0oZmQsIFBhcmFtRmF1bHRzKSAtIGZhdWx0czA7CiAgICAgICAgZm9yICh1bnNpZ25lZCBpID0gMDsgaSA8IGtDb3VudDsgKytpKQogICAgICAgICAgICBpZiAodHVybmlwcmVwbGF5OjprQnVmZmVyc1tpXS53b3JkcyA9PSAwICYmIG1hcHNbaV0pIHsKICAgICAgICAgICAgICAgIGZvciAodW5zaWduZWQgayA9IDA7IGsgPCA0OyArK2spIHIudGFyZ2V0W2tdID0gbWFwc1tpXVtrXTsKICAgICAgICAgICAgICAgIGZvciAodWludDY0X3QgayA9IDA7IGsgPCB0dXJuaXByZXBsYXk6OmtCdWZmZXJzW2ldLmJ5dGVzIC8gNDsgKytrKSByLnRhcmdldE5vbnplcm8gKz0gbWFwc1tpXVtrXSAhPSAwOwogICAgICAgICAgICB9CiAgICB9CmRvbmU6CiAgICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwga0NvdW50OyArK2kpIHsKICAgICAgICBpZiAobWFwc1tpXSkgc3lzKFN5c011bm1hcCwgKGxvbmcpbWFwc1tpXSwgdHVybmlwcmVwbGF5OjprQnVmZmVyc1tpXS5ieXRlcyk7CiAgICAgICAgaWYgKGhhbmRsZXNbaV0pIHtHZW1DbG9zZSBje2hhbmRsZXNbaV0sIDB9OyBzeXMoU3lzSW9jdGwsIGZkLCBJb2NHZW1DbG9zZSwgKGxvbmcpJmMpO30KICAgIH0KICAgIGlmIChzaGFyZWQgPCAwKSBzeXMoU3lzQ2xvc2UsIGZkKTsKICAgIHJldHVybiByOwp9CnZvaWQgc2hvdyhjb25zdCBjaGFyICp3aGF0LCB1aW50MzJfdCBkd29yZHMsIGNvbnN0IFJ1biAmcikgewogICAgcHV0KHdoYXQpOyBwdXQoIiBkd29yZHMgIik7IGRlYyhkd29yZHMpOyBwdXQoIiBzdGF0dXMgIik7IGRlYyhyLnN0YXR1cyk7IHB1dCgiIG1zICIpOyBkZWMoci5tcyk7IHB1dCgiIGZhdWx0cyAiKTsgZGVjKHIuZmF1bHRzKTsKICAgIHB1dCgiIHRhcmdldCAiKTsgZm9yIChhdXRvIHcgOiByLnRhcmdldCkge2hleCh3KTsgcHV0KCIgIik7fSBwdXQoIm56ICIpOyBkZWMoci50YXJnZXROb256ZXJvKTsgbGluZSgpOwp9Cn0gIC8vIG5hbWVzcGFjZQoKZXh0ZXJuICJDIiBbW25vcmV0dXJuXV0gdm9pZCBzdGFydCgpIHsKICAgIHB1dCgibXNtLXJlZjogVHVybmlwIHJlcGxheSB1bmRlciBMaW51eCBtc20sIHNoaWZ0ICIpOyBoZXgoa1NoaWZ0KTsgbGluZSgpOwogICAgY29uc3QgaW50IGZkID0gb3BlbkdwdSgpOwogICAgaWYgKGZkIDwgMCkge3B1dCgibXNtLXJlZjogb3BlbiByZW5kZXJEMTI4IGZhaWxlZCAiKTsgZGVjKGZkKTsgbGluZSgpOyBzeXMoU3lzRXhpdCwgMSk7fQogICAgcHV0KCJjaGlwICIpOyBoZXgocGFyYW0oZmQsIFBhcmFtQ2hpcElkKSk7IHB1dCgiIHZhX3N0YXJ0ICIpOyBoZXgocGFyYW0oZmQsIFBhcmFtVmFTdGFydCkpOyBwdXQoIiBmYXVsdHMgIik7IGRlYyhwYXJhbShmZCwgUGFyYW1GYXVsdHMpKTsgbGluZSgpOwogICAgc3lzKFN5c0Nsb3NlLCBmZCk7CiAgICBjb25zdCB1aW50MzJfdCB3aG9sZSA9IHR1cm5pcHJlcGxheTo6a0N1dHNba0N1dHMgLSAxXTsKICAgIFJ1biByID0gcnVuT25jZSh3aG9sZSwgdHJ1ZSk7CiAgICBzaG93KCJXSE9MRSIsIHdob2xlLCByKTsKICAgIC8vIEEgc2Vjb25kIHdob2xlIHJ1biBpbiBhIG5ldyBjb250ZXh0OiBkb2VzIHRoZSBmaXJzdCBydW4gY2hhbmdlIGFueXRoaW5nIGZvciB0aGUgbmV4dCBvbmUgKGludC0wNjMgdnMgaW50LTA2NSBvbiBvdXIgZHJpdmVyKT8KICAgIHNob3coIldIT0xFMiIsIHdob2xlLCBydW5PbmNlKHdob2xlLCBmYWxzZSkpOwogICAgaWYgKHIuc3RhdHVzKSBmb3IgKHVuc2lnbmVkIGMgPSAwOyBjIDwga0N1dHM7ICsrYykgewogICAgICAgIFJ1biBwID0gcnVuT25jZSh0dXJuaXByZXBsYXk6OmtDdXRzW2NdLCBmYWxzZSk7CiAgICAgICAgcHV0KCJvcCAiKTsgaGV4KHR1cm5pcHJlcGxheTo6a0N1dE9wc1tjXSk7IHB1dCgiICIpOyBzaG93KCJDVVQiLCB0dXJuaXByZXBsYXk6OmtDdXRzW2NdLCBwKTsKICAgICAgICBpZiAocC5zdGF0dXMpIGJyZWFrOwogICAgfQogICAgLy8gUmVtYXAgaW4gb25lIHBhZ2UgdGFibGU6IGZpdmUgd2hvbGUgcnVucyBpbiBvbmUgRFJNIGZpbGUsIGVhY2ggb24gbmV3IHBhZ2VzIGF0IHRoZSBzYW1lIEdQVSBhZGRyZXNzZXMuCiAgICBjb25zdCBpbnQgc2FtZSA9IG9wZW5HcHUoKTsKICAgIGZvciAodW5zaWduZWQgayA9IDA7IGsgPCA1OyArK2spIHsKICAgICAgICBSdW4gcyA9IHJ1bk9uY2Uod2hvbGUsIGZhbHNlLCBzYW1lKTsKICAgICAgICBwdXQoIlNBTUVGRCAiKTsgZGVjKGspOyBwdXQoIiAiKTsgc2hvdygiV0hPTEUiLCB3aG9sZSwgcyk7CiAgICAgICAgaWYgKHMuc3RhdHVzKSBicmVhazsKICAgIH0KICAgIHN5cyhTeXNDbG9zZSwgc2FtZSk7CiAgICBwdXQoIm1zbS1yZWY6IGRvbmUiKTsgbGluZSgpOwogICAgc3lzKFN5c0V4aXQsIDApOwogICAgX19idWlsdGluX3VucmVhY2hhYmxlKCk7Cn0K
+// SPDX-License-Identifier: MIT
+// Reference run of the recorded Turnip submission (build/turnip-smoke/TurnipReplay.h) under the stock Linux msm driver, to tell whether the IB
+// itself stops the CP or only our Darwin driver does. Static, libc-free aarch64 Linux program for the initramfs built by build-linux-ref-boot.py.
+// Linux puts per-process GPU addresses at 0x100000000 and up, so every buffer is placed at its recorded address plus kShift and every 64-bit
+// address in the recording (low word inside a recorded buffer, high word 0) is shifted the same way; the patch count is printed per buffer.
+// Each run uses a new DRM file (a new context and address space) and freshly filled buffers, like the int-066 scan.
+#include <stddef.h>
+#include <stdint.h>
+#include "TurnipReplay.h"
+
+namespace {
+long sys(long n, long a = 0, long b = 0, long c = 0, long d = 0, long e = 0, long f = 0) {
+    register long x8 asm("x8") = n, x0 asm("x0") = a, x1 asm("x1") = b, x2 asm("x2") = c, x3 asm("x3") = d, x4 asm("x4") = e, x5 asm("x5") = f;
+    asm volatile("svc #0" : "+r"(x0) : "r"(x8), "r"(x1), "r"(x2), "r"(x3), "r"(x4), "r"(x5) : "memory");
+    return x0;
+}
+enum : long {SysOpenat = 56, SysClose = 57, SysWrite = 64, SysIoctl = 29, SysMmap = 222, SysMunmap = 215, SysExit = 94, SysClock = 113};
+
+char out[256];
+unsigned outLen;
+void flush() {sys(SysWrite, 1, (long)out, outLen); outLen = 0;}
+void put(const char *s) {while (*s) {if (outLen == sizeof(out)) flush(); out[outLen++] = *s++;}}
+void hex(uint64_t v) {char b[19]; int i = 18; b[i] = 0; do {b[--i] = "0123456789abcdef"[v & 15]; v >>= 4;} while (v); b[--i] = 'x'; b[--i] = '0'; put(b + i);}
+void dec(int64_t v) {char b[24]; int i = 23; b[i] = 0; bool neg = v < 0; uint64_t u = neg ? -v : v; do {b[--i] = '0' + u % 10; u /= 10;} while (u); if (neg) b[--i] = '-'; put(b + i);}
+void line() {put("\n"); flush();}
+
+uint64_t nowNs() {int64_t ts[2]; sys(SysClock, 1, (long)ts); return ts[0] * 1000000000ull + ts[1];}
+
+constexpr unsigned long ioc(unsigned dir, unsigned nr, unsigned size) {return ((unsigned long)dir << 30) | ((unsigned long)size << 16) | (0x64u << 8) | (0x40u + nr);}
+struct Param {uint32_t pipe, param; uint64_t value; uint32_t len, pad;};
+struct GemNew {uint64_t size; uint32_t flags, handle;};
+struct GemInfo {uint32_t handle, info; uint64_t value; uint32_t len, pad;};
+struct SubmitCmd {uint32_t type, submit_idx, submit_offset, size, pad, nr_relocs; uint64_t relocs;};
+struct SubmitBo {uint32_t flags, handle; uint64_t presumed;};
+struct Submit {uint32_t flags, fence, nr_bos, nr_cmds; uint64_t bos, cmds; int32_t fence_fd; uint32_t queueid; uint64_t in_syncobjs, out_syncobjs;
+               uint32_t nr_in, nr_out, stride, pad;};
+struct WaitFence {uint32_t fence, flags; int64_t sec, nsec; uint32_t queueid, pad;};
+struct GemClose {uint32_t handle, pad;};
+const unsigned long IocGetParam = ioc(3, 0, sizeof(Param)), IocGemNew = ioc(3, 2, sizeof(GemNew)), IocGemInfo = ioc(3, 3, sizeof(GemInfo)),
+                    IocSubmit = ioc(3, 6, sizeof(Submit)), IocWait = ioc(1, 7, sizeof(WaitFence));
+const unsigned long IocGemClose = (1ul << 30) | (sizeof(GemClose) << 16) | (0x64u << 8) | 0x09;   // DRM_IOCTL_GEM_CLOSE
+enum : uint32_t {PipeGpu = 0x10, ParamChipId = 3, ParamFaults = 9, ParamVaStart = 0xe, BoWc = 0x20000, InfoOffset = 0, InfoSetIova = 4,
+                 CmdBuf = 1, BoRead = 1, BoWrite = 2};
+constexpr uint64_t kShift = 0x100000000ull;
+constexpr unsigned kCount = sizeof(turnipreplay::kBuffers) / sizeof(turnipreplay::kBuffers[0]);
+constexpr unsigned kCuts = sizeof(turnipreplay::kCuts) / sizeof(turnipreplay::kCuts[0]);
+
+int openGpu() {return (int)sys(SysOpenat, -100, (long)"/dev/dri/renderD128", 2 /* O_RDWR */);}
+uint64_t param(int fd, uint32_t which) {Param p{PipeGpu, which, 0, 0, 0}; return sys(SysIoctl, fd, IocGetParam, (long)&p) ? ~0ull : p.value;}
+
+bool recorded(uint32_t lo) {
+    for (const auto &b : turnipreplay::kBuffers) if (lo >= b.iova && lo < b.iova + b.bytes) return true;
+    return false;
+}
+// Copies a recorded buffer and shifts each 64-bit address pair that points into a recorded buffer. Returns the number of shifted pairs.
+unsigned load(volatile uint32_t *to, const turnipreplay::Buffer &b) {
+    unsigned shifted = 0;
+    for (uint64_t i = 0; i < b.bytes / 4; ++i) to[i] = i < b.words ? b.data[i] : 0;
+    for (uint32_t i = 0; i + 1 < b.words; ++i) {
+        if (!recorded(b.data[i])) continue;
+        if (b.data[i + 1] == 0) {to[i + 1] = uint32_t(kShift >> 32); ++shifted; ++i;}
+        // Draw-state register lists hold (register, value) pairs: a 64-bit register is "R lo R+1 hi" (SP_PS_BASE in this recording).
+        else if (i && i + 2 < b.words && b.data[i + 1] == b.data[i - 1] + 1 && b.data[i + 2] == 0) {to[i + 2] = uint32_t(kShift >> 32); ++shifted; i += 2;}
+    }
+    return shifted;
+}
+
+struct Run {int status; uint64_t ms; uint64_t faults; uint32_t target[4]; unsigned targetNonzero;};
+// One run: allocate, place, fill, submit the first `dwords` of the IB, wait up to 3 s (Linux hangcheck recovers a stuck CP itself), free.
+// shared >= 0 reuses that DRM file (one context and page table, so the next run maps new pages at the addresses this run unmapped, as
+// our Darwin driver does); otherwise a new file gives a new context.
+Run runOnce(uint32_t dwords, bool report, int shared = -1) {
+    Run r{};
+    const int fd = shared >= 0 ? shared : openGpu();
+    if (fd < 0) {r.status = -1000 + fd; return r;}
+    uint32_t handles[kCount] = {};
+    volatile uint32_t *maps[kCount] = {};
+    SubmitBo bos[kCount] = {};
+    unsigned ib = 0;
+    for (unsigned i = 0; i < kCount; ++i) {
+        const auto &b = turnipreplay::kBuffers[i];
+        GemNew n{b.bytes, BoWc, 0};
+        if (sys(SysIoctl, fd, IocGemNew, (long)&n)) {r.status = -2000 - i; goto done;}
+        handles[i] = n.handle;
+        GemInfo set{n.handle, InfoSetIova, b.iova + kShift, 0, 0};
+        const long s = sys(SysIoctl, fd, IocGemInfo, (long)&set);
+        if (s) {r.status = -3000 - i; if (report) {put("  set_iova "); dec(s); line();} goto done;}
+        GemInfo off{n.handle, InfoOffset, 0, 0, 0};
+        if (sys(SysIoctl, fd, IocGemInfo, (long)&off)) {r.status = -4000 - i; goto done;}
+        const long m = sys(SysMmap, 0, b.bytes, 3, 1 /* MAP_SHARED */, fd, off.value);
+        if (m < 0 && m > -4096) {r.status = -5000 - i; goto done;}
+        maps[i] = (volatile uint32_t *)m;
+        const unsigned shifted = load(maps[i], b);
+        if (report) {put("  buf "); dec(i); put(" "); hex(b.iova + kShift); put(" +"); hex(b.bytes); put(" shifted "); dec(shifted); line();}
+        bos[i] = {BoRead | BoWrite, n.handle, b.iova + kShift};
+        if (b.iova == turnipreplay::kIbIova) ib = i;
+    }
+    {
+        const uint64_t faults0 = param(fd, ParamFaults);
+        SubmitCmd cmd{CmdBuf, ib, 0, dwords * 4, 0, 0, 0};
+        Submit s{PipeGpu, 0, kCount, 1, (uint64_t)bos, (uint64_t)&cmd, -1, 0, 0, 0, 0, 0, 0, 0};
+        const uint64_t t0 = nowNs();
+        const long rs = sys(SysIoctl, fd, IocSubmit, (long)&s);
+        if (rs) {r.status = -6000 + (int)rs; goto done;}
+        const uint64_t deadline = t0 + 3000000000ull;
+        WaitFence w{s.fence, 0, int64_t(deadline / 1000000000ull), int64_t(deadline % 1000000000ull), 0, 0};
+        r.status = (int)sys(SysIoctl, fd, IocWait, (long)&w);
+        r.ms = (nowNs() - t0) / 1000000;
+        r.faults = param(fd, ParamFaults) - faults0;
+        for (unsigned i = 0; i < kCount; ++i)
+            if (turnipreplay::kBuffers[i].words == 0 && maps[i]) {
+                for (unsigned k = 0; k < 4; ++k) r.target[k] = maps[i][k];
+                for (uint64_t k = 0; k < turnipreplay::kBuffers[i].bytes / 4; ++k) r.targetNonzero += maps[i][k] != 0;
+            }
+    }
+done:
+    for (unsigned i = 0; i < kCount; ++i) {
+        if (maps[i]) sys(SysMunmap, (long)maps[i], turnipreplay::kBuffers[i].bytes);
+        if (handles[i]) {GemClose c{handles[i], 0}; sys(SysIoctl, fd, IocGemClose, (long)&c);}
+    }
+    if (shared < 0) sys(SysClose, fd);
+    return r;
+}
+void show(const char *what, uint32_t dwords, const Run &r) {
+    put(what); put(" dwords "); dec(dwords); put(" status "); dec(r.status); put(" ms "); dec(r.ms); put(" faults "); dec(r.faults);
+    put(" target "); for (auto w : r.target) {hex(w); put(" ");} put("nz "); dec(r.targetNonzero); line();
+}
+}  // namespace
+
+extern "C" [[noreturn]] void start() {
+    put("msm-ref: Turnip replay under Linux msm, shift "); hex(kShift); line();
+    const int fd = openGpu();
+    if (fd < 0) {put("msm-ref: open renderD128 failed "); dec(fd); line(); sys(SysExit, 1);}
+    put("chip "); hex(param(fd, ParamChipId)); put(" va_start "); hex(param(fd, ParamVaStart)); put(" faults "); dec(param(fd, ParamFaults)); line();
+    sys(SysClose, fd);
+    const uint32_t whole = turnipreplay::kCuts[kCuts - 1];
+    Run r = runOnce(whole, true);
+    show("WHOLE", whole, r);
+    // A second whole run in a new context: does the first run change anything for the next one (int-063 vs int-065 on our driver)?
+    show("WHOLE2", whole, runOnce(whole, false));
+    if (r.status) for (unsigned c = 0; c < kCuts; ++c) {
+        Run p = runOnce(turnipreplay::kCuts[c], false);
+        put("op "); hex(turnipreplay::kCutOps[c]); put(" "); show("CUT", turnipreplay::kCuts[c], p);
+        if (p.status) break;
+    }
+    // Remap in one page table: five whole runs in one DRM file, each on new pages at the same GPU addresses.
+    const int same = openGpu();
+    for (unsigned k = 0; k < 5; ++k) {
+        Run s = runOnce(whole, false, same);
+        put("SAMEFD "); dec(k); put(" "); show("WHOLE", whole, s);
+        if (s.status) break;
+    }
+    sys(SysClose, same);
+    put("msm-ref: done"); line();
+    sys(SysExit, 0);
+    __builtin_unreachable();
+}

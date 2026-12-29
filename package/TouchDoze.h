@@ -1,1 +1,39 @@
-I2lmbmRlZiBTSEVOR19UT1VDSF9ET1pFX0gKI2RlZmluZSBTSEVOR19UT1VDSF9ET1pFX0gKCiNpbmNsdWRlIDxzdGRpbnQuaD4KI2lmbmRlZiBfX2NwbHVzcGx1cwojaW5jbHVkZSA8c3RkYm9vbC5oPgojZW5kaWYKCnN0cnVjdCB0b3VjaF9kb3plX3N0YXRlIHsKICAgIHVpbnQ2NF90IGxhc3RfY29udGFjdDsKICAgIHVpbnQ2NF90IGxhc3Rfd2FrZTsKICAgIGJvb2wgYXNrZWQ7Cn07CgpzdGF0aWMgaW5saW5lIHZvaWQgdG91Y2hfZG96ZV9jb250YWN0KHN0cnVjdCB0b3VjaF9kb3plX3N0YXRlICpzdGF0ZSwgdWludDY0X3Qgbm93KQp7CiAgICBzdGF0ZS0+bGFzdF9jb250YWN0ID0gbm93OwogICAgc3RhdGUtPmFza2VkID0gZmFsc2U7Cn0KCmVudW0gdG91Y2hfZG96ZV9hY3Rpb24ge1RvdWNoRG96ZU5vbmUsIFRvdWNoRG96ZUF0dGVtcHQsIFRvdWNoRG96ZVdha2V9OwoKc3RhdGljIGlubGluZSBlbnVtIHRvdWNoX2RvemVfYWN0aW9uIHRvdWNoX2RvemVfd2FrZShzdHJ1Y3QgdG91Y2hfZG96ZV9zdGF0ZSAqc3RhdGUsIHVpbnQ2NF90IG5vdywKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdWludDY0X3QgZG96ZV9hZnRlciwgYm9vbCBzY3JpcHRlZF9kb3duKQp7CiAgICBpZiAobm93IC0gc3RhdGUtPmxhc3Rfd2FrZSA+PSBkb3plX2FmdGVyKSB0b3VjaF9kb3plX2NvbnRhY3Qoc3RhdGUsIG5vdyk7CiAgICBzdGF0ZS0+bGFzdF93YWtlID0gbm93OwogICAgaWYgKHN0YXRlLT5hc2tlZCkgcmV0dXJuIFRvdWNoRG96ZVdha2U7CiAgICBpZiAoIXNjcmlwdGVkX2Rvd24gJiYgbm93IC0gc3RhdGUtPmxhc3RfY29udGFjdCA+PSBkb3plX2FmdGVyKSByZXR1cm4gVG91Y2hEb3plQXR0ZW1wdDsKICAgIHJldHVybiBUb3VjaERvemVOb25lOwp9CgpzdGF0aWMgaW5saW5lIHZvaWQgdG91Y2hfZG96ZV9yZXN1bHQoc3RydWN0IHRvdWNoX2RvemVfc3RhdGUgKnN0YXRlLCB1aW50NjRfdCBub3csIGJvb2wgc3VjY2VzcykKewogICAgaWYgKHN1Y2Nlc3MpIHN0YXRlLT5hc2tlZCA9IHRydWU7CiAgICBlbHNlIHN0YXRlLT5sYXN0X2NvbnRhY3QgPSBub3c7Cn0KCiNlbmRpZgo=
+#ifndef SHENG_TOUCH_DOZE_H
+#define SHENG_TOUCH_DOZE_H
+
+#include <stdint.h>
+#ifndef __cplusplus
+#include <stdbool.h>
+#endif
+
+struct touch_doze_state {
+    uint64_t last_contact;
+    uint64_t last_wake;
+    bool asked;
+};
+
+static inline void touch_doze_contact(struct touch_doze_state *state, uint64_t now)
+{
+    state->last_contact = now;
+    state->asked = false;
+}
+
+enum touch_doze_action {TouchDozeNone, TouchDozeAttempt, TouchDozeWake};
+
+static inline enum touch_doze_action touch_doze_wake(struct touch_doze_state *state, uint64_t now,
+                                                      uint64_t doze_after, bool scripted_down)
+{
+    if (now - state->last_wake >= doze_after) touch_doze_contact(state, now);
+    state->last_wake = now;
+    if (state->asked) return TouchDozeWake;
+    if (!scripted_down && now - state->last_contact >= doze_after) return TouchDozeAttempt;
+    return TouchDozeNone;
+}
+
+static inline void touch_doze_result(struct touch_doze_state *state, uint64_t now, bool success)
+{
+    if (success) state->asked = true;
+    else state->last_contact = now;
+}
+
+#endif

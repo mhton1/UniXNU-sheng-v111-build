@@ -1,1 +1,70 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gWGlhb21pIFBhZCA2UyBQcm8gKHNoZW5nIC8gU004NTUwKSBVU0ItQyBEaXNwbGF5UG9ydCBBbHQtTW9kZSBkcml2ZXIgaW50ZXJmYWNlLgovLyBQaGFzZSAxOiBBVVgvRFBDRC9FRElEOyBQaGFzZSAyOiBRTVAgRFAgUExMLCBMaW5rIFRyYWluaW5nICYgVFBHOwovLyBQaGFzZSAzOiBEUFUgOS4wIENUTF8xL0lOVEZfMCBzZWNvbmQgc2Nhbm91dCAmIFNoZW5nRXh0ZXJuYWxEaXNwbGF5IGhvb2tzLgojaWZuZGVmIFNIRU5HX0RQX0gKI2RlZmluZSBTSEVOR19EUF9ICgojaW5jbHVkZSA8c3RkZGVmLmg+CiNpbmNsdWRlIDxzdGRpbnQuaD4KI2lmbmRlZiBfX2NwbHVzcGx1cwojaW5jbHVkZSA8c3RkYm9vbC5oPgojZW5kaWYKCiNpbmNsdWRlICJTaGVuZ0RwQ29yZS5oIgoKI2lmZGVmIF9fY3BsdXNwbHVzCmV4dGVybiAiQyIgewojZW5kaWYKCnR5cGVkZWYgdm9pZCAoKlNoZW5nRHBIb3RwbHVnQ2IpKGJvb2wgY29ubmVjdGVkLCB2b2lkICpjdHgpOwp0eXBlZGVmIHZvaWQgKCpTaGVuZ0RwSG90cGx1Z1JlZkNiKSh2b2lkICpjdHgpOwoKdm9pZCBzaGVuZ19kcF9wcm9iZSh2b2lkKTsKdWludDMyX3Qgc2hlbmdfZHBfYWx0bW9kZV9zdGFydCh1aW50OF90ICpvdXQpOwp1aW50MzJfdCBzaGVuZ19kcF9hbHRtb2RlX3JlY2VpdmUoY29uc3QgdWludDhfdCAqZGF0YSwgdWludDMyX3QgbGVuZ3RoLCB1aW50OF90ICpvdXQpOwpib29sIHNoZW5nX2RwX2FsdG1vZGVfaXNfYWNrZWQodm9pZCk7CnZvaWQgc2hlbmdfZHBfYWx0bW9kZV9ub3RlX3NlbnQodWludDMyX3QgcmV0cmllcyk7CnZvaWQgc2hlbmdfZHBfYWx0bW9kZV9yZXNldF9saW5rKHZvaWQpOwpzaXplX3Qgc2hlbmdfZHBfZm9ybWF0X3JlcG9ydChjaGFyICpvdXQsIHNpemVfdCBjYXBhY2l0eSk7CmludCBzaGVuZ19kcF9jb250cm9sKGludCBzZXQsIGludCB2YWx1ZSk7CgovLyBQaGFzZSAyLzMgcXVlcnkgJiBjb250cm9sIGhvb2tzIGZvciBTaGVuZ0V4dGVybmFsRGlzcGxheToKYm9vbCBzaGVuZ19kcF9pc19yZWFkeSh2b2lkKTsKdW5zaWduZWQgc2hlbmdfZHBfZ2V0X2VkaWQodWludDhfdCAqb3V0LCB1bnNpZ25lZCBtYXhfYnl0ZXMpOwp1bnNpZ25lZCBzaGVuZ19kcF9nZXRfbW9kZXMoc3RydWN0IFNoZW5nRHBUaW1pbmcgKm91dCwgdW5zaWduZWQgbWF4X21vZGVzKTsKYm9vbCBzaGVuZ19kcF9nZXRfYWN0aXZlX21vZGUoc3RydWN0IFNoZW5nRHBUaW1pbmcgKm91dCk7Ci8vIFRoZSBtb2RlIHRoaXMgc2FtZSBkaXNwbGF5IHNob3dlZCBiZWZvcmUgaXRzIGxpbmsgd2FzIGxvc3QsIG9uIGEgY2FibGUgdGhhdCBzdGF5ZWQgYXR0YWNoZWQuCmJvb2wgc2hlbmdfZHBfZ2V0X3Jlc3VtZV9tb2RlKHN0cnVjdCBTaGVuZ0RwVGltaW5nICpvdXQpOwpib29sIHNoZW5nX2RwX3NldF9tb2RlKGNvbnN0IHN0cnVjdCBTaGVuZ0RwVGltaW5nICptb2RlLCBib29sIGVuYWJsZV90cGcpOwp2b2lkIHNoZW5nX2RwX2dldF9pZGVudGl0eShjaGFyIG1mZ19vdXRbNF0sIHVpbnQxNl90ICpwcm9kX291dCwgdWludDhfdCAqd19jbV9vdXQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgIHVpbnQ4X3QgKmhfY21fb3V0LCBjaGFyIG5hbWVfb3V0WzE2XSk7CmJvb2wgc2hlbmdfZHBfaG90cGx1Z19vd25lcih2b2lkICpjdHgpOwp1aW50NjRfdCBzaGVuZ19kcF9ob3RwbHVnX3Rva2VuKHZvaWQgKmN0eCwgYm9vbCBjb25uZWN0ZWQpOwpib29sIHNoZW5nX2RwX2hvdHBsdWdfY3VycmVudCh2b2lkICpjdHgsIGJvb2wgY29ubmVjdGVkLCB1aW50NjRfdCB0b2tlbik7CnZvaWQgc2hlbmdfZHBfc2V0X2hvdHBsdWdfY2IoU2hlbmdEcEhvdHBsdWdDYiBjYiwgdm9pZCAqY3R4KTsKdm9pZCBzaGVuZ19kcF9zZXRfaG90cGx1Z19jYl9leChTaGVuZ0RwSG90cGx1Z0NiIGNiLCB2b2lkICpjdHgsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBTaGVuZ0RwSG90cGx1Z1JlZkNiIHJldGFpbl9jYiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFNoZW5nRHBIb3RwbHVnUmVmQ2IgcmVsZWFzZV9jYik7CnZvaWQgc2hlbmdfZHBfY2xlYXJfaG90cGx1Z19jYih2b2lkICpjdHgpOwp1aW50MzJfdCBzaGVuZ19kcF9tYXhfcGNsa19raHoodm9pZCk7CgovLyBQaGFzZSAzIERQVSA5LjAgSU5URl8wIHNlY29uZCBzY2Fub3V0IHBpcGVsaW5lIGhvb2tzIChDVExfMSArIERNQTQvNSArIExNNC81ICsgUFA0LzUgKyBNRVJHRV8zRF8yICsgSU5URl8wKToKYm9vbCBzaGVuZ19kcF9kcHVfc3RhcnQoY29uc3Qgc3RydWN0IFNoZW5nRHBUaW1pbmcgKm1vZGUsIHVpbnQzMl90IGlvdmEsIHVpbnQzMl90IHN0cmlkZSwgYm9vbCBzb2xpZF9ibGFjayk7CmJvb2wgc2hlbmdfZHBfZHB1X2ZsaXAodWludDMyX3QgaW92YSwgdWludDMyX3Qgc3RyaWRlLCB1aW50MzJfdCB3aWR0aCwgdWludDMyX3QgaGVpZ2h0LCBib29sIHNvbGlkX2JsYWNrKTsKYm9vbCBzaGVuZ19kcF9kcHVfZmxpcF91YndjKHVpbnQzMl90IGlvdmEsIHVpbnQzMl90IHN0cmlkZSwgdWludDMyX3Qgd2lkdGgsIHVpbnQzMl90IGhlaWdodCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGJvb2wgc29saWRfYmxhY2ssIGNvbnN0IHN0cnVjdCBTaGVuZ0RwVWJ3YyAqdWJ3Yyk7CmJvb2wgc2hlbmdfZHBfZHB1X3N0b3Aodm9pZCk7CnVpbnQzMl90IHNoZW5nX2RwX2RwdV9mcmFtZV9jb3VudCh2b2lkKTsKYm9vbCBzaGVuZ19kcF9kcHVfZmx1c2hfcGVuZGluZyh2b2lkKTsKYm9vbCBzaGVuZ19kcF9kcHVfaXNfYWN0aXZlKHZvaWQpOwpib29sIHNoZW5nX2RwX2lzX2FjdGl2ZSh2b2lkKTsKYm9vbCBzaGVuZ19kcF9zZXRfc2lua19wb3dlcihib29sIG9uKTsKdm9pZCBzaGVuZ19kcF9zbGVlcF9xdWllc2NlKHZvaWQpOwp2b2lkIHNoZW5nX2RwX3NsZWVwX3dha2Uodm9pZCk7CgojaWZkZWYgX19jcGx1c3BsdXMKfQojZW5kaWYKCiNlbmRpZiAvLyBTSEVOR19EUF9ICg==
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Xiaomi Pad 6S Pro (sheng / SM8550) USB-C DisplayPort Alt-Mode driver interface.
+// Phase 1: AUX/DPCD/EDID; Phase 2: QMP DP PLL, Link Training & TPG;
+// Phase 3: DPU 9.0 CTL_1/INTF_0 second scanout & ShengExternalDisplay hooks.
+#ifndef SHENG_DP_H
+#define SHENG_DP_H
+
+#include <stddef.h>
+#include <stdint.h>
+#ifndef __cplusplus
+#include <stdbool.h>
+#endif
+
+#include "ShengDpCore.h"
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+typedef void (*ShengDpHotplugCb)(bool connected, void *ctx);
+typedef void (*ShengDpHotplugRefCb)(void *ctx);
+
+void sheng_dp_probe(void);
+uint32_t sheng_dp_altmode_start(uint8_t *out);
+uint32_t sheng_dp_altmode_receive(const uint8_t *data, uint32_t length, uint8_t *out);
+bool sheng_dp_altmode_is_acked(void);
+void sheng_dp_altmode_note_sent(uint32_t retries);
+void sheng_dp_altmode_reset_link(void);
+size_t sheng_dp_format_report(char *out, size_t capacity);
+int sheng_dp_control(int set, int value);
+
+// Phase 2/3 query & control hooks for ShengExternalDisplay:
+bool sheng_dp_is_ready(void);
+unsigned sheng_dp_get_edid(uint8_t *out, unsigned max_bytes);
+unsigned sheng_dp_get_modes(struct ShengDpTiming *out, unsigned max_modes);
+bool sheng_dp_get_active_mode(struct ShengDpTiming *out);
+// The mode this same display showed before its link was lost, on a cable that stayed attached.
+bool sheng_dp_get_resume_mode(struct ShengDpTiming *out);
+bool sheng_dp_set_mode(const struct ShengDpTiming *mode, bool enable_tpg);
+void sheng_dp_get_identity(char mfg_out[4], uint16_t *prod_out, uint8_t *w_cm_out,
+                           uint8_t *h_cm_out, char name_out[16]);
+bool sheng_dp_hotplug_owner(void *ctx);
+uint64_t sheng_dp_hotplug_token(void *ctx, bool connected);
+bool sheng_dp_hotplug_current(void *ctx, bool connected, uint64_t token);
+void sheng_dp_set_hotplug_cb(ShengDpHotplugCb cb, void *ctx);
+void sheng_dp_set_hotplug_cb_ex(ShengDpHotplugCb cb, void *ctx,
+                               ShengDpHotplugRefCb retain_cb,
+                               ShengDpHotplugRefCb release_cb);
+void sheng_dp_clear_hotplug_cb(void *ctx);
+uint32_t sheng_dp_max_pclk_khz(void);
+
+// Phase 3 DPU 9.0 INTF_0 second scanout pipeline hooks (CTL_1 + DMA4/5 + LM4/5 + PP4/5 + MERGE_3D_2 + INTF_0):
+bool sheng_dp_dpu_start(const struct ShengDpTiming *mode, uint32_t iova, uint32_t stride, bool solid_black);
+bool sheng_dp_dpu_flip(uint32_t iova, uint32_t stride, uint32_t width, uint32_t height, bool solid_black);
+bool sheng_dp_dpu_flip_ubwc(uint32_t iova, uint32_t stride, uint32_t width, uint32_t height,
+                            bool solid_black, const struct ShengDpUbwc *ubwc);
+bool sheng_dp_dpu_stop(void);
+uint32_t sheng_dp_dpu_frame_count(void);
+bool sheng_dp_dpu_flush_pending(void);
+bool sheng_dp_dpu_is_active(void);
+bool sheng_dp_is_active(void);
+bool sheng_dp_set_sink_power(bool on);
+void sheng_dp_sleep_quiesce(void);
+void sheng_dp_sleep_wake(void);
+
+#ifdef __cplusplus
+}
+#endif
+
+#endif // SHENG_DP_H

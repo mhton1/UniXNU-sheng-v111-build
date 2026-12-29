@@ -1,1 +1,17 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVCAqLwojaW5jbHVkZSAiQm9vdExhdGVuY3lVbndpbmQuaCIKI2luY2x1ZGUgPGFzc2VydC5oPgpzdHJ1Y3QgbWVtb3J5IHt1bnNpZ25lZCBjYWxscztpbnQgZXJyb3I7dWludDY0X3QgbmV4dDt9OwpzdGF0aWMgaW50IHJlYWRfZnJhbWUodm9pZCAqY29udGV4dCx1aW50NjRfdCBhZGRyZXNzLHVpbnQ2NF90IHBhaXJbMl0pIHsKIHN0cnVjdCBtZW1vcnkgKm09Y29udGV4dDsrK20tPmNhbGxzO2lmKG0tPmVycm9yKXJldHVybiBtLT5lcnJvcjsKIHBhaXJbMF09bS0+bmV4dD9tLT5uZXh0OihhZGRyZXNzPT0weDEwMDA/MHgxMDIwOjApO3BhaXJbMV09YWRkcmVzcys4O3JldHVybiAwOwp9CmludCBtYWluKHZvaWQpIHsKIHVpbnQ2NF90IGZyYW1lc1s4XT17MH07c3RydWN0IG1lbW9yeSBtPXswLDAsMH07CiBzdHJ1Y3QgYmxfdW53aW5kX3Jlc3VsdCByPWJsX3Vud2luZCgweDEwMDAsMHgxMDAwLDEsMixmcmFtZXMsOCxyZWFkX2ZyYW1lLCZtKTsKIGFzc2VydChyLmNvdW50PT00ICYmICFyLmZsYWdzICYmIG0uY2FsbHM9PTIgJiYgZnJhbWVzWzJdPT0weDEwMDgpOwogbT0oc3RydWN0IG1lbW9yeSl7MCwzLDB9O3I9YmxfdW53aW5kKDB4MTAwMCwweDEwMDAsMSwyLGZyYW1lcyw4LHJlYWRfZnJhbWUsJm0pO2Fzc2VydChyLmZsYWdzPT0xICYmIHIuZXJyb3I9PTMgJiYgci5jb3VudD09Mik7CiBtPShzdHJ1Y3QgbWVtb3J5KXswLDAsMHgxMDAwfTtyPWJsX3Vud2luZCgweDEwMDAsMHgxMDAwLDEsMixmcmFtZXMsOCxyZWFkX2ZyYW1lLCZtKTthc3NlcnQoci5mbGFncz09MiAmJiBtLmNhbGxzPT0xKTsKIG09KHN0cnVjdCBtZW1vcnkpezAsMCwwfTtyPWJsX3Vud2luZCgweDEwMDAsMHgxMDAwLDEsMixmcmFtZXMsMyxyZWFkX2ZyYW1lLCZtKTthc3NlcnQoci5mbGFncz09NCAmJiBtLmNhbGxzPT0xKTsKIG09KHN0cnVjdCBtZW1vcnkpezAsMCwwfTtyPWJsX3Vud2luZCgweDEwMDgsMHgxMDAwLDEsMixmcmFtZXMsOCxyZWFkX2ZyYW1lLCZtKTthc3NlcnQoci5mbGFncz09MiAmJiAhbS5jYWxscyk7Cn0K
+/* SPDX-License-Identifier: MIT */
+#include "BootLatencyUnwind.h"
+#include <assert.h>
+struct memory {unsigned calls;int error;uint64_t next;};
+static int read_frame(void *context,uint64_t address,uint64_t pair[2]) {
+ struct memory *m=context;++m->calls;if(m->error)return m->error;
+ pair[0]=m->next?m->next:(address==0x1000?0x1020:0);pair[1]=address+8;return 0;
+}
+int main(void) {
+ uint64_t frames[8]={0};struct memory m={0,0,0};
+ struct bl_unwind_result r=bl_unwind(0x1000,0x1000,1,2,frames,8,read_frame,&m);
+ assert(r.count==4 && !r.flags && m.calls==2 && frames[2]==0x1008);
+ m=(struct memory){0,3,0};r=bl_unwind(0x1000,0x1000,1,2,frames,8,read_frame,&m);assert(r.flags==1 && r.error==3 && r.count==2);
+ m=(struct memory){0,0,0x1000};r=bl_unwind(0x1000,0x1000,1,2,frames,8,read_frame,&m);assert(r.flags==2 && m.calls==1);
+ m=(struct memory){0,0,0};r=bl_unwind(0x1000,0x1000,1,2,frames,3,read_frame,&m);assert(r.flags==4 && m.calls==1);
+ m=(struct memory){0,0,0};r=bl_unwind(0x1008,0x1000,1,2,frames,8,read_frame,&m);assert(r.flags==2 && !m.calls);
+}

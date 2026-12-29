@@ -1,1 +1,259 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJFeGVjdXRlIHRoZSByZWFsIHBhbmljIHJlbmRlcmVyIGluIGJvdW5kZWQgUUVNVSwgd2l0aCBmaXh0dXJlIG1lbW9yeSBvbmx5LgoKVXNlcyB0aGUgY2FuZGlkYXRlJ3MgYWN0dWFsIGhpZ2ggdmlydHVhbCBzeW1ib2wgYWRkcmVzc2VzIGFuZCB0aGUgc2FtZSBjb21waWxlZApyZW5kZXJlciBieXRlcy4gVGhpcyBpcyBub3QgYW4gWE5VIGJvb3Qgb3IgYSBoYXJkd2FyZS1tZW1vcnkgb2JzZXJ2YXRpb24uCiIiIgppbXBvcnQgYXJncGFyc2UKaW1wb3J0IGhhc2hsaWIKaW1wb3J0IGltcG9ydGxpYi51dGlsCmltcG9ydCBqc29uCmltcG9ydCBvcwpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKaW1wb3J0IHNvY2tldAppbXBvcnQgc3RydWN0CmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCB0aW1lCmltcG9ydCB0b21sbGliCgpST09UID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0KX2JvYXJkX3RvbWwgPSBST09UIC8gJ2JvYXJkLnRvbWwnCmlmIG9zLmVudmlyb24uZ2V0KCdVTklYTlVfUk9PVCcpOgogICAgQ09SRSA9IFBhdGgob3MuZW52aXJvblsnVU5JWE5VX1JPT1QnXSkucmVzb2x2ZSgpCmVsaWYgKFJPT1QgLyAnc2NyaXB0cy9wYXRjaC14bnUtZW50cnktcHJvYmUucHknKS5pc19maWxlKCk6CiAgICBDT1JFID0gUk9PVAplbGlmIF9ib2FyZF90b21sLmlzX2ZpbGUoKToKICAgIENPUkUgPSAoUk9PVCAvIHRvbWxsaWIubG9hZHMoX2JvYXJkX3RvbWwucmVhZF90ZXh0KCkpWydwYWNrYWdlJ11bJ3VuaXhudSddKS5yZXNvbHZlKCkKZWxzZToKICAgIENPUkUgPSBST09UCnAgPSBhcmdwYXJzZS5Bcmd1bWVudFBhcnNlcihkZXNjcmlwdGlvbj1fX2RvY19fKQpwLmFkZF9hcmd1bWVudCgnLS1jYW5kaWRhdGUnLCB0eXBlPVBhdGgsIGRlZmF1bHQ9Uk9PVCAvICdidWlsZC94bnUtcHJlbGluay9uYXRpdmUtb3duZXItdWZzLXJvb3RhdXRoMy1jYW5kaWRhdGUubWFjaG8nKQpwLmFkZF9hcmd1bWVudCgnLS1tZXNzYWdlLWZpbGUnLCB0eXBlPVBhdGgsIGhlbHA9J0JvdW5kZWQgQVNDSUkgZGlhZ25vc3RpYyBmaXh0dXJlOyBubyBwcmludGYgY29udmVyc2lvbnMnKQpwLmFkZF9hcmd1bWVudCgnLS1vdXRwdXQnLCB0eXBlPVBhdGgsIGRlZmF1bHQ9Uk9PVCAvICdidWlsZC9wYW5pYy1zY3JlZW4tcWVtdScpCnAuYWRkX2FyZ3VtZW50KCctLWV4ZWMtcG9saWN5LWZvcm1hdCcsIGFjdGlvbj0nc3RvcmVfdHJ1ZScsIGhlbHA9J0hlYXAgc3RyaW5ncywgcHJlY2lzaW9uLCB1bm1hcHBlZCBwYWdlIGFuZCB1bnNhZmUtcG9pbnRlciByZWZ1c2FsJykKcC5hZGRfYXJndW1lbnQoJy0tc3RhbGUtbWFya2VyJywgYWN0aW9uPSdzdG9yZV90cnVlJywgaGVscD0nU3RhcnQgd2l0aCBhIHByZXZpb3VzIGJvb3QgcGFuaWMgbWFya2VyIGluIHRoZSBmcmFtZWJ1ZmZlcicpCmFyZ3MgPSBwLnBhcnNlX2FyZ3MoKQptZXNzYWdlID0gYXJncy5tZXNzYWdlX2ZpbGUucmVhZF90ZXh0KCkucnN0cmlwKCdcbicpIGlmIGFyZ3MubWVzc2FnZV9maWxlIGVsc2UgJ1BBTklDIFNDUkVFTiBPRkZMSU5FJwpoZWFwID0gMHhmZmZmZmZmNGQwMDEwMDAwCmlmIGFyZ3MuZXhlY19wb2xpY3lfZm9ybWF0OgogICAgbWVzc2FnZSA9ICgndW5leHBlY3RlZCBTSUdLSUxMIG9mIGxhdW5jaGQgIHdpdGggcmVhc29uIC0tIG5hbWVzcGFjZSA5IGNvZGUgMHg4IGRlc2NyaXB0aW9uIG5vbmVcbicKICAgICAgICAgICAgICAgJ3ByZWNpc2lvbj1oZWwgemVybz0gbmVnYXRpdmU9bGF1bmNoZFxuJwogICAgICAgICAgICAgICAnZ3VhcmQ9VEFJTDxmZmZmZmZmNGQwMDExMDAwPiB1bnNhZmU9PDQwMDAwMDAwPiBhYnNlbnQ9PGZmZmZmZmY2MDAwMDAwMDA+IGRldmljZT08ZmZmZmZmZjVjMDAwMDAwMD4nKQppZiBsZW4obWVzc2FnZSkgPj0gMjUwMCBvciAnJScgaW4gbWVzc2FnZSBvciBhbnkoYyAhPSAnXG4nIGFuZCBub3QgMzIgPD0gb3JkKGMpIDw9IDEyNiBmb3IgYyBpbiBtZXNzYWdlKToKICAgIHAuZXJyb3IoJ0RpYWdub3N0aWMgZml4dHVyZSBtdXN0IGJlIHByaW50YWJsZSBBU0NJSSwgdW5kZXIgMjUwMCBieXRlcywgd2l0aG91dCBwcmludGYgY29udmVyc2lvbnMnKQpPVVQgPSBhcmdzLm91dHB1dC5yZXNvbHZlKCkKT1VULm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKc3BlYyA9IGltcG9ydGxpYi51dGlsLnNwZWNfZnJvbV9maWxlX2xvY2F0aW9uKCdwcm9iZScsIENPUkUgLyAnc2NyaXB0cy9wYXRjaC14bnUtZW50cnktcHJvYmUucHknKQpwcm9iZSA9IGltcG9ydGxpYi51dGlsLm1vZHVsZV9mcm9tX3NwZWMoc3BlYykKc3BlYy5sb2FkZXIuZXhlY19tb2R1bGUocHJvYmUpCmNhbmRpZGF0ZSA9IGFyZ3MuY2FuZGlkYXRlCmRhdGEgPSBjYW5kaWRhdGUucmVhZF9ieXRlcygpCnByb2JlLmxvYWRfc2VnbWVudHMoZGF0YSkKbmFtZXMgPSBwcm9iZS5yZWJhc2UoY2FuZGlkYXRlLCBkYXRhKQpjb2RlLCBsb2FkLCBlbnRyeSA9IHByb2JlLmFzc2VtYmxlX2MoQ09SRSAvICdzY3JpcHRzL3hudS1wYW5pYy1zY3JlZW4uYycsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcHJvYmUuQ0FWRVNbMl0gKyBwcm9iZS5DQVZFX1NJWkUsIE9VVCwgbmFtZXMpCmFzc2VydCBsb2FkICsgbGVuKGNvZGUpIDw9IHByb2JlLlBBTklDX0NBVkVfRU5ECgoKZGVmIHBoeXNpY2FsKHZhKToKICAgICMgRml4dHVyZS1vbmx5IDEgR2lCIGJsb2NrIGFsaWFzIGZvciB0aGUgY2FuZGlkYXRlJ3MgaGlnaCB2aXJ0dWFsIGFkZHJlc3Nlcy4KICAgIGFzc2VydCB2YSA+PiAzMCA9PSAweGZmZmZmZmYwMDAwMDAwMDAgPj4gMzAKICAgIHJldHVybiAweDQwMDAwMDAwICsgKHZhICYgMHgzZmZmZmZmZikKCgp3aWR0aCwgaGVpZ2h0ID0gKDMwNDgsIDIwMzIpIGlmIChhcmdzLm1lc3NhZ2VfZmlsZSBvciBhcmdzLmV4ZWNfcG9saWN5X2Zvcm1hdCkgZWxzZSAoODAwLCA5MDApCnJvd2J5dGVzID0gd2lkdGggKiA0CmFzc2VydCBtYXgobWFwKGxlbiwgbWVzc2FnZS5zcGxpdCgnXG4nKSkpICogMTggPD0gd2lkdGgKYXNzZXJ0IGhlaWdodCAvLyA4ICsgOCArIChsZW4obWVzc2FnZS5zcGxpdCgnXG4nKSkgKyAxMCkgKiA0MiA8IGhlaWdodApmcmFtZSA9IDB4NDIwMDAwMDAKdmluZm8gPSBzdHJ1Y3QucGFjaygnPElJSUlRJywgaGVpZ2h0LCB3aWR0aCwgMzIsIHJvd2J5dGVzLCAweGZmZmZmZmYwMDIwMDAwMDApCihPVVQgLyAndmluZm8uYmluJykud3JpdGVfYnl0ZXModmluZm8pCiMgTWF0Y2ggdGhlIGFjdHVhbCBVRlMgcGFuaWMoIiVzIiwgZGlhZ25vc3RpYykgY2FsbCwgaW5jbHVkaW5nIERhcndpbidzCiMgc3RhY2stcGFzc2VkIHZhcmlhZGljIGFyZ3VtZW50IGFuZCB0aGUgcmVuZGVyZXIncyByZWFkYWJsZS1zdHJpbmcgY2hlY2suCihPVVQgLyAnZm9ybWF0LmJpbicpLndyaXRlX2J5dGVzKGInJXNcMCcpCihPVVQgLyAnbWVzc2FnZS5iaW4nKS53cml0ZV9ieXRlcyhtZXNzYWdlLmVuY29kZSgnYXNjaWknKSArIGInXDAnKQppZiBhcmdzLmV4ZWNfcG9saWN5X2Zvcm1hdDoKICAgIChPVVQgLyAnZm9ybWF0LmJpbicpLndyaXRlX2J5dGVzKGIndW5leHBlY3RlZCBTSUdLSUxMIG9mICVzICVzIHdpdGggcmVhc29uIC0tIG5hbWVzcGFjZSAlZCBjb2RlIDB4JWxseCBkZXNjcmlwdGlvbiAlLjgwMHNcbnByZWNpc2lvbj0lLipzIHplcm89JS4wcyBuZWdhdGl2ZT0lLipzXG5ndWFyZD0lcyB1bnNhZmU9JXMgYWJzZW50PSVzIGRldmljZT0lc1wwJykKICAgIHBhZ2U9Ynl0ZWFycmF5KDQwOTYpCiAgICBwYWdlWzo4XT1iJ2xhdW5jaGRcMCc7cGFnZVszMjozN109Yidub25lXDAnO3BhZ2VbNjQ6NzBdPWInaGVsbG9cMCc7cGFnZVstNDpdPWInVEFJTCcKICAgIChPVVQgLyAnbWVzc2FnZS5iaW4nKS53cml0ZV9ieXRlcyhwYWdlKQpoZWFwX3NldHVwID0gJycKYXJndW1lbnRfc2V0dXAgPSAnICBsZHIgeDIsID0weGZmZmZmZmYwMDQwMTAwMDBcbiAgc3RyIHgyLCBbc3BdJwppZiBhcmdzLmV4ZWNfcG9saWN5X2Zvcm1hdDoKICAgICMgTmF0aXZlIDRLIGxlYWYgZm9yIGFuIG91dC1vZi1pbWFnZSBoZWFwIHN0cmluZywgZm9sbG93ZWQgYnkgYW4gdW5tYXBwZWQKICAgICMgZ3VhcmQuIEFsbCBhZGRyZXNzZXMgaGVyZSBiZWxvbmcgb25seSB0byB0aGlzIFFFTVUgZml4dHVyZS4KICAgIGhlYXBfc2V0dXAgPSBmJycnICBsZHIgeDAsID17MHg0MDIwMTAwMCsoKDB4ZmZmZmZmZjVjMDAwMDAwMD4+MzApJjI1NSkqODojeH0KICBsZHIgeDEsID0weDQwMDAwNzA1CiAgc3RyIHgxLCBbeDBdCiAgbGRyIHgwLCA9ezB4NDAyMDEwMDArKChoZWFwPj4zMCkmMjU1KSo4OiN4fQogIGxkciB4MSwgPTB4NDAyMDIwMDMKICBzdHIgeDEsIFt4MF0KICBsZHIgeDAsID17MHg0MDIwMjAwMCsoKGhlYXA+PjIxKSY1MTEpKjg6I3h9CiAgbGRyIHgxLCA9MHg0MDIwMzAwMwogIHN0ciB4MSwgW3gwXQogIGxkciB4MCwgPXsweDQwMjAzMDAwKygoaGVhcD4+MTIpJjUxMSkqODojeH0KICBsZHIgeDEsID0weDQ0MDEwNDAzCiAgc3RyIHgxLCBbeDBdCicnJwogICAgdmFsdWVzID0gW2hlYXAsaGVhcCs3LDksOCxoZWFwKzMyLDMsaGVhcCs2NCwwLDB4ZmZmZmZmZmYsaGVhcCxoZWFwKzQwOTIsMHg0MDAwMDAwMCwweGZmZmZmZmY2MDAwMDAwMDAsMHhmZmZmZmZmNWMwMDAwMDAwXQogICAgYXJndW1lbnRfc2V0dXA9J1xuJy5qb2luKGYnICBsZHIgeDIsID17djojeH1cbiAgc3RyIHgyLCBbc3AsICN7aSo4fV0nIGZvciBpLHYgaW4gZW51bWVyYXRlKHZhbHVlcykpCiMgUG9pc29uIHRoZSBoaWdoIGhhbGYgYWRqYWNlbnQgdG8gdGhlIHUzMiBjb3VudGVycyB0byBjaGVjayB0aGUgcmVhZCB3aWR0aHMuCihPVVQgLyAnbWF4LW1lbS5iaW4nKS53cml0ZV9ieXRlcyhzdHJ1Y3QucGFjaygnPFEnLCAweDQwMDAwMDAwKSkKKE9VVCAvICd0b3RhbC5iaW4nKS53cml0ZV9ieXRlcyhzdHJ1Y3QucGFjaygnPElJJywgMHgxMjM0NSwgMHhkZWFkYmVlZikpCihPVVQgLyAnZnJlZS5iaW4nKS53cml0ZV9ieXRlcyhzdHJ1Y3QucGFjaygnPElJJywgMHhhYmNkLCAweGRlYWRiZWVmKSkKYXNtID0gZicnJy50ZXh0Ci5nbG9iYWwgX3N0YXJ0Cl9zdGFydDoKICBtc3IgZGFpZnNldCwgIzE1CiAgbGRyIHgwLCA9MHg0MDIwMDAwMAogIG1vdiB4MSwgIzEwMjQKMToKICBzdHAgeHpyLCB4enIsIFt4MF0sICMxNgogIHN1YnMgeDEsIHgxLCAjMQogIGIubmUgMWIKICBsZHIgeDAsID0weDQwMjAwMDA4CiAgbGRyIHgxLCA9MHg0MDAwMDcwMQogIHN0ciB4MSwgW3gwXQogIGxkciB4MCwgPTB4NDAyMDE2MDAKICBzdHIgeDEsIFt4MF0Ke2hlYXBfc2V0dXB9ICBsZHIgeDAsID0weDQwMjAwMDAwCiAgbXNyIHR0YnIwX2VsMSwgeDAKICBsZHIgeDAsID0weDQwMjAxMDAwCiAgbXNyIHR0YnIxX2VsMSwgeDAKICBtb3YgeDAsICMweDQ0CiAgbXNyIG1haXJfZWwxLCB4MAogIGxkciB4MCwgPTB4MjJhNTFhMjUxYQogIG1zciB0Y3JfZWwxLCB4MAogIGRzYiBzeQogIGlzYgogIHRsYmkgdm1hbGxlMQogIGRzYiBzeQogIGlzYgogIGxkciB4MCwgPTB4MzQ1NDU5M2QKICBtc3Igc2N0bHJfZWwxLCB4MAogIGlzYgogIGxkciB4MCwgPTB4NDExMDAwMDAKICBtb3Ygc3AsIHgwCiAgc3RwIHh6ciwgeHpyLCBbc3BdCiAgc3RwIHh6ciwgeHpyLCBbc3AsICMxNl0KICBzdHAgeHpyLCB4enIsIFtzcCwgIzMyXQp7YXJndW1lbnRfc2V0dXB9CiAgbGRyIHgwLCA9MHhmZmZmZmZmMDA0MDAwMDAwCiAgbGRyIHgxLCA9e2VudHJ5OiN4fQogIGJyIHgxCicnJwooT1VUIC8gJ2VudHJ5LlMnKS53cml0ZV90ZXh0KGFzbSkKc3VicHJvY2Vzcy5ydW4oWydjbGFuZycsICctLXRhcmdldD1hYXJjaDY0LW5vbmUtZWxmJywgJy1jJywgT1VUIC8gJ2VudHJ5LlMnLCAnLW8nLCBPVVQgLyAnZW50cnkubyddLCBjaGVjaz1UcnVlKQpzdWJwcm9jZXNzLnJ1bihbJ2xkLmxsZCcsICctVHRleHQ9MHg0MDA4MDAwMCcsICctZScsICdfc3RhcnQnLCBPVVQgLyAnZW50cnkubycsICctbycsIE9VVCAvICdlbnRyeS5lbGYnXSwgY2hlY2s9VHJ1ZSkKc3VicHJvY2Vzcy5ydW4oWydsbHZtLW9iamNvcHknLCAnLU8nLCAnYmluYXJ5JywgT1VUIC8gJ2VudHJ5LmVsZicsIE9VVCAvICdlbnRyeS5iaW4nXSwgY2hlY2s9VHJ1ZSkKY29tbWFuZCA9IFsncWVtdS1zeXN0ZW0tYWFyY2g2NCcsICctTScsICd2aXJ0LHZpcnR1YWxpemF0aW9uPW9mZixzZWN1cmU9b2ZmJywKICAgICAgICAgICAnLWFjY2VsJywgJ3RjZycsICctY3B1JywgJ2NvcnRleC1hNzEwJywgJy1tJywgJzUxMk0nLCAnLXNtcCcsICcxJywKICAgICAgICAgICAnLWRpc3BsYXknLCAnbm9uZScsICctc2VyaWFsJywgJ25vbmUnLCAnLW1vbml0b3InLCAnbm9uZScsICctbmljJywgJ25vbmUnLAogICAgICAgICAgICctbm8tcmVib290JywgJy1rZXJuZWwnLCBzdHIoT1VUIC8gJ2VudHJ5LmJpbicpXQpmb3IgZmlsZSwgYWRkcmVzcyBpbiAoCiAgICAoJ3BhbmljLmJpbicsIHBoeXNpY2FsKGxvYWQpKSwgKCd2aW5mby5iaW4nLCBwaHlzaWNhbChwcm9iZS5WSU5GT19WQSkpLAogICAgKCdmb3JtYXQuYmluJywgMHg0NDAwMDAwMCksICgnbWVzc2FnZS5iaW4nLCAweDQ0MDEwMDAwKSwgKCdtYXgtbWVtLmJpbicsIHBoeXNpY2FsKG5hbWVzWydfbWF4X21lbSddKSksCiAgICAoJ3RvdGFsLmJpbicsIHBoeXNpY2FsKG5hbWVzWydfdm1fcGFnZV9wYWdlcyddKSksCiAgICAoJ2ZyZWUuYmluJywgcGh5c2ljYWwobmFtZXNbJ192bV9wYWdlX2ZyZWVfY291bnQnXSkpLAopOgogICAgY29tbWFuZCArPSBbJy1kZXZpY2UnLCBmJ2xvYWRlcixmaWxlPXtPVVQgLyBmaWxlfSxhZGRyPXthZGRyZXNzOiN4fSxmb3JjZS1yYXc9b24nXQppZiBhcmdzLnN0YWxlX21hcmtlcjoKICAgIGFzc2VydCAnX2Jvb3RfcHJvZ3Jlc3NfcGFuaWNfdGV4dCcgaW4gbmFtZXMKICAgIChPVVQgLyAnc3RhbGUtbWFya2VyLmJpbicpLndyaXRlX2J5dGVzKHN0cnVjdC5wYWNrKCc8SUknLCAweGMwZmZlZTExLCAweDVjZWVkYTdhKSkKICAgIGNvbW1hbmQgKz0gWyctZGV2aWNlJywgZidsb2FkZXIsZmlsZT17T1VUIC8gInN0YWxlLW1hcmtlci5iaW4ifSxhZGRyPXtmcmFtZSsoaGVpZ2h0LTEpKnJvd2J5dGVzOiN4fSxmb3JjZS1yYXc9b24nXQpzb2NrcGF0aCA9IE9VVCAvICdxbXAuc29jaycKc29ja3BhdGgudW5saW5rKG1pc3Npbmdfb2s9VHJ1ZSkKY29tbWFuZCArPSBbJy1xbXAnLCBmJ3VuaXg6e3NvY2twYXRofSxzZXJ2ZXI9b24sd2FpdD1vZmYnXQoKd2l0aCAoT1VUIC8gJ3N0ZGVyci5sb2cnKS5vcGVuKCd3JykgYXMgZXJyb3JzOgogICAgcHJvY2VzcyA9IHN1YnByb2Nlc3MuUG9wZW4oY29tbWFuZCwgc3Rkb3V0PWVycm9ycywgc3RkZXJyPWVycm9ycykKICAgIHRyeToKICAgICAgICBkZWFkbGluZSA9IHRpbWUubW9ub3RvbmljKCkgKyA1CiAgICAgICAgd2hpbGUgbm90IHNvY2twYXRoLmV4aXN0cygpIGFuZCB0aW1lLm1vbm90b25pYygpIDwgZGVhZGxpbmUgYW5kIHByb2Nlc3MucG9sbCgpIGlzIE5vbmU6CiAgICAgICAgICAgIHRpbWUuc2xlZXAoMC4wMikKICAgICAgICB3aXRoIHNvY2tldC5zb2NrZXQoc29ja2V0LkFGX1VOSVgsIHNvY2tldC5TT0NLX1NUUkVBTSkgYXMgc29jazoKICAgICAgICAgICAgc29jay5zZXR0aW1lb3V0KDIpCiAgICAgICAgICAgIHNvY2suY29ubmVjdChzdHIoc29ja3BhdGgpKQogICAgICAgICAgICBzdHJlYW0gPSBzb2NrLm1ha2VmaWxlKCdyd2InKQogICAgICAgICAgICBqc29uLmxvYWRzKHN0cmVhbS5yZWFkbGluZSgpKQoKICAgICAgICAgICAgZGVmIHFtcChuYW1lLCBhcmd1bWVudHM9Tm9uZSk6CiAgICAgICAgICAgICAgICByZXF1ZXN0ID0geydleGVjdXRlJzogbmFtZX0KICAgICAgICAgICAgICAgIGlmIGFyZ3VtZW50czoKICAgICAgICAgICAgICAgICAgICByZXF1ZXN0Wydhcmd1bWVudHMnXSA9IGFyZ3VtZW50cwogICAgICAgICAgICAgICAgc3RyZWFtLndyaXRlKGpzb24uZHVtcHMocmVxdWVzdCkuZW5jb2RlKCkgKyBiJ1xuJykKICAgICAgICAgICAgICAgIHN0cmVhbS5mbHVzaCgpCiAgICAgICAgICAgICAgICB3aGlsZSBUcnVlOgogICAgICAgICAgICAgICAgICAgIHJlc3VsdCA9IGpzb24ubG9hZHMoc3RyZWFtLnJlYWRsaW5lKCkpCiAgICAgICAgICAgICAgICAgICAgaWYgJ2Vycm9yJyBpbiByZXN1bHQ6CiAgICAgICAgICAgICAgICAgICAgICAgIHJhaXNlIFJ1bnRpbWVFcnJvcihyZXN1bHQpCiAgICAgICAgICAgICAgICAgICAgaWYgJ3JldHVybicgaW4gcmVzdWx0OgogICAgICAgICAgICAgICAgICAgICAgICByZXR1cm4gcmVzdWx0WydyZXR1cm4nXQoKICAgICAgICAgICAgcW1wKCdxbXBfY2FwYWJpbGl0aWVzJykKICAgICAgICAgICAgbWFya2VyID0gT1VUIC8gJ21hcmtlci5iaW4nCiAgICAgICAgICAgIHdoaWxlIHRpbWUubW9ub3RvbmljKCkgPCBkZWFkbGluZToKICAgICAgICAgICAgICAgIHFtcCgncG1lbXNhdmUnLCB7J3ZhbCc6IGZyYW1lICsgKGhlaWdodCAtIDEpICogcm93Ynl0ZXMsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgJ3NpemUnOiA4LCAnZmlsZW5hbWUnOiBzdHIobWFya2VyKX0pCiAgICAgICAgICAgICAgICBpZiAnX2Jvb3RfcHJvZ3Jlc3NfcGFuaWNfdGV4dCcgaW4gbmFtZXM6CiAgICAgICAgICAgICAgICAgICAgdGV4dCA9IE9VVCAvICdwcm9ncmVzcy5iaW4nCiAgICAgICAgICAgICAgICAgICAgcW1wKCdwbWVtc2F2ZScsIHsndmFsJzogcGh5c2ljYWwobmFtZXNbJ19ib290X3Byb2dyZXNzX3BhbmljX3RleHQnXSksICdzaXplJzogMjA0OCwgJ2ZpbGVuYW1lJzogc3RyKHRleHQpfSkKICAgICAgICAgICAgICAgICAgICBpZiB0ZXh0LnJlYWRfYnl0ZXMoKVstMV0gPT0gMjoKICAgICAgICAgICAgICAgICAgICAgICAgYnJlYWsKICAgICAgICAgICAgICAgIGVsaWYgbWFya2VyLnJlYWRfYnl0ZXMoKSA9PSBzdHJ1Y3QucGFjaygnPElJJywgMHhjMGZmZWUxMSwgMHg1Y2VlZGE3YSk6CiAgICAgICAgICAgICAgICAgICAgYnJlYWsKICAgICAgICAgICAgICAgIHRpbWUuc2xlZXAoMC4wNSkKICAgICAgICAgICAgZWxzZToKICAgICAgICAgICAgICAgIHJhaXNlIFJ1bnRpbWVFcnJvcignUmVuZGVyZXIgZGlkIG5vdCBmaW5pc2ggd2l0aGluIGZpdmUgc2Vjb25kcycpCiAgICAgICAgICAgIHFtcCgnc3RvcCcpCiAgICAgICAgICAgIHFtcCgncG1lbXNhdmUnLCB7J3ZhbCc6IGZyYW1lLCAnc2l6ZSc6IHJvd2J5dGVzICogaGVpZ2h0LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgJ2ZpbGVuYW1lJzogc3RyKE9VVCAvICdmcmFtZWJ1ZmZlci5iaW4nKX0pCiAgICAgICAgICAgIGlmICdfYm9vdF9wcm9ncmVzc19wYW5pY190ZXh0JyBpbiBuYW1lczoKICAgICAgICAgICAgICAgIHFtcCgncG1lbXNhdmUnLCB7J3ZhbCc6IHBoeXNpY2FsKG5hbWVzWydfYm9vdF9wcm9ncmVzc19wYW5pY190ZXh0J10pLCAnc2l6ZSc6IDIwNDgsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgJ2ZpbGVuYW1lJzogc3RyKE9VVCAvICdwYW5pYy10ZXh0LmJpbicpfSkKICAgICAgICAgICAgcmVnaXN0ZXJzID0gcW1wKCdodW1hbi1tb25pdG9yLWNvbW1hbmQnLCB7J2NvbW1hbmQtbGluZSc6ICdpbmZvIHJlZ2lzdGVycyd9KQogICAgICAgICAgICAoT1VUIC8gJ3JlZ2lzdGVycy50eHQnKS53cml0ZV90ZXh0KHJlZ2lzdGVycykKICAgIGZpbmFsbHk6CiAgICAgICAgcHJvY2Vzcy50ZXJtaW5hdGUoKQogICAgICAgIHRyeToKICAgICAgICAgICAgcHJvY2Vzcy53YWl0KHRpbWVvdXQ9MikKICAgICAgICBleGNlcHQgc3VicHJvY2Vzcy5UaW1lb3V0RXhwaXJlZDoKICAgICAgICAgICAgcHJvY2Vzcy5raWxsKCkKICAgICAgICAgICAgcHJvY2Vzcy53YWl0KCkKICAgICAgICBzb2NrcGF0aC51bmxpbmsobWlzc2luZ19vaz1UcnVlKQoKc3ltcyA9IHN1YnByb2Nlc3MuY2hlY2tfb3V0cHV0KFsnbGx2bS1ubScsIE9VVCAvICdwYW5pYy5lbGYnXSwgdGV4dD1UcnVlKQpmb250ID0gbmV4dChpbnQobGluZS5zcGxpdCgpWzBdLCAxNikgZm9yIGxpbmUgaW4gc3ltcy5zcGxpdGxpbmVzKCkgaWYgbGluZS5lbmRzd2l0aCgnIGdGb250JykpCmdseXBocyA9IHN0cnVjdC51bnBhY2tfZnJvbSgnPDk1UScsIGNvZGUsIGZvbnQgLSBsb2FkKQpwaXhlbHMgPSAoT1VUIC8gJ2ZyYW1lYnVmZmVyLmJpbicpLnJlYWRfYnl0ZXMoKQpsaW5lcyA9IG1lc3NhZ2Uuc3BsaXQoJ1xuJykgKyBbCiAgICAgICAgICdmcmFtZXMnLAogICAgICAgICAncGFnZXM9MHgwMDAwMDAwMDAwMDEyMzQ1JywgJ2ZyZWU9MHgwMDAwMDAwMDAwMDBhYmNkJ10KZm9yIGxpbmUsIHRleHQgaW4gZW51bWVyYXRlKGxpbmVzKToKICAgIGZvciBjb2x1bW4sIGNoYXIgaW4gZW51bWVyYXRlKHRleHQpOgogICAgICAgIGdseXBoID0gZ2x5cGhzW29yZChjaGFyKSAtIDMyXQogICAgICAgIGZvciB5IGluIHJhbmdlKDQyKToKICAgICAgICAgICAgcm93ID0geSAvLyAzCiAgICAgICAgICAgIGJpdHMgPSAoZ2x5cGggPj4gMzIpIGlmIHJvdyA8IDYgZWxzZSAoZ2x5cGggJiAweGZmZmZmZmZmKQogICAgICAgICAgICBiaXRzID4+PSAoKHJvdyBpZiByb3cgPCA2IGVsc2Ugcm93IC0gNikgKiA1KQogICAgICAgICAgICBmb3IgeCBpbiByYW5nZSgxOCk6CiAgICAgICAgICAgICAgICBvbiA9IHJvdyA8IDEyIGFuZCB4IC8vIDMgPCA1IGFuZCBiaXRzICYgKDEgPDwgKHggLy8gMykpCiAgICAgICAgICAgICAgICBhdCA9IChoZWlnaHQgLy8gOCArIDggKyBsaW5lICogNDIgKyB5KSAqIHJvd2J5dGVzICsgKGNvbHVtbiAqIDE4ICsgeCkgKiA0CiAgICAgICAgICAgICAgICBhY3R1YWwgPSBzdHJ1Y3QudW5wYWNrX2Zyb20oJzxJJywgcGl4ZWxzLCBhdClbMF0KICAgICAgICAgICAgICAgIGFzc2VydCBhY3R1YWwgPT0gKDB4ZmZmZmZmZmYgaWYgb24gZWxzZSAwKSwgKGxpbmUsIGNvbHVtbiwgeCwgeSkKIyBUaGUgYm9hcmQncyBiYW5uZXIgY29weSBvZiB0aGUgbWVzc2FnZSAoa2l0cy9zaGVuZy9Cb290UHJvZ3Jlc3MuYyk6IHRoZSBmb3JtYXR0ZWQgdGV4dCBvbmx5LCBuZXdsaW5lcyBhcyBzcGFjZXMsIE5VTC10ZXJtaW5hdGVkLgpjb3BpZWQgPSBOb25lCmlmICdfYm9vdF9wcm9ncmVzc19wYW5pY190ZXh0JyBpbiBuYW1lczoKICAgIHJhdyA9IChPVVQgLyAncGFuaWMtdGV4dC5iaW4nKS5yZWFkX2J5dGVzKCkKICAgIGNvcGllZCA9IHJhd1s6cmF3LmluZGV4KDApXS5kZWNvZGUoJ2FzY2lpJykKICAgIGFzc2VydCBjb3BpZWQgPT0gKG1lc3NhZ2UucmVwbGFjZSgnXG4nLCAnICcpICsgJyBmcmFtZXMnKVs6MjA0Nl0sIGNvcGllZAogICAgYXNzZXJ0IHJhd1stMV0gPT0gMgpyZXBvcnQgPSB7J3BhbmljX3RleHRfY29weSc6IGNvcGllZCwgJ2V2aWRlbmNlJzogJ1FFTVUgVENHIGV4ZWN1dGlvbiBvZiBkaWFnbm9zdGljIG9ubHk7IHN5bnRoZXRpYyBtZW1vcnkgY291bnRlcnMnLAogICAgICAgICAgJ3JlbmRlcmVyX3NoYTI1Nic6IGhhc2hsaWIuc2hhMjU2KGNvZGUpLmhleGRpZ2VzdCgpLCAncmVuZGVyZXJfYnl0ZXMnOiBsZW4oY29kZSksCiAgICAgICAgICAncmVuZGVyZXJfdmEnOiBoZXgobG9hZCksICdtYXRjaGVkX2xpbmVzJzogbGluZXMsCiAgICAgICAgICAnaGFyZHdhcmVfb3JfeG51X2Jvb3RfcXVhbGlmaWVkJzogRmFsc2V9CihPVVQgLyAncmVwb3J0Lmpzb24nKS53cml0ZV90ZXh0KGpzb24uZHVtcHMocmVwb3J0LCBpbmRlbnQ9MikgKyAnXG4nKQpwcmludChmJ1BBU1M6IGFjdHVhbCBBUk02NCBwYW5pYyByZW5kZXJlciByZWFkcyBoaWdoLWFkZHJlc3MgY291bnRlcnMgYW5kIGRyYXdzIGFsbCB7bGVuKGxpbmVzKX0gZXhwZWN0ZWQgbGluZXMnKQppZiBjb3BpZWQgaXMgbm90IE5vbmU6CiAgICBwcmludChmJ1BBU1M6IHRoZSByZW5kZXJlciBjb3BpZWQgdGhlIGZvcm1hdHRlZCBtZXNzYWdlICh7bGVuKGNvcGllZCl9IGJ5dGVzKSBpbnRvIF9ib290X3Byb2dyZXNzX3BhbmljX3RleHQnKQpwcmludCgnUUVNVSBmaXh0dXJlIG9ubHk7IG5vIFhOVSBib290LCBhY3R1YWwgbWVtb3J5IGNhcGFjaXR5IG9yIGhhcmR3YXJlIGZhdWx0IGNhdXNlIGVzdGFibGlzaGVkJykK
+#!/usr/bin/env python3
+"""Execute the real panic renderer in bounded QEMU, with fixture memory only.
+
+Uses the candidate's actual high virtual symbol addresses and the same compiled
+renderer bytes. This is not an XNU boot or a hardware-memory observation.
+"""
+import argparse
+import hashlib
+import importlib.util
+import json
+import os
+from pathlib import Path
+import socket
+import struct
+import subprocess
+import time
+import tomllib
+
+ROOT = Path(__file__).resolve().parents[1]
+_board_toml = ROOT / 'board.toml'
+if os.environ.get('UNIXNU_ROOT'):
+    CORE = Path(os.environ['UNIXNU_ROOT']).resolve()
+elif (ROOT / 'scripts/patch-xnu-entry-probe.py').is_file():
+    CORE = ROOT
+elif _board_toml.is_file():
+    CORE = (ROOT / tomllib.loads(_board_toml.read_text())['package']['unixnu']).resolve()
+else:
+    CORE = ROOT
+p = argparse.ArgumentParser(description=__doc__)
+p.add_argument('--candidate', type=Path, default=ROOT / 'build/xnu-prelink/native-owner-ufs-rootauth3-candidate.macho')
+p.add_argument('--message-file', type=Path, help='Bounded ASCII diagnostic fixture; no printf conversions')
+p.add_argument('--output', type=Path, default=ROOT / 'build/panic-screen-qemu')
+p.add_argument('--exec-policy-format', action='store_true', help='Heap strings, precision, unmapped page and unsafe-pointer refusal')
+p.add_argument('--stale-marker', action='store_true', help='Start with a previous boot panic marker in the framebuffer')
+args = p.parse_args()
+message = args.message_file.read_text().rstrip('\n') if args.message_file else 'PANIC SCREEN OFFLINE'
+heap = 0xfffffff4d0010000
+if args.exec_policy_format:
+    message = ('unexpected SIGKILL of launchd  with reason -- namespace 9 code 0x8 description none\n'
+               'precision=hel zero= negative=launchd\n'
+               'guard=TAIL<fffffff4d0011000> unsafe=<40000000> absent=<fffffff600000000> device=<fffffff5c0000000>')
+if len(message) >= 2500 or '%' in message or any(c != '\n' and not 32 <= ord(c) <= 126 for c in message):
+    p.error('Diagnostic fixture must be printable ASCII, under 2500 bytes, without printf conversions')
+OUT = args.output.resolve()
+OUT.mkdir(parents=True, exist_ok=True)
+spec = importlib.util.spec_from_file_location('probe', CORE / 'scripts/patch-xnu-entry-probe.py')
+probe = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(probe)
+candidate = args.candidate
+data = candidate.read_bytes()
+probe.load_segments(data)
+names = probe.rebase(candidate, data)
+code, load, entry = probe.assemble_c(CORE / 'scripts/xnu-panic-screen.c',
+                                   probe.CAVES[2] + probe.CAVE_SIZE, OUT, names)
+assert load + len(code) <= probe.PANIC_CAVE_END
+
+
+def physical(va):
+    # Fixture-only 1 GiB block alias for the candidate's high virtual addresses.
+    assert va >> 30 == 0xfffffff000000000 >> 30
+    return 0x40000000 + (va & 0x3fffffff)
+
+
+width, height = (3048, 2032) if (args.message_file or args.exec_policy_format) else (800, 900)
+rowbytes = width * 4
+assert max(map(len, message.split('\n'))) * 18 <= width
+assert height // 8 + 8 + (len(message.split('\n')) + 10) * 42 < height
+frame = 0x42000000
+vinfo = struct.pack('<IIIIQ', height, width, 32, rowbytes, 0xfffffff002000000)
+(OUT / 'vinfo.bin').write_bytes(vinfo)
+# Match the actual UFS panic("%s", diagnostic) call, including Darwin's
+# stack-passed variadic argument and the renderer's readable-string check.
+(OUT / 'format.bin').write_bytes(b'%s\0')
+(OUT / 'message.bin').write_bytes(message.encode('ascii') + b'\0')
+if args.exec_policy_format:
+    (OUT / 'format.bin').write_bytes(b'unexpected SIGKILL of %s %s with reason -- namespace %d code 0x%llx description %.800s\nprecision=%.*s zero=%.0s negative=%.*s\nguard=%s unsafe=%s absent=%s device=%s\0')
+    page=bytearray(4096)
+    page[:8]=b'launchd\0';page[32:37]=b'none\0';page[64:70]=b'hello\0';page[-4:]=b'TAIL'
+    (OUT / 'message.bin').write_bytes(page)
+heap_setup = ''
+argument_setup = '  ldr x2, =0xfffffff004010000\n  str x2, [sp]'
+if args.exec_policy_format:
+    # Native 4K leaf for an out-of-image heap string, followed by an unmapped
+    # guard. All addresses here belong only to this QEMU fixture.
+    heap_setup = f'''  ldr x0, ={0x40201000+((0xfffffff5c0000000>>30)&255)*8:#x}
+  ldr x1, =0x40000705
+  str x1, [x0]
+  ldr x0, ={0x40201000+((heap>>30)&255)*8:#x}
+  ldr x1, =0x40202003
+  str x1, [x0]
+  ldr x0, ={0x40202000+((heap>>21)&511)*8:#x}
+  ldr x1, =0x40203003
+  str x1, [x0]
+  ldr x0, ={0x40203000+((heap>>12)&511)*8:#x}
+  ldr x1, =0x44010403
+  str x1, [x0]
+'''
+    values = [heap,heap+7,9,8,heap+32,3,heap+64,0,0xffffffff,heap,heap+4092,0x40000000,0xfffffff600000000,0xfffffff5c0000000]
+    argument_setup='\n'.join(f'  ldr x2, ={v:#x}\n  str x2, [sp, #{i*8}]' for i,v in enumerate(values))
+# Poison the high half adjacent to the u32 counters to check the read widths.
+(OUT / 'max-mem.bin').write_bytes(struct.pack('<Q', 0x40000000))
+(OUT / 'total.bin').write_bytes(struct.pack('<II', 0x12345, 0xdeadbeef))
+(OUT / 'free.bin').write_bytes(struct.pack('<II', 0xabcd, 0xdeadbeef))
+asm = f'''.text
+.global _start
+_start:
+  msr daifset, #15
+  ldr x0, =0x40200000
+  mov x1, #1024
+1:
+  stp xzr, xzr, [x0], #16
+  subs x1, x1, #1
+  b.ne 1b
+  ldr x0, =0x40200008
+  ldr x1, =0x40000701
+  str x1, [x0]
+  ldr x0, =0x40201600
+  str x1, [x0]
+{heap_setup}  ldr x0, =0x40200000
+  msr ttbr0_el1, x0
+  ldr x0, =0x40201000
+  msr ttbr1_el1, x0
+  mov x0, #0x44
+  msr mair_el1, x0
+  ldr x0, =0x22a51a251a
+  msr tcr_el1, x0
+  dsb sy
+  isb
+  tlbi vmalle1
+  dsb sy
+  isb
+  ldr x0, =0x3454593d
+  msr sctlr_el1, x0
+  isb
+  ldr x0, =0x41100000
+  mov sp, x0
+  stp xzr, xzr, [sp]
+  stp xzr, xzr, [sp, #16]
+  stp xzr, xzr, [sp, #32]
+{argument_setup}
+  ldr x0, =0xfffffff004000000
+  ldr x1, ={entry:#x}
+  br x1
+'''
+(OUT / 'entry.S').write_text(asm)
+subprocess.run(['clang', '--target=aarch64-none-elf', '-c', OUT / 'entry.S', '-o', OUT / 'entry.o'], check=True)
+subprocess.run(['ld.lld', '-Ttext=0x40080000', '-e', '_start', OUT / 'entry.o', '-o', OUT / 'entry.elf'], check=True)
+subprocess.run(['llvm-objcopy', '-O', 'binary', OUT / 'entry.elf', OUT / 'entry.bin'], check=True)
+command = ['qemu-system-aarch64', '-M', 'virt,virtualization=off,secure=off',
+           '-accel', 'tcg', '-cpu', 'cortex-a710', '-m', '512M', '-smp', '1',
+           '-display', 'none', '-serial', 'none', '-monitor', 'none', '-nic', 'none',
+           '-no-reboot', '-kernel', str(OUT / 'entry.bin')]
+for file, address in (
+    ('panic.bin', physical(load)), ('vinfo.bin', physical(probe.VINFO_VA)),
+    ('format.bin', 0x44000000), ('message.bin', 0x44010000), ('max-mem.bin', physical(names['_max_mem'])),
+    ('total.bin', physical(names['_vm_page_pages'])),
+    ('free.bin', physical(names['_vm_page_free_count'])),
+):
+    command += ['-device', f'loader,file={OUT / file},addr={address:#x},force-raw=on']
+if args.stale_marker:
+    assert '_boot_progress_panic_text' in names
+    (OUT / 'stale-marker.bin').write_bytes(struct.pack('<II', 0xc0ffee11, 0x5ceeda7a))
+    command += ['-device', f'loader,file={OUT / "stale-marker.bin"},addr={frame+(height-1)*rowbytes:#x},force-raw=on']
+sockpath = OUT / 'qmp.sock'
+sockpath.unlink(missing_ok=True)
+command += ['-qmp', f'unix:{sockpath},server=on,wait=off']
+
+with (OUT / 'stderr.log').open('w') as errors:
+    process = subprocess.Popen(command, stdout=errors, stderr=errors)
+    try:
+        deadline = time.monotonic() + 5
+        while not sockpath.exists() and time.monotonic() < deadline and process.poll() is None:
+            time.sleep(0.02)
+        with socket.socket(socket.AF_UNIX, socket.SOCK_STREAM) as sock:
+            sock.settimeout(2)
+            sock.connect(str(sockpath))
+            stream = sock.makefile('rwb')
+            json.loads(stream.readline())
+
+            def qmp(name, arguments=None):
+                request = {'execute': name}
+                if arguments:
+                    request['arguments'] = arguments
+                stream.write(json.dumps(request).encode() + b'\n')
+                stream.flush()
+                while True:
+                    result = json.loads(stream.readline())
+                    if 'error' in result:
+                        raise RuntimeError(result)
+                    if 'return' in result:
+                        return result['return']
+
+            qmp('qmp_capabilities')
+            marker = OUT / 'marker.bin'
+            while time.monotonic() < deadline:
+                qmp('pmemsave', {'val': frame + (height - 1) * rowbytes,
+                                'size': 8, 'filename': str(marker)})
+                if '_boot_progress_panic_text' in names:
+                    text = OUT / 'progress.bin'
+                    qmp('pmemsave', {'val': physical(names['_boot_progress_panic_text']), 'size': 2048, 'filename': str(text)})
+                    if text.read_bytes()[-1] == 2:
+                        break
+                elif marker.read_bytes() == struct.pack('<II', 0xc0ffee11, 0x5ceeda7a):
+                    break
+                time.sleep(0.05)
+            else:
+                raise RuntimeError('Renderer did not finish within five seconds')
+            qmp('stop')
+            qmp('pmemsave', {'val': frame, 'size': rowbytes * height,
+                            'filename': str(OUT / 'framebuffer.bin')})
+            if '_boot_progress_panic_text' in names:
+                qmp('pmemsave', {'val': physical(names['_boot_progress_panic_text']), 'size': 2048,
+                                'filename': str(OUT / 'panic-text.bin')})
+            registers = qmp('human-monitor-command', {'command-line': 'info registers'})
+            (OUT / 'registers.txt').write_text(registers)
+    finally:
+        process.terminate()
+        try:
+            process.wait(timeout=2)
+        except subprocess.TimeoutExpired:
+            process.kill()
+            process.wait()
+        sockpath.unlink(missing_ok=True)
+
+syms = subprocess.check_output(['llvm-nm', OUT / 'panic.elf'], text=True)
+font = next(int(line.split()[0], 16) for line in syms.splitlines() if line.endswith(' gFont'))
+glyphs = struct.unpack_from('<95Q', code, font - load)
+pixels = (OUT / 'framebuffer.bin').read_bytes()
+lines = message.split('\n') + [
+         'frames',
+         'pages=0x0000000000012345', 'free=0x000000000000abcd']
+for line, text in enumerate(lines):
+    for column, char in enumerate(text):
+        glyph = glyphs[ord(char) - 32]
+        for y in range(42):
+            row = y // 3
+            bits = (glyph >> 32) if row < 6 else (glyph & 0xffffffff)
+            bits >>= ((row if row < 6 else row - 6) * 5)
+            for x in range(18):
+                on = row < 12 and x // 3 < 5 and bits & (1 << (x // 3))
+                at = (height // 8 + 8 + line * 42 + y) * rowbytes + (column * 18 + x) * 4
+                actual = struct.unpack_from('<I', pixels, at)[0]
+                assert actual == (0xffffffff if on else 0), (line, column, x, y)
+# The board's banner copy of the message (kits/sheng/BootProgress.c): the formatted text only, newlines as spaces, NUL-terminated.
+copied = None
+if '_boot_progress_panic_text' in names:
+    raw = (OUT / 'panic-text.bin').read_bytes()
+    copied = raw[:raw.index(0)].decode('ascii')
+    assert copied == (message.replace('\n', ' ') + ' frames')[:2046], copied
+    assert raw[-1] == 2
+report = {'panic_text_copy': copied, 'evidence': 'QEMU TCG execution of diagnostic only; synthetic memory counters',
+          'renderer_sha256': hashlib.sha256(code).hexdigest(), 'renderer_bytes': len(code),
+          'renderer_va': hex(load), 'matched_lines': lines,
+          'hardware_or_xnu_boot_qualified': False}
+(OUT / 'report.json').write_text(json.dumps(report, indent=2) + '\n')
+print(f'PASS: actual ARM64 panic renderer reads high-address counters and draws all {len(lines)} expected lines')
+if copied is not None:
+    print(f'PASS: the renderer copied the formatted message ({len(copied)} bytes) into _boot_progress_panic_text')
+print('QEMU fixture only; no XNU boot, actual memory capacity or hardware fault cause established')

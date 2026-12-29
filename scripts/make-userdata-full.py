@@ -1,1 +1,220 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJTdHJlYW0gYSB3aG9sZS1wYXJ0aXRpb24gQW5kcm9pZCBzcGFyc2UgaW1hZ2UgZm9yIHNoZW5nJ3MgdXNlcmRhdGEsIHdpdGhvdXQgYW4gaW50ZXJtZWRpYXRlIHJhdyBmaWxlLgoKQ29udGVudCwgYnl0ZSBmb3IgYnl0ZSBhcyBzY3JpcHRzL3VuaXhudS91c2VyZGF0YS5weSBsYXlzIGl0IG91dDogU0hOR1JPT1QgbWFuaWZlc3QgYXQgMCwgd2luZG93IE9TIGF0IDEgTWlCLCB3aW5kb3cgU3lzdGVtT1MKYWZ0ZXIgaXQsIHRoZW4gYW55IGZ1cnRoZXIgd2luZG93cyAobWFjT1M6IEFwcCkgaW4gdGhlIG9yZGVyIG9mIFJPT1QuanNvbiwgZWFjaCAxIE1pQiBhbGlnbmVkOyB0aGVuIHplcm9zIHVwIHRvIHRoZSBlbmQgb2YgdGhlCnBhcnRpdGlvbiAodGhlIHBlcnNpc3RlbnQgRGF0YSBzdG9yZSBhbmQgdGhlIFVGUyBsb2cgYXJlIGNsZWFyZWQpLiBEYXRhIG9iamVjdHMgKC0tb2JqZWN0IE5BTUU9RklMRSwgc3VjaCBhcyB0aGUKPHdpbmRvdz4udnJvb3QgaGFzaCB0YWJsZXMgb2YgaGVhZGVyLW9ubHkgcm9vdCBwb2xpY2llcykgZm9sbG93IHRoZSB3aW5kb3dzLCAxIE1pQiBhbGlnbmVkLCBpbiBhIHZlcnNpb24gMiBtYW5pZmVzdC4KWmVybyA0IEtpQiBibG9ja3MgYmVjb21lIEZJTEwgY2h1bmtzICh3cml0dGVuIGFzIHplcm9zKSwgdGhlIHJlc3QgUkFXIGNodW5rcy4gRWFjaCB3aW5kb3cncyBTSEEtMjU2IGlzIGNoZWNrZWQgYWdhaW5zdCB0aGUKZWFybGllciB1c2VyZGF0YS1yb290Lmpzb24sIGFuZCB0aGUgbWFuaWZlc3QncyBhZ2FpbnN0IGl0cyBtYW5pZmVzdF9zaGEyNTYuCgogIG1ha2UtdXNlcmRhdGEtZnVsbC5weSBPUy5kbWcgU1lTVEVNT1MuZG1nIFJPT1QuanNvbiBQQVJUSVRJT05fQllURVMgT1VUUFVUIFtXSU5ET1cuZG1nIC4uLl0gWy0tb2JqZWN0IE5BTUU9RklMRSAuLi5dCiAgbWFrZS11c2VyZGF0YS1mdWxsLnB5IC0tcmF3IFVTRVJEQVRBX1JPT1QuaW1nIFBBUlRJVElPTl9CWVRFUyBPVVRQVVQKICBtYWtlLXVzZXJkYXRhLWZ1bGwucHkgLS16c3RkIFVTRVJEQVRBX1JPT1QuaW1nLnpzdCBQQVJUSVRJT05fQllURVMgT1VUUFVUCiIiIgppbXBvcnQgaGFzaGxpYgppbXBvcnQganNvbgppbXBvcnQgb3MKaW1wb3J0IHBsaXN0bGliCmltcG9ydCByZQppbXBvcnQgc3RydWN0CmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCBzeXMKCkJMT0NLID0gNDA5NgpNSUIgPSAxIDw8IDIwCkNIVU5LID0gOCAqIE1JQgpSQVcsIEZJTEwgPSAweENBQzEsIDB4Q0FDMgpNQVhfUkFXID0gNDA5NgpaRVJPID0gYnl0ZXMoQkxPQ0spCgoKZGVmIGltYWdlX3NpemUoZG1nKToKICAgIHJldHVybiBwbGlzdGxpYi5sb2FkcyhzdWJwcm9jZXNzLnJ1bihbJ2hkaXV0aWwnLCAnaW1hZ2VpbmZvJywgJy1wbGlzdCcsIGRtZ10sIGNhcHR1cmVfb3V0cHV0PVRydWUsIGNoZWNrPVRydWUpLnN0ZG91dClbJ1NpemUgSW5mb3JtYXRpb24nXVsnVG90YWwgQnl0ZXMnXQoKCmRlZiBhdHRhY2goZG1nKToKICAgIG91dCA9IHN1YnByb2Nlc3MucnVuKFsnaGRpdXRpbCcsICdhdHRhY2gnLCAnLW5vbW91bnQnLCAnLXJlYWRvbmx5JywgJy1ub3ZlcmlmeScsICctbm9hdXRvZnNjaycsIGRtZ10sIGNhcHR1cmVfb3V0cHV0PVRydWUsIHRleHQ9VHJ1ZSwgY2hlY2s9VHJ1ZSkuc3Rkb3V0CiAgICBmb3IgbGluZSBpbiBvdXQuc3BsaXRsaW5lcygpOgogICAgICAgIG0gPSByZS5tYXRjaChyJygvZGV2L2Rpc2tcZCspXHMnLCBsaW5lKQogICAgICAgIGlmIG06CiAgICAgICAgICAgIHJldHVybiBtLmdyb3VwKDEpCiAgICBzeXMuZXhpdCgnbm8gZGV2aWNlIGZvciAnICsgZG1nKQoKCmNsYXNzIFdyaXRlcjoKICAgIGRlZiBfX2luaXRfXyhzZWxmLCBwYXRoLCB0b3RhbF9ibG9ja3MpOgogICAgICAgIHNlbGYub3V0ID0gb3BlbihwYXRoLCAnd2InKQogICAgICAgIHNlbGYub3V0LndyaXRlKGJ5dGVzKDI4KSkKICAgICAgICBzZWxmLnRvdGFsLCBzZWxmLmNodW5rcywgc2VsZi5ibG9ja3MgPSB0b3RhbF9ibG9ja3MsIDAsIDAKICAgICAgICBzZWxmLnJhdywgc2VsZi5yYXdfYmxvY2tzLCBzZWxmLnplcm9fcnVuID0gYnl0ZWFycmF5KCksIDAsIDAKCiAgICBkZWYgZmx1c2hfcmF3KHNlbGYpOgogICAgICAgIGlmIHNlbGYucmF3X2Jsb2NrczoKICAgICAgICAgICAgc2VsZi5vdXQud3JpdGUoc3RydWN0LnBhY2soJzxISElJJywgUkFXLCAwLCBzZWxmLnJhd19ibG9ja3MsIDEyICsgbGVuKHNlbGYucmF3KSkgKyBzZWxmLnJhdykKICAgICAgICAgICAgc2VsZi5jaHVua3MgKz0gMQogICAgICAgICAgICBzZWxmLnJhdywgc2VsZi5yYXdfYmxvY2tzID0gYnl0ZWFycmF5KCksIDAKCiAgICBkZWYgZmx1c2hfemVybyhzZWxmKToKICAgICAgICBpZiBzZWxmLnplcm9fcnVuOgogICAgICAgICAgICBzZWxmLm91dC53cml0ZShzdHJ1Y3QucGFjaygnPEhISUknLCBGSUxMLCAwLCBzZWxmLnplcm9fcnVuLCAxNikgKyBieXRlcyg0KSkKICAgICAgICAgICAgc2VsZi5jaHVua3MgKz0gMQogICAgICAgICAgICBzZWxmLnplcm9fcnVuID0gMAoKICAgIGRlZiBkYXRhKHNlbGYsIGJ1ZmZlcik6CiAgICAgICAgYXNzZXJ0IGxlbihidWZmZXIpICUgQkxPQ0sgPT0gMAogICAgICAgIGZvciBhdCBpbiByYW5nZSgwLCBsZW4oYnVmZmVyKSwgQkxPQ0spOgogICAgICAgICAgICBibG9jayA9IGJ1ZmZlclthdDphdCArIEJMT0NLXQogICAgICAgICAgICBpZiBibG9jayA9PSBaRVJPOgogICAgICAgICAgICAgICAgc2VsZi5mbHVzaF9yYXcoKQogICAgICAgICAgICAgICAgc2VsZi56ZXJvX3J1biArPSAxCiAgICAgICAgICAgIGVsc2U6CiAgICAgICAgICAgICAgICBzZWxmLmZsdXNoX3plcm8oKQogICAgICAgICAgICAgICAgc2VsZi5yYXcgKz0gYmxvY2sKICAgICAgICAgICAgICAgIHNlbGYucmF3X2Jsb2NrcyArPSAxCiAgICAgICAgICAgICAgICBpZiBzZWxmLnJhd19ibG9ja3MgPT0gTUFYX1JBVzoKICAgICAgICAgICAgICAgICAgICBzZWxmLmZsdXNoX3JhdygpCiAgICAgICAgc2VsZi5ibG9ja3MgKz0gbGVuKGJ1ZmZlcikgLy8gQkxPQ0sKCiAgICBkZWYgemVyb3Moc2VsZiwgY291bnQpOgogICAgICAgIHNlbGYuZmx1c2hfcmF3KCkKICAgICAgICBzZWxmLnplcm9fcnVuICs9IGNvdW50CiAgICAgICAgc2VsZi5ibG9ja3MgKz0gY291bnQKCiAgICBkZWYgY2xvc2Uoc2VsZik6CiAgICAgICAgc2VsZi5mbHVzaF9yYXcoKQogICAgICAgIHNlbGYuZmx1c2hfemVybygpCiAgICAgICAgYXNzZXJ0IHNlbGYuYmxvY2tzID09IHNlbGYudG90YWwsIChzZWxmLmJsb2Nrcywgc2VsZi50b3RhbCkKICAgICAgICBzZWxmLm91dC5zZWVrKDApCiAgICAgICAgc2VsZi5vdXQud3JpdGUoc3RydWN0LnBhY2soJzxJSEhISElJSUknLCAweEVEMjZGRjNBLCAxLCAwLCAyOCwgMTIsIEJMT0NLLCBzZWxmLnRvdGFsLCBzZWxmLmNodW5rcywgMCkpCiAgICAgICAgc2VsZi5vdXQuY2xvc2UoKQoKCmRlZiBtYWluKCk6CiAgICBpZiBsZW4oc3lzLmFyZ3YpID09IDUgYW5kIHN5cy5hcmd2WzFdIGluICgnLS1yYXcnLCAnLS16c3RkJyk6CiAgICAgICAgaW1hZ2UsIHBhcnRpdGlvbiwgb3V0cHV0ID0gc3lzLmFyZ3ZbMl0sIGludChzeXMuYXJndlszXSksIHN5cy5hcmd2WzRdCiAgICAgICAgY29tcHJlc3NlZCA9IHN5cy5hcmd2WzFdID09ICctLXpzdGQnCiAgICAgICAgaWYgcGFydGl0aW9uICUgQkxPQ0sgb3Igb3MucGF0aC5yZWFscGF0aChpbWFnZSkgPT0gb3MucGF0aC5yZWFscGF0aChvdXRwdXQpOgogICAgICAgICAgICBzeXMuZXhpdCgncmVxdWlyZSBzZXBhcmF0ZSBmaWxlcyBhbmQgYmxvY2stYWxpZ25lZCBzaXplcyB3aXRoaW4gdGhlIHVzZXJkYXRhIHBhcnRpdGlvbicpCiAgICAgICAgd3JpdGVyID0gV3JpdGVyKG91dHB1dCwgcGFydGl0aW9uIC8vIEJMT0NLKQogICAgICAgIHByb2Nlc3MgPSBzdWJwcm9jZXNzLlBvcGVuKFsnenN0ZCcsICctZCcsICctLXN0ZG91dCcsIGltYWdlXSwgc3Rkb3V0PXN1YnByb2Nlc3MuUElQRSkgaWYgY29tcHJlc3NlZCBlbHNlIE5vbmUKICAgICAgICBzb3VyY2UgPSBwcm9jZXNzLnN0ZG91dCBpZiBwcm9jZXNzIGVsc2Ugb3BlbihpbWFnZSwgJ3JiJykKICAgICAgICBzaXplID0gMAogICAgICAgIHRyeToKICAgICAgICAgICAgZm9yIGRhdGEgaW4gaXRlcihsYW1iZGE6IHNvdXJjZS5yZWFkKENIVU5LKSwgYicnKToKICAgICAgICAgICAgICAgIHNpemUgKz0gbGVuKGRhdGEpCiAgICAgICAgICAgICAgICBpZiBsZW4oZGF0YSkgJSBCTE9DSyBvciBzaXplID4gcGFydGl0aW9uOgogICAgICAgICAgICAgICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoJ3Jvb3QgaW1hZ2UgZXhjZWVkcyB0aGUgcGFydGl0aW9uIG9yIGVuZHMgd2l0aGluIGEgYmxvY2snKQogICAgICAgICAgICAgICAgd3JpdGVyLmRhdGEoZGF0YSkKICAgICAgICAgICAgaWYgcHJvY2VzcyBhbmQgcHJvY2Vzcy53YWl0KCk6CiAgICAgICAgICAgICAgICByYWlzZSBWYWx1ZUVycm9yKCd6c3RkIGRlY29tcHJlc3Npb24gZmFpbGVkJykKICAgICAgICBleGNlcHQgQmFzZUV4Y2VwdGlvbjoKICAgICAgICAgICAgaWYgcHJvY2VzcyBhbmQgcHJvY2Vzcy5wb2xsKCkgaXMgTm9uZToKICAgICAgICAgICAgICAgIHByb2Nlc3MudGVybWluYXRlKCkKICAgICAgICAgICAgICAgIHByb2Nlc3Mud2FpdCgpCiAgICAgICAgICAgIHdyaXRlci5vdXQuY2xvc2UoKQogICAgICAgICAgICBvcy51bmxpbmsob3V0cHV0KQogICAgICAgICAgICByYWlzZQogICAgICAgIGZpbmFsbHk6CiAgICAgICAgICAgIHNvdXJjZS5jbG9zZSgpCiAgICAgICAgd3JpdGVyLnplcm9zKChwYXJ0aXRpb24gLSBzaXplKSAvLyBCTE9DSykKICAgICAgICB3cml0ZXIuY2xvc2UoKQogICAgICAgIHByaW50KGYne291dHB1dH06IHJvb3Qge3NpemV9IGJ5dGVzLCBwYXJ0aXRpb24ge3BhcnRpdGlvbn0gYnl0ZXMsIHJlbWFpbmluZyBibG9ja3MgZmlsbGVkIHdpdGggemVyb3MnKQogICAgICAgIHJldHVybgogICAgb3NfZG1nLCBzeXNfZG1nLCByb290X2pzb24sIHBhcnRpdGlvbiwgb3V0cHV0ID0gc3lzLmFyZ3ZbMV0sIHN5cy5hcmd2WzJdLCBzeXMuYXJndlszXSwgaW50KHN5cy5hcmd2WzRdKSwgc3lzLmFyZ3ZbNV0KICAgIHBpbnMgPSBqc29uLmxvYWQob3Blbihyb290X2pzb24pKQogICAgZXh0cmEsIG9iamVjdF9zcGVjcyA9IHN5cy5hcmd2WzY6XSwgW10KICAgIHdoaWxlICctLW9iamVjdCcgaW4gZXh0cmE6CiAgICAgICAgYXQgPSBleHRyYS5pbmRleCgnLS1vYmplY3QnKQogICAgICAgIG9iamVjdF9zcGVjcy5hcHBlbmQoZXh0cmFbYXQgKyAxXSkKICAgICAgICBkZWwgZXh0cmFbYXQ6YXQgKyAyXQogICAgZG1ncyA9IFtvc19kbWcsIHN5c19kbWddICsgZXh0cmEKICAgIGlmIGxlbihkbWdzKSAhPSBsZW4ocGluc1snd2luZG93cyddKToKICAgICAgICBzeXMuZXhpdChmJ3tyb290X2pzb259IGhhcyB7bGVuKHBpbnNbIndpbmRvd3MiXSl9IHdpbmRvd3M7IGdpdmUgb25lIGRpc2sgaW1hZ2UgZm9yIGVhY2gnKQogICAgbGF5b3V0LCBjdXJzb3IgPSBbXSwgTUlCCiAgICBmb3IgcGluLCBkbWcgaW4gemlwKHBpbnNbJ3dpbmRvd3MnXSwgZG1ncyk6CiAgICAgICAgbmFtZSA9IHBpblsnbmFtZSddCiAgICAgICAgc2l6ZSA9IGltYWdlX3NpemUoZG1nKQogICAgICAgIGxheW91dC5hcHBlbmQoKG5hbWUsIGRtZywgY3Vyc29yLCBzaXplKSkKICAgICAgICBjdXJzb3IgKz0gKHNpemUgKyBNSUIgLSAxKSAvLyBNSUIgKiBNSUIKICAgIG9iamVjdHMgPSBbXQogICAgZm9yIHNwZWMgaW4gb2JqZWN0X3NwZWNzOgogICAgICAgIG5hbWUsIF8sIHBhdGggPSBzcGVjLnBhcnRpdGlvbignPScpCiAgICAgICAgc2l6ZSA9IG9zLnBhdGguZ2V0c2l6ZShwYXRoKQogICAgICAgIG9iamVjdHMuYXBwZW5kKChuYW1lLCBwYXRoLCBjdXJzb3IsIHNpemUpKQogICAgICAgIGN1cnNvciArPSAoc2l6ZSArIE1JQiAtIDEpIC8vIE1JQiAqIE1JQgogICAgaWYgWyhuLCBvLCBzKSBmb3IgbiwgXywgbywgcyBpbiBvYmplY3RzXSAhPSBbKG9bJ25hbWUnXSwgb1snb2Zmc2V0J10sIG9bJ3NpemUnXSkgZm9yIG8gaW4gcGlucy5nZXQoJ29iamVjdHMnLCBbXSldOgogICAgICAgIHN5cy5leGl0KGYnb2JqZWN0cyBkaWZmZXIgZnJvbSB7cm9vdF9qc29ufScpCiAgICB0b3RhbCA9IGN1cnNvcgogICAgZm9yIChuYW1lLCBfLCBvZmZzZXQsIHNpemUpLCBwaW4gaW4gemlwKGxheW91dCwgcGluc1snd2luZG93cyddKToKICAgICAgICBpZiAobmFtZSwgb2Zmc2V0LCBzaXplKSAhPSAocGluWyduYW1lJ10sIHBpblsnb2Zmc2V0J10sIHBpblsnc2l6ZSddKToKICAgICAgICAgICAgc3lzLmV4aXQoZidsYXlvdXQgZGlmZmVycyBmcm9tIHtyb290X2pzb259OiB7bmFtZX0ge29mZnNldH0ge3NpemV9JykKICAgIGlmIHRvdGFsICE9IHBpbnNbJ2ltYWdlX2J5dGVzJ10gb3IgcGFydGl0aW9uICUgQkxPQ0sgb3IgcGFydGl0aW9uIDwgdG90YWw6CiAgICAgICAgc3lzLmV4aXQoJ2JhZCBzaXplcycpCiAgICB3cml0ZXIgPSBXcml0ZXIob3V0cHV0LCBwYXJ0aXRpb24gLy8gQkxPQ0spCiAgICAjIEJsb2NrIDA6IGEgUkFXIGNodW5rIHJpZ2h0IGFmdGVyIHRoZSBmaWxlIGhlYWRlciwgb3ZlcndyaXR0ZW4gaW4gcGxhY2Ugd2l0aCB0aGUgbWFuaWZlc3QgYXQgdGhlIGVuZDsgdGhlbiB0aGUgMSBNaUIgcGFkZGluZy4KICAgIHdyaXRlci5vdXQud3JpdGUoc3RydWN0LnBhY2soJzxISElJJywgUkFXLCAwLCAxLCAxMiArIEJMT0NLKSArIFpFUk8pCiAgICB3cml0ZXIuY2h1bmtzICs9IDEKICAgIHdyaXRlci5ibG9ja3MgKz0gMQogICAgd3JpdGVyLnplcm9zKE1JQiAvLyBCTE9DSyAtIDEpCiAgICBlbnRyaWVzID0gW10KICAgIHBvc2l0aW9uID0gTUlCCiAgICBmb3IgbmFtZSwgZG1nLCBvZmZzZXQsIHNpemUgaW4gbGF5b3V0OgogICAgICAgIGFzc2VydCBwb3NpdGlvbiA9PSBvZmZzZXQKICAgICAgICBkZXZpY2UgPSBhdHRhY2goZG1nKQogICAgICAgIHRyeToKICAgICAgICAgICAgZGlnZXN0LCBkb25lID0gaGFzaGxpYi5zaGEyNTYoKSwgMAogICAgICAgICAgICB3aXRoIG9wZW4oZGV2aWNlLnJlcGxhY2UoJy9kZXYvZGlzaycsICcvZGV2L3JkaXNrJyksICdyYicsIGJ1ZmZlcmluZz0wKSBhcyBoYW5kbGU6CiAgICAgICAgICAgICAgICB3aGlsZSBkb25lIDwgc2l6ZToKICAgICAgICAgICAgICAgICAgICB3YW50ID0gbWluKENIVU5LLCBzaXplIC0gZG9uZSkKICAgICAgICAgICAgICAgICAgICBkYXRhID0gaGFuZGxlLnJlYWQod2FudCkKICAgICAgICAgICAgICAgICAgICBpZiBsZW4oZGF0YSkgIT0gd2FudDoKICAgICAgICAgICAgICAgICAgICAgICAgc3lzLmV4aXQoZidzaG9ydCByZWFkIHtuYW1lfSBhdCB7ZG9uZX0nKQogICAgICAgICAgICAgICAgICAgIGRpZ2VzdC51cGRhdGUoZGF0YSkKICAgICAgICAgICAgICAgICAgICBpZiBsZW4oZGF0YSkgJSBCTE9DSzoKICAgICAgICAgICAgICAgICAgICAgICAgZGF0YSArPSBieXRlcyhCTE9DSyAtIGxlbihkYXRhKSAlIEJMT0NLKQogICAgICAgICAgICAgICAgICAgIHdyaXRlci5kYXRhKGRhdGEpCiAgICAgICAgICAgICAgICAgICAgZG9uZSArPSB3YW50CiAgICAgICAgZmluYWxseToKICAgICAgICAgICAgc3VicHJvY2Vzcy5ydW4oWydoZGl1dGlsJywgJ2RldGFjaCcsIGRldmljZV0sIGNhcHR1cmVfb3V0cHV0PVRydWUpCiAgICAgICAgd3JpdHRlbiA9IChzaXplICsgQkxPQ0sgLSAxKSAvLyBCTE9DSyAqIEJMT0NLCiAgICAgICAgYWxpZ25lZCA9IChzaXplICsgTUlCIC0gMSkgLy8gTUlCICogTUlCCiAgICAgICAgd3JpdGVyLnplcm9zKChhbGlnbmVkIC0gd3JpdHRlbikgLy8gQkxPQ0spCiAgICAgICAgcG9zaXRpb24gKz0gYWxpZ25lZAogICAgICAgIHBpbiA9IG5leHQodyBmb3IgdyBpbiBwaW5zWyd3aW5kb3dzJ10gaWYgd1snbmFtZSddID09IG5hbWUpCiAgICAgICAgaWYgZGlnZXN0LmhleGRpZ2VzdCgpICE9IHBpblsnc2hhMjU2J106CiAgICAgICAgICAgIHN5cy5leGl0KGYne25hbWV9IHNoYTI1NiB7ZGlnZXN0LmhleGRpZ2VzdCgpfSBkaWZmZXJzIGZyb20gdGhlIHBpbiB7cGluWyJzaGEyNTYiXX0nKQogICAgICAgIGVudHJpZXMuYXBwZW5kKChuYW1lLCBvZmZzZXQsIHNpemUsIGRpZ2VzdC5kaWdlc3QoKSkpCiAgICAgICAgcHJpbnQoZid7bmFtZX06IHtzaXplfSBieXRlcyBhdCB7b2Zmc2V0OiN4fSBzaGEyNTYge2RpZ2VzdC5oZXhkaWdlc3QoKX0gKG1hdGNoZXMpJywgZmx1c2g9VHJ1ZSkKICAgIG9iamVjdF9lbnRyaWVzID0gW10KICAgIGZvciBuYW1lLCBwYXRoLCBvZmZzZXQsIHNpemUgaW4gb2JqZWN0czoKICAgICAgICBhc3NlcnQgcG9zaXRpb24gPT0gb2Zmc2V0CiAgICAgICAgZGF0YSA9IG9wZW4ocGF0aCwgJ3JiJykucmVhZCgpCiAgICAgICAgZGlnZXN0ID0gaGFzaGxpYi5zaGEyNTYoZGF0YSkKICAgICAgICBwaW4gPSBuZXh0KG8gZm9yIG8gaW4gcGluc1snb2JqZWN0cyddIGlmIG9bJ25hbWUnXSA9PSBuYW1lKQogICAgICAgIGlmIGRpZ2VzdC5oZXhkaWdlc3QoKSAhPSBwaW5bJ3NoYTI1NiddOgogICAgICAgICAgICBzeXMuZXhpdChmJ29iamVjdCB7bmFtZX0gc2hhMjU2IHtkaWdlc3QuaGV4ZGlnZXN0KCl9IGRpZmZlcnMgZnJvbSB0aGUgcGluIHtwaW5bInNoYTI1NiJdfScpCiAgICAgICAgYWxpZ25lZCA9IChzaXplICsgTUlCIC0gMSkgLy8gTUlCICogTUlCCiAgICAgICAgd3JpdGVyLmRhdGEoZGF0YSArIGJ5dGVzKGFsaWduZWQgLSBzaXplKSkKICAgICAgICBwb3NpdGlvbiArPSBhbGlnbmVkCiAgICAgICAgb2JqZWN0X2VudHJpZXMuYXBwZW5kKChuYW1lLCBvZmZzZXQsIHNpemUsIGRpZ2VzdC5kaWdlc3QoKSkpCiAgICAgICAgcHJpbnQoZidvYmplY3Qge25hbWV9OiB7c2l6ZX0gYnl0ZXMgYXQge29mZnNldDojeH0gc2hhMjU2IHtkaWdlc3QuaGV4ZGlnZXN0KCl9IChtYXRjaGVzKScsIGZsdXNoPVRydWUpCiAgICB3cml0ZXIuemVyb3MoKHBhcnRpdGlvbiAtIHRvdGFsKSAvLyBCTE9DSykKICAgIGhlYWRlciA9IGJ5dGVhcnJheSg0MDk2KQogICAgaGVhZGVyWzA6OF0gPSBiJ1NITkdST09UJwogICAgc3RydWN0LnBhY2tfaW50bygnPElJUScsIGhlYWRlciwgOCwgMiBpZiBvYmplY3RfZW50cmllcyBlbHNlIDEsIGxlbihlbnRyaWVzKSArIGxlbihvYmplY3RfZW50cmllcyksIHRvdGFsKQogICAgcm93cyA9IFsoZSwgNTEyLCAxKSBmb3IgZSBpbiBlbnRyaWVzXSArIFsoZSwgNDA5NiwgMykgZm9yIGUgaW4gb2JqZWN0X2VudHJpZXNdCiAgICBmb3IgaW5kZXgsICgobmFtZSwgb2Zmc2V0LCBzaXplLCBkaWdlc3QpLCBibG9jaywgZmxhZ3MpIGluIGVudW1lcmF0ZShyb3dzKToKICAgICAgICBzdHJ1Y3QucGFja19pbnRvKCc8MzJzUVFJSTMyczQwcycsIGhlYWRlciwgMjQgKyAxMjggKiBpbmRleCwgbmFtZS5lbmNvZGUoKSwgb2Zmc2V0LCBzaXplLCBibG9jaywgZmxhZ3MsIGRpZ2VzdCwgYnl0ZXMoNDApKQogICAgaGVhZGVyWzQwNjQ6NDA5Nl0gPSBoYXNobGliLnNoYTI1NihieXRlcyhoZWFkZXJbOjQwNjRdKSkuZGlnZXN0KCkKICAgIGlmIGhhc2hsaWIuc2hhMjU2KGJ5dGVzKGhlYWRlcikpLmhleGRpZ2VzdCgpICE9IHBpbnNbJ21hbmlmZXN0X3NoYTI1NiddOgogICAgICAgIHN5cy5leGl0KCdtYW5pZmVzdCBkaWZmZXJzIGZyb20gdGhlIHBpbicpCiAgICB3cml0ZXIuY2xvc2UoKQogICAgd2l0aCBvcGVuKG91dHB1dCwgJ3IrYicpIGFzIGY6CiAgICAgICAgZi5zZWVrKDI4ICsgMTIpCiAgICAgICAgZi53cml0ZShieXRlcyhoZWFkZXIpKQogICAgcHJpbnQoZid7b3V0cHV0fTogcGFydGl0aW9uIHtwYXJ0aXRpb259IGJ5dGVzLCByb290IGltYWdlIHt0b3RhbH0gYnl0ZXMsIG1hbmlmZXN0IHtwaW5zWyJtYW5pZmVzdF9zaGEyNTYiXX0gKG1hdGNoZXMpJykKCgppZiBfX25hbWVfXyA9PSAnX19tYWluX18nOgogICAgbWFpbigpCg==
+#!/usr/bin/env python3
+"""Stream a whole-partition Android sparse image for sheng's userdata, without an intermediate raw file.
+
+Content, byte for byte as scripts/unixnu/userdata.py lays it out: SHNGROOT manifest at 0, window OS at 1 MiB, window SystemOS
+after it, then any further windows (macOS: App) in the order of ROOT.json, each 1 MiB aligned; then zeros up to the end of the
+partition (the persistent Data store and the UFS log are cleared). Data objects (--object NAME=FILE, such as the
+<window>.vroot hash tables of header-only root policies) follow the windows, 1 MiB aligned, in a version 2 manifest.
+Zero 4 KiB blocks become FILL chunks (written as zeros), the rest RAW chunks. Each window's SHA-256 is checked against the
+earlier userdata-root.json, and the manifest's against its manifest_sha256.
+
+  make-userdata-full.py OS.dmg SYSTEMOS.dmg ROOT.json PARTITION_BYTES OUTPUT [WINDOW.dmg ...] [--object NAME=FILE ...]
+  make-userdata-full.py --raw USERDATA_ROOT.img PARTITION_BYTES OUTPUT
+  make-userdata-full.py --zstd USERDATA_ROOT.img.zst PARTITION_BYTES OUTPUT
+"""
+import hashlib
+import json
+import os
+import plistlib
+import re
+import struct
+import subprocess
+import sys
+
+BLOCK = 4096
+MIB = 1 << 20
+CHUNK = 8 * MIB
+RAW, FILL = 0xCAC1, 0xCAC2
+MAX_RAW = 4096
+ZERO = bytes(BLOCK)
+
+
+def image_size(dmg):
+    return plistlib.loads(subprocess.run(['hdiutil', 'imageinfo', '-plist', dmg], capture_output=True, check=True).stdout)['Size Information']['Total Bytes']
+
+
+def attach(dmg):
+    out = subprocess.run(['hdiutil', 'attach', '-nomount', '-readonly', '-noverify', '-noautofsck', dmg], capture_output=True, text=True, check=True).stdout
+    for line in out.splitlines():
+        m = re.match(r'(/dev/disk\d+)\s', line)
+        if m:
+            return m.group(1)
+    sys.exit('no device for ' + dmg)
+
+
+class Writer:
+    def __init__(self, path, total_blocks):
+        self.out = open(path, 'wb')
+        self.out.write(bytes(28))
+        self.total, self.chunks, self.blocks = total_blocks, 0, 0
+        self.raw, self.raw_blocks, self.zero_run = bytearray(), 0, 0
+
+    def flush_raw(self):
+        if self.raw_blocks:
+            self.out.write(struct.pack('<HHII', RAW, 0, self.raw_blocks, 12 + len(self.raw)) + self.raw)
+            self.chunks += 1
+            self.raw, self.raw_blocks = bytearray(), 0
+
+    def flush_zero(self):
+        if self.zero_run:
+            self.out.write(struct.pack('<HHII', FILL, 0, self.zero_run, 16) + bytes(4))
+            self.chunks += 1
+            self.zero_run = 0
+
+    def data(self, buffer):
+        assert len(buffer) % BLOCK == 0
+        for at in range(0, len(buffer), BLOCK):
+            block = buffer[at:at + BLOCK]
+            if block == ZERO:
+                self.flush_raw()
+                self.zero_run += 1
+            else:
+                self.flush_zero()
+                self.raw += block
+                self.raw_blocks += 1
+                if self.raw_blocks == MAX_RAW:
+                    self.flush_raw()
+        self.blocks += len(buffer) // BLOCK
+
+    def zeros(self, count):
+        self.flush_raw()
+        self.zero_run += count
+        self.blocks += count
+
+    def close(self):
+        self.flush_raw()
+        self.flush_zero()
+        assert self.blocks == self.total, (self.blocks, self.total)
+        self.out.seek(0)
+        self.out.write(struct.pack('<IHHHHIIII', 0xED26FF3A, 1, 0, 28, 12, BLOCK, self.total, self.chunks, 0))
+        self.out.close()
+
+
+def main():
+    if len(sys.argv) == 5 and sys.argv[1] in ('--raw', '--zstd'):
+        image, partition, output = sys.argv[2], int(sys.argv[3]), sys.argv[4]
+        compressed = sys.argv[1] == '--zstd'
+        if partition % BLOCK or os.path.realpath(image) == os.path.realpath(output):
+            sys.exit('require separate files and block-aligned sizes within the userdata partition')
+        writer = Writer(output, partition // BLOCK)
+        process = subprocess.Popen(['zstd', '-d', '--stdout', image], stdout=subprocess.PIPE) if compressed else None
+        source = process.stdout if process else open(image, 'rb')
+        size = 0
+        try:
+            for data in iter(lambda: source.read(CHUNK), b''):
+                size += len(data)
+                if len(data) % BLOCK or size > partition:
+                    raise ValueError('root image exceeds the partition or ends within a block')
+                writer.data(data)
+            if process and process.wait():
+                raise ValueError('zstd decompression failed')
+        except BaseException:
+            if process and process.poll() is None:
+                process.terminate()
+                process.wait()
+            writer.out.close()
+            os.unlink(output)
+            raise
+        finally:
+            source.close()
+        writer.zeros((partition - size) // BLOCK)
+        writer.close()
+        print(f'{output}: root {size} bytes, partition {partition} bytes, remaining blocks filled with zeros')
+        return
+    os_dmg, sys_dmg, root_json, partition, output = sys.argv[1], sys.argv[2], sys.argv[3], int(sys.argv[4]), sys.argv[5]
+    pins = json.load(open(root_json))
+    extra, object_specs = sys.argv[6:], []
+    while '--object' in extra:
+        at = extra.index('--object')
+        object_specs.append(extra[at + 1])
+        del extra[at:at + 2]
+    dmgs = [os_dmg, sys_dmg] + extra
+    if len(dmgs) != len(pins['windows']):
+        sys.exit(f'{root_json} has {len(pins["windows"])} windows; give one disk image for each')
+    layout, cursor = [], MIB
+    for pin, dmg in zip(pins['windows'], dmgs):
+        name = pin['name']
+        size = image_size(dmg)
+        layout.append((name, dmg, cursor, size))
+        cursor += (size + MIB - 1) // MIB * MIB
+    objects = []
+    for spec in object_specs:
+        name, _, path = spec.partition('=')
+        size = os.path.getsize(path)
+        objects.append((name, path, cursor, size))
+        cursor += (size + MIB - 1) // MIB * MIB
+    if [(n, o, s) for n, _, o, s in objects] != [(o['name'], o['offset'], o['size']) for o in pins.get('objects', [])]:
+        sys.exit(f'objects differ from {root_json}')
+    total = cursor
+    for (name, _, offset, size), pin in zip(layout, pins['windows']):
+        if (name, offset, size) != (pin['name'], pin['offset'], pin['size']):
+            sys.exit(f'layout differs from {root_json}: {name} {offset} {size}')
+    if total != pins['image_bytes'] or partition % BLOCK or partition < total:
+        sys.exit('bad sizes')
+    writer = Writer(output, partition // BLOCK)
+    # Block 0: a RAW chunk right after the file header, overwritten in place with the manifest at the end; then the 1 MiB padding.
+    writer.out.write(struct.pack('<HHII', RAW, 0, 1, 12 + BLOCK) + ZERO)
+    writer.chunks += 1
+    writer.blocks += 1
+    writer.zeros(MIB // BLOCK - 1)
+    entries = []
+    position = MIB
+    for name, dmg, offset, size in layout:
+        assert position == offset
+        device = attach(dmg)
+        try:
+            digest, done = hashlib.sha256(), 0
+            with open(device.replace('/dev/disk', '/dev/rdisk'), 'rb', buffering=0) as handle:
+                while done < size:
+                    want = min(CHUNK, size - done)
+                    data = handle.read(want)
+                    if len(data) != want:
+                        sys.exit(f'short read {name} at {done}')
+                    digest.update(data)
+                    if len(data) % BLOCK:
+                        data += bytes(BLOCK - len(data) % BLOCK)
+                    writer.data(data)
+                    done += want
+        finally:
+            subprocess.run(['hdiutil', 'detach', device], capture_output=True)
+        written = (size + BLOCK - 1) // BLOCK * BLOCK
+        aligned = (size + MIB - 1) // MIB * MIB
+        writer.zeros((aligned - written) // BLOCK)
+        position += aligned
+        pin = next(w for w in pins['windows'] if w['name'] == name)
+        if digest.hexdigest() != pin['sha256']:
+            sys.exit(f'{name} sha256 {digest.hexdigest()} differs from the pin {pin["sha256"]}')
+        entries.append((name, offset, size, digest.digest()))
+        print(f'{name}: {size} bytes at {offset:#x} sha256 {digest.hexdigest()} (matches)', flush=True)
+    object_entries = []
+    for name, path, offset, size in objects:
+        assert position == offset
+        data = open(path, 'rb').read()
+        digest = hashlib.sha256(data)
+        pin = next(o for o in pins['objects'] if o['name'] == name)
+        if digest.hexdigest() != pin['sha256']:
+            sys.exit(f'object {name} sha256 {digest.hexdigest()} differs from the pin {pin["sha256"]}')
+        aligned = (size + MIB - 1) // MIB * MIB
+        writer.data(data + bytes(aligned - size))
+        position += aligned
+        object_entries.append((name, offset, size, digest.digest()))
+        print(f'object {name}: {size} bytes at {offset:#x} sha256 {digest.hexdigest()} (matches)', flush=True)
+    writer.zeros((partition - total) // BLOCK)
+    header = bytearray(4096)
+    header[0:8] = b'SHNGROOT'
+    struct.pack_into('<IIQ', header, 8, 2 if object_entries else 1, len(entries) + len(object_entries), total)
+    rows = [(e, 512, 1) for e in entries] + [(e, 4096, 3) for e in object_entries]
+    for index, ((name, offset, size, digest), block, flags) in enumerate(rows):
+        struct.pack_into('<32sQQII32s40s', header, 24 + 128 * index, name.encode(), offset, size, block, flags, digest, bytes(40))
+    header[4064:4096] = hashlib.sha256(bytes(header[:4064])).digest()
+    if hashlib.sha256(bytes(header)).hexdigest() != pins['manifest_sha256']:
+        sys.exit('manifest differs from the pin')
+    writer.close()
+    with open(output, 'r+b') as f:
+        f.seek(28 + 12)
+        f.write(bytes(header))
+    print(f'{output}: partition {partition} bytes, root image {total} bytes, manifest {pins["manifest_sha256"]} (matches)')
+
+
+if __name__ == '__main__':
+    main()

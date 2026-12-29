@@ -1,1 +1,103 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KLyogRXhhY3QgMToxIGludGVnZXIgUTUuMjcgcG9ydCBvZiBTaGFya3lXT0EgcWNvbV9zcGtfZXEuaCAob2ZmaWNpYWwgWGlhb21pIHNoZW5nCiAqIG9kbS9ldGMvZG9sYnkvZGF4LWRlZmF1bHQueG1sIHNwZWFrZXJfbGFuZHNjYXBlLCA0OCBrSHogNy1zdGFnZSBiaXF1YWQgZml0LAogKiAtMi4xNiBkQiBwcmUtZ2FpbiwgYW5kIHRyYW5zcGFyZW50IGFzeW1wdG90aWMgc29mdC1jbGlwcGVyIGFib3ZlIC0xLjE2IGRCRlMpLgogKgogKiBVc2VkIHN0cmljdGx5IG9uIHRoZSBsZWdhY3kgbm8tbWFuaWZlc3QgSTJTIGJ5cGFzcyByb3V0ZSAoIWdBdWRpby5zdG9ja0dyYXBocykuCiAqIE5ldmVyIHJ1biBvbiB0aGUgc3RvY2sgQXVkaW9SZWFjaCByb3V0ZSwgd2hpY2ggYWxyZWFkeSBleGVjdXRlcyBvZmZpY2lhbCBEb2xieSBEQVAuICovCiNpZm5kZWYgU0hFTkdfU1RPQ0tfRkFMTEJBQ0tfRVFfSAojZGVmaW5lIFNIRU5HX1NUT0NLX0ZBTExCQUNLX0VRX0gKI2luY2x1ZGUgPHN0ZGRlZi5oPgojaW5jbHVkZSA8c3RkaW50Lmg+CiNpZmRlZiBfX2NwbHVzcGx1cwpleHRlcm4gIkMiIHsKI2VuZGlmCgojZGVmaW5lIFNIRU5HX0ZCX0VRX1NUQUdFUyA3dQojZGVmaW5lIFNIRU5HX0ZCX0VRX1FTSElGVCAyN3UKI2RlZmluZSBTSEVOR19GQl9FUV9QUkVHQUlOX1ExNSAyNTU2NnUgLyogcm91bmQoMTBeKC0yLjE2LzIwKSAqIDMyNzY4KSAqLwojZGVmaW5lIFNIRU5HX0ZCX0VRX1NPRlRDTElQX0tORUUgMjg2NzJMTAojZGVmaW5lIFNIRU5HX0ZCX0VRX1NPRlRDTElQX0hFQURST09NIDQwOTVMTAoKdHlwZWRlZiBzdHJ1Y3QgewogICAgaW50MzJfdCBiMCwgYjEsIGIyLCBtYTEsIG1hMjsgLyogbWExID0gLWExLCBtYTIgPSAtYTIgKi8KfSBTaGVuZ0ZiQmlxdWFkUTI3OwoKdHlwZWRlZiBzdHJ1Y3QgewogICAgaW50NjRfdCB6MVsyXVtTSEVOR19GQl9FUV9TVEFHRVNdOwogICAgaW50NjRfdCB6MlsyXVtTSEVOR19GQl9FUV9TVEFHRVNdOwp9IFNoZW5nRmJFcVN0YXRlOwoKI2lmZGVmIF9fQVBQTEVfXwojZGVmaW5lIFNIRU5HX0ZCRVFfUk9fQ09OU1QgX19hdHRyaWJ1dGVfXygoc2VjdGlvbigiX19EQVRBX0NPTlNULF9fY29uc3QiKSkpCiNlbHNlCiNkZWZpbmUgU0hFTkdfRkJFUV9ST19DT05TVAojZW5kaWYKc3RhdGljIGNvbnN0IFNoZW5nRmJCaXF1YWRRMjcga1NoZW5nRmJFcVN0YWdlc1tTSEVOR19GQl9FUV9TVEFHRVNdIFNIRU5HX0ZCRVFfUk9fQ09OU1QgPSB7CiAgICB7ICAxMzM2OTkwNzYsIC0yNjczOTgxNTIsICAxMzM2OTkwNzYsICAyNjczOTYxMzIsIC0xMzMxODI0NDUgfSwgLyogSFAgICA0MiBIeiAgMC4wIGRCIFE9MC43MSAqLwogICAgeyAgMTM0NTE3ODcwLCAtMjY1MTUwNzQ4LCAgMTMwNzMzMDg4LCAgMjY1MTUwNzQ4LCAtMTMxMDMzMjMxIH0sIC8qIFBLICAyMTAgSHogKzEuNSBkQiBRPTEuMDUgKi8KICAgIHsgIDEzMDgzNzc2NCwgLTI1NDY0MDA2NiwgIDEyNDM0ODY3NiwgIDI1NDY0MDA2NiwgLTEyMDk2ODcxMiB9LCAvKiBQSyAgNTAwIEh6IC02LjIgZEIgUT0wLjkwICovCiAgICB7ICAxMzg4MDgwOTksIC0yMzA1MzUzMTMsICAxMDIxMDA2NjUsICAyMzA1MzUzMTMsIC0xMDY2OTEwMzYgfSwgLyogUEsgMjI1MCBIeiArMi41IGRCIFE9MS4xMCAqLwogICAgeyAgMTMwNDMzMzEyLCAtMTkzODI3NzIyLCAgMTA2NjUxMTUyLCAgMTkzODI3NzIyLCAtMTAyODY2NzM2IH0sIC8qIFBLIDQ2ODggSHogLTIuNCBkQiBRPTIuNTAgKi8KICAgIHsgIDExOTA2MjU3OCwgIC03ODAwMDAxOCwgICA4NDc2MTI5MiwgICA3ODAwMDAxOCwgIC02OTYwNjE0MiB9LCAvKiBQSyA5MDAwIEh6IC01LjUgZEIgUT0yLjAwICovCiAgICB7ICAgNzc4OTQxMDAsICAtMzAxNzY3ODIsICAgMjE5MjQ2NjgsICAxMTQwODAzMDcsICAtNDk1MDQ1NjUgfSwgLyogSFMgODIwMCBIeiAtNy4yIGRCIFE9MC44NSAqLwp9OwoKc3RhdGljIGlubGluZSB2b2lkIHNoZW5nX2ZiX2VxX3Jlc2V0KFNoZW5nRmJFcVN0YXRlICpzdCkKewogICAgdWludDhfdCAqcCA9ICh1aW50OF90ICopc3Q7CiAgICBmb3IgKHNpemVfdCBpID0gMDsgaSA8IHNpemVvZigqc3QpOyArK2kpIHBbaV0gPSAwdTsKfQoKc3RhdGljIGlubGluZSBpbnQ2NF90IHNoZW5nX2ZiX3JzaGlmdF9yb3VuZChpbnQ2NF90IHYsIHVuc2lnbmVkIHNoaWZ0KQp7CiAgICBjb25zdCBpbnQ2NF90IGhhbGYgPSAoaW50NjRfdCkxIDw8IChzaGlmdCAtIDF1KTsKICAgIGlmICh2ID49IDApIHJldHVybiAoaW50NjRfdCkoKCh1aW50NjRfdCl2ICsgKHVpbnQ2NF90KWhhbGYpID4+IHNoaWZ0KTsKICAgIGNvbnN0IHVpbnQ2NF90IG1hZyA9ICh1aW50NjRfdCkoLSh2ICsgMSkpICsgMVVMTDsKICAgIHJldHVybiAtKGludDY0X3QpKChtYWcgKyAodWludDY0X3QpaGFsZikgPj4gc2hpZnQpOwp9CgpzdGF0aWMgaW5saW5lIGludDY0X3Qgc2hlbmdfZmJfYmlxdWFkX3N0ZXAoY29uc3QgU2hlbmdGYkJpcXVhZFEyNyAqYywgaW50NjRfdCB4LCBpbnQ2NF90ICp6MSwgaW50NjRfdCAqejIpCnsKICAgIGNvbnN0IGludDY0X3QgeSA9IHNoZW5nX2ZiX3JzaGlmdF9yb3VuZCgoaW50NjRfdCljLT5iMCAqIHgsIFNIRU5HX0ZCX0VRX1FTSElGVCkgKyAqejE7CiAgICBjb25zdCBpbnQ2NF90IG56MSA9IHNoZW5nX2ZiX3JzaGlmdF9yb3VuZCgoaW50NjRfdCljLT5iMSAqIHggKyAoaW50NjRfdCljLT5tYTEgKiB5LCBTSEVOR19GQl9FUV9RU0hJRlQpICsgKnoyOwogICAgY29uc3QgaW50NjRfdCBuejIgPSBzaGVuZ19mYl9yc2hpZnRfcm91bmQoKGludDY0X3QpYy0+YjIgKiB4ICsgKGludDY0X3QpYy0+bWEyICogeSwgU0hFTkdfRkJfRVFfUVNISUZUKTsKICAgICp6MSA9IG56MTsKICAgICp6MiA9IG56MjsKICAgIHJldHVybiB5Owp9CgpzdGF0aWMgaW5saW5lIGludDE2X3Qgc2hlbmdfZmJfc29mdGNsaXAoaW50NjRfdCB4KQp7CiAgICBpZiAoeCA+IFNIRU5HX0ZCX0VRX1NPRlRDTElQX0tORUUpIHsKICAgICAgICBjb25zdCBpbnQ2NF90IGQgPSB4IC0gU0hFTkdfRkJfRVFfU09GVENMSVBfS05FRTsKICAgICAgICBjb25zdCBpbnQ2NF90IG91dCA9IFNIRU5HX0ZCX0VRX1NPRlRDTElQX0tORUUgKyAoZCAqIFNIRU5HX0ZCX0VRX1NPRlRDTElQX0hFQURST09NKSAvIChkICsgU0hFTkdfRkJfRVFfU09GVENMSVBfSEVBRFJPT00pOwogICAgICAgIHJldHVybiAoaW50MTZfdCkob3V0ID4gMzI3NjdMTCA/IDMyNzY3TEwgOiBvdXQpOwogICAgfQogICAgaWYgKHggPCAtU0hFTkdfRkJfRVFfU09GVENMSVBfS05FRSkgewogICAgICAgIGNvbnN0IGludDY0X3QgZCA9ICgteCkgLSBTSEVOR19GQl9FUV9TT0ZUQ0xJUF9LTkVFOwogICAgICAgIGNvbnN0IGludDY0X3Qgb3V0ID0gLShTSEVOR19GQl9FUV9TT0ZUQ0xJUF9LTkVFICsgKGQgKiBTSEVOR19GQl9FUV9TT0ZUQ0xJUF9IRUFEUk9PTSkgLyAoZCArIFNIRU5HX0ZCX0VRX1NPRlRDTElQX0hFQURST09NKSk7CiAgICAgICAgcmV0dXJuIChpbnQxNl90KShvdXQgPCAtMzI3NjdMTCA/IC0zMjc2N0xMIDogb3V0KTsKICAgIH0KICAgIHJldHVybiAoaW50MTZfdCl4Owp9CgovKiBQcm9jZXNzIGludGVybGVhdmVkIDE2LWJpdCBzdGVyZW8gNDgga0h6IGZyYW1lcyBpbi1wbGFjZS4gKi8Kc3RhdGljIGlubGluZSB2b2lkIHNoZW5nX2ZiX2VxX3Byb2Nlc3MoU2hlbmdGYkVxU3RhdGUgKnN0LCBpbnQxNl90ICpwY20sIHVpbnQzMl90IGZyYW1lcykKewogICAgZm9yICh1aW50MzJfdCBpID0gMDsgaSA8IGZyYW1lczsgKytpKSB7CiAgICAgICAgZm9yICh1bnNpZ25lZCBjaCA9IDA7IGNoIDwgMnU7ICsrY2gpIHsKICAgICAgICAgICAgLyogU2NhbGUgUzE2IHRvIFExNiBhbmQgYXBwbHkgLTIuMTYgZEIgcHJlLWdhaW4uICovCiAgICAgICAgICAgIGludDY0X3QgeCA9IChpbnQ2NF90KXBjbVsydSAqIGkgKyBjaF0gKiAoaW50NjRfdClTSEVOR19GQl9FUV9QUkVHQUlOX1ExNSAqIDJMTDsKICAgICAgICAgICAgZm9yICh1bnNpZ25lZCBzID0gMDsgcyA8IFNIRU5HX0ZCX0VRX1NUQUdFUzsgKytzKSB7CiAgICAgICAgICAgICAgICB4ID0gc2hlbmdfZmJfYmlxdWFkX3N0ZXAoJmtTaGVuZ0ZiRXFTdGFnZXNbc10sIHgsICZzdC0+ejFbY2hdW3NdLCAmc3QtPnoyW2NoXVtzXSk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcGNtWzJ1ICogaSArIGNoXSA9IHNoZW5nX2ZiX3NvZnRjbGlwKHNoZW5nX2ZiX3JzaGlmdF9yb3VuZCh4LCAxNnUpKTsKICAgICAgICB9CiAgICB9Cn0KCiNpZmRlZiBfX2NwbHVzcGx1cwp9CiNlbmRpZgojZW5kaWYK
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+/* Exact 1:1 integer Q5.27 port of SharkyWOA qcom_spk_eq.h (official Xiaomi sheng
+ * odm/etc/dolby/dax-default.xml speaker_landscape, 48 kHz 7-stage biquad fit,
+ * -2.16 dB pre-gain, and transparent asymptotic soft-clipper above -1.16 dBFS).
+ *
+ * Used strictly on the legacy no-manifest I2S bypass route (!gAudio.stockGraphs).
+ * Never run on the stock AudioReach route, which already executes official Dolby DAP. */
+#ifndef SHENG_STOCK_FALLBACK_EQ_H
+#define SHENG_STOCK_FALLBACK_EQ_H
+#include <stddef.h>
+#include <stdint.h>
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+#define SHENG_FB_EQ_STAGES 7u
+#define SHENG_FB_EQ_QSHIFT 27u
+#define SHENG_FB_EQ_PREGAIN_Q15 25566u /* round(10^(-2.16/20) * 32768) */
+#define SHENG_FB_EQ_SOFTCLIP_KNEE 28672LL
+#define SHENG_FB_EQ_SOFTCLIP_HEADROOM 4095LL
+
+typedef struct {
+    int32_t b0, b1, b2, ma1, ma2; /* ma1 = -a1, ma2 = -a2 */
+} ShengFbBiquadQ27;
+
+typedef struct {
+    int64_t z1[2][SHENG_FB_EQ_STAGES];
+    int64_t z2[2][SHENG_FB_EQ_STAGES];
+} ShengFbEqState;
+
+#ifdef __APPLE__
+#define SHENG_FBEQ_RO_CONST __attribute__((section("__DATA_CONST,__const")))
+#else
+#define SHENG_FBEQ_RO_CONST
+#endif
+static const ShengFbBiquadQ27 kShengFbEqStages[SHENG_FB_EQ_STAGES] SHENG_FBEQ_RO_CONST = {
+    {  133699076, -267398152,  133699076,  267396132, -133182445 }, /* HP   42 Hz  0.0 dB Q=0.71 */
+    {  134517870, -265150748,  130733088,  265150748, -131033231 }, /* PK  210 Hz +1.5 dB Q=1.05 */
+    {  130837764, -254640066,  124348676,  254640066, -120968712 }, /* PK  500 Hz -6.2 dB Q=0.90 */
+    {  138808099, -230535313,  102100665,  230535313, -106691036 }, /* PK 2250 Hz +2.5 dB Q=1.10 */
+    {  130433312, -193827722,  106651152,  193827722, -102866736 }, /* PK 4688 Hz -2.4 dB Q=2.50 */
+    {  119062578,  -78000018,   84761292,   78000018,  -69606142 }, /* PK 9000 Hz -5.5 dB Q=2.00 */
+    {   77894100,  -30176782,   21924668,  114080307,  -49504565 }, /* HS 8200 Hz -7.2 dB Q=0.85 */
+};
+
+static inline void sheng_fb_eq_reset(ShengFbEqState *st)
+{
+    uint8_t *p = (uint8_t *)st;
+    for (size_t i = 0; i < sizeof(*st); ++i) p[i] = 0u;
+}
+
+static inline int64_t sheng_fb_rshift_round(int64_t v, unsigned shift)
+{
+    const int64_t half = (int64_t)1 << (shift - 1u);
+    if (v >= 0) return (int64_t)(((uint64_t)v + (uint64_t)half) >> shift);
+    const uint64_t mag = (uint64_t)(-(v + 1)) + 1ULL;
+    return -(int64_t)((mag + (uint64_t)half) >> shift);
+}
+
+static inline int64_t sheng_fb_biquad_step(const ShengFbBiquadQ27 *c, int64_t x, int64_t *z1, int64_t *z2)
+{
+    const int64_t y = sheng_fb_rshift_round((int64_t)c->b0 * x, SHENG_FB_EQ_QSHIFT) + *z1;
+    const int64_t nz1 = sheng_fb_rshift_round((int64_t)c->b1 * x + (int64_t)c->ma1 * y, SHENG_FB_EQ_QSHIFT) + *z2;
+    const int64_t nz2 = sheng_fb_rshift_round((int64_t)c->b2 * x + (int64_t)c->ma2 * y, SHENG_FB_EQ_QSHIFT);
+    *z1 = nz1;
+    *z2 = nz2;
+    return y;
+}
+
+static inline int16_t sheng_fb_softclip(int64_t x)
+{
+    if (x > SHENG_FB_EQ_SOFTCLIP_KNEE) {
+        const int64_t d = x - SHENG_FB_EQ_SOFTCLIP_KNEE;
+        const int64_t out = SHENG_FB_EQ_SOFTCLIP_KNEE + (d * SHENG_FB_EQ_SOFTCLIP_HEADROOM) / (d + SHENG_FB_EQ_SOFTCLIP_HEADROOM);
+        return (int16_t)(out > 32767LL ? 32767LL : out);
+    }
+    if (x < -SHENG_FB_EQ_SOFTCLIP_KNEE) {
+        const int64_t d = (-x) - SHENG_FB_EQ_SOFTCLIP_KNEE;
+        const int64_t out = -(SHENG_FB_EQ_SOFTCLIP_KNEE + (d * SHENG_FB_EQ_SOFTCLIP_HEADROOM) / (d + SHENG_FB_EQ_SOFTCLIP_HEADROOM));
+        return (int16_t)(out < -32767LL ? -32767LL : out);
+    }
+    return (int16_t)x;
+}
+
+/* Process interleaved 16-bit stereo 48 kHz frames in-place. */
+static inline void sheng_fb_eq_process(ShengFbEqState *st, int16_t *pcm, uint32_t frames)
+{
+    for (uint32_t i = 0; i < frames; ++i) {
+        for (unsigned ch = 0; ch < 2u; ++ch) {
+            /* Scale S16 to Q16 and apply -2.16 dB pre-gain. */
+            int64_t x = (int64_t)pcm[2u * i + ch] * (int64_t)SHENG_FB_EQ_PREGAIN_Q15 * 2LL;
+            for (unsigned s = 0; s < SHENG_FB_EQ_STAGES; ++s) {
+                x = sheng_fb_biquad_step(&kShengFbEqStages[s], x, &st->z1[ch][s], &st->z2[ch][s]);
+            }
+            pcm[2u * i + ch] = sheng_fb_softclip(sheng_fb_rshift_round(x, 16u));
+        }
+    }
+}
+
+#ifdef __cplusplus
+}
+#endif
+#endif

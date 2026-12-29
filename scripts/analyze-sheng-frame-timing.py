@@ -1,1 +1,117 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJBbmFseXplIGV4aXN0aW5nIFVGUyB0ZXh0IHNuYXBzaG90cyBvZmZsaW5lOyBuZXZlciBvcGVyYXRlcyB0aGUgZGV2aWNlLgoKVGhlIEsgcmVjb3JkcycgaGlzdG9yaWNhbCBgZ3B1PWAgZmllbGQgaXMgQ1BVIGNvbW1pdC10by1jb21wbGV0aW9uLWNhbGxiYWNrIHRpbWUsCm5vdCBHUFUgdGltZXN0YW1wLXF1ZXJ5IHRpbWUuIFcgcmVjb3JkcyByZXBvcnQgc3dhcCBzdWJtaXNzaW9uL2NvcHkgY29tcGxldGlvbiwKbm90IHBhbmVsIHByZXNlbnRhdGlvbi4gU3BhcnNlIHJpbmcgc25hcHNob3RzIGFuZCBpZGxlIGdhcHMgY2Fubm90IHF1YWxpZnkgRlBTLgoiIiIKaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBoYXNobGliCmltcG9ydCBqc29uCmltcG9ydCBtYXRoCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgcmUKaW1wb3J0IHN0YXRpc3RpY3MKCkNPTU1BTkQgPSByZS5jb21waWxlKHInXksoXGQrKSB0PShcZCspXC4oXGR7M30pcyBycChcZCspIGRyKFxkKykga3B4KFxkKykgY3MoXGQrKSBibChcZCspKD86IG5wKFxkKykgZ3B1PXwgY3RjPSkoXGQrKXVzJCcsIHJlLk0pClNXQVAgPSByZS5jb21waWxlKHInXlcoXGQrKSB0PShcZCspXC4oXGR7M30pcyBcKyhcZCspbXMgb2ZmZXI9KC0/XGQrKW1zIGRvbmU9KC0/XGQrKW1zJCcsIHJlLk0pClBIQVNFID0gcmUuY29tcGlsZShyJ15FKFxkKykgYWdlPShcZCspdXMgc2NoZWR1bGVkPSgtP1xkKyl1cyQnLCByZS5NKQoKCmRlZiBkaXN0cmlidXRpb24odmFsdWVzLCBidWRnZXRfdXM9Tm9uZSk6CiAgICBvcmRlcmVkID0gc29ydGVkKHZhbHVlcykKICAgIHJlc3VsdCA9IHsnc2FtcGxlcyc6IGxlbihvcmRlcmVkKX0KICAgIGlmIG5vdCBvcmRlcmVkOgogICAgICAgIHJldHVybiByZXN1bHQKICAgIHJlc3VsdC51cGRhdGUobWluPW1pbihvcmRlcmVkKSwgbWVkaWFuPXN0YXRpc3RpY3MubWVkaWFuKG9yZGVyZWQpLAogICAgICAgICAgICAgICAgICBwOTU9b3JkZXJlZFttYXRoLmNlaWwobGVuKG9yZGVyZWQpICogLjk1KSAtIDFdLCBtYXg9bWF4KG9yZGVyZWQpKQogICAgaWYgYnVkZ2V0X3VzIGlzIG5vdCBOb25lOgogICAgICAgIHJlc3VsdFsnb3Zlcl8xMjBoel9idWRnZXQnXSA9IHN1bSh2ID4gYnVkZ2V0X3VzIGZvciB2IGluIG9yZGVyZWQpCiAgICByZXR1cm4gcmVzdWx0CgoKZGVmIGFuYWx5emUodGV4dCk6CiAgICAjIEVhY2ggc25hcHNob3QgcmVwcmludHMgdGhlIHJpbmdzLiBMYXN0IG9ic2VydmF0aW9uIHdpbnMsIGluY2x1ZGluZyBhIGxhdGVyIGNhbGxiYWNrCiAgICAjIHJlcGxhY2luZyBhbiBpbml0aWFsbHkgemVybyBjb21wbGV0aW9uIHRpbWUuIE5ldmVyIGNvdW50IHRoZSByZXByaW50cyBhcyBuZXcgd29yay4KICAgIGNvbW1hbmRzLCBzd2FwcyA9IHt9LCB7fQogICAgZm9yIG0gaW4gQ09NTUFORC5maW5kaXRlcih0ZXh0KToKICAgICAgICBuLCBzZWMsIG1zLCBwYXNzZXMsIGRyYXdzLCBrcHgsIGRpc3BhdGNoZXMsIGJsaXRzLCBwaXBlbGluZXMsIHVzID0gW2ludCh2KSBpZiB2IGlzIG5vdCBOb25lIGVsc2UgTm9uZSBmb3IgdiBpbiBtLmdyb3VwcygpXQogICAgICAgIGNvbW1hbmRzW25dID0gZGljdChjb21taXRfbXM9c2VjICogMTAwMCArIG1zLCBwYXNzZXM9cGFzc2VzLCBkcmF3cz1kcmF3cywKICAgICAgICAgICAgICAgICAgICAgICAgICAga3B4PWtweCwgZGlzcGF0Y2hlcz1kaXNwYXRjaGVzLCBibGl0cz1ibGl0cywKICAgICAgICAgICAgICAgICAgICAgICAgICAgbmV3X21ldGFsX3BpcGVsaW5lX3N0YXRlcz1waXBlbGluZXMsIGNvbW1pdF90b19jYWxsYmFja191cz11cywKICAgICAgICAgICAgICAgICAgICAgICAgICAgc2NvcGU9J3YxX2dsb2JhbF9kZWx0YXMnIGlmIHBpcGVsaW5lcyBpcyBub3QgTm9uZSBlbHNlICd2Ml9wZXJfYnVmZmVyX2FwaV9jYWxscycpCiAgICBmb3IgbSBpbiBTV0FQLmZpbmRpdGVyKHRleHQpOgogICAgICAgIG4sIHNlYywgbXMsIGdhcCwgb2ZmZXIsIGRvbmUgPSBtYXAoaW50LCBtLmdyb3VwcygpKQogICAgICAgIHN3YXBzW25dID0gZGljdChzdWJtaXR0ZWRfbXM9c2VjICogMTAwMCArIG1zLCByZXBvcnRlZF9nYXBfbXM9Z2FwLAogICAgICAgICAgICAgICAgICAgICAgICBvZmZlcl9tcz1vZmZlciwgY29weV9kb25lX21zPWRvbmUpCiAgICBidWRnZXQgPSAxXzAwMF8wMDAgLyAxMjAKICAgIHBoYXNlcyA9IHtpbnQobVsxXSk6IChpbnQobVsyXSksIGludChtWzNdKSkgZm9yIG0gaW4gUEhBU0UuZmluZGl0ZXIodGV4dCl9CiAgICBjb21wbGV0ZWQgPSBbYyBmb3IgYyBpbiBjb21tYW5kcy52YWx1ZXMoKSBpZiBjWydjb21taXRfdG9fY2FsbGJhY2tfdXMnXSA+IDBdCiAgICByZW5kZXIgPSBbYyBmb3IgYyBpbiBjb21wbGV0ZWQgaWYgY1sncGFzc2VzJ10gPiAwXQogICAgbXVsdGlwYXNzID0gW2MgZm9yIGMgaW4gcmVuZGVyIGlmIGNbJ3Bhc3NlcyddID49IDEwXQogICAgYmxpdCA9IFtjIGZvciBjIGluIGNvbXBsZXRlZCBpZiBub3QgY1sncGFzc2VzJ10gYW5kIGNbJ2JsaXRzJ10gPiAwXQogICAgZGVmIGNvc3RzKHJvd3MpOgogICAgICAgIHJldHVybiBkaXN0cmlidXRpb24oW2NbJ2NvbW1pdF90b19jYWxsYmFja191cyddIGZvciBjIGluIHJvd3NdLCBidWRnZXQpCiAgICByZXBvcnQgPSB7CiAgICAgICAgJ2V2aWRlbmNlJzogJ29mZmxpbmUgYW5hbHlzaXMgb2YgcHJldmlvdXNseSBjb2xsZWN0ZWQgaGFyZHdhcmUgdGV4dCBzbmFwc2hvdHMnLAogICAgICAgICdidWRnZXRfdXMnOiBidWRnZXQsCiAgICAgICAgJ2NvbW1hbmRzX29ic2VydmVkJzogbGVuKGNvbW1hbmRzKSwKICAgICAgICAnY29tbWFuZHNfd2l0aG91dF9jYWxsYmFja190aW1lJzogbGVuKGNvbW1hbmRzKSAtIGxlbihjb21wbGV0ZWQpLAogICAgICAgICdjb3VudGVyX3Njb3Blcyc6IHNvcnRlZCh7Y1snc2NvcGUnXSBmb3IgYyBpbiBjb21tYW5kcy52YWx1ZXMoKX0pLAogICAgICAgICdjb21tYW5kX2FnZV9iZWZvcmVfY29tbWl0X3VzX2luY2x1ZGluZ19jYWxsZXJfaWRsZSc6IGRpc3RyaWJ1dGlvbihbcFswXSBmb3IgbiwgcCBpbiBwaGFzZXMuaXRlbXMoKSBpZiBuIGluIGNvbW1hbmRzXSksCiAgICAgICAgJ2NvbW1pdF90b19zY2hlZHVsZWRfY2FsbGJhY2tfdXMnOiBkaXN0cmlidXRpb24oW3BbMV0gZm9yIG4sIHAgaW4gcGhhc2VzLml0ZW1zKCkgaWYgbiBpbiBjb21tYW5kcyBhbmQgcFsxXSA+PSAwXSksCiAgICAgICAgJ3JlbmRlcl9jb3VudGVyX3JlY29yZHNfY29tbWl0X3RvX2NhbGxiYWNrX3VzJzogY29zdHMocmVuZGVyKSwKICAgICAgICAnbXVsdGlwYXNzX2NvdW50ZXJfcmVjb3Jkc19jb21taXRfdG9fY2FsbGJhY2tfdXMnOiBjb3N0cyhtdWx0aXBhc3MpLAogICAgICAgICdibGl0X2NvdW50ZXJfcmVjb3Jkc19jb21taXRfdG9fY2FsbGJhY2tfdXMnOiBjb3N0cyhibGl0KSwKICAgICAgICAnbXVsdGlwYXNzX3JlY29yZHNfd2l0aF9ub19uZXdfbWV0YWxfcGlwZWxpbmVfc3RhdGUnOiBzdW0oY1snbmV3X21ldGFsX3BpcGVsaW5lX3N0YXRlcyddID09IDAgZm9yIGMgaW4gbXVsdGlwYXNzKSwKICAgICAgICAnc3dhcHNfb2JzZXJ2ZWQnOiBsZW4oc3dhcHMpLAogICAgICAgICdzd2FwX3JlcG9ydGVkX2dhcF9tc19pbmNsdWRpbmdfaWRsZSc6IGRpc3RyaWJ1dGlvbihbc1sncmVwb3J0ZWRfZ2FwX21zJ10gZm9yIHMgaW4gc3dhcHMudmFsdWVzKCkgaWYgc1sncmVwb3J0ZWRfZ2FwX21zJ10gPiAwXSksCiAgICAgICAgJ3N3YXBfb2ZmZXJfbXMnOiBkaXN0cmlidXRpb24oW3NbJ29mZmVyX21zJ10gZm9yIHMgaW4gc3dhcHMudmFsdWVzKCkgaWYgc1snb2ZmZXJfbXMnXSA+PSAwXSksCiAgICAgICAgJ3N3YXBfY29weV9kb25lX21zJzogZGlzdHJpYnV0aW9uKFtzWydjb3B5X2RvbmVfbXMnXSBmb3IgcyBpbiBzd2Fwcy52YWx1ZXMoKSBpZiBzWydjb3B5X2RvbmVfbXMnXSA+PSAwXSksCiAgICAgICAgJ3F1YWxpZmllc19zdGFibGVfMTIwZnBzJzogRmFsc2UsCiAgICAgICAgJ2xpbWl0YXRpb25zJzogWwogICAgICAgICAgICAnU3BhcnNlIHJpbmcgc25hcHNob3RzIG9taXQgd29yazsgc2FtcGxlIHBlcmNlbnRpbGVzIGFyZSBub3Qgd2hvbGUtcnVuIHBlcmNlbnRpbGVzLicsCiAgICAgICAgICAgICd2MSBLIHdvcmsgY291bnRzIGFyZSBnbG9iYWwgZGVsdGFzIGJldHdlZW4gY29tbWl0cyBvbiBtdWx0aXBsZSBxdWV1ZXM7IHYyIGNvdW50cyBiZWxvbmcgdG8gZWFjaCBidWZmZXIgYnV0IGNvdW50IEFQSSBjYWxscywgbm90IHByb3ZlbiBHUFUgb3BlcmF0aW9ucy4nLAogICAgICAgICAgICAnY29tbWl0LXRvLWNhbGxiYWNrIGluY2x1ZGVzIGhvc3Qgc3VibWlzc2lvbiwgcXVldWVpbmcgYW5kIGNhbGxiYWNrIGxhdGVuY3k7IGl0IGlzIG5vdCBwdXJlIEdQVSBleGVjdXRpb24gdGltZS4nLAogICAgICAgICAgICAnTm8gbmV3IE1ldGFsIHBpcGVsaW5lIHN0YXRlIGRvZXMgbm90IGV4Y2x1ZGUgYSBsYXRlciBWdWxrYW4gcGlwZWxpbmUgdmFyaWFudCBjb21waWxlLicsCiAgICAgICAgICAgICdTd2FwIGdhcHMgaW5jbHVkZSBpZGxlIHRpbWUuIEEgY29waWVkIGZyYW1lYnVmZmVyIGlzIG5vdCBldmlkZW5jZSBvZiBwYW5lbCB2Ymxhbmsgb3IgcHJlc2VudGF0aW9uLicsCiAgICAgICAgICAgICdObyBzeW5jaHJvbml6ZWQgaW5wdXQvcHJlc2VudGF0aW9uIHRyYWNlIG9yIGNvbGQvd2FybSBzaGFkZXItdmFyaWFudCBjb3ZlcmFnZTsgdGhpcyBsb2cgY2Fubm90IHF1YWxpZnkgMTIwIEZQUy4nLAogICAgICAgICAgICAnRSBhZ2UgaW5jbHVkZXMgaWRsZSB0aW1lIGJldHdlZW4gY29tbWFuZC1idWZmZXIgY3JlYXRpb24gYW5kIGNvbW1pdDsgaXQgaXMgbm90IENQVSBidXN5IHRpbWUuIHNjaGVkdWxlZD0tMSBtZWFucyBubyBzY2hlZHVsaW5nIGNhbGxiYWNrIG9ic2VydmVkLicsCiAgICAgICAgXSwKICAgIH0KICAgIGZvciBsYWJlbCwgcGF0dGVybiBpbiBbCiAgICAgICAgKCdtZXRhbF9waXBlbGluZV9jcmVhdGlvbicsIHInXlQgcGlwZWxpbmUgbj0oXGQrKSB0b3RhbD0oXGQrKW1zIG1heD0oXGQrKW1zJyksCiAgICAgICAgKCd2dWxrYW5fcGlwZWxpbmVfY3JlYXRpb24nLCByJ15WIHZrcGlwZSBuPShcZCspIHRvdGFsPShcZCspbXMgbWF4PShcZCspbXMnKSwKICAgIF06CiAgICAgICAgZm91bmQgPSBsaXN0KHJlLmZpbmRpdGVyKHBhdHRlcm4sIHRleHQsIHJlLk0pKQogICAgICAgIGlmIGZvdW5kOgogICAgICAgICAgICBuLCB0b3RhbCwgbWF4aW11bSA9IG1hcChpbnQsIGZvdW5kWy0xXS5ncm91cHMoKSkKICAgICAgICAgICAgcmVwb3J0W2xhYmVsXSA9IGRpY3QoY291bnQ9biwgdG90YWxfbXM9dG90YWwsIG1heF9tcz1tYXhpbXVtKQogICAgd2FpdCA9IGxpc3QocmUuZmluZGl0ZXIocideXFtzY2Fub3V0IHdhaXRcXSBjYWxscz0oXGQrKSB0aW1lb3V0cz0oXGQrKSBhc2tlZD0oXGQrKW1zJywgdGV4dCwgcmUuTSkpCiAgICBpZiB3YWl0OgogICAgICAgIG4sIHRpbWVvdXRzLCBhc2tlZCA9IG1hcChpbnQsIHdhaXRbLTFdLmdyb3VwcygpKQogICAgICAgIHJlcG9ydFsnc2Nhbm91dF9jb25zdW1lcl93YWl0J10gPSBkaWN0KGNhbGxzPW4sIHRpbWVvdXRzPXRpbWVvdXRzLCByZXF1ZXN0ZWRfdGltZW91dF9tcz1hc2tlZCwKICAgICAgICAgICAgbWVhbmluZz0nY29uc3VtZXIgd2FpdHMgZm9yIGFuIG9mZmVyOyB0aW1lb3V0IGNvdW50cyBhbG9uZSBkbyBub3QgZXN0YWJsaXNoIGRlbGF5ZWQgb2ZmZXJzIG9yIHZibGFuayBjYXVzYWxpdHknKQogICAgcmV0dXJuIHJlcG9ydAoKCmRlZiBtYWluKCk6CiAgICBwYXJzZXIgPSBhcmdwYXJzZS5Bcmd1bWVudFBhcnNlcihkZXNjcmlwdGlvbj1fX2RvY19fKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgnc25hcHNob3RzJywgdHlwZT1QYXRoKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgnLS1vdXRwdXQnLCB0eXBlPVBhdGgpCiAgICBhcmdzID0gcGFyc2VyLnBhcnNlX2FyZ3MoKQogICAgcmF3ID0gYXJncy5zbmFwc2hvdHMucmVhZF9ieXRlcygpCiAgICByZXBvcnQgPSBhbmFseXplKHJhdy5kZWNvZGUoZXJyb3JzPSdyZXBsYWNlJykpCiAgICByZXBvcnRbJ2lucHV0X3NoYTI1NiddID0gaGFzaGxpYi5zaGEyNTYocmF3KS5oZXhkaWdlc3QoKQogICAgcmVzdWx0ID0ganNvbi5kdW1wcyhyZXBvcnQsIGluZGVudD0yKSArICdcbicKICAgIGlmIGFyZ3Mub3V0cHV0OgogICAgICAgIGFyZ3Mub3V0cHV0LnBhcmVudC5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCiAgICAgICAgYXJncy5vdXRwdXQud3JpdGVfdGV4dChyZXN1bHQpCiAgICBlbHNlOgogICAgICAgIHByaW50KHJlc3VsdCwgZW5kPScnKQogICAgaWYgbm90IHJlcG9ydFsnY29tbWFuZHNfb2JzZXJ2ZWQnXSBvciBub3QgcmVwb3J0Wydzd2Fwc19vYnNlcnZlZCddOgogICAgICAgIHBhcnNlci5leGl0KDEsICdObyBwYWlyZWQgY29tbWFuZC9zd2FwIHJlY29yZCBjbGFzc2VzOyBjYW5ub3QgYW5hbHl6ZSB0aW1pbmcuXG4nKQoKCmlmIF9fbmFtZV9fID09ICdfX21haW5fXyc6CiAgICBtYWluKCkK
+#!/usr/bin/env python3
+"""Analyze existing UFS text snapshots offline; never operates the device.
+
+The K records' historical `gpu=` field is CPU commit-to-completion-callback time,
+not GPU timestamp-query time. W records report swap submission/copy completion,
+not panel presentation. Sparse ring snapshots and idle gaps cannot qualify FPS.
+"""
+import argparse
+import hashlib
+import json
+import math
+from pathlib import Path
+import re
+import statistics
+
+COMMAND = re.compile(r'^K(\d+) t=(\d+)\.(\d{3})s rp(\d+) dr(\d+) kpx(\d+) cs(\d+) bl(\d+)(?: np(\d+) gpu=| ctc=)(\d+)us$', re.M)
+SWAP = re.compile(r'^W(\d+) t=(\d+)\.(\d{3})s \+(\d+)ms offer=(-?\d+)ms done=(-?\d+)ms$', re.M)
+PHASE = re.compile(r'^E(\d+) age=(\d+)us scheduled=(-?\d+)us$', re.M)
+
+
+def distribution(values, budget_us=None):
+    ordered = sorted(values)
+    result = {'samples': len(ordered)}
+    if not ordered:
+        return result
+    result.update(min=min(ordered), median=statistics.median(ordered),
+                  p95=ordered[math.ceil(len(ordered) * .95) - 1], max=max(ordered))
+    if budget_us is not None:
+        result['over_120hz_budget'] = sum(v > budget_us for v in ordered)
+    return result
+
+
+def analyze(text):
+    # Each snapshot reprints the rings. Last observation wins, including a later callback
+    # replacing an initially zero completion time. Never count the reprints as new work.
+    commands, swaps = {}, {}
+    for m in COMMAND.finditer(text):
+        n, sec, ms, passes, draws, kpx, dispatches, blits, pipelines, us = [int(v) if v is not None else None for v in m.groups()]
+        commands[n] = dict(commit_ms=sec * 1000 + ms, passes=passes, draws=draws,
+                           kpx=kpx, dispatches=dispatches, blits=blits,
+                           new_metal_pipeline_states=pipelines, commit_to_callback_us=us,
+                           scope='v1_global_deltas' if pipelines is not None else 'v2_per_buffer_api_calls')
+    for m in SWAP.finditer(text):
+        n, sec, ms, gap, offer, done = map(int, m.groups())
+        swaps[n] = dict(submitted_ms=sec * 1000 + ms, reported_gap_ms=gap,
+                        offer_ms=offer, copy_done_ms=done)
+    budget = 1_000_000 / 120
+    phases = {int(m[1]): (int(m[2]), int(m[3])) for m in PHASE.finditer(text)}
+    completed = [c for c in commands.values() if c['commit_to_callback_us'] > 0]
+    render = [c for c in completed if c['passes'] > 0]
+    multipass = [c for c in render if c['passes'] >= 10]
+    blit = [c for c in completed if not c['passes'] and c['blits'] > 0]
+    def costs(rows):
+        return distribution([c['commit_to_callback_us'] for c in rows], budget)
+    report = {
+        'evidence': 'offline analysis of previously collected hardware text snapshots',
+        'budget_us': budget,
+        'commands_observed': len(commands),
+        'commands_without_callback_time': len(commands) - len(completed),
+        'counter_scopes': sorted({c['scope'] for c in commands.values()}),
+        'command_age_before_commit_us_including_caller_idle': distribution([p[0] for n, p in phases.items() if n in commands]),
+        'commit_to_scheduled_callback_us': distribution([p[1] for n, p in phases.items() if n in commands and p[1] >= 0]),
+        'render_counter_records_commit_to_callback_us': costs(render),
+        'multipass_counter_records_commit_to_callback_us': costs(multipass),
+        'blit_counter_records_commit_to_callback_us': costs(blit),
+        'multipass_records_with_no_new_metal_pipeline_state': sum(c['new_metal_pipeline_states'] == 0 for c in multipass),
+        'swaps_observed': len(swaps),
+        'swap_reported_gap_ms_including_idle': distribution([s['reported_gap_ms'] for s in swaps.values() if s['reported_gap_ms'] > 0]),
+        'swap_offer_ms': distribution([s['offer_ms'] for s in swaps.values() if s['offer_ms'] >= 0]),
+        'swap_copy_done_ms': distribution([s['copy_done_ms'] for s in swaps.values() if s['copy_done_ms'] >= 0]),
+        'qualifies_stable_120fps': False,
+        'limitations': [
+            'Sparse ring snapshots omit work; sample percentiles are not whole-run percentiles.',
+            'v1 K work counts are global deltas between commits on multiple queues; v2 counts belong to each buffer but count API calls, not proven GPU operations.',
+            'commit-to-callback includes host submission, queueing and callback latency; it is not pure GPU execution time.',
+            'No new Metal pipeline state does not exclude a later Vulkan pipeline variant compile.',
+            'Swap gaps include idle time. A copied framebuffer is not evidence of panel vblank or presentation.',
+            'No synchronized input/presentation trace or cold/warm shader-variant coverage; this log cannot qualify 120 FPS.',
+            'E age includes idle time between command-buffer creation and commit; it is not CPU busy time. scheduled=-1 means no scheduling callback observed.',
+        ],
+    }
+    for label, pattern in [
+        ('metal_pipeline_creation', r'^T pipeline n=(\d+) total=(\d+)ms max=(\d+)ms'),
+        ('vulkan_pipeline_creation', r'^V vkpipe n=(\d+) total=(\d+)ms max=(\d+)ms'),
+    ]:
+        found = list(re.finditer(pattern, text, re.M))
+        if found:
+            n, total, maximum = map(int, found[-1].groups())
+            report[label] = dict(count=n, total_ms=total, max_ms=maximum)
+    wait = list(re.finditer(r'^\[scanout wait\] calls=(\d+) timeouts=(\d+) asked=(\d+)ms', text, re.M))
+    if wait:
+        n, timeouts, asked = map(int, wait[-1].groups())
+        report['scanout_consumer_wait'] = dict(calls=n, timeouts=timeouts, requested_timeout_ms=asked,
+            meaning='consumer waits for an offer; timeout counts alone do not establish delayed offers or vblank causality')
+    return report
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('snapshots', type=Path)
+    parser.add_argument('--output', type=Path)
+    args = parser.parse_args()
+    raw = args.snapshots.read_bytes()
+    report = analyze(raw.decode(errors='replace'))
+    report['input_sha256'] = hashlib.sha256(raw).hexdigest()
+    result = json.dumps(report, indent=2) + '\n'
+    if args.output:
+        args.output.parent.mkdir(parents=True, exist_ok=True)
+        args.output.write_text(result)
+    else:
+        print(result, end='')
+    if not report['commands_observed'] or not report['swaps_observed']:
+        parser.exit(1, 'No paired command/swap record classes; cannot analyze timing.\n')
+
+
+if __name__ == '__main__':
+    main()

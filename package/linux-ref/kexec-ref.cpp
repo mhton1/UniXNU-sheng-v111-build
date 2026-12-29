@@ -1,1 +1,41 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVAovLyBSZXN0YXJ0cyBhIHJ1bm5pbmcgcmVmZXJlbmNlIHNlc3Npb24gaW50byBhIGtlcm5lbCB3aXRoIGEgbmV3IGNvbW1hbmQgbGluZSwgd2l0aG91dCB0aGUgYm9vdGxvYWRlcjoga2V4ZWNfZmlsZV9sb2FkIG9mIC9ydW4vSW1hZ2UgKGFuCi8vIHVuY29tcHJlc3NlZCBhcm02NCBJbWFnZSksIC9ydW4vaW5pdHJkLmd6IGFuZCB0aGUgdGV4dCBpbiAvcnVuL2NtZGxpbmUsIHRoZW4gcmVib290KExJTlVYX1JFQk9PVF9DTURfS0VYRUMpLiBUaGUga2VybmVsIHJldXNlcyB0aGUgcnVubmluZwovLyBkZXZpY2UgdHJlZSB3aXRoIHRoZSBuZXcgY29tbWFuZCBsaW5lLiBTdGF0aWMsIGxpYmMtZnJlZSBhYXJjaDY0IExpbnV4IHByb2dyYW0sIGJ1aWx0IGxpa2UgbXNtLXJlZi4KbmFtZXNwYWNlIHsKbG9uZyBzeXMobG9uZyBuLCBsb25nIGEgPSAwLCBsb25nIGIgPSAwLCBsb25nIGMgPSAwLCBsb25nIGQgPSAwLCBsb25nIGUgPSAwKSB7CiAgICByZWdpc3RlciBsb25nIHg4IGFzbSgieDgiKSA9IG4sIHgwIGFzbSgieDAiKSA9IGEsIHgxIGFzbSgieDEiKSA9IGIsIHgyIGFzbSgieDIiKSA9IGMsIHgzIGFzbSgieDMiKSA9IGQsIHg0IGFzbSgieDQiKSA9IGU7CiAgICBhc20gdm9sYXRpbGUoInN2YyAjMCIgOiAiK3IiKHgwKSA6ICJyIih4OCksICJyIih4MSksICJyIih4MiksICJyIih4MyksICJyIih4NCkgOiAibWVtb3J5Iik7CiAgICByZXR1cm4geDA7Cn0KZW51bSA6IGxvbmcge1N5c09wZW5hdCA9IDU2LCBTeXNSZWFkID0gNjMsIFN5c1dyaXRlID0gNjQsIFN5c0V4aXQgPSA5NCwgU3lzUmVib290ID0gMTQyLCBTeXNTeW5jID0gODEsIFN5c0tleGVjRmlsZSA9IDI5NH07CnZvaWQgc2F5KGNvbnN0IGNoYXIgKnMsIGxvbmcgdikgewogICAgY2hhciBiWzk2XTsgaW50IG4gPSAwOwogICAgd2hpbGUgKCpzICYmIG4gPCA2MCkgYltuKytdID0gKnMrKzsKICAgIGJbbisrXSA9ICcgJzsKICAgIGlmICh2IDwgMCkge2JbbisrXSA9ICctJzsgdiA9IC12O30KICAgIGNoYXIgZFsyMF07IGludCBrID0gMDsgZG8ge2RbaysrXSA9IGNoYXIoJzAnICsgdiAlIDEwKTsgdiAvPSAxMDt9IHdoaWxlICh2KTsKICAgIHdoaWxlIChrKSBiW24rK10gPSBkWy0ta107CiAgICBiW24rK10gPSAnXG4nOwogICAgc3lzKFN5c1dyaXRlLCAxLCAobG9uZyliLCBuKTsKfQpjaGFyIGNtZGxpbmVbMjA0OF07Cn0gIC8vIG5hbWVzcGFjZQoKZXh0ZXJuICJDIiBbW25vcmV0dXJuXV0gdm9pZCBzdGFydCgpIHsKICAgIGNvbnN0IGxvbmcga2VybmVsID0gc3lzKFN5c09wZW5hdCwgLTEwMCwgKGxvbmcpIi9ydW4vSW1hZ2UiLCAwKSwgaW5pdHJkID0gc3lzKFN5c09wZW5hdCwgLTEwMCwgKGxvbmcpIi9ydW4vaW5pdHJkLmd6IiwgMCk7CiAgICBjb25zdCBsb25nIGNtZCA9IHN5cyhTeXNPcGVuYXQsIC0xMDAsIChsb25nKSIvcnVuL2NtZGxpbmUiLCAwKTsKICAgIHNheSgib3BlbiBrZXJuZWwvaW5pdHJkL2NtZGxpbmUiLCBrZXJuZWwgPCAwID8ga2VybmVsIDogaW5pdHJkIDwgMCA/IGluaXRyZCA6IGNtZCk7CiAgICBpZiAoa2VybmVsIDwgMCB8fCBpbml0cmQgPCAwIHx8IGNtZCA8IDApIHN5cyhTeXNFeGl0LCAxKTsKICAgIGxvbmcgbGVuID0gc3lzKFN5c1JlYWQsIGNtZCwgKGxvbmcpY21kbGluZSwgc2l6ZW9mKGNtZGxpbmUpIC0gMSk7CiAgICBpZiAobGVuIDwgMCkgbGVuID0gMDsKICAgIHdoaWxlIChsZW4gJiYgKGNtZGxpbmVbbGVuIC0gMV0gPT0gJ1xuJyB8fCBjbWRsaW5lW2xlbiAtIDFdID09ICcgJykpIC0tbGVuOwogICAgY21kbGluZVtsZW5dID0gMDsKICAgIGNvbnN0IGxvbmcgbG9hZGVkID0gc3lzKFN5c0tleGVjRmlsZSwga2VybmVsLCBpbml0cmQsIGxlbiArIDEsIChsb25nKWNtZGxpbmUsIDApOwogICAgc2F5KCJrZXhlY19maWxlX2xvYWQiLCBsb2FkZWQpOwogICAgaWYgKGxvYWRlZCkgc3lzKFN5c0V4aXQsIDIpOwogICAgc3lzKFN5c1N5bmMpOwogICAgc2F5KCJyZWJvb3Qga2V4ZWMiLCBzeXMoU3lzUmVib290LCAweGZlZTFkZWFkLCA2NzIyNzQ3OTMsIDB4NDU1ODQ1NDMsIDApKTsKICAgIHN5cyhTeXNFeGl0LCAzKTsKICAgIF9fYnVpbHRpbl91bnJlYWNoYWJsZSgpOwp9Cg==
+// SPDX-License-Identifier: MIT
+// Restarts a running reference session into a kernel with a new command line, without the bootloader: kexec_file_load of /run/Image (an
+// uncompressed arm64 Image), /run/initrd.gz and the text in /run/cmdline, then reboot(LINUX_REBOOT_CMD_KEXEC). The kernel reuses the running
+// device tree with the new command line. Static, libc-free aarch64 Linux program, built like msm-ref.
+namespace {
+long sys(long n, long a = 0, long b = 0, long c = 0, long d = 0, long e = 0) {
+    register long x8 asm("x8") = n, x0 asm("x0") = a, x1 asm("x1") = b, x2 asm("x2") = c, x3 asm("x3") = d, x4 asm("x4") = e;
+    asm volatile("svc #0" : "+r"(x0) : "r"(x8), "r"(x1), "r"(x2), "r"(x3), "r"(x4) : "memory");
+    return x0;
+}
+enum : long {SysOpenat = 56, SysRead = 63, SysWrite = 64, SysExit = 94, SysReboot = 142, SysSync = 81, SysKexecFile = 294};
+void say(const char *s, long v) {
+    char b[96]; int n = 0;
+    while (*s && n < 60) b[n++] = *s++;
+    b[n++] = ' ';
+    if (v < 0) {b[n++] = '-'; v = -v;}
+    char d[20]; int k = 0; do {d[k++] = char('0' + v % 10); v /= 10;} while (v);
+    while (k) b[n++] = d[--k];
+    b[n++] = '\n';
+    sys(SysWrite, 1, (long)b, n);
+}
+char cmdline[2048];
+}  // namespace
+
+extern "C" [[noreturn]] void start() {
+    const long kernel = sys(SysOpenat, -100, (long)"/run/Image", 0), initrd = sys(SysOpenat, -100, (long)"/run/initrd.gz", 0);
+    const long cmd = sys(SysOpenat, -100, (long)"/run/cmdline", 0);
+    say("open kernel/initrd/cmdline", kernel < 0 ? kernel : initrd < 0 ? initrd : cmd);
+    if (kernel < 0 || initrd < 0 || cmd < 0) sys(SysExit, 1);
+    long len = sys(SysRead, cmd, (long)cmdline, sizeof(cmdline) - 1);
+    if (len < 0) len = 0;
+    while (len && (cmdline[len - 1] == '\n' || cmdline[len - 1] == ' ')) --len;
+    cmdline[len] = 0;
+    const long loaded = sys(SysKexecFile, kernel, initrd, len + 1, (long)cmdline, 0);
+    say("kexec_file_load", loaded);
+    if (loaded) sys(SysExit, 2);
+    sys(SysSync);
+    say("reboot kexec", sys(SysReboot, 0xfee1dead, 672274793, 0x45584543, 0));
+    sys(SysExit, 3);
+    __builtin_unreachable();
+}

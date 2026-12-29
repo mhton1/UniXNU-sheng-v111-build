@@ -1,1 +1,56 @@
-ewogICJkZXZpY2UiOiAic2hlbmciLAogICJjYXB0dXJlIjogIm1hY29zMjctaW5oZXJpdGVkLXByaW1lL3VudGFnZ2VkLTE3MGVjNTYxZSIsCiAgIm9zIjogewogICAgInZlcnNpb24iOiAiMjcuMyIsCiAgICAiYnVpbGQiOiAiMjZDNTAzNXIiCiAgfSwKICAibWV0YWxfY29tcG9uZW50IjogIjc0OTY5NThkYTYwNGY4NjM1NmYyMzhiN2JiZDc1NTM3NDcyMzg4ZTkiLAogICJ0cmFuc2xhdG9yIjogIjQwMGVmZTc5MzJmMmE0YWNjYzdiZmE3NGY0NDQzMjgxZjQ2YmU1NGMiLAogICJydW50aW1lIjogIjk3ZGM5NDc4NDI0YTZmZWJmODFkMDg3OTIzZTQ4OGEzIiwKICAiaW5zdGFsbGF0aW9uIjogewogICAgImFjY291bnQiOiAidW5peG51IiwKICAgICJ1aWQiOiA1MDEsCiAgICAiYWRtaW4iOiB0cnVlLAogICAgImRhdGFfZmlsZXN5c3RlbSI6ICJhcGZzIiwKICAgICJkYXRhX3dyaXRhYmxlIjogdHJ1ZSwKICAgICJod19tZW1zaXplIjogNjkxNDA5NzE1MiwKICAgICJzd2FwX3RvdGFsX21pYiI6IDAsCiAgICAic3dhcF91c2VkX21pYiI6IDAKICB9LAogICJwcmltaW5nIjogewogICAgImxpYnJhcmllcyI6IDMyOSwKICAgICJlbGlnaWJsZSI6IDI1OCwKICAgICJmaW5pc2hlZCI6IDEyOSwKICAgICJmYWlsZWQiOiAxMjksCiAgICAiZnVuY3Rpb25zX3JlZnVzZWQiOiA4MDM3LAogICAgImZ1bmN0aW9uc19maW5pc2hlZCI6IDE5NTcyLAogICAgImJhZCI6IDAsCiAgICAibWlzc2luZyI6IDAsCiAgICAib3RoZXJfZ3B1X2xpYnJhcmllcyI6IDcxLAogICAgImNvbXBsZXRlIjogMgogIH0sCiAgImdwdSI6IHsKICAgICJjb250ZXh0X3N3aXRjaGVzX3RyaWdnZXJlZCI6IDkxLAogICAgImNvbnRleHRfc3dpdGNoZXNfY29tcGxldGVkIjogOTAsCiAgICAiY29udGV4dF9zd2l0Y2hfZmF1bHRzIjogMSwKICAgICJ0aW1lb3V0X2NvdW50ZXIiOiA2NTMsCiAgICAicmVjb3ZlcmllcyI6IDEsCiAgICAiZGlzcGxheV9mbGlwcyI6IDIwMSwKICAgICJkaXNwbGF5X2dwdV9jb3BpZXMiOiAwCiAgfSwKICAiY29tcGFyaXNvbiI6ICJwZW5kaW5nIHNoYWRlciBwcmltaW5nIGNvbXBsZXRpb24iLAogICJyZWNvdmVyeSI6IHsKICAgICJkaWFnbm9zdGljX2J5dGVzIjogNzI3MjE1NjgsCiAgICAibGludXhfcmVhZGVyX2V4aXQiOiAwLAogICAgImZpbmFsX2Zhc3Rib290IjogdHJ1ZSwKICAgICJwZXJzaXN0ZW50X2Jvb3RfcGFydGl0aW9uX21vZGlmaWVkIjogZmFsc2UKICB9LAogICJwb3dlciI6IHsKICAgICJiYXR0ZXJ5X3BlcmNlbnQiOiA5NywKICAgICJ1c2Jfdm9sdGFnZV9tdiI6IDQ4NjUsCiAgICAidXNiX2N1cnJlbnRfbWEiOiAxMTA5LAogICAgImdhdWdlX2F1dGhfYml0cyI6IDMsCiAgICAiYWRhcHRlcl9hdXRoIjogMAogIH0KfQo=
+{
+  "device": "sheng",
+  "capture": "macos27-inherited-prime/untagged-170ec561e",
+  "os": {
+    "version": "27.3",
+    "build": "26C5035r"
+  },
+  "metal_component": "7496958da604f86356f238b7bbd75537472388e9",
+  "translator": "400efe7932f2a4accc7bfa74f4443281f46be54c",
+  "runtime": "97dc9478424a6febf81d087923e488a3",
+  "installation": {
+    "account": "unixnu",
+    "uid": 501,
+    "admin": true,
+    "data_filesystem": "apfs",
+    "data_writable": true,
+    "hw_memsize": 6914097152,
+    "swap_total_mib": 0,
+    "swap_used_mib": 0
+  },
+  "priming": {
+    "libraries": 329,
+    "eligible": 258,
+    "finished": 129,
+    "failed": 129,
+    "functions_refused": 8037,
+    "functions_finished": 19572,
+    "bad": 0,
+    "missing": 0,
+    "other_gpu_libraries": 71,
+    "complete": 2
+  },
+  "gpu": {
+    "context_switches_triggered": 91,
+    "context_switches_completed": 90,
+    "context_switch_faults": 1,
+    "timeout_counter": 653,
+    "recoveries": 1,
+    "display_flips": 201,
+    "display_gpu_copies": 0
+  },
+  "comparison": "pending shader priming completion",
+  "recovery": {
+    "diagnostic_bytes": 72721568,
+    "linux_reader_exit": 0,
+    "final_fastboot": true,
+    "persistent_boot_partition_modified": false
+  },
+  "power": {
+    "battery_percent": 97,
+    "usb_voltage_mv": 4865,
+    "usb_current_ma": 1109,
+    "gauge_auth_bits": 3,
+    "adapter_auth": 0
+  }
+}

@@ -1,1 +1,72 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJJbXBvcnQgc2lnbmVkIHJvb3QgaGVhZGVycyBhbmQgdGhlaXIgcHVibGljIGFuY2hvciBmcm9tIGEgdmVyaWZpZWQgYm9vdCBpbWFnZS4iIiIKaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBoYXNobGliCmltcG9ydCBpbXBvcnRsaWIudXRpbAppbXBvcnQganNvbgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKaW1wb3J0IHN0cnVjdAppbXBvcnQgc3lzCmltcG9ydCB0ZW1wZmlsZQoKREVWSUNFID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0KCgpkZWYgbWFpbigpOgogICAgcGFyc2VyID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoZGVzY3JpcHRpb249X19kb2NfXykKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJ2ltYWdlJywgdHlwZT1QYXRoKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgnLS1wb2xpY2llcycsIHR5cGU9UGF0aCwgcmVxdWlyZWQ9VHJ1ZSwgaGVscD0nc2VsZWN0ZWQgcHJvZmlsZSBkaXJlY3Rvcnkgd2l0aCB2ZXJpZmljYXRpb24uanNvbiBmaWxlcycpCiAgICBhcmdzID0gcGFyc2VyLnBhcnNlX2FyZ3MoKQogICAgc3BlYyA9IGltcG9ydGxpYi51dGlsLnNwZWNfZnJvbV9maWxlX2xvY2F0aW9uKCdsYWInLCBERVZJQ0UgLyAnc2NyaXB0cy9ydW4tc2hlbmctY2ktZ3B1LWxhYi5weScpCiAgICBsYWIgPSBpbXBvcnRsaWIudXRpbC5tb2R1bGVfZnJvbV9zcGVjKHNwZWMpCiAgICBzcGVjLmxvYWRlci5leGVjX21vZHVsZShsYWIpCiAgICBzeXMucGF0aC5pbnNlcnQoMCwgc3RyKGxhYi5DT1JFIC8gJ2tpdHMvWG51UHJlbGluaycpKQogICAgZnJvbSBrY19pbWFnZSBpbXBvcnQgSW1hZ2UKICAgIHdpdGggdGVtcGZpbGUuVGVtcG9yYXJ5RGlyZWN0b3J5KHByZWZpeD0ncm9vdC1wb2xpY3ktaW1wb3J0LScpIGFzIGRpcmVjdG9yeToKICAgICAgICB3b3JrID0gUGF0aChkaXJlY3RvcnkpCiAgICAgICAga2VybmVsLCBwb2xpY3kgPSB3b3JrIC8gJ2tlcm5lbC5tYWNobycsIHdvcmsgLyAncm9vdC1wb2xpY2llcy5iaW4nCiAgICAgICAgbGFiLmV4dHJhY3Rfa2VybmVsKGFyZ3MuaW1hZ2UsIGtlcm5lbCwgd29yaywgcG9saWN5KQogICAgICAgIGRhdGEgPSBrZXJuZWwucmVhZF9ieXRlcygpCiAgICAgICAgaW1hZ2UgPSBJbWFnZShkYXRhKQogICAgICAgIGNhbmRpZGF0ZXMgPSBbaW1hZ2VdICsgW0ltYWdlKGRhdGEsIG9mZnNldCkgZm9yIF8sIG9mZnNldCBpbiBpbWFnZS5lbnRyaWVzLnZhbHVlcygpXQogICAgICAgIGtleSA9IE5vbmUKICAgICAgICBmb3IgY2FuZGlkYXRlIGluIGNhbmRpZGF0ZXM6CiAgICAgICAgICAgIGZvciBhZGRyZXNzLCBuYW1lcyBpbiBjYW5kaWRhdGUuc3ltYm9scygpLml0ZW1zKCk6CiAgICAgICAgICAgICAgICBpZiAnX3ZlcmlmaWVkX3Jvb3Rfa2V5JyBpbiBuYW1lczoKICAgICAgICAgICAgICAgICAgICBrZXkgPSBjYW5kaWRhdGUucmVhZChhZGRyZXNzLCAzOTUpCiAgICAgICAgICAgICAgICAgICAgYnJlYWsKICAgICAgICAgICAgaWYga2V5IGlzIG5vdCBOb25lOgogICAgICAgICAgICAgICAgYnJlYWsKICAgICAgICBpZiBrZXkgaXMgTm9uZSBvciBrZXlbOjhdICE9IGInVlJPT1RLRVknOgogICAgICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KCdrZXJuZWwgaGFzIG5vIHB1YmxpYyByb290IHRydXN0IGFuY2hvcicpCiAgICAgICAgYnVuZGxlID0gcG9saWN5LnJlYWRfYnl0ZXMoKQogICAgICAgIG1hZ2ljLCB2ZXJzaW9uLCBjb3VudCwgbGVuZ3RoID0gc3RydWN0LnVucGFja19mcm9tKCc8OHNRUVEnLCBidW5kbGUpCiAgICAgICAgaWYgbWFnaWMgIT0gYidWUk9PVEIwMScgb3IgdmVyc2lvbiAhPSAxIG9yIGNvdW50ICE9IDMgb3IgbGVuZ3RoICE9IGxlbihidW5kbGUpOgogICAgICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KCdyZXF1aXJlIHRoZSBzZWxlY3RlZCB0aHJlZS13aW5kb3cgcm9vdCBwb2xpY3kgYnVuZGxlJykKICAgICAgICBkaWdlc3QgPSBoYXNobGliLnNoYTI1NihrZXkpLmRpZ2VzdCgpCiAgICAgICAgb3V0cHV0cyA9IFtdCiAgICAgICAgZm9yIGluZGV4LCBuYW1lIGluIGVudW1lcmF0ZSgoJ09TJywgJ1N5c3RlbU9TJywgJ0FwcCcpKToKICAgICAgICAgICAgZGVzdGluYXRpb24gPSBhcmdzLnBvbGljaWVzIC8gbmFtZQogICAgICAgICAgICByZWNvcmQgPSBqc29uLmxvYWRzKChkZXN0aW5hdGlvbiAvICd2ZXJpZmljYXRpb24uanNvbicpLnJlYWRfdGV4dCgpKQogICAgICAgICAgICBvZmZzZXQsIHNpemUgPSBzdHJ1Y3QudW5wYWNrX2Zyb20oJzxRUScsIGJ1bmRsZSwgMzIgKyAxNiAqIGluZGV4KQogICAgICAgICAgICBoZWFkZXIgPSBidW5kbGVbb2Zmc2V0Om9mZnNldCArIHNpemVdCiAgICAgICAgICAgIGlmIHNpemUgIT0gNTQ0IG9yIGhlYWRlcls1Njo4OF0uaGV4KCkgIT0gcmVjb3JkWydpbWFnZV9zaGEyNTYnXSBvciBoZWFkZXJbMTIwOjE1Ml0gIT0gZGlnZXN0OgogICAgICAgICAgICAgICAgcmFpc2UgU3lzdGVtRXhpdChuYW1lICsgJzogaGVhZGVyIGRpZmZlcnMgZnJvbSB0aGUgc2VsZWN0ZWQgaW1hZ2Ugb3Iga2VybmVsIGFuY2hvcicpCiAgICAgICAgICAgICMgUlNBLTMwNzIgUEtDUyMxIHYxLjUgRGlnZXN0SW5mbyBmb3IgdGhlIHNpZ25lZCAxNjAtYnl0ZSBoZWFkZXIuCiAgICAgICAgICAgIGVuY29kZWQgPSBieXRlcy5mcm9taGV4KCczMDMxMzAwZDA2MDk2MDg2NDgwMTY1MDMwNDAyMDEwNTAwMDQyMCcpICsgaGFzaGxpYi5zaGEyNTYoaGVhZGVyWzoxNjBdKS5kaWdlc3QoKQogICAgICAgICAgICBleHBlY3RlZCA9IGInXDBcMScgKyBiJ1x4ZmYnICogKDM4NCAtIGxlbihlbmNvZGVkKSAtIDMpICsgYidcMCcgKyBlbmNvZGVkCiAgICAgICAgICAgIHNpZ25hdHVyZSA9IHBvdyhpbnQuZnJvbV9ieXRlcyhoZWFkZXJbMTYwOl0sICdiaWcnKSwgaW50LmZyb21fYnl0ZXMoa2V5WzM5MjpdLCAnYmlnJyksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpbnQuZnJvbV9ieXRlcyhrZXlbODozOTJdLCAnYmlnJykpLnRvX2J5dGVzKDM4NCwgJ2JpZycpCiAgICAgICAgICAgIGlmIHNpZ25hdHVyZSAhPSBleHBlY3RlZDoKICAgICAgICAgICAgICAgIHJhaXNlIFN5c3RlbUV4aXQobmFtZSArICc6IHJvb3QgaGVhZGVyIHNpZ25hdHVyZSBmYWlsZWQnKQogICAgICAgICAgICByZWNvcmRbJ3RydXN0ZWRfa2V5X3NoYTI1NiddID0gZGlnZXN0LmhleCgpCiAgICAgICAgICAgIG91dHB1dHMuYXBwZW5kKChkZXN0aW5hdGlvbiwgaGVhZGVyLCByZWNvcmQpKQogICAgICAgIGZvciBkZXN0aW5hdGlvbiwgaGVhZGVyLCByZWNvcmQgaW4gb3V0cHV0czoKICAgICAgICAgICAgKGRlc3RpbmF0aW9uIC8gJ21hbmlmZXN0LmhlYWRlci5iaW4nKS53cml0ZV9ieXRlcyhoZWFkZXIpCiAgICAgICAgICAgIChkZXN0aW5hdGlvbiAvICd0cnVzdGVkLWtleS5iaW4nKS53cml0ZV9ieXRlcyhrZXkpCiAgICAgICAgICAgIChkZXN0aW5hdGlvbiAvICd2ZXJpZmljYXRpb24uanNvbicpLndyaXRlX3RleHQoanNvbi5kdW1wcyhyZWNvcmQsIGluZGVudD0yKSArICdcbicpCiAgICAgICAgcHJpbnQoJ0ltcG9ydGVkIGFuZCBhdXRoZW50aWNhdGVkIHRocmVlIHJvb3QgcG9saWN5IGhlYWRlcnMgYW5kIHRoZWlyIHB1YmxpYyBhbmNob3IuJykKCgppZiBfX25hbWVfXyA9PSAnX19tYWluX18nOgogICAgbWFpbigpCg==
+#!/usr/bin/env python3
+"""Import signed root headers and their public anchor from a verified boot image."""
+import argparse
+import hashlib
+import importlib.util
+import json
+from pathlib import Path
+import struct
+import sys
+import tempfile
+
+DEVICE = Path(__file__).resolve().parents[1]
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('image', type=Path)
+    parser.add_argument('--policies', type=Path, required=True, help='selected profile directory with verification.json files')
+    args = parser.parse_args()
+    spec = importlib.util.spec_from_file_location('lab', DEVICE / 'scripts/run-sheng-ci-gpu-lab.py')
+    lab = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(lab)
+    sys.path.insert(0, str(lab.CORE / 'kits/XnuPrelink'))
+    from kc_image import Image
+    with tempfile.TemporaryDirectory(prefix='root-policy-import-') as directory:
+        work = Path(directory)
+        kernel, policy = work / 'kernel.macho', work / 'root-policies.bin'
+        lab.extract_kernel(args.image, kernel, work, policy)
+        data = kernel.read_bytes()
+        image = Image(data)
+        candidates = [image] + [Image(data, offset) for _, offset in image.entries.values()]
+        key = None
+        for candidate in candidates:
+            for address, names in candidate.symbols().items():
+                if '_verified_root_key' in names:
+                    key = candidate.read(address, 395)
+                    break
+            if key is not None:
+                break
+        if key is None or key[:8] != b'VROOTKEY':
+            raise SystemExit('kernel has no public root trust anchor')
+        bundle = policy.read_bytes()
+        magic, version, count, length = struct.unpack_from('<8sQQQ', bundle)
+        if magic != b'VROOTB01' or version != 1 or count != 3 or length != len(bundle):
+            raise SystemExit('require the selected three-window root policy bundle')
+        digest = hashlib.sha256(key).digest()
+        outputs = []
+        for index, name in enumerate(('OS', 'SystemOS', 'App')):
+            destination = args.policies / name
+            record = json.loads((destination / 'verification.json').read_text())
+            offset, size = struct.unpack_from('<QQ', bundle, 32 + 16 * index)
+            header = bundle[offset:offset + size]
+            if size != 544 or header[56:88].hex() != record['image_sha256'] or header[120:152] != digest:
+                raise SystemExit(name + ': header differs from the selected image or kernel anchor')
+            # RSA-3072 PKCS#1 v1.5 DigestInfo for the signed 160-byte header.
+            encoded = bytes.fromhex('3031300d060960864801650304020105000420') + hashlib.sha256(header[:160]).digest()
+            expected = b'\0\1' + b'\xff' * (384 - len(encoded) - 3) + b'\0' + encoded
+            signature = pow(int.from_bytes(header[160:], 'big'), int.from_bytes(key[392:], 'big'),
+                            int.from_bytes(key[8:392], 'big')).to_bytes(384, 'big')
+            if signature != expected:
+                raise SystemExit(name + ': root header signature failed')
+            record['trusted_key_sha256'] = digest.hex()
+            outputs.append((destination, header, record))
+        for destination, header, record in outputs:
+            (destination / 'manifest.header.bin').write_bytes(header)
+            (destination / 'trusted-key.bin').write_bytes(key)
+            (destination / 'verification.json').write_text(json.dumps(record, indent=2) + '\n')
+        print('Imported and authenticated three root policy headers and their public anchor.')
+
+
+if __name__ == '__main__':
+    main()

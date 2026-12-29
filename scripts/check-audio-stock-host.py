@@ -1,1 +1,15 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJWYWxpZGF0ZSByZWFsIEMgT09CIG93bmVyc2hpcCBhbmQgSEFMTyByZWxvY2F0aW9uL3ByZWxvYWQgY29kZSB1bmRlciBzYW5pdGl6ZXJzLiIiIgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKaW1wb3J0IHN1YnByb2Nlc3MKaW1wb3J0IHRlbXBmaWxlCmltcG9ydCBvcwoKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdCndpdGggdGVtcGZpbGUuVGVtcG9yYXJ5RGlyZWN0b3J5KCkgYXMgdG1wOgogIGZvciBmaXh0dXJlIGluICgnYXVkaW9fc3RvY2tfaG9zdCcsICdjczM1X2hhbG9fcnVudGltZV9ob3N0Jyk6CiAgICBleGUgPSBQYXRoKHRtcCkgLyBmaXh0dXJlCiAgICBzdWJwcm9jZXNzLnJ1bihbJ2NjJywgJy1zdGQ9YzExJywgJy1XYWxsJywgJy1XZXh0cmEnLCAnLVdlcnJvcicsICctTzEnLCAnLWcnLAogICAgICAgICAgICAgICAgICAgICctZnNhbml0aXplPWFkZHJlc3MsdW5kZWZpbmVkJywgJy1vJywgc3RyKGV4ZSldICsKICAgICAgICAgICAgICAgICAgIFtzdHIoUk9PVCAvICdwYWNrYWdlJyAvIHMpIGZvciBzIGluICgndGVzdHMvJytmaXh0dXJlKycuYycsICdTaGVuZ0dwci5jJywgJ1NoZW5nQXVkaW9SZWFjaC5jJywgJ1NoZW5nQ3MzNUhhbG8uYycsICdTaGVuZ0NzMzVsNDMuYycpXSwgY2hlY2s9VHJ1ZSkKICAgIHN1YnByb2Nlc3MucnVuKFtzdHIoZXhlKV0sIGNoZWNrPVRydWUsIGVudj17Kipvcy5lbnZpcm9uLCAnVUJTQU5fT1BUSU9OUyc6ICdoYWx0X29uX2Vycm9yPTEnLCAnQVNBTl9PUFRJT05TJzogJ2RldGVjdF9sZWFrcz0wJ30pCg==
+#!/usr/bin/env python3
+"""Validate real C OOB ownership and HALO relocation/preload code under sanitizers."""
+from pathlib import Path
+import subprocess
+import tempfile
+import os
+
+ROOT = Path(__file__).resolve().parents[1]
+with tempfile.TemporaryDirectory() as tmp:
+  for fixture in ('audio_stock_host', 'cs35_halo_runtime_host'):
+    exe = Path(tmp) / fixture
+    subprocess.run(['cc', '-std=c11', '-Wall', '-Wextra', '-Werror', '-O1', '-g',
+                    '-fsanitize=address,undefined', '-o', str(exe)] +
+                   [str(ROOT / 'package' / s) for s in ('tests/'+fixture+'.c', 'ShengGpr.c', 'ShengAudioReach.c', 'ShengCs35Halo.c', 'ShengCs35l43.c')], check=True)
+    subprocess.run([str(exe)], check=True, env={**os.environ, 'UBSAN_OPTIONS': 'halt_on_error=1', 'ASAN_OPTIONS': 'detect_leaks=0'})

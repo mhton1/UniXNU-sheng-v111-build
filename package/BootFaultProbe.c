@@ -1,1 +1,184 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVAovLyBPYnNlcnZlIHJlYWwgRUwwIGJyZWFrcG9pbnQgc3RhdGUgYmVmb3JlIGV4Y2VwdGlvbiBkZWxpdmVyeSBjaGFuZ2VzIGl0LgovLyBObyBhbGxvY2F0aW9uLCBwcm9jZXNzIHRyYXZlcnNhbCwgdXNlci1tZW1vcnkgYWNjZXNzIG9yIGJsb2NraW5nIGluIHRoZSB0cmFwLgojaW5jbHVkZSA8a2Vybi90YXNrLmg+CiNpbmNsdWRlIDxrZXJuL3RocmVhZC5oPgojaW5jbHVkZSA8YXJtL3RocmVhZC5oPgojaW5jbHVkZSA8a2Vybi9taXNjX3Byb3Rvcy5oPgojaW5jbHVkZSA8a2RwL2tkcF9keWxkLmg+CiNpbmNsdWRlIDxzdHJpbmcuaD4KI2luY2x1ZGUgPHZtL3ZtX21hcC5oPgovKiB4bnUtMTIzNzcgbW92ZWQgdGhlc2UgZGVjbGFyYXRpb25zIG91dCBvZiB2bV9tYXAuaC4gKi8KI2lmIF9faGFzX2luY2x1ZGUoPHZtL3ZtX21hcF94bnUuaD4pCiNpbmNsdWRlIDx2bS92bV9tYXBfeG51Lmg+CiNlbmRpZgojaWYgX19oYXNfaW5jbHVkZSg8dm0vdm1fbWFwX2ludGVybmFsLmg+KQojaW5jbHVkZSA8dm0vdm1fbWFwX2ludGVybmFsLmg+CiNlbmRpZgpleHRlcm4gaW50IHByb2Nfc2VsZnBpZCh2b2lkKTsKZXh0ZXJuIHZvaWQgcHJvY19zZWxmbmFtZShjaGFyICosIGludCk7CgpzdHJ1Y3QgYm9vdF9mYXVsdF9yZWNvcmQgewogdW5zaWduZWQgdmFsaWQ7CiBpbnQgcGlkOwogY2hhciBuYW1lWzMyXTsKIHVpbnQ2NF90IHBjLGxyLHNwLGZwLGVzcixmYXIsc2xpZGUseFsyOV07Cn07CnN0YXRpYyBzdHJ1Y3QgYm9vdF9mYXVsdF9yZWNvcmQgZmF1bHRzWzhdOwpzdGF0aWMgdW5zaWduZWQgZmF1bHRfbG9jayxmYXVsdF9jb3VudDsKCnN0YXRpYyB2b2lkIGNhcHR1cmVfZXhjZXB0aW9uKHZvaWQgKnNhdmVkLHVuc2lnbmVkIGVzcix1aW50NjRfdCBmYXIpIHsKIGFybV9zYXZlZF9zdGF0ZV90ICpzdGF0ZT1zYXZlZDsKIGlmKF9fYXRvbWljX2V4Y2hhbmdlX24oJmZhdWx0X2xvY2ssMSxfX0FUT01JQ19BQ1FVSVJFKSlyZXR1cm47CiBzdHJ1Y3QgYm9vdF9mYXVsdF9yZWNvcmQgKmY9JmZhdWx0c1tmYXVsdF9jb3VudCsrJThdOwogZi0+dmFsaWQ9MDtmLT5waWQ9cHJvY19zZWxmcGlkKCk7cHJvY19zZWxmbmFtZShmLT5uYW1lLHNpemVvZihmLT5uYW1lKSk7CiBmLT5wYz0odWludDY0X3QpZ2V0X3NhdmVkX3N0YXRlX3BjKHN0YXRlKTtmLT5scj0odWludDY0X3QpZ2V0X3NhdmVkX3N0YXRlX2xyKHN0YXRlKTsKIGYtPnNwPSh1aW50NjRfdClnZXRfc2F2ZWRfc3RhdGVfc3Aoc3RhdGUpO2YtPmZwPSh1aW50NjRfdClnZXRfc2F2ZWRfc3RhdGVfZnAoc3RhdGUpO2YtPmVzcj1lc3I7Zi0+ZmFyPWZhcjsKIGYtPnNsaWRlPWN1cnJlbnRfdGFzaygpLT50YXNrX3NoYXJlZF9yZWdpb25fc2xpZGU7CiBmb3IodW5zaWduZWQgaT0wO2k8Mjk7KytpKWYtPnhbaV09KHVpbnQ2NF90KWdldF9zYXZlZF9zdGF0ZV9yZWcoc3RhdGUsaSk7CiBmLT52YWxpZD0xOwogX19hdG9taWNfc3RvcmVfbigmZmF1bHRfbG9jaywwLF9fQVRPTUlDX1JFTEVBU0UpOwp9Cgp2b2lkIGJvb3RfcHJvZ3Jlc3NfdXNlcl9icmVha3BvaW50KHZvaWQgKnNhdmVkLHVuc2lnbmVkIGVzcikge2NhcHR1cmVfZXhjZXB0aW9uKHNhdmVkLGVzciwwKTt9CnZvaWQgYm9vdF9wcm9ncmVzc191c2VyX2Fib3J0KHZvaWQgKnNhdmVkLHVuc2lnbmVkIGVzcix1aW50NjRfdCBmYXIpIHtjYXB0dXJlX2V4Y2VwdGlvbihzYXZlZCxlc3IsZmFyKTt9Ci8vIE5vIHVzZXIgbWVtb3J5IGFjY2VzcyBvbiB0aGUgb3JkaW5hcnkgbm9uY3JpdGljYWwgZXhpdCByZXBvcnRpbmcgcGF0aC4KLy8gQSBjYXB0dXJlZCBleGNlcHRpb24gY2FuIGhhdmUgYSBoYW5kbGVyOyBjb3JyZWxhdGUgb25seSB3aXRoIGEgcmVhbCBleGl0Lgp2b2lkIGJvb3RfcHJvZ3Jlc3NfZXhpdF9mYXVsdChpbnQgcGlkLHVuc2lnbmVkIHNpZ25hbCxjaGFyICpvdXQsdW5zaWduZWQgbG9uZyBjYXBhY2l0eSkgewogc3RydWN0IGJvb3RfZmF1bHRfcmVjb3JkIGY9ezB9OwogaWYoX19hdG9taWNfZXhjaGFuZ2VfbigmZmF1bHRfbG9jaywxLF9fQVRPTUlDX0FDUVVJUkUpKXJldHVybjsKIGZvcih1bnNpZ25lZCBuPTA7bjw4ICYmIG48ZmF1bHRfY291bnQ7KytuKSB7CiAgc3RydWN0IGJvb3RfZmF1bHRfcmVjb3JkICpjYW5kaWRhdGU9JmZhdWx0c1soZmF1bHRfY291bnQtMS1uKSU4XTsKICBpZihjYW5kaWRhdGUtPnZhbGlkICYmIGNhbmRpZGF0ZS0+cGlkPT1waWQpe2Y9KmNhbmRpZGF0ZTticmVhazt9CiB9CiBfX2F0b21pY19zdG9yZV9uKCZmYXVsdF9sb2NrLDAsX19BVE9NSUNfUkVMRUFTRSk7CiAvLyBTaWduYWxzIHdpdGhvdXQgYSByZWNvcmRlZCBoYXJkd2FyZSBleGNlcHRpb24gKGFib3J0KCksIHB0aHJlYWRfa2lsbCkgdGFrZSB0aGUgcmVnaXN0ZXJzIHRoZSB0aHJlYWQgaGFkIHdoZW4gaXQgZW50ZXJlZCB0aGUKIC8vIGtlcm5lbDogdGhlIGV4aXRpbmcgdGhyZWFkIGlzIHRoZSBvbmUgdGhhdCBkaWVkLCBhcyBpbiBhIGNyYXNoIHJlcG9ydCBvbiB0aGUgY29uc29sZSBvZiBvdGhlciBicmluZy11cHMuCiBpZighZi52YWxpZCAmJiBwaWQ9PXByb2Nfc2VsZnBpZCgpKSB7CiAgYXJtX3NhdmVkX3N0YXRlX3QgKnN0YXRlPWZpbmRfdXNlcl9yZWdzKGN1cnJlbnRfdGhyZWFkKCkpOwogIGlmKHN0YXRlICYmIGlzX3NhdmVkX3N0YXRlNjQoc3RhdGUpKSB7CiAgIGYudmFsaWQ9MTtmLnBpZD1waWQ7cHJvY19zZWxmbmFtZShmLm5hbWUsc2l6ZW9mKGYubmFtZSkpOwogICBmLnBjPSh1aW50NjRfdClnZXRfc2F2ZWRfc3RhdGVfcGMoc3RhdGUpO2YubHI9KHVpbnQ2NF90KWdldF9zYXZlZF9zdGF0ZV9scihzdGF0ZSk7CiAgIGYuc3A9KHVpbnQ2NF90KWdldF9zYXZlZF9zdGF0ZV9zcChzdGF0ZSk7Zi5mcD0odWludDY0X3QpZ2V0X3NhdmVkX3N0YXRlX2ZwKHN0YXRlKTsKICAgZi5zbGlkZT1jdXJyZW50X3Rhc2soKS0+dGFza19zaGFyZWRfcmVnaW9uX3NsaWRlOwogIH0KIH0KIGlmKCFmLnZhbGlkKXJldHVybjsKIHVuc2lnbmVkIGxvbmcgbj1zbnByaW50ZihvdXQsY2FwYWNpdHksInAlZCAlLjIwcyBzaWcldSBQQyVsbHggTFIlbGx4IEUlbGx4IEYlbGx4ICslbGx4IGJ0IiwKICBmLnBpZCxmLm5hbWUsc2lnbmFsLGYucGMsZi5scixmLmVzcixmLmZhcixmLnNsaWRlKTsKIGlmKHBpZD09cHJvY19zZWxmcGlkKCkpIHsKICB1aW50NjRfdCBmcmFtZT1mLmZwOwogIGZvcih1bnNpZ25lZCBkZXB0aD0wO2RlcHRoPDEyICYmIGZyYW1lICYmICEoZnJhbWUmMTUpICYmIG4rMTY8Y2FwYWNpdHk7KytkZXB0aCkgewogICB1aW50NjRfdCBwYWlyWzJdOwogICBpZihjb3B5aW4oZnJhbWUscGFpcixzaXplb2YocGFpcikpKWJyZWFrOwogICBuKz1zbnByaW50ZihvdXQrbixjYXBhY2l0eS1uLCIgJWxseCIscGFpclsxXSk7CiAgIGlmKHBhaXJbMF08PWZyYW1lIHx8IHBhaXJbMF0tZnJhbWU+MTA0ODU3NilicmVhazsKICAgZnJhbWU9cGFpclswXTsKICB9CiB9Cn0KCi8vIENhbGxlZCBvbiB0aGUgb3JkaW5hcnkgZXhpdCBwYXRoIGJlZm9yZSBjb3JlZHVtcC9zeW5jLCBuZXZlciBmcm9tIHBhbmljIG9yCi8vIElSUSBjb250ZXh0LiBPbmx5IHJlYWQgdXNlciBtZW1vcnkgaWYgdGhlIHJlY29yZGVkIHByb2Nlc3Mgb3ducyB0aGlzIHRhc2suCi8vIEZhaWx1cmUgdG8gY29weSBpcyBldmlkZW5jZSwgbmV2ZXIgYSByZWFzb24gdG8gc3VwcHJlc3MgdGhlIG9yaWdpbmFsIHBhbmljLgp2b2lkIGJvb3RfcHJvZ3Jlc3NfY3JpdGljYWxfZXhpdChpbnQgcGlkLCBjaGFyICpvdXQsIHVuc2lnbmVkIGxvbmcgY2FwYWNpdHkpIHsKIHN0cnVjdCBib290X2ZhdWx0X3JlY29yZCBmPXswfTsKIGlmKF9fYXRvbWljX2V4Y2hhbmdlX24oJmZhdWx0X2xvY2ssMSxfX0FUT01JQ19BQ1FVSVJFKSlyZXR1cm47CiBmb3IodW5zaWduZWQgbj0wO248OCAmJiBuPGZhdWx0X2NvdW50OysrbikgewogIHN0cnVjdCBib290X2ZhdWx0X3JlY29yZCAqY2FuZGlkYXRlPSZmYXVsdHNbKGZhdWx0X2NvdW50LTEtbiklOF07CiAgaWYoY2FuZGlkYXRlLT52YWxpZCAmJiBjYW5kaWRhdGUtPnBpZD09cGlkKXtmPSpjYW5kaWRhdGU7YnJlYWs7fQogfQogX19hdG9taWNfc3RvcmVfbigmZmF1bHRfbG9jaywwLF9fQVRPTUlDX1JFTEVBU0UpOwogdW5zaWduZWQgbG9uZyB1c2VkPXN0cmxlbihvdXQpOwogaWYodXNlZD49Y2FwYWNpdHkpcmV0dXJuOwogaWYoIWYudmFsaWQpe3NucHJpbnRmKG91dCt1c2VkLGNhcGFjaXR5LXVzZWQsIlxuRUwwIGJyZWFrcG9pbnQgcmVjb3JkIHVuYXZhaWxhYmxlIik7cmV0dXJuO30KIHVpbnQzMl90IGluc3RydWN0aW9uPTA7CiB1aW50NjRfdCBmcmFtZXNbNl09ezB9LGZyYW1lPWYuZnA7CiBjaGFyIG1lc3NhZ2VbMTYxXT17MH07dW5zaWduZWQgbG9uZyBjb3BpZWQ9MDsKIGludCBpbnN0cnVjdGlvbl9lcnJvcj0tMSxtZXNzYWdlX2Vycm9yPS0xLGltYWdlX2Vycm9yPS0xO3Vuc2lnbmVkIGRlcHRoPTA7CiBzdHJ1Y3QgdXNlcjY0X2R5bGRfYWxsX2ltYWdlX2luZm9zIGluZm89ezB9Owogc3RydWN0IHVzZXI2NF9keWxkX2ltYWdlX2luZm8gaW1hZ2U9ezB9O2NoYXIgaW1hZ2VfcGF0aFs4MV09ezB9OwogaWYocGlkPT1wcm9jX3NlbGZwaWQoKSkgewogIGluc3RydWN0aW9uX2Vycm9yPWNvcHlpbihmLnBjLCZpbnN0cnVjdGlvbixzaXplb2YoaW5zdHJ1Y3Rpb24pKTsKICBpbWFnZV9lcnJvcj1jb3B5aW4odGFza19nZXRfYWxsX2ltYWdlX2luZm9fYWRkcihjdXJyZW50X3Rhc2soKSksJmluZm8sc2l6ZW9mKGluZm8pKTsKICBpZighaW1hZ2VfZXJyb3IgJiYgaW5mby5pbmZvQXJyYXlDb3VudCAmJiBpbmZvLmluZm9BcnJheSkgewogICBpbWFnZV9lcnJvcj1jb3B5aW4oaW5mby5pbmZvQXJyYXksJmltYWdlLHNpemVvZihpbWFnZSkpOwogICBpZighaW1hZ2VfZXJyb3IgJiYgY29weWluc3RyKGltYWdlLmltYWdlRmlsZVBhdGgsaW1hZ2VfcGF0aCxzaXplb2YoaW1hZ2VfcGF0aCksJmNvcGllZCkpaW1hZ2VfcGF0aFswXT0wOwogIH0KICBmb3IoO2RlcHRoPDMgJiYgZnJhbWUgJiYgIShmcmFtZSYxNSk7KytkZXB0aCkgewogICB1aW50NjRfdCBwYWlyWzJdOwogICBpZihjb3B5aW4oZnJhbWUscGFpcixzaXplb2YocGFpcikpKWJyZWFrOwogICBmcmFtZXNbZGVwdGgqMl09cGFpclswXTtmcmFtZXNbZGVwdGgqMisxXT1wYWlyWzFdOwogICBpZihwYWlyWzBdPD1mcmFtZSB8fCBwYWlyWzBdLWZyYW1lPjEwNDg1NzYpeysrZGVwdGg7YnJlYWs7fQogICBmcmFtZT1wYWlyWzBdOwogIH0KICBtZXNzYWdlX2Vycm9yPWNvcHlpbnN0cihmLnhbMF0sbWVzc2FnZSxzaXplb2YobWVzc2FnZSksJmNvcGllZCk7CiAgaWYobWVzc2FnZV9lcnJvciltZXNzYWdlWzBdPTA7CiAgZm9yKHVuc2lnbmVkIGk9MDttZXNzYWdlW2ldOysraSlpZigodW5zaWduZWQgY2hhciltZXNzYWdlW2ldPDMyIHx8ICh1bnNpZ25lZCBjaGFyKW1lc3NhZ2VbaV0+MTI2KW1lc3NhZ2VbaV09Jz8nOwogfQogc25wcmludGYob3V0K3VzZWQsY2FwYWNpdHktdXNlZCwKICAiXG5FTDAgJS4zMXMgUEM9JWxseCBMUj0lbGx4IFNQPSVsbHggRlA9JWxseCBFU1I9JWxseCBjYWNoZSs9JWxseCIKICAiXG5JTlNOPSV4IGVycj0lZCB4MD0lbGx4IHgxPSVsbHggeDI9JWxseCB4Mz0lbGx4IgogICJcbngxOT0lbGx4IHgyMD0lbGx4IHgyMT0lbGx4IHgyMj0lbGx4IHgyMz0lbGx4IgogICJcbmZyYW1lcz0ldSAlbGx4LyVsbHggJWxseC8lbGx4ICVsbHgvJWxseCIKICAiXG54MHN0ciBlcnI9JWQgJS4xNjBzXG5pbWFnZTA9JWxseCBlcnI9JWQgJS44MHMiLAogIGYubmFtZSxmLnBjLGYubHIsZi5zcCxmLmZwLGYuZXNyLGYuc2xpZGUsaW5zdHJ1Y3Rpb24saW5zdHJ1Y3Rpb25fZXJyb3IsCiAgZi54WzBdLGYueFsxXSxmLnhbMl0sZi54WzNdLGYueFsxOV0sZi54WzIwXSxmLnhbMjFdLGYueFsyMl0sZi54WzIzXSwKICBkZXB0aCxmcmFtZXNbMF0sZnJhbWVzWzFdLGZyYW1lc1syXSxmcmFtZXNbM10sZnJhbWVzWzRdLGZyYW1lc1s1XSxtZXNzYWdlX2Vycm9yLG1lc3NhZ2UsaW1hZ2UuaW1hZ2VMb2FkQWRkcmVzcyxpbWFnZV9lcnJvcixpbWFnZV9wYXRoKTsKfQoKLy8gUkVBU09OLVNDQU4gKGtlcm5lbC1vbmx5OyBleGNsdWRlZCBmcm9tIHRoZSBob3N0IGZvcm1hdHRpbmcgdGVzdCkKLy8gQW4gYWJvcnRpbmcgcHJvY2VzcyB0aGF0IGRpZWQgb2YgYW4gdW5jYXVnaHQgZXhjZXB0aW9uIGhvbGRzIHRoZSBleGNlcHRpb24gdGV4dCBpbiBpdHMgbWFsbG9jIGhlYXAgKCIqKiogVGVybWluYXRpbmcgYXBwIGR1ZQovLyB0byB1bmNhdWdodCBleGNlcHRpb24gJ1gnLCByZWFzb246ICdZJyIpOyB0aGUgYWJvcnQgaXRzZWxmIGNhcnJpZXMgbm90aGluZy4gU2NhbiB0aGUgd3JpdGFibGUgbWFsbG9jIHJlZ2lvbnMgb2YgdGhlIGV4aXRpbmcKLy8gcHJvY2VzcyAodGhlIGNhbGxpbmcgdGhyZWFkIG93bnMgdGhlIG1hcCkgZm9yIHRoZSBwcmludGFibGUgcnVuIHRoYXQgaG9sZHMgaXQsIGFzIHRoZSBpb3Mtc3dlZXQgY3Jhc2ggbG9nIGRvZXMuCiNkZWZpbmUgUkVBU09OX0NIVU5LIDY1NTM2CnN0YXRpYyBjaGFyIHJlYXNvbl9jaHVua1tSRUFTT05fQ0hVTksrMV07CnN0YXRpYyB2b2xhdGlsZSBpbnQgcmVhc29uX2J1c3k7Ci8vIFRoZSB0aHJvdyBzaXRlOiB0aGUgTWV0YWwgcGx1Z2luJ3MgdW5jYXVnaHQtZXhjZXB0aW9uIGhhbmRsZXIgKGRyaXZlcnMvQWRyZW5vTWV0YWwvRXhjZXB0aW9uRGlhZy5oKSBsZWF2ZXMgIlNIRU5HVEhST1cgPG5hbWU+IHwgPHJlYXNvbj4gfCA8cmV0dXJuCi8vIGFkZHJlc3Nlcz4iIGluIHRoZSBtYWxsb2MgaGVhcCBiZWZvcmUgdGhlIHByb2Nlc3MgYWJvcnRzLiBUaGUgYWJvcnQgaXRzZWxmIGxvc2VzIHRoZSBmcmFtZXMgYmV0d2VlbiB0aGUgZGlzcGF0Y2ggY2FsbG91dCBhbmQgdGhlIHRocm93LCBzbyB0aGlzIGlzCi8vIHdoZXJlIHRoZSBleGNlcHRpb24gY2FtZSBmcm9tLiBGaWxsZWQgYnkgdGhlIHNhbWUgc2NhbjsgQm9vdFByb2dyZXNzLmMgcmVhZHMgaXQgcmlnaHQgYWZ0ZXIuCmNoYXIgYm9vdF9wcm9ncmVzc190aHJvd190ZXh0WzMzMF07CnZvaWQgYm9vdF9wcm9ncmVzc19leGl0X3JlYXNvbihpbnQgcGlkLHVuc2lnbmVkIHNpZ25hbCxjaGFyICpvdXQsdW5zaWduZWQgbG9uZyBjYXBhY2l0eSkgewogaWYoIWNhcGFjaXR5KXJldHVybjsKIG91dFswXT0wOwogaWYoc2lnbmFsIT02IHx8IHBpZCE9cHJvY19zZWxmcGlkKCkgfHwgX19hdG9taWNfZXhjaGFuZ2VfbigmcmVhc29uX2J1c3ksMSxfX0FUT01JQ19BQ1FVSVJFKSlyZXR1cm47CiB2bV9tYXBfdCBtYXA9Y3VycmVudF9tYXAoKTsKIHZtX21hcF9vZmZzZXRfdCBhZGRyPTA7dWludDY0X3Qgc2Nhbm5lZD0wO2ludCBiZXN0PTA7CiBpbnQgdGhyb3duPTA7CiB3aGlsZShzY2FubmVkPCgxNjB1bGw8PDIwKSAmJiAoYmVzdDwyIHx8ICF0aHJvd24pKSB7CiAgdm1fbWFwX3NpemVfdCBzaXplPTA7bmF0dXJhbF90IGRlcHRoPTA7dm1fcmVnaW9uX3N1Ym1hcF9pbmZvX2RhdGFfNjRfdCBpbmZvOwogIG1hY2hfbXNnX3R5cGVfbnVtYmVyX3QgY291bnQ9Vk1fUkVHSU9OX1NVQk1BUF9JTkZPX1YyX0NPVU5UXzY0OwogIGlmKHZtX21hcF9yZWdpb25fcmVjdXJzZV82NChtYXAsJmFkZHIsJnNpemUsJmRlcHRoLCh2bV9yZWdpb25fc3VibWFwX2luZm9fNjRfdCkmaW5mbywmY291bnQpIT1LRVJOX1NVQ0NFU1MpYnJlYWs7CiAgdm1fbWFwX29mZnNldF90IGJhc2U9YWRkcjthZGRyKz1zaXplOwogIGlmKGluZm8uaXNfc3VibWFwIHx8IChpbmZvLnByb3RlY3Rpb24mKFZNX1BST1RfUkVBRHxWTV9QUk9UX1dSSVRFKSkhPShWTV9QUk9UX1JFQUR8Vk1fUFJPVF9XUklURSkgfHwKICAgICBpbmZvLnVzZXJfdGFnPDEgfHwgaW5mby51c2VyX3RhZz4xMSljb250aW51ZTsKICBmb3Iodm1fbWFwX29mZnNldF90IG9mZj0wO29mZjxzaXplICYmIChiZXN0PDIgfHwgIXRocm93bik7b2ZmKz1SRUFTT05fQ0hVTkspIHsKICAgdW5zaWduZWQgbG9uZyBsZW49KHNpemUtb2ZmKTxSRUFTT05fQ0hVTks/KHVuc2lnbmVkIGxvbmcpKHNpemUtb2ZmKTpSRUFTT05fQ0hVTks7CiAgIGlmKGNvcHlpbigodXNlcl9hZGRyX3QpKGJhc2Urb2ZmKSxyZWFzb25fY2h1bmssbGVuKSljb250aW51ZTsKICAgc2Nhbm5lZCs9bGVuOwogICB1bnNpZ25lZCBsb25nIHN0YXJ0PTA7CiAgIGZvcih1bnNpZ25lZCBsb25nIGk9MDtpPD1sZW47KytpKSB7CiAgICBpbnQgb2s9aTxsZW4gJiYgKHVuc2lnbmVkIGNoYXIpcmVhc29uX2NodW5rW2ldPj0weDIwICYmICh1bnNpZ25lZCBjaGFyKXJlYXNvbl9jaHVua1tpXTwweDdmOwogICAgaWYob2spY29udGludWU7CiAgICB1bnNpZ25lZCBsb25nIHJ1bj1pLXN0YXJ0OwogICAgaWYocnVuPj0yNCkgewogICAgIC8vIFJhbmsgMjogdGhlIGZ1bGwgdW5jYXVnaHQtZXhjZXB0aW9uIGxpbmU7IHJhbmsgMTogYW55IHJ1biB3aXRoIGEgcmVhc29uIGNsYXVzZS4KICAgICBjaGFyIHNhdmVkPXJlYXNvbl9jaHVua1tpXTtyZWFzb25fY2h1bmtbaV09MDsKICAgICBpZighdGhyb3duICYmIHJ1bj49MzIgJiYgIXN0cm5jbXAocmVhc29uX2NodW5rK3N0YXJ0LCJTSEVOR1RIUk9XICIsMTEpKSB7CiAgICAgIHVuc2lnbmVkIGxvbmcgbT1ydW48c2l6ZW9mIGJvb3RfcHJvZ3Jlc3NfdGhyb3dfdGV4dC0xP3J1bjpzaXplb2YgYm9vdF9wcm9ncmVzc190aHJvd190ZXh0LTE7CiAgICAgIG1lbWNweShib290X3Byb2dyZXNzX3Rocm93X3RleHQscmVhc29uX2NodW5rK3N0YXJ0LG0pO2Jvb3RfcHJvZ3Jlc3NfdGhyb3dfdGV4dFttXT0wO3Rocm93bj0xOwogICAgIH0KICAgICBpbnQgcmFuaz1zdHJuc3RyKHJlYXNvbl9jaHVuaytzdGFydCwidW5jYXVnaHQgZXhjZXB0aW9uIixydW4pPzI6c3RybnN0cihyZWFzb25fY2h1bmsrc3RhcnQsInJlYXNvbjogIixydW4pPzE6MDsKICAgICBpZihyYW5rPmJlc3QpIHsKICAgICAgdW5zaWduZWQgbG9uZyBtPXJ1bjxjYXBhY2l0eS0xP3J1bjpjYXBhY2l0eS0xOwogICAgICBtZW1jcHkob3V0LHJlYXNvbl9jaHVuaytzdGFydCxtKTtvdXRbbV09MDtiZXN0PXJhbms7CiAgICAgfQogICAgIHJlYXNvbl9jaHVua1tpXT1zYXZlZDsKICAgICBpZihiZXN0Pj0yICYmIHRocm93bilicmVhazsKICAgIH0KICAgIHN0YXJ0PWkrMTsKICAgfQogIH0KIH0KIF9fYXRvbWljX3N0b3JlX24oJnJlYXNvbl9idXN5LDAsX19BVE9NSUNfUkVMRUFTRSk7Cn0K
+// SPDX-License-Identifier: MIT
+// Observe real EL0 breakpoint state before exception delivery changes it.
+// No allocation, process traversal, user-memory access or blocking in the trap.
+#include <kern/task.h>
+#include <kern/thread.h>
+#include <arm/thread.h>
+#include <kern/misc_protos.h>
+#include <kdp/kdp_dyld.h>
+#include <string.h>
+#include <vm/vm_map.h>
+/* xnu-12377 moved these declarations out of vm_map.h. */
+#if __has_include(<vm/vm_map_xnu.h>)
+#include <vm/vm_map_xnu.h>
+#endif
+#if __has_include(<vm/vm_map_internal.h>)
+#include <vm/vm_map_internal.h>
+#endif
+extern int proc_selfpid(void);
+extern void proc_selfname(char *, int);
+
+struct boot_fault_record {
+ unsigned valid;
+ int pid;
+ char name[32];
+ uint64_t pc,lr,sp,fp,esr,far,slide,x[29];
+};
+static struct boot_fault_record faults[8];
+static unsigned fault_lock,fault_count;
+
+static void capture_exception(void *saved,unsigned esr,uint64_t far) {
+ arm_saved_state_t *state=saved;
+ if(__atomic_exchange_n(&fault_lock,1,__ATOMIC_ACQUIRE))return;
+ struct boot_fault_record *f=&faults[fault_count++%8];
+ f->valid=0;f->pid=proc_selfpid();proc_selfname(f->name,sizeof(f->name));
+ f->pc=(uint64_t)get_saved_state_pc(state);f->lr=(uint64_t)get_saved_state_lr(state);
+ f->sp=(uint64_t)get_saved_state_sp(state);f->fp=(uint64_t)get_saved_state_fp(state);f->esr=esr;f->far=far;
+ f->slide=current_task()->task_shared_region_slide;
+ for(unsigned i=0;i<29;++i)f->x[i]=(uint64_t)get_saved_state_reg(state,i);
+ f->valid=1;
+ __atomic_store_n(&fault_lock,0,__ATOMIC_RELEASE);
+}
+
+void boot_progress_user_breakpoint(void *saved,unsigned esr) {capture_exception(saved,esr,0);}
+void boot_progress_user_abort(void *saved,unsigned esr,uint64_t far) {capture_exception(saved,esr,far);}
+// No user memory access on the ordinary noncritical exit reporting path.
+// A captured exception can have a handler; correlate only with a real exit.
+void boot_progress_exit_fault(int pid,unsigned signal,char *out,unsigned long capacity) {
+ struct boot_fault_record f={0};
+ if(__atomic_exchange_n(&fault_lock,1,__ATOMIC_ACQUIRE))return;
+ for(unsigned n=0;n<8 && n<fault_count;++n) {
+  struct boot_fault_record *candidate=&faults[(fault_count-1-n)%8];
+  if(candidate->valid && candidate->pid==pid){f=*candidate;break;}
+ }
+ __atomic_store_n(&fault_lock,0,__ATOMIC_RELEASE);
+ // Signals without a recorded hardware exception (abort(), pthread_kill) take the registers the thread had when it entered the
+ // kernel: the exiting thread is the one that died, as in a crash report on the console of other bring-ups.
+ if(!f.valid && pid==proc_selfpid()) {
+  arm_saved_state_t *state=find_user_regs(current_thread());
+  if(state && is_saved_state64(state)) {
+   f.valid=1;f.pid=pid;proc_selfname(f.name,sizeof(f.name));
+   f.pc=(uint64_t)get_saved_state_pc(state);f.lr=(uint64_t)get_saved_state_lr(state);
+   f.sp=(uint64_t)get_saved_state_sp(state);f.fp=(uint64_t)get_saved_state_fp(state);
+   f.slide=current_task()->task_shared_region_slide;
+  }
+ }
+ if(!f.valid)return;
+ unsigned long n=snprintf(out,capacity,"p%d %.20s sig%u PC%llx LR%llx E%llx F%llx +%llx bt",
+  f.pid,f.name,signal,f.pc,f.lr,f.esr,f.far,f.slide);
+ if(pid==proc_selfpid()) {
+  uint64_t frame=f.fp;
+  for(unsigned depth=0;depth<12 && frame && !(frame&15) && n+16<capacity;++depth) {
+   uint64_t pair[2];
+   if(copyin(frame,pair,sizeof(pair)))break;
+   n+=snprintf(out+n,capacity-n," %llx",pair[1]);
+   if(pair[0]<=frame || pair[0]-frame>1048576)break;
+   frame=pair[0];
+  }
+ }
+}
+
+// Called on the ordinary exit path before coredump/sync, never from panic or
+// IRQ context. Only read user memory if the recorded process owns this task.
+// Failure to copy is evidence, never a reason to suppress the original panic.
+void boot_progress_critical_exit(int pid, char *out, unsigned long capacity) {
+ struct boot_fault_record f={0};
+ if(__atomic_exchange_n(&fault_lock,1,__ATOMIC_ACQUIRE))return;
+ for(unsigned n=0;n<8 && n<fault_count;++n) {
+  struct boot_fault_record *candidate=&faults[(fault_count-1-n)%8];
+  if(candidate->valid && candidate->pid==pid){f=*candidate;break;}
+ }
+ __atomic_store_n(&fault_lock,0,__ATOMIC_RELEASE);
+ unsigned long used=strlen(out);
+ if(used>=capacity)return;
+ if(!f.valid){snprintf(out+used,capacity-used,"\nEL0 breakpoint record unavailable");return;}
+ uint32_t instruction=0;
+ uint64_t frames[6]={0},frame=f.fp;
+ char message[161]={0};unsigned long copied=0;
+ int instruction_error=-1,message_error=-1,image_error=-1;unsigned depth=0;
+ struct user64_dyld_all_image_infos info={0};
+ struct user64_dyld_image_info image={0};char image_path[81]={0};
+ if(pid==proc_selfpid()) {
+  instruction_error=copyin(f.pc,&instruction,sizeof(instruction));
+  image_error=copyin(task_get_all_image_info_addr(current_task()),&info,sizeof(info));
+  if(!image_error && info.infoArrayCount && info.infoArray) {
+   image_error=copyin(info.infoArray,&image,sizeof(image));
+   if(!image_error && copyinstr(image.imageFilePath,image_path,sizeof(image_path),&copied))image_path[0]=0;
+  }
+  for(;depth<3 && frame && !(frame&15);++depth) {
+   uint64_t pair[2];
+   if(copyin(frame,pair,sizeof(pair)))break;
+   frames[depth*2]=pair[0];frames[depth*2+1]=pair[1];
+   if(pair[0]<=frame || pair[0]-frame>1048576){++depth;break;}
+   frame=pair[0];
+  }
+  message_error=copyinstr(f.x[0],message,sizeof(message),&copied);
+  if(message_error)message[0]=0;
+  for(unsigned i=0;message[i];++i)if((unsigned char)message[i]<32 || (unsigned char)message[i]>126)message[i]='?';
+ }
+ snprintf(out+used,capacity-used,
+  "\nEL0 %.31s PC=%llx LR=%llx SP=%llx FP=%llx ESR=%llx cache+=%llx"
+  "\nINSN=%x err=%d x0=%llx x1=%llx x2=%llx x3=%llx"
+  "\nx19=%llx x20=%llx x21=%llx x22=%llx x23=%llx"
+  "\nframes=%u %llx/%llx %llx/%llx %llx/%llx"
+  "\nx0str err=%d %.160s\nimage0=%llx err=%d %.80s",
+  f.name,f.pc,f.lr,f.sp,f.fp,f.esr,f.slide,instruction,instruction_error,
+  f.x[0],f.x[1],f.x[2],f.x[3],f.x[19],f.x[20],f.x[21],f.x[22],f.x[23],
+  depth,frames[0],frames[1],frames[2],frames[3],frames[4],frames[5],message_error,message,image.imageLoadAddress,image_error,image_path);
+}
+
+// REASON-SCAN (kernel-only; excluded from the host formatting test)
+// An aborting process that died of an uncaught exception holds the exception text in its malloc heap ("*** Terminating app due
+// to uncaught exception 'X', reason: 'Y'"); the abort itself carries nothing. Scan the writable malloc regions of the exiting
+// process (the calling thread owns the map) for the printable run that holds it, as the ios-sweet crash log does.
+#define REASON_CHUNK 65536
+static char reason_chunk[REASON_CHUNK+1];
+static volatile int reason_busy;
+// The throw site: the Metal plugin's uncaught-exception handler (drivers/AdrenoMetal/ExceptionDiag.h) leaves "SHENGTHROW <name> | <reason> | <return
+// addresses>" in the malloc heap before the process aborts. The abort itself loses the frames between the dispatch callout and the throw, so this is
+// where the exception came from. Filled by the same scan; BootProgress.c reads it right after.
+char boot_progress_throw_text[330];
+void boot_progress_exit_reason(int pid,unsigned signal,char *out,unsigned long capacity) {
+ if(!capacity)return;
+ out[0]=0;
+ if(signal!=6 || pid!=proc_selfpid() || __atomic_exchange_n(&reason_busy,1,__ATOMIC_ACQUIRE))return;
+ vm_map_t map=current_map();
+ vm_map_offset_t addr=0;uint64_t scanned=0;int best=0;
+ int thrown=0;
+ while(scanned<(160ull<<20) && (best<2 || !thrown)) {
+  vm_map_size_t size=0;natural_t depth=0;vm_region_submap_info_data_64_t info;
+  mach_msg_type_number_t count=VM_REGION_SUBMAP_INFO_V2_COUNT_64;
+  if(vm_map_region_recurse_64(map,&addr,&size,&depth,(vm_region_submap_info_64_t)&info,&count)!=KERN_SUCCESS)break;
+  vm_map_offset_t base=addr;addr+=size;
+  if(info.is_submap || (info.protection&(VM_PROT_READ|VM_PROT_WRITE))!=(VM_PROT_READ|VM_PROT_WRITE) ||
+     info.user_tag<1 || info.user_tag>11)continue;
+  for(vm_map_offset_t off=0;off<size && (best<2 || !thrown);off+=REASON_CHUNK) {
+   unsigned long len=(size-off)<REASON_CHUNK?(unsigned long)(size-off):REASON_CHUNK;
+   if(copyin((user_addr_t)(base+off),reason_chunk,len))continue;
+   scanned+=len;
+   unsigned long start=0;
+   for(unsigned long i=0;i<=len;++i) {
+    int ok=i<len && (unsigned char)reason_chunk[i]>=0x20 && (unsigned char)reason_chunk[i]<0x7f;
+    if(ok)continue;
+    unsigned long run=i-start;
+    if(run>=24) {
+     // Rank 2: the full uncaught-exception line; rank 1: any run with a reason clause.
+     char saved=reason_chunk[i];reason_chunk[i]=0;
+     if(!thrown && run>=32 && !strncmp(reason_chunk+start,"SHENGTHROW ",11)) {
+      unsigned long m=run<sizeof boot_progress_throw_text-1?run:sizeof boot_progress_throw_text-1;
+      memcpy(boot_progress_throw_text,reason_chunk+start,m);boot_progress_throw_text[m]=0;thrown=1;
+     }
+     int rank=strnstr(reason_chunk+start,"uncaught exception",run)?2:strnstr(reason_chunk+start,"reason: ",run)?1:0;
+     if(rank>best) {
+      unsigned long m=run<capacity-1?run:capacity-1;
+      memcpy(out,reason_chunk+start,m);out[m]=0;best=rank;
+     }
+     reason_chunk[i]=saved;
+     if(best>=2 && thrown)break;
+    }
+    start=i+1;
+   }
+  }
+ }
+ __atomic_store_n(&reason_busy,0,__ATOMIC_RELEASE);
+}

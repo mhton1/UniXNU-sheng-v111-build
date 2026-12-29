@@ -1,1 +1,39 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKI2luY2x1ZGUgPGNzdGRpbz4KI2luY2x1ZGUgPGNzdGRsaWI+CiNpbmNsdWRlICIuLi9TaGVuZ1Bvd2VyQnVzLmgiCgpzdGF0aWMgdW5zaWduZWQgZ0NoZWNrcyA9IDA7CiNkZWZpbmUgQ0hFQ0soZXhwcikgZG8geyBcCiAgICBpZiAoIShleHByKSkgeyBcCiAgICAgICAgc3RkOjpmcHJpbnRmKHN0ZGVyciwgIiVzOiVkOiBGQUlMRUQ6ICVzXG4iLCBfX0ZJTEVfXywgX19MSU5FX18sICNleHByKTsgXAogICAgICAgIHN0ZDo6ZXhpdCgxKTsgXAogICAgfSBcCiAgICArK2dDaGVja3M7IFwKfSB3aGlsZSAoMCkKCmludCBtYWluKCkgewogICAgLy8gMS4gVUZTIEF1dG8tSGliZXJuOCBBSElUIGVuY29kZS9kZWNvZGUKICAgIENIRUNLKHNoZW5nX3Vmc19haGl0X2VuY29kZV9tcygwdSkgPT0gMHUpOwogICAgQ0hFQ0soc2hlbmdfdWZzX2FoaXRfZGVjb2RlX3VzKDB1KSA9PSAwdSk7CiAgICBjb25zdCB1aW50MzJfdCBhaDE1ID0gc2hlbmdfdWZzX2FoaXRfZW5jb2RlX21zKDE1dSk7CiAgICBDSEVDSyhhaDE1ID09ICgoM3UgPDwgMTApIHwgMTV1KSk7CiAgICBDSEVDSyhzaGVuZ191ZnNfYWhpdF9kZWNvZGVfdXMoYWgxNSkgPT0gMTUwMDB1KTsKICAgIGNvbnN0IHVpbnQzMl90IGFoMTAwMCA9IHNoZW5nX3Vmc19haGl0X2VuY29kZV9tcygxMDAwdSk7CiAgICBDSEVDSyhzaGVuZ191ZnNfYWhpdF9kZWNvZGVfdXMoYWgxMDAwKSA9PSAxMDAwMDAwdSk7CiAgICBDSEVDSyhzaGVuZ191ZnNfYWhpdF9lbmNvZGVfbXMoNTAwMHUpID09IGFoMTAwMCk7CiAgICBDSEVDSyhzaGVuZ191ZnNfYWhpdF9kZWNvZGVfdXMoKDZ1IDw8IDEwKSB8IDEwdSkgPT0gMHUpOwogICAgQ0hFQ0soc2hlbmdfdWZzX2FoaXRfZGVjb2RlX3VzKCgydSA8PCAxMCkgfCA1MHUpID09IDUwMDB1KTsKCiAgICAvLyAyLiBQQ0llIEFTUE0gTDEgY2FwYWJpbGl0eSAmIHdvcmQgbWFza2luZwogICAgQ0hFQ0soc2hlbmdfcGNpZV9hc3BtX2wxX3N1cHBvcnRlZChTSEVOR19QQ0lFX0xOS0NBUF9BU1BNX0wxLCBTSEVOR19QQ0lFX0xOS0NBUF9BU1BNX0wxKSA9PSAxKTsKICAgIENIRUNLKHNoZW5nX3BjaWVfYXNwbV9sMV9zdXBwb3J0ZWQoU0hFTkdfUENJRV9MTktDQVBfQVNQTV9MMFMsIFNIRU5HX1BDSUVfTE5LQ0FQX0FTUE1fTDEpID09IDApOwogICAgQ0hFQ0soc2hlbmdfcGNpZV9hc3BtX2wxX3N1cHBvcnRlZChTSEVOR19QQ0lFX0xOS0NBUF9BU1BNX0wxLCAwdSkgPT0gMCk7CiAgICBjb25zdCB1aW50MzJfdCBiYXNlQ3RsID0gMHgxMDExMDA0MHU7IC8vIHVwcGVyIExOS1NUQSArIENvbW1vbiBDbG9jayBiaXQgNgogICAgQ0hFQ0soc2hlbmdfcGNpZV9hc3BtX2wxX3dvcmQoYmFzZUN0bCwgMSkgPT0gKGJhc2VDdGwgfCAweDJ1KSk7CiAgICBDSEVDSyhzaGVuZ19wY2llX2FzcG1fbDFfd29yZChiYXNlQ3RsIHwgMHgzdSwgMSkgPT0gKGJhc2VDdGwgfCAweDJ1KSk7IC8vIGNsZWFycyBMMHMsIHNldHMgTDEgb25seQogICAgQ0hFQ0soc2hlbmdfcGNpZV9hc3BtX2wxX3dvcmQoYmFzZUN0bCB8IDB4M3UsIDApID09IGJhc2VDdGwpOwoKICAgIHN0ZDo6cHJpbnRmKCJQQVNTIHBvd2VyX2J1c19ob3N0OiAldSBjaGVja3NcbiIsIGdDaGVja3MpOwogICAgcmV0dXJuIDA7Cn0K
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+#include <cstdio>
+#include <cstdlib>
+#include "../ShengPowerBus.h"
+
+static unsigned gChecks = 0;
+#define CHECK(expr) do { \
+    if (!(expr)) { \
+        std::fprintf(stderr, "%s:%d: FAILED: %s\n", __FILE__, __LINE__, #expr); \
+        std::exit(1); \
+    } \
+    ++gChecks; \
+} while (0)
+
+int main() {
+    // 1. UFS Auto-Hibern8 AHIT encode/decode
+    CHECK(sheng_ufs_ahit_encode_ms(0u) == 0u);
+    CHECK(sheng_ufs_ahit_decode_us(0u) == 0u);
+    const uint32_t ah15 = sheng_ufs_ahit_encode_ms(15u);
+    CHECK(ah15 == ((3u << 10) | 15u));
+    CHECK(sheng_ufs_ahit_decode_us(ah15) == 15000u);
+    const uint32_t ah1000 = sheng_ufs_ahit_encode_ms(1000u);
+    CHECK(sheng_ufs_ahit_decode_us(ah1000) == 1000000u);
+    CHECK(sheng_ufs_ahit_encode_ms(5000u) == ah1000);
+    CHECK(sheng_ufs_ahit_decode_us((6u << 10) | 10u) == 0u);
+    CHECK(sheng_ufs_ahit_decode_us((2u << 10) | 50u) == 5000u);
+
+    // 2. PCIe ASPM L1 capability & word masking
+    CHECK(sheng_pcie_aspm_l1_supported(SHENG_PCIE_LNKCAP_ASPM_L1, SHENG_PCIE_LNKCAP_ASPM_L1) == 1);
+    CHECK(sheng_pcie_aspm_l1_supported(SHENG_PCIE_LNKCAP_ASPM_L0S, SHENG_PCIE_LNKCAP_ASPM_L1) == 0);
+    CHECK(sheng_pcie_aspm_l1_supported(SHENG_PCIE_LNKCAP_ASPM_L1, 0u) == 0);
+    const uint32_t baseCtl = 0x10110040u; // upper LNKSTA + Common Clock bit 6
+    CHECK(sheng_pcie_aspm_l1_word(baseCtl, 1) == (baseCtl | 0x2u));
+    CHECK(sheng_pcie_aspm_l1_word(baseCtl | 0x3u, 1) == (baseCtl | 0x2u)); // clears L0s, sets L1 only
+    CHECK(sheng_pcie_aspm_l1_word(baseCtl | 0x3u, 0) == baseCtl);
+
+    std::printf("PASS power_bus_host: %u checks\n", gChecks);
+    return 0;
+}

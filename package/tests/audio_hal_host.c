@@ -1,1 +1,242 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KLyogRXhlcmNpc2UgYWN0dWFsIEhBTCBwcm9wZXJ0eSBpbXBsZW1lbnRhdGlvbnMgd2l0aG91dCBvcGVuaW5nIGFueSBhdWRpbyBkZXZpY2UuICovCiNpbmNsdWRlIDxhc3NlcnQuaD4KI2luY2x1ZGUgPGxpbWl0cy5oPgojaW5jbHVkZSA8c3RkaW8uaD4KI2luY2x1ZGUgIi4uLy4uL2hhbC9TaGVuZ0F1ZGlvUGx1Z0luLmMiCgpzdGF0aWMgdW5zaWduZWQgc3RvcmFnZVJlYWRzLCBzdG9yYWdlV3JpdGVzLCBub3RpZmljYXRpb25zOwpzdGF0aWMgaW50IHN0b3JlZE1vZGU7CnN0YXRpYyBPU1N0YXR1cyBjaGFuZ2VkKEF1ZGlvU2VydmVyUGx1Z0luSG9zdFJlZiBoLCBBdWRpb09iamVjdElEIG8sIFVJbnQzMiBuLCBjb25zdCBBdWRpb09iamVjdFByb3BlcnR5QWRkcmVzcyAqYSkgewogICAgKHZvaWQpaDsgKHZvaWQpbzsgKHZvaWQpbjsgKHZvaWQpYTsKICAgIG5vdGlmaWNhdGlvbnMrKzsKICAgIHJldHVybiAwOwp9CnN0YXRpYyBPU1N0YXR1cyBjb3B5U3RvcmVkKEF1ZGlvU2VydmVyUGx1Z0luSG9zdFJlZiBoLCBDRlN0cmluZ1JlZiBrZXksIENGUHJvcGVydHlMaXN0UmVmICpvdXQpIHsKICAgICh2b2lkKWg7CiAgICBhc3NlcnQoQ0ZFcXVhbChrZXksIENGU1RSKCJTaGVuZ0VmZmVjdHNNb2RlIikpKTsKICAgIHN0b3JhZ2VSZWFkcysrOwogICAgKm91dCA9IENGTnVtYmVyQ3JlYXRlKE5VTEwsIGtDRk51bWJlckludFR5cGUsICZzdG9yZWRNb2RlKTsKICAgIHJldHVybiAwOwp9CnN0YXRpYyBPU1N0YXR1cyB3cml0ZVN0b3JlZChBdWRpb1NlcnZlclBsdWdJbkhvc3RSZWYgaCwgQ0ZTdHJpbmdSZWYga2V5LCBDRlByb3BlcnR5TGlzdFJlZiB2YWx1ZSkgewogICAgKHZvaWQpaDsgKHZvaWQpa2V5OyAodm9pZCl2YWx1ZTsKICAgIHN0b3JhZ2VXcml0ZXMrKzsKICAgIHJldHVybiAwOwp9CnN0YXRpYyB2b2lkIGFzc2VydEJ5cGFzc2VkKGNvbnN0IEF1ZGlvT2JqZWN0UHJvcGVydHlBZGRyZXNzICphKSB7CiAgICBDRlByb3BlcnR5TGlzdFJlZiBvdXQgPSBOVUxMOwogICAgVUludDMyIHdyaXR0ZW4gPSAwOwogICAgYXNzZXJ0KCFHZXRQcm9wZXJ0eURhdGEoTlVMTCwga0RldmljZSwgMCwgYSwgMCwgTlVMTCwgc2l6ZW9mIG91dCwgJndyaXR0ZW4sICZvdXQpKTsKICAgIGFzc2VydCh3cml0dGVuID09IHNpemVvZiBvdXQgJiYgb3V0ICYmIENGR2V0VHlwZUlEKG91dCkgPT0gQ0ZOdW1iZXJHZXRUeXBlSUQoKSk7CiAgICBpbnQgcmVhZCA9IC0xOwogICAgYXNzZXJ0KENGTnVtYmVyR2V0VmFsdWUoKENGTnVtYmVyUmVmKW91dCwga0NGTnVtYmVySW50VHlwZSwgJnJlYWQpICYmIHJlYWQgPT0gMCk7CiAgICBDRlJlbGVhc2Uob3V0KTsKfQoKaW50IG1haW4odm9pZCkgewogICAgQXVkaW9TZXJ2ZXJQbHVnSW5Ib3N0SW50ZXJmYWNlIGhvc3QgPSB7MH07CiAgICBob3N0LlByb3BlcnRpZXNDaGFuZ2VkID0gY2hhbmdlZDsKICAgIGhvc3QuQ29weUZyb21TdG9yYWdlID0gY29weVN0b3JlZDsKICAgIGhvc3QuV3JpdGVUb1N0b3JhZ2UgPSB3cml0ZVN0b3JlZDsKICAgIEF1ZGlvT2JqZWN0UHJvcGVydHlBZGRyZXNzIGEgPSB7U0hFTkdfQVVESU9fRUZGRUNUU19QUk9QRVJUWSwga0F1ZGlvT2JqZWN0UHJvcGVydHlTY29wZUdsb2JhbCwgMH07CiAgICBVSW50MzIgc2l6ZSA9IDAsIHdyaXR0ZW4gPSAwOwogICAgQm9vbGVhbiBzZXR0YWJsZSA9IHRydWU7CiAgICBhc3NlcnQoSGFzUHJvcGVydHkoTlVMTCwga0RldmljZSwgMCwgJmEpKTsKICAgIGFzc2VydCghSXNQcm9wZXJ0eVNldHRhYmxlKE5VTEwsIGtEZXZpY2UsIDAsICZhLCAmc2V0dGFibGUpICYmICFzZXR0YWJsZSk7CiAgICBhc3NlcnQoIUdldFByb3BlcnR5RGF0YVNpemUoTlVMTCwga0RldmljZSwgMCwgJmEsIDAsIE5VTEwsICZzaXplKSAmJiBzaXplID09IHNpemVvZihDRlByb3BlcnR5TGlzdFJlZikpOwogICAgYXNzZXJ0QnlwYXNzZWQoJmEpOwogICAgQ0ZQcm9wZXJ0eUxpc3RSZWYgb3V0ID0gTlVMTDsKICAgIGFzc2VydChHZXRQcm9wZXJ0eURhdGEoTlVMTCwga0RldmljZSwgMCwgJmEsIDAsIE5VTEwsIHNpemVvZiBvdXQgLSAxLCAmd3JpdHRlbiwgJm91dCkgPT0ga0F1ZGlvSGFyZHdhcmVCYWRQcm9wZXJ0eVNpemVFcnJvcik7CgogICAgLy8gUHJldGVuZCB0aGUgc2VydmljZSBpcyBhbHJlYWR5IG1hcHBlZDogSW5pdGlhbGl6ZSBtdXN0IG5ldmVyIG9wZW4gYSBkZXZpY2UsCiAgICAvLyByZXN0b3JlIGFueSBsZWdhY3kgc3RvcmVkIG1vZGUgKDAuLjMpLCBvciBwcmVzZXJ2ZSBhIHN0YWxlIHNoYXJlZCBtb2RlLgogICAgc3RhdGljIHVpbnQ2NF90IGNvbnRyb2xQYWdlWzQwOTYgLyBzaXplb2YodWludDY0X3QpXTsKICAgIGdDb250cm9sID0gKFNoZW5nQXVkaW9Db250cm9sICopY29udHJvbFBhZ2U7CiAgICBnQ29udHJvbC0+dm9sdW1lX2dhaW5fcTI0ID0gMXUgPDwgMjM7CiAgICBmb3IgKHN0b3JlZE1vZGUgPSAwOyBzdG9yZWRNb2RlIDw9IDM7ICsrc3RvcmVkTW9kZSkgewogICAgICAgIGdDb250cm9sLT5lZmZlY3RzX21vZGUgPSAzOwogICAgICAgIGFzc2VydCghSW5pdGlhbGl6ZShOVUxMLCAmaG9zdCkpOwogICAgICAgIGFzc2VydChzdG9yYWdlUmVhZHMgPT0gMCAmJiBzdG9yYWdlV3JpdGVzID09IDAgJiYgbm90aWZpY2F0aW9ucyA9PSAwKTsKICAgICAgICBhc3NlcnQoZ0NvbnRyb2wtPmVmZmVjdHNfbW9kZSA9PSAwICYmIGdDb250cm9sLT52b2x1bWVfZ2Fpbl9xMjQgPT0gKDF1IDw8IDIzKSk7CiAgICAgICAgYXNzZXJ0QnlwYXNzZWQoJmEpOwogICAgfQogICAgZ0NvbnRyb2wtPmVmZmVjdHNfbW9kZSA9IDI7CiAgICBhc3NlcnRCeXBhc3NlZCgmYSk7IC8vIFRoZSBjb21wYXRpYmlsaXR5IGdldHRlciBjYW5ub3QgYWR2ZXJ0aXNlIGV4dGVybmFsIG5vbnplcm8gZGF0YS4KICAgIGFzc2VydCghY29ubmVjdFNlcnZpY2UoKSAmJiBnQ29udHJvbC0+ZWZmZWN0c19tb2RlID09IDApOwoKICAgIC8vIEFsdGhvdWdoIGFkdmVydGlzZWQgcmVhZC1vbmx5LCBkaXJlY3QgbGVnYWN5IHplcm8gd3JpdGVzIGFyZSBhY2NlcHRlZCBhcwogICAgLy8gbm8tb3BzLiBOb256ZXJvIG1vZGVzIGNhbm5vdCBhY3RpdmF0ZSBnZW5lcmljIGVmZmVjdHMgb3IgY2xhaW0gRG9sYnkgc3VjY2Vzcy4KICAgIGNvbnN0IGludCBtb2Rlc1tdID0gezAsIDEsIDIsIDMsIDQsIC0xLCBJTlRfTUFYfTsKICAgIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCBzaXplb2YgbW9kZXMgLyBzaXplb2YgbW9kZXNbMF07ICsraSkgewogICAgICAgIENGTnVtYmVyUmVmIHZhbHVlID0gQ0ZOdW1iZXJDcmVhdGUoTlVMTCwga0NGTnVtYmVySW50VHlwZSwgJm1vZGVzW2ldKTsKICAgICAgICBhc3NlcnQodmFsdWUpOwogICAgICAgIGNvbnN0IE9TU3RhdHVzIGV4cGVjdGVkID0gbW9kZXNbaV0gPT0gMCA/IDAgOiBrQXVkaW9IYXJkd2FyZUlsbGVnYWxPcGVyYXRpb25FcnJvcjsKICAgICAgICBhc3NlcnQoU2V0UHJvcGVydHlEYXRhKE5VTEwsIGtEZXZpY2UsIDAsICZhLCAwLCBOVUxMLCBzaXplb2YgdmFsdWUsICZ2YWx1ZSkgPT0gZXhwZWN0ZWQpOwogICAgICAgIENGUmVsZWFzZSh2YWx1ZSk7CiAgICAgICAgYXNzZXJ0KGdDb250cm9sLT5lZmZlY3RzX21vZGUgPT0gMCk7CiAgICAgICAgYXNzZXJ0QnlwYXNzZWQoJmEpOwogICAgfQogICAgY29uc3QgZG91YmxlIGZyYWN0aW9uc1tdID0gezAuNSwgLTAuNSwgTkFOLCBJTkZJTklUWX07CiAgICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwgc2l6ZW9mIGZyYWN0aW9ucyAvIHNpemVvZiBmcmFjdGlvbnNbMF07ICsraSkgewogICAgICAgIENGTnVtYmVyUmVmIHZhbHVlID0gQ0ZOdW1iZXJDcmVhdGUoTlVMTCwga0NGTnVtYmVyRG91YmxlVHlwZSwgJmZyYWN0aW9uc1tpXSk7CiAgICAgICAgYXNzZXJ0KHZhbHVlKTsKICAgICAgICBhc3NlcnQoc2V0UHJvcGVydHkoa0RldmljZSwgJmEsIHNpemVvZiB2YWx1ZSwgJnZhbHVlKSA9PSBrQXVkaW9IYXJkd2FyZUlsbGVnYWxPcGVyYXRpb25FcnJvcik7CiAgICAgICAgQ0ZSZWxlYXNlKHZhbHVlKTsKICAgIH0KICAgIGludDY0X3QgbGFyZ2UgPSBJTlQ2NF9DKDEpIDw8IDMyOwogICAgQ0ZOdW1iZXJSZWYgdmFsdWUgPSBDRk51bWJlckNyZWF0ZShOVUxMLCBrQ0ZOdW1iZXJTSW50NjRUeXBlLCAmbGFyZ2UpOwogICAgYXNzZXJ0KHZhbHVlKTsKICAgIGFzc2VydChzZXRQcm9wZXJ0eShrRGV2aWNlLCAmYSwgc2l6ZW9mIHZhbHVlLCAmdmFsdWUpID09IGtBdWRpb0hhcmR3YXJlSWxsZWdhbE9wZXJhdGlvbkVycm9yKTsKICAgIENGUmVsZWFzZSh2YWx1ZSk7CiAgICBvdXQgPSBDRlNUUigiaW52YWxpZCIpOwogICAgYXNzZXJ0KHNldFByb3BlcnR5KGtEZXZpY2UsICZhLCBzaXplb2Ygb3V0LCAmb3V0KSA9PSBrQXVkaW9IYXJkd2FyZUlsbGVnYWxPcGVyYXRpb25FcnJvcik7CiAgICBvdXQgPSBrQ0ZCb29sZWFuRmFsc2U7CiAgICBhc3NlcnQoc2V0UHJvcGVydHkoa0RldmljZSwgJmEsIHNpemVvZiBvdXQsICZvdXQpID09IGtBdWRpb0hhcmR3YXJlSWxsZWdhbE9wZXJhdGlvbkVycm9yKTsKICAgIG91dCA9IE5VTEw7CiAgICBhc3NlcnQoc2V0UHJvcGVydHkoa0RldmljZSwgJmEsIHNpemVvZiBvdXQsICZvdXQpID09IGtBdWRpb0hhcmR3YXJlSWxsZWdhbE9wZXJhdGlvbkVycm9yKTsKICAgIGFzc2VydChzZXRQcm9wZXJ0eShrRGV2aWNlLCAmYSwgMCwgTlVMTCkgPT0ga0F1ZGlvSGFyZHdhcmVCYWRQcm9wZXJ0eVNpemVFcnJvcik7CiAgICBhc3NlcnQoc2V0UHJvcGVydHkoa0RldmljZSwgJmEsIHNpemVvZiBvdXQsIE5VTEwpID09IGtBdWRpb0hhcmR3YXJlQmFkUHJvcGVydHlTaXplRXJyb3IpOwogICAgYXNzZXJ0KHN0b3JhZ2VSZWFkcyA9PSAwICYmIHN0b3JhZ2VXcml0ZXMgPT0gMCAmJiBub3RpZmljYXRpb25zID09IDApOwogICAgYXNzZXJ0KGdDb250cm9sLT5lZmZlY3RzX21vZGUgPT0gMCAmJiBnQ29udHJvbC0+dm9sdW1lX2dhaW5fcTI0ID09ICgxdSA8PCAyMykpOwogICAgYXNzZXJ0QnlwYXNzZWQoJmEpOwoKICAgIGEubVNlbGVjdG9yID0ga0F1ZGlvT2JqZWN0UHJvcGVydHlDdXN0b21Qcm9wZXJ0eUluZm9MaXN0OwogICAgQXVkaW9TZXJ2ZXJQbHVnSW5DdXN0b21Qcm9wZXJ0eUluZm8gY3VzdG9tID0gezB9OwogICAgYXNzZXJ0KCFwcm9wZXJ0eURhdGEoa0RldmljZSwgJmEsIDAsIE5VTEwsIHNpemVvZiBjdXN0b20sICZ3cml0dGVuLCAmY3VzdG9tKSk7CiAgICBhc3NlcnQod3JpdHRlbiA9PSBzaXplb2YgY3VzdG9tICYmIGN1c3RvbS5tU2VsZWN0b3IgPT0gU0hFTkdfQVVESU9fRUZGRUNUU19QUk9QRVJUWSAmJgogICAgICAgICAgIGN1c3RvbS5tUHJvcGVydHlEYXRhVHlwZSA9PSBrQXVkaW9TZXJ2ZXJQbHVnSW5DdXN0b21Qcm9wZXJ0eURhdGFUeXBlQ0ZQcm9wZXJ0eUxpc3QgJiYKICAgICAgICAgICBjdXN0b20ubVF1YWxpZmllckRhdGFUeXBlID09IGtBdWRpb1NlcnZlclBsdWdJbkN1c3RvbVByb3BlcnR5RGF0YVR5cGVOb25lKTsKCiAgICAvLyBOb3JtYWwgc3lzdGVtIHZvbHVtZSByZW1haW5zIHdyaXRhYmxlLCB3aXRoIGl0cyBxdWlldCBjdXJ2ZSBhbmQgZXhhY3QgbXV0ZS4KICAgIGEubVNlbGVjdG9yID0ga0F1ZGlvTGV2ZWxDb250cm9sUHJvcGVydHlEZWNpYmVsUmFuZ2U7CiAgICBBdWRpb1ZhbHVlUmFuZ2UgcmFuZ2UgPSB7MH07CiAgICBhc3NlcnQoIXByb3BlcnR5RGF0YShrVm9sdW1lLCAmYSwgMCwgTlVMTCwgc2l6ZW9mIHJhbmdlLCAmd3JpdHRlbiwgJnJhbmdlKSk7CiAgICBhc3NlcnQocmFuZ2UubU1pbmltdW0gPT0gLTcyICYmIHJhbmdlLm1NYXhpbXVtID09IDApOwogICAgYS5tU2VsZWN0b3IgPSBrQXVkaW9MZXZlbENvbnRyb2xQcm9wZXJ0eVNjYWxhclZhbHVlOwogICAgYXNzZXJ0KCFJc1Byb3BlcnR5U2V0dGFibGUoTlVMTCwga1ZvbHVtZSwgMCwgJmEsICZzZXR0YWJsZSkgJiYgc2V0dGFibGUpOwogICAgZmxvYXQgdm9sdW1lID0gTkFOOwogICAgYXNzZXJ0KHNldFByb3BlcnR5KGtWb2x1bWUsICZhLCBzaXplb2Ygdm9sdW1lLCAmdm9sdW1lKSA9PSBrQXVkaW9IYXJkd2FyZUlsbGVnYWxPcGVyYXRpb25FcnJvcik7CiAgICB2b2x1bWUgPSAwOwogICAgYXNzZXJ0KCFzZXRQcm9wZXJ0eShrVm9sdW1lLCAmYSwgc2l6ZW9mIHZvbHVtZSwgJnZvbHVtZSkgJiYgZ2FpbigpID09IDApOwogICAgdm9sdW1lID0gLjA2MjVmOwogICAgYXNzZXJ0KCFzZXRQcm9wZXJ0eShrVm9sdW1lLCAmYSwgc2l6ZW9mIHZvbHVtZSwgJnZvbHVtZSkpOwogICAgYXNzZXJ0KGZhYnNmKHRvRGIoYXRvbWljX2xvYWQoJmdWb2x1bWUpKSArIDQwLjBmKSA8IC4wMDFmKTsKICAgIGFzc2VydChmYWJzZihnYWluKCkgLSBwb3dmKDEwLjBmLCAtNDAuMGYgLyAyMC4wZikpIDwgMWUtN2YpOwogICAgdm9sdW1lID0gMTsKICAgIGFzc2VydCghc2V0UHJvcGVydHkoa1ZvbHVtZSwgJmEsIHNpemVvZiB2b2x1bWUsICZ2b2x1bWUpICYmIGdhaW4oKSA9PSAxKTsKICAgIGEubVNlbGVjdG9yID0ga0F1ZGlvTGV2ZWxDb250cm9sUHJvcGVydHlEZWNpYmVsVmFsdWU7CiAgICBhc3NlcnQoIUlzUHJvcGVydHlTZXR0YWJsZShOVUxMLCBrVm9sdW1lLCAwLCAmYSwgJnNldHRhYmxlKSAmJiBzZXR0YWJsZSk7CiAgICB2b2x1bWUgPSAtNzI7CiAgICBhc3NlcnQoIXNldFByb3BlcnR5KGtWb2x1bWUsICZhLCBzaXplb2Ygdm9sdW1lLCAmdm9sdW1lKSAmJiBnYWluKCkgPT0gMCk7CiAgICBhc3NlcnQobm90aWZpY2F0aW9ucyA9PSA0ICYmIHN0b3JhZ2VSZWFkcyA9PSAwICYmIHN0b3JhZ2VXcml0ZXMgPT0gMCk7CiAgICAvLyBFdmVyeSBvcmRpbmFyeSBrZXkgc3RlcCBhbmQgcXVhcnRlciBzdGVwIHVzZXMgdGhlIHNhbWUgSEFMIGdldHRlcnMsCiAgICAvLyBzZXR0ZXJzIGFuZCBjb252ZXJzaW9uczsgbm9uZSBvcGVucyBhbiBhdWRpbyBkZXZpY2Ugb3IgcGxheXMgYSBzYW1wbGUuCiAgICBmbG9hdCBwcmV2aW91c0RiID0gLTcyOwogICAgY29uc3QgZmxvYXQgY29hcnNlRGJbXSA9IHstNzIsLTQwLC0zNSwtMzAuNWYsLTI2LjVmLC0yMi41ZiwtMTksLTE2LC0xMywtMTAuNWYsLTguNWYsLTYuNWYsLTUsLTMuNWYsLTIsLTEsMH07CiAgICBmb3IgKHVuc2lnbmVkIHN0ZXAgPSAwOyBzdGVwIDw9IDY0OyArK3N0ZXApIHsKICAgICAgICBjb25zdCBmbG9hdCBzY2FsYXIgPSBzdGVwIC8gNjQuMGY7CiAgICAgICAgY29uc3QgdW5zaWduZWQgbG93ZXIgPSBzdGVwIC8gNDsKICAgICAgICBjb25zdCBmbG9hdCBleHBlY3RlZERiID0gc3RlcCA9PSA2NCA/IDAgOiBjb2Fyc2VEYltsb3dlcl0gKyAoY29hcnNlRGJbbG93ZXIrMV0tY29hcnNlRGJbbG93ZXJdKSooc3RlcCU0KS80OwogICAgICAgIGEubVNlbGVjdG9yID0ga0F1ZGlvTGV2ZWxDb250cm9sUHJvcGVydHlTY2FsYXJWYWx1ZTsKICAgICAgICBhc3NlcnQoIXNldFByb3BlcnR5KGtWb2x1bWUsICZhLCBzaXplb2Ygc2NhbGFyLCAmc2NhbGFyKSk7CiAgICAgICAgYS5tU2VsZWN0b3IgPSBrQXVkaW9MZXZlbENvbnRyb2xQcm9wZXJ0eURlY2liZWxWYWx1ZTsKICAgICAgICBmbG9hdCBkYiA9IDA7CiAgICAgICAgYXNzZXJ0KCFwcm9wZXJ0eURhdGEoa1ZvbHVtZSwgJmEsIDAsIE5VTEwsIHNpemVvZiBkYiwgJndyaXR0ZW4sICZkYikpOwogICAgICAgIGFzc2VydChmYWJzZihkYiAtIGV4cGVjdGVkRGIpIDwgLjAwMDFmICYmIGRiID49IHByZXZpb3VzRGIpOwogICAgICAgIGlmIChzdGVwID4gNCkgYXNzZXJ0KGRiIC0gcHJldmlvdXNEYiA8PSAxLjI1MDFmKTsKICAgICAgICBpZiAoc3RlcCA+IDQ4KSBhc3NlcnQoZGIgLSBwcmV2aW91c0RiIDw9IDAuMzc1MWYpOwogICAgICAgIGFzc2VydChnYWluKCkgPj0gMC4wZiAmJiBnYWluKCkgPD0gMS4wZik7CiAgICAgICAgYXNzZXJ0KHN0ZXAgPyBmYWJzZihnYWluKCkgLSBwb3dmKDEwLCBkYiAvIDIwKSkgPCAxZS02ZiA6IGdhaW4oKSA9PSAwKTsKICAgICAgICBhLm1TZWxlY3RvciA9IGtBdWRpb0xldmVsQ29udHJvbFByb3BlcnR5Q29udmVydERlY2liZWxzVG9TY2FsYXI7CiAgICAgICAgYXNzZXJ0KCFwcm9wZXJ0eURhdGEoa1ZvbHVtZSwgJmEsIDAsIE5VTEwsIHNpemVvZiBkYiwgJndyaXR0ZW4sICZkYikpOwogICAgICAgIGFzc2VydChmYWJzZihkYiAtIHNjYWxhcikgPCAuMDAwMDAxZik7CiAgICAgICAgYS5tU2VsZWN0b3IgPSBrQXVkaW9MZXZlbENvbnRyb2xQcm9wZXJ0eUNvbnZlcnRTY2FsYXJUb0RlY2liZWxzOwogICAgICAgIGFzc2VydCghcHJvcGVydHlEYXRhKGtWb2x1bWUsICZhLCAwLCBOVUxMLCBzaXplb2YgZGIsICZ3cml0dGVuLCAmZGIpKTsKICAgICAgICBhc3NlcnQoZmFic2YoZGIgLSBleHBlY3RlZERiKSA8IC4wMDAxZik7CiAgICAgICAgcHJldmlvdXNEYiA9IGV4cGVjdGVkRGI7CiAgICB9CiAgICAvLyBTcG90LWNoZWNrIGtleSBwZXJjZXB0dWFsIGNoZWNrcG9pbnRzICgyNSUsIDUwJSwgNzAlLCAxMDAlKSBhbmQgb3Zlci1yYW5nZSBjbGFtcCAobm8gY2xpcHBpbmcgPiAxLjApLgogICAgewogICAgICAgIGNvbnN0IHN0cnVjdCB7IGZsb2F0IHNjYWxhcjsgZmxvYXQgZGI7IH0gcHRzW10gPSB7CiAgICAgICAgICAgIHswLjI1ZiwgLTI2LjVmfSwgezAuNTBmLCAtMTMuMGZ9LCB7MC43MGYsIC02LjJmfSwgezEuMDBmLCAwLjBmfQogICAgICAgIH07CiAgICAgICAgZm9yICh1bnNpZ25lZCBpID0gMDsgaSA8IHNpemVvZiBwdHMgLyBzaXplb2YgcHRzWzBdOyArK2kpIHsKICAgICAgICAgICAgZmxvYXQgdiA9IHB0c1tpXS5zY2FsYXI7CiAgICAgICAgICAgIGEubVNlbGVjdG9yID0ga0F1ZGlvTGV2ZWxDb250cm9sUHJvcGVydHlTY2FsYXJWYWx1ZTsKICAgICAgICAgICAgYXNzZXJ0KCFzZXRQcm9wZXJ0eShrVm9sdW1lLCAmYSwgc2l6ZW9mIHYsICZ2KSk7CiAgICAgICAgICAgIGZsb2F0IGRiID0gMDsKICAgICAgICAgICAgYS5tU2VsZWN0b3IgPSBrQXVkaW9MZXZlbENvbnRyb2xQcm9wZXJ0eURlY2liZWxWYWx1ZTsKICAgICAgICAgICAgYXNzZXJ0KCFwcm9wZXJ0eURhdGEoa1ZvbHVtZSwgJmEsIDAsIE5VTEwsIHNpemVvZiBkYiwgJndyaXR0ZW4sICZkYikpOwogICAgICAgICAgICBhc3NlcnQoZmFic2YoZGIgLSBwdHNbaV0uZGIpIDwgLjAwMDJmKTsKICAgICAgICAgICAgYXNzZXJ0KGZhYnNmKGdhaW4oKSAtIHBvd2YoMTAuMGYsIHB0c1tpXS5kYiAvIDIwLjBmKSkgPCAxZS01ZiAmJiBnYWluKCkgPD0gMS4wZik7CiAgICAgICAgICAgIGZsb2F0IHJ0ID0gZGI7CiAgICAgICAgICAgIGEubVNlbGVjdG9yID0ga0F1ZGlvTGV2ZWxDb250cm9sUHJvcGVydHlDb252ZXJ0RGVjaWJlbHNUb1NjYWxhcjsKICAgICAgICAgICAgYXNzZXJ0KCFwcm9wZXJ0eURhdGEoa1ZvbHVtZSwgJmEsIDAsIE5VTEwsIHNpemVvZiBydCwgJndyaXR0ZW4sICZydCkpOwogICAgICAgICAgICBhc3NlcnQoZmFic2YocnQgLSBwdHNbaV0uc2NhbGFyKSA8IC4wMDAwMWYpOwogICAgICAgIH0KICAgICAgICBmbG9hdCBvdmVyID0gMS41ZjsKICAgICAgICBhLm1TZWxlY3RvciA9IGtBdWRpb0xldmVsQ29udHJvbFByb3BlcnR5U2NhbGFyVmFsdWU7CiAgICAgICAgYXNzZXJ0KCFzZXRQcm9wZXJ0eShrVm9sdW1lLCAmYSwgc2l6ZW9mIG92ZXIsICZvdmVyKSk7CiAgICAgICAgYXNzZXJ0KGF0b21pY19sb2FkKCZnVm9sdW1lKSA9PSAxLjBmICYmIGdhaW4oKSA9PSAxLjBmKTsKICAgIH0KCiAgICAvLyBOYXRpdmUgb3V0cHV0IG11dGUgY29udHJvbCAoa011dGUpOiBjbGFzcywgc2NvcGUsIGVsZW1lbnQsIHNldHRhYmxlIGJvb2xlYW4sIHNoYXJlZCBnQ29udHJvbCBtdXRlIGJpdCwgemVybyBnYWluIHdoaWxlIHByZXNlcnZpbmcgZ1ZvbHVtZS4KICAgIHsKICAgICAgICBBdWRpb09iamVjdElEIG9ianNbOF0gPSB7MH07CiAgICAgICAgQXVkaW9PYmplY3RQcm9wZXJ0eUFkZHJlc3MgY2EgPSB7a0F1ZGlvT2JqZWN0UHJvcGVydHlDb250cm9sTGlzdCwga0F1ZGlvT2JqZWN0UHJvcGVydHlTY29wZU91dHB1dCwga0F1ZGlvT2JqZWN0UHJvcGVydHlFbGVtZW50TWFpbn07CiAgICAgICAgYXNzZXJ0KCFwcm9wZXJ0eURhdGEoa0RldmljZSwgJmNhLCAwLCBOVUxMLCBzaXplb2Ygb2JqcywgJndyaXR0ZW4sIG9ianMpKTsKICAgICAgICBhc3NlcnQod3JpdHRlbiA9PSAyICogc2l6ZW9mKEF1ZGlvT2JqZWN0SUQpICYmIG9ianNbMF0gPT0ga1ZvbHVtZSAmJiBvYmpzWzFdID09IGtNdXRlKTsKICAgICAgICBjYS5tU2NvcGUgPSBrQXVkaW9PYmplY3RQcm9wZXJ0eVNjb3BlR2xvYmFsOwogICAgICAgIGFzc2VydCghcHJvcGVydHlEYXRhKGtEZXZpY2UsICZjYSwgMCwgTlVMTCwgc2l6ZW9mIG9ianMsICZ3cml0dGVuLCBvYmpzKSk7CiAgICAgICAgYXNzZXJ0KHdyaXR0ZW4gPT0gMyAqIHNpemVvZihBdWRpb09iamVjdElEKSAmJiBvYmpzWzBdID09IGtWb2x1bWUgJiYgb2Jqc1sxXSA9PSBrTXV0ZSAmJiBvYmpzWzJdID09IGtJblZvbHVtZSk7CiAgICAgICAgY2EubVNlbGVjdG9yID0ga0F1ZGlvT2JqZWN0UHJvcGVydHlPd25lZE9iamVjdHM7CiAgICAgICAgYXNzZXJ0KCFwcm9wZXJ0eURhdGEoa0RldmljZSwgJmNhLCAwLCBOVUxMLCBzaXplb2Ygb2JqcywgJndyaXR0ZW4sIG9ianMpKTsKICAgICAgICBhc3NlcnQod3JpdHRlbiA9PSA1ICogc2l6ZW9mKEF1ZGlvT2JqZWN0SUQpKTsKCiAgICAgICAgQXVkaW9PYmplY3RQcm9wZXJ0eUFkZHJlc3MgbWEgPSB7a0F1ZGlvT2JqZWN0UHJvcGVydHlDbGFzcywga0F1ZGlvT2JqZWN0UHJvcGVydHlTY29wZUdsb2JhbCwga0F1ZGlvT2JqZWN0UHJvcGVydHlFbGVtZW50TWFpbn07CiAgICAgICAgQXVkaW9DbGFzc0lEIGNpZCA9IDA7CiAgICAgICAgYXNzZXJ0KCFwcm9wZXJ0eURhdGEoa011dGUsICZtYSwgMCwgTlVMTCwgc2l6ZW9mIGNpZCwgJndyaXR0ZW4sICZjaWQpICYmIGNpZCA9PSBrQXVkaW9NdXRlQ29udHJvbENsYXNzSUQpOwogICAgICAgIG1hLm1TZWxlY3RvciA9IGtBdWRpb09iamVjdFByb3BlcnR5QmFzZUNsYXNzOwogICAgICAgIGFzc2VydCghcHJvcGVydHlEYXRhKGtNdXRlLCAmbWEsIDAsIE5VTEwsIHNpemVvZiBjaWQsICZ3cml0dGVuLCAmY2lkKSAmJiBjaWQgPT0ga0F1ZGlvQm9vbGVhbkNvbnRyb2xDbGFzc0lEKTsKICAgICAgICBtYS5tU2VsZWN0b3IgPSBrQXVkaW9Db250cm9sUHJvcGVydHlTY29wZTsKICAgICAgICBBdWRpb09iamVjdFByb3BlcnR5U2NvcGUgc2MgPSAwOwogICAgICAgIGFzc2VydCghcHJvcGVydHlEYXRhKGtNdXRlLCAmbWEsIDAsIE5VTEwsIHNpemVvZiBzYywgJndyaXR0ZW4sICZzYykgJiYgc2MgPT0ga0F1ZGlvT2JqZWN0UHJvcGVydHlTY29wZU91dHB1dCk7CiAgICAgICAgbWEubVNlbGVjdG9yID0ga0F1ZGlvQ29udHJvbFByb3BlcnR5RWxlbWVudDsKICAgICAgICBBdWRpb09iamVjdFByb3BlcnR5RWxlbWVudCBlbCA9IDk5OwogICAgICAgIGFzc2VydCghcHJvcGVydHlEYXRhKGtNdXRlLCAmbWEsIDAsIE5VTEwsIHNpemVvZiBlbCwgJndyaXR0ZW4sICZlbCkgJiYgZWwgPT0ga0F1ZGlvT2JqZWN0UHJvcGVydHlFbGVtZW50TWFpbik7CiAgICAgICAgbWEubVNlbGVjdG9yID0ga0F1ZGlvT2JqZWN0UHJvcGVydHlDdXN0b21Qcm9wZXJ0eUluZm9MaXN0OwogICAgICAgIGFzc2VydCghcHJvcGVydHlEYXRhKGtNdXRlLCAmbWEsIDAsIE5VTEwsIHNpemVvZiBvYmpzLCAmd3JpdHRlbiwgb2JqcykgJiYgd3JpdHRlbiA9PSAwKTsKCiAgICAgICAgbWEubVNlbGVjdG9yID0ga0F1ZGlvQm9vbGVhbkNvbnRyb2xQcm9wZXJ0eVZhbHVlOwogICAgICAgIHNldHRhYmxlID0gZmFsc2U7CiAgICAgICAgYXNzZXJ0KEhhc1Byb3BlcnR5KE5VTEwsIGtNdXRlLCAwLCAmbWEpKTsKICAgICAgICBhc3NlcnQoIUlzUHJvcGVydHlTZXR0YWJsZShOVUxMLCBrTXV0ZSwgMCwgJm1hLCAmc2V0dGFibGUpICYmIHNldHRhYmxlKTsKICAgICAgICBVSW50MzIgbXYgPSA5OTsKICAgICAgICBhc3NlcnQoIXByb3BlcnR5RGF0YShrTXV0ZSwgJm1hLCAwLCBOVUxMLCBzaXplb2YgbXYsICZ3cml0dGVuLCAmbXYpICYmIHdyaXR0ZW4gPT0gc2l6ZW9mIG12ICYmIG12ID09IDApOwogICAgICAgIGFzc2VydCghKGdDb250cm9sLT5zdGF0ZSAmIGtTaGVuZ0F1ZGlvT3V0cHV0TXV0ZWQpKTsKICAgICAgICBhc3NlcnQoZ2FpbigpID09IDEuMGYpOwoKICAgICAgICBjb25zdCB1bnNpZ25lZCBub3RpZkJlZm9yZSA9IG5vdGlmaWNhdGlvbnM7CiAgICAgICAgbXYgPSAxOwogICAgICAgIGFzc2VydCghU2V0UHJvcGVydHlEYXRhKE5VTEwsIGtNdXRlLCAwLCAmbWEsIDAsIE5VTEwsIHNpemVvZiBtdiwgJm12KSk7CiAgICAgICAgYXNzZXJ0KG5vdGlmaWNhdGlvbnMgPT0gbm90aWZCZWZvcmUgKyAxKTsKICAgICAgICBhc3NlcnQoKGdDb250cm9sLT5zdGF0ZSAmIGtTaGVuZ0F1ZGlvT3V0cHV0TXV0ZWQpICE9IDB1KTsKICAgICAgICBhc3NlcnQoZ2FpbigpID09IDAuMGYgJiYgYXRvbWljX2xvYWQoJmdWb2x1bWUpID09IDEuMGYpOwogICAgICAgIGFzc2VydCghcHJvcGVydHlEYXRhKGtNdXRlLCAmbWEsIDAsIE5VTEwsIHNpemVvZiBtdiwgJndyaXR0ZW4sICZtdikgJiYgbXYgPT0gMSk7CgogICAgICAgIC8vIElkZW1wb3RlbnQgbXV0ZSB3cml0ZSBlbWl0cyBubyBkdXBsaWNhdGUgbm90aWZpY2F0aW9uLgogICAgICAgIG12ID0gMjsKICAgICAgICBhc3NlcnQoIVNldFByb3BlcnR5RGF0YShOVUxMLCBrTXV0ZSwgMCwgJm1hLCAwLCBOVUxMLCBzaXplb2YgbXYsICZtdikpOwogICAgICAgIGFzc2VydChub3RpZmljYXRpb25zID09IG5vdGlmQmVmb3JlICsgMSAmJiAoZ0NvbnRyb2wtPnN0YXRlICYga1NoZW5nQXVkaW9PdXRwdXRNdXRlZCkpOwoKICAgICAgICAvLyBVbm11dGUgcmVzdG9yZXMgZ2FpbiBjbGVhbmx5IHdpdGhvdXQgYWx0ZXJpbmcgdm9sdW1lIHNsaWRlci4KICAgICAgICBtdiA9IDA7CiAgICAgICAgYXNzZXJ0KCFTZXRQcm9wZXJ0eURhdGEoTlVMTCwga011dGUsIDAsICZtYSwgMCwgTlVMTCwgc2l6ZW9mIG12LCAmbXYpKTsKICAgICAgICBhc3NlcnQobm90aWZpY2F0aW9ucyA9PSBub3RpZkJlZm9yZSArIDIpOwogICAgICAgIGFzc2VydCghKGdDb250cm9sLT5zdGF0ZSAmIGtTaGVuZ0F1ZGlvT3V0cHV0TXV0ZWQpKTsKICAgICAgICBhc3NlcnQoZ2FpbigpID09IDEuMGYpOwogICAgICAgIGFzc2VydChTZXRQcm9wZXJ0eURhdGEoTlVMTCwga011dGUsIDAsICZtYSwgMCwgTlVMTCwgc2l6ZW9mKFVJbnQzMikgLSAxLCAmbXYpID09IGtBdWRpb0hhcmR3YXJlQmFkUHJvcGVydHlTaXplRXJyb3IpOwogICAgfQogICAgcHV0cygiUEFTUyBhY3R1YWwgSEFMIHJldGlyZWQgeHNlcSByZWFkLW9ubHkgQ0ZOdW1iZXIgMCwgemVyby13cml0ZSBjb21wYXRpYmlsaXR5LCBub256ZXJvL21hbGZvcm1lZCByZWplY3Rpb24sIHN0b3JlZCBtb2RlcyAwLi4zIGlnbm9yZWQgd2l0aG91dCBzdG9yYWdlL25vdGlmaWNhdGlvbnMsIC03MiBkQiBzeXN0ZW0gdm9sdW1lLCBuYXRpdmUgbXV0ZSBjb250cm9sIGFuZCBleGFjdCBtdXRlOyBubyBkZXZpY2Ugb3BlbmVkIik7Cn0K
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+/* Exercise actual HAL property implementations without opening any audio device. */
+#include <assert.h>
+#include <limits.h>
+#include <stdio.h>
+#include "../../hal/ShengAudioPlugIn.c"
+
+static unsigned storageReads, storageWrites, notifications;
+static int storedMode;
+static OSStatus changed(AudioServerPlugInHostRef h, AudioObjectID o, UInt32 n, const AudioObjectPropertyAddress *a) {
+    (void)h; (void)o; (void)n; (void)a;
+    notifications++;
+    return 0;
+}
+static OSStatus copyStored(AudioServerPlugInHostRef h, CFStringRef key, CFPropertyListRef *out) {
+    (void)h;
+    assert(CFEqual(key, CFSTR("ShengEffectsMode")));
+    storageReads++;
+    *out = CFNumberCreate(NULL, kCFNumberIntType, &storedMode);
+    return 0;
+}
+static OSStatus writeStored(AudioServerPlugInHostRef h, CFStringRef key, CFPropertyListRef value) {
+    (void)h; (void)key; (void)value;
+    storageWrites++;
+    return 0;
+}
+static void assertBypassed(const AudioObjectPropertyAddress *a) {
+    CFPropertyListRef out = NULL;
+    UInt32 written = 0;
+    assert(!GetPropertyData(NULL, kDevice, 0, a, 0, NULL, sizeof out, &written, &out));
+    assert(written == sizeof out && out && CFGetTypeID(out) == CFNumberGetTypeID());
+    int read = -1;
+    assert(CFNumberGetValue((CFNumberRef)out, kCFNumberIntType, &read) && read == 0);
+    CFRelease(out);
+}
+
+int main(void) {
+    AudioServerPlugInHostInterface host = {0};
+    host.PropertiesChanged = changed;
+    host.CopyFromStorage = copyStored;
+    host.WriteToStorage = writeStored;
+    AudioObjectPropertyAddress a = {SHENG_AUDIO_EFFECTS_PROPERTY, kAudioObjectPropertyScopeGlobal, 0};
+    UInt32 size = 0, written = 0;
+    Boolean settable = true;
+    assert(HasProperty(NULL, kDevice, 0, &a));
+    assert(!IsPropertySettable(NULL, kDevice, 0, &a, &settable) && !settable);
+    assert(!GetPropertyDataSize(NULL, kDevice, 0, &a, 0, NULL, &size) && size == sizeof(CFPropertyListRef));
+    assertBypassed(&a);
+    CFPropertyListRef out = NULL;
+    assert(GetPropertyData(NULL, kDevice, 0, &a, 0, NULL, sizeof out - 1, &written, &out) == kAudioHardwareBadPropertySizeError);
+
+    // Pretend the service is already mapped: Initialize must never open a device,
+    // restore any legacy stored mode (0..3), or preserve a stale shared mode.
+    static uint64_t controlPage[4096 / sizeof(uint64_t)];
+    gControl = (ShengAudioControl *)controlPage;
+    gControl->volume_gain_q24 = 1u << 23;
+    for (storedMode = 0; storedMode <= 3; ++storedMode) {
+        gControl->effects_mode = 3;
+        assert(!Initialize(NULL, &host));
+        assert(storageReads == 0 && storageWrites == 0 && notifications == 0);
+        assert(gControl->effects_mode == 0 && gControl->volume_gain_q24 == (1u << 23));
+        assertBypassed(&a);
+    }
+    gControl->effects_mode = 2;
+    assertBypassed(&a); // The compatibility getter cannot advertise external nonzero data.
+    assert(!connectService() && gControl->effects_mode == 0);
+
+    // Although advertised read-only, direct legacy zero writes are accepted as
+    // no-ops. Nonzero modes cannot activate generic effects or claim Dolby success.
+    const int modes[] = {0, 1, 2, 3, 4, -1, INT_MAX};
+    for (unsigned i = 0; i < sizeof modes / sizeof modes[0]; ++i) {
+        CFNumberRef value = CFNumberCreate(NULL, kCFNumberIntType, &modes[i]);
+        assert(value);
+        const OSStatus expected = modes[i] == 0 ? 0 : kAudioHardwareIllegalOperationError;
+        assert(SetPropertyData(NULL, kDevice, 0, &a, 0, NULL, sizeof value, &value) == expected);
+        CFRelease(value);
+        assert(gControl->effects_mode == 0);
+        assertBypassed(&a);
+    }
+    const double fractions[] = {0.5, -0.5, NAN, INFINITY};
+    for (unsigned i = 0; i < sizeof fractions / sizeof fractions[0]; ++i) {
+        CFNumberRef value = CFNumberCreate(NULL, kCFNumberDoubleType, &fractions[i]);
+        assert(value);
+        assert(setProperty(kDevice, &a, sizeof value, &value) == kAudioHardwareIllegalOperationError);
+        CFRelease(value);
+    }
+    int64_t large = INT64_C(1) << 32;
+    CFNumberRef value = CFNumberCreate(NULL, kCFNumberSInt64Type, &large);
+    assert(value);
+    assert(setProperty(kDevice, &a, sizeof value, &value) == kAudioHardwareIllegalOperationError);
+    CFRelease(value);
+    out = CFSTR("invalid");
+    assert(setProperty(kDevice, &a, sizeof out, &out) == kAudioHardwareIllegalOperationError);
+    out = kCFBooleanFalse;
+    assert(setProperty(kDevice, &a, sizeof out, &out) == kAudioHardwareIllegalOperationError);
+    out = NULL;
+    assert(setProperty(kDevice, &a, sizeof out, &out) == kAudioHardwareIllegalOperationError);
+    assert(setProperty(kDevice, &a, 0, NULL) == kAudioHardwareBadPropertySizeError);
+    assert(setProperty(kDevice, &a, sizeof out, NULL) == kAudioHardwareBadPropertySizeError);
+    assert(storageReads == 0 && storageWrites == 0 && notifications == 0);
+    assert(gControl->effects_mode == 0 && gControl->volume_gain_q24 == (1u << 23));
+    assertBypassed(&a);
+
+    a.mSelector = kAudioObjectPropertyCustomPropertyInfoList;
+    AudioServerPlugInCustomPropertyInfo custom = {0};
+    assert(!propertyData(kDevice, &a, 0, NULL, sizeof custom, &written, &custom));
+    assert(written == sizeof custom && custom.mSelector == SHENG_AUDIO_EFFECTS_PROPERTY &&
+           custom.mPropertyDataType == kAudioServerPlugInCustomPropertyDataTypeCFPropertyList &&
+           custom.mQualifierDataType == kAudioServerPlugInCustomPropertyDataTypeNone);
+
+    // Normal system volume remains writable, with its quiet curve and exact mute.
+    a.mSelector = kAudioLevelControlPropertyDecibelRange;
+    AudioValueRange range = {0};
+    assert(!propertyData(kVolume, &a, 0, NULL, sizeof range, &written, &range));
+    assert(range.mMinimum == -72 && range.mMaximum == 0);
+    a.mSelector = kAudioLevelControlPropertyScalarValue;
+    assert(!IsPropertySettable(NULL, kVolume, 0, &a, &settable) && settable);
+    float volume = NAN;
+    assert(setProperty(kVolume, &a, sizeof volume, &volume) == kAudioHardwareIllegalOperationError);
+    volume = 0;
+    assert(!setProperty(kVolume, &a, sizeof volume, &volume) && gain() == 0);
+    volume = .0625f;
+    assert(!setProperty(kVolume, &a, sizeof volume, &volume));
+    assert(fabsf(toDb(atomic_load(&gVolume)) + 40.0f) < .001f);
+    assert(fabsf(gain() - powf(10.0f, -40.0f / 20.0f)) < 1e-7f);
+    volume = 1;
+    assert(!setProperty(kVolume, &a, sizeof volume, &volume) && gain() == 1);
+    a.mSelector = kAudioLevelControlPropertyDecibelValue;
+    assert(!IsPropertySettable(NULL, kVolume, 0, &a, &settable) && settable);
+    volume = -72;
+    assert(!setProperty(kVolume, &a, sizeof volume, &volume) && gain() == 0);
+    assert(notifications == 4 && storageReads == 0 && storageWrites == 0);
+    // Every ordinary key step and quarter step uses the same HAL getters,
+    // setters and conversions; none opens an audio device or plays a sample.
+    float previousDb = -72;
+    const float coarseDb[] = {-72,-40,-35,-30.5f,-26.5f,-22.5f,-19,-16,-13,-10.5f,-8.5f,-6.5f,-5,-3.5f,-2,-1,0};
+    for (unsigned step = 0; step <= 64; ++step) {
+        const float scalar = step / 64.0f;
+        const unsigned lower = step / 4;
+        const float expectedDb = step == 64 ? 0 : coarseDb[lower] + (coarseDb[lower+1]-coarseDb[lower])*(step%4)/4;
+        a.mSelector = kAudioLevelControlPropertyScalarValue;
+        assert(!setProperty(kVolume, &a, sizeof scalar, &scalar));
+        a.mSelector = kAudioLevelControlPropertyDecibelValue;
+        float db = 0;
+        assert(!propertyData(kVolume, &a, 0, NULL, sizeof db, &written, &db));
+        assert(fabsf(db - expectedDb) < .0001f && db >= previousDb);
+        if (step > 4) assert(db - previousDb <= 1.2501f);
+        if (step > 48) assert(db - previousDb <= 0.3751f);
+        assert(gain() >= 0.0f && gain() <= 1.0f);
+        assert(step ? fabsf(gain() - powf(10, db / 20)) < 1e-6f : gain() == 0);
+        a.mSelector = kAudioLevelControlPropertyConvertDecibelsToScalar;
+        assert(!propertyData(kVolume, &a, 0, NULL, sizeof db, &written, &db));
+        assert(fabsf(db - scalar) < .000001f);
+        a.mSelector = kAudioLevelControlPropertyConvertScalarToDecibels;
+        assert(!propertyData(kVolume, &a, 0, NULL, sizeof db, &written, &db));
+        assert(fabsf(db - expectedDb) < .0001f);
+        previousDb = expectedDb;
+    }
+    // Spot-check key perceptual checkpoints (25%, 50%, 70%, 100%) and over-range clamp (no clipping > 1.0).
+    {
+        const struct { float scalar; float db; } pts[] = {
+            {0.25f, -26.5f}, {0.50f, -13.0f}, {0.70f, -6.2f}, {1.00f, 0.0f}
+        };
+        for (unsigned i = 0; i < sizeof pts / sizeof pts[0]; ++i) {
+            float v = pts[i].scalar;
+            a.mSelector = kAudioLevelControlPropertyScalarValue;
+            assert(!setProperty(kVolume, &a, sizeof v, &v));
+            float db = 0;
+            a.mSelector = kAudioLevelControlPropertyDecibelValue;
+            assert(!propertyData(kVolume, &a, 0, NULL, sizeof db, &written, &db));
+            assert(fabsf(db - pts[i].db) < .0002f);
+            assert(fabsf(gain() - powf(10.0f, pts[i].db / 20.0f)) < 1e-5f && gain() <= 1.0f);
+            float rt = db;
+            a.mSelector = kAudioLevelControlPropertyConvertDecibelsToScalar;
+            assert(!propertyData(kVolume, &a, 0, NULL, sizeof rt, &written, &rt));
+            assert(fabsf(rt - pts[i].scalar) < .00001f);
+        }
+        float over = 1.5f;
+        a.mSelector = kAudioLevelControlPropertyScalarValue;
+        assert(!setProperty(kVolume, &a, sizeof over, &over));
+        assert(atomic_load(&gVolume) == 1.0f && gain() == 1.0f);
+    }
+
+    // Native output mute control (kMute): class, scope, element, settable boolean, shared gControl mute bit, zero gain while preserving gVolume.
+    {
+        AudioObjectID objs[8] = {0};
+        AudioObjectPropertyAddress ca = {kAudioObjectPropertyControlList, kAudioObjectPropertyScopeOutput, kAudioObjectPropertyElementMain};
+        assert(!propertyData(kDevice, &ca, 0, NULL, sizeof objs, &written, objs));
+        assert(written == 2 * sizeof(AudioObjectID) && objs[0] == kVolume && objs[1] == kMute);
+        ca.mScope = kAudioObjectPropertyScopeGlobal;
+        assert(!propertyData(kDevice, &ca, 0, NULL, sizeof objs, &written, objs));
+        assert(written == 3 * sizeof(AudioObjectID) && objs[0] == kVolume && objs[1] == kMute && objs[2] == kInVolume);
+        ca.mSelector = kAudioObjectPropertyOwnedObjects;
+        assert(!propertyData(kDevice, &ca, 0, NULL, sizeof objs, &written, objs));
+        assert(written == 5 * sizeof(AudioObjectID));
+
+        AudioObjectPropertyAddress ma = {kAudioObjectPropertyClass, kAudioObjectPropertyScopeGlobal, kAudioObjectPropertyElementMain};
+        AudioClassID cid = 0;
+        assert(!propertyData(kMute, &ma, 0, NULL, sizeof cid, &written, &cid) && cid == kAudioMuteControlClassID);
+        ma.mSelector = kAudioObjectPropertyBaseClass;
+        assert(!propertyData(kMute, &ma, 0, NULL, sizeof cid, &written, &cid) && cid == kAudioBooleanControlClassID);
+        ma.mSelector = kAudioControlPropertyScope;
+        AudioObjectPropertyScope sc = 0;
+        assert(!propertyData(kMute, &ma, 0, NULL, sizeof sc, &written, &sc) && sc == kAudioObjectPropertyScopeOutput);
+        ma.mSelector = kAudioControlPropertyElement;
+        AudioObjectPropertyElement el = 99;
+        assert(!propertyData(kMute, &ma, 0, NULL, sizeof el, &written, &el) && el == kAudioObjectPropertyElementMain);
+        ma.mSelector = kAudioObjectPropertyCustomPropertyInfoList;
+        assert(!propertyData(kMute, &ma, 0, NULL, sizeof objs, &written, objs) && written == 0);
+
+        ma.mSelector = kAudioBooleanControlPropertyValue;
+        settable = false;
+        assert(HasProperty(NULL, kMute, 0, &ma));
+        assert(!IsPropertySettable(NULL, kMute, 0, &ma, &settable) && settable);
+        UInt32 mv = 99;
+        assert(!propertyData(kMute, &ma, 0, NULL, sizeof mv, &written, &mv) && written == sizeof mv && mv == 0);
+        assert(!(gControl->state & kShengAudioOutputMuted));
+        assert(gain() == 1.0f);
+
+        const unsigned notifBefore = notifications;
+        mv = 1;
+        assert(!SetPropertyData(NULL, kMute, 0, &ma, 0, NULL, sizeof mv, &mv));
+        assert(notifications == notifBefore + 1);
+        assert((gControl->state & kShengAudioOutputMuted) != 0u);
+        assert(gain() == 0.0f && atomic_load(&gVolume) == 1.0f);
+        assert(!propertyData(kMute, &ma, 0, NULL, sizeof mv, &written, &mv) && mv == 1);
+
+        // Idempotent mute write emits no duplicate notification.
+        mv = 2;
+        assert(!SetPropertyData(NULL, kMute, 0, &ma, 0, NULL, sizeof mv, &mv));
+        assert(notifications == notifBefore + 1 && (gControl->state & kShengAudioOutputMuted));
+
+        // Unmute restores gain cleanly without altering volume slider.
+        mv = 0;
+        assert(!SetPropertyData(NULL, kMute, 0, &ma, 0, NULL, sizeof mv, &mv));
+        assert(notifications == notifBefore + 2);
+        assert(!(gControl->state & kShengAudioOutputMuted));
+        assert(gain() == 1.0f);
+        assert(SetPropertyData(NULL, kMute, 0, &ma, 0, NULL, sizeof(UInt32) - 1, &mv) == kAudioHardwareBadPropertySizeError);
+    }
+    puts("PASS actual HAL retired xseq read-only CFNumber 0, zero-write compatibility, nonzero/malformed rejection, stored modes 0..3 ignored without storage/notifications, -72 dB system volume, native mute control and exact mute; no device opened");
+}

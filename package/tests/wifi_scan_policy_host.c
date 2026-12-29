@@ -1,1 +1,114 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gSG9zdCB0ZXN0cyBvZiB3aGF0IFdpZmlOZXQuY3BwIGRvZXMgd2l0aCB0aGUgaGVsZCBuZXR3b3JrcyBhbmQgd2l0aCBhIHNjYW4gcmVxdWVzdCB3aGlsZSBhIG5ldHdvcmsgaXMgam9pbmVkCi8vIChwYWNrYWdlL1dpZmlTY2FuUG9saWN5LmgpOiBhIG5ldHdvcmsgbG9uZyB1bmhlYXJkIGlzIG5vdCBoYW5kZWQgb3V0LCBhbmQgb24gYSBzZXR0bGVkIGxpbmsgYSBzY2FuIGdvZXMgb24gdGhlIGFpciB1bmxlc3MgaXRzCi8vIGNoYW5uZWxzIHdlcmUganVzdCB0aGVyZS4KI2luY2x1ZGUgPHN0ZGlvLmg+CiNpbmNsdWRlIDxzdGRsaWIuaD4KI2luY2x1ZGUgIi4uL1dpZmlTY2FuUG9saWN5LmgiCgpzdGF0aWMgdW5zaWduZWQgY2hlY2tzOwojZGVmaW5lIENIRUNLKHgpIGRvIHtpZiAoISh4KSkge2ZwcmludGYoc3RkZXJyLCAiJXM6JWQ6ICVzXG4iLCBfX0ZJTEVfXywgX19MSU5FX18sICN4KTsgZXhpdCgxKTt9ICsrY2hlY2tzO30gd2hpbGUgKDApCgpzdGF0aWMgY29uc3QgdWludDMyX3QgbG93W10gPSB7MjQxMiwgMjQzNywgMjQ2Mn0sIGhpZ2hbXSA9IHs1MTgwLCA1MjAwLCA1NzQ1fTsKI2RlZmluZSBDT1VOVChhKSAoc2l6ZW9mKGEpIC8gc2l6ZW9mKChhKVswXSkpCgpzdGF0aWMgdm9pZCBhX25ldHdvcmtfbG9uZ191bmhlYXJkX2lzX25vdF9oYW5kZWRfb3V0KHZvaWQpCnsKICAgIENIRUNLKCFzaGVuZ193aWZpX2hlbGRfc3RhbGUoMCkpOyAgICAgICAgLy8gdGhlIGpvaW5lZCBuZXR3b3JrLCBhbmQgb25lIGhlYXJkIHRoaXMgaW5zdGFudAogICAgQ0hFQ0soIXNoZW5nX3dpZmlfaGVsZF9zdGFsZSg3MDAwKSk7CiAgICBDSEVDSyghc2hlbmdfd2lmaV9oZWxkX3N0YWxlKFNIRU5HX1dJRklfSEVMRF9NUykpOwogICAgQ0hFQ0soc2hlbmdfd2lmaV9oZWxkX3N0YWxlKFNIRU5HX1dJRklfSEVMRF9NUyArIDEpKTsKICAgIENIRUNLKHNoZW5nX3dpZmlfaGVsZF9zdGFsZSgyNjYwMDApKTsgICAgLy8gbGlzdGVkIGZvciBob3VycyBhZnRlciBpdHMgYWNjZXNzIHBvaW50IHdhcyBvdXQgb2YgcmFuZ2UKICAgIENIRUNLKHNoZW5nX3dpZmlfaGVsZF9zdGFsZSgweGZmZmZmZmZmdSkpOwp9CgpzdGF0aWMgdm9pZCB3aXRob3V0X2FfbGlua19ldmVyeV9zY2FuX2dvZXNfb25fdGhlX2Fpcih2b2lkKQp7CiAgICBzdGF0aWMgc3RydWN0IHNoZW5nX3dpZmlfYWlyIGFpcjsKICAgIGNvbnN0IHVpbnQ2NF90IG5vdyA9IDEwMDAwMDsKICAgIENIRUNLKHNoZW5nX3dpZmlfc2Nhbl9vbl9haXIoJmFpciwgU2hlbmdXaWZpTGlua05vbmUsIDAsIHRydWUsIGxvdywgQ09VTlQobG93KSwgbm93KSk7CiAgICBzaGVuZ193aWZpX2Fpcl9tYXJrKCZhaXIsIGxvdywgQ09VTlQobG93KSwgbm93KTsKICAgIENIRUNLKHNoZW5nX3dpZmlfc2Nhbl9vbl9haXIoJmFpciwgU2hlbmdXaWZpTGlua05vbmUsIDAsIHRydWUsIGxvdywgQ09VTlQobG93KSwgbm93ICsgMSkpOwogICAgQ0hFQ0soc2hlbmdfd2lmaV9zY2FuX29uX2FpcigmYWlyLCBTaGVuZ1dpZmlMaW5rTm9uZSwgMCwgZmFsc2UsIE5VTEwsIDAsIG5vdyArIDEpKTsKfQoKc3RhdGljIHZvaWQgYV9qb2luX3VuZGVyX3dheV9hbmRfYV9uZXdfbGlua19rZWVwX3RoZV9jaGFubmVsKHZvaWQpCnsKICAgIHN0YXRpYyBzdHJ1Y3Qgc2hlbmdfd2lmaV9haXIgYWlyOwogICAgY29uc3QgdWludDY0X3Qgbm93ID0gMTAwMDAwOwogICAgQ0hFQ0soIXNoZW5nX3dpZmlfc2Nhbl9vbl9haXIoJmFpciwgU2hlbmdXaWZpTGlua0pvaW5pbmcsIDAsIHRydWUsIGxvdywgQ09VTlQobG93KSwgbm93KSk7CiAgICBDSEVDSyghc2hlbmdfd2lmaV9zY2FuX29uX2FpcigmYWlyLCBTaGVuZ1dpZmlMaW5rVXAsIDAsIHRydWUsIGxvdywgQ09VTlQobG93KSwgbm93KSk7CiAgICBDSEVDSyghc2hlbmdfd2lmaV9zY2FuX29uX2FpcigmYWlyLCBTaGVuZ1dpZmlMaW5rVXAsIFNIRU5HX1dJRklfTElOS19TRVRUTEVfTVMgLSAxLCB0cnVlLCBsb3csIENPVU5UKGxvdyksIG5vdykpOwogICAgQ0hFQ0soc2hlbmdfd2lmaV9zY2FuX29uX2FpcigmYWlyLCBTaGVuZ1dpZmlMaW5rVXAsIFNIRU5HX1dJRklfTElOS19TRVRUTEVfTVMsIHRydWUsIGxvdywgQ09VTlQobG93KSwgbm93KSk7CiAgICAvLyBOb3RoaW5nIGlzIGhlbGQgdG8gYW5zd2VyIHdpdGg6IHRoZSBzY2FuIHJ1bnMsIGFzIGl0IGRpZC4KICAgIENIRUNLKHNoZW5nX3dpZmlfc2Nhbl9vbl9haXIoJmFpciwgU2hlbmdXaWZpTGlua0pvaW5pbmcsIDAsIGZhbHNlLCBsb3csIENPVU5UKGxvdyksIG5vdykpOwogICAgQ0hFQ0soc2hlbmdfd2lmaV9zY2FuX29uX2FpcigmYWlyLCBTaGVuZ1dpZmlMaW5rVXAsIDAsIGZhbHNlLCBOVUxMLCAwLCBub3cpKTsKfQoKc3RhdGljIHZvaWQgb25fYV9zZXR0bGVkX2xpbmtfY2hhbm5lbHNfanVzdF9vbl90aGVfYWlyX2FyZV9ub3Rfc2Nhbm5lZF9hZ2Fpbih2b2lkKQp7CiAgICBzdGF0aWMgc3RydWN0IHNoZW5nX3dpZmlfYWlyIGFpcjsKICAgIGNvbnN0IHVpbnQ2NF90IHNldHRsZWQgPSBTSEVOR19XSUZJX0xJTktfU0VUVExFX01TLCB0ID0gNTAwMDAwOwogICAgQ0hFQ0soc2hlbmdfd2lmaV9zY2FuX29uX2FpcigmYWlyLCBTaGVuZ1dpZmlMaW5rVXAsIHNldHRsZWQsIHRydWUsIGxvdywgQ09VTlQobG93KSwgdCkpOwogICAgc2hlbmdfd2lmaV9haXJfbWFyaygmYWlyLCBsb3csIENPVU5UKGxvdyksIHQpOwogICAgLy8gVGhlIG5leHQgY2xpZW50IGFza3MgZm9yIHRoZSBzYW1lIGJhdGNoIDcgcyBsYXRlcjsgdGhlIG90aGVyIGJhdGNoIGhhcyBub3QgYmVlbiBvbiB0aGUgYWlyLgogICAgQ0hFQ0soIXNoZW5nX3dpZmlfc2Nhbl9vbl9haXIoJmFpciwgU2hlbmdXaWZpTGlua1VwLCBzZXR0bGVkLCB0cnVlLCBsb3csIENPVU5UKGxvdyksIHQgKyA3MDAwKSk7CiAgICBDSEVDSyhzaGVuZ193aWZpX3NjYW5fb25fYWlyKCZhaXIsIFNoZW5nV2lmaUxpbmtVcCwgc2V0dGxlZCwgdHJ1ZSwgaGlnaCwgQ09VTlQoaGlnaCksIHQgKyA3MDAwKSk7CiAgICBzaGVuZ193aWZpX2Fpcl9tYXJrKCZhaXIsIGhpZ2gsIENPVU5UKGhpZ2gpLCB0ICsgNzAwMCk7CiAgICBDSEVDSyghc2hlbmdfd2lmaV9zY2FuX29uX2FpcigmYWlyLCBTaGVuZ1dpZmlMaW5rVXAsIHNldHRsZWQsIHRydWUsIGxvdywgQ09VTlQobG93KSwgdCArIFNIRU5HX1dJRklfUkVTQ0FOX01TIC0gMSkpOwogICAgQ0hFQ0soc2hlbmdfd2lmaV9zY2FuX29uX2FpcigmYWlyLCBTaGVuZ1dpZmlMaW5rVXAsIHNldHRsZWQsIHRydWUsIGxvdywgQ09VTlQobG93KSwgdCArIFNIRU5HX1dJRklfUkVTQ0FOX01TKSk7CiAgICBDSEVDSyghc2hlbmdfd2lmaV9zY2FuX29uX2FpcigmYWlyLCBTaGVuZ1dpZmlMaW5rVXAsIHNldHRsZWQsIHRydWUsIGhpZ2gsIENPVU5UKGhpZ2gpLCB0ICsgU0hFTkdfV0lGSV9SRVNDQU5fTVMpKTsKICAgIC8vIE9uZSBjaGFubmVsIG9mIGEgcmVxdWVzdCB0aGF0IHdhcyBub3QgdGhlcmUgaXMgZW5vdWdoLgogICAgY29uc3QgdWludDMyX3QgbWl4ZWRbXSA9IHs1MTgwLCA1MjIwfTsKICAgIENIRUNLKHNoZW5nX3dpZmlfc2Nhbl9vbl9haXIoJmFpciwgU2hlbmdXaWZpTGlua1VwLCBzZXR0bGVkLCB0cnVlLCBtaXhlZCwgQ09VTlQobWl4ZWQpLCB0ICsgODAwMCkpOwp9CgpzdGF0aWMgdm9pZCBhX3NjYW5fb2ZfZXZlcnlfY2hhbm5lbF9jb3VudHNfZm9yX2VhY2godm9pZCkKewogICAgc3RhdGljIHN0cnVjdCBzaGVuZ193aWZpX2FpciBhaXI7CiAgICBjb25zdCB1aW50NjRfdCBzZXR0bGVkID0gU0hFTkdfV0lGSV9MSU5LX1NFVFRMRV9NUywgdCA9IDkwMDAwMDsKICAgIC8vIEEgcmVxdWVzdCB0aGF0IG5hbWVzIG5vIGNoYW5uZWwgYXNrcyBmb3IgYWxsIG9mIHRoZW07IGJhdGNoZXMgdGhhdCB3ZXJlIG9uIHRoZSBhaXIgZG8gbm90IGFkZCB1cCB0byB0aGF0LgogICAgc2hlbmdfd2lmaV9haXJfbWFyaygmYWlyLCBsb3csIENPVU5UKGxvdyksIHQpOwogICAgc2hlbmdfd2lmaV9haXJfbWFyaygmYWlyLCBoaWdoLCBDT1VOVChoaWdoKSwgdCk7CiAgICBDSEVDSyhzaGVuZ193aWZpX3NjYW5fb25fYWlyKCZhaXIsIFNoZW5nV2lmaUxpbmtVcCwgc2V0dGxlZCwgdHJ1ZSwgTlVMTCwgMCwgdCArIDEwMDApKTsKICAgIHNoZW5nX3dpZmlfYWlyX21hcmsoJmFpciwgTlVMTCwgMCwgdCArIDEwMDApOwogICAgQ0hFQ0soIXNoZW5nX3dpZmlfc2Nhbl9vbl9haXIoJmFpciwgU2hlbmdXaWZpTGlua1VwLCBzZXR0bGVkLCB0cnVlLCBOVUxMLCAwLCB0ICsgMjAwMCkpOwogICAgY29uc3QgdWludDMyX3Qgb3RoZXJbXSA9IHs1ODA1fTsKICAgIENIRUNLKCFzaGVuZ193aWZpX3NjYW5fb25fYWlyKCZhaXIsIFNoZW5nV2lmaUxpbmtVcCwgc2V0dGxlZCwgdHJ1ZSwgb3RoZXIsIENPVU5UKG90aGVyKSwgdCArIDIwMDApKTsKICAgIENIRUNLKHNoZW5nX3dpZmlfc2Nhbl9vbl9haXIoJmFpciwgU2hlbmdXaWZpTGlua1VwLCBzZXR0bGVkLCB0cnVlLCBvdGhlciwgQ09VTlQob3RoZXIpLCB0ICsgMTAwMCArIFNIRU5HX1dJRklfUkVTQ0FOX01TKSk7CiAgICBDSEVDSyhzaGVuZ193aWZpX3NjYW5fb25fYWlyKCZhaXIsIFNoZW5nV2lmaUxpbmtVcCwgc2V0dGxlZCwgdHJ1ZSwgTlVMTCwgMCwgdCArIDEwMDAgKyBTSEVOR19XSUZJX1JFU0NBTl9NUykpOwp9CgpzdGF0aWMgdm9pZCBtb3JlX2NoYW5uZWxzX3RoYW5fYXJlX3JlbWVtYmVyZWRfZm9yZ2V0X3RoZV9vbGRlc3Qodm9pZCkKewogICAgc3RhdGljIHN0cnVjdCBzaGVuZ193aWZpX2FpciBhaXI7CiAgICBjb25zdCB1aW50NjRfdCBzZXR0bGVkID0gU0hFTkdfV0lGSV9MSU5LX1NFVFRMRV9NUywgdCA9IDIwMDAwMDA7CiAgICBmb3IgKHVpbnQzMl90IGkgPSAwOyBpIDwgU0hFTkdfV0lGSV9BSVJfQ0hBTk5FTFMgKyA2OyArK2kpIHsKICAgICAgICBjb25zdCB1aW50MzJfdCBvbmUgPSA1MDAwICsgNSAqIGk7CiAgICAgICAgc2hlbmdfd2lmaV9haXJfbWFyaygmYWlyLCAmb25lLCAxLCB0ICsgaSk7CiAgICB9CiAgICBjb25zdCB1aW50NjRfdCBub3cgPSB0ICsgMTAwMDsKICAgIGZvciAodWludDMyX3QgaSA9IDA7IGkgPCBTSEVOR19XSUZJX0FJUl9DSEFOTkVMUyArIDY7ICsraSkgewogICAgICAgIGNvbnN0IHVpbnQzMl90IG9uZSA9IDUwMDAgKyA1ICogaTsKICAgICAgICAvLyBUaGUgZmlyc3Qgc2l4IGdhdmUgdGhlaXIgcGxhY2VzIHRvIHRoZSBsYXN0IHNpeDogdGhleSBhcmUgc2Nhbm5lZCBhZ2Fpbiwgd2hpY2ggY29zdHMgYWlyIHRpbWUgYW5kIG5vdGhpbmcgZWxzZS4KICAgICAgICBDSEVDSyhzaGVuZ193aWZpX3NjYW5fb25fYWlyKCZhaXIsIFNoZW5nV2lmaUxpbmtVcCwgc2V0dGxlZCwgdHJ1ZSwgJm9uZSwgMSwgbm93KSA9PSAoaSA8IDYpKTsKICAgIH0KICAgIC8vIEEgY2hhbm5lbCBtYXJrZWQgYWdhaW4ga2VlcHMgaXRzIHBsYWNlIGFuZCB0YWtlcyB0aGUgbmV3IHRpbWUuCiAgICBjb25zdCB1aW50MzJfdCBhZ2FpbiA9IDUwMDAgKyA1ICogMTA7CiAgICBzaGVuZ193aWZpX2Fpcl9tYXJrKCZhaXIsICZhZ2FpbiwgMSwgbm93ICsgU0hFTkdfV0lGSV9SRVNDQU5fTVMpOwogICAgQ0hFQ0soIXNoZW5nX3dpZmlfc2Nhbl9vbl9haXIoJmFpciwgU2hlbmdXaWZpTGlua1VwLCBzZXR0bGVkLCB0cnVlLCAmYWdhaW4sIDEsIG5vdyArIFNIRU5HX1dJRklfUkVTQ0FOX01TICsgMSkpOwogICAgY29uc3QgdWludDMyX3QgbmVpZ2hib3VyID0gNTAwMCArIDUgKiAxMTsKICAgIENIRUNLKHNoZW5nX3dpZmlfc2Nhbl9vbl9haXIoJmFpciwgU2hlbmdXaWZpTGlua1VwLCBzZXR0bGVkLCB0cnVlLCAmbmVpZ2hib3VyLCAxLCBub3cgKyBTSEVOR19XSUZJX1JFU0NBTl9NUyArIDEpKTsKfQoKaW50IG1haW4odm9pZCkKewogICAgYV9uZXR3b3JrX2xvbmdfdW5oZWFyZF9pc19ub3RfaGFuZGVkX291dCgpOwogICAgd2l0aG91dF9hX2xpbmtfZXZlcnlfc2Nhbl9nb2VzX29uX3RoZV9haXIoKTsKICAgIGFfam9pbl91bmRlcl93YXlfYW5kX2FfbmV3X2xpbmtfa2VlcF90aGVfY2hhbm5lbCgpOwogICAgb25fYV9zZXR0bGVkX2xpbmtfY2hhbm5lbHNfanVzdF9vbl90aGVfYWlyX2FyZV9ub3Rfc2Nhbm5lZF9hZ2FpbigpOwogICAgYV9zY2FuX29mX2V2ZXJ5X2NoYW5uZWxfY291bnRzX2Zvcl9lYWNoKCk7CiAgICBtb3JlX2NoYW5uZWxzX3RoYW5fYXJlX3JlbWVtYmVyZWRfZm9yZ2V0X3RoZV9vbGRlc3QoKTsKICAgIHByaW50Zigid2lmaSBzY2FuIHBvbGljeTogJXUgY2hlY2tzXG4iLCBjaGVja3MpOwogICAgcmV0dXJuIDA7Cn0K
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Host tests of what WifiNet.cpp does with the held networks and with a scan request while a network is joined
+// (package/WifiScanPolicy.h): a network long unheard is not handed out, and on a settled link a scan goes on the air unless its
+// channels were just there.
+#include <stdio.h>
+#include <stdlib.h>
+#include "../WifiScanPolicy.h"
+
+static unsigned checks;
+#define CHECK(x) do {if (!(x)) {fprintf(stderr, "%s:%d: %s\n", __FILE__, __LINE__, #x); exit(1);} ++checks;} while (0)
+
+static const uint32_t low[] = {2412, 2437, 2462}, high[] = {5180, 5200, 5745};
+#define COUNT(a) (sizeof(a) / sizeof((a)[0]))
+
+static void a_network_long_unheard_is_not_handed_out(void)
+{
+    CHECK(!sheng_wifi_held_stale(0));        // the joined network, and one heard this instant
+    CHECK(!sheng_wifi_held_stale(7000));
+    CHECK(!sheng_wifi_held_stale(SHENG_WIFI_HELD_MS));
+    CHECK(sheng_wifi_held_stale(SHENG_WIFI_HELD_MS + 1));
+    CHECK(sheng_wifi_held_stale(266000));    // listed for hours after its access point was out of range
+    CHECK(sheng_wifi_held_stale(0xffffffffu));
+}
+
+static void without_a_link_every_scan_goes_on_the_air(void)
+{
+    static struct sheng_wifi_air air;
+    const uint64_t now = 100000;
+    CHECK(sheng_wifi_scan_on_air(&air, ShengWifiLinkNone, 0, true, low, COUNT(low), now));
+    sheng_wifi_air_mark(&air, low, COUNT(low), now);
+    CHECK(sheng_wifi_scan_on_air(&air, ShengWifiLinkNone, 0, true, low, COUNT(low), now + 1));
+    CHECK(sheng_wifi_scan_on_air(&air, ShengWifiLinkNone, 0, false, NULL, 0, now + 1));
+}
+
+static void a_join_under_way_and_a_new_link_keep_the_channel(void)
+{
+    static struct sheng_wifi_air air;
+    const uint64_t now = 100000;
+    CHECK(!sheng_wifi_scan_on_air(&air, ShengWifiLinkJoining, 0, true, low, COUNT(low), now));
+    CHECK(!sheng_wifi_scan_on_air(&air, ShengWifiLinkUp, 0, true, low, COUNT(low), now));
+    CHECK(!sheng_wifi_scan_on_air(&air, ShengWifiLinkUp, SHENG_WIFI_LINK_SETTLE_MS - 1, true, low, COUNT(low), now));
+    CHECK(sheng_wifi_scan_on_air(&air, ShengWifiLinkUp, SHENG_WIFI_LINK_SETTLE_MS, true, low, COUNT(low), now));
+    // Nothing is held to answer with: the scan runs, as it did.
+    CHECK(sheng_wifi_scan_on_air(&air, ShengWifiLinkJoining, 0, false, low, COUNT(low), now));
+    CHECK(sheng_wifi_scan_on_air(&air, ShengWifiLinkUp, 0, false, NULL, 0, now));
+}
+
+static void on_a_settled_link_channels_just_on_the_air_are_not_scanned_again(void)
+{
+    static struct sheng_wifi_air air;
+    const uint64_t settled = SHENG_WIFI_LINK_SETTLE_MS, t = 500000;
+    CHECK(sheng_wifi_scan_on_air(&air, ShengWifiLinkUp, settled, true, low, COUNT(low), t));
+    sheng_wifi_air_mark(&air, low, COUNT(low), t);
+    // The next client asks for the same batch 7 s later; the other batch has not been on the air.
+    CHECK(!sheng_wifi_scan_on_air(&air, ShengWifiLinkUp, settled, true, low, COUNT(low), t + 7000));
+    CHECK(sheng_wifi_scan_on_air(&air, ShengWifiLinkUp, settled, true, high, COUNT(high), t + 7000));
+    sheng_wifi_air_mark(&air, high, COUNT(high), t + 7000);
+    CHECK(!sheng_wifi_scan_on_air(&air, ShengWifiLinkUp, settled, true, low, COUNT(low), t + SHENG_WIFI_RESCAN_MS - 1));
+    CHECK(sheng_wifi_scan_on_air(&air, ShengWifiLinkUp, settled, true, low, COUNT(low), t + SHENG_WIFI_RESCAN_MS));
+    CHECK(!sheng_wifi_scan_on_air(&air, ShengWifiLinkUp, settled, true, high, COUNT(high), t + SHENG_WIFI_RESCAN_MS));
+    // One channel of a request that was not there is enough.
+    const uint32_t mixed[] = {5180, 5220};
+    CHECK(sheng_wifi_scan_on_air(&air, ShengWifiLinkUp, settled, true, mixed, COUNT(mixed), t + 8000));
+}
+
+static void a_scan_of_every_channel_counts_for_each(void)
+{
+    static struct sheng_wifi_air air;
+    const uint64_t settled = SHENG_WIFI_LINK_SETTLE_MS, t = 900000;
+    // A request that names no channel asks for all of them; batches that were on the air do not add up to that.
+    sheng_wifi_air_mark(&air, low, COUNT(low), t);
+    sheng_wifi_air_mark(&air, high, COUNT(high), t);
+    CHECK(sheng_wifi_scan_on_air(&air, ShengWifiLinkUp, settled, true, NULL, 0, t + 1000));
+    sheng_wifi_air_mark(&air, NULL, 0, t + 1000);
+    CHECK(!sheng_wifi_scan_on_air(&air, ShengWifiLinkUp, settled, true, NULL, 0, t + 2000));
+    const uint32_t other[] = {5805};
+    CHECK(!sheng_wifi_scan_on_air(&air, ShengWifiLinkUp, settled, true, other, COUNT(other), t + 2000));
+    CHECK(sheng_wifi_scan_on_air(&air, ShengWifiLinkUp, settled, true, other, COUNT(other), t + 1000 + SHENG_WIFI_RESCAN_MS));
+    CHECK(sheng_wifi_scan_on_air(&air, ShengWifiLinkUp, settled, true, NULL, 0, t + 1000 + SHENG_WIFI_RESCAN_MS));
+}
+
+static void more_channels_than_are_remembered_forget_the_oldest(void)
+{
+    static struct sheng_wifi_air air;
+    const uint64_t settled = SHENG_WIFI_LINK_SETTLE_MS, t = 2000000;
+    for (uint32_t i = 0; i < SHENG_WIFI_AIR_CHANNELS + 6; ++i) {
+        const uint32_t one = 5000 + 5 * i;
+        sheng_wifi_air_mark(&air, &one, 1, t + i);
+    }
+    const uint64_t now = t + 1000;
+    for (uint32_t i = 0; i < SHENG_WIFI_AIR_CHANNELS + 6; ++i) {
+        const uint32_t one = 5000 + 5 * i;
+        // The first six gave their places to the last six: they are scanned again, which costs air time and nothing else.
+        CHECK(sheng_wifi_scan_on_air(&air, ShengWifiLinkUp, settled, true, &one, 1, now) == (i < 6));
+    }
+    // A channel marked again keeps its place and takes the new time.
+    const uint32_t again = 5000 + 5 * 10;
+    sheng_wifi_air_mark(&air, &again, 1, now + SHENG_WIFI_RESCAN_MS);
+    CHECK(!sheng_wifi_scan_on_air(&air, ShengWifiLinkUp, settled, true, &again, 1, now + SHENG_WIFI_RESCAN_MS + 1));
+    const uint32_t neighbour = 5000 + 5 * 11;
+    CHECK(sheng_wifi_scan_on_air(&air, ShengWifiLinkUp, settled, true, &neighbour, 1, now + SHENG_WIFI_RESCAN_MS + 1));
+}
+
+int main(void)
+{
+    a_network_long_unheard_is_not_handed_out();
+    without_a_link_every_scan_goes_on_the_air();
+    a_join_under_way_and_a_new_link_keep_the_channel();
+    on_a_settled_link_channels_just_on_the_air_are_not_scanned_again();
+    a_scan_of_every_channel_counts_for_each();
+    more_channels_than_are_remembered_forget_the_oldest();
+    printf("wifi scan policy: %u checks\n", checks);
+    return 0;
+}

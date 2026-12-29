@@ -1,1 +1,62 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVAovLyBPZmZsaW5lIGluc3RydW1lbnQgb25seTogZXhlY3V0ZSB0aGUgYWN0dWFsIGNvbXBpbGVyLCBuZXZlciByYXN0ZXJpemUgcGl4ZWxzLgojZGVmaW5lIG1haW4gYWlyX25pcl9kaWFnbm9zdGljX2NvbXBpbGUKI2luY2x1ZGUgIi4uL0Fpck5pci9Gcm9udGVuZC5jcHAiCiN1bmRlZiBtYWluCiNpbmNsdWRlIDxDb21tb25DcnlwdG8vQ29tbW9uRGlnZXN0Lmg+CiNpbmNsdWRlIDx1bmlzdGQuaD4KI2luY2x1ZGUgPGNzdGRpbz4KI2luY2x1ZGUgIkFpck5pckRpYWdub3N0aWNJbnB1dHMuaCIKI2luY2x1ZGUgIkFpckxpYnJhcnlEaWFnbm9zdGljSW5wdXRzLmgiCgpzdGF0aWMgYm9vbCBleGFjdF9kaWdlc3QoY29uc3QgY2hhciAqcGF0aCwgY29uc3QgY2hhciAqZXhwZWN0ZWQpIHsKICAgIEZJTEUgKmYgPSBmb3BlbihwYXRoLCAicmIiKTsKICAgIGlmICghZikgcmV0dXJuIGZhbHNlOwogICAgQ0NfU0hBMjU2X0NUWCBjdHg7CiAgICBpZiAoQ0NfU0hBMjU2X0luaXQoJmN0eCkgIT0gMSkgeyBmY2xvc2UoZik7IHJldHVybiBmYWxzZTsgfQogICAgdW5zaWduZWQgY2hhciBieXRlc1s0MDk2XSwgZGlnZXN0W0NDX1NIQTI1Nl9ESUdFU1RfTEVOR1RIXTsKICAgIHNpemVfdCB0b3RhbCA9IDAsIGNvdW50OwogICAgd2hpbGUgKChjb3VudCA9IGZyZWFkKGJ5dGVzLCAxLCBzaXplb2YoYnl0ZXMpLCBmKSkpIHsKICAgICAgICB0b3RhbCArPSBjb3VudDsKICAgICAgICBpZiAodG90YWwgPiAxNiAqIDEwMjQgKiAxMDI0IHx8IENDX1NIQTI1Nl9VcGRhdGUoJmN0eCwgYnl0ZXMsIChDQ19MT05HKWNvdW50KSAhPSAxKSB7CiAgICAgICAgICAgIGZjbG9zZShmKTsgcmV0dXJuIGZhbHNlOwogICAgICAgIH0KICAgIH0KICAgIGJvb2wgb2sgPSAhZmVycm9yKGYpICYmIHRvdGFsICYmIENDX1NIQTI1Nl9GaW5hbChkaWdlc3QsICZjdHgpID09IDE7CiAgICBmY2xvc2UoZik7CiAgICBzdGF0aWMgY29uc3QgY2hhciBoZXhbXSA9ICIwMTIzNDU2Nzg5YWJjZGVmIjsKICAgIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCBzaXplb2YoZGlnZXN0KTsgKytpKQogICAgICAgIG9rID0gb2sgJiYgZXhwZWN0ZWRbMippXSA9PSBoZXhbZGlnZXN0W2ldID4+IDRdICYmIGV4cGVjdGVkWzIqaSsxXSA9PSBoZXhbZGlnZXN0W2ldICYgMTVdOwogICAgcmV0dXJuIG9rOwp9CmludCBtYWluKCkgewogICAgaWYgKGdldHBpZCgpICE9IDEgfHwgZ2V0cGFnZXNpemUoKSAhPSA0MDk2IHx8IHN5c2NvbmYoX1NDX1BBR0VTSVpFKSAhPSA0MDk2KSBfZXhpdCg2MSk7CiAgICBmb3IgKGNvbnN0IGF1dG8gJmxpYnJhcnkgOiBvcmlnaW5hbF9saWJyYXJpZXMpCiAgICAgICAgaWYgKCFleGFjdF9kaWdlc3QobGlicmFyeS5wYXRoLCBsaWJyYXJ5LnNoYTI1NikpIF9leGl0KDYyKTsKICAgIGlmIChzZXRlbnYoIklSM19TSEFERVJfREVCVUciLCAiYXNtcm91bmR0cmlwIiwgMSkpIF9leGl0KDYzKTsKICAgIGZvciAoY29uc3QgYXV0byAmdGVzdCA6IGRpYWdub3N0aWNfaW5wdXRzKSB7CiAgICAgICAgY29uc3QgT3JpZ2luYWxMaWJyYXJ5ICpzZWxlY3RlZCA9IG51bGxwdHI7CiAgICAgICAgY29uc3QgY2hhciAqaW5kZXggPSBudWxscHRyOwogICAgICAgIGZvciAoY29uc3QgYXV0byAmbGlicmFyeSA6IG9yaWdpbmFsX2xpYnJhcmllcykgewogICAgICAgICAgICBzaXplX3QgbGVuZ3RoID0gc3RybGVuKGxpYnJhcnkubmFtZSk7CiAgICAgICAgICAgIGlmICghc3RybmNtcCh0ZXN0Lm5hbWUsIGxpYnJhcnkubmFtZSwgbGVuZ3RoKSAmJiB0ZXN0Lm5hbWVbbGVuZ3RoXSA9PSAnLScpIHsKICAgICAgICAgICAgICAgIHNlbGVjdGVkID0gJmxpYnJhcnk7CiAgICAgICAgICAgICAgICBpbmRleCA9IHRlc3QubmFtZSArIGxlbmd0aCArIDE7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgaWYgKCFzZWxlY3RlZCB8fCAhaW5kZXggfHwgISppbmRleCkgX2V4aXQoNjgpOwogICAgICAgIGNoYXIgcHJlZml4WzI1Nl0sIG91dHB1dFsyNTZdOwogICAgICAgIHNucHJpbnRmKHByZWZpeCwgc2l6ZW9mKHByZWZpeCksICIvcHJpdmF0ZS92YXIvdG1wLyVzIiwgdGVzdC5uYW1lKTsKICAgICAgICBjaGFyICphcmdzW10gPSB7Y29uc3RfY2FzdDxjaGFyICo+KCJhaXItbGlicmFyeS1uYXRpdmUiKSwgY29uc3RfY2FzdDxjaGFyICo+KHNlbGVjdGVkLT5wYXRoKSwKICAgICAgICAgICAgY29uc3RfY2FzdDxjaGFyICo+KCIweGZmZmY0MzA1MGEwMSIpLCBwcmVmaXgsCiAgICAgICAgICAgIGNvbnN0X2Nhc3Q8Y2hhciAqPigiLS1jb21waWxlLWxpYnJhcnkiKSwgY29uc3RfY2FzdDxjaGFyICo+KGluZGV4KSwgbnVsbHB0cn07CiAgICAgICAgaWYgKGFpcl9uaXJfZGlhZ25vc3RpY19jb21waWxlKDYsIGFyZ3MpKSBfZXhpdCg2NCk7CiAgICAgICAgc25wcmludGYob3V0cHV0LCBzaXplb2Yob3V0cHV0KSwgIiVzLmJpbiIsIHByZWZpeCk7CiAgICAgICAgaWYgKCFleGFjdF9kaWdlc3Qob3V0cHV0LCB0ZXN0LmJpbmFyeSkpIF9leGl0KDY1KTsKICAgICAgICBzbnByaW50ZihvdXRwdXQsIHNpemVvZihvdXRwdXQpLCAiJXMuaXIzLmpzb24iLCBwcmVmaXgpOwogICAgICAgIGlmICghZXhhY3RfZGlnZXN0KG91dHB1dCwgdGVzdC5hYmkpKSBfZXhpdCg2Nik7CiAgICAgICAgc25wcmludGYob3V0cHV0LCBzaXplb2Yob3V0cHV0KSwgIiVzLmludGVyZmFjZS5qc29uIiwgcHJlZml4KTsKICAgICAgICBpZiAoIWV4YWN0X2RpZ2VzdChvdXRwdXQsIHRlc3QuaW50ZXJmYWNlKSkgX2V4aXQoNjcpOwogICAgfQogICAgX2V4aXQoNzMpOwp9Cg==
+// SPDX-License-Identifier: MIT
+// Offline instrument only: execute the actual compiler, never rasterize pixels.
+#define main air_nir_diagnostic_compile
+#include "../AirNir/Frontend.cpp"
+#undef main
+#include <CommonCrypto/CommonDigest.h>
+#include <unistd.h>
+#include <cstdio>
+#include "AirNirDiagnosticInputs.h"
+#include "AirLibraryDiagnosticInputs.h"
+
+static bool exact_digest(const char *path, const char *expected) {
+    FILE *f = fopen(path, "rb");
+    if (!f) return false;
+    CC_SHA256_CTX ctx;
+    if (CC_SHA256_Init(&ctx) != 1) { fclose(f); return false; }
+    unsigned char bytes[4096], digest[CC_SHA256_DIGEST_LENGTH];
+    size_t total = 0, count;
+    while ((count = fread(bytes, 1, sizeof(bytes), f))) {
+        total += count;
+        if (total > 16 * 1024 * 1024 || CC_SHA256_Update(&ctx, bytes, (CC_LONG)count) != 1) {
+            fclose(f); return false;
+        }
+    }
+    bool ok = !ferror(f) && total && CC_SHA256_Final(digest, &ctx) == 1;
+    fclose(f);
+    static const char hex[] = "0123456789abcdef";
+    for (unsigned i = 0; i < sizeof(digest); ++i)
+        ok = ok && expected[2*i] == hex[digest[i] >> 4] && expected[2*i+1] == hex[digest[i] & 15];
+    return ok;
+}
+int main() {
+    if (getpid() != 1 || getpagesize() != 4096 || sysconf(_SC_PAGESIZE) != 4096) _exit(61);
+    for (const auto &library : original_libraries)
+        if (!exact_digest(library.path, library.sha256)) _exit(62);
+    if (setenv("IR3_SHADER_DEBUG", "asmroundtrip", 1)) _exit(63);
+    for (const auto &test : diagnostic_inputs) {
+        const OriginalLibrary *selected = nullptr;
+        const char *index = nullptr;
+        for (const auto &library : original_libraries) {
+            size_t length = strlen(library.name);
+            if (!strncmp(test.name, library.name, length) && test.name[length] == '-') {
+                selected = &library;
+                index = test.name + length + 1;
+            }
+        }
+        if (!selected || !index || !*index) _exit(68);
+        char prefix[256], output[256];
+        snprintf(prefix, sizeof(prefix), "/private/var/tmp/%s", test.name);
+        char *args[] = {const_cast<char *>("air-library-native"), const_cast<char *>(selected->path),
+            const_cast<char *>("0xffff43050a01"), prefix,
+            const_cast<char *>("--compile-library"), const_cast<char *>(index), nullptr};
+        if (air_nir_diagnostic_compile(6, args)) _exit(64);
+        snprintf(output, sizeof(output), "%s.bin", prefix);
+        if (!exact_digest(output, test.binary)) _exit(65);
+        snprintf(output, sizeof(output), "%s.ir3.json", prefix);
+        if (!exact_digest(output, test.abi)) _exit(66);
+        snprintf(output, sizeof(output), "%s.interface.json", prefix);
+        if (!exact_digest(output, test.interface)) _exit(67);
+    }
+    _exit(73);
+}

@@ -1,1 +1,135 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KI2luY2x1ZGUgIlNoZW5nR3ByLmgiCgpzdGF0aWMgdm9pZCBwdXQzMih1aW50OF90ICpwLCB1aW50MzJfdCB2KSB7cFswXSA9ICh1aW50OF90KXY7IHBbMV0gPSAodWludDhfdCkodiA+PiA4KTsgcFsyXSA9ICh1aW50OF90KSh2ID4+IDE2KTsgcFszXSA9ICh1aW50OF90KSh2ID4+IDI0KTt9CnN0YXRpYyB1aW50MzJfdCBsZTMyKGNvbnN0IHVpbnQ4X3QgKnApIHtyZXR1cm4gKHVpbnQzMl90KXBbMF0gfCAodWludDMyX3QpcFsxXSA8PCA4IHwgKHVpbnQzMl90KXBbMl0gPDwgMTYgfCAodWludDMyX3QpcFszXSA8PCAyNDt9Cgp1aW50MzJfdCBncHJfZW5jb2RlKHVpbnQ4X3QgKm91dCwgdWludDMyX3QgY2FwYWNpdHksIGNvbnN0IEdwclBhY2tldCAqcCwgY29uc3Qgdm9pZCAqcGF5bG9hZCwgdWludDMyX3QgcGF5bG9hZF9ieXRlcykKewogICAgaWYgKCFvdXQgfHwgIXAgfHwgcC0+c3JjX2RvbWFpbiA+IDI1NXUgfHwgcC0+ZHN0X2RvbWFpbiA+IDI1NXUgfHwKICAgICAgICBwYXlsb2FkX2J5dGVzID4gR1BSX01BWF9QQUNLRVQgLSBHUFJfSEVBREVSX0JZVEVTIHx8IChwYXlsb2FkX2J5dGVzICYmICFwYXlsb2FkKSkgcmV0dXJuIDA7CiAgICBjb25zdCB1aW50MzJfdCBzaXplID0gR1BSX0hFQURFUl9CWVRFUyArIHBheWxvYWRfYnl0ZXM7CiAgICBpZiAoc2l6ZSA+IGNhcGFjaXR5KSByZXR1cm4gMDsKICAgIC8qIHdvcmQgMDogdmVyc2lvbiAzOjAsIGhlYWRlciBzaXplIGluIHdvcmRzIDc6NCwgcGFja2V0IHNpemUgaW4gYnl0ZXMgMzE6ODsgd29yZCAxOiBkZXN0aW5hdGlvbiBkb21haW4gNzowLCBzb3VyY2UgZG9tYWluIDE1OjggKi8KICAgIHB1dDMyKG91dCwgKEdQUl9WRVJTSU9OICYgMHhmdSkgfCAoR1BSX0hFQURFUl9CWVRFUyAvIDQpIDw8IDQgfCBzaXplIDw8IDgpOwogICAgcHV0MzIob3V0ICsgNCwgKHAtPmRzdF9kb21haW4gJiAweGZmdSkgfCAocC0+c3JjX2RvbWFpbiAmIDB4ZmZ1KSA8PCA4KTsKICAgIHB1dDMyKG91dCArIDgsIHAtPnNyY19wb3J0KTsKICAgIHB1dDMyKG91dCArIDEyLCBwLT5kc3RfcG9ydCk7CiAgICBwdXQzMihvdXQgKyAxNiwgcC0+dG9rZW4pOwogICAgcHV0MzIob3V0ICsgMjAsIHAtPm9wY29kZSk7CiAgICBmb3IgKHVpbnQzMl90IGkgPSAwOyBpIDwgcGF5bG9hZF9ieXRlczsgKytpKSBvdXRbR1BSX0hFQURFUl9CWVRFUyArIGldID0gKChjb25zdCB1aW50OF90ICopcGF5bG9hZClbaV07CiAgICByZXR1cm4gc2l6ZTsKfQoKaW50IGdwcl9kZWNvZGUoY29uc3QgdWludDhfdCAqaW4sIHVpbnQzMl90IGxlbmd0aCwgR3ByUGFja2V0ICpwKQp7CiAgICBpZiAoIWluIHx8ICFwIHx8IGxlbmd0aCA8IEdQUl9IRUFERVJfQllURVMpIHJldHVybiBHcHJTaG9ydDsKICAgIGNvbnN0IHVpbnQzMl90IHcwID0gbGUzMihpbiksIHcxID0gbGUzMihpbiArIDQpOwogICAgcC0+dmVyc2lvbiA9IHcwICYgMHhmdTsKICAgIHAtPmhlYWRlcl9ieXRlcyA9ICgodzAgPj4gNCkgJiAweGZ1KSAqIDQ7CiAgICBwLT5zaXplID0gdzAgPj4gODsKICAgIGlmIChwLT52ZXJzaW9uICE9IEdQUl9WRVJTSU9OKSByZXR1cm4gR3ByQmFkVmVyc2lvbjsKICAgIGlmIChwLT5oZWFkZXJfYnl0ZXMgPCBHUFJfSEVBREVSX0JZVEVTKSByZXR1cm4gR3ByQmFkSGVhZGVyOwogICAgaWYgKHAtPnNpemUgPCBwLT5oZWFkZXJfYnl0ZXMgfHwgcC0+c2l6ZSA+IGxlbmd0aCB8fCBwLT5zaXplID4gR1BSX01BWF9QQUNLRVQpIHJldHVybiBHcHJCYWRTaXplOwogICAgcC0+ZHN0X2RvbWFpbiA9IHcxICYgMHhmZnU7CiAgICBwLT5zcmNfZG9tYWluID0gKHcxID4+IDgpICYgMHhmZnU7CiAgICBwLT5zcmNfcG9ydCA9IGxlMzIoaW4gKyA4KTsKICAgIHAtPmRzdF9wb3J0ID0gbGUzMihpbiArIDEyKTsKICAgIHAtPnRva2VuID0gbGUzMihpbiArIDE2KTsKICAgIHAtPm9wY29kZSA9IGxlMzIoaW4gKyAyMCk7CiAgICBwLT5wYXlsb2FkID0gaW4gKyBwLT5oZWFkZXJfYnl0ZXM7CiAgICBwLT5wYXlsb2FkX2J5dGVzID0gcC0+c2l6ZSAtIHAtPmhlYWRlcl9ieXRlczsKICAgIHJldHVybiBHcHJPazsKfQoKaW50IGdwcl9iYXNpY19yZXN1bHQoY29uc3QgR3ByUGFja2V0ICpwLCB1aW50MzJfdCAqb3Bjb2RlLCB1aW50MzJfdCAqc3RhdHVzKQp7CiAgICBpZiAoIXAgfHwgIW9wY29kZSB8fCAhc3RhdHVzIHx8IHAtPm9wY29kZSAhPSBHUFJfT1BfQkFTSUNfUkVTVUxUIHx8IHAtPnBheWxvYWRfYnl0ZXMgIT0gOCB8fCAhcC0+cGF5bG9hZCkgcmV0dXJuIC0xOwogICAgKm9wY29kZSA9IGxlMzIocC0+cGF5bG9hZCk7CiAgICAqc3RhdHVzID0gbGUzMihwLT5wYXlsb2FkICsgNCk7CiAgICByZXR1cm4gMDsKfQoKaW50IGdwcl9jb21tYW5kX2luaXQoR3ByQ29tbWFuZCAqYywgY29uc3QgdWludDhfdCAqcmVxdWVzdCwgdWludDMyX3QgbGVuZ3RoLCB1aW50MzJfdCBleHBlY3RlZF9vcGNvZGUpCnsKICAgIGlmICghYykgcmV0dXJuIEdwckJhZEhlYWRlcjsKICAgICpjID0gKEdwckNvbW1hbmQpezB9OwogICAgR3ByUGFja2V0IHA7CiAgICBpbnQgcmVzdWx0ID0gZ3ByX2RlY29kZShyZXF1ZXN0LCBsZW5ndGgsICZwKTsKICAgIGlmIChyZXN1bHQgIT0gR3ByT2spIHJldHVybiByZXN1bHQ7CiAgICBpZiAoIWV4cGVjdGVkX29wY29kZSB8fCAhcC5vcGNvZGUpIHJldHVybiBHcHJCYWRIZWFkZXI7CiAgICAqYyA9IChHcHJDb21tYW5kKXtwLnNyY19kb21haW4sIHAuZHN0X2RvbWFpbiwgcC5zcmNfcG9ydCwgcC5kc3RfcG9ydCwgcC50b2tlbiwgcC5vcGNvZGUsIGV4cGVjdGVkX29wY29kZX07CiAgICByZXR1cm4gR3ByT2s7Cn0KCmludCBncHJfY29tbWFuZF9tYXRjaGVzKGNvbnN0IEdwckNvbW1hbmQgKmMsIGNvbnN0IEdwclBhY2tldCAqcCkKewogICAgaWYgKCFjIHx8ICFwIHx8ICFjLT5leHBlY3RlZF9vcGNvZGUgfHwgIWMtPm9wY29kZSB8fCBwLT50b2tlbiAhPSBjLT50b2tlbiB8fAogICAgICAgIHAtPnNyY19kb21haW4gIT0gYy0+ZHN0X2RvbWFpbiB8fCBwLT5kc3RfZG9tYWluICE9IGMtPnNyY19kb21haW4gfHwKICAgICAgICBwLT5zcmNfcG9ydCAhPSBjLT5kc3RfcG9ydCB8fCBwLT5kc3RfcG9ydCAhPSBjLT5zcmNfcG9ydCkgcmV0dXJuIEdwclVubWF0Y2hlZDsKICAgIC8qIEJhc2ljIHJlcGxpZXMgYWx3YXlzIGNhcnJ5IHRoZSBvcmlnaW5hbCBjb21tYW5kIG9wY29kZSwgZXZlbiB3aGVuIGJhc2ljIGlzIHRoZSBleHBlY3RlZCByZXBseS4gKi8KICAgIGlmIChwLT5vcGNvZGUgPT0gR1BSX09QX0JBU0lDX1JFU1VMVCkgewogICAgICAgIHVpbnQzMl90IG9wY29kZSwgc3RhdHVzOwogICAgICAgIHJldHVybiAhZ3ByX2Jhc2ljX3Jlc3VsdChwLCAmb3Bjb2RlLCAmc3RhdHVzKSAmJiBvcGNvZGUgPT0gYy0+b3Bjb2RlID8gR3ByTWF0Y2hlZEJhc2ljIDogR3ByVW5tYXRjaGVkOwogICAgfQogICAgcmV0dXJuIHAtPm9wY29kZSA9PSBjLT5leHBlY3RlZF9vcGNvZGUgPyBHcHJNYXRjaGVkUmVzcG9uc2UgOiBHcHJVbm1hdGNoZWQ7Cn0KCnZvaWQgZ3ByX3NwZl9pbml0KEdwclNwZlByb2JlICpzLCB1aW50MzJfdCBwb3J0LCB1aW50MzJfdCBtYXhfcXVlcmllcykKewogICAgZm9yICh1bnNpZ25lZCBpID0gMDsgaSA8IHNpemVvZiAqczsgKytpKSAoKHVpbnQ4X3QgKilzKVtpXSA9IDA7CiAgICBzLT5wb3J0ID0gcG9ydDsKICAgIHMtPm1heF9xdWVyaWVzID0gbWF4X3F1ZXJpZXM7CiAgICBzLT5zdGF0ZSA9IFNwZklkbGU7Cn0KCnVpbnQzMl90IGdwcl9zcGZfbmV4dChHcHJTcGZQcm9iZSAqcywgdWludDhfdCBvdXRbR1BSX0hFQURFUl9CWVRFU10pCnsKICAgIGlmIChzLT5zdGF0ZSAhPSBTcGZJZGxlIHx8IHMtPnF1ZXJpZXMgPj0gcy0+bWF4X3F1ZXJpZXMpIHJldHVybiAwOwogICAgY29uc3QgR3ByUGFja2V0IHAgPSB7LmRzdF9kb21haW4gPSBHUFJfRE9NQUlOX0FEU1AsIC5zcmNfZG9tYWluID0gR1BSX0RPTUFJTl9BUFBTLCAuc3JjX3BvcnQgPSBzLT5wb3J0LCAuZHN0X3BvcnQgPSBHUFJfUE9SVF9BUE0sCiAgICAgICAgICAgICAgICAgICAgICAgICAudG9rZW4gPSArK3MtPnRva2VuLCAub3Bjb2RlID0gR1BSX09QX0FQTV9HRVRfU1BGX1NUQVRFfTsKICAgIHMtPnF1ZXJpZXMrKzsKICAgIHMtPnN0YXRlID0gU3BmV2FpdGluZzsKICAgIHJldHVybiBncHJfZW5jb2RlKG91dCwgR1BSX0hFQURFUl9CWVRFUywgJnAsIDAsIDApOwp9CgpzdGF0aWMgaW50IHJldHJ5X29yX3N0b3AoR3ByU3BmUHJvYmUgKnMpCnsKICAgIGlmIChzLT5xdWVyaWVzID49IHMtPm1heF9xdWVyaWVzKSB7cy0+c3RhdGUgPSBTcGZHYXZlVXA7IHJldHVybiBTcGZEb25lO30KICAgIHMtPnN0YXRlID0gU3BmSWRsZTsKICAgIHJldHVybiBTcGZOb3RSZWFkeTsKfQoKaW50IGdwcl9zcGZfcmVjZWl2ZShHcHJTcGZQcm9iZSAqcywgY29uc3QgdWludDhfdCAqZGF0YSwgdWludDMyX3QgbGVuZ3RoKQp7CiAgICBHcHJQYWNrZXQgcDsKICAgIGNvbnN0IEdwckNvbW1hbmQgYyA9IHtHUFJfRE9NQUlOX0FQUFMsIEdQUl9ET01BSU5fQURTUCwgcy0+cG9ydCwgR1BSX1BPUlRfQVBNLAogICAgICAgICAgICAgICAgICAgICAgICAgIHMtPnRva2VuLCBHUFJfT1BfQVBNX0dFVF9TUEZfU1RBVEUsIEdQUl9PUF9BUE1fU1BGX1NUQVRFfTsKICAgIGlmIChncHJfZGVjb2RlKGRhdGEsIGxlbmd0aCwgJnApICE9IEdwck9rIHx8IHMtPnN0YXRlICE9IFNwZldhaXRpbmcgfHwgIWdwcl9jb21tYW5kX21hdGNoZXMoJmMsICZwKSkgewogICAgICAgIHMtPmlnbm9yZWQrKzsgcmV0dXJuIFNwZklnbm9yZWQ7CiAgICB9CiAgICBzLT5sYXN0X29wY29kZSA9IHAub3Bjb2RlOwogICAgdWludDMyX3Qgb3Bjb2RlID0gMCwgc3RhdHVzID0gMDsKICAgIGlmIChwLm9wY29kZSA9PSBHUFJfT1BfQVBNX1NQRl9TVEFURSAmJiBwLnBheWxvYWRfYnl0ZXMgPT0gNCkgewogICAgICAgIHMtPmFuc3dlcnMrKzsKICAgICAgICBzLT5sYXN0X3N0YXR1cyA9IGxlMzIocC5wYXlsb2FkKTsKICAgICAgICBpZiAocy0+bGFzdF9zdGF0dXMgPT0gMSkge3MtPnN0YXRlID0gU3BmUmVhZHk7IHJldHVybiBTcGZJc1JlYWR5O30KICAgICAgICBjb25zdCBpbnQgciA9IHJldHJ5X29yX3N0b3Aocyk7CiAgICAgICAgcmV0dXJuIHI7CiAgICB9CiAgICBpZiAoIWdwcl9iYXNpY19yZXN1bHQoJnAsICZvcGNvZGUsICZzdGF0dXMpICYmIG9wY29kZSA9PSBHUFJfT1BfQVBNX0dFVF9TUEZfU1RBVEUpIHsKICAgICAgICBzLT5lcnJvcnMrKzsKICAgICAgICBzLT5sYXN0X3N0YXR1cyA9IHN0YXR1czsKICAgICAgICByZXRyeV9vcl9zdG9wKHMpOwogICAgICAgIHJldHVybiBTcGZFcnJvcjsKICAgIH0KICAgIHMtPmlnbm9yZWQrKzsKICAgIHJldHVybiBTcGZJZ25vcmVkOwp9CgppbnQgZ3ByX3NwZl90aW1lb3V0KEdwclNwZlByb2JlICpzKQp7CiAgICBpZiAocy0+c3RhdGUgIT0gU3BmV2FpdGluZykgcmV0dXJuIFNwZklnbm9yZWQ7CiAgICBzLT50aW1lb3V0cysrOwogICAgcmV0dXJuIHJldHJ5X29yX3N0b3AocykgPT0gU3BmRG9uZSA/IFNwZkRvbmUgOiBTcGZJZ25vcmVkOwp9Cg==
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+#include "ShengGpr.h"
+
+static void put32(uint8_t *p, uint32_t v) {p[0] = (uint8_t)v; p[1] = (uint8_t)(v >> 8); p[2] = (uint8_t)(v >> 16); p[3] = (uint8_t)(v >> 24);}
+static uint32_t le32(const uint8_t *p) {return (uint32_t)p[0] | (uint32_t)p[1] << 8 | (uint32_t)p[2] << 16 | (uint32_t)p[3] << 24;}
+
+uint32_t gpr_encode(uint8_t *out, uint32_t capacity, const GprPacket *p, const void *payload, uint32_t payload_bytes)
+{
+    if (!out || !p || p->src_domain > 255u || p->dst_domain > 255u ||
+        payload_bytes > GPR_MAX_PACKET - GPR_HEADER_BYTES || (payload_bytes && !payload)) return 0;
+    const uint32_t size = GPR_HEADER_BYTES + payload_bytes;
+    if (size > capacity) return 0;
+    /* word 0: version 3:0, header size in words 7:4, packet size in bytes 31:8; word 1: destination domain 7:0, source domain 15:8 */
+    put32(out, (GPR_VERSION & 0xfu) | (GPR_HEADER_BYTES / 4) << 4 | size << 8);
+    put32(out + 4, (p->dst_domain & 0xffu) | (p->src_domain & 0xffu) << 8);
+    put32(out + 8, p->src_port);
+    put32(out + 12, p->dst_port);
+    put32(out + 16, p->token);
+    put32(out + 20, p->opcode);
+    for (uint32_t i = 0; i < payload_bytes; ++i) out[GPR_HEADER_BYTES + i] = ((const uint8_t *)payload)[i];
+    return size;
+}
+
+int gpr_decode(const uint8_t *in, uint32_t length, GprPacket *p)
+{
+    if (!in || !p || length < GPR_HEADER_BYTES) return GprShort;
+    const uint32_t w0 = le32(in), w1 = le32(in + 4);
+    p->version = w0 & 0xfu;
+    p->header_bytes = ((w0 >> 4) & 0xfu) * 4;
+    p->size = w0 >> 8;
+    if (p->version != GPR_VERSION) return GprBadVersion;
+    if (p->header_bytes < GPR_HEADER_BYTES) return GprBadHeader;
+    if (p->size < p->header_bytes || p->size > length || p->size > GPR_MAX_PACKET) return GprBadSize;
+    p->dst_domain = w1 & 0xffu;
+    p->src_domain = (w1 >> 8) & 0xffu;
+    p->src_port = le32(in + 8);
+    p->dst_port = le32(in + 12);
+    p->token = le32(in + 16);
+    p->opcode = le32(in + 20);
+    p->payload = in + p->header_bytes;
+    p->payload_bytes = p->size - p->header_bytes;
+    return GprOk;
+}
+
+int gpr_basic_result(const GprPacket *p, uint32_t *opcode, uint32_t *status)
+{
+    if (!p || !opcode || !status || p->opcode != GPR_OP_BASIC_RESULT || p->payload_bytes != 8 || !p->payload) return -1;
+    *opcode = le32(p->payload);
+    *status = le32(p->payload + 4);
+    return 0;
+}
+
+int gpr_command_init(GprCommand *c, const uint8_t *request, uint32_t length, uint32_t expected_opcode)
+{
+    if (!c) return GprBadHeader;
+    *c = (GprCommand){0};
+    GprPacket p;
+    int result = gpr_decode(request, length, &p);
+    if (result != GprOk) return result;
+    if (!expected_opcode || !p.opcode) return GprBadHeader;
+    *c = (GprCommand){p.src_domain, p.dst_domain, p.src_port, p.dst_port, p.token, p.opcode, expected_opcode};
+    return GprOk;
+}
+
+int gpr_command_matches(const GprCommand *c, const GprPacket *p)
+{
+    if (!c || !p || !c->expected_opcode || !c->opcode || p->token != c->token ||
+        p->src_domain != c->dst_domain || p->dst_domain != c->src_domain ||
+        p->src_port != c->dst_port || p->dst_port != c->src_port) return GprUnmatched;
+    /* Basic replies always carry the original command opcode, even when basic is the expected reply. */
+    if (p->opcode == GPR_OP_BASIC_RESULT) {
+        uint32_t opcode, status;
+        return !gpr_basic_result(p, &opcode, &status) && opcode == c->opcode ? GprMatchedBasic : GprUnmatched;
+    }
+    return p->opcode == c->expected_opcode ? GprMatchedResponse : GprUnmatched;
+}
+
+void gpr_spf_init(GprSpfProbe *s, uint32_t port, uint32_t max_queries)
+{
+    for (unsigned i = 0; i < sizeof *s; ++i) ((uint8_t *)s)[i] = 0;
+    s->port = port;
+    s->max_queries = max_queries;
+    s->state = SpfIdle;
+}
+
+uint32_t gpr_spf_next(GprSpfProbe *s, uint8_t out[GPR_HEADER_BYTES])
+{
+    if (s->state != SpfIdle || s->queries >= s->max_queries) return 0;
+    const GprPacket p = {.dst_domain = GPR_DOMAIN_ADSP, .src_domain = GPR_DOMAIN_APPS, .src_port = s->port, .dst_port = GPR_PORT_APM,
+                         .token = ++s->token, .opcode = GPR_OP_APM_GET_SPF_STATE};
+    s->queries++;
+    s->state = SpfWaiting;
+    return gpr_encode(out, GPR_HEADER_BYTES, &p, 0, 0);
+}
+
+static int retry_or_stop(GprSpfProbe *s)
+{
+    if (s->queries >= s->max_queries) {s->state = SpfGaveUp; return SpfDone;}
+    s->state = SpfIdle;
+    return SpfNotReady;
+}
+
+int gpr_spf_receive(GprSpfProbe *s, const uint8_t *data, uint32_t length)
+{
+    GprPacket p;
+    const GprCommand c = {GPR_DOMAIN_APPS, GPR_DOMAIN_ADSP, s->port, GPR_PORT_APM,
+                          s->token, GPR_OP_APM_GET_SPF_STATE, GPR_OP_APM_SPF_STATE};
+    if (gpr_decode(data, length, &p) != GprOk || s->state != SpfWaiting || !gpr_command_matches(&c, &p)) {
+        s->ignored++; return SpfIgnored;
+    }
+    s->last_opcode = p.opcode;
+    uint32_t opcode = 0, status = 0;
+    if (p.opcode == GPR_OP_APM_SPF_STATE && p.payload_bytes == 4) {
+        s->answers++;
+        s->last_status = le32(p.payload);
+        if (s->last_status == 1) {s->state = SpfReady; return SpfIsReady;}
+        const int r = retry_or_stop(s);
+        return r;
+    }
+    if (!gpr_basic_result(&p, &opcode, &status) && opcode == GPR_OP_APM_GET_SPF_STATE) {
+        s->errors++;
+        s->last_status = status;
+        retry_or_stop(s);
+        return SpfError;
+    }
+    s->ignored++;
+    return SpfIgnored;
+}
+
+int gpr_spf_timeout(GprSpfProbe *s)
+{
+    if (s->state != SpfWaiting) return SpfIgnored;
+    s->timeouts++;
+    return retry_or_stop(s) == SpfDone ? SpfDone : SpfIgnored;
+}

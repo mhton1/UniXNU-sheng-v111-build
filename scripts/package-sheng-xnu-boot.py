@@ -1,1 +1,82 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJQYWNrIHRoZSBzaGVuZyBVRUZJIGNhbmRpZGF0ZSBhbmQgdGhlIFVuaVhOVSBwYXlsb2FkIGludG8gb25lIGJvb3QgaW1hZ2UuCgpUaGUgdjAgY29udGFpbmVyIHdyaXR0ZW4gYnkgcGFja2FnZS1zaGVuZy1ib290LnB5IGNhcnJpZXMgZ3ppcChCb290U2hpbSArIEZEKQpwbHVzIHRoZSBhcHBlbmRlZCBEVEIuIFRoaXMgc2NyaXB0IGFkZHMgdGhlIHBheWxvYWQgRkFUIHZvbHVtZSAoVW5pWE5VCmNvbmZpZywgRGFyd2luQm9vdCwgdGhlIDQgS2lCIHNvdXJjZSBYTlUgYW5kIGl0cyBBRFQpIGFzIHRoZSBpbWFnZSdzIHJhbWRpc2suClRoZSBzdG9jayBBQkwgY29waWVzIGEgdjAgcmFtZGlzayB0byBtZW1vcnksIHJlY29yZHMgaXQgaW4gL2Nob3NlbiwgYW5kIHRoZQpmaXJtd2FyZSdzIFNoZW5nQm9vdE1lbW9yeUR4ZSBwdWJsaXNoZXMgaXQgYXMgYSByZWFkLW9ubHkgYmxvY2sgZGV2aWNlLCBzbyBubwpmbGFzaCB3cml0ZSBpcyBuZWVkZWQ6IGBmYXN0Ym9vdCBib290YCBvbmx5LgoKT3V0cHV0OiBidWlsZC9zaGVuZy9ib290L3NoZW5nLXVlZmkteG51LmltZyBhbmQgc2hlbmctdWVmaS14bnUuanNvbiAoaWdub3JlZCkuCiIiIgppbXBvcnQgaGFzaGxpYgppbXBvcnQganNvbgppbXBvcnQgb3MKaW1wb3J0IHNodXRpbAppbXBvcnQgc3RydWN0CmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCB0b21sbGliCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdCk9VVCA9IFJPT1QgLyAnYnVpbGQvc2hlbmcvYm9vdCcKS0VSTkVMID0gT1VUIC8gJ0ltYWdlLmd6LWR0YicKUEFZTE9BRCA9IE9VVCAvICdzaGVuZy11c2VyZGF0YS1wYXlsb2FkLmltZycKSU1BR0UgPSBPVVQgLyAnc2hlbmctdWVmaS14bnUuaW1nJwoKCmRlZiBzaGEyNTYocGF0aCk6CiAgICBkaWdlc3QgPSBoYXNobGliLnNoYTI1NigpCiAgICB3aXRoIHBhdGgub3BlbigncmInKSBhcyBzdHJlYW06CiAgICAgICAgZm9yIGNodW5rIGluIGl0ZXIobGFtYmRhOiBzdHJlYW0ucmVhZCgxIDw8IDIwKSwgYicnKToKICAgICAgICAgICAgZGlnZXN0LnVwZGF0ZShjaHVuaykKICAgIHJldHVybiBkaWdlc3QuaGV4ZGlnZXN0KCkKCgpkZWYgbWFpbigpOgogICAgY29uZmlnID0gdG9tbGxpYi5sb2FkcygoUk9PVCAvICd1ZWZpLXNoZW5nL1Jlc291cmNlcy9Db25maWdzL3NoZW5nLnRvbWwnKS5yZWFkX3RleHQoKSlbJ2Jvb3RfaW1hZ2UnXQogICAgZm9yIHBhdGggaW4gKEtFUk5FTCwgUEFZTE9BRCk6CiAgICAgICAgaWYgbm90IHBhdGguaXNfZmlsZSgpOgogICAgICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KGYnTWlzc2luZyBpbnB1dDoge3BhdGh9JykKICAgIHNpemUgPSBQQVlMT0FELnN0YXQoKS5zdF9zaXplCiAgICBpZiBzaXplICUgNTEyOgogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoJ1RoZSBwYXlsb2FkIG11c3QgYmUgYSB3aG9sZSBudW1iZXIgb2YgNTEyLWJ5dGUgc2VjdG9ycycpCiAgICBjb21tYW5kID0gWydweXRob24zJywgUk9PVCAvICd1ZWZpLXNoZW5nL1Jlc291cmNlcy9TY3JpcHRzL21rYm9vdGltZy5weScsCiAgICAgICAgICAgICAgICctLWtlcm5lbCcsIEtFUk5FTCwgJy0tcmFtZGlzaycsIFBBWUxPQUQsICctbycsIElNQUdFXQogICAgZm9yIGtleSBpbiAoJ2Jhc2UnLCAna2VybmVsX29mZnNldCcsICd0YWdzX29mZnNldCcsICdwYWdlc2l6ZScsICdoZWFkZXJfdmVyc2lvbicpOgogICAgICAgIGNvbW1hbmQuZXh0ZW5kKFtmJy0te2tleX0nLCBzdHIoY29uZmlnW2tleV0pXSkKICAgIHN1YnByb2Nlc3MucnVuKGNvbW1hbmQsIGNoZWNrPVRydWUpCgogICAgd2l0aCBJTUFHRS5vcGVuKCdyYicpIGFzIHN0cmVhbToKICAgICAgICBoZWFkZXIgPSBzdHJlYW0ucmVhZCg0MDk2KQogICAgICAgIGtlcm5lbF9zaXplLCBrZXJuZWxfYWRkcmVzcywgcmFtZGlza19zaXplLCBfLCBzZWNvbmRfc2l6ZSwgXywgdGFncywgcGFnZV9zaXplLCB2ZXJzaW9uLCBfID0gXAogICAgICAgICAgICBzdHJ1Y3QudW5wYWNrX2Zyb20oJzwxMEknLCBoZWFkZXIsIDgpCiAgICAgICAgaWYgKGhlYWRlcls6OF0gIT0gYidBTkRST0lEIScgb3IgcmFtZGlza19zaXplICE9IHNpemUgb3Igc2Vjb25kX3NpemUgb3IgdmVyc2lvbiAhPSBjb25maWdbJ2hlYWRlcl92ZXJzaW9uJ10KICAgICAgICAgICAgICAgIG9yIHBhZ2Vfc2l6ZSAhPSBjb25maWdbJ3BhZ2VzaXplJ10pOgogICAgICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KCdCb290IGltYWdlIGhlYWRlciBkb2VzIG5vdCBkZXNjcmliZSB0aGUga2VybmVsIGFuZCByYW1kaXNrJykKICAgICAgICBrZXJuZWxfcGFnZXMgPSAtKC1rZXJuZWxfc2l6ZSAvLyBwYWdlX3NpemUpCiAgICAgICAgc3RyZWFtLnNlZWsocGFnZV9zaXplKQogICAgICAgIGlmIHN0cmVhbS5yZWFkKGtlcm5lbF9zaXplKSAhPSBLRVJORUwucmVhZF9ieXRlcygpOgogICAgICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KCdLZXJuZWwgYnl0ZXMgZGlmZmVyJykKICAgICAgICBzdHJlYW0uc2VlayhwYWdlX3NpemUgKiAoMSArIGtlcm5lbF9wYWdlcykpCiAgICAgICAgZGlnZXN0ID0gaGFzaGxpYi5zaGEyNTYoKQogICAgICAgIHJlbWFpbmluZyA9IHJhbWRpc2tfc2l6ZQogICAgICAgIHdoaWxlIHJlbWFpbmluZzoKICAgICAgICAgICAgY2h1bmsgPSBzdHJlYW0ucmVhZChtaW4ocmVtYWluaW5nLCAxIDw8IDIwKSkKICAgICAgICAgICAgaWYgbm90IGNodW5rOgogICAgICAgICAgICAgICAgcmFpc2UgU3lzdGVtRXhpdCgnQm9vdCBpbWFnZSBlbmRzIGluc2lkZSB0aGUgcmFtZGlzaycpCiAgICAgICAgICAgIGRpZ2VzdC51cGRhdGUoY2h1bmspCiAgICAgICAgICAgIHJlbWFpbmluZyAtPSBsZW4oY2h1bmspCiAgICBwYXlsb2FkX2hhc2ggPSBzaGEyNTYoUEFZTE9BRCkKICAgIGlmIGRpZ2VzdC5oZXhkaWdlc3QoKSAhPSBwYXlsb2FkX2hhc2g6CiAgICAgICAgcmFpc2UgU3lzdGVtRXhpdCgnUmFtZGlzayBieXRlcyBkaWZmZXIgZnJvbSB0aGUgcGF5bG9hZCcpCiAgICByZXBvcnQgPSB7J2ltYWdlX3NoYTI1Nic6IHNoYTI1NihJTUFHRSksICdpbWFnZV9ieXRlcyc6IElNQUdFLnN0YXQoKS5zdF9zaXplLAogICAgICAgICAgICAgICdrZXJuZWxfc2hhMjU2Jzogc2hhMjU2KEtFUk5FTCksICdwYXlsb2FkX3NoYTI1Nic6IHBheWxvYWRfaGFzaCwgJ3BheWxvYWRfYnl0ZXMnOiBzaXplLAogICAgICAgICAgICAgICdoZWFkZXJfdmVyc2lvbic6IHZlcnNpb24sICdoYXJkd2FyZV90ZXN0ZWQnOiBGYWxzZX0KICAgIChPVVQgLyAnc2hlbmctdWVmaS14bnUuanNvbicpLndyaXRlX3RleHQoanNvbi5kdW1wcyhyZXBvcnQsIGluZGVudD0yKSArICdcbicpCiAgICBwcmludChqc29uLmR1bXBzKHJlcG9ydCwgaW5kZW50PTIpKQoKCmlmIF9fbmFtZV9fID09ICdfX21haW5fXyc6CiAgICBtYWluKCkK
+#!/usr/bin/env python3
+"""Pack the sheng UEFI candidate and the UniXNU payload into one boot image.
+
+The v0 container written by package-sheng-boot.py carries gzip(BootShim + FD)
+plus the appended DTB. This script adds the payload FAT volume (UniXNU
+config, DarwinBoot, the 4 KiB source XNU and its ADT) as the image's ramdisk.
+The stock ABL copies a v0 ramdisk to memory, records it in /chosen, and the
+firmware's ShengBootMemoryDxe publishes it as a read-only block device, so no
+flash write is needed: `fastboot boot` only.
+
+Output: build/sheng/boot/sheng-uefi-xnu.img and sheng-uefi-xnu.json (ignored).
+"""
+import hashlib
+import json
+import os
+import shutil
+import struct
+import subprocess
+import tomllib
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / 'build/sheng/boot'
+KERNEL = OUT / 'Image.gz-dtb'
+PAYLOAD = OUT / 'sheng-userdata-payload.img'
+IMAGE = OUT / 'sheng-uefi-xnu.img'
+
+
+def sha256(path):
+    digest = hashlib.sha256()
+    with path.open('rb') as stream:
+        for chunk in iter(lambda: stream.read(1 << 20), b''):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+
+def main():
+    config = tomllib.loads((ROOT / 'uefi-sheng/Resources/Configs/sheng.toml').read_text())['boot_image']
+    for path in (KERNEL, PAYLOAD):
+        if not path.is_file():
+            raise SystemExit(f'Missing input: {path}')
+    size = PAYLOAD.stat().st_size
+    if size % 512:
+        raise SystemExit('The payload must be a whole number of 512-byte sectors')
+    command = ['python3', ROOT / 'uefi-sheng/Resources/Scripts/mkbootimg.py',
+               '--kernel', KERNEL, '--ramdisk', PAYLOAD, '-o', IMAGE]
+    for key in ('base', 'kernel_offset', 'tags_offset', 'pagesize', 'header_version'):
+        command.extend([f'--{key}', str(config[key])])
+    subprocess.run(command, check=True)
+
+    with IMAGE.open('rb') as stream:
+        header = stream.read(4096)
+        kernel_size, kernel_address, ramdisk_size, _, second_size, _, tags, page_size, version, _ = \
+            struct.unpack_from('<10I', header, 8)
+        if (header[:8] != b'ANDROID!' or ramdisk_size != size or second_size or version != config['header_version']
+                or page_size != config['pagesize']):
+            raise SystemExit('Boot image header does not describe the kernel and ramdisk')
+        kernel_pages = -(-kernel_size // page_size)
+        stream.seek(page_size)
+        if stream.read(kernel_size) != KERNEL.read_bytes():
+            raise SystemExit('Kernel bytes differ')
+        stream.seek(page_size * (1 + kernel_pages))
+        digest = hashlib.sha256()
+        remaining = ramdisk_size
+        while remaining:
+            chunk = stream.read(min(remaining, 1 << 20))
+            if not chunk:
+                raise SystemExit('Boot image ends inside the ramdisk')
+            digest.update(chunk)
+            remaining -= len(chunk)
+    payload_hash = sha256(PAYLOAD)
+    if digest.hexdigest() != payload_hash:
+        raise SystemExit('Ramdisk bytes differ from the payload')
+    report = {'image_sha256': sha256(IMAGE), 'image_bytes': IMAGE.stat().st_size,
+              'kernel_sha256': sha256(KERNEL), 'payload_sha256': payload_hash, 'payload_bytes': size,
+              'header_version': version, 'hardware_tested': False}
+    (OUT / 'sheng-uefi-xnu.json').write_text(json.dumps(report, indent=2) + '\n')
+    print(json.dumps(report, indent=2))
+
+
+if __name__ == '__main__':
+    main()

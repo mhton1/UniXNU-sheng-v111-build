@@ -1,1 +1,90 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJBZGQgdGhlIEdNVSBraXQgYW5kIGZpcm13YXJlIHBsYW5uZXIgb2JqZWN0cyB0byB0aGUgTmF0aXZlQWRyZW5vIGFyY2hpdmUuIiIiCmltcG9ydCBoYXNobGliLCBqc29uLCBzdWJwcm9jZXNzLCBzeXMKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmZyb20ga2VybmVsX3RhcmdldCBpbXBvcnQgVFJJUExFClJPT1QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpjX3JlY2lwZSA9IGpzb24ubG9hZHMoKFJPT1QgLyAnYnVpbGQveG51L2lvcy1vYmovREVWRUxPUE1FTlRfQVJNNjRfQkNNMjgzNy9ic2QvREVWRUxPUE1FTlQvYnNkX2luaXQuby5qc29uJykucmVhZF90ZXh0KCkuc3RyaXAoKS5yc3RyaXAoJywnKSkKY3h4X3JlY2lwZSA9IGpzb24ubG9hZHMoKFJPT1QgLyAnYnVpbGQveG51L2lvcy1vYmovREVWRUxPUE1FTlRfQVJNNjRfQkNNMjgzNy9pb2tpdC9ERVZFTE9QTUVOVC9JT1BsYXRmb3JtRXhwZXJ0LmNwby5qc29uJykucmVhZF90ZXh0KCkuc3RyaXAoKS5yc3RyaXAoJywnKSkKb3V0ID0gUk9PVCAvICdidWlsZC9hZHJlbm83NDAnCm91dC5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCnNvdXJjZXMgPSBbUk9PVCAvICdraXRzL1NtODU1MFBsYXRmb3JtJyAvIG5hbWUgZm9yIG5hbWUgaW4gKCdTaGVuZ0dtdS5jJywgJ1NoZW5nR211Q29tbWFuZERiLmMnKV0Kc291cmNlcyArPSBbUk9PVCAvICdraXRzL3NoZW5nL1NoZW5nR211Vm90ZXMuYyddCnNvdXJjZXMgKz0gW1JPT1QgLyAna2l0cy9BZHJlbm9GaXJtd2FyZScgLyBuYW1lIGZvciBuYW1lIGluCiAgICAgICAgICAgICgnQWRyZW5vSGZpLmMnLCAnQWRyZW5vSGZpU3RhcnR1cC5jJywgJ0FkcmVub0hmaVZvdGVzLmMnLCAnQWRyZW5vRmlybXdhcmUuYycpXQojIFRoZSBTTU1VIGNvbnRleHQvc3RyZWFtL2xpdmUtdGFibGUga2l0IGFuZCB0aGUgUE00IHBhY2tldCBlbmNvZGVyIHRoZSBkcml2ZXIgY2FsbHMgaW50by4Kc291cmNlcyArPSBzb3J0ZWQocCBmb3IgcCBpbiAoUk9PVCAvICdraXRzL0FybVNtbXU0SycpLmdsb2IoJ0FybVNtbXU0SyouYycpKQpzb3VyY2VzICs9IFtST09UIC8gJ2tpdHMvQWRyZW5vUE00L0FkcmVub1BNNC5jJ10Kb2JqZWN0cyA9IFtdCnRyYWNlX2hhc2ggPSBoYXNobGliLnNoYTI1NigpCmZvciBwYXRoIGluIHNvcnRlZCgoUk9PVCAvICJkcml2ZXJzL0FkcmVubzc0MCIpLmdsb2IoIk5hdGl2ZSoiKSk6CiAgICBpZiBwYXRoLmlzX2ZpbGUoKToKICAgICAgICB0cmFjZV9oYXNoLnVwZGF0ZShwYXRoLm5hbWUuZW5jb2RlKCkpOyB0cmFjZV9oYXNoLnVwZGF0ZShwYXRoLnJlYWRfYnl0ZXMoKSkKdHJhY2VfaWQgPSB0cmFjZV9oYXNoLmhleGRpZ2VzdCgpWzoxNl0KKG91dCAvICdncHUtdHJhY2UtYnVpbGQuanNvbicpLndyaXRlX3RleHQoanNvbi5kdW1wcyh7CiAgICAnc291cmNlX3NoYTI1Nic6IHRyYWNlX2hhc2guaGV4ZGlnZXN0KCksICd0cmFjZV9zb3VyY2VfaWQnOiB0cmFjZV9pZCwgJ3RhcmdldCc6IFRSSVBMRSwKfSwgaW5kZW50PTIpKydcbicpCnNvdXJjZXMgKz0gc29ydGVkKHAgZm9yIHAgaW4gKFJPT1QgLyAnZHJpdmVycy9BZHJlbm83NDAnKS5nbG9iKCdOYXRpdmVBZHJlbm8qLmNwcCcpCiAgICAgICAgICAgICAgICAgIGlmIHAubmFtZSBub3QgaW4gKCdOYXRpdmVBZHJlbm9DbGllbnQuY3BwJywgJ05hdGl2ZUFkcmVub1NlcnZpY2UuY3BwJywgJ05hdGl2ZUFkcmVub0FjY2VsZXJhdG9yLmNwcCcpKQojIE5hdGl2ZUFkcmVub0FjY2VsZXJhdG9yLmNwcCBpcyBidWlsdCBzdGFnZWQgYnkgYnVpbGQtYWRyZW5vNzQwLWFjY2VsZXJhdG9yLnB5IChpdHMgaW5pdGlhbGl6ZXIgbXVzdCBub3QgcnVuIGF0IGJvb3QpLgojIE5hdGl2ZUFkcmVub1NlcnZpY2UuY3BwIGlzIHRoZSBhcmNoaXZlJ3MgTmF0aXZlQWRyZW5vLm8gZnJvbSBidWlsZC1hcm0tZHJpdmVyLnB5OyBzdGFydCBmcm9tIHRoYXQgb2JqZWN0IG9ubHkuCmZvciBzb3VyY2UgaW4gc291cmNlczoKICAgIHJlY2lwZSA9IGNfcmVjaXBlIGlmIHNvdXJjZS5zdWZmaXggPT0gJy5jJyBlbHNlIGN4eF9yZWNpcGUKICAgIG9iaiA9IG91dCAvIChzb3VyY2Uuc3RlbSArICgnLmtpdC5vJyBpZiBzb3VyY2Uuc3VmZml4ID09ICcuYycgZWxzZSAnLm8nKSkKICAgIGNvbW1hbmQsIGkgPSBbXSwgMAogICAgd2hpbGUgaSA8IGxlbihyZWNpcGVbJ2FyZ3VtZW50cyddKToKICAgICAgICB2YWx1ZSA9IHJlY2lwZVsnYXJndW1lbnRzJ11baV0KICAgICAgICBpZiB2YWx1ZSA9PSByZWNpcGVbJ2ZpbGUnXToKICAgICAgICAgICAgY29tbWFuZC5hcHBlbmQoc3RyKHNvdXJjZSkpCiAgICAgICAgZWxpZiB2YWx1ZSA9PSAnLW8nOgogICAgICAgICAgICBjb21tYW5kICs9IFsnLW8nLCBzdHIob2JqKV0KICAgICAgICAgICAgaSArPSAxCiAgICAgICAgZWxpZiB2YWx1ZSBpbiAoJy1NRicsICctTUonKToKICAgICAgICAgICAgaSArPSAxCiAgICAgICAgZWxpZiB2YWx1ZSA9PSAnLVhjbGFuZycgYW5kIHJlY2lwZVsnYXJndW1lbnRzJ11baSArIDFdLnN0YXJ0c3dpdGgoJy1XJyk6CiAgICAgICAgICAgIGkgKz0gMQogICAgICAgIGVsaWYgbm90IHZhbHVlLnN0YXJ0c3dpdGgoJy1XJykgYW5kIHZhbHVlIG5vdCBpbiAoJy1NRCcsICctTVAnKToKICAgICAgICAgICAgY29tbWFuZC5hcHBlbmQodmFsdWUpCiAgICAgICAgaSArPSAxCiAgICBjb21tYW5kICs9IFsnLUknLCBzdHIoUk9PVCAvICdraXRzL3NoZW5nJyksICctSScsIHN0cihST09UIC8gJ2tpdHMvU204NTUwUGxhdGZvcm0nKSwgJy1JJywgc3RyKFJPT1QgLyAna2l0cy9BZHJlbm9GaXJtd2FyZScpLAogICAgICAgICAgICAgICAgJy1JJywgc3RyKFJPT1QgLyAnYnVpbGQvc2hlbmctZ211JyksICctSScsIHN0cihST09UIC8gJ2J1aWxkL3NoZW5nLWdwdS1zbW11JyksICctSScsIHN0cihST09UIC8gJ2tpdHMvQWRyZW5vUE00JyksICctSScsIHN0cihST09UIC8gJ2tpdHMvQXJtU21tdTRLJyksICctSScsIHN0cihST09UIC8gJy5jYWNoZS94bnUtd29yay9vc2ZtaycpLAogICAgICAgICAgICAgICAgJy1ETkFUSVZFX0dQVV9CVUlMRF9JRD0weCcgKyB0cmFjZV9pZCArICdVTEwnLCAnLUknLCBzdHIoUk9PVCAvICdkcml2ZXJzL0FkcmVubzc0MCcpLCAnLUknLCBzdHIoUk9PVCAvICdidWlsZC9hZHJlbm83NDAvaW5jbHVkZScpLCAnLVdhbGwnLCAnLVdleHRyYScsICctV2Vycm9yJywKICAgICAgICAgICAgICAgICctV25vLXVudXNlZC1wYXJhbWV0ZXInLCAnLVduby1pbmNvbXBhdGlibGUtc3lzcm9vdCcsICctV25vLWM5OS1kZXNpZ25hdG9yJywKICAgICAgICAgICAgICAgICctV25vLXJlb3JkZXItaW5pdC1saXN0JywgJy1Xbm8tZGVwcmVjYXRlZC1lbnVtLWVudW0tY29udmVyc2lvbicsCiAgICAgICAgICAgICAgICAnLVduby11bm5lY2Vzc2FyeS12aXJ0dWFsLXNwZWNpZmllciddCiAgICByZXN1bHQgPSBzdWJwcm9jZXNzLnJ1bihjb21tYW5kLCBjd2Q9cmVjaXBlWydkaXJlY3RvcnknXSwgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgdGV4dD1UcnVlKQogICAgaWYgcmVzdWx0LnJldHVybmNvZGU6CiAgICAgICAgc3lzLmV4aXQoc3RyKHNvdXJjZSkgKyAnOlxuJyArIHJlc3VsdC5zdGRlcnJbLTI1MDA6XSkKICAgIG9iamVjdHMuYXBwZW5kKG9iaikKIyBHTVUgYW5kIFNRRSBmaXJtd2FyZSBhcyBzdHJvbmcgZGVmaW5pdGlvbnMgb3ZlciBOYXRpdmVBZHJlbm9GaXJtd2FyZURlZmF1bHRzLmNwcCdzIHdlYWsgZW1wdHkgb25lcy4gVGhlIGJ5dGVzIGNvbWUKIyBmcm9tIHRoZSBpZ25vcmVkIGxvY2FsIGNvcGllcyBhbmQgbXVzdCBtYXRjaCB0aGUgcGlucyBpbiBzY3JpcHRzL2RhdGEvYWRyZW5vLWlucHV0cy5qc29uOyBub3RoaW5nIGhlcmUgZW50ZXJzIEdpdC4KaW1wb3J0IGhhc2hsaWIKcGlucyA9IGpzb24ubG9hZHMoKFJPT1QgLyAnc2NyaXB0cy9kYXRhL2FkcmVuby1pbnB1dHMuanNvbicpLnJlYWRfdGV4dCgpKVsnZmlybXdhcmUnXVsnZmlsZXMnXQpsb2NhbCA9IFJPT1QgLyAnLmNhY2hlL2Zpcm13YXJlL3NoZW5nLWdwdScKZW1iZWRkZWQgPSBbKCdfbmF0aXZlX2FkcmVub19maXJtd2FyZV9pbWFnZScsICdxY29tL2dtdV9nZW43MDIwMC5iaW4nKSwKICAgICAgICAgICAgKCdfbmF0aXZlX2FkcmVub19zcWVfZmlybXdhcmVfaW1hZ2UnLCAncWNvbS9hNzQwX3NxZS5mdycpLAogICAgICAgICAgICAoJ19uYXRpdmVfYWRyZW5vX3phcF9pbWFnZScsICdxY29tL3NtODU1MC9zaGVuZy9hNzQwX3phcC5tYm4nKV0KYXNzZW1ibHkgPSBbJy5zZWN0aW9uIF9fREFUQV9DT05TVCxfX2NvbnN0J10KZm9yIGxhYmVsLCBrZXkgaW4gZW1iZWRkZWQ6CiAgICBwYXRoID0gbG9jYWwgLyBrZXkKICAgIGJsb2IgPSBwYXRoLnJlYWRfYnl0ZXMoKSBpZiBwYXRoLmlzX2ZpbGUoKSBlbHNlIGInJwogICAgaWYgbGVuKGJsb2IpICE9IHBpbnNba2V5XVsnYnl0ZXMnXSBvciBoYXNobGliLnNoYTI1NihibG9iKS5oZXhkaWdlc3QoKSAhPSBwaW5zW2tleV1bJ3NoYTI1NiddOgogICAgICAgIHN5cy5leGl0KCdmaXJtd2FyZSAlcyBpcyBtaXNzaW5nIG9yIGRvZXMgbm90IG1hdGNoIGl0cyBwaW4nICUga2V5KQogICAgYXNzZW1ibHkgKz0gWycucDJhbGlnbiAxMicsICcuZ2xvYmwgJyArIGxhYmVsLCBsYWJlbCArICc6JywgJy5pbmNiaW4gJyArIGpzb24uZHVtcHMoc3RyKHBhdGgpKSwgbGFiZWwgKyAnX2VuZDonLAogICAgICAgICAgICAgICAgICcucDJhbGlnbiAzJywgJy5nbG9ibCAnICsgbGFiZWwgKyAnX3NpemUnLCBsYWJlbCArICdfc2l6ZTonLCAnLnF1YWQgJyArIGxhYmVsICsgJ19lbmQtJyArIGxhYmVsXQoob3V0IC8gJ2Zpcm13YXJlLlMnKS53cml0ZV90ZXh0KCdcbicuam9pbihhc3NlbWJseSkgKyAnXG4nKQpzdWJwcm9jZXNzLnJ1bihbJ3hjcnVuJywgJ2NsYW5nJywgJy10YXJnZXQnLCBUUklQTEUsICctV25vLWluY29tcGF0aWJsZS1zeXNyb290JywgJy1jJywgb3V0IC8gJ2Zpcm13YXJlLlMnLAogICAgICAgICAgICAgICAgJy1vJywgb3V0IC8gJ2Zpcm13YXJlLm8nXSwgY2hlY2s9VHJ1ZSkKb2JqZWN0cy5hcHBlbmQob3V0IC8gJ2Zpcm13YXJlLm8nKQphcmNoaXZlID0gb3V0IC8gJ2xpYkFkcmVubzc0MC5hJwpzdWJwcm9jZXNzLnJ1bihbJ3hjcnVuJywgJ2FyJywgJ3JjcycsIGFyY2hpdmUsICpvYmplY3RzXSwgY2hlY2s9VHJ1ZSkKZGVmaW5lZCA9IHN1YnByb2Nlc3MucnVuKFsneGNydW4nLCAnbm0nLCAnLWcnLCBhcmNoaXZlXSwgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgdGV4dD1UcnVlKS5zdGRvdXQKbWlzc2luZyA9IFtzIGZvciBzIGluICgnX1NoZW5nR211Q29sZFN0YXJ0JywgJ19TaGVuZ0dtdUJ1aWxkU3RhcnR1cCcsCiAgICAgICAgICAgICAgICAgICAgICAgJ19TaGVuZ0dtdUNvbW1hbmREYklucHV0cycsICdfQWRyZW5vRmlybXdhcmVQbGFuR211JywKICAgICAgICAgICAgICAgICAgICAgICAnX0FybVNtbXU0S0F0dGFjaFN0cmVhbXMnLCAnX0FybVNtbXU0S0JpbmRNbWlvJywgJ19BZHJlbm9QTTRUeXBlNycsCiAgICAgICAgICAgICAgICAgICAgICAgJ19OYXRpdmVBZHJlbm9HbXVDb250ZXh0QnJpbmd1cCcpCiAgICAgICAgICAgaWYgKCcgVCAnICsgcykgbm90IGluIGRlZmluZWQgYW5kICgnIFMgJyArIHMpIG5vdCBpbiBkZWZpbmVkXQppZiBtaXNzaW5nOgogICAgc3lzLmV4aXQoJ1JlcXVpcmVkIGtpdCBkZWZpbml0aW9ucyBhYnNlbnQ6ICcgKyAnLCAnLmpvaW4obWlzc2luZykpCnByaW50KCdQQVNTOiAlZCBraXQgb2JqZWN0cyBhcmNoaXZlZCB3aXRoIGFsbCBlaWdodCByZXF1aXJlZCBkZWZpbml0aW9ucyBwcmVzZW50JwogICAgICAlIGxlbihvYmplY3RzKSkK
+#!/usr/bin/env python3
+"""Add the GMU kit and firmware planner objects to the NativeAdreno archive."""
+import hashlib, json, subprocess, sys
+from pathlib import Path
+from kernel_target import TRIPLE
+ROOT = Path(__file__).resolve().parents[1]
+c_recipe = json.loads((ROOT / 'build/xnu/ios-obj/DEVELOPMENT_ARM64_BCM2837/bsd/DEVELOPMENT/bsd_init.o.json').read_text().strip().rstrip(','))
+cxx_recipe = json.loads((ROOT / 'build/xnu/ios-obj/DEVELOPMENT_ARM64_BCM2837/iokit/DEVELOPMENT/IOPlatformExpert.cpo.json').read_text().strip().rstrip(','))
+out = ROOT / 'build/adreno740'
+out.mkdir(parents=True, exist_ok=True)
+sources = [ROOT / 'kits/Sm8550Platform' / name for name in ('ShengGmu.c', 'ShengGmuCommandDb.c')]
+sources += [ROOT / 'kits/sheng/ShengGmuVotes.c']
+sources += [ROOT / 'kits/AdrenoFirmware' / name for name in
+            ('AdrenoHfi.c', 'AdrenoHfiStartup.c', 'AdrenoHfiVotes.c', 'AdrenoFirmware.c')]
+# The SMMU context/stream/live-table kit and the PM4 packet encoder the driver calls into.
+sources += sorted(p for p in (ROOT / 'kits/ArmSmmu4K').glob('ArmSmmu4K*.c'))
+sources += [ROOT / 'kits/AdrenoPM4/AdrenoPM4.c']
+objects = []
+trace_hash = hashlib.sha256()
+for path in sorted((ROOT / "drivers/Adreno740").glob("Native*")):
+    if path.is_file():
+        trace_hash.update(path.name.encode()); trace_hash.update(path.read_bytes())
+trace_id = trace_hash.hexdigest()[:16]
+(out / 'gpu-trace-build.json').write_text(json.dumps({
+    'source_sha256': trace_hash.hexdigest(), 'trace_source_id': trace_id, 'target': TRIPLE,
+}, indent=2)+'\n')
+sources += sorted(p for p in (ROOT / 'drivers/Adreno740').glob('NativeAdreno*.cpp')
+                  if p.name not in ('NativeAdrenoClient.cpp', 'NativeAdrenoService.cpp', 'NativeAdrenoAccelerator.cpp'))
+# NativeAdrenoAccelerator.cpp is built staged by build-adreno740-accelerator.py (its initializer must not run at boot).
+# NativeAdrenoService.cpp is the archive's NativeAdreno.o from build-arm-driver.py; start from that object only.
+for source in sources:
+    recipe = c_recipe if source.suffix == '.c' else cxx_recipe
+    obj = out / (source.stem + ('.kit.o' if source.suffix == '.c' else '.o'))
+    command, i = [], 0
+    while i < len(recipe['arguments']):
+        value = recipe['arguments'][i]
+        if value == recipe['file']:
+            command.append(str(source))
+        elif value == '-o':
+            command += ['-o', str(obj)]
+            i += 1
+        elif value in ('-MF', '-MJ'):
+            i += 1
+        elif value == '-Xclang' and recipe['arguments'][i + 1].startswith('-W'):
+            i += 1
+        elif not value.startswith('-W') and value not in ('-MD', '-MP'):
+            command.append(value)
+        i += 1
+    command += ['-I', str(ROOT / 'kits/sheng'), '-I', str(ROOT / 'kits/Sm8550Platform'), '-I', str(ROOT / 'kits/AdrenoFirmware'),
+                '-I', str(ROOT / 'build/sheng-gmu'), '-I', str(ROOT / 'build/sheng-gpu-smmu'), '-I', str(ROOT / 'kits/AdrenoPM4'), '-I', str(ROOT / 'kits/ArmSmmu4K'), '-I', str(ROOT / '.cache/xnu-work/osfmk'),
+                '-DNATIVE_GPU_BUILD_ID=0x' + trace_id + 'ULL', '-I', str(ROOT / 'drivers/Adreno740'), '-I', str(ROOT / 'build/adreno740/include'), '-Wall', '-Wextra', '-Werror',
+                '-Wno-unused-parameter', '-Wno-incompatible-sysroot', '-Wno-c99-designator',
+                '-Wno-reorder-init-list', '-Wno-deprecated-enum-enum-conversion',
+                '-Wno-unnecessary-virtual-specifier']
+    result = subprocess.run(command, cwd=recipe['directory'], capture_output=True, text=True)
+    if result.returncode:
+        sys.exit(str(source) + ':\n' + result.stderr[-2500:])
+    objects.append(obj)
+# GMU and SQE firmware as strong definitions over NativeAdrenoFirmwareDefaults.cpp's weak empty ones. The bytes come
+# from the ignored local copies and must match the pins in scripts/data/adreno-inputs.json; nothing here enters Git.
+import hashlib
+pins = json.loads((ROOT / 'scripts/data/adreno-inputs.json').read_text())['firmware']['files']
+local = ROOT / '.cache/firmware/sheng-gpu'
+embedded = [('_native_adreno_firmware_image', 'qcom/gmu_gen70200.bin'),
+            ('_native_adreno_sqe_firmware_image', 'qcom/a740_sqe.fw'),
+            ('_native_adreno_zap_image', 'qcom/sm8550/sheng/a740_zap.mbn')]
+assembly = ['.section __DATA_CONST,__const']
+for label, key in embedded:
+    path = local / key
+    blob = path.read_bytes() if path.is_file() else b''
+    if len(blob) != pins[key]['bytes'] or hashlib.sha256(blob).hexdigest() != pins[key]['sha256']:
+        sys.exit('firmware %s is missing or does not match its pin' % key)
+    assembly += ['.p2align 12', '.globl ' + label, label + ':', '.incbin ' + json.dumps(str(path)), label + '_end:',
+                 '.p2align 3', '.globl ' + label + '_size', label + '_size:', '.quad ' + label + '_end-' + label]
+(out / 'firmware.S').write_text('\n'.join(assembly) + '\n')
+subprocess.run(['xcrun', 'clang', '-target', TRIPLE, '-Wno-incompatible-sysroot', '-c', out / 'firmware.S',
+                '-o', out / 'firmware.o'], check=True)
+objects.append(out / 'firmware.o')
+archive = out / 'libAdreno740.a'
+subprocess.run(['xcrun', 'ar', 'rcs', archive, *objects], check=True)
+defined = subprocess.run(['xcrun', 'nm', '-g', archive], capture_output=True, text=True).stdout
+missing = [s for s in ('_ShengGmuColdStart', '_ShengGmuBuildStartup',
+                       '_ShengGmuCommandDbInputs', '_AdrenoFirmwarePlanGmu',
+                       '_ArmSmmu4KAttachStreams', '_ArmSmmu4KBindMmio', '_AdrenoPM4Type7',
+                       '_NativeAdrenoGmuContextBringup')
+           if (' T ' + s) not in defined and (' S ' + s) not in defined]
+if missing:
+    sys.exit('Required kit definitions absent: ' + ', '.join(missing))
+print('PASS: %d kit objects archived with all eight required definitions present'
+      % len(objects))

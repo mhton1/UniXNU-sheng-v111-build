@@ -1,1 +1,38 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gRXhlcmNpc2UgdW5jaGFuZ2VkIG9yaWdpbmFsIGZyYW1lYnVmZmVyIG1hcnNoYWxpbmcuIE5vIHJlbmRlcmVkLWZyYW1lIGNsYWltLgojaW5jbHVkZSA8ZGxmY24uaD4KI2luY2x1ZGUgPHN0ZGludC5oPgojaW5jbHVkZSA8c3RyaW5nLmg+CiNpbmNsdWRlIDx1bmlzdGQuaD4Kc3RydWN0IFNpemUge2RvdWJsZSB3aWR0aCxoZWlnaHQ7fTsKc3RhdGljX2Fzc2VydChzaXplb2YoU2l6ZSk9PTE2LCJRdWFsaWZpZWQgb3JpZ2luYWwgQVJNNjQgQ0dTaXplIG91dHB1dCIpOwpzdGF0aWMgdWludDY0X3QgcmVzdWx0WzE2XTsKaW50IG1haW4oKSB7CiAgICByZXN1bHRbMF09MHg0NjQyNTA1NDtyZXN1bHRbMV09MTtyZXN1bHRbMl09Z2V0cGFnZXNpemUoKTtyZXN1bHRbM109c3lzY29uZihfU0NfUEFHRVNJWkUpOwogICAgcmVzdWx0WzZdPXJlc3VsdFs4XT1yZXN1bHRbMTFdPXJlc3VsdFsxM109VUlOVDY0X01BWDtyZXN1bHRbMTRdPTE7CiAgICB2b2lkICpsaWJyYXJ5PWRsb3BlbigiL1N5c3RlbS9MaWJyYXJ5L1ByaXZhdGVGcmFtZXdvcmtzL0lPTW9iaWxlRnJhbWVidWZmZXIuZnJhbWV3b3JrL0lPTW9iaWxlRnJhbWVidWZmZXIiLFJUTERfTk9XfFJUTERfTE9DQUwpOwogICAgcmVzdWx0WzRdPWxpYnJhcnkhPW51bGxwdHI7CiAgICB1c2luZyBNYWluPWludCAoKikodm9pZCAqKik7dXNpbmcgR2VvbWV0cnk9aW50ICgqKSh2b2lkICosU2l6ZSAqKTsKICAgIHVzaW5nIEJlZ2luPWludCAoKikodm9pZCAqLHVpbnQzMl90ICopO3VzaW5nIEVuZD1pbnQgKCopKHZvaWQgKik7CiAgICBNYWluIG1haW5EaXNwbGF5PWxpYnJhcnk/cmVpbnRlcnByZXRfY2FzdDxNYWluPihkbHN5bShsaWJyYXJ5LCJJT01vYmlsZUZyYW1lYnVmZmVyR2V0TWFpbkRpc3BsYXkiKSk6bnVsbHB0cjsKICAgIEdlb21ldHJ5IGdlb21ldHJ5PWxpYnJhcnk/cmVpbnRlcnByZXRfY2FzdDxHZW9tZXRyeT4oZGxzeW0obGlicmFyeSwiSU9Nb2JpbGVGcmFtZWJ1ZmZlckdldERpc3BsYXlTaXplIikpOm51bGxwdHI7CiAgICBCZWdpbiBiZWdpbj1saWJyYXJ5P3JlaW50ZXJwcmV0X2Nhc3Q8QmVnaW4+KGRsc3ltKGxpYnJhcnksIklPTW9iaWxlRnJhbWVidWZmZXJTd2FwQmVnaW4iKSk6bnVsbHB0cjsKICAgIEVuZCBlbmQ9bGlicmFyeT9yZWludGVycHJldF9jYXN0PEVuZD4oZGxzeW0obGlicmFyeSwiSU9Nb2JpbGVGcmFtZWJ1ZmZlclN3YXBFbmQiKSk6bnVsbHB0cjsKICAgIHJlc3VsdFs1XT1tYWluRGlzcGxheSAmJiBnZW9tZXRyeSAmJiBiZWdpbiAmJiBlbmQ7CiAgICBpZihyZXN1bHRbNV0pIHsKICAgICAgICB2b2lkICpkaXNwbGF5PW51bGxwdHI7cmVzdWx0WzZdPSh1aW50MzJfdCltYWluRGlzcGxheSgmZGlzcGxheSk7cmVzdWx0WzddPSh1aW50cHRyX3QpZGlzcGxheTtyZXN1bHRbMTRdPTI7CiAgICAgICAgaWYoIXJlc3VsdFs2XSAmJiBkaXNwbGF5KSB7CiAgICAgICAgICAgIFNpemUgc2l6ZT17fTtyZXN1bHRbOF09KHVpbnQzMl90KWdlb21ldHJ5KGRpc3BsYXksJnNpemUpOwogICAgICAgICAgICBtZW1jcHkoJnJlc3VsdFs5XSwmc2l6ZS53aWR0aCw4KTttZW1jcHkoJnJlc3VsdFsxMF0sJnNpemUuaGVpZ2h0LDgpO3Jlc3VsdFsxNF09MzsKICAgICAgICAgICAgaWYoIXJlc3VsdFs4XSkgewogICAgICAgICAgICAgICAgdWludDMyX3QgdG9rZW49MDtyZXN1bHRbMTFdPSh1aW50MzJfdCliZWdpbihkaXNwbGF5LCZ0b2tlbik7cmVzdWx0WzEyXT10b2tlbjtyZXN1bHRbMTRdPTQ7CiNpZiBGUkFNRUJVRkZFUl9QUk9UT0NPTF9FTVBUWV9FTkQKICAgICAgICAgICAgICAgIGlmKCFyZXN1bHRbMTFdKSB7cmVzdWx0WzEzXT0odWludDMyX3QpZW5kKGRpc3BsYXkpO3Jlc3VsdFsxNF09NTt9CiNlbmRpZgogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQogICAgcmVnaXN0ZXIgY29uc3QgdWludDY0X3QgKnBvaW50ZXIgX19hc21fXygieDE5Iik9cmVzdWx0OwogICAgX19hc21fXyB2b2xhdGlsZSgiYnJrICMwIiA6IDogInIiKHBvaW50ZXIpIDogIm1lbW9yeSIpOwogICAgX19idWlsdGluX3VucmVhY2hhYmxlKCk7Cn0K
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Exercise unchanged original framebuffer marshaling. No rendered-frame claim.
+#include <dlfcn.h>
+#include <stdint.h>
+#include <string.h>
+#include <unistd.h>
+struct Size {double width,height;};
+static_assert(sizeof(Size)==16,"Qualified original ARM64 CGSize output");
+static uint64_t result[16];
+int main() {
+    result[0]=0x46425054;result[1]=1;result[2]=getpagesize();result[3]=sysconf(_SC_PAGESIZE);
+    result[6]=result[8]=result[11]=result[13]=UINT64_MAX;result[14]=1;
+    void *library=dlopen("/System/Library/PrivateFrameworks/IOMobileFramebuffer.framework/IOMobileFramebuffer",RTLD_NOW|RTLD_LOCAL);
+    result[4]=library!=nullptr;
+    using Main=int (*)(void **);using Geometry=int (*)(void *,Size *);
+    using Begin=int (*)(void *,uint32_t *);using End=int (*)(void *);
+    Main mainDisplay=library?reinterpret_cast<Main>(dlsym(library,"IOMobileFramebufferGetMainDisplay")):nullptr;
+    Geometry geometry=library?reinterpret_cast<Geometry>(dlsym(library,"IOMobileFramebufferGetDisplaySize")):nullptr;
+    Begin begin=library?reinterpret_cast<Begin>(dlsym(library,"IOMobileFramebufferSwapBegin")):nullptr;
+    End end=library?reinterpret_cast<End>(dlsym(library,"IOMobileFramebufferSwapEnd")):nullptr;
+    result[5]=mainDisplay && geometry && begin && end;
+    if(result[5]) {
+        void *display=nullptr;result[6]=(uint32_t)mainDisplay(&display);result[7]=(uintptr_t)display;result[14]=2;
+        if(!result[6] && display) {
+            Size size={};result[8]=(uint32_t)geometry(display,&size);
+            memcpy(&result[9],&size.width,8);memcpy(&result[10],&size.height,8);result[14]=3;
+            if(!result[8]) {
+                uint32_t token=0;result[11]=(uint32_t)begin(display,&token);result[12]=token;result[14]=4;
+#if FRAMEBUFFER_PROTOCOL_EMPTY_END
+                if(!result[11]) {result[13]=(uint32_t)end(display);result[14]=5;}
+#endif
+            }
+        }
+    }
+    register const uint64_t *pointer __asm__("x19")=result;
+    __asm__ volatile("brk #0" : : "r"(pointer) : "memory");
+    __builtin_unreachable();
+}

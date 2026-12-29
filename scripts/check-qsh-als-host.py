@@ -1,1 +1,18 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJIb3N0IEFTYW4vVUJTYW4gdGVzdHMgZm9yIFFjb21Rc2hQYi5oLCBRY29tUXNoQWxzLmgsIFFjb21RcnRyIHNlcnZpY2UgaG9vaywgYW5kIFNoZW5nQWxzLmMuIiIiCmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCBzeXMKaW1wb3J0IHRlbXBmaWxlCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdClBBQ0tBR0UgPSBST09UIC8gJ2tpdHMvc2hlbmcnIGlmIChST09UIC8gJ2tpdHMvc2hlbmcnKS5pc19kaXIoKSBlbHNlIFJPT1QgLyAncGFja2FnZScKU09VUkNFUyA9IFsndGVzdHMvcXNoX2Fsc19ob3N0LmMnLCAnU2hlbmdBbHMuYycsICdRY29tUXJ0ci5jJ10KCndpdGggdGVtcGZpbGUuVGVtcG9yYXJ5RGlyZWN0b3J5KCkgYXMgdG1wOgogICAgZXhlID0gUGF0aCh0bXApIC8gJ3FzaC1hbHMtaG9zdCcKICAgIHN1YnByb2Nlc3MucnVuKFsnY2MnLCAnLXN0ZD1jMTEnLCAnLVdhbGwnLCAnLVdleHRyYScsICctV2Vycm9yJywgJy1PMScsICctZycsICctZnNhbml0aXplPWFkZHJlc3MsdW5kZWZpbmVkJywKICAgICAgICAgICAgICAgICAgICAnLUknLCBzdHIoUEFDS0FHRSksICpbc3RyKFBBQ0tBR0UgLyBzKSBmb3IgcyBpbiBTT1VSQ0VTXSwgJy1vJywgc3RyKGV4ZSldLCBjaGVjaz1UcnVlKQogICAgb3V0ID0gc3VicHJvY2Vzcy5ydW4oW3N0cihleGUpXSwgY2hlY2s9VHJ1ZSwgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgdGV4dD1UcnVlKS5zdGRvdXQuc3RyaXAoKQpwcmludChvdXQpCnN5cy5leGl0KDAgaWYgb3V0LnN0YXJ0c3dpdGgoJ1BBU1MnKSBlbHNlIDEpCg==
+#!/usr/bin/env python3
+"""Host ASan/UBSan tests for QcomQshPb.h, QcomQshAls.h, QcomQrtr service hook, and ShengAls.c."""
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+PACKAGE = ROOT / 'kits/sheng' if (ROOT / 'kits/sheng').is_dir() else ROOT / 'package'
+SOURCES = ['tests/qsh_als_host.c', 'ShengAls.c', 'QcomQrtr.c']
+
+with tempfile.TemporaryDirectory() as tmp:
+    exe = Path(tmp) / 'qsh-als-host'
+    subprocess.run(['cc', '-std=c11', '-Wall', '-Wextra', '-Werror', '-O1', '-g', '-fsanitize=address,undefined',
+                    '-I', str(PACKAGE), *[str(PACKAGE / s) for s in SOURCES], '-o', str(exe)], check=True)
+    out = subprocess.run([str(exe)], check=True, capture_output=True, text=True).stdout.strip()
+print(out)
+sys.exit(0 if out.startswith('PASS') else 1)

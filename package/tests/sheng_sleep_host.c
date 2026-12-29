@@ -1,1 +1,226 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gSG9zdCB0ZXN0cyBvZiBzaGVuZydzIHBsYXRmb3JtIHNsZWVwIHdha2Ugc291cmNlcyAocGFja2FnZS9TaGVuZ1NsZWVwLmgpOiB0aGUgVExNTSBpbnRlcnJ1cHQgZW5hYmxlcyBrZXB0IHdoaWxlIGFzbGVlcCwgdGhlIGxpZCdzCi8vIGRldGVjdGlvbiwgdGhlIHBvd2VyIGtleSdzIGNoZWNrIGFuZCB0aGUgd2FrZSBwcmVzcyB0aGUgYnV0dG9ucyB0aHJlYWQgZG9lcyBub3QgcmVwb3J0LgojaW5jbHVkZSA8c3RkaW8uaD4KI2luY2x1ZGUgPHN0ZGxpYi5oPgojaW5jbHVkZSA8c3RyaW5nLmg+CiNpbmNsdWRlICIuLi9TaGVuZ1NsZWVwLmgiCgpzdGF0aWMgdW5zaWduZWQgY2hlY2tzOwojZGVmaW5lIENIRUNLKHgpIGRvIHtpZiAoISh4KSkge2ZwcmludGYoc3RkZXJyLCAiJXM6JWQ6ICVzXG4iLCBfX0ZJTEVfXywgX19MSU5FX18sICN4KTsgZXhpdCgxKTt9ICsrY2hlY2tzO30gd2hpbGUgKDApCgovLyBUaGUgbGlkIHBpbiBhcyBLZXlib2FyZFByb2JlIHNldHMgaXQ6IHRhcmdldCBBUCAoMyA8PCA1KSwgcmF3IHN0YXR1cyAoYml0IDQpLCBib3RoIGVkZ2VzICgzIDw8IDIpLCBwb2xhcml0eSAoYml0IDEpLCBlbmFibGVkLgojZGVmaW5lIExJRF9DRkcgMHg3ZnUKCnN0YXRpYyB2b2lkIGZpbGwodWludDMyX3QgY2ZnW1NIRU5HX1NMRUVQX0dQSU9fQ09VTlRdKQp7CiAgICBmb3IgKHVpbnQzMl90IGkgPSAwOyBpIDwgU0hFTkdfU0xFRVBfR1BJT19DT1VOVDsgKytpKSBjZmdbaV0gPSAweDYwdSB8ICgoaSAlIDR1KSA8PCAyKSB8ICgoaSAmIDF1KSA8PCAxKSB8IDF1OwogICAgY2ZnW1NIRU5HX1NMRUVQX0xJRF9HUElPXSA9IExJRF9DRkc7Cn0KCnN0YXRpYyB2b2lkIHRsbW1fa2VlcF9vbmx5X2xpZCh2b2lkKQp7CiAgICB1aW50MzJfdCBjZmdbU0hFTkdfU0xFRVBfR1BJT19DT1VOVF0sIG91dFtTSEVOR19TTEVFUF9HUElPX0NPVU5UXTsKICAgIGZpbGwoY2ZnKTsKICAgIHNoZW5nX3NsZWVwX3RsbW1fa2VlcChjZmcsIG91dCk7CiAgICBmb3IgKHVpbnQzMl90IGkgPSAwOyBpIDwgU0hFTkdfU0xFRVBfR1BJT19DT1VOVDsgKytpKSB7CiAgICAgICAgaWYgKGkgPT0gU0hFTkdfU0xFRVBfTElEX0dQSU8pIHsKICAgICAgICAgICAgQ0hFQ0sob3V0W2ldID09IGNmZ1tpXSk7CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgQ0hFQ0soKG91dFtpXSAmIFNIRU5HX1NMRUVQX0lOVFJfRU5BQkxFKSA9PSAwKTsKICAgICAgICAgICAgQ0hFQ0soKG91dFtpXSB8IFNIRU5HX1NMRUVQX0lOVFJfRU5BQkxFKSA9PSBjZmdbaV0pOyAgIC8vIHBvbGFyaXR5LCBkZXRlY3Rpb24sIHRhcmdldCB1bmNoYW5nZWQKICAgICAgICB9CiAgICB9Cn0KCi8vIEEgcGluIHJvdXRlZCB0byBhbm90aGVyIHByb2Nlc3NvciAoSU5UUl9DRkcgdGFyZ2V0IGJpdHMgNzo1IG5vdCAzLCB0aGUgYXBwbGljYXRpb24gcHJvY2Vzc29yKSBpcyB0aGF0IHByb2Nlc3NvcidzOiBsZWZ0IGFzIGl0IGlzLgpzdGF0aWMgdm9pZCB0bG1tX2tlZXBfbGVhdmVzX290aGVyX3RhcmdldHModm9pZCkKewogICAgdWludDMyX3QgY2ZnW1NIRU5HX1NMRUVQX0dQSU9fQ09VTlRdLCBvdXRbU0hFTkdfU0xFRVBfR1BJT19DT1VOVF07CiAgICBmaWxsKGNmZyk7CiAgICBjZmdbMTBdID0gKDB1IDw8IDUpIHwgKDF1IDw8IDIpIHwgMXU7ICAgICAgICAgICAgICAgLy8gdGFyZ2V0IDAKICAgIGNmZ1sxMV0gPSAoNHUgPDwgNSkgfCAoM3UgPDwgMikgfCAxdTsgICAgICAgICAgICAgICAvLyB0YXJnZXQgNAogICAgc2hlbmdfc2xlZXBfdGxtbV9rZWVwKGNmZywgb3V0KTsKICAgIENIRUNLKG91dFsxMF0gPT0gY2ZnWzEwXSAmJiBvdXRbMTFdID09IGNmZ1sxMV0pOwogICAgQ0hFQ0soKG91dFsxMl0gJiBTSEVOR19TTEVFUF9JTlRSX0VOQUJMRSkgPT0gMCk7ICAgIC8vIGFuIGFwcGxpY2F0aW9uIHByb2Nlc3NvciBwaW4gbmV4dCB0byB0aGVtIGlzIHN0aWxsIHR1cm5lZCBvZmYKfQoKc3RhdGljIHZvaWQgdGxtbV90d29fcm91bmRzKHZvaWQpCnsKICAgIHVpbnQzMl90IGNmZ1tTSEVOR19TTEVFUF9HUElPX0NPVU5UXSwgY29weVtTSEVOR19TTEVFUF9HUElPX0NPVU5UXSwgYVtTSEVOR19TTEVFUF9HUElPX0NPVU5UXSwgYltTSEVOR19TTEVFUF9HUElPX0NPVU5UXTsKICAgIGZpbGwoY2ZnKTsKICAgIG1lbWNweShjb3B5LCBjZmcsIHNpemVvZiBjZmcpOwogICAgc2hlbmdfc2xlZXBfdGxtbV9rZWVwKGNmZywgYSk7CiAgICBzaGVuZ19zbGVlcF90bG1tX2tlZXAoY2ZnLCBiKTsKICAgIENIRUNLKG1lbWNtcChhLCBiLCBzaXplb2YgYSkgPT0gMCk7CiAgICBDSEVDSyhtZW1jbXAoY2ZnLCBjb3B5LCBzaXplb2YgY2ZnKSA9PSAwKTsKfQoKc3RhdGljIHZvaWQgcmVzZXJ2ZWRfcGluc19ub3RfdXNhYmxlKHZvaWQpCnsKICAgIENIRUNLKHNoZW5nX3NsZWVwX3Bpbl91c2FibGUoMzUpKTsKICAgIGZvciAodWludDMyX3QgaSA9IDM2OyBpIDwgNDA7ICsraSkgQ0hFQ0soIXNoZW5nX3NsZWVwX3Bpbl91c2FibGUoaSkpOwogICAgQ0hFQ0soc2hlbmdfc2xlZXBfcGluX3VzYWJsZSg0MCkpOwogICAgQ0hFQ0soc2hlbmdfc2xlZXBfcGluX3VzYWJsZShTSEVOR19TTEVFUF9MSURfR1BJTykpOwogICAgQ0hFQ0soc2hlbmdfc2xlZXBfcGluX3VzYWJsZShTSEVOR19TTEVFUF9HUElPX0NPVU5UIC0gMSkpOwogICAgQ0hFQ0soIXNoZW5nX3NsZWVwX3Bpbl91c2FibGUoU0hFTkdfU0xFRVBfR1BJT19DT1VOVCkpOwp9CgpzdGF0aWMgdm9pZCBsaWRfb3Blbl93YWtlcyh2b2lkKSB7Q0hFQ0soc2hlbmdfc2xlZXBfbGlkX3dha2VzKDF1KSA9PSAxKTsgQ0hFQ0soc2hlbmdfc2xlZXBfbGlkX3dha2VzKDN1KSA9PSAxKTt9CnN0YXRpYyB2b2lkIGxpZF9jbG9zZWRfc2xlZXBzKHZvaWQpIHtDSEVDSyhzaGVuZ19zbGVlcF9saWRfd2FrZXMoMHUpID09IDApOyBDSEVDSyhzaGVuZ19zbGVlcF9saWRfd2FrZXMoMnUpID09IDApO30KCi8vIENsb3NlZCB3aGVuIHRoZSBzbGVlcCBiZWdhbjogbGV2ZWwgaGlnaCB3aGlsZSBhc2xlZXAsIHNvIGEgbGlkIGFscmVhZHkgb3BlbiB3aGVuIHRoZSB3YWl0IHN0YXJ0cyBob2xkcyB0aGUgaW50ZXJydXB0IHBlbmRpbmcuCnN0YXRpYyB2b2lkIGxpZF9sZXZlbF9oaWdoX3doZW5fY2xvc2VkX2F0X3NsZWVwKHZvaWQpCnsKICAgIENIRUNLKHNoZW5nX3NsZWVwX2xpZF9jZmcoTElEX0NGRywgMSkgPT0gMHg3M3UpOyAgIC8vIGRldGVjdGlvbiAwIChsZXZlbCksIHBvbGFyaXR5IGhpZ2gsIGVuYWJsZWQ7IHRhcmdldCBhbmQgcmF3IHN0YXR1cyBrZXB0CiAgICBDSEVDSyhzaGVuZ19zbGVlcF9saWRfY2ZnKDB4NmR1LCAxKSA9PSAweDYzdSk7CiAgICBDSEVDSyhzaGVuZ19zbGVlcF9saWRfY2ZnKDB4NmN1LCAxKSA9PSAweDYzdSk7ICAgICAvLyBlbmFibGVkIGV2ZW4gaWYgaXQgd2FzIG5vdAp9CgovLyBPcGVuIHdoZW4gdGhlIHNsZWVwIGJlZ2FuICh0aGUgbWVudSdzIFNsZWVwKTogdGhlIGxpZCBrZWVwcyBpdHMgZWRnZXM7IGNsb3NpbmcgaXQgZG9lcyBub3Qgd2FrZSwgb3BlbmluZyBpdCBhZ2FpbiBkb2VzLgpzdGF0aWMgdm9pZCBsaWRfdW5jaGFuZ2VkX3doZW5fb3Blbl9hdF9zbGVlcCh2b2lkKQp7CiAgICBDSEVDSyhzaGVuZ19zbGVlcF9saWRfY2ZnKExJRF9DRkcsIDApID09IExJRF9DRkcpOwp9CgpzdGF0aWMgdm9pZCBsaWRfb3Blbl9iZWZvcmVfd2FpdF93YWtlc19hdF9vbmNlKHZvaWQpCnsKICAgIGNvbnN0IHVpbnQzMl90IGNmZyA9IHNoZW5nX3NsZWVwX2xpZF9jZmcoTElEX0NGRywgMSk7CiAgICBDSEVDSygoY2ZnICYgKDN1IDw8IDIpKSA9PSAwICYmIChjZmcgJiAoMXUgPDwgMSkpICYmIChjZmcgJiBTSEVOR19TTEVFUF9JTlRSX0VOQUJMRSkpOyAgIC8vIHBlbmRpbmcgd2hpbGUgdGhlIGxpbmUgaXMgaGlnaAogICAgQ0hFQ0soc2hlbmdfc2xlZXBfbGlkX3dha2VzKDF1KSA9PSAxKTsKfQoKc3RhdGljIHZvaWQgcG93ZXJfcHJlc3NlZF93YWtlcyh2b2lkKSB7Q0hFQ0soc2hlbmdfc2xlZXBfcG93ZXJfd2FrZXMoMHg4MHUsIDApID09IDEpOyBDSEVDSyhzaGVuZ19zbGVlcF9wb3dlcl93YWtlcygweGMwdSwgMHg0MHUpID09IDEpO30Kc3RhdGljIHZvaWQgcG93ZXJfbGF0Y2hlZF9jb3VudHNfYXNfcHJlc3NlZCh2b2lkKSB7Q0hFQ0soc2hlbmdfc2xlZXBfcG93ZXJfd2FrZXMoMCwgMHg4MHUpID09IDEpO30Kc3RhdGljIHZvaWQgcG93ZXJfaWRsZV9zbGVlcHModm9pZCkKewogICAgQ0hFQ0soc2hlbmdfc2xlZXBfcG93ZXJfd2FrZXMoMCwgMCkgPT0gMCk7CiAgICBDSEVDSyhzaGVuZ19zbGVlcF9wb3dlcl93YWtlcygweDQwdSwgMHg0MHUpID09IDApOyAgIC8vIHZvbHVtZSBkb3duIChSRVNJTikgb25seQogICAgQ0hFQ0soc2hlbmdfc2xlZXBfcG93ZXJfd2FrZXMoMHgwMXUsIDB4MDF1KSA9PSAwKTsKfQoKc3RhdGljIHZvaWQgd2FrZV9wcmVzc19hbmRfcmVsZWFzZV9zd2FsbG93ZWQodm9pZCkKewogICAgaW50IHBlbmRpbmcgPSAxOwogICAgQ0hFQ0soc2hlbmdfc2xlZXBfc3dhbGxvdygmcGVuZGluZywgMSkgPT0gMCk7CiAgICBDSEVDSyhwZW5kaW5nID09IDEpOwogICAgQ0hFQ0soc2hlbmdfc2xlZXBfc3dhbGxvdygmcGVuZGluZywgMSkgPT0gMCk7ICAgLy8gc3RpbGwgaGVsZAogICAgQ0hFQ0soc2hlbmdfc2xlZXBfc3dhbGxvdygmcGVuZGluZywgMCkgPT0gMCk7ICAgLy8gaXRzIHJlbGVhc2UKICAgIENIRUNLKHBlbmRpbmcgPT0gMCk7Cn0KCnN0YXRpYyB2b2lkIG5leHRfcHJlc3NfcmVwb3J0ZWQodm9pZCkKewogICAgaW50IHBlbmRpbmcgPSAxOwogICAgKHZvaWQpc2hlbmdfc2xlZXBfc3dhbGxvdygmcGVuZGluZywgMSk7CiAgICAodm9pZClzaGVuZ19zbGVlcF9zd2FsbG93KCZwZW5kaW5nLCAwKTsKICAgIENIRUNLKHNoZW5nX3NsZWVwX3N3YWxsb3coJnBlbmRpbmcsIDEpID09IDEpOwogICAgQ0hFQ0soc2hlbmdfc2xlZXBfc3dhbGxvdygmcGVuZGluZywgMCkgPT0gMCk7CiAgICBDSEVDSyhwZW5kaW5nID09IDApOwp9CgovLyBUaGUgcHJlc3MgYW5kIHJlbGVhc2Ugd2VyZSBib3RoIG92ZXIgYmVmb3JlIHRoZSB0aHJlYWQgbG9va2VkOiB0aGUgZmlyc3QgbG9vayBlbmRzIHRoZSBzd2FsbG93aW5nLgpzdGF0aWMgdm9pZCByZWxlYXNlZF9iZWZvcmVfZmlyc3RfbG9vayh2b2lkKQp7CiAgICBpbnQgcGVuZGluZyA9IDE7CiAgICBDSEVDSyhzaGVuZ19zbGVlcF9zd2FsbG93KCZwZW5kaW5nLCAwKSA9PSAwKTsKICAgIENIRUNLKHBlbmRpbmcgPT0gMCk7CiAgICBDSEVDSyhzaGVuZ19zbGVlcF9zd2FsbG93KCZwZW5kaW5nLCAxKSA9PSAxKTsKfQoKc3RhdGljIHZvaWQgd29rZV9ieV9uYW1lcyh2b2lkKQp7CiAgICBDSEVDSyhzdHJjbXAoc2hlbmdfc2xlZXBfd29rZV9ieShTSEVOR19TTEVFUF9BUk1DUFVfVElNRVIsIFNoZW5nV2FrZU5vbmUpLCAidGltZXIiKSA9PSAwKTsKICAgIENIRUNLKHN0cmNtcChzaGVuZ19zbGVlcF93b2tlX2J5KFNIRU5HX1NMRUVQX0FSTUNQVV9TT1VSQ0UsIFNoZW5nV2FrZUxpZCksICJsaWQiKSA9PSAwKTsKICAgIENIRUNLKHN0cmNtcChzaGVuZ19zbGVlcF93b2tlX2J5KFNIRU5HX1NMRUVQX0FSTUNQVV9TT1VSQ0UsIFNoZW5nV2FrZVBvd2VyKSwgInBvd2VyIikgPT0gMCk7CiAgICBDSEVDSyhzdHJjbXAoc2hlbmdfc2xlZXBfd29rZV9ieShTSEVOR19TTEVFUF9BUk1DUFVfVElNRVIsIFNoZW5nV2FrZVBvd2VyKSwgInBvd2VyIikgPT0gMCk7ICAgLy8gYSBzb3VyY2UgdGhlIGJvYXJkIGFjY2VwdGVkIHdpbnMKICAgIENIRUNLKHN0cmNtcChzaGVuZ19zbGVlcF93b2tlX2J5KDAsIFNoZW5nV2FrZU5vbmUpLCAibm90aGluZyIpID09IDApOwogICAgQ0hFQ0soc3RyY21wKHNoZW5nX3NsZWVwX3dva2VfYnkoM3UsIFNoZW5nV2FrZU5vbmUpLCAic3Rvcm0iKSA9PSAwKTsgICAvLyBBcm1jcHVXYWtlU3Rvcm06IGEgbGluZSBrZXB0IGZpcmluZwp9CgovLyBUaGUgbGlkIHBpbidzIHN0YXR1cyBpcyBjbGVhcmVkIGJlZm9yZSBldmVyeSB3YWl0LCB0aGUgbGlkIG9wZW4gdG9vOiBhbiBlZGdlIGxhdGNoZWQgd2hpbGUgdGhlIHN5c3RlbSB3YXMgYXdha2UgKHRoZSBsaWQgb3BlbmVkIG9yCi8vIGNsb3NlZCBzb21lIHRpbWUgYmVmb3JlOyBLZXlib2FyZFByb2JlIHBvbGxzIHRoZSBwaW4gYW5kIGxlYXZlcyB0aGUgc3RhdHVzKSByYWlzZWQgdGhlIHN1bW1hcnkgdGhlIG1vbWVudCB0aGUgd2FpdCBiZWdhbiwgYW5kIHdpdGgKLy8gdGhlIGxpZCBvcGVuIHRoYXQgaXMgYSB3YWtlOiB0aGUgc3lzdGVtIHdva2UgMyBtcyBhZnRlciBpdCBzbGVwdCAoc2VlbiBvbiB0aGUgdGFibGV0OiBzbGVlcHMgMSwgd29rZSBieSBsaWQpLgpzdGF0aWMgdm9pZCBsaWRfc3RhdHVzX2NsZWFyZWRfb3Blbl9vcl9jbG9zZWQodm9pZCkKewogICAgQ0hFQ0soc2hlbmdfc2xlZXBfY2xlYXJfbGlkX3N0YXR1cygxKSk7CiAgICBDSEVDSyhzaGVuZ19zbGVlcF9jbGVhcl9saWRfc3RhdHVzKDApKTsKfQoKc3RhdGljIHZvaWQgc2xlZXBfZ2VuX2FuZF9saWRfaW50ZW50KHZvaWQpCnsKICAgIC8vIE1vbm90b25pYyBub24temVybyBzbGVlcCBnZW5lcmF0aW9uIGNvdW50ZXIgKHNraXBzIDAgb24gd3JhcC1hcm91bmQpLgogICAgQ0hFQ0soc2hlbmdfc2xlZXBfZ2VuX25leHQoMHUpID09IDF1KTsKICAgIENIRUNLKHNoZW5nX3NsZWVwX2dlbl9uZXh0KDF1KSA9PSAydSk7CiAgICBDSEVDSyhzaGVuZ19zbGVlcF9nZW5fbmV4dCgweGZmZmZmZmZldSkgPT0gMHhmZmZmZmZmZnUpOwogICAgQ0hFQ0soc2hlbmdfc2xlZXBfZ2VuX25leHQoMHhmZmZmZmZmZnUpID09IDF1KTsKCiAgICAvLyBMaWQtb3BlbiBkdXJpbmcgV2lsbFNsZWVwIHJlY29yZHMgcGVuZGluZyB3YWtlIGludGVudCBmb3IgdGhlIGFjdGl2ZSBnZW5lcmF0aW9uIHdoZW4gV2FrZU9uQ2xhbXNoZWxsIGlzIGVuYWJsZWQuCiAgICBDSEVDSyhzaGVuZ19zbGVlcF9saWRfaW50ZW50X25leHQoN3UsIDB1LCAwLCAxKSA9PSA3dSk7CiAgICAvLyBXYWtlT25DbGFtc2hlbGwgZGlzYWJsZWQgaWdub3JlcyBsaWQtb3Blbi4KICAgIENIRUNLKHNoZW5nX3NsZWVwX2xpZF9pbnRlbnRfbmV4dCg3dSwgMHUsIDAsIDApID09IDB1KTsKICAgIC8vIEF3YWtlIChhY3RpdmVfc2xlZXBfZ2VuID09IDApIGlnbm9yZXMgbGlkLW9wZW4uCiAgICBDSEVDSyhzaGVuZ19zbGVlcF9saWRfaW50ZW50X25leHQoMHUsIDB1LCAwLCAxKSA9PSAwdSk7CiAgICAvLyBMaWQgcmUtY2xvc2UgY2xlYXJzIHBlbmRpbmcgaW50ZW50IGltbWVkaWF0ZWx5LgogICAgQ0hFQ0soc2hlbmdfc2xlZXBfbGlkX2ludGVudF9uZXh0KDd1LCA3dSwgMSwgMSkgPT0gMHUpOwoKICAgIC8vIFJlY29uY2lsaWF0aW9uIG1hdGNoZXMgb25seSBsaXZlIGdlbmVyYXRpb24gd2l0aCBsaWQgb3Blbjsgc3RhbGUgZ2VuZXJhdGlvbnMgYW5kIGNsb3NlZCBsaWQgYXJlIGRpc2NhcmRlZC4KICAgIENIRUNLKHNoZW5nX3NsZWVwX3JlY29uY2lsZV93YWtlX2ludGVudCg3dSwgN3UsIDApID09IDEpOwogICAgQ0hFQ0soc2hlbmdfc2xlZXBfcmVjb25jaWxlX3dha2VfaW50ZW50KDh1LCA3dSwgMCkgPT0gMCk7CiAgICBDSEVDSyhzaGVuZ19zbGVlcF9yZWNvbmNpbGVfd2FrZV9pbnRlbnQoN3UsIDd1LCAxKSA9PSAwKTsKICAgIENIRUNLKHNoZW5nX3NsZWVwX3JlY29uY2lsZV93YWtlX2ludGVudCgwdSwgN3UsIDApID09IDApOwoKICAgIC8vIFBlbmRpbmcgb3BlbiB3YWtlIGJyaWRnZXMgaW50byBwcmVwYXJlKCkgd2hlbiBsaWQgb3BlbmVkIGR1cmluZyBXaWxsU2xlZXAvcXVpZXNjZS4KICAgIENIRUNLKHNoZW5nX3NsZWVwX3BlbmRpbmdfb3Blbl93YWtlKDd1LCA3dSwgMCwgMSkgPT0gMSk7CiAgICBDSEVDSyhzaGVuZ19zbGVlcF9wZW5kaW5nX29wZW5fd2FrZSg3dSwgN3UsIDEsIDEpID09IDApOwogICAgQ0hFQ0soc2hlbmdfc2xlZXBfcGVuZGluZ19vcGVuX3dha2UoN3UsIDd1LCAwLCAwKSA9PSAwKTsKICAgIENIRUNLKHNoZW5nX3NsZWVwX3BlbmRpbmdfb3Blbl93YWtlKDh1LCA3dSwgMCwgMSkgPT0gMCk7CgogICAgLy8gcmVxdWVzdFVzZXJBY3RpdmUgcmV2YWxpZGF0ZXMgbGl2ZSBsaWQgc3RhdGUgKyBXYWtlT25DbGFtc2hlbGwgKGxpZCByZS1jbG9zZSBzdXBwcmVzc2VzIFNoZW5nV2FrZUxpZC9pbnRlbnQpLgogICAgQ0hFQ0soc2hlbmdfc2xlZXBfc2hvdWxkX3JlcXVlc3RfdXNlcl9hY3RpdmUoU2hlbmdXYWtlUG93ZXIsIDAsIDEsIDApID09IDEpOwogICAgQ0hFQ0soc2hlbmdfc2xlZXBfc2hvdWxkX3JlcXVlc3RfdXNlcl9hY3RpdmUoU2hlbmdXYWtlTGlkLCAwLCAwLCAxKSA9PSAxKTsKICAgIENIRUNLKHNoZW5nX3NsZWVwX3Nob3VsZF9yZXF1ZXN0X3VzZXJfYWN0aXZlKFNoZW5nV2FrZUxpZCwgMCwgMSwgMSkgPT0gMCk7CiAgICBDSEVDSyhzaGVuZ19zbGVlcF9zaG91bGRfcmVxdWVzdF91c2VyX2FjdGl2ZShTaGVuZ1dha2VMaWQsIDAsIDAsIDApID09IDApOwogICAgQ0hFQ0soc2hlbmdfc2xlZXBfc2hvdWxkX3JlcXVlc3RfdXNlcl9hY3RpdmUoU2hlbmdXYWtlTm9uZSwgMSwgMCwgMSkgPT0gMSk7CiAgICBDSEVDSyhzaGVuZ19zbGVlcF9zaG91bGRfcmVxdWVzdF91c2VyX2FjdGl2ZShTaGVuZ1dha2VOb25lLCAxLCAxLCAxKSA9PSAwKTsKICAgIENIRUNLKHNoZW5nX3NsZWVwX3Nob3VsZF9yZXF1ZXN0X3VzZXJfYWN0aXZlKFNoZW5nV2FrZU5vbmUsIDEsIDAsIDApID09IDApOwogICAgQ0hFQ0soc2hlbmdfc2xlZXBfc2hvdWxkX3JlcXVlc3RfdXNlcl9hY3RpdmUoU2hlbmdXYWtlTm9uZSwgMCwgMCwgMSkgPT0gMCk7CgogICAgLy8gUGFja2VkIDY0LWJpdCAoYWN0aXZlX3NsZWVwX2dlbiwgcGVuZGluZ19pbnRlbnRfZ2VuKSB0cmFuc2l0aW9ucyBwcmVzZXJ2ZSB1cHBlciBhY3RpdmUgZ2VuIGF0b21pY2FsbHkuCiAgICBjb25zdCB1aW50NjRfdCBzMCA9IHNoZW5nX3NsZWVwX3N0YXRlX3BhY2soMHUsIDB1KTsKICAgIENIRUNLKHNoZW5nX3NsZWVwX3N0YXRlX2FjdGl2ZShzMCkgPT0gMHUgJiYgc2hlbmdfc2xlZXBfc3RhdGVfaW50ZW50KHMwKSA9PSAwdSk7CiAgICBDSEVDSyhzaGVuZ19zbGVlcF9zdGF0ZV9hZnRlcl9saWQoczAsIDAsIDEpID09IHMwKTsKICAgIGNvbnN0IHVpbnQ2NF90IHM3ID0gc2hlbmdfc2xlZXBfc3RhdGVfcGFjayg3dSwgMHUpOwogICAgQ0hFQ0soc2hlbmdfc2xlZXBfc3RhdGVfYWN0aXZlKHM3KSA9PSA3dSAmJiBzaGVuZ19zbGVlcF9zdGF0ZV9pbnRlbnQoczcpID09IDB1KTsKICAgIGNvbnN0IHVpbnQ2NF90IHM3X29wZW4gPSBzaGVuZ19zbGVlcF9zdGF0ZV9hZnRlcl9saWQoczcsIDAsIDEpOwogICAgQ0hFQ0soc2hlbmdfc2xlZXBfc3RhdGVfYWN0aXZlKHM3X29wZW4pID09IDd1ICYmIHNoZW5nX3NsZWVwX3N0YXRlX2ludGVudChzN19vcGVuKSA9PSA3dSk7CiAgICBDSEVDSyhzaGVuZ19zbGVlcF9zdGF0ZV9hZnRlcl9saWQoczcsIDAsIDApID09IHM3KTsKICAgIGNvbnN0IHVpbnQ2NF90IHM3X3JlY2xvc2UgPSBzaGVuZ19zbGVlcF9zdGF0ZV9hZnRlcl9saWQoczdfb3BlbiwgMSwgMSk7CiAgICBDSEVDSyhzaGVuZ19zbGVlcF9zdGF0ZV9hY3RpdmUoczdfcmVjbG9zZSkgPT0gN3UgJiYgc2hlbmdfc2xlZXBfc3RhdGVfaW50ZW50KHM3X3JlY2xvc2UpID09IDB1KTsKICAgIGNvbnN0IHVpbnQ2NF90IHNtYXggPSBzaGVuZ19zbGVlcF9zdGF0ZV9wYWNrKDB4ZmZmZmZmZmZ1LCAweGZmZmZmZmZmdSk7CiAgICBDSEVDSyhzaGVuZ19zbGVlcF9zdGF0ZV9hY3RpdmUoc21heCkgPT0gMHhmZmZmZmZmZnUgJiYgc2hlbmdfc2xlZXBfc3RhdGVfaW50ZW50KHNtYXgpID09IDB4ZmZmZmZmZmZ1KTsKfQoKaW50IG1haW4odm9pZCkKewogICAgdGxtbV9rZWVwX29ubHlfbGlkKCk7CiAgICB0bG1tX3R3b19yb3VuZHMoKTsKICAgIHRsbW1fa2VlcF9sZWF2ZXNfb3RoZXJfdGFyZ2V0cygpOwogICAgcmVzZXJ2ZWRfcGluc19ub3RfdXNhYmxlKCk7CiAgICBsaWRfb3Blbl93YWtlcygpOwogICAgbGlkX2Nsb3NlZF9zbGVlcHMoKTsKICAgIGxpZF9sZXZlbF9oaWdoX3doZW5fY2xvc2VkX2F0X3NsZWVwKCk7CiAgICBsaWRfdW5jaGFuZ2VkX3doZW5fb3Blbl9hdF9zbGVlcCgpOwogICAgbGlkX29wZW5fYmVmb3JlX3dhaXRfd2FrZXNfYXRfb25jZSgpOwogICAgcG93ZXJfcHJlc3NlZF93YWtlcygpOwogICAgcG93ZXJfbGF0Y2hlZF9jb3VudHNfYXNfcHJlc3NlZCgpOwogICAgcG93ZXJfaWRsZV9zbGVlcHMoKTsKICAgIHdha2VfcHJlc3NfYW5kX3JlbGVhc2Vfc3dhbGxvd2VkKCk7CiAgICBuZXh0X3ByZXNzX3JlcG9ydGVkKCk7CiAgICByZWxlYXNlZF9iZWZvcmVfZmlyc3RfbG9vaygpOwogICAgd29rZV9ieV9uYW1lcygpOwogICAgbGlkX3N0YXR1c19jbGVhcmVkX29wZW5fb3JfY2xvc2VkKCk7CiAgICBzbGVlcF9nZW5fYW5kX2xpZF9pbnRlbnQoKTsKICAgIHByaW50ZigiJXUgY2hlY2tzXG4iLCBjaGVja3MpOwogICAgcmV0dXJuIDA7Cn0K
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Host tests of sheng's platform sleep wake sources (package/ShengSleep.h): the TLMM interrupt enables kept while asleep, the lid's
+// detection, the power key's check and the wake press the buttons thread does not report.
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include "../ShengSleep.h"
+
+static unsigned checks;
+#define CHECK(x) do {if (!(x)) {fprintf(stderr, "%s:%d: %s\n", __FILE__, __LINE__, #x); exit(1);} ++checks;} while (0)
+
+// The lid pin as KeyboardProbe sets it: target AP (3 << 5), raw status (bit 4), both edges (3 << 2), polarity (bit 1), enabled.
+#define LID_CFG 0x7fu
+
+static void fill(uint32_t cfg[SHENG_SLEEP_GPIO_COUNT])
+{
+    for (uint32_t i = 0; i < SHENG_SLEEP_GPIO_COUNT; ++i) cfg[i] = 0x60u | ((i % 4u) << 2) | ((i & 1u) << 1) | 1u;
+    cfg[SHENG_SLEEP_LID_GPIO] = LID_CFG;
+}
+
+static void tlmm_keep_only_lid(void)
+{
+    uint32_t cfg[SHENG_SLEEP_GPIO_COUNT], out[SHENG_SLEEP_GPIO_COUNT];
+    fill(cfg);
+    sheng_sleep_tlmm_keep(cfg, out);
+    for (uint32_t i = 0; i < SHENG_SLEEP_GPIO_COUNT; ++i) {
+        if (i == SHENG_SLEEP_LID_GPIO) {
+            CHECK(out[i] == cfg[i]);
+        } else {
+            CHECK((out[i] & SHENG_SLEEP_INTR_ENABLE) == 0);
+            CHECK((out[i] | SHENG_SLEEP_INTR_ENABLE) == cfg[i]);   // polarity, detection, target unchanged
+        }
+    }
+}
+
+// A pin routed to another processor (INTR_CFG target bits 7:5 not 3, the application processor) is that processor's: left as it is.
+static void tlmm_keep_leaves_other_targets(void)
+{
+    uint32_t cfg[SHENG_SLEEP_GPIO_COUNT], out[SHENG_SLEEP_GPIO_COUNT];
+    fill(cfg);
+    cfg[10] = (0u << 5) | (1u << 2) | 1u;               // target 0
+    cfg[11] = (4u << 5) | (3u << 2) | 1u;               // target 4
+    sheng_sleep_tlmm_keep(cfg, out);
+    CHECK(out[10] == cfg[10] && out[11] == cfg[11]);
+    CHECK((out[12] & SHENG_SLEEP_INTR_ENABLE) == 0);    // an application processor pin next to them is still turned off
+}
+
+static void tlmm_two_rounds(void)
+{
+    uint32_t cfg[SHENG_SLEEP_GPIO_COUNT], copy[SHENG_SLEEP_GPIO_COUNT], a[SHENG_SLEEP_GPIO_COUNT], b[SHENG_SLEEP_GPIO_COUNT];
+    fill(cfg);
+    memcpy(copy, cfg, sizeof cfg);
+    sheng_sleep_tlmm_keep(cfg, a);
+    sheng_sleep_tlmm_keep(cfg, b);
+    CHECK(memcmp(a, b, sizeof a) == 0);
+    CHECK(memcmp(cfg, copy, sizeof cfg) == 0);
+}
+
+static void reserved_pins_not_usable(void)
+{
+    CHECK(sheng_sleep_pin_usable(35));
+    for (uint32_t i = 36; i < 40; ++i) CHECK(!sheng_sleep_pin_usable(i));
+    CHECK(sheng_sleep_pin_usable(40));
+    CHECK(sheng_sleep_pin_usable(SHENG_SLEEP_LID_GPIO));
+    CHECK(sheng_sleep_pin_usable(SHENG_SLEEP_GPIO_COUNT - 1));
+    CHECK(!sheng_sleep_pin_usable(SHENG_SLEEP_GPIO_COUNT));
+}
+
+static void lid_open_wakes(void) {CHECK(sheng_sleep_lid_wakes(1u) == 1); CHECK(sheng_sleep_lid_wakes(3u) == 1);}
+static void lid_closed_sleeps(void) {CHECK(sheng_sleep_lid_wakes(0u) == 0); CHECK(sheng_sleep_lid_wakes(2u) == 0);}
+
+// Closed when the sleep began: level high while asleep, so a lid already open when the wait starts holds the interrupt pending.
+static void lid_level_high_when_closed_at_sleep(void)
+{
+    CHECK(sheng_sleep_lid_cfg(LID_CFG, 1) == 0x73u);   // detection 0 (level), polarity high, enabled; target and raw status kept
+    CHECK(sheng_sleep_lid_cfg(0x6du, 1) == 0x63u);
+    CHECK(sheng_sleep_lid_cfg(0x6cu, 1) == 0x63u);     // enabled even if it was not
+}
+
+// Open when the sleep began (the menu's Sleep): the lid keeps its edges; closing it does not wake, opening it again does.
+static void lid_unchanged_when_open_at_sleep(void)
+{
+    CHECK(sheng_sleep_lid_cfg(LID_CFG, 0) == LID_CFG);
+}
+
+static void lid_open_before_wait_wakes_at_once(void)
+{
+    const uint32_t cfg = sheng_sleep_lid_cfg(LID_CFG, 1);
+    CHECK((cfg & (3u << 2)) == 0 && (cfg & (1u << 1)) && (cfg & SHENG_SLEEP_INTR_ENABLE));   // pending while the line is high
+    CHECK(sheng_sleep_lid_wakes(1u) == 1);
+}
+
+static void power_pressed_wakes(void) {CHECK(sheng_sleep_power_wakes(0x80u, 0) == 1); CHECK(sheng_sleep_power_wakes(0xc0u, 0x40u) == 1);}
+static void power_latched_counts_as_pressed(void) {CHECK(sheng_sleep_power_wakes(0, 0x80u) == 1);}
+static void power_idle_sleeps(void)
+{
+    CHECK(sheng_sleep_power_wakes(0, 0) == 0);
+    CHECK(sheng_sleep_power_wakes(0x40u, 0x40u) == 0);   // volume down (RESIN) only
+    CHECK(sheng_sleep_power_wakes(0x01u, 0x01u) == 0);
+}
+
+static void wake_press_and_release_swallowed(void)
+{
+    int pending = 1;
+    CHECK(sheng_sleep_swallow(&pending, 1) == 0);
+    CHECK(pending == 1);
+    CHECK(sheng_sleep_swallow(&pending, 1) == 0);   // still held
+    CHECK(sheng_sleep_swallow(&pending, 0) == 0);   // its release
+    CHECK(pending == 0);
+}
+
+static void next_press_reported(void)
+{
+    int pending = 1;
+    (void)sheng_sleep_swallow(&pending, 1);
+    (void)sheng_sleep_swallow(&pending, 0);
+    CHECK(sheng_sleep_swallow(&pending, 1) == 1);
+    CHECK(sheng_sleep_swallow(&pending, 0) == 0);
+    CHECK(pending == 0);
+}
+
+// The press and release were both over before the thread looked: the first look ends the swallowing.
+static void released_before_first_look(void)
+{
+    int pending = 1;
+    CHECK(sheng_sleep_swallow(&pending, 0) == 0);
+    CHECK(pending == 0);
+    CHECK(sheng_sleep_swallow(&pending, 1) == 1);
+}
+
+static void woke_by_names(void)
+{
+    CHECK(strcmp(sheng_sleep_woke_by(SHENG_SLEEP_ARMCPU_TIMER, ShengWakeNone), "timer") == 0);
+    CHECK(strcmp(sheng_sleep_woke_by(SHENG_SLEEP_ARMCPU_SOURCE, ShengWakeLid), "lid") == 0);
+    CHECK(strcmp(sheng_sleep_woke_by(SHENG_SLEEP_ARMCPU_SOURCE, ShengWakePower), "power") == 0);
+    CHECK(strcmp(sheng_sleep_woke_by(SHENG_SLEEP_ARMCPU_TIMER, ShengWakePower), "power") == 0);   // a source the board accepted wins
+    CHECK(strcmp(sheng_sleep_woke_by(0, ShengWakeNone), "nothing") == 0);
+    CHECK(strcmp(sheng_sleep_woke_by(3u, ShengWakeNone), "storm") == 0);   // ArmcpuWakeStorm: a line kept firing
+}
+
+// The lid pin's status is cleared before every wait, the lid open too: an edge latched while the system was awake (the lid opened or
+// closed some time before; KeyboardProbe polls the pin and leaves the status) raised the summary the moment the wait began, and with
+// the lid open that is a wake: the system woke 3 ms after it slept (seen on the tablet: sleeps 1, woke by lid).
+static void lid_status_cleared_open_or_closed(void)
+{
+    CHECK(sheng_sleep_clear_lid_status(1));
+    CHECK(sheng_sleep_clear_lid_status(0));
+}
+
+static void sleep_gen_and_lid_intent(void)
+{
+    // Monotonic non-zero sleep generation counter (skips 0 on wrap-around).
+    CHECK(sheng_sleep_gen_next(0u) == 1u);
+    CHECK(sheng_sleep_gen_next(1u) == 2u);
+    CHECK(sheng_sleep_gen_next(0xfffffffeu) == 0xffffffffu);
+    CHECK(sheng_sleep_gen_next(0xffffffffu) == 1u);
+
+    // Lid-open during WillSleep records pending wake intent for the active generation when WakeOnClamshell is enabled.
+    CHECK(sheng_sleep_lid_intent_next(7u, 0u, 0, 1) == 7u);
+    // WakeOnClamshell disabled ignores lid-open.
+    CHECK(sheng_sleep_lid_intent_next(7u, 0u, 0, 0) == 0u);
+    // Awake (active_sleep_gen == 0) ignores lid-open.
+    CHECK(sheng_sleep_lid_intent_next(0u, 0u, 0, 1) == 0u);
+    // Lid re-close clears pending intent immediately.
+    CHECK(sheng_sleep_lid_intent_next(7u, 7u, 1, 1) == 0u);
+
+    // Reconciliation matches only live generation with lid open; stale generations and closed lid are discarded.
+    CHECK(sheng_sleep_reconcile_wake_intent(7u, 7u, 0) == 1);
+    CHECK(sheng_sleep_reconcile_wake_intent(8u, 7u, 0) == 0);
+    CHECK(sheng_sleep_reconcile_wake_intent(7u, 7u, 1) == 0);
+    CHECK(sheng_sleep_reconcile_wake_intent(0u, 7u, 0) == 0);
+
+    // Pending open wake bridges into prepare() when lid opened during WillSleep/quiesce.
+    CHECK(sheng_sleep_pending_open_wake(7u, 7u, 0, 1) == 1);
+    CHECK(sheng_sleep_pending_open_wake(7u, 7u, 1, 1) == 0);
+    CHECK(sheng_sleep_pending_open_wake(7u, 7u, 0, 0) == 0);
+    CHECK(sheng_sleep_pending_open_wake(8u, 7u, 0, 1) == 0);
+
+    // requestUserActive revalidates live lid state + WakeOnClamshell (lid re-close suppresses ShengWakeLid/intent).
+    CHECK(sheng_sleep_should_request_user_active(ShengWakePower, 0, 1, 0) == 1);
+    CHECK(sheng_sleep_should_request_user_active(ShengWakeLid, 0, 0, 1) == 1);
+    CHECK(sheng_sleep_should_request_user_active(ShengWakeLid, 0, 1, 1) == 0);
+    CHECK(sheng_sleep_should_request_user_active(ShengWakeLid, 0, 0, 0) == 0);
+    CHECK(sheng_sleep_should_request_user_active(ShengWakeNone, 1, 0, 1) == 1);
+    CHECK(sheng_sleep_should_request_user_active(ShengWakeNone, 1, 1, 1) == 0);
+    CHECK(sheng_sleep_should_request_user_active(ShengWakeNone, 1, 0, 0) == 0);
+    CHECK(sheng_sleep_should_request_user_active(ShengWakeNone, 0, 0, 1) == 0);
+
+    // Packed 64-bit (active_sleep_gen, pending_intent_gen) transitions preserve upper active gen atomically.
+    const uint64_t s0 = sheng_sleep_state_pack(0u, 0u);
+    CHECK(sheng_sleep_state_active(s0) == 0u && sheng_sleep_state_intent(s0) == 0u);
+    CHECK(sheng_sleep_state_after_lid(s0, 0, 1) == s0);
+    const uint64_t s7 = sheng_sleep_state_pack(7u, 0u);
+    CHECK(sheng_sleep_state_active(s7) == 7u && sheng_sleep_state_intent(s7) == 0u);
+    const uint64_t s7_open = sheng_sleep_state_after_lid(s7, 0, 1);
+    CHECK(sheng_sleep_state_active(s7_open) == 7u && sheng_sleep_state_intent(s7_open) == 7u);
+    CHECK(sheng_sleep_state_after_lid(s7, 0, 0) == s7);
+    const uint64_t s7_reclose = sheng_sleep_state_after_lid(s7_open, 1, 1);
+    CHECK(sheng_sleep_state_active(s7_reclose) == 7u && sheng_sleep_state_intent(s7_reclose) == 0u);
+    const uint64_t smax = sheng_sleep_state_pack(0xffffffffu, 0xffffffffu);
+    CHECK(sheng_sleep_state_active(smax) == 0xffffffffu && sheng_sleep_state_intent(smax) == 0xffffffffu);
+}
+
+int main(void)
+{
+    tlmm_keep_only_lid();
+    tlmm_two_rounds();
+    tlmm_keep_leaves_other_targets();
+    reserved_pins_not_usable();
+    lid_open_wakes();
+    lid_closed_sleeps();
+    lid_level_high_when_closed_at_sleep();
+    lid_unchanged_when_open_at_sleep();
+    lid_open_before_wait_wakes_at_once();
+    power_pressed_wakes();
+    power_latched_counts_as_pressed();
+    power_idle_sleeps();
+    wake_press_and_release_swallowed();
+    next_press_reported();
+    released_before_first_look();
+    woke_by_names();
+    lid_status_cleared_open_or_closed();
+    sleep_gen_and_lid_intent();
+    printf("%u checks\n", checks);
+    return 0;
+}

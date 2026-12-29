@@ -1,1 +1,46 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJFeGVjdXRlIGFjdHVhbCBwcm9jZXNzLXN0YWdlIGFuZCBleGl0IHJlY29yZGVyIGhlbHBlcnMgd2l0aCBjbG9jay9yZW5kZXIgc3R1YnMuIiIiCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgaGFzaGxpYixqc29uLHN1YnByb2Nlc3MKcm9vdD1QYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXTtvdXQ9cm9vdC8nYnVpbGQvY3B1LWRlc2t0b3AvbGlmZWN5Y2xlJztvdXQubWtkaXIocGFyZW50cz1UcnVlLGV4aXN0X29rPVRydWUpCnM9KHJvb3QvJ2tpdHMvc2hlbmcvQm9vdFByb2dyZXNzLmMnKS5yZWFkX3RleHQoKTtib2R5PXNbcy5pbmRleCgndm9pZCBib290X3Byb2dyZXNzX3Byb2Nlc3Nfc3RhZ2UoJyk6cy5pbmRleCgndm9pZCBib290X3Byb2dyZXNzX2lycSgnKV0KcHJlZml4PXInJycKI2luY2x1ZGUgPHN0ZGludC5oPgojaW5jbHVkZSA8c3RkaW8uaD4KI2luY2x1ZGUgPHN0cmluZy5oPgojaW5jbHVkZSA8YXNzZXJ0Lmg+CiNpbmNsdWRlICJCb290UHJvZ3Jlc3NDb3JlLmgiCiNpbmNsdWRlICJCb290UHJvZ3Jlc3NMaWZlY3ljbGUuaCIKc3RhdGljIHN0cnVjdCBicF9jb3JlIHN0YXRlOwpzdGF0aWMgc3RydWN0IGJwX2V4aXRzIGV4aXRfcmVjb3JkczsKc3RhdGljIHVuc2lnbmVkIGVuYWJsZWQ9MixzdGFydGVkPTEsZXhpdF9sb2NrLGV4aXRfZHJvcHBlZDsKc3RhdGljIHZvaWQgKCpib290X3Byb2dyZXNzX2V4aXRfZmF1bHQpKGludCx1bnNpZ25lZCxjaGFyICosdW5zaWduZWQgbG9uZyk7CnN0YXRpYyBpbnQgcmVjb3JkZXJfYnVzeTsKc3RhdGljIGludCB0YWtlKHZvaWQpe3JldHVybiAhcmVjb3JkZXJfYnVzeTt9CnN0YXRpYyB2b2lkIHJlbGVhc2Uodm9pZCl7fQpzdGF0aWMgdW5zaWduZWQgc2Vjb25kcyh2b2lkKXtyZXR1cm4gNzAxO30Kc3RhdGljIHZvaWQgZHJhdyh1bnNpZ25lZCBub3cpeyh2b2lkKW5vdzt9CicnJwptYWluPXInJycKaW50IG1haW4odm9pZCl7CiBib290X3Byb2dyZXNzX3Byb2Nlc3Nfc3RhZ2UoMzUxLCJ4cGNwcm94eSIsImV4ZWMgcHJvY2VzcyBzaWduYXR1cmUgYWNjZXB0ZWQiKTsKIGFzc2VydChzdGF0ZS5oaXN0b3J5X2NvdW50PT0xJiZzdHJzdHIoc3RhdGUuaGlzdG9yeVswXS50ZXh0LCJ0YXJnZXQgcGlkPTM1MSB4cGNwcm94eSIpJiZzdGF0ZS5oaXN0b3J5WzBdLnNlY29uZHM9PTcwMSk7CiByZWNvcmRlcl9idXN5PTE7Ym9vdF9wcm9ncmVzc19wcm9jZXNzX3N0YWdlKDEsImxhdW5jaGQiLCJidXN5Iik7YXNzZXJ0KHN0YXRlLmhpc3RvcnlfY291bnQ9PTEpO3JlY29yZGVyX2J1c3k9MDsKIGJvb3RfcHJvZ3Jlc3NfZXhpdCgzNTEsImhlbHBlciIsMCwwLDApO2Fzc2VydChleGl0X3JlY29yZHMudG90YWw9PTEmJiFleGl0X3JlY29yZHMuZmFpbGVkKTsKIGJvb3RfcHJvZ3Jlc3NfZXhpdCgzNTIsIndhdGNoZG9nZCIsNSwyLDUpO2Fzc2VydChleGl0X3JlY29yZHMuZmFpbGVkPT0xJiZzdHJzdHIoZXhpdF9yZWNvcmRzLmZhaWx1cmVzWzBdLCJzaWc9NSBleGl0PTAgbnM9MiBzdWI9NSIpKTsKIGZvcihpbnQgaT0wO2k8MTAwMDsrK2kpYm9vdF9wcm9ncmVzc19leGl0KDQwMCtpLCJzdWNjZXNzZnVsIGhlbHBlciIsMCwwLDApOwogYXNzZXJ0KGV4aXRfcmVjb3Jkcy50b3RhbD09MTAwMiYmZXhpdF9yZWNvcmRzLmZhaWxlZD09MSYmc3Ryc3RyKGV4aXRfcmVjb3Jkcy5mYWlsdXJlc1swXSwid2F0Y2hkb2dkIikpOwogYm9vdF9wcm9ncmVzc19leGl0KDE0MDAsImRhZW1vbiIsMjU2LDAsMCk7YXNzZXJ0KHN0cnN0cihleGl0X3JlY29yZHMuZmFpbHVyZXNbMV0sInNpZz0wIGV4aXQ9MSIpKTsKIGZvcihpbnQgaT0wO2k8MTAwMDsrK2kpYm9vdF9wcm9ncmVzc19leGl0KDIwMDAraSwib3JkaW5hcnkgU0lHS0lMTCIsOSwyLDkpOwogYXNzZXJ0KGV4aXRfcmVjb3Jkcy5jcmFzaGVzPT0xJiZzdHJzdHIoZXhpdF9yZWNvcmRzLmNyYXNoWzBdLCJ3YXRjaGRvZ2QiKSk7CiBib290X3Byb2dyZXNzX2V4aXQoMzAwMSwiSU9NRkJfYmljc19kYWVtb24iLDExLDIsMTEpOwogYXNzZXJ0KGV4aXRfcmVjb3Jkcy5jcmFzaGVzPT0yJiZzdHJzdHIoZXhpdF9yZWNvcmRzLmNyYXNoWzFdLCJzaWc9MTEiKSk7CiBzdHJ1Y3QgYnBfZXhpdHMgYmVmb3JlPWV4aXRfcmVjb3JkcztleGl0X2xvY2s9MTtib290X3Byb2dyZXNzX2V4aXQoMSwibGF1bmNoZCIsOSwyLDkpO2Fzc2VydCghbWVtY21wKCZiZWZvcmUsJmV4aXRfcmVjb3JkcyxzaXplb2YoYmVmb3JlKSkmJmV4aXRfZHJvcHBlZD09MSk7ZXhpdF9sb2NrPTA7CiBlbmFibGVkPTA7Ym9vdF9wcm9ncmVzc19leGl0KDEsImlnbm9yZWQiLDksMiw5KTthc3NlcnQoIW1lbWNtcCgmYmVmb3JlLCZleGl0X3JlY29yZHMsc2l6ZW9mKGJlZm9yZSkpKTsKIHB1dHMoIlBBU1M6IGFjdHVhbCB0YXJnZXQtcHJvY2VzcyBhdHRyaWJ1dGlvbiwgZ2F0ZSByZWZ1c2FsLCBleGl0IHNpZ25hbC9zdGF0dXMvcmVhc29uIGZvcm1hdHRpbmcsIGZhaWx1cmUgcmV0ZW50aW9uIGFjcm9zcyAxMDAwIHN1Y2Nlc3NmdWwgaGVscGVycyBwbHVzIHNlcGFyYXRlIGNyYXNoLXNpZ25hbCByZXRlbnRpb24gYWNyb3NzIDEwMDAgU0lHS0lMTCBleGl0cyBhbmQgY29udGVudGlvbiBhY2NvdW50aW5nIik7Cn0KJycnCihvdXQvJ3Rlc3QuYycpLndyaXRlX3RleHQocHJlZml4K2JvZHkrbWFpbikKc3VicHJvY2Vzcy5ydW4oWydjbGFuZycsJy1zdGQ9YzExJywnLVdhbGwnLCctV2V4dHJhJywnLVdlcnJvcicsJy1Xbm8tdW51c2VkLWZ1bmN0aW9uJywnLU8xJywnLWcnLCctZnNhbml0aXplPWFkZHJlc3MsdW5kZWZpbmVkJywnLUknLHN0cihyb290LydraXRzL3NoZW5nJyksc3RyKG91dC8ndGVzdC5jJyksJy1vJyxzdHIob3V0Lyd0ZXN0JyldLGNoZWNrPVRydWUsdGltZW91dD00NSkKcj1zdWJwcm9jZXNzLnJ1bihbc3RyKG91dC8ndGVzdCcpXSxjaGVjaz1UcnVlLGNhcHR1cmVfb3V0cHV0PVRydWUsdGV4dD1UcnVlLHRpbWVvdXQ9MTApO3ByaW50KHIuc3Rkb3V0LGVuZD0nJykKKG91dC8ncmVwb3J0Lmpzb24nKS53cml0ZV90ZXh0KGpzb24uZHVtcHMoZGljdChwYXNzZWQ9VHJ1ZSxoZWxwZXJfc2hhMjU2PWhhc2hsaWIuc2hhMjU2KGJvZHkuZW5jb2RlKCkpLmhleGRpZ2VzdCgpLGNsb2NrX3JlbmRlcl9kZXBlbmRlbmNpZXNfc3R1YmJlZD1UcnVlLGhhcmR3YXJlX2V4aXRfY2F1c2VzX29ic2VydmVkPUZhbHNlKSxpbmRlbnQ9MikrJ1xuJykK
+#!/usr/bin/env python3
+"""Execute actual process-stage and exit recorder helpers with clock/render stubs."""
+from pathlib import Path
+import hashlib,json,subprocess
+root=Path(__file__).resolve().parents[1];out=root/'build/cpu-desktop/lifecycle';out.mkdir(parents=True,exist_ok=True)
+s=(root/'kits/sheng/BootProgress.c').read_text();body=s[s.index('void boot_progress_process_stage('):s.index('void boot_progress_irq(')]
+prefix=r'''
+#include <stdint.h>
+#include <stdio.h>
+#include <string.h>
+#include <assert.h>
+#include "BootProgressCore.h"
+#include "BootProgressLifecycle.h"
+static struct bp_core state;
+static struct bp_exits exit_records;
+static unsigned enabled=2,started=1,exit_lock,exit_dropped;
+static void (*boot_progress_exit_fault)(int,unsigned,char *,unsigned long);
+static int recorder_busy;
+static int take(void){return !recorder_busy;}
+static void release(void){}
+static unsigned seconds(void){return 701;}
+static void draw(unsigned now){(void)now;}
+'''
+main=r'''
+int main(void){
+ boot_progress_process_stage(351,"xpcproxy","exec process signature accepted");
+ assert(state.history_count==1&&strstr(state.history[0].text,"target pid=351 xpcproxy")&&state.history[0].seconds==701);
+ recorder_busy=1;boot_progress_process_stage(1,"launchd","busy");assert(state.history_count==1);recorder_busy=0;
+ boot_progress_exit(351,"helper",0,0,0);assert(exit_records.total==1&&!exit_records.failed);
+ boot_progress_exit(352,"watchdogd",5,2,5);assert(exit_records.failed==1&&strstr(exit_records.failures[0],"sig=5 exit=0 ns=2 sub=5"));
+ for(int i=0;i<1000;++i)boot_progress_exit(400+i,"successful helper",0,0,0);
+ assert(exit_records.total==1002&&exit_records.failed==1&&strstr(exit_records.failures[0],"watchdogd"));
+ boot_progress_exit(1400,"daemon",256,0,0);assert(strstr(exit_records.failures[1],"sig=0 exit=1"));
+ for(int i=0;i<1000;++i)boot_progress_exit(2000+i,"ordinary SIGKILL",9,2,9);
+ assert(exit_records.crashes==1&&strstr(exit_records.crash[0],"watchdogd"));
+ boot_progress_exit(3001,"IOMFB_bics_daemon",11,2,11);
+ assert(exit_records.crashes==2&&strstr(exit_records.crash[1],"sig=11"));
+ struct bp_exits before=exit_records;exit_lock=1;boot_progress_exit(1,"launchd",9,2,9);assert(!memcmp(&before,&exit_records,sizeof(before))&&exit_dropped==1);exit_lock=0;
+ enabled=0;boot_progress_exit(1,"ignored",9,2,9);assert(!memcmp(&before,&exit_records,sizeof(before)));
+ puts("PASS: actual target-process attribution, gate refusal, exit signal/status/reason formatting, failure retention across 1000 successful helpers plus separate crash-signal retention across 1000 SIGKILL exits and contention accounting");
+}
+'''
+(out/'test.c').write_text(prefix+body+main)
+subprocess.run(['clang','-std=c11','-Wall','-Wextra','-Werror','-Wno-unused-function','-O1','-g','-fsanitize=address,undefined','-I',str(root/'kits/sheng'),str(out/'test.c'),'-o',str(out/'test')],check=True,timeout=45)
+r=subprocess.run([str(out/'test')],check=True,capture_output=True,text=True,timeout=10);print(r.stdout,end='')
+(out/'report.json').write_text(json.dumps(dict(passed=True,helper_sha256=hashlib.sha256(body.encode()).hexdigest(),clock_render_dependencies_stubbed=True,hardware_exit_causes_observed=False),indent=2)+'\n')

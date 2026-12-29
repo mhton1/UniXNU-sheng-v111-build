@@ -1,1 +1,22 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJIb3N0IHRlc3RzIG9mIHRoZSBRVEVFIG9iamVjdCBpbnZvY2F0aW9uIGNvZGVjIGFuZCBjYWxsYmFjayBsb29wIChwYWNrYWdlL3Rlc3RzL3Fjb210ZWVfaG9zdC5jLCBwYWNrYWdlL1Fjb21UZWVNc2cuYykgYW5kIHRoZQpTQ00gZnVuY3Rpb24gaWRzIChwYWNrYWdlL1Fjb21TY20uaCkuIE1vZGVsIHRlc3RzIG9ubHk7IGEgZmFrZSBRVEVFIHN0YW5kcyBpbiBmb3IgdGhlIHNlY3VyZSB3b3JsZC4iIiIKaW1wb3J0IHN1YnByb2Nlc3MKaW1wb3J0IHN5cwppbXBvcnQgdGVtcGZpbGUKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpST09UID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0KUEFDS0FHRSA9IFJPT1QgLyAna2l0cy9zaGVuZycgaWYgKFJPT1QgLyAna2l0cy9zaGVuZycpLmlzX2RpcigpIGVsc2UgUk9PVCAvICdwYWNrYWdlJwpTT1VSQ0VTID0gWyd0ZXN0cy9xY29tdGVlX2hvc3QuYycsICdRY29tVGVlTXNnLmMnXQoKd2l0aCB0ZW1wZmlsZS5UZW1wb3JhcnlEaXJlY3RvcnkoKSBhcyB0bXA6CiAgICBleGUgPSBQYXRoKHRtcCkgLyAncWNvbXRlZS1ob3N0JwogICAgc3VicHJvY2Vzcy5ydW4oWydjYycsICctc3RkPWMxMScsICctV2FsbCcsICctV2V4dHJhJywgJy1XZXJyb3InLCAnLU8xJywgJy1nJywgJy1mc2FuaXRpemU9YWRkcmVzcyx1bmRlZmluZWQnLAogICAgICAgICAgICAgICAgICAgICpbc3RyKFBBQ0tBR0UgLyBzKSBmb3IgcyBpbiBTT1VSQ0VTXSwgJy1vJywgc3RyKGV4ZSldLCBjaGVjaz1UcnVlKQogICAgcmVzdWx0ID0gc3VicHJvY2Vzcy5ydW4oW3N0cihleGUpXSwgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgdGV4dD1UcnVlKQpzeXMuc3RkZXJyLndyaXRlKHJlc3VsdC5zdGRlcnIpCmlmIHJlc3VsdC5yZXR1cm5jb2RlICE9IDA6CiAgICByYWlzZSBTeXN0ZW1FeGl0KCdGQUlMOiBRVEVFIG1lc3NhZ2UgaG9zdCB0ZXN0cycpCnByaW50KHJlc3VsdC5zdGRvdXQuc3RyaXAoKSkKcHJpbnQoJ1BBU1M6IFFURUUgbWVzc2FnZSBob3N0IHRlc3RzIChtb2RlbCBvbmx5KScpCg==
+#!/usr/bin/env python3
+"""Host tests of the QTEE object invocation codec and callback loop (package/tests/qcomtee_host.c, package/QcomTeeMsg.c) and the
+SCM function ids (package/QcomScm.h). Model tests only; a fake QTEE stands in for the secure world."""
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+PACKAGE = ROOT / 'kits/sheng' if (ROOT / 'kits/sheng').is_dir() else ROOT / 'package'
+SOURCES = ['tests/qcomtee_host.c', 'QcomTeeMsg.c']
+
+with tempfile.TemporaryDirectory() as tmp:
+    exe = Path(tmp) / 'qcomtee-host'
+    subprocess.run(['cc', '-std=c11', '-Wall', '-Wextra', '-Werror', '-O1', '-g', '-fsanitize=address,undefined',
+                    *[str(PACKAGE / s) for s in SOURCES], '-o', str(exe)], check=True)
+    result = subprocess.run([str(exe)], capture_output=True, text=True)
+sys.stderr.write(result.stderr)
+if result.returncode != 0:
+    raise SystemExit('FAIL: QTEE message host tests')
+print(result.stdout.strip())
+print('PASS: QTEE message host tests (model only)')

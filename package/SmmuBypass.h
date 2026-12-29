@@ -1,1 +1,83 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gUGFzcy10aHJvdWdoIHN0cmVhbSBtYXBwaW5nIGluIHRoZSBmaXJtd2FyZS1tYW5hZ2VkIGFwcHMgU01NVSwgZm9yIGEgZGV2aWNlIHdob3NlIERNQSBtdXN0IHJlYWNoIHBoeXNpY2FsIG1lbW9yeQovLyAobm90IGEgcGFnZS10YWJsZSBtYXBwaW5nLCBub3QgYW4gQWRyZW5vIGNvbnRleHQpLiBUaGlzIGlzIHRoZSBzZXF1ZW5jZSBMaW51eCdzIHFjb21fc21tdSBieXBhc3MgcXVpcmsgZGVzY3JpYmVzIGFuZCB0aGUKLy8gVUZTIGRyaXZlciBhbHJlYWR5IHVzZXMgb24gdGhpcyBib2FyZCAoZG9jcy9uYXRpdmUtdWZzLm1kKTogdGhlIGxhc3QgY29udGV4dCBiYW5rIChTQ1RMUj0wLCBDQkFSLlRZUEU9UzFfVFJBTlNfUzJfQllQQVNTLAovLyBDQkEyUi5WQTY0PTEpIGlzIHNoYXJlZCBieSBldmVyeSBieXBhc3Mgc3RyZWFtOyBhIHN0cmVhbSBtYXBzIHRvIGl0IHdpdGggUzJDUiBUWVBFPVRSQU5TTEFURSAoYSBUWVBFPUJZUEFTUyBTMkNSIHJlYWRzCi8vIGJhY2sgYXMgRkFVTFQgb24gdGhpcyBmaXJtd2FyZSkgYW5kIFMyQ1IgaXMgd3JpdHRlbiBiZWZvcmUgU01SLiBVbmxpa2UgdGhlIFVGUyBwbGFubmVyIHRoaXMgb25lIGxldHMgc2V2ZXJhbCBzdHJlYW1zIHNoYXJlCi8vIHRoZSBiYW5rLiBQdXJlIHBsYW5uaW5nL2NvbmZpZ3VyYXRpb24gb3ZlciByZWdpc3RlciBjYWxsYmFja3M7IGhvc3QtdGVzdGVkIGJ5IFRvdWNoQm9hcmRUZXN0cy5jLgojaWZuZGVmIFNIRU5HX1NNTVVfQllQQVNTX0gKI2RlZmluZSBTSEVOR19TTU1VX0JZUEFTU19ICiNpbmNsdWRlIDxzdGRpbnQuaD4KCnN0cnVjdCBzbW11X2lvIHsKICAgIHZvaWQgKmN0eDsKICAgIHVpbnQzMl90ICgqcmQpKHZvaWQgKmN0eCwgdW5zaWduZWQgb2Zmc2V0KTsKICAgIHZvaWQgKCp3cikodm9pZCAqY3R4LCB1bnNpZ25lZCBvZmZzZXQsIHVpbnQzMl90IHZhbHVlKTsgICAvLyBtdXN0IGNvbXBsZXRlIGFuIE1NSU8gYmFycmllciBiZWZvcmUgcmV0dXJuaW5nCn07CnN0cnVjdCBzbW11X3BsYW4gewogICAgdW5zaWduZWQgc2xvdCwgYmFuaywgcGFnZXM7CiAgICBpbnQgcmV1c2U7ICAgICAgICAgICAgICAgLy8gdGhlIHN0cmVhbSBhbHJlYWR5IG1hcHMgdG8gdGhlIGJhbmsKICAgIGludCBiYW5rX3JlYWR5OyAgICAgICAgICAvLyBhbm90aGVyIHN0cmVhbSAob3IgYW4gZWFybGllciBydW4pIGFscmVhZHkgbGVmdCB0aGUgYmFuayBpbiBieXBhc3Mgc3RhdGUKICAgIGNvbnN0IGNoYXIgKmVycm9yOwp9OwpzdGF0aWMgaW5saW5lIHVuc2lnbmVkIHNtbXVfYml0cyh1bnNpZ25lZCBjb2RlKSB7CiAgICBzd2l0Y2ggKGNvZGUpIHtjYXNlIDA6IHJldHVybiAzMjsgY2FzZSAxOiByZXR1cm4gMzY7IGNhc2UgMjogcmV0dXJuIDQwOyBjYXNlIDM6IHJldHVybiA0MjsgY2FzZSA0OiByZXR1cm4gNDQ7IGNhc2UgNTogcmV0dXJuIDQ4OyBkZWZhdWx0OiByZXR1cm4gMDt9Cn0KLy8gZG1hL2J5dGVzOiB0aGUgcGh5c2ljYWwgcmFuZ2UgdGhlIGRldmljZSB3aWxsIGFjY2VzczsgcmVmdXNlZCB3aGVuIGl0IGV4Y2VlZHMgdGhlIGlucHV0LCBvdXRwdXQgb3IgaW50ZXJtZWRpYXRlIHdpZHRoLgpzdGF0aWMgaW5saW5lIHN0cnVjdCBzbW11X3BsYW4gc21tdV9wbGFuX2J5cGFzcyhjb25zdCBzdHJ1Y3Qgc21tdV9pbyAqaW8sIHVpbnQxNl90IHN0cmVhbSwgdWludDY0X3QgZG1hLCB1aW50NjRfdCBieXRlcykgewogICAgc3RydWN0IHNtbXVfcGxhbiBwID0gezB4ZmZmZmZmZmZ1LCAwLCAwLCAwLCAwLCAwfTsKICAgIHVpbnQzMl90IGlkcjAgPSBpby0+cmQoaW8tPmN0eCwgMHgyMCksIGlkcjEgPSBpby0+cmQoaW8tPmN0eCwgMHgyNCksIGlkcjIgPSBpby0+cmQoaW8tPmN0eCwgMHgyOCk7CiAgICB1bnNpZ25lZCBjb3VudCA9IGlkcjAgJiAyNTU7CiAgICBpZiAoIShpZHIwICYgKDF1IDw8IDMwKSkgfHwgIShpZHIyICYgKDF1IDw8IDEyKSkpIHtwLmVycm9yID0gIlNNTVUgQUFyY2g2NCBzdGFnZSAxIHVuc3VwcG9ydGVkIjsgcmV0dXJuIHA7fQogICAgZm9yICh1bnNpZ25lZCBzaGlmdCA9IDA7IHNoaWZ0IDw9IDg7IHNoaWZ0ICs9IDQpIHsKICAgICAgICB1bnNpZ25lZCBiaXRzID0gc21tdV9iaXRzKChpZHIyID4+IHNoaWZ0KSAmIDE1KTsKICAgICAgICBpZiAoIWJpdHMgfHwgIWJ5dGVzIHx8IGRtYSA+PSAoMXVsbCA8PCBiaXRzKSB8fCBieXRlcyA+ICgxdWxsIDw8IGJpdHMpIC0gZG1hKSB7cC5lcnJvciA9ICJETUEgZXhjZWVkcyBTTU1VIGFkZHJlc3Mgd2lkdGgiOyByZXR1cm4gcDt9CiAgICB9CiAgICB1bnNpZ25lZCBiYW5rcyA9IGlkcjEgJiAyNTU7CiAgICBwLnBhZ2VzID0gMXUgPDwgKCgoaWRyMSA+PiAyOCkgJiA3KSArIDEpOwogICAgaWYgKChpZHIxID4+IDMxKSB8fCAhY291bnQgfHwgcC5wYWdlcyA+IDEyOCB8fCBiYW5rcyA8IDIgfHwgYmFua3MgPiAxMjggfHwgKHAucGFnZXMgKyBiYW5rcykgKiA0MDk2dSA+IDB4ZDAwMDB1KSB7CiAgICAgICAgcC5lcnJvciA9ICJ1bnN1cHBvcnRlZCBTTU1VIGdlb21ldHJ5IjsgcmV0dXJuIHA7CiAgICB9CiAgICBpZiAoY291bnQgPiAxMjgpIGNvdW50ID0gMTI4OyAgIC8vIHRoZSBmaXJtd2FyZSdzIHJlbGlhYmx5IGFjY2Vzc2libGUgZ3JvdXBzIG9ubHkKICAgIHAuYmFuayA9IGJhbmtzIC0gMTsKICAgIHVuc2lnbmVkIG1hdGNoZXMgPSAwLCBzaGFyaW5nID0gMDsKICAgIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCBjb3VudDsgKytpKSB7CiAgICAgICAgdWludDMyX3Qgc21yID0gaW8tPnJkKGlvLT5jdHgsIDB4ODAwICsgNCAqIGkpOwogICAgICAgIGlmICghKHNtciAmIDB4ODAwMDAwMDB1KSkge2lmIChwLnNsb3QgPT0gMHhmZmZmZmZmZnUpIHAuc2xvdCA9IGk7IGNvbnRpbnVlO30KICAgICAgICB1aW50MzJfdCBzMmNyID0gaW8tPnJkKGlvLT5jdHgsIDB4YzAwICsgNCAqIGkpOwogICAgICAgIHVpbnQzMl90IG1hc2sgPSAoc21yID4+IDE2KSAmIDB4N2ZmZjsKICAgICAgICBpbnQgb3VyQmFuayA9ICgoczJjciA+PiAxNikgJiAzKSA9PSAwICYmIChzMmNyICYgMjU1KSA9PSBwLmJhbms7CiAgICAgICAgaWYgKCgoc21yIF4gc3RyZWFtKSAmIDB4ZmZmZiAmIH5tYXNrKSA9PSAwKSB7CiAgICAgICAgICAgIGlmICgrK21hdGNoZXMgPiAxIHx8IG1hc2sgfHwgIW91ckJhbmspIHtwLnNsb3QgPSBpOyBwLmVycm9yID0gImNvbmZsaWN0aW5nIHN0cmVhbSBtYXBwaW5nIjsgcmV0dXJuIHA7fQogICAgICAgICAgICBwLnJldXNlID0gMTsgcC5zbG90ID0gaTsKICAgICAgICB9IGVsc2UgaWYgKG91ckJhbmspIHsKICAgICAgICAgICAgKytzaGFyaW5nOwogICAgICAgIH0KICAgIH0KICAgIHVpbnQzMl90IHNjdGxyID0gaW8tPnJkKGlvLT5jdHgsIChwLnBhZ2VzICsgcC5iYW5rKSAqIDQwOTZ1KTsKICAgIHVpbnQzMl90IGNiYXIgPSBpby0+cmQoaW8tPmN0eCwgMHgxMDAwICsgNCAqIHAuYmFuayksIGNiYTJyID0gaW8tPnJkKGlvLT5jdHgsIDB4MTgwMCArIDQgKiBwLmJhbmspOwogICAgcC5iYW5rX3JlYWR5ID0gKHNjdGxyID09IDAgJiYgY2JhciA9PSAweDEwMDAwICYmIChjYmEyciAmIH4xdSkgPT0gMCAmJiAoY2JhMnIgJiAxdSkpOwogICAgaWYgKChzY3RsciAmIDEpIHx8ICgoc2hhcmluZyB8fCBwLnJldXNlKSAmJiAhcC5iYW5rX3JlYWR5KSkge3AuZXJyb3IgPSAicmVzZXJ2ZWQgY29udGV4dCBiYW5rIGlzIG5vdCBhIGJ5cGFzcyBiYW5rIjsgcmV0dXJuIHA7fQogICAgaWYgKHAuc2xvdCA9PSAweGZmZmZmZmZmdSkgcC5lcnJvciA9ICJubyBmcmVlIHN0cmVhbS1tYXRjaCBncm91cCI7CiAgICByZXR1cm4gcDsKfQpzdGF0aWMgaW5saW5lIGNvbnN0IGNoYXIgKnNtbXVfY29uZmlndXJlX2J5cGFzcyhjb25zdCBzdHJ1Y3Qgc21tdV9pbyAqaW8sIGNvbnN0IHN0cnVjdCBzbW11X3BsYW4gKnAsIHVpbnQxNl90IHN0cmVhbSkgewogICAgaWYgKHAtPmVycm9yKSByZXR1cm4gcC0+ZXJyb3I7CiAgICB1bnNpZ25lZCBjYiA9IChwLT5wYWdlcyArIHAtPmJhbmspICogNDA5NnU7CiAgICBpZiAoIXAtPmJhbmtfcmVhZHkpIHsKICAgICAgICBpby0+d3IoaW8tPmN0eCwgY2IsIDApOwogICAgICAgIGlvLT53cihpby0+Y3R4LCAweDE4MDAgKyA0ICogcC0+YmFuaywgMSk7CiAgICAgICAgaW8tPndyKGlvLT5jdHgsIDB4MTAwMCArIDQgKiBwLT5iYW5rLCAweDEwMDAwKTsKICAgIH0KICAgIGlmIChpby0+cmQoaW8tPmN0eCwgY2IpICE9IDAgfHwgaW8tPnJkKGlvLT5jdHgsIDB4MTgwMCArIDQgKiBwLT5iYW5rKSAhPSAxIHx8IGlvLT5yZChpby0+Y3R4LCAweDEwMDAgKyA0ICogcC0+YmFuaykgIT0gMHgxMDAwMCkKICAgICAgICByZXR1cm4gIlNNTVUgYnlwYXNzIGJhbmsgcmVhZGJhY2siOwogICAgaWYgKCFwLT5yZXVzZSkgewogICAgICAgIGlvLT53cihpby0+Y3R4LCAweGMwMCArIDQgKiBwLT5zbG90LCBwLT5iYW5rKTsKICAgICAgICBpZiAoaW8tPnJkKGlvLT5jdHgsIDB4YzAwICsgNCAqIHAtPnNsb3QpICE9IHAtPmJhbmspIHJldHVybiAiU01NVSBzdHJlYW0gY29udGV4dCByZWFkYmFjayI7CiAgICAgICAgaW8tPndyKGlvLT5jdHgsIDB4ODAwICsgNCAqIHAtPnNsb3QsIDB4ODAwMDAwMDB1IHwgc3RyZWFtKTsKICAgIH0KICAgIGlmIChpby0+cmQoaW8tPmN0eCwgMHg4MDAgKyA0ICogcC0+c2xvdCkgIT0gKDB4ODAwMDAwMDB1IHwgc3RyZWFtKSB8fCBpby0+cmQoaW8tPmN0eCwgMHhjMDAgKyA0ICogcC0+c2xvdCkgIT0gcC0+YmFuaykKICAgICAgICByZXR1cm4gIlNNTVUgc3RyZWFtIG1hcHBpbmcgcmVhZGJhY2siOwogICAgcmV0dXJuIDA7Cn0KI2VuZGlmCg==
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Pass-through stream mapping in the firmware-managed apps SMMU, for a device whose DMA must reach physical memory
+// (not a page-table mapping, not an Adreno context). This is the sequence Linux's qcom_smmu bypass quirk describes and the
+// UFS driver already uses on this board (docs/native-ufs.md): the last context bank (SCTLR=0, CBAR.TYPE=S1_TRANS_S2_BYPASS,
+// CBA2R.VA64=1) is shared by every bypass stream; a stream maps to it with S2CR TYPE=TRANSLATE (a TYPE=BYPASS S2CR reads
+// back as FAULT on this firmware) and S2CR is written before SMR. Unlike the UFS planner this one lets several streams share
+// the bank. Pure planning/configuration over register callbacks; host-tested by TouchBoardTests.c.
+#ifndef SHENG_SMMU_BYPASS_H
+#define SHENG_SMMU_BYPASS_H
+#include <stdint.h>
+
+struct smmu_io {
+    void *ctx;
+    uint32_t (*rd)(void *ctx, unsigned offset);
+    void (*wr)(void *ctx, unsigned offset, uint32_t value);   // must complete an MMIO barrier before returning
+};
+struct smmu_plan {
+    unsigned slot, bank, pages;
+    int reuse;               // the stream already maps to the bank
+    int bank_ready;          // another stream (or an earlier run) already left the bank in bypass state
+    const char *error;
+};
+static inline unsigned smmu_bits(unsigned code) {
+    switch (code) {case 0: return 32; case 1: return 36; case 2: return 40; case 3: return 42; case 4: return 44; case 5: return 48; default: return 0;}
+}
+// dma/bytes: the physical range the device will access; refused when it exceeds the input, output or intermediate width.
+static inline struct smmu_plan smmu_plan_bypass(const struct smmu_io *io, uint16_t stream, uint64_t dma, uint64_t bytes) {
+    struct smmu_plan p = {0xffffffffu, 0, 0, 0, 0, 0};
+    uint32_t idr0 = io->rd(io->ctx, 0x20), idr1 = io->rd(io->ctx, 0x24), idr2 = io->rd(io->ctx, 0x28);
+    unsigned count = idr0 & 255;
+    if (!(idr0 & (1u << 30)) || !(idr2 & (1u << 12))) {p.error = "SMMU AArch64 stage 1 unsupported"; return p;}
+    for (unsigned shift = 0; shift <= 8; shift += 4) {
+        unsigned bits = smmu_bits((idr2 >> shift) & 15);
+        if (!bits || !bytes || dma >= (1ull << bits) || bytes > (1ull << bits) - dma) {p.error = "DMA exceeds SMMU address width"; return p;}
+    }
+    unsigned banks = idr1 & 255;
+    p.pages = 1u << (((idr1 >> 28) & 7) + 1);
+    if ((idr1 >> 31) || !count || p.pages > 128 || banks < 2 || banks > 128 || (p.pages + banks) * 4096u > 0xd0000u) {
+        p.error = "unsupported SMMU geometry"; return p;
+    }
+    if (count > 128) count = 128;   // the firmware's reliably accessible groups only
+    p.bank = banks - 1;
+    unsigned matches = 0, sharing = 0;
+    for (unsigned i = 0; i < count; ++i) {
+        uint32_t smr = io->rd(io->ctx, 0x800 + 4 * i);
+        if (!(smr & 0x80000000u)) {if (p.slot == 0xffffffffu) p.slot = i; continue;}
+        uint32_t s2cr = io->rd(io->ctx, 0xc00 + 4 * i);
+        uint32_t mask = (smr >> 16) & 0x7fff;
+        int ourBank = ((s2cr >> 16) & 3) == 0 && (s2cr & 255) == p.bank;
+        if (((smr ^ stream) & 0xffff & ~mask) == 0) {
+            if (++matches > 1 || mask || !ourBank) {p.slot = i; p.error = "conflicting stream mapping"; return p;}
+            p.reuse = 1; p.slot = i;
+        } else if (ourBank) {
+            ++sharing;
+        }
+    }
+    uint32_t sctlr = io->rd(io->ctx, (p.pages + p.bank) * 4096u);
+    uint32_t cbar = io->rd(io->ctx, 0x1000 + 4 * p.bank), cba2r = io->rd(io->ctx, 0x1800 + 4 * p.bank);
+    p.bank_ready = (sctlr == 0 && cbar == 0x10000 && (cba2r & ~1u) == 0 && (cba2r & 1u));
+    if ((sctlr & 1) || ((sharing || p.reuse) && !p.bank_ready)) {p.error = "reserved context bank is not a bypass bank"; return p;}
+    if (p.slot == 0xffffffffu) p.error = "no free stream-match group";
+    return p;
+}
+static inline const char *smmu_configure_bypass(const struct smmu_io *io, const struct smmu_plan *p, uint16_t stream) {
+    if (p->error) return p->error;
+    unsigned cb = (p->pages + p->bank) * 4096u;
+    if (!p->bank_ready) {
+        io->wr(io->ctx, cb, 0);
+        io->wr(io->ctx, 0x1800 + 4 * p->bank, 1);
+        io->wr(io->ctx, 0x1000 + 4 * p->bank, 0x10000);
+    }
+    if (io->rd(io->ctx, cb) != 0 || io->rd(io->ctx, 0x1800 + 4 * p->bank) != 1 || io->rd(io->ctx, 0x1000 + 4 * p->bank) != 0x10000)
+        return "SMMU bypass bank readback";
+    if (!p->reuse) {
+        io->wr(io->ctx, 0xc00 + 4 * p->slot, p->bank);
+        if (io->rd(io->ctx, 0xc00 + 4 * p->slot) != p->bank) return "SMMU stream context readback";
+        io->wr(io->ctx, 0x800 + 4 * p->slot, 0x80000000u | stream);
+    }
+    if (io->rd(io->ctx, 0x800 + 4 * p->slot) != (0x80000000u | stream) || io->rd(io->ctx, 0xc00 + 4 * p->slot) != p->bank)
+        return "SMMU stream mapping readback";
+    return 0;
+}
+#endif

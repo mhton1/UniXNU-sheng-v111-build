@@ -1,1 +1,51 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJCdWlsZCB0aGUgZnJlZXN0YW5kaW5nIEMxMSBjb3JlIG9mIFFjb21DYW1lcmEgZm9yIHRoZSBzZWxlY3RlZCBuYXRpdmUga2VybmVsLgpQcmludHMgT0JKIGxpbmVzIGZvciB0aGUgYm9hcmQgYnVpbGQuIiIiCmltcG9ydCBhcmdwYXJzZSwgaGFzaGxpYiwganNvbiwgc3VicHJvY2Vzcwpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKCnAgPSBhcmdwYXJzZS5Bcmd1bWVudFBhcnNlcihkZXNjcmlwdGlvbj1fX2RvY19fKQpwLmFkZF9hcmd1bWVudCgnY29tcG9uZW50JywgdHlwZT1QYXRoKQpwLmFkZF9hcmd1bWVudCgnb3V0cHV0JywgdHlwZT1QYXRoKQpwLmFkZF9hcmd1bWVudCgnLS10cmVlJywgdHlwZT1QYXRoLCByZXF1aXJlZD1UcnVlKQphID0gcC5wYXJzZV9hcmdzKCkKCmNvbXBvbmVudCwgdHJlZSwgb3V0ID0gYS5jb21wb25lbnQucmVzb2x2ZSgpLCBhLnRyZWUucmVzb2x2ZSgpLCBhLm91dHB1dC5yZXNvbHZlKCkKb3V0Lm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKcmVjaXBlID0ganNvbi5sb2FkcygodHJlZSAvICdidWlsZC94bnUvaW9zLW9iai9ERVZFTE9QTUVOVF9BUk02NF9CQ00yODM3L29zZm1rL0RFVkVMT1BNRU5UL3N0YXJ0dXAuby5qc29uJykucmVhZF90ZXh0KCkuc3RyaXAoKS5yc3RyaXAoJywnKSkKc291cmNlcyA9IHNvcnRlZCgoY29tcG9uZW50IC8gJ3NyYycpLmdsb2IoJyouYycpKQppbmNsdWRlcyA9IFtjb21wb25lbnQgLyAnaW5jbHVkZScsIGNvbXBvbmVudCAvICdzcmMnLCB0cmVlIC8gJy5jYWNoZS94bnUtd29yay9vc2ZtayddCm9iamVjdHMgPSBbXQoKZm9yIHNvdXJjZSBpbiBzb3VyY2VzOgogICAgb2JqID0gb3V0IC8gKHNvdXJjZS5zdGVtICsgJy5vJykKICAgIGNtZCwgYXJncywgaSA9IFtdLCByZWNpcGVbJ2FyZ3VtZW50cyddLCAwCiAgICB3aGlsZSBpIDwgbGVuKGFyZ3MpOgogICAgICAgIHZhbHVlID0gYXJnc1tpXQogICAgICAgIGlmIHZhbHVlID09IHJlY2lwZVsnZmlsZSddOgogICAgICAgICAgICBjbWQuYXBwZW5kKHN0cihzb3VyY2UpKQogICAgICAgIGVsaWYgdmFsdWUgaW4gKCctbycsICctTUYnLCAnLU1UJywgJy1NSicpOgogICAgICAgICAgICBpZiB2YWx1ZSA9PSAnLW8nOgogICAgICAgICAgICAgICAgY21kICs9IFsnLW8nLCBzdHIob2JqKV0KICAgICAgICAgICAgaSArPSAxCiAgICAgICAgZWxpZiB2YWx1ZSA9PSAnLVhjbGFuZycgYW5kIGFyZ3NbaSArIDFdLnN0YXJ0c3dpdGgoJy1XJyk6CiAgICAgICAgICAgIGkgKz0gMQogICAgICAgIGVsaWYgbm90IHZhbHVlLnN0YXJ0c3dpdGgoJy1XJyk6CiAgICAgICAgICAgIGNtZC5hcHBlbmQodmFsdWUpCiAgICAgICAgaSArPSAxCiAgICBjbWQgKz0gWyctT3onLCAnLVdhbGwnLCAnLVdleHRyYScsICctV2Vycm9yJywgJy1tZ2VuZXJhbC1yZWdzLW9ubHknXSArIFsnLUknICsgc3RyKGQpIGZvciBkIGluIGluY2x1ZGVzXQogICAgKG91dCAvIChzb3VyY2Uuc3RlbSArICcuY29tbWFuZC5qc29uJykpLndyaXRlX3RleHQoanNvbi5kdW1wcyhjbWQsIGluZGVudD0yKSArICdcbicpCiAgICByZXN1bHQgPSBzdWJwcm9jZXNzLnJ1bihjbWQsIGN3ZD1yZWNpcGVbJ2RpcmVjdG9yeSddLCB0ZXh0PVRydWUsIGNhcHR1cmVfb3V0cHV0PVRydWUpCiAgICAob3V0IC8gKHNvdXJjZS5zdGVtICsgJy5sb2cnKSkud3JpdGVfdGV4dChyZXN1bHQuc3Rkb3V0ICsgcmVzdWx0LnN0ZGVycikKICAgIGlmIHJlc3VsdC5yZXR1cm5jb2RlOgogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoZid7c291cmNlfTpcbntyZXN1bHQuc3RkZXJyWy00MDAwOl19JykKICAgIG9iamVjdHMuYXBwZW5kKG9iaikKCihvdXQgLyAncmVwb3J0Lmpzb24nKS53cml0ZV90ZXh0KGpzb24uZHVtcHMoZGljdCgKICAgIGJ1aWx0PVRydWUsCiAgICBoYXJkd2FyZV92ZXJpZmllZD1GYWxzZSwKICAgIHNvdXJjZT17c3RyKHMpOiBoYXNobGliLnNoYTI1NihzLnJlYWRfYnl0ZXMoKSkuaGV4ZGlnZXN0KCkgZm9yIHMgaW4gc291cmNlc30sCiAgICBvYmplY3RzPXtvLm5hbWU6IGhhc2hsaWIuc2hhMjU2KG8ucmVhZF9ieXRlcygpKS5oZXhkaWdlc3QoKSBmb3IgbyBpbiBvYmplY3RzfSwKKSwgaW5kZW50PTIpICsgJ1xuJykKZm9yIG9iaiBpbiBvYmplY3RzOgogICAgcHJpbnQoJ09CSiAnICsgc3RyKG9iaikpCg==
+#!/usr/bin/env python3
+"""Build the freestanding C11 core of QcomCamera for the selected native kernel.
+Prints OBJ lines for the board build."""
+import argparse, hashlib, json, subprocess
+from pathlib import Path
+
+p = argparse.ArgumentParser(description=__doc__)
+p.add_argument('component', type=Path)
+p.add_argument('output', type=Path)
+p.add_argument('--tree', type=Path, required=True)
+a = p.parse_args()
+
+component, tree, out = a.component.resolve(), a.tree.resolve(), a.output.resolve()
+out.mkdir(parents=True, exist_ok=True)
+recipe = json.loads((tree / 'build/xnu/ios-obj/DEVELOPMENT_ARM64_BCM2837/osfmk/DEVELOPMENT/startup.o.json').read_text().strip().rstrip(','))
+sources = sorted((component / 'src').glob('*.c'))
+includes = [component / 'include', component / 'src', tree / '.cache/xnu-work/osfmk']
+objects = []
+
+for source in sources:
+    obj = out / (source.stem + '.o')
+    cmd, args, i = [], recipe['arguments'], 0
+    while i < len(args):
+        value = args[i]
+        if value == recipe['file']:
+            cmd.append(str(source))
+        elif value in ('-o', '-MF', '-MT', '-MJ'):
+            if value == '-o':
+                cmd += ['-o', str(obj)]
+            i += 1
+        elif value == '-Xclang' and args[i + 1].startswith('-W'):
+            i += 1
+        elif not value.startswith('-W'):
+            cmd.append(value)
+        i += 1
+    cmd += ['-Oz', '-Wall', '-Wextra', '-Werror', '-mgeneral-regs-only'] + ['-I' + str(d) for d in includes]
+    (out / (source.stem + '.command.json')).write_text(json.dumps(cmd, indent=2) + '\n')
+    result = subprocess.run(cmd, cwd=recipe['directory'], text=True, capture_output=True)
+    (out / (source.stem + '.log')).write_text(result.stdout + result.stderr)
+    if result.returncode:
+        raise SystemExit(f'{source}:\n{result.stderr[-4000:]}')
+    objects.append(obj)
+
+(out / 'report.json').write_text(json.dumps(dict(
+    built=True,
+    hardware_verified=False,
+    source={str(s): hashlib.sha256(s.read_bytes()).hexdigest() for s in sources},
+    objects={o.name: hashlib.sha256(o.read_bytes()).hexdigest() for o in objects},
+), indent=2) + '\n')
+for obj in objects:
+    print('OBJ ' + str(obj))

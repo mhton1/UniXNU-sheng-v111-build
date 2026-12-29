@@ -1,1 +1,45 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJRdWVyeSBvbmx5IGZpeGVkIHJlYWQtb25seSBNU00gY2FwYWJpbGl0aWVzIGZyb20gdGhlIGV4aXN0aW5nIExpbnV4IGRyaXZlci4KClRoZSBsYXlvdXQvcXVlcnkgSURzIGFyZSBwaW5uZWQgdG8gdGhlIHJ1bm5pbmcgc291cmNlIHJldmlzaW9uIGluIHRoaXMKcmVwb3NpdG9yeS4gTm8gR0VNIGFsbG9jYXRpb24sIGJpbmRpbmcsIHN1Ym1pdHF1ZXVlLCBjb21tYW5kIHN1Ym1pc3Npb24sIGZlbmNlLApTRVRfUEFSQU0sIHRpbWVzdGFtcCByZWdpc3RlciBxdWVyeSwgbW9kZXNldCBvciBwZXJmb3JtYW5jZS1jb3VudGVyIGNhbGwgb2NjdXJzLgpPcGVuaW5nIHRoZSBleGlzdGluZyByZW5kZXIgbm9kZSBjcmVhdGVzL3JlbGVhc2VzIGl0cyBvcmRpbmFyeSBwZXItZmlsZSBrZXJuZWwKY29udGV4dDsgcmVwb3J0ZWQgc29mdHdhcmUgY2FwYWJpbGl0aWVzIGRvIG5vdCBxdWFsaWZ5IGFjdGl2ZSBHUFUgU01NVSByZWdpc3RlcnMuCiIiIgppbXBvcnQgZmNudGwKaW1wb3J0IGpzb24KaW1wb3J0IG9zCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgcGxhdGZvcm0KaW1wb3J0IHN0cnVjdAoKaWYgJ3hpYW9taSxzaGVuZycgbm90IGluIFBhdGgoJy9zeXMvZmlybXdhcmUvZGV2aWNldHJlZS9iYXNlL2NvbXBhdGlibGUnKS5yZWFkX2J5dGVzKCkuZGVjb2RlKCkuc3BsaXQoJ1wwJyk6CiAgICByYWlzZSBTeXN0ZW1FeGl0KCdSZWZ1c2Ugbm9uLXNoZW5nIGNhcGFiaWxpdHkgcHJvZmlsZScpCiMgX0lPV1IoJ2QnLCBEUk1fQ09NTUFORF9CQVNFKDB4NDApICsgTVNNX0dFVF9QQVJBTSgwKSwgMjQtYnl0ZSBkcm1fbXNtX3BhcmFtKQpRVUVSWSA9ICgzIDw8IDMwKSB8ICgyNCA8PCAxNikgfCAob3JkKCdkJykgPDwgOCkgfCAweDQwClBBUkFNUyA9IHsnR1BVX0lEJzoxLCAnR01FTV9TSVpFJzoyLCAnQ0hJUF9JRCc6MywgJ01BWF9GUkVRJzo0LAogICAgICAgICAgJ0dNRU1fQkFTRSc6NiwgJ1BSSU9SSVRJRVMnOjcsICdGQVVMVFMnOjksICdTVVNQRU5EUyc6MTAsCiAgICAgICAgICAnVkFfU1RBUlQnOjE0LCAnVkFfU0laRSc6MTUsICdISUdIRVNUX0JBTktfQklUJzoxNiwKICAgICAgICAgICdSQVlUUkFDSU5HJzoxNywgJ1VCV0NfU1dJWlpMRSc6MTgsICdNQUNST1RJTEVfTU9ERSc6MTksCiAgICAgICAgICAnVUNIRV9UUkFQX0JBU0UnOjIwLCAnSEFTX1BSUic6MjEsICdBUUUnOjIzfQpyID0gZGljdChmb3JtYXRfdmVyc2lvbj0xLCBleGlzdGluZ19saW51eF9kcml2ZXI9VHJ1ZSwga2VybmVsX3JlbGVhc2U9cGxhdGZvcm0ucmVsZWFzZSgpLAogICAgICAgICBpb2N0bD1oZXgoUVVFUlkpLCBzdHJ1Y3RfYnl0ZXM9MjQsIHBpcGU9MHgxMCwKICAgICAgICAgc291cmNlX3JldmlzaW9uPSc0MmYzYjQwYzcwMmFiYmMzN2MzYTA0Yzk1YWYwMDhjZDI4M2FlYWYzJywKICAgICAgICAgZGV2aWNlX29wZW5fbW9kZT0ncmVhZCBvbmx5Jywgc2V0X3BhcmFtPUZhbHNlLCBncHVfdGVzdF9zdWJtaXNzaW9uPUZhbHNlLAogICAgICAgICBncHVfc21tdV9hY3RpdmVfcmVnaXN0ZXJzX29ic2VydmVkPUZhbHNlLCBwYXJhbXM9e30pCmZkID0gb3Mub3BlbignL2Rldi9kcmkvcmVuZGVyRDEyOCcsIG9zLk9fUkRPTkxZIHwgb3MuT19DTE9FWEVDKQp0cnk6CiAgICBmb3IgbmFtZSwgcGFyYW0gaW4gUEFSQU1TLml0ZW1zKCk6CiAgICAgICAgYnVmZmVyID0gYnl0ZWFycmF5KHN0cnVjdC5wYWNrKCc8SUlRSUknLCAweDEwLCBwYXJhbSwgMCwgMCwgMCkpCiAgICAgICAgdHJ5OgogICAgICAgICAgICBmY250bC5pb2N0bChmZCwgUVVFUlksIGJ1ZmZlciwgVHJ1ZSkKICAgICAgICAgICAgcGlwZSwgYWN0dWFsLCB2YWx1ZSwgbGVuZ3RoLCBwYWQgPSBzdHJ1Y3QudW5wYWNrKCc8SUlRSUknLCBidWZmZXIpCiAgICAgICAgICAgIGlmIChwaXBlLCBhY3R1YWwsIGxlbmd0aCwgcGFkKSAhPSAoMHgxMCwgcGFyYW0sIDAsIDApOgogICAgICAgICAgICAgICAgcmFpc2UgUnVudGltZUVycm9yKCdLZXJuZWwgcXVlcnkgQUJJIHJlc3BvbnNlIGRpZmZlcnMnKQogICAgICAgICAgICByWydwYXJhbXMnXVtuYW1lXSA9IGRpY3QodmFsdWU9dmFsdWUsIGhleD1oZXgodmFsdWUpKQogICAgICAgIGV4Y2VwdCBPU0Vycm9yIGFzIGU6CiAgICAgICAgICAgIHJbJ3BhcmFtcyddW25hbWVdID0gZGljdChlcnJubz1lLmVycm5vLCBlcnJvcj1lLnN0cmVycm9yKQpmaW5hbGx5OgogICAgb3MuY2xvc2UoZmQpCnByaW50KGpzb24uZHVtcHMociwgaW5kZW50PTIpKQo=
+#!/usr/bin/env python3
+"""Query only fixed read-only MSM capabilities from the existing Linux driver.
+
+The layout/query IDs are pinned to the running source revision in this
+repository. No GEM allocation, binding, submitqueue, command submission, fence,
+SET_PARAM, timestamp register query, modeset or performance-counter call occurs.
+Opening the existing render node creates/releases its ordinary per-file kernel
+context; reported software capabilities do not qualify active GPU SMMU registers.
+"""
+import fcntl
+import json
+import os
+from pathlib import Path
+import platform
+import struct
+
+if 'xiaomi,sheng' not in Path('/sys/firmware/devicetree/base/compatible').read_bytes().decode().split('\0'):
+    raise SystemExit('Refuse non-sheng capability profile')
+# _IOWR('d', DRM_COMMAND_BASE(0x40) + MSM_GET_PARAM(0), 24-byte drm_msm_param)
+QUERY = (3 << 30) | (24 << 16) | (ord('d') << 8) | 0x40
+PARAMS = {'GPU_ID':1, 'GMEM_SIZE':2, 'CHIP_ID':3, 'MAX_FREQ':4,
+          'GMEM_BASE':6, 'PRIORITIES':7, 'FAULTS':9, 'SUSPENDS':10,
+          'VA_START':14, 'VA_SIZE':15, 'HIGHEST_BANK_BIT':16,
+          'RAYTRACING':17, 'UBWC_SWIZZLE':18, 'MACROTILE_MODE':19,
+          'UCHE_TRAP_BASE':20, 'HAS_PRR':21, 'AQE':23}
+r = dict(format_version=1, existing_linux_driver=True, kernel_release=platform.release(),
+         ioctl=hex(QUERY), struct_bytes=24, pipe=0x10,
+         source_revision='42f3b40c702abbc37c3a04c95af008cd283aeaf3',
+         device_open_mode='read only', set_param=False, gpu_test_submission=False,
+         gpu_smmu_active_registers_observed=False, params={})
+fd = os.open('/dev/dri/renderD128', os.O_RDONLY | os.O_CLOEXEC)
+try:
+    for name, param in PARAMS.items():
+        buffer = bytearray(struct.pack('<IIQII', 0x10, param, 0, 0, 0))
+        try:
+            fcntl.ioctl(fd, QUERY, buffer, True)
+            pipe, actual, value, length, pad = struct.unpack('<IIQII', buffer)
+            if (pipe, actual, length, pad) != (0x10, param, 0, 0):
+                raise RuntimeError('Kernel query ABI response differs')
+            r['params'][name] = dict(value=value, hex=hex(value))
+        except OSError as e:
+            r['params'][name] = dict(errno=e.errno, error=e.strerror)
+finally:
+    os.close(fd)
+print(json.dumps(r, indent=2))

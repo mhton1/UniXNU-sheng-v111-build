@@ -1,1 +1,145 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJCdWlsZCB0aGUgcmF3IGltYWdlIGZsYXNoZWQgdG8gdGhlIHNoZW5nIGB1c2VyZGF0YWAgcGFydGl0aW9uOiB0aGUgdW5jaGFuZ2VkIGlQYWRPUyBPUyBhbmQKU3lzdGVtT1MgZGlzayBpbWFnZXMsIGJ5dGUgZm9yIGJ5dGUsIGJlaGluZCBhIHNtYWxsIG1hbmlmZXN0LgoKTGF5b3V0IChhbGwgb2Zmc2V0cyBmcm9tIHRoZSBmaXJzdCBieXRlIG9mIHRoZSBpbWFnZSwgd2hpY2ggaXMgdGhlIGZpcnN0IGJ5dGUgb2YgYHVzZXJkYXRhYCk6CgogICAgMHgwMDAwMDAgIG1hbmlmZXN0IGJsb2NrICg0MDk2IGJ5dGVzLCBzZWUgYmVsb3cpLCB0aGVuIHplcm8gcGFkZGluZyB0byAxIE1pQgogICAgMHgxMDAwMDAgIHdpbmRvdyAiT1MiICAgICAgICB0aGUgd2hvbGUgYXR0YWNoZWQgT1MgZGlzayBpbWFnZSAoR1BUICsgQVBGUyksIDEgTWlCIGFsaWduZWQKICAgIC4uLi4gICAgICB3aW5kb3cgIlN5c3RlbU9TIiAgdGhlIHdob2xlIGF0dGFjaGVkIFN5c3RlbU9TIGRpc2sgaW1hZ2UsIDEgTWlCIGFsaWduZWQKCk1hbmlmZXN0IChsaXR0bGUgZW5kaWFuKTogIlNITkdST09UIiwgdTMyIHZlcnNpb249MSwgdTMyIGNvdW50LCB1NjQgaW1hZ2VfYnl0ZXMsIHRoZW4gYGNvdW50YAoxMjgtYnl0ZSBlbnRyaWVzIHtjaGFyIG5hbWVbMzJdLCB1NjQgb2Zmc2V0LCB1NjQgc2l6ZSwgdTMyIGJsb2NrX3NpemU9NTEyLCB1MzIgZmxhZ3MoMT1yZWFkLW9ubHkpLAp1OCBzaGEyNTZbMzJdLCA0MCByZXNlcnZlZCBieXRlc30sIHRoZW4gYXQgYnl0ZSA0MDY0IHRoZSBTSEEtMjU2IG9mIGJ5dGVzIDAuLjQwNjMuCgpOb3RoaW5nIGlzIGZsYXNoZWQgaGVyZS4gVGhlIGltYWdlIGlzIHdyaXR0ZW4gdW5kZXIgYnVpbGQvIChpZ25vcmVkIGJ5IEdpdCksIHRoZSBzb3VyY2UgZG1nClNIQS0yNTZzIGFyZSBjaGVja2VkIGFnYWluc3QgdGhlIHJlY29yZGVkIElQU1cgZXh0cmFjdGlvbiwgdGhlIGltYWdlIGlzIHJlZnVzZWQgaWYgaXQgZXhjZWVkcyB0aGUKYHVzZXJkYXRhYCBwYXJ0aXRpb24gcmVhZCBmcm9tIHRoZSB0YWJsZXQncyBHUFQsIGFuZCB0aGUgcmVwb3J0IGxpc3RzIHRoZQpoYXNoZXMuIFNlZSBkb2NzL25hdGl2ZS11ZnMubWQgZm9yIHRoZSBmbGFzaCBjb21tYW5kIGFuZCB0aGUgR1BUIGNoZWNrcyBhcm91bmQgaXQuCiIiIgppbXBvcnQgYXJncGFyc2UKaW1wb3J0IGhhc2hsaWIKaW1wb3J0IGpzb24KaW1wb3J0IG9zCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgcmUKaW1wb3J0IHNodXRpbAppbXBvcnQgc3RydWN0CmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCBzeXMKClJPT1QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpWT0xVTUVTID0gUk9PVCAvICcuY2FjaGUvZmlybXdhcmUvdGFyZ2V0LXZvbHVtZXMnCk9VVCA9IFJPT1QgLyAnYnVpbGQvdXNlcmRhdGEtcm9vdCcKTUlCID0gMTAyNCAqIDEwMjQKIyBMVU4gMCBHUFQgZW50cnkgMjggInVzZXJkYXRhIiwgcmVhZCBmcm9tIHRoZSB0YWJsZXQgKGRvY3MvbmF0aXZlLXVmcy5tZCk6IExCQXMgMHgyZjM4NDAuLjB4M2QwYWJmYQpVU0VSREFUQV9CWVRFUyA9ICgweDNkMGFiZmEgLSAweDJmMzg0MCArIDEpICogNDA5NgpXSU5ET1dTID0gKCgnT1MnLCAnMDQ0LTc2MDQwLTAzOC5kbWcnKSwgKCdTeXN0ZW1PUycsICcwNDQtNzYwMzQtMDM4LmRtZycpKQpDSFVOSyA9IDggKiBNSUIKCgpkZWYgc2hhMjU2X2ZpbGUocGF0aCk6CiAgICBkaWdlc3QgPSBoYXNobGliLnNoYTI1NigpCiAgICB3aXRoIG9wZW4ocGF0aCwgJ3JiJykgYXMgaGFuZGxlOgogICAgICAgIGZvciBibG9jayBpbiBpdGVyKGxhbWJkYTogaGFuZGxlLnJlYWQoQ0hVTkspLCBiJycpOgogICAgICAgICAgICBkaWdlc3QudXBkYXRlKGJsb2NrKQogICAgcmV0dXJuIGRpZ2VzdC5oZXhkaWdlc3QoKQoKCmRlZiBhdHRhY2goZG1nKToKICAgICIiIkF0dGFjaCByZWFkLW9ubHkgd2l0aG91dCBtb3VudGluZzsgcmV0dXJuICh3aG9sZS1kaXNrIHJhdyBkZXZpY2UsIGJ5dGVzKS4iIiIKICAgIGluZm8gPSBzdWJwcm9jZXNzLnJ1bihbJ2hkaXV0aWwnLCAnaW1hZ2VpbmZvJywgJy1wbGlzdCcsIHN0cihkbWcpXSwgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgY2hlY2s9VHJ1ZSkuc3Rkb3V0CiAgICBpbXBvcnQgcGxpc3RsaWIKICAgIHRvdGFsID0gcGxpc3RsaWIubG9hZHMoaW5mbylbJ1NpemUgSW5mb3JtYXRpb24nXVsnVG90YWwgQnl0ZXMnXQogICAgb3V0ID0gc3VicHJvY2Vzcy5ydW4oWydoZGl1dGlsJywgJ2F0dGFjaCcsICctbm9tb3VudCcsICctcmVhZG9ubHknLCAnLW5vdmVyaWZ5JywgJy1ub2F1dG9mc2NrJywgc3RyKGRtZyldLAogICAgICAgICAgICAgICAgICAgICAgICAgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgdGV4dD1UcnVlLCBjaGVjaz1UcnVlKS5zdGRvdXQKICAgIHdob2xlID0gTm9uZQogICAgZm9yIGxpbmUgaW4gb3V0LnNwbGl0bGluZXMoKToKICAgICAgICBtYXRjaCA9IHJlLm1hdGNoKHInKC9kZXYvZGlza1xkKylccycsIGxpbmUpCiAgICAgICAgaWYgbWF0Y2ggYW5kIHdob2xlIGlzIE5vbmU6CiAgICAgICAgICAgIHdob2xlID0gbWF0Y2guZ3JvdXAoMSkKICAgIGlmIG5vdCB3aG9sZToKICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KCdDb3VsZCBub3QgZmluZCB0aGUgYXR0YWNoZWQgZGlzayBkZXZpY2UnKQogICAgcmV0dXJuIHdob2xlLCB0b3RhbAoKCmRlZiBkZXRhY2goZGV2aWNlKToKICAgIHN1YnByb2Nlc3MucnVuKFsnaGRpdXRpbCcsICdkZXRhY2gnLCBkZXZpY2VdLCBjYXB0dXJlX291dHB1dD1UcnVlKQoKCmRlZiBtYWluKCk6CiAgICBwYXJzZXIgPSBhcmdwYXJzZS5Bcmd1bWVudFBhcnNlcihkZXNjcmlwdGlvbj1fX2RvY19fLCBmb3JtYXR0ZXJfY2xhc3M9YXJncGFyc2UuUmF3RGVzY3JpcHRpb25IZWxwRm9ybWF0dGVyKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgnLS1vdXRwdXQnLCB0eXBlPVBhdGgsIGRlZmF1bHQ9T1VUIC8gJ3VzZXJkYXRhLXJvb3QuaW1nJykKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJy0tZHJ5LXJ1bicsIGFjdGlvbj0nc3RvcmVfdHJ1ZScsIGhlbHA9J2NoZWNrIHNpemVzIGFuZCBzb3VyY2UgaGFzaGVzIG9ubHknKQogICAgYXJncyA9IHBhcnNlci5wYXJzZV9hcmdzKCkKCiAgICBzb3VyY2VzID0gW10KICAgIGZvciBuYW1lLCBtZW1iZXIgaW4gV0lORE9XUzoKICAgICAgICBkbWcgPSBWT0xVTUVTIC8gbWVtYmVyCiAgICAgICAgcmVjb3JkID0ganNvbi5sb2FkcyhkbWcud2l0aF9zdWZmaXgoJy5qc29uJykucmVhZF90ZXh0KCkpCiAgICAgICAgc291cmNlcy5hcHBlbmQoKG5hbWUsIGRtZywgcmVjb3JkKSkKICAgIGxheW91dCwgY3Vyc29yID0gW10sIE1JQgogICAgc2l6ZXMgPSB7fQogICAgZm9yIG5hbWUsIGRtZywgcmVjb3JkIGluIHNvdXJjZXM6CiAgICAgICAgaW5mbyA9IHN1YnByb2Nlc3MucnVuKFsnaGRpdXRpbCcsICdpbWFnZWluZm8nLCAnLXBsaXN0Jywgc3RyKGRtZyldLCBjYXB0dXJlX291dHB1dD1UcnVlLCBjaGVjaz1UcnVlKS5zdGRvdXQKICAgICAgICBpbXBvcnQgcGxpc3RsaWIKICAgICAgICBzaXplID0gcGxpc3RsaWIubG9hZHMoaW5mbylbJ1NpemUgSW5mb3JtYXRpb24nXVsnVG90YWwgQnl0ZXMnXQogICAgICAgIHNpemVzW25hbWVdID0gc2l6ZQogICAgICAgIGxheW91dC5hcHBlbmQoKG5hbWUsIGN1cnNvciwgc2l6ZSkpCiAgICAgICAgY3Vyc29yICs9IChzaXplICsgTUlCIC0gMSkgLy8gTUlCICogTUlCCiAgICBpbWFnZV9ieXRlcyA9IGN1cnNvcgogICAgcHJpbnQoZidpbWFnZSB7aW1hZ2VfYnl0ZXN9IGJ5dGVzICh7aW1hZ2VfYnl0ZXMgLyAyKiozMDouMmZ9IEdpQik7IHVzZXJkYXRhIGhvbGRzIHtVU0VSREFUQV9CWVRFU30gYnl0ZXMnKQogICAgaWYgaW1hZ2VfYnl0ZXMgPiBVU0VSREFUQV9CWVRFUzoKICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KCdSZWZ1c2luZzogdGhlIGltYWdlIGlzIGxhcmdlciB0aGFuIHRoZSB1c2VyZGF0YSBwYXJ0aXRpb24nKQogICAgYXJncy5vdXRwdXQucGFyZW50Lm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKICAgIGZvciBuYW1lLCBkbWcsIHJlY29yZCBpbiBzb3VyY2VzOgogICAgICAgIGdvdCA9IHNoYTI1Nl9maWxlKGRtZykKICAgICAgICBpZiBnb3QgIT0gcmVjb3JkWydzaGEyNTYnXToKICAgICAgICAgICAgcmFpc2UgU3lzdGVtRXhpdChmJ1JlZnVzaW5nOiB7ZG1nLm5hbWV9IGRpZmZlcnMgZnJvbSB0aGUgcmVjb3JkZWQgSVBTVyBleHRyYWN0aW9uJykKICAgICAgICBwcmludChmJ3tuYW1lfTogc291cmNlIHtkbWcubmFtZX0gc2hhMjU2IHtnb3R9IG1hdGNoZXMgdGhlIElQU1cgcmVjb3JkJykKICAgIGlmIGFyZ3MuZHJ5X3J1bjoKICAgICAgICBwcmludCgnZHJ5IHJ1bjogbm90aGluZyB3cml0dGVuJykKICAgICAgICByZXR1cm4KCiAgICBlbnRyaWVzID0gW10KICAgIHdpdGggb3BlbihhcmdzLm91dHB1dCwgJ3diJykgYXMgb3V0OgogICAgICAgIG91dC50cnVuY2F0ZShpbWFnZV9ieXRlcykKICAgICAgICBmb3IgKG5hbWUsIG9mZnNldCwgc2l6ZSksIChfLCBkbWcsIHJlY29yZCkgaW4gemlwKGxheW91dCwgc291cmNlcyk6CiAgICAgICAgICAgIGRldmljZSwgdG90YWwgPSBhdHRhY2goZG1nKQogICAgICAgICAgICB0cnk6CiAgICAgICAgICAgICAgICByYXcgPSBkZXZpY2UucmVwbGFjZSgnL2Rldi9kaXNrJywgJy9kZXYvcmRpc2snKQogICAgICAgICAgICAgICAgZGlnZXN0ID0gaGFzaGxpYi5zaGEyNTYoKQogICAgICAgICAgICAgICAgb3V0LnNlZWsob2Zmc2V0KQogICAgICAgICAgICAgICAgZG9uZSA9IDAKICAgICAgICAgICAgICAgIHdpdGggb3BlbihyYXcsICdyYicsIGJ1ZmZlcmluZz0wKSBhcyBoYW5kbGU6CiAgICAgICAgICAgICAgICAgICAgd2hpbGUgZG9uZSA8IHNpemU6CiAgICAgICAgICAgICAgICAgICAgICAgIHdhbnQgPSBtaW4oQ0hVTkssIHNpemUgLSBkb25lKQogICAgICAgICAgICAgICAgICAgICAgICBkYXRhID0gaGFuZGxlLnJlYWQod2FudCkKICAgICAgICAgICAgICAgICAgICAgICAgaWYgbGVuKGRhdGEpICE9IHdhbnQ6CiAgICAgICAgICAgICAgICAgICAgICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KGYnU2hvcnQgcmVhZCBmcm9tIHtyYXd9IGF0IHtkb25lfScpCiAgICAgICAgICAgICAgICAgICAgICAgIGRpZ2VzdC51cGRhdGUoZGF0YSkKICAgICAgICAgICAgICAgICAgICAgICAgb3V0LndyaXRlKGRhdGEpCiAgICAgICAgICAgICAgICAgICAgICAgIGRvbmUgKz0gd2FudAogICAgICAgICAgICBmaW5hbGx5OgogICAgICAgICAgICAgICAgZGV0YWNoKGRldmljZSkKICAgICAgICAgICAgZW50cmllcy5hcHBlbmQoKG5hbWUsIG9mZnNldCwgc2l6ZSwgZGlnZXN0LmRpZ2VzdCgpKSkKICAgICAgICAgICAgcHJpbnQoZid7bmFtZX06IHtzaXplfSBieXRlcyBhdCB7b2Zmc2V0OiN4fSBzaGEyNTYge2RpZ2VzdC5oZXhkaWdlc3QoKX0nKQogICAgICAgIGhlYWRlciA9IGJ5dGVhcnJheSg0MDk2KQogICAgICAgIGhlYWRlclswOjhdID0gYidTSE5HUk9PVCcKICAgICAgICBzdHJ1Y3QucGFja19pbnRvKCc8SUlRJywgaGVhZGVyLCA4LCAxLCBsZW4oZW50cmllcyksIGltYWdlX2J5dGVzKQogICAgICAgIGZvciBpbmRleCwgKG5hbWUsIG9mZnNldCwgc2l6ZSwgZGlnZXN0KSBpbiBlbnVtZXJhdGUoZW50cmllcyk6CiAgICAgICAgICAgIHN0cnVjdC5wYWNrX2ludG8oJzwzMnNRUUlJMzJzNDBzJywgaGVhZGVyLCAyNCArIDEyOCAqIGluZGV4LCBuYW1lLmVuY29kZSgpLCBvZmZzZXQsIHNpemUsIDUxMiwgMSwgZGlnZXN0LCBieXRlcyg0MCkpCiAgICAgICAgaGVhZGVyWzQwNjQ6NDA5Nl0gPSBoYXNobGliLnNoYTI1NihieXRlcyhoZWFkZXJbOjQwNjRdKSkuZGlnZXN0KCkKICAgICAgICBvdXQuc2VlaygwKQogICAgICAgIG91dC53cml0ZShoZWFkZXIpCiAgICByZXBvcnQgPSB7J2ltYWdlJzogc3RyKGFyZ3Mub3V0cHV0LnJlbGF0aXZlX3RvKFJPT1QpKSBpZiBhcmdzLm91dHB1dC5pc19yZWxhdGl2ZV90byhST09UKSBlbHNlIGFyZ3Mub3V0cHV0Lm5hbWUsCiAgICAgICAgICAgICAgJ2ltYWdlX2J5dGVzJzogaW1hZ2VfYnl0ZXMsICdpbWFnZV9zaGEyNTYnOiBzaGEyNTZfZmlsZShhcmdzLm91dHB1dCksCiAgICAgICAgICAgICAgJ21hbmlmZXN0X3NoYTI1Nic6IGhhc2hsaWIuc2hhMjU2KGJ5dGVzKGhlYWRlcikpLmhleGRpZ2VzdCgpLAogICAgICAgICAgICAgICd3aW5kb3dzJzogW3snbmFtZSc6IG4sICdvZmZzZXQnOiBvLCAnc2l6ZSc6IHMsICdzaGEyNTYnOiBkLmhleCgpfSBmb3IgbiwgbywgcywgZCBpbiBlbnRyaWVzXSwKICAgICAgICAgICAgICAndXNlcmRhdGFfYnl0ZXMnOiBVU0VSREFUQV9CWVRFUywgJ2ZsYXNoX2NvbW1hbmQnOiBmJ2Zhc3Rib290IGZsYXNoIHVzZXJkYXRhIHthcmdzLm91dHB1dC5uYW1lfSd9CiAgICBhcmdzLm91dHB1dC53aXRoX3N1ZmZpeCgnLmpzb24nKS53cml0ZV90ZXh0KGpzb24uZHVtcHMocmVwb3J0LCBpbmRlbnQ9MikgKyAnXG4nKQogICAgcHJpbnQoanNvbi5kdW1wcyhyZXBvcnQsIGluZGVudD0yKSkKCgppZiBfX25hbWVfXyA9PSAnX19tYWluX18nOgogICAgbWFpbigpCg==
+#!/usr/bin/env python3
+"""Build the raw image flashed to the sheng `userdata` partition: the unchanged iPadOS OS and
+SystemOS disk images, byte for byte, behind a small manifest.
+
+Layout (all offsets from the first byte of the image, which is the first byte of `userdata`):
+
+    0x000000  manifest block (4096 bytes, see below), then zero padding to 1 MiB
+    0x100000  window "OS"        the whole attached OS disk image (GPT + APFS), 1 MiB aligned
+    ....      window "SystemOS"  the whole attached SystemOS disk image, 1 MiB aligned
+
+Manifest (little endian): "SHNGROOT", u32 version=1, u32 count, u64 image_bytes, then `count`
+128-byte entries {char name[32], u64 offset, u64 size, u32 block_size=512, u32 flags(1=read-only),
+u8 sha256[32], 40 reserved bytes}, then at byte 4064 the SHA-256 of bytes 0..4063.
+
+Nothing is flashed here. The image is written under build/ (ignored by Git), the source dmg
+SHA-256s are checked against the recorded IPSW extraction, the image is refused if it exceeds the
+`userdata` partition read from the tablet's GPT, and the report lists the
+hashes. See docs/native-ufs.md for the flash command and the GPT checks around it.
+"""
+import argparse
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+import shutil
+import struct
+import subprocess
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+VOLUMES = ROOT / '.cache/firmware/target-volumes'
+OUT = ROOT / 'build/userdata-root'
+MIB = 1024 * 1024
+# LUN 0 GPT entry 28 "userdata", read from the tablet (docs/native-ufs.md): LBAs 0x2f3840..0x3d0abfa
+USERDATA_BYTES = (0x3d0abfa - 0x2f3840 + 1) * 4096
+WINDOWS = (('OS', '044-76040-038.dmg'), ('SystemOS', '044-76034-038.dmg'))
+CHUNK = 8 * MIB
+
+
+def sha256_file(path):
+    digest = hashlib.sha256()
+    with open(path, 'rb') as handle:
+        for block in iter(lambda: handle.read(CHUNK), b''):
+            digest.update(block)
+    return digest.hexdigest()
+
+
+def attach(dmg):
+    """Attach read-only without mounting; return (whole-disk raw device, bytes)."""
+    info = subprocess.run(['hdiutil', 'imageinfo', '-plist', str(dmg)], capture_output=True, check=True).stdout
+    import plistlib
+    total = plistlib.loads(info)['Size Information']['Total Bytes']
+    out = subprocess.run(['hdiutil', 'attach', '-nomount', '-readonly', '-noverify', '-noautofsck', str(dmg)],
+                         capture_output=True, text=True, check=True).stdout
+    whole = None
+    for line in out.splitlines():
+        match = re.match(r'(/dev/disk\d+)\s', line)
+        if match and whole is None:
+            whole = match.group(1)
+    if not whole:
+        raise SystemExit('Could not find the attached disk device')
+    return whole, total
+
+
+def detach(device):
+    subprocess.run(['hdiutil', 'detach', device], capture_output=True)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument('--output', type=Path, default=OUT / 'userdata-root.img')
+    parser.add_argument('--dry-run', action='store_true', help='check sizes and source hashes only')
+    args = parser.parse_args()
+
+    sources = []
+    for name, member in WINDOWS:
+        dmg = VOLUMES / member
+        record = json.loads(dmg.with_suffix('.json').read_text())
+        sources.append((name, dmg, record))
+    layout, cursor = [], MIB
+    sizes = {}
+    for name, dmg, record in sources:
+        info = subprocess.run(['hdiutil', 'imageinfo', '-plist', str(dmg)], capture_output=True, check=True).stdout
+        import plistlib
+        size = plistlib.loads(info)['Size Information']['Total Bytes']
+        sizes[name] = size
+        layout.append((name, cursor, size))
+        cursor += (size + MIB - 1) // MIB * MIB
+    image_bytes = cursor
+    print(f'image {image_bytes} bytes ({image_bytes / 2**30:.2f} GiB); userdata holds {USERDATA_BYTES} bytes')
+    if image_bytes > USERDATA_BYTES:
+        raise SystemExit('Refusing: the image is larger than the userdata partition')
+    args.output.parent.mkdir(parents=True, exist_ok=True)
+    for name, dmg, record in sources:
+        got = sha256_file(dmg)
+        if got != record['sha256']:
+            raise SystemExit(f'Refusing: {dmg.name} differs from the recorded IPSW extraction')
+        print(f'{name}: source {dmg.name} sha256 {got} matches the IPSW record')
+    if args.dry_run:
+        print('dry run: nothing written')
+        return
+
+    entries = []
+    with open(args.output, 'wb') as out:
+        out.truncate(image_bytes)
+        for (name, offset, size), (_, dmg, record) in zip(layout, sources):
+            device, total = attach(dmg)
+            try:
+                raw = device.replace('/dev/disk', '/dev/rdisk')
+                digest = hashlib.sha256()
+                out.seek(offset)
+                done = 0
+                with open(raw, 'rb', buffering=0) as handle:
+                    while done < size:
+                        want = min(CHUNK, size - done)
+                        data = handle.read(want)
+                        if len(data) != want:
+                            raise SystemExit(f'Short read from {raw} at {done}')
+                        digest.update(data)
+                        out.write(data)
+                        done += want
+            finally:
+                detach(device)
+            entries.append((name, offset, size, digest.digest()))
+            print(f'{name}: {size} bytes at {offset:#x} sha256 {digest.hexdigest()}')
+        header = bytearray(4096)
+        header[0:8] = b'SHNGROOT'
+        struct.pack_into('<IIQ', header, 8, 1, len(entries), image_bytes)
+        for index, (name, offset, size, digest) in enumerate(entries):
+            struct.pack_into('<32sQQII32s40s', header, 24 + 128 * index, name.encode(), offset, size, 512, 1, digest, bytes(40))
+        header[4064:4096] = hashlib.sha256(bytes(header[:4064])).digest()
+        out.seek(0)
+        out.write(header)
+    report = {'image': str(args.output.relative_to(ROOT)) if args.output.is_relative_to(ROOT) else args.output.name,
+              'image_bytes': image_bytes, 'image_sha256': sha256_file(args.output),
+              'manifest_sha256': hashlib.sha256(bytes(header)).hexdigest(),
+              'windows': [{'name': n, 'offset': o, 'size': s, 'sha256': d.hex()} for n, o, s, d in entries],
+              'userdata_bytes': USERDATA_BYTES, 'flash_command': f'fastboot flash userdata {args.output.name}'}
+    args.output.with_suffix('.json').write_text(json.dumps(report, indent=2) + '\n')
+    print(json.dumps(report, indent=2))
+
+
+if __name__ == '__main__':
+    main()

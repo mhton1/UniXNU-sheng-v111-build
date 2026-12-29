@@ -1,1 +1,46 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KI2luY2x1ZGUgIlNoZW5nR211Vm90ZXMuaCIKI2luY2x1ZGUgIlNoZW5nR211Vm90ZXNTb3VyY2UuaCIKQWRyZW5vSGZpU3RhcnR1cFN0YXR1cyBTaGVuZ0dtdUJ1aWxkU3RhcnR1cChjb25zdCBTaGVuZ0dtdVZvdGVJbnB1dHMgKmluLEFkcmVub0hmaVN0YXJ0dXBDb25maWcgKm91dCkKewogICAgaWYoIWluIHx8ICFvdXQgfHwgaW4tPmNoaXBfaWQhPVNIRU5HX0dNVV9WT1RFU19DSElQX0lEIHx8IGluLT5nbXhjX3ByZXNlbnQ+MSB8fAogICAgICAgIGluLT5lbmFibGVfYWNkPjEgfHwgaW4tPmVuYWJsZV9pZnBjPjEgfHwKICAgICAgICAoIWluLT5nbXhjX3ByZXNlbnQgJiYgKGluLT5nbXhjLmRhdGEgfHwgaW4tPmdteGMuYnl0ZXMpKSlyZXR1cm4gQWRyZW5vSGZpU3RhcnR1cEludmFsaWQ7CiAgICBBZHJlbm9IZmlTdGFydHVwQ29uZmlnIGM9ezB9O3VpbnQzMl90IHZvdGVzWzE2XSxsZXZlbHNbMTZdOwogICAgY29uc3QgU2hlbmdHbXVBdXggKmdwdV9zZWNvbmRhcnk9aW4tPmdteGNfcHJlc2VudD8maW4tPmdteGM6JmluLT5teDsKICAgIGZvcih1bnNpZ25lZCBpPTA7aTxTSEVOR19HUFVfT1BQUzsrK2kpbGV2ZWxzW2ldPXNoZW5nX2dwdV9vcHBzW2ldLmxldmVsOwogICAgaWYoQWRyZW5vSGZpQXJjVm90ZXMobGV2ZWxzLFNIRU5HX0dQVV9PUFBTLGluLT5nZnguZGF0YSxpbi0+Z2Z4LmJ5dGVzLAogICAgICAgIGdwdV9zZWNvbmRhcnktPmRhdGEsZ3B1X3NlY29uZGFyeS0+Ynl0ZXMsdm90ZXMsMTYpKXJldHVybiBBZHJlbm9IZmlTdGFydHVwSW52YWxpZDsKICAgIGMuZ3B1X2NvdW50PVNIRU5HX0dQVV9PUFBTOwogICAgZm9yKHVuc2lnbmVkIGk9MDtpPGMuZ3B1X2NvdW50OysraSkgewogICAgICAgIGMuZ3B1W2ldPShBZHJlbm9IZmlQZXJmb3JtYW5jZUxldmVsKXtzaGVuZ19ncHVfb3Bwc1tpXS5oeix2b3Rlc1tpXX07CiAgICAgICAgaWYoaW4tPmVuYWJsZV9hY2QgJiYgc2hlbmdfZ3B1X29wcHNbaV0uYWNkX3ByZXNlbnQpIHsKICAgICAgICAgICAgYy5hY2RfZW5hYmxlX21hc2t8PTF1PDxpO2MuYWNkX2RhdGFbYy5hY2RfY291bnQrK109c2hlbmdfZ3B1X29wcHNbaV0uYWNkOwogICAgICAgIH0KICAgIH0KICAgIGlmKGMuYWNkX2NvdW50KWMuYWNkX3ZlcnNpb249Yy5hY2Rfc3RyaWRlPTE7CiAgICBmb3IodW5zaWduZWQgaT0wO2k8U0hFTkdfR01VX09QUFM7KytpKWxldmVsc1tpXT1zaGVuZ19nbXVfb3Bwc1tpXS5sZXZlbDsKICAgIGlmKEFkcmVub0hmaUFyY1ZvdGVzKGxldmVscyxTSEVOR19HTVVfT1BQUyxpbi0+Y3guZGF0YSxpbi0+Y3guYnl0ZXMsCiAgICAgICAgaW4tPm14LmRhdGEsaW4tPm14LmJ5dGVzLHZvdGVzLDE2KSlyZXR1cm4gQWRyZW5vSGZpU3RhcnR1cEludmFsaWQ7CiAgICBjLmdtdV9jb3VudD1TSEVOR19HTVVfT1BQUzsKICAgIGZvcih1bnNpZ25lZCBpPTA7aTxjLmdtdV9jb3VudDsrK2kpYy5nbXVbaV09KEFkcmVub0hmaVBlcmZvcm1hbmNlTGV2ZWwpe3NoZW5nX2dtdV9vcHBzW2ldLmh6LHZvdGVzW2ldfTsKICAgIGNvbnN0IFNoZW5nR211QmNtSW5wdXQgKmlucHV0c1tdPXsmaW4tPnNoMCwmaW4tPm1jMCwmaW4tPmFjdn07QWRyZW5vSGZpQmNtIGJjbXNbM107CiAgICBmb3IodW5zaWduZWQgaT0wO2k8MzsrK2kpIHsKICAgICAgICBiY21zW2ldPXNoZW5nX2JjbV9wb2xpY3lbaV07YmNtc1tpXS5hZGRyZXNzPWlucHV0c1tpXS0+YWRkcmVzczsKICAgICAgICBpZihBZHJlbm9IZmlCY21BdXgoYmNtcytpLGlucHV0c1tpXS0+YXV4LmRhdGEsaW5wdXRzW2ldLT5hdXguYnl0ZXMpKXJldHVybiBBZHJlbm9IZmlTdGFydHVwSW52YWxpZDsKICAgIH0KICAgIGlmKEFkcmVub0hmaUJ1aWxkQmFuZHdpZHRoKHNoZW5nX2dwdV9iYW5kd2lkdGhzLFNIRU5HX0dQVV9CQU5EV0lEVEhTLGJjbXMsMyxpbi0+Y24wX2FkZHJlc3MsJmMpKQogICAgICAgIHJldHVybiBBZHJlbm9IZmlTdGFydHVwSW52YWxpZDsKICAgIGMuZW5hYmxlX2lmcGM9aW4tPmVuYWJsZV9pZnBjOwogICAgaWYoQWRyZW5vSGZpU3RhcnR1cFZhbGlkYXRlKCZjKSlyZXR1cm4gQWRyZW5vSGZpU3RhcnR1cEludmFsaWQ7CiAgICAqb3V0PWM7cmV0dXJuIEFkcmVub0hmaVN0YXJ0dXBTdWNjZXNzOwp9CnVuc2lnbmVkIFNoZW5nR211UGVyZlZvdGUodW5zaWduZWQgcGVyZix1bnNpZ25lZCAqYmFuZHdpZHRoKQp7CiAgICBpZihwZXJmPDEpcGVyZj0xOwogICAgaWYocGVyZj49U0hFTkdfR1BVX09QUFMpcGVyZj1TSEVOR19HUFVfT1BQUy0xOwogICAgdW5zaWduZWQgYnc9MTsKICAgIGZvcih1bnNpZ25lZCBpPTE7aTxTSEVOR19HUFVfQkFORFdJRFRIUzsrK2kpaWYoc2hlbmdfZ3B1X2JhbmR3aWR0aHNbaV09PXNoZW5nX2dwdV9vcHBzW3BlcmZdLmticHMpe2J3PWk7YnJlYWs7fQogICAgaWYoYmFuZHdpZHRoKSpiYW5kd2lkdGg9Ync7CiAgICByZXR1cm4gcGVyZjsKfQo=
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+#include "ShengGmuVotes.h"
+#include "ShengGmuVotesSource.h"
+AdrenoHfiStartupStatus ShengGmuBuildStartup(const ShengGmuVoteInputs *in,AdrenoHfiStartupConfig *out)
+{
+    if(!in || !out || in->chip_id!=SHENG_GMU_VOTES_CHIP_ID || in->gmxc_present>1 ||
+        in->enable_acd>1 || in->enable_ifpc>1 ||
+        (!in->gmxc_present && (in->gmxc.data || in->gmxc.bytes)))return AdrenoHfiStartupInvalid;
+    AdrenoHfiStartupConfig c={0};uint32_t votes[16],levels[16];
+    const ShengGmuAux *gpu_secondary=in->gmxc_present?&in->gmxc:&in->mx;
+    for(unsigned i=0;i<SHENG_GPU_OPPS;++i)levels[i]=sheng_gpu_opps[i].level;
+    if(AdrenoHfiArcVotes(levels,SHENG_GPU_OPPS,in->gfx.data,in->gfx.bytes,
+        gpu_secondary->data,gpu_secondary->bytes,votes,16))return AdrenoHfiStartupInvalid;
+    c.gpu_count=SHENG_GPU_OPPS;
+    for(unsigned i=0;i<c.gpu_count;++i) {
+        c.gpu[i]=(AdrenoHfiPerformanceLevel){sheng_gpu_opps[i].hz,votes[i]};
+        if(in->enable_acd && sheng_gpu_opps[i].acd_present) {
+            c.acd_enable_mask|=1u<<i;c.acd_data[c.acd_count++]=sheng_gpu_opps[i].acd;
+        }
+    }
+    if(c.acd_count)c.acd_version=c.acd_stride=1;
+    for(unsigned i=0;i<SHENG_GMU_OPPS;++i)levels[i]=sheng_gmu_opps[i].level;
+    if(AdrenoHfiArcVotes(levels,SHENG_GMU_OPPS,in->cx.data,in->cx.bytes,
+        in->mx.data,in->mx.bytes,votes,16))return AdrenoHfiStartupInvalid;
+    c.gmu_count=SHENG_GMU_OPPS;
+    for(unsigned i=0;i<c.gmu_count;++i)c.gmu[i]=(AdrenoHfiPerformanceLevel){sheng_gmu_opps[i].hz,votes[i]};
+    const ShengGmuBcmInput *inputs[]={&in->sh0,&in->mc0,&in->acv};AdrenoHfiBcm bcms[3];
+    for(unsigned i=0;i<3;++i) {
+        bcms[i]=sheng_bcm_policy[i];bcms[i].address=inputs[i]->address;
+        if(AdrenoHfiBcmAux(bcms+i,inputs[i]->aux.data,inputs[i]->aux.bytes))return AdrenoHfiStartupInvalid;
+    }
+    if(AdrenoHfiBuildBandwidth(sheng_gpu_bandwidths,SHENG_GPU_BANDWIDTHS,bcms,3,in->cn0_address,&c))
+        return AdrenoHfiStartupInvalid;
+    c.enable_ifpc=in->enable_ifpc;
+    if(AdrenoHfiStartupValidate(&c))return AdrenoHfiStartupInvalid;
+    *out=c;return AdrenoHfiStartupSuccess;
+}
+unsigned ShengGmuPerfVote(unsigned perf,unsigned *bandwidth)
+{
+    if(perf<1)perf=1;
+    if(perf>=SHENG_GPU_OPPS)perf=SHENG_GPU_OPPS-1;
+    unsigned bw=1;
+    for(unsigned i=1;i<SHENG_GPU_BANDWIDTHS;++i)if(sheng_gpu_bandwidths[i]==sheng_gpu_opps[perf].kbps){bw=i;break;}
+    if(bandwidth)*bandwidth=bw;
+    return perf;
+}

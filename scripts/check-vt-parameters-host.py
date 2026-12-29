@@ -1,1 +1,71 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJSdW4gdGhlIHByb2R1Y3Rpb24gVmlkZW9Ub29sYm94IGNvbmZpZ3VyYXRpb24gcGFyc2VyIG9uIGFuIEhFVkMgTVA0LiIiIgppbXBvcnQgYXJncGFyc2UKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCByZQppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgdGVtcGZpbGUKClJPT1QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQoKCmRlZiBtYWluKCk6CiAgICBwYXJzZXIgPSBhcmdwYXJzZS5Bcmd1bWVudFBhcnNlcihkZXNjcmlwdGlvbj1fX2RvY19fKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgnZml4dHVyZScsIHR5cGU9UGF0aCkKICAgIGFyZ3MgPSBwYXJzZXIucGFyc2VfYXJncygpCiAgICBpbWFnZSA9IGFyZ3MuZml4dHVyZS5yZWFkX2J5dGVzKCkKICAgIGF0ID0gaW1hZ2UuZmluZChiJ2h2Y0MnKQogICAgaWYgYXQgPCA0OgogICAgICAgIHBhcnNlci5lcnJvcignZml4dHVyZSBoYXMgbm8gaHZjQyBhdG9tJykKICAgIGxlbmd0aCA9IGludC5mcm9tX2J5dGVzKGltYWdlW2F0LTQ6YXRdLCAnYmlnJykKICAgIGlmIGxlbmd0aCA8IDMxIG9yIGF0LTQrbGVuZ3RoID4gbGVuKGltYWdlKToKICAgICAgICBwYXJzZXIuZXJyb3IoJ2ZpeHR1cmUgaGFzIGEgdHJ1bmNhdGVkIGh2Y0MgYXRvbScpCiAgICBzb3VyY2UgPSAoUk9PVCAvICdkcml2ZXJzL1Fjb21JcmlzL2tlcm5lbC9WdEhvc3QuY3BwJykucmVhZF90ZXh0KCkKICAgIGZ1bmN0aW9uID0gc291cmNlW3NvdXJjZS5pbmRleCgnYm9vbCBwYXJhbWV0ZXJTZXRzKCcpOnNvdXJjZS5pbmRleCgnLy8gLS0tIE1lc3NhZ2VzIHRvIHRoZSBndWVzdCcpXQogICAgbGltaXQgPSByZS5zZWFyY2gocidjb25zdGV4cHIgdWludDMyX3QgT3V0cHV0Qnl0ZXMgPSBbXjtdKzsnLCBzb3VyY2UpWzBdCiAgICBoYXJuZXNzID0gcicnJwojaW5jbHVkZSA8Y3N0ZGlvPgojaW5jbHVkZSA8Y3N0ZGxpYj4KI2luY2x1ZGUgPGZzdHJlYW0+CiNpbmNsdWRlIDxpdGVyYXRvcj4KI2luY2x1ZGUgPHZlY3Rvcj4KI2luY2x1ZGUgIlZ0V2lyZS5oIgp1c2luZyBuYW1lc3BhY2UgdnR3aXJlOwpzdGF0aWMgdm9pZCAqSU9NYWxsb2Moc2l6ZV90IG4pIHsgcmV0dXJuIG1hbGxvYyhuKTsgfQpzdGF0aWMgdm9pZCBJT0ZyZWUodm9pZCAqcCwgc2l6ZV90KSB7IGZyZWUocCk7IH0Kc3RydWN0IFNlc3Npb24gewogYm9vbCB0ZW5CaXQ9ZmFsc2U7CiB1aW50OF90IHRlbXBvcmFsTGF5ZXJzPTA7CiB1aW50MzJfdCBuYWxMZW5ndGg9MDsKIHVpbnQ4X3QgKnBhcmFtZXRlclNldHM9bnVsbHB0cjsKIHVpbnQzMl90IHBhcmFtZXRlclNldHNTaXplPTAscGFyYW1ldGVyU2V0c0NhcGFjaXR5PTA7CiB+U2Vzc2lvbigpIHsgaWYocGFyYW1ldGVyU2V0cylJT0ZyZWUocGFyYW1ldGVyU2V0cyxwYXJhbWV0ZXJTZXRzQ2FwYWNpdHkpOyB9Cn07CicnJwogICAgaGFybmVzcyArPSBsaW1pdCArICdcbicgKyBmdW5jdGlvbiArIHInJycKaW50IG1haW4oaW50IGFyZ2MsY2hhciAqKmFyZ3YpIHsKIGlmKGFyZ2MhPTIpcmV0dXJuIDI7CiBzdGQ6Omlmc3RyZWFtIGlucHV0KGFyZ3ZbMV0sc3RkOjppb3M6OmJpbmFyeSk7CiBzdGQ6OnZlY3Rvcjx1aW50OF90PiBieXRlcygoc3RkOjppc3RyZWFtYnVmX2l0ZXJhdG9yPGNoYXI+KGlucHV0KSkse30pOwogSW1hZ2VEZXNjcmlwdGlvbiBke307ZC5leHRlbnNpb25zPWJ5dGVzLmRhdGEoKTtkLmV4dGVuc2lvbnNTaXplPWJ5dGVzLnNpemUoKTsKIFNlc3Npb24gczsKIGlmKCFwYXJhbWV0ZXJTZXRzKCZzLGQpKXJldHVybiAzOwogcHJpbnRmKCJIRVZDIGNvbmZpZ3VyYXRpb246IGF0b209JXUgQW5uZXhCPSV1IGNhcGFjaXR5PSV1XG4iLGQuZXh0ZW5zaW9uc1NpemUscy5wYXJhbWV0ZXJTZXRzU2l6ZSxzLnBhcmFtZXRlclNldHNDYXBhY2l0eSk7CiBieXRlcy5wb3BfYmFjaygpO3B1dDMyKGJ5dGVzLmRhdGEoKSxieXRlcy5zaXplKCkpO2QuZXh0ZW5zaW9uc1NpemU9Ynl0ZXMuc2l6ZSgpOwogaWYocGFyYW1ldGVyU2V0cygmcyxkKSlyZXR1cm4gNDsKIHB1dHMoIlBBU1M6IGNvbXBsZXRlIGNvbmZpZ3VyYXRpb24gYWNjZXB0ZWQ7IHRydW5jYXRlZCBOQUwgcmVqZWN0ZWQiKTsKfQonJycKICAgIHdpdGggdGVtcGZpbGUuVGVtcG9yYXJ5RGlyZWN0b3J5KHByZWZpeD0ndnQtcGFyYW1ldGVycy0nKSBhcyBkaXJlY3Rvcnk6CiAgICAgICAgd29yayA9IFBhdGgoZGlyZWN0b3J5KQogICAgICAgICh3b3JrIC8gJ2NoZWNrLmNwcCcpLndyaXRlX3RleHQoaGFybmVzcykKICAgICAgICAod29yayAvICdodmNjLmJpbicpLndyaXRlX2J5dGVzKGltYWdlW2F0LTQ6YXQtNCtsZW5ndGhdKQogICAgICAgIHN1YnByb2Nlc3MucnVuKFsnY2xhbmcrKycsICctc3RkPWMrKzE3JywgJy1XYWxsJywgJy1XZXh0cmEnLCAnLVdlcnJvcicsCiAgICAgICAgICAgICctZnNhbml0aXplPWFkZHJlc3MsdW5kZWZpbmVkJywgJy1mbm8tc2FuaXRpemUtcmVjb3Zlcj1hbGwnLAogICAgICAgICAgICAnLUknLCBzdHIoUk9PVCAvICdkcml2ZXJzL1Fjb21JcmlzL2tlcm5lbCcpLCBzdHIod29yayAvICdjaGVjay5jcHAnKSwKICAgICAgICAgICAgJy1vJywgc3RyKHdvcmsgLyAnY2hlY2snKV0sIGNoZWNrPVRydWUpCiAgICAgICAgc3VicHJvY2Vzcy5ydW4oW3N0cih3b3JrIC8gJ2NoZWNrJyksIHN0cih3b3JrIC8gJ2h2Y2MuYmluJyldLCBjaGVjaz1UcnVlKQoKCmlmIF9fbmFtZV9fID09ICdfX21haW5fXyc6CiAgICBtYWluKCkK
+#!/usr/bin/env python3
+"""Run the production VideoToolbox configuration parser on an HEVC MP4."""
+import argparse
+from pathlib import Path
+import re
+import subprocess
+import tempfile
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('fixture', type=Path)
+    args = parser.parse_args()
+    image = args.fixture.read_bytes()
+    at = image.find(b'hvcC')
+    if at < 4:
+        parser.error('fixture has no hvcC atom')
+    length = int.from_bytes(image[at-4:at], 'big')
+    if length < 31 or at-4+length > len(image):
+        parser.error('fixture has a truncated hvcC atom')
+    source = (ROOT / 'drivers/QcomIris/kernel/VtHost.cpp').read_text()
+    function = source[source.index('bool parameterSets('):source.index('// --- Messages to the guest')]
+    limit = re.search(r'constexpr uint32_t OutputBytes = [^;]+;', source)[0]
+    harness = r'''
+#include <cstdio>
+#include <cstdlib>
+#include <fstream>
+#include <iterator>
+#include <vector>
+#include "VtWire.h"
+using namespace vtwire;
+static void *IOMalloc(size_t n) { return malloc(n); }
+static void IOFree(void *p, size_t) { free(p); }
+struct Session {
+ bool tenBit=false;
+ uint8_t temporalLayers=0;
+ uint32_t nalLength=0;
+ uint8_t *parameterSets=nullptr;
+ uint32_t parameterSetsSize=0,parameterSetsCapacity=0;
+ ~Session() { if(parameterSets)IOFree(parameterSets,parameterSetsCapacity); }
+};
+'''
+    harness += limit + '\n' + function + r'''
+int main(int argc,char **argv) {
+ if(argc!=2)return 2;
+ std::ifstream input(argv[1],std::ios::binary);
+ std::vector<uint8_t> bytes((std::istreambuf_iterator<char>(input)),{});
+ ImageDescription d{};d.extensions=bytes.data();d.extensionsSize=bytes.size();
+ Session s;
+ if(!parameterSets(&s,d))return 3;
+ printf("HEVC configuration: atom=%u AnnexB=%u capacity=%u\n",d.extensionsSize,s.parameterSetsSize,s.parameterSetsCapacity);
+ bytes.pop_back();put32(bytes.data(),bytes.size());d.extensionsSize=bytes.size();
+ if(parameterSets(&s,d))return 4;
+ puts("PASS: complete configuration accepted; truncated NAL rejected");
+}
+'''
+    with tempfile.TemporaryDirectory(prefix='vt-parameters-') as directory:
+        work = Path(directory)
+        (work / 'check.cpp').write_text(harness)
+        (work / 'hvcc.bin').write_bytes(image[at-4:at-4+length])
+        subprocess.run(['clang++', '-std=c++17', '-Wall', '-Wextra', '-Werror',
+            '-fsanitize=address,undefined', '-fno-sanitize-recover=all',
+            '-I', str(ROOT / 'drivers/QcomIris/kernel'), str(work / 'check.cpp'),
+            '-o', str(work / 'check')], check=True)
+        subprocess.run([str(work / 'check'), str(work / 'hvcc.bin')], check=True)
+
+
+if __name__ == '__main__':
+    main()

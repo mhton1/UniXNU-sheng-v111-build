@@ -1,1 +1,107 @@
-IyBtYWNPUyAyNyBtZW1vcnkgYW5kIGVuY29kaW5nIGNoZWNrCgpEZXZpY2U6IHNoZW5nLCBTTTg1NTAuIE9TOiBtYWNPUyAyNy4zLCBidWlsZCAyNkM1MDM1ci4gQ2FwdHVyZTogcnVuMTM5LApib290IHNlc3Npb24gRTYxRTA5OTEsIDIwMjYtMTEtMTIuIFNvdXJjZSBiYXNlczogVW5pWE5VCmAyYmJiMzlkY2VlMGNhZGEzYjA0ZTQxZjAyNTZkNjc4ZTgwNjY3YzViYCwgVW5pWE5VLXNoZW5nCmBiOTIyM2FkNDAyMGE2NjliMWU2MmIxMWZiNDZjOGZiY2JhZmQ5YjFkYC4gVGhlIGNhcHR1cmUgYWxzbyB1c2VkIHRoZQp1bmNvbW1pdHRlZCBlbmNvZGluZyBDUFUtdGltZSBhbmQgQk8gY2FjaGUgZGlhZ25vc3RpY3MgcHVibGlzaGVkIHdpdGggdGhpcwpyZXBvcnQuIEl0IGlzIG5vdCBhIGNsZWFuLXJldmlzaW9uIHF1YWxpZmljYXRpb24gb2YgdGhlIG5ldyBoYW5nIGRpYWdub3N0aWNzLgoKIyMgRW5jb2RpbmcgZXhwZXJpbWVudAoKVGhlIHBheWxvYWQgc2VsZWN0ZWQgYG1ldGFsLWZsb3c9NmAsIGRpc2FibGluZyB0aGUgcnVudGltZSBsb3dlcmluZyB3b3JrZXIKd2hpbGUgcmV0YWluaW5nIGNvbW1pdCBzdWJtaXNzaW9uIGFuZCBwaXBlbGluZSBwcmltaW5nLiBCYXNlbGluZSBydW4xMzYgdXNlZAp0aGUgZGVmYXVsdCBmbG93LiBCb3RoIHVzZWQgSEVWQyB3YWxscGFwZXIgZGVjb2RpbmcgYW5kIHRoZSBVSSBzdHJlc3MgaGFybmVzcy4KVGhlIHJ1bjEzOSB0cmFjZSB3YXMgY29waWVkIGJlZm9yZSBzdGFydGluZyBtZW1vcnkgcHJlc3N1cmUgYXQgdXB0aW1lIDE4NiBzLgoKfCBNZWFzdXJlbWVudCB8IHJ1bjEzNiB8IHJ1bjEzOSB8CnwgLS0tIHwgLS0tOiB8IC0tLTogfAp8IFJldGFpbmVkIHJlbmRlciBidWZmZXJzIHwgMTEyOCB8IDYzOCB8CnwgVHJhY2Ugc3BhbiAocykgfCAyMjggfCAxNzAgfAp8IEJ1ZmZlcnMgd2l0aCBhdCBsZWFzdCAzMCBwYXNzZXMgfCAyMjAgfCA5MyB8CnwgSGVhdnktYnVmZmVyIGNvbW1pdCB0byBzY2hlZHVsZSwgbWVkaWFuIChtcykgfCAxNy4wIHwgMTcuNCB8CnwgSGVhdnktYnVmZmVyIGNvbW1pdCB0byBzY2hlZHVsZSwgcDkwIChtcykgfCAzMS41IHwgMjkuMSB8CnwgQ29udGludW91cyBmcmFtZSByYXRlLCBtZWFuIHwgNTkgfCA2MSB8CgpUaGUgZGlmZmVyZW50IHRyYWNlIHdpbmRvd3MgYW5kIHBhc3MgY291bnRzIGxpbWl0IHRoZSBjb21wYXJpc29uLiBObyBjbGVhcgpyZWR1Y3Rpb24gaW4gdGhlIHRhcmdldCBtZWRpYW4gd2FzIGRlbW9uc3RyYXRlZC4gVGhlIGxvd2VyaW5nIHdvcmtlciByZW1haW5zCmF0IGl0cyBleGlzdGluZyBkZWZhdWx0OyB0aGlzIGV4cGVyaW1lbnQgaXMgY2xvc2VkIHdpdGhvdXQgYSBwb2xpY3kgY2hhbmdlLgoKIyMgQ29tcHJlc3NvciBhbmQgc3dhcAoKVGhlIGhhcm5lc3MgYWxsb2NhdGVkIDUxMjAgTWlCIGZyb20gYC9kZXYvdXJhbmRvbWAgaW4gNjQgTWlCIHN0cmluZ3MsIGhlbGQKdGhlbSBmb3IgMjAgcywgcmVhZCBvbmUgYnl0ZSBwZXIgNCBLaUIgYW5kIHJlbGVhc2VkIHRoZW0uIFRoZSBjaGlsZCByYW4gdGhyb3VnaApgdGFza3BvbGljeSAtYSAtZCBkZWZhdWx0IC1nIGRlZmF1bHQgLXQgMCAtbCAwYCBhbmQgd2FzIHJlbW92ZWQgZnJvbSBiYWNrZ3JvdW5kCnNjaGVkdWxpbmcgd2l0aCBgdGFza3BvbGljeSAtQmAuIEVhcmxpZXIgcnVuMTM4IHNhbXBsZXMgaGFkIHNob3duIGxvdy1wcmlvcml0eQpJL08gYW5kIGZhdWx0IHRocm90dGxpbmc7IHRob3NlIHRpbWluZ3MgZG8gbm90IG1lYXN1cmUgb3JkaW5hcnkgYXBwbGljYXRpb24Kc3dhcCB0aHJvdWdocHV0LgoKU2VsZWN0ZWQgcm93cyBmcm9tIHRoZSBsYXN0IGJvb3QncyBkYWVtb24gbG9nOgoKYGBgdGV4dApiZWZvcmUsIFQrMTg3czoKdm0uc3dhcHVzYWdlOiB0b3RhbCA9IDAuMDBNICB1c2VkID0gMC4wME0gIGZyZWUgPSAwLjAwTQpQYWdlcyBzdG9yZWQgaW4gY29tcHJlc3NvcjogMjg3NjUzClBhZ2VzIG9jY3VwaWVkIGJ5IGNvbXByZXNzb3I6IDEwMTk5NApTd2FwaW5zOiAwClN3YXBvdXRzOiAwCmtlcm4ubWVtb3J5c3RhdHVzX3ZtX3ByZXNzdXJlX2xldmVsOiAxCgpkdXJpbmcsIFQrMzAzczoKdm0uc3dhcHVzYWdlOiB0b3RhbCA9IDQwOTYuMDBNICB1c2VkID0gMjk3OS4wME0gIGZyZWUgPSAxMTE3LjAwTQpTd2FwaW5zOiA4NzM0NQpTd2Fwb3V0czogODUxNDA2Cmtlcm4ubWVtb3J5c3RhdHVzX3ZtX3ByZXNzdXJlX2xldmVsOiAyCgpob2c6IGhvbGRzIDUxMjAgTWlCLCBzdGVwIDg4MyBtcywgYXQgOTYuMyBzCmhvZzogaG9sZGluZyAyMCBzCmhvZzogcmVhZCBiYWNrIDUxMjAgTWlCLCBzdGVwIDEwMDEgbXMKaG9nOiBkb25lLCBzdW0gMTY3MTU2MDEwLCAxOTcuOCBzCmhvZyBleGl0IHN0YXR1cyAwCgoxNSBzIGFmdGVyLCBUKzQxMnM6CnZtLnN3YXB1c2FnZTogdG90YWwgPSAyMDQ4LjAwTSAgdXNlZCA9IDMxNi4wME0gIGZyZWUgPSAxNzMyLjAwTQpTd2FwaW5zOiAxMzIwMzUzClN3YXBvdXRzOiAxNTM4MDQxCmtlcm4ubWVtb3J5c3RhdHVzX3ZtX3ByZXNzdXJlX2xldmVsOiAxCmBgYAoKVGhlIG9yZGluYXJ5IHdvcmtsb2FkJ3MgY29tcHJlc3NvciByYXRpbyBiZWZvcmUgcHJlc3N1cmUgd2FzIDIuODI6MS4gU3dhcApncmV3IHRvIGZvdXIgMSBHaUIgZmlsZXMgYW5kIHNocmFuayBhZ2Fpbi4gUmVhZC1iYWNrIG9mIHRoZSBmdWxsIDUgR2lCIHRvb2sKYWJvdXQgODEgcyAoMTk3LjggdG90YWwgbWludXMgOTYuMyBhbGxvY2F0aW9uLCB0aGUgZmluYWwgMC4xIHMgYWxsb2NhdGlvbgpzbGVlcCBhbmQgMjAgcyBob2xkKSwgYWJvdXQgNjMgTWlCL3MuIFRoaXMgaW5jbHVkZXMgcGFnZSBmYXVsdHMsIGRlY29tcHJlc3Npb24sCm1lbW9yeSBjb3B5aW5nIGFuZCBjb25jdXJyZW50IHJlY2xhaW0sIG5vdCBqdXN0IFVGUyByZWFkcy4gUHJlc3N1cmUgbGV2ZWwgMQppcyBub3JtYWwgYW5kIDIgaXMgd2FybmluZy4gVGhlIGhvZyBleGl0ZWQgc3VjY2Vzc2Z1bGx5IGFuZCBwcmVzc3VyZSByZXR1cm5lZAp0byBub3JtYWwuIFRoZXNlIHJlc3VsdHMgZXN0YWJsaXNoIHdvcmtpbmcgY29tcHJlc3Npb24sIHN3YXAtb3V0IGFuZCBzd2FwLWluOwp0aGV5IGRvIG5vdCBlc3RhYmxpc2ggYSBkZXZpY2UgdGhyb3VnaHB1dCBjZWlsaW5nIG9yIGEgYnl0ZS1mb3ItYnl0ZSBpbnRlZ3JpdHkKY29tcGFyaXNvbi4gTm8gY29tcHJlc3NvciBzY2hlZHVsaW5nIG9yIHN3YXAgcG9saWN5IGNoYW5nZSBpcyBqdXN0aWZpZWQgYnkKdGhpcyBjYXB0dXJlLiBUaGUgcnVuMTM5IHNwaW5kdW1wIGNvbnRhaW5lZCBubyBzYW1wbGVzIGFuZCBzdXBwbGllcyBubyBuZXcKc3RhY2sgZXZpZGVuY2UuCgojIyBHUFUgbGltaXQKClRoZSBmaW5hbCBrZXJuZWwgbG9nIHJlcG9ydHMgb25lIEdQVSBoYW5nIGFuZCBvbmUgc3VjY2Vzc2Z1bCByZXN0YXJ0LCB3aXRoCnplcm8gZmFpbGVkIHJlc3RhcnRzLiBJdCBkb2VzIG5vdCBpZGVudGlmeSB0aGUgZWFybGllciB6ZXJvLWhpZ2gtd29yZCBmYXVsdC4KVGhhdCBmYXVsdCdzIHJvb3QgY2F1c2UgcmVtYWlucyB1bnJlc29sdmVkLiBUaGUgbmV3IGhhbmcgc25hcHNob3QgYW5kIGFkZHJlc3MKc2VhcmNoIGFyZSBkaWFnbm9zdGljcywgbm90IGEgZml4IGZvciBpdC4KCiMjIENhcHR1cmUgaWRlbnRpdHkKCkludGVncmF0aW9uIGNoZWNrcyBwYXNzZWQ6IHRoZSBBU2FuL1VCU2FuIHJpbmcsIHByZWVtcHRpb24gYW5kIHN1Ym1pc3Npb24KaG9zdCBzdWl0ZSwgaW5jbHVkaW5nIGZhdWx0LXNlYXJjaCwgc25hcHNob3QgcmV0ZW50aW9uIGFuZCByZXBsYWNlbWVudDsKdGhlIEFkcmVubzc0MCBhcm02NGUgaU9TIDI3IGtlcm5lbC1vYmplY3QgYnVpbGQgd2l0aCBgLVdlcnJvcmA7CkJvb3RMb2cgc3ludGF4IGNoZWNraW5nIHdpdGggdGhlIHJlY29yZGVkIGtlcm5lbCBjb21waWxlIGNvbW1hbmQ7IHRoZQptYWNPUyAyNyBNZXRhbCBwbHVnaW4gYnVpbGQgYW5kIHNpZ25pbmcgKGAtLW5vLXJlcGxheWApOyB0aGUgc3RydWN0dXJlZApwb3J0aW5nLXJlY29yZCBjaGVjazsgYW5kIHRoZSBFbmdsaXNoL0NoaW5lc2UgVml0ZVByZXNzIHNpdGUgYnVpbGQuCkJvb3RMb2cgc3RpbGwgZW1pdHMgcHJlLWV4aXN0aW5nIHdhcm5pbmdzIG91dHNpZGUgdGhlc2UgY2hhbmdlZCBsaW5lcy4KVGhlIG5ldyBkaWFnbm9zdGljIGludGVncmF0aW9uIHdhcyBub3QgYm9vdGVkIGFnYWluLgoKVGhlIGxvY2FsIGNhcHR1cmUgaXMgdW5kZXIgYFVuaVhOVS9vdXQvbWFjb3Mtd29yay9ydW4xMzkvYC4gVGhlIHNoYXJlZCBkYWVtb24KbG9nIGluY2x1ZGVzIG9sZGVyIGJvb3RzOyBzZWxlY3QgdGhlIGxhc3QgYD09IGRhZW1vbiBzdGFydGAgYmxvY2sgYmVmb3JlCmNvbXB1dGluZyBtZW1vcnkgc3RhdGlzdGljcy4gSGFzaGVzIG9mIHRoZSByZXRhaW5lZCBmaWxlczoKCnwgRmlsZSB8IFNIQS0yNTYgfAp8IC0tLSB8IC0tLSB8CnwgYHRlc3QvYm9vdC1FNjFFMDk5MS9mcmFtZXMuc3RyZXNzLnRyYWNlYCB8IGAxNDRhYThhZjhhNGViYTczMDVkZDFhZjJlNzdhZmFhNzY3ZmY4YWJhNTA5ZjRjNTRmZGI4MjYwMDAwNGRlODc2YCB8CnwgYHRlc3QvZGFlbW9uLmxvZ2AgfCBgNTljN2U4OGUyMjNmZWRlMmU0NzQ2ZmZmODg5Njk0ZDBkYTk4NzRjMTdmM2M5ZGVlOTc1N2E3OTM3NzQwMmE3N2AgfAp8IGBsb2cvdW50YWdnZWQtMWY0NzRiZWVmL2xhdGVzdC50eHRgIHwgYGQ5ZmQ5NWNiZGVjMzA5ZjA4ZWZhYjliMjcyYjU2Njc2MzM0MmQyY2JjMDVmZDVhZTE1OTcyNTQ5YTEwZTM3ZTVgIHwK
+# macOS 27 memory and encoding check
+
+Device: sheng, SM8550. OS: macOS 27.3, build 26C5035r. Capture: run139,
+boot session E61E0991, 2026-11-12. Source bases: UniXNU
+`2bbb39dcee0cada3b04e41f0256d678e80667c5b`, UniXNU-sheng
+`b9223ad4020a669b1e62b11fb46c8fbcbafd9b1d`. The capture also used the
+uncommitted encoding CPU-time and BO cache diagnostics published with this
+report. It is not a clean-revision qualification of the new hang diagnostics.
+
+## Encoding experiment
+
+The payload selected `metal-flow=6`, disabling the runtime lowering worker
+while retaining commit submission and pipeline priming. Baseline run136 used
+the default flow. Both used HEVC wallpaper decoding and the UI stress harness.
+The run139 trace was copied before starting memory pressure at uptime 186 s.
+
+| Measurement | run136 | run139 |
+| --- | ---: | ---: |
+| Retained render buffers | 1128 | 638 |
+| Trace span (s) | 228 | 170 |
+| Buffers with at least 30 passes | 220 | 93 |
+| Heavy-buffer commit to schedule, median (ms) | 17.0 | 17.4 |
+| Heavy-buffer commit to schedule, p90 (ms) | 31.5 | 29.1 |
+| Continuous frame rate, mean | 59 | 61 |
+
+The different trace windows and pass counts limit the comparison. No clear
+reduction in the target median was demonstrated. The lowering worker remains
+at its existing default; this experiment is closed without a policy change.
+
+## Compressor and swap
+
+The harness allocated 5120 MiB from `/dev/urandom` in 64 MiB strings, held
+them for 20 s, read one byte per 4 KiB and released them. The child ran through
+`taskpolicy -a -d default -g default -t 0 -l 0` and was removed from background
+scheduling with `taskpolicy -B`. Earlier run138 samples had shown low-priority
+I/O and fault throttling; those timings do not measure ordinary application
+swap throughput.
+
+Selected rows from the last boot's daemon log:
+
+```text
+before, T+187s:
+vm.swapusage: total = 0.00M  used = 0.00M  free = 0.00M
+Pages stored in compressor: 287653
+Pages occupied by compressor: 101994
+Swapins: 0
+Swapouts: 0
+kern.memorystatus_vm_pressure_level: 1
+
+during, T+303s:
+vm.swapusage: total = 4096.00M  used = 2979.00M  free = 1117.00M
+Swapins: 87345
+Swapouts: 851406
+kern.memorystatus_vm_pressure_level: 2
+
+hog: holds 5120 MiB, step 883 ms, at 96.3 s
+hog: holding 20 s
+hog: read back 5120 MiB, step 1001 ms
+hog: done, sum 167156010, 197.8 s
+hog exit status 0
+
+15 s after, T+412s:
+vm.swapusage: total = 2048.00M  used = 316.00M  free = 1732.00M
+Swapins: 1320353
+Swapouts: 1538041
+kern.memorystatus_vm_pressure_level: 1
+```
+
+The ordinary workload's compressor ratio before pressure was 2.82:1. Swap
+grew to four 1 GiB files and shrank again. Read-back of the full 5 GiB took
+about 81 s (197.8 total minus 96.3 allocation, the final 0.1 s allocation
+sleep and 20 s hold), about 63 MiB/s. This includes page faults, decompression,
+memory copying and concurrent reclaim, not just UFS reads. Pressure level 1
+is normal and 2 is warning. The hog exited successfully and pressure returned
+to normal. These results establish working compression, swap-out and swap-in;
+they do not establish a device throughput ceiling or a byte-for-byte integrity
+comparison. No compressor scheduling or swap policy change is justified by
+this capture. The run139 spindump contained no samples and supplies no new
+stack evidence.
+
+## GPU limit
+
+The final kernel log reports one GPU hang and one successful restart, with
+zero failed restarts. It does not identify the earlier zero-high-word fault.
+That fault's root cause remains unresolved. The new hang snapshot and address
+search are diagnostics, not a fix for it.
+
+## Capture identity
+
+Integration checks passed: the ASan/UBSan ring, preemption and submission
+host suite, including fault-search, snapshot retention and replacement;
+the Adreno740 arm64e iOS 27 kernel-object build with `-Werror`;
+BootLog syntax checking with the recorded kernel compile command; the
+macOS 27 Metal plugin build and signing (`--no-replay`); the structured
+porting-record check; and the English/Chinese VitePress site build.
+BootLog still emits pre-existing warnings outside these changed lines.
+The new diagnostic integration was not booted again.
+
+The local capture is under `UniXNU/out/macos-work/run139/`. The shared daemon
+log includes older boots; select the last `== daemon start` block before
+computing memory statistics. Hashes of the retained files:
+
+| File | SHA-256 |
+| --- | --- |
+| `test/boot-E61E0991/frames.stress.trace` | `144aa8af8a4eba7305dd1af2e77afaa767ff8aba509f4c54fdb82600004de876` |
+| `test/daemon.log` | `59c7e88e223fede2e4746fff889694d0da9874c17f3c9dee9757a79377402a77` |
+| `log/untagged-1f474beef/latest.txt` | `d9fd95cbdec309f08efab9b272b566763342d2cbc05fd5ae15972549a10e37e5` |

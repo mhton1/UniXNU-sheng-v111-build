@@ -1,1 +1,30 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKI3ByYWdtYSBvbmNlCiNpbmNsdWRlICJOYXRpdmVEcHVCYWNrZW5kLmgiCgovLyBUaGUgY29tcG9zaXRvciBtYXkgcGxhY2UgdGhlIFJHQiBkZXNrdG9wIGluIHNsb3QgMSBhbmQgYSB2aWRlbyBpbgovLyBzbG90IDIsIGxlYXZpbmcgc2xvdCAwIHVudXNlZC4gQWNjZXB0IHRyYW5zbGF0aW9ucyBvbmx5LiBUaGUgYmFja2VuZAovLyByZXZhbGlkYXRlcyB0aGUgYmFja2luZyBhbmQgYWxsb2NhdGVzIGEgZnJlc2ggcGxhbiBiZWZvcmUgcmV1c2luZyBzdGF0ZS4Kc3RhdGljIGlubGluZSB1aW50MzJfdCBzaGVuZ1ZpZGVvTW90aW9uTWFzayhjb25zdCBuYXRpdmVfZHB1OjpGZXRjaExheW91dCAmbm93LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBjb25zdCBuYXRpdmVfZHB1OjpGZXRjaExheW91dCAmcHJldmlvdXMpIHsKICAgIGNvbnN0IGJvb2wgdW5kZXJsYXkgPSAhbm93LmFjdGl2ZVswXSAmJiBub3cuYWN0aXZlWzJdICYmIG5vdy52aWRlb1syXS5lbmFibGVkKCkgJiYKICAgICAgICAgICAgICAgICAgICAgICAgICAoIW5vdy5hY3RpdmVbMV0gfHwgIW5vdy52aWRlb1sxXS5lbmFibGVkKCkpOwogICAgaWYgKCF1bmRlcmxheSkgcmV0dXJuIDA7CiAgICBpZiAobm93LmFjdGl2ZVszXSkgewogICAgICAgIGNvbnN0IGF1dG8gJmcgPSBub3cuZ2VvbVszXTsKICAgICAgICBpZiAobm93LnZpZGVvWzNdLmVuYWJsZWQoKSB8fCBub3cudWJ3Y1szXS5hY3RpdmUgfHwgZy5zY2FsZWQoKSB8fCBnLnN4IHx8IGcuc3kgfHwKICAgICAgICAgICAgIWcuZHcgfHwgIWcuZGggfHwgZy5kdyA+IDI1NnUgfHwgZy5kaCA+IDI1NnUgfHwKICAgICAgICAgICAgKG5vdy5mb3JtYXRbM10gIT0gbmF0aXZlX2RwdTo6a0ZtdEJncmE4ICYmIG5vdy5mb3JtYXRbM10gIT0gMHgyNjQyNDc0MXUpKSByZXR1cm4gMDsKICAgIH0KICAgIGF1dG8gcGlubmVkID0gbm93OwogICAgdWludDMyX3QgbWFzayA9IDA7CiAgICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwgbmF0aXZlX2RwdTo6a01heExheWVyczsgKytpKSB7CiAgICAgICAgaWYgKCFub3cuYWN0aXZlW2ldIHx8IChpICE9IDN1ICYmICFub3cudmlkZW9baV0uZW5hYmxlZCgpKSkgY29udGludWU7CiAgICAgICAgYXV0byAmZyA9IHBpbm5lZC5nZW9tW2ldOwogICAgICAgIGlmIChnLmR4ID09IHByZXZpb3VzLmdlb21baV0uZHggJiYgZy5keSA9PSBwcmV2aW91cy5nZW9tW2ldLmR5KSBjb250aW51ZTsKICAgICAgICBtYXNrIHw9IDF1IDw8IGk7CiAgICAgICAgZy5keCA9IHByZXZpb3VzLmdlb21baV0uZHg7CiAgICAgICAgZy5keSA9IHByZXZpb3VzLmdlb21baV0uZHk7CiAgICB9CiAgICByZXR1cm4gbWFzayAmJiBwaW5uZWQubWF0Y2hlcyhwcmV2aW91cykgPyBtYXNrIDogMHU7Cn0K
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+#pragma once
+#include "NativeDpuBackend.h"
+
+// The compositor may place the RGB desktop in slot 1 and a video in
+// slot 2, leaving slot 0 unused. Accept translations only. The backend
+// revalidates the backing and allocates a fresh plan before reusing state.
+static inline uint32_t shengVideoMotionMask(const native_dpu::FetchLayout &now,
+                                          const native_dpu::FetchLayout &previous) {
+    const bool underlay = !now.active[0] && now.active[2] && now.video[2].enabled() &&
+                          (!now.active[1] || !now.video[1].enabled());
+    if (!underlay) return 0;
+    if (now.active[3]) {
+        const auto &g = now.geom[3];
+        if (now.video[3].enabled() || now.ubwc[3].active || g.scaled() || g.sx || g.sy ||
+            !g.dw || !g.dh || g.dw > 256u || g.dh > 256u ||
+            (now.format[3] != native_dpu::kFmtBgra8 && now.format[3] != 0x26424741u)) return 0;
+    }
+    auto pinned = now;
+    uint32_t mask = 0;
+    for (unsigned i = 0; i < native_dpu::kMaxLayers; ++i) {
+        if (!now.active[i] || (i != 3u && !now.video[i].enabled())) continue;
+        auto &g = pinned.geom[i];
+        if (g.dx == previous.geom[i].dx && g.dy == previous.geom[i].dy) continue;
+        mask |= 1u << i;
+        g.dx = previous.geom[i].dx;
+        g.dy = previous.geom[i].dy;
+    }
+    return mask && pinned.matches(previous) ? mask : 0u;
+}

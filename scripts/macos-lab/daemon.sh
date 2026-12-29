@@ -1,1 +1,200 @@
-IyEvYmluL3NoCiMgQ2FwdHVyZSB0aGUgbWVtb3J5LCBzd2FwLCBzdG9yYWdlIGFuZCBjaGFyZ2VyIHN0YXRlIG9mIG9uZSB0aW1lZCBib290LgpzZXQgLXUKYnVuZGxlX2Rpcj0vTGlicmFyeS9HUFVCdW5kbGVzCmlmIFsgLWQgJy9TeXN0ZW0vTGlicmFyeS9FeHRlbnNpb25zL05hdGl2ZUFkcmVub01ldGFsLmJ1bmRsZScgXSB8fCBbIC1kICcvU3lzdGVtL0xpYnJhcnkvRXh0ZW5zaW9ucy9TaGFkZXIgQ2FjaGUuYXBwJyBdOyB0aGVuCiAgICBidW5kbGVfZGlyPS9TeXN0ZW0vTGlicmFyeS9FeHRlbnNpb25zCmZpCmlmIFsgIiQoL2Jpbi9jYXQgL3ByaXZhdGUvdmFyL25ncHUvdGVzdC9zaGFyZS9tYW51YWwtc2Vzc2lvbiAyPi9kZXYvbnVsbCkiID0gMSBdOyB0aGVuCiAgICBpZiBbIC1kICIkYnVuZGxlX2Rpci9TaGFkZXIgQ2FjaGUuYXBwIiBdICYmIFsgISAtZSAnL0FwcGxpY2F0aW9ucy9TaGFkZXIgQ2FjaGUuYXBwJyBdOyB0aGVuCiAgICAgICAgL2Jpbi9sbiAtcyAiJGJ1bmRsZV9kaXIvU2hhZGVyIENhY2hlLmFwcCIgJy9BcHBsaWNhdGlvbnMvU2hhZGVyIENhY2hlLmFwcCcKICAgIGZpCiAgICAvYmluL2VjaG8gIm1hbnVhbCBzZXNzaW9uIGJvb3Q9JCgvdXNyL3NiaW4vc3lzY3RsIC1uIGtlcm4uYm9vdHNlc3Npb251dWlkKSIKICAgIGV4aXQgMApmaQovYmluL21rZGlyIC1wIC9Vc2Vycy9TaGFyZWQvdW5peG51LXRlc3QKL2Jpbi9jaG1vZCAxNzc3IC9Vc2Vycy9TaGFyZWQvdW5peG51LXRlc3QKL2Jpbi9ybSAtZiAvVXNlcnMvU2hhcmVkL3VuaXhudS10ZXN0L2JlbmNobWFyay5kb25lIC9Vc2Vycy9TaGFyZWQvdW5peG51LXRlc3QvcmVib290LXJlcXVlc3RlZAphcHBsaWNhdGlvbj0iJGJ1bmRsZV9kaXIvU2hhZGVyIENhY2hlLmFwcCIKaWYgWyAtZCAiJGFwcGxpY2F0aW9uIiBdICYmIFsgISAtZSAnL0FwcGxpY2F0aW9ucy9TaGFkZXIgQ2FjaGUuYXBwJyBdOyB0aGVuCiAgICAvYmluL2xuIC1zICIkYXBwbGljYXRpb24iICcvQXBwbGljYXRpb25zL1NoYWRlciBDYWNoZS5hcHAnCmZpCnNlc3Npb249L1VzZXJzL1NoYXJlZC91bml4bnUtdGVzdApmb3IgbmFtZSBpbiBpY29uLXByb2JlLmxvZyB2aWRlby1wcm9iZS5sb2cgaWNvbnMucG5nOyBkbwogICAgaWYgWyAtcyAiJHNlc3Npb24vJG5hbWUiIF07IHRoZW4KICAgICAgICAvYmluL212IC1mICIkc2Vzc2lvbi8kbmFtZSIgIiRzZXNzaW9uL3ByZXZpb3VzLSRuYW1lIgogICAgZmkKZG9uZQpidWlsZD0iJGJ1bmRsZV9kaXIvTmF0aXZlQWRyZW5vTWV0YWwuYnVuZGxlL0NvbnRlbnRzL1Jlc291cmNlcy9ncHUtYnVpbGQuanNvbiIKc3RhdGU9L3ByaXZhdGUvdmFyL2RiL3VuaXhudS1sYWIKaWNvbl9jYWNoZT0kKC91c3IvYmluL3N1ZG8gLXUgdW5peG51IC91c3IvYmluL2dldGNvbmYgREFSV0lOX1VTRVJfQ0FDSEVfRElSKQppY29uX2NvbW1hbmRfbG9nPSR7aWNvbl9jYWNoZSUvfS9jb20uYXBwbGUuaWNvbnNlcnZpY2VzYWdlbnQvY29tLmFwcGxlLm1ldGFsL20ydi9jb21tYW5kLWJ1ZmZlci5sb2cKaWYgWyAtcyAvcHJpdmF0ZS92YXIvbmdwdS90ZXN0L3NoYXJlL2ljb24tcHJvYmUtcGF0aCBdOyB0aGVuCiAgICAvYmluL3JtIC1mICIkaWNvbl9jb21tYW5kX2xvZyIgIiR7aWNvbl9jb21tYW5kX2xvZyUvKn0vcnVudGltZS1zdGRlcnIubG9nIgpmaQovYmluL21rZGlyIC1wICIkc3RhdGUiCi9iaW4vY2htb2QgNzAwICIkc3RhdGUiCmlmIFsgLXIgIiRidWlsZCIgXTsgdGhlbgogICAgaWRlbnRpdHk9JCgvdXNyL2Jpbi9zaGFzdW0gLWEgMjU2ICIkYnVpbGQiIHwgL3Vzci9iaW4vYXdrICd7cHJpbnQgJDF9JykKICAgIHByZXZpb3VzPSQoL2Jpbi9jYXQgIiRzdGF0ZS9pY29uLWNhY2hlLWJ1aWxkIiAyPi9kZXYvbnVsbCB8fCA6KQogICAgaWYgWyAiJGlkZW50aXR5IiAhPSAiJHByZXZpb3VzIiBdIHx8IFsgLXMgL3ByaXZhdGUvdmFyL25ncHUvdGVzdC9zaGFyZS9pY29uLXByb2JlLXBhdGggXTsgdGhlbgogICAgICAgIGNhY2hlPSQoL3Vzci9iaW4vc3VkbyAtdSB1bml4bnUgL3Vzci9iaW4vZ2V0Y29uZiBEQVJXSU5fVVNFUl9DQUNIRV9ESVIpCiAgICAgICAgY2FzZSAiJGNhY2hlIiBpbgogICAgICAgICAgICAvdmFyL2ZvbGRlcnMvKi9DL3wvcHJpdmF0ZS92YXIvZm9sZGVycy8qL0MvKQogICAgICAgICAgICAgICAgL2Jpbi9ybSAtcmYgIiRjYWNoZS9jb20uYXBwbGUuaWNvbnNlcnZpY2VzIiAiJGNhY2hlL2NvbS5hcHBsZS5pY29uc2VydmljZXMuc3RvcmUiIDs7CiAgICAgICAgZXNhYwogICAgICAgIC9iaW4vcm0gLXJmIC9MaWJyYXJ5L0NhY2hlcy9jb20uYXBwbGUuaWNvbnNlcnZpY2VzLnN0b3JlCiAgICAgICAgL3Vzci9iaW4vcGtpbGwgLVRFUk0gLXggaWNvbnNlcnZpY2VzYWdlbnQgMj4vZGV2L251bGwgfHwgOgogICAgICAgIC91c3IvYmluL3BraWxsIC1URVJNIC14IGljb25zZXJ2aWNlc2QgMj4vZGV2L251bGwgfHwgOgogICAgICAgIC9iaW4vZWNobyAiJGlkZW50aXR5IiA+ICIkc3RhdGUvaWNvbi1jYWNoZS1idWlsZCIKICAgICAgICAvYmluL2VjaG8gIkljb24gY2FjaGUgZ2VuZXJhdGlvbj0kaWRlbnRpdHkiCiAgICBmaQpmaQprZXlib2FyZD0vTGlicmFyeS9QcmVmZXJlbmNlcy9jb20uYXBwbGUua2V5Ym9hcmR0eXBlLnBsaXN0Ci91c3IvbGliZXhlYy9QbGlzdEJ1ZGR5IC1jICdBZGQgOmtleWJvYXJkdHlwZSBkaWN0JyAiJGtleWJvYXJkIiAyPi9kZXYvbnVsbCB8fCA6Ci91c3IvbGliZXhlYy9QbGlzdEJ1ZGR5IC1jICdTZXQgOmtleWJvYXJkdHlwZToxNjMtNTU5My0wIDQwJyAiJGtleWJvYXJkIiAyPi9kZXYvbnVsbCB8fAogICAgL3Vzci9saWJleGVjL1BsaXN0QnVkZHkgLWMgJ0FkZCA6a2V5Ym9hcmR0eXBlOjE2My01NTkzLTAgaW50ZWdlciA0MCcgIiRrZXlib2FyZCIKYm9vdD0kKC91c3Ivc2Jpbi9zeXNjdGwgLW4ga2Vybi5ib290c2Vzc2lvbnV1aWQpCi9iaW4vZWNobyAiZ3JhcGhpY3MgY2FwdHVyZSBib290PSRib290IiA+ICIkc2Vzc2lvbi9ncmFwaGljcy1ldmVudHMubG9nIgovYmluL3JtIC1mICIkc2Vzc2lvbi9ncmFwaGljcy1ldmVudHMtcHJldmlvdXMubG9nIgovYmluL2VjaG8gImdyYXBoaWNzIHN0YXRlIGJvb3Q9JGJvb3QiID4gIiRzZXNzaW9uL2dyYXBoaWNzLXN0YXRlLmxvZyIKL2Jpbi9lY2hvICJ2aWRlbyBwcm9iZSBib290PSRib290IiA+ICIkc2Vzc2lvbi92aWRlby1wcm9iZS5sb2ciCnByZWRpY2F0ZT0ncHJvY2VzcyA9PSAiV2luZG93U2VydmVyIiBPUiBwcm9jZXNzID09ICJTeXN0ZW0gU2V0dGluZ3MiIE9SIHByb2Nlc3MgPT0gImxvZ2lud2luZG93IiBPUiBwcm9jZXNzIEJFR0lOU1dJVEggIldhbGxwYXBlciIgT1IgcHJvY2VzcyBDT05UQUlOU1tjXSAiaWNvbnNlcnZpY2VzIiBPUiBwcm9jZXNzID09ICJpY29uLXByb2JlIiBPUiBwcm9jZXNzID09ICJWVERlY29kZXJYUENTZXJ2aWNlIiBPUiBwcm9jZXNzID09ICJ2aWRlby1wcm9iZSIgT1Igc3Vic3lzdGVtIENPTlRBSU5TW2NdICJWaWRlb1Rvb2xib3giIE9SIHN1YnN5c3RlbSBDT05UQUlOU1tjXSAiQ29yZUltYWdlIicKL3Vzci9iaW4vbG9nIHN0cmVhbSAtLXN0eWxlIGNvbXBhY3QgLS1sZXZlbCBpbmZvIC0tdGltZW91dCAxMjBtIC0tcHJlZGljYXRlICIkcHJlZGljYXRlIiA+PiAiJHNlc3Npb24vZ3JhcGhpY3MtZXZlbnRzLmxvZyIgMj4mMSAmCmdyYXBoaWNzX2xvZz0kIQp0cmFwICcvYmluL2tpbGwgIiRncmFwaGljc19sb2ciIDI+L2Rldi9udWxsIHx8IDonIEVYSVQKdmlkZW9fcHJvYmUoKSB7CiAgICAvYmluL3NsZWVwIDkwCiAgICB0b29sPS9wcml2YXRlL3Zhci9uZ3B1L3Rlc3QKICAgIFsgLXggIiR0b29sL2Jpbi92aWRlby1wcm9iZSIgXSB8fCByZXR1cm4KICAgIGZvciBmaXh0dXJlIGluICIkdG9vbC9zaGFyZS92aWRlby1wcm9iZS5tcDQiICIkdG9vbC9zaGFyZS92aWRlby1wcm9iZS0xMGJpdC5tcDQiOyBkbwogICAgICAgIFsgLXMgIiRmaXh0dXJlIiBdIHx8IGNvbnRpbnVlCiAgICAgICAgL2Jpbi9kYXRlIC11ID4+ICIkc2Vzc2lvbi92aWRlby1wcm9iZS5sb2ciCiAgICAgICAgL2Jpbi9lY2hvICJ2aWRlbyBmaXh0dXJlPSRmaXh0dXJlIiA+PiAiJHNlc3Npb24vdmlkZW8tcHJvYmUubG9nIgogICAgICAgICIkdG9vbC9iaW4vdmlkZW8tcHJvYmUiICIkZml4dHVyZSIgLS1yZXF1aXJlLWhhcmR3YXJlID4+ICIkc2Vzc2lvbi92aWRlby1wcm9iZS5sb2ciIDI+JjEgJgogICAgICAgIHByb2JlPSQhCiAgICAgICAgKCAvYmluL3NsZWVwIDMwOyAvYmluL2tpbGwgLUtJTEwgIiRwcm9iZSIgMj4vZGV2L251bGwgKSAmCiAgICAgICAgYWxhcm09JCEKICAgICAgICB3YWl0ICIkcHJvYmUiCiAgICAgICAgcmVzdWx0PSQ/CiAgICAgICAgL2Jpbi9raWxsICIkYWxhcm0iIDI+L2Rldi9udWxsIHx8IDoKICAgICAgICAvYmluL2VjaG8gInZpZGVvIHByb2JlIGV4aXQ9JHJlc3VsdCIgPj4gIiRzZXNzaW9uL3ZpZGVvLXByb2JlLmxvZyIKICAgIGRvbmUKfQppZiBbICEgLXMgL3ByaXZhdGUvdmFyL25ncHUvdGVzdC9zaGFyZS9pY29uLXByb2JlLXBhdGggXTsgdGhlbgogICAgdmlkZW9fcHJvYmUgJgpmaQppZiBbIC1zIC9wcml2YXRlL3Zhci9uZ3B1L3Rlc3Qvc2hhcmUvZ3JhcGhpY3MtY29tcGFyaXNvbiBdOyB0aGVuCiAgICAoCiAgICAgICAgZGVsYXlzPScxMjAgOTAnCiAgICAgICAgaWYgWyAiJCgvYmluL2NhdCAvcHJpdmF0ZS92YXIvbmdwdS90ZXN0L3NoYXJlL2dyYXBoaWNzLWNvbXBhcmlzb24pIiA9IHZpZXcgXTsgdGhlbgogICAgICAgICAgICBkZWxheXM9JzkwIDEyMCAxMjAgMTIwJwogICAgICAgIGZpCiAgICAgICAgZm9yIGRlbGF5IGluICRkZWxheXM7IGRvCiAgICAgICAgICAgIC9iaW4vc2xlZXAgIiRkZWxheSIKICAgICAgICAgICAgcGlkPSQoL3Vzci9iaW4vcGdyZXAgLXggV2luZG93U2VydmVyIHwgL3Vzci9iaW4vaGVhZCAtMSkKICAgICAgICAgICAgWyAtbiAiJHBpZCIgXSB8fCBjb250aW51ZQogICAgICAgICAgICAvYmluL2VjaG8gImNvbXBhcmlzb24gc2FtcGxlIGJvb3Q9JGJvb3QgcGlkPSRwaWQgdGltZT0kKC9iaW4vZGF0ZSAtdSAnKyVZLSVtLSVkVCVIOiVNOiVTWicpIiA+PiAiJHNlc3Npb24vZ3JhcGhpY3Mtc3RhdGUubG9nIgogICAgICAgICAgICAvdXNyL2Jpbi9zYW1wbGUgIiRwaWQiIDIgMTAgLWZpbGUgIiRzZXNzaW9uL3dpbmRvd3NlcnZlci1zYW1wbGUudG1wIiA+L2Rldi9udWxsIDI+JjEKICAgICAgICAgICAgL2Jpbi9jYXQgIiRzZXNzaW9uL3dpbmRvd3NlcnZlci1zYW1wbGUudG1wIiA+PiAiJHNlc3Npb24vZ3JhcGhpY3Mtc3RhdGUubG9nIgogICAgICAgICAgICAvYmluL3JtIC1mICIkc2Vzc2lvbi93aW5kb3dzZXJ2ZXItc2FtcGxlLnRtcCIKICAgICAgICBkb25lCiAgICApICYKZmkKZ3JhcGhpY3Nfc3RhdGUoKSB7CiAgICB7CiAgICAgICAgL2Jpbi9kYXRlIC11CiAgICAgICAgL2Jpbi9lY2hvICJib290PSRib290IgogICAgICAgIHJ1bnRpbWVfc3RkZXJyPS9wcml2YXRlL3Zhci90bXAvTmF0aXZlQWRyZW5vTWV0YWwuY2FjaGUvcnVudGltZS1zdGRlcnIubG9nCiAgICAgICAgaWYgWyAtcyAiJHJ1bnRpbWVfc3RkZXJyIiBdOyB0aGVuCiAgICAgICAgICAgIC91c3IvYmluL2F3ayAtdiBib290PSIkYm9vdCIgJwogICAgICAgICAgICAgICAgL15uYXRpdmUtbWV0YWwgcnVudGltZSBzdGRlcnIgYm9vdD0vIHsgY3VycmVudCA9IGluZGV4KCQwLCAiYm9vdD0iIGJvb3QgIiAiKSAhPSAwIH0KICAgICAgICAgICAgICAgIGN1cnJlbnQgeyBwcmludCB9CiAgICAgICAgICAgICcgIiRydW50aW1lX3N0ZGVyciIgfCAvdXNyL2Jpbi90YWlsIC1jIDY1NTM2CiAgICAgICAgZmkKICAgICAgICBpZiBbIC1zIC9wcml2YXRlL3Zhci9uZ3B1L3Rlc3Qvc2hhcmUvaWNvbi1wcm9iZS1wYXRoIF0gJiYgWyAtcyAiJHtpY29uX2NvbW1hbmRfbG9nJS8qfS9ydW50aW1lLXN0ZGVyci5sb2ciIF07IHRoZW4KICAgICAgICAgICAgL3Vzci9iaW4vZ3JlcCAtRXYgJ15uYXRpdmUtbWV0YWwgZHVtcCAoZnVuY3Rpb258Y2J8cGlwZWxpbmV8aW1hZ2UpICcgIiR7aWNvbl9jb21tYW5kX2xvZyUvKn0vcnVudGltZS1zdGRlcnIubG9nIiB8IC91c3IvYmluL3RhaWwgLWMgMTMxMDcyCiAgICAgICAgZmkKICAgICAgICAvYmluL3BzIC1heG8gcGlkLHBwaWQsZXRpbWUscGNwdSxyc3MsY29tbSB8IC91c3IvYmluL2F3ayAnTlIgPT0gMSB8fCAvV2luZG93U2VydmVyfGxvZ2lud2luZG93fFdhbGxwYXBlcnxpY29uc2VydmljZXN8aWNvbi1wcm9iZXx2aWRlby1wcm9iZXxWVERlY29kZXJ8S2V5Ym9hcmRTZXR1cEFzc2lzdGFudHxTaGFkZXJDYWNoZS8nCiAgICAgICAgaWYgWyAteCAiJGJ1bmRsZV9kaXIvU2hhZGVyIENhY2hlLmFwcC9Db250ZW50cy9NYWNPUy9TaGFkZXJDYWNoZSIgXTsgdGhlbgogICAgICAgICAgICAiJGJ1bmRsZV9kaXIvU2hhZGVyIENhY2hlLmFwcC9Db250ZW50cy9NYWNPUy9TaGFkZXJDYWNoZSIgLS1zdGF0dXMKICAgICAgICBmaQogICAgICAgIC91c3Ivc2Jpbi9pb3JlZyAtciAtYyBBcHBsZVZpZGVvVG9vbGJveFBhcmF2aXJ0dWFsaXphdGlvbkRyaXZlciAtbAogICAgICAgIC91c3Ivc2Jpbi9pb3JlZyAtciAtYyBOYXRpdmVVZnNCbG9jayAtbCAtZCAxCiAgICAgICAgL3Vzci9zYmluL2lvcmVnIC1yIC1jIFNoZW5nS2V5Ym9hcmRDb3ZlciAtbCAtZCAxIHwgL3Vzci9iaW4vYXdrICcvPGNsYXNzIFNoZW5nS2V5Ym9hcmRDb3ZlcnwiU2hlbmdUb3VjaHBhZFRpbWluZyJ8IlByb2R1Y3QifCJWZW5kb3JJRCJ8IlByb2R1Y3RJRCIvJwogICAgICAgIC9iaW4vbGF1bmNoY3RsIHByaW50LWRpc2FibGVkIHN5c3RlbSB8IC91c3IvYmluL2dyZXAgLUYgY29tLm9wZW5zc2guc3NoZAogICAgICAgIC9zYmluL21vdW50IHwgL3Vzci9iaW4vYXdrICcvQ3J5cHRleGVzXC9BcHB8QXBwQ3J5cHRleC8nCiAgICAgICAgL2Jpbi9scyAtbGQgL0FwcGxpY2F0aW9ucy9TYWZhcmkuYXBwIC9TeXN0ZW0vQXBwbGljYXRpb25zL1NhZmFyaS5hcHAgL1N5c3RlbS9Wb2x1bWVzL1ByZWJvb3QvQ3J5cHRleGVzL0FwcC9TeXN0ZW0vQXBwbGljYXRpb25zL1NhZmFyaS5hcHAKICAgICAgICAvYmluL2xhdW5jaGN0bCBwcmludCBndWkvNTAxL29yZy51bml4bnUudGVzdC5hZ2VudAogICAgICAgIC9iaW4vbGF1bmNoY3RsIHByaW50IGd1aS81MDEvY29tLmFwcGxlLmljb25zZXJ2aWNlcy5pY29uc2VydmljZXNhZ2VudAogICAgICAgIC9iaW4vbHMgLWx0IC9MaWJyYXJ5L0xvZ3MvRGlhZ25vc3RpY1JlcG9ydHMgL0xpYnJhcnkvTG9ncy9EaWFnbm9zdGljUmVwb3J0cy9SZXRpcmVkCiAgICB9ID4+ICIkc2Vzc2lvbi9ncmFwaGljcy1zdGF0ZS5sb2ciIDI+JjEKICAgIGlmIFsgIiQoL3Vzci9iaW4vc3RhdCAtZiAleiAiJHNlc3Npb24vZ3JhcGhpY3Mtc3RhdGUubG9nIikiIC1ndCA1MjQyODggXTsgdGhlbgogICAgICAgIC91c3IvYmluL3RhaWwgLWMgMjYyMTQ0ICIkc2Vzc2lvbi9ncmFwaGljcy1zdGF0ZS5sb2ciID4gIiRzZXNzaW9uL2dyYXBoaWNzLXN0YXRlLnRtcCIKICAgICAgICAvYmluL212ICIkc2Vzc2lvbi9ncmFwaGljcy1zdGF0ZS50bXAiICIkc2Vzc2lvbi9ncmFwaGljcy1zdGF0ZS5sb2ciCiAgICBmaQogICAgaWYgWyAiJCgvdXNyL2Jpbi9zdGF0IC1mICV6ICIkc2Vzc2lvbi9ncmFwaGljcy1ldmVudHMubG9nIikiIC1ndCAyMDk3MTUyIF07IHRoZW4KICAgICAgICAvdXNyL2Jpbi90YWlsIC1jIDIwOTcxNTIgIiRzZXNzaW9uL2dyYXBoaWNzLWV2ZW50cy5sb2ciID4gIiRzZXNzaW9uL2dyYXBoaWNzLWV2ZW50cy1wcmV2aW91cy5sb2ciCiAgICAgICAgOiA+ICIkc2Vzc2lvbi9ncmFwaGljcy1ldmVudHMubG9nIgogICAgZmkKICAgIGlmIFsgLXMgIiRpY29uX2NvbW1hbmRfbG9nIiBdOyB0aGVuCiAgICAgICAgL2Jpbi9jcCAiJGljb25fY29tbWFuZF9sb2ciICIkc2Vzc2lvbi9ncmFwaGljcy1ldmVudHMtcHJldmlvdXMubG9nIgogICAgZmkKfQpzbmFwc2hvdCgpIHsKICAgIC9iaW4vZGF0ZSAtdQogICAgL2Jpbi9lY2hvICJzbmFwc2hvdCBib290PSRib290IgogICAgL3Vzci9iaW4vc3dfdmVycwogICAgL3Vzci9iaW4vaWQgdW5peG51CiAgICAvdXNyL3NiaW4vc3lzY3RsIGh3Lm1lbXNpemUgaHcubmNwdSB2bS5zd2FwdXNhZ2Uga2Vybi5ib290X3BheWxvYWRfbWVtb3J5CiAgICAvdXNyL3NiaW4vc3lzY3RsIG1hY2hkZXAudGltZWJhc2VfdHJhcHMKICAgIC9wcml2YXRlL3Zhci9uZ3B1L3Rlc3QvYmluL2Nsb2NrLXByb2JlCiAgICAvdXNyL2Jpbi92bV9zdGF0CiAgICAvc2Jpbi9tb3VudAogICAgL2Jpbi9scyAtbGQgL3ByaXZhdGUvdmFyL3ZtCiAgICAvYmluL2xzIC1saCAvcHJpdmF0ZS92YXIvdm0KICAgIC91c3Ivc2Jpbi9pb3JlZyAtciAtYyBJT1BNUG93ZXJTb3VyY2UgLWwKICAgIC9iaW4vcHMgLWF4byBwaWQscGNwdSxyc3MsY29tbQp9CnNuYXBzaG90CmNhcHR1cmVfYW5kX3JlYm9vdCgpIHsKICAgIGdyYXBoaWNzX3N0YXRlCiAgICBzbmFwc2hvdAogICAgL3Vzci9zYmluL3N5c2N0bCAtdyBrZXJuLnVuaXhudV9kaWFnX3JlcXVlc3Q9MSB8fCByZXR1cm4gMQogICAgZm9yIHdhaXQgaW4gJCgvdXNyL2Jpbi9zZXEgMSA2MCk7IGRvCiAgICAgICAgc3RhdHVzPSQoL3Vzci9zYmluL3N5c2N0bCAtbiBrZXJuLnVuaXhudV9kaWFnX3N0YXR1cykKICAgICAgICAvYmluL2VjaG8gImRpYWdub3N0aWMgZXhwb3J0IHN0YXR1cz0kc3RhdHVzIgogICAgICAgIGlmIFsgIiRzdGF0dXMiID0gMiBdOyB0aGVuCiAgICAgICAgICAgIC9iaW4vc2xlZXAgMTAKICAgICAgICAgICAgL2Jpbi9zeW5jCiAgICAgICAgICAgIC9zYmluL3JlYm9vdAogICAgICAgICAgICByZXR1cm4gMAogICAgICAgIGZpCiAgICAgICAgY2FzZSAiJHN0YXR1cyIgaW4gLSopIHJldHVybiAxIDs7IGVzYWMKICAgICAgICAvYmluL3NsZWVwIDIKICAgIGRvbmUKICAgIHJldHVybiAxCn0KZm9yIGF0dGVtcHQgaW4gJCgvdXNyL2Jpbi9zZXEgMSAyMzApOyBkbwogICAgZ3JhcGhpY3Nfc3RhdGUKICAgIGlmIFsgLWYgL1VzZXJzL1NoYXJlZC91bml4bnUtdGVzdC9iZW5jaG1hcmsuZG9uZSBdIHx8IFsgLWYgL1VzZXJzL1NoYXJlZC91bml4bnUtdGVzdC9yZWJvb3QtcmVxdWVzdGVkIF07IHRoZW4KICAgICAgICBjYXB0dXJlX2FuZF9yZWJvb3QKICAgICAgICBleGl0ICQ/CiAgICBmaQogICAgaWYgWyAiJGF0dGVtcHQiIC1ndCA0IF07IHRoZW4KICAgICAgICB2YWx1ZXM9JCgvdXNyL3NiaW4vaW9yZWcgLXIgLWMgSU9QTVBvd2VyU291cmNlIC1sKQogICAgICAgIGNhcGFjaXR5PSQoL2Jpbi9lY2hvICIkdmFsdWVzIiB8IC91c3IvYmluL2F3ayAnLyJDdXJyZW50Q2FwYWNpdHkiID0gWzAtOV0vIHtwcmludCAkTkY7IGV4aXR9JykKICAgICAgICBtYXhpbXVtPSQoL2Jpbi9lY2hvICIkdmFsdWVzIiB8IC91c3IvYmluL2F3ayAnLyJNYXhDYXBhY2l0eSIgPSBbMC05XS8ge3ByaW50ICRORjsgZXhpdH0nKQogICAgICAgIGlmIFsgLW4gIiRjYXBhY2l0eSIgXSAmJiBbIC1uICIkbWF4aW11bSIgXSAmJiBbICIkbWF4aW11bSIgLWd0IDAgXTsgdGhlbgogICAgICAgICAgICBwZXJjZW50PSQoKGNhcGFjaXR5ICogMTAwIC8gbWF4aW11bSkpCiAgICAgICAgICAgIC9iaW4vZWNobyAiYmF0dGVyeT0kcGVyY2VudCUiCiAgICAgICAgICAgIGlmIFsgIiRwZXJjZW50IiAtbHQgMTUgXTsgdGhlbgogICAgICAgICAgICAgICAgL2Jpbi9lY2hvICdSZXR1cm5pbmcgdG8gZmFzdGJvb3QgYXQgbG93IGJhdHRlcnkuJwogICAgICAgICAgICAgICAgY2FwdHVyZV9hbmRfcmVib290CiAgICAgICAgICAgICAgICBleGl0ICQ/CiAgICAgICAgICAgIGZpCiAgICAgICAgZmkKICAgIGZpCiAgICAvYmluL3NsZWVwIDMwCmRvbmUKY2FwdHVyZV9hbmRfcmVib290Cg==
+#!/bin/sh
+# Capture the memory, swap, storage and charger state of one timed boot.
+set -u
+bundle_dir=/Library/GPUBundles
+if [ -d '/System/Library/Extensions/NativeAdrenoMetal.bundle' ] || [ -d '/System/Library/Extensions/Shader Cache.app' ]; then
+    bundle_dir=/System/Library/Extensions
+fi
+if [ "$(/bin/cat /private/var/ngpu/test/share/manual-session 2>/dev/null)" = 1 ]; then
+    if [ -d "$bundle_dir/Shader Cache.app" ] && [ ! -e '/Applications/Shader Cache.app' ]; then
+        /bin/ln -s "$bundle_dir/Shader Cache.app" '/Applications/Shader Cache.app'
+    fi
+    /bin/echo "manual session boot=$(/usr/sbin/sysctl -n kern.bootsessionuuid)"
+    exit 0
+fi
+/bin/mkdir -p /Users/Shared/unixnu-test
+/bin/chmod 1777 /Users/Shared/unixnu-test
+/bin/rm -f /Users/Shared/unixnu-test/benchmark.done /Users/Shared/unixnu-test/reboot-requested
+application="$bundle_dir/Shader Cache.app"
+if [ -d "$application" ] && [ ! -e '/Applications/Shader Cache.app' ]; then
+    /bin/ln -s "$application" '/Applications/Shader Cache.app'
+fi
+session=/Users/Shared/unixnu-test
+for name in icon-probe.log video-probe.log icons.png; do
+    if [ -s "$session/$name" ]; then
+        /bin/mv -f "$session/$name" "$session/previous-$name"
+    fi
+done
+build="$bundle_dir/NativeAdrenoMetal.bundle/Contents/Resources/gpu-build.json"
+state=/private/var/db/unixnu-lab
+icon_cache=$(/usr/bin/sudo -u unixnu /usr/bin/getconf DARWIN_USER_CACHE_DIR)
+icon_command_log=${icon_cache%/}/com.apple.iconservicesagent/com.apple.metal/m2v/command-buffer.log
+if [ -s /private/var/ngpu/test/share/icon-probe-path ]; then
+    /bin/rm -f "$icon_command_log" "${icon_command_log%/*}/runtime-stderr.log"
+fi
+/bin/mkdir -p "$state"
+/bin/chmod 700 "$state"
+if [ -r "$build" ]; then
+    identity=$(/usr/bin/shasum -a 256 "$build" | /usr/bin/awk '{print $1}')
+    previous=$(/bin/cat "$state/icon-cache-build" 2>/dev/null || :)
+    if [ "$identity" != "$previous" ] || [ -s /private/var/ngpu/test/share/icon-probe-path ]; then
+        cache=$(/usr/bin/sudo -u unixnu /usr/bin/getconf DARWIN_USER_CACHE_DIR)
+        case "$cache" in
+            /var/folders/*/C/|/private/var/folders/*/C/)
+                /bin/rm -rf "$cache/com.apple.iconservices" "$cache/com.apple.iconservices.store" ;;
+        esac
+        /bin/rm -rf /Library/Caches/com.apple.iconservices.store
+        /usr/bin/pkill -TERM -x iconservicesagent 2>/dev/null || :
+        /usr/bin/pkill -TERM -x iconservicesd 2>/dev/null || :
+        /bin/echo "$identity" > "$state/icon-cache-build"
+        /bin/echo "Icon cache generation=$identity"
+    fi
+fi
+keyboard=/Library/Preferences/com.apple.keyboardtype.plist
+/usr/libexec/PlistBuddy -c 'Add :keyboardtype dict' "$keyboard" 2>/dev/null || :
+/usr/libexec/PlistBuddy -c 'Set :keyboardtype:163-5593-0 40' "$keyboard" 2>/dev/null ||
+    /usr/libexec/PlistBuddy -c 'Add :keyboardtype:163-5593-0 integer 40' "$keyboard"
+boot=$(/usr/sbin/sysctl -n kern.bootsessionuuid)
+/bin/echo "graphics capture boot=$boot" > "$session/graphics-events.log"
+/bin/rm -f "$session/graphics-events-previous.log"
+/bin/echo "graphics state boot=$boot" > "$session/graphics-state.log"
+/bin/echo "video probe boot=$boot" > "$session/video-probe.log"
+predicate='process == "WindowServer" OR process == "System Settings" OR process == "loginwindow" OR process BEGINSWITH "Wallpaper" OR process CONTAINS[c] "iconservices" OR process == "icon-probe" OR process == "VTDecoderXPCService" OR process == "video-probe" OR subsystem CONTAINS[c] "VideoToolbox" OR subsystem CONTAINS[c] "CoreImage"'
+/usr/bin/log stream --style compact --level info --timeout 120m --predicate "$predicate" >> "$session/graphics-events.log" 2>&1 &
+graphics_log=$!
+trap '/bin/kill "$graphics_log" 2>/dev/null || :' EXIT
+video_probe() {
+    /bin/sleep 90
+    tool=/private/var/ngpu/test
+    [ -x "$tool/bin/video-probe" ] || return
+    for fixture in "$tool/share/video-probe.mp4" "$tool/share/video-probe-10bit.mp4"; do
+        [ -s "$fixture" ] || continue
+        /bin/date -u >> "$session/video-probe.log"
+        /bin/echo "video fixture=$fixture" >> "$session/video-probe.log"
+        "$tool/bin/video-probe" "$fixture" --require-hardware >> "$session/video-probe.log" 2>&1 &
+        probe=$!
+        ( /bin/sleep 30; /bin/kill -KILL "$probe" 2>/dev/null ) &
+        alarm=$!
+        wait "$probe"
+        result=$?
+        /bin/kill "$alarm" 2>/dev/null || :
+        /bin/echo "video probe exit=$result" >> "$session/video-probe.log"
+    done
+}
+if [ ! -s /private/var/ngpu/test/share/icon-probe-path ]; then
+    video_probe &
+fi
+if [ -s /private/var/ngpu/test/share/graphics-comparison ]; then
+    (
+        delays='120 90'
+        if [ "$(/bin/cat /private/var/ngpu/test/share/graphics-comparison)" = view ]; then
+            delays='90 120 120 120'
+        fi
+        for delay in $delays; do
+            /bin/sleep "$delay"
+            pid=$(/usr/bin/pgrep -x WindowServer | /usr/bin/head -1)
+            [ -n "$pid" ] || continue
+            /bin/echo "comparison sample boot=$boot pid=$pid time=$(/bin/date -u '+%Y-%m-%dT%H:%M:%SZ')" >> "$session/graphics-state.log"
+            /usr/bin/sample "$pid" 2 10 -file "$session/windowserver-sample.tmp" >/dev/null 2>&1
+            /bin/cat "$session/windowserver-sample.tmp" >> "$session/graphics-state.log"
+            /bin/rm -f "$session/windowserver-sample.tmp"
+        done
+    ) &
+fi
+graphics_state() {
+    {
+        /bin/date -u
+        /bin/echo "boot=$boot"
+        runtime_stderr=/private/var/tmp/NativeAdrenoMetal.cache/runtime-stderr.log
+        if [ -s "$runtime_stderr" ]; then
+            /usr/bin/awk -v boot="$boot" '
+                /^native-metal runtime stderr boot=/ { current = index($0, "boot=" boot " ") != 0 }
+                current { print }
+            ' "$runtime_stderr" | /usr/bin/tail -c 65536
+        fi
+        if [ -s /private/var/ngpu/test/share/icon-probe-path ] && [ -s "${icon_command_log%/*}/runtime-stderr.log" ]; then
+            /usr/bin/grep -Ev '^native-metal dump (function|cb|pipeline|image) ' "${icon_command_log%/*}/runtime-stderr.log" | /usr/bin/tail -c 131072
+        fi
+        /bin/ps -axo pid,ppid,etime,pcpu,rss,comm | /usr/bin/awk 'NR == 1 || /WindowServer|loginwindow|Wallpaper|iconservices|icon-probe|video-probe|VTDecoder|KeyboardSetupAssistant|ShaderCache/'
+        if [ -x "$bundle_dir/Shader Cache.app/Contents/MacOS/ShaderCache" ]; then
+            "$bundle_dir/Shader Cache.app/Contents/MacOS/ShaderCache" --status
+        fi
+        /usr/sbin/ioreg -r -c AppleVideoToolboxParavirtualizationDriver -l
+        /usr/sbin/ioreg -r -c NativeUfsBlock -l -d 1
+        /usr/sbin/ioreg -r -c ShengKeyboardCover -l -d 1 | /usr/bin/awk '/<class ShengKeyboardCover|"ShengTouchpadTiming"|"Product"|"VendorID"|"ProductID"/'
+        /bin/launchctl print-disabled system | /usr/bin/grep -F com.openssh.sshd
+        /sbin/mount | /usr/bin/awk '/Cryptexes\/App|AppCryptex/'
+        /bin/ls -ld /Applications/Safari.app /System/Applications/Safari.app /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app
+        /bin/launchctl print gui/501/org.unixnu.test.agent
+        /bin/launchctl print gui/501/com.apple.iconservices.iconservicesagent
+        /bin/ls -lt /Library/Logs/DiagnosticReports /Library/Logs/DiagnosticReports/Retired
+    } >> "$session/graphics-state.log" 2>&1
+    if [ "$(/usr/bin/stat -f %z "$session/graphics-state.log")" -gt 524288 ]; then
+        /usr/bin/tail -c 262144 "$session/graphics-state.log" > "$session/graphics-state.tmp"
+        /bin/mv "$session/graphics-state.tmp" "$session/graphics-state.log"
+    fi
+    if [ "$(/usr/bin/stat -f %z "$session/graphics-events.log")" -gt 2097152 ]; then
+        /usr/bin/tail -c 2097152 "$session/graphics-events.log" > "$session/graphics-events-previous.log"
+        : > "$session/graphics-events.log"
+    fi
+    if [ -s "$icon_command_log" ]; then
+        /bin/cp "$icon_command_log" "$session/graphics-events-previous.log"
+    fi
+}
+snapshot() {
+    /bin/date -u
+    /bin/echo "snapshot boot=$boot"
+    /usr/bin/sw_vers
+    /usr/bin/id unixnu
+    /usr/sbin/sysctl hw.memsize hw.ncpu vm.swapusage kern.boot_payload_memory
+    /usr/sbin/sysctl machdep.timebase_traps
+    /private/var/ngpu/test/bin/clock-probe
+    /usr/bin/vm_stat
+    /sbin/mount
+    /bin/ls -ld /private/var/vm
+    /bin/ls -lh /private/var/vm
+    /usr/sbin/ioreg -r -c IOPMPowerSource -l
+    /bin/ps -axo pid,pcpu,rss,comm
+}
+snapshot
+capture_and_reboot() {
+    graphics_state
+    snapshot
+    /usr/sbin/sysctl -w kern.unixnu_diag_request=1 || return 1
+    for wait in $(/usr/bin/seq 1 60); do
+        status=$(/usr/sbin/sysctl -n kern.unixnu_diag_status)
+        /bin/echo "diagnostic export status=$status"
+        if [ "$status" = 2 ]; then
+            /bin/sleep 10
+            /bin/sync
+            /sbin/reboot
+            return 0
+        fi
+        case "$status" in -*) return 1 ;; esac
+        /bin/sleep 2
+    done
+    return 1
+}
+for attempt in $(/usr/bin/seq 1 230); do
+    graphics_state
+    if [ -f /Users/Shared/unixnu-test/benchmark.done ] || [ -f /Users/Shared/unixnu-test/reboot-requested ]; then
+        capture_and_reboot
+        exit $?
+    fi
+    if [ "$attempt" -gt 4 ]; then
+        values=$(/usr/sbin/ioreg -r -c IOPMPowerSource -l)
+        capacity=$(/bin/echo "$values" | /usr/bin/awk '/"CurrentCapacity" = [0-9]/ {print $NF; exit}')
+        maximum=$(/bin/echo "$values" | /usr/bin/awk '/"MaxCapacity" = [0-9]/ {print $NF; exit}')
+        if [ -n "$capacity" ] && [ -n "$maximum" ] && [ "$maximum" -gt 0 ]; then
+            percent=$((capacity * 100 / maximum))
+            /bin/echo "battery=$percent%"
+            if [ "$percent" -lt 15 ]; then
+                /bin/echo 'Returning to fastboot at low battery.'
+                capture_and_reboot
+                exit $?
+            fi
+        fi
+    fi
+    /bin/sleep 30
+done
+capture_and_reboot

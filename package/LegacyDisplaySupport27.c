@@ -1,1 +1,66 @@
-LyogTm9uLW1hY09TIGtlcm5lbC1saW5rIHN0dWJzIGZvciBvcHRpb25hbCBtYWNPUy1vbmx5IGhvb2tzIG9uIGFybTY0ZSBzdGF0aWMgbGlua3MuICovCiNpbmNsdWRlIDxzdGRib29sLmg+CiNpbmNsdWRlIDxzdGRkZWYuaD4KI2luY2x1ZGUgPHN0ZGludC5oPgoKI2lmbmRlZiBYTlVfVEFSR0VUX09TX09TWAojZGVmaW5lIFhOVV9UQVJHRVRfT1NfT1NYIDAKI2VuZGlmCgojaWYgIVhOVV9UQVJHRVRfT1NfT1NYCgppbnQgaW9raXRfcGh5c2ljYWxfZGVzY3JpcHRvcl9jbG9zZV9ub3RpZnkodm9pZCAqbWQsIHZvaWQgKCpoYW5kbGVyKSh2b2lkICopLCB2b2lkICpjdHgpOwpib29sIG1sX3N0YXRpY19tZnJlZV9wcmVwYXJlKHVpbnRwdHJfdCB2YWRkciwgc2l6ZV90IHNpemUpOwpib29sIHNoZW5nX2RldmF1dGhfcmVhZHkodm9pZCk7CmJvb2wgc2hlbmdfZGV2YXV0aF9zdWJtaXQodWludDMyX3QgZ2VuLCBjb25zdCB1aW50OF90IHVpZFsxNl0sIGNvbnN0IHVpbnQ4X3QgY2hhbGxlbmdlWzE2XSwKICAgICAgICAgICAgICAgICAgICAgICAgICB2b2lkICgqZG9uZSkodm9pZCAqY3R4LCB1aW50MzJfdCBnZW4sIGludCBzdGF0dXMsIGNvbnN0IHVpbnQ4X3QgdG9rZW5bMTZdKSwKICAgICAgICAgICAgICAgICAgICAgICAgICB2b2lkICpjdHgpOwppbnQgc2hlbmdfZGV2YXV0aF9ycG1iX3JlZ2lzdGVyZWQodm9pZCk7CmludCBzaGVuZ19kZXZhdXRoX2hhbmRsZV9ycG1iX3JlcXVlc3Qodm9pZCk7CmludCBzaGVuZ19kZXZhdXRoX21hcF9ycG1iX3JlZ2lvbih1aW50MzJfdCBtZW1PYmosIHVpbnQ2NF90ICpwYU91dCwgdWludDY0X3QgKmxlbk91dCwgdWludDMyX3QgKm1hcE9iak91dCk7CgppbnQgaW9raXRfcGh5c2ljYWxfZGVzY3JpcHRvcl9jbG9zZV9ub3RpZnkodm9pZCAqbWQsIHZvaWQgKCpoYW5kbGVyKSh2b2lkICopLCB2b2lkICpjdHgpIHsKICAgICh2b2lkKW1kOwogICAgKHZvaWQpaGFuZGxlcjsKICAgICh2b2lkKWN0eDsKICAgIHJldHVybiA0NjsgLyogS0VSTl9OT1RfU1VQUE9SVEVEICovCn0KCmJvb2wgbWxfc3RhdGljX21mcmVlX3ByZXBhcmUodWludHB0cl90IHZhZGRyLCBzaXplX3Qgc2l6ZSkgewogICAgKHZvaWQpdmFkZHI7CiAgICAodm9pZClzaXplOwogICAgcmV0dXJuIGZhbHNlOwp9Cgpib29sIHNoZW5nX2RldmF1dGhfcmVhZHkodm9pZCkgewogICAgcmV0dXJuIGZhbHNlOwp9Cgpib29sIHNoZW5nX2RldmF1dGhfc3VibWl0KHVpbnQzMl90IGdlbiwgY29uc3QgdWludDhfdCB1aWRbMTZdLCBjb25zdCB1aW50OF90IGNoYWxsZW5nZVsxNl0sCiAgICAgICAgICAgICAgICAgICAgICAgICAgdm9pZCAoKmRvbmUpKHZvaWQgKmN0eCwgdWludDMyX3QgZ2VuLCBpbnQgc3RhdHVzLCBjb25zdCB1aW50OF90IHRva2VuWzE2XSksCiAgICAgICAgICAgICAgICAgICAgICAgICAgdm9pZCAqY3R4KSB7CiAgICAodm9pZClnZW47CiAgICAodm9pZCl1aWQ7CiAgICAodm9pZCljaGFsbGVuZ2U7CiAgICAodm9pZClkb25lOwogICAgKHZvaWQpY3R4OwogICAgcmV0dXJuIGZhbHNlOwp9CgppbnQgc2hlbmdfZGV2YXV0aF9ycG1iX3JlZ2lzdGVyZWQodm9pZCkgewogICAgcmV0dXJuIDA7Cn0KCmludCBzaGVuZ19kZXZhdXRoX2hhbmRsZV9ycG1iX3JlcXVlc3Qodm9pZCkgewogICAgcmV0dXJuIC0xOwp9CgppbnQgc2hlbmdfZGV2YXV0aF9tYXBfcnBtYl9yZWdpb24odWludDMyX3QgbWVtT2JqLCB1aW50NjRfdCAqcGFPdXQsIHVpbnQ2NF90ICpsZW5PdXQsIHVpbnQzMl90ICptYXBPYmpPdXQpIHsKICAgICh2b2lkKW1lbU9iajsKICAgICh2b2lkKXBhT3V0OwogICAgKHZvaWQpbGVuT3V0OwogICAgKHZvaWQpbWFwT2JqT3V0OwogICAgcmV0dXJuIC0xOwp9CgojZW5kaWYK
+/* Non-macOS kernel-link stubs for optional macOS-only hooks on arm64e static links. */
+#include <stdbool.h>
+#include <stddef.h>
+#include <stdint.h>
+
+#ifndef XNU_TARGET_OS_OSX
+#define XNU_TARGET_OS_OSX 0
+#endif
+
+#if !XNU_TARGET_OS_OSX
+
+int iokit_physical_descriptor_close_notify(void *md, void (*handler)(void *), void *ctx);
+bool ml_static_mfree_prepare(uintptr_t vaddr, size_t size);
+bool sheng_devauth_ready(void);
+bool sheng_devauth_submit(uint32_t gen, const uint8_t uid[16], const uint8_t challenge[16],
+                          void (*done)(void *ctx, uint32_t gen, int status, const uint8_t token[16]),
+                          void *ctx);
+int sheng_devauth_rpmb_registered(void);
+int sheng_devauth_handle_rpmb_request(void);
+int sheng_devauth_map_rpmb_region(uint32_t memObj, uint64_t *paOut, uint64_t *lenOut, uint32_t *mapObjOut);
+
+int iokit_physical_descriptor_close_notify(void *md, void (*handler)(void *), void *ctx) {
+    (void)md;
+    (void)handler;
+    (void)ctx;
+    return 46; /* KERN_NOT_SUPPORTED */
+}
+
+bool ml_static_mfree_prepare(uintptr_t vaddr, size_t size) {
+    (void)vaddr;
+    (void)size;
+    return false;
+}
+
+bool sheng_devauth_ready(void) {
+    return false;
+}
+
+bool sheng_devauth_submit(uint32_t gen, const uint8_t uid[16], const uint8_t challenge[16],
+                          void (*done)(void *ctx, uint32_t gen, int status, const uint8_t token[16]),
+                          void *ctx) {
+    (void)gen;
+    (void)uid;
+    (void)challenge;
+    (void)done;
+    (void)ctx;
+    return false;
+}
+
+int sheng_devauth_rpmb_registered(void) {
+    return 0;
+}
+
+int sheng_devauth_handle_rpmb_request(void) {
+    return -1;
+}
+
+int sheng_devauth_map_rpmb_region(uint32_t memObj, uint64_t *paOut, uint64_t *lenOut, uint32_t *mapObjOut) {
+    (void)memObj;
+    (void)paOut;
+    (void)lenOut;
+    (void)mapObjOut;
+    return -1;
+}
+
+#endif

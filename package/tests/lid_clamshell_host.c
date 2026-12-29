@@ -1,1 +1,214 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gSG9zdCB0ZXN0cyBvZiB3aGF0IG1hY09TJ3MgcG93ZXIgbWFuYWdlciBpcyB0b2xkIGFib3V0IHRoZSBrZXlib2FyZCBjb3ZlcidzIGxpZCAocGFja2FnZS9MaWRDbGFtc2hlbGwuaCkuCiNpbmNsdWRlIDxzdGRpby5oPgojaW5jbHVkZSA8c3RkbGliLmg+CiNpbmNsdWRlICIuLi9MaWRDbGFtc2hlbGwuaCIKCnN0YXRpYyB1bnNpZ25lZCBjaGVja3M7CiNkZWZpbmUgQ0hFQ0soeCkgZG8ge2lmICghKHgpKSB7ZnByaW50ZihzdGRlcnIsICIlczolZDogJXNcbiIsIF9fRklMRV9fLCBfX0xJTkVfXywgI3gpOyBleGl0KDEpO30gKytjaGVja3M7fSB3aGlsZSAoMCkKCnN0YXRpYyB2b2lkIG9wZW5fYXRfc3RhcnRfaXNfbm90X3RvbGQodm9pZCkKewogICAgc3RydWN0IGxpZF9jbGFtc2hlbGwgcyA9IExJRF9DTEFNU0hFTExfSU5JVDsKICAgIENIRUNLKGxpZF9jbGFtc2hlbGxfc3RlcCgmcywgZmFsc2UpID09IExpZENsYW1zaGVsbE5vbmUpOwogICAgQ0hFQ0sobGlkX2NsYW1zaGVsbF9zdGVwKCZzLCBmYWxzZSkgPT0gTGlkQ2xhbXNoZWxsTm9uZSk7Cn0KCnN0YXRpYyB2b2lkIGVhY2hfY2hhbmdlX2lzX3RvbGRfb25jZSh2b2lkKQp7CiAgICBzdHJ1Y3QgbGlkX2NsYW1zaGVsbCBzID0gTElEX0NMQU1TSEVMTF9JTklUOwogICAgQ0hFQ0sobGlkX2NsYW1zaGVsbF9zdGVwKCZzLCBmYWxzZSkgPT0gTGlkQ2xhbXNoZWxsTm9uZSk7CiAgICBDSEVDSyhsaWRfY2xhbXNoZWxsX3N0ZXAoJnMsIHRydWUpID09IExpZENsYW1zaGVsbENsb3NlZCk7CiAgICBDSEVDSyhsaWRfY2xhbXNoZWxsX3N0ZXAoJnMsIHRydWUpID09IExpZENsYW1zaGVsbE5vbmUpOyAgICAgIC8vIHRoZSBvbmNlLWEtc2Vjb25kIHBvbGwgcmVhZHMgdGhlIHNhbWUgc3RhdGUKICAgIENIRUNLKGxpZF9jbGFtc2hlbGxfc3RlcCgmcywgZmFsc2UpID09IExpZENsYW1zaGVsbE9wZW5lZCk7CiAgICBDSEVDSyhsaWRfY2xhbXNoZWxsX3N0ZXAoJnMsIGZhbHNlKSA9PSBMaWRDbGFtc2hlbGxOb25lKTsKICAgIENIRUNLKGxpZF9jbGFtc2hlbGxfc3RlcCgmcywgdHJ1ZSkgPT0gTGlkQ2xhbXNoZWxsQ2xvc2VkKTsgICAgLy8gY2xvc2VkIGFnYWluCn0KCnN0YXRpYyB2b2lkIGNsb3NlZF9hdF9zdGFydF9pc190b2xkKHZvaWQpCnsKICAgIHN0cnVjdCBsaWRfY2xhbXNoZWxsIHMgPSBMSURfQ0xBTVNIRUxMX0lOSVQ7CiAgICBDSEVDSyhsaWRfY2xhbXNoZWxsX3N0ZXAoJnMsIHRydWUpID09IExpZENsYW1zaGVsbENsb3NlZCk7CiAgICBDSEVDSyhsaWRfY2xhbXNoZWxsX3N0ZXAoJnMsIGZhbHNlKSA9PSBMaWRDbGFtc2hlbGxPcGVuZWQpOwp9CgpzdGF0aWMgdm9pZCBxdWlja19ib3VuY2VzX2FsdGVybmF0ZSh2b2lkKQp7CiAgICBzdHJ1Y3QgbGlkX2NsYW1zaGVsbCBzID0gTElEX0NMQU1TSEVMTF9JTklUOwogICAgZm9yIChpbnQgaSA9IDA7IGkgPCAxMDsgKytpKSB7CiAgICAgICAgQ0hFQ0sobGlkX2NsYW1zaGVsbF9zdGVwKCZzLCB0cnVlKSA9PSBMaWRDbGFtc2hlbGxDbG9zZWQpOwogICAgICAgIENIRUNLKGxpZF9jbGFtc2hlbGxfc3RlcCgmcywgZmFsc2UpID09IExpZENsYW1zaGVsbE9wZW5lZCk7CiAgICB9Cn0KCnN0YXRpYyB2b2lkIGNsb3NlZF9saWRfZGFya2Vuc190aGVfYmFja2xpZ2h0KHZvaWQpCnsKICAgIENIRUNLKGxpZF9iYWNrbGlnaHRfbGV2ZWwoMTUwMCwgZmFsc2UpID09IDE1MDApOwogICAgQ0hFQ0sobGlkX2JhY2tsaWdodF9sZXZlbCgxNTAwLCB0cnVlKSA9PSAwKTsKICAgIENIRUNLKGxpZF9iYWNrbGlnaHRfbGV2ZWwoMCwgZmFsc2UpID09IDApOwogICAgQ0hFQ0sobGlkX2JhY2tsaWdodF9sZXZlbCgyMDQ3LCB0cnVlKSA9PSAwKTsKfQoKc3RhdGljIHZvaWQgYmFja2xpZ2h0X2RhcmtfdGFibGUodm9pZCkKewogICAgQ0hFQ0soIWxpZF9iYWNrbGlnaHRfZGFyayhmYWxzZSwgZmFsc2UsIGZhbHNlKSk7CiAgICBDSEVDSyhsaWRfYmFja2xpZ2h0X2RhcmsodHJ1ZSwgZmFsc2UsIGZhbHNlKSk7CiAgICBDSEVDSyhsaWRfYmFja2xpZ2h0X2RhcmsoZmFsc2UsIHRydWUsIGZhbHNlKSk7CiAgICBDSEVDSyhsaWRfYmFja2xpZ2h0X2RhcmsodHJ1ZSwgdHJ1ZSwgZmFsc2UpKTsKICAgIENIRUNLKGxpZF9iYWNrbGlnaHRfZGFyayhmYWxzZSwgZmFsc2UsIHRydWUpKTsKICAgIENIRUNLKGxpZF9iYWNrbGlnaHRfZGFyayh0cnVlLCBmYWxzZSwgdHJ1ZSkpOwogICAgQ0hFQ0sobGlkX2JhY2tsaWdodF9kYXJrKGZhbHNlLCB0cnVlLCB0cnVlKSk7CiAgICBDSEVDSyhsaWRfYmFja2xpZ2h0X2RhcmsodHJ1ZSwgdHJ1ZSwgdHJ1ZSkpOwp9CgovLyBUaGUgc3lzdGVtIGdvaW5nIHRvIHNsZWVwIGRhcmtlbnMgdGhlIHBhbmVsIHdpdGggdGhlIGxpZCBvcGVuIHRvbyAodGhlIG1lbnUncyBTbGVlcCksIGFuZCB3YWtpbmcgYnJpbmdzIHRoZSBsZXZlbCBiYWNrLgpzdGF0aWMgdm9pZCBhc2xlZXBfZGFya2Vuc19ldmVuX3dpdGhfbGlkX29wZW4odm9pZCkKewogICAgQ0hFQ0sobGlkX2JhY2tsaWdodF9sZXZlbCgxNTAwLCBsaWRfYmFja2xpZ2h0X2RhcmsoZmFsc2UsIHRydWUsIGZhbHNlKSkgPT0gMCk7CiAgICBDSEVDSyhsaWRfYmFja2xpZ2h0X2xldmVsKDE1MDAsIGxpZF9iYWNrbGlnaHRfZGFyayhmYWxzZSwgZmFsc2UsIGZhbHNlKSkgPT0gMTUwMCk7Cn0KCi8vIFRoZSBkaXNwbGF5IHR1cm5lZCBvZmYgd2l0aCB0aGUgbGlkIG9wZW4gYW5kIHRoZSBzeXN0ZW0gYXdha2UgKGlkbGUgZGlzcGxheSBzbGVlcDogcG1zZXQgZGlzcGxheXNsZWVwIHdpdGhvdXQgc2xlZXApIGRhcmtlbnMgdGhlCi8vIHBhbmVsOiBhIGJsYWNrIHNjcmVlbiB3aXRoIHRoZSBiYWNrbGlnaHQgb24gc3RpbGwgZ2xvd3MsIGFuZCBzaG93ZWQgd2hhdGV2ZXIgdGhlIGtlcm5lbCBkcmV3IGludG8gdGhlIGJvb3QgZnJhbWVidWZmZXIuCnN0YXRpYyB2b2lkIGRpc3BsYXlfb2ZmX2RhcmtlbnNfd2l0aF9saWRfb3Blbl9hbmRfc3lzdGVtX2F3YWtlKHZvaWQpCnsKICAgIENIRUNLKGxpZF9iYWNrbGlnaHRfbGV2ZWwoMTM5MCwgbGlkX2JhY2tsaWdodF9kYXJrKGZhbHNlLCBmYWxzZSwgdHJ1ZSkpID09IDApOwogICAgQ0hFQ0sobGlkX2JhY2tsaWdodF9sZXZlbCgxMzkwLCBsaWRfYmFja2xpZ2h0X2RhcmsoZmFsc2UsIGZhbHNlLCBmYWxzZSkpID09IDEzOTApOwp9CgovLyBUaGUgZGlzcGxheSdzIHN3YXBzIHNheSB3aGV0aGVyIGl0IGlzIG9uIChHb3BGcmFtZWJ1ZmZlciBOYXRpdmVMZWdhY3lEaXNwbGF5Ojp2YWxpZGF0ZVN3YXApOiB0dXJuaW5nIHRoZSBkaXNwbGF5IG9mZiwgdGhlIGNvbXBvc2l0b3IKLy8gcHJlc2VudHMgYSBibGFuayBmcmFtZSAobm8gc3VyZmFjZSwgZXZlcnkgbGF5ZXIgb2ZmIG92ZXIgYmxhY2ssIGFjY2VwdGVkIHdpdGggcmVhc29uIDUpLCBhbmQgd2hpbGUgaXQgaXMgb24gaXQgcHJlc2VudHMgZnJhbWVzIHdpdGgKLy8gYSBzdXJmYWNlIChyZWFzb24gMCkuIEEgcmVmdXNlZCBzd2FwIG9yIGFueSBvdGhlciByZWFzb24gc2F5cyBub3RoaW5nLgpzdGF0aWMgdm9pZCBzd2Fwc190ZWxsX3RoZV9kaXNwbGF5X3N0YXRlKHZvaWQpCnsKICAgIENIRUNLKGxpZF9kaXNwbGF5X2Zyb21fc3dhcCh0cnVlLCBMSURfU1dBUF9CTEFOSykgPT0gTGlkRGlzcGxheU9mZik7CiAgICBDSEVDSyhsaWRfZGlzcGxheV9mcm9tX3N3YXAodHJ1ZSwgTElEX1NXQVBfU1VSRkFDRSkgPT0gTGlkRGlzcGxheU9uKTsKICAgIENIRUNLKExJRF9TV0FQX1NVUkZBQ0UgPT0gMHUgJiYgTElEX1NXQVBfQkxBTksgPT0gNXUpOwogICAgQ0hFQ0sobGlkX2Rpc3BsYXlfZnJvbV9zd2FwKGZhbHNlLCBMSURfU1dBUF9CTEFOSykgPT0gTGlkRGlzcGxheVNhbWUpOwogICAgQ0hFQ0sobGlkX2Rpc3BsYXlfZnJvbV9zd2FwKGZhbHNlLCBMSURfU1dBUF9TVVJGQUNFKSA9PSBMaWREaXNwbGF5U2FtZSk7CiAgICBmb3IgKHVuc2lnbmVkIHJlYXNvbiA9IDE7IHJlYXNvbiA8IDU7ICsrcmVhc29uKSB7CiAgICAgICAgQ0hFQ0sobGlkX2Rpc3BsYXlfZnJvbV9zd2FwKHRydWUsIHJlYXNvbikgPT0gTGlkRGlzcGxheVNhbWUpOwogICAgICAgIENIRUNLKGxpZF9kaXNwbGF5X2Zyb21fc3dhcChmYWxzZSwgcmVhc29uKSA9PSBMaWREaXNwbGF5U2FtZSk7CiAgICB9CiAgICBDSEVDSyhsaWRfZGlzcGxheV9mcm9tX3N3YXAodHJ1ZSwgNikgPT0gTGlkRGlzcGxheVNhbWUpOwp9CgovLyBXb2tlbiwgdGhlIHBhbmVsIHN0YXlzIGRhcmsgdW50aWwgdGhlIGNvbXBvc2l0b3IgaGFzIHByZXNlbnRlZCBmcmFtZXMgYWdhaW46IGxpdCBhdCB0aGUgd2FrZSBpdCBzaG93ZWQgdGhlIGZyYW1lYnVmZmVyIGFzIHRoZQovLyBkaXNwbGF5IHBpcGVsaW5lIGZvdW5kIGl0IChibGFjaywgdGhlbiBjb2xvdXIgYmFycyBmb3IgdW5kZXIgYSBzZWNvbmQpIGJlZm9yZSB0aGUgZGVza3RvcC4Kc3RhdGljIHZvaWQgd29rZW5fcGFuZWxfd2FpdHNfZm9yX2ZyYW1lcyh2b2lkKQp7CiAgICBDSEVDSyghbGlkX2JhY2tsaWdodF93YWtlX3JlYWR5KHRydWUsIDEwMCwgMTAwLCAwKSk7CiAgICBDSEVDSyghbGlkX2JhY2tsaWdodF93YWtlX3JlYWR5KHRydWUsIDEwMCwgMTAxLCA1MCkpOwogICAgQ0hFQ0sobGlkX2JhY2tsaWdodF93YWtlX3JlYWR5KHRydWUsIDEwMCwgMTAyLCA2MCkpOwogICAgQ0hFQ0sobGlkX2JhY2tsaWdodF93YWtlX3JlYWR5KHRydWUsIDEwMCwgMTQwLCAzMDApKTsKfQoKLy8gTm8gZnJhbWVzIGF0IGFsbCAobm90aGluZyBvbiB0aGUgc2NyZWVuIGNoYW5nZXMpOiBsaXQgYWZ0ZXIgdGhlIHRpbWVvdXQsIG5ldmVyIGxlZnQgZGFyay4Kc3RhdGljIHZvaWQgd29rZW5fcGFuZWxfdGltZXNfb3V0KHZvaWQpCnsKICAgIENIRUNLKCFsaWRfYmFja2xpZ2h0X3dha2VfcmVhZHkodHJ1ZSwgNywgNywgTElEX0JBQ0tMSUdIVF9XQUtFX1RJTUVPVVRfTVMgLSAxKSk7CiAgICBDSEVDSyhsaWRfYmFja2xpZ2h0X3dha2VfcmVhZHkodHJ1ZSwgNywgNywgTElEX0JBQ0tMSUdIVF9XQUtFX1RJTUVPVVRfTVMpKTsKICAgIENIRUNLKGxpZF9iYWNrbGlnaHRfd2FrZV9yZWFkeSh0cnVlLCA3LCA4LCA2MDAwMCkpOwp9CgovLyBUaGUgZGlzcGxheSdzIGNvdW50ZXJzIHdyYXAuCnN0YXRpYyB2b2lkIGZyYW1lX2NvdW50X3dyYXBzKHZvaWQpCnsKICAgIENIRUNLKGxpZF9iYWNrbGlnaHRfd2FrZV9yZWFkeSh0cnVlLCAweGZmZmZmZmZmdSwgMXUsIDEwKSk7CiAgICBDSEVDSyghbGlkX2JhY2tsaWdodF93YWtlX3JlYWR5KHRydWUsIDB4ZmZmZmZmZmZ1LCAwdSwgMTApKTsKfQoKLy8gV2l0aG91dCB0aGUgZGlzcGxheSdzIGZyYW1lIGNvdW50cyAoYW5vdGhlciBmcmFtZWJ1ZmZlcik6IGEgZml4ZWQgd2FpdC4Kc3RhdGljIHZvaWQgd2l0aG91dF9mcmFtZV9jb3VudHModm9pZCkKewogICAgQ0hFQ0soIWxpZF9iYWNrbGlnaHRfd2FrZV9yZWFkeShmYWxzZSwgMCwgNTAsIExJRF9CQUNLTElHSFRfV0FLRV9CTElORF9NUyAtIDEpKTsKICAgIENIRUNLKGxpZF9iYWNrbGlnaHRfd2FrZV9yZWFkeShmYWxzZSwgMCwgMCwgTElEX0JBQ0tMSUdIVF9XQUtFX0JMSU5EX01TKSk7Cn0KCnN0YXRpYyB2b2lkIGNsYW1zaGVsbF93YWtlX3BvbGljeV9nYXRpbmcodm9pZCkKewogICAgLy8gV2FrZU9uQ2xhbXNoZWxsPTAgZGVmZXJzIG9wZW4gcmVwb3J0cyB3aGlsZSBzeXN0ZW0gaXMgc2xlZXBpbmcgc28gSU9QTXJvb3REb21haW4ncwogICAgLy8gYmFyZS1vcGVuIHVzZXJBY3Rpdml0eUNvdW50IGluY3JlbWVudCBjYW5ub3QgcHJvbW90ZSBEYXJrV2FrZSBlbnRyeSB0byBmdWxsIHdha2UuCiAgICBDSEVDSyhsaWRfY2xhbXNoZWxsX3Nob3VsZF9kZWZlcl9vcGVuKGZhbHNlLCBmYWxzZSwgdHJ1ZSkpOwogICAgQ0hFQ0soIWxpZF9jbGFtc2hlbGxfc2hvdWxkX2RlZmVyX29wZW4oZmFsc2UsIHRydWUsIHRydWUpKTsKICAgIENIRUNLKCFsaWRfY2xhbXNoZWxsX3Nob3VsZF9kZWZlcl9vcGVuKGZhbHNlLCBmYWxzZSwgZmFsc2UpKTsKICAgIENIRUNLKCFsaWRfY2xhbXNoZWxsX3Nob3VsZF9kZWZlcl9vcGVuKHRydWUsIGZhbHNlLCB0cnVlKSk7CiAgICBDSEVDSyghbGlkX2NsYW1zaGVsbF9zaG91bGRfZGVmZXJfb3Blbih0cnVlLCB0cnVlLCB0cnVlKSk7CgogICAgLy8ga0lPUE1TZXRWYWx1ZSBiaXQgaXMgYXR0YWNoZWQgb25seSB3aGVuIFdha2VPbkNsYW1zaGVsbCBpcyBlbmFibGVkLgogICAgY29uc3QgdWludDMyX3Qgb3Blbk1zZyA9IDB4MTB1OwogICAgY29uc3QgdWludDMyX3Qgc2V0VmFsdWUgPSAxdSA8PCAxNjsKICAgIENIRUNLKGxpZF9jbGFtc2hlbGxfb3Blbl9ub3RpZmljYXRpb24ob3Blbk1zZywgc2V0VmFsdWUsIHRydWUpID09IChvcGVuTXNnIHwgc2V0VmFsdWUpKTsKICAgIENIRUNLKGxpZF9jbGFtc2hlbGxfb3Blbl9ub3RpZmljYXRpb24ob3Blbk1zZywgc2V0VmFsdWUsIGZhbHNlKSA9PSBvcGVuTXNnKTsKfQoKc3RhdGljIHZvaWQgYmFja2xpZ2h0X2dlbmVyYXRpb25fd2FrZV9wb2xpY3kodm9pZCkKewogICAgLy8gZGlzcGxheSh0cnVlKSBhcm1zIG9ubHkgd2hlbiBkYXJrL3dhaXRpbmcgd2l0aCBsaWQgb3BlbiBhbmQgbmVpdGhlciBQTS1hc2xlZXAgbm9yIHNsZWVwaW5nLgogICAgQ0hFQ0sobGlkX2JhY2tsaWdodF9zaG91bGRfYXJtX29uX2Rpc3BsYXkodHJ1ZSwgZmFsc2UsIGZhbHNlLCBmYWxzZSkpOwogICAgQ0hFQ0soIWxpZF9iYWNrbGlnaHRfc2hvdWxkX2FybV9vbl9kaXNwbGF5KGZhbHNlLCBmYWxzZSwgZmFsc2UsIGZhbHNlKSk7CiAgICBDSEVDSyghbGlkX2JhY2tsaWdodF9zaG91bGRfYXJtX29uX2Rpc3BsYXkodHJ1ZSwgdHJ1ZSwgZmFsc2UsIGZhbHNlKSk7CiAgICBDSEVDSyghbGlkX2JhY2tsaWdodF9zaG91bGRfYXJtX29uX2Rpc3BsYXkodHJ1ZSwgZmFsc2UsIHRydWUsIGZhbHNlKSk7CiAgICBDSEVDSyghbGlkX2JhY2tsaWdodF9zaG91bGRfYXJtX29uX2Rpc3BsYXkodHJ1ZSwgZmFsc2UsIGZhbHNlLCB0cnVlKSk7CiAgICBDSEVDSyghbGlkX2JhY2tsaWdodF9zaG91bGRfYXJtX29uX2Rpc3BsYXkodHJ1ZSwgdHJ1ZSwgdHJ1ZSwgdHJ1ZSkpOwoKICAgIC8vIFJldmFsaWRhdGlvbiByZWplY3RzIHN0YWxlIGFybVNlcSwgbWlzbWF0Y2hlZCB3YWtlR2VuLCBvciByYWNpbmcgc2xlZXAvZGlzcGxheS1vZmYvbGlkLWNsb3NlLyFtbWlvX3JlYWR5LgogICAgQ0hFQ0sobGlkX2JhY2tsaWdodF9jYW5fY29tbWl0X3dha2UoNXUsIDV1LCAydSwgMnUsIGZhbHNlLCB0cnVlLCBmYWxzZSwgZmFsc2UsIHRydWUpKTsKICAgIENIRUNLKCFsaWRfYmFja2xpZ2h0X2Nhbl9jb21taXRfd2FrZSg1dSwgNnUsIDJ1LCAydSwgZmFsc2UsIHRydWUsIGZhbHNlLCBmYWxzZSwgdHJ1ZSkpOwogICAgQ0hFQ0soIWxpZF9iYWNrbGlnaHRfY2FuX2NvbW1pdF93YWtlKDV1LCA1dSwgMnUsIDN1LCBmYWxzZSwgdHJ1ZSwgZmFsc2UsIGZhbHNlLCB0cnVlKSk7CiAgICBDSEVDSyghbGlkX2JhY2tsaWdodF9jYW5fY29tbWl0X3dha2UoNXUsIDV1LCAydSwgMnUsIHRydWUsIHRydWUsIGZhbHNlLCBmYWxzZSwgdHJ1ZSkpOwogICAgQ0hFQ0soIWxpZF9iYWNrbGlnaHRfY2FuX2NvbW1pdF93YWtlKDV1LCA1dSwgMnUsIDJ1LCBmYWxzZSwgZmFsc2UsIGZhbHNlLCBmYWxzZSwgdHJ1ZSkpOwogICAgQ0hFQ0soIWxpZF9iYWNrbGlnaHRfY2FuX2NvbW1pdF93YWtlKDV1LCA1dSwgMnUsIDJ1LCBmYWxzZSwgdHJ1ZSwgdHJ1ZSwgZmFsc2UsIHRydWUpKTsKICAgIENIRUNLKCFsaWRfYmFja2xpZ2h0X2Nhbl9jb21taXRfd2FrZSg1dSwgNXUsIDJ1LCAydSwgZmFsc2UsIHRydWUsIGZhbHNlLCB0cnVlLCB0cnVlKSk7CiAgICBDSEVDSyghbGlkX2JhY2tsaWdodF9jYW5fY29tbWl0X3dha2UoNXUsIDV1LCAydSwgMnUsIGZhbHNlLCB0cnVlLCBmYWxzZSwgZmFsc2UsIGZhbHNlKSk7CgogICAgLy8gU3RhbGUgdGltZXIgZ2VuZXJhdGlvbiBjYW5jZWxzIGltbWVkaWF0ZWx5LgogICAgQ0hFQ0sobGlkX2JhY2tsaWdodF93YWtlX3N0ZXAoZmFsc2UsIGZhbHNlLCB0cnVlLCBmYWxzZSwgdHJ1ZSwgdHJ1ZSwgdHJ1ZSwgMjAwMHUpID09IExpZEJhY2tsaWdodFdha2VDYW5jZWwpOwoKICAgIC8vIDE1MDAgbXMgdGltZW91dCBrZWVwcyB3YWl0aW5nIHdoaWxlIHNsZWVwaW5nLCAhbW1pb19yZWFkeSwgbGlkIGNsb3NlZCwgb3IgZGlzcGxheSBvZmYuCiAgICBDSEVDSyhsaWRfYmFja2xpZ2h0X3dha2Vfc3RlcCh0cnVlLCBmYWxzZSwgdHJ1ZSwgdHJ1ZSwgdHJ1ZSwgZmFsc2UsIHRydWUsIDE1MDB1KSA9PSBMaWRCYWNrbGlnaHRXYWtlV2FpdCk7CiAgICBDSEVDSyhsaWRfYmFja2xpZ2h0X3dha2Vfc3RlcCh0cnVlLCBmYWxzZSwgdHJ1ZSwgZmFsc2UsIGZhbHNlLCBmYWxzZSwgdHJ1ZSwgMTUwMHUpID09IExpZEJhY2tsaWdodFdha2VXYWl0KTsKICAgIENIRUNLKGxpZF9iYWNrbGlnaHRfd2FrZV9zdGVwKHRydWUsIHRydWUsIHRydWUsIGZhbHNlLCB0cnVlLCB0cnVlLCB0cnVlLCAxNTAwdSkgPT0gTGlkQmFja2xpZ2h0V2FrZVdhaXQpOwogICAgQ0hFQ0sobGlkX2JhY2tsaWdodF93YWtlX3N0ZXAodHJ1ZSwgZmFsc2UsIGZhbHNlLCBmYWxzZSwgdHJ1ZSwgdHJ1ZSwgdHJ1ZSwgMTUwMHUpID09IExpZEJhY2tsaWdodFdha2VXYWl0KTsKCiAgICAvLyBDeWNsZS1zY29wZWQgY29uZmlybWF0aW9uIEFQSSBhY3RpdmU6IHdhaXRzIGZvciBjb25maXJtZWQgcHJlc2VudGF0aW9uIG9yIDE1MDAgbXMgaWRsZSBmYWxsYmFjay4KICAgIENIRUNLKGxpZF9iYWNrbGlnaHRfd2FrZV9zdGVwKHRydWUsIGZhbHNlLCB0cnVlLCBmYWxzZSwgdHJ1ZSwgZmFsc2UsIHRydWUsIDIwdSkgPT0gTGlkQmFja2xpZ2h0V2FrZVdhaXQpOwogICAgQ0hFQ0sobGlkX2JhY2tsaWdodF93YWtlX3N0ZXAodHJ1ZSwgZmFsc2UsIHRydWUsIGZhbHNlLCB0cnVlLCBmYWxzZSwgdHJ1ZSwgTElEX0JBQ0tMSUdIVF9XQUtFX1RJTUVPVVRfTVMgLSAxdSkgPT0gTGlkQmFja2xpZ2h0V2FrZVdhaXQpOwogICAgQ0hFQ0sobGlkX2JhY2tsaWdodF93YWtlX3N0ZXAodHJ1ZSwgZmFsc2UsIHRydWUsIGZhbHNlLCB0cnVlLCB0cnVlLCB0cnVlLCAwdSkgPT0gTGlkQmFja2xpZ2h0V2FrZUxpZ2h0KTsKICAgIENIRUNLKGxpZF9iYWNrbGlnaHRfd2FrZV9zdGVwKHRydWUsIGZhbHNlLCB0cnVlLCBmYWxzZSwgdHJ1ZSwgZmFsc2UsIHRydWUsIExJRF9CQUNLTElHSFRfV0FLRV9USU1FT1VUX01TKSA9PSBMaWRCYWNrbGlnaHRXYWtlTGlnaHQpOwoKICAgIC8vIFdpdGhvdXQgY3ljbGUtc2NvcGVkIGNvbmZpcm1hdGlvbiBBUEk6IGV4cGxpY2l0IDYwMCBtcyBibGluZCBmYWxsYmFjayAobmV2ZXIgdHJ1c3RzIHJhdyBzd2Fwc3RhdFsxMF0sIG5ldmVyIHN0YWxscyAxNTAwIG1zKS4KICAgIENIRUNLKGxpZF9iYWNrbGlnaHRfd2FrZV9zdGVwKHRydWUsIGZhbHNlLCB0cnVlLCBmYWxzZSwgdHJ1ZSwgZmFsc2UsIGZhbHNlLCBMSURfQkFDS0xJR0hUX1dBS0VfQkxJTkRfTVMgLSAxdSkgPT0gTGlkQmFja2xpZ2h0V2FrZVdhaXQpOwogICAgQ0hFQ0sobGlkX2JhY2tsaWdodF93YWtlX3N0ZXAodHJ1ZSwgZmFsc2UsIHRydWUsIGZhbHNlLCB0cnVlLCBmYWxzZSwgZmFsc2UsIExJRF9CQUNLTElHSFRfV0FLRV9CTElORF9NUykgPT0gTGlkQmFja2xpZ2h0V2FrZUxpZ2h0KTsKICAgIENIRUNLKGxpZF9iYWNrbGlnaHRfd2FrZV9zdGVwKHRydWUsIGZhbHNlLCB0cnVlLCBmYWxzZSwgZmFsc2UsIGZhbHNlLCBmYWxzZSwgTElEX0JBQ0tMSUdIVF9XQUtFX0JMSU5EX01TKSA9PSBMaWRCYWNrbGlnaHRXYWtlV2FpdCk7CgogICAgLy8gQ3ljbGUtbW9kZSBzZWxlY3Rpb246IHByZS13YWtlIGN5Y2xlIEFQSSBhcHBsaWVzIGV2ZW4gYXQgbGl2ZUdlbiA9PSAwOyB3YWtlLW9ubHkgQVBJIHJlcXVpcmVzIGxpdmVHZW4gIT0gMC4KICAgIENIRUNLKGxpZF9iYWNrbGlnaHRfc2VsZWN0X2N5Y2xlX21vZGUodHJ1ZSwgdHJ1ZSwgMHUpKTsKICAgIENIRUNLKGxpZF9iYWNrbGlnaHRfc2VsZWN0X2N5Y2xlX21vZGUodHJ1ZSwgZmFsc2UsIDB1KSk7CiAgICBDSEVDSyhsaWRfYmFja2xpZ2h0X3NlbGVjdF9jeWNsZV9tb2RlKHRydWUsIHRydWUsIDN1KSk7CiAgICBDSEVDSyghbGlkX2JhY2tsaWdodF9zZWxlY3RfY3ljbGVfbW9kZShmYWxzZSwgdHJ1ZSwgMHUpKTsKICAgIENIRUNLKGxpZF9iYWNrbGlnaHRfc2VsZWN0X2N5Y2xlX21vZGUoZmFsc2UsIHRydWUsIDN1KSk7CiAgICBDSEVDSyghbGlkX2JhY2tsaWdodF9zZWxlY3RfY3ljbGVfbW9kZShmYWxzZSwgZmFsc2UsIDB1KSk7CiAgICBDSEVDSyghbGlkX2JhY2tsaWdodF9zZWxlY3RfY3ljbGVfbW9kZShmYWxzZSwgZmFsc2UsIDN1KSk7Cn0KCmludCBtYWluKHZvaWQpCnsKICAgIG9wZW5fYXRfc3RhcnRfaXNfbm90X3RvbGQoKTsKICAgIGVhY2hfY2hhbmdlX2lzX3RvbGRfb25jZSgpOwogICAgY2xvc2VkX2F0X3N0YXJ0X2lzX3RvbGQoKTsKICAgIHF1aWNrX2JvdW5jZXNfYWx0ZXJuYXRlKCk7CiAgICBjbG9zZWRfbGlkX2RhcmtlbnNfdGhlX2JhY2tsaWdodCgpOwogICAgYmFja2xpZ2h0X2RhcmtfdGFibGUoKTsKICAgIGFzbGVlcF9kYXJrZW5zX2V2ZW5fd2l0aF9saWRfb3BlbigpOwogICAgZGlzcGxheV9vZmZfZGFya2Vuc193aXRoX2xpZF9vcGVuX2FuZF9zeXN0ZW1fYXdha2UoKTsKICAgIHN3YXBzX3RlbGxfdGhlX2Rpc3BsYXlfc3RhdGUoKTsKICAgIHdva2VuX3BhbmVsX3dhaXRzX2Zvcl9mcmFtZXMoKTsKICAgIHdva2VuX3BhbmVsX3RpbWVzX291dCgpOwogICAgZnJhbWVfY291bnRfd3JhcHMoKTsKICAgIHdpdGhvdXRfZnJhbWVfY291bnRzKCk7CiAgICBjbGFtc2hlbGxfd2FrZV9wb2xpY3lfZ2F0aW5nKCk7CiAgICBiYWNrbGlnaHRfZ2VuZXJhdGlvbl93YWtlX3BvbGljeSgpOwogICAgcHJpbnRmKCJjaGVja3MgJXVcbiIsIGNoZWNrcyk7CiAgICByZXR1cm4gMDsKfQo=
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Host tests of what macOS's power manager is told about the keyboard cover's lid (package/LidClamshell.h).
+#include <stdio.h>
+#include <stdlib.h>
+#include "../LidClamshell.h"
+
+static unsigned checks;
+#define CHECK(x) do {if (!(x)) {fprintf(stderr, "%s:%d: %s\n", __FILE__, __LINE__, #x); exit(1);} ++checks;} while (0)
+
+static void open_at_start_is_not_told(void)
+{
+    struct lid_clamshell s = LID_CLAMSHELL_INIT;
+    CHECK(lid_clamshell_step(&s, false) == LidClamshellNone);
+    CHECK(lid_clamshell_step(&s, false) == LidClamshellNone);
+}
+
+static void each_change_is_told_once(void)
+{
+    struct lid_clamshell s = LID_CLAMSHELL_INIT;
+    CHECK(lid_clamshell_step(&s, false) == LidClamshellNone);
+    CHECK(lid_clamshell_step(&s, true) == LidClamshellClosed);
+    CHECK(lid_clamshell_step(&s, true) == LidClamshellNone);      // the once-a-second poll reads the same state
+    CHECK(lid_clamshell_step(&s, false) == LidClamshellOpened);
+    CHECK(lid_clamshell_step(&s, false) == LidClamshellNone);
+    CHECK(lid_clamshell_step(&s, true) == LidClamshellClosed);    // closed again
+}
+
+static void closed_at_start_is_told(void)
+{
+    struct lid_clamshell s = LID_CLAMSHELL_INIT;
+    CHECK(lid_clamshell_step(&s, true) == LidClamshellClosed);
+    CHECK(lid_clamshell_step(&s, false) == LidClamshellOpened);
+}
+
+static void quick_bounces_alternate(void)
+{
+    struct lid_clamshell s = LID_CLAMSHELL_INIT;
+    for (int i = 0; i < 10; ++i) {
+        CHECK(lid_clamshell_step(&s, true) == LidClamshellClosed);
+        CHECK(lid_clamshell_step(&s, false) == LidClamshellOpened);
+    }
+}
+
+static void closed_lid_darkens_the_backlight(void)
+{
+    CHECK(lid_backlight_level(1500, false) == 1500);
+    CHECK(lid_backlight_level(1500, true) == 0);
+    CHECK(lid_backlight_level(0, false) == 0);
+    CHECK(lid_backlight_level(2047, true) == 0);
+}
+
+static void backlight_dark_table(void)
+{
+    CHECK(!lid_backlight_dark(false, false, false));
+    CHECK(lid_backlight_dark(true, false, false));
+    CHECK(lid_backlight_dark(false, true, false));
+    CHECK(lid_backlight_dark(true, true, false));
+    CHECK(lid_backlight_dark(false, false, true));
+    CHECK(lid_backlight_dark(true, false, true));
+    CHECK(lid_backlight_dark(false, true, true));
+    CHECK(lid_backlight_dark(true, true, true));
+}
+
+// The system going to sleep darkens the panel with the lid open too (the menu's Sleep), and waking brings the level back.
+static void asleep_darkens_even_with_lid_open(void)
+{
+    CHECK(lid_backlight_level(1500, lid_backlight_dark(false, true, false)) == 0);
+    CHECK(lid_backlight_level(1500, lid_backlight_dark(false, false, false)) == 1500);
+}
+
+// The display turned off with the lid open and the system awake (idle display sleep: pmset displaysleep without sleep) darkens the
+// panel: a black screen with the backlight on still glows, and showed whatever the kernel drew into the boot framebuffer.
+static void display_off_darkens_with_lid_open_and_system_awake(void)
+{
+    CHECK(lid_backlight_level(1390, lid_backlight_dark(false, false, true)) == 0);
+    CHECK(lid_backlight_level(1390, lid_backlight_dark(false, false, false)) == 1390);
+}
+
+// The display's swaps say whether it is on (GopFramebuffer NativeLegacyDisplay::validateSwap): turning the display off, the compositor
+// presents a blank frame (no surface, every layer off over black, accepted with reason 5), and while it is on it presents frames with
+// a surface (reason 0). A refused swap or any other reason says nothing.
+static void swaps_tell_the_display_state(void)
+{
+    CHECK(lid_display_from_swap(true, LID_SWAP_BLANK) == LidDisplayOff);
+    CHECK(lid_display_from_swap(true, LID_SWAP_SURFACE) == LidDisplayOn);
+    CHECK(LID_SWAP_SURFACE == 0u && LID_SWAP_BLANK == 5u);
+    CHECK(lid_display_from_swap(false, LID_SWAP_BLANK) == LidDisplaySame);
+    CHECK(lid_display_from_swap(false, LID_SWAP_SURFACE) == LidDisplaySame);
+    for (unsigned reason = 1; reason < 5; ++reason) {
+        CHECK(lid_display_from_swap(true, reason) == LidDisplaySame);
+        CHECK(lid_display_from_swap(false, reason) == LidDisplaySame);
+    }
+    CHECK(lid_display_from_swap(true, 6) == LidDisplaySame);
+}
+
+// Woken, the panel stays dark until the compositor has presented frames again: lit at the wake it showed the framebuffer as the
+// display pipeline found it (black, then colour bars for under a second) before the desktop.
+static void woken_panel_waits_for_frames(void)
+{
+    CHECK(!lid_backlight_wake_ready(true, 100, 100, 0));
+    CHECK(!lid_backlight_wake_ready(true, 100, 101, 50));
+    CHECK(lid_backlight_wake_ready(true, 100, 102, 60));
+    CHECK(lid_backlight_wake_ready(true, 100, 140, 300));
+}
+
+// No frames at all (nothing on the screen changes): lit after the timeout, never left dark.
+static void woken_panel_times_out(void)
+{
+    CHECK(!lid_backlight_wake_ready(true, 7, 7, LID_BACKLIGHT_WAKE_TIMEOUT_MS - 1));
+    CHECK(lid_backlight_wake_ready(true, 7, 7, LID_BACKLIGHT_WAKE_TIMEOUT_MS));
+    CHECK(lid_backlight_wake_ready(true, 7, 8, 60000));
+}
+
+// The display's counters wrap.
+static void frame_count_wraps(void)
+{
+    CHECK(lid_backlight_wake_ready(true, 0xffffffffu, 1u, 10));
+    CHECK(!lid_backlight_wake_ready(true, 0xffffffffu, 0u, 10));
+}
+
+// Without the display's frame counts (another framebuffer): a fixed wait.
+static void without_frame_counts(void)
+{
+    CHECK(!lid_backlight_wake_ready(false, 0, 50, LID_BACKLIGHT_WAKE_BLIND_MS - 1));
+    CHECK(lid_backlight_wake_ready(false, 0, 0, LID_BACKLIGHT_WAKE_BLIND_MS));
+}
+
+static void clamshell_wake_policy_gating(void)
+{
+    // WakeOnClamshell=0 defers open reports while system is sleeping so IOPMrootDomain's
+    // bare-open userActivityCount increment cannot promote DarkWake entry to full wake.
+    CHECK(lid_clamshell_should_defer_open(false, false, true));
+    CHECK(!lid_clamshell_should_defer_open(false, true, true));
+    CHECK(!lid_clamshell_should_defer_open(false, false, false));
+    CHECK(!lid_clamshell_should_defer_open(true, false, true));
+    CHECK(!lid_clamshell_should_defer_open(true, true, true));
+
+    // kIOPMSetValue bit is attached only when WakeOnClamshell is enabled.
+    const uint32_t openMsg = 0x10u;
+    const uint32_t setValue = 1u << 16;
+    CHECK(lid_clamshell_open_notification(openMsg, setValue, true) == (openMsg | setValue));
+    CHECK(lid_clamshell_open_notification(openMsg, setValue, false) == openMsg);
+}
+
+static void backlight_generation_wake_policy(void)
+{
+    // display(true) arms only when dark/waiting with lid open and neither PM-asleep nor sleeping.
+    CHECK(lid_backlight_should_arm_on_display(true, false, false, false));
+    CHECK(!lid_backlight_should_arm_on_display(false, false, false, false));
+    CHECK(!lid_backlight_should_arm_on_display(true, true, false, false));
+    CHECK(!lid_backlight_should_arm_on_display(true, false, true, false));
+    CHECK(!lid_backlight_should_arm_on_display(true, false, false, true));
+    CHECK(!lid_backlight_should_arm_on_display(true, true, true, true));
+
+    // Revalidation rejects stale armSeq, mismatched wakeGen, or racing sleep/display-off/lid-close/!mmio_ready.
+    CHECK(lid_backlight_can_commit_wake(5u, 5u, 2u, 2u, false, true, false, false, true));
+    CHECK(!lid_backlight_can_commit_wake(5u, 6u, 2u, 2u, false, true, false, false, true));
+    CHECK(!lid_backlight_can_commit_wake(5u, 5u, 2u, 3u, false, true, false, false, true));
+    CHECK(!lid_backlight_can_commit_wake(5u, 5u, 2u, 2u, true, true, false, false, true));
+    CHECK(!lid_backlight_can_commit_wake(5u, 5u, 2u, 2u, false, false, false, false, true));
+    CHECK(!lid_backlight_can_commit_wake(5u, 5u, 2u, 2u, false, true, true, false, true));
+    CHECK(!lid_backlight_can_commit_wake(5u, 5u, 2u, 2u, false, true, false, true, true));
+    CHECK(!lid_backlight_can_commit_wake(5u, 5u, 2u, 2u, false, true, false, false, false));
+
+    // Stale timer generation cancels immediately.
+    CHECK(lid_backlight_wake_step(false, false, true, false, true, true, true, 2000u) == LidBacklightWakeCancel);
+
+    // 1500 ms timeout keeps waiting while sleeping, !mmio_ready, lid closed, or display off.
+    CHECK(lid_backlight_wake_step(true, false, true, true, true, false, true, 1500u) == LidBacklightWakeWait);
+    CHECK(lid_backlight_wake_step(true, false, true, false, false, false, true, 1500u) == LidBacklightWakeWait);
+    CHECK(lid_backlight_wake_step(true, true, true, false, true, true, true, 1500u) == LidBacklightWakeWait);
+    CHECK(lid_backlight_wake_step(true, false, false, false, true, true, true, 1500u) == LidBacklightWakeWait);
+
+    // Cycle-scoped confirmation API active: waits for confirmed presentation or 1500 ms idle fallback.
+    CHECK(lid_backlight_wake_step(true, false, true, false, true, false, true, 20u) == LidBacklightWakeWait);
+    CHECK(lid_backlight_wake_step(true, false, true, false, true, false, true, LID_BACKLIGHT_WAKE_TIMEOUT_MS - 1u) == LidBacklightWakeWait);
+    CHECK(lid_backlight_wake_step(true, false, true, false, true, true, true, 0u) == LidBacklightWakeLight);
+    CHECK(lid_backlight_wake_step(true, false, true, false, true, false, true, LID_BACKLIGHT_WAKE_TIMEOUT_MS) == LidBacklightWakeLight);
+
+    // Without cycle-scoped confirmation API: explicit 600 ms blind fallback (never trusts raw swapstat[10], never stalls 1500 ms).
+    CHECK(lid_backlight_wake_step(true, false, true, false, true, false, false, LID_BACKLIGHT_WAKE_BLIND_MS - 1u) == LidBacklightWakeWait);
+    CHECK(lid_backlight_wake_step(true, false, true, false, true, false, false, LID_BACKLIGHT_WAKE_BLIND_MS) == LidBacklightWakeLight);
+    CHECK(lid_backlight_wake_step(true, false, true, false, false, false, false, LID_BACKLIGHT_WAKE_BLIND_MS) == LidBacklightWakeWait);
+
+    // Cycle-mode selection: pre-wake cycle API applies even at liveGen == 0; wake-only API requires liveGen != 0.
+    CHECK(lid_backlight_select_cycle_mode(true, true, 0u));
+    CHECK(lid_backlight_select_cycle_mode(true, false, 0u));
+    CHECK(lid_backlight_select_cycle_mode(true, true, 3u));
+    CHECK(!lid_backlight_select_cycle_mode(false, true, 0u));
+    CHECK(lid_backlight_select_cycle_mode(false, true, 3u));
+    CHECK(!lid_backlight_select_cycle_mode(false, false, 0u));
+    CHECK(!lid_backlight_select_cycle_mode(false, false, 3u));
+}
+
+int main(void)
+{
+    open_at_start_is_not_told();
+    each_change_is_told_once();
+    closed_at_start_is_told();
+    quick_bounces_alternate();
+    closed_lid_darkens_the_backlight();
+    backlight_dark_table();
+    asleep_darkens_even_with_lid_open();
+    display_off_darkens_with_lid_open_and_system_awake();
+    swaps_tell_the_display_state();
+    woken_panel_waits_for_frames();
+    woken_panel_times_out();
+    frame_count_wraps();
+    without_frame_counts();
+    clamshell_wake_policy_gating();
+    backlight_generation_wake_policy();
+    printf("checks %u\n", checks);
+    return 0;
+}

@@ -1,1 +1,20 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJFeGVyY2lzZSB0aGUgU004NTUwIHZpZGVvIGNsb2NrIGNvbnRyb2xsZXIgc2VxdWVuY2VzIGFuZCB0aGUgYXBwcyBTTU1VIGRvbWFpbiB3aXRoIHJlZ2lzdGVyIG1vZGVscy4iIiIKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCBhcmdwYXJzZSwgaGFzaGxpYiwganNvbiwgc3VicHJvY2Vzcwpyb290ID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0KcGFyc2VyID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoZGVzY3JpcHRpb249X19kb2NfXykKcGFyc2VyLmFkZF9hcmd1bWVudCgnLS10cmVlJywgdHlwZT1QYXRoLCBkZWZhdWx0PVBhdGguY3dkKCksIGhlbHA9J3Jlc29sdmVkIFVuaVhOVSB0cmVlIHdpdGggc2VsZWN0ZWQga2l0cycpCnNvYyA9IHBhcnNlci5wYXJzZV9hcmdzKCkudHJlZS5yZXNvbHZlKCkgLyAna2l0cy9TbTg1NTBQbGF0Zm9ybScKb3V0ID0gcm9vdCAvICdvdXQvdmlkZW8tcGxhdGZvcm0tdGVzdCcKb3V0Lm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKc291cmNlcyA9IFtzb2MgLyAnU204NTUwVmlkZW9DYy5jJywgc29jIC8gJ1NtODU1MEFwcHNTbW11LmMnLCByb290IC8gJ3BhY2thZ2UvdGVzdHMvdmlkZW9fcGxhdGZvcm0uYyddCnN1YnByb2Nlc3MucnVuKFsnY2xhbmcnLCAnLXN0ZD1jMTEnLCAnLU8xJywgJy1nJywgJy1XYWxsJywgJy1XZXh0cmEnLCAnLVdlcnJvcicsICctZnNhbml0aXplPWFkZHJlc3MsdW5kZWZpbmVkJywgJy1JJyArIHN0cihzb2MpLAogICAgICAgICAgICAgICAgKm1hcChzdHIsIHNvdXJjZXMpLCAnLW8nLCBzdHIob3V0IC8gJ3BsYXRmb3JtJyldLCBjaGVjaz1UcnVlKQpyID0gc3VicHJvY2Vzcy5ydW4oW291dCAvICdwbGF0Zm9ybSddLCB0ZXh0PVRydWUsIGNhcHR1cmVfb3V0cHV0PVRydWUpCihvdXQgLyAnb3V0cHV0LnR4dCcpLndyaXRlX3RleHQoci5zdGRvdXQgKyByLnN0ZGVycikKaWYgci5yZXR1cm5jb2RlOgogICAgcmFpc2UgU3lzdGVtRXhpdChyLnN0ZG91dCArIHIuc3RkZXJyKQoob3V0IC8gJ3JlcG9ydC5qc29uJykud3JpdGVfdGV4dChqc29uLmR1bXBzKGRpY3QocGFzc2VkPVRydWUsIHJlZ2lzdGVyc19zaW11bGF0ZWQ9VHJ1ZSwgaGFyZHdhcmVfdmVyaWZpZWQ9RmFsc2UsCiAgICBpbnB1dHM9e3N0cihzKTogaGFzaGxpYi5zaGEyNTYocy5yZWFkX2J5dGVzKCkpLmhleGRpZ2VzdCgpIGZvciBzIGluIHNvdXJjZXN9LCBvdXRwdXQ9ci5zdGRvdXQpLCBpbmRlbnQ9MikgKyAnXG4nKQpwcmludChyLnN0ZG91dCwgZW5kPScnKQo=
+#!/usr/bin/env python3
+"""Exercise the SM8550 video clock controller sequences and the apps SMMU domain with register models."""
+from pathlib import Path
+import argparse, hashlib, json, subprocess
+root = Path(__file__).resolve().parents[1]
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--tree', type=Path, default=Path.cwd(), help='resolved UniXNU tree with selected kits')
+soc = parser.parse_args().tree.resolve() / 'kits/Sm8550Platform'
+out = root / 'out/video-platform-test'
+out.mkdir(parents=True, exist_ok=True)
+sources = [soc / 'Sm8550VideoCc.c', soc / 'Sm8550AppsSmmu.c', root / 'package/tests/video_platform.c']
+subprocess.run(['clang', '-std=c11', '-O1', '-g', '-Wall', '-Wextra', '-Werror', '-fsanitize=address,undefined', '-I' + str(soc),
+                *map(str, sources), '-o', str(out / 'platform')], check=True)
+r = subprocess.run([out / 'platform'], text=True, capture_output=True)
+(out / 'output.txt').write_text(r.stdout + r.stderr)
+if r.returncode:
+    raise SystemExit(r.stdout + r.stderr)
+(out / 'report.json').write_text(json.dumps(dict(passed=True, registers_simulated=True, hardware_verified=False,
+    inputs={str(s): hashlib.sha256(s.read_bytes()).hexdigest() for s in sources}, output=r.stdout), indent=2) + '\n')
+print(r.stdout, end='')

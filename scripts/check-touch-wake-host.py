@@ -1,1 +1,27 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJIb3N0IHRlc3RzIG9mIHRoZSB0b3VjaCBjb250cm9sbGVyIGNoZWNrIGFmdGVyIGEgZGlzcGxheSB3YWtlIChwYWNrYWdlL3Rlc3RzL3RvdWNoX3dha2VfaG9zdC5jLCBwYWNrYWdlL1RvdWNoV2FrZS5oKS4gTW9kZWwgdGVzdHMgb25seS4iIiIKaW1wb3J0IHN1YnByb2Nlc3MKaW1wb3J0IHN5cwppbXBvcnQgdGVtcGZpbGUKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpST09UID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0KUEFDS0FHRSA9IFJPT1QgLyAna2l0cy9zaGVuZycgaWYgKFJPT1QgLyAna2l0cy9zaGVuZycpLmlzX2RpcigpIGVsc2UgUk9PVCAvICdwYWNrYWdlJwoKd2l0aCB0ZW1wZmlsZS5UZW1wb3JhcnlEaXJlY3RvcnkoKSBhcyB0bXA6CiAgICBleGUgPSBQYXRoKHRtcCkgLyAndG91Y2gtd2FrZS1ob3N0JwogICAgc3VicHJvY2Vzcy5ydW4oWydjYycsICctc3RkPWMxMScsICctV2FsbCcsICctV2V4dHJhJywgJy1XZXJyb3InLCAnLU8xJywgJy1nJywgJy1mc2FuaXRpemU9YWRkcmVzcyx1bmRlZmluZWQnLAogICAgICAgICAgICAgICAgICAgIHN0cihQQUNLQUdFIC8gJ3Rlc3RzL3RvdWNoX3dha2VfaG9zdC5jJyksICctbycsIHN0cihleGUpXSwgY2hlY2s9VHJ1ZSkKICAgIHJlc3VsdCA9IHN1YnByb2Nlc3MucnVuKFtzdHIoZXhlKV0sIGNhcHR1cmVfb3V0cHV0PVRydWUsIHRleHQ9VHJ1ZSkKc3lzLnN0ZGVyci53cml0ZShyZXN1bHQuc3RkZXJyKQppZiByZXN1bHQucmV0dXJuY29kZSAhPSAwOgogICAgcmFpc2UgU3lzdGVtRXhpdCgnRkFJTDogdG91Y2ggd2FrZSBob3N0IHRlc3RzJykKCiMgVGhlIHdha2UgYnJhbmNoIG11c3QgdGFrZSBpdHMgdmVyZGljdCBmcm9tIFRvdWNoV2FrZS5oLCBub3QgZnJvbSB0aGUgbGFzdCBwcm9jZXNzZWQgY291bnRlci4Kc291cmNlID0gKFBBQ0tBR0UgLyAnVG91Y2hQcm9iZS5jcHAnKS5yZWFkX3RleHQoKQpzdGFydCA9IHNvdXJjZS5pbmRleCgnaWYgKHdvcmsgJiBUb3VjaERpc3BsYXlXYWtlKSB7JykKYnJhbmNoID0gc291cmNlW3N0YXJ0OnNvdXJjZS5pbmRleCgnY29uc3QgYXV0byBsaWRBY3Rpb24nLCBzdGFydCldCmlmICd0b3VjaF93YWtlX3NjYW5fbGl2ZSgnIG5vdCBpbiBicmFuY2ggb3IgJ2xhc3RDb3VudGVyJyBpbiBicmFuY2g6CiAgICByYWlzZSBTeXN0ZW1FeGl0KCdGQUlMOiB0aGUgd2FrZSBicmFuY2ggZG9lcyBub3QgdXNlIHRvdWNoX3dha2Vfc2Nhbl9saXZlIGFsb25lJykKcHJpbnQocmVzdWx0LnN0ZG91dC5zdHJpcCgpKQpwcmludCgnUEFTUzogdG91Y2ggd2FrZSBob3N0IHRlc3RzIChtb2RlbCBvbmx5KScpCg==
+#!/usr/bin/env python3
+"""Host tests of the touch controller check after a display wake (package/tests/touch_wake_host.c, package/TouchWake.h). Model tests only."""
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+PACKAGE = ROOT / 'kits/sheng' if (ROOT / 'kits/sheng').is_dir() else ROOT / 'package'
+
+with tempfile.TemporaryDirectory() as tmp:
+    exe = Path(tmp) / 'touch-wake-host'
+    subprocess.run(['cc', '-std=c11', '-Wall', '-Wextra', '-Werror', '-O1', '-g', '-fsanitize=address,undefined',
+                    str(PACKAGE / 'tests/touch_wake_host.c'), '-o', str(exe)], check=True)
+    result = subprocess.run([str(exe)], capture_output=True, text=True)
+sys.stderr.write(result.stderr)
+if result.returncode != 0:
+    raise SystemExit('FAIL: touch wake host tests')
+
+# The wake branch must take its verdict from TouchWake.h, not from the last processed counter.
+source = (PACKAGE / 'TouchProbe.cpp').read_text()
+start = source.index('if (work & TouchDisplayWake) {')
+branch = source[start:source.index('const auto lidAction', start)]
+if 'touch_wake_scan_live(' not in branch or 'lastCounter' in branch:
+    raise SystemExit('FAIL: the wake branch does not use touch_wake_scan_live alone')
+print(result.stdout.strip())
+print('PASS: touch wake host tests (model only)')

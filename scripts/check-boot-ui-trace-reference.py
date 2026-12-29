@@ -1,1 +1,69 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJSZXBsYXkgcmV0YWluZWQgUUVNVSBzdGFjayBieXRlcyB0aHJvdWdoIHRoZSBuYXRpdmUgc2xpY2UvZW5jb2RpbmcgY29yZTsgbm8gVk0gcnVuLiIiIgppbXBvcnQgYXJncGFyc2UKaW1wb3J0IGhhc2hsaWIKaW1wb3J0IGltcG9ydGxpYi51dGlsCmltcG9ydCBqc29uCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgc3VicHJvY2VzcwoKcm9vdCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdCnBhcnNlciA9IGFyZ3BhcnNlLkFyZ3VtZW50UGFyc2VyKGRlc2NyaXB0aW9uPV9fZG9jX18pCnBhcnNlci5hZGRfYXJndW1lbnQoJ29ic2VydmF0aW9uJywgdHlwZT1QYXRoKQpwYXJzZXIuYWRkX2FyZ3VtZW50KCctLW91dHB1dCcsIHR5cGU9UGF0aCwgcmVxdWlyZWQ9VHJ1ZSkKYXJncyA9IHBhcnNlci5wYXJzZV9hcmdzKCkKYXJncy5vdXRwdXQubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQpkID0ganNvbi5sb2FkcyhhcmdzLm9ic2VydmF0aW9uLnJlYWRfdGV4dCgpKQpzZWxlY3RlZCA9IFtwIGZvciBwIGluIGRbJ3VpX3RocmVhZF9zbmFwc2hvdHMnXVsncHJvY2Vzc2VzJ10gaWYgcFsncHJvY2VzcyddWyduYW1lJ10gaW4gKCdiYWNrYm9hcmRkJywgJ1NwcmluZ0JvYXJkJyldCmFzc2VydCBsZW4oc2VsZWN0ZWQpID09IDIKc3BlYyA9IGltcG9ydGxpYi51dGlsLnNwZWNfZnJvbV9maWxlX2xvY2F0aW9uKCdkZWNvZGVyJywgcm9vdC8nc2NyaXB0cy9kZWNvZGUtYm9vdC11aS10cmFjZS5weScpCmRlY29kZXIgPSBpbXBvcnRsaWIudXRpbC5tb2R1bGVfZnJvbV9zcGVjKHNwZWMpCnNwZWMubG9hZGVyLmV4ZWNfbW9kdWxlKGRlY29kZXIpCnNvdXJjZSA9IHInJycKI2luY2x1ZGUgPHN0ZGludC5oPgojaW5jbHVkZSA8c3RkaW8uaD4KI2luY2x1ZGUgPHN0cmluZy5oPgojaW5jbHVkZSA8YXNzZXJ0Lmg+CiNpbmNsdWRlICJCb290VWlUcmFjZUNvcmUuaCIKc3RydWN0IHBhaXIge3VpbnQ2NF90IGZwLG5leHQsbHI7fTsKc3RhdGljIHN0cnVjdCBwYWlyIHBhaXJzWzY0XTtzdGF0aWMgdW5zaWduZWQgcGFpcl9jb3VudDsKc3RhdGljIGludCByZWFkX3BhaXIodm9pZCAqY3R4LHVpbnQ2NF90IGFkZHJlc3Msdm9pZCAqYnl0ZXMsdW5zaWduZWQgc2l6ZSkgewogKHZvaWQpY3R4O2Fzc2VydChzaXplPT0xNik7CiBmb3IodW5zaWduZWQgaT0wO2k8cGFpcl9jb3VudDsrK2kpaWYocGFpcnNbaV0uZnA9PWFkZHJlc3Mpe3VpbnQ2NF90IHZbMl09e3BhaXJzW2ldLm5leHQscGFpcnNbaV0ubHJ9O21lbWNweShieXRlcyx2LDE2KTtyZXR1cm4gMDt9CiByZXR1cm4gMTsKfQppbnQgbWFpbih2b2lkKXtzdHJ1Y3QgYnRfZ3JvdXBzIGdyb3Vwcz17MH07CicnJwpleHBlY3RlZCA9IFtdCmZvciBwIGluIHNlbGVjdGVkOgogICAgcm9sZSA9ICdCJyBpZiBwWydwcm9jZXNzJ11bJ25hbWUnXSA9PSAnYmFja2JvYXJkZCcgZWxzZSAnUycKICAgIGFzc2VydCBsZW4ocFsndGhyZWFkcyddKSA8PSA2NAogICAgZm9yIGluZGV4LCB0aHJlYWQgaW4gZW51bWVyYXRlKHBbJ3RocmVhZHMnXSwgMSk6CiAgICAgICAgaWYgJ3VzZXJfcGMnIG5vdCBpbiB0aHJlYWQ6CiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgZnJhbWVzID0gdGhyZWFkLmdldCgndXNlcl9mcmFtZXMnLCBbXSkKICAgICAgICBwYWlycyA9IFsoaW50KGZbJ2ZwJ10sMTYpLCBpbnQoZnJhbWVzW2krMV1bJ2ZwJ10sMTYpIGlmIGkrMTxsZW4oZnJhbWVzKSBlbHNlIDAsIGludChmWydsciddLDE2KSkgZm9yIGksZiBpbiBlbnVtZXJhdGUoZnJhbWVzKV0KICAgICAgICBzb3VyY2UgKz0gJ3BhaXJfY291bnQ9JWQ7XG4nICUgbGVuKHBhaXJzKQogICAgICAgIGZvciBpLChmcCxueHQsbHIpIGluIGVudW1lcmF0ZShwYWlycyk6CiAgICAgICAgICAgIHNvdXJjZSArPSAncGFpcnNbJWRdPShzdHJ1Y3QgcGFpcil7JWRVTEwsJWRVTEwsJWRVTEx9O1xuJyAlIChpLGZwLG54dCxscikKICAgICAgICBzb3VyY2UgKz0gIntzdHJ1Y3QgYnRfZW50cnkgZT17LnJvbGU9JyVzJywuaW5kZXg9JWQsLnBjPSVzVUxMLC5scj0lc1VMTCwuZnA9JXNVTEx9O1xuIiAlIChyb2xlLGluZGV4LHRocmVhZFsndXNlcl9wYyddLHRocmVhZFsndXNlcl9sciddLHRocmVhZFsndXNlcl9mcCddKQogICAgICAgIHNvdXJjZSArPSAnYnRfd2FsaygmZSxyZWFkX3BhaXIsMCk7dWludDY0X3QgZGVlcFszMl09ezB9O3N0cnVjdCBidF9lbnRyeSBmdWxsPWU7ZnVsbC5lcnJvcj0wO2J0X3dhbGtfbigmZnVsbCxyZWFkX3BhaXIsMCxkZWVwLDMyKTthc3NlcnQoIWZ1bGwuZXJyb3IpO1xuJwogICAgICAgIGZvciBuLCBmcmFtZSBpbiBlbnVtZXJhdGUoZnJhbWVzWzozMl0pOgogICAgICAgICAgICBzb3VyY2UgKz0gJ2Fzc2VydChkZWVwWyVkXT09JXNVTEwpO1xuJyAlIChuLCBmcmFtZVsnbHInXSkKICAgICAgICBzb3VyY2UgKz0gJ2NoYXIgbGluZVs2MF07YnRfZm9ybWF0KCZlLDAsbGluZSk7cHV0cyhsaW5lKTtidF9mb3JtYXQoJmUsMSxsaW5lKTtwdXRzKGxpbmUpO2J0X2FkZCgmZ3JvdXBzLCZlKTt9XG4nCiAgICAgICAgZXhwZWN0ZWQuYXBwZW5kKGRpY3Qocm9sZT1yb2xlLGluZGV4PWluZGV4LHBjPXRocmVhZFsndXNlcl9wYyddLGxyPXRocmVhZFsndXNlcl9sciddLGZyYW1lcz1bZlsnbHInXSBmb3IgZiBpbiBmcmFtZXNbOjhdXSkpCnNvdXJjZSArPSAnZnByaW50ZihzdGRlcnIsInRocmVhZHM9JXUgZ3JvdXBzPSV1XFxuIixncm91cHMudGhyZWFkcyxncm91cHMuY291bnQpO3JldHVybiAwO31cbicKYyA9IGFyZ3Mub3V0cHV0LydyZXBsYXkuYyc7ZXhlPWFyZ3Mub3V0cHV0LydyZXBsYXknO2Mud3JpdGVfdGV4dChzb3VyY2UpCnN1YnByb2Nlc3MucnVuKFsnY2xhbmcnLCctc3RkPWMxMScsJy1XYWxsJywnLVdleHRyYScsJy1XZXJyb3InLCctV25vLXVudXNlZC1mdW5jdGlvbicsJy1mc2FuaXRpemU9YWRkcmVzcyx1bmRlZmluZWQnLCctSScsc3RyKHJvb3QvJ2tpdHMvc2hlbmcnKSxzdHIoYyksJy1vJyxzdHIoZXhlKV0sY2hlY2s9VHJ1ZSx0aW1lb3V0PTQ1KQpyPXN1YnByb2Nlc3MucnVuKFtzdHIoZXhlKV0sY2FwdHVyZV9vdXRwdXQ9VHJ1ZSx0ZXh0PVRydWUsY2hlY2s9VHJ1ZSx0aW1lb3V0PTE1KQooYXJncy5vdXRwdXQvJ2VuY29kZWQudHh0Jykud3JpdGVfdGV4dChyLnN0ZG91dCkKcm93cz1kZWNvZGVyLmRlY29kZShyLnN0ZG91dCkKYXNzZXJ0IGxlbihyb3dzKT09bGVuKGV4cGVjdGVkKQpmb3IgYWN0dWFsLCBvcmlnaW5hbCBpbiB6aXAocm93cyxleHBlY3RlZCk6CiAgICBmb3Iga2V5IGluICgncm9sZScsJ2luZGV4JywncGMnLCdscicpOgogICAgICAgIGFzc2VydCBhY3R1YWxba2V5XSA9PSBvcmlnaW5hbFtrZXldLCAoYWN0dWFsLG9yaWdpbmFsKQogICAgZnJhbWVzPWFjdHVhbFsnZnJhbWVzXzFfNCddK2FjdHVhbFsnZnJhbWVzXzVfOCddCiAgICBhc3NlcnQgZnJhbWVzWzpsZW4ob3JpZ2luYWxbJ2ZyYW1lcyddKV09PW9yaWdpbmFsWydmcmFtZXMnXSwgKGFjdHVhbCxvcmlnaW5hbCkKICAgIGFzc2VydCBub3QgYWN0dWFsWydlcnJvciddLCBhY3R1YWwKKGFyZ3Mub3V0cHV0LydyZXBvcnQuanNvbicpLndyaXRlX3RleHQoanNvbi5kdW1wcyhkaWN0KHBhc3NlZD1UcnVlLG9ic2VydmF0aW9uX3NoYTI1Nj1oYXNobGliLnNoYTI1NihhcmdzLm9ic2VydmF0aW9uLnJlYWRfYnl0ZXMoKSkuaGV4ZGlnZXN0KCksdGhyZWFkcz1sZW4ocm93cyksc3VtbWFyeT1yLnN0ZGVyci5zdHJpcCgpLHNvdXJjZV9zdGFja19ieXRlc19mcm9tX3JldGFpbmVkX1FFTVU9VHJ1ZSxrZXJuZWxfVk1fQVBJX25vdF9leGVjdXRlZD1UcnVlLG5ld19RRU1VX3J1bj1GYWxzZSxoYXJkd2FyZV9yb290X2NhdXNlX3Byb3Zlbj1GYWxzZSksaW5kZW50PTIpKydcbicpCnByaW50KCdQQVNTOiAlZCByZXRhaW5lZCBVSSB0aHJlYWQgc3RhY2tzIHJlcGxheWVkIGFuZCBkZWNvZGVkIHdpdGhvdXQgbG9zaW5nIFBDL0xSIG9yIGZpcnN0IGVpZ2h0IGRpc3BsYXllZCByZXR1cm5zIGFuZCBib3VuZGVkIDMyLXJldHVybiB3YWxrczsgbm8gbmV3IFFFTVUgcnVuJyAlIGxlbihyb3dzKSkK
+#!/usr/bin/env python3
+"""Replay retained QEMU stack bytes through the native slice/encoding core; no VM run."""
+import argparse
+import hashlib
+import importlib.util
+import json
+from pathlib import Path
+import subprocess
+
+root = Path(__file__).resolve().parents[1]
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('observation', type=Path)
+parser.add_argument('--output', type=Path, required=True)
+args = parser.parse_args()
+args.output.mkdir(parents=True, exist_ok=True)
+d = json.loads(args.observation.read_text())
+selected = [p for p in d['ui_thread_snapshots']['processes'] if p['process']['name'] in ('backboardd', 'SpringBoard')]
+assert len(selected) == 2
+spec = importlib.util.spec_from_file_location('decoder', root/'scripts/decode-boot-ui-trace.py')
+decoder = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(decoder)
+source = r'''
+#include <stdint.h>
+#include <stdio.h>
+#include <string.h>
+#include <assert.h>
+#include "BootUiTraceCore.h"
+struct pair {uint64_t fp,next,lr;};
+static struct pair pairs[64];static unsigned pair_count;
+static int read_pair(void *ctx,uint64_t address,void *bytes,unsigned size) {
+ (void)ctx;assert(size==16);
+ for(unsigned i=0;i<pair_count;++i)if(pairs[i].fp==address){uint64_t v[2]={pairs[i].next,pairs[i].lr};memcpy(bytes,v,16);return 0;}
+ return 1;
+}
+int main(void){struct bt_groups groups={0};
+'''
+expected = []
+for p in selected:
+    role = 'B' if p['process']['name'] == 'backboardd' else 'S'
+    assert len(p['threads']) <= 64
+    for index, thread in enumerate(p['threads'], 1):
+        if 'user_pc' not in thread:
+            continue
+        frames = thread.get('user_frames', [])
+        pairs = [(int(f['fp'],16), int(frames[i+1]['fp'],16) if i+1<len(frames) else 0, int(f['lr'],16)) for i,f in enumerate(frames)]
+        source += 'pair_count=%d;\n' % len(pairs)
+        for i,(fp,nxt,lr) in enumerate(pairs):
+            source += 'pairs[%d]=(struct pair){%dULL,%dULL,%dULL};\n' % (i,fp,nxt,lr)
+        source += "{struct bt_entry e={.role='%s',.index=%d,.pc=%sULL,.lr=%sULL,.fp=%sULL};\n" % (role,index,thread['user_pc'],thread['user_lr'],thread['user_fp'])
+        source += 'bt_walk(&e,read_pair,0);uint64_t deep[32]={0};struct bt_entry full=e;full.error=0;bt_walk_n(&full,read_pair,0,deep,32);assert(!full.error);\n'
+        for n, frame in enumerate(frames[:32]):
+            source += 'assert(deep[%d]==%sULL);\n' % (n, frame['lr'])
+        source += 'char line[60];bt_format(&e,0,line);puts(line);bt_format(&e,1,line);puts(line);bt_add(&groups,&e);}\n'
+        expected.append(dict(role=role,index=index,pc=thread['user_pc'],lr=thread['user_lr'],frames=[f['lr'] for f in frames[:8]]))
+source += 'fprintf(stderr,"threads=%u groups=%u\\n",groups.threads,groups.count);return 0;}\n'
+c = args.output/'replay.c';exe=args.output/'replay';c.write_text(source)
+subprocess.run(['clang','-std=c11','-Wall','-Wextra','-Werror','-Wno-unused-function','-fsanitize=address,undefined','-I',str(root/'kits/sheng'),str(c),'-o',str(exe)],check=True,timeout=45)
+r=subprocess.run([str(exe)],capture_output=True,text=True,check=True,timeout=15)
+(args.output/'encoded.txt').write_text(r.stdout)
+rows=decoder.decode(r.stdout)
+assert len(rows)==len(expected)
+for actual, original in zip(rows,expected):
+    for key in ('role','index','pc','lr'):
+        assert actual[key] == original[key], (actual,original)
+    frames=actual['frames_1_4']+actual['frames_5_8']
+    assert frames[:len(original['frames'])]==original['frames'], (actual,original)
+    assert not actual['error'], actual
+(args.output/'report.json').write_text(json.dumps(dict(passed=True,observation_sha256=hashlib.sha256(args.observation.read_bytes()).hexdigest(),threads=len(rows),summary=r.stderr.strip(),source_stack_bytes_from_retained_QEMU=True,kernel_VM_API_not_executed=True,new_QEMU_run=False,hardware_root_cause_proven=False),indent=2)+'\n')
+print('PASS: %d retained UI thread stacks replayed and decoded without losing PC/LR or first eight displayed returns and bounded 32-return walks; no new QEMU run' % len(rows))

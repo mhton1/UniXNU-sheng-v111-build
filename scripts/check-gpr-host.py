@@ -1,1 +1,18 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJIb3N0IHRlc3RzIG9mIHRoZSBHUFIgcGFja2V0IGNvZGVjIGFuZCB0aGUgYXVkaW8gZnJhbWV3b3JrIHJlYWRpbmVzcyBxdWVyeSAocGFja2FnZS90ZXN0cy9ncHJfaG9zdC5jKS4gTW9kZWwgdGVzdHMgb25seS4iIiIKaW1wb3J0IHN1YnByb2Nlc3MKaW1wb3J0IHN5cwppbXBvcnQgdGVtcGZpbGUKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpST09UID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0KUEFDS0FHRSA9IFJPT1QgLyAna2l0cy9zaGVuZycgaWYgKFJPT1QgLyAna2l0cy9zaGVuZycpLmlzX2RpcigpIGVsc2UgUk9PVCAvICdwYWNrYWdlJwoKd2l0aCB0ZW1wZmlsZS5UZW1wb3JhcnlEaXJlY3RvcnkoKSBhcyB0bXA6CiAgICBleGUgPSBQYXRoKHRtcCkgLyAnZ3ByLWhvc3QnCiAgICBzdWJwcm9jZXNzLnJ1bihbJ2NjJywgJy1zdGQ9YzExJywgJy1XYWxsJywgJy1XZXh0cmEnLCAnLVdlcnJvcicsICctTzEnLCAnLWcnLCAnLWZzYW5pdGl6ZT1hZGRyZXNzLHVuZGVmaW5lZCcsCiAgICAgICAgICAgICAgICAgICAgc3RyKFBBQ0tBR0UgLyAndGVzdHMvZ3ByX2hvc3QuYycpLCBzdHIoUEFDS0FHRSAvICdTaGVuZ0dwci5jJyksICctbycsIHN0cihleGUpXSwgY2hlY2s9VHJ1ZSkKICAgIHJlc3VsdCA9IHN1YnByb2Nlc3MucnVuKFtzdHIoZXhlKV0sIGNhcHR1cmVfb3V0cHV0PVRydWUsIHRleHQ9VHJ1ZSkKc3lzLnN0ZGVyci53cml0ZShyZXN1bHQuc3RkZXJyKQpwcmludChyZXN1bHQuc3Rkb3V0LnN0cmlwKCkpCnN5cy5leGl0KDAgaWYgcmVzdWx0LnJldHVybmNvZGUgPT0gMCBhbmQgcmVzdWx0LnN0ZG91dC5zdGFydHN3aXRoKCdQQVNTJykgZWxzZSAxKQo=
+#!/usr/bin/env python3
+"""Host tests of the GPR packet codec and the audio framework readiness query (package/tests/gpr_host.c). Model tests only."""
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+PACKAGE = ROOT / 'kits/sheng' if (ROOT / 'kits/sheng').is_dir() else ROOT / 'package'
+
+with tempfile.TemporaryDirectory() as tmp:
+    exe = Path(tmp) / 'gpr-host'
+    subprocess.run(['cc', '-std=c11', '-Wall', '-Wextra', '-Werror', '-O1', '-g', '-fsanitize=address,undefined',
+                    str(PACKAGE / 'tests/gpr_host.c'), str(PACKAGE / 'ShengGpr.c'), '-o', str(exe)], check=True)
+    result = subprocess.run([str(exe)], capture_output=True, text=True)
+sys.stderr.write(result.stderr)
+print(result.stdout.strip())
+sys.exit(0 if result.returncode == 0 and result.stdout.startswith('PASS') else 1)

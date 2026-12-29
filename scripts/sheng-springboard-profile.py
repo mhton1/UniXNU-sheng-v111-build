@@ -1,1 +1,80 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJEZWNvZGUgc2hlbmcncyBvcHQtaW4gU3ByaW5nQm9hcmQgTWFjaCBjYWxscyBhbmQgRUwwIFBNVSBzYW1wbGVzLiIiIgppbXBvcnQgYXJncGFyc2UKaW1wb3J0IGNvbGxlY3Rpb25zCmltcG9ydCBqc29uCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgc3RydWN0CgpIRUFERVIgPSBzdHJ1Y3QuU3RydWN0KCc8NHNJSUknKQpST1cgPSBzdHJ1Y3QuU3RydWN0KCc8UVFJSTZRJykKV0FJVF9LSU5EID0gKCdyZWNlaXZlJywgJ3NlbmQgYW5kIHJlY2VpdmUgb24gcmVwbHkgcG9ydCcsICdleHBsaWNpdCBzeW5jaHJvbm91cyByZWNlaXZlJywKICAgICAgICAgICAgICdjb21iaW5lZCBjYWxsIG9uIGEgZGlmZmVyZW50IHJlY2VpdmUgcG9ydCcpClBNVV9TVEFUVVMgPSB7MTogJ3JlYWR5JywgMjogJ1BNVSBub3QgYWR2ZXJ0aXNlZCcsIDM6ICdyZWdpc3RlciBhY2Nlc3MgdHJhcHBlZCcsCiAgICAgICAgICAgICAgNDogJ2NvdW50ZXJzIGluIHVzZScsIDU6ICdyZXF1aXJlZCBldmVudHMgdW5hdmFpbGFibGUnLCA2OiAnY29uZmlndXJhdGlvbiBsb3N0J30KCgpkZWYgcHJvZmlsZShwYXRoKToKICAgIGRhdGEgPSBwYXRoLnJlYWRfYnl0ZXMoKQogICAgbWFnaWMsIHRvdGFsLCBjb3VudCwgZHJvcHBlZCA9IEhFQURFUi51bnBhY2tfZnJvbShkYXRhKQogICAgaWYgbWFnaWMgIT0gYidMQVQxJyBvciBsZW4oZGF0YSkgIT0gSEVBREVSLnNpemUgKyBjb3VudCAqIFJPVy5zaXplOgogICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoZidpbnZhbGlkIExBVDEgZXhwb3J0IGluIHtwYXRofScpCiAgICBuYW1lcyA9IHswOiAna2VybmVsJ30KICAgIGNhbGxzLCBzYW1wbGVzLCBvdmVyaGVhZCwgdGFyZ2V0cyA9IFtdLCBbXSwgW10sIFtdCiAgICBmb3IgdXMsIHRpZCwga2luZCwgcGlkLCBhLCBiLCBjLCBkLCBlLCBmIGluIFJPVy5pdGVyX3VucGFjayhtZW1vcnl2aWV3KGRhdGEpW0hFQURFUi5zaXplOl0pOgogICAgICAgIGlmIGtpbmQgPT0gMTQ6CiAgICAgICAgICAgIG5hbWUgPSBzdHJ1Y3QucGFjaygnPDRRJywgYywgZCwgZSwgZikuc3BsaXQoYidcMCcsIDEpWzBdLmRlY29kZShlcnJvcnM9J3JlcGxhY2UnKQogICAgICAgICAgICBpZiBuYW1lOgogICAgICAgICAgICAgICAgbmFtZXNbYl0gPSBuYW1lCiAgICAgICAgZWxpZiBraW5kIGluICgzNywgNDApOgogICAgICAgICAgICBwZWVyID0gZCAmIDB4ZmZmZmZmZmYKICAgICAgICAgICAgbW9kZSA9IGQgPj4gMzIKICAgICAgICAgICAgY2FsbHMuYXBwZW5kKGRpY3QocGlkPXBpZCwgdGlkPXRpZCwgYmVnaW5fdXM9YSwgcmVjZWl2ZV91cz1iIG9yIE5vbmUsIGVuZF91cz1jLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICBlbGFwc2VkX3VzPWMtYSwgcmVjZWl2ZV9lbGFwc2VkX3VzPWMtYiBpZiBiIGVsc2UgTm9uZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAga2luZD1XQUlUX0tJTkRbbW9kZV0sIGRlc3RpbmF0aW9uX3BpZD1wZWVyIGlmIHBlZXIgPCAweDgwMDAwMDAwIGVsc2UgTm9uZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgbWVzc2FnZV9pZD1lLCByZXN1bHQ9ZiBpZiBraW5kID09IDM3IGVsc2UgTm9uZSwgcGVuZGluZz1raW5kID09IDQwKSkKICAgICAgICBlbGlmIGtpbmQgPT0gMzg6CiAgICAgICAgICAgIHNhbXBsZXMuYXBwZW5kKCh0aWQsIGEsIGIsIGMsIGQsIGUsIGYpKQogICAgICAgIGVsaWYga2luZCA9PSAzOToKICAgICAgICAgICAgdGFyZ2V0cy5hcHBlbmQoZGljdCh0aW1lX3VzPXVzLCB0aWQ9YSwgbWluaW11bV93YWl0X3VzPWIsIHhudV9jcHVfY291bnRlcnM9YykpCiAgICAgICAgZWxpZiBraW5kID09IDQxOgogICAgICAgICAgICBvdmVyaGVhZC5hcHBlbmQoKGEsIGIsIGMsIGQsIGUsIGYpKQoKICAgIGZvciBjYWxsIGluIGNhbGxzOgogICAgICAgIGNhbGxbJ2Rlc3RpbmF0aW9uJ10gPSBuYW1lcy5nZXQoY2FsbFsnZGVzdGluYXRpb25fcGlkJ10pCiAgICBwcmV2aW91cyA9IHt9CiAgICBzcGFucyA9IFtdCiAgICBmb3IgdGlkLCB1cywgY3B1LCBzd2l0Y2hlcywgc3RhdHVzLCBpbnMsIGN5Y2xlcyBpbiBzb3J0ZWQoc2FtcGxlcyk6CiAgICAgICAgb2xkID0gcHJldmlvdXMuZ2V0KHRpZCkKICAgICAgICBwcmV2aW91c1t0aWRdID0gKHVzLCBjcHUsIHN3aXRjaGVzLCBzdGF0dXMsIGlucywgY3ljbGVzKQogICAgICAgIGlmIG9sZCBpcyBOb25lIG9yIHN0YXR1cyAhPSAxIG9yIG9sZFsxOjRdICE9IChjcHUsIHN3aXRjaGVzLCAxKToKICAgICAgICAgICAgY29udGludWUKICAgICAgICBlbGFwc2VkID0gdXMgLSBvbGRbMF0KICAgICAgICBkYywgZGkgPSAoY3ljbGVzLW9sZFs1XSkgJiAweGZmZmZmZmZmLCAoaW5zLW9sZFs0XSkgJiAweGZmZmZmZmZmCiAgICAgICAgIyBUd28gRUwwIG9ic2VydmF0aW9ucyBvZiB0aGUgc2FtZSB1bmludGVycnVwdGVkIHRocmVhZC4gVGhlIDIwIG1zCiAgICAgICAgIyBib3VuZCBydWxlcyBvdXQgbXVsdGlwbGUgd3JhcHMgYW5kIHNhbXBsaW5nIGdhcHMgYWNyb3NzIGlkbGUgZXBvY2hzLgogICAgICAgIGlmIDAgPCBlbGFwc2VkIDw9IDIwMDAwIGFuZCAwIDwgZGMgPD0gNDAwMCAqIGVsYXBzZWQ6CiAgICAgICAgICAgIHNwYW5zLmFwcGVuZChkaWN0KHRpZD10aWQsIGNwdT1jcHUsIGJlZ2luX3VzPW9sZFswXSwgZW5kX3VzPXVzLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICBpbnN0cnVjdGlvbnM9ZGksIGN5Y2xlcz1kYykpCiAgICBjb3JlcyA9IHt9CiAgICBmb3IgY3B1IGluIHNvcnRlZCh7c1snY3B1J10gZm9yIHMgaW4gc3BhbnN9KToKICAgICAgICByb3dzID0gW3MgZm9yIHMgaW4gc3BhbnMgaWYgc1snY3B1J10gPT0gY3B1XQogICAgICAgIGluc3QgPSBzdW0oc1snaW5zdHJ1Y3Rpb25zJ10gZm9yIHMgaW4gcm93cykKICAgICAgICBjeWNsZXMgPSBzdW0oc1snY3ljbGVzJ10gZm9yIHMgaW4gcm93cykKICAgICAgICBjb3Jlc1tjcHVdID0gZGljdChpbnRlcnZhbHM9bGVuKHJvd3MpLCBpbnN0cnVjdGlvbnM9aW5zdCwgY3ljbGVzPWN5Y2xlcywgaXBjPXJvdW5kKGluc3QvY3ljbGVzLCA0KSkKCiAgICBwcm9iZV91cyA9IHN1bShiLWEgZm9yIGEsYiwqXyBpbiBvdmVyaGVhZCkKICAgIGVsYXBzZWRfbnMgPSBzdW0ocls0XSBmb3IgciBpbiBvdmVyaGVhZCkKICAgIHJldHVybiBkaWN0KGxhdGVuY3lfcmVjb3Jkcz1jb3VudCwgdG90YWw9dG90YWwsIGRyb3BwZWQ9ZHJvcHBlZCwgdGFyZ2V0cz10YXJnZXRzLCBjYWxscz1jYWxscywKICAgICAgICAgICAgICAgIHBtdV9zdGF0dXM9Y29sbGVjdGlvbnMuQ291bnRlcihQTVVfU1RBVFVTLmdldChyWzRdLCBzdHIocls0XSkpIGZvciByIGluIHNhbXBsZXMpLAogICAgICAgICAgICAgICAgcG11X2J5X2NvcmU9Y29yZXMsIHBtdV9zcGFucz1zcGFucywKICAgICAgICAgICAgICAgIHByb2JlX2Nvc3Q9ZGljdCh3aW5kb3dzPWxlbihvdmVyaGVhZCksIGF0dGVtcHRzPXN1bShyWzJdIGZvciByIGluIG92ZXJoZWFkKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBleGFjdD1zdW0oclszXSBmb3IgciBpbiBvdmVyaGVhZCksIGVsYXBzZWRfbnM9ZWxhcHNlZF9ucywKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBtYXhfbnM9bWF4KChyWzVdIGZvciByIGluIG92ZXJoZWFkKSwgZGVmYXVsdD0wKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzYW1wbGVyX3dhbGxfc2hhcmU9ZWxhcHNlZF9ucy8ocHJvYmVfdXMqMTAwMCkgaWYgcHJvYmVfdXMgZWxzZSBOb25lKSkKCgppZiBfX25hbWVfXyA9PSAnX19tYWluX18nOgogICAgcGFyc2VyID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoZGVzY3JpcHRpb249X19kb2NfXykKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJ2xhdGVuY3knLCB0eXBlPVBhdGgsIGhlbHA9J2V4dHJhY3RlZCBrZXJuZWwubGF0ZW5jeS5iaW4nKQogICAgcHJpbnQoanNvbi5kdW1wcyhwcm9maWxlKHBhcnNlci5wYXJzZV9hcmdzKCkubGF0ZW5jeSksIGluZGVudD0xKSkK
+#!/usr/bin/env python3
+"""Decode sheng's opt-in SpringBoard Mach calls and EL0 PMU samples."""
+import argparse
+import collections
+import json
+from pathlib import Path
+import struct
+
+HEADER = struct.Struct('<4sIII')
+ROW = struct.Struct('<QQII6Q')
+WAIT_KIND = ('receive', 'send and receive on reply port', 'explicit synchronous receive',
+             'combined call on a different receive port')
+PMU_STATUS = {1: 'ready', 2: 'PMU not advertised', 3: 'register access trapped',
+              4: 'counters in use', 5: 'required events unavailable', 6: 'configuration lost'}
+
+
+def profile(path):
+    data = path.read_bytes()
+    magic, total, count, dropped = HEADER.unpack_from(data)
+    if magic != b'LAT1' or len(data) != HEADER.size + count * ROW.size:
+        raise ValueError(f'invalid LAT1 export in {path}')
+    names = {0: 'kernel'}
+    calls, samples, overhead, targets = [], [], [], []
+    for us, tid, kind, pid, a, b, c, d, e, f in ROW.iter_unpack(memoryview(data)[HEADER.size:]):
+        if kind == 14:
+            name = struct.pack('<4Q', c, d, e, f).split(b'\0', 1)[0].decode(errors='replace')
+            if name:
+                names[b] = name
+        elif kind in (37, 40):
+            peer = d & 0xffffffff
+            mode = d >> 32
+            calls.append(dict(pid=pid, tid=tid, begin_us=a, receive_us=b or None, end_us=c,
+                              elapsed_us=c-a, receive_elapsed_us=c-b if b else None,
+                              kind=WAIT_KIND[mode], destination_pid=peer if peer < 0x80000000 else None,
+                              message_id=e, result=f if kind == 37 else None, pending=kind == 40))
+        elif kind == 38:
+            samples.append((tid, a, b, c, d, e, f))
+        elif kind == 39:
+            targets.append(dict(time_us=us, tid=a, minimum_wait_us=b, xnu_cpu_counters=c))
+        elif kind == 41:
+            overhead.append((a, b, c, d, e, f))
+
+    for call in calls:
+        call['destination'] = names.get(call['destination_pid'])
+    previous = {}
+    spans = []
+    for tid, us, cpu, switches, status, ins, cycles in sorted(samples):
+        old = previous.get(tid)
+        previous[tid] = (us, cpu, switches, status, ins, cycles)
+        if old is None or status != 1 or old[1:4] != (cpu, switches, 1):
+            continue
+        elapsed = us - old[0]
+        dc, di = (cycles-old[5]) & 0xffffffff, (ins-old[4]) & 0xffffffff
+        # Two EL0 observations of the same uninterrupted thread. The 20 ms
+        # bound rules out multiple wraps and sampling gaps across idle epochs.
+        if 0 < elapsed <= 20000 and 0 < dc <= 4000 * elapsed:
+            spans.append(dict(tid=tid, cpu=cpu, begin_us=old[0], end_us=us,
+                              instructions=di, cycles=dc))
+    cores = {}
+    for cpu in sorted({s['cpu'] for s in spans}):
+        rows = [s for s in spans if s['cpu'] == cpu]
+        inst = sum(s['instructions'] for s in rows)
+        cycles = sum(s['cycles'] for s in rows)
+        cores[cpu] = dict(intervals=len(rows), instructions=inst, cycles=cycles, ipc=round(inst/cycles, 4))
+
+    probe_us = sum(b-a for a,b,*_ in overhead)
+    elapsed_ns = sum(r[4] for r in overhead)
+    return dict(latency_records=count, total=total, dropped=dropped, targets=targets, calls=calls,
+                pmu_status=collections.Counter(PMU_STATUS.get(r[4], str(r[4])) for r in samples),
+                pmu_by_core=cores, pmu_spans=spans,
+                probe_cost=dict(windows=len(overhead), attempts=sum(r[2] for r in overhead),
+                                exact=sum(r[3] for r in overhead), elapsed_ns=elapsed_ns,
+                                max_ns=max((r[5] for r in overhead), default=0),
+                                sampler_wall_share=elapsed_ns/(probe_us*1000) if probe_us else None))
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('latency', type=Path, help='extracted kernel.latency.bin')
+    print(json.dumps(profile(parser.parse_args().latency), indent=1))

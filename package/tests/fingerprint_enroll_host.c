@@ -1,1 +1,13 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KI2luY2x1ZGUgPGFzc2VydC5oPgojaW5jbHVkZSA8c3RkaW8uaD4KI2luY2x1ZGUgIi4uLy4uL2RyaXZlcnMvTmF0aXZlVG91Y2hJRC9GaW5nZXJwcmludEVucm9sbC5oIgppbnQgbWFpbih2b2lkKXsKIFNoZW5nRnBFbnJvbGxJZGxlIHM7c2hlbmdfZnBfZW5yb2xsX2FjdGl2aXR5KCZzLDApOwogYXNzZXJ0KCFzaGVuZ19mcF9lbnJvbGxfaWRsZSgmcywyOTk5OSkpO2Fzc2VydChzaGVuZ19mcF9lbnJvbGxfaWRsZSgmcywzMDAwMCkpOwogYXNzZXJ0KCFzaGVuZ19mcF9lbnJvbGxfcmVtYWluaW5nKCZzLDMwMDAwKSk7YXNzZXJ0KCFzaGVuZ19mcF9lbnJvbGxfcmVtYWluaW5nKCZzLDk5OTk5OSkpOwogLy8gQ29udGludWUgZm9yIGFuIGhvdXIsIHdlbGwgYmV5b25kIGJvdGggdGhlIGZvcm1lciA0MC10b3VjaCBhbmQgMzAwcyBjYXBzLgogZm9yKHVuc2lnbmVkIGk9MTtpPD03MjA7aSsrKSB7dWludDY0X3Qgbm93PSh1aW50NjRfdClpKjUwMDA7YXNzZXJ0KCFzaGVuZ19mcF9lbnJvbGxfaWRsZSgmcyxub3cpKTtzaGVuZ19mcF9lbnJvbGxfYWN0aXZpdHkoJnMsbm93KTt9CiBhc3NlcnQoIXNoZW5nX2ZwX2Vucm9sbF9pZGxlKCZzLDM2MDAwMDArMjk5OTkpKTthc3NlcnQoc2hlbmdfZnBfZW5yb2xsX2lkbGUoJnMsMzYwMDAwMCszMDAwMCkpOwogcHV0cygiUEFTUyBlbnJvbGxtZW50IGlkbGUgcmVuZXdhbDogNzIwIHRvdWNoZXMvMWgsIGlkbGUgYm91bmRhcnkgYW5kIGNsYW1wZWQgcmVtYWluaW5nIHRpbWUiKTtyZXR1cm4gMDsKfQo=
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+#include <assert.h>
+#include <stdio.h>
+#include "../../drivers/NativeTouchID/FingerprintEnroll.h"
+int main(void){
+ ShengFpEnrollIdle s;sheng_fp_enroll_activity(&s,0);
+ assert(!sheng_fp_enroll_idle(&s,29999));assert(sheng_fp_enroll_idle(&s,30000));
+ assert(!sheng_fp_enroll_remaining(&s,30000));assert(!sheng_fp_enroll_remaining(&s,999999));
+ // Continue for an hour, well beyond both the former 40-touch and 300s caps.
+ for(unsigned i=1;i<=720;i++) {uint64_t now=(uint64_t)i*5000;assert(!sheng_fp_enroll_idle(&s,now));sheng_fp_enroll_activity(&s,now);}
+ assert(!sheng_fp_enroll_idle(&s,3600000+29999));assert(sheng_fp_enroll_idle(&s,3600000+30000));
+ puts("PASS enrollment idle renewal: 720 touches/1h, idle boundary and clamped remaining time");return 0;
+}

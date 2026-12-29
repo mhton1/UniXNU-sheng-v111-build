@@ -1,1 +1,16 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJIb3N0IEFTYW4vVUJTYW4gdGVzdHMgZm9yIFFjb21UZnRwUXJ0ciwgUWNvbUZhc3RycGNQcm90bywgUWNvbUZhc3RycGNMaXN0ZW5lciwgYW5kIFNoZW5nU2Vuc29yc1Zmcy4iIiIKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCB0ZW1wZmlsZQoKUEtHID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0gLyAncGFja2FnZScKU09VUkNFUyA9IFsndGVzdHMvc2Vuc29yc19mYXN0cnBjX2hvc3QuYycsICdRY29tUXJ0ci5jJ10KCndpdGggdGVtcGZpbGUuVGVtcG9yYXJ5RGlyZWN0b3J5KHByZWZpeD0nc2Vuc29ycy1mYXN0cnBjLWhvc3QtJykgYXMgdG1wOgogICAgYmluYXJ5ID0gUGF0aCh0bXApIC8gJ3NlbnNvcnNfZmFzdHJwY19ob3N0JwogICAgY21kID0gWydjYycsICctc3RkPWMxMScsICctTzInLCAnLWcnLCAnLVdhbGwnLCAnLVdleHRyYScsICctV2Vycm9yJywKICAgICAgICAgICAnLWZzYW5pdGl6ZT1hZGRyZXNzLHVuZGVmaW5lZCcsICctZm5vLW9taXQtZnJhbWUtcG9pbnRlcicsCiAgICAgICAgICAgZictSXtQS0d9JywgKltzdHIoUEtHIC8gcykgZm9yIHMgaW4gU09VUkNFU10sICctbycsIHN0cihiaW5hcnkpXQogICAgc3VicHJvY2Vzcy5ydW4oY21kLCBjaGVjaz1UcnVlKQogICAgc3VicHJvY2Vzcy5ydW4oW3N0cihiaW5hcnkpXSwgY2hlY2s9VHJ1ZSkK
+#!/usr/bin/env python3
+"""Host ASan/UBSan tests for QcomTftpQrtr, QcomFastrpcProto, QcomFastrpcListener, and ShengSensorsVfs."""
+from pathlib import Path
+import subprocess
+import tempfile
+
+PKG = Path(__file__).resolve().parents[1] / 'package'
+SOURCES = ['tests/sensors_fastrpc_host.c', 'QcomQrtr.c']
+
+with tempfile.TemporaryDirectory(prefix='sensors-fastrpc-host-') as tmp:
+    binary = Path(tmp) / 'sensors_fastrpc_host'
+    cmd = ['cc', '-std=c11', '-O2', '-g', '-Wall', '-Wextra', '-Werror',
+           '-fsanitize=address,undefined', '-fno-omit-frame-pointer',
+           f'-I{PKG}', *[str(PKG / s) for s in SOURCES], '-o', str(binary)]
+    subprocess.run(cmd, check=True)
+    subprocess.run([str(binary)], check=True)

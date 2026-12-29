@@ -1,1 +1,44 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJWZXJpZnkgYWN0dWFsIG9yaWdpbmFsLXJ1bnRpbWUgcXVlcmllcyBmcm9tIHRoZSBpbmRlcGVuZGVudCBvd24gcHJvY2Vzcy4iIiIKaW1wb3J0IGhhc2hsaWIKaW1wb3J0IGpzb24KZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCBzdHJ1Y3QKClJPT1Q9UGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV07T1VUPVJPT1QvJ2J1aWxkL2Rpc3BsYXktZW52aXJvbm1lbnQtZGlhZ25vc3RpYycKZGVmIHJlcXVpcmUodmFsdWUscmVhc29uKToKICAgIGlmIG5vdCB2YWx1ZTpyYWlzZSBTeXN0ZW1FeGl0KHJlYXNvbikKZGVmIHNoYShwYXRoKTpyZXR1cm4gaGFzaGxpYi5zaGEyNTYoUGF0aChwYXRoKS5yZWFkX2J5dGVzKCkpLmhleGRpZ2VzdCgpCmJ1aWxkPWpzb24ubG9hZHMoKE9VVC8nYnVpbGQtcmVwb3J0Lmpzb24nKS5yZWFkX3RleHQoKSk7ZGF0YT1qc29uLmxvYWRzKChPVVQvJ2RhdGEtcmVwb3J0Lmpzb24nKS5yZWFkX3RleHQoKSkKcGF0aD1ST09ULydidWlsZC9kYXJ3aW5ib290LW93bmVyLWh2Zi1kaXNwbGF5LWVudmlyb25tZW50LWZpbmFsL2dkYi1zdG9wLmpzb24nO2Q9anNvbi5sb2FkcyhwYXRoLnJlYWRfdGV4dCgpKQpyZXF1aXJlKHNoYShST09ULydraXRzL3NoZW5nL0Rpc3BsYXlFbnZpcm9ubWVudERpYWdub3N0aWMuY3BwJyk9PWJ1aWxkWydzb3VyY2Vfc2hhMjU2J10gYW5kCiAgICAgICAgc2hhKE9VVC8nYWlyLW5hdGl2ZScpPT1idWlsZFsncHJvY2Vzc19zaGEyNTYnXT09ZGF0YVsncHJvY2Vzc19zaGEyNTYnXSBhbmQKICAgICAgICBzaGEoT1VULyd0ZXN0LWlucHV0cy5qc29uJyk9PWJ1aWxkWydtYW5pZmVzdF9zaGEyNTYnXT09ZGF0YVsnbWFuaWZlc3Rfc2hhMjU2J10sCiAgICAgICAgJ0V4YWN0IG93biBxdWVyeSBzb3VyY2UsIHNpZ25lZCBleGVjdXRhYmxlIGFuZCBzdGFnZWQgaW5wdXQgbWFuaWZlc3QnKQpyZXF1aXJlKHNoYShPVVQvJ2NvbXBpbGVyLWRhdGEtMzIuY2RyJyk9PWRhdGFbJ3NoYTI1NiddPT1kWydzY3JhdGNoX2RhdGEnXVsnYWN0dWFsX3NlZWRfc2hhMjU2J10gYW5kCiAgICAgICAgc2hhKE9VVC8nb2ZmbGluZS10cnVzdC5idW5kbGUnKT09YnVpbGRbJ3RydXN0X2J1bmRsZV9zaGEyNTYnXT09ZFsndHJ1c3RfY2FjaGVfYnVuZGxlX3NoYTI1NiddLAogICAgICAgICdBY3R1YWwgRGF0YSBhbmQgZXhwbGljaXQgb3duIHRydXN0IGJ1bmRsZScpCm9yaWdpbmFsPShST09ULydidWlsZC9vcmlnaW5hbC1zdGF0aWMtc3lzdGVtLXRydXN0L29yaWdpbmFsLXN0YXRpYy1zeXN0ZW0uYnVuZGxlJykucmVhZF9ieXRlcygpCnRydXN0PShPVVQvJ29mZmxpbmUtdHJ1c3QuYnVuZGxlJykucmVhZF9ieXRlcygpO29sZD1zdHJ1Y3QudW5wYWNrX2Zyb20oJzwySScsb3JpZ2luYWwsNCk7bmV3PXN0cnVjdC51bnBhY2tfZnJvbSgnPDNJJyx0cnVzdCw0KQpyZXF1aXJlKHN0cnVjdC51bnBhY2tfZnJvbSgnPEknLHRydXN0KVswXT09MyBhbmQKICAgICAgICBbb3JpZ2luYWxbb2xkWzBdOm9sZFsxXV0sb3JpZ2luYWxbb2xkWzFdOl1dPT1bdHJ1c3RbbmV3WzFdOm5ld1syXV0sdHJ1c3RbbmV3WzJdOl1dLAogICAgICAgICdCb3RoIG9yaWdpbmFsIHRydXN0IG1vZHVsZXMgdW5jaGFuZ2VkJykKcmVxdWlyZShub3QgZFsnYm91bmRlZF90aW1lb3V0X2ludGVycnVwdGVkJ10gYW5kIGRbJ3N0b3Bfc3ltYm9sJ109PSdfZXhjZXB0aW9uX3RyaWFnZScgYW5kCiAgICAgICAgZFsnYWN0dWFsX3Byb2Nlc3MnXVsnbmFtZSddPT0nYWlyLW5hdGl2ZScgYW5kIGRbJ2FjdHVhbF9wcm9jZXNzJ11bJ3BpZCddPT0xIGFuZAogICAgICAgIGxlbihkWydlbnRyeV91c2VyX3N0YXRlX2NhbmRpZGF0ZXMnXSk9PTEsJ0FjdHVhbCBvd25lZCBpbnN0cnVtZW50IG9ic2VydmF0aW9uIGJvdW5kYXJ5JykKdT1kWydlbnRyeV91c2VyX3N0YXRlX2NhbmRpZGF0ZXMnXVswXTt2YWx1ZXM9c3RydWN0LnVucGFjaygnPDE2UScsYnl0ZXMuZnJvbWhleCh1WydyZWdpc3Rlcl9tZW1vcnknXVsnMTM6ODAnXVsnYnl0ZXMnXSkpCnJlcXVpcmUoaW50KHVbJ2Nwc3InXSwxNikmMzE9PTAgYW5kIHVbJ2luc3RydWN0aW9uX2J5dGVzJ10uc3RhcnRzd2l0aCgnMDAwMDIwZDQnKSBhbmQKICAgICAgICB2YWx1ZXNbOjZdPT0oMHg0ZDQ3NTE0YiwxLDQwOTYsNDA5NiwxLDEpIGFuZAogICAgICAgIHZhbHVlc1s2OjldPT12YWx1ZXNbMTI6MTVdPT0oMHgzZjgwMDAwMCwweDQwMDAwMDAwLDB4NDBlMDAwMDApIGFuZAogICAgICAgIHZhbHVlc1s5OjEyXT09KDAsMCwwKSBhbmQgdmFsdWVzWzE1XT09MCwKICAgICAgICAnQWN0dWFsIG9yaWdpbmFsIGxpYnJhcnkvZnVuY3Rpb24gbG9va3VwIHN1Y2NlZWRzOyB0aGlzIHByb2Nlc3MgcmVjZWl2ZXMgZWFjaCByZXF1ZXN0ZWQgZGVmYXVsdCBmbG9hdCcpCnJlcXVpcmUoZFsnbmF0aXZlXzRrX21tdV9vYnNlcnZlZCddIGFuZCBkWydvcmlnaW5hbF9hbWZpX3RhYmxlX293bmVyX29ic2VydmVkJ10gYW5kCiAgICAgICAgZFsnb3duZXJfcm9vdF9iaW5kaW5nX2F1ZGl0J11bJ2Jvb3Rfcm9vdF9hY2NlcHRlZCddIGFuZAogICAgICAgIGRbJ2FjdHVhbF9zaWduYXR1cmVfZmFpbHVyZXMnXT09ZGljdChfY3NfdmFsaWRhdGVfcGFnZV9iYWRfaGFzaD0wLF9jc192YWxpZGF0ZV9wYWdlX25vX2hhc2g9MCksCiAgICAgICAgJ09yaWdpbmFsIEFNRkkvcm9vdCBhbmQgbmF0aXZlIDRLIHJlbWFpbiBpbnRhY3QnKQooT1VULydjaGVja3BvaW50Lmpzb24nKS53cml0ZV90ZXh0KGpzb24uZHVtcHMoZGljdChjaGVja3BvaW50X3NoYTI1Nj1zaGEocGF0aCkscHJvY2Vzc19zaGEyNTY9YnVpbGRbJ3Byb2Nlc3Nfc2hhMjU2J10sCiAgICBhY3R1YWxfcXVlcnlfa2V5PSdtYWluLXNjcmVlbi1zY2FsZScscmVxdWVzdGVkX2RlZmF1bHRzPVsxLDIsN10sYWN0dWFsX3Jlc3VsdHM9WzEsMiw3XSwKICAgIHNjb3BlPSdvd24gc2lnbmVkIG9mZmxpbmUgcHJvY2VzcyBvbmx5OyBvcmlnaW5hbCBTcHJpbmdCb2FyZCBhbnN3ZXIgaXMgbm90IHF1YWxpZmllZCBieSB0aGlzIHF1ZXJ5JywKICAgIGNhcGFiaWxpdGllc19vdmVycmlkZGVuPUZhbHNlLG9yaWdpbmFsX2Rlc2t0b3A9RmFsc2UsaGFyZHdhcmVfdGVzdGVkPUZhbHNlKSxpbmRlbnQ9MikrJ1xuJykKcHJpbnQoJ1BBU1M6IG9yaWdpbmFsIE1vYmlsZUdlc3RhbHQgcXVlcmllcyBleGVjdXRlIGFuZCByZXR1cm4gcmVxdWVzdGVkIGRlZmF1bHRzIGluIHRoZSBvd24gc2lnbmVkIHByb2Nlc3MnKQpwcmludCgnVGhpcyBkb2VzIG5vdCBxdWFsaWZ5IHRoZSBvcmlnaW5hbCBTcHJpbmdCb2FyZCBxdWVyeSBvciBzdXBwbHkgYSBkaXNwbGF5IGNhcGFiaWxpdHknKQo=
+#!/usr/bin/env python3
+"""Verify actual original-runtime queries from the independent own process."""
+import hashlib
+import json
+from pathlib import Path
+import struct
+
+ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'build/display-environment-diagnostic'
+def require(value,reason):
+    if not value:raise SystemExit(reason)
+def sha(path):return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+build=json.loads((OUT/'build-report.json').read_text());data=json.loads((OUT/'data-report.json').read_text())
+path=ROOT/'build/darwinboot-owner-hvf-display-environment-final/gdb-stop.json';d=json.loads(path.read_text())
+require(sha(ROOT/'kits/sheng/DisplayEnvironmentDiagnostic.cpp')==build['source_sha256'] and
+        sha(OUT/'air-native')==build['process_sha256']==data['process_sha256'] and
+        sha(OUT/'test-inputs.json')==build['manifest_sha256']==data['manifest_sha256'],
+        'Exact own query source, signed executable and staged input manifest')
+require(sha(OUT/'compiler-data-32.cdr')==data['sha256']==d['scratch_data']['actual_seed_sha256'] and
+        sha(OUT/'offline-trust.bundle')==build['trust_bundle_sha256']==d['trust_cache_bundle_sha256'],
+        'Actual Data and explicit own trust bundle')
+original=(ROOT/'build/original-static-system-trust/original-static-system.bundle').read_bytes()
+trust=(OUT/'offline-trust.bundle').read_bytes();old=struct.unpack_from('<2I',original,4);new=struct.unpack_from('<3I',trust,4)
+require(struct.unpack_from('<I',trust)[0]==3 and
+        [original[old[0]:old[1]],original[old[1]:]]==[trust[new[1]:new[2]],trust[new[2]:]],
+        'Both original trust modules unchanged')
+require(not d['bounded_timeout_interrupted'] and d['stop_symbol']=='_exception_triage' and
+        d['actual_process']['name']=='air-native' and d['actual_process']['pid']==1 and
+        len(d['entry_user_state_candidates'])==1,'Actual owned instrument observation boundary')
+u=d['entry_user_state_candidates'][0];values=struct.unpack('<16Q',bytes.fromhex(u['register_memory']['13:80']['bytes']))
+require(int(u['cpsr'],16)&31==0 and u['instruction_bytes'].startswith('000020d4') and
+        values[:6]==(0x4d47514b,1,4096,4096,1,1) and
+        values[6:9]==values[12:15]==(0x3f800000,0x40000000,0x40e00000) and
+        values[9:12]==(0,0,0) and values[15]==0,
+        'Actual original library/function lookup succeeds; this process receives each requested default float')
+require(d['native_4k_mmu_observed'] and d['original_amfi_table_owner_observed'] and
+        d['owner_root_binding_audit']['boot_root_accepted'] and
+        d['actual_signature_failures']==dict(_cs_validate_page_bad_hash=0,_cs_validate_page_no_hash=0),
+        'Original AMFI/root and native 4K remain intact')
+(OUT/'checkpoint.json').write_text(json.dumps(dict(checkpoint_sha256=sha(path),process_sha256=build['process_sha256'],
+    actual_query_key='main-screen-scale',requested_defaults=[1,2,7],actual_results=[1,2,7],
+    scope='own signed offline process only; original SpringBoard answer is not qualified by this query',
+    capabilities_overridden=False,original_desktop=False,hardware_tested=False),indent=2)+'\n')
+print('PASS: original MobileGestalt queries execute and return requested defaults in the own signed process')
+print('This does not qualify the original SpringBoard query or supply a display capability')

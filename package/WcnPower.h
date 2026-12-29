@@ -1,1 +1,15 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KI2lmbmRlZiBTSEVOR19XQ05fUE9XRVJfSAojZGVmaW5lIFNIRU5HX1dDTl9QT1dFUl9ICiNpZmRlZiBfX2NwbHVzcGx1cwpleHRlcm4gIkMiIHsKI2VuZGlmCmVudW0geyBTSEVOR19XQ05fV0xBTj0wLCBTSEVOR19XQ05fQkxVRVRPT1RIPTEgfTsKLyogT25lIG93bmVyc2hpcCB2b3RlIHBlciByYWRpbywgaWRlbXBvdGVudCB1bnRpbCBwdXQuIFJldHVybiBwb3NpdGl2ZSBlcnJuby4gKi8KaW50IHNoZW5nX3djbl9wb3dlcl9nZXQodW5zaWduZWQgcmFkaW8pOwppbnQgc2hlbmdfd2NuX3Bvd2VyX3B1dCh1bnNpZ25lZCByYWRpbyk7CnVuc2lnbmVkIHNoZW5nX3djbl9wb3dlcl9vd25lcnModm9pZCk7CiNpZmRlZiBfX2NwbHVzcGx1cwp9CiNlbmRpZgojZW5kaWYK
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+#ifndef SHENG_WCN_POWER_H
+#define SHENG_WCN_POWER_H
+#ifdef __cplusplus
+extern "C" {
+#endif
+enum { SHENG_WCN_WLAN=0, SHENG_WCN_BLUETOOTH=1 };
+/* One ownership vote per radio, idempotent until put. Return positive errno. */
+int sheng_wcn_power_get(unsigned radio);
+int sheng_wcn_power_put(unsigned radio);
+unsigned sheng_wcn_power_owners(void);
+#ifdef __cplusplus
+}
+#endif
+#endif

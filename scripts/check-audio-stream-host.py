@@ -1,1 +1,12 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJTdHJlYW0gRE1BIG93bmVyc2hpcCB0ZXN0cywgd2l0aCBBU2FuL1VCU2FuLiBObyBkZXZpY2UgSS9PLiIiIgppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgdGVtcGZpbGUKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCnJvb3QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpwYWNrYWdlID0gcm9vdCAvICdraXRzL3NoZW5nJyBpZiAocm9vdCAvICdraXRzL3NoZW5nJykuaXNfZGlyKCkgZWxzZSByb290IC8gJ3BhY2thZ2UnCndpdGggdGVtcGZpbGUuVGVtcG9yYXJ5RGlyZWN0b3J5KCkgYXMgdGVtcDoKICAgIGV4ZSA9IFBhdGgodGVtcCkgLyAnc3RyZWFtJwogICAgc3VicHJvY2Vzcy5ydW4oWydjYycsICctc3RkPWMxMScsICctV2FsbCcsICctV2V4dHJhJywgJy1XZXJyb3InLCAnLU8xJywgJy1nJywKICAgICAgICAgICAgICAgICAgICAnLWZzYW5pdGl6ZT1hZGRyZXNzLHVuZGVmaW5lZCcsIHN0cihwYWNrYWdlIC8gJ3Rlc3RzL2F1ZGlvX3N0cmVhbV9ob3N0LmMnKSwgJy1vJywgc3RyKGV4ZSldLCBjaGVjaz1UcnVlKQogICAgc3VicHJvY2Vzcy5ydW4oW3N0cihleGUpXSwgY2hlY2s9VHJ1ZSkK
+#!/usr/bin/env python3
+"""Stream DMA ownership tests, with ASan/UBSan. No device I/O."""
+import subprocess
+import tempfile
+from pathlib import Path
+root = Path(__file__).resolve().parents[1]
+package = root / 'kits/sheng' if (root / 'kits/sheng').is_dir() else root / 'package'
+with tempfile.TemporaryDirectory() as temp:
+    exe = Path(temp) / 'stream'
+    subprocess.run(['cc', '-std=c11', '-Wall', '-Wextra', '-Werror', '-O1', '-g',
+                    '-fsanitize=address,undefined', str(package / 'tests/audio_stream_host.c'), '-o', str(exe)], check=True)
+    subprocess.run([str(exe)], check=True)

@@ -1,1 +1,358 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KI2luY2x1ZGUgIlNoZW5nQ3MzNUhhbG8uaCIKI2luY2x1ZGUgIlNoZW5nQ3MzNWw0My5oIgoKc3RhdGljIHVpbnQzMl90IGJlMzIoY29uc3QgdWludDhfdCAqcCkgewogICAgcmV0dXJuICh1aW50MzJfdClwWzBdPDwyNCB8ICh1aW50MzJfdClwWzFdPDwxNiB8ICh1aW50MzJfdClwWzJdPDw4IHwgcFszXTsKfQpzdGF0aWMgaW50IHdpbmRvdyh1aW50MzJfdCBraW5kLCB1aW50MzJfdCAqYmFzZSwgdWludDMyX3QgKnNwYW4sIHVpbnQzMl90ICpzdHJpZGUpIHsKICAgIHN3aXRjaCAoa2luZCkgewogICAgY2FzZSA1OiAqYmFzZT0weDI4MDAwMDA7ICpzcGFuPTB4ODAwMDsgKnN0cmlkZT00OyBicmVhazsKICAgIGNhc2UgNjogKmJhc2U9MHgzNDAwMDAwOyAqc3Bhbj0weDFmZjg7ICpzdHJpZGU9NDsgYnJlYWs7CiAgICBjYXNlIDB4MTA6ICpiYXNlPTB4MzgwMDAwMDsgKnNwYW49MHg0ZmVjOyAqc3RyaWRlPTU7IGJyZWFrOwogICAgY2FzZSAweDExOiAqYmFzZT0weDIwMDAwMDA7ICpzcGFuPTB4NjAwMDsgKnN0cmlkZT0zOyBicmVhazsKICAgIGNhc2UgMHgxMjogKmJhc2U9MHgyYzAwMDAwOyAqc3Bhbj0weDE3ZjQ7ICpzdHJpZGU9MzsgYnJlYWs7CiAgICBkZWZhdWx0OiByZXR1cm4gMDsKICAgIH0KICAgIHJldHVybiAxOwp9CnN0YXRpYyBpbnQgcmVnaW9uKHVpbnQzMl90IGtpbmQsIHVpbnQzMl90IHdvcmQsIHVpbnQzMl90IGJ5dGVzLCB1aW50MzJfdCAqcmVnKSB7CiAgICB1aW50MzJfdCBiYXNlLHNwYW4sc3RyaWRlOwogICAgaWYgKCFyZWcgfHwgIXdpbmRvdyhraW5kLCZiYXNlLCZzcGFuLCZzdHJpZGUpIHx8ICFieXRlcyB8fCAoYnl0ZXMmMykgfHwgd29yZD5VSU5UMzJfTUFYL3N0cmlkZSkgcmV0dXJuIDA7CiAgICB1aW50MzJfdCBvZmZzZXQ9d29yZCpzdHJpZGU7CiAgICBpZiAoc3RyaWRlPT0zKSBvZmZzZXQmPX4zdTsKICAgIGlmICgob2Zmc2V0JjMpIHx8IG9mZnNldD5zcGFuIHx8IGJ5dGVzPnNwYW4tb2Zmc2V0KSByZXR1cm4gMDsKICAgICpyZWc9YmFzZStvZmZzZXQ7cmV0dXJuIDE7Cn0Kc3RhdGljIGludCB2YWxpZF9hbGdvcml0aG0oY29uc3QgQ3MzNUFsZ29yaXRobSAqYSkgewogICAgcmV0dXJuIGEtPmlkICYmIGEtPnhtPD04MTkyICYmIGEtPnhtX3dvcmRzPD04MTkyLWEtPnhtICYmCiAgICAgICAgYS0+eW08PTIwNDYgJiYgYS0+eW1fd29yZHM8PTIwNDYtYS0+eW07Cn0KaW50IGNzMzVfaGFsb19hbGdvcml0aG1zKGNvbnN0IHVpbnQ4X3QgKnAsIHVpbnQzMl90IG4sIENzMzVBbGdvcml0aG1zICpvdXQpIHsKICAgIGlmICghb3V0KSByZXR1cm4gMDsKICAgIG91dC0+Y291bnQ9MDsKICAgIGlmICghcCB8fCBuPDQ0KSByZXR1cm4gMDsKICAgIGNvbnN0IHVpbnQzMl90IGNvdW50PWJlMzIocCszNik7CiAgICBpZiAoIWNvdW50IHx8IGNvdW50PkNTMzVfSEFMT19NQVhfQUxHT1JJVEhNUyB8fCBuIT00NCsyNCpjb3VudCB8fCBiZTMyKHArbi00KSE9MHhiZWRlYWQpIHJldHVybiAwOwogICAgLyogVGhlIGZpcm13YXJlIGl0c2VsZiBvd25zIGFuIGFsZ29yaXRobSByZWdpb24gaW4gYWRkaXRpb24gdG8gbl9hbGdzLiAqLwogICAgQ3MzNUFsZ29yaXRobSBmaXJzdD17YmUzMihwKzEyKSxiZTMyKHArMTYpLGJlMzIocCsyMCksYmUzMihwKzI0KSxiZTMyKHArMjgpLGJlMzIocCszMil9OwogICAgaWYgKCF2YWxpZF9hbGdvcml0aG0oJmZpcnN0KSkgcmV0dXJuIDA7CiAgICBvdXQtPmFsZ29yaXRobXNbMF09Zmlyc3Q7CiAgICBmb3IgKHVpbnQzMl90IGk9MDtpPGNvdW50OysraSkgewogICAgICAgIGNvbnN0IHVpbnQ4X3QgKnE9cCs0MCsyNCppOwogICAgICAgIENzMzVBbGdvcml0aG0gYT17YmUzMihxKSxiZTMyKHErNCksYmUzMihxKzgpLGJlMzIocSsxMiksYmUzMihxKzE2KSxiZTMyKHErMjApfTsKICAgICAgICBpZiAoIXZhbGlkX2FsZ29yaXRobSgmYSkpIHJldHVybiAwOwogICAgICAgIGZvciAodWludDMyX3Qgaj0wO2o8PWk7KytqKSBpZiAob3V0LT5hbGdvcml0aG1zW2pdLmlkPT1hLmlkKSByZXR1cm4gMDsKICAgICAgICBvdXQtPmFsZ29yaXRobXNbaSsxXT1hOwogICAgfQogICAgb3V0LT5jb3VudD1jb3VudCsxO3JldHVybiAxOwp9CmludCBjczM1X2hhbG9fcmVhZF9hbGdvcml0aG1zKGNvbnN0IENzMzVIYWxvSW8gKmlvLCBDczM1QWxnb3JpdGhtcyAqb3V0KSB7CiAgICB1aW50OF90IGJ5dGVzWzQ0KzI0KkNTMzVfSEFMT19NQVhfQUxHT1JJVEhNU107CiAgICBpZiAoIW91dCkgcmV0dXJuIDA7CiAgICBvdXQtPmNvdW50PTA7CiAgICBpZiAoIWlvIHx8ICFpby0+cmVhZCB8fCAhaW8tPnJlYWQoaW8tPmNvbnRleHQsMHgyODAwMDAwLGJ5dGVzLDQwKSkgcmV0dXJuIDA7CiAgICBjb25zdCB1aW50MzJfdCBjb3VudD1iZTMyKGJ5dGVzKzM2KTsKICAgIGlmICghY291bnQgfHwgY291bnQ+Q1MzNV9IQUxPX01BWF9BTEdPUklUSE1TKSByZXR1cm4gMDsKICAgIGNvbnN0IHVpbnQzMl90IHNpemU9NDQrMjQqY291bnQ7CiAgICBmb3IgKHVpbnQzMl90IGF0PTQwO2F0PHNpemU7KSB7CiAgICAgICAgY29uc3QgdWludDMyX3QgdGFrZT1zaXplLWF0PkNTMzVfSEFMT19UUkFOU0ZFUl9CWVRFUz9DUzM1X0hBTE9fVFJBTlNGRVJfQllURVM6c2l6ZS1hdDsKICAgICAgICBpZiAoIWlvLT5yZWFkKGlvLT5jb250ZXh0LDB4MjgwMDAwMCthdCxieXRlcythdCx0YWtlKSkgcmV0dXJuIDA7CiAgICAgICAgYXQrPXRha2U7CiAgICB9CiAgICByZXR1cm4gY3MzNV9oYWxvX2FsZ29yaXRobXMoYnl0ZXMsc2l6ZSxvdXQpOwp9CnN0YXRpYyBjb25zdCBDczM1QWxnb3JpdGhtICpmaW5kKGNvbnN0IENzMzVBbGdvcml0aG1zICp0LCB1aW50MzJfdCBpZCkgewogICAgaWYgKCF0IHx8ICF0LT5jb3VudCB8fCB0LT5jb3VudD5DUzM1X0hBTE9fTUFYX0FMR09SSVRITVMrMSkgcmV0dXJuIDA7CiAgICBmb3IgKHVpbnQzMl90IGk9MDtpPHQtPmNvdW50OysraSkgaWYgKHQtPmFsZ29yaXRobXNbaV0uaWQ9PWlkKSByZXR1cm4gJnQtPmFsZ29yaXRobXNbaV07CiAgICByZXR1cm4gMDsKfQppbnQgY3MzNV9oYWxvX2NvZWZmaWNpZW50X3JlZ2lzdGVyKGNvbnN0IENzMzVBbGdvcml0aG1zICp0LCBjb25zdCBDczM1Q29lZmZpY2llbnQgKmMsIHVpbnQzMl90ICpyZWcpIHsKICAgIGlmICghYyB8fCAhYy0+ZGF0YSB8fCAhYy0+Ynl0ZXMgfHwgKGMtPmJ5dGVzJjMpIHx8IChjLT5vZmZzZXQmMykpIHJldHVybiAwOwogICAgY29uc3QgQ3MzNUFsZ29yaXRobSAqYT1maW5kKHQsYy0+YWxnb3JpdGhtKTsKICAgIGlmICghYSB8fCAhdmFsaWRfYWxnb3JpdGhtKGEpIHx8IGMtPmtpbmQ9PTB4MTAgfHwgKGMtPnZlcnNpb24+PjgpIT1hLT52ZXJzaW9uKSByZXR1cm4gMDsKICAgIHVpbnQzMl90IGJhc2Usc3BhbixzdHJpZGU7CiAgICBpZiAoIXdpbmRvdyhjLT5raW5kLCZiYXNlLCZzcGFuLCZzdHJpZGUpKSByZXR1cm4gMDsKICAgIGNvbnN0IGludCB4bT1jLT5raW5kPT01IHx8IGMtPmtpbmQ9PTB4MTE7CiAgICBjb25zdCB1aW50MzJfdCB3b3JkPXhtP2EtPnhtOmEtPnltLCB3b3Jkcz14bT9hLT54bV93b3JkczphLT55bV93b3JkczsKICAgIGlmICghd29yZHMgfHwgd29yZHM+VUlOVDMyX01BWC9zdHJpZGUpIHJldHVybiAwOwogICAgdWludDMyX3Qgc3RhcnQ7CiAgICBpZiAoIXJlZ2lvbihjLT5raW5kLHdvcmQsNCwmc3RhcnQpKSByZXR1cm4gMDsKICAgIC8qIFBhY2tlZCBiYXNlcyBhcmUgcm91bmRlZCBkb3duLiBDb3VudCB0aGF0IGxlYWRpbmcgYWxpZ25tZW50IG9ubHkgd2l0aGluCiAgICAgKiB0aGUgcGh5c2ljYWwgYWxnb3JpdGhtIHdpbmRvdzsgcHJlc2VydmUgV01EUidzIGJ5dGUtb2Zmc2V0IHNlbWFudGljcy4gKi8KICAgIGNvbnN0IHVpbnQzMl90IGF2YWlsYWJsZT13b3JkcypzdHJpZGUrKHdvcmQqc3RyaWRlLShzdGFydC1iYXNlKSk7CiAgICBpZiAoYy0+b2Zmc2V0PmF2YWlsYWJsZSB8fCBjLT5ieXRlcz5hdmFpbGFibGUtYy0+b2Zmc2V0IHx8CiAgICAgICAgYy0+b2Zmc2V0PnNwYW4tKHN0YXJ0LWJhc2UpIHx8IGMtPmJ5dGVzPnNwYW4tKHN0YXJ0LWJhc2UpLWMtPm9mZnNldCkgcmV0dXJuIDA7CiAgICBpZiAoIXJlZykgcmV0dXJuIDA7CiAgICAqcmVnPXN0YXJ0K2MtPm9mZnNldDtyZXR1cm4gMTsKfQppbnQgY3MzNV9oYWxvX2NvbnRyb2xfcmVnaXN0ZXIoY29uc3QgQ3MzNUFsZ29yaXRobXMgKnQsIGNvbnN0IENzMzVDb250cm9sICpjLCB1aW50MzJfdCAqcmVnKSB7CiAgICBpZiAoIWMgfHwgKGMtPmtpbmQhPTUgJiYgYy0+a2luZCE9NikgfHwgIWMtPmJ5dGVzIHx8IChjLT5ieXRlcyYzKSkgcmV0dXJuIDA7CiAgICBjb25zdCBDczM1QWxnb3JpdGhtICphPWZpbmQodCxjLT5hbGdvcml0aG0pOwogICAgaWYgKCFhIHx8ICF2YWxpZF9hbGdvcml0aG0oYSkpIHJldHVybiAwOwogICAgY29uc3QgdWludDMyX3QgYmFzZT1jLT5raW5kPT01P2EtPnhtOmEtPnltLCB3b3Jkcz1jLT5raW5kPT01P2EtPnhtX3dvcmRzOmEtPnltX3dvcmRzOwogICAgaWYgKGMtPndvcmRzPndvcmRzIHx8IGMtPmJ5dGVzLzQ+d29yZHMtYy0+d29yZHMpIHJldHVybiAwOwogICAgcmV0dXJuIHJlZ2lvbihjLT5raW5kLGJhc2UrYy0+d29yZHMsYy0+Ynl0ZXMscmVnKTsKfQpzdGF0aWMgaW50IHZhbGlkX3NlZ21lbnQoY29uc3QgQ3MzNUZpcm13YXJlU2VnbWVudCAqcykgewogICAgaWYgKCFzLT5kYXRhIHx8ICFzLT5ieXRlcyB8fCAocy0+Ynl0ZXMmMykgfHwgKHMtPnJlZyYzKSkgcmV0dXJuIDA7CiAgICBjb25zdCB1aW50MzJfdCB0eXBlc1tdPXs1LDYsMHgxMCwweDExLDB4MTJ9OwogICAgZm9yICh1bnNpZ25lZCBpPTA7aTw1OysraSkgewogICAgICAgIHVpbnQzMl90IGJhc2Usc3BhbixzdHJpZGU7d2luZG93KHR5cGVzW2ldLCZiYXNlLCZzcGFuLCZzdHJpZGUpOwogICAgICAgIGlmIChzLT5yZWc+PWJhc2UgJiYgcy0+cmVnLWJhc2U8PXNwYW4gJiYgcy0+Ynl0ZXM8PXNwYW4tKHMtPnJlZy1iYXNlKSkgcmV0dXJuIDE7CiAgICB9CiAgICByZXR1cm4gMDsKfQpzdGF0aWMgaW50IHdyaXRlX3NwYW4oY29uc3QgQ3MzNUhhbG9JbyAqaW8sdWludDMyX3QgcmVnLGNvbnN0IHVpbnQ4X3QgKmRhdGEsdWludDMyX3QgbikgewogICAgZm9yICh1aW50MzJfdCBhdD0wO2F0PG47KSB7CiAgICAgICAgY29uc3QgdWludDMyX3QgdGFrZT1uLWF0PkNTMzVfSEFMT19UUkFOU0ZFUl9CWVRFUz9DUzM1X0hBTE9fVFJBTlNGRVJfQllURVM6bi1hdDsKICAgICAgICBpZiAoIWlvLT53cml0ZShpby0+Y29udGV4dCxyZWcrYXQsZGF0YSthdCx0YWtlKSkgcmV0dXJuIDA7CiAgICAgICAgYXQrPXRha2U7CiAgICB9CiAgICByZXR1cm4gMTsKfQppbnQgY3MzNV9oYWxvX3ByZWxvYWQoY29uc3QgQ3MzNUhhbG9JbyAqaW8sY29uc3QgU2hlbmdTdG9ja0F1ZGlvICpzLHVuc2lnbmVkIGFtcCxDczM1QWxnb3JpdGhtcyAqdCkgewogICAgaWYgKHQpIHQtPmNvdW50PTA7CiAgICBpZiAoIXQgfHwgIWlvIHx8ICFpby0+cmVhZCB8fCAhaW8tPndyaXRlIHx8ICFzIHx8ICFzLT5hdmFpbGFibGUgfHwgYW1wPj02IHx8CiAgICAgICAgIXMtPmZpcm13YXJlIHx8ICFzLT5maXJtd2FyZV9jb3VudCB8fCBzLT5maXJtd2FyZV9jb3VudD4xMDI0IHx8CiAgICAgICAgIXMtPmFtcHNbYW1wXS5jb2VmZmljaWVudHMgfHwgIXMtPmFtcHNbYW1wXS5jb3VudCB8fCBzLT5hbXBzW2FtcF0uY291bnQ+NDA5NikgcmV0dXJuIDA7CiAgICBmb3IgKHVpbnQzMl90IGk9MDtpPHMtPmZpcm13YXJlX2NvdW50OysraSkgaWYgKCF2YWxpZF9zZWdtZW50KHMtPmZpcm13YXJlK2kpKSByZXR1cm4gMDsKICAgIHVpbnQ4X3Qgc3RhdGVbNF07CiAgICBpZiAoIWlvLT5yZWFkKGlvLT5jb250ZXh0LDB4MmJjMTAwMCxzdGF0ZSw0KSB8fCAoYmUzMihzdGF0ZSkmMSkgfHwKICAgICAgICAhaW8tPnJlYWQoaW8tPmNvbnRleHQsMHgyOTAwLHN0YXRlLDQpIHx8ICEoYmUzMihzdGF0ZSkmMikpIHJldHVybiAwOwogICAgZm9yICh1aW50MzJfdCBpPTA7aTxzLT5maXJtd2FyZV9jb3VudDsrK2kpIHsKICAgICAgICBjb25zdCBDczM1RmlybXdhcmVTZWdtZW50ICpmPXMtPmZpcm13YXJlK2k7CiAgICAgICAgaWYgKCF3cml0ZV9zcGFuKGlvLGYtPnJlZyxmLT5kYXRhLGYtPmJ5dGVzKSkgcmV0dXJuIDA7CiAgICB9CiAgICBpZiAoIWNzMzVfaGFsb19yZWFkX2FsZ29yaXRobXMoaW8sdCkpIHJldHVybiAwOwogICAgLyogUmVzb2x2ZSBldmVyeSByZWxvY2F0aW9uIGJlZm9yZSBhcHBseWluZyBhbnkgY29lZmZpY2llbnQuICovCiAgICBmb3IgKHVpbnQzMl90IGk9MDtpPHMtPmFtcHNbYW1wXS5jb3VudDsrK2kpIHsKICAgICAgICB1aW50MzJfdCByZWc7CiAgICAgICAgaWYgKCFjczM1X2hhbG9fY29lZmZpY2llbnRfcmVnaXN0ZXIodCxzLT5hbXBzW2FtcF0uY29lZmZpY2llbnRzK2ksJnJlZykpIHt0LT5jb3VudD0wO3JldHVybiAwO30KICAgIH0KICAgIGZvciAodWludDMyX3QgaT0wO2k8cy0+YW1wc1thbXBdLmNvdW50OysraSkgewogICAgICAgIGNvbnN0IENzMzVDb2VmZmljaWVudCAqYz1zLT5hbXBzW2FtcF0uY29lZmZpY2llbnRzK2k7dWludDMyX3QgcmVnOwogICAgICAgIGlmICghY3MzNV9oYWxvX2NvZWZmaWNpZW50X3JlZ2lzdGVyKHQsYywmcmVnKSB8fCAhd3JpdGVfc3BhbihpbyxyZWcsYy0+ZGF0YSxjLT5ieXRlcykpIHt0LT5jb3VudD0wO3JldHVybiAwO30KICAgIH0KICAgIHJldHVybiAxOwp9CgovKiBSZWdpc3RlciBwcm90b2NvbCBmcm9tIHRoZSBtYW51ZmFjdHVyZXIncyBzaGVuZy11LW9zcyBDUzM1TDQzIGRyaXZlci4KICogUnVudGltZSBjb250cm9sIGxvY2F0aW9ucyBhbHdheXMgY29tZSBmcm9tIHRoZSBsb2FkZWQgZmlybXdhcmUncyBtZXRhZGF0YQogKiBhbmQgYWxnb3JpdGhtIHRhYmxlLCByYXRoZXIgdGhhbiBjb21waWxlZC1pbiBYTSBhZGRyZXNzZXMuICovCiNkZWZpbmUgSEFMT19DT1JFIDB4MmJjMTAwMHUKI2RlZmluZSBIQUxPX1NPRlRfUkVTRVQgMHgyYjgwMDEwdQojZGVmaW5lIEhBTE9fTVBVX0xPQ0sgMHgyYmMzMTQwdQojZGVmaW5lIEhBTE9fTUJPWCAweDEzMDIwdQovKiBIQUxPIG9wZXJhdGlvbnMgaGF2ZSBvbmUgc2VyaWFsaXplZCBhdWRpby10aHJlYWQgb3duZXIuIENvcHkgdGhlIGxhc3QKICogdHJhbnNhY3Rpb24gaW50byB0aGUgZmFpbGluZyBydW50aW1lIGJlZm9yZSBjbGVhbnVwIGNoYW5nZXMgcmVnaXN0ZXJzLiAqLwpzdGF0aWMgdWludDMyX3QgbGFzdF9yZWcsIGxhc3RfdmFsdWUsIGxhc3RfaW87CnN0YXRpYyBpbnQgcmVhZF93b3JkKGNvbnN0IENzMzVIYWxvSW8gKmlvLCB1aW50MzJfdCByZWcsIHVpbnQzMl90ICp2YWx1ZSkgewogICAgdWludDhfdCBiWzRdOwogICAgbGFzdF9yZWc9cmVnOyBsYXN0X3ZhbHVlPTA7IGxhc3RfaW89MjsKICAgIGlmICghaW8tPnJlYWQoaW8tPmNvbnRleHQscmVnLGIsNCkpIHJldHVybiAwOwogICAgKnZhbHVlPWJlMzIoYik7IGxhc3RfdmFsdWU9KnZhbHVlOyBsYXN0X2lvPTE7IHJldHVybiAxOwp9CnN0YXRpYyBpbnQgd3JpdGVfd29yZChjb25zdCBDczM1SGFsb0lvICppbywgdWludDMyX3QgcmVnLCB1aW50MzJfdCB2YWx1ZSkgewogICAgY29uc3QgdWludDhfdCBiW109eyh1aW50OF90KSh2YWx1ZT4+MjQpLCh1aW50OF90KSh2YWx1ZT4+MTYpLCh1aW50OF90KSh2YWx1ZT4+OCksKHVpbnQ4X3QpdmFsdWV9OwogICAgY29uc3QgaW50IG9rPWlvLT53cml0ZShpby0+Y29udGV4dCxyZWcsYiw0KTsKICAgIGxhc3RfcmVnPXJlZzsgbGFzdF92YWx1ZT12YWx1ZTsgbGFzdF9pbz1vaz8zOjQ7IHJldHVybiBvazsKfQpzdGF0aWMgaW50IHVwZGF0ZV93b3JkKGNvbnN0IENzMzVIYWxvSW8gKmlvLCB1aW50MzJfdCByZWcsIHVpbnQzMl90IG1hc2ssIHVpbnQzMl90IHZhbHVlKSB7CiAgICB1aW50MzJfdCBvbGQ7CiAgICByZXR1cm4gcmVhZF93b3JkKGlvLHJlZywmb2xkKSAmJiB3cml0ZV93b3JkKGlvLHJlZywob2xkJn5tYXNrKXwodmFsdWUmbWFzaykpOwp9CnN0YXRpYyBpbnQgdmFsaWRfaW8oY29uc3QgQ3MzNUhhbG9JbyAqaW8pIHtyZXR1cm4gaW8gJiYgaW8tPnJlYWQgJiYgaW8tPndyaXRlICYmIGlvLT5kZWxheV9tczt9CnN0YXRpYyBpbnQgZXF1YWxfbmFtZShjb25zdCBjaGFyICphLCBjb25zdCBjaGFyICpiKSB7CiAgICBpZiAoIWEgfHwgIWIpIHJldHVybiAwOwogICAgZm9yICh1bnNpZ25lZCBpPTA7aTw2NDsrK2kpIHtpZiAoYVtpXSE9YltpXSkgcmV0dXJuIDA7aWYgKCFhW2ldKSByZXR1cm4gMTt9CiAgICByZXR1cm4gMDsKfQpzdGF0aWMgY29uc3QgQ3MzNUNvbnRyb2wgKmNvbnRyb2woY29uc3QgU2hlbmdTdG9ja0F1ZGlvICpzLCBjb25zdCBjaGFyICpuYW1lLCB1aW50MzJfdCBhbGdvcml0aG0pIHsKICAgIGlmICghcyB8fCAhcy0+Y29udHJvbHMgfHwgIXMtPmNvbnRyb2xfY291bnQgfHwgcy0+Y29udHJvbF9jb3VudD40MDk2KSByZXR1cm4gMDsKICAgIGNvbnN0IENzMzVDb250cm9sICpmb3VuZD0wOwogICAgZm9yICh1aW50MzJfdCBpPTA7aTxzLT5jb250cm9sX2NvdW50OysraSkgewogICAgICAgIGNvbnN0IENzMzVDb250cm9sICpjPXMtPmNvbnRyb2xzK2k7CiAgICAgICAgaWYgKCFlcXVhbF9uYW1lKGMtPm5hbWUsbmFtZSkgfHwgYy0+YWxnb3JpdGhtIT1hbGdvcml0aG0pIGNvbnRpbnVlOwogICAgICAgIGlmIChmb3VuZCB8fCBjLT5raW5kIT01IHx8IGMtPmJ5dGVzIT00KSByZXR1cm4gMDsKICAgICAgICBmb3VuZD1jOwogICAgfQogICAgcmV0dXJuIGZvdW5kOwp9CnN0YXRpYyBpbnQgcmVzb2x2ZV9jb250cm9scyhjb25zdCBTaGVuZ1N0b2NrQXVkaW8gKnMsIENzMzVIYWxvUnVudGltZSAqciwgaW50IHJlc29sdmUpIHsKICAgIHN0YXRpYyBjb25zdCBjaGFyICpjb25zdCBuYW1lc1tdPXsiSEFMT19TVEFURSIsIkFVRElPX1NUQVRFIiwiRVJST1IiLCJBTExPV19BQ1RfQk9PVCIsIkNBTF9BTUJJRU5UIiwiSU5QX0NORF9DSF9CQUwifTsKICAgIGNvbnN0IHVpbnQzMl90IGFsZ29yaXRobXNbXT17MHgxODIwZDYsMHg1ZjIxMiwweDVmMjEyLDB4NWYyMjQsMHg1ZjIxMCwweDVmMjBlfTsKICAgIHVpbnQzMl90ICpjb25zdCByZWdzW109eyZyLT5oYWxvLCZyLT5hdWRpbywmci0+ZXJyb3IsJnItPmFsbG93X2Jvb3QsJnItPmFtYmllbnQsJnItPmJhbGFuY2V9OwogICAgZm9yICh1bnNpZ25lZCBpPTA7aTw2OysraSkgewogICAgICAgIGNvbnN0IENzMzVDb250cm9sICpjPWNvbnRyb2wocyxuYW1lc1tpXSxhbGdvcml0aG1zW2ldKTsKICAgICAgICBpZiAoIWMgfHwgKHJlc29sdmUgJiYgIWNzMzVfaGFsb19jb250cm9sX3JlZ2lzdGVyKCZyLT5hbGdvcml0aG1zLGMscmVnc1tpXSkpKSByZXR1cm4gMDsKICAgIH0KICAgIGlmIChyZXNvbHZlKSBmb3IgKHVuc2lnbmVkIGk9MDtpPDY7KytpKSBmb3IgKHVuc2lnbmVkIGo9MDtqPGk7KytqKSBpZiAoKnJlZ3NbaV09PSpyZWdzW2pdKSByZXR1cm4gMDsKICAgIHJldHVybiAxOwp9CmludCBjczM1X2hhbG9fc2h1dGRvd24oY29uc3QgQ3MzNUhhbG9JbyAqaW8sIENzMzVIYWxvUnVudGltZSAqcikgewogICAgaWYgKCFyIHx8ICF2YWxpZF9pbyhpbykpIHJldHVybiAwOwogICAgY29uc3QgaW50IHBvaXNvbmVkPXItPnBoYXNlPT1DczM1SGFsb1BvaXNvbmVkOwogICAgaW50IG9rPTE7CiAgICAvKiBBIGZhaWxlZCBtdXRlIG11c3Qgbm90IHByZXZlbnQgZGlzYWJsaW5nIHRoZSBhbXBsaWZpZXIgb3IgdGhlIGNvcmUuICovCiAgICBpZiAoIXVwZGF0ZV93b3JkKGlvLENTMzVfREFDUENNMV9JTlBVVCwweDNmLDApKSBvaz0wOwogICAgaWYgKCF1cGRhdGVfd29yZChpbyxDUzM1X0JMT0NLX0VOQUJMRVMsMSwwKSkgb2s9MDsKICAgIGlvLT5kZWxheV9tcyhpby0+Y29udGV4dCwyKTsKICAgIGlmICghd3JpdGVfd29yZChpbyxDUzM1X0dMT0JBTF9FTkFCTEVTLDApKSBvaz0wOwogICAgaWYgKCF1cGRhdGVfd29yZChpbyxIQUxPX0NPUkUsMSwwKSkgb2s9MDsKICAgIGlmICghdXBkYXRlX3dvcmQoaW8sSEFMT19TT0ZUX1JFU0VULDEsMSkpIG9rPTA7CiAgICBpZiAoIXVwZGF0ZV93b3JkKGlvLENTMzVfQVNQX0VOQUJMRVMxLDB4MzAwMGYsMCkpIG9rPTA7CiAgICBpZiAoIXVwZGF0ZV93b3JkKGlvLENTMzVfQkxPQ0tfRU5BQkxFUywweDM3MDAsMCkpIG9rPTA7CiAgICAvKiBSZS1sb2NrIE1QVSBldmVuIGlmIGNvbmZpZ3VyYXRpb24gZmFpbGVkIHdoaWxlIGl0cyBrZXkgd2FzIG9wZW4uICovCiAgICBpZiAoIXdyaXRlX3dvcmQoaW8sSEFMT19NUFVfTE9DSywwKSkgb2s9MDsKICAgIHItPmFsZ29yaXRobXMuY291bnQ9MDsKICAgIHItPnBoYXNlPW9rICYmICFwb2lzb25lZD9DczM1SGFsb0lkbGU6Q3MzNUhhbG9Qb2lzb25lZDsKICAgIHJldHVybiBvayAmJiAhcG9pc29uZWQ7Cn0Kc3RhdGljIGludCBmYWlsZWQoY29uc3QgQ3MzNUhhbG9JbyAqaW8sIENzMzVIYWxvUnVudGltZSAqcikgewogICAgci0+ZmF1bHRfcmVnPWxhc3RfcmVnOyByLT5mYXVsdF92YWx1ZT1sYXN0X3ZhbHVlOyByLT5mYXVsdF9pbz1sYXN0X2lvOyByLT5mYXVsdF9waGFzZT1yLT5waGFzZTsKICAgIC8qIFN0YXJ0dXAgaXMgc3RpbGwgQU1QX0VOPTAvUENNIFplcm8uIENhcHR1cmUgY2xvY2svcmVzZXQgZXZpZGVuY2Ugb25seQogICAgICogaGVyZTsgYXVkaWJsZSBmYXVsdHMgbXVzdCBnbyBzdHJhaWdodCB0byBzaHV0ZG93biB3aXRob3V0IGV4dHJhIEkvTy4gKi8KICAgIGlmIChyLT5waGFzZT09Q3MzNUhhbG9Mb2FkZWQpIHsKICAgICAgICBjb25zdCB1aW50MzJfdCByZWdzW109e0hBTE9fQ09SRSxIQUxPX1NPRlRfUkVTRVQsMHgyOTAwLDB4MjkwYywKICAgICAgICAgICAgQ1MzNV9SRUZDTEtfSU5QVVQsQ1MzNV9BU1BfRU5BQkxFUzEsQ1MzNV9CTE9DS19FTkFCTEVTLENTMzVfR0xPQkFMX0VOQUJMRVMsCiAgICAgICAgICAgIENTMzVfSVJRMV9FSU5UXzEsQ1MzNV9JUlExX0VJTlRfMiwweDEwMDE4LDB4MmI4MDAwMCwKICAgICAgICAgICAgMHgyYmMzMTA0LDB4MmJjMzEwYywweDJiYzMxMTQsMHgyYmM3MDA4LAogICAgICAgICAgICAweDJiYzMxMDAsMHgyYmMzMTA4LDB4MmJjMzExMCwweDJiYzMwMDAsMHgyYmMzMDA0LDB4MmJjMzAwOCwweDI1ZTIwNDAsMHgyNWUyMDQ0fTsKICAgICAgICBmb3IgKHVuc2lnbmVkIGk9MDtpPDI0OysraSkgewogICAgICAgICAgICB1aW50OF90IGJ5dGVzWzRdOyByLT5mYXVsdF9od1tpXT1VSU5UMzJfTUFYOwogICAgICAgICAgICBpZiAoaW8tPnJlYWQoaW8tPmNvbnRleHQscmVnc1tpXSxieXRlcyw0KSkgci0+ZmF1bHRfaHdbaV09YmUzMihieXRlcyk7CiAgICAgICAgfQogICAgfQogICAgci0+cGhhc2U9Q3MzNUhhbG9Qb2lzb25lZDsKICAgICh2b2lkKWNzMzVfaGFsb19zaHV0ZG93bihpbyxyKTtyZXR1cm4gMDsKfQpzdGF0aWMgaW50IGhlYWx0aHkoY29uc3QgQ3MzNUhhbG9JbyAqaW8sIGNvbnN0IENzMzVIYWxvUnVudGltZSAqcikgewogICAgdWludDMyX3QgdjsKICAgIGlmICghKHJlYWRfd29yZChpbyxIQUxPX0NPUkUsJnYpICYmICh2JjEpICYmIHJlYWRfd29yZChpbyxyLT5oYWxvLCZ2KSAmJiB2PT0yICYmCiAgICAgICAgcmVhZF93b3JkKGlvLHItPmVycm9yLCZ2KSAmJiAhdiAmJgogICAgICAgIHJlYWRfd29yZChpbyxDUzM1X0lSUTFfRUlOVF8xLCZ2KSAmJiAhKHYmQ1MzNV9FSU5UMV9FUlJPUlMpICYmCiAgICAgICAgcmVhZF93b3JkKGlvLDB4MTAwMTgsJnYpICYmICEodiYweGMxKSkpIHJldHVybiAwOyAvLyBOTUksIE1QVSwgc3RyZWFtIGFyYml0ZXIKICAgIC8vIE1hbnVmYWN0dXJlciBjaGVja19kc3BfcmVncyBhbHNvIHJlcXVpcmVzIGFsbCBmb3VyIGZhdWx0IHNjcmF0Y2ggd29yZHMKICAgIC8vIHRvIGJlIHplcm87IGEgc3RhYmxlIEhBTE9fU1RBVEUgYWxvbmUgY2Fubm90IHF1YWxpZnkgYSBmYXVsdGVkIGNvcmUuCiAgICBmb3IgKHVuc2lnbmVkIGk9MDtpPDQ7KytpKSBpZiAoIXJlYWRfd29yZChpbywweDJiODA1YzB1KzgqaSwmdikgfHwgdikgcmV0dXJuIDA7CiAgICByZXR1cm4gMTsKfQppbnQgY3MzNV9oYWxvX2xvYWQoY29uc3QgQ3MzNUhhbG9JbyAqaW8sIGNvbnN0IFNoZW5nU3RvY2tBdWRpbyAqcywgdW5zaWduZWQgYW1wLCBDczM1SGFsb1J1bnRpbWUgKnIpIHsKICAgIGlmICghciB8fCByLT5waGFzZSE9Q3MzNUhhbG9JZGxlIHx8ICF2YWxpZF9pbyhpbykgfHwgIXMgfHwgIXMtPmF2YWlsYWJsZSB8fCBhbXA+PTYgfHwKICAgICAgICAhcmVzb2x2ZV9jb250cm9scyhzLHIsMCkgfHwgcy0+YW1wc1thbXBdLnR4X21hc2s+MTUpIHJldHVybiAwOwogICAgci0+dHhfbWFzaz1zLT5hbXBzW2FtcF0udHhfbWFzazsKICAgIHVpbnQzMl90IHY7CiAgICBpZiAoIXJlYWRfd29yZChpbyxDUzM1X0JMT0NLX0VOQUJMRVMsJnYpIHx8ICh2JjEpIHx8CiAgICAgICAgIXJlYWRfd29yZChpbyxDUzM1X0RBQ1BDTTFfSU5QVVQsJnYpIHx8ICh2JjB4M2YpIHx8CiAgICAgICAgLyogTWFudWZhY3R1cmVyIGNvbGQtc3RhcnQgYmFzZWxpbmUgKGNzMzVsNDNfZHNwX3Jlc2V0KTogc3RvcHBlZDB4ODAsCiAgICAgICAgICogdGhlbiBydW4weDI4MS4gS2VlcCB0aGUgYm9hcmQtc3BlY2lmaWMgY29yZSBjb25maWd1cmF0aW9uLiAqLwogICAgICAgICF3cml0ZV93b3JkKGlvLEhBTE9fQ09SRSwweDgwKSB8fCAhdXBkYXRlX3dvcmQoaW8sSEFMT19TT0ZUX1JFU0VULDEsMSkgfHwKICAgICAgICAhdXBkYXRlX3dvcmQoaW8sMHgyOTAwLDIsMikgfHwgIWNzMzVfaGFsb19wcmVsb2FkKGlvLHMsYW1wLCZyLT5hbGdvcml0aG1zKSB8fAogICAgICAgICFyZXNvbHZlX2NvbnRyb2xzKHMsciwxKSkgcmV0dXJuIGZhaWxlZChpbyxyKTsKICAgIC8qIFN0b2NrIHN0YXJ0dXAgZGVmYXVsdCwgbm90IGEgZmFicmljYXRlZCBmYWN0b3J5IHJlc2lzdGFuY2UvY2hlY2tzdW0uCiAgICAgKiBQZXItdW5pdCBDQUxfUl9TRUwgcmVtYWlucyBpbiB0aGUgc2VsZWN0ZWQgY29lZmZpY2llbnRzIHVubGVzcyBnZW51aW5lCiAgICAgKiBkZXZpY2UgY2FsaWJyYXRpb24gaGFzIGJlZW4gc3VwcGxpZWQgYnkgaXRzIG93bmVyLiAqLwogICAgLyogSEFMT19TVEFURSBpcyB3cml0YWJsZSBtZXRhZGF0YS4gQ2xlYXIgdGhlIHByaW9yIGdlbmVyYXRpb24gc28gYSBzdGFsZQogICAgICogdmFsdWUgb2YgMiBjYW5ub3QgcXVhbGlmeSBhIGNvcmUgdGhhdCBmYWlsZWQgdG8gZXhlY3V0ZSBhZnRlciByZXNldC4gKi8KICAgIGlmICghd3JpdGVfd29yZChpbyxyLT5oYWxvLDApIHx8ICF3cml0ZV93b3JkKGlvLHItPmFtYmllbnQsMzApKSByZXR1cm4gZmFpbGVkKGlvLHIpOwogICAgci0+cGhhc2U9Q3MzNUhhbG9Mb2FkZWQ7cmV0dXJuIDE7Cn0KaW50IGNzMzVfaGFsb19zdGFydChjb25zdCBDczM1SGFsb0lvICppbywgQ3MzNUhhbG9SdW50aW1lICpyKSB7CiAgICBpZiAoIXIgfHwgIXZhbGlkX2lvKGlvKSB8fCByLT5waGFzZSE9Q3MzNUhhbG9Mb2FkZWQpIHJldHVybiAwOwogICAgdWludDMyX3QgdjsKICAgIGlmICghcmVhZF93b3JkKGlvLENTMzVfQkxPQ0tfRU5BQkxFUywmdikgfHwgKHYmMSkgfHwKICAgICAgICAhcmVhZF93b3JkKGlvLENTMzVfREFDUENNMV9JTlBVVCwmdikgfHwgKHYmMHgzZikgfHwKICAgICAgICAhcmVhZF93b3JkKGlvLEhBTE9fQ09SRSwmdikgfHwgKHYmMSkgfHwgIXdyaXRlX3dvcmQoaW8sci0+aGFsbywwKSB8fAogICAgICAgIC8qIEdMT0JBTF9FTiBicmluZ3MgdGhlIGNsb2NrL3Bvd2VyIHN0YXRlIG1hY2hpbmUgb3V0IG9mIHN0YW5kYnkuCiAgICAgICAgICogQU1QX0VOIHJlbWFpbnMgY2xlYXIgYW5kIFBDTSBaZXJvOiBubyBzcGVha2VyIG91dHB1dCBpcyBlbmFibGVkLgogICAgICAgICAqIEVzdGFibGlzaCB0aGUgYWN0aXZlIGRvbWFpbiBiZWZvcmUgcXVhbGlmeWluZyBIQUxPLiAqLwogICAgICAgICF1cGRhdGVfd29yZChpbyxDUzM1X0FTUF9FTkFCTEVTMSwweDMwMDBmLDB4MzAwMDB8ci0+dHhfbWFzaykgfHwKICAgICAgICAhdXBkYXRlX3dvcmQoaW8sQ1MzNV9CTE9DS19FTkFCTEVTLDB4MzcwMCwweDM3MDApIHx8CiAgICAgICAgIXdyaXRlX3dvcmQoaW8sQ1MzNV9HTE9CQUxfRU5BQkxFUywxKSkgcmV0dXJuIGZhaWxlZChpbyxyKTsKICAgIC8qIENvbmZpZ3VyZSBwZXJtaXNzaW9ucyBpbiB0aGUgbGl2ZSBjbG9jay9wb3dlciBkb21haW4gaW1tZWRpYXRlbHkgYmVmb3JlCiAgICAgKiBjb3JlIGV4ZWN1dGlvbiwgYXMgd21faGFsb19jb25maWd1cmVfbXB1IGRvZXMgaW4gdGhlIG9yaWdpbmFsIHN0YXJ0IHBhdGguCiAgICAgKiBDbGVhciBwcmUtZXhlY3V0aW9uIHN0aWNreSB2aW9sYXRpb25zIG9ubHkgd2l0aCB0aGUgY29yZSBzdG9wcGVkOyBhbnkKICAgICAqIG5ld2x5IHJhaXNlZCBmYXVsdCBzdGlsbCBjYXVzZXMgdGhlIG5vcm1hbCBwcm90ZWN0ZWQgc2h1dGRvd24uICovCiAgICBpZiAoIXdyaXRlX3dvcmQoaW8sSEFMT19NUFVfTE9DSywweDU1NTUpIHx8ICF3cml0ZV93b3JkKGlvLEhBTE9fTVBVX0xPQ0ssMHhhYWFhKSkgcmV0dXJuIGZhaWxlZChpbyxyKTsKICAgIGNvbnN0IHVpbnQzMl90IG9mZnNldHNbXT17MCw0LDgsMTIsMjB9OwogICAgZm9yICh1bnNpZ25lZCBiYW5rPTA7YmFuazw0OysrYmFuaykgZm9yICh1bnNpZ25lZCBpPTA7aTw1OysraSkgewogICAgICAgIGNvbnN0IHVpbnQzMl90IHJlZz0weDJiYzMwMDArYmFuayoyNCtvZmZzZXRzW2ldOwogICAgICAgIC8qIFByZXNlcnZlIHRoZSBleGFjdCBtYW51ZmFjdHVyZXIgcmVxdWVzdC4gTm8gcHVibGlzaGVkIGltcGxlbWVudGVkLWJpdAogICAgICAgICAqIG1hc2sgc3VwcG9ydHMgY29tcGFyaW5nIGV2ZXJ5IHJlYWRiYWNrIGJpdCB3aXRoMHhmZmZmZmZmZi4gKi8KICAgICAgICBpZiAoIXdyaXRlX3dvcmQoaW8scmVnLFVJTlQzMl9NQVgpIHx8ICFyZWFkX3dvcmQoaW8scmVnLCZ2KSkgcmV0dXJuIGZhaWxlZChpbyxyKTsKICAgIH0KICAgIGNvbnN0IHVpbnQzMl90IHN0YXR1c2VzW109ezB4MmJjMzEwNCwweDJiYzMxMGMsMHgyYmMzMTE0fTsKICAgIGZvciAodW5zaWduZWQgaT0wO2k8MzsrK2kpCiAgICAgICAgaWYgKCF3cml0ZV93b3JkKGlvLHN0YXR1c2VzW2ldLDApIHx8ICFyZWFkX3dvcmQoaW8sc3RhdHVzZXNbaV0sJnYpIHx8IHYpIHJldHVybiBmYWlsZWQoaW8scik7CiAgICBpZiAoIXdyaXRlX3dvcmQoaW8sSEFMT19NUFVfTE9DSywwKSB8fCAhd3JpdGVfd29yZChpbywweDEwMDE4LDB4YzEpIHx8CiAgICAgICAgIXJlYWRfd29yZChpbywweDEwMDE4LCZ2KSB8fCAodiYweGMxKSB8fAogICAgICAgICF1cGRhdGVfd29yZChpbyxIQUxPX0NPUkUsMHgyODEsMHgyODEpKSByZXR1cm4gZmFpbGVkKGlvLHIpOwogICAgLyogRmluaXRlIHNvZnR3YXJlIGRlYWRsaW5lOyBubyBidXN5IHdhaXQgb3IgYXNzdW1lZCBzdWNjZXNzZnVsIGJvb3QuICovCiAgICBmb3IgKHVuc2lnbmVkIG1zPTA7bXM8MTAwOysrbXMpIHsKICAgICAgICBpZiAoIXJlYWRfd29yZChpbyxyLT5oYWxvLCZ2KSkgcmV0dXJuIGZhaWxlZChpbyxyKTsKICAgICAgICBpZiAodj09MikgewogICAgICAgICAgICAvKiBUaGUgc3RvY2sgZmlybXdhcmUgaW5pdGlhbGl6ZXMgcGVyaXBoZXJhbCByb3V0aW5nLCBpbmNsdWRpbmcKICAgICAgICAgICAgICogREFDUENNMT1EU1AuIFJlLWVzdGFibGlzaCB0aGUgbXV0ZWQgaG9zdC1vd25lZCBib3VuZGFyeSBhZnRlcgogICAgICAgICAgICAgKiBjb3JlIGluaXRpYWxpemF0aW9uIGJlZm9yZSBoYW5kaW5nIHRoaXMgcGhhc2UgdG8gUExBWS4gKi8KICAgICAgICAgICAgaWYgKCFoZWFsdGh5KGlvLHIpIHx8ICF1cGRhdGVfd29yZChpbyxDUzM1X0JMT0NLX0VOQUJMRVMsMSwwKSB8fAogICAgICAgICAgICAgICAgIXVwZGF0ZV93b3JkKGlvLENTMzVfREFDUENNMV9JTlBVVCwweDNmLDApIHx8ICF3cml0ZV93b3JkKGlvLHItPmJhbGFuY2UsMCkgfHwKICAgICAgICAgICAgICAgICFyZWFkX3dvcmQoaW8sci0+YmFsYW5jZSwmdikgfHwgdikgcmV0dXJuIGZhaWxlZChpbyxyKTsKICAgICAgICAgICAgci0+cGhhc2U9Q3MzNUhhbG9SdW5uaW5nO3JldHVybiAxOwogICAgICAgIH0KICAgICAgICBpby0+ZGVsYXlfbXMoaW8tPmNvbnRleHQsMSk7CiAgICB9CiAgICByZXR1cm4gZmFpbGVkKGlvLHIpOwp9CmludCBjczM1X2hhbG9fYm9vdChjb25zdCBDczM1SGFsb0lvICppbywgY29uc3QgU2hlbmdTdG9ja0F1ZGlvICpzLCB1bnNpZ25lZCBhbXAsIENzMzVIYWxvUnVudGltZSAqcikgewogICAgcmV0dXJuIGNzMzVfaGFsb19sb2FkKGlvLHMsYW1wLHIpICYmIGNzMzVfaGFsb19zdGFydChpbyxyKTsKfQppbnQgY3MzNV9oYWxvX2NoZWNrKGNvbnN0IENzMzVIYWxvSW8gKmlvLCBDczM1SGFsb1J1bnRpbWUgKnIpIHsKICAgIGlmICghciB8fCAhdmFsaWRfaW8oaW8pIHx8IChyLT5waGFzZSE9Q3MzNUhhbG9SdW5uaW5nICYmIHItPnBoYXNlIT1DczM1SGFsb1BsYXlpbmcgJiYKICAgICAgICByLT5waGFzZSE9Q3MzNUhhbG9BdWRpYmxlKSkgcmV0dXJuIDA7CiAgICB1aW50MzJfdCBzdGF0ZTsKICAgIGlmICghaGVhbHRoeShpbyxyKSB8fCAhcmVhZF93b3JkKGlvLHItPmF1ZGlvLCZzdGF0ZSkgfHwKICAgICAgICAoci0+cGhhc2U9PUNzMzVIYWxvQXVkaWJsZSAmJiBzdGF0ZSE9MSAmJiBzdGF0ZSE9MiAmJiBzdGF0ZSE9NykpIHJldHVybiBmYWlsZWQoaW8scik7CiAgICByZXR1cm4gMTsKfQppbnQgY3MzNV9oYWxvX3BsYXkoY29uc3QgQ3MzNUhhbG9JbyAqaW8sIENzMzVIYWxvUnVudGltZSAqcikgewogICAgaWYgKCFyIHx8ICF2YWxpZF9pbyhpbykgfHwgci0+cGhhc2UhPUNzMzVIYWxvUnVubmluZykgcmV0dXJuIDA7CiAgICB1aW50MzJfdCBzdGF0ZTsKICAgIC8qIHBhdXNlIGxlYXZlcyB0aGUgY29yZSBsb2FkZWQgYnV0IHRoZSBnbG9iYWwvQVNQL21vbml0b3IgZG9tYWluIG9mZi4KICAgICAqIFJlc3RvcmUgaXRzIGlucHV0cyBiZWZvcmUgbWFpbGJveCBleGVjdXRpb24sIGZvciBldmVyeSByZXN1bWUgYXMgd2VsbC4gKi8KICAgIGlmICghcmVhZF93b3JkKGlvLENTMzVfQkxPQ0tfRU5BQkxFUywmc3RhdGUpIHx8IChzdGF0ZSYxKSB8fAogICAgICAgICFyZWFkX3dvcmQoaW8sQ1MzNV9EQUNQQ00xX0lOUFVULCZzdGF0ZSkgfHwgKHN0YXRlJjB4M2YpIHx8CiAgICAgICAgIXVwZGF0ZV93b3JkKGlvLENTMzVfQVNQX0VOQUJMRVMxLDB4MzAwMGYsMHgzMDAwMHxyLT50eF9tYXNrKSB8fAogICAgICAgICF1cGRhdGVfd29yZChpbyxDUzM1X0JMT0NLX0VOQUJMRVMsMHgzNzAwLDB4MzcwMCkgfHwgIXdyaXRlX3dvcmQoaW8sQ1MzNV9HTE9CQUxfRU5BQkxFUywxKSB8fAogICAgICAgICFoZWFsdGh5KGlvLHIpIHx8ICF3cml0ZV93b3JkKGlvLEhBTE9fTUJPWCwweDAyMDAwMDAzKSB8fAogICAgICAgICF3cml0ZV93b3JkKGlvLHItPmFsbG93X2Jvb3QsMSkgfHwgIXdyaXRlX3dvcmQoaW8sSEFMT19NQk9YLDB4MGIwMDAwMDEpKSByZXR1cm4gZmFpbGVkKGlvLHIpOwogICAgaW8tPmRlbGF5X21zKGlvLT5jb250ZXh0LDIpOwogICAgaWYgKCFyZWFkX3dvcmQoaW8sci0+YXVkaW8sJnN0YXRlKSB8fCAoc3RhdGUhPTEgJiYgc3RhdGUhPTIgJiYgc3RhdGUhPTYgJiYgc3RhdGUhPTcpIHx8CiAgICAgICAgIWhlYWx0aHkoaW8scikgfHwgIXVwZGF0ZV93b3JkKGlvLENTMzVfQkxPQ0tfRU5BQkxFUywxLDApIHx8CiAgICAgICAgIXVwZGF0ZV93b3JkKGlvLENTMzVfREFDUENNMV9JTlBVVCwweDNmLDApKSByZXR1cm4gZmFpbGVkKGlvLHIpOwogICAgci0+cGhhc2U9Q3MzNUhhbG9QbGF5aW5nO3JldHVybiAxOwp9CmludCBjczM1X2hhbG9fb3V0cHV0KGNvbnN0IENzMzVIYWxvSW8gKmlvLCBDczM1SGFsb1J1bnRpbWUgKnIpIHsKICAgIGlmICghciB8fCAhdmFsaWRfaW8oaW8pIHx8IHItPnBoYXNlIT1DczM1SGFsb1BsYXlpbmcpIHJldHVybiAwOwogICAgdWludDMyX3Qgc3RhdGU7CiAgICBpZiAoIWhlYWx0aHkoaW8scikgfHwgIXJlYWRfd29yZChpbyxyLT5hdWRpbywmc3RhdGUpIHx8IChzdGF0ZSE9MSAmJiBzdGF0ZSE9MiAmJiBzdGF0ZSE9NykgfHwKICAgICAgICAhdXBkYXRlX3dvcmQoaW8sQ1MzNV9EQUNQQ00xX0lOUFVULDB4M2YsMHgzNikgfHwgIXdyaXRlX3dvcmQoaW8sQ1MzNV9HTE9CQUxfRU5BQkxFUywxKSB8fAogICAgICAgICF1cGRhdGVfd29yZChpbyxDUzM1X0JMT0NLX0VOQUJMRVMsMSwxKSkgcmV0dXJuIGZhaWxlZChpbyxyKTsKICAgIHItPnBoYXNlPUNzMzVIYWxvQXVkaWJsZTtyZXR1cm4gMTsKfQppbnQgY3MzNV9oYWxvX211dGUoY29uc3QgQ3MzNUhhbG9JbyAqaW8sIENzMzVIYWxvUnVudGltZSAqcikgewogICAgaWYgKCFyIHx8ICF2YWxpZF9pbyhpbykgfHwgKHItPnBoYXNlIT1DczM1SGFsb1BsYXlpbmcgJiYgci0+cGhhc2UhPUNzMzVIYWxvQXVkaWJsZSkpIHJldHVybiAwOwogICAgaWYgKCF1cGRhdGVfd29yZChpbyxDUzM1X0RBQ1BDTTFfSU5QVVQsMHgzZiwwKSB8fCAhdXBkYXRlX3dvcmQoaW8sQ1MzNV9CTE9DS19FTkFCTEVTLDEsMCkpIHJldHVybiBmYWlsZWQoaW8scik7CiAgICByLT5waGFzZT1DczM1SGFsb1BsYXlpbmc7cmV0dXJuIDE7Cn0KaW50IGNzMzVfaGFsb19wYXVzZShjb25zdCBDczM1SGFsb0lvICppbywgQ3MzNUhhbG9SdW50aW1lICpyKSB7CiAgICBpZiAoIXIgfHwgIXZhbGlkX2lvKGlvKSB8fCAoci0+cGhhc2UhPUNzMzVIYWxvUGxheWluZyAmJiByLT5waGFzZSE9Q3MzNUhhbG9BdWRpYmxlKSkgcmV0dXJuIDA7CiAgICB1aW50MzJfdCBzdGF0ZTsKICAgIGlmICghdXBkYXRlX3dvcmQoaW8sQ1MzNV9EQUNQQ00xX0lOUFVULDB4M2YsMCkgfHwgIXVwZGF0ZV93b3JkKGlvLENTMzVfQkxPQ0tfRU5BQkxFUywxLDApIHx8CiAgICAgICAgIXdyaXRlX3dvcmQoaW8sSEFMT19NQk9YLDB4MGIwMDAwMDIpKSByZXR1cm4gZmFpbGVkKGlvLHIpOwogICAgaW8tPmRlbGF5X21zKGlvLT5jb250ZXh0LDIpOwogICAgaWYgKCFyZWFkX3dvcmQoaW8sci0+YXVkaW8sJnN0YXRlKSB8fCAoc3RhdGUhPTAgJiYgc3RhdGUhPTIgJiYgc3RhdGUhPTYpIHx8CiAgICAgICAgIXdyaXRlX3dvcmQoaW8sQ1MzNV9HTE9CQUxfRU5BQkxFUywwKSB8fCAhdXBkYXRlX3dvcmQoaW8sQ1MzNV9BU1BfRU5BQkxFUzEsMHgzMDAwZiwwKSB8fAogICAgICAgICF1cGRhdGVfd29yZChpbyxDUzM1X0JMT0NLX0VOQUJMRVMsMHgzNzAwLDApIHx8ICFoZWFsdGh5KGlvLHIpKSByZXR1cm4gZmFpbGVkKGlvLHIpOwogICAgci0+cGhhc2U9Q3MzNUhhbG9SdW5uaW5nO3JldHVybiAxOwp9Cg==
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+#include "ShengCs35Halo.h"
+#include "ShengCs35l43.h"
+
+static uint32_t be32(const uint8_t *p) {
+    return (uint32_t)p[0]<<24 | (uint32_t)p[1]<<16 | (uint32_t)p[2]<<8 | p[3];
+}
+static int window(uint32_t kind, uint32_t *base, uint32_t *span, uint32_t *stride) {
+    switch (kind) {
+    case 5: *base=0x2800000; *span=0x8000; *stride=4; break;
+    case 6: *base=0x3400000; *span=0x1ff8; *stride=4; break;
+    case 0x10: *base=0x3800000; *span=0x4fec; *stride=5; break;
+    case 0x11: *base=0x2000000; *span=0x6000; *stride=3; break;
+    case 0x12: *base=0x2c00000; *span=0x17f4; *stride=3; break;
+    default: return 0;
+    }
+    return 1;
+}
+static int region(uint32_t kind, uint32_t word, uint32_t bytes, uint32_t *reg) {
+    uint32_t base,span,stride;
+    if (!reg || !window(kind,&base,&span,&stride) || !bytes || (bytes&3) || word>UINT32_MAX/stride) return 0;
+    uint32_t offset=word*stride;
+    if (stride==3) offset&=~3u;
+    if ((offset&3) || offset>span || bytes>span-offset) return 0;
+    *reg=base+offset;return 1;
+}
+static int valid_algorithm(const Cs35Algorithm *a) {
+    return a->id && a->xm<=8192 && a->xm_words<=8192-a->xm &&
+        a->ym<=2046 && a->ym_words<=2046-a->ym;
+}
+int cs35_halo_algorithms(const uint8_t *p, uint32_t n, Cs35Algorithms *out) {
+    if (!out) return 0;
+    out->count=0;
+    if (!p || n<44) return 0;
+    const uint32_t count=be32(p+36);
+    if (!count || count>CS35_HALO_MAX_ALGORITHMS || n!=44+24*count || be32(p+n-4)!=0xbedead) return 0;
+    /* The firmware itself owns an algorithm region in addition to n_algs. */
+    Cs35Algorithm first={be32(p+12),be32(p+16),be32(p+20),be32(p+24),be32(p+28),be32(p+32)};
+    if (!valid_algorithm(&first)) return 0;
+    out->algorithms[0]=first;
+    for (uint32_t i=0;i<count;++i) {
+        const uint8_t *q=p+40+24*i;
+        Cs35Algorithm a={be32(q),be32(q+4),be32(q+8),be32(q+12),be32(q+16),be32(q+20)};
+        if (!valid_algorithm(&a)) return 0;
+        for (uint32_t j=0;j<=i;++j) if (out->algorithms[j].id==a.id) return 0;
+        out->algorithms[i+1]=a;
+    }
+    out->count=count+1;return 1;
+}
+int cs35_halo_read_algorithms(const Cs35HaloIo *io, Cs35Algorithms *out) {
+    uint8_t bytes[44+24*CS35_HALO_MAX_ALGORITHMS];
+    if (!out) return 0;
+    out->count=0;
+    if (!io || !io->read || !io->read(io->context,0x2800000,bytes,40)) return 0;
+    const uint32_t count=be32(bytes+36);
+    if (!count || count>CS35_HALO_MAX_ALGORITHMS) return 0;
+    const uint32_t size=44+24*count;
+    for (uint32_t at=40;at<size;) {
+        const uint32_t take=size-at>CS35_HALO_TRANSFER_BYTES?CS35_HALO_TRANSFER_BYTES:size-at;
+        if (!io->read(io->context,0x2800000+at,bytes+at,take)) return 0;
+        at+=take;
+    }
+    return cs35_halo_algorithms(bytes,size,out);
+}
+static const Cs35Algorithm *find(const Cs35Algorithms *t, uint32_t id) {
+    if (!t || !t->count || t->count>CS35_HALO_MAX_ALGORITHMS+1) return 0;
+    for (uint32_t i=0;i<t->count;++i) if (t->algorithms[i].id==id) return &t->algorithms[i];
+    return 0;
+}
+int cs35_halo_coefficient_register(const Cs35Algorithms *t, const Cs35Coefficient *c, uint32_t *reg) {
+    if (!c || !c->data || !c->bytes || (c->bytes&3) || (c->offset&3)) return 0;
+    const Cs35Algorithm *a=find(t,c->algorithm);
+    if (!a || !valid_algorithm(a) || c->kind==0x10 || (c->version>>8)!=a->version) return 0;
+    uint32_t base,span,stride;
+    if (!window(c->kind,&base,&span,&stride)) return 0;
+    const int xm=c->kind==5 || c->kind==0x11;
+    const uint32_t word=xm?a->xm:a->ym, words=xm?a->xm_words:a->ym_words;
+    if (!words || words>UINT32_MAX/stride) return 0;
+    uint32_t start;
+    if (!region(c->kind,word,4,&start)) return 0;
+    /* Packed bases are rounded down. Count that leading alignment only within
+     * the physical algorithm window; preserve WMDR's byte-offset semantics. */
+    const uint32_t available=words*stride+(word*stride-(start-base));
+    if (c->offset>available || c->bytes>available-c->offset ||
+        c->offset>span-(start-base) || c->bytes>span-(start-base)-c->offset) return 0;
+    if (!reg) return 0;
+    *reg=start+c->offset;return 1;
+}
+int cs35_halo_control_register(const Cs35Algorithms *t, const Cs35Control *c, uint32_t *reg) {
+    if (!c || (c->kind!=5 && c->kind!=6) || !c->bytes || (c->bytes&3)) return 0;
+    const Cs35Algorithm *a=find(t,c->algorithm);
+    if (!a || !valid_algorithm(a)) return 0;
+    const uint32_t base=c->kind==5?a->xm:a->ym, words=c->kind==5?a->xm_words:a->ym_words;
+    if (c->words>words || c->bytes/4>words-c->words) return 0;
+    return region(c->kind,base+c->words,c->bytes,reg);
+}
+static int valid_segment(const Cs35FirmwareSegment *s) {
+    if (!s->data || !s->bytes || (s->bytes&3) || (s->reg&3)) return 0;
+    const uint32_t types[]={5,6,0x10,0x11,0x12};
+    for (unsigned i=0;i<5;++i) {
+        uint32_t base,span,stride;window(types[i],&base,&span,&stride);
+        if (s->reg>=base && s->reg-base<=span && s->bytes<=span-(s->reg-base)) return 1;
+    }
+    return 0;
+}
+static int write_span(const Cs35HaloIo *io,uint32_t reg,const uint8_t *data,uint32_t n) {
+    for (uint32_t at=0;at<n;) {
+        const uint32_t take=n-at>CS35_HALO_TRANSFER_BYTES?CS35_HALO_TRANSFER_BYTES:n-at;
+        if (!io->write(io->context,reg+at,data+at,take)) return 0;
+        at+=take;
+    }
+    return 1;
+}
+int cs35_halo_preload(const Cs35HaloIo *io,const ShengStockAudio *s,unsigned amp,Cs35Algorithms *t) {
+    if (t) t->count=0;
+    if (!t || !io || !io->read || !io->write || !s || !s->available || amp>=6 ||
+        !s->firmware || !s->firmware_count || s->firmware_count>1024 ||
+        !s->amps[amp].coefficients || !s->amps[amp].count || s->amps[amp].count>4096) return 0;
+    for (uint32_t i=0;i<s->firmware_count;++i) if (!valid_segment(s->firmware+i)) return 0;
+    uint8_t state[4];
+    if (!io->read(io->context,0x2bc1000,state,4) || (be32(state)&1) ||
+        !io->read(io->context,0x2900,state,4) || !(be32(state)&2)) return 0;
+    for (uint32_t i=0;i<s->firmware_count;++i) {
+        const Cs35FirmwareSegment *f=s->firmware+i;
+        if (!write_span(io,f->reg,f->data,f->bytes)) return 0;
+    }
+    if (!cs35_halo_read_algorithms(io,t)) return 0;
+    /* Resolve every relocation before applying any coefficient. */
+    for (uint32_t i=0;i<s->amps[amp].count;++i) {
+        uint32_t reg;
+        if (!cs35_halo_coefficient_register(t,s->amps[amp].coefficients+i,&reg)) {t->count=0;return 0;}
+    }
+    for (uint32_t i=0;i<s->amps[amp].count;++i) {
+        const Cs35Coefficient *c=s->amps[amp].coefficients+i;uint32_t reg;
+        if (!cs35_halo_coefficient_register(t,c,&reg) || !write_span(io,reg,c->data,c->bytes)) {t->count=0;return 0;}
+    }
+    return 1;
+}
+
+/* Register protocol from the manufacturer's sheng-u-oss CS35L43 driver.
+ * Runtime control locations always come from the loaded firmware's metadata
+ * and algorithm table, rather than compiled-in XM addresses. */
+#define HALO_CORE 0x2bc1000u
+#define HALO_SOFT_RESET 0x2b80010u
+#define HALO_MPU_LOCK 0x2bc3140u
+#define HALO_MBOX 0x13020u
+/* HALO operations have one serialized audio-thread owner. Copy the last
+ * transaction into the failing runtime before cleanup changes registers. */
+static uint32_t last_reg, last_value, last_io;
+static int read_word(const Cs35HaloIo *io, uint32_t reg, uint32_t *value) {
+    uint8_t b[4];
+    last_reg=reg; last_value=0; last_io=2;
+    if (!io->read(io->context,reg,b,4)) return 0;
+    *value=be32(b); last_value=*value; last_io=1; return 1;
+}
+static int write_word(const Cs35HaloIo *io, uint32_t reg, uint32_t value) {
+    const uint8_t b[]={(uint8_t)(value>>24),(uint8_t)(value>>16),(uint8_t)(value>>8),(uint8_t)value};
+    const int ok=io->write(io->context,reg,b,4);
+    last_reg=reg; last_value=value; last_io=ok?3:4; return ok;
+}
+static int update_word(const Cs35HaloIo *io, uint32_t reg, uint32_t mask, uint32_t value) {
+    uint32_t old;
+    return read_word(io,reg,&old) && write_word(io,reg,(old&~mask)|(value&mask));
+}
+static int valid_io(const Cs35HaloIo *io) {return io && io->read && io->write && io->delay_ms;}
+static int equal_name(const char *a, const char *b) {
+    if (!a || !b) return 0;
+    for (unsigned i=0;i<64;++i) {if (a[i]!=b[i]) return 0;if (!a[i]) return 1;}
+    return 0;
+}
+static const Cs35Control *control(const ShengStockAudio *s, const char *name, uint32_t algorithm) {
+    if (!s || !s->controls || !s->control_count || s->control_count>4096) return 0;
+    const Cs35Control *found=0;
+    for (uint32_t i=0;i<s->control_count;++i) {
+        const Cs35Control *c=s->controls+i;
+        if (!equal_name(c->name,name) || c->algorithm!=algorithm) continue;
+        if (found || c->kind!=5 || c->bytes!=4) return 0;
+        found=c;
+    }
+    return found;
+}
+static int resolve_controls(const ShengStockAudio *s, Cs35HaloRuntime *r, int resolve) {
+    static const char *const names[]={"HALO_STATE","AUDIO_STATE","ERROR","ALLOW_ACT_BOOT","CAL_AMBIENT","INP_CND_CH_BAL"};
+    const uint32_t algorithms[]={0x1820d6,0x5f212,0x5f212,0x5f224,0x5f210,0x5f20e};
+    uint32_t *const regs[]={&r->halo,&r->audio,&r->error,&r->allow_boot,&r->ambient,&r->balance};
+    for (unsigned i=0;i<6;++i) {
+        const Cs35Control *c=control(s,names[i],algorithms[i]);
+        if (!c || (resolve && !cs35_halo_control_register(&r->algorithms,c,regs[i]))) return 0;
+    }
+    if (resolve) for (unsigned i=0;i<6;++i) for (unsigned j=0;j<i;++j) if (*regs[i]==*regs[j]) return 0;
+    return 1;
+}
+int cs35_halo_shutdown(const Cs35HaloIo *io, Cs35HaloRuntime *r) {
+    if (!r || !valid_io(io)) return 0;
+    const int poisoned=r->phase==Cs35HaloPoisoned;
+    int ok=1;
+    /* A failed mute must not prevent disabling the amplifier or the core. */
+    if (!update_word(io,CS35_DACPCM1_INPUT,0x3f,0)) ok=0;
+    if (!update_word(io,CS35_BLOCK_ENABLES,1,0)) ok=0;
+    io->delay_ms(io->context,2);
+    if (!write_word(io,CS35_GLOBAL_ENABLES,0)) ok=0;
+    if (!update_word(io,HALO_CORE,1,0)) ok=0;
+    if (!update_word(io,HALO_SOFT_RESET,1,1)) ok=0;
+    if (!update_word(io,CS35_ASP_ENABLES1,0x3000f,0)) ok=0;
+    if (!update_word(io,CS35_BLOCK_ENABLES,0x3700,0)) ok=0;
+    /* Re-lock MPU even if configuration failed while its key was open. */
+    if (!write_word(io,HALO_MPU_LOCK,0)) ok=0;
+    r->algorithms.count=0;
+    r->phase=ok && !poisoned?Cs35HaloIdle:Cs35HaloPoisoned;
+    return ok && !poisoned;
+}
+static int failed(const Cs35HaloIo *io, Cs35HaloRuntime *r) {
+    r->fault_reg=last_reg; r->fault_value=last_value; r->fault_io=last_io; r->fault_phase=r->phase;
+    /* Startup is still AMP_EN=0/PCM Zero. Capture clock/reset evidence only
+     * here; audible faults must go straight to shutdown without extra I/O. */
+    if (r->phase==Cs35HaloLoaded) {
+        const uint32_t regs[]={HALO_CORE,HALO_SOFT_RESET,0x2900,0x290c,
+            CS35_REFCLK_INPUT,CS35_ASP_ENABLES1,CS35_BLOCK_ENABLES,CS35_GLOBAL_ENABLES,
+            CS35_IRQ1_EINT_1,CS35_IRQ1_EINT_2,0x10018,0x2b80000,
+            0x2bc3104,0x2bc310c,0x2bc3114,0x2bc7008,
+            0x2bc3100,0x2bc3108,0x2bc3110,0x2bc3000,0x2bc3004,0x2bc3008,0x25e2040,0x25e2044};
+        for (unsigned i=0;i<24;++i) {
+            uint8_t bytes[4]; r->fault_hw[i]=UINT32_MAX;
+            if (io->read(io->context,regs[i],bytes,4)) r->fault_hw[i]=be32(bytes);
+        }
+    }
+    r->phase=Cs35HaloPoisoned;
+    (void)cs35_halo_shutdown(io,r);return 0;
+}
+static int healthy(const Cs35HaloIo *io, const Cs35HaloRuntime *r) {
+    uint32_t v;
+    if (!(read_word(io,HALO_CORE,&v) && (v&1) && read_word(io,r->halo,&v) && v==2 &&
+        read_word(io,r->error,&v) && !v &&
+        read_word(io,CS35_IRQ1_EINT_1,&v) && !(v&CS35_EINT1_ERRORS) &&
+        read_word(io,0x10018,&v) && !(v&0xc1))) return 0; // NMI, MPU, stream arbiter
+    // Manufacturer check_dsp_regs also requires all four fault scratch words
+    // to be zero; a stable HALO_STATE alone cannot qualify a faulted core.
+    for (unsigned i=0;i<4;++i) if (!read_word(io,0x2b805c0u+8*i,&v) || v) return 0;
+    return 1;
+}
+int cs35_halo_load(const Cs35HaloIo *io, const ShengStockAudio *s, unsigned amp, Cs35HaloRuntime *r) {
+    if (!r || r->phase!=Cs35HaloIdle || !valid_io(io) || !s || !s->available || amp>=6 ||
+        !resolve_controls(s,r,0) || s->amps[amp].tx_mask>15) return 0;
+    r->tx_mask=s->amps[amp].tx_mask;
+    uint32_t v;
+    if (!read_word(io,CS35_BLOCK_ENABLES,&v) || (v&1) ||
+        !read_word(io,CS35_DACPCM1_INPUT,&v) || (v&0x3f) ||
+        /* Manufacturer cold-start baseline (cs35l43_dsp_reset): stopped0x80,
+         * then run0x281. Keep the board-specific core configuration. */
+        !write_word(io,HALO_CORE,0x80) || !update_word(io,HALO_SOFT_RESET,1,1) ||
+        !update_word(io,0x2900,2,2) || !cs35_halo_preload(io,s,amp,&r->algorithms) ||
+        !resolve_controls(s,r,1)) return failed(io,r);
+    /* Stock startup default, not a fabricated factory resistance/checksum.
+     * Per-unit CAL_R_SEL remains in the selected coefficients unless genuine
+     * device calibration has been supplied by its owner. */
+    /* HALO_STATE is writable metadata. Clear the prior generation so a stale
+     * value of 2 cannot qualify a core that failed to execute after reset. */
+    if (!write_word(io,r->halo,0) || !write_word(io,r->ambient,30)) return failed(io,r);
+    r->phase=Cs35HaloLoaded;return 1;
+}
+int cs35_halo_start(const Cs35HaloIo *io, Cs35HaloRuntime *r) {
+    if (!r || !valid_io(io) || r->phase!=Cs35HaloLoaded) return 0;
+    uint32_t v;
+    if (!read_word(io,CS35_BLOCK_ENABLES,&v) || (v&1) ||
+        !read_word(io,CS35_DACPCM1_INPUT,&v) || (v&0x3f) ||
+        !read_word(io,HALO_CORE,&v) || (v&1) || !write_word(io,r->halo,0) ||
+        /* GLOBAL_EN brings the clock/power state machine out of standby.
+         * AMP_EN remains clear and PCM Zero: no speaker output is enabled.
+         * Establish the active domain before qualifying HALO. */
+        !update_word(io,CS35_ASP_ENABLES1,0x3000f,0x30000|r->tx_mask) ||
+        !update_word(io,CS35_BLOCK_ENABLES,0x3700,0x3700) ||
+        !write_word(io,CS35_GLOBAL_ENABLES,1)) return failed(io,r);
+    /* Configure permissions in the live clock/power domain immediately before
+     * core execution, as wm_halo_configure_mpu does in the original start path.
+     * Clear pre-execution sticky violations only with the core stopped; any
+     * newly raised fault still causes the normal protected shutdown. */
+    if (!write_word(io,HALO_MPU_LOCK,0x5555) || !write_word(io,HALO_MPU_LOCK,0xaaaa)) return failed(io,r);
+    const uint32_t offsets[]={0,4,8,12,20};
+    for (unsigned bank=0;bank<4;++bank) for (unsigned i=0;i<5;++i) {
+        const uint32_t reg=0x2bc3000+bank*24+offsets[i];
+        /* Preserve the exact manufacturer request. No published implemented-bit
+         * mask supports comparing every readback bit with0xffffffff. */
+        if (!write_word(io,reg,UINT32_MAX) || !read_word(io,reg,&v)) return failed(io,r);
+    }
+    const uint32_t statuses[]={0x2bc3104,0x2bc310c,0x2bc3114};
+    for (unsigned i=0;i<3;++i)
+        if (!write_word(io,statuses[i],0) || !read_word(io,statuses[i],&v) || v) return failed(io,r);
+    if (!write_word(io,HALO_MPU_LOCK,0) || !write_word(io,0x10018,0xc1) ||
+        !read_word(io,0x10018,&v) || (v&0xc1) ||
+        !update_word(io,HALO_CORE,0x281,0x281)) return failed(io,r);
+    /* Finite software deadline; no busy wait or assumed successful boot. */
+    for (unsigned ms=0;ms<100;++ms) {
+        if (!read_word(io,r->halo,&v)) return failed(io,r);
+        if (v==2) {
+            /* The stock firmware initializes peripheral routing, including
+             * DACPCM1=DSP. Re-establish the muted host-owned boundary after
+             * core initialization before handing this phase to PLAY. */
+            if (!healthy(io,r) || !update_word(io,CS35_BLOCK_ENABLES,1,0) ||
+                !update_word(io,CS35_DACPCM1_INPUT,0x3f,0) || !write_word(io,r->balance,0) ||
+                !read_word(io,r->balance,&v) || v) return failed(io,r);
+            r->phase=Cs35HaloRunning;return 1;
+        }
+        io->delay_ms(io->context,1);
+    }
+    return failed(io,r);
+}
+int cs35_halo_boot(const Cs35HaloIo *io, const ShengStockAudio *s, unsigned amp, Cs35HaloRuntime *r) {
+    return cs35_halo_load(io,s,amp,r) && cs35_halo_start(io,r);
+}
+int cs35_halo_check(const Cs35HaloIo *io, Cs35HaloRuntime *r) {
+    if (!r || !valid_io(io) || (r->phase!=Cs35HaloRunning && r->phase!=Cs35HaloPlaying &&
+        r->phase!=Cs35HaloAudible)) return 0;
+    uint32_t state;
+    if (!healthy(io,r) || !read_word(io,r->audio,&state) ||
+        (r->phase==Cs35HaloAudible && state!=1 && state!=2 && state!=7)) return failed(io,r);
+    return 1;
+}
+int cs35_halo_play(const Cs35HaloIo *io, Cs35HaloRuntime *r) {
+    if (!r || !valid_io(io) || r->phase!=Cs35HaloRunning) return 0;
+    uint32_t state;
+    /* pause leaves the core loaded but the global/ASP/monitor domain off.
+     * Restore its inputs before mailbox execution, for every resume as well. */
+    if (!read_word(io,CS35_BLOCK_ENABLES,&state) || (state&1) ||
+        !read_word(io,CS35_DACPCM1_INPUT,&state) || (state&0x3f) ||
+        !update_word(io,CS35_ASP_ENABLES1,0x3000f,0x30000|r->tx_mask) ||
+        !update_word(io,CS35_BLOCK_ENABLES,0x3700,0x3700) || !write_word(io,CS35_GLOBAL_ENABLES,1) ||
+        !healthy(io,r) || !write_word(io,HALO_MBOX,0x02000003) ||
+        !write_word(io,r->allow_boot,1) || !write_word(io,HALO_MBOX,0x0b000001)) return failed(io,r);
+    io->delay_ms(io->context,2);
+    if (!read_word(io,r->audio,&state) || (state!=1 && state!=2 && state!=6 && state!=7) ||
+        !healthy(io,r) || !update_word(io,CS35_BLOCK_ENABLES,1,0) ||
+        !update_word(io,CS35_DACPCM1_INPUT,0x3f,0)) return failed(io,r);
+    r->phase=Cs35HaloPlaying;return 1;
+}
+int cs35_halo_output(const Cs35HaloIo *io, Cs35HaloRuntime *r) {
+    if (!r || !valid_io(io) || r->phase!=Cs35HaloPlaying) return 0;
+    uint32_t state;
+    if (!healthy(io,r) || !read_word(io,r->audio,&state) || (state!=1 && state!=2 && state!=7) ||
+        !update_word(io,CS35_DACPCM1_INPUT,0x3f,0x36) || !write_word(io,CS35_GLOBAL_ENABLES,1) ||
+        !update_word(io,CS35_BLOCK_ENABLES,1,1)) return failed(io,r);
+    r->phase=Cs35HaloAudible;return 1;
+}
+int cs35_halo_mute(const Cs35HaloIo *io, Cs35HaloRuntime *r) {
+    if (!r || !valid_io(io) || (r->phase!=Cs35HaloPlaying && r->phase!=Cs35HaloAudible)) return 0;
+    if (!update_word(io,CS35_DACPCM1_INPUT,0x3f,0) || !update_word(io,CS35_BLOCK_ENABLES,1,0)) return failed(io,r);
+    r->phase=Cs35HaloPlaying;return 1;
+}
+int cs35_halo_pause(const Cs35HaloIo *io, Cs35HaloRuntime *r) {
+    if (!r || !valid_io(io) || (r->phase!=Cs35HaloPlaying && r->phase!=Cs35HaloAudible)) return 0;
+    uint32_t state;
+    if (!update_word(io,CS35_DACPCM1_INPUT,0x3f,0) || !update_word(io,CS35_BLOCK_ENABLES,1,0) ||
+        !write_word(io,HALO_MBOX,0x0b000002)) return failed(io,r);
+    io->delay_ms(io->context,2);
+    if (!read_word(io,r->audio,&state) || (state!=0 && state!=2 && state!=6) ||
+        !write_word(io,CS35_GLOBAL_ENABLES,0) || !update_word(io,CS35_ASP_ENABLES1,0x3000f,0) ||
+        !update_word(io,CS35_BLOCK_ENABLES,0x3700,0) || !healthy(io,r)) return failed(io,r);
+    r->phase=Cs35HaloRunning;return 1;
+}

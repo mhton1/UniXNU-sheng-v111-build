@@ -1,1 +1,107 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwojIFNQRFgtTGljZW5zZS1JZGVudGlmaWVyOiBCU0QtMi1DbGF1c2UtUGF0ZW50CiIiIkV4ZXJjaXNlIGJvdGggc2hlbmcgZGlzcGxheSBmaXh0dXJlcyB3aXRob3V0IGJ1aWxkaW5nIGEga2VybmVsLiIiIgppbXBvcnQganNvbgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKaW1wb3J0IHJ1bnB5CmltcG9ydCBzaHV0aWwKaW1wb3J0IHN0cnVjdAppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgdGVtcGZpbGUKZnJvbSB0eXBlcyBpbXBvcnQgU2ltcGxlTmFtZXNwYWNlCgpIRVJFID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudApQUk9QRVJUSUVTID0gJ19fWk4yNUlPTW9iaWxlRnJhbWVidWZmZXJMZWdhY3kxM3NldFByb3BlcnRpZXNFUDhPU09iamVjdCcKQ0xFQU5VUCA9ICdfX1pOMjVJT01vYmlsZUZyYW1lYnVmZmVyTGVnYWN5MjVjbGVhcl91cF9zd2FwX3F1ZXVlX2dhdGVkRXYnCkJVSUxERVIgPSAoSEVSRSAvICdidWlsZC1nb3AtbGVnYWN5LWRpc3BsYXktMjcucHknKS5yZWFkX3RleHQoKQoKCmRlZiBzZWN0aW9uKHN0YXJ0LCBlbmQpOgogICAgYmVnaW4gPSBCVUlMREVSLmluZGV4KHN0YXJ0KQogICAgcmV0dXJuIEJVSUxERVJbYmVnaW46QlVJTERFUi5pbmRleChlbmQsIGJlZ2luKV0KCgpkZWYgZ2VuZXJhdGUoYnVpbGQsIG91dCwgb3ZlcnJpZGVzPU5vbmUpOgogICAgcGF0aCA9IEhFUkUgLyBmJ2xlZ2FjeS1kaXNwbGF5LXtidWlsZH0uanNvbicKICAgIGFiaSA9IGpzb24ubG9hZHMocGF0aC5yZWFkX3RleHQoKSkKICAgIGFiaVsnYmluZGluZ3MnXS51cGRhdGUob3ZlcnJpZGVzIG9yIHt9KQogICAgIyBSdW4gdGhlIHByb2R1Y3Rpb24gZW1pdHRlcnMgd2l0aG91dCBzdGFydGluZyBkcml2ZXIgYnVpbGRzLgogICAgc3VwcG9ydCA9IG91dCAvICdzdXBwb3J0LmNwcCcKICAgIGVudiA9IGRpY3QoYWJpPWFiaSwgQUJJX1BBVEg9cGF0aCwgTUFDT1M9YnVpbGQgPT0gJzI2QzUwMzVyJywgQlVJTEQ9YnVpbGQsCiAgICAgICAgICAgICAgIHN0cnVjdD1zdHJ1Y3QsIHN1cHBvcnQ9c3VwcG9ydCwgUk9PVD1vdXQpCiAgICBleGVjKHNlY3Rpb24oJ0JBU0UgPSBhYmkuZ2V0JywgIihPVVQgLyAnT3JpZ2luYWxMZWdhY3lGcmFtZWJ1ZmZlckFCSS5oJykiKSwgZW52KQogICAgZXhlYyhzZWN0aW9uKCdzdXBwb3J0LndyaXRlX3RleHQoJywgJ2NvbXBpbGVfY3BwKHN1cHBvcnQsJyksIGVudikKICAgIGVudlsnT1VUJ10gPSBvdXQKICAgIGV4ZWMoc2VjdGlvbigiZnJvbnRlbmQgPSBPVVQgLyAnc2hlbmctZ29wJyIsICdpZiBwYWlyZWQ6JyksIGVudikKICAgIGV4ZWMoc2VjdGlvbignZHB1OV9leHRyYSA9ICcsICdmb3Igc3RlbSwgZXh0cmEgaW4gJyksIGVudikKICAgIHN0dWJzID0gc3VwcG9ydC5yZWFkX3RleHQoKS5wYXJ0aXRpb24oJy8vIEZpeHR1cmUgb21pdHMgcGxhbmFyIElPU3VyZmFjZSBnZXR0ZXJzJylbMl0KICAgIGVuYWJsZWQgPSBidWlsZCA9PSAnMjZDNTAzNXInCiAgICBhc3NlcnQgZW52WydIQVNfUExBTkFSX0lPU1VSRkFDRSddID09IGVuYWJsZWQKICAgIGFzc2VydCBmJyNkZWZpbmUgTkFUSVZFX0xFR0FDWV9IQVNfUExBTkFSX0lPU1VSRkFDRSB7aW50KGVuYWJsZWQpfVxuJyBpbiBlbnZbJ2hlYWRlciddCiAgICBhc3NlcnQgKCctRFNIRU5HX0RQVV9QSFlTSUNBTF9ESVNQTEFZPTEnIGluIGVudlsnZHB1OV9leHRyYSddKSA9PSBlbmFibGVkCiAgICBhc3NlcnQgKHN0cihvdXQgLyAnc2hlbmctZ29wJykgaW4gZW52WydkcHU5X2V4dHJhJ10pID09IGVuYWJsZWQKICAgIGFzc2VydCAoJyNkZWZpbmUgTkFUSVZFX0xFR0FDWV9DTEVBUl9TV0FQX1FVRVVFIDEnIGluIGVudlsnaGVhZGVyJ10pID09IGVuYWJsZWQKICAgIGFzc2VydCAoJyNkZWZpbmUgTkFUSVZFX0xFR0FDWV9ESUdJVEFMX01PREVfQkxPQ0sgMScgaW4gZW52WydoZWFkZXInXSkgPT0gZW5hYmxlZAogICAgYXNzZXJ0ICgnI2RlZmluZSBOQVRJVkVfTEVHQUNZX0NBTkNFTF9TV0FQUyAxJyBpbiBlbnZbJ2hlYWRlciddKSAhPSBlbmFibGVkCiAgICBhc3NlcnQgYm9vbChzdHVicykgPT0gKG5vdCBlbmFibGVkKQogICAgcmV0dXJuIGVudiwgc3R1YnMKCgpkZWYgcmVnZW5lcmF0ZShtYWMsIGlwYWQpOgogICAgZ2VuID0gcnVucHkucnVuX3BhdGgoc3RyKEhFUkUgLyAnZ2VuLWJvYXJkLWFiaS5weScpKQogICAgYWJpLCBzbG90cyA9IG1hY1snYWJpJ10sIG1hY1snc2xvdHMnXQogICAgIyBSZXBsYXkgdGhlIHJldmlld2VkIG9yYWNsZSBhbmQgZmFtaWx5IHJvbGVzLiBUaGUgdGhyZWUgdjIgc2xvdHMgbXVzdCBiZQogICAgIyByZWRpc2NvdmVyZWQgZnJvbSB0aGUgYWN0dWFsIGRlY2xhcmF0aW9ucywgaW5kZXBlbmRlbnQgb2YgdGhvc2Ugcm9sZXMuCiAgICBvcmFjbGUgPSB7YWJpWydtZXRob2RzJ11bbGFiZWxdOiBmJ3tsZW4obWV0aG9kKX17bWV0aG9kfUUnCiAgICAgICAgICAgICAgZm9yIGxhYmVsLCAobWV0aG9kLCBfKSBpbiBnZW5bJ0xFR0FDWV9NQUNPUyddLml0ZW1zKCl9CiAgICBmYW1pbHkgPSB7bGFiZWw6IGFiaVsnbWV0aG9kcyddW2xhYmVsXSBmb3IgbGFiZWwgaW4gZ2VuWydMRUdBQ1lfTUFDT1NfRkFNSUxZJ119CiAgICByZXN1bHQgPSBnZW5bJ2xlZ2FjeV9kZWNsYXJhdGlvbnMnXShpcGFkWydhYmknXSwgc2xvdHMsIFtkIGZvciBfLCBkIGluIHNsb3RzXSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1hY1snUFVSRV9UQVJHRVQnXSwgbWFjWydCQVNFJ10sIG9yYWNsZSwgZmFtaWx5KQogICAgZm9yIGZpZWxkLCBhY3R1YWwgaW4gemlwKCgnbWV0aG9kcycsICdwcm90b3R5cGVzJywgJ25hbWVzJyksIHJlc3VsdCk6CiAgICAgICAgYXNzZXJ0IGFjdHVhbCA9PSBhYmlbZmllbGRdLCAoZmllbGQsIFtrIGZvciBrIGluIGFjdHVhbC5rZXlzKCkgfCBhYmlbZmllbGRdLmtleXMoKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgYWN0dWFsLmdldChrKSAhPSBhYmlbZmllbGRdLmdldChrKV0pCiAgICBhc3NlcnQgc2xvdHNbMTAwXSA9PSAoMHhmZmZmZmUwMDBhYzJiYWVjLCAweDdjODUpCiAgICBhc3NlcnQgc2xvdHNbNDcxXSA9PSAoMHhmZmZmZmUwMDBhYzI2ZGJjLCAweGExMTcpCiAgICBvcmlnaW5hbHMgPSB7UFJPUEVSVElFUzogc2xvdHNbMTAwXVswXSwgQ0xFQU5VUDogc2xvdHNbNDcxXVswXX0KICAgIGtjID0gU2ltcGxlTmFtZXNwYWNlKHN5bWJvbD1sYW1iZGEgZW50cnksIG5hbWU6IG9yaWdpbmFsc1tuYW1lXSkKICAgIGFzc2VydCBnZW5bJ2xlZ2FjeV9vcmlnaW5hbF9iaW5kaW5ncyddKGtjLCAnZmFtaWx5Jywgc2xvdHMpID09IHtrOiBhYmlbJ2JpbmRpbmdzJ11ba10gZm9yIGsgaW4gb3JpZ2luYWxzfQogICAgcHJpbnQoZiJQQVNTOiByZWdlbmVyYXRlZCB7bGVuKHJlc3VsdFswXSl9IG1ldGhvZHMsIHtsZW4ocmVzdWx0WzJdKX0gbmFtZXMgYW5kIGJvdGggb3JpZ2luYWwgYmluZGluZ3MiKQoKCndpdGggdGVtcGZpbGUuVGVtcG9yYXJ5RGlyZWN0b3J5KHByZWZpeD0nc2hlbmctcGxhbmFyLScpIGFzIHRtcDoKICAgIG91dCA9IFBhdGgodG1wKQogICAgbWFjLCBfID0gZ2VuZXJhdGUoJzI2QzUwMzVyJywgb3V0KQogICAgaXBhZCwgc3R1YnMgPSBnZW5lcmF0ZSgnMjRBNDQ2Jywgb3V0KQogICAgaWYgc2h1dGlsLndoaWNoKCd4Y3J1bicpOgogICAgICAgIHJlZ2VuZXJhdGUobWFjLCBpcGFkKQogICAgZm9yIHN5bWJvbCBpbiAoUFJPUEVSVElFUywgQ0xFQU5VUCk6CiAgICAgICAgdHJ5OgogICAgICAgICAgICBnZW5lcmF0ZSgnMjZDNTAzNXInLCBvdXQsIHtzeW1ib2w6ICcweDAnfSkKICAgICAgICBleGNlcHQgU3lzdGVtRXhpdCBhcyBlcnJvcjoKICAgICAgICAgICAgYXNzZXJ0ICdJbnZhbGlkIG9yaWdpbmFsIGJpbmRpbmcnIGluIHN0cihlcnJvcikKICAgICAgICBlbHNlOgogICAgICAgICAgICByYWlzZSBBc3NlcnRpb25FcnJvcihmJ0FjY2VwdGVkIGEgbWlzc2luZyBvcmlnaW5hbCBmb3Ige3N5bWJvbH0nKQogICAgbmFtZXMgPSBtYWNbJ1BMQU5BUl9CSU5ESU5HUyddCiAgICBhc3NlcnQgbGVuKG5hbWVzKSA9PSBsZW4oe2ludChtYWNbJ2FiaSddWydiaW5kaW5ncyddW25dLCAxNikgZm9yIG4gaW4gbmFtZXN9KSA9PSA3CiAgICBhc3NlcnQgbmFtZXMuaXNkaXNqb2ludChpcGFkWydhYmknXVsnYmluZGluZ3MnXSkKICAgIGZvciBzeW1ib2wgaW4gc29ydGVkKG5hbWVzKToKICAgICAgICBhc3NlcnQgc3ltYm9sWzE6XSArICcoJyBpbiBzdHVicwogICAgICAgIHRyeToKICAgICAgICAgICAgZ2VuZXJhdGUoJzI2QzUwMzVyJywgb3V0LCB7c3ltYm9sOiAnMHgwJ30pCiAgICAgICAgZXhjZXB0IFN5c3RlbUV4aXQgYXMgZXJyb3I6CiAgICAgICAgICAgIGFzc2VydCAnSW5jb21wbGV0ZSBwbGFuYXIgSU9TdXJmYWNlIGJpbmRpbmdzJyBpbiBzdHIoZXJyb3IpCiAgICAgICAgZWxzZToKICAgICAgICAgICAgcmFpc2UgQXNzZXJ0aW9uRXJyb3IoZidCdWlsZGVyIGFjY2VwdGVkIGEgbnVsbCBiaW5kaW5nIGZvciB7c3ltYm9sfScpCgogICAgZmFsbGJhY2sgPSAnI2luY2x1ZGUgPGNzdGRpbnQ+XG5zdHJ1Y3QgT1NPYmplY3Qge307XG4nICsgc3R1YnNbc3R1YnMuaW5kZXgoJ2V4dGVybiAiQyInKTpdICsgJycnCmludCBtYWluKCkgewogICAgcmV0dXJuIG5hdGl2ZV9sZWdhY3lfc3VyZmFjZV9wbGFuZV9vZmZzZXQobnVsbHB0ciwgMCkgIT0gMCB8fAogICAgICAgICAgIG5hdGl2ZV9sZWdhY3lfc3VyZmFjZV9jb3B5X3ZhbHVlKG51bGxwdHIsIG51bGxwdHIsIG51bGxwdHIpICE9IG51bGxwdHI7Cn0KJycnCiAgICBleGUgPSBvdXQgLyAnZmFsbGJhY2snCiAgICBzdWJwcm9jZXNzLnJ1bihbJ2MrKycsICctc3RkPWMrKzE3JywgJy1XYWxsJywgJy1XZXh0cmEnLCAnLVdlcnJvcicsICctTzEnLCAnLWcnLAogICAgICAgICAgICAgICAgICAgICctZnNhbml0aXplPWFkZHJlc3MsdW5kZWZpbmVkJywgJy14JywgJ2MrKycsICctJywgJy1vJywgZXhlXSwKICAgICAgICAgICAgICAgICAgIGlucHV0PWZhbGxiYWNrLCB0ZXh0PVRydWUsIGNoZWNrPVRydWUpCiAgICBzdWJwcm9jZXNzLnJ1bihbZXhlXSwgY2hlY2s9VHJ1ZSkKICAgIHByaW50KCdQQVNTIG1hY09TIHBsYW5hciBiaW5kaW5ncywgaW5jb21wbGV0ZSBmaXh0dXJlIHJlamVjdGlvbiBhbmQgaVBhZE9TIGZhbGxiYWNrcycpCg==
+#!/usr/bin/env python3
+# SPDX-License-Identifier: BSD-2-Clause-Patent
+"""Exercise both sheng display fixtures without building a kernel."""
+import json
+from pathlib import Path
+import runpy
+import shutil
+import struct
+import subprocess
+import tempfile
+from types import SimpleNamespace
+
+HERE = Path(__file__).resolve().parent
+PROPERTIES = '__ZN25IOMobileFramebufferLegacy13setPropertiesEP8OSObject'
+CLEANUP = '__ZN25IOMobileFramebufferLegacy25clear_up_swap_queue_gatedEv'
+BUILDER = (HERE / 'build-gop-legacy-display-27.py').read_text()
+
+
+def section(start, end):
+    begin = BUILDER.index(start)
+    return BUILDER[begin:BUILDER.index(end, begin)]
+
+
+def generate(build, out, overrides=None):
+    path = HERE / f'legacy-display-{build}.json'
+    abi = json.loads(path.read_text())
+    abi['bindings'].update(overrides or {})
+    # Run the production emitters without starting driver builds.
+    support = out / 'support.cpp'
+    env = dict(abi=abi, ABI_PATH=path, MACOS=build == '26C5035r', BUILD=build,
+               struct=struct, support=support, ROOT=out)
+    exec(section('BASE = abi.get', "(OUT / 'OriginalLegacyFramebufferABI.h')"), env)
+    exec(section('support.write_text(', 'compile_cpp(support,'), env)
+    env['OUT'] = out
+    exec(section("frontend = OUT / 'sheng-gop'", 'if paired:'), env)
+    exec(section('dpu9_extra = ', 'for stem, extra in '), env)
+    stubs = support.read_text().partition('// Fixture omits planar IOSurface getters')[2]
+    enabled = build == '26C5035r'
+    assert env['HAS_PLANAR_IOSURFACE'] == enabled
+    assert f'#define NATIVE_LEGACY_HAS_PLANAR_IOSURFACE {int(enabled)}\n' in env['header']
+    assert ('-DSHENG_DPU_PHYSICAL_DISPLAY=1' in env['dpu9_extra']) == enabled
+    assert (str(out / 'sheng-gop') in env['dpu9_extra']) == enabled
+    assert ('#define NATIVE_LEGACY_CLEAR_SWAP_QUEUE 1' in env['header']) == enabled
+    assert ('#define NATIVE_LEGACY_DIGITAL_MODE_BLOCK 1' in env['header']) == enabled
+    assert ('#define NATIVE_LEGACY_CANCEL_SWAPS 1' in env['header']) != enabled
+    assert bool(stubs) == (not enabled)
+    return env, stubs
+
+
+def regenerate(mac, ipad):
+    gen = runpy.run_path(str(HERE / 'gen-board-abi.py'))
+    abi, slots = mac['abi'], mac['slots']
+    # Replay the reviewed oracle and family roles. The three v2 slots must be
+    # rediscovered from the actual declarations, independent of those roles.
+    oracle = {abi['methods'][label]: f'{len(method)}{method}E'
+              for label, (method, _) in gen['LEGACY_MACOS'].items()}
+    family = {label: abi['methods'][label] for label in gen['LEGACY_MACOS_FAMILY']}
+    result = gen['legacy_declarations'](ipad['abi'], slots, [d for _, d in slots],
+                                        mac['PURE_TARGET'], mac['BASE'], oracle, family)
+    for field, actual in zip(('methods', 'prototypes', 'names'), result):
+        assert actual == abi[field], (field, [k for k in actual.keys() | abi[field].keys()
+                                              if actual.get(k) != abi[field].get(k)])
+    assert slots[100] == (0xfffffe000ac2baec, 0x7c85)
+    assert slots[471] == (0xfffffe000ac26dbc, 0xa117)
+    originals = {PROPERTIES: slots[100][0], CLEANUP: slots[471][0]}
+    kc = SimpleNamespace(symbol=lambda entry, name: originals[name])
+    assert gen['legacy_original_bindings'](kc, 'family', slots) == {k: abi['bindings'][k] for k in originals}
+    print(f"PASS: regenerated {len(result[0])} methods, {len(result[2])} names and both original bindings")
+
+
+with tempfile.TemporaryDirectory(prefix='sheng-planar-') as tmp:
+    out = Path(tmp)
+    mac, _ = generate('26C5035r', out)
+    ipad, stubs = generate('24A446', out)
+    if shutil.which('xcrun'):
+        regenerate(mac, ipad)
+    for symbol in (PROPERTIES, CLEANUP):
+        try:
+            generate('26C5035r', out, {symbol: '0x0'})
+        except SystemExit as error:
+            assert 'Invalid original binding' in str(error)
+        else:
+            raise AssertionError(f'Accepted a missing original for {symbol}')
+    names = mac['PLANAR_BINDINGS']
+    assert len(names) == len({int(mac['abi']['bindings'][n], 16) for n in names}) == 7
+    assert names.isdisjoint(ipad['abi']['bindings'])
+    for symbol in sorted(names):
+        assert symbol[1:] + '(' in stubs
+        try:
+            generate('26C5035r', out, {symbol: '0x0'})
+        except SystemExit as error:
+            assert 'Incomplete planar IOSurface bindings' in str(error)
+        else:
+            raise AssertionError(f'Builder accepted a null binding for {symbol}')
+
+    fallback = '#include <cstdint>\nstruct OSObject {};\n' + stubs[stubs.index('extern "C"'):] + '''
+int main() {
+    return native_legacy_surface_plane_offset(nullptr, 0) != 0 ||
+           native_legacy_surface_copy_value(nullptr, nullptr, nullptr) != nullptr;
+}
+'''
+    exe = out / 'fallback'
+    subprocess.run(['c++', '-std=c++17', '-Wall', '-Wextra', '-Werror', '-O1', '-g',
+                    '-fsanitize=address,undefined', '-x', 'c++', '-', '-o', exe],
+                   input=fallback, text=True, check=True)
+    subprocess.run([exe], check=True)
+    print('PASS macOS planar bindings, incomplete fixture rejection and iPadOS fallbacks')

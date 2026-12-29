@@ -1,1 +1,458 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KLyogRnJlZXN0YW5kaW5nIEMxMSB2aXJ0dWFsIGZpbGVzeXN0ZW0gZm9yIFNNODU1MCBBRFNQIHNlbnNvcl9wZCAoc2hhcmVkIGJ5IFRGVFAtb3Zlci1RUlRSCiAqIGFuZCBGYXN0UlBDIGFwcHNfc3RkKS4gU2VydmVzOgogKiAgIDEuIEJ1aWx0LWluIHNuc19yZWdfY29uZmlnIGFuZCBzeXMvZGV2aWNlcy9zb2MwIG1ldGFkYXRhIG1hdGNoaW5nIFNNODU1MCAoc29jX2lkPTUxOSkuCiAqICAgMi4gRW1iZWRkZWQgUk9NIHNlbnNvciBjb25maWcvcmVnaXN0cnkgZW50cmllcyAoU2hlbmdTZW5zb3JzUmVnaXN0cnlEYXRhLmgpLgogKiAgIDMuIEJvdW5kZWQgaW4tbWVtb3J5IFJXIG92ZXJsYXkgc28gQURTUCBzZW5zb3JfcGQgcmVnaXN0cnkgd3JpdGVzIHBlcnNpc3QgZm9yIHRoZSBib290LiAqLwojaWZuZGVmIFNIRU5HX1NFTlNPUlNfVkZTX0gKI2RlZmluZSBTSEVOR19TRU5TT1JTX1ZGU19ICgojaW5jbHVkZSA8c3RkaW50Lmg+CiNpbmNsdWRlIDxzdGRkZWYuaD4KCiNpZmRlZiBfX2NwbHVzcGx1cwpleHRlcm4gIkMiIHsKI2VuZGlmCgojaWYgZGVmaW5lZChfX0FQUExFX18pICYmIGRlZmluZWQoWE5VX1RBUkdFVF9PU19PU1gpCiNkZWZpbmUgU0hFTkdfVkZTX0RDIF9fYXR0cmlidXRlX18oKHNlY3Rpb24oIl9fREFUQSxfX2Zpcm13YXJlIikpKQojZWxpZiBkZWZpbmVkKF9fQVBQTEVfXykKI2RlZmluZSBTSEVOR19WRlNfREMgX19hdHRyaWJ1dGVfXygoc2VjdGlvbigiX19EQVRBX0NPTlNULF9fY29uc3QiKSkpCiNlbHNlCiNkZWZpbmUgU0hFTkdfVkZTX0RDCiNlbmRpZgoKdHlwZWRlZiBzdHJ1Y3QgewogICAgY29uc3QgY2hhciAqcGF0aDsgICAgIC8qIG5vcm1hbGl6ZWQgcmVsYXRpdmUgcGF0aCwgZm9yd2FyZCBzbGFzaGVzLCBubyBsZWFkaW5nIHNsYXNoICovCiAgICBjb25zdCB1aW50OF90ICpkYXRhOwogICAgdWludDMyX3Qgc2l6ZTsKfSBTaGVuZ1NlbnNvclJlZ0ZpbGU7CgojZGVmaW5lIFNIRU5HX1NOU19SV19NQVhfRklMRVMgNTEydQojZGVmaW5lIFNIRU5HX1NOU19SV19NQVhfQllURVMgMzI3Njh1Cgp0eXBlZGVmIHZvaWQgKigqU2hlbmdTbnNBbGxvY0ZuKSh2b2lkICpjdHgsIHNpemVfdCBuKTsKdHlwZWRlZiB2b2lkICAoKlNoZW5nU25zRnJlZUZuKSh2b2lkICpjdHgsIHZvaWQgKnApOwoKdHlwZWRlZiBzdHJ1Y3QgewogICAgdWludDhfdCB1c2VkOwogICAgY2hhciBuYW1lWzEyOF07CiAgICB1aW50MzJfdCBzaXplOwogICAgdWludDhfdCAqZGF0YTsKfSBTaGVuZ1Nuc1J3RmlsZTsKCnR5cGVkZWYgc3RydWN0IHsKICAgIGNvbnN0IFNoZW5nU2Vuc29yUmVnRmlsZSAqcm9fZmlsZXM7CiAgICB1aW50MzJfdCByb19jb3VudDsKICAgIFNoZW5nU25zQWxsb2NGbiBhbGxvY19mbjsKICAgIFNoZW5nU25zRnJlZUZuIGZyZWVfZm47CiAgICB2b2lkICphbGxvY19jdHg7CiAgICBTaGVuZ1Nuc1J3RmlsZSByd1tTSEVOR19TTlNfUldfTUFYX0ZJTEVTXTsKfSBTaGVuZ1NlbnNvcnNWZnM7CgpzdGF0aWMgaW5saW5lIGNoYXIgc2hlbmdfc25zX2xvd2VyKGNoYXIgYykKewogICAgcmV0dXJuIChjID49ICdBJyAmJiBjIDw9ICdaJykgPyAoY2hhcikoYyArIDMyKSA6IGM7Cn0KCnN0YXRpYyBpbmxpbmUgaW50IHNoZW5nX3Nuc19lcV9jaShjb25zdCBjaGFyICphLCBjb25zdCBjaGFyICpiKQp7CiAgICBpZiAoIWEgfHwgIWIpIHJldHVybiAwOwogICAgd2hpbGUgKCphICYmICpiKSB7CiAgICAgICAgaWYgKHNoZW5nX3Nuc19sb3dlcigqYSkgIT0gc2hlbmdfc25zX2xvd2VyKCpiKSkgcmV0dXJuIDA7CiAgICAgICAgKythOyArK2I7CiAgICB9CiAgICByZXR1cm4gKCphID09IDAgJiYgKmIgPT0gMCk7Cn0KCnN0YXRpYyBpbmxpbmUgaW50IHNoZW5nX3Nuc19zdGFydHNfY2koY29uc3QgY2hhciAqcywgY29uc3QgY2hhciAqcGZ4KQp7CiAgICB3aGlsZSAoKnBmeCkgewogICAgICAgIGlmIChzaGVuZ19zbnNfbG93ZXIoKnMpICE9IHNoZW5nX3Nuc19sb3dlcigqcGZ4KSkgcmV0dXJuIDA7CiAgICAgICAgKytzOyArK3BmeDsKICAgIH0KICAgIHJldHVybiAxOwp9CgpzdGF0aWMgaW5saW5lIHNpemVfdCBzaGVuZ19zbnNfbGVuKGNvbnN0IGNoYXIgKnMpCnsKICAgIHNpemVfdCBuID0gMDsKICAgIHdoaWxlIChzICYmIHNbbl0pICsrbjsKICAgIHJldHVybiBuOwp9CgovKiBOb3JtYWxpemVzIHNlcGFyYXRvcnMgdG8gJy8nLCBzdHJpcHMgbGVhZGluZyBzbGFzaGVzLCByZXNvbHZlcyAnLicgYW5kICcuLicuICovCnN0YXRpYyBpbmxpbmUgdm9pZCBzaGVuZ19zbnNfbm9ybV9wYXRoKGNvbnN0IGNoYXIgKmluLCBjaGFyICpvdXQsIHNpemVfdCBjYXApCnsKICAgIGlmICghb3V0IHx8IGNhcCA9PSAwKSByZXR1cm47CiAgICBvdXRbMF0gPSAwOwogICAgaWYgKCFpbikgcmV0dXJuOwogICAgc2l6ZV90IHBvcyA9IDA7CiAgICBzaXplX3QgaSA9IDA7CiAgICB3aGlsZSAoaW5baV0gJiYgcG9zICsgMnUgPCBjYXApIHsKICAgICAgICB3aGlsZSAoaW5baV0gPT0gJy8nIHx8IGluW2ldID09ICdcXCcpICsraTsKICAgICAgICBpZiAoIWluW2ldKSBicmVhazsKICAgICAgICBzaXplX3QgcyA9IGk7CiAgICAgICAgd2hpbGUgKGluW2ldICYmIGluW2ldICE9ICcvJyAmJiBpbltpXSAhPSAnXFwnKSArK2k7CiAgICAgICAgc2l6ZV90IHNsZW4gPSBpIC0gczsKICAgICAgICBpZiAoc2xlbiA9PSAxdSAmJiBpbltzXSA9PSAnLicpIGNvbnRpbnVlOwogICAgICAgIGlmIChzbGVuID09IDJ1ICYmIGluW3NdID09ICcuJyAmJiBpbltzICsgMXVdID09ICcuJykgewogICAgICAgICAgICBpZiAocG9zID4gMCAmJiBvdXRbcG9zIC0gMXVdID09ICcvJykgLS1wb3M7CiAgICAgICAgICAgIHdoaWxlIChwb3MgPiAwICYmIG91dFtwb3MgLSAxdV0gIT0gJy8nKSAtLXBvczsKICAgICAgICAgICAgb3V0W3Bvc10gPSAwOwogICAgICAgICAgICBjb250aW51ZTsKICAgICAgICB9CiAgICAgICAgaWYgKHBvcyA+IDAgJiYgb3V0W3BvcyAtIDF1XSAhPSAnLycgJiYgcG9zICsgMXUgPCBjYXApIG91dFtwb3MrK10gPSAnLyc7CiAgICAgICAgZm9yIChzaXplX3QgayA9IDA7IGsgPCBzbGVuICYmIHBvcyArIDF1IDwgY2FwOyArK2spIG91dFtwb3MrK10gPSBpbltzICsga107CiAgICB9CiAgICB3aGlsZSAocG9zID4gMCAmJiBvdXRbcG9zIC0gMXVdID09ICcvJykgLS1wb3M7CiAgICBvdXRbcG9zXSA9IDA7Cn0KCnN0YXRpYyBpbmxpbmUgdm9pZCBzaGVuZ19zbnNfdmZzX2luaXQoU2hlbmdTZW5zb3JzVmZzICp2LCBjb25zdCBTaGVuZ1NlbnNvclJlZ0ZpbGUgKnJvX2ZpbGVzLCB1aW50MzJfdCByb19jb3VudCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBTaGVuZ1Nuc0FsbG9jRm4gYWxsb2NfZm4sIFNoZW5nU25zRnJlZUZuIGZyZWVfZm4sIHZvaWQgKmFsbG9jX2N0eCkKewogICAgZm9yIChzaXplX3QgaSA9IDA7IGkgPCBzaXplb2YoKnYpOyArK2kpICgodWludDhfdCAqKXYpW2ldID0gMDsKICAgIHYtPnJvX2ZpbGVzID0gcm9fZmlsZXM7CiAgICB2LT5yb19jb3VudCA9IHJvX2NvdW50OwogICAgdi0+YWxsb2NfZm4gPSBhbGxvY19mbjsKICAgIHYtPmZyZWVfZm4gPSBmcmVlX2ZuOwogICAgdi0+YWxsb2NfY3R4ID0gYWxsb2NfY3R4Owp9CgpzdGF0aWMgaW5saW5lIHZvaWQgc2hlbmdfc25zX3Zmc19zaHV0ZG93bihTaGVuZ1NlbnNvcnNWZnMgKnYpCnsKICAgIGlmICghdikgcmV0dXJuOwogICAgZm9yICh1aW50MzJfdCBpID0gMDsgaSA8IFNIRU5HX1NOU19SV19NQVhfRklMRVM7ICsraSkgewogICAgICAgIGlmICh2LT5yd1tpXS51c2VkICYmIHYtPnJ3W2ldLmRhdGEgJiYgdi0+ZnJlZV9mbikgdi0+ZnJlZV9mbih2LT5hbGxvY19jdHgsIHYtPnJ3W2ldLmRhdGEpOwogICAgICAgIHYtPnJ3W2ldLnVzZWQgPSAwOwogICAgICAgIHYtPnJ3W2ldLmRhdGEgPSBOVUxMOwogICAgICAgIHYtPnJ3W2ldLnNpemUgPSAwOwogICAgfQp9CgpzdGF0aWMgaW5saW5lIGludCBzaGVuZ19zbnNfbG9va3VwX3ZpcnR1YWwoY29uc3QgY2hhciAqbm9ybSwgY29uc3QgY2hhciAqKm91dF9kYXRhLCB1aW50MzJfdCAqb3V0X2xlbikKewogICAgc3RhdGljIGNvbnN0IGNoYXIga1Nuc1JlZ0NmZ1tdIFNIRU5HX1ZGU19EQyA9CiAgICAgICAgInZlcnNpb249MTRcbiIKICAgICAgICAiZmlsZT1od19wbGF0Zm9ybT0vc3lzL2RldmljZXMvc29jMC9od19wbGF0Zm9ybVxuIgogICAgICAgICJmaWxlPXBsYXRmb3JtX3N1YnR5cGU9L3N5cy9kZXZpY2VzL3NvYzAvcGxhdGZvcm1fc3VidHlwZVxuIgogICAgICAgICJmaWxlPXBsYXRmb3JtX3N1YnR5cGVfaWQ9L3N5cy9kZXZpY2VzL3NvYzAvcGxhdGZvcm1fc3VidHlwZV9pZFxuIgogICAgICAgICJmaWxlPXBsYXRmb3JtX3ZlcnNpb249L3N5cy9kZXZpY2VzL3NvYzAvcGxhdGZvcm1fdmVyc2lvblxuIgogICAgICAgICJmaWxlPXNvY19pZD0vc3lzL2RldmljZXMvc29jMC9zb2NfaWRcbiIKICAgICAgICAiZmlsZT1yZXZpc2lvbj0vc3lzL2RldmljZXMvc29jMC9yZXZpc2lvblxuIgogICAgICAgICJmaWxlPW91dHB1dD0vbW50L3ZlbmRvci9wZXJzaXN0L3NlbnNvcnMvcmVnaXN0cnkvcmVnaXN0cnlcbiIKICAgICAgICAicHJvcGVydHk9cGVyc2lzdC52ZW5kb3Iuc2Vuc29ycy5lbmFibGUucHJvcGVydHk9L21udC92ZW5kb3IvcGVyc2lzdC9zZW5zb3JzL3JlZ2lzdHJ5L2ZpbGUxXG4iCiAgICAgICAgInByb3BlcnR5PXBlcnNpc3QudmVuZG9yLnNlbnNvcnMuZW5hYmxlLnByb3BlcnR5MT0vbW50L3ZlbmRvci9wZXJzaXN0L3NlbnNvcnMvcmVnaXN0cnkvZmlsZTJcbiI7CiAgICBzdGF0aWMgY29uc3QgY2hhciB2cDBbXSBTSEVOR19WRlNfREMgPSAidmVuZG9yL2V0Yy9zZW5zb3JzL3Nuc19yZWdfY29uZmlnIjsKICAgIHN0YXRpYyBjb25zdCBjaGFyIHZwMVtdIFNIRU5HX1ZGU19EQyA9ICJzeXMvZGV2aWNlcy9zb2MwL2h3X3BsYXRmb3JtIjsKICAgIHN0YXRpYyBjb25zdCBjaGFyIHZwMltdIFNIRU5HX1ZGU19EQyA9ICJzeXMvZGV2aWNlcy9zb2MwL3BsYXRmb3JtX3N1YnR5cGUiOwogICAgc3RhdGljIGNvbnN0IGNoYXIgdnAzW10gU0hFTkdfVkZTX0RDID0gInN5cy9kZXZpY2VzL3NvYzAvcGxhdGZvcm1fc3VidHlwZV9pZCI7CiAgICBzdGF0aWMgY29uc3QgY2hhciB2cDRbXSBTSEVOR19WRlNfREMgPSAic3lzL2RldmljZXMvc29jMC9wbGF0Zm9ybV92ZXJzaW9uIjsKICAgIHN0YXRpYyBjb25zdCBjaGFyIHZwNVtdIFNIRU5HX1ZGU19EQyA9ICJzeXMvZGV2aWNlcy9zb2MwL3NvY19pZCI7CiAgICBzdGF0aWMgY29uc3QgY2hhciB2cDZbXSBTSEVOR19WRlNfREMgPSAic3lzL2RldmljZXMvc29jMC9yZXZpc2lvbiI7CiAgICBzdGF0aWMgY29uc3QgY2hhciB2ZDFbXSBTSEVOR19WRlNfREMgPSAiUVJEXG4iOwogICAgc3RhdGljIGNvbnN0IGNoYXIgdmQyW10gU0hFTkdfVkZTX0RDID0gIlVua25vd25cbiI7CiAgICBzdGF0aWMgY29uc3QgY2hhciB2ZDNbXSBTSEVOR19WRlNfREMgPSAiMFxuIjsKICAgIHN0YXRpYyBjb25zdCBjaGFyIHZkNFtdIFNIRU5HX1ZGU19EQyA9ICI2NTUzNlxuIjsKICAgIHN0YXRpYyBjb25zdCBjaGFyIHZkNVtdIFNIRU5HX1ZGU19EQyA9ICI1MTlcbiI7CiAgICBzdGF0aWMgY29uc3QgY2hhciB2ZDZbXSBTSEVOR19WRlNfREMgPSAiMi4wXG4iOwogICAgc3RhdGljIGNvbnN0IHN0cnVjdCB7IGNvbnN0IGNoYXIgKnBhdGg7IGNvbnN0IGNoYXIgKmRhdGE7IHVpbnQzMl90IGxlbjsgfSBrVmlydFtdID0gewogICAgICAgIHsgdnAwLCBrU25zUmVnQ2ZnLCAodWludDMyX3QpKHNpemVvZihrU25zUmVnQ2ZnKSAtIDF1KSB9LAogICAgICAgIHsgdnAxLCB2ZDEsIDR1IH0sCiAgICAgICAgeyB2cDIsIHZkMiwgOHUgfSwKICAgICAgICB7IHZwMywgdmQzLCAydSB9LAogICAgICAgIHsgdnA0LCB2ZDQsIDZ1IH0sCiAgICAgICAgeyB2cDUsIHZkNSwgNHUgfSwKICAgICAgICB7IHZwNiwgdmQ2LCA0dSB9LAogICAgfTsKICAgIGZvciAoc2l6ZV90IGkgPSAwOyBpIDwgc2l6ZW9mKGtWaXJ0KSAvIHNpemVvZihrVmlydFswXSk7ICsraSkgewogICAgICAgIGlmIChzaGVuZ19zbnNfZXFfY2kobm9ybSwga1ZpcnRbaV0ucGF0aCkpIHsKICAgICAgICAgICAgaWYgKG91dF9kYXRhKSAqb3V0X2RhdGEgPSBrVmlydFtpXS5kYXRhOwogICAgICAgICAgICBpZiAob3V0X2xlbikgKm91dF9sZW4gPSBrVmlydFtpXS5sZW47CiAgICAgICAgICAgIHJldHVybiAwOwogICAgICAgIH0KICAgIH0KICAgIHJldHVybiAtMTsKfQoKc3RhdGljIGlubGluZSBjb25zdCBjaGFyICpzaGVuZ19zbnNfYmFzZW5hbWUoY29uc3QgY2hhciAqbm9ybSkKewogICAgY29uc3QgY2hhciAqYmFzZSA9IG5vcm07CiAgICBmb3IgKGNvbnN0IGNoYXIgKnAgPSBub3JtOyAqcDsgKytwKSBpZiAoKnAgPT0gJy8nKSBiYXNlID0gcCArIDE7CiAgICByZXR1cm4gYmFzZTsKfQoKc3RhdGljIGlubGluZSBjb25zdCBjaGFyICpzaGVuZ19zbnNfc3RyaXBfcHJlZml4KGNvbnN0IGNoYXIgKm5vcm0pCnsKICAgIHN0YXRpYyBjb25zdCBjaGFyIHAwMFtdIFNIRU5HX1ZGU19EQyA9ICJyZWFkb25seS92ZW5kb3IvZmlybXdhcmUvIjsKICAgIHN0YXRpYyBjb25zdCBjaGFyIHAwMVtdIFNIRU5HX1ZGU19EQyA9ICJyZWFkb25seS9maXJtd2FyZS8iOwogICAgc3RhdGljIGNvbnN0IGNoYXIgcDAyW10gU0hFTkdfVkZTX0RDID0gInJlYWRvbmx5LyI7CiAgICBzdGF0aWMgY29uc3QgY2hhciBwMDNbXSBTSEVOR19WRlNfREMgPSAicmVhZHdyaXRlLyI7CiAgICBzdGF0aWMgY29uc3QgY2hhciBwMDRbXSBTSEVOR19WRlNfREMgPSAibW50L3ZlbmRvci9wZXJzaXN0L3NlbnNvcnMvcmVnaXN0cnkvcmVnaXN0cnkvIjsKICAgIHN0YXRpYyBjb25zdCBjaGFyIHAwNVtdIFNIRU5HX1ZGU19EQyA9ICJtbnQvdmVuZG9yL3BlcnNpc3Qvc2Vuc29ycy9yZWdpc3RyeS8iOwogICAgc3RhdGljIGNvbnN0IGNoYXIgcDA2W10gU0hFTkdfVkZTX0RDID0gIm1udC92ZW5kb3IvcGVyc2lzdC9zZW5zb3JzLyI7CiAgICBzdGF0aWMgY29uc3QgY2hhciBwMDdbXSBTSEVOR19WRlNfREMgPSAibW50L3ZlbmRvci9wZXJzaXN0LyI7CiAgICBzdGF0aWMgY29uc3QgY2hhciBwMDhbXSBTSEVOR19WRlNfREMgPSAicGVyc2lzdC9zZW5zb3JzL3JlZ2lzdHJ5L3JlZ2lzdHJ5LyI7CiAgICBzdGF0aWMgY29uc3QgY2hhciBwMDlbXSBTSEVOR19WRlNfREMgPSAicGVyc2lzdC9zZW5zb3JzL3JlZ2lzdHJ5LyI7CiAgICBzdGF0aWMgY29uc3QgY2hhciBwMTBbXSBTSEVOR19WRlNfREMgPSAicGVyc2lzdC9zZW5zb3JzLyI7CiAgICBzdGF0aWMgY29uc3QgY2hhciBwMTFbXSBTSEVOR19WRlNfREMgPSAicGVyc2lzdC8iOwogICAgc3RhdGljIGNvbnN0IGNoYXIgcDEyW10gU0hFTkdfVkZTX0RDID0gIm9kbS9ldGMvc2Vuc29ycy9jb25maWcvIjsKICAgIHN0YXRpYyBjb25zdCBjaGFyIHAxM1tdIFNIRU5HX1ZGU19EQyA9ICJ2ZW5kb3IvZXRjL3NlbnNvcnMvY29uZmlnLyI7CiAgICBzdGF0aWMgY29uc3QgY2hhciBwMTRbXSBTSEVOR19WRlNfREMgPSAiZXRjL3NlbnNvcnMvY29uZmlnLyI7CiAgICBzdGF0aWMgY29uc3QgY2hhciBwMTVbXSBTSEVOR19WRlNfREMgPSAic2Vuc29ycy9jb25maWcvIjsKICAgIHN0YXRpYyBjb25zdCBjaGFyIHAxNltdIFNIRU5HX1ZGU19EQyA9ICJzZW5zb3JzL3JlZ2lzdHJ5L3JlZ2lzdHJ5LyI7CiAgICBzdGF0aWMgY29uc3QgY2hhciBwMTdbXSBTSEVOR19WRlNfREMgPSAic2Vuc29ycy9yZWdpc3RyeS8iOwogICAgc3RhdGljIGNvbnN0IGNoYXIgcDE4W10gU0hFTkdfVkZTX0RDID0gInNlbnNvcnMvIjsKICAgIHN0YXRpYyBjb25zdCBjaGFyIHAxOVtdIFNIRU5HX1ZGU19EQyA9ICJ2ZW5kb3IvZXRjLyI7CiAgICBzdGF0aWMgY29uc3QgY2hhciBwMjBbXSBTSEVOR19WRlNfREMgPSAib2RtL2V0Yy8iOwogICAgc3RhdGljIGNvbnN0IGNoYXIgKmNvbnN0IGtQcmVmaXhlc1tdID0gewogICAgICAgIHAwMCwgcDAxLCBwMDIsIHAwMywgcDA0LCBwMDUsIHAwNiwgcDA3LCBwMDgsIHAwOSwgcDEwLAogICAgICAgIHAxMSwgcDEyLCBwMTMsIHAxNCwgcDE1LCBwMTYsIHAxNywgcDE4LCBwMTksIHAyMCwKICAgIH07CiAgICBmb3IgKHNpemVfdCBpID0gMDsgaSA8IHNpemVvZihrUHJlZml4ZXMpIC8gc2l6ZW9mKGtQcmVmaXhlc1swXSk7ICsraSkgewogICAgICAgIGlmIChzaGVuZ19zbnNfc3RhcnRzX2NpKG5vcm0sIGtQcmVmaXhlc1tpXSkpIHJldHVybiBub3JtICsgc2hlbmdfc25zX2xlbihrUHJlZml4ZXNbaV0pOwogICAgfQogICAgcmV0dXJuIG5vcm07Cn0KCnN0YXRpYyBpbmxpbmUgaW50IHNoZW5nX3Nuc19pc19jb25maWdfZGlyKGNvbnN0IGNoYXIgKm5vcm0pCnsKICAgIHN0YXRpYyBjb25zdCBjaGFyIGMwW10gU0hFTkdfVkZTX0RDID0gIm9kbS9ldGMvc2Vuc29ycy9jb25maWciOwogICAgc3RhdGljIGNvbnN0IGNoYXIgYzFbXSBTSEVOR19WRlNfREMgPSAidmVuZG9yL2V0Yy9zZW5zb3JzL2NvbmZpZyI7CiAgICBzdGF0aWMgY29uc3QgY2hhciBjMltdIFNIRU5HX1ZGU19EQyA9ICJldGMvc2Vuc29ycy9jb25maWciOwogICAgc3RhdGljIGNvbnN0IGNoYXIgYzNbXSBTSEVOR19WRlNfREMgPSAic2Vuc29ycy9jb25maWciOwogICAgcmV0dXJuIHNoZW5nX3Nuc19lcV9jaShub3JtLCBjMCkgfHwKICAgICAgICAgICBzaGVuZ19zbnNfZXFfY2kobm9ybSwgYzEpIHx8CiAgICAgICAgICAgc2hlbmdfc25zX2VxX2NpKG5vcm0sIGMyKSB8fAogICAgICAgICAgIHNoZW5nX3Nuc19lcV9jaShub3JtLCBjMyk7Cn0KCnN0YXRpYyBpbmxpbmUgaW50IHNoZW5nX3Nuc19pc19yZWdpc3RyeV9kaXIoY29uc3QgY2hhciAqbm9ybSkKewogICAgc3RhdGljIGNvbnN0IGNoYXIgcjBbXSBTSEVOR19WRlNfREMgPSAibW50L3ZlbmRvci9wZXJzaXN0L3NlbnNvcnMvcmVnaXN0cnkvcmVnaXN0cnkiOwogICAgc3RhdGljIGNvbnN0IGNoYXIgcjFbXSBTSEVOR19WRlNfREMgPSAicGVyc2lzdC9zZW5zb3JzL3JlZ2lzdHJ5L3JlZ2lzdHJ5IjsKICAgIHN0YXRpYyBjb25zdCBjaGFyIHIyW10gU0hFTkdfVkZTX0RDID0gInNlbnNvcnMvcmVnaXN0cnkvcmVnaXN0cnkiOwogICAgcmV0dXJuIHNoZW5nX3Nuc19lcV9jaShub3JtLCByMCkgfHwKICAgICAgICAgICBzaGVuZ19zbnNfZXFfY2kobm9ybSwgcjEpIHx8CiAgICAgICAgICAgc2hlbmdfc25zX2VxX2NpKG5vcm0sIHIyKTsKfQoKc3RhdGljIGlubGluZSBpbnQgc2hlbmdfc25zX21hdGNoX3JvKGNvbnN0IFNoZW5nU2Vuc29yc1ZmcyAqdiwgY29uc3QgY2hhciAqbm9ybSwgY29uc3QgU2hlbmdTZW5zb3JSZWdGaWxlICoqb3V0X2YpCnsKICAgIGlmICghdiB8fCAhdi0+cm9fZmlsZXMgfHwgIW5vcm1bMF0pIHJldHVybiAtMTsKICAgIGNvbnN0IGNoYXIgKnN0cmlwcGVkID0gc2hlbmdfc25zX3N0cmlwX3ByZWZpeChub3JtKTsKICAgIGNvbnN0IGNoYXIgKmJhc2UgPSBzaGVuZ19zbnNfYmFzZW5hbWUobm9ybSk7CiAgICAvKiAxLiBleGFjdCBub3JtYWxpemVkIHBhdGggbWF0Y2ggKi8KICAgIGZvciAodWludDMyX3QgaSA9IDA7IGkgPCB2LT5yb19jb3VudDsgKytpKSB7CiAgICAgICAgaWYgKHNoZW5nX3Nuc19lcV9jaSh2LT5yb19maWxlc1tpXS5wYXRoLCBub3JtKSkgewogICAgICAgICAgICBpZiAob3V0X2YpICpvdXRfZiA9ICZ2LT5yb19maWxlc1tpXTsKICAgICAgICAgICAgcmV0dXJuIDA7CiAgICAgICAgfQogICAgfQogICAgLyogMi4gc3RyaXBwZWQgcmVsYXRpdmUgcGF0aCBtYXRjaCAqLwogICAgaWYgKHN0cmlwcGVkICE9IG5vcm0gJiYgc3RyaXBwZWRbMF0pIHsKICAgICAgICBmb3IgKHVpbnQzMl90IGkgPSAwOyBpIDwgdi0+cm9fY291bnQ7ICsraSkgewogICAgICAgICAgICBjb25zdCBjaGFyICpyc3RyaXAgPSBzaGVuZ19zbnNfc3RyaXBfcHJlZml4KHYtPnJvX2ZpbGVzW2ldLnBhdGgpOwogICAgICAgICAgICBpZiAoc2hlbmdfc25zX2VxX2NpKHYtPnJvX2ZpbGVzW2ldLnBhdGgsIHN0cmlwcGVkKSB8fCBzaGVuZ19zbnNfZXFfY2kocnN0cmlwLCBzdHJpcHBlZCkpIHsKICAgICAgICAgICAgICAgIGlmIChvdXRfZikgKm91dF9mID0gJnYtPnJvX2ZpbGVzW2ldOwogICAgICAgICAgICAgICAgcmV0dXJuIDA7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CiAgICAvKiAzLiBiYXNlbmFtZSBtYXRjaCAoZm9yIFRGVFAvcmVnaXN0cnkgbG9va3VwcykgKi8KICAgIGlmIChiYXNlWzBdKSB7CiAgICAgICAgZm9yICh1aW50MzJfdCBpID0gMDsgaSA8IHYtPnJvX2NvdW50OyArK2kpIHsKICAgICAgICAgICAgaWYgKHNoZW5nX3Nuc19lcV9jaShzaGVuZ19zbnNfYmFzZW5hbWUodi0+cm9fZmlsZXNbaV0ucGF0aCksIGJhc2UpKSB7CiAgICAgICAgICAgICAgICBpZiAob3V0X2YpICpvdXRfZiA9ICZ2LT5yb19maWxlc1tpXTsKICAgICAgICAgICAgICAgIHJldHVybiAwOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQogICAgcmV0dXJuIC0xOwp9CgpzdGF0aWMgaW5saW5lIGludCBzaGVuZ19zbnNfbWF0Y2hfcncoY29uc3QgU2hlbmdTZW5zb3JzVmZzICp2LCBjb25zdCBjaGFyICpub3JtKQp7CiAgICBjb25zdCBjaGFyICpiYXNlID0gc2hlbmdfc25zX2Jhc2VuYW1lKG5vcm0pOwogICAgaWYgKCFiYXNlWzBdKSByZXR1cm4gLTE7CiAgICBmb3IgKHVpbnQzMl90IGkgPSAwOyBpIDwgU0hFTkdfU05TX1JXX01BWF9GSUxFUzsgKytpKSB7CiAgICAgICAgaWYgKHYtPnJ3W2ldLnVzZWQgJiYgKHNoZW5nX3Nuc19lcV9jaSh2LT5yd1tpXS5uYW1lLCBiYXNlKSB8fCBzaGVuZ19zbnNfZXFfY2kodi0+cndbaV0ubmFtZSwgbm9ybSkpKSB7CiAgICAgICAgICAgIHJldHVybiAoaW50KWk7CiAgICAgICAgfQogICAgfQogICAgcmV0dXJuIC0xOwp9CgpzdGF0aWMgaW5saW5lIGludCBzaGVuZ19zbnNfdmZzX3JlYWQoY29uc3QgU2hlbmdTZW5zb3JzVmZzICp2LCBjb25zdCBjaGFyICpyZXFfcGF0aCwgdWludDhfdCAqKm91dF9idWYsIHVpbnQzMl90ICpvdXRfbGVuKQp7CiAgICBpZiAoIXYgfHwgIXYtPmFsbG9jX2ZuIHx8ICFyZXFfcGF0aCB8fCAhcmVxX3BhdGhbMF0pIHJldHVybiAtMTsKICAgIGNoYXIgbm9ybVsyNTZdOwogICAgc2hlbmdfc25zX25vcm1fcGF0aChyZXFfcGF0aCwgbm9ybSwgc2l6ZW9mKG5vcm0pKTsKICAgIGlmICghbm9ybVswXSkgcmV0dXJuIC0xOwoKICAgIGNvbnN0IGNoYXIgKnZkYXRhID0gTlVMTDsKICAgIHVpbnQzMl90IHZsZW4gPSAwOwogICAgaWYgKHNoZW5nX3Nuc19sb29rdXBfdmlydHVhbChub3JtLCAmdmRhdGEsICZ2bGVuKSA9PSAwKSB7CiAgICAgICAgdWludDhfdCAqYnVmID0gKHVpbnQ4X3QgKil2LT5hbGxvY19mbih2LT5hbGxvY19jdHgsIHZsZW4gPyB2bGVuIDogMXUpOwogICAgICAgIGlmICghYnVmKSByZXR1cm4gLTE7CiAgICAgICAgZm9yICh1aW50MzJfdCBpID0gMDsgaSA8IHZsZW47ICsraSkgYnVmW2ldID0gKHVpbnQ4X3QpdmRhdGFbaV07CiAgICAgICAgKm91dF9idWYgPSBidWY7ICpvdXRfbGVuID0gdmxlbjsKICAgICAgICByZXR1cm4gMDsKICAgIH0KCiAgICBjb25zdCBpbnQgcndfaWR4ID0gc2hlbmdfc25zX21hdGNoX3J3KHYsIG5vcm0pOwogICAgaWYgKHJ3X2lkeCA+PSAwKSB7CiAgICAgICAgY29uc3QgdWludDMyX3Qgc3ogPSB2LT5yd1tyd19pZHhdLnNpemU7CiAgICAgICAgdWludDhfdCAqYnVmID0gKHVpbnQ4X3QgKil2LT5hbGxvY19mbih2LT5hbGxvY19jdHgsIHN6ID8gc3ogOiAxdSk7CiAgICAgICAgaWYgKCFidWYpIHJldHVybiAtMTsKICAgICAgICBmb3IgKHVpbnQzMl90IGkgPSAwOyBpIDwgc3o7ICsraSkgYnVmW2ldID0gdi0+cndbcndfaWR4XS5kYXRhW2ldOwogICAgICAgICpvdXRfYnVmID0gYnVmOyAqb3V0X2xlbiA9IHN6OwogICAgICAgIHJldHVybiAwOwogICAgfQoKICAgIGNvbnN0IFNoZW5nU2Vuc29yUmVnRmlsZSAqcmYgPSBOVUxMOwogICAgaWYgKHNoZW5nX3Nuc19tYXRjaF9ybyh2LCBub3JtLCAmcmYpID09IDAgJiYgcmYpIHsKICAgICAgICB1aW50OF90ICpidWYgPSAodWludDhfdCAqKXYtPmFsbG9jX2ZuKHYtPmFsbG9jX2N0eCwgcmYtPnNpemUgPyByZi0+c2l6ZSA6IDF1KTsKICAgICAgICBpZiAoIWJ1ZikgcmV0dXJuIC0xOwogICAgICAgIGZvciAodWludDMyX3QgaSA9IDA7IGkgPCByZi0+c2l6ZTsgKytpKSBidWZbaV0gPSByZi0+ZGF0YVtpXTsKICAgICAgICAqb3V0X2J1ZiA9IGJ1ZjsgKm91dF9sZW4gPSByZi0+c2l6ZTsKICAgICAgICByZXR1cm4gMDsKICAgIH0KICAgIHJldHVybiAtMTsKfQoKc3RhdGljIGlubGluZSBpbnQgc2hlbmdfc25zX3Zmc193cml0ZV9hdChTaGVuZ1NlbnNvcnNWZnMgKnYsIGNvbnN0IGNoYXIgKnJlcV9wYXRoLCB1aW50MzJfdCBvZmZzZXQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgY29uc3QgdWludDhfdCAqZGF0YSwgdWludDMyX3QgbGVuKQp7CiAgICBpZiAoIXYgfHwgIXYtPmFsbG9jX2ZuIHx8ICFyZXFfcGF0aCB8fCAhcmVxX3BhdGhbMF0pIHJldHVybiAtMTsKICAgIGlmIChvZmZzZXQgPiBTSEVOR19TTlNfUldfTUFYX0JZVEVTIHx8IGxlbiA+IFNIRU5HX1NOU19SV19NQVhfQllURVMgLSBvZmZzZXQpIHJldHVybiAtMTsKICAgIGNoYXIgbm9ybVsyNTZdOwogICAgc2hlbmdfc25zX25vcm1fcGF0aChyZXFfcGF0aCwgbm9ybSwgc2l6ZW9mKG5vcm0pKTsKICAgIGNvbnN0IGNoYXIgKmJhc2UgPSBzaGVuZ19zbnNfYmFzZW5hbWUobm9ybSk7CiAgICBpZiAoIWJhc2VbMF0pIHJldHVybiAtMTsKCiAgICBpbnQgc2xvdCA9IHNoZW5nX3Nuc19tYXRjaF9ydyh2LCBub3JtKTsKICAgIGlmIChzbG90IDwgMCkgewogICAgICAgIGZvciAodWludDMyX3QgaSA9IDA7IGkgPCBTSEVOR19TTlNfUldfTUFYX0ZJTEVTOyArK2kpIHsKICAgICAgICAgICAgaWYgKCF2LT5yd1tpXS51c2VkKSB7IHNsb3QgPSAoaW50KWk7IGJyZWFrOyB9CiAgICAgICAgfQogICAgfQogICAgaWYgKHNsb3QgPCAwKSByZXR1cm4gLTE7CgogICAgY29uc3QgdWludDMyX3Qgb2xkX3N6ID0gKHYtPnJ3W3Nsb3RdLnVzZWQgJiYgdi0+cndbc2xvdF0uZGF0YSkgPyB2LT5yd1tzbG90XS5zaXplIDogMHU7CiAgICBjb25zdCB1aW50MzJfdCBlbmRfc3ogPSBvZmZzZXQgKyBsZW47CiAgICBjb25zdCB1aW50MzJfdCBuZXdfc3ogPSAob2Zmc2V0ID09IDB1ICYmIGxlbiA9PSAwdSkgPyAwdSA6IChlbmRfc3ogPiBvbGRfc3ogPyBlbmRfc3ogOiBvbGRfc3opOwogICAgdWludDhfdCAqY29weSA9ICh1aW50OF90ICopdi0+YWxsb2NfZm4odi0+YWxsb2NfY3R4LCBuZXdfc3ogPyBuZXdfc3ogOiAxdSk7CiAgICBpZiAoIWNvcHkpIHJldHVybiAtMTsKICAgIGZvciAodWludDMyX3QgaSA9IDA7IGkgPCBuZXdfc3o7ICsraSkgY29weVtpXSA9IDA7CiAgICBpZiAob2Zmc2V0ID4gMHUgJiYgdi0+cndbc2xvdF0uZGF0YSkgewogICAgICAgIGNvbnN0IHVpbnQzMl90IGtlZXAgPSAob2xkX3N6IDwgbmV3X3N6KSA/IG9sZF9zeiA6IG5ld19zejsKICAgICAgICBmb3IgKHVpbnQzMl90IGkgPSAwOyBpIDwga2VlcDsgKytpKSBjb3B5W2ldID0gdi0+cndbc2xvdF0uZGF0YVtpXTsKICAgIH0KICAgIGZvciAodWludDMyX3QgaSA9IDA7IGkgPCBsZW47ICsraSkgY29weVtvZmZzZXQgKyBpXSA9IGRhdGEgPyBkYXRhW2ldIDogMDsKCiAgICBpZiAodi0+cndbc2xvdF0uZGF0YSAmJiB2LT5mcmVlX2ZuKSB2LT5mcmVlX2ZuKHYtPmFsbG9jX2N0eCwgdi0+cndbc2xvdF0uZGF0YSk7CiAgICB2LT5yd1tzbG90XS5kYXRhID0gY29weTsKICAgIHYtPnJ3W3Nsb3RdLnNpemUgPSBuZXdfc3o7CiAgICB2LT5yd1tzbG90XS51c2VkID0gMXU7CiAgICBzaXplX3QgbiA9IDA7CiAgICB3aGlsZSAoYmFzZVtuXSAmJiBuICsgMXUgPCBzaXplb2Yodi0+cndbc2xvdF0ubmFtZSkpIHsgdi0+cndbc2xvdF0ubmFtZVtuXSA9IGJhc2Vbbl07ICsrbjsgfQogICAgdi0+cndbc2xvdF0ubmFtZVtuXSA9IDA7CiAgICByZXR1cm4gMDsKfQoKc3RhdGljIGlubGluZSBpbnQgc2hlbmdfc25zX3Zmc193cml0ZShTaGVuZ1NlbnNvcnNWZnMgKnYsIGNvbnN0IGNoYXIgKnJlcV9wYXRoLCBjb25zdCB1aW50OF90ICpkYXRhLCB1aW50MzJfdCBsZW4pCnsKICAgIHJldHVybiBzaGVuZ19zbnNfdmZzX3dyaXRlX2F0KHYsIHJlcV9wYXRoLCAwdSwgZGF0YSwgbGVuKTsKfQoKc3RhdGljIGlubGluZSBpbnQgc2hlbmdfc25zX3Zmc19zdGF0KGNvbnN0IFNoZW5nU2Vuc29yc1ZmcyAqdiwgY29uc3QgY2hhciAqcmVxX3BhdGgsIGludCAqb3V0X2lzX2RpciwgdWludDY0X3QgKm91dF9zaXplKQp7CiAgICBpZiAoIXYgfHwgIXJlcV9wYXRoIHx8ICFyZXFfcGF0aFswXSkgcmV0dXJuIC0xOwogICAgY2hhciBub3JtWzI1Nl07CiAgICBzaGVuZ19zbnNfbm9ybV9wYXRoKHJlcV9wYXRoLCBub3JtLCBzaXplb2Yobm9ybSkpOwogICAgaWYgKCFub3JtWzBdKSByZXR1cm4gLTE7CgogICAgdWludDMyX3QgdmxlbiA9IDA7CiAgICBpZiAoc2hlbmdfc25zX2xvb2t1cF92aXJ0dWFsKG5vcm0sIE5VTEwsICZ2bGVuKSA9PSAwKSB7CiAgICAgICAgaWYgKG91dF9pc19kaXIpICpvdXRfaXNfZGlyID0gMDsKICAgICAgICBpZiAob3V0X3NpemUpICpvdXRfc2l6ZSA9IHZsZW47CiAgICAgICAgcmV0dXJuIDA7CiAgICB9CiAgICBpZiAoc2hlbmdfc25zX2lzX2NvbmZpZ19kaXIobm9ybSkgfHwgc2hlbmdfc25zX2lzX3JlZ2lzdHJ5X2Rpcihub3JtKSkgewogICAgICAgIGlmIChvdXRfaXNfZGlyKSAqb3V0X2lzX2RpciA9IDE7CiAgICAgICAgaWYgKG91dF9zaXplKSAqb3V0X3NpemUgPSAwOwogICAgICAgIHJldHVybiAwOwogICAgfQogICAgY29uc3QgaW50IHJ3X2lkeCA9IHNoZW5nX3Nuc19tYXRjaF9ydyh2LCBub3JtKTsKICAgIGlmIChyd19pZHggPj0gMCkgewogICAgICAgIGlmIChvdXRfaXNfZGlyKSAqb3V0X2lzX2RpciA9IDA7CiAgICAgICAgaWYgKG91dF9zaXplKSAqb3V0X3NpemUgPSB2LT5yd1tyd19pZHhdLnNpemU7CiAgICAgICAgcmV0dXJuIDA7CiAgICB9CiAgICBjb25zdCBTaGVuZ1NlbnNvclJlZ0ZpbGUgKnJmID0gTlVMTDsKICAgIGlmIChzaGVuZ19zbnNfbWF0Y2hfcm8odiwgbm9ybSwgJnJmKSA9PSAwICYmIHJmKSB7CiAgICAgICAgaWYgKG91dF9pc19kaXIpICpvdXRfaXNfZGlyID0gMDsKICAgICAgICBpZiAob3V0X3NpemUpICpvdXRfc2l6ZSA9IHJmLT5zaXplOwogICAgICAgIHJldHVybiAwOwogICAgfQogICAgcmV0dXJuIC0xOwp9CgpzdGF0aWMgaW5saW5lIGludCBzaGVuZ19zbnNfdmZzX2xpc3RfZGlyKGNvbnN0IFNoZW5nU2Vuc29yc1ZmcyAqdiwgY29uc3QgY2hhciAqcmVxX3BhdGgsIHVpbnQ4X3QgKipvdXRfbmFtZXMsIHVpbnQzMl90ICpvdXRfbGVuKQp7CiAgICBpZiAoIXYgfHwgIXYtPmFsbG9jX2ZuIHx8ICFyZXFfcGF0aCB8fCAhcmVxX3BhdGhbMF0pIHJldHVybiAtMTsKICAgIGNoYXIgbm9ybVsyNTZdOwogICAgc2hlbmdfc25zX25vcm1fcGF0aChyZXFfcGF0aCwgbm9ybSwgc2l6ZW9mKG5vcm0pKTsKICAgIGNvbnN0IGludCB3YW50X2NmZyA9IHNoZW5nX3Nuc19pc19jb25maWdfZGlyKG5vcm0pOwogICAgY29uc3QgaW50IHdhbnRfcmVnID0gc2hlbmdfc25zX2lzX3JlZ2lzdHJ5X2Rpcihub3JtKTsKICAgIGlmICghd2FudF9jZmcgJiYgIXdhbnRfcmVnKSByZXR1cm4gLTE7CgogICAgY29uc3QgdWludDMyX3QgY2FwID0gMzI3Njh1OwogICAgdWludDhfdCAqYnVmID0gKHVpbnQ4X3QgKil2LT5hbGxvY19mbih2LT5hbGxvY19jdHgsIGNhcCk7CiAgICBpZiAoIWJ1ZikgcmV0dXJuIC0xOwogICAgdWludDMyX3QgcG9zID0gMDsKCiAgICBpZiAod2FudF9jZmcgJiYgdi0+cm9fZmlsZXMpIHsKICAgICAgICBmb3IgKHVpbnQzMl90IGkgPSAwOyBpIDwgdi0+cm9fY291bnQ7ICsraSkgewogICAgICAgICAgICBpZiAoIXNoZW5nX3Nuc19zdGFydHNfY2kodi0+cm9fZmlsZXNbaV0ucGF0aCwgImNvbmZpZy8iKSkgY29udGludWU7CiAgICAgICAgICAgIGNvbnN0IGNoYXIgKm5hbWUgPSBzaGVuZ19zbnNfYmFzZW5hbWUodi0+cm9fZmlsZXNbaV0ucGF0aCk7CiAgICAgICAgICAgIGNvbnN0IHNpemVfdCBuID0gc2hlbmdfc25zX2xlbihuYW1lKTsKICAgICAgICAgICAgaWYgKG4gPiAwICYmIHBvcyArIG4gKyAxdSA8PSBjYXApIHsKICAgICAgICAgICAgICAgIGZvciAoc2l6ZV90IGsgPSAwOyBrIDwgbjsgKytrKSBidWZbcG9zKytdID0gKHVpbnQ4X3QpbmFtZVtrXTsKICAgICAgICAgICAgICAgIGJ1Zltwb3MrK10gPSAwOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQogICAgaWYgKHdhbnRfcmVnKSB7CiAgICAgICAgaWYgKHYtPnJvX2ZpbGVzKSB7CiAgICAgICAgICAgIGZvciAodWludDMyX3QgaSA9IDA7IGkgPCB2LT5yb19jb3VudDsgKytpKSB7CiAgICAgICAgICAgICAgICBpZiAoIXNoZW5nX3Nuc19zdGFydHNfY2kodi0+cm9fZmlsZXNbaV0ucGF0aCwgInJlZ2lzdHJ5LyIpKSBjb250aW51ZTsKICAgICAgICAgICAgICAgIGNvbnN0IGNoYXIgKm5hbWUgPSBzaGVuZ19zbnNfYmFzZW5hbWUodi0+cm9fZmlsZXNbaV0ucGF0aCk7CiAgICAgICAgICAgICAgICBjb25zdCBzaXplX3QgbiA9IHNoZW5nX3Nuc19sZW4obmFtZSk7CiAgICAgICAgICAgICAgICBpZiAobiA+IDAgJiYgcG9zICsgbiArIDF1IDw9IGNhcCkgewogICAgICAgICAgICAgICAgICAgIGZvciAoc2l6ZV90IGsgPSAwOyBrIDwgbjsgKytrKSBidWZbcG9zKytdID0gKHVpbnQ4X3QpbmFtZVtrXTsKICAgICAgICAgICAgICAgICAgICBidWZbcG9zKytdID0gMDsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBmb3IgKHVpbnQzMl90IGkgPSAwOyBpIDwgU0hFTkdfU05TX1JXX01BWF9GSUxFUzsgKytpKSB7CiAgICAgICAgICAgIGlmICghdi0+cndbaV0udXNlZCkgY29udGludWU7CiAgICAgICAgICAgIGNvbnN0IHNpemVfdCBuID0gc2hlbmdfc25zX2xlbih2LT5yd1tpXS5uYW1lKTsKICAgICAgICAgICAgaWYgKG4gPiAwICYmIHBvcyArIG4gKyAxdSA8PSBjYXApIHsKICAgICAgICAgICAgICAgIGZvciAoc2l6ZV90IGsgPSAwOyBrIDwgbjsgKytrKSBidWZbcG9zKytdID0gKHVpbnQ4X3Qpdi0+cndbaV0ubmFtZVtrXTsKICAgICAgICAgICAgICAgIGJ1Zltwb3MrK10gPSAwOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgICpvdXRfbmFtZXMgPSBidWY7CiAgICAqb3V0X2xlbiA9IHBvczsKICAgIHJldHVybiAwOwp9CgojaWZkZWYgX19jcGx1c3BsdXMKfQojZW5kaWYKI2VuZGlmIC8qIFNIRU5HX1NFTlNPUlNfVkZTX0ggKi8K
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+/* Freestanding C11 virtual filesystem for SM8550 ADSP sensor_pd (shared by TFTP-over-QRTR
+ * and FastRPC apps_std). Serves:
+ *   1. Built-in sns_reg_config and sys/devices/soc0 metadata matching SM8550 (soc_id=519).
+ *   2. Embedded ROM sensor config/registry entries (ShengSensorsRegistryData.h).
+ *   3. Bounded in-memory RW overlay so ADSP sensor_pd registry writes persist for the boot. */
+#ifndef SHENG_SENSORS_VFS_H
+#define SHENG_SENSORS_VFS_H
+
+#include <stdint.h>
+#include <stddef.h>
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+#if defined(__APPLE__) && defined(XNU_TARGET_OS_OSX)
+#define SHENG_VFS_DC __attribute__((section("__DATA,__firmware")))
+#elif defined(__APPLE__)
+#define SHENG_VFS_DC __attribute__((section("__DATA_CONST,__const")))
+#else
+#define SHENG_VFS_DC
+#endif
+
+typedef struct {
+    const char *path;     /* normalized relative path, forward slashes, no leading slash */
+    const uint8_t *data;
+    uint32_t size;
+} ShengSensorRegFile;
+
+#define SHENG_SNS_RW_MAX_FILES 512u
+#define SHENG_SNS_RW_MAX_BYTES 32768u
+
+typedef void *(*ShengSnsAllocFn)(void *ctx, size_t n);
+typedef void  (*ShengSnsFreeFn)(void *ctx, void *p);
+
+typedef struct {
+    uint8_t used;
+    char name[128];
+    uint32_t size;
+    uint8_t *data;
+} ShengSnsRwFile;
+
+typedef struct {
+    const ShengSensorRegFile *ro_files;
+    uint32_t ro_count;
+    ShengSnsAllocFn alloc_fn;
+    ShengSnsFreeFn free_fn;
+    void *alloc_ctx;
+    ShengSnsRwFile rw[SHENG_SNS_RW_MAX_FILES];
+} ShengSensorsVfs;
+
+static inline char sheng_sns_lower(char c)
+{
+    return (c >= 'A' && c <= 'Z') ? (char)(c + 32) : c;
+}
+
+static inline int sheng_sns_eq_ci(const char *a, const char *b)
+{
+    if (!a || !b) return 0;
+    while (*a && *b) {
+        if (sheng_sns_lower(*a) != sheng_sns_lower(*b)) return 0;
+        ++a; ++b;
+    }
+    return (*a == 0 && *b == 0);
+}
+
+static inline int sheng_sns_starts_ci(const char *s, const char *pfx)
+{
+    while (*pfx) {
+        if (sheng_sns_lower(*s) != sheng_sns_lower(*pfx)) return 0;
+        ++s; ++pfx;
+    }
+    return 1;
+}
+
+static inline size_t sheng_sns_len(const char *s)
+{
+    size_t n = 0;
+    while (s && s[n]) ++n;
+    return n;
+}
+
+/* Normalizes separators to '/', strips leading slashes, resolves '.' and '..'. */
+static inline void sheng_sns_norm_path(const char *in, char *out, size_t cap)
+{
+    if (!out || cap == 0) return;
+    out[0] = 0;
+    if (!in) return;
+    size_t pos = 0;
+    size_t i = 0;
+    while (in[i] && pos + 2u < cap) {
+        while (in[i] == '/' || in[i] == '\\') ++i;
+        if (!in[i]) break;
+        size_t s = i;
+        while (in[i] && in[i] != '/' && in[i] != '\\') ++i;
+        size_t slen = i - s;
+        if (slen == 1u && in[s] == '.') continue;
+        if (slen == 2u && in[s] == '.' && in[s + 1u] == '.') {
+            if (pos > 0 && out[pos - 1u] == '/') --pos;
+            while (pos > 0 && out[pos - 1u] != '/') --pos;
+            out[pos] = 0;
+            continue;
+        }
+        if (pos > 0 && out[pos - 1u] != '/' && pos + 1u < cap) out[pos++] = '/';
+        for (size_t k = 0; k < slen && pos + 1u < cap; ++k) out[pos++] = in[s + k];
+    }
+    while (pos > 0 && out[pos - 1u] == '/') --pos;
+    out[pos] = 0;
+}
+
+static inline void sheng_sns_vfs_init(ShengSensorsVfs *v, const ShengSensorRegFile *ro_files, uint32_t ro_count,
+                                      ShengSnsAllocFn alloc_fn, ShengSnsFreeFn free_fn, void *alloc_ctx)
+{
+    for (size_t i = 0; i < sizeof(*v); ++i) ((uint8_t *)v)[i] = 0;
+    v->ro_files = ro_files;
+    v->ro_count = ro_count;
+    v->alloc_fn = alloc_fn;
+    v->free_fn = free_fn;
+    v->alloc_ctx = alloc_ctx;
+}
+
+static inline void sheng_sns_vfs_shutdown(ShengSensorsVfs *v)
+{
+    if (!v) return;
+    for (uint32_t i = 0; i < SHENG_SNS_RW_MAX_FILES; ++i) {
+        if (v->rw[i].used && v->rw[i].data && v->free_fn) v->free_fn(v->alloc_ctx, v->rw[i].data);
+        v->rw[i].used = 0;
+        v->rw[i].data = NULL;
+        v->rw[i].size = 0;
+    }
+}
+
+static inline int sheng_sns_lookup_virtual(const char *norm, const char **out_data, uint32_t *out_len)
+{
+    static const char kSnsRegCfg[] SHENG_VFS_DC =
+        "version=14\n"
+        "file=hw_platform=/sys/devices/soc0/hw_platform\n"
+        "file=platform_subtype=/sys/devices/soc0/platform_subtype\n"
+        "file=platform_subtype_id=/sys/devices/soc0/platform_subtype_id\n"
+        "file=platform_version=/sys/devices/soc0/platform_version\n"
+        "file=soc_id=/sys/devices/soc0/soc_id\n"
+        "file=revision=/sys/devices/soc0/revision\n"
+        "file=output=/mnt/vendor/persist/sensors/registry/registry\n"
+        "property=persist.vendor.sensors.enable.property=/mnt/vendor/persist/sensors/registry/file1\n"
+        "property=persist.vendor.sensors.enable.property1=/mnt/vendor/persist/sensors/registry/file2\n";
+    static const char vp0[] SHENG_VFS_DC = "vendor/etc/sensors/sns_reg_config";
+    static const char vp1[] SHENG_VFS_DC = "sys/devices/soc0/hw_platform";
+    static const char vp2[] SHENG_VFS_DC = "sys/devices/soc0/platform_subtype";
+    static const char vp3[] SHENG_VFS_DC = "sys/devices/soc0/platform_subtype_id";
+    static const char vp4[] SHENG_VFS_DC = "sys/devices/soc0/platform_version";
+    static const char vp5[] SHENG_VFS_DC = "sys/devices/soc0/soc_id";
+    static const char vp6[] SHENG_VFS_DC = "sys/devices/soc0/revision";
+    static const char vd1[] SHENG_VFS_DC = "QRD\n";
+    static const char vd2[] SHENG_VFS_DC = "Unknown\n";
+    static const char vd3[] SHENG_VFS_DC = "0\n";
+    static const char vd4[] SHENG_VFS_DC = "65536\n";
+    static const char vd5[] SHENG_VFS_DC = "519\n";
+    static const char vd6[] SHENG_VFS_DC = "2.0\n";
+    static const struct { const char *path; const char *data; uint32_t len; } kVirt[] = {
+        { vp0, kSnsRegCfg, (uint32_t)(sizeof(kSnsRegCfg) - 1u) },
+        { vp1, vd1, 4u },
+        { vp2, vd2, 8u },
+        { vp3, vd3, 2u },
+        { vp4, vd4, 6u },
+        { vp5, vd5, 4u },
+        { vp6, vd6, 4u },
+    };
+    for (size_t i = 0; i < sizeof(kVirt) / sizeof(kVirt[0]); ++i) {
+        if (sheng_sns_eq_ci(norm, kVirt[i].path)) {
+            if (out_data) *out_data = kVirt[i].data;
+            if (out_len) *out_len = kVirt[i].len;
+            return 0;
+        }
+    }
+    return -1;
+}
+
+static inline const char *sheng_sns_basename(const char *norm)
+{
+    const char *base = norm;
+    for (const char *p = norm; *p; ++p) if (*p == '/') base = p + 1;
+    return base;
+}
+
+static inline const char *sheng_sns_strip_prefix(const char *norm)
+{
+    static const char p00[] SHENG_VFS_DC = "readonly/vendor/firmware/";
+    static const char p01[] SHENG_VFS_DC = "readonly/firmware/";
+    static const char p02[] SHENG_VFS_DC = "readonly/";
+    static const char p03[] SHENG_VFS_DC = "readwrite/";
+    static const char p04[] SHENG_VFS_DC = "mnt/vendor/persist/sensors/registry/registry/";
+    static const char p05[] SHENG_VFS_DC = "mnt/vendor/persist/sensors/registry/";
+    static const char p06[] SHENG_VFS_DC = "mnt/vendor/persist/sensors/";
+    static const char p07[] SHENG_VFS_DC = "mnt/vendor/persist/";
+    static const char p08[] SHENG_VFS_DC = "persist/sensors/registry/registry/";
+    static const char p09[] SHENG_VFS_DC = "persist/sensors/registry/";
+    static const char p10[] SHENG_VFS_DC = "persist/sensors/";
+    static const char p11[] SHENG_VFS_DC = "persist/";
+    static const char p12[] SHENG_VFS_DC = "odm/etc/sensors/config/";
+    static const char p13[] SHENG_VFS_DC = "vendor/etc/sensors/config/";
+    static const char p14[] SHENG_VFS_DC = "etc/sensors/config/";
+    static const char p15[] SHENG_VFS_DC = "sensors/config/";
+    static const char p16[] SHENG_VFS_DC = "sensors/registry/registry/";
+    static const char p17[] SHENG_VFS_DC = "sensors/registry/";
+    static const char p18[] SHENG_VFS_DC = "sensors/";
+    static const char p19[] SHENG_VFS_DC = "vendor/etc/";
+    static const char p20[] SHENG_VFS_DC = "odm/etc/";
+    static const char *const kPrefixes[] = {
+        p00, p01, p02, p03, p04, p05, p06, p07, p08, p09, p10,
+        p11, p12, p13, p14, p15, p16, p17, p18, p19, p20,
+    };
+    for (size_t i = 0; i < sizeof(kPrefixes) / sizeof(kPrefixes[0]); ++i) {
+        if (sheng_sns_starts_ci(norm, kPrefixes[i])) return norm + sheng_sns_len(kPrefixes[i]);
+    }
+    return norm;
+}
+
+static inline int sheng_sns_is_config_dir(const char *norm)
+{
+    static const char c0[] SHENG_VFS_DC = "odm/etc/sensors/config";
+    static const char c1[] SHENG_VFS_DC = "vendor/etc/sensors/config";
+    static const char c2[] SHENG_VFS_DC = "etc/sensors/config";
+    static const char c3[] SHENG_VFS_DC = "sensors/config";
+    return sheng_sns_eq_ci(norm, c0) ||
+           sheng_sns_eq_ci(norm, c1) ||
+           sheng_sns_eq_ci(norm, c2) ||
+           sheng_sns_eq_ci(norm, c3);
+}
+
+static inline int sheng_sns_is_registry_dir(const char *norm)
+{
+    static const char r0[] SHENG_VFS_DC = "mnt/vendor/persist/sensors/registry/registry";
+    static const char r1[] SHENG_VFS_DC = "persist/sensors/registry/registry";
+    static const char r2[] SHENG_VFS_DC = "sensors/registry/registry";
+    return sheng_sns_eq_ci(norm, r0) ||
+           sheng_sns_eq_ci(norm, r1) ||
+           sheng_sns_eq_ci(norm, r2);
+}
+
+static inline int sheng_sns_match_ro(const ShengSensorsVfs *v, const char *norm, const ShengSensorRegFile **out_f)
+{
+    if (!v || !v->ro_files || !norm[0]) return -1;
+    const char *stripped = sheng_sns_strip_prefix(norm);
+    const char *base = sheng_sns_basename(norm);
+    /* 1. exact normalized path match */
+    for (uint32_t i = 0; i < v->ro_count; ++i) {
+        if (sheng_sns_eq_ci(v->ro_files[i].path, norm)) {
+            if (out_f) *out_f = &v->ro_files[i];
+            return 0;
+        }
+    }
+    /* 2. stripped relative path match */
+    if (stripped != norm && stripped[0]) {
+        for (uint32_t i = 0; i < v->ro_count; ++i) {
+            const char *rstrip = sheng_sns_strip_prefix(v->ro_files[i].path);
+            if (sheng_sns_eq_ci(v->ro_files[i].path, stripped) || sheng_sns_eq_ci(rstrip, stripped)) {
+                if (out_f) *out_f = &v->ro_files[i];
+                return 0;
+            }
+        }
+    }
+    /* 3. basename match (for TFTP/registry lookups) */
+    if (base[0]) {
+        for (uint32_t i = 0; i < v->ro_count; ++i) {
+            if (sheng_sns_eq_ci(sheng_sns_basename(v->ro_files[i].path), base)) {
+                if (out_f) *out_f = &v->ro_files[i];
+                return 0;
+            }
+        }
+    }
+    return -1;
+}
+
+static inline int sheng_sns_match_rw(const ShengSensorsVfs *v, const char *norm)
+{
+    const char *base = sheng_sns_basename(norm);
+    if (!base[0]) return -1;
+    for (uint32_t i = 0; i < SHENG_SNS_RW_MAX_FILES; ++i) {
+        if (v->rw[i].used && (sheng_sns_eq_ci(v->rw[i].name, base) || sheng_sns_eq_ci(v->rw[i].name, norm))) {
+            return (int)i;
+        }
+    }
+    return -1;
+}
+
+static inline int sheng_sns_vfs_read(const ShengSensorsVfs *v, const char *req_path, uint8_t **out_buf, uint32_t *out_len)
+{
+    if (!v || !v->alloc_fn || !req_path || !req_path[0]) return -1;
+    char norm[256];
+    sheng_sns_norm_path(req_path, norm, sizeof(norm));
+    if (!norm[0]) return -1;
+
+    const char *vdata = NULL;
+    uint32_t vlen = 0;
+    if (sheng_sns_lookup_virtual(norm, &vdata, &vlen) == 0) {
+        uint8_t *buf = (uint8_t *)v->alloc_fn(v->alloc_ctx, vlen ? vlen : 1u);
+        if (!buf) return -1;
+        for (uint32_t i = 0; i < vlen; ++i) buf[i] = (uint8_t)vdata[i];
+        *out_buf = buf; *out_len = vlen;
+        return 0;
+    }
+
+    const int rw_idx = sheng_sns_match_rw(v, norm);
+    if (rw_idx >= 0) {
+        const uint32_t sz = v->rw[rw_idx].size;
+        uint8_t *buf = (uint8_t *)v->alloc_fn(v->alloc_ctx, sz ? sz : 1u);
+        if (!buf) return -1;
+        for (uint32_t i = 0; i < sz; ++i) buf[i] = v->rw[rw_idx].data[i];
+        *out_buf = buf; *out_len = sz;
+        return 0;
+    }
+
+    const ShengSensorRegFile *rf = NULL;
+    if (sheng_sns_match_ro(v, norm, &rf) == 0 && rf) {
+        uint8_t *buf = (uint8_t *)v->alloc_fn(v->alloc_ctx, rf->size ? rf->size : 1u);
+        if (!buf) return -1;
+        for (uint32_t i = 0; i < rf->size; ++i) buf[i] = rf->data[i];
+        *out_buf = buf; *out_len = rf->size;
+        return 0;
+    }
+    return -1;
+}
+
+static inline int sheng_sns_vfs_write_at(ShengSensorsVfs *v, const char *req_path, uint32_t offset,
+                                         const uint8_t *data, uint32_t len)
+{
+    if (!v || !v->alloc_fn || !req_path || !req_path[0]) return -1;
+    if (offset > SHENG_SNS_RW_MAX_BYTES || len > SHENG_SNS_RW_MAX_BYTES - offset) return -1;
+    char norm[256];
+    sheng_sns_norm_path(req_path, norm, sizeof(norm));
+    const char *base = sheng_sns_basename(norm);
+    if (!base[0]) return -1;
+
+    int slot = sheng_sns_match_rw(v, norm);
+    if (slot < 0) {
+        for (uint32_t i = 0; i < SHENG_SNS_RW_MAX_FILES; ++i) {
+            if (!v->rw[i].used) { slot = (int)i; break; }
+        }
+    }
+    if (slot < 0) return -1;
+
+    const uint32_t old_sz = (v->rw[slot].used && v->rw[slot].data) ? v->rw[slot].size : 0u;
+    const uint32_t end_sz = offset + len;
+    const uint32_t new_sz = (offset == 0u && len == 0u) ? 0u : (end_sz > old_sz ? end_sz : old_sz);
+    uint8_t *copy = (uint8_t *)v->alloc_fn(v->alloc_ctx, new_sz ? new_sz : 1u);
+    if (!copy) return -1;
+    for (uint32_t i = 0; i < new_sz; ++i) copy[i] = 0;
+    if (offset > 0u && v->rw[slot].data) {
+        const uint32_t keep = (old_sz < new_sz) ? old_sz : new_sz;
+        for (uint32_t i = 0; i < keep; ++i) copy[i] = v->rw[slot].data[i];
+    }
+    for (uint32_t i = 0; i < len; ++i) copy[offset + i] = data ? data[i] : 0;
+
+    if (v->rw[slot].data && v->free_fn) v->free_fn(v->alloc_ctx, v->rw[slot].data);
+    v->rw[slot].data = copy;
+    v->rw[slot].size = new_sz;
+    v->rw[slot].used = 1u;
+    size_t n = 0;
+    while (base[n] && n + 1u < sizeof(v->rw[slot].name)) { v->rw[slot].name[n] = base[n]; ++n; }
+    v->rw[slot].name[n] = 0;
+    return 0;
+}
+
+static inline int sheng_sns_vfs_write(ShengSensorsVfs *v, const char *req_path, const uint8_t *data, uint32_t len)
+{
+    return sheng_sns_vfs_write_at(v, req_path, 0u, data, len);
+}
+
+static inline int sheng_sns_vfs_stat(const ShengSensorsVfs *v, const char *req_path, int *out_is_dir, uint64_t *out_size)
+{
+    if (!v || !req_path || !req_path[0]) return -1;
+    char norm[256];
+    sheng_sns_norm_path(req_path, norm, sizeof(norm));
+    if (!norm[0]) return -1;
+
+    uint32_t vlen = 0;
+    if (sheng_sns_lookup_virtual(norm, NULL, &vlen) == 0) {
+        if (out_is_dir) *out_is_dir = 0;
+        if (out_size) *out_size = vlen;
+        return 0;
+    }
+    if (sheng_sns_is_config_dir(norm) || sheng_sns_is_registry_dir(norm)) {
+        if (out_is_dir) *out_is_dir = 1;
+        if (out_size) *out_size = 0;
+        return 0;
+    }
+    const int rw_idx = sheng_sns_match_rw(v, norm);
+    if (rw_idx >= 0) {
+        if (out_is_dir) *out_is_dir = 0;
+        if (out_size) *out_size = v->rw[rw_idx].size;
+        return 0;
+    }
+    const ShengSensorRegFile *rf = NULL;
+    if (sheng_sns_match_ro(v, norm, &rf) == 0 && rf) {
+        if (out_is_dir) *out_is_dir = 0;
+        if (out_size) *out_size = rf->size;
+        return 0;
+    }
+    return -1;
+}
+
+static inline int sheng_sns_vfs_list_dir(const ShengSensorsVfs *v, const char *req_path, uint8_t **out_names, uint32_t *out_len)
+{
+    if (!v || !v->alloc_fn || !req_path || !req_path[0]) return -1;
+    char norm[256];
+    sheng_sns_norm_path(req_path, norm, sizeof(norm));
+    const int want_cfg = sheng_sns_is_config_dir(norm);
+    const int want_reg = sheng_sns_is_registry_dir(norm);
+    if (!want_cfg && !want_reg) return -1;
+
+    const uint32_t cap = 32768u;
+    uint8_t *buf = (uint8_t *)v->alloc_fn(v->alloc_ctx, cap);
+    if (!buf) return -1;
+    uint32_t pos = 0;
+
+    if (want_cfg && v->ro_files) {
+        for (uint32_t i = 0; i < v->ro_count; ++i) {
+            if (!sheng_sns_starts_ci(v->ro_files[i].path, "config/")) continue;
+            const char *name = sheng_sns_basename(v->ro_files[i].path);
+            const size_t n = sheng_sns_len(name);
+            if (n > 0 && pos + n + 1u <= cap) {
+                for (size_t k = 0; k < n; ++k) buf[pos++] = (uint8_t)name[k];
+                buf[pos++] = 0;
+            }
+        }
+    }
+    if (want_reg) {
+        if (v->ro_files) {
+            for (uint32_t i = 0; i < v->ro_count; ++i) {
+                if (!sheng_sns_starts_ci(v->ro_files[i].path, "registry/")) continue;
+                const char *name = sheng_sns_basename(v->ro_files[i].path);
+                const size_t n = sheng_sns_len(name);
+                if (n > 0 && pos + n + 1u <= cap) {
+                    for (size_t k = 0; k < n; ++k) buf[pos++] = (uint8_t)name[k];
+                    buf[pos++] = 0;
+                }
+            }
+        }
+        for (uint32_t i = 0; i < SHENG_SNS_RW_MAX_FILES; ++i) {
+            if (!v->rw[i].used) continue;
+            const size_t n = sheng_sns_len(v->rw[i].name);
+            if (n > 0 && pos + n + 1u <= cap) {
+                for (size_t k = 0; k < n; ++k) buf[pos++] = (uint8_t)v->rw[i].name[k];
+                buf[pos++] = 0;
+            }
+        }
+    }
+
+    *out_names = buf;
+    *out_len = pos;
+    return 0;
+}
+
+#ifdef __cplusplus
+}
+#endif
+#endif /* SHENG_SENSORS_VFS_H */

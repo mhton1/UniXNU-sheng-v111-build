@@ -1,1 +1,136 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJHZW5lcmF0ZSBsb2NhbCBzdG9jayBhdWRpbyBkYXRhIGZvciB0aGUgZXhpc3RpbmcgYm9hcmQgYnVpbGRlci4gTm8gZG93bmxvYWRzLgoKVGhlIG1hbmlmZXN0IGlzIGFuIGV4cGxpY2l0bHkgc2VsZWN0ZWQgbG9jYWwgZGV2ZWxvcG1lbnQgaW5wdXQsIG5vdCBhIHN0YXRlbWVudAp0aGF0IHRoZSBzdXBwbGllZCBjYWxpYnJhdGlvbiBvciBncmFwaCBoYXMgYmVlbiBxdWFsaWZpZWQgb24gdGhlIGRldmljZS4KIiIiCmltcG9ydCBhcmdwYXJzZQppbXBvcnQganNvbgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKaW1wb3J0IHJlCmZyb20gc2hlbmdfc3RvY2tfYXVkaW8gaW1wb3J0IGJhY2tlbmQsIG1ha2VfcGxhbiwgcmVxdWlyZSwgc2hhCmZyb20gc2hlbmdfY3MzNV9maXJtd2FyZSBpbXBvcnQgZmlybXdhcmUsIGNvZWZmaWNpZW50cwoKS0VZUyA9IHsweGExMDAwMDAwOiAweGExMDAwMDAxLCAweGEyMDAwMDAwOiAweGEyMDAwMDAxLCAweGFiMDAwMDAwOiAxLCAweGFjMDAwMDAwOiAweGFjMDAwMDAyfQpBTVBTID0gKCdUUkwnLCAnVExIJywgJ1RMTCcsICdCTEgnLCAnQkxMJywgJ0JSTCcpCgoKZGVmIHJ1bnRpbWVfY29udHJvbHMoZncpOgogICAgZm9yIGFsZ29yaXRobSwgbmFtZSwgd3JpdGFibGUgaW4gKCgweDE4MjBkNiwgJ0hBTE9fU1RBVEUnLCBUcnVlKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAoMHg1ZjIxMiwgJ0FVRElPX1NUQVRFJywgRmFsc2UpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICgweDVmMjEyLCAnRVJST1InLCBGYWxzZSksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKDB4NWYyMjQsICdBTExPV19BQ1RfQk9PVCcsIFRydWUpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICgweDVmMjEwLCAnQ0FMX0FNQklFTlQnLCBUcnVlKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAoMHg1ZjIwZSwgJ0lOUF9DTkRfQ0hfQkFMJywgVHJ1ZSkpOgogICAgICAgIG1hdGNoZXMgPSBbYyBmb3IgYyBpbiBmd1snY29udHJvbHMnXSBpZiBjWyduYW1lJ10gPT0gbmFtZSBhbmQgY1snYWxnb3JpdGhtJ10gPT0gYWxnb3JpdGhtXQogICAgICAgIHJlcXVpcmUobGVuKG1hdGNoZXMpID09IDEsICdyZXF1aXJlZCBydW50aW1lIGNvbnRyb2w6ICcgKyBuYW1lKQogICAgICAgIGMgPSBtYXRjaGVzWzBdCiAgICAgICAgcmVxdWlyZShjWydraW5kJ10gPT0gNSBhbmQgY1snYnl0ZXMnXSA9PSA0IGFuZCBjWydmbGFncyddICYgMSBhbmQKICAgICAgICAgICAgICAgIChub3Qgd3JpdGFibGUgb3IgY1snZmxhZ3MnXSAmIDIpLCAncnVudGltZSBjb250cm9sIHR5cGUvYWNjZXNzOiAnICsgbmFtZSkKCgpkZWYgZ2VuZXJhdGUobWFuaWZlc3QsIG91dHB1dCk6CiAgICBvdXRwdXQgPSBQYXRoKG91dHB1dCkKICAgIG91dHB1dC5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCiAgICBwcmVhbWJsZSA9ICcvKiBHZW5lcmF0ZWQgbG9jYWwgc3RvY2sgaW5wdXRzLiBCdWlsZCBvdXRwdXQgb25seS4gKi9cbiNpbmNsdWRlICJTaGVuZ1N0b2NrQXVkaW8uaCJcbicKICAgIGlmIG1hbmlmZXN0IGlzIE5vbmU6CiAgICAgICAgKG91dHB1dCAvICdTaGVuZ1N0b2NrQXVkaW9EYXRhLmMnKS53cml0ZV90ZXh0KHByZWFtYmxlICsgJ2NvbnN0IFNoZW5nU3RvY2tBdWRpbyBuYXRpdmVfc3RvY2tfYXVkaW8gPSB7MH07XG4nKQogICAgICAgIHJlc3VsdCA9IGRpY3QoYXZhaWxhYmxlPUZhbHNlLCByZWFzb249J25vIGxvY2FsIHN0b2NrIGlucHV0IG1hbmlmZXN0JywgaW5wdXRzPVtdKQogICAgICAgIChvdXRwdXQgLyAnc3RvY2stYXVkaW8uanNvbicpLndyaXRlX3RleHQoanNvbi5kdW1wcyhyZXN1bHQsIGluZGVudD0yKSArICdcbicpCiAgICAgICAgcmV0dXJuIHJlc3VsdAogICAgbWFuaWZlc3QgPSBQYXRoKG1hbmlmZXN0KS5yZXNvbHZlKCkKICAgIHJhdyA9IG1hbmlmZXN0LnJlYWRfYnl0ZXMoKQogICAgcmVxdWlyZShsZW4ocmF3KSA8PSA2NTUzNiwgJ21hbmlmZXN0IHRvbyBsYXJnZScpCiAgICBkb2MgPSBqc29uLmxvYWRzKHJhdykKICAgIHJlcXVpcmUoZG9jLmdldCgnc2NoZW1hJykgPT0gMSBhbmQgZG9jLmdldCgnZGV2aWNlJykgPT0gJ3NoZW5nJywgJ3N0b2NrIG1hbmlmZXN0IHNjaGVtYS9kZXZpY2UnKQogICAgcmVxdWlyZWQgPSB7J2FjZGInLCAncmVzb3VyY2UnLCAnbWl4ZXInLCAnZmlybXdhcmUnfSB8IHNldChBTVBTKQogICAgcmVxdWlyZShzZXQoZG9jLmdldCgnaW5wdXRzJywge30pKSA9PSByZXF1aXJlZCwgJ2V4YWN0IHN0b2NrIGlucHV0IHNldCByZXF1aXJlZCcpCiAgICBpbnB1dHMsIGV2aWRlbmNlID0ge30sIFtdCiAgICBmb3IgbmFtZSBpbiBzb3J0ZWQocmVxdWlyZWQpOgogICAgICAgIGl0ZW0gPSBkb2NbJ2lucHV0cyddW25hbWVdCiAgICAgICAgcmVxdWlyZShzZXQoaXRlbSkgPT0geydwYXRoJywgJ3NoYTI1Nid9LCAnbWFuaWZlc3QgaW5wdXQgZmllbGRzJykKICAgICAgICByZXF1aXJlKGlzaW5zdGFuY2UoaXRlbVsnc2hhMjU2J10sIHN0cikgYW5kIHJlLmZ1bGxtYXRjaCgnWzAtOWEtZl17NjR9JywgaXRlbVsnc2hhMjU2J10pLCAnU0hBMjU2IHJlcXVpcmVkJykKICAgICAgICBwYXRoID0gUGF0aChpdGVtWydwYXRoJ10pCiAgICAgICAgcGF0aCA9IChtYW5pZmVzdC5wYXJlbnQgLyBwYXRoKS5yZXNvbHZlKCkgaWYgbm90IHBhdGguaXNfYWJzb2x1dGUoKSBlbHNlIHBhdGgucmVzb2x2ZSgpCiAgICAgICAgcmVxdWlyZShwYXRoLmlzX2ZpbGUoKSBhbmQgMCA8IHBhdGguc3RhdCgpLnN0X3NpemUgPD0gMTYgKiAxMDI0ICogMTAyNCwgJ2lucHV0IG1pc3Npbmcvc2l6ZTogJyArIG5hbWUpCiAgICAgICAgZGF0YSA9IHBhdGgucmVhZF9ieXRlcygpCiAgICAgICAgcmVxdWlyZShzaGEoZGF0YSkgPT0gaXRlbVsnc2hhMjU2J10sICdpbnB1dCBTSEEyNTYgbWlzbWF0Y2g6ICcgKyBuYW1lKQogICAgICAgIGlucHV0c1tuYW1lXSA9IGRhdGEKICAgICAgICBldmlkZW5jZS5hcHBlbmQoZGljdChuYW1lPW5hbWUsIHBhdGg9c3RyKHBhdGgpLCBieXRlcz1sZW4oZGF0YSksIHNoYTI1Nj1zaGEoZGF0YSkpKQogICAgcGxhbiA9IG1ha2VfcGxhbihpbnB1dHNbJ2FjZGInXSwgS0VZUykKICAgIGZvciBpaWQsIG1pZCBpbiAoKDB4NDAwMSwgMHgwNzAwMTAwMCksICgweDQwMDMsIDB4MDcwMDEwMDUpLCAoMHg0MDA0LCAweDA3MDAxMDAzKSk6CiAgICAgICAgcmVxdWlyZShwbGFuWydtb2R1bGVzJ10uZ2V0KGlpZCwge30pLmdldCgnbWlkJykgPT0gbWlkLCAndW5zdXBwb3J0ZWQgc3RvY2sgUENNIGJvdW5kYXJ5JykKICAgIHRyYW5zcG9ydCA9IGJhY2tlbmQoaW5wdXRzWydyZXNvdXJjZSddLCBpbnB1dHNbJ21peGVyJ10pCiAgICBmdyA9IGZpcm13YXJlKGlucHV0c1snZmlybXdhcmUnXSkKICAgIHJ1bnRpbWVfY29udHJvbHMoZncpCiAgICBjbyA9IHtuYW1lOiBjb2VmZmljaWVudHMoaW5wdXRzW25hbWVdLCBmdykgZm9yIG5hbWUgaW4gQU1QU30KICAgIHJlcXVpcmUobGVuKHBsYW5bJ29wZW4nXSkgPD0gMTYzODQgYW5kIHN1bShtYXAobGVuLCBwbGFuWydjYWxpYnJhdGlvbiddKSkgPD0gMTYzODQsICdBUE0gc2NyYXRjaCBjYXBhY2l0eScpCiAgICBsaW5lcywgY2FjaGUgPSBbcHJlYW1ibGVdLCB7fQoKICAgIHJvX2NvbnN0ID0gJ19fYXR0cmlidXRlX18oKHNlY3Rpb24oIl9fREFUQV9DT05TVCxfX2NvbnN0IikpKSAnCgogICAgZGVmIGJsb2IoZGF0YSk6CiAgICAgICAgZGlnZXN0ID0gc2hhKGRhdGEpCiAgICAgICAgaWYgZGlnZXN0IG5vdCBpbiBjYWNoZToKICAgICAgICAgICAgc3ltYm9sID0gJ3N0b2NrX2J5dGVzXycgKyBzdHIobGVuKGNhY2hlKSkKICAgICAgICAgICAgY2FjaGVbZGlnZXN0XSA9IHN5bWJvbAogICAgICAgICAgICBsaW5lcy5hcHBlbmQoJ3N0YXRpYyBjb25zdCB1aW50OF90ICcgKyBzeW1ib2wgKyAnW10gJyArIHJvX2NvbnN0ICsgJz0ge1xuJyArCiAgICAgICAgICAgICAgICAgICAgICAgICAnXG4nLmpvaW4oJywnLmpvaW4oc3RyKHgpIGZvciB4IGluIGRhdGFbaTppKzMyXSkgKyAnLCcgZm9yIGkgaW4gcmFuZ2UoMCwgbGVuKGRhdGEpLCAzMikpICsgJ1xufTtcbicpCiAgICAgICAgcmV0dXJuIGNhY2hlW2RpZ2VzdF0KCiAgICBzdHJfY2FjaGUgPSB7fQoKICAgIGRlZiBjc3RyKHRleHQpOgogICAgICAgIGlmIHRleHQgbm90IGluIHN0cl9jYWNoZToKICAgICAgICAgICAgc3ltYm9sID0gJ3N0b2NrX3N0cl8nICsgc3RyKGxlbihzdHJfY2FjaGUpKQogICAgICAgICAgICBzdHJfY2FjaGVbdGV4dF0gPSBzeW1ib2wKICAgICAgICAgICAgbGluZXMuYXBwZW5kKGYnc3RhdGljIGNvbnN0IGNoYXIge3N5bWJvbH1bXSB7cm9fY29uc3R9PSB7anNvbi5kdW1wcyh0ZXh0KX07XG4nKQogICAgICAgIHJldHVybiBzdHJfY2FjaGVbdGV4dF0KCiAgICBncmFwaCwgY2FsLCBlbmFibGUgPSAoYmxvYihkYXRhKSBmb3IgZGF0YSBpbiAocGxhblsnb3BlbiddLCBiJycuam9pbihwbGFuWydjYWxpYnJhdGlvbiddKSwgcGxhblsnZW5hYmxlJ10pKQogICAgc2VnbWVudHMgPSBbZid7e3tzWyJyZWdpc3RlciJdfXUse2xlbihzWyJkYXRhIl0pfXUse2Jsb2Ioc1siZGF0YSJdKX19fScgZm9yIHMgaW4gZndbJ3NlZ21lbnRzJ11dCiAgICBsaW5lcy5hcHBlbmQoZidzdGF0aWMgY29uc3QgQ3MzNUZpcm13YXJlU2VnbWVudCBzdG9ja19maXJtd2FyZVtdIHtyb19jb25zdH09IHt7JyArICcsJy5qb2luKHNlZ21lbnRzKSArICd9O1xuJykKICAgIGZvciBuYW1lIGluIEFNUFM6CiAgICAgICAgcmVjb3JkcyA9IFtmJ3t7e2NbImtpbmQiXX11LHtjWyJvZmZzZXQiXX11LHtjWyJhbGdvcml0aG0iXX11LHtjWyJ2ZXJzaW9uIl19dSx7bGVuKGNbImRhdGEiXSl9dSx7YmxvYihjWyJkYXRhIl0pfX19JwogICAgICAgICAgICAgICAgICAgZm9yIGMgaW4gY29bbmFtZV1dCiAgICAgICAgbGluZXMuYXBwZW5kKGYnc3RhdGljIGNvbnN0IENzMzVDb2VmZmljaWVudCBzdG9ja197bmFtZX1bXSB7cm9fY29uc3R9PSB7eycgKyAnLCcuam9pbihyZWNvcmRzKSArICd9O1xuJykKICAgIHJlY29yZHMgPSBbJ3slZHUsJWR1LCVkdSwlZHUsJXN9JyAlIChjWydhbGdvcml0aG0nXSwgY1sna2luZCddLCBjWyd3b3JkcyddLCBjWydieXRlcyddLCBjc3RyKGNbJ25hbWUnXSkpCiAgICAgICAgICAgICAgIGZvciBjIGluIGZ3Wydjb250cm9scyddXQogICAgbGluZXMuYXBwZW5kKGYnc3RhdGljIGNvbnN0IENzMzVDb250cm9sIHN0b2NrX2NvbnRyb2xzW10ge3JvX2NvbnN0fT0ge3snICsgJywnLmpvaW4ocmVjb3JkcykgKyAnfTtcbicpCiAgICBsaW5lcy5hcHBlbmQoZidzdGF0aWMgY29uc3QgdWludDMyX3Qgc3RvY2tfc3ViZ3JhcGhzW10ge3JvX2NvbnN0fT0ge3snICsgJywnLmpvaW4oc3RyKHMpICsgJ3UnIGZvciBzIGluIHBsYW5bJ29yZGVyJ10pICsgJ307XG4nKQogICAgYW1wcyA9IFtmJ3t7c3RvY2tfe2FbIm5hbWUiXX0se2xlbihjb1thWyJuYW1lIl1dKX11LHthWyJyeDEiXX11LHthWyJyeDIiXX11LHthWyJnYWluIl19dSwnICsKICAgICAgICAgICAgJ3snICsgJywnLmpvaW4oc3RyKHYpKyd1JyBmb3IgdiBpbiBhWyd0eF9zb3VyY2VzJ10pICsgJ30seycgKwogICAgICAgICAgICAnLCcuam9pbihzdHIodikrJ3UnIGZvciB2IGluIGFbJ3R4X3Nsb3RzJ10pICsgJ30sJyArCiAgICAgICAgICAgIGYne2FbInR4X21hc2siXX11LHthWyJub2lzZV9nYXRlIl19dSx7YVsiZHJlIl19dX19JyBmb3IgYSBpbiB0cmFuc3BvcnRbJ2FtcHMnXV0KICAgIGxpbmVzLmFwcGVuZChmJ2NvbnN0IFNoZW5nU3RvY2tBdWRpbyBuYXRpdmVfc3RvY2tfYXVkaW8ge3JvX2NvbnN0fT0ge3sxLCAnICsKICAgICAgICAgICAgICAgICBmJ3t7e2dyYXBofSx7bGVuKHBsYW5bIm9wZW4iXSl9dX19LHt7e2NhbH0se3N1bShtYXAobGVuLCBwbGFuWyJjYWxpYnJhdGlvbiJdKSl9dX19LHt7e2VuYWJsZX0se2xlbihwbGFuWyJlbmFibGUiXSl9dX19LCcgKwogICAgICAgICAgICAgICAgIGYnc3RvY2tfc3ViZ3JhcGhzLHtsZW4ocGxhblsib3JkZXIiXSl9dSx7cGxhblsiZGFwX2lpZCJdfXUsMHg0MDAxdSwweDQwMDN1LDB4NDAwNHUsJyArCiAgICAgICAgICAgICAgICAgZidzdG9ja19maXJtd2FyZSx7bGVuKHNlZ21lbnRzKX11LHN0b2NrX2NvbnRyb2xzLHtsZW4ocmVjb3Jkcyl9dSwnICsgJ3snICsgJywnLmpvaW4oYW1wcykgKyAnfX07XG4nKQogICAgZ2VuZXJhdGVkID0gJycuam9pbihsaW5lcykKICAgIChvdXRwdXQgLyAnU2hlbmdTdG9ja0F1ZGlvRGF0YS5jJykud3JpdGVfdGV4dChnZW5lcmF0ZWQpCiAgICByZXN1bHQgPSBkaWN0KGF2YWlsYWJsZT1UcnVlLCBhY3RpdmF0aW9uPSdzZWxlY3RlZCBhdCBib290OyBvdXRwdXQgcmVxdWlyZXMgREFQIHJlYWRiYWNrLCBncmFwaCBuZWdvdGlhdGlvbiwgb3duZWQgUENNIHByb2dyZXNzIGFuZCBzaXggaGVhbHRoeSBhbXBzJywKICAgICAgICAgICAgICAgICAgbWFuaWZlc3Rfc2hhMjU2PXNoYShyYXcpLCBpbnB1dHM9ZXZpZGVuY2UsIHN1YmdyYXBocz1wbGFuWydvcmRlciddLAogICAgICAgICAgICAgICAgICBtb2R1bGVzPWxlbihwbGFuWydtb2R1bGVzJ10pLCBkYXBfaWlkPXBsYW5bJ2RhcF9paWQnXSwgZGFwX292ZXJyaWRlcz1wbGFuWydkYXBfb3ZlcnJpZGVzJ10sCiAgICAgICAgICAgICAgICAgIGdyYXBoX2J5dGVzPWxlbihwbGFuWydvcGVuJ10pLAogICAgICAgICAgICAgICAgICBjYWxpYnJhdGlvbl9ibG9ja3M9bGVuKHBsYW5bJ2NhbGlicmF0aW9uJ10pLCBjYWxpYnJhdGlvbl9ieXRlcz1zdW0obWFwKGxlbiwgcGxhblsnY2FsaWJyYXRpb24nXSkpLAogICAgICAgICAgICAgICAgICBkZWZlcnJlZF9jb25uZWN0aW9ucz1bZGljdChjb25uZWN0aW9uPWxpc3QobGluayksIGV4dGVybmFsX293bmVyPXBsYW5bJ293bmVycyddW2xpbmtbMl0gaWYgbGlua1swXSBpbiBwbGFuWydtb2R1bGVzJ10gZWxzZSBsaW5rWzBdXSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZvciBsaW5rIGluIHBsYW5bJ2RlZmVycmVkX2Nvbm5lY3Rpb25zJ11dLAogICAgICAgICAgICAgICAgICBiYWNrZW5kPXRyYW5zcG9ydCwgdGRtPXBsYW5bJ3RkbSddLCBib3VuZGFyaWVzPXBsYW5bJ2JvdW5kYXJpZXMnXSwKICAgICAgICAgICAgICAgICAgYW1wX2RlbHRhX3BvbGljeT0nYmFzZSBQcm90ZWN0aW9uIGNvZWZmaWNpZW50czsgbm8gRGVsdGEgU2VsZWN0IHJlcXVlc3QgaW4gc2VsZWN0ZWQgbWl4ZXIgcm91dGUnLAogICAgICAgICAgICAgICAgICBmaXJtd2FyZV9zZWdtZW50cz1sZW4oc2VnbWVudHMpLCBjb250cm9scz1sZW4ocmVjb3JkcyksCiAgICAgICAgICAgICAgICAgIGNvZWZmaWNpZW50cz17bmFtZTogbGVuKGNvW25hbWVdKSBmb3IgbmFtZSBpbiBBTVBTfSwKICAgICAgICAgICAgICAgICAgZ2VuZXJhdGVkX3NoYTI1Nj1zaGEoZ2VuZXJhdGVkLmVuY29kZSgpKSkKICAgIChvdXRwdXQgLyAnc3RvY2stYXVkaW8uanNvbicpLndyaXRlX3RleHQoanNvbi5kdW1wcyhyZXN1bHQsIGluZGVudD0yKSArICdcbicpCiAgICByZXR1cm4gcmVzdWx0CgoKaWYgX19uYW1lX18gPT0gJ19fbWFpbl9fJzoKICAgIHBhcnNlciA9IGFyZ3BhcnNlLkFyZ3VtZW50UGFyc2VyKGRlc2NyaXB0aW9uPV9fZG9jX18pCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCctLW1hbmlmZXN0JywgdHlwZT1QYXRoKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgnLS1vdXQnLCB0eXBlPVBhdGgsIHJlcXVpcmVkPVRydWUpCiAgICBhcmdzID0gcGFyc2VyLnBhcnNlX2FyZ3MoKQogICAgdHJ5OgogICAgICAgIHJlc3VsdCA9IGdlbmVyYXRlKGFyZ3MubWFuaWZlc3QsIGFyZ3Mub3V0KQogICAgZXhjZXB0IChWYWx1ZUVycm9yLCBPU0Vycm9yLCBLZXlFcnJvciwgVHlwZUVycm9yKSBhcyBlOgogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoJ3N0b2NrIGF1ZGlvOiAnICsgc3RyKGUpKQogICAgcHJpbnQoanNvbi5kdW1wcyhkaWN0KGF2YWlsYWJsZT1yZXN1bHRbJ2F2YWlsYWJsZSddLCByZXBvcnQ9c3RyKGFyZ3Mub3V0IC8gJ3N0b2NrLWF1ZGlvLmpzb24nKSkpKQo=
+#!/usr/bin/env python3
+"""Generate local stock audio data for the existing board builder. No downloads.
+
+The manifest is an explicitly selected local development input, not a statement
+that the supplied calibration or graph has been qualified on the device.
+"""
+import argparse
+import json
+from pathlib import Path
+import re
+from sheng_stock_audio import backend, make_plan, require, sha
+from sheng_cs35_firmware import firmware, coefficients
+
+KEYS = {0xa1000000: 0xa1000001, 0xa2000000: 0xa2000001, 0xab000000: 1, 0xac000000: 0xac000002}
+AMPS = ('TRL', 'TLH', 'TLL', 'BLH', 'BLL', 'BRL')
+
+
+def runtime_controls(fw):
+    for algorithm, name, writable in ((0x1820d6, 'HALO_STATE', True),
+                                      (0x5f212, 'AUDIO_STATE', False),
+                                      (0x5f212, 'ERROR', False),
+                                      (0x5f224, 'ALLOW_ACT_BOOT', True),
+                                      (0x5f210, 'CAL_AMBIENT', True),
+                                      (0x5f20e, 'INP_CND_CH_BAL', True)):
+        matches = [c for c in fw['controls'] if c['name'] == name and c['algorithm'] == algorithm]
+        require(len(matches) == 1, 'required runtime control: ' + name)
+        c = matches[0]
+        require(c['kind'] == 5 and c['bytes'] == 4 and c['flags'] & 1 and
+                (not writable or c['flags'] & 2), 'runtime control type/access: ' + name)
+
+
+def generate(manifest, output):
+    output = Path(output)
+    output.mkdir(parents=True, exist_ok=True)
+    preamble = '/* Generated local stock inputs. Build output only. */\n#include "ShengStockAudio.h"\n'
+    if manifest is None:
+        (output / 'ShengStockAudioData.c').write_text(preamble + 'const ShengStockAudio native_stock_audio = {0};\n')
+        result = dict(available=False, reason='no local stock input manifest', inputs=[])
+        (output / 'stock-audio.json').write_text(json.dumps(result, indent=2) + '\n')
+        return result
+    manifest = Path(manifest).resolve()
+    raw = manifest.read_bytes()
+    require(len(raw) <= 65536, 'manifest too large')
+    doc = json.loads(raw)
+    require(doc.get('schema') == 1 and doc.get('device') == 'sheng', 'stock manifest schema/device')
+    required = {'acdb', 'resource', 'mixer', 'firmware'} | set(AMPS)
+    require(set(doc.get('inputs', {})) == required, 'exact stock input set required')
+    inputs, evidence = {}, []
+    for name in sorted(required):
+        item = doc['inputs'][name]
+        require(set(item) == {'path', 'sha256'}, 'manifest input fields')
+        require(isinstance(item['sha256'], str) and re.fullmatch('[0-9a-f]{64}', item['sha256']), 'SHA256 required')
+        path = Path(item['path'])
+        path = (manifest.parent / path).resolve() if not path.is_absolute() else path.resolve()
+        require(path.is_file() and 0 < path.stat().st_size <= 16 * 1024 * 1024, 'input missing/size: ' + name)
+        data = path.read_bytes()
+        require(sha(data) == item['sha256'], 'input SHA256 mismatch: ' + name)
+        inputs[name] = data
+        evidence.append(dict(name=name, path=str(path), bytes=len(data), sha256=sha(data)))
+    plan = make_plan(inputs['acdb'], KEYS)
+    for iid, mid in ((0x4001, 0x07001000), (0x4003, 0x07001005), (0x4004, 0x07001003)):
+        require(plan['modules'].get(iid, {}).get('mid') == mid, 'unsupported stock PCM boundary')
+    transport = backend(inputs['resource'], inputs['mixer'])
+    fw = firmware(inputs['firmware'])
+    runtime_controls(fw)
+    co = {name: coefficients(inputs[name], fw) for name in AMPS}
+    require(len(plan['open']) <= 16384 and sum(map(len, plan['calibration'])) <= 16384, 'APM scratch capacity')
+    lines, cache = [preamble], {}
+
+    ro_const = '__attribute__((section("__DATA_CONST,__const"))) '
+
+    def blob(data):
+        digest = sha(data)
+        if digest not in cache:
+            symbol = 'stock_bytes_' + str(len(cache))
+            cache[digest] = symbol
+            lines.append('static const uint8_t ' + symbol + '[] ' + ro_const + '= {\n' +
+                         '\n'.join(','.join(str(x) for x in data[i:i+32]) + ',' for i in range(0, len(data), 32)) + '\n};\n')
+        return cache[digest]
+
+    str_cache = {}
+
+    def cstr(text):
+        if text not in str_cache:
+            symbol = 'stock_str_' + str(len(str_cache))
+            str_cache[text] = symbol
+            lines.append(f'static const char {symbol}[] {ro_const}= {json.dumps(text)};\n')
+        return str_cache[text]
+
+    graph, cal, enable = (blob(data) for data in (plan['open'], b''.join(plan['calibration']), plan['enable']))
+    segments = [f'{{{s["register"]}u,{len(s["data"])}u,{blob(s["data"])}}}' for s in fw['segments']]
+    lines.append(f'static const Cs35FirmwareSegment stock_firmware[] {ro_const}= {{' + ','.join(segments) + '};\n')
+    for name in AMPS:
+        records = [f'{{{c["kind"]}u,{c["offset"]}u,{c["algorithm"]}u,{c["version"]}u,{len(c["data"])}u,{blob(c["data"])}}}'
+                   for c in co[name]]
+        lines.append(f'static const Cs35Coefficient stock_{name}[] {ro_const}= {{' + ','.join(records) + '};\n')
+    records = ['{%du,%du,%du,%du,%s}' % (c['algorithm'], c['kind'], c['words'], c['bytes'], cstr(c['name']))
+               for c in fw['controls']]
+    lines.append(f'static const Cs35Control stock_controls[] {ro_const}= {{' + ','.join(records) + '};\n')
+    lines.append(f'static const uint32_t stock_subgraphs[] {ro_const}= {{' + ','.join(str(s) + 'u' for s in plan['order']) + '};\n')
+    amps = [f'{{stock_{a["name"]},{len(co[a["name"]])}u,{a["rx1"]}u,{a["rx2"]}u,{a["gain"]}u,' +
+            '{' + ','.join(str(v)+'u' for v in a['tx_sources']) + '},{' +
+            ','.join(str(v)+'u' for v in a['tx_slots']) + '},' +
+            f'{a["tx_mask"]}u,{a["noise_gate"]}u,{a["dre"]}u}}' for a in transport['amps']]
+    lines.append(f'const ShengStockAudio native_stock_audio {ro_const}= {{1, ' +
+                 f'{{{graph},{len(plan["open"])}u}},{{{cal},{sum(map(len, plan["calibration"]))}u}},{{{enable},{len(plan["enable"])}u}},' +
+                 f'stock_subgraphs,{len(plan["order"])}u,{plan["dap_iid"]}u,0x4001u,0x4003u,0x4004u,' +
+                 f'stock_firmware,{len(segments)}u,stock_controls,{len(records)}u,' + '{' + ','.join(amps) + '}};\n')
+    generated = ''.join(lines)
+    (output / 'ShengStockAudioData.c').write_text(generated)
+    result = dict(available=True, activation='selected at boot; output requires DAP readback, graph negotiation, owned PCM progress and six healthy amps',
+                  manifest_sha256=sha(raw), inputs=evidence, subgraphs=plan['order'],
+                  modules=len(plan['modules']), dap_iid=plan['dap_iid'], dap_overrides=plan['dap_overrides'],
+                  graph_bytes=len(plan['open']),
+                  calibration_blocks=len(plan['calibration']), calibration_bytes=sum(map(len, plan['calibration'])),
+                  deferred_connections=[dict(connection=list(link), external_owner=plan['owners'][link[2] if link[0] in plan['modules'] else link[0]])
+                                        for link in plan['deferred_connections']],
+                  backend=transport, tdm=plan['tdm'], boundaries=plan['boundaries'],
+                  amp_delta_policy='base Protection coefficients; no Delta Select request in selected mixer route',
+                  firmware_segments=len(segments), controls=len(records),
+                  coefficients={name: len(co[name]) for name in AMPS},
+                  generated_sha256=sha(generated.encode()))
+    (output / 'stock-audio.json').write_text(json.dumps(result, indent=2) + '\n')
+    return result
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--manifest', type=Path)
+    parser.add_argument('--out', type=Path, required=True)
+    args = parser.parse_args()
+    try:
+        result = generate(args.manifest, args.out)
+    except (ValueError, OSError, KeyError, TypeError) as e:
+        raise SystemExit('stock audio: ' + str(e))
+    print(json.dumps(dict(available=result['available'], report=str(args.out / 'stock-audio.json'))))

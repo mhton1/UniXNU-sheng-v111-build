@@ -1,1 +1,125 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KLyogQm9hcmQgc3RlcmVvIGVuaGFuY2VtZW50LCA0OCBrSHouIEdlbmVyaWMgZmlsdGVycywgbm90IERvbGJ5IERBUC9BdG1vcy4KICogTm8gZXh0cmEgYmFzcyBnYWluLCBoYXJkd2FyZSBnYWluIG9yIHNwZWFrZXItcHJvdGVjdGlvbiBjbGFpbXMuICovCiNpZm5kZWYgU0hFTkdfU1BFQUtFUl9FRkZFQ1RTX0gKI2RlZmluZSBTSEVOR19TUEVBS0VSX0VGRkVDVFNfSAojaW5jbHVkZSA8c3RkaW50Lmg+CiNpbmNsdWRlIDxzdHJpbmcuaD4KI2RlZmluZSBTSEVOR19FRkZFQ1RTX01PREVTIDR1CiNkZWZpbmUgU0hFTkdfRUZGRUNUU19GQURFIDQ4MHUKI2RlZmluZSBTSEVOR19FRkZFQ1RTX1EzMCAxMDczNzQxODI0TEwKLyogbW9kZSAxIGJhbGFuY2VkLCAyIGRpYWxvZ3VlLCAzIHdpZGU7IDAgZXhhY3QgYnlwYXNzIHdoZW4gc2V0dGxlZC4gKi8Kc3RhdGljIGNvbnN0IGludDY0X3Qgc2hlbmdfZWZmZWN0c19jb2VmZlszXVszXVs1XSA9IHsKICAgIHt7MTA2Nzc5NDMyNExMLCAtMjEzNTU4ODY0OUxMLCAxMDY3Nzk0MzI0TEwsIC0yMTM1NTU1NzE1TEwsIDEwNjE4Nzk3NTlMTH0sIHsxMDM2MTExOTg1TEwsIC0xNTAwNDQzOTcxTEwsIDYzNjg2MTExNUxMLCAtMTUwMDQ0Mzk3MUxMLCA1OTkyMzEyNzZMTH0sIHsxMDcwNzgzNzQ0TEwsIC0yMDkxNDY4MDA5TEwsIDEwMjIyOTc5NTZMTCwgLTIwOTE0NjgwMDlMTCwgMTAxOTMzOTg3NUxMfX0sCiAgICB7ezEwNjE4Nzk3NzZMTCwgLTIxMjM3NTk1NTNMTCwgMTA2MTg3OTc3NkxMLCAtMjEyMzYyODU0M0xMLCAxMDUwMTQ4NzM4TEx9LCB7MTA2ODc4ODQyMkxMLCAtMjA5ODE5MTYxOUxMLCAxMDMwNTI3MTk3TEwsIC0yMDk4MTkxNjE5TEwsIDEwMjU1NzM3OTVMTH0sIHs5OTc1MDM0NDlMTCwgLTkyNzEyMTk2N0xMLCA0MDg2MjA1MzlMTCwgLTkyNzEyMTk2N0xMLCAzMzIzODIxNjRMTH19LAogICAge3sxMDY2ODA2MjgzTEwsIC0yMTMzNjEyNTY2TEwsIDEwNjY4MDYyODNMTCwgLTIxMzM1Njc3ODFMTCwgMTA1OTkxNTUyOExMfSwgezEwMzYxMTE5ODVMTCwgLTE1MDA0NDM5NzFMTCwgNjM2ODYxMTE1TEwsIC0xNTAwNDQzOTcxTEwsIDU5OTIzMTI3NkxMfSwgezEwNzA3ODM3NDRMTCwgLTIwOTE0NjgwMDlMTCwgMTAyMjI5Nzk1NkxMLCAtMjA5MTQ2ODAwOUxMLCAxMDE5MzM5ODc1TEx9fSwKfTsKdHlwZWRlZiBzdHJ1Y3QgeyBpbnQzMl90IHgxLHgyLHkxLHkyOyB9IFNoZW5nRWZmZWN0QmlxdWFkOwp0eXBlZGVmIHN0cnVjdCB7CiAgICBTaGVuZ0VmZmVjdEJpcXVhZCBiYW5kWzJdWzNdOwogICAgaW50MzJfdCBsb3dbMl0sIGVudmVsb3BlWzJdOwogICAgdWludDMyX3QgZ2FpblsyXTsKfSBTaGVuZ0VmZmVjdEJhbms7CnR5cGVkZWYgc3RydWN0IHsKICAgIFNoZW5nRWZmZWN0QmFuayBhY3RpdmUsIG9sZDsKICAgIHVpbnQ2NF90IG5leHRfcGVyaW9kOwogICAgdWludDMyX3QgdmFsaWQsIG1vZGUsIG9sZF9tb2RlLCBmYWRlLCBsaW1pdGVyX3ExNjsKfSBTaGVuZ1NwZWFrZXJFZmZlY3RzOwpzdGF0aWMgaW5saW5lIGludDMyX3Qgc2hlbmdfZWZmZWN0X2NsYW1wKGludDY0X3QgeCwgaW50MzJfdCBib3VuZCkgewogICAgcmV0dXJuIHggPiBib3VuZCA/IGJvdW5kIDogeCA8IC1ib3VuZCA/IC1ib3VuZCA6IChpbnQzMl90KXg7Cn0Kc3RhdGljIGlubGluZSBpbnQzMl90IHNoZW5nX2VmZmVjdF9maWx0ZXIoU2hlbmdFZmZlY3RCaXF1YWQgKnMsIGludDMyX3QgeCwgY29uc3QgaW50NjRfdCAqYykgewogICAgaW50NjRfdCBhPWNbMF0qeCtjWzFdKnMtPngxK2NbMl0qcy0+eDItY1szXSpzLT55MS1jWzRdKnMtPnkyOwogICAgLyogUTggc2FtcGxlcyByZXRhaW4gbG93LWxldmVsIGZpbHRlciBwcmVjaXNpb24uIEJvdW5kIHN0YXRlIHRvIGF2b2lkIG92ZXJmbG93LiAqLwogICAgaW50MzJfdCB5PXNoZW5nX2VmZmVjdF9jbGFtcChhL1NIRU5HX0VGRkVDVFNfUTMwLCAxPDwyNyk7CiAgICBzLT54Mj1zLT54MTtzLT54MT14O3MtPnkyPXMtPnkxO3MtPnkxPXk7CiAgICByZXR1cm4geTsKfQovKiBQaWVjZXdpc2UgZ2FpbiBsYXcgYXBwcm94aW1hdGVzIGEgMjoxIGRCIGNvbXByZXNzb3IgYXQgb2N0YXZlIGVudmVsb3BlIHJhdGlvcy4KICogU3RlcmVvIGxpbmtpbmcga2VlcHMgYSBsb3VkIHNvdXJjZSBmcm9tIG1vdmluZyBhY3Jvc3MgdGhlIHN0ZXJlbyBpbWFnZS4gKi8Kc3RhdGljIGlubGluZSB1aW50MzJfdCBzaGVuZ19lZmZlY3RfY29tcHJlc3Nvcl9nYWluKGludDMyX3QgZW52ZWxvcGUsaW50MzJfdCB0aHJlc2hvbGQpIHsKICAgIHN0YXRpYyBjb25zdCB1aW50MzJfdCBnYWluc1tdPXs2NTUzNiw0NjM0MSwzMjc2OCwyMzE3MCwxNjM4NCwxMTU4NSw4MTkyfTsKICAgIGlmKGVudmVsb3BlPD10aHJlc2hvbGQgfHwgdGhyZXNob2xkPD0wKXJldHVybiA2NTUzNjsKICAgIGludDY0X3QgbG93ZXI9dGhyZXNob2xkOwogICAgZm9yKHVuc2lnbmVkIGk9MDtpPDY7aSsrKSB7CiAgICAgICAgaWYoZW52ZWxvcGU8PWxvd2VyKjIpcmV0dXJuIGdhaW5zW2ldLSh1aW50MzJfdCkoKChpbnQ2NF90KShnYWluc1tpXS1nYWluc1tpKzFdKSooZW52ZWxvcGUtbG93ZXIpKS9sb3dlcik7CiAgICAgICAgbG93ZXIqPTI7CiAgICB9CiAgICByZXR1cm4gODE5MjsKfQpzdGF0aWMgaW5saW5lIHZvaWQgc2hlbmdfZWZmZWN0X2ZyYW1lKFNoZW5nRWZmZWN0QmFuayAqcyx1aW50MzJfdCBtb2RlLGludDMyX3QgKmwsaW50MzJfdCAqcix1aW50MzJfdCB2b2x1bWVfcTI0KSB7CiAgICBpZiAoIW1vZGUpIHJldHVybjsKICAgIGZvciAodW5zaWduZWQgYj0wO2I8MztiKyspIHsKICAgICAgICAqbD1zaGVuZ19lZmZlY3RfZmlsdGVyKCZzLT5iYW5kWzBdW2JdLCpsLHNoZW5nX2VmZmVjdHNfY29lZmZbbW9kZS0xXVtiXSk7CiAgICAgICAgKnI9c2hlbmdfZWZmZWN0X2ZpbHRlcigmcy0+YmFuZFsxXVtiXSwqcixzaGVuZ19lZmZlY3RzX2NvZWZmW21vZGUtMV1bYl0pOwogICAgfQogICAgLyogQ29tcGxlbWVudGFyeSAyMjAgSHogZmlyc3Qtb3JkZXIgc3BsaXQ6IGxvdytoaWdoIHJlY29uc3RydWN0IHRoZSBzaWduYWwuCiAgICAgKiBQcm9ncmFtLWRlcGVuZGVudCByZWR1Y3Rpb24gb25seTsgbm8gbWFrZXVwIGdhaW4gb3Igc3ViLWJhc3MgYm9vc3QuICovCiAgICBpbnQzMl90IGlucHV0WzJdPXsqbCwqcn0sbG93WzJdLGhpZ2hbMl07CiAgICBmb3IodW5zaWduZWQgY2g9MDtjaDwyO2NoKyspIHsKICAgICAgICBzLT5sb3dbY2hdKz0oaW50MzJfdCkoKChpbnQ2NF90KShpbnB1dFtjaF0tcy0+bG93W2NoXSkqMzA0ODAzMTgpL1NIRU5HX0VGRkVDVFNfUTMwKTsKICAgICAgICBsb3dbY2hdPXMtPmxvd1tjaF07aGlnaFtjaF09aW5wdXRbY2hdLWxvd1tjaF07CiAgICB9CiAgICB1aW50MzJfdCBnYWluWzJdOwogICAgZm9yKHVuc2lnbmVkIGI9MDtiPDI7YisrKSB7CiAgICAgICAgaW50MzJfdCB4PWI/aGlnaFswXTpsb3dbMF0seT1iP2hpZ2hbMV06bG93WzFdOwogICAgICAgIGludDMyX3QgcGVhaz14PDA/LXg6eCxvdGhlcj15PDA/LXk6eTtpZihvdGhlcj5wZWFrKXBlYWs9b3RoZXI7CiAgICAgICAgaW50MzJfdCBkZWx0YT1wZWFrLXMtPmVudmVsb3BlW2JdOwogICAgICAgIHMtPmVudmVsb3BlW2JdKz1kZWx0YT49MD8oZGVsdGErMjM5KS8yNDA6KGRlbHRhLTcxOTkpLzcyMDA7IC8qIDUgbXMgYXR0YWNrLCAxNTAgbXMgcmVsZWFzZSAqLwogICAgICAgIGludDMyX3QgYmFzZT1iPyhtb2RlPT0yPzQwOTY6MTYzODQpOjgxOTI7CiAgICAgICAgaW50MzJfdCB0aHJlc2hvbGQ9KGludDMyX3QpKCgoaW50NjRfdCliYXNlKjI1Nip2b2x1bWVfcTI0KS8oMTw8MjQpKTsKICAgICAgICBpZih0aHJlc2hvbGQ8MjU2KXRocmVzaG9sZD0yNTY7CiAgICAgICAgdWludDMyX3QgdGFyZ2V0PXNoZW5nX2VmZmVjdF9jb21wcmVzc29yX2dhaW4ocy0+ZW52ZWxvcGVbYl0sdGhyZXNob2xkKTsKICAgICAgICB1aW50MzJfdCBiZWZvcmU9cy0+Z2FpbltiXT9zLT5nYWluW2JdOjY1NTM2OwogICAgICAgIGludDMyX3Qgc3RlcD0oKGludDMyX3QpdGFyZ2V0LShpbnQzMl90KWJlZm9yZSkvMjQwOwogICAgICAgIGlmKCFzdGVwICYmIHRhcmdldCE9YmVmb3JlKXN0ZXA9dGFyZ2V0PmJlZm9yZT8xOi0xOwogICAgICAgIGdhaW5bYl09cy0+Z2FpbltiXT0odWludDMyX3QpKChpbnQzMl90KWJlZm9yZStzdGVwKTsKICAgIH0KICAgIGZvcih1bnNpZ25lZCBjaD0wO2NoPDI7Y2grKykgewogICAgICAgIGxvd1tjaF09KGludDMyX3QpKChpbnQ2NF90KWxvd1tjaF0qZ2FpblswXS82NTUzNik7CiAgICAgICAgaGlnaFtjaF09KGludDMyX3QpKChpbnQ2NF90KWhpZ2hbY2hdKmdhaW5bMV0vNjU1MzYpOwogICAgfQogICAgaWYobW9kZT09MykgeyAvKiBXaWRlbiBvbmx5IGFib3ZlIHRoZSBzcGxpdDsga2VlcCBiYXNzIHBvc2l0aW9ucyBzdGFibGUuICovCiAgICAgICAgaW50MzJfdCBtaWQ9KGhpZ2hbMF0raGlnaFsxXSkvMixzaWRlPShoaWdoWzBdLWhpZ2hbMV0pLzI7CiAgICAgICAgaGlnaFswXT1taWQqNS82K3NpZGU7aGlnaFsxXT1taWQqNS82LXNpZGU7CiAgICB9CiAgICAqbD1sb3dbMF0raGlnaFswXTsqcj1sb3dbMV0raGlnaFsxXTsKfQpzdGF0aWMgaW5saW5lIHZvaWQgc2hlbmdfZWZmZWN0c19yZXNldChTaGVuZ1NwZWFrZXJFZmZlY3RzICpzKSB7IG1lbXNldChzLDAsc2l6ZW9mICpzKTsgfQpzdGF0aWMgaW5saW5lIHZvaWQgc2hlbmdfZWZmZWN0c19wcm9jZXNzKFNoZW5nU3BlYWtlckVmZmVjdHMgKnMsaW50MTZfdCAqcGNtLHVpbnQzMl90IGZyYW1lcyx1aW50NjRfdCBwZXJpb2QsdWludDMyX3QgbW9kZSx1aW50MzJfdCB2b2x1bWVfcTI0KSB7CiAgICBpZih2b2x1bWVfcTI0PigxdTw8MjQpKXZvbHVtZV9xMjQ9MXU8PDI0OwogICAgaWYobW9kZT49U0hFTkdfRUZGRUNUU19NT0RFUykgbW9kZT0wOwogICAgaWYoIXMtPnZhbGlkIHx8IHMtPm5leHRfcGVyaW9kIT1wZXJpb2QpIHsKICAgICAgICBzaGVuZ19lZmZlY3RzX3Jlc2V0KHMpO3MtPm1vZGU9cy0+b2xkX21vZGU9bW9kZTtzLT5saW1pdGVyX3ExNj02NTUzNjsKICAgIH0gZWxzZSBpZihtb2RlIT1zLT5tb2RlKSB7CiAgICAgICAgcy0+b2xkPXMtPmFjdGl2ZTtzLT5vbGRfbW9kZT1zLT5tb2RlO3MtPm1vZGU9bW9kZTtzLT5mYWRlPVNIRU5HX0VGRkVDVFNfRkFERTsKICAgICAgICBtZW1zZXQoJnMtPmFjdGl2ZSwwLHNpemVvZiBzLT5hY3RpdmUpOwogICAgfQogICAgaWYoIW1vZGUgJiYgIXMtPmZhZGUpIHtzLT5uZXh0X3BlcmlvZD1wZXJpb2QrMTtzLT52YWxpZD0xO3JldHVybjt9CiAgICBmb3IodWludDMyX3QgaT0wO2k8ZnJhbWVzO2krKykgewogICAgICAgIGludDMyX3QgbD0oaW50MzJfdClwY21bMippXSoyNTYscj0oaW50MzJfdClwY21bMippKzFdKjI1NjsKICAgICAgICBpbnQzMl90IG9sPWwsb3JyPXI7CiAgICAgICAgc2hlbmdfZWZmZWN0X2ZyYW1lKCZzLT5hY3RpdmUscy0+bW9kZSwmbCwmcix2b2x1bWVfcTI0KTsKICAgICAgICBpZihzLT5mYWRlKSB7CiAgICAgICAgICAgIHNoZW5nX2VmZmVjdF9mcmFtZSgmcy0+b2xkLHMtPm9sZF9tb2RlLCZvbCwmb3JyLHZvbHVtZV9xMjQpOwogICAgICAgICAgICBsPShpbnQzMl90KSgoKGludDY0X3QpbCooU0hFTkdfRUZGRUNUU19GQURFLXMtPmZhZGUpKyhpbnQ2NF90KW9sKnMtPmZhZGUpL1NIRU5HX0VGRkVDVFNfRkFERSk7CiAgICAgICAgICAgIHI9KGludDMyX3QpKCgoaW50NjRfdClyKihTSEVOR19FRkZFQ1RTX0ZBREUtcy0+ZmFkZSkrKGludDY0X3Qpb3JyKnMtPmZhZGUpL1NIRU5HX0VGRkVDVFNfRkFERSk7CiAgICAgICAgICAgIC0tcy0+ZmFkZTsKICAgICAgICB9CiAgICAgICAgaWYocy0+bW9kZSB8fCBzLT5mYWRlKSB7CiAgICAgICAgICAgIGludDMyX3QgcGVhaz1sPDA/LWw6bCxhcj1yPDA/LXI6cjtpZihhcj5wZWFrKXBlYWs9YXI7CiAgICAgICAgICAgIC8qIFN0ZXJlby1saW5rZWQgcGVhayBjZWlsaW5nIC0xIGRCRlM7IGltbWVkaWF0ZSBhdHRhY2ssIH4xMDAgbXMgcmVsZWFzZS4KICAgICAgICAgICAgICogVGhpcyBjb250cm9scyBkaWdpdGFsIHBlYWtzIG9ubHksIG5vdCBjb25lIGV4Y3Vyc2lvbiBvciB0ZW1wZXJhdHVyZS4gKi8KICAgICAgICAgICAgY29uc3QgaW50MzJfdCBjZWlsaW5nPTI5MjA0KjI1NjsKICAgICAgICAgICAgdWludDMyX3QgdGFyZ2V0PXBlYWs+Y2VpbGluZz8odWludDMyX3QpKCgoaW50NjRfdCljZWlsaW5nKjY1NTM2KS9wZWFrKTo2NTUzNjsKICAgICAgICAgICAgaWYodGFyZ2V0PHMtPmxpbWl0ZXJfcTE2KXMtPmxpbWl0ZXJfcTE2PXRhcmdldDsKICAgICAgICAgICAgZWxzZSBpZihzLT5saW1pdGVyX3ExNjw2NTUzNilzLT5saW1pdGVyX3ExNis9KDY1NTM2LXMtPmxpbWl0ZXJfcTE2KzQ3OTkpLzQ4MDA7CiAgICAgICAgICAgIGlmKHMtPmxpbWl0ZXJfcTE2PnRhcmdldClzLT5saW1pdGVyX3ExNj10YXJnZXQ7CiAgICAgICAgICAgIGw9KGludDMyX3QpKChpbnQ2NF90KWwqcy0+bGltaXRlcl9xMTYvNjU1MzYpO3I9KGludDMyX3QpKChpbnQ2NF90KXIqcy0+bGltaXRlcl9xMTYvNjU1MzYpOwogICAgICAgIH0KICAgICAgICBwY21bMippXT0oaW50MTZfdClzaGVuZ19lZmZlY3RfY2xhbXAoKGwrKGw+PTA/MTI4Oi0xMjgpKS8yNTYsMzI3NjcpOwogICAgICAgIHBjbVsyKmkrMV09KGludDE2X3Qpc2hlbmdfZWZmZWN0X2NsYW1wKChyKyhyPj0wPzEyODotMTI4KSkvMjU2LDMyNzY3KTsKICAgIH0KICAgIHMtPm5leHRfcGVyaW9kPXBlcmlvZCsxO3MtPnZhbGlkPTE7Cn0KI2VuZGlmCg==
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+/* Board stereo enhancement, 48 kHz. Generic filters, not Dolby DAP/Atmos.
+ * No extra bass gain, hardware gain or speaker-protection claims. */
+#ifndef SHENG_SPEAKER_EFFECTS_H
+#define SHENG_SPEAKER_EFFECTS_H
+#include <stdint.h>
+#include <string.h>
+#define SHENG_EFFECTS_MODES 4u
+#define SHENG_EFFECTS_FADE 480u
+#define SHENG_EFFECTS_Q30 1073741824LL
+/* mode 1 balanced, 2 dialogue, 3 wide; 0 exact bypass when settled. */
+static const int64_t sheng_effects_coeff[3][3][5] = {
+    {{1067794324LL, -2135588649LL, 1067794324LL, -2135555715LL, 1061879759LL}, {1036111985LL, -1500443971LL, 636861115LL, -1500443971LL, 599231276LL}, {1070783744LL, -2091468009LL, 1022297956LL, -2091468009LL, 1019339875LL}},
+    {{1061879776LL, -2123759553LL, 1061879776LL, -2123628543LL, 1050148738LL}, {1068788422LL, -2098191619LL, 1030527197LL, -2098191619LL, 1025573795LL}, {997503449LL, -927121967LL, 408620539LL, -927121967LL, 332382164LL}},
+    {{1066806283LL, -2133612566LL, 1066806283LL, -2133567781LL, 1059915528LL}, {1036111985LL, -1500443971LL, 636861115LL, -1500443971LL, 599231276LL}, {1070783744LL, -2091468009LL, 1022297956LL, -2091468009LL, 1019339875LL}},
+};
+typedef struct { int32_t x1,x2,y1,y2; } ShengEffectBiquad;
+typedef struct {
+    ShengEffectBiquad band[2][3];
+    int32_t low[2], envelope[2];
+    uint32_t gain[2];
+} ShengEffectBank;
+typedef struct {
+    ShengEffectBank active, old;
+    uint64_t next_period;
+    uint32_t valid, mode, old_mode, fade, limiter_q16;
+} ShengSpeakerEffects;
+static inline int32_t sheng_effect_clamp(int64_t x, int32_t bound) {
+    return x > bound ? bound : x < -bound ? -bound : (int32_t)x;
+}
+static inline int32_t sheng_effect_filter(ShengEffectBiquad *s, int32_t x, const int64_t *c) {
+    int64_t a=c[0]*x+c[1]*s->x1+c[2]*s->x2-c[3]*s->y1-c[4]*s->y2;
+    /* Q8 samples retain low-level filter precision. Bound state to avoid overflow. */
+    int32_t y=sheng_effect_clamp(a/SHENG_EFFECTS_Q30, 1<<27);
+    s->x2=s->x1;s->x1=x;s->y2=s->y1;s->y1=y;
+    return y;
+}
+/* Piecewise gain law approximates a 2:1 dB compressor at octave envelope ratios.
+ * Stereo linking keeps a loud source from moving across the stereo image. */
+static inline uint32_t sheng_effect_compressor_gain(int32_t envelope,int32_t threshold) {
+    static const uint32_t gains[]={65536,46341,32768,23170,16384,11585,8192};
+    if(envelope<=threshold || threshold<=0)return 65536;
+    int64_t lower=threshold;
+    for(unsigned i=0;i<6;i++) {
+        if(envelope<=lower*2)return gains[i]-(uint32_t)(((int64_t)(gains[i]-gains[i+1])*(envelope-lower))/lower);
+        lower*=2;
+    }
+    return 8192;
+}
+static inline void sheng_effect_frame(ShengEffectBank *s,uint32_t mode,int32_t *l,int32_t *r,uint32_t volume_q24) {
+    if (!mode) return;
+    for (unsigned b=0;b<3;b++) {
+        *l=sheng_effect_filter(&s->band[0][b],*l,sheng_effects_coeff[mode-1][b]);
+        *r=sheng_effect_filter(&s->band[1][b],*r,sheng_effects_coeff[mode-1][b]);
+    }
+    /* Complementary 220 Hz first-order split: low+high reconstruct the signal.
+     * Program-dependent reduction only; no makeup gain or sub-bass boost. */
+    int32_t input[2]={*l,*r},low[2],high[2];
+    for(unsigned ch=0;ch<2;ch++) {
+        s->low[ch]+=(int32_t)(((int64_t)(input[ch]-s->low[ch])*30480318)/SHENG_EFFECTS_Q30);
+        low[ch]=s->low[ch];high[ch]=input[ch]-low[ch];
+    }
+    uint32_t gain[2];
+    for(unsigned b=0;b<2;b++) {
+        int32_t x=b?high[0]:low[0],y=b?high[1]:low[1];
+        int32_t peak=x<0?-x:x,other=y<0?-y:y;if(other>peak)peak=other;
+        int32_t delta=peak-s->envelope[b];
+        s->envelope[b]+=delta>=0?(delta+239)/240:(delta-7199)/7200; /* 5 ms attack, 150 ms release */
+        int32_t base=b?(mode==2?4096:16384):8192;
+        int32_t threshold=(int32_t)(((int64_t)base*256*volume_q24)/(1<<24));
+        if(threshold<256)threshold=256;
+        uint32_t target=sheng_effect_compressor_gain(s->envelope[b],threshold);
+        uint32_t before=s->gain[b]?s->gain[b]:65536;
+        int32_t step=((int32_t)target-(int32_t)before)/240;
+        if(!step && target!=before)step=target>before?1:-1;
+        gain[b]=s->gain[b]=(uint32_t)((int32_t)before+step);
+    }
+    for(unsigned ch=0;ch<2;ch++) {
+        low[ch]=(int32_t)((int64_t)low[ch]*gain[0]/65536);
+        high[ch]=(int32_t)((int64_t)high[ch]*gain[1]/65536);
+    }
+    if(mode==3) { /* Widen only above the split; keep bass positions stable. */
+        int32_t mid=(high[0]+high[1])/2,side=(high[0]-high[1])/2;
+        high[0]=mid*5/6+side;high[1]=mid*5/6-side;
+    }
+    *l=low[0]+high[0];*r=low[1]+high[1];
+}
+static inline void sheng_effects_reset(ShengSpeakerEffects *s) { memset(s,0,sizeof *s); }
+static inline void sheng_effects_process(ShengSpeakerEffects *s,int16_t *pcm,uint32_t frames,uint64_t period,uint32_t mode,uint32_t volume_q24) {
+    if(volume_q24>(1u<<24))volume_q24=1u<<24;
+    if(mode>=SHENG_EFFECTS_MODES) mode=0;
+    if(!s->valid || s->next_period!=period) {
+        sheng_effects_reset(s);s->mode=s->old_mode=mode;s->limiter_q16=65536;
+    } else if(mode!=s->mode) {
+        s->old=s->active;s->old_mode=s->mode;s->mode=mode;s->fade=SHENG_EFFECTS_FADE;
+        memset(&s->active,0,sizeof s->active);
+    }
+    if(!mode && !s->fade) {s->next_period=period+1;s->valid=1;return;}
+    for(uint32_t i=0;i<frames;i++) {
+        int32_t l=(int32_t)pcm[2*i]*256,r=(int32_t)pcm[2*i+1]*256;
+        int32_t ol=l,orr=r;
+        sheng_effect_frame(&s->active,s->mode,&l,&r,volume_q24);
+        if(s->fade) {
+            sheng_effect_frame(&s->old,s->old_mode,&ol,&orr,volume_q24);
+            l=(int32_t)(((int64_t)l*(SHENG_EFFECTS_FADE-s->fade)+(int64_t)ol*s->fade)/SHENG_EFFECTS_FADE);
+            r=(int32_t)(((int64_t)r*(SHENG_EFFECTS_FADE-s->fade)+(int64_t)orr*s->fade)/SHENG_EFFECTS_FADE);
+            --s->fade;
+        }
+        if(s->mode || s->fade) {
+            int32_t peak=l<0?-l:l,ar=r<0?-r:r;if(ar>peak)peak=ar;
+            /* Stereo-linked peak ceiling -1 dBFS; immediate attack, ~100 ms release.
+             * This controls digital peaks only, not cone excursion or temperature. */
+            const int32_t ceiling=29204*256;
+            uint32_t target=peak>ceiling?(uint32_t)(((int64_t)ceiling*65536)/peak):65536;
+            if(target<s->limiter_q16)s->limiter_q16=target;
+            else if(s->limiter_q16<65536)s->limiter_q16+=(65536-s->limiter_q16+4799)/4800;
+            if(s->limiter_q16>target)s->limiter_q16=target;
+            l=(int32_t)((int64_t)l*s->limiter_q16/65536);r=(int32_t)((int64_t)r*s->limiter_q16/65536);
+        }
+        pcm[2*i]=(int16_t)sheng_effect_clamp((l+(l>=0?128:-128))/256,32767);
+        pcm[2*i+1]=(int16_t)sheng_effect_clamp((r+(r>=0?128:-128))/256,32767);
+    }
+    s->next_period=period+1;s->valid=1;
+}
+#endif

@@ -1,1 +1,76 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJGZXRjaCBvbmx5IHRoZSBwaW5uZWQgc2hlbmcgRFRTIGluY2x1ZGUgY2xvc3VyZSwgdGhlbiBjb21waWxlIGl0LiIiIgppbXBvcnQgY29uY3VycmVudC5mdXR1cmVzCmltcG9ydCBoYXNobGliCmltcG9ydCBqc29uCmltcG9ydCBvcwpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgsIFB1cmVQb3NpeFBhdGgKaW1wb3J0IHBvc2l4cGF0aAppbXBvcnQgcmUKaW1wb3J0IHN1YnByb2Nlc3MKaW1wb3J0IHNodXRpbAppbXBvcnQgdXJsbGliLnJlcXVlc3QKCkNPTU1JVCA9ICc0MmYzYjQwYzcwMmFiYmMzN2MzYTA0Yzk1YWYwMDhjZDI4M2FlYWYzJwpSRVBPU0lUT1JZID0gJ2h0dHBzOi8vZ2l0aHViLmNvbS9pYW5jaGIvc204NTUwLW1haW5saW5lJwpCQVNFID0gZidodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vaWFuY2hiL3NtODU1MC1tYWlubGluZS97Q09NTUlUfS8nClJPT1QgPSBQYXRoKCcuY2FjaGUvbGludXgtZHRzJykKQk9BUkQgPSAnYXJjaC9hcm02NC9ib290L2R0cy9xY29tL3NtODU1MC14aWFvbWktc2hlbmcuZHRzJwpJTkNMVURFID0gcmUuY29tcGlsZShyJ15ccyojXHMqaW5jbHVkZVxzKihbPCJdKShbXj4iXG5dKylbPiJdJywgcmUuTSkKCgpkZWYgZmV0Y2gobmFtZSk6CiAgICBkZXN0aW5hdGlvbiA9IFJPT1QgLyBuYW1lCiAgICBpZiBub3QgZGVzdGluYXRpb24uZXhpc3RzKCkgYW5kIG5vdCBkZXN0aW5hdGlvbi5pc19zeW1saW5rKCk6CiAgICAgICAgZGF0YSA9IHVybGxpYi5yZXF1ZXN0LnVybG9wZW4oQkFTRSArIG5hbWUsIHRpbWVvdXQ9MzApLnJlYWQoKQogICAgICAgIGRlc3RpbmF0aW9uLnBhcmVudC5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCiAgICAgICAgZGVzdGluYXRpb24ud3JpdGVfYnl0ZXMoZGF0YSkKICAgIGRhdGEgPSAob3MucmVhZGxpbmsoZGVzdGluYXRpb24pLmVuY29kZSgpIGlmIGRlc3RpbmF0aW9uLmlzX3N5bWxpbmsoKQogICAgICAgICAgICBlbHNlIGRlc3RpbmF0aW9uLnJlYWRfYnl0ZXMoKSkKICAgIGRlcGVuZGVuY2llcyA9IHNldCgpCiAgICB0ZXh0ID0gZGF0YS5kZWNvZGUoKQogICAgaWYgcmUuZnVsbG1hdGNoKHInKFwuXC4vKStbXHcvLiwrLV0rXHMqJywgdGV4dCk6CiAgICAgICAgdGFyZ2V0ID0gcG9zaXhwYXRoLm5vcm1wYXRoKHN0cihQdXJlUG9zaXhQYXRoKG5hbWUpLnBhcmVudCAvIHRleHQuc3RyaXAoKSkpCiAgICAgICAgaWYgdGFyZ2V0LnN0YXJ0c3dpdGgoJy4uLycpOgogICAgICAgICAgICByYWlzZSBWYWx1ZUVycm9yKCdTb3VyY2Ugc3ltbGluayBlc2NhcGVzIHRoZSBzb3VyY2UgdHJlZScpCiAgICAgICAgaWYgbm90IGRlc3RpbmF0aW9uLmlzX3N5bWxpbmsoKToKICAgICAgICAgICAgZGVzdGluYXRpb24udW5saW5rKCkKICAgICAgICAgICAgZGVzdGluYXRpb24uc3ltbGlua190byh0ZXh0LnN0cmlwKCkpCiAgICAgICAgcmV0dXJuIG5hbWUsIGhhc2hsaWIuc2hhMjU2KGRhdGEpLmhleGRpZ2VzdCgpLCB7dGFyZ2V0fQogICAgZm9yIG9wZW5pbmcsIGluY2x1ZGUgaW4gSU5DTFVERS5maW5kYWxsKHRleHQpOgogICAgICAgIGlmIG9wZW5pbmcgPT0gJzwnOgogICAgICAgICAgICBkZXBlbmRlbmNpZXMuYWRkKCdpbmNsdWRlLycgKyBpbmNsdWRlKQogICAgICAgIGVsc2U6CiAgICAgICAgICAgIGRlcGVuZGVuY2llcy5hZGQoc3RyKFB1cmVQb3NpeFBhdGgobmFtZSkucGFyZW50IC8gaW5jbHVkZSkpCiAgICByZXR1cm4gbmFtZSwgaGFzaGxpYi5zaGEyNTYoZGF0YSkuaGV4ZGlnZXN0KCksIGRlcGVuZGVuY2llcwoKCmlmIF9fbmFtZV9fID09ICdfX21haW5fXyc6CiAgICBwZW5kaW5nID0ge0JPQVJEfQogICAgaGFzaGVzID0ge30KICAgIHdpdGggY29uY3VycmVudC5mdXR1cmVzLlRocmVhZFBvb2xFeGVjdXRvcihtYXhfd29ya2Vycz00KSBhcyBleGVjdXRvcjoKICAgICAgICB3aGlsZSBwZW5kaW5nOgogICAgICAgICAgICByZXN1bHRzID0gbGlzdChleGVjdXRvci5tYXAoZmV0Y2gsIHNvcnRlZChwZW5kaW5nKSkpCiAgICAgICAgICAgIHBlbmRpbmcgPSBzZXQoKQogICAgICAgICAgICBmb3IgbmFtZSwgZGlnZXN0LCBkZXBlbmRlbmNpZXMgaW4gcmVzdWx0czoKICAgICAgICAgICAgICAgIGhhc2hlc1tuYW1lXSA9IGRpZ2VzdAogICAgICAgICAgICAgICAgcGVuZGluZyB8PSBkZXBlbmRlbmNpZXMKICAgICAgICAgICAgcGVuZGluZyAtPSBoYXNoZXMua2V5cygpCiAgICAoUk9PVCAvICdzb3VyY2VzLmpzb24nKS53cml0ZV90ZXh0KGpzb24uZHVtcHMoewogICAgICAgICdyZXBvc2l0b3J5JzogUkVQT1NJVE9SWSwgJ2NvbW1pdCc6IENPTU1JVCwgJ3NoYTI1Nic6IGhhc2hlcywKICAgIH0sIGluZGVudD0yKSArICdcbicpCiAgICBvdXRwdXQgPSBQYXRoKCdidWlsZC9zaGVuZycpCiAgICBvdXRwdXQubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQogICAgcHJlcHJvY2Vzc2VkID0gb3V0cHV0IC8gJ3NoZW5nLnByZXByb2Nlc3NlZC5kdHMnCiAgICB3aXRoIHByZXByb2Nlc3NlZC5vcGVuKCd3JykgYXMgc3RyZWFtOgogICAgICAgIHN1YnByb2Nlc3MucnVuKFsnY2xhbmcnLCAnLUUnLCAnLVAnLCAnLW5vc3RkaW5jJywgJy11bmRlZicsICctRF9fRFRTX18nLAogICAgICAgICAgICAgICAgICAgICAgICAnLXgnLCAnYXNzZW1ibGVyLXdpdGgtY3BwJywgJy1JJywgc3RyKFJPT1QgLyAnaW5jbHVkZScpLAogICAgICAgICAgICAgICAgICAgICAgICBzdHIoUk9PVCAvIEJPQVJEKV0sIHN0ZG91dD1zdHJlYW0sIGNoZWNrPVRydWUpCiAgICB3aXRoIChvdXRwdXQgLyAnZHRjLmxvZycpLm9wZW4oJ3cnKSBhcyBsb2c6CiAgICAgICAgc3VicHJvY2Vzcy5ydW4oWydkdGMnLCAnLUknLCAnZHRzJywgJy1PJywgJ2R0YicsICctbycsCiAgICAgICAgICAgICAgICAgICAgICAgIHN0cihvdXRwdXQgLyAnc2hlbmcuZHRiJyksIHN0cihwcmVwcm9jZXNzZWQpXSwKICAgICAgICAgICAgICAgICAgICAgICBzdGRlcnI9bG9nLCBjaGVjaz1UcnVlKQogICAgYWRyZW5vID0gUGF0aCgnYnVpbGQvYWRyZW5vLWZpcm13YXJlJykKICAgIGFkcmVuby5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCiAgICBzaHV0aWwuY29weWZpbGUob3V0cHV0IC8gJ3NoZW5nLmR0YicsIGFkcmVubyAvICdzaGVuZy5kdGInKQogICAgcHJpbnQoZidDb21waWxlZCBzaGVuZy5kdGIgZnJvbSB7bGVuKGhhc2hlcyl9IHNvdXJjZSBmaWxlcyBhdCB7Q09NTUlUfScpCg==
+#!/usr/bin/env python3
+"""Fetch only the pinned sheng DTS include closure, then compile it."""
+import concurrent.futures
+import hashlib
+import json
+import os
+from pathlib import Path, PurePosixPath
+import posixpath
+import re
+import subprocess
+import shutil
+import urllib.request
+
+COMMIT = '42f3b40c702abbc37c3a04c95af008cd283aeaf3'
+REPOSITORY = 'https://github.com/ianchb/sm8550-mainline'
+BASE = f'https://raw.githubusercontent.com/ianchb/sm8550-mainline/{COMMIT}/'
+ROOT = Path('.cache/linux-dts')
+BOARD = 'arch/arm64/boot/dts/qcom/sm8550-xiaomi-sheng.dts'
+INCLUDE = re.compile(r'^\s*#\s*include\s*([<"])([^>"\n]+)[>"]', re.M)
+
+
+def fetch(name):
+    destination = ROOT / name
+    if not destination.exists() and not destination.is_symlink():
+        data = urllib.request.urlopen(BASE + name, timeout=30).read()
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        destination.write_bytes(data)
+    data = (os.readlink(destination).encode() if destination.is_symlink()
+            else destination.read_bytes())
+    dependencies = set()
+    text = data.decode()
+    if re.fullmatch(r'(\.\./)+[\w/.,+-]+\s*', text):
+        target = posixpath.normpath(str(PurePosixPath(name).parent / text.strip()))
+        if target.startswith('../'):
+            raise ValueError('Source symlink escapes the source tree')
+        if not destination.is_symlink():
+            destination.unlink()
+            destination.symlink_to(text.strip())
+        return name, hashlib.sha256(data).hexdigest(), {target}
+    for opening, include in INCLUDE.findall(text):
+        if opening == '<':
+            dependencies.add('include/' + include)
+        else:
+            dependencies.add(str(PurePosixPath(name).parent / include))
+    return name, hashlib.sha256(data).hexdigest(), dependencies
+
+
+if __name__ == '__main__':
+    pending = {BOARD}
+    hashes = {}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as executor:
+        while pending:
+            results = list(executor.map(fetch, sorted(pending)))
+            pending = set()
+            for name, digest, dependencies in results:
+                hashes[name] = digest
+                pending |= dependencies
+            pending -= hashes.keys()
+    (ROOT / 'sources.json').write_text(json.dumps({
+        'repository': REPOSITORY, 'commit': COMMIT, 'sha256': hashes,
+    }, indent=2) + '\n')
+    output = Path('build/sheng')
+    output.mkdir(parents=True, exist_ok=True)
+    preprocessed = output / 'sheng.preprocessed.dts'
+    with preprocessed.open('w') as stream:
+        subprocess.run(['clang', '-E', '-P', '-nostdinc', '-undef', '-D__DTS__',
+                        '-x', 'assembler-with-cpp', '-I', str(ROOT / 'include'),
+                        str(ROOT / BOARD)], stdout=stream, check=True)
+    with (output / 'dtc.log').open('w') as log:
+        subprocess.run(['dtc', '-I', 'dts', '-O', 'dtb', '-o',
+                        str(output / 'sheng.dtb'), str(preprocessed)],
+                       stderr=log, check=True)
+    adreno = Path('build/adreno-firmware')
+    adreno.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(output / 'sheng.dtb', adreno / 'sheng.dtb')
+    print(f'Compiled sheng.dtb from {len(hashes)} source files at {COMMIT}')

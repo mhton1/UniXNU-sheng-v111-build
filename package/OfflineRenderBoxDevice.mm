@@ -1,1 +1,82 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVAovLyBFeGVjdXRlIHRoZSB1bmNoYW5nZWQgb3JpZ2luYWwgUmVuZGVyQm94IGRldmljZSBpbml0aWFsaXplciB3aXRoIGEgcmVhbAovLyBleHBsaWNpdCBvd24gTWV0YWwgZGV2aWNlLCB0aGVuIHRoZSBleGlzdGluZyB0d28tcHJvY2VzcyBHUFUvc3VyZmFjZSB0ZXN0LgojZGVmaW5lIG1haW4gc2hhcmVkX3N1cmZhY2VfdGVzdF9tYWluCiNpbmNsdWRlICJPZmZsaW5lTWV0YWxTaGFyZWRTdXJmYWNlcy5tbSIKI3VuZGVmIG1haW4KI2luY2x1ZGUgPGRsZmNuLmg+CiNpbmNsdWRlIDxvYmpjL3J1bnRpbWUuaD4KI2luY2x1ZGUgIk9mZmxpbmVNZXRhbEFkZG9uLmgiCkBpbnRlcmZhY2UgTlNPYmplY3QgKE9yaWdpbmFsUmVuZGVyQm94RGV2aWNlKQotIChpZClpbml0V2l0aERldmljZTooaWQ8TVRMRGV2aWNlPilkZXZpY2U7Ci0gKGlkPE1UTERldmljZT4pZGV2aWNlOwotIChpZClxdWV1ZTsKQGVuZApAaW50ZXJmYWNlIE5TT2JqZWN0IChPcmlnaW5hbEFjY2VsZXJhdG9yRmFjdG9yeSkKLSAoaWQpaW5pdFdpdGhBY2NlbGVyYXRvclBvcnQ6KHVuc2lnbmVkKXBvcnQ7CkBlbmQKc3RhdGljIE5TQnVuZGxlICpwbHVnaW5CdW5kbGU7CnN0YXRpYyBpZCByZW5kZXJCb3hEZXZpY2U7CnN0YXRpYyB1bnNpZ25lZCBwaGFzZTsKI2lmIE9GRkxJTkVfUkVOREVSQk9YX0RSQVcKc3RhdGljIHZvaWQgcXVhbGlmeU9yaWdpbmFsUmVuZGVyQm94RHJhd2luZyhpZDxNVExEZXZpY2U+LGlkKTsKI2VuZGlmCl9fYXR0cmlidXRlX18oKG5vcmV0dXJuKSkgc3RhdGljIHZvaWQgb2JzZXJ2ZUZhaWx1cmUoTlNTdHJpbmcgKnJlYXNvbikgewogc3RhdGljIGNoYXIgZGV0YWlsWzQwOTZdO3NucHJpbnRmKGRldGFpbCxzaXplb2YoZGV0YWlsKSwiJXMiLHJlYXNvbi5VVEY4U3RyaW5nPzoiTWlzc2luZyBhY3R1YWwgZXhjZXB0aW9uIHJlYXNvbiIpOwogcmVzdWx0WzBdPTB4NTI0MjQ2NDE7cmVzdWx0WzFdPWdldHBpZCgpO3Jlc3VsdFsyXT1nZXRwYWdlc2l6ZSgpO3Jlc3VsdFszXT1zeXNjb25mKF9TQ19QQUdFU0laRSk7cmVzdWx0WzRdPXBoYXNlOwogcmVnaXN0ZXIgY29uc3QgdWludDY0X3QgKnBhY2tldCBfX2FzbV9fKCJ4MTkiKT1yZXN1bHQ7cmVnaXN0ZXIgY29uc3QgY2hhciAqdGV4dCBfX2FzbV9fKCJ4MjAiKT1kZXRhaWw7CiBfX2FzbV9fIHZvbGF0aWxlKCJicmsgIzAiIDogOiAiciIocGFja2V0KSwiciIodGV4dCkgOiAibWVtb3J5Iik7X19idWlsdGluX3VucmVhY2hhYmxlKCk7Cn0Kc3RhdGljIHZvaWQgcmJSZXF1aXJlKGJvb2wgb2ssaW50IGNvZGUpIHsKIGlmKCFvaylvYnNlcnZlRmFpbHVyZShbTlNTdHJpbmcgc3RyaW5nV2l0aEZvcm1hdDpAIkFjdHVhbCBkaWFnbm9zdGljIGNvbmRpdGlvbiAlZCBmYWlsZWQsIGVycm5vICVkIixjb2RlLGVycm5vXSk7Cn0KI2RlZmluZSByZXF1aXJlIHJiUmVxdWlyZQpleHRlcm4gIkMiIGlkPE1UTERldmljZT4gb2ZmbGluZV9tZXRhbF9mcm9udGVuZF9vcGVuX3NlcnZpY2UoY29uc3QgY2hhciAqbmFtZSkgewogQHRyeSB7CiAgcGhhc2U9MTA7cmVxdWlyZShuYW1lICYmICFzdHJjbXAobmFtZSwiTmF0aXZlT2ZmbGluZUdQVSIpLDI5MCk7CiAgdm9pZCAqaW9raXQ9ZGxvcGVuKCIvU3lzdGVtL0xpYnJhcnkvRnJhbWV3b3Jrcy9JT0tpdC5mcmFtZXdvcmsvSU9LaXQiLFJUTERfTk9XfFJUTERfTE9DQUwpO3JlcXVpcmUoaW9raXQhPW51bGxwdHIsMjkxKTsKICBhdXRvIG1hdGNoaW5nPSh2b2lkICooKikoY29uc3QgY2hhciAqKSlkbHN5bShpb2tpdCwiSU9TZXJ2aWNlTWF0Y2hpbmciKTthdXRvIHNlcnZpY2VzPShpbnQgKCopKHVuc2lnbmVkLHZvaWQgKix1bnNpZ25lZCAqKSlkbHN5bShpb2tpdCwiSU9TZXJ2aWNlR2V0TWF0Y2hpbmdTZXJ2aWNlcyIpOwogIGF1dG8gbmV4dD0odW5zaWduZWQgKCopKHVuc2lnbmVkKSlkbHN5bShpb2tpdCwiSU9JdGVyYXRvck5leHQiKTthdXRvIHJlbGVhc2U9KGludCAoKikodW5zaWduZWQpKWRsc3ltKGlva2l0LCJJT09iamVjdFJlbGVhc2UiKTsKICBhdXRvIHJlZ2lzdHJ5PShpbnQgKCopKHVuc2lnbmVkLHVpbnQ2NF90ICopKWRsc3ltKGlva2l0LCJJT1JlZ2lzdHJ5RW50cnlHZXRSZWdpc3RyeUVudHJ5SUQiKTtyZXF1aXJlKG1hdGNoaW5nICYmIHNlcnZpY2VzICYmIG5leHQgJiYgcmVsZWFzZSAmJiByZWdpc3RyeSwyOTIpOwogIHBoYXNlPTIwO3BsdWdpbkJ1bmRsZT1bTlNCdW5kbGUgYnVuZGxlV2l0aFBhdGg6QCIvU3lzdGVtL0xpYnJhcnkvRXh0ZW5zaW9ucy9OYXRpdmVPZmZsaW5lTWV0YWwuYnVuZGxlIl07TlNFcnJvciAqZXJyb3I9bmlsOwogIGlmKCFwbHVnaW5CdW5kbGUgfHwgIVtwbHVnaW5CdW5kbGUgbG9hZEFuZFJldHVybkVycm9yOiZlcnJvcl0gfHwgZXJyb3Ipb2JzZXJ2ZUZhaWx1cmUoZXJyb3IuZGVzY3JpcHRpb24/OkAiT3duIGJ1bmRsZSBkaWQgbm90IGxvYWQiKTsKICBDbGFzcyBwcmluY2lwYWw9cGx1Z2luQnVuZGxlLnByaW5jaXBhbENsYXNzLGJhc2U9TlNDbGFzc0Zyb21TdHJpbmcoQCJfTVRMRGV2aWNlIik7cmVxdWlyZShwcmluY2lwYWwgJiYgYmFzZSAmJiBbcHJpbmNpcGFsIGlzU3ViY2xhc3NPZkNsYXNzOmJhc2VdICYmIGNsYXNzX2dldEluc3RhbmNlU2l6ZShiYXNlKT09NTM2LDI5Myk7CiAgcGhhc2U9MzA7dW5zaWduZWQgaXRlcmF0b3I9MDtyZXF1aXJlKCFzZXJ2aWNlcygwLG1hdGNoaW5nKG5hbWUpLCZpdGVyYXRvcikgJiYgaXRlcmF0b3IsMjk0KTt1bnNpZ25lZCBzZXJ2aWNlPW5leHQoaXRlcmF0b3IpLGV4dHJhPW5leHQoaXRlcmF0b3IpOwogIHJlcXVpcmUoc2VydmljZSAmJiAhZXh0cmEsMjk1KTt1aW50NjRfdCBhY3R1YWxJRD0wO3JlcXVpcmUoIXJlZ2lzdHJ5KHNlcnZpY2UsJmFjdHVhbElEKSAmJiBhY3R1YWxJRCwyOTYpOwogIGlkPE1UTERldmljZT4gZGV2aWNlPVtbKGlkKXByaW5jaXBhbCBhbGxvY10gaW5pdFdpdGhBY2NlbGVyYXRvclBvcnQ6c2VydmljZV07cmVsZWFzZShzZXJ2aWNlKTtyZWxlYXNlKGl0ZXJhdG9yKTsKICByZXF1aXJlKGRldmljZSAmJiBbKGlkKWRldmljZSBpc0tpbmRPZkNsYXNzOmJhc2VdICYmIGRldmljZS5yZWdpc3RyeUlEPT1hY3R1YWxJRCwyOTcpOwogIGZvcihOU0ludGVnZXIgZmFtaWx5PTEwMDE7ZmFtaWx5PD0xMDA4O2ZhbWlseSsrKXJlcXVpcmUoIVtkZXZpY2Ugc3VwcG9ydHNGYW1pbHk6KE1UTEdQVUZhbWlseSlmYW1pbHldLDMwNik7CiAgcmVxdWlyZSghW2RldmljZSBzdXBwb3J0c0ZhbWlseTooTVRMR1BVRmFtaWx5KTMwMDNdICYmICFbZGV2aWNlIHN1cHBvcnRzRmFtaWx5OihNVExHUFVGYW1pbHkpLTFdCiAgICAgICYmICFbZGV2aWNlIHN1cHBvcnRzRmVhdHVyZVNldDooTVRMRmVhdHVyZVNldCkwXSAmJiAhW2RldmljZSBzdXBwb3J0c0ZlYXR1cmVTZXQ6KE1UTEZlYXR1cmVTZXQpTlNVSW50ZWdlck1heF0sMzA3KTsKI2lmIGRlZmluZWQoT0ZGTElORV9SRU5ERVJCT1hfRU5BQkxFX0FTWU5DKSAmJiBPRkZMSU5FX1JFTkRFUkJPWF9FTkFCTEVfQVNZTkMKICB2b2lkICphc3luY0ZhY3Rvcnk9ZGxvcGVuKHBsdWdpbkJ1bmRsZS5leGVjdXRhYmxlUGF0aC5maWxlU3lzdGVtUmVwcmVzZW50YXRpb24sUlRMRF9OT1d8UlRMRF9MT0NBTCk7cmVxdWlyZShhc3luY0ZhY3RvcnkhPW51bGxwdHIsMzA4KTsKICBhdXRvIGVuYWJsZUFzeW5jPShCT09MICgqKSh2b2lkKSlkbHN5bShhc3luY0ZhY3RvcnksIm9mZmxpbmVfbWV0YWxfZnJvbnRlbmRfZW5hYmxlX2FzeW5jIik7cmVxdWlyZShlbmFibGVBc3luYyAmJiBlbmFibGVBc3luYygpLDMwOSk7cmVxdWlyZSghZGxjbG9zZShhc3luY0ZhY3RvcnkpLDMxMCk7CiNlbmRpZgogIHBoYXNlPTQwO3JlcXVpcmUoZGxvcGVuKCIvU3lzdGVtL0xpYnJhcnkvUHJpdmF0ZUZyYW1ld29ya3MvUmVuZGVyQm94LmZyYW1ld29yay9SZW5kZXJCb3giLFJUTERfTk9XfFJUTERfTE9DQUwpIT1udWxscHRyLDI5OCk7CiAgQ2xhc3MgcmI9TlNDbGFzc0Zyb21TdHJpbmcoQCJSQkRldmljZSIpO1NFTCBpbml0aWFsaXplPU5TU2VsZWN0b3JGcm9tU3RyaW5nKEAiaW5pdFdpdGhEZXZpY2U6Iik7CiAgTWV0aG9kIG1ldGhvZD1yYj9jbGFzc19nZXRJbnN0YW5jZU1ldGhvZChyYixpbml0aWFsaXplKTpudWxscHRyO3Jlc3VsdFs1XT1yYj9jbGFzc19nZXRJbnN0YW5jZVNpemUocmIpOjA7CiAgaWYoIXJiIHx8ICFtZXRob2QgfHwgc3RyY21wKG1ldGhvZF9nZXRUeXBlRW5jb2RpbmcobWV0aG9kKSwiQDI0QDA6OEAxNiIpKQogICBvYnNlcnZlRmFpbHVyZShbTlNTdHJpbmcgc3RyaW5nV2l0aEZvcm1hdDpAIkFjdHVhbCBSZW5kZXJCb3ggY2xhc3MgJUAgc2l6ZSAlbGx1IGluaXRpYWxpemVyICVzIixOU1N0cmluZ0Zyb21DbGFzcyhyYikscmVzdWx0WzVdLG1ldGhvZD9tZXRob2RfZ2V0VHlwZUVuY29kaW5nKG1ldGhvZCk6Im1pc3NpbmciXSk7CiAgcGhhc2U9NDE7cmVuZGVyQm94RGV2aWNlPVtbKGlkKXJiIGFsbG9jXSBpbml0V2l0aERldmljZTpkZXZpY2VdO3JlcXVpcmUocmVuZGVyQm94RGV2aWNlIT1uaWwsMzAwKTsKICBwaGFzZT00MjtyZXF1aXJlKFtyZW5kZXJCb3hEZXZpY2UgZGV2aWNlXT09ZGV2aWNlLDMwMSk7CiAgcGhhc2U9NDM7cmVxdWlyZShbcmVuZGVyQm94RGV2aWNlIHF1ZXVlXSE9bmlsLDMwMik7CiAgcGhhc2U9NDQ7CiNpZiBPRkZMSU5FX1JFTkRFUkJPWF9EUkFXCiAgcXVhbGlmeU9yaWdpbmFsUmVuZGVyQm94RHJhd2luZyhkZXZpY2UscmVuZGVyQm94RGV2aWNlKTsKI2VuZGlmCiAgcmV0dXJuIGRldmljZTsKIH0gQGNhdGNoKE5TRXhjZXB0aW9uICpleGNlcHRpb24pe29ic2VydmVGYWlsdXJlKGV4Y2VwdGlvbi5yZWFzb24pO30KfQpleHRlcm4gIkMiIHZvaWQgb2ZmbGluZV9tZXRhbF9mcm9udGVuZF9maW5pc2godm9pZCkgewogQHRyeSB7CiAgcGhhc2U9NTA7cmVuZGVyQm94RGV2aWNlPW5pbDsKICB2b2lkICppbWFnZT1kbG9wZW4ocGx1Z2luQnVuZGxlLmV4ZWN1dGFibGVQYXRoLmZpbGVTeXN0ZW1SZXByZXNlbnRhdGlvbixSVExEX05PV3xSVExEX0xPQ0FMKTtyZXF1aXJlKGltYWdlIT1udWxscHRyLDMwMyk7CiAgYXV0byBmaW5pc2g9KHZvaWQgKCopKHZvaWQpKWRsc3ltKGltYWdlLCJvZmZsaW5lX21ldGFsX2Zyb250ZW5kX2ZpbmlzaCIpO3JlcXVpcmUoZmluaXNoIT1udWxscHRyLDMwNCk7ZmluaXNoKCk7cmVxdWlyZSghZGxjbG9zZShpbWFnZSksMzA1KTtwaGFzZT01MTsKIH0gQGNhdGNoKE5TRXhjZXB0aW9uICpleGNlcHRpb24pe29ic2VydmVGYWlsdXJlKGV4Y2VwdGlvbi5yZWFzb24pO30KfQojaWZuZGVmIE9GRkxJTkVfUkVOREVSQk9YX0VYVEVSTkFMX01BSU4KaW50IG1haW4oaW50IGFyZ2MsY2hhciAqKmFyZ3YpIHsKIGlmKGFyZ2M9PTEpe0BhdXRvcmVsZWFzZXBvb2wge21vdW50T3duTWV0YWxBZGRvbigpO319CiByZXR1cm4gc2hhcmVkX3N1cmZhY2VfdGVzdF9tYWluKGFyZ2MsYXJndik7Cn0KI2VuZGlmCg==
+// SPDX-License-Identifier: MIT
+// Execute the unchanged original RenderBox device initializer with a real
+// explicit own Metal device, then the existing two-process GPU/surface test.
+#define main shared_surface_test_main
+#include "OfflineMetalSharedSurfaces.mm"
+#undef main
+#include <dlfcn.h>
+#include <objc/runtime.h>
+#include "OfflineMetalAddon.h"
+@interface NSObject (OriginalRenderBoxDevice)
+- (id)initWithDevice:(id<MTLDevice>)device;
+- (id<MTLDevice>)device;
+- (id)queue;
+@end
+@interface NSObject (OriginalAcceleratorFactory)
+- (id)initWithAcceleratorPort:(unsigned)port;
+@end
+static NSBundle *pluginBundle;
+static id renderBoxDevice;
+static unsigned phase;
+#if OFFLINE_RENDERBOX_DRAW
+static void qualifyOriginalRenderBoxDrawing(id<MTLDevice>,id);
+#endif
+__attribute__((noreturn)) static void observeFailure(NSString *reason) {
+ static char detail[4096];snprintf(detail,sizeof(detail),"%s",reason.UTF8String?:"Missing actual exception reason");
+ result[0]=0x52424641;result[1]=getpid();result[2]=getpagesize();result[3]=sysconf(_SC_PAGESIZE);result[4]=phase;
+ register const uint64_t *packet __asm__("x19")=result;register const char *text __asm__("x20")=detail;
+ __asm__ volatile("brk #0" : : "r"(packet),"r"(text) : "memory");__builtin_unreachable();
+}
+static void rbRequire(bool ok,int code) {
+ if(!ok)observeFailure([NSString stringWithFormat:@"Actual diagnostic condition %d failed, errno %d",code,errno]);
+}
+#define require rbRequire
+extern "C" id<MTLDevice> offline_metal_frontend_open_service(const char *name) {
+ @try {
+  phase=10;require(name && !strcmp(name,"NativeOfflineGPU"),290);
+  void *iokit=dlopen("/System/Library/Frameworks/IOKit.framework/IOKit",RTLD_NOW|RTLD_LOCAL);require(iokit!=nullptr,291);
+  auto matching=(void *(*)(const char *))dlsym(iokit,"IOServiceMatching");auto services=(int (*)(unsigned,void *,unsigned *))dlsym(iokit,"IOServiceGetMatchingServices");
+  auto next=(unsigned (*)(unsigned))dlsym(iokit,"IOIteratorNext");auto release=(int (*)(unsigned))dlsym(iokit,"IOObjectRelease");
+  auto registry=(int (*)(unsigned,uint64_t *))dlsym(iokit,"IORegistryEntryGetRegistryEntryID");require(matching && services && next && release && registry,292);
+  phase=20;pluginBundle=[NSBundle bundleWithPath:@"/System/Library/Extensions/NativeOfflineMetal.bundle"];NSError *error=nil;
+  if(!pluginBundle || ![pluginBundle loadAndReturnError:&error] || error)observeFailure(error.description?:@"Own bundle did not load");
+  Class principal=pluginBundle.principalClass,base=NSClassFromString(@"_MTLDevice");require(principal && base && [principal isSubclassOfClass:base] && class_getInstanceSize(base)==536,293);
+  phase=30;unsigned iterator=0;require(!services(0,matching(name),&iterator) && iterator,294);unsigned service=next(iterator),extra=next(iterator);
+  require(service && !extra,295);uint64_t actualID=0;require(!registry(service,&actualID) && actualID,296);
+  id<MTLDevice> device=[[(id)principal alloc] initWithAcceleratorPort:service];release(service);release(iterator);
+  require(device && [(id)device isKindOfClass:base] && device.registryID==actualID,297);
+  for(NSInteger family=1001;family<=1008;family++)require(![device supportsFamily:(MTLGPUFamily)family],306);
+  require(![device supportsFamily:(MTLGPUFamily)3003] && ![device supportsFamily:(MTLGPUFamily)-1]
+      && ![device supportsFeatureSet:(MTLFeatureSet)0] && ![device supportsFeatureSet:(MTLFeatureSet)NSUIntegerMax],307);
+#if defined(OFFLINE_RENDERBOX_ENABLE_ASYNC) && OFFLINE_RENDERBOX_ENABLE_ASYNC
+  void *asyncFactory=dlopen(pluginBundle.executablePath.fileSystemRepresentation,RTLD_NOW|RTLD_LOCAL);require(asyncFactory!=nullptr,308);
+  auto enableAsync=(BOOL (*)(void))dlsym(asyncFactory,"offline_metal_frontend_enable_async");require(enableAsync && enableAsync(),309);require(!dlclose(asyncFactory),310);
+#endif
+  phase=40;require(dlopen("/System/Library/PrivateFrameworks/RenderBox.framework/RenderBox",RTLD_NOW|RTLD_LOCAL)!=nullptr,298);
+  Class rb=NSClassFromString(@"RBDevice");SEL initialize=NSSelectorFromString(@"initWithDevice:");
+  Method method=rb?class_getInstanceMethod(rb,initialize):nullptr;result[5]=rb?class_getInstanceSize(rb):0;
+  if(!rb || !method || strcmp(method_getTypeEncoding(method),"@24@0:8@16"))
+   observeFailure([NSString stringWithFormat:@"Actual RenderBox class %@ size %llu initializer %s",NSStringFromClass(rb),result[5],method?method_getTypeEncoding(method):"missing"]);
+  phase=41;renderBoxDevice=[[(id)rb alloc] initWithDevice:device];require(renderBoxDevice!=nil,300);
+  phase=42;require([renderBoxDevice device]==device,301);
+  phase=43;require([renderBoxDevice queue]!=nil,302);
+  phase=44;
+#if OFFLINE_RENDERBOX_DRAW
+  qualifyOriginalRenderBoxDrawing(device,renderBoxDevice);
+#endif
+  return device;
+ } @catch(NSException *exception){observeFailure(exception.reason);}
+}
+extern "C" void offline_metal_frontend_finish(void) {
+ @try {
+  phase=50;renderBoxDevice=nil;
+  void *image=dlopen(pluginBundle.executablePath.fileSystemRepresentation,RTLD_NOW|RTLD_LOCAL);require(image!=nullptr,303);
+  auto finish=(void (*)(void))dlsym(image,"offline_metal_frontend_finish");require(finish!=nullptr,304);finish();require(!dlclose(image),305);phase=51;
+ } @catch(NSException *exception){observeFailure(exception.reason);}
+}
+#ifndef OFFLINE_RENDERBOX_EXTERNAL_MAIN
+int main(int argc,char **argv) {
+ if(argc==1){@autoreleasepool {mountOwnMetalAddon();}}
+ return shared_surface_test_main(argc,argv);
+}
+#endif

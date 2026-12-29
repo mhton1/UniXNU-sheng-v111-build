@@ -1,1 +1,62 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJBbmRyb2lkIHNwYXJzZSBpbWFnZSB0aGF0IHdyaXRlcyBvbmx5IHRoZSBnaXZlbiBieXRlIHJhbmdlcyBvZiBhIHJhdyBpbWFnZTsgdGhlIHJlc3QgaXMgRE9OVF9DQVJFLgoKbWFrZS1zcGFyc2UtZGVsdGEucHkgSU1BR0UgT1VUUFVUIFNUQVJUOkVORCBbU1RBUlQ6RU5EIC4uLl0KClJhbmdlcyBhcmUgYnl0ZSBvZmZzZXRzICgweC4uLiBhbGxvd2VkKSwgNDA5Ni1ieXRlIGFsaWduZWQgKEVORCBtYXkgYmUgdGhlIGltYWdlIHNpemUpLiBmYXN0Ym9vdCB3cml0ZXMgdGhlClJBVyBjaHVua3MgYW5kIGxlYXZlcyBldmVyeSBET05UX0NBUkUgYmxvY2sgb2YgdGhlIHBhcnRpdGlvbiBhcyBpdCBpcy4KIiIiCmltcG9ydCBzdHJ1Y3QKaW1wb3J0IHN5cwpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKCkJMT0NLID0gNDA5NgpSQVcsIERPTlRfQ0FSRSA9IDB4Q0FDMSwgMHhDQUMzCk1BWF9SQVdfQkxPQ0tTID0gMTYzODQgICMgNjQgTWlCIHBlciBSQVcgY2h1bmsKCgpkZWYgbWFpbigpOgogICAgaW1hZ2UsIG91dHB1dCA9IFBhdGgoc3lzLmFyZ3ZbMV0pLCBQYXRoKHN5cy5hcmd2WzJdKQogICAgc2l6ZSA9IGltYWdlLnN0YXQoKS5zdF9zaXplCiAgICBpZiBzaXplICUgQkxPQ0s6CiAgICAgICAgcmFpc2UgU3lzdGVtRXhpdCgnaW1hZ2Ugc2l6ZSBpcyBub3QgYSBtdWx0aXBsZSBvZiA0MDk2JykKICAgIHRvdGFsID0gc2l6ZSAvLyBCTE9DSwogICAgcmFuZ2VzID0gW10KICAgIGZvciB0ZXh0IGluIHN5cy5hcmd2WzM6XToKICAgICAgICBzdGFydCwgZW5kID0gKGludChwYXJ0LCAwKSBmb3IgcGFydCBpbiB0ZXh0LnNwbGl0KCc6JykpCiAgICAgICAgaWYgc3RhcnQgJSBCTE9DSyBvciAoZW5kICUgQkxPQ0sgYW5kIGVuZCAhPSBzaXplKSBvciBub3QgMCA8PSBzdGFydCA8IGVuZCA8PSBzaXplOgogICAgICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KGYnYmFkIHJhbmdlIHt0ZXh0fScpCiAgICAgICAgcmFuZ2VzLmFwcGVuZCgoc3RhcnQgLy8gQkxPQ0ssIChlbmQgKyBCTE9DSyAtIDEpIC8vIEJMT0NLKSkKICAgIHJhbmdlcy5zb3J0KCkKICAgIGZvciAoXywgZW5kKSwgKHN0YXJ0LCBfKSBpbiB6aXAocmFuZ2VzLCByYW5nZXNbMTpdKToKICAgICAgICBpZiBzdGFydCA8IGVuZDoKICAgICAgICAgICAgcmFpc2UgU3lzdGVtRXhpdCgncmFuZ2VzIG92ZXJsYXAnKQogICAgY2h1bmtzLCBjdXJzb3IgPSBbXSwgMAogICAgZm9yIHN0YXJ0LCBlbmQgaW4gcmFuZ2VzOgogICAgICAgIGlmIHN0YXJ0ID4gY3Vyc29yOgogICAgICAgICAgICBjaHVua3MuYXBwZW5kKChET05UX0NBUkUsIGN1cnNvciwgc3RhcnQgLSBjdXJzb3IpKQogICAgICAgIHdoaWxlIHN0YXJ0IDwgZW5kOgogICAgICAgICAgICBjb3VudCA9IG1pbihlbmQgLSBzdGFydCwgTUFYX1JBV19CTE9DS1MpCiAgICAgICAgICAgIGNodW5rcy5hcHBlbmQoKFJBVywgc3RhcnQsIGNvdW50KSkKICAgICAgICAgICAgc3RhcnQgKz0gY291bnQKICAgICAgICBjdXJzb3IgPSBlbmQKICAgIGlmIGN1cnNvciA8IHRvdGFsOgogICAgICAgIGNodW5rcy5hcHBlbmQoKERPTlRfQ0FSRSwgY3Vyc29yLCB0b3RhbCAtIGN1cnNvcikpCiAgICB3cml0dGVuID0gMAogICAgd2l0aCBpbWFnZS5vcGVuKCdyYicpIGFzIHNvdXJjZSwgb3V0cHV0Lm9wZW4oJ3diJykgYXMgdGFyZ2V0OgogICAgICAgIHRhcmdldC53cml0ZShzdHJ1Y3QucGFjaygnPElISEhISUlJSScsIDB4RUQyNkZGM0EsIDEsIDAsIDI4LCAxMiwgQkxPQ0ssIHRvdGFsLCBsZW4oY2h1bmtzKSwgMCkpCiAgICAgICAgZm9yIGtpbmQsIHN0YXJ0LCBjb3VudCBpbiBjaHVua3M6CiAgICAgICAgICAgIGlmIGtpbmQgPT0gRE9OVF9DQVJFOgogICAgICAgICAgICAgICAgdGFyZ2V0LndyaXRlKHN0cnVjdC5wYWNrKCc8SEhJSScsIGtpbmQsIDAsIGNvdW50LCAxMikpCiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBzb3VyY2Uuc2VlayhzdGFydCAqIEJMT0NLKQogICAgICAgICAgICBkYXRhID0gc291cmNlLnJlYWQoY291bnQgKiBCTE9DSykKICAgICAgICAgICAgZGF0YSArPSBieXRlcyhjb3VudCAqIEJMT0NLIC0gbGVuKGRhdGEpKSAgIyBwYWQgYSBmaW5hbCBwYXJ0aWFsIGJsb2NrIG9mIHRoZSBpbWFnZQogICAgICAgICAgICB0YXJnZXQud3JpdGUoc3RydWN0LnBhY2soJzxISElJJywga2luZCwgMCwgY291bnQsIDEyICsgbGVuKGRhdGEpKSkKICAgICAgICAgICAgdGFyZ2V0LndyaXRlKGRhdGEpCiAgICAgICAgICAgIHdyaXR0ZW4gKz0gY291bnQKICAgIHByaW50KGYne291dHB1dH06IHt0b3RhbH0gYmxvY2tzLCB7d3JpdHRlbn0gd3JpdHRlbiAoe3dyaXR0ZW4gKiBCTE9DS30gYnl0ZXMpLCB7bGVuKGNodW5rcyl9IGNodW5rcycpCgoKaWYgX19uYW1lX18gPT0gJ19fbWFpbl9fJzoKICAgIG1haW4oKQo=
+#!/usr/bin/env python3
+"""Android sparse image that writes only the given byte ranges of a raw image; the rest is DONT_CARE.
+
+make-sparse-delta.py IMAGE OUTPUT START:END [START:END ...]
+
+Ranges are byte offsets (0x... allowed), 4096-byte aligned (END may be the image size). fastboot writes the
+RAW chunks and leaves every DONT_CARE block of the partition as it is.
+"""
+import struct
+import sys
+from pathlib import Path
+
+BLOCK = 4096
+RAW, DONT_CARE = 0xCAC1, 0xCAC3
+MAX_RAW_BLOCKS = 16384  # 64 MiB per RAW chunk
+
+
+def main():
+    image, output = Path(sys.argv[1]), Path(sys.argv[2])
+    size = image.stat().st_size
+    if size % BLOCK:
+        raise SystemExit('image size is not a multiple of 4096')
+    total = size // BLOCK
+    ranges = []
+    for text in sys.argv[3:]:
+        start, end = (int(part, 0) for part in text.split(':'))
+        if start % BLOCK or (end % BLOCK and end != size) or not 0 <= start < end <= size:
+            raise SystemExit(f'bad range {text}')
+        ranges.append((start // BLOCK, (end + BLOCK - 1) // BLOCK))
+    ranges.sort()
+    for (_, end), (start, _) in zip(ranges, ranges[1:]):
+        if start < end:
+            raise SystemExit('ranges overlap')
+    chunks, cursor = [], 0
+    for start, end in ranges:
+        if start > cursor:
+            chunks.append((DONT_CARE, cursor, start - cursor))
+        while start < end:
+            count = min(end - start, MAX_RAW_BLOCKS)
+            chunks.append((RAW, start, count))
+            start += count
+        cursor = end
+    if cursor < total:
+        chunks.append((DONT_CARE, cursor, total - cursor))
+    written = 0
+    with image.open('rb') as source, output.open('wb') as target:
+        target.write(struct.pack('<IHHHHIIII', 0xED26FF3A, 1, 0, 28, 12, BLOCK, total, len(chunks), 0))
+        for kind, start, count in chunks:
+            if kind == DONT_CARE:
+                target.write(struct.pack('<HHII', kind, 0, count, 12))
+                continue
+            source.seek(start * BLOCK)
+            data = source.read(count * BLOCK)
+            data += bytes(count * BLOCK - len(data))  # pad a final partial block of the image
+            target.write(struct.pack('<HHII', kind, 0, count, 12 + len(data)))
+            target.write(data)
+            written += count
+    print(f'{output}: {total} blocks, {written} written ({written * BLOCK} bytes), {len(chunks)} chunks')
+
+
+if __name__ == '__main__':
+    main()

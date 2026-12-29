@@ -1,1 +1,61 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVAojaWZuZGVmIFNIRU5HX0JPT1RfUFJPR1JFU1NfRElTUExBWV9ICiNkZWZpbmUgU0hFTkdfQk9PVF9QUk9HUkVTU19ESVNQTEFZX0gKI2luY2x1ZGUgIkZvbnQuaCIKc3RhdGljIGNvbnN0IHVpbnQ2NF90IGZvbnRbXSA9IEdMWVBIX0ZPTlQ7CnN0cnVjdCBicF9kaXNwbGF5IHsKICB1aW50cHRyX3QgZnJhbWU7CiAgdW5zaWduZWQgYm91bmQsIHdpZHRoLCBoZWlnaHQsIHN0cmlkZSwgc2NhbGU7CiAgdW5zaWduZWQgeWllbGRfcmVxdWVzdGVkOwogIGNoYXIgcHJldmlvdXNbNDhdW0JQX0NPTFNdOwogIHVpbnQzMl90IGNvbG9yc1s0OF1bMl07Cn07CnN0YXRpYyB2b2lkIGJwX2NsZWFyKHN0cnVjdCBicF9kaXNwbGF5ICpkKSB7CiAgaWYgKCFkLT5ib3VuZCkgcmV0dXJuOwogIGZvcih1bnNpZ25lZCB5PTA7eTxkLT5oZWlnaHQ7Kyt5KSB7CiAgICBpZiAoX19hdG9taWNfbG9hZF9uKCZkLT55aWVsZF9yZXF1ZXN0ZWQsX19BVE9NSUNfQUNRVUlSRSkpIHJldHVybjsKICAgIGZvcih1bnNpZ25lZCB4PTA7eDxkLT53aWR0aDsrK3gpCiAgICAgICoodm9sYXRpbGUgdWludDMyX3QgKikoZC0+ZnJhbWUrKHVpbnRwdHJfdCl5KmQtPnN0cmlkZSt4KjQpPTA7CiAgfQp9Ci8vIERyYXcgb25lIHRleHQgcm93IG9uIGEgYmFja2dyb3VuZCBjb2xvdXIuIE9ubHkgdGhlIGNoYXJhY3RlciBjZWxscyB0aGF0IGRpZmZlciBmcm9tIHRoZSByb3cncyBwcmV2aW91cyB0ZXh0IGFyZQovLyBzdG9yZWQsIHNvIGEgc2Nyb2xsaW5nIGxvZyBvciBhIGNoYW5naW5nIGNvdW50ZXIgY29zdHMgdGhlIGNoYW5nZWQgY2VsbHMsIG5vdCB0aGUgd2hvbGUgMTIwLWNvbHVtbiByb3c7IGEgY29sb3VyIGNoYW5nZQovLyByZXBhaW50cyB0aGUgcm93LgpzdGF0aWMgdm9pZCBicF9saW5lX2JnKHN0cnVjdCBicF9kaXNwbGF5ICpkLCB1bnNpZ25lZCByb3csIGNvbnN0IGNoYXIgKnRleHQsIHVpbnQzMl90IGNvbG9yLCB1aW50MzJfdCBiYWNrZ3JvdW5kKSB7CiAgaWYgKF9fYXRvbWljX2xvYWRfbigmZC0+eWllbGRfcmVxdWVzdGVkLF9fQVRPTUlDX0FDUVVJUkUpKSByZXR1cm47CiAgaWYgKCFkLT5ib3VuZCB8fCByb3cgPj0gNDggfHwgKHJvdysxKSoxNCpkLT5zY2FsZSA+PSBkLT5oZWlnaHQpIHJldHVybjsKICB1bnNpZ25lZCBjb2xzID0gZC0+d2lkdGggLyAoNipkLT5zY2FsZSk7CiAgaWYgKGNvbHMgPj0gQlBfQ09MUykgY29scyA9IEJQX0NPTFMtMTsKICAvLyBDYWNoZSBpcyBvbmx5IGFuIG91dHB1dCBvcHRpbWl6YXRpb24uIEFsbCBmcmFtZWJ1ZmZlciBzdG9yZXMgYXJlIGJvdW5kZWQKICAvLyBieSB0aGUgc3VwcGxpZWQgZXhpc3RpbmcgbWFwcGluZydzIGdlb21ldHJ5LCBpbmNsdWRpbmcgcGFkZGVkIHJvd3MuCiAgaW50IHJlY29sb3IgPSBkLT5jb2xvcnNbcm93XVswXSAhPSBjb2xvciB8fCBkLT5jb2xvcnNbcm93XVsxXSAhPSBiYWNrZ3JvdW5kOwogIGlmICghcmVjb2xvciAmJiAhc3RyY21wKGQtPnByZXZpb3VzW3Jvd10sIHRleHQpKSByZXR1cm47CiAgY2hhciBvbGRbQlBfQ09MU107CiAgYnBfY29weShvbGQsIGQtPnByZXZpb3VzW3Jvd10pOwogIGJwX2NvcHkoZC0+cHJldmlvdXNbcm93XSwgdGV4dCk7CiAgZC0+Y29sb3JzW3Jvd11bMF0gPSBjb2xvcjsgZC0+Y29sb3JzW3Jvd11bMV0gPSBiYWNrZ3JvdW5kOwogIHVuc2lnbmVkIGxlbiA9ICh1bnNpZ25lZClzdHJsZW4odGV4dCksIG9sZF9sZW4gPSAodW5zaWduZWQpc3RybGVuKG9sZCk7CiAgZm9yICh1bnNpZ25lZCB4ID0gMDsgeCA8IGNvbHM7ICsreCkgewogICAgdW5zaWduZWQgYyA9IHggPCBsZW4gPyAodW5zaWduZWQgY2hhcil0ZXh0W3hdIDogJyAnOwogICAgdW5zaWduZWQgd2FzID0geCA8IG9sZF9sZW4gPyAodW5zaWduZWQgY2hhcilvbGRbeF0gOiAnICc7CiAgICBpZiAoIXJlY29sb3IgJiYgYyA9PSB3YXMpIGNvbnRpbnVlOwogICAgaWYgKGMgPCAzMiB8fCBjID4gMTI2KSBjID0gJz8nOwogICAgdWludDY0X3QgZ2x5cGggPSBmb250W2MtMzJdOwogICAgZm9yICh1bnNpZ25lZCB5ID0gMDsgeSA8IDE0OyArK3kpIHsKICAgICAgLy8gRm9udC5oIHN0b3JlcyB0aGUgZmlyc3Qgc2l4IHJvd3MgaW4gdGhlIGhpZ2ggd29yZC4KICAgICAgdW5zaWduZWQgYml0cyA9IHkgPCA2ID8gKHVuc2lnbmVkKShnbHlwaCA+PiAoMzIreSo1KSkgOgogICAgICAgICAgICAgICAgICAgICAgeSA8IDEyID8gKHVuc2lnbmVkKShnbHlwaCA+PiAoKHktNikqNSkpIDogMDsKICAgICAgZm9yICh1bnNpZ25lZCBkeCA9IDA7IGR4IDwgNjsgKytkeCkKICAgICAgICBmb3IgKHVuc2lnbmVkIHN5ID0gMDsgc3kgPCBkLT5zY2FsZTsgKytzeSkKICAgICAgICAgIGZvciAodW5zaWduZWQgc3ggPSAwOyBzeCA8IGQtPnNjYWxlOyArK3N4KSB7CiAgICAgICAgICAgIHVpbnRwdHJfdCBhdCA9IGQtPmZyYW1lICsgKHVpbnRwdHJfdCkocm93KjE0KmQtPnNjYWxlK3kqZC0+c2NhbGUrc3kpKmQtPnN0cmlkZSArCiAgICAgICAgICAgICAgICAgICAgICAgICAgICh4KjYqZC0+c2NhbGUrZHgqZC0+c2NhbGUrc3gpKjQ7CiAgICAgICAgICAgICoodm9sYXRpbGUgdWludDMyX3QgKilhdCA9IGR4IDwgNSAmJiAoKGJpdHMgPj4gZHgpJjEpID8gY29sb3IgOiBiYWNrZ3JvdW5kOwogICAgICAgICAgfQogICAgfQogIH0KfQpzdGF0aWMgdm9pZCBicF9saW5lKHN0cnVjdCBicF9kaXNwbGF5ICpkLCB1bnNpZ25lZCByb3csIGNvbnN0IGNoYXIgKnRleHQsIHVpbnQzMl90IGNvbG9yKSB7CiAgYnBfbGluZV9iZyhkLCByb3csIHRleHQsIGNvbG9yLCAwKTsKfQojZW5kaWYK
+// SPDX-License-Identifier: MIT
+#ifndef SHENG_BOOT_PROGRESS_DISPLAY_H
+#define SHENG_BOOT_PROGRESS_DISPLAY_H
+#include "Font.h"
+static const uint64_t font[] = GLYPH_FONT;
+struct bp_display {
+  uintptr_t frame;
+  unsigned bound, width, height, stride, scale;
+  unsigned yield_requested;
+  char previous[48][BP_COLS];
+  uint32_t colors[48][2];
+};
+static void bp_clear(struct bp_display *d) {
+  if (!d->bound) return;
+  for(unsigned y=0;y<d->height;++y) {
+    if (__atomic_load_n(&d->yield_requested,__ATOMIC_ACQUIRE)) return;
+    for(unsigned x=0;x<d->width;++x)
+      *(volatile uint32_t *)(d->frame+(uintptr_t)y*d->stride+x*4)=0;
+  }
+}
+// Draw one text row on a background colour. Only the character cells that differ from the row's previous text are
+// stored, so a scrolling log or a changing counter costs the changed cells, not the whole 120-column row; a colour change
+// repaints the row.
+static void bp_line_bg(struct bp_display *d, unsigned row, const char *text, uint32_t color, uint32_t background) {
+  if (__atomic_load_n(&d->yield_requested,__ATOMIC_ACQUIRE)) return;
+  if (!d->bound || row >= 48 || (row+1)*14*d->scale >= d->height) return;
+  unsigned cols = d->width / (6*d->scale);
+  if (cols >= BP_COLS) cols = BP_COLS-1;
+  // Cache is only an output optimization. All framebuffer stores are bounded
+  // by the supplied existing mapping's geometry, including padded rows.
+  int recolor = d->colors[row][0] != color || d->colors[row][1] != background;
+  if (!recolor && !strcmp(d->previous[row], text)) return;
+  char old[BP_COLS];
+  bp_copy(old, d->previous[row]);
+  bp_copy(d->previous[row], text);
+  d->colors[row][0] = color; d->colors[row][1] = background;
+  unsigned len = (unsigned)strlen(text), old_len = (unsigned)strlen(old);
+  for (unsigned x = 0; x < cols; ++x) {
+    unsigned c = x < len ? (unsigned char)text[x] : ' ';
+    unsigned was = x < old_len ? (unsigned char)old[x] : ' ';
+    if (!recolor && c == was) continue;
+    if (c < 32 || c > 126) c = '?';
+    uint64_t glyph = font[c-32];
+    for (unsigned y = 0; y < 14; ++y) {
+      // Font.h stores the first six rows in the high word.
+      unsigned bits = y < 6 ? (unsigned)(glyph >> (32+y*5)) :
+                      y < 12 ? (unsigned)(glyph >> ((y-6)*5)) : 0;
+      for (unsigned dx = 0; dx < 6; ++dx)
+        for (unsigned sy = 0; sy < d->scale; ++sy)
+          for (unsigned sx = 0; sx < d->scale; ++sx) {
+            uintptr_t at = d->frame + (uintptr_t)(row*14*d->scale+y*d->scale+sy)*d->stride +
+                           (x*6*d->scale+dx*d->scale+sx)*4;
+            *(volatile uint32_t *)at = dx < 5 && ((bits >> dx)&1) ? color : background;
+          }
+    }
+  }
+}
+static void bp_line(struct bp_display *d, unsigned row, const char *text, uint32_t color) {
+  bp_line_bg(d, row, text, color, 0);
+}
+#endif

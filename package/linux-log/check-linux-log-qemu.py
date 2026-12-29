@@ -1,1 +1,118 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJPZmZsaW5lIGNoZWNrIG9mIHRoZSBsb2cgcmVhZGVyIHBhdGg6IFFFTVUgdmlydCBib290cyB0aGUgcmVhZGVyJ3Mga2VybmVsIGFuZCBpbml0cmFtZnMgKHRha2VuIGZyb20gdGhlIGJ1aWx0IGltYWdlKSB3aXRoIGEgdmlydGlvIGRpc2sKd2hvc2UgR1BUIGhvbGRzIGEgInVzZXJkYXRhIiBwYXJ0aXRpb247IGl0cyBsYXN0IDMyIE1pQiBjYXJyeSBhIHN5bnRoZXRpYyBsb2cgd2luZG93IGluIEJvb3RMb2cuYydzIGxheW91dC4gc2NyaXB0cy9yZWFkLXNoZW5nLWxvZy5weSB0aGVuCmZldGNoZXMgdGhlIHdpbmRvdyBvdmVyIHRoZSBRRU1VIHNlcmlhbCBwb3J0IChhIHB0eSBzdGFuZGluZyBpbiBmb3IgdGhlIFVTQiBBQ00gc2hlbGwpIGFuZCB0aGUgZGVjb2RlZCBzbG90cyBhbmQgbWVzc2FnZSBidWZmZXIgbXVzdCBtYXRjaC4KVGhpcyBwcm92ZXMgcGFydGl0aW9uIGxvb2t1cCwgdGhlIGNvcHksIHRoZSB0cmFuc2ZlciBhbmQgdGhlIGRlY29kZXI7IG5vdCBVU0IsIFVGUyBvciB0aGUgWE5VIHdyaXRlci4KCnVzYWdlOiBjaGVjay1saW51eC1sb2ctcWVtdS5weSAtLWltYWdlIHNoZW5nLWxpbnV4LWxvZy5pbWcgLS1rZXJuZWwgSW1hZ2UgLS13b3JrIERJUiIiIgppbXBvcnQgYXJncGFyc2UKaW1wb3J0IG9zCmltcG9ydCByZQppbXBvcnQgc3RydWN0CmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCBzeXMKaW1wb3J0IHRpbWUKaW1wb3J0IHV1aWQKaW1wb3J0IHpsaWIKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpST09UID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbM10KaWYgbm90IChST09UIC8gJ3NjcmlwdHMvcmVhZC1zaGVuZy1sb2cucHknKS5pc19maWxlKCk6CiAgICBST09UID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMl0Kc3lzLnBhdGguaW5zZXJ0KDAsIHN0cihST09UIC8gJ3NjcmlwdHMnKSkKcmVhZGVyID0gX19pbXBvcnRfXygncmVhZC1zaGVuZy1sb2cnKQoKU0VDVE9SLCBCTE9DSyA9IDUxMiwgNDA5NgoKCmRlZiBncHRfZGlzayhwYXRoLCBwYXJ0X3NlY3RvcnMpOgogICAgZmlyc3QgPSAyMDQ4CiAgICB0b3RhbCA9IGZpcnN0ICsgcGFydF9zZWN0b3JzICsgMjA0OAogICAgZW50cmllcyA9IGJ5dGVhcnJheSgxMjggKiAxMjgpCiAgICBuYW1lID0gJ3VzZXJkYXRhJy5lbmNvZGUoJ3V0Zi0xNi1sZScpCiAgICBlbnRyaWVzWzA6MTI4XSA9ICh1dWlkLlVVSUQoJ2ViZDBhMGEyLWI5ZTUtNDQzMy04N2MwLTY4YjZiNzI2OTljNycpLmJ5dGVzX2xlICsgdXVpZC51dWlkNCgpLmJ5dGVzX2xlICsKICAgICAgICAgICAgICAgICAgICAgIHN0cnVjdC5wYWNrKCc8UVFRJywgZmlyc3QsIGZpcnN0ICsgcGFydF9zZWN0b3JzIC0gMSwgMCkgKyBuYW1lICsgYidcMCcgKiAoNzIgLSBsZW4obmFtZSkpKQogICAgZWNyYyA9IHpsaWIuY3JjMzIoZW50cmllcykKCiAgICBkZWYgaGVhZGVyKGN1cnJlbnQsIGJhY2t1cCwgZW50cmllc19sYmEpOgogICAgICAgIGggPSBieXRlYXJyYXkoc3RydWN0LnBhY2soJzw4c0lJSUlRUVFRMTZzUUlJSScsIGInRUZJIFBBUlQnLCAweDEwMDAwLCA5MiwgMCwgMCwgY3VycmVudCwgYmFja3VwLCAzNCwgdG90YWwgLSAzNCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHV1aWQudXVpZDQoKS5ieXRlc19sZSwgZW50cmllc19sYmEsIDEyOCwgMTI4LCBlY3JjKSkKICAgICAgICBzdHJ1Y3QucGFja19pbnRvKCc8SScsIGgsIDE2LCB6bGliLmNyYzMyKGgpKQogICAgICAgIHJldHVybiBieXRlcyhoKSArIGInXDAnICogKFNFQ1RPUiAtIDkyKQogICAgbWJyID0gYnl0ZWFycmF5KFNFQ1RPUikKICAgIG1icls0NDY6NDYyXSA9IHN0cnVjdC5wYWNrKCc8QkJCQkJCQkJJSScsIDAsIDAsIDIsIDAsIDB4ZWUsIDB4ZmYsIDB4ZmYsIDB4ZmYsIDEsIG1pbih0b3RhbCAtIDEsIDB4ZmZmZmZmZmYpKQogICAgbWJyWzUxMDo1MTJdID0gYidceDU1XHhhYScKICAgIHdpdGggb3BlbihwYXRoLCAnd2InKSBhcyBmOgogICAgICAgIGYudHJ1bmNhdGUodG90YWwgKiBTRUNUT1IpCiAgICAgICAgZi53cml0ZShtYnIpCiAgICAgICAgZi53cml0ZShoZWFkZXIoMSwgdG90YWwgLSAxLCAyKSkKICAgICAgICBmLndyaXRlKGVudHJpZXMpCiAgICAgICAgZi5zZWVrKCh0b3RhbCAtIDMzKSAqIFNFQ1RPUikKICAgICAgICBmLndyaXRlKGVudHJpZXMpCiAgICAgICAgZi53cml0ZShoZWFkZXIodG90YWwgLSAxLCAxLCB0b3RhbCAtIDMzKSkKICAgIHJldHVybiBmaXJzdAoKCmRlZiB3aW5kb3coKToKICAgIGJsb2IgPSBieXRlYXJyYXkoODE5MiAqIEJMT0NLKQogICAgbXNnID0gYicnLmpvaW4oYidrZXJuZWwgbGluZSAlZFxuJyAlIGkgZm9yIGkgaW4gcmFuZ2UoMzAwMCkpCiAgICBibG9iWzEgKiBCTE9DSzoxICogQkxPQ0sgKyBsZW4obXNnKV0gPSBtc2cKICAgIHNsb3RzID0gW10KICAgIGZvciBuIGluIHJhbmdlKDUpOgogICAgICAgIHRleHQgPSBmJyNzbG90IHtufSB0PXsyICogbn1zIHRhZz1xZW11LWNoZWNrXG5bYmFubmVyXVxuR1BVQyBzdWJzPXtufVxuJy5lbmNvZGUoKQogICAgICAgIGF0ID0gKDMzICsgbiAqIDQpICogQkxPQ0sKICAgICAgICBibG9iW2F0OmF0ICsgbGVuKHRleHQpXSA9IHRleHQKICAgICAgICBzbG90cy5hcHBlbmQodGV4dC5kZWNvZGUoKSkKICAgIGJsb2JbMDoxMjBdID0gcmVhZGVyLkhFQURFUi5wYWNrKGInU0hMT0cwMDEnLCAxLCAxMjAsIDB4MTIzNGFiY2QsIDB4M2QwMDAwMCwgODE5MiwgMSwgMzIsIGxlbihtc2cpLCAzMywgNCwgKDgxOTIgLSAzMykgLy8gNCwgNSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDEwLCA1LCAwLCAwLCAwLCAyLCBiJ3FlbXUtY2hlY2snLmxqdXN0KDMyLCBiJ1wwJykpCiAgICByZXR1cm4gYnl0ZXMoYmxvYiksIG1zZywgc2xvdHMKCgpkZWYgbWFpbigpOgogICAgYXAgPSBhcmdwYXJzZS5Bcmd1bWVudFBhcnNlcigpCiAgICBmb3IgbmFtZSBpbiAoJ2ltYWdlJywgJ2tlcm5lbCcsICd3b3JrJyk6CiAgICAgICAgYXAuYWRkX2FyZ3VtZW50KCctLScgKyBuYW1lLCByZXF1aXJlZD1UcnVlLCB0eXBlPVBhdGgpCiAgICBhID0gYXAucGFyc2VfYXJncygpCiAgICBhLndvcmsubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQogICAgaW1nID0gYS5pbWFnZS5yZWFkX2J5dGVzKCkKICAgIGtlcm5lbF9zaXplLCBfLCByYW1kaXNrX3NpemUgPSBzdHJ1Y3QudW5wYWNrX2Zyb20oJzwzSScsIGltZywgOCkKICAgIHBhZ2UgPSBzdHJ1Y3QudW5wYWNrX2Zyb20oJzxJJywgaW1nLCAzNilbMF0KICAgIGF0ID0gcGFnZSArIChrZXJuZWxfc2l6ZSArIHBhZ2UgLSAxKSAvLyBwYWdlICogcGFnZQogICAgKGEud29yayAvICdpbml0cmQuZ3onKS53cml0ZV9ieXRlcyhpbWdbYXQ6YXQgKyByYW1kaXNrX3NpemVdKQogICAgZGlzayA9IGEud29yayAvICdkaXNrLmltZycKICAgIHBhcnRfc2VjdG9ycyA9IDk2ICogMTAyNCAqIDEwMjQgLy8gU0VDVE9SCiAgICBmaXJzdCA9IGdwdF9kaXNrKGRpc2ssIHBhcnRfc2VjdG9ycykKICAgIGJsb2IsIG1zZywgc2xvdHMgPSB3aW5kb3coKQogICAgd2l0aCBvcGVuKGRpc2ssICdyK2InKSBhcyBmOgogICAgICAgIGYuc2VlaygoZmlyc3QgKyBwYXJ0X3NlY3RvcnMpICogU0VDVE9SIC0gbGVuKGJsb2IpKQogICAgICAgIGYud3JpdGUoYmxvYikKICAgIGNtZCA9IFsncWVtdS1zeXN0ZW0tYWFyY2g2NCcsICctTScsICd2aXJ0JywgJy1jcHUnLCAnY29ydGV4LWE3NicsICctbScsICcxMDI0JywgJy1ub2dyYXBoaWMnLCAnLW1vbml0b3InLCAnbm9uZScsCiAgICAgICAgICAgJy1zZXJpYWwnLCAncHR5JywgJy1rZXJuZWwnLCBzdHIoYS5rZXJuZWwpLCAnLWluaXRyZCcsIHN0cihhLndvcmsgLyAnaW5pdHJkLmd6JyksCiAgICAgICAgICAgJy1hcHBlbmQnLCAncmRpbml0PS9pbml0IGNvbnNvbGU9dHR5QU1BMCBsb2dsZXZlbD00IGxvZ291dD0vZGV2L2NvbnNvbGUgbG9nc2hlbGw9L2Rldi90dHlBTUEwJywKICAgICAgICAgICAnLWRyaXZlJywgZidmaWxlPXtkaXNrfSxpZj1ub25lLGZvcm1hdD1yYXcsaWQ9ZDAnLCAnLWRldmljZScsICd2aXJ0aW8tYmxrLXBjaSxkcml2ZT1kMCddCiAgICBxID0gc3VicHJvY2Vzcy5Qb3BlbihjbWQsIHN0ZG91dD1zdWJwcm9jZXNzLlBJUEUsIHN0ZGVycj1zdWJwcm9jZXNzLlNURE9VVCwgdGV4dD1UcnVlKQogICAgdHJ5OgogICAgICAgIHB0eSA9IE5vbmUKICAgICAgICBmb3IgbGluZSBpbiBxLnN0ZG91dDoKICAgICAgICAgICAgbSA9IHJlLnNlYXJjaChyJ2NoYXIgZGV2aWNlIHJlZGlyZWN0ZWQgdG8gKC9kZXYvXFMrKScsIGxpbmUpCiAgICAgICAgICAgIGlmIG06CiAgICAgICAgICAgICAgICBwdHkgPSBtLmdyb3VwKDEpCiAgICAgICAgICAgICAgICBicmVhawogICAgICAgIGlmIG5vdCBwdHk6CiAgICAgICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoJ1FFTVUgZ2F2ZSBubyBwdHknKQogICAgICAgIHBvcnQgPSByZWFkZXIuUG9ydChwdHkpCiAgICAgICAgcG9ydC5yZWFkX3VudGlsKGIncmVhZHk6IHNoZWxsJywgMTIwKQogICAgICAgIG9zLmNsb3NlKHBvcnQuZmQpCiAgICAgICAgcnVuID0gcmVhZGVyLmZldGNoKHB0eSwgYS53b3JrIC8gJ291dCcsIEZhbHNlKQogICAgICAgIGdvdCA9IChydW4gLyAnc2xvdHMudHh0JykucmVhZF90ZXh0KCkKICAgICAgICBhc3NlcnQgZ290ID09ICdcbicuam9pbihzbG90cyksIGdvdFs6MjAwXQogICAgICAgIGFzc2VydCAocnVuIC8gJ21zZ2J1Zi50eHQnKS5yZWFkX2J5dGVzKCkgPT0gbXNnCiAgICAgICAgYXNzZXJ0IChydW4gLyAnbGF0ZXN0LnR4dCcpLnJlYWRfdGV4dCgpID09IHNsb3RzWy0xXQogICAgICAgIHByaW50KCdQQVNTOiByZWFkZXIgZm91bmQgdXNlcmRhdGEgYnkgR1BUIG5hbWUgaW4gUUVNVSwgY29waWVkIHRoZSBsYXN0IDMyIE1pQiwgYW5kIHRoZSBzZXJpYWwgZmV0Y2ggZGVjb2RlZCA1IHNsb3RzIGFuZCB0aGUgbWVzc2FnZSBidWZmZXInKQogICAgZmluYWxseToKICAgICAgICBxLmtpbGwoKQogICAgICAgIHEud2FpdCgpCgoKaWYgX19uYW1lX18gPT0gJ19fbWFpbl9fJzoKICAgIG1haW4oKQo=
+#!/usr/bin/env python3
+"""Offline check of the log reader path: QEMU virt boots the reader's kernel and initramfs (taken from the built image) with a virtio disk
+whose GPT holds a "userdata" partition; its last 32 MiB carry a synthetic log window in BootLog.c's layout. scripts/read-sheng-log.py then
+fetches the window over the QEMU serial port (a pty standing in for the USB ACM shell) and the decoded slots and message buffer must match.
+This proves partition lookup, the copy, the transfer and the decoder; not USB, UFS or the XNU writer.
+
+usage: check-linux-log-qemu.py --image sheng-linux-log.img --kernel Image --work DIR"""
+import argparse
+import os
+import re
+import struct
+import subprocess
+import sys
+import time
+import uuid
+import zlib
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[3]
+if not (ROOT / 'scripts/read-sheng-log.py').is_file():
+    ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / 'scripts'))
+reader = __import__('read-sheng-log')
+
+SECTOR, BLOCK = 512, 4096
+
+
+def gpt_disk(path, part_sectors):
+    first = 2048
+    total = first + part_sectors + 2048
+    entries = bytearray(128 * 128)
+    name = 'userdata'.encode('utf-16-le')
+    entries[0:128] = (uuid.UUID('ebd0a0a2-b9e5-4433-87c0-68b6b72699c7').bytes_le + uuid.uuid4().bytes_le +
+                      struct.pack('<QQQ', first, first + part_sectors - 1, 0) + name + b'\0' * (72 - len(name)))
+    ecrc = zlib.crc32(entries)
+
+    def header(current, backup, entries_lba):
+        h = bytearray(struct.pack('<8sIIIIQQQQ16sQIII', b'EFI PART', 0x10000, 92, 0, 0, current, backup, 34, total - 34,
+                                  uuid.uuid4().bytes_le, entries_lba, 128, 128, ecrc))
+        struct.pack_into('<I', h, 16, zlib.crc32(h))
+        return bytes(h) + b'\0' * (SECTOR - 92)
+    mbr = bytearray(SECTOR)
+    mbr[446:462] = struct.pack('<BBBBBBBBII', 0, 0, 2, 0, 0xee, 0xff, 0xff, 0xff, 1, min(total - 1, 0xffffffff))
+    mbr[510:512] = b'\x55\xaa'
+    with open(path, 'wb') as f:
+        f.truncate(total * SECTOR)
+        f.write(mbr)
+        f.write(header(1, total - 1, 2))
+        f.write(entries)
+        f.seek((total - 33) * SECTOR)
+        f.write(entries)
+        f.write(header(total - 1, 1, total - 33))
+    return first
+
+
+def window():
+    blob = bytearray(8192 * BLOCK)
+    msg = b''.join(b'kernel line %d\n' % i for i in range(3000))
+    blob[1 * BLOCK:1 * BLOCK + len(msg)] = msg
+    slots = []
+    for n in range(5):
+        text = f'#slot {n} t={2 * n}s tag=qemu-check\n[banner]\nGPUC subs={n}\n'.encode()
+        at = (33 + n * 4) * BLOCK
+        blob[at:at + len(text)] = text
+        slots.append(text.decode())
+    blob[0:120] = reader.HEADER.pack(b'SHLOG001', 1, 120, 0x1234abcd, 0x3d00000, 8192, 1, 32, len(msg), 33, 4, (8192 - 33) // 4, 5,
+                                     10, 5, 0, 0, 0, 2, b'qemu-check'.ljust(32, b'\0'))
+    return bytes(blob), msg, slots
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    for name in ('image', 'kernel', 'work'):
+        ap.add_argument('--' + name, required=True, type=Path)
+    a = ap.parse_args()
+    a.work.mkdir(parents=True, exist_ok=True)
+    img = a.image.read_bytes()
+    kernel_size, _, ramdisk_size = struct.unpack_from('<3I', img, 8)
+    page = struct.unpack_from('<I', img, 36)[0]
+    at = page + (kernel_size + page - 1) // page * page
+    (a.work / 'initrd.gz').write_bytes(img[at:at + ramdisk_size])
+    disk = a.work / 'disk.img'
+    part_sectors = 96 * 1024 * 1024 // SECTOR
+    first = gpt_disk(disk, part_sectors)
+    blob, msg, slots = window()
+    with open(disk, 'r+b') as f:
+        f.seek((first + part_sectors) * SECTOR - len(blob))
+        f.write(blob)
+    cmd = ['qemu-system-aarch64', '-M', 'virt', '-cpu', 'cortex-a76', '-m', '1024', '-nographic', '-monitor', 'none',
+           '-serial', 'pty', '-kernel', str(a.kernel), '-initrd', str(a.work / 'initrd.gz'),
+           '-append', 'rdinit=/init console=ttyAMA0 loglevel=4 logout=/dev/console logshell=/dev/ttyAMA0',
+           '-drive', f'file={disk},if=none,format=raw,id=d0', '-device', 'virtio-blk-pci,drive=d0']
+    q = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+    try:
+        pty = None
+        for line in q.stdout:
+            m = re.search(r'char device redirected to (/dev/\S+)', line)
+            if m:
+                pty = m.group(1)
+                break
+        if not pty:
+            raise SystemExit('QEMU gave no pty')
+        port = reader.Port(pty)
+        port.read_until(b'ready: shell', 120)
+        os.close(port.fd)
+        run = reader.fetch(pty, a.work / 'out', False)
+        got = (run / 'slots.txt').read_text()
+        assert got == '\n'.join(slots), got[:200]
+        assert (run / 'msgbuf.txt').read_bytes() == msg
+        assert (run / 'latest.txt').read_text() == slots[-1]
+        print('PASS: reader found userdata by GPT name in QEMU, copied the last 32 MiB, and the serial fetch decoded 5 slots and the message buffer')
+    finally:
+        q.kill()
+        q.wait()
+
+
+if __name__ == '__main__':
+    main()

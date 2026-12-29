@@ -1,1 +1,105 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJCdWlsZCB0aGUgZmFzdGJvb3QtYm9vdC1vbmx5IHNoZW5nIGxvZyByZWFkZXI6IHRoZSBwcmVidWlsdCBzaGVuZyBrZXJuZWwgKGlhbmNoYi9zbTg1NTAtbWFpbmxpbmUgcmVsZWFzZSBhc3NldCBib290X3NoZW5nX3NpbmdsZWJvb3QuaW1nLAprZXJuZWwgYW5kIGFwcGVuZGVkIERUQiByZXVzZWQgYnl0ZSBmb3IgYnl0ZSwgYXMgbGludXgtcmVmIGRvZXMpIHBsdXMgYW4gaW5pdHJhbWZzIHdpdGggYnVzeWJveCwgdGhlIGluaXQgbmV4dCB0byB0aGlzIGZpbGUsIHJlYm9vdGJsIGFuZApudm1lbS1yZWJvb3QtbW9kZS5rbyBmcm9tIHRoZSBzYW1lIHJlbGVhc2UncyBsaW51eC14aWFvbWktc2hlbmcuZGViLiBOb3RoaW5nIG9uIFVGUyBpcyBtb3VudGVkIG9yIHdyaXR0ZW4uIElucHV0cyBhbmQgb3V0cHV0IHN0YXkgb3V0c2lkZSBHaXQuCgp1c2FnZTogYnVpbGQtbGludXgtbG9nLWJvb3QucHkgLS1ib290IGJvb3Rfc2hlbmdfc2luZ2xlYm9vdC5pbWcgLS1idXN5Ym94IGJ1c3lib3ggLS1yZWJvb3RibCByZWJvb3RibCAtLW1vZHVsZSBudm1lbS1yZWJvb3QtbW9kZS5rbyAtLW91dCBsb2cuaW1nCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFstLW9zLXZlcnNpb24gMHgyMjAwMDFhOF0KCi0tb3MtdmVyc2lvbiBzZXRzIHRoZSBoZWFkZXIncyBvc192ZXJzaW9uIHdvcmQgKHZlcnNpb24gPDwgMTEgfCBwYXRjaCBsZXZlbCkuIFRoZSByZWxlYXNlIGltYWdlIGxlYXZlcyBpdCAwLCBhbmQgYSBib290bG9hZGVyIHdpdGgKYW50aS1yb2xsYmFjayByZWZ1c2VzIHRoYXQgKGl0IHJldHVybnMgdG8gZmFzdGJvb3Qgd2l0aGluIGEgc2Vjb25kKTsgMHgyMjAwMDFhOCAoMTcuMC4wLCBwYXRjaCAyMDI2LTA4KSBpcyB0aGUgdmFsdWUgb2YgdGhlIHYwIGltYWdlCnRoZSAxMiBHaUIgdW5pdCBhY2NlcHRlZCAodGhlIENyb3NzRGFyd2luIHJlY292ZXJ5IHRlbXBsYXRlKS4iIiIKaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBnemlwCmltcG9ydCBoYXNobGliCmltcG9ydCBzdHJ1Y3QKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpIRVJFID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudApDTURMSU5FID0gYidyZGluaXQ9L2luaXQgY29uc29sZT10dHkwIGxvZ2xldmVsPTQgY29uc29sZWJsYW5rPTAnCgoKZGVmIGNwaW8oZW50cmllcyk6CiAgICAiIiJuZXdjIGFyY2hpdmU7IGVudHJpZXMgYXJlIChwYXRoLCBtb2RlLCBkYXRhKSB3aXRoIGRpcmVjdG9yaWVzIGZpcnN0LiIiIgogICAgb3V0ID0gYnl0ZWFycmF5KCkKICAgIGZvciBpbm8sIChuYW1lLCBtb2RlLCBkYXRhKSBpbiBlbnVtZXJhdGUoZW50cmllcyArIFsoJ1RSQUlMRVIhISEnLCAwLCBiJycpXSwgMSk6CiAgICAgICAgcGF0aCA9IG5hbWUuZW5jb2RlKCkgKyBiJ1wwJwogICAgICAgIG91dCArPSBiJzA3MDcwMScgKyBiJycuam9pbihiJyUwOHgnICUgdiBmb3IgdiBpbiAoaW5vLCBtb2RlLCAwLCAwLCAxLCAwLCBsZW4oZGF0YSksIDAsIDAsIDAsIDAsIGxlbihwYXRoKSwgMCkpICsgcGF0aAogICAgICAgIG91dCArPSBiJ1wwJyAqICgtbGVuKG91dCkgJSA0KSArIGRhdGEKICAgICAgICBvdXQgKz0gYidcMCcgKiAoLWxlbihvdXQpICUgNCkKICAgIHJldHVybiBieXRlcyhvdXQpCgoKZGVmIG1haW4oKToKICAgIGFwID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoKQogICAgZm9yIG5hbWUgaW4gKCdib290JywgJ2J1c3lib3gnLCAncmVib290YmwnLCAnb3V0Jyk6CiAgICAgICAgYXAuYWRkX2FyZ3VtZW50KCctLScgKyBuYW1lLCByZXF1aXJlZD1UcnVlLCB0eXBlPVBhdGgpCiAgICBhcC5hZGRfYXJndW1lbnQoJy0tbW9kdWxlJywgYWN0aW9uPSdhcHBlbmQnLCBkZWZhdWx0PVtdLCB0eXBlPVBhdGgpCiAgICBhcC5hZGRfYXJndW1lbnQoJy0tZmlsZScsIGFjdGlvbj0nYXBwZW5kJywgZGVmYXVsdD1bXSwgbWV0YXZhcj0nVEFSR0VUPVNPVVJDRScsCiAgICAgICAgICAgICAgICAgICAgaGVscD0nYWRkIGEgcmVsYXRpdmUgaW5pdHJhbWZzIHBhdGgsIHByZXNlcnZpbmcgdGhlIHNvdXJjZSBleGVjdXRhYmxlIGJpdCcpCiAgICBhcC5hZGRfYXJndW1lbnQoJy0tYXBwZW5kJywgYWN0aW9uPSdhcHBlbmQnLCBkZWZhdWx0PVtdLCBoZWxwPSdhZGRpdGlvbmFsIGtlcm5lbCBjb21tYW5kLWxpbmUgYXJndW1lbnQnKQogICAgYXAuYWRkX2FyZ3VtZW50KCctLW9zLXZlcnNpb24nLCB0eXBlPWxhbWJkYSB2OiBpbnQodiwgMCksIGhlbHA9J2hlYWRlciBvc192ZXJzaW9uIHdvcmQgKGRlZmF1bHQ6IHRoZSByZWxlYXNlIGltYWdlXCdzKScpCiAgICBhcC5hZGRfYXJndW1lbnQoJy0taGVhZGVyLXZlcnNpb24nLCB0eXBlPWludCwgY2hvaWNlcz0oMCwgNCksIGRlZmF1bHQ9NCwgaGVscD0nb3V0cHV0IEFuZHJvaWQgYm9vdCBpbWFnZSBoZWFkZXIgdmVyc2lvbiAoZGVmYXVsdDogNCknKQogICAgYSA9IGFwLnBhcnNlX2FyZ3MoKQogICAgYm9vdCA9IGEuYm9vdC5yZWFkX2J5dGVzKCkKICAgIGlmIGJvb3RbOjhdICE9IGInQU5EUk9JRCEnOgogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoJ25vdCBhbiBBbmRyb2lkIGJvb3QgaW1hZ2UnKQogICAga2VybmVsX3NpemUsIGtlcm5lbF9hZGRyLCByYW1kaXNrX3NpemUsIF8sIHNlY29uZF9zaXplLCBfLCB0YWdzLCBwYWdlLCB2ZXJzaW9uLCBvc192ZXJzaW9uID0gc3RydWN0LnVucGFja19mcm9tKCc8MTBJJywgYm9vdCwgOCkKICAgIGlmIHZlcnNpb24gbm90IGluICgwLCA0KSBvciByYW1kaXNrX3NpemUgb3Igc2Vjb25kX3NpemU6CiAgICAgICAgcmFpc2UgU3lzdGVtRXhpdCgnZXhwZWN0ZWQgYSBoZWFkZXIgdjAgb3IgdjQgcmVsZWFzZSBpbWFnZSB3aXRob3V0IHJhbWRpc2snKQogICAga2VybmVsID0gYm9vdFtwYWdlOnBhZ2UgKyBrZXJuZWxfc2l6ZV0KICAgIGRpcnMgPSBbJ2JpbicsICdkZXYnLCAncHJvYycsICdzeXMnLCAncnVuJywgJ3RtcCcsICdsaWInLCAnbGliL21vZHVsZXMnXQogICAgZW50cmllcyA9IFsoZCwgMG80MDc1NSwgYicnKSBmb3IgZCBpbiBkaXJzXQogICAgZW50cmllcyArPSBbKCdkZXYvY29uc29sZScsIDBvMjA2MDAsIGInJyksICgnaW5pdCcsIDBvMTAwNzU1LCAoSEVSRSAvICdpbml0JykucmVhZF9ieXRlcygpKSwKICAgICAgICAgICAgICAgICgnYmluL2J1c3lib3gnLCAwbzEwMDc1NSwgYS5idXN5Ym94LnJlYWRfYnl0ZXMoKSksICgnYmluL3JlYm9vdGJsJywgMG8xMDA3NTUsIGEucmVib290YmwucmVhZF9ieXRlcygpKV0KICAgIGVudHJpZXMgKz0gWygnbGliL21vZHVsZXMvJyArIG0ubmFtZSwgMG8xMDA2NDQsIG0ucmVhZF9ieXRlcygpKSBmb3IgbSBpbiBhLm1vZHVsZV0KICAgIHByZXNlbnQgPSB7bmFtZSBmb3IgbmFtZSwgXywgXyBpbiBlbnRyaWVzfQogICAgYWRkaXRpb25zID0gW10KICAgIGZvciBzcGVjIGluIGEuZmlsZToKICAgICAgICBuYW1lLCBzZXBhcmF0b3IsIHNvdXJjZSA9IHNwZWMucGFydGl0aW9uKCc9JykKICAgICAgICB0YXJnZXQgPSBQYXRoKG5hbWUpCiAgICAgICAgaWYgbm90IHNlcGFyYXRvciBvciBub3QgbmFtZSBvciB0YXJnZXQuaXNfYWJzb2x1dGUoKSBvciAnLi4nIGluIHRhcmdldC5wYXJ0cyBvciBuYW1lIGluIHByZXNlbnQ6CiAgICAgICAgICAgIGFwLmVycm9yKGYnLS1maWxlIHtzcGVjfTogcmVxdWlyZSBhIG5ldyByZWxhdGl2ZSBUQVJHRVQ9U09VUkNFIHBhdGgnKQogICAgICAgIHBhdGggPSBQYXRoKHNvdXJjZSkKICAgICAgICBpZiBub3QgcGF0aC5pc19maWxlKCk6CiAgICAgICAgICAgIGFwLmVycm9yKGYnLS1maWxlIHtzcGVjfTogc291cmNlIGlzIG5vdCBhIGZpbGUnKQogICAgICAgIGZvciBwYXJlbnQgaW4gcmV2ZXJzZWQodGFyZ2V0LnBhcmVudHMpOgogICAgICAgICAgICBmb2xkZXIgPSBwYXJlbnQuYXNfcG9zaXgoKQogICAgICAgICAgICBpZiBmb2xkZXIgIT0gJy4nIGFuZCBmb2xkZXIgbm90IGluIHByZXNlbnQ6CiAgICAgICAgICAgICAgICBlbnRyaWVzLmFwcGVuZCgoZm9sZGVyLCAwbzQwNzU1LCBiJycpKQogICAgICAgICAgICAgICAgcHJlc2VudC5hZGQoZm9sZGVyKQogICAgICAgIG1vZGUgPSAwbzEwMDc1NSBpZiBwYXRoLnN0YXQoKS5zdF9tb2RlICYgMG8xMTEgZWxzZSAwbzEwMDY0NAogICAgICAgIGFkZGl0aW9ucy5hcHBlbmQoKG5hbWUsIG1vZGUsIHBhdGgucmVhZF9ieXRlcygpKSkKICAgICAgICBwcmVzZW50LmFkZChuYW1lKQogICAgZW50cmllcyArPSBhZGRpdGlvbnMKICAgIHJhbWRpc2sgPSBnemlwLmNvbXByZXNzKGNwaW8oZW50cmllcyksIDksIG10aW1lPTApCiAgICBwYWQgPSBsYW1iZGEgYjogYiArIGInXDAnICogKC1sZW4oYikgJSBwYWdlKQogICAgaWYgYS5vc192ZXJzaW9uIGlzIG5vdCBOb25lOgogICAgICAgIG9zX3ZlcnNpb24gPSBhLm9zX3ZlcnNpb24KICAgIGNtZGxpbmUgPSBiJyAnLmpvaW4oW0NNRExJTkUsICoodmFsdWUuZW5jb2RlKCkgZm9yIHZhbHVlIGluIGEuYXBwZW5kKV0pCiAgICBpZiBsZW4oY21kbGluZSkgPj0gNTEyOgogICAgICAgIGFwLmVycm9yKCdrZXJuZWwgY29tbWFuZCBsaW5lIGV4Y2VlZHMgdGhlIGJvb3QgaGVhZGVyIGZpZWxkJykKICAgIGlmIGEuaGVhZGVyX3ZlcnNpb24gPT0gNDoKICAgICAgICAjIEFuZHJvaWQgYm9vdCBpbWFnZSB2NCAoNDA5Ni1ieXRlIHBhZ2UsIDE1ODQtYnl0ZSBoZWFkZXIpLgogICAgICAgIGhlYWRlciA9IGJ5dGVhcnJheSg0MDk2KQogICAgICAgIHN0cnVjdC5wYWNrX2ludG8oJzw4c0lJSUknLCBoZWFkZXIsIDAsIGInQU5EUk9JRCEnLCBsZW4oa2VybmVsKSwgbGVuKHJhbWRpc2spLCBvc192ZXJzaW9uLCAxNTg0KQogICAgICAgIHN0cnVjdC5wYWNrX2ludG8oJzxJJywgaGVhZGVyLCA0MCwgNCkKICAgICAgICBoZWFkZXJbNDQ6NDQgKyBsZW4oY21kbGluZSldID0gY21kbGluZQogICAgICAgIGltYWdlID0gYnl0ZXMoaGVhZGVyKSArIChrZXJuZWwgKyBiJ1wwJyAqICgtbGVuKGtlcm5lbCkgJSA0MDk2KSkgKyAocmFtZGlzayArIGInXDAnICogKC1sZW4ocmFtZGlzaykgJSA0MDk2KSkKICAgIGVsc2U6CiAgICAgICAgaGVhZGVyID0gYnl0ZWFycmF5KHBhZ2UpCiAgICAgICAgaGVhZGVyWzo4XSA9IGInQU5EUk9JRCEnCiAgICAgICAgc3RydWN0LnBhY2tfaW50bygnPDEwSScsIGhlYWRlciwgOCwgbGVuKGtlcm5lbCksIGtlcm5lbF9hZGRyLCBsZW4ocmFtZGlzayksIDB4MDEwMDAwMDAsIDAsIDB4MDBmMDAwMDAsIHRhZ3MsIHBhZ2UsIDAsIG9zX3ZlcnNpb24pCiAgICAgICAgaGVhZGVyWzY0OjY0ICsgbGVuKGNtZGxpbmUpXSA9IGNtZGxpbmUKICAgICAgICBkaWdlc3QgPSBoYXNobGliLnNoYTEoKQogICAgICAgIGZvciBibG9iIGluIChrZXJuZWwsIHJhbWRpc2ssIGInJyk6CiAgICAgICAgICAgIGRpZ2VzdC51cGRhdGUoYmxvYikKICAgICAgICAgICAgZGlnZXN0LnVwZGF0ZShzdHJ1Y3QucGFjaygnPEknLCBsZW4oYmxvYikpKQogICAgICAgIGhlYWRlcls1NzY6NTk2XSA9IGRpZ2VzdC5kaWdlc3QoKQogICAgICAgIGltYWdlID0gYnl0ZXMoaGVhZGVyKSArIHBhZChrZXJuZWwpICsgcGFkKHJhbWRpc2spCiAgICBhLm91dC53cml0ZV9ieXRlcyhpbWFnZSkKICAgIHByaW50KGYnQlVJTFQge2Eub3V0fSAoe2xlbihpbWFnZSl9IGJ5dGVzKSBzaGEyNTYge2hhc2hsaWIuc2hhMjU2KGltYWdlKS5oZXhkaWdlc3QoKX0gcmFtZGlzayB7bGVuKHJhbWRpc2spfScpCgoKaWYgX19uYW1lX18gPT0gJ19fbWFpbl9fJzoKICAgIG1haW4oKQo=
+#!/usr/bin/env python3
+"""Build the fastboot-boot-only sheng log reader: the prebuilt sheng kernel (ianchb/sm8550-mainline release asset boot_sheng_singleboot.img,
+kernel and appended DTB reused byte for byte, as linux-ref does) plus an initramfs with busybox, the init next to this file, rebootbl and
+nvmem-reboot-mode.ko from the same release's linux-xiaomi-sheng.deb. Nothing on UFS is mounted or written. Inputs and output stay outside Git.
+
+usage: build-linux-log-boot.py --boot boot_sheng_singleboot.img --busybox busybox --rebootbl rebootbl --module nvmem-reboot-mode.ko --out log.img
+                              [--os-version 0x220001a8]
+
+--os-version sets the header's os_version word (version << 11 | patch level). The release image leaves it 0, and a bootloader with
+anti-rollback refuses that (it returns to fastboot within a second); 0x220001a8 (17.0.0, patch 2026-08) is the value of the v0 image
+the 12 GiB unit accepted (the CrossDarwin recovery template)."""
+import argparse
+import gzip
+import hashlib
+import struct
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+CMDLINE = b'rdinit=/init console=tty0 loglevel=4 consoleblank=0'
+
+
+def cpio(entries):
+    """newc archive; entries are (path, mode, data) with directories first."""
+    out = bytearray()
+    for ino, (name, mode, data) in enumerate(entries + [('TRAILER!!!', 0, b'')], 1):
+        path = name.encode() + b'\0'
+        out += b'070701' + b''.join(b'%08x' % v for v in (ino, mode, 0, 0, 1, 0, len(data), 0, 0, 0, 0, len(path), 0)) + path
+        out += b'\0' * (-len(out) % 4) + data
+        out += b'\0' * (-len(out) % 4)
+    return bytes(out)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    for name in ('boot', 'busybox', 'rebootbl', 'out'):
+        ap.add_argument('--' + name, required=True, type=Path)
+    ap.add_argument('--module', action='append', default=[], type=Path)
+    ap.add_argument('--file', action='append', default=[], metavar='TARGET=SOURCE',
+                    help='add a relative initramfs path, preserving the source executable bit')
+    ap.add_argument('--append', action='append', default=[], help='additional kernel command-line argument')
+    ap.add_argument('--os-version', type=lambda v: int(v, 0), help='header os_version word (default: the release image\'s)')
+    ap.add_argument('--header-version', type=int, choices=(0, 4), default=4, help='output Android boot image header version (default: 4)')
+    a = ap.parse_args()
+    boot = a.boot.read_bytes()
+    if boot[:8] != b'ANDROID!':
+        raise SystemExit('not an Android boot image')
+    kernel_size, kernel_addr, ramdisk_size, _, second_size, _, tags, page, version, os_version = struct.unpack_from('<10I', boot, 8)
+    if version not in (0, 4) or ramdisk_size or second_size:
+        raise SystemExit('expected a header v0 or v4 release image without ramdisk')
+    kernel = boot[page:page + kernel_size]
+    dirs = ['bin', 'dev', 'proc', 'sys', 'run', 'tmp', 'lib', 'lib/modules']
+    entries = [(d, 0o40755, b'') for d in dirs]
+    entries += [('dev/console', 0o20600, b''), ('init', 0o100755, (HERE / 'init').read_bytes()),
+                ('bin/busybox', 0o100755, a.busybox.read_bytes()), ('bin/rebootbl', 0o100755, a.rebootbl.read_bytes())]
+    entries += [('lib/modules/' + m.name, 0o100644, m.read_bytes()) for m in a.module]
+    present = {name for name, _, _ in entries}
+    additions = []
+    for spec in a.file:
+        name, separator, source = spec.partition('=')
+        target = Path(name)
+        if not separator or not name or target.is_absolute() or '..' in target.parts or name in present:
+            ap.error(f'--file {spec}: require a new relative TARGET=SOURCE path')
+        path = Path(source)
+        if not path.is_file():
+            ap.error(f'--file {spec}: source is not a file')
+        for parent in reversed(target.parents):
+            folder = parent.as_posix()
+            if folder != '.' and folder not in present:
+                entries.append((folder, 0o40755, b''))
+                present.add(folder)
+        mode = 0o100755 if path.stat().st_mode & 0o111 else 0o100644
+        additions.append((name, mode, path.read_bytes()))
+        present.add(name)
+    entries += additions
+    ramdisk = gzip.compress(cpio(entries), 9, mtime=0)
+    pad = lambda b: b + b'\0' * (-len(b) % page)
+    if a.os_version is not None:
+        os_version = a.os_version
+    cmdline = b' '.join([CMDLINE, *(value.encode() for value in a.append)])
+    if len(cmdline) >= 512:
+        ap.error('kernel command line exceeds the boot header field')
+    if a.header_version == 4:
+        # Android boot image v4 (4096-byte page, 1584-byte header).
+        header = bytearray(4096)
+        struct.pack_into('<8sIIII', header, 0, b'ANDROID!', len(kernel), len(ramdisk), os_version, 1584)
+        struct.pack_into('<I', header, 40, 4)
+        header[44:44 + len(cmdline)] = cmdline
+        image = bytes(header) + (kernel + b'\0' * (-len(kernel) % 4096)) + (ramdisk + b'\0' * (-len(ramdisk) % 4096))
+    else:
+        header = bytearray(page)
+        header[:8] = b'ANDROID!'
+        struct.pack_into('<10I', header, 8, len(kernel), kernel_addr, len(ramdisk), 0x01000000, 0, 0x00f00000, tags, page, 0, os_version)
+        header[64:64 + len(cmdline)] = cmdline
+        digest = hashlib.sha1()
+        for blob in (kernel, ramdisk, b''):
+            digest.update(blob)
+            digest.update(struct.pack('<I', len(blob)))
+        header[576:596] = digest.digest()
+        image = bytes(header) + pad(kernel) + pad(ramdisk)
+    a.out.write_bytes(image)
+    print(f'BUILT {a.out} ({len(image)} bytes) sha256 {hashlib.sha256(image).hexdigest()} ramdisk {len(ramdisk)}')
+
+
+if __name__ == '__main__':
+    main()

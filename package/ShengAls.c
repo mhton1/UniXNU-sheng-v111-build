@@ -1,1 +1,342 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KLyogT3B0LWluIFNNODU1MCBBRFNQIFFTSCBBbWJpZW50IExpZ2h0IFNlbnNvciAoQUxTKSBhdXRvLWJyaWdodG5lc3MgY2xpZW50IG92ZXIgUVJUUi4KICogQ29udHJvbGxlZCBieSBib290LWFyZyBhbHM9MHwxfDIgKGRlZmF1bHQgMCwgY29tcGxldGVseSBkaXNhYmxlZCk6CiAqICAgYWxzPTAgIGRpc2FibGVkICh6ZXJvIFFSVFIgcG9ydCByZWdpc3RyYXRpb24sIHplcm8gQURTUCB0cmFmZmljLCBzZXJ2bG9jIHVuY2hhbmdlZCkKICogICBhbHM9MSAgb2JzZXJ2ZS1vbmx5IChzdWJzY3JpYmVzIHRvIGFtYmllbnRfbGlnaHQsIGxvZ3MgbHV4ICYgdGFyZ2V0IG5pdHMsIG5ldmVyIHdyaXRlcyBiYWNrbGlnaHQpCiAqICAgYWxzPTIgIGNsb3NlZC1sb29wIChkcml2ZXMgQXBwbGVBUk1CYWNrbGlnaHQgdmlhIHNoZW5nX2JhY2tsaWdodF9zZXRfYWxzIHdpdGggRU1BL2h5c3RlcmVzaXMvb3ZlcnJpZGUpCiAqCiAqIE5PVEU6IE9uIHNoZW5nLCBBRFNQIFNOU19DTElFTlRfU1ZDICg0MDApIG1heSBhbHNvIHJlcXVpcmUgVEZUUC1vdmVyLVFSVFIgKHN2YyA0MDk2KSBvcgogKiBGYXN0UlBDIHNlbnNvcnNwZCByZWdpc3RyeSBhY2Nlc3MgKFBoYXNlIDIpIGlmIEFEU1AgZG9lcyBub3QgYWR2ZXJ0aXNlIHN2YyA0MDAgYWZ0ZXIgc2VydmxvYy4gKi8KI2luY2x1ZGUgPHN0ZGRlZi5oPgojaW5jbHVkZSA8c3RkaW50Lmg+CiNpbmNsdWRlICJRY29tUXJ0ci5oIgojaW5jbHVkZSAiUWNvbVFzaEFscy5oIgoKLyogWzBdIG1vZGUgKDAgb2ZmLCAxIG9ic2VydmUsIDIgYWN0aXZlKSwgWzFdIHN0YWdlICgwIGlkbGUsIDEgaG9va2VkLCAyIHN2YzQwMCBzZWVuLCAzIHN1aWQgcmVxIHNlbnQsCiAqICAgICA0IHN1aWQgZm91bmQsIDUgZW5hYmxlZCwgNiBzdHJlYW1pbmcsIDwwIGVycm9yKSwgWzJdIHJlbW90ZSBub2RlLCBbM10gcmVtb3RlIHBvcnQsCiAqIFs0XSByeCBpbmRpY2F0aW9ucywgWzVdIHBhcnNlIGVycm9ycywgWzZdIHNhbXBsZXMgYWNjZXB0ZWQsIFs3XSB0eCByZXF1ZXN0cywKICogWzhdIGxhc3QgbWlsbGlsdXgsIFs5XSBzbW9vdGhlZCBtaWxsaW5pdHMsIFsxMF0gbGFzdCB0YXJnZXQgbml0cywgWzExXSBiYWNrbGlnaHQgdXBkYXRlcyBhcHBsaWVkLAogKiBbMTJdIHN1cHByZXNzZWQgc2FtcGxlcyAoZGlzcGxheSBvZmYpLCBbMTNdIG1hbnVhbCBvdmVycmlkZXMsIFsxNF0gZGlzcGxheSBhY3RpdmUsIFsxNV0gdHggZXJyb3JzLiAqLwp2b2xhdGlsZSBpbnQzMl90IG5hdGl2ZV9hbHNfc3RhdHNbMTZdOwovKiBbMF0gcW1pIHJlc3AgY291bnQsIFsxXSBsYXN0IHFtaSByZXNwIChyZXN1bHQ8PDE2fGVycm9yKSwgWzJdIGFsc19zdWlkLmxvdyBsbzMyLAogKiBbM10gYWxzX3N1aWQuaGlnaCBsbzMyLCBbNF0gbGFzdCBpbmQgc3JjX3N1aWQubG93IGxvMzIsIFs1XSBzdWlkIG1pc21hdGNoIGNvdW50LAogKiBbNl0gdG90YWwgc3ViLWV2ZW50cyBzZWVuLCBbN10gbGFzdCBlcnJvciBldmVudCBjb2RlLCBbOC4uMTVdIHJpbmcgb2YgbGFzdCA4IG1zZ19pZHMuICovCnZvbGF0aWxlIHVpbnQzMl90IG5hdGl2ZV9hbHNfZXZfc3RhdHNbMTZdOwpjaGFyIG5hdGl2ZV9hbHNfcGt0X2xvZ1s2NDBdOwpzdGF0aWMgdWludDMyX3QgZ0Fsc1BrdFBvczsKc3RhdGljIHVpbnQzMl90IGdBbHNQa3RDb3VudDsKCmV4dGVybiBpbnQgUEVfcGFyc2VfYm9vdF9hcmduKGNvbnN0IGNoYXIgKmFyZ19zdHJpbmcsIHZvaWQgKmFyZ19wdHIsIGludCBtYXhfYXJnKSBfX2F0dHJpYnV0ZV9fKCh3ZWFrX2ltcG9ydCkpOwpleHRlcm4gaW50IHNoZW5nX3FydHJfcmVnaXN0ZXJfcG9ydCh1aW50MzJfdCBzZXJ2aWNlLCB1aW50MzJfdCBpbnN0YW5jZSwgdWludDMyX3QgcG9ydCwgUWNvbVFydHJSZWNlaXZlIHJlY2VpdmUsIHZvaWQgKmNvbnRleHQpOwpleHRlcm4gaW50IHNoZW5nX3FydHJfc2VuZF9kYXRhKHVpbnQzMl90IGZyb21fcG9ydCwgdWludDMyX3Qgbm9kZSwgdWludDMyX3QgcG9ydCwgY29uc3QgdWludDhfdCAqZGF0YSwgdWludDMyX3QgbGVuZ3RoKTsKZXh0ZXJuIHZvaWQgc2hlbmdfcXJ0cl9zZXRfc2VydmljZV9ob29rKFFjb21RcnRyU2VydmljZUV2ZW50IGhvb2ssIHZvaWQgKmNvbnRleHQpOwpleHRlcm4gdm9pZCBzaGVuZ19iYWNrbGlnaHRfc2V0X2FscyhpbnQzMl90IG5pdHNfMTZfMTYpIF9fYXR0cmlidXRlX18oKHdlYWtfaW1wb3J0KSk7CmV4dGVybiB1aW50NjRfdCBzaGVuZ19hbHNfbm93X21zKHZvaWQpIF9fYXR0cmlidXRlX18oKHdlYWtfaW1wb3J0KSk7CmV4dGVybiBpbnQgc2hlbmdfYWxzX2hpZF9hY3RpdmUodm9pZCkgX19hdHRyaWJ1dGVfXygod2Vha19pbXBvcnQpKTsKZXh0ZXJuIHZvaWQgc2hlbmdfYWxzX2hpZF9yZXBvcnRfbHV4KHVpbnQzMl90IG1sdXgpIF9fYXR0cmlidXRlX18oKHdlYWtfaW1wb3J0KSk7CgojZGVmaW5lIFNIRU5HX0FMU19DTElFTlRfUE9SVCAweDQwMDF1CiNkZWZpbmUgU0hFTkdfQUxTX0RBVEFfVFlQRSAgICJhbWJpZW50X2xpZ2h0IgoKdHlwZWRlZiBzdHJ1Y3QgewogICAgdWludDMyX3QgbW9kZTsKICAgIHVpbnQzMl90IHJlbW90ZV9ub2RlOwogICAgdWludDMyX3QgcmVtb3RlX3BvcnQ7CiAgICB1aW50MTZfdCB0eG47CiAgICB1aW50OF90IHN2Y191cDsKICAgIHVpbnQ4X3Qgc3VpZF9yZXFfc2VudDsKICAgIHVpbnQ4X3QgaGFzX3N1aWQ7CiAgICB1aW50OF90IHNlbnNvcl9lbmFibGVkOwogICAgUXNoU3VpZCBhbHNfc3VpZDsKICAgIFNoZW5nQWxzQ29udHJvbGxlciBjdHJsOwogICAgdm9sYXRpbGUgdWludDMyX3QgZGlzcGxheV9hY3RpdmU7CiAgICB2b2xhdGlsZSB1aW50MzJfdCBtYW51YWxfc2VxOwogICAgdm9sYXRpbGUgaW50MzJfdCBtYW51YWxfbml0czsKICAgIHVpbnQzMl90IHNlZW5fbWFudWFsX3NlcTsKfSBTaGVuZ0Fsc1N0YXRlOwoKc3RhdGljIFNoZW5nQWxzU3RhdGUgZ0FsczsKCnN0YXRpYyB2b2lkIHBrdF9wdXRfY2goY2hhciBjKQp7CiAgICBpZiAoZ0Fsc1BrdFBvcyArIDF1IDwgc2l6ZW9mKG5hdGl2ZV9hbHNfcGt0X2xvZykpIHsKICAgICAgICBuYXRpdmVfYWxzX3BrdF9sb2dbZ0Fsc1BrdFBvcysrXSA9IGM7CiAgICAgICAgbmF0aXZlX2Fsc19wa3RfbG9nW2dBbHNQa3RQb3NdID0gJ1wwJzsKICAgIH0KfQoKc3RhdGljIHZvaWQgcGt0X3B1dF9kZWModWludDMyX3QgdikKewogICAgY2hhciB0bXBbMTJdOwogICAgdW5zaWduZWQgbiA9IDA7CiAgICBpZiAodiA9PSAwdSkgeyBwa3RfcHV0X2NoKCcwJyk7IHJldHVybjsgfQogICAgd2hpbGUgKHYgPiAwdSAmJiBuIDwgc2l6ZW9mIHRtcCkgeyB0bXBbbisrXSA9IChjaGFyKSgnMCcgKyAodiAlIDEwdSkpOyB2IC89IDEwdTsgfQogICAgd2hpbGUgKG4gPiAwdSkgcGt0X3B1dF9jaCh0bXBbLS1uXSk7Cn0KCnN0YXRpYyB2b2lkIHBrdF9wdXRfaGV4MzIodWludDMyX3QgdikKewogICAgc3RhdGljIGNvbnN0IGNoYXIgaGV4W10gPSAiMDEyMzQ1Njc4OWFiY2RlZiI7CiAgICBmb3IgKGludCBpID0gMjg7IGkgPj0gMDsgaSAtPSA0KSBwa3RfcHV0X2NoKGhleFsodiA+PiBpKSAmIDB4ZnVdKTsKfQoKc3RhdGljIHZvaWQgcGt0X3B1dF9oZXhfYnl0ZXMoY29uc3QgdWludDhfdCAqcCwgdWludDMyX3QgbikKewogICAgc3RhdGljIGNvbnN0IGNoYXIgaGV4W10gPSAiMDEyMzQ1Njc4OWFiY2RlZiI7CiAgICBmb3IgKHVpbnQzMl90IGkgPSAwOyBpIDwgbjsgaSsrKSB7CiAgICAgICAgcGt0X3B1dF9jaChoZXhbcFtpXSA+PiA0XSk7CiAgICAgICAgcGt0X3B1dF9jaChoZXhbcFtpXSAmIDB4ZnVdKTsKICAgIH0KfQoKc3RhdGljIHZvaWQgcGt0X2xvZ19ldmVudCh1aW50MzJfdCBtc2dfaWQsIHVpbnQzMl90IHNyY19sbywgdWludDMyX3QgcGxlbiwgY29uc3QgdWludDhfdCAqcGF5KQp7CiAgICBpZiAoZ0Fsc1BrdENvdW50ID49IDE2dSB8fCBnQWxzUGt0UG9zICsgNDh1ID49IHNpemVvZihuYXRpdmVfYWxzX3BrdF9sb2cpKSByZXR1cm47CiAgICBpZiAoZ0Fsc1BrdENvdW50ID4gMHUpIHBrdF9wdXRfY2goJyAnKTsKICAgIHBrdF9wdXRfZGVjKG1zZ19pZCk7CiAgICBwa3RfcHV0X2NoKCc6Jyk7CiAgICBwa3RfcHV0X2hleDMyKHNyY19sbyk7CiAgICBwa3RfcHV0X2NoKCc6Jyk7CiAgICBwa3RfcHV0X2RlYyhwbGVuKTsKICAgIHBrdF9wdXRfY2goJzonKTsKICAgIGNvbnN0IHVpbnQzMl90IGNweSA9IHBsZW4gPCAxMnUgPyBwbGVuIDogMTJ1OwogICAgcGt0X3B1dF9oZXhfYnl0ZXMocGF5LCBjcHkpOwogICAgZ0Fsc1BrdENvdW50Kys7Cn0KCnN0YXRpYyBpbnQgc3RyX2VxKGNvbnN0IGNoYXIgKmEsIGNvbnN0IGNoYXIgKmIpCnsKICAgIHdoaWxlICgqYSAmJiAqYikgewogICAgICAgIGlmICgqYSAhPSAqYikgcmV0dXJuIDA7CiAgICAgICAgKythOwogICAgICAgICsrYjsKICAgIH0KICAgIHJldHVybiAqYSA9PSAqYjsKfQoKc3RhdGljIHVpbnQ2NF90IG5vd19tcyh2b2lkKQp7CiAgICByZXR1cm4gJnNoZW5nX2Fsc19ub3dfbXMgPyBzaGVuZ19hbHNfbm93X21zKCkgOiAwdTsKfQoKc3RhdGljIGludCBzZW5kX3BiKGNvbnN0IHVpbnQ4X3QgKnBiLCBzaXplX3QgcGJfbGVuKQp7CiAgICB1aW50OF90IHFtaVszODRdOwogICAgaWYgKCFnQWxzLnN2Y191cCB8fCAhcGIgfHwgIXBiX2xlbiB8fCBwYl9sZW4gPiAzNjB1KSByZXR1cm4gLTE7CiAgICBjb25zdCBzaXplX3QgcWxlbiA9IHFzaF9xbWlfZW5jb2RlX3Nuc19yZXEocW1pLCBzaXplb2YgcW1pLCArK2dBbHMudHhuLCBwYiwgKHVpbnQxNl90KXBiX2xlbik7CiAgICBpZiAoIXFsZW4pIHsKICAgICAgICBuYXRpdmVfYWxzX3N0YXRzWzE1XSsrOwogICAgICAgIHJldHVybiAtMTsKICAgIH0KICAgIGlmIChzaGVuZ19xcnRyX3NlbmRfZGF0YShTSEVOR19BTFNfQ0xJRU5UX1BPUlQsIGdBbHMucmVtb3RlX25vZGUsIGdBbHMucmVtb3RlX3BvcnQsIHFtaSwgKHVpbnQzMl90KXFsZW4pICE9IDApIHsKICAgICAgICBuYXRpdmVfYWxzX3N0YXRzWzE1XSsrOwogICAgICAgIHJldHVybiAtMTsKICAgIH0KICAgIG5hdGl2ZV9hbHNfc3RhdHNbN10rKzsKICAgIHJldHVybiAwOwp9CgpzdGF0aWMgdm9pZCBzZW5kX3N1aWRfbG9va3VwKHZvaWQpCnsKICAgIHVpbnQ4X3QgcGJbMTYwXTsKICAgIGNvbnN0IHNpemVfdCBuID0gcXNoX3BiX2VuY29kZV9zdWlkX2xvb2t1cChwYiwgc2l6ZW9mIHBiLCBTSEVOR19BTFNfREFUQV9UWVBFKTsKICAgIGlmICghbiB8fCBzZW5kX3BiKHBiLCBuKSAhPSAwKSB7CiAgICAgICAgbmF0aXZlX2Fsc19zdGF0c1sxXSA9IC0zOwogICAgICAgIHJldHVybjsKICAgIH0KICAgIGdBbHMuc3VpZF9yZXFfc2VudCA9IDE7CiAgICBuYXRpdmVfYWxzX3N0YXRzWzFdID0gMzsKfQoKc3RhdGljIHZvaWQgc2VuZF9lbmFibGUodm9pZCkKewogICAgdWludDhfdCBwYlsxMjhdOwogICAgaWYgKCFnQWxzLnN2Y191cCB8fCAhZ0Fscy5oYXNfc3VpZCB8fCBnQWxzLnNlbnNvcl9lbmFibGVkKSByZXR1cm47CiAgICBjb25zdCBzaXplX3QgbiA9IHFzaF9wYl9lbmNvZGVfb25fY2hhbmdlX2VuYWJsZShwYiwgc2l6ZW9mIHBiLCBnQWxzLmFsc19zdWlkKTsKICAgIGlmICghbiB8fCBzZW5kX3BiKHBiLCBuKSAhPSAwKSB7CiAgICAgICAgbmF0aXZlX2Fsc19zdGF0c1sxXSA9IC01OwogICAgICAgIHJldHVybjsKICAgIH0KICAgIGdBbHMuc2Vuc29yX2VuYWJsZWQgPSAxOwogICAgbmF0aXZlX2Fsc19zdGF0c1sxXSA9IDU7Cn0KCi8qIEtlZXAgdGhlIHNlbnNvciBzdHJlYW0gYWxpdmUgdW5kZXIgQVBTUyBOT19XQUtFVVAgZGVsaXZlcnkgd2hlbiB0aGUgcGFuZWwgdHVybnMgb2ZmIHNvCiAqIEFMUyByZXN1bWVzIGltbWVkaWF0ZWx5IG9uIHdha2Ugd2l0aG91dCBhIHNlcGFyYXRlIEFEU1AtdGhyZWFkIHRpbWVyIG9yIHBvbGxpbmcgbG9vcC4gKi8KCnN0YXRpYyB2b2lkIGFsc19yZWNlaXZlKHZvaWQgKmN0eCwgUWNvbVFydHIgKnEsIHVpbnQzMl90IHBvcnQsIHVpbnQzMl90IG5vZGUsIHVpbnQzMl90IGZyb21fcG9ydCwKICAgICAgICAgICAgICAgICAgICAgICAgY29uc3QgdWludDhfdCAqZGF0YSwgdWludDMyX3QgbGVuZ3RoKQp7CiAgICAodm9pZCljdHg7CiAgICAodm9pZClxOwogICAgKHZvaWQpcG9ydDsKICAgICh2b2lkKW5vZGU7CiAgICAodm9pZClmcm9tX3BvcnQ7CiAgICBpZiAoIWdBbHMubW9kZSB8fCAhZGF0YSB8fCAhbGVuZ3RoKSByZXR1cm47CiAgICBpZiAoZGF0YVswXSA9PSBRU0hfUU1JX1RZUEVfUkVTUCkgewogICAgICAgIHVpbnQzMl90IHJlc19lcnIgPSAwOwogICAgICAgIG5hdGl2ZV9hbHNfZXZfc3RhdHNbMF0gPSBuYXRpdmVfYWxzX2V2X3N0YXRzWzBdICsgMXU7CiAgICAgICAgaWYgKHFzaF9xbWlfZXh0cmFjdF9yZXNwX2VycihkYXRhLCBsZW5ndGgsICZyZXNfZXJyKSA9PSAwKSB7CiAgICAgICAgICAgIG5hdGl2ZV9hbHNfZXZfc3RhdHNbMV0gPSByZXNfZXJyOwogICAgICAgIH0KICAgICAgICByZXR1cm47CiAgICB9CiAgICBpZiAoZGF0YVswXSAhPSBRU0hfUU1JX1RZUEVfSU5EKSByZXR1cm47CgogICAgY29uc3QgdWludDhfdCAqcGIgPSBOVUxMOwogICAgc2l6ZV90IHBiX2xlbiA9IDA7CiAgICB1aW50NjRfdCBjbGllbnRfaWQgPSAwOwogICAgaWYgKHFzaF9xbWlfZXh0cmFjdF9pbmRfcGIoZGF0YSwgbGVuZ3RoLCAmY2xpZW50X2lkLCAmcGIsICZwYl9sZW4pICE9IDApIHsKICAgICAgICBuYXRpdmVfYWxzX3N0YXRzWzVdKys7CiAgICAgICAgcmV0dXJuOwogICAgfQogICAgbmF0aXZlX2Fsc19zdGF0c1s0XSsrOwoKICAgIFFzaEV2ZW50UGFyc2VkIGV2OwogICAgaWYgKHFzaF9wYl9wYXJzZV9jbGllbnRfZXZlbnQocGIsIHBiX2xlbiwgJmV2KSAhPSAwKSB7CiAgICAgICAgbmF0aXZlX2Fsc19zdGF0c1s1XSsrOwogICAgICAgIHJldHVybjsKICAgIH0KICAgIG5hdGl2ZV9hbHNfZXZfc3RhdHNbNF0gPSAodWludDMyX3QpZXYuc3JjX3N1aWQubG93OwogICAgaWYgKGV2LmVycm9yX2NvZGUpIG5hdGl2ZV9hbHNfZXZfc3RhdHNbN10gPSBldi5lcnJvcl9jb2RlOwogICAgY29uc3QgdWludDMyX3QgcmVjID0gZXYuZXZfY291bnQgPCA4dSA/IGV2LmV2X2NvdW50IDogOHU7CiAgICBmb3IgKHVpbnQzMl90IGkgPSAwOyBpIDwgcmVjOyBpKyspIHsKICAgICAgICBjb25zdCB1aW50MzJfdCBzZXEgPSBuYXRpdmVfYWxzX2V2X3N0YXRzWzZdOwogICAgICAgIG5hdGl2ZV9hbHNfZXZfc3RhdHNbOHUgKyAoc2VxICYgN3UpXSA9IGV2LmV2X21zZ19pZHNbaV07CiAgICAgICAgbmF0aXZlX2Fsc19ldl9zdGF0c1s2XSA9IHNlcSArIDF1OwogICAgICAgIHBrdF9sb2dfZXZlbnQoZXYuZXZfbXNnX2lkc1tpXSwgKHVpbnQzMl90KWV2LnNyY19zdWlkLmxvdywgZXYuZXZfcGxlbnNbaV0sIGV2LmV2X3BheVtpXSk7CiAgICB9CgogICAgY29uc3QgdWludDMyX3QgbXNlcSA9IF9fYXRvbWljX2xvYWRfbigmZ0Fscy5tYW51YWxfc2VxLCBfX0FUT01JQ19BQ1FVSVJFKTsKICAgIGlmIChtc2VxICE9IGdBbHMuc2Vlbl9tYW51YWxfc2VxKSB7CiAgICAgICAgZ0Fscy5zZWVuX21hbnVhbF9zZXEgPSBtc2VxOwogICAgICAgIGNvbnN0IGludDMyX3QgbW4gPSBfX2F0b21pY19sb2FkX24oJmdBbHMubWFudWFsX25pdHMsIF9fQVRPTUlDX1JFTEFYRUQpOwogICAgICAgIHNoZW5nX2Fsc19jdHJsX21hbnVhbCgmZ0Fscy5jdHJsLCBtbiwgbm93X21zKCkpOwogICAgfQoKICAgIGNvbnN0IGludCBhY3RpdmUgPSBfX2F0b21pY19sb2FkX24oJmdBbHMuZGlzcGxheV9hY3RpdmUsIF9fQVRPTUlDX0FDUVVJUkUpICE9IDB1OwogICAgZ0Fscy5jdHJsLmRpc3BsYXlfYWN0aXZlID0gKHVpbnQ4X3QpYWN0aXZlOwoKICAgIGlmIChldi5oYXNfc3VpZF9yZXNwICYmIHN0cl9lcShldi5zdWlkX2RhdGFfdHlwZSwgU0hFTkdfQUxTX0RBVEFfVFlQRSkpIHsKICAgICAgICBuYXRpdmVfYWxzX2V2X3N0YXRzWzJdID0gKHVpbnQzMl90KWV2LmZvdW5kX3N1aWQubG93OwogICAgICAgIG5hdGl2ZV9hbHNfZXZfc3RhdHNbM10gPSAodWludDMyX3QpZXYuZm91bmRfc3VpZC5oaWdoOwogICAgICAgIGlmIChldi5mb3VuZF9zdWlkLmxvdyA9PSAwdSAmJiBldi5mb3VuZF9zdWlkLmhpZ2ggPT0gMHUpIHJldHVybjsKICAgICAgICBnQWxzLmFsc19zdWlkID0gZXYuZm91bmRfc3VpZDsKICAgICAgICBnQWxzLmhhc19zdWlkID0gMTsKICAgICAgICBuYXRpdmVfYWxzX3N0YXRzWzFdID0gNDsKICAgICAgICBzZW5kX2VuYWJsZSgpOwogICAgICAgIHJldHVybjsKICAgIH0KCiAgICBpZiAoZXYuaGFzX3NlbnNvcl9kYXRhICYmIGV2LmRhdGFfY291bnQgPj0gMXUgJiYgZ0Fscy5oYXNfc3VpZCAmJiAhcXNoX3N1aWRfZXEoZXYuc3JjX3N1aWQsIGdBbHMuYWxzX3N1aWQpKSB7CiAgICAgICAgbmF0aXZlX2Fsc19ldl9zdGF0c1s1XSA9IG5hdGl2ZV9hbHNfZXZfc3RhdHNbNV0gKyAxdTsKICAgICAgICByZXR1cm47CiAgICB9CiAgICBpZiAoZXYuaGFzX3NlbnNvcl9kYXRhICYmIGV2LmRhdGFfY291bnQgPj0gMXUgJiYgZ0Fscy5oYXNfc3VpZCAmJiBxc2hfc3VpZF9lcShldi5zcmNfc3VpZCwgZ0Fscy5hbHNfc3VpZCkpIHsKICAgICAgICBpZiAoIWFjdGl2ZSkgewogICAgICAgICAgICBuYXRpdmVfYWxzX3N0YXRzWzEyXSsrOwogICAgICAgICAgICByZXR1cm47CiAgICAgICAgfQogICAgICAgIHVpbnQzMl90IG1sdXggPSAwOwogICAgICAgIGlmICghcXNoX2YzMl9iaXRzX3RvX21pbGxpbHV4KGV2LmRhdGFfYml0c1swXSwgJm1sdXgpKSB7CiAgICAgICAgICAgIG5hdGl2ZV9hbHNfc3RhdHNbNV0rKzsKICAgICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KICAgICAgICBuYXRpdmVfYWxzX3N0YXRzWzFdID0gNjsKICAgICAgICBuYXRpdmVfYWxzX3N0YXRzWzZdKys7CiAgICAgICAgbmF0aXZlX2Fsc19zdGF0c1s4XSA9IChpbnQzMl90KW1sdXg7CgogICAgICAgIGlmICgmc2hlbmdfYWxzX2hpZF9yZXBvcnRfbHV4KSBzaGVuZ19hbHNfaGlkX3JlcG9ydF9sdXgobWx1eCk7CgogICAgICAgIGludDMyX3QgdGFyZ2V0XzE2XzE2ID0gMDsKICAgICAgICBjb25zdCBpbnQgdXBkYXRlID0gc2hlbmdfYWxzX2N0cmxfc2FtcGxlKCZnQWxzLmN0cmwsIG1sdXgsIG5vd19tcygpLCAmdGFyZ2V0XzE2XzE2KTsKICAgICAgICBuYXRpdmVfYWxzX3N0YXRzWzldID0gKGludDMyX3QpZ0Fscy5jdHJsLnNtb290aGVkX21uaXRzOwogICAgICAgIGNvbnN0IGludCBoaWRfb3duZWQgPSAoJnNoZW5nX2Fsc19oaWRfYWN0aXZlICYmIHNoZW5nX2Fsc19oaWRfYWN0aXZlKCkpOwogICAgICAgIGlmICh1cGRhdGUpIHsKICAgICAgICAgICAgbmF0aXZlX2Fsc19zdGF0c1sxMF0gPSAoaW50MzJfdCkoKHVpbnQzMl90KXRhcmdldF8xNl8xNiA+PiAxNik7CiAgICAgICAgICAgIGlmIChnQWxzLm1vZGUgPT0gMnUgJiYgIWhpZF9vd25lZCAmJiAmc2hlbmdfYmFja2xpZ2h0X3NldF9hbHMgJiYgZ0Fscy5jdHJsLmRpc3BsYXlfYWN0aXZlKSB7CiAgICAgICAgICAgICAgICBzaGVuZ19iYWNrbGlnaHRfc2V0X2Fscyh0YXJnZXRfMTZfMTYpOwogICAgICAgICAgICAgICAgbmF0aXZlX2Fsc19zdGF0c1sxMV0rKzsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQoKc3RhdGljIHZvaWQgYWxzX3NlcnZpY2VfZXZlbnQodm9pZCAqY3R4LCBRY29tUXJ0ciAqcSwgdWludDMyX3Qgc2VydmljZSwgdWludDMyX3QgaW5zdGFuY2UsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHVpbnQzMl90IG5vZGUsIHVpbnQzMl90IHBvcnQsIGludCBhZGRlZCkKewogICAgKHZvaWQpY3R4OwogICAgKHZvaWQpcTsKICAgICh2b2lkKWluc3RhbmNlOwogICAgaWYgKCFnQWxzLm1vZGUgfHwgc2VydmljZSAhPSBRU0hfU05TX0NMSUVOVF9TVkNfSUQpIHJldHVybjsKICAgIGlmICghYWRkZWQpIHsKICAgICAgICBnQWxzLnN2Y191cCA9IDA7CiAgICAgICAgZ0Fscy5zdWlkX3JlcV9zZW50ID0gMDsKICAgICAgICBnQWxzLmhhc19zdWlkID0gMDsKICAgICAgICBnQWxzLnNlbnNvcl9lbmFibGVkID0gMDsKICAgICAgICBuYXRpdmVfYWxzX3N0YXRzWzFdID0gMTsKICAgICAgICBuYXRpdmVfYWxzX3N0YXRzWzJdID0gLTE7CiAgICAgICAgbmF0aXZlX2Fsc19zdGF0c1szXSA9IC0xOwogICAgICAgIHJldHVybjsKICAgIH0KICAgIGlmIChnQWxzLnN2Y191cCAmJiBnQWxzLnJlbW90ZV9ub2RlID09IG5vZGUgJiYgZ0Fscy5yZW1vdGVfcG9ydCA9PSBwb3J0KSByZXR1cm47CiAgICBnQWxzLnJlbW90ZV9ub2RlID0gbm9kZTsKICAgIGdBbHMucmVtb3RlX3BvcnQgPSBwb3J0OwogICAgZ0Fscy5zdmNfdXAgPSAxOwogICAgZ0Fscy5zdWlkX3JlcV9zZW50ID0gMDsKICAgIGdBbHMuaGFzX3N1aWQgPSAwOwogICAgZ0Fscy5zZW5zb3JfZW5hYmxlZCA9IDA7CiAgICBuYXRpdmVfYWxzX3N0YXRzWzFdID0gMjsKICAgIG5hdGl2ZV9hbHNfc3RhdHNbMl0gPSAoaW50MzJfdClub2RlOwogICAgbmF0aXZlX2Fsc19zdGF0c1szXSA9IChpbnQzMl90KXBvcnQ7CiAgICBzZW5kX3N1aWRfbG9va3VwKCk7Cn0KCmludCBzaGVuZ19hbHNfZW5hYmxlZCh2b2lkKQp7CiAgICByZXR1cm4gZ0Fscy5tb2RlICE9IDB1Owp9Cgp2b2lkIHNoZW5nX2Fsc19ub3RpZnlfbWFudWFsKGludDMyX3Qgbml0c18xNl8xNikKewogICAgaWYgKCFfX2F0b21pY19sb2FkX24oJmdBbHMubW9kZSwgX19BVE9NSUNfQUNRVUlSRSkpIHJldHVybjsKICAgIF9fYXRvbWljX3N0b3JlX24oJmdBbHMubWFudWFsX25pdHMsIG5pdHNfMTZfMTYsIF9fQVRPTUlDX1JFTEFYRUQpOwogICAgX19hdG9taWNfYWRkX2ZldGNoKCZnQWxzLm1hbnVhbF9zZXEsIDF1LCBfX0FUT01JQ19SRUxFQVNFKTsKICAgIG5hdGl2ZV9hbHNfc3RhdHNbMTNdKys7Cn0KCnZvaWQgc2hlbmdfYWxzX25vdGlmeV9kaXNwbGF5KGludCBhY3RpdmUpCnsKICAgIGlmICghX19hdG9taWNfbG9hZF9uKCZnQWxzLm1vZGUsIF9fQVRPTUlDX0FDUVVJUkUpKSByZXR1cm47CiAgICBjb25zdCB1aW50MzJfdCBuZXh0ID0gYWN0aXZlID8gMXUgOiAwdTsKICAgIF9fYXRvbWljX3N0b3JlX24oJmdBbHMuZGlzcGxheV9hY3RpdmUsIG5leHQsIF9fQVRPTUlDX1JFTEVBU0UpOwogICAgbmF0aXZlX2Fsc19zdGF0c1sxNF0gPSAoaW50MzJfdCluZXh0Owp9Cgp2b2lkIHNoZW5nX2Fsc19hdHRhY2godm9pZCkKewogICAgdWludDMyX3QgbW9kZSA9IDB1OwogICAgaWYgKCZQRV9wYXJzZV9ib290X2FyZ24pIFBFX3BhcnNlX2Jvb3RfYXJnbigiYWxzIiwgJm1vZGUsIChpbnQpc2l6ZW9mIG1vZGUpOwogICAgaWYgKG1vZGUgPiAydSkgbW9kZSA9IDB1OwogICAgZ0FscyA9IChTaGVuZ0Fsc1N0YXRlKXswfTsKICAgIGdBbHMubW9kZSA9IG1vZGU7CiAgICBnQWxzLmRpc3BsYXlfYWN0aXZlID0gMXU7CiAgICBzaGVuZ19hbHNfY3RybF9pbml0KCZnQWxzLmN0cmwpOwogICAgbmF0aXZlX2Fsc19zdGF0c1swXSA9IChpbnQzMl90KW1vZGU7CiAgICBuYXRpdmVfYWxzX3N0YXRzWzJdID0gLTE7CiAgICBuYXRpdmVfYWxzX3N0YXRzWzNdID0gLTE7CiAgICBuYXRpdmVfYWxzX3N0YXRzWzE0XSA9IDE7CiAgICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwgMTZ1OyArK2kpIG5hdGl2ZV9hbHNfZXZfc3RhdHNbaV0gPSAwdTsKICAgIGdBbHNQa3RQb3MgPSAwdTsKICAgIGdBbHNQa3RDb3VudCA9IDB1OwogICAgbmF0aXZlX2Fsc19wa3RfbG9nWzBdID0gJ1wwJzsKICAgIGlmICghbW9kZSkgcmV0dXJuOwoKICAgIGlmIChzaGVuZ19xcnRyX3JlZ2lzdGVyX3BvcnQoMHUsIDB1LCBTSEVOR19BTFNfQ0xJRU5UX1BPUlQsIGFsc19yZWNlaXZlLCBOVUxMKSAhPSAwKSB7CiAgICAgICAgbmF0aXZlX2Fsc19zdGF0c1sxXSA9IC0xOwogICAgICAgIGdBbHMubW9kZSA9IDB1OwogICAgICAgIHJldHVybjsKICAgIH0KICAgIHNoZW5nX3FydHJfc2V0X3NlcnZpY2VfaG9vayhhbHNfc2VydmljZV9ldmVudCwgTlVMTCk7CiAgICBuYXRpdmVfYWxzX3N0YXRzWzFdID0gMTsKfQo=
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+/* Opt-in SM8550 ADSP QSH Ambient Light Sensor (ALS) auto-brightness client over QRTR.
+ * Controlled by boot-arg als=0|1|2 (default 0, completely disabled):
+ *   als=0  disabled (zero QRTR port registration, zero ADSP traffic, servloc unchanged)
+ *   als=1  observe-only (subscribes to ambient_light, logs lux & target nits, never writes backlight)
+ *   als=2  closed-loop (drives AppleARMBacklight via sheng_backlight_set_als with EMA/hysteresis/override)
+ *
+ * NOTE: On sheng, ADSP SNS_CLIENT_SVC (400) may also require TFTP-over-QRTR (svc 4096) or
+ * FastRPC sensorspd registry access (Phase 2) if ADSP does not advertise svc 400 after servloc. */
+#include <stddef.h>
+#include <stdint.h>
+#include "QcomQrtr.h"
+#include "QcomQshAls.h"
+
+/* [0] mode (0 off, 1 observe, 2 active), [1] stage (0 idle, 1 hooked, 2 svc400 seen, 3 suid req sent,
+ *     4 suid found, 5 enabled, 6 streaming, <0 error), [2] remote node, [3] remote port,
+ * [4] rx indications, [5] parse errors, [6] samples accepted, [7] tx requests,
+ * [8] last millilux, [9] smoothed millinits, [10] last target nits, [11] backlight updates applied,
+ * [12] suppressed samples (display off), [13] manual overrides, [14] display active, [15] tx errors. */
+volatile int32_t native_als_stats[16];
+/* [0] qmi resp count, [1] last qmi resp (result<<16|error), [2] als_suid.low lo32,
+ * [3] als_suid.high lo32, [4] last ind src_suid.low lo32, [5] suid mismatch count,
+ * [6] total sub-events seen, [7] last error event code, [8..15] ring of last 8 msg_ids. */
+volatile uint32_t native_als_ev_stats[16];
+char native_als_pkt_log[640];
+static uint32_t gAlsPktPos;
+static uint32_t gAlsPktCount;
+
+extern int PE_parse_boot_argn(const char *arg_string, void *arg_ptr, int max_arg) __attribute__((weak_import));
+extern int sheng_qrtr_register_port(uint32_t service, uint32_t instance, uint32_t port, QcomQrtrReceive receive, void *context);
+extern int sheng_qrtr_send_data(uint32_t from_port, uint32_t node, uint32_t port, const uint8_t *data, uint32_t length);
+extern void sheng_qrtr_set_service_hook(QcomQrtrServiceEvent hook, void *context);
+extern void sheng_backlight_set_als(int32_t nits_16_16) __attribute__((weak_import));
+extern uint64_t sheng_als_now_ms(void) __attribute__((weak_import));
+extern int sheng_als_hid_active(void) __attribute__((weak_import));
+extern void sheng_als_hid_report_lux(uint32_t mlux) __attribute__((weak_import));
+
+#define SHENG_ALS_CLIENT_PORT 0x4001u
+#define SHENG_ALS_DATA_TYPE   "ambient_light"
+
+typedef struct {
+    uint32_t mode;
+    uint32_t remote_node;
+    uint32_t remote_port;
+    uint16_t txn;
+    uint8_t svc_up;
+    uint8_t suid_req_sent;
+    uint8_t has_suid;
+    uint8_t sensor_enabled;
+    QshSuid als_suid;
+    ShengAlsController ctrl;
+    volatile uint32_t display_active;
+    volatile uint32_t manual_seq;
+    volatile int32_t manual_nits;
+    uint32_t seen_manual_seq;
+} ShengAlsState;
+
+static ShengAlsState gAls;
+
+static void pkt_put_ch(char c)
+{
+    if (gAlsPktPos + 1u < sizeof(native_als_pkt_log)) {
+        native_als_pkt_log[gAlsPktPos++] = c;
+        native_als_pkt_log[gAlsPktPos] = '\0';
+    }
+}
+
+static void pkt_put_dec(uint32_t v)
+{
+    char tmp[12];
+    unsigned n = 0;
+    if (v == 0u) { pkt_put_ch('0'); return; }
+    while (v > 0u && n < sizeof tmp) { tmp[n++] = (char)('0' + (v % 10u)); v /= 10u; }
+    while (n > 0u) pkt_put_ch(tmp[--n]);
+}
+
+static void pkt_put_hex32(uint32_t v)
+{
+    static const char hex[] = "0123456789abcdef";
+    for (int i = 28; i >= 0; i -= 4) pkt_put_ch(hex[(v >> i) & 0xfu]);
+}
+
+static void pkt_put_hex_bytes(const uint8_t *p, uint32_t n)
+{
+    static const char hex[] = "0123456789abcdef";
+    for (uint32_t i = 0; i < n; i++) {
+        pkt_put_ch(hex[p[i] >> 4]);
+        pkt_put_ch(hex[p[i] & 0xfu]);
+    }
+}
+
+static void pkt_log_event(uint32_t msg_id, uint32_t src_lo, uint32_t plen, const uint8_t *pay)
+{
+    if (gAlsPktCount >= 16u || gAlsPktPos + 48u >= sizeof(native_als_pkt_log)) return;
+    if (gAlsPktCount > 0u) pkt_put_ch(' ');
+    pkt_put_dec(msg_id);
+    pkt_put_ch(':');
+    pkt_put_hex32(src_lo);
+    pkt_put_ch(':');
+    pkt_put_dec(plen);
+    pkt_put_ch(':');
+    const uint32_t cpy = plen < 12u ? plen : 12u;
+    pkt_put_hex_bytes(pay, cpy);
+    gAlsPktCount++;
+}
+
+static int str_eq(const char *a, const char *b)
+{
+    while (*a && *b) {
+        if (*a != *b) return 0;
+        ++a;
+        ++b;
+    }
+    return *a == *b;
+}
+
+static uint64_t now_ms(void)
+{
+    return &sheng_als_now_ms ? sheng_als_now_ms() : 0u;
+}
+
+static int send_pb(const uint8_t *pb, size_t pb_len)
+{
+    uint8_t qmi[384];
+    if (!gAls.svc_up || !pb || !pb_len || pb_len > 360u) return -1;
+    const size_t qlen = qsh_qmi_encode_sns_req(qmi, sizeof qmi, ++gAls.txn, pb, (uint16_t)pb_len);
+    if (!qlen) {
+        native_als_stats[15]++;
+        return -1;
+    }
+    if (sheng_qrtr_send_data(SHENG_ALS_CLIENT_PORT, gAls.remote_node, gAls.remote_port, qmi, (uint32_t)qlen) != 0) {
+        native_als_stats[15]++;
+        return -1;
+    }
+    native_als_stats[7]++;
+    return 0;
+}
+
+static void send_suid_lookup(void)
+{
+    uint8_t pb[160];
+    const size_t n = qsh_pb_encode_suid_lookup(pb, sizeof pb, SHENG_ALS_DATA_TYPE);
+    if (!n || send_pb(pb, n) != 0) {
+        native_als_stats[1] = -3;
+        return;
+    }
+    gAls.suid_req_sent = 1;
+    native_als_stats[1] = 3;
+}
+
+static void send_enable(void)
+{
+    uint8_t pb[128];
+    if (!gAls.svc_up || !gAls.has_suid || gAls.sensor_enabled) return;
+    const size_t n = qsh_pb_encode_on_change_enable(pb, sizeof pb, gAls.als_suid);
+    if (!n || send_pb(pb, n) != 0) {
+        native_als_stats[1] = -5;
+        return;
+    }
+    gAls.sensor_enabled = 1;
+    native_als_stats[1] = 5;
+}
+
+/* Keep the sensor stream alive under APSS NO_WAKEUP delivery when the panel turns off so
+ * ALS resumes immediately on wake without a separate ADSP-thread timer or polling loop. */
+
+static void als_receive(void *ctx, QcomQrtr *q, uint32_t port, uint32_t node, uint32_t from_port,
+                        const uint8_t *data, uint32_t length)
+{
+    (void)ctx;
+    (void)q;
+    (void)port;
+    (void)node;
+    (void)from_port;
+    if (!gAls.mode || !data || !length) return;
+    if (data[0] == QSH_QMI_TYPE_RESP) {
+        uint32_t res_err = 0;
+        native_als_ev_stats[0] = native_als_ev_stats[0] + 1u;
+        if (qsh_qmi_extract_resp_err(data, length, &res_err) == 0) {
+            native_als_ev_stats[1] = res_err;
+        }
+        return;
+    }
+    if (data[0] != QSH_QMI_TYPE_IND) return;
+
+    const uint8_t *pb = NULL;
+    size_t pb_len = 0;
+    uint64_t client_id = 0;
+    if (qsh_qmi_extract_ind_pb(data, length, &client_id, &pb, &pb_len) != 0) {
+        native_als_stats[5]++;
+        return;
+    }
+    native_als_stats[4]++;
+
+    QshEventParsed ev;
+    if (qsh_pb_parse_client_event(pb, pb_len, &ev) != 0) {
+        native_als_stats[5]++;
+        return;
+    }
+    native_als_ev_stats[4] = (uint32_t)ev.src_suid.low;
+    if (ev.error_code) native_als_ev_stats[7] = ev.error_code;
+    const uint32_t rec = ev.ev_count < 8u ? ev.ev_count : 8u;
+    for (uint32_t i = 0; i < rec; i++) {
+        const uint32_t seq = native_als_ev_stats[6];
+        native_als_ev_stats[8u + (seq & 7u)] = ev.ev_msg_ids[i];
+        native_als_ev_stats[6] = seq + 1u;
+        pkt_log_event(ev.ev_msg_ids[i], (uint32_t)ev.src_suid.low, ev.ev_plens[i], ev.ev_pay[i]);
+    }
+
+    const uint32_t mseq = __atomic_load_n(&gAls.manual_seq, __ATOMIC_ACQUIRE);
+    if (mseq != gAls.seen_manual_seq) {
+        gAls.seen_manual_seq = mseq;
+        const int32_t mn = __atomic_load_n(&gAls.manual_nits, __ATOMIC_RELAXED);
+        sheng_als_ctrl_manual(&gAls.ctrl, mn, now_ms());
+    }
+
+    const int active = __atomic_load_n(&gAls.display_active, __ATOMIC_ACQUIRE) != 0u;
+    gAls.ctrl.display_active = (uint8_t)active;
+
+    if (ev.has_suid_resp && str_eq(ev.suid_data_type, SHENG_ALS_DATA_TYPE)) {
+        native_als_ev_stats[2] = (uint32_t)ev.found_suid.low;
+        native_als_ev_stats[3] = (uint32_t)ev.found_suid.high;
+        if (ev.found_suid.low == 0u && ev.found_suid.high == 0u) return;
+        gAls.als_suid = ev.found_suid;
+        gAls.has_suid = 1;
+        native_als_stats[1] = 4;
+        send_enable();
+        return;
+    }
+
+    if (ev.has_sensor_data && ev.data_count >= 1u && gAls.has_suid && !qsh_suid_eq(ev.src_suid, gAls.als_suid)) {
+        native_als_ev_stats[5] = native_als_ev_stats[5] + 1u;
+        return;
+    }
+    if (ev.has_sensor_data && ev.data_count >= 1u && gAls.has_suid && qsh_suid_eq(ev.src_suid, gAls.als_suid)) {
+        if (!active) {
+            native_als_stats[12]++;
+            return;
+        }
+        uint32_t mlux = 0;
+        if (!qsh_f32_bits_to_millilux(ev.data_bits[0], &mlux)) {
+            native_als_stats[5]++;
+            return;
+        }
+        native_als_stats[1] = 6;
+        native_als_stats[6]++;
+        native_als_stats[8] = (int32_t)mlux;
+
+        if (&sheng_als_hid_report_lux) sheng_als_hid_report_lux(mlux);
+
+        int32_t target_16_16 = 0;
+        const int update = sheng_als_ctrl_sample(&gAls.ctrl, mlux, now_ms(), &target_16_16);
+        native_als_stats[9] = (int32_t)gAls.ctrl.smoothed_mnits;
+        const int hid_owned = (&sheng_als_hid_active && sheng_als_hid_active());
+        if (update) {
+            native_als_stats[10] = (int32_t)((uint32_t)target_16_16 >> 16);
+            if (gAls.mode == 2u && !hid_owned && &sheng_backlight_set_als && gAls.ctrl.display_active) {
+                sheng_backlight_set_als(target_16_16);
+                native_als_stats[11]++;
+            }
+        }
+    }
+}
+
+static void als_service_event(void *ctx, QcomQrtr *q, uint32_t service, uint32_t instance,
+                              uint32_t node, uint32_t port, int added)
+{
+    (void)ctx;
+    (void)q;
+    (void)instance;
+    if (!gAls.mode || service != QSH_SNS_CLIENT_SVC_ID) return;
+    if (!added) {
+        gAls.svc_up = 0;
+        gAls.suid_req_sent = 0;
+        gAls.has_suid = 0;
+        gAls.sensor_enabled = 0;
+        native_als_stats[1] = 1;
+        native_als_stats[2] = -1;
+        native_als_stats[3] = -1;
+        return;
+    }
+    if (gAls.svc_up && gAls.remote_node == node && gAls.remote_port == port) return;
+    gAls.remote_node = node;
+    gAls.remote_port = port;
+    gAls.svc_up = 1;
+    gAls.suid_req_sent = 0;
+    gAls.has_suid = 0;
+    gAls.sensor_enabled = 0;
+    native_als_stats[1] = 2;
+    native_als_stats[2] = (int32_t)node;
+    native_als_stats[3] = (int32_t)port;
+    send_suid_lookup();
+}
+
+int sheng_als_enabled(void)
+{
+    return gAls.mode != 0u;
+}
+
+void sheng_als_notify_manual(int32_t nits_16_16)
+{
+    if (!__atomic_load_n(&gAls.mode, __ATOMIC_ACQUIRE)) return;
+    __atomic_store_n(&gAls.manual_nits, nits_16_16, __ATOMIC_RELAXED);
+    __atomic_add_fetch(&gAls.manual_seq, 1u, __ATOMIC_RELEASE);
+    native_als_stats[13]++;
+}
+
+void sheng_als_notify_display(int active)
+{
+    if (!__atomic_load_n(&gAls.mode, __ATOMIC_ACQUIRE)) return;
+    const uint32_t next = active ? 1u : 0u;
+    __atomic_store_n(&gAls.display_active, next, __ATOMIC_RELEASE);
+    native_als_stats[14] = (int32_t)next;
+}
+
+void sheng_als_attach(void)
+{
+    uint32_t mode = 0u;
+    if (&PE_parse_boot_argn) PE_parse_boot_argn("als", &mode, (int)sizeof mode);
+    if (mode > 2u) mode = 0u;
+    gAls = (ShengAlsState){0};
+    gAls.mode = mode;
+    gAls.display_active = 1u;
+    sheng_als_ctrl_init(&gAls.ctrl);
+    native_als_stats[0] = (int32_t)mode;
+    native_als_stats[2] = -1;
+    native_als_stats[3] = -1;
+    native_als_stats[14] = 1;
+    for (unsigned i = 0; i < 16u; ++i) native_als_ev_stats[i] = 0u;
+    gAlsPktPos = 0u;
+    gAlsPktCount = 0u;
+    native_als_pkt_log[0] = '\0';
+    if (!mode) return;
+
+    if (sheng_qrtr_register_port(0u, 0u, SHENG_ALS_CLIENT_PORT, als_receive, NULL) != 0) {
+        native_als_stats[1] = -1;
+        gAls.mode = 0u;
+        return;
+    }
+    sheng_qrtr_set_service_hook(als_service_event, NULL);
+    native_als_stats[1] = 1;
+}

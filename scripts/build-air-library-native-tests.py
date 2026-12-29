@@ -1,1 +1,35 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJDcm9zcy1idWlsZCB0aGUgYWN0dWFsIGdlbmVyaWMgbGlicmFyeSByZWZ1c2FsL2d1YXJkIHN1aXRlIGFzIGFuIG93biBuYXRpdmUgcHJvY2Vzcy4iIiIKaW1wb3J0IGhhc2hsaWIKaW1wb3J0IGpzb24KZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCByZQppbXBvcnQgc3RydWN0CmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCB1dWlkClJPT1Q9UGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV07T1VUPVJPT1QvJ2J1aWxkL2Fpci1saWJyYXJ5LW5hdGl2ZS10ZXN0cycKT1VULm1rZGlyKHBhcmVudHM9VHJ1ZSxleGlzdF9vaz1UcnVlKQpkZWYgcnVuKGNtZCk6cmV0dXJuIHN1YnByb2Nlc3MucnVuKFtzdHIodikgZm9yIHYgaW4gY21kXSxjaGVjaz1UcnVlLHRpbWVvdXQ9NjApCmRlZiBzaGEocCk6cmV0dXJuIGhhc2hsaWIuc2hhMjU2KFBhdGgocCkucmVhZF9ieXRlcygpKS5oZXhkaWdlc3QoKQpraXQ9Uk9PVC8na2l0cy9BaXJOaXInO3NvdXJjZT1ST09ULydraXRzL3NoZW5nL0FpckxpYnJhcnlOYXRpdmVUZXN0cy5jJztleGU9T1VULydhaXItbmF0aXZlJwpzZGs9c3VicHJvY2Vzcy5jaGVja19vdXRwdXQoWyd4Y3J1bicsJy0tc2RrJywnaXBob25lb3MnLCctLXNob3ctc2RrLXBhdGgnXSx0ZXh0PVRydWUpLnN0cmlwKCkKcnVuKFsneGNydW4nLCdjbGFuZycsJy10YXJnZXQnLCdhcm02NC1hcHBsZS1pb3MxNy4wJywnLWlzeXNyb290JyxzZGssJy1zdGQ9YzExJywnLU8yJywnLVdhbGwnLCctV2V4dHJhJywnLVdlcnJvcicsCiAgICAgJy1Xbm8tZGVwcmVjYXRlZC1kZWNsYXJhdGlvbnMnLCctZnN0YWNrLXByb3RlY3Rvci1zdHJvbmcnLCctSScsa2l0LHNvdXJjZSxraXQvJ0xpYnJhcnkuYycsJy1vJyxleGVdKQpydW4oWydjb2Rlc2lnbicsJy0tZm9yY2UnLCctLXNpZ24nLCctJywnLS1wYWdlc2l6ZScsJzQwOTYnLCctLWlkZW50aWZpZXInLCdvcmcuYmx1LXNoYXJreS5vZmZsaW5lLWxpYnJhcnktY29udHJvbHMnLGV4ZV0pCnJ1bihbJ2NvZGVzaWduJywnLS12ZXJpZnknLCctLXN0cmljdCcsZXhlXSkKZGV0YWlscz1zdWJwcm9jZXNzLnJ1bihbJ2NvZGVzaWduJywnLS1kaXNwbGF5JywnLS12ZXJib3NlPTQnLGV4ZV0sY2FwdHVyZV9vdXRwdXQ9VHJ1ZSx0ZXh0PVRydWUsY2hlY2s9VHJ1ZSkuc3RkZXJyCmNkaGFzaD1yZS5zZWFyY2gocideQ0RIYXNoPShbYS1mMC05XXs0MH0pJCcsZGV0YWlscyxyZS5NKVsxXTthc3NlcnQgcmUuc2VhcmNoKHInXlBhZ2Ugc2l6ZT00MDk2JCcsZGV0YWlscyxyZS5NKQptb2R1bGU9c3RydWN0LnBhY2soJzxJMTZzSScsMix1dWlkLnV1aWQ1KHV1aWQuTkFNRVNQQUNFX1VSTCwnb2ZmbGluZS1saWJyYXJ5LWNvbnRyb2xzOicrY2RoYXNoKS5ieXRlcywxKStieXRlcy5mcm9taGV4KGNkaGFzaCkrYnl0ZXMoWzIsMCwwLDBdKQpvcmlnaW5hbD0oUk9PVC8nYnVpbGQvb3JpZ2luYWwtc3RhdGljLXN5c3RlbS10cnVzdC9vcmlnaW5hbC1zdGF0aWMtc3lzdGVtLmJ1bmRsZScpLnJlYWRfYnl0ZXMoKTthc3NlcnQgc3RydWN0LnVucGFja19mcm9tKCc8SScsb3JpZ2luYWwpWzBdPT0yCnN0YXJ0cz1zdHJ1Y3QudW5wYWNrX2Zyb20oJzwySScsb3JpZ2luYWwsNCk7bW9kdWxlcz1bbW9kdWxlLG9yaWdpbmFsW3N0YXJ0c1swXTpzdGFydHNbMV1dLG9yaWdpbmFsW3N0YXJ0c1sxXTpdXQpjdXJzb3I9MTY7b2Zmc2V0cz1bXQpmb3IgZGF0YSBpbiBtb2R1bGVzOm9mZnNldHMuYXBwZW5kKGN1cnNvcik7Y3Vyc29yKz1sZW4oZGF0YSkKYnVuZGxlPXN0cnVjdC5wYWNrKCc8NEknLDMsKm9mZnNldHMpK2InJy5qb2luKG1vZHVsZXMpOyhPVVQvJ29mZmxpbmUtdHJ1c3QuYnVuZGxlJykud3JpdGVfYnl0ZXMoYnVuZGxlKQppbnB1dHM9ZGljdChzb3VyY2VzPXtzdHIocC5yZWxhdGl2ZV90byhST09UKSk6c2hhKHApIGZvciBwIGluIChzb3VyY2Usa2l0LydMaWJyYXJ5LmgnLGtpdC8nTGlicmFyeS5jJyxraXQvJ3Rlc3RzL3Rlc3RfbGlicmFyeS5jJyl9LAogICAga2l0X3JldmlzaW9uPXN1YnByb2Nlc3MuY2hlY2tfb3V0cHV0KFsnZ2l0JywnLUMnLGtpdCwncmV2LXBhcnNlJywnSEVBRCddLHRleHQ9VHJ1ZSkuc3RyaXAoKSxwb3NpdGl2ZV9wcm9maWxlcz0xMix0cmFuc2FjdGlvbmFsX3JlZnVzYWxzPTQ0NTYsCiAgICB0YXJnZXRfbGlicmFyaWVzPWpzb24ubG9hZHMoKFJPT1QvJ2J1aWxkL2Fpci1saWJyYXJ5L3JlcG9ydC5qc29uJykucmVhZF90ZXh0KCkpWydsaWJyYXJpZXMnXSkKbWFuaWZlc3Q9T1VULyd0ZXN0LWlucHV0cy5qc29uJzttYW5pZmVzdC53cml0ZV90ZXh0KGpzb24uZHVtcHMoaW5wdXRzLGluZGVudD0yKSsnXG4nKQooT1VULydidWlsZC1yZXBvcnQuanNvbicpLndyaXRlX3RleHQoanNvbi5kdW1wcyhkaWN0KHByb2Nlc3Nfc2hhMjU2PXNoYShleGUpLHByb2Nlc3NfYnl0ZXM9ZXhlLnN0YXQoKS5zdF9zaXplLHNvdXJjZV9zaGEyNTY9c2hhKHNvdXJjZSksCiAgICBtYW5pZmVzdF9zaGEyNTY9c2hhKG1hbmlmZXN0KSxjZGhhc2g9Y2RoYXNoLGNvZGVfc2lnbmF0dXJlX3BhZ2VfYnl0ZXM9NDA5Nix0cnVzdF9idW5kbGVfc2hhMjU2PWhhc2hsaWIuc2hhMjU2KGJ1bmRsZSkuaGV4ZGlnZXN0KCksCiAgICBvcmlnaW5hbF90cnVzdF9tb2R1bGVzX3VuY2hhbmdlZD1UcnVlLG9mZmxpbmVfdGVzdF9vbmx5PVRydWUsbmF0aXZlX2V4ZWN1dGlvbl9xdWFsaWZpZWQ9RmFsc2UpLGluZGVudD0yKSsnXG4nKQpwcmludCgnUEFTUzogYWN0dWFsIG5hdGl2ZSBsaWJyYXJ5IGd1YXJkL3JlZnVzYWwgcHJvZ3JhbSBidWlsdCBhbmQgZXhwbGljaXRseSBzaWduZWQ7IHJ1bnRpbWUgbm90IHlldCBvYnNlcnZlZCcpCg==
+#!/usr/bin/env python3
+"""Cross-build the actual generic library refusal/guard suite as an own native process."""
+import hashlib
+import json
+from pathlib import Path
+import re
+import struct
+import subprocess
+import uuid
+ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'build/air-library-native-tests'
+OUT.mkdir(parents=True,exist_ok=True)
+def run(cmd):return subprocess.run([str(v) for v in cmd],check=True,timeout=60)
+def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+kit=ROOT/'kits/AirNir';source=ROOT/'kits/sheng/AirLibraryNativeTests.c';exe=OUT/'air-native'
+sdk=subprocess.check_output(['xcrun','--sdk','iphoneos','--show-sdk-path'],text=True).strip()
+run(['xcrun','clang','-target','arm64-apple-ios17.0','-isysroot',sdk,'-std=c11','-O2','-Wall','-Wextra','-Werror',
+     '-Wno-deprecated-declarations','-fstack-protector-strong','-I',kit,source,kit/'Library.c','-o',exe])
+run(['codesign','--force','--sign','-','--pagesize','4096','--identifier','org.blu-sharky.offline-library-controls',exe])
+run(['codesign','--verify','--strict',exe])
+details=subprocess.run(['codesign','--display','--verbose=4',exe],capture_output=True,text=True,check=True).stderr
+cdhash=re.search(r'^CDHash=([a-f0-9]{40})$',details,re.M)[1];assert re.search(r'^Page size=4096$',details,re.M)
+module=struct.pack('<I16sI',2,uuid.uuid5(uuid.NAMESPACE_URL,'offline-library-controls:'+cdhash).bytes,1)+bytes.fromhex(cdhash)+bytes([2,0,0,0])
+original=(ROOT/'build/original-static-system-trust/original-static-system.bundle').read_bytes();assert struct.unpack_from('<I',original)[0]==2
+starts=struct.unpack_from('<2I',original,4);modules=[module,original[starts[0]:starts[1]],original[starts[1]:]]
+cursor=16;offsets=[]
+for data in modules:offsets.append(cursor);cursor+=len(data)
+bundle=struct.pack('<4I',3,*offsets)+b''.join(modules);(OUT/'offline-trust.bundle').write_bytes(bundle)
+inputs=dict(sources={str(p.relative_to(ROOT)):sha(p) for p in (source,kit/'Library.h',kit/'Library.c',kit/'tests/test_library.c')},
+    kit_revision=subprocess.check_output(['git','-C',kit,'rev-parse','HEAD'],text=True).strip(),positive_profiles=12,transactional_refusals=4456,
+    target_libraries=json.loads((ROOT/'build/air-library/report.json').read_text())['libraries'])
+manifest=OUT/'test-inputs.json';manifest.write_text(json.dumps(inputs,indent=2)+'\n')
+(OUT/'build-report.json').write_text(json.dumps(dict(process_sha256=sha(exe),process_bytes=exe.stat().st_size,source_sha256=sha(source),
+    manifest_sha256=sha(manifest),cdhash=cdhash,code_signature_page_bytes=4096,trust_bundle_sha256=hashlib.sha256(bundle).hexdigest(),
+    original_trust_modules_unchanged=True,offline_test_only=True,native_execution_qualified=False),indent=2)+'\n')
+print('PASS: actual native library guard/refusal program built and explicitly signed; runtime not yet observed')

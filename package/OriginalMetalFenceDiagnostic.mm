@@ -1,1 +1,4 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVAovLyBBY3R1YWwgdW50cmFja2VkIEdQVSB0ZXh0dXJlIGFuZCBvcmlnaW5hbCBkcmF3YWJsZSB3aXRoIHJlYWwgZmVuY2UgY2hhaW5zLgojZGVmaW5lIE9GRkxJTkVfTUVUQUxfRkVOQ0VfRElBR05PU1RJQyAxCiNpbmNsdWRlICJPcmlnaW5hbE1ldGFsTGF5ZXJEaWFnbm9zdGljLm1tIgo=
+// SPDX-License-Identifier: MIT
+// Actual untracked GPU texture and original drawable with real fence chains.
+#define OFFLINE_METAL_FENCE_DIAGNOSTIC 1
+#include "OriginalMetalLayerDiagnostic.mm"

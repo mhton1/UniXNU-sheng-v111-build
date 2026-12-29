@@ -1,1 +1,57 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJBcm0gb3IgcmVuZXcgYSBtb25vdG9uaWMgcmVjb3ZlcnkgdGltZXIgdGhhdCByZWJvb3RzIHNoZW5nIGludG8gZmFzdGJvb3QuIiIiCmltcG9ydCBhcmdwYXJzZQpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKaW1wb3J0IHN1YnByb2Nlc3MKaW1wb3J0IHRlbXBmaWxlCgoKU0NSSVBUID0gJycnIyEvc3lzdGVtL2Jpbi9zaAp3aGlsZSBzbGVlcCAxNTsgZG8KICAgIHJlYWQgdXB0aW1lIHJlc3QgPCAvcHJvYy91cHRpbWUKICAgIHJlYWQgZGVhZGxpbmUgPCAvdG1wL3VuaXhudS1yZWNvdmVyeS1kZWFkbGluZQogICAgaWYgWyAiJHt1cHRpbWUlJS4qfSIgLWdlICIkZGVhZGxpbmUiIF07IHRoZW4KICAgICAgICByZWJvb3QgYm9vdGxvYWRlcgogICAgZmkKZG9uZQonJycKCgpkZWYgbWFpbigpOgogICAgcGFyc2VyID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoZGVzY3JpcHRpb249X19kb2NfXykKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJy0tc2VyaWFsJywgcmVxdWlyZWQ9VHJ1ZSkKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoJy0tc2Vjb25kcycsIHR5cGU9aW50LCBkZWZhdWx0PTcyMDApCiAgICBhcmdzID0gcGFyc2VyLnBhcnNlX2FyZ3MoKQogICAgaWYgbm90IDYwIDw9IGFyZ3Muc2Vjb25kcyA8PSA4NjQwMDoKICAgICAgICBwYXJzZXIuZXJyb3IoJy0tc2Vjb25kcyBtdXN0IGJlIGluIDYwLi44NjQwMCcpCiAgICBhZGIgPSBbJ2FkYicsICctcycsIGFyZ3Muc2VyaWFsXQogICAgc3RhdGUgPSBzdWJwcm9jZXNzLmNoZWNrX291dHB1dChbKmFkYiwgJ2dldC1zdGF0ZSddLCB0ZXh0PVRydWUsIHRpbWVvdXQ9MTUpLnN0cmlwKCkKICAgIGlmIHN0YXRlICE9ICdyZWNvdmVyeSc6CiAgICAgICAgcGFyc2VyLmVycm9yKCd0aGUgc2VsZWN0ZWQgZGV2aWNlIG11c3QgYmUgaW4gQURCIHJlY292ZXJ5JykKICAgIHdpdGggdGVtcGZpbGUuVGVtcG9yYXJ5RGlyZWN0b3J5KHByZWZpeD0nc2hlbmctcmVjb3ZlcnktcmV0dXJuLScpIGFzIGRpcmVjdG9yeToKICAgICAgICBzY3JpcHQgPSBQYXRoKGRpcmVjdG9yeSkgLyAncmV0dXJuLnNoJwogICAgICAgIHNjcmlwdC53cml0ZV90ZXh0KFNDUklQVCkKICAgICAgICBzdWJwcm9jZXNzLnJ1bihbKmFkYiwgJ3B1c2gnLCBzdHIoc2NyaXB0KSwgJy90bXAvdW5peG51LXJlY292ZXJ5LXJldHVybi5zaCddLCBjaGVjaz1UcnVlLCB0aW1lb3V0PTMwKQogICAgY29tbWFuZCA9IGYnJycKcmVhZCB1cHRpbWUgcmVzdCA8IC9wcm9jL3VwdGltZQplY2hvICQoKCR7e3VwdGltZSUlLip9fSArIHthcmdzLnNlY29uZHN9KSkgPiAvdG1wL3VuaXhudS1yZWNvdmVyeS1kZWFkbGluZQpwaWQ9JChjYXQgL3RtcC91bml4bnUtcmVjb3ZlcnktcmV0dXJuLnBpZCAyPi9kZXYvbnVsbCkKYWN0aXZlPTAKaWYgWyAtbiAiJHBpZCIgXSAmJiBraWxsIC0wICIkcGlkIiAyPi9kZXYvbnVsbDsgdGhlbgogICAgY2FzZSAiJCh0ciAnXFwwMDAnICcgJyA8IC9wcm9jLyRwaWQvY21kbGluZSkiIGluCiAgICAgICAgKi90bXAvdW5peG51LXJlY292ZXJ5LXJldHVybi5zaCopIGFjdGl2ZT0xIDs7CiAgICBlc2FjCmZpCmlmIFsgIiRhY3RpdmUiID0gMCBdOyB0aGVuCiAgICBzZXRzaWQgc2ggL3RtcC91bml4bnUtcmVjb3ZlcnktcmV0dXJuLnNoIDwvZGV2L251bGwgPi90bXAvdW5peG51LXJlY292ZXJ5LXJldHVybi5sb2cgMj4mMSAmCiAgICBwaWQ9JCEKICAgIGVjaG8gIiRwaWQiID4gL3RtcC91bml4bnUtcmVjb3ZlcnktcmV0dXJuLnBpZApmaQpraWxsIC0wICIkcGlkIiB8fCBleGl0IDEKZWNobyAicmVjb3ZlcnkgcmV0dXJuOiBzZWNvbmRzPXthcmdzLnNlY29uZHN9IHBpZD0kcGlkIgonJycKICAgIHN1YnByb2Nlc3MucnVuKFsqYWRiLCAnc2hlbGwnLCBjb21tYW5kXSwgY2hlY2s9VHJ1ZSwgdGltZW91dD0xNSkKCgppZiBfX25hbWVfXyA9PSAnX19tYWluX18nOgogICAgbWFpbigpCg==
+#!/usr/bin/env python3
+"""Arm or renew a monotonic recovery timer that reboots sheng into fastboot."""
+import argparse
+from pathlib import Path
+import subprocess
+import tempfile
+
+
+SCRIPT = '''#!/system/bin/sh
+while sleep 15; do
+    read uptime rest < /proc/uptime
+    read deadline < /tmp/unixnu-recovery-deadline
+    if [ "${uptime%%.*}" -ge "$deadline" ]; then
+        reboot bootloader
+    fi
+done
+'''
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--serial', required=True)
+    parser.add_argument('--seconds', type=int, default=7200)
+    args = parser.parse_args()
+    if not 60 <= args.seconds <= 86400:
+        parser.error('--seconds must be in 60..86400')
+    adb = ['adb', '-s', args.serial]
+    state = subprocess.check_output([*adb, 'get-state'], text=True, timeout=15).strip()
+    if state != 'recovery':
+        parser.error('the selected device must be in ADB recovery')
+    with tempfile.TemporaryDirectory(prefix='sheng-recovery-return-') as directory:
+        script = Path(directory) / 'return.sh'
+        script.write_text(SCRIPT)
+        subprocess.run([*adb, 'push', str(script), '/tmp/unixnu-recovery-return.sh'], check=True, timeout=30)
+    command = f'''
+read uptime rest < /proc/uptime
+echo $((${{uptime%%.*}} + {args.seconds})) > /tmp/unixnu-recovery-deadline
+pid=$(cat /tmp/unixnu-recovery-return.pid 2>/dev/null)
+active=0
+if [ -n "$pid" ] && kill -0 "$pid" 2>/dev/null; then
+    case "$(tr '\\000' ' ' < /proc/$pid/cmdline)" in
+        */tmp/unixnu-recovery-return.sh*) active=1 ;;
+    esac
+fi
+if [ "$active" = 0 ]; then
+    setsid sh /tmp/unixnu-recovery-return.sh </dev/null >/tmp/unixnu-recovery-return.log 2>&1 &
+    pid=$!
+    echo "$pid" > /tmp/unixnu-recovery-return.pid
+fi
+kill -0 "$pid" || exit 1
+echo "recovery return: seconds={args.seconds} pid=$pid"
+'''
+    subprocess.run([*adb, 'shell', command], check=True, timeout=15)
+
+
+if __name__ == '__main__':
+    main()

@@ -1,1 +1,79 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KLyogVGhlIGtleWJvYXJkIGNvdmVyJ3Mgb2ZmbGluZSB0b2tlbiBmcm9tIHRoZSB0YWJsZXQncyBvd24gZGV2YXV0aCB0cnVzdGVkIGFwcGxpY2F0aW9uLiBPbmUgc2Vzc2lvbiBkcml2ZXMgUVRFRSB0aHJvdWdoIHF0ZWVfaW52b2tlOgogKiB0aGUga2VybmVsJ3MgcHJpdmlsZWdlZCBjbGllbnQgZW52IChST09UIG9wIDUgd2l0aCBhIE5VTEwgY3JlZGVudGlhbCksIHRoZSBSUE1CIGxpc3RlbmVyICgweDIwMDApIHJlZ2lzdGVyZWQgd2l0aCBpdHMgc2hhcmVkIG1lbW9yeSwKICogdGhlIFFTRUVDb20tY29tcGF0aWJsZSBhcHAgbG9hZGVyIChzZXJ2aWNlIDEyMikgbG9hZGluZyBkZXZhdXRoIGZyb20gYSBidWZmZXIsIHRoZW4gdGhlIGFwcGxpY2F0aW9uJ3MgY29tbWFuZCAweDIwMjAgb25jZSBwZXIKICogY2hhbGxlbmdlLiBXaGlsZSBRVEVFIHJ1bnMgaXQgY2FsbHMgYmFjayBpbnRvIHRoZSBsb2NhbCBvYmplY3RzIHRoaXMgc2Vzc2lvbiBob3N0czogdGhlIHByaW1vcmRpYWwgb2JqZWN0IChtYXAgdGhlIGxpc3RlbmVyIG1lbW9yeSwKICogeWllbGQsIHNsZWVwKSwgdGhlIFJQTUIgbGlzdGVuZXIgKHNlcnZlIGEgcmVxdWVzdCB3aXRoIHNoZW5nX3JwbWJfZGlzcGF0Y2gpLCBhbmQgdGhlIGxpc3RlbmVyIG1lbW9yeSBhbmQgaXRzIG1hcHBpbmcgb2JqZWN0cywgd2hpY2gKICogdGFrZSBvbmx5IFJFTEVBU0UgYW5kIFJFVEFJTiAoYW55IG90aGVyIG9wIG9uIHRoZW0gaXMgcmVmdXNlZCwgYXMgTGludXggcmVmdXNlcyBpdCkuIEV2ZXJ5IG9iamVjdCBzZW50IHRvIFFURUUgaGFzIGFuIGlkIG9mIGl0cyBvd24sCiAqIGFzIExpbnV4IGdpdmVzIGVhY2ggb2JqZWN0IGl0IHNlbmRzIGEgZnJlc2ggaWQuIFBsYWluIEMgc2hhcmVkIGJ5IHRoZSBrZXJuZWwgYW5kIHRoZSBob3N0IHRlc3RzOyB0aGUgU01DLCB0aGUgc2hhcmVkCiAqIG1lbW9yeSBhbmQgdGhlIHN0b3JhZ2UgYmVsb25nIHRvIHRoZSBjYWxsZXIuIE5vdCByZS1lbnRyYW50OiB0aGUgMHgyMDIwIGJ1ZmZlcnMgYW5kCiAqIHRoZSBSUE1CIGRpc3BhdGNoZXIncyBjYWNoZSBhcmUgZmlsZS1zY29wZSwgc28gb25lIHNlc3Npb24gb24gb25lIHRocmVhZCAodGhlIGRldmF1dGggdGhyZWFkKS4gKi8KI2lmbmRlZiBTSEVOR19ERVZBVVRIX0gKI2RlZmluZSBTSEVOR19ERVZBVVRIX0gKI2luY2x1ZGUgPHN0ZGludC5oPgojaW5jbHVkZSAiUWNvbVRlZU1zZy5oIgojaW5jbHVkZSAiU2hlbmdScG1iLmgiCgojZGVmaW5lIFNIRU5HX0RFVkFVVEhfUFJJTU9SRElBTCAweDgwMDAwMDAwdQojZGVmaW5lIFNIRU5HX0RFVkFVVEhfUlBNQl9DQk8gMHg4MDAwMDAwMXUKI2RlZmluZSBTSEVOR19ERVZBVVRIX1JQTUJfTUVNIDB4ODAwMDAwMDJ1Ci8qIFRoZSBsaXN0ZW5lciBtZW1vcnkncyBtYXBwaW5nIG9iamVjdHMsIHRoZSBPTyBvZiBlYWNoIE1BUF9SRUdJT04gYW5zd2VyOiB0aGUgc2FtZSBtZW1vcnkgdW5kZXIgYSBmcmVzaCBpZCwgdGhlIGZpcnN0IG9uZSB0aGlzLCB0aGUKICogbmV4dCBvbmVzIGNvdW50aW5nIHVwIGJlbG93IFNIRU5HX0RFVkFVVEhfTUFQX0VORCwgYXMgTGludXggcWNvbXRlZSBnaXZlcyBldmVyeSBvYmplY3QgaXQgc2VuZHMgUVRFRSBhIGZyZXNoIGlkCiAqIChxY29tdGVlX3VwZGF0ZV9tc2cpLiBTZW5kaW5nIHRoZSBtZW1vcnkgb2JqZWN0J3MgaWQgYmFjaywgYXMgY2QyOCBkaWQsIGlzIG5vdCBwcm92ZW4gd3Jvbmc6IGl0IHdhcyBvbmUgZGlmZmVyZW5jZSBmcm9tIExpbnV4IHdoZXJlCiAqIFFURUUgcmVmdXNlZCB0aGUgcmVnaXN0cmF0aW9uIHdpdGggMSBhZnRlciBvbmUgY2FsbGJhY2suICovCiNkZWZpbmUgU0hFTkdfREVWQVVUSF9SUE1CX01BUCAweDgwMDAwMDAzdQojZGVmaW5lIFNIRU5HX0RFVkFVVEhfTUFQX0VORCAweDgwMDAwMTAwdQovKiBUaGUgcHJvYmUgcmVnaXN0cmF0aW9uIChzaGVuZ19kZXZhdXRoX29wZW4pOiBhbiB1bnVzZWQgbGlzdGVuZXIgaWQsIHdpdGggYSBjYWxsYmFjayBvYmplY3QgYW5kIHRoZSBzYW1lIG1lbW9yeSB1bmRlciBpZHMgb2YKICogdGhlaXIgb3duLiBUaGUgcHJvYmUncyBjYWxsYmFjayBvYmplY3QgYW5zd2VycyB3YWl0IGFuZCBzZXJ2ZXMgbm8gcmVxdWVzdC4gKi8KI2RlZmluZSBTSEVOR19ERVZBVVRIX1BST0JFX0xJU1RFTkVSIDB4MmZmZnUKI2RlZmluZSBTSEVOR19ERVZBVVRIX1BST0JFX0NCTyAweDgwMDAwMTAxdQojZGVmaW5lIFNIRU5HX0RFVkFVVEhfUFJPQkVfTUVNIDB4ODAwMDAxMDJ1CiNkZWZpbmUgU0hFTkdfREVWQVVUSF9DTElFTlRfUkVHSVNURVJfTElTVEVORVIgODd1CiNkZWZpbmUgU0hFTkdfREVWQVVUSF9DTElFTlRfQVBQX0xPQURFUiAxMjJ1CiNkZWZpbmUgU0hFTkdfREVWQVVUSF9PRkZMSU5FX1RPS0VOIDB4MjAyMHUKI2RlZmluZSBTSEVOR19ERVZBVVRIX0ZTX1VOQVZBSUxBQkxFIDB4YWEwMDAwMGR1CmVudW0gc2hlbmdfZGV2YXV0aF9zdGFnZSB7RGV2YXV0aE5vbmUsIERldmF1dGhDbGllbnRFbnYsIERldmF1dGhMaXN0ZW5lciwgRGV2YXV0aExvYWRlZCwgRGV2YXV0aEZhaWxlZH07CnN0cnVjdCBzaGVuZ19kZXZhdXRoIHsKICAgIHN0cnVjdCBxdGVlX3Nlc3Npb24gcXRlZTsgICAgICAgICAgICAgICAgIC8qIGluL291dCBidWZmZXJzLCBzbWMgc2V0IGJ5IHRoZSBjYWxsZXI7IGRpc3BhdGNoIHNldCBieSBzaGVuZ19kZXZhdXRoX2luaXQgKi8KICAgIHN0cnVjdCBzaGVuZ19ycG1iX3N0b3JhZ2Ugc3RvcmFnZTsKICAgIHVpbnQ4X3QgKnJwbWI7IHVpbnQzMl90IHJwbWJfc2l6ZTsgdWludDY0X3QgcnBtYl9wYTsgICAgIC8qIHRoZSBsaXN0ZW5lcidzIHNoYXJlZCBtZW1vcnkgKD49IFNIRU5HX1JQTUJfQlVGX0xFTikgKi8KICAgIHZvaWQgKCpzbGVlcF9tcykodm9pZCAqY3R4LCB1aW50MzJfdCBtcyk7ICAgICAgICAgICAgICAgIC8qIHByaW1vcmRpYWwgU0xFRVAgLyBZSUVMRCAqLwogICAgdWludDMyX3QgY2xpZW50X2VudiwgcmVnaXN0ZXJfb2JqLCBsb2FkZXIsIGFwcDsKICAgIHVpbnQ4X3Qgc3RhZ2U7CiAgICBpbnQzMl90IGxhc3RfcmVzdWx0OyBpbnQgbGFzdF9zY207ICAgICAgICAvKiB3aGF0IHRoZSBmYWlsaW5nIHN0ZXAgZ290ICovCiAgICB1aW50OF90IGZhaWxlZF9zdGVwOwogICAgc3RydWN0IHNoZW5nX3JwbWJfc3RhdHMgcnBtYl9zdGF0czsKICAgIHVpbnQzMl90IHRva2VucywgdG9rZW5fZmFpbHVyZXM7CiAgICB1aW50MzJfdCBuZXh0X21hcDsgICAgICAgICAgICAgICAgICAgICAgICAvKiB0aGUgbmV4dCBtYXBwaW5nIG9iamVjdCBpZCAqLwogICAgdWludDMyX3QgbWFwX3JlZnVzYWxzOyAgICAgICAgICAgICAgICAgICAgLyogTUFQX1JFR0lPTiBhbnN3ZXJzIHJlZnVzZWQgYmVjYXVzZSB0aGUgbWFwcGluZyBpZHMgcmFuIG91dCAobmV2ZXIgcmVjbGFpbWVkKSAqLwogICAgdWludDhfdCBwcm9iZV90cmllZDsgaW50MzJfdCBwcm9iZV9yZXN1bHQ7IGludCBwcm9iZV9zY207ICAgLyogdGhlIHByb2JlIHJlZ2lzdHJhdGlvbjogdHJpZWQsIFFURUUncyByZXN1bHQsIHF0ZWVfaW52b2tlJ3MgZXJyb3IgKi8KfTsKCi8qIFNldHMgcXRlZS5kaXNwYXRjaCBhbmQgcXRlZS5jdHggPSBkIChzbyBzbWMgYW5kIHNsZWVwX21zIGFyZSBjYWxsZWQgd2l0aCBkKSBhbmQgY2xlYXJzIHRoZSBzZXNzaW9uIHN0YXRlOiBvYmplY3RzLCBzdGFnZSwgdGhlCiAqIGZhaWx1cmUgcmVjb3JkLCBycG1iX3N0YXRzLCB0aGUgdG9rZW4gY291bnRlcnMsIHRoZSBtYXBwaW5nIGlkcyBhbmQgdGhlIHByb2JlLiBUaGUgY2FsbGVyJ3MgZmllbGRzIChxdGVlIGJ1ZmZlcnMgYW5kIHNtYywKICogc3RvcmFnZSwgcnBtYiosIHNsZWVwX21zKSBzdGF5LCBiZWZvcmUgb3IgYWZ0ZXIuIHNsZWVwX21zIG1heSBiZSBOVUxMOiBZSUVMRCBhbmQgU0xFRVAgdGhlbiByZXR1cm4gYXQgb25jZS4gSXQgcmVsZWFzZXMgbm8gUVRFRQogKiBvYmplY3Q6IHRoZSBjbGllbnQgZW52LCB0aGUgbGlzdGVuZXIgcmVnaXN0cmF0aW9uIGFuZCB0aGUgYXBwbGljYXRpb24gb2YgYW4gZWFybGllciBzZXNzaW9uIHN0YXkgaW4gUVRFRSwgc28gYSBzZWNvbmQgc2Vzc2lvbgogKiBuZWVkcyBhIGZyZXNoIFFURUUgKHJlZ2lzdGVyaW5nIGxpc3RlbmVyIDB4MjAwMCBhZ2FpbiB3b3VsZCBiZSByZWZ1c2VkKS4gKi8Kdm9pZCBzaGVuZ19kZXZhdXRoX2luaXQoc3RydWN0IHNoZW5nX2RldmF1dGggKmQpOwoKLyogRWFjaCBzdGVwIGJlbG93IHJldHVybnMgMCwgLTIyIHdoZW4gY2FsbGVkIG91dCBvZiBvcmRlciAob3BlbiBuZWVkcyBEZXZhdXRoTm9uZSwgbG9hZCBEZXZhdXRoTGlzdGVuZXIsIHRva2VuIERldmF1dGhMb2FkZWQpIG9yIHdpdGgKICogYmFkIGFyZ3VtZW50cyAob3BlbiBhbHNvIG5lZWRzIHJwbWIsIGFuZCBycG1iX3BhIGFuZCBycG1iX3NpemUgcGFnZS1hbGlnbmVkKSwgd2hpY2ggY2hhbmdlcyBub3RoaW5nLCBvciAtNSB3aGVuIFFURUUgcmVmdXNlZDoKICogZmFpbGVkX3N0ZXAgKDEgY2xpZW50X2VudiwgMiBvcGVuIGxpc3RlbmVyIHNlcnZpY2UsIDMgcmVnaXN0ZXIsIDQgb3BlbiBsb2FkZXIsIDUgbG9hZCwgNiB0b2tlbiksIGxhc3RfcmVzdWx0IChRVEVFJ3MgcmVzdWx0LCBvciB0aGUKICogYXBwbGljYXRpb24ncyBzdGF0dXMgZm9yIDYpIGFuZCBsYXN0X3NjbSAocXRlZV9pbnZva2UncyBlcnJvcikgc2F5IGhvdy4KICogU3VjY2VzcyB3aXRoIGEgTlVMTCBvYmplY3Qgd2hlcmUgb25lIGlzIGR1ZSwgb3IgYSB0b2tlbiByZXNwb25zZSBzaG9ydGVyIHRoYW4gMjQgYnl0ZXMsIGZhaWxzIHdpdGggcmVzdWx0IGFuZCBzY20gMC4KICogV2hlbiBRVEVFIHJlZnVzZXMgdGhlIHJlZ2lzdHJhdGlvbiB3aXRoIGEgcmVzdWx0IChub3QgYW4gU01DIGZhaWx1cmUpLCBvcGVuIHJlZ2lzdGVycyBTSEVOR19ERVZBVVRIX1BST0JFX0xJU1RFTkVSIG9uY2UgYW5kIGtlZXBzCiAqIHdoYXQgY2FtZSBiYWNrIGluIHByb2JlXyo6IFFURUUgdGFraW5nIGl0IHNheXMgbGlzdGVuZXIgMHgyMDAwIGl0c2VsZiBpcyByZWZ1c2VkIChyZWdpc3RlcmVkIGFscmVhZHksIGJ5IGZpcm13YXJlIGJlZm9yZSB0aGlzCiAqIGtlcm5lbCwgc2F5KS4gVGhlIHNhbWUgcmVmdXNhbCBwb2ludHMgYXQgdGhlIHJlZ2lzdHJhdGlvbiBwYXRoLCBvciBhdCB0aGUgbWVtb3J5OiBRVEVFIG1heSBzdGlsbCBob2xkIGl0LCBtYXBwZWQsIGZyb20gdGhlIHJlZnVzZWQKICogYXR0ZW1wdCAoaXQgcmVsZWFzZXMgd2hhdCBpdCB3YXMgZ2l2ZW4gaW4gaXRzIG93biB0aW1lOyBxdGVlLnJlbGVhc2VzIGNvdW50cyB3aGF0IGl0IHJlbGVhc2VkKS4gRGlhZ25vc3RpYyBvbmx5OiB0aGUgc2Vzc2lvbgogKiBzdGF5cyBmYWlsZWQgd2l0aCBzdGVwIDMncyByZWNvcmQuIEEgZmFpbHVyZSBtb3ZlcyB0aGUgc3RhZ2UgdG8gRGV2YXV0aEZhaWxlZCwgZXhjZXB0IGEgdG9rZW4gdGhhdCBRVEVFIG9yIHRoZSBhcHBsaWNhdGlvbgogKiByZWZ1c2VkIG9yIGFuc3dlcmVkIHNob3J0OiB0aGUgYXBwbGljYXRpb24gc3RheXMgbG9hZGVkIGFuZCB0YWtlcyB0aGUgbmV4dCBjaGFsbGVuZ2UuICovCmludCBzaGVuZ19kZXZhdXRoX29wZW4oc3RydWN0IHNoZW5nX2RldmF1dGggKmQpOyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLyogUk9PVCBvcCA1IOKGkiBjbGllbnRfZW52OyBsaXN0ZW5lciByZWdpc3RyYXRpb24gKi8KaW50IHNoZW5nX2RldmF1dGhfbG9hZChzdHJ1Y3Qgc2hlbmdfZGV2YXV0aCAqZCwgY29uc3QgdWludDhfdCAqZWxmLCB1aW50MzJfdCBzaXplKTsgLyogbG9hZGVyIG9wIDEg4oaSIGFwcCAqLwovKiB0b2tlbiBpcyByc3Bfb3V0WzguLjIzXSB3aGVuIFFURUUncyByZXN1bHQgaXMgMCwgUVRFRSByZXBvcnRzIGF0IGxlYXN0IDI0IGJ5dGVzIG9mIHJzcF9vdXQsIGFuZCB0aGUgc3RhdHVzIGxlMzIocnNwX291dFswLi4zXSkgaXMgMAogKiBvciBTSEVOR19ERVZBVVRIX0ZTX1VOQVZBSUxBQkxFICh0aGUgYXBwbGljYXRpb24gZm91bmQgbm8gZmlsZSBzeXN0ZW0gbGlzdGVuZXIgdG8ga2VlcCB0aGUgdWlkIGluOyB0aGUgdG9rZW4gaXMgc3RpbGwgZ29vZCk7CiAqIG90aGVyd2lzZSB6ZXJvZWQuIFRoZSB1aWQgZ29lcyBvbmx5IGludG8gdGhlIHJlcXVlc3Q7IHRoZSByZXF1ZXN0IGJ1ZmZlcnMgYW5kIHF0ZWUuaW4gYXJlIHdpcGVkIGFmdGVyIHRoZSBpbnZva2UuICovCmludCBzaGVuZ19kZXZhdXRoX3Rva2VuKHN0cnVjdCBzaGVuZ19kZXZhdXRoICpkLCBjb25zdCB1aW50OF90IHVpZFsxNl0sIGNvbnN0IHVpbnQ4X3QgY2hhbGxlbmdlWzE2XSwgdWludDhfdCB0b2tlblsxNl0pOwovKiBleHBvc2VkIGZvciB0aGUgdGVzdDogdGhlIDEyOC1ieXRlIDB4MjAyMCByZXF1ZXN0ICovCnZvaWQgc2hlbmdfZGV2YXV0aF9yZXF1ZXN0KGNvbnN0IHVpbnQ4X3QgdWlkWzE2XSwgY29uc3QgdWludDhfdCBjaGFsbGVuZ2VbMTZdLCB1aW50OF90IHJlcVsxMjhdKTsKCiNlbmRpZgo=
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+/* The keyboard cover's offline token from the tablet's own devauth trusted application. One session drives QTEE through qtee_invoke:
+ * the kernel's privileged client env (ROOT op 5 with a NULL credential), the RPMB listener (0x2000) registered with its shared memory,
+ * the QSEECom-compatible app loader (service 122) loading devauth from a buffer, then the application's command 0x2020 once per
+ * challenge. While QTEE runs it calls back into the local objects this session hosts: the primordial object (map the listener memory,
+ * yield, sleep), the RPMB listener (serve a request with sheng_rpmb_dispatch), and the listener memory and its mapping objects, which
+ * take only RELEASE and RETAIN (any other op on them is refused, as Linux refuses it). Every object sent to QTEE has an id of its own,
+ * as Linux gives each object it sends a fresh id. Plain C shared by the kernel and the host tests; the SMC, the shared
+ * memory and the storage belong to the caller. Not re-entrant: the 0x2020 buffers and
+ * the RPMB dispatcher's cache are file-scope, so one session on one thread (the devauth thread). */
+#ifndef SHENG_DEVAUTH_H
+#define SHENG_DEVAUTH_H
+#include <stdint.h>
+#include "QcomTeeMsg.h"
+#include "ShengRpmb.h"
+
+#define SHENG_DEVAUTH_PRIMORDIAL 0x80000000u
+#define SHENG_DEVAUTH_RPMB_CBO 0x80000001u
+#define SHENG_DEVAUTH_RPMB_MEM 0x80000002u
+/* The listener memory's mapping objects, the OO of each MAP_REGION answer: the same memory under a fresh id, the first one this, the
+ * next ones counting up below SHENG_DEVAUTH_MAP_END, as Linux qcomtee gives every object it sends QTEE a fresh id
+ * (qcomtee_update_msg). Sending the memory object's id back, as cd28 did, is not proven wrong: it was one difference from Linux where
+ * QTEE refused the registration with 1 after one callback. */
+#define SHENG_DEVAUTH_RPMB_MAP 0x80000003u
+#define SHENG_DEVAUTH_MAP_END 0x80000100u
+/* The probe registration (sheng_devauth_open): an unused listener id, with a callback object and the same memory under ids of
+ * their own. The probe's callback object answers wait and serves no request. */
+#define SHENG_DEVAUTH_PROBE_LISTENER 0x2fffu
+#define SHENG_DEVAUTH_PROBE_CBO 0x80000101u
+#define SHENG_DEVAUTH_PROBE_MEM 0x80000102u
+#define SHENG_DEVAUTH_CLIENT_REGISTER_LISTENER 87u
+#define SHENG_DEVAUTH_CLIENT_APP_LOADER 122u
+#define SHENG_DEVAUTH_OFFLINE_TOKEN 0x2020u
+#define SHENG_DEVAUTH_FS_UNAVAILABLE 0xaa00000du
+enum sheng_devauth_stage {DevauthNone, DevauthClientEnv, DevauthListener, DevauthLoaded, DevauthFailed};
+struct sheng_devauth {
+    struct qtee_session qtee;                 /* in/out buffers, smc set by the caller; dispatch set by sheng_devauth_init */
+    struct sheng_rpmb_storage storage;
+    uint8_t *rpmb; uint32_t rpmb_size; uint64_t rpmb_pa;     /* the listener's shared memory (>= SHENG_RPMB_BUF_LEN) */
+    void (*sleep_ms)(void *ctx, uint32_t ms);                /* primordial SLEEP / YIELD */
+    uint32_t client_env, register_obj, loader, app;
+    uint8_t stage;
+    int32_t last_result; int last_scm;        /* what the failing step got */
+    uint8_t failed_step;
+    struct sheng_rpmb_stats rpmb_stats;
+    uint32_t tokens, token_failures;
+    uint32_t next_map;                        /* the next mapping object id */
+    uint32_t map_refusals;                    /* MAP_REGION answers refused because the mapping ids ran out (never reclaimed) */
+    uint8_t probe_tried; int32_t probe_result; int probe_scm;   /* the probe registration: tried, QTEE's result, qtee_invoke's error */
+};
+
+/* Sets qtee.dispatch and qtee.ctx = d (so smc and sleep_ms are called with d) and clears the session state: objects, stage, the
+ * failure record, rpmb_stats, the token counters, the mapping ids and the probe. The caller's fields (qtee buffers and smc,
+ * storage, rpmb*, sleep_ms) stay, before or after. sleep_ms may be NULL: YIELD and SLEEP then return at once. It releases no QTEE
+ * object: the client env, the listener registration and the application of an earlier session stay in QTEE, so a second session
+ * needs a fresh QTEE (registering listener 0x2000 again would be refused). */
+void sheng_devauth_init(struct sheng_devauth *d);
+
+/* Each step below returns 0, -22 when called out of order (open needs DevauthNone, load DevauthListener, token DevauthLoaded) or with
+ * bad arguments (open also needs rpmb, and rpmb_pa and rpmb_size page-aligned), which changes nothing, or -5 when QTEE refused:
+ * failed_step (1 client_env, 2 open listener service, 3 register, 4 open loader, 5 load, 6 token), last_result (QTEE's result, or the
+ * application's status for 6) and last_scm (qtee_invoke's error) say how.
+ * Success with a NULL object where one is due, or a token response shorter than 24 bytes, fails with result and scm 0.
+ * When QTEE refuses the registration with a result (not an SMC failure), open registers SHENG_DEVAUTH_PROBE_LISTENER once and keeps
+ * what came back in probe_*: QTEE taking it says listener 0x2000 itself is refused (registered already, by firmware before this
+ * kernel, say). The same refusal points at the registration path, or at the memory: QTEE may still hold it, mapped, from the refused
+ * attempt (it releases what it was given in its own time; qtee.releases counts what it released). Diagnostic only: the session
+ * stays failed with step 3's record. A failure moves the stage to DevauthFailed, except a token that QTEE or the application
+ * refused or answered short: the application stays loaded and takes the next challenge. */
+int sheng_devauth_open(struct sheng_devauth *d);                                   /* ROOT op 5 → client_env; listener registration */
+int sheng_devauth_load(struct sheng_devauth *d, const uint8_t *elf, uint32_t size); /* loader op 1 → app */
+/* token is rsp_out[8..23] when QTEE's result is 0, QTEE reports at least 24 bytes of rsp_out, and the status le32(rsp_out[0..3]) is 0
+ * or SHENG_DEVAUTH_FS_UNAVAILABLE (the application found no file system listener to keep the uid in; the token is still good);
+ * otherwise zeroed. The uid goes only into the request; the request buffers and qtee.in are wiped after the invoke. */
+int sheng_devauth_token(struct sheng_devauth *d, const uint8_t uid[16], const uint8_t challenge[16], uint8_t token[16]);
+/* exposed for the test: the 128-byte 0x2020 request */
+void sheng_devauth_request(const uint8_t uid[16], const uint8_t challenge[16], uint8_t req[128]);
+
+#endif

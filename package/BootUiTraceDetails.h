@@ -1,1 +1,30 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVAojaWZuZGVmIFNIRU5HX0JPT1RfVUlfVFJBQ0VfREVUQUlMU19ICiNkZWZpbmUgU0hFTkdfQk9PVF9VSV9UUkFDRV9ERVRBSUxTX0gKLy8ga2VybmVsLCBrc3RhdGUsIGtoaW50LCBrZXZlbnQ6IHRoZSBtYWluIHRocmVhZCdzIGtlcm5lbCBzaWRlIHdoZW4gaXQgd2FzIHNhbXBsZWQgd2FpdGluZyAoaXRzIGtlcm5lbCByZXR1cm4gYWRkcmVzc2VzLCB0aHJlYWQgc3RhdGUsCi8vIGJsb2NrIGhpbnQgYW5kIHdhaXQgZXZlbnQpLCB3aGljaCB0ZWxscyBhIHRocmVhZCBibG9ja2VkIGluc2lkZSBhIHBhZ2UgZmF1bHQgb3IgYSB0cmFwIGZyb20gb25lIHJ1bm5pbmcgaW4gdXNlciBtb2RlLgpzdHJ1Y3QgYnRfbWFpbiB7c3RydWN0IGJ0X2VudHJ5IGVudHJ5O3VpbnQ2NF90IGZyYW1lc1szMl0saW1hZ2U7dW5zaWduZWQgZXJyb3IsaW1hZ2VfZXJyb3I7aW50IHBpZDt1bnNpZ25lZCBzbGlkZTsKICAgICAgICAgICAgICAgIHVpbnQ2NF90IGtlcm5lbFsxMl0sa2V2ZW50O3Vuc2lnbmVkIGtzdGF0ZSxraGludDt9OwpzdGF0aWMgY2hhciBidF9yb2xlX2NoYXIodW5zaWduZWQgcm9sZSxjb25zdCBzdHJ1Y3QgYnRfbWFpbiAqbSkgewogcmV0dXJuIHJvbGU9PTA/KG0tPmVudHJ5LnJvbGU/bS0+ZW50cnkucm9sZTonQicpOiJCU1RVIltyb2xlJjNdOwp9Ci8vIFR3byByb2xlcyBwZXIgcGFnZSAoZmlyc3Rfcm9sZSwgZmlyc3Rfcm9sZSsxKTsgcm9sZXMgYmV5b25kIHRoZSBjYXB0dXJlZCBzZXQgc3RheSBibGFuay4Kc3RhdGljIHZvaWQgYnRfbWFpbl9yb3dzKGNvbnN0IHN0cnVjdCBidF9tYWluICptYWluLHVuc2lnbmVkIGZpcnN0X3JvbGUsY2hhciByb3dzW0JUX1JPV1NdWzEyMF0pIHsKIG1lbXNldChyb3dzLDAsQlRfUk9XUyoxMjApOwogZm9yKHVuc2lnbmVkIHBhaXI9MDtwYWlyPDI7KytwYWlyKSB7CiAgdW5zaWduZWQgcm9sZT1maXJzdF9yb2xlK3BhaXI7CiAgY29uc3Qgc3RydWN0IGJ0X21haW4gKm09Jm1haW5bcm9sZV07Y29uc3Qgc3RydWN0IGJ0X2VudHJ5ICplPSZtLT5lbnRyeTt1bnNpZ25lZCByb3c9cGFpcio3OwogIGlmKCFtLT5waWQpY29udGludWU7CiAgc25wcmludGYocm93c1tyb3ddLDEyMCwiTUFJTiAlYyBwJWQgaW1hZ2U9JWxseCBlcnI9JXUgY2FjaGUrPSV4IFBDPSVsbHggTFI9JWxseCBGUGVycj0ldSIsCiAgIGJ0X3JvbGVfY2hhcihyb2xlLG0pLG0tPnBpZCxtLT5pbWFnZSxtLT5pbWFnZV9lcnJvcixtLT5zbGlkZSxlLT5wYyxlLT5scixtLT5lcnJvcik7CiAgc25wcmludGYocm93c1tyb3crMV0sMTIwLCJ0cmFwPSVsbHggb3B0PSVsbHggcmVtb3RlPSV4IHJlY3Y9JXggbXNnaWQ9JXggcGVlcj0lZCBlJXUgKHNhbXBsZWQsIG5vdCBhdG9taWMpIiwKICAgZS0+dHJhcCxlLT5yZWdzWzFdLCh1bnNpZ25lZCllLT5yZWdzWzNdLCh1bnNpZ25lZCkoZS0+cmVnc1s1XT4+MzIpLCh1bnNpZ25lZCkoZS0+cmVnc1s0XT4+MzIpLGUtPnBlZXIsZS0+cGVlcl9jb2RlKTsKICBmb3IodW5zaWduZWQgc2xpY2U9MDtzbGljZTw0Oysrc2xpY2UpIHsKICAgY2hhciBhWzhdWzldO2Zvcih1bnNpZ25lZCBpPTA7aTw4OysraSlidF9hZGRyZXNzKGFbaV0sbS0+ZnJhbWVzW3NsaWNlKjgraV0pOwogICBzbnByaW50Zihyb3dzW3JvdysyK3NsaWNlXSwxMjAsIiVjIEZQJTAydSAlcyAlcyAlcyAlcyAlcyAlcyAlcyAlcyIsCiAgICBidF9yb2xlX2NoYXIocm9sZSxtKSxzbGljZSo4KzEsYVswXSxhWzFdLGFbMl0sYVszXSxhWzRdLGFbNV0sYVs2XSxhWzddKTsKICB9CiAgc25wcmludGYocm93c1tyb3crNl0sMTIwLCJwZWVyIGUwPW93bmVyKC0xPW5vbmUpIGUxPW5vdCBNYWNoMiBlMj1ubyByZW1vdGUgZTM9bm8gc3BhY2UgZTQ9bG9va3VwIGZhaWxlZCBlNT1yZWNlaXZlIGFyZyBjYW5kaWRhdGU7IEZQZXJyIDAvMS8yLzMiKTsKIH0KfQojZW5kaWYK
+// SPDX-License-Identifier: MIT
+#ifndef SHENG_BOOT_UI_TRACE_DETAILS_H
+#define SHENG_BOOT_UI_TRACE_DETAILS_H
+// kernel, kstate, khint, kevent: the main thread's kernel side when it was sampled waiting (its kernel return addresses, thread state,
+// block hint and wait event), which tells a thread blocked inside a page fault or a trap from one running in user mode.
+struct bt_main {struct bt_entry entry;uint64_t frames[32],image;unsigned error,image_error;int pid;unsigned slide;
+                uint64_t kernel[12],kevent;unsigned kstate,khint;};
+static char bt_role_char(unsigned role,const struct bt_main *m) {
+ return role==0?(m->entry.role?m->entry.role:'B'):"BSTU"[role&3];
+}
+// Two roles per page (first_role, first_role+1); roles beyond the captured set stay blank.
+static void bt_main_rows(const struct bt_main *main,unsigned first_role,char rows[BT_ROWS][120]) {
+ memset(rows,0,BT_ROWS*120);
+ for(unsigned pair=0;pair<2;++pair) {
+  unsigned role=first_role+pair;
+  const struct bt_main *m=&main[role];const struct bt_entry *e=&m->entry;unsigned row=pair*7;
+  if(!m->pid)continue;
+  snprintf(rows[row],120,"MAIN %c p%d image=%llx err=%u cache+=%x PC=%llx LR=%llx FPerr=%u",
+   bt_role_char(role,m),m->pid,m->image,m->image_error,m->slide,e->pc,e->lr,m->error);
+  snprintf(rows[row+1],120,"trap=%llx opt=%llx remote=%x recv=%x msgid=%x peer=%d e%u (sampled, not atomic)",
+   e->trap,e->regs[1],(unsigned)e->regs[3],(unsigned)(e->regs[5]>>32),(unsigned)(e->regs[4]>>32),e->peer,e->peer_code);
+  for(unsigned slice=0;slice<4;++slice) {
+   char a[8][9];for(unsigned i=0;i<8;++i)bt_address(a[i],m->frames[slice*8+i]);
+   snprintf(rows[row+2+slice],120,"%c FP%02u %s %s %s %s %s %s %s %s",
+    bt_role_char(role,m),slice*8+1,a[0],a[1],a[2],a[3],a[4],a[5],a[6],a[7]);
+  }
+  snprintf(rows[row+6],120,"peer e0=owner(-1=none) e1=not Mach2 e2=no remote e3=no space e4=lookup failed e5=receive arg candidate; FPerr 0/1/2/3");
+ }
+}
+#endif

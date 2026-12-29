@@ -1,1 +1,19 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKaW1wb3J0IEZvdW5kYXRpb24KaW1wb3J0IERhcndpbgp2YXIgZmRzOltJbnQzMl09WzAsMF07cHJlY29uZGl0aW9uKHNvY2tldHBhaXIoQUZfVU5JWCxTT0NLX1NUUkVBTSwwLCZmZHMpPT0wKQpsZXQgcmVhZGVyPWZkc1swXSx3cml0ZXI9ZmRzWzFdO2ZwVGltZW91dChyZWFkZXIsMSk7ZnBUaW1lb3V0KHdyaXRlciwxKQpsZXQgZmluaXNoZWQ9RGlzcGF0Y2hTZW1hcGhvcmUodmFsdWU6MCkKRGlzcGF0Y2hRdWV1ZS5nbG9iYWwoKS5hc3luYyB7CiBmb3IgXyBpbiAwLi48NCB7VGhyZWFkLnNsZWVwKGZvclRpbWVJbnRlcnZhbDowLjYpO3RyeSEgZnBXcml0ZSh3cml0ZXIsSlNPTlNlcmlhbGl6YXRpb24uZGF0YSh3aXRoSlNPTk9iamVjdDpbImFjdGl2aXR5Ijp0cnVlXSkpfQogdHJ5ISBmcFdyaXRlKHdyaXRlcixKU09OU2VyaWFsaXphdGlvbi5kYXRhKHdpdGhKU09OT2JqZWN0OlsicmVzdWx0IjoiY29tcGxldGUiXSkpCiBmaW5pc2hlZC5zaWduYWwoKQp9CmxldCBzdGFydD1Qcm9jZXNzSW5mby5wcm9jZXNzSW5mby5zeXN0ZW1VcHRpbWUKbGV0IHJlc3BvbnNlPXRyeSBmcFJlY2VpdmVSZXN1bHQocmVhZGVyKQpwcmVjb25kaXRpb24ocmVzcG9uc2U9PSJjb21wbGV0ZSIpCnByZWNvbmRpdGlvbihQcm9jZXNzSW5mby5wcm9jZXNzSW5mby5zeXN0ZW1VcHRpbWUtc3RhcnQ+MikKZmluaXNoZWQud2FpdCgpCmRvIHtfID0gdHJ5IGZwUmVhZChyZWFkZXIpO2ZhdGFsRXJyb3IoInNpbGVudCBwZWVyIGRpZCBub3QgZXhwaXJlIil9IGNhdGNoIHt9CmNsb3NlKHJlYWRlcik7Y2xvc2Uod3JpdGVyKQpwcmludCgiUEFTUyByZWFsIHNvY2tldCBJUEM6IGFjdGl2aXR5IHJlbmV3cyBpZGxlIHRpbWVvdXQgYmV5b25kIHRvdGFsIGRlYWRsaW5lOyBzaWxlbmNlIGV4cGlyZXMiKQo=
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+import Foundation
+import Darwin
+var fds:[Int32]=[0,0];precondition(socketpair(AF_UNIX,SOCK_STREAM,0,&fds)==0)
+let reader=fds[0],writer=fds[1];fpTimeout(reader,1);fpTimeout(writer,1)
+let finished=DispatchSemaphore(value:0)
+DispatchQueue.global().async {
+ for _ in 0..<4 {Thread.sleep(forTimeInterval:0.6);try! fpWrite(writer,JSONSerialization.data(withJSONObject:["activity":true]))}
+ try! fpWrite(writer,JSONSerialization.data(withJSONObject:["result":"complete"]))
+ finished.signal()
+}
+let start=ProcessInfo.processInfo.systemUptime
+let response=try fpReceiveResult(reader)
+precondition(response=="complete")
+precondition(ProcessInfo.processInfo.systemUptime-start>2)
+finished.wait()
+do {_ = try fpRead(reader);fatalError("silent peer did not expire")} catch {}
+close(reader);close(writer)
+print("PASS real socket IPC: activity renews idle timeout beyond total deadline; silence expires")

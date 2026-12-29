@@ -1,1 +1,150 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJCdWlsZCB0aGUgb3B0LWluLCBndWFyZGVkIHNoZW5nIG9yaWdpbmFsLVBNR1IgaW50ZWdyYXRpb24gaW5zdHJ1bWVudC4iIiIKaW1wb3J0IGhhc2hsaWIKaW1wb3J0IGpzb24KZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCBzdHJ1Y3QKaW1wb3J0IHN1YnByb2Nlc3MKaW1wb3J0IHN5cwoKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdCk9VVCA9IFJPT1QgLyAnYnVpbGQvc2hlbmctcGxhdGZvcm0tcG93ZXInCk9VVC5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCnN5cy5wYXRoLmluc2VydCgwLCBzdHIoUk9PVCAvICdraXRzL1hudVByZWxpbmsnKSkKZnJvbSBuYXRpdmVfcHJlbGluayBpbXBvcnQgbWFjaG8sIGJhY2tlZF9vZmZzZXQsIGV4cG9ydHMKc3lzLnBhdGguaW5zZXJ0KDAsIHN0cihQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50KSkKZnJvbSBrZXJuZWxfdGFyZ2V0IGltcG9ydCBERVBMT1lNRU5ULCBUUklQTEUKCgpkZWYgcnVuKGNvbW1hbmQsICoqa3dhcmdzKToKICAgIHJldHVybiBzdWJwcm9jZXNzLmNoZWNrX291dHB1dChbc3RyKHYpIGZvciB2IGluIGNvbW1hbmRdLCB0aW1lb3V0PTkwLCAqKmt3YXJncykKCgpkZWYgcmVxdWlyZSh2YWx1ZSwgbWVzc2FnZSk6CiAgICBpZiBub3QgdmFsdWU6CiAgICAgICAgcmFpc2UgU3lzdGVtRXhpdChtZXNzYWdlKQoKCnByaW50KHJ1bihbJ3B5dGhvbjMnLCBST09UIC8gJ3NjcmlwdHMvYXVkaXQtYW1maS1wbWdyLWNvbnRyYWN0LnB5J10sIHRleHQ9VHJ1ZSksIGVuZD0nJykKaGVhZGVyID0gJycnLy8gR2VuZXJhdGVkIGV4YWN0IHN0b3JhZ2Uvc2xvdCBBQkk7IHByaXZhdGUgZmllbGRzIHN0YXkgb3BhcXVlLgojcHJhZ21hIG9uY2UKI2luY2x1ZGUgPElPS2l0L0lPUE1HUi5oPgpjbGFzcyBBcHBsZVBNR1IgOiBwdWJsaWMgSU9QTUdSIHsKIE9TRGVjbGFyZUFic3RyYWN0U3RydWN0b3JzKEFwcGxlUE1HUikKIHVuc2lnbmVkIGNoYXIgb3JpZ2luYWxQcml2YXRlWzB4NGI4YTgtc2l6ZW9mKElPUE1HUildOwpwdWJsaWM6CicnJwpndWFyZHMgPSAnJwpmb3IgaSBpbiByYW5nZSgxNzcsIDM0MCk6CiAgICBpZiBpID09IDMyMDoKICAgICAgICBoZWFkZXIgKz0gJyB2aXJ0dWFsIHVpbnQzMl90IHJlYWRBb24oKTtcbicKICAgIGVsaWYgaSA9PSAzMjE6CiAgICAgICAgaGVhZGVyICs9ICcgdmlydHVhbCB2b2lkIHdyaXRlQW9uKHVpbnQ2NF90KTtcbicKICAgIGVsc2U6CiAgICAgICAgaGVhZGVyICs9IGYnIHZpcnR1YWwgdm9pZCBvcGFxdWV7aX0oKSA9IDA7XG4nCiAgICAgICAgZ3VhcmRzICs9IGYnIHZvaWQgb3BhcXVle2l9KCkgb3ZlcnJpZGUge3sgdW5hdmFpbGFibGUoe2l9KTsgfX1cbicKaGVhZGVyICs9ICd9O1xuc3RhdGljX2Fzc2VydChzaXplb2YoQXBwbGVQTUdSKT09MHg0YjhhOCwiT3JpZ2luYWwgcHJvdmlkZXIgc3RvcmFnZSIpO1xuJwooT1VUIC8gJ09yaWdpbmFsUE1HUkFCSS5oJykud3JpdGVfdGV4dChoZWFkZXIpCihPVVQgLyAnR3VhcmRlZFBNR1JTbG90cy5pbmMnKS53cml0ZV90ZXh0KGd1YXJkcykKc291cmNlID0gUk9PVCAvICdraXRzL3NoZW5nL1NoZW5nUGxhdGZvcm1Qb3dlci5jcHAnCm9iaiA9IE9VVCAvICdTaGVuZ1BsYXRmb3JtUG93ZXIubycKcmVjb3JkID0ganNvbi5sb2FkcygoUk9PVCAvICdidWlsZC94bnUvaW9zLW9iai9ERVZFTE9QTUVOVF9BUk02NF9CQ00yODM3L2lva2l0L0RFVkVMT1BNRU5UL0lPUGxhdGZvcm1FeHBlcnQuY3BvLmpzb24nKS5yZWFkX3RleHQoKS5zdHJpcCgpLnJzdHJpcCgnLCcpKQpjb21tYW5kLCBpID0gW10sIDAKYXJndW1lbnRzID0gcmVjb3JkWydhcmd1bWVudHMnXQp3aGlsZSBpIDwgbGVuKGFyZ3VtZW50cyk6CiAgICBhcmcgPSBhcmd1bWVudHNbaV0KICAgIGlmIGFyZyA9PSByZWNvcmRbJ2ZpbGUnXToKICAgICAgICBjb21tYW5kLmFwcGVuZChzb3VyY2UpCiAgICBlbGlmIGFyZyA9PSAnLW8nOgogICAgICAgIGNvbW1hbmQgKz0gWyctbycsIG9ial0KICAgICAgICBpICs9IDEKICAgIGVsaWYgYXJnID09ICctWGNsYW5nJyBhbmQgYXJndW1lbnRzW2kgKyAxXS5zdGFydHN3aXRoKCctVycpOgogICAgICAgIGkgKz0gMQogICAgZWxpZiBub3QgYXJnLnN0YXJ0c3dpdGgoJy1XJyk6CiAgICAgICAgY29tbWFuZC5hcHBlbmQoYXJnKQogICAgaSArPSAxCmNvbW1hbmQgKz0gWyctV2FsbCcsICctV2V4dHJhJywgJy1XZXJyb3InLCAnLVduby11bnVzZWQtcGFyYW1ldGVyJywgJy1Xbm8tYzk5LWRlc2lnbmF0b3InLAogICAgICAgICAgICAnLVduby1yZW9yZGVyLWluaXQtbGlzdCcsICctV25vLWRlcHJlY2F0ZWQtZW51bS1lbnVtLWNvbnZlcnNpb24nLAogICAgICAgICAgICAnLVduby11bm5lY2Vzc2FyeS12aXJ0dWFsLXNwZWNpZmllcicsICctSScsIE9VVCwgJy1JJywgUk9PVCAvICcuY2FjaGUveG51LXdvcmsvb3NmbWsnXQpydW4oY29tbWFuZCwgY3dkPXJlY29yZFsnZGlyZWN0b3J5J10pCnJhdyA9IG9iai5yZWFkX2J5dGVzKCkKaW5mbyA9IG1hY2hvKHJhdykKcmVxdWlyZShpbmZvWydraW5kJ10gPT0gMSwgJ1JlcXVpcmUgYWN0dWFsIEFSTTY0IHN1YnR5cGUtMCBNYWNoLU8gb2JqZWN0JykKYnVpbGRfdmVyc2lvbiA9IFtzdHJ1Y3QudW5wYWNrX2Zyb20oJzwySScsIHJhdywgYXQgKyA4KSBmb3IgY21kLCBhdCwgXyBpbiBpbmZvWydjb21tYW5kcyddIGlmIGNtZCA9PSAweDMyXQpyZXF1aXJlKGJ1aWxkX3ZlcnNpb24gPT0gW0RFUExPWU1FTlRdLCAnUmVxdWlyZSB0aGUga2VybmVsIGRlcGxveW1lbnQgdGFyZ2V0JykKc3ltX2F0ID0gbmV4dChhdCBmb3IgY21kLCBhdCwgXyBpbiBpbmZvWydjb21tYW5kcyddIGlmIGNtZCA9PSAyKQphdCwgY291bnQsIHN0cmluZ3MsIF8gPSBzdHJ1Y3QudW5wYWNrX2Zyb20oJzw0SScsIHJhdywgc3ltX2F0ICsgOCkKc3ltYm9scyA9IFtdCmZvciBpIGluIHJhbmdlKGNvdW50KToKICAgIGl4LCBraW5kLCBfLCBfLCBhZGRyZXNzID0gc3RydWN0LnVucGFja19mcm9tKCc8SUJCSFEnLCByYXcsIGF0ICsgaSAqIDE2KQogICAgc3ltYm9scy5hcHBlbmQoKHJhd1tzdHJpbmdzICsgaXg6cmF3LmluZGV4KGInXDAnLCBzdHJpbmdzICsgaXgpXS5kZWNvZGUoKSwgYWRkcmVzcywga2luZCkpCnZ0YWJsZSA9IG5leHQodmEgZm9yIG5hbWUsIHZhLCBfIGluIHN5bWJvbHMgaWYgbmFtZSA9PSAnX19aVFYxOFNoZW5nUGxhdGZvcm1Qb3dlcicpCnJlbG9jYXRpb25zID0ge30KZm9yIHNlZ21lbnQgaW4gaW5mb1snc2VnbWVudHMnXToKICAgIGZvciBzZWN0aW9uIGluIHNlZ21lbnRbJ3NlY3Rpb25zJ106CiAgICAgICAgaWYgc2VjdGlvblsndmEnXSA8PSB2dGFibGUgPCBzZWN0aW9uWyd2YSddICsgc2VjdGlvblsnc2l6ZSddOgogICAgICAgICAgICBhdCwgY291bnQgPSBzdHJ1Y3QudW5wYWNrX2Zyb20oJzwySScsIHJhdywgc2VjdGlvblsnY29tbWFuZF9vZmZzZXQnXSArIDU2KQogICAgICAgICAgICBmb3IgaSBpbiByYW5nZShjb3VudCk6CiAgICAgICAgICAgICAgICBvZmZzZXQsIGJpdHMgPSBzdHJ1Y3QudW5wYWNrX2Zyb20oJzwySScsIHJhdywgYXQgKyBpICogOCkKICAgICAgICAgICAgICAgIGlmIGJpdHMgPj4gMjcgJiAxIGFuZCBiaXRzID4+IDI4ID09IDAgYW5kIGJpdHMgPj4gMjUgJiAzID09IDM6CiAgICAgICAgICAgICAgICAgICAgcmVsb2NhdGlvbnNbc2VjdGlvblsndmEnXSArIG9mZnNldF0gPSBzeW1ib2xzW2JpdHMgJiAweGZmZmZmZl1bMF0KZW50cmllcyA9IFtyZWxvY2F0aW9ucy5nZXQodnRhYmxlICsgMTYgKyBpICogOCkgZm9yIGkgaW4gcmFuZ2UoMzQwKV0KcmVxdWlyZShhbGwoZW50cmllcykgYW5kIHZ0YWJsZSArIDE2ICsgMzQwICogOCBub3QgaW4gcmVsb2NhdGlvbnMsICdFeGFjdCAzNDAtZW50cnkgcHJvdmlkZXIgdGFibGUnKQpyZWZlcmVuY2UgPSBST09UIC8gJ2J1aWxkL3hudS1wcmVsaW5rL25hdGl2ZS1vd25lci11ZnMtcm9vdGF1dGgzLWNhbmRpZGF0ZS5tYWNobycKaWYgbm90IHJlZmVyZW5jZS5leGlzdHMoKToKICAgICMgQnVpbGQgcHJvZHVjdHMgYXJlIHBydW5lZDogYSBsYXRlciBjYW5kaWRhdGUgYnVpbHQgZnJvbSB0aGUgc2FtZSBvcmlnaW5hbCBrZXJuZWxjYWNoZSBoYXMgdGhlIGlkZW50aWNhbCBvcmlnaW5hbAogICAgIyBBcHBsZVBNR1IgY2xhc3MgYW5kIGluaGVyaXRlZCBuYXRpdmUgSU9QTUdSIHNsb3RzOyBldmVyeSBzbG90L3BvaW50ZXIgY2hlY2sgYmVsb3cgc3RpbGwgcnVucyBhZ2FpbnN0IGl0LgogICAgbGF0ZXIgPSBzb3J0ZWQoKFJPT1QgLyAnYnVpbGQveG51LXByZWxpbmsnKS5nbG9iKCduYXRpdmUtb3duZXItdWZzLWNwdS1kZXNrdG9wLSotY2FuZGlkYXRlLm1hY2hvJyksIGtleT1sYW1iZGEgZjogZi5zdGF0KCkuc3RfbXRpbWUpCiAgICByZXF1aXJlKGxhdGVyLCAnTm8gcmVmZXJlbmNlIGNhbmRpZGF0ZSBhdmFpbGFibGUnKQogICAgcmVmZXJlbmNlID0gbGF0ZXJbLTFdCmNhbmRpZGF0ZSA9IHJlZmVyZW5jZS5yZWFkX2J5dGVzKCkKbWV0YSA9IG1hY2hvKGNhbmRpZGF0ZSkKbmF0aXZlX25hbWVzID0ge246IHZhIGZvciB2YSwgbmFtZXMgaW4gZXhwb3J0cyhjYW5kaWRhdGUsIG1ldGEpLml0ZW1zKCkgZm9yIG4gaW4gbmFtZXN9CgoKZGVmIHB0cih2YSk6CiAgICByZXR1cm4gc3RydWN0LnVucGFja19mcm9tKCc8UScsIGNhbmRpZGF0ZSwgYmFja2VkX29mZnNldChtZXRhWydzZWdtZW50cyddLCB2YSwgOCwgbGVuKGNhbmRpZGF0ZSkpKVswXQoKCmJpbmRpbmdzID0geydfX1pOOUFwcGxlUE1HUkMyRVBLMTFPU01ldGFDbGFzcyc6IDB4ZmZmZmZmZjAwNDlmMDAzYywKICAgICAgICAgICAgJ19fWk45QXBwbGVQTUdSRDJFdic6IDB4ZmZmZmZmZjAwNDlmMDE5YywKICAgICAgICAgICAgJ19fWk45QXBwbGVQTUdSMTBnTWV0YUNsYXNzRSc6IDB4ZmZmZmZmZjAwNmFkZjQ5MH0KZm9yIHNsb3QsIG5hbWUgaW4gZW51bWVyYXRlKGVudHJpZXMpOgogICAgaWYgc2xvdCBpbiAoMCwgMSwgNykgb3IgMTY4IDw9IHNsb3QgPCAzNDAgYW5kIHNsb3Qgbm90IGluICgzMjAsIDMyMSk6CiAgICAgICAgcmVxdWlyZSgnMThTaGVuZ1BsYXRmb3JtUG93ZXInIGluIG5hbWUsIGYnT3duIGd1YXJkL2xpZmVjeWNsZSByZXF1aXJlZCBhdCBzbG90IHtzbG90fScpCiAgICBlbGlmIHNsb3QgaW4gKDMyMCwgMzIxKToKICAgICAgICByZXF1aXJlKCc5QXBwbGVQTUdSJyBpbiBuYW1lLCAnT25seSBhY3R1YWwgb3JpZ2luYWwgQU9OIGltcGxlbWVudGF0aW9ucyBpbmhlcml0ZWQnKQogICAgICAgIGJpbmRpbmdzW25hbWVdID0gcHRyKDB4ZmZmZmZmZjAwNWNlMjZkOCArIHNsb3QgKiA4KQogICAgZWxzZToKICAgICAgICByZXF1aXJlKG5hdGl2ZV9uYW1lcy5nZXQobmFtZSkgPT0gcHRyKG5hdGl2ZV9uYW1lc1snX19aVFY2SU9QTUdSJ10gKyAxNiArIHNsb3QgKiA4KSwKICAgICAgICAgICAgICAgIGYnTmF0aXZlIElPUE1HUi9JT1NlcnZpY2UgZW50cnkgZGlmZmVycyBhdCB7c2xvdH0nKQp1bmRlZmluZWQgPSB7biBmb3IgbiwgXywgayBpbiBzeW1ib2xzIGlmIGsgPT0gMSBhbmQgJ0FwcGxlUE1HUicgaW4gbn0KcmVxdWlyZSh1bmRlZmluZWQgPT0gc2V0KGJpbmRpbmdzKSwgJ0FsbCBhbmQgb25seSBhdWRpdGVkIG9yaWdpbmFsIGJhc2UgaW1wb3J0cycpCmJpbmRpbmdzLnVwZGF0ZSh7J19zaGVuZ19vcmlnaW5hbF9wbWdyX251Yl9jcmVhdGUnOiAweGZmZmZmZmYwMDRhMjI1NjgsCiAgICAgICAgICAgICAgICAgJ19zaGVuZ19vcmlnaW5hbF9wbWdyX251Yl9yZWFkJzogMHhmZmZmZmZmMDA0YTI0YWRjLAogICAgICAgICAgICAgICAgICdfc2hlbmdfb3JpZ2luYWxfcG1ncl9udWJfd3JpdGUnOiAweGZmZmZmZmYwMDRhMjMwZWN9KQphc20gPSBPVVQgLyAnb3JpZ2luYWwtYmluZGluZ3MuUycKYXNtLndyaXRlX3RleHQoJycuam9pbihmJy5nbG9ibCB7bmFtZX1cbi5zZXQge25hbWV9LCB7dmE6I3h9XG4nIGZvciBuYW1lLCB2YSBpbiBiaW5kaW5ncy5pdGVtcygpKSkKc2RrID0gcnVuKFsneGNydW4nLCAnLS1zZGsnLCAnaXBob25lb3MnLCAnLS1zaG93LXNkay1wYXRoJ10sIHRleHQ9VHJ1ZSkuc3RyaXAoKQpydW4oWyd4Y3J1bicsICdjbGFuZycsICctdGFyZ2V0JywgVFJJUExFLCAnLWlzeXNyb290Jywgc2RrLCAnLWMnLCBhc20sICctbycsIE9VVCAvICdvcmlnaW5hbC1iaW5kaW5ncy5vJ10pCmxhdGUgPSBPVVQgLyAnU2hlbmdQbGF0Zm9ybVBvd2VyLmxhdGUubycKcnVuKFsnbGx2bS1vYmpjb3B5JywgJy0tcmVtb3ZlLXNlY3Rpb249X19EQVRBLF9fbW9kX2luaXRfZnVuYycsCiAgICAgJy0tZ2xvYmFsaXplLXN5bWJvbD1fX0dMT0JBTF9fc3ViX0lfU2hlbmdQbGF0Zm9ybVBvd2VyLmNwcCcsIG9iaiwgbGF0ZV0pCgoKZGVmIHRleHRfc2VjdGlvbihibG9iKToKICAgIHNlY3Rpb24gPSBuZXh0KHMgZm9yIHNlZyBpbiBtYWNobyhibG9iKVsnc2VnbWVudHMnXSBmb3IgcyBpbiBzZWdbJ3NlY3Rpb25zJ10gaWYgc1snbmFtZSddID09ICdfX3RleHQnKQogICAgcmV0dXJuIGJsb2Jbc2VjdGlvblsnZmlsZW9mZiddOnNlY3Rpb25bJ2ZpbGVvZmYnXSArIHNlY3Rpb25bJ3NpemUnXV0KCgpyZXF1aXJlKHRleHRfc2VjdGlvbihyYXcpID09IHRleHRfc2VjdGlvbihsYXRlLnJlYWRfYnl0ZXMoKSksICdMYXRlIHJlZ2lzdHJhdGlvbiBjYW5ub3QgY2hhbmdlIGluc3RydWN0aW9ucycpCmFyY2hpdmUgPSBPVVQgLyAnbGliU2hlbmdQbGF0Zm9ybVBvd2VyLmEnCmFyY2hpdmUudW5saW5rKG1pc3Npbmdfb2s9VHJ1ZSkKcnVuKFsneGNydW4nLCAnYXInLCAncmNzJywgYXJjaGl2ZSwgbGF0ZSwgT1VUIC8gJ29yaWdpbmFsLWJpbmRpbmdzLm8nXSkKcmVwb3J0ID0geydzb3VyY2Vfc2hhMjU2JzogaGFzaGxpYi5zaGEyNTYoc291cmNlLnJlYWRfYnl0ZXMoKSkuaGV4ZGlnZXN0KCksCiAgICAgICAgICAnYXJjaGl2ZV9zaGEyNTYnOiBoYXNobGliLnNoYTI1NihhcmNoaXZlLnJlYWRfYnl0ZXMoKSkuaGV4ZGlnZXN0KCksCiAgICAgICAgICAnYmluZGluZ3MnOiB7bmFtZTogaGV4KHZhKSBmb3IgbmFtZSwgdmEgaW4gYmluZGluZ3MuaXRlbXMoKX0sICd2aXJ0dWFsX2VudHJpZXMnOiAzNDAsCiAgICAgICAgICAnbW9kZSc6ICdvcHQtaW4gbGlmZWN5Y2xlL3B1YmxpY2F0aW9uL3JlZnVzYWwgaW5zdHJ1bWVudDsgbm90IGEgZnVuY3Rpb25hbCBwb3dlciBiYWNrZW5kJywKICAgICAgICAgICdydW50aW1lX3F1YWxpZmllZCc6IEZhbHNlLCAnb3JpZ2luYWxfZXhlY3V0YWJsZV9tb2RpZmllZCc6IEZhbHNlfQooT1VUIC8gJ2J1aWxkLXJlcG9ydC5qc29uJykud3JpdGVfdGV4dChqc29uLmR1bXBzKHJlcG9ydCwgaW5kZW50PTIpICsgJ1xuJykKcHJpbnQoJ1BBU1M6IG9yZGluYXJ5IEFSTTY0L2lPUzE3IGJ1aWxkOyBleGFjdCBuYXRpdmUgYW5kIG9yaWdpbmFsIGJpbmRpbmdzOyB1bmltcGxlbWVudGVkIHBvd2VyIHNsb3RzIHN0b3AnKQo=
+#!/usr/bin/env python3
+"""Build the opt-in, guarded sheng original-PMGR integration instrument."""
+import hashlib
+import json
+from pathlib import Path
+import struct
+import subprocess
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / 'build/sheng-platform-power'
+OUT.mkdir(parents=True, exist_ok=True)
+sys.path.insert(0, str(ROOT / 'kits/XnuPrelink'))
+from native_prelink import macho, backed_offset, exports
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from kernel_target import DEPLOYMENT, TRIPLE
+
+
+def run(command, **kwargs):
+    return subprocess.check_output([str(v) for v in command], timeout=90, **kwargs)
+
+
+def require(value, message):
+    if not value:
+        raise SystemExit(message)
+
+
+print(run(['python3', ROOT / 'scripts/audit-amfi-pmgr-contract.py'], text=True), end='')
+header = '''// Generated exact storage/slot ABI; private fields stay opaque.
+#pragma once
+#include <IOKit/IOPMGR.h>
+class ApplePMGR : public IOPMGR {
+ OSDeclareAbstractStructors(ApplePMGR)
+ unsigned char originalPrivate[0x4b8a8-sizeof(IOPMGR)];
+public:
+'''
+guards = ''
+for i in range(177, 340):
+    if i == 320:
+        header += ' virtual uint32_t readAon();\n'
+    elif i == 321:
+        header += ' virtual void writeAon(uint64_t);\n'
+    else:
+        header += f' virtual void opaque{i}() = 0;\n'
+        guards += f' void opaque{i}() override {{ unavailable({i}); }}\n'
+header += '};\nstatic_assert(sizeof(ApplePMGR)==0x4b8a8,"Original provider storage");\n'
+(OUT / 'OriginalPMGRABI.h').write_text(header)
+(OUT / 'GuardedPMGRSlots.inc').write_text(guards)
+source = ROOT / 'kits/sheng/ShengPlatformPower.cpp'
+obj = OUT / 'ShengPlatformPower.o'
+record = json.loads((ROOT / 'build/xnu/ios-obj/DEVELOPMENT_ARM64_BCM2837/iokit/DEVELOPMENT/IOPlatformExpert.cpo.json').read_text().strip().rstrip(','))
+command, i = [], 0
+arguments = record['arguments']
+while i < len(arguments):
+    arg = arguments[i]
+    if arg == record['file']:
+        command.append(source)
+    elif arg == '-o':
+        command += ['-o', obj]
+        i += 1
+    elif arg == '-Xclang' and arguments[i + 1].startswith('-W'):
+        i += 1
+    elif not arg.startswith('-W'):
+        command.append(arg)
+    i += 1
+command += ['-Wall', '-Wextra', '-Werror', '-Wno-unused-parameter', '-Wno-c99-designator',
+            '-Wno-reorder-init-list', '-Wno-deprecated-enum-enum-conversion',
+            '-Wno-unnecessary-virtual-specifier', '-I', OUT, '-I', ROOT / '.cache/xnu-work/osfmk']
+run(command, cwd=record['directory'])
+raw = obj.read_bytes()
+info = macho(raw)
+require(info['kind'] == 1, 'Require actual ARM64 subtype-0 Mach-O object')
+build_version = [struct.unpack_from('<2I', raw, at + 8) for cmd, at, _ in info['commands'] if cmd == 0x32]
+require(build_version == [DEPLOYMENT], 'Require the kernel deployment target')
+sym_at = next(at for cmd, at, _ in info['commands'] if cmd == 2)
+at, count, strings, _ = struct.unpack_from('<4I', raw, sym_at + 8)
+symbols = []
+for i in range(count):
+    ix, kind, _, _, address = struct.unpack_from('<IBBHQ', raw, at + i * 16)
+    symbols.append((raw[strings + ix:raw.index(b'\0', strings + ix)].decode(), address, kind))
+vtable = next(va for name, va, _ in symbols if name == '__ZTV18ShengPlatformPower')
+relocations = {}
+for segment in info['segments']:
+    for section in segment['sections']:
+        if section['va'] <= vtable < section['va'] + section['size']:
+            at, count = struct.unpack_from('<2I', raw, section['command_offset'] + 56)
+            for i in range(count):
+                offset, bits = struct.unpack_from('<2I', raw, at + i * 8)
+                if bits >> 27 & 1 and bits >> 28 == 0 and bits >> 25 & 3 == 3:
+                    relocations[section['va'] + offset] = symbols[bits & 0xffffff][0]
+entries = [relocations.get(vtable + 16 + i * 8) for i in range(340)]
+require(all(entries) and vtable + 16 + 340 * 8 not in relocations, 'Exact 340-entry provider table')
+reference = ROOT / 'build/xnu-prelink/native-owner-ufs-rootauth3-candidate.macho'
+if not reference.exists():
+    # Build products are pruned: a later candidate built from the same original kernelcache has the identical original
+    # ApplePMGR class and inherited native IOPMGR slots; every slot/pointer check below still runs against it.
+    later = sorted((ROOT / 'build/xnu-prelink').glob('native-owner-ufs-cpu-desktop-*-candidate.macho'), key=lambda f: f.stat().st_mtime)
+    require(later, 'No reference candidate available')
+    reference = later[-1]
+candidate = reference.read_bytes()
+meta = macho(candidate)
+native_names = {n: va for va, names in exports(candidate, meta).items() for n in names}
+
+
+def ptr(va):
+    return struct.unpack_from('<Q', candidate, backed_offset(meta['segments'], va, 8, len(candidate)))[0]
+
+
+bindings = {'__ZN9ApplePMGRC2EPK11OSMetaClass': 0xfffffff0049f003c,
+            '__ZN9ApplePMGRD2Ev': 0xfffffff0049f019c,
+            '__ZN9ApplePMGR10gMetaClassE': 0xfffffff006adf490}
+for slot, name in enumerate(entries):
+    if slot in (0, 1, 7) or 168 <= slot < 340 and slot not in (320, 321):
+        require('18ShengPlatformPower' in name, f'Own guard/lifecycle required at slot {slot}')
+    elif slot in (320, 321):
+        require('9ApplePMGR' in name, 'Only actual original AON implementations inherited')
+        bindings[name] = ptr(0xfffffff005ce26d8 + slot * 8)
+    else:
+        require(native_names.get(name) == ptr(native_names['__ZTV6IOPMGR'] + 16 + slot * 8),
+                f'Native IOPMGR/IOService entry differs at {slot}')
+undefined = {n for n, _, k in symbols if k == 1 and 'ApplePMGR' in n}
+require(undefined == set(bindings), 'All and only audited original base imports')
+bindings.update({'_sheng_original_pmgr_nub_create': 0xfffffff004a22568,
+                 '_sheng_original_pmgr_nub_read': 0xfffffff004a24adc,
+                 '_sheng_original_pmgr_nub_write': 0xfffffff004a230ec})
+asm = OUT / 'original-bindings.S'
+asm.write_text(''.join(f'.globl {name}\n.set {name}, {va:#x}\n' for name, va in bindings.items()))
+sdk = run(['xcrun', '--sdk', 'iphoneos', '--show-sdk-path'], text=True).strip()
+run(['xcrun', 'clang', '-target', TRIPLE, '-isysroot', sdk, '-c', asm, '-o', OUT / 'original-bindings.o'])
+late = OUT / 'ShengPlatformPower.late.o'
+run(['llvm-objcopy', '--remove-section=__DATA,__mod_init_func',
+     '--globalize-symbol=__GLOBAL__sub_I_ShengPlatformPower.cpp', obj, late])
+
+
+def text_section(blob):
+    section = next(s for seg in macho(blob)['segments'] for s in seg['sections'] if s['name'] == '__text')
+    return blob[section['fileoff']:section['fileoff'] + section['size']]
+
+
+require(text_section(raw) == text_section(late.read_bytes()), 'Late registration cannot change instructions')
+archive = OUT / 'libShengPlatformPower.a'
+archive.unlink(missing_ok=True)
+run(['xcrun', 'ar', 'rcs', archive, late, OUT / 'original-bindings.o'])
+report = {'source_sha256': hashlib.sha256(source.read_bytes()).hexdigest(),
+          'archive_sha256': hashlib.sha256(archive.read_bytes()).hexdigest(),
+          'bindings': {name: hex(va) for name, va in bindings.items()}, 'virtual_entries': 340,
+          'mode': 'opt-in lifecycle/publication/refusal instrument; not a functional power backend',
+          'runtime_qualified': False, 'original_executable_modified': False}
+(OUT / 'build-report.json').write_text(json.dumps(report, indent=2) + '\n')
+print('PASS: ordinary ARM64/iOS17 build; exact native and original bindings; unimplemented power slots stop')

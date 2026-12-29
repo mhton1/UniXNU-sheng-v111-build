@@ -1,1 +1,200 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gVGhlIHNoZW5nIGJvYXJkJ3Mgd2FsbCBjbG9jayBmb3IgdGhlIHBsYXRmb3JtIGV4cGVydCAoQXJtRFRQbGF0Zm9ybSBhcm1kdF9wbGF0Zm9ybV9jbG9ja19yZWdpc3RlcjogYSByZWFkIGZ1bmN0aW9uIHRoZSBrZXJuZWwKLy8gY2FsbHMgd2hlbiBpdCBpbml0aWFsaXNlcyB0aGUgY2FsZW5kYXIgYW5kIGF0IHdha2UsIGFuZCBhIHNldCBmdW5jdGlvbiBpdCBjYWxscyB3aGVuZXZlciB0aGUgc3lzdGVtIHNldHMgdGhlIHRpbWUpLgovLyBXYWxsIHRpbWUgaXMgdGhlIFBNSzg1NTAgc2Vjb25kcyBjb3VudGVyIHBsdXMgYW4gb2Zmc2V0OyBCb2FyZENsb2NrLmggaGFzIHRoZSByZWdpc3RlcnMsIHRoZWlyIHNvdXJjZXMgYW5kIHRoZSBhcml0aG1ldGljLgovLwovLyBXaGF0IGlzIGtub3duIGFib3V0IHRoZSBoYXJkd2FyZSAoYm9vdCBsb2dzIG9mIG1hY09TIHJ1bnMgNTMgdG8gNjEsIHRoZSBbcG1pYyBydGNdIGFuZCBbcmVzZXRdIHJvd3MpOiB0aGUgY291bnRlciBpcyBlbmFibGVkIGFuZAovLyBhZHZhbmNlcyBvbmUgcGVyIHNlY29uZDsgaXQga2VwdCBjb3VudGluZyB0aHJvdWdoIHRoZSB3YXJtIHJlc3RhcnRzIGJldHdlZW4gcnVucyA1MywgNTQgYW5kIDU1IGFuZCBiZXR3ZWVuIHJ1bnMgNTYgYW5kIDYxICh0aW1lZAovLyByZXN0YXJ0cywgYSBwYW5pYyByZXN0YXJ0LCB0aGUgYm9vdHMgb2YgdGhlIGxvZyByZWFkZXIgaW4gYmV0d2VlbiksIGFuZCBzdGFydGVkIGFnYWluIGZyb20gMCBvbmNlLCB3aGVuIHJ1biA1NSB3YXMgZW5kZWQgYnkgYQovLyByZXN0YXJ0IGZvcmNlZCB3aXRoIHRoZSBrZXlzOyB0aGUgU0RBTSB0aGF0IGhvbGRzIHRoZSBvZmZzZXQgY2VsbCBiZWxvbmdzIHRvIHRoaXMgZXhlY3V0aW9uIGVudmlyb25tZW50IChvd25lciAwKSBhbmQgaXRzIHJlYm9vdAovLyByZWFzb24gYnl0ZSBpcyB3cml0dGVuIGZyb20gaGVyZSBhdCBldmVyeSByZXN0YXJ0IGludG8gdGhlIGJvb3QgbG9hZGVyLiBXaGF0IGlzIG5vdCBrbm93bjogd2hldGhlciB0aGUgZm91ciBieXRlcyBhdCAweGJjIGFyZQovLyBmcmVlIG9uIHRoaXMgZmlybXdhcmUsIHdoZXRoZXIgdGhleSBzdXJ2aXZlIHRoZSByZXN0YXJ0IHRoYXQgemVyb2VzIHRoZSBjb3VudGVyLCBhbmQgd2hhdCBhIHBvd2VyLW9mZiBkb2VzIHRvIGVpdGhlci4gU28gdGhlIGNsb2NrCi8vIGRvZXMgbm90aGluZyB1bmxlc3MgdGhlIGJvb3QgYXJndW1lbnQgYXNrczoKLy8gICBib2FyZC1jbG9jaz08Yml0cz4sIGRlZmF1bHQgMAovLyAgICAgYW55IGJpdCAgICBtZWFzdXJlOiByZWFkIHRoZSBjb3VudGVyIGFuZCB0aGUgY2VsbCB3aGVuIHRoZSBrZXJuZWwgYXNrcyBmb3IgdGhlIHRpbWUgYW5kIHdoZW4gdGhlIHN5c3RlbSBzZXRzIGl0LCBrZWVwIHRoZSBvZmZzZXQKLy8gICAgICAgICAgICAgICAgaW4gbWVtb3J5IChhIGxhdGVyIHJlYWQsIGF0IHdha2UsIHRoZW4gYW5zd2VycyksIGFuZCBzaG93IGV2ZXJ5dGhpbmcgaW4gdGhlIGJvb3QgbG9nJ3MgW2JvYXJkIGNsb2NrXSByb3cuIFJlYWQgb25seTsKLy8gICAgICAgICAgICAgICAgYm9hcmQtY2xvY2s9MSBpcyB0aGlzIGFsb25lLgovLyAgICAgYml0IDEgKDIpICBzdGFydCB0aGUgY2FsZW5kYXIgZnJvbSB0aGUgY291bnRlciBwbHVzIHRoZSBzdG9yZWQgb2Zmc2V0IHdoZW4gdGhlIGNlbGwgaG9sZHMgb25lLiBUaGUgcGxhdGZvcm0gZXhwZXJ0IHN0aWxsIG5ldmVyCi8vICAgICAgICAgICAgICAgIHN0YXJ0cyBiZWZvcmUgdGhlIGtlcm5lbCdzIGJ1aWxkIGRhdGUuCi8vICAgICBiaXQgMiAoNCkgIHdoZW4gdGhlIHN5c3RlbSBzZXRzIHRoZSB0aW1lLCBzdG9yZSB0aGUgbmV3IG9mZnNldCBpbiB0aGUgY2VsbC4gV3JpdHRlbiBvbmx5IHdoZW4gdGhpcyBleGVjdXRpb24gZW52aXJvbm1lbnQgb3ducwovLyAgICAgICAgICAgICAgICB0aGUgU0RBTSBhbmQgdGhlIGNlbGwgaXMgZW1wdHkgb3IgYWxyZWFkeSBob2xkcyBhbiBvZmZzZXQgKEJvYXJkQ2xvY2suaCBiY19jZWxsKSwgaW4gb25lIHRyYW5zZmVyLCBhbmQgcmVhZCBiYWNrLgovLyBXaXRoIDAgdGhlIGhvb2tzIGFyZSByZWdpc3RlcmVkIGJ1dCB0b3VjaCBubyBoYXJkd2FyZTogdGhlIGNhbGVuZGFyIHN0YXJ0cyBhdCB0aGUgYnVpbGQgZGF0ZSBhcyBiZWZvcmUsIGFuZCB0aGUgcm93IG9ubHkgY291bnRzCi8vIHRoZSB0aW1lcyB0aGUgc3lzdGVtIHNldCB0aGUgY2xvY2suCi8vIEEgc3RvcmVkIG9mZnNldCB3aXRoIGEgY291bnRlciB0aGF0IHJlc3RhcnRlZCBnaXZlcyBhIHRpbWUgaW4gdGhlIHBhc3QgKGJ5IHRoZSBjb3VudGVyJ3MgdmFsdWUgYXQgdGhlIHJlc3RhcnQpLCBuZXZlciBpbiB0aGUKLy8gZnV0dXJlOyB0aGUgbmV4dCB0aW1lIHRoZSBzeXN0ZW0gc2V0cyB0aGUgY2xvY2ssIHRoZSBvZmZzZXQgaXMgY29ycmVjdGVkLgovLwovLyBUaGUgY2xvY2sgcmVnaXN0ZXJzIGZyb20gYSBzdGF0aWMgaW5pdGlhbGlzZXIsIGJlY2F1c2UgdGhlIGtlcm5lbCByZWFkcyB0aGUgdGltZSAoYnNkX2luaXQsIElPS2l0SW5pdGlhbGl6ZVRpbWUpIGJlZm9yZSB0aGUgYm9hcmQKLy8gcHJvYmVzIHJ1bi4gVGhlIGFyYml0ZXIgaXMgbWFwcGVkIHRoZSBmaXJzdCB0aW1lIGEgaG9vayBuZWVkcyBpdC4gVGhlIGJvb3QgbG9nIHNhbXBsZXMgdGhlIHNhbWUgdHdvIHBlcmlwaGVyYWxzIHRocm91Z2ggdGhlIHNhbWUKLy8gb2JzZXJ2ZXIgY2hhbm5lbHMgKFdpZmlQcm9iZS5jcHAgc2hlbmdfY2hhcmdlcl9wbWljX3NhbXBsZSk7IHRoZSBzdGFibGUgcmVhZHMgb2YgQm9hcmRDbG9jay5oIGtlZXAgYSB0cmFuc2ZlciBvZiB0aGF0IHNhbXBsZXIKLy8gZnJvbSBiZWluZyB0YWtlbiBmb3IgdGhpcyBjb2RlJ3MgYW5zd2VyLgojaW5jbHVkZSA8SU9LaXQvSU9MaWIuaD4KI2luY2x1ZGUgPElPS2l0L0lPTWVtb3J5RGVzY3JpcHRvci5oPgojaW5jbHVkZSA8SU9LaXQvSU9EZXZpY2VNZW1vcnkuaD4KI2luY2x1ZGUgPHBleHBlcnQvcGV4cGVydC5oPgojaW5jbHVkZSAiQm9hcmRDbG9jay5oIgoKZXh0ZXJuICJDIiB7Ci8vIEFybURUUGxhdGZvcm0uIEVpdGhlciBmdW5jdGlvbiBtYXkgYmUgbnVsbC4Kdm9pZCBhcm1kdF9wbGF0Zm9ybV9jbG9ja19yZWdpc3RlcihpbnQgKCpyZWFkKSh1aW50NjRfdCAqc2Vjb25kcyksIHZvaWQgKCpzZXQpKHVpbnQ2NF90IHNlY29uZHMpKSBfX2F0dHJpYnV0ZV9fKCh3ZWFrX2ltcG9ydCkpOwovLyBbMF0gc3RhdGUgYml0cyAoMSByZWdpc3RlcmVkLCAyIGFyYml0ZXIgbWFwcGVkLCA0IHRoZSBrZXJuZWwgYXNrZWQgZm9yIHRoZSB0aW1lLCA4IHRoZSBzeXN0ZW0gc2V0IHRoZSB0aW1lLCAweDEwIHRoZSBhcmJpdGVyIGlzCi8vIG5vdCB0aGUgbGF5b3V0IHRoaXMgY29kZSBrbm93cyBvciBkaWQgbm90IG1hcCksIFsxXSB0aGUgYm9hcmQtY2xvY2sgYXJndW1lbnQsIFsyXSB0aGUgY2xvY2sncyBBUElEIHwgb3duZXIgPDwgMTYgKEFQSUQgMHhmZmZmOgovLyB0aGUgYXJiaXRlciBtYXBzIG5vIHN1Y2ggcGVyaXBoZXJhbCksIFszXSB0aGUgc2FtZSBmb3IgdGhlIFNEQU0sIFs0XSByZXN1bHQgb2YgdGhlIGZpcnN0IHJlYWQgZm9yIHRoZSBrZXJuZWwgKEJvYXJkQ2xvY2suaCByZXN1bHRzLAovLyAweGZmIG5vdCB0cmllZCksIFs1XSB0aGUgY291bnRlciB0aGVuLCBbNl0gdGhlIGNlbGwgdGhlbiwgWzddIHRoZSBzZWNvbmRzIGdpdmVuIHRvIHRoZSBrZXJuZWwgKDAgbm9uZSksIFs4XSB0aW1lcyB0aGUgc3lzdGVtIHNldAovLyB0aGUgY2xvY2ssIFs5XSB0aGUgc2Vjb25kcyBvZiB0aGUgbGFzdCBzZXQsIFsxMF0gdGhlIGNvdW50ZXIgdGhlbiwgWzExXSB0aGUgb2Zmc2V0IGZvciBpdCwgWzEyXSByZXN1bHQgb2YgdGhlIGxhc3Qgc3RvcmUgKDAgc3RvcmVkLAovLyAxMCB0aGUgY2VsbCBhbHJlYWR5IGhlbGQgaXQsIDB4ZmYgbm90IHRyaWVkKSwgWzEzXSB0aGUgY2VsbCBhZnRlciBpdCwgWzE0XSBzdG9yZXMgZG9uZSwgWzE1XSB0aGUgbmV3IG9mZnNldCBsZXNzIHRoZSBjZWxsIGJlZm9yZQovLyB0aGUgbGFzdCBzZXQgKHNpZ25lZCBzZWNvbmRzOiBob3cgZmFyIHRoZSBzdG9yZWQgY2xvY2sgd2FzIG9mZjsgMCB3aGVuIHRoZSBjZWxsIGhlbGQgbm8gb2Zmc2V0KS4Kdm9sYXRpbGUgdWludDMyX3QgbmF0aXZlX2JvYXJkX2Nsb2NrWzE2XTsKdm9pZCBzaGVuZ19ib2FyZF9jbG9ja19wcm9iZSh2b2lkKTsKdW5zaWduZWQgc2hlbmdfYm9hcmRfY2xvY2tfcm93KGNoYXIgKnJvdywgdW5zaWduZWQgc2l6ZSk7Cn0KCm5hbWVzcGFjZSB7CmNvbnN0ZXhwciB1aW50NjRfdCBrU3BtaUNvcmUgPSAweGM0MDAwMDAsIGtTcG1pT2JzID0gMHhjNDQwMDAwLCBrU3BtaUNobiA9IDB4YzUwMDAwMCwga1NwbWlDbmZnID0gMHhjNDJkMDAwOwplbnVtIDogdWludDMyX3Qge2tVc2VTdG9yZWQgPSAyLCBrU3RvcmUgPSA0fTsKZW51bSA6IHVpbnQzMl90IHtrUmVnaXN0ZXJlZCA9IDEsIGtNYXBwZWQgPSAyLCBrQXNrZWQgPSA0LCBrV2FzU2V0ID0gOCwga05vQXJiaXRlciA9IDB4MTB9OwoKc3RydWN0IFdpbmRvdyB7SU9NZW1vcnlNYXAgKm1hcDsgdm9sYXRpbGUgdWludDMyX3QgKnZhO307CldpbmRvdyBnQ29yZSwgZ0NuZmcsIGdPYnMsIGdDaGFubmVsOyAgICAgIC8vIGdDaGFubmVsOiB0aGUgU0RBTSdzIHdyaXRlIGNoYW5uZWwgb25seQpicl9hcmJpdGVyIGdBcmJpdGVyOwppbnQgZ1J0YyA9IC0xLCBnU2RhbSA9IC0xLCBnUnRjT3duZXIgPSAtMSwgZ1NkYW1Pd25lciA9IC0xOwp1aW50MzJfdCBnTW9kZTsKYm9vbCBnTW9kZVJlYWQsIGdPcGVuZWQ7CnVpbnQzMl90IGdPZmZzZXQ7ICAgICAgICAgICAgICAgICAgICAgICAgIC8vIHRoZSBvZmZzZXQgaW4gbWVtb3J5OiAwIG5vbmUKdm9sYXRpbGUgdWludDhfdCBnQnVzeTsKCnZvaWQgZmxhZyh1aW50MzJfdCBiaXQpIHtuYXRpdmVfYm9hcmRfY2xvY2tbMF0gPSBuYXRpdmVfYm9hcmRfY2xvY2tbMF0gfCBiaXQ7fQoKYm9vbCBtYXBXaW5kb3coV2luZG93ICZ3LCB1aW50NjRfdCBiYXNlLCB1aW50NjRfdCBzaXplKSB7CiAgICBJT0RldmljZU1lbW9yeSAqbWVtb3J5ID0gSU9EZXZpY2VNZW1vcnk6OndpdGhSYW5nZShiYXNlLCBzaXplKTsKICAgIHcubWFwID0gbWVtb3J5ID8gbWVtb3J5LT5tYXAoa0lPTWFwQW55d2hlcmUgfCBrSU9NYXBJbmhpYml0Q2FjaGUpIDogbnVsbHB0cjsKICAgIGlmIChtZW1vcnkpIG1lbW9yeS0+cmVsZWFzZSgpOwogICAgdy52YSA9IHcubWFwID8gcmVpbnRlcnByZXRfY2FzdDx2b2xhdGlsZSB1aW50MzJfdCAqPih3Lm1hcC0+Z2V0VmlydHVhbEFkZHJlc3MoKSkgOiBudWxscHRyOwogICAgcmV0dXJuIHcudmEgIT0gbnVsbHB0cjsKfQoKdWludDMyX3QgY2xvY2tNb2RlKCkgewogICAgaWYgKCFnTW9kZVJlYWQpIHsKICAgICAgICB1aW50MzJfdCB2YWx1ZSA9IDA7CiAgICAgICAgUEVfcGFyc2VfYm9vdF9hcmduKCJib2FyZC1jbG9jayIsICZ2YWx1ZSwgc2l6ZW9mKHZhbHVlKSk7CiAgICAgICAgZ01vZGUgPSB2YWx1ZTsKICAgICAgICBnTW9kZVJlYWQgPSB0cnVlOwogICAgICAgIG5hdGl2ZV9ib2FyZF9jbG9ja1sxXSA9IHZhbHVlOwogICAgICAgIG5hdGl2ZV9ib2FyZF9jbG9ja1s0XSA9IEJDX05PVF9UUklFRDsKICAgICAgICBuYXRpdmVfYm9hcmRfY2xvY2tbMTJdID0gQkNfTk9UX1RSSUVEOwogICAgfQogICAgcmV0dXJuIGdNb2RlOwp9CgovLyBUaGUgaG9va3MgYXJlIHJhcmUgYW5kIHNob3J0OyBvbmUgd2FpdHMgYnJpZWZseSBmb3IgdGhlIG90aGVyIGluc3RlYWQgb2Ygc2xlZXBpbmcsIGFuZCBnaXZlcyB1cCByYXRoZXIgdGhhbiBibG9jayB0aGUgY2FsbGVyLgpib29sIGVudGVyKCkgewogICAgZm9yICh1bnNpZ25lZCBpID0gMDsgaSA8IDIwMDA7ICsraSkgewogICAgICAgIGlmICghX19hdG9taWNfdGVzdF9hbmRfc2V0KCZnQnVzeSwgX19BVE9NSUNfQUNRVUlSRSkpIHJldHVybiB0cnVlOwogICAgICAgIElPRGVsYXkoMTApOwogICAgfQogICAgcmV0dXJuIGZhbHNlOwp9CnZvaWQgbGVhdmUoKSB7X19hdG9taWNfY2xlYXIoJmdCdXN5LCBfX0FUT01JQ19SRUxFQVNFKTt9CgovLyBNYXBzIHRoZSBhcmJpdGVyIGFuZCBmaW5kcyB0aGUgdHdvIHBlcmlwaGVyYWxzLCBvbmNlLiBUaGUgd3JpdGUgY2hhbm5lbCBpcyBtYXBwZWQgb25seSB3aGVuIHN0b3JpbmcgaXMgYXNrZWQgZm9yIGFuZCBhbGxvd2VkLgpib29sIG9wZW5BcmJpdGVyKCkgewogICAgaWYgKGdPcGVuZWQpIHJldHVybiBnUnRjID49IDA7CiAgICBnT3BlbmVkID0gdHJ1ZTsKICAgIGdBcmJpdGVyLmVlID0gMDsKICAgIGlmICghbWFwV2luZG93KGdDb3JlLCBrU3BtaUNvcmUsIDB4MzAwMCkgfHwgIW1hcFdpbmRvdyhnQ25mZywga1NwbWlDbmZnLCAweDQwMDApKSB7ZmxhZyhrTm9BcmJpdGVyKTsgcmV0dXJuIGZhbHNlO30KICAgIGdBcmJpdGVyLmNvcmUgPSBnQ29yZS52YTsKICAgIGdBcmJpdGVyLmNuZmcgPSBnQ25mZy52YTsKICAgIGNvbnN0IHVpbnQzMl90IHZlcnNpb24gPSBnQ29yZS52YVswXSwgYXBpZHMgPSBnQ29yZS52YVtCUl9GRUFUVVJFUyAvIDRdICYgQlJfRkVBVFVSRVNfQVBJRFNfTUFTSzsKICAgIGlmICh2ZXJzaW9uIDwgQlJfVkVSU0lPTl9WN19NSU4gfHwgdmVyc2lvbiA+PSBCUl9WRVJTSU9OX1Y4X01JTiB8fCAhYXBpZHMgfHwgYXBpZHMgPiAxMDI0IHx8CiAgICAgICAgIW1hcFdpbmRvdyhnT2JzLCBrU3BtaU9icywgKCh1aW50NjRfdClCUl9PQlNfQVBJRF9TVFJJREUgKiBhcGlkcyArIDB4ZmZmKSAmIH4weGZmZnVsbCkpIHtmbGFnKGtOb0FyYml0ZXIpOyByZXR1cm4gZmFsc2U7fQogICAgZ1J0YyA9IGJjX2ZpbmQoJmdBcmJpdGVyLCBhcGlkcywgQkNfUlRDX1BQSUQsICZnUnRjT3duZXIpOwogICAgZ1NkYW0gPSBiY19maW5kKCZnQXJiaXRlciwgYXBpZHMsIEJDX1NEQU1fUFBJRCwgJmdTZGFtT3duZXIpOwogICAgbmF0aXZlX2JvYXJkX2Nsb2NrWzJdID0gZ1J0YyA8IDAgPyAweGZmZmYgOiAodWludDMyX3QpZ1J0YyB8ICh1aW50MzJfdClnUnRjT3duZXIgPDwgMTY7CiAgICBuYXRpdmVfYm9hcmRfY2xvY2tbM10gPSBnU2RhbSA8IDAgPyAweGZmZmYgOiAodWludDMyX3QpZ1NkYW0gfCAodWludDMyX3QpZ1NkYW1Pd25lciA8PCAxNjsKICAgIGlmICgoZ01vZGUgJiBrU3RvcmUpICYmIGdTZGFtID49IDAgJiYgZ1NkYW1Pd25lciA9PSBnQXJiaXRlci5lZSkKICAgICAgICBtYXBXaW5kb3coZ0NoYW5uZWwsIGtTcG1pQ2huICsgKHVpbnQ2NF90KUJSX0NITkxfQVBJRF9TVFJJREUgKiAodWludDMyX3QpZ1NkYW0sIEJSX0NITkxfQVBJRF9TVFJJREUpOwogICAgZmxhZyhrTWFwcGVkKTsKICAgIHJldHVybiBnUnRjID49IDA7Cn0KCi8vIFRoZSB0aW1lIGZvciB0aGUga2VybmVsOiAwIHdpdGggKnNlY29uZHMgc2V0LCBvciBub256ZXJvIHdoZW4gdGhpcyBjbG9jayBoYXMgbm9uZSAodGhlIHBsYXRmb3JtIGV4cGVydCB0aGVuIHVzZXMgaXRzIGZsb29yKS4KaW50IGNsb2NrUmVhZCh1aW50NjRfdCAqc2Vjb25kcykgewogICAgY29uc3QgdWludDMyX3QgbSA9IGNsb2NrTW9kZSgpOwogICAgZmxhZyhrQXNrZWQpOwogICAgaWYgKCFtIHx8ICFzZWNvbmRzIHx8ICFlbnRlcigpKSByZXR1cm4gMTsKICAgIGNvbnN0IGJvb2wgZmlyc3QgPSBuYXRpdmVfYm9hcmRfY2xvY2tbNF0gPT0gQkNfTk9UX1RSSUVEOwogICAgdWludDMyX3QgY291bnRlciA9IDAsIGNlbGwgPSAwOwogICAgdWludDY0X3Qgbm93ID0gMDsKICAgIGludCByYyA9IG9wZW5BcmJpdGVyKCkgPyBiY19jb3VudGVyKGdPYnMudmEsICZnQXJiaXRlciwgZ1J0YywgJmNvdW50ZXIpIDogMTsKICAgIGlmICghcmMgJiYgZ09mZnNldCkgewogICAgICAgIC8vIHRoZSBzeXN0ZW0gaGFzIHNldCB0aGUgdGltZSBzaW5jZSBib290OiBpdHMgb2Zmc2V0IGlzIHRoZSBuZXdlc3QKICAgICAgICByYyA9IGJjX3RpbWUoY291bnRlciwgZ09mZnNldCwgJm5vdyk7CiAgICB9IGVsc2UgaWYgKCFyYykgewogICAgICAgIHJjID0gZ1NkYW0gPCAwID8gMSA6IGJjX3JlYWRfc3RhYmxlKGdPYnMudmEsICZnQXJiaXRlciwgZ1NkYW0sIEJDX09GRlNFVF9DRUxMLCA0LCAmY2VsbCk7CiAgICAgICAgaWYgKCFyYykgcmMgPSBiY19jZWxsKGNvdW50ZXIsIGNlbGwsIFVJTlQzMl9NQVgpOwogICAgICAgIGlmICghcmMpIHJjID0gYmNfdGltZShjb3VudGVyLCBjZWxsLCAmbm93KTsKICAgICAgICBpZiAoIXJjICYmICEobSAmIGtVc2VTdG9yZWQpKSBub3cgPSAwOyAgIC8vIG1lYXN1cmVkLCBub3QgdXNlZAogICAgfQogICAgaWYgKGZpcnN0KSB7CiAgICAgICAgbmF0aXZlX2JvYXJkX2Nsb2NrWzVdID0gY291bnRlcjsKICAgICAgICBuYXRpdmVfYm9hcmRfY2xvY2tbNl0gPSBjZWxsOwogICAgICAgIG5hdGl2ZV9ib2FyZF9jbG9ja1s0XSA9ICh1aW50MzJfdClyYzsKICAgICAgICBuYXRpdmVfYm9hcmRfY2xvY2tbN10gPSAodWludDMyX3Qpbm93OwogICAgfQogICAgbGVhdmUoKTsKICAgIGlmIChyYyB8fCAhbm93KSByZXR1cm4gMTsKICAgICpzZWNvbmRzID0gbm93OwogICAgcmV0dXJuIDA7Cn0KCi8vIFRoZSBzeXN0ZW0gc2V0IHRoZSB0aW1lOiB0aGUgb2Zmc2V0IHRoYXQgbWFrZXMgdGhlIGNvdW50ZXIgcmVhZCBhcyB0aGF0IHRpbWUsIGtlcHQgaW4gbWVtb3J5IGFuZCwgd2hlbiBhc2tlZCwgaW4gdGhlIGNlbGwuCnZvaWQgY2xvY2tTZXQodWludDY0X3Qgc2Vjb25kcykgewogICAgY29uc3QgdWludDMyX3QgbSA9IGNsb2NrTW9kZSgpOwogICAgZmxhZyhrV2FzU2V0KTsKICAgIG5hdGl2ZV9ib2FyZF9jbG9ja1s4XSA9IG5hdGl2ZV9ib2FyZF9jbG9ja1s4XSArIDE7CiAgICBuYXRpdmVfYm9hcmRfY2xvY2tbOV0gPSAodWludDMyX3Qpc2Vjb25kczsKICAgIGlmICghbSB8fCAhZW50ZXIoKSkgcmV0dXJuOwogICAgdWludDMyX3QgY291bnRlciA9IDAsIG9mZnNldCA9IDAsIGNlbGwgPSAwOwogICAgaW50IHJjID0gb3BlbkFyYml0ZXIoKSA/IGJjX2NvdW50ZXIoZ09icy52YSwgJmdBcmJpdGVyLCBnUnRjLCAmY291bnRlcikgOiAxOwogICAgbmF0aXZlX2JvYXJkX2Nsb2NrWzEwXSA9IGNvdW50ZXI7CiAgICBpZiAoIXJjKSByYyA9IGJjX29mZnNldChzZWNvbmRzLCBjb3VudGVyLCAmb2Zmc2V0KTsKICAgIG5hdGl2ZV9ib2FyZF9jbG9ja1sxMV0gPSBvZmZzZXQ7CiAgICBpZiAocmMpIHtsZWF2ZSgpOyByZXR1cm47fQogICAgZ09mZnNldCA9IG9mZnNldDsKICAgIGlmIChnU2RhbSA+PSAwICYmICFiY19yZWFkX3N0YWJsZShnT2JzLnZhLCAmZ0FyYml0ZXIsIGdTZGFtLCBCQ19PRkZTRVRfQ0VMTCwgNCwgJmNlbGwpKSB7CiAgICAgICAgY29uc3QgaW50IGhlbGQgPSBiY19jZWxsKGNvdW50ZXIsIGNlbGwsIHNlY29uZHMgKyBCQ19TRVRfQkFDSyk7CiAgICAgICAgbmF0aXZlX2JvYXJkX2Nsb2NrWzEzXSA9IGNlbGw7CiAgICAgICAgbmF0aXZlX2JvYXJkX2Nsb2NrWzE1XSA9IGhlbGQgPT0gQkNfT0sgPyBvZmZzZXQgLSBjZWxsIDogMDsKICAgICAgICBpZiAobSAmIGtTdG9yZSkgewogICAgICAgICAgICB1aW50MzJfdCBhZnRlciA9IGNlbGw7CiAgICAgICAgICAgIGNvbnN0IGludCBzdG9yZWQgPSBoZWxkID09IEJDX0ZPUkVJR04gPyBCQ19GT1JFSUdOIDogY2VsbCA9PSBvZmZzZXQgPyBCQ19DVVJSRU5UIDogZ1NkYW1Pd25lciAhPSBnQXJiaXRlci5lZSA/IEJDX05PVF9PV05FUiA6CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAhZ0NoYW5uZWwudmEgPyAxIDogYmNfc3RvcmUoZ09icy52YSwgZ0NoYW5uZWwudmEsICZnQXJiaXRlciwgZ1NkYW0sIGdTZGFtT3duZXIsIG9mZnNldCwgJmFmdGVyKTsKICAgICAgICAgICAgbmF0aXZlX2JvYXJkX2Nsb2NrWzEyXSA9ICh1aW50MzJfdClzdG9yZWQ7CiAgICAgICAgICAgIG5hdGl2ZV9ib2FyZF9jbG9ja1sxM10gPSBhZnRlcjsKICAgICAgICAgICAgaWYgKHN0b3JlZCA9PSBCQ19PSykgbmF0aXZlX2JvYXJkX2Nsb2NrWzE0XSA9IG5hdGl2ZV9ib2FyZF9jbG9ja1sxNF0gKyAxOwogICAgICAgIH0KICAgIH0KICAgIGxlYXZlKCk7Cn0KCnZvaWQgcmVnaXN0ZXJDbG9jaygpIHsKICAgIGlmICgobmF0aXZlX2JvYXJkX2Nsb2NrWzBdICYga1JlZ2lzdGVyZWQpIHx8ICFhcm1kdF9wbGF0Zm9ybV9jbG9ja19yZWdpc3RlcikgcmV0dXJuOwogICAgYXJtZHRfcGxhdGZvcm1fY2xvY2tfcmVnaXN0ZXIoY2xvY2tSZWFkLCBjbG9ja1NldCk7CiAgICBmbGFnKGtSZWdpc3RlcmVkKTsKfQovLyBSdW5zIHdpdGggdGhlIGtlcm5lbCdzIG90aGVyIHN0YXRpYyBpbml0aWFsaXNlcnMsIGJlZm9yZSB0aGUgcGxhdGZvcm0gZXhwZXJ0IHN0YXJ0cy4Kc3RydWN0IFJlZ2lzdHJhdGlvbiB7UmVnaXN0cmF0aW9uKCkge3JlZ2lzdGVyQ2xvY2soKTt9fSBnUmVnaXN0cmF0aW9uOwp9ICAvLyBuYW1lc3BhY2UKCi8vIEZvciB0aGUgYm9hcmQncyBwcm9iZSBsaXN0OiByZWdpc3RlcnMgdGhlIGNsb2NrIGlmIHRoZSBzdGF0aWMgaW5pdGlhbGlzZXIgaGFzIG5vdCwgYW5kIHJlYWRzIHRoZSBhcmd1bWVudCBmb3IgdGhlIGJvb3QgbG9nLgpleHRlcm4gIkMiIHZvaWQgc2hlbmdfYm9hcmRfY2xvY2tfcHJvYmUodm9pZCkgewogICAgcmVnaXN0ZXJDbG9jaygpOwogICAgY2xvY2tNb2RlKCk7Cn0KCi8vIFRoZSBib290IGxvZydzIHJvdyAoQm9hcmRDbG9jay5oIGJjX3Jvdyk7IDAgdW50aWwgdGhlIGtlcm5lbCBoYXMgYXNrZWQgZm9yIHRoZSB0aW1lIG9yIHRoZSBzeXN0ZW0gaGFzIHNldCBpdC4KZXh0ZXJuICJDIiB1bnNpZ25lZCBzaGVuZ19ib2FyZF9jbG9ja19yb3coY2hhciAqcm93LCB1bnNpZ25lZCBzaXplKSB7CiAgICBpZiAoIXJvdyB8fCBzaXplIDwgMiB8fCAhKG5hdGl2ZV9ib2FyZF9jbG9ja1swXSAmIChrQXNrZWQgfCBrV2FzU2V0KSkpIHJldHVybiAwOwogICAgdWludDMyX3QgdmFsdWVzWzE2XTsKICAgIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCAxNjsgKytpKSB2YWx1ZXNbaV0gPSBuYXRpdmVfYm9hcmRfY2xvY2tbaV07CiAgICByZXR1cm4gYmNfcm93KHJvdywgc2l6ZSwgdmFsdWVzKTsKfQo=
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// The sheng board's wall clock for the platform expert (ArmDTPlatform armdt_platform_clock_register: a read function the kernel
+// calls when it initialises the calendar and at wake, and a set function it calls whenever the system sets the time).
+// Wall time is the PMK8550 seconds counter plus an offset; BoardClock.h has the registers, their sources and the arithmetic.
+//
+// What is known about the hardware (boot logs of macOS runs 53 to 61, the [pmic rtc] and [reset] rows): the counter is enabled and
+// advances one per second; it kept counting through the warm restarts between runs 53, 54 and 55 and between runs 56 and 61 (timed
+// restarts, a panic restart, the boots of the log reader in between), and started again from 0 once, when run 55 was ended by a
+// restart forced with the keys; the SDAM that holds the offset cell belongs to this execution environment (owner 0) and its reboot
+// reason byte is written from here at every restart into the boot loader. What is not known: whether the four bytes at 0xbc are
+// free on this firmware, whether they survive the restart that zeroes the counter, and what a power-off does to either. So the clock
+// does nothing unless the boot argument asks:
+//   board-clock=<bits>, default 0
+//     any bit    measure: read the counter and the cell when the kernel asks for the time and when the system sets it, keep the offset
+//                in memory (a later read, at wake, then answers), and show everything in the boot log's [board clock] row. Read only;
+//                board-clock=1 is this alone.
+//     bit 1 (2)  start the calendar from the counter plus the stored offset when the cell holds one. The platform expert still never
+//                starts before the kernel's build date.
+//     bit 2 (4)  when the system sets the time, store the new offset in the cell. Written only when this execution environment owns
+//                the SDAM and the cell is empty or already holds an offset (BoardClock.h bc_cell), in one transfer, and read back.
+// With 0 the hooks are registered but touch no hardware: the calendar starts at the build date as before, and the row only counts
+// the times the system set the clock.
+// A stored offset with a counter that restarted gives a time in the past (by the counter's value at the restart), never in the
+// future; the next time the system sets the clock, the offset is corrected.
+//
+// The clock registers from a static initialiser, because the kernel reads the time (bsd_init, IOKitInitializeTime) before the board
+// probes run. The arbiter is mapped the first time a hook needs it. The boot log samples the same two peripherals through the same
+// observer channels (WifiProbe.cpp sheng_charger_pmic_sample); the stable reads of BoardClock.h keep a transfer of that sampler
+// from being taken for this code's answer.
+#include <IOKit/IOLib.h>
+#include <IOKit/IOMemoryDescriptor.h>
+#include <IOKit/IODeviceMemory.h>
+#include <pexpert/pexpert.h>
+#include "BoardClock.h"
+
+extern "C" {
+// ArmDTPlatform. Either function may be null.
+void armdt_platform_clock_register(int (*read)(uint64_t *seconds), void (*set)(uint64_t seconds)) __attribute__((weak_import));
+// [0] state bits (1 registered, 2 arbiter mapped, 4 the kernel asked for the time, 8 the system set the time, 0x10 the arbiter is
+// not the layout this code knows or did not map), [1] the board-clock argument, [2] the clock's APID | owner << 16 (APID 0xffff:
+// the arbiter maps no such peripheral), [3] the same for the SDAM, [4] result of the first read for the kernel (BoardClock.h results,
+// 0xff not tried), [5] the counter then, [6] the cell then, [7] the seconds given to the kernel (0 none), [8] times the system set
+// the clock, [9] the seconds of the last set, [10] the counter then, [11] the offset for it, [12] result of the last store (0 stored,
+// 10 the cell already held it, 0xff not tried), [13] the cell after it, [14] stores done, [15] the new offset less the cell before
+// the last set (signed seconds: how far the stored clock was off; 0 when the cell held no offset).
+volatile uint32_t native_board_clock[16];
+void sheng_board_clock_probe(void);
+unsigned sheng_board_clock_row(char *row, unsigned size);
+}
+
+namespace {
+constexpr uint64_t kSpmiCore = 0xc400000, kSpmiObs = 0xc440000, kSpmiChn = 0xc500000, kSpmiCnfg = 0xc42d000;
+enum : uint32_t {kUseStored = 2, kStore = 4};
+enum : uint32_t {kRegistered = 1, kMapped = 2, kAsked = 4, kWasSet = 8, kNoArbiter = 0x10};
+
+struct Window {IOMemoryMap *map; volatile uint32_t *va;};
+Window gCore, gCnfg, gObs, gChannel;      // gChannel: the SDAM's write channel only
+br_arbiter gArbiter;
+int gRtc = -1, gSdam = -1, gRtcOwner = -1, gSdamOwner = -1;
+uint32_t gMode;
+bool gModeRead, gOpened;
+uint32_t gOffset;                         // the offset in memory: 0 none
+volatile uint8_t gBusy;
+
+void flag(uint32_t bit) {native_board_clock[0] = native_board_clock[0] | bit;}
+
+bool mapWindow(Window &w, uint64_t base, uint64_t size) {
+    IODeviceMemory *memory = IODeviceMemory::withRange(base, size);
+    w.map = memory ? memory->map(kIOMapAnywhere | kIOMapInhibitCache) : nullptr;
+    if (memory) memory->release();
+    w.va = w.map ? reinterpret_cast<volatile uint32_t *>(w.map->getVirtualAddress()) : nullptr;
+    return w.va != nullptr;
+}
+
+uint32_t clockMode() {
+    if (!gModeRead) {
+        uint32_t value = 0;
+        PE_parse_boot_argn("board-clock", &value, sizeof(value));
+        gMode = value;
+        gModeRead = true;
+        native_board_clock[1] = value;
+        native_board_clock[4] = BC_NOT_TRIED;
+        native_board_clock[12] = BC_NOT_TRIED;
+    }
+    return gMode;
+}
+
+// The hooks are rare and short; one waits briefly for the other instead of sleeping, and gives up rather than block the caller.
+bool enter() {
+    for (unsigned i = 0; i < 2000; ++i) {
+        if (!__atomic_test_and_set(&gBusy, __ATOMIC_ACQUIRE)) return true;
+        IODelay(10);
+    }
+    return false;
+}
+void leave() {__atomic_clear(&gBusy, __ATOMIC_RELEASE);}
+
+// Maps the arbiter and finds the two peripherals, once. The write channel is mapped only when storing is asked for and allowed.
+bool openArbiter() {
+    if (gOpened) return gRtc >= 0;
+    gOpened = true;
+    gArbiter.ee = 0;
+    if (!mapWindow(gCore, kSpmiCore, 0x3000) || !mapWindow(gCnfg, kSpmiCnfg, 0x4000)) {flag(kNoArbiter); return false;}
+    gArbiter.core = gCore.va;
+    gArbiter.cnfg = gCnfg.va;
+    const uint32_t version = gCore.va[0], apids = gCore.va[BR_FEATURES / 4] & BR_FEATURES_APIDS_MASK;
+    if (version < BR_VERSION_V7_MIN || version >= BR_VERSION_V8_MIN || !apids || apids > 1024 ||
+        !mapWindow(gObs, kSpmiObs, ((uint64_t)BR_OBS_APID_STRIDE * apids + 0xfff) & ~0xfffull)) {flag(kNoArbiter); return false;}
+    gRtc = bc_find(&gArbiter, apids, BC_RTC_PPID, &gRtcOwner);
+    gSdam = bc_find(&gArbiter, apids, BC_SDAM_PPID, &gSdamOwner);
+    native_board_clock[2] = gRtc < 0 ? 0xffff : (uint32_t)gRtc | (uint32_t)gRtcOwner << 16;
+    native_board_clock[3] = gSdam < 0 ? 0xffff : (uint32_t)gSdam | (uint32_t)gSdamOwner << 16;
+    if ((gMode & kStore) && gSdam >= 0 && gSdamOwner == gArbiter.ee)
+        mapWindow(gChannel, kSpmiChn + (uint64_t)BR_CHNL_APID_STRIDE * (uint32_t)gSdam, BR_CHNL_APID_STRIDE);
+    flag(kMapped);
+    return gRtc >= 0;
+}
+
+// The time for the kernel: 0 with *seconds set, or nonzero when this clock has none (the platform expert then uses its floor).
+int clockRead(uint64_t *seconds) {
+    const uint32_t m = clockMode();
+    flag(kAsked);
+    if (!m || !seconds || !enter()) return 1;
+    const bool first = native_board_clock[4] == BC_NOT_TRIED;
+    uint32_t counter = 0, cell = 0;
+    uint64_t now = 0;
+    int rc = openArbiter() ? bc_counter(gObs.va, &gArbiter, gRtc, &counter) : 1;
+    if (!rc && gOffset) {
+        // the system has set the time since boot: its offset is the newest
+        rc = bc_time(counter, gOffset, &now);
+    } else if (!rc) {
+        rc = gSdam < 0 ? 1 : bc_read_stable(gObs.va, &gArbiter, gSdam, BC_OFFSET_CELL, 4, &cell);
+        if (!rc) rc = bc_cell(counter, cell, UINT32_MAX);
+        if (!rc) rc = bc_time(counter, cell, &now);
+        if (!rc && !(m & kUseStored)) now = 0;   // measured, not used
+    }
+    if (first) {
+        native_board_clock[5] = counter;
+        native_board_clock[6] = cell;
+        native_board_clock[4] = (uint32_t)rc;
+        native_board_clock[7] = (uint32_t)now;
+    }
+    leave();
+    if (rc || !now) return 1;
+    *seconds = now;
+    return 0;
+}
+
+// The system set the time: the offset that makes the counter read as that time, kept in memory and, when asked, in the cell.
+void clockSet(uint64_t seconds) {
+    const uint32_t m = clockMode();
+    flag(kWasSet);
+    native_board_clock[8] = native_board_clock[8] + 1;
+    native_board_clock[9] = (uint32_t)seconds;
+    if (!m || !enter()) return;
+    uint32_t counter = 0, offset = 0, cell = 0;
+    int rc = openArbiter() ? bc_counter(gObs.va, &gArbiter, gRtc, &counter) : 1;
+    native_board_clock[10] = counter;
+    if (!rc) rc = bc_offset(seconds, counter, &offset);
+    native_board_clock[11] = offset;
+    if (rc) {leave(); return;}
+    gOffset = offset;
+    if (gSdam >= 0 && !bc_read_stable(gObs.va, &gArbiter, gSdam, BC_OFFSET_CELL, 4, &cell)) {
+        const int held = bc_cell(counter, cell, seconds + BC_SET_BACK);
+        native_board_clock[13] = cell;
+        native_board_clock[15] = held == BC_OK ? offset - cell : 0;
+        if (m & kStore) {
+            uint32_t after = cell;
+            const int stored = held == BC_FOREIGN ? BC_FOREIGN : cell == offset ? BC_CURRENT : gSdamOwner != gArbiter.ee ? BC_NOT_OWNER :
+                               !gChannel.va ? 1 : bc_store(gObs.va, gChannel.va, &gArbiter, gSdam, gSdamOwner, offset, &after);
+            native_board_clock[12] = (uint32_t)stored;
+            native_board_clock[13] = after;
+            if (stored == BC_OK) native_board_clock[14] = native_board_clock[14] + 1;
+        }
+    }
+    leave();
+}
+
+void registerClock() {
+    if ((native_board_clock[0] & kRegistered) || !armdt_platform_clock_register) return;
+    armdt_platform_clock_register(clockRead, clockSet);
+    flag(kRegistered);
+}
+// Runs with the kernel's other static initialisers, before the platform expert starts.
+struct Registration {Registration() {registerClock();}} gRegistration;
+}  // namespace
+
+// For the board's probe list: registers the clock if the static initialiser has not, and reads the argument for the boot log.
+extern "C" void sheng_board_clock_probe(void) {
+    registerClock();
+    clockMode();
+}
+
+// The boot log's row (BoardClock.h bc_row); 0 until the kernel has asked for the time or the system has set it.
+extern "C" unsigned sheng_board_clock_row(char *row, unsigned size) {
+    if (!row || size < 2 || !(native_board_clock[0] & (kAsked | kWasSet))) return 0;
+    uint32_t values[16];
+    for (unsigned i = 0; i < 16; ++i) values[i] = native_board_clock[i];
+    return bc_row(row, size, values);
+}

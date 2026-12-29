@@ -1,1 +1,48 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJXcml0ZSBkcml2ZXJzL1Fjb21Ed2MzL1Fjb21RbXBVc2IzLmggZnJvbSB0aGUgbWFpbmxpbmUgUU1QIGNvbWJvIFBIWSB0YWJsZXMgZm9yIFNNODU1MC4KCnVzYWdlOiBnZW4tcW1wLXVzYjMtdGFibGUucHkgTElOVVhfVFJFRSBPVVRQVVQuIFJlZ2lzdGVyIG5hbWVzIHJlc29sdmUgdGhyb3VnaCB0aGUgZHJpdmVyJ3Mgb3duIGhlYWRlcnM7IG9mZnNldHMgY29tZSBmcm9tCnFtcF9jb21ib19vZmZzZXRzX3YzLCB0aGUgc204NTUwX3VzYjNkcHBoeV9jZmcgc2VsZWN0aW9uIGluIHBoeS1xY29tLXFtcC1jb21iby5jLgoiIiIKaW1wb3J0IGdsb2IKaW1wb3J0IHJlCmltcG9ydCBzeXMKcm9vdCwgb3V0ID0gc3lzLmFyZ3ZbMV0sIHN5cy5hcmd2WzJdCnEgPSByb290ICsgJy9kcml2ZXJzL3BoeS9xdWFsY29tbS8nCmRlZnMgPSB7fQpmb3IgcGF0aCBpbiBnbG9iLmdsb2IocSArICdwaHktcWNvbS1xbXAqLmgnKSArIFtxICsgJ3BoeS1xY29tLXFtcC1jb21iby5jJ106CiAgICBmb3IgbSBpbiByZS5maW5kaXRlcihyJ14jZGVmaW5lXHMrKFx3KylccysoMHhbMC05YS1mQS1GXSt8XGQrKVxzKiQnLCBvcGVuKHBhdGgpLnJlYWQoKSwgcmUuTSk6CiAgICAgICAgZGVmcy5zZXRkZWZhdWx0KG1bMV0sIGludChtWzJdLCAwKSkKc3JjID0gb3BlbihxICsgJ3BoeS1xY29tLXFtcC1jb21iby5jJykucmVhZCgpCgoKZGVmIHRhYmxlKG5hbWUpOgogICAgYm9keSA9IHJlLnNlYXJjaChyJ3N0YXRpYyBjb25zdCBzdHJ1Y3QgcW1wX3BoeV9pbml0X3RibCAnICsgbmFtZSArIHInXFtcXSA9IFx7KC4qPylcblx9OycsIHNyYywgcmUuUylbMV0KICAgIHJvd3MgPSBbXQogICAgZm9yIG0gaW4gcmUuZmluZGl0ZXIocidRTVBfUEhZX0lOSVRfQ0ZHKF9MQU5FKT9cKChcdyspLFxzKigweFswLTlhLWZBLUZdK3xcZCspKD86LFxzKihcdyspKT9cKScsIGJvZHkpOgogICAgICAgIGxhbmUgPSBpbnQobVs0XSkgaWYgbVsxXSBlbHNlIDAKICAgICAgICByb3dzLmFwcGVuZCgoZGVmc1ttWzJdXSwgaW50KG1bM10sIDApLCBsYW5lKSkKICAgIHJldHVybiByb3dzCgoKT0ZGID0gZGljdCh0eGE9MHgxMjAwLCByeGE9MHgxNDAwLCB0eGI9MHgxNjAwLCByeGI9MHgxODAwLCBzZXJkZXM9MHgxMDAwLCBtaXNjPTB4MWEwMCwgcGNzPTB4MWMwMCwgcGNzX3VzYj0weDFmMDApCnJvd3MgPSBbXQpyb3dzICs9IFsoT0ZGWydzZXJkZXMnXSArIHIsIHYpIGZvciByLCB2LCBfIGluIHRhYmxlKCdzbTg1NTBfdXNiM19zZXJkZXNfdGJsJyldCmZvciBuYW1lLCBhLCBiIGluICgoJ3NtODU1MF91c2IzX3R4X3RibCcsICd0eGEnLCAndHhiJyksICgnc204NTUwX3VzYjNfcnhfdGJsJywgJ3J4YScsICdyeGInKSk6CiAgICB0YmwgPSB0YWJsZShuYW1lKQogICAgcm93cyArPSBbKE9GRlthXSArIHIsIHYpIGZvciByLCB2LCBsYW5lIGluIHRibCBpZiBsYW5lIGluICgwLCAxKV0KICAgIHJvd3MgKz0gWyhPRkZbYl0gKyByLCB2KSBmb3IgciwgdiwgbGFuZSBpbiB0YmwgaWYgbGFuZSBpbiAoMCwgMildCnJvd3MgKz0gWyhPRkZbJ3BjcyddICsgciwgdikgZm9yIHIsIHYsIF8gaW4gdGFibGUoJ3NtODU1MF91c2IzX3Bjc190YmwnKV0Kcm93cyArPSBbKE9GRlsncGNzX3VzYiddICsgciwgdikgZm9yIHIsIHYsIF8gaW4gdGFibGUoJ3NtODU1MF91c2IzX3Bjc191c2JfdGJsJyldCnBjcyA9IHtuOiBPRkZbJ3BjcyddICsgZGVmc1t2XSBmb3IgbiwgdiBpbiAoKCdSZXNldCcsICdRUEhZX1Y2X1BDU19TV19SRVNFVCcpLCAoJ1N0YXJ0JywgJ1FQSFlfVjZfUENTX1NUQVJUX0NPTlRST0wnKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKCdTdGF0dXMnLCAnUVBIWV9WNl9QQ1NfUENTX1NUQVRVUzEnKSwgKCdQb3dlckRvd24nLCAnUVBIWV9WNl9QQ1NfUE9XRVJfRE9XTl9DT05UUk9MJykpfQpjb20gPSB7bjogZGVmc1t2XSBmb3IgbiwgdiBpbiAoKCdDb21Nb2RlJywgJ1FQSFlfVjNfRFBfQ09NX1BIWV9NT0RFX0NUUkwnKSwgKCdDb21SZXNldCcsICdRUEhZX1YzX0RQX0NPTV9TV19SRVNFVCcpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKCdDb21Qb3dlcicsICdRUEhZX1YzX0RQX0NPTV9QT1dFUl9ET1dOX0NUUkwnKSwgKCdDb21Td2knLCAnUVBIWV9WM19EUF9DT01fU1dJX0NUUkwnKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICgnQ29tVHlwZWMnLCAnUVBIWV9WM19EUF9DT01fVFlQRUNfQ1RSTCcpLCAoJ0NvbVJlc2V0T3ZyZCcsICdRUEhZX1YzX0RQX0NPTV9SRVNFVF9PVlJEX0NUUkwnKSl9CnRleHQgPSAnLyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEdQTC0yLjAtb25seVxuICogU004NTUwIFFNUCBVU0IzL0RQIGNvbWJvIFBIWSwgVVNCIHNpZGUuIEdlbmVyYXRlZCBieSBzY3JpcHRzL2dlbi1xbXAtdXNiMy10YWJsZS5weSBmcm9tIExpbnV4ICcgXAogICAgICAgJ2RyaXZlcnMvcGh5L3F1YWxjb21tL3BoeS1xY29tLXFtcC1jb21iby5jLiAqL1xuI2lmbmRlZiBRQ09NX1FNUF9VU0IzX0hcbiNkZWZpbmUgUUNPTV9RTVBfVVNCM19IXG4jaW5jbHVkZSA8c3RkaW50Lmg+XG4nCnRleHQgKz0gJ2VudW0geycgKyAnLCAnLmpvaW4oZidrUW1we259ID0ge3Y6I3h9JyBmb3IgbiwgdiBpbiBsaXN0KHBjcy5pdGVtcygpKSArIGxpc3QoY29tLml0ZW1zKCkpKSArICd9O1xuJwp0ZXh0ICs9ICdzdGF0aWMgY29uc3Qgc3RydWN0IHt1aW50MTZfdCBvZmZzZXQ7IHVpbnQ4X3QgdmFsdWU7fSBrUW1wVXNiM0luaXRbXSA9IHtcbicKdGV4dCArPSAnJy5qb2luKGYnIHt7e3I6I3h9LCB7djojeH19fSxcbicgZm9yIHIsIHYgaW4gcm93cykgKyAnfTtcbiNlbmRpZlxuJwpvcGVuKG91dCwgJ3cnKS53cml0ZSh0ZXh0KQpwcmludChsZW4ocm93cyksICd3cml0ZXMnLCBwY3MsIGNvbSkK
+#!/usr/bin/env python3
+"""Write drivers/QcomDwc3/QcomQmpUsb3.h from the mainline QMP combo PHY tables for SM8550.
+
+usage: gen-qmp-usb3-table.py LINUX_TREE OUTPUT. Register names resolve through the driver's own headers; offsets come from
+qmp_combo_offsets_v3, the sm8550_usb3dpphy_cfg selection in phy-qcom-qmp-combo.c.
+"""
+import glob
+import re
+import sys
+root, out = sys.argv[1], sys.argv[2]
+q = root + '/drivers/phy/qualcomm/'
+defs = {}
+for path in glob.glob(q + 'phy-qcom-qmp*.h') + [q + 'phy-qcom-qmp-combo.c']:
+    for m in re.finditer(r'^#define\s+(\w+)\s+(0x[0-9a-fA-F]+|\d+)\s*$', open(path).read(), re.M):
+        defs.setdefault(m[1], int(m[2], 0))
+src = open(q + 'phy-qcom-qmp-combo.c').read()
+
+
+def table(name):
+    body = re.search(r'static const struct qmp_phy_init_tbl ' + name + r'\[\] = \{(.*?)\n\};', src, re.S)[1]
+    rows = []
+    for m in re.finditer(r'QMP_PHY_INIT_CFG(_LANE)?\((\w+),\s*(0x[0-9a-fA-F]+|\d+)(?:,\s*(\w+))?\)', body):
+        lane = int(m[4]) if m[1] else 0
+        rows.append((defs[m[2]], int(m[3], 0), lane))
+    return rows
+
+
+OFF = dict(txa=0x1200, rxa=0x1400, txb=0x1600, rxb=0x1800, serdes=0x1000, misc=0x1a00, pcs=0x1c00, pcs_usb=0x1f00)
+rows = []
+rows += [(OFF['serdes'] + r, v) for r, v, _ in table('sm8550_usb3_serdes_tbl')]
+for name, a, b in (('sm8550_usb3_tx_tbl', 'txa', 'txb'), ('sm8550_usb3_rx_tbl', 'rxa', 'rxb')):
+    tbl = table(name)
+    rows += [(OFF[a] + r, v) for r, v, lane in tbl if lane in (0, 1)]
+    rows += [(OFF[b] + r, v) for r, v, lane in tbl if lane in (0, 2)]
+rows += [(OFF['pcs'] + r, v) for r, v, _ in table('sm8550_usb3_pcs_tbl')]
+rows += [(OFF['pcs_usb'] + r, v) for r, v, _ in table('sm8550_usb3_pcs_usb_tbl')]
+pcs = {n: OFF['pcs'] + defs[v] for n, v in (('Reset', 'QPHY_V6_PCS_SW_RESET'), ('Start', 'QPHY_V6_PCS_START_CONTROL'),
+                                             ('Status', 'QPHY_V6_PCS_PCS_STATUS1'), ('PowerDown', 'QPHY_V6_PCS_POWER_DOWN_CONTROL'))}
+com = {n: defs[v] for n, v in (('ComMode', 'QPHY_V3_DP_COM_PHY_MODE_CTRL'), ('ComReset', 'QPHY_V3_DP_COM_SW_RESET'),
+                               ('ComPower', 'QPHY_V3_DP_COM_POWER_DOWN_CTRL'), ('ComSwi', 'QPHY_V3_DP_COM_SWI_CTRL'),
+                               ('ComTypec', 'QPHY_V3_DP_COM_TYPEC_CTRL'), ('ComResetOvrd', 'QPHY_V3_DP_COM_RESET_OVRD_CTRL'))}
+text = '/* SPDX-License-Identifier: GPL-2.0-only\n * SM8550 QMP USB3/DP combo PHY, USB side. Generated by scripts/gen-qmp-usb3-table.py from Linux ' \
+       'drivers/phy/qualcomm/phy-qcom-qmp-combo.c. */\n#ifndef QCOM_QMP_USB3_H\n#define QCOM_QMP_USB3_H\n#include <stdint.h>\n'
+text += 'enum {' + ', '.join(f'kQmp{n} = {v:#x}' for n, v in list(pcs.items()) + list(com.items())) + '};\n'
+text += 'static const struct {uint16_t offset; uint8_t value;} kQmpUsb3Init[] = {\n'
+text += ''.join(f' {{{r:#x}, {v:#x}}},\n' for r, v in rows) + '};\n#endif\n'
+open(out, 'w').write(text)
+print(len(rows), 'writes', pcs, com)

@@ -1,1 +1,165 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gRGlzcGxheSBjb250cm9sbGVyIHN0YXRlIG9uIHRoZSBzaGVuZyBib2FyZCAoYm9vdCBhcmd1bWVudCBkcHU9MSk6IGEgcmVhZC1vbmx5IGxvb2sgYXQgd2hhdCB0aGUgYm9vdCBsb2FkZXIgbGVmdCBydW5uaW5nLCBzbyB0aGUKLy8gZGlzcGxheSBkcml2ZXIgY2FuIHRha2UgaXRzIHJlZnJlc2ggdGltaW5nIGZyb20gdGhlIGhhcmR3YXJlIGFuZCBsYXRlciBmbGlwIGJldHdlZW4gdHdvIHNjYW5vdXQgYnVmZmVycy4KLy8gVGhlIGRldmljZXRyZWUgZmFjdHM6IE1EU1MgYXQgMHhhZTAwMDAwIChxY29tLHNtODU1MC1tZHNzKSwgdGhlIERQVSdzIE1EUCBibG9jayBhdCAweGFlMDEwMDAgKDB4OGYwMDAgYnl0ZXMsIHFjb20sc204NTUwLWRwdSksIGR1YWwgRFNJCi8vIChkc2lAYWU5NDAwMCBtYXN0ZXIsIGRzaUBhZTk2MDAwKSB0byB0aGUgTlQzNjUzMkUgcGFuZWwuIERQVSA5LjIgY2F0YWxvZyBvZmZzZXRzIGluc2lkZSB0aGUgTURQIGJsb2NrOiBpbnRlcmZhY2VzIDEgYW5kIDIgKHRoZSBEU0kKLy8gY29udHJvbGxlcnMpIGF0IDB4MzUwMDAgYW5kIDB4MzYwMDAsIENUTCAwLi4zIGF0IDB4MTUwMDAgKyAweDEwMDAgKiBuLCBWSUcgcGlwZXMgMC4uMyBhdCAweDQwMDAgKyAweDIwMDAgKiBuLCBETUEgcGlwZXMgMC4uNSBhdAovLyAweDI0MDAwICsgMHgyMDAwICogbi4gVGhlIGJsb2NrIGlzIG9ubHkgcmVhZCB3aGlsZSB0aGUgYm9vdCBsb2FkZXIncyBzY2Fub3V0IGtlZXBzIGl0cyBjbG9ja3Mgb24gKHRoZSBzY3JlZW4gc2hvd3MgdGhlIGNvbnNvbGUpLgojaW5jbHVkZSA8SU9LaXQvSU9MaWIuaD4KI2luY2x1ZGUgPElPS2l0L0lPTWVtb3J5RGVzY3JpcHRvci5oPgojaW5jbHVkZSA8SU9LaXQvSU9EZXZpY2VNZW1vcnkuaD4KI2luY2x1ZGUgPGtlcm4vdGhyZWFkLmg+CiNpbmNsdWRlIDxwZXhwZXJ0L3BleHBlcnQuaD4KCi8vIFswXSBzdGFnZSAoMSBtYXBwZWQsIDIgZmlyc3Qgc2FtcGxlLCAzIHNlY29uZCBzYW1wbGU7IG5lZ2F0aXZlOiB0aGUgc3RlcCB0aGF0IGZhaWxlZCksIFsxXSBNRFAgaGFyZHdhcmUgdmVyc2lvbiwKLy8gcGVyIGludGVyZmFjZSBpICgwLCAxKSBhdCBbMiArIDggKiBpXTogdGltaW5nIGVuZ2luZSBlbmFibGUsIGNvbmZpZywgZnJhbWUvbGluZSBjb3VudGVyIGVuYWJsZSwgZnJhbWUgY291bnQgYXQgdGhlIGZpcnN0IHNhbXBsZSwKLy8gZnJhbWUgY291bnQgb25lIHNlY29uZCBsYXRlciwgbGluZSBjb3VudCwgdnN5bmMgcGVyaW9kIChsaW5lcyksIHN0YXR1czsgWzE4XSBtaWNyb3NlY29uZHMgYmV0d2VlbiB0aGUgdHdvIHNhbXBsZXM7IFsxOV0gdGhlIGZyYW1lIHBlcmlvZAovLyBpbiBtaWNyb3NlY29uZHMsIHRpbWVkIG9uIHRoZSBsaW5lIGNvdW50ZXIgb2YgaW50ZXJmYWNlIDEgKDA6IHRoZSBjb3VudGVyIGRvZXMgbm90IG1vdmUpLiBUaGUgcGFuZWwncyByZWZyZXNoIHJhdGUgaXMgdGhhdCBwZXJpb2QncwovLyBpbnZlcnNlLCBvciB0aGUgZnJhbWVzIGNvdW50ZWQgaW4gWzE4XTsgdGhlIGRpc3BsYXkgZHJpdmVyJ3Mgb3duIHJlZnJlc2ggdGljayAoYm9vdCBhcmd1bWVudCB2c3luYykgaXMgYSB0aW1lciBhbmQgc2F5cyBub3RoaW5nIGFib3V0IGl0LgpleHRlcm4gIkMiIHt2b2xhdGlsZSB1aW50MzJfdCBuYXRpdmVfZHB1X3N0YXRzWzIwXTt9Ci8vIFBlciBwaXBlIChWSUcgMC4uMywgRE1BIDAuLjUpOiBzb3VyY2Ugc2l6ZSwgc291cmNlIGFkZHJlc3MgMCwgc3RyaWRlIDAsIHNvdXJjZSBmb3JtYXQ7IFs0MF0gdGhlIGJvb3QgZnJhbWVidWZmZXIncyBwaHlzaWNhbCBhZGRyZXNzCi8vIChsb3cgMzIgYml0cyksIFs0MV0gaXRzIGhpZ2ggYml0czsgcGVyIENUTCAwLi4zIGF0IFs0MiArIDMgKiBuXTogbGF5ZXIgbWl4ZXIgMCBzZXR0aW5nLCBmbHVzaCwgaW50ZXJmYWNlIGFjdGl2ZS4KZXh0ZXJuICJDIiB7dm9sYXRpbGUgdWludDMyX3QgbmF0aXZlX2RwdV9waXBlc1s1NF07fQovLyBkcHU9MjogVklHIDAgYW5kIDEgYXQgWzEwICoga106IHNvdXJjZSB4L3ksIG91dHB1dCBzaXplLCBvdXRwdXQgeC95LCBzb3VyY2UgYWRkcmVzcyAxLCB1bnBhY2sgcGF0dGVybiwgb3BlcmF0aW9uIG1vZGUsIFVCV0MgY29udHJvbCwKLy8gZmV0Y2ggY29uZmlndXJhdGlvbiwgYWRkcmVzcyBzdGF0dXM7IENUTCAwIGF0IFsyMF06IHRvcCwgc3RhcnQsIGZldGNoIHBpcGVzIGFjdGl2ZSwgaW50ZXJmYWNlIGZsdXNoLCBwaXBlcyBhY3RpdmUsIGxheWVycyBhY3RpdmUsIGludGVyZmFjZQovLyBtYXN0ZXI7IGludGVyZmFjZXMgMSBhbmQgMiBhdCBbMjcgKyAyICogaV06IHRlYXIgY2hlY2sgZW5hYmxlLCBhdXRvcmVmcmVzaCBjb25maWd1cmF0aW9uLgovLyBkcHU9MyBhbHNvIHdyaXRlcyBlYWNoIFZJRyBwaXBlJ3MgY3VycmVudCBhZGRyZXNzIGJhY2sgYW5kIGZsdXNoZXMgdGhlIHR3byBwaXBlcyBvbiBDVEwgMCAodGhlIHBpY3R1cmUgY2Fubm90IGNoYW5nZSksIHRvIHRpbWUgdGhlCi8vIGxhdGNoOiBbMzFdIGZsdXNoIGJlZm9yZSwgWzMyXSByaWdodCBhZnRlciB0aGUgd3JpdGUsIFszM10gbWljcm9zZWNvbmRzIHVudGlsIHRoZSBwaXBlIGJpdHMgY2xlYXIgKGFsbCBvbmVzOiBzdGlsbCBzZXQgYWZ0ZXIgMTAwIG1zKSwKLy8gWzM0XSBmbHVzaCBhdCB0aGUgZW5kLCBbMzVdIGludGVyZmFjZSAxIGZyYW1lIGNvdW50IGJlZm9yZSwgWzM2XSBhZnRlci4gRXZlcnkgbGV2ZWw6IFszN10gYW5kIFszOF0gdGhlIGhvcml6b250YWwgc3luYyBjb250cm9sIG9mIGludGVyZmFjZXMKLy8gMSBhbmQgMiAocHVsc2Ugd2lkdGgsIHBlcmlvZCA8PCAxNiksIHdoaWNoIHdpdGggdGhlIHZzeW5jIHBlcmlvZCBuYW1lcyB0aGUgcGFuZWwgbW9kZSB0aGUgYm9vdCBsb2FkZXIgc2V0LgpleHRlcm4gIkMiIHt2b2xhdGlsZSB1aW50MzJfdCBuYXRpdmVfZHB1X21vcmVbNDBdO30KCm5hbWVzcGFjZSB7CmNvbnN0ZXhwciB1aW50NjRfdCBrTWRwID0gMHhhZTAxMDAwLCBrTWRwQnl0ZXMgPSAweDhmMDAwOwpjb25zdGV4cHIgdWludDMyX3Qga0ludGZbMl0gPSB7MHgzNTAwMCwgMHgzNjAwMH07CmNvbnN0ZXhwciB1aW50MzJfdCBrVGltaW5nRW5hYmxlID0gMHgwMCwga0NvbmZpZyA9IDB4MDQsIGtDb3VudEVuYWJsZSA9IDB4YTgsIGtGcmFtZUNvdW50ID0gMHhhYywga0xpbmVDb3VudCA9IDB4YjAsCiAgICAgICAgICAgICAgICAgICBrVnN5bmNQZXJpb2QgPSAweDBjLCBrU3RhdHVzID0gMHgyNmMsIGtIc3luY0NvbnRyb2wgPSAweDA4Owpjb25zdGV4cHIgdWludDMyX3Qga1BpcGVzWzEwXSA9IHsweDQwMDAsIDB4NjAwMCwgMHg4MDAwLCAweGEwMDAsIDB4MjQwMDAsIDB4MjYwMDAsIDB4MjgwMDAsIDB4MmEwMDAsIDB4MmMwMDAsIDB4MmUwMDB9Owpjb25zdGV4cHIgdWludDMyX3Qga1NyY1NpemUgPSAweDAwLCBrU3JjMCA9IDB4MTQsIGtTdHJpZGUwID0gMHgyNCwga0Zvcm1hdCA9IDB4MzA7CmNvbnN0ZXhwciB1aW50MzJfdCBrQ3RsID0gMHgxNTAwMCwga0N0bFN0cmlkZSA9IDB4MTAwMCwga0N0bExheWVyMCA9IDB4MDAsIGtDdGxGbHVzaCA9IDB4MTgsIGtDdGxJbnRmQWN0aXZlID0gMHhmNDsKY29uc3RleHByIHVpbnQzMl90IGtQaXBlTW9yZVs5XSA9IHsweDA4LCAweDBjLCAweDEwLCAweDE4LCAweDM0LCAweDM4LCAweDQ0LCAweDQ4LCAweDcwfTsKY29uc3RleHByIHVpbnQzMl90IGtDdGxNb3JlWzddID0gezB4MTQsIDB4MWMsIDB4ZmMsIDB4MTEwLCAweDEyYywgMHgxMzAsIDB4MTM0fTsKY29uc3RleHByIHVpbnQzMl90IGtUZWFyQ2hlY2sgPSAweDI4NCwga0F1dG9yZWZyZXNoID0gMHgyYjQ7CnVuc2lnbmVkIGdMZXZlbDsKCi8vIFRoZSBmcmFtZSBwZXJpb2QgaW4gbWljcm9zZWNvbmRzIG9uIGFuIGludGVyZmFjZSdzIGxpbmUgY291bnRlcjogdGhlIHNob3J0ZXN0IHRpbWUgYmV0d2VlbiB0d28gd3JhcHMgc2VlbiB3aXRoaW4gMTAwIG1zLiBBIHdyYXAgaXMgYSBjb3VudAovLyB0aGF0IGZlbGwgYmVsb3cgaGFsZiB0aGUgb25lIGJlZm9yZSBpdDsgb25lIG1pc3NlZCB3aGlsZSB0aGUgdGhyZWFkIHdhcyBvZmYgdGhlIENQVSBvbmx5IG1ha2VzIGFuIGludGVydmFsIGxvbmdlciwgc28gdGhlIHNob3J0ZXN0Ci8vIGlzIHRoZSBwZXJpb2QuIDAgd2hlbiB0aGUgY291bnRlciBkb2VzIG5vdCBtb3ZlLgp1aW50MzJfdCBmcmFtZVBlcmlvZFVzKHZvbGF0aWxlIHVpbnQzMl90ICptZHAsIHVpbnQzMl90IGludGYpIHsKICAgIGNvbnN0IHVpbnQ2NF90IGJlZ2FuID0gbWFjaF9hYnNvbHV0ZV90aW1lKCk7CiAgICB1aW50NjRfdCBsYXN0V3JhcCA9IDA7CiAgICB1aW50MzJfdCBiZXN0ID0gMCwgcHJldmlvdXMgPSBtZHBbKGludGYgKyBrTGluZUNvdW50KSAvIDRdOwogICAgZm9yICg7OykgewogICAgICAgIGNvbnN0IHVpbnQzMl90IGxpbmUgPSBtZHBbKGludGYgKyBrTGluZUNvdW50KSAvIDRdOwogICAgICAgIGNvbnN0IHVpbnQ2NF90IG5vdyA9IG1hY2hfYWJzb2x1dGVfdGltZSgpOwogICAgICAgIHVpbnQ2NF90IG5zID0gMDsKICAgICAgICBhYnNvbHV0ZXRpbWVfdG9fbmFub3NlY29uZHMobm93IC0gYmVnYW4sICZucyk7CiAgICAgICAgaWYgKG5zID4gMTAwMDAwMDAwdWxsKSBicmVhazsKICAgICAgICBpZiAobGluZSA8IHByZXZpb3VzIC8gMikgewogICAgICAgICAgICBpZiAobGFzdFdyYXApIHsKICAgICAgICAgICAgICAgIHVpbnQ2NF90IGdhcCA9IDA7CiAgICAgICAgICAgICAgICBhYnNvbHV0ZXRpbWVfdG9fbmFub3NlY29uZHMobm93IC0gbGFzdFdyYXAsICZnYXApOwogICAgICAgICAgICAgICAgY29uc3QgdWludDMyX3QgdXMgPSB1aW50MzJfdChnYXAgLyAxMDAwKTsKICAgICAgICAgICAgICAgIGlmICh1cyAmJiAoIWJlc3QgfHwgdXMgPCBiZXN0KSkgYmVzdCA9IHVzOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGxhc3RXcmFwID0gbm93OwogICAgICAgIH0KICAgICAgICBwcmV2aW91cyA9IGxpbmU7CiAgICAgICAgSU9EZWxheSgxMCk7CiAgICB9CiAgICByZXR1cm4gYmVzdDsKfQoKdm9pZCBkcHVUaHJlYWQodm9pZCAqLCB3YWl0X3Jlc3VsdF90KSB7CiAgICB0aHJlYWRfc2V0X3RocmVhZF9uYW1lKGN1cnJlbnRfdGhyZWFkKCksICJkcHUiKTsKICAgIC8vIEFmdGVyIHRoZSByZW5kZXIgc2VydmVyIGhhcyB0YWtlbiB0aGUgZGlzcGxheSAodGhlIGZpcnN0IGRlc2t0b3AgZnJhbWUgY29tZXMgYXQgYWJvdXQgdHdvIG1pbnV0ZXMpLgogICAgSU9TbGVlcCgxNTAwMDApOwogICAgY29uc3QgdWludDY0X3QgcGFnZU1hc2sgPSB1aW50NjRfdChQQUdFX1NJWkUpIC0gMXU7CiAgICBjb25zdCB1aW50NjRfdCBvZmZzZXQgPSBrTWRwICYgcGFnZU1hc2s7CiAgICBjb25zdCB1aW50NjRfdCBzcGFuID0gKGtNZHBCeXRlcyArIG9mZnNldCArIHBhZ2VNYXNrKSAmIH5wYWdlTWFzazsKICAgIElPRGV2aWNlTWVtb3J5ICptZW1vcnkgPSBJT0RldmljZU1lbW9yeTo6d2l0aFJhbmdlKGtNZHAgLSBvZmZzZXQsIHNwYW4pOwogICAgSU9NZW1vcnlNYXAgKm1hcCA9IG1lbW9yeSA/IG1lbW9yeS0+bWFwKGtJT01hcEFueXdoZXJlIHwga0lPTWFwSW5oaWJpdENhY2hlKSA6IG51bGxwdHI7CiAgICBpZiAobWVtb3J5KSBtZW1vcnktPnJlbGVhc2UoKTsKICAgIGlmICghbWFwKSB7bmF0aXZlX2RwdV9zdGF0c1swXSA9IHVpbnQzMl90KC0xKTsgcmV0dXJuO30KICAgIHZvbGF0aWxlIHVpbnQzMl90ICptZHAgPSByZWludGVycHJldF9jYXN0PHZvbGF0aWxlIHVpbnQzMl90ICo+KG1hcC0+Z2V0VmlydHVhbEFkZHJlc3MoKSArIG9mZnNldCk7CiAgICBhdXRvIHJkID0gWyZdKHVpbnQzMl90IG9mZnNldCkge3JldHVybiBtZHBbb2Zmc2V0IC8gNF07fTsKICAgIG5hdGl2ZV9kcHVfc3RhdHNbMF0gPSAxOwogICAgbmF0aXZlX2RwdV9zdGF0c1sxXSA9IHJkKDApOwogICAgZm9yICh1bnNpZ25lZCBpID0gMDsgaSA8IDI7ICsraSkgewogICAgICAgIGNvbnN0IHVpbnQzMl90IGIgPSBrSW50ZltpXTsKICAgICAgICB2b2xhdGlsZSB1aW50MzJfdCAqcyA9ICZuYXRpdmVfZHB1X3N0YXRzWzIgKyA4ICogaV07CiAgICAgICAgc1swXSA9IHJkKGIgKyBrVGltaW5nRW5hYmxlKTsgc1sxXSA9IHJkKGIgKyBrQ29uZmlnKTsgc1syXSA9IHJkKGIgKyBrQ291bnRFbmFibGUpOyBzWzNdID0gcmQoYiArIGtGcmFtZUNvdW50KTsKICAgICAgICBzWzVdID0gcmQoYiArIGtMaW5lQ291bnQpOyBzWzZdID0gcmQoYiArIGtWc3luY1BlcmlvZCk7IHNbN10gPSByZChiICsga1N0YXR1cyk7CiAgICB9CiAgICBuYXRpdmVfZHB1X3N0YXRzWzBdID0gMjsKICAgIGNvbnN0IHVpbnQ2NF90IGJlZ2FuID0gbWFjaF9hYnNvbHV0ZV90aW1lKCk7CiAgICBJT1NsZWVwKDEwMDApOwogICAgdWludDY0X3QgZWxhcHNlZCA9IDA7CiAgICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwgMjsgKytpKSBuYXRpdmVfZHB1X3N0YXRzWzIgKyA4ICogaSArIDRdID0gcmQoa0ludGZbaV0gKyBrRnJhbWVDb3VudCk7CiAgICBhYnNvbHV0ZXRpbWVfdG9fbmFub3NlY29uZHMobWFjaF9hYnNvbHV0ZV90aW1lKCkgLSBiZWdhbiwgJmVsYXBzZWQpOwogICAgbmF0aXZlX2RwdV9zdGF0c1sxOF0gPSB1aW50MzJfdChlbGFwc2VkIC8gMTAwMCk7CiAgICBuYXRpdmVfZHB1X3N0YXRzWzE5XSA9IGZyYW1lUGVyaW9kVXMobWRwLCBrSW50ZlswXSk7CiAgICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwgMjsgKytpKSBuYXRpdmVfZHB1X21vcmVbMzcgKyBpXSA9IHJkKGtJbnRmW2ldICsga0hzeW5jQ29udHJvbCk7CiAgICB7CiAgICAgICAgLy8gT25lIGxpbmUgZm9yIHRoZSBzeXN0ZW0gbG9nLCB3aGljaCBrZWVwcyBpdCB3aXRob3V0IHRoZSBkaXNwbGF5IGxvZyBncm91cDogdGhlIHJhdGUgYnkgYm90aCBtZWFzdXJlbWVudHMsIGluIHRob3VzYW5kdGhzIG9mIGEgaGVydHouCiAgICAgICAgY29uc3QgdWludDMyX3QgZnJhbWVzID0gbmF0aXZlX2RwdV9zdGF0c1s2XSAtIG5hdGl2ZV9kcHVfc3RhdHNbNV0sIHVzID0gbmF0aXZlX2RwdV9zdGF0c1sxOF0sIHBlcmlvZCA9IG5hdGl2ZV9kcHVfc3RhdHNbMTldOwogICAgICAgIGNvbnN0IHVpbnQzMl90IGNvdW50ZWQgPSB1cyA/IHVpbnQzMl90KHVpbnQ2NF90KGZyYW1lcykgKiAxMDAwMDAwMDAwdWxsIC8gdXMpIDogMCwgdGltZWQgPSBwZXJpb2QgPyAxMDAwMDAwMDAwdSAvIHBlcmlvZCA6IDA7CiAgICAgICAgSU9Mb2coInNoZW5nLWRwdTogaW50ZXJmYWNlIDEgY291bnRlZCAldSBmcmFtZXMgaW4gJXUgdXMgKCV1LiUwM3UgSHopLCBmcmFtZSBwZXJpb2QgJXUgdXMgKCV1LiUwM3UgSHopLCBoc3luYyAlI3ggdnN5bmMgcGVyaW9kICV1LCAiCiAgICAgICAgICAgICAgInRpbWluZyAldSBjb3VudGVycyAldVxuIiwgZnJhbWVzLCB1cywgY291bnRlZCAvIDEwMDAsIGNvdW50ZWQgJSAxMDAwLCBwZXJpb2QsIHRpbWVkIC8gMTAwMCwgdGltZWQgJSAxMDAwLCBuYXRpdmVfZHB1X21vcmVbMzddLAogICAgICAgICAgICAgIG5hdGl2ZV9kcHVfc3RhdHNbOF0sIG5hdGl2ZV9kcHVfc3RhdHNbMl0sIG5hdGl2ZV9kcHVfc3RhdHNbNF0pOwogICAgfQogICAgZm9yICh1bnNpZ25lZCBwID0gMDsgcCA8IDEwOyArK3ApIHsKICAgICAgICBuYXRpdmVfZHB1X3BpcGVzWzQgKiBwXSA9IHJkKGtQaXBlc1twXSArIGtTcmNTaXplKTsgbmF0aXZlX2RwdV9waXBlc1s0ICogcCArIDFdID0gcmQoa1BpcGVzW3BdICsga1NyYzApOwogICAgICAgIG5hdGl2ZV9kcHVfcGlwZXNbNCAqIHAgKyAyXSA9IHJkKGtQaXBlc1twXSArIGtTdHJpZGUwKTsgbmF0aXZlX2RwdV9waXBlc1s0ICogcCArIDNdID0gcmQoa1BpcGVzW3BdICsga0Zvcm1hdCk7CiAgICB9CiAgICBQRV9WaWRlbyB2aWRlbyA9IHt9OwogICAgaWYgKCFQRV9jdXJyZW50X2NvbnNvbGUoJnZpZGVvKSkge25hdGl2ZV9kcHVfcGlwZXNbNDBdID0gdWludDMyX3QodmlkZW8udl9iYXNlQWRkcik7IG5hdGl2ZV9kcHVfcGlwZXNbNDFdID0gdWludDMyX3QodWludDY0X3QodmlkZW8udl9iYXNlQWRkcikgPj4gMzIpO30KICAgIGZvciAodW5zaWduZWQgYyA9IDA7IGMgPCA0OyArK2MpIHsKICAgICAgICBjb25zdCB1aW50MzJfdCBiID0ga0N0bCArIGMgKiBrQ3RsU3RyaWRlOwogICAgICAgIG5hdGl2ZV9kcHVfcGlwZXNbNDIgKyAzICogY10gPSByZChiICsga0N0bExheWVyMCk7IG5hdGl2ZV9kcHVfcGlwZXNbNDMgKyAzICogY10gPSByZChiICsga0N0bEZsdXNoKTsKICAgICAgICBuYXRpdmVfZHB1X3BpcGVzWzQ0ICsgMyAqIGNdID0gcmQoYiArIGtDdGxJbnRmQWN0aXZlKTsKICAgIH0KICAgIGlmIChnTGV2ZWwgPj0gMikgewogICAgICAgIGZvciAodW5zaWduZWQgayA9IDA7IGsgPCAyOyArK2spCiAgICAgICAgICAgIGZvciAodW5zaWduZWQgZiA9IDA7IGYgPCA5OyArK2YpIG5hdGl2ZV9kcHVfbW9yZVsxMCAqIGsgKyBmXSA9IHJkKGtQaXBlc1trXSArIGtQaXBlTW9yZVtmXSk7CiAgICAgICAgZm9yICh1bnNpZ25lZCBmID0gMDsgZiA8IDc7ICsrZikgbmF0aXZlX2RwdV9tb3JlWzIwICsgZl0gPSByZChrQ3RsICsga0N0bE1vcmVbZl0pOwogICAgICAgIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCAyOyArK2kpIHsKICAgICAgICAgICAgbmF0aXZlX2RwdV9tb3JlWzI3ICsgMiAqIGldID0gcmQoa0ludGZbaV0gKyBrVGVhckNoZWNrKTsgbmF0aXZlX2RwdV9tb3JlWzI4ICsgMiAqIGldID0gcmQoa0ludGZbaV0gKyBrQXV0b3JlZnJlc2gpOwogICAgICAgIH0KICAgIH0KICAgIGlmIChnTGV2ZWwgPj0gMykgewogICAgICAgIG5hdGl2ZV9kcHVfbW9yZVszNV0gPSByZChrSW50ZlswXSArIGtGcmFtZUNvdW50KTsKICAgICAgICBuYXRpdmVfZHB1X21vcmVbMzFdID0gcmQoa0N0bCArIGtDdGxGbHVzaCk7CiAgICAgICAgZm9yICh1bnNpZ25lZCBrID0gMDsgayA8IDI7ICsraykgbWRwWyhrUGlwZXNba10gKyBrU3JjMCkgLyA0XSA9IHJkKGtQaXBlc1trXSArIGtTcmMwKTsKICAgICAgICBfX2FzbV9fIHZvbGF0aWxlKCJkc2Igc3kiIDo6OiAibWVtb3J5Iik7CiAgICAgICAgbWRwWyhrQ3RsICsga0N0bEZsdXNoKSAvIDRdID0gMHgzOwogICAgICAgIF9fYXNtX18gdm9sYXRpbGUoImRzYiBzeSIgOjo6ICJtZW1vcnkiKTsKICAgICAgICBjb25zdCB1aW50NjRfdCBzdGFydCA9IG1hY2hfYWJzb2x1dGVfdGltZSgpOwogICAgICAgIG5hdGl2ZV9kcHVfbW9yZVszMl0gPSByZChrQ3RsICsga0N0bEZsdXNoKTsKICAgICAgICB1aW50MzJfdCB3YWl0ZWQgPSAweGZmZmZmZmZmVTsKICAgICAgICBmb3IgKHVuc2lnbmVkIHNwaW4gPSAwOyBzcGluIDwgMjAwMDsgKytzcGluKSB7CiAgICAgICAgICAgIGlmICghKHJkKGtDdGwgKyBrQ3RsRmx1c2gpICYgMHgzKSkgewogICAgICAgICAgICAgICAgdWludDY0X3QgbnMgPSAwOwogICAgICAgICAgICAgICAgYWJzb2x1dGV0aW1lX3RvX25hbm9zZWNvbmRzKG1hY2hfYWJzb2x1dGVfdGltZSgpIC0gc3RhcnQsICZucyk7CiAgICAgICAgICAgICAgICB3YWl0ZWQgPSB1aW50MzJfdChucyAvIDEwMDApOwogICAgICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgSU9EZWxheSg1MCk7CiAgICAgICAgfQogICAgICAgIG5hdGl2ZV9kcHVfbW9yZVszM10gPSB3YWl0ZWQ7CiAgICAgICAgbmF0aXZlX2RwdV9tb3JlWzM0XSA9IHJkKGtDdGwgKyBrQ3RsRmx1c2gpOwogICAgICAgIG5hdGl2ZV9kcHVfbW9yZVszNl0gPSByZChrSW50ZlswXSArIGtGcmFtZUNvdW50KTsKICAgIH0KICAgIG5hdGl2ZV9kcHVfc3RhdHNbMF0gPSAzOwogICAgbWFwLT5yZWxlYXNlKCk7Cn0KfSAgLy8gbmFtZXNwYWNlCgpleHRlcm4gIkMiIHZvaWQgc2hlbmdfZHB1X3Byb2JlKHZvaWQpIHsKICAgIHVuc2lnbmVkIGVuYWJsZWQgPSAwOwogICAgaWYgKCFQRV9wYXJzZV9ib290X2FyZ24oImRwdSIsICZlbmFibGVkLCBzaXplb2YgZW5hYmxlZCkgfHwgIWVuYWJsZWQgfHwgZW5hYmxlZCA+IDMgfHwgbmF0aXZlX2RwdV9zdGF0c1swXSkgcmV0dXJuOwogICAgZ0xldmVsID0gZW5hYmxlZDsKICAgIHRocmVhZF90IHRocmVhZCA9IG51bGxwdHI7CiAgICBpZiAoa2VybmVsX3RocmVhZF9zdGFydChkcHVUaHJlYWQsIG51bGxwdHIsICZ0aHJlYWQpID09IEtFUk5fU1VDQ0VTUykgdGhyZWFkX2RlYWxsb2NhdGUodGhyZWFkKTsKICAgIGVsc2UgbmF0aXZlX2RwdV9zdGF0c1swXSA9IHVpbnQzMl90KC03KTsKfQo=
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Display controller state on the sheng board (boot argument dpu=1): a read-only look at what the boot loader left running, so the
+// display driver can take its refresh timing from the hardware and later flip between two scanout buffers.
+// The devicetree facts: MDSS at 0xae00000 (qcom,sm8550-mdss), the DPU's MDP block at 0xae01000 (0x8f000 bytes, qcom,sm8550-dpu), dual DSI
+// (dsi@ae94000 master, dsi@ae96000) to the NT36532E panel. DPU 9.2 catalog offsets inside the MDP block: interfaces 1 and 2 (the DSI
+// controllers) at 0x35000 and 0x36000, CTL 0..3 at 0x15000 + 0x1000 * n, VIG pipes 0..3 at 0x4000 + 0x2000 * n, DMA pipes 0..5 at
+// 0x24000 + 0x2000 * n. The block is only read while the boot loader's scanout keeps its clocks on (the screen shows the console).
+#include <IOKit/IOLib.h>
+#include <IOKit/IOMemoryDescriptor.h>
+#include <IOKit/IODeviceMemory.h>
+#include <kern/thread.h>
+#include <pexpert/pexpert.h>
+
+// [0] stage (1 mapped, 2 first sample, 3 second sample; negative: the step that failed), [1] MDP hardware version,
+// per interface i (0, 1) at [2 + 8 * i]: timing engine enable, config, frame/line counter enable, frame count at the first sample,
+// frame count one second later, line count, vsync period (lines), status; [18] microseconds between the two samples; [19] the frame period
+// in microseconds, timed on the line counter of interface 1 (0: the counter does not move). The panel's refresh rate is that period's
+// inverse, or the frames counted in [18]; the display driver's own refresh tick (boot argument vsync) is a timer and says nothing about it.
+extern "C" {volatile uint32_t native_dpu_stats[20];}
+// Per pipe (VIG 0..3, DMA 0..5): source size, source address 0, stride 0, source format; [40] the boot framebuffer's physical address
+// (low 32 bits), [41] its high bits; per CTL 0..3 at [42 + 3 * n]: layer mixer 0 setting, flush, interface active.
+extern "C" {volatile uint32_t native_dpu_pipes[54];}
+// dpu=2: VIG 0 and 1 at [10 * k]: source x/y, output size, output x/y, source address 1, unpack pattern, operation mode, UBWC control,
+// fetch configuration, address status; CTL 0 at [20]: top, start, fetch pipes active, interface flush, pipes active, layers active, interface
+// master; interfaces 1 and 2 at [27 + 2 * i]: tear check enable, autorefresh configuration.
+// dpu=3 also writes each VIG pipe's current address back and flushes the two pipes on CTL 0 (the picture cannot change), to time the
+// latch: [31] flush before, [32] right after the write, [33] microseconds until the pipe bits clear (all ones: still set after 100 ms),
+// [34] flush at the end, [35] interface 1 frame count before, [36] after. Every level: [37] and [38] the horizontal sync control of interfaces
+// 1 and 2 (pulse width, period << 16), which with the vsync period names the panel mode the boot loader set.
+extern "C" {volatile uint32_t native_dpu_more[40];}
+
+namespace {
+constexpr uint64_t kMdp = 0xae01000, kMdpBytes = 0x8f000;
+constexpr uint32_t kIntf[2] = {0x35000, 0x36000};
+constexpr uint32_t kTimingEnable = 0x00, kConfig = 0x04, kCountEnable = 0xa8, kFrameCount = 0xac, kLineCount = 0xb0,
+                   kVsyncPeriod = 0x0c, kStatus = 0x26c, kHsyncControl = 0x08;
+constexpr uint32_t kPipes[10] = {0x4000, 0x6000, 0x8000, 0xa000, 0x24000, 0x26000, 0x28000, 0x2a000, 0x2c000, 0x2e000};
+constexpr uint32_t kSrcSize = 0x00, kSrc0 = 0x14, kStride0 = 0x24, kFormat = 0x30;
+constexpr uint32_t kCtl = 0x15000, kCtlStride = 0x1000, kCtlLayer0 = 0x00, kCtlFlush = 0x18, kCtlIntfActive = 0xf4;
+constexpr uint32_t kPipeMore[9] = {0x08, 0x0c, 0x10, 0x18, 0x34, 0x38, 0x44, 0x48, 0x70};
+constexpr uint32_t kCtlMore[7] = {0x14, 0x1c, 0xfc, 0x110, 0x12c, 0x130, 0x134};
+constexpr uint32_t kTearCheck = 0x284, kAutorefresh = 0x2b4;
+unsigned gLevel;
+
+// The frame period in microseconds on an interface's line counter: the shortest time between two wraps seen within 100 ms. A wrap is a count
+// that fell below half the one before it; one missed while the thread was off the CPU only makes an interval longer, so the shortest
+// is the period. 0 when the counter does not move.
+uint32_t framePeriodUs(volatile uint32_t *mdp, uint32_t intf) {
+    const uint64_t began = mach_absolute_time();
+    uint64_t lastWrap = 0;
+    uint32_t best = 0, previous = mdp[(intf + kLineCount) / 4];
+    for (;;) {
+        const uint32_t line = mdp[(intf + kLineCount) / 4];
+        const uint64_t now = mach_absolute_time();
+        uint64_t ns = 0;
+        absolutetime_to_nanoseconds(now - began, &ns);
+        if (ns > 100000000ull) break;
+        if (line < previous / 2) {
+            if (lastWrap) {
+                uint64_t gap = 0;
+                absolutetime_to_nanoseconds(now - lastWrap, &gap);
+                const uint32_t us = uint32_t(gap / 1000);
+                if (us && (!best || us < best)) best = us;
+            }
+            lastWrap = now;
+        }
+        previous = line;
+        IODelay(10);
+    }
+    return best;
+}
+
+void dpuThread(void *, wait_result_t) {
+    thread_set_thread_name(current_thread(), "dpu");
+    // After the render server has taken the display (the first desktop frame comes at about two minutes).
+    IOSleep(150000);
+    const uint64_t pageMask = uint64_t(PAGE_SIZE) - 1u;
+    const uint64_t offset = kMdp & pageMask;
+    const uint64_t span = (kMdpBytes + offset + pageMask) & ~pageMask;
+    IODeviceMemory *memory = IODeviceMemory::withRange(kMdp - offset, span);
+    IOMemoryMap *map = memory ? memory->map(kIOMapAnywhere | kIOMapInhibitCache) : nullptr;
+    if (memory) memory->release();
+    if (!map) {native_dpu_stats[0] = uint32_t(-1); return;}
+    volatile uint32_t *mdp = reinterpret_cast<volatile uint32_t *>(map->getVirtualAddress() + offset);
+    auto rd = [&](uint32_t offset) {return mdp[offset / 4];};
+    native_dpu_stats[0] = 1;
+    native_dpu_stats[1] = rd(0);
+    for (unsigned i = 0; i < 2; ++i) {
+        const uint32_t b = kIntf[i];
+        volatile uint32_t *s = &native_dpu_stats[2 + 8 * i];
+        s[0] = rd(b + kTimingEnable); s[1] = rd(b + kConfig); s[2] = rd(b + kCountEnable); s[3] = rd(b + kFrameCount);
+        s[5] = rd(b + kLineCount); s[6] = rd(b + kVsyncPeriod); s[7] = rd(b + kStatus);
+    }
+    native_dpu_stats[0] = 2;
+    const uint64_t began = mach_absolute_time();
+    IOSleep(1000);
+    uint64_t elapsed = 0;
+    for (unsigned i = 0; i < 2; ++i) native_dpu_stats[2 + 8 * i + 4] = rd(kIntf[i] + kFrameCount);
+    absolutetime_to_nanoseconds(mach_absolute_time() - began, &elapsed);
+    native_dpu_stats[18] = uint32_t(elapsed / 1000);
+    native_dpu_stats[19] = framePeriodUs(mdp, kIntf[0]);
+    for (unsigned i = 0; i < 2; ++i) native_dpu_more[37 + i] = rd(kIntf[i] + kHsyncControl);
+    {
+        // One line for the system log, which keeps it without the display log group: the rate by both measurements, in thousandths of a hertz.
+        const uint32_t frames = native_dpu_stats[6] - native_dpu_stats[5], us = native_dpu_stats[18], period = native_dpu_stats[19];
+        const uint32_t counted = us ? uint32_t(uint64_t(frames) * 1000000000ull / us) : 0, timed = period ? 1000000000u / period : 0;
+        IOLog("sheng-dpu: interface 1 counted %u frames in %u us (%u.%03u Hz), frame period %u us (%u.%03u Hz), hsync %#x vsync period %u, "
+              "timing %u counters %u\n", frames, us, counted / 1000, counted % 1000, period, timed / 1000, timed % 1000, native_dpu_more[37],
+              native_dpu_stats[8], native_dpu_stats[2], native_dpu_stats[4]);
+    }
+    for (unsigned p = 0; p < 10; ++p) {
+        native_dpu_pipes[4 * p] = rd(kPipes[p] + kSrcSize); native_dpu_pipes[4 * p + 1] = rd(kPipes[p] + kSrc0);
+        native_dpu_pipes[4 * p + 2] = rd(kPipes[p] + kStride0); native_dpu_pipes[4 * p + 3] = rd(kPipes[p] + kFormat);
+    }
+    PE_Video video = {};
+    if (!PE_current_console(&video)) {native_dpu_pipes[40] = uint32_t(video.v_baseAddr); native_dpu_pipes[41] = uint32_t(uint64_t(video.v_baseAddr) >> 32);}
+    for (unsigned c = 0; c < 4; ++c) {
+        const uint32_t b = kCtl + c * kCtlStride;
+        native_dpu_pipes[42 + 3 * c] = rd(b + kCtlLayer0); native_dpu_pipes[43 + 3 * c] = rd(b + kCtlFlush);
+        native_dpu_pipes[44 + 3 * c] = rd(b + kCtlIntfActive);
+    }
+    if (gLevel >= 2) {
+        for (unsigned k = 0; k < 2; ++k)
+            for (unsigned f = 0; f < 9; ++f) native_dpu_more[10 * k + f] = rd(kPipes[k] + kPipeMore[f]);
+        for (unsigned f = 0; f < 7; ++f) native_dpu_more[20 + f] = rd(kCtl + kCtlMore[f]);
+        for (unsigned i = 0; i < 2; ++i) {
+            native_dpu_more[27 + 2 * i] = rd(kIntf[i] + kTearCheck); native_dpu_more[28 + 2 * i] = rd(kIntf[i] + kAutorefresh);
+        }
+    }
+    if (gLevel >= 3) {
+        native_dpu_more[35] = rd(kIntf[0] + kFrameCount);
+        native_dpu_more[31] = rd(kCtl + kCtlFlush);
+        for (unsigned k = 0; k < 2; ++k) mdp[(kPipes[k] + kSrc0) / 4] = rd(kPipes[k] + kSrc0);
+        __asm__ volatile("dsb sy" ::: "memory");
+        mdp[(kCtl + kCtlFlush) / 4] = 0x3;
+        __asm__ volatile("dsb sy" ::: "memory");
+        const uint64_t start = mach_absolute_time();
+        native_dpu_more[32] = rd(kCtl + kCtlFlush);
+        uint32_t waited = 0xffffffffU;
+        for (unsigned spin = 0; spin < 2000; ++spin) {
+            if (!(rd(kCtl + kCtlFlush) & 0x3)) {
+                uint64_t ns = 0;
+                absolutetime_to_nanoseconds(mach_absolute_time() - start, &ns);
+                waited = uint32_t(ns / 1000);
+                break;
+            }
+            IODelay(50);
+        }
+        native_dpu_more[33] = waited;
+        native_dpu_more[34] = rd(kCtl + kCtlFlush);
+        native_dpu_more[36] = rd(kIntf[0] + kFrameCount);
+    }
+    native_dpu_stats[0] = 3;
+    map->release();
+}
+}  // namespace
+
+extern "C" void sheng_dpu_probe(void) {
+    unsigned enabled = 0;
+    if (!PE_parse_boot_argn("dpu", &enabled, sizeof enabled) || !enabled || enabled > 3 || native_dpu_stats[0]) return;
+    gLevel = enabled;
+    thread_t thread = nullptr;
+    if (kernel_thread_start(dpuThread, nullptr, &thread) == KERN_SUCCESS) thread_deallocate(thread);
+    else native_dpu_stats[0] = uint32_t(-7);
+}

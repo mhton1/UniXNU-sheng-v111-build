@@ -1,1 +1,95 @@
-I2luY2x1ZGUgPHN0ZGlvLmg+CiNpbmNsdWRlIDxzdGRsaWIuaD4KI2luY2x1ZGUgIi4uL1RvdWNoRG96ZS5oIgoKc3RhdGljIHVuc2lnbmVkIGNoZWNrczsKI2RlZmluZSBDSEVDSyh4KSBkbyB7aWYgKCEoeCkpIHtmcHJpbnRmKHN0ZGVyciwgIiVzOiVkOiAlc1xuIiwgX19GSUxFX18sIF9fTElORV9fLCAjeCk7IGV4aXQoMSk7fSArK2NoZWNrczt9IHdoaWxlICgwKQoKc3RhdGljIHZvaWQgc3VjY2Vzc19hbmRfd2FrZSh2b2lkKQp7CiAgICBzdHJ1Y3QgdG91Y2hfZG96ZV9zdGF0ZSBzdGF0ZSA9IHswLCAwLCBmYWxzZX07CiAgICBDSEVDSyh0b3VjaF9kb3plX3dha2UoJnN0YXRlLCA5LCAxMCwgZmFsc2UpID09IFRvdWNoRG96ZU5vbmUpOwogICAgQ0hFQ0sodG91Y2hfZG96ZV93YWtlKCZzdGF0ZSwgMTAsIDEwLCBmYWxzZSkgPT0gVG91Y2hEb3plQXR0ZW1wdCk7CiAgICB0b3VjaF9kb3plX3Jlc3VsdCgmc3RhdGUsIDEwLCB0cnVlKTsKICAgIENIRUNLKHN0YXRlLmFza2VkKTsKICAgIENIRUNLKHRvdWNoX2RvemVfd2FrZSgmc3RhdGUsIDExLCAxMCwgZmFsc2UpID09IFRvdWNoRG96ZVdha2UpOwp9CgpzdGF0aWMgdm9pZCBmYWlsdXJlX3RoZW5fcmV0cnkodm9pZCkKewogICAgc3RydWN0IHRvdWNoX2RvemVfc3RhdGUgc3RhdGUgPSB7MCwgMCwgZmFsc2V9OwogICAgQ0hFQ0sodG91Y2hfZG96ZV93YWtlKCZzdGF0ZSwgOSwgMTAsIGZhbHNlKSA9PSBUb3VjaERvemVOb25lKTsKICAgIENIRUNLKHRvdWNoX2RvemVfd2FrZSgmc3RhdGUsIDEwLCAxMCwgZmFsc2UpID09IFRvdWNoRG96ZUF0dGVtcHQpOwogICAgdG91Y2hfZG96ZV9yZXN1bHQoJnN0YXRlLCAxMCwgZmFsc2UpOwogICAgQ0hFQ0soIXN0YXRlLmFza2VkKTsKICAgIGZvciAodWludDY0X3Qgbm93ID0gMTE7IG5vdyA8IDIwOyArK25vdykKICAgICAgICBDSEVDSyh0b3VjaF9kb3plX3dha2UoJnN0YXRlLCBub3csIDEwLCBmYWxzZSkgPT0gVG91Y2hEb3plTm9uZSk7CiAgICBDSEVDSyh0b3VjaF9kb3plX3dha2UoJnN0YXRlLCAyMCwgMTAsIGZhbHNlKSA9PSBUb3VjaERvemVBdHRlbXB0KTsKICAgIHRvdWNoX2RvemVfcmVzdWx0KCZzdGF0ZSwgMjAsIHRydWUpOwogICAgQ0hFQ0sodG91Y2hfZG96ZV93YWtlKCZzdGF0ZSwgMjEsIDEwLCBmYWxzZSkgPT0gVG91Y2hEb3plV2FrZSk7Cn0KCnN0YXRpYyB2b2lkIHN1c3RhaW5lZF9mYWlsdXJlKHZvaWQpCnsKICAgIHN0cnVjdCB0b3VjaF9kb3plX3N0YXRlIHN0YXRlID0gezAsIDAsIGZhbHNlfTsKICAgIHVuc2lnbmVkIGF0dGVtcHRzID0gMDsKICAgIGZvciAodWludDY0X3Qgbm93ID0gMTsgbm93IDw9IDEyMDA7ICsrbm93KSB7CiAgICAgICAgZW51bSB0b3VjaF9kb3plX2FjdGlvbiBhY3Rpb24gPSB0b3VjaF9kb3plX3dha2UoJnN0YXRlLCBub3csIDEyMCwgZmFsc2UpOwogICAgICAgIENIRUNLKGFjdGlvbiAhPSBUb3VjaERvemVXYWtlKTsKICAgICAgICBpZiAoYWN0aW9uID09IFRvdWNoRG96ZUF0dGVtcHQpIHsKICAgICAgICAgICAgQ0hFQ0sobm93ID09ICh1aW50NjRfdCkoYXR0ZW1wdHMgKyAxKSAqIDEyMCk7CiAgICAgICAgICAgICsrYXR0ZW1wdHM7CiAgICAgICAgICAgIHRvdWNoX2RvemVfcmVzdWx0KCZzdGF0ZSwgbm93LCBmYWxzZSk7CiAgICAgICAgfQogICAgfQogICAgQ0hFQ0soYXR0ZW1wdHMgPT0gMTApOwp9CgpzdGF0aWMgdm9pZCByZXNldHModm9pZCkKewogICAgc3RydWN0IHRvdWNoX2RvemVfc3RhdGUgc3RhdGUgPSB7MCwgMCwgZmFsc2V9OwogICAgQ0hFQ0sodG91Y2hfZG96ZV93YWtlKCZzdGF0ZSwgOSwgMTAsIGZhbHNlKSA9PSBUb3VjaERvemVOb25lKTsKICAgIENIRUNLKHRvdWNoX2RvemVfd2FrZSgmc3RhdGUsIDEwLCAxMCwgZmFsc2UpID09IFRvdWNoRG96ZUF0dGVtcHQpOwogICAgdG91Y2hfZG96ZV9yZXN1bHQoJnN0YXRlLCAxMCwgdHJ1ZSk7CiAgICB0b3VjaF9kb3plX2NvbnRhY3QoJnN0YXRlLCAxMSk7CiAgICBDSEVDSyghc3RhdGUuYXNrZWQpOwogICAgQ0hFQ0sodG91Y2hfZG96ZV93YWtlKCZzdGF0ZSwgMTEsIDEwLCBmYWxzZSkgPT0gVG91Y2hEb3plTm9uZSk7CiAgICBDSEVDSyh0b3VjaF9kb3plX3dha2UoJnN0YXRlLCAxOCwgMTAsIGZhbHNlKSA9PSBUb3VjaERvemVOb25lKTsKICAgIC8qIG5vdyAtIGxhc3RfY29udGFjdCA9PSAxMCAoPj0gMTApIGFuZCBub3cgLSBsYXN0X3dha2UgPT0gMyAoPCAxMCk6IG9ubHkgc2NyaXB0ZWRfZG93biBibG9ja3MgZG96ZSAqLwogICAgQ0hFQ0sodG91Y2hfZG96ZV93YWtlKCZzdGF0ZSwgMjEsIDEwLCB0cnVlKSA9PSBUb3VjaERvemVOb25lKTsKICAgIENIRUNLKHRvdWNoX2RvemVfd2FrZSgmc3RhdGUsIDIyLCAxMCwgZmFsc2UpID09IFRvdWNoRG96ZUF0dGVtcHQpOwogICAgdG91Y2hfZG96ZV9jb250YWN0KCZzdGF0ZSwgMjIpOwogICAgQ0hFQ0sodG91Y2hfZG96ZV93YWtlKCZzdGF0ZSwgMjMsIDEwLCBmYWxzZSkgPT0gVG91Y2hEb3plTm9uZSk7CiAgICBDSEVDSyh0b3VjaF9kb3plX3dha2UoJnN0YXRlLCAzMiwgMTAsIGZhbHNlKSA9PSBUb3VjaERvemVBdHRlbXB0KTsKICAgIHRvdWNoX2RvemVfcmVzdWx0KCZzdGF0ZSwgMzIsIHRydWUpOwogICAgQ0hFQ0sodG91Y2hfZG96ZV93YWtlKCZzdGF0ZSwgNDIsIDEwLCBmYWxzZSkgPT0gVG91Y2hEb3plTm9uZSk7CiAgICBDSEVDSyghc3RhdGUuYXNrZWQpOwogICAgQ0hFQ0soc3RhdGUubGFzdF9jb250YWN0ID09IDQyKTsKICAgIENIRUNLKHRvdWNoX2RvemVfd2FrZSgmc3RhdGUsIDUxLCAxMCwgZmFsc2UpID09IFRvdWNoRG96ZU5vbmUpOwogICAgQ0hFQ0sodG91Y2hfZG96ZV93YWtlKCZzdGF0ZSwgNTIsIDEwLCBmYWxzZSkgPT0gVG91Y2hEb3plQXR0ZW1wdCk7Cn0KCnN0YXRpYyB2b2lkIHdyYXBhcm91bmQodm9pZCkKewogICAgY29uc3QgdWludDY0X3QgYmFzZSA9IFVJTlQ2NF9NQVggLSA0OwogICAgc3RydWN0IHRvdWNoX2RvemVfc3RhdGUgc3RhdGUgPSB7YmFzZSwgYmFzZSwgZmFsc2V9OwogICAgQ0hFQ0sodG91Y2hfZG96ZV93YWtlKCZzdGF0ZSwgYmFzZSArIDksIDEwLCBmYWxzZSkgPT0gVG91Y2hEb3plTm9uZSk7CiAgICBDSEVDSyh0b3VjaF9kb3plX3dha2UoJnN0YXRlLCBiYXNlICsgMTAsIDEwLCBmYWxzZSkgPT0gVG91Y2hEb3plQXR0ZW1wdCk7CiAgICB0b3VjaF9kb3plX3Jlc3VsdCgmc3RhdGUsIGJhc2UgKyAxMCwgZmFsc2UpOwogICAgQ0hFQ0soIXN0YXRlLmFza2VkKTsKICAgIENIRUNLKHRvdWNoX2RvemVfd2FrZSgmc3RhdGUsIGJhc2UgKyAxOSwgMTAsIGZhbHNlKSA9PSBUb3VjaERvemVOb25lKTsKICAgIENIRUNLKHRvdWNoX2RvemVfd2FrZSgmc3RhdGUsIGJhc2UgKyAyMCwgMTAsIGZhbHNlKSA9PSBUb3VjaERvemVBdHRlbXB0KTsKICAgIHRvdWNoX2RvemVfcmVzdWx0KCZzdGF0ZSwgYmFzZSArIDIwLCB0cnVlKTsKICAgIENIRUNLKHRvdWNoX2RvemVfd2FrZSgmc3RhdGUsIGJhc2UgKyAyMSwgMTAsIGZhbHNlKSA9PSBUb3VjaERvemVXYWtlKTsKfQoKaW50IG1haW4odm9pZCkKewogICAgc3VjY2Vzc19hbmRfd2FrZSgpOwogICAgZmFpbHVyZV90aGVuX3JldHJ5KCk7CiAgICBzdXN0YWluZWRfZmFpbHVyZSgpOwogICAgcmVzZXRzKCk7CiAgICB3cmFwYXJvdW5kKCk7CiAgICBwcmludGYoImNoZWNrcyAldVxuIiwgY2hlY2tzKTsKICAgIHJldHVybiAwOwp9Cg==
+#include <stdio.h>
+#include <stdlib.h>
+#include "../TouchDoze.h"
+
+static unsigned checks;
+#define CHECK(x) do {if (!(x)) {fprintf(stderr, "%s:%d: %s\n", __FILE__, __LINE__, #x); exit(1);} ++checks;} while (0)
+
+static void success_and_wake(void)
+{
+    struct touch_doze_state state = {0, 0, false};
+    CHECK(touch_doze_wake(&state, 9, 10, false) == TouchDozeNone);
+    CHECK(touch_doze_wake(&state, 10, 10, false) == TouchDozeAttempt);
+    touch_doze_result(&state, 10, true);
+    CHECK(state.asked);
+    CHECK(touch_doze_wake(&state, 11, 10, false) == TouchDozeWake);
+}
+
+static void failure_then_retry(void)
+{
+    struct touch_doze_state state = {0, 0, false};
+    CHECK(touch_doze_wake(&state, 9, 10, false) == TouchDozeNone);
+    CHECK(touch_doze_wake(&state, 10, 10, false) == TouchDozeAttempt);
+    touch_doze_result(&state, 10, false);
+    CHECK(!state.asked);
+    for (uint64_t now = 11; now < 20; ++now)
+        CHECK(touch_doze_wake(&state, now, 10, false) == TouchDozeNone);
+    CHECK(touch_doze_wake(&state, 20, 10, false) == TouchDozeAttempt);
+    touch_doze_result(&state, 20, true);
+    CHECK(touch_doze_wake(&state, 21, 10, false) == TouchDozeWake);
+}
+
+static void sustained_failure(void)
+{
+    struct touch_doze_state state = {0, 0, false};
+    unsigned attempts = 0;
+    for (uint64_t now = 1; now <= 1200; ++now) {
+        enum touch_doze_action action = touch_doze_wake(&state, now, 120, false);
+        CHECK(action != TouchDozeWake);
+        if (action == TouchDozeAttempt) {
+            CHECK(now == (uint64_t)(attempts + 1) * 120);
+            ++attempts;
+            touch_doze_result(&state, now, false);
+        }
+    }
+    CHECK(attempts == 10);
+}
+
+static void resets(void)
+{
+    struct touch_doze_state state = {0, 0, false};
+    CHECK(touch_doze_wake(&state, 9, 10, false) == TouchDozeNone);
+    CHECK(touch_doze_wake(&state, 10, 10, false) == TouchDozeAttempt);
+    touch_doze_result(&state, 10, true);
+    touch_doze_contact(&state, 11);
+    CHECK(!state.asked);
+    CHECK(touch_doze_wake(&state, 11, 10, false) == TouchDozeNone);
+    CHECK(touch_doze_wake(&state, 18, 10, false) == TouchDozeNone);
+    /* now - last_contact == 10 (>= 10) and now - last_wake == 3 (< 10): only scripted_down blocks doze */
+    CHECK(touch_doze_wake(&state, 21, 10, true) == TouchDozeNone);
+    CHECK(touch_doze_wake(&state, 22, 10, false) == TouchDozeAttempt);
+    touch_doze_contact(&state, 22);
+    CHECK(touch_doze_wake(&state, 23, 10, false) == TouchDozeNone);
+    CHECK(touch_doze_wake(&state, 32, 10, false) == TouchDozeAttempt);
+    touch_doze_result(&state, 32, true);
+    CHECK(touch_doze_wake(&state, 42, 10, false) == TouchDozeNone);
+    CHECK(!state.asked);
+    CHECK(state.last_contact == 42);
+    CHECK(touch_doze_wake(&state, 51, 10, false) == TouchDozeNone);
+    CHECK(touch_doze_wake(&state, 52, 10, false) == TouchDozeAttempt);
+}
+
+static void wraparound(void)
+{
+    const uint64_t base = UINT64_MAX - 4;
+    struct touch_doze_state state = {base, base, false};
+    CHECK(touch_doze_wake(&state, base + 9, 10, false) == TouchDozeNone);
+    CHECK(touch_doze_wake(&state, base + 10, 10, false) == TouchDozeAttempt);
+    touch_doze_result(&state, base + 10, false);
+    CHECK(!state.asked);
+    CHECK(touch_doze_wake(&state, base + 19, 10, false) == TouchDozeNone);
+    CHECK(touch_doze_wake(&state, base + 20, 10, false) == TouchDozeAttempt);
+    touch_doze_result(&state, base + 20, true);
+    CHECK(touch_doze_wake(&state, base + 21, 10, false) == TouchDozeWake);
+}
+
+int main(void)
+{
+    success_and_wake();
+    failure_then_retry();
+    sustained_failure();
+    resets();
+    wraparound();
+    printf("checks %u\n", checks);
+    return 0;
+}

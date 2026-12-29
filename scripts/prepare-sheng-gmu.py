@@ -1,1 +1,112 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJHZW5lcmF0ZSBib2FyZCBHTVUgcmVnaXN0ZXIvc2V0dXAgaW5wdXRzIGZyb20gZXhhY3Qgc291cmNlOyBubyBkZXZpY2UgSS9PLiIiIgppbXBvcnQgYXN0LGhhc2hsaWIsanNvbixyZSxzdWJwcm9jZXNzLHN5cyx4bWwuZXRyZWUuRWxlbWVudFRyZWUgYXMgRVQKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoClJPT1Q9UGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0KZGVmIHNoYShwKTpyZXR1cm4gaGFzaGxpYi5zaGEyNTYocC5yZWFkX2J5dGVzKCkpLmhleGRpZ2VzdCgpCmRlZiBwcmVwYXJlKCk6CiBwaW5zPWpzb24ubG9hZHMoKFJPT1QvJ3NjcmlwdHMvZGF0YS9hZHJlbm8taW5wdXRzLmpzb24nKS5yZWFkX3RleHQoKSk7Y2FjaGU9Uk9PVC8nLmNhY2hlL2FkcmVuby1zb3VyY2UnCiBzb3VyY2VzPVsnZHJpdmVycy9ncHUvZHJtL21zbS9hZHJlbm8vJytzIGZvciBzIGluIFsnYTZ4eF9nbXUuYycsJ2E2eHhfZ211LmgnLCdhNnh4X2dwdS5jJywnYTZ4eF9ncHUuaCcsJ2E2eHhfY2F0YWxvZy5jJ11dCiBzb3VyY2VzKz1bJ2RyaXZlcnMvZ3B1L2RybS9tc20vcmVnaXN0ZXJzL2FkcmVuby8nK3MgZm9yIHMgaW4gWydhNnh4LnhtbCcsJ2E2eHhfZ211LnhtbCddXQogZm9yIG5hbWUgaW4gc291cmNlczoKICBpZiBzaGEoY2FjaGUvbmFtZSkhPXBpbnNbJ2xpbnV4J11bJ2ZpbGVzJ11bbmFtZV1bJ3NoYTI1NiddOnJhaXNlIFN5c3RlbUV4aXQoJ1Bpbm5lZCBzb3VyY2UgZGlmZmVyczogJytuYW1lKQogc3VicHJvY2Vzcy5ydW4oW3N5cy5leGVjdXRhYmxlLFJPT1QvJ2tpdHMvc2hlbmcvYXVkaXQtYWRyZW5vLXBsYXRmb3JtLnB5J10sY2hlY2s9VHJ1ZSx0aW1lb3V0PTMwKQogcGxhdGZvcm09anNvbi5sb2FkcygoUk9PVC8nYnVpbGQvYWRyZW5vLWZpcm13YXJlL3NoZW5nLXBsYXRmb3JtLmpzb24nKS5yZWFkX3RleHQoKSk7ZHRiPVJPT1QvJ2J1aWxkL2FkcmVuby1maXJtd2FyZS9zaGVuZy5kdGInCiByYW5nZXM9e30KIGZvciBraW5kIGluIFsnZ3B1JywnZ211J106CiAgbmFtZXM9c3VicHJvY2Vzcy5jaGVja19vdXRwdXQoWydmZHRnZXQnLCctdCcsJ3MnLGR0YixwbGF0Zm9ybVsncmVzb3VyY2VzJ11ba2luZF1bJ25vZGUnXSwncmVnLW5hbWVzJ10sdGV4dD1UcnVlKS5zcGxpdCgpCiAgcmVnaW9ucz1wbGF0Zm9ybVsncmVzb3VyY2VzJ11ba2luZF1bJ3JhbmdlcyddCiAgaWYgbGVuKG5hbWVzKSE9bGVuKHJlZ2lvbnMpOnJhaXNlIFN5c3RlbUV4aXQoJ0RUIHJlZ2lzdGVyLW5hbWUgYmluZGluZyBkaWZmZXJzJykKICByYW5nZXMudXBkYXRlKHppcChuYW1lcyxyZWdpb25zKSkKIG9yZGVyZWQ9WydnbXUnLCdyc2NjJywnZ211X3BkYycsJ2tnc2xfM2QwX3JlZ19tZW1vcnknLCdjeF9tZW0nXQogd2luZG93cz1bcmFuZ2VzW25hbWVdIGZvciBuYW1lIGluIG9yZGVyZWRdCiAjIGN4X21lbSBpcyB0aGUgQ1ggbWlzY2VsbGFuZW91cyBibG9jazsgY3hfZGJnYyBpcyBhIGRpc3RpbmN0IGRlYnVnIGJsb2NrLgogZ3B1PShjYWNoZS8nZHJpdmVycy9ncHUvZHJtL21zbS9hZHJlbm8vYTZ4eF9ncHUuYycpLnJlYWRfdGV4dCgpCiBpZiAnY3hfbWlzY19tbWlvID0gbXNtX2lvcmVtYXAocGRldiwgImN4X21lbSIpJyBub3QgaW4gZ3B1OnJhaXNlIFN5c3RlbUV4aXQoJ0FjdHVhbCBDWCBiaW5kaW5nIGRpZmZlcnMnKQogbnM9eydyJzonaHR0cDovL25vdXZlYXUuZnJlZWRlc2t0b3Aub3JnLyd9CiB0cmVlcz1bRVQucGFyc2UoY2FjaGUvKCdkcml2ZXJzL2dwdS9kcm0vbXNtL3JlZ2lzdGVycy9hZHJlbm8vJytzKSkuZ2V0cm9vdCgpIGZvciBzIGluIFsnYTZ4eC54bWwnLCdhNnh4X2dtdS54bWwnXV0KIHJlZ3M9e30KIGRlZiByZWdpc3RlcihzeW1ib2wsZG9tYWluLG5hbWUsdmFyaWFudD1Ob25lKToKICBtYXRjaGVzPVtdCiAgZm9yIHRyZWUgaW4gdHJlZXM6CiAgIGZvciBkIGluIHRyZWUuZmluZGFsbCgncjpkb21haW4nLG5zKToKICAgIGlmIGQuYXR0cmliWyduYW1lJ109PWRvbWFpbjoKICAgICBtYXRjaGVzICs9IFtuIGZvciBuIGluIGQuZmluZGFsbCgncjpyZWczMicsbnMpIGlmIG4uYXR0cmliLmdldCgnbmFtZScpPT1uYW1lIGFuZCAodmFyaWFudCBpcyBOb25lIG9yIG4uYXR0cmliLmdldCgndmFyaWFudHMnKT09dmFyaWFudCldCiAgaWYgbGVuKG1hdGNoZXMpIT0xOnJhaXNlIFN5c3RlbUV4aXQoJ0FtYmlndW91cy9taXNzaW5nIHNvdXJjZSByZWdpc3RlciAnK3N5bWJvbCkKICByZWdzW3N5bWJvbF09aW50KG1hdGNoZXNbMF0uYXR0cmliWydvZmZzZXQnXSwwKTtyZXR1cm4gbWF0Y2hlc1swXQogY29yZT1bJ0dNVV9DTTNfSVRDTV9TVEFSVCcsJ0dNVV9DTTNfRFRDTV9TVEFSVCcsJ0dNVV9DTTNfU1lTUkVTRVQnLCdHTVVfQ00zX0JPT1RfQ09ORklHJywKICAnR01VX0NNM19GV19JTklUX1JFU1VMVCcsJ0dNVV9DTTNfQ0ZHJywnR01VX0hGSV9RVEJMX0FERFInLCdHTVVfSEZJX1FUQkxfSU5GTycsJ0dNVV9IRklfQ1RSTF9JTklUJywKICAnR01VX0hGSV9DVFJMX1NUQVRVUycsJ0dNVV9IT1NUMkdNVV9JTlRSX1NFVCcsJ0dNVV9TWVNfQlVTX0NPTkZJRycsJ0dNVV9JQ0FDSEVfQ09ORklHJywnR01VX0RDQUNIRV9DT05GSUcnLAogICdHTVVfQUhCX0ZFTkNFX1JBTkdFXzAnLCdHTVVfR01VMkhPU1RfSU5UUl9JTkZPJywnR01VX0FPX0hPU1RfSU5URVJSVVBUX1NUQVRVUyddCiBmb3IgbmFtZSBpbiBjb3JlOnJlZ2lzdGVyKCdSRUdfJytuYW1lLCdBNlhYJyxuYW1lKQogZm9yIG5hbWUgaW4gWydHUFVfR01VX0NYX0dNVV9DWF9GQUxORVhUX0lOVEYnLCdHUFVfR01VX0NYX0dNVV9DWF9GQUxfSU5URiddOnJlZ2lzdGVyKCdSRUdfJytuYW1lLCdBNlhYJyxuYW1lLCdBNlhYJykKIGZvciBpIGluIFs4LDksMTBdOnJlZ2lzdGVyKCdSRUdfR01VX0dFTkVSQUxfJytzdHIoaSksJ0E2WFgnLCdHTVVfR0VORVJBTF8nK3N0cihpKSwnQTdYWCcpCiByc2M9WydHUFVfUlNDQ19SU0NfU1RBVFVTMF9EUlYwJywnUlNDQ19QRENfU0xBVkVfSURfRFJWMCcsJ1JTQ0NfSElEREVOX1RDU19DTUQwX0FERFInLCdSU0NDX0hJRERFTl9UQ1NfQ01EMF9EQVRBJywKICAnUlNDQ19PVkVSUklERV9TVEFSVF9BRERSJywnUlNDQ19QRENfU0VRX1NUQVJUX0FERFInLCdSU0NDX1BEQ19NQVRDSF9WQUxVRV9MTycsJ1JTQ0NfUERDX01BVENIX1ZBTFVFX0hJJywnUlNDQ19TRVFfQlVTWV9EUlYwJ10KIGZvciBuYW1lIGluIHJzYzpyZWdpc3RlcignUkVHXycrbmFtZSwnQTZYWCcsbmFtZSkKIHJlZ2lzdGVyKCdSRUdfUlNDQ19TRVFfTUVNXzBfRFJWMF9BNzQwJywnQTZYWCcsJ1JTQ0NfU0VRX01FTV8wX0RSVjBfQTc0MCcsJ0E3WFgnKQogcmVnaXN0ZXIoJ1JFR19DWF9NSVNDX1RDTV9SRVRfQ05UTCcsJ0E2WFhfQ1hfTUlTQycsJ0NYX01JU0NfVENNX1JFVF9DTlRMJywnQTdYWC0nKQogcmVnaXN0ZXIoJ1JFR19HQklGX1FTQl9TSURFMCcsJ0E2WFgnLCdHQklGX1FTQl9TSURFMCcpCiBmb3IgbmFtZSBpbiBbJ1NFUV9TVEFSVF9BRERSJywnRU5BQkxFX1BEQyddOnJlZ2lzdGVyKCdSRUdfUERDX0dQVV8nK25hbWUsJ0E2WFhfUERDJywnR1BVXycrbmFtZSkKIGRlZiBmaWVsZChkb21haW4sbmFtZSxiaXQpOgogIGZvciB0cmVlIGluIHRyZWVzOgogICBmb3IgZCBpbiB0cmVlLmZpbmRhbGwoJ3I6ZG9tYWluJyxucyk6CiAgICBpZiBkLmF0dHJpYlsnbmFtZSddIT1kb21haW46Y29udGludWUKICAgIGZvciByZWcgaW4gZC5maW5kYWxsKCdyOnJlZzMyJyxucyk6CiAgICAgaWYgcmVnLmF0dHJpYi5nZXQoJ25hbWUnKT09bmFtZToKICAgICAgZm9yIGYgaW4gcmVnLmZpbmRhbGwoJ3I6Yml0ZmllbGQnLG5zKToKICAgICAgIGlmIGYuYXR0cmliLmdldCgnbmFtZScpPT1iaXQ6cmV0dXJuIDE8PGludChmLmF0dHJpYlsncG9zJ10pCiAgcmFpc2UgU3lzdGVtRXhpdCgnTWlzc2luZyBhY3R1YWwgZmF0YWwgYml0ICcrYml0KQogZmF0YWw9c3VtKGZpZWxkKCdBNlhYJywnR01VX0FPX0hPU1RfSU5URVJSVVBUX1NUQVRVUycsYikgZm9yIGIgaW4gWydXRE9HX0JJVEUnLCdGRU5DRV9FUlInLCdIT1NUX0FIQl9CVVNfRVJST1InXSkKIGNtMz1maWVsZCgnQTZYWCcsJ0dNVV9HTVUySE9TVF9JTlRSX0lORk8nLCdDTTNfRkFVTFQnKQogc291cmNlPShjYWNoZS8nZHJpdmVycy9ncHUvZHJtL21zbS9hZHJlbm8vYTZ4eF9nbXUuYycpLnJlYWRfdGV4dCgpCiBpbml0PXNvdXJjZVtzb3VyY2UuaW5kZXgoJ3N0YXRpYyB2b2lkIGE2eHhfZ211X3JwbWhfaW5pdCgnKTpzb3VyY2UuaW5kZXgoJy8qXG4gKiBUaGUgbG93ZXN0IDE2IGJpdHMnKV0KIGRlZiBudW1iZXIoZXhwcmVzc2lvbik6CiAgZXhwcmVzc2lvbj1leHByZXNzaW9uLnN0cmlwKCkKICBpZiAnPycgaW4gZXhwcmVzc2lvbjoKICAgaWYgbm90IGV4cHJlc3Npb24uc3RhcnRzd2l0aCgnYWRyZW5vX2lzX2E3NDBfZmFtaWx5KGFkcmVub19ncHUpJyk6cmFpc2UgU3lzdGVtRXhpdCgnVW5yZWNvZ25pemVkIGNvbmRpdGlvbmFsJykKICAgZXhwcmVzc2lvbj1leHByZXNzaW9uLnNwbGl0KCc/JywxKVsxXS5zcGxpdCgnOicsMSlbMF0uc3RyaXAoKQogIGV4cHJlc3Npb249cmUuc3ViKHInQklUXCgoXGQrKVwpJyxsYW1iZGEgbTpzdHIoMTw8aW50KG1bMV0pKSxleHByZXNzaW9uKQogIGV4cHJlc3Npb249ZXhwcmVzc2lvbi5yZXBsYWNlKCdzZXFtZW0wX2RydjBfcmVnJyxzdHIocmVnc1snUkVHX1JTQ0NfU0VRX01FTV8wX0RSVjBfQTc0MCddKSkKICBmb3IgbmFtZSx2YWx1ZSBpbiByZWdzLml0ZW1zKCk6CiAgIG9yaWdpbmFsPW5hbWUucmVwbGFjZSgnUkVHXycsJ1JFR19BNlhYXycsMSkKICAgZXhwcmVzc2lvbj1yZS5zdWIocidcYicrb3JpZ2luYWwrcidcYicsc3RyKHZhbHVlKSxleHByZXNzaW9uKQogIHBhcnNlZD1hc3QucGFyc2UoZXhwcmVzc2lvbixtb2RlPSdldmFsJykKICBpZiBhbnkobm90IGlzaW5zdGFuY2UobiwoYXN0LkV4cHJlc3Npb24sYXN0LkNvbnN0YW50LGFzdC5CaW5PcCxhc3QuQWRkKSkgZm9yIG4gaW4gYXN0LndhbGsocGFyc2VkKSk6cmFpc2UgU3lzdGVtRXhpdCgnVW5zdXBwb3J0ZWQgc291cmNlIGV4cHJlc3Npb24gJytleHByZXNzaW9uKQogIHJldHVybiBldmFsKGNvbXBpbGUocGFyc2VkLCc8cGlubmVkLXNvdXJjZS1jb25zdGFudD4nLCdldmFsJykseydfX2J1aWx0aW5zX18nOnt9fSkKIHNldHVwPVtdCiBwcmVmaXg9aW5pdFtpbml0LmluZGV4KCcvKiBEaXNhYmxlIFNERSBjbG9jayBnYXRpbmcgKi8nKTppbml0LmluZGV4KCcvKiBUaGUgc2Vjb25kIHNwaW4nKV0KIGZvciByZWcsdmFsdWUgaW4gcmUuZmluZGFsbChyJ2dtdV93cml0ZV9yc2NjXChnbXUsXHMqKFteLF0rKSxccyooW1xzXFNdKj8pXCk7JyxwcmVmaXgpOnNldHVwLmFwcGVuZCgoMSw0Km51bWJlcihyZWcpLG51bWJlcih2YWx1ZSkpKQogaWYgJ3NlcW1lbTBfZHJ2MF9yZWcgPSBSRUdfQTdYWF9SU0NDX1NFUV9NRU1fMF9EUlYwX0E3NDA7JyBub3QgaW4gaW5pdDpyYWlzZSBTeXN0ZW1FeGl0KCdBNzQwIHNlcXVlbmNlciBzZWxlY3Rpb24gYWJzZW50JykKIHNlcXVlbmNlPWluaXRbaW5pdC5pbmRleCgnZ211X3dyaXRlX3JzY2MoZ211LCBzZXFtZW0wX2RydjBfcmVnLCcpOmluaXQuaW5kZXgoJ30gZWxzZSB7Jyxpbml0LmluZGV4KCdnbXVfd3JpdGVfcnNjYyhnbXUsIHNlcW1lbTBfZHJ2MF9yZWcsJykpXQogZm9yIHJlZyx2YWx1ZSBpbiByZS5maW5kYWxsKHInZ211X3dyaXRlX3JzY2NcKGdtdSxccyooW14sXSspLFxzKihbXjtdKylcKTsnLHNlcXVlbmNlKTpzZXR1cC5hcHBlbmQoKDEsNCpudW1iZXIocmVnKSxudW1iZXIodmFsdWUpKSkKIHRhaWw9aW5pdFtpbml0LmluZGV4KCdzZXR1cF9wZGM6Jyk6XQogZm9yIHJlZyx2YWx1ZSBpbiByZS5maW5kYWxsKHIncGRjX3dyaXRlXChwZGNwdHIsXHMqKFteLF0rKSxccyooW147XSspXCk7Jyx0YWlsKTpzZXR1cC5hcHBlbmQoKDIsNCpudW1iZXIocmVnKSxudW1iZXIodmFsdWUpKSkKIGlmIGxlbihzZXR1cCkhPTE5OnJhaXNlIFN5c3RlbUV4aXQoJ0FjdHVhbCBBNzQwIFJTQy9QREMgc2VxdWVuY2UgbGVuZ3RoIGRpZmZlcnM6ICcrc3RyKGxlbihzZXR1cCkpKQogZm9yIHdpbmRvdyxvZmZzZXQsdmFsdWUgaW4gc2V0dXA6CiAgaWYgb2Zmc2V0JjMgb3Igb2Zmc2V0KzQ+d2luZG93c1t3aW5kb3ddWydieXRlcyddIG9yIG5vdCAwPD12YWx1ZTw9MHhmZmZmZmZmZjpyYWlzZSBTeXN0ZW1FeGl0KCdHZW5lcmF0ZWQgc2V0dXAgb3V0c2lkZSBhY3R1YWwgcmVzb3VyY2UnKQogY2F0YWxvZz0oY2FjaGUvJ2RyaXZlcnMvZ3B1L2RybS9tc20vYWRyZW5vL2E2eHhfY2F0YWxvZy5jJykucmVhZF90ZXh0KCkKIHJlY29yZD1yZS5zZWFyY2gocidcLmNoaXBfaWRzID0gQURSRU5PX0NISVBfSURTXCgweDQzMDUwYTAxXCkoW1xzXFNdKj8pXC5wcmVlbXB0X3JlY29yZF9zaXplJyxjYXRhbG9nKQogY2hpcD1pbnQocmUuc2VhcmNoKHInXC5nbXVfY2hpcGlkID0gKDB4WzAtOWEtZl0rKScscmVjb3JkWzFdKVsxXSwwKQogZmlybXdhcmU9cGluc1snZmlybXdhcmUnXVsnZmlsZXMnXVsncWNvbS9nbXVfZ2VuNzAyMDAuYmluJ10KIG91dD1ST09ULydidWlsZC9zaGVuZy1nbXUnO291dC5ta2RpcihleGlzdF9vaz1UcnVlKQogZGVmaW5lcz0nXG4nLmpvaW4oJyNkZWZpbmUgJytrZXkrJyBVSU5UMzJfQygnK2hleCh2YWx1ZSkrJyknIGZvciBrZXksdmFsdWUgaW4gcmVncy5pdGVtcygpKQogdGV4dD0nLyogR2VuZXJhdGVkIGZyb20gcGlubmVkIGlucHV0cy4gRG8gbm90IGNvbW1pdC4gKi9cbiNpbmNsdWRlIDxzdGRpbnQuaD5cbiNpbmNsdWRlIDxzdGRkZWYuaD5cbicrZGVmaW5lcysnXG4nCiB0ZXh0Kz0nI2RlZmluZSBTSEVOR19HTVVfQ0hJUF9JRCBVSU5UMzJfQygweDQzMDUwYTAxKVxuI2RlZmluZSBTSEVOR19HTVVfRldfQ0hJUF9JRCBVSU5UMzJfQygnK2hleChjaGlwKSsnKVxuJwogdGV4dCs9JyNkZWZpbmUgU0hFTkdfR01VX0NPUkVfR1BVX0RFTFRBICcraGV4KHdpbmRvd3NbMF1bJ2Jhc2UnXS13aW5kb3dzWzNdWydiYXNlJ10pKyd1XG4nCiB0ZXh0Kz0nI2RlZmluZSBTSEVOR19HTVVfRklSTVdBUkVfQllURVMgJytzdHIoZmlybXdhcmVbJ2J5dGVzJ10pKyd1XG4nCiB0ZXh0Kz0nI2RlZmluZSBTSEVOR19HTVVfQU9fRkFUQUxfTUFTSyAnK2hleChmYXRhbCkrJ3VcbiNkZWZpbmUgU0hFTkdfR01VX0NNM19GQVRBTF9NQVNLICcraGV4KGNtMykrJ3VcbicKIHRleHQrPSdzdGF0aWMgY29uc3QgdWludDhfdCBzaGVuZ19nbXVfZmlybXdhcmVfc2hhMjU2WzMyXT17JysnLCcuam9pbignMHgnK2Zpcm13YXJlWydzaGEyNTYnXVtpOmkrMl0gZm9yIGkgaW4gcmFuZ2UoMCw2NCwyKSkrJ307XG4nCiB0ZXh0Kz0nc3RhdGljIGNvbnN0IHVpbnQ2NF90IHNoZW5nX2dtdV93aW5kb3dfcGh5c2ljYWxbNV09eycrJywnLmpvaW4oaGV4KHdbJ2Jhc2UnXSkgZm9yIHcgaW4gd2luZG93cykrJ307XG4nCiB0ZXh0Kz0nc3RhdGljIGNvbnN0IHNpemVfdCBzaGVuZ19nbXVfd2luZG93X2J5dGVzWzVdPXsnKycsJy5qb2luKGhleCh3WydieXRlcyddKSBmb3IgdyBpbiB3aW5kb3dzKSsnfTtcbicKIHRleHQrPSd0eXBlZGVmIHN0cnVjdCB7dW5zaWduZWQgd2luZG93O3NpemVfdCBieXRlX29mZnNldDt1aW50MzJfdCB2YWx1ZTt9IFNoZW5nR211U2V0dXBXcml0ZTtcbicKIHRleHQrPScjZGVmaW5lIFNIRU5HX0dNVV9SU0NfU0VUVVBfQ09VTlQgMTl1XG5zdGF0aWMgY29uc3QgU2hlbmdHbXVTZXR1cFdyaXRlIHNoZW5nX2dtdV9yc2Nfc2V0dXBbMTldPXtcbicKIHRleHQrPSdcbicuam9pbigneycrc3RyKHdpbmRvdykrJywnK2hleChvZmZzZXQpKycsJytoZXgodmFsdWUpKyd9LCcgZm9yIHdpbmRvdyxvZmZzZXQsdmFsdWUgaW4gc2V0dXApKydcbn07XG4nCiBoZWFkZXI9b3V0LydTaGVuZ0dtdVNvdXJjZS5oJztoZWFkZXIud3JpdGVfdGV4dCh0ZXh0KQogcmVwb3J0PWRpY3QobGludXhfcmV2aXNpb249cGluc1snbGludXgnXVsnY29tbWl0J10sc291cmNlX3NoYTI1Nj17bjpzaGEoY2FjaGUvbikgZm9yIG4gaW4gc291cmNlc30sCiAgY29tcGlsZWRfZHRiX3NoYTI1Nj1zaGEoZHRiKSxyZWdpc3RlcnM9cmVncyx3aW5kb3dfbmFtZXM9b3JkZXJlZCx3aW5kb3dzPXdpbmRvd3MscnNjX3NldHVwPXNldHVwLAogIGdtdV9maXJtd2FyZV9jaGlwX2lkPWNoaXAsZmlybXdhcmVfcG9saWN5PWZpcm13YXJlLGdlbmVyYXRlZF9oZWFkZXJfc2hhMjU2PXNoYShoZWFkZXIpLHNvdXJjZV9hbmFseXNpc19vbmx5PVRydWUsaGFyZHdhcmVfcmVnaXN0ZXJzX29ic2VydmVkPUZhbHNlKQogKG91dC8nc291cmNlLXJlcG9ydC5qc29uJykud3JpdGVfdGV4dChqc29uLmR1bXBzKHJlcG9ydCxpbmRlbnQ9MikrJ1xuJykKIHByaW50KCdQQVNTOiBleGFjdCBwaW5uZWQgR01VIHJlZ2lzdGVyIHVuaXRzLCBuYW1lZCBEVCB3aW5kb3dzLCBBNzQwIFJTQy9QREMgc2VxdWVuY2UgYW5kIGZ1bGwtaW1hZ2UgaGFzaCBwb2xpY3k7IHNvdXJjZSBldmlkZW5jZSBvbmx5JykKIHJldHVybiBvdXQscmVwb3J0CmlmIF9fbmFtZV9fPT0nX19tYWluX18nOnByZXBhcmUoKQo=
+#!/usr/bin/env python3
+"""Generate board GMU register/setup inputs from exact source; no device I/O."""
+import ast,hashlib,json,re,subprocess,sys,xml.etree.ElementTree as ET
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def prepare():
+ pins=json.loads((ROOT/'scripts/data/adreno-inputs.json').read_text());cache=ROOT/'.cache/adreno-source'
+ sources=['drivers/gpu/drm/msm/adreno/'+s for s in ['a6xx_gmu.c','a6xx_gmu.h','a6xx_gpu.c','a6xx_gpu.h','a6xx_catalog.c']]
+ sources+=['drivers/gpu/drm/msm/registers/adreno/'+s for s in ['a6xx.xml','a6xx_gmu.xml']]
+ for name in sources:
+  if sha(cache/name)!=pins['linux']['files'][name]['sha256']:raise SystemExit('Pinned source differs: '+name)
+ subprocess.run([sys.executable,ROOT/'kits/sheng/audit-adreno-platform.py'],check=True,timeout=30)
+ platform=json.loads((ROOT/'build/adreno-firmware/sheng-platform.json').read_text());dtb=ROOT/'build/adreno-firmware/sheng.dtb'
+ ranges={}
+ for kind in ['gpu','gmu']:
+  names=subprocess.check_output(['fdtget','-t','s',dtb,platform['resources'][kind]['node'],'reg-names'],text=True).split()
+  regions=platform['resources'][kind]['ranges']
+  if len(names)!=len(regions):raise SystemExit('DT register-name binding differs')
+  ranges.update(zip(names,regions))
+ ordered=['gmu','rscc','gmu_pdc','kgsl_3d0_reg_memory','cx_mem']
+ windows=[ranges[name] for name in ordered]
+ # cx_mem is the CX miscellaneous block; cx_dbgc is a distinct debug block.
+ gpu=(cache/'drivers/gpu/drm/msm/adreno/a6xx_gpu.c').read_text()
+ if 'cx_misc_mmio = msm_ioremap(pdev, "cx_mem")' not in gpu:raise SystemExit('Actual CX binding differs')
+ ns={'r':'http://nouveau.freedesktop.org/'}
+ trees=[ET.parse(cache/('drivers/gpu/drm/msm/registers/adreno/'+s)).getroot() for s in ['a6xx.xml','a6xx_gmu.xml']]
+ regs={}
+ def register(symbol,domain,name,variant=None):
+  matches=[]
+  for tree in trees:
+   for d in tree.findall('r:domain',ns):
+    if d.attrib['name']==domain:
+     matches += [n for n in d.findall('r:reg32',ns) if n.attrib.get('name')==name and (variant is None or n.attrib.get('variants')==variant)]
+  if len(matches)!=1:raise SystemExit('Ambiguous/missing source register '+symbol)
+  regs[symbol]=int(matches[0].attrib['offset'],0);return matches[0]
+ core=['GMU_CM3_ITCM_START','GMU_CM3_DTCM_START','GMU_CM3_SYSRESET','GMU_CM3_BOOT_CONFIG',
+  'GMU_CM3_FW_INIT_RESULT','GMU_CM3_CFG','GMU_HFI_QTBL_ADDR','GMU_HFI_QTBL_INFO','GMU_HFI_CTRL_INIT',
+  'GMU_HFI_CTRL_STATUS','GMU_HOST2GMU_INTR_SET','GMU_SYS_BUS_CONFIG','GMU_ICACHE_CONFIG','GMU_DCACHE_CONFIG',
+  'GMU_AHB_FENCE_RANGE_0','GMU_GMU2HOST_INTR_INFO','GMU_AO_HOST_INTERRUPT_STATUS']
+ for name in core:register('REG_'+name,'A6XX',name)
+ for name in ['GPU_GMU_CX_GMU_CX_FALNEXT_INTF','GPU_GMU_CX_GMU_CX_FAL_INTF']:register('REG_'+name,'A6XX',name,'A6XX')
+ for i in [8,9,10]:register('REG_GMU_GENERAL_'+str(i),'A6XX','GMU_GENERAL_'+str(i),'A7XX')
+ rsc=['GPU_RSCC_RSC_STATUS0_DRV0','RSCC_PDC_SLAVE_ID_DRV0','RSCC_HIDDEN_TCS_CMD0_ADDR','RSCC_HIDDEN_TCS_CMD0_DATA',
+  'RSCC_OVERRIDE_START_ADDR','RSCC_PDC_SEQ_START_ADDR','RSCC_PDC_MATCH_VALUE_LO','RSCC_PDC_MATCH_VALUE_HI','RSCC_SEQ_BUSY_DRV0']
+ for name in rsc:register('REG_'+name,'A6XX',name)
+ register('REG_RSCC_SEQ_MEM_0_DRV0_A740','A6XX','RSCC_SEQ_MEM_0_DRV0_A740','A7XX')
+ register('REG_CX_MISC_TCM_RET_CNTL','A6XX_CX_MISC','CX_MISC_TCM_RET_CNTL','A7XX-')
+ register('REG_GBIF_QSB_SIDE0','A6XX','GBIF_QSB_SIDE0')
+ for name in ['SEQ_START_ADDR','ENABLE_PDC']:register('REG_PDC_GPU_'+name,'A6XX_PDC','GPU_'+name)
+ def field(domain,name,bit):
+  for tree in trees:
+   for d in tree.findall('r:domain',ns):
+    if d.attrib['name']!=domain:continue
+    for reg in d.findall('r:reg32',ns):
+     if reg.attrib.get('name')==name:
+      for f in reg.findall('r:bitfield',ns):
+       if f.attrib.get('name')==bit:return 1<<int(f.attrib['pos'])
+  raise SystemExit('Missing actual fatal bit '+bit)
+ fatal=sum(field('A6XX','GMU_AO_HOST_INTERRUPT_STATUS',b) for b in ['WDOG_BITE','FENCE_ERR','HOST_AHB_BUS_ERROR'])
+ cm3=field('A6XX','GMU_GMU2HOST_INTR_INFO','CM3_FAULT')
+ source=(cache/'drivers/gpu/drm/msm/adreno/a6xx_gmu.c').read_text()
+ init=source[source.index('static void a6xx_gmu_rpmh_init('):source.index('/*\n * The lowest 16 bits')]
+ def number(expression):
+  expression=expression.strip()
+  if '?' in expression:
+   if not expression.startswith('adreno_is_a740_family(adreno_gpu)'):raise SystemExit('Unrecognized conditional')
+   expression=expression.split('?',1)[1].split(':',1)[0].strip()
+  expression=re.sub(r'BIT\((\d+)\)',lambda m:str(1<<int(m[1])),expression)
+  expression=expression.replace('seqmem0_drv0_reg',str(regs['REG_RSCC_SEQ_MEM_0_DRV0_A740']))
+  for name,value in regs.items():
+   original=name.replace('REG_','REG_A6XX_',1)
+   expression=re.sub(r'\b'+original+r'\b',str(value),expression)
+  parsed=ast.parse(expression,mode='eval')
+  if any(not isinstance(n,(ast.Expression,ast.Constant,ast.BinOp,ast.Add)) for n in ast.walk(parsed)):raise SystemExit('Unsupported source expression '+expression)
+  return eval(compile(parsed,'<pinned-source-constant>','eval'),{'__builtins__':{}})
+ setup=[]
+ prefix=init[init.index('/* Disable SDE clock gating */'):init.index('/* The second spin')]
+ for reg,value in re.findall(r'gmu_write_rscc\(gmu,\s*([^,]+),\s*([\s\S]*?)\);',prefix):setup.append((1,4*number(reg),number(value)))
+ if 'seqmem0_drv0_reg = REG_A7XX_RSCC_SEQ_MEM_0_DRV0_A740;' not in init:raise SystemExit('A740 sequencer selection absent')
+ sequence=init[init.index('gmu_write_rscc(gmu, seqmem0_drv0_reg,'):init.index('} else {',init.index('gmu_write_rscc(gmu, seqmem0_drv0_reg,'))]
+ for reg,value in re.findall(r'gmu_write_rscc\(gmu,\s*([^,]+),\s*([^;]+)\);',sequence):setup.append((1,4*number(reg),number(value)))
+ tail=init[init.index('setup_pdc:'):]
+ for reg,value in re.findall(r'pdc_write\(pdcptr,\s*([^,]+),\s*([^;]+)\);',tail):setup.append((2,4*number(reg),number(value)))
+ if len(setup)!=19:raise SystemExit('Actual A740 RSC/PDC sequence length differs: '+str(len(setup)))
+ for window,offset,value in setup:
+  if offset&3 or offset+4>windows[window]['bytes'] or not 0<=value<=0xffffffff:raise SystemExit('Generated setup outside actual resource')
+ catalog=(cache/'drivers/gpu/drm/msm/adreno/a6xx_catalog.c').read_text()
+ record=re.search(r'\.chip_ids = ADRENO_CHIP_IDS\(0x43050a01\)([\s\S]*?)\.preempt_record_size',catalog)
+ chip=int(re.search(r'\.gmu_chipid = (0x[0-9a-f]+)',record[1])[1],0)
+ firmware=pins['firmware']['files']['qcom/gmu_gen70200.bin']
+ out=ROOT/'build/sheng-gmu';out.mkdir(exist_ok=True)
+ defines='\n'.join('#define '+key+' UINT32_C('+hex(value)+')' for key,value in regs.items())
+ text='/* Generated from pinned inputs. Do not commit. */\n#include <stdint.h>\n#include <stddef.h>\n'+defines+'\n'
+ text+='#define SHENG_GMU_CHIP_ID UINT32_C(0x43050a01)\n#define SHENG_GMU_FW_CHIP_ID UINT32_C('+hex(chip)+')\n'
+ text+='#define SHENG_GMU_CORE_GPU_DELTA '+hex(windows[0]['base']-windows[3]['base'])+'u\n'
+ text+='#define SHENG_GMU_FIRMWARE_BYTES '+str(firmware['bytes'])+'u\n'
+ text+='#define SHENG_GMU_AO_FATAL_MASK '+hex(fatal)+'u\n#define SHENG_GMU_CM3_FATAL_MASK '+hex(cm3)+'u\n'
+ text+='static const uint8_t sheng_gmu_firmware_sha256[32]={'+','.join('0x'+firmware['sha256'][i:i+2] for i in range(0,64,2))+'};\n'
+ text+='static const uint64_t sheng_gmu_window_physical[5]={'+','.join(hex(w['base']) for w in windows)+'};\n'
+ text+='static const size_t sheng_gmu_window_bytes[5]={'+','.join(hex(w['bytes']) for w in windows)+'};\n'
+ text+='typedef struct {unsigned window;size_t byte_offset;uint32_t value;} ShengGmuSetupWrite;\n'
+ text+='#define SHENG_GMU_RSC_SETUP_COUNT 19u\nstatic const ShengGmuSetupWrite sheng_gmu_rsc_setup[19]={\n'
+ text+='\n'.join('{'+str(window)+','+hex(offset)+','+hex(value)+'},' for window,offset,value in setup)+'\n};\n'
+ header=out/'ShengGmuSource.h';header.write_text(text)
+ report=dict(linux_revision=pins['linux']['commit'],source_sha256={n:sha(cache/n) for n in sources},
+  compiled_dtb_sha256=sha(dtb),registers=regs,window_names=ordered,windows=windows,rsc_setup=setup,
+  gmu_firmware_chip_id=chip,firmware_policy=firmware,generated_header_sha256=sha(header),source_analysis_only=True,hardware_registers_observed=False)
+ (out/'source-report.json').write_text(json.dumps(report,indent=2)+'\n')
+ print('PASS: exact pinned GMU register units, named DT windows, A740 RSC/PDC sequence and full-image hash policy; source evidence only')
+ return out,report
+if __name__=='__main__':prepare()

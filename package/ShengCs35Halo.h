@@ -1,1 +1,55 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KI2lmbmRlZiBTSEVOR19DUzM1X0hBTE9fSAojZGVmaW5lIFNIRU5HX0NTMzVfSEFMT19ICiNpbmNsdWRlICJTaGVuZ1N0b2NrQXVkaW8uaCIKI2lmZGVmIF9fY3BsdXNwbHVzCmV4dGVybiAiQyIgewojZW5kaWYKI2RlZmluZSBDUzM1X0hBTE9fTUFYX0FMR09SSVRITVMgMTI4dQojZGVmaW5lIENTMzVfSEFMT19UUkFOU0ZFUl9CWVRFUyAxMjh1CnR5cGVkZWYgc3RydWN0IHt1aW50MzJfdCBpZCwgdmVyc2lvbiwgeG0sIHhtX3dvcmRzLCB5bSwgeW1fd29yZHM7fSBDczM1QWxnb3JpdGhtOwp0eXBlZGVmIHN0cnVjdCB7Q3MzNUFsZ29yaXRobSBhbGdvcml0aG1zW0NTMzVfSEFMT19NQVhfQUxHT1JJVEhNUysxXTsgdWludDMyX3QgY291bnQ7fSBDczM1QWxnb3JpdGhtczsKLyogUmF3IHJlZ2lzdGVyIGJ5dGVzIGFyZSBiaWcgZW5kaWFuOyBjYWxsYmFjayByZXR1cm5zIG5vbnplcm8gb25seSBvbmNlIHRoZQogKiBib3VuZGVkIHRyYW5zZmVyIGhhcyBjb21wbGV0ZWQuIEl0IG11c3QgYWJvcnQvZHJhaW4gZmFpbGVkIEkvTyBiZWZvcmUgcmV0dXJuLiAqLwp0eXBlZGVmIHN0cnVjdCB7CiAgICB2b2lkICpjb250ZXh0OwogICAgaW50ICgqcmVhZCkodm9pZCAqLCB1aW50MzJfdCByZWcsIHVpbnQ4X3QgKiwgdWludDMyX3QpOwogICAgaW50ICgqd3JpdGUpKHZvaWQgKiwgdWludDMyX3QgcmVnLCBjb25zdCB1aW50OF90ICosIHVpbnQzMl90KTsKICAgIHZvaWQgKCpkZWxheV9tcykodm9pZCAqLCB1aW50MzJfdCk7Cn0gQ3MzNUhhbG9JbzsKaW50IGNzMzVfaGFsb19hbGdvcml0aG1zKGNvbnN0IHVpbnQ4X3QgKiwgdWludDMyX3QsIENzMzVBbGdvcml0aG1zICopOwppbnQgY3MzNV9oYWxvX3JlYWRfYWxnb3JpdGhtcyhjb25zdCBDczM1SGFsb0lvICosIENzMzVBbGdvcml0aG1zICopOwppbnQgY3MzNV9oYWxvX2NvZWZmaWNpZW50X3JlZ2lzdGVyKGNvbnN0IENzMzVBbGdvcml0aG1zICosIGNvbnN0IENzMzVDb2VmZmljaWVudCAqLCB1aW50MzJfdCAqKTsKaW50IGNzMzVfaGFsb19jb250cm9sX3JlZ2lzdGVyKGNvbnN0IENzMzVBbGdvcml0aG1zICosIGNvbnN0IENzMzVDb250cm9sICosIHVpbnQzMl90ICopOwovKiBQcmVsb2FkIG9ubHk6IGNvcmUgbXVzdCBiZSBzdG9wcGVkIGFuZCBNRU1fUkRZIGFzc2VydGVkIGJ5IGl0cyBvd25lci4gT24gYW55CiAqIGZhaWx1cmUgdGhlIG93bmVyIG11c3Qga2VlcCBvdXRwdXQgbXV0ZWQgYW5kIHJlc2V0IHRoZSBhbXAgYmVmb3JlIHJldHJ5aW5nLgogKiBUaGlzIG5ldmVyIHN0YXJ0cyBIQUxPLCBzZWxlY3RzIFBDTSBEU1Agc291cmNlIG9yIGVuYWJsZXMgYW55IGFtcGxpZmllci4gKi8KaW50IGNzMzVfaGFsb19wcmVsb2FkKGNvbnN0IENzMzVIYWxvSW8gKiwgY29uc3QgU2hlbmdTdG9ja0F1ZGlvICosIHVuc2lnbmVkIGFtcCwgQ3MzNUFsZ29yaXRobXMgKik7CmVudW0ge0NzMzVIYWxvSWRsZSwgQ3MzNUhhbG9SdW5uaW5nLCBDczM1SGFsb1BsYXlpbmcsIENzMzVIYWxvQXVkaWJsZSwgQ3MzNUhhbG9Qb2lzb25lZCwgQ3MzNUhhbG9Mb2FkZWR9Owp0eXBlZGVmIHN0cnVjdCB7CiAgICBDczM1QWxnb3JpdGhtcyBhbGdvcml0aG1zOwogICAgdWludDMyX3QgaGFsbywgYXVkaW8sIGVycm9yLCBhbGxvd19ib290LCBhbWJpZW50LCBiYWxhbmNlLCBwaGFzZSwgdHhfbWFzazsKICAgIHVpbnQzMl90IGZhdWx0X3JlZywgZmF1bHRfdmFsdWUsIGZhdWx0X2lvLCBmYXVsdF9waGFzZTsKICAgIHVpbnQzMl90IGZhdWx0X2h3WzI0XTsgLyogY2FwdHVyZWQgYmVmb3JlIHNodXRkb3duICovCn0gQ3MzNUhhbG9SdW50aW1lOwovKiBFeGNsdXNpdmUgb3duZXIgQVBJLiBib290IGxvYWRzIGZpcm13YXJlIGFuZCBjb2VmZmljaWVudHMsIHJlc29sdmVzIHJlcXVpcmVkCiAqIG1ldGFkYXRhIGNvbnRyb2xzIGFuZCBzdGFydHMgSEFMTyB3aGlsZSBrZWVwaW5nIFBDTSBaZXJvL0FNUF9FTiBjbGVhci4gcGxheQogKiBpc3N1ZXMgdGhlIHN0b2NrIG1haWxib3ggY29tbWFuZHMgYnV0IHN0YXlzIG11dGVkLiBvdXRwdXQgaXMgYSBzZXBhcmF0ZQogKiBmaW5hbCBzdGVwIGZvciB0aGUgb3duZXIgYWZ0ZXIgZXZlcnkgYW1wIGFuZCB0aGUgQURTUCByb3V0ZSBpcyBxdWFsaWZpZWQuCiAqIEFueSBJL08vc3RhdGUgZmFpbHVyZSBhdHRlbXB0cyBhbGwgaW5kZXBlbmRlbnQgc2h1dGRvd24gc3RlcHMgYW5kIHBvaXNvbnMKICogdGhpcyBzdGF0ZS4gT25seSBhIGNvbmZpcm1lZCBwaHlzaWNhbCByZXNldCBwZXJtaXRzIHplcm8taW5pdGlhbGl6YXRpb24uICovCmludCBjczM1X2hhbG9fYm9vdChjb25zdCBDczM1SGFsb0lvICosIGNvbnN0IFNoZW5nU3RvY2tBdWRpbyAqLCB1bnNpZ25lZCBhbXAsIENzMzVIYWxvUnVudGltZSAqKTsKLyogTG9hZCB3aGlsZSBjbG9ja3MgbWF5IGJlIGFic2VudDsgc3RhcnQgb25seSBhZnRlciBBRFNQIGhhcyBzdGFydGVkIFRETS4KICogU3BsaXR0aW5nIHRoZXNlIGtlZXBzIGxlbmd0aHkgZmlybXdhcmUgSS9PIG91dCBvZiB0aGUgbGl2ZSBQQ00gcXVldWUuICovCmludCBjczM1X2hhbG9fbG9hZChjb25zdCBDczM1SGFsb0lvICosIGNvbnN0IFNoZW5nU3RvY2tBdWRpbyAqLCB1bnNpZ25lZCBhbXAsIENzMzVIYWxvUnVudGltZSAqKTsKaW50IGNzMzVfaGFsb19zdGFydChjb25zdCBDczM1SGFsb0lvICosIENzMzVIYWxvUnVudGltZSAqKTsKaW50IGNzMzVfaGFsb19wbGF5KGNvbnN0IENzMzVIYWxvSW8gKiwgQ3MzNUhhbG9SdW50aW1lICopOwppbnQgY3MzNV9oYWxvX291dHB1dChjb25zdCBDczM1SGFsb0lvICosIENzMzVIYWxvUnVudGltZSAqKTsKaW50IGNzMzVfaGFsb19jaGVjayhjb25zdCBDczM1SGFsb0lvICosIENzMzVIYWxvUnVudGltZSAqKTsKaW50IGNzMzVfaGFsb19tdXRlKGNvbnN0IENzMzVIYWxvSW8gKiwgQ3MzNUhhbG9SdW50aW1lICopOwppbnQgY3MzNV9oYWxvX3BhdXNlKGNvbnN0IENzMzVIYWxvSW8gKiwgQ3MzNUhhbG9SdW50aW1lICopOwppbnQgY3MzNV9oYWxvX3NodXRkb3duKGNvbnN0IENzMzVIYWxvSW8gKiwgQ3MzNUhhbG9SdW50aW1lICopOwojaWZkZWYgX19jcGx1c3BsdXMKfQojZW5kaWYKI2VuZGlmCg==
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+#ifndef SHENG_CS35_HALO_H
+#define SHENG_CS35_HALO_H
+#include "ShengStockAudio.h"
+#ifdef __cplusplus
+extern "C" {
+#endif
+#define CS35_HALO_MAX_ALGORITHMS 128u
+#define CS35_HALO_TRANSFER_BYTES 128u
+typedef struct {uint32_t id, version, xm, xm_words, ym, ym_words;} Cs35Algorithm;
+typedef struct {Cs35Algorithm algorithms[CS35_HALO_MAX_ALGORITHMS+1]; uint32_t count;} Cs35Algorithms;
+/* Raw register bytes are big endian; callback returns nonzero only once the
+ * bounded transfer has completed. It must abort/drain failed I/O before return. */
+typedef struct {
+    void *context;
+    int (*read)(void *, uint32_t reg, uint8_t *, uint32_t);
+    int (*write)(void *, uint32_t reg, const uint8_t *, uint32_t);
+    void (*delay_ms)(void *, uint32_t);
+} Cs35HaloIo;
+int cs35_halo_algorithms(const uint8_t *, uint32_t, Cs35Algorithms *);
+int cs35_halo_read_algorithms(const Cs35HaloIo *, Cs35Algorithms *);
+int cs35_halo_coefficient_register(const Cs35Algorithms *, const Cs35Coefficient *, uint32_t *);
+int cs35_halo_control_register(const Cs35Algorithms *, const Cs35Control *, uint32_t *);
+/* Preload only: core must be stopped and MEM_RDY asserted by its owner. On any
+ * failure the owner must keep output muted and reset the amp before retrying.
+ * This never starts HALO, selects PCM DSP source or enables any amplifier. */
+int cs35_halo_preload(const Cs35HaloIo *, const ShengStockAudio *, unsigned amp, Cs35Algorithms *);
+enum {Cs35HaloIdle, Cs35HaloRunning, Cs35HaloPlaying, Cs35HaloAudible, Cs35HaloPoisoned, Cs35HaloLoaded};
+typedef struct {
+    Cs35Algorithms algorithms;
+    uint32_t halo, audio, error, allow_boot, ambient, balance, phase, tx_mask;
+    uint32_t fault_reg, fault_value, fault_io, fault_phase;
+    uint32_t fault_hw[24]; /* captured before shutdown */
+} Cs35HaloRuntime;
+/* Exclusive owner API. boot loads firmware and coefficients, resolves required
+ * metadata controls and starts HALO while keeping PCM Zero/AMP_EN clear. play
+ * issues the stock mailbox commands but stays muted. output is a separate
+ * final step for the owner after every amp and the ADSP route is qualified.
+ * Any I/O/state failure attempts all independent shutdown steps and poisons
+ * this state. Only a confirmed physical reset permits zero-initialization. */
+int cs35_halo_boot(const Cs35HaloIo *, const ShengStockAudio *, unsigned amp, Cs35HaloRuntime *);
+/* Load while clocks may be absent; start only after ADSP has started TDM.
+ * Splitting these keeps lengthy firmware I/O out of the live PCM queue. */
+int cs35_halo_load(const Cs35HaloIo *, const ShengStockAudio *, unsigned amp, Cs35HaloRuntime *);
+int cs35_halo_start(const Cs35HaloIo *, Cs35HaloRuntime *);
+int cs35_halo_play(const Cs35HaloIo *, Cs35HaloRuntime *);
+int cs35_halo_output(const Cs35HaloIo *, Cs35HaloRuntime *);
+int cs35_halo_check(const Cs35HaloIo *, Cs35HaloRuntime *);
+int cs35_halo_mute(const Cs35HaloIo *, Cs35HaloRuntime *);
+int cs35_halo_pause(const Cs35HaloIo *, Cs35HaloRuntime *);
+int cs35_halo_shutdown(const Cs35HaloIo *, Cs35HaloRuntime *);
+#ifdef __cplusplus
+}
+#endif
+#endif

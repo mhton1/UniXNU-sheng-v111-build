@@ -1,1 +1,94 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJSZWNvbmNpbGUgdGhlIHBpbm5lZCBib2FyZCBjYW5kaWRhdGUgd2l0aCB2ZXJpZmllZCBzdG9jayBVRUZJIHJlc2VydmF0aW9ucy4iIiIKaW1wb3J0IGNvbmZpZ3BhcnNlcgppbXBvcnQgY3N2CmltcG9ydCBoYXNobGliCmltcG9ydCBqc29uCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgcmUKaW1wb3J0IHN1YnByb2Nlc3MKClJPT1QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpwbGF0Zm9ybSA9IFJPT1QgLyAndWVmaS1zaGVuZy9QbGF0Zm9ybXMvWGlhb21pL3NoZW5nUGtnJwpjb25maWdfZmlsZSA9IFJPT1QgLyAnLmNhY2hlL2Zpcm13YXJlL3NoZW5nL3VlZmlwbGF0LmNmZycKY29uZmlnID0gY29uZmlncGFyc2VyLkNvbmZpZ1BhcnNlcihpbnRlcnBvbGF0aW9uPU5vbmUpCmNvbmZpZy5vcHRpb254Zm9ybSA9IHN0cgpjb25maWcucmVhZF9zdHJpbmcoJ1tDb25maWdQYXJhbWV0ZXJzXVxuJyArIGNvbmZpZ19maWxlLnJlYWRfdGV4dCgpLnNwbGl0KCdbQ29uZmlnUGFyYW1ldGVyc10nLCAxKVsxXSkKc3RvY2sgPSBbXQpmb3IgbGluZSBpbiBjb25maWdfZmlsZS5yZWFkX3RleHQoKS5zcGxpdCgnW01lbW9yeU1hcF0nLCAxKVsxXS5zcGxpdCgnW1JlZ2lzdGVyTWFwXScsIDEpWzBdLnNwbGl0bGluZXMoKToKICAgIGlmIGxpbmUuc3RyaXAoKS5zdGFydHN3aXRoKCcweCcpOgogICAgICAgIHJvdyA9IG5leHQoY3N2LnJlYWRlcihbbGluZV0sIHNraXBpbml0aWFsc3BhY2U9VHJ1ZSkpCiAgICAgICAgc3RvY2suYXBwZW5kKChyb3dbMl0sIGludChyb3dbMF0sIDE2KSwgaW50KHJvd1sxXSwgMTYpLCByb3dbMzpdKSkKcmVsYXRpdmUgPSAnUGxhdGZvcm1zL1hpYW9taS9zaGVuZ1BrZy9MaWJyYXJ5L01lbW9yeU1hcExpYi9NZW1vcnlNYXBMaWIuYycKYmFzZWxpbmUgPSBzdWJwcm9jZXNzLmNoZWNrX291dHB1dChbJ2dpdCcsICctQycsIHN0cihST09UIC8gJ3VlZmktc2hlbmcnKSwgJ3Nob3cnLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBmJzI4OWMyNmRlNjQzNTg1YzUwMmZlN2U5N2JiMjUxZDYyY2VjN2E5Y2U6e3JlbGF0aXZlfSddLCB0ZXh0PVRydWUpCnBhdHRlcm4gPSByZS5jb21waWxlKHInXHsiKFteXCJdKykiXHMqLFxzKigweFtcZGEtZkEtRl0rKSxccyooMHhbXGRhLWZBLUZdKyksKFtefV0rKVx9JykKcm93cyA9IFsobVsxXSwgaW50KG1bMl0sIDE2KSwgaW50KG1bM10sIDE2KSwgW3Muc3RyaXAoKSBmb3IgcyBpbiBtWzRdLnNwbGl0KCcsJyldKQogICAgICAgIGZvciBtIGluIHBhdHRlcm4uZmluZGl0ZXIoYmFzZWxpbmUpXQojIFRoZSBzdG9jayByZWdpc3RlciBtYXAgaGFzIG5vIFBDSWUgd2luZG93czsgbm8gUENJZSBkcml2ZXIgaXMgc2VsZWN0ZWQuCnJvd3MgPSBbcm93IGZvciByb3cgaW4gcm93cyBpZiBub3Qgcm93WzBdLnN0YXJ0c3dpdGgoJ1BDSUVfJyldCmFkZGVkID0gW10Kbm9fbWFwID0gW10KZm9yIG5hbWUsIGFkZHJlc3MsIHNpemUsIGF0dHJpYnV0ZXMgaW4gc3RvY2s6CiAgICByZW1haW5pbmcgPSBbKGFkZHJlc3MsIGFkZHJlc3MgKyBzaXplKV0KICAgIGZvciBvbGRfbmFtZSwgb2xkX2FkZHJlc3MsIG9sZF9zaXplLCBvbGRfYXR0cmlidXRlcyBpbiByb3dzOgogICAgICAgIHJlbWFpbmluZyA9IFtwYXJ0IGZvciBsbywgaGkgaW4gcmVtYWluaW5nCiAgICAgICAgICAgICAgICAgICAgIGZvciBwYXJ0IGluIFsobG8sIG1pbihoaSwgb2xkX2FkZHJlc3MpKSwgKG1heChsbywgb2xkX2FkZHJlc3MgKyBvbGRfc2l6ZSksIGhpKV0KICAgICAgICAgICAgICAgICAgICAgaWYgcGFydFswXSA8IHBhcnRbMV1dCiAgICAgICAgaWYgYXR0cmlidXRlc1swXSA9PSAnTm9NYXAnIGFuZCBtYXgoYWRkcmVzcywgb2xkX2FkZHJlc3MpIDwgbWluKGFkZHJlc3MgKyBzaXplLCBvbGRfYWRkcmVzcyArIG9sZF9zaXplKToKICAgICAgICAgICAgb2xkX2F0dHJpYnV0ZXNbMF0gPSAnSG9iT25seU5vQ2FjaGVTZXR0aW5nJwogICAgICAgICAgICBub19tYXAuYXBwZW5kKG9sZF9uYW1lKQogICAgaWYgYXR0cmlidXRlc1swXSA9PSAnQWRkRHluYW1pY01lbScgYW5kIHJlbWFpbmluZzoKICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KCdEeW5hbWljIHJlc2VydmF0aW9uIG5lZWRzIHJ1bnRpbWUgcmVjb25jaWxpYXRpb247IGRvIG5vdCBoYXJkLWNvZGUgaXQnKQogICAgZm9yIGluZGV4LCAobG8sIGhpKSBpbiBlbnVtZXJhdGUocmVtYWluaW5nKToKICAgICAgICBjdXJyZW50ID0gYXR0cmlidXRlcy5jb3B5KCkKICAgICAgICBpZiBjdXJyZW50WzBdID09ICdOb01hcCc6CiAgICAgICAgICAgIGN1cnJlbnRbMF0gPSAnSG9iT25seU5vQ2FjaGVTZXR0aW5nJwogICAgICAgIGxhYmVsID0gbmFtZSBpZiBsZW4ocmVtYWluaW5nKSA9PSAxIGFuZCAobG8sIGhpKSA9PSAoYWRkcmVzcywgYWRkcmVzcyArIHNpemUpIGVsc2UgZid7bmFtZX0gZ2Fwe2luZGV4fScKICAgICAgICBpZiBuYW1lID09ICdOT01BUCc6CiAgICAgICAgICAgIGxhYmVsID0gZidOT01BUCB7bG86MDhYfScKICAgICAgICByb3dzLmFwcGVuZCgobGFiZWwsIGxvLCBoaSAtIGxvLCBjdXJyZW50KSkKICAgICAgICBhZGRlZC5hcHBlbmQoeyduYW1lJzogbGFiZWwsICdiYXNlJzogaGV4KGxvKSwgJ3NpemUnOiBoZXgoaGkgLSBsbyl9KQpmb3IgaW5kZXgsIChuYW1lLCBhZGRyZXNzLCBzaXplLCBfKSBpbiBlbnVtZXJhdGUocm93cyk6CiAgICBpZiBsZW4obmFtZSkgPj0gMzIgb3IgYWRkcmVzcyAlIDQwOTYgb3Igc2l6ZSAlIDQwOTY6CiAgICAgICAgcmFpc2UgU3lzdGVtRXhpdChmJ0ludmFsaWQgcmVnaW9uIG5hbWUvYWxpZ25tZW50OiB7bmFtZX0nKQogICAgZm9yIG90aGVyLCBzZWNvbmQsIGV4dGVudCwgXyBpbiByb3dzW2luZGV4ICsgMTpdOgogICAgICAgIGlmIG1heChhZGRyZXNzLCBzZWNvbmQpIDwgbWluKGFkZHJlc3MgKyBzaXplLCBzZWNvbmQgKyBleHRlbnQpOgogICAgICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KGYnT3ZlcmxhcDoge25hbWV9LCB7b3RoZXJ9JykKaWYgbGVuKHJvd3MpID49IDEyODoKICAgIHJhaXNlIFN5c3RlbUV4aXQoJ01lbW9yeSBkZXNjcmlwdG9yIGNhcGFjaXR5IGV4Y2VlZGVkJykKYm9keSA9ICdcbicuam9pbihmJyAge3sie25hbWV9IiwgMHh7YWRkcmVzczowOFh9LCAweHtzaXplOjA4WH0sIHsiLCAiLmpvaW4oYXR0cmlidXRlcyl9fX0sJwogICAgICAgICAgICAgICAgIGZvciBuYW1lLCBhZGRyZXNzLCBzaXplLCBhdHRyaWJ1dGVzIGluIHJvd3MpCnN0YXJ0ID0gYmFzZWxpbmUuaW5kZXgoJ2dNZW1vcnlEZXNjcmlwdG9yW10gPSB7JykgKyBsZW4oJ2dNZW1vcnlEZXNjcmlwdG9yW10gPSB7JykKZW5kID0gYmFzZWxpbmUuaW5kZXgoJ1xufTsnLCBzdGFydCkKbWVtb3J5X3NvdXJjZSA9IGJhc2VsaW5lWzpzdGFydF0gKyAnXG4nICsgYm9keS5yc3RyaXAoJywnKSArIGJhc2VsaW5lW2VuZDpdCihST09UIC8gJ3VlZmktc2hlbmcnIC8gcmVsYXRpdmUpLndyaXRlX3RleHQobWVtb3J5X3NvdXJjZSkKCm92ZXJyaWRlcyA9IHsnRWFybHlJbml0Q29yZUNudCc6IDEsICdOdW1BY3RpdmVDb3Jlcyc6IDEsICdFbmFibGVNdWx0aVRocmVhZGluZyc6IDAsCiAgICAgICAgICAgICAnRW5hYmxlTXVsdGlDb3JlRnZEZWNvbXByZXNzaW9uJzogMCwgJ0VuYWJsZURpc3BsYXlUaHJlYWQnOiAwLAogICAgICAgICAgICAgJ0VuYWJsZURpc3BsYXlJbWFnZUZ2JzogMCwgJ0VuYWJsZUxvZ0ZzU3luY0luUmV0YWlsJzogMH0KbnVtZXJpYyA9IHt9CnN0cmluZ3MgPSB7fQpmb3Iga2V5LCB2YWx1ZSBpbiBjb25maWdbJ0NvbmZpZ1BhcmFtZXRlcnMnXS5pdGVtcygpOgogICAgdHJ5OgogICAgICAgIG51bWVyaWNba2V5XSA9IGludCh2YWx1ZSwgMCkKICAgIGV4Y2VwdCBWYWx1ZUVycm9yOgogICAgICAgIHN0cmluZ3Nba2V5XSA9IHZhbHVlCm51bWVyaWMucG9wKCdDb25maWdQYXJhbWV0ZXJDb3VudCcsIE5vbmUpCm51bWVyaWMudXBkYXRlKG92ZXJyaWRlcykKY29uZmlndXJhdGlvbiA9IHBsYXRmb3JtIC8gJ0xpYnJhcnkvQ29uZmlndXJhdGlvbk1hcExpYi9Db25maWd1cmF0aW9uTWFwTGliLmMnCnNvdXJjZSA9IGNvbmZpZ3VyYXRpb24ucmVhZF90ZXh0KCkKc3RhcnQgPSBzb3VyY2UuaW5kZXgoJ2dDb25maWd1cmF0aW9uRGVzY3JpcHRvcltdID0geycpICsgbGVuKCdnQ29uZmlndXJhdGlvbkRlc2NyaXB0b3JbXSA9IHsnKQplbmQgPSBzb3VyY2UuaW5kZXgoJ1xufTsnLCBzdGFydCkKYm9keSA9ICcsXG4nLmpvaW4oZicgIHt7IntrZXl9IiwgMHh7dmFsdWU6WH19fScgZm9yIGtleSwgdmFsdWUgaW4gc29ydGVkKG51bWVyaWMuaXRlbXMoKSkpCmNvbmZpZ3VyYXRpb24ud3JpdGVfdGV4dChzb3VyY2VbOnN0YXJ0XSArICdcbicgKyBib2R5ICsgc291cmNlW2VuZDpdKQpyZXBvcnQgPSB7J3N0b2NrX2NvbmZpZ19zaGEyNTYnOiBoYXNobGliLnNoYTI1Nihjb25maWdfZmlsZS5yZWFkX2J5dGVzKCkpLmhleGRpZ2VzdCgpLAogICAgICAgICAgJ3N0b2NrX21lbW9yeV9yZWdpb25zJzogbGVuKHN0b2NrKSwgJ3Jlc3VsdF9tZW1vcnlfcmVnaW9ucyc6IGxlbihyb3dzKSwKICAgICAgICAgICdhZGRlZF9yZWdpb25zJzogYWRkZWQsICd1bm1hcHBlZF9zb3VyY2VfcmVzZXJ2YXRpb25zJzogbm9fbWFwLAogICAgICAgICAgJ251bWVyaWNfcGFyYW1ldGVycyc6IGxlbihudW1lcmljKSwgJ2hlYWRsZXNzX3NpbmdsZV9jcHVfb3ZlcnJpZGVzJzogb3ZlcnJpZGVzLAogICAgICAgICAgJ3N0cmluZ19wYXJhbWV0ZXJzX25vdF9zdXBwb3J0ZWRfYnlfbnVtZXJpY19saWJyYXJ5Jzogc3RyaW5ncywKICAgICAgICAgICdydW50aW1lX21lbW9yeV9wYXJ0aXRpb25zX3ZlcmlmaWVkJzogRmFsc2UsICdoYXJkd2FyZV9ib290X2RlbW9uc3RyYXRlZCc6IEZhbHNlfQpwYXRoID0gUk9PVCAvICdidWlsZC9zaGVuZy9maXJtd2FyZS1yZWNvbmNpbGlhdGlvbi5qc29uJwpwYXRoLnBhcmVudC5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCnBhdGgud3JpdGVfdGV4dChqc29uLmR1bXBzKHJlcG9ydCwgaW5kZW50PTIpICsgJ1xuJykKcHJpbnQoZid7bGVuKHJvd3MpfSBtZW1vcnkgZGVzY3JpcHRvcnM7IHtsZW4oYWRkZWQpfSBzdG9jayBnYXBzIHByb3RlY3RlZDsge2xlbihudW1lcmljKX0gY29uZmlndXJhdGlvbiBwYXJhbWV0ZXJzJykK
+#!/usr/bin/env python3
+"""Reconcile the pinned board candidate with verified stock UEFI reservations."""
+import configparser
+import csv
+import hashlib
+import json
+from pathlib import Path
+import re
+import subprocess
+
+ROOT = Path(__file__).resolve().parents[1]
+platform = ROOT / 'uefi-sheng/Platforms/Xiaomi/shengPkg'
+config_file = ROOT / '.cache/firmware/sheng/uefiplat.cfg'
+config = configparser.ConfigParser(interpolation=None)
+config.optionxform = str
+config.read_string('[ConfigParameters]\n' + config_file.read_text().split('[ConfigParameters]', 1)[1])
+stock = []
+for line in config_file.read_text().split('[MemoryMap]', 1)[1].split('[RegisterMap]', 1)[0].splitlines():
+    if line.strip().startswith('0x'):
+        row = next(csv.reader([line], skipinitialspace=True))
+        stock.append((row[2], int(row[0], 16), int(row[1], 16), row[3:]))
+relative = 'Platforms/Xiaomi/shengPkg/Library/MemoryMapLib/MemoryMapLib.c'
+baseline = subprocess.check_output(['git', '-C', str(ROOT / 'uefi-sheng'), 'show',
+                                    f'289c26de643585c502fe7e97bb251d62cec7a9ce:{relative}'], text=True)
+pattern = re.compile(r'\{"([^\"]+)"\s*,\s*(0x[\da-fA-F]+),\s*(0x[\da-fA-F]+),([^}]+)\}')
+rows = [(m[1], int(m[2], 16), int(m[3], 16), [s.strip() for s in m[4].split(',')])
+        for m in pattern.finditer(baseline)]
+# The stock register map has no PCIe windows; no PCIe driver is selected.
+rows = [row for row in rows if not row[0].startswith('PCIE_')]
+added = []
+no_map = []
+for name, address, size, attributes in stock:
+    remaining = [(address, address + size)]
+    for old_name, old_address, old_size, old_attributes in rows:
+        remaining = [part for lo, hi in remaining
+                     for part in [(lo, min(hi, old_address)), (max(lo, old_address + old_size), hi)]
+                     if part[0] < part[1]]
+        if attributes[0] == 'NoMap' and max(address, old_address) < min(address + size, old_address + old_size):
+            old_attributes[0] = 'HobOnlyNoCacheSetting'
+            no_map.append(old_name)
+    if attributes[0] == 'AddDynamicMem' and remaining:
+        raise SystemExit('Dynamic reservation needs runtime reconciliation; do not hard-code it')
+    for index, (lo, hi) in enumerate(remaining):
+        current = attributes.copy()
+        if current[0] == 'NoMap':
+            current[0] = 'HobOnlyNoCacheSetting'
+        label = name if len(remaining) == 1 and (lo, hi) == (address, address + size) else f'{name} gap{index}'
+        if name == 'NOMAP':
+            label = f'NOMAP {lo:08X}'
+        rows.append((label, lo, hi - lo, current))
+        added.append({'name': label, 'base': hex(lo), 'size': hex(hi - lo)})
+for index, (name, address, size, _) in enumerate(rows):
+    if len(name) >= 32 or address % 4096 or size % 4096:
+        raise SystemExit(f'Invalid region name/alignment: {name}')
+    for other, second, extent, _ in rows[index + 1:]:
+        if max(address, second) < min(address + size, second + extent):
+            raise SystemExit(f'Overlap: {name}, {other}')
+if len(rows) >= 128:
+    raise SystemExit('Memory descriptor capacity exceeded')
+body = '\n'.join(f'  {{"{name}", 0x{address:08X}, 0x{size:08X}, {", ".join(attributes)}}},'
+                 for name, address, size, attributes in rows)
+start = baseline.index('gMemoryDescriptor[] = {') + len('gMemoryDescriptor[] = {')
+end = baseline.index('\n};', start)
+memory_source = baseline[:start] + '\n' + body.rstrip(',') + baseline[end:]
+(ROOT / 'uefi-sheng' / relative).write_text(memory_source)
+
+overrides = {'EarlyInitCoreCnt': 1, 'NumActiveCores': 1, 'EnableMultiThreading': 0,
+             'EnableMultiCoreFvDecompression': 0, 'EnableDisplayThread': 0,
+             'EnableDisplayImageFv': 0, 'EnableLogFsSyncInRetail': 0}
+numeric = {}
+strings = {}
+for key, value in config['ConfigParameters'].items():
+    try:
+        numeric[key] = int(value, 0)
+    except ValueError:
+        strings[key] = value
+numeric.pop('ConfigParameterCount', None)
+numeric.update(overrides)
+configuration = platform / 'Library/ConfigurationMapLib/ConfigurationMapLib.c'
+source = configuration.read_text()
+start = source.index('gConfigurationDescriptor[] = {') + len('gConfigurationDescriptor[] = {')
+end = source.index('\n};', start)
+body = ',\n'.join(f'  {{"{key}", 0x{value:X}}}' for key, value in sorted(numeric.items()))
+configuration.write_text(source[:start] + '\n' + body + source[end:])
+report = {'stock_config_sha256': hashlib.sha256(config_file.read_bytes()).hexdigest(),
+          'stock_memory_regions': len(stock), 'result_memory_regions': len(rows),
+          'added_regions': added, 'unmapped_source_reservations': no_map,
+          'numeric_parameters': len(numeric), 'headless_single_cpu_overrides': overrides,
+          'string_parameters_not_supported_by_numeric_library': strings,
+          'runtime_memory_partitions_verified': False, 'hardware_boot_demonstrated': False}
+path = ROOT / 'build/sheng/firmware-reconciliation.json'
+path.parent.mkdir(parents=True, exist_ok=True)
+path.write_text(json.dumps(report, indent=2) + '\n')
+print(f'{len(rows)} memory descriptors; {len(added)} stock gaps protected; {len(numeric)} configuration parameters')

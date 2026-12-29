@@ -1,1 +1,385 @@
-bmFtZTogcGFja2FnZQoKIyBzY3JpcHRzL3BhY2thZ2Uuc2ggb2YgdGhpcyByZXBvc2l0b3J5IG9uIGEgbWFjT1MgcnVubmVyLCB3aXRoIFVuaVhOVSwgTmF0aXZlTWV0YWwKIyBhbmQgdWVmaS1zaGVuZyBjaGVja291dHMgYmVzaWRlIGl0LiBDb21wYW5pb24gY29tbWl0cyBhcmUgcGlubmVkIGluCiMgY29uZmlncy9jb21wYW5pb24tcGlucy50b21sIHNvIGV2ZXJ5IHJlbGVhc2UgdGFnIGFuZCBtYWluIGJ1aWxkIHJlcHJvZHVjZXMgaXRzCiMgZXhhY3Qgc291cmNlIHJldmlzaW9ucyB6ZXJvLWNvbmZpZyBvbiBmb3JrczogdXNlcyBwdWJsaWMgZGVmYXVsdCBwbGF0Zm9ybSBzZWVkCiMgMDAwMDAwMDEgKGZyZXNoIERhdGEgaW5pdCB1c2VzIGFrcy1kYXRhLWlkZW50aXR5PTI7IG5vcm1hbCBib290cyBkZWZhdWx0IHRvCiMgYWtzLWRhdGEtaWRlbnRpdHk9MSkgYW5kIGRlZmF1bHQgYWNjb3VudCB1bml4bnUvcGFzc3dvcmQgd2hlbiBzZWNyZXRzIGFyZSB1bnNldC4KCm9uOgogIHdvcmtmbG93X2Rpc3BhdGNoOgogICAgaW5wdXRzOgogICAgICBvczoKICAgICAgICBkZXNjcmlwdGlvbjogIk9TIHByb2ZpbGUgb2YgdGhlIGltYWdlcyIKICAgICAgICB0eXBlOiBjaG9pY2UKICAgICAgICBvcHRpb25zOiBbIm1hY29zIiwgIjI3IiwgIjI2IiwgIjE3Il0KICAgICAgICBkZWZhdWx0OiAibWFjb3MiCiAgICAgIHBhZ2Vfc2l6ZToKICAgICAgICBkZXNjcmlwdGlvbjogIkNQVSBwYWdlIHNpemUgKDE2ay80ayBoeWJyaWQgZGVmYXVsdCBmb3IgbWFjb3MvMjc7IDRrIG9wdGlvbmFsIG9yIHJlcXVpcmVkIGZvciAyNi8xNykiCiAgICAgICAgdHlwZTogY2hvaWNlCiAgICAgICAgb3B0aW9uczogWyIxNmsiLCAiNGsiXQogICAgICAgIGRlZmF1bHQ6ICIxNmsiCiAgICAgIHJhbToKICAgICAgICBkZXNjcmlwdGlvbjogIlVFRkkgUkFNIG1lbW9yeS1tYXAgdGFyZ2V0IChhbGwgYnVpbGRzIGJvb3QtOGdiLmltZywgYm9vdC0xMmdiLmltZyBhbmQgYm9vdC0xNmdiLmltZykiCiAgICAgICAgdHlwZTogY2hvaWNlCiAgICAgICAgb3B0aW9uczogWyJhbGwiLCAiOGdiIiwgIjEyZ2IiLCAiMTZnYiJdCiAgICAgICAgZGVmYXVsdDogImFsbCIKICAgICAgdW5peG51X3JlZjoKICAgICAgICBkZXNjcmlwdGlvbjogIlVuaVhOVSBjb3JlIHJlZiAoZW1wdHk6IHBpbm5lZCBjb25maWdzL2NvbXBhbmlvbi1waW5zLnRvbWwgY29tbWl0IG9uIHRhZ3MvbWFpbiwgb3IgbWF0Y2hpbmcgYnJhbmNoIG9uIGZlYXR1cmUgYnJhbmNoZXMpIgogICAgICAgIHR5cGU6IHN0cmluZwogICAgICAgIGRlZmF1bHQ6ICIiCiAgICAgIG5hdGl2ZW1ldGFsX3JlZjoKICAgICAgICBkZXNjcmlwdGlvbjogIk5hdGl2ZU1ldGFsIHJlZiAoZW1wdHk6IHBpbm5lZCBjb25maWdzL2NvbXBhbmlvbi1waW5zLnRvbWwgY29tbWl0IG9uIHRhZ3MvbWFpbiwgb3IgbWF0Y2hpbmcgYnJhbmNoIG9uIGZlYXR1cmUgYnJhbmNoZXMpIgogICAgICAgIHR5cGU6IHN0cmluZwogICAgICAgIGRlZmF1bHQ6ICIiCiAgICAgIGluaXRfZGF0YToKICAgICAgICBkZXNjcmlwdGlvbjogIkNyZWF0ZSBhIE5FVyBpbnN0YWxsYXRpb24gc2VlZCBpZiBubyBzYXZlZCBzZWVkIGV4aXN0cyAobWFjb3MgLyBpUGFkT1MgMjcpIgogICAgICAgIHR5cGU6IGJvb2xlYW4KICAgICAgICBkZWZhdWx0OiB0cnVlCiAgICAgIGRhdGFfc2l6ZV9naWI6CiAgICAgICAgZGVzY3JpcHRpb246ICJPcHRpb25hbCBEYXRhIHBhcnRpdGlvbiBzaXplIGluIEdpQiAoZW1wdHk6IGJvYXJkLnRvbWwgZGVmYXVsdCkiCiAgICAgICAgdHlwZTogc3RyaW5nCiAgICAgICAgZGVmYXVsdDogIiIKICAgICAgdW5pcXVlX2NoaXBfaWQ6CiAgICAgICAgZGVzY3JpcHRpb246ICJPcHRpb25hbCA4LWhleC1kaWdpdCBwbGF0Zm9ybSBzZWVkIChlbXB0eTogc2VjcmV0IFVOSVhOVV9VTklRVUVfQ0hJUF9JRCwgZWxzZSBkZWZhdWx0IDAwMDAwMDAxKSIKICAgICAgICB0eXBlOiBzdHJpbmcKICAgICAgICBkZWZhdWx0OiAiIgogICAgICBkYXRhX3NlZWRfdXJsOgogICAgICAgIGRlc2NyaXB0aW9uOiAiT3B0aW9uYWwgb3JpZ2luYWwgZGF0YS5kYnIgVVJMIGZvciBhbiBleGlzdGluZyBpbnN0YWxsYXRpb247IG90aGVyd2lzZSB1c2UgdGhlIHNhdmVkIGNhY2hlIgogICAgICAgIHR5cGU6IHN0cmluZwogICAgICAgIGRlZmF1bHQ6ICIiCiAgICAgIGRhdGFfc2VlZF9zaGEyNTY6CiAgICAgICAgZGVzY3JpcHRpb246ICJSZXF1aXJlZCBTSEEtMjU2IHdoZW4gZGF0YV9zZWVkX3VybCBpcyBzdXBwbGllZCIKICAgICAgICB0eXBlOiBzdHJpbmcKICAgICAgICBkZWZhdWx0OiAiIgoKcGVybWlzc2lvbnM6CiAgY29udGVudHM6IHJlYWQKCmNvbmN1cnJlbmN5OgogIGdyb3VwOiBwYWNrYWdlLSR7eyBnaXRodWIucmVmIH19LSR7eyBpbnB1dHMub3MgfX0tJHt7IGlucHV0cy5wYWdlX3NpemUgfX0KICBjYW5jZWwtaW4tcHJvZ3Jlc3M6IHRydWUKCmpvYnM6CiAgcGFja2FnZToKICAgIHJ1bnMtb246IG1hY29zLTI2CiAgICB0aW1lb3V0LW1pbnV0ZXM6IDM2MAogICAgZW52OgogICAgICBIT01FQlJFV19OT19BVVRPX1VQREFURTogMQogICAgc3RlcHM6CiAgICAgIC0gdXNlczogYWN0aW9ucy9jaGVja291dEB2NAogICAgICAgIHdpdGg6CiAgICAgICAgICBwYXRoOiBkZXZpY2UKICAgICAgICAgIHN1Ym1vZHVsZXM6IHJlY3Vyc2l2ZQoKICAgICAgLSBuYW1lOiByZXNvbHZlIHJlZnMgYW5kIGJ1aWxkIHBhdGhzCiAgICAgICAgaWQ6IHJlZnMKICAgICAgICBlbnY6CiAgICAgICAgICBJTlBVVF9VTklYTlVfUkVGOiAke3sgaW5wdXRzLnVuaXhudV9yZWYgfX0KICAgICAgICAgIElOUFVUX05BVElWRU1FVEFMX1JFRjogJHt7IGlucHV0cy5uYXRpdmVtZXRhbF9yZWYgfX0KICAgICAgICAgIFJFRl9UWVBFOiAke3sgZ2l0aHViLnJlZl90eXBlIH19CiAgICAgICAgICBSRUZfTkFNRTogJHt7IGdpdGh1Yi5yZWZfbmFtZSB9fQogICAgICAgICAgT1NfSU5QVVQ6ICR7eyBpbnB1dHMub3MgfX0KICAgICAgICAgIFBBR0VfSU5QVVQ6ICR7eyBpbnB1dHMucGFnZV9zaXplIH19CiAgICAgICAgcnVuOiB8CiAgICAgICAgICBldmFsICIkKHB5dGhvbjMgLSBkZXZpY2UvY29uZmlncy9jb21wYW5pb24tcGlucy50b21sIDw8J1BZJwogICAgICAgICAgaW1wb3J0IHJlLCBzaGxleCwgc3lzCiAgICAgICAgICBmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKCiAgICAgICAgICB0ZXh0ID0gUGF0aChzeXMuYXJndlsxXSkucmVhZF90ZXh0KGVuY29kaW5nPSd1dGYtOCcpCiAgICAgICAgICBwaW5zID0ge30KICAgICAgICAgIHRyeToKICAgICAgICAgICAgICBpbXBvcnQgdG9tbGxpYgogICAgICAgICAgICAgIGRhdGEgPSB0b21sbGliLmxvYWRzKHRleHQpCiAgICAgICAgICAgICAgZm9yIGtleSBpbiAoJ3VuaXhudScsICduYXRpdmVtZXRhbCcsICd1ZWZpJyk6CiAgICAgICAgICAgICAgICAgIHBpbnNba2V5XSA9IGRhdGFbJ2NvbXBhbmlvbiddW2tleV1bJ2NvbW1pdCddCiAgICAgICAgICBleGNlcHQgTW9kdWxlTm90Rm91bmRFcnJvcjoKICAgICAgICAgICAgICBzZWMgPSBOb25lCiAgICAgICAgICAgICAgZm9yIHJhdyBpbiB0ZXh0LnNwbGl0bGluZXMoKToKICAgICAgICAgICAgICAgICAgbGluZSA9IHJhdy5zcGxpdCgnIycsIDEpWzBdLnN0cmlwKCkKICAgICAgICAgICAgICAgICAgaWYgbm90IGxpbmU6CiAgICAgICAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICAgICAgICBtID0gcmUubWF0Y2gocideXFtjb21wYW5pb25cLihbYS16MC05X10rKVxdJCcsIGxpbmUpCiAgICAgICAgICAgICAgICAgIGlmIG06CiAgICAgICAgICAgICAgICAgICAgICBzZWMgPSBtLmdyb3VwKDEpCiAgICAgICAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICAgICAgICBtID0gcmUubWF0Y2gocideY29tbWl0XHMqPVxzKiIoWzAtOWEtZkEtRl17NDB9KSIkJywgbGluZSkKICAgICAgICAgICAgICAgICAgaWYgc2VjIGFuZCBtOgogICAgICAgICAgICAgICAgICAgICAgcGluc1tzZWNdID0gbS5ncm91cCgxKQogICAgICAgICAgZm9yIGtleSBpbiAoJ3VuaXhudScsICduYXRpdmVtZXRhbCcsICd1ZWZpJyk6CiAgICAgICAgICAgICAgc2hhID0gcGlucy5nZXQoa2V5LCAnJykKICAgICAgICAgICAgICBpZiBub3QgcmUuZnVsbG1hdGNoKHInWzAtOWEtZl17NDB9Jywgc2hhKToKICAgICAgICAgICAgICAgICAgcmFpc2UgU3lzdGVtRXhpdChmJ0ludmFsaWQgb3IgbWlzc2luZyA0MC1oZXggY29tbWl0IGZvciBjb21wYW5pb24ue2tleX06IHtzaGEhcn0nKQogICAgICAgICAgICAgIHByaW50KGYnUElOX3trZXkudXBwZXIoKX09e3NobGV4LnF1b3RlKHNoYSl9JykKICAgICAgICAgIFBZCiAgICAgICAgICApIgogICAgICAgICAgcmVzb2x2ZV9yZWYoKSB7CiAgICAgICAgICAgIGxvY2FsIHJlcG89IiQxIgogICAgICAgICAgICBsb2NhbCBvdmVycmlkZT0iJDIiCiAgICAgICAgICAgIGxvY2FsIHBpbm5lZD0iJDMiCiAgICAgICAgICAgIGlmIFsgLW4gIiRvdmVycmlkZSIgXTsgdGhlbgogICAgICAgICAgICAgIGVjaG8gIiRvdmVycmlkZSIKICAgICAgICAgICAgICByZXR1cm4KICAgICAgICAgICAgZmkKICAgICAgICAgICAgaWYgWyAiJFJFRl9UWVBFIiA9ICJicmFuY2giIF0gJiYgWyAtbiAiJFJFRl9OQU1FIiBdICYmIFsgIiRSRUZfTkFNRSIgIT0gIm1haW4iIF0gJiYgXAogICAgICAgICAgICAgICBnaXQgbHMtcmVtb3RlIC0tZXhpdC1jb2RlIC0taGVhZHMgImh0dHBzOi8vZ2l0aHViLmNvbS8kcmVwby5naXQiICIkUkVGX05BTUUiID4vZGV2L251bGwgMj4mMTsgdGhlbgogICAgICAgICAgICAgIGVjaG8gIiRSRUZfTkFNRSIKICAgICAgICAgICAgZWxzZQogICAgICAgICAgICAgIGVjaG8gIiRwaW5uZWQiCiAgICAgICAgICAgIGZpCiAgICAgICAgICB9CiAgICAgICAgICBVTklYTlVfUkVGPSQocmVzb2x2ZV9yZWYgIlVuaVhOVS9VbmlYTlUiICIkSU5QVVRfVU5JWE5VX1JFRiIgIiRQSU5fVU5JWE5VIikKICAgICAgICAgIE5BVElWRU1FVEFMX1JFRj0kKHJlc29sdmVfcmVmICJVbmlYTlUvTmF0aXZlTWV0YWwiICIkSU5QVVRfTkFUSVZFTUVUQUxfUkVGIiAiJFBJTl9OQVRJVkVNRVRBTCIpCiAgICAgICAgICBVRUZJX1JFRj0iJFBJTl9VRUZJIgogICAgICAgICAgZWNobyAiUmVzb2x2ZWQgY29tcGFuaW9uIHJlZnMgKHJlZj0ke1JFRl9UWVBFfToke1JFRl9OQU1FfSk6IgogICAgICAgICAgZWNobyAiICBVbmlYTlU6ICAgICAgJFVOSVhOVV9SRUYiCiAgICAgICAgICBlY2hvICIgIE5hdGl2ZU1ldGFsOiAkTkFUSVZFTUVUQUxfUkVGIgogICAgICAgICAgZWNobyAiICB1ZWZpLXNoZW5nOiAgJFVFRklfUkVGIgogICAgICAgICAgRUZGRUNUSVZFX1BBR0U9IiRQQUdFX0lOUFVUIgogICAgICAgICAgY2FzZSAiJE9TX0lOUFVUIiBpbgogICAgICAgICAgICBtYWNvcykKICAgICAgICAgICAgICBPU19ESVI9Im1hY29zLTI3LjMtMjZDNTAzNXIiCiAgICAgICAgICAgICAgQ0ZHX0RJUj0kKFsgIiRFRkZFQ1RJVkVfUEFHRSIgPSAiNGsiIF0gJiYgZWNobyAic2hlbmdfbWFjb3NfNGsiIHx8IGVjaG8gInNoZW5nX21hY29zIikKICAgICAgICAgICAgICBVU0VTX1NFRUQ9InRydWUiCiAgICAgICAgICAgICAgOzsKICAgICAgICAgICAgMjcpCiAgICAgICAgICAgICAgT1NfRElSPSJpcGFkb3MtMjcuMC4xLTI0QTQ0NiIKICAgICAgICAgICAgICBDRkdfRElSPSQoWyAiJEVGRkVDVElWRV9QQUdFIiA9ICI0ayIgXSAmJiBlY2hvICJzaGVuZ19pcGFkb3MyN180ayIgfHwgZWNobyAic2hlbmdfaXBhZG9zMjciKQogICAgICAgICAgICAgIFVTRVNfU0VFRD0idHJ1ZSIKICAgICAgICAgICAgICA7OwogICAgICAgICAgICAyNikKICAgICAgICAgICAgICBPU19ESVI9ImlwYWRvcy0yNi4yLTIzRjg0IgogICAgICAgICAgICAgIENGR19ESVI9InNoZW5nX2lwYWRvczI2IgogICAgICAgICAgICAgIEVGRkVDVElWRV9QQUdFPSI0ayIKICAgICAgICAgICAgICBVU0VTX1NFRUQ9ImZhbHNlIgogICAgICAgICAgICAgIDs7CiAgICAgICAgICAgIDE3KQogICAgICAgICAgICAgIE9TX0RJUj0iaXBhZG9zLTE3LjAtMjFBNTI0OHYiCiAgICAgICAgICAgICAgQ0ZHX0RJUj0ic2hlbmciCiAgICAgICAgICAgICAgRUZGRUNUSVZFX1BBR0U9IjRrIgogICAgICAgICAgICAgIFVTRVNfU0VFRD0iZmFsc2UiCiAgICAgICAgICAgICAgOzsKICAgICAgICAgIGVzYWMKICAgICAgICAgIHsKICAgICAgICAgICAgZWNobyAidW5peG51X3JlZj0kVU5JWE5VX1JFRiIKICAgICAgICAgICAgZWNobyAibmF0aXZlbWV0YWxfcmVmPSROQVRJVkVNRVRBTF9SRUYiCiAgICAgICAgICAgIGVjaG8gInVlZmlfcmVmPSRVRUZJX1JFRiIKICAgICAgICAgICAgZWNobyAib3NfZGlyPSRPU19ESVIiCiAgICAgICAgICAgIGVjaG8gImNmZ19kaXI9JENGR19ESVIiCiAgICAgICAgICAgIGVjaG8gImVmZmVjdGl2ZV9wYWdlPSRFRkZFQ1RJVkVfUEFHRSIKICAgICAgICAgICAgZWNobyAidXNlc19zZWVkPSRVU0VTX1NFRUQiCiAgICAgICAgICAgIGVjaG8gIndvcmtfZGlyPVVuaVhOVS9vdXQvc2hlbmcvJE9TX0RJUi8kQ0ZHX0RJUiIKICAgICAgICAgIH0gPj4gIiRHSVRIVUJfT1VUUFVUIgoKICAgICAgLSB1c2VzOiBhY3Rpb25zL2NoZWNrb3V0QHY0CiAgICAgICAgd2l0aDoKICAgICAgICAgIHJlcG9zaXRvcnk6IFVuaVhOVS9VbmlYTlUKICAgICAgICAgIHJlZjogJHt7IHN0ZXBzLnJlZnMub3V0cHV0cy51bml4bnVfcmVmIH19CiAgICAgICAgICBwYXRoOiBVbmlYTlUKICAgICAgICAgIHN1Ym1vZHVsZXM6IHJlY3Vyc2l2ZQogICAgICAtIHVzZXM6IGFjdGlvbnMvY2hlY2tvdXRAdjQKICAgICAgICB3aXRoOgogICAgICAgICAgcmVwb3NpdG9yeTogVW5pWE5VL05hdGl2ZU1ldGFsCiAgICAgICAgICByZWY6ICR7eyBzdGVwcy5yZWZzLm91dHB1dHMubmF0aXZlbWV0YWxfcmVmIH19CiAgICAgICAgICBwYXRoOiBOYXRpdmVNZXRhbAogICAgICAtIHVzZXM6IGFjdGlvbnMvY2hlY2tvdXRAdjQKICAgICAgICB3aXRoOgogICAgICAgICAgcmVwb3NpdG9yeTogVW5pWE5VL3VlZmktc2hlbmcKICAgICAgICAgIHJlZjogJHt7IHN0ZXBzLnJlZnMub3V0cHV0cy51ZWZpX3JlZiB9fQogICAgICAgICAgcGF0aDogdWVmaS1zaGVuZwogICAgICAgICAgc3VibW9kdWxlczogZmFsc2UKCiAgICAgIC0gbmFtZTogc2VsZWN0IFhjb2RlCiAgICAgICAgcnVuOiB8CiAgICAgICAgICBYQ09ERV9ERVY9IiIKICAgICAgICAgIGlmIFsgLWQgIi9BcHBsaWNhdGlvbnMvWGNvZGVfMjYuNi5hcHAvQ29udGVudHMvRGV2ZWxvcGVyIiBdOyB0aGVuCiAgICAgICAgICAgIFhDT0RFX0RFVj0iL0FwcGxpY2F0aW9ucy9YY29kZV8yNi42LmFwcC9Db250ZW50cy9EZXZlbG9wZXIiCiAgICAgICAgICBlbHNlCiAgICAgICAgICAgIExBVEVTVF8yNj0kKGxzIC1kIC9BcHBsaWNhdGlvbnMvWGNvZGVfMjYuKi5hcHAgMj4vZGV2L251bGwgfCBzb3J0IC1WIHwgdGFpbCAtbiAxIHx8IHRydWUpCiAgICAgICAgICAgIGlmIFsgLW4gIiRMQVRFU1RfMjYiIF0gJiYgWyAtZCAiJExBVEVTVF8yNi9Db250ZW50cy9EZXZlbG9wZXIiIF07IHRoZW4KICAgICAgICAgICAgICBYQ09ERV9ERVY9IiRMQVRFU1RfMjYvQ29udGVudHMvRGV2ZWxvcGVyIgogICAgICAgICAgICBlbGlmIFsgLWQgIi9BcHBsaWNhdGlvbnMvWGNvZGUuYXBwL0NvbnRlbnRzL0RldmVsb3BlciIgXTsgdGhlbgogICAgICAgICAgICAgIFhDT0RFX0RFVj0iL0FwcGxpY2F0aW9ucy9YY29kZS5hcHAvQ29udGVudHMvRGV2ZWxvcGVyIgogICAgICAgICAgICBmaQogICAgICAgICAgZmkKICAgICAgICAgIFsgLW4gIiRYQ09ERV9ERVYiIF0gfHwgeyBlY2hvICJObyB1c2FibGUgWGNvZGUgaW5zdGFsbGF0aW9uIGZvdW5kIHVuZGVyIC9BcHBsaWNhdGlvbnMiID4mMjsgZXhpdCAxOyB9CiAgICAgICAgICBlY2hvICJERVZFTE9QRVJfRElSPSRYQ09ERV9ERVYiID4+ICIkR0lUSFVCX0VOViIKICAgICAgICAgIERFVkVMT1BFUl9ESVI9IiRYQ09ERV9ERVYiIHhjb2RlYnVpbGQgLXZlcnNpb24KICAgICAgICAgIERFVkVMT1BFUl9ESVI9IiRYQ09ERV9ERVYiIHhjcnVuIC0tc2RrIGlwaG9uZW9zIC0tc2hvdy1zZGstdmVyc2lvbgoKICAgICAgLSBuYW1lOiB0b29scwogICAgICAgIHJ1bjogfAogICAgICAgICAgYnJldyBpbnN0YWxsIGR0YyBsbHZtIGxsZCBjbWFrZSBtdG9vbHMgbmluamEgYmlzb24gcGtnY29uZiBydXN0dXAgYmxhY2t0b3AvdGFwL2lwc3cgdW5pZmRlZiB6c3RkIG9wZW5zc2xAMyBnbHNsYW5nCiAgICAgICAgICBMTFZNX1BSRUZJWD0kKGJyZXcgLS1wcmVmaXggbGx2bSkKICAgICAgICAgIExMRF9QUkVGSVg9JChicmV3IC0tcHJlZml4IGxsZCkKICAgICAgICAgIEJJU09OX1BSRUZJWD0kKGJyZXcgLS1wcmVmaXggYmlzb24pCiAgICAgICAgICAjIEtlZXAgSG9tZWJyZXcgbGx2bSBPRkYgUEFUSCBzbyBYY29kZSBjbGFuZyBjb21waWxlcyBYTlUvbWFjT1MgY2xlYW5seS4KICAgICAgICAgIHsKICAgICAgICAgICAgZWNobyAiJEhPTUUvLmNhcmdvL2JpbiIKICAgICAgICAgICAgZWNobyAiJEJJU09OX1BSRUZJWC9iaW4iCiAgICAgICAgICB9ID4+ICIkR0lUSFVCX1BBVEgiCiAgICAgICAgICBUT09MQ0hBSU5fRElSPSIkKHB3ZCkvdWVmaS10b29sY2hhaW4iCiAgICAgICAgICBta2RpciAtcCAiJFRPT0xDSEFJTl9ESVIiCiAgICAgICAgICBmb3IgbmFtZSBpbiBjbGFuZyBsbHZtLWxpYiBsbHZtLXJjIGxsdm0tbm0gbGx2bS1vYmpjb3B5OyBkbwogICAgICAgICAgICBsbiAtc2YgIiRMTFZNX1BSRUZJWC9iaW4vJG5hbWUiICIkVE9PTENIQUlOX0RJUi8kbmFtZSIKICAgICAgICAgIGRvbmUKICAgICAgICAgIGxuIC1zZiAiJExMRF9QUkVGSVgvYmluL2xsZC1saW5rIiAiJFRPT0xDSEFJTl9ESVIvbGxkLWxpbmsiCiAgICAgICAgICBlY2hvICJDTEFOR19CSU49JFRPT0xDSEFJTl9ESVIvIiA+PiAiJEdJVEhVQl9FTlYiCiAgICAgICAgICBlY2hvICJOQVRJVkVfTUVUQUxfRElSPSQocHdkKS9OYXRpdmVNZXRhbCIgPj4gIiRHSVRIVUJfRU5WIgogICAgICAgICAgZWNobyAiVU5JWE5VX05BVElWRU1FVEFMX0RJUj0kKHB3ZCkvTmF0aXZlTWV0YWwiID4+ICIkR0lUSFVCX0VOViIKCiAgICAgICAgICBSVVNUX0NIQU5ORUw9InN0YWJsZSIKICAgICAgICAgIGlmIFsgLWYgIk5hdGl2ZU1ldGFsL3J1c3QtdG9vbGNoYWluLnRvbWwiIF07IHRoZW4KICAgICAgICAgICAgUEFSU0VEPSQocHl0aG9uMyAtIDw8J1BZJwogICAgICAgICAgaW1wb3J0IHRvbWxsaWIKICAgICAgICAgIGZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAogICAgICAgICAgdGMgPSB0b21sbGliLmxvYWRzKFBhdGgoJ05hdGl2ZU1ldGFsL3J1c3QtdG9vbGNoYWluLnRvbWwnKS5yZWFkX3RleHQoKSkuZ2V0KCd0b29sY2hhaW4nLCB7fSkKICAgICAgICAgIHByaW50KHRjLmdldCgnY2hhbm5lbCcsICdzdGFibGUnKSkKICAgICAgICAgIFBZCiAgICAgICAgICAgICkKICAgICAgICAgICAgWyAtbiAiJFBBUlNFRCIgXSAmJiBSVVNUX0NIQU5ORUw9IiRQQVJTRUQiCiAgICAgICAgICBmaQogICAgICAgICAgcnVzdHVwIHRvb2xjaGFpbiBpbnN0YWxsICIkUlVTVF9DSEFOTkVMIiAtLXByb2ZpbGUgbWluaW1hbCAtLWNvbXBvbmVudCBydXN0LXNyYwogICAgICAgICAgcnVzdHVwIGRlZmF1bHQgIiRSVVNUX0NIQU5ORUwiCgogICAgICAgICAgIyBGYWlsIGZhc3QsIG5hbWluZyB0aGUgdG9vbCwgYmVmb3JlIGJ1aWxkaW5nLgogICAgICAgICAgb2s9MQogICAgICAgICAgZm9yIHQgaW4gY2xhbmcgeGNvZGVidWlsZCBtYWtlIGdpdCBuaW5qYSBjbWFrZSBkdGMgZmR0Z2V0IGZkdHB1dCBhZWEgY29tcHJlc3Npb25fdG9vbCBcCiAgICAgICAgICAgICAgICAgICBtZm9ybWF0IG1jb3B5IGlwc3cgdW5pZmRlZiB6c3RkOyBkbwogICAgICAgICAgICBjb21tYW5kIC12ICIkdCIgPi9kZXYvbnVsbCB8fCB7IGVjaG8gIm1pc3NpbmcgdG9vbDogJHQiOyBvaz0wOyB9CiAgICAgICAgICBkb25lCiAgICAgICAgICBmb3IgdCBpbiBsbGQtbGluayBsbHZtLWxpYiBsbHZtLXJjIGxsdm0tbm0gbGx2bS1vYmpjb3B5OyBkbwogICAgICAgICAgICBbIC14ICIkVE9PTENIQUlOX0RJUi8kdCIgXSB8fCB7IGVjaG8gIm1pc3NpbmcgTExWTSB0b29sOiAkdCI7IG9rPTA7IH0KICAgICAgICAgIGRvbmUKICAgICAgICAgIFsgIiRvayIgPSAxIF0KCiAgICAgIC0gbmFtZTogcGxhdGZvcm0gc2VlZAogICAgICAgIGlkOiBzZWVkLWtleQogICAgICAgIGVudjoKICAgICAgICAgIElOUFVUX1NFRUQ6ICR7eyBpbnB1dHMudW5pcXVlX2NoaXBfaWQgfX0KICAgICAgICAgIFNFQ1JFVF9TRUVEOiAke3sgc2VjcmV0cy5VTklYTlVfVU5JUVVFX0NISVBfSUQgfX0KICAgICAgICAgIElOUFVUX0RBVEFfR0lCOiAke3sgaW5wdXRzLmRhdGFfc2l6ZV9naWIgfX0KICAgICAgICBydW46IHwKICAgICAgICAgIFNFRUQ9IiR7SU5QVVRfU0VFRDotJHtTRUNSRVRfU0VFRDotMDAwMDAwMDF9fSIKICAgICAgICAgIGlmICEgW1sgIiRTRUVEIiA9fiBeWzAtOWEtZkEtRl17OH0kIF1dOyB0aGVuCiAgICAgICAgICAgIGVjaG8gInVuaXF1ZV9jaGlwX2lkIC8gVU5JWE5VX1VOSVFVRV9DSElQX0lEIG11c3QgYmUgOCBoZXggZGlnaXRzLCBnb3QgJyRTRUVEJyIgPiYyCiAgICAgICAgICAgIGV4aXQgMQogICAgICAgICAgZmkKICAgICAgICAgIGlmIFsgLW4gIiRJTlBVVF9EQVRBX0dJQiIgXSAmJiAhIFtbICIkSU5QVVRfREFUQV9HSUIiID1+IF5bMS05XVswLTldKiQgXV07IHRoZW4KICAgICAgICAgICAgZWNobyAiZGF0YV9zaXplX2dpYiBtdXN0IGJlIGEgcG9zaXRpdmUgaW50ZWdlciBHaUIsIGdvdCAnJElOUFVUX0RBVEFfR0lCJyIgPiYyCiAgICAgICAgICAgIGV4aXQgMQogICAgICAgICAgZmkKICAgICAgICAgIGlmIFsgLXogIiRJTlBVVF9TRUVEIiBdICYmIFsgLXogIiRTRUNSRVRfU0VFRCIgXTsgdGhlbgogICAgICAgICAgICBlY2hvICI6Om5vdGljZTo6VXNpbmcgcHVibGljIGRlZmF1bHQgcGxhdGZvcm0gc2VlZCAwMDAwMDAwMSAoZnJlc2ggRGF0YSBpbml0IHVzZXMgYWtzLWRhdGEtaWRlbnRpdHk9Mjsgbm9ybWFsIGJvb3RzIGRlZmF1bHQgdG8gYWtzLWRhdGEtaWRlbnRpdHk9MSkuIgogICAgICAgICAgZmkKICAgICAgICAgIHB5dGhvbjMgLSAiJFNFRUQiIDw8J1BZJwogICAgICAgICAgaW1wb3J0IGhhc2hsaWIsIG9zLCBzeXMKICAgICAgICAgIHNlZWQgPSBzeXMuYXJndlsxXS5sb3dlcigpCiAgICAgICAgICB3aXRoIG9wZW4ob3MuZW52aXJvblsnR0lUSFVCX09VVFBVVCddLCAnYScpIGFzIG91dDoKICAgICAgICAgICAgICBvdXQud3JpdGUoJ3NlZWQ9JyArIHNlZWQgKyAnXG4nKQogICAgICAgICAgICAgIG91dC53cml0ZSgna2V5PWRhdGEtc2VlZC12My0nICsgaGFzaGxpYi5zaGEyNTYoc2VlZC5lbmNvZGUoKSkuaGV4ZGlnZXN0KClbOjE2XSArICdcbicpCiAgICAgICAgICBQWQoKICAgICAgLSB1c2VzOiBhY3Rpb25zL2NhY2hlQHY0CiAgICAgICAgaWY6IGlucHV0cy5vcyA9PSAnMjcnCiAgICAgICAgd2l0aDoKICAgICAgICAgIHBhdGg6IFVuaVhOVS8uY2FjaGUvYXBwbGUtYXV0aC1kZXBzCiAgICAgICAgICBrZXk6IGFwcGxlLWF1dGgtZGVwcy12MC4xLjMtbWJlZHRscy0zLjYuMi0ke3sgaGFzaEZpbGVzKCdVbmlYTlUvc2NyaXB0cy9hcHBsZS1hdXRoLWNvbXBhdC9hbmlzZXR0ZWQvYXBwbGUtYXV0aC1zdG9yZS12MS1tZC5wYXRjaCcpIH19LSR7eyBpbnB1dHMub3MgfX0KCiAgICAgIC0gdXNlczogYWN0aW9ucy9jYWNoZS9yZXN0b3JlQHY0CiAgICAgICAgaWQ6IGRhdGEtY2FjaGUKICAgICAgICBpZjogc3RlcHMucmVmcy5vdXRwdXRzLnVzZXNfc2VlZCA9PSAndHJ1ZScKICAgICAgICB3aXRoOgogICAgICAgICAgcGF0aDogfAogICAgICAgICAgICAke3sgc3RlcHMucmVmcy5vdXRwdXRzLndvcmtfZGlyIH19L3J1bnRpbWUvZGF0YS5kYnIKICAgICAgICAgICAgJHt7IHN0ZXBzLnJlZnMub3V0cHV0cy53b3JrX2RpciB9fS9ydW50aW1lL2lucHV0cy5qc29uCiAgICAgICAgICBrZXk6ICR7eyBzdGVwcy5zZWVkLWtleS5vdXRwdXRzLmtleSB9fS0ke3sgaW5wdXRzLm9zIH19LSR7eyBzdGVwcy5yZWZzLm91dHB1dHMuZWZmZWN0aXZlX3BhZ2UgfX0KCiAgICAgIC0gbmFtZTogcHJlcGFyZSBwcmVzZXJ2ZWQgRGF0YSBzZWVkCiAgICAgICAgaWY6IHN0ZXBzLnJlZnMub3V0cHV0cy51c2VzX3NlZWQgPT0gJ3RydWUnCiAgICAgICAgZW52OgogICAgICAgICAgSU5JVF9EQVRBOiAke3sgaW5wdXRzLmluaXRfZGF0YSB9fQogICAgICAgICAgV09SS19ESVI6ICR7eyBzdGVwcy5yZWZzLm91dHB1dHMud29ya19kaXIgfX0KICAgICAgICBydW46IHwKICAgICAgICAgIHB5dGhvbjMgLSA8PCdQWScKICAgICAgICAgIGltcG9ydCBoYXNobGliLCBqc29uLCBvcywgcGF0aGxpYiwgdXJsbGliLnJlcXVlc3QKICAgICAgICAgIGlucHV0cyA9IGpzb24ubG9hZHMocGF0aGxpYi5QYXRoKG9zLmVudmlyb25bJ0dJVEhVQl9FVkVOVF9QQVRIJ10pLnJlYWRfdGV4dCgpKS5nZXQoJ2lucHV0cycsIHt9KQogICAgICAgICAgcGF0aCA9IHBhdGhsaWIuUGF0aChvcy5lbnZpcm9uWydXT1JLX0RJUiddKSAvICdydW50aW1lL2RhdGEuZGJyJwogICAgICAgICAgdXJsID0gKGlucHV0cy5nZXQoJ2RhdGFfc2VlZF91cmwnKSBvciAnJykuc3RyaXAoKQogICAgICAgICAgZGlnZXN0ID0gKGlucHV0cy5nZXQoJ2RhdGFfc2VlZF9zaGEyNTYnKSBvciAnJykuc3RyaXAoKS5sb3dlcigpCiAgICAgICAgICBpZiB1cmw6CiAgICAgICAgICAgICAgcHJpbnQoJzo6YWRkLW1hc2s6OicgKyB1cmwpCiAgICAgICAgICAgICAgaWYgbm90IHVybC5zdGFydHN3aXRoKCdodHRwczovLycpIG9yIGxlbihkaWdlc3QpICE9IDY0IG9yIGFueShjIG5vdCBpbiAnMDEyMzQ1Njc4OWFiY2RlZicgZm9yIGMgaW4gZGlnZXN0KToKICAgICAgICAgICAgICAgICAgcmFpc2UgU3lzdGVtRXhpdCgnQSBzZWVkIFVSTCByZXF1aXJlcyBIVFRQUyBhbmQgaXRzIFNIQS0yNTYnKQogICAgICAgICAgICAgIHdpdGggdXJsbGliLnJlcXVlc3QudXJsb3Blbih1cmwsIHRpbWVvdXQ9MTIwKSBhcyBzb3VyY2U6CiAgICAgICAgICAgICAgICAgIGRhdGEgPSBzb3VyY2UucmVhZCg2NCAqIDEwMjQgKiAxMDI0ICsgMSkKICAgICAgICAgICAgICBpZiBsZW4oZGF0YSkgPiA2NCAqIDEwMjQgKiAxMDI0IG9yIGhhc2hsaWIuc2hhMjU2KGRhdGEpLmhleGRpZ2VzdCgpICE9IGRpZ2VzdDoKICAgICAgICAgICAgICAgICAgcmFpc2UgU3lzdGVtRXhpdCgnU2VlZCBzaXplIG9yIFNIQS0yNTYgbWlzbWF0Y2gnKQogICAgICAgICAgICAgIGlmIHBhdGguZXhpc3RzKCkgYW5kIHBhdGgucmVhZF9ieXRlcygpICE9IGRhdGE6CiAgICAgICAgICAgICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoJ1NhdmVkIHNlZWQgZGlmZmVyczsgcHJlc2VydmUgYW5kIGluc3BlY3QgaXQgaW5zdGVhZCBvZiByZXBsYWNpbmcgdGhpcyBpbnN0YWxsYXRpb24nKQogICAgICAgICAgICAgIHBhdGgucGFyZW50Lm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKICAgICAgICAgICAgICBwYXRoLndyaXRlX2J5dGVzKGRhdGEpCiAgICAgICAgICBpZiBub3QgcGF0aC5pc19maWxlKCkgYW5kIG9zLmVudmlyb25bJ0lOSVRfREFUQSddICE9ICd0cnVlJzoKICAgICAgICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KCdObyBzYXZlZCBzZWVkLiBTdXBwbHkgdGhlIE9SSUdJTkFMIHNlZWQgZm9yIGFuIGV4aXN0aW5nIGluc3RhbGxhdGlvbiwgb3Igc2VsZWN0IGluaXRfZGF0YSBmb3IgYSBGSVJTVCBpbnN0YWxsYXRpb24nKQogICAgICAgICAgUFkKCiAgICAgIC0gbmFtZTogcGFja2FnZQogICAgICAgIHdvcmtpbmctZGlyZWN0b3J5OiBkZXZpY2UKICAgICAgICBlbnY6CiAgICAgICAgICBVTklYTlVfVU5JUVVFX0NISVBfSUQ6ICR7eyBzdGVwcy5zZWVkLWtleS5vdXRwdXRzLnNlZWQgfX0KICAgICAgICAgIFVOSVhOVV9MQUJfUEFTU1dPUkQ6ICR7eyBzZWNyZXRzLlVOSVhOVV9MQUJfUEFTU1dPUkQgfX0KICAgICAgICAgIFVOSVhOVV9EQVRBX0dJQjogJHt7IGlucHV0cy5kYXRhX3NpemVfZ2liIH19CiAgICAgICAgICBHSVRIVUJfVE9LRU46ICR7eyBnaXRodWIudG9rZW4gfX0KICAgICAgICAgIElOSVRfREFUQTogJHt7IGlucHV0cy5pbml0X2RhdGEgfX0KICAgICAgICAgIE9TX1BST0ZJTEU6ICR7eyBpbnB1dHMub3MgfX0KICAgICAgICAgIFBBR0VfU0laRTogJHt7IHN0ZXBzLnJlZnMub3V0cHV0cy5lZmZlY3RpdmVfcGFnZSB9fQogICAgICAgICAgUkFNX1RBUkdFVDogJHt7IGlucHV0cy5yYW0gfX0KICAgICAgICAgIFVTRVNfU0VFRDogJHt7IHN0ZXBzLnJlZnMub3V0cHV0cy51c2VzX3NlZWQgfX0KICAgICAgICBydW46IHwKICAgICAgICAgIGlmIFsgLXogIiRVTklYTlVfTEFCX1BBU1NXT1JEIiBdOyB0aGVuCiAgICAgICAgICAgIGV4cG9ydCBVTklYTlVfTEFCX1BBU1NXT1JEPSJwYXNzd29yZCIKICAgICAgICAgICAgZWNobyAiOjp3YXJuaW5nOjpVTklYTlVfTEFCX1BBU1NXT1JEIGlzIG5vdCBzZXQ7IHVzaW5nIHB1YmxpYyBkZWZhdWx0IHBhc3N3b3JkICdwYXNzd29yZCcgZm9yIHVzZXIgJ3VuaXhudScuIENoYW5nZSBpdCBhZnRlciBmaXJzdCBsb2dpbiEiCiAgICAgICAgICBmaQogICAgICAgICAgYXJncz0oCiAgICAgICAgICAgIC0tb3MgIiRPU19QUk9GSUxFIgogICAgICAgICAgICAtLXBhZ2Utc2l6ZSAiJFBBR0VfU0laRSIKICAgICAgICAgICAgLS1yYW0gIiRSQU1fVEFSR0VUIgogICAgICAgICAgICAtLWdwdS1iYWNrZW5kIG5hdGl2ZQogICAgICAgICAgICAtLXVuaXhudSAuLi9VbmlYTlUKICAgICAgICAgICAgLS11ZWZpIC4uL3VlZmktc2hlbmcKICAgICAgICAgICkKICAgICAgICAgIGlmIFsgIiRVU0VTX1NFRUQiID0gdHJ1ZSBdICYmIFsgIiRJTklUX0RBVEEiID0gdHJ1ZSBdOyB0aGVuCiAgICAgICAgICAgIGFyZ3MrPSgtLWluaXQtZGF0YSkKICAgICAgICAgIGZpCiAgICAgICAgICBzY3JpcHRzL3BhY2thZ2Uuc2ggIiR7YXJnc1tAXX0iCgogICAgICAtIHVzZXM6IGFjdGlvbnMvY2FjaGUvc2F2ZUB2NAogICAgICAgIGlmOiBhbHdheXMoKSAmJiBzdGVwcy5yZWZzLm91dHB1dHMudXNlc19zZWVkID09ICd0cnVlJyAmJiBzdGVwcy5kYXRhLWNhY2hlLm91dHB1dHMuY2FjaGUtaGl0ICE9ICd0cnVlJyAmJiBoYXNoRmlsZXMoZm9ybWF0KCd7MH0vcnVudGltZS9kYXRhLmRicicsIHN0ZXBzLnJlZnMub3V0cHV0cy53b3JrX2RpcikpICE9ICcnCiAgICAgICAgd2l0aDoKICAgICAgICAgIHBhdGg6IHwKICAgICAgICAgICAgJHt7IHN0ZXBzLnJlZnMub3V0cHV0cy53b3JrX2RpciB9fS9ydW50aW1lL2RhdGEuZGJyCiAgICAgICAgICAgICR7eyBzdGVwcy5yZWZzLm91dHB1dHMud29ya19kaXIgfX0vcnVudGltZS9pbnB1dHMuanNvbgogICAgICAgICAga2V5OiAke3sgc3RlcHMuc2VlZC1rZXkub3V0cHV0cy5rZXkgfX0tJHt7IGlucHV0cy5vcyB9fS0ke3sgc3RlcHMucmVmcy5vdXRwdXRzLmVmZmVjdGl2ZV9wYWdlIH19CgogICAgICAtIG5hbWU6IGluc3RhbGxhdGlvbiBzZWVkIGJhY2t1cAogICAgICAgIGlmOiBhbHdheXMoKSAmJiBzdGVwcy5yZWZzLm91dHB1dHMudXNlc19zZWVkID09ICd0cnVlJyAmJiBoYXNoRmlsZXMoZm9ybWF0KCd7MH0vcnVudGltZS9kYXRhLmRicicsIHN0ZXBzLnJlZnMub3V0cHV0cy53b3JrX2RpcikpICE9ICcnCiAgICAgICAgdXNlczogYWN0aW9ucy91cGxvYWQtYXJ0aWZhY3RAdjQKICAgICAgICB3aXRoOgogICAgICAgICAgbmFtZTogaW5zdGFsbGF0aW9uLXNlZWQtJHt7IGlucHV0cy5vcyB9fS0ke3sgc3RlcHMucmVmcy5vdXRwdXRzLmVmZmVjdGl2ZV9wYWdlIH19CiAgICAgICAgICByZXRlbnRpb24tZGF5czogMQogICAgICAgICAgcGF0aDogfAogICAgICAgICAgICAke3sgc3RlcHMucmVmcy5vdXRwdXRzLndvcmtfZGlyIH19L3J1bnRpbWUvZGF0YS5kYnIKICAgICAgICAgICAgJHt7IHN0ZXBzLnJlZnMub3V0cHV0cy53b3JrX2RpciB9fS9ydW50aW1lL2lucHV0cy5qc29uCgogICAgICAtIG5hbWU6IGltYWdlcwogICAgICAgIHVzZXM6IGFjdGlvbnMvdXBsb2FkLWFydGlmYWN0QHY0CiAgICAgICAgd2l0aDoKICAgICAgICAgIG5hbWU6IGltYWdlcy0ke3sgaW5wdXRzLm9zIH19LSR7eyBzdGVwcy5yZWZzLm91dHB1dHMuZWZmZWN0aXZlX3BhZ2UgfX0ke3sgaW5wdXRzLnJhbSA9PSAnYWxsJyAmJiAnJyB8fCBmb3JtYXQoJy17MH0nLCBpbnB1dHMucmFtKSB9fQogICAgICAgICAgcmV0ZW50aW9uLWRheXM6IDEKICAgICAgICAgIGlmLW5vLWZpbGVzLWZvdW5kOiBlcnJvcgogICAgICAgICAgcGF0aDogfAogICAgICAgICAgICAke3sgc3RlcHMucmVmcy5vdXRwdXRzLndvcmtfZGlyIH19L2Jvb3QvYm9vdCouaW1nCiAgICAgICAgICAgICR7eyBzdGVwcy5yZWZzLm91dHB1dHMud29ya19kaXIgfX0vcGF5bG9hZC9wYXlsb2FkLmltZwogICAgICAgICAgICAke3sgc3RlcHMucmVmcy5vdXRwdXRzLndvcmtfZGlyIH19L2tlcm5lbC9rZXJuZWwubWFjaG8KICAgICAgICAgICAgJHt7IHN0ZXBzLnJlZnMub3V0cHV0cy53b3JrX2RpciB9fS9wYWNrYWdlLm1hbmlmZXN0Lmpzb24K
+name: package
+
+# scripts/package.sh of this repository on a macOS runner, with UniXNU, NativeMetal
+# and uefi-sheng checkouts beside it. Companion commits are pinned in
+# configs/companion-pins.toml so every release tag and main build reproduces its
+# exact source revisions zero-config on forks: uses public default platform seed
+# 00000001 (fresh Data init uses aks-data-identity=2; normal boots default to
+# aks-data-identity=1) and default account unixnu/password when secrets are unset.
+
+on:
+  workflow_dispatch:
+    inputs:
+      os:
+        description: "OS profile of the images"
+        type: choice
+        options: ["macos", "27", "26", "17"]
+        default: "macos"
+      page_size:
+        description: "CPU page size (16k/4k hybrid default for macos/27; 4k optional or required for 26/17)"
+        type: choice
+        options: ["16k", "4k"]
+        default: "16k"
+      ram:
+        description: "UEFI RAM memory-map target (all builds boot-8gb.img, boot-12gb.img and boot-16gb.img)"
+        type: choice
+        options: ["all", "8gb", "12gb", "16gb"]
+        default: "all"
+      unixnu_ref:
+        description: "UniXNU core ref (empty: pinned configs/companion-pins.toml commit on tags/main, or matching branch on feature branches)"
+        type: string
+        default: ""
+      nativemetal_ref:
+        description: "NativeMetal ref (empty: pinned configs/companion-pins.toml commit on tags/main, or matching branch on feature branches)"
+        type: string
+        default: ""
+      init_data:
+        description: "Create a NEW installation seed if no saved seed exists (macos / iPadOS 27)"
+        type: boolean
+        default: true
+      data_size_gib:
+        description: "Optional Data partition size in GiB (empty: board.toml default)"
+        type: string
+        default: ""
+      unique_chip_id:
+        description: "Optional 8-hex-digit platform seed (empty: secret UNIXNU_UNIQUE_CHIP_ID, else default 00000001)"
+        type: string
+        default: ""
+      data_seed_url:
+        description: "Optional original data.dbr URL for an existing installation; otherwise use the saved cache"
+        type: string
+        default: ""
+      data_seed_sha256:
+        description: "Required SHA-256 when data_seed_url is supplied"
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: package-${{ github.ref }}-${{ inputs.os }}-${{ inputs.page_size }}
+  cancel-in-progress: true
+
+jobs:
+  package:
+    runs-on: macos-26
+    timeout-minutes: 360
+    env:
+      HOMEBREW_NO_AUTO_UPDATE: 1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: device
+          submodules: recursive
+
+      - name: resolve refs and build paths
+        id: refs
+        env:
+          INPUT_UNIXNU_REF: ${{ inputs.unixnu_ref }}
+          INPUT_NATIVEMETAL_REF: ${{ inputs.nativemetal_ref }}
+          REF_TYPE: ${{ github.ref_type }}
+          REF_NAME: ${{ github.ref_name }}
+          OS_INPUT: ${{ inputs.os }}
+          PAGE_INPUT: ${{ inputs.page_size }}
+        run: |
+          eval "$(python3 - device/configs/companion-pins.toml <<'PY'
+          import re, shlex, sys
+          from pathlib import Path
+
+          text = Path(sys.argv[1]).read_text(encoding='utf-8')
+          pins = {}
+          try:
+              import tomllib
+              data = tomllib.loads(text)
+              for key in ('unixnu', 'nativemetal', 'uefi'):
+                  pins[key] = data['companion'][key]['commit']
+          except ModuleNotFoundError:
+              sec = None
+              for raw in text.splitlines():
+                  line = raw.split('#', 1)[0].strip()
+                  if not line:
+                      continue
+                  m = re.match(r'^\[companion\.([a-z0-9_]+)\]$', line)
+                  if m:
+                      sec = m.group(1)
+                      continue
+                  m = re.match(r'^commit\s*=\s*"([0-9a-fA-F]{40})"$', line)
+                  if sec and m:
+                      pins[sec] = m.group(1)
+          for key in ('unixnu', 'nativemetal', 'uefi'):
+              sha = pins.get(key, '')
+              if not re.fullmatch(r'[0-9a-f]{40}', sha):
+                  raise SystemExit(f'Invalid or missing 40-hex commit for companion.{key}: {sha!r}')
+              print(f'PIN_{key.upper()}={shlex.quote(sha)}')
+          PY
+          )"
+          resolve_ref() {
+            local repo="$1"
+            local override="$2"
+            local pinned="$3"
+            if [ -n "$override" ]; then
+              echo "$override"
+              return
+            fi
+            if [ "$REF_TYPE" = "branch" ] && [ -n "$REF_NAME" ] && [ "$REF_NAME" != "main" ] && \
+               git ls-remote --exit-code --heads "https://github.com/$repo.git" "$REF_NAME" >/dev/null 2>&1; then
+              echo "$REF_NAME"
+            else
+              echo "$pinned"
+            fi
+          }
+          UNIXNU_REF=$(resolve_ref "UniXNU/UniXNU" "$INPUT_UNIXNU_REF" "$PIN_UNIXNU")
+          NATIVEMETAL_REF=$(resolve_ref "UniXNU/NativeMetal" "$INPUT_NATIVEMETAL_REF" "$PIN_NATIVEMETAL")
+          UEFI_REF="$PIN_UEFI"
+          echo "Resolved companion refs (ref=${REF_TYPE}:${REF_NAME}):"
+          echo "  UniXNU:      $UNIXNU_REF"
+          echo "  NativeMetal: $NATIVEMETAL_REF"
+          echo "  uefi-sheng:  $UEFI_REF"
+          EFFECTIVE_PAGE="$PAGE_INPUT"
+          case "$OS_INPUT" in
+            macos)
+              OS_DIR="macos-27.3-26C5035r"
+              CFG_DIR=$([ "$EFFECTIVE_PAGE" = "4k" ] && echo "sheng_macos_4k" || echo "sheng_macos")
+              USES_SEED="true"
+              ;;
+            27)
+              OS_DIR="ipados-27.0.1-24A446"
+              CFG_DIR=$([ "$EFFECTIVE_PAGE" = "4k" ] && echo "sheng_ipados27_4k" || echo "sheng_ipados27")
+              USES_SEED="true"
+              ;;
+            26)
+              OS_DIR="ipados-26.2-23F84"
+              CFG_DIR="sheng_ipados26"
+              EFFECTIVE_PAGE="4k"
+              USES_SEED="false"
+              ;;
+            17)
+              OS_DIR="ipados-17.0-21A5248v"
+              CFG_DIR="sheng"
+              EFFECTIVE_PAGE="4k"
+              USES_SEED="false"
+              ;;
+          esac
+          {
+            echo "unixnu_ref=$UNIXNU_REF"
+            echo "nativemetal_ref=$NATIVEMETAL_REF"
+            echo "uefi_ref=$UEFI_REF"
+            echo "os_dir=$OS_DIR"
+            echo "cfg_dir=$CFG_DIR"
+            echo "effective_page=$EFFECTIVE_PAGE"
+            echo "uses_seed=$USES_SEED"
+            echo "work_dir=UniXNU/out/sheng/$OS_DIR/$CFG_DIR"
+          } >> "$GITHUB_OUTPUT"
+
+      - uses: actions/checkout@v4
+        with:
+          repository: UniXNU/UniXNU
+          ref: ${{ steps.refs.outputs.unixnu_ref }}
+          path: UniXNU
+          submodules: recursive
+      - uses: actions/checkout@v4
+        with:
+          repository: UniXNU/NativeMetal
+          ref: ${{ steps.refs.outputs.nativemetal_ref }}
+          path: NativeMetal
+      - uses: actions/checkout@v4
+        with:
+          repository: UniXNU/uefi-sheng
+          ref: ${{ steps.refs.outputs.uefi_ref }}
+          path: uefi-sheng
+          submodules: false
+
+      - name: select Xcode
+        run: |
+          XCODE_DEV=""
+          if [ -d "/Applications/Xcode_26.6.app/Contents/Developer" ]; then
+            XCODE_DEV="/Applications/Xcode_26.6.app/Contents/Developer"
+          else
+            LATEST_26=$(ls -d /Applications/Xcode_26.*.app 2>/dev/null | sort -V | tail -n 1 || true)
+            if [ -n "$LATEST_26" ] && [ -d "$LATEST_26/Contents/Developer" ]; then
+              XCODE_DEV="$LATEST_26/Contents/Developer"
+            elif [ -d "/Applications/Xcode.app/Contents/Developer" ]; then
+              XCODE_DEV="/Applications/Xcode.app/Contents/Developer"
+            fi
+          fi
+          [ -n "$XCODE_DEV" ] || { echo "No usable Xcode installation found under /Applications" >&2; exit 1; }
+          echo "DEVELOPER_DIR=$XCODE_DEV" >> "$GITHUB_ENV"
+          DEVELOPER_DIR="$XCODE_DEV" xcodebuild -version
+          DEVELOPER_DIR="$XCODE_DEV" xcrun --sdk iphoneos --show-sdk-version
+
+      - name: tools
+        run: |
+          brew install dtc llvm lld cmake mtools ninja bison pkgconf rustup blacktop/tap/ipsw unifdef zstd openssl@3 glslang
+          LLVM_PREFIX=$(brew --prefix llvm)
+          LLD_PREFIX=$(brew --prefix lld)
+          BISON_PREFIX=$(brew --prefix bison)
+          # Keep Homebrew llvm OFF PATH so Xcode clang compiles XNU/macOS cleanly.
+          {
+            echo "$HOME/.cargo/bin"
+            echo "$BISON_PREFIX/bin"
+          } >> "$GITHUB_PATH"
+          TOOLCHAIN_DIR="$(pwd)/uefi-toolchain"
+          mkdir -p "$TOOLCHAIN_DIR"
+          for name in clang llvm-lib llvm-rc llvm-nm llvm-objcopy; do
+            ln -sf "$LLVM_PREFIX/bin/$name" "$TOOLCHAIN_DIR/$name"
+          done
+          ln -sf "$LLD_PREFIX/bin/lld-link" "$TOOLCHAIN_DIR/lld-link"
+          echo "CLANG_BIN=$TOOLCHAIN_DIR/" >> "$GITHUB_ENV"
+          echo "NATIVE_METAL_DIR=$(pwd)/NativeMetal" >> "$GITHUB_ENV"
+          echo "UNIXNU_NATIVEMETAL_DIR=$(pwd)/NativeMetal" >> "$GITHUB_ENV"
+
+          RUST_CHANNEL="stable"
+          if [ -f "NativeMetal/rust-toolchain.toml" ]; then
+            PARSED=$(python3 - <<'PY'
+          import tomllib
+          from pathlib import Path
+          tc = tomllib.loads(Path('NativeMetal/rust-toolchain.toml').read_text()).get('toolchain', {})
+          print(tc.get('channel', 'stable'))
+          PY
+            )
+            [ -n "$PARSED" ] && RUST_CHANNEL="$PARSED"
+          fi
+          rustup toolchain install "$RUST_CHANNEL" --profile minimal --component rust-src
+          rustup default "$RUST_CHANNEL"
+
+          # Fail fast, naming the tool, before building.
+          ok=1
+          for t in clang xcodebuild make git ninja cmake dtc fdtget fdtput aea compression_tool \
+                   mformat mcopy ipsw unifdef zstd; do
+            command -v "$t" >/dev/null || { echo "missing tool: $t"; ok=0; }
+          done
+          for t in lld-link llvm-lib llvm-rc llvm-nm llvm-objcopy; do
+            [ -x "$TOOLCHAIN_DIR/$t" ] || { echo "missing LLVM tool: $t"; ok=0; }
+          done
+          [ "$ok" = 1 ]
+
+      - name: platform seed
+        id: seed-key
+        env:
+          INPUT_SEED: ${{ inputs.unique_chip_id }}
+          SECRET_SEED: ${{ secrets.UNIXNU_UNIQUE_CHIP_ID }}
+          INPUT_DATA_GIB: ${{ inputs.data_size_gib }}
+        run: |
+          SEED="${INPUT_SEED:-${SECRET_SEED:-00000001}}"
+          if ! [[ "$SEED" =~ ^[0-9a-fA-F]{8}$ ]]; then
+            echo "unique_chip_id / UNIXNU_UNIQUE_CHIP_ID must be 8 hex digits, got '$SEED'" >&2
+            exit 1
+          fi
+          if [ -n "$INPUT_DATA_GIB" ] && ! [[ "$INPUT_DATA_GIB" =~ ^[1-9][0-9]*$ ]]; then
+            echo "data_size_gib must be a positive integer GiB, got '$INPUT_DATA_GIB'" >&2
+            exit 1
+          fi
+          if [ -z "$INPUT_SEED" ] && [ -z "$SECRET_SEED" ]; then
+            echo "::notice::Using public default platform seed 00000001 (fresh Data init uses aks-data-identity=2; normal boots default to aks-data-identity=1)."
+          fi
+          python3 - "$SEED" <<'PY'
+          import hashlib, os, sys
+          seed = sys.argv[1].lower()
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
+              out.write('seed=' + seed + '\n')
+              out.write('key=data-seed-v3-' + hashlib.sha256(seed.encode()).hexdigest()[:16] + '\n')
+          PY
+
+      - uses: actions/cache@v4
+        if: inputs.os == '27'
+        with:
+          path: UniXNU/.cache/apple-auth-deps
+          key: apple-auth-deps-v0.1.3-mbedtls-3.6.2-${{ hashFiles('UniXNU/scripts/apple-auth-compat/anisetted/apple-auth-store-v1-md.patch') }}-${{ inputs.os }}
+
+      - uses: actions/cache/restore@v4
+        id: data-cache
+        if: steps.refs.outputs.uses_seed == 'true'
+        with:
+          path: |
+            ${{ steps.refs.outputs.work_dir }}/runtime/data.dbr
+            ${{ steps.refs.outputs.work_dir }}/runtime/inputs.json
+          key: ${{ steps.seed-key.outputs.key }}-${{ inputs.os }}-${{ steps.refs.outputs.effective_page }}
+
+      - name: prepare preserved Data seed
+        if: steps.refs.outputs.uses_seed == 'true'
+        env:
+          INIT_DATA: ${{ inputs.init_data }}
+          WORK_DIR: ${{ steps.refs.outputs.work_dir }}
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, pathlib, urllib.request
+          inputs = json.loads(pathlib.Path(os.environ['GITHUB_EVENT_PATH']).read_text()).get('inputs', {})
+          path = pathlib.Path(os.environ['WORK_DIR']) / 'runtime/data.dbr'
+          url = (inputs.get('data_seed_url') or '').strip()
+          digest = (inputs.get('data_seed_sha256') or '').strip().lower()
+          if url:
+              print('::add-mask::' + url)
+              if not url.startswith('https://') or len(digest) != 64 or any(c not in '0123456789abcdef' for c in digest):
+                  raise SystemExit('A seed URL requires HTTPS and its SHA-256')
+              with urllib.request.urlopen(url, timeout=120) as source:
+                  data = source.read(64 * 1024 * 1024 + 1)
+              if len(data) > 64 * 1024 * 1024 or hashlib.sha256(data).hexdigest() != digest:
+                  raise SystemExit('Seed size or SHA-256 mismatch')
+              if path.exists() and path.read_bytes() != data:
+                  raise SystemExit('Saved seed differs; preserve and inspect it instead of replacing this installation')
+              path.parent.mkdir(parents=True, exist_ok=True)
+              path.write_bytes(data)
+          if not path.is_file() and os.environ['INIT_DATA'] != 'true':
+              raise SystemExit('No saved seed. Supply the ORIGINAL seed for an existing installation, or select init_data for a FIRST installation')
+          PY
+
+      - name: package
+        working-directory: device
+        env:
+          UNIXNU_UNIQUE_CHIP_ID: ${{ steps.seed-key.outputs.seed }}
+          UNIXNU_LAB_PASSWORD: ${{ secrets.UNIXNU_LAB_PASSWORD }}
+          UNIXNU_DATA_GIB: ${{ inputs.data_size_gib }}
+          GITHUB_TOKEN: ${{ github.token }}
+          INIT_DATA: ${{ inputs.init_data }}
+          OS_PROFILE: ${{ inputs.os }}
+          PAGE_SIZE: ${{ steps.refs.outputs.effective_page }}
+          RAM_TARGET: ${{ inputs.ram }}
+          USES_SEED: ${{ steps.refs.outputs.uses_seed }}
+        run: |
+          if [ -z "$UNIXNU_LAB_PASSWORD" ]; then
+            export UNIXNU_LAB_PASSWORD="password"
+            echo "::warning::UNIXNU_LAB_PASSWORD is not set; using public default password 'password' for user 'unixnu'. Change it after first login!"
+          fi
+          args=(
+            --os "$OS_PROFILE"
+            --page-size "$PAGE_SIZE"
+            --ram "$RAM_TARGET"
+            --gpu-backend native
+            --unixnu ../UniXNU
+            --uefi ../uefi-sheng
+          )
+          if [ "$USES_SEED" = true ] && [ "$INIT_DATA" = true ]; then
+            args+=(--init-data)
+          fi
+          scripts/package.sh "${args[@]}"
+
+      - uses: actions/cache/save@v4
+        if: always() && steps.refs.outputs.uses_seed == 'true' && steps.data-cache.outputs.cache-hit != 'true' && hashFiles(format('{0}/runtime/data.dbr', steps.refs.outputs.work_dir)) != ''
+        with:
+          path: |
+            ${{ steps.refs.outputs.work_dir }}/runtime/data.dbr
+            ${{ steps.refs.outputs.work_dir }}/runtime/inputs.json
+          key: ${{ steps.seed-key.outputs.key }}-${{ inputs.os }}-${{ steps.refs.outputs.effective_page }}
+
+      - name: installation seed backup
+        if: always() && steps.refs.outputs.uses_seed == 'true' && hashFiles(format('{0}/runtime/data.dbr', steps.refs.outputs.work_dir)) != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: installation-seed-${{ inputs.os }}-${{ steps.refs.outputs.effective_page }}
+          retention-days: 1
+          path: |
+            ${{ steps.refs.outputs.work_dir }}/runtime/data.dbr
+            ${{ steps.refs.outputs.work_dir }}/runtime/inputs.json
+
+      - name: images
+        uses: actions/upload-artifact@v4
+        with:
+          name: images-${{ inputs.os }}-${{ steps.refs.outputs.effective_page }}${{ inputs.ram == 'all' && '' || format('-{0}', inputs.ram) }}
+          retention-days: 1
+          if-no-files-found: error
+          path: |
+            ${{ steps.refs.outputs.work_dir }}/boot/boot*.img
+            ${{ steps.refs.outputs.work_dir }}/payload/payload.img
+            ${{ steps.refs.outputs.work_dir }}/kernel/kernel.macho
+            ${{ steps.refs.outputs.work_dir }}/package.manifest.json

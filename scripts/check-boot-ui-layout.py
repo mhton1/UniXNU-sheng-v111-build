@@ -1,1 +1,51 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJFeGVjdXRlIHRoZSBhY3R1YWwgZGlhZ25vc3RpYyBtaWRkbGUgbGF5b3V0IGFuZCByZWplY3Qgb2xkLWxvZyB1bmRlcnBhaW50aW5nLiIiIgppbXBvcnQgaGFzaGxpYixqc29uLHN1YnByb2Nlc3MKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCnJvb3Q9UGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV07b3V0PXJvb3QvJ2J1aWxkL2NwdS1kZXNrdG9wL3VpLWxheW91dCc7b3V0Lm1rZGlyKHBhcmVudHM9VHJ1ZSxleGlzdF9vaz1UcnVlKQpzPShyb290LydraXRzL3NoZW5nL0Jvb3RQcm9ncmVzcy5jJykucmVhZF90ZXh0KCk7Ym9keT1zW3MuaW5kZXgoJyAgaWYoIV9fYXRvbWljX2V4Y2hhbmdlX24oJmV4aXRfbG9jaycpOnMuaW5kZXgoJyAgaWYoJmJvb3RfcHJvY2Vzc19yb3dzKScpXQpwcmVmaXg9cicnJwojaW5jbHVkZSA8c3RkaW50Lmg+CiNpbmNsdWRlIDxzdGRpby5oPgojaW5jbHVkZSA8c3RyaW5nLmg+CiNpbmNsdWRlIDxhc3NlcnQuaD4KI2luY2x1ZGUgIkJvb3RQcm9ncmVzc0NvcmUuaCIKI2luY2x1ZGUgIkJvb3RQcm9ncmVzc0xpZmVjeWNsZS5oIgpzdGF0aWMgc3RydWN0IGJwX2V4aXRzIGV4aXRfcmVjb3JkcyxleGl0X3NuYXBzaG90OwpzdGF0aWMgdW5zaWduZWQgZXhpdF9sb2NrLGV4aXRfZHJvcHBlZDsKc3RhdGljIHVuc2lnbmVkIGJvb3RfdWlfdHJhY2VfcmVhZHk7CnN0YXRpYyB2b2xhdGlsZSB1aW50MzJfdCBuYXRpdmVfbGVnYWN5X2ZyYW1lX2NvdW50LG5hdGl2ZV9sZWdhY3lfZnJhbWVfY29sb3JzWzhdWzRdOwpzdGF0aWMgdm9sYXRpbGUgdWludDY0X3QgbmF0aXZlX2xlZ2FjeV9mcmFtZV9jb2xvcl9jb3VudHNbOF1bNF0sbmF0aXZlX2xlZ2FjeV9mcmFtZV9jb2xvcl9vdGhlcls4XTsKc3RhdGljIGNoYXIgYm9vdF91aV90cmFjZV9yb3dzWzE0XVsxMjBdLGJvb3RfdWlfdHJhY2VfbGFiZWxbMTIwXTsKc3RydWN0IHBjX3NhbXBsZSB7dW5zaWduZWQgc2Vjb25kO2ludCBwaWQ7Y2hhciBuYW1lWzE2XTt1aW50NjRfdCBwYyxwc3I7fTsKc3RhdGljIHN0cnVjdCBwY19zYW1wbGUgc2FtcGxlc1s4XTtzdGF0aWMgdW5zaWduZWQgc2FtcGxlX2NvdW50OwpzdGF0aWMgdW5zaWduZWQgd3JpdGVzWzQ4XTtzdGF0aWMgY2hhciBmaW5hbFs0OF1bMTIwXTsKc3RhdGljIHZvaWQgbGluZSh1bnNpZ25lZCByb3csY29uc3QgY2hhciAqdGV4dCx1aW50MzJfdCBjb2xvcil7KHZvaWQpY29sb3I7YXNzZXJ0KHJvdzw0OCk7Kyt3cml0ZXNbcm93XTtzbnByaW50ZihmaW5hbFtyb3ddLDEyMCwiJXMiLHRleHQpO30Kc3RhdGljIHZvaWQgbGF5b3V0KHN0cnVjdCBicF9jb3JlICp2aXNpYmxlKXtjaGFyIGJbMTIwXTsKJycnCm1haW49cicnJwp9CmludCBtYWluKHZvaWQpewogc3RydWN0IGJwX2NvcmUgY29yZT17MH07CiBmb3IodW5zaWduZWQgaT0wO2k8MTQ7KytpKXNucHJpbnRmKGJvb3RfdWlfdHJhY2Vfcm93c1tpXSwxMjAsIlRSQUNFICV1IixpKTsKIHNucHJpbnRmKGJvb3RfdWlfdHJhY2VfbGFiZWwsMTIwLCJTVEFDSzY0IDEvMiIpOwogZm9yKHVuc2lnbmVkIHBhc3M9MDtwYXNzPDQ7KytwYXNzKXsKICBib290X3VpX3RyYWNlX3JlYWR5PTE7bWVtc2V0KHdyaXRlcywwLHNpemVvZih3cml0ZXMpKTsKICBpZihwYXNzPT0xKXtleGl0X3JlY29yZHMudG90YWw9MTtleGl0X3JlY29yZHMuZmFpbGVkPTE7c3RyY3B5KGV4aXRfcmVjb3Jkcy5mYWlsdXJlc1swXSwicDg2IFNJR1NFR1YiKTt9CiAgaWYocGFzcz09Myl7ZXhpdF9yZWNvcmRzLmNyYXNoZXM9MTtzdHJjcHkoZXhpdF9yZWNvcmRzLmNyYXNoWzBdLCJwODYgU0lHU0VHViBQQzEwMDAxMjM0MCIpO3N0cmNweShleGl0X3JlY29yZHMuZmFpbHVyZXNbMF0sIm9yZGluYXJ5IFNJR0tJTEwiKTt9CiAgaWYocGFzcz09MilleGl0X2xvY2s9MTtlbHNlIGV4aXRfbG9jaz0wOwogIGxheW91dCgmY29yZSk7CiAgZm9yKHVuc2lnbmVkIHJvdz02O3Jvdzw9MjM7Kytyb3cpYXNzZXJ0KHdyaXRlc1tyb3ddPT0xKTsKICBmb3IodW5zaWduZWQgcm93PTY7cm93PDIwOysrcm93KWFzc2VydCghc3RyY21wKGZpbmFsW3Jvd10sYm9vdF91aV90cmFjZV9yb3dzW3Jvdy02XSkpOwogIGFzc2VydCghc3RyY21wKGZpbmFsWzIwXSxib290X3VpX3RyYWNlX2xhYmVsKSk7CiAgaWYocGFzcz09Mylhc3NlcnQoc3Ryc3RyKGZpbmFsWzIxXSwiU0lHU0VHViBQQzEwMDAxMjM0MCIpKTsKIH0KIGJvb3RfdWlfdHJhY2VfcmVhZHk9MDtleGl0X3JlY29yZHM9KHN0cnVjdCBicF9leGl0cyl7MH07ZXhpdF9sb2NrPTA7bWVtc2V0KHdyaXRlcywwLHNpemVvZih3cml0ZXMpKTtsYXlvdXQoJmNvcmUpOwogYXNzZXJ0KHN0cnN0cihmaW5hbFsxNl0sIlJlY2VudCBrZXJuZWwgY29uc29sZSIpJiZ3cml0ZXNbNl0mJndyaXRlc1syM10pOwogcHV0cygiUEFTUzogYWN0dWFsIG1pZGRsZSBsYXlvdXQgcmVuZGVycyBlYWNoIHN0YWNrL2V4aXQgcm93IG9uY2UsIHdpdGggbm8gb2xkIGRlYnVnIHVuZGVycGFpbnRpbmc7IGVtcHR5LCBleGl0LCBjb250ZW5kZWQgYW5kIG9sZC1mb3JtYXQgc3RhdGVzIik7Cn0KJycnCihvdXQvJ3Rlc3QuYycpLndyaXRlX3RleHQocHJlZml4K2JvZHkrbWFpbikKc3VicHJvY2Vzcy5ydW4oWydjbGFuZycsJy1zdGQ9YzExJywnLVdhbGwnLCctV2V4dHJhJywnLVdlcnJvcicsJy1Xbm8tcG9pbnRlci1ib29sLWNvbnZlcnNpb24nLCctV25vLXVudXNlZC1mdW5jdGlvbicsJy1mc2FuaXRpemU9YWRkcmVzcyx1bmRlZmluZWQnLCctSScsc3RyKHJvb3QvJ2tpdHMvc2hlbmcnKSxzdHIob3V0Lyd0ZXN0LmMnKSwnLW8nLHN0cihvdXQvJ3Rlc3QnKV0sY2hlY2s9VHJ1ZSx0aW1lb3V0PTQ1KQpyPXN1YnByb2Nlc3MucnVuKFtzdHIob3V0Lyd0ZXN0JyldLHRleHQ9VHJ1ZSxjYXB0dXJlX291dHB1dD1UcnVlLGNoZWNrPVRydWUsdGltZW91dD0xNSk7cHJpbnQoci5zdGRvdXQsZW5kPScnKQoob3V0LydyZXBvcnQuanNvbicpLndyaXRlX3RleHQoanNvbi5kdW1wcyhkaWN0KHBhc3NlZD1UcnVlLGxheW91dF9ib2R5X3NoYTI1Nj1oYXNobGliLnNoYTI1Nihib2R5LmVuY29kZSgpKS5oZXhkaWdlc3QoKSxwaXhlbF93cml0ZXNfc3Vic3RpdHV0ZWQ9VHJ1ZSxoYXJkd2FyZV9mbGlja2VyX2ZpeF9vYnNlcnZlZD1GYWxzZSksaW5kZW50PTIpKydcbicpCg==
+#!/usr/bin/env python3
+"""Execute the actual diagnostic middle layout and reject old-log underpainting."""
+import hashlib,json,subprocess
+from pathlib import Path
+root=Path(__file__).resolve().parents[1];out=root/'build/cpu-desktop/ui-layout';out.mkdir(parents=True,exist_ok=True)
+s=(root/'kits/sheng/BootProgress.c').read_text();body=s[s.index('  if(!__atomic_exchange_n(&exit_lock'):s.index('  if(&boot_process_rows)')]
+prefix=r'''
+#include <stdint.h>
+#include <stdio.h>
+#include <string.h>
+#include <assert.h>
+#include "BootProgressCore.h"
+#include "BootProgressLifecycle.h"
+static struct bp_exits exit_records,exit_snapshot;
+static unsigned exit_lock,exit_dropped;
+static unsigned boot_ui_trace_ready;
+static volatile uint32_t native_legacy_frame_count,native_legacy_frame_colors[8][4];
+static volatile uint64_t native_legacy_frame_color_counts[8][4],native_legacy_frame_color_other[8];
+static char boot_ui_trace_rows[14][120],boot_ui_trace_label[120];
+struct pc_sample {unsigned second;int pid;char name[16];uint64_t pc,psr;};
+static struct pc_sample samples[8];static unsigned sample_count;
+static unsigned writes[48];static char final[48][120];
+static void line(unsigned row,const char *text,uint32_t color){(void)color;assert(row<48);++writes[row];snprintf(final[row],120,"%s",text);}
+static void layout(struct bp_core *visible){char b[120];
+'''
+main=r'''
+}
+int main(void){
+ struct bp_core core={0};
+ for(unsigned i=0;i<14;++i)snprintf(boot_ui_trace_rows[i],120,"TRACE %u",i);
+ snprintf(boot_ui_trace_label,120,"STACK64 1/2");
+ for(unsigned pass=0;pass<4;++pass){
+  boot_ui_trace_ready=1;memset(writes,0,sizeof(writes));
+  if(pass==1){exit_records.total=1;exit_records.failed=1;strcpy(exit_records.failures[0],"p86 SIGSEGV");}
+  if(pass==3){exit_records.crashes=1;strcpy(exit_records.crash[0],"p86 SIGSEGV PC100012340");strcpy(exit_records.failures[0],"ordinary SIGKILL");}
+  if(pass==2)exit_lock=1;else exit_lock=0;
+  layout(&core);
+  for(unsigned row=6;row<=23;++row)assert(writes[row]==1);
+  for(unsigned row=6;row<20;++row)assert(!strcmp(final[row],boot_ui_trace_rows[row-6]));
+  assert(!strcmp(final[20],boot_ui_trace_label));
+  if(pass==3)assert(strstr(final[21],"SIGSEGV PC100012340"));
+ }
+ boot_ui_trace_ready=0;exit_records=(struct bp_exits){0};exit_lock=0;memset(writes,0,sizeof(writes));layout(&core);
+ assert(strstr(final[16],"Recent kernel console")&&writes[6]&&writes[23]);
+ puts("PASS: actual middle layout renders each stack/exit row once, with no old debug underpainting; empty, exit, contended and old-format states");
+}
+'''
+(out/'test.c').write_text(prefix+body+main)
+subprocess.run(['clang','-std=c11','-Wall','-Wextra','-Werror','-Wno-pointer-bool-conversion','-Wno-unused-function','-fsanitize=address,undefined','-I',str(root/'kits/sheng'),str(out/'test.c'),'-o',str(out/'test')],check=True,timeout=45)
+r=subprocess.run([str(out/'test')],text=True,capture_output=True,check=True,timeout=15);print(r.stdout,end='')
+(out/'report.json').write_text(json.dumps(dict(passed=True,layout_body_sha256=hashlib.sha256(body.encode()).hexdigest(),pixel_writes_substituted=True,hardware_flicker_fix_observed=False),indent=2)+'\n')

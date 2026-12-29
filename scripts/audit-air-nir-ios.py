@@ -1,1 +1,163 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJBdWRpdCB0aGUgbmF0aXZlIGNvbXBpbGVyIGFuZCBhbGwgcnVudGltZSBpbXBvcnRzIGFnYWluc3QgdGhlIHVuY2hhbmdlZCB0YXJnZXQgY2FjaGUuIiIiCmltcG9ydCBhcmdwYXJzZQppbXBvcnQgaGFzaGxpYgppbXBvcnQganNvbgppbXBvcnQgbW1hcApmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKaW1wb3J0IHN0cnVjdAppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgc3lzClJPT1Q9UGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0Kc3lzLnBhdGguaW5zZXJ0KDAsc3RyKFJPT1QvJ2tpdHMvWG51UHJlbGluaycpKQpmcm9tIG5hdGl2ZV9wcmVsaW5rIGltcG9ydCBtYWNobwpwYXJzZXI9YXJncGFyc2UuQXJndW1lbnRQYXJzZXIoZGVzY3JpcHRpb249X19kb2NfXykKcGFyc2VyLmFkZF9hcmd1bWVudCgnLS1kaWFnbm9zdGljJyxhY3Rpb249J3N0b3JlX3RydWUnLGhlbHA9J0F1ZGl0IHRoZSBpbmRlcGVuZGVudGx5IHNpZ25lZCBvZmZsaW5lIGNvbXBpbGVyIGluc3RydW1lbnQnKQphcmdzPXBhcnNlci5wYXJzZV9hcmdzKCkKT1VUPVJPT1QvKCdidWlsZC9haXItbmlyLWRpYWdub3N0aWMnIGlmIGFyZ3MuZGlhZ25vc3RpYyBlbHNlICdidWlsZC9haXItbmlyLWlvcycpCgpkZWYgcmVxdWlyZSh2LHdoeSk6CiAgICBpZiBub3QgdjpyYWlzZSBTeXN0ZW1FeGl0KHdoeSkKZGVmIHNoYShyYXcpOnJldHVybiBoYXNobGliLnNoYTI1NihyYXcpLmhleGRpZ2VzdCgpCmRlZiBvcmRpbmFyeV9pb3MocmF3LGtpbmQpOgogICAgcGFyc2VkPW1hY2hvKHJhdykKICAgIHZlcnNpb25zPVtzdHJ1Y3QudW5wYWNrX2Zyb20oJzxJSScscmF3LGF0KzgpIGZvciBjbWQsYXQsXyBpbiBwYXJzZWRbJ2NvbW1hbmRzJ10gaWYgY21kPT0weDMyXQogICAgcmVxdWlyZShwYXJzZWRbJ2tpbmQnXT09a2luZCBhbmQgdmVyc2lvbnM9PVsoMiwweDExMDAwMCldLCdSZXF1aXJlIGFjdHVhbCBvcmRpbmFyeSBBUk02NCAvIGlPUzE3IE1hY2gtTyBvYmplY3RzJykKICAgIHJldHVybiBwYXJzZWQKIyBJbmRlcGVuZGVudGx5IGluc3BlY3QgZXZlcnkgYWN0dWFsIExMVk0gb2JqZWN0LCBub3QgbWVyZWx5IGJ1aWxkIGZsYWdzIG9yIHRoZQojIG91dGVyIGFyY2hpdmUgbmFtZS4gRGFyd2luIGV4dGVuZGVkIG1lbWJlciBuYW1lcyBhcmUgbGVuZ3RoLXByZWZpeGVkIGluIEFSLgpsbHZtX3JlcG9ydD1qc29uLmxvYWRzKChST09ULydidWlsZC9sbHZtLWlvcy9idWlsZC1yZXBvcnQuanNvbicpLnJlYWRfdGV4dCgpKQpvYmplY3RzPTAKZm9yIG5hbWUsaW5mbyBpbiBsbHZtX3JlcG9ydFsnYXJjaGl2ZXMnXS5pdGVtcygpOgogICAgcmF3PShST09ULydidWlsZC9sbHZtLWlvcy9saWInL25hbWUpLnJlYWRfYnl0ZXMoKQogICAgcmVxdWlyZShzaGEocmF3KT09aW5mb1snc2hhMjU2J10gYW5kIHJhdy5zdGFydHN3aXRoKGInITxhcmNoPlxuJyksJ05hdGl2ZSBMTFZNIGFyY2hpdmUgaWRlbnRpdHknKQogICAgYXQ9OAogICAgd2hpbGUgYXQ8bGVuKHJhdyk6CiAgICAgICAgaD1yYXdbYXQ6YXQrNjBdO3JlcXVpcmUobGVuKGgpPT02MCBhbmQgaFs1ODo2MF09PWInYFxuJywnQ29tcGxldGUgYXJjaGl2ZSBtZW1iZXIgaGVhZGVyJykKICAgICAgICBzaXplPWludChoWzQ4OjU4XSk7YXQrPTYwO21lbWJlcj1yYXdbYXQ6YXQrc2l6ZV07cmVxdWlyZShsZW4obWVtYmVyKT09c2l6ZSwnQ29tcGxldGUgYXJjaGl2ZSBtZW1iZXInKQogICAgICAgIGxhYmVsPWhbOjE2XS5kZWNvZGUoKS5zdHJpcCgpCiAgICAgICAgaWYgbGFiZWwuc3RhcnRzd2l0aCgnIzEvJyk6CiAgICAgICAgICAgIG49aW50KGxhYmVsWzM6XSk7cmVxdWlyZShuPD1zaXplLCdCb3VuZGVkIGV4dGVuZGVkIGFyY2hpdmUgbmFtZScpO2xhYmVsPW1lbWJlcls6bl0ucnN0cmlwKGInXDAnKS5kZWNvZGUoKTttZW1iZXI9bWVtYmVyW246XQogICAgICAgIGlmIG5vdCBsYWJlbC5zdGFydHN3aXRoKCdfXy5TWU1ERUYnKSBhbmQgbGFiZWwgbm90IGluICgnLycsJy8vJyk6CiAgICAgICAgICAgIG9yZGluYXJ5X2lvcyhtZW1iZXIsMSk7b2JqZWN0cys9MQogICAgICAgIGF0Kz1zaXplKyhzaXplJjEpCiAgICByZXF1aXJlKGF0PT1sZW4ocmF3KSwnRXhhY3QgYXJjaGl2ZSBtZW1iZXIgY292ZXJhZ2UnKQptZXNhX29iamVjdHM9MApmb3Igb2JqIGluIChST09ULydidWlsZC9tZXNhLWlyMy1pb3MnKS5yZ2xvYignKi5vJyk6CiAgICBvcmRpbmFyeV9pb3Mob2JqLnJlYWRfYnl0ZXMoKSwxKTttZXNhX29iamVjdHMrPTEKcmVxdWlyZShtZXNhX29iamVjdHM+NDAwLCdDb21wbGV0ZSBuYXRpdmUgTklSL0lSMyBvYmplY3QgY292ZXJhZ2UnKQpleGU9T1VULydhaXItbmF0aXZlJyBpZiBhcmdzLmRpYWdub3N0aWMgZWxzZSBST09ULydidWlsZC9tZXNhLWlyMy1pb3Mvc3JjL2ZyZWVkcmVuby9pcjMvYWlyX25pcicKcmF3PWV4ZS5yZWFkX2J5dGVzKCk7cGFyc2VkPW9yZGluYXJ5X2lvcyhyYXcsMikKYnVpbGQ9anNvbi5sb2FkcygoUk9PVC8nYnVpbGQvYWlyLW5pci1pb3MvYnVpbGQtcmVwb3J0Lmpzb24nKS5yZWFkX3RleHQoKSkKaWYgYXJncy5kaWFnbm9zdGljOgogICAgaW5zdHJ1bWVudD1qc29uLmxvYWRzKChPVVQvJ2J1aWxkLXJlcG9ydC5qc29uJykucmVhZF90ZXh0KCkpCiAgICByZXF1aXJlKHNoYShyYXcpPT1pbnN0cnVtZW50Wydwcm9jZXNzX3NoYTI1NiddLCdFeGFjdCBzaWduZWQgaW5zdHJ1bWVudCBpZGVudGl0eScpCiAgICByZXF1aXJlKHNoYSgoUk9PVC8na2l0cy9zaGVuZy9BaXJOaXJEaWFnbm9zdGljLmNwcCcpLnJlYWRfYnl0ZXMoKSk9PWluc3RydW1lbnRbJ3NvdXJjZV9zaGEyNTYnXSwnRXhhY3QgZGlhZ25vc3RpYyBzb3VyY2UnKQplbHNlOnJlcXVpcmUoc2hhKHJhdyk9PWJ1aWxkWydleGVjdXRhYmxlX3NoYTI1NiddIGFuZCBidWlsZFsndGFyZ2V0J109PSdhcm02NC1hcHBsZS1pb3MxNy4wJywnRXhhY3QgbmF0aXZlIGNvbXBpbGVyIGJ1aWxkIGlkZW50aXR5JykKZm9yIG5hbWUsZGlnZXN0IGluIGJ1aWxkWydraXRfc291cmNlcyddLml0ZW1zKCk6cmVxdWlyZShzaGEoKFJPT1QvJ2tpdHMvQWlyTmlyJy9uYW1lKS5yZWFkX2J5dGVzKCkpPT1kaWdlc3QsJ05hdGl2ZSBjb21waWxlciBzb3VyY2UgaWRlbnRpdHknKQpsb2Fkcz1bXQpmb3IgY21kLGF0LHNpemUgaW4gcGFyc2VkWydjb21tYW5kcyddOgogICAgaWYgY21kIGluICgweGMsMHg4MDAwMDAxOCwweDgwMDAwMDFmLDB4ODAwMDAwMjMsMHgyMCk6CiAgICAgICAgb2ZmPXN0cnVjdC51bnBhY2tfZnJvbSgnPEknLHJhdyxhdCs4KVswXTtyZXF1aXJlKDI0PD1vZmY8c2l6ZSwnQm91bmRlZCBsb2FkLWxpYnJhcnkgY29tbWFuZCcpCiAgICAgICAgZW5kPXJhdy5pbmRleCgwLGF0K29mZixhdCtzaXplKTtsb2Fkcy5hcHBlbmQocmF3W2F0K29mZjplbmRdLmRlY29kZSgpKQpyZXF1aXJlKGxvYWRzPT1bJy91c3IvbGliL2xpYlN5c3RlbS5CLmR5bGliJywnL3Vzci9saWIvbGliYysrLjEuZHlsaWInXSwnTm8gaG9zdCBsaWJyYXJ5IG9yIHVuZXhwZWN0ZWQgdGFyZ2V0IGZyYW1ld29yayBkZXBlbmRlbmN5JykKc3ltPW5leHQoYXQgZm9yIGNtZCxhdCxfIGluIHBhcnNlZFsnY29tbWFuZHMnXSBpZiBjbWQ9PTIpCnN5bW9mZixjb3VudCxzdHJvZmYsc3Ryc2l6ZT1zdHJ1Y3QudW5wYWNrX2Zyb20oJzw0SScscmF3LHN5bSs4KTtzdHJpbmdzPXJhd1tzdHJvZmY6c3Ryb2ZmK3N0cnNpemVdCnJlcXVpcmUoc3ltb2ZmK2NvdW50KjE2PD1sZW4ocmF3KSBhbmQgbGVuKHN0cmluZ3MpPT1zdHJzaXplLCdOYXRpdmUgc3ltYm9sIHRhYmxlIGV4dGVudCcpCmltcG9ydHM9W10KZm9yIGkgaW4gcmFuZ2UoY291bnQpOgogICAgbmFtZSxraW5kLHNlY3Rpb24sZGVzYyx2YWx1ZT1zdHJ1Y3QudW5wYWNrX2Zyb20oJzxJQkJIUScscmF3LHN5bW9mZitpKjE2KQogICAgaWYga2luZCYweGUwIG9yIChraW5kJjB4ZSkhPTAgb3Igbm90IGtpbmQmMTpjb250aW51ZQogICAgcmVxdWlyZShuYW1lPGxlbihzdHJpbmdzKSwnTmF0aXZlIGltcG9ydGVkIHN5bWJvbCBuYW1lIGV4dGVudCcpO2VuZD1zdHJpbmdzLmluZGV4KDAsbmFtZSkKICAgIHRleHQ9c3RyaW5nc1tuYW1lOmVuZF0uZGVjb2RlKCk7b3JkaW5hbD1kZXNjPj44CiAgICByZXF1aXJlKDE8PW9yZGluYWw8PWxlbihsb2FkcykgYW5kIG5vdCB2YWx1ZSBhbmQgbm90IHNlY3Rpb24sJ1JlcXVpcmUgYWN0dWFsIHR3by1sZXZlbCBsaWJyYXJ5IGltcG9ydHMnKQogICAgaW1wb3J0cy5hcHBlbmQoKHRleHQsbG9hZHNbb3JkaW5hbC0xXSxib29sKGRlc2MmMHg0MCkpKQpyZXF1aXJlKGxlbihpbXBvcnRzKT09KDM3MSBpZiBhcmdzLmRpYWdub3N0aWMgZWxzZSAzNjcpLCdSZXZpZXcgbmF0aXZlIGNvbXBpbGVyIHJ1bnRpbWUgaW1wb3J0IGludmVudG9yeSBjaGFuZ2VzOiAnK3N0cihsZW4oaW1wb3J0cykpKQojIE9yaWdpbmFsIEFSTTY0IHN1YnR5cGUtMCBjYWNoZSwgZGlyZWN0bHkgbWFwcGVkL3JlYWQtb25seTsgbm8gZXh0cmFjdGlvbiBvcgojIHJlYmFzaW5nIG9mIHRhcmdldCBjb21wb25lbnRzIGFuZCBubyBnbG9iYWwgZmFsbGJhY2sgdG8gdW5yZWxhdGVkIGV4cG9ydHMuCmNhY2hlPVJPT1QvJy5jYWNoZS9maXJtd2FyZS90YXJnZXQtdm9sdW1lcy9zeXN0ZW1vcy1tb3VudC9TeXN0ZW0vTGlicmFyeS9DYWNoZXMvY29tLmFwcGxlLmR5bGQnCmhhbmRsZXM9W107bWFwcGluZ3M9W10KZm9yIHBhdGggaW4gc29ydGVkKGNhY2hlLmdsb2IoJ2R5bGRfc2hhcmVkX2NhY2hlX2FybTY0KicpKToKICAgIGlmIHBhdGguc3VmZml4PT0nLnN5bWJvbHMnOmNvbnRpbnVlCiAgICBzdHJlYW09cGF0aC5vcGVuKCdyYicpO2RhdGE9bW1hcC5tbWFwKHN0cmVhbS5maWxlbm8oKSwwLGFjY2Vzcz1tbWFwLkFDQ0VTU19SRUFEKTtoYW5kbGVzLmFwcGVuZCgoc3RyZWFtLGRhdGEpKQogICAgcmVxdWlyZShkYXRhWzoxNl0ucnN0cmlwKGInXDAnKT09YidkeWxkX3YxICAgYXJtNjQnLCdVbmNoYW5nZWQgdGFyZ2V0IG9yZGluYXJ5IEFSTTY0IGNhY2hlIHByb2ZpbGUnKQogICAgYXQsbj1zdHJ1Y3QudW5wYWNrX2Zyb20oJzwySScsZGF0YSwxNikKICAgIGZvciBpIGluIHJhbmdlKG4pOgogICAgICAgIHZhLHNpemUsb2Zmc2V0LF8sXz1zdHJ1Y3QudW5wYWNrX2Zyb20oJzwzUTJJJyxkYXRhLGF0K2kqMzIpO21hcHBpbmdzLmFwcGVuZCgodmEsdmErc2l6ZSxvZmZzZXQsZGF0YSkpCm1haW49aGFuZGxlc1swXVsxXQpyZXF1aXJlKG1haW5bODg6MTA0XS5oZXgoKT09JzU5MGQ4MzlhODJkMjMwZjFhMTdkMGNjMDUzNDIwZjczJyBhbmQgbWFpbls0MDA6NDE2XS5oZXgoKT09J2ExYTg1OWEyNDc5YzMxOTk4YTM0ZjRhZmJkODA4Y2Y1JywnRXhhY3Qgc3VwcGxpZWQgdGFyZ2V0IGNhY2hlIGlkZW50aXRpZXMnKQpkZWYgcmVhZCh2YSxzaXplKToKICAgIG1hdGNoZXM9WyhvZmYrdmEtc3RhcnQsZCkgZm9yIHN0YXJ0LGVuZCxvZmYsZCBpbiBtYXBwaW5ncyBpZiBzdGFydDw9dmEgYW5kIHZhK3NpemU8PWVuZF0KICAgIHJlcXVpcmUobGVuKG1hdGNoZXMpPT0xLCdPcmlnaW5hbCBjYWNoZSBleHRlbnQgbXVzdCBiZSB1bmlxdWVseSBiYWNrZWQnKQogICAgb2ZmLGQ9bWF0Y2hlc1swXTtyZXF1aXJlKG9mZitzaXplPD1sZW4oZCksJ09yaWdpbmFsIGNhY2hlIGZpbGUtYmFja2VkIGV4dGVudCcpO3JldHVybiBkW29mZjpvZmYrc2l6ZV0KaW1hZ2VzPXt9O2F0LG49c3RydWN0LnVucGFja19mcm9tKCc8MlEnLG1haW4sMTM2KTtyZXF1aXJlKG48MTAwMDAsJ0JvdW5kZWQgdGFyZ2V0IGltYWdlIGxpc3QnKQpmb3IgaSBpbiByYW5nZShuKToKICAgIHV1aWQsdmEsXyxuYW1lPXN0cnVjdC51bnBhY2tfZnJvbSgnPDE2c1EySScsbWFpbixhdCtpKjMyKTtlbmQ9bWFpbi5maW5kKGInXDAnLG5hbWUpCiAgICByZXF1aXJlKG5hbWU8ZW5kPG5hbWUrNDA5NiwnVGFyZ2V0IGltYWdlIHBhdGggYm91bmQnKTtpbWFnZXNbbWFpbltuYW1lOmVuZF0uZGVjb2RlKCldPSh2YSx1dWlkKQpkZWYgdWxlYihkYXRhLGF0KToKICAgIHJlc3VsdD1zaGlmdD0wCiAgICB3aGlsZSBhdDxsZW4oZGF0YSkgYW5kIHNoaWZ0PDY0OgogICAgICAgIGI9ZGF0YVthdF07YXQrPTE7cmVzdWx0fD0oYiYxMjcpPDxzaGlmdAogICAgICAgIGlmIGI8MTI4OnJldHVybiByZXN1bHQsYXQKICAgICAgICBzaGlmdCs9NwogICAgcmFpc2UgU3lzdGVtRXhpdCgnSW52YWxpZCBleHBvcnQgdHJpZSBpbnRlZ2VyJykKZW50cmllcz17fQpkZWYgaW1hZ2UobmFtZSk6CiAgICBpZiBuYW1lIGluIGVudHJpZXM6cmV0dXJuIGVudHJpZXNbbmFtZV0KICAgIHJlcXVpcmUobmFtZSBpbiBpbWFnZXMsJ09yaWdpbmFsIGRlcGVuZGVuY3kgbWlzc2luZzogJytuYW1lKQogICAgdmEsdXVpZD1pbWFnZXNbbmFtZV07aGVhZGVyPXJlYWQodmEsMzIpO3NpemU9c3RydWN0LnVucGFja19mcm9tKCc8SScsaGVhZGVyLDIwKVswXQogICAgcmVxdWlyZShzaXplPDY1NTM2LCdCb3VuZGVkIG9yaWdpbmFsIE1hY2gtTyBjb21tYW5kcycpO2Jsb2I9aGVhZGVyK3JlYWQodmErMzIsc2l6ZSk7bT1tYWNobyhibG9iKQogICAgcmVxdWlyZShuZXh0KGJsb2JbcCs4OnArMjRdIGZvciBjLHAsXyBpbiBtWydjb21tYW5kcyddIGlmIGM9PTB4MWIpPT11dWlkLCdPcmlnaW5hbCBkZXBlbmRlbmN5IFVVSUQgbWlzbWF0Y2gnKQogICAgbGluaz1uZXh0KHMgZm9yIHMgaW4gbVsnc2VnbWVudHMnXSBpZiBzWyduYW1lJ109PSdfX0xJTktFRElUJyk7ZXhwb3J0PU5vbmU7ZGVwcz1bXTtyZWV4cG9ydHM9W10KICAgIGZvciBjbWQscCxsZW5ndGggaW4gbVsnY29tbWFuZHMnXToKICAgICAgICBpZiBjbWQgaW4gKDB4YywweDgwMDAwMDE4LDB4ODAwMDAwMWYsMHg4MDAwMDAyMywweDIwKToKICAgICAgICAgICAgb2ZmPXN0cnVjdC51bnBhY2tfZnJvbSgnPEknLGJsb2IscCs4KVswXTtlbmQ9YmxvYi5pbmRleCgwLHArb2ZmLHArbGVuZ3RoKTtkZXA9YmxvYltwK29mZjplbmRdLmRlY29kZSgpO2RlcHMuYXBwZW5kKGRlcCkKICAgICAgICAgICAgaWYgY21kPT0weDgwMDAwMDFmOnJlZXhwb3J0cy5hcHBlbmQoZGVwKQogICAgICAgIGVsaWYgY21kPT0weDgwMDAwMDMzOmV4cG9ydD1zdHJ1Y3QudW5wYWNrX2Zyb20oJzwySScsYmxvYixwKzgpCiAgICAgICAgZWxpZiBjbWQ9PTB4ODAwMDAwMjI6CiAgICAgICAgICAgIHZhbHVlPXN0cnVjdC51bnBhY2tfZnJvbSgnPDJJJyxibG9iLHArNDApCiAgICAgICAgICAgIGlmIHZhbHVlWzFdOmV4cG9ydD12YWx1ZQogICAgcmVxdWlyZShleHBvcnQgaXMgbm90IE5vbmUsJ09yaWdpbmFsIGRlcGVuZGVuY3kgZXhwb3J0IHRyaWUgbWlzc2luZycpCiAgICByZXF1aXJlKGxpbmtbJ2ZpbGVvZmYnXTw9ZXhwb3J0WzBdIGFuZCBleHBvcnRbMF0rZXhwb3J0WzFdPD1saW5rWydmaWxlb2ZmJ10rbGlua1snZmlsZXNpemUnXSBhbmQgZXhwb3J0WzFdPDE2KjEwMjQqMTAyNCwnQm91bmRlZCBvcmlnaW5hbCBleHBvcnQgZXh0ZW50JykKICAgIHRyaWU9cmVhZChsaW5rWyd2YSddK2V4cG9ydFswXS1saW5rWydmaWxlb2ZmJ10sZXhwb3J0WzFdKTtleHBvcnRzPXt9O3BlbmRpbmc9WygwLCcnKV07c2Vlbj1zZXQoKQogICAgd2hpbGUgcGVuZGluZzoKICAgICAgICBwLHByZWZpeD1wZW5kaW5nLnBvcCgpO3JlcXVpcmUocCBub3QgaW4gc2VlbiBhbmQgbGVuKHNlZW4pPDIwMDAwMCwnQm91bmRlZCBhY3ljbGljIGV4cG9ydCB0cmllJyk7c2Vlbi5hZGQocCkKICAgICAgICBsZW5ndGgsc3RhcnQ9dWxlYih0cmllLHApO3JlcXVpcmUoc3RhcnQrbGVuZ3RoPGxlbih0cmllKSwnRXhwb3J0IHRlcm1pbmFsIGJvdW5kJykKICAgICAgICBpZiBsZW5ndGg6CiAgICAgICAgICAgIGZsYWdzLGN1cnNvcj11bGViKHRyaWUsc3RhcnQpCiAgICAgICAgICAgIGlmIGZsYWdzJjg6CiAgICAgICAgICAgICAgICBvcmRpbmFsLGN1cnNvcj11bGViKHRyaWUsY3Vyc29yKTtyZXF1aXJlKDE8PW9yZGluYWw8PWxlbihkZXBzKSwnRXhwb3J0IHJlZXhwb3J0IG9yZGluYWwnKQogICAgICAgICAgICAgICAgZW5kPXRyaWUuaW5kZXgoMCxjdXJzb3Isc3RhcnQrbGVuZ3RoKTthbGlhcz10cmllW2N1cnNvcjplbmRdLmRlY29kZSgpIG9yIHByZWZpeAogICAgICAgICAgICAgICAgZXhwb3J0c1twcmVmaXhdPShkZXBzW29yZGluYWwtMV0sYWxpYXMpCiAgICAgICAgICAgIGVsc2U6ZXhwb3J0c1twcmVmaXhdPU5vbmUKICAgICAgICBjdXJzb3I9c3RhcnQrbGVuZ3RoO2NoaWxkcmVuPXRyaWVbY3Vyc29yXTtjdXJzb3IrPTEKICAgICAgICBmb3IgXyBpbiByYW5nZShjaGlsZHJlbik6CiAgICAgICAgICAgIGVuZD10cmllLmluZGV4KDAsY3Vyc29yKTtyZXF1aXJlKGVuZC1jdXJzb3I8NDA5NiwnRXhwb3J0IGVkZ2UgYm91bmQnKTtsYWJlbD10cmllW2N1cnNvcjplbmRdLmRlY29kZSgpO2NoaWxkLGN1cnNvcj11bGViKHRyaWUsZW5kKzEpO3BlbmRpbmcuYXBwZW5kKChjaGlsZCxwcmVmaXgrbGFiZWwpKQogICAgZW50cmllc1tuYW1lXT1kaWN0KHV1aWQ9dXVpZC5oZXgoKSxleHBvcnRzPWV4cG9ydHMscmVleHBvcnRzPXJlZXhwb3J0cykKICAgIHJldHVybiBlbnRyaWVzW25hbWVdCmRlZiByZXNvbHZlKG5hbWUsc3ltYm9sLHBhdGg9KCkpOgogICAgcmVxdWlyZShsZW4ocGF0aCk8NjQsJ0JvdW5kZWQgbGlicmFyeSByZWV4cG9ydCBjaGFpbicpCiAgICBpZiAobmFtZSxzeW1ib2wpIGluIHBhdGg6cmV0dXJuIE5vbmUKICAgIGVudHJ5PWltYWdlKG5hbWUpCiAgICBpZiBzeW1ib2wgaW4gZW50cnlbJ2V4cG9ydHMnXToKICAgICAgICB0YXJnZXQ9ZW50cnlbJ2V4cG9ydHMnXVtzeW1ib2xdCiAgICAgICAgcmV0dXJuIG5hbWUgaWYgdGFyZ2V0IGlzIE5vbmUgZWxzZSByZXNvbHZlKCp0YXJnZXQscGF0aCsoKG5hbWUsc3ltYm9sKSwpKQogICAgZm9yIHRhcmdldCBpbiBlbnRyeVsncmVleHBvcnRzJ106CiAgICAgICAgZm91bmQ9cmVzb2x2ZSh0YXJnZXQsc3ltYm9sLHBhdGgrKChuYW1lLHN5bWJvbCksKSkKICAgICAgICBpZiBmb3VuZDpyZXR1cm4gZm91bmQKICAgIHJldHVybiBOb25lCmZvdW5kPVtdO21pc3Npbmc9W10KZm9yIHN5bWJvbCxvd25lcix3ZWFrIGluIGltcG9ydHM6CiAgICBkZWZpbmluZz1yZXNvbHZlKG93bmVyLHN5bWJvbCkKICAgIChmb3VuZCBpZiBkZWZpbmluZyBlbHNlIG1pc3NpbmcpLmFwcGVuZChkaWN0KHN5bWJvbD1zeW1ib2wsbGlicmFyeT1vd25lcixkZWZpbmluZ19saWJyYXJ5PWRlZmluaW5nLHdlYWs9d2VhaykpCnJlc3VsdD1kaWN0KGV4ZWN1dGFibGVfc2hhMjU2PXNoYShyYXcpLG9yZGluYXJ5X2FybTY0X3N1YnR5cGU9MCxwbGF0Zm9ybT0yLG1pbmltdW1faW9zPScxNy4wJyxsbHZtX25hdGl2ZV9vYmplY3RzPW9iamVjdHMsbWVzYV9uYXRpdmVfb2JqZWN0cz1tZXNhX29iamVjdHMsCiAgICBpbXBvcnRlZF9saWJyYXJpZXM9bG9hZHMsaW1wb3J0cz1sZW4oaW1wb3J0cykscmVzb2x2ZWQ9Zm91bmQsbWlzc2luZz1taXNzaW5nLAogICAgdGFyZ2V0X2RlcGVuZGVuY3lfdXVpZHM9e25hbWU6dmFsdWVbJ3V1aWQnXSBmb3IgbmFtZSx2YWx1ZSBpbiBlbnRyaWVzLml0ZW1zKCl9LAogICAgdGFyZ2V0X21haW5fY2FjaGVfdXVpZD1tYWluWzg4OjEwNF0uaGV4KCksc291cmNlX2lucHV0c19tb2RpZmllZD1GYWxzZSx0YXJnZXRfcnVudGltZV9leGVjdXRlZD1GYWxzZSwKICAgIGFsbF9ydW50aW1lX3NlbWFudGljc19xdWFsaWZpZWQ9RmFsc2UsbWV0YWxfb3JfZ3B1X2V4ZWN1dGlvbj1GYWxzZSkKKE9VVC8ndGFyZ2V0LWltcG9ydC1hdWRpdC5qc29uJykud3JpdGVfdGV4dChqc29uLmR1bXBzKHJlc3VsdCxpbmRlbnQ9MikrJ1xuJykKZm9yIHN0cmVhbSxkYXRhIGluIGhhbmRsZXM6ZGF0YS5jbG9zZSgpO3N0cmVhbS5jbG9zZSgpCmlmIG1pc3Npbmc6CiAgICBwcmludChqc29uLmR1bXBzKG1pc3NpbmcsaW5kZW50PTIpKTtyYWlzZSBTeXN0ZW1FeGl0KCdOYXRpdmUgY29tcGlsZXIgaW1wb3J0cyBhcmUgbm90IGFsbCBhdmFpbGFibGUgaW4gc3VwcGxpZWQgdGFyZ2V0JykKcHJpbnQoZidQQVNTOiB7b2JqZWN0c30gYWN0dWFsIG5hdGl2ZSBMTFZNIG9iamVjdHMgYW5kIGNvbXBpbGVyIG9yZGluYXJ5IEFSTTY0L2lPUzE3OyBhbGwge2xlbihpbXBvcnRzKX0gaW1wb3J0cyByZXNvbHZlIHRocm91Z2ggb3JpZ2luYWwgdGFyZ2V0IGRlcGVuZGVuY3kvcmVleHBvcnQgY2hhaW5zJykKcHJpbnQoJ1RhcmdldCBydW50aW1lLCBBSVIgc2VtYW50aWNzIGNvbXBsZXRlbmVzcywgR1BVIGV4ZWN1dGlvbiBhbmQgTWV0YWwvVUkgcmVtYWluIHVucXVhbGlmaWVkJykK
+#!/usr/bin/env python3
+"""Audit the native compiler and all runtime imports against the unchanged target cache."""
+import argparse
+import hashlib
+import json
+import mmap
+from pathlib import Path
+import struct
+import subprocess
+import sys
+ROOT=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(ROOT/'kits/XnuPrelink'))
+from native_prelink import macho
+parser=argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--diagnostic',action='store_true',help='Audit the independently signed offline compiler instrument')
+args=parser.parse_args()
+OUT=ROOT/('build/air-nir-diagnostic' if args.diagnostic else 'build/air-nir-ios')
+
+def require(v,why):
+    if not v:raise SystemExit(why)
+def sha(raw):return hashlib.sha256(raw).hexdigest()
+def ordinary_ios(raw,kind):
+    parsed=macho(raw)
+    versions=[struct.unpack_from('<II',raw,at+8) for cmd,at,_ in parsed['commands'] if cmd==0x32]
+    require(parsed['kind']==kind and versions==[(2,0x110000)],'Require actual ordinary ARM64 / iOS17 Mach-O objects')
+    return parsed
+# Independently inspect every actual LLVM object, not merely build flags or the
+# outer archive name. Darwin extended member names are length-prefixed in AR.
+llvm_report=json.loads((ROOT/'build/llvm-ios/build-report.json').read_text())
+objects=0
+for name,info in llvm_report['archives'].items():
+    raw=(ROOT/'build/llvm-ios/lib'/name).read_bytes()
+    require(sha(raw)==info['sha256'] and raw.startswith(b'!<arch>\n'),'Native LLVM archive identity')
+    at=8
+    while at<len(raw):
+        h=raw[at:at+60];require(len(h)==60 and h[58:60]==b'`\n','Complete archive member header')
+        size=int(h[48:58]);at+=60;member=raw[at:at+size];require(len(member)==size,'Complete archive member')
+        label=h[:16].decode().strip()
+        if label.startswith('#1/'):
+            n=int(label[3:]);require(n<=size,'Bounded extended archive name');label=member[:n].rstrip(b'\0').decode();member=member[n:]
+        if not label.startswith('__.SYMDEF') and label not in ('/','//'):
+            ordinary_ios(member,1);objects+=1
+        at+=size+(size&1)
+    require(at==len(raw),'Exact archive member coverage')
+mesa_objects=0
+for obj in (ROOT/'build/mesa-ir3-ios').rglob('*.o'):
+    ordinary_ios(obj.read_bytes(),1);mesa_objects+=1
+require(mesa_objects>400,'Complete native NIR/IR3 object coverage')
+exe=OUT/'air-native' if args.diagnostic else ROOT/'build/mesa-ir3-ios/src/freedreno/ir3/air_nir'
+raw=exe.read_bytes();parsed=ordinary_ios(raw,2)
+build=json.loads((ROOT/'build/air-nir-ios/build-report.json').read_text())
+if args.diagnostic:
+    instrument=json.loads((OUT/'build-report.json').read_text())
+    require(sha(raw)==instrument['process_sha256'],'Exact signed instrument identity')
+    require(sha((ROOT/'kits/sheng/AirNirDiagnostic.cpp').read_bytes())==instrument['source_sha256'],'Exact diagnostic source')
+else:require(sha(raw)==build['executable_sha256'] and build['target']=='arm64-apple-ios17.0','Exact native compiler build identity')
+for name,digest in build['kit_sources'].items():require(sha((ROOT/'kits/AirNir'/name).read_bytes())==digest,'Native compiler source identity')
+loads=[]
+for cmd,at,size in parsed['commands']:
+    if cmd in (0xc,0x80000018,0x8000001f,0x80000023,0x20):
+        off=struct.unpack_from('<I',raw,at+8)[0];require(24<=off<size,'Bounded load-library command')
+        end=raw.index(0,at+off,at+size);loads.append(raw[at+off:end].decode())
+require(loads==['/usr/lib/libSystem.B.dylib','/usr/lib/libc++.1.dylib'],'No host library or unexpected target framework dependency')
+sym=next(at for cmd,at,_ in parsed['commands'] if cmd==2)
+symoff,count,stroff,strsize=struct.unpack_from('<4I',raw,sym+8);strings=raw[stroff:stroff+strsize]
+require(symoff+count*16<=len(raw) and len(strings)==strsize,'Native symbol table extent')
+imports=[]
+for i in range(count):
+    name,kind,section,desc,value=struct.unpack_from('<IBBHQ',raw,symoff+i*16)
+    if kind&0xe0 or (kind&0xe)!=0 or not kind&1:continue
+    require(name<len(strings),'Native imported symbol name extent');end=strings.index(0,name)
+    text=strings[name:end].decode();ordinal=desc>>8
+    require(1<=ordinal<=len(loads) and not value and not section,'Require actual two-level library imports')
+    imports.append((text,loads[ordinal-1],bool(desc&0x40)))
+require(len(imports)==(371 if args.diagnostic else 367),'Review native compiler runtime import inventory changes: '+str(len(imports)))
+# Original ARM64 subtype-0 cache, directly mapped/read-only; no extraction or
+# rebasing of target components and no global fallback to unrelated exports.
+cache=ROOT/'.cache/firmware/target-volumes/systemos-mount/System/Library/Caches/com.apple.dyld'
+handles=[];mappings=[]
+for path in sorted(cache.glob('dyld_shared_cache_arm64*')):
+    if path.suffix=='.symbols':continue
+    stream=path.open('rb');data=mmap.mmap(stream.fileno(),0,access=mmap.ACCESS_READ);handles.append((stream,data))
+    require(data[:16].rstrip(b'\0')==b'dyld_v1   arm64','Unchanged target ordinary ARM64 cache profile')
+    at,n=struct.unpack_from('<2I',data,16)
+    for i in range(n):
+        va,size,offset,_,_=struct.unpack_from('<3Q2I',data,at+i*32);mappings.append((va,va+size,offset,data))
+main=handles[0][1]
+require(main[88:104].hex()=='590d839a82d230f1a17d0cc053420f73' and main[400:416].hex()=='a1a859a2479c31998a34f4afbd808cf5','Exact supplied target cache identities')
+def read(va,size):
+    matches=[(off+va-start,d) for start,end,off,d in mappings if start<=va and va+size<=end]
+    require(len(matches)==1,'Original cache extent must be uniquely backed')
+    off,d=matches[0];require(off+size<=len(d),'Original cache file-backed extent');return d[off:off+size]
+images={};at,n=struct.unpack_from('<2Q',main,136);require(n<10000,'Bounded target image list')
+for i in range(n):
+    uuid,va,_,name=struct.unpack_from('<16sQ2I',main,at+i*32);end=main.find(b'\0',name)
+    require(name<end<name+4096,'Target image path bound');images[main[name:end].decode()]=(va,uuid)
+def uleb(data,at):
+    result=shift=0
+    while at<len(data) and shift<64:
+        b=data[at];at+=1;result|=(b&127)<<shift
+        if b<128:return result,at
+        shift+=7
+    raise SystemExit('Invalid export trie integer')
+entries={}
+def image(name):
+    if name in entries:return entries[name]
+    require(name in images,'Original dependency missing: '+name)
+    va,uuid=images[name];header=read(va,32);size=struct.unpack_from('<I',header,20)[0]
+    require(size<65536,'Bounded original Mach-O commands');blob=header+read(va+32,size);m=macho(blob)
+    require(next(blob[p+8:p+24] for c,p,_ in m['commands'] if c==0x1b)==uuid,'Original dependency UUID mismatch')
+    link=next(s for s in m['segments'] if s['name']=='__LINKEDIT');export=None;deps=[];reexports=[]
+    for cmd,p,length in m['commands']:
+        if cmd in (0xc,0x80000018,0x8000001f,0x80000023,0x20):
+            off=struct.unpack_from('<I',blob,p+8)[0];end=blob.index(0,p+off,p+length);dep=blob[p+off:end].decode();deps.append(dep)
+            if cmd==0x8000001f:reexports.append(dep)
+        elif cmd==0x80000033:export=struct.unpack_from('<2I',blob,p+8)
+        elif cmd==0x80000022:
+            value=struct.unpack_from('<2I',blob,p+40)
+            if value[1]:export=value
+    require(export is not None,'Original dependency export trie missing')
+    require(link['fileoff']<=export[0] and export[0]+export[1]<=link['fileoff']+link['filesize'] and export[1]<16*1024*1024,'Bounded original export extent')
+    trie=read(link['va']+export[0]-link['fileoff'],export[1]);exports={};pending=[(0,'')];seen=set()
+    while pending:
+        p,prefix=pending.pop();require(p not in seen and len(seen)<200000,'Bounded acyclic export trie');seen.add(p)
+        length,start=uleb(trie,p);require(start+length<len(trie),'Export terminal bound')
+        if length:
+            flags,cursor=uleb(trie,start)
+            if flags&8:
+                ordinal,cursor=uleb(trie,cursor);require(1<=ordinal<=len(deps),'Export reexport ordinal')
+                end=trie.index(0,cursor,start+length);alias=trie[cursor:end].decode() or prefix
+                exports[prefix]=(deps[ordinal-1],alias)
+            else:exports[prefix]=None
+        cursor=start+length;children=trie[cursor];cursor+=1
+        for _ in range(children):
+            end=trie.index(0,cursor);require(end-cursor<4096,'Export edge bound');label=trie[cursor:end].decode();child,cursor=uleb(trie,end+1);pending.append((child,prefix+label))
+    entries[name]=dict(uuid=uuid.hex(),exports=exports,reexports=reexports)
+    return entries[name]
+def resolve(name,symbol,path=()):
+    require(len(path)<64,'Bounded library reexport chain')
+    if (name,symbol) in path:return None
+    entry=image(name)
+    if symbol in entry['exports']:
+        target=entry['exports'][symbol]
+        return name if target is None else resolve(*target,path+((name,symbol),))
+    for target in entry['reexports']:
+        found=resolve(target,symbol,path+((name,symbol),))
+        if found:return found
+    return None
+found=[];missing=[]
+for symbol,owner,weak in imports:
+    defining=resolve(owner,symbol)
+    (found if defining else missing).append(dict(symbol=symbol,library=owner,defining_library=defining,weak=weak))
+result=dict(executable_sha256=sha(raw),ordinary_arm64_subtype=0,platform=2,minimum_ios='17.0',llvm_native_objects=objects,mesa_native_objects=mesa_objects,
+    imported_libraries=loads,imports=len(imports),resolved=found,missing=missing,
+    target_dependency_uuids={name:value['uuid'] for name,value in entries.items()},
+    target_main_cache_uuid=main[88:104].hex(),source_inputs_modified=False,target_runtime_executed=False,
+    all_runtime_semantics_qualified=False,metal_or_gpu_execution=False)
+(OUT/'target-import-audit.json').write_text(json.dumps(result,indent=2)+'\n')
+for stream,data in handles:data.close();stream.close()
+if missing:
+    print(json.dumps(missing,indent=2));raise SystemExit('Native compiler imports are not all available in supplied target')
+print(f'PASS: {objects} actual native LLVM objects and compiler ordinary ARM64/iOS17; all {len(imports)} imports resolve through original target dependency/reexport chains')
+print('Target runtime, AIR semantics completeness, GPU execution and Metal/UI remain unqualified')

@@ -1,1 +1,57 @@
-ewogICJkZXZpY2UiOiAic2hlbmciLAogICJvcyI6ICJtYWNPUyAyNy4zIDI2QzUwMzVyIiwKICAiY29yZV9yZXZpc2lvbiI6ICI4NDg2MjcwNjhmNzM3ZDVhNGVmMmViNGM5MTFjY2Q1YTkxYjQ5YTdjIiwKICAia2VybmVsX2RldmljZV9yZXZpc2lvbiI6ICJlOTZkNTc3YjdmNjllMTFlMjU0NTAyYzNhMGJkYjA3Y2E5NjQxOWM1IiwKICAibGFiX2RldmljZV9yZXZpc2lvbiI6ICI2Y2EyOTAyNmQ0ODVhOTI2Mjk2ODQxZDcwYjI4YWIyMjkyYjQ0OWZlIiwKICAibWV0YWxfY29tcG9uZW50IjogImM1NDI2NWJlNDM5ZjA2MTdlOTZhOGVkYTEyMjNkZDIyM2I1ZGUzZjgiLAogICJ0cmFuc2xhdG9yIjogImQ5MjM2YThhMTFkM2I5MGExYWEyN2I1NGUyZDc0ZDM4OTFjNGQyZTUiLAogICJydW50aW1lIjogIjBjNmE1OTcxODVkZmI3Y2U5MDUwNzA0NDVlY2QwMzJkIiwKICAiY2FwdHVyZSI6IHsKICAgICJ0YWciOiAic2E2N2E2IiwKICAgICJmcmVzaCI6IHRydWUsCiAgICAidXB0aW1lX3NlY29uZHMiOiA2MzEsCiAgICAiZmlsZXMiOiAyMywKICAgICJieXRlcyI6IDQzODEyODA5CiAgfSwKICAib2JzZXJ2YXRpb25zIjogewogICAgImRlc2t0b3AiOiAiT2JzZXJ2ZWQgdGhyb3VnaCB0aGUgY29tcHV0ZXIgY2FtZXJhOyB3YWxscGFwZXIsIERvY2sgYW5kIEtleWJvYXJkIFNldHVwIEFzc2lzdGFudCB2aXNpYmxlLiIsCiAgICAid2luZG93c2VydmVyX2V4aXRzIjogWwogICAgICAiWyAzMTQ1LjUwNjk4M106IEFNRkk6IERlbnlpbmcgY29yZSBkdW1wIGZvciBwaWQgMTI2NCAoV2luZG93U2VydmVyKXVuaXhudS1leGl0OiBXaW5kb3dTZXJ2ZXJbMTI2NF0gc3RhdHVzPTB4YSByZWFzb249Mi8weGEgY3NmbGFncz0weDIyMDE3YjAxIGRlc2NyaXB0aW9uPSIsCiAgICAgICJbIDMyMjYuNDUyNzQ5XTogQU1GSTogRGVueWluZyBjb3JlIGR1bXAgZm9yIHBpZCAxMzU2IChXaW5kb3dTZXJ2ZXIpdW5peG51LWV4aXQ6IFdpbmRvd1NlcnZlclsxMzU2XSBzdGF0dXM9MHhhIHJlYXNvbj0yLzB4YSBjc2ZsYWdzPTB4MjIwMTdiMDEgZGVzY3JpcHRpb249IiwKICAgICAgIlsgMzM4Ni45MDY5MDddOiBBTUZJOiBEZW55aW5nIGNvcmUgZHVtcCBmb3IgcGlkIDE1MDMgKFdpbmRvd1NlcnZlcil1bml4bnUtZXhpdDogV2luZG93U2VydmVyWzE1MDNdIHN0YXR1cz0weGEgcmVhc29uPTIvMHhhIGNzZmxhZ3M9MHgyMjAxN2IwMSBkZXNjcmlwdGlvbj0iCiAgICBdLAogICAgImZpbGVzeXN0ZW1fZXJyb3IiOiB7CiAgICAgICJ2b2x1bWUiOiAiL2Rldi9kaXNrM3MxIG1vdW50ZWQgYXMgdGhlIHNlYWxlZCByZWFkLW9ubHkgcm9vdCIsCiAgICAgICJpbm9kZSI6IDExMzk5LAogICAgICAiY29tcHJlc3NlZF9zdHJlYW0iOiAxMTQwMCwKICAgICAgImJsb2NrX29mZnNldCI6IDk4NDM1MDcyLAogICAgICAiYmxvY2tfYnl0ZXMiOiAxNjM4NCwKICAgICAgImZhdWx0X3BhZ2Vfb2Zmc2V0IjogOTg0NDczNjAsCiAgICAgICJlcnJvciI6IDk0LAogICAgICAiZXhwZWN0ZWRfc2hhMjU2IjogIjAzNWZlYmFiNmUxY2YwMjkzM2I5NjM1MDlhNGJjMjc4YWI2Yzc0NGVjNDQxNTk0OGNmNmZmMzYwZTc0Njk4YjEiLAogICAgICAib2JzZXJ2ZWRfc2hhMjU2IjogIjI4YTAwMWZkNmFkODc2ODU5OTBjYmQ3NjAyMTk5ZjliYzM2ODQ3MGQ4MjExN2Q5NjUzZGJjYmY5ZjYzMDlkMzciCiAgICB9LAogICAgImdwdV9oYW5ncyI6IDAsCiAgICAiZ3B1X3Jlc3RhcnRzIjogMCwKICAgICJncHVfcmVjb3ZlcnlfZmFpbHVyZXMiOiAwLAogICAgInZpZGVvIjogewogICAgICAic3RhZ2UiOiA2LAogICAgICAiZXJyb3IiOiAwLAogICAgICAic2Vzc2lvbnMiOiAyMCwKICAgICAgImZyYW1lc19pbiI6IDIsCiAgICAgICJmcmFtZXNfb3V0IjogMiwKICAgICAgImxhc3RfZXJyb3Jfc3RhZ2UiOiA1NSwKICAgICAgImxhc3RfZXJyb3IiOiAyMiwKICAgICAgInN0YW5kYWxvbmVfcHJvYmUiOiAiUmVzdWx0IHdhcyByZW1vdmVkIGJ5IHN0YXRlLWxvZyByb3RhdGlvbjsgYSBkZWRpY2F0ZWQgbG9nIGlzIHNlbGVjdGVkIGZvciB0aGUgbmV4dCBjYXB0dXJlLiIKICAgIH0sCiAgICAic2hhZGVyX3ByaW1pbmciOiAiVGhlIGV4cG9ydGVkIHByaW1lLmxvZyBpZGVudGlmaWVzIGFuIG9sZGVyIGJvb3Q7IGl0IGRvZXMgbm90IHF1YWxpZnkgdGhpcyBydW50aW1lLiIKICB9LAogICJyZWNvdmVyeSI6IHsKICAgICJ0ZXN0X3NlY29uZHMiOiA2OTkuMDIsCiAgICAicmVhZGVyX3NlY29uZHMiOiAyMC41NTQsCiAgICAiZmluYWxfZmFzdGJvb3QiOiB0cnVlLAogICAgInBlcnNpc3RlbnRfYm9vdF9wYXJ0aXRpb25fbW9kaWZpZWQiOiBmYWxzZQogIH0sCiAgInF1YWxpZmljYXRpb24iOiAiU3RhcnR1cCBhbmQgYXV0b21hdGljIHJlY292ZXJ5IHBhc3NlZDsgZGVza3RvcCBzdGFiaWxpdHksIEhFVkMgcGxheWJhY2sgYW5kIHNoYWRlciBwcmltaW5nIHJlbWFpbiB1bnJlc29sdmVkLiIKfQo=
+{
+  "device": "sheng",
+  "os": "macOS 27.3 26C5035r",
+  "core_revision": "848627068f737d5a4ef2eb4c911ccd5a91b49a7c",
+  "kernel_device_revision": "e96d577b7f69e11e254502c3a0bdb07ca96419c5",
+  "lab_device_revision": "6ca29026d485a926296841d70b28ab2292b449fe",
+  "metal_component": "c54265be439f0617e96a8eda1223dd223b5de3f8",
+  "translator": "d9236a8a11d3b90a1aa27b54e2d74d3891c4d2e5",
+  "runtime": "0c6a597185dfb7ce905070445ecd032d",
+  "capture": {
+    "tag": "sa67a6",
+    "fresh": true,
+    "uptime_seconds": 631,
+    "files": 23,
+    "bytes": 43812809
+  },
+  "observations": {
+    "desktop": "Observed through the computer camera; wallpaper, Dock and Keyboard Setup Assistant visible.",
+    "windowserver_exits": [
+      "[ 3145.506983]: AMFI: Denying core dump for pid 1264 (WindowServer)unixnu-exit: WindowServer[1264] status=0xa reason=2/0xa csflags=0x22017b01 description=",
+      "[ 3226.452749]: AMFI: Denying core dump for pid 1356 (WindowServer)unixnu-exit: WindowServer[1356] status=0xa reason=2/0xa csflags=0x22017b01 description=",
+      "[ 3386.906907]: AMFI: Denying core dump for pid 1503 (WindowServer)unixnu-exit: WindowServer[1503] status=0xa reason=2/0xa csflags=0x22017b01 description="
+    ],
+    "filesystem_error": {
+      "volume": "/dev/disk3s1 mounted as the sealed read-only root",
+      "inode": 11399,
+      "compressed_stream": 11400,
+      "block_offset": 98435072,
+      "block_bytes": 16384,
+      "fault_page_offset": 98447360,
+      "error": 94,
+      "expected_sha256": "035febab6e1cf02933b963509a4bc278ab6c744ec4415948cf6ff360e74698b1",
+      "observed_sha256": "28a001fd6ad87685990cbd7602199f9bc368470d82117d9653dbcbf9f6309d37"
+    },
+    "gpu_hangs": 0,
+    "gpu_restarts": 0,
+    "gpu_recovery_failures": 0,
+    "video": {
+      "stage": 6,
+      "error": 0,
+      "sessions": 20,
+      "frames_in": 2,
+      "frames_out": 2,
+      "last_error_stage": 55,
+      "last_error": 22,
+      "standalone_probe": "Result was removed by state-log rotation; a dedicated log is selected for the next capture."
+    },
+    "shader_priming": "The exported prime.log identifies an older boot; it does not qualify this runtime."
+  },
+  "recovery": {
+    "test_seconds": 699.02,
+    "reader_seconds": 20.554,
+    "final_fastboot": true,
+    "persistent_boot_partition_modified": false
+  },
+  "qualification": "Startup and automatic recovery passed; desktop stability, HEVC playback and shader priming remain unresolved."
+}

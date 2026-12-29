@@ -1,1 +1,63 @@
-ZGlmZiAtLWdpdCBhL2JzZC9rZXJuL2tlcm5fZXhpdC5jIGIvYnNkL2tlcm4va2Vybl9leGl0LmMKLS0tIGEvYnNkL2tlcm4va2Vybl9leGl0LmMKKysrIGIvYnNkL2tlcm4va2Vybl9leGl0LmMKQEAgLTE2NTAsNiArMTY1MCwyMSBAQCBleGl0X3dpdGhfcmVhc29uKHByb2NfdCBwLCBpbnQgcnYsIGludCAqcmV0dmFsLCBib29sZWFuX3QgdGhyZWFkX2Nhbl90ZXJtaW5hdGUsIGJvb2xlYW5fdCBwZXJmX25vdGlmeSwKIAlpbnQgZXJyb3IgPSAwOwogCWJvb2wgcHJvY19leGl0aW5nID0gZmFsc2U7CiAKKwkvKiBsb2ctYmx1ZXRvb3RoPTI6IHdoeSBhIG5hdGl2ZSBCbHVldG9vdGggZGFlbW9uIGxlZnQuICovCisJaWYgKCFzdHJjbXAocC0+cF9jb21tLCAiYmx1ZXRvb3RoZCIpIHx8ICFzdHJjbXAocC0+cF9jb21tLCAiQmx1ZVRvb2wiKSkgeworCQl1aW50MzJfdCBibHVldG9vdGhfbG9nID0gMDsKKwkJaWYgKFBFX3BhcnNlX2Jvb3RfYXJnbigibG9nLWJsdWV0b290aCIsICZibHVldG9vdGhfbG9nLCBzaXplb2YoYmx1ZXRvb3RoX2xvZykpICYmIGJsdWV0b290aF9sb2cgPj0gMikgeworCQkJZXh0ZXJuIHZvaWQgc2hlbmdfZHVtcF91c2VyX2JhY2t0cmFjZShjb25zdCBjaGFyICp0YWcpOworCQkJY2hhciAqZGVzY3JpcHRpb24gPSBleGl0X3JlYXNvbiA/IGV4aXRfcmVhc29uX2dldF9zdHJpbmdfZGVzYyhleGl0X3JlYXNvbikgOiBOVUxMOworCQkJcHJpbnRmKCJbYmx1ZXRvb3RoIGV4aXRdICVzWyVkXSBydj0weCV4IHJlYXNvbj0ldS8weCVsbHggJXNcbiIsIHAtPnBfY29tbSwgcHJvY19nZXRwaWQocCksIHJ2LAorCQkJICAgIGV4aXRfcmVhc29uID8gZXhpdF9yZWFzb24tPm9zcl9uYW1lc3BhY2UgOiAwLCBleGl0X3JlYXNvbiA/IGV4aXRfcmVhc29uLT5vc3JfY29kZSA6IDBVTEwsIGRlc2NyaXB0aW9uID8gZGVzY3JpcHRpb24gOiAiLSIpOworCQkJaWYgKGN1cnJlbnRfcHJvYygpID09IHApIHsKKwkJCQlzaGVuZ19kdW1wX3VzZXJfYmFja3RyYWNlKHAtPnBfY29tbSk7CisJCQkJZXh0ZXJuIHZvaWQgc2hlbmdfZHVtcF91c2VyX3N0cmluZ3MoY29uc3QgY2hhciAqdGFnKTsKKwkJCQlzaGVuZ19kdW1wX3VzZXJfc3RyaW5ncyhwLT5wX2NvbW0pOworCQkJfQorCQl9CisJfQogCWlmIChfX2ltcHJvYmFibGUoc2hlbmdfdXNlcl9leGl0X2hvb2sgIT0gTlVMTCkgJiYgKHJ2ICYgMTI3KSkgewogCQlzaGVuZ191c2VyX2V4aXRfaG9vayhwcm9jX2dldHBpZChwKSwgcnYsIGV4aXRfcmVhc29uID8gZXhpdF9yZWFzb24tPm9zcl9uYW1lc3BhY2UgOiAwLAogCQkgICAgZXhpdF9yZWFzb24gPyBleGl0X3JlYXNvbi0+b3NyX2NvZGUgOiAwLCBwLT5wX25hbWUsCmRpZmYgLS1naXQgYS9vc2Ztay9rZXJuL2V4Y2VwdGlvbi5jIGIvb3NmbWsva2Vybi9leGNlcHRpb24uYwotLS0gYS9vc2Ztay9rZXJuL2V4Y2VwdGlvbi5jCisrKyBiL29zZm1rL2tlcm4vZXhjZXB0aW9uLmMKQEAgLTEwNTMsNCArMTA1MywzNCBAQAogCiAjaWYgX19hcm02NF9fCiAvKiBQcmludCB0aGUgY3VycmVudCB0aHJlYWQncyB1c2VyIHJlZ2lzdGVycyBhbmQgZnJhbWUtcG9pbnRlciBjaGFpbiAobGF1bmNoZCBicmluZy11cCBkaWFnbm9zdGljcykuICovCisvKiBBIGRhZW1vbidzIGZhdGFsIGV4aXQga2VlcHMgaXRzIHJlYXNvbiB0ZXh0IGluIGNhbGxlZS1zYXZlZCByZWdpc3RlcnMuICovCit2b2lkIHNoZW5nX2R1bXBfdXNlcl9zdHJpbmdzKGNvbnN0IGNoYXIgKnRhZyk7Cit2b2lkCitzaGVuZ19kdW1wX3VzZXJfc3RyaW5ncyhjb25zdCBjaGFyICp0YWcpCit7CisJYXJtX3NhdmVkX3N0YXRlX3QgKnNzID0gZmluZF91c2VyX3JlZ3MoY3VycmVudF90aHJlYWQoKSk7CisJaWYgKHNzID09IE5VTEwpIHsKKwkJcmV0dXJuOworCX0KKwlmb3IgKGludCByZWcgPSAxOTsgcmVnIDw9IDI4OyByZWcrKykgeworCQl1aW50NjRfdCBhZGRyZXNzID0gZ2V0X3NhdmVkX3N0YXRlX3JlZyhzcywgcmVnKSAmIDB4MDAwMDdmZmZmZmZmZmZmZlVMTDsKKwkJY2hhciB0ZXh0WzIwMF07CisJCXNpemVfdCB1c2VkID0gMDsKKwkJaWYgKGFkZHJlc3MgPCAweDEwMDAwMDAwMFVMTCkgeworCQkJY29udGludWU7CisJCX0KKwkJaW50IGVycm9yID0gY29weWluc3RyKCh1c2VyX2FkZHJfdClhZGRyZXNzLCB0ZXh0LCBzaXplb2YodGV4dCksICZ1c2VkKTsKKwkJaWYgKChlcnJvciAmJiBlcnJvciAhPSA2MyAvKiBFTkFNRVRPT0xPTkcgKi8pIHx8IHVzZWQgPCA1KSB7CisJCQljb250aW51ZTsKKwkJfQorCQl0ZXh0W3NpemVvZih0ZXh0KSAtIDFdID0gMDsKKwkJYm9vbCBwcmludGFibGUgPSB0cnVlOworCQlmb3IgKHNpemVfdCBpID0gMDsgdGV4dFtpXTsgaSsrKSB7CisJCQlwcmludGFibGUgPSBwcmludGFibGUgJiYgdGV4dFtpXSA+PSAzMiAmJiB0ZXh0W2ldIDwgMTI3OworCQl9CisJCWlmIChwcmludGFibGUpIHsKKwkJCXByaW50Zigic2hlbmctc3RyICVzOiB4JWQ9JXNcbiIsIHRhZywgcmVnLCB0ZXh0KTsKKwkJfQorCX0KK30KIHZvaWQgc2hlbmdfZHVtcF91c2VyX2JhY2t0cmFjZShjb25zdCBjaGFyICp0YWcpOwo=
+diff --git a/bsd/kern/kern_exit.c b/bsd/kern/kern_exit.c
+--- a/bsd/kern/kern_exit.c
++++ b/bsd/kern/kern_exit.c
+@@ -1650,6 +1650,21 @@ exit_with_reason(proc_t p, int rv, int *retval, boolean_t thread_can_terminate, boolean_t perf_notify,
+ 	int error = 0;
+ 	bool proc_exiting = false;
+ 
++	/* log-bluetooth=2: why a native Bluetooth daemon left. */
++	if (!strcmp(p->p_comm, "bluetoothd") || !strcmp(p->p_comm, "BlueTool")) {
++		uint32_t bluetooth_log = 0;
++		if (PE_parse_boot_argn("log-bluetooth", &bluetooth_log, sizeof(bluetooth_log)) && bluetooth_log >= 2) {
++			extern void sheng_dump_user_backtrace(const char *tag);
++			char *description = exit_reason ? exit_reason_get_string_desc(exit_reason) : NULL;
++			printf("[bluetooth exit] %s[%d] rv=0x%x reason=%u/0x%llx %s\n", p->p_comm, proc_getpid(p), rv,
++			    exit_reason ? exit_reason->osr_namespace : 0, exit_reason ? exit_reason->osr_code : 0ULL, description ? description : "-");
++			if (current_proc() == p) {
++				sheng_dump_user_backtrace(p->p_comm);
++				extern void sheng_dump_user_strings(const char *tag);
++				sheng_dump_user_strings(p->p_comm);
++			}
++		}
++	}
+ 	if (__improbable(sheng_user_exit_hook != NULL) && (rv & 127)) {
+ 		sheng_user_exit_hook(proc_getpid(p), rv, exit_reason ? exit_reason->osr_namespace : 0,
+ 		    exit_reason ? exit_reason->osr_code : 0, p->p_name,
+diff --git a/osfmk/kern/exception.c b/osfmk/kern/exception.c
+--- a/osfmk/kern/exception.c
++++ b/osfmk/kern/exception.c
+@@ -1053,4 +1053,34 @@
+ 
+ #if __arm64__
+ /* Print the current thread's user registers and frame-pointer chain (launchd bring-up diagnostics). */
++/* A daemon's fatal exit keeps its reason text in callee-saved registers. */
++void sheng_dump_user_strings(const char *tag);
++void
++sheng_dump_user_strings(const char *tag)
++{
++	arm_saved_state_t *ss = find_user_regs(current_thread());
++	if (ss == NULL) {
++		return;
++	}
++	for (int reg = 19; reg <= 28; reg++) {
++		uint64_t address = get_saved_state_reg(ss, reg) & 0x00007fffffffffffULL;
++		char text[200];
++		size_t used = 0;
++		if (address < 0x100000000ULL) {
++			continue;
++		}
++		int error = copyinstr((user_addr_t)address, text, sizeof(text), &used);
++		if ((error && error != 63 /* ENAMETOOLONG */) || used < 5) {
++			continue;
++		}
++		text[sizeof(text) - 1] = 0;
++		bool printable = true;
++		for (size_t i = 0; text[i]; i++) {
++			printable = printable && text[i] >= 32 && text[i] < 127;
++		}
++		if (printable) {
++			printf("sheng-str %s: x%d=%s\n", tag, reg, text);
++		}
++	}
++}
+ void sheng_dump_user_backtrace(const char *tag);

@@ -1,1 +1,175 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gVGhlIGF1ZGlvIHNlcnZpY2UgaU9TJ3MgYXVkaW8gc2VydmVyIHBsdWctaW4gb3BlbnMgKGhhbC9TaGVuZ0F1ZGlvUGx1Z0luLmMsIGludGVyZmFjZSBpbiBTaGVuZ0F1ZGlvQWJpLmgpLiBUaGUgc2VydmljZSBtYXBzIHRoZQovLyBjb250cm9sIHBhZ2UgYW5kIHRoZSB0d28gc2FtcGxlIHJpbmdzIHRoYXQgQXVkaW9Qcm9iZS5jcHAgb3ducyBhbmQgcGFzc2VzIHN0YXJ0IGFuZCBzdG9wIHJlcXVlc3RzIHRvIGl0cyB0aHJlYWQ7IHRoZSBzYW1wbGVzCi8vIHRoZW1zZWx2ZXMgbmV2ZXIgcGFzcyB0aHJvdWdoIGhlcmUuIEF1ZGlvUHJvYmUuY3BwIHJlZ2lzdGVycyB0aGlzIGZpbGUncyBjbGFzc2VzIChzdGF0aWMgaW5pdGlhbGl6ZXIgdGFrZW4gb3V0IG9mIF9fbW9kX2luaXRfZnVuYwovLyBieSB0aGUgYnVpbGQpIGFuZCBzdGFydHMgdGhlIHNlcnZpY2Ugb25jZSB0aGUgc3BlYWtlciBwYXRoIGlzIHJlYWR5LgojaW5jbHVkZSA8SU9LaXQvSU9TZXJ2aWNlLmg+CiNpbmNsdWRlIDxJT0tpdC9JT1VzZXJDbGllbnQuaD4KI2luY2x1ZGUgPElPS2l0L0lPQnVmZmVyTWVtb3J5RGVzY3JpcHRvci5oPgojaW5jbHVkZSA8SU9LaXQvSU9QbGF0Zm9ybUV4cGVydC5oPgojaW5jbHVkZSA8SU9LaXQvSU9MaWIuaD4KI2luY2x1ZGUgPElPS2l0L0lPTG9ja3MuaD4KI2luY2x1ZGUgPGtlcm4vY2xvY2suaD4KI2luY2x1ZGUgIlNoZW5nQXVkaW9BYmkuaCIKI2luY2x1ZGUgIlNoZW5nQXVkaW9DbGllbnQuaCIKCmV4dGVybiAiQyIgSU9CdWZmZXJNZW1vcnlEZXNjcmlwdG9yICpzaGVuZ19hdWRpb19tZW1vcnkodWludDMyX3QgdHlwZSk7ICAgLy8gcmV0YWluZWQ7IG51bGwgd2hlbiBhYnNlbnQKZXh0ZXJuICJDIiBpbnQgc2hlbmdfYXVkaW9fcmVxdWVzdCh1aW50MzJfdCBzZWxlY3Rvcik7ICAgICAgICAgICAgICAgICAgICAgLy8gMCBhY2NlcHRlZAovLyBbMF0gc2VydmljZSBzdGF0ZSAoMSBwdWJsaXNoZWQ7IG5lZ2F0aXZlOiB0aGUgc3RlcCB0aGF0IGZhaWxlZCksIFsxXSBvcGVucywgWzJdIGNsb3NlcywgWzNdIHJlcXVlc3RzLCBbNF0gcmVmdXNlZCByZXF1ZXN0cywKLy8gWzVdIG1lbW9yeSBtYXBzCmV4dGVybiAiQyIge3ZvbGF0aWxlIGludDMyX3QgbmF0aXZlX2F1ZGlvX3NlcnZpY2VbOF07fQpleHRlcm4gIkMiIHZtX29mZnNldF90IHBoeXN0b2t2KHVpbnQ2NF90IHBhKTsKZXh0ZXJuICJDIiB1aW50NjRfdCBwbWFwX2ZpbmRfcGEodm9pZCAqcG1hcCwgdWludDY0X3QgdmEpOwovLyBbYXVkaW8tY2xvY2tdOiB0aGUgbGFzdCBob3N0IGNsb2NrIHJlcXVlc3Q6IHRoZSBzdGVwIGl0IHN0b3BwZWQgYXQgKDAgZG9uZSwgMSBhZGRyZXNzLCAyIHByZXBhcmUsIDMgcmVhZCB0aHJvdWdoIHRoZSBjYWxsZXIsIDQgcGh5c2ljYWwKLy8gYWRkcmVzcywgNSB2YWx1ZSksIHRoZSBjYWxsZXIncyBhZGRyZXNzLCB0aGUgcGh5c2ljYWwgYWRkcmVzcywgdGhlIHZhbHVlIHRoZSBjYWxsZXIgcmVhZHMgKGJpdHMpLgpleHRlcm4gIkMiIHt2b2xhdGlsZSB1aW50NjRfdCBuYXRpdmVfYXVkaW9fY2xvY2tbNF07fQoKLy8gQ29yZUF1ZGlvIHRha2VzIHRoZSBob3N0IGNsb2NrIHRvIGJlIDI0IE1IeiAodGhlIHRpbWVyIG9mIEFwcGxlJ3MgY2hpcHM7IEF1ZGlvR2V0SG9zdENsb2NrRnJlcXVlbmN5IGFuZCB0aGUgYXVkaW8gc2VydmVyJ3MgSU8gY2xvY2sKLy8gcmVhZCBvbmUgY29uc3RhbnQpLCBzbyBvbiB0aGlzIGJvYXJkJ3MgMTkuMiBNSHogdGltZXIgdGhlIGF1ZGlvIHNlcnZlciBzbGVwdCA1MTIwMDAgdGlja3MgKDI2LjcgbXMpIGZvciBlYWNoIDEwMjQtZnJhbWUgY3ljbGUgb2YKLy8gMjEuMyBtcyBhbmQgZmVsbCBiZWhpbmQgdW50aWwgYSB0aW1lIHN0YW1wIHB1bGxlZCBpdCBmb3J3YXJkIChpNTQ2OiA4NTggb2YgMTQ3NCBjeWNsZXMgMjUgdG8gNDAgbXMgYXBhcnQsIHNrZXcgZG93biB0byAtMTMwNTIgZnJhbWVzLAovLyBzdHV0dGVyKS4gVGhlIGNvbnN0YW50IGxpdmVzIGluIHRoZSBkeWxkIHNoYXJlZCBjYWNoZSwgb24gYSBwYWdlIHdpdGggY29kZSwgc28gdGhlIGNhbGxlciBjYW5ub3Qgd3JpdGUgaXQ7IHRoaXMgc2V0cyB0aGUgc2hhcmVkIHBhZ2UKLy8gaXRzZWxmLCBvbmNlIGZvciBldmVyeSBwcm9jZXNzLiBPbmx5IGEgMjQgTUh6IHZhbHVlIGluc2lkZSB0aGUgc2hhcmVkIHJlZ2lvbiBpcyBjaGFuZ2VkLgpzdGF0aWMgSU9SZXR1cm4gc2V0SG9zdENsb2NrKHRhc2tfdCB0YXNrLCB1aW50NjRfdCBhZGRyZXNzKSB7CiAgICBjb25zdGV4cHIgdWludDY0X3Qga0FwcGxlID0gMHg0MTc2ZTM2MDAwMDAwMDAwVUxMOyAgIC8vIDI0MDAwMDAwLjAKICAgIG5hdGl2ZV9hdWRpb19jbG9ja1sxXSA9IGFkZHJlc3M7CiAgICBuYXRpdmVfYXVkaW9fY2xvY2tbMl0gPSAwOwogICAgbmF0aXZlX2F1ZGlvX2Nsb2NrWzNdID0gMDsKICAgIG5hdGl2ZV9hdWRpb19jbG9ja1swXSA9IDE7CiAgICBpZiAoKGFkZHJlc3MgJiA3KSB8fCBhZGRyZXNzIDwgMHgxODAwMDAwMDBVTEwgfHwgYWRkcmVzcyA+PSAweDQwMDAwMDAwMFVMTCkgcmV0dXJuIGtJT1JldHVybkJhZEFyZ3VtZW50OwogICAgSU9NZW1vcnlEZXNjcmlwdG9yICptZW1vcnkgPSBJT01lbW9yeURlc2NyaXB0b3I6OndpdGhBZGRyZXNzUmFuZ2UoYWRkcmVzcywgOCwga0lPRGlyZWN0aW9uT3V0LCB0YXNrKTsKICAgIGlmICghbWVtb3J5KSByZXR1cm4ga0lPUmV0dXJuTm9NZW1vcnk7CiAgICBuYXRpdmVfYXVkaW9fY2xvY2tbMF0gPSAyOwogICAgSU9SZXR1cm4gciA9IG1lbW9yeS0+cHJlcGFyZSgpOwogICAgaWYgKHIgIT0ga0lPUmV0dXJuU3VjY2Vzcykge21lbW9yeS0+cmVsZWFzZSgpOyByZXR1cm4gcjt9CiAgICAvLyBUaGUgcGh5c2ljYWwgYWRkcmVzcyBmcm9tIHRoZSBjYWxsZXIncyBvd24gcGFnZSB0YWJsZTogdGhlIG9uZSBJT0tpdCBnYXZlIChnZXRQaHlzaWNhbFNlZ21lbnQpIGhlbGQgMCAoaTU0OSwgaTU1MSkuCiAgICB1aW50NjRfdCBzZWVuID0gMDsKICAgIG5hdGl2ZV9hdWRpb19jbG9ja1swXSA9IDM7CiAgICByID0gY29weWluKGFkZHJlc3MsICZzZWVuLCA4KSA/IGtJT1JldHVybk5vdFJlYWRhYmxlIDoga0lPUmV0dXJuTm9SZXNvdXJjZXM7CiAgICBuYXRpdmVfYXVkaW9fY2xvY2tbM10gPSBzZWVuOwogICAgY29uc3QgdWludDY0X3QgcGEgPSByID09IGtJT1JldHVybk5vUmVzb3VyY2VzID8gcG1hcF9maW5kX3BhKGdldF90YXNrX3BtYXAodGFzayksIGFkZHJlc3MpIDogMDsKICAgIG5hdGl2ZV9hdWRpb19jbG9ja1syXSA9IHBhOwogICAgaWYgKHBhKSB7CiAgICAgICAgbmF0aXZlX2F1ZGlvX2Nsb2NrWzBdID0gNDsKICAgICAgICB2b2xhdGlsZSB1aW50NjRfdCAqdmFsdWUgPSByZWludGVycHJldF9jYXN0PHZvbGF0aWxlIHVpbnQ2NF90ICo+KHBoeXN0b2t2KHBhKSk7CiAgICAgICAgbWFjaF90aW1lYmFzZV9pbmZvX2RhdGFfdCB0YjsKICAgICAgICBjbG9ja190aW1lYmFzZV9pbmZvKCZ0Yik7CiAgICAgICAgLy8gVGhlIHRpbWVyIGZyZXF1ZW5jeSBhcyBhIGRvdWJsZSwgYnVpbHQgZnJvbSB0aGUgaW50ZWdlciAobm8gZmxvYXRpbmcgcG9pbnQgaGVyZSkuCiAgICAgICAgY29uc3QgdWludDY0X3QgaHogPSAxMDAwMDAwMDAwVUxMICogdGIuZGVub20gLyB0Yi5udW1lcjsKICAgICAgICBjb25zdCB1bnNpZ25lZCB0b3AgPSA2MyAtICh1bnNpZ25lZClfX2J1aWx0aW5fY2x6bGwoaHopOwogICAgICAgIGNvbnN0IHVpbnQ2NF90IGJpdHMgPSAodWludDY0X3QpKDEwMjMgKyB0b3ApIDw8IDUyIHwgKChoeiA8PCAoNTIgLSB0b3ApKSAmICgoMVVMTCA8PCA1MikgLSAxKSk7CiAgICAgICAgciA9IGtJT1JldHVyblVuc3VwcG9ydGVkOwogICAgICAgIGlmICgqdmFsdWUgPT0gc2VlbiAmJiAoc2VlbiA9PSBrQXBwbGUgfHwgc2VlbiA9PSBiaXRzKSkgewogICAgICAgICAgICBuYXRpdmVfYXVkaW9fY2xvY2tbMF0gPSA1OwogICAgICAgICAgICAqdmFsdWUgPSBiaXRzOwogICAgICAgICAgICBfX2FzbV9fIHZvbGF0aWxlKCJkc2Igc3kiIDo6OiAibWVtb3J5Iik7CiAgICAgICAgICAgIG5hdGl2ZV9hdWRpb19jbG9ja1swXSA9IDA7CiAgICAgICAgICAgIHIgPSBrSU9SZXR1cm5TdWNjZXNzOwogICAgICAgIH0KICAgIH0KICAgIG1lbW9yeS0+Y29tcGxldGUoKTsKICAgIG1lbW9yeS0+cmVsZWFzZSgpOwogICAgcmV0dXJuIHI7Cn0KCmNsYXNzIFNoZW5nQXVkaW8gOiBwdWJsaWMgSU9TZXJ2aWNlIHsKICAgIE9TRGVjbGFyZURlZmF1bHRTdHJ1Y3RvcnMoU2hlbmdBdWRpbykKICAgIElPTG9jayAqcmVxdWVzdExvY2sgPSBudWxscHRyOwogICAgU2hlbmdBdWRpb1VzZXJzIHVzZXJzID0ge307CnB1YmxpYzoKICAgIHZvaWQgZnJlZSgpIG92ZXJyaWRlIHsKICAgICAgICBpZiAocmVxdWVzdExvY2spIElPTG9ja0ZyZWUocmVxdWVzdExvY2spOwogICAgICAgIElPU2VydmljZTo6ZnJlZSgpOwogICAgfQogICAgSU9SZXR1cm4gcmVxdWVzdChTaGVuZ0F1ZGlvQ2xpZW50ICZjbGllbnQsIHVpbnQzMl90IHNlbGVjdG9yKSB7CiAgICAgICAgSU9Mb2NrTG9jayhyZXF1ZXN0TG9jayk7CiAgICAgICAgY29uc3QgaW50IHJlc3VsdCA9IHNoZW5nX2F1ZGlvX2NsaWVudF9yZXF1ZXN0KCZ1c2VycywgJmNsaWVudCwgc2VsZWN0b3IsIHNoZW5nX2F1ZGlvX3JlcXVlc3QpOwogICAgICAgIElPTG9ja1VubG9jayhyZXF1ZXN0TG9jayk7CiAgICAgICAgcmV0dXJuIHJlc3VsdCA/IGtJT1JldHVybk5vdFJlYWR5IDoga0lPUmV0dXJuU3VjY2VzczsKICAgIH0KICAgIHZvaWQgY2xvc2UoU2hlbmdBdWRpb0NsaWVudCAmY2xpZW50KSB7CiAgICAgICAgSU9Mb2NrTG9jayhyZXF1ZXN0TG9jayk7CiAgICAgICAgc2hlbmdfYXVkaW9fY2xpZW50X2Nsb3NlKCZ1c2VycywgJmNsaWVudCwgc2hlbmdfYXVkaW9fcmVxdWVzdCk7CiAgICAgICAgSU9Mb2NrVW5sb2NrKHJlcXVlc3RMb2NrKTsKICAgIH0KICAgIGJvb2wgc3RhcnRBdWRpbygpIHsKICAgICAgICByZXF1ZXN0TG9jayA9IElPTG9ja0FsbG9jKCk7CiAgICAgICAgaWYgKCFyZXF1ZXN0TG9jaykgcmV0dXJuIGZhbHNlOwogICAgICAgIC8vIGlPUydzIGF1ZGlvIHNlcnZlciBpcyBzYW5kYm94ZWQgYWdhaW5zdCB1bmtub3duIHVzZXIgY2xpZW50czsgdGhlIGtlcm5lbCBsZXRzIHRoZXNlIHByb2Nlc3NlcyBvcGVuIHRoaXMgc2VydmljZS4KI2lmIGRlZmluZWQoWE5VX1RBUkdFVF9PU19PU1gpICYmIFhOVV9UQVJHRVRfT1NfT1NYCiAgICAgICAgLy8gbWFjT1M6IHRoZSBhdWRpbyBzZXJ2ZXIgcnVucyBkcml2ZXJzIG9mIC9MaWJyYXJ5L0F1ZGlvL1BsdWctSW5zL0hBTCBpbiBpdHMgZHJpdmVyIHNlcnZpY2UgaGVscGVyCiAgICAgICAgLy8gKGNvbS5hcHBsZS5hdWRpby5Db3JlLUF1ZGlvLURyaXZlci1TZXJ2aWNlLmhlbHBlciwgY29tcGFyZWQgYnkgaXRzIGZpcnN0IDE2IGNoYXJhY3RlcnMpLgogICAgICAgIHNldFByb3BlcnR5KCJOYXRpdmVTYW5kYm94R3JhbnRQcm9jZXNzIiwgImNvcmVhdWRpb2QsY29tLmFwcGxlLmF1ZGlvLkNvcmUtQXVkaW8tRHJpdmVyLVNlcnZpY2UuaGVscGVyIik7CiNlbHNlCiAgICAgICAgc2V0UHJvcGVydHkoIk5hdGl2ZVNhbmRib3hHcmFudFByb2Nlc3MiLCAiYXVkaW9teGQsbWVkaWFzZXJ2ZXJkIik7CiNlbmRpZgogICAgICAgIHNldFByb3BlcnR5KCJJT1VzZXJDbGllbnRDbGFzcyIsICJTaGVuZ0F1ZGlvVXNlckNsaWVudCIpOwogICAgICAgIHJlZ2lzdGVyU2VydmljZSgpOwogICAgICAgIHJldHVybiB0cnVlOwogICAgfQp9OwpPU0RlZmluZU1ldGFDbGFzc0FuZFN0cnVjdG9ycyhTaGVuZ0F1ZGlvLCBJT1NlcnZpY2UpCgpjbGFzcyBTaGVuZ0F1ZGlvVXNlckNsaWVudCA6IHB1YmxpYyBJT1VzZXJDbGllbnQgewogICAgT1NEZWNsYXJlRGVmYXVsdFN0cnVjdG9ycyhTaGVuZ0F1ZGlvVXNlckNsaWVudCkKICAgIHRhc2tfdCBvd25lciA9IG51bGxwdHI7CiAgICBTaGVuZ0F1ZGlvICphdWRpbyA9IG51bGxwdHI7CiAgICBTaGVuZ0F1ZGlvQ2xpZW50IGNsaWVudCA9IHt9OwpwdWJsaWM6CiAgICBib29sIGluaXRXaXRoVGFzayh0YXNrX3QgdGFzaywgdm9pZCAqc2VjdXJpdHksIFVJbnQzMiB0eXBlLCBPU0RpY3Rpb25hcnkgKnByb3BlcnRpZXMpIG92ZXJyaWRlIHsKICAgICAgICBpZiAoIUlPVXNlckNsaWVudDo6aW5pdFdpdGhUYXNrKHRhc2ssIHNlY3VyaXR5LCB0eXBlLCBwcm9wZXJ0aWVzKSkgcmV0dXJuIGZhbHNlOwogICAgICAgIG93bmVyID0gdGFzazsKICAgICAgICByZXR1cm4gdHJ1ZTsKICAgIH0KICAgIGJvb2wgc3RhcnQoSU9TZXJ2aWNlICpwcm92aWRlcikgb3ZlcnJpZGUgewogICAgICAgIGF1ZGlvID0gT1NEeW5hbWljQ2FzdChTaGVuZ0F1ZGlvLCBwcm92aWRlcik7CiAgICAgICAgaWYgKCFhdWRpbyB8fCAhSU9Vc2VyQ2xpZW50OjpzdGFydChwcm92aWRlcikpIHthdWRpbyA9IG51bGxwdHI7IHJldHVybiBmYWxzZTt9CiAgICAgICAgbmF0aXZlX2F1ZGlvX3NlcnZpY2VbMV0gPSBuYXRpdmVfYXVkaW9fc2VydmljZVsxXSArIDE7CiAgICAgICAgcmV0dXJuIHRydWU7CiAgICB9CiAgICBJT1JldHVybiBjbGllbnRDbG9zZSgpIG92ZXJyaWRlIHsKICAgICAgICAvLyBBIGRpYWdub3N0aWMgcmVhZGVyIGhhcyBubyBwbGF5YmFjayBvd25lcnNoaXAuIFJlbGVhc2Ugb25seSB0aGlzCiAgICAgICAgLy8gY29ubmVjdGlvbidzIHJlZmVyZW5jZXM7IG90aGVyIGFjdGl2ZSBjb25uZWN0aW9ucyBrZWVwIHRoZWlyIHN0cmVhbS4KICAgICAgICBpZiAoYXVkaW8pIGF1ZGlvLT5jbG9zZShjbGllbnQpOwogICAgICAgIG5hdGl2ZV9hdWRpb19zZXJ2aWNlWzJdID0gbmF0aXZlX2F1ZGlvX3NlcnZpY2VbMl0gKyAxOwogICAgICAgIHRlcm1pbmF0ZSgpOwogICAgICAgIHJldHVybiBrSU9SZXR1cm5TdWNjZXNzOwogICAgfQogICAgSU9SZXR1cm4gY2xpZW50TWVtb3J5Rm9yVHlwZShVSW50MzIgdHlwZSwgSU9PcHRpb25CaXRzICpvcHRpb25zLCBJT01lbW9yeURlc2NyaXB0b3IgKiptZW1vcnkpIG92ZXJyaWRlIHsKICAgICAgICBJT0J1ZmZlck1lbW9yeURlc2NyaXB0b3IgKm0gPSBzaGVuZ19hdWRpb19tZW1vcnkodHlwZSk7CiAgICAgICAgaWYgKCFtKSByZXR1cm4ga0lPUmV0dXJuQmFkQXJndW1lbnQ7CiAgICAgICAgKm9wdGlvbnMgPSAwOwogICAgICAgICptZW1vcnkgPSBtOyAgIC8vIHRoZSBjYWxsZXIgY29uc3VtZXMgdGhlIHJlZmVyZW5jZQogICAgICAgIG5hdGl2ZV9hdWRpb19zZXJ2aWNlWzVdID0gbmF0aXZlX2F1ZGlvX3NlcnZpY2VbNV0gKyAxOwogICAgICAgIHJldHVybiBrSU9SZXR1cm5TdWNjZXNzOwogICAgfQogICAgSU9SZXR1cm4gZXh0ZXJuYWxNZXRob2QodWludDMyX3Qgc2VsZWN0b3IsIElPRXh0ZXJuYWxNZXRob2RBcmd1bWVudHMgKmFyZ3MsIElPRXh0ZXJuYWxNZXRob2REaXNwYXRjaCAqZGlzcGF0Y2gsIE9TT2JqZWN0ICp0YXJnZXQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2b2lkICpyZWZlcmVuY2UpIG92ZXJyaWRlIHsKICAgICAgICBpZiAoIWFyZ3MgfHwgIWF1ZGlvKSByZXR1cm4ga0lPUmV0dXJuQmFkQXJndW1lbnQ7CiAgICAgICAgaWYgKHNlbGVjdG9yID09IFNoZW5nQXVkaW9TZXRIb3N0Q2xvY2sgJiYgYXJncy0+c2NhbGFySW5wdXRDb3VudCA9PSAxICYmICFhcmdzLT5zdHJ1Y3R1cmVJbnB1dFNpemUpCiAgICAgICAgICAgIHJldHVybiBzZXRIb3N0Q2xvY2sob3duZXIsIGFyZ3MtPnNjYWxhcklucHV0WzBdKTsKICAgICAgICBpZiAoc2VsZWN0b3IgPiBTaGVuZ0F1ZGlvU3RvcElucHV0IHx8IGFyZ3MtPnNjYWxhcklucHV0Q291bnQgfHwgYXJncy0+c3RydWN0dXJlSW5wdXRTaXplKSByZXR1cm4ga0lPUmV0dXJuQmFkQXJndW1lbnQ7CiAgICAgICAgbmF0aXZlX2F1ZGlvX3NlcnZpY2VbM10gPSBuYXRpdmVfYXVkaW9fc2VydmljZVszXSArIDE7CiAgICAgICAgY29uc3QgSU9SZXR1cm4gcmVzdWx0ID0gYXVkaW8tPnJlcXVlc3QoY2xpZW50LCBzZWxlY3Rvcik7CiAgICAgICAgaWYgKHJlc3VsdCAhPSBrSU9SZXR1cm5TdWNjZXNzKSBuYXRpdmVfYXVkaW9fc2VydmljZVs0XSA9IG5hdGl2ZV9hdWRpb19zZXJ2aWNlWzRdICsgMTsKICAgICAgICByZXR1cm4gcmVzdWx0OwogICAgfQp9OwpPU0RlZmluZU1ldGFDbGFzc0FuZFN0cnVjdG9ycyhTaGVuZ0F1ZGlvVXNlckNsaWVudCwgSU9Vc2VyQ2xpZW50KQoKLy8gQ2FsbGVkIGJ5IEF1ZGlvUHJvYmUuY3BwIG9uY2UgdGhlIHNwZWFrZXIgcGF0aCBpcyByZWFkeSBhbmQgdGhpcyBmaWxlJ3MgY2xhc3NlcyBhcmUgcmVnaXN0ZXJlZC4KZXh0ZXJuICJDIiB2b2lkIHNoZW5nX2F1ZGlvX3NlcnZpY2Vfc3RhcnQodm9pZCkgewogICAgU2hlbmdBdWRpbyAqYXVkaW8gPSBPU1R5cGVBbGxvYyhTaGVuZ0F1ZGlvKTsKICAgIGlmICghYXVkaW8gfHwgIWF1ZGlvLT5pbml0KCkgfHwgIWF1ZGlvLT5hdHRhY2goSU9TZXJ2aWNlOjpnZXRQbGF0Zm9ybSgpKSkgewogICAgICAgIGlmIChhdWRpbykgYXVkaW8tPnJlbGVhc2UoKTsKICAgICAgICBuYXRpdmVfYXVkaW9fc2VydmljZVswXSA9IC0xOwogICAgICAgIHJldHVybjsKICAgIH0KICAgIGlmICghYXVkaW8tPnN0YXJ0KElPU2VydmljZTo6Z2V0UGxhdGZvcm0oKSkgfHwgIWF1ZGlvLT5zdGFydEF1ZGlvKCkpIHsKICAgICAgICBuYXRpdmVfYXVkaW9fc2VydmljZVswXSA9IC0yOwogICAgICAgIGF1ZGlvLT5kZXRhY2goSU9TZXJ2aWNlOjpnZXRQbGF0Zm9ybSgpKTsKICAgICAgICBhdWRpby0+cmVsZWFzZSgpOwogICAgICAgIHJldHVybjsKICAgIH0KICAgIG5hdGl2ZV9hdWRpb19zZXJ2aWNlWzBdID0gMTsKICAgIGF1ZGlvLT5yZWxlYXNlKCk7ICAgLy8gdGhlIHBsYXRmb3JtJ3MgYXR0YWNobWVudCBrZWVwcyBpdAp9Cg==
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// The audio service iOS's audio server plug-in opens (hal/ShengAudioPlugIn.c, interface in ShengAudioAbi.h). The service maps the
+// control page and the two sample rings that AudioProbe.cpp owns and passes start and stop requests to its thread; the samples
+// themselves never pass through here. AudioProbe.cpp registers this file's classes (static initializer taken out of __mod_init_func
+// by the build) and starts the service once the speaker path is ready.
+#include <IOKit/IOService.h>
+#include <IOKit/IOUserClient.h>
+#include <IOKit/IOBufferMemoryDescriptor.h>
+#include <IOKit/IOPlatformExpert.h>
+#include <IOKit/IOLib.h>
+#include <IOKit/IOLocks.h>
+#include <kern/clock.h>
+#include "ShengAudioAbi.h"
+#include "ShengAudioClient.h"
+
+extern "C" IOBufferMemoryDescriptor *sheng_audio_memory(uint32_t type);   // retained; null when absent
+extern "C" int sheng_audio_request(uint32_t selector);                     // 0 accepted
+// [0] service state (1 published; negative: the step that failed), [1] opens, [2] closes, [3] requests, [4] refused requests,
+// [5] memory maps
+extern "C" {volatile int32_t native_audio_service[8];}
+extern "C" vm_offset_t phystokv(uint64_t pa);
+extern "C" uint64_t pmap_find_pa(void *pmap, uint64_t va);
+// [audio-clock]: the last host clock request: the step it stopped at (0 done, 1 address, 2 prepare, 3 read through the caller, 4 physical
+// address, 5 value), the caller's address, the physical address, the value the caller reads (bits).
+extern "C" {volatile uint64_t native_audio_clock[4];}
+
+// CoreAudio takes the host clock to be 24 MHz (the timer of Apple's chips; AudioGetHostClockFrequency and the audio server's IO clock
+// read one constant), so on this board's 19.2 MHz timer the audio server slept 512000 ticks (26.7 ms) for each 1024-frame cycle of
+// 21.3 ms and fell behind until a time stamp pulled it forward (i546: 858 of 1474 cycles 25 to 40 ms apart, skew down to -13052 frames,
+// stutter). The constant lives in the dyld shared cache, on a page with code, so the caller cannot write it; this sets the shared page
+// itself, once for every process. Only a 24 MHz value inside the shared region is changed.
+static IOReturn setHostClock(task_t task, uint64_t address) {
+    constexpr uint64_t kApple = 0x4176e36000000000ULL;   // 24000000.0
+    native_audio_clock[1] = address;
+    native_audio_clock[2] = 0;
+    native_audio_clock[3] = 0;
+    native_audio_clock[0] = 1;
+    if ((address & 7) || address < 0x180000000ULL || address >= 0x400000000ULL) return kIOReturnBadArgument;
+    IOMemoryDescriptor *memory = IOMemoryDescriptor::withAddressRange(address, 8, kIODirectionOut, task);
+    if (!memory) return kIOReturnNoMemory;
+    native_audio_clock[0] = 2;
+    IOReturn r = memory->prepare();
+    if (r != kIOReturnSuccess) {memory->release(); return r;}
+    // The physical address from the caller's own page table: the one IOKit gave (getPhysicalSegment) held 0 (i549, i551).
+    uint64_t seen = 0;
+    native_audio_clock[0] = 3;
+    r = copyin(address, &seen, 8) ? kIOReturnNotReadable : kIOReturnNoResources;
+    native_audio_clock[3] = seen;
+    const uint64_t pa = r == kIOReturnNoResources ? pmap_find_pa(get_task_pmap(task), address) : 0;
+    native_audio_clock[2] = pa;
+    if (pa) {
+        native_audio_clock[0] = 4;
+        volatile uint64_t *value = reinterpret_cast<volatile uint64_t *>(phystokv(pa));
+        mach_timebase_info_data_t tb;
+        clock_timebase_info(&tb);
+        // The timer frequency as a double, built from the integer (no floating point here).
+        const uint64_t hz = 1000000000ULL * tb.denom / tb.numer;
+        const unsigned top = 63 - (unsigned)__builtin_clzll(hz);
+        const uint64_t bits = (uint64_t)(1023 + top) << 52 | ((hz << (52 - top)) & ((1ULL << 52) - 1));
+        r = kIOReturnUnsupported;
+        if (*value == seen && (seen == kApple || seen == bits)) {
+            native_audio_clock[0] = 5;
+            *value = bits;
+            __asm__ volatile("dsb sy" ::: "memory");
+            native_audio_clock[0] = 0;
+            r = kIOReturnSuccess;
+        }
+    }
+    memory->complete();
+    memory->release();
+    return r;
+}
+
+class ShengAudio : public IOService {
+    OSDeclareDefaultStructors(ShengAudio)
+    IOLock *requestLock = nullptr;
+    ShengAudioUsers users = {};
+public:
+    void free() override {
+        if (requestLock) IOLockFree(requestLock);
+        IOService::free();
+    }
+    IOReturn request(ShengAudioClient &client, uint32_t selector) {
+        IOLockLock(requestLock);
+        const int result = sheng_audio_client_request(&users, &client, selector, sheng_audio_request);
+        IOLockUnlock(requestLock);
+        return result ? kIOReturnNotReady : kIOReturnSuccess;
+    }
+    void close(ShengAudioClient &client) {
+        IOLockLock(requestLock);
+        sheng_audio_client_close(&users, &client, sheng_audio_request);
+        IOLockUnlock(requestLock);
+    }
+    bool startAudio() {
+        requestLock = IOLockAlloc();
+        if (!requestLock) return false;
+        // iOS's audio server is sandboxed against unknown user clients; the kernel lets these processes open this service.
+#if defined(XNU_TARGET_OS_OSX) && XNU_TARGET_OS_OSX
+        // macOS: the audio server runs drivers of /Library/Audio/Plug-Ins/HAL in its driver service helper
+        // (com.apple.audio.Core-Audio-Driver-Service.helper, compared by its first 16 characters).
+        setProperty("NativeSandboxGrantProcess", "coreaudiod,com.apple.audio.Core-Audio-Driver-Service.helper");
+#else
+        setProperty("NativeSandboxGrantProcess", "audiomxd,mediaserverd");
+#endif
+        setProperty("IOUserClientClass", "ShengAudioUserClient");
+        registerService();
+        return true;
+    }
+};
+OSDefineMetaClassAndStructors(ShengAudio, IOService)
+
+class ShengAudioUserClient : public IOUserClient {
+    OSDeclareDefaultStructors(ShengAudioUserClient)
+    task_t owner = nullptr;
+    ShengAudio *audio = nullptr;
+    ShengAudioClient client = {};
+public:
+    bool initWithTask(task_t task, void *security, UInt32 type, OSDictionary *properties) override {
+        if (!IOUserClient::initWithTask(task, security, type, properties)) return false;
+        owner = task;
+        return true;
+    }
+    bool start(IOService *provider) override {
+        audio = OSDynamicCast(ShengAudio, provider);
+        if (!audio || !IOUserClient::start(provider)) {audio = nullptr; return false;}
+        native_audio_service[1] = native_audio_service[1] + 1;
+        return true;
+    }
+    IOReturn clientClose() override {
+        // A diagnostic reader has no playback ownership. Release only this
+        // connection's references; other active connections keep their stream.
+        if (audio) audio->close(client);
+        native_audio_service[2] = native_audio_service[2] + 1;
+        terminate();
+        return kIOReturnSuccess;
+    }
+    IOReturn clientMemoryForType(UInt32 type, IOOptionBits *options, IOMemoryDescriptor **memory) override {
+        IOBufferMemoryDescriptor *m = sheng_audio_memory(type);
+        if (!m) return kIOReturnBadArgument;
+        *options = 0;
+        *memory = m;   // the caller consumes the reference
+        native_audio_service[5] = native_audio_service[5] + 1;
+        return kIOReturnSuccess;
+    }
+    IOReturn externalMethod(uint32_t selector, IOExternalMethodArguments *args, IOExternalMethodDispatch *dispatch, OSObject *target,
+                            void *reference) override {
+        if (!args || !audio) return kIOReturnBadArgument;
+        if (selector == ShengAudioSetHostClock && args->scalarInputCount == 1 && !args->structureInputSize)
+            return setHostClock(owner, args->scalarInput[0]);
+        if (selector > ShengAudioStopInput || args->scalarInputCount || args->structureInputSize) return kIOReturnBadArgument;
+        native_audio_service[3] = native_audio_service[3] + 1;
+        const IOReturn result = audio->request(client, selector);
+        if (result != kIOReturnSuccess) native_audio_service[4] = native_audio_service[4] + 1;
+        return result;
+    }
+};
+OSDefineMetaClassAndStructors(ShengAudioUserClient, IOUserClient)
+
+// Called by AudioProbe.cpp once the speaker path is ready and this file's classes are registered.
+extern "C" void sheng_audio_service_start(void) {
+    ShengAudio *audio = OSTypeAlloc(ShengAudio);
+    if (!audio || !audio->init() || !audio->attach(IOService::getPlatform())) {
+        if (audio) audio->release();
+        native_audio_service[0] = -1;
+        return;
+    }
+    if (!audio->start(IOService::getPlatform()) || !audio->startAudio()) {
+        native_audio_service[0] = -2;
+        audio->detach(IOService::getPlatform());
+        audio->release();
+        return;
+    }
+    native_audio_service[0] = 1;
+    audio->release();   // the platform's attachment keeps it
+}

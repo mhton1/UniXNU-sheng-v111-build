@@ -1,1 +1,126 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KLyogT25lIHJlZ2lzdGVyIHRyYW5zZmVyIGF0IGEgdGltZSBvbiBhIFF1YWxjb21tIEdFTkkgc2VyaWFsIGVuZ2luZSBydW5uaW5nIHRoZSBJMkMgZmlybXdhcmUsIGFzIGFuIGV2ZW50LWRyaXZlbiBzdGF0ZSBtYWNoaW5lOiB0aGUgb3duZXIKICogc3RhcnRzIGEgdHJhbnNmZXIsIHRoZW4gZmVlZHMgdGhlIGVuZ2luZSdzIE1fSVJRIHN0YXR1cyAoZnJvbSBpdHMgaW50ZXJydXB0IGhhbmRsZXIgb3IgYSB0aW1lciBwb2xsKSB1bnRpbCB0aGUgdHJhbnNmZXIgaXMgZG9uZSBvcgogKiBmYWlsZWQsIGFuZCBjYWxscyB0aGUgdGltZW91dCBzdGVwIHdoZW4gaXRzIGRlYWRsaW5lIHBhc3Nlcy4gTm90aGluZyBoZXJlIHdhaXRzIG9yIHNwaW5zOiBldmVyeSBjYWxsIGRvZXMgYSBmZXcgcmVnaXN0ZXIgYWNjZXNzZXMgYW5kCiAqIHJldHVybnMuIEEgcmVnaXN0ZXIgd3JpdGUgaXMgb25lIDItYnl0ZSB3cml0ZSB7cmVnaXN0ZXIsIHZhbHVlfTsgYSByZWdpc3RlciByZWFkIGlzIGEgMS1ieXRlIHdyaXRlIHtyZWdpc3Rlcn0gdGhhdCBob2xkcyB0aGUgc3RvcAogKiBjb25kaXRpb24sIHRoZW4gYSAxLWJ5dGUgcmVhZC4gQSB0cmFuc2ZlciB0aGF0IHN0b3BzIGFuc3dlcmluZyBpcyBjYW5jZWxsZWQsIHRoZW4gYWJvcnRlZCwgYXMgdGhlIGVuZ2luZSBkb2N1bWVudHMuIEJ1ZmZlcmVkIHRyYW5zZmVycwogKiBtb3ZlIGFueSBsZW5ndGggdGhyb3VnaCB0aGUgRklGTzogZWFjaCBUWCB3YXRlcm1hcmsgZXZlbnQgZmlsbHMgdGhlIGZyZWUgRklGTyB3b3JkcywgZWFjaCBSWCB3YXRlcm1hcmsgb3IgbGFzdCBldmVudCBlbXB0aWVzIGl0LiAqLwojaWZuZGVmIEdFTklfSTJDX0gKI2RlZmluZSBHRU5JX0kyQ19ICiNpbmNsdWRlIDxzdGRpbnQuaD4KI2lmZGVmIF9fY3BsdXNwbHVzCmV4dGVybiAiQyIgewojZW5kaWYKCi8qIFNlcmlhbCBlbmdpbmUgcmVnaXN0ZXJzIChvZmZzZXRzIGluIHRoZSBlbmdpbmUncyAxNiBLaUIgd2luZG93KS4gKi8KI2RlZmluZSBHRU5JX0ZXX1JFVklTSU9OIDB4Njh1CiNkZWZpbmUgR0VOSV9JRl9ESVNBQkxFIDB4NjR1CiNkZWZpbmUgR0VOSV9TVEFUVVMgMHg0MHUKI2RlZmluZSBHRU5JX01fQ01EX0FDVElWRSAoMXUgPDwgMCkKI2RlZmluZSBHRU5JX0NMS19DRkcgMHg0OHUKI2RlZmluZSBHRU5JX0JZVEVfR1JBTiAweDI1NHUKI2RlZmluZSBHRU5JX0RNQV9NT0RFIDB4MjU4dQojZGVmaW5lIEdFTklfVFhfUEFDSzAgMHgyNjB1CiNkZWZpbmUgR0VOSV9UWF9QQUNLMSAweDI2NHUKI2RlZmluZSBHRU5JX1RYX0xFTiAweDI2Y3UKI2RlZmluZSBHRU5JX1JYX0xFTiAweDI3MHUKI2RlZmluZSBHRU5JX1NDTF9DT1VOVEVSUyAweDI3OHUKI2RlZmluZSBHRU5JX1JYX1BBQ0swIDB4Mjg0dQojZGVmaW5lIEdFTklfUlhfUEFDSzEgMHgyODh1CiNkZWZpbmUgR0VOSV9NX0NNRDAgMHg2MDB1CiNkZWZpbmUgR0VOSV9NX0NNRF9DVFJMIDB4NjA0dQojZGVmaW5lIEdFTklfTV9JUlFfU1RBVFVTIDB4NjEwdQojZGVmaW5lIEdFTklfTV9JUlFfRU4gMHg2MTR1CiNkZWZpbmUgR0VOSV9NX0lSUV9DTEVBUiAweDYxOHUKI2RlZmluZSBHRU5JX1RYX0ZJRk8gMHg3MDB1CiNkZWZpbmUgR0VOSV9SWF9GSUZPIDB4NzgwdQojZGVmaW5lIEdFTklfVFhfRklGT19TVEFUVVMgMHg4MDB1CiNkZWZpbmUgR0VOSV9SWF9GSUZPX1NUQVRVUyAweDgwNHUKI2RlZmluZSBHRU5JX1RYX1dBVEVSTUFSSyAweDgwY3UKI2RlZmluZSBHRU5JX1JYX1dBVEVSTUFSSyAweDgxMHUKI2RlZmluZSBHRU5JX1JYX1JGUl9XQVRFUk1BUksgMHg4MTR1CiNkZWZpbmUgR0VOSV9TRV9JUlFfRU4gMHhlMWN1CiNkZWZpbmUgR0VOSV9IV19QQVJBTV8wIDB4ZTI0dSAgICAgICAgICAvKiBiaXRzIDIxOjE2IFRYIEZJRk8gZGVwdGggaW4gd29yZHMgKi8KI2RlZmluZSBHRU5JX0hXX1BBUkFNXzEgMHhlMjh1ICAgICAgICAgIC8qIGJpdHMgMjE6MTYgUlggRklGTyBkZXB0aCBpbiB3b3JkcyAqLwojZGVmaW5lIEdFTklfVFhfRklGT19XT1JEUyhzdGF0dXMpICgoc3RhdHVzKSAmIDB4MGZmZmZmZmZ1KQojZGVmaW5lIEdFTklfUlhfRklGT19XT1JEUyhzdGF0dXMpICgoc3RhdHVzKSAmIDB4MDFmZmZmZmZ1KQoKLyogTV9JUlEgYml0cy4gKi8KI2RlZmluZSBHRU5JX01fQ01EX0RPTkUgKDF1IDw8IDApCiNkZWZpbmUgR0VOSV9NX0NNRF9PVkVSUlVOICgxdSA8PCAxKQojZGVmaW5lIEdFTklfTV9JTExFR0FMX0NNRCAoMXUgPDwgMikKI2RlZmluZSBHRU5JX01fQ01EX0ZBSUxVUkUgKDF1IDw8IDMpCiNkZWZpbmUgR0VOSV9NX0NNRF9DQU5DRUwgKDF1IDw8IDQpCiNkZWZpbmUgR0VOSV9NX0NNRF9BQk9SVCAoMXUgPDwgNSkKI2RlZmluZSBHRU5JX01fR1BfSVJRICgweDNmdSA8PCA5KSAgICAgIC8qIEkyQzogTkFDSywgYnVzIGVycm9yLCBhcmJpdHJhdGlvbiBsb3N0IGFuZCB0aGUgbGlrZSAqLwojZGVmaW5lIEdFTklfTV9SWF9XQVRFUk1BUksgKDF1IDw8IDI2KQojZGVmaW5lIEdFTklfTV9SWF9MQVNUICgxdSA8PCAyNykKI2RlZmluZSBHRU5JX01fVFhfV0FURVJNQVJLICgxdSA8PCAzMCkKI2RlZmluZSBHRU5JX01fRVJST1JTIChHRU5JX01fQ01EX09WRVJSVU4gfCBHRU5JX01fSUxMRUdBTF9DTUQgfCBHRU5JX01fQ01EX0ZBSUxVUkUgfCBHRU5JX01fR1BfSVJRKQovKiBXaGF0IHRoZSBlbmdpbmUgaXMgc2V0IHRvIHJhaXNlIGl0cyBsaW5lIGZvci4gKi8KI2RlZmluZSBHRU5JX01fSVJRX1dBTlRFRCAoR0VOSV9NX0NNRF9ET05FIHwgR0VOSV9NX0VSUk9SUyB8IEdFTklfTV9DTURfQ0FOQ0VMIHwgR0VOSV9NX0NNRF9BQk9SVCB8IEdFTklfTV9UWF9XQVRFUk1BUkspCiNkZWZpbmUgR0VOSV9TRV9NX0lSUV9FTiAoMXUgPDwgMikKI2RlZmluZSBHRU5JX0NNRF9DVFJMX0FCT1JUICgxdSA8PCAxKQojZGVmaW5lIEdFTklfQ01EX0NUUkxfQ0FOQ0VMICgxdSA8PCAyKQojZGVmaW5lIEdFTklfUFJPVE9fSTJDIDN1CiNkZWZpbmUgR0VOSV9PUF9XUklURSAxdQojZGVmaW5lIEdFTklfT1BfUkVBRCAydQojZGVmaW5lIEdFTklfT1BfU1RPUF9PTl9CVVMgN3UKI2RlZmluZSBHRU5JX1NUT1BfU1RSRVRDSCAoMXUgPDwgMikKCnR5cGVkZWYgc3RydWN0IHsKICAgIHVpbnQzMl90ICgqcmVhZCkodm9pZCAqY3R4LCB1aW50MzJfdCByZWcpOwogICAgdm9pZCAoKndyaXRlKSh2b2lkICpjdHgsIHVpbnQzMl90IHJlZywgdWludDMyX3QgdmFsdWUpOwogICAgdm9pZCAqY3R4Owp9IEdlbmlJbzsKCmVudW0ge0dlbmlJZGxlLCBHZW5pVHhXYWl0LCBHZW5pV3JpdGVEb25lLCBHZW5pUmVhZERvbmUsIEdlbmlDYW5jZWxsaW5nLCBHZW5pQWJvcnRpbmd9OwplbnVtIHtHZW5pUGVuZGluZyA9IDAsIEdlbmlEb25lID0gMSwgR2VuaUZhaWxlZCA9IDJ9OwovKiBXaHkgdGhlIGxhc3QgdHJhbnNmZXIgZmFpbGVkLiAqLwplbnVtIHtHZW5pT2sgPSAwLCBHZW5pRXJyQnVzeSA9IDEsIEdlbmlFcnJCdXMgPSAyLCBHZW5pRXJyVGltZW91dCA9IDMsIEdlbmlFcnJOb0RhdGEgPSA0LCBHZW5pRXJyU3RhdGUgPSA1fTsKCnR5cGVkZWYgc3RydWN0IHsKICAgIEdlbmlJbyBpbzsKICAgIHVpbnQ4X3QgYWRkcmVzcywgcGhhc2UsIHJlYWRpbmcsIGhvbGQ7CiAgICB1aW50OF90IHJlZywgdmFsdWUsIGVycm9yLCBkYXRhOwogICAgdWludDhfdCB0eF93b3JkcywgcnhfbGVuZ3RoOwogICAgdWludDMyX3QgdHhbMl0sIGxlbmd0aDsKICAgIHVpbnQzMl90IHJ4OyAgICAgICAgICAgICAgICAgICAgIC8qIHRoZSBieXRlcyByZWFkLCBmaXJzdCBieXRlIGluIGJpdHMgNzowICovCiAgICB1aW50MzJfdCBlcnJvcl9zdGF0dXM7ICAgICAgICAgICAvKiB0aGUgTV9JUlEgc3RhdHVzIG9mIHRoZSBsYXN0IGZhaWx1cmUgKi8KICAgIHVpbnQzMl90IGRvbmUsIGZhaWxlZCwgdGltZW91dHMsIHN0cmF5OwogICAgLyogQnVmZmVyZWQgdHJhbnNmZXJzOiB0aGUgb3duZXIncyBidWZmZXJzIChpdHMgb3duIHVudGlsIHRoZSB0cmFuc2ZlciBlbmRzKSwgdGhlIGJ5dGVzIG1vdmVkIHNvIGZhciwgdGhlIEZJRk8gZGVwdGhzIGluIHdvcmRzLiAqLwogICAgY29uc3QgdWludDhfdCAqdHhfYnVmZmVyOwogICAgdWludDhfdCAqcnhfYnVmZmVyOwogICAgdWludDMyX3QgdHhfZG9uZSwgcnhfZG9uZSwgcnhfdG90YWw7CiAgICB1aW50MzJfdCB0eF9maWZvX3dvcmRzLCByeF9maWZvX3dvcmRzOwp9IEdlbmlJMmM7CgovKiBDaGVja3MgdGhlIGVuZ2luZSBydW5zIHRoZSBJMkMgZmlybXdhcmUgd2l0aCBpdHMgY2xvY2sgYW5kIHRpbWluZyBzZXQgKHRoZSBib290IGxvYWRlcidzKSwgc2VsZWN0cyBGSUZPIG1vZGUgd2l0aCA4LWJpdCBwYWNraW5nIGFuZAogKiBlbmFibGVzIHRoZSBpbnRlcnJ1cHRzIHRoaXMgY29yZSBuZWVkcy4gUmV0dXJucyAwLCBvciAtMSB3aGVuIHRoZSBlbmdpbmUgaXMgbm90IHVzYWJsZS4gKmNvbmZpZzogcHJvdG8gPDwgMjQgfCBNX0NMS19DRkcgYml0cyAyMzowLiAqLwppbnQgZ2VuaV9pMmNfcHJlcGFyZShHZW5pSTJjICpnLCBjb25zdCBHZW5pSW8gKmlvLCB1aW50OF90IGFkZHJlc3MsIHVpbnQzMl90ICpjb25maWcpOwovKiBNYWlubGluZSBpMmMtcWNvbS1nZW5pLmMgcmVjb3Zlcnk6IGNhbmNlbC9hYm9ydCBhbnkgYWN0aXZlIG1hc3RlciBjb21tYW5kIG9yIHN0dWNrIFRYIEZJRk8sCiAqIGRyYWluIFJYIEZJRk8sIGlzc3VlIFNUT1BfT05fQlVTIGlmIFNUT1BfU1RSRVRDSCB3YXMgaGVsZCwgcmUtZW5hYmxlIElSUXMsIGFuZCByZXNldCBwaGFzZS4gKi8Kdm9pZCBnZW5pX2kyY19yZWNvdmVyKEdlbmlJMmMgKmcsIHZvaWQgKCpkZWxheV91cykodW5zaWduZWQpKTsKaW50IGdlbmlfaTJjX3N0YXJ0X3dyaXRlKEdlbmlJMmMgKmcsIHVpbnQ4X3QgcmVnLCB1aW50OF90IHZhbHVlKTsKaW50IGdlbmlfaTJjX3N0YXJ0X3JlYWQoR2VuaUkyYyAqZywgdWludDhfdCByZWcpOwovKiBNdWx0aS1ieXRlIGZvcm1zIGZvciBkZXZpY2VzIHdpdGggd2lkZXIgcmVnaXN0ZXJzOiB3cml0ZSAxLi44IGJ5dGVzOyBvciB3cml0ZSAxLi40IGJ5dGVzIChob2xkaW5nIHRoZSBzdG9wIGNvbmRpdGlvbiksIHRoZW4gcmVhZCAxLi40CiAqIGJ5dGVzIGludG8gZy0+cnguICovCmludCBnZW5pX2kyY19zdGFydF93cml0ZV9ieXRlcyhHZW5pSTJjICpnLCBjb25zdCB1aW50OF90ICpieXRlcywgdWludDMyX3QgbGVuZ3RoKTsKaW50IGdlbmlfaTJjX3N0YXJ0X3JlYWRfYnl0ZXMoR2VuaUkyYyAqZywgY29uc3QgdWludDhfdCAqYnl0ZXMsIHVpbnQzMl90IGxlbmd0aCwgdWludDMyX3QgcmVhZF9sZW5ndGgpOwovKiBCdWZmZXJlZCBmb3JtcyBvZiBhbnkgbGVuZ3RoOiB3cml0ZSBsZW5ndGggYnl0ZXMgZnJvbSBieXRlczsgb3Igd3JpdGUgY29tbWFuZF9sZW5ndGggKDEuLjgpIGJ5dGVzIGhvbGRpbmcgdGhlIHN0b3AgY29uZGl0aW9uLCB0aGVuCiAqIHJlYWQgbGVuZ3RoIGJ5dGVzIGludG8gYnVmZmVyLiBSWCB3YXRlcm1hcmsgYW5kIGxhc3QgaW50ZXJydXB0cyBhcmUgZW5hYmxlZCBmb3IgdGhlIHJlYWQgb25seS4gKi8KaW50IGdlbmlfaTJjX3N0YXJ0X3dyaXRlX2J1ZmZlcihHZW5pSTJjICpnLCBjb25zdCB1aW50OF90ICpieXRlcywgdWludDMyX3QgbGVuZ3RoKTsKaW50IGdlbmlfaTJjX3N0YXJ0X3JlYWRfYnVmZmVyKEdlbmlJMmMgKmcsIGNvbnN0IHVpbnQ4X3QgKmNvbW1hbmQsIHVpbnQzMl90IGNvbW1hbmRfbGVuZ3RoLCB1aW50OF90ICpidWZmZXIsIHVpbnQzMl90IGxlbmd0aCk7Ci8qIEZlZWRzIE1fSVJRIHN0YXR1cyBiaXRzIChhbHJlYWR5IGNsZWFyZWQgYnkgd2hvZXZlciByZWFkIHRoZW0pLiBSZXR1cm5zIEdlbmlQZW5kaW5nLCBHZW5pRG9uZSAocmVhZCB2YWx1ZSBpbiBnLT5kYXRhKSBvciBHZW5pRmFpbGVkLiAqLwppbnQgZ2VuaV9pMmNfZXZlbnQoR2VuaUkyYyAqZywgdWludDMyX3Qgc3RhdHVzKTsKLyogUmVhZHMgYW5kIGNsZWFycyB0aGUgc3RhdHVzIGl0c2VsZiwgdGhlbiBhcyBnZW5pX2kyY19ldmVudCAoZm9yIGEgdGltZXIgcG9sbDsgdGhlIGludGVycnVwdCBoYW5kbGVyIGRvZXMgdGhlIHNhbWUgaW4gaXRzIGNvbnRleHQpLiAqLwppbnQgZ2VuaV9pMmNfcG9sbChHZW5pSTJjICpnKTsKLyogVGhlIG93bmVyJ3MgZGVhZGxpbmUgZm9yIHRoZSBjdXJyZW50IHN0ZXAgcGFzc2VkOiBhIHBlbmRpbmcgdHJhbnNmZXIgaXMgY2FuY2VsbGVkLCBhIGNhbmNlbCB0aGF0IGlzIG5vdCBhY2tub3dsZWRnZWQgaXMgYWJvcnRlZCBhbmQgYW4KICogYWJvcnQgdGhhdCBpcyBub3QgYWNrbm93bGVkZ2VkIGVuZHMgdGhlIHRyYW5zZmVyIGFueXdheS4gUmV0dXJucyBhcyBnZW5pX2kyY19ldmVudC4gKi8KaW50IGdlbmlfaTJjX3RpbWVvdXQoR2VuaUkyYyAqZyk7CnN0YXRpYyBpbmxpbmUgaW50IGdlbmlfaTJjX2J1c3koY29uc3QgR2VuaUkyYyAqZykge3JldHVybiBnLT5waGFzZSAhPSBHZW5pSWRsZTt9CgojaWZkZWYgX19jcGx1c3BsdXMKfQojZW5kaWYKI2VuZGlmCg==
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+/* One register transfer at a time on a Qualcomm GENI serial engine running the I2C firmware, as an event-driven state machine: the owner
+ * starts a transfer, then feeds the engine's M_IRQ status (from its interrupt handler or a timer poll) until the transfer is done or
+ * failed, and calls the timeout step when its deadline passes. Nothing here waits or spins: every call does a few register accesses and
+ * returns. A register write is one 2-byte write {register, value}; a register read is a 1-byte write {register} that holds the stop
+ * condition, then a 1-byte read. A transfer that stops answering is cancelled, then aborted, as the engine documents. Buffered transfers
+ * move any length through the FIFO: each TX watermark event fills the free FIFO words, each RX watermark or last event empties it. */
+#ifndef GENI_I2C_H
+#define GENI_I2C_H
+#include <stdint.h>
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+/* Serial engine registers (offsets in the engine's 16 KiB window). */
+#define GENI_FW_REVISION 0x68u
+#define GENI_IF_DISABLE 0x64u
+#define GENI_STATUS 0x40u
+#define GENI_M_CMD_ACTIVE (1u << 0)
+#define GENI_CLK_CFG 0x48u
+#define GENI_BYTE_GRAN 0x254u
+#define GENI_DMA_MODE 0x258u
+#define GENI_TX_PACK0 0x260u
+#define GENI_TX_PACK1 0x264u
+#define GENI_TX_LEN 0x26cu
+#define GENI_RX_LEN 0x270u
+#define GENI_SCL_COUNTERS 0x278u
+#define GENI_RX_PACK0 0x284u
+#define GENI_RX_PACK1 0x288u
+#define GENI_M_CMD0 0x600u
+#define GENI_M_CMD_CTRL 0x604u
+#define GENI_M_IRQ_STATUS 0x610u
+#define GENI_M_IRQ_EN 0x614u
+#define GENI_M_IRQ_CLEAR 0x618u
+#define GENI_TX_FIFO 0x700u
+#define GENI_RX_FIFO 0x780u
+#define GENI_TX_FIFO_STATUS 0x800u
+#define GENI_RX_FIFO_STATUS 0x804u
+#define GENI_TX_WATERMARK 0x80cu
+#define GENI_RX_WATERMARK 0x810u
+#define GENI_RX_RFR_WATERMARK 0x814u
+#define GENI_SE_IRQ_EN 0xe1cu
+#define GENI_HW_PARAM_0 0xe24u          /* bits 21:16 TX FIFO depth in words */
+#define GENI_HW_PARAM_1 0xe28u          /* bits 21:16 RX FIFO depth in words */
+#define GENI_TX_FIFO_WORDS(status) ((status) & 0x0fffffffu)
+#define GENI_RX_FIFO_WORDS(status) ((status) & 0x01ffffffu)
+
+/* M_IRQ bits. */
+#define GENI_M_CMD_DONE (1u << 0)
+#define GENI_M_CMD_OVERRUN (1u << 1)
+#define GENI_M_ILLEGAL_CMD (1u << 2)
+#define GENI_M_CMD_FAILURE (1u << 3)
+#define GENI_M_CMD_CANCEL (1u << 4)
+#define GENI_M_CMD_ABORT (1u << 5)
+#define GENI_M_GP_IRQ (0x3fu << 9)      /* I2C: NACK, bus error, arbitration lost and the like */
+#define GENI_M_RX_WATERMARK (1u << 26)
+#define GENI_M_RX_LAST (1u << 27)
+#define GENI_M_TX_WATERMARK (1u << 30)
+#define GENI_M_ERRORS (GENI_M_CMD_OVERRUN | GENI_M_ILLEGAL_CMD | GENI_M_CMD_FAILURE | GENI_M_GP_IRQ)
+/* What the engine is set to raise its line for. */
+#define GENI_M_IRQ_WANTED (GENI_M_CMD_DONE | GENI_M_ERRORS | GENI_M_CMD_CANCEL | GENI_M_CMD_ABORT | GENI_M_TX_WATERMARK)
+#define GENI_SE_M_IRQ_EN (1u << 2)
+#define GENI_CMD_CTRL_ABORT (1u << 1)
+#define GENI_CMD_CTRL_CANCEL (1u << 2)
+#define GENI_PROTO_I2C 3u
+#define GENI_OP_WRITE 1u
+#define GENI_OP_READ 2u
+#define GENI_OP_STOP_ON_BUS 7u
+#define GENI_STOP_STRETCH (1u << 2)
+
+typedef struct {
+    uint32_t (*read)(void *ctx, uint32_t reg);
+    void (*write)(void *ctx, uint32_t reg, uint32_t value);
+    void *ctx;
+} GeniIo;
+
+enum {GeniIdle, GeniTxWait, GeniWriteDone, GeniReadDone, GeniCancelling, GeniAborting};
+enum {GeniPending = 0, GeniDone = 1, GeniFailed = 2};
+/* Why the last transfer failed. */
+enum {GeniOk = 0, GeniErrBusy = 1, GeniErrBus = 2, GeniErrTimeout = 3, GeniErrNoData = 4, GeniErrState = 5};
+
+typedef struct {
+    GeniIo io;
+    uint8_t address, phase, reading, hold;
+    uint8_t reg, value, error, data;
+    uint8_t tx_words, rx_length;
+    uint32_t tx[2], length;
+    uint32_t rx;                     /* the bytes read, first byte in bits 7:0 */
+    uint32_t error_status;           /* the M_IRQ status of the last failure */
+    uint32_t done, failed, timeouts, stray;
+    /* Buffered transfers: the owner's buffers (its own until the transfer ends), the bytes moved so far, the FIFO depths in words. */
+    const uint8_t *tx_buffer;
+    uint8_t *rx_buffer;
+    uint32_t tx_done, rx_done, rx_total;
+    uint32_t tx_fifo_words, rx_fifo_words;
+} GeniI2c;
+
+/* Checks the engine runs the I2C firmware with its clock and timing set (the boot loader's), selects FIFO mode with 8-bit packing and
+ * enables the interrupts this core needs. Returns 0, or -1 when the engine is not usable. *config: proto << 24 | M_CLK_CFG bits 23:0. */
+int geni_i2c_prepare(GeniI2c *g, const GeniIo *io, uint8_t address, uint32_t *config);
+/* Mainline i2c-qcom-geni.c recovery: cancel/abort any active master command or stuck TX FIFO,
+ * drain RX FIFO, issue STOP_ON_BUS if STOP_STRETCH was held, re-enable IRQs, and reset phase. */
+void geni_i2c_recover(GeniI2c *g, void (*delay_us)(unsigned));
+int geni_i2c_start_write(GeniI2c *g, uint8_t reg, uint8_t value);
+int geni_i2c_start_read(GeniI2c *g, uint8_t reg);
+/* Multi-byte forms for devices with wider registers: write 1..8 bytes; or write 1..4 bytes (holding the stop condition), then read 1..4
+ * bytes into g->rx. */
+int geni_i2c_start_write_bytes(GeniI2c *g, const uint8_t *bytes, uint32_t length);
+int geni_i2c_start_read_bytes(GeniI2c *g, const uint8_t *bytes, uint32_t length, uint32_t read_length);
+/* Buffered forms of any length: write length bytes from bytes; or write command_length (1..8) bytes holding the stop condition, then
+ * read length bytes into buffer. RX watermark and last interrupts are enabled for the read only. */
+int geni_i2c_start_write_buffer(GeniI2c *g, const uint8_t *bytes, uint32_t length);
+int geni_i2c_start_read_buffer(GeniI2c *g, const uint8_t *command, uint32_t command_length, uint8_t *buffer, uint32_t length);
+/* Feeds M_IRQ status bits (already cleared by whoever read them). Returns GeniPending, GeniDone (read value in g->data) or GeniFailed. */
+int geni_i2c_event(GeniI2c *g, uint32_t status);
+/* Reads and clears the status itself, then as geni_i2c_event (for a timer poll; the interrupt handler does the same in its context). */
+int geni_i2c_poll(GeniI2c *g);
+/* The owner's deadline for the current step passed: a pending transfer is cancelled, a cancel that is not acknowledged is aborted and an
+ * abort that is not acknowledged ends the transfer anyway. Returns as geni_i2c_event. */
+int geni_i2c_timeout(GeniI2c *g);
+static inline int geni_i2c_busy(const GeniI2c *g) {return g->phase != GeniIdle;}
+
+#ifdef __cplusplus
+}
+#endif
+#endif

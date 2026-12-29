@@ -1,1 +1,47 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gc2hlbmcgYm9hcmQgZW50cnkgb2YgdGhlIFFjb21Ed2MzIGRyaXZlcjogdGhlIGNvbnRyb2xsZXIncyBjbGFzc2VzIHJlZ2lzdGVyIGhlcmUsIGFmdGVyIHRoZSBoYXJkd2FyZSBhbnN3ZXJlZCwgdGhlIHdheSBhIG1vZHVsZQovLyBsb2FkIHdvdWxkIHJlZ2lzdGVyIHRoZW0gKHNlZSBIaWRJbnB1dFByb2JlLmNwcCBmb3IgdGhlIHNhbWUgZGVmZXJyZWQgbWV0YWNsYXNzIHJlZ2lzdHJhdGlvbikuCiNpbmNsdWRlIDxJT0tpdC9JT0xpYi5oPgojaW5jbHVkZSA8SU9LaXQvSU9TZXJ2aWNlLmg+CiNpbmNsdWRlIDxsaWJrZXJuL2MrKy9PU01ldGFDbGFzcy5oPgojaW5jbHVkZSA8bGlia2Vybi9PU0tleHRMaWIuaD4KI2luY2x1ZGUgPHBleHBlcnQvcGV4cGVydC5oPgojaW5jbHVkZSA8a2Vybi90aHJlYWQuaD4KZXh0ZXJuIGttb2RfaW5mb190IGdfa2VybmVsX2ttb2RfaW5mbzsKZXh0ZXJuICJDIiBib29sIHFjb21fZHdjM19icmluZ191cCh2b2lkKTsKZXh0ZXJuICJDIiB2b2lkIHFjb21fZHdjM19wdWJsaXNoKHZvaWQpOwpleHRlcm4gIkMiIHZvaWQgcWNvbV9kd2MzX2RpYWcoYm9vbCk7CmV4dGVybiAiQyIgdm9pZCBxY29tX2R3YzNfc3RhdGljX2luaXQodm9pZCkgX19hc21fXygiX19HTE9CQUxfX3N1Yl9JX1Fjb21Ed2MzLmNwcCIpOwpleHRlcm4gIkMiIHZvbGF0aWxlIHVpbnQzMl90IG5hdGl2ZV91c2Jfc3RhdHNbNTRdOwpleHRlcm4gIkMiIHZvaWQgcWNvbV9kd2MzX2hvc3RfbG9hZChpbnQpOwpzdGF0aWMgdm9pZCB3b3JrZXIodm9pZCAqLCB3YWl0X3Jlc3VsdF90KSB7CiAgICBJT1NsZWVwKDMwMDApOwogICAgaWYgKHFjb21fZHdjM19icmluZ191cCgpKSB7CiAgICAgICAgLy8gQXBwbGVVU0JYRENJIGhhcyBubyBwZXJzb25hbGl0eSBvZiBpdHMgb3duLCBzbyBub3RoaW5nIGhhcyBsb2FkZWQgaXQ6IGl0cyBjb25zdHJ1Y3RvcnMgYW5kIG1ldGFjbGFzc2VzLCBhbmQgdGhvc2Ugb2YKICAgICAgICAvLyBJT1VTQkRldmljZUZhbWlseSBiZWxvdyBpdCwgcnVuIG9uIHRoaXMgbG9hZC4KICAgICAgICBjb25zdCBPU1JldHVybiBsb2FkZWQgPSBPU0tleHRMb2FkS2V4dFdpdGhJZGVudGlmaWVyKCJjb20uYXBwbGUuZHJpdmVyLkFwcGxlVVNCWERDSSIpOwogICAgICAgIG5hdGl2ZV91c2Jfc3RhdHNbMjFdID0gKHVpbnQzMl90KWxvYWRlZDsKICAgICAgICBpZiAobG9hZGVkICE9IGtPU1JldHVyblN1Y2Nlc3MgJiYgbG9hZGVkICE9IGtPU0tleHRSZXR1cm5TdGFydFN0b3BFcnJvcikge25hdGl2ZV91c2Jfc3RhdHNbMF0gPSAodWludDMyX3QpLTk7IHRocmVhZF90ZXJtaW5hdGUoY3VycmVudF90aHJlYWQoKSk7fQogICAgICAgIC8vIFRoZSBzYW1lIGZvciBob3N0IG1vZGU6IEFwcGxlJ3MgeEhDSSBkcml2ZXIgYW5kIHRoZSBVU0IgaG9zdCBmYW1pbHkgYmVsb3cgaXQuCiAgICAgICAgcWNvbV9kd2MzX2hvc3RfbG9hZCgoaW50KU9TS2V4dExvYWRLZXh0V2l0aElkZW50aWZpZXIoImNvbS5hcHBsZS5kcml2ZXIudXNiLkFwcGxlVVNCWEhDSSIpKTsKICAgICAgICB2b2lkICpoYW5kbGUgPSBPU01ldGFDbGFzczo6cHJlTW9kTG9hZChnX2tlcm5lbF9rbW9kX2luZm8ubmFtZSk7CiAgICAgICAgaWYgKCFoYW5kbGUpIG5hdGl2ZV91c2Jfc3RhdHNbMF0gPSAodWludDMyX3QpLTEwOwogICAgICAgIGVsc2UgewogICAgICAgICAgICBxY29tX2R3YzNfc3RhdGljX2luaXQoKTsKICAgICAgICAgICAgaWYgKE9TTWV0YUNsYXNzOjpwb3N0TW9kTG9hZChoYW5kbGUpKSBuYXRpdmVfdXNiX3N0YXRzWzBdID0gKHVpbnQzMl90KS0xMTsKICAgICAgICAgICAgZWxzZSB7CiAgICAgICAgICAgICAgICBxY29tX2R3YzNfcHVibGlzaCgpOwogICAgICAgICAgICAgICAgdW5zaWduZWQgbW9kZSA9IDA7CiAgICAgICAgICAgICAgICBQRV9wYXJzZV9ib290X2FyZ24oInVzYiIsICZtb2RlLCBzaXplb2YgbW9kZSk7CiAgICAgICAgICAgICAgICBpZiAobW9kZSA9PSAyIHx8IG1vZGUgPT0gMykgcWNvbV9kd2MzX2RpYWcobW9kZSA9PSAzKTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KICAgIHRocmVhZF90ZXJtaW5hdGUoY3VycmVudF90aHJlYWQoKSk7Cn0KZXh0ZXJuICJDIiB2b2lkIHNoZW5nX3VzYl9wcm9iZSh2b2lkKSB7CiAgICB1bnNpZ25lZCBlbmFibGVkID0gMDsKICAgIGlmICghUEVfcGFyc2VfYm9vdF9hcmduKCJ1c2IiLCAmZW5hYmxlZCwgc2l6ZW9mIGVuYWJsZWQpIHx8ICFlbmFibGVkKSByZXR1cm47CiAgICB0aHJlYWRfdCB0aHJlYWQgPSBudWxscHRyOwogICAgaWYgKGtlcm5lbF90aHJlYWRfc3RhcnQod29ya2VyLCBudWxscHRyLCAmdGhyZWFkKSA9PSBLRVJOX1NVQ0NFU1MpIHRocmVhZF9kZWFsbG9jYXRlKHRocmVhZCk7Cn0K
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// sheng board entry of the QcomDwc3 driver: the controller's classes register here, after the hardware answered, the way a module
+// load would register them (see HidInputProbe.cpp for the same deferred metaclass registration).
+#include <IOKit/IOLib.h>
+#include <IOKit/IOService.h>
+#include <libkern/c++/OSMetaClass.h>
+#include <libkern/OSKextLib.h>
+#include <pexpert/pexpert.h>
+#include <kern/thread.h>
+extern kmod_info_t g_kernel_kmod_info;
+extern "C" bool qcom_dwc3_bring_up(void);
+extern "C" void qcom_dwc3_publish(void);
+extern "C" void qcom_dwc3_diag(bool);
+extern "C" void qcom_dwc3_static_init(void) __asm__("__GLOBAL__sub_I_QcomDwc3.cpp");
+extern "C" volatile uint32_t native_usb_stats[54];
+extern "C" void qcom_dwc3_host_load(int);
+static void worker(void *, wait_result_t) {
+    IOSleep(3000);
+    if (qcom_dwc3_bring_up()) {
+        // AppleUSBXDCI has no personality of its own, so nothing has loaded it: its constructors and metaclasses, and those of
+        // IOUSBDeviceFamily below it, run on this load.
+        const OSReturn loaded = OSKextLoadKextWithIdentifier("com.apple.driver.AppleUSBXDCI");
+        native_usb_stats[21] = (uint32_t)loaded;
+        if (loaded != kOSReturnSuccess && loaded != kOSKextReturnStartStopError) {native_usb_stats[0] = (uint32_t)-9; thread_terminate(current_thread());}
+        // The same for host mode: Apple's xHCI driver and the USB host family below it.
+        qcom_dwc3_host_load((int)OSKextLoadKextWithIdentifier("com.apple.driver.usb.AppleUSBXHCI"));
+        void *handle = OSMetaClass::preModLoad(g_kernel_kmod_info.name);
+        if (!handle) native_usb_stats[0] = (uint32_t)-10;
+        else {
+            qcom_dwc3_static_init();
+            if (OSMetaClass::postModLoad(handle)) native_usb_stats[0] = (uint32_t)-11;
+            else {
+                qcom_dwc3_publish();
+                unsigned mode = 0;
+                PE_parse_boot_argn("usb", &mode, sizeof mode);
+                if (mode == 2 || mode == 3) qcom_dwc3_diag(mode == 3);
+            }
+        }
+    }
+    thread_terminate(current_thread());
+}
+extern "C" void sheng_usb_probe(void) {
+    unsigned enabled = 0;
+    if (!PE_parse_boot_argn("usb", &enabled, sizeof enabled) || !enabled) return;
+    thread_t thread = nullptr;
+    if (kernel_thread_start(worker, nullptr, &thread) == KERN_SUCCESS) thread_deallocate(thread);
+}

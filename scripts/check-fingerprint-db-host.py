@@ -1,1 +1,12 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJDb21waWxlIHRoZSBwcm9kdWN0aW9uIHNoYXJlZCBEQiB0cmFuc3BvcnQgdW5kZXIgQVNhbi9VQlNhbi4iIiIKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCB0ZW1wZmlsZQpyb290ID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0Kd2l0aCB0ZW1wZmlsZS5UZW1wb3JhcnlEaXJlY3RvcnkocHJlZml4PSdmcC1kYi1ob3N0LScpIGFzIHRlbXA6CiAgICBleGUgPSBQYXRoKHRlbXApIC8gJ3Rlc3QnCiAgICBzdWJwcm9jZXNzLnJ1bihbJ2NsYW5nJywgJy1zdGQ9Z251MTEnLCAnLVdhbGwnLCAnLVdleHRyYScsICctV2Vycm9yJywgJy1PMScsICctZycsCiAgICAgICAgICAgICAgICAgICAgJy1mc2FuaXRpemU9YWRkcmVzcyx1bmRlZmluZWQnLCAnLUknLCBzdHIocm9vdC8ncGFja2FnZScpLAogICAgICAgICAgICAgICAgICAgIHN0cihyb290LydwYWNrYWdlL3Rlc3RzL2ZpbmdlcnByaW50X2RiX2hvc3QuYycpLCAnLW8nLCBzdHIoZXhlKV0sIGNoZWNrPVRydWUpCiAgICBzdWJwcm9jZXNzLnJ1bihbc3RyKGV4ZSldLCBjaGVjaz1UcnVlKQo=
+#!/usr/bin/env python3
+"""Compile the production shared DB transport under ASan/UBSan."""
+from pathlib import Path
+import subprocess
+import tempfile
+root = Path(__file__).resolve().parents[1]
+with tempfile.TemporaryDirectory(prefix='fp-db-host-') as temp:
+    exe = Path(temp) / 'test'
+    subprocess.run(['clang', '-std=gnu11', '-Wall', '-Wextra', '-Werror', '-O1', '-g',
+                    '-fsanitize=address,undefined', '-I', str(root/'package'),
+                    str(root/'package/tests/fingerprint_db_host.c'), '-o', str(exe)], check=True)
+    subprocess.run([str(exe)], check=True)

@@ -1,1 +1,46 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJDaGVjayBjdXJyZW50IG9yaWdpbmFsIHNoYWRlciBjb2RlIGFnYWluc3QgdGhlIG9ic2VydmVkIGNvbXBsZXRlIExpbnV4IGNoaXAgSUQuIiIiCmltcG9ydCBoYXNobGliCmltcG9ydCBqc29uCmltcG9ydCBvcwpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKaW1wb3J0IHN1YnByb2Nlc3MKUk9PVD1QYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpPVVQ9Uk9PVC8nYnVpbGQvYWlyLW5pci9vYnNlcnZlZC1pZGVudGl0eSc7T1VULm1rZGlyKHBhcmVudHM9VHJ1ZSxleGlzdF9vaz1UcnVlKQpyZXBvcnQ9anNvbi5sb2FkcygoUk9PVC8nYnVpbGQvYWlyLW5pci9yZXBvcnQuanNvbicpLnJlYWRfdGV4dCgpKQpvYnNlcnZlZD1qc29uLmxvYWRzKChST09ULydzY3JpcHRzL2RhdGEvb2JzZXJ2YXRpb25zL21zbS1yZWFkb25seS5qc29uJykucmVhZF90ZXh0KCkpCmNoaXA9b2JzZXJ2ZWRbJ3BhcmFtcyddWydDSElQX0lEJ11bJ3ZhbHVlJ10KaWYgY2hpcCE9MHhmZmZmNDMwNTBhMDEgb3Igb2JzZXJ2ZWRbJ2dwdV90ZXN0X3N1Ym1pc3Npb24nXSBvciBvYnNlcnZlZFsnZ3B1X3NtbXVfYWN0aXZlX3JlZ2lzdGVyc19vYnNlcnZlZCddOgogICAgcmFpc2UgU3lzdGVtRXhpdCgnRXhwZWN0ZWQgZnVsbCByZWFkLW9ubHkgTGludXggY2hpcCBvYnNlcnZhdGlvbiwgbm90IGEgaGFyZHdhcmUgc2hhZGVyL1NNTVUgdGVzdCcpCmV4ZT1ST09ULydidWlsZC9tZXNhLWlyMy9zcmMvZnJlZWRyZW5vL2lyMy9haXJfbmlyJwphdWRpdD1qc29uLmxvYWRzKChST09ULydidWlsZC9ncHUtYW5hbHlzaXMvYWlyL3RhcmdldC1pbnB1dHMuanNvbicpLnJlYWRfdGV4dCgpKQppbnB1dHM9eyh2WydsaWJyYXJ5J10sdlsnaW5kZXgnXSk6diBmb3IgdiBpbiBhdWRpdFsnbW9kdWxlcyddfQplbnRyaWVzPXJlcG9ydFsnb3JpZ2luYWxfY2FzZXMnXStyZXBvcnRbJ29yaWdpbmFsX3Jlc291cmNlX2NoZWNrcyddWydvcmlnaW5hbHMnXStyZXBvcnRbJ29yaWdpbmFsX2ZyYWdtZW50X2NoZWNrcyddWydvcmlnaW5hbHMnXStyZXBvcnRbJ29yaWdpbmFsX2ZyYWdtZW50X2lucHV0X2NoZWNrcyddWydvcmlnaW5hbHMnXQppZiBsZW4oZW50cmllcykhPTIyOnJhaXNlIFN5c3RlbUV4aXQoJ0V4YWN0IHF1YWxpZmllZCBjb21waWxlciBpbnZlbnRvcnkgcmVxdWlyZWQnKQpyZXN1bHRzPVtdCmZvciBlbnRyeSBpbiBlbnRyaWVzOgogICAgbGliLGluZGV4PWVudHJ5WydsaWJyYXJ5J10sZW50cnlbJ2luZGV4J10KICAgIHNyYz1ST09UL2YnYnVpbGQvZ3B1LWFuYWx5c2lzL2Fpci97bGlifS9tb2R1bGUte2luZGV4fS5iYycKICAgIGlmIGhhc2hsaWIuc2hhMjU2KHNyYy5yZWFkX2J5dGVzKCkpLmhleGRpZ2VzdCgpIT1pbnB1dHNbKGxpYixpbmRleCldWydiaXRjb2RlX3NoYTI1NiddOgogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoJ09yaWdpbmFsIHNoYWRlciBpbnB1dCBjaGFuZ2VkJykKICAgIHByZWZpeD1PVVQvZid7bGlifS17aW5kZXh9JwogICAgcj1zdWJwcm9jZXNzLnJ1bihbc3RyKGV4ZSksc3RyKHNyYyksaGV4KGNoaXApLHN0cihwcmVmaXgpLCctLWNvbXBpbGUnXSxlbnY9ZGljdChvcy5lbnZpcm9uLElSM19TSEFERVJfREVCVUc9J2FzbXJvdW5kdHJpcCcpLAogICAgICAgIGNhcHR1cmVfb3V0cHV0PVRydWUsdGV4dD1UcnVlLHRpbWVvdXQ9MTApCiAgICBpZiByLnJldHVybmNvZGUgb3Igbm90IGpzb24ubG9hZHMoci5zdGRvdXQpWydhc21fcm91bmR0cmlwJ106cmFpc2UgU3lzdGVtRXhpdCgnT2JzZXJ2ZWQgZnVsbCBjaGlwIGNvbXBpbGVyIHJlZnVzYWw6ICcrci5zdGRlcnIpCiAgICBkaWdlc3Q9aGFzaGxpYi5zaGEyNTYocHJlZml4LndpdGhfc3VmZml4KCcuYmluJykucmVhZF9ieXRlcygpKS5oZXhkaWdlc3QoKQogICAgaWYgZGlnZXN0IT1lbnRyeVsnYmluYXJ5X3NoYTI1NiddOnJhaXNlIFN5c3RlbUV4aXQoJ09ic2VydmVkIGZ1bGwgY2hpcCBJRCBjaGFuZ2VkIG9yaWdpbmFsIGNvZGUnKQogICAgYWJpPWpzb24ubG9hZHMocHJlZml4LndpdGhfc3VmZml4KCcuaXIzLmpzb24nKS5yZWFkX3RleHQoKSkKICAgIGlmIGFiaVsnY2hpcF9pZCddIT1oZXgoY2hpcCkgb3IgYWJpWydncHVfbmFtZSddIT0nRkQ3NDAnIG9yIGFiaVsnbG9hZF9zaGFkZXJfY29uc3RzX3ZpYV9wcmVhbWJsZSddIG9yIGFiaVsnZ3B1X2V4ZWN1dGVkJ106CiAgICAgICAgcmFpc2UgU3lzdGVtRXhpdCgnQWN0dWFsIHJldGFpbmVkIGNvbXBpbGVyIGlkZW50aXR5L2NhcGFiaWxpdHkgZGlmZmVycycpCiAgICAjIEFsbCByZXRhaW5lZCBBQkkgZmllbGRzIG90aGVyIHRoYW4gdGhlIGV4cGxpY2l0IGNoaXAgaWRlbnRpdHkgbXVzdCBtYXRjaC4KICAgIGJhc2U9Uk9PVC8nYnVpbGQvYWlyLW5pcicKICAgIGlmIGVudHJ5IGluIHJlcG9ydFsnb3JpZ2luYWxfcmVzb3VyY2VfY2hlY2tzJ11bJ29yaWdpbmFscyddOmJhc2U9YmFzZS8ncmVzb3VyY2VzJwogICAgZWxpZiBlbnRyeSBpbiByZXBvcnRbJ29yaWdpbmFsX2ZyYWdtZW50X2NoZWNrcyddWydvcmlnaW5hbHMnXTpiYXNlPWJhc2UvJ2ZyYWdtZW50cycKICAgIGVsaWYgZW50cnkgaW4gcmVwb3J0WydvcmlnaW5hbF9mcmFnbWVudF9pbnB1dF9jaGVja3MnXVsnb3JpZ2luYWxzJ106YmFzZT1iYXNlLydmcmFnbWVudC1pbnB1dHMnCiAgICBvcmlnaW5hbD1qc29uLmxvYWRzKChiYXNlL2Yne2xpYn0te2luZGV4fS5pcjMuanNvbicpLnJlYWRfdGV4dCgpKQogICAgb3JpZ2luYWxbJ2NoaXBfaWQnXT1oZXgoY2hpcCkKICAgIGlmIG9yaWdpbmFsIT1hYmk6cmFpc2UgU3lzdGVtRXhpdCgnQWN0dWFsIGZ1bGwtSUQgYmFja2VuZCBBQkkgZGlmZmVycyBmcm9tIHF1YWxpZmllZCBwcm9maWxlJykKICAgIHJlc3VsdHMuYXBwZW5kKGRpY3QobGlicmFyeT1saWIsaW5kZXg9aW5kZXgsc3RhZ2U9YWJpWydzdGFnZSddLGJpbmFyeV9zaGEyNTY9ZGlnZXN0LHdob2xlX2FiaV9lcXVhbF9leGNlcHRfaWRlbnRpdHk9VHJ1ZSkpCihPVVQvJ3JlcG9ydC5qc29uJykud3JpdGVfdGV4dChqc29uLmR1bXBzKGRpY3Qob2JzZXJ2ZWRfbGludXhfY2hpcF9pZD1oZXgoY2hpcCksY2F0YWxvZ19uYW1lPSdGRDc0MCcsb3JpZ2luYWxfc2hhZGVycz1yZXN1bHRzLAogICAgZ3B1X2V4ZWN1dGlvbj1GYWxzZSxncHVfc21tdV9yZWdpc3RlcnNfb2JzZXJ2ZWQ9RmFsc2UsbmF0aXZlX2hhcmR3YXJlX2RyaXZlcl9xdWFsaWZpZWQ9RmFsc2UpLGluZGVudD0yKSsnXG4nKQpwcmludCgnUEFTUzogYWxsIDIyIHVuY2hhbmdlZCBvcmlnaW5hbCBzaGFkZXJzIGNvbXBpbGUgd2l0aCBvYnNlcnZlZCBjb21wbGV0ZSAweGZmZmY0MzA1MGEwMTsgaWRlbnRpY2FsIGJpbmFyeSBhbmQgZnVsbCBBQkkgZXhjZXB0IGNoaXAgaWRlbnRpdHksIGFjdHVhbCByb3VuZHRyaXAnKQo=
+#!/usr/bin/env python3
+"""Check current original shader code against the observed complete Linux chip ID."""
+import hashlib
+import json
+import os
+from pathlib import Path
+import subprocess
+ROOT=Path(__file__).resolve().parents[1]
+OUT=ROOT/'build/air-nir/observed-identity';OUT.mkdir(parents=True,exist_ok=True)
+report=json.loads((ROOT/'build/air-nir/report.json').read_text())
+observed=json.loads((ROOT/'scripts/data/observations/msm-readonly.json').read_text())
+chip=observed['params']['CHIP_ID']['value']
+if chip!=0xffff43050a01 or observed['gpu_test_submission'] or observed['gpu_smmu_active_registers_observed']:
+    raise SystemExit('Expected full read-only Linux chip observation, not a hardware shader/SMMU test')
+exe=ROOT/'build/mesa-ir3/src/freedreno/ir3/air_nir'
+audit=json.loads((ROOT/'build/gpu-analysis/air/target-inputs.json').read_text())
+inputs={(v['library'],v['index']):v for v in audit['modules']}
+entries=report['original_cases']+report['original_resource_checks']['originals']+report['original_fragment_checks']['originals']+report['original_fragment_input_checks']['originals']
+if len(entries)!=22:raise SystemExit('Exact qualified compiler inventory required')
+results=[]
+for entry in entries:
+    lib,index=entry['library'],entry['index']
+    src=ROOT/f'build/gpu-analysis/air/{lib}/module-{index}.bc'
+    if hashlib.sha256(src.read_bytes()).hexdigest()!=inputs[(lib,index)]['bitcode_sha256']:
+        raise SystemExit('Original shader input changed')
+    prefix=OUT/f'{lib}-{index}'
+    r=subprocess.run([str(exe),str(src),hex(chip),str(prefix),'--compile'],env=dict(os.environ,IR3_SHADER_DEBUG='asmroundtrip'),
+        capture_output=True,text=True,timeout=10)
+    if r.returncode or not json.loads(r.stdout)['asm_roundtrip']:raise SystemExit('Observed full chip compiler refusal: '+r.stderr)
+    digest=hashlib.sha256(prefix.with_suffix('.bin').read_bytes()).hexdigest()
+    if digest!=entry['binary_sha256']:raise SystemExit('Observed full chip ID changed original code')
+    abi=json.loads(prefix.with_suffix('.ir3.json').read_text())
+    if abi['chip_id']!=hex(chip) or abi['gpu_name']!='FD740' or abi['load_shader_consts_via_preamble'] or abi['gpu_executed']:
+        raise SystemExit('Actual retained compiler identity/capability differs')
+    # All retained ABI fields other than the explicit chip identity must match.
+    base=ROOT/'build/air-nir'
+    if entry in report['original_resource_checks']['originals']:base=base/'resources'
+    elif entry in report['original_fragment_checks']['originals']:base=base/'fragments'
+    elif entry in report['original_fragment_input_checks']['originals']:base=base/'fragment-inputs'
+    original=json.loads((base/f'{lib}-{index}.ir3.json').read_text())
+    original['chip_id']=hex(chip)
+    if original!=abi:raise SystemExit('Actual full-ID backend ABI differs from qualified profile')
+    results.append(dict(library=lib,index=index,stage=abi['stage'],binary_sha256=digest,whole_abi_equal_except_identity=True))
+(OUT/'report.json').write_text(json.dumps(dict(observed_linux_chip_id=hex(chip),catalog_name='FD740',original_shaders=results,
+    gpu_execution=False,gpu_smmu_registers_observed=False,native_hardware_driver_qualified=False),indent=2)+'\n')
+print('PASS: all 22 unchanged original shaders compile with observed complete 0xffff43050a01; identical binary and full ABI except chip identity, actual roundtrip')

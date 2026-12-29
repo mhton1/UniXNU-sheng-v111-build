@@ -1,1 +1,14 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJTdGFnZSB0aGUgc2hlbmcgVlBVIGZpcm13YXJlIGZvciB0aGUgRGF0YSBhZGRvbiwgdW5kZXIgdGhlIHBhdGggcGFja2FnZS9WaWRlb1Byb2JlLmNwcCByZWFkcyBhdCB0aGUgZmlyc3Qgc2Vzc2lvbi4gVGhlIGZpbGUgaXMKdGhlICJWaWRlbyIgZW50cnkgb2YgcHJvcHJpZXRhcnktZmlsZXMudHh0LCBleHRyYWN0ZWQgYmVmb3JlaGFuZCBieSBzY3JpcHRzL2V4dHJhY3QtZmlsZXMucHkgaW50byAuY2FjaGUvZmlybXdhcmUvIChpdCBuZXZlcgplbnRlcnMgYSByZXBvc2l0b3J5KTsgdGhpcyBzY3JpcHQgb25seSBjaGVja3MgaXQgYWdhaW5zdCBpdHMgU0hBLTI1NiBhbmQgY29waWVzIGl0LiBPVVRQVVQgZ2V0cyA8cHJlZml4Pi8gYW5kIHJlcG9ydC5qc29uLiIiIgppbXBvcnQgYXJncGFyc2UKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpmcm9tIHN0YWdlX2Zpcm13YXJlIGltcG9ydCBST09ULCBzdGFnZQoKcCA9IGFyZ3BhcnNlLkFyZ3VtZW50UGFyc2VyKGRlc2NyaXB0aW9uPV9fZG9jX18pCnAuYWRkX2FyZ3VtZW50KCdvdXRwdXQnLCB0eXBlPVBhdGgpCnAuYWRkX2FyZ3VtZW50KCctLXNvdXJjZScsIHR5cGU9UGF0aCwgZGVmYXVsdD1ST09UIC8gJy5jYWNoZS9maXJtd2FyZScsIGhlbHA9J3RoZSBleHRyYWN0ZWQgZmlybXdhcmUgKGRlZmF1bHQgLmNhY2hlL2Zpcm13YXJlKScpCmEgPSBwLnBhcnNlX2FyZ3MoKQpzdGFnZSgnVmlkZW8nLCAncGFja2FnZS9WaWRlb1Byb2JlLmNwcCcsICdrRmlybXdhcmUnLCBhLm91dHB1dCwgYS5zb3VyY2UsICdWUFUgZmlybXdhcmUnKQo=
+#!/usr/bin/env python3
+"""Stage the sheng VPU firmware for the Data addon, under the path package/VideoProbe.cpp reads at the first session. The file is
+the "Video" entry of proprietary-files.txt, extracted beforehand by scripts/extract-files.py into .cache/firmware/ (it never
+enters a repository); this script only checks it against its SHA-256 and copies it. OUTPUT gets <prefix>/ and report.json."""
+import argparse
+from pathlib import Path
+
+from stage_firmware import ROOT, stage
+
+p = argparse.ArgumentParser(description=__doc__)
+p.add_argument('output', type=Path)
+p.add_argument('--source', type=Path, default=ROOT / '.cache/firmware', help='the extracted firmware (default .cache/firmware)')
+a = p.parse_args()
+stage('Video', 'package/VideoProbe.cpp', 'kFirmware', a.output, a.source, 'VPU firmware')

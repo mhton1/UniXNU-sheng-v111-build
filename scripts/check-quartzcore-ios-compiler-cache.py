@@ -1,1 +1,222 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJWZXJpZnkgYWN0dWFsIGlPUyBVSSBjb21waWxlci9jYWNoZSByZXN1bHRzIGFuZCBleHBvcnQgdGhlIGV4YWN0IGNvbXBpbGVkIHBhY2suCgpJbnNwZWN0IG9ubHkgYSByZWFkb25seSBzbmFwc2hvdCBvZiB0aGUgb3duIG11dGFibGUgRGF0YSBmaXh0dXJlLiBNYXRjaCBldmVyeQpleHBvcnRlZCBjYWNoZSBieXRlIGFnYWluc3QgdGhlIHBhdXNlZCBpT1MgcGFyZW50J3MgaW5kZXBlbmRlbnQgbWFuaWZlc3QuClRoaXMgcXVhbGlmaWVzIG5vIHNoYWRlciBleGVjdXRpb24sIHByb2R1Y3Rpb24gYXV0aGVudGljYXRlZCBhZGRvbiBvciBkZWFkbGluZS4KIiIiCmltcG9ydCBhcmdwYXJzZQppbXBvcnQgaGFzaGxpYgppbXBvcnQganNvbgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKaW1wb3J0IHBsaXN0bGliCmltcG9ydCByZQppbXBvcnQgc2h1dGlsCmltcG9ydCBzdHJ1Y3QKaW1wb3J0IHN1YnByb2Nlc3MKaW1wb3J0IHN5cwoKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdCk9VVCA9IFJPT1QgLyAnYnVpbGQvcXVhcnR6Y29yZS1pb3MtY29tcGlsZXItcGVlcicKc3lzLnBhdGguaW5zZXJ0KDAsIHN0cihST09UIC8gJ2tpdHMvWG51UHJlbGluaycpKQpmcm9tIG5hdGl2ZV9wcmVsaW5rIGltcG9ydCBtYWNobywgYmFja2VkX29mZnNldApwYXJzZXIgPSBhcmdwYXJzZS5Bcmd1bWVudFBhcnNlcihkZXNjcmlwdGlvbj1fX2RvY19fKQpwYXJzZXIuYWRkX2FyZ3VtZW50KCctLW9ic2VydmF0aW9uJywgdHlwZT1QYXRoLCByZXF1aXJlZD1UcnVlKQpwYXJzZXIuYWRkX2FyZ3VtZW50KCctLWV4cG9ydCcsIHR5cGU9UGF0aCwgcmVxdWlyZWQ9VHJ1ZSwgaGVscD0nRnJlc2ggZGlyZWN0b3J5IGZvciBleGFjdCBjYWNoZSBieXRlcyBhbmQgYXJjaGl2ZScpCnBhcnNlci5hZGRfYXJndW1lbnQoJy0tc3RhZ2UtZGlyJywgdHlwZT1QYXRoLCBkZWZhdWx0PU9VVCwgaGVscD0nT3duIHN0YWdlZCBpbnB1dCBkaXJlY3Rvcnk7IGRlZmF1bHQgaXMgdGhlIHByb2R1Y2VyIGZpeHR1cmUnKQphcmdzID0gcGFyc2VyLnBhcnNlX2FyZ3MoKQpPVVQgPSBhcmdzLnN0YWdlX2Rpci5yZXNvbHZlKCkKd29yayA9IGFyZ3MuZXhwb3J0LnJlc29sdmUoKQoKCmRlZiByZXF1aXJlKHZhbHVlLCByZWFzb24pOgogICAgaWYgbm90IHZhbHVlOgogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQocmVhc29uKQoKCmRlZiBzaGEocGF0aCk6CiAgICByZXR1cm4gaGFzaGxpYi5zaGEyNTYocGF0aC5yZWFkX2J5dGVzKCkpLmhleGRpZ2VzdCgpCgoKZGVmIGxvYWQocGF0aCk6CiAgICByZXR1cm4ganNvbi5sb2FkcyhwYXRoLnJlYWRfdGV4dCgpKQoKCnJlcXVpcmUobm90IHdvcmsuZXhpc3RzKCksICdQcmVzZXJ2ZSB0aGUgZXhpc3RpbmcgZXhwb3J0ZWQgcGFjazsgdXNlIGEgZnJlc2ggZGlyZWN0b3J5JykKcmVxdWlyZShzaHV0aWwuZGlza191c2FnZShST09UKS5mcmVlID4gNSAqIDEwMjQqKjMgKyAyNTYgKiAxMDI0KioyLCAnUHJlc2VydmUgNSBHaUIgYW5kIGJvdW5kZWQgZXh0cmFjdGlvbiBhbGxvd2FuY2UnKQpzdGFnZV9wYXRoID0gT1VUIC8gJ3N0YWdlLXJlcG9ydC5qc29uJwpzdGFnZSA9IGxvYWQoc3RhZ2VfcGF0aCkKcmVxdWlyZShzaGEoUk9PVCAvIHN0YWdlLmdldCgnc3RhZ2Vfc2NyaXB0X3JlbGF0aXZlJywgJ3NjcmlwdHMvc3RhZ2UtcXVhcnR6Y29yZS1pb3MtY29tcGlsZXItcGVlci5weScpKSA9PSBzdGFnZVsnc3RhZ2Vfc2NyaXB0X3NoYTI1NiddIGFuZAogICAgICAgIHNoYShST09UIC8gc3RhZ2UuZ2V0KCdwYXJlbnRfc291cmNlX3JlbGF0aXZlJywgJ2RyaXZlcnMvQWRyZW5vTWV0YWwvYnJpZGdlL3F1YXJ0emNvcmVfY2FjaGVfaW9zLmNwcCcpKSA9PSBzdGFnZVsncGFyZW50X3NvdXJjZV9zaGEyNTYnXSwgJ0V4YWN0IHN0YWdpbmcvY29tcGlsZWQgcGFyZW50IHNvdXJjZScpCmZpcnN0X29ubHkgPSBzdGFnZS5nZXQoJ2ZpcnN0X2NvbnN1bWVyX29ubHknLCBGYWxzZSkKY2hpbGRfY291bnQgPSAzIGlmIGZpcnN0X29ubHkgZWxzZSA0CmZvciBuYW1lLCBkaWdlc3QgaW4gc3RhZ2UuZ2V0KCdwYXJlbnRfc291cmNlX2RlcGVuZGVuY2llcycsIHt9KS5pdGVtcygpOgogICAgcmVxdWlyZShzaGEoUk9PVCAvIG5hbWUpID09IGRpZ2VzdCwgJ0V4YWN0IHNoYXJlZCBwYXJlbnQgc291cmNlOiAnICsgbmFtZSkKZm9yIG5hbWUsIGRpZ2VzdCBpbiBzdGFnZVsncXVhbGlmaWVkX2hvc3Rfc291cmNlcyddLml0ZW1zKCk6CiAgICByZXF1aXJlKHNoYShST09UIC8gbmFtZSkgPT0gZGlnZXN0LCAnRXhhY3QgY3Jvc3MtbGlua2VkIHNvdXJjZTogJyArIG5hbWUpCmZvciBuYW1lLCBpbmZvIGluIHN0YWdlWydvdXRwdXRzJ10uaXRlbXMoKToKICAgIHBhdGggPSBPVVQgLyBuYW1lCiAgICByZXF1aXJlKHNoYShwYXRoKSA9PSBpbmZvWydzaGEyNTYnXSwgJ0V4YWN0IHNpZ25lZCBvd24gZXhlY3V0YWJsZTogJyArIG5hbWUpCiAgICByYXcgPSBwYXRoLnJlYWRfYnl0ZXMoKQogICAgcmVxdWlyZShzdHJ1Y3QudW5wYWNrX2Zyb20oJzwzSScsIHJhdykgPT0gKDB4ZmVlZGZhY2YsIDB4MTAwMDAwYywgMCksICdBY3R1YWwgb3JkaW5hcnkgQVJNNjQgc3VidHlwZSAwJykKICAgIHN1YnByb2Nlc3MucnVuKFsnY29kZXNpZ24nLCAnLS12ZXJpZnknLCAnLS1zdHJpY3QnLCBwYXRoXSwgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgY2hlY2s9VHJ1ZSwgdGltZW91dD0zMCkKICAgIGRldGFpbCA9IHN1YnByb2Nlc3MucnVuKFsnY29kZXNpZ24nLCAnLS1kaXNwbGF5JywgJy0tdmVyYm9zZT00JywgcGF0aF0sIGNhcHR1cmVfb3V0cHV0PVRydWUsIHRleHQ9VHJ1ZSwgY2hlY2s9VHJ1ZSwgdGltZW91dD0zMCkuc3RkZXJyCiAgICByZXF1aXJlKGluZm9bJ2NkaGFzaCddIGluIGRldGFpbCBhbmQgcmUuc2VhcmNoKHInXlBhZ2Ugc2l6ZT00MDk2JCcsIGRldGFpbCwgcmUuTSksICdBY3R1YWwgb3duIDRLIENvZGVEaXJlY3RvcnknKQogICAgaWYgbmFtZSBpbiAoJ2Fpci1uYXRpdmUnLCAnY29tcGlsZXItd29ya2VyJyk6CiAgICAgICAgYWN0dWFsID0gcGxpc3RsaWIubG9hZHMoc3VicHJvY2Vzcy5jaGVja19vdXRwdXQoWydjb2Rlc2lnbicsICctZCcsICctLWVudGl0bGVtZW50cycsICc6LScsIHN0cihwYXRoKV0sIHN0ZGVycj1zdWJwcm9jZXNzLkRFVk5VTEwsIHRpbWVvdXQ9MzApKQogICAgICAgIHJlcXVpcmUoYWN0dWFsID09IHN0YWdlWydvd25fcGFyZW50X3Blcm1pc3Npb25zJ10gPT0geydjb20uYXBwbGUucHJpdmF0ZS5zZWN1cml0eS5uby1jb250YWluZXInOiBUcnVlLAogICAgICAgICAgICAgICAgJ2NvbS5hcHBsZS5wcml2YXRlLmJpbmRmcy1hbGxvdyc6IFRydWV9LCAnRXhhY3Qgb3duIGhlbHBlciBwZXJtaXNzaW9uczsgbm8gbm8tc2FuZGJveCcpCnJlcXVpcmUoc2hhKE9VVCAvICd1aS1jb21waWxlci1kYXRhLTY0LmNkcicpID09IHN0YWdlWydkYXRhX3NoYTI1NiddIGFuZCBzaGEoT1VUIC8gJ29mZmxpbmUtdHJ1c3QuYnVuZGxlJykgPT0gc3RhZ2VbJ3RydXN0X2J1bmRsZV9zaGEyNTYnXSwKICAgICAgICAnRXhhY3Qgb3JpZ2luYWwgc3RhZ2VkIG93biBmaXh0dXJlIGFuZCB0cnVzdCBpbnB1dCcpCmRyaXZlciA9IFJPT1QgLyAnYnVpbGQvbWVzYS10dS1pb3Mvc3JjL2ZyZWVkcmVuby92dWxrYW4vbGlidnVsa2FuX2ZyZWVkcmVuby5keWxpYicKcmVxdWlyZShzaGEoZHJpdmVyKSA9PSBzdGFnZVsnZHJpdmVyX2lucHV0X3NoYTI1NiddLCAnRXhhY3QgYWN0dWFsIGlPUyBjb21waWxlciBpbnB1dCcpCmZvciBwYXRoIGluIChkcml2ZXIsIE9VVCAvIGRyaXZlci5uYW1lKToKICAgIHJhdyA9IHBhdGgucmVhZF9ieXRlcygpCiAgICBpbWFnZSA9IG1hY2hvKHJhdykKICAgIGFjdHVhbCA9IHtzWyduYW1lJ10gKyAnLicgKyB0WyduYW1lJ106IGhhc2hsaWIuc2hhMjU2KHJhd1t0WydmaWxlb2ZmJ106dFsnZmlsZW9mZiddICsgdFsnc2l6ZSddXSkuaGV4ZGlnZXN0KCkKICAgICAgICAgICAgICBmb3IgcyBpbiBpbWFnZVsnc2VnbWVudHMnXSBmb3IgdCBpbiBzWydzZWN0aW9ucyddIGlmIHRbJ2ZpbGVvZmYnXX0KICAgIGlkcyA9IFtyYXdbYXQgKyA4OmF0ICsgMjRdLmhleCgpIGZvciBjb21tYW5kLCBhdCwgc2l6ZSBpbiBpbWFnZVsnY29tbWFuZHMnXSBpZiBjb21tYW5kID09IDB4MWIgYW5kIHNpemUgPT0gMjRdCiAgICBwbGF0Zm9ybXMgPSBbc3RydWN0LnVucGFja19mcm9tKCc8SScsIHJhdywgYXQgKyA4KVswXSBmb3IgY29tbWFuZCwgYXQsIF8gaW4gaW1hZ2VbJ2NvbW1hbmRzJ10gaWYgY29tbWFuZCA9PSAweDMyXQogICAgcmVxdWlyZShhY3R1YWwgPT0gc3RhZ2VbJ2RyaXZlcl9pZGVudGl0eSddWydmaWxlX2JhY2tlZF9zZWN0aW9ucyddIGFuZCBpZHMgPT0gW3N0YWdlWydkcml2ZXJfaWRlbnRpdHknXVsnbWFjaG9fdXVpZCddXSBhbmQgcGxhdGZvcm1zID09IFsyXSwKICAgICAgICAgICAgJ0V2ZXJ5IG9yaWdpbmFsIGRyaXZlciBzZWN0aW9uL3BsYXRmb3JtL2J1aWxkIElEIHByZXNlcnZlZCBieSBvd24gc2lnbmluZycpCnRydXN0ID0gKE9VVCAvICdvZmZsaW5lLXRydXN0LmJ1bmRsZScpLnJlYWRfYnl0ZXMoKQpyZXF1aXJlKHN0cnVjdC51bnBhY2tfZnJvbSgnPEknLCB0cnVzdClbMF0gPT0gMywgJ093biBhbmQgYm90aCBjb21wbGV0ZSBvcmlnaW5hbCB0cnVzdCBtb2R1bGVzJykKb2Zmc2V0cyA9IHN0cnVjdC51bnBhY2tfZnJvbSgnPDNJJywgdHJ1c3QsIDQpCm1vZHVsZXMgPSBbdHJ1c3RbYTpiXSBmb3IgYSwgYiBpbiB6aXAob2Zmc2V0cywgKCpvZmZzZXRzWzE6XSwgbGVuKHRydXN0KSkpXQpyZXF1aXJlKFtoYXNobGliLnNoYTI1Nih4KS5oZXhkaWdlc3QoKSBmb3IgeCBpbiBtb2R1bGVzWzE6XV0gPT0gWwogICAgJ2RhODg0NjBlNmU1MTM0MzhkNTMwN2U1YzUyNmY3NjQ5N2E3NDc1NDQ3NmEyNGRhMjlmMjM5ZjBjOTAxMjBmYzInLAogICAgJ2QxMjFiYTg5MTY3ZTAzYWFmZDAwZmE2ODdjMzBjZDhlYmM0Y2NhZmQxMGMxNDA4YWRiMmJhM2RlMTI0MDM2NTEnXSwgJ0JvdGggY29tcGxldGUgb3JpZ2luYWwgdHJ1c3QgbW9kdWxlcyB1bmNoYW5nZWQnKQpoYXNoZXMgPSBzb3J0ZWQodlsnY2RoYXNoJ10gZm9yIHYgaW4gc3RhZ2VbJ291dHB1dHMnXS52YWx1ZXMoKSkKcmVxdWlyZShzdHJ1Y3QudW5wYWNrX2Zyb20oJzxJJywgbW9kdWxlc1swXSwgMjApWzBdID09IGxlbihoYXNoZXMpIGFuZCBsZW4obW9kdWxlc1swXSkgPT0gMjQgKyAyNCAqIGxlbihoYXNoZXMpIGFuZAogICAgICAgIFttb2R1bGVzWzBdW2k6aSArIDIwXS5oZXgoKSBmb3IgaSBpbiByYW5nZSgyNCwgbGVuKG1vZHVsZXNbMF0pLCAyNCldID09IGhhc2hlcyBhbmQKICAgICAgICBhbGwobW9kdWxlc1swXVtpICsgMjA6aSArIDI0XSA9PSBieXRlcyhbMiwgMCwgMCwgMF0pIGZvciBpIGluIHJhbmdlKDI0LCBsZW4obW9kdWxlc1swXSksIDI0KSksICdFeGFjdCBmaXZlIG93biBzaWduZWQgYXJ0aWZhY3RzJykKYmFzZSA9IFJPT1QgLyAnYnVpbGQveG51LXByZWxpbmsvbmF0aXZlLW93bmVyLXR1cm5pcC1jb21waWxlci1xZW11LWNhbmRpZGF0ZScKcGxhbiwga2VybmVsID0gbG9hZChiYXNlLndpdGhfc3VmZml4KCcuanNvbicpKSwgYmFzZS53aXRoX3N1ZmZpeCgnLm1hY2hvJykKcmVxdWlyZShzaGEoa2VybmVsKSA9PSBwbGFuWydjYW5kaWRhdGVfc2hhMjU2J10gYW5kIHBsYW5bJ29yaWdpbmFsX3NoYTI1NiddID09ICdmMThiNGRmODY1NDA1ZjJhMjg3Yjg0OTc3ZDdhY2E3NDVlMDU2ZDY1NmQ5ZmM5ZGYxNjYyOTcwY2UyOTY5ZGU3JywKICAgICAgICAnRXhhY3QgUUVNVSBjYW5kaWRhdGUgYW5kIHN1cHBsaWVkIG9yaWdpbmFsIG9yZGluYXJ5IEFSTTY0IGtlcm5lbCcpCnJhdywgaW1hZ2UgPSBrZXJuZWwucmVhZF9ieXRlcygpLCBtYWNobyhrZXJuZWwucmVhZF9ieXRlcygpKQpmb3IgbmFtZSwgZGlnZXN0IGluIHBsYW5bJ29yaWdpbmFsX2V4ZWN1dGFibGVfc2hhMjU2J10uaXRlbXMoKToKICAgIGV4dGVudCA9IG5leHQoZSBmb3IgZSBpbiBwbGFuWydleHRlbnRzJ10gaWYgZVsnbW9kdWxlJ10gPT0gbmFtZSBhbmQgZVsnc2VnbWVudCddID09ICdfX1RFWFRfRVhFQycpCiAgICBhdCA9IGJhY2tlZF9vZmZzZXQoaW1hZ2VbJ3NlZ21lbnRzJ10sIGV4dGVudFsndmEnXSwgZXh0ZW50WydzaXplJ10sIGxlbihyYXcpKQogICAgcmVxdWlyZShoYXNobGliLnNoYTI1NihyYXdbYXQ6YXQgKyBleHRlbnRbJ3NpemUnXV0pLmhleGRpZ2VzdCgpID09IGRpZ2VzdCwgJ1dob2xlIG9yaWdpbmFsIGV4ZWN1dGFibGUgcHJlc2VydmVkOiAnICsgbmFtZSkKb2JzZXJ2YXRpb24gPSBhcmdzLm9ic2VydmF0aW9uLnJlc29sdmUoKQpyZXBvcnRfcGF0aCA9IG9ic2VydmF0aW9uIC8gJ2dkYi1zdG9wLmpzb24nCmQgPSBsb2FkKHJlcG9ydF9wYXRoKQpyZXF1aXJlKGRbJ2tlcm5lbF9zaGEyNTYnXSA9PSBwbGFuWydjYW5kaWRhdGVfc2hhMjU2J10gYW5kIG5vdCBkWydib3VuZGVkX3RpbWVvdXRfaW50ZXJydXB0ZWQnXSBhbmQgZFsnc3RvcF9zeW1ib2wnXSA9PSAnX2V4Y2VwdGlvbl90cmlhZ2UnIGFuZAogICAgICAgIGRbJ25hdGl2ZV80a19tbXVfb2JzZXJ2ZWQnXSBhbmQgZFsnb3JpZ2luYWxfYW1maV90YWJsZV9vd25lcl9vYnNlcnZlZCddIGFuZCBkWydvd25lcl9yb290X2JpbmRpbmdfYXVkaXQnXVsnYm9vdF9yb290X2FjY2VwdGVkJ10gYW5kCiAgICAgICAgZFsnYWN0dWFsX3NpZ25hdHVyZV9mYWlsdXJlcyddID09IGRpY3QoX2NzX3ZhbGlkYXRlX3BhZ2VfYmFkX2hhc2g9MCwgX2NzX3ZhbGlkYXRlX3BhZ2Vfbm9faGFzaD0wKSBhbmQKICAgICAgICBkWydhY3R1YWxfcHJvY2VzcyddWydwaWQnXSA9PSAxIGFuZCBkWydhY3R1YWxfcHJvY2VzcyddWyduYW1lJ10gPT0gJ2Fpci1uYXRpdmUnIGFuZAogICAgICAgIGRbJ3NjcmF0Y2hfZGF0YSddWydhY3R1YWxfc2VlZF9zaGEyNTYnXSA9PSBzdGFnZVsnZGF0YV9zaGEyNTYnXSBhbmQgZFsndHJ1c3RfY2FjaGVfYnVuZGxlX3NoYTI1NiddID09IHN0YWdlWyd0cnVzdF9idW5kbGVfc2hhMjU2J10gYW5kCiAgICAgICAgZFsncWVtdV9hY2NlbGVyYXRvciddID09ICdodmYnIGFuZCBub3QgZFsnc2hlbmdfaGFyZHdhcmVfdGVzdGVkJ10sICdBY3R1YWwgYm91bmRlZCBRRU1VL25hdGl2ZSBDUFU0Sy9vcmlnaW5hbC1ydW50aW1lL3NpZ25hdHVyZS9yb290IHN0YXRlJykKdSA9IGRbJ2VudHJ5X3VzZXJfc3RhdGVfY2FuZGlkYXRlcyddWzBdCnJlcXVpcmUoaW50KHVbJ2Nwc3InXSwgMTYpICYgMzEgPT0gMCBhbmQgdVsnaW5zdHJ1Y3Rpb25fYnl0ZXMnXS5zdGFydHN3aXRoKCcwMDAwMjBkNCcpLCAnQWN0dWFsIG93biBFTDAgY2hlY2twb2ludCcpCm1lbW9yeSA9IHVbJ3JlZ2lzdGVyX21lbW9yeSddCnBhcmVudF9tZW1vcnkgPSBieXRlcy5mcm9taGV4KG1lbW9yeVsnZDoxODAnXVsnYnl0ZXMnXSkKcmVxdWlyZShsZW4ocGFyZW50X21lbW9yeSkgPT0gMzg0LCAnQ29tcGxldGUgYm91bmRlZCBwYXJlbnQgbGVkZ2VyJykKdiA9IHN0cnVjdC51bnBhY2soJzw0OFEnLCBwYXJlbnRfbWVtb3J5KQpyZXF1aXJlKHZbOjZdID09ICgoMHg1MTU0NDM1MDRiNDk0ZjMyIGlmIGZpcnN0X29ubHkgZWxzZSAweDUxNTQ0MzUwNGI0OTRmMzEpLCAwLCAxLCA0MDk2LCA0MDk2LCBjaGlsZF9jb3VudCkgYW5kCiAgICAgICAgdls2XSA9PSAoMzg0IGlmIGZpcnN0X29ubHkgZWxzZSAxMjgpIGFuZCB2WzddID09IDk2NzA4MzIgYW5kIHZbNDVdID09ICgyIGlmIGZpcnN0X29ubHkgZWxzZSAxKSBhbmQgdls0N10gPT0gMSwKICAgICAgICAnQWN0dWFsIG93biBwYXJlbnQgbW9kZSwgY29tcGxldGUgYm91bmRlZCBtYW5pZmVzdCBhbmQgcG9zdC1zeW5jIGNoZWNrcG9pbnQnKQpwaWRzID0gW3ZbMTIgKyAzICogaV0gZm9yIGkgaW4gcmFuZ2UoY2hpbGRfY291bnQpXQpyZXF1aXJlKGxlbihzZXQocGlkcykpID09IGNoaWxkX2NvdW50IGFuZCBhbGwocCA+IDEgZm9yIHAgaW4gcGlkcykgYW5kIGFsbCh2WzEzICsgMyAqIGldID09IHZbMTQgKyAzICogaV0gPT0gMCBmb3IgaSBpbiByYW5nZShjaGlsZF9jb3VudCkpIGFuZAogICAgICAgIChub3QgZmlyc3Rfb25seSBvciB2WzIxOjI0XSA9PSAoMCwgMCwgMCkpLCAnRGlzdGluY3QgYWN0dWFsIHN1Y2Nlc3NmdWwgb3JpZ2luYWwtcnVudGltZSBjaGlsZHJlbiB3aXRoIHJlYWwgNEsgQUJJOyBubyBoaWRkZW4gcHJvZHVjZXIgc2xvdCcpCnJlcXVpcmUodlszOF0gJiAzMyA9PSAzMyBhbmQgdlszOV0gPT0gdls0MV0gIT0gdls0MF0gPT0gdls0Ml0gYW5kIHZbNDM6NDVdID09ICgxLCAxKSwgJ0FjdHVhbCByZWFkb25seSB1bmlvbiB2aWV3LCBleGFjdCBSQU0tdm9sdW1lIGlkZW50aXR5IGFuZCBvcmlnaW5hbCBsb3dlciBmaWxlJykKc3VtbWFyeV9tZW1vcnkgPSBieXRlcy5mcm9taGV4KG1lbW9yeVsnZToxMDAwJ11bJ2J5dGVzJ10pCnJlcXVpcmUobGVuKHN1bW1hcnlfbWVtb3J5KSA+PSB2WzZdLCAnQ29tcGxldGUgYm91bmRlZCBtYW5pZmVzdCBjYXB0dXJlJykKc3VtbWFyeSA9IHN1bW1hcnlfbWVtb3J5WzoxMjhdCndvcmRzID0gc3RydWN0LnVucGFjaygnPDE2UScsIHN1bW1hcnkpCnJlcXVpcmUod29yZHNbMF0gPT0gMHg1MTU0NTU0OTUwNDE0MzRiIGFuZCB3b3Jkc1sxXSA9PSB2WzEwXSBhbmQgd29yZHNbNl0gPT0gdls4XSBhbmQgd29yZHNbN10gPT0gdls5XSBhbmQKICAgICAgICBzdW1tYXJ5Wzk2OjEyOF0uaGV4KCkgPT0gJzYwNmY5MTNhZGY1MjA0MjBmOWI0YmI2NjZlZmI3ODJhNjhjODMwZjA4MmYxZTU1OWUxN2IyMGQwZDEzYWRiYzknLCAnQWN0dWFsIHNvdXJjZS9wYWNrIG1hbmlmZXN0IGluIHRoZSBwYXVzZWQgaU9TIHBhcmVudCcpCmlmIGZpcnN0X29ubHk6CiAgICBpbml0aWFsX3JlcG9ydF9wYXRoID0gUk9PVCAvIHN0YWdlWydpbml0aWFsX3BhY2tfcmVwb3J0X3JlbGF0aXZlJ10KICAgIHJlcXVpcmUoc2hhKGluaXRpYWxfcmVwb3J0X3BhdGgpID09IHN0YWdlWydpbml0aWFsX3BhY2tfcmVwb3J0X3NoYTI1NiddLCAnRXhhY3QgZWFybGllciBhY3R1YWwtaU9TIGV4cG9ydGVkIHBhY2sgcHJvdmVuYW5jZScpCiAgICBpbml0aWFsID0gbG9hZChpbml0aWFsX3JlcG9ydF9wYXRoKQogICAgcmVxdWlyZShzdW1tYXJ5X21lbW9yeVsyNTY6Mzg0XSA9PSBzdW1tYXJ5IGFuZCB2WzQ2XSA9PSAxIGFuZAogICAgICAgICAgICBzdW1tYXJ5WzE2OjQ4XS5oZXgoKSA9PSBzdGFnZVsnaW5pdGlhbF9hcmNoaXZlX3NoYTI1NiddID09IGluaXRpYWxbJ2FyY2hpdmVfc2hhMjU2J10gYW5kCiAgICAgICAgICAgIHN1bW1hcnlbNjQ6OTZdLmhleCgpID09IHN0YWdlWydpbml0aWFsX2NhY2hlX21hbmlmZXN0X3NoYTI1NiddID09IGluaXRpYWxbJ2NhY2hlX21hbmlmZXN0X3NoYTI1NiddIGFuZAogICAgICAgICAgICB3b3Jkc1s2XSA9PSBzdGFnZVsnaW5pdGlhbF9jYWNoZV9maWxlX2NvdW50J10gPT0gaW5pdGlhbFsnY2FjaGVfZmlsZV9jb3VudCddIGFuZAogICAgICAgICAgICB3b3Jkc1s3XSA9PSBzdGFnZVsnaW5pdGlhbF9jYWNoZV9ieXRlcyddID09IGluaXRpYWxbJ2NhY2hlX2J5dGVzJ10gYW5kIHN0YWdlWydwcm9kdWNlcl9ydW5zX2luX2Jvb3QnXSA9PSAwLAogICAgICAgICAgICAnQWN0dWFsIGluaXRpYWwtaW1hZ2UgbWFuaWZlc3QgYmVmb3JlIHRoZSBmaXJzdCB3b3JrZXIgZXF1YWxzIHRoZSBmaW5hbCBieXRlcyBhbmQgZXhhY3QgbmF0aXZlIHByb2R1Y2VyIHBhY2snKQpyZXF1aXJlKDAgPCB2WzExXSA8IDQwOTUgYW5kIHZbMTFdIDw9IGxlbihieXRlcy5mcm9taGV4KG1lbW9yeVsnZjoxMDAwJ11bJ2J5dGVzJ10pKSwgJ0NvbXBsZXRlIGJvdW5kZWQgd29ya2VyIGxvZywgbm8gdHJ1bmNhdGlvbicpCm91dHB1dCA9IGJ5dGVzLmZyb21oZXgobWVtb3J5WydmOjEwMDAnXVsnYnl0ZXMnXSlbOnZbMTFdXS5kZWNvZGUoJ2FzY2lpJykKcGF0dGVybiA9IHJlLmNvbXBpbGUocideUEFTUzogUXVhcnR6Q29yZSBjb21waWxlciAoXFMrKSBwaWQ9KFxkKykgcmVjaXBlcz0oXGQrKSBjYWxscz0oXGQrKSBzdWNjZXNzPShcZCspIHJlcXVpcmVkPShcZCspIHZhbGlkPShcZCspIGhpdHM9KFxkKykgdXVpZF9tdXRhdGlvbnM9KFxkKykgZGV2aWNlcz0oXGQrKSBhcnRpZmFjdHM9KFxkKykvKFxkKykvKFxkKykgZHJpdmVyPShcZCspLyhcZCspLyhcZCspLyhcZCspIGNhY2hlZF9jYWxscz0oXGQrKS8oXGQrKS8oXGQrKSBkZXZpY2VfZ3JhcGhpY3M9KFxkKykgY29sZF9yZXF1aXJlZD0oXGQrKSBjb2xkX29iamVjdD0oXGQrKSBpbml0X3N1Ym1pc3Npb25zPShcZCspOyBubyBzaGFkZXIgZXhlY3V0aW9uJCcsIHJlLk0pCnJvd3MgPSBwYXR0ZXJuLmZpbmRhbGwob3V0cHV0KQpyZXF1aXJlKGxlbihyb3dzKSA9PSBjaGlsZF9jb3VudCBhbmQgW3JbMF0gZm9yIHIgaW4gcm93c10gPT0gKFsnY29uc3VtZScsICd1dWlkLW1pc3MnLCAnZW1wdHktZHJpdmVyJ10gaWYgZmlyc3Rfb25seSBlbHNlIFsncHJvZHVjZScsICdjb25zdW1lJywgJ3V1aWQtbWlzcycsICdlbXB0eS1kcml2ZXInXSksICdBY3R1YWwgY29tcGxldGUgaW5kZXBlbmRlbnQgY29tcGlsZXItY2FzZSBsZWRnZXInKQpmaWVsZHMgPSBbJ3BpZCcsICdyZWNpcGVzJywgJ2NhbGxzJywgJ3N1Y2Nlc3MnLCAncmVxdWlyZWQnLCAndmFsaWQnLCAnaGl0cycsICd1dWlkX211dGF0aW9ucycsICdkZXZpY2VzJywgJ2FydGlmYWN0X2hpdHMnLCAnYXJ0aWZhY3RfbWlzc2VzJywKICAgICAgICAgICdhcnRpZmFjdF93cml0ZXMnLCAnZHJpdmVyX2xvYWRzJywgJ3J1bnRpbWVfZHJpdmVyX2hpdHMnLCAncnVudGltZV9kcml2ZXJfbWlzc2VzJywgJ2RyaXZlcl9zYXZlcycsICdjYWNoZWRfY2FsbHMnLCAnY2FjaGVkX3ZhbGlkJywKICAgICAgICAgICdjYWNoZWRfaGl0cycsICdkZXZpY2VfZ3JhcGhpY3MnLCAnY29sZF9yZXF1aXJlZCcsICdjb2xkX29iamVjdCcsICdpbml0aWFsaXphdGlvbl9zdWJtaXNzaW9ucyddCmNhc2VzID0ge3Jvd1swXTogZGljdCh6aXAoZmllbGRzLCBtYXAoaW50LCByb3dbMTpdKSkpIGZvciByb3cgaW4gcm93c30KcmVxdWlyZShbeFsncGlkJ10gZm9yIHggaW4gY2FzZXMudmFsdWVzKCldID09IHBpZHMgYW5kIGFsbCh4WydkZXZpY2VzJ10gPT0gMSBmb3IgeCBpbiBjYXNlcy52YWx1ZXMoKSksICdBY3R1YWwgY2FzZS9QSUQvZGV2aWNlIGNvcnJlc3BvbmRlbmNlJykKYywgd3JvbmcsIGVtcHR5ID0gKGNhc2VzW2tleV0gZm9yIGtleSBpbiBbJ2NvbnN1bWUnLCAndXVpZC1taXNzJywgJ2VtcHR5LWRyaXZlciddKQppZiBub3QgZmlyc3Rfb25seToKICAgIHAgPSBjYXNlc1sncHJvZHVjZSddCiAgICByZXF1aXJlKHBbJ3JlY2lwZXMnXSA9PSBjWydyZWNpcGVzJ10gPT0gMjQgYW5kIHBbJ2NvbGRfcmVxdWlyZWQnXSA+IDAgYW5kIHBbJ2NvbGRfb2JqZWN0J10gPT0gMSBhbmQgcFsnYXJ0aWZhY3RfbWlzc2VzJ10gPT0gcFsnYXJ0aWZhY3Rfd3JpdGVzJ10gPT0gNzIgYW5kIHBbJ2RyaXZlcl9zYXZlcyddID09IDMzLAogICAgICAgICAgICAnR2VudWluZSB0YXJnZXQtYnVpbGQgdHJhbnNsYXRpb24vSVIzIHByb2R1Y3Rpb24gYW5kIHN0YXRlLW9iamVjdCB2ZXJzdXMgZHJpdmVyIGNvbGQtcmVmdXNhbCBjb250cm9sJykKZWxzZToKICAgIHJlcXVpcmUoY1sncmVjaXBlcyddID09IDI0IGFuZCBjWydjb2xkX3JlcXVpcmVkJ10gPT0gY1snY29sZF9vYmplY3QnXSA9PSAwIGFuZCBjWydwaWQnXSA9PSBwaWRzWzBdLCAnVGhlIGZpcnN0IGFjdHVhbCBjaGlsZCBpcyB0aGUgc3RyaWN0IGNvbnN1bWVyOyBubyBjb2xkIHByb2R1Y2VyIHJhbicpCnJlcXVpcmUoY1snY2FsbHMnXSA9PSBjWydzdWNjZXNzJ10gPT0gY1sndmFsaWQnXSA9PSA2NSBhbmQgY1snY2FjaGVkX2NhbGxzJ10gPT0gY1snY2FjaGVkX3ZhbGlkJ10gPT0gY1snY2FjaGVkX2hpdHMnXSA9PSBjWydkcml2ZXJfbG9hZHMnXSA9PSAzMyBhbmQKICAgICAgICBjWydyZXF1aXJlZCddID09IGNbJ2FydGlmYWN0X21pc3NlcyddID09IGNbJ2FydGlmYWN0X3dyaXRlcyddID09IGNbJ2RyaXZlcl9zYXZlcyddID09IDAsICdBbGwgYWN0dWFsIFVJIGNyZWF0aW9ucyBzdWNjZWVkIHdpdGggY29tcGlsYXRpb24gZm9yYmlkZGVuIGFuZCByZWFsIGFwcGxpY2F0aW9uIGhpdHMnKQpyZXF1aXJlKGFsbCh4WydyZWNpcGVzJ10gPT0gMCBhbmQgeFsnY2FsbHMnXSA9PSAyIGFuZCB4WydzdWNjZXNzJ10gPT0geFsncmVxdWlyZWQnXSA9PSAxIGFuZCB4WydjYWNoZWRfaGl0cyddID09IDAgZm9yIHggaW4gKHdyb25nLCBlbXB0eSkpIGFuZAogICAgICAgIHdyb25nWyd1dWlkX211dGF0aW9ucyddID4gMCBhbmQgZW1wdHlbJ2RyaXZlcl9sb2FkcyddID09IDAsICdHZW51aW5lIHRhcmdldC1idWlsZCBVVUlEL2VtcHR5LWRyaXZlciByZWZ1c2FscycpCmNhcHR1cmUgPSBkWydzY3JhdGNoX2RhdGFfc25hcHNob3QnXQpzbmFwc2hvdCA9IG9ic2VydmF0aW9uIC8gY2FwdHVyZVsnZmlsZSddCnJlcXVpcmUoY2FwdHVyZVsnZmlsZSddID09ICdzY3JhdGNoLWRhdGEtc25hcHNob3QuYXBmcycgYW5kIGNhcHR1cmVbJ2J5dGVzJ10gPT0gc3RhZ2VbJ2RhdGFfYnl0ZXMnXSA9PSA2NCAqIDEwMjQqKjIgYW5kIGNhcHR1cmVbJ3JlYWRfb25seSddIGFuZAogICAgICAgIHNoYShzbmFwc2hvdCkgPT0gY2FwdHVyZVsnc2hhMjU2J10sICdFeGFjdCBib3VuZGVkIGFjdHVhbCBwYXVzZWQgRGF0YSBleHBvcnQnKQp3b3JrLm1rZGlyKHBhcmVudHM9VHJ1ZSkKbW91bnQgPSBPVVQgLyAnc25hcHNob3QtbW91bnQnCm1vdW50Lm1rZGlyKGV4aXN0X29rPVRydWUpCmF0dGFjaGVkID0gcGxpc3RsaWIubG9hZHMoc3VicHJvY2Vzcy5jaGVja19vdXRwdXQoWydoZGl1dGlsJywgJ2F0dGFjaCcsICctcmVhZG9ubHknLCAnLWltYWdla2V5JywgJ2Rpc2tpbWFnZS1jbGFzcz1DUmF3RGlza0ltYWdlJywgJy1ub2Jyb3dzZScsICctb3duZXJzJywgJ29mZicsICctbW91bnRwb2ludCcsIHN0cihtb3VudCksICctcGxpc3QnLCBzdHIoc25hcHNob3QpXSwgdGltZW91dD0zMCkpCnBoeXNpY2FsID0gYXR0YWNoZWRbJ3N5c3RlbS1lbnRpdGllcyddWzBdWydkZXYtZW50cnknXQptYW5pZmVzdCwgZHJpdmVyX3JlY29yZHMgPSB7fSwgW10KdHJ5OgogICAgaW5mbyA9IHBsaXN0bGliLmxvYWRzKHN1YnByb2Nlc3MuY2hlY2tfb3V0cHV0KFsnZGlza3V0aWwnLCAnaW5mbycsICctcGxpc3QnLCBzdHIobW91bnQpXSwgdGltZW91dD0xMCkpCiAgICByZXF1aXJlKGluZm9bJ1ZvbHVtZVVVSUQnXSA9PSBzdGFnZVsnZGF0YV92b2x1bWVfdXVpZCddIGFuZCBpbmZvWydCdXNQcm90b2NvbCddID09ICdEaXNrIEltYWdlJywgJ0FjdHVhbCBleGFjdCBvd24gZXhwb3J0ZWQgdm9sdW1lJykKICAgIGRpcmVjdG9yeSwgYXJjaGl2ZSA9IG1vdW50IC8gJ3RtcC9xdWFydHpjb3JlLXVpLmNhY2hlJywgbW91bnQgLyAndG1wL3F1YXJ0emNvcmUtdWkuYXJjaGl2ZScKICAgIHJlcXVpcmUoYXJjaGl2ZS5zdGF0KCkuc3Rfc2l6ZSA9PSB3b3Jkc1sxXSBhbmQgc2hhKGFyY2hpdmUpID09IHN1bW1hcnlbMTY6NDhdLmhleCgpLCAnRXhwb3J0ZWQgYXJjaGl2ZSBleGFjdGx5IG1hdGNoZXMgYWN0dWFsIGlPUyBwYXJlbnQgZGlnZXN0JykKICAgIGZpbGVzID0gc29ydGVkKGRpcmVjdG9yeS5yZ2xvYignKicpKQogICAgZGlnZXN0ID0gaGFzaGxpYi5zaGEyNTYoKQogICAgZm9yIHBhdGggaW4gZmlsZXM6CiAgICAgICAgcmVxdWlyZShub3QgcGF0aC5pc19zeW1saW5rKCksICdObyBjYWNoZSBzeW1saW5rIGluIHRoZSBvd25lZCBleHBvcnQnKQogICAgICAgIGlmIHBhdGguaXNfZGlyKCk6CiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgbmFtZSA9IHN0cihwYXRoLnJlbGF0aXZlX3RvKGRpcmVjdG9yeSkpCiAgICAgICAgcmVxdWlyZShwYXRoLmlzX2ZpbGUoKSBhbmQgcGF0aC5zdGF0KCkuc3Rfc2l6ZSA8PSAxNiAqIDEwMjQqKjIgYW5kIGxlbihtYW5pZmVzdCkgPCAyMDQ4IGFuZAogICAgICAgICAgICAgICAgbGVuKG5hbWUuZW5jb2RlKCdhc2NpaScpKSA8PSAxOTIgYW5kICcuLicgbm90IGluIG5hbWUsICdCb3VuZGVkIHJlZ3VsYXIgY2FjaGUgZmlsZScpCiAgICAgICAgZGF0YSA9IHBhdGgucmVhZF9ieXRlcygpCiAgICAgICAgbWFuaWZlc3RbbmFtZV0gPSBkaWN0KGJ5dGVzPWxlbihkYXRhKSwgc2hhMjU2PWhhc2hsaWIuc2hhMjU2KGRhdGEpLmhleGRpZ2VzdCgpKQogICAgICAgIGRpZ2VzdC51cGRhdGUoc3RydWN0LnBhY2soJzxJJywgbGVuKG5hbWUpKSk7ZGlnZXN0LnVwZGF0ZShuYW1lLmVuY29kZSgnYXNjaWknKSk7ZGlnZXN0LnVwZGF0ZShzdHJ1Y3QucGFjaygnPFEnLCBsZW4oZGF0YSkpKTtkaWdlc3QudXBkYXRlKGhhc2hsaWIuc2hhMjU2KGRhdGEpLmRpZ2VzdCgpKQogICAgICAgIGlmIGRhdGEuc3RhcnRzd2l0aChiJ00yVlBQTENcMCcpOgogICAgICAgICAgICByZXF1aXJlKGxlbihkYXRhKSA+PSAxMDggYW5kIGhhc2hsaWIuc2hhMjU2KGRhdGFbOi0zMl0pLmRpZ2VzdCgpID09IGRhdGFbLTMyOl0sICdBY3R1YWwgZHJpdmVyIHJlY29yZCBjaGVja3N1bScpCiAgICAgICAgICAgIGxlbmd0aCA9IHN0cnVjdC51bnBhY2tfZnJvbSgnPFEnLCBkYXRhLCAzNilbMF0KICAgICAgICAgICAgcmVxdWlyZShsZW4oZGF0YSkgPT0gNDQgKyBsZW5ndGggKyAzMiBhbmQgc3RydWN0LnVucGFja19mcm9tKCc8MkknLCBkYXRhLCA0NCkgPT0gKDMyLCAxKSBhbmQKICAgICAgICAgICAgICAgICAgICBkYXRhWzg6MTZdID09IGRhdGFbNTI6NjBdIGFuZCBkYXRhWzIwOjM2XSA9PSBkYXRhWzYwOjc2XSwgJ0FjdHVhbCBjb21wbGV0ZSBvcmlnaW5hbCBkcml2ZXIgY2FjaGUgaGVhZGVyIGFuZCBpZGVudGl0eScpCiAgICAgICAgICAgIGRyaXZlcl9yZWNvcmRzLmFwcGVuZChkaWN0KHBhdGg9bmFtZSwgY2FjaGVfdXVpZD1kYXRhWzIwOjM2XS5oZXgoKSwgdmVuZG9yX2lkPXN0cnVjdC51bnBhY2tfZnJvbSgnPEknLCBkYXRhLCA4KVswXSwKICAgICAgICAgICAgICAgIGRldmljZV9pZD1zdHJ1Y3QudW5wYWNrX2Zyb20oJzxJJywgZGF0YSwgMTIpWzBdLCBkcml2ZXJfdmVyc2lvbj1zdHJ1Y3QudW5wYWNrX2Zyb20oJzxJJywgZGF0YSwgMTYpWzBdLCB2dWxrYW5fY2FjaGVfYnl0ZXM9bGVuZ3RoKSkKICAgIHJlcXVpcmUobGVuKG1hbmlmZXN0KSA9PSB3b3Jkc1s2XSA8PSAyMDQ4IGFuZCBzdW0oeFsnYnl0ZXMnXSBmb3IgeCBpbiBtYW5pZmVzdC52YWx1ZXMoKSkgPT0gd29yZHNbN10gPD0gNjQgKiAxMDI0KioyIGFuZAogICAgICAgICAgICBkaWdlc3QuZGlnZXN0KCkgPT0gc3VtbWFyeVs2NDo5Nl0sICdFdmVyeSBleHBvcnRlZCBwcm9kdWNlciBjYWNoZSBieXRlIG1hdGNoZXMgdGhlIGFjdHVhbCBpT1MgbWFuaWZlc3QnKQogICAgcmVxdWlyZShsZW4oZHJpdmVyX3JlY29yZHMpID09IDMzIGFuZCBsZW4oe3hbJ2NhY2hlX3V1aWQnXSBmb3IgeCBpbiBkcml2ZXJfcmVjb3Jkc30pID09IDEsICdBbGwgMzMgdGFyZ2V0LWJ1aWxkIGRyaXZlciBjYWNoZSByZWNvcmRzIGhhdmUgb25lIGFjdHVhbCBVVUlEJykKICAgIHNodXRpbC5jb3B5ZmlsZShhcmNoaXZlLCB3b3JrIC8gJ3VpLmFyY2hpdmUnKQogICAgc2h1dGlsLmNvcHl0cmVlKGRpcmVjdG9yeSwgd29yayAvICd1aS5jYWNoZScpCmZpbmFsbHk6CiAgICBzdWJwcm9jZXNzLnJ1bihbJ2hkaXV0aWwnLCAnZGV0YWNoJywgcGh5c2ljYWxdLCBjaGVjaz1UcnVlLCBjYXB0dXJlX291dHB1dD1UcnVlLCB0aW1lb3V0PTMwKQpyZXF1aXJlKHNoYShzbmFwc2hvdCkgPT0gY2FwdHVyZVsnc2hhMjU2J10sICdUaGUgYWN0dWFsIERhdGEgc25hcHNob3QgcmVtYWlucyB1bmNoYW5nZWQgYWZ0ZXIgcmVhZG9ubHkgZXh0cmFjdGlvbicpCih3b3JrIC8gJ3dvcmtlci1vdXRwdXQubG9nJykud3JpdGVfdGV4dChvdXRwdXQpCmNoZWNrcG9pbnQgPSBkaWN0KGV2aWRlbmNlPSdhY3R1YWwgaU9TIG9yaWdpbmFsIHJ1bnRpbWUgaW4gb2ZmbGluZSBRRU1VLCByZWFsIFR1cm5pcC9JUjMgY29tcGlsYXRpb24gYW5kIGNhY2hlIGltcG9ydDsgc29mdHdhcmUgcGVlciBleGVjdXRlcyBubyBzaGFkZXInLAogICAgY2hlY2tlcl9zaGEyNTY9c2hhKFBhdGgoX19maWxlX18pKSwgc3RhZ2VfcmVwb3J0X3NoYTI1Nj1zaGEoc3RhZ2VfcGF0aCksIG9ic2VydmF0aW9uX3NoYTI1Nj1zaGEocmVwb3J0X3BhdGgpLCBzbmFwc2hvdF9zaGEyNTY9Y2FwdHVyZVsnc2hhMjU2J10sCiAgICBjYW5kaWRhdGVfc2hhMjU2PXNoYShrZXJuZWwpLCBpb3NfZHJpdmVyX2lucHV0X3NoYTI1Nj1zdGFnZVsnZHJpdmVyX2lucHV0X3NoYTI1NiddLCBpb3NfZHJpdmVyX3V1aWQ9c3RhZ2VbJ2RyaXZlcl9pZGVudGl0eSddWydtYWNob191dWlkJ10sCiAgICBvcmlnaW5hbF9saWJyYXJ5X3NoYTI1Nj1zdW1tYXJ5Wzk2OjEyOF0uaGV4KCksIGFyY2hpdmVfYnl0ZXM9d29yZHNbMV0sIGFyY2hpdmVfc2hhMjU2PXN1bW1hcnlbMTY6NDhdLmhleCgpLAogICAgY2FjaGVfZmlsZV9jb3VudD13b3Jkc1s2XSwgY2FjaGVfYnl0ZXM9d29yZHNbN10sIGNhY2hlX21hbmlmZXN0X3NoYTI1Nj1zdW1tYXJ5WzY0Ojk2XS5oZXgoKSwgY2FjaGVfbWFuaWZlc3Q9bWFuaWZlc3QsIGRyaXZlcl9yZWNvcmRzPWRyaXZlcl9yZWNvcmRzLAogICAgYWN0dWFsX3BpcGVsaW5lX2NhY2hlX3V1aWQ9ZHJpdmVyX3JlY29yZHNbMF1bJ2NhY2hlX3V1aWQnXSwgY2FzZXM9Y2FzZXMsIHdvcmtlcl9waWRzPXBpZHMsCiAgICBhY3R1YWxfbmF0aXZlX2NwdV80az1UcnVlLCB3b3JrZXJfcGFnZV9hYmlfNGtfY291bnQ9Y2hpbGRfY291bnQsIHdvcmtlcl9saXZlX3Rjcl9zYW1wbGVkPUZhbHNlLCBvcmlnaW5hbF9zaWduYXR1cmVfYW1maV90cnVzdF9wcmVzZXJ2ZWQ9VHJ1ZSwKICAgIHJlYWRvbmx5X293bl9leHRlbnNpb25fdmlldz1UcnVlLCBtdXRhYmxlX3Rlc3RfYmFja2luZz1UcnVlLCBwYXJlbnRfY2FsbGVkX3N5bmM9VHJ1ZSwgd2hvbGVfc25hcHNob3RfZnNfY29uc2lzdGVuY3lfcXVhbGlmaWVkPUZhbHNlLAogICAgZXh0cmFjdGVkX3BhY2tfbWF0Y2hlc19ndWVzdF9tYW5pZmVzdD1UcnVlLCBzdHJpY3RfdWlfY29tcGlsZXJfc2NvcGU9J2FmdGVyIGRldmljZSBpbml0aWFsaXphdGlvbiwgYXV0aG9yZWQgMjQgcmVjaXBlczsgbm90IGV2ZXJ5IGRyYXcgdmFyaWFudCcsCiAgICBwcm9kdWN0aW9uX3Jvb3RfYXV0aG9yaXphdGlvbj1GYWxzZSwgc2VsZWN0ZWRfcmVjaXBlc19pbml0aWFsX2ltYWdlX2NvbnN1bWVyX3F1YWxpZmllZD1maXJzdF9vbmx5LCBwcm9kdWNlcl9ydW5zX2luX2Jvb3Q9MCBpZiBmaXJzdF9vbmx5IGVsc2UgMSwKICAgIGluaXRpYWxfaW1hZ2VfcHJvdmlzaW9uaW5nX3F1YWxpZmllZD1GYWxzZSwgY29tcGxldGVfdWlfdmFyaWFudF9jb3ZlcmFnZT1GYWxzZSwgc2hhZGVyX2V4ZWN1dGlvbj1GYWxzZSwKICAgIHBoeXNpY2FsX2RldmljZV90ZXN0ZWQ9RmFsc2UsIGFjdGl2ZV9uYXRpdmVfYWRyZW5vXzRrPUZhbHNlLCBoYXJkd2FyZV90aW1pbmdfcXVhbGlmaWVkPUZhbHNlLCBoYXJkd2FyZV9yZWFkeT1GYWxzZSwgc3RhYmxlXzEyMF9mcHNfcXVhbGlmaWVkPUZhbHNlKQood29yayAvICdjaGVja3BvaW50Lmpzb24nKS53cml0ZV90ZXh0KGpzb24uZHVtcHMoY2hlY2twb2ludCwgaW5kZW50PTIpICsgJ1xuJykKKE9VVCAvICd1aS1jYWNoZS1jaGVja3BvaW50Lmpzb24nKS53cml0ZV90ZXh0KGpzb24uZHVtcHMoY2hlY2twb2ludCwgaW5kZW50PTIpICsgJ1xuJykKcHJpbnQoJ1BBU1M6IGFjdHVhbCBpT1MgcHJvY2Vzc2VzLCA2NSBjb21waWxlLWZvcmJpZGRlbiBncmFwaGljcyBzdWNjZXNzZXMsIDMzIHJlYWwgc2hhZGVyIGFwcGxpY2F0aW9uLWNhY2hlIGhpdHMgYW5kIFVVSUQvZW1wdHktZHJpdmVyIHJlZnVzYWxzJykKaWYgZmlyc3Rfb25seToKICAgIHByaW50KCdQQVNTOiBmaXJzdCBjb25zdW1lciB1c2VzIHRoZSBleGFjdCBpbml0aWFsLWltYWdlIGNhY2hlIGJ5dGVzOyBubyBwcm9kdWNlciByYW4gaW4gdGhpcyBib290IGFuZCBldmVyeSBjYWNoZSBieXRlIGlzIHVuY2hhbmdlZCcpCnByaW50KCdQQVNTOiBjb21wbGV0ZSBzZWxlY3RlZC1yZWNpcGUgYXJjaGl2ZSBhbmQgYWxsIDE1MyBwcm9kdWNlciBjYWNoZSBmaWxlcyBleHBvcnRlZCBieXRlLWZvci1ieXRlIGFnYWluc3QgdGhlIHBhdXNlZCBpT1MgbWFuaWZlc3QnKQpwcmludCgnTm8gY29tcGxldGUgVUkgaW5pdGlhbC1pbWFnZSBwYWNrLCBhdXRoZW50aWNhdGVkIHByb2R1Y3Rpb24gcGFja2FnaW5nLCBBZHJlbm8gc2hhZGVyIGV4ZWN1dGlvbiBvciBzdGFibGUgMTIwIEZQUyBpcyBxdWFsaWZpZWQnKQo=
+#!/usr/bin/env python3
+"""Verify actual iOS UI compiler/cache results and export the exact compiled pack.
+
+Inspect only a readonly snapshot of the own mutable Data fixture. Match every
+exported cache byte against the paused iOS parent's independent manifest.
+This qualifies no shader execution, production authenticated addon or deadline.
+"""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import plistlib
+import re
+import shutil
+import struct
+import subprocess
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / 'build/quartzcore-ios-compiler-peer'
+sys.path.insert(0, str(ROOT / 'kits/XnuPrelink'))
+from native_prelink import macho, backed_offset
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--observation', type=Path, required=True)
+parser.add_argument('--export', type=Path, required=True, help='Fresh directory for exact cache bytes and archive')
+parser.add_argument('--stage-dir', type=Path, default=OUT, help='Own staged input directory; default is the producer fixture')
+args = parser.parse_args()
+OUT = args.stage_dir.resolve()
+work = args.export.resolve()
+
+
+def require(value, reason):
+    if not value:
+        raise SystemExit(reason)
+
+
+def sha(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def load(path):
+    return json.loads(path.read_text())
+
+
+require(not work.exists(), 'Preserve the existing exported pack; use a fresh directory')
+require(shutil.disk_usage(ROOT).free > 5 * 1024**3 + 256 * 1024**2, 'Preserve 5 GiB and bounded extraction allowance')
+stage_path = OUT / 'stage-report.json'
+stage = load(stage_path)
+require(sha(ROOT / stage.get('stage_script_relative', 'scripts/stage-quartzcore-ios-compiler-peer.py')) == stage['stage_script_sha256'] and
+        sha(ROOT / stage.get('parent_source_relative', 'drivers/AdrenoMetal/bridge/quartzcore_cache_ios.cpp')) == stage['parent_source_sha256'], 'Exact staging/compiled parent source')
+first_only = stage.get('first_consumer_only', False)
+child_count = 3 if first_only else 4
+for name, digest in stage.get('parent_source_dependencies', {}).items():
+    require(sha(ROOT / name) == digest, 'Exact shared parent source: ' + name)
+for name, digest in stage['qualified_host_sources'].items():
+    require(sha(ROOT / name) == digest, 'Exact cross-linked source: ' + name)
+for name, info in stage['outputs'].items():
+    path = OUT / name
+    require(sha(path) == info['sha256'], 'Exact signed own executable: ' + name)
+    raw = path.read_bytes()
+    require(struct.unpack_from('<3I', raw) == (0xfeedfacf, 0x100000c, 0), 'Actual ordinary ARM64 subtype 0')
+    subprocess.run(['codesign', '--verify', '--strict', path], capture_output=True, check=True, timeout=30)
+    detail = subprocess.run(['codesign', '--display', '--verbose=4', path], capture_output=True, text=True, check=True, timeout=30).stderr
+    require(info['cdhash'] in detail and re.search(r'^Page size=4096$', detail, re.M), 'Actual own 4K CodeDirectory')
+    if name in ('air-native', 'compiler-worker'):
+        actual = plistlib.loads(subprocess.check_output(['codesign', '-d', '--entitlements', ':-', str(path)], stderr=subprocess.DEVNULL, timeout=30))
+        require(actual == stage['own_parent_permissions'] == {'com.apple.private.security.no-container': True,
+                'com.apple.private.bindfs-allow': True}, 'Exact own helper permissions; no no-sandbox')
+require(sha(OUT / 'ui-compiler-data-64.cdr') == stage['data_sha256'] and sha(OUT / 'offline-trust.bundle') == stage['trust_bundle_sha256'],
+        'Exact original staged own fixture and trust input')
+driver = ROOT / 'build/mesa-tu-ios/src/freedreno/vulkan/libvulkan_freedreno.dylib'
+require(sha(driver) == stage['driver_input_sha256'], 'Exact actual iOS compiler input')
+for path in (driver, OUT / driver.name):
+    raw = path.read_bytes()
+    image = macho(raw)
+    actual = {s['name'] + '.' + t['name']: hashlib.sha256(raw[t['fileoff']:t['fileoff'] + t['size']]).hexdigest()
+              for s in image['segments'] for t in s['sections'] if t['fileoff']}
+    ids = [raw[at + 8:at + 24].hex() for command, at, size in image['commands'] if command == 0x1b and size == 24]
+    platforms = [struct.unpack_from('<I', raw, at + 8)[0] for command, at, _ in image['commands'] if command == 0x32]
+    require(actual == stage['driver_identity']['file_backed_sections'] and ids == [stage['driver_identity']['macho_uuid']] and platforms == [2],
+            'Every original driver section/platform/build ID preserved by own signing')
+trust = (OUT / 'offline-trust.bundle').read_bytes()
+require(struct.unpack_from('<I', trust)[0] == 3, 'Own and both complete original trust modules')
+offsets = struct.unpack_from('<3I', trust, 4)
+modules = [trust[a:b] for a, b in zip(offsets, (*offsets[1:], len(trust)))]
+require([hashlib.sha256(x).hexdigest() for x in modules[1:]] == [
+    'da88460e6e513438d5307e5c526f76497a74754476a24da29f239f0c90120fc2',
+    'd121ba89167e03aafd00fa687c30cd8ebc4ccafd10c1408adb2ba3de12403651'], 'Both complete original trust modules unchanged')
+hashes = sorted(v['cdhash'] for v in stage['outputs'].values())
+require(struct.unpack_from('<I', modules[0], 20)[0] == len(hashes) and len(modules[0]) == 24 + 24 * len(hashes) and
+        [modules[0][i:i + 20].hex() for i in range(24, len(modules[0]), 24)] == hashes and
+        all(modules[0][i + 20:i + 24] == bytes([2, 0, 0, 0]) for i in range(24, len(modules[0]), 24)), 'Exact five own signed artifacts')
+base = ROOT / 'build/xnu-prelink/native-owner-turnip-compiler-qemu-candidate'
+plan, kernel = load(base.with_suffix('.json')), base.with_suffix('.macho')
+require(sha(kernel) == plan['candidate_sha256'] and plan['original_sha256'] == 'f18b4df865405f2a287b84977d7aca745e056d656d9fc9df1662970ce2969de7',
+        'Exact QEMU candidate and supplied original ordinary ARM64 kernel')
+raw, image = kernel.read_bytes(), macho(kernel.read_bytes())
+for name, digest in plan['original_executable_sha256'].items():
+    extent = next(e for e in plan['extents'] if e['module'] == name and e['segment'] == '__TEXT_EXEC')
+    at = backed_offset(image['segments'], extent['va'], extent['size'], len(raw))
+    require(hashlib.sha256(raw[at:at + extent['size']]).hexdigest() == digest, 'Whole original executable preserved: ' + name)
+observation = args.observation.resolve()
+report_path = observation / 'gdb-stop.json'
+d = load(report_path)
+require(d['kernel_sha256'] == plan['candidate_sha256'] and not d['bounded_timeout_interrupted'] and d['stop_symbol'] == '_exception_triage' and
+        d['native_4k_mmu_observed'] and d['original_amfi_table_owner_observed'] and d['owner_root_binding_audit']['boot_root_accepted'] and
+        d['actual_signature_failures'] == dict(_cs_validate_page_bad_hash=0, _cs_validate_page_no_hash=0) and
+        d['actual_process']['pid'] == 1 and d['actual_process']['name'] == 'air-native' and
+        d['scratch_data']['actual_seed_sha256'] == stage['data_sha256'] and d['trust_cache_bundle_sha256'] == stage['trust_bundle_sha256'] and
+        d['qemu_accelerator'] == 'hvf' and not d['sheng_hardware_tested'], 'Actual bounded QEMU/native CPU4K/original-runtime/signature/root state')
+u = d['entry_user_state_candidates'][0]
+require(int(u['cpsr'], 16) & 31 == 0 and u['instruction_bytes'].startswith('000020d4'), 'Actual own EL0 checkpoint')
+memory = u['register_memory']
+parent_memory = bytes.fromhex(memory['d:180']['bytes'])
+require(len(parent_memory) == 384, 'Complete bounded parent ledger')
+v = struct.unpack('<48Q', parent_memory)
+require(v[:6] == ((0x515443504b494f32 if first_only else 0x515443504b494f31), 0, 1, 4096, 4096, child_count) and
+        v[6] == (384 if first_only else 128) and v[7] == 9670832 and v[45] == (2 if first_only else 1) and v[47] == 1,
+        'Actual own parent mode, complete bounded manifest and post-sync checkpoint')
+pids = [v[12 + 3 * i] for i in range(child_count)]
+require(len(set(pids)) == child_count and all(p > 1 for p in pids) and all(v[13 + 3 * i] == v[14 + 3 * i] == 0 for i in range(child_count)) and
+        (not first_only or v[21:24] == (0, 0, 0)), 'Distinct actual successful original-runtime children with real 4K ABI; no hidden producer slot')
+require(v[38] & 33 == 33 and v[39] == v[41] != v[40] == v[42] and v[43:45] == (1, 1), 'Actual readonly union view, exact RAM-volume identity and original lower file')
+summary_memory = bytes.fromhex(memory['e:1000']['bytes'])
+require(len(summary_memory) >= v[6], 'Complete bounded manifest capture')
+summary = summary_memory[:128]
+words = struct.unpack('<16Q', summary)
+require(words[0] == 0x515455495041434b and words[1] == v[10] and words[6] == v[8] and words[7] == v[9] and
+        summary[96:128].hex() == '606f913adf520420f9b4bb666efb782a68c830f082f1e559e17b20d0d13adbc9', 'Actual source/pack manifest in the paused iOS parent')
+if first_only:
+    initial_report_path = ROOT / stage['initial_pack_report_relative']
+    require(sha(initial_report_path) == stage['initial_pack_report_sha256'], 'Exact earlier actual-iOS exported pack provenance')
+    initial = load(initial_report_path)
+    require(summary_memory[256:384] == summary and v[46] == 1 and
+            summary[16:48].hex() == stage['initial_archive_sha256'] == initial['archive_sha256'] and
+            summary[64:96].hex() == stage['initial_cache_manifest_sha256'] == initial['cache_manifest_sha256'] and
+            words[6] == stage['initial_cache_file_count'] == initial['cache_file_count'] and
+            words[7] == stage['initial_cache_bytes'] == initial['cache_bytes'] and stage['producer_runs_in_boot'] == 0,
+            'Actual initial-image manifest before the first worker equals the final bytes and exact native producer pack')
+require(0 < v[11] < 4095 and v[11] <= len(bytes.fromhex(memory['f:1000']['bytes'])), 'Complete bounded worker log, no truncation')
+output = bytes.fromhex(memory['f:1000']['bytes'])[:v[11]].decode('ascii')
+pattern = re.compile(r'^PASS: QuartzCore compiler (\S+) pid=(\d+) recipes=(\d+) calls=(\d+) success=(\d+) required=(\d+) valid=(\d+) hits=(\d+) uuid_mutations=(\d+) devices=(\d+) artifacts=(\d+)/(\d+)/(\d+) driver=(\d+)/(\d+)/(\d+)/(\d+) cached_calls=(\d+)/(\d+)/(\d+) device_graphics=(\d+) cold_required=(\d+) cold_object=(\d+) init_submissions=(\d+); no shader execution$', re.M)
+rows = pattern.findall(output)
+require(len(rows) == child_count and [r[0] for r in rows] == (['consume', 'uuid-miss', 'empty-driver'] if first_only else ['produce', 'consume', 'uuid-miss', 'empty-driver']), 'Actual complete independent compiler-case ledger')
+fields = ['pid', 'recipes', 'calls', 'success', 'required', 'valid', 'hits', 'uuid_mutations', 'devices', 'artifact_hits', 'artifact_misses',
+          'artifact_writes', 'driver_loads', 'runtime_driver_hits', 'runtime_driver_misses', 'driver_saves', 'cached_calls', 'cached_valid',
+          'cached_hits', 'device_graphics', 'cold_required', 'cold_object', 'initialization_submissions']
+cases = {row[0]: dict(zip(fields, map(int, row[1:]))) for row in rows}
+require([x['pid'] for x in cases.values()] == pids and all(x['devices'] == 1 for x in cases.values()), 'Actual case/PID/device correspondence')
+c, wrong, empty = (cases[key] for key in ['consume', 'uuid-miss', 'empty-driver'])
+if not first_only:
+    p = cases['produce']
+    require(p['recipes'] == c['recipes'] == 24 and p['cold_required'] > 0 and p['cold_object'] == 1 and p['artifact_misses'] == p['artifact_writes'] == 72 and p['driver_saves'] == 33,
+            'Genuine target-build translation/IR3 production and state-object versus driver cold-refusal control')
+else:
+    require(c['recipes'] == 24 and c['cold_required'] == c['cold_object'] == 0 and c['pid'] == pids[0], 'The first actual child is the strict consumer; no cold producer ran')
+require(c['calls'] == c['success'] == c['valid'] == 65 and c['cached_calls'] == c['cached_valid'] == c['cached_hits'] == c['driver_loads'] == 33 and
+        c['required'] == c['artifact_misses'] == c['artifact_writes'] == c['driver_saves'] == 0, 'All actual UI creations succeed with compilation forbidden and real application hits')
+require(all(x['recipes'] == 0 and x['calls'] == 2 and x['success'] == x['required'] == 1 and x['cached_hits'] == 0 for x in (wrong, empty)) and
+        wrong['uuid_mutations'] > 0 and empty['driver_loads'] == 0, 'Genuine target-build UUID/empty-driver refusals')
+capture = d['scratch_data_snapshot']
+snapshot = observation / capture['file']
+require(capture['file'] == 'scratch-data-snapshot.apfs' and capture['bytes'] == stage['data_bytes'] == 64 * 1024**2 and capture['read_only'] and
+        sha(snapshot) == capture['sha256'], 'Exact bounded actual paused Data export')
+work.mkdir(parents=True)
+mount = OUT / 'snapshot-mount'
+mount.mkdir(exist_ok=True)
+attached = plistlib.loads(subprocess.check_output(['hdiutil', 'attach', '-readonly', '-imagekey', 'diskimage-class=CRawDiskImage', '-nobrowse', '-owners', 'off', '-mountpoint', str(mount), '-plist', str(snapshot)], timeout=30))
+physical = attached['system-entities'][0]['dev-entry']
+manifest, driver_records = {}, []
+try:
+    info = plistlib.loads(subprocess.check_output(['diskutil', 'info', '-plist', str(mount)], timeout=10))
+    require(info['VolumeUUID'] == stage['data_volume_uuid'] and info['BusProtocol'] == 'Disk Image', 'Actual exact own exported volume')
+    directory, archive = mount / 'tmp/quartzcore-ui.cache', mount / 'tmp/quartzcore-ui.archive'
+    require(archive.stat().st_size == words[1] and sha(archive) == summary[16:48].hex(), 'Exported archive exactly matches actual iOS parent digest')
+    files = sorted(directory.rglob('*'))
+    digest = hashlib.sha256()
+    for path in files:
+        require(not path.is_symlink(), 'No cache symlink in the owned export')
+        if path.is_dir():
+            continue
+        name = str(path.relative_to(directory))
+        require(path.is_file() and path.stat().st_size <= 16 * 1024**2 and len(manifest) < 2048 and
+                len(name.encode('ascii')) <= 192 and '..' not in name, 'Bounded regular cache file')
+        data = path.read_bytes()
+        manifest[name] = dict(bytes=len(data), sha256=hashlib.sha256(data).hexdigest())
+        digest.update(struct.pack('<I', len(name)));digest.update(name.encode('ascii'));digest.update(struct.pack('<Q', len(data)));digest.update(hashlib.sha256(data).digest())
+        if data.startswith(b'M2VPPLC\0'):
+            require(len(data) >= 108 and hashlib.sha256(data[:-32]).digest() == data[-32:], 'Actual driver record checksum')
+            length = struct.unpack_from('<Q', data, 36)[0]
+            require(len(data) == 44 + length + 32 and struct.unpack_from('<2I', data, 44) == (32, 1) and
+                    data[8:16] == data[52:60] and data[20:36] == data[60:76], 'Actual complete original driver cache header and identity')
+            driver_records.append(dict(path=name, cache_uuid=data[20:36].hex(), vendor_id=struct.unpack_from('<I', data, 8)[0],
+                device_id=struct.unpack_from('<I', data, 12)[0], driver_version=struct.unpack_from('<I', data, 16)[0], vulkan_cache_bytes=length))
+    require(len(manifest) == words[6] <= 2048 and sum(x['bytes'] for x in manifest.values()) == words[7] <= 64 * 1024**2 and
+            digest.digest() == summary[64:96], 'Every exported producer cache byte matches the actual iOS manifest')
+    require(len(driver_records) == 33 and len({x['cache_uuid'] for x in driver_records}) == 1, 'All 33 target-build driver cache records have one actual UUID')
+    shutil.copyfile(archive, work / 'ui.archive')
+    shutil.copytree(directory, work / 'ui.cache')
+finally:
+    subprocess.run(['hdiutil', 'detach', physical], check=True, capture_output=True, timeout=30)
+require(sha(snapshot) == capture['sha256'], 'The actual Data snapshot remains unchanged after readonly extraction')
+(work / 'worker-output.log').write_text(output)
+checkpoint = dict(evidence='actual iOS original runtime in offline QEMU, real Turnip/IR3 compilation and cache import; software peer executes no shader',
+    checker_sha256=sha(Path(__file__)), stage_report_sha256=sha(stage_path), observation_sha256=sha(report_path), snapshot_sha256=capture['sha256'],
+    candidate_sha256=sha(kernel), ios_driver_input_sha256=stage['driver_input_sha256'], ios_driver_uuid=stage['driver_identity']['macho_uuid'],
+    original_library_sha256=summary[96:128].hex(), archive_bytes=words[1], archive_sha256=summary[16:48].hex(),
+    cache_file_count=words[6], cache_bytes=words[7], cache_manifest_sha256=summary[64:96].hex(), cache_manifest=manifest, driver_records=driver_records,
+    actual_pipeline_cache_uuid=driver_records[0]['cache_uuid'], cases=cases, worker_pids=pids,
+    actual_native_cpu_4k=True, worker_page_abi_4k_count=child_count, worker_live_tcr_sampled=False, original_signature_amfi_trust_preserved=True,
+    readonly_own_extension_view=True, mutable_test_backing=True, parent_called_sync=True, whole_snapshot_fs_consistency_qualified=False,
+    extracted_pack_matches_guest_manifest=True, strict_ui_compiler_scope='after device initialization, authored 24 recipes; not every draw variant',
+    production_root_authorization=False, selected_recipes_initial_image_consumer_qualified=first_only, producer_runs_in_boot=0 if first_only else 1,
+    initial_image_provisioning_qualified=False, complete_ui_variant_coverage=False, shader_execution=False,
+    physical_device_tested=False, active_native_adreno_4k=False, hardware_timing_qualified=False, hardware_ready=False, stable_120_fps_qualified=False)
+(work / 'checkpoint.json').write_text(json.dumps(checkpoint, indent=2) + '\n')
+(OUT / 'ui-cache-checkpoint.json').write_text(json.dumps(checkpoint, indent=2) + '\n')
+print('PASS: actual iOS processes, 65 compile-forbidden graphics successes, 33 real shader application-cache hits and UUID/empty-driver refusals')
+if first_only:
+    print('PASS: first consumer uses the exact initial-image cache bytes; no producer ran in this boot and every cache byte is unchanged')
+print('PASS: complete selected-recipe archive and all 153 producer cache files exported byte-for-byte against the paused iOS manifest')
+print('No complete UI initial-image pack, authenticated production packaging, Adreno shader execution or stable 120 FPS is qualified')

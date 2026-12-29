@@ -1,1 +1,347 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaAojIFVuaVhOVS1zaGVuZyBwYWNrYWdpbmcgZW50cnlwb2ludC4KIyBCdWlsZHMgYW5kIHBhY2thZ2VzIGJvb3QuaW1nLCBwYXlsb2FkLmltZywga2VybmVsLm1hY2hvIGFuZCBwYWNrYWdlLm1hbmlmZXN0Lmpzb24KIyB2aWEgVW5pWE5VJ3MgInVuaXhudSByZWxlYXNlIiBwaXBlbGluZS4Kc2V0IC1ldW8gcGlwZWZhaWwKCnVzYWdlKCkgewogIGNhdCA8PCdFT0YnClVzYWdlOiBzY3JpcHRzL3BhY2thZ2Uuc2ggW09QVElPTlNdIFstLSBFWFRSQV9VTklYTlVfQVJHUy4uLl0KCk9wdGlvbnM6CiAgLS1vcyA8bWFjb3N8bWFjb3MtMjd8Mjd8MjZ8MTd8UFJPRklMRT4KICAgICAgICAgICAgICAgICAgICAgICAgICBUYXJnZXQgT1MgcHJvZmlsZSAoZGVmYXVsdDogbWFjb3MtMjcpLiAibWFjb3MiIGFsaWFzZXMgIm1hY29zLTI3Ii4KICAtLXVuaXhudSA8cGF0aD4gICAgICAgICBQYXRoIHRvIFVuaVhOVSBjaGVja291dCAob3ZlcnJpZGVzIFVOSVhOVV9ST09UIGFuZCBib2FyZC50b21sKS4KICAtLXBhZ2Utc2l6ZSA8MTZrfDRrPiAgICBDUFUgcGFnZSBzaXplIChkZWZhdWx0OiAxNmsgZm9yIG1hY29zLzI3LCA0ayBmb3IgMjYvMTcpLgogICAgICAgICAgICAgICAgICAgICAgICAgIEdQVSBTTU1VIGFsd2F5cyB1c2VzIDQgS2lCIHBhZ2VzICgxNksvNEsgaHlicmlkIG9uIDE2aykuCiAgLS1ncHUtYmFja2VuZCA8bmF0aXZlfG0ydj4KICAgICAgICAgICAgICAgICAgICAgICAgICBNZXRhbCBHUFUgYmFja2VuZCAoZGVmYXVsdDogbmF0aXZlIFtOYXRpdmVNZXRhbF0pLgogIC0tcmFtIDw4Z2J8MTJnYnwxNmdifGFsbD4KICAgICAgICAgICAgICAgICAgICAgICAgICBVRUZJIFJBTSBtZW1vcnktbWFwIHRhcmdldCAoZGVmYXVsdDogOGdiOyAiYWxsIiBidWlsZHMKICAgICAgICAgICAgICAgICAgICAgICAgICBib290LThnYi5pbWcsIGJvb3QtMTJnYi5pbWcgYW5kIGJvb3QtMTZnYi5pbWcpLgogIC0tdWVmaSA8cGF0aD4gICAgICAgICAgIFBhdGggdG8gdWVmaS1zaGVuZyBjaGVja291dCAoZm9yd2FyZGVkIHRvIHVuaXhudSkuCiAgLS1pbml0LWRhdGEgICAgICAgICAgICAgQ3JlYXRlIGEgbmV3IGluc3RhbGxhdGlvbiBEYXRhIHNlZWQgaWYgbm9uZSBleGlzdHMgKGZvcndhcmRlZCkuCiAgLS12ZW5kb3Itc291cmNlIDxwYXRoPiAgT3B0aW9uYWwgdmVuZG9yIGZpcm13YXJlIGR1bXAgZGlyZWN0b3J5L2ltYWdlIGZvciBleHRyYWN0LWZpbGVzLnB5LgogIC0tc2tpcC1leHRyYWN0ICAgICAgICAgIFNraXAgZXh0cmFjdC1maWxlcy5weSBhbmQgYWxsb3cgbWlzc2luZyBvcHRpb25hbCBwcm9wcmlldGFyeSBmaXJtd2FyZQogICAgICAgICAgICAgICAgICAgICAgICAgIChzZXRzIFVOSVhOVV9BTExPV19NSVNTSU5HX0ZJUk1XQVJFPTEgZm9yIGNsZWFuIE9TUyBDSSkuCiAgLS1kcnktcnVuICAgICAgICAgICAgICAgUHJpbnQgcmVzb2x2ZWQgcGF0aHMsIGRlZmNvbmZpZyBhbmQgY29tbWFuZCB3aXRob3V0IGJ1aWxkaW5nLgogIC1oLCAtLWhlbHAgICAgICAgICAgICAgIFNob3cgdGhpcyBoZWxwIHRleHQgYW5kIGV4aXQuCgpBbnkgb3RoZXIgb3B0aW9ucyAoc3VjaCBhcyAtLW5vLWRlcHMsIC0tY2hlY2ssIC0tdW5pcXVlLWNoaXAtaWQsIC0tZGF0YS1yYW1kaXNrLCAtLWlwc3cpCmFyZSBmb3J3YXJkZWQgZGlyZWN0bHkgdG8gInVuaXhudSByZWxlYXNlIi4KRU9GCn0KCkRFVklDRT0kKGNkICIkKGRpcm5hbWUgIiR7QkFTSF9TT1VSQ0VbMF19IikvLi4iICYmIHB3ZCkKT1NfUkFXPSIiClVOSVhOVV9BUkc9IiR7VU5JWE5VX1JPT1Q6LX0iClBBR0VfU0laRV9SQVc9IiIKR1BVX0JBQ0tFTkQ9IiR7VU5JWE5VX0dQVV9CQUNLRU5EOi1uYXRpdmV9IgpSQU1fUkFXPSIke1NIRU5HX1JBTV9HQjotOGdifSIKVUVGSV9BUkc9IiR7VU5JWE5VX1VFRkk6LX0iCklOSVRfREFUQT0wClNLSVBfRVhUUkFDVD0wClZFTkRPUl9TT1VSQ0U9IiR7U0hFTkdfVkVORE9SX1NPVVJDRTotfSIKRFJZX1JVTj0wCk5PX0RFUFM9MApFWFRSQV9BUkdTPSgpCgp3aGlsZSBbICQjIC1ndCAwIF07IGRvCiAgY2FzZSAiJDEiIGluCiAgICAtaHwtLWhlbHApCiAgICAgIHVzYWdlCiAgICAgIGV4aXQgMAogICAgICA7OwogICAgLS1vcykKICAgICAgWyAkIyAtZ2UgMiBdIHx8IHsgZWNobyAiZXJyb3I6IC0tb3MgcmVxdWlyZXMgYSB2YWx1ZSIgPiYyOyBleGl0IDI7IH0KICAgICAgT1NfUkFXPSIkMiI7IHNoaWZ0IDIKICAgICAgOzsKICAgIC0tb3M9KikKICAgICAgT1NfUkFXPSIkezEjKj19Ijsgc2hpZnQKICAgICAgOzsKICAgIC0tdW5peG51KQogICAgICBbICQjIC1nZSAyIF0gfHwgeyBlY2hvICJlcnJvcjogLS11bml4bnUgcmVxdWlyZXMgYSBwYXRoIiA+JjI7IGV4aXQgMjsgfQogICAgICBVTklYTlVfQVJHPSIkMiI7IHNoaWZ0IDIKICAgICAgOzsKICAgIC0tdW5peG51PSopCiAgICAgIFVOSVhOVV9BUkc9IiR7MSMqPX0iOyBzaGlmdAogICAgICA7OwogICAgLS1wYWdlLXNpemUpCiAgICAgIFsgJCMgLWdlIDIgXSB8fCB7IGVjaG8gImVycm9yOiAtLXBhZ2Utc2l6ZSByZXF1aXJlcyAxNmsgb3IgNGsiID4mMjsgZXhpdCAyOyB9CiAgICAgIFBBR0VfU0laRV9SQVc9IiQyIjsgc2hpZnQgMgogICAgICA7OwogICAgLS1wYWdlLXNpemU9KikKICAgICAgUEFHRV9TSVpFX1JBVz0iJHsxIyo9fSI7IHNoaWZ0CiAgICAgIDs7CiAgICAtLWdwdS1iYWNrZW5kKQogICAgICBbICQjIC1nZSAyIF0gfHwgeyBlY2hvICJlcnJvcjogLS1ncHUtYmFja2VuZCByZXF1aXJlcyBuYXRpdmUgb3IgbTJ2IiA+JjI7IGV4aXQgMjsgfQogICAgICBHUFVfQkFDS0VORD0iJDIiOyBzaGlmdCAyCiAgICAgIDs7CiAgICAtLWdwdS1iYWNrZW5kPSopCiAgICAgIEdQVV9CQUNLRU5EPSIkezEjKj19Ijsgc2hpZnQKICAgICAgOzsKICAgIC0tcmFtKQogICAgICBbICQjIC1nZSAyIF0gfHwgeyBlY2hvICJlcnJvcjogLS1yYW0gcmVxdWlyZXMgOGdiLCAxMmdiLCAxNmdiLCBvciBhbGwiID4mMjsgZXhpdCAyOyB9CiAgICAgIFJBTV9SQVc9IiQyIjsgc2hpZnQgMgogICAgICA7OwogICAgLS1yYW09KikKICAgICAgUkFNX1JBVz0iJHsxIyo9fSI7IHNoaWZ0CiAgICAgIDs7CiAgICAtLXVlZmkpCiAgICAgIFsgJCMgLWdlIDIgXSB8fCB7IGVjaG8gImVycm9yOiAtLXVlZmkgcmVxdWlyZXMgYSBwYXRoIiA+JjI7IGV4aXQgMjsgfQogICAgICBVRUZJX0FSRz0iJDIiOyBzaGlmdCAyCiAgICAgIDs7CiAgICAtLXVlZmk9KikKICAgICAgVUVGSV9BUkc9IiR7MSMqPX0iOyBzaGlmdAogICAgICA7OwogICAgLS1pbml0LWRhdGEpCiAgICAgIElOSVRfREFUQT0xOyBzaGlmdAogICAgICA7OwogICAgLS1za2lwLWV4dHJhY3QpCiAgICAgIFNLSVBfRVhUUkFDVD0xOyBzaGlmdAogICAgICA7OwogICAgLS12ZW5kb3Itc291cmNlKQogICAgICBbICQjIC1nZSAyIF0gfHwgeyBlY2hvICJlcnJvcjogLS12ZW5kb3Itc291cmNlIHJlcXVpcmVzIGEgcGF0aCIgPiYyOyBleGl0IDI7IH0KICAgICAgVkVORE9SX1NPVVJDRT0iJDIiOyBzaGlmdCAyCiAgICAgIDs7CiAgICAtLXZlbmRvci1zb3VyY2U9KikKICAgICAgVkVORE9SX1NPVVJDRT0iJHsxIyo9fSI7IHNoaWZ0CiAgICAgIDs7CiAgICAtLWRyeS1ydW4pCiAgICAgIERSWV9SVU49MTsgc2hpZnQKICAgICAgOzsKICAgIC0tbm8tZGVwcykKICAgICAgTk9fREVQUz0xCiAgICAgIEVYVFJBX0FSR1MrPSgiJDEiKTsgc2hpZnQKICAgICAgOzsKICAgIC0tKQogICAgICBzaGlmdAogICAgICBFWFRSQV9BUkdTKz0oIiRAIikKICAgICAgYnJlYWsKICAgICAgOzsKICAgICopCiAgICAgIEVYVFJBX0FSR1MrPSgiJDEiKTsgc2hpZnQKICAgICAgOzsKICBlc2FjCmRvbmUKCmNhc2UgIiR7T1NfUkFXOi1tYWNvc30iIGluCiAgbWFjb3N8bWFjb3MtMjd8bWFjb3MtMjcuMy0yNkM1MDM1cikKICAgIE9TX0FSRz0ibWFjb3MtMjciCiAgICBPU19QUk9GSUxFPSJtYWNvcy0yNy4zLTI2QzUwMzVyIgogICAgREVGQVVMVF9QQUdFX1NJWkU9IjE2ayIKICAgIDs7CiAgMjd8aXBhZG9zLTI3fGlwYWRvcy0yNy4wLjEtMjRBNDQ2KQogICAgT1NfQVJHPSIyNyIKICAgIE9TX1BST0ZJTEU9ImlwYWRvcy0yNy4wLjEtMjRBNDQ2IgogICAgREVGQVVMVF9QQUdFX1NJWkU9IjE2ayIKICAgIDs7CiAgMjZ8aXBhZG9zLTI2fGlwYWRvcy0yNi4yLTIzRjg0KQogICAgT1NfQVJHPSIyNiIKICAgIE9TX1BST0ZJTEU9ImlwYWRvcy0yNi4yLTIzRjg0IgogICAgREVGQVVMVF9QQUdFX1NJWkU9IjRrIgogICAgOzsKICAxN3xpcGFkb3MtMTd8aXBhZG9zLTE3LjAtMjFBNTI0OHYpCiAgICBPU19BUkc9IjE3IgogICAgT1NfUFJPRklMRT0iaXBhZG9zLTE3LjAtMjFBNTI0OHYiCiAgICBERUZBVUxUX1BBR0VfU0laRT0iNGsiCiAgICA7OwogICopCiAgICBPU19BUkc9IiRPU19SQVciCiAgICBPU19QUk9GSUxFPSIkT1NfUkFXIgogICAgREVGQVVMVF9QQUdFX1NJWkU9IjE2ayIKICAgIDs7CmVzYWMKCmNhc2UgIiR7UEFHRV9TSVpFX1JBVzotJERFRkFVTFRfUEFHRV9TSVpFfSIgaW4KICAxNmt8MTZLfDE2Mzg0KQogICAgUEFHRV9TSVpFX0xBQkVMPSIxNmsiCiAgICBQQUdFX1NJWkVfQllURVM9IjE2Mzg0IgogICAgOzsKICA0a3w0S3w0MDk2KQogICAgUEFHRV9TSVpFX0xBQkVMPSI0ayIKICAgIFBBR0VfU0laRV9CWVRFUz0iNDA5NiIKICAgIDs7CiAgKikKICAgIGVjaG8gImVycm9yOiB1bnN1cHBvcnRlZCAtLXBhZ2Utc2l6ZSAnJHtQQUdFX1NJWkVfUkFXfScgKGV4cGVjdGVkIDE2ayBvciA0aykiID4mMgogICAgZXhpdCAyCiAgICA7Owplc2FjCgpjYXNlICIkR1BVX0JBQ0tFTkQiIGluCiAgbmF0aXZlfG0ydikgOzsKICAqKQogICAgZWNobyAiZXJyb3I6IHVuc3VwcG9ydGVkIC0tZ3B1LWJhY2tlbmQgJyR7R1BVX0JBQ0tFTkR9JyAoZXhwZWN0ZWQgbmF0aXZlIG9yIG0ydikiID4mMgogICAgZXhpdCAyCiAgICA7Owplc2FjCgpjYXNlICIkUkFNX1JBVyIgaW4KICA4fDhnYnw4R0IpCiAgICBSQU1fTEFCRUw9IjhnYiIKICAgIFJBTV9UQVJHRVRTPSg4KQogICAgOzsKICAxMnwxMmdifDEyR0IpCiAgICBSQU1fTEFCRUw9IjEyZ2IiCiAgICBSQU1fVEFSR0VUUz0oMTIpCiAgICA7OwogIDE2fDE2Z2J8MTZHQikKICAgIFJBTV9MQUJFTD0iMTZnYiIKICAgIFJBTV9UQVJHRVRTPSgxNikKICAgIDs7CiAgYWxsfEFMTCkKICAgIFJBTV9MQUJFTD0iYWxsIgogICAgUkFNX1RBUkdFVFM9KDggMTIgMTYpCiAgICA7OwogICopCiAgICBlY2hvICJlcnJvcjogdW5zdXBwb3J0ZWQgLS1yYW0gJyR7UkFNX1JBV30nIChleHBlY3RlZCA4Z2IsIDEyZ2IsIDE2Z2IsIG9yIGFsbCkiID4mMgogICAgZXhpdCAyCiAgICA7Owplc2FjClBSSU1BUllfUkFNX0dCPSIke1JBTV9UQVJHRVRTWzBdfSIKCmlmIFsgIiRPU19BUkciID0gIjE3IiBdIHx8IFsgIiRPU19BUkciID0gIjI2IiBdOyB0aGVuCiAgaWYgWyAiJFBBR0VfU0laRV9MQUJFTCIgPSAiMTZrIiBdOyB0aGVuCiAgICBlY2hvICJlcnJvcjogLS1wYWdlLXNpemUgMTZrIGlzIG9ubHkgc3VwcG9ydGVkIGZvciBtYWNPUyAyNyBhbmQgaVBhZE9TIDI3IChnb3QgLS1vcyAke09TX0FSR30pIiA+JjIKICAgIGV4aXQgMgogIGZpCmZpCgojIFJlc29sdmUgZGVmY29uZmlnIG92ZXJyaWRlIG9ubHkgd2hlbiBleHBsaWNpdGx5IGNob29zaW5nIG9wdGlvbmFsIDRLIENQVSBvbiAxNkstZGVmYXVsdCBwcm9maWxlcy4KREVGQ09ORklHX09WRVJSSURFPSIiCmlmIFsgIiRQQUdFX1NJWkVfTEFCRUwiID0gIjRrIiBdOyB0aGVuCiAgY2FzZSAiJE9TX0FSRyIgaW4KICAgIG1hY29zLTI3KSBERUZDT05GSUdfT1ZFUlJJREU9InNoZW5nX21hY29zXzRrX2RlZmNvbmZpZyIgOzsKICAgIDI3KSBERUZDT05GSUdfT1ZFUlJJREU9InNoZW5nX2lwYWRvczI3XzRrX2RlZmNvbmZpZyIgOzsKICBlc2FjCmZpCgppZiBbIC1uICIkVU5JWE5VX0FSRyIgXTsgdGhlbgogIFVOSVhOVT0iJFVOSVhOVV9BUkciCmVsc2UKICBVTklYTlU9JChweXRob24zIC0gIiRERVZJQ0UvYm9hcmQudG9tbCIgPDwnUFknCmltcG9ydCBzeXMsIHRvbWxsaWIKcGFja2FnZSA9IHRvbWxsaWIubG9hZChvcGVuKHN5cy5hcmd2WzFdLCAncmInKSkuZ2V0KCdwYWNrYWdlJywge30pCmlmICd1bml4bnUnIG5vdCBpbiBwYWNrYWdlOgogICAgc3lzLmV4aXQoJ2JvYXJkLnRvbWwgbmVlZHMgW3BhY2thZ2VdIHVuaXhudSA9ICI8cGF0aCBvZiB0aGUgVW5pWE5VIGNoZWNrb3V0LCByZWxhdGl2ZSB0byB0aGlzIHJlcG9zaXRvcnk+IicpCnByaW50KHBhY2thZ2VbJ3VuaXhudSddKQpQWQogICkKZmkKY2FzZSAiJFVOSVhOVSIgaW4KICAvKikgUk9PVD0iJFVOSVhOVSIgOzsKICAqKSBST09UPSQoY2QgIiRERVZJQ0UvJFVOSVhOVSIgJiYgcHdkKSA7Owplc2FjClsgLWYgIiRST09UL3VuaXhudSIgXSB8fCB7IGVjaG8gImVycm9yOiBVbmlYTlUgZW50cnlwb2ludCBub3QgZm91bmQgYXQgJFJPT1QvdW5peG51IiA+JjI7IGV4aXQgMTsgfQoKZXhwb3J0IFVOSVhOVV9QQUdFX1NJWkU9IiRQQUdFX1NJWkVfQllURVMiCmV4cG9ydCBVTklYTlVfR1BVX0JBQ0tFTkQ9IiRHUFVfQkFDS0VORCIKZXhwb3J0IFVOSVhOVV9VTklRVUVfQ0hJUF9JRD0iJHtVTklYTlVfVU5JUVVFX0NISVBfSUQ6LTAwMDAwMDAxfSIKZXhwb3J0IFNIRU5HX1JBTV9HQj0iJFBSSU1BUllfUkFNX0dCIgppZiBbIC1uICIke1VOSVhOVV9GSVJNV0FSRV9ERUZJTkVTOi19IiBdOyB0aGVuCiAgQkFTRV9GV19ERUZJTkVTPSIke1VOSVhOVV9GSVJNV0FSRV9ERUZJTkVTfSwiCmVsc2UKICBCQVNFX0ZXX0RFRklORVM9IiIKZmkKZXhwb3J0IFVOSVhOVV9GSVJNV0FSRV9ERUZJTkVTPSIke0JBU0VfRldfREVGSU5FU31TSEVOR19SQU1fR0I9JHtQUklNQVJZX1JBTV9HQn0iCmlmIFsgIiRTS0lQX0VYVFJBQ1QiID0gMSBdOyB0aGVuCiAgZXhwb3J0IFVOSVhOVV9BTExPV19NSVNTSU5HX0ZJUk1XQVJFPTEKZmkKClJFTEVBU0VfQVJHUz0ocmVsZWFzZSAtRCAiJERFVklDRSIgLS1vcyAiJE9TX0FSRyIgLS1ncHUtYmFja2VuZCAiJEdQVV9CQUNLRU5EIikKWyAtbiAiJFVFRklfQVJHIiBdICYmIFJFTEVBU0VfQVJHUys9KC0tdWVmaSAiJFVFRklfQVJHIikKWyAiJElOSVRfREFUQSIgPSAxIF0gJiYgUkVMRUFTRV9BUkdTKz0oLS1pbml0LWRhdGEpClsgJHsjRVhUUkFfQVJHU1tAXX0gLWd0IDAgXSAmJiBSRUxFQVNFX0FSR1MrPSgiJHtFWFRSQV9BUkdTW0BdfSIpCgppZiBbICIkRFJZX1JVTiIgPSAxIF07IHRoZW4KICBlY2hvICJkZXZpY2U6ICAgICAgICAkREVWSUNFIgogIGVjaG8gInVuaXhudTogICAgICAgICRST09UIgogIGVjaG8gIm9zOiAgICAgICAgICAgICRPU19BUkcgKCRPU19QUk9GSUxFKSIKICBlY2hvICJwYWdlX3NpemU6ICAgICAkUEFHRV9TSVpFX0xBQkVMICgkUEFHRV9TSVpFX0JZVEVTIGJ5dGVzKSIKICBlY2hvICJncHVfYmFja2VuZDogICAkR1BVX0JBQ0tFTkQiCiAgZWNobyAicmFtX3RhcmdldDogICAgJFJBTV9MQUJFTCAoU0hFTkdfUkFNX0dCPSR7UkFNX1RBUkdFVFNbKl19KSIKICBlY2hvICJkZWZjb25maWc6ICAgICAke0RFRkNPTkZJR19PVkVSUklERTotPGJvYXJkLnRvbWwgZGVmYXVsdD59IgogIGVjaG8gInNraXBfZXh0cmFjdDogICRTS0lQX0VYVFJBQ1QiCiAgZWNobyAiY29tbWFuZDogICAgICAgcHl0aG9uMyAkUk9PVC91bml4bnUgJHtSRUxFQVNFX0FSR1NbKl19IgogIGV4aXQgMApmaQoKIyBQcmVwYXJlIEF0aDEya1dpZmkgdXBzdHJlYW0gTGludXggZHJpdmVyIHNvdXJjZXMgd2hlbiBXaS1GaSBpcyBlbmFibGVkLgpXSUZJX0ZFVENIPSIkREVWSUNFL2RyaXZlcnMvQXRoMTJrV2lmaS90b29scy9mZXRjaC1zb3VyY2VzLnB5IgppZiBbICIkTk9fREVQUyIgPSAwIF0gJiYgWyAtZiAiJFdJRklfRkVUQ0giIF07IHRoZW4KICBpZiBbICEgLWQgIiRERVZJQ0UvZHJpdmVycy9BdGgxMmtXaWZpL2RlcHMvbGludXgiIF07IHRoZW4KICAgIHB5dGhvbjMgIiRXSUZJX0ZFVENIIgogIGZpCmZpCgojIEhhbmRsZSBwcm9wcmlldGFyeSB2ZW5kb3IgZmlybXdhcmUgZXh0cmFjdGlvbiBjbGVhbmx5ICh1c2VzIEBmZXRjaCBtaXJyb3Igd2hlbiBWRU5ET1JfU09VUkNFIGlzIHVuc2V0KS4KaWYgWyAiJFNLSVBfRVhUUkFDVCIgPSAwIF0gJiYgWyAtZiAiJERFVklDRS9zY3JpcHRzL2V4dHJhY3QtZmlsZXMucHkiIF07IHRoZW4KICBpZiBbIC1uICIkVkVORE9SX1NPVVJDRSIgXTsgdGhlbgogICAgcHl0aG9uMyAiJERFVklDRS9zY3JpcHRzL2V4dHJhY3QtZmlsZXMucHkiICIkVkVORE9SX1NPVVJDRSIgLS1kZXZpY2UgIiRERVZJQ0UiCiAgZWxzZQogICAgcHl0aG9uMyAiJERFVklDRS9zY3JpcHRzL2V4dHJhY3QtZmlsZXMucHkiIC0tZGV2aWNlICIkREVWSUNFIgogIGZpCmZpCgpydW5fdW5peG51KCkgewogIGlmIFsgLW4gIiRERUZDT05GSUdfT1ZFUlJJREUiIF07IHRoZW4KICAgIHB5dGhvbjMgLSAiJFJPT1QiICIkREVWSUNFIiAiJERFRkNPTkZJR19PVkVSUklERSIgIiRAIiA8PCdQWScKaW1wb3J0IHN5cwpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKCnJvb3QsIGRldmljZSwgZGVmY29uZmlnLCAqYXJndiA9IHN5cy5hcmd2WzE6XQpzeXMucGF0aC5pbnNlcnQoMCwgc3RyKFBhdGgocm9vdCkgLyAnc2NyaXB0cycpKQpmcm9tIHVuaXhudSBpbXBvcnQgY2xpLCBjb25maWcgYXMgY2ZnCgpib2FyZF9wYXRoID0gKFBhdGgoZGV2aWNlKSAvICdib2FyZC50b21sJykucmVzb2x2ZSgpCm9yaWdfbG9hZF90b21sID0gY2ZnLmxvYWRfdG9tbAoKCmRlZiBwYXRjaGVkX2xvYWRfdG9tbChwYXRoKToKICAgIGRhdGEgPSBvcmlnX2xvYWRfdG9tbChwYXRoKQogICAgaWYgUGF0aChwYXRoKS5yZXNvbHZlKCkgPT0gYm9hcmRfcGF0aDoKICAgICAgICBwa2cgPSBkYXRhLnNldGRlZmF1bHQoJ3BhY2thZ2UnLCB7fSkuc2V0ZGVmYXVsdCgnZGVmY29uZmlnJywge30pCiAgICAgICAgZm9yIGtleSBpbiBsaXN0KHBrZyk6CiAgICAgICAgICAgIGlmIGRlZmNvbmZpZy5zdGFydHN3aXRoKCdzaGVuZ19tYWNvcycpIGFuZCBrZXkuc3RhcnRzd2l0aCgnbWFjb3MtJyk6CiAgICAgICAgICAgICAgICBwa2dba2V5XSA9IGRlZmNvbmZpZwogICAgICAgICAgICBlbGlmIGRlZmNvbmZpZy5zdGFydHN3aXRoKCdzaGVuZ19pcGFkb3MyNycpIGFuZCBrZXkuc3RhcnRzd2l0aCgnaXBhZG9zLTI3Jyk6CiAgICAgICAgICAgICAgICBwa2dba2V5XSA9IGRlZmNvbmZpZwogICAgcmV0dXJuIGRhdGEKCgpjZmcubG9hZF90b21sID0gcGF0Y2hlZF9sb2FkX3RvbWwKY2xpLm1haW4oYXJndikKUFkKICBlbHNlCiAgICBweXRob24zICIkUk9PVC91bml4bnUiICIkQCIKICBmaQp9CgpydW5fdW5peG51ICIke1JFTEVBU0VfQVJHU1tAXX0iCgojIFJlc29sdmUgYWN0aXZlIHdvcmsgZGlyZWN0b3J5IGFuZCBlbWl0IGV4cGxpY2l0IGJvb3QtPHJhbT5nYi5pbWcgdGFyZ2V0KHMpLgpDT05GSUdfRElSX05BTUU9IiR7REVGQ09ORklHX09WRVJSSURFJV9kZWZjb25maWd9IgppZiBbIC16ICIkQ09ORklHX0RJUl9OQU1FIiBdOyB0aGVuCiAgY2FzZSAiJE9TX0FSRyIgaW4KICAgIG1hY29zLTI3KSBDT05GSUdfRElSX05BTUU9InNoZW5nX21hY29zIiA7OwogICAgMjcpIENPTkZJR19ESVJfTkFNRT0ic2hlbmdfaXBhZG9zMjciIDs7CiAgICAyNikgQ09ORklHX0RJUl9OQU1FPSJzaGVuZ19pcGFkb3MyNiIgOzsKICAgIDE3KSBDT05GSUdfRElSX05BTUU9InNoZW5nIiA7OwogIGVzYWMKZmkKV09SS19ESVI9IiRST09UL291dC9zaGVuZy8kT1NfUFJPRklMRS8kQ09ORklHX0RJUl9OQU1FIgppZiBbIC1mICIkV09SS19ESVIvYm9vdC9ib290LmltZyIgXTsgdGhlbgogIGNwIC1mICIkV09SS19ESVIvYm9vdC9ib290LmltZyIgIiRXT1JLX0RJUi9ib290L2Jvb3QtJHtQUklNQVJZX1JBTV9HQn1nYi5pbWciCiAgZm9yIFJBTV9HQiBpbiAiJHtSQU1fVEFSR0VUU1tAXToxfSI7IGRvCiAgICBleHBvcnQgU0hFTkdfUkFNX0dCPSIkUkFNX0dCIgogICAgZXhwb3J0IFVOSVhOVV9GSVJNV0FSRV9ERUZJTkVTPSIke0JBU0VfRldfREVGSU5FU31TSEVOR19SQU1fR0I9JHtSQU1fR0J9IgogICAgRldfQVJHUz0oYnVpbGQgZmlybXdhcmUgLUQgIiRERVZJQ0UiIC0tb3MgIiRPU19BUkciIC0tc2tpcC1wcmVmbGlnaHQpCiAgICBJTUdfQVJHUz0oYm9vdGltZyAtRCAiJERFVklDRSIgLS1vcyAiJE9TX0FSRyIgLW8gIiRXT1JLX0RJUi9ib290L2Jvb3QtJHtSQU1fR0J9Z2IuaW1nIikKICAgIGlmIFsgLW4gIiRVRUZJX0FSRyIgXTsgdGhlbgogICAgICBGV19BUkdTKz0oLS11ZWZpICIkVUVGSV9BUkciKQogICAgICBJTUdfQVJHUys9KC0tdWVmaSAiJFVFRklfQVJHIikKICAgIGZpCiAgICBydW5fdW5peG51ICIke0ZXX0FSR1NbQF19IgogICAgcnVuX3VuaXhudSAiJHtJTUdfQVJHU1tAXX0iCiAgZG9uZQpmaQo=
+#!/usr/bin/env bash
+# UniXNU-sheng packaging entrypoint.
+# Builds and packages boot.img, payload.img, kernel.macho and package.manifest.json
+# via UniXNU's "unixnu release" pipeline.
+set -euo pipefail
+
+usage() {
+  cat <<'EOF'
+Usage: scripts/package.sh [OPTIONS] [-- EXTRA_UNIXNU_ARGS...]
+
+Options:
+  --os <macos|macos-27|27|26|17|PROFILE>
+                          Target OS profile (default: macos-27). "macos" aliases "macos-27".
+  --unixnu <path>         Path to UniXNU checkout (overrides UNIXNU_ROOT and board.toml).
+  --page-size <16k|4k>    CPU page size (default: 16k for macos/27, 4k for 26/17).
+                          GPU SMMU always uses 4 KiB pages (16K/4K hybrid on 16k).
+  --gpu-backend <native|m2v>
+                          Metal GPU backend (default: native [NativeMetal]).
+  --ram <8gb|12gb|16gb|all>
+                          UEFI RAM memory-map target (default: 8gb; "all" builds
+                          boot-8gb.img, boot-12gb.img and boot-16gb.img).
+  --uefi <path>           Path to uefi-sheng checkout (forwarded to unixnu).
+  --init-data             Create a new installation Data seed if none exists (forwarded).
+  --vendor-source <path>  Optional vendor firmware dump directory/image for extract-files.py.
+  --skip-extract          Skip extract-files.py and allow missing optional proprietary firmware
+                          (sets UNIXNU_ALLOW_MISSING_FIRMWARE=1 for clean OSS CI).
+  --dry-run               Print resolved paths, defconfig and command without building.
+  -h, --help              Show this help text and exit.
+
+Any other options (such as --no-deps, --check, --unique-chip-id, --data-ramdisk, --ipsw)
+are forwarded directly to "unixnu release".
+EOF
+}
+
+DEVICE=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
+OS_RAW=""
+UNIXNU_ARG="${UNIXNU_ROOT:-}"
+PAGE_SIZE_RAW=""
+GPU_BACKEND="${UNIXNU_GPU_BACKEND:-native}"
+RAM_RAW="${SHENG_RAM_GB:-8gb}"
+UEFI_ARG="${UNIXNU_UEFI:-}"
+INIT_DATA=0
+SKIP_EXTRACT=0
+VENDOR_SOURCE="${SHENG_VENDOR_SOURCE:-}"
+DRY_RUN=0
+NO_DEPS=0
+EXTRA_ARGS=()
+
+while [ $# -gt 0 ]; do
+  case "$1" in
+    -h|--help)
+      usage
+      exit 0
+      ;;
+    --os)
+      [ $# -ge 2 ] || { echo "error: --os requires a value" >&2; exit 2; }
+      OS_RAW="$2"; shift 2
+      ;;
+    --os=*)
+      OS_RAW="${1#*=}"; shift
+      ;;
+    --unixnu)
+      [ $# -ge 2 ] || { echo "error: --unixnu requires a path" >&2; exit 2; }
+      UNIXNU_ARG="$2"; shift 2
+      ;;
+    --unixnu=*)
+      UNIXNU_ARG="${1#*=}"; shift
+      ;;
+    --page-size)
+      [ $# -ge 2 ] || { echo "error: --page-size requires 16k or 4k" >&2; exit 2; }
+      PAGE_SIZE_RAW="$2"; shift 2
+      ;;
+    --page-size=*)
+      PAGE_SIZE_RAW="${1#*=}"; shift
+      ;;
+    --gpu-backend)
+      [ $# -ge 2 ] || { echo "error: --gpu-backend requires native or m2v" >&2; exit 2; }
+      GPU_BACKEND="$2"; shift 2
+      ;;
+    --gpu-backend=*)
+      GPU_BACKEND="${1#*=}"; shift
+      ;;
+    --ram)
+      [ $# -ge 2 ] || { echo "error: --ram requires 8gb, 12gb, 16gb, or all" >&2; exit 2; }
+      RAM_RAW="$2"; shift 2
+      ;;
+    --ram=*)
+      RAM_RAW="${1#*=}"; shift
+      ;;
+    --uefi)
+      [ $# -ge 2 ] || { echo "error: --uefi requires a path" >&2; exit 2; }
+      UEFI_ARG="$2"; shift 2
+      ;;
+    --uefi=*)
+      UEFI_ARG="${1#*=}"; shift
+      ;;
+    --init-data)
+      INIT_DATA=1; shift
+      ;;
+    --skip-extract)
+      SKIP_EXTRACT=1; shift
+      ;;
+    --vendor-source)
+      [ $# -ge 2 ] || { echo "error: --vendor-source requires a path" >&2; exit 2; }
+      VENDOR_SOURCE="$2"; shift 2
+      ;;
+    --vendor-source=*)
+      VENDOR_SOURCE="${1#*=}"; shift
+      ;;
+    --dry-run)
+      DRY_RUN=1; shift
+      ;;
+    --no-deps)
+      NO_DEPS=1
+      EXTRA_ARGS+=("$1"); shift
+      ;;
+    --)
+      shift
+      EXTRA_ARGS+=("$@")
+      break
+      ;;
+    *)
+      EXTRA_ARGS+=("$1"); shift
+      ;;
+  esac
+done
+
+case "${OS_RAW:-macos}" in
+  macos|macos-27|macos-27.3-26C5035r)
+    OS_ARG="macos-27"
+    OS_PROFILE="macos-27.3-26C5035r"
+    DEFAULT_PAGE_SIZE="16k"
+    ;;
+  27|ipados-27|ipados-27.0.1-24A446)
+    OS_ARG="27"
+    OS_PROFILE="ipados-27.0.1-24A446"
+    DEFAULT_PAGE_SIZE="16k"
+    ;;
+  26|ipados-26|ipados-26.2-23F84)
+    OS_ARG="26"
+    OS_PROFILE="ipados-26.2-23F84"
+    DEFAULT_PAGE_SIZE="4k"
+    ;;
+  17|ipados-17|ipados-17.0-21A5248v)
+    OS_ARG="17"
+    OS_PROFILE="ipados-17.0-21A5248v"
+    DEFAULT_PAGE_SIZE="4k"
+    ;;
+  *)
+    OS_ARG="$OS_RAW"
+    OS_PROFILE="$OS_RAW"
+    DEFAULT_PAGE_SIZE="16k"
+    ;;
+esac
+
+case "${PAGE_SIZE_RAW:-$DEFAULT_PAGE_SIZE}" in
+  16k|16K|16384)
+    PAGE_SIZE_LABEL="16k"
+    PAGE_SIZE_BYTES="16384"
+    ;;
+  4k|4K|4096)
+    PAGE_SIZE_LABEL="4k"
+    PAGE_SIZE_BYTES="4096"
+    ;;
+  *)
+    echo "error: unsupported --page-size '${PAGE_SIZE_RAW}' (expected 16k or 4k)" >&2
+    exit 2
+    ;;
+esac
+
+case "$GPU_BACKEND" in
+  native|m2v) ;;
+  *)
+    echo "error: unsupported --gpu-backend '${GPU_BACKEND}' (expected native or m2v)" >&2
+    exit 2
+    ;;
+esac
+
+case "$RAM_RAW" in
+  8|8gb|8GB)
+    RAM_LABEL="8gb"
+    RAM_TARGETS=(8)
+    ;;
+  12|12gb|12GB)
+    RAM_LABEL="12gb"
+    RAM_TARGETS=(12)
+    ;;
+  16|16gb|16GB)
+    RAM_LABEL="16gb"
+    RAM_TARGETS=(16)
+    ;;
+  all|ALL)
+    RAM_LABEL="all"
+    RAM_TARGETS=(8 12 16)
+    ;;
+  *)
+    echo "error: unsupported --ram '${RAM_RAW}' (expected 8gb, 12gb, 16gb, or all)" >&2
+    exit 2
+    ;;
+esac
+PRIMARY_RAM_GB="${RAM_TARGETS[0]}"
+
+if [ "$OS_ARG" = "17" ] || [ "$OS_ARG" = "26" ]; then
+  if [ "$PAGE_SIZE_LABEL" = "16k" ]; then
+    echo "error: --page-size 16k is only supported for macOS 27 and iPadOS 27 (got --os ${OS_ARG})" >&2
+    exit 2
+  fi
+fi
+
+# Resolve defconfig override only when explicitly choosing optional 4K CPU on 16K-default profiles.
+DEFCONFIG_OVERRIDE=""
+if [ "$PAGE_SIZE_LABEL" = "4k" ]; then
+  case "$OS_ARG" in
+    macos-27) DEFCONFIG_OVERRIDE="sheng_macos_4k_defconfig" ;;
+    27) DEFCONFIG_OVERRIDE="sheng_ipados27_4k_defconfig" ;;
+  esac
+fi
+
+if [ -n "$UNIXNU_ARG" ]; then
+  UNIXNU="$UNIXNU_ARG"
+else
+  UNIXNU=$(python3 - "$DEVICE/board.toml" <<'PY'
+import sys, tomllib
+package = tomllib.load(open(sys.argv[1], 'rb')).get('package', {})
+if 'unixnu' not in package:
+    sys.exit('board.toml needs [package] unixnu = "<path of the UniXNU checkout, relative to this repository>"')
+print(package['unixnu'])
+PY
+  )
+fi
+case "$UNIXNU" in
+  /*) ROOT="$UNIXNU" ;;
+  *) ROOT=$(cd "$DEVICE/$UNIXNU" && pwd) ;;
+esac
+[ -f "$ROOT/unixnu" ] || { echo "error: UniXNU entrypoint not found at $ROOT/unixnu" >&2; exit 1; }
+
+export UNIXNU_PAGE_SIZE="$PAGE_SIZE_BYTES"
+export UNIXNU_GPU_BACKEND="$GPU_BACKEND"
+export UNIXNU_UNIQUE_CHIP_ID="${UNIXNU_UNIQUE_CHIP_ID:-00000001}"
+export SHENG_RAM_GB="$PRIMARY_RAM_GB"
+if [ -n "${UNIXNU_FIRMWARE_DEFINES:-}" ]; then
+  BASE_FW_DEFINES="${UNIXNU_FIRMWARE_DEFINES},"
+else
+  BASE_FW_DEFINES=""
+fi
+export UNIXNU_FIRMWARE_DEFINES="${BASE_FW_DEFINES}SHENG_RAM_GB=${PRIMARY_RAM_GB}"
+if [ "$SKIP_EXTRACT" = 1 ]; then
+  export UNIXNU_ALLOW_MISSING_FIRMWARE=1
+fi
+
+RELEASE_ARGS=(release -D "$DEVICE" --os "$OS_ARG" --gpu-backend "$GPU_BACKEND")
+[ -n "$UEFI_ARG" ] && RELEASE_ARGS+=(--uefi "$UEFI_ARG")
+[ "$INIT_DATA" = 1 ] && RELEASE_ARGS+=(--init-data)
+[ ${#EXTRA_ARGS[@]} -gt 0 ] && RELEASE_ARGS+=("${EXTRA_ARGS[@]}")
+
+if [ "$DRY_RUN" = 1 ]; then
+  echo "device:        $DEVICE"
+  echo "unixnu:        $ROOT"
+  echo "os:            $OS_ARG ($OS_PROFILE)"
+  echo "page_size:     $PAGE_SIZE_LABEL ($PAGE_SIZE_BYTES bytes)"
+  echo "gpu_backend:   $GPU_BACKEND"
+  echo "ram_target:    $RAM_LABEL (SHENG_RAM_GB=${RAM_TARGETS[*]})"
+  echo "defconfig:     ${DEFCONFIG_OVERRIDE:-<board.toml default>}"
+  echo "skip_extract:  $SKIP_EXTRACT"
+  echo "command:       python3 $ROOT/unixnu ${RELEASE_ARGS[*]}"
+  exit 0
+fi
+
+# Prepare Ath12kWifi upstream Linux driver sources when Wi-Fi is enabled.
+WIFI_FETCH="$DEVICE/drivers/Ath12kWifi/tools/fetch-sources.py"
+if [ "$NO_DEPS" = 0 ] && [ -f "$WIFI_FETCH" ]; then
+  if [ ! -d "$DEVICE/drivers/Ath12kWifi/deps/linux" ]; then
+    python3 "$WIFI_FETCH"
+  fi
+fi
+
+# Handle proprietary vendor firmware extraction cleanly (uses @fetch mirror when VENDOR_SOURCE is unset).
+if [ "$SKIP_EXTRACT" = 0 ] && [ -f "$DEVICE/scripts/extract-files.py" ]; then
+  if [ -n "$VENDOR_SOURCE" ]; then
+    python3 "$DEVICE/scripts/extract-files.py" "$VENDOR_SOURCE" --device "$DEVICE"
+  else
+    python3 "$DEVICE/scripts/extract-files.py" --device "$DEVICE"
+  fi
+fi
+
+run_unixnu() {
+  if [ -n "$DEFCONFIG_OVERRIDE" ]; then
+    python3 - "$ROOT" "$DEVICE" "$DEFCONFIG_OVERRIDE" "$@" <<'PY'
+import sys
+from pathlib import Path
+
+root, device, defconfig, *argv = sys.argv[1:]
+sys.path.insert(0, str(Path(root) / 'scripts'))
+from unixnu import cli, config as cfg
+
+board_path = (Path(device) / 'board.toml').resolve()
+orig_load_toml = cfg.load_toml
+
+
+def patched_load_toml(path):
+    data = orig_load_toml(path)
+    if Path(path).resolve() == board_path:
+        pkg = data.setdefault('package', {}).setdefault('defconfig', {})
+        for key in list(pkg):
+            if defconfig.startswith('sheng_macos') and key.startswith('macos-'):
+                pkg[key] = defconfig
+            elif defconfig.startswith('sheng_ipados27') and key.startswith('ipados-27'):
+                pkg[key] = defconfig
+    return data
+
+
+cfg.load_toml = patched_load_toml
+cli.main(argv)
+PY
+  else
+    python3 "$ROOT/unixnu" "$@"
+  fi
+}
+
+run_unixnu "${RELEASE_ARGS[@]}"
+
+# Resolve active work directory and emit explicit boot-<ram>gb.img target(s).
+CONFIG_DIR_NAME="${DEFCONFIG_OVERRIDE%_defconfig}"
+if [ -z "$CONFIG_DIR_NAME" ]; then
+  case "$OS_ARG" in
+    macos-27) CONFIG_DIR_NAME="sheng_macos" ;;
+    27) CONFIG_DIR_NAME="sheng_ipados27" ;;
+    26) CONFIG_DIR_NAME="sheng_ipados26" ;;
+    17) CONFIG_DIR_NAME="sheng" ;;
+  esac
+fi
+WORK_DIR="$ROOT/out/sheng/$OS_PROFILE/$CONFIG_DIR_NAME"
+if [ -f "$WORK_DIR/boot/boot.img" ]; then
+  cp -f "$WORK_DIR/boot/boot.img" "$WORK_DIR/boot/boot-${PRIMARY_RAM_GB}gb.img"
+  for RAM_GB in "${RAM_TARGETS[@]:1}"; do
+    export SHENG_RAM_GB="$RAM_GB"
+    export UNIXNU_FIRMWARE_DEFINES="${BASE_FW_DEFINES}SHENG_RAM_GB=${RAM_GB}"
+    FW_ARGS=(build firmware -D "$DEVICE" --os "$OS_ARG" --skip-preflight)
+    IMG_ARGS=(bootimg -D "$DEVICE" --os "$OS_ARG" -o "$WORK_DIR/boot/boot-${RAM_GB}gb.img")
+    if [ -n "$UEFI_ARG" ]; then
+      FW_ARGS+=(--uefi "$UEFI_ARG")
+      IMG_ARGS+=(--uefi "$UEFI_ARG")
+    fi
+    run_unixnu "${FW_ARGS[@]}"
+    run_unixnu "${IMG_ARGS[@]}"
+  done
+fi

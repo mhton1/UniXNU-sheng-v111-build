@@ -1,1 +1,33 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVAovLyBLZWVwcyB0aGUgR1BVIHBvd2VyZWQgZm9yIHJlZ2lzdGVyIHJlYWRzIGluIGEgcmVmZXJlbmNlIHNlc3Npb246IG9wZW5zIHRoZSByZW5kZXIgbm9kZSwgc2V0cyBNU01fUEFSQU1fU1lTUFJPRiB0byAyIChwZXJmY291bnRlcnMga2VwdCBhbmQKLy8gcnVudGltZSBzdXNwZW5kIGRpc2FibGVkIHdoaWxlIHRoaXMgZmlsZSBpcyBvcGVuKSBhbmQgc2xlZXBzIHVudGlsIGtpbGxlZC4gV2l0aCBpdCBydW5uaW5nLCBkZWJ1Z2ZzIGRyaS8qL2dwdSBkdW1wcyB0aGUgbGl2ZSBHWCByZWdpc3RlcnMKLy8gYW5kIHRoZSBTTU1VIGNvbnRleHQgYmFua3MgY2FuIGJlIHJlYWQgd2l0aCBkZXZtZW0gd2l0aG91dCB0b3VjaGluZyBhIGNsb2NrLWdhdGVkIGJsb2NrLiBTdGF0aWMsIGxpYmMtZnJlZSBhYXJjaDY0IExpbnV4IHByb2dyYW0uCiNpbmNsdWRlIDxzdGRpbnQuaD4KbmFtZXNwYWNlIHsKbG9uZyBzeXMobG9uZyBuLCBsb25nIGEgPSAwLCBsb25nIGIgPSAwLCBsb25nIGMgPSAwLCBsb25nIGQgPSAwKSB7CiAgICByZWdpc3RlciBsb25nIHg4IGFzbSgieDgiKSA9IG4sIHgwIGFzbSgieDAiKSA9IGEsIHgxIGFzbSgieDEiKSA9IGIsIHgyIGFzbSgieDIiKSA9IGMsIHgzIGFzbSgieDMiKSA9IGQ7CiAgICBhc20gdm9sYXRpbGUoInN2YyAjMCIgOiAiK3IiKHgwKSA6ICJyIih4OCksICJyIih4MSksICJyIih4MiksICJyIih4MykgOiAibWVtb3J5Iik7CiAgICByZXR1cm4geDA7Cn0Kc3RydWN0IFBhcmFtIHt1aW50MzJfdCBwaXBlLCBwYXJhbTsgdWludDY0X3QgdmFsdWU7IHVpbnQzMl90IGxlbiwgcGFkO307CnZvaWQgc2F5KGNvbnN0IGNoYXIgKnMsIGxvbmcgdikgewogICAgY2hhciBiWzgwXTsgaW50IG4gPSAwOwogICAgd2hpbGUgKCpzICYmIG4gPCA1MCkgYltuKytdID0gKnMrKzsKICAgIGJbbisrXSA9ICcgJzsKICAgIGlmICh2IDwgMCkge2JbbisrXSA9ICctJzsgdiA9IC12O30KICAgIGNoYXIgZFsyMF07IGludCBrID0gMDsgZG8ge2RbaysrXSA9IGNoYXIoJzAnICsgdiAlIDEwKTsgdiAvPSAxMDt9IHdoaWxlICh2KTsKICAgIHdoaWxlIChrKSBiW24rK10gPSBkWy0ta107CiAgICBiW24rK10gPSAnXG4nOwogICAgc3lzKDY0LCAxLCAobG9uZyliLCBuKTsKfQp9ICAvLyBuYW1lc3BhY2UKCmV4dGVybiAiQyIgW1tub3JldHVybl1dIHZvaWQgc3RhcnQoKSB7CiAgICBjb25zdCBsb25nIGZkID0gc3lzKDU2LCAtMTAwLCAobG9uZykiL2Rldi9kcmkvcmVuZGVyRDEyOCIsIDIpOwogICAgc2F5KCJtc20taG9sZCBvcGVuIiwgZmQpOwogICAgaWYgKGZkIDwgMCkgc3lzKDk0LCAxKTsKICAgIFBhcmFtIHB7MHgxMCwgMHgwYiAvKiBNU01fUEFSQU1fU1lTUFJPRiAqLywgMiwgMCwgMH07CiAgICBzYXkoIm1zbS1ob2xkIHN5c3Byb2YiLCBzeXMoMjksIGZkLCAoMXVsIDw8IDMwKSB8IChzaXplb2YoUGFyYW0pIDw8IDE2KSB8ICgweDY0dSA8PCA4KSB8IDB4NDEgLyogU0VUX1BBUkFNICovLCAobG9uZykmcCkpOwogICAgY29uc3QgaW50NjRfdCB0c1syXSA9IHsxMDAwMDAsIDB9OwogICAgZm9yICg7Oykgc3lzKDEwMSwgKGxvbmcpdHMsIDApOyAgIC8vIG5hbm9zbGVlcAp9Cg==
+// SPDX-License-Identifier: MIT
+// Keeps the GPU powered for register reads in a reference session: opens the render node, sets MSM_PARAM_SYSPROF to 2 (perfcounters kept and
+// runtime suspend disabled while this file is open) and sleeps until killed. With it running, debugfs dri/*/gpu dumps the live GX registers
+// and the SMMU context banks can be read with devmem without touching a clock-gated block. Static, libc-free aarch64 Linux program.
+#include <stdint.h>
+namespace {
+long sys(long n, long a = 0, long b = 0, long c = 0, long d = 0) {
+    register long x8 asm("x8") = n, x0 asm("x0") = a, x1 asm("x1") = b, x2 asm("x2") = c, x3 asm("x3") = d;
+    asm volatile("svc #0" : "+r"(x0) : "r"(x8), "r"(x1), "r"(x2), "r"(x3) : "memory");
+    return x0;
+}
+struct Param {uint32_t pipe, param; uint64_t value; uint32_t len, pad;};
+void say(const char *s, long v) {
+    char b[80]; int n = 0;
+    while (*s && n < 50) b[n++] = *s++;
+    b[n++] = ' ';
+    if (v < 0) {b[n++] = '-'; v = -v;}
+    char d[20]; int k = 0; do {d[k++] = char('0' + v % 10); v /= 10;} while (v);
+    while (k) b[n++] = d[--k];
+    b[n++] = '\n';
+    sys(64, 1, (long)b, n);
+}
+}  // namespace
+
+extern "C" [[noreturn]] void start() {
+    const long fd = sys(56, -100, (long)"/dev/dri/renderD128", 2);
+    say("msm-hold open", fd);
+    if (fd < 0) sys(94, 1);
+    Param p{0x10, 0x0b /* MSM_PARAM_SYSPROF */, 2, 0, 0};
+    say("msm-hold sysprof", sys(29, fd, (1ul << 30) | (sizeof(Param) << 16) | (0x64u << 8) | 0x41 /* SET_PARAM */, (long)&p));
+    const int64_t ts[2] = {100000, 0};
+    for (;;) sys(101, (long)ts, 0);   // nanosleep
+}

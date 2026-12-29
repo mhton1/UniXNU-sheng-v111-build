@@ -1,1 +1,168 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVAovLyBUaGUgVkVTQSBEU0MgcGljdHVyZSBwYXJhbWV0ZXIgc2V0IChQUFMpIGEgcGFuZWwgdGFrZXMgYWZ0ZXIgaXRzIHJlc2V0LCBjb21wdXRlZCBhbmQgcGFja2VkIGFzIExpbnV4J3MgZHJtX2RzY19oZWxwZXIuYyBkb2VzIGZvciB0aGUKLy8gY29uZmlndXJhdGlvbnMgbXNtJ3MgZHNpX3BvcHVsYXRlX2RzY19wYXJhbXMgZ2l2ZXMgaXQ6IERTQyAxLjEgcHJlLVNDUiByYXRlIGNvbnRyb2wsIFJHQiBpbnB1dCBjb252ZXJ0ZWQsIG5vIFZCUiwgbm8gNDoyOjIuCi8vIE9ubHkgdGhlIDggYnBjIC8gOCBicHAgcmF0ZS1jb250cm9sIHNldCBpcyBjYXJyaWVkIChzaGVuZydzIE5UMzY1MzJFKTsgb3RoZXIgaW5wdXRzIHJldHVybiAtMjIuIFB1cmUgQywgaG9zdC10ZXN0ZWQgYnkKLy8gdGVzdHMvcGFuZWxfcG93ZXJfaG9zdC5jLgovLwovLyBBZGFwdGVkIGZyb20gZHJpdmVycy9ncHUvZHJtL2Rpc3BsYXkvZHJtX2RzY19oZWxwZXIuYyBhbmQgaW5jbHVkZS9kcm0vZGlzcGxheS9kcm1fZHNjLmggKGlhbmNoYi9zbTg1NTAtbWFpbmxpbmUgQCA0MmYzYjQwYyk6Ci8vIENvcHlyaWdodCAoQykgMjAxOCBJbnRlbCBDb3JwLgovLwovLyBQZXJtaXNzaW9uIGlzIGhlcmVieSBncmFudGVkLCBmcmVlIG9mIGNoYXJnZSwgdG8gYW55IHBlcnNvbiBvYnRhaW5pbmcgYSBjb3B5IG9mIHRoaXMgc29mdHdhcmUgYW5kIGFzc29jaWF0ZWQgZG9jdW1lbnRhdGlvbiBmaWxlcwovLyAodGhlICJTb2Z0d2FyZSIpLCB0byBkZWFsIGluIHRoZSBTb2Z0d2FyZSB3aXRob3V0IHJlc3RyaWN0aW9uLCBpbmNsdWRpbmcgd2l0aG91dCBsaW1pdGF0aW9uIHRoZSByaWdodHMgdG8gdXNlLCBjb3B5LCBtb2RpZnksIG1lcmdlLAovLyBwdWJsaXNoLCBkaXN0cmlidXRlLCBzdWJsaWNlbnNlLCBhbmQvb3Igc2VsbCBjb3BpZXMgb2YgdGhlIFNvZnR3YXJlLCBhbmQgdG8gcGVybWl0IHBlcnNvbnMgdG8gd2hvbSB0aGUgU29mdHdhcmUgaXMgZnVybmlzaGVkIHRvIGRvIHNvLAovLyBzdWJqZWN0IHRvIHRoZSBmb2xsb3dpbmcgY29uZGl0aW9uczoKLy8KLy8gVGhlIGFib3ZlIGNvcHlyaWdodCBub3RpY2UgYW5kIHRoaXMgcGVybWlzc2lvbiBub3RpY2Ugc2hhbGwgYmUgaW5jbHVkZWQgaW4gYWxsIGNvcGllcyBvciBzdWJzdGFudGlhbCBwb3J0aW9ucyBvZiB0aGUgU29mdHdhcmUuCi8vCi8vIFRIRSBTT0ZUV0FSRSBJUyBQUk9WSURFRCAiQVMgSVMiLCBXSVRIT1VUIFdBUlJBTlRZIE9GIEFOWSBLSU5ELCBFWFBSRVNTIE9SIElNUExJRUQsIElOQ0xVRElORyBCVVQgTk9UIExJTUlURUQgVE8gVEhFIFdBUlJBTlRJRVMgT0YKLy8gTUVSQ0hBTlRBQklMSVRZLCBGSVRORVNTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TRSBBTkQgTk9OSU5GUklOR0VNRU5ULiBJTiBOTyBFVkVOVCBTSEFMTCBUSEUgQVVUSE9SUyBPUiBDT1BZUklHSFQgSE9MREVSUyBCRSBMSUFCTEUgRk9SCi8vIEFOWSBDTEFJTSwgREFNQUdFUyBPUiBPVEhFUiBMSUFCSUxJVFksIFdIRVRIRVIgSU4gQU4gQUNUSU9OIE9GIENPTlRSQUNULCBUT1JUIE9SIE9USEVSV0lTRSwgQVJJU0lORyBGUk9NLCBPVVQgT0YgT1IgSU4gQ09OTkVDVElPTiBXSVRICi8vIFRIRSBTT0ZUV0FSRSBPUiBUSEUgVVNFIE9SIE9USEVSIERFQUxJTkdTIElOIFRIRSBTT0ZUV0FSRS4KI2lmbmRlZiBTSEVOR19EU0NfUFBTX0gKI2RlZmluZSBTSEVOR19EU0NfUFBTX0gKI2luY2x1ZGUgPHN0ZGludC5oPgojaWZkZWYgX19jcGx1c3BsdXMKZXh0ZXJuICJDIiB7CiNlbmRpZgoKdHlwZWRlZiBzdHJ1Y3QgewogICAgdWludDhfdCB2ZXJzaW9uX21ham9yLCB2ZXJzaW9uX21pbm9yLCBiaXRzX3Blcl9jb21wb25lbnQsIGJsb2NrX3ByZWRfZW5hYmxlOwogICAgdWludDhfdCBmaXJzdF9saW5lX2JwZ19vZmZzZXQ7ICAgLy8gMCB1c2VzIERTQyAxLjEgcHJlLVNDUiBkZWZhdWx0ICgxMik7IDEzIG1hdGNoZXMgRFBVIERTSURTQ1Byb2ZpbGVJRD00CiAgICB1aW50MTZfdCBiaXRzX3Blcl9waXhlbDsgICAgICAgICAvLyBpbiAxLzE2IGJpdCAoOCBicHAgaXMgMTI4KQogICAgdWludDE2X3QgcGljX3dpZHRoLCBwaWNfaGVpZ2h0LCBzbGljZV93aWR0aCwgc2xpY2VfaGVpZ2h0Owp9IFNoZW5nRHNjSW5wdXQ7Cgp0eXBlZGVmIHN0cnVjdCB7CiAgICB1aW50MzJfdCBicGMsIGJwcCwgcmNfbW9kZWxfc2l6ZSwgbGluZV9idWZfZGVwdGg7CiAgICB1aW50MzJfdCBpbml0aWFsX3htaXRfZGVsYXksIGZpcnN0X2xpbmVfYnBnX29mZnNldCwgaW5pdGlhbF9vZmZzZXQ7CiAgICB1aW50MzJfdCBpbml0aWFsX3NjYWxlX3ZhbHVlLCBjaHVua19zaXplLCBzY2FsZV9kZWNyZW1lbnRfaW50ZXJ2YWw7CiAgICB1aW50MzJfdCBmaW5hbF9vZmZzZXQsIG5mbF9icGdfb2Zmc2V0LCBzbGljZV9icGdfb2Zmc2V0OwogICAgdWludDMyX3Qgc2NhbGVfaW5jcmVtZW50X2ludGVydmFsLCBpbml0aWFsX2RlY19kZWxheTsKfSBTaGVuZ0RzY1JjOwoKc3RhdGljIGlubGluZSB1aW50MzJfdCBzaGVuZ19kc2NfZGl2X3VwKHVpbnQzMl90IGEsIHVpbnQzMl90IGIpIHtyZXR1cm4gKGEgKyBiIC0gMSkgLyBiO30Kc3RhdGljIGlubGluZSB2b2lkIHNoZW5nX2RzY19iZTE2KHVpbnQ4X3QgKnAsIHVpbnQzMl90IHYpIHtwWzBdID0gKHVpbnQ4X3QpKHYgPj4gOCk7IHBbMV0gPSAodWludDhfdCl2O30KCnN0YXRpYyBpbmxpbmUgaW50IHNoZW5nX2RzY19jb21wdXRlX3JjKGNvbnN0IFNoZW5nRHNjSW5wdXQgKmluLCBTaGVuZ0RzY1JjICpyYykKewogICAgaWYgKGluLT5iaXRzX3Blcl9jb21wb25lbnQgIT0gOCB8fCBpbi0+Yml0c19wZXJfcGl4ZWwgIT0gOHUgPDwgNCB8fCAhaW4tPnNsaWNlX3dpZHRoIHx8IGluLT5zbGljZV9oZWlnaHQgPCAyKSByZXR1cm4gLTIyOwogICAgY29uc3QgdWludDMyX3QgYnBjID0gOCwgYnBwID0gaW4tPmJpdHNfcGVyX3BpeGVsLCByY19tb2RlbF9zaXplID0gODE5MiwgbXV4X3dvcmRfc2l6ZSA9IDQ4OwogICAgY29uc3QgdWludDMyX3QgaW5pdGlhbF94bWl0X2RlbGF5ID0gNTEyLCBpbml0aWFsX29mZnNldCA9IDYxNDQ7CiAgICBjb25zdCB1aW50MzJfdCBmaXJzdF9saW5lX2JwZ19vZmZzZXQgPSBpbi0+Zmlyc3RfbGluZV9icGdfb2Zmc2V0ID8gaW4tPmZpcnN0X2xpbmVfYnBnX29mZnNldCA6IDEydTsKICAgIGNvbnN0IHVpbnQzMl90IGxpbmVfYnVmX2RlcHRoID0gYnBjICsgMTsKICAgIHVpbnQzMl90IGluaXRpYWxfc2NhbGVfdmFsdWUgPSA4ICogcmNfbW9kZWxfc2l6ZSAvIChyY19tb2RlbF9zaXplIC0gaW5pdGlhbF9vZmZzZXQpOyAgIC8vIGRybV9kc2NfaW5pdGlhbF9zY2FsZV92YWx1ZQogICAgLy8gZHJtX2RzY19jb21wdXRlX3JjX3BhcmFtZXRlcnMKICAgIGNvbnN0IHVpbnQzMl90IGdyb3Vwc19wZXJfbGluZSA9IHNoZW5nX2RzY19kaXZfdXAoaW4tPnNsaWNlX3dpZHRoLCAzKTsKICAgIGNvbnN0IHVpbnQzMl90IGNodW5rX3NpemUgPSBzaGVuZ19kc2NfZGl2X3VwKCh1aW50MzJfdClpbi0+c2xpY2Vfd2lkdGggKiBicHAsIDggKiAxNik7CiAgICB1aW50MzJfdCBudW1fZXh0cmFfbXV4X2JpdHMgPSAzICogKG11eF93b3JkX3NpemUgKyAoNCAqIGJwYyArIDQpIC0gMik7ICAgLy8gY29udmVydF9yZ2IKICAgIGNvbnN0IHVpbnQzMl90IHNsaWNlX2JpdHMgPSA4ICogY2h1bmtfc2l6ZSAqIGluLT5zbGljZV9oZWlnaHQ7CiAgICB3aGlsZSAobnVtX2V4dHJhX211eF9iaXRzID4gMCAmJiAoc2xpY2VfYml0cyAtIG51bV9leHRyYV9tdXhfYml0cykgJSBtdXhfd29yZF9zaXplKSBudW1fZXh0cmFfbXV4X2JpdHMtLTsKICAgIGlmIChncm91cHNfcGVyX2xpbmUgPCBpbml0aWFsX3NjYWxlX3ZhbHVlIC0gOCkgaW5pdGlhbF9zY2FsZV92YWx1ZSA9IGdyb3Vwc19wZXJfbGluZSArIDg7CiAgICBjb25zdCB1aW50MzJfdCBzY2FsZV9kZWNyZW1lbnRfaW50ZXJ2YWwgPSBpbml0aWFsX3NjYWxlX3ZhbHVlID4gOCA/IGdyb3Vwc19wZXJfbGluZSAvIChpbml0aWFsX3NjYWxlX3ZhbHVlIC0gOCkgOiA0MDk1OwogICAgY29uc3QgdWludDMyX3QgZmluYWxfb2Zmc2V0ID0gcmNfbW9kZWxfc2l6ZSAtIChpbml0aWFsX3htaXRfZGVsYXkgKiBicHAgKyA4KSAvIDE2ICsgbnVtX2V4dHJhX211eF9iaXRzOwogICAgaWYgKGZpbmFsX29mZnNldCA+PSByY19tb2RlbF9zaXplKSByZXR1cm4gLTIyOwogICAgY29uc3QgdWludDMyX3QgZmluYWxfc2NhbGUgPSAocmNfbW9kZWxfc2l6ZSAqIDgpIC8gKHJjX21vZGVsX3NpemUgLSBmaW5hbF9vZmZzZXQpOwogICAgY29uc3QgdWludDMyX3QgbmZsX2JwZ19vZmZzZXQgPSBzaGVuZ19kc2NfZGl2X3VwKGZpcnN0X2xpbmVfYnBnX29mZnNldCA8PCAxMSwgaW4tPnNsaWNlX2hlaWdodCAtIDF1KTsKICAgIGNvbnN0IHVpbnQzMl90IGdyb3Vwc190b3RhbCA9IGdyb3Vwc19wZXJfbGluZSAqIGluLT5zbGljZV9oZWlnaHQ7CiAgICBjb25zdCB1aW50MzJfdCBzbGljZV9icGdfb2Zmc2V0ID0gc2hlbmdfZHNjX2Rpdl91cCgocmNfbW9kZWxfc2l6ZSAtIGluaXRpYWxfb2Zmc2V0ICsgbnVtX2V4dHJhX211eF9iaXRzKSA8PCAxMSwgZ3JvdXBzX3RvdGFsKTsKICAgIGNvbnN0IHVpbnQzMl90IHNjYWxlX2luY3JlbWVudF9pbnRlcnZhbCA9CiAgICAgICAgZmluYWxfc2NhbGUgPiA5ID8gKGZpbmFsX29mZnNldCAqICgxdSA8PCAxMSkpIC8gKChuZmxfYnBnX29mZnNldCArIHNsaWNlX2JwZ19vZmZzZXQpICogKGZpbmFsX3NjYWxlIC0gOSkpIDogMDsKICAgIGNvbnN0IHVpbnQzMl90IHJic19taW4gPSByY19tb2RlbF9zaXplIC0gaW5pdGlhbF9vZmZzZXQgKyBzaGVuZ19kc2NfZGl2X3VwKGluaXRpYWxfeG1pdF9kZWxheSAqIGJwcCwgMTYpICsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICBncm91cHNfcGVyX2xpbmUgKiBmaXJzdF9saW5lX2JwZ19vZmZzZXQ7CiAgICBjb25zdCB1aW50MzJfdCBocmRfZGVsYXkgPSBzaGVuZ19kc2NfZGl2X3VwKHJic19taW4gKiAxNiwgYnBwKTsKICAgIGNvbnN0IHVpbnQzMl90IGluaXRpYWxfZGVjX2RlbGF5ID0gaHJkX2RlbGF5IC0gaW5pdGlhbF94bWl0X2RlbGF5OwogICAgcmMtPmJwYyA9IGJwYzsKICAgIHJjLT5icHAgPSBicHA7CiAgICByYy0+cmNfbW9kZWxfc2l6ZSA9IHJjX21vZGVsX3NpemU7CiAgICByYy0+bGluZV9idWZfZGVwdGggPSBsaW5lX2J1Zl9kZXB0aDsKICAgIHJjLT5pbml0aWFsX3htaXRfZGVsYXkgPSBpbml0aWFsX3htaXRfZGVsYXk7CiAgICByYy0+Zmlyc3RfbGluZV9icGdfb2Zmc2V0ID0gZmlyc3RfbGluZV9icGdfb2Zmc2V0OwogICAgcmMtPmluaXRpYWxfb2Zmc2V0ID0gaW5pdGlhbF9vZmZzZXQ7CiAgICByYy0+aW5pdGlhbF9zY2FsZV92YWx1ZSA9IGluaXRpYWxfc2NhbGVfdmFsdWU7CiAgICByYy0+Y2h1bmtfc2l6ZSA9IGNodW5rX3NpemU7CiAgICByYy0+c2NhbGVfZGVjcmVtZW50X2ludGVydmFsID0gc2NhbGVfZGVjcmVtZW50X2ludGVydmFsOwogICAgcmMtPmZpbmFsX29mZnNldCA9IGZpbmFsX29mZnNldDsKICAgIHJjLT5uZmxfYnBnX29mZnNldCA9IG5mbF9icGdfb2Zmc2V0OwogICAgcmMtPnNsaWNlX2JwZ19vZmZzZXQgPSBzbGljZV9icGdfb2Zmc2V0OwogICAgcmMtPnNjYWxlX2luY3JlbWVudF9pbnRlcnZhbCA9IHNjYWxlX2luY3JlbWVudF9pbnRlcnZhbDsKICAgIHJjLT5pbml0aWFsX2RlY19kZWxheSA9IGluaXRpYWxfZGVjX2RlbGF5OwogICAgcmV0dXJuIDA7Cn0KCi8vIFJldHVybnMgMCB3aXRoIHRoZSAxMjggUFBTIGJ5dGVzIGluIG91dCwgb3IgLTIyIChhbiBpbnB1dCB0aGlzIHRhYmxlIHNldCBkb2VzIG5vdCBjYXJyeSwgb3IgYSByYXRlIG1vZGVsIHRoYXQgZG9lcyBub3QgZml0KS4Kc3RhdGljIGlubGluZSBpbnQgc2hlbmdfZHNjX3Bwcyhjb25zdCBTaGVuZ0RzY0lucHV0ICppbiwgdWludDhfdCBvdXRbMTI4XSkKewogICAgLy8gZHJtX2RzY19oZWxwZXIuYyByY19wYXJhbWV0ZXJzX3ByZV9zY3IsIGJwcCA4IC8gYnBjIDg6IHtyYW5nZV9taW5fcXAsIHJhbmdlX21heF9xcCwgcmFuZ2VfYnBnX29mZnNldH0KICAgIHN0YXRpYyBjb25zdCBpbnQ4X3QgcmFuZ2VzWzE1XVszXSA9IHt7MCwgNCwgMn0sIHswLCA0LCAwfSwgezEsIDUsIDB9LCB7MSwgNiwgLTJ9LCB7MywgNywgLTR9LCB7MywgNywgLTZ9LCB7MywgNywgLTh9LCB7MywgOCwgLTh9LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHszLCA5LCAtOH0sIHszLCAxMCwgLTEwfSwgezUsIDExLCAtMTB9LCB7NSwgMTIsIC0xMn0sIHs1LCAxMywgLTEyfSwgezcsIDEzLCAtMTJ9LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHsxMywgMTUsIC0xMn19OwogICAgLy8gZHJtX2RzY19yY19idWZfdGhyZXNoIChEU0MgMS4xMSksIHN0b3JlZCA+PiA2CiAgICBzdGF0aWMgY29uc3QgdWludDE2X3QgYnVmX3RocmVzaFsxNF0gPSB7ODk2LCAxNzkyLCAyNjg4LCAzNTg0LCA0NDgwLCA1Mzc2LCA2MjcyLCA2NzIwLCA3MTY4LCA3NjE2LCA3NzQ0LCA3ODcyLCA4MDAwLCA4MDY0fTsKICAgIGNvbnN0IHVpbnQzMl90IGZsYXRuZXNzX21pbl9xcCA9IDMsIGZsYXRuZXNzX21heF9xcCA9IDEyLCByY19xdWFudF9pbmNyX2xpbWl0MCA9IDExLCByY19xdWFudF9pbmNyX2xpbWl0MSA9IDExOwogICAgU2hlbmdEc2NSYyByYzsKICAgIGlmIChzaGVuZ19kc2NfY29tcHV0ZV9yYyhpbiwgJnJjKSAhPSAwKSByZXR1cm4gLTIyOwogICAgLy8gZHJtX2RzY19wcHNfcGF5bG9hZF9wYWNrCiAgICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwgMTI4OyArK2kpIG91dFtpXSA9IDA7CiAgICBvdXRbMF0gPSAodWludDhfdCkoaW4tPnZlcnNpb25fbWlub3IgfCBpbi0+dmVyc2lvbl9tYWpvciA8PCA0KTsKICAgIG91dFszXSA9ICh1aW50OF90KShyYy5saW5lX2J1Zl9kZXB0aCB8IHJjLmJwYyA8PCA0KTsKICAgIG91dFs0XSA9ICh1aW50OF90KSgoKHJjLmJwcCAmIDB4MzAwdSkgPj4gOCkgfCAxdSA8PCA0IC8qIGNvbnZlcnRfcmdiICovIHwgKGluLT5ibG9ja19wcmVkX2VuYWJsZSA/IDF1IDw8IDUgOiAwdSkpOwogICAgb3V0WzVdID0gKHVpbnQ4X3QpcmMuYnBwOwogICAgc2hlbmdfZHNjX2JlMTYob3V0ICsgNiwgaW4tPnBpY19oZWlnaHQpOwogICAgc2hlbmdfZHNjX2JlMTYob3V0ICsgOCwgaW4tPnBpY193aWR0aCk7CiAgICBzaGVuZ19kc2NfYmUxNihvdXQgKyAxMCwgaW4tPnNsaWNlX2hlaWdodCk7CiAgICBzaGVuZ19kc2NfYmUxNihvdXQgKyAxMiwgaW4tPnNsaWNlX3dpZHRoKTsKICAgIHNoZW5nX2RzY19iZTE2KG91dCArIDE0LCByYy5jaHVua19zaXplKTsKICAgIG91dFsxNl0gPSAodWludDhfdCkoKHJjLmluaXRpYWxfeG1pdF9kZWxheSAmIDB4MzAwdSkgPj4gOCk7CiAgICBvdXRbMTddID0gKHVpbnQ4X3QpcmMuaW5pdGlhbF94bWl0X2RlbGF5OwogICAgc2hlbmdfZHNjX2JlMTYob3V0ICsgMTgsIHJjLmluaXRpYWxfZGVjX2RlbGF5KTsKICAgIG91dFsyMV0gPSAodWludDhfdClyYy5pbml0aWFsX3NjYWxlX3ZhbHVlOwogICAgc2hlbmdfZHNjX2JlMTYob3V0ICsgMjIsIHJjLnNjYWxlX2luY3JlbWVudF9pbnRlcnZhbCk7CiAgICBvdXRbMjRdID0gKHVpbnQ4X3QpKChyYy5zY2FsZV9kZWNyZW1lbnRfaW50ZXJ2YWwgJiAweGYwMHUpID4+IDgpOwogICAgb3V0WzI1XSA9ICh1aW50OF90KXJjLnNjYWxlX2RlY3JlbWVudF9pbnRlcnZhbDsKICAgIG91dFsyN10gPSAodWludDhfdClyYy5maXJzdF9saW5lX2JwZ19vZmZzZXQ7CiAgICBzaGVuZ19kc2NfYmUxNihvdXQgKyAyOCwgcmMubmZsX2JwZ19vZmZzZXQpOwogICAgc2hlbmdfZHNjX2JlMTYob3V0ICsgMzAsIHJjLnNsaWNlX2JwZ19vZmZzZXQpOwogICAgc2hlbmdfZHNjX2JlMTYob3V0ICsgMzIsIHJjLmluaXRpYWxfb2Zmc2V0KTsKICAgIHNoZW5nX2RzY19iZTE2KG91dCArIDM0LCByYy5maW5hbF9vZmZzZXQpOwogICAgb3V0WzM2XSA9ICh1aW50OF90KWZsYXRuZXNzX21pbl9xcDsKICAgIG91dFszN10gPSAodWludDhfdClmbGF0bmVzc19tYXhfcXA7CiAgICBzaGVuZ19kc2NfYmUxNihvdXQgKyAzOCwgcmMucmNfbW9kZWxfc2l6ZSk7CiAgICBvdXRbNDBdID0gNjsgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIERTQ19SQ19FREdFX0ZBQ1RPUl9DT05TVAogICAgb3V0WzQxXSA9ICh1aW50OF90KXJjX3F1YW50X2luY3JfbGltaXQwOwogICAgb3V0WzQyXSA9ICh1aW50OF90KXJjX3F1YW50X2luY3JfbGltaXQxOwogICAgb3V0WzQzXSA9IDMgfCAzIDw8IDQ7ICAgICAgICAgICAgICAgICAgICAgICAvLyBEU0NfUkNfVEdUX09GRlNFVF9MT19DT05TVCB8IERTQ19SQ19UR1RfT0ZGU0VUX0hJX0NPTlNUIDw8IDQKICAgIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCAxNDsgKytpKSBvdXRbNDQgKyBpXSA9ICh1aW50OF90KShidWZfdGhyZXNoW2ldID4+IDYpOwogICAgZm9yICh1bnNpZ25lZCBpID0gMDsgaSA8IDE1OyArK2kpIHsKICAgICAgICBjb25zdCB1aW50MzJfdCB3b3JkID0gKHVpbnQzMl90KXJhbmdlc1tpXVswXSA8PCAxMSB8ICh1aW50MzJfdClyYW5nZXNbaV1bMV0gPDwgNiB8ICgodWludDMyX3QpKGludDMyX3QpcmFuZ2VzW2ldWzJdICYgMHgzZnUpOwogICAgICAgIHNoZW5nX2RzY19iZTE2KG91dCArIDU4ICsgMiAqIGksIHdvcmQpOwogICAgfQogICAgcmV0dXJuIDA7Cn0KCi8vIFBhY2tzIE5vdmF0ZWsgTlQzNjUzMkUgcGFnZS0weDEwIERTQyBSQyByZWdpc3RlcnMgMHg5MSAoY29tbWFuZCArIDE2IHBheWxvYWQgYnl0ZXMpIGFuZCAweDkyIChjb21tYW5kICsgMiBwYXlsb2FkIGJ5dGVzKQovLyBkaXJlY3RseSBmcm9tIHRoZSBjb21wdXRlZCBEU0MgcmF0ZS1jb250cm9sIHBhcmFtZXRlcnMuIFJldHVybnMgMCBvciAtMjIuCnN0YXRpYyBpbmxpbmUgaW50IHNoZW5nX2RzY19udDM2NTMyZV9yZWdzKGNvbnN0IFNoZW5nRHNjSW5wdXQgKmluLCB1aW50OF90IHJlZzkxWzE3XSwgdWludDhfdCByZWc5MlszXSkKewogICAgU2hlbmdEc2NSYyByYzsKICAgIGlmIChzaGVuZ19kc2NfY29tcHV0ZV9yYyhpbiwgJnJjKSAhPSAwKSByZXR1cm4gLTIyOwogICAgaWYgKHJjLmZpcnN0X2xpbmVfYnBnX29mZnNldCA+IDE1dSB8fCByYy5pbml0aWFsX3htaXRfZGVsYXkgPiAweGZmZnUpIHJldHVybiAtMjI7CiAgICByZWc5MVswXSA9IDB4OTF1OwogICAgcmVnOTFbMV0gPSAodWludDhfdCkoKHJjLmJwYyA8PCA0KSB8IChyYy5saW5lX2J1Zl9kZXB0aCAmIDB4ZnUpKTsKICAgIHJlZzkxWzJdID0gKHVpbnQ4X3QpKChpbi0+YmxvY2tfcHJlZF9lbmFibGUgPyAweDIwdSA6IDB1KSB8ICgocmMuYnBwID4+IDQpICYgMHhmdSkpOwogICAgc2hlbmdfZHNjX2JlMTYocmVnOTEgKyAzLCBpbi0+c2xpY2VfaGVpZ2h0KTsKICAgIHJlZzkxWzVdID0gKHVpbnQ4X3QpKChyYy5maXJzdF9saW5lX2JwZ19vZmZzZXQgPDwgNCkgfCAoKHJjLmluaXRpYWxfeG1pdF9kZWxheSA+PiA4KSAmIDB4ZnUpKTsKICAgIHJlZzkxWzZdID0gKHVpbnQ4X3QpKHJjLmluaXRpYWxfeG1pdF9kZWxheSAmIDB4ZmZ1KTsKICAgIHNoZW5nX2RzY19iZTE2KHJlZzkxICsgNywgcmMuaW5pdGlhbF9kZWNfZGVsYXkpOwogICAgc2hlbmdfZHNjX2JlMTYocmVnOTEgKyA5LCByYy5zY2FsZV9pbmNyZW1lbnRfaW50ZXJ2YWwpOwogICAgc2hlbmdfZHNjX2JlMTYocmVnOTEgKyAxMSwgcmMuc2NhbGVfZGVjcmVtZW50X2ludGVydmFsKTsKICAgIHNoZW5nX2RzY19iZTE2KHJlZzkxICsgMTMsIHJjLm5mbF9icGdfb2Zmc2V0KTsKICAgIHNoZW5nX2RzY19iZTE2KHJlZzkxICsgMTUsIHJjLnNsaWNlX2JwZ19vZmZzZXQpOwogICAgcmVnOTJbMF0gPSAweDkydTsKICAgIHNoZW5nX2RzY19iZTE2KHJlZzkyICsgMSwgcmMuZmluYWxfb2Zmc2V0KTsKICAgIHJldHVybiAwOwp9CgojaWZkZWYgX19jcGx1c3BsdXMKfQojZW5kaWYKI2VuZGlmCg==
+// SPDX-License-Identifier: MIT
+// The VESA DSC picture parameter set (PPS) a panel takes after its reset, computed and packed as Linux's drm_dsc_helper.c does for the
+// configurations msm's dsi_populate_dsc_params gives it: DSC 1.1 pre-SCR rate control, RGB input converted, no VBR, no 4:2:2.
+// Only the 8 bpc / 8 bpp rate-control set is carried (sheng's NT36532E); other inputs return -22. Pure C, host-tested by
+// tests/panel_power_host.c.
+//
+// Adapted from drivers/gpu/drm/display/drm_dsc_helper.c and include/drm/display/drm_dsc.h (ianchb/sm8550-mainline @ 42f3b40c):
+// Copyright (C) 2018 Intel Corp.
+//
+// Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files
+// (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge,
+// publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so,
+// subject to the following conditions:
+//
+// The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+//
+// THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+// MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR
+// ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH
+// THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+#ifndef SHENG_DSC_PPS_H
+#define SHENG_DSC_PPS_H
+#include <stdint.h>
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+typedef struct {
+    uint8_t version_major, version_minor, bits_per_component, block_pred_enable;
+    uint8_t first_line_bpg_offset;   // 0 uses DSC 1.1 pre-SCR default (12); 13 matches DPU DSIDSCProfileID=4
+    uint16_t bits_per_pixel;         // in 1/16 bit (8 bpp is 128)
+    uint16_t pic_width, pic_height, slice_width, slice_height;
+} ShengDscInput;
+
+typedef struct {
+    uint32_t bpc, bpp, rc_model_size, line_buf_depth;
+    uint32_t initial_xmit_delay, first_line_bpg_offset, initial_offset;
+    uint32_t initial_scale_value, chunk_size, scale_decrement_interval;
+    uint32_t final_offset, nfl_bpg_offset, slice_bpg_offset;
+    uint32_t scale_increment_interval, initial_dec_delay;
+} ShengDscRc;
+
+static inline uint32_t sheng_dsc_div_up(uint32_t a, uint32_t b) {return (a + b - 1) / b;}
+static inline void sheng_dsc_be16(uint8_t *p, uint32_t v) {p[0] = (uint8_t)(v >> 8); p[1] = (uint8_t)v;}
+
+static inline int sheng_dsc_compute_rc(const ShengDscInput *in, ShengDscRc *rc)
+{
+    if (in->bits_per_component != 8 || in->bits_per_pixel != 8u << 4 || !in->slice_width || in->slice_height < 2) return -22;
+    const uint32_t bpc = 8, bpp = in->bits_per_pixel, rc_model_size = 8192, mux_word_size = 48;
+    const uint32_t initial_xmit_delay = 512, initial_offset = 6144;
+    const uint32_t first_line_bpg_offset = in->first_line_bpg_offset ? in->first_line_bpg_offset : 12u;
+    const uint32_t line_buf_depth = bpc + 1;
+    uint32_t initial_scale_value = 8 * rc_model_size / (rc_model_size - initial_offset);   // drm_dsc_initial_scale_value
+    // drm_dsc_compute_rc_parameters
+    const uint32_t groups_per_line = sheng_dsc_div_up(in->slice_width, 3);
+    const uint32_t chunk_size = sheng_dsc_div_up((uint32_t)in->slice_width * bpp, 8 * 16);
+    uint32_t num_extra_mux_bits = 3 * (mux_word_size + (4 * bpc + 4) - 2);   // convert_rgb
+    const uint32_t slice_bits = 8 * chunk_size * in->slice_height;
+    while (num_extra_mux_bits > 0 && (slice_bits - num_extra_mux_bits) % mux_word_size) num_extra_mux_bits--;
+    if (groups_per_line < initial_scale_value - 8) initial_scale_value = groups_per_line + 8;
+    const uint32_t scale_decrement_interval = initial_scale_value > 8 ? groups_per_line / (initial_scale_value - 8) : 4095;
+    const uint32_t final_offset = rc_model_size - (initial_xmit_delay * bpp + 8) / 16 + num_extra_mux_bits;
+    if (final_offset >= rc_model_size) return -22;
+    const uint32_t final_scale = (rc_model_size * 8) / (rc_model_size - final_offset);
+    const uint32_t nfl_bpg_offset = sheng_dsc_div_up(first_line_bpg_offset << 11, in->slice_height - 1u);
+    const uint32_t groups_total = groups_per_line * in->slice_height;
+    const uint32_t slice_bpg_offset = sheng_dsc_div_up((rc_model_size - initial_offset + num_extra_mux_bits) << 11, groups_total);
+    const uint32_t scale_increment_interval =
+        final_scale > 9 ? (final_offset * (1u << 11)) / ((nfl_bpg_offset + slice_bpg_offset) * (final_scale - 9)) : 0;
+    const uint32_t rbs_min = rc_model_size - initial_offset + sheng_dsc_div_up(initial_xmit_delay * bpp, 16) +
+                             groups_per_line * first_line_bpg_offset;
+    const uint32_t hrd_delay = sheng_dsc_div_up(rbs_min * 16, bpp);
+    const uint32_t initial_dec_delay = hrd_delay - initial_xmit_delay;
+    rc->bpc = bpc;
+    rc->bpp = bpp;
+    rc->rc_model_size = rc_model_size;
+    rc->line_buf_depth = line_buf_depth;
+    rc->initial_xmit_delay = initial_xmit_delay;
+    rc->first_line_bpg_offset = first_line_bpg_offset;
+    rc->initial_offset = initial_offset;
+    rc->initial_scale_value = initial_scale_value;
+    rc->chunk_size = chunk_size;
+    rc->scale_decrement_interval = scale_decrement_interval;
+    rc->final_offset = final_offset;
+    rc->nfl_bpg_offset = nfl_bpg_offset;
+    rc->slice_bpg_offset = slice_bpg_offset;
+    rc->scale_increment_interval = scale_increment_interval;
+    rc->initial_dec_delay = initial_dec_delay;
+    return 0;
+}
+
+// Returns 0 with the 128 PPS bytes in out, or -22 (an input this table set does not carry, or a rate model that does not fit).
+static inline int sheng_dsc_pps(const ShengDscInput *in, uint8_t out[128])
+{
+    // drm_dsc_helper.c rc_parameters_pre_scr, bpp 8 / bpc 8: {range_min_qp, range_max_qp, range_bpg_offset}
+    static const int8_t ranges[15][3] = {{0, 4, 2}, {0, 4, 0}, {1, 5, 0}, {1, 6, -2}, {3, 7, -4}, {3, 7, -6}, {3, 7, -8}, {3, 8, -8},
+                                         {3, 9, -8}, {3, 10, -10}, {5, 11, -10}, {5, 12, -12}, {5, 13, -12}, {7, 13, -12},
+                                         {13, 15, -12}};
+    // drm_dsc_rc_buf_thresh (DSC 1.11), stored >> 6
+    static const uint16_t buf_thresh[14] = {896, 1792, 2688, 3584, 4480, 5376, 6272, 6720, 7168, 7616, 7744, 7872, 8000, 8064};
+    const uint32_t flatness_min_qp = 3, flatness_max_qp = 12, rc_quant_incr_limit0 = 11, rc_quant_incr_limit1 = 11;
+    ShengDscRc rc;
+    if (sheng_dsc_compute_rc(in, &rc) != 0) return -22;
+    // drm_dsc_pps_payload_pack
+    for (unsigned i = 0; i < 128; ++i) out[i] = 0;
+    out[0] = (uint8_t)(in->version_minor | in->version_major << 4);
+    out[3] = (uint8_t)(rc.line_buf_depth | rc.bpc << 4);
+    out[4] = (uint8_t)(((rc.bpp & 0x300u) >> 8) | 1u << 4 /* convert_rgb */ | (in->block_pred_enable ? 1u << 5 : 0u));
+    out[5] = (uint8_t)rc.bpp;
+    sheng_dsc_be16(out + 6, in->pic_height);
+    sheng_dsc_be16(out + 8, in->pic_width);
+    sheng_dsc_be16(out + 10, in->slice_height);
+    sheng_dsc_be16(out + 12, in->slice_width);
+    sheng_dsc_be16(out + 14, rc.chunk_size);
+    out[16] = (uint8_t)((rc.initial_xmit_delay & 0x300u) >> 8);
+    out[17] = (uint8_t)rc.initial_xmit_delay;
+    sheng_dsc_be16(out + 18, rc.initial_dec_delay);
+    out[21] = (uint8_t)rc.initial_scale_value;
+    sheng_dsc_be16(out + 22, rc.scale_increment_interval);
+    out[24] = (uint8_t)((rc.scale_decrement_interval & 0xf00u) >> 8);
+    out[25] = (uint8_t)rc.scale_decrement_interval;
+    out[27] = (uint8_t)rc.first_line_bpg_offset;
+    sheng_dsc_be16(out + 28, rc.nfl_bpg_offset);
+    sheng_dsc_be16(out + 30, rc.slice_bpg_offset);
+    sheng_dsc_be16(out + 32, rc.initial_offset);
+    sheng_dsc_be16(out + 34, rc.final_offset);
+    out[36] = (uint8_t)flatness_min_qp;
+    out[37] = (uint8_t)flatness_max_qp;
+    sheng_dsc_be16(out + 38, rc.rc_model_size);
+    out[40] = 6;                                // DSC_RC_EDGE_FACTOR_CONST
+    out[41] = (uint8_t)rc_quant_incr_limit0;
+    out[42] = (uint8_t)rc_quant_incr_limit1;
+    out[43] = 3 | 3 << 4;                       // DSC_RC_TGT_OFFSET_LO_CONST | DSC_RC_TGT_OFFSET_HI_CONST << 4
+    for (unsigned i = 0; i < 14; ++i) out[44 + i] = (uint8_t)(buf_thresh[i] >> 6);
+    for (unsigned i = 0; i < 15; ++i) {
+        const uint32_t word = (uint32_t)ranges[i][0] << 11 | (uint32_t)ranges[i][1] << 6 | ((uint32_t)(int32_t)ranges[i][2] & 0x3fu);
+        sheng_dsc_be16(out + 58 + 2 * i, word);
+    }
+    return 0;
+}
+
+// Packs Novatek NT36532E page-0x10 DSC RC registers 0x91 (command + 16 payload bytes) and 0x92 (command + 2 payload bytes)
+// directly from the computed DSC rate-control parameters. Returns 0 or -22.
+static inline int sheng_dsc_nt36532e_regs(const ShengDscInput *in, uint8_t reg91[17], uint8_t reg92[3])
+{
+    ShengDscRc rc;
+    if (sheng_dsc_compute_rc(in, &rc) != 0) return -22;
+    if (rc.first_line_bpg_offset > 15u || rc.initial_xmit_delay > 0xfffu) return -22;
+    reg91[0] = 0x91u;
+    reg91[1] = (uint8_t)((rc.bpc << 4) | (rc.line_buf_depth & 0xfu));
+    reg91[2] = (uint8_t)((in->block_pred_enable ? 0x20u : 0u) | ((rc.bpp >> 4) & 0xfu));
+    sheng_dsc_be16(reg91 + 3, in->slice_height);
+    reg91[5] = (uint8_t)((rc.first_line_bpg_offset << 4) | ((rc.initial_xmit_delay >> 8) & 0xfu));
+    reg91[6] = (uint8_t)(rc.initial_xmit_delay & 0xffu);
+    sheng_dsc_be16(reg91 + 7, rc.initial_dec_delay);
+    sheng_dsc_be16(reg91 + 9, rc.scale_increment_interval);
+    sheng_dsc_be16(reg91 + 11, rc.scale_decrement_interval);
+    sheng_dsc_be16(reg91 + 13, rc.nfl_bpg_offset);
+    sheng_dsc_be16(reg91 + 15, rc.slice_bpg_offset);
+    reg92[0] = 0x92u;
+    sheng_dsc_be16(reg92 + 1, rc.final_offset);
+    return 0;
+}
+
+#ifdef __cplusplus
+}
+#endif
+#endif

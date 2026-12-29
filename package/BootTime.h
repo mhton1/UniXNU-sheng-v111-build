@@ -1,1 +1,12 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVAojaWZuZGVmIFNIRU5HX0JPT1RfVElNRV9ICiNkZWZpbmUgU0hFTkdfQk9PVF9USU1FX0gKI2luY2x1ZGUgPGtlcm4vY2xvY2suaD4Kc3RhdGljIGlubGluZSB1aW50NjRfdCBib290X21hY2hfbnModWludDY0X3QgdGlja3MpIHsKICB1aW50NjRfdCBucyA9IDA7CiAgYWJzb2x1dGV0aW1lX3RvX25hbm9zZWNvbmRzKHRpY2tzLCAmbnMpOwogIHJldHVybiBuczsKfQpzdGF0aWMgaW5saW5lIHVpbnQ2NF90IGJvb3RfbWFjaF91cyh1aW50NjRfdCB0aWNrcykge3JldHVybiBib290X21hY2hfbnModGlja3MpIC8gMTAwMDt9CnN0YXRpYyBpbmxpbmUgdWludDY0X3QgYm9vdF9tYWNoX21zKHVpbnQ2NF90IHRpY2tzKSB7cmV0dXJuIGJvb3RfbWFjaF9ucyh0aWNrcykgLyAxMDAwMDAwO30KI2VuZGlmCg==
+// SPDX-License-Identifier: MIT
+#ifndef SHENG_BOOT_TIME_H
+#define SHENG_BOOT_TIME_H
+#include <kern/clock.h>
+static inline uint64_t boot_mach_ns(uint64_t ticks) {
+  uint64_t ns = 0;
+  absolutetime_to_nanoseconds(ticks, &ns);
+  return ns;
+}
+static inline uint64_t boot_mach_us(uint64_t ticks) {return boot_mach_ns(ticks) / 1000;}
+static inline uint64_t boot_mach_ms(uint64_t ticks) {return boot_mach_ns(ticks) / 1000000;}
+#endif

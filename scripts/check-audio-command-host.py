@@ -1,1 +1,45 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJIb3N0IGNoZWNrcyBvZiB0aGUgcHJvZHVjdGlvbiBBdWRpb1Byb2JlIHJlY2VpdmUgYW5kIGNvbW1hbmQgZnVuY3Rpb25zLiBObyBkZXZpY2UgSS9PLiIiIgppbXBvcnQgb3MKaW1wb3J0IHN1YnByb2Nlc3MKaW1wb3J0IHRlbXBmaWxlCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdClBBQ0tBR0UgPSBST09UIC8gJ2tpdHMvc2hlbmcnIGlmIChST09UIC8gJ2tpdHMvc2hlbmcnKS5pc19kaXIoKSBlbHNlIFJPT1QgLyAncGFja2FnZScKc291cmNlID0gKFBBQ0tBR0UgLyAnQXVkaW9Qcm9iZS5jcHAnKS5yZWFkX3RleHQoKQoKCmRlZiBmdW5jdGlvbihzaWduYXR1cmUpOgogICAgc3RhcnQgPSBzb3VyY2UuaW5kZXgoc2lnbmF0dXJlKQogICAgb3BlbmluZyA9IHNvdXJjZS5pbmRleCgneycsIHN0YXJ0KQogICAgZGVwdGggPSAxCiAgICBlbmQgPSBvcGVuaW5nICsgMQogICAgd2hpbGUgZGVwdGg6CiAgICAgICAgaWYgc291cmNlW2VuZF0gPT0gJ3snOgogICAgICAgICAgICBkZXB0aCArPSAxCiAgICAgICAgZWxpZiBzb3VyY2VbZW5kXSA9PSAnfSc6CiAgICAgICAgICAgIGRlcHRoIC09IDEKICAgICAgICBlbmQgKz0gMQogICAgcmV0dXJuIHNvdXJjZVtzdGFydDplbmRdCgoKc2lnbmF0dXJlcyA9ICgndm9pZCBkc3BSZWNlaXZlKCcsICdib29sIG5leHRBbnN3ZXIoJywgJ3VpbnQzMl90IG5leHRUb2tlbignLCAnYm9vbCBzZW5kKCcsICdib29sIGV4Y2hhbmdlKCcsICdib29sIGNvbW1hbmQoJywgJ2ludCBxdWVyeU1vZHVsZVZlcnNpb24oJywgJ2Jvb2wgZHNwUmVhZHkoJykKd2l0aCB0ZW1wZmlsZS5UZW1wb3JhcnlEaXJlY3RvcnkoKSBhcyB0bXA6CiAgICBvdXQgPSBQYXRoKHRtcCkKICAgIChvdXQgLyAnYXVkaW8tY29tbWFuZC1wcm9kdWN0aW9uLmluYycpLndyaXRlX3RleHQoJ1xuXG4nLmpvaW4oZnVuY3Rpb24ocykgZm9yIHMgaW4gc2lnbmF0dXJlcykgKyAnXG4nKQogICAgb2JqZWN0cyA9IFtdCiAgICBjb21tb24gPSBbJy1XYWxsJywgJy1XZXh0cmEnLCAnLVdlcnJvcicsICctTzEnLCAnLWcnLCAnLWZzYW5pdGl6ZT1hZGRyZXNzLHVuZGVmaW5lZCcsICctSScsIHN0cihQQUNLQUdFKV0KICAgIGZvciBuYW1lIGluICgnU2hlbmdHcHInLCAnU2hlbmdBdWRpb1JlYWNoJyk6CiAgICAgICAgb2JqID0gb3V0IC8gKG5hbWUgKyAnLm8nKQogICAgICAgIHN1YnByb2Nlc3MucnVuKFsnY2MnLCAnLXN0ZD1jMTEnLCAqY29tbW9uLCAnLWMnLCBzdHIoUEFDS0FHRSAvIChuYW1lICsgJy5jJykpLCAnLW8nLCBzdHIob2JqKV0sIGNoZWNrPVRydWUpCiAgICAgICAgb2JqZWN0cy5hcHBlbmQoc3RyKG9iaikpCiAgICBleGUgPSBvdXQgLyAnYXVkaW8tY29tbWFuZC1ob3N0JwogICAgc3VicHJvY2Vzcy5ydW4oWydjKysnLCAnLXN0ZD1jKysxNycsICpjb21tb24sICctSScsIHN0cihvdXQpLCBzdHIoUEFDS0FHRSAvICd0ZXN0cy9hdWRpb19jb21tYW5kX2hvc3QuY3BwJyksICpvYmplY3RzLAogICAgICAgICAgICAgICAgICAgICctbycsIHN0cihleGUpXSwgY2hlY2s9VHJ1ZSkKICAgIHJlc3VsdCA9IHN1YnByb2Nlc3MucnVuKFtzdHIoZXhlKV0sIGNhcHR1cmVfb3V0cHV0PVRydWUsIHRleHQ9VHJ1ZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGVudj17Kipvcy5lbnZpcm9uLCAnQVNBTl9PUFRJT05TJzogJ2RldGVjdF9sZWFrcz0wJywgJ1VCU0FOX09QVElPTlMnOiAnaGFsdF9vbl9lcnJvcj0xJ30pCnByaW50KHJlc3VsdC5zdGRvdXQuc3RyaXAoKSkKaWYgcmVzdWx0LnN0ZGVycjoKICAgIHByaW50KHJlc3VsdC5zdGRlcnIsIGVuZD0nJykKcmFpc2UgU3lzdGVtRXhpdCgwIGlmIHJlc3VsdC5yZXR1cm5jb2RlID09IDAgYW5kIHJlc3VsdC5zdGRvdXQuc3RhcnRzd2l0aCgnUEFTUycpIGVsc2UgMSkK
+#!/usr/bin/env python3
+"""Host checks of the production AudioProbe receive and command functions. No device I/O."""
+import os
+import subprocess
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+PACKAGE = ROOT / 'kits/sheng' if (ROOT / 'kits/sheng').is_dir() else ROOT / 'package'
+source = (PACKAGE / 'AudioProbe.cpp').read_text()
+
+
+def function(signature):
+    start = source.index(signature)
+    opening = source.index('{', start)
+    depth = 1
+    end = opening + 1
+    while depth:
+        if source[end] == '{':
+            depth += 1
+        elif source[end] == '}':
+            depth -= 1
+        end += 1
+    return source[start:end]
+
+
+signatures = ('void dspReceive(', 'bool nextAnswer(', 'uint32_t nextToken(', 'bool send(', 'bool exchange(', 'bool command(', 'int queryModuleVersion(', 'bool dspReady(')
+with tempfile.TemporaryDirectory() as tmp:
+    out = Path(tmp)
+    (out / 'audio-command-production.inc').write_text('\n\n'.join(function(s) for s in signatures) + '\n')
+    objects = []
+    common = ['-Wall', '-Wextra', '-Werror', '-O1', '-g', '-fsanitize=address,undefined', '-I', str(PACKAGE)]
+    for name in ('ShengGpr', 'ShengAudioReach'):
+        obj = out / (name + '.o')
+        subprocess.run(['cc', '-std=c11', *common, '-c', str(PACKAGE / (name + '.c')), '-o', str(obj)], check=True)
+        objects.append(str(obj))
+    exe = out / 'audio-command-host'
+    subprocess.run(['c++', '-std=c++17', *common, '-I', str(out), str(PACKAGE / 'tests/audio_command_host.cpp'), *objects,
+                    '-o', str(exe)], check=True)
+    result = subprocess.run([str(exe)], capture_output=True, text=True,
+                            env={**os.environ, 'ASAN_OPTIONS': 'detect_leaks=0', 'UBSAN_OPTIONS': 'halt_on_error=1'})
+print(result.stdout.strip())
+if result.stderr:
+    print(result.stderr, end='')
+raise SystemExit(0 if result.returncode == 0 and result.stdout.startswith('PASS') else 1)

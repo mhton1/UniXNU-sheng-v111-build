@@ -1,1 +1,208 @@
-I2luY2x1ZGUgPGNlcnJubz4KI2luY2x1ZGUgPGNsaW1pdHM+CiNpbmNsdWRlIDxjc3RkZGVmPgojaW5jbHVkZSA8Y3N0ZGludD4KI2luY2x1ZGUgPGNzdGRpbz4KI2luY2x1ZGUgPGNzdGRsaWI+CiNpbmNsdWRlIDxjc3RyaW5nPgojaW5jbHVkZSA8aW5pdGlhbGl6ZXJfbGlzdD4KCiNkZWZpbmUgQ0hFQ0soeCkgZG8geyBpZiAoISh4KSkgeyBmcHJpbnRmKHN0ZGVyciwgIiVzOiVkOiAlc1xuIiwgX19GSUxFX18sIF9fTElORV9fLCAjeCk7IGV4aXQoMSk7IH0gfSB3aGlsZSAoMCkKCnN0cnVjdCBQYWNrZXQgewogICAgc2l6ZV90IGxlbmd0aDsKICAgIGludCAqcmVsZWFzZXM7CiAgICB1aW50MzJfdCBjc3VtX3JlcTsKICAgIHVpbnQ4X3QgZGF0YVsyMDAxXTsKfTsKdXNpbmcgbWJ1Zl90ID0gUGFja2V0ICo7CnVzaW5nIGlmbmV0X3QgPSBpbnQgKjsKdXNpbmcgZXJybm9fdCA9IGludDsKdXNpbmcgVUludDMyID0gdW5zaWduZWQ7CnVzaW5nIG1idWZfY3N1bV9yZXF1ZXN0X2ZsYWdzX3QgPSB1aW50MzJfdDsKZW51bSB7CiAgICBNQlVGX0NTVU1fUkVRX1RDUCAgICAgPSAweDAwMDIsCiAgICBNQlVGX0NTVU1fUkVRX1VEUCAgICAgPSAweDAwMDQsCiAgICBNQlVGX0NTVU1fUkVRX1RDUElQVjYgPSAweDAwMjAsCiAgICBNQlVGX0NTVU1fUkVRX1VEUElQVjYgPSAweDAwNDAsCn07CmVudW0gewogICAgTldfQ1NVTV9SWF9WQUxJRCA9IDF1IDw8IDAsCiAgICBOV19DU1VNX1RYX1RDUDQgID0gMXUgPDwgMSwKICAgIE5XX0NTVU1fVFhfVURQNCAgPSAxdSA8PCAyLAogICAgTldfQ1NVTV9UWF9UQ1A2ICA9IDF1IDw8IDMsCiAgICBOV19DU1VNX1RYX1VEUDYgID0gMXUgPDwgNCwKfTsKCnN0YXRpYyB1bnNpZ25lZCBwYWNrZXRzLCBieXRlcywgZXJyb3JzLCB3YWtlcywgc3VibWlzc2lvbnMsIGJwZl9vdXRfdGFwczsKc3RhdGljIGludCB0eF9yZXN1bHQ7CnN0YXRpYyBpbnQgbmV4dF93YWtlX25lZWRlZCA9IDE7CnN0YXRpYyB1aW50MzJfdCBsYXN0X3R4X2NzdW1fZmxhZ3M7CnN0YXRpYyBib29sIGdId0NzdW0gPSB0cnVlOwpzdGF0aWMgbWJ1Zl90IHF1ZXVlZDsKc3RhdGljIHZvaWQgKCpxdWV1ZWRfcmVsZWFzZSkodm9pZCAqKTsKc3RhdGljIHVpbnQzMl90IGdUeFJlZnVzZWQ7CnN0YXRpYyBpbnQgaW50ZXJmYWNlX3ZhbHVlOwpzdGF0aWMgaWZuZXRfdCBnSWYgPSAmaW50ZXJmYWNlX3ZhbHVlOwplbnVtIHsgRExUX0VOMTBNQiA9IDEgfTsKCnN0YXRpYyBzaXplX3QgbWJ1Zl9wa3RoZHJfbGVuKG1idWZfdCBwYWNrZXQpIHsgcmV0dXJuIHBhY2tldC0+bGVuZ3RoOyB9CnN0YXRpYyBzaXplX3QgbWJ1Zl9sZW4obWJ1Zl90IHBhY2tldCkgeyByZXR1cm4gcGFja2V0LT5sZW5ndGg7IH0Kc3RhdGljIHZvaWQgKm1idWZfZGF0YShtYnVmX3QgcGFja2V0KSB7IHJldHVybiBwYWNrZXQtPmRhdGE7IH0Kc3RhdGljIGVycm5vX3QgbWJ1Zl9nZXRfY3N1bV9yZXF1ZXN0ZWQobWJ1Zl90IHBhY2tldCwgbWJ1Zl9jc3VtX3JlcXVlc3RfZmxhZ3NfdCAqcmVxdWVzdCwgdWludDMyX3QgKnZhbHVlKSB7CiAgICBpZiAocmVxdWVzdCkgKnJlcXVlc3QgPSBwYWNrZXQtPmNzdW1fcmVxOwogICAgaWYgKHZhbHVlKSAqdmFsdWUgPSAwOwogICAgcmV0dXJuIDA7Cn0Kc3RhdGljIGludCBtYnVmX2NvcHlkYXRhKG1idWZfdCBwYWNrZXQsIHNpemVfdCBvZmZzZXQsIHNpemVfdCBsZW5ndGgsIHZvaWQgKmRlc3RpbmF0aW9uKSB7CiAgICBtZW1jcHkoZGVzdGluYXRpb24sIHBhY2tldC0+ZGF0YSArIG9mZnNldCwgbGVuZ3RoKTsKICAgIHJldHVybiAwOwp9CnN0YXRpYyB2b2lkIG1idWZfZnJlZW0obWJ1Zl90IHBhY2tldCkgeyArKypwYWNrZXQtPnJlbGVhc2VzOyBkZWxldGUgcGFja2V0OyB9CnN0YXRpYyB2b2lkIG5vdGVfZnJhbWUoY29uc3QgdWludDhfdCAqLCBzaXplX3QsIGJvb2wpIHt9CnN0YXRpYyB2b2lkIG5vdGVfcGFja2V0KG1idWZfdCwgc2l6ZV90LCBpbnQgKCopKHZvaWQgKiwgc2l6ZV90LCB2b2lkICosIHNpemVfdCksIGJvb2wpIHt9CnN0YXRpYyB2b2lkIGxvZyhpbnQsIGNvbnN0IGNoYXIgKikge30Kc3RhdGljIHZvaWQgc2hlbmdfd2lmaV93YWtlKCkgeyArK3dha2VzOyB9CltbbWF5YmVfdW51c2VkXV0gc3RhdGljIHZvaWQgYnBmX3RhcF9vdXQoaWZuZXRfdCBpbnRlcmZhY2UsIHVpbnQzMl90IGRsdCwgbWJ1Zl90IHBhY2tldCwgdm9pZCAqaGRyLCBzaXplX3QgaGxlbikgewogICAgQ0hFQ0soaW50ZXJmYWNlICE9IG51bGxwdHIgJiYgZGx0ID09IERMVF9FTjEwTUIgJiYgcGFja2V0ICE9IG51bGxwdHIgJiYgaGRyID09IG51bGxwdHIgJiYgaGxlbiA9PSAwKTsKICAgIENIRUNLKHBhY2tldC0+bGVuZ3RoID49IDE0ICYmIHBhY2tldC0+bGVuZ3RoIDw9IDIwMDApOwogICAgKyticGZfb3V0X3RhcHM7Cn0Kc3RhdGljIHZvaWQgaWZuZXRfc3RhdF9pbmNyZW1lbnRfb3V0KGlmbmV0X3QgaW50ZXJmYWNlLCB1aW50MzJfdCBjb3VudCwgdWludDMyX3QgbGVuZ3RoLCB1aW50MzJfdCBmYWlsdXJlcykgewogICAgQ0hFQ0soaW50ZXJmYWNlICE9IG51bGxwdHIpOwogICAgcGFja2V0cyArPSBjb3VudDsKICAgIGJ5dGVzICs9IGxlbmd0aDsKICAgIGVycm9ycyArPSBmYWlsdXJlczsKfQpzdGF0aWMgaW50IG53X3dpZmlfdHhfcGFja2V0X2V4KHZvaWQgKmNvbnRleHQsIHNpemVfdCwgaW50ICgqKSh2b2lkICosIHNpemVfdCwgdm9pZCAqLCBzaXplX3QpLCB2b2lkICgqcmVsZWFzZSkodm9pZCAqKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB1aW50MzJfdCBjc3VtX2ZsYWdzLCBpbnQgKndha2VfbmVlZGVkKSB7CiAgICArK3N1Ym1pc3Npb25zOwogICAgbGFzdF90eF9jc3VtX2ZsYWdzID0gY3N1bV9mbGFnczsKICAgIGlmICh3YWtlX25lZWRlZCkgKndha2VfbmVlZGVkID0gdHhfcmVzdWx0ID8gMCA6IG5leHRfd2FrZV9uZWVkZWQ7CiAgICBpZiAodHhfcmVzdWx0KSByZXR1cm4gdHhfcmVzdWx0OwogICAgcXVldWVkID0gc3RhdGljX2Nhc3Q8bWJ1Zl90Pihjb250ZXh0KTsKICAgIHF1ZXVlZF9yZWxlYXNlID0gcmVsZWFzZTsKICAgIHJldHVybiAwOwp9CgovLyBTaW11bGF0ZSBEYXJ3aW4vWE5VIGVycm5vIG51bWJlcnMgKEVOT0JVRlMgaXMgNTUgb24gRGFyd2luIHZzIDEwNSBvbiBMaW51eCkgdG8gcHJvdmUgTGludXgtPkRhcndpbiBtYXBwaW5nLgojdW5kZWYgRU5PTUVNCiN1bmRlZiBFSU5WQUwKI3VuZGVmIEVOT0JVRlMKI2RlZmluZSBFTk9NRU0gMTIKI2RlZmluZSBFSU5WQUwgMjIKI2RlZmluZSBFTk9CVUZTIDU1CgojZGVmaW5lIFNIRU5HX1dJRklfVFhfSE9TVF9URVNUCiNpbmNsdWRlICIuLi9XaWZpTmV0LmNwcCIKCnN0YXRpYyBpbnQgZXRoZXJuZXRfb3V0cHV0KG1idWZfdCBwYWNrZXQpIHsgcmV0dXJuIGlmX291dHB1dChnSWYsIHBhY2tldCk7IH0Kc3RhdGljIGludCAoKnZvbGF0aWxlIGdXaWZpT3V0cHV0KShtYnVmX3QpOwpzdGF0aWMgY29uc3RleHByIFVJbnQzMiBrSU9SZXR1cm5PdXRwdXRTdWNjZXNzID0gMDsKc3RhdGljIGNvbnN0ZXhwciBVSW50MzIga0lPUmV0dXJuT3V0cHV0RHJvcHBlZCA9IDE7CnN0cnVjdCBDb250cm9sbGVyIHsKICAgIHZpcnR1YWwgfkNvbnRyb2xsZXIoKSA9IGRlZmF1bHQ7CiAgICB2aXJ0dWFsIFVJbnQzMiBvdXRwdXRQYWNrZXQobWJ1Zl90LCB2b2lkICopID0gMDsKfTsKc3RydWN0IFNoZW5nRXRoZXJuZXQgOiBDb250cm9sbGVyIHsKICAgIHZvaWQgZnJlZVBhY2tldChtYnVmX3QgcGFja2V0KSB7IG1idWZfZnJlZW0ocGFja2V0KTsgfQojaW5jbHVkZSAiLi4vU2hlbmdFdGhlcm5ldC5jcHAiCn07CgpzdGF0aWMgbWJ1Zl90IG1ha2VfcGFja2V0KHNpemVfdCBsZW5ndGgsIGludCAqcmVsZWFzZXMsIHVpbnQzMl90IGNzdW1fcmVxID0gMCkgewogICAgcmV0dXJuIG5ldyBQYWNrZXR7bGVuZ3RoLCByZWxlYXNlcywgY3N1bV9yZXEsIHt9fTsKfQoKaW50IG1haW4oKSB7CiAgICBTaGVuZ0V0aGVybmV0IGNvbnRyb2xsZXI7CiAgICBnV2lmaU91dHB1dCA9IGV0aGVybmV0X291dHB1dDsKICAgIGludCByZWxlYXNlcyA9IDA7CiAgICBVSW50MzIgb3V0ID0gY29udHJvbGxlci5vdXRwdXRQYWNrZXQobWFrZV9wYWNrZXQoNjAsICZyZWxlYXNlcyksIG51bGxwdHIpOwogICAgQ0hFQ0sob3V0ID09IGtJT1JldHVybk91dHB1dFN1Y2Nlc3MpOwogICAgQ0hFQ0socmVsZWFzZXMgPT0gMCAmJiBxdWV1ZWQgJiYgcGFja2V0cyA9PSAxICYmIGJ5dGVzID09IDYwICYmIHdha2VzID09IDEpOwogICAgcXVldWVkX3JlbGVhc2UocXVldWVkKTsKICAgIHF1ZXVlZCA9IG51bGxwdHI7CiAgICBDSEVDSyhyZWxlYXNlcyA9PSAxKTsKCiAgICAvLyBMaW51eCAtRU5PQlVGUyAoLTEwNSkgbXVzdCBtYXAgdG8gRGFyd2luIEVOT0JVRlMgKDU1KSBvbiBCT1RIIGlmX291dHB1dCBhbmQgU2hlbmdFdGhlcm5ldDo6b3V0cHV0UGFja2V0CiAgICAvLyAobmV2ZXIga0lPUmV0dXJuT3V0cHV0RHJvcHBlZCA9PSAxID09IERhcndpbiBFUEVSTSwgd2hpY2ggYnJlYWtzIFRDUC9UTFMgc29ja2V0cyB1bmRlciByaW5nIHByZXNzdXJlKS4KICAgIHR4X3Jlc3VsdCA9IC0xMDU7CiAgICByZWxlYXNlcyA9IDA7CiAgICBlcnJub190IHJjID0gaWZfb3V0cHV0KGdJZiwgbWFrZV9wYWNrZXQoNjAsICZyZWxlYXNlcykpOwogICAgQ0hFQ0socmMgPT0gRU5PQlVGUyAmJiByZWxlYXNlcyA9PSAxICYmIGVycm9ycyA9PSAxICYmIHdha2VzID09IDEpOwogICAgcmVsZWFzZXMgPSAwOwogICAgb3V0ID0gY29udHJvbGxlci5vdXRwdXRQYWNrZXQobWFrZV9wYWNrZXQoNjAsICZyZWxlYXNlcyksIG51bGxwdHIpOwogICAgQ0hFQ0sob3V0ID09IEVOT0JVRlMgJiYgb3V0ICE9IGtJT1JldHVybk91dHB1dERyb3BwZWQgJiYgcmVsZWFzZXMgPT0gMSAmJiBlcnJvcnMgPT0gMiAmJiB3YWtlcyA9PSAxKTsKCiAgICBmb3IgKHNpemVfdCBsZW5ndGggOiB7c2l6ZV90KDEzKSwgc2l6ZV90KDIwMDEpfSkgewogICAgICAgIHJlbGVhc2VzID0gMDsKICAgICAgICByYyA9IGlmX291dHB1dChnSWYsIG1ha2VfcGFja2V0KGxlbmd0aCwgJnJlbGVhc2VzKSk7CiAgICAgICAgQ0hFQ0socmMgPT0gRUlOVkFMICYmIHJlbGVhc2VzID09IDEpOwogICAgICAgIHJlbGVhc2VzID0gMDsKICAgICAgICBvdXQgPSBjb250cm9sbGVyLm91dHB1dFBhY2tldChtYWtlX3BhY2tldChsZW5ndGgsICZyZWxlYXNlcyksIG51bGxwdHIpOwogICAgICAgIENIRUNLKG91dCA9PSBFSU5WQUwgJiYgb3V0ICE9IGtJT1JldHVybk91dHB1dERyb3BwZWQgJiYgcmVsZWFzZXMgPT0gMSk7CiAgICB9CiAgICBDSEVDSyhlcnJvcnMgPT0gNiAmJiBzdWJtaXNzaW9ucyA9PSAzKTsKCiAgICAvLyBMaW51eCAtRUlOVkFMICgtMjIpLCAtRU5PTUVNICgtMTIpLCBwb3NpdGl2ZSBlcnJvciAoMSksIGFuZCBJTlRfTUlOIChubyBzaWduZWQgb3ZlcmZsb3cgVUIpLgogICAgdHhfcmVzdWx0ID0gLTIyOwogICAgcmVsZWFzZXMgPSAwOwogICAgcmMgPSBpZl9vdXRwdXQoZ0lmLCBtYWtlX3BhY2tldCg2MCwgJnJlbGVhc2VzKSk7CiAgICBDSEVDSyhyYyA9PSBFSU5WQUwgJiYgcmVsZWFzZXMgPT0gMSk7CiAgICByZWxlYXNlcyA9IDA7CiAgICBvdXQgPSBjb250cm9sbGVyLm91dHB1dFBhY2tldChtYWtlX3BhY2tldCg2MCwgJnJlbGVhc2VzKSwgbnVsbHB0cik7CiAgICBDSEVDSyhvdXQgPT0gRUlOVkFMICYmIG91dCAhPSBrSU9SZXR1cm5PdXRwdXREcm9wcGVkICYmIHJlbGVhc2VzID09IDEpOwoKICAgIHR4X3Jlc3VsdCA9IC0xMjsKICAgIHJlbGVhc2VzID0gMDsKICAgIHJjID0gaWZfb3V0cHV0KG51bGxwdHIsIG1ha2VfcGFja2V0KDYwLCAmcmVsZWFzZXMpKTsKICAgIENIRUNLKHJjID09IEVOT01FTSAmJiByZWxlYXNlcyA9PSAxKTsKICAgIHJlbGVhc2VzID0gMDsKICAgIG91dCA9IGNvbnRyb2xsZXIub3V0cHV0UGFja2V0KG1ha2VfcGFja2V0KDYwLCAmcmVsZWFzZXMpLCBudWxscHRyKTsKICAgIENIRUNLKG91dCA9PSBFTk9NRU0gJiYgb3V0ICE9IGtJT1JldHVybk91dHB1dERyb3BwZWQgJiYgcmVsZWFzZXMgPT0gMSk7CgogICAgdHhfcmVzdWx0ID0gMTsKICAgIHJlbGVhc2VzID0gMDsKICAgIHJjID0gaWZfb3V0cHV0KGdJZiwgbWFrZV9wYWNrZXQoNjAsICZyZWxlYXNlcykpOwogICAgQ0hFQ0socmMgPT0gRU5PQlVGUyAmJiByZWxlYXNlcyA9PSAxKTsKCiAgICB0eF9yZXN1bHQgPSBJTlRfTUlOOwogICAgcmVsZWFzZXMgPSAwOwogICAgcmMgPSBpZl9vdXRwdXQoZ0lmLCBtYWtlX3BhY2tldCg2MCwgJnJlbGVhc2VzKSk7CiAgICBDSEVDSyhyYyA9PSBFTk9CVUZTICYmIHJlbGVhc2VzID09IDEpOwoKICAgIHR4X3Jlc3VsdCA9IDA7CiAgICBuZXh0X3dha2VfbmVlZGVkID0gMDsKICAgIHJlbGVhc2VzID0gMDsKICAgIGNvbnN0IHVuc2lnbmVkIHdha2VzX2JlZm9yZV9lZGdlID0gd2FrZXM7CiAgICByYyA9IGlmX291dHB1dChudWxscHRyLCBtYWtlX3BhY2tldCg2MCwgJnJlbGVhc2VzLCBNQlVGX0NTVU1fUkVRX1RDUCB8IE1CVUZfQ1NVTV9SRVFfVURQSVBWNikpOwogICAgQ0hFQ0socmMgPT0gMCAmJiByZWxlYXNlcyA9PSAwICYmIHdha2VzID09IHdha2VzX2JlZm9yZV9lZGdlKTsKICAgIENIRUNLKGxhc3RfdHhfY3N1bV9mbGFncyA9PSAoTldfQ1NVTV9UWF9UQ1A0IHwgTldfQ1NVTV9UWF9VRFA2KSk7CiAgICBxdWV1ZWRfcmVsZWFzZShxdWV1ZWQpOwogICAgcXVldWVkID0gbnVsbHB0cjsKICAgIENIRUNLKHJlbGVhc2VzID09IDEpOwoKICAgIGdId0NzdW0gPSBmYWxzZTsKICAgIG5leHRfd2FrZV9uZWVkZWQgPSAxOwogICAgcmVsZWFzZXMgPSAwOwogICAgcmMgPSBpZl9vdXRwdXQobnVsbHB0ciwgbWFrZV9wYWNrZXQoNjAsICZyZWxlYXNlcywgTUJVRl9DU1VNX1JFUV9UQ1ApKTsKICAgIENIRUNLKHJjID09IDAgJiYgcmVsZWFzZXMgPT0gMCAmJiBsYXN0X3R4X2NzdW1fZmxhZ3MgPT0gMHUgJiYgd2FrZXMgPT0gd2FrZXNfYmVmb3JlX2VkZ2UgKyAxKTsKICAgIHF1ZXVlZF9yZWxlYXNlKHF1ZXVlZCk7CiAgICBxdWV1ZWQgPSBudWxscHRyOwogICAgQ0hFQ0socmVsZWFzZXMgPT0gMSk7CiAgICBnSHdDc3VtID0gdHJ1ZTsKCiAgICBnV2lmaU91dHB1dCA9IG51bGxwdHI7CiAgICByZWxlYXNlcyA9IDA7CiAgICBvdXQgPSBjb250cm9sbGVyLm91dHB1dFBhY2tldChtYWtlX3BhY2tldCg2MCwgJnJlbGVhc2VzKSwgbnVsbHB0cik7CiAgICBDSEVDSyhvdXQgPT0gRU5PQlVGUyAmJiBvdXQgIT0ga0lPUmV0dXJuT3V0cHV0RHJvcHBlZCAmJiByZWxlYXNlcyA9PSAxKTsKI2lmIGRlZmluZWQoU0hFTkdfV0lGSV9FVEhFUk5FVCkgJiYgU0hFTkdfV0lGSV9FVEhFUk5FVAogICAgLy8gT24gbWFjT1MsIElPTmV0d29ya0ludGVyZmFjZSBhbHJlYWR5IHRhcHMgVFggdmlhIGZlZWRQYWNrZXRPdXRwdXRUYXAgYmVmb3JlIFNoZW5nRXRoZXJuZXQ6Om91dHB1dFBhY2tldCgpLgogICAgQ0hFQ0soYnBmX291dF90YXBzID09IDApOwogICAgcHJpbnRmKCJ3aWZpIHR4IChtYWNPUyBTSEVOR19XSUZJX0VUSEVSTkVUPTEpOiBubyBkdXBsaWNhdGUgYnBmX3RhcF9vdXQsIERhcndpbiBlcnJubyBwcm9wYWdhdGlvbiBwYXNzZWRcbiIpOwojZWxzZQogICAgLy8gT24gcmF3IGlmbmV0IGJ1aWxkcyAoaVBhZE9TKSwgZXZlcnkgdmFsaWQgVFggd2l0aCBub24tbnVsbCBpZnAgKDggY2FsbHMgYWJvdmUpIHRhcHMgYnBmX3RhcF9vdXQgb25jZS4KICAgIENIRUNLKGJwZl9vdXRfdGFwcyA9PSA4KTsKICAgIHByaW50Zigid2lmaSB0eCAocmF3IGlmbmV0IFNIRU5HX1dJRklfRVRIRVJORVQ9MCk6IGJwZl90YXBfb3V0PSV1LCBEYXJ3aW4gZXJybm8gcHJvcGFnYXRpb24gcGFzc2VkXG4iLCBicGZfb3V0X3RhcHMpOwojZW5kaWYKfQo=
+#include <cerrno>
+#include <climits>
+#include <cstddef>
+#include <cstdint>
+#include <cstdio>
+#include <cstdlib>
+#include <cstring>
+#include <initializer_list>
+
+#define CHECK(x) do { if (!(x)) { fprintf(stderr, "%s:%d: %s\n", __FILE__, __LINE__, #x); exit(1); } } while (0)
+
+struct Packet {
+    size_t length;
+    int *releases;
+    uint32_t csum_req;
+    uint8_t data[2001];
+};
+using mbuf_t = Packet *;
+using ifnet_t = int *;
+using errno_t = int;
+using UInt32 = unsigned;
+using mbuf_csum_request_flags_t = uint32_t;
+enum {
+    MBUF_CSUM_REQ_TCP     = 0x0002,
+    MBUF_CSUM_REQ_UDP     = 0x0004,
+    MBUF_CSUM_REQ_TCPIPV6 = 0x0020,
+    MBUF_CSUM_REQ_UDPIPV6 = 0x0040,
+};
+enum {
+    NW_CSUM_RX_VALID = 1u << 0,
+    NW_CSUM_TX_TCP4  = 1u << 1,
+    NW_CSUM_TX_UDP4  = 1u << 2,
+    NW_CSUM_TX_TCP6  = 1u << 3,
+    NW_CSUM_TX_UDP6  = 1u << 4,
+};
+
+static unsigned packets, bytes, errors, wakes, submissions, bpf_out_taps;
+static int tx_result;
+static int next_wake_needed = 1;
+static uint32_t last_tx_csum_flags;
+static bool gHwCsum = true;
+static mbuf_t queued;
+static void (*queued_release)(void *);
+static uint32_t gTxRefused;
+static int interface_value;
+static ifnet_t gIf = &interface_value;
+enum { DLT_EN10MB = 1 };
+
+static size_t mbuf_pkthdr_len(mbuf_t packet) { return packet->length; }
+static size_t mbuf_len(mbuf_t packet) { return packet->length; }
+static void *mbuf_data(mbuf_t packet) { return packet->data; }
+static errno_t mbuf_get_csum_requested(mbuf_t packet, mbuf_csum_request_flags_t *request, uint32_t *value) {
+    if (request) *request = packet->csum_req;
+    if (value) *value = 0;
+    return 0;
+}
+static int mbuf_copydata(mbuf_t packet, size_t offset, size_t length, void *destination) {
+    memcpy(destination, packet->data + offset, length);
+    return 0;
+}
+static void mbuf_freem(mbuf_t packet) { ++*packet->releases; delete packet; }
+static void note_frame(const uint8_t *, size_t, bool) {}
+static void note_packet(mbuf_t, size_t, int (*)(void *, size_t, void *, size_t), bool) {}
+static void log(int, const char *) {}
+static void sheng_wifi_wake() { ++wakes; }
+[[maybe_unused]] static void bpf_tap_out(ifnet_t interface, uint32_t dlt, mbuf_t packet, void *hdr, size_t hlen) {
+    CHECK(interface != nullptr && dlt == DLT_EN10MB && packet != nullptr && hdr == nullptr && hlen == 0);
+    CHECK(packet->length >= 14 && packet->length <= 2000);
+    ++bpf_out_taps;
+}
+static void ifnet_stat_increment_out(ifnet_t interface, uint32_t count, uint32_t length, uint32_t failures) {
+    CHECK(interface != nullptr);
+    packets += count;
+    bytes += length;
+    errors += failures;
+}
+static int nw_wifi_tx_packet_ex(void *context, size_t, int (*)(void *, size_t, void *, size_t), void (*release)(void *),
+                                uint32_t csum_flags, int *wake_needed) {
+    ++submissions;
+    last_tx_csum_flags = csum_flags;
+    if (wake_needed) *wake_needed = tx_result ? 0 : next_wake_needed;
+    if (tx_result) return tx_result;
+    queued = static_cast<mbuf_t>(context);
+    queued_release = release;
+    return 0;
+}
+
+// Simulate Darwin/XNU errno numbers (ENOBUFS is 55 on Darwin vs 105 on Linux) to prove Linux->Darwin mapping.
+#undef ENOMEM
+#undef EINVAL
+#undef ENOBUFS
+#define ENOMEM 12
+#define EINVAL 22
+#define ENOBUFS 55
+
+#define SHENG_WIFI_TX_HOST_TEST
+#include "../WifiNet.cpp"
+
+static int ethernet_output(mbuf_t packet) { return if_output(gIf, packet); }
+static int (*volatile gWifiOutput)(mbuf_t);
+static constexpr UInt32 kIOReturnOutputSuccess = 0;
+static constexpr UInt32 kIOReturnOutputDropped = 1;
+struct Controller {
+    virtual ~Controller() = default;
+    virtual UInt32 outputPacket(mbuf_t, void *) = 0;
+};
+struct ShengEthernet : Controller {
+    void freePacket(mbuf_t packet) { mbuf_freem(packet); }
+#include "../ShengEthernet.cpp"
+};
+
+static mbuf_t make_packet(size_t length, int *releases, uint32_t csum_req = 0) {
+    return new Packet{length, releases, csum_req, {}};
+}
+
+int main() {
+    ShengEthernet controller;
+    gWifiOutput = ethernet_output;
+    int releases = 0;
+    UInt32 out = controller.outputPacket(make_packet(60, &releases), nullptr);
+    CHECK(out == kIOReturnOutputSuccess);
+    CHECK(releases == 0 && queued && packets == 1 && bytes == 60 && wakes == 1);
+    queued_release(queued);
+    queued = nullptr;
+    CHECK(releases == 1);
+
+    // Linux -ENOBUFS (-105) must map to Darwin ENOBUFS (55) on BOTH if_output and ShengEthernet::outputPacket
+    // (never kIOReturnOutputDropped == 1 == Darwin EPERM, which breaks TCP/TLS sockets under ring pressure).
+    tx_result = -105;
+    releases = 0;
+    errno_t rc = if_output(gIf, make_packet(60, &releases));
+    CHECK(rc == ENOBUFS && releases == 1 && errors == 1 && wakes == 1);
+    releases = 0;
+    out = controller.outputPacket(make_packet(60, &releases), nullptr);
+    CHECK(out == ENOBUFS && out != kIOReturnOutputDropped && releases == 1 && errors == 2 && wakes == 1);
+
+    for (size_t length : {size_t(13), size_t(2001)}) {
+        releases = 0;
+        rc = if_output(gIf, make_packet(length, &releases));
+        CHECK(rc == EINVAL && releases == 1);
+        releases = 0;
+        out = controller.outputPacket(make_packet(length, &releases), nullptr);
+        CHECK(out == EINVAL && out != kIOReturnOutputDropped && releases == 1);
+    }
+    CHECK(errors == 6 && submissions == 3);
+
+    // Linux -EINVAL (-22), -ENOMEM (-12), positive error (1), and INT_MIN (no signed overflow UB).
+    tx_result = -22;
+    releases = 0;
+    rc = if_output(gIf, make_packet(60, &releases));
+    CHECK(rc == EINVAL && releases == 1);
+    releases = 0;
+    out = controller.outputPacket(make_packet(60, &releases), nullptr);
+    CHECK(out == EINVAL && out != kIOReturnOutputDropped && releases == 1);
+
+    tx_result = -12;
+    releases = 0;
+    rc = if_output(nullptr, make_packet(60, &releases));
+    CHECK(rc == ENOMEM && releases == 1);
+    releases = 0;
+    out = controller.outputPacket(make_packet(60, &releases), nullptr);
+    CHECK(out == ENOMEM && out != kIOReturnOutputDropped && releases == 1);
+
+    tx_result = 1;
+    releases = 0;
+    rc = if_output(gIf, make_packet(60, &releases));
+    CHECK(rc == ENOBUFS && releases == 1);
+
+    tx_result = INT_MIN;
+    releases = 0;
+    rc = if_output(gIf, make_packet(60, &releases));
+    CHECK(rc == ENOBUFS && releases == 1);
+
+    tx_result = 0;
+    next_wake_needed = 0;
+    releases = 0;
+    const unsigned wakes_before_edge = wakes;
+    rc = if_output(nullptr, make_packet(60, &releases, MBUF_CSUM_REQ_TCP | MBUF_CSUM_REQ_UDPIPV6));
+    CHECK(rc == 0 && releases == 0 && wakes == wakes_before_edge);
+    CHECK(last_tx_csum_flags == (NW_CSUM_TX_TCP4 | NW_CSUM_TX_UDP6));
+    queued_release(queued);
+    queued = nullptr;
+    CHECK(releases == 1);
+
+    gHwCsum = false;
+    next_wake_needed = 1;
+    releases = 0;
+    rc = if_output(nullptr, make_packet(60, &releases, MBUF_CSUM_REQ_TCP));
+    CHECK(rc == 0 && releases == 0 && last_tx_csum_flags == 0u && wakes == wakes_before_edge + 1);
+    queued_release(queued);
+    queued = nullptr;
+    CHECK(releases == 1);
+    gHwCsum = true;
+
+    gWifiOutput = nullptr;
+    releases = 0;
+    out = controller.outputPacket(make_packet(60, &releases), nullptr);
+    CHECK(out == ENOBUFS && out != kIOReturnOutputDropped && releases == 1);
+#if defined(SHENG_WIFI_ETHERNET) && SHENG_WIFI_ETHERNET
+    // On macOS, IONetworkInterface already taps TX via feedPacketOutputTap before ShengEthernet::outputPacket().
+    CHECK(bpf_out_taps == 0);
+    printf("wifi tx (macOS SHENG_WIFI_ETHERNET=1): no duplicate bpf_tap_out, Darwin errno propagation passed\n");
+#else
+    // On raw ifnet builds (iPadOS), every valid TX with non-null ifp (8 calls above) taps bpf_tap_out once.
+    CHECK(bpf_out_taps == 8);
+    printf("wifi tx (raw ifnet SHENG_WIFI_ETHERNET=0): bpf_tap_out=%u, Darwin errno propagation passed\n", bpf_out_taps);
+#endif
+}

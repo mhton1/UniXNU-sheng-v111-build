@@ -1,1 +1,174 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJEb3dubG9hZCB0aGUgcmVxdWVzdGVkIHNoZW5nIGZhc3Rib290IGFyY2hpdmUgd2l0aCByZXN1bWFibGUgSFRUUCByYW5nZXMuIiIiCmltcG9ydCBhcmdwYXJzZQppbXBvcnQgY29uY3VycmVudC5mdXR1cmVzCmltcG9ydCBoYXNobGliCmltcG9ydCBqc29uCmltcG9ydCBvcwpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKaW1wb3J0IHJlCmltcG9ydCBzaHV0aWwKaW1wb3J0IHRocmVhZGluZwppbXBvcnQgdGltZQppbXBvcnQgdXJsbGliLnJlcXVlc3QKCmltcG9ydCB0b21sbGliCgpST09UID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0KREVWSUNFID0gUGF0aChvcy5lbnZpcm9uLmdldCgnVU5JWE5VX0RFVklDRScpIG9yIFJPT1QpCmRpcmVjdG9yeSA9IERFVklDRSAvICcuY2FjaGUvZmlybXdhcmUvc2hlbmcnCkJPQVJEID0gREVWSUNFIC8gJ2JvYXJkLnRvbWwnCmltYWdlID0gdG9tbGxpYi5sb2FkKG9wZW4oQk9BUkQsICdyYicpKVsnZmlybXdhcmUnXVsnaW1hZ2UnXQpVUkwsIE1ENSA9IGltYWdlWyd1cmwnXSwgaW1hZ2VbJ21kNSddCmZpbmdlcnByaW50X21hbmlmZXN0ID0ganNvbi5sb2FkcygoREVWSUNFIC8gJ2Zpcm13YXJlL2ZpbmdlcnByaW50L21hbmlmZXN0Lmpzb24nKS5yZWFkX3RleHQoKSkKZmluZ2VycHJpbnRfZGlyID0gREVWSUNFIC8gJy5jYWNoZS9maXJtd2FyZS9xY29tL3NtODU1MC9zaGVuZycKCgpkZWYgZmluZ2VycHJpbnRfdGFzX3JlYWR5KCk6CiAgICBmb3IgbmFtZSwgZXhwZWN0ZWQgaW4gZmluZ2VycHJpbnRfbWFuaWZlc3RbJ2ZpbGVzJ10uaXRlbXMoKToKICAgICAgICBwYXRoID0gZmluZ2VycHJpbnRfZGlyIC8gbmFtZQogICAgICAgIGlmIG5vdCBwYXRoLmlzX2ZpbGUoKToKICAgICAgICAgICAgcmV0dXJuIEZhbHNlCiAgICAgICAgZGF0YSA9IHBhdGgucmVhZF9ieXRlcygpCiAgICAgICAgYWxsb3dlZCA9IFtleHBlY3RlZFsnc2hhMjU2J11dICsgbGlzdChleHBlY3RlZC5nZXQoJ2FsdF9zaGEyNTYnLCBbXSkpCiAgICAgICAgaWYgbGVuKGRhdGEpICE9IGV4cGVjdGVkWydieXRlcyddIG9yIGhhc2hsaWIuc2hhMjU2KGRhdGEpLmhleGRpZ2VzdCgpIG5vdCBpbiBhbGxvd2VkOgogICAgICAgICAgICByZXR1cm4gRmFsc2UKICAgIHJldHVybiBUcnVlCgoKcmV0YWluZWQgPSBkaXJlY3RvcnkgLyAncG9ydGluZy1pbnB1dHMuanNvbicKaWYgcmV0YWluZWQuaXNfZmlsZSgpOgogICAgaW1wb3J0IGpzb24KICAgIHJlY29yZCA9IGpzb24ubG9hZHMocmV0YWluZWQucmVhZF90ZXh0KCkpCiAgICBpZiAocmVjb3JkLmdldCgnYXJjaGl2ZV9kZWxldGVkJykgYW5kIHJlY29yZC5nZXQoJ3NvdXJjZV91cmwnKSA9PSBVUkwKICAgICAgICAgICAgYW5kIHJlY29yZC5nZXQoJ2FyY2hpdmVfc2hhMjU2JykgPT0gaW1hZ2VbJ3NoYTI1NiddIGFuZCBmaW5nZXJwcmludF90YXNfcmVhZHkoKSk6CiAgICAgICAgcHJpbnQoZidmaXJtd2FyZSBpbnB1dHMgYWxyZWFkeSBleHRyYWN0ZWQgZnJvbSB7VVJMLnJzcGxpdCgiLyIsIDEpWzFdfScpCiAgICAgICAgcmFpc2UgU3lzdGVtRXhpdCgwKQpwYXJzZXIgPSBhcmdwYXJzZS5Bcmd1bWVudFBhcnNlcihkZXNjcmlwdGlvbj1fX2RvY19fKQpwYXJzZXIuYWRkX2FyZ3VtZW50KCctLWNvbm5lY3Rpb25zJywgdHlwZT1pbnQsIGRlZmF1bHQ9MzIpCmFyZ3MgPSBwYXJzZXIucGFyc2VfYXJncygpCmlmIG5vdCAxIDw9IGFyZ3MuY29ubmVjdGlvbnMgPD0gNjQ6CiAgICBwYXJzZXIuZXJyb3IoJ1VzZSBiZXR3ZWVuIDEgYW5kIDY0IGNvbm5lY3Rpb25zJykKZGlyZWN0b3J5Lm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKdGFyZ2V0ID0gZGlyZWN0b3J5IC8gVVJMLnJzcGxpdCgnLycsIDEpWzFdCnBhcnRpYWwgPSB0YXJnZXQud2l0aF9zdWZmaXgoJy50Z3oucGFydCcpCnN0YXRlX3BhdGggPSB0YXJnZXQud2l0aF9zdWZmaXgoJy50Z3oucmFuZ2VzLmpzb24nKQpyZXF1ZXN0ID0gdXJsbGliLnJlcXVlc3QuUmVxdWVzdChVUkwsIGhlYWRlcnM9eydSYW5nZSc6ICdieXRlcz0wLTAnfSkKd2l0aCB1cmxsaWIucmVxdWVzdC51cmxvcGVuKHJlcXVlc3QsIHRpbWVvdXQ9MzApIGFzIHJlc3BvbnNlOgogICAgbWF0Y2ggPSByZS5mdWxsbWF0Y2gocidieXRlcyAwLTAvKFxkKyknLCByZXNwb25zZS5oZWFkZXJzLmdldCgnQ29udGVudC1SYW5nZScsICcnKSkKICAgIGlmIHJlc3BvbnNlLnN0YXR1cyAhPSAyMDYgb3Igbm90IG1hdGNoIG9yIHJlc3BvbnNlLnJlYWQoKSAhPSBiJ1x4MWYnOgogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoJ0V4cGVjdGVkIGEgcmFuZ2VkIGd6aXAgcmVzcG9uc2U7IHJlZnVzaW5nIGEgd2hvbGUtYm9keSBmYWxsYmFjaycpCiAgICBzaXplID0gaW50KG1hdGNoWzFdKQogICAgZXRhZyA9IHJlc3BvbnNlLmhlYWRlcnMuZ2V0KCdFVGFnJykKY2h1bmtfc2l6ZSA9IDggKiAxMDI0ICogMTAyNApjb3VudCA9IChzaXplICsgY2h1bmtfc2l6ZSAtIDEpIC8vIGNodW5rX3NpemUKc3RhdGUgPSB7J3VybCc6IFVSTCwgJ2J5dGVzJzogc2l6ZSwgJ2V0YWcnOiBldGFnLCAnY2h1bmtfYnl0ZXMnOiBjaHVua19zaXplLCAnY29tcGxldGVkJzoge319CmlmIHN0YXRlX3BhdGguZXhpc3RzKCk6CiAgICBwcmV2aW91cyA9IGpzb24ubG9hZHMoc3RhdGVfcGF0aC5yZWFkX3RleHQoKSkKICAgIGlmIGFueShwcmV2aW91cy5nZXQoa2V5KSAhPSBzdGF0ZVtrZXldIGZvciBrZXkgaW4gKCd1cmwnLCAnYnl0ZXMnLCAnZXRhZycsICdjaHVua19ieXRlcycpKToKICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KCdSZXN1bWUgbWV0YWRhdGEgZGlmZmVyczsgcHJlc2VydmUgaXQgZm9yIGluc3BlY3Rpb24gYmVmb3JlIHJlc3RhcnRpbmcnKQogICAgIyBBIGRlbGV0ZWQgYXJjaGl2ZSB3aXRoIG5vIHBhcnRpYWwgZmlsZSBtZWFucyBhIHByZXZpb3VzIGV4dHJhY3Rpb24gZmluaXNoZWQKICAgICMgd2l0aG91dCB0aGUgZmluZ2VycHJpbnQgVEFzIChvciB0aGV5IGFyZSBub3cgbWlzc2luZyk6IHN0YXJ0IGEgZnJlc2ggZG93bmxvYWQKICAgICMgaW5zdGVhZCBvZiBmYWlsaW5nIG9uIHRoZSByZXRhaW5lZCByZXN1bWUgbWV0YWRhdGEuCiAgICBpZiB0YXJnZXQuZXhpc3RzKCkgb3IgcGFydGlhbC5leGlzdHMoKToKICAgICAgICBzdGF0ZSA9IHByZXZpb3VzCmlmIHRhcmdldC5leGlzdHMoKToKICAgIHBhcnRpYWwgPSB0YXJnZXQKZWxpZiBzdGF0ZVsnY29tcGxldGVkJ10gYW5kIG5vdCBwYXJ0aWFsLmV4aXN0cygpOgogICAgcmFpc2UgU3lzdGVtRXhpdCgnUmVzdW1lIHN0YXRlIGV4aXN0cyB3aXRob3V0IGl0cyBhcmNoaXZlJykKYWxsb2NhdGVkID0gcGFydGlhbC5zdGF0KCkuc3RfYmxvY2tzICogNTEyIGlmIHBhcnRpYWwuZXhpc3RzKCkgZWxzZSAwCmRlc2NyaXB0b3IgPSBvcy5vcGVuKHBhcnRpYWwsIG9zLk9fUkRXUiB8IG9zLk9fQ1JFQVQsIDBvNjAwKQpvcy5mdHJ1bmNhdGUoZGVzY3JpcHRvciwgc2l6ZSkKbG9jayA9IHRocmVhZGluZy5Mb2NrKCkKc3RvcCA9IHRocmVhZGluZy5FdmVudCgpCgoKZGVmIHBlcnNpc3QoKToKICAgIHRlbXBvcmFyeSA9IHN0YXRlX3BhdGgud2l0aF9zdWZmaXgoJy5qc29uLnRtcCcpCiAgICB0ZW1wb3Jhcnkud3JpdGVfdGV4dChqc29uLmR1bXBzKHN0YXRlLCBpbmRlbnQ9MikgKyAnXG4nKQogICAgdGVtcG9yYXJ5LnJlcGxhY2Uoc3RhdGVfcGF0aCkKCgpkZWYgZmV0Y2goaW5kZXgpOgogICAgYmVnaW4gPSBpbmRleCAqIGNodW5rX3NpemUKICAgIGVuZCA9IG1pbihzaXplLCBiZWdpbiArIGNodW5rX3NpemUpCiAgICBmb3IgYXR0ZW1wdCBpbiByYW5nZSg0KToKICAgICAgICBpZiBzdG9wLmlzX3NldCgpOgogICAgICAgICAgICByYWlzZSBSdW50aW1lRXJyb3IoJ0Rvd25sb2FkIGNhbmNlbGxlZCBhZnRlciBhbm90aGVyIHJhbmdlIGZhaWxlZCcpCiAgICAgICAgdHJ5OgogICAgICAgICAgICByZXF1ZXN0X3N0YXJ0ZWQgPSB0aW1lLm1vbm90b25pYygpCiAgICAgICAgICAgIGhlYWRlcnMgPSB7J1JhbmdlJzogZidieXRlcz17YmVnaW59LXtlbmQgLSAxfSd9CiAgICAgICAgICAgIGlmIGV0YWc6CiAgICAgICAgICAgICAgICBoZWFkZXJzWydJZi1NYXRjaCddID0gZXRhZwogICAgICAgICAgICByZXF1ZXN0ID0gdXJsbGliLnJlcXVlc3QuUmVxdWVzdChVUkwsIGhlYWRlcnM9aGVhZGVycykKICAgICAgICAgICAgZGlnZXN0ID0gaGFzaGxpYi5zaGEyNTYoKQogICAgICAgICAgICBwb3NpdGlvbiA9IGJlZ2luCiAgICAgICAgICAgIHdpdGggdXJsbGliLnJlcXVlc3QudXJsb3BlbihyZXF1ZXN0LCB0aW1lb3V0PTMwKSBhcyByZXNwb25zZToKICAgICAgICAgICAgICAgIGlmIHJlc3BvbnNlLnN0YXR1cyAhPSAyMDYgb3IgcmVzcG9uc2UuaGVhZGVycy5nZXQoJ0NvbnRlbnQtUmFuZ2UnKSAhPSBmJ2J5dGVzIHtiZWdpbn0te2VuZCAtIDF9L3tzaXplfSc6CiAgICAgICAgICAgICAgICAgICAgcmFpc2UgUnVudGltZUVycm9yKCdSYW5nZSByZXNwb25zZSBkb2VzIG5vdCBtYXRjaCB0aGUgcmVxdWVzdGVkIGV4dGVudCcpCiAgICAgICAgICAgICAgICB3aGlsZSBwb3NpdGlvbiA8IGVuZDoKICAgICAgICAgICAgICAgICAgICBpZiB0aW1lLm1vbm90b25pYygpIC0gcmVxdWVzdF9zdGFydGVkID4gNDU6CiAgICAgICAgICAgICAgICAgICAgICAgIHJhaXNlIFRpbWVvdXRFcnJvcignU2xvdyByYW5nZSBleGNlZWRlZCBpdHMgNDUtc2Vjb25kIGF0dGVtcHQgYnVkZ2V0JykKICAgICAgICAgICAgICAgICAgICBibG9iID0gcmVzcG9uc2UucmVhZDEobWluKDI1NiAqIDEwMjQsIGVuZCAtIHBvc2l0aW9uKSkKICAgICAgICAgICAgICAgICAgICBpZiBub3QgYmxvYjoKICAgICAgICAgICAgICAgICAgICAgICAgcmFpc2UgUnVudGltZUVycm9yKCdUcnVuY2F0ZWQgcmFuZ2UgcmVzcG9uc2UnKQogICAgICAgICAgICAgICAgICAgIGRpZ2VzdC51cGRhdGUoYmxvYikKICAgICAgICAgICAgICAgICAgICB3cml0dGVuID0gMAogICAgICAgICAgICAgICAgICAgIHdoaWxlIHdyaXR0ZW4gPCBsZW4oYmxvYik6CiAgICAgICAgICAgICAgICAgICAgICAgIHdyaXR0ZW4gKz0gb3MucHdyaXRlKGRlc2NyaXB0b3IsIGJsb2Jbd3JpdHRlbjpdLCBwb3NpdGlvbiArIHdyaXR0ZW4pCiAgICAgICAgICAgICAgICAgICAgcG9zaXRpb24gKz0gbGVuKGJsb2IpCiAgICAgICAgICAgIHdpdGggbG9jazoKICAgICAgICAgICAgICAgIHN0YXRlWydjb21wbGV0ZWQnXVtzdHIoaW5kZXgpXSA9IGRpZ2VzdC5oZXhkaWdlc3QoKQogICAgICAgICAgICAgICAgaWYgbGVuKHN0YXRlWydjb21wbGV0ZWQnXSkgJSA4ID09IDAgb3IgbGVuKHN0YXRlWydjb21wbGV0ZWQnXSkgPj0gY291bnQgLSAzMjoKICAgICAgICAgICAgICAgICAgICBwZXJzaXN0KCkKICAgICAgICAgICAgcmV0dXJuIGVuZCAtIGJlZ2luCiAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICAgICAgaWYgYXR0ZW1wdCA9PSAzOgogICAgICAgICAgICAgICAgc3RvcC5zZXQoKQogICAgICAgICAgICAgICAgcmFpc2UKICAgICAgICAgICAgdGltZS5zbGVlcCgwLjUgKiAoYXR0ZW1wdCArIDEpKQoKCnRyeToKICAgIHBlbmRpbmcgPSBbXQogICAgZm9yIGluZGV4IGluIHJhbmdlKGNvdW50KToKICAgICAgICBwcmV2aW91c19oYXNoID0gc3RhdGVbJ2NvbXBsZXRlZCddLmdldChzdHIoaW5kZXgpKQogICAgICAgIGlmIHByZXZpb3VzX2hhc2g6CiAgICAgICAgICAgIGJsb2IgPSBvcy5wcmVhZChkZXNjcmlwdG9yLCBtaW4oY2h1bmtfc2l6ZSwgc2l6ZSAtIGluZGV4ICogY2h1bmtfc2l6ZSksIGluZGV4ICogY2h1bmtfc2l6ZSkKICAgICAgICAgICAgaWYgaGFzaGxpYi5zaGEyNTYoYmxvYikuaGV4ZGlnZXN0KCkgPT0gcHJldmlvdXNfaGFzaDoKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIGRlbCBzdGF0ZVsnY29tcGxldGVkJ11bc3RyKGluZGV4KV0KICAgICAgICBwZW5kaW5nLmFwcGVuZChpbmRleCkKICAgIHBlcnNpc3QoKQogICAgc3RhcnRlZCA9IHRpbWUubW9ub3RvbmljKCkKICAgIGxhc3QgPSBzdGFydGVkCiAgICByZWNlaXZlZCA9IDAKICAgIHByaW50KGYne3NpemUgLyAxMDI0KiozOi4yZn0gR2lCOyB7YXJncy5jb25uZWN0aW9uc30gY29ubmVjdGlvbnM7IHtsZW4ocGVuZGluZyl9L3tjb3VudH0gcmFuZ2VzIHBlbmRpbmcnLCBmbHVzaD1UcnVlKQogICAgaWYgcGFydGlhbCAhPSB0YXJnZXQ6CiAgICAgICAgd2l0aCBjb25jdXJyZW50LmZ1dHVyZXMuVGhyZWFkUG9vbEV4ZWN1dG9yKG1heF93b3JrZXJzPWFyZ3MuY29ubmVjdGlvbnMpIGFzIGV4ZWN1dG9yOgogICAgICAgICAgICBmdXR1cmVzID0gW2V4ZWN1dG9yLnN1Ym1pdChmZXRjaCwgaW5kZXgpIGZvciBpbmRleCBpbiBwZW5kaW5nXQogICAgICAgICAgICBmb3IgZnV0dXJlIGluIGNvbmN1cnJlbnQuZnV0dXJlcy5hc19jb21wbGV0ZWQoZnV0dXJlcyk6CiAgICAgICAgICAgICAgICByZWNlaXZlZCArPSBmdXR1cmUucmVzdWx0KCkKICAgICAgICAgICAgICAgIG5vdyA9IHRpbWUubW9ub3RvbmljKCkKICAgICAgICAgICAgICAgIGlmIG5vdyAtIGxhc3QgPj0gMTA6CiAgICAgICAgICAgICAgICAgICAgcHJpbnQoZid7bGVuKHN0YXRlWyJjb21wbGV0ZWQiXSl9L3tjb3VudH0gcmFuZ2VzOyB7cmVjZWl2ZWQgLyAxMDI0KioyIC8gKG5vdyAtIHN0YXJ0ZWQpOi4xZn0gTWlCL3MnLCBmbHVzaD1UcnVlKQogICAgICAgICAgICAgICAgICAgIGxhc3QgPSBub3cKZmluYWxseToKICAgIHdpdGggbG9jazoKICAgICAgICBwZXJzaXN0KCkKICAgIG9zLmNsb3NlKGRlc2NyaXB0b3IpCm1kNSA9IGhhc2hsaWIubWQ1KCkKc2hhMjU2ID0gaGFzaGxpYi5zaGEyNTYoKQp3aXRoIHBhcnRpYWwub3BlbigncmInKSBhcyBhcmNoaXZlOgogICAgd2hpbGUgYmxvYiA6PSBhcmNoaXZlLnJlYWQoNCAqIDEwMjQgKiAxMDI0KToKICAgICAgICBtZDUudXBkYXRlKGJsb2IpCiAgICAgICAgc2hhMjU2LnVwZGF0ZShibG9iKQppZiBtZDUuaGV4ZGlnZXN0KCkgIT0gTUQ1OgogICAgcmFpc2UgU3lzdGVtRXhpdChmJ0FyY2hpdmUgTUQ1IG1pc21hdGNoOiB7bWQ1LmhleGRpZ2VzdCgpfScpCmlmIHNoYTI1Ni5oZXhkaWdlc3QoKSAhPSBpbWFnZVsnc2hhMjU2J106CiAgICByYWlzZSBTeXN0ZW1FeGl0KGYnQXJjaGl2ZSBTSEEtMjU2IG1pc21hdGNoOiB7c2hhMjU2LmhleGRpZ2VzdCgpfScpCnN0YXRlLnVwZGF0ZShtZDU9bWQ1LmhleGRpZ2VzdCgpLCBzaGEyNTY9c2hhMjU2LmhleGRpZ2VzdCgpLCB2ZXJpZmllZD1UcnVlKQpwZXJzaXN0KCkKaWYgcGFydGlhbCAhPSB0YXJnZXQ6CiAgICBwYXJ0aWFsLnJlcGxhY2UodGFyZ2V0KQpwcmludChmJ1ZlcmlmaWVkIGFyY2hpdmU6IHt0YXJnZXQubmFtZX07IFNIQS0yNTYge3NoYTI1Ni5oZXhkaWdlc3QoKX0nLCBmbHVzaD1UcnVlKQo=
+#!/usr/bin/env python3
+"""Download the requested sheng fastboot archive with resumable HTTP ranges."""
+import argparse
+import concurrent.futures
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+import shutil
+import threading
+import time
+import urllib.request
+
+import tomllib
+
+ROOT = Path(__file__).resolve().parents[1]
+DEVICE = Path(os.environ.get('UNIXNU_DEVICE') or ROOT)
+directory = DEVICE / '.cache/firmware/sheng'
+BOARD = DEVICE / 'board.toml'
+image = tomllib.load(open(BOARD, 'rb'))['firmware']['image']
+URL, MD5 = image['url'], image['md5']
+fingerprint_manifest = json.loads((DEVICE / 'firmware/fingerprint/manifest.json').read_text())
+fingerprint_dir = DEVICE / '.cache/firmware/qcom/sm8550/sheng'
+
+
+def fingerprint_tas_ready():
+    for name, expected in fingerprint_manifest['files'].items():
+        path = fingerprint_dir / name
+        if not path.is_file():
+            return False
+        data = path.read_bytes()
+        allowed = [expected['sha256']] + list(expected.get('alt_sha256', []))
+        if len(data) != expected['bytes'] or hashlib.sha256(data).hexdigest() not in allowed:
+            return False
+    return True
+
+
+retained = directory / 'porting-inputs.json'
+if retained.is_file():
+    import json
+    record = json.loads(retained.read_text())
+    if (record.get('archive_deleted') and record.get('source_url') == URL
+            and record.get('archive_sha256') == image['sha256'] and fingerprint_tas_ready()):
+        print(f'firmware inputs already extracted from {URL.rsplit("/", 1)[1]}')
+        raise SystemExit(0)
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--connections', type=int, default=32)
+args = parser.parse_args()
+if not 1 <= args.connections <= 64:
+    parser.error('Use between 1 and 64 connections')
+directory.mkdir(parents=True, exist_ok=True)
+target = directory / URL.rsplit('/', 1)[1]
+partial = target.with_suffix('.tgz.part')
+state_path = target.with_suffix('.tgz.ranges.json')
+request = urllib.request.Request(URL, headers={'Range': 'bytes=0-0'})
+with urllib.request.urlopen(request, timeout=30) as response:
+    match = re.fullmatch(r'bytes 0-0/(\d+)', response.headers.get('Content-Range', ''))
+    if response.status != 206 or not match or response.read() != b'\x1f':
+        raise SystemExit('Expected a ranged gzip response; refusing a whole-body fallback')
+    size = int(match[1])
+    etag = response.headers.get('ETag')
+chunk_size = 8 * 1024 * 1024
+count = (size + chunk_size - 1) // chunk_size
+state = {'url': URL, 'bytes': size, 'etag': etag, 'chunk_bytes': chunk_size, 'completed': {}}
+if state_path.exists():
+    previous = json.loads(state_path.read_text())
+    if any(previous.get(key) != state[key] for key in ('url', 'bytes', 'etag', 'chunk_bytes')):
+        raise SystemExit('Resume metadata differs; preserve it for inspection before restarting')
+    # A deleted archive with no partial file means a previous extraction finished
+    # without the fingerprint TAs (or they are now missing): start a fresh download
+    # instead of failing on the retained resume metadata.
+    if target.exists() or partial.exists():
+        state = previous
+if target.exists():
+    partial = target
+elif state['completed'] and not partial.exists():
+    raise SystemExit('Resume state exists without its archive')
+allocated = partial.stat().st_blocks * 512 if partial.exists() else 0
+descriptor = os.open(partial, os.O_RDWR | os.O_CREAT, 0o600)
+os.ftruncate(descriptor, size)
+lock = threading.Lock()
+stop = threading.Event()
+
+
+def persist():
+    temporary = state_path.with_suffix('.json.tmp')
+    temporary.write_text(json.dumps(state, indent=2) + '\n')
+    temporary.replace(state_path)
+
+
+def fetch(index):
+    begin = index * chunk_size
+    end = min(size, begin + chunk_size)
+    for attempt in range(4):
+        if stop.is_set():
+            raise RuntimeError('Download cancelled after another range failed')
+        try:
+            request_started = time.monotonic()
+            headers = {'Range': f'bytes={begin}-{end - 1}'}
+            if etag:
+                headers['If-Match'] = etag
+            request = urllib.request.Request(URL, headers=headers)
+            digest = hashlib.sha256()
+            position = begin
+            with urllib.request.urlopen(request, timeout=30) as response:
+                if response.status != 206 or response.headers.get('Content-Range') != f'bytes {begin}-{end - 1}/{size}':
+                    raise RuntimeError('Range response does not match the requested extent')
+                while position < end:
+                    if time.monotonic() - request_started > 45:
+                        raise TimeoutError('Slow range exceeded its 45-second attempt budget')
+                    blob = response.read1(min(256 * 1024, end - position))
+                    if not blob:
+                        raise RuntimeError('Truncated range response')
+                    digest.update(blob)
+                    written = 0
+                    while written < len(blob):
+                        written += os.pwrite(descriptor, blob[written:], position + written)
+                    position += len(blob)
+            with lock:
+                state['completed'][str(index)] = digest.hexdigest()
+                if len(state['completed']) % 8 == 0 or len(state['completed']) >= count - 32:
+                    persist()
+            return end - begin
+        except Exception:
+            if attempt == 3:
+                stop.set()
+                raise
+            time.sleep(0.5 * (attempt + 1))
+
+
+try:
+    pending = []
+    for index in range(count):
+        previous_hash = state['completed'].get(str(index))
+        if previous_hash:
+            blob = os.pread(descriptor, min(chunk_size, size - index * chunk_size), index * chunk_size)
+            if hashlib.sha256(blob).hexdigest() == previous_hash:
+                continue
+            del state['completed'][str(index)]
+        pending.append(index)
+    persist()
+    started = time.monotonic()
+    last = started
+    received = 0
+    print(f'{size / 1024**3:.2f} GiB; {args.connections} connections; {len(pending)}/{count} ranges pending', flush=True)
+    if partial != target:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=args.connections) as executor:
+            futures = [executor.submit(fetch, index) for index in pending]
+            for future in concurrent.futures.as_completed(futures):
+                received += future.result()
+                now = time.monotonic()
+                if now - last >= 10:
+                    print(f'{len(state["completed"])}/{count} ranges; {received / 1024**2 / (now - started):.1f} MiB/s', flush=True)
+                    last = now
+finally:
+    with lock:
+        persist()
+    os.close(descriptor)
+md5 = hashlib.md5()
+sha256 = hashlib.sha256()
+with partial.open('rb') as archive:
+    while blob := archive.read(4 * 1024 * 1024):
+        md5.update(blob)
+        sha256.update(blob)
+if md5.hexdigest() != MD5:
+    raise SystemExit(f'Archive MD5 mismatch: {md5.hexdigest()}')
+if sha256.hexdigest() != image['sha256']:
+    raise SystemExit(f'Archive SHA-256 mismatch: {sha256.hexdigest()}')
+state.update(md5=md5.hexdigest(), sha256=sha256.hexdigest(), verified=True)
+persist()
+if partial != target:
+    partial.replace(target)
+print(f'Verified archive: {target.name}; SHA-256 {sha256.hexdigest()}', flush=True)

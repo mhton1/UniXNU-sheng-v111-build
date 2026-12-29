@@ -1,1 +1,59 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaAojIEJ1aWxkIG9uZSBoYXJkd2FyZSBib290IGltYWdlIGZvciBhIGxlZ2FjeSBpUGFkT1MgMTcgc2Vzc2lvbjoKIyAgIHNjcmlwdHMvYnVpbGQtc2Vzc2lvbi1pbWFnZS5zaCA8dGFnPiBbZXh0cmEgLS1rZXJuZWwtYXJnPS4uLiB2YWx1ZXNdCiMgICBhbiBleHRyYSAtLWtlcm5lbC1hcmc9bmFtZT12YWx1ZSByZXBsYWNlcyB0aGUgdGVtcGxhdGUncyB2YWx1ZSBmb3IgdGhhdCBuYW1lIChlLmcuIGJvb3QtZGlhZy1yZXN1bWU9MCB0dXJucyBpdCBvZmYpCiMgICB0YWcgICAgICBzZXNzaW9uLXByZWZpeGVkIGxhYmVsLCBlLmcuIGtzLTAwMSwgZ3B1LTAwMywgaW50LTAwMTsgYWxzbyBzaG93biBvbiB0aGUgZGlhZ25vc3RpYyBwYWdlCiMgSW5wdXRzIHRoYXQgYXJlIG5vdCBpbiBHaXQgKHRoZXkgY2FycnkgdGhlIHBsYXRmb3JtIHNlZWRzKTogYnVpbGQvc2Vzc2lvbi1pbWFnZS97cHJlbGluayxwYXlsb2FkfS50ZW1wbGF0ZS5qc29uLCB3aXRoIEBUQUdAIGluIHRoZSBuYW1lcy4KIyBGYWlscyBvbiBhbnkgc3RlcDsgcHJpbnRzIHRoZSBpbWFnZSwgaXRzIHNpemUgYW5kIHdoZXRoZXIgdGhlIGtlcm5lbCByZWFsbHkgY2hhbmdlZC4Kc2V0IC1ldW8gcGlwZWZhaWwKdGFnPSR7MTo/dXNhZ2U6IGJ1aWxkLXNlc3Npb24taW1hZ2Uuc2ggPHRhZz4gWy0ta2VybmVsLWFyZz0uLi5dfTsgc2hpZnQKREVWSUNFPSQoY2QgIiQoZGlybmFtZSAiJHtCQVNIX1NPVVJDRVswXX0iKS8uLiIgJiYgcHdkKQpVTklYTlVfUk9PVD0ke1VOSVhOVV9ST09UOi0kREVWSUNFLy4uL1VuaVhOVX0KY2QgIiRVTklYTlVfUk9PVCIKW1sgJHRhZyA9fiBeW2Etel0rLVswLTldKyQgXV0gfHwgeyBlY2hvICJ0YWcgbXVzdCBsb29rIGxpa2Uga3MtMDAxIiA+JjI7IGV4aXQgMTsgfQpUPWJ1aWxkL3Nlc3Npb24taW1hZ2UKZm9yIGYgaW4gcHJlbGluayBwYXlsb2FkOyBkbyBbWyAtZiAkVC8kZi50ZW1wbGF0ZS5qc29uIF1dIHx8IHsgZWNobyAibWlzc2luZyAkVC8kZi50ZW1wbGF0ZS5qc29uIGluICRVTklYTlVfUk9PVCIgPiYyOyBleGl0IDE7IH07IGRvbmUKIyBBIHJlcnVuIG9mIHRoZSBzYW1lIHRhZyByZXBsYWNlcyBpdHMgZWFybGllciBjYW5kaWRhdGUgKGVtaXRfcHJlbGluayByZWZ1c2VzIHRvIG92ZXJ3cml0ZSkuCnJtIC1mICJidWlsZC94bnUtcHJlbGluay9uYXRpdmUtb3duZXItdWZzLWNwdS1kZXNrdG9wLSR0YWctY2FuZGlkYXRlLm1hY2hvIiAiYnVpbGQveG51LXByZWxpbmsvbmF0aXZlLW93bmVyLXVmcy1jcHUtZGVza3RvcC0kdGFnLWNhbmRpZGF0ZS5qc29uIgpzZWQgInMvQFRBR0AvJHRhZy9nIiAiJFQvcHJlbGluay50ZW1wbGF0ZS5qc29uIiA+ICIkVC9wcmVsaW5rLSR0YWcuanNvbiIKcHl0aG9uMyAtICIkdGFnIiAiJEAiIDw8J1AnCmltcG9ydCBqc29uLHN5cwp0YWcsZXh0cmE9c3lzLmFyZ3ZbMV0sc3lzLmFyZ3ZbMjpdCmM9anNvbi5sb2FkcyhvcGVuKCdidWlsZC9zZXNzaW9uLWltYWdlL3BheWxvYWQudGVtcGxhdGUuanNvbicpLnJlYWQoKS5yZXBsYWNlKCdAVEFHQCcsdGFnKSkKIyBBbiBleHRyYSAtLWtlcm5lbC1hcmc9PG5hbWU+PTx2YWx1ZT4gcmVwbGFjZXMgdGhlIHRlbXBsYXRlJ3MgYXJndW1lbnQgb2YgdGhlIHNhbWUgbmFtZSAobm8gZHVwbGljYXRlIGJvb3QtYXJncykuCm5hbWVzPXthLnNwbGl0KCc9JywyKVsxXSBmb3IgYSBpbiBleHRyYSBpZiBhLnN0YXJ0c3dpdGgoJy0ta2VybmVsLWFyZz0nKSBhbmQgYS5jb3VudCgnPScpPj0yfQpjPVthIGZvciBhIGluIGMgaWYgbm90IChhLnN0YXJ0c3dpdGgoJy0ta2VybmVsLWFyZz0nKSBhbmQgYS5jb3VudCgnPScpPj0yIGFuZCBhLnNwbGl0KCc9JywyKVsxXSBpbiBuYW1lcyldCiMgLS1kYXRhLXJhbWRpc2s9UEFUSCBhbmQgLS1vd25lci10cnVzdC1jYWNoZT1QQVRIIHJlcGxhY2UgdGhlIHRlbXBsYXRlJ3MgRGF0YSBzZWVkIGFuZCBpdHMgb3JpZ2luYWwgdHJ1c3QgY2FjaGUuCmlmIGFueShhLnN0YXJ0c3dpdGgoJy0tb3duZXItdHJ1c3QtY2FjaGU9JykgZm9yIGEgaW4gZXh0cmEpOmM9W2EgZm9yIGEgaW4gYyBpZiBub3QgYS5zdGFydHN3aXRoKCctLW9yaWdpbmFsLXRydXN0LWNhY2hlPScpXQppZiBhbnkoYS5zdGFydHN3aXRoKCctLWRhdGEtcmFtZGlzaz0nKSBmb3IgYSBpbiBleHRyYSk6Yz1bYSBmb3IgYSBpbiBjIGlmIG5vdCBhLnN0YXJ0c3dpdGgoJy0tZGF0YS1yYW1kaXNrPScpXQppPWMuaW5kZXgoJy0ta2VybmVsLWFyZz10b3VjaD00JykKY1tpKzE6aSsxXT1bZictLWtlcm5lbC1hcmc9YnVpbGQtdGFnPXt0YWd9J10rZXh0cmEKanNvbi5kdW1wKGMsb3BlbihmJ2J1aWxkL3Nlc3Npb24taW1hZ2UvcGF5bG9hZC17dGFnfS5qc29uJywndycpLGluZGVudD0xKQpQCkxMVk1fUFJFRklYPSQoYnJldyAtLXByZWZpeCBsbHZtIDI+L2Rldi9udWxsIHx8IGVjaG8gL29wdC9ob21lYnJldy9vcHQvbGx2bSkKTExEX1BSRUZJWD0kKGJyZXcgLS1wcmVmaXggbGxkIDI+L2Rldi9udWxsIHx8IGVjaG8gL29wdC9ob21lYnJldy9vcHQvbGxkKQpleHBvcnQgUEFUSD0iJExMVk1fUFJFRklYL2JpbjokTExEX1BSRUZJWC9iaW46JFBBVEgiCiMgbGliU2hlbmdVZnMuYSBhbmQgbGliUmFtQmxvY2suYSBhcmUgbGlua2VkIGludG8gdGhlIGtlcm5lbDsgcmVidWlsZCB0aGVtIGZyb20gdGhlIGRyaXZlciBzb3VyY2VzIChzdGFsZSBhcmNoaXZlcyBvbmNlIGhpZCBuZXcgc3ltYm9scykuCnB5dGhvbjMgc2NyaXB0cy9idWlsZC1hcm0tZHJpdmVyLnB5IFNoZW5nVWZzCnB5dGhvbjMgc2NyaXB0cy9idWlsZC1hcm0tZHJpdmVyLnB5IFJhbUJsb2NrCiMgbGliQXJtQ3B1LmEgKFhOVV9BUk1DUFUpIGNhcnJpZXMgdGhlIFNQSSBhdHRhY2gvZGlzcGF0Y2ggdGhlIEdQVSBwcm9iZSBjYWxscy4KcHl0aG9uMyBzY3JpcHRzL2J1aWxkLWFybS1kcml2ZXIucHkgQXJtQ3B1CnB5dGhvbjMgc2NyaXB0cy9idWlsZC12aXJ0aW8tbW1pby1iaW5kaW5ncy5weSAtLWNvbXBvbmVudCBOYXRpdmVSYW1CbG9jayAtLWRpcmVjdG9yeSBidWlsZC9yYW0tYmxvY2sKcHl0aG9uMyBzY3JpcHRzL2J1aWxkLWdvcC1sZWdhY3ktZGlzcGxheS5weQojIE5hdGl2ZUFkcmVubyBpcyBsaW5rZWQgaW50byB0aGUga2VybmVsIChYTlVfTkFUSVZFX0FEUkVOTyk7IHRoZSBraXRzIHN0ZXAgYXBwZW5kcyB0byB0aGUgc2VydmljZSBhcmNoaXZlLgpweXRob24zIHNjcmlwdHMvYnVpbGQtYXJtLWRyaXZlci5weSBBZHJlbm83NDAKcHl0aG9uMyBzY3JpcHRzL2J1aWxkLWFkcmVubzc0MC1raXRzLnB5CiMgVGhlIHN0YWdlZCBBR1hBY2NlbGVyYXRvciAob3JpZ2luYWwgSU9BY2NlbGVyYXRvckVTIGRlc2NlbmRhbnQgZm9yIHRoZSBNZXRhbCBkaXNjb3ZlcnkpIGlzIGFwcGVuZGVkIHRvIHRoYXQgYXJjaGl2ZS4KcHl0aG9uMyBzY3JpcHRzL2J1aWxkLWFkcmVubzc0MC1hY2NlbGVyYXRvci5weQpweXRob24zIHNjcmlwdHMvYnVpbGQtY3B1LWRlc2t0b3Ata2VybmVsLnB5CnB5dGhvbjMgLWMgImltcG9ydCBqc29uLHN1YnByb2Nlc3M7c3VicHJvY2Vzcy5jaGVja19jYWxsKGpzb24ubG9hZChvcGVuKCdidWlsZC9zZXNzaW9uLWltYWdlL3ByZWxpbmstJHRhZy5qc29uJykpKSIKSz0iYnVpbGQveG51LXByZWxpbmsvbmF0aXZlLW93bmVyLXVmcy1jcHUtZGVza3RvcC0kdGFnLWNhbmRpZGF0ZS5tYWNobyIKcHl0aG9uMyBzY3JpcHRzL2NoZWNrLXBhbmljLWVudHJ5LWNvdmVyYWdlLnB5IC0ta2VybmVsICIkSyIKcHl0aG9uMyAtYyAiaW1wb3J0IGpzb24sc3VicHJvY2VzcztzdWJwcm9jZXNzLmNoZWNrX2NhbGwoanNvbi5sb2FkKG9wZW4oJ2J1aWxkL3Nlc3Npb24taW1hZ2UvcGF5bG9hZC0kdGFnLmpzb24nKSkpIgpweXRob24zIHNjcmlwdHMvcGFja2FnZS1zaGVuZy1ib290LnB5IC0tc2tpcC1xZW11CnB5dGhvbjMgc2NyaXB0cy9wYWNrYWdlLXNoZW5nLXhudS1ib290LnB5CklNRz0iYnVpbGQvc2hlbmcvYm9vdC9zaGVuZy11ZWZpLXhudS0kdGFnLmltZyIKY3AgYnVpbGQvc2hlbmcvYm9vdC9zaGVuZy11ZWZpLXhudS5pbWcgIiRJTUciCnNpemU9JChzdGF0IC1mICV6ICIkSU1HIik7IFtbICRzaXplID09IDIwMjUwMjE0NCBdXSB8fCB7IGVjaG8gInVuZXhwZWN0ZWQgaW1hZ2Ugc2l6ZSAkc2l6ZSIgPiYyOyBleGl0IDE7IH0KZWNobyAiQlVJTFQgJElNRyAoJHNpemUgYnl0ZXMpIHNoYTI1NiAkKHNoYXN1bSAtYSAyNTYgIiRJTUciIHwgY3V0IC1kJyAnIC1mMSkiCmVjaG8gImtlcm5lbDogJEsgIChncmVwIGl0IGZvciBhIHN0cmluZyBvZiB5b3VyIG5ldyBjb2RlIGJlZm9yZSBhc2tpbmcgZm9yIGEgYm9vdCkiCg==
+#!/usr/bin/env bash
+# Build one hardware boot image for a legacy iPadOS 17 session:
+#   scripts/build-session-image.sh <tag> [extra --kernel-arg=... values]
+#   an extra --kernel-arg=name=value replaces the template's value for that name (e.g. boot-diag-resume=0 turns it off)
+#   tag      session-prefixed label, e.g. ks-001, gpu-003, int-001; also shown on the diagnostic page
+# Inputs that are not in Git (they carry the platform seeds): build/session-image/{prelink,payload}.template.json, with @TAG@ in the names.
+# Fails on any step; prints the image, its size and whether the kernel really changed.
+set -euo pipefail
+tag=${1:?usage: build-session-image.sh <tag> [--kernel-arg=...]}; shift
+DEVICE=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
+UNIXNU_ROOT=${UNIXNU_ROOT:-$DEVICE/../UniXNU}
+cd "$UNIXNU_ROOT"
+[[ $tag =~ ^[a-z]+-[0-9]+$ ]] || { echo "tag must look like ks-001" >&2; exit 1; }
+T=build/session-image
+for f in prelink payload; do [[ -f $T/$f.template.json ]] || { echo "missing $T/$f.template.json in $UNIXNU_ROOT" >&2; exit 1; }; done
+# A rerun of the same tag replaces its earlier candidate (emit_prelink refuses to overwrite).
+rm -f "build/xnu-prelink/native-owner-ufs-cpu-desktop-$tag-candidate.macho" "build/xnu-prelink/native-owner-ufs-cpu-desktop-$tag-candidate.json"
+sed "s/@TAG@/$tag/g" "$T/prelink.template.json" > "$T/prelink-$tag.json"
+python3 - "$tag" "$@" <<'P'
+import json,sys
+tag,extra=sys.argv[1],sys.argv[2:]
+c=json.loads(open('build/session-image/payload.template.json').read().replace('@TAG@',tag))
+# An extra --kernel-arg=<name>=<value> replaces the template's argument of the same name (no duplicate boot-args).
+names={a.split('=',2)[1] for a in extra if a.startswith('--kernel-arg=') and a.count('=')>=2}
+c=[a for a in c if not (a.startswith('--kernel-arg=') and a.count('=')>=2 and a.split('=',2)[1] in names)]
+# --data-ramdisk=PATH and --owner-trust-cache=PATH replace the template's Data seed and its original trust cache.
+if any(a.startswith('--owner-trust-cache=') for a in extra):c=[a for a in c if not a.startswith('--original-trust-cache=')]
+if any(a.startswith('--data-ramdisk=') for a in extra):c=[a for a in c if not a.startswith('--data-ramdisk=')]
+i=c.index('--kernel-arg=touch=4')
+c[i+1:i+1]=[f'--kernel-arg=build-tag={tag}']+extra
+json.dump(c,open(f'build/session-image/payload-{tag}.json','w'),indent=1)
+P
+LLVM_PREFIX=$(brew --prefix llvm 2>/dev/null || echo /opt/homebrew/opt/llvm)
+LLD_PREFIX=$(brew --prefix lld 2>/dev/null || echo /opt/homebrew/opt/lld)
+export PATH="$LLVM_PREFIX/bin:$LLD_PREFIX/bin:$PATH"
+# libShengUfs.a and libRamBlock.a are linked into the kernel; rebuild them from the driver sources (stale archives once hid new symbols).
+python3 scripts/build-arm-driver.py ShengUfs
+python3 scripts/build-arm-driver.py RamBlock
+# libArmCpu.a (XNU_ARMCPU) carries the SPI attach/dispatch the GPU probe calls.
+python3 scripts/build-arm-driver.py ArmCpu
+python3 scripts/build-virtio-mmio-bindings.py --component NativeRamBlock --directory build/ram-block
+python3 scripts/build-gop-legacy-display.py
+# NativeAdreno is linked into the kernel (XNU_NATIVE_ADRENO); the kits step appends to the service archive.
+python3 scripts/build-arm-driver.py Adreno740
+python3 scripts/build-adreno740-kits.py
+# The staged AGXAccelerator (original IOAcceleratorES descendant for the Metal discovery) is appended to that archive.
+python3 scripts/build-adreno740-accelerator.py
+python3 scripts/build-cpu-desktop-kernel.py
+python3 -c "import json,subprocess;subprocess.check_call(json.load(open('build/session-image/prelink-$tag.json')))"
+K="build/xnu-prelink/native-owner-ufs-cpu-desktop-$tag-candidate.macho"
+python3 scripts/check-panic-entry-coverage.py --kernel "$K"
+python3 -c "import json,subprocess;subprocess.check_call(json.load(open('build/session-image/payload-$tag.json')))"
+python3 scripts/package-sheng-boot.py --skip-qemu
+python3 scripts/package-sheng-xnu-boot.py
+IMG="build/sheng/boot/sheng-uefi-xnu-$tag.img"
+cp build/sheng/boot/sheng-uefi-xnu.img "$IMG"
+size=$(stat -f %z "$IMG"); [[ $size == 202502144 ]] || { echo "unexpected image size $size" >&2; exit 1; }
+echo "BUILT $IMG ($size bytes) sha256 $(shasum -a 256 "$IMG" | cut -d' ' -f1)"
+echo "kernel: $K  (grep it for a string of your new code before asking for a boot)"

@@ -1,1 +1,113 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJCb3VuZGVkIENTMzVMNDMgSEFMTyBXTUZXL1dNRFIgaW1wb3J0OyBubyBkZXZpY2UgSS9PIG9yIGJ1bmRsZWQgdHVuaW5nLgoKVGhlIHJlZ2lzdGVyIHdpbmRvd3MgYW5kIGJ5dGUvd29yZCBhZGRyZXNzaW5nIGZvbGxvdyB0aGUgbWFudWZhY3R1cmVyIHNoZW5nCnByb3RvY29sIGFuZCBDaXJydXMgV01GVyBzY2hlbWFzLiBDb2VmZmljaWVudHMgcmV0YWluIGFsZ29yaXRobSBJRHM6IG9mZnNldHMKYXJlIHJlc29sdmVkIGFnYWluc3QgdGhlIERTUCdzIGFjdHVhbCBhbGdvcml0aG0gdGFibGUgYWZ0ZXIgZmlybXdhcmUgbG9hZGluZy4KIiIiCmltcG9ydCBzdHJ1Y3QKZnJvbSBzaGVuZ19zdG9ja19hdWRpbyBpbXBvcnQgSW52YWxpZCwgUmVhZGVyLCByZXF1aXJlLCBzaGEKCiMgSEFMTyBtZW1vcnkgd2luZG93cywgaW5jbHVzaXZlIGVuZCByb3VuZGVkIHRvIHRoZSBmaW5hbCByZWdpc3RlciB3b3JkLgpNRU1PUlkgPSB7NTogKDB4MjgwMDAwMCwgMHg4MDAwLCA0KSwgNjogKDB4MzQwMDAwMCwgMHgxZmY4LCA0KSwKICAgICAgICAgIDB4MTA6ICgweDM4MDAwMDAsIDB4NGZlYywgNSksIDB4MTE6ICgweDIwMDAwMDAsIDB4NjAwMCwgMyksCiAgICAgICAgICAweDEyOiAoMHgyYzAwMDAwLCAweDE3ZjQsIDMpfQoKCmRlZiByZWdpc3RlcihraW5kLCB3b3Jkcywgc2l6ZSk6CiAgICByZXF1aXJlKGtpbmQgaW4gTUVNT1JZIGFuZCB3b3JkcyA+PSAwIGFuZCAwIDwgc2l6ZSA8PSAxMDI0ICogMTAyNCwgJ0hBTE8gbWVtb3J5IGtpbmQvc2l6ZScpCiAgICBiYXNlLCBzcGFuLCBzdHJpZGUgPSBNRU1PUllba2luZF0KICAgIG9mZnNldCA9IHdvcmRzICogc3RyaWRlCiAgICBpZiBraW5kIGluICgweDExLCAweDEyKToKICAgICAgICBvZmZzZXQgJj0gfjMKICAgIHJlcXVpcmUobm90IG9mZnNldCAlIDQgYW5kIG5vdCBzaXplICUgNCBhbmQgb2Zmc2V0IDw9IHNwYW4gYW5kIHNpemUgPD0gc3BhbiAtIG9mZnNldCwgJ0hBTE8gbWVtb3J5IGJvdW5kcycpCiAgICByZXR1cm4gYmFzZSArIG9mZnNldAoKCmRlZiBzdHJpbmcociwgc2l6ZSk6CiAgICBsZW5ndGggPSBpbnQuZnJvbV9ieXRlcyhyLnRha2Uoc2l6ZSksICdsaXR0bGUnKQogICAgYm9keSA9IHIudGFrZShsZW5ndGgpCiAgICByLnRha2UoLShsZW5ndGggKyBzaXplKSAlIDQpCiAgICByZXF1aXJlKGInXDAnIG5vdCBpbiBib2R5LCAnZW1iZWRkZWQgbWV0YWRhdGEgTlVMJykKICAgIHJldHVybiBib2R5LmRlY29kZSgnYXNjaWknKQoKCmRlZiBjb250cm9scyhkYXRhKToKICAgIHIsIHJlc3VsdCA9IFJlYWRlcihkYXRhKSwgW10KICAgIGFsZ29yaXRobSwgPSByLndvcmRzKCkKICAgIG5hbWUgPSBzdHJpbmcociwgMSkKICAgIHN0cmluZyhyLCAyKQogICAgY291bnQsID0gci53b3JkcygpCiAgICByZXF1aXJlKGFsZ29yaXRobSBhbmQgY291bnQgPD0gNDA5NiwgJ2FsZ29yaXRobSBtZXRhZGF0YScpCiAgICBmb3IgXyBpbiByYW5nZShjb3VudCk6CiAgICAgICAgb2Zmc2V0LCBraW5kLCBzaXplID0gc3RydWN0LnVucGFjaygnPEhISScsIHIudGFrZSg4KSkKICAgICAgICBjID0gUmVhZGVyKHIudGFrZShzaXplKSkKICAgICAgICBzaG9ydCA9IHN0cmluZyhjLCAxKQogICAgICAgIHN0cmluZyhjLCAxKQogICAgICAgIHN0cmluZyhjLCAyKQogICAgICAgIGN0bF90eXBlLCBmbGFncywgbGVuZ3RoID0gc3RydWN0LnVucGFjaygnPEhISScsIGMudGFrZSg4KSkKICAgICAgICBjLmRvbmUoKQogICAgICAgIHJlcXVpcmUoa2luZCBpbiAoNSwgNikgYW5kIGxlbmd0aCBhbmQgbGVuZ3RoIDw9IDY1NTM2LCAnY29udHJvbCBtZW1vcnknKQogICAgICAgIHJlcXVpcmUoY3RsX3R5cGUgaW4gKDQsIDB4MTAwMCwgMHgxMDAxLCAweDEwMDIsIDB4MTAwNCksICdjb250cm9sIHR5cGUnKQogICAgICAgIHJlc3VsdC5hcHBlbmQoZGljdChhbGdvcml0aG09YWxnb3JpdGhtLCBhbGdvcml0aG1fbmFtZT1uYW1lLCBuYW1lPXNob3J0LCB3b3Jkcz1vZmZzZXQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgIGtpbmQ9a2luZCwgYnl0ZXM9bGVuZ3RoLCBmbGFncz1mbGFncywgY29udHJvbF90eXBlPWN0bF90eXBlKSkKICAgIHIuZG9uZSgpCiAgICByZXR1cm4gcmVzdWx0CgoKZGVmIGZpcm13YXJlKGRhdGEpOgogICAgcmVxdWlyZSg0MCA8PSBsZW4oZGF0YSkgPD0gMTAyNCAqIDEwMjQsICdXTUZXIHNpemUnKQogICAgciA9IFJlYWRlcihkYXRhKQogICAgcmVxdWlyZShyLnRha2UoNCkgPT0gYidXTUZXJywgJ1dNRlcgbWFnaWMnKQogICAgaGVhZGVyLCA9IHIud29yZHMoKQogICAgcmV2aXNpb24sIGNvcmUsIHZlcnNpb24gPSBzdHJ1Y3QudW5wYWNrKCc8SEJCJywgci50YWtlKDQpKQogICAgcmVxdWlyZShoZWFkZXIgPT0gNDAgYW5kIGNvcmUgPT0gNCBhbmQgdmVyc2lvbiA9PSAzLCAnV01GVyBoZWFkZXIvY29yZS92ZXJzaW9uJykKICAgIHhtLCB5bSwgcG0sIHptID0gci53b3Jkcyg0KQogICAgcmVxdWlyZSgwIDwgeG0gPD0gODE5MiBhbmQgMCA8IHltIDw9IDIwNDggYW5kIDAgPCBwbSA8PSA1MTE1IGFuZCB6bSA9PSAwLCAnV01GVyBtZW1vcnkgc2l6ZXMnKQogICAgci50YWtlKDEyKSAgIyB0aW1lc3RhbXAvY2hlY2tzdW07IGlucHV0IFNIQTI1NiBpcyB2ZXJpZmllZCBieSB0aGUgY2FsbGVyCiAgICBkZWNsYXJlZCA9IHs1OiB4bSAqIDQsIDY6IHltICogNCwgMHgxMDogKHBtICogNSArIDMpICYgfjMsCiAgICAgICAgICAgICAgICAweDExOiAoeG0gKiAzICsgMykgJiB+MywgMHgxMjogKHltICogMyArIDMpICYgfjN9CiAgICBzZWdtZW50cywgbWV0YWRhdGEgPSBbXSwgW10KICAgIHdoaWxlIHIucG9zIDwgbGVuKGRhdGEpOgogICAgICAgIG9mZnNldCwgbGVuZ3RoID0gci53b3JkcygyKQogICAgICAgIGtpbmQsIHdvcmRzID0gb2Zmc2V0ID4+IDI0LCBvZmZzZXQgJiAweGZmZmZmZgogICAgICAgIGJvZHkgPSByLnRha2UobGVuZ3RoKQogICAgICAgIGlmIGtpbmQgaW4gTUVNT1JZOgogICAgICAgICAgICByZWcgPSByZWdpc3RlcihraW5kLCB3b3JkcywgbGVuZ3RoKQogICAgICAgICAgICByZXF1aXJlKHJlZyAtIE1FTU9SWVtraW5kXVswXSArIGxlbmd0aCA8PSBkZWNsYXJlZFtraW5kXSwgJ1dNRlcgZGVjbGFyZWQgbWVtb3J5IGJvdW5kcycpCiAgICAgICAgICAgIHNlZ21lbnRzLmFwcGVuZChkaWN0KGtpbmQ9a2luZCwgd29yZHM9d29yZHMsIHJlZ2lzdGVyPXJlZywgZGF0YT1ib2R5KSkKICAgICAgICBlbGlmIGtpbmQgPT0gMHhmMjoKICAgICAgICAgICAgbWV0YWRhdGEuZXh0ZW5kKGNvbnRyb2xzKGJvZHkpKQogICAgICAgIGVsc2U6CiAgICAgICAgICAgIHJlcXVpcmUoa2luZCBpbiAoMHhmZSwgMHhmZiksICd1bnN1cHBvcnRlZCBXTUZXIHJlZ2lvbicpCiAgICAgICAgcmVxdWlyZShsZW4oc2VnbWVudHMpIDw9IDEwMjQgYW5kIGxlbihtZXRhZGF0YSkgPD0gNDA5NiwgJ1dNRlcgcmVjb3JkIGNvdW50JykKICAgIHIuZG9uZSgpCiAgICByZXF1aXJlKHNlZ21lbnRzIGFuZCBtZXRhZGF0YSwgJ1dNRlcgZW1wdHkgaW1hZ2UnKQogICAgaWRlbnRpdGllcyA9IFsoeFsnYWxnb3JpdGhtJ10sIHhbJ2tpbmQnXSwgeFsnbmFtZSddKSBmb3IgeCBpbiBtZXRhZGF0YV0KICAgIHJlcXVpcmUobGVuKHNldChpZGVudGl0aWVzKSkgPT0gbGVuKGlkZW50aXRpZXMpLCAnZHVwbGljYXRlIGZpcm13YXJlIGNvbnRyb2wnKQogICAgcmV0dXJuIGRpY3Qoc2hhMjU2PXNoYShkYXRhKSwgcmV2aXNpb249cmV2aXNpb24sIG1lbW9yeV93b3Jkcz0oeG0sIHltLCBwbSksIHNlZ21lbnRzPXNlZ21lbnRzLCBjb250cm9scz1tZXRhZGF0YSkKCgpkZWYgY29lZmZpY2llbnRzKGRhdGEsIGZ3KToKICAgIHJlcXVpcmUoMTYgPD0gbGVuKGRhdGEpIDw9IDEwMjQgKiAxMDI0LCAnV01EUiBzaXplJykKICAgIHIgPSBSZWFkZXIoZGF0YSkKICAgIHJlcXVpcmUoci50YWtlKDQpID09IGInV01EUicsICdXTURSIG1hZ2ljJykKICAgIGhlYWRlciwgPSByLndvcmRzKCkKICAgIHZlcnNpb24sIGNvcmUgPSByLnRha2UoNCksIHIudGFrZSg0KQogICAgcmVxdWlyZShoZWFkZXIgPT0gMTYgYW5kIHZlcnNpb25bM10gPT0gMSBhbmQgY29yZVszXSA9PSA0LCAnV01EUiBoZWFkZXIvdmVyc2lvbi9jb3JlJykKICAgIHJlcXVpcmUoZndbJ3NlZ21lbnRzJ10sICdmaXJtd2FyZSByZXF1aXJlZCBiZWZvcmUgY29lZmZpY2llbnRzJykKICAgIHJlc3VsdCA9IFtdCiAgICB3aGlsZSByLnBvcyA8IGxlbihkYXRhKToKICAgICAgICBvZmZzZXQsIGtpbmQsIGFsZ29yaXRobSwgdmVyc2lvbiwgcmF0ZSwgc2l6ZSA9IHN0cnVjdC51bnBhY2soJzxISElJSUknLCByLnRha2UoMjApKQogICAgICAgIGJvZHkgPSByLnRha2Uoc2l6ZSkKICAgICAgICByLnRha2UoLXNpemUgJSA0KQogICAgICAgIGlmIGtpbmQgaW4gTUVNT1JZOgogICAgICAgICAgICByZXF1aXJlKGtpbmQgIT0gMHgxMCBhbmQgYWxnb3JpdGhtIGFuZCBzaXplIGFuZCBub3Qgc2l6ZSAlIDQgYW5kIG5vdCBvZmZzZXQgJSA0LAogICAgICAgICAgICAgICAgICAgICdjb2VmZmljaWVudCBpZGVudGl0eS9hbGlnbm1lbnQnKQogICAgICAgICAgICByZXF1aXJlKHJhdGUgaW4gKDAsIDQ4MDAwKSwgJ2NvZWZmaWNpZW50IHNhbXBsZSByYXRlJykKICAgICAgICAgICAgcmVzdWx0LmFwcGVuZChkaWN0KGtpbmQ9a2luZCwgb2Zmc2V0PW9mZnNldCwgYWxnb3JpdGhtPWFsZ29yaXRobSwgdmVyc2lvbj12ZXJzaW9uLCByYXRlPXJhdGUsIGRhdGE9Ym9keSkpCiAgICAgICAgZWxzZToKICAgICAgICAgICAgcmVxdWlyZShraW5kIGluICgweGZlMDAsIDB4ZmYwMCwgMHhmYzAwKSwgJ3Vuc3VwcG9ydGVkIFdNRFIgdHlwZScpCiAgICByLmRvbmUoKQogICAgcmVxdWlyZShyZXN1bHQsICdlbXB0eSBjb2VmZmljaWVudHMnKQogICAgcmV0dXJuIHJlc3VsdAo=
+#!/usr/bin/env python3
+"""Bounded CS35L43 HALO WMFW/WMDR import; no device I/O or bundled tuning.
+
+The register windows and byte/word addressing follow the manufacturer sheng
+protocol and Cirrus WMFW schemas. Coefficients retain algorithm IDs: offsets
+are resolved against the DSP's actual algorithm table after firmware loading.
+"""
+import struct
+from sheng_stock_audio import Invalid, Reader, require, sha
+
+# HALO memory windows, inclusive end rounded to the final register word.
+MEMORY = {5: (0x2800000, 0x8000, 4), 6: (0x3400000, 0x1ff8, 4),
+          0x10: (0x3800000, 0x4fec, 5), 0x11: (0x2000000, 0x6000, 3),
+          0x12: (0x2c00000, 0x17f4, 3)}
+
+
+def register(kind, words, size):
+    require(kind in MEMORY and words >= 0 and 0 < size <= 1024 * 1024, 'HALO memory kind/size')
+    base, span, stride = MEMORY[kind]
+    offset = words * stride
+    if kind in (0x11, 0x12):
+        offset &= ~3
+    require(not offset % 4 and not size % 4 and offset <= span and size <= span - offset, 'HALO memory bounds')
+    return base + offset
+
+
+def string(r, size):
+    length = int.from_bytes(r.take(size), 'little')
+    body = r.take(length)
+    r.take(-(length + size) % 4)
+    require(b'\0' not in body, 'embedded metadata NUL')
+    return body.decode('ascii')
+
+
+def controls(data):
+    r, result = Reader(data), []
+    algorithm, = r.words()
+    name = string(r, 1)
+    string(r, 2)
+    count, = r.words()
+    require(algorithm and count <= 4096, 'algorithm metadata')
+    for _ in range(count):
+        offset, kind, size = struct.unpack('<HHI', r.take(8))
+        c = Reader(r.take(size))
+        short = string(c, 1)
+        string(c, 1)
+        string(c, 2)
+        ctl_type, flags, length = struct.unpack('<HHI', c.take(8))
+        c.done()
+        require(kind in (5, 6) and length and length <= 65536, 'control memory')
+        require(ctl_type in (4, 0x1000, 0x1001, 0x1002, 0x1004), 'control type')
+        result.append(dict(algorithm=algorithm, algorithm_name=name, name=short, words=offset,
+                           kind=kind, bytes=length, flags=flags, control_type=ctl_type))
+    r.done()
+    return result
+
+
+def firmware(data):
+    require(40 <= len(data) <= 1024 * 1024, 'WMFW size')
+    r = Reader(data)
+    require(r.take(4) == b'WMFW', 'WMFW magic')
+    header, = r.words()
+    revision, core, version = struct.unpack('<HBB', r.take(4))
+    require(header == 40 and core == 4 and version == 3, 'WMFW header/core/version')
+    xm, ym, pm, zm = r.words(4)
+    require(0 < xm <= 8192 and 0 < ym <= 2048 and 0 < pm <= 5115 and zm == 0, 'WMFW memory sizes')
+    r.take(12)  # timestamp/checksum; input SHA256 is verified by the caller
+    declared = {5: xm * 4, 6: ym * 4, 0x10: (pm * 5 + 3) & ~3,
+                0x11: (xm * 3 + 3) & ~3, 0x12: (ym * 3 + 3) & ~3}
+    segments, metadata = [], []
+    while r.pos < len(data):
+        offset, length = r.words(2)
+        kind, words = offset >> 24, offset & 0xffffff
+        body = r.take(length)
+        if kind in MEMORY:
+            reg = register(kind, words, length)
+            require(reg - MEMORY[kind][0] + length <= declared[kind], 'WMFW declared memory bounds')
+            segments.append(dict(kind=kind, words=words, register=reg, data=body))
+        elif kind == 0xf2:
+            metadata.extend(controls(body))
+        else:
+            require(kind in (0xfe, 0xff), 'unsupported WMFW region')
+        require(len(segments) <= 1024 and len(metadata) <= 4096, 'WMFW record count')
+    r.done()
+    require(segments and metadata, 'WMFW empty image')
+    identities = [(x['algorithm'], x['kind'], x['name']) for x in metadata]
+    require(len(set(identities)) == len(identities), 'duplicate firmware control')
+    return dict(sha256=sha(data), revision=revision, memory_words=(xm, ym, pm), segments=segments, controls=metadata)
+
+
+def coefficients(data, fw):
+    require(16 <= len(data) <= 1024 * 1024, 'WMDR size')
+    r = Reader(data)
+    require(r.take(4) == b'WMDR', 'WMDR magic')
+    header, = r.words()
+    version, core = r.take(4), r.take(4)
+    require(header == 16 and version[3] == 1 and core[3] == 4, 'WMDR header/version/core')
+    require(fw['segments'], 'firmware required before coefficients')
+    result = []
+    while r.pos < len(data):
+        offset, kind, algorithm, version, rate, size = struct.unpack('<HHIIII', r.take(20))
+        body = r.take(size)
+        r.take(-size % 4)
+        if kind in MEMORY:
+            require(kind != 0x10 and algorithm and size and not size % 4 and not offset % 4,
+                    'coefficient identity/alignment')
+            require(rate in (0, 48000), 'coefficient sample rate')
+            result.append(dict(kind=kind, offset=offset, algorithm=algorithm, version=version, rate=rate, data=body))
+        else:
+            require(kind in (0xfe00, 0xff00, 0xfc00), 'unsupported WMDR type')
+    r.done()
+    require(result, 'empty coefficients')
+    return result

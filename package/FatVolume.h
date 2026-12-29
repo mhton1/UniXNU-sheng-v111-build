@@ -1,1 +1,53 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KLyogQSByZWFkLW9ubHkgRkFUMTYvRkFUMzIgdm9sdW1lIG92ZXIgYSBieXRlIHJlYWQgY2FsbGJhY2s6IGVub3VnaCB0byBmaW5kIGEgZmlsZSBieSBpdHMgbG9uZyBvciBzaG9ydCAoOC4zKSBuYW1lIGluIGEgZGlyZWN0b3J5IHBhdGggYW5kIHJlYWQKICogYW55IHJhbmdlIG9mIGl0LiBVc2VkIHRvIHRha2UgdGhlIGRldmljZSdzIG93biBmaXJtd2FyZSBmaWxlcyBmcm9tIGl0cyBmaXJtd2FyZSBwYXJ0aXRpb24gaW4gcGxhY2UuIE5vIGFsbG9jYXRpb246IHRoZSBvbmUgc2VjdG9yIG9mCiAqIHRoZSBhbGxvY2F0aW9uIHRhYmxlIGluIHVzZSBpcyBjYWNoZWQgaW4gdGhlIHZvbHVtZS4gVGhlIHZvbHVtZSdzIG1ldGFkYXRhIGlzIHVudHJ1c3RlZDogZXZlcnkgY2x1c3RlciBudW1iZXIgYW5kIGNoYWluIGlzIGJvdW5kcwogKiBjaGVja2VkIGFuZCBldmVyeSBjaGFpbiB3YWxrIGlzIGJvdW5kZWQsIHNvIGEgZGFtYWdlZCB2b2x1bWUgZ2l2ZXMgYW4gZXJyb3IsIG5ldmVyIGEgbG9vcCBvciBhIHJlYWQgb3V0c2lkZSB0aGUgcGFydGl0aW9uLiAqLwojaWZuZGVmIEZBVF9WT0xVTUVfSAojZGVmaW5lIEZBVF9WT0xVTUVfSAojaW5jbHVkZSA8c3RkZGVmLmg+CiNpbmNsdWRlIDxzdGRpbnQuaD4KI2lmZGVmIF9fY3BsdXNwbHVzCmV4dGVybiAiQyIgewojZW5kaWYKCi8qIFJlYWRzIGxlbmd0aCBieXRlcyBhdCBvZmZzZXQgKGZyb20gdGhlIHBhcnRpdGlvbiBzdGFydCkgaW50byB0bzsgcmV0dXJucyAwIG9uIHN1Y2Nlc3MuICovCnR5cGVkZWYgaW50ICgqRmF0UmVhZCkodm9pZCAqY29udGV4dCwgdWludDY0X3Qgb2Zmc2V0LCB2b2lkICp0bywgc2l6ZV90IGxlbmd0aCk7CgplbnVtIHsKICAgIEZhdE9rID0gMCwKICAgIEZhdFJlYWRFcnJvciA9IC0xLAogICAgRmF0Tm90RmF0ID0gLTIsICAgICAvKiBubyBib290IHNlY3RvciBvZiBhIEZBVDE2IG9yIEZBVDMyIHZvbHVtZSAqLwogICAgRmF0Tm90Rm91bmQgPSAtMywKICAgIEZhdE5vdERpcmVjdG9yeSA9IC00LAogICAgRmF0SXNEaXJlY3RvcnkgPSAtNSwKICAgIEZhdERhbWFnZWQgPSAtNiwgICAgLyogYSBjbHVzdGVyIGNoYWluIGxlYXZlcyB0aGUgdm9sdW1lLCBsb29wcyBvciBpcyBzaG9ydGVyIHRoYW4gdGhlIGZpbGUgKi8KICAgIEZhdFJhbmdlID0gLTcsICAgICAgLyogdGhlIHJlYWQgZ29lcyBwYXN0IHRoZSBlbmQgb2YgdGhlIGZpbGUgKi8KfTsKCnR5cGVkZWYgc3RydWN0IHsKICAgIEZhdFJlYWQgcmVhZDsKICAgIHZvaWQgKmNvbnRleHQ7CiAgICB1aW50NjRfdCBzaXplOyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8qIHBhcnRpdGlvbiBieXRlcyAqLwogICAgdWludDhfdCBmYXQzMjsKICAgIHVpbnQzMl90IHNlY3Rvcl9ieXRlcywgY2x1c3Rlcl9ieXRlcywgY2x1c3RlcnM7ICAgLyogY2x1c3RlcnM6IGRhdGEgY2x1c3RlcnMsIG51bWJlcmVkIDIgLi4gY2x1c3RlcnMgKyAxICovCiAgICB1aW50NjRfdCBmYXRfb2Zmc2V0LCByb290X29mZnNldCwgZGF0YV9vZmZzZXQ7ICAgIC8qIGJ5dGVzIGZyb20gdGhlIHBhcnRpdGlvbiBzdGFydDsgcm9vdF9vZmZzZXQgaXMgRkFUMTYgb25seSAqLwogICAgdWludDMyX3Qgcm9vdF9lbnRyaWVzLCByb290X2NsdXN0ZXI7ICAgICAgICAgICAgICAvKiByb290X2VudHJpZXM6IEZBVDE2IGZpeGVkIHJvb3Q7IHJvb3RfY2x1c3RlcjogRkFUMzIgKi8KICAgIHVpbnQ2NF90IGNhY2hlZF9zZWN0b3I7ICAgICAgICAgICAgICAgICAgICAgICAgICAgLyogVUlOVDY0X01BWDogbm90aGluZyBjYWNoZWQgKi8KICAgIHVpbnQ4X3Qgc2VjdG9yWzQwOTZdOwp9IEZhdFZvbHVtZTsKCnR5cGVkZWYgc3RydWN0IHsKICAgIHVpbnQzMl90IGZpcnN0X2NsdXN0ZXIsIHNpemU7CiAgICB1aW50OF90IGRpcmVjdG9yeTsKfSBGYXRGaWxlOwoKaW50IGZhdF9tb3VudChGYXRWb2x1bWUgKnYsIHVpbnQ2NF90IHNpemUsIEZhdFJlYWQgcmVhZCwgdm9pZCAqY29udGV4dCk7Ci8qIHBhdGg6IG5hbWVzIHNlcGFyYXRlZCBieSAnLycsIGVhY2ggbWF0Y2hlZCBpbiBhbnkgY2FzZSBhZ2FpbnN0IHRoZSBsb25nIG5hbWUsIGVsc2UgdGhlIDguMyBuYW1lICgiaW1hZ2UvYWRzcC5iMDAiKS4gKi8KaW50IGZhdF9vcGVuKEZhdFZvbHVtZSAqdiwgY29uc3QgY2hhciAqcGF0aCwgRmF0RmlsZSAqZmlsZSk7CmludCBmYXRfcmVhZChGYXRWb2x1bWUgKnYsIGNvbnN0IEZhdEZpbGUgKmZpbGUsIHVpbnQ2NF90IG9mZnNldCwgdm9pZCAqdG8sIHNpemVfdCBsZW5ndGgpOwoKI2lmZGVmIF9fY3BsdXNwbHVzCn0KI2VuZGlmCiNlbmRpZgo=
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+/* A read-only FAT16/FAT32 volume over a byte read callback: enough to find a file by its long or short (8.3) name in a directory path and read
+ * any range of it. Used to take the device's own firmware files from its firmware partition in place. No allocation: the one sector of
+ * the allocation table in use is cached in the volume. The volume's metadata is untrusted: every cluster number and chain is bounds
+ * checked and every chain walk is bounded, so a damaged volume gives an error, never a loop or a read outside the partition. */
+#ifndef FAT_VOLUME_H
+#define FAT_VOLUME_H
+#include <stddef.h>
+#include <stdint.h>
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+/* Reads length bytes at offset (from the partition start) into to; returns 0 on success. */
+typedef int (*FatRead)(void *context, uint64_t offset, void *to, size_t length);
+
+enum {
+    FatOk = 0,
+    FatReadError = -1,
+    FatNotFat = -2,     /* no boot sector of a FAT16 or FAT32 volume */
+    FatNotFound = -3,
+    FatNotDirectory = -4,
+    FatIsDirectory = -5,
+    FatDamaged = -6,    /* a cluster chain leaves the volume, loops or is shorter than the file */
+    FatRange = -7,      /* the read goes past the end of the file */
+};
+
+typedef struct {
+    FatRead read;
+    void *context;
+    uint64_t size;                                    /* partition bytes */
+    uint8_t fat32;
+    uint32_t sector_bytes, cluster_bytes, clusters;   /* clusters: data clusters, numbered 2 .. clusters + 1 */
+    uint64_t fat_offset, root_offset, data_offset;    /* bytes from the partition start; root_offset is FAT16 only */
+    uint32_t root_entries, root_cluster;              /* root_entries: FAT16 fixed root; root_cluster: FAT32 */
+    uint64_t cached_sector;                           /* UINT64_MAX: nothing cached */
+    uint8_t sector[4096];
+} FatVolume;
+
+typedef struct {
+    uint32_t first_cluster, size;
+    uint8_t directory;
+} FatFile;
+
+int fat_mount(FatVolume *v, uint64_t size, FatRead read, void *context);
+/* path: names separated by '/', each matched in any case against the long name, else the 8.3 name ("image/adsp.b00"). */
+int fat_open(FatVolume *v, const char *path, FatFile *file);
+int fat_read(FatVolume *v, const FatFile *file, uint64_t offset, void *to, size_t length);
+
+#ifdef __cplusplus
+}
+#endif
+#endif

@@ -1,1 +1,231 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJSZWFkIHNoZW5nIGNoYXJnaW5nIHRlbGVtZXRyeSwgb3IgcnVuIGl0cyBtYWNPUyBhdXRoZW50aWNhdGlvbiBzdGF0ZSBtYWNoaW5lIG9uIExpbnV4IHN5c2ZzLiIiIgppbXBvcnQgYXJncGFyc2UKaW1wb3J0IGN0eXBlcwppbXBvcnQgZXJybm8KaW1wb3J0IGdsb2IKaW1wb3J0IGhhc2hsaWIKaW1wb3J0IGhtYWMKaW1wb3J0IGpzb24KaW1wb3J0IG9zCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgc2VjcmV0cwppbXBvcnQgc3RydWN0CmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCB0ZW1wZmlsZQppbXBvcnQgdGltZQoKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdClBBQ0tBR0UgPSBST09UIC8gJ2tpdHMvc2hlbmcnIGlmIChST09UIC8gJ2tpdHMvc2hlbmcnKS5pc19kaXIoKSBlbHNlIFJPT1QgLyAncGFja2FnZScKUFJPUEVSVElFUyA9IHsKICAgIDB4MDM6ICdhdXRoZW50aWMnLCAweGE1OiAnc2xhdmVfYXV0aGVudGljJywgMHgxNjogJ2FkYXB0ZXJfaWQnLCAweDE3OiAnYWRhcHRlcl9zdmlkJywKICAgIDB4MTg6ICdwZF92ZXJpZmVkJywgMHgxOTogJ3BkbzInLCAweDMyOiAnYXBkb19tYXgnLCAweDMzOiAncG93ZXJfbWF4JywKICAgIDB4MmI6ICdmYXN0Y2hnX21vZGUnLCAweDMxOiAncXVpY2tfY2hhcmdlX3R5cGUnLCAweGU3OiAncHBzX3B0ZicsCiAgICAweDFiOiAnYnEyNTk3eF9jaGlwX29rJywgMHgxYzogJ2JxMjU5N3hfc2xhdmVfY2hpcF9vaycsIDB4MWQ6ICdicTI1OTd4X2J1c19jdXJyZW50JywKICAgIDB4MWU6ICdicTI1OTd4X3NsYXZlX2J1c19jdXJyZW50JywgMHgyMDogJ2JxMjU5N3hfYnVzX3ZvbHRhZ2UnLCAweDIzOiAnYnEyNTk3eF9iYXR0ZXJ5X3ZvbHRhZ2UnLAp9ClZETV9DT01NQU5EUyA9IHsweDBkOiAxLCAweDBlOiAyLCAweDBmOiAzLCAweDEwOiA0LCAweDExOiA1LCAweDEyOiA2LCAweDEzOiA3LCAweDE0OiA4fQpTVEFURVMgPSAoJ2lkbGUnLCAnZ2F1Z2UtY2hlY2snLCAnZ2F1Z2UtY2hhbGxlbmdlJywgJ2dhdWdlLWRpZ2VzdCcsICdnYXVnZS1tYXJrJywgJ2FkYXB0ZXItY2hlY2snLAogICAgICAgICAgJ2hvc3Qtcm9sZScsICd2ZG0td3JpdGUnLCAndmRtLXN0YXRlJywgJ3ZkbS1kaWdlc3QnLCAnYWRhcHRlci1pZCcsICd2ZXJpZmllZCcsICdyZXZlcnNlJywKICAgICAgICAgICdjb21wZW5zYXRpb24nLCAncGQtbWFyaycsICdkaWFnbm9zdGljcycsICdkb25lJywgJ2ZhaWxlZCcpCldSQVBQRVIgPSAnJycjaW5jbHVkZSAiU2hlbmdDaGFyZ2VBdXRoLmgiCiNpbmNsdWRlIDxzdGRkZWYuaD4Kc2l6ZV90IGF1dGhfc2l6ZSh2b2lkKSB7cmV0dXJuIHNpemVvZihTaGVuZ0NoYXJnZUF1dGgpO30Kdm9pZCBhdXRoX29wZW4oU2hlbmdDaGFyZ2VBdXRoICphLCB2b2lkICgqcikodm9pZCAqLCB1aW50MzJfdCksCiB2b2lkICgqaCkoY29uc3QgdWludDhfdCAqLCB1aW50MzJfdCwgY29uc3QgdWludDhfdCAqLCB1aW50MzJfdCwgdWludDhfdCAqKSkgewogU2hlbmdDaGFyZ2VDcnlwdG8gYz17cixofTsgc2hlbmdfY2hhcmdlX2F1dGhfaW5pdChhLCZjKTsKfQp1bnNpZ25lZCBhdXRoX3N0YXRlKGNvbnN0IFNoZW5nQ2hhcmdlQXV0aCAqYSkge3JldHVybiBhLT5zdGF0ZTt9CnZvaWQgYXV0aF9ob3N0KFNoZW5nQ2hhcmdlQXV0aCAqYSwgaW50IGhvc3QpIHthLT5ob3N0X3JlYWR5PWhvc3Q7fQp1aW50NjRfdCBhdXRoX2R1ZShjb25zdCBTaGVuZ0NoYXJnZUF1dGggKmEpIHtyZXR1cm4gYS0+ZHVlX21zO30Kdm9pZCBhdXRoX3N0YXR1cyhjb25zdCBTaGVuZ0NoYXJnZUF1dGggKmEsIGludDMyX3QgKm91dCkgewogb3V0WzBdPWEtPnJlc3VsdDsgb3V0WzFdPWEtPmxhc3RfcmVzdWx0OyBvdXRbMl09YS0+Z2F1Z2VfdmVyaWZpZWQ7IG91dFszXT1hLT5hZGFwdGVyX3ZlcmlmaWVkOwogb3V0WzRdPWEtPnJlYWRzOyBvdXRbNV09YS0+d3JpdGVzOyBvdXRbNl09YS0+ZXJyb3JzOyBvdXRbN109YS0+dGltZW91dHM7IG91dFs4XT1hLT5yZXRyaWVzOwp9CicnJwoKCmRlZiByZWFkKHBhdGgpOgogICAgcmV0dXJuIFBhdGgocGF0aCkucmVhZF90ZXh0KCkuc3RyaXAoKQoKCmRlZiB3cml0ZShwYXRoLCB2YWx1ZSk6CiAgICB3aXRoIFBhdGgocGF0aCkub3BlbigndycpIGFzIHN0cmVhbToKICAgICAgICBzdHJlYW0ud3JpdGUoc3RyKHZhbHVlKSkKCgpkZWYgbnVtYmVyKHBhdGgsIGhleGFkZWNpbWFsPUZhbHNlKToKICAgIHRleHQgPSByZWFkKHBhdGgpCiAgICByZXR1cm4gaW50KHRleHQsIDE2IGlmIGhleGFkZWNpbWFsIGVsc2UgMTApCgoKZGVmIHN1cHBseV9wYXRoKGtpbmQpOgogICAgYmFzZSA9IFBhdGgoJy9zeXMvY2xhc3MvcG93ZXJfc3VwcGx5JykKICAgIG5hbWUgPSAncWNvbS1iYXR0bWdyLXVzYicgaWYga2luZCA9PSAndXNiJyBlbHNlICdxY29tLWJhdHRtZ3ItYmF0JwogICAgcmV0dXJuIGJhc2UgLyBuYW1lIGlmIChiYXNlIC8gbmFtZSkuaXNfZGlyKCkgZWxzZSBiYXNlIC8ga2luZAoKCmRlZiB0ZWxlbWV0cnkocm9vdCk6CiAgICByZXN1bHQgPSB7fQogICAgZm9yIG5hbWUgaW4gKCdyZWFsX3R5cGUnLCAqUFJPUEVSVElFUy52YWx1ZXMoKSk6CiAgICAgICAgdHJ5OgogICAgICAgICAgICByZXN1bHRbbmFtZV0gPSByZWFkKHJvb3QgLyBuYW1lKQogICAgICAgIGV4Y2VwdCBPU0Vycm9yIGFzIGVycm9yOgogICAgICAgICAgICByZXN1bHRbbmFtZV0gPSB7J2Vycm9yJzogZXJyb3IuZXJybm99CiAgICBmb3Igc3VwcGx5IGluICgndXNiJywgJ2JhdHRlcnknKToKICAgICAgICBiYXNlID0gc3VwcGx5X3BhdGgoc3VwcGx5KQogICAgICAgIHZhbHVlcyA9IHt9CiAgICAgICAgZm9yIG5hbWUgaW4gKCdvbmxpbmUnLCAndm9sdGFnZV9ub3cnLCAnY3VycmVudF9ub3cnLCAnY3VycmVudF9tYXgnLCAnaW5wdXRfY3VycmVudF9saW1pdCcsICd0ZW1wJywgJ2NhcGFjaXR5JywgJ3N0YXR1cycpOgogICAgICAgICAgICB0cnk6CiAgICAgICAgICAgICAgICB2YWx1ZXNbbmFtZV0gPSByZWFkKGJhc2UgLyBuYW1lKQogICAgICAgICAgICBleGNlcHQgT1NFcnJvcjoKICAgICAgICAgICAgICAgIHBhc3MKICAgICAgICByZXN1bHRbc3VwcGx5XSA9IHZhbHVlcwogICAgcmV0dXJuIHJlc3VsdAoKCmRlZiBzd2FwX2RhdGFfcm9sZSgpOgogICAgcGF0aHMgPSBzb3J0ZWQoZ2xvYi5nbG9iKCcvc3lzL2NsYXNzL3R5cGVjL3BvcnQqL2RhdGFfcm9sZScpKQogICAgaWYgbGVuKHBhdGhzKSAhPSAxOgogICAgICAgIHJldHVybiAtZXJybm8uRU5PREVWCiAgICBwYXRoID0gUGF0aChwYXRoc1swXSkKICAgIHRyeToKICAgICAgICBpZiAnW2hvc3RdJyBub3QgaW4gcmVhZChwYXRoKS5zcGxpdCgpOgogICAgICAgICAgICB3cml0ZShwYXRoLCAnaG9zdCcpCiAgICAgICAgcmV0dXJuIGludCgnW2hvc3RdJyBpbiByZWFkKHBhdGgpLnNwbGl0KCkpCiAgICBleGNlcHQgT1NFcnJvciBhcyBlcnJvcjoKICAgICAgICByZXR1cm4gLWVycm9yLmVycm5vCgoKZGVmIGV4Y2hhbmdlKHJvb3QsIHJlcXVlc3QpOgogICAgb3duZXIsIGtpbmQsIG9wY29kZSA9IHN0cnVjdC51bnBhY2tfZnJvbSgnPElJSScsIHJlcXVlc3QpCiAgICBwcm9wID0gc3RydWN0LnVucGFja19mcm9tKCc8SScsIHJlcXVlc3QsIDE2IGlmIGxlbihyZXF1ZXN0KSA9PSAyNCBlbHNlIDEyKVswXQogICAgaGVhZGVyID0gc3RydWN0LnBhY2soJzxJSUlJJywgb3duZXIsIGtpbmQsIG9wY29kZSwgcHJvcCkKICAgIHRyeToKICAgICAgICBpZiBsZW4ocmVxdWVzdCkgPT0gNTI6CiAgICAgICAgICAgIHdyaXRlKHJvb3QgLyAndmVyaWZ5X3NsYXZlX2ZsYWcnLCByZXF1ZXN0WzQ4XSkKICAgICAgICAgICAgaWYgb3Bjb2RlID09IDB4NTE6CiAgICAgICAgICAgICAgICB3cml0ZShyb290IC8gJ3ZlcmlmeV9kaWdlc3QnLCByZXF1ZXN0WzE2OjQ4XS5oZXgoKSkKICAgICAgICAgICAgZWxzZToKICAgICAgICAgICAgICAgIHJldHVybiBoZWFkZXIgKyBieXRlcy5mcm9taGV4KHJlYWQocm9vdCAvICd2ZXJpZnlfZGlnZXN0JylbOjY0XSkKICAgICAgICBlbGlmIGxlbihyZXF1ZXN0KSA9PSAzMjoKICAgICAgICAgICAgaWYgb3Bjb2RlID09IDB4NTE6CiAgICAgICAgICAgICAgICB3b3JkcyA9IHN0cnVjdC51bnBhY2tfZnJvbSgnPDRJJywgcmVxdWVzdCwgMTYpCiAgICAgICAgICAgICAgICB3cml0ZShyb290IC8gJ3JlcXVlc3RfdmRtX2NtZCcsIGYne1ZETV9DT01NQU5EU1twcm9wXX0sJyArICcnLmpvaW4oZid7d29yZDowOHh9JyBmb3Igd29yZCBpbiB3b3JkcykpCiAgICAgICAgICAgIGVsc2U6CiAgICAgICAgICAgICAgICBzdGF0ZSwgXywgZGlnZXN0ID0gcmVhZChyb290IC8gJ3JlcXVlc3RfdmRtX2NtZCcpLnBhcnRpdGlvbignLCcpCiAgICAgICAgICAgICAgICBpZiBpbnQoc3RhdGUpICE9IDU6CiAgICAgICAgICAgICAgICAgICAgcmFpc2UgT1NFcnJvcihlcnJuby5FQUdBSU4sICdWRE0gYXV0aGVudGljYXRpb24gcmVzcG9uc2UgaXMgcGVuZGluZycpCiAgICAgICAgICAgICAgICByZXR1cm4gaGVhZGVyICsgc3RydWN0LnBhY2soJzw0SScsICooaW50KGRpZ2VzdFtpOmkrOF0sIDE2KSBmb3IgaSBpbiByYW5nZSgwLCAzMiwgOCkpKQogICAgICAgIGVsaWYgb3Bjb2RlID09IDB4NTE6CiAgICAgICAgICAgIHZhbHVlID0gc3RydWN0LnVucGFja19mcm9tKCc8SScsIHJlcXVlc3QsIDIwKVswXQogICAgICAgICAgICBpZiBwcm9wIGluIFZETV9DT01NQU5EUzoKICAgICAgICAgICAgICAgIHBheWxvYWQgPSBzdHJ1Y3QucGFjaygnPEknLCB2YWx1ZSkuaGV4KCkgaWYgcHJvcCBpbiAoMHgxMiwgMHgxMykgZWxzZSAnbnVsbCcKICAgICAgICAgICAgICAgIHdyaXRlKHJvb3QgLyAncmVxdWVzdF92ZG1fY21kJywgZid7VkRNX0NPTU1BTkRTW3Byb3BdfSx7cGF5bG9hZH0nKQogICAgICAgICAgICBlbHNlOgogICAgICAgICAgICAgICAgd3JpdGUocm9vdCAvIFBST1BFUlRJRVNbcHJvcF0sIHZhbHVlKQogICAgICAgIGVsaWYgcHJvcCA9PSAweDFhOgogICAgICAgICAgICByZXR1cm4gaGVhZGVyICsgc3RydWN0LnBhY2soJzxJSScsIGludChyZWFkKHJvb3QgLyAncmVxdWVzdF92ZG1fY21kJykuc3BsaXQoJywnKVswXSksIDApCiAgICAgICAgZWxzZToKICAgICAgICAgICAgbmFtZSA9IFBST1BFUlRJRVMuZ2V0KHByb3ApCiAgICAgICAgICAgIGlmIG5hbWUgaXMgTm9uZToKICAgICAgICAgICAgICAgIHJhaXNlIE9TRXJyb3IoZXJybm8uRU9QTk9UU1VQUCwgJ1Byb3BlcnR5IGhhcyBubyBMaW51eCBzeXNmcyByZWFkZXInKQogICAgICAgICAgICB2YWx1ZSA9IG51bWJlcihyb290IC8gbmFtZSwgcHJvcCBpbiAoMHgxNiwgMHgxOSkpCiAgICAgICAgICAgIHJldHVybiBoZWFkZXIgKyBzdHJ1Y3QucGFjaygnPElJJywgdmFsdWUsIDApCiAgICBleGNlcHQgKE9TRXJyb3IsIFZhbHVlRXJyb3IpIGFzIGVycm9yOgogICAgICAgIHJldHVybiBoZWFkZXIgKyBzdHJ1Y3QucGFjaygnPElJJywgMCwgZ2V0YXR0cihlcnJvciwgJ2Vycm5vJywgTm9uZSkgb3IgZXJybm8uRUlOVkFMKQogICAgcmV0dXJuIGhlYWRlciArIGJ5dGVzKDgpCgoKZGVmIGF1dGhlbnRpY2F0ZShyb290KToKICAgIGlmIG9zLmdldGV1aWQoKSAhPSAwOgogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoJ1J1biAtLWF1dGhlbnRpY2F0ZSBhcyByb290IHRvIGFjY2VzcyB0aGUgY2hhcmdlciBzeXNmcyBpbnRlcmZhY2UnKQogICAgd2l0aCB0ZW1wZmlsZS5UZW1wb3JhcnlEaXJlY3RvcnkocHJlZml4PSdzaGVuZy1jaGFyZ2UtJykgYXMgZGlyZWN0b3J5OgogICAgICAgIGRpcmVjdG9yeSA9IFBhdGgoZGlyZWN0b3J5KQogICAgICAgIHdyYXBwZXIgPSBkaXJlY3RvcnkgLyAnaG9zdC5jJwogICAgICAgIHdyYXBwZXIud3JpdGVfdGV4dChXUkFQUEVSKQogICAgICAgIGxpYnJhcnkgPSBkaXJlY3RvcnkgLyAnYXV0aC5zbycKICAgICAgICBzdWJwcm9jZXNzLnJ1bihbJ2NjJywgJy1zdGQ9YzExJywgJy1PMicsICctZlBJQycsICctc2hhcmVkJywgJy1JJywgc3RyKFBBQ0tBR0UpLAogICAgICAgICAgICAgICAgICAgICAgICBzdHIod3JhcHBlciksIHN0cihQQUNLQUdFIC8gJ1NoZW5nQ2hhcmdlQXV0aC5jJyksICctbycsIHN0cihsaWJyYXJ5KV0sIGNoZWNrPVRydWUpCiAgICAgICAgbGliID0gY3R5cGVzLkNETEwoc3RyKGxpYnJhcnkpKQogICAgICAgIHBvaW50ZXIgPSBjdHlwZXMuY192b2lkX3AKICAgICAgICByYW5kb21fdHlwZSA9IGN0eXBlcy5DRlVOQ1RZUEUoTm9uZSwgcG9pbnRlciwgY3R5cGVzLmNfdWludDMyKQogICAgICAgIGhtYWNfdHlwZSA9IGN0eXBlcy5DRlVOQ1RZUEUoTm9uZSwgcG9pbnRlciwgY3R5cGVzLmNfdWludDMyLCBwb2ludGVyLCBjdHlwZXMuY191aW50MzIsIHBvaW50ZXIpCgogICAgICAgIEByYW5kb21fdHlwZQogICAgICAgIGRlZiByYW5kb21fYnl0ZXMob3V0LCBjb3VudCk6CiAgICAgICAgICAgIGN0eXBlcy5tZW1tb3ZlKG91dCwgc2VjcmV0cy50b2tlbl9ieXRlcyhjb3VudCksIGNvdW50KQoKICAgICAgICBAaG1hY190eXBlCiAgICAgICAgZGVmIGRpZ2VzdChrZXksIGtleV9ieXRlcywgbWVzc2FnZSwgbWVzc2FnZV9ieXRlcywgb3V0KToKICAgICAgICAgICAgdmFsdWUgPSBobWFjLm5ldyhjdHlwZXMuc3RyaW5nX2F0KGtleSwga2V5X2J5dGVzKSwgY3R5cGVzLnN0cmluZ19hdChtZXNzYWdlLCBtZXNzYWdlX2J5dGVzKSwgaGFzaGxpYi5zaGEyNTYpLmRpZ2VzdCgpCiAgICAgICAgICAgIGN0eXBlcy5tZW1tb3ZlKG91dCwgdmFsdWUsIGxlbih2YWx1ZSkpCgogICAgICAgIGxpYi5hdXRoX3NpemUucmVzdHlwZSA9IGN0eXBlcy5jX3NpemVfdAogICAgICAgIGxpYi5hdXRoX29wZW4uYXJndHlwZXMgPSBbcG9pbnRlciwgcmFuZG9tX3R5cGUsIGhtYWNfdHlwZV0KICAgICAgICBsaWIuYXV0aF9zdGF0ZS5hcmd0eXBlcyA9IFtwb2ludGVyXQogICAgICAgIGxpYi5hdXRoX2hvc3QuYXJndHlwZXMgPSBbcG9pbnRlciwgY3R5cGVzLmNfaW50XQogICAgICAgIGxpYi5hdXRoX2R1ZS5hcmd0eXBlcywgbGliLmF1dGhfZHVlLnJlc3R5cGUgPSBbcG9pbnRlcl0sIGN0eXBlcy5jX3VpbnQ2NAogICAgICAgIGxpYi5hdXRoX3N0YXR1cy5hcmd0eXBlcyA9IFtwb2ludGVyLCBwb2ludGVyXQogICAgICAgIGxpYi5zaGVuZ19jaGFyZ2VfYXV0aF9vYnNlcnZlLmFyZ3R5cGVzID0gW3BvaW50ZXIsIGN0eXBlcy5jX2ludCwgY3R5cGVzLmNfaW50LCBjdHlwZXMuY191aW50NjRdCiAgICAgICAgbGliLnNoZW5nX2NoYXJnZV9hdXRoX25leHQuYXJndHlwZXMgPSBbcG9pbnRlciwgY3R5cGVzLmNfdWludDY0LCBwb2ludGVyXQogICAgICAgIGxpYi5zaGVuZ19jaGFyZ2VfYXV0aF9yZWNlaXZlLmFyZ3R5cGVzID0gW3BvaW50ZXIsIHBvaW50ZXIsIGN0eXBlcy5jX3VpbnQzMiwgY3R5cGVzLmNfdWludDY0XQogICAgICAgIGF1dGggPSBjdHlwZXMuY3JlYXRlX3N0cmluZ19idWZmZXIobGliLmF1dGhfc2l6ZSgpKQogICAgICAgIGxpYi5hdXRoX29wZW4oYXV0aCwgcmFuZG9tX2J5dGVzLCBkaWdlc3QpCiAgICAgICAgbm93X21zID0gbGFtYmRhOiB0aW1lLm1vbm90b25pY19ucygpIC8vIDEwMDAwMDAKICAgICAgICBsaWIuc2hlbmdfY2hhcmdlX2F1dGhfb2JzZXJ2ZShhdXRoLCAxLCA4LCBub3dfbXMoKSkKICAgICAgICBlbmQgPSB0aW1lLm1vbm90b25pYygpICsgOTAKICAgICAgICByZXF1ZXN0cyA9IDAKICAgICAgICB3aGlsZSBsaWIuYXV0aF9zdGF0ZShhdXRoKSBub3QgaW4gKDE2LCAxNyk6CiAgICAgICAgICAgIGlmIHRpbWUubW9ub3RvbmljKCkgPj0gZW5kIG9yIHJlcXVlc3RzID49IDUwMDoKICAgICAgICAgICAgICAgIHJhaXNlIFRpbWVvdXRFcnJvcignQXV0aGVudGljYXRpb24gZXhjZWVkZWQgaXRzIDkwLXNlY29uZCBsaW1pdCcpCiAgICAgICAgICAgIGlmIHJlYWQoc3VwcGx5X3BhdGgoJ3VzYicpIC8gJ29ubGluZScpICE9ICcxJzoKICAgICAgICAgICAgICAgIGxpYi5zaGVuZ19jaGFyZ2VfYXV0aF9vYnNlcnZlKGF1dGgsIDAsIDAsIG5vd19tcygpKQogICAgICAgICAgICAgICAgcmV0dXJuIHsnc3RhdGUnOiAnc291cmNlLWRpc2Nvbm5lY3RlZCd9CiAgICAgICAgICAgIGlmIGxpYi5hdXRoX3N0YXRlKGF1dGgpID09IDY6CiAgICAgICAgICAgICAgICBsaWIuYXV0aF9ob3N0KGF1dGgsIHN3YXBfZGF0YV9yb2xlKCkpCiAgICAgICAgICAgIGR1ZSA9IGxpYi5hdXRoX2R1ZShhdXRoKQogICAgICAgICAgICBpZiBkdWUgPiBub3dfbXMoKToKICAgICAgICAgICAgICAgIHRpbWUuc2xlZXAobWluKChkdWUgLSBub3dfbXMoKSkgLyAxMDAwLCAwLjEpKQogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgcmVxdWVzdCA9IGN0eXBlcy5jcmVhdGVfc3RyaW5nX2J1ZmZlcig1MikKICAgICAgICAgICAgY291bnQgPSBsaWIuc2hlbmdfY2hhcmdlX2F1dGhfbmV4dChhdXRoLCBub3dfbXMoKSwgcmVxdWVzdCkKICAgICAgICAgICAgaWYgbm90IGNvdW50OgogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgcmVwbHkgPSBleGNoYW5nZShyb290LCByZXF1ZXN0LnJhd1s6Y291bnRdKQogICAgICAgICAgICByZXF1ZXN0cyArPSAxCiAgICAgICAgICAgIGxpYi5zaGVuZ19jaGFyZ2VfYXV0aF9yZWNlaXZlKGF1dGgsIGN0eXBlcy5jX2NoYXJfcChyZXBseSksIGxlbihyZXBseSksIG5vd19tcygpKQogICAgICAgIHZhbHVlcyA9IChjdHlwZXMuY19pbnQzMiAqIDkpKCkKICAgICAgICBsaWIuYXV0aF9zdGF0dXMoYXV0aCwgdmFsdWVzKQogICAgICAgIHJldHVybiB7J3N0YXRlJzogU1RBVEVTW2xpYi5hdXRoX3N0YXRlKGF1dGgpXSwgKipkaWN0KHppcCgKICAgICAgICAgICAgKCdyZXN1bHQnLCAnbGFzdF9yZXN1bHQnLCAnZ2F1Z2VzJywgJ2FkYXB0ZXInLCAncmVhZHMnLCAnd3JpdGVzJywgJ2Vycm9ycycsICd0aW1lb3V0cycsICdyZXRyaWVzJyksIHZhbHVlcykpfQoKCmRlZiBtYWluKCk6CiAgICBwYXJzZXIgPSBhcmdwYXJzZS5Bcmd1bWVudFBhcnNlcihkZXNjcmlwdGlvbj1fX2RvY19fKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgnLS1zeXNmcycsIHR5cGU9UGF0aCwgaGVscD0nWGlhb21pIGJhdHRlcnkgYXR0cmlidXRlcyAoYXV0b21hdGljYWxseSBkaXNjb3ZlcmVkIHdoZW4gb21pdHRlZCknKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgnLS1hdXRoZW50aWNhdGUnLCBhY3Rpb249J3N0b3JlX3RydWUnLCBoZWxwPSdhdXRoZW50aWNhdGUgYm90aCBnYXVnZXMgYW5kIGEgY29tcGF0aWJsZSBYaWFvbWkgUEQgY2hhcmdlcicpCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCctLW91dCcsIHR5cGU9UGF0aCwgaGVscD0nc2F2ZSB0ZWxlbWV0cnkgYW5kIHRoZSBhdXRoZW50aWNhdGlvbiByZXN1bHQgYXMgSlNPTicpCiAgICBhcmdzID0gcGFyc2VyLnBhcnNlX2FyZ3MoKQogICAgaWYgYXJncy5zeXNmcyBpcyBOb25lOgogICAgICAgIGNhbmRpZGF0ZXMgPSBbUGF0aCgnL3N5cy9jbGFzcy9xY29tLWJhdHRlcnknKSwgKlBhdGgoJy9zeXMvYnVzL2F1eGlsaWFyeS9kZXZpY2VzJykuZ2xvYigncG1pY19nbGluay5wb3dlci1zdXBwbHkuKi94aWFvbWknKV0KICAgICAgICBhcmdzLnN5c2ZzID0gbmV4dCgocGF0aCBmb3IgcGF0aCBpbiBjYW5kaWRhdGVzIGlmIChwYXRoIC8gJ3JlcXVlc3RfdmRtX2NtZCcpLmV4aXN0cygpKSwgTm9uZSkKICAgICAgICBpZiBhcmdzLnN5c2ZzIGlzIE5vbmU6CiAgICAgICAgICAgIHBhcnNlci5lcnJvcignWGlhb21pIGJhdHRlcnkgc3lzZnMgYWJzZW50OyBsb2FkIHFjb21fYmF0dG1nciBhbmQgdGhlIEFEU1AgZGVwZW5kZW5jaWVzIGFuZCBmaXJtd2FyZScpCiAgICByZXN1bHQgPSB7J2JlZm9yZSc6IHRlbGVtZXRyeShhcmdzLnN5c2ZzKX0KICAgIGlmIGFyZ3MuYXV0aGVudGljYXRlOgogICAgICAgIHNvdXJjZSA9IHJlc3VsdFsnYmVmb3JlJ10uZ2V0KCdyZWFsX3R5cGUnKQogICAgICAgIG9ubGluZSA9IHJlc3VsdFsnYmVmb3JlJ10uZ2V0KCd1c2InLCB7fSkuZ2V0KCdvbmxpbmUnKQogICAgICAgIGlmIG9ubGluZSAhPSAnMScgb3Igc291cmNlIG5vdCBpbiAoJ1BEJywgJ1BEX0RSUCcsICdQRF9QUFMnKToKICAgICAgICAgICAgcmVzdWx0WydhdXRoZW50aWNhdGlvbiddID0geydzdGF0ZSc6ICdzb3VyY2Utbm90LXBkJ30KICAgICAgICBlbHNlOgogICAgICAgICAgICByZXN1bHRbJ2F1dGhlbnRpY2F0aW9uJ10gPSBhdXRoZW50aWNhdGUoYXJncy5zeXNmcykKICAgICAgICAgICAgcmVzdWx0WydhZnRlciddID0gdGVsZW1ldHJ5KGFyZ3Muc3lzZnMpCiAgICBvdXRwdXQgPSBqc29uLmR1bXBzKHJlc3VsdCwgaW5kZW50PTIpICsgJ1xuJwogICAgaWYgYXJncy5vdXQ6CiAgICAgICAgYXJncy5vdXQud3JpdGVfdGV4dChvdXRwdXQpCiAgICBwcmludChvdXRwdXQsIGVuZD0nJykKCgppZiBfX25hbWVfXyA9PSAnX19tYWluX18nOgogICAgbWFpbigpCg==
+#!/usr/bin/env python3
+"""Read sheng charging telemetry, or run its macOS authentication state machine on Linux sysfs."""
+import argparse
+import ctypes
+import errno
+import glob
+import hashlib
+import hmac
+import json
+import os
+from pathlib import Path
+import secrets
+import struct
+import subprocess
+import tempfile
+import time
+
+ROOT = Path(__file__).resolve().parents[1]
+PACKAGE = ROOT / 'kits/sheng' if (ROOT / 'kits/sheng').is_dir() else ROOT / 'package'
+PROPERTIES = {
+    0x03: 'authentic', 0xa5: 'slave_authentic', 0x16: 'adapter_id', 0x17: 'adapter_svid',
+    0x18: 'pd_verifed', 0x19: 'pdo2', 0x32: 'apdo_max', 0x33: 'power_max',
+    0x2b: 'fastchg_mode', 0x31: 'quick_charge_type', 0xe7: 'pps_ptf',
+    0x1b: 'bq2597x_chip_ok', 0x1c: 'bq2597x_slave_chip_ok', 0x1d: 'bq2597x_bus_current',
+    0x1e: 'bq2597x_slave_bus_current', 0x20: 'bq2597x_bus_voltage', 0x23: 'bq2597x_battery_voltage',
+}
+VDM_COMMANDS = {0x0d: 1, 0x0e: 2, 0x0f: 3, 0x10: 4, 0x11: 5, 0x12: 6, 0x13: 7, 0x14: 8}
+STATES = ('idle', 'gauge-check', 'gauge-challenge', 'gauge-digest', 'gauge-mark', 'adapter-check',
+          'host-role', 'vdm-write', 'vdm-state', 'vdm-digest', 'adapter-id', 'verified', 'reverse',
+          'compensation', 'pd-mark', 'diagnostics', 'done', 'failed')
+WRAPPER = '''#include "ShengChargeAuth.h"
+#include <stddef.h>
+size_t auth_size(void) {return sizeof(ShengChargeAuth);}
+void auth_open(ShengChargeAuth *a, void (*r)(void *, uint32_t),
+ void (*h)(const uint8_t *, uint32_t, const uint8_t *, uint32_t, uint8_t *)) {
+ ShengChargeCrypto c={r,h}; sheng_charge_auth_init(a,&c);
+}
+unsigned auth_state(const ShengChargeAuth *a) {return a->state;}
+void auth_host(ShengChargeAuth *a, int host) {a->host_ready=host;}
+uint64_t auth_due(const ShengChargeAuth *a) {return a->due_ms;}
+void auth_status(const ShengChargeAuth *a, int32_t *out) {
+ out[0]=a->result; out[1]=a->last_result; out[2]=a->gauge_verified; out[3]=a->adapter_verified;
+ out[4]=a->reads; out[5]=a->writes; out[6]=a->errors; out[7]=a->timeouts; out[8]=a->retries;
+}
+'''
+
+
+def read(path):
+    return Path(path).read_text().strip()
+
+
+def write(path, value):
+    with Path(path).open('w') as stream:
+        stream.write(str(value))
+
+
+def number(path, hexadecimal=False):
+    text = read(path)
+    return int(text, 16 if hexadecimal else 10)
+
+
+def supply_path(kind):
+    base = Path('/sys/class/power_supply')
+    name = 'qcom-battmgr-usb' if kind == 'usb' else 'qcom-battmgr-bat'
+    return base / name if (base / name).is_dir() else base / kind
+
+
+def telemetry(root):
+    result = {}
+    for name in ('real_type', *PROPERTIES.values()):
+        try:
+            result[name] = read(root / name)
+        except OSError as error:
+            result[name] = {'error': error.errno}
+    for supply in ('usb', 'battery'):
+        base = supply_path(supply)
+        values = {}
+        for name in ('online', 'voltage_now', 'current_now', 'current_max', 'input_current_limit', 'temp', 'capacity', 'status'):
+            try:
+                values[name] = read(base / name)
+            except OSError:
+                pass
+        result[supply] = values
+    return result
+
+
+def swap_data_role():
+    paths = sorted(glob.glob('/sys/class/typec/port*/data_role'))
+    if len(paths) != 1:
+        return -errno.ENODEV
+    path = Path(paths[0])
+    try:
+        if '[host]' not in read(path).split():
+            write(path, 'host')
+        return int('[host]' in read(path).split())
+    except OSError as error:
+        return -error.errno
+
+
+def exchange(root, request):
+    owner, kind, opcode = struct.unpack_from('<III', request)
+    prop = struct.unpack_from('<I', request, 16 if len(request) == 24 else 12)[0]
+    header = struct.pack('<IIII', owner, kind, opcode, prop)
+    try:
+        if len(request) == 52:
+            write(root / 'verify_slave_flag', request[48])
+            if opcode == 0x51:
+                write(root / 'verify_digest', request[16:48].hex())
+            else:
+                return header + bytes.fromhex(read(root / 'verify_digest')[:64])
+        elif len(request) == 32:
+            if opcode == 0x51:
+                words = struct.unpack_from('<4I', request, 16)
+                write(root / 'request_vdm_cmd', f'{VDM_COMMANDS[prop]},' + ''.join(f'{word:08x}' for word in words))
+            else:
+                state, _, digest = read(root / 'request_vdm_cmd').partition(',')
+                if int(state) != 5:
+                    raise OSError(errno.EAGAIN, 'VDM authentication response is pending')
+                return header + struct.pack('<4I', *(int(digest[i:i+8], 16) for i in range(0, 32, 8)))
+        elif opcode == 0x51:
+            value = struct.unpack_from('<I', request, 20)[0]
+            if prop in VDM_COMMANDS:
+                payload = struct.pack('<I', value).hex() if prop in (0x12, 0x13) else 'null'
+                write(root / 'request_vdm_cmd', f'{VDM_COMMANDS[prop]},{payload}')
+            else:
+                write(root / PROPERTIES[prop], value)
+        elif prop == 0x1a:
+            return header + struct.pack('<II', int(read(root / 'request_vdm_cmd').split(',')[0]), 0)
+        else:
+            name = PROPERTIES.get(prop)
+            if name is None:
+                raise OSError(errno.EOPNOTSUPP, 'Property has no Linux sysfs reader')
+            value = number(root / name, prop in (0x16, 0x19))
+            return header + struct.pack('<II', value, 0)
+    except (OSError, ValueError) as error:
+        return header + struct.pack('<II', 0, getattr(error, 'errno', None) or errno.EINVAL)
+    return header + bytes(8)
+
+
+def authenticate(root):
+    if os.geteuid() != 0:
+        raise SystemExit('Run --authenticate as root to access the charger sysfs interface')
+    with tempfile.TemporaryDirectory(prefix='sheng-charge-') as directory:
+        directory = Path(directory)
+        wrapper = directory / 'host.c'
+        wrapper.write_text(WRAPPER)
+        library = directory / 'auth.so'
+        subprocess.run(['cc', '-std=c11', '-O2', '-fPIC', '-shared', '-I', str(PACKAGE),
+                        str(wrapper), str(PACKAGE / 'ShengChargeAuth.c'), '-o', str(library)], check=True)
+        lib = ctypes.CDLL(str(library))
+        pointer = ctypes.c_void_p
+        random_type = ctypes.CFUNCTYPE(None, pointer, ctypes.c_uint32)
+        hmac_type = ctypes.CFUNCTYPE(None, pointer, ctypes.c_uint32, pointer, ctypes.c_uint32, pointer)
+
+        @random_type
+        def random_bytes(out, count):
+            ctypes.memmove(out, secrets.token_bytes(count), count)
+
+        @hmac_type
+        def digest(key, key_bytes, message, message_bytes, out):
+            value = hmac.new(ctypes.string_at(key, key_bytes), ctypes.string_at(message, message_bytes), hashlib.sha256).digest()
+            ctypes.memmove(out, value, len(value))
+
+        lib.auth_size.restype = ctypes.c_size_t
+        lib.auth_open.argtypes = [pointer, random_type, hmac_type]
+        lib.auth_state.argtypes = [pointer]
+        lib.auth_host.argtypes = [pointer, ctypes.c_int]
+        lib.auth_due.argtypes, lib.auth_due.restype = [pointer], ctypes.c_uint64
+        lib.auth_status.argtypes = [pointer, pointer]
+        lib.sheng_charge_auth_observe.argtypes = [pointer, ctypes.c_int, ctypes.c_int, ctypes.c_uint64]
+        lib.sheng_charge_auth_next.argtypes = [pointer, ctypes.c_uint64, pointer]
+        lib.sheng_charge_auth_receive.argtypes = [pointer, pointer, ctypes.c_uint32, ctypes.c_uint64]
+        auth = ctypes.create_string_buffer(lib.auth_size())
+        lib.auth_open(auth, random_bytes, digest)
+        now_ms = lambda: time.monotonic_ns() // 1000000
+        lib.sheng_charge_auth_observe(auth, 1, 8, now_ms())
+        end = time.monotonic() + 90
+        requests = 0
+        while lib.auth_state(auth) not in (16, 17):
+            if time.monotonic() >= end or requests >= 500:
+                raise TimeoutError('Authentication exceeded its 90-second limit')
+            if read(supply_path('usb') / 'online') != '1':
+                lib.sheng_charge_auth_observe(auth, 0, 0, now_ms())
+                return {'state': 'source-disconnected'}
+            if lib.auth_state(auth) == 6:
+                lib.auth_host(auth, swap_data_role())
+            due = lib.auth_due(auth)
+            if due > now_ms():
+                time.sleep(min((due - now_ms()) / 1000, 0.1))
+                continue
+            request = ctypes.create_string_buffer(52)
+            count = lib.sheng_charge_auth_next(auth, now_ms(), request)
+            if not count:
+                continue
+            reply = exchange(root, request.raw[:count])
+            requests += 1
+            lib.sheng_charge_auth_receive(auth, ctypes.c_char_p(reply), len(reply), now_ms())
+        values = (ctypes.c_int32 * 9)()
+        lib.auth_status(auth, values)
+        return {'state': STATES[lib.auth_state(auth)], **dict(zip(
+            ('result', 'last_result', 'gauges', 'adapter', 'reads', 'writes', 'errors', 'timeouts', 'retries'), values))}
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--sysfs', type=Path, help='Xiaomi battery attributes (automatically discovered when omitted)')
+    parser.add_argument('--authenticate', action='store_true', help='authenticate both gauges and a compatible Xiaomi PD charger')
+    parser.add_argument('--out', type=Path, help='save telemetry and the authentication result as JSON')
+    args = parser.parse_args()
+    if args.sysfs is None:
+        candidates = [Path('/sys/class/qcom-battery'), *Path('/sys/bus/auxiliary/devices').glob('pmic_glink.power-supply.*/xiaomi')]
+        args.sysfs = next((path for path in candidates if (path / 'request_vdm_cmd').exists()), None)
+        if args.sysfs is None:
+            parser.error('Xiaomi battery sysfs absent; load qcom_battmgr and the ADSP dependencies and firmware')
+    result = {'before': telemetry(args.sysfs)}
+    if args.authenticate:
+        source = result['before'].get('real_type')
+        online = result['before'].get('usb', {}).get('online')
+        if online != '1' or source not in ('PD', 'PD_DRP', 'PD_PPS'):
+            result['authentication'] = {'state': 'source-not-pd'}
+        else:
+            result['authentication'] = authenticate(args.sysfs)
+            result['after'] = telemetry(args.sysfs)
+    output = json.dumps(result, indent=2) + '\n'
+    if args.out:
+        args.out.write_text(output)
+    print(output, end='')
+
+
+if __name__ == '__main__':
+    main()

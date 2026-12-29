@@ -1,1 +1,7 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gSG9zdCBzdGFuZC1pbiBmb3IgdGhlIGtlcm5lbCBjbG9jayBLZXlib2FyZENvdmVyLmNwcCByZWFkczogYWJzb2x1dGUgdGltZSBpcyBhIG5hbm9zZWNvbmQgY291bnQgdGhlIHRlc3Qgc2V0cy4KI3ByYWdtYSBvbmNlCiNpbmNsdWRlIDxjc3RkaW50PgppbmxpbmUgdWludDY0X3QgaG9zdENsb2NrTnMgPSAwOwppbmxpbmUgdWludDY0X3QgbWFjaF9hYnNvbHV0ZV90aW1lKCkge3JldHVybiBob3N0Q2xvY2tOczt9CmlubGluZSB2b2lkIGFic29sdXRldGltZV90b19uYW5vc2Vjb25kcyh1aW50NjRfdCBhYnMsIHVpbnQ2NF90ICpucykgeypucyA9IGFiczt9Cg==
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Host stand-in for the kernel clock KeyboardCover.cpp reads: absolute time is a nanosecond count the test sets.
+#pragma once
+#include <cstdint>
+inline uint64_t hostClockNs = 0;
+inline uint64_t mach_absolute_time() {return hostClockNs;}
+inline void absolutetime_to_nanoseconds(uint64_t abs, uint64_t *ns) {*ns = abs;}

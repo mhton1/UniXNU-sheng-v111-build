@@ -1,1 +1,46 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJDb21wYXJlIHVmc2JlbmNoIHJlc3VsdHM6IExpbnV4IHJlYWRlciBydW5zIChzY3JpcHRzL2xpbnV4LXVmc2JlbmNoLnB5LCBiZW5jaC50eHQpIGFnYWluc3QgWE5VIHJ1bnMgKHVmcy1iZW5jaD0xOiB0aGUKJ3Vmc2JlbmNoJyBsaW5lcyBvZiB0aGUgVUZTIGxvZydzIG1zZ2J1Zi50eHQpLiBQcmludHMgdGhlIG1lYW4gTUIvcyBvZiBlYWNoIHRlc3Qgd2l0aCBpdHMgcmFuZ2UsIHRoZSBYTlUvTGludXggcmF0aW8gYW5kIHRoZSBtZWFuIHA5OS4KCnVzYWdlOiBjb21wYXJlLXVmc2JlbmNoLnB5IC0tbGludXggQS9iZW5jaC50eHQgQi9iZW5jaC50eHQgLi4uIC0teG51IEMvbXNnYnVmLnR4dCBEL21zZ2J1Zi50eHQgLi4uIiIiCmltcG9ydCBhcmdwYXJzZSwgcmUsIHN0YXRpc3RpY3MKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpMSU5FID0gcmUuY29tcGlsZShyJyhyYW5kfHNlcSlccyticz0oXGQrKSBxZD0oXGQrKSBvcHM9XGQrIGlvcHM9KFxkKykgTUJwcz0oW1xkLl0rKSBhdmdfdXM9KFtcZC5dKykgcDUwX3VzPVxkKyBwOTlfdXM9KFxkKykgbWF4X3VzPShcZCspJykKCgpkZWYgbG9hZChwYXRoKToKICAgIG91dCA9IHt9CiAgICBmb3IgbGluZSBpbiBQYXRoKHBhdGgpLnJlYWRfdGV4dChlcnJvcnM9J3JlcGxhY2UnKS5zcGxpdGxpbmVzKCk6CiAgICAgICAgaWYgJyBzcGluPScgaW4gbGluZTogICAjIFhOVSdzIHNwaW4gYnVkZ2V0IHN3ZWVwLCBub3Qgb25lIG9mIHRoZSBjb21tb24gdGVzdHMKICAgICAgICAgICAgY29udGludWUKICAgICAgICBtID0gTElORS5zZWFyY2gobGluZSkKICAgICAgICBpZiBtOgogICAgICAgICAgICBraW5kLCBicywgcWQsIF8sIG1iLCBfLCBwOTksIF8gPSBtLmdyb3VwcygpCiAgICAgICAgICAgIG91dFsoa2luZCwgaW50KGJzKSwgaW50KHFkKSldID0gKGZsb2F0KG1iKSwgaW50KHA5OSkpCiAgICByZXR1cm4gb3V0CgoKZGVmIG1haW4oKToKICAgIGFwID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoZGVzY3JpcHRpb249X19kb2NfXywgZm9ybWF0dGVyX2NsYXNzPWFyZ3BhcnNlLlJhd0Rlc2NyaXB0aW9uSGVscEZvcm1hdHRlcikKICAgIGFwLmFkZF9hcmd1bWVudCgnLS1saW51eCcsIG5hcmdzPScrJywgcmVxdWlyZWQ9VHJ1ZSkKICAgIGFwLmFkZF9hcmd1bWVudCgnLS14bnUnLCBuYXJncz0nKycsIHJlcXVpcmVkPVRydWUpCiAgICBhID0gYXAucGFyc2VfYXJncygpCiAgICBsaW51eCwgeG51ID0gW2xvYWQocCkgZm9yIHAgaW4gYS5saW51eF0sIFtsb2FkKHApIGZvciBwIGluIGEueG51XQogICAga2V5cyA9IFtrIGZvciBrIGluIGxpbnV4WzBdIGlmIGFsbChrIGluIHIgZm9yIHIgaW4gbGludXggKyB4bnUpXQogICAgcHJpbnQoZid7InRlc3QiOjwxNn17IkxpbnV4IE1CL3MiOj4yNH17IlhOVSBNQi9zIjo+MjR9eyJyYXRpbyI6Pjh9eyJwOTkgdXMgTC9YIjo+MTR9JykKICAgIHdvcnN0ID0gTm9uZQogICAgZm9yIGsgaW4ga2V5czoKICAgICAgICBsbSwgeG0gPSBbcltrXVswXSBmb3IgciBpbiBsaW51eF0sIFtyW2tdWzBdIGZvciByIGluIHhudV0KICAgICAgICByYXRpbyA9IHN0YXRpc3RpY3MubWVhbih4bSkgLyBzdGF0aXN0aWNzLm1lYW4obG0pCiAgICAgICAgd29yc3QgPSByYXRpbyBpZiB3b3JzdCBpcyBOb25lIGVsc2UgbWluKHdvcnN0LCByYXRpbykKICAgICAgICBscCwgeHAgPSBzdGF0aXN0aWNzLm1lYW4ocltrXVsxXSBmb3IgciBpbiBsaW51eCksIHN0YXRpc3RpY3MubWVhbihyW2tdWzFdIGZvciByIGluIHhudSkKICAgICAgICBuYW1lID0gZid7a1swXX0ge2tbMV0gLy8gMTAyNH1LIHFke2tbMl19JwogICAgICAgIHByaW50KGYne25hbWU6PDE2fXtzdGF0aXN0aWNzLm1lYW4obG0pOj45LjBmfSAoe21pbihsbSk6LjBmfS4ue21heChsbSk6LjBmfSl7c3RhdGlzdGljcy5tZWFuKHhtKTo+MTIuMGZ9ICh7bWluKHhtKTouMGZ9Li57bWF4KHhtKTouMGZ9KScKICAgICAgICAgICAgICBmJ3tyYXRpbzo+OC4zZn17bHA6PjguMGZ9L3t4cDo8Ni4wZn0nKQogICAgaWYgd29yc3QgaXMgbm90IE5vbmU6CiAgICAgICAgcHJpbnQoZid3b3JzdCByYXRpbyB7d29yc3Q6LjNmfScpCgoKaWYgX19uYW1lX18gPT0gJ19fbWFpbl9fJzoKICAgIG1haW4oKQo=
+#!/usr/bin/env python3
+"""Compare ufsbench results: Linux reader runs (scripts/linux-ufsbench.py, bench.txt) against XNU runs (ufs-bench=1: the
+'ufsbench' lines of the UFS log's msgbuf.txt). Prints the mean MB/s of each test with its range, the XNU/Linux ratio and the mean p99.
+
+usage: compare-ufsbench.py --linux A/bench.txt B/bench.txt ... --xnu C/msgbuf.txt D/msgbuf.txt ..."""
+import argparse, re, statistics
+from pathlib import Path
+
+LINE = re.compile(r'(rand|seq)\s+bs=(\d+) qd=(\d+) ops=\d+ iops=(\d+) MBps=([\d.]+) avg_us=([\d.]+) p50_us=\d+ p99_us=(\d+) max_us=(\d+)')
+
+
+def load(path):
+    out = {}
+    for line in Path(path).read_text(errors='replace').splitlines():
+        if ' spin=' in line:   # XNU's spin budget sweep, not one of the common tests
+            continue
+        m = LINE.search(line)
+        if m:
+            kind, bs, qd, _, mb, _, p99, _ = m.groups()
+            out[(kind, int(bs), int(qd))] = (float(mb), int(p99))
+    return out
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument('--linux', nargs='+', required=True)
+    ap.add_argument('--xnu', nargs='+', required=True)
+    a = ap.parse_args()
+    linux, xnu = [load(p) for p in a.linux], [load(p) for p in a.xnu]
+    keys = [k for k in linux[0] if all(k in r for r in linux + xnu)]
+    print(f'{"test":<16}{"Linux MB/s":>24}{"XNU MB/s":>24}{"ratio":>8}{"p99 us L/X":>14}')
+    worst = None
+    for k in keys:
+        lm, xm = [r[k][0] for r in linux], [r[k][0] for r in xnu]
+        ratio = statistics.mean(xm) / statistics.mean(lm)
+        worst = ratio if worst is None else min(worst, ratio)
+        lp, xp = statistics.mean(r[k][1] for r in linux), statistics.mean(r[k][1] for r in xnu)
+        name = f'{k[0]} {k[1] // 1024}K qd{k[2]}'
+        print(f'{name:<16}{statistics.mean(lm):>9.0f} ({min(lm):.0f}..{max(lm):.0f}){statistics.mean(xm):>12.0f} ({min(xm):.0f}..{max(xm):.0f})'
+              f'{ratio:>8.3f}{lp:>8.0f}/{xp:<6.0f}')
+    if worst is not None:
+        print(f'worst ratio {worst:.3f}')
+
+
+if __name__ == '__main__':
+    main()

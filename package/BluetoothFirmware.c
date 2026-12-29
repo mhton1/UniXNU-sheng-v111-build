@@ -1,1 +1,52 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KI2luY2x1ZGUgPHN5cy9wYXJhbS5oPgojaW5jbHVkZSA8c3lzL3N5c3RtLmg+CiNpbmNsdWRlIDxzeXMvcHJvYy5oPgojaW5jbHVkZSA8c3lzL3Zub2RlLmg+CiNpbmNsdWRlIDxzeXMvdWlvLmg+CiNpbmNsdWRlIDxzeXMvZmNudGwuaD4KI2luY2x1ZGUgPHN5cy9rYXV0aC5oPgojaW5jbHVkZSA8SU9LaXQvSU9MaWIuaD4KI2luY2x1ZGUgIkJsdWV0b290aEZpcm13YXJlLmgiCmV4dGVybiB2b2xhdGlsZSBpbnQgbmF0aXZlX2dwdV9hZGRvbl9zdGFnZTsKc3RhdGljIGJvb2wgaGV4X2RpZ2l0KGNoYXIgYykge3JldHVybiAoYz49JzAnICYmIGM8PSc5JykgfHwgKGM+PSdhJyAmJiBjPD0nZicpO30Kc3RhdGljIGJvb2wgZmlybXdhcmVfbmFtZShjb25zdCBjaGFyICpuYW1lKSB7CiAgICBpZighbmFtZSB8fCBzdHJuY21wKG5hbWUsInFjYS8iLDQpKXJldHVybiBmYWxzZTsKICAgIG5hbWUrPTQ7CiAgICBpZihzdHJsZW4obmFtZSk9PTEzICYmICFzdHJuY21wKG5hbWUsImhtdGJ0ZnciLDcpICYmIGhleF9kaWdpdChuYW1lWzddKSAmJiBoZXhfZGlnaXQobmFtZVs4XSkgJiYKICAgICAgICAhc3RyY21wKG5hbWUrOSwiLnRsdiIpKXJldHVybiB0cnVlOwogICAgaWYoc3RybmNtcChuYW1lLCJobXRudiIsNSkgfHwgc3RybGVuKG5hbWUpPDExIHx8ICFoZXhfZGlnaXQobmFtZVs1XSkgfHwgIWhleF9kaWdpdChuYW1lWzZdKSlyZXR1cm4gZmFsc2U7CiAgICBpZighc3RyY21wKG5hbWUrNywiLmJpbiIpKXJldHVybiB0cnVlOwogICAgaWYobmFtZVs3XSE9Jy4nIHx8IG5hbWVbOF0hPSdiJylyZXR1cm4gZmFsc2U7CiAgICBzaXplX3QgbGVuZ3RoPXN0cmxlbihuYW1lKzkpO2lmKGxlbmd0aDwyIHx8IGxlbmd0aD40KXJldHVybiBmYWxzZTsKICAgIGZvcihzaXplX3QgaT05O25hbWVbaV07aSsrKWlmKCFoZXhfZGlnaXQobmFtZVtpXSkpcmV0dXJuIGZhbHNlOwogICAgcmV0dXJuIHRydWU7Cn0KaW50IHNoZW5nX2J0X2Zpcm13YXJlX3JlYWQoY29uc3QgY2hhciAqbmFtZSx1aW50OF90ICoqZGF0YSxzaXplX3QgKnNpemUpIHsKICAgIGlmKCFkYXRhIHx8ICFzaXplKXJldHVybiBFSU5WQUw7CiAgICAqZGF0YT1OVUxMOypzaXplPTA7CiAgICBpZighZmlybXdhcmVfbmFtZShuYW1lKSlyZXR1cm4gRU5PRU5UOwogICAgaWYobmF0aXZlX2dwdV9hZGRvbl9zdGFnZTwxKXJldHVybiBFQUdBSU47CiAgICBjaGFyIHBhdGhbMTYwXTtzbnByaW50ZihwYXRoLHNpemVvZihwYXRoKSwiJXMvJXMiLFNIRU5HX0JUX0ZJUk1XQVJFX1JPT1QsbmFtZSs0KTsKICAgIHZmc19jb250ZXh0X3QgY3R4PXZmc19jb250ZXh0X2tlcm5lbCgpO3Zub2RlX3QgdnA9TlVMTDsKICAgIGludCBlcnJvcj12bm9kZV9vcGVuKHBhdGgsRlJFQUQsMCwwLCZ2cCxjdHgpO3VpbnQ4X3QgKmJ1ZmZlcj1OVUxMO3NpemVfdCBsZW5ndGg9MDsKICAgIGlmKCFlcnJvcikgewogICAgICAgIHN0cnVjdCB2bm9kZV9hdHRyIHZhO1ZBVFRSX0lOSVQoJnZhKTtWQVRUUl9XQU5URUQoJnZhLHZhX2RhdGFfc2l6ZSk7CiAgICAgICAgZXJyb3I9dm5vZGVfZ2V0YXR0cih2cCwmdmEsY3R4KTsKICAgICAgICBpZighZXJyb3IgJiYgKHZub2RlX3Z0eXBlKHZwKSE9VlJFRyB8fCAhdmEudmFfZGF0YV9zaXplIHx8IHZhLnZhX2RhdGFfc2l6ZT40dSoxMDI0KjEwMjQpKWVycm9yPUVJTlZBTDsKICAgICAgICBpZighZXJyb3IpIHsKICAgICAgICAgICAgbGVuZ3RoPShzaXplX3QpdmEudmFfZGF0YV9zaXplO2J1ZmZlcj1JT01hbGxvY0RhdGEobGVuZ3RoKTsKICAgICAgICAgICAgaWYoIWJ1ZmZlcillcnJvcj1FTk9NRU07CiAgICAgICAgICAgIGVsc2UgewogICAgICAgICAgICAgICAgaW50IHJlc2lkPTA7CiAgICAgICAgICAgICAgICBlcnJvcj12bl9yZHdyKFVJT19SRUFELHZwLChjYWRkcl90KWJ1ZmZlciwoaW50KWxlbmd0aCwwLFVJT19TWVNTUEFDRSxJT19OT0FVVEgsCiAgICAgICAgICAgICAgICAgICAgdmZzX2NvbnRleHRfdWNyZWQoY3R4KSwmcmVzaWQsdmZzX2NvbnRleHRfcHJvYyhjdHgpKTsKICAgICAgICAgICAgICAgIGlmKCFlcnJvciAmJiByZXNpZCllcnJvcj1FSU87CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CiAgICBpZih2cCl2bm9kZV9jbG9zZSh2cCxGUkVBRCxjdHgpOwogICAgaWYoZXJyb3Ipe2lmKGJ1ZmZlcilJT0ZyZWVEYXRhKGJ1ZmZlcixsZW5ndGgpO3JldHVybiBlcnJvcjt9CiAgICAqZGF0YT1idWZmZXI7KnNpemU9bGVuZ3RoO3JldHVybiAwOwp9CnZvaWQgc2hlbmdfYnRfZmlybXdhcmVfcmVsZWFzZSh1aW50OF90ICpkYXRhLHNpemVfdCBzaXplKSB7aWYoZGF0YSlJT0ZyZWVEYXRhKGRhdGEsc2l6ZSk7fQo=
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+#include <sys/param.h>
+#include <sys/systm.h>
+#include <sys/proc.h>
+#include <sys/vnode.h>
+#include <sys/uio.h>
+#include <sys/fcntl.h>
+#include <sys/kauth.h>
+#include <IOKit/IOLib.h>
+#include "BluetoothFirmware.h"
+extern volatile int native_gpu_addon_stage;
+static bool hex_digit(char c) {return (c>='0' && c<='9') || (c>='a' && c<='f');}
+static bool firmware_name(const char *name) {
+    if(!name || strncmp(name,"qca/",4))return false;
+    name+=4;
+    if(strlen(name)==13 && !strncmp(name,"hmtbtfw",7) && hex_digit(name[7]) && hex_digit(name[8]) &&
+        !strcmp(name+9,".tlv"))return true;
+    if(strncmp(name,"hmtnv",5) || strlen(name)<11 || !hex_digit(name[5]) || !hex_digit(name[6]))return false;
+    if(!strcmp(name+7,".bin"))return true;
+    if(name[7]!='.' || name[8]!='b')return false;
+    size_t length=strlen(name+9);if(length<2 || length>4)return false;
+    for(size_t i=9;name[i];i++)if(!hex_digit(name[i]))return false;
+    return true;
+}
+int sheng_bt_firmware_read(const char *name,uint8_t **data,size_t *size) {
+    if(!data || !size)return EINVAL;
+    *data=NULL;*size=0;
+    if(!firmware_name(name))return ENOENT;
+    if(native_gpu_addon_stage<1)return EAGAIN;
+    char path[160];snprintf(path,sizeof(path),"%s/%s",SHENG_BT_FIRMWARE_ROOT,name+4);
+    vfs_context_t ctx=vfs_context_kernel();vnode_t vp=NULL;
+    int error=vnode_open(path,FREAD,0,0,&vp,ctx);uint8_t *buffer=NULL;size_t length=0;
+    if(!error) {
+        struct vnode_attr va;VATTR_INIT(&va);VATTR_WANTED(&va,va_data_size);
+        error=vnode_getattr(vp,&va,ctx);
+        if(!error && (vnode_vtype(vp)!=VREG || !va.va_data_size || va.va_data_size>4u*1024*1024))error=EINVAL;
+        if(!error) {
+            length=(size_t)va.va_data_size;buffer=IOMallocData(length);
+            if(!buffer)error=ENOMEM;
+            else {
+                int resid=0;
+                error=vn_rdwr(UIO_READ,vp,(caddr_t)buffer,(int)length,0,UIO_SYSSPACE,IO_NOAUTH,
+                    vfs_context_ucred(ctx),&resid,vfs_context_proc(ctx));
+                if(!error && resid)error=EIO;
+            }
+        }
+    }
+    if(vp)vnode_close(vp,FREAD,ctx);
+    if(error){if(buffer)IOFreeData(buffer,length);return error;}
+    *data=buffer;*size=length;return 0;
+}
+void sheng_bt_firmware_release(uint8_t *data,size_t size) {if(data)IOFreeData(data,size);}

@@ -1,1 +1,264 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJFeGVyY2lzZSBwcm9kdWN0aW9uIFdpZmlOZXQgcmVjZWl2ZSBiYXRjaGluZyB3aXRoIGFuIG93bmluZyBtYnVmIHRlc3Qgc2luay4iIiIKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCBoYXNobGliCmltcG9ydCBqc29uCmltcG9ydCBzdWJwcm9jZXNzCgpyb290ID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0Kc291cmNlID0gKHJvb3QgLyAicGFja2FnZS9XaWZpTmV0LmNwcCIpLnJlYWRfdGV4dCgpCnByb2R1Y3Rpb24gPSAidm9pZCBmcmVlX3J4X2xpc3QobWJ1Zl90IGxpc3QpIiArIHNvdXJjZS5zcGxpdCgidm9pZCBmcmVlX3J4X2xpc3QobWJ1Zl90IGxpc3QpIiwgMSlbMV0uc3BsaXQoImNvbnN0IHN0cnVjdCBud193aWZpX2V2ZW50cyBnRXZlbnRzIiwgMSlbMF0Kb3V0ID0gcm9vdCAvICJidWlsZC93aWZpLXJ4IgpvdXQubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQpwcmVmaXggPSByJycnCiNpbmNsdWRlIDxhcnJheT4KI2luY2x1ZGUgPGNhc3NlcnQ+CiNpbmNsdWRlIDxjZXJybm8+CiNpbmNsdWRlIDxjc3RkaW50PgojaW5jbHVkZSA8Y3N0cmluZz4KI2luY2x1ZGUgPGNzdGRpbz4KI2luY2x1ZGUgPHZlY3Rvcj4Kc3RydWN0IE1idWYgewogIHN0ZDo6YXJyYXk8dWludDhfdCwgMjA0OD4gZGF0YXt9OwogIHNpemVfdCBvZmZzZXR7fSwgbGVuZ3Roe30sIHBhY2tldF9sZW5ndGh7fTsKICBNYnVmICpuZXh0e30sICpuZXh0cGt0e307CiAgdm9pZCAqaGVhZGVye307CiAgdWludDMyX3QgY3N1bV9mbGFnc3t9LCBjc3VtX3ZhbHt9Owp9Owp1c2luZyBtYnVmX3QgPSBNYnVmICo7IHVzaW5nIGVycm5vX3QgPSBpbnQ7CnVzaW5nIG53X3BhY2tldF9yZWFkZXIgPSBpbnQgKCopKHZvaWQgKiwgc2l6ZV90LCB2b2lkICosIHNpemVfdCk7CmVudW0gewogIE5XX0NTVU1fUlhfVkFMSUQgICAgID0gMXUgPDwgMCwKICBNQlVGX0NTVU1fRElEX0lQICAgICA9IDB4MDEwMCwKICBNQlVGX0NTVU1fSVBfR09PRCAgICA9IDB4MDIwMCwKICBNQlVGX0NTVU1fRElEX0RBVEEgICA9IDB4MDQwMCwKICBNQlVGX0NTVU1fUFNFVURPX0hEUiA9IDB4MDgwMCwKfTsKc3RhdGljIGludCBnSWYgPSAxOwpzdGF0aWMgdWludDMyX3QgZ1J4RnJhbWVzLCBnUnhFcnJvcnM7IHN0YXRpYyBpbnQgZ1J4TGFzdEVycm9yOwpzdGF0aWMgdWludDMyX3QgZ1J4Tm9CdWZmZXIsIGdSeENoYWlucywgZ1J4TG9uZ2VzdDsKc3RhdGljIG1idWZfdCBnUnhIZWFkLCBnUnhUYWlsOwpzdGF0aWMgbWJ1Zl90IGdSeFNwYXJlLCBnUnhTcGFyZVBhcmtlZDsKc3RhdGljIHVpbnQzMl90IGdSeEJ1bGtBbGxvY2F0aW9ucywgZ1J4QWxsb2NSZXRyaWVzOwpzdGF0aWMgdWludDMyX3QgZ1J4UGVuZGluZ1BhY2tldHMsIGdSeFBlbmRpbmdCeXRlcywgZ1J4QmF0Y2hlcywgZ1J4TGFyZ2VzdEJhdGNoOwpzdGF0aWMgdWludDMyX3QgZ1J4QmF0Y2hTaXplc1s3XTsKc3RhdGljIGJvb2wgZ1J4UHJvZmlsZSA9IHRydWU7CnN0YXRpYyBib29sIGdId0NzdW0gPSB0cnVlOwpzdGF0aWMgc3RydWN0IHsgdWludDY0X3QgYWxsb2MsIGNvcHksIGlucHV0OyB9IGdSeFRpbWU7CnN0YXRpYyB1aW50NjRfdCB0aWNrczsKc3RhdGljIHVpbnQ2NF90IHJ4X25vdygpIHsgcmV0dXJuIGdSeFByb2ZpbGUgPyArK3RpY2tzIDogMDsgfQpzdGF0aWMgdW5zaWduZWQgbm90ZWQsIG5vdGVkX2J5dGVzLCBvcmRlcmVkOwpzdGF0aWMgdW5zaWduZWQgbGl2ZSwgaW5wdXRfY2FsbHMsIHJlcG9ydGVkX3BhY2tldHMsIHJlcG9ydGVkX2J5dGVzOwpzdGF0aWMgdW5zaWduZWQgc3RhdF9pbmNfY2FsbHM7CiNpZiBTSEVOR19XSUZJX0VUSEVSTkVUCnN0YXRpYyB1bnNpZ25lZCBzdGF0X2luY19wYWNrZXRzLCBzdGF0X2luY19ieXRlczsKI2VuZGlmCnN0YXRpYyBib29sIGZhaWxfYWxsb2NhdGlvbjsgc3RhdGljIGludCBpbnB1dF9lcnJvcjsKc3RhdGljIHN0ZDo6dmVjdG9yPHN0ZDo6dmVjdG9yPHVpbnQ4X3Q+PiBkZWxpdmVyZWQ7CnN0YXRpYyBzdGQ6OnZlY3RvcjxzdGQ6OnBhaXI8dWludDMyX3QsIHVpbnQzMl90Pj4gZGVsaXZlcmVkX2NzdW07CnN0YXRpYyBzdGQ6OnZlY3RvcjxzdGQ6OnZlY3Rvcjx1aW50OF90Pj4gdGFwcGVkOwplbnVtIHsgTUJVRl9ET05UV0FJVCA9IDEsIERMVF9FTjEwTUIgPSAxIH07CiNpZm5kZWYgU0hFTkdfV0lGSV9FVEhFUk5FVAojZGVmaW5lIFNIRU5HX1dJRklfRVRIRVJORVQgMQojZW5kaWYKc3RydWN0IGlmbmV0X3N0YXRfaW5jcmVtZW50X3BhcmFtIHsgdWludDMyX3QgcGFja2V0c19pbnt9LCBieXRlc19pbnt9OyB9OwojaWYgU0hFTkdfV0lGSV9FVEhFUk5FVApzdGF0aWMgaW50IHNoZW5nX2V0aGVybmV0X2lmbmV0KCkgeyByZXR1cm4gZ0lmOyB9CnN0YXRpYyBpbnQgaWZuZXRfc3RhdF9pbmNyZW1lbnRfaW4oaW50LCB1aW50MzJfdCBwYWNrZXRzX2luLCB1aW50MzJfdCBieXRlc19pbiwgdWludDMyX3QgZXJyb3JzX2luKSB7CiAgYXNzZXJ0KCFlcnJvcnNfaW4pOwogIHN0YXRfaW5jX2NhbGxzKys7IHN0YXRfaW5jX3BhY2tldHMgKz0gcGFja2V0c19pbjsgc3RhdF9pbmNfYnl0ZXMgKz0gYnl0ZXNfaW47CiAgcmV0dXJuIDA7Cn0KI2VuZGlmCnN0YXRpYyB2b2lkIG5vdGVfZnJhbWUoY29uc3QgdWludDhfdCAqLCBzaXplX3QgbiwgYm9vbCkgeyBub3RlZCsrOyBub3RlZF9ieXRlcyArPSBuOyB9CnN0YXRpYyB2b2lkIG5vdGVfb3JkZXIoY29uc3QgdWludDhfdCAqLCBzaXplX3QpIHsgb3JkZXJlZCsrOyB9CnN0YXRpYyB2b2lkIG1idWZfZnJlZW0obWJ1Zl90IG0pIHsKICB3aGlsZSAobSkgeyBhdXRvIG5leHQgPSBtLT5uZXh0OyBkZWxldGUgbTsgbGl2ZS0tOyBtID0gbmV4dDsgfQp9CnN0YXRpYyBpbnQgbWJ1Zl9hbGxvY3BhY2tldChpbnQsIHNpemVfdCBzaXplLCB2b2lkICosIG1idWZfdCAqb3V0KSB7CiAgaWYgKGZhaWxfYWxsb2NhdGlvbikgcmV0dXJuIEVOT01FTTsKICAqb3V0ID0gbnVsbHB0cjsgbWJ1Zl90ICpsaW5rID0gb3V0OwogIHdoaWxlIChzaXplKSB7ICpsaW5rID0gbmV3IE1idWY7IGxpdmUrKzsgc2l6ZSAtPSBzaXplIDwgMjA0OCA/IHNpemUgOiAyMDQ4OyBsaW5rID0gJigqbGluayktPm5leHQ7IH0KICByZXR1cm4gMDsKfQpzdGF0aWMgaW50IG1idWZfYWxsb2NwYWNrZXRfbGlzdCh1bnNpZ25lZCBjb3VudCwgaW50IGhvdywgc2l6ZV90IHNpemUsIHVuc2lnbmVkICpjaHVua3MsIG1idWZfdCAqb3V0KSB7CiAgYXNzZXJ0KGNvdW50ID09IDY0ICYmIHNpemUgPT0gMjA0OCAmJiAqY2h1bmtzID09IDEpOwogIGlmIChmYWlsX2FsbG9jYXRpb24pIHJldHVybiBFTk9NRU07CiAgKm91dCA9IG51bGxwdHI7IG1idWZfdCAqbmV4dCA9IG91dDsKICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwgY291bnQ7IGkrKykgeyBhc3NlcnQoIW1idWZfYWxsb2NwYWNrZXQoaG93LCBzaXplLCBudWxscHRyLCBuZXh0KSk7IG5leHQgPSAmKCpuZXh0KS0+bmV4dHBrdDsgfQogIHJldHVybiAwOwp9CnN0YXRpYyBlcnJub190IG1idWZfc2V0X2NzdW1fcGVyZm9ybWVkKG1idWZfdCBtLCB1aW50MzJfdCBmbGFncywgdWludDMyX3QgdmFsKSB7CiAgbS0+Y3N1bV9mbGFncyA9IGZsYWdzOyBtLT5jc3VtX3ZhbCA9IHZhbDsgcmV0dXJuIDA7Cn0Kc3RhdGljIG1idWZfdCBtYnVmX25leHRwa3QobWJ1Zl90IG0pIHsgcmV0dXJuIG0tPm5leHRwa3Q7IH0Kc3RhdGljIG1idWZfdCBtYnVmX25leHQobWJ1Zl90IG0pIHsgcmV0dXJuIG0tPm5leHQ7IH0Kc3RhdGljIHNpemVfdCBtYnVmX21heGxlbihtYnVmX3QgbSkgeyByZXR1cm4gbS0+ZGF0YS5zaXplKCk7IH0Kc3RhdGljIHNpemVfdCBtYnVmX2xlYWRpbmdzcGFjZShtYnVmX3QgbSkgeyByZXR1cm4gbS0+b2Zmc2V0OyB9CnN0YXRpYyB2b2lkICptYnVmX2RhdGFzdGFydChtYnVmX3QgbSkgeyByZXR1cm4gbS0+ZGF0YS5kYXRhKCk7IH0Kc3RhdGljIHZvaWQgKm1idWZfZGF0YShtYnVmX3QgbSkgeyByZXR1cm4gbS0+ZGF0YS5kYXRhKCkgKyBtLT5vZmZzZXQ7IH0Kc3RhdGljIHNpemVfdCBtYnVmX2xlbihtYnVmX3QgbSkgeyByZXR1cm4gbS0+bGVuZ3RoOyB9CnN0YXRpYyB2b2lkIG1idWZfc2V0ZGF0YShtYnVmX3QgbSwgdm9pZCAqcCwgc2l6ZV90IG4pIHsgbS0+b2Zmc2V0ID0gc3RhdGljX2Nhc3Q8dWludDhfdCAqPihwKSAtIG0tPmRhdGEuZGF0YSgpOyBtLT5sZW5ndGggPSBuOyB9CnN0YXRpYyB2b2lkIG1idWZfc2V0bGVuKG1idWZfdCBtLCBzaXplX3QgbikgeyBhc3NlcnQobS0+b2Zmc2V0ICsgbiA8PSBtLT5kYXRhLnNpemUoKSk7IG0tPmxlbmd0aCA9IG47IH0Kc3RhdGljIHZvaWQgbWJ1Zl9wa3RoZHJfc2V0bGVuKG1idWZfdCBtLCBzaXplX3QgbikgeyBtLT5wYWNrZXRfbGVuZ3RoID0gbjsgfQpzdGF0aWMgdm9pZCBtYnVmX3BrdGhkcl9zZXRyY3ZpZihtYnVmX3QsIGludCkge30Kc3RhdGljIHZvaWQgbWJ1Zl9wa3RoZHJfc2V0aGVhZGVyKG1idWZfdCBtLCB2b2lkICpwKSB7IG0tPmhlYWRlciA9IHA7IH0Kc3RhdGljIHZvaWQgbWJ1Zl9zZXRuZXh0cGt0KG1idWZfdCBtLCBtYnVmX3QgbmV4dCkgeyBtLT5uZXh0cGt0ID0gbmV4dDsgfQpzdGF0aWMgdm9pZCBicGZfdGFwX2luKGludCBpZnAsIHVpbnQzMl90IGRsdCwgbWJ1Zl90IG0sIHZvaWQgKmhkciwgc2l6ZV90IGhsZW4pIHsKICBhc3NlcnQoaWZwID09IGdJZiAmJiBpZnAgIT0gMCAmJiBkbHQgPT0gRExUX0VOMTBNQiAmJiBoZHIgPT0gbnVsbHB0ciAmJiBobGVuID09IDApOwogIC8vIE11c3QgYmUgdGFwcGVkIGJlZm9yZSBtYnVmX2FkaihtLCAxNCkgc3RyaXBzIHRoZSBFdGhlcm5ldCBoZWFkZXIgc28gQlBGIHNlZXMgdGhlIGZ1bGwgTDIgZnJhbWUuCiAgYXNzZXJ0KG0tPmhlYWRlciA9PSBudWxscHRyICYmIG0tPnBhY2tldF9sZW5ndGggPj0gMTQpOwogIHN0ZDo6dmVjdG9yPHVpbnQ4X3Q+IGZyYW1lOwogIGZvciAoYXV0byBwID0gbTsgcDsgcCA9IHAtPm5leHQpIHsKICAgIGF1dG8gZGF0YSA9IHN0YXRpY19jYXN0PGNvbnN0IHVpbnQ4X3QgKj4obWJ1Zl9kYXRhKHApKTsKICAgIGZyYW1lLmluc2VydChmcmFtZS5lbmQoKSwgZGF0YSwgZGF0YSArIHAtPmxlbmd0aCk7CiAgfQogIGFzc2VydChmcmFtZS5zaXplKCkgPT0gbS0+cGFja2V0X2xlbmd0aCk7CiAgdGFwcGVkLnB1c2hfYmFjayhzdGQ6Om1vdmUoZnJhbWUpKTsKfQpzdGF0aWMgdm9pZCBtYnVmX2FkaihtYnVmX3QgbSwgc2l6ZV90IG4pIHsKICBtLT5wYWNrZXRfbGVuZ3RoIC09IG47CiAgZm9yICg7IG0gJiYgbjsgbSA9IG0tPm5leHQpIHsgc2l6ZV90IHRha2UgPSBuIDwgbS0+bGVuZ3RoID8gbiA6IG0tPmxlbmd0aDsgbS0+b2Zmc2V0ICs9IHRha2U7IG0tPmxlbmd0aCAtPSB0YWtlOyBuIC09IHRha2U7IH0KICBhc3NlcnQoIW4pOwp9CnN0YXRpYyBpbnQgaWZuZXRfaW5wdXQoaW50LCBtYnVmX3QgbSwgY29uc3QgaWZuZXRfc3RhdF9pbmNyZW1lbnRfcGFyYW0gKnN0YXRzKSB7CiAgaW5wdXRfY2FsbHMrKzsKI2lmIFNIRU5HX1dJRklfRVRIRVJORVQKICBhc3NlcnQoc3RhdHMgPT0gbnVsbHB0cik7CiNlbHNlCiAgYXNzZXJ0KHN0YXRzICE9IG51bGxwdHIpOwogIHJlcG9ydGVkX3BhY2tldHMgKz0gc3RhdHMtPnBhY2tldHNfaW47IHJlcG9ydGVkX2J5dGVzICs9IHN0YXRzLT5ieXRlc19pbjsKI2VuZGlmCiAgdW5zaWduZWQgcGFja2V0cyA9IDAsIGJ5dGVzID0gMDsKICB3aGlsZSAobSkgewogICAgYXV0byBuZXh0ID0gbS0+bmV4dHBrdDsKICAgIGF1dG8gaCA9IHN0YXRpY19jYXN0PGNvbnN0IHVpbnQ4X3QgKj4obS0+aGVhZGVyKTsKICAgIHN0ZDo6dmVjdG9yPHVpbnQ4X3Q+IGZyYW1lKGgsIGggKyAxNCk7CiAgICBhc3NlcnQoKHJlaW50ZXJwcmV0X2Nhc3Q8dWludHB0cl90PihtYnVmX2RhdGEobSkpICYgMykgPT0gMCk7CiAgICBmb3IgKGF1dG8gcCA9IG07IHA7IHAgPSBwLT5uZXh0KSB7CiAgICAgIGF1dG8gZGF0YSA9IHN0YXRpY19jYXN0PGNvbnN0IHVpbnQ4X3QgKj4obWJ1Zl9kYXRhKHApKTsgZnJhbWUuaW5zZXJ0KGZyYW1lLmVuZCgpLCBkYXRhLCBkYXRhICsgcC0+bGVuZ3RoKTsKICAgIH0KICAgIGFzc2VydChmcmFtZS5zaXplKCkgPT0gbS0+cGFja2V0X2xlbmd0aCArIDE0KTsgYnl0ZXMgKz0gZnJhbWUuc2l6ZSgpOyBwYWNrZXRzKys7CiAgICBkZWxpdmVyZWQucHVzaF9iYWNrKGZyYW1lKTsgZGVsaXZlcmVkX2NzdW0ucHVzaF9iYWNrKHttLT5jc3VtX2ZsYWdzLCBtLT5jc3VtX3ZhbH0pOyBtYnVmX2ZyZWVtKG0pOyBtID0gbmV4dDsKICB9CiNpZiAhU0hFTkdfV0lGSV9FVEhFUk5FVAogIGFzc2VydChwYWNrZXRzID09IHN0YXRzLT5wYWNrZXRzX2luICYmIGJ5dGVzID09IHN0YXRzLT5ieXRlc19pbik7CiNlbHNlCiAgcmVwb3J0ZWRfcGFja2V0cyArPSBwYWNrZXRzOyByZXBvcnRlZF9ieXRlcyArPSBieXRlczsKI2VuZGlmCiAgcmV0dXJuIGlucHV0X2Vycm9yOwp9CicnJwp0ZXN0cyA9IHInJycKc3RhdGljIHN0ZDo6dmVjdG9yPHVpbnQ4X3Q+IGZyYW1lKHVuc2lnbmVkIHNpemUsIHVpbnQ4X3Qgc2FsdCkgewogIHN0ZDo6dmVjdG9yPHVpbnQ4X3Q+IGRhdGEoc2l6ZSk7IGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCBzaXplOyBpKyspIGRhdGFbaV0gPSB1aW50OF90KGkgXiBzYWx0KTsgcmV0dXJuIGRhdGE7Cn0KaW50IG1haW4oKSB7CiAgYXV0byBhID0gZnJhbWUoMTUwMCwgMHg1YSksIGIgPSBmcmFtZSgxNCwgMHg5OSksIGMgPSBmcmFtZSg0MDk2LCAweDI3KTsKICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwgNjQ7IGkrKykgb25fcngoYS5kYXRhKCksIGEuc2l6ZSgpKTsKICBhc3NlcnQoIWlucHV0X2NhbGxzICYmIGdSeFBlbmRpbmdQYWNrZXRzID09IDY0ICYmIGdSeEJ1bGtBbGxvY2F0aW9ucyA9PSAxICYmIHRhcHBlZC5zaXplKCkgPT0gNjQpOyBmbHVzaF9yeCgpOwogIGFzc2VydChpbnB1dF9jYWxscyA9PSAxICYmIHJlcG9ydGVkX3BhY2tldHMgPT0gNjQgJiYgZ1J4RnJhbWVzID09IDY0ICYmICFsaXZlICYmICFnUnhTcGFyZSAmJiAhZ1J4U3BhcmVQYXJrZWQpOwojaWYgU0hFTkdfV0lGSV9FVEhFUk5FVAogIGFzc2VydChzdGF0X2luY19jYWxscyA9PSAxICYmIHN0YXRfaW5jX3BhY2tldHMgPT0gNjQgJiYgc3RhdF9pbmNfYnl0ZXMgPT0gNjQgKiAxNTAwKTsKI2Vsc2UKICBhc3NlcnQoc3RhdF9pbmNfY2FsbHMgPT0gMCk7CiNlbmRpZgogIGFzc2VydChub3RlZCA9PSA2NCAmJiBub3RlZF9ieXRlcyA9PSA2NCAqIDE1MDAgJiYgb3JkZXJlZCA9PSA2NCAmJiBnUnhCYXRjaFNpemVzWzZdID09IDEpOwogIGFzc2VydChnUnhUaW1lLmFsbG9jID09IDY0ICYmIGdSeFRpbWUuY29weSA9PSA2NCAmJiBnUnhUaW1lLmlucHV0ID09IDEpOwogIGZvciAoY29uc3QgYXV0byAmcGFja2V0IDogZGVsaXZlcmVkKSBhc3NlcnQocGFja2V0ID09IGEpOwogIGZvciAoY29uc3QgYXV0byAmcGFja2V0IDogdGFwcGVkKSBhc3NlcnQocGFja2V0ID09IGEpOwogIGRlbGl2ZXJlZC5jbGVhcigpOyBkZWxpdmVyZWRfY3N1bS5jbGVhcigpOyB0YXBwZWQuY2xlYXIoKTsKICAvLyBWZXJpZnkgQVJQIHJlcGx5IGZyYW1lIChFdGhlclR5cGUgMHgwODA2LCA0MiBieXRlcykgcmVhY2hlcyBCUEYgdGFwIGludGFjdCBmb3IgSVBDb25maWd1cmF0aW9uIHJvdXRlciBBUlAgY2hlY2suCiAgc3RkOjp2ZWN0b3I8dWludDhfdD4gYXJwKDQyLCAwKTsKICBhcnBbMTJdID0gMHgwODsgYXJwWzEzXSA9IDB4MDY7IGFycFsyMV0gPSAweDAyOwogIG9uX3J4KGFycC5kYXRhKCksIGFycC5zaXplKCkpOyBmbHVzaF9yeCgpOwogIGFzc2VydCh0YXBwZWQuc2l6ZSgpID09IDEgJiYgdGFwcGVkWzBdID09IGFycCAmJiBkZWxpdmVyZWQuc2l6ZSgpID09IDEgJiYgZGVsaXZlcmVkWzBdID09IGFycCk7CiAgYWdlX3J4X3NwYXJlcygpOyBhZ2Vfcnhfc3BhcmVzKCk7CiAgZGVsaXZlcmVkLmNsZWFyKCk7IGRlbGl2ZXJlZF9jc3VtLmNsZWFyKCk7IHRhcHBlZC5jbGVhcigpOwogIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCAxMjg7IGkrKykgb25fcngoYi5kYXRhKCksIGIuc2l6ZSgpKTsKICBhc3NlcnQoaW5wdXRfY2FsbHMgPT0gMyAmJiBnUnhMYXJnZXN0QmF0Y2ggPT0gMTI4ICYmIGdSeEJhdGNoU2l6ZXNbNl0gPT0gMiAmJiAhbGl2ZSAmJiB0YXBwZWQuc2l6ZSgpID09IDEyOCk7IGZsdXNoX3J4KCk7IGFzc2VydChpbnB1dF9jYWxscyA9PSAzKTsKICBmb3IgKGNvbnN0IGF1dG8gJnBhY2tldCA6IGRlbGl2ZXJlZCkgYXNzZXJ0KHBhY2tldCA9PSBiKTsKICBmb3IgKGNvbnN0IGF1dG8gJnBhY2tldCA6IHRhcHBlZCkgYXNzZXJ0KHBhY2tldCA9PSBiKTsKICBkZWxpdmVyZWQuY2xlYXIoKTsgZGVsaXZlcmVkX2NzdW0uY2xlYXIoKTsgdGFwcGVkLmNsZWFyKCk7IGNvbnN0IHVuc2lnbmVkIGJlZm9yZSA9IG5vdGVkX2J5dGVzOyBvbl9yeChjLmRhdGEoKSwgYy5zaXplKCkpOyBmbHVzaF9yeCgpOwogIGFzc2VydChkZWxpdmVyZWQuc2l6ZSgpID09IDEgJiYgZGVsaXZlcmVkWzBdID09IGMgJiYgdGFwcGVkLnNpemUoKSA9PSAxICYmIHRhcHBlZFswXSA9PSBjICYmIGdSeExvbmdlc3QgPT0gYy5zaXplKCkgJiYgIWxpdmUpOwogIGFzc2VydChub3RlZF9ieXRlcyAtIGJlZm9yZSA9PSAyMDQ2KTsgICAvLyBhIGNoYWluZWQgZnJhbWUgaXMgY2xhc3NpZmllZCBieSB3aGF0IGl0cyBmaXJzdCBidWZmZXIgaG9sZHMKICB0YXBwZWQuY2xlYXIoKTsKICBmYWlsX2FsbG9jYXRpb24gPSB0cnVlOyBvbl9yeChhLmRhdGEoKSwgYS5zaXplKCkpOyBmYWlsX2FsbG9jYXRpb24gPSBmYWxzZTsKICBhc3NlcnQoZ1J4Tm9CdWZmZXIgPT0gMSAmJiAhZ1J4SGVhZCAmJiAhbGl2ZSAmJiB0YXBwZWQuZW1wdHkoKSk7CiAgLy8gT25lIGZyYW1lIHRha2VzIG9uZSBvZiA2NCBzcGFyZSBwYWNrZXRzOyB0aGUgb3RoZXIgNjMgd2FpdCBmb3IgdGhlIG5leHQgYmF0Y2ggaW5zdGVhZCBvZiBiZWluZyBmcmVlZC4KICBjb25zdCBhdXRvIGJ1bGtzID0gZ1J4QnVsa0FsbG9jYXRpb25zOwogIG9uX3J4KGEuZGF0YSgpLCBhLnNpemUoKSk7CiAgYXNzZXJ0KGdSeFNwYXJlICYmIGxpdmUgPT0gNjQgJiYgZ1J4QnVsa0FsbG9jYXRpb25zID09IGJ1bGtzICsgMSk7CiAgZmx1c2hfcngoKTsgYXNzZXJ0KCFnUnhTcGFyZSAmJiBnUnhTcGFyZVBhcmtlZCAmJiBsaXZlID09IDYzKTsKICBvbl9yeChhLmRhdGEoKSwgYS5zaXplKCkpOyBhc3NlcnQoZ1J4U3BhcmUgJiYgIWdSeFNwYXJlUGFya2VkICYmIGdSeEJ1bGtBbGxvY2F0aW9ucyA9PSBidWxrcyArIDEpOwogIGZsdXNoX3J4KCk7IGFzc2VydChnUnhTcGFyZVBhcmtlZCAmJiBsaXZlID09IDYyKTsKICAvLyBUaGUgdHJhZmZpYyB0aHJlYWQncyBjaGVjazogc3BhcmUgcGFja2V0cyBzdGF5IHdoaWxlIGJhdGNoZXMgYXJyaXZlIGFuZCBnbyBiYWNrIGFmdGVyIGEgc2Vjb25kIHdpdGhvdXQgb25lLgogIGFnZV9yeF9zcGFyZXMoKTsgYXNzZXJ0KGdSeFNwYXJlUGFya2VkICYmIGxpdmUgPT0gNjIpOwogIG9uX3J4KGEuZGF0YSgpLCBhLnNpemUoKSk7IGZsdXNoX3J4KCk7IGFnZV9yeF9zcGFyZXMoKTsgYXNzZXJ0KGdSeFNwYXJlUGFya2VkICYmIGxpdmUgPT0gNjEpOwogIGFnZV9yeF9zcGFyZXMoKTsgYXNzZXJ0KCFnUnhTcGFyZVBhcmtlZCAmJiAhbGl2ZSk7CiAgLy8gVW5kZXIgcHJlc3N1cmUgdGhlIHBlbmRpbmcgZnJhbWVzIGFyZSBoYW5kZWQgb3ZlciBiZWZvcmUgdGhlIHNpbmdsZSByZXRyeS4KICBvbl9yeChhLmRhdGEoKSwgYS5zaXplKCkpOyBhc3NlcnQoZ1J4SGVhZCAmJiBsaXZlID09IDY0KTsKICBmcmVlX3J4X2xpc3QoZ1J4U3BhcmUpOyBnUnhTcGFyZSA9IG51bGxwdHI7IGZhaWxfYWxsb2NhdGlvbiA9IHRydWU7CiAgb25fcngoYS5kYXRhKCksIGEuc2l6ZSgpKTsgZmFpbF9hbGxvY2F0aW9uID0gZmFsc2U7CiAgYXNzZXJ0KGdSeEFsbG9jUmV0cmllcyA9PSAxICYmIGdSeE5vQnVmZmVyID09IDIgJiYgIWdSeFNwYXJlICYmICFnUnhTcGFyZVBhcmtlZCAmJiAhZ1J4SGVhZCAmJiAhbGl2ZSk7CiAgY29uc3QgYXV0byBhY2NlcHRlZCA9IGdSeEZyYW1lczsgaW5wdXRfZXJyb3IgPSBFSU87CiAgZm9yICh1bnNpZ25lZCBpID0gMDsgaSA8IDM7IGkrKykgb25fcngoYS5kYXRhKCksIGEuc2l6ZSgpKTsKICBmbHVzaF9yeCgpOyBhc3NlcnQoZ1J4RXJyb3JzID09IDMgJiYgZ1J4TGFzdEVycm9yID09IEVJTyAmJiBnUnhGcmFtZXMgPT0gYWNjZXB0ZWQgJiYgbGl2ZSA9PSA2MSk7CiAgaW5wdXRfZXJyb3IgPSAwOwogIGFnZV9yeF9zcGFyZXMoKTsgYWdlX3J4X3NwYXJlcygpOyBhc3NlcnQoIWxpdmUpOwogIC8vIEhhcmR3YXJlIFJYIGNoZWNrc3VtIG9mZmxvYWQgY2xhc3NpZmljYXRpb24gKElQdjQgVENQL1VEUC96ZXJvLVVEUC9mcmFnbWVudCwgSVB2NiBUQ1AvVURQLCBraWxsIHN3aXRjaCkuCiAgZGVsaXZlcmVkLmNsZWFyKCk7IGRlbGl2ZXJlZF9jc3VtLmNsZWFyKCk7IHRhcHBlZC5jbGVhcigpOwogIHN0ZDo6dmVjdG9yPHVpbnQ4X3Q+IHRjcDQoMTQgKyAyMCArIDIwLCAwKTsKICB0Y3A0WzEyXSA9IDB4MDg7IHRjcDRbMTNdID0gMHgwMDsgdGNwNFsxNF0gPSAweDQ1OyB0Y3A0WzE3XSA9IDQwOyB0Y3A0WzIzXSA9IDY7CiAgb25fcnhfcGFja2V0X2V4KHRjcDQuZGF0YSgpLCB0Y3A0LnNpemUoKSwgZmxhdF9yZWFkLCBOV19DU1VNX1JYX1ZBTElEKTsKICBzdGQ6OnZlY3Rvcjx1aW50OF90PiB1ZHA0KDE0ICsgMjAgKyA4LCAwKTsKICB1ZHA0WzEyXSA9IDB4MDg7IHVkcDRbMTNdID0gMHgwMDsgdWRwNFsxNF0gPSAweDQ1OyB1ZHA0WzE3XSA9IDI4OyB1ZHA0WzIzXSA9IDE3OyB1ZHA0WzQwXSA9IDB4MTI7IHVkcDRbNDFdID0gMHgzNDsKICBvbl9yeF9wYWNrZXRfZXgodWRwNC5kYXRhKCksIHVkcDQuc2l6ZSgpLCBmbGF0X3JlYWQsIE5XX0NTVU1fUlhfVkFMSUQpOwogIHVkcDRbNDBdID0gMDsgdWRwNFs0MV0gPSAwOyAvKiBJUHY0IFVEUCBjaGVja3N1bSA9PSAwIC0+IElQIGdvb2Qgb25seSwgbm90IERJRF9EQVRBICovCiAgb25fcnhfcGFja2V0X2V4KHVkcDQuZGF0YSgpLCB1ZHA0LnNpemUoKSwgZmxhdF9yZWFkLCBOV19DU1VNX1JYX1ZBTElEKTsKICBzdGQ6OnZlY3Rvcjx1aW50OF90PiBmcmFnNCh0Y3A0KTsgZnJhZzRbMjBdID0gMHgyMDsgLyogTUYgZnJhZ21lbnQgLT4gbm8gb2ZmbG9hZCAqLwogIG9uX3J4X3BhY2tldF9leChmcmFnNC5kYXRhKCksIGZyYWc0LnNpemUoKSwgZmxhdF9yZWFkLCBOV19DU1VNX1JYX1ZBTElEKTsKICBzdGQ6OnZlY3Rvcjx1aW50OF90PiB0Y3A2KDE0ICsgNDAgKyAyMCwgMCk7CiAgdGNwNlsxMl0gPSAweDg2OyB0Y3A2WzEzXSA9IDB4ZGQ7IHRjcDZbMTRdID0gMHg2MDsgdGNwNlsxOV0gPSAyMDsgdGNwNlsyMF0gPSA2OwogIG9uX3J4X3BhY2tldF9leCh0Y3A2LmRhdGEoKSwgdGNwNi5zaXplKCksIGZsYXRfcmVhZCwgTldfQ1NVTV9SWF9WQUxJRCk7CiAgZ0h3Q3N1bSA9IGZhbHNlOwogIG9uX3J4X3BhY2tldF9leCh0Y3A0LmRhdGEoKSwgdGNwNC5zaXplKCksIGZsYXRfcmVhZCwgTldfQ1NVTV9SWF9WQUxJRCk7CiAgZ0h3Q3N1bSA9IHRydWU7CiAgZmx1c2hfcngoKTsKICBhc3NlcnQoZGVsaXZlcmVkX2NzdW0uc2l6ZSgpID09IDYpOwogIGNvbnN0IHVpbnQzMl90IGtJcEw0ID0gTUJVRl9DU1VNX0RJRF9JUCB8IE1CVUZfQ1NVTV9JUF9HT09EIHwgTUJVRl9DU1VNX0RJRF9EQVRBIHwgTUJVRl9DU1VNX1BTRVVET19IRFI7CiAgY29uc3QgdWludDMyX3Qga0lwT25seSA9IE1CVUZfQ1NVTV9ESURfSVAgfCBNQlVGX0NTVU1fSVBfR09PRDsKICBjb25zdCB1aW50MzJfdCBrTDRPbmx5ID0gTUJVRl9DU1VNX0RJRF9EQVRBIHwgTUJVRl9DU1VNX1BTRVVET19IRFI7CiAgYXNzZXJ0KGRlbGl2ZXJlZF9jc3VtWzBdID09IHN0ZDo6bWFrZV9wYWlyKGtJcEw0LCAweGZmZmZ1KSk7CiAgYXNzZXJ0KGRlbGl2ZXJlZF9jc3VtWzFdID09IHN0ZDo6bWFrZV9wYWlyKGtJcEw0LCAweGZmZmZ1KSk7CiAgYXNzZXJ0KGRlbGl2ZXJlZF9jc3VtWzJdID09IHN0ZDo6bWFrZV9wYWlyKGtJcE9ubHksIDB1KSk7CiAgYXNzZXJ0KGRlbGl2ZXJlZF9jc3VtWzNdID09IHN0ZDo6bWFrZV9wYWlyKDB1LCAwdSkpOwogIGFzc2VydChkZWxpdmVyZWRfY3N1bVs0XSA9PSBzdGQ6Om1ha2VfcGFpcihrTDRPbmx5LCAweGZmZmZ1KSk7CiAgYXNzZXJ0KGRlbGl2ZXJlZF9jc3VtWzVdID09IHN0ZDo6bWFrZV9wYWlyKDB1LCAwdSkpOwogIGFnZV9yeF9zcGFyZXMoKTsgYWdlX3J4X3NwYXJlcygpOyBhc3NlcnQoIWxpdmUpOwogIGNvbnN0IGF1dG8gY2FsbHMgPSBpbnB1dF9jYWxsczsgY29uc3QgYXV0byB0YXBwZWRfYmVmb3JlX2Ryb3AgPSB0YXBwZWQuc2l6ZSgpOwogIG9uX3J4KGIuZGF0YSgpLCAxMyk7IGdJZiA9IDA7IG9uX3J4KGEuZGF0YSgpLCBhLnNpemUoKSk7IGZsdXNoX3J4KCk7CiAgYXNzZXJ0KGlucHV0X2NhbGxzID09IGNhbGxzICYmIHRhcHBlZC5zaXplKCkgPT0gdGFwcGVkX2JlZm9yZV9kcm9wICYmICFnUnhIZWFkICYmICFsaXZlKTsKICAvLyBXaXRob3V0IGxvZy13aWZpPTEgbm8gY2xvY2sgaXMgcmVhZCBhbmQgbm8gc2VnbWVudCBvcmRlciBpcyBrZXB0LgogIGdJZiA9IDE7IGdSeFByb2ZpbGUgPSBmYWxzZTsgY29uc3QgYXV0byB0aW1lcyA9IGdSeFRpbWU7IGNvbnN0IGF1dG8gY2xvY2sgPSB0aWNrczsgY29uc3QgYXV0byBvcmRlcnMgPSBvcmRlcmVkOwogIG9uX3J4KGEuZGF0YSgpLCBhLnNpemUoKSk7IGZsdXNoX3J4KCk7IGFnZV9yeF9zcGFyZXMoKTsgYWdlX3J4X3NwYXJlcygpOwogIGFzc2VydCh0aWNrcyA9PSBjbG9jayAmJiBvcmRlcmVkID09IG9yZGVycyAmJiBnUnhUaW1lLmFsbG9jID09IHRpbWVzLmFsbG9jICYmIGdSeFRpbWUuY29weSA9PSB0aW1lcy5jb3B5ICYmIGdSeFRpbWUuaW5wdXQgPT0gdGltZXMuaW5wdXQgJiYgIWxpdmUpOwogIHB1dHMoIlBBU1M6IHByb2R1Y3Rpb24gUlggYmF0Y2hpbmcgKDEyOCksIEhXIFJYIGNoZWNrc3VtIG9mZmxvYWQsIEJQRiBpbnB1dCB0YXAsIDY0LXBhY2tldCByZWZpbGwga2VwdCBiZXR3ZWVuIGJhdGNoZXMgYW5kIGFnZWQgb3V0IHdoZW4gaWRsZSwgcHJlc3N1cmUgZmx1c2gvcmV0cnksIHBhY2tldCBjaGFpbnMsICIKICAgICAgICJhbGlnbm1lbnQsIGNsYXNzaWZpY2F0aW9uIGZyb20gdGhlIGNvcHksIHN0YWdlIHRpbWluZyBvbmx5IG9uIHJlcXVlc3QgYW5kIGlucHV0LWVycm9yIG93bmVyc2hpcCIpOwp9CicnJwoob3V0IC8gInRlc3QuY3BwIikud3JpdGVfdGV4dChwcmVmaXggKyBwcm9kdWN0aW9uICsgdGVzdHMpCm91dHB1dHMgPSBbXQpmb3IgZXRoX21vZGUgaW4gKDEsIDApOgogICAgZXhlID0gb3V0IC8gZiJ0ZXN0X2V0aHtldGhfbW9kZX0iCiAgICBzdWJwcm9jZXNzLnJ1bihbImNsYW5nKysiLCAiLXN0ZD1jKysxNyIsICItV2FsbCIsICItV2V4dHJhIiwgIi1XZXJyb3IiLCAiLU8xIiwgIi1nIiwKICAgICAgICAgICAgICAgICAgICBmIi1EU0hFTkdfV0lGSV9FVEhFUk5FVD17ZXRoX21vZGV9IiwKICAgICAgICAgICAgICAgICAgICAiLWZzYW5pdGl6ZT1hZGRyZXNzLHVuZGVmaW5lZCIsIHN0cihvdXQgLyAidGVzdC5jcHAiKSwgIi1vIiwgc3RyKGV4ZSldLCBjaGVjaz1UcnVlKQogICAgcmVzdWx0ID0gc3VicHJvY2Vzcy5ydW4oW3N0cihleGUpXSwgY2hlY2s9VHJ1ZSwgdGV4dD1UcnVlLCBjYXB0dXJlX291dHB1dD1UcnVlKQogICAgcHJpbnQoZiJbZXRoPXtldGhfbW9kZX1dIHtyZXN1bHQuc3Rkb3V0fSIsIGVuZD0iIikKICAgIG91dHB1dHMuYXBwZW5kKGYiW2V0aD17ZXRoX21vZGV9XSB7cmVzdWx0LnN0ZG91dH0iKQoob3V0IC8gInJlcG9ydC5qc29uIikud3JpdGVfdGV4dChqc29uLmR1bXBzKHsKICAgICJwYXNzZWQiOiBUcnVlLCAic291cmNlX3NoYTI1NiI6IGhhc2hsaWIuc2hhMjU2KHNvdXJjZS5lbmNvZGUoKSkuaGV4ZGlnZXN0KCksCiAgICAibWJ1Zl9hbmRfaWZuZXRfc3Vic3RpdHV0ZWQiOiBUcnVlLCAiaGFyZHdhcmVfdmVyaWZpZWQiOiBGYWxzZSwKICAgICJvdXRwdXQiOiAiIi5qb2luKG91dHB1dHMpLAp9LCBpbmRlbnQ9MikgKyAiXG4iKQo=
+#!/usr/bin/env python3
+"""Exercise production WifiNet receive batching with an owning mbuf test sink."""
+from pathlib import Path
+import hashlib
+import json
+import subprocess
+
+root = Path(__file__).resolve().parents[1]
+source = (root / "package/WifiNet.cpp").read_text()
+production = "void free_rx_list(mbuf_t list)" + source.split("void free_rx_list(mbuf_t list)", 1)[1].split("const struct nw_wifi_events gEvents", 1)[0]
+out = root / "build/wifi-rx"
+out.mkdir(parents=True, exist_ok=True)
+prefix = r'''
+#include <array>
+#include <cassert>
+#include <cerrno>
+#include <cstdint>
+#include <cstring>
+#include <cstdio>
+#include <vector>
+struct Mbuf {
+  std::array<uint8_t, 2048> data{};
+  size_t offset{}, length{}, packet_length{};
+  Mbuf *next{}, *nextpkt{};
+  void *header{};
+  uint32_t csum_flags{}, csum_val{};
+};
+using mbuf_t = Mbuf *; using errno_t = int;
+using nw_packet_reader = int (*)(void *, size_t, void *, size_t);
+enum {
+  NW_CSUM_RX_VALID     = 1u << 0,
+  MBUF_CSUM_DID_IP     = 0x0100,
+  MBUF_CSUM_IP_GOOD    = 0x0200,
+  MBUF_CSUM_DID_DATA   = 0x0400,
+  MBUF_CSUM_PSEUDO_HDR = 0x0800,
+};
+static int gIf = 1;
+static uint32_t gRxFrames, gRxErrors; static int gRxLastError;
+static uint32_t gRxNoBuffer, gRxChains, gRxLongest;
+static mbuf_t gRxHead, gRxTail;
+static mbuf_t gRxSpare, gRxSpareParked;
+static uint32_t gRxBulkAllocations, gRxAllocRetries;
+static uint32_t gRxPendingPackets, gRxPendingBytes, gRxBatches, gRxLargestBatch;
+static uint32_t gRxBatchSizes[7];
+static bool gRxProfile = true;
+static bool gHwCsum = true;
+static struct { uint64_t alloc, copy, input; } gRxTime;
+static uint64_t ticks;
+static uint64_t rx_now() { return gRxProfile ? ++ticks : 0; }
+static unsigned noted, noted_bytes, ordered;
+static unsigned live, input_calls, reported_packets, reported_bytes;
+static unsigned stat_inc_calls;
+#if SHENG_WIFI_ETHERNET
+static unsigned stat_inc_packets, stat_inc_bytes;
+#endif
+static bool fail_allocation; static int input_error;
+static std::vector<std::vector<uint8_t>> delivered;
+static std::vector<std::pair<uint32_t, uint32_t>> delivered_csum;
+static std::vector<std::vector<uint8_t>> tapped;
+enum { MBUF_DONTWAIT = 1, DLT_EN10MB = 1 };
+#ifndef SHENG_WIFI_ETHERNET
+#define SHENG_WIFI_ETHERNET 1
+#endif
+struct ifnet_stat_increment_param { uint32_t packets_in{}, bytes_in{}; };
+#if SHENG_WIFI_ETHERNET
+static int sheng_ethernet_ifnet() { return gIf; }
+static int ifnet_stat_increment_in(int, uint32_t packets_in, uint32_t bytes_in, uint32_t errors_in) {
+  assert(!errors_in);
+  stat_inc_calls++; stat_inc_packets += packets_in; stat_inc_bytes += bytes_in;
+  return 0;
+}
+#endif
+static void note_frame(const uint8_t *, size_t n, bool) { noted++; noted_bytes += n; }
+static void note_order(const uint8_t *, size_t) { ordered++; }
+static void mbuf_freem(mbuf_t m) {
+  while (m) { auto next = m->next; delete m; live--; m = next; }
+}
+static int mbuf_allocpacket(int, size_t size, void *, mbuf_t *out) {
+  if (fail_allocation) return ENOMEM;
+  *out = nullptr; mbuf_t *link = out;
+  while (size) { *link = new Mbuf; live++; size -= size < 2048 ? size : 2048; link = &(*link)->next; }
+  return 0;
+}
+static int mbuf_allocpacket_list(unsigned count, int how, size_t size, unsigned *chunks, mbuf_t *out) {
+  assert(count == 64 && size == 2048 && *chunks == 1);
+  if (fail_allocation) return ENOMEM;
+  *out = nullptr; mbuf_t *next = out;
+  for (unsigned i = 0; i < count; i++) { assert(!mbuf_allocpacket(how, size, nullptr, next)); next = &(*next)->nextpkt; }
+  return 0;
+}
+static errno_t mbuf_set_csum_performed(mbuf_t m, uint32_t flags, uint32_t val) {
+  m->csum_flags = flags; m->csum_val = val; return 0;
+}
+static mbuf_t mbuf_nextpkt(mbuf_t m) { return m->nextpkt; }
+static mbuf_t mbuf_next(mbuf_t m) { return m->next; }
+static size_t mbuf_maxlen(mbuf_t m) { return m->data.size(); }
+static size_t mbuf_leadingspace(mbuf_t m) { return m->offset; }
+static void *mbuf_datastart(mbuf_t m) { return m->data.data(); }
+static void *mbuf_data(mbuf_t m) { return m->data.data() + m->offset; }
+static size_t mbuf_len(mbuf_t m) { return m->length; }
+static void mbuf_setdata(mbuf_t m, void *p, size_t n) { m->offset = static_cast<uint8_t *>(p) - m->data.data(); m->length = n; }
+static void mbuf_setlen(mbuf_t m, size_t n) { assert(m->offset + n <= m->data.size()); m->length = n; }
+static void mbuf_pkthdr_setlen(mbuf_t m, size_t n) { m->packet_length = n; }
+static void mbuf_pkthdr_setrcvif(mbuf_t, int) {}
+static void mbuf_pkthdr_setheader(mbuf_t m, void *p) { m->header = p; }
+static void mbuf_setnextpkt(mbuf_t m, mbuf_t next) { m->nextpkt = next; }
+static void bpf_tap_in(int ifp, uint32_t dlt, mbuf_t m, void *hdr, size_t hlen) {
+  assert(ifp == gIf && ifp != 0 && dlt == DLT_EN10MB && hdr == nullptr && hlen == 0);
+  // Must be tapped before mbuf_adj(m, 14) strips the Ethernet header so BPF sees the full L2 frame.
+  assert(m->header == nullptr && m->packet_length >= 14);
+  std::vector<uint8_t> frame;
+  for (auto p = m; p; p = p->next) {
+    auto data = static_cast<const uint8_t *>(mbuf_data(p));
+    frame.insert(frame.end(), data, data + p->length);
+  }
+  assert(frame.size() == m->packet_length);
+  tapped.push_back(std::move(frame));
+}
+static void mbuf_adj(mbuf_t m, size_t n) {
+  m->packet_length -= n;
+  for (; m && n; m = m->next) { size_t take = n < m->length ? n : m->length; m->offset += take; m->length -= take; n -= take; }
+  assert(!n);
+}
+static int ifnet_input(int, mbuf_t m, const ifnet_stat_increment_param *stats) {
+  input_calls++;
+#if SHENG_WIFI_ETHERNET
+  assert(stats == nullptr);
+#else
+  assert(stats != nullptr);
+  reported_packets += stats->packets_in; reported_bytes += stats->bytes_in;
+#endif
+  unsigned packets = 0, bytes = 0;
+  while (m) {
+    auto next = m->nextpkt;
+    auto h = static_cast<const uint8_t *>(m->header);
+    std::vector<uint8_t> frame(h, h + 14);
+    assert((reinterpret_cast<uintptr_t>(mbuf_data(m)) & 3) == 0);
+    for (auto p = m; p; p = p->next) {
+      auto data = static_cast<const uint8_t *>(mbuf_data(p)); frame.insert(frame.end(), data, data + p->length);
+    }
+    assert(frame.size() == m->packet_length + 14); bytes += frame.size(); packets++;
+    delivered.push_back(frame); delivered_csum.push_back({m->csum_flags, m->csum_val}); mbuf_freem(m); m = next;
+  }
+#if !SHENG_WIFI_ETHERNET
+  assert(packets == stats->packets_in && bytes == stats->bytes_in);
+#else
+  reported_packets += packets; reported_bytes += bytes;
+#endif
+  return input_error;
+}
+'''
+tests = r'''
+static std::vector<uint8_t> frame(unsigned size, uint8_t salt) {
+  std::vector<uint8_t> data(size); for (unsigned i = 0; i < size; i++) data[i] = uint8_t(i ^ salt); return data;
+}
+int main() {
+  auto a = frame(1500, 0x5a), b = frame(14, 0x99), c = frame(4096, 0x27);
+  for (unsigned i = 0; i < 64; i++) on_rx(a.data(), a.size());
+  assert(!input_calls && gRxPendingPackets == 64 && gRxBulkAllocations == 1 && tapped.size() == 64); flush_rx();
+  assert(input_calls == 1 && reported_packets == 64 && gRxFrames == 64 && !live && !gRxSpare && !gRxSpareParked);
+#if SHENG_WIFI_ETHERNET
+  assert(stat_inc_calls == 1 && stat_inc_packets == 64 && stat_inc_bytes == 64 * 1500);
+#else
+  assert(stat_inc_calls == 0);
+#endif
+  assert(noted == 64 && noted_bytes == 64 * 1500 && ordered == 64 && gRxBatchSizes[6] == 1);
+  assert(gRxTime.alloc == 64 && gRxTime.copy == 64 && gRxTime.input == 1);
+  for (const auto &packet : delivered) assert(packet == a);
+  for (const auto &packet : tapped) assert(packet == a);
+  delivered.clear(); delivered_csum.clear(); tapped.clear();
+  // Verify ARP reply frame (EtherType 0x0806, 42 bytes) reaches BPF tap intact for IPConfiguration router ARP check.
+  std::vector<uint8_t> arp(42, 0);
+  arp[12] = 0x08; arp[13] = 0x06; arp[21] = 0x02;
+  on_rx(arp.data(), arp.size()); flush_rx();
+  assert(tapped.size() == 1 && tapped[0] == arp && delivered.size() == 1 && delivered[0] == arp);
+  age_rx_spares(); age_rx_spares();
+  delivered.clear(); delivered_csum.clear(); tapped.clear();
+  for (unsigned i = 0; i < 128; i++) on_rx(b.data(), b.size());
+  assert(input_calls == 3 && gRxLargestBatch == 128 && gRxBatchSizes[6] == 2 && !live && tapped.size() == 128); flush_rx(); assert(input_calls == 3);
+  for (const auto &packet : delivered) assert(packet == b);
+  for (const auto &packet : tapped) assert(packet == b);
+  delivered.clear(); delivered_csum.clear(); tapped.clear(); const unsigned before = noted_bytes; on_rx(c.data(), c.size()); flush_rx();
+  assert(delivered.size() == 1 && delivered[0] == c && tapped.size() == 1 && tapped[0] == c && gRxLongest == c.size() && !live);
+  assert(noted_bytes - before == 2046);   // a chained frame is classified by what its first buffer holds
+  tapped.clear();
+  fail_allocation = true; on_rx(a.data(), a.size()); fail_allocation = false;
+  assert(gRxNoBuffer == 1 && !gRxHead && !live && tapped.empty());
+  // One frame takes one of 64 spare packets; the other 63 wait for the next batch instead of being freed.
+  const auto bulks = gRxBulkAllocations;
+  on_rx(a.data(), a.size());
+  assert(gRxSpare && live == 64 && gRxBulkAllocations == bulks + 1);
+  flush_rx(); assert(!gRxSpare && gRxSpareParked && live == 63);
+  on_rx(a.data(), a.size()); assert(gRxSpare && !gRxSpareParked && gRxBulkAllocations == bulks + 1);
+  flush_rx(); assert(gRxSpareParked && live == 62);
+  // The traffic thread's check: spare packets stay while batches arrive and go back after a second without one.
+  age_rx_spares(); assert(gRxSpareParked && live == 62);
+  on_rx(a.data(), a.size()); flush_rx(); age_rx_spares(); assert(gRxSpareParked && live == 61);
+  age_rx_spares(); assert(!gRxSpareParked && !live);
+  // Under pressure the pending frames are handed over before the single retry.
+  on_rx(a.data(), a.size()); assert(gRxHead && live == 64);
+  free_rx_list(gRxSpare); gRxSpare = nullptr; fail_allocation = true;
+  on_rx(a.data(), a.size()); fail_allocation = false;
+  assert(gRxAllocRetries == 1 && gRxNoBuffer == 2 && !gRxSpare && !gRxSpareParked && !gRxHead && !live);
+  const auto accepted = gRxFrames; input_error = EIO;
+  for (unsigned i = 0; i < 3; i++) on_rx(a.data(), a.size());
+  flush_rx(); assert(gRxErrors == 3 && gRxLastError == EIO && gRxFrames == accepted && live == 61);
+  input_error = 0;
+  age_rx_spares(); age_rx_spares(); assert(!live);
+  // Hardware RX checksum offload classification (IPv4 TCP/UDP/zero-UDP/fragment, IPv6 TCP/UDP, kill switch).
+  delivered.clear(); delivered_csum.clear(); tapped.clear();
+  std::vector<uint8_t> tcp4(14 + 20 + 20, 0);
+  tcp4[12] = 0x08; tcp4[13] = 0x00; tcp4[14] = 0x45; tcp4[17] = 40; tcp4[23] = 6;
+  on_rx_packet_ex(tcp4.data(), tcp4.size(), flat_read, NW_CSUM_RX_VALID);
+  std::vector<uint8_t> udp4(14 + 20 + 8, 0);
+  udp4[12] = 0x08; udp4[13] = 0x00; udp4[14] = 0x45; udp4[17] = 28; udp4[23] = 17; udp4[40] = 0x12; udp4[41] = 0x34;
+  on_rx_packet_ex(udp4.data(), udp4.size(), flat_read, NW_CSUM_RX_VALID);
+  udp4[40] = 0; udp4[41] = 0; /* IPv4 UDP checksum == 0 -> IP good only, not DID_DATA */
+  on_rx_packet_ex(udp4.data(), udp4.size(), flat_read, NW_CSUM_RX_VALID);
+  std::vector<uint8_t> frag4(tcp4); frag4[20] = 0x20; /* MF fragment -> no offload */
+  on_rx_packet_ex(frag4.data(), frag4.size(), flat_read, NW_CSUM_RX_VALID);
+  std::vector<uint8_t> tcp6(14 + 40 + 20, 0);
+  tcp6[12] = 0x86; tcp6[13] = 0xdd; tcp6[14] = 0x60; tcp6[19] = 20; tcp6[20] = 6;
+  on_rx_packet_ex(tcp6.data(), tcp6.size(), flat_read, NW_CSUM_RX_VALID);
+  gHwCsum = false;
+  on_rx_packet_ex(tcp4.data(), tcp4.size(), flat_read, NW_CSUM_RX_VALID);
+  gHwCsum = true;
+  flush_rx();
+  assert(delivered_csum.size() == 6);
+  const uint32_t kIpL4 = MBUF_CSUM_DID_IP | MBUF_CSUM_IP_GOOD | MBUF_CSUM_DID_DATA | MBUF_CSUM_PSEUDO_HDR;
+  const uint32_t kIpOnly = MBUF_CSUM_DID_IP | MBUF_CSUM_IP_GOOD;
+  const uint32_t kL4Only = MBUF_CSUM_DID_DATA | MBUF_CSUM_PSEUDO_HDR;
+  assert(delivered_csum[0] == std::make_pair(kIpL4, 0xffffu));
+  assert(delivered_csum[1] == std::make_pair(kIpL4, 0xffffu));
+  assert(delivered_csum[2] == std::make_pair(kIpOnly, 0u));
+  assert(delivered_csum[3] == std::make_pair(0u, 0u));
+  assert(delivered_csum[4] == std::make_pair(kL4Only, 0xffffu));
+  assert(delivered_csum[5] == std::make_pair(0u, 0u));
+  age_rx_spares(); age_rx_spares(); assert(!live);
+  const auto calls = input_calls; const auto tapped_before_drop = tapped.size();
+  on_rx(b.data(), 13); gIf = 0; on_rx(a.data(), a.size()); flush_rx();
+  assert(input_calls == calls && tapped.size() == tapped_before_drop && !gRxHead && !live);
+  // Without log-wifi=1 no clock is read and no segment order is kept.
+  gIf = 1; gRxProfile = false; const auto times = gRxTime; const auto clock = ticks; const auto orders = ordered;
+  on_rx(a.data(), a.size()); flush_rx(); age_rx_spares(); age_rx_spares();
+  assert(ticks == clock && ordered == orders && gRxTime.alloc == times.alloc && gRxTime.copy == times.copy && gRxTime.input == times.input && !live);
+  puts("PASS: production RX batching (128), HW RX checksum offload, BPF input tap, 64-packet refill kept between batches and aged out when idle, pressure flush/retry, packet chains, "
+       "alignment, classification from the copy, stage timing only on request and input-error ownership");
+}
+'''
+(out / "test.cpp").write_text(prefix + production + tests)
+outputs = []
+for eth_mode in (1, 0):
+    exe = out / f"test_eth{eth_mode}"
+    subprocess.run(["clang++", "-std=c++17", "-Wall", "-Wextra", "-Werror", "-O1", "-g",
+                    f"-DSHENG_WIFI_ETHERNET={eth_mode}",
+                    "-fsanitize=address,undefined", str(out / "test.cpp"), "-o", str(exe)], check=True)
+    result = subprocess.run([str(exe)], check=True, text=True, capture_output=True)
+    print(f"[eth={eth_mode}] {result.stdout}", end="")
+    outputs.append(f"[eth={eth_mode}] {result.stdout}")
+(out / "report.json").write_text(json.dumps({
+    "passed": True, "source_sha256": hashlib.sha256(source.encode()).hexdigest(),
+    "mbuf_and_ifnet_substituted": True, "hardware_verified": False,
+    "output": "".join(outputs),
+}, indent=2) + "\n")

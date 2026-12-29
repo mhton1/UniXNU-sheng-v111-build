@@ -1,1 +1,159 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVAovLyBCb2FyZC1zaWRlIG9yaWdpbmFsIFBNR1IgQUJJIHF1YWxpZmljYXRpb24uIERlZmF1bHQgb2ZmLiBNb2RlczogMSByZWxlYXNlcwovLyB1bnB1Ymxpc2hlZCBvYmplY3RzLCAyIHB1Ymxpc2hlcyB0aGUgb3JpZ2luYWwgbnViLCAzIHRlc3RzIHBvd2VyIHJlZnVzYWwuCi8vIE5vIGNsb2Nrcywgc2xlZXAsIHJlc2V0IG9yIHNlY29uZGFyeS1DUFUgc3VjY2VzcyBpcyBhZHZlcnRpc2VkLgojaW5jbHVkZSAiT3JpZ2luYWxQTUdSQUJJLmgiCiNpbmNsdWRlIDxJT0tpdC9JT0xpYi5oPgojaW5jbHVkZSA8SU9LaXQvSU9QbGF0Zm9ybUV4cGVydC5oPgojaW5jbHVkZSA8bGlia2Vybi9jKysvT1NTeW1ib2wuaD4KI2luY2x1ZGUgPG1hY2gva21vZC5oPgojaW5jbHVkZSA8cGV4cGVydC9wZXhwZXJ0Lmg+CgpleHRlcm4gIkMiIHsKZXh0ZXJuIGttb2RfaW5mb190IGdfa2VybmVsX2ttb2RfaW5mbzsKa2Vybl9yZXR1cm5fdCBPU0tleHRMb2FkS2V4dFdpdGhJZGVudGlmaWVyKGNvbnN0IGNoYXIgKik7CnZvaWQgc2hlbmdfcG1ncl9zdGF0aWNfaW5pdCh2b2lkKSBfX2FzbV9fKCJfX0dMT0JBTF9fc3ViX0lfU2hlbmdQbGF0Zm9ybVBvd2VyLmNwcCIpOwpJT1NlcnZpY2UgKnNoZW5nX29yaWdpbmFsX3BtZ3JfbnViX2NyZWF0ZShJT1JlZ2lzdHJ5RW50cnkgKiwgQXBwbGVQTUdSICopOwp1aW50MzJfdCBzaGVuZ19vcmlnaW5hbF9wbWdyX251Yl9yZWFkKElPU2VydmljZSAqKTsKdm9pZCBzaGVuZ19vcmlnaW5hbF9wbWdyX251Yl93cml0ZShJT1NlcnZpY2UgKiwgdWludDY0X3QpOwovLyBzdGFnZSxzdGF0dXMscGFyZW50LXNpemUsb3duLXNpemUscHJvdmlkZXIsbnViLGJvdW5kLXByb3ZpZGVyLHJlYWQtYmVmb3JlLAovLyByZWFkLWFmdGVyLG93bi1iZWZvcmUsb3duLWFmdGVyLG51Yi1iZWZvcmUsbnViLWFmdGVyLGF0dGFjaGVkLHJlZ2lzdGVyZWQsbW9kZS4Kdm9sYXRpbGUgdWludDY0X3Qgc2hlbmdfcG1ncl9vYnNlcnZhdGlvblsxNl07Cl9fYXR0cmlidXRlX18oKG5vaW5saW5lKSkgdm9pZCBzaGVuZ19wbWdyX2NoZWNrcG9pbnQodm9pZCkgeyBfX2FzbV9fIHZvbGF0aWxlKCIiIDo6OiAibWVtb3J5Iik7IH0KfQoKX19hdHRyaWJ1dGVfXygobm9yZXR1cm4pKSBzdGF0aWMgdm9pZCB1bmF2YWlsYWJsZSh1bnNpZ25lZCBzbG90KQp7CiAgc2hlbmdfcG1ncl9vYnNlcnZhdGlvblswXSA9IDB4MTAwICsgc2xvdDsKICBzaGVuZ19wbWdyX29ic2VydmF0aW9uWzFdID0gc3RhdGljX2Nhc3Q8dWludDMyX3Q+KGtJT1JldHVyblVuc3VwcG9ydGVkKTsKICBzaGVuZ19wbWdyX2NoZWNrcG9pbnQoKTsKICBwYW5pYygiU2hlbmdQbGF0Zm9ybVBvd2VyOiB1bmltcGxlbWVudGVkIG9wZXJhdGlvbiAldSIsIHNsb3QpOwp9CgpjbGFzcyBTaGVuZ1BsYXRmb3JtUG93ZXIgOiBwdWJsaWMgQXBwbGVQTUdSIHsKICBPU0RlY2xhcmVEZWZhdWx0U3RydWN0b3JzKFNoZW5nUGxhdGZvcm1Qb3dlcikKcHVibGljOgogIHZvaWQgZW5hYmxlQ1BVQ29yZSh1bnNpZ25lZCwgdWludDY0X3QpIG92ZXJyaWRlIHsgdW5hdmFpbGFibGUoMTY4KTsgfQogIHZvaWQgZW5hYmxlQ1BVQ29yZSh1bnNpZ25lZCkgb3ZlcnJpZGUgeyB1bmF2YWlsYWJsZSgxNjkpOyB9CiAgdm9pZCBkaXNhYmxlQ1BVQ29yZSh1bnNpZ25lZCkgb3ZlcnJpZGUgeyB1bmF2YWlsYWJsZSgxNzApOyB9CiAgdm9pZCBlbmFibGVDUFVDbHVzdGVyKHVuc2lnbmVkKSBvdmVycmlkZSB7IHVuYXZhaWxhYmxlKDE3MSk7IH0KICB2b2lkIGRpc2FibGVDUFVDbHVzdGVyKHVuc2lnbmVkKSBvdmVycmlkZSB7IHVuYXZhaWxhYmxlKDE3Mik7IH0KICB2b2lkIGluaXRDUFVJZGxlKG1sX3Byb2Nlc3Nvcl9pbmZvX3QgKikgb3ZlcnJpZGUgeyB1bmF2YWlsYWJsZSgxNzMpOyB9CiAgdm9pZCBlbnRlckNQVUlkbGUoVUludDY0ICopIG92ZXJyaWRlIHsgdW5hdmFpbGFibGUoMTc0KTsgfQogIHZvaWQgZXhpdENQVUlkbGUoVUludDY0ICopIG92ZXJyaWRlIHsgdW5hdmFpbGFibGUoMTc1KTsgfQogIHZvaWQgdXBkYXRlQ1BVSWRsZShVSW50NjQgKikgb3ZlcnJpZGUgeyB1bmF2YWlsYWJsZSgxNzYpOyB9CiNpbmNsdWRlICJHdWFyZGVkUE1HUlNsb3RzLmluYyIKfTsKT1NEZWZpbmVNZXRhQ2xhc3NXaXRoSW5pdChTaGVuZ1BsYXRmb3JtUG93ZXIsIEFwcGxlUE1HUiwgKQpPU01ldGFDbGFzc0NvbnN0cnVjdG9ySW5pdChTaGVuZ1BsYXRmb3JtUG93ZXIsIEFwcGxlUE1HUiwgKQpPU0RlZmluZUJhc2ljU3RydWN0b3JzKFNoZW5nUGxhdGZvcm1Qb3dlciwgQXBwbGVQTUdSKQovLyBUaGUgb3JpZ2luYWwgb2JqZWN0J3Mgc3RvcmFnZSBleGNlZWRzIGthbGxvY190eXBlJ3MgMTYgS2lCIHNpemUgbGltaXQuCi8vIFVzZSBYTlUncyBleGlzdGluZyB6ZXJvZWQsIHNpemUtYXdhcmUgT1NPYmplY3QgaGVhcCBhbGxvY2F0aW9uIHBhaXIuCnZvaWQgKlNoZW5nUGxhdGZvcm1Qb3dlcjo6b3BlcmF0b3IgbmV3KHNpemVfdCBzaXplKSB7IHJldHVybiBPU09iamVjdDo6b3BlcmF0b3IgbmV3KHNpemUpOyB9CnZvaWQgU2hlbmdQbGF0Zm9ybVBvd2VyOjpvcGVyYXRvciBkZWxldGUodm9pZCAqbWVtb3J5LCBzaXplX3Qgc2l6ZSkKewogIE9TT2JqZWN0OjpvcGVyYXRvciBkZWxldGUobWVtb3J5LCBzaXplKTsKfQpzdGF0aWNfYXNzZXJ0KHNpemVvZihTaGVuZ1BsYXRmb3JtUG93ZXIpID09IDB4NGI4YTgsICJFeGFjdCBvcmlnaW5hbCBwcm92aWRlciBzdG9yYWdlIik7CgpzdGF0aWMgY29uc3QgT1NNZXRhQ2xhc3MgKmxvb2t1cChjb25zdCBjaGFyICp0ZXh0KQp7CiAgY29uc3QgT1NTeW1ib2wgKm5hbWUgPSBPU1N5bWJvbDo6d2l0aENTdHJpbmcodGV4dCk7CiAgY29uc3QgT1NNZXRhQ2xhc3MgKm1ldGEgPSBuYW1lID8gT1NNZXRhQ2xhc3M6OmdldE1ldGFDbGFzc1dpdGhOYW1lKG5hbWUpIDogbnVsbHB0cjsKICBPU1NhZmVSZWxlYXNlTlVMTChuYW1lKTsKICByZXR1cm4gbWV0YTsKfQoKZXh0ZXJuICJDIiB2b2lkIHNoZW5nX3BtZ3JfcnVuKHZvaWQpCnsKICB1bnNpZ25lZCBtb2RlID0gMDsKICBpZiAoIVBFX3BhcnNlX2Jvb3RfYXJnbigicG1nciIsICZtb2RlLCBzaXplb2YobW9kZSkpIHx8ICFtb2RlKSByZXR1cm47CiAgc2hlbmdfcG1ncl9vYnNlcnZhdGlvblsxNV0gPSBtb2RlOwogIHNoZW5nX3BtZ3Jfb2JzZXJ2YXRpb25bMV0gPSBzdGF0aWNfY2FzdDx1aW50MzJfdD4oa0lPUmV0dXJuRXJyb3IpOwogIGlmIChtb2RlID4gMyB8fCBzaGVuZ19wbWdyX29ic2VydmF0aW9uWzBdKSB7IHNoZW5nX3BtZ3JfY2hlY2twb2ludCgpOyByZXR1cm47IH0KICBzaGVuZ19wbWdyX29ic2VydmF0aW9uWzBdID0gMTsKICBrZXJuX3JldHVybl90IHJlc3VsdCA9IE9TS2V4dExvYWRLZXh0V2l0aElkZW50aWZpZXIoImNvbS5hcHBsZS5kcml2ZXIuQXBwbGVQTUdSIik7CiAgaWYgKHJlc3VsdCkgeyBzaGVuZ19wbWdyX29ic2VydmF0aW9uWzFdID0gc3RhdGljX2Nhc3Q8dWludDMyX3Q+KHJlc3VsdCk7IHNoZW5nX3BtZ3JfY2hlY2twb2ludCgpOyByZXR1cm47IH0KICBjb25zdCBPU01ldGFDbGFzcyAqcGFyZW50ID0gbG9va3VwKCJBcHBsZVBNR1IiKSwgKm51Yk1ldGEgPSBsb29rdXAoIkFwcGxlUE1HUk51YiIpOwogIGlmICghcGFyZW50IHx8IHBhcmVudCAhPSAmQXBwbGVQTUdSOjpnTWV0YUNsYXNzIHx8IHBhcmVudC0+Z2V0Q2xhc3NTaXplKCkgIT0gMHg0YjhhOCB8fAogICAgICAhbnViTWV0YSB8fCBudWJNZXRhLT5nZXRDbGFzc1NpemUoKSAhPSAweDc0MCkgeyBzaGVuZ19wbWdyX2NoZWNrcG9pbnQoKTsgcmV0dXJuOyB9CiAgc2hlbmdfcG1ncl9vYnNlcnZhdGlvblsyXSA9IHBhcmVudC0+Z2V0Q2xhc3NTaXplKCk7CiAgdm9pZCAqaGFuZGxlID0gT1NNZXRhQ2xhc3M6OnByZU1vZExvYWQoZ19rZXJuZWxfa21vZF9pbmZvLm5hbWUpOwogIGlmICghaGFuZGxlKSB7IHNoZW5nX3BtZ3JfY2hlY2twb2ludCgpOyByZXR1cm47IH0KICBzaGVuZ19wbWdyX3N0YXRpY19pbml0KCk7CiAgcmVzdWx0ID0gT1NNZXRhQ2xhc3M6OnBvc3RNb2RMb2FkKGhhbmRsZSk7CiAgaWYgKHJlc3VsdCkgeyBzaGVuZ19wbWdyX29ic2VydmF0aW9uWzFdID0gc3RhdGljX2Nhc3Q8dWludDMyX3Q+KHJlc3VsdCk7IHNoZW5nX3BtZ3JfY2hlY2twb2ludCgpOyByZXR1cm47IH0KICBzaGVuZ19wbWdyX29ic2VydmF0aW9uWzldID0gU2hlbmdQbGF0Zm9ybVBvd2VyOjpnTWV0YUNsYXNzLmdldEluc3RhbmNlQ291bnQoKTsKICBzaGVuZ19wbWdyX29ic2VydmF0aW9uWzExXSA9IG51Yk1ldGEtPmdldEluc3RhbmNlQ291bnQoKTsKICBTaGVuZ1BsYXRmb3JtUG93ZXIgKnByb3ZpZGVyID0gbmV3IFNoZW5nUGxhdGZvcm1Qb3dlcjsKICBJT1JlZ2lzdHJ5RW50cnkgKmRlc2NyaXB0aW9uID0gbmV3IElPUmVnaXN0cnlFbnRyeTsKICBJT1NlcnZpY2UgKm51YiA9IG51bGxwdHI7CiAgZG8gewogICAgaWYgKCFwcm92aWRlciB8fCAhZGVzY3JpcHRpb24gfHwgIXByb3ZpZGVyLT5pbml0KCkgfHwgIWRlc2NyaXB0aW9uLT5pbml0KCkpIGJyZWFrOwogICAgc2hlbmdfcG1ncl9vYnNlcnZhdGlvblswXSA9IDI7CiAgICBzaGVuZ19wbWdyX29ic2VydmF0aW9uWzNdID0gcHJvdmlkZXItPmdldE1ldGFDbGFzcygpLT5nZXRDbGFzc1NpemUoKTsKICAgIHNoZW5nX3BtZ3Jfb2JzZXJ2YXRpb25bNF0gPSByZWludGVycHJldF9jYXN0PHVpbnRwdHJfdD4ocHJvdmlkZXIpOwogICAgLy8gRW1wdHkgcmVzb3VyY2UgZGVzY3JpcHRpb246IG5vIEFwcGxlIHJlZ2lzdGVyIG1hcCBvciBkZXZpY2UgY2FwYWJpbGl0aWVzLgogICAgZGVzY3JpcHRpb24tPnNldE5hbWUoInNoZW5nLXBsYXRmb3JtLXBvd2VyIik7CiAgICBudWIgPSBzaGVuZ19vcmlnaW5hbF9wbWdyX251Yl9jcmVhdGUoZGVzY3JpcHRpb24sIHByb3ZpZGVyKTsKICAgIHNoZW5nX3BtZ3Jfb2JzZXJ2YXRpb25bNV0gPSByZWludGVycHJldF9jYXN0PHVpbnRwdHJfdD4obnViKTsKICAgIGlmICghbnViIHx8IG51Yi0+Z2V0TWV0YUNsYXNzKCkgIT0gbnViTWV0YSB8fCAhcHJvdmlkZXItPm1ldGFDYXN0KCJBcHBsZVBNR1IiKSkgYnJlYWs7CiAgICB1aW50cHRyX3QgYm91bmQgPSAwOwogICAgbWVtY3B5KCZib3VuZCwgcmVpbnRlcnByZXRfY2FzdDxjb25zdCBjaGFyICo+KG51YikgKyAweDg4LCBzaXplb2YoYm91bmQpKTsKICAgIHNoZW5nX3BtZ3Jfb2JzZXJ2YXRpb25bNl0gPSBib3VuZDsKICAgIGlmIChib3VuZCAhPSByZWludGVycHJldF9jYXN0PHVpbnRwdHJfdD4ocHJvdmlkZXIpKSBicmVhazsKICAgIHNoZW5nX3BtZ3Jfb2JzZXJ2YXRpb25bMF0gPSAzOwogICAgdWludDMyX3QgdmFsdWUgPSBzaGVuZ19vcmlnaW5hbF9wbWdyX251Yl9yZWFkKG51Yik7CiAgICBzaGVuZ19wbWdyX29ic2VydmF0aW9uWzddID0gdmFsdWU7CiAgICBzaGVuZ19vcmlnaW5hbF9wbWdyX251Yl93cml0ZShudWIsIHVpbnQ2NF90KHZhbHVlIHwgNCkpOwogICAgc2hlbmdfcG1ncl9vYnNlcnZhdGlvbls4XSA9IHNoZW5nX29yaWdpbmFsX3BtZ3JfbnViX3JlYWQobnViKTsKICAgIHNoZW5nX3BtZ3Jfb2JzZXJ2YXRpb25bMTNdID0gbnViLT5nZXRQcm92aWRlcigpICE9IG51bGxwdHIgfHwgcHJvdmlkZXItPmdldFByb3ZpZGVyKCkgIT0gbnVsbHB0cjsKICAgIHNoZW5nX3BtZ3Jfb2JzZXJ2YXRpb25bMTRdID0gKG51Yi0+Z2V0U3RhdGUoKSB8IHByb3ZpZGVyLT5nZXRTdGF0ZSgpKSAmIGtJT1NlcnZpY2VSZWdpc3RlcmVkU3RhdGU7CiAgICBpZiAodmFsdWUgIT0gMHhmZmZmZmZmZiB8fCBzaGVuZ19wbWdyX29ic2VydmF0aW9uWzhdICE9IDB4ZmZmZmZmZmYgfHwKICAgICAgICBzaGVuZ19wbWdyX29ic2VydmF0aW9uWzEzXSB8fCBzaGVuZ19wbWdyX29ic2VydmF0aW9uWzE0XSkgYnJlYWs7CiAgICBpZiAobW9kZSA9PSAzKSBwcm92aWRlci0+ZGlzYWJsZUNQVUNvcmUoMSk7CiAgICBpZiAobW9kZSA9PSAyKSB7CiAgICAgIElPU2VydmljZSAqcGxhdGZvcm0gPSBJT1NlcnZpY2U6OmdldFBsYXRmb3JtKCk7CiAgICAgIGlmICghcGxhdGZvcm0gfHwgIXByb3ZpZGVyLT5hdHRhY2gocGxhdGZvcm0pKSBicmVhazsKICAgICAgaWYgKCFwcm92aWRlci0+c3RhcnQocGxhdGZvcm0pKSB7IHByb3ZpZGVyLT5kZXRhY2gocGxhdGZvcm0pOyBicmVhazsgfQogICAgICBpZiAoIW51Yi0+YXR0YWNoKHByb3ZpZGVyKSkgewogICAgICAgIHByb3ZpZGVyLT5zdG9wKHBsYXRmb3JtKTsgcHJvdmlkZXItPmRldGFjaChwbGF0Zm9ybSk7IGJyZWFrOwogICAgICB9CiAgICAgIGlmICghbnViLT5zdGFydChwcm92aWRlcikpIHsKICAgICAgICBudWItPmRldGFjaChwcm92aWRlcik7IHByb3ZpZGVyLT5zdG9wKHBsYXRmb3JtKTsgcHJvdmlkZXItPmRldGFjaChwbGF0Zm9ybSk7IGJyZWFrOwogICAgICB9CiAgICAgIHByb3ZpZGVyLT5yZWdpc3RlclNlcnZpY2Uoa0lPU2VydmljZVN5bmNocm9ub3VzKTsKICAgICAgbnViLT5yZWdpc3RlclNlcnZpY2Uoa0lPU2VydmljZVN5bmNocm9ub3VzKTsKICAgICAgc2hlbmdfcG1ncl9vYnNlcnZhdGlvblswXSA9IDU7CiAgICAgIHNoZW5nX3BtZ3Jfb2JzZXJ2YXRpb25bMTNdID0gbnViLT5nZXRQcm92aWRlcigpID09IHByb3ZpZGVyICYmIHByb3ZpZGVyLT5nZXRQcm92aWRlcigpID09IHBsYXRmb3JtOwogICAgICBzaGVuZ19wbWdyX29ic2VydmF0aW9uWzE0XSA9IChudWItPmdldFN0YXRlKCkgJiBwcm92aWRlci0+Z2V0U3RhdGUoKSkgJiBrSU9TZXJ2aWNlUmVnaXN0ZXJlZFN0YXRlOwogICAgICBhdXRvIG1hdGNoaW5nID0gSU9TZXJ2aWNlOjpzZXJ2aWNlTWF0Y2hpbmcoIkFwcGxlUE1HUk51YiIpOwogICAgICBJT1NlcnZpY2UgKm1hdGNoZWQgPSBtYXRjaGluZyA/IElPU2VydmljZTo6d2FpdEZvck1hdGNoaW5nU2VydmljZShtYXRjaGluZywgMTAwMDAwMCkgOiBudWxscHRyOwogICAgICBPU1NhZmVSZWxlYXNlTlVMTChtYXRjaGluZyk7CiAgICAgIC8vIENoZWNrIGFjdHVhbCBzZXJ2aWNlIGRpc2NvdmVyeSBhbmQgZ2VudWluZSB0eXBlIGlkZW50aXR5LCB0aGVuIHJldGFpbgogICAgICAvLyBib3RoIGxpdmUgb2JqZWN0cy4gVGhlIHJlZ2lzdHJ5IGFuZCBvcmlnaW5hbCBudWIgcmVmZXIgdG8gdGhpcyBwcm92aWRlci4KICAgICAgaWYgKG1hdGNoZWQgIT0gbnViIHx8IG1hdGNoZWQtPmdldE1ldGFDbGFzcygpICE9IG51Yk1ldGEgfHwKICAgICAgICAgICFzaGVuZ19wbWdyX29ic2VydmF0aW9uWzEzXSB8fCAhc2hlbmdfcG1ncl9vYnNlcnZhdGlvblsxNF0pIHsKICAgICAgICBzaGVuZ19wbWdyX2NoZWNrcG9pbnQoKTsKICAgICAgICBwYW5pYygiU2hlbmdQbGF0Zm9ybVBvd2VyOiBvcmlnaW5hbCBudWIgcHVibGljYXRpb24gZmFpbGVkIik7CiAgICAgIH0KICAgICAgc2hlbmdfcG1ncl9vYnNlcnZhdGlvblsxMF0gPSBTaGVuZ1BsYXRmb3JtUG93ZXI6OmdNZXRhQ2xhc3MuZ2V0SW5zdGFuY2VDb3VudCgpOwogICAgICBzaGVuZ19wbWdyX29ic2VydmF0aW9uWzEyXSA9IG51Yk1ldGEtPmdldEluc3RhbmNlQ291bnQoKTsKICAgICAgc2hlbmdfcG1ncl9vYnNlcnZhdGlvblsxXSA9IGtJT1JldHVyblN1Y2Nlc3M7CiAgICAgIE9TU2FmZVJlbGVhc2VOVUxMKG1hdGNoZWQpOwogICAgICBPU1NhZmVSZWxlYXNlTlVMTChkZXNjcmlwdGlvbik7CiAgICAgIHNoZW5nX3BtZ3JfY2hlY2twb2ludCgpOwogICAgICByZXR1cm47CiAgICB9CiAgICBzaGVuZ19wbWdyX29ic2VydmF0aW9uWzFdID0ga0lPUmV0dXJuU3VjY2VzczsKICB9IHdoaWxlIChmYWxzZSk7CiAgT1NTYWZlUmVsZWFzZU5VTEwobnViKTsKICBPU1NhZmVSZWxlYXNlTlVMTChkZXNjcmlwdGlvbik7CiAgT1NTYWZlUmVsZWFzZU5VTEwocHJvdmlkZXIpOwogIHNoZW5nX3BtZ3Jfb2JzZXJ2YXRpb25bMTBdID0gU2hlbmdQbGF0Zm9ybVBvd2VyOjpnTWV0YUNsYXNzLmdldEluc3RhbmNlQ291bnQoKTsKICBzaGVuZ19wbWdyX29ic2VydmF0aW9uWzEyXSA9IG51Yk1ldGEtPmdldEluc3RhbmNlQ291bnQoKTsKICBpZiAoc2hlbmdfcG1ncl9vYnNlcnZhdGlvbls5XSAhPSBzaGVuZ19wbWdyX29ic2VydmF0aW9uWzEwXSB8fAogICAgICBzaGVuZ19wbWdyX29ic2VydmF0aW9uWzExXSAhPSBzaGVuZ19wbWdyX29ic2VydmF0aW9uWzEyXSkgc2hlbmdfcG1ncl9vYnNlcnZhdGlvblsxXSA9IHN0YXRpY19jYXN0PHVpbnQzMl90PihrSU9SZXR1cm5FcnJvcik7CiAgc2hlbmdfcG1ncl9vYnNlcnZhdGlvblswXSA9IDQ7CiAgc2hlbmdfcG1ncl9jaGVja3BvaW50KCk7Cn0K
+// SPDX-License-Identifier: MIT
+// Board-side original PMGR ABI qualification. Default off. Modes: 1 releases
+// unpublished objects, 2 publishes the original nub, 3 tests power refusal.
+// No clocks, sleep, reset or secondary-CPU success is advertised.
+#include "OriginalPMGRABI.h"
+#include <IOKit/IOLib.h>
+#include <IOKit/IOPlatformExpert.h>
+#include <libkern/c++/OSSymbol.h>
+#include <mach/kmod.h>
+#include <pexpert/pexpert.h>
+
+extern "C" {
+extern kmod_info_t g_kernel_kmod_info;
+kern_return_t OSKextLoadKextWithIdentifier(const char *);
+void sheng_pmgr_static_init(void) __asm__("__GLOBAL__sub_I_ShengPlatformPower.cpp");
+IOService *sheng_original_pmgr_nub_create(IORegistryEntry *, ApplePMGR *);
+uint32_t sheng_original_pmgr_nub_read(IOService *);
+void sheng_original_pmgr_nub_write(IOService *, uint64_t);
+// stage,status,parent-size,own-size,provider,nub,bound-provider,read-before,
+// read-after,own-before,own-after,nub-before,nub-after,attached,registered,mode.
+volatile uint64_t sheng_pmgr_observation[16];
+__attribute__((noinline)) void sheng_pmgr_checkpoint(void) { __asm__ volatile("" ::: "memory"); }
+}
+
+__attribute__((noreturn)) static void unavailable(unsigned slot)
+{
+  sheng_pmgr_observation[0] = 0x100 + slot;
+  sheng_pmgr_observation[1] = static_cast<uint32_t>(kIOReturnUnsupported);
+  sheng_pmgr_checkpoint();
+  panic("ShengPlatformPower: unimplemented operation %u", slot);
+}
+
+class ShengPlatformPower : public ApplePMGR {
+  OSDeclareDefaultStructors(ShengPlatformPower)
+public:
+  void enableCPUCore(unsigned, uint64_t) override { unavailable(168); }
+  void enableCPUCore(unsigned) override { unavailable(169); }
+  void disableCPUCore(unsigned) override { unavailable(170); }
+  void enableCPUCluster(unsigned) override { unavailable(171); }
+  void disableCPUCluster(unsigned) override { unavailable(172); }
+  void initCPUIdle(ml_processor_info_t *) override { unavailable(173); }
+  void enterCPUIdle(UInt64 *) override { unavailable(174); }
+  void exitCPUIdle(UInt64 *) override { unavailable(175); }
+  void updateCPUIdle(UInt64 *) override { unavailable(176); }
+#include "GuardedPMGRSlots.inc"
+};
+OSDefineMetaClassWithInit(ShengPlatformPower, ApplePMGR, )
+OSMetaClassConstructorInit(ShengPlatformPower, ApplePMGR, )
+OSDefineBasicStructors(ShengPlatformPower, ApplePMGR)
+// The original object's storage exceeds kalloc_type's 16 KiB size limit.
+// Use XNU's existing zeroed, size-aware OSObject heap allocation pair.
+void *ShengPlatformPower::operator new(size_t size) { return OSObject::operator new(size); }
+void ShengPlatformPower::operator delete(void *memory, size_t size)
+{
+  OSObject::operator delete(memory, size);
+}
+static_assert(sizeof(ShengPlatformPower) == 0x4b8a8, "Exact original provider storage");
+
+static const OSMetaClass *lookup(const char *text)
+{
+  const OSSymbol *name = OSSymbol::withCString(text);
+  const OSMetaClass *meta = name ? OSMetaClass::getMetaClassWithName(name) : nullptr;
+  OSSafeReleaseNULL(name);
+  return meta;
+}
+
+extern "C" void sheng_pmgr_run(void)
+{
+  unsigned mode = 0;
+  if (!PE_parse_boot_argn("pmgr", &mode, sizeof(mode)) || !mode) return;
+  sheng_pmgr_observation[15] = mode;
+  sheng_pmgr_observation[1] = static_cast<uint32_t>(kIOReturnError);
+  if (mode > 3 || sheng_pmgr_observation[0]) { sheng_pmgr_checkpoint(); return; }
+  sheng_pmgr_observation[0] = 1;
+  kern_return_t result = OSKextLoadKextWithIdentifier("com.apple.driver.ApplePMGR");
+  if (result) { sheng_pmgr_observation[1] = static_cast<uint32_t>(result); sheng_pmgr_checkpoint(); return; }
+  const OSMetaClass *parent = lookup("ApplePMGR"), *nubMeta = lookup("ApplePMGRNub");
+  if (!parent || parent != &ApplePMGR::gMetaClass || parent->getClassSize() != 0x4b8a8 ||
+      !nubMeta || nubMeta->getClassSize() != 0x740) { sheng_pmgr_checkpoint(); return; }
+  sheng_pmgr_observation[2] = parent->getClassSize();
+  void *handle = OSMetaClass::preModLoad(g_kernel_kmod_info.name);
+  if (!handle) { sheng_pmgr_checkpoint(); return; }
+  sheng_pmgr_static_init();
+  result = OSMetaClass::postModLoad(handle);
+  if (result) { sheng_pmgr_observation[1] = static_cast<uint32_t>(result); sheng_pmgr_checkpoint(); return; }
+  sheng_pmgr_observation[9] = ShengPlatformPower::gMetaClass.getInstanceCount();
+  sheng_pmgr_observation[11] = nubMeta->getInstanceCount();
+  ShengPlatformPower *provider = new ShengPlatformPower;
+  IORegistryEntry *description = new IORegistryEntry;
+  IOService *nub = nullptr;
+  do {
+    if (!provider || !description || !provider->init() || !description->init()) break;
+    sheng_pmgr_observation[0] = 2;
+    sheng_pmgr_observation[3] = provider->getMetaClass()->getClassSize();
+    sheng_pmgr_observation[4] = reinterpret_cast<uintptr_t>(provider);
+    // Empty resource description: no Apple register map or device capabilities.
+    description->setName("sheng-platform-power");
+    nub = sheng_original_pmgr_nub_create(description, provider);
+    sheng_pmgr_observation[5] = reinterpret_cast<uintptr_t>(nub);
+    if (!nub || nub->getMetaClass() != nubMeta || !provider->metaCast("ApplePMGR")) break;
+    uintptr_t bound = 0;
+    memcpy(&bound, reinterpret_cast<const char *>(nub) + 0x88, sizeof(bound));
+    sheng_pmgr_observation[6] = bound;
+    if (bound != reinterpret_cast<uintptr_t>(provider)) break;
+    sheng_pmgr_observation[0] = 3;
+    uint32_t value = sheng_original_pmgr_nub_read(nub);
+    sheng_pmgr_observation[7] = value;
+    sheng_original_pmgr_nub_write(nub, uint64_t(value | 4));
+    sheng_pmgr_observation[8] = sheng_original_pmgr_nub_read(nub);
+    sheng_pmgr_observation[13] = nub->getProvider() != nullptr || provider->getProvider() != nullptr;
+    sheng_pmgr_observation[14] = (nub->getState() | provider->getState()) & kIOServiceRegisteredState;
+    if (value != 0xffffffff || sheng_pmgr_observation[8] != 0xffffffff ||
+        sheng_pmgr_observation[13] || sheng_pmgr_observation[14]) break;
+    if (mode == 3) provider->disableCPUCore(1);
+    if (mode == 2) {
+      IOService *platform = IOService::getPlatform();
+      if (!platform || !provider->attach(platform)) break;
+      if (!provider->start(platform)) { provider->detach(platform); break; }
+      if (!nub->attach(provider)) {
+        provider->stop(platform); provider->detach(platform); break;
+      }
+      if (!nub->start(provider)) {
+        nub->detach(provider); provider->stop(platform); provider->detach(platform); break;
+      }
+      provider->registerService(kIOServiceSynchronous);
+      nub->registerService(kIOServiceSynchronous);
+      sheng_pmgr_observation[0] = 5;
+      sheng_pmgr_observation[13] = nub->getProvider() == provider && provider->getProvider() == platform;
+      sheng_pmgr_observation[14] = (nub->getState() & provider->getState()) & kIOServiceRegisteredState;
+      auto matching = IOService::serviceMatching("ApplePMGRNub");
+      IOService *matched = matching ? IOService::waitForMatchingService(matching, 1000000) : nullptr;
+      OSSafeReleaseNULL(matching);
+      // Check actual service discovery and genuine type identity, then retain
+      // both live objects. The registry and original nub refer to this provider.
+      if (matched != nub || matched->getMetaClass() != nubMeta ||
+          !sheng_pmgr_observation[13] || !sheng_pmgr_observation[14]) {
+        sheng_pmgr_checkpoint();
+        panic("ShengPlatformPower: original nub publication failed");
+      }
+      sheng_pmgr_observation[10] = ShengPlatformPower::gMetaClass.getInstanceCount();
+      sheng_pmgr_observation[12] = nubMeta->getInstanceCount();
+      sheng_pmgr_observation[1] = kIOReturnSuccess;
+      OSSafeReleaseNULL(matched);
+      OSSafeReleaseNULL(description);
+      sheng_pmgr_checkpoint();
+      return;
+    }
+    sheng_pmgr_observation[1] = kIOReturnSuccess;
+  } while (false);
+  OSSafeReleaseNULL(nub);
+  OSSafeReleaseNULL(description);
+  OSSafeReleaseNULL(provider);
+  sheng_pmgr_observation[10] = ShengPlatformPower::gMetaClass.getInstanceCount();
+  sheng_pmgr_observation[12] = nubMeta->getInstanceCount();
+  if (sheng_pmgr_observation[9] != sheng_pmgr_observation[10] ||
+      sheng_pmgr_observation[11] != sheng_pmgr_observation[12]) sheng_pmgr_observation[1] = static_cast<uint32_t>(kIOReturnError);
+  sheng_pmgr_observation[0] = 4;
+  sheng_pmgr_checkpoint();
+}

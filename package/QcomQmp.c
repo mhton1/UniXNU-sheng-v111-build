@@ -1,1 +1,102 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KI2luY2x1ZGUgIlFjb21RbXAuaCIKCi8qIERlc2NyaXB0b3Igd29yZHMgKGJ5dGUgb2Zmc2V0IC8gNCk6IG1hZ2ljLCB2ZXJzaW9uLCBmZWF0dXJlczsgdGhlIEFPUCdzIGxpbmsgc3RhdGUsIGl0cyBhY2ssIGNoYW5uZWwgc3RhdGUsIGl0cyBhY2ssIG1haWxib3ggc2l6ZSBhbmQKICogb2Zmc2V0OyB0aGVuIHRoZSBzYW1lIHNpeCBmb3Igb3VyIHNpZGUuICovCiNkZWZpbmUgTUFHSUMgMHg0ZDQxNDk0Y3UKI2RlZmluZSBEX01BR0lDIDAKI2RlZmluZSBEX1ZFUlNJT04gMQojZGVmaW5lIERfVUNPUkVfTElOSyAzCiNkZWZpbmUgRF9VQ09SRV9MSU5LX0FDSyA0CiNkZWZpbmUgRF9VQ09SRV9DSCA1CiNkZWZpbmUgRF9VQ09SRV9DSF9BQ0sgNgojZGVmaW5lIERfTUNPUkVfTElOSyA5CiNkZWZpbmUgRF9NQ09SRV9MSU5LX0FDSyAxMAojZGVmaW5lIERfTUNPUkVfQ0ggMTEKI2RlZmluZSBEX01DT1JFX0NIX0FDSyAxMgojZGVmaW5lIERfTUNPUkVfU0laRSAxMwojZGVmaW5lIERfTUNPUkVfT0ZGU0VUIDE0CiNkZWZpbmUgVVAgMHgwMDAwZmZmZnUKCnN0YXRpYyB2b2lkIGJhcnJpZXIodm9pZCkKewojaWYgZGVmaW5lZChfX2FhcmNoNjRfXykgJiYgZGVmaW5lZChLRVJORUwpCiAgICBfX2FzbV9fIHZvbGF0aWxlKCJkc2Igc3kiIDo6OiAibWVtb3J5Iik7CiNlbmRpZgp9CnN0YXRpYyB2b2lkIGtpY2soUWNvbVFtcCAqcSkge2JhcnJpZXIoKTsgaWYgKHEtPmtpY2spIHEtPmtpY2socS0+Y29udGV4dCk7fQoKdm9pZCBxY29tX3FtcF9pbml0KFFjb21RbXAgKnEsIHZvbGF0aWxlIHVpbnQzMl90ICpyYW0sIHVpbnQzMl90IHJhbV9ieXRlcywgdm9pZCAoKmspKHZvaWQgKiksIHZvaWQgKmNvbnRleHQpCnsKICAgICpxID0gKFFjb21RbXApe3JhbSwgcmFtX2J5dGVzLCAwLCAwLCBRY29tUW1wSWRsZSwgaywgY29udGV4dH07Cn0KCmludCBxY29tX3FtcF9zdGVwKFFjb21RbXAgKnEpCnsKICAgIHZvbGF0aWxlIHVpbnQzMl90ICpyID0gcS0+cmFtOwogICAgc3dpdGNoIChxLT5zdGF0ZSkgewogICAgY2FzZSBRY29tUW1wSWRsZTogewogICAgICAgIGlmIChyW0RfTUFHSUNdICE9IE1BR0lDIHx8IHJbRF9WRVJTSU9OXSAhPSAxKSByZXR1cm4gcS0+c3RhdGUgPSBRY29tUW1wQmFkRGVzY3JpcHRvcjsKICAgICAgICBjb25zdCB1aW50MzJfdCBib3ggPSByW0RfTUNPUkVfT0ZGU0VUXSwgc2l6ZSA9IHJbRF9NQ09SRV9TSVpFXTsKICAgICAgICBpZiAoKGJveCAmIDMpIHx8IHNpemUgPCBRQ09NX1FNUF9NRVNTQUdFICsgNCB8fCBib3ggPCAweDNjIHx8IGJveCA+IHEtPnJhbV9ieXRlcyB8fCBzaXplID4gcS0+cmFtX2J5dGVzIC0gYm94KQogICAgICAgICAgICByZXR1cm4gcS0+c3RhdGUgPSBRY29tUW1wQmFkRGVzY3JpcHRvcjsKICAgICAgICBxLT5ib3ggPSBib3g7CiAgICAgICAgcS0+Ym94X3NpemUgPSBzaXplOwogICAgICAgIC8qIEEgY2hhbm5lbCBhIGJvb3Qgc3RhZ2UgbGVmdCBvcGVuIGlzIHVzZWQgYXMgaXQgaXMuICovCiAgICAgICAgaWYgKHJbRF9NQ09SRV9MSU5LXSA9PSBVUCAmJiByW0RfTUNPUkVfTElOS19BQ0tdID09IFVQICYmIHJbRF9NQ09SRV9DSF0gPT0gVVAgJiYgcltEX1VDT1JFX0NIXSA9PSBVUCAmJiByW0RfTUNPUkVfQ0hfQUNLXSA9PSBVUCkKICAgICAgICAgICAgcmV0dXJuIHEtPnN0YXRlID0gUWNvbVFtcE9wZW47CiAgICAgICAgcltEX1VDT1JFX0xJTktfQUNLXSA9IHJbRF9VQ09SRV9MSU5LXTsKICAgICAgICByW0RfTUNPUkVfTElOS10gPSBVUDsKICAgICAgICBraWNrKHEpOwogICAgICAgIHEtPnN0YXRlID0gUWNvbVFtcExpbmtXYWl0OwogICAgfQogICAgICAgIC8qIGZhbGwgdGhyb3VnaDogdGhlIGFjayBtYXkgYWxyZWFkeSBiZSB0aGVyZSAqLwogICAgY2FzZSBRY29tUW1wTGlua1dhaXQ6CiAgICAgICAgaWYgKHJbRF9NQ09SRV9MSU5LX0FDS10gIT0gVVApIHJldHVybiBxLT5zdGF0ZTsKICAgICAgICByW0RfTUNPUkVfQ0hdID0gVVA7CiAgICAgICAga2ljayhxKTsKICAgICAgICBxLT5zdGF0ZSA9IFFjb21RbXBDaGFubmVsV2FpdDsKICAgICAgICAvKiBmYWxsIHRocm91Z2ggKi8KICAgIGNhc2UgUWNvbVFtcENoYW5uZWxXYWl0OgogICAgICAgIGlmIChyW0RfVUNPUkVfQ0hdICE9IFVQKSByZXR1cm4gcS0+c3RhdGU7CiAgICAgICAgcltEX1VDT1JFX0NIX0FDS10gPSBVUDsKICAgICAgICBraWNrKHEpOwogICAgICAgIHEtPnN0YXRlID0gUWNvbVFtcEFja1dhaXQ7CiAgICAgICAgLyogZmFsbCB0aHJvdWdoICovCiAgICBjYXNlIFFjb21RbXBBY2tXYWl0OgogICAgICAgIGlmIChyW0RfTUNPUkVfQ0hfQUNLXSAhPSBVUCkgcmV0dXJuIHEtPnN0YXRlOwogICAgICAgIHJldHVybiBxLT5zdGF0ZSA9IFFjb21RbXBPcGVuOwogICAgY2FzZSBRY29tUW1wU2VuZGluZzoKICAgICAgICBpZiAocltxLT5ib3ggLyA0XSAhPSAwKSByZXR1cm4gcS0+c3RhdGU7CiAgICAgICAgcmV0dXJuIHEtPnN0YXRlID0gUWNvbVFtcE9wZW47CiAgICBkZWZhdWx0OgogICAgICAgIHJldHVybiBxLT5zdGF0ZTsKICAgIH0KfQoKaW50IHFjb21fcW1wX3NlbmQoUWNvbVFtcCAqcSwgY29uc3QgY2hhciAqdGV4dCkKewogICAgaWYgKHEtPnN0YXRlICE9IFFjb21RbXBPcGVuKSByZXR1cm4gUWNvbVFtcEJ1c3k7CiAgICB1aW50MzJfdCB3b3Jkc1tRQ09NX1FNUF9NRVNTQUdFIC8gNF0gPSB7MH07CiAgICB1bnNpZ25lZCBuID0gMDsKICAgIHdoaWxlICh0ZXh0W25dKSB7CiAgICAgICAgaWYgKG4gPj0gUUNPTV9RTVBfTUVTU0FHRSAtIDEpIHJldHVybiBRY29tUW1wVG9vTG9uZzsKICAgICAgICB3b3Jkc1tuIC8gNF0gfD0gKHVpbnQzMl90KSh1aW50OF90KXRleHRbbl0gPDwgKDggKiAobiAlIDQpKTsKICAgICAgICArK247CiAgICB9CiAgICB2b2xhdGlsZSB1aW50MzJfdCAqciA9IHEtPnJhbTsKICAgIGlmIChyW3EtPmJveCAvIDRdICE9IDApIHJldHVybiBRY29tUW1wQnVzeTsKICAgIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCBRQ09NX1FNUF9NRVNTQUdFIC8gNDsgKytpKSByW3EtPmJveCAvIDQgKyAxICsgaV0gPSB3b3Jkc1tpXTsKICAgIGJhcnJpZXIoKTsKICAgIHJbcS0+Ym94IC8gNF0gPSBRQ09NX1FNUF9NRVNTQUdFOwogICAga2ljayhxKTsKICAgIHJldHVybiBxLT5zdGF0ZSA9IFFjb21RbXBTZW5kaW5nOwp9Cgp2b2lkIHFjb21fcW1wX2FiYW5kb24oUWNvbVFtcCAqcSkKewogICAgaWYgKHEtPnN0YXRlICE9IFFjb21RbXBTZW5kaW5nKSByZXR1cm47CiAgICBxLT5yYW1bcS0+Ym94IC8gNF0gPSAwOwogICAgYmFycmllcigpOwogICAgcS0+c3RhdGUgPSBRY29tUW1wT3BlbjsKfQo=
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+#include "QcomQmp.h"
+
+/* Descriptor words (byte offset / 4): magic, version, features; the AOP's link state, its ack, channel state, its ack, mailbox size and
+ * offset; then the same six for our side. */
+#define MAGIC 0x4d41494cu
+#define D_MAGIC 0
+#define D_VERSION 1
+#define D_UCORE_LINK 3
+#define D_UCORE_LINK_ACK 4
+#define D_UCORE_CH 5
+#define D_UCORE_CH_ACK 6
+#define D_MCORE_LINK 9
+#define D_MCORE_LINK_ACK 10
+#define D_MCORE_CH 11
+#define D_MCORE_CH_ACK 12
+#define D_MCORE_SIZE 13
+#define D_MCORE_OFFSET 14
+#define UP 0x0000ffffu
+
+static void barrier(void)
+{
+#if defined(__aarch64__) && defined(KERNEL)
+    __asm__ volatile("dsb sy" ::: "memory");
+#endif
+}
+static void kick(QcomQmp *q) {barrier(); if (q->kick) q->kick(q->context);}
+
+void qcom_qmp_init(QcomQmp *q, volatile uint32_t *ram, uint32_t ram_bytes, void (*k)(void *), void *context)
+{
+    *q = (QcomQmp){ram, ram_bytes, 0, 0, QcomQmpIdle, k, context};
+}
+
+int qcom_qmp_step(QcomQmp *q)
+{
+    volatile uint32_t *r = q->ram;
+    switch (q->state) {
+    case QcomQmpIdle: {
+        if (r[D_MAGIC] != MAGIC || r[D_VERSION] != 1) return q->state = QcomQmpBadDescriptor;
+        const uint32_t box = r[D_MCORE_OFFSET], size = r[D_MCORE_SIZE];
+        if ((box & 3) || size < QCOM_QMP_MESSAGE + 4 || box < 0x3c || box > q->ram_bytes || size > q->ram_bytes - box)
+            return q->state = QcomQmpBadDescriptor;
+        q->box = box;
+        q->box_size = size;
+        /* A channel a boot stage left open is used as it is. */
+        if (r[D_MCORE_LINK] == UP && r[D_MCORE_LINK_ACK] == UP && r[D_MCORE_CH] == UP && r[D_UCORE_CH] == UP && r[D_MCORE_CH_ACK] == UP)
+            return q->state = QcomQmpOpen;
+        r[D_UCORE_LINK_ACK] = r[D_UCORE_LINK];
+        r[D_MCORE_LINK] = UP;
+        kick(q);
+        q->state = QcomQmpLinkWait;
+    }
+        /* fall through: the ack may already be there */
+    case QcomQmpLinkWait:
+        if (r[D_MCORE_LINK_ACK] != UP) return q->state;
+        r[D_MCORE_CH] = UP;
+        kick(q);
+        q->state = QcomQmpChannelWait;
+        /* fall through */
+    case QcomQmpChannelWait:
+        if (r[D_UCORE_CH] != UP) return q->state;
+        r[D_UCORE_CH_ACK] = UP;
+        kick(q);
+        q->state = QcomQmpAckWait;
+        /* fall through */
+    case QcomQmpAckWait:
+        if (r[D_MCORE_CH_ACK] != UP) return q->state;
+        return q->state = QcomQmpOpen;
+    case QcomQmpSending:
+        if (r[q->box / 4] != 0) return q->state;
+        return q->state = QcomQmpOpen;
+    default:
+        return q->state;
+    }
+}
+
+int qcom_qmp_send(QcomQmp *q, const char *text)
+{
+    if (q->state != QcomQmpOpen) return QcomQmpBusy;
+    uint32_t words[QCOM_QMP_MESSAGE / 4] = {0};
+    unsigned n = 0;
+    while (text[n]) {
+        if (n >= QCOM_QMP_MESSAGE - 1) return QcomQmpTooLong;
+        words[n / 4] |= (uint32_t)(uint8_t)text[n] << (8 * (n % 4));
+        ++n;
+    }
+    volatile uint32_t *r = q->ram;
+    if (r[q->box / 4] != 0) return QcomQmpBusy;
+    for (unsigned i = 0; i < QCOM_QMP_MESSAGE / 4; ++i) r[q->box / 4 + 1 + i] = words[i];
+    barrier();
+    r[q->box / 4] = QCOM_QMP_MESSAGE;
+    kick(q);
+    return q->state = QcomQmpSending;
+}
+
+void qcom_qmp_abandon(QcomQmp *q)
+{
+    if (q->state != QcomQmpSending) return;
+    q->ram[q->box / 4] = 0;
+    barrier();
+    q->state = QcomQmpOpen;
+}

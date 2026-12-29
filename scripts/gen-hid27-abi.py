@@ -1,1 +1,24 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJXcml0ZSB0aGUgcmV2aWV3ZWQgSU9ISUREZXZpY2UgQUJJIGZpeHR1cmUgZm9yIGlQYWRPUyAyNyAoMjRBNDQ2KTogVW5pWE5VLXNoZW5nL3NjcmlwdHMvaGlkLWRldmljZS0yNEE0NDYuanNvbi4iIiIKaW1wb3J0IGhhc2hsaWIsIGpzb24sIHN5cwpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKU0VSSUVTID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMl0Kc3lzLnBhdGguaW5zZXJ0KDAsIHN0cihTRVJJRVMgLyAnVW5pWE5VL2tpdHMvWG51UHJlbGluaycpKQpmcm9tIGtjX2ltYWdlIGltcG9ydCBJbWFnZQpyYXcgPSBvcGVuKHN0cihTRVJJRVMgLyAnVW5pWE5VL291dC9pcHN3LzI0QTQ0Ni9rZXJuZWxjYWNoZS5kZWNvbXByZXNzZWQnKSwgJ3JiJykucmVhZCgpCmZpeCA9IEltYWdlKHJhdykuZml4dXBzKCkKVlQgPSAweGZmZmZmZTAwMDgzNDk1MDgKc2xvdHMgPSBbXQpmb3IgaSBpbiByYW5nZSgyMDcpOgogICAgdGFyZ2V0LCBraW5kLCBfLCBkaXZlcnNpdHkgPSBmaXhbVlQgKyA4ICogaV1bOjRdCiAgICBhc3NlcnQga2luZCA9PSAxLCBpCiAgICBzbG90cy5hcHBlbmQoW2hleCh0YXJnZXQpLCBoZXgoZGl2ZXJzaXR5KV0pCmFzc2VydCBub3QgKGZpeC5nZXQoVlQgKyA4ICogMjA3KSBhbmQgZml4W1ZUICsgOCAqIDIwN11bMV0gPT0gMSkKYWJpID0geydrZXJuZWxjYWNoZV9zaGEyNTYnOiBoYXNobGliLnNoYTI1NihyYXcpLmhleGRpZ2VzdCgpLCAnY29sbGVjdGlvbl9zbGlkZSc6IGhleCgweDFmMDAwMDAwMDAwKSwKICAgICAgICd2dGFibGUnOiBoZXgoVlQpLCAnaW5zdGFuY2Vfc2l6ZSc6IGhleCgweGQwKSwgJ3Nsb3RzJzogc2xvdHMsCiAgICAgICAjIEMyIGNhbGxzIHRoZSBJT1NlcnZpY2UgQzIgc3R1YiBhbmQgc3RvcmVzIHRoaXMgdnB0cjsgRDIgdGFpbC1jYWxsczsgbWV0YWNsYXNzIGluaXQgcGFzc2VzIHNpemUgMHhkMC4KICAgICAgICdiaW5kaW5ncyc6IHsnX19aTjExSU9ISUREZXZpY2VDMkVQSzExT1NNZXRhQ2xhc3MnOiAnMHhmZmZmZmUwMDBhMWI1NTc0JywgJ19fWk4xMUlPSElERGV2aWNlRDJFdic6ICcweGZmZmZmZTAwMGExYjU1YWMnLAogICAgICAgICAgICAgICAgICAgICdfX1pOMTFJT0hJRERldmljZTEwZ01ldGFDbGFzc0UnOiAnMHhmZmZmZmUwMDBiYjQwZmY4JywgJ19fWlRWMTFJT0hJRERldmljZSc6IGhleChWVCAtIDE2KX19Cm91dCA9IHN0cihTRVJJRVMgLyAnVW5pWE5VLXNoZW5nL3NjcmlwdHMvaGlkLWRldmljZS0yNEE0NDYuanNvbicpCm9wZW4ob3V0LCAndycpLndyaXRlKGpzb24uZHVtcHMoYWJpLCBpbmRlbnQ9MSkgKyAnXG4nKQpwcmludCgnd3JvdGUnLCBvdXQpCg==
+#!/usr/bin/env python3
+"""Write the reviewed IOHIDDevice ABI fixture for iPadOS 27 (24A446): UniXNU-sheng/scripts/hid-device-24A446.json."""
+import hashlib, json, sys
+from pathlib import Path
+SERIES = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(SERIES / 'UniXNU/kits/XnuPrelink'))
+from kc_image import Image
+raw = open(str(SERIES / 'UniXNU/out/ipsw/24A446/kernelcache.decompressed'), 'rb').read()
+fix = Image(raw).fixups()
+VT = 0xfffffe0008349508
+slots = []
+for i in range(207):
+    target, kind, _, diversity = fix[VT + 8 * i][:4]
+    assert kind == 1, i
+    slots.append([hex(target), hex(diversity)])
+assert not (fix.get(VT + 8 * 207) and fix[VT + 8 * 207][1] == 1)
+abi = {'kernelcache_sha256': hashlib.sha256(raw).hexdigest(), 'collection_slide': hex(0x1f000000000),
+       'vtable': hex(VT), 'instance_size': hex(0xd0), 'slots': slots,
+       # C2 calls the IOService C2 stub and stores this vptr; D2 tail-calls; metaclass init passes size 0xd0.
+       'bindings': {'__ZN11IOHIDDeviceC2EPK11OSMetaClass': '0xfffffe000a1b5574', '__ZN11IOHIDDeviceD2Ev': '0xfffffe000a1b55ac',
+                    '__ZN11IOHIDDevice10gMetaClassE': '0xfffffe000bb40ff8', '__ZTV11IOHIDDevice': hex(VT - 16)}}
+out = str(SERIES / 'UniXNU-sheng/scripts/hid-device-24A446.json')
+open(out, 'w').write(json.dumps(abi, indent=1) + '\n')
+print('wrote', out)

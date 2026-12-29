@@ -1,1 +1,40 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJFeGVyY2lzZSBwcm9kdWN0aW9uIGF1ZGlvIGNsaWVudCBvd25lcnNoaXAgYW5kIGNsb3NlL3JlcXVlc3QgYWRhcHRlcnMgd2l0aG91dCBJT0tpdC4iIiIKaW1wb3J0IG9zCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgdGVtcGZpbGUKClJPT1QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpzb3VyY2UgPSAoUk9PVCAvICdwYWNrYWdlL1NoZW5nQXVkaW9TZXJ2aWNlLmNwcCcpLnJlYWRfdGV4dCgpCgoKZGVmIG1ldGhvZChzaWduYXR1cmUpOgogICAgc3RhcnQgPSBzb3VyY2UuaW5kZXgoc2lnbmF0dXJlKQogICAgb3BlbmluZyA9IHNvdXJjZS5pbmRleCgneycsIHN0YXJ0KQogICAgZGVwdGgsIGVuZCA9IDEsIG9wZW5pbmcgKyAxCiAgICB3aGlsZSBkZXB0aDoKICAgICAgICBkZXB0aCArPSAoc291cmNlW2VuZF0gPT0gJ3snKSAtIChzb3VyY2VbZW5kXSA9PSAnfScpCiAgICAgICAgZW5kICs9IDEKICAgIHJldHVybiBzb3VyY2Vbc3RhcnQ6ZW5kXS5yZXBsYWNlKCcgb3ZlcnJpZGUnLCAnJykKCgp3aXRoIHRlbXBmaWxlLlRlbXBvcmFyeURpcmVjdG9yeShwcmVmaXg9J3NoZW5nLWF1ZGlvLWNsaWVudHMtJykgYXMgdG1wOgogICAgb3V0ID0gUGF0aCh0bXApCiAgICAob3V0IC8gJ2F1ZGlvLW93bmVyLXByb2R1Y3Rpb24uaW5jJykud3JpdGVfdGV4dCgnXG4nLmpvaW4obWV0aG9kKHMpIGZvciBzIGluICgKICAgICAgICAnSU9SZXR1cm4gcmVxdWVzdChTaGVuZ0F1ZGlvQ2xpZW50ICZjbGllbnQsIHVpbnQzMl90IHNlbGVjdG9yKScsCiAgICAgICAgJ3ZvaWQgY2xvc2UoU2hlbmdBdWRpb0NsaWVudCAmY2xpZW50KScpKSkKICAgIChvdXQgLyAnYXVkaW8tY2xpZW50LXByb2R1Y3Rpb24uaW5jJykud3JpdGVfdGV4dCgnXG4nLmpvaW4obWV0aG9kKHMpIGZvciBzIGluICgKICAgICAgICAnSU9SZXR1cm4gY2xpZW50Q2xvc2UoKSBvdmVycmlkZScsCiAgICAgICAgJ0lPUmV0dXJuIGV4dGVybmFsTWV0aG9kKHVpbnQzMl90IHNlbGVjdG9yLCcpKSkKICAgIGV4ZSA9IG91dCAvICdhdWRpby1jbGllbnQtaG9zdCcKICAgIHN1YnByb2Nlc3MucnVuKFsneGNydW4nLCAnY2xhbmcrKycsICctc3RkPWMrKzE3JywgJy1PMScsICctZycsICctV2FsbCcsICctV2V4dHJhJywKICAgICAgICAgICAgICAgICAgICAnLVdlcnJvcicsICctV25vLXVudXNlZC1wYXJhbWV0ZXInLCAnLWZzYW5pdGl6ZT1hZGRyZXNzLHVuZGVmaW5lZCcsCiAgICAgICAgICAgICAgICAgICAgJy1JJywgc3RyKFJPT1QgLyAncGFja2FnZScpLCAnLUknLCBzdHIob3V0KSwKICAgICAgICAgICAgICAgICAgICBzdHIoUk9PVCAvICdwYWNrYWdlL3Rlc3RzL2F1ZGlvX2NsaWVudF9ob3N0LmNwcCcpLCAnLW8nLCBzdHIoZXhlKV0sIGNoZWNrPVRydWUpCiAgICByZXN1bHQgPSBzdWJwcm9jZXNzLnJ1bihbc3RyKGV4ZSldLCBjYXB0dXJlX291dHB1dD1UcnVlLCB0ZXh0PVRydWUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBlbnY9eyoqb3MuZW52aXJvbiwgJ0FTQU5fT1BUSU9OUyc6ICdkZXRlY3RfbGVha3M9MCcsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICdVQlNBTl9PUFRJT05TJzogJ2hhbHRfb25fZXJyb3I9MSd9KQpwcmludChyZXN1bHQuc3Rkb3V0LCBlbmQ9JycpCnByaW50KHJlc3VsdC5zdGRlcnIsIGVuZD0nJykKcmFpc2UgU3lzdGVtRXhpdChyZXN1bHQucmV0dXJuY29kZSkK
+#!/usr/bin/env python3
+"""Exercise production audio client ownership and close/request adapters without IOKit."""
+import os
+from pathlib import Path
+import subprocess
+import tempfile
+
+ROOT = Path(__file__).resolve().parents[1]
+source = (ROOT / 'package/ShengAudioService.cpp').read_text()
+
+
+def method(signature):
+    start = source.index(signature)
+    opening = source.index('{', start)
+    depth, end = 1, opening + 1
+    while depth:
+        depth += (source[end] == '{') - (source[end] == '}')
+        end += 1
+    return source[start:end].replace(' override', '')
+
+
+with tempfile.TemporaryDirectory(prefix='sheng-audio-clients-') as tmp:
+    out = Path(tmp)
+    (out / 'audio-owner-production.inc').write_text('\n'.join(method(s) for s in (
+        'IOReturn request(ShengAudioClient &client, uint32_t selector)',
+        'void close(ShengAudioClient &client)')))
+    (out / 'audio-client-production.inc').write_text('\n'.join(method(s) for s in (
+        'IOReturn clientClose() override',
+        'IOReturn externalMethod(uint32_t selector,')))
+    exe = out / 'audio-client-host'
+    subprocess.run(['xcrun', 'clang++', '-std=c++17', '-O1', '-g', '-Wall', '-Wextra',
+                    '-Werror', '-Wno-unused-parameter', '-fsanitize=address,undefined',
+                    '-I', str(ROOT / 'package'), '-I', str(out),
+                    str(ROOT / 'package/tests/audio_client_host.cpp'), '-o', str(exe)], check=True)
+    result = subprocess.run([str(exe)], capture_output=True, text=True,
+                            env={**os.environ, 'ASAN_OPTIONS': 'detect_leaks=0',
+                                 'UBSAN_OPTIONS': 'halt_on_error=1'})
+print(result.stdout, end='')
+print(result.stderr, end='')
+raise SystemExit(result.returncode)

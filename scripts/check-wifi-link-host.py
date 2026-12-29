@@ -1,1 +1,26 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJIb3N0IHRlc3RzIG9mIHRoZSBBcHBsZTgwMjExIGxpbmsgbWV0YWRhdGEgaGVscGVycyAocGFja2FnZS90ZXN0cy93aWZpX2xpbmtfaG9zdC5jLCBwYWNrYWdlL1dpZmlMaW5rLmgpLiIiIgppbXBvcnQgb3MKaW1wb3J0IHN1YnByb2Nlc3MKaW1wb3J0IHN5cwppbXBvcnQgdGVtcGZpbGUKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpST09UID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0KUEFDS0FHRSA9IFJPT1QgLyAna2l0cy9zaGVuZycgaWYgKFJPT1QgLyAna2l0cy9zaGVuZycpLmlzX2RpcigpIGVsc2UgUk9PVCAvICdwYWNrYWdlJwpBVEhfSU5DID0gUGF0aChvcy5lbnZpcm9uLmdldCgnQVRIMTJLX0lOQ0xVREUnLCBzdHIoUk9PVCAvICdkcml2ZXJzL0F0aDEya1dpZmkvaW5jbHVkZScpKSkKCndpdGggdGVtcGZpbGUuVGVtcG9yYXJ5RGlyZWN0b3J5KCkgYXMgdG1wOgogICAgZXhlID0gUGF0aCh0bXApIC8gJ3dpZmktbGluay1ob3N0JwogICAgYnVpbGQgPSBzdWJwcm9jZXNzLnJ1bihbJ2NjJywgJy1zdGQ9YzExJywgJy1XYWxsJywgJy1XZXh0cmEnLCAnLVdlcnJvcicsICctTzEnLCAnLWcnLCAnLWZzYW5pdGl6ZT1hZGRyZXNzLHVuZGVmaW5lZCcsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAnLUknLCBzdHIoQVRIX0lOQyksIHN0cihQQUNLQUdFIC8gJ3Rlc3RzL3dpZmlfbGlua19ob3N0LmMnKSwgJy1vJywgc3RyKGV4ZSldLAogICAgICAgICAgICAgICAgICAgICAgICAgICBjYXB0dXJlX291dHB1dD1UcnVlLCB0ZXh0PVRydWUpCiAgICBpZiBidWlsZC5yZXR1cm5jb2RlICE9IDA6CiAgICAgICAgc3lzLnN0ZGVyci53cml0ZShidWlsZC5zdGRlcnIpCiAgICAgICAgcmFpc2UgU3lzdGVtRXhpdCgnRkFJTDogd2lmaSBsaW5rIGhvc3QgdGVzdHMgKGJ1aWxkKScpCiAgICByZXN1bHQgPSBzdWJwcm9jZXNzLnJ1bihbc3RyKGV4ZSldLCBjYXB0dXJlX291dHB1dD1UcnVlLCB0ZXh0PVRydWUpCnN5cy5zdGRlcnIud3JpdGUocmVzdWx0LnN0ZGVycikKaWYgcmVzdWx0LnJldHVybmNvZGUgIT0gMDoKICAgIHJhaXNlIFN5c3RlbUV4aXQoJ0ZBSUw6IHdpZmkgbGluayBob3N0IHRlc3RzJykKcHJpbnQocmVzdWx0LnN0ZG91dC5zdHJpcCgpKQpwcmludCgnUEFTUzogd2lmaSBsaW5rIGhvc3QgdGVzdHMnKQo=
+#!/usr/bin/env python3
+"""Host tests of the Apple80211 link metadata helpers (package/tests/wifi_link_host.c, package/WifiLink.h)."""
+import os
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+PACKAGE = ROOT / 'kits/sheng' if (ROOT / 'kits/sheng').is_dir() else ROOT / 'package'
+ATH_INC = Path(os.environ.get('ATH12K_INCLUDE', str(ROOT / 'drivers/Ath12kWifi/include')))
+
+with tempfile.TemporaryDirectory() as tmp:
+    exe = Path(tmp) / 'wifi-link-host'
+    build = subprocess.run(['cc', '-std=c11', '-Wall', '-Wextra', '-Werror', '-O1', '-g', '-fsanitize=address,undefined',
+                            '-I', str(ATH_INC), str(PACKAGE / 'tests/wifi_link_host.c'), '-o', str(exe)],
+                           capture_output=True, text=True)
+    if build.returncode != 0:
+        sys.stderr.write(build.stderr)
+        raise SystemExit('FAIL: wifi link host tests (build)')
+    result = subprocess.run([str(exe)], capture_output=True, text=True)
+sys.stderr.write(result.stderr)
+if result.returncode != 0:
+    raise SystemExit('FAIL: wifi link host tests')
+print(result.stdout.strip())
+print('PASS: wifi link host tests')

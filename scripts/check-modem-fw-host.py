@@ -1,1 +1,116 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJIb3N0IHRlc3Qgb2YgdGhlIGZpcm13YXJlIHBhcnRpdGlvbiByZWFkZXIgKHBhY2thZ2UvRmF0Vm9sdW1lLmMgYW5kIHRoZSBzcGxpdCBpbWFnZSB2aWV3IGluIHBhY2thZ2UvUWNvbU1kdC5jLApwYWNrYWdlL3Rlc3RzL21vZGVtX2Z3X2hvc3QuYykuIFRoZSB2b2x1bWVzIGFyZSBtYWRlIGJ5IG10b29scywgbm90IGJ5IHRoaXMgc2NyaXB0OiBhIEZBVDE2IGxpa2UgdGhlIGRldmljZSdzIGZpcm13YXJlIHBhcnRpdGlvbgooNDA5Ni1ieXRlIHNlY3RvcnMsIDQgcGVyIGNsdXN0ZXIpIGFuZCBhIEZBVDMyIHdpdGggNTEyLWJ5dGUgc2VjdG9ycywgZWFjaCBob2xkaW5nIGEgc3ludGhldGljIHNwbGl0IGZpcm13YXJlIGltYWdlIGFuZCBhIGZyYWdtZW50ZWQgZmlsZS4KVGhlIGpvaW5lZCBpbWFnZSB0aGUgcmVhZGVyIG11c3QgcHJvZHVjZSBpcyBtYWRlIGhlcmUgb24gaXRzIG93bi4gV2l0aCBTSEVOR19BRFNQX0ZXPURJUiAoYSBsb2NhbCBjb3B5IG9mIHRoZSBkZXZpY2UncyBmaWxlcywgbmV2ZXIgcGFydApvZiB0aGUgcmVwb3NpdG9yeSkgdGhlIGRldmljZSdzIGFkc3AgYW5kIGFkc3BfZHRiIHBpZWNlcyBhcmUgY2hlY2tlZCB0aGUgc2FtZSB3YXkuIE5lZWRzIG1mb3JtYXQsIG1tZCwgbWNvcHkgYW5kIG1kZWwuIiIiCmltcG9ydCBvcwppbXBvcnQgcmFuZG9tCmltcG9ydCBzdHJ1Y3QKaW1wb3J0IHN1YnByb2Nlc3MKaW1wb3J0IHN5cwppbXBvcnQgdGVtcGZpbGUKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpST09UID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0KUEFDS0FHRSA9IFJPT1QgLyAna2l0cy9zaGVuZycgaWYgKFJPT1QgLyAna2l0cy9zaGVuZycpLmlzX2RpcigpIGVsc2UgUk9PVCAvICdwYWNrYWdlJwpTT1VSQ0VTID0gWyd0ZXN0cy9tb2RlbV9md19ob3N0LmMnLCAnRmF0Vm9sdW1lLmMnLCAnUWNvbU1kdC5jJ10KCgpkZWYgc3ludGhldGljX3NwbGl0KHJuZyk6CiAgICAiIiJBbiBFTEYzMiBmaXJtd2FyZSBpbWFnZSBhcyBwcm9ncmFtIGhlYWRlcnMgcGx1cyBwaWVjZXM6IGhlYWRlcnMsIGhhc2gsIHR3byBsb2FkcyAob25lIHdpdGggYSB6ZXJvIHRhaWwpLCBhIGhlYWRlciB3aXRob3V0IGJ5dGVzLiIiIgogICAgbG9hZHMgPSBbKDB4MTAwMCwgMHg4MDAwMCwgMzAwMCwgMzAwMCwgMHgwODAwMDAwNSksICgweDIwMDAsIDB4ODEwMDAsIDkwMDAsIDEyMjg4LCAweDA4MDAwMDA3KSwKICAgICAgICAgICAgICgweDYwMDAsIDB4ODQwMDAsIDAsIDQwOTYsIDB4MDgwMDAwMDYpLCAoMHg3MDAwLCAweDg1MDAwLCA3MDAwMCwgNzAwMDAsIDB4MDgwMDAwMDQpXQogICAgcGhudW0gPSAyICsgbGVuKGxvYWRzKQogICAgaGVhZGVyX3NpemUgPSA1MiArIDMyICogcGhudW0KICAgIGhhc2hfc2l6ZSA9IDQwICsgMzIgKiBwaG51bQogICAgaGVhZGVycyA9IFsoMCwgMCwgMCwgaGVhZGVyX3NpemUsIDAsIDB4MDcwMDAwMDApLCAoMCwgaGVhZGVyX3NpemUgKyAweDQwMCwgMHg3ZjAwMCwgaGFzaF9zaXplLCBoYXNoX3NpemUsIDB4MDIyMDAwMDApXQogICAgZm9yIG9mZnNldCwgYWRkcmVzcywgZmlsZXN6LCBtZW1zeiwgZmxhZ3MgaW4gbG9hZHM6CiAgICAgICAgaGVhZGVycy5hcHBlbmQoKDEsIG9mZnNldCBpZiBmaWxlc3ogZWxzZSAwLCBhZGRyZXNzLCBmaWxlc3osIG1lbXN6LCBmbGFncykpCiAgICBlbGYgPSBieXRlYXJyYXkoYidceDdmRUxGXHgwMVx4MDFceDAxJyArIGJ5dGVzKDkpKQogICAgZWxmICs9IHN0cnVjdC5wYWNrKCc8SEhJSUlJSUhISEhISCcsIDIsIDE2NCwgMSwgMCwgNTIsIDAsIDAsIDUyLCAzMiwgcGhudW0sIDAsIDAsIDApCiAgICBmb3Iga2luZCwgb2Zmc2V0LCBhZGRyZXNzLCBmaWxlc3osIG1lbXN6LCBmbGFncyBpbiBoZWFkZXJzOgogICAgICAgIGVsZiArPSBzdHJ1Y3QucGFjaygnPDhJJywga2luZCwgb2Zmc2V0LCBhZGRyZXNzLCBhZGRyZXNzLCBmaWxlc3osIG1lbXN6LCBmbGFncywgMHgxMDAwKQogICAgYXNzZXJ0IGxlbihlbGYpID09IGhlYWRlcl9zaXplCiAgICBwaWVjZXMgPSB7MDogYnl0ZXMoZWxmKX0KICAgIGZvciBpLCAoa2luZCwgb2Zmc2V0LCBhZGRyZXNzLCBmaWxlc3osIG1lbXN6LCBmbGFncykgaW4gZW51bWVyYXRlKGhlYWRlcnNbMTpdLCAxKToKICAgICAgICBpZiBmaWxlc3o6CiAgICAgICAgICAgIHBpZWNlc1tpXSA9IHJuZy5yYW5kYnl0ZXMoZmlsZXN6KQogICAgcmV0dXJuIHBpZWNlcwoKCmRlZiBoZWFkZXJzX29mKGIwMCk6CiAgICBwaG9mZiwgPSBzdHJ1Y3QudW5wYWNrX2Zyb20oJzxJJywgYjAwLCAyOCkKICAgIHBobnVtLCA9IHN0cnVjdC51bnBhY2tfZnJvbSgnPEgnLCBiMDAsIDQ0KQogICAgcmV0dXJuIFtzdHJ1Y3QudW5wYWNrX2Zyb20oJzw4SScsIGIwMCwgcGhvZmYgKyAzMiAqIGkpIGZvciBpIGluIHJhbmdlKHBobnVtKV0KCgpkZWYgam9pbihwaWVjZXMpOgogICAgIiIiVGhlIGpvaW5lZCBpbWFnZTogcGllY2UgaSBhdCB0aGUgZmlsZSBvZmZzZXQgb2YgcHJvZ3JhbSBoZWFkZXIgaSwgemVyb3MgYmV0d2Vlbi4iIiIKICAgIHBoZHJzID0gaGVhZGVyc19vZihwaWVjZXNbMF0pCiAgICBzaXplID0gbWF4KHBbMV0gKyBwWzRdIGZvciBwIGluIHBoZHJzIGlmIHBbNF0pCiAgICBpbWFnZSA9IGJ5dGVhcnJheShzaXplKQogICAgZm9yIGksIHAgaW4gZW51bWVyYXRlKHBoZHJzKToKICAgICAgICBpZiBwWzRdOgogICAgICAgICAgICBpbWFnZVtwWzFdOnBbMV0gKyBwWzRdXSA9IHBpZWNlc1tpXVs6cFs0XV0KICAgIHJldHVybiBieXRlcyhpbWFnZSkKCgpkZWYgcnVuKGNtZCk6CiAgICBzdWJwcm9jZXNzLnJ1bihjbWQsIGNoZWNrPVRydWUsIHN0ZG91dD1zdWJwcm9jZXNzLkRFVk5VTEwpCgoKZGVmIHZvbHVtZSh0bXAsIG5hbWUsIG1mb3JtYXRfYXJncywgc2l6ZSwgaW1hZ2VzLCBybmcpOgogICAgaW1nID0gdG1wIC8gbmFtZQogICAgd2l0aCBvcGVuKGltZywgJ3diJykgYXMgZjoKICAgICAgICBmLnRydW5jYXRlKHNpemUpCiAgICBydW4oWydtZm9ybWF0JywgJy1pJywgc3RyKGltZyksICptZm9ybWF0X2FyZ3MsICc6OiddKQogICAgcnVuKFsnbW1kJywgJy1pJywgc3RyKGltZyksICc6OmltYWdlJ10pCiAgICAjIGEgZnJhZ21lbnRlZCBmaWxlOiBmaWxsLCBmcmVlIGV2ZXJ5IG90aGVyIGZpbGUsIHRoZW4gd3JpdGUgb25lIGxhcmdlciB0aGFuIGFueSBob2xlCiAgICBob2xlcyA9IFtdCiAgICBmb3IgaSBpbiByYW5nZSg2KToKICAgICAgICBob2xlID0gdG1wIC8gZidob2xle2l9JwogICAgICAgIGhvbGUud3JpdGVfYnl0ZXMocm5nLnJhbmRieXRlcygyMDAwMCkpCiAgICAgICAgcnVuKFsnbWNvcHknLCAnLWknLCBzdHIoaW1nKSwgc3RyKGhvbGUpLCBmJzo6aW1hZ2UvaG9sZXtpfS5iaW4nXSkKICAgICAgICBob2xlcy5hcHBlbmQoZic6OmltYWdlL2hvbGV7aX0uYmluJykKICAgIGZvciBoIGluIGhvbGVzWzo6Ml06CiAgICAgICAgcnVuKFsnbWRlbCcsICctaScsIHN0cihpbWcpLCBoXSkKICAgIGZyYWcgPSB0bXAgLyAnZnJhZy5iaW4nCiAgICBmcmFnLndyaXRlX2J5dGVzKHJuZy5yYW5kYnl0ZXMoMTUwMDAwKSkKICAgIHJ1bihbJ21jb3B5JywgJy1pJywgc3RyKGltZyksIHN0cihmcmFnKSwgJzo6aW1hZ2UvRnJhZ21lbnRlZC1GaXJtd2FyZS5kYXRhJ10pICAjIGEgbG9uZyBuYW1lOiB0d28gbG9uZy1uYW1lIGVudHJpZXMKICAgIGZvciBiYXNlLCBwaWVjZXMgaW4gaW1hZ2VzLml0ZW1zKCk6CiAgICAgICAgZm9yIGksIGRhdGEgaW4gcGllY2VzLml0ZW1zKCk6CiAgICAgICAgICAgIHBpZWNlID0gdG1wIC8gZid7YmFzZX0uYntpOjAyZH0nCiAgICAgICAgICAgIHBpZWNlLndyaXRlX2J5dGVzKGRhdGEpCiAgICAgICAgICAgIHJ1bihbJ21jb3B5JywgJy1pJywgc3RyKGltZyksIHN0cihwaWVjZSksIGYnOjppbWFnZS97YmFzZX0uYntpOjAyZH0nXSkKICAgIHJldHVybiBpbWcsIGZyYWcKCgpkZWYgbWFpbigpOgogICAgcm5nID0gcmFuZG9tLlJhbmRvbSg4NTUwKQogICAgaW1hZ2VzID0geydhZHNwJzogc3ludGhldGljX3NwbGl0KHJuZyl9CiAgICBkZXZpY2UgPSBvcy5lbnZpcm9uLmdldCgnU0hFTkdfQURTUF9GVycpCiAgICBpZiBkZXZpY2U6CiAgICAgICAgZm9yIGJhc2UgaW4gKCdhZHNwJywgJ2Fkc3BfZHRiJyk6CiAgICAgICAgICAgIGZpbGVzID0gc29ydGVkKFBhdGgoZGV2aWNlKS5nbG9iKGJhc2UgKyAnLmJbMC05XVswLTldJykpCiAgICAgICAgICAgIGltYWdlc1snZGV2JyBpZiBiYXNlID09ICdhZHNwJyBlbHNlICdkZXZkdGInXSA9IHtpbnQoZi5zdWZmaXhbMjpdKTogZi5yZWFkX2J5dGVzKCkgZm9yIGYgaW4gZmlsZXN9CiAgICB3aXRoIHRlbXBmaWxlLlRlbXBvcmFyeURpcmVjdG9yeSgpIGFzIHQ6CiAgICAgICAgdG1wID0gUGF0aCh0KQogICAgICAgIGV4ZSA9IHRtcCAvICdtb2RlbS1mdy1ob3N0JwogICAgICAgIHN1YnByb2Nlc3MucnVuKFsnY2MnLCAnLXN0ZD1jMTEnLCAnLVdhbGwnLCAnLVdleHRyYScsICctV2Vycm9yJywgJy1PMScsICctZycsICctZnNhbml0aXplPWFkZHJlc3MsdW5kZWZpbmVkJywKICAgICAgICAgICAgICAgICAgICAgICAgKltzdHIoUEFDS0FHRSAvIHMpIGZvciBzIGluIFNPVVJDRVNdLCAnLW8nLCBzdHIoZXhlKV0sIGNoZWNrPVRydWUpCiAgICAgICAgbGF5b3V0cyA9IFsoJ2ZhdDE2LmltZycsIFsnLU0nLCAnNDA5NicsICctYycsICc0JywgJy1UJywgJzMyNzY4JywgJy1oJywgJzEnLCAnLXMnLCAnMzI3NjgnXSwgMTI4IDw8IDIwKSwKICAgICAgICAgICAgICAgICAgICgnZmF0MzIuaW1nJywgWyctRicsICctYycsICcxJ10sIDMwMCA8PCAyMCldCiAgICAgICAgZm9yIG5hbWUsIGFyZ3MsIHNpemUgaW4gbGF5b3V0czoKICAgICAgICAgICAgaW1nLCBmcmFnID0gdm9sdW1lKHRtcCwgbmFtZSwgYXJncywgc2l6ZSwgaW1hZ2VzLCBybmcpCiAgICAgICAgICAgIGZvciBiYXNlLCBwaWVjZXMgaW4gaW1hZ2VzLml0ZW1zKCk6CiAgICAgICAgICAgICAgICBqb2luZWQgPSB0bXAgLyBmJ3tiYXNlfS5tYm4nCiAgICAgICAgICAgICAgICBqb2luZWQud3JpdGVfYnl0ZXMoam9pbihwaWVjZXMpKQogICAgICAgICAgICAgICAgb3V0ID0gc3VicHJvY2Vzcy5ydW4oW3N0cihleGUpLCBzdHIoaW1nKSwgZidpbWFnZS97YmFzZX0nLCBzdHIoam9pbmVkKSwgJ0lNQUdFL2ZyYWdtZW50ZWQtZmlybXdhcmUuREFUQScsIHN0cihmcmFnKV0sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBjaGVjaz1UcnVlLCBjYXB0dXJlX291dHB1dD1UcnVlLCB0ZXh0PVRydWUpLnN0ZG91dC5zdHJpcCgpCiAgICAgICAgICAgICAgICBwcmludChmJ3tiYXNlfToge291dH0nKQogICAgICAgICAgICAgICAgaWYgbm90IG91dC5zdGFydHN3aXRoKCdQQVNTJyk6CiAgICAgICAgICAgICAgICAgICAgc3lzLmV4aXQoMSkKCgptYWluKCkK
+#!/usr/bin/env python3
+"""Host test of the firmware partition reader (package/FatVolume.c and the split image view in package/QcomMdt.c,
+package/tests/modem_fw_host.c). The volumes are made by mtools, not by this script: a FAT16 like the device's firmware partition
+(4096-byte sectors, 4 per cluster) and a FAT32 with 512-byte sectors, each holding a synthetic split firmware image and a fragmented file.
+The joined image the reader must produce is made here on its own. With SHENG_ADSP_FW=DIR (a local copy of the device's files, never part
+of the repository) the device's adsp and adsp_dtb pieces are checked the same way. Needs mformat, mmd, mcopy and mdel."""
+import os
+import random
+import struct
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+PACKAGE = ROOT / 'kits/sheng' if (ROOT / 'kits/sheng').is_dir() else ROOT / 'package'
+SOURCES = ['tests/modem_fw_host.c', 'FatVolume.c', 'QcomMdt.c']
+
+
+def synthetic_split(rng):
+    """An ELF32 firmware image as program headers plus pieces: headers, hash, two loads (one with a zero tail), a header without bytes."""
+    loads = [(0x1000, 0x80000, 3000, 3000, 0x08000005), (0x2000, 0x81000, 9000, 12288, 0x08000007),
+             (0x6000, 0x84000, 0, 4096, 0x08000006), (0x7000, 0x85000, 70000, 70000, 0x08000004)]
+    phnum = 2 + len(loads)
+    header_size = 52 + 32 * phnum
+    hash_size = 40 + 32 * phnum
+    headers = [(0, 0, 0, header_size, 0, 0x07000000), (0, header_size + 0x400, 0x7f000, hash_size, hash_size, 0x02200000)]
+    for offset, address, filesz, memsz, flags in loads:
+        headers.append((1, offset if filesz else 0, address, filesz, memsz, flags))
+    elf = bytearray(b'\x7fELF\x01\x01\x01' + bytes(9))
+    elf += struct.pack('<HHIIIIIHHHHHH', 2, 164, 1, 0, 52, 0, 0, 52, 32, phnum, 0, 0, 0)
+    for kind, offset, address, filesz, memsz, flags in headers:
+        elf += struct.pack('<8I', kind, offset, address, address, filesz, memsz, flags, 0x1000)
+    assert len(elf) == header_size
+    pieces = {0: bytes(elf)}
+    for i, (kind, offset, address, filesz, memsz, flags) in enumerate(headers[1:], 1):
+        if filesz:
+            pieces[i] = rng.randbytes(filesz)
+    return pieces
+
+
+def headers_of(b00):
+    phoff, = struct.unpack_from('<I', b00, 28)
+    phnum, = struct.unpack_from('<H', b00, 44)
+    return [struct.unpack_from('<8I', b00, phoff + 32 * i) for i in range(phnum)]
+
+
+def join(pieces):
+    """The joined image: piece i at the file offset of program header i, zeros between."""
+    phdrs = headers_of(pieces[0])
+    size = max(p[1] + p[4] for p in phdrs if p[4])
+    image = bytearray(size)
+    for i, p in enumerate(phdrs):
+        if p[4]:
+            image[p[1]:p[1] + p[4]] = pieces[i][:p[4]]
+    return bytes(image)
+
+
+def run(cmd):
+    subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL)
+
+
+def volume(tmp, name, mformat_args, size, images, rng):
+    img = tmp / name
+    with open(img, 'wb') as f:
+        f.truncate(size)
+    run(['mformat', '-i', str(img), *mformat_args, '::'])
+    run(['mmd', '-i', str(img), '::image'])
+    # a fragmented file: fill, free every other file, then write one larger than any hole
+    holes = []
+    for i in range(6):
+        hole = tmp / f'hole{i}'
+        hole.write_bytes(rng.randbytes(20000))
+        run(['mcopy', '-i', str(img), str(hole), f'::image/hole{i}.bin'])
+        holes.append(f'::image/hole{i}.bin')
+    for h in holes[::2]:
+        run(['mdel', '-i', str(img), h])
+    frag = tmp / 'frag.bin'
+    frag.write_bytes(rng.randbytes(150000))
+    run(['mcopy', '-i', str(img), str(frag), '::image/Fragmented-Firmware.data'])  # a long name: two long-name entries
+    for base, pieces in images.items():
+        for i, data in pieces.items():
+            piece = tmp / f'{base}.b{i:02d}'
+            piece.write_bytes(data)
+            run(['mcopy', '-i', str(img), str(piece), f'::image/{base}.b{i:02d}'])
+    return img, frag
+
+
+def main():
+    rng = random.Random(8550)
+    images = {'adsp': synthetic_split(rng)}
+    device = os.environ.get('SHENG_ADSP_FW')
+    if device:
+        for base in ('adsp', 'adsp_dtb'):
+            files = sorted(Path(device).glob(base + '.b[0-9][0-9]'))
+            images['dev' if base == 'adsp' else 'devdtb'] = {int(f.suffix[2:]): f.read_bytes() for f in files}
+    with tempfile.TemporaryDirectory() as t:
+        tmp = Path(t)
+        exe = tmp / 'modem-fw-host'
+        subprocess.run(['cc', '-std=c11', '-Wall', '-Wextra', '-Werror', '-O1', '-g', '-fsanitize=address,undefined',
+                        *[str(PACKAGE / s) for s in SOURCES], '-o', str(exe)], check=True)
+        layouts = [('fat16.img', ['-M', '4096', '-c', '4', '-T', '32768', '-h', '1', '-s', '32768'], 128 << 20),
+                   ('fat32.img', ['-F', '-c', '1'], 300 << 20)]
+        for name, args, size in layouts:
+            img, frag = volume(tmp, name, args, size, images, rng)
+            for base, pieces in images.items():
+                joined = tmp / f'{base}.mbn'
+                joined.write_bytes(join(pieces))
+                out = subprocess.run([str(exe), str(img), f'image/{base}', str(joined), 'IMAGE/fragmented-firmware.DATA', str(frag)],
+                                     check=True, capture_output=True, text=True).stdout.strip()
+                print(f'{base}: {out}')
+                if not out.startswith('PASS'):
+                    sys.exit(1)
+
+
+main()

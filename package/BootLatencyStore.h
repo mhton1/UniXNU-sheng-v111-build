@@ -1,1 +1,29 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVCAqLwojaWZuZGVmIEJPT1RfTEFURU5DWV9TVE9SRV9ICiNkZWZpbmUgQk9PVF9MQVRFTkNZX1NUT1JFX0gKI2luY2x1ZGUgPHN0ZGludC5oPgojaW5jbHVkZSA8c3RyaW5nLmg+CnN0cnVjdCBibF9yZWNvcmQge3VpbnQ2NF90IHVzLHRpZDt1aW50MzJfdCBraW5kLHBpZDt1aW50NjRfdCB2YWx1ZVs2XTt9OwpzdHJ1Y3QgYmxfc2xvdCB7dWludDMyX3QgYnVzeTt1aW50NjRfdCBzZXF1ZW5jZTtzdHJ1Y3QgYmxfcmVjb3JkIHJvdzt9OwpzdHJ1Y3QgYmxfc3RvcmUge3N0cnVjdCBibF9zbG90ICpzbG90czt1aW50MzJfdCBjYXBhY2l0eTt1aW50NjRfdCBpc3N1ZWQsZHJvcHBlZDt9OwpzdGF0aWMgaW5saW5lIGludCBibF9jcml0aWNhbF9raW5kKHVpbnQzMl90IGtpbmQpIHsKIHJldHVybiBraW5kPT0zIHx8IChraW5kPj02ICYmIGtpbmQ8PTEyKSB8fCBraW5kPT0xNCB8fCAoa2luZD49MjIgJiYga2luZDw9MjcpIHx8IGtpbmQ9PTM1IHx8IGtpbmQ9PTM2Owp9CnN0YXRpYyBpbmxpbmUgaW50IGJsX3B1c2goc3RydWN0IGJsX3N0b3JlICpzLGNvbnN0IHN0cnVjdCBibF9yZWNvcmQgKnIpIHsKIGlmKCFzLT5zbG90cylyZXR1cm4gMDsKIHVpbnQ2NF90IHNlcT1fX2F0b21pY19hZGRfZmV0Y2goJnMtPmlzc3VlZCwxLF9fQVRPTUlDX1JFTEFYRUQpOwogc3RydWN0IGJsX3Nsb3QgKnNsb3Q9JnMtPnNsb3RzWyhzZXEtMSklcy0+Y2FwYWNpdHldO3VpbnQzMl90IGZyZWU9MDsKIGlmKCFfX2F0b21pY19jb21wYXJlX2V4Y2hhbmdlX24oJnNsb3QtPmJ1c3ksJmZyZWUsMSwwLF9fQVRPTUlDX0FDUVVJUkUsX19BVE9NSUNfUkVMQVhFRCkpIHsKICBfX2F0b21pY19mZXRjaF9hZGQoJnMtPmRyb3BwZWQsMSxfX0FUT01JQ19SRUxBWEVEKTtyZXR1cm4gMDsKIH0KIGlmKHNsb3QtPnNlcXVlbmNlPHNlcSl7c2xvdC0+cm93PSpyO3Nsb3QtPnNlcXVlbmNlPXNlcTt9CiBlbHNlIF9fYXRvbWljX2ZldGNoX2FkZCgmcy0+ZHJvcHBlZCwxLF9fQVRPTUlDX1JFTEFYRUQpOwogX19hdG9taWNfc3RvcmVfbigmc2xvdC0+YnVzeSwwLF9fQVRPTUlDX1JFTEVBU0UpO3JldHVybiAxOwp9CnN0YXRpYyBpbmxpbmUgaW50IGJsX3JlYWQoc3RydWN0IGJsX3N0b3JlICpzLHVpbnQ2NF90IHNlcSxzdHJ1Y3QgYmxfcmVjb3JkICpyKSB7CiBzdHJ1Y3QgYmxfc2xvdCAqc2xvdD0mcy0+c2xvdHNbKHNlcS0xKSVzLT5jYXBhY2l0eV07dWludDMyX3QgZnJlZT0wOwogaWYoIV9fYXRvbWljX2NvbXBhcmVfZXhjaGFuZ2Vfbigmc2xvdC0+YnVzeSwmZnJlZSwxLDAsX19BVE9NSUNfQUNRVUlSRSxfX0FUT01JQ19SRUxBWEVEKSlyZXR1cm4gMDsKIGludCBmb3VuZD1zbG90LT5zZXF1ZW5jZT09c2VxO2lmKGZvdW5kKSpyPXNsb3QtPnJvdzsKIF9fYXRvbWljX3N0b3JlX24oJnNsb3QtPmJ1c3ksMCxfX0FUT01JQ19SRUxFQVNFKTtyZXR1cm4gZm91bmQ7Cn0KI2VuZGlmCg==
+/* SPDX-License-Identifier: MIT */
+#ifndef BOOT_LATENCY_STORE_H
+#define BOOT_LATENCY_STORE_H
+#include <stdint.h>
+#include <string.h>
+struct bl_record {uint64_t us,tid;uint32_t kind,pid;uint64_t value[6];};
+struct bl_slot {uint32_t busy;uint64_t sequence;struct bl_record row;};
+struct bl_store {struct bl_slot *slots;uint32_t capacity;uint64_t issued,dropped;};
+static inline int bl_critical_kind(uint32_t kind) {
+ return kind==3 || (kind>=6 && kind<=12) || kind==14 || (kind>=22 && kind<=27) || kind==35 || kind==36;
+}
+static inline int bl_push(struct bl_store *s,const struct bl_record *r) {
+ if(!s->slots)return 0;
+ uint64_t seq=__atomic_add_fetch(&s->issued,1,__ATOMIC_RELAXED);
+ struct bl_slot *slot=&s->slots[(seq-1)%s->capacity];uint32_t free=0;
+ if(!__atomic_compare_exchange_n(&slot->busy,&free,1,0,__ATOMIC_ACQUIRE,__ATOMIC_RELAXED)) {
+  __atomic_fetch_add(&s->dropped,1,__ATOMIC_RELAXED);return 0;
+ }
+ if(slot->sequence<seq){slot->row=*r;slot->sequence=seq;}
+ else __atomic_fetch_add(&s->dropped,1,__ATOMIC_RELAXED);
+ __atomic_store_n(&slot->busy,0,__ATOMIC_RELEASE);return 1;
+}
+static inline int bl_read(struct bl_store *s,uint64_t seq,struct bl_record *r) {
+ struct bl_slot *slot=&s->slots[(seq-1)%s->capacity];uint32_t free=0;
+ if(!__atomic_compare_exchange_n(&slot->busy,&free,1,0,__ATOMIC_ACQUIRE,__ATOMIC_RELAXED))return 0;
+ int found=slot->sequence==seq;if(found)*r=slot->row;
+ __atomic_store_n(&slot->busy,0,__ATOMIC_RELEASE);return found;
+}
+#endif

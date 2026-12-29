@@ -1,1 +1,19 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJIb3N0IHRlc3RzIG9mIHRoZSBRdWFsY29tbSBRVEVFIFNNQ0ludm9rZSwgVUZTIFJQTUIgbGlzdGVuZXIsIGFuZCBYaWFvbWkgZGV2YXV0aCB3aXJlIGNvZGVjIChwYWNrYWdlL3Rlc3RzL3Fjb21fdGVlX3dpcmVfaG9zdC5jKS4iIiIKaW1wb3J0IHN1YnByb2Nlc3MKaW1wb3J0IHN5cwppbXBvcnQgdGVtcGZpbGUKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpST09UID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0KUEFDS0FHRSA9IFJPT1QgLyAna2l0cy9zaGVuZycgaWYgKFJPT1QgLyAna2l0cy9zaGVuZycpLmlzX2RpcigpIGVsc2UgUk9PVCAvICdwYWNrYWdlJwoKd2l0aCB0ZW1wZmlsZS5UZW1wb3JhcnlEaXJlY3RvcnkoKSBhcyB0bXA6CiAgICBleGUgPSBQYXRoKHRtcCkgLyAncWNvbS10ZWUtd2lyZS1ob3N0JwogICAgc3VicHJvY2Vzcy5ydW4oWydjYycsICctc3RkPWMxMScsICctV2FsbCcsICctV2V4dHJhJywgJy1XZXJyb3InLCAnLU8xJywgJy1nJywgJy1mc2FuaXRpemU9YWRkcmVzcyx1bmRlZmluZWQnLAogICAgICAgICAgICAgICAgICAgICctSScsIHN0cihQQUNLQUdFKSwgc3RyKFBBQ0tBR0UgLyAndGVzdHMvcWNvbV90ZWVfd2lyZV9ob3N0LmMnKSwgc3RyKFBBQ0tBR0UgLyAnV244MDMwLmMnKSwgJy1vJywgc3RyKGV4ZSldLCBjaGVjaz1UcnVlKQogICAgcmVzdWx0ID0gc3VicHJvY2Vzcy5ydW4oW3N0cihleGUpXSwgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgdGV4dD1UcnVlKQpzeXMuc3RkZXJyLndyaXRlKHJlc3VsdC5zdGRlcnIpCmxpbmUgPSByZXN1bHQuc3Rkb3V0LnJzdHJpcCgpLnNwbGl0bGluZXMoKVstMV0gaWYgcmVzdWx0LnN0ZG91dC5zdHJpcCgpIGVsc2UgJ25vIG91dHB1dCcKcHJpbnQobGluZSkKc3lzLmV4aXQoMCBpZiByZXN1bHQucmV0dXJuY29kZSA9PSAwIGFuZCBsaW5lLnN0YXJ0c3dpdGgoJ1BBU1MnKSBlbHNlIDEpCg==
+#!/usr/bin/env python3
+"""Host tests of the Qualcomm QTEE SMCInvoke, UFS RPMB listener, and Xiaomi devauth wire codec (package/tests/qcom_tee_wire_host.c)."""
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+PACKAGE = ROOT / 'kits/sheng' if (ROOT / 'kits/sheng').is_dir() else ROOT / 'package'
+
+with tempfile.TemporaryDirectory() as tmp:
+    exe = Path(tmp) / 'qcom-tee-wire-host'
+    subprocess.run(['cc', '-std=c11', '-Wall', '-Wextra', '-Werror', '-O1', '-g', '-fsanitize=address,undefined',
+                    '-I', str(PACKAGE), str(PACKAGE / 'tests/qcom_tee_wire_host.c'), str(PACKAGE / 'Wn8030.c'), '-o', str(exe)], check=True)
+    result = subprocess.run([str(exe)], capture_output=True, text=True)
+sys.stderr.write(result.stderr)
+line = result.stdout.rstrip().splitlines()[-1] if result.stdout.strip() else 'no output'
+print(line)
+sys.exit(0 if result.returncode == 0 and line.startswith('PASS') else 1)

@@ -1,1 +1,120 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJMb2NhdGUgZGlyZWN0IGNhbGxzIHRvIHZlcmlmaWVkIE9iamVjdGl2ZS1DIHdhaXQvYXJjaGl2ZSBzdHVicyBpbiB0aGUgZXhhY3QgdGFyZ2V0LgoKUmVhZC1vbmx5IHN0YXRpYyBhbmFseXNpcyBvZiB0aGUgc3VwcGxpZWQgQVJNNjQgZHlsZCBjYWNoZS4gQSBjYWxsc2l0ZSBkb2VzIG5vdApwcm92ZSBleGVjdXRpb24gZnJlcXVlbmN5LCB3b3JrbG9hZCwgcmVjZWl2ZXIgY2xhc3Mgb3IgYSBoYXJkd2FyZSBsYXRlbmN5IGNhdXNlLgpObyBBcHBsZSBleGVjdXRhYmxlIGJ5dGVzIGFyZSBlbWl0dGVkLiBSZXN1bHRzIHN0YXkgaW4gaWdub3JlZCBidWlsZC8uCiIiIgppbXBvcnQgYmlzZWN0CmltcG9ydCBoYXNobGliCmltcG9ydCBqc29uCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgcmUKaW1wb3J0IHJ1bnB5CmltcG9ydCBzdHJ1Y3QKClJPT1QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpTRUxFQ1RPUlMgPSB7CiAgICAnd2FpdFVudGlsQ29tcGxldGUnLCAnd2FpdFVudGlsQ29tcGxldGVkJywgJ3dhaXRVbnRpbFNjaGVkdWxlZCcsICdjb21taXRBbmRXYWl0VW50aWxTdWJtaXR0ZWQnLAogICAgJ2FkZFNjaGVkdWxlZEhhbmRsZXI6JywgJ2FkZENvbXBsZXRlZEhhbmRsZXI6JywgJ25ld0JpbmFyeUFyY2hpdmVXaXRoRGVzY3JpcHRvcjplcnJvcjonLAogICAgJ2FkZFJlbmRlclBpcGVsaW5lRnVuY3Rpb25zV2l0aERlc2NyaXB0b3I6ZXJyb3I6JywgJ2FkZENvbXB1dGVQaXBlbGluZUZ1bmN0aW9uc1dpdGhEZXNjcmlwdG9yOmVycm9yOicsCiAgICAnc2VyaWFsaXplVG9VUkw6ZXJyb3I6JywgJ25ld1JlbmRlclBpcGVsaW5lU3RhdGVXaXRoRGVzY3JpcHRvcjplcnJvcjonLAogICAgJ25ld1JlbmRlclBpcGVsaW5lU3RhdGVXaXRoRGVzY3JpcHRvcjpvcHRpb25zOnJlZmxlY3Rpb246ZXJyb3I6JywKICAgICduZXdDb21wdXRlUGlwZWxpbmVTdGF0ZVdpdGhEZXNjcmlwdG9yOm9wdGlvbnM6cmVmbGVjdGlvbjplcnJvcjonLAogICAgJ25ld0NvbXB1dGVQaXBlbGluZVN0YXRlV2l0aEZ1bmN0aW9uOmVycm9yOicsCiAgICAnbmV3Q29tcHV0ZVBpcGVsaW5lU3RhdGVXaXRoRnVuY3Rpb246b3B0aW9uczpyZWZsZWN0aW9uOmVycm9yOicsCn0KCgpkZWYgc2lnbmVkKHZhbHVlLCBiaXRzKToKICAgIHJldHVybiB2YWx1ZSAtICgxIDw8IGJpdHMpIGlmIHZhbHVlICYgKDEgPDwgKGJpdHMgLSAxKSkgZWxzZSB2YWx1ZQoKCmRlZiBhZHJwKHBjLCB3b3JkKToKICAgIHJldHVybiAocGMgJiB+NDA5NSkgKyAoc2lnbmVkKCgod29yZCA+PiA1KSAmIDB4N2ZmZmYpICogNCArICgod29yZCA+PiAyOSkgJiAzKSwgMjEpIDw8IDEyKQoKCmRlZiBkaXJlY3RfYnJhbmNoKHBjLCB3b3JkKToKICAgIGlmIHdvcmQgJiAweGZjMDAwMDAwIG5vdCBpbiAoMHg5NDAwMDAwMCwgMHgxNDAwMDAwMCk6CiAgICAgICAgcmV0dXJuIE5vbmUKICAgIHJldHVybiBwYyArIHNpZ25lZCh3b3JkICYgMHgzZmZmZmZmLCAyNikgKiA0CgoKZGVmIG1haW4oKToKICAgIHN1cmZhY2UgPSBydW5weS5ydW5fcGF0aChzdHIoUk9PVCAvICdzY3JpcHRzL2F1ZGl0LW1ldGFsLWFwaS1zdXJmYWNlLnB5JyksIHJ1bl9uYW1lPSdzdXJmYWNlJykKICAgIGNhY2hlLCByZWFkLCBwb2ludGVyLCBjc3RyaW5nID0gc3VyZmFjZVsnY2FjaGUnXSgpICAjIGVuZm9yY2VzIGV4YWN0IHN1cHBsaWVkIG9yZGluYXJ5IEFSTTY0IGNhY2hlIFVVSUQKICAgIHRhYmxlLCBjb3VudCA9IHN0cnVjdC51bnBhY2tfZnJvbSgnPDJRJywgY2FjaGUsIDEzNikKICAgIGltYWdlID0gTm9uZQogICAgZm9yIGkgaW4gcmFuZ2UoY291bnQpOgogICAgICAgIF8sIHZhLCBfLCBuYW1lID0gc3RydWN0LnVucGFja19mcm9tKCc8MTZzUTJJJywgY2FjaGUsIHRhYmxlICsgaSAqIDMyKQogICAgICAgIGlmIGNhY2hlW25hbWU6Y2FjaGUuZmluZChiJ1wwJywgbmFtZSldICE9IGInL1N5c3RlbS9MaWJyYXJ5L0ZyYW1ld29ya3MvUXVhcnR6Q29yZS5mcmFtZXdvcmsvUXVhcnR6Q29yZSc6CiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgaGVhZGVyID0gcmVhZCh2YSwgMzIpCiAgICAgICAgaW1hZ2UgPSBzdXJmYWNlWydtYWNobyddKGhlYWRlciArIHJlYWQodmEgKyAzMiwgc3RydWN0LnVucGFja19mcm9tKCc8SScsIGhlYWRlciwgMjApWzBdKSkKICAgICAgICBicmVhawogICAgaWYgaW1hZ2UgaXMgTm9uZToKICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KCdUYXJnZXQgUXVhcnR6Q29yZSBpbWFnZSBtaXNzaW5nJykKICAgIHNlY3Rpb25zID0gW3MgZm9yIHNlZ21lbnQgaW4gaW1hZ2VbJ3NlZ21lbnRzJ10gZm9yIHMgaW4gc2VnbWVudFsnc2VjdGlvbnMnXV0KICAgIHN0dWJzID0ge30KICAgIGZvciBzZWN0aW9uIGluIHNlY3Rpb25zOgogICAgICAgIGlmIHNlY3Rpb25bJ25hbWUnXSAhPSAnX19vYmpjX3N0dWJzJzoKICAgICAgICAgICAgY29udGludWUKICAgICAgICByYXcgPSByZWFkKHNlY3Rpb25bJ3ZhJ10sIHNlY3Rpb25bJ3NpemUnXSkKICAgICAgICBmb3Igb2Zmc2V0IGluIHJhbmdlKDAsIGxlbihyYXcpIC0gMTksIDQpOgogICAgICAgICAgICBhLCBiLCBjLCBkLCBlID0gc3RydWN0LnVucGFja19mcm9tKCc8NUknLCByYXcsIG9mZnNldCkKICAgICAgICAgICAgaWYgbm90IChhICYgMHg5ZjAwMDAxZiA9PSAweDkwMDAwMDAxIGFuZCBiICYgMHhmZmMwMDNmZiA9PSAweGY5NDAwMDIxIGFuZAogICAgICAgICAgICAgICAgICAgIGMgJiAweDlmMDAwMDFmID09IDB4OTAwMDAwMTAgYW5kIGQgJiAweGZmYzAwM2ZmIGluICgweGY5NDAwMjEwLCAweDkxMDAwMjEwKSBhbmQgZSA9PSAweGQ2MWYwMjAwKToKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIGFkZHJlc3MgPSBzZWN0aW9uWyd2YSddICsgb2Zmc2V0CiAgICAgICAgICAgIHNlbHJlZiA9IGFkcnAoYWRkcmVzcywgYSkgKyAoKGIgPj4gMTApICYgNDA5NSkgKiA4CiAgICAgICAgICAgIHNlbGVjdG9yID0gY3N0cmluZyhwb2ludGVyKHNlbHJlZikpCiAgICAgICAgICAgIGlmIHNlbGVjdG9yIGluIFNFTEVDVE9SUzoKICAgICAgICAgICAgICAgIHN0dWJzW2FkZHJlc3NdID0gc2VsZWN0b3IKICAgIGlmIG5vdCBzdHViczoKICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KCdObyBzZWxlY3RlZCBzdHVicyBtYXRjaCB0aGUgdmVyaWZpZWQgb3JpZ2luYWwgQURSUC9MRFIvQlIgc2hhcGUnKQogICAgIyBFeGlzdGluZyBzeW1ib2wgbWV0YWRhdGEgaXMgb25seSBhIG5hbWluZyBoaW50LCBub3QgYSBmdW5jdGlvbi1ib3VuZGFyeSBwcm9vZi4KICAgIHN5bWJvbHNfcGF0aCA9IFJPT1QgLyAnYnVpbGQvZ3B1LWFuYWx5c2lzL3FjLXN5bWJvbHMudHh0JwogICAgc3ltYm9scyA9IFtdCiAgICBpZiBzeW1ib2xzX3BhdGguaXNfZmlsZSgpOgogICAgICAgIGZvciBsaW5lIGluIHN5bWJvbHNfcGF0aC5yZWFkX3RleHQoKS5zcGxpdGxpbmVzKCk6CiAgICAgICAgICAgIG1hdGNoID0gcmUubWF0Y2gocicweChbMC05YS1mXSspOlxzK1woW14pXSpfX1RFWFRcLl9fdGV4dFwpXHMrKFteXHRdKylcdFF1YXJ0ekNvcmUkJywgbGluZSkKICAgICAgICAgICAgaWYgbWF0Y2g6CiAgICAgICAgICAgICAgICBzeW1ib2xzLmFwcGVuZCgoaW50KG1hdGNoWzFdLCAxNiksIG1hdGNoWzJdKSkKICAgIHN5bWJvbHMuc29ydCgpCiAgICBzeW1ib2xfYWRkcmVzc2VzID0gW3NbMF0gZm9yIHMgaW4gc3ltYm9sc10KICAgIGNhbGxzLCBzZWN0aW9uX2hhc2hlcyA9IFtdLCB7fQogICAgZm9yIHNlY3Rpb24gaW4gc2VjdGlvbnM6CiAgICAgICAgaWYgc2VjdGlvblsnbmFtZSddICE9ICdfX3RleHQnOgogICAgICAgICAgICBjb250aW51ZQogICAgICAgIHJhdyA9IHJlYWQoc2VjdGlvblsndmEnXSwgc2VjdGlvblsnc2l6ZSddKQogICAgICAgIHNlY3Rpb25faGFzaGVzW2hleChzZWN0aW9uWyd2YSddKV0gPSBoYXNobGliLnNoYTI1NihyYXcpLmhleGRpZ2VzdCgpCiAgICAgICAgZm9yIG9mZnNldCBpbiByYW5nZSgwLCBsZW4ocmF3KSAtIDMsIDQpOgogICAgICAgICAgICBwYyA9IHNlY3Rpb25bJ3ZhJ10gKyBvZmZzZXQKICAgICAgICAgICAgd29yZCwgPSBzdHJ1Y3QudW5wYWNrX2Zyb20oJzxJJywgcmF3LCBvZmZzZXQpCiAgICAgICAgICAgIHRhcmdldCA9IGRpcmVjdF9icmFuY2gocGMsIHdvcmQpCiAgICAgICAgICAgIGlmIHRhcmdldCBub3QgaW4gc3R1YnM6CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBjYWxsID0gZGljdChwYz1oZXgocGMpLCBzdHViPWhleCh0YXJnZXQpLCBzZWxlY3Rvcj1zdHVic1t0YXJnZXRdLCB0YWlsX2JyYW5jaD13b3JkID4+IDMxID09IDApCiAgICAgICAgICAgIGluZGV4ID0gYmlzZWN0LmJpc2VjdF9yaWdodChzeW1ib2xfYWRkcmVzc2VzLCBwYykgLSAxCiAgICAgICAgICAgIGlmIGluZGV4ID49IDA6CiAgICAgICAgICAgICAgICBhZGRyZXNzLCBuYW1lID0gc3ltYm9sc1tpbmRleF0KICAgICAgICAgICAgICAgIGNhbGxbJ3ByZWNlZGluZ19zeW1ib2xfaGludCddID0gbmFtZQogICAgICAgICAgICAgICAgY2FsbFsnZGlzdGFuY2VfZnJvbV9zeW1ib2xfaGludCddID0gcGMgLSBhZGRyZXNzCiAgICAgICAgICAgIGNhbGxzLmFwcGVuZChjYWxsKQogICAgY291bnRzID0ge25hbWU6IHN1bShjWydzZWxlY3RvciddID09IG5hbWUgZm9yIGMgaW4gY2FsbHMpIGZvciBuYW1lIGluIHNvcnRlZChTRUxFQ1RPUlMpfQogICAgcmVwb3J0ID0gZGljdChldmlkZW5jZT0nc3RhdGljIHRhcmdldC1jb2RlIGFuYWx5c2lzOyBubyBydW50aW1lIG9yIGhhcmR3YXJlIG9ic2VydmF0aW9uJywKICAgICAgICAgICAgICAgICAgY2FjaGVfdXVpZD1jYWNoZVs4ODoxMDRdLmhleCgpLCB0ZXh0X3NlY3Rpb25fc2hhMjU2PXNlY3Rpb25faGFzaGVzLAogICAgICAgICAgICAgICAgICBzZWxlY3Rvcl9zdHVicz17aGV4KGspOiB2IGZvciBrLCB2IGluIHN0dWJzLml0ZW1zKCl9LCBkaXJlY3RfY2FsbF9jb3VudHM9Y291bnRzLCBjYWxscz1jYWxscywKICAgICAgICAgICAgICAgICAgbGltaXRhdGlvbnM9WydEaXJlY3QgY2FsbHMgdG8gcmVjb2duaXplZCBzdHVicyBvbmx5OyBpbmRpcmVjdCBkaXNwYXRjaCBpcyBub3QgY292ZXJlZC4nLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgJ1ByZWNlZGluZyBzeW1ib2wgbWV0YWRhdGEgaXMgYSBoaW50LCBub3QgYSBkZWNvZGVkIGZ1bmN0aW9uIGJvdW5kYXJ5LicsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAnTm8gZHluYW1pYyBjYWxsIGZyZXF1ZW5jeSwgcmVjZWl2ZXItY2xhc3MsIHNoYWRlci1jb3ZlcmFnZSBvciB0aW1pbmcgcHJvb2YuJ10pCiAgICBpZiBzeW1ib2xzX3BhdGguaXNfZmlsZSgpOgogICAgICAgIHJlcG9ydFsnc3ltYm9sX21ldGFkYXRhX3NoYTI1NiddID0gaGFzaGxpYi5zaGEyNTYoc3ltYm9sc19wYXRoLnJlYWRfYnl0ZXMoKSkuaGV4ZGlnZXN0KCkKICAgIG91dCA9IFJPT1QgLyAnYnVpbGQvZ3B1LWFuYWx5c2lzL3F1YXJ0emNvcmUtd2FpdC1jYWxsZXJzLmpzb24nCiAgICBvdXQud3JpdGVfdGV4dChqc29uLmR1bXBzKHJlcG9ydCwgaW5kZW50PTIpICsgJ1xuJykKICAgIGZvciBuYW1lLCBjb3VudCBpbiBjb3VudHMuaXRlbXMoKToKICAgICAgICBwcmludCgnJTNkIGRpcmVjdCBzdGF0aWMgY2FsbHM6ICVzJyAlIChjb3VudCwgbmFtZSkpCgoKaWYgX19uYW1lX18gPT0gJ19fbWFpbl9fJzoKICAgIG1haW4oKQo=
+#!/usr/bin/env python3
+"""Locate direct calls to verified Objective-C wait/archive stubs in the exact target.
+
+Read-only static analysis of the supplied ARM64 dyld cache. A callsite does not
+prove execution frequency, workload, receiver class or a hardware latency cause.
+No Apple executable bytes are emitted. Results stay in ignored build/.
+"""
+import bisect
+import hashlib
+import json
+from pathlib import Path
+import re
+import runpy
+import struct
+
+ROOT = Path(__file__).resolve().parents[1]
+SELECTORS = {
+    'waitUntilComplete', 'waitUntilCompleted', 'waitUntilScheduled', 'commitAndWaitUntilSubmitted',
+    'addScheduledHandler:', 'addCompletedHandler:', 'newBinaryArchiveWithDescriptor:error:',
+    'addRenderPipelineFunctionsWithDescriptor:error:', 'addComputePipelineFunctionsWithDescriptor:error:',
+    'serializeToURL:error:', 'newRenderPipelineStateWithDescriptor:error:',
+    'newRenderPipelineStateWithDescriptor:options:reflection:error:',
+    'newComputePipelineStateWithDescriptor:options:reflection:error:',
+    'newComputePipelineStateWithFunction:error:',
+    'newComputePipelineStateWithFunction:options:reflection:error:',
+}
+
+
+def signed(value, bits):
+    return value - (1 << bits) if value & (1 << (bits - 1)) else value
+
+
+def adrp(pc, word):
+    return (pc & ~4095) + (signed(((word >> 5) & 0x7ffff) * 4 + ((word >> 29) & 3), 21) << 12)
+
+
+def direct_branch(pc, word):
+    if word & 0xfc000000 not in (0x94000000, 0x14000000):
+        return None
+    return pc + signed(word & 0x3ffffff, 26) * 4
+
+
+def main():
+    surface = runpy.run_path(str(ROOT / 'scripts/audit-metal-api-surface.py'), run_name='surface')
+    cache, read, pointer, cstring = surface['cache']()  # enforces exact supplied ordinary ARM64 cache UUID
+    table, count = struct.unpack_from('<2Q', cache, 136)
+    image = None
+    for i in range(count):
+        _, va, _, name = struct.unpack_from('<16sQ2I', cache, table + i * 32)
+        if cache[name:cache.find(b'\0', name)] != b'/System/Library/Frameworks/QuartzCore.framework/QuartzCore':
+            continue
+        header = read(va, 32)
+        image = surface['macho'](header + read(va + 32, struct.unpack_from('<I', header, 20)[0]))
+        break
+    if image is None:
+        raise SystemExit('Target QuartzCore image missing')
+    sections = [s for segment in image['segments'] for s in segment['sections']]
+    stubs = {}
+    for section in sections:
+        if section['name'] != '__objc_stubs':
+            continue
+        raw = read(section['va'], section['size'])
+        for offset in range(0, len(raw) - 19, 4):
+            a, b, c, d, e = struct.unpack_from('<5I', raw, offset)
+            if not (a & 0x9f00001f == 0x90000001 and b & 0xffc003ff == 0xf9400021 and
+                    c & 0x9f00001f == 0x90000010 and d & 0xffc003ff in (0xf9400210, 0x91000210) and e == 0xd61f0200):
+                continue
+            address = section['va'] + offset
+            selref = adrp(address, a) + ((b >> 10) & 4095) * 8
+            selector = cstring(pointer(selref))
+            if selector in SELECTORS:
+                stubs[address] = selector
+    if not stubs:
+        raise SystemExit('No selected stubs match the verified original ADRP/LDR/BR shape')
+    # Existing symbol metadata is only a naming hint, not a function-boundary proof.
+    symbols_path = ROOT / 'build/gpu-analysis/qc-symbols.txt'
+    symbols = []
+    if symbols_path.is_file():
+        for line in symbols_path.read_text().splitlines():
+            match = re.match(r'0x([0-9a-f]+):\s+\([^)]*__TEXT\.__text\)\s+([^\t]+)\tQuartzCore$', line)
+            if match:
+                symbols.append((int(match[1], 16), match[2]))
+    symbols.sort()
+    symbol_addresses = [s[0] for s in symbols]
+    calls, section_hashes = [], {}
+    for section in sections:
+        if section['name'] != '__text':
+            continue
+        raw = read(section['va'], section['size'])
+        section_hashes[hex(section['va'])] = hashlib.sha256(raw).hexdigest()
+        for offset in range(0, len(raw) - 3, 4):
+            pc = section['va'] + offset
+            word, = struct.unpack_from('<I', raw, offset)
+            target = direct_branch(pc, word)
+            if target not in stubs:
+                continue
+            call = dict(pc=hex(pc), stub=hex(target), selector=stubs[target], tail_branch=word >> 31 == 0)
+            index = bisect.bisect_right(symbol_addresses, pc) - 1
+            if index >= 0:
+                address, name = symbols[index]
+                call['preceding_symbol_hint'] = name
+                call['distance_from_symbol_hint'] = pc - address
+            calls.append(call)
+    counts = {name: sum(c['selector'] == name for c in calls) for name in sorted(SELECTORS)}
+    report = dict(evidence='static target-code analysis; no runtime or hardware observation',
+                  cache_uuid=cache[88:104].hex(), text_section_sha256=section_hashes,
+                  selector_stubs={hex(k): v for k, v in stubs.items()}, direct_call_counts=counts, calls=calls,
+                  limitations=['Direct calls to recognized stubs only; indirect dispatch is not covered.',
+                               'Preceding symbol metadata is a hint, not a decoded function boundary.',
+                               'No dynamic call frequency, receiver-class, shader-coverage or timing proof.'])
+    if symbols_path.is_file():
+        report['symbol_metadata_sha256'] = hashlib.sha256(symbols_path.read_bytes()).hexdigest()
+    out = ROOT / 'build/gpu-analysis/quartzcore-wait-callers.json'
+    out.write_text(json.dumps(report, indent=2) + '\n')
+    for name, count in counts.items():
+        print('%3d direct static calls: %s' % (count, name))
+
+
+if __name__ == '__main__':
+    main()

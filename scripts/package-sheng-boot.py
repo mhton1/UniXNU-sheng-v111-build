@@ -1,1 +1,148 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJCdWlsZCBhbiBvZmZsaW5lIEFuZHJvaWQgY29udGFpbmVyIGFuZCBleGVyY2lzZSB0aGUgcmVhbCBzaGltIGluIFFFTVUuIiIiCmltcG9ydCBhcmdwYXJzZQppbXBvcnQgZ3ppcAppbXBvcnQgaGFzaGxpYgppbXBvcnQganNvbgppbXBvcnQgb3MKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCBzaHV0aWwKaW1wb3J0IHN0cnVjdAppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgdGltZQppbXBvcnQgdG9tbGxpYgppbXBvcnQgemxpYgoKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdCk9VVCA9IFJPT1QgLyAnYnVpbGQvc2hlbmcvYm9vdCcKCgpkZWYgcnVuKCphcmdzKToKICAgIHJldHVybiBzdWJwcm9jZXNzLmNoZWNrX291dHB1dChbc3RyKGEpIGZvciBhIGluIGFyZ3NdLCB0ZXh0PVRydWUpCgoKZGVmIGRpZ2VzdChkYXRhKToKICAgIHJldHVybiBoYXNobGliLnNoYTI1NihkYXRhKS5oZXhkaWdlc3QoKQoKCmRlZiBhYmxfZHRiKCk6CiAgICAjIEFwcGVuZGVkIERUQiBtdXN0IGNhcnJ5IHRoZSBzdG9jayBzcGxhc2hfcmVnaW9uIG9yIEFCTCBwb3dlcnMgdGhlIHBhbmVsIG9mZi4KICAgIHN1YnByb2Nlc3MucnVuKFsncHl0aG9uMycsIFJPT1QgLyAnc2NyaXB0cy9zaGVuZy1hYmwtZHRiLnB5J10sIGNoZWNrPVRydWUpCiAgICByZXR1cm4gKFJPT1QgLyAnYnVpbGQvc2hlbmcvc2hlbmctYWJsLmR0YicpLnJlYWRfYnl0ZXMoKQoKCmRlZiBtYWluKCk6CiAgICBwYXJzZXIgPSBhcmdwYXJzZS5Bcmd1bWVudFBhcnNlcihkZXNjcmlwdGlvbj1fX2RvY19fKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgnLS1za2lwLXFlbXUnLCBhY3Rpb249J3N0b3JlX3RydWUnLCBoZWxwPSdQYWNrYWdlIHdpdGggYnl0ZSByb3VuZC10cmlwIGNoZWNrcyBvbmx5OyByZWNvcmQgdGhhdCBzaGltIGV4ZWN1dGlvbiB3YXMgbm90IHRlc3RlZCcpCiAgICBhcmdzID0gcGFyc2VyLnBhcnNlX2FyZ3MoKQogICAgT1VULm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKICAgIGNvbmZpZyA9IHRvbWxsaWIubG9hZHMoKFJPT1QgLyAndWVmaS1zaGVuZy9SZXNvdXJjZXMvQ29uZmlncy9zaGVuZy50b21sJykucmVhZF90ZXh0KCkpCiAgICBiYXNlLCBzaXplID0gKGNvbmZpZ1sndWVmaV9mZCddW2tleV0gZm9yIGtleSBpbiAoJ2Jhc2UnLCAnc2l6ZScpKQogICAgaWYgbm90IGNvbmZpZ1snYm9vdF9zaGltJ11bJ3JlcXVpcmVzX2tlcm5lbF9oZWFkZXInXSBvciBzaXplICUgMTY6CiAgICAgICAgcmFpc2UgU3lzdGVtRXhpdCgnVGhpcyBmaXh0dXJlIHJlcXVpcmVzIHRoZSBjb25maWd1cmVkIEFSTTY0IGhlYWRlciBhbmQgMTYtYnl0ZSBjb3B5IHNpemUnKQogICAgdG9vbHMgPSB7bmFtZTogc2h1dGlsLndoaWNoKG5hbWUpIGZvciBuYW1lIGluICgnY2xhbmcnLCAnbGQubGxkJywgJ2xsdm0tb2JqY29weScsICdsbHZtLW5tJykgKyAoKCkgaWYgYXJncy5za2lwX3FlbXUgZWxzZSAoJ3FlbXUtc3lzdGVtLWFhcmNoNjQnLCkpfQogICAgaWYgbm90IGFsbCh0b29scy52YWx1ZXMoKSk6CiAgICAgICAgcmFpc2UgU3lzdGVtRXhpdCgnUHV0IExMVk0sIGxsZCBhbmQgUUVNVSBvbiBQQVRIJykKICAgIHN1YnByb2Nlc3MucnVuKFsncHl0aG9uMycsIFJPT1QgLyAnc2NyaXB0cy9jaGVjay1zaGVuZy1mdi5weSddLCBjaGVjaz1UcnVlKQogICAgZmQgPSAoUk9PVCAvICd1ZWZpLXNoZW5nL0J1aWxkL3NoZW5nUGtnL0RFQlVHX0NMQU5HUERCL0ZWL1NJTElDSVVNX1VFRkkuZmQnKS5yZWFkX2J5dGVzKCkKICAgIGlmIGxlbihmZCkgIT0gc2l6ZToKICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KCdGRCBzaXplIGRpZmZlcnMgZnJvbSBzaGVuZyBjb25maWd1cmF0aW9uJykKICAgIGNvbW1vbiA9IFt0b29sc1snY2xhbmcnXSwgJy0tdGFyZ2V0PWFhcmNoNjQtbm9uZS1lbGYnLCAnLWMnLCBmJy1ERkRfQkFTRT17YmFzZX0nLCBmJy1ERkRfU0laRT17c2l6ZX0nXQogICAgcnVuKCpjb21tb24sICctRFJFUVVJUkVTX0tFUk5FTF9IRUFERVI9MScsIFJPT1QgLyAndWVmaS1zaGVuZy9Cb290U2hpbS9Cb290U2hpbS5TJywgJy1vJywgT1VUIC8gJ3NoaW0ubycpCiAgICBydW4odG9vbHNbJ2xsdm0tb2JqY29weSddLCAnLU8nLCAnYmluYXJ5JywgT1VUIC8gJ3NoaW0ubycsIE9VVCAvICdzaGltLmJpbicpCiAgICBzaGltID0gKE9VVCAvICdzaGltLmJpbicpLnJlYWRfYnl0ZXMoKQogICAgc3ltYm9scyA9IHJ1bih0b29sc1snbGx2bS1ubSddLCAnLW4nLCBPVVQgLyAnc2hpbS5vJykKICAgIHBheWxvYWRfb2Zmc2V0ID0gbmV4dChpbnQobGluZS5zcGxpdCgpWzBdLCAxNikgZm9yIGxpbmUgaW4gc3ltYm9scy5zcGxpdGxpbmVzKCkgaWYgbGluZS5lbmRzd2l0aCgnIF9QYXlsb2FkJykpCiAgICBpZiBwYXlsb2FkX29mZnNldCAhPSBsZW4oc2hpbSk6CiAgICAgICAgcmFpc2UgU3lzdGVtRXhpdCgnTGl0ZXJhbCBwb29sIG9yIHBhZGRpbmcgc2VwYXJhdGVzIHRoZSBwYXlsb2FkIGxhYmVsIGZyb20gdGhlIGFwcGVuZGVkIEZEJykKICAgIGlmIHNoaW1bNTY6NjBdICE9IGInQVJNXHg2NCcgb3Igc3RydWN0LnVucGFja19mcm9tKCc8UVEnLCBzaGltLCA4KSAhPSAoYmFzZSwgbGVuKHNoaW0pICsgc2l6ZSk6CiAgICAgICAgcmFpc2UgU3lzdGVtRXhpdCgnQVJNNjQgaGVhZGVyIGRvZXMgbm90IGRlc2NyaWJlIHRoZSBjb21wbGV0ZSBzaGltICsgRkQnKQogICAgcmVzdWx0cyA9IFtdCiAgICBpZiBub3QgYXJncy5za2lwX3FlbXU6CiAgICAgICAgZml4dHVyZSA9IFJPT1QgLyAnc2NyaXB0cy9xZW11LWVudHJ5L2Jvb3RzaGltLWZpeHR1cmUuUycKICAgICAgICBydW4oKmNvbW1vbiwgJy1EUEFZTE9BRD0xJywgZml4dHVyZSwgJy1vJywgT1VUIC8gJ3BheWxvYWQubycpCiAgICAgICAgcnVuKHRvb2xzWydsZC5sbGQnXSwgZictVHRleHQ9e2Jhc2U6I3h9JywgJy1lJywgJ19zdGFydCcsIE9VVCAvICdwYXlsb2FkLm8nLCAnLW8nLCBPVVQgLyAncGF5bG9hZC5lbGYnKQogICAgICAgIHJ1bih0b29sc1snbGx2bS1vYmpjb3B5J10sICctTycsICdiaW5hcnknLCBPVVQgLyAncGF5bG9hZC5lbGYnLCBPVVQgLyAncGF5bG9hZC1jb2RlLmJpbicpCiAgICAgICAgY29kZSA9IChPVVQgLyAncGF5bG9hZC1jb2RlLmJpbicpLnJlYWRfYnl0ZXMoKQogICAgICAgIHN5bnRoZXRpYyA9IGJ5dGVhcnJheSgoYnl0ZXMocmFuZ2UoMjU2KSkgKiAoKHNpemUgKyAyNTUpIC8vIDI1NikpWzpzaXplXSkKICAgICAgICBzeW50aGV0aWNbOmxlbihjb2RlKV0gPSBjb2RlCiAgICAgICAgKE9VVCAvICdmaXh0dXJlLmJpbicpLndyaXRlX2J5dGVzKHNoaW0gKyBzeW50aGV0aWMpCiAgICAgICAgZm9yIG5hbWUsIGFkZHJlc3MgaW4gWygnY29weScsIDB4NTAwMDAwMDApLCAoJ2FscmVhZHktaW4tcGxhY2UnLCBiYXNlIC0gbGVuKHNoaW0pKV06CiAgICAgICAgICAgIHJ1bigqY29tbW9uLCBmJy1EU0hJTV9CQVNFPXthZGRyZXNzfScsIGYnLURTSElNX1NJWkU9e2xlbihzaGltKX0nLCBmaXh0dXJlLCAnLW8nLCBPVVQgLyAnZW50cnkubycpCiAgICAgICAgICAgIHJ1bih0b29sc1snbGQubGxkJ10sICctVHRleHQ9MHg0MDA4MDAwMCcsICctZScsICdfc3RhcnQnLCBPVVQgLyAnZW50cnkubycsICctbycsIE9VVCAvICdlbnRyeS5lbGYnKQogICAgICAgICAgICBydW4odG9vbHNbJ2xsdm0tb2JqY29weSddLCAnLU8nLCAnYmluYXJ5JywgT1VUIC8gJ2VudHJ5LmVsZicsIE9VVCAvICdlbnRyeS5iaW4nKQogICAgICAgICAgICBsb2cgPSBPVVQgLyBmJ3tuYW1lfS51YXJ0LmxvZycKICAgICAgICAgICAgbG9nLnVubGluayhtaXNzaW5nX29rPVRydWUpCiAgICAgICAgICAgIGNvbW1hbmQgPSBbdG9vbHNbJ3FlbXUtc3lzdGVtLWFhcmNoNjQnXSwgJy1NJywgJ3ZpcnQsdmlydHVhbGl6YXRpb249b2ZmLHNlY3VyZT1vZmYnLAogICAgICAgICAgICAgICAgICAgICAgICctYWNjZWwnLCAndGNnJywgJy1jcHUnLCAnY29ydGV4LWE3MTAnLCAnLW0nLCAnMkcnLCAnLXNtcCcsICcxJywKICAgICAgICAgICAgICAgICAgICAgICAnLWRpc3BsYXknLCAnbm9uZScsICctbW9uaXRvcicsICdub25lJywgJy1uaWMnLCAnbm9uZScsICctbm8tcmVib290JywKICAgICAgICAgICAgICAgICAgICAgICAnLXNlcmlhbCcsIGYnZmlsZTp7bG9nfScsICcta2VybmVsJywgc3RyKE9VVCAvICdlbnRyeS5iaW4nKSwKICAgICAgICAgICAgICAgICAgICAgICAnLWRldmljZScsIGYnbG9hZGVyLGZpbGU9e09VVCAvICJmaXh0dXJlLmJpbiJ9LGFkZHI9e2FkZHJlc3M6I3h9LGZvcmNlLXJhdz1vbiddCiAgICAgICAgICAgIHN0YXJ0ID0gdGltZS5tb25vdG9uaWMoKQogICAgICAgICAgICB3aXRoIChPVVQgLyBmJ3tuYW1lfS5zdGRlcnIubG9nJykub3BlbigndycpIGFzIGVycm9yczoKICAgICAgICAgICAgICAgIHByb2Nlc3MgPSBzdWJwcm9jZXNzLlBvcGVuKGNvbW1hbmQsIHN0ZG91dD1lcnJvcnMsIHN0ZGVycj1lcnJvcnMpCiAgICAgICAgICAgICAgICB0cnk6CiAgICAgICAgICAgICAgICAgICAgd2hpbGUgcHJvY2Vzcy5wb2xsKCkgaXMgTm9uZSBhbmQgdGltZS5tb25vdG9uaWMoKSAtIHN0YXJ0IDwgMzoKICAgICAgICAgICAgICAgICAgICAgICAgaWYgbG9nLmV4aXN0cygpIGFuZCAoJ1BBU1MnIGluIGxvZy5yZWFkX3RleHQoKSBvciAnRkFJTCcgaW4gbG9nLnJlYWRfdGV4dCgpKToKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGJyZWFrCiAgICAgICAgICAgICAgICAgICAgICAgIHRpbWUuc2xlZXAoMC4wMikKICAgICAgICAgICAgICAgIGZpbmFsbHk6CiAgICAgICAgICAgICAgICAgICAgaWYgcHJvY2Vzcy5wb2xsKCkgaXMgTm9uZToKICAgICAgICAgICAgICAgICAgICAgICAgcHJvY2Vzcy50ZXJtaW5hdGUoKQogICAgICAgICAgICAgICAgICAgICAgICB0cnk6CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBwcm9jZXNzLndhaXQodGltZW91dD0yKQogICAgICAgICAgICAgICAgICAgICAgICBleGNlcHQgc3VicHJvY2Vzcy5UaW1lb3V0RXhwaXJlZDoKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHByb2Nlc3Mua2lsbCgpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBwcm9jZXNzLndhaXQoKQogICAgICAgICAgICB1YXJ0ID0gbG9nLnJlYWRfdGV4dCgpIGlmIGxvZy5leGlzdHMoKSBlbHNlICcnCiAgICAgICAgICAgIGlmICdCT09UU0hJTTogZnVsbCBjb3B5LCBkZXN0aW5hdGlvbiBlbnRyeSBhbmQgeDAgUEFTUycgbm90IGluIHVhcnQgb3IgJ0ZBSUwnIGluIHVhcnQ6CiAgICAgICAgICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KGYne25hbWV9OiBzaGltIGZpeHR1cmUgZmFpbGVkOyBpbnNwZWN0IHtsb2d9JykKICAgICAgICAgICAgcmVzdWx0cy5hcHBlbmQoeydjYXNlJzogbmFtZSwgJ3NlY29uZHMnOiByb3VuZCh0aW1lLm1vbm90b25pYygpIC0gc3RhcnQsIDMpLCAncGFzc2VkJzogVHJ1ZX0pCiAgICBkdGIgPSBhYmxfZHRiKCkKICAgIGlmIGR0Yls6NF0gIT0gYidceGQwXHgwZFx4ZmVceGVkJyBvciBzdHJ1Y3QudW5wYWNrX2Zyb20oJz5JJywgZHRiLCA0KVswXSAhPSBsZW4oZHRiKToKICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KCdJbnZhbGlkIGNvbXBpbGVkIHNoZW5nIERUQicpCiAgICBjb21iaW5lZCA9IHNoaW0gKyBmZAogICAga2VybmVsID0gZ3ppcC5jb21wcmVzcyhjb21iaW5lZCwgbXRpbWU9MCkgKyBkdGIKICAgIChPVVQgLyAnSW1hZ2UuZ3otZHRiJykud3JpdGVfYnl0ZXMoa2VybmVsKQogICAgIyBObyBpbml0cmQgaXMgY29uc3VtZWQgYnkgdGhlIHNoaW0vU0VDLiBBdm9pZCB0aGUgdXBzdHJlYW0gbGl0ZXJhbCAiZHVtbXkiIGZpbGUuCiAgICAoT1VUIC8gJ3JhbWRpc2snKS53cml0ZV9ieXRlcyhiJycpCiAgICBpbWFnZSA9IGNvbmZpZ1snYm9vdF9pbWFnZSddCiAgICBjb21tYW5kID0gWydweXRob24zJywgUk9PVCAvICd1ZWZpLXNoZW5nL1Jlc291cmNlcy9TY3JpcHRzL21rYm9vdGltZy5weScsCiAgICAgICAgICAgICAgICctLWtlcm5lbCcsIE9VVCAvICdJbWFnZS5nei1kdGInLCAnLS1yYW1kaXNrJywgT1VUIC8gJ3JhbWRpc2snLCAnLW8nLCBPVVQgLyAnc2hlbmctdWVmaS5pbWcnXQogICAgZm9yIGtleSBpbiAoJ2Jhc2UnLCAna2VybmVsX29mZnNldCcsICd0YWdzX29mZnNldCcsICdwYWdlc2l6ZScsICdoZWFkZXJfdmVyc2lvbicpOgogICAgICAgIGNvbW1hbmQuZXh0ZW5kKFtmJy0te2tleX0nLCBzdHIoaW1hZ2Vba2V5XSldKQogICAgc3VicHJvY2Vzcy5ydW4oY29tbWFuZCwgY2hlY2s9VHJ1ZSkKICAgIGJvb3QgPSAoT1VUIC8gJ3NoZW5nLXVlZmkuaW1nJykucmVhZF9ieXRlcygpCiAgICB3b3JkcyA9IHN0cnVjdC51bnBhY2tfZnJvbSgnPDEwSScsIGJvb3QsIDgpCiAgICBrZXJuZWxfc2l6ZSwga2VybmVsX2FkZHJlc3MsIHJhbWRpc2tfc2l6ZSwgXywgc2Vjb25kX3NpemUsIF8sIHRhZ3MsIHBhZ2Vfc2l6ZSwgdmVyc2lvbiwgXyA9IHdvcmRzCiAgICBpZiAoYm9vdFs6OF0gIT0gYidBTkRST0lEIScgb3Iga2VybmVsX3NpemUgIT0gbGVuKGtlcm5lbCkgb3IgcmFtZGlza19zaXplIG9yIHNlY29uZF9zaXplCiAgICAgICAgICAgIG9yIHZlcnNpb24gIT0gaW1hZ2VbJ2hlYWRlcl92ZXJzaW9uJ10gb3IgcGFnZV9zaXplICE9IGltYWdlWydwYWdlc2l6ZSddCiAgICAgICAgICAgIG9yIGtlcm5lbF9hZGRyZXNzICE9IGltYWdlWydiYXNlJ10gKyBpbWFnZVsna2VybmVsX29mZnNldCddCiAgICAgICAgICAgIG9yIHRhZ3MgIT0gaW1hZ2VbJ2Jhc2UnXSArIGltYWdlWyd0YWdzX29mZnNldCddCiAgICAgICAgICAgIG9yIGJvb3RbcGFnZV9zaXplOnBhZ2Vfc2l6ZSArIGtlcm5lbF9zaXplXSAhPSBrZXJuZWwpOgogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoJ0FuZHJvaWQgY29udGFpbmVyIHJvdW5kLXRyaXAgZmFpbGVkJykKICAgIGRlY29tcHJlc3NvciA9IHpsaWIuZGVjb21wcmVzc29iaigxNiArIHpsaWIuTUFYX1dCSVRTKQogICAgdW5wYWNrZWQgPSBkZWNvbXByZXNzb3IuZGVjb21wcmVzcyhib290W3BhZ2Vfc2l6ZTpwYWdlX3NpemUgKyBrZXJuZWxfc2l6ZV0pCiAgICBpZiBub3QgZGVjb21wcmVzc29yLmVvZiBvciB1bnBhY2tlZCAhPSBjb21iaW5lZCBvciBkZWNvbXByZXNzb3IudW51c2VkX2RhdGEgIT0gZHRiOgogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoJ2d6aXAvRkQvYXBwZW5kZWQtRFRCIHJvdW5kLXRyaXAgZmFpbGVkJykKICAgIHN0b2NrID0gUk9PVCAvICcuY2FjaGUvZmlybXdhcmUvc2hlbmcvcG9ydGluZy1pbnB1dHMnCiAgICBzdG9ja19ib290ID0gbmV4dChzdG9jay5yZ2xvYignYm9vdC5pbWcnKSkKICAgIHdpdGggc3RvY2tfYm9vdC5vcGVuKCdyYicpIGFzIHN0cmVhbToKICAgICAgICBzdG9ja19oZWFkZXIgPSBzdHJlYW0ucmVhZCg0NCkKICAgIGlmIHN0b2NrX2hlYWRlcls6OF0gIT0gYidBTkRST0lEISc6CiAgICAgICAgcmFpc2UgU3lzdGVtRXhpdCgnVW5leHBlY3RlZCBzdG9jayBib290IGltYWdlIG1hZ2ljJykKICAgIHJlcG9ydCA9IHsnZmRfc2hhMjU2JzogZGlnZXN0KGZkKSwgJ3NoaW1fc2hhMjU2JzogZGlnZXN0KHNoaW0pLCAnc2hpbV9ieXRlcyc6IGxlbihzaGltKSwKICAgICAgICAgICAgICAnaW1hZ2Vfc2l6ZSc6IGxlbihjb21iaW5lZCksICdhbmRyb2lkX2hlYWRlcl92ZXJzaW9uJzogdmVyc2lvbiwKICAgICAgICAgICAgICAna2VybmVsX2FkZHJlc3NfZmllbGQnOiBoZXgoa2VybmVsX2FkZHJlc3MpLCAnZHRiX3NoYTI1Nic6IGRpZ2VzdChkdGIpLAogICAgICAgICAgICAgICdjb250YWluZXJfc2hhMjU2JzogZGlnZXN0KGJvb3QpLCAnY29udGFpbmVyX2J5dGVzJzogbGVuKGJvb3QpLCAncWVtdSc6IHJlc3VsdHMsICdxZW11X3NraXBwZWQnOiBhcmdzLnNraXBfcWVtdSwKICAgICAgICAgICAgICAnaGFyZHdhcmVfdGVzdGVkJzogRmFsc2UsICdib290bG9hZGVyX2FjY2VwdGFuY2VfcHJvdmVuJzogRmFsc2UsCiAgICAgICAgICAgICAgJ2NhY2hlc190ZXN0ZWQnOiAnbm90IHRlc3RlZCBpbiB0aGlzIHBhY2thZ2UgcnVuJyBpZiBhcmdzLnNraXBfcWVtdSBlbHNlICdNTVUvY2FjaGUtb2ZmIFFFTVUgZml4dHVyZSBvbmx5JywKICAgICAgICAgICAgICAnc3RvY2tfYm9vdF9oZWFkZXJfdmVyc2lvbic6IHN0cnVjdC51bnBhY2tfZnJvbSgnPEknLCBzdG9ja19oZWFkZXIsIDQwKVswXSwKICAgICAgICAgICAgICAnbGltaXRhdGlvbnMnOiBbJ0xlZ2FjeSB2MCByZWNpcGUgZm9sbG93cyBkZWJpYW4tc2hlbmc7IHN0b2NrIGZpcm13YXJlIHVzZXMgdjQnLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAnU3RvY2sgQUJMIHBsYWNlbWVudCBhbmQgcnVudGltZSBtZW1vcnkvRFQgZml4dXBzIHJlbWFpbiB1bnZlcmlmaWVkJ119CiAgICAoT1VUIC8gJ3JlcG9ydC5qc29uJykud3JpdGVfdGV4dChqc29uLmR1bXBzKHJlcG9ydCwgaW5kZW50PTIpICsgJ1xuJykKICAgIHByaW50KGpzb24uZHVtcHMocmVwb3J0LCBpbmRlbnQ9MikpCgoKaWYgX19uYW1lX18gPT0gJ19fbWFpbl9fJzoKICAgIG1haW4oKQo=
+#!/usr/bin/env python3
+"""Build an offline Android container and exercise the real shim in QEMU."""
+import argparse
+import gzip
+import hashlib
+import json
+import os
+from pathlib import Path
+import shutil
+import struct
+import subprocess
+import time
+import tomllib
+import zlib
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / 'build/sheng/boot'
+
+
+def run(*args):
+    return subprocess.check_output([str(a) for a in args], text=True)
+
+
+def digest(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def abl_dtb():
+    # Appended DTB must carry the stock splash_region or ABL powers the panel off.
+    subprocess.run(['python3', ROOT / 'scripts/sheng-abl-dtb.py'], check=True)
+    return (ROOT / 'build/sheng/sheng-abl.dtb').read_bytes()
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--skip-qemu', action='store_true', help='Package with byte round-trip checks only; record that shim execution was not tested')
+    args = parser.parse_args()
+    OUT.mkdir(parents=True, exist_ok=True)
+    config = tomllib.loads((ROOT / 'uefi-sheng/Resources/Configs/sheng.toml').read_text())
+    base, size = (config['uefi_fd'][key] for key in ('base', 'size'))
+    if not config['boot_shim']['requires_kernel_header'] or size % 16:
+        raise SystemExit('This fixture requires the configured ARM64 header and 16-byte copy size')
+    tools = {name: shutil.which(name) for name in ('clang', 'ld.lld', 'llvm-objcopy', 'llvm-nm') + (() if args.skip_qemu else ('qemu-system-aarch64',))}
+    if not all(tools.values()):
+        raise SystemExit('Put LLVM, lld and QEMU on PATH')
+    subprocess.run(['python3', ROOT / 'scripts/check-sheng-fv.py'], check=True)
+    fd = (ROOT / 'uefi-sheng/Build/shengPkg/DEBUG_CLANGPDB/FV/SILICIUM_UEFI.fd').read_bytes()
+    if len(fd) != size:
+        raise SystemExit('FD size differs from sheng configuration')
+    common = [tools['clang'], '--target=aarch64-none-elf', '-c', f'-DFD_BASE={base}', f'-DFD_SIZE={size}']
+    run(*common, '-DREQUIRES_KERNEL_HEADER=1', ROOT / 'uefi-sheng/BootShim/BootShim.S', '-o', OUT / 'shim.o')
+    run(tools['llvm-objcopy'], '-O', 'binary', OUT / 'shim.o', OUT / 'shim.bin')
+    shim = (OUT / 'shim.bin').read_bytes()
+    symbols = run(tools['llvm-nm'], '-n', OUT / 'shim.o')
+    payload_offset = next(int(line.split()[0], 16) for line in symbols.splitlines() if line.endswith(' _Payload'))
+    if payload_offset != len(shim):
+        raise SystemExit('Literal pool or padding separates the payload label from the appended FD')
+    if shim[56:60] != b'ARM\x64' or struct.unpack_from('<QQ', shim, 8) != (base, len(shim) + size):
+        raise SystemExit('ARM64 header does not describe the complete shim + FD')
+    results = []
+    if not args.skip_qemu:
+        fixture = ROOT / 'scripts/qemu-entry/bootshim-fixture.S'
+        run(*common, '-DPAYLOAD=1', fixture, '-o', OUT / 'payload.o')
+        run(tools['ld.lld'], f'-Ttext={base:#x}', '-e', '_start', OUT / 'payload.o', '-o', OUT / 'payload.elf')
+        run(tools['llvm-objcopy'], '-O', 'binary', OUT / 'payload.elf', OUT / 'payload-code.bin')
+        code = (OUT / 'payload-code.bin').read_bytes()
+        synthetic = bytearray((bytes(range(256)) * ((size + 255) // 256))[:size])
+        synthetic[:len(code)] = code
+        (OUT / 'fixture.bin').write_bytes(shim + synthetic)
+        for name, address in [('copy', 0x50000000), ('already-in-place', base - len(shim))]:
+            run(*common, f'-DSHIM_BASE={address}', f'-DSHIM_SIZE={len(shim)}', fixture, '-o', OUT / 'entry.o')
+            run(tools['ld.lld'], '-Ttext=0x40080000', '-e', '_start', OUT / 'entry.o', '-o', OUT / 'entry.elf')
+            run(tools['llvm-objcopy'], '-O', 'binary', OUT / 'entry.elf', OUT / 'entry.bin')
+            log = OUT / f'{name}.uart.log'
+            log.unlink(missing_ok=True)
+            command = [tools['qemu-system-aarch64'], '-M', 'virt,virtualization=off,secure=off',
+                       '-accel', 'tcg', '-cpu', 'cortex-a710', '-m', '2G', '-smp', '1',
+                       '-display', 'none', '-monitor', 'none', '-nic', 'none', '-no-reboot',
+                       '-serial', f'file:{log}', '-kernel', str(OUT / 'entry.bin'),
+                       '-device', f'loader,file={OUT / "fixture.bin"},addr={address:#x},force-raw=on']
+            start = time.monotonic()
+            with (OUT / f'{name}.stderr.log').open('w') as errors:
+                process = subprocess.Popen(command, stdout=errors, stderr=errors)
+                try:
+                    while process.poll() is None and time.monotonic() - start < 3:
+                        if log.exists() and ('PASS' in log.read_text() or 'FAIL' in log.read_text()):
+                            break
+                        time.sleep(0.02)
+                finally:
+                    if process.poll() is None:
+                        process.terminate()
+                        try:
+                            process.wait(timeout=2)
+                        except subprocess.TimeoutExpired:
+                            process.kill()
+                            process.wait()
+            uart = log.read_text() if log.exists() else ''
+            if 'BOOTSHIM: full copy, destination entry and x0 PASS' not in uart or 'FAIL' in uart:
+                raise SystemExit(f'{name}: shim fixture failed; inspect {log}')
+            results.append({'case': name, 'seconds': round(time.monotonic() - start, 3), 'passed': True})
+    dtb = abl_dtb()
+    if dtb[:4] != b'\xd0\x0d\xfe\xed' or struct.unpack_from('>I', dtb, 4)[0] != len(dtb):
+        raise SystemExit('Invalid compiled sheng DTB')
+    combined = shim + fd
+    kernel = gzip.compress(combined, mtime=0) + dtb
+    (OUT / 'Image.gz-dtb').write_bytes(kernel)
+    # No initrd is consumed by the shim/SEC. Avoid the upstream literal "dummy" file.
+    (OUT / 'ramdisk').write_bytes(b'')
+    image = config['boot_image']
+    command = ['python3', ROOT / 'uefi-sheng/Resources/Scripts/mkbootimg.py',
+               '--kernel', OUT / 'Image.gz-dtb', '--ramdisk', OUT / 'ramdisk', '-o', OUT / 'sheng-uefi.img']
+    for key in ('base', 'kernel_offset', 'tags_offset', 'pagesize', 'header_version'):
+        command.extend([f'--{key}', str(image[key])])
+    subprocess.run(command, check=True)
+    boot = (OUT / 'sheng-uefi.img').read_bytes()
+    words = struct.unpack_from('<10I', boot, 8)
+    kernel_size, kernel_address, ramdisk_size, _, second_size, _, tags, page_size, version, _ = words
+    if (boot[:8] != b'ANDROID!' or kernel_size != len(kernel) or ramdisk_size or second_size
+            or version != image['header_version'] or page_size != image['pagesize']
+            or kernel_address != image['base'] + image['kernel_offset']
+            or tags != image['base'] + image['tags_offset']
+            or boot[page_size:page_size + kernel_size] != kernel):
+        raise SystemExit('Android container round-trip failed')
+    decompressor = zlib.decompressobj(16 + zlib.MAX_WBITS)
+    unpacked = decompressor.decompress(boot[page_size:page_size + kernel_size])
+    if not decompressor.eof or unpacked != combined or decompressor.unused_data != dtb:
+        raise SystemExit('gzip/FD/appended-DTB round-trip failed')
+    stock = ROOT / '.cache/firmware/sheng/porting-inputs'
+    stock_boot = next(stock.rglob('boot.img'))
+    with stock_boot.open('rb') as stream:
+        stock_header = stream.read(44)
+    if stock_header[:8] != b'ANDROID!':
+        raise SystemExit('Unexpected stock boot image magic')
+    report = {'fd_sha256': digest(fd), 'shim_sha256': digest(shim), 'shim_bytes': len(shim),
+              'image_size': len(combined), 'android_header_version': version,
+              'kernel_address_field': hex(kernel_address), 'dtb_sha256': digest(dtb),
+              'container_sha256': digest(boot), 'container_bytes': len(boot), 'qemu': results, 'qemu_skipped': args.skip_qemu,
+              'hardware_tested': False, 'bootloader_acceptance_proven': False,
+              'caches_tested': 'not tested in this package run' if args.skip_qemu else 'MMU/cache-off QEMU fixture only',
+              'stock_boot_header_version': struct.unpack_from('<I', stock_header, 40)[0],
+              'limitations': ['Legacy v0 recipe follows debian-sheng; stock firmware uses v4',
+                              'Stock ABL placement and runtime memory/DT fixups remain unverified']}
+    (OUT / 'report.json').write_text(json.dumps(report, indent=2) + '\n')
+    print(json.dumps(report, indent=2))
+
+
+if __name__ == '__main__':
+    main()

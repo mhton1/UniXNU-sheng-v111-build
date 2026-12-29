@@ -1,1 +1,47 @@
-ZGlmZiAtLWdpdCBhL2JzZC9rZXJuL2tlcm5fZXhlYy5jIGIvYnNkL2tlcm4va2Vybl9leGVjLmMKaW5kZXggMTFmYmRhMC4uMDhmMTBjOSAxMDA2NDQKLS0tIGEvYnNkL2tlcm4va2Vybl9leGVjLmMKKysrIGIvYnNkL2tlcm4va2Vybl9leGVjLmMKQEAgLTg3MjcsNiArODcyNyw0MiBAQCBuYXRpdmVfZ3B1X2FkZG9uX3ByZXBhcmUocHJvY190IHAsIHVzZXJfYWRkcl90IHNjcmF0Y2gpCiAJCX0KIAkJcHJpbnRmKCJbYmx1ZXRvb3RoLXJ1bnRpbWVdIGxpYnJhcnk9JWQvJWQgZXhlY3V0YWJsZXM9JWQvJWRcbiIsIGJ0X2xpYl9zdGFnZSwgYnRfbGliX3N0YXR1cywgYnRfYmluX3N0YWdlLCBidF9iaW5fc3RhdHVzKTsKIAl9CisJLyogQXBwU3luYyB1c2VzIG93bmVyLXNpZ25lZCBjb3BpZXMgYXQgdGhlIG9yaWdpbmFsIHNlcnZpY2UgcGF0aHMuIE1vdW50CisJICogdGhlIGFkYXB0ZXIgZmlyc3Qgc28gYSBtaXNzaW5nIGxpYnJhcnkgY2Fubm90IGhpZGUgYSBzeXN0ZW0gZXhlY3V0YWJsZS4gKi8KKwl1aW50MzJfdCBhcHBzeW5jX2VuYWJsZWQgPSAwOworCVBFX3BhcnNlX2Jvb3RfYXJnbigiYXBwc3luYyIsICZhcHBzeW5jX2VuYWJsZWQsIHNpemVvZihhcHBzeW5jX2VuYWJsZWQpKTsKKwlpZiAoYXBwc3luY19lbmFibGVkID09IDEpIHsKKwkJc3RhdGljIGNvbnN0IGNoYXIgYXNfbGliX3NvdXJjZVtdID0gIi9wcml2YXRlL3Zhci9uZ3B1L2FwcHN5bmMvbGliIiwgYXNfbGliX3BvaW50W10gPSAiL3Vzci9saWIiOworCQlzdGF0aWMgdm9sYXRpbGUgaW50IGFzX2xpYl9zdGFnZSwgYXNfbGliX3N0YXR1czsKKwkJbmF0aXZlX2dwdV9hZGRvbl9tb3VudChwLCBzY3JhdGNoLCAweDYwMCwgYXNfbGliX3NvdXJjZSwgc2l6ZW9mKGFzX2xpYl9zb3VyY2UpLAorCQkgICAgYXNfbGliX3BvaW50LCBzaXplb2YoYXNfbGliX3BvaW50KSwgIi91c3IvbGliL2R5bGQiLCAiL3Vzci9saWIvVW5pWE5VQXBwU3luYy5keWxpYiIsCisJCSAgICAmYXNfbGliX3N0YWdlLCAmYXNfbGliX3N0YXR1cyk7CisJCWlmIChhc19saWJfc3RhZ2UgPT0gNSAmJiAhYXNfbGliX3N0YXR1cykgeworCQkJc3RhdGljIGNvbnN0IGNoYXIgYXNfZXhlY19zb3VyY2VbXSA9ICIvcHJpdmF0ZS92YXIvbmdwdS9hcHBzeW5jL2xpYmV4ZWMiLCBhc19leGVjX3BvaW50W10gPSAiL3Vzci9saWJleGVjIjsKKwkJCXN0YXRpYyBjb25zdCBjaGFyIGFzX2hlbHBlcl9zb3VyY2VbXSA9ICIvcHJpdmF0ZS92YXIvbmdwdS9hcHBzeW5jL2hlbHBlciI7CisJCQlzdGF0aWMgY29uc3QgY2hhciBhc19oZWxwZXJfcG9pbnRbXSA9ICIvU3lzdGVtL0xpYnJhcnkvUHJpdmF0ZUZyYW1ld29ya3MvTW9iaWxlSW5zdGFsbGF0aW9uLmZyYW1ld29yay9YUENTZXJ2aWNlcy8iCisJCQkgICAgImNvbS5hcHBsZS5Nb2JpbGVJbnN0YWxsYXRpb25IZWxwZXJTZXJ2aWNlLnhwYyI7CisJCQkvKiBBYm92ZSBTcHJpbmdCb2FyZC5hcHAsIG5vdCBvbiBpdDogTGF1bmNoU2VydmljZXMgcmVmdXNlcyBhIG1vdW50IHJvb3QgYXMgYSBidW5kbGUsIGFuZCBTcHJpbmdCb2FyZCBhYm9ydHMgd2l0aG91dCBpdHMgcmVjb3JkLiAqLworCQkJc3RhdGljIGNvbnN0IGNoYXIgYXNfc2Jfc291cmNlW10gPSAiL3ByaXZhdGUvdmFyL25ncHUvYXBwc3luYy9jb3Jlc2VydmljZXMiOworCQkJc3RhdGljIGNvbnN0IGNoYXIgYXNfc2JfcG9pbnRbXSA9ICIvU3lzdGVtL0xpYnJhcnkvQ29yZVNlcnZpY2VzIjsKKwkJCXN0YXRpYyB2b2xhdGlsZSBpbnQgYXNfZXhlY19zdGFnZSwgYXNfZXhlY19zdGF0dXMsIGFzX2hlbHBlcl9zdGFnZSwgYXNfaGVscGVyX3N0YXR1cywgYXNfc2Jfc3RhZ2UsIGFzX3NiX3N0YXR1czsKKwkJCW5hdGl2ZV9ncHVfYWRkb25fbW91bnQocCwgc2NyYXRjaCwgMHg2MDAsIGFzX2V4ZWNfc291cmNlLCBzaXplb2YoYXNfZXhlY19zb3VyY2UpLAorCQkJICAgIGFzX2V4ZWNfcG9pbnQsIHNpemVvZihhc19leGVjX3BvaW50KSwgIi91c3IvbGliZXhlYy9sYXVuY2hkX2NhY2hlX2xvYWRlciIsICIvdXNyL2xpYmV4ZWMvdW5peG51LWFwcGluc3QiLAorCQkJICAgICZhc19leGVjX3N0YWdlLCAmYXNfZXhlY19zdGF0dXMpOworCQkJbmF0aXZlX2dwdV9hZGRvbl9tb3VudChwLCBzY3JhdGNoLCAweDYwMCwgYXNfaGVscGVyX3NvdXJjZSwgc2l6ZW9mKGFzX2hlbHBlcl9zb3VyY2UpLAorCQkJICAgIGFzX2hlbHBlcl9wb2ludCwgc2l6ZW9mKGFzX2hlbHBlcl9wb2ludCksCisJCQkgICAgIi9TeXN0ZW0vTGlicmFyeS9Qcml2YXRlRnJhbWV3b3Jrcy9Nb2JpbGVJbnN0YWxsYXRpb24uZnJhbWV3b3JrL1hQQ1NlcnZpY2VzLyIKKwkJCSAgICAiY29tLmFwcGxlLk1vYmlsZUluc3RhbGxhdGlvbkhlbHBlclNlcnZpY2UueHBjL0luZm8ucGxpc3QiLAorCQkJICAgICIvU3lzdGVtL0xpYnJhcnkvUHJpdmF0ZUZyYW1ld29ya3MvTW9iaWxlSW5zdGFsbGF0aW9uLmZyYW1ld29yay9YUENTZXJ2aWNlcy8iCisJCQkgICAgImNvbS5hcHBsZS5Nb2JpbGVJbnN0YWxsYXRpb25IZWxwZXJTZXJ2aWNlLnhwYy9VbmlYTlVBcHBTeW5jLnJ1bnRpbWUiLCAmYXNfaGVscGVyX3N0YWdlLCAmYXNfaGVscGVyX3N0YXR1cyk7CisJCQluYXRpdmVfZ3B1X2FkZG9uX21vdW50KHAsIHNjcmF0Y2gsIDB4NjAwLCBhc19zYl9zb3VyY2UsIHNpemVvZihhc19zYl9zb3VyY2UpLAorCQkJICAgIGFzX3NiX3BvaW50LCBzaXplb2YoYXNfc2JfcG9pbnQpLCAiL1N5c3RlbS9MaWJyYXJ5L0NvcmVTZXJ2aWNlcy9TeXN0ZW1WZXJzaW9uLnBsaXN0IiwKKwkJCSAgICAiL1N5c3RlbS9MaWJyYXJ5L0NvcmVTZXJ2aWNlcy9TcHJpbmdCb2FyZC5hcHAvVW5pWE5VQXBwU3luYy5ydW50aW1lIiwgJmFzX3NiX3N0YWdlLCAmYXNfc2Jfc3RhdHVzKTsKKwkJCXByaW50ZigiW2FwcHN5bmMtcnVudGltZV0gaW5zdGFsbGQ9JWQvJWQgaGVscGVyPSVkLyVkIFNwcmluZ0JvYXJkPSVkLyVkXG4iLAorCQkJICAgIGFzX2V4ZWNfc3RhZ2UsIGFzX2V4ZWNfc3RhdHVzLCBhc19oZWxwZXJfc3RhZ2UsIGFzX2hlbHBlcl9zdGF0dXMsIGFzX3NiX3N0YWdlLCBhc19zYl9zdGF0dXMpOworCQl9CisJCXByaW50ZigiW2FwcHN5bmMtcnVudGltZV0gbGlicmFyeT0lZC8lZFxuIiwgYXNfbGliX3N0YWdlLCBhc19saWJfc3RhdHVzKTsKKwl9CiAJbmF0aXZlX2NyeXB0ZXhfb3NfdmlldyhwLCBzY3JhdGNoKTsKIAluYXRpdmVfZ2VzdGFsdF9jYWNoZV9kcm9wKHAsIHNjcmF0Y2gpOwogCW5hdGl2ZV9sc19zdG9yZV9kcm9wKHAsIHNjcmF0Y2gpOwo=
+diff --git a/bsd/kern/kern_exec.c b/bsd/kern/kern_exec.c
+index 11fbda0..08f10c9 100644
+--- a/bsd/kern/kern_exec.c
++++ b/bsd/kern/kern_exec.c
+@@ -8727,6 +8727,42 @@ native_gpu_addon_prepare(proc_t p, user_addr_t scratch)
+ 		}
+ 		printf("[bluetooth-runtime] library=%d/%d executables=%d/%d\n", bt_lib_stage, bt_lib_status, bt_bin_stage, bt_bin_status);
+ 	}
++	/* AppSync uses owner-signed copies at the original service paths. Mount
++	 * the adapter first so a missing library cannot hide a system executable. */
++	uint32_t appsync_enabled = 0;
++	PE_parse_boot_argn("appsync", &appsync_enabled, sizeof(appsync_enabled));
++	if (appsync_enabled == 1) {
++		static const char as_lib_source[] = "/private/var/ngpu/appsync/lib", as_lib_point[] = "/usr/lib";
++		static volatile int as_lib_stage, as_lib_status;
++		native_gpu_addon_mount(p, scratch, 0x600, as_lib_source, sizeof(as_lib_source),
++		    as_lib_point, sizeof(as_lib_point), "/usr/lib/dyld", "/usr/lib/UniXNUAppSync.dylib",
++		    &as_lib_stage, &as_lib_status);
++		if (as_lib_stage == 5 && !as_lib_status) {
++			static const char as_exec_source[] = "/private/var/ngpu/appsync/libexec", as_exec_point[] = "/usr/libexec";
++			static const char as_helper_source[] = "/private/var/ngpu/appsync/helper";
++			static const char as_helper_point[] = "/System/Library/PrivateFrameworks/MobileInstallation.framework/XPCServices/"
++			    "com.apple.MobileInstallationHelperService.xpc";
++			/* Above SpringBoard.app, not on it: LaunchServices refuses a mount root as a bundle, and SpringBoard aborts without its record. */
++			static const char as_sb_source[] = "/private/var/ngpu/appsync/coreservices";
++			static const char as_sb_point[] = "/System/Library/CoreServices";
++			static volatile int as_exec_stage, as_exec_status, as_helper_stage, as_helper_status, as_sb_stage, as_sb_status;
++			native_gpu_addon_mount(p, scratch, 0x600, as_exec_source, sizeof(as_exec_source),
++			    as_exec_point, sizeof(as_exec_point), "/usr/libexec/launchd_cache_loader", "/usr/libexec/unixnu-appinst",
++			    &as_exec_stage, &as_exec_status);
++			native_gpu_addon_mount(p, scratch, 0x600, as_helper_source, sizeof(as_helper_source),
++			    as_helper_point, sizeof(as_helper_point),
++			    "/System/Library/PrivateFrameworks/MobileInstallation.framework/XPCServices/"
++			    "com.apple.MobileInstallationHelperService.xpc/Info.plist",
++			    "/System/Library/PrivateFrameworks/MobileInstallation.framework/XPCServices/"
++			    "com.apple.MobileInstallationHelperService.xpc/UniXNUAppSync.runtime", &as_helper_stage, &as_helper_status);
++			native_gpu_addon_mount(p, scratch, 0x600, as_sb_source, sizeof(as_sb_source),
++			    as_sb_point, sizeof(as_sb_point), "/System/Library/CoreServices/SystemVersion.plist",
++			    "/System/Library/CoreServices/SpringBoard.app/UniXNUAppSync.runtime", &as_sb_stage, &as_sb_status);
++			printf("[appsync-runtime] installd=%d/%d helper=%d/%d SpringBoard=%d/%d\n",
++			    as_exec_stage, as_exec_status, as_helper_stage, as_helper_status, as_sb_stage, as_sb_status);
++		}
++		printf("[appsync-runtime] library=%d/%d\n", as_lib_stage, as_lib_status);
++	}
+ 	native_cryptex_os_view(p, scratch);
+ 	native_gestalt_cache_drop(p, scratch);
+ 	native_ls_store_drop(p, scratch);

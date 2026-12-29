@@ -1,1 +1,317 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gSG9zdCBBU2FuL1VCU2FuIHRlc3RzIGZvciBTTTg1NTAgR1BVIExMQ0MgYWN0aXZhdGlvbiAmIEdCSUYgcm91dGluZyAocGFja2FnZS9HcHVMbGNjLmgpLgojaW5jbHVkZSA8Y3N0ZGlvPgojaW5jbHVkZSA8Y3N0ZGxpYj4KI2luY2x1ZGUgPGNzdGRpbnQ+CiNpbmNsdWRlIDxjc3RyaW5nPgojaW5jbHVkZSA8bWFwPgojaW5jbHVkZSAiLi4vR3B1TGxjYy5oIgoKbmFtZXNwYWNlIHsKaW50IGdGYWlscyA9IDA7CiNkZWZpbmUgQ0hFQ0soY29uZCkgZG8geyBcCiAgICBpZiAoIShjb25kKSkgeyBcCiAgICAgICAgc3RkOjpmcHJpbnRmKHN0ZGVyciwgIkZBSUwgJXM6JWQ6ICVzXG4iLCBfX0ZJTEVfXywgX19MSU5FX18sICNjb25kKTsgXAogICAgICAgICsrZ0ZhaWxzOyBcCiAgICB9IFwKfSB3aGlsZSAoMCkKCnN0cnVjdCBGYWtlSHcgewogICAgc3RkOjptYXA8dWludDY0X3QsIHVpbnQzMl90PiBsbGNjOwogICAgc3RkOjptYXA8dWludDMyX3QsIHVpbnQzMl90PiBncHU7CiAgICB1bnNpZ25lZCBsbGNjUmVhZHMgPSAwLCBsbGNjV3JpdGVzID0gMCwgZ3B1UmVhZHMgPSAwLCBncHVXcml0ZXMgPSAwLCBiYXJyaWVycyA9IDAsIGRlbGF5cyA9IDA7CiAgICAvLyBGYXVsdCBpbmplY3Rpb24ga25vYnMKICAgIGJvb2wgZmFpbEFjdENvbXBsZXRlID0gZmFsc2U7CiAgICB1aW50NjRfdCBjb3JydXB0V3JpdGVBZGRyID0gMDsgLy8gaWYgbm9uLXplcm8sIHdyaXRlcyB0byBicm9hZGNhc3QgZmFpbCB0byBwcm9wYWdhdGUgdG8gdGhpcyBiYW5rIGFkZHIKICAgIHVpbnQzMl90IGNvcnJ1cHRXcml0ZU1hc2sgPSAwOwogICAgYm9vbCBnYmlmUmVhZGJhY2tNaXNtYXRjaCA9IGZhbHNlOwogICAgYm9vbCBnYmlmVW5jbG9ja2VkID0gZmFsc2U7CiAgICB1bnNpZ25lZCBhY3RQb2xsVGlja3NCZWZvcmVEb25lID0gMjsKICAgIHVuc2lnbmVkIGFjdFBvbGxzWzMyXSA9IHt9OwoKICAgIHZvaWQgaW5pdFNtODU1MENvbGQodWludDMyX3QgdmVyc2lvbiA9IDB4MDQwMTAwMDB1LCB1aW50MzJfdCBiYW5rcyA9IDR1KSB7CiAgICAgICAgbGxjYy5jbGVhcigpOwogICAgICAgIGdwdS5jbGVhcigpOwogICAgICAgIGxsY2NSZWFkcyA9IGxsY2NXcml0ZXMgPSBncHVSZWFkcyA9IGdwdVdyaXRlcyA9IGJhcnJpZXJzID0gZGVsYXlzID0gMDsKICAgICAgICBmYWlsQWN0Q29tcGxldGUgPSBmYWxzZTsKICAgICAgICBjb3JydXB0V3JpdGVBZGRyID0gMDsKICAgICAgICBjb3JydXB0V3JpdGVNYXNrID0gMDsKICAgICAgICBnYmlmUmVhZGJhY2tNaXNtYXRjaCA9IGZhbHNlOwogICAgICAgIGdiaWZVbmNsb2NrZWQgPSBmYWxzZTsKICAgICAgICBhY3RQb2xsVGlja3NCZWZvcmVEb25lID0gMjsKICAgICAgICBzdGQ6Om1lbXNldChhY3RQb2xscywgMCwgc2l6ZW9mIGFjdFBvbGxzKTsKCiAgICAgICAgbGxjY1tTSEVOR19MTENDX0JBU0UgKyBTSEVOR19MTENDX0NPTU1PTl9PRkZdID0gdmVyc2lvbjsKICAgICAgICBsbGNjW1NIRU5HX0xMQ0NfQkFTRSArIFNIRU5HX0xMQ0NfQ09NTU9OX09GRiArIDB4Y3VdID0gKGJhbmtzIDw8IDI4KSB8IDB4MDAwMDAwMDR1OwoKICAgICAgICAvLyBQcmUtcG9wdWxhdGUgcmVhbGlzdGljIFNNODU1MCBhY3RpdmUgY2xpZW50cyAoU0NJRCAxIENQVVNTLCBTQ0lEIDE4IE1NVUhXVCwgU0NJRCAzMSBXUkNBQ0hFKS4KICAgICAgICBjb25zdCB1aW50MzJfdCBvdGhlck1hc2sgPSAoMXUgPDwgMSkgfCAoMXUgPDwgMTgpIHwgKDF1IDw8IDMxKTsKICAgICAgICBmb3IgKHVuc2lnbmVkIGIgPSAwOyBiIDw9IFNIRU5HX0xMQ0NfQkFOS1M7ICsrYikgewogICAgICAgICAgICBjb25zdCB1aW50NjRfdCBiYXNlID0gKGIgPCBTSEVOR19MTENDX0JBTktTKQogICAgICAgICAgICAgICAgPyAodWludDY0X3QoU0hFTkdfTExDQ19CQVNFKSArIHVpbnQ2NF90KGIpICogU0hFTkdfTExDQ19CQU5LX1NUUklERSkKICAgICAgICAgICAgICAgIDogdWludDY0X3QoU0hFTkdfTExDQ19CUk9BRENBU1QpOwogICAgICAgICAgICBmb3IgKHVuc2lnbmVkIGogPSAwOyBqIDwgU0hFTkdfTExDQ19CSVRNQVBfUkVHX0NPVU5UOyArK2opIHsKICAgICAgICAgICAgICAgIGNvbnN0IHVpbnQzMl90IHJlZyA9IHNoZW5nX2xsY2NfYml0bWFwX3JlZ3Nbal07CiAgICAgICAgICAgICAgICB1aW50MzJfdCB2YWwgPSAwdTsKICAgICAgICAgICAgICAgIGlmIChyZWcgPT0gU0hFTkdfTExDQ19SRUdfVklDVF9QUklPKSB2YWwgPSBVSU5UMzJfTUFYOyAvLyB2NC4xL3Y1LjAgaGFyZHdhcmUgcmVzZXQgdmFsdWUKICAgICAgICAgICAgICAgIGVsc2UgaWYgKHJlZyA9PSBTSEVOR19MTENDX1JFR19XUlNDX0VOKSB2YWwgPSAoMXUgPDwgMSk7IC8vIENQVVNTIHdyaXRlX3NjaWRfZW49dHJ1ZQogICAgICAgICAgICAgICAgZWxzZSBpZiAocmVnID09IDB4ZjAwdSkgdmFsID0gb3RoZXJNYXNrICYgfigxdSA8PCA5KSAmIH4oMXUgPDwgMTEpOwogICAgICAgICAgICAgICAgbGxjY1tiYXNlICsgU0hFTkdfTExDQ19DRkdfT0ZGICsgcmVnXSA9IHZhbDsKICAgICAgICAgICAgfQogICAgICAgICAgICBmb3IgKHVuc2lnbmVkIHNsaWNlIDoge1NIRU5HX0xMQ0NfU0xJQ0VfR1BVLCBTSEVOR19MTENDX1NMSUNFX0dQVUhUV30pIHsKICAgICAgICAgICAgICAgIGxsY2NbYmFzZSArIFNIRU5HX0xMQ0NfQ0ZHX09GRiArIHNsaWNlICogOHVdID0gMHU7CiAgICAgICAgICAgICAgICBsbGNjW2Jhc2UgKyBTSEVOR19MTENDX0NGR19PRkYgKyA0dSArIHNsaWNlICogOHVdID0gMHU7CiAgICAgICAgICAgICAgICBsbGNjW2Jhc2UgKyBTSEVOR19MTENDX0NGR19PRkYgKyAweDEwMHUgKyBzbGljZSAqIDR1XSA9IDB1OwogICAgICAgICAgICAgICAgbGxjY1tiYXNlICsgdWludDY0X3Qoc2xpY2UpICogU0hFTkdfTExDQ19BQ1RfU1RSSURFICsgNHVdID0gMnU7IC8vIERFQUNUSVZBVEUKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBncHVbU0hFTkdfQTc0MF9HQklGX1NDQUNIRV9DTlRMMF0gPSAweDAwMDAwMDEwdTsKICAgICAgICBncHVbU0hFTkdfQTc0MF9HQklGX1NDQUNIRV9DTlRMMV0gPSAweDAwMDAwMDAwdTsKICAgIH0KCiAgICBzdGF0aWMgaW50IHJkTGxjYyh2b2lkICpjb29raWUsIHVpbnQ2NF90IHBoeXMsIHVpbnQzMl90ICpvdXQpIHsKICAgICAgICBhdXRvICpodyA9IHN0YXRpY19jYXN0PEZha2VIdyAqPihjb29raWUpOwogICAgICAgICsraHctPmxsY2NSZWFkczsKICAgICAgICBhdXRvIGl0ID0gaHctPmxsY2MuZmluZChwaHlzKTsKICAgICAgICBpZiAoaXQgPT0gaHctPmxsY2MuZW5kKCkpIHJldHVybiAtMTsKICAgICAgICAvLyBTaW11bGF0ZSBhc3luY2hyb25vdXMgYWN0aXZhdGlvbiBjb21wbGV0aW5nIGFmdGVyIGFjdFBvbGxUaWNrc0JlZm9yZURvbmUgcG9sbHMuCiAgICAgICAgaWYgKHBoeXMgPj0gU0hFTkdfTExDQ19CQVNFICYmIHBoeXMgPCBTSEVOR19MTENDX0JST0FEQ0FTVCkgewogICAgICAgICAgICBjb25zdCB1aW50NjRfdCBvZmZJbkJhbmsgPSAocGh5cyAtIFNIRU5HX0xMQ0NfQkFTRSkgJSBTSEVOR19MTENDX0JBTktfU1RSSURFOwogICAgICAgICAgICBpZiAoKG9mZkluQmFuayAmIDB4ZmZmdSkgPT0gNHUgJiYgKG9mZkluQmFuayA+PiAxMikgPCAzMnUpIHsKICAgICAgICAgICAgICAgIGNvbnN0IHVuc2lnbmVkIHNsaWNlID0gdW5zaWduZWQob2ZmSW5CYW5rID4+IDEyKTsKICAgICAgICAgICAgICAgIGlmIChody0+YWN0UG9sbHNbc2xpY2VdID4gMHUgJiYgIWh3LT5mYWlsQWN0Q29tcGxldGUpIHsKICAgICAgICAgICAgICAgICAgICBpZiAoaHctPmFjdFBvbGxzW3NsaWNlXSA8PSBody0+YWN0UG9sbFRpY2tzQmVmb3JlRG9uZSAqIFNIRU5HX0xMQ0NfQkFOS1MpIHsKICAgICAgICAgICAgICAgICAgICAgICAgKytody0+YWN0UG9sbHNbc2xpY2VdOwogICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGl0LT5zZWNvbmQgPSAweDExdTsgLy8gQUNUX0NPTVBMRVRFIHwgQUNUSVZBVEUKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgKm91dCA9IGl0LT5zZWNvbmQ7CiAgICAgICAgcmV0dXJuIDA7CiAgICB9CgogICAgc3RhdGljIGludCB3ckxsY2Modm9pZCAqY29va2llLCB1aW50NjRfdCBwaHlzLCB1aW50MzJfdCB2YWwpIHsKICAgICAgICBhdXRvICpodyA9IHN0YXRpY19jYXN0PEZha2VIdyAqPihjb29raWUpOwogICAgICAgICsraHctPmxsY2NXcml0ZXM7CiAgICAgICAgLy8gT25seSBicm9hZGNhc3Qgd3JpdGVzIGFyZSBwZXJtaXR0ZWQuCiAgICAgICAgaWYgKHBoeXMgPCBTSEVOR19MTENDX0JST0FEQ0FTVCB8fCBwaHlzID49IFNIRU5HX0xMQ0NfQlJPQURDQVNUICsgMHgyMDAwMDB1KSByZXR1cm4gLTE7CiAgICAgICAgY29uc3QgdWludDY0X3Qgb2ZmID0gcGh5cyAtIFNIRU5HX0xMQ0NfQlJPQURDQVNUOwogICAgICAgIGh3LT5sbGNjW3BoeXNdID0gdmFsOwogICAgICAgIC8vIFByb3BhZ2F0ZSBicm9hZGNhc3Qgd3JpdGUgdG8gYWxsIDQgYmFua3MuCiAgICAgICAgZm9yICh1bnNpZ25lZCBiID0gMDsgYiA8IFNIRU5HX0xMQ0NfQkFOS1M7ICsrYikgewogICAgICAgICAgICBjb25zdCB1aW50NjRfdCBiYW5rQWRkciA9IHVpbnQ2NF90KFNIRU5HX0xMQ0NfQkFTRSkgKyB1aW50NjRfdChiKSAqIFNIRU5HX0xMQ0NfQkFOS19TVFJJREUgKyBvZmY7CiAgICAgICAgICAgIGlmIChody0+Y29ycnVwdFdyaXRlQWRkciAmJiBiYW5rQWRkciA9PSBody0+Y29ycnVwdFdyaXRlQWRkcikgewogICAgICAgICAgICAgICAgaHctPmxsY2NbYmFua0FkZHJdID0gdmFsIF4gaHctPmNvcnJ1cHRXcml0ZU1hc2s7CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBody0+bGxjY1tiYW5rQWRkcl0gPSB2YWw7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgLy8gSGFuZGxlIEFDVF9DVFJMIC8gQUNUX0NMRUFSIHRyYW5zaXRpb25zLgogICAgICAgIGlmIChvZmYgPCAzMnUgKiBTSEVOR19MTENDX0FDVF9TVFJJREUpIHsKICAgICAgICAgICAgY29uc3QgdW5zaWduZWQgc2xpY2UgPSB1bnNpZ25lZChvZmYgPj4gMTIpOwogICAgICAgICAgICBjb25zdCB1bnNpZ25lZCByZWcgPSB1bnNpZ25lZChvZmYgJiAweGZmZnUpOwogICAgICAgICAgICBpZiAocmVnID09IDB1ICYmIHZhbCA9PSAydSkgewogICAgICAgICAgICAgICAgaHctPmFjdFBvbGxzW3NsaWNlXSA9IDF1OyAvLyBhcm0gY29tcGxldGlvbiBjb3VudGRvd24gYWZ0ZXIgZmFsbGluZyBlZGdlIG9mIHRyaWdnZXIKICAgICAgICAgICAgfSBlbHNlIGlmIChyZWcgPT0gOHUgJiYgdmFsID09IDF1KSB7CiAgICAgICAgICAgICAgICBmb3IgKHVuc2lnbmVkIGIgPSAwOyBiIDwgU0hFTkdfTExDQ19CQU5LUzsgKytiKSB7CiAgICAgICAgICAgICAgICAgICAgY29uc3QgdWludDY0X3Qgc3RBZGRyID0gdWludDY0X3QoU0hFTkdfTExDQ19CQVNFKSArIHVpbnQ2NF90KGIpICogU0hFTkdfTExDQ19CQU5LX1NUUklERSArCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdWludDY0X3Qoc2xpY2UpICogU0hFTkdfTExDQ19BQ1RfU1RSSURFICsgNHU7CiAgICAgICAgICAgICAgICAgICAgaHctPmxsY2Nbc3RBZGRyXSAmPSB+MHgxMHU7IC8vIGNsZWFyIEFDVF9DT01QTEVURSwga2VlcCBBQ1RJVkFURSAoMSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGh3LT5hY3RQb2xsc1tzbGljZV0gPSAwdTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gMDsKICAgIH0KCiAgICBzdGF0aWMgaW50IHJkR3B1KHZvaWQgKmNvb2tpZSwgdWludDMyX3QgcmVnLCB1aW50MzJfdCAqb3V0KSB7CiAgICAgICAgYXV0byAqaHcgPSBzdGF0aWNfY2FzdDxGYWtlSHcgKj4oY29va2llKTsKICAgICAgICArK2h3LT5ncHVSZWFkczsKICAgICAgICBpZiAoaHctPmdiaWZVbmNsb2NrZWQpIHsgKm91dCA9IFVJTlQzMl9NQVg7IHJldHVybiAwOyB9CiAgICAgICAgKm91dCA9IGh3LT5ncHVbcmVnXTsKICAgICAgICByZXR1cm4gMDsKICAgIH0KCiAgICBzdGF0aWMgaW50IHdyR3B1KHZvaWQgKmNvb2tpZSwgdWludDMyX3QgcmVnLCB1aW50MzJfdCB2YWwpIHsKICAgICAgICBhdXRvICpodyA9IHN0YXRpY19jYXN0PEZha2VIdyAqPihjb29raWUpOwogICAgICAgICsraHctPmdwdVdyaXRlczsKICAgICAgICBpZiAoaHctPmdiaWZSZWFkYmFja01pc21hdGNoICYmIHJlZyA9PSBTSEVOR19BNzQwX0dCSUZfU0NBQ0hFX0NOVEwwICYmIHZhbCA9PSBzaGVuZ19ncHVfbGxjY19nYmlmX3JvdXRlMCg5KSkgewogICAgICAgICAgICBody0+Z3B1W3JlZ10gPSB2YWwgXiAweDQwMHU7IC8vIHNpbXVsYXRlIGJyb2tlbiB3cml0ZQogICAgICAgICAgICByZXR1cm4gMDsKICAgICAgICB9CiAgICAgICAgaHctPmdwdVtyZWddID0gdmFsOwogICAgICAgIHJldHVybiAwOwogICAgfQoKICAgIHN0YXRpYyB2b2lkIGJhcnJpZXIodm9pZCAqY29va2llKSB7ICsrc3RhdGljX2Nhc3Q8RmFrZUh3ICo+KGNvb2tpZSktPmJhcnJpZXJzOyB9CiAgICBzdGF0aWMgdm9pZCBkZWxheVVzKHZvaWQgKmNvb2tpZSwgdW5zaWduZWQpIHsgKytzdGF0aWNfY2FzdDxGYWtlSHcgKj4oY29va2llKS0+ZGVsYXlzOyB9CgogICAgU2hlbmdHcHVMbGNjSW8gaW8oKSB7CiAgICAgICAgcmV0dXJuIHt0aGlzLCByZExsY2MsIHdyTGxjYywgcmRHcHUsIHdyR3B1LCBiYXJyaWVyLCBkZWxheVVzfTsKICAgIH0KfTsKCnZvaWQgdGVzdFJlZ2lzdGVyTWF0aEFuZFZlcnNpb25DaGVja3MoKSB7CiAgICAvLyBTTTg1NTAgc204NTUwX2RhdGEgZXhhY3QgdmFsdWVzIHZlcmlmaWVkIGFnYWluc3QgTGludXggbGxjYy1xY29tLmMgJiBhNnh4X2dwdS5jLgogICAgQ0hFQ0soc2hlbmdfZ3B1X2xsY2NfYXR0cjEoMzA5NnUsIGZhbHNlKSA9PSAweDMwNjAwMDEwdSk7CiAgICBDSEVDSyhzaGVuZ19ncHVfbGxjY19hdHRyMSg1MTJ1LCB0cnVlKSA9PSAweDA4MDAwMDE4dSk7CiAgICBDSEVDSyhzaGVuZ19ncHVfbGxjY19nYmlmX3JvdXRlMCg5dSkgPT0gMHgyNTAwdSk7CiAgICBDSEVDSyhzaGVuZ19ncHVfbGxjY19nYmlmX3JvdXRlMSg5dSkgPT0gMHgxMjk0YTUyOXUpOwoKICAgIC8vIEJpdG1hcCB3YW50ZWQgYml0czogU0NJRCA5IHNldHMgMHhmMjAgKHdyaXRlX3NjaWRfZW4pICYgMHhmMmMgKHdyaXRlX3NjaWRfY2FjaGVhYmxlX2VuKSwgY2xlYXJzIG90aGVycy4KICAgIGNvbnN0IHVpbnQzMl90IHNlZWQgPSAoMXUgPDwgMSkgfCAoMXUgPDwgOSkgfCAoMXUgPDwgMTEpIHwgKDF1IDw8IDE4KTsKICAgIENIRUNLKHNoZW5nX2dwdV9sbGNjX2JpdG1hcF93YW50KFNIRU5HX0xMQ0NfUkVHX1dSU0NfRU4sICgxdSA8PCAxKSwgOXUsIGZhbHNlKSA9PSAoKDF1IDw8IDEpIHwgKDF1IDw8IDkpKSk7CiAgICBDSEVDSyhzaGVuZ19ncHVfbGxjY19iaXRtYXBfd2FudChTSEVOR19MTENDX1JFR19XUlNDX0NBQ0hfRU4sIDB1LCA5dSwgZmFsc2UpID09ICgxdSA8PCA5KSk7CiAgICBDSEVDSyhzaGVuZ19ncHVfbGxjY19iaXRtYXBfd2FudChTSEVOR19MTENDX1JFR19WSUNUX1BSSU8sIFVJTlQzMl9NQVgsIDl1LCBmYWxzZSkgPT0gKFVJTlQzMl9NQVggJiB+KDF1IDw8IDkpKSk7CiAgICBDSEVDSyhzaGVuZ19ncHVfbGxjY19iaXRtYXBfd2FudCgweGYwMHUsIHNlZWQsIDl1LCBmYWxzZSkgPT0gKHNlZWQgJiB+KDF1IDw8IDkpKSk7CiAgICAvLyBTQ0lEIDExIChIVFcpOiBjbGVhcnMgYml0IDExIGluIEFMTCAxMSBiaXRtYXAgcmVncywgbmV2ZXIgdG91Y2hlcyBTQ0lEIDEvOS8xOC4KICAgIENIRUNLKHNoZW5nX2dwdV9sbGNjX2JpdG1hcF93YW50KFNIRU5HX0xMQ0NfUkVHX1dSU0NfRU4sIHNlZWQsIDExdSwgdHJ1ZSkgPT0gKHNlZWQgJiB+KDF1IDw8IDExKSkpOwogICAgQ0hFQ0soc2hlbmdfZ3B1X2xsY2NfYml0bWFwX3dhbnQoU0hFTkdfTExDQ19SRUdfV1JTQ19DQUNIX0VOLCBzZWVkLCAxMXUsIHRydWUpID09IChzZWVkICYgfigxdSA8PCAxMSkpKTsKCiAgICAvLyBWZXJzaW9uIGNoZWNrczogdjQuMS4udjUueCB3aXRoIDQgYmFua3MgYWNjZXB0ZWQ7IG9sZGVyLCB2NiwgYmFkIGJhbmsgY291bnRzLCBhbmQgMHhmZmZmZmZmZiByZWplY3RlZC4KICAgIENIRUNLKHNoZW5nX2dwdV9sbGNjX3ZlcnNpb25fc3VwcG9ydGVkKDB4MDQwMTAwMDB1LCA0dSkpOwogICAgQ0hFQ0soc2hlbmdfZ3B1X2xsY2NfdmVyc2lvbl9zdXBwb3J0ZWQoMHgwNDAxMDAwMXUsIDR1KSk7CiAgICBDSEVDSyhzaGVuZ19ncHVfbGxjY192ZXJzaW9uX3N1cHBvcnRlZCgweDA1MDAwMDAwdSwgNHUpKTsKICAgIENIRUNLKCFzaGVuZ19ncHVfbGxjY192ZXJzaW9uX3N1cHBvcnRlZCgweDA0MDAwMDAwdSwgNHUpKTsKICAgIENIRUNLKCFzaGVuZ19ncHVfbGxjY192ZXJzaW9uX3N1cHBvcnRlZCgweDAyMDEwMDAwdSwgNHUpKTsKICAgIENIRUNLKCFzaGVuZ19ncHVfbGxjY192ZXJzaW9uX3N1cHBvcnRlZCgweDA2MDAwMDAwdSwgNHUpKTsKICAgIENIRUNLKCFzaGVuZ19ncHVfbGxjY192ZXJzaW9uX3N1cHBvcnRlZChVSU5UMzJfTUFYLCA0dSkpOwogICAgQ0hFQ0soIXNoZW5nX2dwdV9sbGNjX3ZlcnNpb25fc3VwcG9ydGVkKDB4MDQwMTAwMDB1LCAydSkpOwogICAgQ0hFQ0soIXNoZW5nX2dwdV9sbGNjX3ZlcnNpb25fc3VwcG9ydGVkKDB4MDQwMTAwMDB1LCAwdSkpOwp9Cgp2b2lkIHRlc3RTbTg1NTBDb2xkQnJpbmd1cEFuZFJlc3RhcnQoKSB7CiAgICBGYWtlSHcgaHc7CiAgICBody5pbml0U204NTUwQ29sZCgweDA0MDEwMDAwdSwgNHUpOwogICAgU2hlbmdHcHVMbGNjU2xpY2VTdGF0ZSBncHVTID0ge30sIGh0d1MgPSB7fTsKICAgIHVpbnQzMl90IHJlcHJvZ3JhbXMgPSAwOwogICAgdm9sYXRpbGUgdWludDMyX3QgdGVsW1NIRU5HX0xMQ0NfVEVMX0NPVU5UXSA9IHt9OwogICAgY29uc3QgYXV0byBpbyA9IGh3LmlvKCk7CgogICAgLy8gMS4gRGlzYWJsZWQgYm9vdC1hcmcgKGdwdS1sbGNjPTApOiB0b3VjaGVzIHplcm8gTU1JTyByZWdpc3RlcnMuCiAgICBzaGVuZ19ncHVfbGxjY19jb25maWd1cmUoJmlvLCBmYWxzZSwgJmdwdVMsICZodHdTLCAmcmVwcm9ncmFtcywgdGVsKTsKICAgIENIRUNLKGh3LmxsY2NSZWFkcyA9PSAwICYmIGh3LmxsY2NXcml0ZXMgPT0gMCAmJiBody5ncHVSZWFkcyA9PSAwICYmIGh3LmdwdVdyaXRlcyA9PSAwKTsKICAgIENIRUNLKHRlbFtTSEVOR19MTENDX1RFTF9FTkFCTEVEXSA9PSAwdSAmJiB0ZWxbU0hFTkdfTExDQ19URUxfR1BVX1NUQUdFXSA9PSAwdSAmJiB0ZWxbU0hFTkdfTExDQ19URUxfSFRXX1NUQUdFXSA9PSAwdSk7CgogICAgLy8gMi4gQ29sZCBicmluZy11cCBvbiBTTTg1NTAgdjQuMSAoNCBiYW5rcyk6IGFjdGl2YXRlcyBTQ0lEIDkgKDMwOTYgS2lCKSwgcHJvZ3JhbXMgR0JJRiwgYWN0aXZhdGVzIFNDSUQgMTEgKDUxMiBLaUIpLgogICAgc2hlbmdfZ3B1X2xsY2NfY29uZmlndXJlKCZpbywgdHJ1ZSwgJmdwdVMsICZodHdTLCAmcmVwcm9ncmFtcywgdGVsKTsKICAgIENIRUNLKGdwdVMuc3RhZ2UgPT0gNHUgJiYgaHR3Uy5zdGFnZSA9PSAzdSAmJiByZXByb2dyYW1zID09IDF1KTsKICAgIENIRUNLKHRlbFtTSEVOR19MTENDX1RFTF9FTkFCTEVEXSA9PSAxdSk7CiAgICBDSEVDSyh0ZWxbU0hFTkdfTExDQ19URUxfR1BVX1NUQUdFXSA9PSA0dSAmJiB0ZWxbU0hFTkdfTExDQ19URUxfSFRXX1NUQUdFXSA9PSAzdSk7CiAgICBDSEVDSyh0ZWxbU0hFTkdfTExDQ19URUxfUkVQUk9HUkFNU10gPT0gMXUpOwogICAgQ0hFQ0sodGVsW1NIRU5HX0xMQ0NfVEVMX1ZFUlNJT05dID09IDB4MDQwMTAwMDB1ICYmIHRlbFtTSEVOR19MTENDX1RFTF9CQU5LU10gPT0gNHUpOwogICAgQ0hFQ0sodGVsW1NIRU5HX0xMQ0NfVEVMX1JPVVRFMF0gPT0gMHgyNTAwdSAmJiB0ZWxbU0hFTkdfTExDQ19URUxfUk9VVEUxXSA9PSAweDEyOTRhNTI5dSk7CiAgICBDSEVDSyh0ZWxbU0hFTkdfTExDQ19URUxfR1BVX0JFRk9SRV0gPT0gMnUgJiYgdGVsW1NIRU5HX0xMQ0NfVEVMX0dQVV9BRlRFUl0gPT0gMHgxMXUpOwogICAgQ0hFQ0sodGVsW1NIRU5HX0xMQ0NfVEVMX0hUV19CRUZPUkVdID09IDJ1ICYmIHRlbFtTSEVOR19MTENDX1RFTF9IVFdfQUZURVJdID09IDB4MTF1KTsKICAgIENIRUNLKHRlbFtTSEVOR19MTENDX1RFTF9GQUlMX0JBTktdID09IDB1ICYmIHRlbFtTSEVOR19MTENDX1RFTF9GQUlMX09GRl0gPT0gMHUgJiYgdGVsW1NIRU5HX0xMQ0NfVEVMX0ZBSUxfT0JTXSA9PSAwdSk7CgogICAgLy8gVmVyaWZ5IGFsbCA0IGJhbmtzIGhhdmUgZXhhY3QgU004NTUwIGF0dHJpYnV0ZXMgYW5kIHByZXNlcnZlZCBDUFVTUy9NTVVIV1QvV1JDQUNIRSBiaXRzIQogICAgY29uc3QgdWludDMyX3Qgb3RoZXJNYXNrID0gKDF1IDw8IDEpIHwgKDF1IDw8IDE4KSB8ICgxdSA8PCAzMSk7CiAgICBmb3IgKHVuc2lnbmVkIGIgPSAwOyBiIDwgU0hFTkdfTExDQ19CQU5LUzsgKytiKSB7CiAgICAgICAgY29uc3QgdWludDY0X3QgYmFzZSA9IHVpbnQ2NF90KFNIRU5HX0xMQ0NfQkFTRSkgKyB1aW50NjRfdChiKSAqIFNIRU5HX0xMQ0NfQkFOS19TVFJJREU7CiAgICAgICAgQ0hFQ0soaHcubGxjY1tiYXNlICsgU0hFTkdfTExDQ19DRkdfT0ZGICsgNHUgKyA5dSAqIDh1XSA9PSAweDMwNjAwMDEwdSk7CiAgICAgICAgQ0hFQ0soaHcubGxjY1tiYXNlICsgU0hFTkdfTExDQ19DRkdfT0ZGICsgMHgxMDB1ICsgOXUgKiA0dV0gPT0gMHgwMGZmZmZmZnUpOwogICAgICAgIENIRUNLKGh3LmxsY2NbYmFzZSArIFNIRU5HX0xMQ0NfQ0ZHX09GRiArIDR1ICsgMTF1ICogOHVdID09IDB4MDgwMDAwMTh1KTsKICAgICAgICBDSEVDSyhody5sbGNjW2Jhc2UgKyBTSEVOR19MTENDX0NGR19PRkYgKyAweDEwMHUgKyAxMXUgKiA0dV0gPT0gMHgwMGZmZmZmZnUpOwogICAgICAgIENIRUNLKGh3LmxsY2NbYmFzZSArIFNIRU5HX0xMQ0NfQ0ZHX09GRiArIFNIRU5HX0xMQ0NfUkVHX1dSU0NfRU5dID09ICgoMXUgPDwgMSkgfCAoMXUgPDwgOSkpKTsKICAgICAgICBDSEVDSyhody5sbGNjW2Jhc2UgKyBTSEVOR19MTENDX0NGR19PRkYgKyBTSEVOR19MTENDX1JFR19XUlNDX0NBQ0hfRU5dID09ICgxdSA8PCA5KSk7CiAgICAgICAgQ0hFQ0soaHcubGxjY1tiYXNlICsgU0hFTkdfTExDQ19DRkdfT0ZGICsgU0hFTkdfTExDQ19SRUdfVklDVF9QUklPXSA9PSAoVUlOVDMyX01BWCAmIH4oMXUgPDwgOSkgJiB+KDF1IDw8IDExKSkpOwogICAgICAgIENIRUNLKGh3LmxsY2NbYmFzZSArIFNIRU5HX0xMQ0NfQ0ZHX09GRiArIDB4ZjAwdV0gPT0gb3RoZXJNYXNrKTsKICAgICAgICBDSEVDSyhody5sbGNjW2Jhc2UgKyA5dSAqIFNIRU5HX0xMQ0NfQUNUX1NUUklERSArIDR1XSA9PSAxdSk7ICAvLyBBQ1RJVkFURSBzZXQsIEFDVF9DT01QTEVURSBjbGVhcmVkCiAgICAgICAgQ0hFQ0soaHcubGxjY1tiYXNlICsgMTF1ICogU0hFTkdfTExDQ19BQ1RfU1RSSURFICsgNHVdID09IDF1KTsKICAgIH0KCiAgICAvLyAzLiBJZGVtcG90ZW50IHJlLWNvbmZpZ3VyZSB3aGVuIHNsaWNlcyBhbHJlYWR5IGFjdGl2ZTogemVybyBuZXcgTExDQyB3cml0ZXMsIEdCSUYgcmUtcHJvZ3JhbW1lZCBjbGVhbmx5LgogICAgY29uc3QgdW5zaWduZWQgbGxjY1dyaXRlc0FmdGVyQ29sZCA9IGh3LmxsY2NXcml0ZXM7CiAgICBzaGVuZ19ncHVfbGxjY19jb25maWd1cmUoJmlvLCB0cnVlLCAmZ3B1UywgJmh0d1MsICZyZXByb2dyYW1zLCB0ZWwpOwogICAgQ0hFQ0soaHcubGxjY1dyaXRlcyA9PSBsbGNjV3JpdGVzQWZ0ZXJDb2xkKTsKICAgIENIRUNLKGdwdVMuc3RhZ2UgPT0gNHUgJiYgaHR3Uy5zdGFnZSA9PSAzdSAmJiByZXByb2dyYW1zID09IDJ1KTsKCiAgICAvLyA0LiBGYXN0IHJlc3RhcnQgcGF0aCBhZnRlciBSQkJNX1NXX1JFU0VUX0NNRCB6ZXJvZXMgR0JJRl9TQ0FDSEVfQ05UTDAvMTogcmVzdG9yZXMgcm91dGluZyB3aXRoIDAgTExDQyBNTUlPIQogICAgaHcuZ3B1W1NIRU5HX0E3NDBfR0JJRl9TQ0FDSEVfQ05UTDBdID0gMHU7CiAgICBody5ncHVbU0hFTkdfQTc0MF9HQklGX1NDQUNIRV9DTlRMMV0gPSAwdTsKICAgIGNvbnN0IHVuc2lnbmVkIGxsY2NSZWFkc0JlZm9yZVJlc3RhcnQgPSBody5sbGNjUmVhZHM7CiAgICBjb25zdCB1bnNpZ25lZCBsbGNjV3JpdGVzQmVmb3JlUmVzdGFydCA9IGh3LmxsY2NXcml0ZXM7CiAgICBDSEVDSyhzaGVuZ19ncHVfbGxjY19yZXByb2dyYW1fb25fcmVzdGFydCgmaW8sIHRydWUsICZncHVTLCAmaHR3UywgJnJlcHJvZ3JhbXMsIHRlbCkpOwogICAgQ0hFQ0soaHcubGxjY1JlYWRzID09IGxsY2NSZWFkc0JlZm9yZVJlc3RhcnQgJiYgaHcubGxjY1dyaXRlcyA9PSBsbGNjV3JpdGVzQmVmb3JlUmVzdGFydCk7CiAgICBDSEVDSyhody5ncHVbU0hFTkdfQTc0MF9HQklGX1NDQUNIRV9DTlRMMF0gPT0gMHgyNTAwdSAmJiBody5ncHVbU0hFTkdfQTc0MF9HQklGX1NDQUNIRV9DTlRMMV0gPT0gMHgxMjk0YTUyOXUpOwogICAgQ0hFQ0socmVwcm9ncmFtcyA9PSAzdSAmJiB0ZWxbU0hFTkdfTExDQ19URUxfUkVQUk9HUkFNU10gPT0gM3UgJiYgdGVsW1NIRU5HX0xMQ0NfVEVMX0dQVV9TVEFHRV0gPT0gNHUpOwp9Cgp2b2lkIHRlc3RGYWlsU2FmZUFuZFJvbGxiYWNrKCkgewogICAgRmFrZUh3IGh3OwogICAgU2hlbmdHcHVMbGNjU2xpY2VTdGF0ZSBncHVTID0ge30sIGh0d1MgPSB7fTsKICAgIHVpbnQzMl90IHJlcHJvZ3JhbXMgPSAwOwogICAgdm9sYXRpbGUgdWludDMyX3QgdGVsW1NIRU5HX0xMQ0NfVEVMX0NPVU5UXSA9IHt9OwogICAgY29uc3QgYXV0byBpbyA9IGh3LmlvKCk7CgogICAgLy8gMS4gVW5zdXBwb3J0ZWQgSFcgdmVyc2lvbiAodjYuMC4wLjApIC0+IGJhaWxzIGF0IHN0YWdlIDEgd2l0aCBaRVJPIHdyaXRlcyBhbmQgWkVSTyBHQklGIHRvdWNoZXMuCiAgICBody5pbml0U204NTUwQ29sZCgweDA2MDAwMDAwdSwgNHUpOwogICAgc2hlbmdfZ3B1X2xsY2NfY29uZmlndXJlKCZpbywgdHJ1ZSwgJmdwdVMsICZodHdTLCAmcmVwcm9ncmFtcywgdGVsKTsKICAgIENIRUNLKGdwdVMuc3RhZ2UgPT0gMXUgJiYgaHR3Uy5zdGFnZSA9PSAwdSAmJiBody5sbGNjV3JpdGVzID09IDAgJiYgaHcuZ3B1V3JpdGVzID09IDApOwogICAgQ0hFQ0sodGVsW1NIRU5HX0xMQ0NfVEVMX1ZFUlNJT05dID09IDB4MDYwMDAwMDB1ICYmIHRlbFtTSEVOR19MTENDX1RFTF9GQUlMX09CU10gPT0gMHgwNjAwMDAwMHUpOwoKICAgIC8vIDIuIEJhbmstdG8tYmFuayBiaXRtYXAgbWlzbWF0Y2ggLT4gYmFpbHMgYmVmb3JlIEFOWSB3cml0ZS4KICAgIGh3LmluaXRTbTg1NTBDb2xkKCk7CiAgICBody5sbGNjW1NIRU5HX0xMQ0NfQkFTRSArIDJ1ICogU0hFTkdfTExDQ19CQU5LX1NUUklERSArIFNIRU5HX0xMQ0NfQ0ZHX09GRiArIDB4ZjEwdV0gPSAweDEwMHU7CiAgICBzaGVuZ19ncHVfbGxjY19jb25maWd1cmUoJmlvLCB0cnVlLCAmZ3B1UywgJmh0d1MsICZyZXByb2dyYW1zLCB0ZWwpOwogICAgQ0hFQ0soZ3B1Uy5zdGFnZSA9PSAxdSAmJiBody5sbGNjV3JpdGVzID09IDAgJiYgaHcuZ3B1V3JpdGVzID09IDApOwogICAgQ0hFQ0sodGVsW1NIRU5HX0xMQ0NfVEVMX0ZBSUxfQkFOS10gPT0gMnUgJiYgdGVsW1NIRU5HX0xMQ0NfVEVMX0ZBSUxfT0ZGXSA9PSAweGYxMHUpOwoKICAgIC8vIDMuIEJyb2FkY2FzdCByZWdpc3RlciBtaXNtYXRjaCAtPiBiYWlscyBiZWZvcmUgQU5ZIHdyaXRlLgogICAgaHcuaW5pdFNtODU1MENvbGQoKTsKICAgIGh3LmxsY2NbU0hFTkdfTExDQ19CUk9BRENBU1QgKyBTSEVOR19MTENDX0NGR19PRkYgKyBTSEVOR19MTENDX1JFR19XUlNDX0VOXSA9IDB1OwogICAgc2hlbmdfZ3B1X2xsY2NfY29uZmlndXJlKCZpbywgdHJ1ZSwgJmdwdVMsICZodHdTLCAmcmVwcm9ncmFtcywgdGVsKTsKICAgIENIRUNLKGdwdVMuc3RhZ2UgPT0gMXUgJiYgaHcubGxjY1dyaXRlcyA9PSAwICYmIGh3LmdwdVdyaXRlcyA9PSAwKTsKICAgIENIRUNLKHRlbFtTSEVOR19MTENDX1RFTF9GQUlMX0JBTktdID09IFNIRU5HX0xMQ0NfRkFJTF9TUkNfQlJPQURDQVNUKTsKCiAgICAvLyA0LiBXcml0ZSByZWFkYmFjayBmYWlsdXJlIG9uIGJhbmsgMyAtPiBmdWxsIHJvbGxiYWNrIG9mIEFUVFIxLCBBVFRSMiwgYW5kIGJpdG1hcHM7IG5ldmVyIGFjdGl2YXRlcyBvciB0b3VjaGVzIEdCSUYhCiAgICBody5pbml0U204NTUwQ29sZCgpOwogICAgaHcuY29ycnVwdFdyaXRlQWRkciA9IFNIRU5HX0xMQ0NfQkFTRSArIDN1ICogU0hFTkdfTExDQ19CQU5LX1NUUklERSArIFNIRU5HX0xMQ0NfQ0ZHX09GRiArIFNIRU5HX0xMQ0NfUkVHX1dSU0NfQ0FDSF9FTjsKICAgIGh3LmNvcnJ1cHRXcml0ZU1hc2sgPSAoMXUgPDwgOSk7CiAgICBzaGVuZ19ncHVfbGxjY19jb25maWd1cmUoJmlvLCB0cnVlLCAmZ3B1UywgJmh0d1MsICZyZXByb2dyYW1zLCB0ZWwpOwogICAgQ0hFQ0soZ3B1Uy5zdGFnZSA9PSAxdSAmJiBody5ncHVXcml0ZXMgPT0gMCk7CiAgICBDSEVDSyh0ZWxbU0hFTkdfTExDQ19URUxfRkFJTF9CQU5LXSA9PSAzdSAmJiB0ZWxbU0hFTkdfTExDQ19URUxfRkFJTF9PRkZdID09IFNIRU5HX0xMQ0NfUkVHX1dSU0NfQ0FDSF9FTik7CiAgICAvLyBWZXJpZnkgYmFuayAwIHJvbGxlZCBiYWNrIGNsZWFubHkgdG8gb3JpZ2luYWwgdmFsdWVzIQogICAgQ0hFQ0soaHcubGxjY1tTSEVOR19MTENDX0JBU0UgKyBTSEVOR19MTENDX0NGR19PRkYgKyA0dSArIDl1ICogOHVdID09IDB1KTsKICAgIENIRUNLKGh3LmxsY2NbU0hFTkdfTExDQ19CQVNFICsgU0hFTkdfTExDQ19DRkdfT0ZGICsgMHgxMDB1ICsgOXUgKiA0dV0gPT0gMHUpOwogICAgQ0hFQ0soaHcubGxjY1tTSEVOR19MTENDX0JBU0UgKyBTSEVOR19MTENDX0NGR19PRkYgKyBTSEVOR19MTENDX1JFR19XUlNDX0VOXSA9PSAoMXUgPDwgMSkpOwogICAgQ0hFQ0soaHcubGxjY1tTSEVOR19MTENDX0JBU0UgKyBTSEVOR19MTENDX0NGR19PRkYgKyBTSEVOR19MTENDX1JFR19XUlNDX0NBQ0hfRU5dID09IDB1KTsKICAgIENIRUNLKGh3LmxsY2NbU0hFTkdfTExDQ19CQVNFICsgU0hFTkdfTExDQ19DRkdfT0ZGICsgU0hFTkdfTExDQ19SRUdfVklDVF9QUklPXSA9PSBVSU5UMzJfTUFYKTsKCiAgICAvLyA1LiBBY3RpdmF0aW9uIHBvbGwgdGltZW91dCAtPiBzdG9wcyBhdCBzdGFnZSAyLCBuZXZlciB3cml0ZXMgR0JJRiEKICAgIGh3LmluaXRTbTg1NTBDb2xkKCk7CiAgICBody5mYWlsQWN0Q29tcGxldGUgPSB0cnVlOwogICAgc2hlbmdfZ3B1X2xsY2NfY29uZmlndXJlKCZpbywgdHJ1ZSwgJmdwdVMsICZodHdTLCAmcmVwcm9ncmFtcywgdGVsKTsKICAgIENIRUNLKGdwdVMuc3RhZ2UgPT0gMnUgJiYgaHR3Uy5zdGFnZSA9PSAwdSAmJiBody5ncHVXcml0ZXMgPT0gMCAmJiBody5kZWxheXMgPT0gU0hFTkdfTExDQ19BQ1RfUE9MTF9VUyk7CgogICAgLy8gNi4gR0JJRiByZWFkYmFjayBtaXNtYXRjaCAtPiByZXN0b3JlcyBwcmV2aW91cyBDTlRMMC9DTlRMMSwgc3RvcHMgYXQgc3RhZ2UgMywgc2tpcHMgSFRXIQogICAgaHcuaW5pdFNtODU1MENvbGQoKTsKICAgIGh3LmdiaWZSZWFkYmFja01pc21hdGNoID0gdHJ1ZTsKICAgIHNoZW5nX2dwdV9sbGNjX2NvbmZpZ3VyZSgmaW8sIHRydWUsICZncHVTLCAmaHR3UywgJnJlcHJvZ3JhbXMsIHRlbCk7CiAgICBDSEVDSyhncHVTLnN0YWdlID09IDN1ICYmIGh0d1Muc3RhZ2UgPT0gMHUpOwogICAgQ0hFQ0soaHcuZ3B1W1NIRU5HX0E3NDBfR0JJRl9TQ0FDSEVfQ05UTDBdID09IDB4MDAwMDAwMTB1KTsKICAgIENIRUNLKGh3LmdwdVtTSEVOR19BNzQwX0dCSUZfU0NBQ0hFX0NOVEwxXSA9PSAweDAwMDAwMDAwdSk7CiAgICBDSEVDSyh0ZWxbU0hFTkdfTExDQ19URUxfRkFJTF9CQU5LXSA9PSBTSEVOR19MTENDX0ZBSUxfU1JDX0dCSUYpOwoKICAgIC8vIDcuIEdCSUYgdW5jbG9ja2VkIChyZWFkcyAweGZmZmZmZmZmKSAtPiBhYm9ydHMgY2xlYW5seSB3aXRob3V0IHdyaXRpbmcgR0JJRiEKICAgIGh3LmluaXRTbTg1NTBDb2xkKCk7CiAgICBody5nYmlmVW5jbG9ja2VkID0gdHJ1ZTsKICAgIHNoZW5nX2dwdV9sbGNjX2NvbmZpZ3VyZSgmaW8sIHRydWUsICZncHVTLCAmaHR3UywgJnJlcHJvZ3JhbXMsIHRlbCk7CiAgICBDSEVDSyhncHVTLnN0YWdlID09IDN1ICYmIGh0d1Muc3RhZ2UgPT0gMHUgJiYgaHcuZ3B1V3JpdGVzID09IDApOwp9Cn0gLy8gbmFtZXNwYWNlCgppbnQgbWFpbigpIHsKICAgIHRlc3RSZWdpc3Rlck1hdGhBbmRWZXJzaW9uQ2hlY2tzKCk7CiAgICB0ZXN0U204NTUwQ29sZEJyaW5ndXBBbmRSZXN0YXJ0KCk7CiAgICB0ZXN0RmFpbFNhZmVBbmRSb2xsYmFjaygpOwogICAgaWYgKGdGYWlscykgewogICAgICAgIHN0ZDo6ZnByaW50ZihzdGRlcnIsICJncHVfbGxjY19ob3N0OiAlZCBmYWlsdXJlc1xuIiwgZ0ZhaWxzKTsKICAgICAgICByZXR1cm4gMTsKICAgIH0KICAgIHN0ZDo6cHJpbnRmKCJQQVNTOiBncHVfbGxjY19ob3N0IChTTTg1NTAgdjQuMSBTQ0lEIDkvMTEgbWF0aCwgYnJpbmctdXAsIHJlc3RhcnQsIGZhaWwtc2FmZSAmIHJvbGxiYWNrKVxuIik7CiAgICByZXR1cm4gMDsKfQo=
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Host ASan/UBSan tests for SM8550 GPU LLCC activation & GBIF routing (package/GpuLlcc.h).
+#include <cstdio>
+#include <cstdlib>
+#include <cstdint>
+#include <cstring>
+#include <map>
+#include "../GpuLlcc.h"
+
+namespace {
+int gFails = 0;
+#define CHECK(cond) do { \
+    if (!(cond)) { \
+        std::fprintf(stderr, "FAIL %s:%d: %s\n", __FILE__, __LINE__, #cond); \
+        ++gFails; \
+    } \
+} while (0)
+
+struct FakeHw {
+    std::map<uint64_t, uint32_t> llcc;
+    std::map<uint32_t, uint32_t> gpu;
+    unsigned llccReads = 0, llccWrites = 0, gpuReads = 0, gpuWrites = 0, barriers = 0, delays = 0;
+    // Fault injection knobs
+    bool failActComplete = false;
+    uint64_t corruptWriteAddr = 0; // if non-zero, writes to broadcast fail to propagate to this bank addr
+    uint32_t corruptWriteMask = 0;
+    bool gbifReadbackMismatch = false;
+    bool gbifUnclocked = false;
+    unsigned actPollTicksBeforeDone = 2;
+    unsigned actPolls[32] = {};
+
+    void initSm8550Cold(uint32_t version = 0x04010000u, uint32_t banks = 4u) {
+        llcc.clear();
+        gpu.clear();
+        llccReads = llccWrites = gpuReads = gpuWrites = barriers = delays = 0;
+        failActComplete = false;
+        corruptWriteAddr = 0;
+        corruptWriteMask = 0;
+        gbifReadbackMismatch = false;
+        gbifUnclocked = false;
+        actPollTicksBeforeDone = 2;
+        std::memset(actPolls, 0, sizeof actPolls);
+
+        llcc[SHENG_LLCC_BASE + SHENG_LLCC_COMMON_OFF] = version;
+        llcc[SHENG_LLCC_BASE + SHENG_LLCC_COMMON_OFF + 0xcu] = (banks << 28) | 0x00000004u;
+
+        // Pre-populate realistic SM8550 active clients (SCID 1 CPUSS, SCID 18 MMUHWT, SCID 31 WRCACHE).
+        const uint32_t otherMask = (1u << 1) | (1u << 18) | (1u << 31);
+        for (unsigned b = 0; b <= SHENG_LLCC_BANKS; ++b) {
+            const uint64_t base = (b < SHENG_LLCC_BANKS)
+                ? (uint64_t(SHENG_LLCC_BASE) + uint64_t(b) * SHENG_LLCC_BANK_STRIDE)
+                : uint64_t(SHENG_LLCC_BROADCAST);
+            for (unsigned j = 0; j < SHENG_LLCC_BITMAP_REG_COUNT; ++j) {
+                const uint32_t reg = sheng_llcc_bitmap_regs[j];
+                uint32_t val = 0u;
+                if (reg == SHENG_LLCC_REG_VICT_PRIO) val = UINT32_MAX; // v4.1/v5.0 hardware reset value
+                else if (reg == SHENG_LLCC_REG_WRSC_EN) val = (1u << 1); // CPUSS write_scid_en=true
+                else if (reg == 0xf00u) val = otherMask & ~(1u << 9) & ~(1u << 11);
+                llcc[base + SHENG_LLCC_CFG_OFF + reg] = val;
+            }
+            for (unsigned slice : {SHENG_LLCC_SLICE_GPU, SHENG_LLCC_SLICE_GPUHTW}) {
+                llcc[base + SHENG_LLCC_CFG_OFF + slice * 8u] = 0u;
+                llcc[base + SHENG_LLCC_CFG_OFF + 4u + slice * 8u] = 0u;
+                llcc[base + SHENG_LLCC_CFG_OFF + 0x100u + slice * 4u] = 0u;
+                llcc[base + uint64_t(slice) * SHENG_LLCC_ACT_STRIDE + 4u] = 2u; // DEACTIVATE
+            }
+        }
+        gpu[SHENG_A740_GBIF_SCACHE_CNTL0] = 0x00000010u;
+        gpu[SHENG_A740_GBIF_SCACHE_CNTL1] = 0x00000000u;
+    }
+
+    static int rdLlcc(void *cookie, uint64_t phys, uint32_t *out) {
+        auto *hw = static_cast<FakeHw *>(cookie);
+        ++hw->llccReads;
+        auto it = hw->llcc.find(phys);
+        if (it == hw->llcc.end()) return -1;
+        // Simulate asynchronous activation completing after actPollTicksBeforeDone polls.
+        if (phys >= SHENG_LLCC_BASE && phys < SHENG_LLCC_BROADCAST) {
+            const uint64_t offInBank = (phys - SHENG_LLCC_BASE) % SHENG_LLCC_BANK_STRIDE;
+            if ((offInBank & 0xfffu) == 4u && (offInBank >> 12) < 32u) {
+                const unsigned slice = unsigned(offInBank >> 12);
+                if (hw->actPolls[slice] > 0u && !hw->failActComplete) {
+                    if (hw->actPolls[slice] <= hw->actPollTicksBeforeDone * SHENG_LLCC_BANKS) {
+                        ++hw->actPolls[slice];
+                    } else {
+                        it->second = 0x11u; // ACT_COMPLETE | ACTIVATE
+                    }
+                }
+            }
+        }
+        *out = it->second;
+        return 0;
+    }
+
+    static int wrLlcc(void *cookie, uint64_t phys, uint32_t val) {
+        auto *hw = static_cast<FakeHw *>(cookie);
+        ++hw->llccWrites;
+        // Only broadcast writes are permitted.
+        if (phys < SHENG_LLCC_BROADCAST || phys >= SHENG_LLCC_BROADCAST + 0x200000u) return -1;
+        const uint64_t off = phys - SHENG_LLCC_BROADCAST;
+        hw->llcc[phys] = val;
+        // Propagate broadcast write to all 4 banks.
+        for (unsigned b = 0; b < SHENG_LLCC_BANKS; ++b) {
+            const uint64_t bankAddr = uint64_t(SHENG_LLCC_BASE) + uint64_t(b) * SHENG_LLCC_BANK_STRIDE + off;
+            if (hw->corruptWriteAddr && bankAddr == hw->corruptWriteAddr) {
+                hw->llcc[bankAddr] = val ^ hw->corruptWriteMask;
+            } else {
+                hw->llcc[bankAddr] = val;
+            }
+        }
+        // Handle ACT_CTRL / ACT_CLEAR transitions.
+        if (off < 32u * SHENG_LLCC_ACT_STRIDE) {
+            const unsigned slice = unsigned(off >> 12);
+            const unsigned reg = unsigned(off & 0xfffu);
+            if (reg == 0u && val == 2u) {
+                hw->actPolls[slice] = 1u; // arm completion countdown after falling edge of trigger
+            } else if (reg == 8u && val == 1u) {
+                for (unsigned b = 0; b < SHENG_LLCC_BANKS; ++b) {
+                    const uint64_t stAddr = uint64_t(SHENG_LLCC_BASE) + uint64_t(b) * SHENG_LLCC_BANK_STRIDE +
+                                            uint64_t(slice) * SHENG_LLCC_ACT_STRIDE + 4u;
+                    hw->llcc[stAddr] &= ~0x10u; // clear ACT_COMPLETE, keep ACTIVATE (1)
+                }
+                hw->actPolls[slice] = 0u;
+            }
+        }
+        return 0;
+    }
+
+    static int rdGpu(void *cookie, uint32_t reg, uint32_t *out) {
+        auto *hw = static_cast<FakeHw *>(cookie);
+        ++hw->gpuReads;
+        if (hw->gbifUnclocked) { *out = UINT32_MAX; return 0; }
+        *out = hw->gpu[reg];
+        return 0;
+    }
+
+    static int wrGpu(void *cookie, uint32_t reg, uint32_t val) {
+        auto *hw = static_cast<FakeHw *>(cookie);
+        ++hw->gpuWrites;
+        if (hw->gbifReadbackMismatch && reg == SHENG_A740_GBIF_SCACHE_CNTL0 && val == sheng_gpu_llcc_gbif_route0(9)) {
+            hw->gpu[reg] = val ^ 0x400u; // simulate broken write
+            return 0;
+        }
+        hw->gpu[reg] = val;
+        return 0;
+    }
+
+    static void barrier(void *cookie) { ++static_cast<FakeHw *>(cookie)->barriers; }
+    static void delayUs(void *cookie, unsigned) { ++static_cast<FakeHw *>(cookie)->delays; }
+
+    ShengGpuLlccIo io() {
+        return {this, rdLlcc, wrLlcc, rdGpu, wrGpu, barrier, delayUs};
+    }
+};
+
+void testRegisterMathAndVersionChecks() {
+    // SM8550 sm8550_data exact values verified against Linux llcc-qcom.c & a6xx_gpu.c.
+    CHECK(sheng_gpu_llcc_attr1(3096u, false) == 0x30600010u);
+    CHECK(sheng_gpu_llcc_attr1(512u, true) == 0x08000018u);
+    CHECK(sheng_gpu_llcc_gbif_route0(9u) == 0x2500u);
+    CHECK(sheng_gpu_llcc_gbif_route1(9u) == 0x1294a529u);
+
+    // Bitmap wanted bits: SCID 9 sets 0xf20 (write_scid_en) & 0xf2c (write_scid_cacheable_en), clears others.
+    const uint32_t seed = (1u << 1) | (1u << 9) | (1u << 11) | (1u << 18);
+    CHECK(sheng_gpu_llcc_bitmap_want(SHENG_LLCC_REG_WRSC_EN, (1u << 1), 9u, false) == ((1u << 1) | (1u << 9)));
+    CHECK(sheng_gpu_llcc_bitmap_want(SHENG_LLCC_REG_WRSC_CACH_EN, 0u, 9u, false) == (1u << 9));
+    CHECK(sheng_gpu_llcc_bitmap_want(SHENG_LLCC_REG_VICT_PRIO, UINT32_MAX, 9u, false) == (UINT32_MAX & ~(1u << 9)));
+    CHECK(sheng_gpu_llcc_bitmap_want(0xf00u, seed, 9u, false) == (seed & ~(1u << 9)));
+    // SCID 11 (HTW): clears bit 11 in ALL 11 bitmap regs, never touches SCID 1/9/18.
+    CHECK(sheng_gpu_llcc_bitmap_want(SHENG_LLCC_REG_WRSC_EN, seed, 11u, true) == (seed & ~(1u << 11)));
+    CHECK(sheng_gpu_llcc_bitmap_want(SHENG_LLCC_REG_WRSC_CACH_EN, seed, 11u, true) == (seed & ~(1u << 11)));
+
+    // Version checks: v4.1..v5.x with 4 banks accepted; older, v6, bad bank counts, and 0xffffffff rejected.
+    CHECK(sheng_gpu_llcc_version_supported(0x04010000u, 4u));
+    CHECK(sheng_gpu_llcc_version_supported(0x04010001u, 4u));
+    CHECK(sheng_gpu_llcc_version_supported(0x05000000u, 4u));
+    CHECK(!sheng_gpu_llcc_version_supported(0x04000000u, 4u));
+    CHECK(!sheng_gpu_llcc_version_supported(0x02010000u, 4u));
+    CHECK(!sheng_gpu_llcc_version_supported(0x06000000u, 4u));
+    CHECK(!sheng_gpu_llcc_version_supported(UINT32_MAX, 4u));
+    CHECK(!sheng_gpu_llcc_version_supported(0x04010000u, 2u));
+    CHECK(!sheng_gpu_llcc_version_supported(0x04010000u, 0u));
+}
+
+void testSm8550ColdBringupAndRestart() {
+    FakeHw hw;
+    hw.initSm8550Cold(0x04010000u, 4u);
+    ShengGpuLlccSliceState gpuS = {}, htwS = {};
+    uint32_t reprograms = 0;
+    volatile uint32_t tel[SHENG_LLCC_TEL_COUNT] = {};
+    const auto io = hw.io();
+
+    // 1. Disabled boot-arg (gpu-llcc=0): touches zero MMIO registers.
+    sheng_gpu_llcc_configure(&io, false, &gpuS, &htwS, &reprograms, tel);
+    CHECK(hw.llccReads == 0 && hw.llccWrites == 0 && hw.gpuReads == 0 && hw.gpuWrites == 0);
+    CHECK(tel[SHENG_LLCC_TEL_ENABLED] == 0u && tel[SHENG_LLCC_TEL_GPU_STAGE] == 0u && tel[SHENG_LLCC_TEL_HTW_STAGE] == 0u);
+
+    // 2. Cold bring-up on SM8550 v4.1 (4 banks): activates SCID 9 (3096 KiB), programs GBIF, activates SCID 11 (512 KiB).
+    sheng_gpu_llcc_configure(&io, true, &gpuS, &htwS, &reprograms, tel);
+    CHECK(gpuS.stage == 4u && htwS.stage == 3u && reprograms == 1u);
+    CHECK(tel[SHENG_LLCC_TEL_ENABLED] == 1u);
+    CHECK(tel[SHENG_LLCC_TEL_GPU_STAGE] == 4u && tel[SHENG_LLCC_TEL_HTW_STAGE] == 3u);
+    CHECK(tel[SHENG_LLCC_TEL_REPROGRAMS] == 1u);
+    CHECK(tel[SHENG_LLCC_TEL_VERSION] == 0x04010000u && tel[SHENG_LLCC_TEL_BANKS] == 4u);
+    CHECK(tel[SHENG_LLCC_TEL_ROUTE0] == 0x2500u && tel[SHENG_LLCC_TEL_ROUTE1] == 0x1294a529u);
+    CHECK(tel[SHENG_LLCC_TEL_GPU_BEFORE] == 2u && tel[SHENG_LLCC_TEL_GPU_AFTER] == 0x11u);
+    CHECK(tel[SHENG_LLCC_TEL_HTW_BEFORE] == 2u && tel[SHENG_LLCC_TEL_HTW_AFTER] == 0x11u);
+    CHECK(tel[SHENG_LLCC_TEL_FAIL_BANK] == 0u && tel[SHENG_LLCC_TEL_FAIL_OFF] == 0u && tel[SHENG_LLCC_TEL_FAIL_OBS] == 0u);
+
+    // Verify all 4 banks have exact SM8550 attributes and preserved CPUSS/MMUHWT/WRCACHE bits!
+    const uint32_t otherMask = (1u << 1) | (1u << 18) | (1u << 31);
+    for (unsigned b = 0; b < SHENG_LLCC_BANKS; ++b) {
+        const uint64_t base = uint64_t(SHENG_LLCC_BASE) + uint64_t(b) * SHENG_LLCC_BANK_STRIDE;
+        CHECK(hw.llcc[base + SHENG_LLCC_CFG_OFF + 4u + 9u * 8u] == 0x30600010u);
+        CHECK(hw.llcc[base + SHENG_LLCC_CFG_OFF + 0x100u + 9u * 4u] == 0x00ffffffu);
+        CHECK(hw.llcc[base + SHENG_LLCC_CFG_OFF + 4u + 11u * 8u] == 0x08000018u);
+        CHECK(hw.llcc[base + SHENG_LLCC_CFG_OFF + 0x100u + 11u * 4u] == 0x00ffffffu);
+        CHECK(hw.llcc[base + SHENG_LLCC_CFG_OFF + SHENG_LLCC_REG_WRSC_EN] == ((1u << 1) | (1u << 9)));
+        CHECK(hw.llcc[base + SHENG_LLCC_CFG_OFF + SHENG_LLCC_REG_WRSC_CACH_EN] == (1u << 9));
+        CHECK(hw.llcc[base + SHENG_LLCC_CFG_OFF + SHENG_LLCC_REG_VICT_PRIO] == (UINT32_MAX & ~(1u << 9) & ~(1u << 11)));
+        CHECK(hw.llcc[base + SHENG_LLCC_CFG_OFF + 0xf00u] == otherMask);
+        CHECK(hw.llcc[base + 9u * SHENG_LLCC_ACT_STRIDE + 4u] == 1u);  // ACTIVATE set, ACT_COMPLETE cleared
+        CHECK(hw.llcc[base + 11u * SHENG_LLCC_ACT_STRIDE + 4u] == 1u);
+    }
+
+    // 3. Idempotent re-configure when slices already active: zero new LLCC writes, GBIF re-programmed cleanly.
+    const unsigned llccWritesAfterCold = hw.llccWrites;
+    sheng_gpu_llcc_configure(&io, true, &gpuS, &htwS, &reprograms, tel);
+    CHECK(hw.llccWrites == llccWritesAfterCold);
+    CHECK(gpuS.stage == 4u && htwS.stage == 3u && reprograms == 2u);
+
+    // 4. Fast restart path after RBBM_SW_RESET_CMD zeroes GBIF_SCACHE_CNTL0/1: restores routing with 0 LLCC MMIO!
+    hw.gpu[SHENG_A740_GBIF_SCACHE_CNTL0] = 0u;
+    hw.gpu[SHENG_A740_GBIF_SCACHE_CNTL1] = 0u;
+    const unsigned llccReadsBeforeRestart = hw.llccReads;
+    const unsigned llccWritesBeforeRestart = hw.llccWrites;
+    CHECK(sheng_gpu_llcc_reprogram_on_restart(&io, true, &gpuS, &htwS, &reprograms, tel));
+    CHECK(hw.llccReads == llccReadsBeforeRestart && hw.llccWrites == llccWritesBeforeRestart);
+    CHECK(hw.gpu[SHENG_A740_GBIF_SCACHE_CNTL0] == 0x2500u && hw.gpu[SHENG_A740_GBIF_SCACHE_CNTL1] == 0x1294a529u);
+    CHECK(reprograms == 3u && tel[SHENG_LLCC_TEL_REPROGRAMS] == 3u && tel[SHENG_LLCC_TEL_GPU_STAGE] == 4u);
+}
+
+void testFailSafeAndRollback() {
+    FakeHw hw;
+    ShengGpuLlccSliceState gpuS = {}, htwS = {};
+    uint32_t reprograms = 0;
+    volatile uint32_t tel[SHENG_LLCC_TEL_COUNT] = {};
+    const auto io = hw.io();
+
+    // 1. Unsupported HW version (v6.0.0.0) -> bails at stage 1 with ZERO writes and ZERO GBIF touches.
+    hw.initSm8550Cold(0x06000000u, 4u);
+    sheng_gpu_llcc_configure(&io, true, &gpuS, &htwS, &reprograms, tel);
+    CHECK(gpuS.stage == 1u && htwS.stage == 0u && hw.llccWrites == 0 && hw.gpuWrites == 0);
+    CHECK(tel[SHENG_LLCC_TEL_VERSION] == 0x06000000u && tel[SHENG_LLCC_TEL_FAIL_OBS] == 0x06000000u);
+
+    // 2. Bank-to-bank bitmap mismatch -> bails before ANY write.
+    hw.initSm8550Cold();
+    hw.llcc[SHENG_LLCC_BASE + 2u * SHENG_LLCC_BANK_STRIDE + SHENG_LLCC_CFG_OFF + 0xf10u] = 0x100u;
+    sheng_gpu_llcc_configure(&io, true, &gpuS, &htwS, &reprograms, tel);
+    CHECK(gpuS.stage == 1u && hw.llccWrites == 0 && hw.gpuWrites == 0);
+    CHECK(tel[SHENG_LLCC_TEL_FAIL_BANK] == 2u && tel[SHENG_LLCC_TEL_FAIL_OFF] == 0xf10u);
+
+    // 3. Broadcast register mismatch -> bails before ANY write.
+    hw.initSm8550Cold();
+    hw.llcc[SHENG_LLCC_BROADCAST + SHENG_LLCC_CFG_OFF + SHENG_LLCC_REG_WRSC_EN] = 0u;
+    sheng_gpu_llcc_configure(&io, true, &gpuS, &htwS, &reprograms, tel);
+    CHECK(gpuS.stage == 1u && hw.llccWrites == 0 && hw.gpuWrites == 0);
+    CHECK(tel[SHENG_LLCC_TEL_FAIL_BANK] == SHENG_LLCC_FAIL_SRC_BROADCAST);
+
+    // 4. Write readback failure on bank 3 -> full rollback of ATTR1, ATTR2, and bitmaps; never activates or touches GBIF!
+    hw.initSm8550Cold();
+    hw.corruptWriteAddr = SHENG_LLCC_BASE + 3u * SHENG_LLCC_BANK_STRIDE + SHENG_LLCC_CFG_OFF + SHENG_LLCC_REG_WRSC_CACH_EN;
+    hw.corruptWriteMask = (1u << 9);
+    sheng_gpu_llcc_configure(&io, true, &gpuS, &htwS, &reprograms, tel);
+    CHECK(gpuS.stage == 1u && hw.gpuWrites == 0);
+    CHECK(tel[SHENG_LLCC_TEL_FAIL_BANK] == 3u && tel[SHENG_LLCC_TEL_FAIL_OFF] == SHENG_LLCC_REG_WRSC_CACH_EN);
+    // Verify bank 0 rolled back cleanly to original values!
+    CHECK(hw.llcc[SHENG_LLCC_BASE + SHENG_LLCC_CFG_OFF + 4u + 9u * 8u] == 0u);
+    CHECK(hw.llcc[SHENG_LLCC_BASE + SHENG_LLCC_CFG_OFF + 0x100u + 9u * 4u] == 0u);
+    CHECK(hw.llcc[SHENG_LLCC_BASE + SHENG_LLCC_CFG_OFF + SHENG_LLCC_REG_WRSC_EN] == (1u << 1));
+    CHECK(hw.llcc[SHENG_LLCC_BASE + SHENG_LLCC_CFG_OFF + SHENG_LLCC_REG_WRSC_CACH_EN] == 0u);
+    CHECK(hw.llcc[SHENG_LLCC_BASE + SHENG_LLCC_CFG_OFF + SHENG_LLCC_REG_VICT_PRIO] == UINT32_MAX);
+
+    // 5. Activation poll timeout -> stops at stage 2, never writes GBIF!
+    hw.initSm8550Cold();
+    hw.failActComplete = true;
+    sheng_gpu_llcc_configure(&io, true, &gpuS, &htwS, &reprograms, tel);
+    CHECK(gpuS.stage == 2u && htwS.stage == 0u && hw.gpuWrites == 0 && hw.delays == SHENG_LLCC_ACT_POLL_US);
+
+    // 6. GBIF readback mismatch -> restores previous CNTL0/CNTL1, stops at stage 3, skips HTW!
+    hw.initSm8550Cold();
+    hw.gbifReadbackMismatch = true;
+    sheng_gpu_llcc_configure(&io, true, &gpuS, &htwS, &reprograms, tel);
+    CHECK(gpuS.stage == 3u && htwS.stage == 0u);
+    CHECK(hw.gpu[SHENG_A740_GBIF_SCACHE_CNTL0] == 0x00000010u);
+    CHECK(hw.gpu[SHENG_A740_GBIF_SCACHE_CNTL1] == 0x00000000u);
+    CHECK(tel[SHENG_LLCC_TEL_FAIL_BANK] == SHENG_LLCC_FAIL_SRC_GBIF);
+
+    // 7. GBIF unclocked (reads 0xffffffff) -> aborts cleanly without writing GBIF!
+    hw.initSm8550Cold();
+    hw.gbifUnclocked = true;
+    sheng_gpu_llcc_configure(&io, true, &gpuS, &htwS, &reprograms, tel);
+    CHECK(gpuS.stage == 3u && htwS.stage == 0u && hw.gpuWrites == 0);
+}
+} // namespace
+
+int main() {
+    testRegisterMathAndVersionChecks();
+    testSm8550ColdBringupAndRestart();
+    testFailSafeAndRollback();
+    if (gFails) {
+        std::fprintf(stderr, "gpu_llcc_host: %d failures\n", gFails);
+        return 1;
+    }
+    std::printf("PASS: gpu_llcc_host (SM8550 v4.1 SCID 9/11 math, bring-up, restart, fail-safe & rollback)\n");
+    return 0;
+}

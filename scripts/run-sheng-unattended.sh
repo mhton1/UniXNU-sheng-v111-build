@@ -1,1 +1,187 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaAojIFJ1biBvbmUgdGltZWQgaW1hZ2UsIHJldHJpZXZlIGl0cyBMaW51eCBsb2cgYW5kIGNvbmZpcm0gdGhlIGZpbmFsIGZhc3Rib290IHN0YXRlLgojIFVzYWdlOiBTRVJJQUw9PHNlcmlhbD4gUkVBREVSPTxyZWFkZXIuaW1nPiBbQVVUT1JFU0VUX1NFQ09ORFM9MTgwXSBbQURET049PHJ1bnRpbWUuYmluPl0gW0NPUkU9PGNoZWNrb3V0Pl0gW0VYVFJBX0tFUk5FTF9BUkdTPSJpY29uLWNiPTE6NCJdIFtVU0VSREFUQT08ZnVsbC5zcGFyc2U+XSBbT1VUPTxkaXJlY3Rvcnk+XSBydW4tc2hlbmctdW5hdHRlbmRlZC5zaCBJTUFHRSBbd2FpdF9zZWNvbmRzPTYwMF0Kc2V0IC1ldW8gcGlwZWZhaWwKUk9PVD0kKGNkICIkKGRpcm5hbWUgIiR7QkFTSF9TT1VSQ0VbMF19IikvLi4iICYmIHB3ZCkKZXhlYyBweXRob24zIC0gIiRST09UIiAiJEAiIDw8J1BZJwppbXBvcnQgb3MKaW1wb3J0IGpzb24KZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCByZQppbXBvcnQgc2VjcmV0cwppbXBvcnQgc2hsZXgKaW1wb3J0IHNodXRpbAppbXBvcnQgc3RydWN0CmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCBzeXMKaW1wb3J0IHRlbXBmaWxlCmltcG9ydCB0aW1lCmltcG9ydCB0b21sbGliCgpyb290ID0gUGF0aChzeXMuYXJndlsxXSkKaWYgbGVuKHN5cy5hcmd2KSBub3QgaW4gKDMsIDQpOgogICAgc3lzLmV4aXQoJ3VzYWdlOiBydW4tc2hlbmctdW5hdHRlbmRlZC5zaCBJTUFHRSBbd2FpdF9zZWNvbmRzPTYwMF0nKQppbWFnZSA9IFBhdGgoc3lzLmFyZ3ZbMl0pLnJlc29sdmUoKQpsaW1pdCA9IGludChzeXMuYXJndlszXSkgaWYgbGVuKHN5cy5hcmd2KSA9PSA0IGVsc2UgNjAwCnNlcmlhbCA9IG9zLmVudmlyb24uZ2V0KCdTRVJJQUwnKQpyZWFkZXIgPSBQYXRoKG9zLmVudmlyb24uZ2V0KCdSRUFERVInLCByb290IC8gJ291dC9zaGVuZy9ib290L3NoZW5nLWxpbnV4LWxvZy5pbWcnKSkucmVzb2x2ZSgpCm91dHB1dCA9IFBhdGgob3MuZW52aXJvbi5nZXQoJ09VVCcsIHJvb3QgLyAnYnVpbGQvc2hlbmctbG9ncycpKS5yZXNvbHZlKCkKdXNlcmRhdGEgPSBQYXRoKG9zLmVudmlyb25bJ1VTRVJEQVRBJ10pLnJlc29sdmUoKSBpZiBvcy5lbnZpcm9uLmdldCgnVVNFUkRBVEEnKSBlbHNlIE5vbmUKaWYgbm90IGltYWdlLmlzX2ZpbGUoKSBvciBub3QgcmVhZGVyLmlzX2ZpbGUoKSBvciBsaW1pdCA8PSAwOgogICAgc3lzLmV4aXQoJ3JlcXVpcmUgZXhpc3RpbmcgdGVzdCBhbmQgcmVhZGVyIGltYWdlcyBhbmQgYSBwb3NpdGl2ZSB0aW1lb3V0JykKaWYgdXNlcmRhdGEgaXMgbm90IE5vbmUgYW5kIG5vdCB1c2VyZGF0YS5pc19maWxlKCk6CiAgICBzeXMuZXhpdCgnVVNFUkRBVEEgbXVzdCBuYW1lIHRoZSBmdWxsLXBhcnRpdGlvbiBzcGFyc2UgaW1hZ2UnKQptYXhpbXVtID0gdG9tbGxpYi5sb2Fkcygocm9vdCAvICdib2FyZC50b21sJykucmVhZF90ZXh0KCkpWydib290aW1nJ11bJ2ltYWdlJ11bJ3JhbWRpc2tfbWF4X2J5dGVzJ10KZm9yIGNhbmRpZGF0ZSBpbiAoaW1hZ2UsIHJlYWRlcik6CiAgICB3aXRoIGNhbmRpZGF0ZS5vcGVuKCdyYicpIGFzIHNvdXJjZToKICAgICAgICBoZWFkZXIgPSBzb3VyY2UucmVhZCg0OCkKICAgIGlmIGxlbihoZWFkZXIpIDwgNDggb3IgaGVhZGVyWzo4XSAhPSBiJ0FORFJPSUQhJzoKICAgICAgICBzeXMuZXhpdChmJ3tjYW5kaWRhdGV9OiByZXF1aXJlIGFuIEFuZHJvaWQgYm9vdCBpbWFnZScpCiAgICBpZiBzdHJ1Y3QudW5wYWNrX2Zyb20oJzxJJywgaGVhZGVyLCA0MClbMF0gIT0gNDoKICAgICAgICBzeXMuZXhpdChmJ3tjYW5kaWRhdGV9OiBzaGVuZyB1bmF0dGVuZGVkIHRlc3RzIHJlcXVpcmUgYm9vdCBoZWFkZXIgdjQnKQogICAgaWYgc3RydWN0LnVucGFja19mcm9tKCc8SScsIGhlYWRlciwgMTYpWzBdID4gbWF4aW11bToKICAgICAgICBzeXMuZXhpdChmJ3tjYW5kaWRhdGV9OiBlbmNvZGVkIHJhbWRpc2sgZXhjZWVkcyB0aGUge21heGltdW19LWJ5dGUgc2hlbmcgbGltaXQnKQppZiBzeXMucGxhdGZvcm0gPT0gJ2Rhcndpbic6CiAgICBzdWJwcm9jZXNzLlBvcGVuKFsnL3Vzci9iaW4vY2FmZmVpbmF0ZScsICctaXMnLCAnLXcnLCBzdHIob3MuZ2V0cGlkKCkpXSkKCmRlZiBkZXZpY2VzKCk6CiAgICByZXN1bHQgPSBzdWJwcm9jZXNzLnJ1bihbJ2Zhc3Rib290JywgJ2RldmljZXMnXSwgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgdGV4dD1UcnVlLCBjaGVjaz1UcnVlLCB0aW1lb3V0PTEwKQogICAgcmV0dXJuIFtsaW5lLnNwbGl0KClbMF0gZm9yIGxpbmUgaW4gcmVzdWx0LnN0ZG91dC5zcGxpdGxpbmVzKCkgaWYgbGluZS5zcGxpdCgpXQoKaWYgbm90IHNlcmlhbDoKICAgIGZvdW5kID0gZGV2aWNlcygpCiAgICBpZiBsZW4oZm91bmQpICE9IDE6CiAgICAgICAgc3lzLmV4aXQoJ3NldCBTRVJJQUwgd2hlbiBleGFjdGx5IG9uZSBmYXN0Ym9vdCBkZXZpY2UgaXMgbm90IHByZXNlbnQnKQogICAgc2VyaWFsID0gZm91bmRbMF0KCmRlZiB3YWl0X2Zhc3Rib290KHNlY29uZHMsIG9ic2VydmU9Tm9uZSk6CiAgICBlbmQgPSB0aW1lLm1vbm90b25pYygpICsgc2Vjb25kcwogICAgd2hpbGUgdGltZS5tb25vdG9uaWMoKSA8IGVuZDoKICAgICAgICBpZiBvYnNlcnZlIGlzIG5vdCBOb25lOgogICAgICAgICAgICBvYnNlcnZlKCkKICAgICAgICBpZiBzZXJpYWwgaW4gZGV2aWNlcygpOgogICAgICAgICAgICB0cnk6CiAgICAgICAgICAgICAgICByZXN1bHQgPSBzdWJwcm9jZXNzLnJ1bihbJ2Zhc3Rib290JywgJy1zJywgc2VyaWFsLCAnZ2V0dmFyJywgJ3Byb2R1Y3QnXSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNhcHR1cmVfb3V0cHV0PVRydWUsIHRleHQ9VHJ1ZSwgdGltZW91dD01KQogICAgICAgICAgICAgICAgaWYgcmVzdWx0LnJldHVybmNvZGUgPT0gMCBhbmQgcmUuc2VhcmNoKHInXnByb2R1Y3Q6XHMqc2hlbmdccyokJywgcmVzdWx0LnN0ZG91dCArIHJlc3VsdC5zdGRlcnIsIHJlLk0pOgogICAgICAgICAgICAgICAgICAgIHJldHVybgogICAgICAgICAgICBleGNlcHQgc3VicHJvY2Vzcy5UaW1lb3V0RXhwaXJlZDoKICAgICAgICAgICAgICAgIHBhc3MKICAgICAgICB0aW1lLnNsZWVwKDIpCiAgICByYWlzZSBTeXN0ZW1FeGl0KGYne3NlcmlhbH06IGZhc3Rib290IGRpZCBub3QgYXBwZWFyIHdpdGhpbiB7c2Vjb25kc31zOyBldmlkZW5jZSByZXRhaW5lZCBpbiB7b3V0cHV0fScpCgpkZWYgYm9vdChwYXRoKToKICAgIHJlc3VsdCA9IHN1YnByb2Nlc3MucnVuKFsnZmFzdGJvb3QnLCAnLXMnLCBzZXJpYWwsICdnZXR2YXInLCAnY3VycmVudC1zbG90J10sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBjYXB0dXJlX291dHB1dD1UcnVlLCB0ZXh0PVRydWUsIGNoZWNrPVRydWUsIHRpbWVvdXQ9MTApCiAgICBzZWxlY3RlZCA9IHJlLnNlYXJjaChyJ15jdXJyZW50LXNsb3Q6XHMqKFthYl0pXHMqJCcsIHJlc3VsdC5zdGRvdXQgKyByZXN1bHQuc3RkZXJyLCByZS5NKQogICAgaWYgc2VsZWN0ZWQgaXMgTm9uZToKICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KGYne3NlcmlhbH06IGZhc3Rib290IGRpZCBub3QgcmVwb3J0IGFuIEEvQiBzbG90JykKICAgICMgR2l2ZSBlYWNoIFJBTSBib290IGEgZnJlc2ggcmV0cnkgYnVkZ2V0IG9uIHRoZSBzZWxlY3RlZCBzbG90LgogICAgc3VicHJvY2Vzcy5ydW4oWydmYXN0Ym9vdCcsICctcycsIHNlcmlhbCwgJ3NldF9hY3RpdmUnLCBzZWxlY3RlZFsxXV0sIGNoZWNrPVRydWUsIHRpbWVvdXQ9MTUpCiAgICB0cnk6CiAgICAgICAgc3VicHJvY2Vzcy5ydW4oWydmYXN0Ym9vdCcsICctcycsIHNlcmlhbCwgJ2Jvb3QnLCBzdHIocGF0aCldLCBjaGVjaz1UcnVlLCB0aW1lb3V0PTEyMCkKICAgIGV4Y2VwdCBzdWJwcm9jZXNzLlRpbWVvdXRFeHBpcmVkOgogICAgICAgIHByaW50KGYne3NlcmlhbH06IGJvb3QgYWNrbm93bGVkZ2VtZW50IHRpbWVkIG91dDsgd2FpdGluZyBmb3IgdGhlIGltYWdlIHJldHVybiB0aW1lcicsIGZsdXNoPVRydWUpCiAgICAgICAgcmV0dXJuIEZhbHNlCiAgICByZXR1cm4gVHJ1ZQoKb3V0cHV0Lm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKcHJldmlvdXNfdGFncyA9IHtsaW5lWzQ6XSBmb3IgcGF0aCBpbiBvdXRwdXQuZ2xvYignKi9oZWFkZXIudHh0JykKICAgICAgICAgICAgICAgICBmb3IgbGluZSBpbiBwYXRoLnJlYWRfdGV4dChlcnJvcnM9J3JlcGxhY2UnKS5zcGxpdGxpbmVzKCkgaWYgbGluZS5zdGFydHN3aXRoKCd0YWc9Jyl9CnRhZyA9ICdzJyArIHNlY3JldHMudG9rZW5faGV4KDMpWzo1XQp3aGlsZSB0YWcgaW4gcHJldmlvdXNfdGFnczoKICAgIHRhZyA9ICdzJyArIHNlY3JldHMudG9rZW5faGV4KDMpWzo1XQp0YWdnZWRfZGlyZWN0b3J5ID0gdGVtcGZpbGUuVGVtcG9yYXJ5RGlyZWN0b3J5KHByZWZpeD0nc2hlbmctdGltZWQtYm9vdC0nKQp0YWdnZWQgPSBQYXRoKHRhZ2dlZF9kaXJlY3RvcnkubmFtZSkgLyBpbWFnZS5uYW1lCihvdXRwdXQgLyAnYm9vdC1hdHRlbXB0Lmpzb24nKS53cml0ZV90ZXh0KGpzb24uZHVtcHMoZGljdChpbWFnZT1pbWFnZS5uYW1lLCByZWFkZXI9cmVhZGVyLm5hbWUsIGV4cGVjdGVkX3RhZz10YWcpLCBpbmRlbnQ9MikgKyAnXG4nKQpyZXBhY2sgPSBbc3lzLmV4ZWN1dGFibGUsIHN0cihyb290IC8gJ3NjcmlwdHMvcmVwYWNrLXNoZW5nLWJvb3QucHknKSwgc3RyKGltYWdlKSwgc3RyKHRhZ2dlZCksCiAgICAgICAgICAnLS1rZXJuZWwtYXJnJywgJ2J1aWxkLXRhZz0nICsgdGFnXQppZiBvcy5lbnZpcm9uLmdldCgnQ09SRScpOgogICAgcmVwYWNrICs9IFsnLS1jb3JlJywgc3RyKFBhdGgob3MuZW52aXJvblsnQ09SRSddKS5yZXNvbHZlKCkpXQppZiBvcy5lbnZpcm9uLmdldCgnQVVUT1JFU0VUX1NFQ09ORFMnKToKICAgIHNlY29uZHMgPSBpbnQob3MuZW52aXJvblsnQVVUT1JFU0VUX1NFQ09ORFMnXSkKICAgIGlmIHNlY29uZHMgPCA2MCBvciBzZWNvbmRzICsgMTIwID4gbGltaXQ6CiAgICAgICAgc3lzLmV4aXQoJ0FVVE9SRVNFVF9TRUNPTkRTIG11c3QgYmUgYXQgbGVhc3QgNjAgYW5kIGxlYXZlIDEyMCBzZWNvbmRzIHdpdGhpbiB0aGUgaG9zdCB3YWl0JykKICAgIHJlcGFjayArPSBbJy0ta2VybmVsLWFyZycsIGYnYXV0b3Jlc2V0PXtzZWNvbmRzfScsICctLWtlcm5lbC1hcmcnLCAnZGlhZz0xJywgJy0ta2VybmVsLWFyZycsIGYnZGlhZy1leHBvcnQ9e3NlY29uZHMgLSAzMH0nXQppZiBvcy5lbnZpcm9uLmdldCgnQURET04nKToKICAgIGFkZG9uID0gUGF0aChvcy5lbnZpcm9uWydBRERPTiddKS5yZXNvbHZlKCkKICAgIHdpdGggYWRkb24ub3BlbigncmInKSBhcyBzb3VyY2U6CiAgICAgICAgaWYgc291cmNlLnJlYWQoOCkgIT0gYidOR1BVQUREMic6CiAgICAgICAgICAgIHN5cy5leGl0KCdBRERPTiBtdXN0IG5hbWUgYSBydW50aW1lIGFkZG9uJykKICAgIHJlcGFjayArPSBbJy0tcGF5bG9hZC1maWxlJywgc3RyKGFkZG9uKSArICc9RUZJL1VuaVhOVS9QYXlsb2Fkcy9rZXJuZWwubWFjaG8uZ3B1YWRkb24nXQpmb3IgdmFsdWUgaW4gc2hsZXguc3BsaXQob3MuZW52aXJvbi5nZXQoJ0VYVFJBX0tFUk5FTF9BUkdTJywgJycpKToKICAgIGlmIHZhbHVlLnNwbGl0KCc9JywgMSlbMF0gaW4gKCdhdXRvcmVzZXQnLCAnZGlhZy1leHBvcnQnLCAnYnVpbGQtdGFnJyk6CiAgICAgICAgc3lzLmV4aXQoJ0VYVFJBX0tFUk5FTF9BUkdTIHVzZXMgZGlhZ25vc3RpY3M7IHRoZSBydW5uZXIgb3ducyBkZWFkbGluZXMgYW5kIHRoZSBib290IHRhZycpCiAgICByZXBhY2sgKz0gWyctLWtlcm5lbC1hcmcnLCB2YWx1ZV0Kc3VicHJvY2Vzcy5ydW4ocmVwYWNrLCBjaGVjaz1UcnVlKQp3YWl0X2Zhc3Rib290KDMwKQppZiB1c2VyZGF0YSBpcyBub3QgTm9uZToKICAgIGRlZiB2YXJpYWJsZShuYW1lKToKICAgICAgICByZXN1bHQgPSBzdWJwcm9jZXNzLnJ1bihbJ2Zhc3Rib290JywgJy1zJywgc2VyaWFsLCAnZ2V0dmFyJywgbmFtZV0sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgdGV4dD1UcnVlLCBjaGVjaz1UcnVlLCB0aW1lb3V0PTE1KQogICAgICAgIG1hdGNoID0gcmUuc2VhcmNoKHInXicgKyByZS5lc2NhcGUobmFtZSkgKyByJzpccyooXFMrKScsIHJlc3VsdC5zdGRvdXQgKyByZXN1bHQuc3RkZXJyLCByZS5NKQogICAgICAgIGlmIG5vdCBtYXRjaDoKICAgICAgICAgICAgcmFpc2UgU3lzdGVtRXhpdCgnZmFzdGJvb3QgZGlkIG5vdCByZXBvcnQgJyArIG5hbWUpCiAgICAgICAgcmV0dXJuIG1hdGNoWzFdCiAgICBpZiB2YXJpYWJsZSgncHJvZHVjdCcpICE9ICdzaGVuZyc6CiAgICAgICAgc3lzLmV4aXQoJ1VTRVJEQVRBIHJlcXVpcmVzIHRoZSBzaGVuZyBwcm9kdWN0JykKICAgIHBhcnRpdGlvbiA9IGludCh2YXJpYWJsZSgncGFydGl0aW9uLXNpemU6dXNlcmRhdGEnKSwgMCkKICAgIHdpdGggdXNlcmRhdGEub3BlbigncmInKSBhcyBzb3VyY2U6CiAgICAgICAgaGVhZGVyID0gc291cmNlLnJlYWQoMjgpCiAgICBpZiBsZW4oaGVhZGVyKSAhPSAyODoKICAgICAgICBzeXMuZXhpdCgnVVNFUkRBVEEgaGFzIG5vIEFuZHJvaWQgc3BhcnNlIGhlYWRlcicpCiAgICBtYWdpYywgbWFqb3IsIF8sIF8sIF8sIGJsb2NrLCBibG9ja3MsIF8sIF8gPSBzdHJ1Y3QudW5wYWNrKCc8STRINEknLCBoZWFkZXIpCiAgICBpZiBtYWdpYyAhPSAweGVkMjZmZjNhIG9yIG1ham9yICE9IDEgb3IgYmxvY2sgKiBibG9ja3MgIT0gcGFydGl0aW9uOgogICAgICAgIHN5cy5leGl0KCdVU0VSREFUQSBtdXN0IGNvdmVyIHRoZSBjb21wbGV0ZSByZXBvcnRlZCB1c2VyZGF0YSBwYXJ0aXRpb24nKQogICAgcHJpbnQoZid7c2VyaWFsfTogd3JpdGluZyB0aGUgY29tcGxldGUge3BhcnRpdGlvbn0tYnl0ZSB1c2VyZGF0YSBwYXJ0aXRpb24nLCBmbHVzaD1UcnVlKQogICAgc3VicHJvY2Vzcy5ydW4oWydmYXN0Ym9vdCcsICctcycsIHNlcmlhbCwgJ2ZsYXNoJywgJ3VzZXJkYXRhJywgc3RyKHVzZXJkYXRhKV0sIGNoZWNrPVRydWUsIHRpbWVvdXQ9MzYwMCkKY2FtZXJhID0gUGF0aChvcy5lbnZpcm9uWydDQU1FUkFfRlJBTUUnXSkucmVzb2x2ZSgpIGlmIG9zLmVudmlyb24uZ2V0KCdDQU1FUkFfRlJBTUUnKSBlbHNlIE5vbmUKY2FtZXJhX3RpbWVzID0gc29ydGVkKHNldChpbnQodmFsdWUpIGZvciB2YWx1ZSBpbiBvcy5lbnZpcm9uLmdldCgnQ0FNRVJBX0tFRVBfU0VDT05EUycsICcxMjAgMTUwIDE3NScpLnNwbGl0KCkpKSBpZiBjYW1lcmEgZWxzZSBbXQppZiBhbnkodmFsdWUgPD0gMCBvciB2YWx1ZSA+PSBsaW1pdCBmb3IgdmFsdWUgaW4gY2FtZXJhX3RpbWVzKToKICAgIHN5cy5leGl0KCdDQU1FUkFfS0VFUF9TRUNPTkRTIG11c3QgZmFsbCB3aXRoaW4gdGhlIHRlc3Qgd2FpdCcpCnN0YXJ0ZWQgPSB0aW1lLm1vbm90b25pYygpCnN0YXJ0ZWRfd2FsbCA9IHRpbWUudGltZSgpCmRlZiBjYXB0dXJlX2NhbWVyYSgpOgogICAgd2hpbGUgY2FtZXJhX3RpbWVzIGFuZCB0aW1lLm1vbm90b25pYygpIC0gc3RhcnRlZCA+PSBjYW1lcmFfdGltZXNbMF06CiAgICAgICAgc2Vjb25kID0gY2FtZXJhX3RpbWVzLnBvcCgwKQogICAgICAgIGRlc3RpbmF0aW9uID0gb3V0cHV0IC8gZid7dGFnfS1jYW1lcmEte3NlY29uZH1zLmpwZycKICAgICAgICB0cnk6CiAgICAgICAgICAgIGlmIGNhbWVyYS5zdGF0KCkuc3RfbXRpbWUgPj0gc3RhcnRlZF93YWxsOgogICAgICAgICAgICAgICAgc2h1dGlsLmNvcHlmaWxlKGNhbWVyYSwgZGVzdGluYXRpb24pCiAgICAgICAgICAgICAgICBwcmludChmJ3tzZXJpYWx9OiByZXRhaW5lZCBjYW1lcmEgZnJhbWUge2Rlc3RpbmF0aW9uLm5hbWV9JywgZmx1c2g9VHJ1ZSkKICAgICAgICAgICAgZWxzZToKICAgICAgICAgICAgICAgIHByaW50KGYne3NlcmlhbH06IGNhbWVyYSBmcmFtZSBhdCB7c2Vjb25kfXMgaXMgc3RhbGUnLCBmbHVzaD1UcnVlKQogICAgICAgIGV4Y2VwdCBPU0Vycm9yIGFzIGVycm9yOgogICAgICAgICAgICBwcmludChmJ3tzZXJpYWx9OiBjYW1lcmEgZnJhbWUgYXQge3NlY29uZH1zIHVuYXZhaWxhYmxlOiB7ZXJyb3J9JywgZmx1c2g9VHJ1ZSkKYWNrbm93bGVkZ2VkID0gYm9vdCh0YWdnZWQpCnRpbWUuc2xlZXAoMikKd2FpdF9mYXN0Ym9vdChsaW1pdCwgY2FwdHVyZV9jYW1lcmEgaWYgY2FtZXJhIGVsc2UgTm9uZSkKdGVzdF9zZWNvbmRzID0gdGltZS5tb25vdG9uaWMoKSAtIHN0YXJ0ZWQKcHJpbnQoZid7c2VyaWFsfTogdGVzdCBpbWFnZSByZXR1cm5lZCBhZnRlciB7dGVzdF9zZWNvbmRzOi4zZn1zOyBjb2xsZWN0aW5nIGl0cyBsb2cnLCBmbHVzaD1UcnVlKQpyZWFkZXJfc3RhcnRlZCA9IHRpbWUubW9ub3RvbmljKCkKcmVhZGVyX2Fja25vd2xlZGdlZCA9IGJvb3QocmVhZGVyKQpjb21tYW5kID0gW3N5cy5leGVjdXRhYmxlLCBzdHIocm9vdCAvICdzY3JpcHRzL3JlYWQtc2hlbmctbG9nLnB5JyksICctLXdhaXQnLCAnMTIwJywgJy0tb3V0Jywgc3RyKG91dHB1dCksICctLWV4cGVjdGVkLXRhZycsIHRhZ10KaWYgb3MuZW52aXJvbi5nZXQoJ1BPUlQnKToKICAgIGNvbW1hbmQgKz0gWyctLXBvcnQnLCBvcy5lbnZpcm9uWydQT1JUJ11dCnRyeToKICAgIHJlc3VsdCA9IHN1YnByb2Nlc3MucnVuKGNvbW1hbmQsIHRpbWVvdXQ9MjcwKS5yZXR1cm5jb2RlCmV4Y2VwdCBzdWJwcm9jZXNzLlRpbWVvdXRFeHBpcmVkOgogICAgcmVzdWx0ID0gMTI0CiAgICBwcmludCgnbG9nIHJldHJpZXZhbCBleGNlZWRlZCAyNzBzOyB3YWl0aW5nIGZvciB0aGUgcmVhZGVyIHJldHVybiB0aW1lcicsIGZsdXNoPVRydWUpCndhaXRfZmFzdGJvb3QoMzMwKQpoZWFkZXJfZnJlc2ggPSBhbnkoKCd0YWc9JyArIHRhZykgaW4gcGF0aC5yZWFkX3RleHQoZXJyb3JzPSdyZXBsYWNlJykuc3BsaXRsaW5lcygpIGZvciBwYXRoIGluIG91dHB1dC5nbG9iKCcqL2hlYWRlci50eHQnKSkKY2hlY2twb2ludF9mcmVzaCA9IGFueSgoJ3RhZz0nICsgdGFnKSBpbiBwYXRoLnJlYWRfdGV4dChlcnJvcnM9J3JlcGxhY2UnKS5zcGxpdGxpbmVzKCkgZm9yIHBhdGggaW4gb3V0cHV0Lmdsb2IoJyovc3RhcnR1cC1jaGVja3BvaW50LnR4dCcpKQpmcmVzaCA9IGhlYWRlcl9mcmVzaCBvciBjaGVja3BvaW50X2ZyZXNoCmlmIHJlc3VsdCA9PSAwIGFuZCBub3QgZnJlc2g6CiAgICByZXN1bHQgPSAzCiAgICBwcmludChmJ3tzZXJpYWx9OiB0aGUgY2FwdHVyZSBkb2VzIG5vdCBjYXJyeSB0ZXN0IHRhZyB7dGFnfTsgdGhpcyBib290IGlzIHVucXVhbGlmaWVkJywgZmx1c2g9VHJ1ZSkKKG91dHB1dCAvICdjeWNsZS5qc29uJykud3JpdGVfdGV4dChqc29uLmR1bXBzKGRpY3QoCiAgICBpbWFnZT1pbWFnZS5uYW1lLCByZWFkZXI9cmVhZGVyLm5hbWUsIGJvb3RfYWNrbm93bGVkZ2VkPWFja25vd2xlZGdlZCwKICAgIGV4cGVjdGVkX3RhZz10YWcsIGZyZXNoX2xvZz1mcmVzaCwgaGVhZGVyX2ZyZXNoPWhlYWRlcl9mcmVzaCwgY2hlY2twb2ludF9mcmVzaD1jaGVja3BvaW50X2ZyZXNoLAogICAgdGVzdF9zZWNvbmRzPXJvdW5kKHRlc3Rfc2Vjb25kcywgMyksIHJlYWRlcl9hY2tub3dsZWRnZWQ9cmVhZGVyX2Fja25vd2xlZGdlZCwKICAgIHJlYWRlcl9zZWNvbmRzPXJvdW5kKHRpbWUubW9ub3RvbmljKCkgLSByZWFkZXJfc3RhcnRlZCwgMyksCiAgICByZWFkZXJfZXhpdD1yZXN1bHQsIGZpbmFsX2Zhc3Rib290PVRydWUpLCBpbmRlbnQ9MikgKyAnXG4nKQpwcmludChmJ3tzZXJpYWx9OiByZXR1cm5lZCB0byBmYXN0Ym9vdDsgbG9nIHJlYWRlciBleGl0PXtyZXN1bHR9JywgZmx1c2g9VHJ1ZSkKdGFnZ2VkX2RpcmVjdG9yeS5jbGVhbnVwKCkKc3lzLmV4aXQocmVzdWx0KQpQWQo=
+#!/usr/bin/env bash
+# Run one timed image, retrieve its Linux log and confirm the final fastboot state.
+# Usage: SERIAL=<serial> READER=<reader.img> [AUTORESET_SECONDS=180] [ADDON=<runtime.bin>] [CORE=<checkout>] [EXTRA_KERNEL_ARGS="icon-cb=1:4"] [USERDATA=<full.sparse>] [OUT=<directory>] run-sheng-unattended.sh IMAGE [wait_seconds=600]
+set -euo pipefail
+ROOT=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
+exec python3 - "$ROOT" "$@" <<'PY'
+import os
+import json
+from pathlib import Path
+import re
+import secrets
+import shlex
+import shutil
+import struct
+import subprocess
+import sys
+import tempfile
+import time
+import tomllib
+
+root = Path(sys.argv[1])
+if len(sys.argv) not in (3, 4):
+    sys.exit('usage: run-sheng-unattended.sh IMAGE [wait_seconds=600]')
+image = Path(sys.argv[2]).resolve()
+limit = int(sys.argv[3]) if len(sys.argv) == 4 else 600
+serial = os.environ.get('SERIAL')
+reader = Path(os.environ.get('READER', root / 'out/sheng/boot/sheng-linux-log.img')).resolve()
+output = Path(os.environ.get('OUT', root / 'build/sheng-logs')).resolve()
+userdata = Path(os.environ['USERDATA']).resolve() if os.environ.get('USERDATA') else None
+if not image.is_file() or not reader.is_file() or limit <= 0:
+    sys.exit('require existing test and reader images and a positive timeout')
+if userdata is not None and not userdata.is_file():
+    sys.exit('USERDATA must name the full-partition sparse image')
+maximum = tomllib.loads((root / 'board.toml').read_text())['bootimg']['image']['ramdisk_max_bytes']
+for candidate in (image, reader):
+    with candidate.open('rb') as source:
+        header = source.read(48)
+    if len(header) < 48 or header[:8] != b'ANDROID!':
+        sys.exit(f'{candidate}: require an Android boot image')
+    if struct.unpack_from('<I', header, 40)[0] != 4:
+        sys.exit(f'{candidate}: sheng unattended tests require boot header v4')
+    if struct.unpack_from('<I', header, 16)[0] > maximum:
+        sys.exit(f'{candidate}: encoded ramdisk exceeds the {maximum}-byte sheng limit')
+if sys.platform == 'darwin':
+    subprocess.Popen(['/usr/bin/caffeinate', '-is', '-w', str(os.getpid())])
+
+def devices():
+    result = subprocess.run(['fastboot', 'devices'], capture_output=True, text=True, check=True, timeout=10)
+    return [line.split()[0] for line in result.stdout.splitlines() if line.split()]
+
+if not serial:
+    found = devices()
+    if len(found) != 1:
+        sys.exit('set SERIAL when exactly one fastboot device is not present')
+    serial = found[0]
+
+def wait_fastboot(seconds, observe=None):
+    end = time.monotonic() + seconds
+    while time.monotonic() < end:
+        if observe is not None:
+            observe()
+        if serial in devices():
+            try:
+                result = subprocess.run(['fastboot', '-s', serial, 'getvar', 'product'],
+                                        capture_output=True, text=True, timeout=5)
+                if result.returncode == 0 and re.search(r'^product:\s*sheng\s*$', result.stdout + result.stderr, re.M):
+                    return
+            except subprocess.TimeoutExpired:
+                pass
+        time.sleep(2)
+    raise SystemExit(f'{serial}: fastboot did not appear within {seconds}s; evidence retained in {output}')
+
+def boot(path):
+    result = subprocess.run(['fastboot', '-s', serial, 'getvar', 'current-slot'],
+                            capture_output=True, text=True, check=True, timeout=10)
+    selected = re.search(r'^current-slot:\s*([ab])\s*$', result.stdout + result.stderr, re.M)
+    if selected is None:
+        raise SystemExit(f'{serial}: fastboot did not report an A/B slot')
+    # Give each RAM boot a fresh retry budget on the selected slot.
+    subprocess.run(['fastboot', '-s', serial, 'set_active', selected[1]], check=True, timeout=15)
+    try:
+        subprocess.run(['fastboot', '-s', serial, 'boot', str(path)], check=True, timeout=120)
+    except subprocess.TimeoutExpired:
+        print(f'{serial}: boot acknowledgement timed out; waiting for the image return timer', flush=True)
+        return False
+    return True
+
+output.mkdir(parents=True, exist_ok=True)
+previous_tags = {line[4:] for path in output.glob('*/header.txt')
+                 for line in path.read_text(errors='replace').splitlines() if line.startswith('tag=')}
+tag = 's' + secrets.token_hex(3)[:5]
+while tag in previous_tags:
+    tag = 's' + secrets.token_hex(3)[:5]
+tagged_directory = tempfile.TemporaryDirectory(prefix='sheng-timed-boot-')
+tagged = Path(tagged_directory.name) / image.name
+(output / 'boot-attempt.json').write_text(json.dumps(dict(image=image.name, reader=reader.name, expected_tag=tag), indent=2) + '\n')
+repack = [sys.executable, str(root / 'scripts/repack-sheng-boot.py'), str(image), str(tagged),
+          '--kernel-arg', 'build-tag=' + tag]
+if os.environ.get('CORE'):
+    repack += ['--core', str(Path(os.environ['CORE']).resolve())]
+if os.environ.get('AUTORESET_SECONDS'):
+    seconds = int(os.environ['AUTORESET_SECONDS'])
+    if seconds < 60 or seconds + 120 > limit:
+        sys.exit('AUTORESET_SECONDS must be at least 60 and leave 120 seconds within the host wait')
+    repack += ['--kernel-arg', f'autoreset={seconds}', '--kernel-arg', 'diag=1', '--kernel-arg', f'diag-export={seconds - 30}']
+if os.environ.get('ADDON'):
+    addon = Path(os.environ['ADDON']).resolve()
+    with addon.open('rb') as source:
+        if source.read(8) != b'NGPUADD2':
+            sys.exit('ADDON must name a runtime addon')
+    repack += ['--payload-file', str(addon) + '=EFI/UniXNU/Payloads/kernel.macho.gpuaddon']
+for value in shlex.split(os.environ.get('EXTRA_KERNEL_ARGS', '')):
+    if value.split('=', 1)[0] in ('autoreset', 'diag-export', 'build-tag'):
+        sys.exit('EXTRA_KERNEL_ARGS uses diagnostics; the runner owns deadlines and the boot tag')
+    repack += ['--kernel-arg', value]
+subprocess.run(repack, check=True)
+wait_fastboot(30)
+if userdata is not None:
+    def variable(name):
+        result = subprocess.run(['fastboot', '-s', serial, 'getvar', name],
+                                capture_output=True, text=True, check=True, timeout=15)
+        match = re.search(r'^' + re.escape(name) + r':\s*(\S+)', result.stdout + result.stderr, re.M)
+        if not match:
+            raise SystemExit('fastboot did not report ' + name)
+        return match[1]
+    if variable('product') != 'sheng':
+        sys.exit('USERDATA requires the sheng product')
+    partition = int(variable('partition-size:userdata'), 0)
+    with userdata.open('rb') as source:
+        header = source.read(28)
+    if len(header) != 28:
+        sys.exit('USERDATA has no Android sparse header')
+    magic, major, _, _, _, block, blocks, _, _ = struct.unpack('<I4H4I', header)
+    if magic != 0xed26ff3a or major != 1 or block * blocks != partition:
+        sys.exit('USERDATA must cover the complete reported userdata partition')
+    print(f'{serial}: writing the complete {partition}-byte userdata partition', flush=True)
+    subprocess.run(['fastboot', '-s', serial, 'flash', 'userdata', str(userdata)], check=True, timeout=3600)
+camera = Path(os.environ['CAMERA_FRAME']).resolve() if os.environ.get('CAMERA_FRAME') else None
+camera_times = sorted(set(int(value) for value in os.environ.get('CAMERA_KEEP_SECONDS', '120 150 175').split())) if camera else []
+if any(value <= 0 or value >= limit for value in camera_times):
+    sys.exit('CAMERA_KEEP_SECONDS must fall within the test wait')
+started = time.monotonic()
+started_wall = time.time()
+def capture_camera():
+    while camera_times and time.monotonic() - started >= camera_times[0]:
+        second = camera_times.pop(0)
+        destination = output / f'{tag}-camera-{second}s.jpg'
+        try:
+            if camera.stat().st_mtime >= started_wall:
+                shutil.copyfile(camera, destination)
+                print(f'{serial}: retained camera frame {destination.name}', flush=True)
+            else:
+                print(f'{serial}: camera frame at {second}s is stale', flush=True)
+        except OSError as error:
+            print(f'{serial}: camera frame at {second}s unavailable: {error}', flush=True)
+acknowledged = boot(tagged)
+time.sleep(2)
+wait_fastboot(limit, capture_camera if camera else None)
+test_seconds = time.monotonic() - started
+print(f'{serial}: test image returned after {test_seconds:.3f}s; collecting its log', flush=True)
+reader_started = time.monotonic()
+reader_acknowledged = boot(reader)
+command = [sys.executable, str(root / 'scripts/read-sheng-log.py'), '--wait', '120', '--out', str(output), '--expected-tag', tag]
+if os.environ.get('PORT'):
+    command += ['--port', os.environ['PORT']]
+try:
+    result = subprocess.run(command, timeout=270).returncode
+except subprocess.TimeoutExpired:
+    result = 124
+    print('log retrieval exceeded 270s; waiting for the reader return timer', flush=True)
+wait_fastboot(330)
+header_fresh = any(('tag=' + tag) in path.read_text(errors='replace').splitlines() for path in output.glob('*/header.txt'))
+checkpoint_fresh = any(('tag=' + tag) in path.read_text(errors='replace').splitlines() for path in output.glob('*/startup-checkpoint.txt'))
+fresh = header_fresh or checkpoint_fresh
+if result == 0 and not fresh:
+    result = 3
+    print(f'{serial}: the capture does not carry test tag {tag}; this boot is unqualified', flush=True)
+(output / 'cycle.json').write_text(json.dumps(dict(
+    image=image.name, reader=reader.name, boot_acknowledged=acknowledged,
+    expected_tag=tag, fresh_log=fresh, header_fresh=header_fresh, checkpoint_fresh=checkpoint_fresh,
+    test_seconds=round(test_seconds, 3), reader_acknowledged=reader_acknowledged,
+    reader_seconds=round(time.monotonic() - reader_started, 3),
+    reader_exit=result, final_fastboot=True), indent=2) + '\n')
+print(f'{serial}: returned to fastboot; log reader exit={result}', flush=True)
+tagged_directory.cleanup()
+sys.exit(result)
+PY

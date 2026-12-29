@@ -1,1 +1,16 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVCAqLwovKiBFeGVjdXRlIHRoZSB1bmNoYW5nZWQgZ2VuZXJpYyB1bml0IHN1aXRlIHRocm91Z2ggYWN0dWFsIG5hdGl2ZSBpT1MxNyBsaWJjLiAqLwojaWZkZWYgTkRFQlVHCiNlcnJvciBOYXRpdmUgbGlicmFyeSBjb250cm9scyByZXF1aXJlIGFjdGl2ZSBhc3NlcnRpb25zCiNlbmRpZgojZGVmaW5lIG1haW4gYWlyX2xpYnJhcnlfdGVzdF9lbnRyeQojaW5jbHVkZSAiLi4vQWlyTmlyL3Rlc3RzL3Rlc3RfbGlicmFyeS5jIgojdW5kZWYgbWFpbgppbnQgbWFpbih2b2lkKSB7CiAgICBpZiAoZ2V0cGlkKCkhPTEgfHwgZ2V0cGFnZXNpemUoKSE9NDA5NiB8fCBzeXNjb25mKF9TQ19QQUdFU0laRSkhPTQwOTYpIF9leGl0KDYxKTsKICAgIGNoYXIgKmFyZ3ZbXT17Im5hdGl2ZS1saWJyYXJ5LXRlc3RzIiwKICAgICAgICAiL1N5c3RlbS9MaWJyYXJ5L0ZyYW1ld29ya3MvUXVhcnR6Q29yZS5mcmFtZXdvcmsvZGVmYXVsdC5tZXRhbGxpYiIsCiAgICAgICAgIi9TeXN0ZW0vTGlicmFyeS9Qcml2YXRlRnJhbWV3b3Jrcy9SZW5kZXJCb3guZnJhbWV3b3JrL2RlZmF1bHQubWV0YWxsaWIiLDB9OwogICAgaWYgKGFpcl9saWJyYXJ5X3Rlc3RfZW50cnkoMyxhcmd2KSB8fCBwb3NpdGl2ZSE9MTIgfHwgbmVnYXRpdmUhPTQ0NTYpIF9leGl0KDkxKTsKICAgIF9leGl0KDkwKTsKfQo=
+/* SPDX-License-Identifier: MIT */
+/* Execute the unchanged generic unit suite through actual native iOS17 libc. */
+#ifdef NDEBUG
+#error Native library controls require active assertions
+#endif
+#define main air_library_test_entry
+#include "../AirNir/tests/test_library.c"
+#undef main
+int main(void) {
+    if (getpid()!=1 || getpagesize()!=4096 || sysconf(_SC_PAGESIZE)!=4096) _exit(61);
+    char *argv[]={"native-library-tests",
+        "/System/Library/Frameworks/QuartzCore.framework/default.metallib",
+        "/System/Library/PrivateFrameworks/RenderBox.framework/default.metallib",0};
+    if (air_library_test_entry(3,argv) || positive!=12 || negative!=4456) _exit(91);
+    _exit(90);
+}

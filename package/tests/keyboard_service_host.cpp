@@ -1,1 +1,88 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKI2luY2x1ZGUgIi4uL0tleWJvYXJkU2VydmljZS5oIgojaW5jbHVkZSA8Y3N0ZGlvPgojaW5jbHVkZSA8Y3N0ZGxpYj4KI2luY2x1ZGUgPGNzdGRpbnQ+CgpzdGF0aWMgdW5zaWduZWQgY2hlY2tzOwojZGVmaW5lIENIRUNLKHgpIGRvIHtpZiAoISh4KSkge3N0ZDo6ZnByaW50ZihzdGRlcnIsICIlczolZDogJXNcbiIsIF9fRklMRV9fLCBfX0xJTkVfXywgI3gpOyBzdGQ6OmV4aXQoMSk7fSArK2NoZWNrczt9IHdoaWxlICgwKQpzdHJ1Y3QgTW9jayB7CiAgICB1aW50NjRfdCBjbG9jayA9IDE7CiAgICB1aW50MzJfdCBlZGdlcyA9IDAsIHJlYWRzID0gMCwgcG93ZXJzID0gMCwgYXBwbGllcyA9IDAsIHdha2VzID0gMCwgcmVsZWFzZXMgPSAwLCByZWxvYWRzID0gMCwgY29uc3VtZWRDb3VudCA9IDA7CiAgICB1aW50NjRfdCBwb3dlckF0ID0gMCwgYXBwbHlBdCA9IDA7ICAgLy8gdGhlIGNsb2NrIHdoZW4gZWFjaCB3YXMgbGFzdCBjYWxsZWQKICAgIGJvb2wgb24gPSB0cnVlLCByZWFkT0sgPSB0cnVlLCBwb3dlck9LID0gdHJ1ZSwgYXBwbHlPSyA9IHRydWUsIHJlY292ZXJPSyA9IHRydWUsIGZsb29kID0gZmFsc2U7CiAgICBLZXlib2FyZFNlcnZpY2UgKnNlcnZpY2UgPSBudWxscHRyOwogICAgdWludDY0X3Qgbm93KCkgY29uc3Qge3JldHVybiBjbG9jazt9CiAgICB1aW50MzJfdCBpcnFzKCkgY29uc3Qge3JldHVybiBlZGdlczt9CiAgICBib29sIGF0dGFjaGVkKCkgY29uc3Qge3JldHVybiBvbjt9CiAgICBib29sIHJlYWQoKSB7KytyZWFkczsgKytjbG9jazsgaWYgKGZsb29kKSArK2VkZ2VzOyByZXR1cm4gcmVhZE9LO30KICAgIHZvaWQgY29uc3VtZWQodWludDMyX3Qgc2Vlbikge2NvbnN1bWVkQ291bnQgPSBzZWVuO30KICAgIGJvb2wgcG93ZXIoKSB7Kytwb3dlcnM7IHBvd2VyQXQgPSBjbG9jaysrOyByZXR1cm4gcG93ZXJPSzt9CiAgICBib29sIGFwcGx5KCkgeysrYXBwbGllczsgYXBwbHlBdCA9IGNsb2NrKys7IHJldHVybiBhcHBseU9LO30KICAgIHZvaWQgd2FrZSgpIHsrK3dha2VzOyBjbG9jayArPSAzNTt9CiAgICB2b2lkIHJlbGVhc2UoKSB7KytyZWxlYXNlczt9CiAgICBib29sIHJlY292ZXIoKSB7KytyZWxvYWRzOyBjbG9jayArPSA2MDA7IGlmIChyZWNvdmVyT0spIHNlcnZpY2UtPnNlZW4gPSBlZGdlczsgcmV0dXJuIHJlY292ZXJPSzt9Cn07CmludCBtYWluKCkgewogICAgS2V5Ym9hcmRTZXJ2aWNlIHM7CiAgICBNb2NrIGlvOyBpby5zZXJ2aWNlID0gJnM7CiAgICBzLmtlZXBhbGl2ZSA9IDEyMDAwOwogICAgLy8gQSBmYWlsZWQgcmVhZCBkb2VzIG5vdCBjb25zdW1lIGl0cyBvbmx5IGVkZ2U7IHJldHJ5IHdpdGhvdXQgYW55IG5ldyBpbnRlcnJ1cHQgc3VjY2VlZHMuCiAgICBpby5lZGdlcyA9IDE7IGlvLnJlYWRPSyA9IGZhbHNlOwogICAgcy5zdGVwKGlvKTsKICAgIENIRUNLKCFzLnNlZW4gJiYgaW8ucmVhZHMgPT0gMSAmJiBzLnJldHJ5RHVlID4gaW8uY2xvY2sgJiYgIXMucmVjb3ZlcmluZyk7CiAgICBDSEVDSyhzLmRlYWRsaW5lKGlvLmNsb2NrLCBpby5lZGdlcykgPT0gcy5yZXRyeUR1ZSk7CiAgICBzLnN0ZXAoaW8pOyBDSEVDSyhpby5yZWFkcyA9PSAxKTsKICAgIGlvLmNsb2NrID0gcy5yZXRyeUR1ZTsgaW8ucmVhZE9LID0gdHJ1ZTsgcy5zdGVwKGlvKTsKICAgIENIRUNLKHMuc2VlbiA9PSAxICYmIGlvLnJlYWRzID09IDIgJiYgIXMucmV0cnlEdWUgJiYgIXMucmVhZEZhaWx1cmVzKTsKICAgIENIRUNLKHMuZGVhZGxpbmUoaW8uY2xvY2ssIGlvLmVkZ2VzKSA+IGlvLmNsb2NrKTsgLy8gbm8gZXhwaXJlZCByZXRyeSBkZWFkbGluZSBzcGlubmluZyB0aGUgd29ya2VyCgogICAgLy8gQW4gaW5wdXQgZmxvb2QgeWllbGRzIGFmdGVyIGEgYm91bmRlZCBiYXRjaCwgYW5kIHRoZSBkdWUgcG93ZXIgY29tbWFuZCBzdGlsbCBydW5zLgogICAgaW8uZmxvb2QgPSB0cnVlOyArK2lvLmVkZ2VzOyBpby5jbG9jayA9IHMua2VlcGFsaXZlOwogICAgY29uc3QgdW5zaWduZWQgYmVmb3JlID0gaW8ucmVhZHM7IHMuc3RlcChpbyk7CiAgICBDSEVDSyhpby5yZWFkcyA9PSBiZWZvcmUgKyBLZXlib2FyZFNlcnZpY2U6OmRyYWluQnVkZ2V0ICYmIGlvLnBvd2VycyA9PSAxKTsKICAgIENIRUNLKHMuZGVhZGxpbmUoaW8uY2xvY2ssIGlvLmVkZ2VzKSA9PSBpby5jbG9jayk7CiAgICBpby5mbG9vZCA9IGZhbHNlOyBzLnN0ZXAoaW8pOyBDSEVDSyhzLnNlZW4gPT0gaW8uZWRnZXMpOwoKICAgIC8vIEEgcXVpZXQgYnV0IGhlYWx0aHkgY29udHJvbGxlciBpcyBuZXZlciByZXNldCwgZXZlbiBhY3Jvc3MgbWFueSBpZGxlIGludGVydmFscy4KICAgIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCAxMDA7ICsraSkge2lvLmNsb2NrID0gcy5rZWVwYWxpdmU7IHMuc3RlcChpbyk7IENIRUNLKCFzLnJlY292ZXJpbmcgJiYgIWlvLnJlbG9hZHMpO30KICAgIENIRUNLKGlvLnBvd2VycyA9PSAxMDEgJiYgaW8ucmVhZHMgPj0gMTAwKTsKCiAgICAvLyBGYWlsZWQga2VlcGFsaXZlOiBHUElPIHdha2UsIGJvdW5kZWQgcmV0cmllcywgdGhlbiBvbmUgcmVsb2FkIGFmdGVyIGEgZGVsYXkuCiAgICBpby5wb3dlck9LID0gZmFsc2U7IGlvLmNsb2NrID0gcy5rZWVwYWxpdmU7CiAgICBzLnN0ZXAoaW8pOyBDSEVDSyhpby53YWtlcyA9PSAxICYmIHMuY29udHJvbEZhaWx1cmVzID09IDEgJiYgIXMucmVjb3ZlcmluZyk7CiAgICBpby5jbG9jayA9IHMucmV0cnlEdWU7IHMuc3RlcChpbyk7IENIRUNLKHMuY29udHJvbEZhaWx1cmVzID09IDIpOwogICAgaW8uY2xvY2sgPSBzLnJldHJ5RHVlOyBzLnN0ZXAoaW8pOyBDSEVDSyhzLnJlY292ZXJpbmcgJiYgaW8ucmVsb2FkcyA9PSAwKTsKICAgIGNvbnN0IHVpbnQ2NF90IGZpcnN0UmVjb3ZlcnkgPSBzLnJlY292ZXJ5RHVlOwogICAgcy5zdGVwKGlvKTsgQ0hFQ0soIWlvLnJlbG9hZHMpOwogICAgaW8uY2xvY2sgPSBmaXJzdFJlY292ZXJ5OyBpby5yZWNvdmVyT0sgPSBmYWxzZTsgcy5zdGVwKGlvKTsKICAgIENIRUNLKGlvLnJlbG9hZHMgPT0gMSAmJiBzLnJlY292ZXJ5RHVlID09IGlvLmNsb2NrICsgMjAwMCAmJiBzLnJlY292ZXJpbmcpOwogICAgZm9yICh1bnNpZ25lZCBpID0gMDsgaSA8IDY7ICsraSkge2lvLmNsb2NrID0gcy5yZWNvdmVyeUR1ZTsgcy5zdGVwKGlvKTt9CiAgICBDSEVDSyhzLnJlY292ZXJ5RHVlID09IGlvLmNsb2NrICsgMzIwMDApOyAvLyBib3VuZGVkIHJldHJ5IGZyZXF1ZW5jeSBkdXJpbmcgYSBwZXJzaXN0ZW50IGZhaWx1cmUKICAgIGlvLmNsb2NrID0gcy5yZWNvdmVyeUR1ZTsgaW8ucmVjb3Zlck9LID0gaW8ucG93ZXJPSyA9IHRydWU7IHMuc3RlcChpbyk7CiAgICBDSEVDSyghcy5yZWNvdmVyaW5nICYmICFzLnJldHJ5RHVlICYmICFzLmNvbnRyb2xGYWlsdXJlcyAmJiAhcy5yZWFkRmFpbHVyZXMgJiYgaW8uYXBwbGllcyA9PSAxKTsKCiAgICAvLyBSZXBlYXRlZCByZWFkIGVycm9ycyBhbHNvIHJlbG9hZCwgYW5kIGRvIG5vdCBwcmV0ZW5kIHRoYXQgdGhlIHBlbmRpbmcgZnJhbWUgd2FzIHJlYWQuCiAgICBpby5yZWFkT0sgPSBmYWxzZTsgKytpby5lZGdlczsKICAgIGNvbnN0IHVpbnQzMl90IHNlZW4gPSBzLnNlZW47CiAgICBzLnN0ZXAoaW8pOyBpby5jbG9jayA9IHMucmV0cnlEdWU7IHMuc3RlcChpbyk7IGlvLmNsb2NrID0gcy5yZXRyeUR1ZTsgcy5zdGVwKGlvKTsKICAgIENIRUNLKHMucmVjb3ZlcmluZyAmJiBzLnNlZW4gPT0gc2VlbiAmJiBzLnJlYWRGYWlsdXJlcyA9PSAzKTsKICAgIGlvLnJlYWRPSyA9IHRydWU7IGlvLmNsb2NrID0gcy5yZWNvdmVyeUR1ZTsgcy5zdGVwKGlvKTsKICAgIENIRUNLKCFzLnJlY292ZXJpbmcgJiYgcy5zZWVuID09IGlvLmVkZ2VzKTsKCiAgICAvLyBBIGZhaWxlZCBzdGF0ZSB1cGRhdGUgcmVtYWlucyBkdWUgYW5kIHJlY292ZXJzIHJhdGhlciB0aGFuIHNpbGVudGx5IGRyb3BwaW5nIHRvdWNocGFkL0xFRCBjb25maWd1cmF0aW9uLgogICAgcy5zdGF0ZVBlbmRpbmcgPSB0cnVlOyBpby5hcHBseU9LID0gZmFsc2U7CiAgICBzLnN0ZXAoaW8pOyBDSEVDSyhzLnN0YXRlUGVuZGluZyAmJiBzLmNvbnRyb2xGYWlsdXJlcyA9PSAxKTsKICAgIGlvLmNsb2NrID0gcy5yZXRyeUR1ZTsgcy5zdGVwKGlvKTsgaW8uY2xvY2sgPSBzLnJldHJ5RHVlOyBzLnN0ZXAoaW8pOwogICAgQ0hFQ0socy5yZWNvdmVyaW5nICYmIHMuc3RhdGVQZW5kaW5nKTsKICAgIGlvLmFwcGx5T0sgPSB0cnVlOyBpby5jbG9jayA9IHMucmVjb3ZlcnlEdWU7IHMuc3RlcChpbyk7IENIRUNLKCFzLnN0YXRlUGVuZGluZyAmJiAhcy5yZWNvdmVyaW5nKTsKCiAgICAvLyBEZXRhY2hlZCBjb3ZlcnMgc3RpbGwgZ2V0IGEgcGVyaW9kaWMgZnJhbWUgcG9sbCwgYWxsb3dpbmcgYSBsb3N0IGF0dGFjaCBlZGdlIHRvIGJlIG9ic2VydmVkIHdpdGhvdXQgcG93ZXIgd3JpdGVzLgogICAgaW8ub24gPSBmYWxzZTsgY29uc3QgdWludDMyX3QgcG93ZXIgPSBpby5wb3dlcnMsIHJlYWRzID0gaW8ucmVhZHM7CiAgICBpby5jbG9jayA9IHMua2VlcGFsaXZlOyBzLnN0ZXAoaW8pOwogICAgQ0hFQ0soaW8ucG93ZXJzID09IHBvd2VyICYmIGlvLnJlYWRzID09IHJlYWRzICsgMSk7CgogICAgLy8gQ291bnRlciB3cmFwIHJlbWFpbnMgYSBzaW5nbGUgcGVuZGluZyBldmVudC4KICAgIHMuc2VlbiA9IFVJTlQzMl9NQVg7IGlvLmVkZ2VzID0gMDsgcy5zdGVwKGlvKTsgQ0hFQ0soIXMuc2VlbiAmJiAhaW8uY29uc3VtZWRDb3VudCk7CiAgICBzdGQ6OnByaW50ZigiUEFTUyBrZXlib2FyZCBzZXJ2aWNlOiAldSBjaGVja3NcbiIsIGNoZWNrcyk7Cn0K
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+#include "../KeyboardService.h"
+#include <cstdio>
+#include <cstdlib>
+#include <cstdint>
+
+static unsigned checks;
+#define CHECK(x) do {if (!(x)) {std::fprintf(stderr, "%s:%d: %s\n", __FILE__, __LINE__, #x); std::exit(1);} ++checks;} while (0)
+struct Mock {
+    uint64_t clock = 1;
+    uint32_t edges = 0, reads = 0, powers = 0, applies = 0, wakes = 0, releases = 0, reloads = 0, consumedCount = 0;
+    uint64_t powerAt = 0, applyAt = 0;   // the clock when each was last called
+    bool on = true, readOK = true, powerOK = true, applyOK = true, recoverOK = true, flood = false;
+    KeyboardService *service = nullptr;
+    uint64_t now() const {return clock;}
+    uint32_t irqs() const {return edges;}
+    bool attached() const {return on;}
+    bool read() {++reads; ++clock; if (flood) ++edges; return readOK;}
+    void consumed(uint32_t seen) {consumedCount = seen;}
+    bool power() {++powers; powerAt = clock++; return powerOK;}
+    bool apply() {++applies; applyAt = clock++; return applyOK;}
+    void wake() {++wakes; clock += 35;}
+    void release() {++releases;}
+    bool recover() {++reloads; clock += 600; if (recoverOK) service->seen = edges; return recoverOK;}
+};
+int main() {
+    KeyboardService s;
+    Mock io; io.service = &s;
+    s.keepalive = 12000;
+    // A failed read does not consume its only edge; retry without any new interrupt succeeds.
+    io.edges = 1; io.readOK = false;
+    s.step(io);
+    CHECK(!s.seen && io.reads == 1 && s.retryDue > io.clock && !s.recovering);
+    CHECK(s.deadline(io.clock, io.edges) == s.retryDue);
+    s.step(io); CHECK(io.reads == 1);
+    io.clock = s.retryDue; io.readOK = true; s.step(io);
+    CHECK(s.seen == 1 && io.reads == 2 && !s.retryDue && !s.readFailures);
+    CHECK(s.deadline(io.clock, io.edges) > io.clock); // no expired retry deadline spinning the worker
+
+    // An input flood yields after a bounded batch, and the due power command still runs.
+    io.flood = true; ++io.edges; io.clock = s.keepalive;
+    const unsigned before = io.reads; s.step(io);
+    CHECK(io.reads == before + KeyboardService::drainBudget && io.powers == 1);
+    CHECK(s.deadline(io.clock, io.edges) == io.clock);
+    io.flood = false; s.step(io); CHECK(s.seen == io.edges);
+
+    // A quiet but healthy controller is never reset, even across many idle intervals.
+    for (unsigned i = 0; i < 100; ++i) {io.clock = s.keepalive; s.step(io); CHECK(!s.recovering && !io.reloads);}
+    CHECK(io.powers == 101 && io.reads >= 100);
+
+    // Failed keepalive: GPIO wake, bounded retries, then one reload after a delay.
+    io.powerOK = false; io.clock = s.keepalive;
+    s.step(io); CHECK(io.wakes == 1 && s.controlFailures == 1 && !s.recovering);
+    io.clock = s.retryDue; s.step(io); CHECK(s.controlFailures == 2);
+    io.clock = s.retryDue; s.step(io); CHECK(s.recovering && io.reloads == 0);
+    const uint64_t firstRecovery = s.recoveryDue;
+    s.step(io); CHECK(!io.reloads);
+    io.clock = firstRecovery; io.recoverOK = false; s.step(io);
+    CHECK(io.reloads == 1 && s.recoveryDue == io.clock + 2000 && s.recovering);
+    for (unsigned i = 0; i < 6; ++i) {io.clock = s.recoveryDue; s.step(io);}
+    CHECK(s.recoveryDue == io.clock + 32000); // bounded retry frequency during a persistent failure
+    io.clock = s.recoveryDue; io.recoverOK = io.powerOK = true; s.step(io);
+    CHECK(!s.recovering && !s.retryDue && !s.controlFailures && !s.readFailures && io.applies == 1);
+
+    // Repeated read errors also reload, and do not pretend that the pending frame was read.
+    io.readOK = false; ++io.edges;
+    const uint32_t seen = s.seen;
+    s.step(io); io.clock = s.retryDue; s.step(io); io.clock = s.retryDue; s.step(io);
+    CHECK(s.recovering && s.seen == seen && s.readFailures == 3);
+    io.readOK = true; io.clock = s.recoveryDue; s.step(io);
+    CHECK(!s.recovering && s.seen == io.edges);
+
+    // A failed state update remains due and recovers rather than silently dropping touchpad/LED configuration.
+    s.statePending = true; io.applyOK = false;
+    s.step(io); CHECK(s.statePending && s.controlFailures == 1);
+    io.clock = s.retryDue; s.step(io); io.clock = s.retryDue; s.step(io);
+    CHECK(s.recovering && s.statePending);
+    io.applyOK = true; io.clock = s.recoveryDue; s.step(io); CHECK(!s.statePending && !s.recovering);
+
+    // Detached covers still get a periodic frame poll, allowing a lost attach edge to be observed without power writes.
+    io.on = false; const uint32_t power = io.powers, reads = io.reads;
+    io.clock = s.keepalive; s.step(io);
+    CHECK(io.powers == power && io.reads == reads + 1);
+
+    // Counter wrap remains a single pending event.
+    s.seen = UINT32_MAX; io.edges = 0; s.step(io); CHECK(!s.seen && !io.consumedCount);
+    std::printf("PASS keyboard service: %u checks\n", checks);
+}

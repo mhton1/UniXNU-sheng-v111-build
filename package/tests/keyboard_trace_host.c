@@ -1,1 +1,75 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gSG9zdCB0ZXN0cyBvZiB0aGUgY292ZXIncyByZWNlbnQtZnJhbWUgdHJhY2UgKHBhY2thZ2UvS2V5Ym9hcmRUcmFjZS5oKS4KI2luY2x1ZGUgPHN0ZGlvLmg+CiNpbmNsdWRlIDxzdGRsaWIuaD4KI2luY2x1ZGUgPHN0cmluZy5oPgojaW5jbHVkZSAiLi4vS2V5Ym9hcmRUcmFjZS5oIgoKc3RhdGljIHVuc2lnbmVkIGNoZWNrczsKI2RlZmluZSBDSEVDSyh4KSBkbyB7aWYgKCEoeCkpIHtmcHJpbnRmKHN0ZGVyciwgIiVzOiVkOiAlc1xuIiwgX19GSUxFX18sIF9fTElORV9fLCAjeCk7IGV4aXQoMSk7fSArK2NoZWNrczt9IHdoaWxlICgwKQoKc3RhdGljIHZvaWQgZW1wdHlfdHJhY2Uodm9pZCkKewogICAgc3RydWN0IGtiX3RyYWNlIHQ7IG1lbXNldCgmdCwgMCwgc2l6ZW9mIHQpOwogICAgc3RydWN0IGtiX3RyYWNlX3N1bW1hcnkgczsKICAgIGtiX3RyYWNlX3N1bW1hcml6ZSgmdCwgNTAwMCwgJnMpOwogICAgQ0hFQ0socy5jb3VudCA9PSAwICYmICFzdHJjbXAocy5raW5kcywgIiIpKTsKICAgIENIRUNLKHMuc2luY2VfYW55ID09IEtCX1RSQUNFX05FVkVSICYmIHMuc2luY2VfaW5wdXQgPT0gS0JfVFJBQ0VfTkVWRVIgJiYgcy5zaW5jZV9hY2NlbCA9PSBLQl9UUkFDRV9ORVZFUik7Cn0KCnN0YXRpYyB2b2lkIGtpbmRzX29sZGVzdF9maXJzdF93aXRoX2FnZXModm9pZCkKewogICAgc3RydWN0IGtiX3RyYWNlIHQ7IG1lbXNldCgmdCwgMCwgc2l6ZW9mIHQpOwogICAga2JfdHJhY2VfcHVzaCgmdCwgMTAwMCwgS2JUcmFjZUFjY2VsKTsKICAgIGtiX3RyYWNlX3B1c2goJnQsIDExMDAsIEtiVHJhY2VUb3VjaHBhZCk7CiAgICBrYl90cmFjZV9wdXNoKCZ0LCAxMTUwLCBLYlRyYWNlS2V5Ym9hcmQpOwogICAga2JfdHJhY2VfcHVzaCgmdCwgMTE5MCwgS2JUcmFjZUF0dGFjaCk7CiAgICBzdHJ1Y3Qga2JfdHJhY2Vfc3VtbWFyeSBzOwogICAga2JfdHJhY2Vfc3VtbWFyaXplKCZ0LCAxMjAwLCAmcyk7CiAgICBDSEVDSyhzLmNvdW50ID09IDQgJiYgIXN0cmNtcChzLmtpbmRzLCAieHRrYSIpKTsKICAgIENIRUNLKHMuc2luY2VfYW55ID09IDEwICYmIHMuc2luY2VfaW5wdXQgPT0gNTAgJiYgcy5zaW5jZV9hY2NlbCA9PSAyMDApOwp9CgpzdGF0aWMgdm9pZCBrZWVwc190aGVfbGFzdF9zaXh0ZWVuKHZvaWQpCnsKICAgIHN0cnVjdCBrYl90cmFjZSB0OyBtZW1zZXQoJnQsIDAsIHNpemVvZiB0KTsKICAgIGtiX3RyYWNlX3B1c2goJnQsIDEwLCBLYlRyYWNlQWNjZWwpOyAgICAgICAgICAgICAgICAgIC8vIHB1c2hlZCBvdXQgYmVsb3cKICAgIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCBLQl9UUkFDRV9GUkFNRVM7ICsraSkga2JfdHJhY2VfcHVzaCgmdCwgMTAwICsgaSwgaSAmIDEgPyBLYlRyYWNlQ29uc3VtZXIgOiBLYlRyYWNlVG91Y2hwYWQpOwogICAgc3RydWN0IGtiX3RyYWNlX3N1bW1hcnkgczsKICAgIGtiX3RyYWNlX3N1bW1hcml6ZSgmdCwgMjAwLCAmcyk7CiAgICBDSEVDSyhzLmNvdW50ID09IEtCX1RSQUNFX0ZSQU1FUyAmJiAhc3RyY21wKHMua2luZHMsICJ0Y3RjdGN0Y3RjdGN0Y3RjIikpOwogICAgQ0hFQ0socy5zaW5jZV9hbnkgPT0gMjAwIC0gKDEwMCArIEtCX1RSQUNFX0ZSQU1FUyAtIDEpICYmIHMuc2luY2VfaW5wdXQgPT0gcy5zaW5jZV9hbnkpOwogICAgQ0hFQ0socy5zaW5jZV9hY2NlbCA9PSBLQl9UUkFDRV9ORVZFUik7ICAgICAgICAgICAgICAgLy8gdGhlIG9ubHkgYWNjZWxlcm9tZXRlciBmcmFtZSBpcyBubyBsb25nZXIgaGVsZAp9CgpzdGF0aWMgdm9pZCBldmVyeV9raW5kX2hhc19hX2xldHRlcih2b2lkKQp7CiAgICBzdHJ1Y3Qga2JfdHJhY2UgdDsgbWVtc2V0KCZ0LCAwLCBzaXplb2YgdCk7CiAgICBjb25zdCBlbnVtIGtiX3RyYWNlX2tpbmQgYWxsW10gPSB7S2JUcmFjZUludmFsaWQsIEtiVHJhY2VLZXlib2FyZCwgS2JUcmFjZUNvbnN1bWVyLCBLYlRyYWNlVG91Y2hwYWQsIEtiVHJhY2VBdHRhY2gsIEtiVHJhY2VBY2NlbCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBLYlRyYWNlQXV0aCwgS2JUcmFjZU90aGVyfTsKICAgIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCBzaXplb2YgYWxsIC8gc2l6ZW9mICphbGw7ICsraSkga2JfdHJhY2VfcHVzaCgmdCwgMSwgYWxsW2ldKTsKICAgIHN0cnVjdCBrYl90cmFjZV9zdW1tYXJ5IHM7CiAgICBrYl90cmFjZV9zdW1tYXJpemUoJnQsIDEsICZzKTsKICAgIENIRUNLKCFzdHJjbXAocy5raW5kcywgIi1rY3RheHVvIikpOwogICAgQ0hFQ0socy5zaW5jZV9pbnB1dCA9PSAwICYmIHMuc2luY2VfYWNjZWwgPT0gMCk7Cn0KCnN0YXRpYyB2b2lkIHRoZV9jbG9ja19tYXlfd3JhcCh2b2lkKQp7CiAgICBzdHJ1Y3Qga2JfdHJhY2UgdDsgbWVtc2V0KCZ0LCAwLCBzaXplb2YgdCk7CiAgICBrYl90cmFjZV9wdXNoKCZ0LCAweGZmZmZmZmYwdSwgS2JUcmFjZUFjY2VsKTsKICAgIHN0cnVjdCBrYl90cmFjZV9zdW1tYXJ5IHM7CiAgICBrYl90cmFjZV9zdW1tYXJpemUoJnQsIDB4MTB1LCAmcyk7CiAgICBDSEVDSyhzLnNpbmNlX2FjY2VsID09IDB4MjB1ICYmIHMuc2luY2VfYW55ID09IDB4MjB1KTsKfQoKaW50IG1haW4odm9pZCkKewogICAgZW1wdHlfdHJhY2UoKTsKICAgIGtpbmRzX29sZGVzdF9maXJzdF93aXRoX2FnZXMoKTsKICAgIGtlZXBzX3RoZV9sYXN0X3NpeHRlZW4oKTsKICAgIGV2ZXJ5X2tpbmRfaGFzX2FfbGV0dGVyKCk7CiAgICB0aGVfY2xvY2tfbWF5X3dyYXAoKTsKICAgIHByaW50ZigiY2hlY2tzICV1XG4iLCBjaGVja3MpOwogICAgcmV0dXJuIDA7Cn0K
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Host tests of the cover's recent-frame trace (package/KeyboardTrace.h).
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include "../KeyboardTrace.h"
+
+static unsigned checks;
+#define CHECK(x) do {if (!(x)) {fprintf(stderr, "%s:%d: %s\n", __FILE__, __LINE__, #x); exit(1);} ++checks;} while (0)
+
+static void empty_trace(void)
+{
+    struct kb_trace t; memset(&t, 0, sizeof t);
+    struct kb_trace_summary s;
+    kb_trace_summarize(&t, 5000, &s);
+    CHECK(s.count == 0 && !strcmp(s.kinds, ""));
+    CHECK(s.since_any == KB_TRACE_NEVER && s.since_input == KB_TRACE_NEVER && s.since_accel == KB_TRACE_NEVER);
+}
+
+static void kinds_oldest_first_with_ages(void)
+{
+    struct kb_trace t; memset(&t, 0, sizeof t);
+    kb_trace_push(&t, 1000, KbTraceAccel);
+    kb_trace_push(&t, 1100, KbTraceTouchpad);
+    kb_trace_push(&t, 1150, KbTraceKeyboard);
+    kb_trace_push(&t, 1190, KbTraceAttach);
+    struct kb_trace_summary s;
+    kb_trace_summarize(&t, 1200, &s);
+    CHECK(s.count == 4 && !strcmp(s.kinds, "xtka"));
+    CHECK(s.since_any == 10 && s.since_input == 50 && s.since_accel == 200);
+}
+
+static void keeps_the_last_sixteen(void)
+{
+    struct kb_trace t; memset(&t, 0, sizeof t);
+    kb_trace_push(&t, 10, KbTraceAccel);                  // pushed out below
+    for (unsigned i = 0; i < KB_TRACE_FRAMES; ++i) kb_trace_push(&t, 100 + i, i & 1 ? KbTraceConsumer : KbTraceTouchpad);
+    struct kb_trace_summary s;
+    kb_trace_summarize(&t, 200, &s);
+    CHECK(s.count == KB_TRACE_FRAMES && !strcmp(s.kinds, "tctctctctctctctc"));
+    CHECK(s.since_any == 200 - (100 + KB_TRACE_FRAMES - 1) && s.since_input == s.since_any);
+    CHECK(s.since_accel == KB_TRACE_NEVER);               // the only accelerometer frame is no longer held
+}
+
+static void every_kind_has_a_letter(void)
+{
+    struct kb_trace t; memset(&t, 0, sizeof t);
+    const enum kb_trace_kind all[] = {KbTraceInvalid, KbTraceKeyboard, KbTraceConsumer, KbTraceTouchpad, KbTraceAttach, KbTraceAccel,
+                                      KbTraceAuth, KbTraceOther};
+    for (unsigned i = 0; i < sizeof all / sizeof *all; ++i) kb_trace_push(&t, 1, all[i]);
+    struct kb_trace_summary s;
+    kb_trace_summarize(&t, 1, &s);
+    CHECK(!strcmp(s.kinds, "-kctaxuo"));
+    CHECK(s.since_input == 0 && s.since_accel == 0);
+}
+
+static void the_clock_may_wrap(void)
+{
+    struct kb_trace t; memset(&t, 0, sizeof t);
+    kb_trace_push(&t, 0xfffffff0u, KbTraceAccel);
+    struct kb_trace_summary s;
+    kb_trace_summarize(&t, 0x10u, &s);
+    CHECK(s.since_accel == 0x20u && s.since_any == 0x20u);
+}
+
+int main(void)
+{
+    empty_trace();
+    kinds_oldest_first_with_ages();
+    keeps_the_last_sixteen();
+    every_kind_has_a_letter();
+    the_clock_may_wrap();
+    printf("checks %u\n", checks);
+    return 0;
+}

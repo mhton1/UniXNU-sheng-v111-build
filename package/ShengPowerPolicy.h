@@ -1,1 +1,198 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gU2hhcmVkIHBvd2VyLXBvbGljeSBBQkkgYmV0d2VlbiBJT1BNcm9vdERvbWFpbiBQTSBzZXR0aW5ncywgcm9vdC1vbmx5IHN5c2N0bHMgKEJvb3REaWFnRXhwb3J0LmMpLAovLyBhbmQgYm9hcmQgaGFyZHdhcmUgZHJpdmVycyAoYmF0dGVyeSwgYmFja2xpZ2h0LCBidXR0b25zLCBzbGVlcCwgQ1BVL0dQVSBEVkZTLCBhdWRpbywga2V5Ym9hcmQsIExFRCkuCi8vIFB1cmUgaW5saW5lIGhlbHBlcnMgYXJlIGZyZWVzdGFuZGluZyBDMTEvQysrMTcgc2FmZSBmb3IgaG9zdCB1bml0IHRlc3RzLgojaWZuZGVmIFNIRU5HX1BPV0VSX1BPTElDWV9ICiNkZWZpbmUgU0hFTkdfUE9XRVJfUE9MSUNZX0gKCiNpbmNsdWRlIDxzdGRpbnQuaD4KI2lmbmRlZiBfX2NwbHVzcGx1cwojaW5jbHVkZSA8c3RkYm9vbC5oPgojZW5kaWYKCiNpZmRlZiBfX2NwbHVzcGx1cwpleHRlcm4gIkMiIHsKI2VuZGlmCgojaWZkZWYgX19jcGx1c3BsdXMKI2RlZmluZSBTSEVOR19QTV9FTlVNIGVudW0gOiB1aW50MzJfdAojZWxzZQojZGVmaW5lIFNIRU5HX1BNX0VOVU0gZW51bQojZW5kaWYKCi8vIEVmZmVjdGl2ZSBwbGF0Zm9ybSBwb3dlciBtb2RlIChrZXJuLnVuaXhudV9wb3dlcl9tb2RlKS4KU0hFTkdfUE1fRU5VTSB7CiAgICBTSEVOR19QTV9BVVRPID0gMHUsCiAgICBTSEVOR19QTV9MT1dfUE9XRVIgPSAxdSwKICAgIFNIRU5HX1BNX0hJR0hfUE9XRVIgPSAydSwKfTsKCi8vIEJpdG1hc2sgb2YgSU9QTXJvb3REb21haW4gUE0gc2V0dGluZ3MgYW5kIGxpdmUgQUMgc3RhdGUgKHNoZW5nX3BtX3NldHRpbmdzX21hc2spLgpTSEVOR19QTV9FTlVNIHsKICAgIFNIRU5HX1BNX0JJVF9TTEVFUF9PTl9QV1JfQlROICA9ICgxdSA8PCAwKSwKICAgIFNIRU5HX1BNX0JJVF9XQUtFX09OX0NMQU1TSEVMTCA9ICgxdSA8PCAxKSwKICAgIFNIRU5HX1BNX0JJVF9XQUtFX09OX0FDICAgICAgICA9ICgxdSA8PCAyKSwKICAgIFNIRU5HX1BNX0JJVF9ESVNQTEFZX0RJTSAgICAgICA9ICgxdSA8PCAzKSwKICAgIFNIRU5HX1BNX0JJVF9TSUxFTlRfUlVOTklORyAgICA9ICgxdSA8PCA0KSwKICAgIFNIRU5HX1BNX0JJVF9QUk9fTU9ERSAgICAgICAgICA9ICgxdSA8PCA1KSwKICAgIFNIRU5HX1BNX0JJVF9BQ19DT05ORUNURUQgICAgICA9ICgxdSA8PCAxNiksCiAgICBTSEVOR19QTV9TRVRUSU5HU19ERUZBVUxUICAgICAgPSBTSEVOR19QTV9CSVRfU0xFRVBfT05fUFdSX0JUTiB8CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBTSEVOR19QTV9CSVRfV0FLRV9PTl9DTEFNU0hFTEwgfAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgU0hFTkdfUE1fQklUX1dBS0VfT05fQUMgfAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgU0hFTkdfUE1fQklUX0RJU1BMQVlfRElNLAp9OwoKLy8gQm91bmRzIGZvciBvcHQtaW4gY2hhcmdlIGxpbWl0LCBrZXlib2FyZCBiYWNrbGlnaHQsIGZyb250IExFRCBtb2RlLCBhbmQgTFBNIGJhY2tsaWdodCBzY2FsaW5nLgpTSEVOR19QTV9FTlVNIHsKICAgIFNIRU5HX0NIQVJHRV9MSU1JVF9PRkYgICA9IDB1LAogICAgU0hFTkdfQ0hBUkdFX0xJTUlUX01JTiAgID0gNjB1LAogICAgU0hFTkdfQ0hBUkdFX0xJTUlUX01BWCAgID0gOTV1LAogICAgU0hFTkdfQ0hBUkdFX0xJTUlUX0hZU1QgID0gMnUsCiAgICBTSEVOR19LQl9CQUNLTElHSFRfTUFYICAgPSAxMDB1LAogICAgU0hFTkdfTEVEX01PREVfQVVUTyAgICAgID0gMHUsCiAgICBTSEVOR19MRURfTU9ERV9PRkYgICAgICAgPSAxdSwKICAgIFNIRU5HX0xFRF9NT0RFX09OICAgICAgICA9IDJ1LAogICAgLy8gS1RaODg2NiBleHBvbmVudGlhbCBtb2RlOiAxLjAwMzA0MDU3Ml4oLTU0KSB+PSAwLjg0ODcgKH44NSUgcGh5c2ljYWwgbml0cykuCiAgICAvLyBGbG9vciBtYXRjaGVzIFNoYXJreVdvQSBBZHJlbm83NDAtS01EIGdfUGN0VG9EYnZbMF0gPSAxMDAgKGRpbS1yZWFkYWJsZSwgbmV2ZXIgb2ZmKS4KICAgIFNIRU5HX0JMX0xQTV9FWFBfU1RFUCAgICA9IDU0dSwKICAgIFNIRU5HX0JMX01BQ09TX01JTl9MRVZFTCA9IDEwMHUsCn07CgojdW5kZWYgU0hFTkdfUE1fRU5VTQoKI2lmIGRlZmluZWQoU0hFTkdfUE9XRVJfUE9MSUNZX0lNUEwpCiNkZWZpbmUgU0hFTkdfUE1fV0VBSwojZGVmaW5lIFNIRU5HX1BNX1BSRVNFTlQoc3ltKSAoMSkKI2Vsc2UKI2RlZmluZSBTSEVOR19QTV9XRUFLIF9fYXR0cmlidXRlX18oKHdlYWtfaW1wb3J0KSkKI2RlZmluZSBTSEVOR19QTV9QUkVTRU5UKHN5bSkgKCYoc3ltKSAhPSAwKQojZW5kaWYKCi8vIFNoYXJlZCBhdG9taWMgZ2xvYmFscyBkZWZpbmVkIGluIFNoZW5nUG93ZXJQb2xpY3kuY3BwLgpleHRlcm4gdm9sYXRpbGUgdWludDMyX3Qgc2hlbmdfcG93ZXJfbW9kZSBTSEVOR19QTV9XRUFLOwpleHRlcm4gdm9sYXRpbGUgdWludDMyX3Qgc2hlbmdfcG1fc2V0dGluZ3NfbWFzayBTSEVOR19QTV9XRUFLOwpleHRlcm4gdm9sYXRpbGUgdWludDMyX3Qgc2hlbmdfY2hhcmdlX2xpbWl0X3BjdCBTSEVOR19QTV9XRUFLOwpleHRlcm4gdm9sYXRpbGUgdWludDMyX3Qgc2hlbmdfa2JfYmFja2xpZ2h0X2xldmVsIFNIRU5HX1BNX1dFQUs7CmV4dGVybiB2b2xhdGlsZSB1aW50MzJfdCBzaGVuZ19sZWRfbW9kZSBTSEVOR19QTV9XRUFLOwovLyBbMF0gc3RhZ2UgKDEgcHJvYmluZywgMiByZWdpc3RlcmVkLCAtMSBubyByb290IGRvbWFpbiwgLTIgdGhyZWFkIGZhaWwpLCBbMV0gUE1TZXR0aW5nIGNhbGxiYWNrcywKLy8gWzJdIHVzZXJzcGFjZSBtb2RlIG92ZXJyaWRlcywgWzNdIEFDIHN0YXRlIHVwZGF0ZXMuCmV4dGVybiB2b2xhdGlsZSBpbnQzMl90IHNoZW5nX3Bvd2VyX3BvbGljeV9zdGF0c1s0XSBTSEVOR19QTV9XRUFLOwoKLy8gUG9saWN5IGNvbnRyb2xsZXIgZW50cnkgcG9pbnQgYW5kIGF0b21pYyBtdXRhdG9ycyAoU2hlbmdQb3dlclBvbGljeS5jcHApLgp2b2lkIHNoZW5nX3Bvd2VyX3BvbGljeV9wcm9iZSh2b2lkKSBTSEVOR19QTV9XRUFLOwp2b2lkIHNoZW5nX3Bvd2VyX3BvbGljeV9zZXRfbW9kZSh1aW50MzJfdCBtb2RlLCBpbnQgZnJvbV91c2Vyc3BhY2UpIFNIRU5HX1BNX1dFQUs7CnZvaWQgc2hlbmdfcG93ZXJfcG9saWN5X3NldF9hYyhpbnQgY29ubmVjdGVkKSBTSEVOR19QTV9XRUFLOwoKLy8gV2Vhay1pbXBvcnQgc2xlZXAgcXVpZXNjZSBhbmQgcnVudGltZSBhY3R1YXRpb24gaG9va3MgcHJvdmlkZWQgYnkgYm9hcmQgZHJpdmVycy4Kdm9pZCBzaGVuZ19jcHVmcmVxX3NsZWVwX3F1aWVzY2Uodm9pZCkgX19hdHRyaWJ1dGVfXygod2Vha19pbXBvcnQpKTsKdm9pZCBzaGVuZ19ncHVfc2xlZXBfcXVpZXNjZSh2b2lkKSBfX2F0dHJpYnV0ZV9fKCh3ZWFrX2ltcG9ydCkpOwp2b2lkIHNoZW5nX2F1ZGlvX3NsZWVwX3F1aWVzY2Uodm9pZCkgX19hdHRyaWJ1dGVfXygod2Vha19pbXBvcnQpKTsKdm9pZCBzaGVuZ19idF9zbGVlcF9xdWllc2NlKHZvaWQpIF9fYXR0cmlidXRlX18oKHdlYWtfaW1wb3J0KSk7CnZvaWQgc2hlbmdfYmFja2xpZ2h0X3BvbGljeV9yZWZyZXNoKHZvaWQpIF9fYXR0cmlidXRlX18oKHdlYWtfaW1wb3J0KSk7CnZvaWQgc2hlbmdfYmF0dGVyeV9jaGFyZ2VfbGltaXRfcmVmcmVzaCh2b2lkKSBfX2F0dHJpYnV0ZV9fKCh3ZWFrX2ltcG9ydCkpOwp2b2lkIHNoZW5nX2tiX2JhY2tsaWdodF9hcHBseSh1aW50MzJfdCBsZXZlbCkgX19hdHRyaWJ1dGVfXygod2Vha19pbXBvcnQpKTsKdm9pZCBzaGVuZ19sZWRfcmVmcmVzaCh2b2lkKSBfX2F0dHJpYnV0ZV9fKCh3ZWFrX2ltcG9ydCkpOwp2b2lkIHNoZW5nX2xlZF9wcm9iZSh2b2lkKSBfX2F0dHJpYnV0ZV9fKCh3ZWFrX2ltcG9ydCkpOwoKLy8gUHVyZSBwb2xpY3kgdmFsaWRhdGlvbiBhbmQgZXZhbHVhdGlvbiBoZWxwZXJzIChmcmVlc3RhbmRpbmcsIG5vIGdsb2JhbCBzdGF0ZSBhY2Nlc3MpLgpzdGF0aWMgaW5saW5lIGJvb2wgc2hlbmdfcG93ZXJfbW9kZV92YWxpZCh1aW50MzJfdCBtb2RlKQp7CiAgICByZXR1cm4gbW9kZSA8PSBTSEVOR19QTV9ISUdIX1BPV0VSOwp9CgpzdGF0aWMgaW5saW5lIHVpbnQzMl90IHNoZW5nX3Bvd2VyX3NldHRpbmdfYXBwbHkodWludDMyX3QgbWFzaywgdWludDMyX3QgYml0LCBib29sIGVuYWJsZWQpCnsKICAgIHJldHVybiBlbmFibGVkID8gKG1hc2sgfCBiaXQpIDogKG1hc2sgJiB+Yml0KTsKfQoKc3RhdGljIGlubGluZSBib29sIHNoZW5nX3Bvd2VyX3NldHRpbmdfZW5hYmxlZCh1aW50MzJfdCBzZXR0aW5nc19tYXNrLCB1aW50MzJfdCBiaXQpCnsKICAgIHJldHVybiAoc2V0dGluZ3NfbWFzayAmIGJpdCkgIT0gMHU7Cn0KCi8vIEVmZmVjdGl2ZSBtb2RlOiBvbmNlIHVzZXJzcGFjZSBzZXRzIGtlcm4udW5peG51X3Bvd2VyX21vZGUsIHRoYXQgY2hvaWNlIHRha2VzIHByZWNlZGVuY2U7Ci8vIGJlZm9yZSBhbnkgdXNlcnNwYWNlIG92ZXJyaWRlLCBJT1BNcm9vdERvbWFpbiBTaWxlbnRSdW5uaW5nIC8gUHJvTW9kZSBjb250cm9sIHRoZSBtb2RlLgpzdGF0aWMgaW5saW5lIHVpbnQzMl90IHNoZW5nX3Bvd2VyX2VmZmVjdGl2ZV9tb2RlKHVpbnQzMl90IHVzZXJfbW9kZSwgYm9vbCB1c2VyX292ZXJyaWRlLCB1aW50MzJfdCBzZXR0aW5nc19tYXNrKQp7CiAgICBpZiAodXNlcl9vdmVycmlkZSkgcmV0dXJuIHNoZW5nX3Bvd2VyX21vZGVfdmFsaWQodXNlcl9tb2RlKSA/IHVzZXJfbW9kZSA6IFNIRU5HX1BNX0FVVE87CiAgICBpZiAoc2V0dGluZ3NfbWFzayAmIFNIRU5HX1BNX0JJVF9TSUxFTlRfUlVOTklORykgcmV0dXJuIFNIRU5HX1BNX0xPV19QT1dFUjsKICAgIGlmIChzZXR0aW5nc19tYXNrICYgU0hFTkdfUE1fQklUX1BST19NT0RFKSByZXR1cm4gU0hFTkdfUE1fSElHSF9QT1dFUjsKICAgIHJldHVybiBTSEVOR19QTV9BVVRPOwp9CgpzdGF0aWMgaW5saW5lIGJvb2wgc2hlbmdfcG93ZXJfY2hhcmdlX2xpbWl0X3ZhbGlkKHVpbnQzMl90IHBjdCkKewogICAgcmV0dXJuIHBjdCA9PSBTSEVOR19DSEFSR0VfTElNSVRfT0ZGIHx8IChwY3QgPj0gU0hFTkdfQ0hBUkdFX0xJTUlUX01JTiAmJiBwY3QgPD0gU0hFTkdfQ0hBUkdFX0xJTUlUX01BWCk7Cn0KCnN0YXRpYyBpbmxpbmUgYm9vbCBzaGVuZ19wb3dlcl9rYl9iYWNrbGlnaHRfdmFsaWQodWludDMyX3QgbGV2ZWwpCnsKICAgIHJldHVybiBsZXZlbCA8PSBTSEVOR19LQl9CQUNLTElHSFRfTUFYOwp9CgpzdGF0aWMgaW5saW5lIGJvb2wgc2hlbmdfcG93ZXJfbGVkX21vZGVfdmFsaWQodWludDMyX3QgbW9kZSkKewogICAgcmV0dXJuIG1vZGUgPD0gU0hFTkdfTEVEX01PREVfT047Cn0KCnN0YXRpYyBpbmxpbmUgYm9vbCBzaGVuZ19wb3dlcl9zaG91bGRfaG9sZF9wb3dlcl9idG4odWludDMyX3Qgc2V0dGluZ3NfbWFzaykKewogICAgcmV0dXJuIChzZXR0aW5nc19tYXNrICYgU0hFTkdfUE1fQklUX1NMRUVQX09OX1BXUl9CVE4pICE9IDB1Owp9CgpzdGF0aWMgaW5saW5lIHVpbnQzMl90IHNoZW5nX3Bvd2VyX2xpZF9zbGVlcF9jZmcodWludDMyX3Qgc2F2ZWRfY2ZnLCB1aW50MzJfdCBhcm1lZF9jZmcsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB1aW50MzJfdCBpbnRyX2VuYWJsZV9iaXQsIHVpbnQzMl90IHNldHRpbmdzX21hc2spCnsKICAgIHJldHVybiAoc2V0dGluZ3NfbWFzayAmIFNIRU5HX1BNX0JJVF9XQUtFX09OX0NMQU1TSEVMTCkgPyBhcm1lZF9jZmcgOiAoc2F2ZWRfY2ZnICYgfmludHJfZW5hYmxlX2JpdCk7Cn0KCi8vIEJhbGFuY2VkIExvdyBQb3dlciBNb2RlIGJhY2tsaWdodCBzY2FsaW5nOiBrZWVwcyAwIGNvbXBsZXRlbHkgb2ZmLCBsZWF2ZXMgQXV0by9IaWdoUG93ZXIgdW5jaGFuZ2VkLAovLyBhbmQgaW4gTG93IFBvd2VyIE1vZGUgc2NhbGVzIHBoeXNpY2FsIG91dHB1dCB0byB+ODUlIG5pdHMgbW9ub3RvbmljYWxseSB3aXRob3V0IGV2ZXIgdHVybmluZyBhCi8vIG5vbi16ZXJvIGxldmVsIGludG8gMC4gTmV2ZXIgbXV0YXRlcyB0aGUgc3RvcmVkIHVzZXIgYnJpZ2h0bmVzcyBsZXZlbC4Kc3RhdGljIGlubGluZSB1aW50MzJfdCBzaGVuZ19iYWNrbGlnaHRfbHBtX3NjYWxlKHVpbnQzMl90IGxldmVsLCB1aW50MzJfdCBwb3dlcl9tb2RlKQp7CiAgICBpZiAobGV2ZWwgPT0gMHUgfHwgcG93ZXJfbW9kZSAhPSBTSEVOR19QTV9MT1dfUE9XRVIpIHJldHVybiBsZXZlbDsKICAgIGlmIChsZXZlbCA8PSBTSEVOR19CTF9NQUNPU19NSU5fTEVWRUwpIHJldHVybiBsZXZlbDsKICAgIGNvbnN0IHVpbnQzMl90IHNjYWxlZCA9IGxldmVsID4gU0hFTkdfQkxfTFBNX0VYUF9TVEVQID8gKGxldmVsIC0gU0hFTkdfQkxfTFBNX0VYUF9TVEVQKSA6IFNIRU5HX0JMX01BQ09TX01JTl9MRVZFTDsKICAgIHJldHVybiBzY2FsZWQgPCBTSEVOR19CTF9NQUNPU19NSU5fTEVWRUwgPyBTSEVOR19CTF9NQUNPU19NSU5fTEVWRUwgOiBzY2FsZWQ7Cn0KCi8vIENvbnZlbmllbmNlIHdlYWstc2FmZSByZWFkZXJzIGZvciBrZXJuZWwgZHJpdmVycyAob25seSBsaW5rZWQgaWYgY2FsbGVkKS4Kc3RhdGljIGlubGluZSB1aW50MzJfdCBzaGVuZ19wb3dlcl9yZWFkX21vZGUodm9pZCkKewogICAgcmV0dXJuIFNIRU5HX1BNX1BSRVNFTlQoc2hlbmdfcG93ZXJfbW9kZSkgPyBfX2F0b21pY19sb2FkX24oJnNoZW5nX3Bvd2VyX21vZGUsIF9fQVRPTUlDX0FDUVVJUkUpIDogU0hFTkdfUE1fQVVUTzsKfQoKc3RhdGljIGlubGluZSB1aW50MzJfdCBzaGVuZ19wb3dlcl9yZWFkX3NldHRpbmdzKHZvaWQpCnsKICAgIHJldHVybiBTSEVOR19QTV9QUkVTRU5UKHNoZW5nX3BtX3NldHRpbmdzX21hc2spID8gX19hdG9taWNfbG9hZF9uKCZzaGVuZ19wbV9zZXR0aW5nc19tYXNrLCBfX0FUT01JQ19BQ1FVSVJFKSA6IFNIRU5HX1BNX1NFVFRJTkdTX0RFRkFVTFQ7Cn0KCnN0YXRpYyBpbmxpbmUgYm9vbCBzaGVuZ19wb3dlcl9iaXRfZW5hYmxlZCh1aW50MzJfdCBiaXQpCnsKICAgIHJldHVybiAoc2hlbmdfcG93ZXJfcmVhZF9zZXR0aW5ncygpICYgYml0KSAhPSAwdTsKfQoKc3RhdGljIGlubGluZSB1aW50MzJfdCBzaGVuZ19wb3dlcl9yZWFkX2NoYXJnZV9saW1pdCh2b2lkKQp7CiAgICByZXR1cm4gU0hFTkdfUE1fUFJFU0VOVChzaGVuZ19jaGFyZ2VfbGltaXRfcGN0KSA/IF9fYXRvbWljX2xvYWRfbigmc2hlbmdfY2hhcmdlX2xpbWl0X3BjdCwgX19BVE9NSUNfQUNRVUlSRSkgOiBTSEVOR19DSEFSR0VfTElNSVRfT0ZGOwp9CgpzdGF0aWMgaW5saW5lIHVpbnQzMl90IHNoZW5nX3Bvd2VyX3JlYWRfa2JfYmFja2xpZ2h0KHZvaWQpCnsKICAgIHJldHVybiBTSEVOR19QTV9QUkVTRU5UKHNoZW5nX2tiX2JhY2tsaWdodF9sZXZlbCkgPyBfX2F0b21pY19sb2FkX24oJnNoZW5nX2tiX2JhY2tsaWdodF9sZXZlbCwgX19BVE9NSUNfQUNRVUlSRSkgOiAwdTsKfQoKc3RhdGljIGlubGluZSB1aW50MzJfdCBzaGVuZ19wb3dlcl9yZWFkX2xlZF9tb2RlKHZvaWQpCnsKICAgIHJldHVybiBTSEVOR19QTV9QUkVTRU5UKHNoZW5nX2xlZF9tb2RlKSA/IF9fYXRvbWljX2xvYWRfbigmc2hlbmdfbGVkX21vZGUsIF9fQVRPTUlDX0FDUVVJUkUpIDogU0hFTkdfTEVEX01PREVfQVVUTzsKfQoKI3VuZGVmIFNIRU5HX1BNX1dFQUsKI3VuZGVmIFNIRU5HX1BNX1BSRVNFTlQKCiNpZmRlZiBfX2NwbHVzcGx1cwp9CiNlbmRpZgoKI2VuZGlmCg==
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Shared power-policy ABI between IOPMrootDomain PM settings, root-only sysctls (BootDiagExport.c),
+// and board hardware drivers (battery, backlight, buttons, sleep, CPU/GPU DVFS, audio, keyboard, LED).
+// Pure inline helpers are freestanding C11/C++17 safe for host unit tests.
+#ifndef SHENG_POWER_POLICY_H
+#define SHENG_POWER_POLICY_H
+
+#include <stdint.h>
+#ifndef __cplusplus
+#include <stdbool.h>
+#endif
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+#ifdef __cplusplus
+#define SHENG_PM_ENUM enum : uint32_t
+#else
+#define SHENG_PM_ENUM enum
+#endif
+
+// Effective platform power mode (kern.unixnu_power_mode).
+SHENG_PM_ENUM {
+    SHENG_PM_AUTO = 0u,
+    SHENG_PM_LOW_POWER = 1u,
+    SHENG_PM_HIGH_POWER = 2u,
+};
+
+// Bitmask of IOPMrootDomain PM settings and live AC state (sheng_pm_settings_mask).
+SHENG_PM_ENUM {
+    SHENG_PM_BIT_SLEEP_ON_PWR_BTN  = (1u << 0),
+    SHENG_PM_BIT_WAKE_ON_CLAMSHELL = (1u << 1),
+    SHENG_PM_BIT_WAKE_ON_AC        = (1u << 2),
+    SHENG_PM_BIT_DISPLAY_DIM       = (1u << 3),
+    SHENG_PM_BIT_SILENT_RUNNING    = (1u << 4),
+    SHENG_PM_BIT_PRO_MODE          = (1u << 5),
+    SHENG_PM_BIT_AC_CONNECTED      = (1u << 16),
+    SHENG_PM_SETTINGS_DEFAULT      = SHENG_PM_BIT_SLEEP_ON_PWR_BTN |
+                                     SHENG_PM_BIT_WAKE_ON_CLAMSHELL |
+                                     SHENG_PM_BIT_WAKE_ON_AC |
+                                     SHENG_PM_BIT_DISPLAY_DIM,
+};
+
+// Bounds for opt-in charge limit, keyboard backlight, front LED mode, and LPM backlight scaling.
+SHENG_PM_ENUM {
+    SHENG_CHARGE_LIMIT_OFF   = 0u,
+    SHENG_CHARGE_LIMIT_MIN   = 60u,
+    SHENG_CHARGE_LIMIT_MAX   = 95u,
+    SHENG_CHARGE_LIMIT_HYST  = 2u,
+    SHENG_KB_BACKLIGHT_MAX   = 100u,
+    SHENG_LED_MODE_AUTO      = 0u,
+    SHENG_LED_MODE_OFF       = 1u,
+    SHENG_LED_MODE_ON        = 2u,
+    // KTZ8866 exponential mode: 1.003040572^(-54) ~= 0.8487 (~85% physical nits).
+    // Floor matches SharkyWoA Adreno740-KMD g_PctToDbv[0] = 100 (dim-readable, never off).
+    SHENG_BL_LPM_EXP_STEP    = 54u,
+    SHENG_BL_MACOS_MIN_LEVEL = 100u,
+};
+
+#undef SHENG_PM_ENUM
+
+#if defined(SHENG_POWER_POLICY_IMPL)
+#define SHENG_PM_WEAK
+#define SHENG_PM_PRESENT(sym) (1)
+#else
+#define SHENG_PM_WEAK __attribute__((weak_import))
+#define SHENG_PM_PRESENT(sym) (&(sym) != 0)
+#endif
+
+// Shared atomic globals defined in ShengPowerPolicy.cpp.
+extern volatile uint32_t sheng_power_mode SHENG_PM_WEAK;
+extern volatile uint32_t sheng_pm_settings_mask SHENG_PM_WEAK;
+extern volatile uint32_t sheng_charge_limit_pct SHENG_PM_WEAK;
+extern volatile uint32_t sheng_kb_backlight_level SHENG_PM_WEAK;
+extern volatile uint32_t sheng_led_mode SHENG_PM_WEAK;
+// [0] stage (1 probing, 2 registered, -1 no root domain, -2 thread fail), [1] PMSetting callbacks,
+// [2] userspace mode overrides, [3] AC state updates.
+extern volatile int32_t sheng_power_policy_stats[4] SHENG_PM_WEAK;
+
+// Policy controller entry point and atomic mutators (ShengPowerPolicy.cpp).
+void sheng_power_policy_probe(void) SHENG_PM_WEAK;
+void sheng_power_policy_set_mode(uint32_t mode, int from_userspace) SHENG_PM_WEAK;
+void sheng_power_policy_set_ac(int connected) SHENG_PM_WEAK;
+
+// Weak-import sleep quiesce and runtime actuation hooks provided by board drivers.
+void sheng_cpufreq_sleep_quiesce(void) __attribute__((weak_import));
+void sheng_gpu_sleep_quiesce(void) __attribute__((weak_import));
+void sheng_audio_sleep_quiesce(void) __attribute__((weak_import));
+void sheng_bt_sleep_quiesce(void) __attribute__((weak_import));
+void sheng_backlight_policy_refresh(void) __attribute__((weak_import));
+void sheng_battery_charge_limit_refresh(void) __attribute__((weak_import));
+void sheng_kb_backlight_apply(uint32_t level) __attribute__((weak_import));
+void sheng_led_refresh(void) __attribute__((weak_import));
+void sheng_led_probe(void) __attribute__((weak_import));
+
+// Pure policy validation and evaluation helpers (freestanding, no global state access).
+static inline bool sheng_power_mode_valid(uint32_t mode)
+{
+    return mode <= SHENG_PM_HIGH_POWER;
+}
+
+static inline uint32_t sheng_power_setting_apply(uint32_t mask, uint32_t bit, bool enabled)
+{
+    return enabled ? (mask | bit) : (mask & ~bit);
+}
+
+static inline bool sheng_power_setting_enabled(uint32_t settings_mask, uint32_t bit)
+{
+    return (settings_mask & bit) != 0u;
+}
+
+// Effective mode: once userspace sets kern.unixnu_power_mode, that choice takes precedence;
+// before any userspace override, IOPMrootDomain SilentRunning / ProMode control the mode.
+static inline uint32_t sheng_power_effective_mode(uint32_t user_mode, bool user_override, uint32_t settings_mask)
+{
+    if (user_override) return sheng_power_mode_valid(user_mode) ? user_mode : SHENG_PM_AUTO;
+    if (settings_mask & SHENG_PM_BIT_SILENT_RUNNING) return SHENG_PM_LOW_POWER;
+    if (settings_mask & SHENG_PM_BIT_PRO_MODE) return SHENG_PM_HIGH_POWER;
+    return SHENG_PM_AUTO;
+}
+
+static inline bool sheng_power_charge_limit_valid(uint32_t pct)
+{
+    return pct == SHENG_CHARGE_LIMIT_OFF || (pct >= SHENG_CHARGE_LIMIT_MIN && pct <= SHENG_CHARGE_LIMIT_MAX);
+}
+
+static inline bool sheng_power_kb_backlight_valid(uint32_t level)
+{
+    return level <= SHENG_KB_BACKLIGHT_MAX;
+}
+
+static inline bool sheng_power_led_mode_valid(uint32_t mode)
+{
+    return mode <= SHENG_LED_MODE_ON;
+}
+
+static inline bool sheng_power_should_hold_power_btn(uint32_t settings_mask)
+{
+    return (settings_mask & SHENG_PM_BIT_SLEEP_ON_PWR_BTN) != 0u;
+}
+
+static inline uint32_t sheng_power_lid_sleep_cfg(uint32_t saved_cfg, uint32_t armed_cfg,
+                                                 uint32_t intr_enable_bit, uint32_t settings_mask)
+{
+    return (settings_mask & SHENG_PM_BIT_WAKE_ON_CLAMSHELL) ? armed_cfg : (saved_cfg & ~intr_enable_bit);
+}
+
+// Balanced Low Power Mode backlight scaling: keeps 0 completely off, leaves Auto/HighPower unchanged,
+// and in Low Power Mode scales physical output to ~85% nits monotonically without ever turning a
+// non-zero level into 0. Never mutates the stored user brightness level.
+static inline uint32_t sheng_backlight_lpm_scale(uint32_t level, uint32_t power_mode)
+{
+    if (level == 0u || power_mode != SHENG_PM_LOW_POWER) return level;
+    if (level <= SHENG_BL_MACOS_MIN_LEVEL) return level;
+    const uint32_t scaled = level > SHENG_BL_LPM_EXP_STEP ? (level - SHENG_BL_LPM_EXP_STEP) : SHENG_BL_MACOS_MIN_LEVEL;
+    return scaled < SHENG_BL_MACOS_MIN_LEVEL ? SHENG_BL_MACOS_MIN_LEVEL : scaled;
+}
+
+// Convenience weak-safe readers for kernel drivers (only linked if called).
+static inline uint32_t sheng_power_read_mode(void)
+{
+    return SHENG_PM_PRESENT(sheng_power_mode) ? __atomic_load_n(&sheng_power_mode, __ATOMIC_ACQUIRE) : SHENG_PM_AUTO;
+}
+
+static inline uint32_t sheng_power_read_settings(void)
+{
+    return SHENG_PM_PRESENT(sheng_pm_settings_mask) ? __atomic_load_n(&sheng_pm_settings_mask, __ATOMIC_ACQUIRE) : SHENG_PM_SETTINGS_DEFAULT;
+}
+
+static inline bool sheng_power_bit_enabled(uint32_t bit)
+{
+    return (sheng_power_read_settings() & bit) != 0u;
+}
+
+static inline uint32_t sheng_power_read_charge_limit(void)
+{
+    return SHENG_PM_PRESENT(sheng_charge_limit_pct) ? __atomic_load_n(&sheng_charge_limit_pct, __ATOMIC_ACQUIRE) : SHENG_CHARGE_LIMIT_OFF;
+}
+
+static inline uint32_t sheng_power_read_kb_backlight(void)
+{
+    return SHENG_PM_PRESENT(sheng_kb_backlight_level) ? __atomic_load_n(&sheng_kb_backlight_level, __ATOMIC_ACQUIRE) : 0u;
+}
+
+static inline uint32_t sheng_power_read_led_mode(void)
+{
+    return SHENG_PM_PRESENT(sheng_led_mode) ? __atomic_load_n(&sheng_led_mode, __ATOMIC_ACQUIRE) : SHENG_LED_MODE_AUTO;
+}
+
+#undef SHENG_PM_WEAK
+#undef SHENG_PM_PRESENT
+
+#ifdef __cplusplus
+}
+#endif
+
+#endif

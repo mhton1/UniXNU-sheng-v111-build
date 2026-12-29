@@ -1,1 +1,53 @@
-IyEvYmluL2J1c3lib3ggc2gKIyBzaGVuZyBsb2cgcmVhZGVyIChzZWUgYnVpbGQtbGludXgtbG9nLWJvb3QucHkpOiBjb3BpZXMgdGhlIFVuaVhOVSBkaWFnbm9zdGljIGxvZyB3aW5kb3cgKHRoZSBsYXN0IDMyIE1pQiBvZiB1c2VyZGF0YSwgd3JpdHRlbiBieQojIGtpdHMvc2hlbmcvQm9vdExvZy5jKSBpbnRvIFJBTSBhbmQgb2ZmZXJzIGl0IG9uIGEgVVNCIENEQyBBQ00gc2hlbGwsIHdoZXJlIHNjcmlwdHMvcmVhZC1zaGVuZy1sb2cucHkgZmV0Y2hlcyBpdCBhbmQgdGhlbiBydW5zCiMgL2Jpbi9yZWJvb3RibCB0byByZXR1cm4gdG8gZmFzdGJvb3QuIEJsb2NrIGRldmljZXMgYXJlIG9ubHkgcmVhZDsgbm90aGluZyBpcyBtb3VudGVkLgovYmluL2J1c3lib3ggLS1pbnN0YWxsIC1zIC9iaW4KbWtkaXIgLXAgL3Byb2MgL3N5cyAvZGV2IC9ydW4gL3RtcAptb3VudCAtdCBwcm9jIHByb2MgL3Byb2MKbW91bnQgLXQgc3lzZnMgc3lzIC9zeXMKbW91bnQgLXQgZGV2dG1wZnMgZGV2IC9kZXYKbW91bnQgLXQgY29uZmlnZnMgY29uZmlnZnMgL3N5cy9rZXJuZWwvY29uZmlnCm1vdW50IC10IHRtcGZzIHRtcGZzIC9ydW4KTD0vcnVuL3JlYWRlci5sb2cKTz0ke2xvZ291dDotL2Rldi90dHkwfSAgICAgICAjIGxvZ291dD0vZGV2L2NvbnNvbGUgYW5kIGxvZ3NoZWxsPS9kZXYvdHR5QU1BMCBvbiB0aGUgY29tbWFuZCBsaW5lIGZvciB0aGUgb2ZmbGluZSBRRU1VIGNoZWNrClQ9JHtsb2dzaGVsbDotL2Rldi90dHlHUzB9CnNheSgpIHsgZWNobyAiJCoiIHwgdGVlIC1hICRMID4gJE87IH0Kc2F5ICJzaGVuZyBsb2cgcmVhZGVyICQodW5hbWUgLXIpIgpmb3IgbSBpbiAvbGliL21vZHVsZXMvKi5rbzsgZG8gWyAtZSAiJG0iIF0gJiYgaW5zbW9kICIkbSIgJiYgc2F5ICJsb2FkZWQgJG0iOyBkb25lCgojIFJldHVybiB0byBmYXN0Ym9vdCBhZnRlciBmaXZlIG1pbnV0ZXMgaWYgdGhlIGhvc3QgZGlzY29ubmVjdHMuCihzbGVlcCAzMDA7IC9iaW4vcmVib290YmwpICYKCmdhZGdldCgpIHsKICAgIGZvciByIGluIC9zeXMvY2xhc3MvdXNiX3JvbGUvKi9yb2xlOyBkbyBbIC1lICIkciIgXSAmJiBlY2hvIGRldmljZSA+ICIkciI7IGRvbmUKICAgIEc9L3N5cy9rZXJuZWwvY29uZmlnL3VzYl9nYWRnZXQvbG9nCiAgICBta2RpciAtcCAkRy9zdHJpbmdzLzB4NDA5ICRHL2NvbmZpZ3MvYy4xICRHL2Z1bmN0aW9ucy9hY20udXNiMCB8fCByZXR1cm4KICAgIGVjaG8gMHgxZDZiID4gJEcvaWRWZW5kb3I7IGVjaG8gMHgwMTA0ID4gJEcvaWRQcm9kdWN0CiAgICBlY2hvIHNoZW5nbG9nID4gJEcvc3RyaW5ncy8weDQwOS9zZXJpYWxudW1iZXI7IGVjaG8gc2hlbmctbG9nLXJlYWRlciA+ICRHL3N0cmluZ3MvMHg0MDkvcHJvZHVjdAogICAgbG4gLXMgJEcvZnVuY3Rpb25zL2FjbS51c2IwICRHL2NvbmZpZ3MvYy4xLwogICAgZm9yIGkgaW4gJChzZXEgMSAyMCk7IGRvIFU9JChscyAvc3lzL2NsYXNzL3VkYyAyPi9kZXYvbnVsbCB8IGhlYWQgLW4xKTsgWyAtbiAiJFUiIF0gJiYgYnJlYWs7IHNsZWVwIDE7IGRvbmUKICAgIFsgLW4gIiRVIiBdICYmIGVjaG8gIiRVIiA+ICRHL1VEQyAmJiBzYXkgInVzYjogYWNtIG9uICRVIiB8fCBzYXkgInVzYjogbm8gdWRjIgp9CmdhZGdldAoKIyB1c2VyZGF0YTogdGhlIHBhcnRpdGlvbiB3aG9zZSB1ZXZlbnQgbmFtZXMgaXQ7IHRoZSBsb2cgaXMgaXRzIGxhc3QgODE5MiBibG9ja3Mgb2YgNDA5NiBieXRlcy4KUD0KZm9yIGkgaW4gJChzZXEgMSAzMCk7IGRvCiAgICBmb3IgdSBpbiAvc3lzL2NsYXNzL2Jsb2NrLyovdWV2ZW50OyBkbyBncmVwIC1xICdeUEFSVE5BTUU9dXNlcmRhdGEkJyAiJHUiICYmIFA9JChiYXNlbmFtZSAkKGRpcm5hbWUgIiR1IikpICYmIGJyZWFrOyBkb25lCiAgICBbIC1uICIkUCIgXSAmJiBicmVhazsgc2xlZXAgMQpkb25lCmlmIFsgLW4gIiRQIiBdOyB0aGVuCiAgICBTPSQoY2F0IC9zeXMvY2xhc3MvYmxvY2svJFAvc2l6ZSkgICAgICAgICAgICAgICMgNTEyLWJ5dGUgc2VjdG9ycwogICAgQj0kKChTIC8gOCkpICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIyA0MDk2LWJ5dGUgYmxvY2tzCiAgICBkZCBpZj0vZGV2LyRQIG9mPS9ydW4vbG9nLmJpbiBicz00MDk2IHNraXA9JCgoQiAtIDgxOTIpKSBjb3VudD04MTkyIDI+PiRMCiAgICBzYXkgInVzZXJkYXRhPSRQIGJsb2Nrcz0kQiBsb2c9JCh3YyAtYyA8IC9ydW4vbG9nLmJpbikgYnl0ZXMgbWFnaWM9JChkZCBpZj0vcnVuL2xvZy5iaW4gYnM9OCBjb3VudD0xIDI+L2Rldi9udWxsKSIKZWxzZQogICAgc2F5ICJ1c2VyZGF0YSBub3QgZm91bmQiCmZpCnNheSAicmVhZHk6IHNoZWxsIG9uIFVTQiBzZXJpYWwiCgp3aGlsZSB0cnVlOyBkbwogICAgaWYgWyAtZSAkVCBdOyB0aGVuIHNldHNpZCBzaCAtYyAiZXhlYyBzaCAtaSA8JFQgPiRUIDI+JjEiOyBmaQogICAgc2xlZXAgMQpkb25lCg==
+#!/bin/busybox sh
+# sheng log reader (see build-linux-log-boot.py): copies the UniXNU diagnostic log window (the last 32 MiB of userdata, written by
+# kits/sheng/BootLog.c) into RAM and offers it on a USB CDC ACM shell, where scripts/read-sheng-log.py fetches it and then runs
+# /bin/rebootbl to return to fastboot. Block devices are only read; nothing is mounted.
+/bin/busybox --install -s /bin
+mkdir -p /proc /sys /dev /run /tmp
+mount -t proc proc /proc
+mount -t sysfs sys /sys
+mount -t devtmpfs dev /dev
+mount -t configfs configfs /sys/kernel/config
+mount -t tmpfs tmpfs /run
+L=/run/reader.log
+O=${logout:-/dev/tty0}       # logout=/dev/console and logshell=/dev/ttyAMA0 on the command line for the offline QEMU check
+T=${logshell:-/dev/ttyGS0}
+say() { echo "$*" | tee -a $L > $O; }
+say "sheng log reader $(uname -r)"
+for m in /lib/modules/*.ko; do [ -e "$m" ] && insmod "$m" && say "loaded $m"; done
+
+# Return to fastboot after five minutes if the host disconnects.
+(sleep 300; /bin/rebootbl) &
+
+gadget() {
+    for r in /sys/class/usb_role/*/role; do [ -e "$r" ] && echo device > "$r"; done
+    G=/sys/kernel/config/usb_gadget/log
+    mkdir -p $G/strings/0x409 $G/configs/c.1 $G/functions/acm.usb0 || return
+    echo 0x1d6b > $G/idVendor; echo 0x0104 > $G/idProduct
+    echo shenglog > $G/strings/0x409/serialnumber; echo sheng-log-reader > $G/strings/0x409/product
+    ln -s $G/functions/acm.usb0 $G/configs/c.1/
+    for i in $(seq 1 20); do U=$(ls /sys/class/udc 2>/dev/null | head -n1); [ -n "$U" ] && break; sleep 1; done
+    [ -n "$U" ] && echo "$U" > $G/UDC && say "usb: acm on $U" || say "usb: no udc"
+}
+gadget
+
+# userdata: the partition whose uevent names it; the log is its last 8192 blocks of 4096 bytes.
+P=
+for i in $(seq 1 30); do
+    for u in /sys/class/block/*/uevent; do grep -q '^PARTNAME=userdata$' "$u" && P=$(basename $(dirname "$u")) && break; done
+    [ -n "$P" ] && break; sleep 1
+done
+if [ -n "$P" ]; then
+    S=$(cat /sys/class/block/$P/size)              # 512-byte sectors
+    B=$((S / 8))                                    # 4096-byte blocks
+    dd if=/dev/$P of=/run/log.bin bs=4096 skip=$((B - 8192)) count=8192 2>>$L
+    say "userdata=$P blocks=$B log=$(wc -c < /run/log.bin) bytes magic=$(dd if=/run/log.bin bs=8 count=1 2>/dev/null)"
+else
+    say "userdata not found"
+fi
+say "ready: shell on USB serial"
+
+while true; do
+    if [ -e $T ]; then setsid sh -c "exec sh -i <$T >$T 2>&1"; fi
+    sleep 1
+done

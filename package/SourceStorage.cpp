@@ -1,1 +1,353 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gU3RhcnQgdGhlIHNvdXJjZS1idWlsdCBVRlMgYWRhcHRlciBhZnRlciB0aGUgb3JpZ2luYWwgc3RvcmFnZSBmYW1pbHkgbG9hZHMuCiNpbmNsdWRlIDxJT0tpdC9JT1NlcnZpY2UuaD4KI2luY2x1ZGUgPElPS2l0L0lPUGxhdGZvcm1FeHBlcnQuaD4KI2luY2x1ZGUgPElPS2l0L0lPRGV2aWNlVHJlZVN1cHBvcnQuaD4KI2luY2x1ZGUgPElPS2l0L3N0b3JhZ2UvSU9CbG9ja1N0b3JhZ2VEZXZpY2UuaD4KI2luY2x1ZGUgPGxpYmtlcm4vT1NLZXh0TGliLmg+CiNpbmNsdWRlIDxzdHJpbmcuaD4KI2luY2x1ZGUgPG1hY2gva21vZC5oPgojaW5jbHVkZSA8cGV4cGVydC9wZXhwZXJ0Lmg+CiNpbmNsdWRlIDxJT0tpdC9JT0xpYi5oPgojaW5jbHVkZSA8a2Vybi90aHJlYWQuaD4KI2luY2x1ZGUgIkJvb3RUaW1lLmgiCgpleHRlcm4ga21vZF9pbmZvX3QgZ19rZXJuZWxfa21vZF9pbmZvOwpleHRlcm4gIkMiIHZvaWQgc291cmNlX3N0b3JhZ2VfYmFzZV9pbml0KHZvaWQpIF9fYXNtX18oIl9fR0xPQkFMX19zdWJfSV9JT0Jsb2NrU3RvcmFnZURldmljZS5jcHAiKTsKZXh0ZXJuICJDIiB2b2lkIHNvdXJjZV9zdG9yYWdlX3Vmc19pbml0KHZvaWQpIF9fYXNtX18oIl9fR0xPQkFMX19zdWJfSV9OYXRpdmVVZnMuY3BwIik7CmV4dGVybiAiQyIgdm9pZCBzb3VyY2Vfc3RvcmFnZV9yYW1faW5pdCh2b2lkKSBfX2FzbV9fKCJfX0dMT0JBTF9fc3ViX0lfTmF0aXZlUmFtQmxvY2suY3BwIik7CmV4dGVybiAiQyIgSU9TZXJ2aWNlICpuYXRpdmVfdWZzX3NvdXJjZV9jcmVhdGUodm9pZCk7CmV4dGVybiAiQyIgYm9vbCBuYXRpdmVfc291cmNlX3Jvb3RfcG9saWNpZXNfbG9hZCh2b2lkKTsKLy8gTmF0aXZlVWZzIHJlY29yZHMgaG93IGZhciByb290IHN0YXJ0IGdvdCBhbmQgdGhlIGxhc3Qgc29mdC1mYWlsdXJlIHJlYXNvbi4KZXh0ZXJuICJDIiB2b2xhdGlsZSB1aW50MzJfdCBuYXRpdmVfdWZzX3Jvb3Rfc3RlcDsKZXh0ZXJuICJDIiBjb25zdCBjaGFyICp2b2xhdGlsZSBuYXRpdmVfdWZzX3Jvb3RfZmFpbHVyZTsKI2lmIGRlZmluZWQoWE5VX1RBUkdFVF9PU19PU1gpICYmIFhOVV9UQVJHRVRfT1NfT1NYCmV4dGVybiAiQyIgdm9pZCBib290X3Jlc2V0X2luc3RhbGxfcGxhdGZvcm0odm9pZCk7CiNlbmRpZgoKLy8gTmF0aXZlVWZzIHBvbGxzIHRoZSBvcHRpb25hbCBib2FyZCBkaWFnbm9zdGljIGR1cmluZyB3aW5kb3cgcmVhZHMuIFRoZQovLyBtaW5pbWFsIGtlcm5lbCBkb2VzIG5vdCBpbmNsdWRlIGl0OyBhIHdlYWsgZGVmaW5pdGlvbiBrZWVwcyB0aGUgYXJjaGl2ZQovLyBsaW5rYWJsZSBhbmQgaXMgcmVwbGFjZWQgd2hlbiB0aGUgZGlhZ25vc3RpYyBjb21wb25lbnQgaXMgYnVpbHQgaW4uCmV4dGVybiAiQyIgX19hdHRyaWJ1dGVfXygod2VhaykpIHZvaWQgYm9vdF9wcm9ncmVzc19wb2xsKHZvaWQpIHt9Ci8vIFN0YXJ0cyB0aGUgbG9nIHdyaXRlciAoQm9vdExvZy5jKTsgdGhlIGJvYXJkIHBhZ2UgY2FsbHMgaXQgd2hlbiB0aGF0IHBhZ2UgaXMgYnVpbHQgaW4uCmV4dGVybiAiQyIgdm9pZCBib290X2xvZ190aWNrKHVuc2lnbmVkIG5vdyk7CmV4dGVybiAiQyIgdm9pZCBib290X2xvZ19jaGVja3BvaW50KGNvbnN0IGNoYXIgKik7CmV4dGVybiAiQyIgdm9sYXRpbGUgdWludDMyX3QgYm9vdF9sb2dfc3RhdGUsIGJvb3RfbG9nX3JvdW5kcywgYm9vdF9sb2dfZXJyb3JzOwpleHRlcm4gIkMiIGNvbnN0IGNoYXIgKnZvbGF0aWxlIGJvb3RfbG9nX29wZW5fcmVmdXNhbDsKc3RhdGljIHVpbnQzMl90IHN0YXJ0dXBfcHJvYmVfZW5hYmxlZDsKCnN0YXRpYyB2b2lkIHN0YXJ0dXBfbWFyayhjb25zdCBjaGFyICpzdGFnZSkKewogICAgaWYgKCFzdGFydHVwX3Byb2JlX2VuYWJsZWQpIHJldHVybjsKICAgIHByaW50ZigiU291cmNlU3RvcmFnZTogc3RhcnR1cCAlc1xuIiwgc3RhZ2UpOwogICAgYm9vdF9sb2dfY2hlY2twb2ludChzdGFnZSk7Cn0KCnN0YXRpYyB2b2lkIHN0YXJ0dXBfcHJvYmVfc3RhcnQoKQp7CiAgICBQRV9wYXJzZV9ib290X2FyZ24oInN0b3JhZ2UtcHJvYmUiLCAmc3RhcnR1cF9wcm9iZV9lbmFibGVkLCBzaXplb2Ygc3RhcnR1cF9wcm9iZV9lbmFibGVkKTsKICAgIGlmIChzdGFydHVwX3Byb2JlX2VuYWJsZWQgIT0gMSkgc3RhcnR1cF9wcm9iZV9lbmFibGVkID0gMDsKICAgIGlmIChzdGFydHVwX3Byb2JlX2VuYWJsZWQpIHRocmVhZF9zZXRfdGhyZWFkX25hbWUoY3VycmVudF90aHJlYWQoKSwgInNoZW5nX3N0YXJ0dXAiKTsKfQoKLy8gV2l0aG91dCB0aGUgYm9hcmQgcGFnZSBub3RoaW5nIHNob3dzIHRoZSB3cml0ZXIncyBzdGF0ZSwgc28gYSBsb2cgdGhhdCBjYW5ub3QgYmUgd3JpdHRlbiBzdG9wcyB0aGUgYm9vdAovLyB3aXRoIHRoZSByZWFzb24gb24gdGhlIHBhbmljIHNjcmVlbiBpbnN0ZWFkIG9mIGxlYXZpbmcgYW4gdW5hdHRlbmRlZCBydW4gd2l0aG91dCBhIGxvZy4KLy8gT25jZSBpdCB3cml0ZXMsIGEgd3JpdGVyIHdob3NlIHJvdW5kcyBzdG9wIGZvciAyMCBzIChhIGhhbmcgZWxzZXdoZXJlIHRoYXQgYmxvY2tzIGl0KSBhbHNvIHBhbmljczogdGhlIHBhbmljIHNjcmVlbidzIGxvZyBmbHVzaCB0aGVuCi8vIGtlZXBzIHRoZSBtZXNzYWdlIGJ1ZmZlciB1cCB0byB0aGUgaGFuZy4Kc3RhdGljIHZvaWQgYm9vdF9sb2dfY2hlY2sodm9pZCAqLCB3YWl0X3Jlc3VsdF90KQp7CiAgICB1bnNpZ25lZCB3YWl0ZWQgPSAwOwogICAgZm9yICg7IHdhaXRlZCA8IDMwICYmICFib290X2xvZ19yb3VuZHM7ICsrd2FpdGVkKSB7CiAgICAgICAgaWYgKGJvb3RfbG9nX3N0YXRlID09IDMpIGJyZWFrOwogICAgICAgIElPU2xlZXAoMTAwMCk7CiAgICB9CiAgICBpZiAoIWJvb3RfbG9nX3JvdW5kcykKICAgICAgICBwYW5pYygiU291cmNlU3RvcmFnZTogbG9nIGhhcyBubyBsb2cgKHN0YXRlICV1LCByb3VuZHMgJXUsIGVycm9ycyAldSwgb3BlbjogJXMpIiwgYm9vdF9sb2dfc3RhdGUsCiAgICAgICAgICAgICAgYm9vdF9sb2dfcm91bmRzLCBib290X2xvZ19lcnJvcnMsIGJvb3RfbG9nX29wZW5fcmVmdXNhbCA/IGJvb3RfbG9nX29wZW5fcmVmdXNhbCA6ICJubyByZWZ1c2FsIik7CiAgICB1aW50MzJfdCBsYXN0ID0gYm9vdF9sb2dfcm91bmRzOwogICAgZm9yICh1bnNpZ25lZCBzdGlsbCA9IDA7IGJvb3RfbG9nX3N0YXRlID09IDI7IElPU2xlZXAoMTAwMCkpIHsKICAgICAgICBjb25zdCB1aW50MzJfdCBub3cgPSBib290X2xvZ19yb3VuZHM7CiAgICAgICAgc3RpbGwgPSBub3cgPT0gbGFzdCA/IHN0aWxsICsgMSA6IDA7CiAgICAgICAgbGFzdCA9IG5vdzsKICAgICAgICBpZiAoc3RpbGwgPj0gMjApCiAgICAgICAgICAgIHBhbmljKCJTb3VyY2VTdG9yYWdlOiBsb2cgd3JpdGVyIHN0YWxsZWQgZm9yIDIwIHMgYWZ0ZXIgJXUgcm91bmRzIChlcnJvcnMgJXUpIiwgbm93LCBib290X2xvZ19lcnJvcnMpOwogICAgfQp9CgoKLy8gLS0tLSBVRlMgYmVuY2htYXJrICh1ZnMtYmVuY2g9MSkgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCi8vIFRoZSBzYW1lIHRlc3RzIGFzIHRoZSBMaW51eCByZWFkZXIncyB1ZnNiZW5jaCAoZml4ZWQtc2VlZCB4b3JzaGlmdCBwZXIgdGVzdCBhbmQgd29ya2VyLCBzbyBib3RoIHJlYWQgdGhlIHNhbWUgTEJBcyk6IHJhbmRvbSByZWFkcyBvZgovLyA0IEtpQiB0byAxIE1pQiBhdCBxdWV1ZSBkZXB0aCAxLCA4IGFuZCAzMiwgdGhlbiBzZXF1ZW50aWFsIHJlYWRzLCBpbnNpZGUgdGhlIGZsYXNoZWQgcm9vdCBpbWFnZSBvZiB1c2VyZGF0YSAoZnJvbSAxIE1pQiwgMTQzMDQgTWlCKSwKLy8gdGhyb3VnaCB0aGUgZHJpdmVyJ3MgcGFydGl0aW9uIHJlYWQgcGF0aCAobmF0aXZlX3Vmc19wYXJ0X3JlYWQ6IDEyOCBLaUIgY29tbWFuZHMgZnJvbSB0aGUgc2xvdCBwb29sKS4gUXVldWUgZGVwdGggTiA9IE4ga2VybmVsIHRocmVhZHMKLy8gd2l0aCBvbmUgcmVhZCBlYWNoLiBJdCBydW5zIGJlZm9yZSB0aGUgYm9vdCBnb2VzIG9uLCBwcmludHMgb25lIGxpbmUgcGVyIHRlc3QgaW50byB0aGUgbWVzc2FnZSBidWZmZXIsIHJlYWRzIHRoZSBVbmlQcm8gbGluawovLyBhdHRyaWJ1dGVzLCB3YWl0cyBmb3IgdHdvIGxvZyByb3VuZHMgdG8gcHV0IGl0IG9uIFVGUyBhbmQgdGhlbiByZXN0YXJ0cyBpbnRvIGZhc3Rib290LiBOb3RoaW5nIGlzIHdyaXR0ZW4uCmV4dGVybiAiQyIgaW50IG5hdGl2ZV91ZnNfcGFydF9maW5kKGNvbnN0IGNoYXIgKiwgdWludDMyX3QgKiwgdWludDY0X3QgKiwgdWludDY0X3QgKikgX19hdHRyaWJ1dGVfXygod2Vha19pbXBvcnQpKTsKZXh0ZXJuICJDIiBpbnQgbmF0aXZlX3Vmc19wYXJ0X3JlYWQodWludDMyX3QsIHVpbnQ2NF90LCB1aW50MzJfdCwgdm9pZCAqKSBfX2F0dHJpYnV0ZV9fKCh3ZWFrX2ltcG9ydCkpOwpleHRlcm4gIkMiIGludCBuYXRpdmVfdWZzX2RtZV9nZXQodWludDMyX3QsIHVpbnQzMl90LCB1aW50MzJfdCAqKSBfX2F0dHJpYnV0ZV9fKCh3ZWFrX2ltcG9ydCkpOwpleHRlcm4gIkMiIGludCBib290X3Jlc2V0X3Byb2JlKGNoYXIgKiwgdW5zaWduZWQpIF9fYXR0cmlidXRlX18oKHdlYWtfaW1wb3J0KSk7CmV4dGVybiAiQyIgdm9sYXRpbGUgdWludDY0X3QgbmF0aXZlX3Vmc19pcnFzIF9fYXR0cmlidXRlX18oKHdlYWtfaW1wb3J0KSksIG5hdGl2ZV91ZnNfaXJxX3NsZWVwcyBfX2F0dHJpYnV0ZV9fKCh3ZWFrX2ltcG9ydCkpOwpleHRlcm4gIkMiIHZvbGF0aWxlIHVpbnQzMl90IG5hdGl2ZV91ZnNfaXJxX21vZGUgX19hdHRyaWJ1dGVfXygod2Vha19pbXBvcnQpKSwgbmF0aXZlX3Vmc19saXN0X21vZGUgX19hdHRyaWJ1dGVfXygod2Vha19pbXBvcnQpKTsKZXh0ZXJuICJDIiB2b2lkIG5hdGl2ZV91ZnNfc2xvdF9zdGF0cyh1aW50MzJfdCAqLCB1aW50MzJfdCAqLCB1aW50NjRfdCAqKSBfX2F0dHJpYnV0ZV9fKCh3ZWFrX2ltcG9ydCkpOwpleHRlcm4gIkMiIHZvaWQgbmF0aXZlX3Vmc19zZXRfemVyb19jb3B5KGludCkgX19hdHRyaWJ1dGVfXygod2Vha19pbXBvcnQpKTsKZXh0ZXJuICJDIiB2b2lkIG5hdGl2ZV91ZnNfc2V0X3NwaW4odWludDMyX3QpIF9fYXR0cmlidXRlX18oKHdlYWtfaW1wb3J0KSk7CmV4dGVybiAiQyIgaW50IGJvb3RfcmVzZXRfYm9vdGxvYWRlcihjaGFyICosIHVuc2lnbmVkKSBfX2F0dHJpYnV0ZV9fKCh3ZWFrX2ltcG9ydCkpOwpuYW1lc3BhY2UgewplbnVtIHsga0JlbmNoQnVja2V0cyA9IDQwMDAsIGtCZW5jaEJ1Y2tldE5zID0gNTAwMCB9OwpzdHJ1Y3QgQmVuY2hXb3JrZXIgewogIHVpbnQ2NF90IGZpcnN0LCBibG9ja3MsIGJ5dGVzLCBzZWVkLCBzdHJlYW0sIHN0cmVhbXMsIGRlYWRsaW5lLCBzdGFydDsKICB1aW50MzJfdCBsdW47IGludCByYW5kb207CiAgdWludDhfdCAqYnVmZmVyOwogIHVpbnQ2NF90IG9wcywgc3VtTnMsIG1heE5zLCBlcnJvcnM7CiAgdWludDMyX3QgaGlzdFtrQmVuY2hCdWNrZXRzXTsKICB2b2xhdGlsZSB1aW50MzJfdCAqZG9uZTsKfTsKdWludDY0X3QgYmVuY2hOcyh1aW50NjRfdCB0aWNrcykgeyByZXR1cm4gYm9vdF9tYWNoX25zKHRpY2tzKTsgfQp2b2lkIGJlbmNoV29yayh2b2lkICphcmcsIHdhaXRfcmVzdWx0X3QpCnsKICBCZW5jaFdvcmtlciAqdyA9IHN0YXRpY19jYXN0PEJlbmNoV29ya2VyICo+KGFyZyk7CiAgdWludDY0X3QgeCA9IHctPnNlZWQgKiAweDllMzc3OWI5N2Y0YTdjMTVVTEwgKyAxLCBjb3VudCA9IHctPmJsb2NrcyAvICh3LT5ieXRlcyAvIDQwOTYpLCBwb3MgPSBjb3VudCAvIHctPnN0cmVhbXMgKiB3LT5zdHJlYW07CiAgd2hpbGUgKG1hY2hfYWJzb2x1dGVfdGltZSgpIDwgdy0+c3RhcnQpIHt9CiAgd2hpbGUgKG1hY2hfYWJzb2x1dGVfdGltZSgpIDwgdy0+ZGVhZGxpbmUpIHsKICAgIHVpbnQ2NF90IGluZGV4OwogICAgaWYgKHctPnJhbmRvbSkgeyB4IF49IHggPDwgMTM7IHggXj0geCA+PiA3OyB4IF49IHggPDwgMTc7IGluZGV4ID0geCAlIGNvdW50OyB9CiAgICBlbHNlIHsgaW5kZXggPSBwb3MrKzsgaWYgKHBvcyA+PSBjb3VudCkgcG9zID0gMDsgfQogICAgY29uc3QgdWludDY0X3QgdDAgPSBtYWNoX2Fic29sdXRlX3RpbWUoKTsKICAgIGNvbnN0IGludCBvayA9IG5hdGl2ZV91ZnNfcGFydF9yZWFkKHctPmx1biwgdy0+Zmlyc3QgKyBpbmRleCAqICh3LT5ieXRlcyAvIDQwOTYpLCBzdGF0aWNfY2FzdDx1aW50MzJfdD4ody0+Ynl0ZXMgLyA0MDk2KSwgdy0+YnVmZmVyKTsKICAgIGNvbnN0IHVpbnQ2NF90IGR0ID0gYmVuY2hOcyhtYWNoX2Fic29sdXRlX3RpbWUoKSAtIHQwKTsKICAgIGlmICghb2spIHsgKyt3LT5lcnJvcnM7IGNvbnRpbnVlOyB9CiAgICArK3ctPm9wczsgdy0+c3VtTnMgKz0gZHQ7IGlmIChkdCA+IHctPm1heE5zKSB3LT5tYXhOcyA9IGR0OwogICAgY29uc3QgdWludDY0X3QgYiA9IGR0IC8ga0JlbmNoQnVja2V0TnM7IHctPmhpc3RbYiA8IGtCZW5jaEJ1Y2tldHMgPyBiIDoga0JlbmNoQnVja2V0cyAtIDFdKys7CiAgfQogIF9fYXRvbWljX2FkZF9mZXRjaCh3LT5kb25lLCAxLCBfX0FUT01JQ19SRUxFQVNFKTsKfQp1aW50NjRfdCBiZW5jaFBlcmNlbnRpbGUoY29uc3QgdWludDMyX3QgKmhpc3QsIHVpbnQ2NF90IG9wcywgdWludDY0X3QgcGVybWlsbGUpCnsKICB1aW50NjRfdCB3YW50ID0gKG9wcyAqIHBlcm1pbGxlICsgOTk5KSAvIDEwMDAsIHNlZW4gPSAwOwogIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCBrQmVuY2hCdWNrZXRzOyArK2kpIHsgc2VlbiArPSBoaXN0W2ldOyBpZiAoc2VlbiA+PSB3YW50ICYmIHdhbnQpIHJldHVybiB1aW50NjRfdChpICsgMSkgKiBrQmVuY2hCdWNrZXROczsgfQogIHJldHVybiAwOwp9CnZvaWQgYmVuY2hUZXN0KEJlbmNoV29ya2VyICp3b3JrZXJzLCB1aW50MzJfdCBsdW4sIHVpbnQ2NF90IGZpcnN0LCB1aW50NjRfdCBibG9ja3MsIHVpbnQ2NF90IGJ5dGVzLCB1aW50MzJfdCBxZCwgaW50IHJhbmRvbSwgdWludDMyX3QgaWQsCiAgICAgICAgICAgICAgIGNvbnN0IGNoYXIgKnRhZyA9ICIiKQp7CiAgdm9sYXRpbGUgdWludDMyX3QgZG9uZSA9IDA7CiAgdWludDY0X3QgZGVsYXk9MCxzcGFuPTA7CiAgbmFub3NlY29uZHNfdG9fYWJzb2x1dGV0aW1lKDUwMDAwMDAwVUxMLCZkZWxheSk7CiAgbmFub3NlY29uZHNfdG9fYWJzb2x1dGV0aW1lKDMwMDAwMDAwMDBVTEwsJnNwYW4pOwogIGNvbnN0IHVpbnQ2NF90IHN0YXJ0ID0gbWFjaF9hYnNvbHV0ZV90aW1lKCkgKyBkZWxheSwgZGVhZGxpbmUgPSBzdGFydCArIHNwYW47CiAgZm9yICh1aW50MzJfdCBpID0gMDsgaSA8IHFkOyArK2kpIHsKICAgIEJlbmNoV29ya2VyICZ3ID0gd29ya2Vyc1tpXTsKICAgIHVpbnQ4X3QgKmJ1ZmZlciA9IHcuYnVmZmVyOwogICAgYnplcm8oJncsIHNpemVvZiB3KTsKICAgIHcuYnVmZmVyID0gYnVmZmVyOyB3LmZpcnN0ID0gZmlyc3Q7IHcuYmxvY2tzID0gYmxvY2tzOyB3LmJ5dGVzID0gYnl0ZXM7IHcuc2VlZCA9ICh1aW50NjRfdChpZCkgPDwgOCkgfCBpOyB3LnN0cmVhbSA9IGk7CiAgICB3LnN0cmVhbXMgPSBxZDsgdy5kZWFkbGluZSA9IGRlYWRsaW5lOyB3LnN0YXJ0ID0gc3RhcnQ7IHcubHVuID0gbHVuOyB3LnJhbmRvbSA9IHJhbmRvbTsgdy5kb25lID0gJmRvbmU7CiAgICB0aHJlYWRfdCB0aHJlYWQ7CiAgICBpZiAoa2VybmVsX3RocmVhZF9zdGFydChiZW5jaFdvcmssICZ3LCAmdGhyZWFkKSA9PSBLRVJOX1NVQ0NFU1MpIHRocmVhZF9kZWFsbG9jYXRlKHRocmVhZCk7CiAgICBlbHNlIF9fYXRvbWljX2FkZF9mZXRjaCgmZG9uZSwgMSwgX19BVE9NSUNfUkVMRUFTRSk7CiAgfQogIHdoaWxlIChfX2F0b21pY19sb2FkX24oJmRvbmUsIF9fQVRPTUlDX0FDUVVJUkUpIDwgcWQpIElPU2xlZXAoMTApOwogIGNvbnN0IHVpbnQ2NF90IGZpbmlzaGVkPW1hY2hfYWJzb2x1dGVfdGltZSgpOwogIHVpbnQzMl90ICpoaXN0ID0gc3RhdGljX2Nhc3Q8dWludDMyX3QgKj4oSU9NYWxsb2NaZXJvKHNpemVvZih1aW50MzJfdCkgKiBrQmVuY2hCdWNrZXRzKSk7ICAgLy8gYWxsb2NhdGVkOiB0aGUga2VybmVsJ3MgX19EQVRBIGlzIGZpeGVkCiAgaWYgKCFoaXN0KSByZXR1cm47CiAgdWludDY0X3Qgb3BzID0gMCwgc3VtID0gMCwgbWF4ID0gMCwgZXJyb3JzID0gMDsKICBmb3IgKHVpbnQzMl90IGkgPSAwOyBpIDwgcWQ7ICsraSkgewogICAgb3BzICs9IHdvcmtlcnNbaV0ub3BzOyBzdW0gKz0gd29ya2Vyc1tpXS5zdW1OczsgZXJyb3JzICs9IHdvcmtlcnNbaV0uZXJyb3JzOwogICAgaWYgKHdvcmtlcnNbaV0ubWF4TnMgPiBtYXgpIG1heCA9IHdvcmtlcnNbaV0ubWF4TnM7CiAgICBmb3IgKHVuc2lnbmVkIGIgPSAwOyBiIDwga0JlbmNoQnVja2V0czsgKytiKSBoaXN0W2JdICs9IHdvcmtlcnNbaV0uaGlzdFtiXTsKICB9CiAgY29uc3QgdWludDY0X3QgZWxhcHNlZD1maW5pc2hlZD5zdGFydD9iZW5jaE5zKGZpbmlzaGVkLXN0YXJ0KToxOwogIGNvbnN0IHVpbnQ2NF90IGF2ZyA9IG9wcyA/IHN1bSAvIG9wcyA6IDAsIG1icHMgPSBvcHMgKiBieXRlcyAqIDEwMDAwMDBVTEwgLyBlbGFwc2VkOwogIHByaW50ZigidWZzYmVuY2ggJXMlcyBicz0lbGx1IHFkPSV1IG9wcz0lbGx1IGlvcHM9JWxsdSBNQnBzPSVsbHUuJTAzbGx1IGF2Z191cz0lbGx1LiUwM2xsdSBwNTBfdXM9JWxsdSBwOTlfdXM9JWxsdSBtYXhfdXM9JWxsdSBlcnI9JWxsdVxuIiwKICAgICAgICAgcmFuZG9tID8gInJhbmQiIDogInNlcSAiLCB0YWcsICh1bnNpZ25lZCBsb25nIGxvbmcpYnl0ZXMsIHFkLCAodW5zaWduZWQgbG9uZyBsb25nKW9wcywgKHVuc2lnbmVkIGxvbmcgbG9uZykob3BzICogMTAwMDAwMDAwMFVMTCAvIGVsYXBzZWQpLAogICAgICAgICAodW5zaWduZWQgbG9uZyBsb25nKShtYnBzIC8gMTAwMCksICh1bnNpZ25lZCBsb25nIGxvbmcpKG1icHMgJSAxMDAwKSwgKHVuc2lnbmVkIGxvbmcgbG9uZykoYXZnIC8gMTAwMCksCiAgICAgICAgICh1bnNpZ25lZCBsb25nIGxvbmcpKGF2ZyAlIDEwMDApLCAodW5zaWduZWQgbG9uZyBsb25nKShiZW5jaFBlcmNlbnRpbGUoaGlzdCwgb3BzLCA1MDApIC8gMTAwMCksCiAgICAgICAgICh1bnNpZ25lZCBsb25nIGxvbmcpKGJlbmNoUGVyY2VudGlsZShoaXN0LCBvcHMsIDk5MCkgLyAxMDAwKSwgKHVuc2lnbmVkIGxvbmcgbG9uZykobWF4IC8gMTAwMCksICh1bnNpZ25lZCBsb25nIGxvbmcpZXJyb3JzKTsKICBJT0ZyZWUoaGlzdCwgc2l6ZW9mKHVpbnQzMl90KSAqIGtCZW5jaEJ1Y2tldHMpOwp9CnZvaWQgdWZzQmVuY2godm9pZCkKewogIHVpbnQzMl90IG9uID0gMDsKICBpZiAoIVBFX3BhcnNlX2Jvb3RfYXJnbigidWZzLWJlbmNoIiwgJm9uLCBzaXplb2Ygb24pIHx8IG9uICE9IDEpIHJldHVybjsKICBpZiAoISZuYXRpdmVfdWZzX3BhcnRfZmluZCB8fCAhJm5hdGl2ZV91ZnNfcGFydF9yZWFkKSB7IHByaW50ZigidWZzYmVuY2g6IGRyaXZlciBleHBvcnRzIG1pc3NpbmdcbiIpOyByZXR1cm47IH0KICBmb3IgKHVuc2lnbmVkIHdhaXRlZCA9IDA7IHdhaXRlZCA8IDMwMCAmJiAhYm9vdF9sb2dfcm91bmRzOyArK3dhaXRlZCkgSU9TbGVlcCgxMDApOyAgIC8vIHRoZSBsb2cgd3JpdGVyIGlzIHJ1bm5pbmcKICB1aW50MzJfdCBsdW4gPSAwOyB1aW50NjRfdCBwYXJ0ID0gMCwgcGFydEJsb2NrcyA9IDA7CiAgaWYgKCFuYXRpdmVfdWZzX3BhcnRfZmluZCgidXNlcmRhdGEiLCAmbHVuLCAmcGFydCwgJnBhcnRCbG9ja3MpKSB7IHByaW50ZigidWZzYmVuY2g6IG5vIHVzZXJkYXRhXG4iKTsgcmV0dXJuOyB9CiAgdWludDhfdCAqcHJvYmUgPSBzdGF0aWNfY2FzdDx1aW50OF90ICo+KElPTWFsbG9jQWxpZ25lZCg0MDk2LCA0MDk2KSk7CiAgaWYgKCFwcm9iZSkgcmV0dXJuOwogIGlmICgmbmF0aXZlX3Vmc19kbWVfZ2V0KSB7CiAgICAvLyBQQV9BY3RpdmVUeERhdGFMYW5lcywgUEFfQWN0aXZlUnhEYXRhTGFuZXMsIFBBX1R4R2VhciwgUEFfUnhHZWFyLCBQQV9IU1NlcmllcywgUEFfUFdSTW9kZSwgUEFfVHhUZXJtaW5hdGlvbiwgUEFfUnhUZXJtaW5hdGlvbiwKICAgIC8vIFBBX01heFJ4SFNHZWFyLCBQQV9Db25uZWN0ZWRUeERhdGFMYW5lcywgUEFfQ29ubmVjdGVkUnhEYXRhTGFuZXMKICAgIHN0YXRpYyBjb25zdCB1aW50MzJfdCBhdHRyaWJ1dGVzW10gPSB7MHgxNTYwLCAweDE1ODAsIDB4MTU2OCwgMHgxNTgzLCAweDE1NmEsIDB4MTU3MSwgMHgxNTY5LCAweDE1ODQsIDB4MTU4NywgMHgxNTYxLCAweDE1ODF9OwogICAgZm9yICh1aW50MzJfdCBhdHRyaWJ1dGUgOiBhdHRyaWJ1dGVzKSB7CiAgICAgIHVpbnQzMl90IHZhbHVlID0gMDsKICAgICAgbmF0aXZlX3Vmc19wYXJ0X3JlYWQobHVuLCBwYXJ0LCAxLCBwcm9iZSk7ICAgLy8gYSB0cmFuc2ZlciBmaXJzdDogdGhlIGxpbmsgbWF5IHNpdCBpbiBhdXRvLWhpYmVybmF0ZQogICAgICBjb25zdCBpbnQgb2sgPSBuYXRpdmVfdWZzX2RtZV9nZXQoYXR0cmlidXRlLCAwLCAmdmFsdWUpOwogICAgICBwcmludGYoInVmc2JlbmNoIGRtZSAlI3g9JSN4JXNcbiIsIGF0dHJpYnV0ZSwgdmFsdWUsIG9rID8gIiIgOiAiIChmYWlsZWQpIik7CiAgICB9CiAgfQogIGNvbnN0IHVpbnQ2NF90IGZpcnN0ID0gcGFydCArICgxVUxMIDw8IDIwKSAvIDQwOTYsIGJsb2NrcyA9ICgxNDMwNFVMTCA8PCAyMCkgLyA0MDk2OwogIHByaW50ZigidWZzYmVuY2ggdXNlcmRhdGEgbHVuPSV1IGZpcnN0PSVsbHUgYmxvY2tzPSVsbHUgcmVnaW9uPSVsbHUrJWxsdVxuIiwgbHVuLCAodW5zaWduZWQgbG9uZyBsb25nKXBhcnQsCiAgICAgICAgICh1bnNpZ25lZCBsb25nIGxvbmcpcGFydEJsb2NrcywgKHVuc2lnbmVkIGxvbmcgbG9uZylmaXJzdCwgKHVuc2lnbmVkIGxvbmcgbG9uZylibG9ja3MpOwogIEJlbmNoV29ya2VyICp3b3JrZXJzID0gc3RhdGljX2Nhc3Q8QmVuY2hXb3JrZXIgKj4oSU9NYWxsb2NaZXJvKHNpemVvZihCZW5jaFdvcmtlcikgKiAzMikpOwogIGlmICghd29ya2VycykgeyBwcmludGYoInVmc2JlbmNoOiBubyBtZW1vcnlcbiIpOyByZXR1cm47IH0KICBmb3IgKHVuc2lnbmVkIGsgPSAwOyBrIDwgMzI7ICsraykgewogICAgd29ya2Vyc1trXS5idWZmZXIgPSBzdGF0aWNfY2FzdDx1aW50OF90ICo+KElPTWFsbG9jQWxpZ25lZCgxIDw8IDIwLCA0MDk2KSk7CiAgICBpZiAoIXdvcmtlcnNba10uYnVmZmVyKSB7IHByaW50ZigidWZzYmVuY2g6IG5vIG1lbW9yeVxuIik7IHJldHVybjsgfQogIH0KICAvLyBaZXJvIGNvcHkgbXVzdCByZWFkIHdoYXQgdGhlIGRhdGEtYXJlYSBwYXRoIHJlYWRzOiB0aGUgc2FtZSByYW5kb20gTEJBcyBhdCBldmVyeSBzaXplLCBjb21wYXJlZCBieXRlIGZvciBieXRlLgogIGlmICgmbmF0aXZlX3Vmc19zZXRfemVyb19jb3B5KSB7CiAgICB1aW50OF90ICphID0gd29ya2Vyc1swXS5idWZmZXIsICpiID0gd29ya2Vyc1sxXS5idWZmZXI7CiAgICB1aW50NjRfdCB4ID0gMHg1ZWVkLCBtaXNtYXRjaGVzID0gMCwgcmVhZHMgPSAwOwogICAgc3RhdGljIGNvbnN0IHVpbnQzMl90IGNvdW50c1tdID0gezEsIDQsIDMyLCA2NCwgMjU2fTsKICAgIGZvciAodWludDMyX3QgbiA6IGNvdW50cykgZm9yICh1bnNpZ25lZCBrID0gMDsgayA8IDIwMDsgKytrKSB7CiAgICAgIHggXj0geCA8PCAxMzsgeCBePSB4ID4+IDc7IHggXj0geCA8PCAxNzsKICAgICAgY29uc3QgdWludDY0X3QgbGJhID0gZmlyc3QgKyB4ICUgKGJsb2NrcyAtIG4pOwogICAgICBuYXRpdmVfdWZzX3NldF96ZXJvX2NvcHkoMSk7IG1lbXNldChhLCAweDExLCBuICogNDA5NlVMTCk7CiAgICAgIGNvbnN0IGludCBvazEgPSBuYXRpdmVfdWZzX3BhcnRfcmVhZChsdW4sIGxiYSwgbiwgYSk7CiAgICAgIG5hdGl2ZV91ZnNfc2V0X3plcm9fY29weSgwKTsgbWVtc2V0KGIsIDB4MjIsIG4gKiA0MDk2VUxMKTsKICAgICAgY29uc3QgaW50IG9rMiA9IG5hdGl2ZV91ZnNfcGFydF9yZWFkKGx1biwgbGJhLCBuLCBiKTsKICAgICAgKytyZWFkczsKICAgICAgaWYgKCFvazEgfHwgIW9rMiB8fCBtZW1jbXAoYSwgYiwgbiAqIDQwOTZVTEwpKSArK21pc21hdGNoZXM7CiAgICB9CiAgICBuYXRpdmVfdWZzX3NldF96ZXJvX2NvcHkoMSk7CiAgICBwcmludGYoInVmc2JlbmNoIHZlcmlmeSB6ZXJvLWNvcHkgcmVhZHM9JWxsdSBtaXNtYXRjaGVzPSVsbHVcbiIsICh1bnNpZ25lZCBsb25nIGxvbmcpcmVhZHMsICh1bnNpZ25lZCBsb25nIGxvbmcpbWlzbWF0Y2hlcyk7CiAgICBpZiAobWlzbWF0Y2hlcykgewogICAgICBuYXRpdmVfdWZzX3NldF96ZXJvX2NvcHkoMCk7CiAgICAgIHByaW50ZigidWZzYmVuY2ggdmVyaWZ5IEZBSUw6IHplcm8gY29weSBvZmYgZm9yIHRoZSByZXN0IG9mIHRoZSBiZW5jaFxuIik7CiAgICB9CiAgfQogIHN0YXRpYyBjb25zdCB1aW50NjRfdCBzaXplc1tdID0gezQwOTYsIDE2Mzg0LCAxMzEwNzIsIDEwNDg1NzZ9OwogIHN0YXRpYyBjb25zdCB1aW50MzJfdCBkZXB0aHNbXSA9IHsxLCA4LCAzMn07CiAgdWludDMyX3QgaWQgPSAxOwogIGZvciAodWludDY0X3Qgc2l6ZSA6IHNpemVzKSBmb3IgKHVpbnQzMl90IGRlcHRoIDogZGVwdGhzKSBiZW5jaFRlc3Qod29ya2VycywgbHVuLCBmaXJzdCwgYmxvY2tzLCBzaXplLCBkZXB0aCwgMSwgaWQrKyk7CiAgYmVuY2hUZXN0KHdvcmtlcnMsIGx1biwgZmlyc3QsIGJsb2NrcywgMTMxMDcyLCAxLCAwLCBpZCsrKTsKICBiZW5jaFRlc3Qod29ya2VycywgbHVuLCBmaXJzdCwgYmxvY2tzLCAxMDQ4NTc2LCAxLCAwLCBpZCsrKTsKICBiZW5jaFRlc3Qod29ya2VycywgbHVuLCBmaXJzdCwgYmxvY2tzLCAxMDQ4NTc2LCA4LCAwLCBpZCsrKTsKICAvLyBTcGluIGJ1ZGdldCBzd2VlcCAoYSBjb21wbGV0aW9uIHdhaXQgcG9sbHMgdGhpcyBsb25nLCB0aGVuIHNsZWVwcyBvbiB0aGUgaW50ZXJydXB0KTogc21hbGwgYmxvY2tzIGF0IHF1ZXVlIGRlcHRoIDggYW5kIDMyLgogIGlmICgmbmF0aXZlX3Vmc19zZXRfc3BpbikgewogICAgc3RhdGljIGNvbnN0IHVpbnQzMl90IHNwaW5zW10gPSB7NTAsIDEwMCwgNDAwLCAxMDAwMDB9OwogICAgc3RhdGljIGNvbnN0IGNoYXIgKmNvbnN0IG5hbWVzW10gPSB7IiBzcGluPTUwIiwgIiBzcGluPTEwMCIsICIgc3Bpbj00MDAiLCAiIHNwaW49YWxsIn07CiAgICBmb3IgKHVuc2lnbmVkIHAgPSAwOyBwIDwgNDsgKytwKSB7CiAgICAgIG5hdGl2ZV91ZnNfc2V0X3NwaW4oc3BpbnNbcF0pOwogICAgICBzdGF0aWMgY29uc3QgdWludDY0X3Qgc3dlZXBTaXplc1tdID0gezQwOTYsIDE2Mzg0fTsKICAgICAgc3RhdGljIGNvbnN0IHVpbnQzMl90IHN3ZWVwRGVwdGhzW10gPSB7OCwgMzJ9OwogICAgICBmb3IgKHVpbnQ2NF90IHNpemUgOiBzd2VlcFNpemVzKSBmb3IgKHVpbnQzMl90IGRlcHRoIDogc3dlZXBEZXB0aHMpIHsKICAgICAgICBjb25zdCB1aW50MzJfdCB0ZXN0SWQgPSAoc2l6ZSA9PSA0MDk2ID8gMSA6IDQpICsgKGRlcHRoID09IDggPyAxIDogMik7ICAgLy8gdGhlIHNhbWUgTEJBcyBhcyB0aGUgbWFpbiB0ZXN0CiAgICAgICAgYmVuY2hUZXN0KHdvcmtlcnMsIGx1biwgZmlyc3QsIGJsb2Nrcywgc2l6ZSwgZGVwdGgsIDEsIHRlc3RJZCwgbmFtZXNbcF0pOwogICAgICB9CiAgICB9CiAgICBuYXRpdmVfdWZzX3NldF9zcGluKDIwMCk7CiAgfQogIHsKICAgIHVpbnQzMl90IHNsb3RzID0gMCwgcGVhayA9IDA7IHVpbnQ2NF90IHdhaXRzID0gMDsKICAgIGlmICgmbmF0aXZlX3Vmc19zbG90X3N0YXRzKSBuYXRpdmVfdWZzX3Nsb3Rfc3RhdHMoJnNsb3RzLCAmcGVhaywgJndhaXRzKTsKICAgIHByaW50ZigidWZzYmVuY2ggaG9zdCBzbG90cz0ldSBwZWFrPSV1IHdhaXRzPSVsbHUgbGlzdD0ldSBpcnFfbW9kZT0ldSBpcnFzPSVsbHUgc2xlZXBzPSVsbHVcbiIsIHNsb3RzLCBwZWFrLCAodW5zaWduZWQgbG9uZyBsb25nKXdhaXRzLAogICAgICAgICAgICZuYXRpdmVfdWZzX2xpc3RfbW9kZSA/IG5hdGl2ZV91ZnNfbGlzdF9tb2RlIDogOSwKICAgICAgICAgICAmbmF0aXZlX3Vmc19pcnFfbW9kZSA/IG5hdGl2ZV91ZnNfaXJxX21vZGUgOiAwLCAmbmF0aXZlX3Vmc19pcnFzID8gKHVuc2lnbmVkIGxvbmcgbG9uZyluYXRpdmVfdWZzX2lycXMgOiAwVUxMLAogICAgICAgICAgICZuYXRpdmVfdWZzX2lycV9zbGVlcHMgPyAodW5zaWduZWQgbG9uZyBsb25nKW5hdGl2ZV91ZnNfaXJxX3NsZWVwcyA6IDBVTEwpOwogIH0KICBwcmludGYoInVmc2JlbmNoIGRvbmVcbiIpOwogIGZvciAodW5zaWduZWQgayA9IDA7IGsgPCAzMjsgKytrKSBJT0ZyZWVBbGlnbmVkKHdvcmtlcnNba10uYnVmZmVyLCAxIDw8IDIwKTsKICBjb25zdCB1aW50MzJfdCByb3VuZHMgPSBib290X2xvZ19yb3VuZHM7CiAgd2hpbGUgKGJvb3RfbG9nX3JvdW5kcyA8IHJvdW5kcyArIDIpIElPU2xlZXAoNTAwKTsKICBjaGFyIHRleHRbMjAwXSA9ICJubyBwcm9iZSI7CiAgaWYgKCZib290X3Jlc2V0X3Byb2JlICYmICZib290X3Jlc2V0X2Jvb3Rsb2FkZXIgJiYgYm9vdF9yZXNldF9wcm9iZSh0ZXh0LCBzaXplb2YgdGV4dCkgPT0gMCkgYm9vdF9yZXNldF9ib290bG9hZGVyKHRleHQsIHNpemVvZiB0ZXh0KTsKICBwcmludGYoInVmc2JlbmNoOiBubyByZXN0YXJ0IGludG8gZmFzdGJvb3QgKCVzKVxuIiwgdGV4dCk7CiAgZm9yICg7OykgSU9TbGVlcCgxMDAwKTsgICAvLyBhIGJlbmNoIGJvb3QgbmV2ZXIgZ29lcyBvbgp9Cn0gIC8vIG5hbWVzcGFjZQoKc3RhdGljIGNvbnN0IE9TTWV0YUNsYXNzICpzdG9yYWdlUGFyZW50OwpzdGF0aWMgSU9TZXJ2aWNlICpzdG9yYWdlRHJpdmVyOwpzdGF0aWMgYm9vbCBhdHRlbXB0ZWQ7CgovLyBVc2VkIG9ubHkgYnkgdGhlIGRlZmVycmVkIHNvdXJjZSBJT0Jsb2NrU3RvcmFnZURldmljZSBtZXRhY2xhc3MgY29uc3RydWN0b3IuCi8vIFRoZSBDKysgY2xhc3MgbmFtZSBzdGF5cyB1bmNoYW5nZWQgZm9yIGNvbXBpbGVyLWF1dGhvcmVkIGFybTY0ZSBkaXNjcmltaW5hdG9ycy4KZXh0ZXJuICJDIiBjb25zdCBPU01ldGFDbGFzcyAqbmF0aXZlX3NvdXJjZV9zdG9yYWdlX3BhcmVudCh2b2lkKQp7CiAgICBpZiAoIXN0b3JhZ2VQYXJlbnQpIHBhbmljKCJTb3VyY2VTdG9yYWdlOiBtZXRhY2xhc3MgaW5pdGlhbGl6ZWQgYmVmb3JlIG9yaWdpbmFsIGZhbWlseSIpOwogICAgcmV0dXJuIHN0b3JhZ2VQYXJlbnQ7Cn0KCi8vIFRoZSBEYXRhIHNlZWQgdGhlIGxvYWRlciBwbGFjZWQgaW4gL2Nob3Nlbi9tZW1vcnktbWFwLiBJdHMgZGlzayBzdGFydHMgYWZ0ZXIgVUZTLCB3aG9zZSBzdG9yZSB3aW5kb3cKLy8ga2VlcHMgdGhlIGNoYW5nZWQgcGFnZXMgb2YgdGhlIHNlZWQgd2hlbiB0aGUgYm9hcmQgZW5hYmxlcyBwZXJzaXN0ZW5jZS4Kc3RhdGljIHZvaWQgc3RhcnRfZGF0YV9kaXNrKElPU2VydmljZSAqcHJvdmlkZXIpCnsKICAgIElPUmVnaXN0cnlFbnRyeSAqbWFwID0gSU9SZWdpc3RyeUVudHJ5Ojpmcm9tUGF0aCgiL2Nob3Nlbi9tZW1vcnktbWFwIiwgZ0lPRFRQbGFuZSk7CiAgICBjb25zdCBib29sIHNlZWQgPSBtYXAgJiYgKG1hcC0+Z2V0UHJvcGVydHkoIlBhY2tlZFJBTURpc2siKSB8fCBtYXAtPmdldFByb3BlcnR5KCJSQU1EaXNrIikpOwogICAgT1NTYWZlUmVsZWFzZU5VTEwobWFwKTsKICAgIGlmICghc2VlZCkgcmV0dXJuOwogICAgSU9TZXJ2aWNlICpkaXNrID0gT1NEeW5hbWljQ2FzdChJT1NlcnZpY2UsIE9TTWV0YUNsYXNzOjphbGxvY0NsYXNzV2l0aE5hbWUoIk5hdGl2ZVJhbUJsb2NrIikpOwogICAgaWYgKCFkaXNrKSBwYW5pYygiU291cmNlU3RvcmFnZTogY2Fubm90IGFsbG9jYXRlIHRoZSBEYXRhIGRpc2siKTsKICAgIGNvbnN0IGNoYXIgKnN0ZXAgPSAhZGlzay0+aW5pdCgpID8gImluaXQiIDogIWRpc2stPmF0dGFjaChwcm92aWRlcikgPyAiYXR0YWNoIiA6ICFkaXNrLT5zdGFydChwcm92aWRlcikgPyAic3RhcnQiIDogbnVsbHB0cjsKICAgIGlmIChzdGVwKSBwYW5pYygiU291cmNlU3RvcmFnZTogRGF0YSBkaXNrICVzIGZhaWxlZCIsIHN0ZXApOwogICAgcHJpbnRmKCJTb3VyY2VTdG9yYWdlOiBEYXRhIGRpc2sgc3RhcnRlZFxuIik7Cn0KCmV4dGVybiAiQyIgdm9pZCBuYXRpdmVfc291cmNlX3N0b3JhZ2Vfc3RhcnQodm9pZCkKewogICAgdW5zaWduZWQgZW5hYmxlZCA9IDA7CiAgICBpZiAoIVBFX3BhcnNlX2Jvb3RfYXJnbigibmF0aXZlLXNvdXJjZS1zdG9yYWdlIiwgJmVuYWJsZWQsIHNpemVvZihlbmFibGVkKSkgfHwgZW5hYmxlZCAhPSAxIHx8IGF0dGVtcHRlZCkKICAgICAgICByZXR1cm47CiAgICBhdHRlbXB0ZWQgPSB0cnVlOwogICAgc3RhcnR1cF9wcm9iZV9zdGFydCgpOwogICAgc3RhcnR1cF9tYXJrKCJzdG9yYWdlLWZhbWlseSIpOwojaWYgZGVmaW5lZChYTlVfVEFSR0VUX09TX09TWCkgJiYgWE5VX1RBUkdFVF9PU19PU1gKICAgIGJvb3RfcmVzZXRfaW5zdGFsbF9wbGF0Zm9ybSgpOwojZW5kaWYKICAgIE9TUmV0dXJuIHN0YXR1cyA9IE9TS2V4dExvYWRLZXh0V2l0aElkZW50aWZpZXIoImNvbS5hcHBsZS5pb2tpdC5JT1N0b3JhZ2VGYW1pbHkiKTsKICAgIGlmIChzdGF0dXMgIT0ga09TUmV0dXJuU3VjY2VzcykKICAgICAgICBwYW5pYygiU291cmNlU3RvcmFnZTogSU9TdG9yYWdlRmFtaWx5IGxvYWQgZmFpbGVkICV4Iiwgc3RhdHVzKTsKICAgIGNvbnN0IE9TU3ltYm9sICpuYW1lID0gT1NTeW1ib2w6OndpdGhDU3RyaW5nKCJJT0Jsb2NrU3RvcmFnZURldmljZSIpOwogICAgc3RvcmFnZVBhcmVudCA9IG5hbWUgPyBPU01ldGFDbGFzczo6Z2V0TWV0YUNsYXNzV2l0aE5hbWUobmFtZSkgOiBudWxscHRyOwogICAgaWYgKG5hbWUpIG5hbWUtPnJlbGVhc2UoKTsKICAgIGlmICghc3RvcmFnZVBhcmVudCB8fCBzdG9yYWdlUGFyZW50LT5nZXRDbGFzc1NpemUoKSAhPSBzaXplb2YoSU9CbG9ja1N0b3JhZ2VEZXZpY2UpKQogICAgICAgIHBhbmljKCJTb3VyY2VTdG9yYWdlOiBvcmlnaW5hbCBiYXNlIGxheW91dCAldSBkaWZmZXJzIGZyb20gc291cmNlICVsdSIsCiAgICAgICAgICAgICAgc3RvcmFnZVBhcmVudCA/IHN0b3JhZ2VQYXJlbnQtPmdldENsYXNzU2l6ZSgpIDogMCwgc2l6ZW9mKElPQmxvY2tTdG9yYWdlRGV2aWNlKSk7CgogICAgLy8gQXV0aGVudGljYXRlIHBvbGljaWVzIGJlZm9yZSByZWdpc3RlcmluZyBoYXJkd2FyZS1mYWNpbmcgY2xhc3Nlcy4gVGhlCiAgICAvLyBmaXJtd2FyZSBoYW5kcyBvZmYgdGhlIGVudmVsb3BlOyB0aGUgdHJ1c3RlZCBhbmNob3IgaXMgY29tcGlsZWQgaW4uCiAgICBzdGFydHVwX21hcmsoInJvb3QtcG9saWNpZXMiKTsKICAgIGlmICghbmF0aXZlX3NvdXJjZV9yb290X3BvbGljaWVzX2xvYWQoKSkKICAgICAgICBwYW5pYygiU291cmNlU3RvcmFnZTogcm9vdCBwb2xpY3kgaGFuZG9mZiBvciBhdXRoZW50aWNhdGlvbiBmYWlsZWQiKTsKICAgIHN0YXJ0dXBfbWFyaygiYXBmcy1mYW1pbHkiKTsKICAgIHN0YXR1cyA9IE9TS2V4dExvYWRLZXh0V2l0aElkZW50aWZpZXIoImNvbS5hcHBsZS5maWxlc3lzdGVtcy5hcGZzIik7CiAgICBpZiAoc3RhdHVzICE9IGtPU1JldHVyblN1Y2Nlc3MpCiAgICAgICAgcGFuaWMoIlNvdXJjZVN0b3JhZ2U6IEFQRlMgbG9hZCBmYWlsZWQgJXgiLCBzdGF0dXMpOwogICAgc3RhcnR1cF9tYXJrKCJzdG9yYWdlLWNsYXNzZXMiKTsKICAgIHZvaWQgKmhhbmRsZSA9IE9TTWV0YUNsYXNzOjpwcmVNb2RMb2FkKGdfa2VybmVsX2ttb2RfaW5mby5uYW1lKTsKICAgIGlmICghaGFuZGxlKSBwYW5pYygiU291cmNlU3RvcmFnZTogY2Fubm90IGJlZ2luIGNsYXNzIHJlZ2lzdHJhdGlvbiIpOwogICAgc291cmNlX3N0b3JhZ2VfYmFzZV9pbml0KCk7CiAgICBzb3VyY2Vfc3RvcmFnZV91ZnNfaW5pdCgpOwogICAgc291cmNlX3N0b3JhZ2VfcmFtX2luaXQoKTsKICAgIHN0YXR1cyA9IE9TTWV0YUNsYXNzOjpwb3N0TW9kTG9hZChoYW5kbGUpOwogICAgaWYgKHN0YXR1cyAhPSBrT1NSZXR1cm5TdWNjZXNzKQogICAgICAgIHBhbmljKCJTb3VyY2VTdG9yYWdlOiBjbGFzcyByZWdpc3RyYXRpb24gZmFpbGVkICV4Iiwgc3RhdHVzKTsKCiAgICBzdGFydHVwX21hcmsoInBsYXRmb3JtLXByb3ZpZGVyIik7CiAgICBPU0RpY3Rpb25hcnkgKm1hdGNoaW5nID0gSU9TZXJ2aWNlOjpzZXJ2aWNlTWF0Y2hpbmcoIklPUGxhdGZvcm1FeHBlcnREZXZpY2UiKTsKICAgIElPU2VydmljZSAqcHJvdmlkZXIgPSBtYXRjaGluZyA/IElPU2VydmljZTo6d2FpdEZvck1hdGNoaW5nU2VydmljZShtYXRjaGluZywgNTAwMDAwMDAwMFVMTCkgOiBudWxscHRyOwogICAgaWYgKCFwcm92aWRlcikgcGFuaWMoIlNvdXJjZVN0b3JhZ2U6IHBsYXRmb3JtIHJvb3QgdW5hdmFpbGFibGUiKTsKICAgIHN0YXJ0dXBfbWFyaygidWZzLXN0YXJ0Iik7CiAgICBzdG9yYWdlRHJpdmVyID0gbmF0aXZlX3Vmc19zb3VyY2VfY3JlYXRlKCk7CiAgICBpZiAoIXN0b3JhZ2VEcml2ZXIpIHBhbmljKCJTb3VyY2VTdG9yYWdlOiBjYW5ub3QgYWxsb2NhdGUgVUZTIHNlcnZpY2UiKTsKICAgIGNvbnN0IGNoYXIgKnN0ZXAgPSAhc3RvcmFnZURyaXZlci0+aW5pdCgpID8gImluaXQiIDogIXN0b3JhZ2VEcml2ZXItPmF0dGFjaChwcm92aWRlcikgPyAiYXR0YWNoIiA6CiAgICAgICAgICAgICAgICAgICAgICAgIXN0b3JhZ2VEcml2ZXItPnN0YXJ0KHByb3ZpZGVyKSA/ICJzdGFydCIgOiBudWxscHRyOwogICAgaWYgKHN0ZXApCiAgICAgICAgcGFuaWMoIlNvdXJjZVN0b3JhZ2U6IFVGUyAlcyBmYWlsZWQgKHJvb3Qgc3RlcCAldTogJXMpIiwgc3RlcCwgbmF0aXZlX3Vmc19yb290X3N0ZXAsCiAgICAgICAgICAgICAgbmF0aXZlX3Vmc19yb290X2ZhaWx1cmUgPyBuYXRpdmVfdWZzX3Jvb3RfZmFpbHVyZSA6ICJubyByZWFzb24gcmVjb3JkZWQiKTsKICAgIHByaW50ZigiU291cmNlU3RvcmFnZTogVUZTIHN0YXJ0ZWQgdGhyb3VnaCBwdWJsaWMgSU9TdG9yYWdlRmFtaWx5IGludGVyZmFjZVxuIik7CiAgICBzdGFydHVwX21hcmsoImRhdGEtc3RhcnQiKTsKICAgIHN0YXJ0X2RhdGFfZGlzayhwcm92aWRlcik7CiAgICAvLyBUaGUgVUZTIGxvZyBhcmVhIGV4aXN0cyBmcm9tIGhlcmUgb247IHRoZSB3cml0ZXIgb25seSBydW5zIHdpdGggbG9nPTEuCiAgICBzdGFydHVwX21hcmsoImxvZy1zdGFydCIpOwogICAgYm9vdF9sb2dfdGljaygwKTsKICAgIHN0YXJ0dXBfbWFyaygibG9nLWNoZWNrIik7CiAgICB1bnNpZ25lZCBsb2cgPSAwOwogICAgdGhyZWFkX3QgY2hlY2s7CiAgICBpZiAoUEVfcGFyc2VfYm9vdF9hcmduKCJsb2ciLCAmbG9nLCBzaXplb2YobG9nKSkgJiYgbG9nID09IDEgJiYKICAgICAgICBrZXJuZWxfdGhyZWFkX3N0YXJ0KGJvb3RfbG9nX2NoZWNrLCBudWxscHRyLCAmY2hlY2spID09IEtFUk5fU1VDQ0VTUykKICAgICAgICB0aHJlYWRfZGVhbGxvY2F0ZShjaGVjayk7CiAgICBzdGFydHVwX21hcmsoInN0b3JhZ2UtYmVuY2htYXJrIik7CiAgICB1ZnNCZW5jaCgpOwogICAgc3RhcnR1cF9tYXJrKCJzdG9yYWdlLXJldHVybiIpOwp9Cg==
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Start the source-built UFS adapter after the original storage family loads.
+#include <IOKit/IOService.h>
+#include <IOKit/IOPlatformExpert.h>
+#include <IOKit/IODeviceTreeSupport.h>
+#include <IOKit/storage/IOBlockStorageDevice.h>
+#include <libkern/OSKextLib.h>
+#include <string.h>
+#include <mach/kmod.h>
+#include <pexpert/pexpert.h>
+#include <IOKit/IOLib.h>
+#include <kern/thread.h>
+#include "BootTime.h"
+
+extern kmod_info_t g_kernel_kmod_info;
+extern "C" void source_storage_base_init(void) __asm__("__GLOBAL__sub_I_IOBlockStorageDevice.cpp");
+extern "C" void source_storage_ufs_init(void) __asm__("__GLOBAL__sub_I_NativeUfs.cpp");
+extern "C" void source_storage_ram_init(void) __asm__("__GLOBAL__sub_I_NativeRamBlock.cpp");
+extern "C" IOService *native_ufs_source_create(void);
+extern "C" bool native_source_root_policies_load(void);
+// NativeUfs records how far root start got and the last soft-failure reason.
+extern "C" volatile uint32_t native_ufs_root_step;
+extern "C" const char *volatile native_ufs_root_failure;
+#if defined(XNU_TARGET_OS_OSX) && XNU_TARGET_OS_OSX
+extern "C" void boot_reset_install_platform(void);
+#endif
+
+// NativeUfs polls the optional board diagnostic during window reads. The
+// minimal kernel does not include it; a weak definition keeps the archive
+// linkable and is replaced when the diagnostic component is built in.
+extern "C" __attribute__((weak)) void boot_progress_poll(void) {}
+// Starts the log writer (BootLog.c); the board page calls it when that page is built in.
+extern "C" void boot_log_tick(unsigned now);
+extern "C" void boot_log_checkpoint(const char *);
+extern "C" volatile uint32_t boot_log_state, boot_log_rounds, boot_log_errors;
+extern "C" const char *volatile boot_log_open_refusal;
+static uint32_t startup_probe_enabled;
+
+static void startup_mark(const char *stage)
+{
+    if (!startup_probe_enabled) return;
+    printf("SourceStorage: startup %s\n", stage);
+    boot_log_checkpoint(stage);
+}
+
+static void startup_probe_start()
+{
+    PE_parse_boot_argn("storage-probe", &startup_probe_enabled, sizeof startup_probe_enabled);
+    if (startup_probe_enabled != 1) startup_probe_enabled = 0;
+    if (startup_probe_enabled) thread_set_thread_name(current_thread(), "sheng_startup");
+}
+
+// Without the board page nothing shows the writer's state, so a log that cannot be written stops the boot
+// with the reason on the panic screen instead of leaving an unattended run without a log.
+// Once it writes, a writer whose rounds stop for 20 s (a hang elsewhere that blocks it) also panics: the panic screen's log flush then
+// keeps the message buffer up to the hang.
+static void boot_log_check(void *, wait_result_t)
+{
+    unsigned waited = 0;
+    for (; waited < 30 && !boot_log_rounds; ++waited) {
+        if (boot_log_state == 3) break;
+        IOSleep(1000);
+    }
+    if (!boot_log_rounds)
+        panic("SourceStorage: log has no log (state %u, rounds %u, errors %u, open: %s)", boot_log_state,
+              boot_log_rounds, boot_log_errors, boot_log_open_refusal ? boot_log_open_refusal : "no refusal");
+    uint32_t last = boot_log_rounds;
+    for (unsigned still = 0; boot_log_state == 2; IOSleep(1000)) {
+        const uint32_t now = boot_log_rounds;
+        still = now == last ? still + 1 : 0;
+        last = now;
+        if (still >= 20)
+            panic("SourceStorage: log writer stalled for 20 s after %u rounds (errors %u)", now, boot_log_errors);
+    }
+}
+
+
+// ---- UFS benchmark (ufs-bench=1) ---------------------------------------------------------------------------------------
+// The same tests as the Linux reader's ufsbench (fixed-seed xorshift per test and worker, so both read the same LBAs): random reads of
+// 4 KiB to 1 MiB at queue depth 1, 8 and 32, then sequential reads, inside the flashed root image of userdata (from 1 MiB, 14304 MiB),
+// through the driver's partition read path (native_ufs_part_read: 128 KiB commands from the slot pool). Queue depth N = N kernel threads
+// with one read each. It runs before the boot goes on, prints one line per test into the message buffer, reads the UniPro link
+// attributes, waits for two log rounds to put it on UFS and then restarts into fastboot. Nothing is written.
+extern "C" int native_ufs_part_find(const char *, uint32_t *, uint64_t *, uint64_t *) __attribute__((weak_import));
+extern "C" int native_ufs_part_read(uint32_t, uint64_t, uint32_t, void *) __attribute__((weak_import));
+extern "C" int native_ufs_dme_get(uint32_t, uint32_t, uint32_t *) __attribute__((weak_import));
+extern "C" int boot_reset_probe(char *, unsigned) __attribute__((weak_import));
+extern "C" volatile uint64_t native_ufs_irqs __attribute__((weak_import)), native_ufs_irq_sleeps __attribute__((weak_import));
+extern "C" volatile uint32_t native_ufs_irq_mode __attribute__((weak_import)), native_ufs_list_mode __attribute__((weak_import));
+extern "C" void native_ufs_slot_stats(uint32_t *, uint32_t *, uint64_t *) __attribute__((weak_import));
+extern "C" void native_ufs_set_zero_copy(int) __attribute__((weak_import));
+extern "C" void native_ufs_set_spin(uint32_t) __attribute__((weak_import));
+extern "C" int boot_reset_bootloader(char *, unsigned) __attribute__((weak_import));
+namespace {
+enum { kBenchBuckets = 4000, kBenchBucketNs = 5000 };
+struct BenchWorker {
+  uint64_t first, blocks, bytes, seed, stream, streams, deadline, start;
+  uint32_t lun; int random;
+  uint8_t *buffer;
+  uint64_t ops, sumNs, maxNs, errors;
+  uint32_t hist[kBenchBuckets];
+  volatile uint32_t *done;
+};
+uint64_t benchNs(uint64_t ticks) { return boot_mach_ns(ticks); }
+void benchWork(void *arg, wait_result_t)
+{
+  BenchWorker *w = static_cast<BenchWorker *>(arg);
+  uint64_t x = w->seed * 0x9e3779b97f4a7c15ULL + 1, count = w->blocks / (w->bytes / 4096), pos = count / w->streams * w->stream;
+  while (mach_absolute_time() < w->start) {}
+  while (mach_absolute_time() < w->deadline) {
+    uint64_t index;
+    if (w->random) { x ^= x << 13; x ^= x >> 7; x ^= x << 17; index = x % count; }
+    else { index = pos++; if (pos >= count) pos = 0; }
+    const uint64_t t0 = mach_absolute_time();
+    const int ok = native_ufs_part_read(w->lun, w->first + index * (w->bytes / 4096), static_cast<uint32_t>(w->bytes / 4096), w->buffer);
+    const uint64_t dt = benchNs(mach_absolute_time() - t0);
+    if (!ok) { ++w->errors; continue; }
+    ++w->ops; w->sumNs += dt; if (dt > w->maxNs) w->maxNs = dt;
+    const uint64_t b = dt / kBenchBucketNs; w->hist[b < kBenchBuckets ? b : kBenchBuckets - 1]++;
+  }
+  __atomic_add_fetch(w->done, 1, __ATOMIC_RELEASE);
+}
+uint64_t benchPercentile(const uint32_t *hist, uint64_t ops, uint64_t permille)
+{
+  uint64_t want = (ops * permille + 999) / 1000, seen = 0;
+  for (unsigned i = 0; i < kBenchBuckets; ++i) { seen += hist[i]; if (seen >= want && want) return uint64_t(i + 1) * kBenchBucketNs; }
+  return 0;
+}
+void benchTest(BenchWorker *workers, uint32_t lun, uint64_t first, uint64_t blocks, uint64_t bytes, uint32_t qd, int random, uint32_t id,
+               const char *tag = "")
+{
+  volatile uint32_t done = 0;
+  uint64_t delay=0,span=0;
+  nanoseconds_to_absolutetime(50000000ULL,&delay);
+  nanoseconds_to_absolutetime(3000000000ULL,&span);
+  const uint64_t start = mach_absolute_time() + delay, deadline = start + span;
+  for (uint32_t i = 0; i < qd; ++i) {
+    BenchWorker &w = workers[i];
+    uint8_t *buffer = w.buffer;
+    bzero(&w, sizeof w);
+    w.buffer = buffer; w.first = first; w.blocks = blocks; w.bytes = bytes; w.seed = (uint64_t(id) << 8) | i; w.stream = i;
+    w.streams = qd; w.deadline = deadline; w.start = start; w.lun = lun; w.random = random; w.done = &done;
+    thread_t thread;
+    if (kernel_thread_start(benchWork, &w, &thread) == KERN_SUCCESS) thread_deallocate(thread);
+    else __atomic_add_fetch(&done, 1, __ATOMIC_RELEASE);
+  }
+  while (__atomic_load_n(&done, __ATOMIC_ACQUIRE) < qd) IOSleep(10);
+  const uint64_t finished=mach_absolute_time();
+  uint32_t *hist = static_cast<uint32_t *>(IOMallocZero(sizeof(uint32_t) * kBenchBuckets));   // allocated: the kernel's __DATA is fixed
+  if (!hist) return;
+  uint64_t ops = 0, sum = 0, max = 0, errors = 0;
+  for (uint32_t i = 0; i < qd; ++i) {
+    ops += workers[i].ops; sum += workers[i].sumNs; errors += workers[i].errors;
+    if (workers[i].maxNs > max) max = workers[i].maxNs;
+    for (unsigned b = 0; b < kBenchBuckets; ++b) hist[b] += workers[i].hist[b];
+  }
+  const uint64_t elapsed=finished>start?benchNs(finished-start):1;
+  const uint64_t avg = ops ? sum / ops : 0, mbps = ops * bytes * 1000000ULL / elapsed;
+  printf("ufsbench %s%s bs=%llu qd=%u ops=%llu iops=%llu MBps=%llu.%03llu avg_us=%llu.%03llu p50_us=%llu p99_us=%llu max_us=%llu err=%llu\n",
+         random ? "rand" : "seq ", tag, (unsigned long long)bytes, qd, (unsigned long long)ops, (unsigned long long)(ops * 1000000000ULL / elapsed),
+         (unsigned long long)(mbps / 1000), (unsigned long long)(mbps % 1000), (unsigned long long)(avg / 1000),
+         (unsigned long long)(avg % 1000), (unsigned long long)(benchPercentile(hist, ops, 500) / 1000),
+         (unsigned long long)(benchPercentile(hist, ops, 990) / 1000), (unsigned long long)(max / 1000), (unsigned long long)errors);
+  IOFree(hist, sizeof(uint32_t) * kBenchBuckets);
+}
+void ufsBench(void)
+{
+  uint32_t on = 0;
+  if (!PE_parse_boot_argn("ufs-bench", &on, sizeof on) || on != 1) return;
+  if (!&native_ufs_part_find || !&native_ufs_part_read) { printf("ufsbench: driver exports missing\n"); return; }
+  for (unsigned waited = 0; waited < 300 && !boot_log_rounds; ++waited) IOSleep(100);   // the log writer is running
+  uint32_t lun = 0; uint64_t part = 0, partBlocks = 0;
+  if (!native_ufs_part_find("userdata", &lun, &part, &partBlocks)) { printf("ufsbench: no userdata\n"); return; }
+  uint8_t *probe = static_cast<uint8_t *>(IOMallocAligned(4096, 4096));
+  if (!probe) return;
+  if (&native_ufs_dme_get) {
+    // PA_ActiveTxDataLanes, PA_ActiveRxDataLanes, PA_TxGear, PA_RxGear, PA_HSSeries, PA_PWRMode, PA_TxTermination, PA_RxTermination,
+    // PA_MaxRxHSGear, PA_ConnectedTxDataLanes, PA_ConnectedRxDataLanes
+    static const uint32_t attributes[] = {0x1560, 0x1580, 0x1568, 0x1583, 0x156a, 0x1571, 0x1569, 0x1584, 0x1587, 0x1561, 0x1581};
+    for (uint32_t attribute : attributes) {
+      uint32_t value = 0;
+      native_ufs_part_read(lun, part, 1, probe);   // a transfer first: the link may sit in auto-hibernate
+      const int ok = native_ufs_dme_get(attribute, 0, &value);
+      printf("ufsbench dme %#x=%#x%s\n", attribute, value, ok ? "" : " (failed)");
+    }
+  }
+  const uint64_t first = part + (1ULL << 20) / 4096, blocks = (14304ULL << 20) / 4096;
+  printf("ufsbench userdata lun=%u first=%llu blocks=%llu region=%llu+%llu\n", lun, (unsigned long long)part,
+         (unsigned long long)partBlocks, (unsigned long long)first, (unsigned long long)blocks);
+  BenchWorker *workers = static_cast<BenchWorker *>(IOMallocZero(sizeof(BenchWorker) * 32));
+  if (!workers) { printf("ufsbench: no memory\n"); return; }
+  for (unsigned k = 0; k < 32; ++k) {
+    workers[k].buffer = static_cast<uint8_t *>(IOMallocAligned(1 << 20, 4096));
+    if (!workers[k].buffer) { printf("ufsbench: no memory\n"); return; }
+  }
+  // Zero copy must read what the data-area path reads: the same random LBAs at every size, compared byte for byte.
+  if (&native_ufs_set_zero_copy) {
+    uint8_t *a = workers[0].buffer, *b = workers[1].buffer;
+    uint64_t x = 0x5eed, mismatches = 0, reads = 0;
+    static const uint32_t counts[] = {1, 4, 32, 64, 256};
+    for (uint32_t n : counts) for (unsigned k = 0; k < 200; ++k) {
+      x ^= x << 13; x ^= x >> 7; x ^= x << 17;
+      const uint64_t lba = first + x % (blocks - n);
+      native_ufs_set_zero_copy(1); memset(a, 0x11, n * 4096ULL);
+      const int ok1 = native_ufs_part_read(lun, lba, n, a);
+      native_ufs_set_zero_copy(0); memset(b, 0x22, n * 4096ULL);
+      const int ok2 = native_ufs_part_read(lun, lba, n, b);
+      ++reads;
+      if (!ok1 || !ok2 || memcmp(a, b, n * 4096ULL)) ++mismatches;
+    }
+    native_ufs_set_zero_copy(1);
+    printf("ufsbench verify zero-copy reads=%llu mismatches=%llu\n", (unsigned long long)reads, (unsigned long long)mismatches);
+    if (mismatches) {
+      native_ufs_set_zero_copy(0);
+      printf("ufsbench verify FAIL: zero copy off for the rest of the bench\n");
+    }
+  }
+  static const uint64_t sizes[] = {4096, 16384, 131072, 1048576};
+  static const uint32_t depths[] = {1, 8, 32};
+  uint32_t id = 1;
+  for (uint64_t size : sizes) for (uint32_t depth : depths) benchTest(workers, lun, first, blocks, size, depth, 1, id++);
+  benchTest(workers, lun, first, blocks, 131072, 1, 0, id++);
+  benchTest(workers, lun, first, blocks, 1048576, 1, 0, id++);
+  benchTest(workers, lun, first, blocks, 1048576, 8, 0, id++);
+  // Spin budget sweep (a completion wait polls this long, then sleeps on the interrupt): small blocks at queue depth 8 and 32.
+  if (&native_ufs_set_spin) {
+    static const uint32_t spins[] = {50, 100, 400, 100000};
+    static const char *const names[] = {" spin=50", " spin=100", " spin=400", " spin=all"};
+    for (unsigned p = 0; p < 4; ++p) {
+      native_ufs_set_spin(spins[p]);
+      static const uint64_t sweepSizes[] = {4096, 16384};
+      static const uint32_t sweepDepths[] = {8, 32};
+      for (uint64_t size : sweepSizes) for (uint32_t depth : sweepDepths) {
+        const uint32_t testId = (size == 4096 ? 1 : 4) + (depth == 8 ? 1 : 2);   // the same LBAs as the main test
+        benchTest(workers, lun, first, blocks, size, depth, 1, testId, names[p]);
+      }
+    }
+    native_ufs_set_spin(200);
+  }
+  {
+    uint32_t slots = 0, peak = 0; uint64_t waits = 0;
+    if (&native_ufs_slot_stats) native_ufs_slot_stats(&slots, &peak, &waits);
+    printf("ufsbench host slots=%u peak=%u waits=%llu list=%u irq_mode=%u irqs=%llu sleeps=%llu\n", slots, peak, (unsigned long long)waits,
+           &native_ufs_list_mode ? native_ufs_list_mode : 9,
+           &native_ufs_irq_mode ? native_ufs_irq_mode : 0, &native_ufs_irqs ? (unsigned long long)native_ufs_irqs : 0ULL,
+           &native_ufs_irq_sleeps ? (unsigned long long)native_ufs_irq_sleeps : 0ULL);
+  }
+  printf("ufsbench done\n");
+  for (unsigned k = 0; k < 32; ++k) IOFreeAligned(workers[k].buffer, 1 << 20);
+  const uint32_t rounds = boot_log_rounds;
+  while (boot_log_rounds < rounds + 2) IOSleep(500);
+  char text[200] = "no probe";
+  if (&boot_reset_probe && &boot_reset_bootloader && boot_reset_probe(text, sizeof text) == 0) boot_reset_bootloader(text, sizeof text);
+  printf("ufsbench: no restart into fastboot (%s)\n", text);
+  for (;;) IOSleep(1000);   // a bench boot never goes on
+}
+}  // namespace
+
+static const OSMetaClass *storageParent;
+static IOService *storageDriver;
+static bool attempted;
+
+// Used only by the deferred source IOBlockStorageDevice metaclass constructor.
+// The C++ class name stays unchanged for compiler-authored arm64e discriminators.
+extern "C" const OSMetaClass *native_source_storage_parent(void)
+{
+    if (!storageParent) panic("SourceStorage: metaclass initialized before original family");
+    return storageParent;
+}
+
+// The Data seed the loader placed in /chosen/memory-map. Its disk starts after UFS, whose store window
+// keeps the changed pages of the seed when the board enables persistence.
+static void start_data_disk(IOService *provider)
+{
+    IORegistryEntry *map = IORegistryEntry::fromPath("/chosen/memory-map", gIODTPlane);
+    const bool seed = map && (map->getProperty("PackedRAMDisk") || map->getProperty("RAMDisk"));
+    OSSafeReleaseNULL(map);
+    if (!seed) return;
+    IOService *disk = OSDynamicCast(IOService, OSMetaClass::allocClassWithName("NativeRamBlock"));
+    if (!disk) panic("SourceStorage: cannot allocate the Data disk");
+    const char *step = !disk->init() ? "init" : !disk->attach(provider) ? "attach" : !disk->start(provider) ? "start" : nullptr;
+    if (step) panic("SourceStorage: Data disk %s failed", step);
+    printf("SourceStorage: Data disk started\n");
+}
+
+extern "C" void native_source_storage_start(void)
+{
+    unsigned enabled = 0;
+    if (!PE_parse_boot_argn("native-source-storage", &enabled, sizeof(enabled)) || enabled != 1 || attempted)
+        return;
+    attempted = true;
+    startup_probe_start();
+    startup_mark("storage-family");
+#if defined(XNU_TARGET_OS_OSX) && XNU_TARGET_OS_OSX
+    boot_reset_install_platform();
+#endif
+    OSReturn status = OSKextLoadKextWithIdentifier("com.apple.iokit.IOStorageFamily");
+    if (status != kOSReturnSuccess)
+        panic("SourceStorage: IOStorageFamily load failed %x", status);
+    const OSSymbol *name = OSSymbol::withCString("IOBlockStorageDevice");
+    storageParent = name ? OSMetaClass::getMetaClassWithName(name) : nullptr;
+    if (name) name->release();
+    if (!storageParent || storageParent->getClassSize() != sizeof(IOBlockStorageDevice))
+        panic("SourceStorage: original base layout %u differs from source %lu",
+              storageParent ? storageParent->getClassSize() : 0, sizeof(IOBlockStorageDevice));
+
+    // Authenticate policies before registering hardware-facing classes. The
+    // firmware hands off the envelope; the trusted anchor is compiled in.
+    startup_mark("root-policies");
+    if (!native_source_root_policies_load())
+        panic("SourceStorage: root policy handoff or authentication failed");
+    startup_mark("apfs-family");
+    status = OSKextLoadKextWithIdentifier("com.apple.filesystems.apfs");
+    if (status != kOSReturnSuccess)
+        panic("SourceStorage: APFS load failed %x", status);
+    startup_mark("storage-classes");
+    void *handle = OSMetaClass::preModLoad(g_kernel_kmod_info.name);
+    if (!handle) panic("SourceStorage: cannot begin class registration");
+    source_storage_base_init();
+    source_storage_ufs_init();
+    source_storage_ram_init();
+    status = OSMetaClass::postModLoad(handle);
+    if (status != kOSReturnSuccess)
+        panic("SourceStorage: class registration failed %x", status);
+
+    startup_mark("platform-provider");
+    OSDictionary *matching = IOService::serviceMatching("IOPlatformExpertDevice");
+    IOService *provider = matching ? IOService::waitForMatchingService(matching, 5000000000ULL) : nullptr;
+    if (!provider) panic("SourceStorage: platform root unavailable");
+    startup_mark("ufs-start");
+    storageDriver = native_ufs_source_create();
+    if (!storageDriver) panic("SourceStorage: cannot allocate UFS service");
+    const char *step = !storageDriver->init() ? "init" : !storageDriver->attach(provider) ? "attach" :
+                       !storageDriver->start(provider) ? "start" : nullptr;
+    if (step)
+        panic("SourceStorage: UFS %s failed (root step %u: %s)", step, native_ufs_root_step,
+              native_ufs_root_failure ? native_ufs_root_failure : "no reason recorded");
+    printf("SourceStorage: UFS started through public IOStorageFamily interface\n");
+    startup_mark("data-start");
+    start_data_disk(provider);
+    // The UFS log area exists from here on; the writer only runs with log=1.
+    startup_mark("log-start");
+    boot_log_tick(0);
+    startup_mark("log-check");
+    unsigned log = 0;
+    thread_t check;
+    if (PE_parse_boot_argn("log", &log, sizeof(log)) && log == 1 &&
+        kernel_thread_start(boot_log_check, nullptr, &check) == KERN_SUCCESS)
+        thread_deallocate(check);
+    startup_mark("storage-benchmark");
+    ufsBench();
+    startup_mark("storage-return");
+}

@@ -1,1 +1,59 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJSdW4gdGhlIHByb2R1Y3Rpb24gRGF0YSBmaXJtd2FyZSByZWFkZXIgYWdhaW5zdCBleHBsaWNpdCBWRlMgbW9ja3MuIiIiCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgaGFzaGxpYixqc29uLHJlLHN1YnByb2Nlc3MKcm9vdD1QYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXTtzb3VyY2U9KHJvb3QvJ3BhY2thZ2UvV2lmaUZpcm13YXJlLmMnKS5yZWFkX3RleHQoKTtib2R5PXNvdXJjZVtzb3VyY2UuaW5kZXgoJ2ludCBzaGVuZ193aWZpX2Zpcm13YXJlX3JlYWQoJyk6XQpvdXQ9cm9vdC8nYnVpbGQvd2lmaS1maXJtd2FyZSc7b3V0Lm1rZGlyKGV4aXN0X29rPVRydWUpCnByZWZpeD1yJycnCiNpbmNsdWRlIDxhc3NlcnQuaD4KI2luY2x1ZGUgPHN0ZGludC5oPgojaW5jbHVkZSA8c3RkZGVmLmg+CiNpbmNsdWRlIDxzdGRpby5oPgojaW5jbHVkZSA8c3RyaW5nLmg+CiNpbmNsdWRlIDxzdGRsaWIuaD4KI2luY2x1ZGUgPGVycm5vLmg+CiNpbmNsdWRlICJXaWZpRmlybXdhcmUuaCIKdHlwZWRlZiB2b2lkICp2ZnNfY29udGV4dF90O3R5cGVkZWYgdm9pZCAqdm5vZGVfdDt0eXBlZGVmIGNoYXIgKmNhZGRyX3Q7CnN0cnVjdCB2bm9kZV9hdHRyIHt1aW50NjRfdCB2YV9kYXRhX3NpemU7fTsKI2RlZmluZSBWQVRUUl9JTklUKHApIG1lbXNldChwLDAsc2l6ZW9mKCoocCkpKQojZGVmaW5lIFZBVFRSX1dBTlRFRChwLGYpICgodm9pZCkwKQplbnVtIHtGUkVBRD0xLFZSRUc9MSxVSU9fUkVBRD0xLFVJT19TWVNTUEFDRT0yLElPX05PQVVUSD00fTsKc3RhdGljIHVuc2lnbmVkIG9wZW5zLGNsb3NlcyxhbGxvY2F0aW9ucyxmcmVlcyxyZWFkcztzdGF0aWMgaW50IHByZXNlbnQ9MSxyZWd1bGFyPTEsc2hvcnRfcmVhZCxyZWFkX2Vycm9yLGFsbG9jYXRpb25fZXJyb3IsYXR0cmlidXRlX2Vycm9yOwpzdGF0aWMgdm9sYXRpbGUgaW50IG5hdGl2ZV9ncHVfYWRkb25fc3RhZ2U7CnN0YXRpYyB1aW50NjRfdCBzaXplPTY0O3N0YXRpYyB1bnNpZ25lZCBjaGFyIGZpbGVbMTI4XTsKc3RhdGljIHZmc19jb250ZXh0X3QgdmZzX2NvbnRleHRfa2VybmVsKHZvaWQpe3JldHVybiAodm9pZCAqKTE7fQpzdGF0aWMgdm9pZCAqdmZzX2NvbnRleHRfdWNyZWQodm9pZCAqYyl7cmV0dXJuIGM7fXN0YXRpYyB2b2lkICp2ZnNfY29udGV4dF9wcm9jKHZvaWQgKmMpe3JldHVybiBjO30Kc3RhdGljIGludCB2bm9kZV9vcGVuKGNvbnN0IGNoYXIgKnAsaW50IGZsYWdzLGludCBhLGludCBiLHZub2RlX3QgKnYsdm9pZCAqY3R4KXsodm9pZClhOyh2b2lkKWI7KHZvaWQpY3R4O2Fzc2VydCghc3RyY21wKHAsU0hFTkdfV0lGSV9GSVJNV0FSRV9ST09UICIvYW1zcy5iaW4iKSYmZmxhZ3M9PUZSRUFEKTtvcGVucysrO2lmKCFwcmVzZW50KXJldHVybiBFTk9FTlQ7KnY9KHZvaWQgKikxO3JldHVybiAwO30Kc3RhdGljIGludCB2bm9kZV9nZXRhdHRyKHZub2RlX3QgdixzdHJ1Y3Qgdm5vZGVfYXR0ciAqYSx2b2lkICpjdHgpeyh2b2lkKXY7KHZvaWQpY3R4O2EtPnZhX2RhdGFfc2l6ZT1zaXplO3JldHVybiBhdHRyaWJ1dGVfZXJyb3I7fQpzdGF0aWMgaW50IHZub2RlX3Z0eXBlKHZub2RlX3Qgdil7KHZvaWQpdjtyZXR1cm4gcmVndWxhcj9WUkVHOjI7fQpzdGF0aWMgdm9pZCB2bm9kZV9jbG9zZSh2bm9kZV90IHYsaW50IGZsYWdzLHZvaWQgKmN0eCl7KHZvaWQpY3R4O2Fzc2VydCh2JiZmbGFncz09RlJFQUQpO2Nsb3NlcysrO30Kc3RhdGljIHZvaWQgKklPTWFsbG9jRGF0YShzaXplX3Qgbil7aWYoYWxsb2NhdGlvbl9lcnJvcilyZXR1cm4gTlVMTDthc3NlcnQobjw9c2l6ZW9mIGZpbGUpO2FsbG9jYXRpb25zKys7cmV0dXJuIG1hbGxvYyhuKTt9CnN0YXRpYyB2b2lkIElPRnJlZURhdGEodm9pZCAqcCxzaXplX3Qgbil7KHZvaWQpbjthc3NlcnQocCk7ZnJlZXMrKztmcmVlKHApO30Kc3RhdGljIGludCB2bl9yZHdyKGludCBvcCx2bm9kZV90IHYsY2hhciAqYnVmLGludCBsZW5ndGgsbG9uZyBvZmZzZXQsaW50IHNwYWNlLGludCBmbGFncyx2b2lkICpjcmVkLGludCAqcmVzaWQsdm9pZCAqcHJvYyl7KHZvaWQpdjsodm9pZCljcmVkOyh2b2lkKXByb2M7YXNzZXJ0KG9wPT1VSU9fUkVBRCYmIW9mZnNldCYmc3BhY2U9PVVJT19TWVNTUEFDRSYmZmxhZ3M9PUlPX05PQVVUSCk7cmVhZHMrKztpZihyZWFkX2Vycm9yKXJldHVybiBFSU87bWVtY3B5KGJ1ZixmaWxlLGxlbmd0aCk7KnJlc2lkPXNob3J0X3JlYWQ7cmV0dXJuIDA7fQonJycKdGVzdHM9cicnJwppbnQgbWFpbih2b2lkKXsKIGZvcih1bnNpZ25lZCBpPTA7aTxzaXplb2YgZmlsZTtpKyspZmlsZVtpXT0odW5zaWduZWQgY2hhcilpOwogdWludDhfdCAqZGF0YTtzaXplX3QgbGVuZ3RoO2Fzc2VydChzaGVuZ193aWZpX2Zpcm13YXJlX3JlYWQoImFtc3MuYmluIiwmZGF0YSwmbGVuZ3RoKT09RUFHQUlOJiYhZGF0YSYmIWxlbmd0aCYmIW9wZW5zKTtuYXRpdmVfZ3B1X2FkZG9uX3N0YWdlPTE7CiBhc3NlcnQoIXNoZW5nX3dpZmlfZmlybXdhcmVfcmVhZCgiYW1zcy5iaW4iLCZkYXRhLCZsZW5ndGgpJiZsZW5ndGg9PTY0JiYhbWVtY21wKGRhdGEsZmlsZSw2NCkpO0lPRnJlZURhdGEoZGF0YSxsZW5ndGgpOwogdW5zaWduZWQgYmVmb3JlPW9wZW5zO2Fzc2VydChzaGVuZ193aWZpX2Zpcm13YXJlX3JlYWQoIi4uL2Ftc3MuYmluIiwmZGF0YSwmbGVuZ3RoKT09RU5PRU5UJiYhZGF0YSYmIWxlbmd0aCYmb3BlbnM9PWJlZm9yZSk7CiBhc3NlcnQoc2hlbmdfd2lmaV9maXJtd2FyZV9yZWFkKCJqb2luLnR4dCIsJmRhdGEsJmxlbmd0aCk9PUVOT0VOVCYmb3BlbnM9PWJlZm9yZSk7CiBwcmVzZW50PTA7YXNzZXJ0KHNoZW5nX3dpZmlfZmlybXdhcmVfcmVhZCgiYW1zcy5iaW4iLCZkYXRhLCZsZW5ndGgpPT1FTk9FTlQmJiFkYXRhJiYhbGVuZ3RoKTtwcmVzZW50PTE7CiBzaXplPTA7YXNzZXJ0KHNoZW5nX3dpZmlfZmlybXdhcmVfcmVhZCgiYW1zcy5iaW4iLCZkYXRhLCZsZW5ndGgpPT1FSU5WQUwpO3NpemU9MzJ1KjEwMjQqMTAyNCsxdTthc3NlcnQoc2hlbmdfd2lmaV9maXJtd2FyZV9yZWFkKCJhbXNzLmJpbiIsJmRhdGEsJmxlbmd0aCk9PUVJTlZBTCk7c2l6ZT02NDsKIHJlZ3VsYXI9MDthc3NlcnQoc2hlbmdfd2lmaV9maXJtd2FyZV9yZWFkKCJhbXNzLmJpbiIsJmRhdGEsJmxlbmd0aCk9PUVJTlZBTCk7cmVndWxhcj0xOwogYXR0cmlidXRlX2Vycm9yPUVJTzthc3NlcnQoc2hlbmdfd2lmaV9maXJtd2FyZV9yZWFkKCJhbXNzLmJpbiIsJmRhdGEsJmxlbmd0aCk9PUVJTyk7YXR0cmlidXRlX2Vycm9yPTA7CiBhbGxvY2F0aW9uX2Vycm9yPTE7YXNzZXJ0KHNoZW5nX3dpZmlfZmlybXdhcmVfcmVhZCgiYW1zcy5iaW4iLCZkYXRhLCZsZW5ndGgpPT1FTk9NRU0pO2FsbG9jYXRpb25fZXJyb3I9MDsKIHNob3J0X3JlYWQ9MTthc3NlcnQoc2hlbmdfd2lmaV9maXJtd2FyZV9yZWFkKCJhbXNzLmJpbiIsJmRhdGEsJmxlbmd0aCk9PUVJTyYmIWRhdGEmJiFsZW5ndGgpO3Nob3J0X3JlYWQ9MDsKIHJlYWRfZXJyb3I9MTthc3NlcnQoc2hlbmdfd2lmaV9maXJtd2FyZV9yZWFkKCJhbXNzLmJpbiIsJmRhdGEsJmxlbmd0aCk9PUVJTyYmIWRhdGEmJiFsZW5ndGgpOwogYXNzZXJ0KG9wZW5zPT1jbG9zZXMrMSYmYWxsb2NhdGlvbnM9PWZyZWVzKTsKIHB1dHMoIlBBU1M6IHByb2R1Y3Rpb24gRGF0YSBmaXJtd2FyZSBwYXRoLCBjb250ZW50L293bmVyc2hpcCwgd2hpdGVsaXN0LCBhYnNlbnQvZW1wdHkvb3ZlcnNpemVkL25vbnJlZ3VsYXIgaW5wdXQsIFZGUy9hbGxvY2F0aW9uL3Nob3J0LXJlYWQgZmFpbHVyZXMgYW5kIGNsZWFudXAiKTsKfQonJycKKG91dC8ndGVzdC5jJykud3JpdGVfdGV4dChwcmVmaXgrYm9keSt0ZXN0cykKc3VicHJvY2Vzcy5ydW4oWydjbGFuZycsJy1zdGQ9YzExJywnLU8xJywnLWcnLCctZnNhbml0aXplPWFkZHJlc3MsdW5kZWZpbmVkJywnLUknLHN0cihyb290LydwYWNrYWdlJyksc3RyKG91dC8ndGVzdC5jJyksJy1vJyxzdHIob3V0Lyd0ZXN0JyldLGNoZWNrPVRydWUpCnI9c3VicHJvY2Vzcy5ydW4oW3N0cihvdXQvJ3Rlc3QnKV0sY2FwdHVyZV9vdXRwdXQ9VHJ1ZSx0ZXh0PVRydWUsY2hlY2s9VHJ1ZSk7cHJpbnQoci5zdGRvdXQsZW5kPScnKQptYW5pZmVzdD1qc29uLmxvYWRzKChyb290LydmaXJtd2FyZS93Y243ODUwL21hbmlmZXN0Lmpzb24nKS5yZWFkX3RleHQoKSlbJ2ZpbGVzJ10KZm9yIG5hbWUsaW5mbyBpbiBtYW5pZmVzdC5pdGVtcygpOgogZGF0YT0ocm9vdC8nZmlybXdhcmUvd2NuNzg1MCcvbmFtZSkucmVhZF9ieXRlcygpO2Fzc2VydCBsZW4oZGF0YSk9PWluZm9bJ2J5dGVzJ10gYW5kIGhhc2hsaWIuc2hhMjU2KGRhdGEpLmhleGRpZ2VzdCgpPT1pbmZvWydzaGEyNTYnXQphc3NlcnQgJyJvb3BzIicgbm90IGluIChyb290LydwYWNrYWdlL1dpZmlQcm9iZS5jcHAnKS5yZWFkX3RleHQoKQoob3V0LydyZXBvcnQuanNvbicpLndyaXRlX3RleHQoanNvbi5kdW1wcyhkaWN0KHBhc3NlZD1UcnVlLHZmc19zaW11bGF0ZWQ9VHJ1ZSxoYXJkd2FyZV92ZXJpZmllZD1GYWxzZSxzb3VyY2Vfc2hhMjU2PWhhc2hsaWIuc2hhMjU2KHNvdXJjZS5lbmNvZGUoKSkuaGV4ZGlnZXN0KCksZmlybXdhcmVfbWFuaWZlc3Q9bWFuaWZlc3Qsb3V0cHV0PXIuc3Rkb3V0KSxpbmRlbnQ9MikrJ1xuJykK
+#!/usr/bin/env python3
+"""Run the production Data firmware reader against explicit VFS mocks."""
+from pathlib import Path
+import hashlib,json,re,subprocess
+root=Path(__file__).resolve().parents[1];source=(root/'package/WifiFirmware.c').read_text();body=source[source.index('int sheng_wifi_firmware_read('):]
+out=root/'build/wifi-firmware';out.mkdir(exist_ok=True)
+prefix=r'''
+#include <assert.h>
+#include <stdint.h>
+#include <stddef.h>
+#include <stdio.h>
+#include <string.h>
+#include <stdlib.h>
+#include <errno.h>
+#include "WifiFirmware.h"
+typedef void *vfs_context_t;typedef void *vnode_t;typedef char *caddr_t;
+struct vnode_attr {uint64_t va_data_size;};
+#define VATTR_INIT(p) memset(p,0,sizeof(*(p)))
+#define VATTR_WANTED(p,f) ((void)0)
+enum {FREAD=1,VREG=1,UIO_READ=1,UIO_SYSSPACE=2,IO_NOAUTH=4};
+static unsigned opens,closes,allocations,frees,reads;static int present=1,regular=1,short_read,read_error,allocation_error,attribute_error;
+static volatile int native_gpu_addon_stage;
+static uint64_t size=64;static unsigned char file[128];
+static vfs_context_t vfs_context_kernel(void){return (void *)1;}
+static void *vfs_context_ucred(void *c){return c;}static void *vfs_context_proc(void *c){return c;}
+static int vnode_open(const char *p,int flags,int a,int b,vnode_t *v,void *ctx){(void)a;(void)b;(void)ctx;assert(!strcmp(p,SHENG_WIFI_FIRMWARE_ROOT "/amss.bin")&&flags==FREAD);opens++;if(!present)return ENOENT;*v=(void *)1;return 0;}
+static int vnode_getattr(vnode_t v,struct vnode_attr *a,void *ctx){(void)v;(void)ctx;a->va_data_size=size;return attribute_error;}
+static int vnode_vtype(vnode_t v){(void)v;return regular?VREG:2;}
+static void vnode_close(vnode_t v,int flags,void *ctx){(void)ctx;assert(v&&flags==FREAD);closes++;}
+static void *IOMallocData(size_t n){if(allocation_error)return NULL;assert(n<=sizeof file);allocations++;return malloc(n);}
+static void IOFreeData(void *p,size_t n){(void)n;assert(p);frees++;free(p);}
+static int vn_rdwr(int op,vnode_t v,char *buf,int length,long offset,int space,int flags,void *cred,int *resid,void *proc){(void)v;(void)cred;(void)proc;assert(op==UIO_READ&&!offset&&space==UIO_SYSSPACE&&flags==IO_NOAUTH);reads++;if(read_error)return EIO;memcpy(buf,file,length);*resid=short_read;return 0;}
+'''
+tests=r'''
+int main(void){
+ for(unsigned i=0;i<sizeof file;i++)file[i]=(unsigned char)i;
+ uint8_t *data;size_t length;assert(sheng_wifi_firmware_read("amss.bin",&data,&length)==EAGAIN&&!data&&!length&&!opens);native_gpu_addon_stage=1;
+ assert(!sheng_wifi_firmware_read("amss.bin",&data,&length)&&length==64&&!memcmp(data,file,64));IOFreeData(data,length);
+ unsigned before=opens;assert(sheng_wifi_firmware_read("../amss.bin",&data,&length)==ENOENT&&!data&&!length&&opens==before);
+ assert(sheng_wifi_firmware_read("join.txt",&data,&length)==ENOENT&&opens==before);
+ present=0;assert(sheng_wifi_firmware_read("amss.bin",&data,&length)==ENOENT&&!data&&!length);present=1;
+ size=0;assert(sheng_wifi_firmware_read("amss.bin",&data,&length)==EINVAL);size=32u*1024*1024+1u;assert(sheng_wifi_firmware_read("amss.bin",&data,&length)==EINVAL);size=64;
+ regular=0;assert(sheng_wifi_firmware_read("amss.bin",&data,&length)==EINVAL);regular=1;
+ attribute_error=EIO;assert(sheng_wifi_firmware_read("amss.bin",&data,&length)==EIO);attribute_error=0;
+ allocation_error=1;assert(sheng_wifi_firmware_read("amss.bin",&data,&length)==ENOMEM);allocation_error=0;
+ short_read=1;assert(sheng_wifi_firmware_read("amss.bin",&data,&length)==EIO&&!data&&!length);short_read=0;
+ read_error=1;assert(sheng_wifi_firmware_read("amss.bin",&data,&length)==EIO&&!data&&!length);
+ assert(opens==closes+1&&allocations==frees);
+ puts("PASS: production Data firmware path, content/ownership, whitelist, absent/empty/oversized/nonregular input, VFS/allocation/short-read failures and cleanup");
+}
+'''
+(out/'test.c').write_text(prefix+body+tests)
+subprocess.run(['clang','-std=c11','-O1','-g','-fsanitize=address,undefined','-I',str(root/'package'),str(out/'test.c'),'-o',str(out/'test')],check=True)
+r=subprocess.run([str(out/'test')],capture_output=True,text=True,check=True);print(r.stdout,end='')
+manifest=json.loads((root/'firmware/wcn7850/manifest.json').read_text())['files']
+for name,info in manifest.items():
+ data=(root/'firmware/wcn7850'/name).read_bytes();assert len(data)==info['bytes'] and hashlib.sha256(data).hexdigest()==info['sha256']
+assert '"oops"' not in (root/'package/WifiProbe.cpp').read_text()
+(out/'report.json').write_text(json.dumps(dict(passed=True,vfs_simulated=True,hardware_verified=False,source_sha256=hashlib.sha256(source.encode()).hexdigest(),firmware_manifest=manifest,output=r.stdout),indent=2)+'\n')

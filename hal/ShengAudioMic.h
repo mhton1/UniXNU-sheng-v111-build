@@ -1,1 +1,69 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KLyogUHVyZSBDIG1pY3JvcGhvbmUgaW5wdXQgaGVscGVycyBmb3IgaGFsL1NoZW5nQXVkaW9QbHVnSW4uYywgaG9zdC10ZXN0ZWQgYnkgcGFja2FnZS90ZXN0cy9hdWRpb19taWNfaG9zdC5jLgogKiBLZWVwcyBpbnB1dCBsYXRlbmN5L3NhZmV0eSBvZmZzZXQgZGVjb3VwbGVkIGZyb20gdGhlIDMwMCBtcyBvdXRwdXQgbGVhZCwgcHJvdmlkZXMgYSBzb2Z0d2FyZSBpbnB1dCBnYWluCiAqIGN1cnZlICgtMzYgZEIgLi4gKzEyIGRCLCBzY2FsYXIgMCBtdXRlcywgZGVmYXVsdCAwLjc1ID0gMCBkQiksIGFuZCBzYWZlbHkgcmVhZHMgbW9ubyAxNi1iaXQgUENNIGZyYW1lcwogKiBmcm9tIHRoZSBzaGFyZWQgY2FwdHVyZSByaW5nIGludG8gQ29yZUF1ZGlvIGZsb2F0IGJ1ZmZlcnMuICovCiNpZm5kZWYgU0hFTkdfQVVESU9fTUlDX0gKI2RlZmluZSBTSEVOR19BVURJT19NSUNfSAojaW5jbHVkZSA8bWF0aC5oPgojaW5jbHVkZSA8c3RkZGVmLmg+CiNpbmNsdWRlIDxzdGRpbnQuaD4KI2luY2x1ZGUgIlNoZW5nQXVkaW9BYmkuaCIKCi8qIElucHV0IHBhdGggbGF0ZW5jeSBhbmQgc2FmZXR5IG9mZnNldDogMjAgbXMgbGF0ZW5jeSArIDQwIG1zIHNhZmV0eSBvZmZzZXQgKGluZGVwZW5kZW50IG9mIG91dHB1dCBsZWFkX2ZyYW1lcykuICovCiNkZWZpbmUgU0hFTkdfQVVESU9fTUlDX0xBVEVOQ1lfRlJBTUVTICgydSAqIFNIRU5HX0FVRElPX1BFUklPRF9GUkFNRVMpCiNkZWZpbmUgU0hFTkdfQVVESU9fTUlDX1NBRkVUWV9GUkFNRVMgICg0dSAqIFNIRU5HX0FVRElPX1BFUklPRF9GUkFNRVMpCgovKiBTb2Z0d2FyZSBpbnB1dCBnYWluIHJhbmdlOiAtMzYgZEIgdG8gKzEyIGRCOyBzY2FsYXIgMC43NSBjb3JyZXNwb25kcyB0byAwIGRCICh1bml0eSBnYWluKS4gKi8KI2RlZmluZSBTSEVOR19BVURJT19NSUNfTUlOX0RCICgtMzYuMGYpCiNkZWZpbmUgU0hFTkdfQVVESU9fTUlDX01BWF9EQiAoMTIuMGYpCiNkZWZpbmUgU0hFTkdfQVVESU9fTUlDX0RFRkFVTFRfU0NBTEFSICgwLjc1ZikKCnN0YXRpYyBpbmxpbmUgZmxvYXQgc2hlbmdfbWljX3ZvbHVtZV90b19kYihmbG9hdCBzY2FsYXIpCnsKICAgIGlmIChzY2FsYXIgPD0gMC4wZikgcmV0dXJuIFNIRU5HX0FVRElPX01JQ19NSU5fREI7CiAgICBpZiAoc2NhbGFyID49IDEuMGYpIHJldHVybiBTSEVOR19BVURJT19NSUNfTUFYX0RCOwogICAgcmV0dXJuIFNIRU5HX0FVRElPX01JQ19NSU5fREIgKyBzY2FsYXIgKiAoU0hFTkdfQVVESU9fTUlDX01BWF9EQiAtIFNIRU5HX0FVRElPX01JQ19NSU5fREIpOwp9CgpzdGF0aWMgaW5saW5lIGZsb2F0IHNoZW5nX21pY19kYl90b19zY2FsYXIoZmxvYXQgZGIpCnsKICAgIGlmIChkYiA8PSBTSEVOR19BVURJT19NSUNfTUlOX0RCKSByZXR1cm4gMC4wZjsKICAgIGlmIChkYiA+PSBTSEVOR19BVURJT19NSUNfTUFYX0RCKSByZXR1cm4gMS4wZjsKICAgIHJldHVybiAoZGIgLSBTSEVOR19BVURJT19NSUNfTUlOX0RCKSAvIChTSEVOR19BVURJT19NSUNfTUFYX0RCIC0gU0hFTkdfQVVESU9fTUlDX01JTl9EQik7Cn0KCnN0YXRpYyBpbmxpbmUgZmxvYXQgc2hlbmdfbWljX2xpbmVhcl9nYWluKGZsb2F0IHNjYWxhcikKewogICAgaWYgKHNjYWxhciA8PSAwLjBmKSByZXR1cm4gMC4wZjsKICAgIHJldHVybiBwb3dmKDEwLjBmLCBzaGVuZ19taWNfdm9sdW1lX3RvX2RiKHNjYWxhcikgLyAyMC4wZik7Cn0KCi8qIFJlYWQgYGZyYW1lc2AgbW9ubyBzYW1wbGVzIHN0YXJ0aW5nIGF0IHRpbWVsaW5lIGBzYW1wbGVfdGltZWAgZnJvbSBgcmluZ2AgKGNhcGFjaXR5IGByaW5nX2ZyYW1lc2ApLAogKiBhcHBseWluZyBgbGluZWFyX2dhaW5gIHdpdGggWy0xLjBmLCAxLjBmXSBzYXR1cmF0aW9uLiBSZXR1cm5zIDEgaWYgYW55IHJlcXVlc3RlZCBmcmFtZSB3YXMgcGFzdAogKiBgaW5fd3JpdHRlbmAgb3IgaWYgYGlucHV0X3JlYWR5YCBpcyAwIChhIG1pc3MpLCBvdGhlcndpc2UgMC4gVW5jYXB0dXJlZCBmcmFtZXMgYXJlIHplcm8tZmlsbGVkLiAqLwpzdGF0aWMgaW5saW5lIHVpbnQzMl90IHNoZW5nX21pY19yZWFkX2ZyYW1lcyhjb25zdCBpbnQxNl90ICpyaW5nLCB1aW50MzJfdCByaW5nX2ZyYW1lcywgdWludDY0X3QgaW5fd3JpdHRlbiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdWludDMyX3QgaW5wdXRfcmVhZHksIHVpbnQ2NF90IHNhbXBsZV90aW1lLCB1aW50MzJfdCBmcmFtZXMsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZsb2F0IGxpbmVhcl9nYWluLCBmbG9hdCAqZHN0KQp7CiAgICBpZiAoIWRzdCB8fCAhZnJhbWVzKSByZXR1cm4gMDsKICAgIGlmICghcmluZyB8fCAhcmluZ19mcmFtZXMgfHwgIWlucHV0X3JlYWR5KSB7CiAgICAgICAgZm9yICh1aW50MzJfdCBpID0gMDsgaSA8IGZyYW1lczsgKytpKSBkc3RbaV0gPSAwLjBmOwogICAgICAgIHJldHVybiAxOwogICAgfQogICAgY29uc3QgdWludDMyX3QgbWlzc2VkID0gKHNhbXBsZV90aW1lID4gaW5fd3JpdHRlbiB8fCBmcmFtZXMgPiBpbl93cml0dGVuIC0gc2FtcGxlX3RpbWUpID8gMXUgOiAwdTsKICAgIGZvciAodWludDMyX3QgaSA9IDA7IGkgPCBmcmFtZXM7ICsraSkgewogICAgICAgIGNvbnN0IHVpbnQ2NF90IHQgPSBzYW1wbGVfdGltZSArIGk7CiAgICAgICAgaWYgKHQgPCBpbl93cml0dGVuKSB7CiAgICAgICAgICAgIGZsb2F0IHYgPSAoKGZsb2F0KXJpbmdbdCAlIHJpbmdfZnJhbWVzXSAvIDMyNzY4LjBmKSAqIGxpbmVhcl9nYWluOwogICAgICAgICAgICBpZiAodiA+IDEuMGYpIHYgPSAxLjBmOwogICAgICAgICAgICBlbHNlIGlmICh2IDwgLTEuMGYpIHYgPSAtMS4wZjsKICAgICAgICAgICAgZHN0W2ldID0gdjsKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBkc3RbaV0gPSAwLjBmOwogICAgICAgIH0KICAgIH0KICAgIHJldHVybiBtaXNzZWQ7Cn0KCiNlbmRpZgo=
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+/* Pure C microphone input helpers for hal/ShengAudioPlugIn.c, host-tested by package/tests/audio_mic_host.c.
+ * Keeps input latency/safety offset decoupled from the 300 ms output lead, provides a software input gain
+ * curve (-36 dB .. +12 dB, scalar 0 mutes, default 0.75 = 0 dB), and safely reads mono 16-bit PCM frames
+ * from the shared capture ring into CoreAudio float buffers. */
+#ifndef SHENG_AUDIO_MIC_H
+#define SHENG_AUDIO_MIC_H
+#include <math.h>
+#include <stddef.h>
+#include <stdint.h>
+#include "ShengAudioAbi.h"
+
+/* Input path latency and safety offset: 20 ms latency + 40 ms safety offset (independent of output lead_frames). */
+#define SHENG_AUDIO_MIC_LATENCY_FRAMES (2u * SHENG_AUDIO_PERIOD_FRAMES)
+#define SHENG_AUDIO_MIC_SAFETY_FRAMES  (4u * SHENG_AUDIO_PERIOD_FRAMES)
+
+/* Software input gain range: -36 dB to +12 dB; scalar 0.75 corresponds to 0 dB (unity gain). */
+#define SHENG_AUDIO_MIC_MIN_DB (-36.0f)
+#define SHENG_AUDIO_MIC_MAX_DB (12.0f)
+#define SHENG_AUDIO_MIC_DEFAULT_SCALAR (0.75f)
+
+static inline float sheng_mic_volume_to_db(float scalar)
+{
+    if (scalar <= 0.0f) return SHENG_AUDIO_MIC_MIN_DB;
+    if (scalar >= 1.0f) return SHENG_AUDIO_MIC_MAX_DB;
+    return SHENG_AUDIO_MIC_MIN_DB + scalar * (SHENG_AUDIO_MIC_MAX_DB - SHENG_AUDIO_MIC_MIN_DB);
+}
+
+static inline float sheng_mic_db_to_scalar(float db)
+{
+    if (db <= SHENG_AUDIO_MIC_MIN_DB) return 0.0f;
+    if (db >= SHENG_AUDIO_MIC_MAX_DB) return 1.0f;
+    return (db - SHENG_AUDIO_MIC_MIN_DB) / (SHENG_AUDIO_MIC_MAX_DB - SHENG_AUDIO_MIC_MIN_DB);
+}
+
+static inline float sheng_mic_linear_gain(float scalar)
+{
+    if (scalar <= 0.0f) return 0.0f;
+    return powf(10.0f, sheng_mic_volume_to_db(scalar) / 20.0f);
+}
+
+/* Read `frames` mono samples starting at timeline `sample_time` from `ring` (capacity `ring_frames`),
+ * applying `linear_gain` with [-1.0f, 1.0f] saturation. Returns 1 if any requested frame was past
+ * `in_written` or if `input_ready` is 0 (a miss), otherwise 0. Uncaptured frames are zero-filled. */
+static inline uint32_t sheng_mic_read_frames(const int16_t *ring, uint32_t ring_frames, uint64_t in_written,
+                                             uint32_t input_ready, uint64_t sample_time, uint32_t frames,
+                                             float linear_gain, float *dst)
+{
+    if (!dst || !frames) return 0;
+    if (!ring || !ring_frames || !input_ready) {
+        for (uint32_t i = 0; i < frames; ++i) dst[i] = 0.0f;
+        return 1;
+    }
+    const uint32_t missed = (sample_time > in_written || frames > in_written - sample_time) ? 1u : 0u;
+    for (uint32_t i = 0; i < frames; ++i) {
+        const uint64_t t = sample_time + i;
+        if (t < in_written) {
+            float v = ((float)ring[t % ring_frames] / 32768.0f) * linear_gain;
+            if (v > 1.0f) v = 1.0f;
+            else if (v < -1.0f) v = -1.0f;
+            dst[i] = v;
+        } else {
+            dst[i] = 0.0f;
+        }
+    }
+    return missed;
+}
+
+#endif

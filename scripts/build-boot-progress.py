@@ -1,1 +1,96 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJCdWlsZCB0aGUgb3B0LWluIGJvYXJkIGRpYWdub3N0aWMgYWdhaW5zdCB0aGlzIHNvdXJjZSBrZXJuZWwncyBhY3R1YWwgQUJJLiIiIgppbXBvcnQgaGFzaGxpYgppbXBvcnQganNvbgppbXBvcnQgb3MKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCBzdWJwcm9jZXNzCgpST09UID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0KT1VUID0gUk9PVCAvICdidWlsZC9ib290LXByb2dyZXNzJwpPVVQubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQpyZWNvcmQgPSBqc29uLmxvYWRzKChST09UIC8gJ2J1aWxkL3hudS9pb3Mtb2JqL0RFVkVMT1BNRU5UX0FSTTY0X0JDTTI4Mzcvb3NmbWsvREVWRUxPUE1FTlQvc3RhcnR1cC5vLmpzb24nKS5yZWFkX3RleHQoKS5zdHJpcCgpLnJzdHJpcCgnLCcpKQpzb3VyY2UgPSBST09UIC8gJ2tpdHMvc2hlbmcvQm9vdFByb2dyZXNzLmMnCm9iaiA9IE9VVCAvICdCb290UHJvZ3Jlc3MubycKY29tbWFuZCA9IFtdCmFyZ3MgPSByZWNvcmRbJ2FyZ3VtZW50cyddCmkgPSAwCndoaWxlIGkgPCBsZW4oYXJncyk6CiAgICBhcmcgPSBhcmdzW2ldCiAgICBpZiBhcmcgPT0gcmVjb3JkWydmaWxlJ106CiAgICAgICAgY29tbWFuZC5hcHBlbmQoc3RyKHNvdXJjZSkpCiAgICBlbGlmIGFyZyBpbiAoJy1vJywgJy1NRicsICctTVQnLCAnLU1KJyk6CiAgICAgICAgaWYgYXJnID09ICctbyc6CiAgICAgICAgICAgIGNvbW1hbmQgKz0gWyctbycsIHN0cihvYmopXQogICAgICAgIGkgKz0gMQogICAgZWxpZiBhcmcgPT0gJy1YY2xhbmcnIGFuZCBhcmdzW2krMV0uc3RhcnRzd2l0aCgnLVcnKToKICAgICAgICBpICs9IDEKICAgIGVsaWYgYXJnID09ICctRCcgYW5kIGFyZ3NbaSsxXS5zdGFydHN3aXRoKCdYTlVfQk9PVF9QUk9HUkVTUz0nKToKICAgICAgICBpICs9IDEKICAgIGVsaWYgbm90IGFyZy5zdGFydHN3aXRoKCgnLVcnLCAnLURYTlVfQk9PVF9QUk9HUkVTUz0nKSk6CiAgICAgICAgY29tbWFuZC5hcHBlbmQoYXJnKQogICAgaSArPSAxCmNvbW1hbmQgKz0gWyctRFhOVV9CT09UX1BST0dSRVNTPTEnLCAnLW1nZW5lcmFsLXJlZ3Mtb25seScsICctV2FsbCcsICctV2V4dHJhJywgJy1XZXJyb3InLAogICAgICAgICAgICAnLUknLCBzdHIoUk9PVCAvICcuY2FjaGUveG51LXdvcmsvb3NmbWsnKSwKICAgICAgICAgICAgJy1JJywgc3RyKFBhdGgob3MuZW52aXJvbi5nZXQoJ1VOSVhOVV9VRUZJJykgb3IgUk9PVCAvICd1ZWZpLXNoZW5nJykgLyAnU2lsaWNvbi9TaWxpY2l1bS9TaWxpY2l1bVBrZy9MaWJyYXJ5L0ZyYW1lQnVmZmVyU2VyaWFsUG9ydExpYicpXQpzdWJwcm9jZXNzLnJ1bihjb21tYW5kLCBjd2Q9cmVjb3JkWydkaXJlY3RvcnknXSwgY2hlY2s9VHJ1ZSwgdGltZW91dD05MCkKKE9VVCAvICdjb21waWxlLWNvbW1hbmQuanNvbicpLndyaXRlX3RleHQoanNvbi5kdW1wcyhjb21tYW5kLGluZGVudD0yKSsnXG4nKQpmYXVsdF9zb3VyY2UgPSBST09UIC8gJ2tpdHMvc2hlbmcvQm9vdEZhdWx0UHJvYmUuYycKZmF1bHRfb2JqID0gT1VUIC8gJ0Jvb3RGYXVsdFByb2JlLm8nCmZhdWx0X2NvbW1hbmQgPSBbc3RyKGZhdWx0X3NvdXJjZSkgaWYgYXJnID09IHN0cihzb3VyY2UpIGVsc2Ugc3RyKGZhdWx0X29iaikgaWYgYXJnID09IHN0cihvYmopIGVsc2UgYXJnIGZvciBhcmcgaW4gY29tbWFuZF0Kc3VicHJvY2Vzcy5ydW4oZmF1bHRfY29tbWFuZCwgY3dkPXJlY29yZFsnZGlyZWN0b3J5J10sIGNoZWNrPVRydWUsIHRpbWVvdXQ9OTApCnBvbGljeV9zb3VyY2UgPSBST09UIC8gJ2tpdHMvc2hlbmcvQm9vdFdhdGNoZG9nUG9saWN5LmMnCnBvbGljeV9vYmogPSBPVVQgLyAnQm9vdFdhdGNoZG9nUG9saWN5Lm8nCnBvbGljeV9yZWNvcmQgPSBqc29uLmxvYWRzKChST09UIC8gJ2J1aWxkL3hudS9pb3Mtb2JqL0RFVkVMT1BNRU5UX0FSTTY0X0JDTTI4MzcvYnNkL0RFVkVMT1BNRU5UL2tlcm5fZXhlYy5vLmpzb24nKS5yZWFkX3RleHQoKS5zdHJpcCgpLnJzdHJpcCgnLCcpKQpwb2xpY3lfY29tbWFuZCA9IFtdCnBvbGljeV9hcmdzID0gcG9saWN5X3JlY29yZFsnYXJndW1lbnRzJ10KaiA9IDAKd2hpbGUgaiA8IGxlbihwb2xpY3lfYXJncyk6CiAgICBhcmcgPSBwb2xpY3lfYXJnc1tqXQogICAgaWYgYXJnID09IHBvbGljeV9yZWNvcmRbJ2ZpbGUnXToKICAgICAgICBwb2xpY3lfY29tbWFuZC5hcHBlbmQoc3RyKHBvbGljeV9zb3VyY2UpKQogICAgZWxpZiBhcmcgaW4gKCctbycsICctTUYnLCAnLU1UJywgJy1NSicpOgogICAgICAgIGlmIGFyZyA9PSAnLW8nOiBwb2xpY3lfY29tbWFuZCArPSBbJy1vJywgc3RyKHBvbGljeV9vYmopXQogICAgICAgIGogKz0gMQogICAgZWxpZiBhcmcgPT0gJy1YY2xhbmcnIGFuZCBwb2xpY3lfYXJnc1tqKzFdLnN0YXJ0c3dpdGgoJy1XJyk6CiAgICAgICAgaiArPSAxCiAgICBlbGlmIG5vdCBhcmcuc3RhcnRzd2l0aCgnLVcnKToKICAgICAgICBwb2xpY3lfY29tbWFuZC5hcHBlbmQoYXJnKQogICAgaiArPSAxCnBvbGljeV9jb21tYW5kICs9IFsnLW1nZW5lcmFsLXJlZ3Mtb25seScsICctV2FsbCcsICctV2V4dHJhJywgJy1XZXJyb3InXQpzdWJwcm9jZXNzLnJ1bihwb2xpY3lfY29tbWFuZCwgY3dkPXBvbGljeV9yZWNvcmRbJ2RpcmVjdG9yeSddLCBjaGVjaz1UcnVlLCB0aW1lb3V0PTkwKQojIFRoZSBkaWFnbm9zdGljIGZpbGUgZXhwb3J0IChCb290TG9nLmMncyBkaWFnLWV4cG9ydCkgcmVhZHMgZmlsZXMgdGhyb3VnaCB0aGUgVkZTOiB0aGUgc2FtZSBCU0Qtc2lkZSBmbGFncy4KZGlhZ19zb3VyY2UgPSBST09UIC8gJ2tpdHMvc2hlbmcvQm9vdERpYWdFeHBvcnQuYycKZGlhZ19vYmogPSBPVVQgLyAnQm9vdERpYWdFeHBvcnQubycKZGlhZ19jb21tYW5kID0gW3N0cihkaWFnX3NvdXJjZSkgaWYgYXJnID09IHN0cihwb2xpY3lfc291cmNlKSBlbHNlIHN0cihkaWFnX29iaikgaWYgYXJnID09IHN0cihwb2xpY3lfb2JqKSBlbHNlIGFyZyBmb3IgYXJnIGluIHBvbGljeV9jb21tYW5kXQpzdWJwcm9jZXNzLnJ1bihkaWFnX2NvbW1hbmQsIGN3ZD1wb2xpY3lfcmVjb3JkWydkaXJlY3RvcnknXSwgY2hlY2s9VHJ1ZSwgdGltZW91dD05MCkKbGF0ZW5jeV9zb3VyY2UgPSBST09UIC8gJ2tpdHMvc2hlbmcvQm9vdExhdGVuY3lUcmFjZS5jJwpsYXRlbmN5X29iaiA9IE9VVCAvICdCb290TGF0ZW5jeVRyYWNlLm8nCmxhdGVuY3lfY29tbWFuZCA9IFtzdHIobGF0ZW5jeV9zb3VyY2UpIGlmIGFyZyA9PSBzdHIoc291cmNlKSBlbHNlIHN0cihsYXRlbmN5X29iaikgaWYgYXJnID09IHN0cihvYmopIGVsc2UgYXJnIGZvciBhcmcgaW4gY29tbWFuZF0Kc3VicHJvY2Vzcy5ydW4obGF0ZW5jeV9jb21tYW5kLCBjd2Q9cmVjb3JkWydkaXJlY3RvcnknXSwgY2hlY2s9VHJ1ZSwgdGltZW91dD05MCkKIyBUaGUgZmlybXdhcmUgZmlsZSByZWFkZXIgb2YgdGhlIGF1ZGlvIERTUCBicmluZy11cCAoQWRzcFByb2JlLmNwcCkgdXNlcyB0aGUgVkZTIHRvby4KZndfc291cmNlID0gUk9PVCAvICdraXRzL3NoZW5nL0Fkc3BGaXJtd2FyZS5jJwpmd19vYmogPSBPVVQgLyAnQWRzcEZpcm13YXJlLm8nCmZ3X2NvbW1hbmQgPSBbc3RyKGZ3X3NvdXJjZSkgaWYgYXJnID09IHN0cihwb2xpY3lfc291cmNlKSBlbHNlIHN0cihmd19vYmopIGlmIGFyZyA9PSBzdHIocG9saWN5X29iaikgZWxzZSBhcmcgZm9yIGFyZyBpbiBwb2xpY3lfY29tbWFuZF0Kc3VicHJvY2Vzcy5ydW4oZndfY29tbWFuZCwgY3dkPXBvbGljeV9yZWNvcmRbJ2RpcmVjdG9yeSddLCBjaGVjaz1UcnVlLCB0aW1lb3V0PTkwKQoKYXJjaGl2ZSA9IE9VVCAvICdsaWJCb290UHJvZ3Jlc3MuYScKYXJjaGl2ZS51bmxpbmsobWlzc2luZ19vaz1UcnVlKQpzdWJwcm9jZXNzLnJ1bihbJ3hjcnVuJywgJ2FyJywgJ3JjcycsIHN0cihhcmNoaXZlKSwgc3RyKG9iaiksIHN0cihmYXVsdF9vYmopLCBzdHIocG9saWN5X29iaiksIHN0cihkaWFnX29iaiksIHN0cihsYXRlbmN5X29iaiksIHN0cihmd19vYmopXSwgY2hlY2s9VHJ1ZSwgdGltZW91dD0zMCkKKE9VVCAvICdidWlsZC1yZXBvcnQuanNvbicpLndyaXRlX3RleHQoanNvbi5kdW1wcyh7CiAgICAnd2F0Y2hkb2dfcG9saWN5X3NoYTI1Nic6IGhhc2hsaWIuc2hhMjU2KHBvbGljeV9zb3VyY2UucmVhZF9ieXRlcygpKS5oZXhkaWdlc3QoKSwKICAgICdsYXRlbmN5X3NoYTI1Nic6IGhhc2hsaWIuc2hhMjU2KGxhdGVuY3lfc291cmNlLnJlYWRfYnl0ZXMoKSkuaGV4ZGlnZXN0KCksCiAgICAnbGF0ZW5jeV91bndpbmRfc2hhMjU2JzogaGFzaGxpYi5zaGEyNTYoKGxhdGVuY3lfc291cmNlLnBhcmVudCAvICdCb290TGF0ZW5jeVVud2luZC5oJykucmVhZF9ieXRlcygpKS5oZXhkaWdlc3QoKSwKICAgICdsYXRlbmN5X2ZpbGVzX3NoYTI1Nic6IGhhc2hsaWIuc2hhMjU2KChsYXRlbmN5X3NvdXJjZS5wYXJlbnQgLyAnQm9vdExhdGVuY3lGaWxlcy5oJykucmVhZF9ieXRlcygpKS5oZXhkaWdlc3QoKSwKICAgICdsYXRlbmN5X3N0b3JlX3NoYTI1Nic6IGhhc2hsaWIuc2hhMjU2KChsYXRlbmN5X3NvdXJjZS5wYXJlbnQgLyAnQm9vdExhdGVuY3lTdG9yZS5oJykucmVhZF9ieXRlcygpKS5oZXhkaWdlc3QoKSwKICAgICdkaWFnX3NoYTI1Nic6IGhhc2hsaWIuc2hhMjU2KGRpYWdfc291cmNlLnJlYWRfYnl0ZXMoKSkuaGV4ZGlnZXN0KCksCiAgICAnZmF1bHRfc2hhMjU2JzogaGFzaGxpYi5zaGEyNTYoZmF1bHRfc291cmNlLnJlYWRfYnl0ZXMoKSkuaGV4ZGlnZXN0KCksCiAgICAnc291cmNlX3NoYTI1Nic6IGhhc2hsaWIuc2hhMjU2KHNvdXJjZS5yZWFkX2J5dGVzKCkpLmhleGRpZ2VzdCgpLAogICAgJ2xpZmVjeWNsZV9zaGEyNTYnOiBoYXNobGliLnNoYTI1Nigoc291cmNlLnBhcmVudCAvICdCb290UHJvZ3Jlc3NMaWZlY3ljbGUuaCcpLnJlYWRfYnl0ZXMoKSkuaGV4ZGlnZXN0KCksCiAgICAnY29yZV9zaGEyNTYnOiBoYXNobGliLnNoYTI1Nigoc291cmNlLnBhcmVudCAvICdCb290UHJvZ3Jlc3NDb3JlLmgnKS5yZWFkX2J5dGVzKCkpLmhleGRpZ2VzdCgpLAogICAgJ2Rpc3BsYXlfc2hhMjU2JzogaGFzaGxpYi5zaGEyNTYoKHNvdXJjZS5wYXJlbnQgLyAnQm9vdFByb2dyZXNzRGlzcGxheS5oJykucmVhZF9ieXRlcygpKS5oZXhkaWdlc3QoKSwKICAgICdwdWxzZV9zaGEyNTYnOiBoYXNobGliLnNoYTI1Nigoc291cmNlLnBhcmVudCAvICdCb290UHJvZ3Jlc3NQdWxzZS5oJykucmVhZF9ieXRlcygpKS5oZXhkaWdlc3QoKSwKICAgICdhcmNoaXZlX3NoYTI1Nic6IGhhc2hsaWIuc2hhMjU2KGFyY2hpdmUucmVhZF9ieXRlcygpKS5oZXhkaWdlc3QoKSwKICAgICdoYXJkd2FyZV9leGVjdXRpb24nOiBGYWxzZSwKfSwgaW5kZW50PTIpICsgJ1xuJykKcHJpbnQoJ1BBU1M6IHN0cmljdCBzb3VyY2Uta2VybmVsIEFSTTY0IGJvb3QgZGlhZ25vc3RpYyBidWlsZCcpCg==
+#!/usr/bin/env python3
+"""Build the opt-in board diagnostic against this source kernel's actual ABI."""
+import hashlib
+import json
+import os
+from pathlib import Path
+import subprocess
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / 'build/boot-progress'
+OUT.mkdir(parents=True, exist_ok=True)
+record = json.loads((ROOT / 'build/xnu/ios-obj/DEVELOPMENT_ARM64_BCM2837/osfmk/DEVELOPMENT/startup.o.json').read_text().strip().rstrip(','))
+source = ROOT / 'kits/sheng/BootProgress.c'
+obj = OUT / 'BootProgress.o'
+command = []
+args = record['arguments']
+i = 0
+while i < len(args):
+    arg = args[i]
+    if arg == record['file']:
+        command.append(str(source))
+    elif arg in ('-o', '-MF', '-MT', '-MJ'):
+        if arg == '-o':
+            command += ['-o', str(obj)]
+        i += 1
+    elif arg == '-Xclang' and args[i+1].startswith('-W'):
+        i += 1
+    elif arg == '-D' and args[i+1].startswith('XNU_BOOT_PROGRESS='):
+        i += 1
+    elif not arg.startswith(('-W', '-DXNU_BOOT_PROGRESS=')):
+        command.append(arg)
+    i += 1
+command += ['-DXNU_BOOT_PROGRESS=1', '-mgeneral-regs-only', '-Wall', '-Wextra', '-Werror',
+            '-I', str(ROOT / '.cache/xnu-work/osfmk'),
+            '-I', str(Path(os.environ.get('UNIXNU_UEFI') or ROOT / 'uefi-sheng') / 'Silicon/Silicium/SiliciumPkg/Library/FrameBufferSerialPortLib')]
+subprocess.run(command, cwd=record['directory'], check=True, timeout=90)
+(OUT / 'compile-command.json').write_text(json.dumps(command,indent=2)+'\n')
+fault_source = ROOT / 'kits/sheng/BootFaultProbe.c'
+fault_obj = OUT / 'BootFaultProbe.o'
+fault_command = [str(fault_source) if arg == str(source) else str(fault_obj) if arg == str(obj) else arg for arg in command]
+subprocess.run(fault_command, cwd=record['directory'], check=True, timeout=90)
+policy_source = ROOT / 'kits/sheng/BootWatchdogPolicy.c'
+policy_obj = OUT / 'BootWatchdogPolicy.o'
+policy_record = json.loads((ROOT / 'build/xnu/ios-obj/DEVELOPMENT_ARM64_BCM2837/bsd/DEVELOPMENT/kern_exec.o.json').read_text().strip().rstrip(','))
+policy_command = []
+policy_args = policy_record['arguments']
+j = 0
+while j < len(policy_args):
+    arg = policy_args[j]
+    if arg == policy_record['file']:
+        policy_command.append(str(policy_source))
+    elif arg in ('-o', '-MF', '-MT', '-MJ'):
+        if arg == '-o': policy_command += ['-o', str(policy_obj)]
+        j += 1
+    elif arg == '-Xclang' and policy_args[j+1].startswith('-W'):
+        j += 1
+    elif not arg.startswith('-W'):
+        policy_command.append(arg)
+    j += 1
+policy_command += ['-mgeneral-regs-only', '-Wall', '-Wextra', '-Werror']
+subprocess.run(policy_command, cwd=policy_record['directory'], check=True, timeout=90)
+# The diagnostic file export (BootLog.c's diag-export) reads files through the VFS: the same BSD-side flags.
+diag_source = ROOT / 'kits/sheng/BootDiagExport.c'
+diag_obj = OUT / 'BootDiagExport.o'
+diag_command = [str(diag_source) if arg == str(policy_source) else str(diag_obj) if arg == str(policy_obj) else arg for arg in policy_command]
+subprocess.run(diag_command, cwd=policy_record['directory'], check=True, timeout=90)
+latency_source = ROOT / 'kits/sheng/BootLatencyTrace.c'
+latency_obj = OUT / 'BootLatencyTrace.o'
+latency_command = [str(latency_source) if arg == str(source) else str(latency_obj) if arg == str(obj) else arg for arg in command]
+subprocess.run(latency_command, cwd=record['directory'], check=True, timeout=90)
+# The firmware file reader of the audio DSP bring-up (AdspProbe.cpp) uses the VFS too.
+fw_source = ROOT / 'kits/sheng/AdspFirmware.c'
+fw_obj = OUT / 'AdspFirmware.o'
+fw_command = [str(fw_source) if arg == str(policy_source) else str(fw_obj) if arg == str(policy_obj) else arg for arg in policy_command]
+subprocess.run(fw_command, cwd=policy_record['directory'], check=True, timeout=90)
+
+archive = OUT / 'libBootProgress.a'
+archive.unlink(missing_ok=True)
+subprocess.run(['xcrun', 'ar', 'rcs', str(archive), str(obj), str(fault_obj), str(policy_obj), str(diag_obj), str(latency_obj), str(fw_obj)], check=True, timeout=30)
+(OUT / 'build-report.json').write_text(json.dumps({
+    'watchdog_policy_sha256': hashlib.sha256(policy_source.read_bytes()).hexdigest(),
+    'latency_sha256': hashlib.sha256(latency_source.read_bytes()).hexdigest(),
+    'latency_unwind_sha256': hashlib.sha256((latency_source.parent / 'BootLatencyUnwind.h').read_bytes()).hexdigest(),
+    'latency_files_sha256': hashlib.sha256((latency_source.parent / 'BootLatencyFiles.h').read_bytes()).hexdigest(),
+    'latency_store_sha256': hashlib.sha256((latency_source.parent / 'BootLatencyStore.h').read_bytes()).hexdigest(),
+    'diag_sha256': hashlib.sha256(diag_source.read_bytes()).hexdigest(),
+    'fault_sha256': hashlib.sha256(fault_source.read_bytes()).hexdigest(),
+    'source_sha256': hashlib.sha256(source.read_bytes()).hexdigest(),
+    'lifecycle_sha256': hashlib.sha256((source.parent / 'BootProgressLifecycle.h').read_bytes()).hexdigest(),
+    'core_sha256': hashlib.sha256((source.parent / 'BootProgressCore.h').read_bytes()).hexdigest(),
+    'display_sha256': hashlib.sha256((source.parent / 'BootProgressDisplay.h').read_bytes()).hexdigest(),
+    'pulse_sha256': hashlib.sha256((source.parent / 'BootProgressPulse.h').read_bytes()).hexdigest(),
+    'archive_sha256': hashlib.sha256(archive.read_bytes()).hexdigest(),
+    'hardware_execution': False,
+}, indent=2) + '\n')
+print('PASS: strict source-kernel ARM64 boot diagnostic build')

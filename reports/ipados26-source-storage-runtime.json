@@ -1,1 +1,28 @@
-ewogICJzdGF0dXMiOiAiaW1wbGVtZW50YXRpb25fYWRkZWRfbm90X2J1aWx0X29yX3J1bnRpbWVfcXVhbGlmaWVkIiwKICAicnVudGltZV9xdWFsaWZpZWQiOiBmYWxzZSwKICAicm9vdF9tb3VudF9vYnNlcnZlZCI6IGZhbHNlLAogICJuZXdfZGV2aWNlX2Jvb3QiOiBmYWxzZSwKICAidmVyaWZpY2F0aW9uX2NvbnN0cmFpbnQiOiAiVXNlciBleHBsaWNpdGx5IHByb2hpYml0ZWQgZnVydGhlciB0ZXN0aW5nIGJlZm9yZSB0aGVzZSBydW50aW1lIGVkaXRzLiIsCiAgImltcGxlbWVudGF0aW9uIjogWwogICAgInBhY2thZ2UvU291cmNlU3RvcmFnZS5jcHAiLAogICAgInBhY2thZ2UvU291cmNlUm9vdFBvbGljaWVzLmNwcCIsCiAgICAicGF0Y2hlcy94bnUtMTIzNzcvc291cmNlLXN0b3JhZ2UtcnVudGltZS5wYXRjaCIsCiAgICAiLi4vVW5pWE5VL3NjcmlwdHMvYnVpbGQtc2hlbmctc291cmNlLXN0b3JhZ2UucHkiLAogICAgIi4uL1VuaVhOVS9kcml2ZXJzL0RhcndpbkJvb3QvRGFyd2luQm9vdFBrZy9Ecml2ZXIvRGFyd2luQm9vdC5jIgogIF0sCiAgInJvb3RfdXVpZCI6ICI1NDZERkY0QS00MTcyLTQwMjYtOUYxQi03RkRBRDQ1RjNEMkUiLAogICJzeXN0ZW1vc191dWlkIjogIjdBMjNCQUM3LUU4NkQtNERGNC1CMTgxLUU2RDgwRjIxMkFFNSIsCiAgInBvbGljaWVzX3ZlcmlmaWVkX2JlZm9yZV90ZXN0aW5nX3N0b3AiOiB7CiAgICAiT1NfYmxvY2tzIjogMjEzNzA4OCwKICAgICJTeXN0ZW1PU19ibG9ja3MiOiAxMjc1MzkyLAogICAgImRpcmVjdG9yeSI6ICIuLi9VbmlYTlUvb3V0L3NoZW5nL2lwYWRvcy0yNi41LjItMjNGODQvc2hlbmdfaXBhZG9zMjYvdHJlZS9idWlsZC92ZXJpZmllZC1yb290LTIzRjg0IgogIH0sCiAgInJlbWFpbmluZyI6IFsKICAgICJCdWlsZCBhbmQgbGluayB0aGUgbmV3IHJ1bnRpbWUgaW1wbGVtZW50YXRpb24gd2hlbiBwZXJtaXR0ZWQuIiwKICAgICJRdWFsaWZ5IHRoZSBzb3VyY2UgYmFzZSBjbGFzcyB2aXJ0dWFsIGludGVyZmFjZSBhZ2FpbnN0IHJldGFpbmVkIElPU3RvcmFnZUZhbWlseS4iLAogICAgIlJlc29sdmUgcmVtYWluaW5nIGtlcm5lbC1jb2xsZWN0aW9uIGJpbmRpbmdzIGZvciB0aGUgQVBGUyBjbG9zdXJlLiIsCiAgICAiQ29tcGxldGUgSElEIHJ1bnRpbWUgYmluZGluZzsgc291cmNlIGNvbXBpbGF0aW9uIGFsb25lIGlzIG5vdCBhbiBpbnB1dCBtaWdyYXRpb24uIiwKICAgICJEaXNwbGF5L01ldGFsIHJlbWFpbiBvbiB0aGUgcHJldmlvdXMgdW5zdXBwb3J0ZWQgaU9TIDI2IEFCSSBib3VuZGFyeS4iCiAgXQp9Cg==
+{
+  "status": "implementation_added_not_built_or_runtime_qualified",
+  "runtime_qualified": false,
+  "root_mount_observed": false,
+  "new_device_boot": false,
+  "verification_constraint": "User explicitly prohibited further testing before these runtime edits.",
+  "implementation": [
+    "package/SourceStorage.cpp",
+    "package/SourceRootPolicies.cpp",
+    "patches/xnu-12377/source-storage-runtime.patch",
+    "../UniXNU/scripts/build-sheng-source-storage.py",
+    "../UniXNU/drivers/DarwinBoot/DarwinBootPkg/Driver/DarwinBoot.c"
+  ],
+  "root_uuid": "546DFF4A-4172-4026-9F1B-7FDAD45F3D2E",
+  "systemos_uuid": "7A23BAC7-E86D-4DF4-B181-E6D80F212AE5",
+  "policies_verified_before_testing_stop": {
+    "OS_blocks": 2137088,
+    "SystemOS_blocks": 1275392,
+    "directory": "../UniXNU/out/sheng/ipados-26.5.2-23F84/sheng_ipados26/tree/build/verified-root-23F84"
+  },
+  "remaining": [
+    "Build and link the new runtime implementation when permitted.",
+    "Qualify the source base class virtual interface against retained IOStorageFamily.",
+    "Resolve remaining kernel-collection bindings for the APFS closure.",
+    "Complete HID runtime binding; source compilation alone is not an input migration.",
+    "Display/Metal remain on the previous unsupported iOS 26 ABI boundary."
+  ]
+}

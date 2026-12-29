@@ -1,1 +1,156 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJQaW5uZWQgZGlzcGxheS1zb3VyY2UgYXVkaXQgYW5kIG9mZmxpbmUgYm9hcmQgb2JzZXJ2ZXIgcXVhbGlmaWNhdGlvbjsgbm8gZGV2aWNlIElPLiIiIgppbXBvcnQgaGFzaGxpYgppbXBvcnQganNvbgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKaW1wb3J0IHJlCmltcG9ydCBzaHV0aWwKaW1wb3J0IHN0cnVjdAppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgdXJsbGliLnJlcXVlc3QKaW1wb3J0IHhtbC5ldHJlZS5FbGVtZW50VHJlZSBhcyBFVAoKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdCmlmIHNodXRpbC5kaXNrX3VzYWdlKFJPT1QpLmZyZWUgPCA1ICogMTAyNCoqMyArIDEyOCAqIDEwMjQqKjI6CiAgICByYWlzZSBTeXN0ZW1FeGl0KCdQcmVzZXJ2ZSB0aGUgNS1HaUIgZmxvb3IgYW5kIGEgYm91bmRlZCBidWlsZC9kb3dubG9hZCBhbGxvd2FuY2UnKQpPVVQgPSBST09UIC8gJ2J1aWxkL3NoZW5nLWRwdS1vYnNlcnZhdGlvbicKT1VULm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKUElOID0ganNvbi5sb2FkcygoUk9PVCAvICdzY3JpcHRzL2RhdGEvc2hlbmctZGlzcGxheS1pbnB1dHMuanNvbicpLnJlYWRfdGV4dCgpKQpLSVQgPSBST09UIC8gJ2tpdHMvc2hlbmcnCgoKZGVmIHNvdXJjZShuYW1lLCBkdHM9RmFsc2UpOgogICAgZXhwZWN0ZWQgPSBQSU5bJ2R0c19maWxlcycgaWYgZHRzIGVsc2UgJ2ZpbGVzJ11bbmFtZV0KICAgIHBhdGggPSBST09UIC8gKCcuY2FjaGUvbGludXgtZHRzJyBpZiBkdHMgZWxzZSAnLmNhY2hlL2Rpc3BsYXktcmVmZXJlbmNlJykgLyBuYW1lCiAgICBpZiBub3QgcGF0aC5pc19maWxlKCk6CiAgICAgICAgdXJsID0gUElOWydyZXBvc2l0b3J5J10ucmVwbGFjZSgnaHR0cHM6Ly9naXRodWIuY29tLycsICdodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vJykgKyAnLycgKyBQSU5bJ2NvbW1pdCddICsgJy8nICsgbmFtZQogICAgICAgIGRhdGEgPSB1cmxsaWIucmVxdWVzdC51cmxvcGVuKHVybCwgdGltZW91dD0zMCkucmVhZChleHBlY3RlZFsnYnl0ZXMnXSArIDEpCiAgICAgICAgaWYgbGVuKGRhdGEpICE9IGV4cGVjdGVkWydieXRlcyddIG9yIGhhc2hsaWIuc2hhMjU2KGRhdGEpLmhleGRpZ2VzdCgpICE9IGV4cGVjdGVkWydzaGEyNTYnXToKICAgICAgICAgICAgcmFpc2UgU3lzdGVtRXhpdCgnUGlubmVkIHNvdXJjZSBkb3dubG9hZCBpZGVudGl0eSBkaWZmZXJzOiAnICsgbmFtZSkKICAgICAgICBwYXRoLnBhcmVudC5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCiAgICAgICAgcGF0aC53cml0ZV9ieXRlcyhkYXRhKQogICAgZGF0YSA9IHBhdGgucmVhZF9ieXRlcygpCiAgICBpZiBsZW4oZGF0YSkgIT0gZXhwZWN0ZWRbJ2J5dGVzJ10gb3IgaGFzaGxpYi5zaGEyNTYoZGF0YSkuaGV4ZGlnZXN0KCkgIT0gZXhwZWN0ZWRbJ3NoYTI1NiddOgogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoJ1Bpbm5lZCBzb3VyY2UgaWRlbnRpdHkgZGlmZmVyczogJyArIG5hbWUpCiAgICByZXR1cm4gZGF0YS5kZWNvZGUoKQoKCnNvdXJjZXMgPSB7bmFtZTogc291cmNlKG5hbWUpIGZvciBuYW1lIGluIFBJTlsnZmlsZXMnXX0KZHRzID0ge25hbWU6IHNvdXJjZShuYW1lLCBUcnVlKSBmb3IgbmFtZSBpbiBQSU5bJ2R0c19maWxlcyddfQpiYXNlID0gJ2RyaXZlcnMvZ3B1L2RybS9tc20vZGlzcC9kcHUxLycKCgpkZWYgZGVmaW5lKHRleHQsIG5hbWUpOgogICAgbWF0Y2ggPSByZS5zZWFyY2gocideI2RlZmluZVxzKycgKyByZS5lc2NhcGUobmFtZSkgKyByJ1xzKygweFswLTlhLWZBLUZdKylcYicsIHRleHQsIHJlLk0pCiAgICBpZiBub3QgbWF0Y2g6CiAgICAgICAgcmFpc2UgU3lzdGVtRXhpdCgnU291cmNlIGNvbnN0YW50IG1pc3Npbmc6ICcgKyBuYW1lKQogICAgcmV0dXJuIGludChtYXRjaFsxXSwgMTYpCgoKZGVmIGJsb2NrKHRleHQsIHBhdHRlcm4pOgogICAgdGV4dCA9IHJlLnN1YihyJy9cKi4qP1wqLycsICcnLCB0ZXh0LCBmbGFncz1yZS5TKQogICAgbWF0Y2ggPSByZS5zZWFyY2gocGF0dGVybiArIHInXHMqXHsnLCB0ZXh0KQogICAgaWYgbm90IG1hdGNoOgogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoJ1NvdXJjZSBibG9jayBtaXNzaW5nOiAnICsgcGF0dGVybikKICAgIHN0YXJ0ID0gbWF0Y2guZW5kKCkKICAgIGRlcHRoID0gMQogICAgZm9yIGkgaW4gcmFuZ2Uoc3RhcnQsIGxlbih0ZXh0KSk6CiAgICAgICAgZGVwdGggKz0gKHRleHRbaV0gPT0gJ3snKSAtICh0ZXh0W2ldID09ICd9JykKICAgICAgICBpZiBkZXB0aCA9PSAwOgogICAgICAgICAgICByZXR1cm4gdGV4dFtzdGFydDppXQogICAgcmFpc2UgU3lzdGVtRXhpdCgnVW50ZXJtaW5hdGVkIHNvdXJjZSBibG9jaycpCgoKc29jID0gZHRzWydhcmNoL2FybTY0L2Jvb3QvZHRzL3Fjb20vc204NTUwLmR0c2knXQptZHNzID0gYmxvY2soc29jLCByJ1xibWRzczpccypbXnt9XSsnKQptZHAgPSBibG9jayhzb2MsIHInXGJtZHNzX21kcDpccypbXnt9XSsnKQpyZWcgPSBsYW1iZGEgdGV4dDogW2ludCh2LCAxNikgZm9yIHYgaW4gcmUuc2VhcmNoKHInXGJyZWdccyo9XHMqPDBccysoMHhbMC05YS1mXSspXHMrMFxzKygweFswLTlhLWZdKyk+JywgdGV4dCkuZ3JvdXBzKCldCm1kc3NfcmVnLCBtZHBfcmVnID0gcmVnKG1kc3MpLCByZWcobWRwKQpzcGkgPSBpbnQocmUuc2VhcmNoKHInaW50ZXJydXB0c1xzKj1ccyo8R0lDX1NQSVxzKyhcZCspXHMrSVJRX1RZUEVfTEVWRUxfSElHSFxzKzA+JywgbWRzcylbMV0pCmlmIG5vdCByZS5zZWFyY2gocidpbnRlcnJ1cHQtcGFyZW50XHMqPVxzKjwmbWRzcz5ccyo7XHMqaW50ZXJydXB0c1xzKj1ccyo8MD4nLCBtZHApOgogICAgcmFpc2UgU3lzdGVtRXhpdCgnTURQIHBhcmVudCBJUlEgdG9wb2xvZ3kgZGlmZmVycycpCmNhdGFsb2cgPSBzb3VyY2VzW2Jhc2UgKyAnY2F0YWxvZy9kcHVfOV8wX3NtODU1MC5oJ10KaW50ZnMgPSBibG9jayhjYXRhbG9nLCByJ3N0YXRpYyBjb25zdCBzdHJ1Y3QgZHB1X2ludGZfY2ZnIHNtODU1MF9pbnRmXFtcXVxzKj0nKQppbnRlcmZhY2VzID0gW10KZm9yIGVudHJ5IGluIHJlLmZpbmRhbGwocidceyhbXnt9XSspXH0nLCBpbnRmcyk6CiAgICBpZiBub3QgcmUuc2VhcmNoKHInXC50eXBlXHMqPVxzKklOVEZfRFNJXGInLCBlbnRyeSk6CiAgICAgICAgY29udGludWUKICAgIGludGVyZmFjZXMuYXBwZW5kKGRpY3QoaW50ZXJmYWNlPWludChyZS5zZWFyY2gocidcLm5hbWVccyo9XHMqImludGZfKFxkKykiJywgZW50cnkpWzFdKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgYmFzZT1pbnQocmUuc2VhcmNoKHInXC5iYXNlXHMqPVxzKigweFswLTlhLWZdKyknLCBlbnRyeSlbMV0sIDE2KSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgY29udHJvbGxlcj1pbnQocmUuc2VhcmNoKHInXC5jb250cm9sbGVyX2lkXHMqPVxzKk1TTV9EU0lfQ09OVFJPTExFUl8oXGQrKScsIGVudHJ5KVsxXSksCiAgICAgICAgICAgICAgICAgICAgICAgICAgIHZzeW5jX2JpdD1pbnQocmUuc2VhcmNoKHInXC5pbnRyX3ZzeW5jXHMqPVxzKkRQVV9JUlFfSURYXChNRFBfU1NQUF9UT1AwX0lOVFIsXHMqKFxkKylcKScsIGVudHJ5KVsxXSkpKQppbnRlcmZhY2VzLnNvcnQoa2V5PWxhbWJkYSB4OiB4Wydjb250cm9sbGVyJ10pCmlmIGxlbihpbnRlcmZhY2VzKSAhPSAyIG9yIFt4Wydjb250cm9sbGVyJ10gZm9yIHggaW4gaW50ZXJmYWNlc10gIT0gWzAsIDFdOgogICAgcmFpc2UgU3lzdGVtRXhpdCgnRXhwZWN0ZWQgdHdvIERTSSBzb3VyY2UgaW50ZXJmYWNlcycpCmh3aW8gPSBzb3VyY2VzW2Jhc2UgKyAnZHB1X2h3aW8uaCddCmludGYgPSBzb3VyY2VzW2Jhc2UgKyAnZHB1X2h3X2ludGYuYyddCm5zID0geyd4JzogJ2h0dHA6Ly9ub3V2ZWF1LmZyZWVkZXNrdG9wLm9yZy8nfQp4bWwgPSBFVC5mcm9tc3RyaW5nKHNvdXJjZXNbJ2RyaXZlcnMvZ3B1L2RybS9tc20vcmVnaXN0ZXJzL2Rpc3BsYXkvbWRzcy54bWwnXSkKeG1scmVnID0gbGFtYmRhIG5hbWU6IGludCh4bWwuZmluZCgnLi8veDpyZWczMltAbmFtZT0iJyArIG5hbWUgKyAnIl0nLCBucykuYXR0cmliWydvZmZzZXQnXSwgMTYpCmZhY3RzID0gZGljdChTb3VyY2VNZHNzQnl0ZXM9bWRzc19yZWdbMV0sIFNvdXJjZU1kcEJ5dGVzPW1kcF9yZWdbMV0sIFNvdXJjZUh3VmVyc2lvbj14bWxyZWcoJ0hXX1ZFUlNJT04nKSwKICAgICAgICAgICAgIFNvdXJjZU1kc3NJcnE9eG1scmVnKCdIV19JTlRSX1NUQVRVUycpLCBTb3VyY2VJcnFFbmFibGU9ZGVmaW5lKGh3aW8sICdJTlRSX0VOJyksIFNvdXJjZUlycVN0YXR1cz1kZWZpbmUoaHdpbywgJ0lOVFJfU1RBVFVTJykpCmZvciBuYW1lLCBvcmlnaW5hbCBpbiBbKCdTdGF0dXMnLCAnSU5URl9TVEFUVVMnKSwgKCdUaW1pbmdFbmFibGUnLCAnSU5URl9USU1JTkdfRU5HSU5FX0VOJyksICgnQ291bnRFbmFibGUnLCAnSU5URl9GUkFNRV9MSU5FX0NPVU5UX0VOJyksCiAgICAgICAgICAgICAgICAgICAgICAgKCdDb21tYW5kVHJpZ2dlcicsICdJTlRGX0RTSV9DTURfTU9ERV9UUklHR0VSX0VOJyksICgnRnJhbWUnLCAnSU5URl9GUkFNRV9DT1VOVCcpLCAoJ0xpbmUnLCAnSU5URl9MSU5FX0NPVU5UJyksCiAgICAgICAgICAgICAgICAgICAgICAgKCdIc3luYycsICdJTlRGX0hTWU5DX0NUTCcpLCAoJ1ZwZXJpb2QnLCAnSU5URl9WU1lOQ19QRVJJT0RfRjAnKV06CiAgICBmYWN0c1snU291cmNlJyArIG5hbWVdID0gZGVmaW5lKGludGYsIG9yaWdpbmFsKQppZiBub3QgcmUuc2VhcmNoKHInY29yZV9yZXZccyo9XHMqcmVhZGxfcmVsYXhlZFwoZHB1X2ttcy0+bW1pb1xzKlwrXHMqMHgwXCknLCBzb3VyY2VzW2Jhc2UgKyAnZHB1X2ttcy5jJ10pOgogICAgcmFpc2UgU3lzdGVtRXhpdCgnTURQIGhhcmR3YXJlIHZlcnNpb24gcmVhZCBkaWZmZXJzJykKaWYgbm90IHJlLnNlYXJjaChyJ2NvcmVfbWFqb3JfdmVyXHMqPj1ccyo1XClccypzLT5pc19lblxzKj1ccypEUFVfUkVHX1JFQURcKGMsIElOVEZfU1RBVFVTXClccyomXHMqQklUXCgwXCknLCBpbnRmKToKICAgIHJhaXNlIFN5c3RlbUV4aXQoJ1NvdXJjZSBhY3RpdmUtc3RhdHVzIHNlbWFudGljcyBkaWZmZXInKQppZiBub3QgcmUuc2VhcmNoKHInRFBVX1JFR19XUklURVwoYywgSU5URl9GUkFNRV9MSU5FX0NPVU5UX0VOLCAweDNcKScsIGludGYpOgogICAgcmFpc2UgU3lzdGVtRXhpdCgnU291cmNlIGNvdW50ZXItZW5hYmxlIHNlbWFudGljcyBkaWZmZXInKQppZiBub3QgcmUuc2VhcmNoKHInaWZccypcKCFkcHVfZW5jb2Rlcl9waHlzX3ZpZF9pc19tYXN0ZXJcKHBoeXNfZW5jXClcKVxzKmdvdG8gZW5kOycsIHNvdXJjZXNbYmFzZSArICdkcHVfZW5jb2Rlcl9waHlzX3ZpZC5jJ10pOgogICAgcmFpc2UgU3lzdGVtRXhpdCgnU291cmNlIG1hc3Rlci1vbmx5IFZCTCBydWxlIGRpZmZlcnMnKQpoZWFkZXIgPSAnI2luY2x1ZGUgPHN0ZGludC5oPlxuZW51bSB7JyArICcsJy5qb2luKCclcz0weCV4JyAlIGl0ZW0gZm9yIGl0ZW0gaW4gZmFjdHMuaXRlbXMoKSkgKyAnfTtcbicKaGVhZGVyICs9ICdzdGF0aWMgY29uc3QgdWludDMyX3QgU291cmNlSW50ZkJhc2VbXT17JyArICcsJy5qb2luKGhleCh4WydiYXNlJ10pIGZvciB4IGluIGludGVyZmFjZXMpICsgJ307XG4nCmhlYWRlciArPSAnc3RhdGljIGNvbnN0IHVuc2lnbmVkIFNvdXJjZVZzeW5jQml0c1tdPXsnICsgJywnLmpvaW4oc3RyKHhbJ3ZzeW5jX2JpdCddKSBmb3IgeCBpbiBpbnRlcmZhY2VzKSArICd9O1xuJwpoZWFkZXIgKz0gJ3N0YXRpYyBjb25zdCB1aW50MzJfdCBTb3VyY2VJbnRmT2Zmc2V0c1tdPXsnICsgJywnLmpvaW4oaGV4KGZhY3RzWydTb3VyY2UnICsgeF0pIGZvciB4IGluIFsnU3RhdHVzJywgJ1RpbWluZ0VuYWJsZScsICdDb3VudEVuYWJsZScsICdDb21tYW5kVHJpZ2dlcicsICdGcmFtZScsICdMaW5lJywgJ0hzeW5jJywgJ1ZwZXJpb2QnXSkgKyAnfTtcbicKKE9VVCAvICdTaGVuZ0RwdVNvdXJjZUZhY3RzLmgnKS53cml0ZV90ZXh0KGhlYWRlcikKdGVzdCA9IE9VVCAvICd0ZXN0LW9ic2VydmF0aW9uJwpzdWJwcm9jZXNzLnJ1bihbJ3hjcnVuJywgJ2NsYW5nJywgJy1zdGQ9YzExJywgJy1PMicsICctV2FsbCcsICctV2V4dHJhJywgJy1XZXJyb3InLCAnLWZzYW5pdGl6ZT1hZGRyZXNzLHVuZGVmaW5lZCcsCiAgICAgICAgICAgICAgICAnLUknLCBLSVQsICctSScsIE9VVCwgS0lUIC8gJ1NoZW5nRHB1T2JzZXJ2YXRpb24uYycsIEtJVCAvICd0ZXN0LWRwdS1vYnNlcnZhdGlvbi5jJywgJy1vJywgdGVzdF0sIGNoZWNrPVRydWUsIHRpbWVvdXQ9NjApCnJ1biA9IHN1YnByb2Nlc3MucnVuKFt0ZXN0XSwgdGV4dD1UcnVlLCBjYXB0dXJlX291dHB1dD1UcnVlLCB0aW1lb3V0PTMwKQooT1VUIC8gJ2hvc3QubG9nJykud3JpdGVfdGV4dChydW4uc3Rkb3V0ICsgcnVuLnN0ZGVycikKaWYgcnVuLnJldHVybmNvZGUgb3Igbm90IHJ1bi5zdGRvdXQuc3RhcnRzd2l0aCgnUEFTUzogc291cmNlLWJvdW5kIERQVSBvYnNlcnZhdGlvbjonKToKICAgIHJhaXNlIFN5c3RlbUV4aXQoJ0RQVSBvYnNlcnZlciBob3N0IGNvbnRyb2wgZmFpbGVkOiAnICsgcnVuLnN0ZG91dCArIHJ1bi5zdGRlcnIpCnByaW50KHJ1bi5zdGRvdXQsIGVuZD0nJykKc2RrID0gc3VicHJvY2Vzcy5jaGVja19vdXRwdXQoWyd4Y3J1bicsICctLXNkaycsICdpcGhvbmVvcycsICctLXNob3ctc2RrLXBhdGgnXSwgdGV4dD1UcnVlKS5zdHJpcCgpCmZsYWdzID0gWyctdGFyZ2V0JywgJ2FybTY0LWFwcGxlLWlvczE3LjAnLCAnLWlzeXNyb290Jywgc2RrLCAnLU8yJywgJy1XYWxsJywgJy1XZXh0cmEnLCAnLVdlcnJvcicsICctZmZyZWVzdGFuZGluZycsICctbWdlbmVyYWwtcmVncy1vbmx5J10Kb2JqID0gT1VUIC8gJ1NoZW5nRHB1T2JzZXJ2YXRpb24ubycKc3VicHJvY2Vzcy5ydW4oWyd4Y3J1bicsICdjbGFuZycsICpmbGFncywgJy1zdGQ9YzExJywgJy1jJywgS0lUIC8gJ1NoZW5nRHB1T2JzZXJ2YXRpb24uYycsICctbycsIG9ial0sIGNoZWNrPVRydWUsIHRpbWVvdXQ9MzApCnJhdyA9IG9iai5yZWFkX2J5dGVzKCkKaWYgc3RydWN0LnVucGFja19mcm9tKCc8NEknLCByYXcpICE9ICgweGZlZWRmYWNmLCAweDEwMDAwMGMsIDAsIDEpOgogICAgcmFpc2UgU3lzdGVtRXhpdCgnT3JkaW5hcnkgQVJNNjQgc3VidHlwZTAgb2JqZWN0IHJlcXVpcmVkJykKb2Zmc2V0ID0gMzIKdmVyc2lvbl9mb3VuZCA9IEZhbHNlCmZvciBfIGluIHJhbmdlKHN0cnVjdC51bnBhY2tfZnJvbSgnPEknLCByYXcsIDE2KVswXSk6CiAgICBjb21tYW5kLCBsZW5ndGggPSBzdHJ1Y3QudW5wYWNrX2Zyb20oJzxJSScsIHJhdywgb2Zmc2V0KQogICAgaWYgY29tbWFuZCA9PSAweDMyOgogICAgICAgIHZlcnNpb25fZm91bmQgPSBUcnVlCiAgICAgICAgaWYgc3RydWN0LnVucGFja19mcm9tKCc8SUknLCByYXcsIG9mZnNldCArIDgpICE9ICgyLCAweDExMDAwMCk6CiAgICAgICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoJ2lPUzE3IG9iamVjdCByZXF1aXJlZCcpCiAgICBvZmZzZXQgKz0gbGVuZ3RoCmlmIG5vdCB2ZXJzaW9uX2ZvdW5kOgogICAgcmFpc2UgU3lzdGVtRXhpdCgnaU9TMTcgYnVpbGQgdmVyc2lvbiBhYnNlbnQnKQppbXBvcnRzID0gc3VicHJvY2Vzcy5jaGVja19vdXRwdXQoWyd4Y3J1bicsICdubScsICctdScsIG9ial0sIHRleHQ9VHJ1ZSkuc3BsaXQoKQppZiBzZXQoaW1wb3J0cykgLSB7J19tZW1jcHknLCAnX21lbXNldCcsICdfX19zdGFja19jaGtfZmFpbCcsICdfX19zdGFja19jaGtfZ3VhcmQnfToKICAgIHJhaXNlIFN5c3RlbUV4aXQoJ1VuZXhwZWN0ZWQgcnVudGltZSBkZXBlbmRlbmN5OiAnICsgcmVwcihpbXBvcnRzKSkKYW5hbHlzaXMgPSBzdWJwcm9jZXNzLnJ1bihbJ3hjcnVuJywgJ2NsYW5nJywgKmZsYWdzLCAnLXN0ZD1jMTEnLCAnLS1hbmFseXplJywgJy1YYW5hbHl6ZXInLCAnLWFuYWx5emVyLW91dHB1dD10ZXh0JywKICAgICAgICAgICAgICAgICAgICAgICAgICAgS0lUIC8gJ1NoZW5nRHB1T2JzZXJ2YXRpb24uYycsICctbycsIE9VVCAvICdhbmFseXNpcy5wbGlzdCddLCBjaGVjaz1UcnVlLCBjYXB0dXJlX291dHB1dD1UcnVlLCB0ZXh0PVRydWUsIHRpbWVvdXQ9MzApCmlmIGFuYWx5c2lzLnN0ZGVyci5zdHJpcCgpOgogICAgcmFpc2UgU3lzdGVtRXhpdChhbmFseXNpcy5zdGRlcnIpCmJvdW5kYXJ5ID0gT1VUIC8gJ2JvdW5kYXJ5LmNwcCcKYm91bmRhcnkud3JpdGVfdGV4dCgnI2luY2x1ZGUgIlNoZW5nRHB1T2JzZXJ2YXRpb24uaCJcbmV4dGVybiAiQyIgU2hlbmdEcHVPYnNlcnZhdGlvblN0YXR1cyBib3VuZGFyeShjb25zdCBTaGVuZ0RwdU9ic2VydmF0aW9uSW8gKmlvLCBTaGVuZ0RwdU9ic2VydmF0aW9uICpzLCBTaGVuZ0RwdU9ic2VydmF0aW9uUmVzdWx0ICpyKSB7cmV0dXJuIFNoZW5nRHB1T2JzZXJ2ZShpbyxzLHIpO31cbicpCmJvdW5kYXJ5X29iaiA9IE9VVCAvICdib3VuZGFyeS5vJwpzdWJwcm9jZXNzLnJ1bihbJ3hjcnVuJywgJ2NsYW5nKysnLCAqZmxhZ3MsICctc3RkPWMrKzE3JywgJy1JJywgS0lULCAnLWMnLCBib3VuZGFyeSwgJy1vJywgYm91bmRhcnlfb2JqXSwgY2hlY2s9VHJ1ZSwgdGltZW91dD0zMCkKYm91bmRhcnlfaW1wb3J0cyA9IHN1YnByb2Nlc3MuY2hlY2tfb3V0cHV0KFsneGNydW4nLCAnbm0nLCAnLXUnLCBib3VuZGFyeV9vYmpdLCB0ZXh0PVRydWUpLnNwbGl0KCkKaWYgYm91bmRhcnlfaW1wb3J0cyAhPSBbJ19TaGVuZ0RwdU9ic2VydmUnXToKICAgIHJhaXNlIFN5c3RlbUV4aXQoJ0MrKyBvYnNlcnZlciBib3VuZGFyeSBkaWZmZXJzOiAnICsgcmVwcihib3VuZGFyeV9pbXBvcnRzKSkKcmVwb3J0ID0gZGljdChldmlkZW5jZT0ncGlubmVkLXNvdXJjZSBhdWRpdCwgaG9zdCByZWdpc3RlciBwZWVycyBhbmQgbmF0aXZlIGNyb3NzLWJ1aWxkIG9ubHk7IG5vIGRldmljZSBhY2Nlc3MnLAogICAgICAgICAgICAgIGxpbnV4X3JldmlzaW9uPVBJTlsnY29tbWl0J10sIHNvdXJjZV9mYWN0cz1mYWN0cywgY2FuZGlkYXRlX21kc3NfcmVzb3VyY2U9bWRzc19yZWcsIGNhbmRpZGF0ZV9tZHBfcmVzb3VyY2U9bWRwX3JlZywKICAgICAgICAgICAgICBzb3VyY2VfbWRzc19naWNfc3BpPXNwaSwgc291cmNlX21kcF9wYXJlbnRfY2hpbGQ9MCwgc291cmNlX2ludGVyZmFjZXM9aW50ZXJmYWNlcywKICAgICAgICAgICAgICBvYnNlcnZlcl9zaGEyNTY9aGFzaGxpYi5zaGEyNTYoKEtJVCAvICdTaGVuZ0RwdU9ic2VydmF0aW9uLmMnKS5yZWFkX2J5dGVzKCkpLmhleGRpZ2VzdCgpLCBpbXBvcnRzPWltcG9ydHMsIGNwcF9ib3VuZGFyeV9pbXBvcnRzPWJvdW5kYXJ5X2ltcG9ydHMsCiAgICAgICAgICAgICAgYWN0aXZlX2hhcmR3YXJlX3F1YWxpZmllZD1GYWxzZSwgbmF0aXZlNGtfaGFyZHdhcmVfcXVhbGlmaWVkPUZhbHNlLCBsb2dpY2FsX21hc3Rlcl9xdWFsaWZpZWQ9RmFsc2UsCiAgICAgICAgICAgICAgdmJsYW5rX2RlbGl2ZXJ5X2ltcGxlbWVudGVkPUZhbHNlLCBwcmVzZW50YXRpb25fb3JfMTIwZnBzX3F1YWxpZmllZD1GYWxzZSkKKE9VVCAvICdyZXBvcnQuanNvbicpLndyaXRlX3RleHQoanNvbi5kdW1wcyhyZXBvcnQsIGluZGVudD0yKSArICdcbicpCnByaW50KCdQQVNTOiBzb3VyY2UtYm91bmQgRFBVIHJlZ2lzdGVyIHNhbXBsaW5nLCBvcmRpbmFyeSBBUk02NC9pT1MxNyBjcm9zcy1idWlsZCBhbmQgQysrIGJvdW5kYXJ5OyBubyBoYXJkd2FyZS9WQkwvcHJlc2VudGF0aW9uIHF1YWxpZmljYXRpb24nKQo=
+#!/usr/bin/env python3
+"""Pinned display-source audit and offline board observer qualification; no device IO."""
+import hashlib
+import json
+from pathlib import Path
+import re
+import shutil
+import struct
+import subprocess
+import urllib.request
+import xml.etree.ElementTree as ET
+
+ROOT = Path(__file__).resolve().parents[1]
+if shutil.disk_usage(ROOT).free < 5 * 1024**3 + 128 * 1024**2:
+    raise SystemExit('Preserve the 5-GiB floor and a bounded build/download allowance')
+OUT = ROOT / 'build/sheng-dpu-observation'
+OUT.mkdir(parents=True, exist_ok=True)
+PIN = json.loads((ROOT / 'scripts/data/sheng-display-inputs.json').read_text())
+KIT = ROOT / 'kits/sheng'
+
+
+def source(name, dts=False):
+    expected = PIN['dts_files' if dts else 'files'][name]
+    path = ROOT / ('.cache/linux-dts' if dts else '.cache/display-reference') / name
+    if not path.is_file():
+        url = PIN['repository'].replace('https://github.com/', 'https://raw.githubusercontent.com/') + '/' + PIN['commit'] + '/' + name
+        data = urllib.request.urlopen(url, timeout=30).read(expected['bytes'] + 1)
+        if len(data) != expected['bytes'] or hashlib.sha256(data).hexdigest() != expected['sha256']:
+            raise SystemExit('Pinned source download identity differs: ' + name)
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(data)
+    data = path.read_bytes()
+    if len(data) != expected['bytes'] or hashlib.sha256(data).hexdigest() != expected['sha256']:
+        raise SystemExit('Pinned source identity differs: ' + name)
+    return data.decode()
+
+
+sources = {name: source(name) for name in PIN['files']}
+dts = {name: source(name, True) for name in PIN['dts_files']}
+base = 'drivers/gpu/drm/msm/disp/dpu1/'
+
+
+def define(text, name):
+    match = re.search(r'^#define\s+' + re.escape(name) + r'\s+(0x[0-9a-fA-F]+)\b', text, re.M)
+    if not match:
+        raise SystemExit('Source constant missing: ' + name)
+    return int(match[1], 16)
+
+
+def block(text, pattern):
+    text = re.sub(r'/\*.*?\*/', '', text, flags=re.S)
+    match = re.search(pattern + r'\s*\{', text)
+    if not match:
+        raise SystemExit('Source block missing: ' + pattern)
+    start = match.end()
+    depth = 1
+    for i in range(start, len(text)):
+        depth += (text[i] == '{') - (text[i] == '}')
+        if depth == 0:
+            return text[start:i]
+    raise SystemExit('Unterminated source block')
+
+
+soc = dts['arch/arm64/boot/dts/qcom/sm8550.dtsi']
+mdss = block(soc, r'\bmdss:\s*[^{}]+')
+mdp = block(soc, r'\bmdss_mdp:\s*[^{}]+')
+reg = lambda text: [int(v, 16) for v in re.search(r'\breg\s*=\s*<0\s+(0x[0-9a-f]+)\s+0\s+(0x[0-9a-f]+)>', text).groups()]
+mdss_reg, mdp_reg = reg(mdss), reg(mdp)
+spi = int(re.search(r'interrupts\s*=\s*<GIC_SPI\s+(\d+)\s+IRQ_TYPE_LEVEL_HIGH\s+0>', mdss)[1])
+if not re.search(r'interrupt-parent\s*=\s*<&mdss>\s*;\s*interrupts\s*=\s*<0>', mdp):
+    raise SystemExit('MDP parent IRQ topology differs')
+catalog = sources[base + 'catalog/dpu_9_0_sm8550.h']
+intfs = block(catalog, r'static const struct dpu_intf_cfg sm8550_intf\[\]\s*=')
+interfaces = []
+for entry in re.findall(r'\{([^{}]+)\}', intfs):
+    if not re.search(r'\.type\s*=\s*INTF_DSI\b', entry):
+        continue
+    interfaces.append(dict(interface=int(re.search(r'\.name\s*=\s*"intf_(\d+)"', entry)[1]),
+                           base=int(re.search(r'\.base\s*=\s*(0x[0-9a-f]+)', entry)[1], 16),
+                           controller=int(re.search(r'\.controller_id\s*=\s*MSM_DSI_CONTROLLER_(\d+)', entry)[1]),
+                           vsync_bit=int(re.search(r'\.intr_vsync\s*=\s*DPU_IRQ_IDX\(MDP_SSPP_TOP0_INTR,\s*(\d+)\)', entry)[1])))
+interfaces.sort(key=lambda x: x['controller'])
+if len(interfaces) != 2 or [x['controller'] for x in interfaces] != [0, 1]:
+    raise SystemExit('Expected two DSI source interfaces')
+hwio = sources[base + 'dpu_hwio.h']
+intf = sources[base + 'dpu_hw_intf.c']
+ns = {'x': 'http://nouveau.freedesktop.org/'}
+xml = ET.fromstring(sources['drivers/gpu/drm/msm/registers/display/mdss.xml'])
+xmlreg = lambda name: int(xml.find('.//x:reg32[@name="' + name + '"]', ns).attrib['offset'], 16)
+facts = dict(SourceMdssBytes=mdss_reg[1], SourceMdpBytes=mdp_reg[1], SourceHwVersion=xmlreg('HW_VERSION'),
+             SourceMdssIrq=xmlreg('HW_INTR_STATUS'), SourceIrqEnable=define(hwio, 'INTR_EN'), SourceIrqStatus=define(hwio, 'INTR_STATUS'))
+for name, original in [('Status', 'INTF_STATUS'), ('TimingEnable', 'INTF_TIMING_ENGINE_EN'), ('CountEnable', 'INTF_FRAME_LINE_COUNT_EN'),
+                       ('CommandTrigger', 'INTF_DSI_CMD_MODE_TRIGGER_EN'), ('Frame', 'INTF_FRAME_COUNT'), ('Line', 'INTF_LINE_COUNT'),
+                       ('Hsync', 'INTF_HSYNC_CTL'), ('Vperiod', 'INTF_VSYNC_PERIOD_F0')]:
+    facts['Source' + name] = define(intf, original)
+if not re.search(r'core_rev\s*=\s*readl_relaxed\(dpu_kms->mmio\s*\+\s*0x0\)', sources[base + 'dpu_kms.c']):
+    raise SystemExit('MDP hardware version read differs')
+if not re.search(r'core_major_ver\s*>=\s*5\)\s*s->is_en\s*=\s*DPU_REG_READ\(c, INTF_STATUS\)\s*&\s*BIT\(0\)', intf):
+    raise SystemExit('Source active-status semantics differ')
+if not re.search(r'DPU_REG_WRITE\(c, INTF_FRAME_LINE_COUNT_EN, 0x3\)', intf):
+    raise SystemExit('Source counter-enable semantics differ')
+if not re.search(r'if\s*\(!dpu_encoder_phys_vid_is_master\(phys_enc\)\)\s*goto end;', sources[base + 'dpu_encoder_phys_vid.c']):
+    raise SystemExit('Source master-only VBL rule differs')
+header = '#include <stdint.h>\nenum {' + ','.join('%s=0x%x' % item for item in facts.items()) + '};\n'
+header += 'static const uint32_t SourceIntfBase[]={' + ','.join(hex(x['base']) for x in interfaces) + '};\n'
+header += 'static const unsigned SourceVsyncBits[]={' + ','.join(str(x['vsync_bit']) for x in interfaces) + '};\n'
+header += 'static const uint32_t SourceIntfOffsets[]={' + ','.join(hex(facts['Source' + x]) for x in ['Status', 'TimingEnable', 'CountEnable', 'CommandTrigger', 'Frame', 'Line', 'Hsync', 'Vperiod']) + '};\n'
+(OUT / 'ShengDpuSourceFacts.h').write_text(header)
+test = OUT / 'test-observation'
+subprocess.run(['xcrun', 'clang', '-std=c11', '-O2', '-Wall', '-Wextra', '-Werror', '-fsanitize=address,undefined',
+                '-I', KIT, '-I', OUT, KIT / 'ShengDpuObservation.c', KIT / 'test-dpu-observation.c', '-o', test], check=True, timeout=60)
+run = subprocess.run([test], text=True, capture_output=True, timeout=30)
+(OUT / 'host.log').write_text(run.stdout + run.stderr)
+if run.returncode or not run.stdout.startswith('PASS: source-bound DPU observation:'):
+    raise SystemExit('DPU observer host control failed: ' + run.stdout + run.stderr)
+print(run.stdout, end='')
+sdk = subprocess.check_output(['xcrun', '--sdk', 'iphoneos', '--show-sdk-path'], text=True).strip()
+flags = ['-target', 'arm64-apple-ios17.0', '-isysroot', sdk, '-O2', '-Wall', '-Wextra', '-Werror', '-ffreestanding', '-mgeneral-regs-only']
+obj = OUT / 'ShengDpuObservation.o'
+subprocess.run(['xcrun', 'clang', *flags, '-std=c11', '-c', KIT / 'ShengDpuObservation.c', '-o', obj], check=True, timeout=30)
+raw = obj.read_bytes()
+if struct.unpack_from('<4I', raw) != (0xfeedfacf, 0x100000c, 0, 1):
+    raise SystemExit('Ordinary ARM64 subtype0 object required')
+offset = 32
+version_found = False
+for _ in range(struct.unpack_from('<I', raw, 16)[0]):
+    command, length = struct.unpack_from('<II', raw, offset)
+    if command == 0x32:
+        version_found = True
+        if struct.unpack_from('<II', raw, offset + 8) != (2, 0x110000):
+            raise SystemExit('iOS17 object required')
+    offset += length
+if not version_found:
+    raise SystemExit('iOS17 build version absent')
+imports = subprocess.check_output(['xcrun', 'nm', '-u', obj], text=True).split()
+if set(imports) - {'_memcpy', '_memset', '___stack_chk_fail', '___stack_chk_guard'}:
+    raise SystemExit('Unexpected runtime dependency: ' + repr(imports))
+analysis = subprocess.run(['xcrun', 'clang', *flags, '-std=c11', '--analyze', '-Xanalyzer', '-analyzer-output=text',
+                           KIT / 'ShengDpuObservation.c', '-o', OUT / 'analysis.plist'], check=True, capture_output=True, text=True, timeout=30)
+if analysis.stderr.strip():
+    raise SystemExit(analysis.stderr)
+boundary = OUT / 'boundary.cpp'
+boundary.write_text('#include "ShengDpuObservation.h"\nextern "C" ShengDpuObservationStatus boundary(const ShengDpuObservationIo *io, ShengDpuObservation *s, ShengDpuObservationResult *r) {return ShengDpuObserve(io,s,r);}\n')
+boundary_obj = OUT / 'boundary.o'
+subprocess.run(['xcrun', 'clang++', *flags, '-std=c++17', '-I', KIT, '-c', boundary, '-o', boundary_obj], check=True, timeout=30)
+boundary_imports = subprocess.check_output(['xcrun', 'nm', '-u', boundary_obj], text=True).split()
+if boundary_imports != ['_ShengDpuObserve']:
+    raise SystemExit('C++ observer boundary differs: ' + repr(boundary_imports))
+report = dict(evidence='pinned-source audit, host register peers and native cross-build only; no device access',
+              linux_revision=PIN['commit'], source_facts=facts, candidate_mdss_resource=mdss_reg, candidate_mdp_resource=mdp_reg,
+              source_mdss_gic_spi=spi, source_mdp_parent_child=0, source_interfaces=interfaces,
+              observer_sha256=hashlib.sha256((KIT / 'ShengDpuObservation.c').read_bytes()).hexdigest(), imports=imports, cpp_boundary_imports=boundary_imports,
+              active_hardware_qualified=False, native4k_hardware_qualified=False, logical_master_qualified=False,
+              vblank_delivery_implemented=False, presentation_or_120fps_qualified=False)
+(OUT / 'report.json').write_text(json.dumps(report, indent=2) + '\n')
+print('PASS: source-bound DPU register sampling, ordinary ARM64/iOS17 cross-build and C++ boundary; no hardware/VBL/presentation qualification')

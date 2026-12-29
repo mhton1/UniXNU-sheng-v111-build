@@ -1,1 +1,115 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KLyogUHVyZS1DMTEgYW1iaWVudCBsaWdodCBzZW5zb3IgSElEIGV2ZW50IGhlbHBlcnMgZm9yIG1hY09TIENvcmVCcmlnaHRuZXNzOgogKiBtaWxsaWx1eC10by1sdXggY29udmVyc2lvbiwgcmVwb3J0LWludGVydmFsIGNsYW1waW5nLCBkaXNwYXRjaCBmaWx0ZXJpbmcsCiAqIGFuZCBidWlsdC1pbiBkaXNwbGF5IGNvbnRhaW5lciBVVUlEIGRlcml2YXRpb24uIFplcm8ga2VybmVsIGRlcGVuZGVuY2llczsKICogaG9zdC10ZXN0ZWQgYnkgc2NyaXB0cy9jaGVjay1xc2gtYWxzLWhvc3QucHkuICovCiNpZm5kZWYgU0hFTkdfQUxTX0hJRF9DT1JFX0gKI2RlZmluZSBTSEVOR19BTFNfSElEX0NPUkVfSAoKI2luY2x1ZGUgPHN0ZGludC5oPgojaW5jbHVkZSA8c3RkZGVmLmg+CgojaWZkZWYgX19jcGx1c3BsdXMKZXh0ZXJuICJDIiB7CiNlbmRpZgoKI2RlZmluZSBTSEVOR19BTFNfSElEX1VTQUdFX1BBR0VfQVBQTEVfVkVORE9SICAweGZmMDB1CiNkZWZpbmUgU0hFTkdfQUxTX0hJRF9VU0FHRV9BTFMgICAgICAgICAgICAgICAgMHgwMDA0dQojZGVmaW5lIFNIRU5HX0FMU19ISURfRVZFTlRfVFlQRV9BTFMgICAgICAgICAgIDEydQojZGVmaW5lIFNIRU5HX0FMU19ISURfTUFYX0xVWCAgICAgICAgICAgICAgICAgIDEwMDAwMHUKI2RlZmluZSBTSEVOR19BTFNfSElEX0RFRkFVTFRfSU5URVJWQUxfVVMgICAgICAyNTAwMDB1CiNkZWZpbmUgU0hFTkdfQUxTX0hJRF9NSU5fSU5URVJWQUxfVVMgICAgICAgICAgNTAwMDB1CiNkZWZpbmUgU0hFTkdfQUxTX0hJRF9NQVhfSU5URVJWQUxfVVMgICAgICAgICAgNTAwMDAwMHUKCnR5cGVkZWYgc3RydWN0IHsKICAgIHVpbnQzMl90IHJlcG9ydF9pbnRlcnZhbF91czsKICAgIHVpbnQzMl90IGxhc3RfbHV4OwogICAgdWludDY0X3QgbGFzdF9kaXNwYXRjaF9tczsKICAgIHVpbnQ4X3QgIGhhc19kaXNwYXRjaGVkOwp9IFNoZW5nQWxzSGlkRmlsdGVyOwoKc3RhdGljIGlubGluZSB1aW50MzJfdCBzaGVuZ19hbHNfbWx1eF90b19sdXgodWludDMyX3QgbWx1eCkKewogICAgY29uc3QgdWludDY0X3Qgcm91bmRlZCA9ICgodWludDY0X3QpbWx1eCArIDUwMHVsbCkgLyAxMDAwdWxsOwogICAgcmV0dXJuIHJvdW5kZWQgPiBTSEVOR19BTFNfSElEX01BWF9MVVggPyBTSEVOR19BTFNfSElEX01BWF9MVVggOiAodWludDMyX3Qpcm91bmRlZDsKfQoKc3RhdGljIGlubGluZSB1aW50MzJfdCBzaGVuZ19hbHNfY2xhbXBfcmVwb3J0X2ludGVydmFsX3VzKHVpbnQzMl90IHVzKQp7CiAgICBpZiAodXMgPT0gMHUpIHJldHVybiBTSEVOR19BTFNfSElEX0RFRkFVTFRfSU5URVJWQUxfVVM7CiAgICBpZiAodXMgPCBTSEVOR19BTFNfSElEX01JTl9JTlRFUlZBTF9VUykgcmV0dXJuIFNIRU5HX0FMU19ISURfTUlOX0lOVEVSVkFMX1VTOwogICAgaWYgKHVzID4gU0hFTkdfQUxTX0hJRF9NQVhfSU5URVJWQUxfVVMpIHJldHVybiBTSEVOR19BTFNfSElEX01BWF9JTlRFUlZBTF9VUzsKICAgIHJldHVybiB1czsKfQoKc3RhdGljIGlubGluZSB2b2lkIHNoZW5nX2Fsc19oaWRfZmlsdGVyX2luaXQoU2hlbmdBbHNIaWRGaWx0ZXIgKmYsIHVpbnQzMl90IGludGVydmFsX3VzKQp7CiAgICBpZiAoIWYpIHJldHVybjsKICAgIGYtPnJlcG9ydF9pbnRlcnZhbF91cyA9IHNoZW5nX2Fsc19jbGFtcF9yZXBvcnRfaW50ZXJ2YWxfdXMoaW50ZXJ2YWxfdXMpOwogICAgZi0+bGFzdF9sdXggPSAwdTsKICAgIGYtPmxhc3RfZGlzcGF0Y2hfbXMgPSAwdTsKICAgIGYtPmhhc19kaXNwYXRjaGVkID0gMHU7Cn0KCnN0YXRpYyBpbmxpbmUgdm9pZCBzaGVuZ19hbHNfaGlkX2ZpbHRlcl9zZXRfaW50ZXJ2YWwoU2hlbmdBbHNIaWRGaWx0ZXIgKmYsIHVpbnQzMl90IGludGVydmFsX3VzKQp7CiAgICBpZiAoIWYpIHJldHVybjsKICAgIGYtPnJlcG9ydF9pbnRlcnZhbF91cyA9IHNoZW5nX2Fsc19jbGFtcF9yZXBvcnRfaW50ZXJ2YWxfdXMoaW50ZXJ2YWxfdXMpOwp9CgovKiBSZXR1cm5zIDEgd2hlbiBhIEhJRCBBTFMgZXZlbnQgc2hvdWxkIGJlIGRpc3BhdGNoZWQgdG8gSU9ISURFdmVudFNlcnZpY2UgY2xpZW50czoKICogYWx3YXlzIG9uIHRoZSBmaXJzdCB2YWxpZCBzYW1wbGUsIHdoZW5ldmVyIGludGVnZXIgbHV4IGNoYW5nZXMsIG9yIG9uY2UgcGVyIHJlcG9ydCBpbnRlcnZhbC4gKi8Kc3RhdGljIGlubGluZSBpbnQgc2hlbmdfYWxzX2hpZF9maWx0ZXJfYWNjZXB0KFNoZW5nQWxzSGlkRmlsdGVyICpmLCB1aW50MzJfdCBsdXgsIHVpbnQ2NF90IG5vd19tcykKewogICAgaWYgKCFmKSByZXR1cm4gMDsKICAgIGlmIChsdXggPiBTSEVOR19BTFNfSElEX01BWF9MVVgpIGx1eCA9IFNIRU5HX0FMU19ISURfTUFYX0xVWDsKICAgIGNvbnN0IHVpbnQ2NF90IG1pbl9tcyA9ICh1aW50NjRfdClmLT5yZXBvcnRfaW50ZXJ2YWxfdXMgLyAxMDAwdWxsOwogICAgaWYgKCFmLT5oYXNfZGlzcGF0Y2hlZCB8fAogICAgICAgIGx1eCAhPSBmLT5sYXN0X2x1eCB8fAogICAgICAgIG5vd19tcyA8IGYtPmxhc3RfZGlzcGF0Y2hfbXMgfHwKICAgICAgICAobm93X21zIC0gZi0+bGFzdF9kaXNwYXRjaF9tcykgPj0gbWluX21zKSB7CiAgICAgICAgZi0+aGFzX2Rpc3BhdGNoZWQgPSAxdTsKICAgICAgICBmLT5sYXN0X2x1eCA9IGx1eDsKICAgICAgICBmLT5sYXN0X2Rpc3BhdGNoX21zID0gbm93X21zOwogICAgICAgIHJldHVybiAxOwogICAgfQogICAgcmV0dXJuIDA7Cn0KCi8qIERlcml2ZXMgdGhlIGJ1aWx0LWluIGRpc3BsYXkgY29udGFpbmVyIFVVSUQgaWRlbnRpY2FsbHkgdG8gTmF0aXZlTGVnYWN5RGlzcGxheTo6Y29udGFpbmVySUQKICogYW5kIE5hdGl2ZUhpZElucHV0OjpwdWJsaXNoQ29udGFpbmVySUQgKEZOVi0xYSBvZiB1bmlxdWUtY2hpcC1pZCArICJidWlsdGluLWRpc3BsYXktY29udGFpbmVyIikuICovCnN0YXRpYyBpbmxpbmUgdm9pZCBzaGVuZ19hbHNfZm9ybWF0X2NvbnRhaW5lcl91dWlkKHVpbnQ2NF90IHNlZWQsIGNoYXIgb3V0WzM3XSkKewogICAgc3RhdGljIGNvbnN0IGNoYXIgbGFiZWxbXSA9ICJidWlsdGluLWRpc3BsYXktY29udGFpbmVyIjsKICAgIHN0YXRpYyBjb25zdCBjaGFyIGhleFtdID0gIjAxMjM0NTY3ODlBQkNERUYiOwogICAgdWludDhfdCB1WzE2XTsKICAgIHVpbnQ2NF90IGggPSAweGNiZjI5Y2U0ODQyMjIzMjV1bGw7CiAgICBmb3IgKHVuc2lnbmVkIGkgPSAwOyBpIDwgOHU7ICsraSkgewogICAgICAgIGggPSAoaCBeICgoc2VlZCA+PiAoOHUgKiBpKSkgJiAweGZmdSkpICogMHgxMDAwMDAwMDFiM3VsbDsKICAgIH0KICAgIGZvciAodW5zaWduZWQgaGFsZiA9IDA7IGhhbGYgPCAydTsgKytoYWxmKSB7CiAgICAgICAgZm9yICh1bnNpZ25lZCBrID0gMDsgbGFiZWxba107ICsraykgewogICAgICAgICAgICBoID0gKGggXiAodWludDhfdClsYWJlbFtrXSkgKiAweDEwMDAwMDAwMWIzdWxsOwogICAgICAgIH0KICAgICAgICBoID0gKGggXiAodWludDY0X3QpaGFsZikgKiAweDEwMDAwMDAwMWIzdWxsOwogICAgICAgIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCA4dTsgKytpKSB7CiAgICAgICAgICAgIHVbaGFsZiAqIDh1ICsgaV0gPSAodWludDhfdCkoaCA+PiAoOHUgKiBpKSk7CiAgICAgICAgfQogICAgfQogICAgdVs2XSA9ICh1aW50OF90KSgodVs2XSAmIDB4MGZ1KSB8IDB4NTB1KTsKICAgIHVbOF0gPSAodWludDhfdCkoKHVbOF0gJiAweDNmdSkgfCAweDgwdSk7CiAgICBzdGF0aWMgY29uc3QgdWludDhfdCBkYXNoX2FmdGVyWzE2XSA9IHsgMCwgMCwgMCwgMSwgMCwgMSwgMCwgMSwgMCwgMSwgMCwgMCwgMCwgMCwgMCwgMCB9OwogICAgdW5zaWduZWQgcCA9IDB1OwogICAgZm9yICh1bnNpZ25lZCBpID0gMDsgaSA8IDE2dTsgKytpKSB7CiAgICAgICAgb3V0W3ArK10gPSBoZXhbKHVbaV0gPj4gNCkgJiAweGZ1XTsKICAgICAgICBvdXRbcCsrXSA9IGhleFt1W2ldICYgMHhmdV07CiAgICAgICAgaWYgKGRhc2hfYWZ0ZXJbaV0pIG91dFtwKytdID0gJy0nOwogICAgfQogICAgb3V0W3BdID0gJ1wwJzsKfQoKI2lmZGVmIF9fY3BsdXNwbHVzCn0KI2VuZGlmCgojZW5kaWYgLyogU0hFTkdfQUxTX0hJRF9DT1JFX0ggKi8K
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+/* Pure-C11 ambient light sensor HID event helpers for macOS CoreBrightness:
+ * millilux-to-lux conversion, report-interval clamping, dispatch filtering,
+ * and built-in display container UUID derivation. Zero kernel dependencies;
+ * host-tested by scripts/check-qsh-als-host.py. */
+#ifndef SHENG_ALS_HID_CORE_H
+#define SHENG_ALS_HID_CORE_H
+
+#include <stdint.h>
+#include <stddef.h>
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+#define SHENG_ALS_HID_USAGE_PAGE_APPLE_VENDOR  0xff00u
+#define SHENG_ALS_HID_USAGE_ALS                0x0004u
+#define SHENG_ALS_HID_EVENT_TYPE_ALS           12u
+#define SHENG_ALS_HID_MAX_LUX                  100000u
+#define SHENG_ALS_HID_DEFAULT_INTERVAL_US      250000u
+#define SHENG_ALS_HID_MIN_INTERVAL_US          50000u
+#define SHENG_ALS_HID_MAX_INTERVAL_US          5000000u
+
+typedef struct {
+    uint32_t report_interval_us;
+    uint32_t last_lux;
+    uint64_t last_dispatch_ms;
+    uint8_t  has_dispatched;
+} ShengAlsHidFilter;
+
+static inline uint32_t sheng_als_mlux_to_lux(uint32_t mlux)
+{
+    const uint64_t rounded = ((uint64_t)mlux + 500ull) / 1000ull;
+    return rounded > SHENG_ALS_HID_MAX_LUX ? SHENG_ALS_HID_MAX_LUX : (uint32_t)rounded;
+}
+
+static inline uint32_t sheng_als_clamp_report_interval_us(uint32_t us)
+{
+    if (us == 0u) return SHENG_ALS_HID_DEFAULT_INTERVAL_US;
+    if (us < SHENG_ALS_HID_MIN_INTERVAL_US) return SHENG_ALS_HID_MIN_INTERVAL_US;
+    if (us > SHENG_ALS_HID_MAX_INTERVAL_US) return SHENG_ALS_HID_MAX_INTERVAL_US;
+    return us;
+}
+
+static inline void sheng_als_hid_filter_init(ShengAlsHidFilter *f, uint32_t interval_us)
+{
+    if (!f) return;
+    f->report_interval_us = sheng_als_clamp_report_interval_us(interval_us);
+    f->last_lux = 0u;
+    f->last_dispatch_ms = 0u;
+    f->has_dispatched = 0u;
+}
+
+static inline void sheng_als_hid_filter_set_interval(ShengAlsHidFilter *f, uint32_t interval_us)
+{
+    if (!f) return;
+    f->report_interval_us = sheng_als_clamp_report_interval_us(interval_us);
+}
+
+/* Returns 1 when a HID ALS event should be dispatched to IOHIDEventService clients:
+ * always on the first valid sample, whenever integer lux changes, or once per report interval. */
+static inline int sheng_als_hid_filter_accept(ShengAlsHidFilter *f, uint32_t lux, uint64_t now_ms)
+{
+    if (!f) return 0;
+    if (lux > SHENG_ALS_HID_MAX_LUX) lux = SHENG_ALS_HID_MAX_LUX;
+    const uint64_t min_ms = (uint64_t)f->report_interval_us / 1000ull;
+    if (!f->has_dispatched ||
+        lux != f->last_lux ||
+        now_ms < f->last_dispatch_ms ||
+        (now_ms - f->last_dispatch_ms) >= min_ms) {
+        f->has_dispatched = 1u;
+        f->last_lux = lux;
+        f->last_dispatch_ms = now_ms;
+        return 1;
+    }
+    return 0;
+}
+
+/* Derives the built-in display container UUID identically to NativeLegacyDisplay::containerID
+ * and NativeHidInput::publishContainerID (FNV-1a of unique-chip-id + "builtin-display-container"). */
+static inline void sheng_als_format_container_uuid(uint64_t seed, char out[37])
+{
+    static const char label[] = "builtin-display-container";
+    static const char hex[] = "0123456789ABCDEF";
+    uint8_t u[16];
+    uint64_t h = 0xcbf29ce484222325ull;
+    for (unsigned i = 0; i < 8u; ++i) {
+        h = (h ^ ((seed >> (8u * i)) & 0xffu)) * 0x100000001b3ull;
+    }
+    for (unsigned half = 0; half < 2u; ++half) {
+        for (unsigned k = 0; label[k]; ++k) {
+            h = (h ^ (uint8_t)label[k]) * 0x100000001b3ull;
+        }
+        h = (h ^ (uint64_t)half) * 0x100000001b3ull;
+        for (unsigned i = 0; i < 8u; ++i) {
+            u[half * 8u + i] = (uint8_t)(h >> (8u * i));
+        }
+    }
+    u[6] = (uint8_t)((u[6] & 0x0fu) | 0x50u);
+    u[8] = (uint8_t)((u[8] & 0x3fu) | 0x80u);
+    static const uint8_t dash_after[16] = { 0, 0, 0, 1, 0, 1, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0 };
+    unsigned p = 0u;
+    for (unsigned i = 0; i < 16u; ++i) {
+        out[p++] = hex[(u[i] >> 4) & 0xfu];
+        out[p++] = hex[u[i] & 0xfu];
+        if (dash_after[i]) out[p++] = '-';
+    }
+    out[p] = '\0';
+}
+
+#ifdef __cplusplus
+}
+#endif
+
+#endif /* SHENG_ALS_HID_CORE_H */

@@ -1,1 +1,158 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEdQTC0yLjAtb25seSAqLwovKiBUaGUgU004NTUwIHZpZGVvIGNsb2NrIGNvbnRyb2xsZXIgc2VxdWVuY2VzIGFnYWluc3QgYSByZWdpc3RlciBtb2RlbDogUExMcyBsb2NrIG9ubHkgYWZ0ZXIgUlVOLCBSQ0cgdXBkYXRlcyBhbmQgcm9vdCBlbmFibGVzCiAqIGNvbXBsZXRlLCBicmFuY2hlcyByZXBvcnQgQ0xLX09GRiBmcm9tIHRoZWlyIGVuYWJsZSBiaXQsIEdEU0NzIHJlcG9ydCBwb3dlci11cCBhbmQgcG93ZXItZG93biBpbiB0aGVpciBDRkcgcmVnaXN0ZXIuICovCiNpbmNsdWRlICJTbTg1NTBWaWRlb0NjLmgiCiNpbmNsdWRlICJTbTg1NTBBcHBzU21tdS5oIgojaW5jbHVkZSA8ZXJybm8uaD4KI2luY2x1ZGUgPGFzc2VydC5oPgojaW5jbHVkZSA8c3RkaW8uaD4KI2luY2x1ZGUgPHN0cmluZy5oPgoKc3RydWN0IG1vZGVsIHsKICAgIHVpbnQzMl90IGdjY1sweDQwMDAwIC8gNF0sIGNjWzB4MTAwMDAgLyA0XTsKICAgIHVuc2lnbmVkIGRlbGF5cywgd3JpdGVzOwogICAgaW50IHN0dWNrX3BsbDsgICAgICAgICAgLyogUExMMCBuZXZlciBsb2NrcyAqLwogICAgdWludDMyX3Qgb3JkZXJbNjRdOyAgICAgLyogdmlkZW9jYyBvZmZzZXRzIHdyaXR0ZW4gdG8gYW4gZW5hYmxlIGJpdCwgaW4gb3JkZXIgKi8KICAgIHVuc2lnbmVkIG9yZGVyZWQ7Cn07CnN0YXRpYyB1aW50MzJfdCAqcmVnKHN0cnVjdCBtb2RlbCAqbSwgZW51bSBzbTg1NTBfdmlkZW9fY2Nfd2luZG93IHcsIHVpbnQzMl90IG9mZnNldCkKewogICAgaWYgKHcgPT0gU204NTUwVmlkZW9HY2MpIHthc3NlcnQob2Zmc2V0ID49IDB4MzAwMDAgJiYgb2Zmc2V0IDwgMHg0MDAwMCk7IHJldHVybiAmbS0+Z2NjW29mZnNldCAvIDRdO30KICAgIGFzc2VydChvZmZzZXQgPCBzaXplb2YgbS0+Y2MpOwogICAgcmV0dXJuICZtLT5jY1tvZmZzZXQgLyA0XTsKfQpzdGF0aWMgdWludDMyX3QgcmQodm9pZCAqcCwgZW51bSBzbTg1NTBfdmlkZW9fY2Nfd2luZG93IHcsIHVpbnQzMl90IG9mZnNldCkKewogICAgc3RydWN0IG1vZGVsICptID0gcDsKICAgIHVpbnQzMl90ICpyID0gcmVnKG0sIHcsIG9mZnNldCk7CiAgICBpZiAodyA9PSBTbTg1NTBWaWRlb0NjKSB7CiAgICAgICAgLyogUExMIE1PREU6IGxvY2sgZGV0ZWN0IGFmdGVyIFJVTiAqLwogICAgICAgIGlmICgob2Zmc2V0ID09IDB4MDAwMCB8fCBvZmZzZXQgPT0gMHgxMDAwKSAmJiAhKG0tPnN0dWNrX3BsbCAmJiBvZmZzZXQgPT0gMCkpIHsKICAgICAgICAgICAgaWYgKG0tPmNjWyhvZmZzZXQgKyA0KSAvIDRdICYgMSkgKnIgfD0gMXUgPDwgMzE7IGVsc2UgKnIgJj0gfigxdSA8PCAzMSk7CiAgICAgICAgfQogICAgICAgIC8qIFJDRyBDTUQ6IHVwZGF0ZSBjb21wbGV0ZXMsIHJvb3QgZm9sbG93cyBST09UX0VOICovCiAgICAgICAgaWYgKG9mZnNldCA9PSAweDgwMDApIHsKICAgICAgICAgICAgKnIgJj0gfjF1OwogICAgICAgICAgICBpZiAoKnIgJiAyKSAqciAmPSB+KDF1IDw8IDMxKTsgZWxzZSAqciB8PSAxdSA8PCAzMTsKICAgICAgICB9CiAgICAgICAgLyogR0RTQyBDRkc6IHBvd2VyIHN0YXRlIGZvbGxvd3MgU1dfQ09MTEFQU0UgKi8KICAgICAgICBpZiAob2Zmc2V0ID09IDB4ODA0YyArIDQgfHwgb2Zmc2V0ID09IDB4ODBhNCArIDQpIHsKICAgICAgICAgICAgY29uc3QgdWludDMyX3QgZ2RzY3IgPSBtLT5jY1sob2Zmc2V0IC0gNCkgLyA0XTsKICAgICAgICAgICAgKnIgPSAoZ2RzY3IgJiAxKSA/ICgxdSA8PCAxNSkgOiAoMXUgPDwgMTYpOwogICAgICAgIH0KICAgIH0KICAgIC8qIGJyYW5jaGVzOiBDTEtfT0ZGIGZvbGxvd3MgdGhlIGVuYWJsZSBiaXQgKi8KICAgIGlmICgodyA9PSBTbTg1NTBWaWRlb0NjICYmIChvZmZzZXQgPT0gMHg4MDY0IHx8IG9mZnNldCA9PSAweDgwYjgpKSB8fCAodyA9PSBTbTg1NTBWaWRlb0djYyAmJiBvZmZzZXQgPT0gMHgzMjAxOCkpIHsKICAgICAgICBpZiAoKnIgJiAxKSAqciAmPSB+KDF1IDw8IDMxKTsgZWxzZSAqciB8PSAxdSA8PCAzMTsKICAgIH0KICAgIHJldHVybiAqcjsKfQpzdGF0aWMgdm9pZCB3cih2b2lkICpwLCBlbnVtIHNtODU1MF92aWRlb19jY193aW5kb3cgdywgdWludDMyX3Qgb2Zmc2V0LCB1aW50MzJfdCB2YWx1ZSkKewogICAgc3RydWN0IG1vZGVsICptID0gcDsKICAgIHVpbnQzMl90ICpyID0gcmVnKG0sIHcsIG9mZnNldCk7CiAgICBpZiAodyA9PSBTbTg1NTBWaWRlb0NjICYmIChvZmZzZXQgPT0gMHg4MDY0IHx8IG9mZnNldCA9PSAweDgwYjggfHwgb2Zmc2V0ID09IDB4ODA0YyB8fCBvZmZzZXQgPT0gMHg4MGE0KSAmJiBtLT5vcmRlcmVkIDwgNjQpCiAgICAgICAgbS0+b3JkZXJbbS0+b3JkZXJlZCsrXSA9IG9mZnNldCB8ICh2YWx1ZSAmIDEpIDw8IDMxOwogICAgKnIgPSB2YWx1ZTsKICAgIG0tPndyaXRlcysrOwp9CnN0YXRpYyB2b2lkIGRlbGF5KHZvaWQgKnAsIHVuc2lnbmVkIHVzKSB7c3RydWN0IG1vZGVsICptID0gcDsgbS0+ZGVsYXlzICs9IHVzO30KCnN0YXRpYyB2b2lkIGNoZWNrX3Bvd2VyX29uKHZvaWQpCnsKICAgIHN0YXRpYyBzdHJ1Y3QgbW9kZWwgbTsKICAgIG1lbXNldCgmbSwgMCwgc2l6ZW9mIG0pOwogICAgbS5jY1sweDgwNGMgLyA0XSA9IDE7ICAgLyogYm90aCBkb21haW5zIGNvbGxhcHNlZCBhdCByZXNldCAqLwogICAgbS5jY1sweDgwYTQgLyA0XSA9IDE7CiAgICBtLmNjWzB4ODBjNCAvIDRdID0gMjsgICAvKiBoYXJkd2FyZSBkaXZpZGVyczogLzMgYW5kIC8yICovCiAgICBtLmNjWzB4ODA3MCAvIDRdID0gMTsKICAgIHN0cnVjdCBzbTg1NTBfdmlkZW9fY2NfaW8gaW8gPSB7Jm0sIHJkLCB3ciwgZGVsYXl9OwogICAgc3RydWN0IHNtODU1MF92aWRlb19jY19zdGF0ZSBzID0gezB9OwogICAgYXNzZXJ0KCFzbTg1NTBfdmlkZW9fY2NfY29uZmlndXJlKCZpbywgJnMsIDEwMDAwMDAwMDB1KSk7ICAgLyogbm90IGEgdGFibGUgcmF0ZSAqLwogICAgYXNzZXJ0KHNtODU1MF92aWRlb19jY19jb25maWd1cmUoJmlvLCAmcywgMTMzMjAwMDAwMHUpKTsKICAgIC8qIFBMTDA6IEwgNjkgd2l0aCBib3RoIGNhbGlicmF0aW9uIGZpZWxkcywgYWxwaGEgMC4zNzUgaW4gMTYgYml0czsgUExMMSBhdCAxMDUwIE1IeiBhcyBtYWlubGluZSdzIGNvbmZpZyAqLwogICAgYXNzZXJ0KG0uY2NbMHgwMDEwIC8gNF0gPT0gKDB4NDV1IHwgMHg0NHUgPDwgMTYgfCAweDQ0dSA8PCAyNCkpOwogICAgYXNzZXJ0KG0uY2NbMHgwMDE0IC8gNF0gPT0gMHg2MDAwKTsKICAgIGFzc2VydChtLmNjWzB4MTAxMCAvIDRdID09ICgweDM2dSB8IDB4NDR1IDw8IDE2IHwgMHg0NHUgPDwgMjQpICYmIG0uY2NbMHgxMDE0IC8gNF0gPT0gMHhiMDAwKTsKICAgIGFzc2VydChtLmNjWzB4MDAyMCAvIDRdID09IDB4MjA0ODU2OTkgJiYgbS5jY1sweDAwMzggLyA0XSA9PSAweDM0ICYmIG0uY2NbMHgwMDFjIC8gNF0gPT0gNSk7CiAgICBhc3NlcnQoKG0uY2NbMHgwMDAwIC8gNF0gJiA1KSA9PSA0ICYmIG0uY2NbMHgwMDA0IC8gNF0gPT0gMCk7ICAgLyogcmVzZXQgcmVsZWFzZWQsIG91dHB1dCBvZmYsIHN0YW5kYnkgKi8KICAgIGFzc2VydCgobS5nY2NbMHgzMjAwNCAvIDRdICYgMSkgJiYgKG0uZ2NjWzB4MzIwMzAgLyA0XSAmIDEpKTsKICAgIGFzc2VydCgobS5jY1sweDgwZjQgLyA0XSAmIDEpICYmIChtLmNjWzB4ODEyNCAvIDRdICYgMSkgJiYgKG0uY2NbMHg4MTQwIC8gNF0gJiAxKSk7CiAgICBhc3NlcnQoKG0uY2NbMHg4MDRjIC8gNF0gJiAweGZmZjAwNikgPT0gKDJ1IDw8IDIwIHwgMnUgPDwgMTYgfCA2dSA8PCAxMikpOwogICAgYXNzZXJ0KHMubXZzMF9kaXYgPT0gMyAmJiBzLm12czBjX2RpdiA9PSAyKTsKCiAgICBhc3NlcnQoIXNtODU1MF92aWRlb19jY19oYXJkd2FyZV9vbigmaW8sICZzKSk7ICAgLyogdGhlIGNvbnRyb2xsZXIgZmlyc3QgKi8KICAgIG0ub3JkZXJlZCA9IDA7CiAgICBhc3NlcnQoc204NTUwX3ZpZGVvX2NjX2NvbnRyb2xsZXJfb24oJmlvLCAmcykpOwogICAgYXNzZXJ0KChtLmNjWzB4MDAwMCAvIDRdICYgMSkgJiYgbS5jY1sweDAwMDQgLyA0XSA9PSAxICYmIChtLmNjWzB4MDAxOCAvIDRdICYgNykgPT0gNyk7CiAgICBhc3NlcnQoKG0uY2NbMHg4MDA0IC8gNF0gJiAweDcxZikgPT0gKDF1IDw8IDggfCAxdSkpOyAgICAvKiBQTEwwLCBwcmUtZGl2aWRlciAxICovCiAgICBhc3NlcnQoIShtLmNjWzB4ODAwMCAvIDRdICYgMikpOyAgICAgICAgICAgICAgICAgICAgICAgICAgLyogZm9yY2UgZW5hYmxlIHJlbGVhc2VkICovCiAgICBhc3NlcnQoKG0uZ2NjWzB4MzIwMTggLyA0XSAmIDUpID09IDEpOyAgICAgICAgICAgICAgICAgICAgLyogQVhJIG9uLCByZXNldCByZWxlYXNlZCAqLwogICAgYXNzZXJ0KHNtODU1MF92aWRlb19jY19oYXJkd2FyZV9vbigmaW8sICZzKSk7CiAgICAvKiBNVlMwQyBkb21haW4gcG93ZXJlZCAoY29sbGFwc2UgY2xlYXJlZCwgdGhlbiByZXRlbnRpb24pLCB0aGVuIGl0cyBjbG9jayAqLwogICAgYXNzZXJ0KG0ub3JkZXJbMF0gPT0gMHg4MDRjdSAmJiBtLm9yZGVyWzFdID09IDB4ODA0Y3UgJiYgbS5vcmRlclsyXSA9PSAoMHg4MDY0dSB8IDF1IDw8IDMxKSk7CiAgICBhc3NlcnQoc204NTUwX3ZpZGVvX2NjX2hhcmR3YXJlX21vZGUoJmlvLCAmcywgdHJ1ZSkgJiYgKG0uY2NbMHg4MGE0IC8gNF0gJiAyKSk7CiAgICBzbTg1NTBfdmlkZW9fY2NfY29udHJvbGxlcl9vZmYoJmlvLCAmcyk7CiAgICBhc3NlcnQocy5jb250cm9sbGVyX29uKTsgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8qIHRoZSBjb3JlIHN0YXlzIG9uIHdoaWxlIHRoZSBoYXJkd2FyZSBpcyAqLwogICAgc204NTUwX3ZpZGVvX2NjX2hhcmR3YXJlX29mZigmaW8sICZzKTsKICAgIGFzc2VydCghKG0uY2NbMHg4MGE0IC8gNF0gJiAyKSAmJiAobS5jY1sweDgwYTQgLyA0XSAmIDEpICYmICFzLmhhcmR3YXJlX29uKTsKICAgIHNtODU1MF92aWRlb19jY19jb250cm9sbGVyX29mZigmaW8sICZzKTsKICAgIGFzc2VydCghcy5jb250cm9sbGVyX29uICYmIChtLmNjWzB4ODA0YyAvIDRdICYgMSkgJiYgIShtLmNjWzB4MDAwMCAvIDRdICYgMSkgJiYgKG0uY2NbMHg4MDA0IC8gNF0gJiAweDcxZikgPT0gMCk7CiAgICBwcmludGYoInZpZGVvIGNsb2NrczogY29uZmlndXJlLCBjb250cm9sbGVyIGFuZCBjb3JlIG9uLCBoYXJkd2FyZSBtb2RlLCBvZmY6IG9rICgldSB3cml0ZXMsICV1IHVzKVxuIiwgbS53cml0ZXMsIG0uZGVsYXlzKTsKfQoKc3RhdGljIHZvaWQgY2hlY2tfcGxsX3RpbWVvdXQodm9pZCkKewogICAgc3RhdGljIHN0cnVjdCBtb2RlbCBtOwogICAgbWVtc2V0KCZtLCAwLCBzaXplb2YgbSk7CiAgICBtLnN0dWNrX3BsbCA9IDE7CiAgICBtLmNjWzB4ODA0YyAvIDRdID0gMTsKICAgIHN0cnVjdCBzbTg1NTBfdmlkZW9fY2NfaW8gaW8gPSB7Jm0sIHJkLCB3ciwgZGVsYXl9OwogICAgc3RydWN0IHNtODU1MF92aWRlb19jY19zdGF0ZSBzID0gezB9OwogICAgYXNzZXJ0KHNtODU1MF92aWRlb19jY19jb25maWd1cmUoJmlvLCAmcywgMTMzMjAwMDAwMHUpKTsKICAgIGFzc2VydCghc204NTUwX3ZpZGVvX2NjX2NvbnRyb2xsZXJfb24oJmlvLCAmcykpOwogICAgYXNzZXJ0KHMuZmFpbGVkX3N0ZXAgPT0gU204NTUwVmlkZW9TdGVwUGxsMExvY2sgJiYgIXMuY29udHJvbGxlcl9vbik7CiAgICBwcmludGYoInZpZGVvIGNsb2NrczogYSBQTEwgdGhhdCBuZXZlciBsb2NrcyBmYWlscyB0aGUgY29udHJvbGxlcjogb2tcbiIpOwp9CgovKiBUaGUgYXBwcyBTTU1VIGRvbWFpbjogYSBiYW5rIG5vIHN0cmVhbSB1c2VzIGFuZCB0aGUgZmlybXdhcmUgbGVmdCB1bmNvbmZpZ3VyZWQsIGFuIEFTSUQgbm8gZW5hYmxlZCBiYW5rIGhvbGRzLCBvbmUgZnJlZSBzbG90IHBlcgogKiBTSUQ7IGEgU0lEIGFscmVhZHkgcm91dGVkIGlzIHJlZnVzZWQ7IHJvdXRlIGFuZCB1bnJvdXRlLiAqLwpzdGF0aWMgdWludDMyX3Qgc21tdVsweGQwMDAwIC8gNF07CnN0YXRpYyB1aW50MzJfdCBzcmQodm9pZCAqYywgdWludDMyX3Qgbykgeyh2b2lkKWM7IGFzc2VydChvIDwgc2l6ZW9mIHNtbXUpOyByZXR1cm4gc21tdVtvIC8gNF07fQpzdGF0aWMgdm9pZCBzd3Iodm9pZCAqYywgdWludDMyX3QgbywgdWludDMyX3Qgdikgeyh2b2lkKWM7IGFzc2VydChvIDwgc2l6ZW9mIHNtbXUpOyBzbW11W28gLyA0XSA9IHY7fQpzdGF0aWMgdm9pZCBjaGVja19zbW11KHZvaWQpCnsKICAgIG1lbXNldChzbW11LCAwLCBzaXplb2Ygc21tdSk7CiAgICBzbW11WzBdID0gMXUgPDwgMTA7ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvKiBzQ1IwOiBlbmFibGVkLCB1bm1hdGNoZWQgc3RyZWFtcyBmYXVsdCAqLwogICAgc21tdVsweDIwIC8gNF0gPSAoMXUgPDwgMzApIHwgKDF1IDw8IDI3KSB8IDE2OyAgICAgIC8qIDE2IHN0cmVhbS1tYXRjaCBncm91cHMgKi8KICAgIHNtbXVbMHgyNCAvIDRdID0gKDN1IDw8IDI4KSB8IDg7ICAgICAgICAgICAgICAgICAgICAgLyogMTYgcmVnaXN0ZXIgcGFnZXMsIDggYmFua3MgKi8KICAgIHNtbXVbMHgyOCAvIDRdID0gMXUgPDwgMTI7CiAgICBjb25zdCB1bnNpZ25lZCBwYWdlcyA9IDE2OwogICAgc21tdVsweDgwMCAvIDRdID0gMHg4MDAwMDA0MHU7IHNtbXVbMHhjMDAgLyA0XSA9IDE7ICAvKiBVU0IncyBzdHJlYW0gb24gYmFuayAxICovCiAgICBzbW11WzB4ODA0IC8gNF0gPSAweDgwMDAwMTAwdTsgc21tdVsweGMwNCAvIDRdID0gNzsgIC8qIGEgYnlwYXNzIHN0cmVhbSBvbiB0aGUgbGFzdCBiYW5rICovCiAgICBzbW11WzB4MTAwMCAvIDQgKyAyXSA9IDB4MWYzMDA7ICAgICAgICAgICAgICAgICAgICAgIC8qIGJhbmsgMiBjb25maWd1cmVkIGJ5IGZpcm13YXJlICovCiAgICBzbW11WyhwYWdlcyArIDMpICogMTAyNF0gPSAxOyAgICAgICAgICAgICAgICAgICAgICAgIC8qIGJhbmsgMyBlbmFibGVkICovCiAgICBzbW11WyhwYWdlcyArIDMpICogMTAyNCArIDB4MjQgLyA0XSA9IDF1IDw8IDE2OyAgICAgIC8qIGhvbGRpbmcgQVNJRCAxICovCiAgICBzdHJ1Y3Qgc204NTUwX2FwcHNfc21tdV9pbyBpbyA9IHtOVUxMLCBzcmQsIHN3cn07CiAgICBzdHJ1Y3Qgc204NTUwX2FwcHNfc21tdV9kb21haW4gZDsKICAgIGNvbnN0IHVpbnQxNl90IHNpZHNbMl0gPSB7MHgxOTQwLCAweDE5NDd9OwogICAgYXNzZXJ0KCFzbTg1NTBfYXBwc19zbW11X3BpY2soJmlvLCBzaWRzLCAyLCAmZCkpOwogICAgYXNzZXJ0KGQuYmFuayA9PSA0ICYmIGQuYXNpZCA9PSAyICYmIGQuc2xvdHNbMF0gPT0gMiAmJiBkLnNsb3RzWzFdID09IDMgJiYgZC5jb3VudCA9PSAyICYmIGQucGFnZXMgPT0gcGFnZXMpOwogICAgYXNzZXJ0KCFzbTg1NTBfYXBwc19zbW11X3JvdXRlKCZpbywgJmQpICYmIGQucm91dGVkKTsKICAgIGFzc2VydChzbW11WzB4YzA4IC8gNF0gPT0gNCAmJiBzbW11WzB4ODA4IC8gNF0gPT0gMHg4MDAwMTk0MHUgJiYgc21tdVsweGMwYyAvIDRdID09IDQgJiYgc21tdVsweDgwYyAvIDRdID09IDB4ODAwMDE5NDd1KTsKICAgIHN0cnVjdCBzbTg1NTBfYXBwc19zbW11X2RvbWFpbiBhZ2FpbjsKICAgIGFzc2VydChzbTg1NTBfYXBwc19zbW11X3BpY2soJmlvLCBzaWRzLCAyLCAmYWdhaW4pID09IC1FQlVTWSk7CiAgICBzbTg1NTBfYXBwc19zbW11X3Vucm91dGUoJmlvLCAmZCk7CiAgICBhc3NlcnQoc21tdVsweDgwOCAvIDRdID09IDAgJiYgc21tdVsweGMwOCAvIDRdID09ICgydSA8PCAxNikgJiYgIWQucm91dGVkKTsKICAgIHNtbXVbMF0gPSAxOyAgIC8qIHRoZSBTTU1VIGluIGNsaWVudCBieXBhc3M6IG5vdCBkcml2ZW4gKi8KICAgIGFzc2VydChzbTg1NTBfYXBwc19zbW11X3BpY2soJmlvLCBzaWRzLCAyLCAmYWdhaW4pID09IC1FTk9UU1VQKTsKICAgIHByaW50ZigiYXBwcyBTTU1VOiBiYW5rLCBBU0lEIGFuZCBzbG90cyBwaWNrZWQsIHJvdXRlZCwgcmVmdXNlZCB3aGVuIHRha2VuLCB1bnJvdXRlZDogb2tcbiIpOwp9CgppbnQgbWFpbih2b2lkKQp7CiAgICBjaGVja19wb3dlcl9vbigpOwogICAgY2hlY2tfcGxsX3RpbWVvdXQoKTsKICAgIGNoZWNrX3NtbXUoKTsKICAgIHJldHVybiAwOwp9Cg==
+/* SPDX-License-Identifier: GPL-2.0-only */
+/* The SM8550 video clock controller sequences against a register model: PLLs lock only after RUN, RCG updates and root enables
+ * complete, branches report CLK_OFF from their enable bit, GDSCs report power-up and power-down in their CFG register. */
+#include "Sm8550VideoCc.h"
+#include "Sm8550AppsSmmu.h"
+#include <errno.h>
+#include <assert.h>
+#include <stdio.h>
+#include <string.h>
+
+struct model {
+    uint32_t gcc[0x40000 / 4], cc[0x10000 / 4];
+    unsigned delays, writes;
+    int stuck_pll;          /* PLL0 never locks */
+    uint32_t order[64];     /* videocc offsets written to an enable bit, in order */
+    unsigned ordered;
+};
+static uint32_t *reg(struct model *m, enum sm8550_video_cc_window w, uint32_t offset)
+{
+    if (w == Sm8550VideoGcc) {assert(offset >= 0x30000 && offset < 0x40000); return &m->gcc[offset / 4];}
+    assert(offset < sizeof m->cc);
+    return &m->cc[offset / 4];
+}
+static uint32_t rd(void *p, enum sm8550_video_cc_window w, uint32_t offset)
+{
+    struct model *m = p;
+    uint32_t *r = reg(m, w, offset);
+    if (w == Sm8550VideoCc) {
+        /* PLL MODE: lock detect after RUN */
+        if ((offset == 0x0000 || offset == 0x1000) && !(m->stuck_pll && offset == 0)) {
+            if (m->cc[(offset + 4) / 4] & 1) *r |= 1u << 31; else *r &= ~(1u << 31);
+        }
+        /* RCG CMD: update completes, root follows ROOT_EN */
+        if (offset == 0x8000) {
+            *r &= ~1u;
+            if (*r & 2) *r &= ~(1u << 31); else *r |= 1u << 31;
+        }
+        /* GDSC CFG: power state follows SW_COLLAPSE */
+        if (offset == 0x804c + 4 || offset == 0x80a4 + 4) {
+            const uint32_t gdscr = m->cc[(offset - 4) / 4];
+            *r = (gdscr & 1) ? (1u << 15) : (1u << 16);
+        }
+    }
+    /* branches: CLK_OFF follows the enable bit */
+    if ((w == Sm8550VideoCc && (offset == 0x8064 || offset == 0x80b8)) || (w == Sm8550VideoGcc && offset == 0x32018)) {
+        if (*r & 1) *r &= ~(1u << 31); else *r |= 1u << 31;
+    }
+    return *r;
+}
+static void wr(void *p, enum sm8550_video_cc_window w, uint32_t offset, uint32_t value)
+{
+    struct model *m = p;
+    uint32_t *r = reg(m, w, offset);
+    if (w == Sm8550VideoCc && (offset == 0x8064 || offset == 0x80b8 || offset == 0x804c || offset == 0x80a4) && m->ordered < 64)
+        m->order[m->ordered++] = offset | (value & 1) << 31;
+    *r = value;
+    m->writes++;
+}
+static void delay(void *p, unsigned us) {struct model *m = p; m->delays += us;}
+
+static void check_power_on(void)
+{
+    static struct model m;
+    memset(&m, 0, sizeof m);
+    m.cc[0x804c / 4] = 1;   /* both domains collapsed at reset */
+    m.cc[0x80a4 / 4] = 1;
+    m.cc[0x80c4 / 4] = 2;   /* hardware dividers: /3 and /2 */
+    m.cc[0x8070 / 4] = 1;
+    struct sm8550_video_cc_io io = {&m, rd, wr, delay};
+    struct sm8550_video_cc_state s = {0};
+    assert(!sm8550_video_cc_configure(&io, &s, 1000000000u));   /* not a table rate */
+    assert(sm8550_video_cc_configure(&io, &s, 1332000000u));
+    /* PLL0: L 69 with both calibration fields, alpha 0.375 in 16 bits; PLL1 at 1050 MHz as mainline's config */
+    assert(m.cc[0x0010 / 4] == (0x45u | 0x44u << 16 | 0x44u << 24));
+    assert(m.cc[0x0014 / 4] == 0x6000);
+    assert(m.cc[0x1010 / 4] == (0x36u | 0x44u << 16 | 0x44u << 24) && m.cc[0x1014 / 4] == 0xb000);
+    assert(m.cc[0x0020 / 4] == 0x20485699 && m.cc[0x0038 / 4] == 0x34 && m.cc[0x001c / 4] == 5);
+    assert((m.cc[0x0000 / 4] & 5) == 4 && m.cc[0x0004 / 4] == 0);   /* reset released, output off, standby */
+    assert((m.gcc[0x32004 / 4] & 1) && (m.gcc[0x32030 / 4] & 1));
+    assert((m.cc[0x80f4 / 4] & 1) && (m.cc[0x8124 / 4] & 1) && (m.cc[0x8140 / 4] & 1));
+    assert((m.cc[0x804c / 4] & 0xfff006) == (2u << 20 | 2u << 16 | 6u << 12));
+    assert(s.mvs0_div == 3 && s.mvs0c_div == 2);
+
+    assert(!sm8550_video_cc_hardware_on(&io, &s));   /* the controller first */
+    m.ordered = 0;
+    assert(sm8550_video_cc_controller_on(&io, &s));
+    assert((m.cc[0x0000 / 4] & 1) && m.cc[0x0004 / 4] == 1 && (m.cc[0x0018 / 4] & 7) == 7);
+    assert((m.cc[0x8004 / 4] & 0x71f) == (1u << 8 | 1u));    /* PLL0, pre-divider 1 */
+    assert(!(m.cc[0x8000 / 4] & 2));                          /* force enable released */
+    assert((m.gcc[0x32018 / 4] & 5) == 1);                    /* AXI on, reset released */
+    assert(sm8550_video_cc_hardware_on(&io, &s));
+    /* MVS0C domain powered (collapse cleared, then retention), then its clock */
+    assert(m.order[0] == 0x804cu && m.order[1] == 0x804cu && m.order[2] == (0x8064u | 1u << 31));
+    assert(sm8550_video_cc_hardware_mode(&io, &s, true) && (m.cc[0x80a4 / 4] & 2));
+    sm8550_video_cc_controller_off(&io, &s);
+    assert(s.controller_on);                                   /* the core stays on while the hardware is */
+    sm8550_video_cc_hardware_off(&io, &s);
+    assert(!(m.cc[0x80a4 / 4] & 2) && (m.cc[0x80a4 / 4] & 1) && !s.hardware_on);
+    sm8550_video_cc_controller_off(&io, &s);
+    assert(!s.controller_on && (m.cc[0x804c / 4] & 1) && !(m.cc[0x0000 / 4] & 1) && (m.cc[0x8004 / 4] & 0x71f) == 0);
+    printf("video clocks: configure, controller and core on, hardware mode, off: ok (%u writes, %u us)\n", m.writes, m.delays);
+}
+
+static void check_pll_timeout(void)
+{
+    static struct model m;
+    memset(&m, 0, sizeof m);
+    m.stuck_pll = 1;
+    m.cc[0x804c / 4] = 1;
+    struct sm8550_video_cc_io io = {&m, rd, wr, delay};
+    struct sm8550_video_cc_state s = {0};
+    assert(sm8550_video_cc_configure(&io, &s, 1332000000u));
+    assert(!sm8550_video_cc_controller_on(&io, &s));
+    assert(s.failed_step == Sm8550VideoStepPll0Lock && !s.controller_on);
+    printf("video clocks: a PLL that never locks fails the controller: ok\n");
+}
+
+/* The apps SMMU domain: a bank no stream uses and the firmware left unconfigured, an ASID no enabled bank holds, one free slot per
+ * SID; a SID already routed is refused; route and unroute. */
+static uint32_t smmu[0xd0000 / 4];
+static uint32_t srd(void *c, uint32_t o) {(void)c; assert(o < sizeof smmu); return smmu[o / 4];}
+static void swr(void *c, uint32_t o, uint32_t v) {(void)c; assert(o < sizeof smmu); smmu[o / 4] = v;}
+static void check_smmu(void)
+{
+    memset(smmu, 0, sizeof smmu);
+    smmu[0] = 1u << 10;                                   /* sCR0: enabled, unmatched streams fault */
+    smmu[0x20 / 4] = (1u << 30) | (1u << 27) | 16;      /* 16 stream-match groups */
+    smmu[0x24 / 4] = (3u << 28) | 8;                     /* 16 register pages, 8 banks */
+    smmu[0x28 / 4] = 1u << 12;
+    const unsigned pages = 16;
+    smmu[0x800 / 4] = 0x80000040u; smmu[0xc00 / 4] = 1;  /* USB's stream on bank 1 */
+    smmu[0x804 / 4] = 0x80000100u; smmu[0xc04 / 4] = 7;  /* a bypass stream on the last bank */
+    smmu[0x1000 / 4 + 2] = 0x1f300;                      /* bank 2 configured by firmware */
+    smmu[(pages + 3) * 1024] = 1;                        /* bank 3 enabled */
+    smmu[(pages + 3) * 1024 + 0x24 / 4] = 1u << 16;      /* holding ASID 1 */
+    struct sm8550_apps_smmu_io io = {NULL, srd, swr};
+    struct sm8550_apps_smmu_domain d;
+    const uint16_t sids[2] = {0x1940, 0x1947};
+    assert(!sm8550_apps_smmu_pick(&io, sids, 2, &d));
+    assert(d.bank == 4 && d.asid == 2 && d.slots[0] == 2 && d.slots[1] == 3 && d.count == 2 && d.pages == pages);
+    assert(!sm8550_apps_smmu_route(&io, &d) && d.routed);
+    assert(smmu[0xc08 / 4] == 4 && smmu[0x808 / 4] == 0x80001940u && smmu[0xc0c / 4] == 4 && smmu[0x80c / 4] == 0x80001947u);
+    struct sm8550_apps_smmu_domain again;
+    assert(sm8550_apps_smmu_pick(&io, sids, 2, &again) == -EBUSY);
+    sm8550_apps_smmu_unroute(&io, &d);
+    assert(smmu[0x808 / 4] == 0 && smmu[0xc08 / 4] == (2u << 16) && !d.routed);
+    smmu[0] = 1;   /* the SMMU in client bypass: not driven */
+    assert(sm8550_apps_smmu_pick(&io, sids, 2, &again) == -ENOTSUP);
+    printf("apps SMMU: bank, ASID and slots picked, routed, refused when taken, unrouted: ok\n");
+}
+
+int main(void)
+{
+    check_power_on();
+    check_pll_timeout();
+    check_smmu();
+    return 0;
+}

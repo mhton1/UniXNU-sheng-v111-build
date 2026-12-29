@@ -1,1 +1,72 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJCdWlsZCBhIGZhc3Rib290LWJvb3Qtb25seSBMaW51eCByZWZlcmVuY2UgaW1hZ2UgZm9yIHRoZSBHUFU6IHRoZSBwcmVidWlsdCBzaGVuZyBrZXJuZWwgKGlhbmNoYi9zbTg1NTAtbWFpbmxpbmUgcmVsZWFzZSBhc3NldApib290X3NoZW5nX3NpbmdsZWJvb3QuaW1nLCBrZXJuZWwgYW5kIGFwcGVuZGVkIERUQiByZXVzZWQgYnl0ZSBmb3IgYnl0ZSkgcGx1cyBhIG5ldyBpbml0cmFtZnMgaG9sZGluZyBidXN5Ym94LCB0aGUgbXNtLXJlZiByZXBsYXkgcHJvZ3JhbSwKdGhlIGluaXQgc2NyaXB0IG5leHQgdG8gdGhpcyBmaWxlIGFuZCB0aGUgdGhyZWUgR1BVIGZpcm13YXJlIGZpbGVzLiBUaGUgY29tbWFuZCBsaW5lIGRyb3BzIHJvb3Q9UEFSVExBQkVMPXVzZXJkYXRhLCBzbyBub3RoaW5nIG9uIFVGUyBpcwptb3VudGVkLiBJbnB1dHMgYW5kIG91dHB1dCBzdGF5IG91dHNpZGUgR2l0OyB0aGUgb3V0cHV0IGlzIGZvciBgZmFzdGJvb3QgYm9vdGAgb25seSwgbmV2ZXIgZm9yIGZsYXNoaW5nLgoKdXNhZ2U6IGJ1aWxkLWxpbnV4LXJlZi1ib290LnB5IC0tYm9vdCBib290X3NoZW5nX3NpbmdsZWJvb3QuaW1nIC0tYnVzeWJveCBidXN5Ym94IC0tbXNtLXJlZiBtc20tcmVmIC0tZmlybXdhcmUgRElSIC0tb3V0IGxpbnV4LXJlZi5pbWcKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgWy0tbW9kdWxlIHgua28gLi4uXSBbLS1pbml0cmQtb3V0IGluaXRyZC5nel0KTW9kdWxlcyAoZnJvbSB0aGUgc2FtZSByZWxlYXNlJ3MgbGludXgteGlhb21pLXNoZW5nLmRlYiwgZS5nLiBncGlvLXNoYXJlZC1wcm94eS5rbywgd2hpY2ggdGhlIHBhbmVsJ3MgYmFja2xpZ2h0IG5lZWRzKSBhcmUgbG9hZGVkIGJ5IGluaXQuCi0taW5pdHJkLW91dCBhbHNvIHdyaXRlcyB0aGUgaW5pdHJhbWZzIGFsb25lLCBmb3Iga2V4ZWNfZmlsZV9sb2FkIGZyb20gYSBydW5uaW5nIHJlZmVyZW5jZSBzZXNzaW9uLiBESVIgaG9sZHMgcWNvbS9hNzQwX3NxZS5mdywgcWNvbS9nbXVfZ2VuNzAyMDAuYmluIGFuZCBxY29tL3NtODU1MC9zaGVuZy9hNzQwX3phcC5tYm4uIiIiCmltcG9ydCBhcmdwYXJzZQppbXBvcnQgZ3ppcAppbXBvcnQgaGFzaGxpYgppbXBvcnQgc3RydWN0CmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKSEVSRSA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnQKRklSTVdBUkUgPSAoJ3Fjb20vYTc0MF9zcWUuZncnLCAncWNvbS9nbXVfZ2VuNzAyMDAuYmluJywgJ3Fjb20vc204NTUwL3NoZW5nL2E3NDBfemFwLm1ibicpCiMgc2VwYXJhdGVfZ3B1X2ttcyBnaXZlcyB0aGUgR1BVIGl0cyBvd24gRFJNIGRldmljZSwgc28gdGhlIHJlbmRlciBub2RlIGRvZXMgbm90IHdhaXQgZm9yIGV2ZXJ5IGRpc3BsYXkgY29tcG9uZW50ICh0aGUgRGlzcGxheVBvcnQKIyBjb250cm9sbGVyIHdhaXRzIGZvciBwbWljX2dsaW5rLCB3aGljaCBuZWVkcyB0aGUgQURTUDsgbm9uZSBvZiB0aGF0IHJ1bnMgaGVyZSkuIEFCTCBwdXRzIHRoaXMgdGV4dCBpbiBmcm9udCBvZiBpdHMgb3duIGFyZ3VtZW50cy4KQ01ETElORSA9IGInbXNtLnNlcGFyYXRlX2dwdV9rbXM9MSByZGluaXQ9L2luaXQgY29uc29sZT10dHkwIGxvZ2xldmVsPTQgY29uc29sZWJsYW5rPTAnCgoKZGVmIGNwaW8oZW50cmllcyk6CiAgICAiIiJuZXdjIGFyY2hpdmU7IGVudHJpZXMgYXJlIChwYXRoLCBtb2RlLCBkYXRhKSB3aXRoIGRpcmVjdG9yaWVzIGZpcnN0LiIiIgogICAgb3V0ID0gYnl0ZWFycmF5KCkKICAgIGZvciBpbm8sIChuYW1lLCBtb2RlLCBkYXRhKSBpbiBlbnVtZXJhdGUoZW50cmllcyArIFsoJ1RSQUlMRVIhISEnLCAwLCBiJycpXSwgMSk6CiAgICAgICAgcGF0aCA9IG5hbWUuZW5jb2RlKCkgKyBiJ1wwJwogICAgICAgIG91dCArPSBiJzA3MDcwMScgKyBiJycuam9pbihiJyUwOHgnICUgdiBmb3IgdiBpbiAoaW5vLCBtb2RlLCAwLCAwLCAxLCAwLCBsZW4oZGF0YSksIDAsIDAsIDAsIDAsIGxlbihwYXRoKSwgMCkpICsgcGF0aAogICAgICAgIG91dCArPSBiJ1wwJyAqICgtbGVuKG91dCkgJSA0KSArIGRhdGEKICAgICAgICBvdXQgKz0gYidcMCcgKiAoLWxlbihvdXQpICUgNCkKICAgIHJldHVybiBieXRlcyhvdXQpCgoKZGVmIG1haW4oKToKICAgIGFwID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoKQogICAgZm9yIG5hbWUgaW4gKCdib290JywgJ2J1c3lib3gnLCAnbXNtLXJlZicsICdmaXJtd2FyZScsICdvdXQnKToKICAgICAgICBhcC5hZGRfYXJndW1lbnQoJy0tJyArIG5hbWUsIHJlcXVpcmVkPVRydWUsIHR5cGU9UGF0aCkKICAgIGFwLmFkZF9hcmd1bWVudCgnLS1tb2R1bGUnLCBhY3Rpb249J2FwcGVuZCcsIGRlZmF1bHQ9W10sIHR5cGU9UGF0aCkKICAgIGFwLmFkZF9hcmd1bWVudCgnLS1pbml0cmQtb3V0JywgdHlwZT1QYXRoKQogICAgYSA9IGFwLnBhcnNlX2FyZ3MoKQogICAgYm9vdCA9IGEuYm9vdC5yZWFkX2J5dGVzKCkKICAgIGlmIGJvb3RbOjhdICE9IGInQU5EUk9JRCEnOgogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoJ25vdCBhbiBBbmRyb2lkIGJvb3QgaW1hZ2UnKQogICAga2VybmVsX3NpemUsIGtlcm5lbF9hZGRyLCByYW1kaXNrX3NpemUsIHJhbWRpc2tfYWRkciwgc2Vjb25kX3NpemUsIHNlY29uZF9hZGRyLCB0YWdzLCBwYWdlLCB2ZXJzaW9uLCBvc192ZXJzaW9uID0gc3RydWN0LnVucGFja19mcm9tKCc8MTBJJywgYm9vdCwgOCkKICAgIGlmIHZlcnNpb24gbm90IGluICgwLCA0KSBvciByYW1kaXNrX3NpemUgb3Igc2Vjb25kX3NpemU6CiAgICAgICAgcmFpc2UgU3lzdGVtRXhpdCgnZXhwZWN0ZWQgYSBoZWFkZXIgdjAgb3IgdjQgcmVsZWFzZSBpbWFnZSB3aXRob3V0IHJhbWRpc2snKQogICAga2VybmVsID0gYm9vdFtwYWdlOnBhZ2UgKyBrZXJuZWxfc2l6ZV0KCiAgICBkaXJzID0gWydiaW4nLCAnZGV2JywgJ3Byb2MnLCAnc3lzJywgJ3J1bicsICd0bXAnLCAnbGliJywgJ2xpYi9maXJtd2FyZScsICdsaWIvZmlybXdhcmUvcWNvbScsICdsaWIvZmlybXdhcmUvcWNvbS9zbTg1NTAnLAogICAgICAgICAgICAnbGliL2Zpcm13YXJlL3Fjb20vc204NTUwL3NoZW5nJywgJ2xpYi9tb2R1bGVzJ10KICAgIGVudHJpZXMgPSBbKGQsIDBvNDA3NTUsIGInJykgZm9yIGQgaW4gZGlyc10KICAgIGVudHJpZXMgKz0gWygnZGV2L2NvbnNvbGUnLCAwbzIwNjAwLCBiJycpLCAoJ2luaXQnLCAwbzEwMDc1NSwgKEhFUkUgLyAnaW5pdCcpLnJlYWRfYnl0ZXMoKSksCiAgICAgICAgICAgICAgICAoJ2Jpbi9idXN5Ym94JywgMG8xMDA3NTUsIGEuYnVzeWJveC5yZWFkX2J5dGVzKCkpLCAoJ2Jpbi9tc20tcmVmJywgMG8xMDA3NTUsIGEubXNtX3JlZi5yZWFkX2J5dGVzKCkpXQogICAgZW50cmllcyArPSBbKCdsaWIvZmlybXdhcmUvJyArIGYsIDBvMTAwNjQ0LCAoYS5maXJtd2FyZSAvIGYpLnJlYWRfYnl0ZXMoKSkgZm9yIGYgaW4gRklSTVdBUkVdCiAgICBlbnRyaWVzICs9IFsoJ2xpYi9tb2R1bGVzLycgKyBtLm5hbWUsIDBvMTAwNjQ0LCBtLnJlYWRfYnl0ZXMoKSkgZm9yIG0gaW4gYS5tb2R1bGVdCiAgICByYW1kaXNrID0gZ3ppcC5jb21wcmVzcyhjcGlvKGVudHJpZXMpLCA5LCBtdGltZT0wKQogICAgaWYgYS5pbml0cmRfb3V0OgogICAgICAgIGEuaW5pdHJkX291dC53cml0ZV9ieXRlcyhyYW1kaXNrKQoKICAgIHBhZCA9IGxhbWJkYSBiOiBiICsgYidcMCcgKiAoLWxlbihiKSAlIHBhZ2UpCiAgICBoZWFkZXIgPSBieXRlYXJyYXkoNDA5NikKICAgIHN0cnVjdC5wYWNrX2ludG8oJzw4c0lJSUknLCBoZWFkZXIsIDAsIGInQU5EUk9JRCEnLCBsZW4oa2VybmVsKSwgbGVuKHJhbWRpc2spLCBvc192ZXJzaW9uLCAxNTg0KQogICAgc3RydWN0LnBhY2tfaW50bygnPEknLCBoZWFkZXIsIDQwLCA0KQogICAgaGVhZGVyWzQ0OjQ0ICsgbGVuKENNRExJTkUpXSA9IENNRExJTkUKICAgIGltYWdlID0gYnl0ZXMoaGVhZGVyKSArIChrZXJuZWwgKyBiJ1wwJyAqICgtbGVuKGtlcm5lbCkgJSA0MDk2KSkgKyAocmFtZGlzayArIGInXDAnICogKC1sZW4ocmFtZGlzaykgJSA0MDk2KSkKICAgIGEub3V0LndyaXRlX2J5dGVzKGltYWdlKQogICAgcHJpbnQoZidCVUlMVCB7YS5vdXR9ICh7bGVuKGltYWdlKX0gYnl0ZXMpIHNoYTI1NiB7aGFzaGxpYi5zaGEyNTYoaW1hZ2UpLmhleGRpZ2VzdCgpfSByYW1kaXNrIHtsZW4ocmFtZGlzayl9IGNtZGxpbmUge0NNRExJTkUuZGVjb2RlKCl9JykKCgppZiBfX25hbWVfXyA9PSAnX19tYWluX18nOgogICAgbWFpbigpCg==
+#!/usr/bin/env python3
+"""Build a fastboot-boot-only Linux reference image for the GPU: the prebuilt sheng kernel (ianchb/sm8550-mainline release asset
+boot_sheng_singleboot.img, kernel and appended DTB reused byte for byte) plus a new initramfs holding busybox, the msm-ref replay program,
+the init script next to this file and the three GPU firmware files. The command line drops root=PARTLABEL=userdata, so nothing on UFS is
+mounted. Inputs and output stay outside Git; the output is for `fastboot boot` only, never for flashing.
+
+usage: build-linux-ref-boot.py --boot boot_sheng_singleboot.img --busybox busybox --msm-ref msm-ref --firmware DIR --out linux-ref.img
+                              [--module x.ko ...] [--initrd-out initrd.gz]
+Modules (from the same release's linux-xiaomi-sheng.deb, e.g. gpio-shared-proxy.ko, which the panel's backlight needs) are loaded by init.
+--initrd-out also writes the initramfs alone, for kexec_file_load from a running reference session. DIR holds qcom/a740_sqe.fw, qcom/gmu_gen70200.bin and qcom/sm8550/sheng/a740_zap.mbn."""
+import argparse
+import gzip
+import hashlib
+import struct
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+FIRMWARE = ('qcom/a740_sqe.fw', 'qcom/gmu_gen70200.bin', 'qcom/sm8550/sheng/a740_zap.mbn')
+# separate_gpu_kms gives the GPU its own DRM device, so the render node does not wait for every display component (the DisplayPort
+# controller waits for pmic_glink, which needs the ADSP; none of that runs here). ABL puts this text in front of its own arguments.
+CMDLINE = b'msm.separate_gpu_kms=1 rdinit=/init console=tty0 loglevel=4 consoleblank=0'
+
+
+def cpio(entries):
+    """newc archive; entries are (path, mode, data) with directories first."""
+    out = bytearray()
+    for ino, (name, mode, data) in enumerate(entries + [('TRAILER!!!', 0, b'')], 1):
+        path = name.encode() + b'\0'
+        out += b'070701' + b''.join(b'%08x' % v for v in (ino, mode, 0, 0, 1, 0, len(data), 0, 0, 0, 0, len(path), 0)) + path
+        out += b'\0' * (-len(out) % 4) + data
+        out += b'\0' * (-len(out) % 4)
+    return bytes(out)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    for name in ('boot', 'busybox', 'msm-ref', 'firmware', 'out'):
+        ap.add_argument('--' + name, required=True, type=Path)
+    ap.add_argument('--module', action='append', default=[], type=Path)
+    ap.add_argument('--initrd-out', type=Path)
+    a = ap.parse_args()
+    boot = a.boot.read_bytes()
+    if boot[:8] != b'ANDROID!':
+        raise SystemExit('not an Android boot image')
+    kernel_size, kernel_addr, ramdisk_size, ramdisk_addr, second_size, second_addr, tags, page, version, os_version = struct.unpack_from('<10I', boot, 8)
+    if version not in (0, 4) or ramdisk_size or second_size:
+        raise SystemExit('expected a header v0 or v4 release image without ramdisk')
+    kernel = boot[page:page + kernel_size]
+
+    dirs = ['bin', 'dev', 'proc', 'sys', 'run', 'tmp', 'lib', 'lib/firmware', 'lib/firmware/qcom', 'lib/firmware/qcom/sm8550',
+            'lib/firmware/qcom/sm8550/sheng', 'lib/modules']
+    entries = [(d, 0o40755, b'') for d in dirs]
+    entries += [('dev/console', 0o20600, b''), ('init', 0o100755, (HERE / 'init').read_bytes()),
+                ('bin/busybox', 0o100755, a.busybox.read_bytes()), ('bin/msm-ref', 0o100755, a.msm_ref.read_bytes())]
+    entries += [('lib/firmware/' + f, 0o100644, (a.firmware / f).read_bytes()) for f in FIRMWARE]
+    entries += [('lib/modules/' + m.name, 0o100644, m.read_bytes()) for m in a.module]
+    ramdisk = gzip.compress(cpio(entries), 9, mtime=0)
+    if a.initrd_out:
+        a.initrd_out.write_bytes(ramdisk)
+
+    pad = lambda b: b + b'\0' * (-len(b) % page)
+    header = bytearray(4096)
+    struct.pack_into('<8sIIII', header, 0, b'ANDROID!', len(kernel), len(ramdisk), os_version, 1584)
+    struct.pack_into('<I', header, 40, 4)
+    header[44:44 + len(CMDLINE)] = CMDLINE
+    image = bytes(header) + (kernel + b'\0' * (-len(kernel) % 4096)) + (ramdisk + b'\0' * (-len(ramdisk) % 4096))
+    a.out.write_bytes(image)
+    print(f'BUILT {a.out} ({len(image)} bytes) sha256 {hashlib.sha256(image).hexdigest()} ramdisk {len(ramdisk)} cmdline {CMDLINE.decode()}')
+
+
+if __name__ == '__main__':
+    main()

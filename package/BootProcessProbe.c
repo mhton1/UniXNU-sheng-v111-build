@@ -1,1 +1,149 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gUHJvY2VzcyB0cmF2ZXJzYWwgY2FuIHdhaXQgaW4gcHJvY19pdGVyYXRlIGRlc3BpdGUgdGhlIGJvdW5kZWQgdGhyZWFkIHNjYW4uCi8vIFJ1biBjYXB0dXJlIG9ubHkgaW4gaXRzIHNlcGFyYXRlIHdvcmtlci4gVGhlIGRpc3BsYXkgdGFrZXMgYSBub25ibG9ja2luZyBjb3B5Ci8vIG9mIHRoZSBsYXN0IGNvbXBsZXRlIHJlc3VsdDsgbmV2ZXIgZXhwb3NlIGFuIGluLXByb2dyZXNzIHJvdyB0byB0aGUgcmVuZGVyZXIuCiNpbmNsdWRlIDxrZXJuL3Rhc2suaD4KI2luY2x1ZGUgPGtlcm4vdGhyZWFkLmg+CiNpbmNsdWRlIDxrZXJuL3NpbXBsZV9sb2NrLmg+CiNpbmNsdWRlIDxtYWNoaW5lL21hY2hpbmVfcm91dGluZXMuaD4KI2luY2x1ZGUgPGFybS90aHJlYWQuaD4KI2luY2x1ZGUgPHN0cmluZy5oPgojaW5jbHVkZSA8cGV4cGVydC9wZXhwZXJ0Lmg+CiNpbmNsdWRlIDxrZXJuL21pc2NfcHJvdG9zLmg+Ci8vIEV4YWN0IHByaXZhdGUgcHJvY2VzcyBBQkkgZnJvbSB0aGlzIHNvdXJjZSByZXZpc2lvbidzIHByb2MuaC9wcm9jX2ludGVybmFsLmguCi8vIERvIG5vdCBtaXggQlNEIGFuZCBNYWNoLXByaXZhdGUgaGVhZGVyIHR5cGUgdW5pdmVyc2VzIGluIG9uZSB0cmFuc2xhdGlvbiB1bml0LgpzdHJ1Y3QgcHJvYzt0eXBlZGVmIHN0cnVjdCBwcm9jICpwcm9jX3Q7CmNoYXIgKnByb2NfYmVzdF9uYW1lKHByb2NfdCk7CmludCBwcm9jX3BpZChwcm9jX3QpOwp0YXNrX3QgcHJvY190YXNrKHByb2NfdCk7CnZvaWQgcHJvY19pdGVyYXRlKHVuc2lnbmVkLGludCAoKikocHJvY190LHZvaWQgKiksdm9pZCAqLGludCAoKikocHJvY190LHZvaWQgKiksdm9pZCAqKTsKI2RlZmluZSBQUk9DX1JFVFVSTkVEIDAKI2RlZmluZSBQUk9DX0FMTFBST0NMSVNUICgxVTw8MCkKI2RlZmluZSBQUk9DX05PV0FJVFRSQU5TICgxVTw8MikKY2hhciBib290X3Byb2Nlc3Nfcm93c1sxMF1bMTIwXTsKZXh0ZXJuIHZvaWQgYm9vdF91aV90cmFjZV9iZWdpbih2b2lkKSBfX2F0dHJpYnV0ZV9fKCh3ZWFrX2ltcG9ydCkpOwpleHRlcm4gdm9pZCBib290X3VpX3RyYWNlX3Rhc2sodGFza190LHVuc2lnbmVkLGludCxjb25zdCBjaGFyICosdW5zaWduZWQpIF9fYXR0cmlidXRlX18oKHdlYWtfaW1wb3J0KSk7CmV4dGVybiB2b2lkIGJvb3RfdWlfdHJhY2VfcHVibGlzaCh2b2lkKSBfX2F0dHJpYnV0ZV9fKCh3ZWFrX2ltcG9ydCkpOwpleHRlcm4gaW50IGJvb3RfdWlfdHJhY2Vfcm9sZV9wZWVyKHVuc2lnbmVkKSBfX2F0dHJpYnV0ZV9fKCh3ZWFrX2ltcG9ydCkpOwoKdm9sYXRpbGUgdW5zaWduZWQgYm9vdF9wcm9jZXNzX3Bhc3Nlcyxib290X3Byb2Nlc3Nfc2VlbjsKdm9sYXRpbGUgdW5zaWduZWQgYm9vdF9wcm9jZXNzX2F0dGVtcHRzLGJvb3RfcHJvY2Vzc19idXN5OwpzdGF0aWMgY2hhciBjYXB0dXJlX3Jvd3NbMTBdWzEyMF0scHVibGlzaGVkX3Jvd3NbMTBdWzEyMF07CnN0YXRpYyB1bnNpZ25lZCBjYXB0dXJlX3NlZW4sY2FwdHVyZV9wYXNzZXMscHVibGlzaGVkX3Bhc3NlcyxwdWJsaXNoZWRfc2VlbixwdWJsaXNoX2xvY2s7CnN0YXRpYyB1bnNpZ25lZCBjaHJvbm9fZm9jdXNfaW5pdGlhbGl6ZWQ7CnN0YXRpYyBjaGFyIGZvY3VzX25hbWVbMzJdLGZvY3VzMl9uYW1lWzMyXSxmb2N1czNfbmFtZVszMl0sZm9jdXM0X25hbWVbMzJdOwpzdGF0aWMgdW5zaWduZWQgdHJhY2Vfc2xvdFsxMF09ezAsMSwxfTsKc3RhdGljIGNvbnN0IGNoYXIgKnRhcmdldHNbXT17ImxhdW5jaGQiLCJiYWNrYm9hcmRkIiwiU3ByaW5nQm9hcmQiLCJQcmVCb2FyZCIsInJ1bm5pbmdib2FyZGQiLCJsc2QiLCJrZXliYWdkIiwiY2ZwcmVmc2QiLCJjb250YWluZXJtYW5hZ2VyZCIsImtlcm5lbF90YXNrIn07Ci8vIGJvb3QtdWktZm9sbG93PTE6IGZvbGxvdyBhIHdhaXQgY2hhaW4gYnkgcGlkLiBmb2xsb3dfcGlkWzBdIGlzIHRoZSBwcm9jZXNzIHRoZSBTcHJpbmdCb2FyZCBzbG90IHNlbmRzIHRvICh0cmFjZWQgaW4gc2xvdCA0LCByb2xlIFUpLAovLyBmb2xsb3dfcGlkWzFdIHRoZSBvbmUgdGhhdCBwcm9jZXNzIHNlbmRzIHRvICh0cmFjZWQgaW4gc2xvdCAxLCByb2xlIEIpOyAwID0gbm90aGluZyB0byBmb2xsb3cuCnN0YXRpYyB1bnNpZ25lZCBmb2xsb3dfZW5hYmxlZDsKc3RhdGljIGludCBmb2xsb3dfcGlkWzJdOwovLyBTcHJpbmdCb2FyZCBhbmQgYmFja2JvYXJkZCBrZWVwIHRoZWlyIG93biBzbG90cyAoMiwgMykgZXZlbiB3aGVuIHRoZSBjaGFpbiBsZWFkcyB0byB0aGVtLgpzdGF0aWMgaW50IGZvbGxvd2VkX3Nsb3QocHJvY190IHApIHsKIGludCBwaWQ9cHJvY19waWQocCk7Y29uc3QgY2hhciAqbmFtZT1wcm9jX2Jlc3RfbmFtZShwKTsKIGlmKCFzdHJjbXAobmFtZSx0YXJnZXRzWzJdKSB8fCAhc3RyY21wKG5hbWUsdGFyZ2V0c1szXSkpcmV0dXJuIDEwOwogaWYoZm9sbG93X3BpZFswXT4wICYmIHBpZD09Zm9sbG93X3BpZFswXSlyZXR1cm4gNDsKIGlmKGZvbGxvd19waWRbMV0+MCAmJiBwaWQ9PWZvbGxvd19waWRbMV0pcmV0dXJuIDE7CiByZXR1cm4gMTA7Cn0Kc3RhdGljIGludCBzZWxlY3RlZChwcm9jX3QgcCx2b2lkICphcmcpIHsKICh2b2lkKWFyZzsKIGNvbnN0IGNoYXIgKm5hbWU9cHJvY19iZXN0X25hbWUocCk7CiBmb3IodW5zaWduZWQgaT0wO2k8MTA7KytpKWlmKCFzdHJjbXAobmFtZSx0YXJnZXRzW2ldKSlyZXR1cm4gMTsKIHJldHVybiBwcm9jX3BpZChwKT09MCB8fCBmb2xsb3dlZF9zbG90KHApPDEwOwp9CnN0YXRpYyBpbnQgY2FwdHVyZShwcm9jX3QgcCx2b2lkICphcmcpIHsKICh2b2lkKWFyZzsKIGNvbnN0IGNoYXIgKm5hbWU9cHJvY19iZXN0X25hbWUocCk7dW5zaWduZWQgaW5kZXg9MTA7CiBmb3IodW5zaWduZWQgaT0wO2k8MTA7KytpKWlmKCFzdHJjbXAobmFtZSx0YXJnZXRzW2ldKSl7aW5kZXg9aTticmVhazt9CiBpZihwcm9jX3BpZChwKT09MClpbmRleD05OwogaWYoZm9sbG93ZWRfc2xvdChwKTwxMClpbmRleD1mb2xsb3dlZF9zbG90KHApOwogLy8gQSBzbG90IHRoZSBjaGFpbiB1c2VzIGJlbG9uZ3MgdG8gdGhlIGZvbGxvd2VkIHByb2Nlc3Mgb25seSAocnVubmluZ2JvYXJkZC9QcmVCb2FyZCB3b3VsZCBtaXggdGhlaXIgdGhyZWFkcyBpbnRvIGl0cyB0cmFjZSkuCiBlbHNlIGlmKChpbmRleD09NCAmJiBmb2xsb3dfcGlkWzBdPjApIHx8IChpbmRleD09MSAmJiBmb2xsb3dfcGlkWzFdPjApKWluZGV4PTEwOwogaWYoaW5kZXg9PTEwKXJldHVybiBQUk9DX1JFVFVSTkVEOwogdGFza190IHRhc2s9cHJvY190YXNrKHApOwogaWYoIXRhc2sgfHwgIXRhc2tfbG9ja190cnkodGFzaykpIHsKICBzbnByaW50ZihjYXB0dXJlX3Jvd3NbaW5kZXhdLDEyMCwiJS4xOHMgcCVkIHRhc2sgdW5hdmFpbGFibGUvYnVzeSIsbmFtZSxwcm9jX3BpZChwKSk7cmV0dXJuIFBST0NfUkVUVVJORUQ7CiB9CiB1bnNpZ25lZCBjb3VudD0wLHJ1bm5pbmc9MCx3YWl0aW5nPTAsYnVzeT0wLHN0YXRlPTAsc2FtcGxlZD0wO2ludCBwcmlvcml0eT0wOwogdWludDY0X3Qgd2FpdD0wLGNvbnRpbnVhdGlvbj0wLHVzZXJQQz0wOwogdGhyZWFkX3QgdGhyZWFkOwogcXVldWVfaXRlcmF0ZSgmdGFzay0+dGhyZWFkcyx0aHJlYWQsdGhyZWFkX3QsdGFza190aHJlYWRzKXsKICBpZihjb3VudCsrPj0xMjgpYnJlYWs7CiAgYm9vbCBpcnE9bWxfc2V0X2ludGVycnVwdHNfZW5hYmxlZChmYWxzZSk7CiAgaWYoIXNpbXBsZV9sb2NrX3RyeSgmdGhyZWFkLT5zY2hlZF9sb2NrLCZ0aHJlYWRfbGNrX2dycCkpeysrYnVzeTttbF9zZXRfaW50ZXJydXB0c19lbmFibGVkKGlycSk7Y29udGludWU7fQogIHVuc2lnbmVkIGZsYWdzPSh1bnNpZ25lZCl0aHJlYWQtPnN0YXRlOwogIHJ1bm5pbmcrPShmbGFncyZUSF9SVU4pIT0wO3dhaXRpbmcrPShmbGFncyZUSF9XQUlUKSE9MDsKICBib29sIHRha2U9Y291bnQ9PTE7CiAgaWYoaW5kZXg9PTkpe2NoYXIgdG5bNjRdPXt9O3RocmVhZF9nZXRfdGhyZWFkX25hbWUodGhyZWFkLHRuKTt0YWtlPSFzdHJjbXAodG4sIlZNX3BhZ2VvdXRfc2NhbiIpO30KICBpZih0YWtlKXsKICAgc2FtcGxlZD0xO3N0YXRlPWZsYWdzO3ByaW9yaXR5PXRocmVhZC0+c2NoZWRfcHJpO3dhaXQ9dGhyZWFkLT53YWl0X2V2ZW50OwogICBjb250aW51YXRpb249KHVpbnQ2NF90KXRocmVhZC0+Y29udGludWF0aW9uOwogICBpZih0aHJlYWQtPm1hY2hpbmUudXBjYil1c2VyUEM9KHVpbnQ2NF90KWdldF9zYXZlZF9zdGF0ZV9wYyh0aHJlYWQtPm1hY2hpbmUudXBjYik7CiAgfQogIHRocmVhZF91bmxvY2sodGhyZWFkKTttbF9zZXRfaW50ZXJydXB0c19lbmFibGVkKGlycSk7CiB9CiB1bnNpZ25lZCB0b3RhbD0odW5zaWduZWQpdGFzay0+dGhyZWFkX2NvdW50LHNsaWRlPXRhc2stPnRhc2tfc2hhcmVkX3JlZ2lvbl9zbGlkZTt0YXNrX3VubG9jayh0YXNrKTsKIHNucHJpbnRmKGNhcHR1cmVfcm93c1tpbmRleF0sMTIwLCIlLjE1cyBwJWQgbiV1IHIldSB3JXUgYiV1IHQldSBzJXgvJWQgVyVsbHggQyVsbHggVSVsbHggKyV4IiwKICBuYW1lLHByb2NfcGlkKHApLHRvdGFsLHJ1bm5pbmcsd2FpdGluZyxidXN5LHNhbXBsZWQsc3RhdGUscHJpb3JpdHksd2FpdCxjb250aW51YXRpb24sdXNlclBDLHNsaWRlKTsKIGlmKHRyYWNlX3Nsb3RbaW5kZXhdICYmIGJvb3RfdWlfdHJhY2VfdGFzaylib290X3VpX3RyYWNlX3Rhc2sodGFzayxpbmRleCxwcm9jX3BpZChwKSxuYW1lLHNsaWRlKTsKIGNhcHR1cmVfc2Vlbj1jYXB0dXJlX3NlZW4rMTtyZXR1cm4gUFJPQ19SRVRVUk5FRDsKfQp2b2lkIGJvb3RfcHJvY2Vzc19jYXB0dXJlKHZvaWQpIHsKIC8vIEV4YWN0bHkgb25lIGNhcHR1cmUgd29ya2VyLiBSZWZ1c2UgcmVlbnRyeSB3aXRob3V0IHdhaXRpbmcgb3IgbW9kaWZ5aW5nIGl0cwogLy8gcGFydGlhbCByZXN1bHRzLCBpbmNsdWRpbmcgaW4gaG9zdCBmYWlsdXJlLWluamVjdGlvbiBjaGVja3MuCiBpZihfX2F0b21pY19leGNoYW5nZV9uKCZib290X3Byb2Nlc3NfYnVzeSwxLF9fQVRPTUlDX0FDUVVJUkUpKXJldHVybjsKIF9fYXRvbWljX2ZldGNoX2FkZCgmYm9vdF9wcm9jZXNzX2F0dGVtcHRzLDEsX19BVE9NSUNfUkVMQVhFRCk7CiBpZighY2hyb25vX2ZvY3VzX2luaXRpYWxpemVkKSB7CiAgdW5zaWduZWQgZm9jdXM9MDtQRV9wYXJzZV9ib290X2FyZ24oImJvb3QtdWktY2hyb25vIiwmZm9jdXMsc2l6ZW9mKGZvY3VzKSk7CiAgaWYoZm9jdXM9PTEpe3RhcmdldHNbMV09ImNocm9ub2QiO3RhcmdldHNbM109ImJhY2tib2FyZGQiO30KICAvLyBib290LXVpLWZvY3VzPTxwcm9jZXNzPiByZXBsYWNlcyB0aGUgc2FtcGxlZCBzZWNvbmQgc2xvdDsgdGhlIGNocm9ub2QgZmxhZyBhYm92ZSBzdGF5cyBhcyBhIGZhbGxiYWNrLgogIGlmKFBFX3BhcnNlX2Jvb3RfYXJnbigiYm9vdC11aS1mb2N1cyIsZm9jdXNfbmFtZSxzaXplb2YoZm9jdXNfbmFtZSkpICYmIGZvY3VzX25hbWVbMF0pIHsKICAgZm9jdXNfbmFtZVtzaXplb2YoZm9jdXNfbmFtZSktMV09MDt0YXJnZXRzWzFdPWZvY3VzX25hbWU7dGFyZ2V0c1szXT0iYmFja2JvYXJkZCI7CiAgfQogIC8vIGJvb3QtdWktZm9jdXMyPTxwcm9jZXNzPiBsaWtld2lzZSByZXBsYWNlcyB0aGUgdGhpcmQgc2xvdCAobm9ybWFsbHkgU3ByaW5nQm9hcmQsIHJvbGUgUykuCiAgaWYoUEVfcGFyc2VfYm9vdF9hcmduKCJib290LXVpLWZvY3VzMiIsZm9jdXMyX25hbWUsc2l6ZW9mKGZvY3VzMl9uYW1lKSkgJiYgZm9jdXMyX25hbWVbMF0pIHsKICAgZm9jdXMyX25hbWVbc2l6ZW9mKGZvY3VzMl9uYW1lKS0xXT0wO3RhcmdldHNbMl09Zm9jdXMyX25hbWU7CiAgfQogIC8vIGJvb3QtdWktZm9jdXMzLzQgYWRkIHR3byBtb3JlIHRyYWNlZCBzbG90cyAocmVwbGFjaW5nIHRoZSBQcmVCb2FyZC9ydW5uaW5nYm9hcmRkIHJvd3MpLgogIGlmKFBFX3BhcnNlX2Jvb3RfYXJnbigiYm9vdC11aS1mb2N1czMiLGZvY3VzM19uYW1lLHNpemVvZihmb2N1czNfbmFtZSkpICYmIGZvY3VzM19uYW1lWzBdKSB7CiAgIGZvY3VzM19uYW1lW3NpemVvZihmb2N1czNfbmFtZSktMV09MDt0YXJnZXRzWzNdPWZvY3VzM19uYW1lO3RyYWNlX3Nsb3RbM109MTsKICB9CiAgaWYoUEVfcGFyc2VfYm9vdF9hcmduKCJib290LXVpLWZvY3VzNCIsZm9jdXM0X25hbWUsc2l6ZW9mKGZvY3VzNF9uYW1lKSkgJiYgZm9jdXM0X25hbWVbMF0pIHsKICAgZm9jdXM0X25hbWVbc2l6ZW9mKGZvY3VzNF9uYW1lKS0xXT0wO3RhcmdldHNbNF09Zm9jdXM0X25hbWU7dHJhY2Vfc2xvdFs0XT0xOwogIH0KICBQRV9wYXJzZV9ib290X2FyZ24oImJvb3QtdWktZm9sbG93IiwmZm9sbG93X2VuYWJsZWQsc2l6ZW9mKGZvbGxvd19lbmFibGVkKSk7CiAgaWYoZm9sbG93X2VuYWJsZWQ9PTEpdHJhY2Vfc2xvdFs0XT10cmFjZV9zbG90WzFdPTE7CiAgY2hyb25vX2ZvY3VzX2luaXRpYWxpemVkPTE7CiB9CiAvLyBUaGUgcHJldmlvdXMgcGFzcydzIHRyYWNlcyBuYW1lIHRoZSBuZXh0IHByb2Nlc3NlcyB0byBmb2xsb3cgKGEgYnVzeSB0cmFjZSBrZWVwcyB0aGUgcHJldmlvdXMgY2hvaWNlKS4KIGlmKGZvbGxvd19lbmFibGVkPT0xICYmIGJvb3RfdWlfdHJhY2Vfcm9sZV9wZWVyKSB7CiAgaW50IGZpcnN0PWJvb3RfdWlfdHJhY2Vfcm9sZV9wZWVyKDEpLHNlY29uZD1ib290X3VpX3RyYWNlX3JvbGVfcGVlcigzKTsKICBpZihmaXJzdD49MCkgewogICBpZihmaXJzdCE9Zm9sbG93X3BpZFswXSlzZWNvbmQ9MDsgICAvLyBzbG90IDQncyB0cmFjZSBiZWxvbmdzIHRvIHRoZSBwcmV2aW91cyBjaG9pY2UKICAgZm9sbG93X3BpZFswXT1maXJzdDsKICAgaWYoc2Vjb25kPj0wKWZvbGxvd19waWRbMV09Zmlyc3Q+MCAmJiBzZWNvbmQhPWZpcnN0P3NlY29uZDowOwogIH0KIH0KIGZvcih1bnNpZ25lZCBpPTA7aTwxMDsrK2kpc25wcmludGYoY2FwdHVyZV9yb3dzW2ldLDEyMCwiJS4xN3M6IGFic2VudCBmcm9tIHRoaXMgcHJvY2VzcyBwYXNzIix0YXJnZXRzW2ldKTsKIGNhcHR1cmVfc2Vlbj0wOwogaWYoYm9vdF91aV90cmFjZV9iZWdpbilib290X3VpX3RyYWNlX2JlZ2luKCk7CiAvLyBObyB3YWl0aW5nIGZvciBleGVjL2V4aXQgdHJhbnNpdGlvbnM7IGNhbGxvdXRzIHJ1biBvdXRzaWRlIHByb2NfbGlzdF9sb2NrLgogcHJvY19pdGVyYXRlKFBST0NfQUxMUFJPQ0xJU1R8UFJPQ19OT1dBSVRUUkFOUyxjYXB0dXJlLE5VTEwsc2VsZWN0ZWQsTlVMTCk7CiBpZihib290X3VpX3RyYWNlX3B1Ymxpc2gpYm9vdF91aV90cmFjZV9wdWJsaXNoKCk7CiArK2NhcHR1cmVfcGFzc2VzOwogaWYoIV9fYXRvbWljX2V4Y2hhbmdlX24oJnB1Ymxpc2hfbG9jaywxLF9fQVRPTUlDX0FDUVVJUkUpKSB7CiAgbWVtY3B5KHB1Ymxpc2hlZF9yb3dzLGNhcHR1cmVfcm93cyxzaXplb2YocHVibGlzaGVkX3Jvd3MpKTsKICBwdWJsaXNoZWRfcGFzc2VzPWNhcHR1cmVfcGFzc2VzO3B1Ymxpc2hlZF9zZWVuPWNhcHR1cmVfc2VlbjsKICBfX2F0b21pY19zdG9yZV9uKCZwdWJsaXNoX2xvY2ssMCxfX0FUT01JQ19SRUxFQVNFKTsKIH0KIF9fYXRvbWljX3N0b3JlX24oJmJvb3RfcHJvY2Vzc19idXN5LDAsX19BVE9NSUNfUkVMRUFTRSk7Cn0Kdm9pZCBib290X3Byb2Nlc3Nfc25hcHNob3Qodm9pZCkgewogLy8gT25lIHJlYWRlcjogdGhlIGRpYWdub3N0aWMgbW9uaXRvci4gTmV2ZXIgYWxsb2NhdGUsIHdhbGsgcHJvY2Vzc2VzIG9yIHdhaXQKIC8vIGZvciB0aGUgd29ya2VyOyBsZWF2ZSB0aGUgcHJldmlvdXMgY29tcGxldGUgZGlzcGxheSBzbmFwc2hvdCBpZiBpdCBpcyBidXN5LgogaWYoX19hdG9taWNfZXhjaGFuZ2VfbigmcHVibGlzaF9sb2NrLDEsX19BVE9NSUNfQUNRVUlSRSkpcmV0dXJuOwogbWVtY3B5KGJvb3RfcHJvY2Vzc19yb3dzLHB1Ymxpc2hlZF9yb3dzLHNpemVvZihib290X3Byb2Nlc3Nfcm93cykpOwogYm9vdF9wcm9jZXNzX3Bhc3Nlcz1wdWJsaXNoZWRfcGFzc2VzO2Jvb3RfcHJvY2Vzc19zZWVuPXB1Ymxpc2hlZF9zZWVuOwogX19hdG9taWNfc3RvcmVfbigmcHVibGlzaF9sb2NrLDAsX19BVE9NSUNfUkVMRUFTRSk7Cn0K
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Process traversal can wait in proc_iterate despite the bounded thread scan.
+// Run capture only in its separate worker. The display takes a nonblocking copy
+// of the last complete result; never expose an in-progress row to the renderer.
+#include <kern/task.h>
+#include <kern/thread.h>
+#include <kern/simple_lock.h>
+#include <machine/machine_routines.h>
+#include <arm/thread.h>
+#include <string.h>
+#include <pexpert/pexpert.h>
+#include <kern/misc_protos.h>
+// Exact private process ABI from this source revision's proc.h/proc_internal.h.
+// Do not mix BSD and Mach-private header type universes in one translation unit.
+struct proc;typedef struct proc *proc_t;
+char *proc_best_name(proc_t);
+int proc_pid(proc_t);
+task_t proc_task(proc_t);
+void proc_iterate(unsigned,int (*)(proc_t,void *),void *,int (*)(proc_t,void *),void *);
+#define PROC_RETURNED 0
+#define PROC_ALLPROCLIST (1U<<0)
+#define PROC_NOWAITTRANS (1U<<2)
+char boot_process_rows[10][120];
+extern void boot_ui_trace_begin(void) __attribute__((weak_import));
+extern void boot_ui_trace_task(task_t,unsigned,int,const char *,unsigned) __attribute__((weak_import));
+extern void boot_ui_trace_publish(void) __attribute__((weak_import));
+extern int boot_ui_trace_role_peer(unsigned) __attribute__((weak_import));
+
+volatile unsigned boot_process_passes,boot_process_seen;
+volatile unsigned boot_process_attempts,boot_process_busy;
+static char capture_rows[10][120],published_rows[10][120];
+static unsigned capture_seen,capture_passes,published_passes,published_seen,publish_lock;
+static unsigned chrono_focus_initialized;
+static char focus_name[32],focus2_name[32],focus3_name[32],focus4_name[32];
+static unsigned trace_slot[10]={0,1,1};
+static const char *targets[]={"launchd","backboardd","SpringBoard","PreBoard","runningboardd","lsd","keybagd","cfprefsd","containermanagerd","kernel_task"};
+// boot-ui-follow=1: follow a wait chain by pid. follow_pid[0] is the process the SpringBoard slot sends to (traced in slot 4, role U),
+// follow_pid[1] the one that process sends to (traced in slot 1, role B); 0 = nothing to follow.
+static unsigned follow_enabled;
+static int follow_pid[2];
+// SpringBoard and backboardd keep their own slots (2, 3) even when the chain leads to them.
+static int followed_slot(proc_t p) {
+ int pid=proc_pid(p);const char *name=proc_best_name(p);
+ if(!strcmp(name,targets[2]) || !strcmp(name,targets[3]))return 10;
+ if(follow_pid[0]>0 && pid==follow_pid[0])return 4;
+ if(follow_pid[1]>0 && pid==follow_pid[1])return 1;
+ return 10;
+}
+static int selected(proc_t p,void *arg) {
+ (void)arg;
+ const char *name=proc_best_name(p);
+ for(unsigned i=0;i<10;++i)if(!strcmp(name,targets[i]))return 1;
+ return proc_pid(p)==0 || followed_slot(p)<10;
+}
+static int capture(proc_t p,void *arg) {
+ (void)arg;
+ const char *name=proc_best_name(p);unsigned index=10;
+ for(unsigned i=0;i<10;++i)if(!strcmp(name,targets[i])){index=i;break;}
+ if(proc_pid(p)==0)index=9;
+ if(followed_slot(p)<10)index=followed_slot(p);
+ // A slot the chain uses belongs to the followed process only (runningboardd/PreBoard would mix their threads into its trace).
+ else if((index==4 && follow_pid[0]>0) || (index==1 && follow_pid[1]>0))index=10;
+ if(index==10)return PROC_RETURNED;
+ task_t task=proc_task(p);
+ if(!task || !task_lock_try(task)) {
+  snprintf(capture_rows[index],120,"%.18s p%d task unavailable/busy",name,proc_pid(p));return PROC_RETURNED;
+ }
+ unsigned count=0,running=0,waiting=0,busy=0,state=0,sampled=0;int priority=0;
+ uint64_t wait=0,continuation=0,userPC=0;
+ thread_t thread;
+ queue_iterate(&task->threads,thread,thread_t,task_threads){
+  if(count++>=128)break;
+  bool irq=ml_set_interrupts_enabled(false);
+  if(!simple_lock_try(&thread->sched_lock,&thread_lck_grp)){++busy;ml_set_interrupts_enabled(irq);continue;}
+  unsigned flags=(unsigned)thread->state;
+  running+=(flags&TH_RUN)!=0;waiting+=(flags&TH_WAIT)!=0;
+  bool take=count==1;
+  if(index==9){char tn[64]={};thread_get_thread_name(thread,tn);take=!strcmp(tn,"VM_pageout_scan");}
+  if(take){
+   sampled=1;state=flags;priority=thread->sched_pri;wait=thread->wait_event;
+   continuation=(uint64_t)thread->continuation;
+   if(thread->machine.upcb)userPC=(uint64_t)get_saved_state_pc(thread->machine.upcb);
+  }
+  thread_unlock(thread);ml_set_interrupts_enabled(irq);
+ }
+ unsigned total=(unsigned)task->thread_count,slide=task->task_shared_region_slide;task_unlock(task);
+ snprintf(capture_rows[index],120,"%.15s p%d n%u r%u w%u b%u t%u s%x/%d W%llx C%llx U%llx +%x",
+  name,proc_pid(p),total,running,waiting,busy,sampled,state,priority,wait,continuation,userPC,slide);
+ if(trace_slot[index] && boot_ui_trace_task)boot_ui_trace_task(task,index,proc_pid(p),name,slide);
+ capture_seen=capture_seen+1;return PROC_RETURNED;
+}
+void boot_process_capture(void) {
+ // Exactly one capture worker. Refuse reentry without waiting or modifying its
+ // partial results, including in host failure-injection checks.
+ if(__atomic_exchange_n(&boot_process_busy,1,__ATOMIC_ACQUIRE))return;
+ __atomic_fetch_add(&boot_process_attempts,1,__ATOMIC_RELAXED);
+ if(!chrono_focus_initialized) {
+  unsigned focus=0;PE_parse_boot_argn("boot-ui-chrono",&focus,sizeof(focus));
+  if(focus==1){targets[1]="chronod";targets[3]="backboardd";}
+  // boot-ui-focus=<process> replaces the sampled second slot; the chronod flag above stays as a fallback.
+  if(PE_parse_boot_argn("boot-ui-focus",focus_name,sizeof(focus_name)) && focus_name[0]) {
+   focus_name[sizeof(focus_name)-1]=0;targets[1]=focus_name;targets[3]="backboardd";
+  }
+  // boot-ui-focus2=<process> likewise replaces the third slot (normally SpringBoard, role S).
+  if(PE_parse_boot_argn("boot-ui-focus2",focus2_name,sizeof(focus2_name)) && focus2_name[0]) {
+   focus2_name[sizeof(focus2_name)-1]=0;targets[2]=focus2_name;
+  }
+  // boot-ui-focus3/4 add two more traced slots (replacing the PreBoard/runningboardd rows).
+  if(PE_parse_boot_argn("boot-ui-focus3",focus3_name,sizeof(focus3_name)) && focus3_name[0]) {
+   focus3_name[sizeof(focus3_name)-1]=0;targets[3]=focus3_name;trace_slot[3]=1;
+  }
+  if(PE_parse_boot_argn("boot-ui-focus4",focus4_name,sizeof(focus4_name)) && focus4_name[0]) {
+   focus4_name[sizeof(focus4_name)-1]=0;targets[4]=focus4_name;trace_slot[4]=1;
+  }
+  PE_parse_boot_argn("boot-ui-follow",&follow_enabled,sizeof(follow_enabled));
+  if(follow_enabled==1)trace_slot[4]=trace_slot[1]=1;
+  chrono_focus_initialized=1;
+ }
+ // The previous pass's traces name the next processes to follow (a busy trace keeps the previous choice).
+ if(follow_enabled==1 && boot_ui_trace_role_peer) {
+  int first=boot_ui_trace_role_peer(1),second=boot_ui_trace_role_peer(3);
+  if(first>=0) {
+   if(first!=follow_pid[0])second=0;   // slot 4's trace belongs to the previous choice
+   follow_pid[0]=first;
+   if(second>=0)follow_pid[1]=first>0 && second!=first?second:0;
+  }
+ }
+ for(unsigned i=0;i<10;++i)snprintf(capture_rows[i],120,"%.17s: absent from this process pass",targets[i]);
+ capture_seen=0;
+ if(boot_ui_trace_begin)boot_ui_trace_begin();
+ // No waiting for exec/exit transitions; callouts run outside proc_list_lock.
+ proc_iterate(PROC_ALLPROCLIST|PROC_NOWAITTRANS,capture,NULL,selected,NULL);
+ if(boot_ui_trace_publish)boot_ui_trace_publish();
+ ++capture_passes;
+ if(!__atomic_exchange_n(&publish_lock,1,__ATOMIC_ACQUIRE)) {
+  memcpy(published_rows,capture_rows,sizeof(published_rows));
+  published_passes=capture_passes;published_seen=capture_seen;
+  __atomic_store_n(&publish_lock,0,__ATOMIC_RELEASE);
+ }
+ __atomic_store_n(&boot_process_busy,0,__ATOMIC_RELEASE);
+}
+void boot_process_snapshot(void) {
+ // One reader: the diagnostic monitor. Never allocate, walk processes or wait
+ // for the worker; leave the previous complete display snapshot if it is busy.
+ if(__atomic_exchange_n(&publish_lock,1,__ATOMIC_ACQUIRE))return;
+ memcpy(boot_process_rows,published_rows,sizeof(boot_process_rows));
+ boot_process_passes=published_passes;boot_process_seen=published_seen;
+ __atomic_store_n(&publish_lock,0,__ATOMIC_RELEASE);
+}

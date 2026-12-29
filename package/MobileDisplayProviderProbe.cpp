@@ -1,1 +1,71 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gT2ZmbGluZSBrZXJuZWwtbGlua2VkIGNsYXNzIGluaXRpYWxpemF0aW9uIGFuZCBnZW51aW5lIG9yaWdpbmFsIGNsaWVudCBxdWVyeS4KLy8gVGhpcyBkb2VzIG5vdCBwdWJsaXNoIGEgZGlzcGxheSwgcmVuZGVyLCBvciByZXBsYWNlIGEgc3lzdGVtIGRpc3BsYXkgbGlzdC4KI2luY2x1ZGUgPElPS2l0L0lPU2VydmljZS5oPgojaW5jbHVkZSA8SU9LaXQvSU9Vc2VyQ2xpZW50Lmg+CiNpbmNsdWRlIDxJT0tpdC9JT0xpYi5oPgojaW5jbHVkZSA8bGlia2Vybi9jKysvT1NNZXRhQ2xhc3MuaD4KI2luY2x1ZGUgPHBleHBlcnQvcGV4cGVydC5oPgojaW5jbHVkZSA8bWFjaC9rbW9kLmg+CmV4dGVybiAiQyIga21vZF9pbmZvX3QgZ19rZXJuZWxfa21vZF9pbmZvOwpleHRlcm4gIkMiIHZvaWQgbmF0aXZlX21vYmlsZV9kaXNwbGF5X3N0YXRpY19pbml0KHZvaWQpCiAgICBfX2FzbV9fKCJfX0dMT0JBTF9fc3ViX0lfTmF0aXZlTW9iaWxlRGlzcGxheS5jcHAiKTsKZXh0ZXJuICJDIiBJT1NlcnZpY2UgKm5hdGl2ZV9tb2JpbGVfZGlzcGxheV9jcmVhdGUodm9pZCk7CmV4dGVybiAiQyIgewp2b2xhdGlsZSB1aW50MzJfdCBuYXRpdmVfbW9iaWxlX3Byb3ZpZGVyX3N0YWdlOwp2b2xhdGlsZSBpbnQgbmF0aXZlX21vYmlsZV9wcm92aWRlcl9tZXRhX3N0YXR1cyA9IC0xOwp2b2xhdGlsZSBpbnQgbmF0aXZlX21vYmlsZV9wcm92aWRlcl9xdWVyeV9zdGF0dXMgPSAtMTsKdm9sYXRpbGUgdWludDY0X3QgbmF0aXZlX21vYmlsZV9wcm92aWRlcl9vYmplY3Q7CnZvbGF0aWxlIHVpbnQ2NF90IG5hdGl2ZV9tb2JpbGVfcHJvdmlkZXJfY2xpZW50Owp2b2xhdGlsZSB1aW50NjRfdCBuYXRpdmVfbW9iaWxlX3Byb3ZpZGVyX2RpbWVuc2lvbnNbMl07CnZvbGF0aWxlIHVpbnQ2NF90IG5hdGl2ZV9tb2JpbGVfcHJvdmlkZXJfZXhwZWN0ZWRbMl07CnZvbGF0aWxlIHVpbnQzMl90IG5hdGl2ZV9tb2JpbGVfcHJvdmlkZXJfcGFyZW50X21hdGNoOwp2b2xhdGlsZSB1aW50MzJfdCBuYXRpdmVfbW9iaWxlX3Byb3ZpZGVyX3JlbGVhc2VkOwp2b2lkIG5hdGl2ZV9tb2JpbGVfZGlzcGxheV9wcm92aWRlcl9wcm9iZSh2b2lkKTsKX19hdHRyaWJ1dGVfXygobm9pbmxpbmUpKSB2b2lkIG5hdGl2ZV9tb2JpbGVfZGlzcGxheV9wcm92aWRlcl9jaGVja3BvaW50KHZvaWQpOwp2b2lkIG5hdGl2ZV9tb2JpbGVfZGlzcGxheV9wcm92aWRlcl9jaGVja3BvaW50KHZvaWQpIHsgX19hc21fXyB2b2xhdGlsZSgiIiA6OjogIm1lbW9yeSIpOyB9CnZvaWQgbmF0aXZlX21vYmlsZV9kaXNwbGF5X3Byb3ZpZGVyX3Byb2JlKHZvaWQpIHsKICAgIC8vIFRoaXMgY29kZSBpcyBsaW5rZWQgaW50byBvdXIga2VybmVsIGFuZCB0aGVyZWZvcmUgcmVnaXN0ZXJzIHVuZGVyIGl0cwogICAgLy8gYWN0dWFsIGtlcm5lbCBvd25lciwgYWZ0ZXIgdGhlIG9yaWdpbmFsIHBhcmVudCBrZXh0IGhhcyBpbml0aWFsaXplZC4KICAgIC8vIE9ubHkgb3VyIG9iamVjdCdzIGluaXRpYWxpemVyIHNlY3Rpb24gaXMgZGVmZXJyZWQ7IG9yaWdpbmFsIGJ5dGVzIHN0YXkKICAgIC8vIHVuY2hhbmdlZC4gTm9ybWFsIHN0YW5kYWxvbmUga2V4dCBsb2FkaW5nIHdvdWxkIGluaXRpYWxpemUgZGVwZW5kZW5jaWVzLgogICAgbmF0aXZlX21vYmlsZV9wcm92aWRlcl9zdGFnZSA9IDE7CiAgICB2b2lkICpoYW5kbGUgPSBPU01ldGFDbGFzczo6cHJlTW9kTG9hZChnX2tlcm5lbF9rbW9kX2luZm8ubmFtZSk7CiAgICBpZiAoIWhhbmRsZSkgeyBuYXRpdmVfbW9iaWxlX2Rpc3BsYXlfcHJvdmlkZXJfY2hlY2twb2ludCgpOyByZXR1cm47IH0KICAgIG5hdGl2ZV9tb2JpbGVfZGlzcGxheV9zdGF0aWNfaW5pdCgpOwogICAgbmF0aXZlX21vYmlsZV9wcm92aWRlcl9tZXRhX3N0YXR1cyA9IE9TTWV0YUNsYXNzOjpwb3N0TW9kTG9hZChoYW5kbGUpOwogICAgaWYgKG5hdGl2ZV9tb2JpbGVfcHJvdmlkZXJfbWV0YV9zdGF0dXMpIHsgbmF0aXZlX21vYmlsZV9kaXNwbGF5X3Byb3ZpZGVyX2NoZWNrcG9pbnQoKTsgcmV0dXJuOyB9CiAgICBuYXRpdmVfbW9iaWxlX3Byb3ZpZGVyX3N0YWdlID0gMjsKICAgIElPU2VydmljZSAqcHJvdmlkZXIgPSBuYXRpdmVfbW9iaWxlX2Rpc3BsYXlfY3JlYXRlKCk7CiAgICBuYXRpdmVfbW9iaWxlX3Byb3ZpZGVyX29iamVjdCA9ICh1aW50cHRyX3QpcHJvdmlkZXI7CiAgICBpZiAoIXByb3ZpZGVyKSB7IG5hdGl2ZV9tb2JpbGVfZGlzcGxheV9wcm92aWRlcl9jaGVja3BvaW50KCk7IHJldHVybjsgfQogICAgbmF0aXZlX21vYmlsZV9wcm92aWRlcl9wYXJlbnRfbWF0Y2ggPSBwcm92aWRlci0+bWV0YUNhc3QoIklPTW9iaWxlRnJhbWVidWZmZXIiKSAhPSBudWxscHRyOwogICAgUEVfVmlkZW8gdmlkZW8gPSB7fTsKICAgIFBFX2N1cnJlbnRfY29uc29sZSgmdmlkZW8pOwogICAgbmF0aXZlX21vYmlsZV9wcm92aWRlcl9leHBlY3RlZFswXSA9IHZpZGVvLnZfd2lkdGg7CiAgICBuYXRpdmVfbW9iaWxlX3Byb3ZpZGVyX2V4cGVjdGVkWzFdID0gdmlkZW8udl9oZWlnaHQ7CiAgICBuYXRpdmVfbW9iaWxlX3Byb3ZpZGVyX3N0YWdlID0gMzsKICAgIElPVXNlckNsaWVudCAqY2xpZW50ID0gT1NEeW5hbWljQ2FzdChJT1VzZXJDbGllbnQsCiAgICAgICAgT1NNZXRhQ2xhc3M6OmFsbG9jQ2xhc3NXaXRoTmFtZSgiSU9Nb2JpbGVGcmFtZWJ1ZmZlclVzZXJDbGllbnQiKSk7CiAgICBuYXRpdmVfbW9iaWxlX3Byb3ZpZGVyX2NsaWVudCA9ICh1aW50cHRyX3QpY2xpZW50OwogICAgYm9vbCBhdHRhY2hlZCA9IGZhbHNlLCBzdGFydGVkID0gZmFsc2U7CiAgICBpZiAoY2xpZW50ICYmIGNsaWVudC0+aW5pdCgpICYmIChhdHRhY2hlZCA9IGNsaWVudC0+YXR0YWNoKHByb3ZpZGVyKSkgJiYKICAgICAgICAoc3RhcnRlZCA9IGNsaWVudC0+c3RhcnQocHJvdmlkZXIpKSkgewogICAgICAgIG5hdGl2ZV9tb2JpbGVfcHJvdmlkZXJfc3RhZ2UgPSA0OwogICAgICAgIHVpbnQ2NF90IHZhbHVlc1syXSA9IHtVSU5UNjRfTUFYLFVJTlQ2NF9NQVh9OwogICAgICAgIElPRXh0ZXJuYWxNZXRob2RBcmd1bWVudHMgYXJndW1lbnRzID0ge307CiAgICAgICAgYXJndW1lbnRzLnNjYWxhck91dHB1dCA9IHZhbHVlczsKICAgICAgICBhcmd1bWVudHMuc2NhbGFyT3V0cHV0Q291bnQgPSAyOwogICAgICAgIG5hdGl2ZV9tb2JpbGVfcHJvdmlkZXJfcXVlcnlfc3RhdHVzID0gY2xpZW50LT5leHRlcm5hbE1ldGhvZCg4LCZhcmd1bWVudHMsbnVsbHB0cixudWxscHRyLG51bGxwdHIpOwogICAgICAgIG5hdGl2ZV9tb2JpbGVfcHJvdmlkZXJfZGltZW5zaW9uc1swXSA9IHZhbHVlc1swXTsKICAgICAgICBuYXRpdmVfbW9iaWxlX3Byb3ZpZGVyX2RpbWVuc2lvbnNbMV0gPSB2YWx1ZXNbMV07CiAgICAgICAgbmF0aXZlX21vYmlsZV9wcm92aWRlcl9zdGFnZSA9IDU7CiAgICB9CiAgICBpZiAoc3RhcnRlZCkgY2xpZW50LT5zdG9wKHByb3ZpZGVyKTsKICAgIGlmIChhdHRhY2hlZCkgY2xpZW50LT5kZXRhY2gocHJvdmlkZXIpOwogICAgaWYgKGNsaWVudCkgY2xpZW50LT5yZWxlYXNlKCk7CiAgICBwcm92aWRlci0+cmVsZWFzZSgpOwogICAgbmF0aXZlX21vYmlsZV9wcm92aWRlcl9yZWxlYXNlZCA9IDE7CiAgICBuYXRpdmVfbW9iaWxlX2Rpc3BsYXlfcHJvdmlkZXJfY2hlY2twb2ludCgpOwp9Cn0K
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Offline kernel-linked class initialization and genuine original client query.
+// This does not publish a display, render, or replace a system display list.
+#include <IOKit/IOService.h>
+#include <IOKit/IOUserClient.h>
+#include <IOKit/IOLib.h>
+#include <libkern/c++/OSMetaClass.h>
+#include <pexpert/pexpert.h>
+#include <mach/kmod.h>
+extern "C" kmod_info_t g_kernel_kmod_info;
+extern "C" void native_mobile_display_static_init(void)
+    __asm__("__GLOBAL__sub_I_NativeMobileDisplay.cpp");
+extern "C" IOService *native_mobile_display_create(void);
+extern "C" {
+volatile uint32_t native_mobile_provider_stage;
+volatile int native_mobile_provider_meta_status = -1;
+volatile int native_mobile_provider_query_status = -1;
+volatile uint64_t native_mobile_provider_object;
+volatile uint64_t native_mobile_provider_client;
+volatile uint64_t native_mobile_provider_dimensions[2];
+volatile uint64_t native_mobile_provider_expected[2];
+volatile uint32_t native_mobile_provider_parent_match;
+volatile uint32_t native_mobile_provider_released;
+void native_mobile_display_provider_probe(void);
+__attribute__((noinline)) void native_mobile_display_provider_checkpoint(void);
+void native_mobile_display_provider_checkpoint(void) { __asm__ volatile("" ::: "memory"); }
+void native_mobile_display_provider_probe(void) {
+    // This code is linked into our kernel and therefore registers under its
+    // actual kernel owner, after the original parent kext has initialized.
+    // Only our object's initializer section is deferred; original bytes stay
+    // unchanged. Normal standalone kext loading would initialize dependencies.
+    native_mobile_provider_stage = 1;
+    void *handle = OSMetaClass::preModLoad(g_kernel_kmod_info.name);
+    if (!handle) { native_mobile_display_provider_checkpoint(); return; }
+    native_mobile_display_static_init();
+    native_mobile_provider_meta_status = OSMetaClass::postModLoad(handle);
+    if (native_mobile_provider_meta_status) { native_mobile_display_provider_checkpoint(); return; }
+    native_mobile_provider_stage = 2;
+    IOService *provider = native_mobile_display_create();
+    native_mobile_provider_object = (uintptr_t)provider;
+    if (!provider) { native_mobile_display_provider_checkpoint(); return; }
+    native_mobile_provider_parent_match = provider->metaCast("IOMobileFramebuffer") != nullptr;
+    PE_Video video = {};
+    PE_current_console(&video);
+    native_mobile_provider_expected[0] = video.v_width;
+    native_mobile_provider_expected[1] = video.v_height;
+    native_mobile_provider_stage = 3;
+    IOUserClient *client = OSDynamicCast(IOUserClient,
+        OSMetaClass::allocClassWithName("IOMobileFramebufferUserClient"));
+    native_mobile_provider_client = (uintptr_t)client;
+    bool attached = false, started = false;
+    if (client && client->init() && (attached = client->attach(provider)) &&
+        (started = client->start(provider))) {
+        native_mobile_provider_stage = 4;
+        uint64_t values[2] = {UINT64_MAX,UINT64_MAX};
+        IOExternalMethodArguments arguments = {};
+        arguments.scalarOutput = values;
+        arguments.scalarOutputCount = 2;
+        native_mobile_provider_query_status = client->externalMethod(8,&arguments,nullptr,nullptr,nullptr);
+        native_mobile_provider_dimensions[0] = values[0];
+        native_mobile_provider_dimensions[1] = values[1];
+        native_mobile_provider_stage = 5;
+    }
+    if (started) client->stop(provider);
+    if (attached) client->detach(provider);
+    if (client) client->release();
+    provider->release();
+    native_mobile_provider_released = 1;
+    native_mobile_display_provider_checkpoint();
+}
+}

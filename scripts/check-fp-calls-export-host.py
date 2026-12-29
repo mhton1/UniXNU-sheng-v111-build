@@ -1,1 +1,154 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJIb3N0IEFTYW4vVUJTYW4gdmVyaWZpY2F0aW9uIGZvciBGcENhbGxFeHBvcnQuaCAoa2Vybi51bml4bnVfZnBfY2FsbHMpIGFuZCBpdHMgQm9vdERpYWdFeHBvcnQuYyByZWFkZXIuIiIiCmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCB0ZW1wZmlsZQpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKClJPT1QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpQQUNLQUdFID0gUk9PVCAvICdwYWNrYWdlJwoKVEVTVCA9IHInJycKI2luY2x1ZGUgPGFzc2VydC5oPgojaW5jbHVkZSA8c3RkZGVmLmg+CiNpbmNsdWRlIDxzdGRsaWIuaD4KI2luY2x1ZGUgPHN0cmluZy5oPgojaW5jbHVkZSAiRnBDYWxsRXhwb3J0LmgiCgovKiBUaGUgbGF5b3V0IHRoZSBYTlUgcGF0Y2ggKGlva2l0LWZhaXJwbGF5LXVjLWNhbGwtcmVwb3J0LnBhdGNoKSB3cml0ZXMuICovCl9TdGF0aWNfYXNzZXJ0KHNpemVvZihzdHJ1Y3Qgc2hlbmdfZnBfY2FsbCkgPT0gNDAsICJlbnRyeSBzaXplIik7Cl9TdGF0aWNfYXNzZXJ0KG9mZnNldG9mKHN0cnVjdCBzaGVuZ19mcF9jYWxsLCBzZXEpID09IDAsICJzZXEiKTsKX1N0YXRpY19hc3NlcnQob2Zmc2V0b2Yoc3RydWN0IHNoZW5nX2ZwX2NhbGwsIHBpZCkgPT0gNCwgInBpZCIpOwpfU3RhdGljX2Fzc2VydChvZmZzZXRvZihzdHJ1Y3Qgc2hlbmdfZnBfY2FsbCwgc2VsZWN0b3IpID09IDgsICJzZWxlY3RvciIpOwpfU3RhdGljX2Fzc2VydChvZmZzZXRvZihzdHJ1Y3Qgc2hlbmdfZnBfY2FsbCwgcmVzdWx0KSA9PSAxMiwgInJlc3VsdCIpOwpfU3RhdGljX2Fzc2VydChvZmZzZXRvZihzdHJ1Y3Qgc2hlbmdfZnBfY2FsbCwgc2NhbGFyX2luKSA9PSAxNiwgInNjYWxhcl9pbiIpOwpfU3RhdGljX2Fzc2VydChvZmZzZXRvZihzdHJ1Y3Qgc2hlbmdfZnBfY2FsbCwgc3RydWN0X2luKSA9PSAyMCwgInN0cnVjdF9pbiIpOwpfU3RhdGljX2Fzc2VydChvZmZzZXRvZihzdHJ1Y3Qgc2hlbmdfZnBfY2FsbCwgc2NhbGFyX291dCkgPT0gMjQsICJzY2FsYXJfb3V0Iik7Cl9TdGF0aWNfYXNzZXJ0KG9mZnNldG9mKHN0cnVjdCBzaGVuZ19mcF9jYWxsLCBzdHJ1Y3Rfb3V0KSA9PSAyOCwgInN0cnVjdF9vdXQiKTsKX1N0YXRpY19hc3NlcnQob2Zmc2V0b2Yoc3RydWN0IHNoZW5nX2ZwX2NhbGwsIHRpbWUpID09IDMyLCAidGltZSIpOwpfU3RhdGljX2Fzc2VydChTSEVOR19GUF9DQUxMX1JJTkcgPT0gNjQgJiYgU0hFTkdfRlBfQ0FMTF9TRUxFQ1RPUlMgPT0gNjQsICJzaXplcyIpOwoKc3RhdGljIHZvaWQgcHV0KHN0cnVjdCBzaGVuZ19mcF9jYWxsX2RpYWcgKmQsIHVpbnQzMl90IHNlcSwgdWludDMyX3Qgc2VsLCBpbnQzMl90IHJjKSB7CiAgICBzdHJ1Y3Qgc2hlbmdfZnBfY2FsbCAqZSA9ICZkLT5yaW5nWyhzZXEgLSAxdSkgJiAoU0hFTkdfRlBfQ0FMTF9SSU5HIC0gMXUpXTsKICAgIG1lbXNldChlLCAwLCBzaXplb2YgKmUpOwogICAgZS0+c2VxID0gc2VxOwogICAgZS0+cGlkID0gMTAwOTsKICAgIGUtPnNlbGVjdG9yID0gc2VsOwogICAgZS0+cmVzdWx0ID0gcmM7CiAgICBlLT5zY2FsYXJfaW4gPSAyOwogICAgZS0+c3RydWN0X2luID0gMTIzMDsKICAgIGUtPnNjYWxhcl9vdXQgPSAxOwogICAgZS0+c3RydWN0X291dCA9IDB4ODAwMDAwMDB1IHwgNDA5NnU7CiAgICBlLT50aW1lID0gNTAwMHVsbCArIHNlcTsKfQoKc3RhdGljIHZvaWQgY2hlY2tfYm91bmRlZChjb25zdCBzdHJ1Y3Qgc2hlbmdfZnBfY2FsbF9kaWFnICpkLCBzaXplX3QgY2FwKSB7CiAgICBjaGFyICpidWYgPSAoY2hhciAqKW1hbGxvYyhjYXAgPyBjYXAgOiAxKTsKICAgIGFzc2VydChidWYgIT0gTlVMTCk7CiAgICBzaXplX3QgbiA9IHNoZW5nX2ZwX2NhbGxfdGV4dChkLCBidWYsIGNhcCk7CiAgICBpZiAoY2FwIDwgMikgewogICAgICAgIGFzc2VydChuID09IDApOwogICAgICAgIGlmIChjYXAgPT0gMSkgYXNzZXJ0KGJ1ZlswXSA9PSAnXDAnKTsKICAgIH0gZWxzZSB7CiAgICAgICAgYXNzZXJ0KG4gPiAwICYmIG4gPCBjYXAgJiYgc3RybGVuKGJ1ZikgPT0gbiAmJiBidWZbbiAtIDFdID09ICdcbicpOwogICAgfQogICAgZnJlZShidWYpOwp9CgppbnQgbWFpbih2b2lkKSB7CiAgICBzdGF0aWMgc3RydWN0IHNoZW5nX2ZwX2NhbGxfZGlhZyBkOwogICAgY2hhciBvdXRbU0hFTkdfRlBfQ0FMTF9URVhUXTsKCiAgICBtZW1zZXQoJmQsIDAsIHNpemVvZiBkKTsKICAgIGQubm93ID0gOTsKICAgIHNoZW5nX2ZwX2NhbGxfdGV4dCgmZCwgb3V0LCBzaXplb2Ygb3V0KTsKICAgIGFzc2VydChzdHJjbXAob3V0LCAic2VxPTAgbm93PTkgb3RoZXJfc2VsZWN0b3JzPTAgcmVjb3JkZWQ9MFxuc2VsZWN0b3JzOiBub25lXG5ub25lXG4iKSA9PSAwKTsKICAgIHNoZW5nX2ZwX2NhbGxfdGV4dChOVUxMLCBvdXQsIHNpemVvZiBvdXQpOwogICAgYXNzZXJ0KHN0cmNtcChvdXQsICJzZXE9MCBub3c9MCBvdGhlcl9zZWxlY3RvcnM9MCByZWNvcmRlZD0wXG5zZWxlY3RvcnM6IG5vbmVcbm5vbmVcbiIpID09IDApOwoKICAgIC8qIFBlci1zZWxlY3RvciBjb3VudHMgc2hvdyBmYWlsdXJlcyBhbmQgdGhlIGxhc3QgZmFpbGluZyByZXN1bHQgb25seSB3aGVuIHRoZXJlIHdlcmUgZmFpbHVyZXMuICovCiAgICBtZW1zZXQoJmQsIDAsIHNpemVvZiBkKTsKICAgIGQuY2FsbHNbM10gPSA1OwogICAgZC5jYWxsc1s3XSA9IDI7CiAgICBkLmZhaWx1cmVzWzddID0gMTsKICAgIGQubGFzdF9mYWlsdXJlWzddID0gKGludDMyX3QpMHhlMDAwMDJjMjsKICAgIHB1dCgmZCwgMSwgMywgMCk7CiAgICBwdXQoJmQsIDIsIDcsIChpbnQzMl90KTB4ZmZmZjVlMmEpOwogICAgZC5zZXEgPSAyOwogICAgZC5vdGhlciA9IDQ7CiAgICBkLm5vdyA9IDc3Nzc7CiAgICBzaGVuZ19mcF9jYWxsX3RleHQoJmQsIG91dCwgc2l6ZW9mIG91dCk7CiAgICBhc3NlcnQoc3RyY21wKG91dCwKICAgICAgICAgICAgICAgICAgInNlcT0yIG5vdz03Nzc3IG90aGVyX3NlbGVjdG9ycz00IHJlY29yZGVkPTJcbiIKICAgICAgICAgICAgICAgICAgInNlbGVjdG9yczogMzo1IDc6Mi8xOjB4ZTAwMDAyYzJcbiIKICAgICAgICAgICAgICAgICAgIjEgdD01MDAxIHBpZD0xMDA5IHNlbD0zIHJjPTB4MCBpbj0yLzEyMzAgb3V0PTEvNDA5NmRcbiIKICAgICAgICAgICAgICAgICAgIjIgdD01MDAyIHBpZD0xMDA5IHNlbD03IHJjPTB4ZmZmZjVlMmEgaW49Mi8xMjMwIG91dD0xLzQwOTZkXG4iKSA9PSAwKTsKCiAgICAvKiBBIHRvcm4gc2xvdCBpcyBza2lwcGVkLiAqLwogICAgZC5yaW5nWzBdLnNlcSA9IDA7CiAgICBzaGVuZ19mcF9jYWxsX3RleHQoJmQsIG91dCwgc2l6ZW9mIG91dCk7CiAgICBhc3NlcnQoc3Ryc3RyKG91dCwgInJlY29yZGVkPTFcbiIpICYmICFzdHJzdHIob3V0LCAiXG4xIHQ9IikpOwoKICAgIC8qIFJpbmcgd3JhcDogb25seSB0aGUgbGFzdCA2NCwgYW5kIGEgc2VxdWVuY2UgZW5kaW5nIGF0IFVJTlQzMl9NQVggdGVybWluYXRlcy4gKi8KICAgIG1lbXNldCgmZCwgMCwgc2l6ZW9mIGQpOwogICAgZm9yICh1aW50MzJfdCBzID0gMTsgcyA8PSAyMDA7ICsrcykgcHV0KCZkLCBzLCAxLCAwKTsKICAgIGQuc2VxID0gMjAwOwogICAgc2hlbmdfZnBfY2FsbF90ZXh0KCZkLCBvdXQsIHNpemVvZiBvdXQpOwogICAgYXNzZXJ0KHN0cnN0cihvdXQsICJyZWNvcmRlZD02NFxuIikgJiYgc3Ryc3RyKG91dCwgIlxuMTM3IHQ9IikgJiYgIXN0cnN0cihvdXQsICJcbjEzNiB0PSIpKTsKICAgIG1lbXNldCgmZCwgMCwgc2l6ZW9mIGQpOwogICAgZm9yICh1aW50MzJfdCBzID0gMHhmZmZmZmZjMHU7IHMgIT0gMDsgKytzKSBwdXQoJmQsIHMsIDIsIDApOwogICAgZC5zZXEgPSAweGZmZmZmZmZmdTsKICAgIHNoZW5nX2ZwX2NhbGxfdGV4dCgmZCwgb3V0LCBzaXplb2Ygb3V0KTsKICAgIGFzc2VydChzdHJzdHIob3V0LCAicmVjb3JkZWQ9NjRcbiIpKTsKCiAgICAvKiBXaWRlc3QgY29udGVudCBzdGF5cyBpbnNpZGUgZXZlcnkgY2FwYWNpdHkuICovCiAgICBtZW1zZXQoJmQsIDAsIHNpemVvZiBkKTsKICAgIGZvciAodW5zaWduZWQgcyA9IDA7IHMgPCBTSEVOR19GUF9DQUxMX1NFTEVDVE9SUzsgKytzKSB7CiAgICAgICAgZC5jYWxsc1tzXSA9IH4wdTsKICAgICAgICBkLmZhaWx1cmVzW3NdID0gfjB1OwogICAgICAgIGQubGFzdF9mYWlsdXJlW3NdID0gKGludDMyX3QpMHg4MDAwMDAwMHU7CiAgICB9CiAgICBmb3IgKHVpbnQzMl90IHMgPSAxOyBzIDw9IDY0OyArK3MpIHsKICAgICAgICBwdXQoJmQsIHMsIH4wdSwgKGludDMyX3QpMHg4MDAwMDAwMHUpOwogICAgICAgIHN0cnVjdCBzaGVuZ19mcF9jYWxsICplID0gJmQucmluZ1tzIC0gMV07CiAgICAgICAgZS0+cGlkID0gLTIxNDc0ODM2NDcgLSAxOwogICAgICAgIGUtPnNjYWxhcl9pbiA9IGUtPnNjYWxhcl9vdXQgPSB+MHU7CiAgICAgICAgZS0+c3RydWN0X2luID0gZS0+c3RydWN0X291dCA9IH4wdTsKICAgICAgICBlLT50aW1lID0gfjB1bGw7CiAgICB9CiAgICBkLnNlcSA9IDY0OwogICAgZC5vdGhlciA9IH4wdTsKICAgIGQubm93ID0gfjB1bGw7CiAgICBzaXplX3QgbiA9IHNoZW5nX2ZwX2NhbGxfdGV4dCgmZCwgb3V0LCBzaXplb2Ygb3V0KTsKICAgIGFzc2VydChuIDwgc2l6ZW9mIG91dCAtIDEgJiYgb3V0W24gLSAxXSA9PSAnXG4nKTsKICAgIGFzc2VydChzdHJzdHIob3V0LCAicGlkPS0yMTQ3NDgzNjQ4IikgIT0gTlVMTCk7CiAgICBmb3IgKHNpemVfdCBjYXAgPSAwOyBjYXAgPCAxMjg7ICsrY2FwKSBjaGVja19ib3VuZGVkKCZkLCBjYXApOwogICAgY2hlY2tfYm91bmRlZCgmZCwgc2l6ZW9mIG91dCk7CiAgICByZXR1cm4gMDsKfQonJycKCgpkZWYgbWFpbigpIC0+IE5vbmU6CiAgICBleHBvcnQgPSAoUEFDS0FHRSAvICdCb290RGlhZ0V4cG9ydC5jJykucmVhZF90ZXh0KCkKICAgIGZvciBtYXJrZXIgaW4gKCcjaW5jbHVkZSAiRnBDYWxsRXhwb3J0LmgiJywgJ3VuaXhudV91Y19jYWxscycsICd1bml4bnVfdWNfc2VxJywgJ3VuaXhudV91Y19zZWxfY2FsbHMnLAogICAgICAgICAgICAgICAgICAgJ3VuaXhudV91Y19zZWxfZmFpbHVyZXMnLCAndW5peG51X3VjX3NlbF9sYXN0X2ZhaWx1cmUnLCAndW5peG51X3VjX290aGVyX3NlbGVjdG9ycycsCiAgICAgICAgICAgICAgICAgICAnU1lTQ1RMX1BST0MoX2tlcm4sIE9JRF9BVVRPLCB1bml4bnVfZnBfY2FsbHMsJyk6CiAgICAgICAgaWYgbWFya2VyIG5vdCBpbiBleHBvcnQ6CiAgICAgICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoZidGQUlMOiBCb290RGlhZ0V4cG9ydC5jIGxhY2tzIHttYXJrZXIhcn0nKQogICAgcmVhZGVyID0gZXhwb3J0W2V4cG9ydC5pbmRleCgnc3RhdGljIGludCB1bml4bnVfZnBfY2FsbHMgU1lTQ1RMX0hBTkRMRVJfQVJHUycpOl0KICAgIGZvciBtYXJrZXIgaW4gKCdfX2F0b21pY190aHJlYWRfZmVuY2UoX19BVE9NSUNfQUNRVUlSRSknLCAnSU9NYWxsb2NEYXRhKHNpemVvZiAqZGlhZyknLCAnSU9GcmVlRGF0YShkaWFnLCBzaXplb2YgKmRpYWcpJyk6CiAgICAgICAgaWYgbWFya2VyIG5vdCBpbiByZWFkZXI6CiAgICAgICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoZidGQUlMOiB0aGUga2Vybi51bml4bnVfZnBfY2FsbHMgcmVhZGVyIGxhY2tzIHttYXJrZXIhcn0nKQogICAgd2l0aCB0ZW1wZmlsZS5UZW1wb3JhcnlEaXJlY3RvcnkocHJlZml4PSdzaGVuZy1mcC1jYWxscy0nKSBhcyB0bXBfczoKICAgICAgICB0bXAgPSBQYXRoKHRtcF9zKQogICAgICAgIHNyYywgYmluYXJ5ID0gdG1wIC8gJ2ZwX2NhbGxzX3Rlc3QuYycsIHRtcCAvICdmcF9jYWxsc190ZXN0JwogICAgICAgIHNyYy53cml0ZV90ZXh0KFRFU1QpCiAgICAgICAgc3VicHJvY2Vzcy5ydW4oWydjYycsICctc3RkPWMxMScsICctV2FsbCcsICctV2V4dHJhJywgJy1XZXJyb3InLCAnLWZzYW5pdGl6ZT1hZGRyZXNzLHVuZGVmaW5lZCcsCiAgICAgICAgICAgICAgICAgICAgICAgICctZm5vLXNhbml0aXplLXJlY292ZXI9YWxsJywgZictSXtQQUNLQUdFfScsIHN0cihzcmMpLCAnLW8nLCBzdHIoYmluYXJ5KV0sIGNoZWNrPVRydWUpCiAgICAgICAgc3VicHJvY2Vzcy5ydW4oW3N0cihiaW5hcnkpXSwgY2hlY2s9VHJ1ZSkKICAgIHByaW50KCdQQVNTOiBGcENhbGxFeHBvcnQuaCA0MC1ieXRlIGVudHJ5IGxheW91dCwgcGVyLXNlbGVjdG9yIGNvdW50cywgb2xkZXN0LWZpcnN0IHJpbmcsIHRvcm4tc2xvdCBza2lwLCBkZXNjcmlwdG9yICcKICAgICAgICAgICdtYXJrcywgd3JhcCBuZWFyIFVJTlQzMl9NQVggYW5kIGNhcGFjaXR5IGJvdW5kcyB1bmRlciBBU2FuIGFuZCBVQlNhbjsgQm9vdERpYWdFeHBvcnQuYyBleHBvcnRzIGtlcm4udW5peG51X2ZwX2NhbGxzJykKCgppZiBfX25hbWVfXyA9PSAnX19tYWluX18nOgogICAgbWFpbigpCg==
+#!/usr/bin/env python3
+"""Host ASan/UBSan verification for FpCallExport.h (kern.unixnu_fp_calls) and its BootDiagExport.c reader."""
+import subprocess
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+PACKAGE = ROOT / 'package'
+
+TEST = r'''
+#include <assert.h>
+#include <stddef.h>
+#include <stdlib.h>
+#include <string.h>
+#include "FpCallExport.h"
+
+/* The layout the XNU patch (iokit-fairplay-uc-call-report.patch) writes. */
+_Static_assert(sizeof(struct sheng_fp_call) == 40, "entry size");
+_Static_assert(offsetof(struct sheng_fp_call, seq) == 0, "seq");
+_Static_assert(offsetof(struct sheng_fp_call, pid) == 4, "pid");
+_Static_assert(offsetof(struct sheng_fp_call, selector) == 8, "selector");
+_Static_assert(offsetof(struct sheng_fp_call, result) == 12, "result");
+_Static_assert(offsetof(struct sheng_fp_call, scalar_in) == 16, "scalar_in");
+_Static_assert(offsetof(struct sheng_fp_call, struct_in) == 20, "struct_in");
+_Static_assert(offsetof(struct sheng_fp_call, scalar_out) == 24, "scalar_out");
+_Static_assert(offsetof(struct sheng_fp_call, struct_out) == 28, "struct_out");
+_Static_assert(offsetof(struct sheng_fp_call, time) == 32, "time");
+_Static_assert(SHENG_FP_CALL_RING == 64 && SHENG_FP_CALL_SELECTORS == 64, "sizes");
+
+static void put(struct sheng_fp_call_diag *d, uint32_t seq, uint32_t sel, int32_t rc) {
+    struct sheng_fp_call *e = &d->ring[(seq - 1u) & (SHENG_FP_CALL_RING - 1u)];
+    memset(e, 0, sizeof *e);
+    e->seq = seq;
+    e->pid = 1009;
+    e->selector = sel;
+    e->result = rc;
+    e->scalar_in = 2;
+    e->struct_in = 1230;
+    e->scalar_out = 1;
+    e->struct_out = 0x80000000u | 4096u;
+    e->time = 5000ull + seq;
+}
+
+static void check_bounded(const struct sheng_fp_call_diag *d, size_t cap) {
+    char *buf = (char *)malloc(cap ? cap : 1);
+    assert(buf != NULL);
+    size_t n = sheng_fp_call_text(d, buf, cap);
+    if (cap < 2) {
+        assert(n == 0);
+        if (cap == 1) assert(buf[0] == '\0');
+    } else {
+        assert(n > 0 && n < cap && strlen(buf) == n && buf[n - 1] == '\n');
+    }
+    free(buf);
+}
+
+int main(void) {
+    static struct sheng_fp_call_diag d;
+    char out[SHENG_FP_CALL_TEXT];
+
+    memset(&d, 0, sizeof d);
+    d.now = 9;
+    sheng_fp_call_text(&d, out, sizeof out);
+    assert(strcmp(out, "seq=0 now=9 other_selectors=0 recorded=0\nselectors: none\nnone\n") == 0);
+    sheng_fp_call_text(NULL, out, sizeof out);
+    assert(strcmp(out, "seq=0 now=0 other_selectors=0 recorded=0\nselectors: none\nnone\n") == 0);
+
+    /* Per-selector counts show failures and the last failing result only when there were failures. */
+    memset(&d, 0, sizeof d);
+    d.calls[3] = 5;
+    d.calls[7] = 2;
+    d.failures[7] = 1;
+    d.last_failure[7] = (int32_t)0xe00002c2;
+    put(&d, 1, 3, 0);
+    put(&d, 2, 7, (int32_t)0xffff5e2a);
+    d.seq = 2;
+    d.other = 4;
+    d.now = 7777;
+    sheng_fp_call_text(&d, out, sizeof out);
+    assert(strcmp(out,
+                  "seq=2 now=7777 other_selectors=4 recorded=2\n"
+                  "selectors: 3:5 7:2/1:0xe00002c2\n"
+                  "1 t=5001 pid=1009 sel=3 rc=0x0 in=2/1230 out=1/4096d\n"
+                  "2 t=5002 pid=1009 sel=7 rc=0xffff5e2a in=2/1230 out=1/4096d\n") == 0);
+
+    /* A torn slot is skipped. */
+    d.ring[0].seq = 0;
+    sheng_fp_call_text(&d, out, sizeof out);
+    assert(strstr(out, "recorded=1\n") && !strstr(out, "\n1 t="));
+
+    /* Ring wrap: only the last 64, and a sequence ending at UINT32_MAX terminates. */
+    memset(&d, 0, sizeof d);
+    for (uint32_t s = 1; s <= 200; ++s) put(&d, s, 1, 0);
+    d.seq = 200;
+    sheng_fp_call_text(&d, out, sizeof out);
+    assert(strstr(out, "recorded=64\n") && strstr(out, "\n137 t=") && !strstr(out, "\n136 t="));
+    memset(&d, 0, sizeof d);
+    for (uint32_t s = 0xffffffc0u; s != 0; ++s) put(&d, s, 2, 0);
+    d.seq = 0xffffffffu;
+    sheng_fp_call_text(&d, out, sizeof out);
+    assert(strstr(out, "recorded=64\n"));
+
+    /* Widest content stays inside every capacity. */
+    memset(&d, 0, sizeof d);
+    for (unsigned s = 0; s < SHENG_FP_CALL_SELECTORS; ++s) {
+        d.calls[s] = ~0u;
+        d.failures[s] = ~0u;
+        d.last_failure[s] = (int32_t)0x80000000u;
+    }
+    for (uint32_t s = 1; s <= 64; ++s) {
+        put(&d, s, ~0u, (int32_t)0x80000000u);
+        struct sheng_fp_call *e = &d.ring[s - 1];
+        e->pid = -2147483647 - 1;
+        e->scalar_in = e->scalar_out = ~0u;
+        e->struct_in = e->struct_out = ~0u;
+        e->time = ~0ull;
+    }
+    d.seq = 64;
+    d.other = ~0u;
+    d.now = ~0ull;
+    size_t n = sheng_fp_call_text(&d, out, sizeof out);
+    assert(n < sizeof out - 1 && out[n - 1] == '\n');
+    assert(strstr(out, "pid=-2147483648") != NULL);
+    for (size_t cap = 0; cap < 128; ++cap) check_bounded(&d, cap);
+    check_bounded(&d, sizeof out);
+    return 0;
+}
+'''
+
+
+def main() -> None:
+    export = (PACKAGE / 'BootDiagExport.c').read_text()
+    for marker in ('#include "FpCallExport.h"', 'unixnu_uc_calls', 'unixnu_uc_seq', 'unixnu_uc_sel_calls',
+                   'unixnu_uc_sel_failures', 'unixnu_uc_sel_last_failure', 'unixnu_uc_other_selectors',
+                   'SYSCTL_PROC(_kern, OID_AUTO, unixnu_fp_calls,'):
+        if marker not in export:
+            raise SystemExit(f'FAIL: BootDiagExport.c lacks {marker!r}')
+    reader = export[export.index('static int unixnu_fp_calls SYSCTL_HANDLER_ARGS'):]
+    for marker in ('__atomic_thread_fence(__ATOMIC_ACQUIRE)', 'IOMallocData(sizeof *diag)', 'IOFreeData(diag, sizeof *diag)'):
+        if marker not in reader:
+            raise SystemExit(f'FAIL: the kern.unixnu_fp_calls reader lacks {marker!r}')
+    with tempfile.TemporaryDirectory(prefix='sheng-fp-calls-') as tmp_s:
+        tmp = Path(tmp_s)
+        src, binary = tmp / 'fp_calls_test.c', tmp / 'fp_calls_test'
+        src.write_text(TEST)
+        subprocess.run(['cc', '-std=c11', '-Wall', '-Wextra', '-Werror', '-fsanitize=address,undefined',
+                        '-fno-sanitize-recover=all', f'-I{PACKAGE}', str(src), '-o', str(binary)], check=True)
+        subprocess.run([str(binary)], check=True)
+    print('PASS: FpCallExport.h 40-byte entry layout, per-selector counts, oldest-first ring, torn-slot skip, descriptor '
+          'marks, wrap near UINT32_MAX and capacity bounds under ASan and UBSan; BootDiagExport.c exports kern.unixnu_fp_calls')
+
+
+if __name__ == '__main__':
+    main()

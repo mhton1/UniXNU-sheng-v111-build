@@ -1,1 +1,34 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaAojIFBhY2sgdGhlIGlQYWRPUyAyNyBHUFUgYWRkb24gKE5hdGl2ZU1ldGFsIGJ5IGRlZmF1bHQsIG9yIGxlZ2FjeSBtMnYvVHVybmlwIHdpdGggR1BVX0JBQ0tFTkQ9bTJ2KQojIGFuZCBpdHMgdHJ1c3QgYnVuZGxlIGZyb20gdGhlIGN1cnJlbnQgYnVpbGRzLgojIGlQYWRPUyAyNyB1c2VzIHB1cmUta2VybmVsIE5hdGl2ZUlPQTJBdWRpbywgc28gbm8gdXNlcnNwYWNlIGF1ZGlvIEhBTCBwbHVnaW4gaXMgYnVuZGxlZC4KIyB1c2FnZTogcGFjazI3LWdwdS5zaCBbbWFrZS1ncHUtYWRkb24gYXJncy4uLl0gICAtPiBvdXQvLi4uL2FkZG9uMjdnLmJpbiwgdHJ1c3QyN2cuYnVuZGxlCnNldCAtZXVvIHBpcGVmYWlsCkRFVklDRT0kKGNkICIkKGRpcm5hbWUgIiQwIikvLi4iICYmIHB3ZCkKVU5JWE5VX1JPT1Q9JHtVTklYTlVfUk9PVDotJERFVklDRS8uLi9VbmlYTlV9ClBBR0VfU0laRT0ke1VOSVhOVV9QQUdFX1NJWkU6LTE2Mzg0fQpHUFVfQkFDS0VORD0ke1VOSVhOVV9HUFVfQkFDS0VORDotJHtHUFVfQkFDS0VORDotbmF0aXZlfX0KQ0ZHX0RJUj0kKFsgIiRQQUdFX1NJWkUiID0gIjQwOTYiIF0gJiYgZWNobyBzaGVuZ19pcGFkb3MyN180ayB8fCBlY2hvIHNoZW5nX2lwYWRvczI3KQpYPSIkVU5JWE5VX1JPT1Qvb3V0L3NoZW5nL2lwYWRvcy0yNy4wLjEtMjRBNDQ2IgpUPSIkWC8kQ0ZHX0RJUi90cmVlIgppZiBbICIkR1BVX0JBQ0tFTkQiID0gIm5hdGl2ZSIgXTsgdGhlbgogIFA9JHtBRFJFTk9fUExVR0lOX0RJUjotJFQvYnVpbGQvbmF0aXZlLW1ldGFsLXBsdWdpbjI3fQogIFsgLWQgIiRQIiBdIHx8IFA9IiRUL2J1aWxkL2FkcmVuby1tZXRhbC1wbHVnaW4yNyIKZWxzZQogIFA9JHtBRFJFTk9fUExVR0lOX0RJUjotJFQvYnVpbGQvYWRyZW5vLW1ldGFsLXBsdWdpbjI3fQpmaQpybSAtZiAiJFgvZ3B1MjcuYmluIiAiJFgvYWRkb24yN2cuYmluIiAiJFgvdHJ1c3QyN2cuYnVuZGxlIgpBRFJFTk9fUExVR0lOX0RJUj0iJFAiIHB5dGhvbjMgIiRUL3NjcmlwdHMvbWFrZS1ncHUtYWRkb24ucHkiIC0tcHVibGlzaCAtLW5vLWRhZW1vbiAiJEAiIFwKICAtLXdhbGxwYXBlciAiJFgvd2FsbHBhcGVyMjciIC0td2FsbHBhcGVyLWZsb2F0aW5nICIkWC93YWxscGFwZXIyNy1mbG9hdGluZyIgIiRYL2FkZG9uMjdnLmJpbiIgfCB0YWlsIC0xCmNkaGFzaGVzPSgpCndoaWxlIElGUz0gcmVhZCAtciBoOyBkbwogIFsgLW4gIiRoIiBdICYmIGNkaGFzaGVzKz0oIiRoIikKZG9uZSA8IDwocHl0aG9uMyAtICIkUC90cnVzdC5qc29uIiA8PCdQWScKaW1wb3J0IGpzb24sIHN5cwp0ID0ganNvbi5sb2FkKG9wZW4oc3lzLmFyZ3ZbMV0pKQpmb3Iga2V5IGluICgnY2RoYXNoJywgJ3BsdWdpbl9jZGhhc2gnLCAndHVybmlwX2NkaGFzaCcpOgogICAgaWYgdC5nZXQoa2V5KToKICAgICAgICBwcmludCh0W2tleV0pClBZCikKcHl0aG9uMyAiJFVOSVhOVV9ST09UL3NjcmlwdHMvdHJ1c3QtYXBwZW5kLW1vZHVsZS5weSIgIiRYLyRDRkdfRElSL2tlcm5lbC9pcHN3LXRydXN0LmJ1bmRsZSIgIiRYL3RydXN0MjdnLmJ1bmRsZSIgIiR7Y2RoYXNoZXNbQF19Igo=
+#!/usr/bin/env bash
+# Pack the iPadOS 27 GPU addon (NativeMetal by default, or legacy m2v/Turnip with GPU_BACKEND=m2v)
+# and its trust bundle from the current builds.
+# iPadOS 27 uses pure-kernel NativeIOA2Audio, so no userspace audio HAL plugin is bundled.
+# usage: pack27-gpu.sh [make-gpu-addon args...]   -> out/.../addon27g.bin, trust27g.bundle
+set -euo pipefail
+DEVICE=$(cd "$(dirname "$0")/.." && pwd)
+UNIXNU_ROOT=${UNIXNU_ROOT:-$DEVICE/../UniXNU}
+PAGE_SIZE=${UNIXNU_PAGE_SIZE:-16384}
+GPU_BACKEND=${UNIXNU_GPU_BACKEND:-${GPU_BACKEND:-native}}
+CFG_DIR=$([ "$PAGE_SIZE" = "4096" ] && echo sheng_ipados27_4k || echo sheng_ipados27)
+X="$UNIXNU_ROOT/out/sheng/ipados-27.0.1-24A446"
+T="$X/$CFG_DIR/tree"
+if [ "$GPU_BACKEND" = "native" ]; then
+  P=${ADRENO_PLUGIN_DIR:-$T/build/native-metal-plugin27}
+  [ -d "$P" ] || P="$T/build/adreno-metal-plugin27"
+else
+  P=${ADRENO_PLUGIN_DIR:-$T/build/adreno-metal-plugin27}
+fi
+rm -f "$X/gpu27.bin" "$X/addon27g.bin" "$X/trust27g.bundle"
+ADRENO_PLUGIN_DIR="$P" python3 "$T/scripts/make-gpu-addon.py" --publish --no-daemon "$@" \
+  --wallpaper "$X/wallpaper27" --wallpaper-floating "$X/wallpaper27-floating" "$X/addon27g.bin" | tail -1
+cdhashes=()
+while IFS= read -r h; do
+  [ -n "$h" ] && cdhashes+=("$h")
+done < <(python3 - "$P/trust.json" <<'PY'
+import json, sys
+t = json.load(open(sys.argv[1]))
+for key in ('cdhash', 'plugin_cdhash', 'turnip_cdhash'):
+    if t.get(key):
+        print(t[key])
+PY
+)
+python3 "$UNIXNU_ROOT/scripts/trust-append-module.py" "$X/$CFG_DIR/kernel/ipsw-trust.bundle" "$X/trust27g.bundle" "${cdhashes[@]}"

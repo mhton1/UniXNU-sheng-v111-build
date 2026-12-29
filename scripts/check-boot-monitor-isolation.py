@@ -1,1 +1,138 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJCbG9jayBwcm9jZXNzIHRyYXZlcnNhbCBhbmQgY29tcGFyZSBhY3R1YWwgb2xkL25ldyBtb25pdG9yIGJvZGllcyBvbiBob3N0LgoKS2VybmVsIHRyYXZlcnNhbCwgc2NoZWR1bGluZywgY2xvY2sgYW5kIHBpeGVsIGRlcGVuZGVuY2llcyBhcmUgc3RhbmQtaW5zLgpUaGlzIHRlc3RzIGZhdWx0IGNvbnRhaW5tZW50LCBub3Qgd2hldGhlciB0aGUgcGh5c2ljYWwgZGV2aWNlIGhpdCB0aGlzIGZhdWx0LgoiIiIKaW1wb3J0IGFzdAppbXBvcnQgaGFzaGxpYgppbXBvcnQganNvbgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKaW1wb3J0IHN1YnByb2Nlc3MKCnJvb3QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpvdXQgPSByb290IC8gJ2J1aWxkL2NwdS1kZXNrdG9wL21vbml0b3ItaXNvbGF0aW9uJwpvdXQubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQp0cmVlID0gYXN0LnBhcnNlKChyb290IC8gJ3NjcmlwdHMvY2hlY2stYm9vdC1wcm9jZXNzLXByb2JlLnB5JykucmVhZF90ZXh0KCkpCnByZWZpeCA9IG5leHQoYXN0LmxpdGVyYWxfZXZhbChuLnZhbHVlKSBmb3IgbiBpbiB0cmVlLmJvZHkgaWYgaXNpbnN0YW5jZShuLCBhc3QuQXNzaWduKQogICAgICAgICAgICAgIGFuZCBhbnkoaXNpbnN0YW5jZSh0LCBhc3QuTmFtZSkgYW5kIHQuaWQgPT0gJ3ByZWZpeCcgZm9yIHQgaW4gbi50YXJnZXRzKSkKcHJlZml4ID0gcHJlZml4LnJlcGxhY2UoJ3N0YXRpYyB2b2lkIHByb2NfaXRlcmF0ZSgnLCAnc3RhdGljIHZvaWQgYmVmb3JlX2l0ZXJhdGUodm9pZCk7XG5zdGF0aWMgdm9pZCBwcm9jX2l0ZXJhdGUoJykKcHJlZml4ID0gcHJlZml4LnJlcGxhY2UoJ3thc3NlcnQoZmxhZ3M9PTUpOycsICd7YmVmb3JlX2l0ZXJhdGUoKTthc3NlcnQoZmxhZ3M9PTUpOycpCgpzdXBwb3J0ID0gcicnJwojaW5jbHVkZSA8cHRocmVhZC5oPgojaW5jbHVkZSA8c3RkYXRvbWljLmg+CnR5cGVkZWYgaW50IHdhaXRfcmVzdWx0X3Q7CnR5cGVkZWYgdm9pZCAqZXZlbnRfdDsKI2RlZmluZSBUSFJFQURfVU5JTlQgMAojZGVmaW5lIE5TRUNfUEVSX01TRUMgMTAwMDAwMAojZGVmaW5lIFRIUkVBRF9DT05USU5VRV9OVUxMIDAKc3RhdGljIHVuc2lnbmVkIGxvbmcgbG9uZyB0aHJlYWRfY291bnQ7CnN0YXRpYyB2b2lkICgqYm9vdF91aV90cmFjZV9zbmFwc2hvdCkodW5zaWduZWQpIF9fYXR0cmlidXRlX18oKHVudXNlZCkpOwojaWYgRklYRUQKdm9pZCBib290X3VpX3RyYWNlX2JlZ2luKHZvaWQpe30Kdm9pZCBib290X3VpX3RyYWNlX3Rhc2sodGFza190IHQsdW5zaWduZWQgaSxpbnQgcCxjb25zdCBjaGFyICpuLHVuc2lnbmVkIHMpeyh2b2lkKXQ7KHZvaWQpaTsodm9pZClwOyh2b2lkKW47KHZvaWQpczt9CnZvaWQgYm9vdF91aV90cmFjZV9wdWJsaXNoKHZvaWQpe30KI2VuZGlmCnN0YXRpYyB1bnNpZ25lZCBmcmFtZXMsY2xvY2tfc2Vjb25kcz03MzsKc3RhdGljIGludCBucHJvY3M9MTsKc3RhdGljIHVuc2lnbmVkIHByb2Nlc3NfY2FwdHVyZV9hZ2U7CnN0YXRpYyBwdGhyZWFkX211dGV4X3QgZ2F0ZT1QVEhSRUFEX01VVEVYX0lOSVRJQUxJWkVSOwpzdGF0aWMgcHRocmVhZF9jb25kX3QgY2hhbmdlZD1QVEhSRUFEX0NPTkRfSU5JVElBTElaRVI7CnN0YXRpYyBib29sIGhvbGQsZW50ZXJlZDsKc3RhdGljIHZvaWQgYmVmb3JlX2l0ZXJhdGUodm9pZCl7CiBhc3NlcnQoIXB0aHJlYWRfbXV0ZXhfbG9jaygmZ2F0ZSkpOwogaWYoaG9sZCl7ZW50ZXJlZD10cnVlO2Fzc2VydCghcHRocmVhZF9jb25kX2Jyb2FkY2FzdCgmY2hhbmdlZCkpO30KIHdoaWxlKGhvbGQpYXNzZXJ0KCFwdGhyZWFkX2NvbmRfd2FpdCgmY2hhbmdlZCwmZ2F0ZSkpOwogYXNzZXJ0KCFwdGhyZWFkX211dGV4X3VubG9jaygmZ2F0ZSkpOwp9CnN0YXRpYyB2b2lkIHdhaXRfZm9yX2NhcHR1cmUodm9pZCl7CiBhc3NlcnQoIXB0aHJlYWRfbXV0ZXhfbG9jaygmZ2F0ZSkpOwogd2hpbGUoIWVudGVyZWQpYXNzZXJ0KCFwdGhyZWFkX2NvbmRfd2FpdCgmY2hhbmdlZCwmZ2F0ZSkpOwogYXNzZXJ0KCFwdGhyZWFkX211dGV4X3VubG9jaygmZ2F0ZSkpOwp9CnN0YXRpYyB2b2lkIHJlbGVhc2VfY2FwdHVyZSh2b2lkKXsKIGFzc2VydCghcHRocmVhZF9tdXRleF9sb2NrKCZnYXRlKSk7aG9sZD1mYWxzZTsKIGFzc2VydCghcHRocmVhZF9jb25kX2Jyb2FkY2FzdCgmY2hhbmdlZCkpO2Fzc2VydCghcHRocmVhZF9tdXRleF91bmxvY2soJmdhdGUpKTsKfQpzdGF0aWMgdW5zaWduZWQgc2Vjb25kcyh2b2lkKXtyZXR1cm4gY2xvY2tfc2Vjb25kczt9CnN0YXRpYyB2b2lkIGJvb3RfcHJvZ3Jlc3NfcG9sbCh2b2lkKXsrK2Nsb2NrX3NlY29uZHM7fQpzdGF0aWMgdGhyZWFkX3QgY3VycmVudF90aHJlYWQodm9pZCl7cmV0dXJuIE5VTEw7fQpzdGF0aWMgdm9pZCB0aHJlYWRfc2V0X3RocmVhZF9uYW1lKHRocmVhZF90IHQsY29uc3QgY2hhciAqbil7KHZvaWQpdDthc3NlcnQoIXN0cmNtcChuLCJib290X3Byb2dyZXNzIikpO30Kc3RhdGljIHZvaWQgcmVmcmVzaCh1bnNpZ25lZCBub3cpe2Fzc2VydChub3c9PWNsb2NrX3NlY29uZHMpOysrZnJhbWVzO30Kc3RhdGljIHZvaWQgYXNzZXJ0X3dhaXRfdGltZW91dChldmVudF90IGUsaW50IG1vZGUsaW50IGNvdW50LGludCB1bml0KXsKIGFzc2VydChlPT0mdGhyZWFkX2NvdW50ICYmIG1vZGU9PVRIUkVBRF9VTklOVCAmJiBjb3VudD09MTAwMCAmJiB1bml0PT1OU0VDX1BFUl9NU0VDKTsKfQpzdGF0aWMgdm9pZCB0aHJlYWRfYmxvY2soaW50IGMpe3N0YXRpYyB1bnNpZ25lZCByb3VuZHM7YXNzZXJ0KGM9PVRIUkVBRF9DT05USU5VRV9OVUxMKTtpZigrK3JvdW5kcz09OClwdGhyZWFkX2V4aXQoTlVMTCk7fQonJycKbWFpbiA9IHInJycKc3RhdGljIHZvaWQgKnJ1bl9tb25pdG9yKHZvaWQgKmFyZyl7KHZvaWQpYXJnO21vbml0b3IoTlVMTCwwKTtyZXR1cm4gTlVMTDt9CiNpZiBGSVhFRApzdGF0aWMgdm9pZCAqcnVuX2NhcHR1cmUodm9pZCAqYXJnKXsodm9pZClhcmc7Ym9vdF9wcm9jZXNzX2NhcHR1cmUoKTtyZXR1cm4gTlVMTDt9CiNlbmRpZgppbnQgbWFpbih2b2lkKXsKIHN0cnVjdCB0aHJlYWQgdGhyZWFkPXsuc3RhdGU9VEhfV0FJVCwubmFtZT0ibWFpbiJ9Owogc3RydWN0IHRhc2sgdGFzaz17LnRocmVhZHM9JnRocmVhZCwudGhyZWFkX2NvdW50PTF9OwogYm9vdF9wcm9jZXNzX2NhcHR1cmUoKTsKI2lmIEZJWEVECiBib290X3Byb2Nlc3Nfc25hcHNob3QoKTsKI2VuZGlmCiBjaGFyIHByZXZpb3VzW3NpemVvZihib290X3Byb2Nlc3Nfcm93cyldO21lbWNweShwcmV2aW91cyxib290X3Byb2Nlc3Nfcm93cyxzaXplb2YocHJldmlvdXMpKTsKIHByb2NzWzBdPShzdHJ1Y3QgcHJvYyl7ImJhY2tib2FyZGQiLDU4LCZ0YXNrfTtwcm9jQ291bnQ9MTsKIHB0aHJlYWRfdCBvYnNlcnZlcjsKIGhvbGQ9dHJ1ZTsKI2lmIEZJWEVECiBwdGhyZWFkX3Qgd29ya2VyO2Fzc2VydCghcHRocmVhZF9jcmVhdGUoJndvcmtlcixOVUxMLHJ1bl9jYXB0dXJlLE5VTEwpKTsKIHdhaXRfZm9yX2NhcHR1cmUoKTsKIHVuc2lnbmVkIGF0dGVtcHRzPV9fYXRvbWljX2xvYWRfbigmYm9vdF9wcm9jZXNzX2F0dGVtcHRzLF9fQVRPTUlDX1JFTEFYRUQpOwogYm9vdF9wcm9jZXNzX2NhcHR1cmUoKTsgLy8gQSBzZWNvbmQgY2FsbGVyIGNhbm5vdCBjb3JydXB0IHRoZSBibG9ja2VkIHBhc3MuCiBhc3NlcnQoX19hdG9taWNfbG9hZF9uKCZib290X3Byb2Nlc3NfYXR0ZW1wdHMsX19BVE9NSUNfUkVMQVhFRCk9PWF0dGVtcHRzKTsKIGFzc2VydCghcHRocmVhZF9jcmVhdGUoJm9ic2VydmVyLE5VTEwscnVuX21vbml0b3IsTlVMTCkpOwogYXNzZXJ0KCFwdGhyZWFkX2pvaW4ob2JzZXJ2ZXIsTlVMTCkpOwogYXNzZXJ0KGZyYW1lcz09OCAmJiB0aHJlYWRfY291bnQ9PTggJiYgY2xvY2tfc2Vjb25kcz09ODEgJiYgcHJvY2Vzc19jYXB0dXJlX2FnZT09Nyk7CiBhc3NlcnQoX19hdG9taWNfbG9hZF9uKCZib290X3Byb2Nlc3NfYnVzeSxfX0FUT01JQ19BQ1FVSVJFKT09MSk7CiBhc3NlcnQoIW1lbWNtcChwcmV2aW91cyxib290X3Byb2Nlc3Nfcm93cyxzaXplb2YocHJldmlvdXMpKSAmJiBib290X3Byb2Nlc3NfcGFzc2VzPT0xKTsKIHJlbGVhc2VfY2FwdHVyZSgpO2Fzc2VydCghcHRocmVhZF9qb2luKHdvcmtlcixOVUxMKSk7CiBib290X3Byb2Nlc3Nfc25hcHNob3QoKTsKIGFzc2VydCghYm9vdF9wcm9jZXNzX2J1c3kgJiYgYm9vdF9wcm9jZXNzX3Bhc3Nlcz09MiAmJiBib290X3Byb2Nlc3Nfc2Vlbj09MSk7CiBhc3NlcnQoc3Ryc3RyKGJvb3RfcHJvY2Vzc19yb3dzWzFdLCJiYWNrYm9hcmRkIHA1OCBuMSIpKTsKIG1lbWNweShwcmV2aW91cyxib290X3Byb2Nlc3Nfcm93cyxzaXplb2YocHJldmlvdXMpKTsKIHB1Ymxpc2hfbG9jaz0xO2Jvb3RfcHJvY2Vzc19zbmFwc2hvdCgpO2Fzc2VydCghbWVtY21wKHByZXZpb3VzLGJvb3RfcHJvY2Vzc19yb3dzLHNpemVvZihwcmV2aW91cykpKTsKIGJvb3RfcHJvY2Vzc19jYXB0dXJlKCk7IC8vIFB1YmxpY2F0aW9uIGFsc28gcmVmdXNlcyBjb250ZW50aW9uIHdpdGhvdXQgd2FpdGluZy4KIGFzc2VydChib290X3Byb2Nlc3NfcGFzc2VzPT0yICYmICFtZW1jbXAocHJldmlvdXMsYm9vdF9wcm9jZXNzX3Jvd3Msc2l6ZW9mKHByZXZpb3VzKSkpOwogcHVibGlzaF9sb2NrPTA7Ym9vdF9wcm9jZXNzX2NhcHR1cmUoKTtib290X3Byb2Nlc3Nfc25hcHNob3QoKTthc3NlcnQoYm9vdF9wcm9jZXNzX3Bhc3Nlcz09NCk7CiBwdXRzKCJQQVNTIGZpeGVkOiBlaWdodCBtb25pdG9yIHJlZnJlc2hlcyBhbmQgYWR2YW5jaW5nIGNhcHR1cmUgYWdlIGR1cmluZyBibG9ja2VkIHRyYXZlcnNhbDsgY29tcGxldGUgc25hcHNob3RzLCByZWVudHJ5IGFuZCBwdWJsaXNoIGNvbnRlbnRpb24gc2FmZSIpOwojZWxzZQogYXNzZXJ0KCFwdGhyZWFkX2NyZWF0ZSgmb2JzZXJ2ZXIsTlVMTCxydW5fbW9uaXRvcixOVUxMKSk7d2FpdF9mb3JfY2FwdHVyZSgpOwogYXNzZXJ0KGZyYW1lcz09MCAmJiB0aHJlYWRfY291bnQ9PTEgJiYgY2xvY2tfc2Vjb25kcz09NzQpOwogcmVsZWFzZV9jYXB0dXJlKCk7YXNzZXJ0KCFwdGhyZWFkX2pvaW4ob2JzZXJ2ZXIsTlVMTCkpO2Fzc2VydChmcmFtZXM9PTgpOwogKHZvaWQpcHJvY2Vzc19jYXB0dXJlX2FnZTsKIHB1dHMoIlBBU1MgYmFzZWxpbmU6IGFjdHVhbCBvbGQgbW9uaXRvciBjYW5ub3QgcmVmcmVzaCB3aGlsZSBpdHMgcHJvY2VzcyB0cmF2ZXJzYWwgaXMgYmxvY2tlZDsgcmVsZWFzZSByZXN0b3JlcyByZWZyZXNoIik7CiNlbmRpZgp9CicnJwpyZXN1bHRzID0gW10KZm9yIGZpeGVkIGluIChGYWxzZSwgVHJ1ZSk6CiAgICBkZWYgc291cmNlKG5hbWUpOgogICAgICAgIGlmIGZpeGVkOgogICAgICAgICAgICByZXR1cm4gKHJvb3QgLyBuYW1lKS5yZWFkX3RleHQoKQogICAgICAgIHJldHVybiBzdWJwcm9jZXNzLmNoZWNrX291dHB1dChbJ2dpdCcsICdzaG93JywgJzk4MTk4OWQ6JyArIG5hbWVdLCBjd2Q9cm9vdCwgdGV4dD1UcnVlLCB0aW1lb3V0PTEwKQogICAgcHJvYmUgPSBzb3VyY2UoJ2tpdHMvc2hlbmcvQm9vdFByb2Nlc3NQcm9iZS5jJykKICAgIHByb2JlID0gcHJvYmVbcHJvYmUuaW5kZXgoJ2NoYXIgYm9vdF9wcm9jZXNzX3Jvd3MnKTpdCiAgICBwcm9ncmVzcyA9IHNvdXJjZSgna2l0cy9zaGVuZy9Cb290UHJvZ3Jlc3MuYycpCiAgICBtb25pdG9yID0gcHJvZ3Jlc3NbcHJvZ3Jlc3MuaW5kZXgoJ3N0YXRpYyB2b2lkIG1vbml0b3IoJyk6cHJvZ3Jlc3MuaW5kZXgoJ1xudm9pZCBib290X3Byb2dyZXNzX3N0YXJ0KCcpXQogICAgYyA9IG91dCAvICgnZml4ZWQuYycgaWYgZml4ZWQgZWxzZSAnYmFzZWxpbmUuYycpCiAgICBleGUgPSBjLndpdGhfc3VmZml4KCcnKQogICAgYy53cml0ZV90ZXh0KHByZWZpeCArIHByb2JlICsgc3VwcG9ydCArIG1vbml0b3IgKyBtYWluKQogICAgc3VicHJvY2Vzcy5ydW4oWydjbGFuZycsICctc3RkPWMxMScsICctV2FsbCcsICctV2V4dHJhJywgJy1XZXJyb3InLAogICAgICAgICAgICAgICAgICAgICctV25vLXBvaW50ZXItYm9vbC1jb252ZXJzaW9uJywgJy1PMScsICctZycsICctcHRocmVhZCcsCiAgICAgICAgICAgICAgICAgICAgJy1mc2FuaXRpemU9YWRkcmVzcyx1bmRlZmluZWQnLCAnLURGSVhFRD0nICsgc3RyKGludChmaXhlZCkpLCBzdHIoYyksICctbycsIHN0cihleGUpXSwKICAgICAgICAgICAgICAgICAgIGNoZWNrPVRydWUsIHRpbWVvdXQ9MzApCiAgICByZXN1bHQgPSBzdWJwcm9jZXNzLnJ1bihbc3RyKGV4ZSldLCBjaGVjaz1UcnVlLCB0ZXh0PVRydWUsIGNhcHR1cmVfb3V0cHV0PVRydWUsIHRpbWVvdXQ9MTApCiAgICBwcmludChyZXN1bHQuc3Rkb3V0LnN0cmlwKCkpCiAgICByZXN1bHRzLmFwcGVuZCh7J2ZpeGVkJzogZml4ZWQsICdwcm9iZV9ib2R5X3NoYTI1Nic6IGhhc2hsaWIuc2hhMjU2KHByb2JlLmVuY29kZSgpKS5oZXhkaWdlc3QoKSwKICAgICAgICAgICAgICAgICAgICAnbW9uaXRvcl9ib2R5X3NoYTI1Nic6IGhhc2hsaWIuc2hhMjU2KG1vbml0b3IuZW5jb2RlKCkpLmhleGRpZ2VzdCgpLAogICAgICAgICAgICAgICAgICAgICdyZXN1bHQnOiByZXN1bHQuc3Rkb3V0LnN0cmlwKCl9KQoob3V0IC8gJ3JlcG9ydC5qc29uJykud3JpdGVfdGV4dChqc29uLmR1bXBzKHsncmVzdWx0cyc6IHJlc3VsdHMsICdrZXJuZWxfYXBpc19zdWJzdGl0dXRlZCc6IFRydWUsCiAgICAnb3JpZ2luYWxfcHJvY19pdGVyYXRlX2V4ZWN1dGVkJzogRmFsc2UsICdoYXJkd2FyZV90cmlnZ2VyX3Byb3Zlbic6IEZhbHNlLAogICAgJ3ZtX2V4ZWN1dGVkJzogRmFsc2UsICdkZXZpY2Vfb3BlcmF0aW9uJzogRmFsc2V9LCBpbmRlbnQ9MikgKyAnXG4nKQo=
+#!/usr/bin/env python3
+"""Block process traversal and compare actual old/new monitor bodies on host.
+
+Kernel traversal, scheduling, clock and pixel dependencies are stand-ins.
+This tests fault containment, not whether the physical device hit this fault.
+"""
+import ast
+import hashlib
+import json
+from pathlib import Path
+import subprocess
+
+root = Path(__file__).resolve().parents[1]
+out = root / 'build/cpu-desktop/monitor-isolation'
+out.mkdir(parents=True, exist_ok=True)
+tree = ast.parse((root / 'scripts/check-boot-process-probe.py').read_text())
+prefix = next(ast.literal_eval(n.value) for n in tree.body if isinstance(n, ast.Assign)
+              and any(isinstance(t, ast.Name) and t.id == 'prefix' for t in n.targets))
+prefix = prefix.replace('static void proc_iterate(', 'static void before_iterate(void);\nstatic void proc_iterate(')
+prefix = prefix.replace('{assert(flags==5);', '{before_iterate();assert(flags==5);')
+
+support = r'''
+#include <pthread.h>
+#include <stdatomic.h>
+typedef int wait_result_t;
+typedef void *event_t;
+#define THREAD_UNINT 0
+#define NSEC_PER_MSEC 1000000
+#define THREAD_CONTINUE_NULL 0
+static unsigned long long thread_count;
+static void (*boot_ui_trace_snapshot)(unsigned) __attribute__((unused));
+#if FIXED
+void boot_ui_trace_begin(void){}
+void boot_ui_trace_task(task_t t,unsigned i,int p,const char *n,unsigned s){(void)t;(void)i;(void)p;(void)n;(void)s;}
+void boot_ui_trace_publish(void){}
+#endif
+static unsigned frames,clock_seconds=73;
+static int nprocs=1;
+static unsigned process_capture_age;
+static pthread_mutex_t gate=PTHREAD_MUTEX_INITIALIZER;
+static pthread_cond_t changed=PTHREAD_COND_INITIALIZER;
+static bool hold,entered;
+static void before_iterate(void){
+ assert(!pthread_mutex_lock(&gate));
+ if(hold){entered=true;assert(!pthread_cond_broadcast(&changed));}
+ while(hold)assert(!pthread_cond_wait(&changed,&gate));
+ assert(!pthread_mutex_unlock(&gate));
+}
+static void wait_for_capture(void){
+ assert(!pthread_mutex_lock(&gate));
+ while(!entered)assert(!pthread_cond_wait(&changed,&gate));
+ assert(!pthread_mutex_unlock(&gate));
+}
+static void release_capture(void){
+ assert(!pthread_mutex_lock(&gate));hold=false;
+ assert(!pthread_cond_broadcast(&changed));assert(!pthread_mutex_unlock(&gate));
+}
+static unsigned seconds(void){return clock_seconds;}
+static void boot_progress_poll(void){++clock_seconds;}
+static thread_t current_thread(void){return NULL;}
+static void thread_set_thread_name(thread_t t,const char *n){(void)t;assert(!strcmp(n,"boot_progress"));}
+static void refresh(unsigned now){assert(now==clock_seconds);++frames;}
+static void assert_wait_timeout(event_t e,int mode,int count,int unit){
+ assert(e==&thread_count && mode==THREAD_UNINT && count==1000 && unit==NSEC_PER_MSEC);
+}
+static void thread_block(int c){static unsigned rounds;assert(c==THREAD_CONTINUE_NULL);if(++rounds==8)pthread_exit(NULL);}
+'''
+main = r'''
+static void *run_monitor(void *arg){(void)arg;monitor(NULL,0);return NULL;}
+#if FIXED
+static void *run_capture(void *arg){(void)arg;boot_process_capture();return NULL;}
+#endif
+int main(void){
+ struct thread thread={.state=TH_WAIT,.name="main"};
+ struct task task={.threads=&thread,.thread_count=1};
+ boot_process_capture();
+#if FIXED
+ boot_process_snapshot();
+#endif
+ char previous[sizeof(boot_process_rows)];memcpy(previous,boot_process_rows,sizeof(previous));
+ procs[0]=(struct proc){"backboardd",58,&task};procCount=1;
+ pthread_t observer;
+ hold=true;
+#if FIXED
+ pthread_t worker;assert(!pthread_create(&worker,NULL,run_capture,NULL));
+ wait_for_capture();
+ unsigned attempts=__atomic_load_n(&boot_process_attempts,__ATOMIC_RELAXED);
+ boot_process_capture(); // A second caller cannot corrupt the blocked pass.
+ assert(__atomic_load_n(&boot_process_attempts,__ATOMIC_RELAXED)==attempts);
+ assert(!pthread_create(&observer,NULL,run_monitor,NULL));
+ assert(!pthread_join(observer,NULL));
+ assert(frames==8 && thread_count==8 && clock_seconds==81 && process_capture_age==7);
+ assert(__atomic_load_n(&boot_process_busy,__ATOMIC_ACQUIRE)==1);
+ assert(!memcmp(previous,boot_process_rows,sizeof(previous)) && boot_process_passes==1);
+ release_capture();assert(!pthread_join(worker,NULL));
+ boot_process_snapshot();
+ assert(!boot_process_busy && boot_process_passes==2 && boot_process_seen==1);
+ assert(strstr(boot_process_rows[1],"backboardd p58 n1"));
+ memcpy(previous,boot_process_rows,sizeof(previous));
+ publish_lock=1;boot_process_snapshot();assert(!memcmp(previous,boot_process_rows,sizeof(previous)));
+ boot_process_capture(); // Publication also refuses contention without waiting.
+ assert(boot_process_passes==2 && !memcmp(previous,boot_process_rows,sizeof(previous)));
+ publish_lock=0;boot_process_capture();boot_process_snapshot();assert(boot_process_passes==4);
+ puts("PASS fixed: eight monitor refreshes and advancing capture age during blocked traversal; complete snapshots, reentry and publish contention safe");
+#else
+ assert(!pthread_create(&observer,NULL,run_monitor,NULL));wait_for_capture();
+ assert(frames==0 && thread_count==1 && clock_seconds==74);
+ release_capture();assert(!pthread_join(observer,NULL));assert(frames==8);
+ (void)process_capture_age;
+ puts("PASS baseline: actual old monitor cannot refresh while its process traversal is blocked; release restores refresh");
+#endif
+}
+'''
+results = []
+for fixed in (False, True):
+    def source(name):
+        if fixed:
+            return (root / name).read_text()
+        return subprocess.check_output(['git', 'show', '981989d:' + name], cwd=root, text=True, timeout=10)
+    probe = source('kits/sheng/BootProcessProbe.c')
+    probe = probe[probe.index('char boot_process_rows'):]
+    progress = source('kits/sheng/BootProgress.c')
+    monitor = progress[progress.index('static void monitor('):progress.index('\nvoid boot_progress_start(')]
+    c = out / ('fixed.c' if fixed else 'baseline.c')
+    exe = c.with_suffix('')
+    c.write_text(prefix + probe + support + monitor + main)
+    subprocess.run(['clang', '-std=c11', '-Wall', '-Wextra', '-Werror',
+                    '-Wno-pointer-bool-conversion', '-O1', '-g', '-pthread',
+                    '-fsanitize=address,undefined', '-DFIXED=' + str(int(fixed)), str(c), '-o', str(exe)],
+                   check=True, timeout=30)
+    result = subprocess.run([str(exe)], check=True, text=True, capture_output=True, timeout=10)
+    print(result.stdout.strip())
+    results.append({'fixed': fixed, 'probe_body_sha256': hashlib.sha256(probe.encode()).hexdigest(),
+                    'monitor_body_sha256': hashlib.sha256(monitor.encode()).hexdigest(),
+                    'result': result.stdout.strip()})
+(out / 'report.json').write_text(json.dumps({'results': results, 'kernel_apis_substituted': True,
+    'original_proc_iterate_executed': False, 'hardware_trigger_proven': False,
+    'vm_executed': False, 'device_operation': False}, indent=2) + '\n')

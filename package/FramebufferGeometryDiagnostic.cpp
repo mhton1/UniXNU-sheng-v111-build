@@ -1,1 +1,45 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gTmVnYXRpdmUgZ2VvbWV0cnkgY29udHJhY3Qgb25seTsgdGhpcyBwcm9jZXNzIHJlbmRlcnMgbm8gcGl4ZWxzLgojaW5jbHVkZSA8Q29yZUZvdW5kYXRpb24vQ29yZUZvdW5kYXRpb24uaD4KI2luY2x1ZGUgPElPU3VyZmFjZS9JT1N1cmZhY2VSZWYuaD4KI2luY2x1ZGUgPGRsZmNuLmg+CiNpbmNsdWRlIDxzdGRpbnQuaD4KI2luY2x1ZGUgPHVuaXN0ZC5oPgpzdHJ1Y3QgRnJhbWVidWZmZXJSZWN0IHtkb3VibGUgeCx5LHdpZHRoLGhlaWdodDt9OwpzdGF0aWNfYXNzZXJ0KHNpemVvZihGcmFtZWJ1ZmZlclJlY3QpPT0zMiwiUXVhbGlmaWVkIEFSTTY0IENHRnJhbWVidWZmZXJSZWN0IEhGQSBpbnB1dCIpOwpzdGF0aWMgdWludDY0X3QgcmVzdWx0WzE2XTsKaW50IG1haW4oKSB7CiAgICByZXN1bHRbMF09MHg0NjQyNDc0NTtyZXN1bHRbMV09MTtyZXN1bHRbMl09Z2V0cGFnZXNpemUoKTtyZXN1bHRbM109c3lzY29uZihfU0NfUEFHRVNJWkUpOwogICAgcmVzdWx0WzZdPXJlc3VsdFs5XT1yZXN1bHRbMTFdPXJlc3VsdFsxMl09VUlOVDY0X01BWDsKICAgIHZvaWQgKmxpYnJhcnk9ZGxvcGVuKCIvU3lzdGVtL0xpYnJhcnkvUHJpdmF0ZUZyYW1ld29ya3MvSU9Nb2JpbGVGcmFtZWJ1ZmZlci5mcmFtZXdvcmsvSU9Nb2JpbGVGcmFtZWJ1ZmZlciIsUlRMRF9OT1d8UlRMRF9MT0NBTCk7CiAgICByZXN1bHRbNF09bGlicmFyeSE9bnVsbHB0cjsKICAgIGF1dG8gZ2V0PWxpYnJhcnk/cmVpbnRlcnByZXRfY2FzdDxpbnQgKCopKHZvaWQgKiopPihkbHN5bShsaWJyYXJ5LCJJT01vYmlsZUZyYW1lYnVmZmVyR2V0TWFpbkRpc3BsYXkiKSk6bnVsbHB0cjsKICAgIGF1dG8gYmVnaW49bGlicmFyeT9yZWludGVycHJldF9jYXN0PGludCAoKikodm9pZCAqLHVpbnQzMl90ICopPihkbHN5bShsaWJyYXJ5LCJJT01vYmlsZUZyYW1lYnVmZmVyU3dhcEJlZ2luIikpOm51bGxwdHI7CiAgICBhdXRvIHNldD1saWJyYXJ5P3JlaW50ZXJwcmV0X2Nhc3Q8aW50ICgqKSh2b2lkICosdWludDMyX3QsSU9TdXJmYWNlUmVmLEZyYW1lYnVmZmVyUmVjdCxGcmFtZWJ1ZmZlclJlY3QsdWludDMyX3QpPihkbHN5bShsaWJyYXJ5LCJJT01vYmlsZUZyYW1lYnVmZmVyU3dhcFNldExheWVyIikpOm51bGxwdHI7CiAgICBhdXRvIGVuZD1saWJyYXJ5P3JlaW50ZXJwcmV0X2Nhc3Q8aW50ICgqKSh2b2lkICopPihkbHN5bShsaWJyYXJ5LCJJT01vYmlsZUZyYW1lYnVmZmVyU3dhcEVuZCIpKTpudWxscHRyOwogICAgcmVzdWx0WzVdPWdldCAmJiBiZWdpbiAmJiBzZXQgJiYgZW5kOwogICAgaWYocmVzdWx0WzVdKSB7CiAgICAgICAgdm9pZCAqZGlzcGxheT1udWxscHRyO3Jlc3VsdFs2XT0odWludDMyX3QpZ2V0KCZkaXNwbGF5KTtyZXN1bHRbN109KHVpbnRwdHJfdClkaXNwbGF5OwogICAgICAgIGlmKCFyZXN1bHRbNl0gJiYgZGlzcGxheSkgewogICAgICAgICAgICBjb25zdCB2b2lkICprZXlzW109e2tJT1N1cmZhY2VXaWR0aCxrSU9TdXJmYWNlSGVpZ2h0LGtJT1N1cmZhY2VCeXRlc1BlckVsZW1lbnQsa0lPU3VyZmFjZUJ5dGVzUGVyUm93LGtJT1N1cmZhY2VBbGxvY1NpemUsa0lPU3VyZmFjZVBpeGVsRm9ybWF0fTsKICAgICAgICAgICAgaW50MzJfdCB2YWx1ZXNbXT17ODAwLDYwMCw0LDMyMDAsMTkyMDAwMCwweDQyNDc1MjQxfTtDRk51bWJlclJlZiBudW1iZXJzWzZdPXt9OwogICAgICAgICAgICBmb3IodW5zaWduZWQgaT0wO2k8NjtpKyspbnVtYmVyc1tpXT1DRk51bWJlckNyZWF0ZShrQ0ZBbGxvY2F0b3JEZWZhdWx0LGtDRk51bWJlclNJbnQzMlR5cGUsJnZhbHVlc1tpXSk7CiAgICAgICAgICAgIENGRGljdGlvbmFyeVJlZiBwcm9wZXJ0aWVzPUNGRGljdGlvbmFyeUNyZWF0ZShrQ0ZBbGxvY2F0b3JEZWZhdWx0LGtleXMscmVpbnRlcnByZXRfY2FzdDxjb25zdCB2b2lkICoqPihudW1iZXJzKSw2LCZrQ0ZUeXBlRGljdGlvbmFyeUtleUNhbGxCYWNrcywma0NGVHlwZURpY3Rpb25hcnlWYWx1ZUNhbGxCYWNrcyk7CiAgICAgICAgICAgIElPU3VyZmFjZVJlZiBzdXJmYWNlPXByb3BlcnRpZXM/SU9TdXJmYWNlQ3JlYXRlKHByb3BlcnRpZXMpOm51bGxwdHI7CiAgICAgICAgICAgIGlmKHByb3BlcnRpZXMpQ0ZSZWxlYXNlKHByb3BlcnRpZXMpO2ZvcihDRk51bWJlclJlZiBuOm51bWJlcnMpaWYobilDRlJlbGVhc2Uobik7CiAgICAgICAgICAgIGlmKHN1cmZhY2UpIHsKICAgICAgICAgICAgICAgIHJlc3VsdFs4XT1JT1N1cmZhY2VHZXRJRChzdXJmYWNlKTt1aW50MzJfdCB0b2tlbj0wOwogICAgICAgICAgICAgICAgcmVzdWx0WzldPSh1aW50MzJfdCliZWdpbihkaXNwbGF5LCZ0b2tlbik7cmVzdWx0WzEwXT10b2tlbjsKICAgICAgICAgICAgICAgIGlmKCFyZXN1bHRbOV0pIHsKICAgICAgICAgICAgICAgICAgICByZXN1bHRbMTNdPTc5OTtyZXN1bHRbMTRdPTgwMDsKICAgICAgICAgICAgICAgICAgICByZXN1bHRbMTFdPSh1aW50MzJfdClzZXQoZGlzcGxheSwwLHN1cmZhY2UsezAsMCw3OTksNjAwfSx7MCwwLDgwMCw2MDB9LDApOwogICAgICAgICAgICAgICAgICAgIGlmKCFyZXN1bHRbMTFdKXJlc3VsdFsxMl09KHVpbnQzMl90KWVuZChkaXNwbGF5KTsKICAgICAgICAgICAgICAgICAgICByZXN1bHRbMTVdPTE7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CiAgICByZWdpc3RlciBjb25zdCB1aW50NjRfdCAqcG9pbnRlciBfX2FzbV9fKCJ4MTkiKT1yZXN1bHQ7CiAgICBfX2FzbV9fIHZvbGF0aWxlKCJicmsgIzAiIDogOiAiciIocG9pbnRlcikgOiAibWVtb3J5Iik7CiAgICBfX2J1aWx0aW5fdW5yZWFjaGFibGUoKTsKfQo=
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Negative geometry contract only; this process renders no pixels.
+#include <CoreFoundation/CoreFoundation.h>
+#include <IOSurface/IOSurfaceRef.h>
+#include <dlfcn.h>
+#include <stdint.h>
+#include <unistd.h>
+struct FramebufferRect {double x,y,width,height;};
+static_assert(sizeof(FramebufferRect)==32,"Qualified ARM64 CGFramebufferRect HFA input");
+static uint64_t result[16];
+int main() {
+    result[0]=0x46424745;result[1]=1;result[2]=getpagesize();result[3]=sysconf(_SC_PAGESIZE);
+    result[6]=result[9]=result[11]=result[12]=UINT64_MAX;
+    void *library=dlopen("/System/Library/PrivateFrameworks/IOMobileFramebuffer.framework/IOMobileFramebuffer",RTLD_NOW|RTLD_LOCAL);
+    result[4]=library!=nullptr;
+    auto get=library?reinterpret_cast<int (*)(void **)>(dlsym(library,"IOMobileFramebufferGetMainDisplay")):nullptr;
+    auto begin=library?reinterpret_cast<int (*)(void *,uint32_t *)>(dlsym(library,"IOMobileFramebufferSwapBegin")):nullptr;
+    auto set=library?reinterpret_cast<int (*)(void *,uint32_t,IOSurfaceRef,FramebufferRect,FramebufferRect,uint32_t)>(dlsym(library,"IOMobileFramebufferSwapSetLayer")):nullptr;
+    auto end=library?reinterpret_cast<int (*)(void *)>(dlsym(library,"IOMobileFramebufferSwapEnd")):nullptr;
+    result[5]=get && begin && set && end;
+    if(result[5]) {
+        void *display=nullptr;result[6]=(uint32_t)get(&display);result[7]=(uintptr_t)display;
+        if(!result[6] && display) {
+            const void *keys[]={kIOSurfaceWidth,kIOSurfaceHeight,kIOSurfaceBytesPerElement,kIOSurfaceBytesPerRow,kIOSurfaceAllocSize,kIOSurfacePixelFormat};
+            int32_t values[]={800,600,4,3200,1920000,0x42475241};CFNumberRef numbers[6]={};
+            for(unsigned i=0;i<6;i++)numbers[i]=CFNumberCreate(kCFAllocatorDefault,kCFNumberSInt32Type,&values[i]);
+            CFDictionaryRef properties=CFDictionaryCreate(kCFAllocatorDefault,keys,reinterpret_cast<const void **>(numbers),6,&kCFTypeDictionaryKeyCallBacks,&kCFTypeDictionaryValueCallBacks);
+            IOSurfaceRef surface=properties?IOSurfaceCreate(properties):nullptr;
+            if(properties)CFRelease(properties);for(CFNumberRef n:numbers)if(n)CFRelease(n);
+            if(surface) {
+                result[8]=IOSurfaceGetID(surface);uint32_t token=0;
+                result[9]=(uint32_t)begin(display,&token);result[10]=token;
+                if(!result[9]) {
+                    result[13]=799;result[14]=800;
+                    result[11]=(uint32_t)set(display,0,surface,{0,0,799,600},{0,0,800,600},0);
+                    if(!result[11])result[12]=(uint32_t)end(display);
+                    result[15]=1;
+                }
+            }
+        }
+    }
+    register const uint64_t *pointer __asm__("x19")=result;
+    __asm__ volatile("brk #0" : : "r"(pointer) : "memory");
+    __builtin_unreachable();
+}

@@ -1,1 +1,44 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KI2lmbmRlZiBTSEVOR19BVURJT19PT0JfSAojZGVmaW5lIFNIRU5HX0FVRElPX09PQl9ICiNpbmNsdWRlICJTaGVuZ0F1ZGlvUmVhY2guaCIKLyogT25lIG1hcHBlZCBzY3JhdGNoIGxlYXNlLiBVbmtub3duIG93bmVyc2hpcCBpcyB0ZXJtaW5hbCBmb3IgdGhpcyBtYXBwaW5nLgogKiBObyBzdHJlYW0gb3Igc3Vic2VxdWVudCBjb21tYW5kIG1heSBvdmVyd3JpdGUgYSBoZWxkL3BvaXNvbmVkIGxlYXNlLiAqLwp0eXBlZGVmIHN0cnVjdCB7R3ByQ29tbWFuZCBleHBlY3RlZDsgdWludDMyX3QgaGVsZCwgcG9pc29uZWQsIGJ5dGVzO30gQXJPb2JMZWFzZTsKc3RhdGljIGlubGluZSBpbnQgYXJfb29iX2JlZ2luKEFyT29iTGVhc2UgKnMsIGNvbnN0IHVpbnQ4X3QgKnAsIHVpbnQzMl90IG4pIHsKICAgIEdwclBhY2tldCBxOwogICAgaWYgKCFzIHx8IHMtPmhlbGQgfHwgcy0+cG9pc29uZWQgfHwgZ3ByX2RlY29kZShwLCBuLCAmcSkgIT0gR3ByT2sgfHwKICAgICAgICAocS5vcGNvZGUgIT0gQVJfT1BfR1JBUEhfT1BFTiAmJiBxLm9wY29kZSAhPSBBUl9PUF9TRVRfQ0ZHKSB8fCBxLnBheWxvYWRfYnl0ZXMgIT0gMTYgfHwKICAgICAgICAhcS50b2tlbiB8fCBncHJfY29tbWFuZF9pbml0KCZzLT5leHBlY3RlZCwgcCwgbiwgR1BSX09QX0JBU0lDX1JFU1VMVCkgIT0gR3ByT2spIHJldHVybiAwOwogICAgcy0+aGVsZCA9IDE7IHJldHVybiAxOwp9CnN0YXRpYyBpbmxpbmUgaW50IGFyX29vYl90ZXJtaW5hbChBck9vYkxlYXNlICpzLCBjb25zdCBBckFuc3dlciAqYSkgewogICAgaWYgKCFzIHx8ICFhIHx8ICFzLT5oZWxkIHx8IHMtPnBvaXNvbmVkIHx8ICFhcl9hbnN3ZXJfbWF0Y2hlcygmcy0+ZXhwZWN0ZWQsIGEpKSByZXR1cm4gMDsKICAgIHMtPmhlbGQgPSAwOyByZXR1cm4gMTsKfQovKiBDaGVjayBhbGwgQVBNIGhlYWRlcnMsIGV4YWN0IGJvZHkgYm91bmRzLCBpbmRlcGVuZGVudCBhbGlnbjgsIGFuZCB0aGUgZXJyb3IKICogd29yZHMgd3JpdHRlbiBieSBBUE0uIElucHV0IGFuZCByZXNwb25zZSBtdXN0IHVzZSB0aGUgc2FtZSBmcm96ZW4gbGF5b3V0LiAqLwpzdGF0aWMgaW5saW5lIHVpbnQzMl90IGFyX29vYl93b3JkKGNvbnN0IHVpbnQ4X3QgKnApIHsKICAgIHJldHVybiAodWludDMyX3QpcFswXSB8ICh1aW50MzJfdClwWzFdPDw4IHwgKHVpbnQzMl90KXBbMl08PDE2IHwgKHVpbnQzMl90KXBbM108PDI0Owp9CnN0YXRpYyBpbmxpbmUgaW50IGFyX29vYl9wYXJhbWV0ZXJzKGNvbnN0IHVpbnQ4X3QgKnAsIHVpbnQzMl90IG4pIHsKICAgIGlmICghcCB8fCAhbiB8fCAobiAmIDcpKSByZXR1cm4gMDsKICAgIGZvciAodWludDMyX3QgYXQgPSAwOyBhdCA8IG47KSB7CiAgICAgICAgaWYgKG4tYXQgPCAxNiB8fCAhYXJfb29iX3dvcmQocCthdCkgfHwgIWFyX29vYl93b3JkKHArYXQrNCkgfHwgYXJfb29iX3dvcmQocCthdCsxMikpIHJldHVybiAwOwogICAgICAgIGNvbnN0IHVpbnQzMl90IGJ5dGVzID0gYXJfb29iX3dvcmQocCthdCs4KTsKICAgICAgICBpZiAoIWJ5dGVzIHx8IGJ5dGVzID4gbi1hdC0xNikgcmV0dXJuIDA7CiAgICAgICAgY29uc3QgdWludDMyX3QgcGFkID0gKDgtKGJ5dGVzJjcpKSY3OwogICAgICAgIGlmIChwYWQgPiBuLWF0LTE2LWJ5dGVzKSByZXR1cm4gMDsKICAgICAgICBhdCArPSAxNitieXRlcytwYWQ7CiAgICB9CiAgICByZXR1cm4gMTsKfQpzdGF0aWMgaW5saW5lIGludCBhcl9vb2JfcmVzcG9uc2UoY29uc3QgdWludDhfdCAqaW5wdXQsIGNvbnN0IHVpbnQ4X3QgKnJlcGx5LCB1aW50MzJfdCBuKSB7CiAgICBpZiAoIWFyX29vYl9wYXJhbWV0ZXJzKGlucHV0LCBuKSB8fCAhYXJfb29iX3BhcmFtZXRlcnMocmVwbHksIG4pKSByZXR1cm4gMDsKICAgIGZvciAodWludDMyX3QgYXQgPSAwOyBhdCA8IG47KSB7CiAgICAgICAgZm9yICh1aW50MzJfdCBpID0gMDsgaSA8IDEyOyArK2kpIGlmIChpbnB1dFthdCtpXSAhPSByZXBseVthdCtpXSkgcmV0dXJuIDA7CiAgICAgICAgYXQgKz0gMTYgKyAoKGFyX29vYl93b3JkKGlucHV0K2F0KzgpKzcpJn43dSk7CiAgICB9CiAgICByZXR1cm4gMTsKfQojZW5kaWYK
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+#ifndef SHENG_AUDIO_OOB_H
+#define SHENG_AUDIO_OOB_H
+#include "ShengAudioReach.h"
+/* One mapped scratch lease. Unknown ownership is terminal for this mapping.
+ * No stream or subsequent command may overwrite a held/poisoned lease. */
+typedef struct {GprCommand expected; uint32_t held, poisoned, bytes;} ArOobLease;
+static inline int ar_oob_begin(ArOobLease *s, const uint8_t *p, uint32_t n) {
+    GprPacket q;
+    if (!s || s->held || s->poisoned || gpr_decode(p, n, &q) != GprOk ||
+        (q.opcode != AR_OP_GRAPH_OPEN && q.opcode != AR_OP_SET_CFG) || q.payload_bytes != 16 ||
+        !q.token || gpr_command_init(&s->expected, p, n, GPR_OP_BASIC_RESULT) != GprOk) return 0;
+    s->held = 1; return 1;
+}
+static inline int ar_oob_terminal(ArOobLease *s, const ArAnswer *a) {
+    if (!s || !a || !s->held || s->poisoned || !ar_answer_matches(&s->expected, a)) return 0;
+    s->held = 0; return 1;
+}
+/* Check all APM headers, exact body bounds, independent align8, and the error
+ * words written by APM. Input and response must use the same frozen layout. */
+static inline uint32_t ar_oob_word(const uint8_t *p) {
+    return (uint32_t)p[0] | (uint32_t)p[1]<<8 | (uint32_t)p[2]<<16 | (uint32_t)p[3]<<24;
+}
+static inline int ar_oob_parameters(const uint8_t *p, uint32_t n) {
+    if (!p || !n || (n & 7)) return 0;
+    for (uint32_t at = 0; at < n;) {
+        if (n-at < 16 || !ar_oob_word(p+at) || !ar_oob_word(p+at+4) || ar_oob_word(p+at+12)) return 0;
+        const uint32_t bytes = ar_oob_word(p+at+8);
+        if (!bytes || bytes > n-at-16) return 0;
+        const uint32_t pad = (8-(bytes&7))&7;
+        if (pad > n-at-16-bytes) return 0;
+        at += 16+bytes+pad;
+    }
+    return 1;
+}
+static inline int ar_oob_response(const uint8_t *input, const uint8_t *reply, uint32_t n) {
+    if (!ar_oob_parameters(input, n) || !ar_oob_parameters(reply, n)) return 0;
+    for (uint32_t at = 0; at < n;) {
+        for (uint32_t i = 0; i < 12; ++i) if (input[at+i] != reply[at+i]) return 0;
+        at += 16 + ((ar_oob_word(input+at+8)+7)&~7u);
+    }
+    return 1;
+}
+#endif

@@ -1,1 +1,37 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gU004NTUwIFBDSWUwIFFNUCBQSFkgKEdlbjMgeDIsIDB4MWMwNjAwMCkgaW5pdCB2YWx1ZXMsIGFzIChvZmZzZXQgZnJvbSB0aGUgUEhZIGJhc2UsIHZhbHVlKS4gQmxvY2sgb2Zmc2V0cyBmb2xsb3cgdGhlIHY1IFBDSWUKLy8gbGF5b3V0OiBzZXJkZXMgMHgwLCBwY3MgMHgyMDAsIHBjc19taXNjIDB4NjAwLCB0eCAweGUwMCwgcnggMHgxMDAwIChsYW5lIDIgdHggMHgxNjAwLCByeCAweDE4MDAgdGFrZSB0aGUgc2FtZSB0eCBhbmQgcnggdmFsdWVzKS4KLy8gVGhlIHBjcyBsYXlvdXQgcmVnaXN0ZXJzOiBzd19yZXNldCAweDIwMCwgcGNzX3N0YXR1czEgMHgyMTQgKGJpdCA2IFBIWVNUQVRVUyksIHBvd2VyX2Rvd25fY29udHJvbCAweDI0MCwgc3RhcnRfY29udHJvbCAweDI0NC4KI3ByYWdtYSBvbmNlCiNpbmNsdWRlIDxzdGRpbnQuaD4KCm5hbWVzcGFjZSB3aWZpX3BoeSB7CnN0cnVjdCBJbml0IHt1aW50MTZfdCBvZmZzZXQ7IHVpbnQ4X3QgdmFsdWU7fTsKY29uc3RleHByIHVpbnQzMl90IGtTd1Jlc2V0ID0gMHgyMDAsIGtQY3NTdGF0dXMxID0gMHgyMTQsIGtQb3dlckRvd25Db250cm9sID0gMHgyNDAsIGtTdGFydENvbnRyb2wgPSAweDI0NDsKY29uc3RleHByIHVpbnQzMl90IGtUeDIgPSAweDE2MDAgLSAweGUwMCwga1J4MiA9IDB4MTgwMCAtIDB4MTAwMDsgICAvLyBhZGRlZCB0byB0aGUgbGFuZSAxIG9mZnNldHMgZm9yIGxhbmUgMgpjb25zdGV4cHIgSW5pdCBrU2VyZGVzW10gPSB7CiAgICB7MHgwMGMwLCAweDAxfSwgezB4MDBjYywgMHg2Mn0sIHsweDAwZDAsIDB4MDJ9LCB7MHgwMDYwLCAweGY4fSwgezB4MDA2NCwgMHgwMX0sIHsweDAwMDAsIDB4OTN9LAogICAgezB4MDAwNCwgMHgwMX0sIHsweDAwZTAsIDB4OTB9LCB7MHgwMGU0LCAweDgyfSwgezB4MDBmNCwgMHgwN30sIHsweDAwNzAsIDB4MDJ9LCB7MHgwMDEwLCAweDAyfSwKICAgIHsweDAwNzQsIDB4MTZ9LCB7MHgwMDE0LCAweDE2fSwgezB4MDA3OCwgMHgzNn0sIHsweDAwMTgsIDB4MzZ9LCB7MHgwMTEwLCAweDA4fSwgezB4MDBiYywgMHgwYX0sCiAgICB7MHgwMTIwLCAweDQyfSwgezB4MDA4MCwgMHgwNH0sIHsweDAwODQsIDB4MGR9LCB7MHgwMDIwLCAweDBhfSwgezB4MDAyNCwgMHgxYX0sIHsweDAwODgsIDB4NDF9LAogICAgezB4MDAyOCwgMHgzNH0sIHsweDAwOTAsIDB4YWJ9LCB7MHgwMDk0LCAweGFhfSwgezB4MDA5OCwgMHgwMX0sIHsweDAwMzAsIDB4NTV9LCB7MHgwMDM0LCAweDU1fSwKICAgIHsweDAwMzgsIDB4MDF9LCB7MHgwMTQwLCAweDE0fSwgezB4MDE2NCwgMHgzNH0sIHsweDAwM2MsIDB4MDF9LCB7MHgwMDFjLCAweDA0fSwgezB4MDE3NCwgMHgxNn0sCiAgICB7MHgwMWJjLCAweDBmfSwgezB4MDE3MCwgMHhhMH0sCn07CmNvbnN0ZXhwciBJbml0IGtUeFtdID0gewogICAgezB4MGU4NCwgMHgxNX0sIHsweDBlOTAsIDB4M2Z9LCB7MHgwZWU0LCAweDAyfSwgezB4MGU0MCwgMHgwNn0sIHsweDBlM2MsIDB4MTh9LAp9Owpjb25zdGV4cHIgSW5pdCBrUnhbXSA9IHsKICAgIHsweDExYTQsIDB4Mzh9LCB7MHgxMGRjLCAweDExfSwgezB4MTE2MCwgMHhiZn0sIHsweDExNjQsIDB4YmZ9LCB7MHgxMTY4LCAweGI3fSwgezB4MTE2YywgMHhlYX0sCiAgICB7MHgxMTVjLCAweDNmfSwgezB4MTE3NCwgMHg1Y30sIHsweDExNzgsIDB4OWN9LCB7MHgxMTdjLCAweDFhfSwgezB4MTE4MCwgMHg4OX0sIHsweDExNzAsIDB4ZGN9LAogICAgezB4MTE4OCwgMHg5NH0sIHsweDExOGMsIDB4NWJ9LCB7MHgxMTkwLCAweDFhfSwgezB4MTE5NCwgMHg4OX0sIHsweDEwY2MsIDB4MDB9LCB7MHgxMDA4LCAweDA5fSwKICAgIHsweDEwMTQsIDB4MDV9LCB7MHgxMDRjLCAweDA4fSwgezB4MTA1MCwgMHgwOH0sIHsweDEwZDgsIDB4MGZ9LCB7MHgxMTE4LCAweDFjfSwgezB4MTBmOCwgMHgwN30sCiAgICB7MHgxMWY4LCAweDA4fSwKfTsKY29uc3RleHByIEluaXQga1Bjc1tdID0gewogICAgezB4MDJkYywgMHgwNX0sIHsweDAzODgsIDB4Nzd9LCB7MHgwMzk4LCAweDBifSwgezB4MDNlMCwgMHgwZn0sIHsweDAzZDAsIDB4OGN9LAp9Owpjb25zdGV4cHIgSW5pdCBrUGNzTWlzY1tdID0gewogICAgezB4MDZhNCwgMHgxZX0sIHsweDA2ZjQsIDB4Mjd9LCB7MHgwNjBjLCAweDFkfSwgezB4MDYxNCwgMHgwN30sIHsweDA2MjAsIDB4YzF9LCB7MHgwNjk0LCAweDAwfSwKfTsKfSAgLy8gbmFtZXNwYWNlIHdpZmlfcGh5Cg==
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// SM8550 PCIe0 QMP PHY (Gen3 x2, 0x1c06000) init values, as (offset from the PHY base, value). Block offsets follow the v5 PCIe
+// layout: serdes 0x0, pcs 0x200, pcs_misc 0x600, tx 0xe00, rx 0x1000 (lane 2 tx 0x1600, rx 0x1800 take the same tx and rx values).
+// The pcs layout registers: sw_reset 0x200, pcs_status1 0x214 (bit 6 PHYSTATUS), power_down_control 0x240, start_control 0x244.
+#pragma once
+#include <stdint.h>
+
+namespace wifi_phy {
+struct Init {uint16_t offset; uint8_t value;};
+constexpr uint32_t kSwReset = 0x200, kPcsStatus1 = 0x214, kPowerDownControl = 0x240, kStartControl = 0x244;
+constexpr uint32_t kTx2 = 0x1600 - 0xe00, kRx2 = 0x1800 - 0x1000;   // added to the lane 1 offsets for lane 2
+constexpr Init kSerdes[] = {
+    {0x00c0, 0x01}, {0x00cc, 0x62}, {0x00d0, 0x02}, {0x0060, 0xf8}, {0x0064, 0x01}, {0x0000, 0x93},
+    {0x0004, 0x01}, {0x00e0, 0x90}, {0x00e4, 0x82}, {0x00f4, 0x07}, {0x0070, 0x02}, {0x0010, 0x02},
+    {0x0074, 0x16}, {0x0014, 0x16}, {0x0078, 0x36}, {0x0018, 0x36}, {0x0110, 0x08}, {0x00bc, 0x0a},
+    {0x0120, 0x42}, {0x0080, 0x04}, {0x0084, 0x0d}, {0x0020, 0x0a}, {0x0024, 0x1a}, {0x0088, 0x41},
+    {0x0028, 0x34}, {0x0090, 0xab}, {0x0094, 0xaa}, {0x0098, 0x01}, {0x0030, 0x55}, {0x0034, 0x55},
+    {0x0038, 0x01}, {0x0140, 0x14}, {0x0164, 0x34}, {0x003c, 0x01}, {0x001c, 0x04}, {0x0174, 0x16},
+    {0x01bc, 0x0f}, {0x0170, 0xa0},
+};
+constexpr Init kTx[] = {
+    {0x0e84, 0x15}, {0x0e90, 0x3f}, {0x0ee4, 0x02}, {0x0e40, 0x06}, {0x0e3c, 0x18},
+};
+constexpr Init kRx[] = {
+    {0x11a4, 0x38}, {0x10dc, 0x11}, {0x1160, 0xbf}, {0x1164, 0xbf}, {0x1168, 0xb7}, {0x116c, 0xea},
+    {0x115c, 0x3f}, {0x1174, 0x5c}, {0x1178, 0x9c}, {0x117c, 0x1a}, {0x1180, 0x89}, {0x1170, 0xdc},
+    {0x1188, 0x94}, {0x118c, 0x5b}, {0x1190, 0x1a}, {0x1194, 0x89}, {0x10cc, 0x00}, {0x1008, 0x09},
+    {0x1014, 0x05}, {0x104c, 0x08}, {0x1050, 0x08}, {0x10d8, 0x0f}, {0x1118, 0x1c}, {0x10f8, 0x07},
+    {0x11f8, 0x08},
+};
+constexpr Init kPcs[] = {
+    {0x02dc, 0x05}, {0x0388, 0x77}, {0x0398, 0x0b}, {0x03e0, 0x0f}, {0x03d0, 0x8c},
+};
+constexpr Init kPcsMisc[] = {
+    {0x06a4, 0x1e}, {0x06f4, 0x27}, {0x060c, 0x1d}, {0x0614, 0x07}, {0x0620, 0xc1}, {0x0694, 0x00},
+};
+}  // namespace wifi_phy

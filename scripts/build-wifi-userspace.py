@@ -1,1 +1,120 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJTdGFnZSB0aGUgbmF0aXZlIHN1cHBsaWNhbnQgYW5kIGl0cyBsYXVuY2hkIGpvYiBmb3IgdGhlIGV4aXN0aW5nIERhdGEgYWRkb24uCgppb3MyNzogdGhlIGpvYiBqb2lucyB0aGUgbGF1bmNoZCBjYWNoZSAodGhlIHJ1bnRpbWUgbWVyZ2VzIGRhZW1vbnMvKS4gbWFjb3MyNzogdGhlIGpvYiBpcyBhIHBsaXN0IG9mIC9MaWJyYXJ5L0xhdW5jaERhZW1vbnMKKGRhZW1vbnNfcHJlZml4IGluIHRoZSByZXBvcnQpLCB3aGljaCBsYXVuY2hkIGxvYWRzIGl0c2VsZiwgYW5kIHRoZSBzdXBwbGljYW50IHJ1bnMgZnJvbSAvcHJpdmF0ZS92YXIvbmdwdS9iaW4uIiIiCmltcG9ydCBhcmdwYXJzZQppbXBvcnQgaGFzaGxpYgppbXBvcnQganNvbgppbXBvcnQgb3MKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCBwbGlzdGxpYgppbXBvcnQgcmUKaW1wb3J0IHNodXRpbAppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgc3lzCmltcG9ydCB0ZW1wZmlsZQppbXBvcnQgdXJsbGliLnJlcXVlc3QKCnJvb3QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpwYXJzZXIgPSBhcmdwYXJzZS5Bcmd1bWVudFBhcnNlcihkZXNjcmlwdGlvbj1fX2RvY19fKQpwYXJzZXIuYWRkX2FyZ3VtZW50KCJvdXRwdXQiLCB0eXBlPVBhdGgpCnBhcnNlci5hZGRfYXJndW1lbnQoInRhcmdldCIsIGNob2ljZXM9KCJpb3MyNyIsICJtYWNvczI3IikpCnBhcnNlci5hZGRfYXJndW1lbnQoIi0tZmlybXdhcmUiLCB0eXBlPVBhdGgsIGRlZmF1bHQ9cm9vdCAvICIuY2FjaGUvZmlybXdhcmUvd2NuNzg1MCIpCnBhcnNlci5hZGRfYXJndW1lbnQoIi0tcGFnZS1zaXplIiwgY2hvaWNlcz0oIjQwOTYiLCAiMTYzODQiKSwgZGVmYXVsdD1vcy5lbnZpcm9uLmdldCgiVU5JWE5VX1BBR0VfU0laRSIsICIxNjM4NCIpKQphcmdzID0gcGFyc2VyLnBhcnNlX2FyZ3MoKQpvdXQgPSBhcmdzLm91dHB1dC5yZXNvbHZlKCkKb3V0Lm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKKG91dCAvICJyZXBvcnQuanNvbiIpLnVubGluayhtaXNzaW5nX29rPVRydWUpCmNvbXBvbmVudCA9IHJvb3QgLyAiZHJpdmVycy9BdGgxMmtXaWZpIgpmaXJtd2FyZV9wcmVmaXggPSByZS5zZWFyY2gocideI2RlZmluZSBTSEVOR19XSUZJX0ZJUk1XQVJFX1BSRUZJWCAiKFteIl0rKSIkJywKICAgIChyb290IC8gInBhY2thZ2UvV2lmaUZpcm13YXJlLmgiKS5yZWFkX3RleHQoKSwgcmUuTSkuZ3JvdXAoMSkKZmlybXdhcmVfc291cmNlID0gYXJncy5maXJtd2FyZQpmaXJtd2FyZV9pZGVudGl0eSA9IGpzb24ubG9hZHMoKHJvb3QgLyAiZmlybXdhcmUvd2NuNzg1MC9tYW5pZmVzdC5qc29uIikucmVhZF90ZXh0KCkpCmZpcm13YXJlX21hbmlmZXN0ID0gZmlybXdhcmVfaWRlbnRpdHlbImZpbGVzIl0KaWYgbm90IHsnYW1zcy5iaW4nLCAnbTMuYmluJywgJ2JvYXJkLTIuYmluJ30gPD0gZmlybXdhcmVfbWFuaWZlc3Qua2V5cygpOgogICAgcmFpc2UgU3lzdGVtRXhpdCgibWlzc2luZyByZXF1aXJlZCBXQ043ODUwIGZpcm13YXJlIGlucHV0cyIpCnNodXRpbC5ybXRyZWUob3V0IC8gJ2Zpcm13YXJlJywgaWdub3JlX2Vycm9ycz1UcnVlKQoob3V0IC8gJ2Zpcm13YXJlJykubWtkaXIoKQojIERlcml2ZWQgQkRGcyBtdXN0IGJlIHJlcHJvZHVjaWJsZSBvbiBhIGNsZWFuIGNoZWNrb3V0LCBub3QgZmV0Y2hlZCB1bmRlciBhbiB1cHN0cmVhbSBmaWxlbmFtZS4KZnJvbSBzaGVuZ193aWZpX2JkZiBpbXBvcnQgZGVyaXZlCmlmIGZpcm13YXJlX2lkZW50aXR5LmdldCgnYmRmX2Rlcml2YXRpb24nKToKICAgIG5hbWVzID0gKCdib2FyZC0yLmJpbicsICdib2FyZC5iaW4nKQogICAgaWYgYW55KG5vdCAoZmlybXdhcmVfc291cmNlIC8gbikuaXNfZmlsZSgpIG9yIGhhc2hsaWIuc2hhMjU2KChmaXJtd2FyZV9zb3VyY2UgLyBuKS5yZWFkX2J5dGVzKCkpLmhleGRpZ2VzdCgpICE9IGZpcm13YXJlX21hbmlmZXN0W25dWydzaGEyNTYnXSBmb3IgbiBpbiBuYW1lcyk6CiAgICAgICAgdXJsID0gKGZpcm13YXJlX2lkZW50aXR5WydyZXBvc2l0b3J5J10ucnN0cmlwKCcvJykgKyAnLy0vcmF3LycgKyBmaXJtd2FyZV9pZGVudGl0eVsncmV2aXNpb24nXQogICAgICAgICAgICAgICArICcvJyArIGZpcm13YXJlX2lkZW50aXR5WydkaXJlY3RvcnknXS5zdHJpcCgnLycpICsgJy9ib2FyZC0yLmJpbicpCiAgICAgICAgd2l0aCB1cmxsaWIucmVxdWVzdC51cmxvcGVuKHVybCwgdGltZW91dD02MCkgYXMgcmVzcG9uc2U6CiAgICAgICAgICAgIHVwc3RyZWFtX2JkZiA9IHJlc3BvbnNlLnJlYWQoKQogICAgICAgIGdlbmVyYXRlZCA9IGRlcml2ZSh1cHN0cmVhbV9iZGYpCiAgICAgICAgZm9yIG5hbWUsIGRhdGEgaW4gZ2VuZXJhdGVkLml0ZW1zKCk6CiAgICAgICAgICAgIGV4cGVjdGVkID0gZmlybXdhcmVfbWFuaWZlc3RbbmFtZV0KICAgICAgICAgICAgaWYgbGVuKGRhdGEpICE9IGV4cGVjdGVkWydieXRlcyddIG9yIGhhc2hsaWIuc2hhMjU2KGRhdGEpLmhleGRpZ2VzdCgpICE9IGV4cGVjdGVkWydzaGEyNTYnXToKICAgICAgICAgICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoJ0Rlcml2ZWQgV0NONzg1MCBCREYgZGlmZmVycyBmcm9tIG1hbmlmZXN0OiAnICsgbmFtZSkKICAgICAgICBmaXJtd2FyZV9zb3VyY2UubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQogICAgICAgIGZvciBuYW1lLCBkYXRhIGluIGdlbmVyYXRlZC5pdGVtcygpOgogICAgICAgICAgICB3aXRoIHRlbXBmaWxlLk5hbWVkVGVtcG9yYXJ5RmlsZShkaXI9ZmlybXdhcmVfc291cmNlLCBkZWxldGU9RmFsc2UpIGFzIGNhY2hlOgogICAgICAgICAgICAgICAgdGVtcG9yYXJ5ID0gUGF0aChjYWNoZS5uYW1lKQogICAgICAgICAgICAgICAgY2FjaGUud3JpdGUoZGF0YSkKICAgICAgICAgICAgb3MucmVwbGFjZSh0ZW1wb3JhcnksIGZpcm13YXJlX3NvdXJjZSAvIG5hbWUpCmZvciBuYW1lLCBleHBlY3RlZCBpbiBmaXJtd2FyZV9tYW5pZmVzdC5pdGVtcygpOgogICAgaWYgbmFtZSBub3QgaW4gKCdhbXNzLmJpbicsICdhbXNzMi5iaW4nLCAnbTMuYmluJywgJ2JvYXJkLTIuYmluJywgJ2JvYXJkLmJpbicpOgogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoInVuc3VwcG9ydGVkIFdDTjc4NTAgZmlybXdhcmUgbmFtZSIpCiAgICBzb3VyY2UgPSBmaXJtd2FyZV9zb3VyY2UgLyBuYW1lCiAgICBpZiBzb3VyY2UuaXNfZmlsZSgpOgogICAgICAgIGRhdGEgPSBzb3VyY2UucmVhZF9ieXRlcygpCiAgICBlbHNlOgogICAgICAgIHVybCA9IChmaXJtd2FyZV9pZGVudGl0eVsncmVwb3NpdG9yeSddLnJzdHJpcCgnLycpICsgJy8tL3Jhdy8nICsgZmlybXdhcmVfaWRlbnRpdHlbJ3JldmlzaW9uJ10KICAgICAgICAgICAgICAgKyAnLycgKyBmaXJtd2FyZV9pZGVudGl0eVsnZGlyZWN0b3J5J10uc3RyaXAoJy8nKSArICcvJyArIG5hbWUpCiAgICAgICAgd2l0aCB1cmxsaWIucmVxdWVzdC51cmxvcGVuKHVybCwgdGltZW91dD02MCkgYXMgcmVzcG9uc2U6CiAgICAgICAgICAgIGRhdGEgPSByZXNwb25zZS5yZWFkKCkKICAgIGlmIGxlbihkYXRhKSAhPSBleHBlY3RlZFsnYnl0ZXMnXSBvciBoYXNobGliLnNoYTI1NihkYXRhKS5oZXhkaWdlc3QoKSAhPSBleHBlY3RlZFsnc2hhMjU2J106CiAgICAgICAgcmFpc2UgU3lzdGVtRXhpdCgiV0NONzg1MCBmaXJtd2FyZSBkaWZmZXJzIGZyb20gbWFuaWZlc3Q6ICIgKyBuYW1lKQogICAgaWYgbm90IHNvdXJjZS5pc19maWxlKCk6CiAgICAgICAgc291cmNlLnBhcmVudC5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCiAgICAgICAgd2l0aCB0ZW1wZmlsZS5OYW1lZFRlbXBvcmFyeUZpbGUoZGlyPXNvdXJjZS5wYXJlbnQsIHByZWZpeD1uYW1lICsgJy4nLCBkZWxldGU9RmFsc2UpIGFzIGNhY2hlOgogICAgICAgICAgICB0ZW1wb3JhcnkgPSBQYXRoKGNhY2hlLm5hbWUpCiAgICAgICAgICAgIGNhY2hlLndyaXRlKGRhdGEpCiAgICAgICAgdHJ5OgogICAgICAgICAgICBvcy5yZXBsYWNlKHRlbXBvcmFyeSwgc291cmNlKQogICAgICAgIGZpbmFsbHk6CiAgICAgICAgICAgIHRlbXBvcmFyeS51bmxpbmsobWlzc2luZ19vaz1UcnVlKQogICAgKG91dCAvICdmaXJtd2FyZScgLyBuYW1lKS53cml0ZV9ieXRlcyhkYXRhKQojIFVuYXR0ZW5kZWQgdGVzdGluZyBvbmx5OiBVTklYTlVfV0lGSV9KT0lOIG5hbWVzIGEgbG9jYWwgZmlsZSAobmV0d29yayBuYW1lIG9uIHRoZSBmaXJzdCBsaW5lLCBrZXkgb24gdGhlIHNlY29uZCkgdGhhdCBnb2VzIHRvIHRoZQojIGZpcm13YXJlIGRpcmVjdG9yeSBhcyBqb2luLnR4dDsgd2l0aCB0aGUga2VybmVsIGFyZ3VtZW50IHdpZmktYWo9MSB0aGUgYm9hcmQgam9pbnMgdGhhdCBuZXR3b3JrIGJ5IGl0c2VsZiAoV2lmaU5ldC5jcHAgYXV0b0pvaW4pLgojIE5ldmVyIHNldCBmb3IgYSByZWxlYXNlOiB0aGUgZmlsZSBob2xkcyBhIG5ldHdvcmsga2V5Lgpqb2luID0gb3MuZW52aXJvbi5nZXQoIlVOSVhOVV9XSUZJX0pPSU4iKQppZiBqb2luOgogICAgKG91dCAvICdmaXJtd2FyZScgLyAnam9pbi50eHQnKS53cml0ZV9ieXRlcyhQYXRoKGpvaW4pLnJlYWRfYnl0ZXMoKSkKbWFjb3MgPSBhcmdzLnRhcmdldCA9PSAibWFjb3MyNyIKc3VwcGxpY2FudF90YXJnZXQgPSAibWFjb3MiIGlmIG1hY29zIGVsc2UgImlvcyIKc3VicHJvY2Vzcy5ydW4oW3N5cy5leGVjdXRhYmxlLCBjb21wb25lbnQgLyAidG9vbHMvYnVpbGQtc3VwcGxpY2FudC5weSIsICItLXRhcmdldCIsIHN1cHBsaWNhbnRfdGFyZ2V0XSwgY2hlY2s9VHJ1ZSkKZm9yIG5hbWUgaW4gKCJiaW4iLCAiZXRjL3dpZmkiLCAiZGFlbW9ucyIpOgogICAgKG91dCAvIG5hbWUpLm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKYmluYXJ5ID0gb3V0IC8gImJpbi91bml4bnUtd3BhX3N1cHBsaWNhbnQiCnNodXRpbC5jb3B5Mihjb21wb25lbnQgLyBmIm91dC93cGEte3N1cHBsaWNhbnRfdGFyZ2V0fS9iaW4vd3BhX3N1cHBsaWNhbnQiLCBiaW5hcnkpCmJpbmFyeS5jaG1vZCgwbzc1NSkKZW50aXRsZW1lbnRzID0gb3V0IC8gImVudGl0bGVtZW50cy5wbGlzdCIKIyBpT1MgcHV0cyBhIGRhZW1vbiB3aXRob3V0IHRoaXMgZW50aXRsZW1lbnQgaW4gYSBjb250YWluZXI7IG1hY09TIGhhcyBubyBjb250YWluZXJzIGZvciByb290IGRhZW1vbnMuCmVudGl0bGVtZW50cy53cml0ZV9ieXRlcyhwbGlzdGxpYi5kdW1wcyh7fSBpZiBtYWNvcyBlbHNlIHsiY29tLmFwcGxlLnByaXZhdGUuc2VjdXJpdHkubm8tY29udGFpbmVyIjogVHJ1ZX0pKQpzdWJwcm9jZXNzLnJ1bihbImNvZGVzaWduIiwgIi0tZm9yY2UiLCAiLS1zaWduIiwgIi0iLCAiLS1wYWdlc2l6ZSIsIGFyZ3MucGFnZV9zaXplLCAiLS1pZGVudGlmaWVyIiwKICAgICJvcmcudW5peG51LndpZmkuc3VwcGxpY2FudCIsICItLWVudGl0bGVtZW50cyIsIGVudGl0bGVtZW50cywgYmluYXJ5XSwgY2hlY2s9VHJ1ZSkKc3VicHJvY2Vzcy5ydW4oWyJjb2Rlc2lnbiIsICItLXZlcmlmeSIsICItLXN0cmljdCIsIGJpbmFyeV0sIGNoZWNrPVRydWUpCmRldGFpbCA9IHN1YnByb2Nlc3MucnVuKFsiY29kZXNpZ24iLCAiLS1kaXNwbGF5IiwgIi0tdmVyYm9zZT00IiwgYmluYXJ5XSwgY2hlY2s9VHJ1ZSwKICAgICAgICAgICAgICAgICAgICAgICAgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgdGV4dD1UcnVlKS5zdGRlcnIKbWF0Y2ggPSByZS5zZWFyY2gociJeQ0RIYXNoPShbMC05YS1mXXs0MH0pJCIsIGRldGFpbCwgcmUuTSkKaWYgbm90IG1hdGNoOiByYWlzZSBTeXN0ZW1FeGl0KCJzaWduZWQgc3VwcGxpY2FudCBoYXMgbm8gQ0RIYXNoIikKKG91dCAvICJldGMvd2lmaS93cGFfc3VwcGxpY2FudC5jb25mIikud3JpdGVfdGV4dCgiIyBOZXR3b3JrcyBhcnJpdmUgZnJvbSB0aGUgbmF0aXZlIFdpLUZpIGNvbnRyb2wgY2hhbm5lbC5cbmFwX3NjYW49MVxuIikKam9iID0geyJMYWJlbCI6ICJvcmcudW5peG51LndpZmkuc3VwcGxpY2FudCIsICJQcm9ncmFtQXJndW1lbnRzIjogWwogICAgIi9wcml2YXRlL3Zhci9uZ3B1L2Jpbi91bml4bnUtd3BhX3N1cHBsaWNhbnQiIGlmIG1hY29zIGVsc2UgIi91c3IvbGliZXhlYy91bml4bnUtd3BhX3N1cHBsaWNhbnQiLCAiLURzaGVuZyIsICItaWVuMCIsCiAgICAiLWMvcHJpdmF0ZS92YXIvbmdwdS9ldGMvd2lmaS93cGFfc3VwcGxpY2FudC5jb25mIiwgIi1xIiwgIi1zIl0sCiAgICAiUnVuQXRMb2FkIjogVHJ1ZSwgIktlZXBBbGl2ZSI6IFRydWUsICJUaHJvdHRsZUludGVydmFsIjogMywgIlVzZXJOYW1lIjogInJvb3QiLAogICAgIlVtYXNrIjogMG83NywgIlByb2Nlc3NUeXBlIjogIkludGVyYWN0aXZlIn0KIyAtczogd2FybmluZ3MgYW5kIGVycm9ycyBnbyB0byBzeXNsb2csIHNvIGxvZ2Qga2VlcHMgdGhlbSBpbiBpdHMgYm91bmRlZCBzdG9yZTsgbm8gbG9nIGZpbGUgZ3Jvd3Mgb24gRGF0YS4KKG91dCAvICJkYWVtb25zL29yZy51bml4bnUud2lmaS5zdXBwbGljYW50LnBsaXN0Iikud3JpdGVfYnl0ZXMocGxpc3RsaWIuZHVtcHMoam9iKSkKZmlsZXMgPSBbcGF0aCBmb3IgbmFtZSBpbiAoImJpbiIsICJldGMvd2lmaSIsICJkYWVtb25zIiwgImZpcm13YXJlIikgZm9yIHBhdGggaW4gc29ydGVkKChvdXQgLyBuYW1lKS5yZ2xvYigiKiIpKSBpZiBwYXRoLmlzX2ZpbGUoKV0KKG91dCAvICJyZXBvcnQuanNvbiIpLndyaXRlX3RleHQoanNvbi5kdW1wcyh7ImJ1aWx0IjogVHJ1ZSwgInRhcmdldCI6IGFyZ3MudGFyZ2V0LAogICAgImNkaGFzaCI6IG1hdGNoWzFdLCAiaGFyZHdhcmVfdmVyaWZpZWQiOiBGYWxzZSwgImZpcm13YXJlX3ByZWZpeCI6IGZpcm13YXJlX3ByZWZpeCwKICAgICJkYWVtb25zX3ByZWZpeCI6ICJMaWJyYXJ5L0xhdW5jaERhZW1vbnMiIGlmIG1hY29zIGVsc2UgImRhZW1vbnMiLAogICAgImZpbGVzIjoge3N0cihwYXRoLnJlbGF0aXZlX3RvKG91dCkpOiBoYXNobGliLnNoYTI1NihwYXRoLnJlYWRfYnl0ZXMoKSkuaGV4ZGlnZXN0KCkgZm9yIHBhdGggaW4gZmlsZXN9LAogICAgInN1cHBsaWNhbnQiOiBqc29uLmxvYWRzKChjb21wb25lbnQgLyBmIm91dC93cGEte3N1cHBsaWNhbnRfdGFyZ2V0fS9yZXBvcnQuanNvbiIpLnJlYWRfdGV4dCgpKX0sIGluZGVudD0yKSArICJcbiIpCnByaW50KGYic3RhZ2VkIHNpZ25lZCBuYXRpdmUgV2ktRmkgc2VydmljZToge291dH07IENESGFzaCB7bWF0Y2hbMV19IikK
+#!/usr/bin/env python3
+"""Stage the native supplicant and its launchd job for the existing Data addon.
+
+ios27: the job joins the launchd cache (the runtime merges daemons/). macos27: the job is a plist of /Library/LaunchDaemons
+(daemons_prefix in the report), which launchd loads itself, and the supplicant runs from /private/var/ngpu/bin."""
+import argparse
+import hashlib
+import json
+import os
+from pathlib import Path
+import plistlib
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+import urllib.request
+
+root = Path(__file__).resolve().parents[1]
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("output", type=Path)
+parser.add_argument("target", choices=("ios27", "macos27"))
+parser.add_argument("--firmware", type=Path, default=root / ".cache/firmware/wcn7850")
+parser.add_argument("--page-size", choices=("4096", "16384"), default=os.environ.get("UNIXNU_PAGE_SIZE", "16384"))
+args = parser.parse_args()
+out = args.output.resolve()
+out.mkdir(parents=True, exist_ok=True)
+(out / "report.json").unlink(missing_ok=True)
+component = root / "drivers/Ath12kWifi"
+firmware_prefix = re.search(r'^#define SHENG_WIFI_FIRMWARE_PREFIX "([^"]+)"$',
+    (root / "package/WifiFirmware.h").read_text(), re.M).group(1)
+firmware_source = args.firmware
+firmware_identity = json.loads((root / "firmware/wcn7850/manifest.json").read_text())
+firmware_manifest = firmware_identity["files"]
+if not {'amss.bin', 'm3.bin', 'board-2.bin'} <= firmware_manifest.keys():
+    raise SystemExit("missing required WCN7850 firmware inputs")
+shutil.rmtree(out / 'firmware', ignore_errors=True)
+(out / 'firmware').mkdir()
+# Derived BDFs must be reproducible on a clean checkout, not fetched under an upstream filename.
+from sheng_wifi_bdf import derive
+if firmware_identity.get('bdf_derivation'):
+    names = ('board-2.bin', 'board.bin')
+    if any(not (firmware_source / n).is_file() or hashlib.sha256((firmware_source / n).read_bytes()).hexdigest() != firmware_manifest[n]['sha256'] for n in names):
+        url = (firmware_identity['repository'].rstrip('/') + '/-/raw/' + firmware_identity['revision']
+               + '/' + firmware_identity['directory'].strip('/') + '/board-2.bin')
+        with urllib.request.urlopen(url, timeout=60) as response:
+            upstream_bdf = response.read()
+        generated = derive(upstream_bdf)
+        for name, data in generated.items():
+            expected = firmware_manifest[name]
+            if len(data) != expected['bytes'] or hashlib.sha256(data).hexdigest() != expected['sha256']:
+                raise SystemExit('Derived WCN7850 BDF differs from manifest: ' + name)
+        firmware_source.mkdir(parents=True, exist_ok=True)
+        for name, data in generated.items():
+            with tempfile.NamedTemporaryFile(dir=firmware_source, delete=False) as cache:
+                temporary = Path(cache.name)
+                cache.write(data)
+            os.replace(temporary, firmware_source / name)
+for name, expected in firmware_manifest.items():
+    if name not in ('amss.bin', 'amss2.bin', 'm3.bin', 'board-2.bin', 'board.bin'):
+        raise SystemExit("unsupported WCN7850 firmware name")
+    source = firmware_source / name
+    if source.is_file():
+        data = source.read_bytes()
+    else:
+        url = (firmware_identity['repository'].rstrip('/') + '/-/raw/' + firmware_identity['revision']
+               + '/' + firmware_identity['directory'].strip('/') + '/' + name)
+        with urllib.request.urlopen(url, timeout=60) as response:
+            data = response.read()
+    if len(data) != expected['bytes'] or hashlib.sha256(data).hexdigest() != expected['sha256']:
+        raise SystemExit("WCN7850 firmware differs from manifest: " + name)
+    if not source.is_file():
+        source.parent.mkdir(parents=True, exist_ok=True)
+        with tempfile.NamedTemporaryFile(dir=source.parent, prefix=name + '.', delete=False) as cache:
+            temporary = Path(cache.name)
+            cache.write(data)
+        try:
+            os.replace(temporary, source)
+        finally:
+            temporary.unlink(missing_ok=True)
+    (out / 'firmware' / name).write_bytes(data)
+# Unattended testing only: UNIXNU_WIFI_JOIN names a local file (network name on the first line, key on the second) that goes to the
+# firmware directory as join.txt; with the kernel argument wifi-aj=1 the board joins that network by itself (WifiNet.cpp autoJoin).
+# Never set for a release: the file holds a network key.
+join = os.environ.get("UNIXNU_WIFI_JOIN")
+if join:
+    (out / 'firmware' / 'join.txt').write_bytes(Path(join).read_bytes())
+macos = args.target == "macos27"
+supplicant_target = "macos" if macos else "ios"
+subprocess.run([sys.executable, component / "tools/build-supplicant.py", "--target", supplicant_target], check=True)
+for name in ("bin", "etc/wifi", "daemons"):
+    (out / name).mkdir(parents=True, exist_ok=True)
+binary = out / "bin/unixnu-wpa_supplicant"
+shutil.copy2(component / f"out/wpa-{supplicant_target}/bin/wpa_supplicant", binary)
+binary.chmod(0o755)
+entitlements = out / "entitlements.plist"
+# iOS puts a daemon without this entitlement in a container; macOS has no containers for root daemons.
+entitlements.write_bytes(plistlib.dumps({} if macos else {"com.apple.private.security.no-container": True}))
+subprocess.run(["codesign", "--force", "--sign", "-", "--pagesize", args.page_size, "--identifier",
+    "org.unixnu.wifi.supplicant", "--entitlements", entitlements, binary], check=True)
+subprocess.run(["codesign", "--verify", "--strict", binary], check=True)
+detail = subprocess.run(["codesign", "--display", "--verbose=4", binary], check=True,
+                        capture_output=True, text=True).stderr
+match = re.search(r"^CDHash=([0-9a-f]{40})$", detail, re.M)
+if not match: raise SystemExit("signed supplicant has no CDHash")
+(out / "etc/wifi/wpa_supplicant.conf").write_text("# Networks arrive from the native Wi-Fi control channel.\nap_scan=1\n")
+job = {"Label": "org.unixnu.wifi.supplicant", "ProgramArguments": [
+    "/private/var/ngpu/bin/unixnu-wpa_supplicant" if macos else "/usr/libexec/unixnu-wpa_supplicant", "-Dsheng", "-ien0",
+    "-c/private/var/ngpu/etc/wifi/wpa_supplicant.conf", "-q", "-s"],
+    "RunAtLoad": True, "KeepAlive": True, "ThrottleInterval": 3, "UserName": "root",
+    "Umask": 0o77, "ProcessType": "Interactive"}
+# -s: warnings and errors go to syslog, so logd keeps them in its bounded store; no log file grows on Data.
+(out / "daemons/org.unixnu.wifi.supplicant.plist").write_bytes(plistlib.dumps(job))
+files = [path for name in ("bin", "etc/wifi", "daemons", "firmware") for path in sorted((out / name).rglob("*")) if path.is_file()]
+(out / "report.json").write_text(json.dumps({"built": True, "target": args.target,
+    "cdhash": match[1], "hardware_verified": False, "firmware_prefix": firmware_prefix,
+    "daemons_prefix": "Library/LaunchDaemons" if macos else "daemons",
+    "files": {str(path.relative_to(out)): hashlib.sha256(path.read_bytes()).hexdigest() for path in files},
+    "supplicant": json.loads((component / f"out/wpa-{supplicant_target}/report.json").read_text())}, indent=2) + "\n")
+print(f"staged signed native Wi-Fi service: {out}; CDHash {match[1]}")

@@ -1,1 +1,102 @@
-LyogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQgKi8KI2lmbmRlZiBTSEVOR19CTFVFVE9PVEhfSENJX1RSQUNFX0gKI2RlZmluZSBTSEVOR19CTFVFVE9PVEhfSENJX1RSQUNFX0gKI2luY2x1ZGUgPHN0ZGludC5oPgojaW5jbHVkZSA8c3RkZGVmLmg+CiNpZmRlZiBLRVJORUwKI2luY2x1ZGUgPHN5cy9zeXN0bS5oPgojZWxzZQojaW5jbHVkZSA8c3RkaW8uaD4KI2luY2x1ZGUgPHN0cmluZy5oPgojZW5kaWYKCmVudW0geyBCdEhjaVRyYWNlRW50cmllcyA9IDI1NiwgQnRIY2lUcmFjZUJ5dGVzID0gMjU4LCBCdEhjaVRyYWNlUmVzZXJ2ZSA9IDE2Mzg0IH07CnN0cnVjdCBidF9oY2lfcmVjb3JkIHsKICAgIHVpbnQ2NF90IHNlcXVlbmNlLCB0aW1lX25zOwogICAgdWludDE2X3QgbGVuZ3RoOwogICAgdWludDhfdCB0eXBlLCB0eCwgYnl0ZXNbQnRIY2lUcmFjZUJ5dGVzXTsKfTsKc3RydWN0IGJ0X2hjaV90cmFjZSB7CiAgICB1aW50MzJfdCBsb2NrOwogICAgdWludDY0X3QgaGVhZCwgZHJvcHBlZDsKICAgIHN0cnVjdCBidF9oY2lfcmVjb3JkIHJlY29yZHNbQnRIY2lUcmFjZUVudHJpZXNdOwp9OwoKLyogQSBkaWFnbm9zdGljIHJlYWRlciBvciBhIHBhbmljIG11c3QgbmV2ZXIgc3RhbGwgdGhlIFVBUlQgZXhlY3V0b3IuICovCnN0YXRpYyBpbmxpbmUgaW50IGJ0X2hjaV9sb2NrKHN0cnVjdCBidF9oY2lfdHJhY2UgKnRyYWNlKSB7CiAgICByZXR1cm4gIV9fYXRvbWljX2V4Y2hhbmdlX24oJnRyYWNlLT5sb2NrLCAxdSwgX19BVE9NSUNfQUNRVUlSRSk7Cn0Kc3RhdGljIGlubGluZSB2b2lkIGJ0X2hjaV91bmxvY2soc3RydWN0IGJ0X2hjaV90cmFjZSAqdHJhY2UpIHsKICAgIF9fYXRvbWljX3N0b3JlX24oJnRyYWNlLT5sb2NrLCAwdSwgX19BVE9NSUNfUkVMRUFTRSk7Cn0Kc3RhdGljIGlubGluZSB2b2lkIGJ0X2hjaV9yZWNvcmQoc3RydWN0IGJ0X2hjaV90cmFjZSAqdHJhY2UsIHVpbnQ2NF90IHRpbWVfbnMsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGludCB0eCwgdWludDhfdCB0eXBlLCBjb25zdCB1aW50OF90ICpieXRlcywgc2l6ZV90IGxlbmd0aCkgewogICAgaWYgKCF0cmFjZSkgcmV0dXJuOwogICAgaWYgKCFieXRlcyB8fCBsZW5ndGggPiBCdEhjaVRyYWNlQnl0ZXMgfHwgIWJ0X2hjaV9sb2NrKHRyYWNlKSkgewogICAgICAgIF9fYXRvbWljX2ZldGNoX2FkZCgmdHJhY2UtPmRyb3BwZWQsIDF1bGwsIF9fQVRPTUlDX1JFTEFYRUQpOwogICAgICAgIHJldHVybjsKICAgIH0KICAgIGlmICh0cmFjZS0+aGVhZCA+PSBVSU5UNjRfTUFYIC0gMSkgewogICAgICAgIF9fYXRvbWljX2ZldGNoX2FkZCgmdHJhY2UtPmRyb3BwZWQsIDF1bGwsIF9fQVRPTUlDX1JFTEFYRUQpOwogICAgICAgIGJ0X2hjaV91bmxvY2sodHJhY2UpOwogICAgICAgIHJldHVybjsKICAgIH0KICAgIHVpbnQ2NF90IHNlcXVlbmNlID0gKyt0cmFjZS0+aGVhZDsKICAgIHN0cnVjdCBidF9oY2lfcmVjb3JkICpyZWNvcmQgPSAmdHJhY2UtPnJlY29yZHNbKHNlcXVlbmNlIC0gMSkgJSBCdEhjaVRyYWNlRW50cmllc107CiAgICByZWNvcmQtPnNlcXVlbmNlID0gc2VxdWVuY2U7CiAgICByZWNvcmQtPnRpbWVfbnMgPSB0aW1lX25zOwogICAgcmVjb3JkLT50eCA9ICEhdHg7CiAgICByZWNvcmQtPnR5cGUgPSB0eXBlOwogICAgcmVjb3JkLT5sZW5ndGggPSAodWludDE2X3QpbGVuZ3RoOwogICAgbWVtY3B5KHJlY29yZC0+Ynl0ZXMsIGJ5dGVzLCBsZW5ndGgpOwogICAgYnRfaGNpX3VubG9jayh0cmFjZSk7Cn0KCi8qIEFkdmFuY2UgYSB0ZW50YXRpdmUgY3Vyc29yIG9ubHkgZm9yIGNvbXBsZXRlIHJvd3MuIFRoZSBjYWxsZXIgY29tbWl0cyBpdAogKiBhZnRlciB0aGUgc2xvdCwgaGVhZGVyIGFuZCBzdG9yYWdlIHN5bmMgc3VjY2VlZC4gVUlOVDY0X01BWCBzZWxlY3RzIHRoZQogKiBuZXdlc3Qgc2l4dGVlbiByZWNvcmRzIGZvciBhIHBhbmljIHNuYXBzaG90LiAqLwpzdGF0aWMgaW5saW5lIHNpemVfdCBidF9oY2lfZHVtcChzdHJ1Y3QgYnRfaGNpX3RyYWNlICp0cmFjZSwgY2hhciAqb3V0LCBzaXplX3QgY2FwYWNpdHksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHVpbnQ2NF90ICpjdXJzb3IpIHsKICAgIGlmICghdHJhY2UgfHwgY2FwYWNpdHkgPCAxOTIgfHwgIWJ0X2hjaV9sb2NrKHRyYWNlKSkgcmV0dXJuIDA7CiAgICB1aW50NjRfdCBoZWFkID0gdHJhY2UtPmhlYWQ7CiAgICB1aW50NjRfdCBvbGRlc3QgPSBoZWFkID4gQnRIY2lUcmFjZUVudHJpZXMgPyBoZWFkIC0gQnRIY2lUcmFjZUVudHJpZXMgKyAxIDogMTsKICAgIHVpbnQ2NF90IG5leHQgPSAqY3Vyc29yID09IFVJTlQ2NF9NQVggPyAoaGVhZCA+IDE2ID8gaGVhZCAtIDE1IDogMSkgOiAqY3Vyc29yICsgMTsKICAgIHVpbnQ2NF90IG1pc3NlZCA9IG5leHQgPCBvbGRlc3QgPyBvbGRlc3QgLSBuZXh0IDogMDsKICAgIGlmIChuZXh0IDwgb2xkZXN0KSBuZXh0ID0gb2xkZXN0OwogICAgdWludDY0X3QgZHJvcHBlZCA9IF9fYXRvbWljX2xvYWRfbigmdHJhY2UtPmRyb3BwZWQsIF9fQVRPTUlDX1JFTEFYRUQpOwogICAgYnRfaGNpX3VubG9jayh0cmFjZSk7CiAgICBpbnQgbiA9IHNucHJpbnRmKG91dCwgY2FwYWNpdHksCiAgICAgICAgIltibHVldG9vdGggaGNpXSBlbmFibGVkPTEgaGVhZD0lbGx1IG5leHQ9JWxsdSBtaXNzZWQ9JWxsdSBkcm9wcGVkPSVsbHVcbiIsCiAgICAgICAgKHVuc2lnbmVkIGxvbmcgbG9uZyloZWFkLCAodW5zaWduZWQgbG9uZyBsb25nKW5leHQsCiAgICAgICAgKHVuc2lnbmVkIGxvbmcgbG9uZyltaXNzZWQsICh1bnNpZ25lZCBsb25nIGxvbmcpZHJvcHBlZCk7CiAgICBpZiAobiA8IDAgfHwgKHNpemVfdCluID49IGNhcGFjaXR5KSByZXR1cm4gMDsKICAgIHNpemVfdCB1c2VkID0gKHNpemVfdCluOwogICAgaWYgKG1pc3NlZCkgKmN1cnNvciA9IG5leHQgLSAxOwogICAgZm9yICg7IG5leHQgPD0gaGVhZDsgKytuZXh0KSB7CiAgICAgICAgc3RydWN0IGJ0X2hjaV9yZWNvcmQgcmVjb3JkOwogICAgICAgIGlmICghYnRfaGNpX2xvY2sodHJhY2UpKSBicmVhazsKICAgICAgICByZWNvcmQgPSB0cmFjZS0+cmVjb3Jkc1sobmV4dCAtIDEpICUgQnRIY2lUcmFjZUVudHJpZXNdOwogICAgICAgIGJ0X2hjaV91bmxvY2sodHJhY2UpOwogICAgICAgIGlmIChyZWNvcmQuc2VxdWVuY2UgIT0gbmV4dCB8fCByZWNvcmQubGVuZ3RoID4gQnRIY2lUcmFjZUJ5dGVzKSBicmVhazsKICAgICAgICBjaGFyIGxpbmVbNjQwXTsKICAgICAgICBuID0gc25wcmludGYobGluZSwgc2l6ZW9mIGxpbmUsCiAgICAgICAgICAgICJbYmx1ZXRvb3RoIGhjaV0gc2VxPSVsbHUgbnM9JWxsdSAlcyBoND0lMDJ4IGJ5dGVzPSV1IGRhdGE9IiwKICAgICAgICAgICAgKHVuc2lnbmVkIGxvbmcgbG9uZylyZWNvcmQuc2VxdWVuY2UsICh1bnNpZ25lZCBsb25nIGxvbmcpcmVjb3JkLnRpbWVfbnMsCiAgICAgICAgICAgIHJlY29yZC50eCA/ICJUWF9VQVJUIiA6ICJSWF9DT05UUk9MTEVSIiwgcmVjb3JkLnR5cGUsIHJlY29yZC5sZW5ndGgpOwogICAgICAgIGlmIChuIDwgMCB8fCAoc2l6ZV90KW4gPj0gc2l6ZW9mIGxpbmUpIGJyZWFrOwogICAgICAgIHNpemVfdCBsZW5ndGggPSAoc2l6ZV90KW47CiAgICAgICAgc3RhdGljIGNvbnN0IGNoYXIgaGV4W10gPSAiMDEyMzQ1Njc4OWFiY2RlZiI7CiAgICAgICAgZm9yICh1bnNpZ25lZCBpID0gMDsgaSA8IHJlY29yZC5sZW5ndGg7ICsraSkgewogICAgICAgICAgICBsaW5lW2xlbmd0aCsrXSA9IGhleFtyZWNvcmQuYnl0ZXNbaV0gPj4gNF07CiAgICAgICAgICAgIGxpbmVbbGVuZ3RoKytdID0gaGV4W3JlY29yZC5ieXRlc1tpXSAmIDE1XTsKICAgICAgICB9CiAgICAgICAgbGluZVtsZW5ndGgrK10gPSAnXG4nOwogICAgICAgIGlmIChsZW5ndGggPj0gY2FwYWNpdHkgLSB1c2VkKSBicmVhazsKICAgICAgICBtZW1jcHkob3V0ICsgdXNlZCwgbGluZSwgbGVuZ3RoKTsKICAgICAgICB1c2VkICs9IGxlbmd0aDsKICAgICAgICAqY3Vyc29yID0gbmV4dDsKICAgIH0KICAgIG91dFt1c2VkXSA9IDA7CiAgICByZXR1cm4gdXNlZDsKfQojZW5kaWYK
+/* SPDX-License-Identifier: BSD-2-Clause-Patent */
+#ifndef SHENG_BLUETOOTH_HCI_TRACE_H
+#define SHENG_BLUETOOTH_HCI_TRACE_H
+#include <stdint.h>
+#include <stddef.h>
+#ifdef KERNEL
+#include <sys/systm.h>
+#else
+#include <stdio.h>
+#include <string.h>
+#endif
+
+enum { BtHciTraceEntries = 256, BtHciTraceBytes = 258, BtHciTraceReserve = 16384 };
+struct bt_hci_record {
+    uint64_t sequence, time_ns;
+    uint16_t length;
+    uint8_t type, tx, bytes[BtHciTraceBytes];
+};
+struct bt_hci_trace {
+    uint32_t lock;
+    uint64_t head, dropped;
+    struct bt_hci_record records[BtHciTraceEntries];
+};
+
+/* A diagnostic reader or a panic must never stall the UART executor. */
+static inline int bt_hci_lock(struct bt_hci_trace *trace) {
+    return !__atomic_exchange_n(&trace->lock, 1u, __ATOMIC_ACQUIRE);
+}
+static inline void bt_hci_unlock(struct bt_hci_trace *trace) {
+    __atomic_store_n(&trace->lock, 0u, __ATOMIC_RELEASE);
+}
+static inline void bt_hci_record(struct bt_hci_trace *trace, uint64_t time_ns,
+                                 int tx, uint8_t type, const uint8_t *bytes, size_t length) {
+    if (!trace) return;
+    if (!bytes || length > BtHciTraceBytes || !bt_hci_lock(trace)) {
+        __atomic_fetch_add(&trace->dropped, 1ull, __ATOMIC_RELAXED);
+        return;
+    }
+    if (trace->head >= UINT64_MAX - 1) {
+        __atomic_fetch_add(&trace->dropped, 1ull, __ATOMIC_RELAXED);
+        bt_hci_unlock(trace);
+        return;
+    }
+    uint64_t sequence = ++trace->head;
+    struct bt_hci_record *record = &trace->records[(sequence - 1) % BtHciTraceEntries];
+    record->sequence = sequence;
+    record->time_ns = time_ns;
+    record->tx = !!tx;
+    record->type = type;
+    record->length = (uint16_t)length;
+    memcpy(record->bytes, bytes, length);
+    bt_hci_unlock(trace);
+}
+
+/* Advance a tentative cursor only for complete rows. The caller commits it
+ * after the slot, header and storage sync succeed. UINT64_MAX selects the
+ * newest sixteen records for a panic snapshot. */
+static inline size_t bt_hci_dump(struct bt_hci_trace *trace, char *out, size_t capacity,
+                                 uint64_t *cursor) {
+    if (!trace || capacity < 192 || !bt_hci_lock(trace)) return 0;
+    uint64_t head = trace->head;
+    uint64_t oldest = head > BtHciTraceEntries ? head - BtHciTraceEntries + 1 : 1;
+    uint64_t next = *cursor == UINT64_MAX ? (head > 16 ? head - 15 : 1) : *cursor + 1;
+    uint64_t missed = next < oldest ? oldest - next : 0;
+    if (next < oldest) next = oldest;
+    uint64_t dropped = __atomic_load_n(&trace->dropped, __ATOMIC_RELAXED);
+    bt_hci_unlock(trace);
+    int n = snprintf(out, capacity,
+        "[bluetooth hci] enabled=1 head=%llu next=%llu missed=%llu dropped=%llu\n",
+        (unsigned long long)head, (unsigned long long)next,
+        (unsigned long long)missed, (unsigned long long)dropped);
+    if (n < 0 || (size_t)n >= capacity) return 0;
+    size_t used = (size_t)n;
+    if (missed) *cursor = next - 1;
+    for (; next <= head; ++next) {
+        struct bt_hci_record record;
+        if (!bt_hci_lock(trace)) break;
+        record = trace->records[(next - 1) % BtHciTraceEntries];
+        bt_hci_unlock(trace);
+        if (record.sequence != next || record.length > BtHciTraceBytes) break;
+        char line[640];
+        n = snprintf(line, sizeof line,
+            "[bluetooth hci] seq=%llu ns=%llu %s h4=%02x bytes=%u data=",
+            (unsigned long long)record.sequence, (unsigned long long)record.time_ns,
+            record.tx ? "TX_UART" : "RX_CONTROLLER", record.type, record.length);
+        if (n < 0 || (size_t)n >= sizeof line) break;
+        size_t length = (size_t)n;
+        static const char hex[] = "0123456789abcdef";
+        for (unsigned i = 0; i < record.length; ++i) {
+            line[length++] = hex[record.bytes[i] >> 4];
+            line[length++] = hex[record.bytes[i] & 15];
+        }
+        line[length++] = '\n';
+        if (length >= capacity - used) break;
+        memcpy(out + used, line, length);
+        used += length;
+        *cursor = next;
+    }
+    out[used] = 0;
+    return used;
+}
+#endif

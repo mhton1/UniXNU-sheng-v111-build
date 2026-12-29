@@ -1,1 +1,21 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVAovLyBSZXN0YXJ0cyBpbnRvIHRoZSBib290bG9hZGVyJ3MgZmFzdGJvb3QgbW9kZTogc3luYywgdGhlbiByZWJvb3QoTElOVVhfUkVCT09UX0NNRF9SRVNUQVJUMiwgImJvb3Rsb2FkZXIiKS4gVGhlIHNoZW5nIGRldmljZSB0cmVlJ3MKLy8gbnZtZW0tcmVib290LW1vZGUgbm9kZSAobW9kZS1ib290bG9hZGVyID0gMiBpbiB0aGUgUE1JQyBTREFNIHJlYm9vdC1yZWFzb24gY2VsbCkgdHVybnMgdGhlIGFyZ3VtZW50IGludG8gdGhlIGJvb3QgbW9kZSBBQkwgcmVhZHMsIG9uY2UKLy8gbnZtZW0tcmVib290LW1vZGUua28gaXMgbG9hZGVkLiBTdGF0aWMsIGxpYmMtZnJlZSBhYXJjaDY0IExpbnV4IHByb2dyYW0sIGJ1aWx0IGxpa2UgbGludXgtcmVmJ3MgdG9vbHMuCm5hbWVzcGFjZSB7Cmxvbmcgc3lzKGxvbmcgbiwgbG9uZyBhID0gMCwgbG9uZyBiID0gMCwgbG9uZyBjID0gMCwgbG9uZyBkID0gMCkgewogICAgcmVnaXN0ZXIgbG9uZyB4OCBhc20oIng4IikgPSBuLCB4MCBhc20oIngwIikgPSBhLCB4MSBhc20oIngxIikgPSBiLCB4MiBhc20oIngyIikgPSBjLCB4MyBhc20oIngzIikgPSBkOwogICAgYXNtIHZvbGF0aWxlKCJzdmMgIzAiIDogIityIih4MCkgOiAiciIoeDgpLCAiciIoeDEpLCAiciIoeDIpLCAiciIoeDMpIDogIm1lbW9yeSIpOwogICAgcmV0dXJuIHgwOwp9CmVudW0gOiBsb25nIHtTeXNXcml0ZSA9IDY0LCBTeXNFeGl0ID0gOTQsIFN5c1N5bmMgPSA4MSwgU3lzUmVib290ID0gMTQyfTsKfSAgLy8gbmFtZXNwYWNlCgpleHRlcm4gIkMiIFtbbm9yZXR1cm5dXSB2b2lkIHN0YXJ0KCkgewogICAgc3lzKFN5c1N5bmMpOwogICAgY29uc3QgbG9uZyByID0gc3lzKFN5c1JlYm9vdCwgMHhmZWUxZGVhZCwgNjcyMjc0NzkzLCAweGExYjJjM2Q0LCAobG9uZykiYm9vdGxvYWRlciIpOwogICAgc3RhdGljIGNvbnN0IGNoYXIgZmFpbGVkW10gPSAicmVib290Ymw6IHJlYm9vdCBmYWlsZWRcbiI7CiAgICBzeXMoU3lzV3JpdGUsIDIsIChsb25nKWZhaWxlZCwgc2l6ZW9mIGZhaWxlZCAtIDEpOwogICAgc3lzKFN5c0V4aXQsIHIgPCAwID8gLXIgOiAxKTsKICAgIGZvciAoOzspIHt9Cn0K
+// SPDX-License-Identifier: MIT
+// Restarts into the bootloader's fastboot mode: sync, then reboot(LINUX_REBOOT_CMD_RESTART2, "bootloader"). The sheng device tree's
+// nvmem-reboot-mode node (mode-bootloader = 2 in the PMIC SDAM reboot-reason cell) turns the argument into the boot mode ABL reads, once
+// nvmem-reboot-mode.ko is loaded. Static, libc-free aarch64 Linux program, built like linux-ref's tools.
+namespace {
+long sys(long n, long a = 0, long b = 0, long c = 0, long d = 0) {
+    register long x8 asm("x8") = n, x0 asm("x0") = a, x1 asm("x1") = b, x2 asm("x2") = c, x3 asm("x3") = d;
+    asm volatile("svc #0" : "+r"(x0) : "r"(x8), "r"(x1), "r"(x2), "r"(x3) : "memory");
+    return x0;
+}
+enum : long {SysWrite = 64, SysExit = 94, SysSync = 81, SysReboot = 142};
+}  // namespace
+
+extern "C" [[noreturn]] void start() {
+    sys(SysSync);
+    const long r = sys(SysReboot, 0xfee1dead, 672274793, 0xa1b2c3d4, (long)"bootloader");
+    static const char failed[] = "rebootbl: reboot failed\n";
+    sys(SysWrite, 2, (long)failed, sizeof failed - 1);
+    sys(SysExit, r < 0 ? -r : 1);
+    for (;;) {}
+}

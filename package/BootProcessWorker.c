@@ -1,1 +1,35 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gQSBmYXVsdCB3aGlsZSByZWFkaW5nIGEgdXNlciBzdGFjayBtdXN0IG5vdCBibG9jayB0aGUgcGVyc2lzdGVudCBsb2cgd3JpdGVyLgojaW5jbHVkZSA8a2Vybi90aHJlYWQuaD4KI2luY2x1ZGUgPGtlcm4vY2xvY2suaD4KI2luY2x1ZGUgPGtlcm4vbWlzY19wcm90b3MuaD4KI2luY2x1ZGUgPHBleHBlcnQvcGV4cGVydC5oPgoKZXh0ZXJuIGludCBucHJvY3M7CmV4dGVybiB2b2lkIGJvb3RfcHJvY2Vzc19jYXB0dXJlKHZvaWQpOwpzdGF0aWMgdW5zaWduZWQgc3RhcnRlZDsKCnN0YXRpYyB2b2lkIGNhcHR1cmVfd29ya2VyKHZvaWQgKmFyZ3VtZW50LCB3YWl0X3Jlc3VsdF90IHJlc3VsdCkgewogICh2b2lkKWFyZ3VtZW50OwogICh2b2lkKXJlc3VsdDsKICB0aHJlYWRfc2V0X3RocmVhZF9uYW1lKGN1cnJlbnRfdGhyZWFkKCksICJib290X3Byb2Nlc3NfcHJvYmUiKTsKICBmb3IgKDs7KSB7CiAgICBpZiAobnByb2NzID4gMCkgYm9vdF9wcm9jZXNzX2NhcHR1cmUoKTsKICAgIGFzc2VydF93YWl0X3RpbWVvdXQoKGV2ZW50X3QpJnN0YXJ0ZWQsIFRIUkVBRF9VTklOVCwgMjAwMCwgTlNFQ19QRVJfTVNFQyk7CiAgICB0aHJlYWRfYmxvY2soVEhSRUFEX0NPTlRJTlVFX05VTEwpOwogIH0KfQoKdm9pZCBib290X3Byb2Nlc3Nfc3RhcnQodm9pZCkgewogIHVuc2lnbmVkIGVuYWJsZWQgPSAwOwogIGlmICghUEVfcGFyc2VfYm9vdF9hcmduKCJib290LXVpLXRyYWNlIiwgJmVuYWJsZWQsIHNpemVvZiBlbmFibGVkKSB8fCBlbmFibGVkICE9IDEpIHJldHVybjsKICBpZiAoX19hdG9taWNfZXhjaGFuZ2Vfbigmc3RhcnRlZCwgMSwgX19BVE9NSUNfQUNRX1JFTCkpIHJldHVybjsKICB0aHJlYWRfdCB0aHJlYWQ7CiAgaWYgKGtlcm5lbF90aHJlYWRfc3RhcnRfcHJpb3JpdHkoY2FwdHVyZV93b3JrZXIsIE5VTEwsIE1JTlBSSV9LRVJORUwsICZ0aHJlYWQpID09IEtFUk5fU1VDQ0VTUykgewogICAgdGhyZWFkX2RlYWxsb2NhdGUodGhyZWFkKTsKICAgIHByaW50ZigibG9nOiBwcm9jZXNzIHN0YWNrIGNhcHR1cmUgZW5hYmxlZFxuIik7CiAgfSBlbHNlIHsKICAgIF9fYXRvbWljX3N0b3JlX24oJnN0YXJ0ZWQsIDAsIF9fQVRPTUlDX1JFTEVBU0UpOwogICAgcHJpbnRmKCJsb2c6IHByb2Nlc3Mgc3RhY2sgd29ya2VyIGNvdWxkIG5vdCBzdGFydFxuIik7CiAgfQp9Cg==
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// A fault while reading a user stack must not block the persistent log writer.
+#include <kern/thread.h>
+#include <kern/clock.h>
+#include <kern/misc_protos.h>
+#include <pexpert/pexpert.h>
+
+extern int nprocs;
+extern void boot_process_capture(void);
+static unsigned started;
+
+static void capture_worker(void *argument, wait_result_t result) {
+  (void)argument;
+  (void)result;
+  thread_set_thread_name(current_thread(), "boot_process_probe");
+  for (;;) {
+    if (nprocs > 0) boot_process_capture();
+    assert_wait_timeout((event_t)&started, THREAD_UNINT, 2000, NSEC_PER_MSEC);
+    thread_block(THREAD_CONTINUE_NULL);
+  }
+}
+
+void boot_process_start(void) {
+  unsigned enabled = 0;
+  if (!PE_parse_boot_argn("boot-ui-trace", &enabled, sizeof enabled) || enabled != 1) return;
+  if (__atomic_exchange_n(&started, 1, __ATOMIC_ACQ_REL)) return;
+  thread_t thread;
+  if (kernel_thread_start_priority(capture_worker, NULL, MINPRI_KERNEL, &thread) == KERN_SUCCESS) {
+    thread_deallocate(thread);
+    printf("log: process stack capture enabled\n");
+  } else {
+    __atomic_store_n(&started, 0, __ATOMIC_RELEASE);
+    printf("log: process stack worker could not start\n");
+  }
+}

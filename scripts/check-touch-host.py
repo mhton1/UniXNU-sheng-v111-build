@@ -1,1 +1,28 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJIb3N0IHRlc3RzIGZvciB0aGUgdG91Y2ggc3RhY2s6IEdFTkkgU1BJIHJlZ2lzdGVyIG1vZGVsLCBOVlQgcHJvdG9jb2wvY2hpcCBtb2RlbCwgdG91Y2ggY29yZSwgYm9hcmQgaGVscGVycy4KClJ1biB3aXRob3V0IHRoZSBjcm9zcy1jb21waWxlciBvbiBQQVRILiBUaGVzZSBhcmUgbW9kZWwgdGVzdHM7IG5vbmUgdG91Y2hlcyBoYXJkd2FyZS4KIiIiCmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCBzeXMKaW1wb3J0IHRlbXBmaWxlCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdCkZXID0gUk9PVCAvICcuY2FjaGUvZmlybXdhcmUvbm92YXRlay9ub3ZhdGVrX250MzY1MzJfbjgxYV9md19jc290LmJpbicKQ0FTRVMgPSBbCiAgICAoJ2dlbmktc3BpJywgWydkcml2ZXJzL1Fjb21HZW5pU3BpL1Rlc3QvZ2VuaS1zcGkuYycsICdkcml2ZXJzL1Fjb21HZW5pU3BpL0dlbmlTcGkuYyddLCBbXSksCiAgICAoJ252dC1wcm90b2NvbCcsIFsnZHJpdmVycy9TaGVuZ05vdmF0ZWtUb3VjaC9UZXN0L252dC1wcm90b2NvbC5jJywgJ2RyaXZlcnMvU2hlbmdOb3ZhdGVrVG91Y2gvTnZ0UHJvdG9jb2wuYyddLAogICAgIFtzdHIoRlcpXSBpZiBGVy5pc19maWxlKCkgZWxzZSBbXSksCiAgICAoJ3RvdWNoLWNvcmUnLCBbJ2RyaXZlcnMvU2hlbmdOb3ZhdGVrVG91Y2gvVGVzdC90b3VjaC1jb3JlLmMnLCAnZHJpdmVycy9TaGVuZ05vdmF0ZWtUb3VjaC9OdnRUb3VjaENvcmUuYyddLCBbXSksCiAgICAoJ3RvdWNoLWJvYXJkJywgWydraXRzL3NoZW5nL1RvdWNoQm9hcmRUZXN0cy5jJ10sIFtdKSwKXQoKd2l0aCB0ZW1wZmlsZS5UZW1wb3JhcnlEaXJlY3RvcnkoKSBhcyB0bXA6CiAgICBmb3IgbmFtZSwgc291cmNlcywgYXJncyBpbiBDQVNFUzoKICAgICAgICBleGUgPSBQYXRoKHRtcCkgLyBuYW1lCiAgICAgICAgc3VicHJvY2Vzcy5ydW4oWydjYycsICctc3RkPWMxMScsICctV2FsbCcsICctV2V4dHJhJywgJy1XZXJyb3InLCAnLU8xJywgJy1mc2FuaXRpemU9YWRkcmVzcyx1bmRlZmluZWQnLAogICAgICAgICAgICAgICAgICAgICAgICAqW3N0cihST09UIC8gcykgZm9yIHMgaW4gc291cmNlc10sICctbycsIHN0cihleGUpXSwgY2hlY2s9VHJ1ZSkKICAgICAgICBvdXQgPSBzdWJwcm9jZXNzLnJ1bihbc3RyKGV4ZSksICphcmdzXSwgY2hlY2s9VHJ1ZSwgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgdGV4dD1UcnVlKS5zdGRvdXQuc3RyaXAoKS5zcGxpdGxpbmVzKCkKICAgICAgICBwcmludChmJ3tuYW1lfToge291dFstMV19JykKcHJpbnQoJ1BBU1M6IHRvdWNoIGhvc3QgdGVzdHMgKHJlZ2lzdGVyL2NoaXAgbW9kZWxzIG9ubHkpJykK
+#!/usr/bin/env python3
+"""Host tests for the touch stack: GENI SPI register model, NVT protocol/chip model, touch core, board helpers.
+
+Run without the cross-compiler on PATH. These are model tests; none touches hardware.
+"""
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+FW = ROOT / '.cache/firmware/novatek/novatek_nt36532_n81a_fw_csot.bin'
+CASES = [
+    ('geni-spi', ['drivers/QcomGeniSpi/Test/geni-spi.c', 'drivers/QcomGeniSpi/GeniSpi.c'], []),
+    ('nvt-protocol', ['drivers/ShengNovatekTouch/Test/nvt-protocol.c', 'drivers/ShengNovatekTouch/NvtProtocol.c'],
+     [str(FW)] if FW.is_file() else []),
+    ('touch-core', ['drivers/ShengNovatekTouch/Test/touch-core.c', 'drivers/ShengNovatekTouch/NvtTouchCore.c'], []),
+    ('touch-board', ['kits/sheng/TouchBoardTests.c'], []),
+]
+
+with tempfile.TemporaryDirectory() as tmp:
+    for name, sources, args in CASES:
+        exe = Path(tmp) / name
+        subprocess.run(['cc', '-std=c11', '-Wall', '-Wextra', '-Werror', '-O1', '-fsanitize=address,undefined',
+                        *[str(ROOT / s) for s in sources], '-o', str(exe)], check=True)
+        out = subprocess.run([str(exe), *args], check=True, capture_output=True, text=True).stdout.strip().splitlines()
+        print(f'{name}: {out[-1]}')
+print('PASS: touch host tests (register/chip models only)')

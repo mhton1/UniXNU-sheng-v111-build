@@ -1,1 +1,76 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJXcml0ZSB0aGUgcmV2aWV3ZWQgQXBwbGVVU0JYRENJIEFCSSBmaXh0dXJlIGZvciBpUGFkT1MgMjcgKDI0QTQ0Nik6IFVuaVhOVS1zaGVuZy9zY3JpcHRzL3VzYi14ZGNpLTI0QTQ0Ni5qc29uLgoKVGhlIGZpeHR1cmUgcmVjb3JkcyB0aGUgY2xhc3MgdGhlIG5hdGl2ZSBTTTg1NTAgY29udHJvbGxlciBkZXJpdmVzIGZyb206IGl0cyAyODAgdnRhYmxlIHNsb3RzICh0YXJnZXQgYW5kIGRpdmVyc2l0eSksIGluc3RhbmNlCnNpemUgYW5kIHRoZSBvcmlnaW5hbCBjb25zdHJ1Y3RvciwgZGVzdHJ1Y3RvciwgbWV0YWNsYXNzIGFuZCB2dGFibGUuIFNsb3RzIDE2OCBhbmQgdXAgYXJlIGZpcnN0IGRlY2xhcmVkIGJ5IElPVVNCRGV2aWNlQ29udHJvbGxlcgpvciBBcHBsZVVTQlhEQ0ksIHdob3NlIGhlYWRlcnMgYXJlIG5vdCBwdWJsaWMsIHNvIGVhY2ggZ2V0cyBhIGdlbmVyYXRlZCBtZXRob2QgbmFtZSB3aXRoIHRoYXQgc2xvdCdzIHBvaW50ZXItYXV0aGVudGljYXRpb24KZGlzY3JpbWluYXRvci4gU2xvdHMgdGhlIG5hdGl2ZSBjbGFzcyBvdmVycmlkZXMgb3IgY2FsbHMgYWxzbyBjYXJyeSB0aGVpciBzaWduYXR1cmUsIHdoaWNoIGlzIHBhcnQgb2YgdGhlIG1hbmdsZWQgbmFtZS4KIiIiCmltcG9ydCBoYXNobGliCmltcG9ydCBqc29uCmltcG9ydCBzdHJ1Y3QKaW1wb3J0IHN5cwpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKU0VSSUVTID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMl0Kc3lzLnBhdGguaW5zZXJ0KDAsIHN0cihTRVJJRVMgLyAnVW5pWE5VL2tpdHMvWG51UHJlbGluaycpKQpmcm9tIGtjX2ltYWdlIGltcG9ydCBJbWFnZQpyYXcgPSBvcGVuKHN0cihTRVJJRVMgLyAnVW5pWE5VL291dC9pcHN3LzI0QTQ0Ni9rZXJuZWxjYWNoZS5kZWNvbXByZXNzZWQnKSwgJ3JiJykucmVhZCgpCmZpeCA9IEltYWdlKHJhdykuZml4dXBzKCkKVlQgPSAweGZmZmZmZTAwMDgzZjI0YzAKQ09VTlQgPSAyODAKQkFTRSA9IDE2OAoKCmRlZiBkaXNjcmltaW5hdG9yKG5hbWUpOgogICAgbWFzayA9ICgxIDw8IDY0KSAtIDEKICAgIHJvdGwgPSBsYW1iZGEgeCwgYjogKCh4IDw8IGIpIHwgKHggPj4gKDY0IC0gYikpKSAmIG1hc2sgICMgbm9xYTogRTczMQogICAga2V5ID0gYnl0ZXMoWzB4YjUsIDB4ZDQsIDB4YzksIDB4ZWIsIDB4NzksIDB4MTAsIDB4NGEsIDB4NzksIDB4NmYsIDB4ZWMsIDB4OGIsIDB4MWIsIDB4NDIsIDB4ODcsIDB4ODEsIDB4ZDRdKQogICAgazAsIGsxID0gc3RydWN0LnVucGFjaygnPDJRJywga2V5KQogICAgdiA9IFsweDczNmY2ZDY1NzA3MzY1NzUgXiBrMCwgMHg2NDZmNzI2MTZlNjQ2ZjZkIF4gazEsIDB4NmM3OTY3NjU2ZTY1NzI2MSBeIGswLCAweDc0NjU2NDYyNzk3NDY1NzMgXiBrMV0KCiAgICBkZWYgcm91bmRzKG4pOgogICAgICAgIGZvciBfIGluIHJhbmdlKG4pOgogICAgICAgICAgICB2WzBdID0gKHZbMF0gKyB2WzFdKSAmIG1hc2s7IHZbMV0gPSByb3RsKHZbMV0sIDEzKSBeIHZbMF07IHZbMF0gPSByb3RsKHZbMF0sIDMyKQogICAgICAgICAgICB2WzJdID0gKHZbMl0gKyB2WzNdKSAmIG1hc2s7IHZbM10gPSByb3RsKHZbM10sIDE2KSBeIHZbMl0KICAgICAgICAgICAgdlswXSA9ICh2WzBdICsgdlszXSkgJiBtYXNrOyB2WzNdID0gcm90bCh2WzNdLCAyMSkgXiB2WzBdCiAgICAgICAgICAgIHZbMl0gPSAodlsyXSArIHZbMV0pICYgbWFzazsgdlsxXSA9IHJvdGwodlsxXSwgMTcpIF4gdlsyXTsgdlsyXSA9IHJvdGwodlsyXSwgMzIpCiAgICBkYXRhID0gbmFtZS5lbmNvZGUoKQogICAgZnVsbCA9IGxlbihkYXRhKSAmIH43CiAgICBmb3IgaSBpbiByYW5nZSgwLCBmdWxsLCA4KToKICAgICAgICBtID0gc3RydWN0LnVucGFja19mcm9tKCc8UScsIGRhdGEsIGkpWzBdCiAgICAgICAgdlszXSBePSBtOyByb3VuZHMoMik7IHZbMF0gXj0gbQogICAgYiA9IGxlbihkYXRhKSA8PCA1NiAmIG1hc2sKICAgIGZvciBpLCBjIGluIGVudW1lcmF0ZShkYXRhW2Z1bGw6XSk6CiAgICAgICAgYiB8PSBjIDw8ICg4ICogaSkKICAgIHZbM10gXj0gYjsgcm91bmRzKDIpOyB2WzBdIF49IGI7IHZbMl0gXj0gMHhmZjsgcm91bmRzKDQpCiAgICByZXR1cm4gKHZbMF0gXiB2WzFdIF4gdlsyXSBeIHZbM10pICUgMHhmZmZmICsgMQoKCnNsb3RzID0gW10KZm9yIGkgaW4gcmFuZ2UoQ09VTlQpOgogICAgdGFyZ2V0LCBraW5kLCBfLCBkaXZlcnNpdHkgPSBmaXhbVlQgKyA4ICogaV1bOjRdCiAgICBhc3NlcnQga2luZCA9PSAxLCBpCiAgICBzbG90cy5hcHBlbmQoW2hleCh0YXJnZXQpLCBoZXgoZGl2ZXJzaXR5KV0pCmFzc2VydCBub3QgKGZpeC5nZXQoVlQgKyA4ICogQ09VTlQpIGFuZCBmaXhbVlQgKyA4ICogQ09VTlRdWzFdID09IDEpCiMgU2lnbmF0dXJlcyByZWFkIGZyb20gdGhlIGNhbGxlcnMgaW4gQXBwbGVVU0JYRENJIChibCBzaXRlcyBpbiBnb09uQnVzLCBhY3RpdmF0ZUVuZHBvaW50KSBhbmQgQXBwbGVVU0JYRENJQVJNJ3MgaW1wbGVtZW50YXRpb25zLgpTSUdOQVRVUkVTID0gezE3OTogKCdib29sJywgJycsICd2JyksIDIyNzogKCd1aW50MzJfdCcsICcnLCAndicpLCAyNjc6ICgnYm9vbCcsICcnLCAndicpLCAyNjg6ICgnSU9SZXR1cm4nLCAnJywgJ3YnKSwgMjY5OiAoJ0lPUmV0dXJuJywgJycsICd2JyksIDI3MDogKCd2b2lkJywgJycsICd2JyksCiAgICAgICAgICAgICAgMjc1OiAoJ0lPUmV0dXJuJywgJycsICd2JyksIDI3NjogKCd1aW50MzJfdCcsICcnLCAndicpLCAyNzc6ICgndWludDMyX3QnLCAnJywgJ3YnKSwgMjc4OiAoJ3ZvaWQnLCAndWludDMyX3QnLCAnaicpfQptZXRob2RzID0ge30KZm9yIGkgaW4gcmFuZ2UoQkFTRSwgQ09VTlQpOgogICAgcmV0LCBwYXJhbXMsIG1hbmdsZWQgPSBTSUdOQVRVUkVTLmdldChpLCAoJ3ZvaWQnLCAnJywgJ3YnKSkKICAgIHdhbnQgPSBpbnQoc2xvdHNbaV1bMV0sIDE2KQogICAgZm9yIG4gaW4gcmFuZ2UoNDAwMDAwMCk6CiAgICAgICAgbmFtZSA9IGYnb3BhcXVle2l9X3tufScKICAgICAgICBpZiBkaXNjcmltaW5hdG9yKGYnX1pOMTJBcHBsZVVTQlhEQ0l7bGVuKG5hbWUpfXtuYW1lfUV7bWFuZ2xlZH0nKSA9PSB3YW50OgogICAgICAgICAgICBtZXRob2RzW2ldID0geyduYW1lJzogbmFtZSwgJ3JldHVybnMnOiByZXQsICdwYXJhbWV0ZXJzJzogcGFyYW1zfQogICAgICAgICAgICBicmVhawogICAgZWxzZToKICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KGYnTm8gbmFtZSBmb3Igc2xvdCB7aX0nKQphYmkgPSB7J2tlcm5lbGNhY2hlX3NoYTI1Nic6IGhhc2hsaWIuc2hhMjU2KHJhdykuaGV4ZGlnZXN0KCksICdjb2xsZWN0aW9uX3NsaWRlJzogaGV4KDB4MWYwMDAwMDAwMDApLCAndnRhYmxlJzogaGV4KFZUKSwKICAgICAgICdpbnN0YW5jZV9zaXplJzogaGV4KDB4MjY1MCksICdzbG90cyc6IHNsb3RzLCAnbWV0aG9kcyc6IHtzdHIoayk6IHYgZm9yIGssIHYgaW4gbWV0aG9kcy5pdGVtcygpfSwKICAgICAgICMgQzIgc3RvcmVzIHRoaXMgdnB0ciBhZnRlciB0aGUgSU9VU0JEZXZpY2VDb250cm9sbGVyIGNvbnN0cnVjdG9yOyBEMiBpcyB0aGUgdGFpbCB0aGUgc3ViY2xhc3MgZGVzdHJ1Y3RvcnMgYnJhbmNoIHRvLgogICAgICAgJ2JpbmRpbmdzJzogeydfX1pOMTJBcHBsZVVTQlhEQ0lDMkVQSzExT1NNZXRhQ2xhc3MnOiAnMHhmZmZmZmUwMDBhNjhkODVjJywgJ19fWk4xMkFwcGxlVVNCWERDSUQyRXYnOiAnMHhmZmZmZmUwMDBhNjhkODk0JywKICAgICAgICAgICAgICAgICAgICAnX19aTjEyQXBwbGVVU0JYRENJMTBnTWV0YUNsYXNzRSc6ICcweGZmZmZmZTAwMGJiNjhiZDAnLCAnX19aVFYxMkFwcGxlVVNCWERDSSc6IGhleChWVCAtIDE2KX19Cm91dCA9IFNFUklFUyAvICdVbmlYTlUtc2hlbmcvc2NyaXB0cy91c2IteGRjaS0yNEE0NDYuanNvbicKb3V0LndyaXRlX3RleHQoanNvbi5kdW1wcyhhYmksIGluZGVudD0xKSArICdcbicpCnByaW50KCd3cm90ZScsIG91dCwgbGVuKG1ldGhvZHMpLCAnbmFtZXMnKQo=
+#!/usr/bin/env python3
+"""Write the reviewed AppleUSBXDCI ABI fixture for iPadOS 27 (24A446): UniXNU-sheng/scripts/usb-xdci-24A446.json.
+
+The fixture records the class the native SM8550 controller derives from: its 280 vtable slots (target and diversity), instance
+size and the original constructor, destructor, metaclass and vtable. Slots 168 and up are first declared by IOUSBDeviceController
+or AppleUSBXDCI, whose headers are not public, so each gets a generated method name with that slot's pointer-authentication
+discriminator. Slots the native class overrides or calls also carry their signature, which is part of the mangled name.
+"""
+import hashlib
+import json
+import struct
+import sys
+from pathlib import Path
+SERIES = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(SERIES / 'UniXNU/kits/XnuPrelink'))
+from kc_image import Image
+raw = open(str(SERIES / 'UniXNU/out/ipsw/24A446/kernelcache.decompressed'), 'rb').read()
+fix = Image(raw).fixups()
+VT = 0xfffffe00083f24c0
+COUNT = 280
+BASE = 168
+
+
+def discriminator(name):
+    mask = (1 << 64) - 1
+    rotl = lambda x, b: ((x << b) | (x >> (64 - b))) & mask  # noqa: E731
+    key = bytes([0xb5, 0xd4, 0xc9, 0xeb, 0x79, 0x10, 0x4a, 0x79, 0x6f, 0xec, 0x8b, 0x1b, 0x42, 0x87, 0x81, 0xd4])
+    k0, k1 = struct.unpack('<2Q', key)
+    v = [0x736f6d6570736575 ^ k0, 0x646f72616e646f6d ^ k1, 0x6c7967656e657261 ^ k0, 0x7465646279746573 ^ k1]
+
+    def rounds(n):
+        for _ in range(n):
+            v[0] = (v[0] + v[1]) & mask; v[1] = rotl(v[1], 13) ^ v[0]; v[0] = rotl(v[0], 32)
+            v[2] = (v[2] + v[3]) & mask; v[3] = rotl(v[3], 16) ^ v[2]
+            v[0] = (v[0] + v[3]) & mask; v[3] = rotl(v[3], 21) ^ v[0]
+            v[2] = (v[2] + v[1]) & mask; v[1] = rotl(v[1], 17) ^ v[2]; v[2] = rotl(v[2], 32)
+    data = name.encode()
+    full = len(data) & ~7
+    for i in range(0, full, 8):
+        m = struct.unpack_from('<Q', data, i)[0]
+        v[3] ^= m; rounds(2); v[0] ^= m
+    b = len(data) << 56 & mask
+    for i, c in enumerate(data[full:]):
+        b |= c << (8 * i)
+    v[3] ^= b; rounds(2); v[0] ^= b; v[2] ^= 0xff; rounds(4)
+    return (v[0] ^ v[1] ^ v[2] ^ v[3]) % 0xffff + 1
+
+
+slots = []
+for i in range(COUNT):
+    target, kind, _, diversity = fix[VT + 8 * i][:4]
+    assert kind == 1, i
+    slots.append([hex(target), hex(diversity)])
+assert not (fix.get(VT + 8 * COUNT) and fix[VT + 8 * COUNT][1] == 1)
+# Signatures read from the callers in AppleUSBXDCI (bl sites in goOnBus, activateEndpoint) and AppleUSBXDCIARM's implementations.
+SIGNATURES = {179: ('bool', '', 'v'), 227: ('uint32_t', '', 'v'), 267: ('bool', '', 'v'), 268: ('IOReturn', '', 'v'), 269: ('IOReturn', '', 'v'), 270: ('void', '', 'v'),
+              275: ('IOReturn', '', 'v'), 276: ('uint32_t', '', 'v'), 277: ('uint32_t', '', 'v'), 278: ('void', 'uint32_t', 'j')}
+methods = {}
+for i in range(BASE, COUNT):
+    ret, params, mangled = SIGNATURES.get(i, ('void', '', 'v'))
+    want = int(slots[i][1], 16)
+    for n in range(4000000):
+        name = f'opaque{i}_{n}'
+        if discriminator(f'_ZN12AppleUSBXDCI{len(name)}{name}E{mangled}') == want:
+            methods[i] = {'name': name, 'returns': ret, 'parameters': params}
+            break
+    else:
+        raise SystemExit(f'No name for slot {i}')
+abi = {'kernelcache_sha256': hashlib.sha256(raw).hexdigest(), 'collection_slide': hex(0x1f000000000), 'vtable': hex(VT),
+       'instance_size': hex(0x2650), 'slots': slots, 'methods': {str(k): v for k, v in methods.items()},
+       # C2 stores this vptr after the IOUSBDeviceController constructor; D2 is the tail the subclass destructors branch to.
+       'bindings': {'__ZN12AppleUSBXDCIC2EPK11OSMetaClass': '0xfffffe000a68d85c', '__ZN12AppleUSBXDCID2Ev': '0xfffffe000a68d894',
+                    '__ZN12AppleUSBXDCI10gMetaClassE': '0xfffffe000bb68bd0', '__ZTV12AppleUSBXDCI': hex(VT - 16)}}
+out = SERIES / 'UniXNU-sheng/scripts/usb-xdci-24A446.json'
+out.write_text(json.dumps(abi, indent=1) + '\n')
+print('wrote', out, len(methods), 'names')

@@ -1,1 +1,41 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gV2hhdCB0aGUgY292ZXIncyBjb25uZWN0aW9uIHJlcG9ydHMgYXNrIG9mIHRoZSBkcml2ZXIgKEtleWJvYXJkUHJvYmUuY3BwKS4gVGhlIGNvbnRyb2xsZXIgcmVwb3J0cyB0aGUgY292ZXIncyBzdGF0ZSBpbiBhbiBhdHRhY2gKLy8gZnJhbWUgKFduODAzMC5oIFduODAzMEF0dGFjaCk6IDB4MjMgd2l0aCB0aGUgY292ZXIgb24gYW5kIDB4MDAgd2l0aCBpdCBvZmYgb24gaGFyZHdhcmUsIG90aGVyIHZhbHVlcyBpbiBiZXR3ZWVuLiBUaGUgY292ZXIncyBvd24KLy8gY29udHJvbGxlciBpcyBwb3dlcmVkIGFuZCBzcG9rZW4gdG8gdGhyb3VnaCB0aGUgcG9nbyBwaW5zLCBzbyB3aGF0IHRoZSBkcml2ZXIgdG9sZCBpdCAodG91Y2hwYWQgcmVwb3J0cyBvbiwgdGhlIExFRHMsIHRoZSBiYWNrbGlnaHQpCi8vIGlzIG9ubHkga25vd24gdG8gaG9sZCBmcm9tIG9uZSBhbm5vdW5jZW1lbnQgb2YgdGhlIGNvdmVyIHRvIHRoZSBuZXh0IHN0YXRlIGluIGJldHdlZW4uCi8vIC0gQSBzdGF0ZSBpbiBiZXR3ZWVuIHdoaWxlIHRoZSBjb3ZlciBpcyBvbjogdGhlIGxpbmsgaXMgaW50ZXJydXB0ZWQuIFRoZSBkcml2ZXIgcmVsZWFzZXMga2V5cyBhbmQgZmluZ2VycyBhbmQga2VlcHMgdGhlIEhJRCBkZXZpY2UuCi8vIC0gVGhlIGNvdmVyIHJlcG9ydGVkIGFnYWluIGFmdGVyIHRoYXQ6IHRoZSBsaW5rIHJlc3VtZWQsIGFuZCB0aGUgZHJpdmVyIHNlbmRzIHRoZSBjb3ZlciBpdHMgc3RhdGUgYWdhaW4sIGFzIGFmdGVyIGFuIGF0dGFjaC4KLy8gLSBUaGUgY292ZXIgcmVwb3J0ZWQgYWdhaW4gd2l0aG91dCBhIHN0YXRlIGluIGJldHdlZW4gKG9uZSBmcmFtZSBpcyByZWFkIHBlciBpbnRlcnJ1cHQsIHNvIHRoYXQgcmVwb3J0IGNhbiBiZSBsb3N0KTogdGhlIHNhbWUsIGJ1dAovLyAgIG9ubHkgS0JfTElOS19TRVRUTEVfTVMgYWZ0ZXIgdGhlIGxhc3QgYW5ub3VuY2VtZW50LCBzbyB0aGF0IGEgcmVwb3J0IHRoZSBjb250cm9sbGVyIHNlbnQgaW4gYW5zd2VyIHRvIHRoZSBzdGF0ZSBjYW5ub3Qgc3RhcnQKLy8gICBhbm90aGVyIHJvdW5kLgovLyBBIGNvdmVyIHRoYXQgb25seSBsb3NlcyB0aGUgbGluayBmb3IgYSBtb21lbnQgdGhlcmVmb3JlIG5lZWRzIG5vIGRldGFjaCBhbmQgYXR0YWNoIGJ5IGhhbmQuIEhvc3QtdGVzdGVkIGJ5IHRlc3RzL2tleWJvYXJkX2xpbmtfaG9zdC5jLgojaWZuZGVmIFNIRU5HX0tFWUJPQVJEX0xJTktfSAojZGVmaW5lIFNIRU5HX0tFWUJPQVJEX0xJTktfSAojaW5jbHVkZSA8c3RkaW50Lmg+CgojZGVmaW5lIEtCX0xJTktfU0VUVExFX01TIDEwMDB1CmVudW0ga2JfbGlua19ldmVudCB7S2JMaW5rTm9uZSwgS2JMaW5rQXR0YWNoZWQsIEtiTGlua0RldGFjaGVkLCBLYkxpbmtJbnRlcnJ1cHRlZCwgS2JMaW5rUmVzdW1lZCwgS2JMaW5rQW5ub3VuY2VkQWdhaW59OwovLyBhbm5vdW5jZWRfYXQ6IHdoZW4gdGhlIGNvdmVyIHdhcyBsYXN0IHRha2VuIGFzIGFubm91bmNlZCAoYXR0YWNoLCByZXN1bWUsIGFubm91bmNlZCBhZ2Fpbik7IGludGVycnVwdGlvbnM6IHNpbmNlIGJvb3QuCnN0cnVjdCBrYl9saW5rIHt1aW50OF90IGF0dGFjaGVkLCBpbnRlcnJ1cHRlZDsgdWludDMyX3QgYW5ub3VuY2VkX2F0LCBpbnRlcnJ1cHRpb25zO307CgovLyBzdGF0ZTogV244MDMwLmgncyBXbjgwMzBGcmFtZS5hdHRhY2hlZCAoMSB0aGUgY292ZXIgaXMgb24sIDAgaXQgaXMgb2ZmLCAtMSBhIHN0YXRlIGluIGJldHdlZW4pOyBub3dfbXMgbWF5IHdyYXAuCnN0YXRpYyBpbmxpbmUgZW51bSBrYl9saW5rX2V2ZW50IGtiX2xpbmtfcmVwb3J0KHN0cnVjdCBrYl9saW5rICpsLCBpbnQgc3RhdGUsIHVpbnQzMl90IG5vd19tcykKewogICAgaWYgKCFsLT5hdHRhY2hlZCkgewogICAgICAgIGlmIChzdGF0ZSAhPSAxKSByZXR1cm4gS2JMaW5rTm9uZTsKICAgICAgICBsLT5hdHRhY2hlZCA9IDE7IGwtPmludGVycnVwdGVkID0gMDsgbC0+YW5ub3VuY2VkX2F0ID0gbm93X21zOwogICAgICAgIHJldHVybiBLYkxpbmtBdHRhY2hlZDsKICAgIH0KICAgIGlmIChzdGF0ZSA9PSAwKSB7bC0+YXR0YWNoZWQgPSBsLT5pbnRlcnJ1cHRlZCA9IDA7IHJldHVybiBLYkxpbmtEZXRhY2hlZDt9CiAgICBpZiAoc3RhdGUgPCAwKSB7CiAgICAgICAgaWYgKGwtPmludGVycnVwdGVkKSByZXR1cm4gS2JMaW5rTm9uZTsKICAgICAgICBsLT5pbnRlcnJ1cHRlZCA9IDE7ICsrbC0+aW50ZXJydXB0aW9uczsKICAgICAgICByZXR1cm4gS2JMaW5rSW50ZXJydXB0ZWQ7CiAgICB9CiAgICBpZiAobC0+aW50ZXJydXB0ZWQpIHtsLT5pbnRlcnJ1cHRlZCA9IDA7IGwtPmFubm91bmNlZF9hdCA9IG5vd19tczsgcmV0dXJuIEtiTGlua1Jlc3VtZWQ7fQogICAgaWYgKG5vd19tcyAtIGwtPmFubm91bmNlZF9hdCA8IEtCX0xJTktfU0VUVExFX01TKSByZXR1cm4gS2JMaW5rTm9uZTsKICAgIGwtPmFubm91bmNlZF9hdCA9IG5vd19tczsKICAgIHJldHVybiBLYkxpbmtBbm5vdW5jZWRBZ2FpbjsKfQoKI2VuZGlmCg==
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// What the cover's connection reports ask of the driver (KeyboardProbe.cpp). The controller reports the cover's state in an attach
+// frame (Wn8030.h Wn8030Attach): 0x23 with the cover on and 0x00 with it off on hardware, other values in between. The cover's own
+// controller is powered and spoken to through the pogo pins, so what the driver told it (touchpad reports on, the LEDs, the backlight)
+// is only known to hold from one announcement of the cover to the next state in between.
+// - A state in between while the cover is on: the link is interrupted. The driver releases keys and fingers and keeps the HID device.
+// - The cover reported again after that: the link resumed, and the driver sends the cover its state again, as after an attach.
+// - The cover reported again without a state in between (one frame is read per interrupt, so that report can be lost): the same, but
+//   only KB_LINK_SETTLE_MS after the last announcement, so that a report the controller sent in answer to the state cannot start
+//   another round.
+// A cover that only loses the link for a moment therefore needs no detach and attach by hand. Host-tested by tests/keyboard_link_host.c.
+#ifndef SHENG_KEYBOARD_LINK_H
+#define SHENG_KEYBOARD_LINK_H
+#include <stdint.h>
+
+#define KB_LINK_SETTLE_MS 1000u
+enum kb_link_event {KbLinkNone, KbLinkAttached, KbLinkDetached, KbLinkInterrupted, KbLinkResumed, KbLinkAnnouncedAgain};
+// announced_at: when the cover was last taken as announced (attach, resume, announced again); interruptions: since boot.
+struct kb_link {uint8_t attached, interrupted; uint32_t announced_at, interruptions;};
+
+// state: Wn8030.h's Wn8030Frame.attached (1 the cover is on, 0 it is off, -1 a state in between); now_ms may wrap.
+static inline enum kb_link_event kb_link_report(struct kb_link *l, int state, uint32_t now_ms)
+{
+    if (!l->attached) {
+        if (state != 1) return KbLinkNone;
+        l->attached = 1; l->interrupted = 0; l->announced_at = now_ms;
+        return KbLinkAttached;
+    }
+    if (state == 0) {l->attached = l->interrupted = 0; return KbLinkDetached;}
+    if (state < 0) {
+        if (l->interrupted) return KbLinkNone;
+        l->interrupted = 1; ++l->interruptions;
+        return KbLinkInterrupted;
+    }
+    if (l->interrupted) {l->interrupted = 0; l->announced_at = now_ms; return KbLinkResumed;}
+    if (now_ms - l->announced_at < KB_LINK_SETTLE_MS) return KbLinkNone;
+    l->announced_at = now_ms;
+    return KbLinkAnnouncedAgain;
+}
+
+#endif

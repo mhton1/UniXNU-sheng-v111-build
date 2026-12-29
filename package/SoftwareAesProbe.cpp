@@ -1,1 +1,62 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEJTRC0yLUNsYXVzZS1QYXRlbnQKLy8gbWFjT1M6IHJlZ2lzdGVycyB0aGUgc29mdHdhcmUgQUVTLUNCQyBwcm92aWRlciAoVW5pWE5VIGRyaXZlcnMvU29mdHdhcmVBRVMsIE5hdGl2ZUFFUywgYW4gSU9BRVNBY2NlbGVyYXRvciBvZiB0aGUgb3JpZ2luYWwKLy8gSU9DcnlwdG9BY2NlbGVyYXRvckZhbWlseSkuIEFwcGxlSW1hZ2U0IHN0YXJ0cyBvbiB0aGUgZGV2aWNlIHRyZWUncyAiZGVmYXVsdHMiIG5vZGUgYW5kLCBpbiBrbW9kX2V4cGVydF9maW5hbGl6ZSwgd2FpdHMgZm9yIGFuCi8vIElPQUVTQWNjZWxlcmF0b3Igc2VydmljZSB3aXRob3V0IGEgbGltaXQgd2hpbGUgaXQgaG9sZHMgaXRzIGV4cGVydCBsb2NrICgyNkM1MDM1ciBhbmQgMjRBNDQ2IGFsaWtlKS4gVGhpcyBib2FyZCBoYXMgbm8gQUVTIGVuZ2luZSBub2RlCi8vIChhbiBBcHBsZSBTb0MncyBBcHBsZVM4MDAwQUVTIG1hdGNoZXMgImFlcyxzODAwMCIpLCBzbyB0aGUgd2FpdCBuZXZlciBlbmRlZDogImRlZmF1bHRzIiBuZXZlciBmaW5pc2hlZCBtYXRjaGluZywgSU9LaXQgbmV2ZXIgd2VudCBxdWlldCwKLy8gYW5kIHRoZSBuZXR3b3JrIGNvbmZpZ3VyYXRpb24sIHRoZSBUaW1lU3luYyBjbG9jayBtYW5hZ2VyIGFuZCB0aHJvdWdoIGl0IFdpbmRvd1NlcnZlciB3YWl0ZWQgb24gdGhhdCAobWFjT1MgcnVuMjkvcnVuMzApLiBOYXRpdmVBRVMKLy8gcmVnaXN0ZXJzIGl0c2VsZiBhZnRlciBpdHMga25vd24tYW5zd2VyIHRlc3QgcGFzc2VzOyBpdCBzZXJ2ZXMgc29mdHdhcmUga2V5cyBvbmx5IGFuZCByZWZ1c2VzIGhhcmR3YXJlIGtleSBzZWxlY3RvcnMuCiNpbmNsdWRlIDxJT0tpdC9JT0xpYi5oPgojaW5jbHVkZSA8SU9LaXQvSU9TZXJ2aWNlLmg+CiNpbmNsdWRlIDxsaWJrZXJuL2MrKy9PU01ldGFDbGFzcy5oPgojaW5jbHVkZSA8bGlia2Vybi9PU0tleHRMaWIuaD4KI2luY2x1ZGUgPGtlcm4vdGhyZWFkLmg+CgpleHRlcm4ga21vZF9pbmZvX3QgZ19rZXJuZWxfa21vZF9pbmZvOwpleHRlcm4gIkMiIHZvaWQgbmF0aXZlX2Flc19zdGF0aWNfaW5pdCh2b2lkKSBfX2FzbV9fKCJfX0dMT0JBTF9fc3ViX0lfTmF0aXZlQUVTLmNwcCIpOwpleHRlcm4gIkMiIHZvaWQgc2hlbmdfZnBfcHVibGlzaF9wbGF0Zm9ybV9wcm9wZXJ0aWVzKHZvaWQpOwovLyAwIG5vdCBydW4sIDEgc3RhcnRlZCAoTmF0aXZlQUVTIHJlZ2lzdGVyZWQgaXRzZWxmKSwgbmVnYXRpdmU6IHRoZSBzdGVwIHRoYXQgZmFpbGVkLgpleHRlcm4gIkMiIHZvbGF0aWxlIGludCBzaGVuZ19zb2Z0d2FyZV9hZXNfc3RhdGUgPSAwOwoKbmFtZXNwYWNlIHsKCnZvaWQgZmFpbChpbnQgc3RlcCkKewogICAgc2hlbmdfc29mdHdhcmVfYWVzX3N0YXRlID0gLXN0ZXA7CiAgICBJT0xvZygiU29mdHdhcmVBRVM6IG5vdCBzdGFydGVkICglZClcbiIsIC1zdGVwKTsKICAgIHRocmVhZF90ZXJtaW5hdGUoY3VycmVudF90aHJlYWQoKSk7Cn0KCnZvaWQgd29ya2VyKHZvaWQgKiwgd2FpdF9yZXN1bHRfdCkKewogICAgLy8gUHVibGlzaCByb290IHNlcmlhbC1udW1iZXIgYW5kIG1sYi1zZXJpYWwtbnVtYmVyIERhdGEoMzJCKSBvbiBJT1BsYXRmb3JtRXhwZXJ0RGV2aWNlCiAgICAvLyBzbyB1c2Vyc3BhY2UgSU9SZWdpc3RyeUVudHJ5Q3JlYXRlQ0ZQcm9wZXJ0eSBsb29rdXBzIChlLmcuIGlkZW50aXR5c2VydmljZXNkIE5BQykgc2VlIHRoZW0uCiAgICBzaGVuZ19mcF9wdWJsaXNoX3BsYXRmb3JtX3Byb3BlcnRpZXMoKTsKICAgIC8vIFRoZSBmYW1pbHkgaGFzIG5vIHBlcnNvbmFsaXR5IG9uIHRoaXMgYm9hcmQ7IGxvYWRpbmcgaXQgbWFrZXMgdGhlIHBhcmVudCBjbGFzcyBiZWZvcmUgTmF0aXZlQUVTIHJlZ2lzdGVycy4KICAgIGNvbnN0IE9TUmV0dXJuIGxvYWRlZCA9IE9TS2V4dExvYWRLZXh0V2l0aElkZW50aWZpZXIoImNvbS5hcHBsZS5pb2tpdC5JT0NyeXB0b0FjY2VsZXJhdG9yRmFtaWx5Iik7CiAgICBpZiAobG9hZGVkICE9IGtPU1JldHVyblN1Y2Nlc3MgJiYgbG9hZGVkICE9IGtPU0tleHRSZXR1cm5TdGFydFN0b3BFcnJvcikgZmFpbCgxKTsKICAgIHZvaWQgKmhhbmRsZSA9IE9TTWV0YUNsYXNzOjpwcmVNb2RMb2FkKGdfa2VybmVsX2ttb2RfaW5mby5uYW1lKTsKICAgIGlmICghaGFuZGxlKSBmYWlsKDIpOwogICAgbmF0aXZlX2Flc19zdGF0aWNfaW5pdCgpOwogICAgaWYgKE9TTWV0YUNsYXNzOjpwb3N0TW9kTG9hZChoYW5kbGUpKSBmYWlsKDMpOwogICAgT1NPYmplY3QgKm9iamVjdCA9IE9TTWV0YUNsYXNzOjphbGxvY0NsYXNzV2l0aE5hbWUoIk5hdGl2ZUFFUyIpOwogICAgSU9TZXJ2aWNlICphZXMgPSBPU0R5bmFtaWNDYXN0KElPU2VydmljZSwgb2JqZWN0KTsKICAgIElPU2VydmljZSAqcGFyZW50ID0gSU9TZXJ2aWNlOjpnZXRSZXNvdXJjZVNlcnZpY2UoKTsKICAgIGlmICghYWVzIHx8ICFwYXJlbnQgfHwgIWFlcy0+aW5pdCgpKSB7T1NTYWZlUmVsZWFzZU5VTEwob2JqZWN0KTsgZmFpbCg0KTt9CiAgICBpZiAoIWFlcy0+YXR0YWNoKHBhcmVudCkpIHthZXMtPnJlbGVhc2UoKTsgZmFpbCg1KTt9CiAgICAvLyBOYXRpdmVBRVM6OnN0YXJ0IHJ1bnMgdGhlIE5JU1Qga25vd24tYW5zd2VyIHRlc3RzIGFuZCByZWdpc3RlcnMgdGhlIHNlcnZpY2Ugb25seSB3aGVuIHRoZXkgcGFzcy4KICAgIGlmICghYWVzLT5zdGFydChwYXJlbnQpKSB7YWVzLT5kZXRhY2gocGFyZW50KTsgYWVzLT5yZWxlYXNlKCk7IGZhaWwoNik7fQogICAgYWVzLT5yZWxlYXNlKCk7CiAgICBzaGVuZ19zb2Z0d2FyZV9hZXNfc3RhdGUgPSAxOwogICAgSU9Mb2coIlNvZnR3YXJlQUVTOiBJT0FFU0FjY2VsZXJhdG9yIHJlZ2lzdGVyZWRcbiIpOwogICAgdGhyZWFkX3Rlcm1pbmF0ZShjdXJyZW50X3RocmVhZCgpKTsKfQoKfSAgLy8gbmFtZXNwYWNlCgovLyBUaGUgYm9hcmQgZW50cnkgKExlZ2FjeURpc3BsYXlQcm9iZS5jcHAncyBsYXRlIHByb2JlcyksIG1hY09TIG9ubHkuCmV4dGVybiAiQyIgdm9pZCBzaGVuZ19zb2Z0d2FyZV9hZXNfcHJvYmUodm9pZCkKewogICAgdGhyZWFkX3QgdGhyZWFkID0gbnVsbHB0cjsKICAgIGlmIChrZXJuZWxfdGhyZWFkX3N0YXJ0KHdvcmtlciwgbnVsbHB0ciwgJnRocmVhZCkgPT0gS0VSTl9TVUNDRVNTKSB0aHJlYWRfZGVhbGxvY2F0ZSh0aHJlYWQpOwogICAgZWxzZSBzaGVuZ19zb2Z0d2FyZV9hZXNfc3RhdGUgPSAtNzsKfQo=
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// macOS: registers the software AES-CBC provider (UniXNU drivers/SoftwareAES, NativeAES, an IOAESAccelerator of the original
+// IOCryptoAcceleratorFamily). AppleImage4 starts on the device tree's "defaults" node and, in kmod_expert_finalize, waits for an
+// IOAESAccelerator service without a limit while it holds its expert lock (26C5035r and 24A446 alike). This board has no AES engine node
+// (an Apple SoC's AppleS8000AES matches "aes,s8000"), so the wait never ended: "defaults" never finished matching, IOKit never went quiet,
+// and the network configuration, the TimeSync clock manager and through it WindowServer waited on that (macOS run29/run30). NativeAES
+// registers itself after its known-answer test passes; it serves software keys only and refuses hardware key selectors.
+#include <IOKit/IOLib.h>
+#include <IOKit/IOService.h>
+#include <libkern/c++/OSMetaClass.h>
+#include <libkern/OSKextLib.h>
+#include <kern/thread.h>
+
+extern kmod_info_t g_kernel_kmod_info;
+extern "C" void native_aes_static_init(void) __asm__("__GLOBAL__sub_I_NativeAES.cpp");
+extern "C" void sheng_fp_publish_platform_properties(void);
+// 0 not run, 1 started (NativeAES registered itself), negative: the step that failed.
+extern "C" volatile int sheng_software_aes_state = 0;
+
+namespace {
+
+void fail(int step)
+{
+    sheng_software_aes_state = -step;
+    IOLog("SoftwareAES: not started (%d)\n", -step);
+    thread_terminate(current_thread());
+}
+
+void worker(void *, wait_result_t)
+{
+    // Publish root serial-number and mlb-serial-number Data(32B) on IOPlatformExpertDevice
+    // so userspace IORegistryEntryCreateCFProperty lookups (e.g. identityservicesd NAC) see them.
+    sheng_fp_publish_platform_properties();
+    // The family has no personality on this board; loading it makes the parent class before NativeAES registers.
+    const OSReturn loaded = OSKextLoadKextWithIdentifier("com.apple.iokit.IOCryptoAcceleratorFamily");
+    if (loaded != kOSReturnSuccess && loaded != kOSKextReturnStartStopError) fail(1);
+    void *handle = OSMetaClass::preModLoad(g_kernel_kmod_info.name);
+    if (!handle) fail(2);
+    native_aes_static_init();
+    if (OSMetaClass::postModLoad(handle)) fail(3);
+    OSObject *object = OSMetaClass::allocClassWithName("NativeAES");
+    IOService *aes = OSDynamicCast(IOService, object);
+    IOService *parent = IOService::getResourceService();
+    if (!aes || !parent || !aes->init()) {OSSafeReleaseNULL(object); fail(4);}
+    if (!aes->attach(parent)) {aes->release(); fail(5);}
+    // NativeAES::start runs the NIST known-answer tests and registers the service only when they pass.
+    if (!aes->start(parent)) {aes->detach(parent); aes->release(); fail(6);}
+    aes->release();
+    sheng_software_aes_state = 1;
+    IOLog("SoftwareAES: IOAESAccelerator registered\n");
+    thread_terminate(current_thread());
+}
+
+}  // namespace
+
+// The board entry (LegacyDisplayProbe.cpp's late probes), macOS only.
+extern "C" void sheng_software_aes_probe(void)
+{
+    thread_t thread = nullptr;
+    if (kernel_thread_start(worker, nullptr, &thread) == KERN_SUCCESS) thread_deallocate(thread);
+    else sheng_software_aes_state = -7;
+}

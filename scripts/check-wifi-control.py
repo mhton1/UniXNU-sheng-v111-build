@@ -1,1 +1,60 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJDaGVjayBwcm9kdWN0aW9uIG5hdGl2ZSBjYWxsYmFjayBsaWZldGltZSwgaW5jbHVkaW5nIFhOVSBmYWlsZWQtY29ubmVjdCBjbGVhbnVwLiIiIgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKaW1wb3J0IGhhc2hsaWIKaW1wb3J0IGpzb24KaW1wb3J0IHN1YnByb2Nlc3MKcm9vdCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdCnNvdXJjZSA9IChyb290IC8gJ3BhY2thZ2UvV2lmaVByb2JlLmNwcCcpLnJlYWRfdGV4dCgpCmNhbGxiYWNrcyA9ICdlcnJub190IGNvbnRyb2xDb25uZWN0KCcgKyBzb3VyY2Uuc3BsaXQoJ2Vycm5vX3QgY29udHJvbENvbm5lY3QoJywgMSlbMV0uc3BsaXQoJ2ludCBjb250cm9sUmVhZE1idWYoJywgMSlbMF0Kb3V0ID0gcm9vdCAvICdidWlsZC93aWZpLWNvbnRyb2wnCm91dC5ta2RpcihleGlzdF9vaz1UcnVlKQoob3V0IC8gJ3JlcG9ydC5qc29uJykudW5saW5rKG1pc3Npbmdfb2s9VHJ1ZSkKcHJlZml4ID0gcicnJwojaW5jbHVkZSA8Y2Fzc2VydD4KI2luY2x1ZGUgPGNlcnJubz4KI2luY2x1ZGUgPGNzdGRkZWY+CiNpbmNsdWRlIDxjc3RkaW50PgojaW5jbHVkZSA8Y3N0ZGxpYj4KI2luY2x1ZGUgPGNzdGRpbz4KdXNpbmcgZXJybm9fdCA9IGludDsgdXNpbmcga2Vybl9jdGxfcmVmID0gdm9pZCAqOwpzdHJ1Y3Qgc29ja2FkZHJfY3RsIHsgdWludDMyX3Qgc2NfdW5pdDsgfTsKc3RydWN0IENvbnRyb2xDbGllbnQgeyB1aW50NjRfdCBzZXNzaW9uOyB1aW50MzJfdCB1bml0OyB9OwpzdGF0aWMgQ29udHJvbENsaWVudCAqZ0NvbnRyb2xDbGllbnQ7CnN0YXRpYyB2b2lkICpnQ29udHJvbExvY2s7CnN0YXRpYyBib29sIGFsbG9jYXRpb25fZmFpbDsgc3RhdGljIGludCBhdHRhY2hfc3RhdHVzOwpzdGF0aWMgdW5zaWduZWQgYWxsb2NhdGVkLCBmcmVlZCwgZGV0YWNoZWQsIGxvY2tfZGVwdGg7CnN0YXRpYyB2b2lkICpJT01hbGxvYyhzaXplX3QgbikgeyBpZiAoYWxsb2NhdGlvbl9mYWlsKSByZXR1cm4gbnVsbHB0cjsgYWxsb2NhdGVkKys7IHJldHVybiBtYWxsb2Mobik7IH0Kc3RhdGljIHZvaWQgSU9GcmVlKHZvaWQgKnAsIHNpemVfdCBuKSB7IGFzc2VydChwICYmIG4gPT0gc2l6ZW9mKENvbnRyb2xDbGllbnQpKTsgZnJlZWQrKzsgZnJlZShwKTsgfQpzdGF0aWMgdm9pZCBJT0xvY2tMb2NrKHZvaWQgKikgeyBsb2NrX2RlcHRoKys7IH0Kc3RhdGljIHZvaWQgSU9Mb2NrVW5sb2NrKHZvaWQgKikgeyBhc3NlcnQobG9ja19kZXB0aCk7IGxvY2tfZGVwdGgtLTsgfQpzdGF0aWMgaW50IGNvbnRyb2xFcnJvcihpbnQgc3RhdHVzKSB7IHJldHVybiBzdGF0dXM7IH0Kc3RhdGljIGludCBud193aWZpX2NvbnRyb2xfYXR0YWNoKHVpbnQ2NF90ICpzZXNzaW9uKSB7IGlmICghYXR0YWNoX3N0YXR1cykgKnNlc3Npb24gPSA0MjsgcmV0dXJuIGF0dGFjaF9zdGF0dXM7IH0Kc3RhdGljIHZvaWQgbndfd2lmaV9jb250cm9sX2RldGFjaCh1aW50NjRfdCBzZXNzaW9uKSB7IGFzc2VydChzZXNzaW9uID09IDQyKTsgZGV0YWNoZWQrKzsgfQonJycKZml4dHVyZXMgPSByJycnCmludCBtYWluKCkgewogIHNvY2thZGRyX2N0bCBhZGRyZXNzezd9OyB2b2lkICppbmZvID0gbnVsbHB0cjsKICBhbGxvY2F0aW9uX2ZhaWwgPSB0cnVlOwogIGFzc2VydChjb250cm9sQ29ubmVjdChudWxscHRyLCAmYWRkcmVzcywgJmluZm8pID09IEVOT01FTSk7CiAgYXNzZXJ0KCFpbmZvICYmICFjb250cm9sRGlzY29ubmVjdChudWxscHRyLCA3LCBpbmZvKSAmJiAhZGV0YWNoZWQgJiYgIWFsbG9jYXRlZCk7CiAgYWxsb2NhdGlvbl9mYWlsID0gZmFsc2U7IGF0dGFjaF9zdGF0dXMgPSBFQlVTWTsKICBhc3NlcnQoY29udHJvbENvbm5lY3QobnVsbHB0ciwgJmFkZHJlc3MsICZpbmZvKSA9PSBFQlVTWSAmJiBhbGxvY2F0ZWQgPT0gZnJlZWQpOwogIGFzc2VydCghaW5mbyAmJiAhY29udHJvbERpc2Nvbm5lY3QobnVsbHB0ciwgNywgaW5mbykgJiYgIWRldGFjaGVkKTsKICBhdHRhY2hfc3RhdHVzID0gMDsKICBhc3NlcnQoIWNvbnRyb2xDb25uZWN0KG51bGxwdHIsICZhZGRyZXNzLCAmaW5mbykgJiYgaW5mbyA9PSBnQ29udHJvbENsaWVudCk7CiAgYXNzZXJ0KGdDb250cm9sQ2xpZW50LT5zZXNzaW9uID09IDQyICYmIGdDb250cm9sQ2xpZW50LT51bml0ID09IDcpOwogIGFzc2VydCghY29udHJvbERpc2Nvbm5lY3QobnVsbHB0ciwgNywgaW5mbykgJiYgIWdDb250cm9sQ2xpZW50ICYmIGRldGFjaGVkID09IDEpOwogIGFzc2VydChhbGxvY2F0ZWQgPT0gZnJlZWQgJiYgIWxvY2tfZGVwdGgpOwogIHB1dHMoIm5hdGl2ZSBjb250cm9sOiBmYWlsZWQgYWxsb2NhdGlvbi9hdHRhY2ggZGlzY29ubmVjdCBjYWxsYmFja3MsIHN1Y2Nlc3NmdWwgb3duZXIgbGlmZXRpbWUgYW5kIGxvY2sgYmFsYW5jZSBwYXNzZWQiKTsKfQonJycKKG91dCAvICd0ZXN0LmNwcCcpLndyaXRlX3RleHQocHJlZml4ICsgY2FsbGJhY2tzICsgZml4dHVyZXMpCnN1YnByb2Nlc3MucnVuKFsnY2xhbmcrKycsICctc3RkPWMrKzE3JywgJy1PMScsICctZycsICctV2FsbCcsICctV2V4dHJhJywgJy1XZXJyb3InLAogICAgJy1mc2FuaXRpemU9YWRkcmVzcyx1bmRlZmluZWQnLCBzdHIob3V0IC8gJ3Rlc3QuY3BwJyksICctbycsIHN0cihvdXQgLyAndGVzdCcpXSwgY2hlY2s9VHJ1ZSkKcmVzdWx0ID0gc3VicHJvY2Vzcy5ydW4oW3N0cihvdXQgLyAndGVzdCcpXSwgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgdGV4dD1UcnVlKQpwcmludChyZXN1bHQuc3Rkb3V0LCBlbmQ9JycpOyBwcmludChyZXN1bHQuc3RkZXJyLCBlbmQ9JycpCmlmIHJlc3VsdC5yZXR1cm5jb2RlOiByYWlzZSBTeXN0ZW1FeGl0KHJlc3VsdC5yZXR1cm5jb2RlKQoob3V0IC8gJ3JlcG9ydC5qc29uJykud3JpdGVfdGV4dChqc29uLmR1bXBzKHsncGFzc2VkJzogVHJ1ZSwgJ3hudV9hbGxvY2F0aW9uX2FuZF9zb2NrZXRfY2FsbHNfc2ltdWxhdGVkJzogVHJ1ZSwKICAgICdzb3VyY2Vfc2hhMjU2JzogaGFzaGxpYi5zaGEyNTYoc291cmNlLmVuY29kZSgpKS5oZXhkaWdlc3QoKSwgJ291dHB1dCc6IHJlc3VsdC5zdGRvdXQsCiAgICAnaGFyZHdhcmVfdmVyaWZpZWQnOiBGYWxzZX0sIGluZGVudD0yKSArICdcbicpCg==
+#!/usr/bin/env python3
+"""Check production native callback lifetime, including XNU failed-connect cleanup."""
+from pathlib import Path
+import hashlib
+import json
+import subprocess
+root = Path(__file__).resolve().parents[1]
+source = (root / 'package/WifiProbe.cpp').read_text()
+callbacks = 'errno_t controlConnect(' + source.split('errno_t controlConnect(', 1)[1].split('int controlReadMbuf(', 1)[0]
+out = root / 'build/wifi-control'
+out.mkdir(exist_ok=True)
+(out / 'report.json').unlink(missing_ok=True)
+prefix = r'''
+#include <cassert>
+#include <cerrno>
+#include <cstddef>
+#include <cstdint>
+#include <cstdlib>
+#include <cstdio>
+using errno_t = int; using kern_ctl_ref = void *;
+struct sockaddr_ctl { uint32_t sc_unit; };
+struct ControlClient { uint64_t session; uint32_t unit; };
+static ControlClient *gControlClient;
+static void *gControlLock;
+static bool allocation_fail; static int attach_status;
+static unsigned allocated, freed, detached, lock_depth;
+static void *IOMalloc(size_t n) { if (allocation_fail) return nullptr; allocated++; return malloc(n); }
+static void IOFree(void *p, size_t n) { assert(p && n == sizeof(ControlClient)); freed++; free(p); }
+static void IOLockLock(void *) { lock_depth++; }
+static void IOLockUnlock(void *) { assert(lock_depth); lock_depth--; }
+static int controlError(int status) { return status; }
+static int nw_wifi_control_attach(uint64_t *session) { if (!attach_status) *session = 42; return attach_status; }
+static void nw_wifi_control_detach(uint64_t session) { assert(session == 42); detached++; }
+'''
+fixtures = r'''
+int main() {
+  sockaddr_ctl address{7}; void *info = nullptr;
+  allocation_fail = true;
+  assert(controlConnect(nullptr, &address, &info) == ENOMEM);
+  assert(!info && !controlDisconnect(nullptr, 7, info) && !detached && !allocated);
+  allocation_fail = false; attach_status = EBUSY;
+  assert(controlConnect(nullptr, &address, &info) == EBUSY && allocated == freed);
+  assert(!info && !controlDisconnect(nullptr, 7, info) && !detached);
+  attach_status = 0;
+  assert(!controlConnect(nullptr, &address, &info) && info == gControlClient);
+  assert(gControlClient->session == 42 && gControlClient->unit == 7);
+  assert(!controlDisconnect(nullptr, 7, info) && !gControlClient && detached == 1);
+  assert(allocated == freed && !lock_depth);
+  puts("native control: failed allocation/attach disconnect callbacks, successful owner lifetime and lock balance passed");
+}
+'''
+(out / 'test.cpp').write_text(prefix + callbacks + fixtures)
+subprocess.run(['clang++', '-std=c++17', '-O1', '-g', '-Wall', '-Wextra', '-Werror',
+    '-fsanitize=address,undefined', str(out / 'test.cpp'), '-o', str(out / 'test')], check=True)
+result = subprocess.run([str(out / 'test')], capture_output=True, text=True)
+print(result.stdout, end=''); print(result.stderr, end='')
+if result.returncode: raise SystemExit(result.returncode)
+(out / 'report.json').write_text(json.dumps({'passed': True, 'xnu_allocation_and_socket_calls_simulated': True,
+    'source_sha256': hashlib.sha256(source.encode()).hexdigest(), 'output': result.stdout,
+    'hardware_verified': False}, indent=2) + '\n')

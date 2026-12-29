@@ -1,1 +1,27 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJCaW5kIG5hdGl2ZSBHUFUgU01NVSBpbnRlZ3JhdGlvbiB0byBwaW5uZWQgRFQgYW5kIFF1YWxjb21tIHNvdXJjZSBwb2xpY3kuIiIiCmltcG9ydCBoYXNobGliLGpzb24scmUsc3VicHJvY2VzcyxzeXMKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoClJPT1Q9UGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0KZGVmIHNoYShwKTpyZXR1cm4gaGFzaGxpYi5zaGEyNTYocC5yZWFkX2J5dGVzKCkpLmhleGRpZ2VzdCgpCmRlZiBwcmVwYXJlKCk6CiBzdWJwcm9jZXNzLnJ1bihbc3lzLmV4ZWN1dGFibGUsUk9PVC8na2l0cy9zaGVuZy9hdWRpdC1hZHJlbm8tcGxhdGZvcm0ucHknXSxjaGVjaz1UcnVlLHRpbWVvdXQ9MzApCiBwaW5zPWpzb24ubG9hZHMoKFJPT1QvJ3NjcmlwdHMvZGF0YS9hZHJlbm8taW5wdXRzLmpzb24nKS5yZWFkX3RleHQoKSk7cGxhdGZvcm09anNvbi5sb2FkcygoUk9PVC8nYnVpbGQvYWRyZW5vLWZpcm13YXJlL3NoZW5nLXBsYXRmb3JtLmpzb24nKS5yZWFkX3RleHQoKSkKIG5hbWU9J2RyaXZlcnMvaW9tbXUvYXJtL2FybS1zbW11L2FybS1zbW11LXFjb20uYyc7c291cmNlPVJPT1QvJy5jYWNoZS9hZHJlbm8tc291cmNlJy9uYW1lCiBpZiBzaGEoc291cmNlKSE9cGluc1snbGludXgnXVsnZmlsZXMnXVtuYW1lXVsnc2hhMjU2J106cmFpc2UgU3lzdGVtRXhpdCgnUXVhbGNvbW0gc291cmNlIG1pc21hdGNoJykKIHRleHQ9c291cmNlLnJlYWRfdGV4dCgpO3N0YXJ0PXRleHQuaW5kZXgoJ3N0YXRpYyBpbnQgcWNvbV9hZHJlbm9fc21tdV9hbGxvY19jb250ZXh0X2JhbmsoJyk7ZW5kPXRleHQuaW5kZXgoJ3N0YXRpYyBib29sIHFjb21fYWRyZW5vX2Nhbl9kb190dGJyMSgnLHN0YXJ0KQogYm9keT10ZXh0W3N0YXJ0OmVuZF0KIGlmIG5vdCBhbGwocyBpbiBib2R5IGZvciBzIGluIFsnc3RhcnQgPSAwOycsJ2NvdW50ID0gMTsnLCdzdGFydCA9IDE7JywnY291bnQgPSBzbW11LT5udW1fY29udGV4dF9iYW5rczsnXSk6cmFpc2UgU3lzdGVtRXhpdCgnQ29udGV4dCBvd25lcnNoaXAgcG9saWN5IGNoYW5nZWQnKQogaWYgJ3JlZyB8PSBBUk1fU01NVV9TQ1RMUl9IVVBDRjsnIG5vdCBpbiB0ZXh0OnJhaXNlIFN5c3RlbUV4aXQoJ0FkcmVubyBmYXVsdCBjb250aW51YXRpb24gcG9saWN5IGNoYW5nZWQnKQogcmFuZ2VzPXBsYXRmb3JtWydyZXNvdXJjZXMnXVsnc21tdSddWydyYW5nZXMnXQogaWYgbGVuKHJhbmdlcykhPTEgb3IgcGxhdGZvcm1bJ2dwdV9zdHJlYW1zJ10hPVswLDFdIG9yIHBsYXRmb3JtWydnbXVfc3RyZWFtJ10hPTU6cmFpc2UgU3lzdGVtRXhpdCgnU3RyZWFtIGJpbmRpbmcgY2hhbmdlZCcpCiBvdXQ9Uk9PVC8nYnVpbGQvc2hlbmctZ3B1LXNtbXUnO291dC5ta2RpcihleGlzdF9vaz1UcnVlKTtyZWdpb249cmFuZ2VzWzBdCiBoZWFkZXI9b3V0LydTaGVuZ0dwdVNtbXVTb3VyY2UuaCc7aGVhZGVyLndyaXRlX3RleHQoJy8qIFBpbm5lZCBzb3VyY2UvRFQgcG9saWN5LCBub3Qgb2JzZXJ2ZWQgaGFyZHdhcmUuICovXG4jaW5jbHVkZSA8c3RkaW50Lmg+XG4nKwogJyNkZWZpbmUgU0hFTkdfR1BVX1NNTVVfQkFTRSBVSU5UNjRfQygnK2hleChyZWdpb25bJ2Jhc2UnXSkrJylcbiNkZWZpbmUgU0hFTkdfR1BVX1NNTVVfQllURVMgJytzdHIocmVnaW9uWydieXRlcyddKSsndVxuJysKICcjZGVmaW5lIFNIRU5HX0dQVV9TTU1VX0dQVV9TVFJFQU1TIDJ1XG4jZGVmaW5lIFNIRU5HX0dQVV9TTU1VX0dNVV9TSUQgNXVcbnN0YXRpYyBjb25zdCB1aW50MTZfdCBzaGVuZ19ncHVfc21tdV9zaWRzWzJdPXswLDF9O1xuJykKIHJlcG9ydD1kaWN0KGxpbnV4X3JldmlzaW9uPXBpbnNbJ2xpbnV4J11bJ2NvbW1pdCddLGJvYXJkX3JldmlzaW9uPXBpbnNbJ2JvYXJkJ11bJ2NvbW1pdCddLAogcGxhdGZvcm1fcmVwb3J0X3NoYTI1Nj1zaGEoUk9PVC8nYnVpbGQvYWRyZW5vLWZpcm13YXJlL3NoZW5nLXBsYXRmb3JtLmpzb24nKSxxY29tX3NvdXJjZV9zaGEyNTY9c2hhKHNvdXJjZSksaGVhZGVyX3NoYTI1Nj1zaGEoaGVhZGVyKSwKIGdwdV9jb250ZXh0X2Jhbms9MCxnbXVfY29udGV4dF9iYW5rX21pbj0xLGdwdV9zaWRzPVswLDFdLGdtdV9zaWQ9NSxyZWdpc3Rlcl9yYW5nZT1yZWdpb24saGFyZHdhcmVfb2JzZXJ2ZWQ9RmFsc2UpCiAob3V0Lydzb3VyY2UtcmVwb3J0Lmpzb24nKS53cml0ZV90ZXh0KGpzb24uZHVtcHMocmVwb3J0LGluZGVudD0yKSsnXG4nKQogcHJpbnQoJ1BBU1M6IHBpbm5lZCBHUFUvR01VIGJhbmsgcG9saWN5IGFuZCBleGFjdCBTTU1VL3N0cmVhbSBEVCBiaW5kaW5nIChzb3VyY2Ugb25seSknKTtyZXR1cm4gb3V0LHJlcG9ydAppZiBfX25hbWVfXz09J19fbWFpbl9fJzpwcmVwYXJlKCkK
+#!/usr/bin/env python3
+"""Bind native GPU SMMU integration to pinned DT and Qualcomm source policy."""
+import hashlib,json,re,subprocess,sys
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def prepare():
+ subprocess.run([sys.executable,ROOT/'kits/sheng/audit-adreno-platform.py'],check=True,timeout=30)
+ pins=json.loads((ROOT/'scripts/data/adreno-inputs.json').read_text());platform=json.loads((ROOT/'build/adreno-firmware/sheng-platform.json').read_text())
+ name='drivers/iommu/arm/arm-smmu/arm-smmu-qcom.c';source=ROOT/'.cache/adreno-source'/name
+ if sha(source)!=pins['linux']['files'][name]['sha256']:raise SystemExit('Qualcomm source mismatch')
+ text=source.read_text();start=text.index('static int qcom_adreno_smmu_alloc_context_bank(');end=text.index('static bool qcom_adreno_can_do_ttbr1(',start)
+ body=text[start:end]
+ if not all(s in body for s in ['start = 0;','count = 1;','start = 1;','count = smmu->num_context_banks;']):raise SystemExit('Context ownership policy changed')
+ if 'reg |= ARM_SMMU_SCTLR_HUPCF;' not in text:raise SystemExit('Adreno fault continuation policy changed')
+ ranges=platform['resources']['smmu']['ranges']
+ if len(ranges)!=1 or platform['gpu_streams']!=[0,1] or platform['gmu_stream']!=5:raise SystemExit('Stream binding changed')
+ out=ROOT/'build/sheng-gpu-smmu';out.mkdir(exist_ok=True);region=ranges[0]
+ header=out/'ShengGpuSmmuSource.h';header.write_text('/* Pinned source/DT policy, not observed hardware. */\n#include <stdint.h>\n'+
+ '#define SHENG_GPU_SMMU_BASE UINT64_C('+hex(region['base'])+')\n#define SHENG_GPU_SMMU_BYTES '+str(region['bytes'])+'u\n'+
+ '#define SHENG_GPU_SMMU_GPU_STREAMS 2u\n#define SHENG_GPU_SMMU_GMU_SID 5u\nstatic const uint16_t sheng_gpu_smmu_sids[2]={0,1};\n')
+ report=dict(linux_revision=pins['linux']['commit'],board_revision=pins['board']['commit'],
+ platform_report_sha256=sha(ROOT/'build/adreno-firmware/sheng-platform.json'),qcom_source_sha256=sha(source),header_sha256=sha(header),
+ gpu_context_bank=0,gmu_context_bank_min=1,gpu_sids=[0,1],gmu_sid=5,register_range=region,hardware_observed=False)
+ (out/'source-report.json').write_text(json.dumps(report,indent=2)+'\n')
+ print('PASS: pinned GPU/GMU bank policy and exact SMMU/stream DT binding (source only)');return out,report
+if __name__=='__main__':prepare()
